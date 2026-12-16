@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Not suku",
+  "note": "Not",
+  "straight": "Biasa",
+  "dotted": "Bertitik",
+  "triplet": "Triplet",
+  "hint": "Pilih masa untuk menyalin nombor dalam milisaat.",
+  "invalid": "Masukkan tempo dari 1 hingga 999 BPM.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

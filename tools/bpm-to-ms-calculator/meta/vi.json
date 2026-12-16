@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính BPM sang mili giây",
+  "description": "Chuyển BPM sang thời gian delay bằng mili giây. Tra nốt thường, nốt chấm dôi và bộ ba từ nốt tròn đến nốt 1/64 rồi sao chép giá trị cho pedal hoặc plug-in."
+}

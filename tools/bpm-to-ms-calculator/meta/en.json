@@ -1,0 +1,4 @@
+{
+  "name": "BPM to Milliseconds Calculator",
+  "description": "Convert BPM to delay times in milliseconds. Look up straight, dotted and triplet notes from whole to 1/64 and copy a value for your delay pedal or plug-in."
+}

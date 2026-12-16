@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Noire",
+  "note": "Note",
+  "straight": "Simple",
+  "dotted": "Pointée",
+  "triplet": "Triolet",
+  "hint": "Sélectionnez un temps pour copier le nombre en millisecondes.",
+  "invalid": "Saisissez un tempo de 1 à 999 BPM.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

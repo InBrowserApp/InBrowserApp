@@ -1,0 +1,4 @@
+{
+  "name": "BPM til millisekunder",
+  "description": "Konverter BPM til delaytider i millisekunder. Se vanlige, punkterte og triolnoter fra helnote til 1/64 og kopier en verdi til delaypedal eller programtillegg."
+}

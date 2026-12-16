@@ -1,0 +1,4 @@
+{
+  "name": "BPM in Millisekunden umrechnen",
+  "description": "Wandle BPM in Delay-Zeiten in Millisekunden um. Finde gerade, punktierte und triolische Noten von der ganzen Note bis zur 1/64-Note und kopiere einen Wert für Delay-Pedal oder Plug-in."
+}

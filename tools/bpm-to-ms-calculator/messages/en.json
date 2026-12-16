@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Quarter note",
+  "note": "Note",
+  "straight": "Straight",
+  "dotted": "Dotted",
+  "triplet": "Triplet",
+  "hint": "Select a time to copy the number in milliseconds.",
+  "invalid": "Enter a tempo from 1 to 999 BPM.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

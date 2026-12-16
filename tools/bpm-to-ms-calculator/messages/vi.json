@@ -1,0 +1,13 @@
+{
+  "tempo": "Nhịp độ (BPM)",
+  "beat": "Nốt đen",
+  "note": "Nốt",
+  "straight": "Thường",
+  "dotted": "Chấm dôi",
+  "triplet": "Bộ ba",
+  "hint": "Chọn thời gian để sao chép số mili giây.",
+  "invalid": "Nhập nhịp độ từ 1 đến 999 BPM.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

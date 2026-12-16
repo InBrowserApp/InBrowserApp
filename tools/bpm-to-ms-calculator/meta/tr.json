@@ -1,0 +1,4 @@
+{
+  "name": "BPM’den Milisaniyeye Hesaplayıcı",
+  "description": "BPM değerini milisaniye cinsinden delay sürelerine dönüştürün. Tam notadan 1/64’e kadar düz, noktalı ve üçlemeli notaları inceleyip delay pedalı veya eklentisi için değer kopyalayın."
+}

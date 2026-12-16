@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Fjärdedelsnot",
+  "note": "Not",
+  "straight": "Rak",
+  "dotted": "Punkterad",
+  "triplet": "Triol",
+  "hint": "Välj en tid för att kopiera talet i millisekunder.",
+  "invalid": "Ange ett tempo från 1 till 999 BPM.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

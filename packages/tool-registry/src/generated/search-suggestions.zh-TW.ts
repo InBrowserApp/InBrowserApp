@@ -478,6 +478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpm-detector",
   },
   {
+    category: "music",
+    name: "BPM 轉毫秒計算機",
+    slug: "bpm-to-ms-calculator",
+  },
+  {
     category: "diagram",
     name: "BPMN 編輯器",
     slug: "bpmn-editor",

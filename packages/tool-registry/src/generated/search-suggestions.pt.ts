@@ -478,6 +478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpm-detector",
   },
   {
+    category: "music",
+    name: "Calculadora de BPM para milissegundos",
+    slug: "bpm-to-ms-calculator",
+  },
+  {
     category: "diagram",
     name: "Editor de BPMN",
     slug: "bpmn-editor",

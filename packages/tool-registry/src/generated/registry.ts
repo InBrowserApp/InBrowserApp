@@ -12614,6 +12614,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["metronome", "audio-spectrum-analyzer"],
   },
   {
+    slug: "bpm-to-ms-calculator",
+    category: "music",
+    secondaryCategories: ["audio"],
+    icon: "timer",
+    tags: [
+      "bpm to ms",
+      "delay time calculator",
+      "beats per minute",
+      "tempo",
+      "milliseconds per beat",
+      "note duration",
+      "dotted eighth",
+      "triplets",
+      "delay pedal",
+      "pre-delay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل BPM إلى ملي ثانية",
+        description:
+          "حوّل BPM إلى أزمنة تأخير بالملي ثانية. اعرض مدد النغمات العادية والمنقوطة والثلاثية من الكاملة إلى 1/64 وانسخ قيمة للمؤثر الصوتي.",
+      },
+      de: {
+        name: "BPM in Millisekunden umrechnen",
+        description:
+          "Wandle BPM in Delay-Zeiten in Millisekunden um. Finde gerade, punktierte und triolische Noten von der ganzen Note bis zur 1/64-Note und kopiere einen Wert für Delay-Pedal oder Plug-in.",
+      },
+      en: {
+        name: "BPM to Milliseconds Calculator",
+        description:
+          "Convert BPM to delay times in milliseconds. Look up straight, dotted and triplet notes from whole to 1/64 and copy a value for your delay pedal or plug-in.",
+      },
+      es: {
+        name: "Calculadora de BPM a milisegundos",
+        description:
+          "Convierte BPM en tiempos de retardo en milisegundos. Consulta notas simples, con puntillo y tresillos desde la redonda hasta 1/64 y copia un valor para tu pedal o complemento de delay.",
+      },
+      fr: {
+        name: "Calculateur BPM en millisecondes",
+        description:
+          "Convertissez les BPM en temps de delay en millisecondes. Consultez les notes simples, pointées et en triolet de la ronde à 1/64 et copiez une valeur pour votre pédale ou plug-in de delay.",
+      },
+      he: {
+        name: "מחשבון BPM למילישניות",
+        description:
+          "המירו BPM לזמני השהיה במילישניות. מצאו תווים רגילים, מנוקדים וטריולות משלם עד 1/64 והעתיקו ערך לפדאל או לתוסף השהיה.",
+      },
+      hi: {
+        name: "BPM से मिलीसेकंड कैलकुलेटर",
+        description:
+          "BPM को मिलीसेकंड के डिले समय में बदलें। पूरे स्वर से 1/64 तक सीधे, बिंदीदार और ट्रिपलेट स्वर देखें और डिले पेडल या प्लगइन के लिए मान कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator BPM ke Milidetik",
+        description:
+          "Ubah BPM menjadi waktu delay dalam milidetik. Lihat not biasa, bertitik, dan triplet dari not penuh hingga 1/64, lalu salin nilai untuk pedal atau plug-in delay.",
+      },
+      it: {
+        name: "Calcolatore da BPM a millisecondi",
+        description:
+          "Converti i BPM in tempi di delay in millisecondi. Consulta note semplici, puntate e terzine dalla semibreve a 1/64 e copia un valore per il pedale o plug-in delay.",
+      },
+      ja: {
+        name: "BPM・ミリ秒換算ツール",
+        description:
+          "BPMからディレイタイムをミリ秒に換算します。全音符から64分音符までの通常、付点、3連符を確認し、ペダルやプラグイン用に値をコピーできます。",
+      },
+      ko: {
+        name: "BPM 밀리초 변환 계산기",
+        description:
+          "BPM을 밀리초 단위 딜레이 시간으로 변환하세요. 온음표부터 64분음표까지 기본, 점음표와 셋잇단음표의 시간을 확인하고 페달이나 플러그인에 복사합니다.",
+      },
+      ms: {
+        name: "Kalkulator BPM kepada Milisaat",
+        description:
+          "Tukar BPM kepada masa lengah dalam milisaat. Lihat not biasa, bertitik dan triplet dari not penuh hingga 1/64 dan salin nilai untuk pedal atau pemalam lengah.",
+      },
+      nl: {
+        name: "BPM naar milliseconden calculator",
+        description:
+          "Zet BPM om naar delaytijden in milliseconden. Bekijk rechte noten, gepunteerde noten en triolen van hele noot tot 1/64 en kopieer een waarde voor je delaypedaal of plug-in.",
+      },
+      no: {
+        name: "BPM til millisekunder",
+        description:
+          "Konverter BPM til delaytider i millisekunder. Se vanlige, punkterte og triolnoter fra helnote til 1/64 og kopier en verdi til delaypedal eller programtillegg.",
+      },
+      pl: {
+        name: "Kalkulator BPM na milisekundy",
+        description:
+          "Przelicz BPM na czasy opóźnienia w milisekundach. Sprawdź nuty proste, punktowane i triole od całej nuty do 1/64 oraz skopiuj wartość do efektu lub wtyczki delay.",
+      },
+      pt: {
+        name: "Calculadora de BPM para milissegundos",
+        description:
+          "Converta BPM em tempos de delay em milissegundos. Consulte notas simples, pontuadas e tercinas da semibreve a 1/64 e copie um valor para seu pedal ou plug-in de delay.",
+      },
+      ru: {
+        name: "Калькулятор BPM в миллисекунды",
+        description:
+          "Переводите BPM во время задержки в миллисекундах. Смотрите обычные ноты, ноты с точкой и триоли от целой до 1/64 и копируйте значение для педали или плагина delay.",
+      },
+      sv: {
+        name: "BPM till millisekunder",
+        description:
+          "Omvandla BPM till delaytider i millisekunder. Se raka, punkterade och triolnoter från helnot till 1/64 och kopiera ett värde till din delaypedal eller ditt insticksprogram.",
+      },
+      th: {
+        name: "เครื่องคำนวณ BPM เป็นมิลลิวินาที",
+        description:
+          "แปลง BPM เป็นเวลา delay หน่วยมิลลิวินาที ดูค่าโน้ตปกติ โน้ตประจุด และโน้ตสามพยางค์ตั้งแต่โน้ตตัวกลมถึง 1/64 แล้วคัดลอกไปใช้กับแป้นหรือปลั๊กอิน",
+      },
+      tr: {
+        name: "BPM’den Milisaniyeye Hesaplayıcı",
+        description:
+          "BPM değerini milisaniye cinsinden delay sürelerine dönüştürün. Tam notadan 1/64’e kadar düz, noktalı ve üçlemeli notaları inceleyip delay pedalı veya eklentisi için değer kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính BPM sang mili giây",
+        description:
+          "Chuyển BPM sang thời gian delay bằng mili giây. Tra nốt thường, nốt chấm dôi và bộ ba từ nốt tròn đến nốt 1/64 rồi sao chép giá trị cho pedal hoặc plug-in.",
+      },
+      "zh-CN": {
+        name: "BPM 转毫秒计算器",
+        description:
+          "将 BPM 转换为毫秒延迟时间。查询全音符到六十四分音符的普通、附点和三连音时值，并复制到延迟踏板或插件。",
+      },
+      "zh-TW": {
+        name: "BPM 轉毫秒計算機",
+        description:
+          "將 BPM 轉換為毫秒延遲時間。查詢全音符到六十四分音符的普通、附點和三連音時值，並複製到延遲踏板或外掛程式。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["bpm-detector", "metronome", "drum-machine"],
+  },
+  {
     slug: "bpmn-editor",
     category: "diagram",
     secondaryCategories: ["developer"],
@@ -134782,6 +134919,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["metronome", "audio-spectrum-analyzer"],
+  },
+  "bpm-to-ms-calculator": {
+    slug: "bpm-to-ms-calculator",
+    category: "music",
+    secondaryCategories: ["audio"],
+    icon: "timer",
+    tags: [
+      "bpm to ms",
+      "delay time calculator",
+      "beats per minute",
+      "tempo",
+      "milliseconds per beat",
+      "note duration",
+      "dotted eighth",
+      "triplets",
+      "delay pedal",
+      "pre-delay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل BPM إلى ملي ثانية",
+        description:
+          "حوّل BPM إلى أزمنة تأخير بالملي ثانية. اعرض مدد النغمات العادية والمنقوطة والثلاثية من الكاملة إلى 1/64 وانسخ قيمة للمؤثر الصوتي.",
+      },
+      de: {
+        name: "BPM in Millisekunden umrechnen",
+        description:
+          "Wandle BPM in Delay-Zeiten in Millisekunden um. Finde gerade, punktierte und triolische Noten von der ganzen Note bis zur 1/64-Note und kopiere einen Wert für Delay-Pedal oder Plug-in.",
+      },
+      en: {
+        name: "BPM to Milliseconds Calculator",
+        description:
+          "Convert BPM to delay times in milliseconds. Look up straight, dotted and triplet notes from whole to 1/64 and copy a value for your delay pedal or plug-in.",
+      },
+      es: {
+        name: "Calculadora de BPM a milisegundos",
+        description:
+          "Convierte BPM en tiempos de retardo en milisegundos. Consulta notas simples, con puntillo y tresillos desde la redonda hasta 1/64 y copia un valor para tu pedal o complemento de delay.",
+      },
+      fr: {
+        name: "Calculateur BPM en millisecondes",
+        description:
+          "Convertissez les BPM en temps de delay en millisecondes. Consultez les notes simples, pointées et en triolet de la ronde à 1/64 et copiez une valeur pour votre pédale ou plug-in de delay.",
+      },
+      he: {
+        name: "מחשבון BPM למילישניות",
+        description:
+          "המירו BPM לזמני השהיה במילישניות. מצאו תווים רגילים, מנוקדים וטריולות משלם עד 1/64 והעתיקו ערך לפדאל או לתוסף השהיה.",
+      },
+      hi: {
+        name: "BPM से मिलीसेकंड कैलकुलेटर",
+        description:
+          "BPM को मिलीसेकंड के डिले समय में बदलें। पूरे स्वर से 1/64 तक सीधे, बिंदीदार और ट्रिपलेट स्वर देखें और डिले पेडल या प्लगइन के लिए मान कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator BPM ke Milidetik",
+        description:
+          "Ubah BPM menjadi waktu delay dalam milidetik. Lihat not biasa, bertitik, dan triplet dari not penuh hingga 1/64, lalu salin nilai untuk pedal atau plug-in delay.",
+      },
+      it: {
+        name: "Calcolatore da BPM a millisecondi",
+        description:
+          "Converti i BPM in tempi di delay in millisecondi. Consulta note semplici, puntate e terzine dalla semibreve a 1/64 e copia un valore per il pedale o plug-in delay.",
+      },
+      ja: {
+        name: "BPM・ミリ秒換算ツール",
+        description:
+          "BPMからディレイタイムをミリ秒に換算します。全音符から64分音符までの通常、付点、3連符を確認し、ペダルやプラグイン用に値をコピーできます。",
+      },
+      ko: {
+        name: "BPM 밀리초 변환 계산기",
+        description:
+          "BPM을 밀리초 단위 딜레이 시간으로 변환하세요. 온음표부터 64분음표까지 기본, 점음표와 셋잇단음표의 시간을 확인하고 페달이나 플러그인에 복사합니다.",
+      },
+      ms: {
+        name: "Kalkulator BPM kepada Milisaat",
+        description:
+          "Tukar BPM kepada masa lengah dalam milisaat. Lihat not biasa, bertitik dan triplet dari not penuh hingga 1/64 dan salin nilai untuk pedal atau pemalam lengah.",
+      },
+      nl: {
+        name: "BPM naar milliseconden calculator",
+        description:
+          "Zet BPM om naar delaytijden in milliseconden. Bekijk rechte noten, gepunteerde noten en triolen van hele noot tot 1/64 en kopieer een waarde voor je delaypedaal of plug-in.",
+      },
+      no: {
+        name: "BPM til millisekunder",
+        description:
+          "Konverter BPM til delaytider i millisekunder. Se vanlige, punkterte og triolnoter fra helnote til 1/64 og kopier en verdi til delaypedal eller programtillegg.",
+      },
+      pl: {
+        name: "Kalkulator BPM na milisekundy",
+        description:
+          "Przelicz BPM na czasy opóźnienia w milisekundach. Sprawdź nuty proste, punktowane i triole od całej nuty do 1/64 oraz skopiuj wartość do efektu lub wtyczki delay.",
+      },
+      pt: {
+        name: "Calculadora de BPM para milissegundos",
+        description:
+          "Converta BPM em tempos de delay em milissegundos. Consulte notas simples, pontuadas e tercinas da semibreve a 1/64 e copie um valor para seu pedal ou plug-in de delay.",
+      },
+      ru: {
+        name: "Калькулятор BPM в миллисекунды",
+        description:
+          "Переводите BPM во время задержки в миллисекундах. Смотрите обычные ноты, ноты с точкой и триоли от целой до 1/64 и копируйте значение для педали или плагина delay.",
+      },
+      sv: {
+        name: "BPM till millisekunder",
+        description:
+          "Omvandla BPM till delaytider i millisekunder. Se raka, punkterade och triolnoter från helnot till 1/64 och kopiera ett värde till din delaypedal eller ditt insticksprogram.",
+      },
+      th: {
+        name: "เครื่องคำนวณ BPM เป็นมิลลิวินาที",
+        description:
+          "แปลง BPM เป็นเวลา delay หน่วยมิลลิวินาที ดูค่าโน้ตปกติ โน้ตประจุด และโน้ตสามพยางค์ตั้งแต่โน้ตตัวกลมถึง 1/64 แล้วคัดลอกไปใช้กับแป้นหรือปลั๊กอิน",
+      },
+      tr: {
+        name: "BPM’den Milisaniyeye Hesaplayıcı",
+        description:
+          "BPM değerini milisaniye cinsinden delay sürelerine dönüştürün. Tam notadan 1/64’e kadar düz, noktalı ve üçlemeli notaları inceleyip delay pedalı veya eklentisi için değer kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính BPM sang mili giây",
+        description:
+          "Chuyển BPM sang thời gian delay bằng mili giây. Tra nốt thường, nốt chấm dôi và bộ ba từ nốt tròn đến nốt 1/64 rồi sao chép giá trị cho pedal hoặc plug-in.",
+      },
+      "zh-CN": {
+        name: "BPM 转毫秒计算器",
+        description:
+          "将 BPM 转换为毫秒延迟时间。查询全音符到六十四分音符的普通、附点和三连音时值，并复制到延迟踏板或插件。",
+      },
+      "zh-TW": {
+        name: "BPM 轉毫秒計算機",
+        description:
+          "將 BPM 轉換為毫秒延遲時間。查詢全音符到六十四分音符的普通、附點和三連音時值，並複製到延遲踏板或外掛程式。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["bpm-detector", "metronome", "drum-machine"],
   },
   "bpmn-editor": {
     slug: "bpmn-editor",

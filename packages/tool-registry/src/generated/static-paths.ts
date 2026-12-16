@@ -8742,6 +8742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bpm-to-ms-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "de",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "en",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "es",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "he",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "id",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "it",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "no",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "th",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bpm-to-ms-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bpmn-editor",
     language: "ar",
   },

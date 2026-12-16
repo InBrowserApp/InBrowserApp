@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Ćwierćnuta",
+  "note": "Nuta",
+  "straight": "Prosta",
+  "dotted": "Z kropką",
+  "triplet": "Triola",
+  "hint": "Wybierz czas, aby skopiować liczbę milisekund.",
+  "invalid": "Wpisz tempo od 1 do 999 BPM.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

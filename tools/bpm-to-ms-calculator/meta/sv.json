@@ -1,0 +1,4 @@
+{
+  "name": "BPM till millisekunder",
+  "description": "Omvandla BPM till delaytider i millisekunder. Se raka, punkterade och triolnoter från helnot till 1/64 och kopiera ett värde till din delaypedal eller ditt insticksprogram."
+}

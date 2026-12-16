@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Fjerdedelsnote",
+  "note": "Note",
+  "straight": "Vanlig",
+  "dotted": "Punktert",
+  "triplet": "Triol",
+  "hint": "Velg en tid for å kopiere tallet i millisekunder.",
+  "invalid": "Skriv inn et tempo fra 1 til 999 BPM.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
