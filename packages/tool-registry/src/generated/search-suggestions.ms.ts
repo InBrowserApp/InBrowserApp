@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
+    category: "games",
+    name: "Ujian Masa Tindak Balas",
+    slug: "reaction-time-test",
+  },
+  {
     category: "device",
     name: "Ujian Kadar Segar Semula Skrin",
     slug: "refresh-rate-test",

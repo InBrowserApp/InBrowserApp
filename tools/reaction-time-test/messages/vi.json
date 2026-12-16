@@ -1,0 +1,16 @@
+{
+  "start": "Bắt đầu kiểm tra",
+  "instruction": "Nhấp, chạm hoặc nhấn Space khi tia sét xuất hiện.",
+  "wait": "Chờ tia sét…",
+  "go": "Ngay bây giờ!",
+  "early": "Quá sớm",
+  "paused": "Lần thử bị gián đoạn",
+  "retry": "Thử lại",
+  "next": "Lần tiếp theo",
+  "again": "Bắt đầu lượt mới",
+  "trials": "Lần thử",
+  "median": "Trung vị",
+  "best": "Nhanh nhất",
+  "reset": "Đặt lại",
+  "unit": "ms"
+}

@@ -1,0 +1,16 @@
+{
+  "start": "Mulai tes",
+  "instruction": "Klik, ketuk, atau tekan Space saat ikon petir muncul.",
+  "wait": "Tunggu ikon petir…",
+  "go": "Sekarang!",
+  "early": "Terlalu cepat",
+  "paused": "Percobaan terhenti",
+  "retry": "Coba lagi",
+  "next": "Percobaan berikutnya",
+  "again": "Mulai set baru",
+  "trials": "Percobaan",
+  "median": "Median",
+  "best": "Tercepat",
+  "reset": "Reset",
+  "unit": "ms"
+}

@@ -1,0 +1,16 @@
+{
+  "start": "Test starten",
+  "instruction": "Klicke, tippe oder drücke die Leertaste, sobald der Blitz erscheint.",
+  "wait": "Warte auf den Blitz …",
+  "go": "Jetzt!",
+  "early": "Zu früh",
+  "paused": "Versuch unterbrochen",
+  "retry": "Erneut versuchen",
+  "next": "Nächster Versuch",
+  "again": "Neue Serie starten",
+  "trials": "Versuche",
+  "median": "Median",
+  "best": "Bestzeit",
+  "reset": "Zurücksetzen",
+  "unit": "ms"
+}

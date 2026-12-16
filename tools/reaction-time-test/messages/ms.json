@@ -1,0 +1,16 @@
+{
+  "start": "Mulakan ujian",
+  "instruction": "Klik, ketik atau tekan Space apabila ikon kilat muncul.",
+  "wait": "Tunggu ikon kilat…",
+  "go": "Sekarang!",
+  "early": "Terlalu awal",
+  "paused": "Percubaan terganggu",
+  "retry": "Cuba lagi",
+  "next": "Percubaan seterusnya",
+  "again": "Mulakan set baharu",
+  "trials": "Percubaan",
+  "median": "Median",
+  "best": "Terpantas",
+  "reset": "Set semula",
+  "unit": "ms"
+}

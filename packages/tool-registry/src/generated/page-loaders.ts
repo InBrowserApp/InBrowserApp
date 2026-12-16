@@ -835,6 +835,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rar-to-zip-converter": () => import("@tool/rar-to-zip-converter/page"),
   "ray-optics-simulator": () => import("@tool/ray-optics-simulator/page"),
   "rc-rlc-bode-plot": () => import("@tool/rc-rlc-bode-plot/page"),
+  "reaction-time-test": () => import("@tool/reaction-time-test/page"),
   "refresh-rate-test": () => import("@tool/refresh-rate-test/page"),
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),

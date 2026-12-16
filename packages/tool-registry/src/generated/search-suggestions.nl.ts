@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
+    category: "games",
+    name: "Reactietijdtest",
+    slug: "reaction-time-test",
+  },
+  {
     category: "device",
     name: "Vernieuwingsfrequentie meten",
     slug: "refresh-rate-test",

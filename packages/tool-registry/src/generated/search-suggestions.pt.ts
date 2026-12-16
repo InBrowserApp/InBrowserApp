@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
+    category: "games",
+    name: "Teste de tempo de reação",
+    slug: "reaction-time-test",
+  },
+  {
     category: "device",
     name: "Teste da taxa de atualização do ecrã",
     slug: "refresh-rate-test",

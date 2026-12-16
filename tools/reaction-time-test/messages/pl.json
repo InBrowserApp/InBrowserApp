@@ -1,0 +1,16 @@
+{
+  "start": "Rozpocznij test",
+  "instruction": "Kliknij, dotknij lub naciśnij spację, gdy pojawi się błyskawica.",
+  "wait": "Czekaj na błyskawicę…",
+  "go": "Teraz!",
+  "early": "Za wcześnie",
+  "paused": "Próba przerwana",
+  "retry": "Spróbuj ponownie",
+  "next": "Następna próba",
+  "again": "Rozpocznij nową serię",
+  "trials": "Próby",
+  "median": "Mediana",
+  "best": "Najszybszy",
+  "reset": "Zeruj",
+  "unit": "ms"
+}

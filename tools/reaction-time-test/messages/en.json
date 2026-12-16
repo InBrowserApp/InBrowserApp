@@ -1,0 +1,16 @@
+{
+  "start": "Start test",
+  "instruction": "Click, tap or press Space when the lightning bolt appears.",
+  "wait": "Wait for the bolt…",
+  "go": "Now!",
+  "early": "Too soon",
+  "paused": "Trial interrupted",
+  "retry": "Try again",
+  "next": "Next trial",
+  "again": "Start a new set",
+  "trials": "Trials",
+  "median": "Median",
+  "best": "Fastest",
+  "reset": "Reset",
+  "unit": "ms"
+}

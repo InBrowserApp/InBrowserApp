@@ -1,0 +1,4 @@
+{
+  "name": "Reaksjonstidstest",
+  "description": "Test den visuelle reaksjonstiden din i millisekunder. Klikk, trykk eller trykk mellomrom når lynsymbolet vises. Se medianen og raskeste tid etter fem forsøk."
+}

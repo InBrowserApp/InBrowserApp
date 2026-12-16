@@ -1,0 +1,16 @@
+{
+  "start": "Inizia il test",
+  "instruction": "Fai clic, tocca o premi Spazio quando appare il fulmine.",
+  "wait": "Aspetta il fulmine…",
+  "go": "Ora!",
+  "early": "Troppo presto",
+  "paused": "Prova interrotta",
+  "retry": "Riprova",
+  "next": "Prova successiva",
+  "again": "Inizia una nuova serie",
+  "trials": "Prove",
+  "median": "Mediana",
+  "best": "Più veloce",
+  "reset": "Reimposta",
+  "unit": "ms"
+}

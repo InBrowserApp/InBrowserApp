@@ -87090,6 +87090,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "reaction-time-test",
+    category: "games",
+    icon: "zap",
+    tags: [
+      "reaction time",
+      "reaction speed",
+      "reflex test",
+      "response time",
+      "visual reaction",
+      "milliseconds",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار وقت رد الفعل",
+        description:
+          "اختبر وقت رد فعلك البصري بالملي ثانية. انقر أو المس الشاشة أو اضغط Space عند ظهور رمز البرق. اعرض الوسيط وأسرع وقت خلال خمس محاولات.",
+      },
+      de: {
+        name: "Reaktionszeit-Test",
+        description:
+          "Teste deine visuelle Reaktionszeit in Millisekunden. Klicke, tippe oder drücke die Leertaste, sobald der Blitz erscheint. Sieh Median und Bestzeit aus fünf Versuchen.",
+      },
+      en: {
+        name: "Reaction Time Test",
+        description:
+          "Test your visual reaction time in milliseconds. Click, tap or press Space when the lightning bolt appears. See your median and fastest time over five trials.",
+      },
+      es: {
+        name: "Test de tiempo de reacción",
+        description:
+          "Pon a prueba tu tiempo de reacción visual en milisegundos. Haz clic, toca o pulsa Espacio cuando aparezca el rayo. Consulta la mediana y el mejor tiempo de cinco intentos.",
+      },
+      fr: {
+        name: "Test de temps de réaction",
+        description:
+          "Testez votre temps de réaction visuelle en millisecondes. Cliquez, touchez ou appuyez sur Espace lorsque l’éclair apparaît. Découvrez votre médiane et votre meilleur temps sur cinq essais.",
+      },
+      he: {
+        name: "מבחן זמן תגובה",
+        description:
+          "בדקו זמן תגובה חזותית באלפיות השנייה. לחצו, הקישו או לחצו על Space כשהברק מופיע. ראו את החציון והזמן המהיר ביותר בחמישה ניסיונות.",
+      },
+      hi: {
+        name: "रिएक्शन टाइम टेस्ट",
+        description:
+          "मिलीसेकंड में दृश्य प्रतिक्रिया समय जाँचें। बिजली का चिह्न दिखने पर क्लिक, टैप या Space दबाएँ। पाँच प्रयासों का माध्यक और सबसे तेज़ समय देखें।",
+      },
+      id: {
+        name: "Tes Waktu Reaksi",
+        description:
+          "Uji waktu reaksi visual dalam milidetik. Klik, ketuk, atau tekan Space saat ikon petir muncul. Lihat median dan waktu tercepat dari lima percobaan.",
+      },
+      it: {
+        name: "Test dei tempi di reazione",
+        description:
+          "Misura il tuo tempo di reazione visiva in millisecondi. Fai clic, tocca o premi Spazio quando appare il fulmine. Visualizza la mediana e il tempo migliore su cinque prove.",
+      },
+      ja: {
+        name: "反応速度テスト",
+        description:
+          "視覚への反応時間をミリ秒で測定します。稲妻が表示されたらクリック、タップ、またはスペースキーを押します。5回の測定後に中央値と最速時間を確認できます。",
+      },
+      ko: {
+        name: "반응 속도 테스트",
+        description:
+          "시각 반응 시간을 밀리초로 측정하세요. 번개가 나타나면 클릭하거나 터치하거나 스페이스바를 누르세요. 다섯 번 측정한 뒤 중앙값과 가장 빠른 시간을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Ujian Masa Tindak Balas",
+        description:
+          "Uji masa tindak balas visual dalam milisaat. Klik, ketik atau tekan Space apabila ikon kilat muncul. Lihat median dan masa terpantas bagi lima percubaan.",
+      },
+      nl: {
+        name: "Reactietijdtest",
+        description:
+          "Test je visuele reactietijd in milliseconden. Klik, tik of druk op de spatiebalk zodra de bliksemschicht verschijnt. Bekijk je mediaan en snelste tijd over vijf pogingen.",
+      },
+      no: {
+        name: "Reaksjonstidstest",
+        description:
+          "Test den visuelle reaksjonstiden din i millisekunder. Klikk, trykk eller trykk mellomrom når lynsymbolet vises. Se medianen og raskeste tid etter fem forsøk.",
+      },
+      pl: {
+        name: "Test czasu reakcji",
+        description:
+          "Sprawdź czas reakcji wzrokowej w milisekundach. Kliknij, dotknij lub naciśnij spację, gdy pojawi się błyskawica. Zobacz medianę i najlepszy czas z pięciu prób.",
+      },
+      pt: {
+        name: "Teste de tempo de reação",
+        description:
+          "Teste seu tempo de reação visual em milissegundos. Clique, toque ou pressione Espaço quando o raio aparecer. Veja a mediana e o tempo mais rápido em cinco tentativas.",
+      },
+      ru: {
+        name: "Тест скорости реакции",
+        description:
+          "Проверьте время зрительной реакции в миллисекундах. Щёлкните, коснитесь экрана или нажмите пробел при появлении молнии. Посмотрите медиану и лучшее время пяти попыток.",
+      },
+      sv: {
+        name: "Reaktionstidstest",
+        description:
+          "Testa din visuella reaktionstid i millisekunder. Klicka, tryck eller tryck på mellanslag när blixtsymbolen visas. Se medianen och snabbaste tiden efter fem försök.",
+      },
+      th: {
+        name: "แบบทดสอบเวลาตอบสนอง",
+        description:
+          "ทดสอบเวลาตอบสนองต่อภาพเป็นมิลลิวินาที คลิก แตะ หรือกด Space เมื่อสายฟ้าปรากฏ แล้วดูมัธยฐานและเวลาที่เร็วที่สุดจากห้าครั้ง",
+      },
+      tr: {
+        name: "Tepki Süresi Testi",
+        description:
+          "Görsel tepki sürenizi milisaniye cinsinden test edin. Şimşek göründüğünde tıklayın, dokunun veya Boşluk tuşuna basın. Beş denemenin medyan ve en hızlı süresini görün.",
+      },
+      vi: {
+        name: "Kiểm tra thời gian phản xạ",
+        description:
+          "Kiểm tra thời gian phản ứng với tín hiệu hình ảnh tính bằng mili giây. Nhấp, chạm hoặc nhấn Space khi tia sét xuất hiện. Xem trung vị và thời gian nhanh nhất sau năm lần thử.",
+      },
+      "zh-CN": {
+        name: "反应速度测试",
+        description:
+          "以毫秒测试视觉反应时间。闪电出现时点击、轻触或按空格键，完成五次测试后查看中位数和最快时间。",
+      },
+      "zh-TW": {
+        name: "反應速度測試",
+        description:
+          "以毫秒測試視覺反應時間。閃電出現時點擊、輕觸或按空白鍵，完成五次測試後查看中位數和最快時間。",
+      },
+    },
+  },
+  {
     slug: "refresh-rate-test",
     category: "device",
     icon: "activity",
