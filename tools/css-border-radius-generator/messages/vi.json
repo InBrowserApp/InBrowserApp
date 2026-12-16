@@ -1,0 +1,21 @@
+{
+  "presets": "Mẫu có sẵn",
+  "rounded": "Bo góc",
+  "pill": "Viên thuốc",
+  "opposite": "Góc đối diện",
+  "blob": "Hình tự do",
+  "unit": "Đơn vị",
+  "linked": "Liên kết các góc",
+  "separate": "Tách bán kính ngang và dọc",
+  "horizontal": "Ngang",
+  "vertical": "Dọc",
+  "all": "Tất cả góc",
+  "tl": "Trên trái",
+  "tr": "Trên phải",
+  "br": "Dưới phải",
+  "bl": "Dưới trái",
+  "preview": "Xem trước hình",
+  "copy": "Sao chép CSS",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

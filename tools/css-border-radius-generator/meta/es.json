@@ -1,0 +1,4 @@
+{
+  "name": "Generador CSS de bordes redondeados",
+  "description": "Previsualiza esquinas redondeadas, botones tipo píldora y formas asimétricas. Ajusta cada esquina en píxeles o porcentajes y copia la declaración CSS border-radius."
+}

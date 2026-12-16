@@ -1,0 +1,21 @@
+{
+  "presets": "プリセット",
+  "rounded": "角丸",
+  "pill": "ピル型",
+  "opposite": "対角",
+  "blob": "有機的な形",
+  "unit": "単位",
+  "linked": "すべての角を連動",
+  "separate": "水平・垂直の半径を分ける",
+  "horizontal": "水平",
+  "vertical": "垂直",
+  "all": "すべての角",
+  "tl": "左上",
+  "tr": "右上",
+  "br": "右下",
+  "bl": "左下",
+  "preview": "形のプレビュー",
+  "copy": "CSSをコピー",
+  "copied": "コピーしました",
+  "failed": "コピーできませんでした"
+}

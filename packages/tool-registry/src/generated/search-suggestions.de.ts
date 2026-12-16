@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS-Rahmenradius-Generator",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "CSS-Box-Shadow-Generator",
     slug: "css-box-shadow-generator",
   },

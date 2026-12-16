@@ -1,0 +1,21 @@
+{
+  "presets": "Préréglages",
+  "rounded": "Arrondi",
+  "pill": "Pilule",
+  "opposite": "Coins opposés",
+  "blob": "Forme organique",
+  "unit": "Unité",
+  "linked": "Lier les coins",
+  "separate": "Séparer les rayons horizontal et vertical",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "all": "Tous les coins",
+  "tl": "Haut gauche",
+  "tr": "Haut droite",
+  "br": "Bas droite",
+  "bl": "Bas gauche",
+  "preview": "Aperçu de la forme",
+  "copy": "Copier le CSS",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

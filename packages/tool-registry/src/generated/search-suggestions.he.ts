@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל פינות מעוגלות ב־CSS",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "מחולל Box Shadow של CSS",
     slug: "css-box-shadow-generator",
   },

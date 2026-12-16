@@ -1,0 +1,21 @@
+{
+  "presets": "Ustawienia wstępne",
+  "rounded": "Zaokrąglony",
+  "pill": "Pigułka",
+  "opposite": "Przeciwległe rogi",
+  "blob": "Organiczny kształt",
+  "unit": "Jednostka",
+  "linked": "Połącz wszystkie rogi",
+  "separate": "Oddziel promienie poziome i pionowe",
+  "horizontal": "Poziomo",
+  "vertical": "Pionowo",
+  "all": "Wszystkie rogi",
+  "tl": "Lewy górny",
+  "tr": "Prawy górny",
+  "br": "Prawy dolny",
+  "bl": "Lewy dolny",
+  "preview": "Podgląd kształtu",
+  "copy": "Kopiuj CSS",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

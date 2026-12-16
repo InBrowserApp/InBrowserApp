@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد استدارة زوايا CSS",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "مولد ظل الصندوق CSS",
     slug: "css-box-shadow-generator",
   },

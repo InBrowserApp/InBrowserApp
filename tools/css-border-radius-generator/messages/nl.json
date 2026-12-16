@@ -1,0 +1,21 @@
+{
+  "presets": "Voorinstellingen",
+  "rounded": "Afgerond",
+  "pill": "Pilvorm",
+  "opposite": "Tegenoverliggende hoeken",
+  "blob": "Organische vorm",
+  "unit": "Eenheid",
+  "linked": "Alle hoeken koppelen",
+  "separate": "Horizontale en verticale stralen scheiden",
+  "horizontal": "Horizontaal",
+  "vertical": "Verticaal",
+  "all": "Alle hoeken",
+  "tl": "Linksboven",
+  "tr": "Rechtsboven",
+  "br": "Rechtsonder",
+  "bl": "Linksonder",
+  "preview": "Vormvoorbeeld",
+  "copy": "CSS kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

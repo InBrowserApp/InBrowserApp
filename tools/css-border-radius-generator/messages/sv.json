@@ -1,0 +1,21 @@
+{
+  "presets": "Förinställningar",
+  "rounded": "Rundad",
+  "pill": "Pillerform",
+  "opposite": "Motsatta hörn",
+  "blob": "Organisk form",
+  "unit": "Enhet",
+  "linked": "Koppla alla hörn",
+  "separate": "Separera vågräta och lodräta radier",
+  "horizontal": "Vågrätt",
+  "vertical": "Lodrätt",
+  "all": "Alla hörn",
+  "tl": "Övre vänster",
+  "tr": "Övre höger",
+  "br": "Nedre höger",
+  "bl": "Nedre vänster",
+  "preview": "Förhandsvisning av form",
+  "copy": "Kopiera CSS",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 둥근 모서리 생성기",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "CSS 박스 섀도 생성기",
     slug: "css-box-shadow-generator",
   },

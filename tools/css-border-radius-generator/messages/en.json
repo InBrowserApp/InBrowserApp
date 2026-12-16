@@ -1,0 +1,21 @@
+{
+  "presets": "Presets",
+  "rounded": "Rounded",
+  "pill": "Pill",
+  "opposite": "Opposite corners",
+  "blob": "Organic shape",
+  "unit": "Unit",
+  "linked": "Link all corners",
+  "separate": "Separate horizontal and vertical radii",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "all": "All corners",
+  "tl": "Top left",
+  "tr": "Top right",
+  "br": "Bottom right",
+  "bl": "Bottom left",
+  "preview": "Shape preview",
+  "copy": "Copy CSS",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generador CSS de bordes redondeados",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "Generador de Sombras CSS",
     slug: "css-box-shadow-generator",
   },

@@ -1,0 +1,21 @@
+{
+  "presets": "사전 설정",
+  "rounded": "둥근 모서리",
+  "pill": "알약형",
+  "opposite": "대각 모서리",
+  "blob": "유기적인 모양",
+  "unit": "단위",
+  "linked": "모든 모서리 연결",
+  "separate": "가로·세로 반지름 분리",
+  "horizontal": "가로",
+  "vertical": "세로",
+  "all": "모든 모서리",
+  "tl": "왼쪽 위",
+  "tr": "오른쪽 위",
+  "br": "오른쪽 아래",
+  "bl": "왼쪽 아래",
+  "preview": "모양 미리보기",
+  "copy": "CSS 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

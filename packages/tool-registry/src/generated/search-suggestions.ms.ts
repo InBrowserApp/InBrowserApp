@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Jejari Sempadan CSS",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Box Shadow CSS",
     slug: "css-box-shadow-generator",
   },

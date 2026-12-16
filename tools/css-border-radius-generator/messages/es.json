@@ -1,0 +1,21 @@
+{
+  "presets": "Preajustes",
+  "rounded": "Redondeado",
+  "pill": "Píldora",
+  "opposite": "Esquinas opuestas",
+  "blob": "Forma orgánica",
+  "unit": "Unidad",
+  "linked": "Vincular esquinas",
+  "separate": "Separar radios horizontal y vertical",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "all": "Todas las esquinas",
+  "tl": "Superior izquierda",
+  "tr": "Superior derecha",
+  "br": "Inferior derecha",
+  "bl": "Inferior izquierda",
+  "preview": "Vista previa de la forma",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

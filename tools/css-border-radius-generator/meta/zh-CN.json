@@ -1,0 +1,4 @@
+{
+  "name": "CSS 圆角生成器",
+  "description": "预览圆角、胶囊按钮和不对称形状。以像素或百分比调整每个角，然后复制 CSS border-radius 声明。"
+}

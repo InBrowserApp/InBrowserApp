@@ -1,0 +1,21 @@
+{
+  "presets": "Vorlagen",
+  "rounded": "Abgerundet",
+  "pill": "Pillenform",
+  "opposite": "Gegenüberliegende Ecken",
+  "blob": "Organische Form",
+  "unit": "Einheit",
+  "linked": "Alle Ecken verknüpfen",
+  "separate": "Horizontale und vertikale Radien trennen",
+  "horizontal": "Horizontal",
+  "vertical": "Vertikal",
+  "all": "Alle Ecken",
+  "tl": "Oben links",
+  "tr": "Oben rechts",
+  "br": "Unten rechts",
+  "bl": "Unten links",
+  "preview": "Formvorschau",
+  "copy": "CSS kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
