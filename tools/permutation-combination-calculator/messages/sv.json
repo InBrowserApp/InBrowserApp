@@ -1,0 +1,17 @@
+{
+  "n": "Tillgängliga objekt (n)",
+  "r": "Objekt att välja (r)",
+  "repeat": "Tillåt återläggning",
+  "hint": "Ange heltal från 0 till 1000.",
+  "invalid": "Använd ett heltal från 0 till 1000.",
+  "tooMany": "Välj högst n objekt eller tillåt återläggning.",
+  "empty": "Ange minst 1 för n för att välja objekt.",
+  "combinations": "Kombinationer",
+  "unordered": "Ordningen saknar betydelse",
+  "permutations": "Permutationer",
+  "ordered": "Ordningen spelar roll",
+  "copyC": "Kopiera antal kombinationer",
+  "copyP": "Kopiera antal permutationer",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

@@ -1,0 +1,17 @@
+{
+  "n": "Số phần tử có sẵn (n)",
+  "r": "Số phần tử cần chọn (r)",
+  "repeat": "Cho phép lặp",
+  "hint": "Nhập số nguyên từ 0 đến 1000.",
+  "invalid": "Nhập số nguyên từ 0 đến 1000.",
+  "tooMany": "Chọn tối đa n phần tử hoặc cho phép lặp.",
+  "empty": "Để chọn phần tử, đặt n ít nhất bằng 1.",
+  "combinations": "Tổ hợp",
+  "unordered": "Không xét thứ tự",
+  "permutations": "Chỉnh hợp",
+  "ordered": "Có xét thứ tự",
+  "copyC": "Sao chép số tổ hợp",
+  "copyP": "Sao chép số chỉnh hợp",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

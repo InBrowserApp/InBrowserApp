@@ -1,0 +1,17 @@
+{
+  "n": "Tilgjengelige elementer (n)",
+  "r": "Elementer som velges (r)",
+  "repeat": "Tillat tilbakelegging",
+  "hint": "Skriv inn heltall fra 0 til 1000.",
+  "invalid": "Bruk et heltall fra 0 til 1000.",
+  "tooMany": "Velg høyst n elementer eller tillat tilbakelegging.",
+  "empty": "Sett n til minst 1 for å velge elementer.",
+  "combinations": "Kombinasjoner",
+  "unordered": "Rekkefølgen er uviktig",
+  "permutations": "Permutasjoner",
+  "ordered": "Rekkefølgen er viktig",
+  "copyC": "Kopier antall kombinasjoner",
+  "copyP": "Kopier antall permutasjoner",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

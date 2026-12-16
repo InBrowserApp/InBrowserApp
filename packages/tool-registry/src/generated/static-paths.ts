@@ -58330,6 +58330,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "permutation-combination-calculator",
+    language: "ar",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "de",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "en",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "es",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "fr",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "he",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "hi",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "id",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "it",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "ja",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "ko",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "ms",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "nl",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "no",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "pl",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "pt",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "ru",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "sv",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "th",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "tr",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "vi",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "permutation-combination-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pgp-key-generator",
     language: "ar",
   },

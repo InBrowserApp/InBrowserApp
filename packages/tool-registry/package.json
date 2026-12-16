@@ -641,6 +641,7 @@
     "@tool/percentage-calculator": "workspace:*",
     "@tool/percentage-change-calculator": "workspace:*",
     "@tool/periodic-table": "workspace:*",
+    "@tool/permutation-combination-calculator": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",

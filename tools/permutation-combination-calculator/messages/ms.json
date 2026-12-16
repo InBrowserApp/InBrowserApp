@@ -1,0 +1,17 @@
+{
+  "n": "Item tersedia (n)",
+  "r": "Item dipilih (r)",
+  "repeat": "Benarkan pengulangan",
+  "hint": "Masukkan nombor bulat dari 0 hingga 1000.",
+  "invalid": "Gunakan nombor bulat dari 0 hingga 1000.",
+  "tooMany": "Pilih paling banyak n item atau benarkan pengulangan.",
+  "empty": "Untuk memilih item, tetapkan n sekurang-kurangnya 1.",
+  "combinations": "Gabungan",
+  "unordered": "Susunan tidak penting",
+  "permutations": "Pilih atur",
+  "ordered": "Susunan penting",
+  "copyC": "Salin bilangan gabungan",
+  "copyP": "Salin bilangan pilih atur",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

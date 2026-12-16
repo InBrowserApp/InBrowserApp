@@ -1,0 +1,17 @@
+{
+  "n": "可選項目數（n）",
+  "r": "選取項目數（r）",
+  "repeat": "允許重複",
+  "hint": "請輸入 0 到 1000 的整數。",
+  "invalid": "請輸入 0 到 1000 的整數。",
+  "tooMany": "最多選擇 n 項，或勾選「允許重複」。",
+  "empty": "要選取項目，n 至少為 1。",
+  "combinations": "組合",
+  "unordered": "不考慮順序",
+  "permutations": "排列",
+  "ordered": "考慮順序",
+  "copyC": "複製組合數",
+  "copyP": "複製排列數",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

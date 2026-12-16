@@ -3173,6 +3173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "periodic-table",
   },
   {
+    category: "math",
+    name: "排列组合计算器",
+    slug: "permutation-combination-calculator",
+  },
+  {
     category: "network",
     name: "PGP 密钥生成器",
     slug: "pgp-key-generator",

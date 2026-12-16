@@ -1,0 +1,17 @@
+{
+  "n": "Beschikbare items (n)",
+  "r": "Te kiezen items (r)",
+  "repeat": "Herhaling toestaan",
+  "hint": "Voer gehele getallen van 0 tot 1000 in.",
+  "invalid": "Gebruik een geheel getal van 0 tot 1000.",
+  "tooMany": "Kies maximaal n items of sta herhaling toe.",
+  "empty": "Stel n op minstens 1 in om items te kiezen.",
+  "combinations": "Combinaties",
+  "unordered": "Volgorde maakt niet uit",
+  "permutations": "Variaties",
+  "ordered": "Volgorde maakt uit",
+  "copyC": "Aantal combinaties kopiëren",
+  "copyP": "Aantal variaties kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

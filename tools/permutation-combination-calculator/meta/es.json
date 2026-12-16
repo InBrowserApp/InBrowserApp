@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de variaciones y combinaciones",
+  "description": "Calcula variaciones ordenadas (nPr) y combinaciones (nCr) exactas con o sin repetición. Compara selecciones ordenadas y no ordenadas y copia los números completos."
+}

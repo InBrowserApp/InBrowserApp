@@ -1,0 +1,17 @@
+{
+  "n": "Dostępne elementy (n)",
+  "r": "Elementy do wyboru (r)",
+  "repeat": "Dopuść powtórzenia",
+  "hint": "Wpisz liczby całkowite od 0 do 1000.",
+  "invalid": "Użyj liczby całkowitej od 0 do 1000.",
+  "tooMany": "Wybierz najwyżej n elementów lub dopuść powtórzenia.",
+  "empty": "Aby wybrać elementy, ustaw n na co najmniej 1.",
+  "combinations": "Kombinacje",
+  "unordered": "Kolejność nie ma znaczenia",
+  "permutations": "Wariacje",
+  "ordered": "Kolejność ma znaczenie",
+  "copyC": "Kopiuj liczbę kombinacji",
+  "copyP": "Kopiuj liczbę wariacji",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

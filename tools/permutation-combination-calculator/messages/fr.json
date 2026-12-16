@@ -1,0 +1,17 @@
+{
+  "n": "Éléments disponibles (n)",
+  "r": "Éléments à choisir (r)",
+  "repeat": "Autoriser la répétition",
+  "hint": "Saisissez des entiers de 0 à 1000.",
+  "invalid": "Utilisez un entier de 0 à 1000.",
+  "tooMany": "Choisissez au plus n éléments ou autorisez la répétition.",
+  "empty": "Pour sélectionner des éléments, donnez à n une valeur d’au moins 1.",
+  "combinations": "Combinaisons",
+  "unordered": "L’ordre ne compte pas",
+  "permutations": "Arrangements",
+  "ordered": "L’ordre compte",
+  "copyC": "Copier le nombre de combinaisons",
+  "copyP": "Copier le nombre d’arrangements",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,17 @@
+{
+  "n": "可选项目数（n）",
+  "r": "选取项目数（r）",
+  "repeat": "允许重复",
+  "hint": "请输入 0 到 1000 的整数。",
+  "invalid": "请输入 0 到 1000 的整数。",
+  "tooMany": "最多选择 n 项，或勾选“允许重复”。",
+  "empty": "要选取项目，n 至少为 1。",
+  "combinations": "组合",
+  "unordered": "不考虑顺序",
+  "permutations": "排列",
+  "ordered": "考虑顺序",
+  "copyC": "复制组合数",
+  "copyP": "复制排列数",
+  "copied": "已复制",
+  "failed": "复制失败"
+}
