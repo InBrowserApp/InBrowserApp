@@ -62,7 +62,7 @@ export default function GraphPaperGenerator({
         disabled={status === "loading" || busy}
         className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
       >
-        {(["paper", "style", "spacing", "color"] as const).map((key) => (
+        {(Object.keys(options) as (keyof Settings)[]).map((key) => (
           <div key={key} className="grid min-w-0 gap-2">
             <Label htmlFor={id + key}>{m[key]}</Label>
             <select

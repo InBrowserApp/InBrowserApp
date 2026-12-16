@@ -32,11 +32,20 @@ test("starts heavy rules at the top left and repeats them every five cells", () 
   expect(lines[5]!.x1 - lines[0]!.x1).toBe(25)
   expect(lines[xs.length + 5]!.y1 - lines[xs.length]!.y1).toBe(25)
 })
-test("writes a single page PDF at physical dimensions with no text", async () => {
-  const data = await createPaper(layout(defaults), "Graph paper")
-  const pdf = await PDFDocument.load(data)
-  expect(pdf.getPageCount()).toBe(1)
-  expect(pdf.getTitle()).toBe("Graph paper")
-  expect(pdf.getPage(0).getWidth()).toBeCloseTo((210 * 72) / 25.4)
-  expect(pdf.getPage(0).getHeight()).toBeCloseTo((297 * 72) / 25.4)
-})
+test.each([
+  ["a4", (210 * 72) / 25.4, (297 * 72) / 25.4],
+  ["letter", 612, 792],
+] as const)(
+  "writes a single %s page at physical dimensions",
+  async (paper, width, height) => {
+    const data = await createPaper(
+      layout({ ...defaults, paper }),
+      "Graph paper"
+    )
+    const pdf = await PDFDocument.load(data)
+    expect(pdf.getPageCount()).toBe(1)
+    expect(pdf.getTitle()).toBe("Graph paper")
+    expect(pdf.getPage(0).getWidth()).toBeCloseTo(width)
+    expect(pdf.getPage(0).getHeight()).toBeCloseTo(height)
+  }
+)
