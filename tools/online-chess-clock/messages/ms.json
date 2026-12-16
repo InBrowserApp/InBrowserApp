@@ -1,0 +1,19 @@
+{
+  "board": "Jam catur",
+  "white": "Putih",
+  "black": "Hitam",
+  "start": "Mulakan jam Putih",
+  "pause": "Jeda",
+  "resume": "Sambung",
+  "reset": "Tetapkan semula",
+  "open": "Skrin penuh",
+  "close": "Keluar daripada skrin penuh",
+  "minutes": "Minit setiap pemain",
+  "increment": "Saat tambahan setiap langkah",
+  "invalid": "Masukkan nombor bulat antara 1 hingga 180 minit dan 0 hingga 60 saat tambahan bagi setiap langkah.",
+  "active": "Giliran anda",
+  "move": "Tamatkan giliran",
+  "paused": "Dijeda",
+  "expired": "Masa tamat",
+  "hint": "Mulakan jam, kemudian ketik masa anda selepas setiap langkah. Jeda permainan sebelum menetapkan semula jam."
+}

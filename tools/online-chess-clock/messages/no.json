@@ -1,0 +1,19 @@
+{
+  "board": "Sjakkur",
+  "white": "Hvit",
+  "black": "Svart",
+  "start": "Start hvits klokke",
+  "pause": "Pause",
+  "resume": "Fortsett",
+  "reset": "Nullstill",
+  "open": "Fullskjerm",
+  "close": "Avslutt fullskjerm",
+  "minutes": "Minutter per spiller",
+  "increment": "Tillegg i sekunder per trekk",
+  "invalid": "Oppgi hele tall fra 1 til 180 minutter og fra 0 til 60 sekunder i tillegg per trekk.",
+  "active": "Ditt trekk",
+  "move": "Avslutt trekket",
+  "paused": "På pause",
+  "expired": "Tiden er ute",
+  "hint": "Start klokken og trykk på din egen tid etter hvert trekk. Sett spillet på pause før du nullstiller."
+}

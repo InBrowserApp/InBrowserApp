@@ -1,0 +1,19 @@
+{
+  "board": "Reloj de ajedrez",
+  "white": "Blancas",
+  "black": "Negras",
+  "start": "Iniciar reloj de las blancas",
+  "pause": "Pausar",
+  "resume": "Reanudar",
+  "reset": "Reiniciar",
+  "open": "Pantalla completa",
+  "close": "Salir de pantalla completa",
+  "minutes": "Minutos por jugador",
+  "increment": "Segundos por jugada",
+  "invalid": "Usa números enteros de 1 a 180 para los minutos y de 0 a 60 para los segundos por jugada.",
+  "active": "Tu turno",
+  "move": "Pasar el turno",
+  "paused": "En pausa",
+  "expired": "Tiempo agotado",
+  "hint": "Pon en marcha el reloj y toca tu tiempo después de cada jugada. Pausa los relojes antes de reiniciarlos."
+}

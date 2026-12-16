@@ -54742,6 +54742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-chess-clock",
+    language: "ar",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "de",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "en",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "es",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "fr",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "he",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "hi",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "id",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "it",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "ja",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "ko",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "ms",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "nl",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "no",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "pl",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "pt",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "ru",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "sv",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "th",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "tr",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "vi",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-chess-clock",
+    language: "zh-TW",
+  },
+  {
     slug: "online-clock",
     language: "ar",
   },

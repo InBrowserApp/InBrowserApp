@@ -1,0 +1,19 @@
+{
+  "board": "Schackklocka",
+  "white": "Vit",
+  "black": "Svart",
+  "start": "Starta vits klocka",
+  "pause": "Pausa",
+  "resume": "Fortsätt",
+  "reset": "Återställ",
+  "open": "Helskärm",
+  "close": "Avsluta helskärm",
+  "minutes": "Minuter per spelare",
+  "increment": "Extra sekunder per drag",
+  "invalid": "Ange heltal mellan 1 och 180 för minuter och mellan 0 och 60 för extra sekunder per drag.",
+  "active": "Din tur",
+  "move": "Avsluta draget",
+  "paused": "Pausad",
+  "expired": "Tiden är ute",
+  "hint": "Starta klockan och tryck på din egen tid efter varje drag. Pausa innan du återställer."
+}

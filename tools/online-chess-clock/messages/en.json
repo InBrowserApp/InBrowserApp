@@ -1,0 +1,19 @@
+{
+  "board": "Chess clock",
+  "white": "White",
+  "black": "Black",
+  "start": "Start White’s clock",
+  "pause": "Pause",
+  "resume": "Resume",
+  "reset": "Reset",
+  "open": "Full screen",
+  "close": "Exit full screen",
+  "minutes": "Minutes per player",
+  "increment": "Seconds per move",
+  "invalid": "Enter 1–180 whole minutes and 0–60 whole seconds per move.",
+  "active": "Your turn",
+  "move": "End turn",
+  "paused": "Paused",
+  "expired": "Time is up",
+  "hint": "Start the clock, then tap your own time after each move. Pause before resetting."
+}

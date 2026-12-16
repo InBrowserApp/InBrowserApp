@@ -602,6 +602,7 @@
     "@tool/office-media-extractor": "workspace:*",
     "@tool/ofx-to-excel": "workspace:*",
     "@tool/ohms-law-calculator": "workspace:*",
+    "@tool/online-chess-clock": "workspace:*",
     "@tool/online-clock": "workspace:*",
     "@tool/online-notepad": "workspace:*",
     "@tool/online-piano": "workspace:*",

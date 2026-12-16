@@ -2978,6 +2978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "games",
+    name: "Çevrimiçi Satranç Saati",
+    slug: "online-chess-clock",
+  },
+  {
     category: "time",
     name: "Çevrimiçi Saat",
     slug: "online-clock",

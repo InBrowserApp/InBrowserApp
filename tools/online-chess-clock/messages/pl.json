@@ -1,0 +1,19 @@
+{
+  "board": "Zegar szachowy",
+  "white": "Białe",
+  "black": "Czarne",
+  "start": "Uruchom zegar białych",
+  "pause": "Pauza",
+  "resume": "Wznów",
+  "reset": "Resetuj",
+  "open": "Pełny ekran",
+  "close": "Wyjdź z pełnego ekranu",
+  "minutes": "Minuty na gracza",
+  "increment": "Dodatkowe sekundy na ruch",
+  "invalid": "Wpisz liczby całkowite od 1 do 180 dla minut i od 0 do 60 dla dodatkowych sekund na ruch.",
+  "active": "Twój ruch",
+  "move": "Zakończ ruch",
+  "paused": "Pauza",
+  "expired": "Czas minął",
+  "hint": "Uruchom zegar i po każdym ruchu dotknij swojego czasu. Przed zresetowaniem wstrzymaj grę."
+}

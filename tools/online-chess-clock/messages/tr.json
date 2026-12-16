@@ -1,0 +1,19 @@
+{
+  "board": "Satranç saati",
+  "white": "Beyaz",
+  "black": "Siyah",
+  "start": "Beyazın saatini başlat",
+  "pause": "Duraklat",
+  "resume": "Devam et",
+  "reset": "Sıfırla",
+  "open": "Tam ekran",
+  "close": "Tam ekrandan çık",
+  "minutes": "Oyuncu başına dakika",
+  "increment": "Hamle başına ek saniye",
+  "invalid": "Dakika için 1 ile 180, hamle başına ek saniye için 0 ile 60 arasında tam sayı girin.",
+  "active": "Sıra sizde",
+  "move": "Sırayı rakibe ver",
+  "paused": "Duraklatıldı",
+  "expired": "Süre doldu",
+  "hint": "Saati başlatın ve her hamleden sonra kendi sürenize dokunun. Sıfırlamadan önce saati duraklatın."
+}
