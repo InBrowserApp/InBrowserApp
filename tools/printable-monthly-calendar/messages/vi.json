@@ -1,0 +1,11 @@
+{
+  "month": "Tháng",
+  "year": "Năm",
+  "start": "Ngày đầu tuần",
+  "paper": "Khổ giấy",
+  "previous": "Tháng trước",
+  "next": "Tháng sau",
+  "today": "Tháng này",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Nhập năm từ 1 đến 9999."
+}

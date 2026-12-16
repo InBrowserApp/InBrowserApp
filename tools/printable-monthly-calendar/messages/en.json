@@ -1,0 +1,11 @@
+{
+  "month": "Month",
+  "year": "Year",
+  "start": "Week starts on",
+  "paper": "Paper size",
+  "previous": "Previous month",
+  "next": "Next month",
+  "today": "This month",
+  "print": "Print or save PDF",
+  "invalid": "Enter a year from 1 to 9999."
+}

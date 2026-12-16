@@ -3333,6 +3333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "time",
+    name: "Månadskalender att skriva ut",
+    slug: "printable-monthly-calendar",
+  },
+  {
     category: "pdf",
     name: "Skapa en testsida för skrivare",
     slug: "printer-test-page-generator",

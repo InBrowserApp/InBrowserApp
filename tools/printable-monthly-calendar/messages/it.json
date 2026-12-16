@@ -1,0 +1,11 @@
+{
+  "month": "Mese",
+  "year": "Anno",
+  "start": "Inizio settimana",
+  "paper": "Formato carta",
+  "previous": "Mese precedente",
+  "next": "Mese successivo",
+  "today": "Questo mese",
+  "print": "Stampa o salva PDF",
+  "invalid": "Inserisci un anno da 1 a 9999."
+}

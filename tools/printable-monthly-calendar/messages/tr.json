@@ -1,0 +1,11 @@
+{
+  "month": "Ay",
+  "year": "Yıl",
+  "start": "Hafta başlangıcı",
+  "paper": "Kâğıt boyutu",
+  "previous": "Önceki ay",
+  "next": "Sonraki ay",
+  "today": "Bu ay",
+  "print": "Yazdır veya PDF kaydet",
+  "invalid": "1 ile 9999 arasında bir yıl girin."
+}

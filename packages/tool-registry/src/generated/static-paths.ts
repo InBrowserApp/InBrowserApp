@@ -61274,6 +61274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-monthly-calendar",
+    language: "ar",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "de",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "en",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "es",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "fr",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "he",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "hi",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "id",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "it",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "ja",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "ko",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "ms",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "nl",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "no",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "pl",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "pt",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "ru",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "sv",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "th",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "tr",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "vi",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-monthly-calendar",
+    language: "zh-TW",
+  },
+  {
     slug: "printer-test-page-generator",
     language: "ar",
   },

@@ -1,0 +1,11 @@
+{
+  "month": "Maand",
+  "year": "Jaar",
+  "start": "Week begint op",
+  "paper": "Papierformaat",
+  "previous": "Vorige maand",
+  "next": "Volgende maand",
+  "today": "Deze maand",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Voer een jaar van 1 tot 9999 in."
+}

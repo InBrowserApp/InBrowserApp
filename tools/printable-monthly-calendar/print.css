@@ -1,0 +1,85 @@
+.monthly-sheet {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.monthly-sheet caption {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding-bottom: 0.75rem;
+}
+.monthly-sheet :is(th, td) {
+  border: 1px solid var(--border);
+  padding: clamp(2px, 1vw, 10px);
+}
+.monthly-sheet th {
+  font-size: clamp(0.75rem, 3.6vw, 0.8125rem);
+  padding-inline: 0;
+  background: var(--muted);
+}
+.monthly-sheet td {
+  height: clamp(3.25rem, 7vw, 6rem);
+  vertical-align: top;
+  font-weight: 500;
+}
+.monthly-print,
+.monthly-sheet th span:last-child {
+  display: none;
+}
+@media (min-width: 900px), print {
+  .monthly-sheet th span:first-child {
+    display: none;
+  }
+  .monthly-sheet th span:last-child {
+    display: inline;
+  }
+}
+@media print {
+  @page calendar-a4 {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  @page calendar-letter {
+    size: letter landscape;
+    margin: 12mm;
+  }
+  body:has(> .monthly-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .monthly-print) > :not(.monthly-print) {
+    display: none !important;
+  }
+  .monthly-print {
+    display: block;
+    page: calendar-a4;
+    color: #111;
+    background: white;
+    --border: #666;
+    --muted: white;
+  }
+  .monthly-print[data-size="Letter"] {
+    page: calendar-letter;
+  }
+  .monthly-sheet {
+    height: 158mm;
+    break-inside: avoid;
+  }
+  .monthly-sheet caption {
+    font-size: 18pt;
+    line-height: 12mm;
+    padding-bottom: 3mm;
+  }
+  .monthly-sheet th {
+    font-size: 10pt;
+    height: 10mm;
+    padding: 1mm;
+  }
+  .monthly-sheet td {
+    height: auto;
+    padding: 2mm;
+    font-size: 12pt;
+  }
+}
