@@ -2908,6 +2908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-clock",
   },
   {
+    category: "text",
+    name: "Notatnik online",
+    slug: "online-notepad",
+  },
+  {
     category: "music",
     name: "Pianino online",
     slug: "online-piano",

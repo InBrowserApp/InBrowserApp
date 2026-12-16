@@ -1,0 +1,14 @@
+{
+  "note": "Catatan",
+  "placeholder": "Mulai mengetik atau tempel teks biasa…",
+  "local": "Tersimpan otomatis hanya di browser ini",
+  "saved": "Tersimpan di browser ini",
+  "clear": "Hapus",
+  "undo": "Urungkan penghapusan",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT",
+  "storage": "Catatan tersimpan tidak dapat diakses atau diperbarui. Salin atau unduh teks sebelum meninggalkan halaman.",
+  "conflict": "Catatan tersimpan berubah di tab lain. Penyimpanan otomatis dijeda di sini. Salin atau unduh teks sebelum memuat ulang."
+}

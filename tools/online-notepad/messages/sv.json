@@ -1,0 +1,14 @@
+{
+  "note": "Anteckning",
+  "placeholder": "Börja skriva eller klistra in ren text …",
+  "local": "Sparas automatiskt endast i den här webbläsaren",
+  "saved": "Sparad i den här webbläsaren",
+  "clear": "Rensa",
+  "undo": "Ångra rensning",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "download": "Ladda ned TXT",
+  "storage": "Det gick inte att öppna eller uppdatera den sparade anteckningen. Kopiera eller ladda ned texten innan du lämnar sidan.",
+  "conflict": "Den sparade anteckningen ändrades i en annan flik. Automatisk sparning är pausad här. Kopiera eller ladda ned texten innan du laddar om."
+}

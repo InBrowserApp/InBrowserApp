@@ -1,0 +1,14 @@
+{
+  "note": "Notatka",
+  "placeholder": "Zacznij pisać lub wklej zwykły tekst…",
+  "local": "Automatyczny zapis tylko w tej przeglądarce",
+  "saved": "Zapisano w tej przeglądarce",
+  "clear": "Wyczyść",
+  "undo": "Cofnij wyczyszczenie",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT",
+  "storage": "Nie udało się odczytać ani zaktualizować zapisanej notatki. Skopiuj lub pobierz tekst przed opuszczeniem strony.",
+  "conflict": "Zapisana notatka zmieniła się w innej karcie. Automatyczny zapis jest tutaj wstrzymany. Skopiuj lub pobierz tekst przed odświeżeniem."
+}

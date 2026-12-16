@@ -1,0 +1,14 @@
+{
+  "note": "Not",
+  "placeholder": "Yazmaya başlayın veya düz metin yapıştırın…",
+  "local": "Yalnızca bu tarayıcıya otomatik kaydedilir",
+  "saved": "Bu tarayıcıya kaydedildi",
+  "clear": "Temizle",
+  "undo": "Temizlemeyi geri al",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": "TXT indir",
+  "storage": "Kaydedilen nota erişilemedi veya not güncellenemedi. Ayrılmadan önce metninizi kopyalayın veya indirin.",
+  "conflict": "Kaydedilen not başka bir sekmede değişti. Otomatik kayıt burada duraklatıldı. Yenilemeden önce metninizi kopyalayın veya indirin."
+}

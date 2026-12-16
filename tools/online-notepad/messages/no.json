@@ -1,0 +1,14 @@
+{
+  "note": "Notat",
+  "placeholder": "Begynn å skrive eller lim inn ren tekst …",
+  "local": "Lagres automatisk bare i denne nettleseren",
+  "saved": "Lagret i denne nettleseren",
+  "clear": "Tøm",
+  "undo": "Angre tømming",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned TXT",
+  "storage": "Kunne ikke åpne eller oppdatere det lagrede notatet. Kopier eller last ned teksten før du forlater siden.",
+  "conflict": "Det lagrede notatet ble endret i en annen fane. Automatisk lagring er satt på pause her. Kopier eller last ned teksten før du laster inn på nytt."
+}

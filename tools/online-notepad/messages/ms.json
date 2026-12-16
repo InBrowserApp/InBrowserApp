@@ -1,0 +1,14 @@
+{
+  "note": "Nota",
+  "placeholder": "Mula menaip atau tampal teks biasa…",
+  "local": "Disimpan automatik dalam pelayar ini sahaja",
+  "saved": "Disimpan dalam pelayar ini",
+  "clear": "Kosongkan",
+  "undo": "Buat asal pengosongan",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT",
+  "storage": "Nota tersimpan tidak dapat diakses atau dikemas kini. Salin atau muat turun teks sebelum meninggalkan halaman.",
+  "conflict": "Nota tersimpan berubah dalam tab lain. Simpanan automatik dijeda di sini. Salin atau muat turun teks sebelum memuat semula."
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Notitie",
+  "placeholder": "Begin met typen of plak platte tekst…",
+  "local": "Slaat alleen automatisch op in deze browser",
+  "saved": "Opgeslagen in deze browser",
+  "clear": "Wissen",
+  "undo": "Wissen ongedaan maken",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden",
+  "storage": "De opgeslagen notitie kon niet worden geopend of bijgewerkt. Kopieer of download je tekst voordat je vertrekt.",
+  "conflict": "De opgeslagen notitie is gewijzigd in een ander tabblad. Automatisch opslaan is hier gepauzeerd. Kopieer of download je tekst voordat je vernieuwt."
+}

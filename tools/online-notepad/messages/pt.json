@@ -1,0 +1,14 @@
+{
+  "note": "Nota",
+  "placeholder": "Comece a digitar ou cole texto simples…",
+  "local": "Salvamento automático apenas neste navegador",
+  "saved": "Salvo neste navegador",
+  "clear": "Limpar",
+  "undo": "Desfazer limpeza",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar TXT",
+  "storage": "Não foi possível acessar ou atualizar a nota salva. Copie ou baixe o texto antes de sair.",
+  "conflict": "A nota salva foi alterada em outra aba. O salvamento automático está pausado aqui. Copie ou baixe o texto antes de recarregar."
+}

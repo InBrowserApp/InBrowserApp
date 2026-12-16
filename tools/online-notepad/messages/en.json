@@ -1,0 +1,14 @@
+{
+  "note": "Note",
+  "placeholder": "Start typing or paste plain text…",
+  "local": "Autosaves in this browser only",
+  "saved": "Saved in this browser",
+  "clear": "Clear",
+  "undo": "Undo clear",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT",
+  "storage": "Could not access or update the saved note. Copy or download your text before leaving.",
+  "conflict": "The saved note changed in another tab. Autosave is paused here. Copy or download your text before reloading."
+}

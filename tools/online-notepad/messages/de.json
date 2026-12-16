@@ -1,0 +1,14 @@
+{
+  "note": "Notiz",
+  "placeholder": "Beginne zu schreiben oder füge einfachen Text ein …",
+  "local": "Automatisches Speichern nur in diesem Browser",
+  "saved": "In diesem Browser gespeichert",
+  "clear": "Löschen",
+  "undo": "Löschen rückgängig",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen",
+  "storage": "Auf die gespeicherte Notiz konnte nicht zugegriffen oder sie konnte nicht aktualisiert werden. Kopiere oder lade deinen Text herunter, bevor du die Seite verlässt.",
+  "conflict": "Die gespeicherte Notiz wurde in einem anderen Tab geändert. Das automatische Speichern ist hier angehalten. Kopiere oder lade deinen Text herunter, bevor du neu lädst."
+}

@@ -53454,6 +53454,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-notepad",
+    language: "ar",
+  },
+  {
+    slug: "online-notepad",
+    language: "de",
+  },
+  {
+    slug: "online-notepad",
+    language: "en",
+  },
+  {
+    slug: "online-notepad",
+    language: "es",
+  },
+  {
+    slug: "online-notepad",
+    language: "fr",
+  },
+  {
+    slug: "online-notepad",
+    language: "he",
+  },
+  {
+    slug: "online-notepad",
+    language: "hi",
+  },
+  {
+    slug: "online-notepad",
+    language: "id",
+  },
+  {
+    slug: "online-notepad",
+    language: "it",
+  },
+  {
+    slug: "online-notepad",
+    language: "ja",
+  },
+  {
+    slug: "online-notepad",
+    language: "ko",
+  },
+  {
+    slug: "online-notepad",
+    language: "ms",
+  },
+  {
+    slug: "online-notepad",
+    language: "nl",
+  },
+  {
+    slug: "online-notepad",
+    language: "no",
+  },
+  {
+    slug: "online-notepad",
+    language: "pl",
+  },
+  {
+    slug: "online-notepad",
+    language: "pt",
+  },
+  {
+    slug: "online-notepad",
+    language: "ru",
+  },
+  {
+    slug: "online-notepad",
+    language: "sv",
+  },
+  {
+    slug: "online-notepad",
+    language: "th",
+  },
+  {
+    slug: "online-notepad",
+    language: "tr",
+  },
+  {
+    slug: "online-notepad",
+    language: "vi",
+  },
+  {
+    slug: "online-notepad",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-notepad",
+    language: "zh-TW",
+  },
+  {
     slug: "online-piano",
     language: "ar",
   },
