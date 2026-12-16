@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya buraya sabit bir görsel bırakın",
+  "privacy": "Görseliniz bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "sampleName": "Çölde gün batımı",
+  "loading": "Görsel okunuyor…",
+  "failed": "Görsel okunamadı. Sabit bir PNG, JPEG veya WebP dosyası deneyin.",
+  "width": "Karakter cinsinden genişlik",
+  "dark": "Koyu arka plan için ters çevir",
+  "preview": "ASCII sanatı",
+  "rows": "Satırlar",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "download": "TXT indir",
+  "hint": "Yapıştırırken eş aralıklı yazı tipi kullanın ve satır kaydırmayı kapatın.",
+  "tall": "Bu görsel çok uzun. 320 satırı aşmamak için kırpın veya genişliği azaltın."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "dropHint": "ou solte uma imagem estática aqui",
+  "privacy": "Sua imagem permanece neste navegador.",
+  "example": "Testar exemplo",
+  "sampleName": "Pôr do sol no deserto",
+  "loading": "Lendo imagem…",
+  "failed": "Não foi possível ler a imagem. Tente um arquivo PNG, JPEG ou WebP estático.",
+  "width": "Largura em caracteres",
+  "dark": "Inverter para fundo escuro",
+  "preview": "Arte ASCII",
+  "rows": "Linhas",
+  "copy": "Copiar texto",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "download": "Baixar TXT",
+  "hint": "Use uma fonte monoespaçada e desative a quebra automática de linha ao colar.",
+  "tall": "Esta imagem é muito alta. Recorte-a ou reduza a largura para ficar dentro de 320 linhas."
+}

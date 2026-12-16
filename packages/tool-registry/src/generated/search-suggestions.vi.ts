@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Chuyển ảnh thành nghệ thuật ASCII",
+    slug: "image-to-ascii-art",
+  },
+  {
+    category: "image",
     name: "Bộ chuyển đổi ảnh sang AVIF",
     slug: "image-to-avif-converter",
   },

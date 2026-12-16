@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en stillbild här",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "sampleName": "Solnedgång i öknen",
+  "loading": "Läser bild …",
+  "failed": "Det gick inte att läsa bilden. Prova en stillbild i PNG, JPEG eller WebP.",
+  "width": "Bredd i tecken",
+  "dark": "Invertera för mörk bakgrund",
+  "preview": "ASCII-konst",
+  "rows": "Rader",
+  "copy": "Kopiera text",
+  "copied": "Kopierat",
+  "copyFailed": "Kopiering misslyckades",
+  "download": "Ladda ned TXT",
+  "hint": "Använd ett typsnitt med fast teckenbredd och stäng av radbrytning när du klistrar in.",
+  "tall": "Bilden är mycket hög. Beskär den eller minska bredden för att hålla dig inom 320 rader."
+}

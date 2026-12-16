@@ -50898,6 +50898,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["png-optimizer", "image-resizer"],
   },
   {
+    slug: "image-to-ascii-art",
+    category: "image",
+    secondaryCategories: ["text"],
+    icon: "file-image",
+    tags: [
+      "image to ASCII",
+      "ASCII art",
+      "photo to text art",
+      "picture to ASCII",
+      "character art",
+      "ASCII converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول الصور إلى فن ASCII",
+        description:
+          "حوّل صورة أو شعارًا إلى فن ASCII. اضبط العرض بالمحارف وعاين خلفية فاتحة أو داكنة، ثم انسخ النص أو نزّل ملف TXT.",
+      },
+      de: {
+        name: "Bild in ASCII-Kunst umwandeln",
+        description:
+          "Verwandle ein Foto oder Logo in ASCII-Kunst. Passe die Breite in Zeichen an, prüfe die Vorschau für hellen oder dunklen Hintergrund und kopiere den Text oder lade eine TXT-Datei herunter.",
+      },
+      en: {
+        name: "Image to ASCII Art Converter",
+        description:
+          "Turn a photo or logo into ASCII art. Adjust the width in characters, preview for a light or dark background, then copy the text or download a TXT file.",
+      },
+      es: {
+        name: "Conversor de imagen a arte ASCII",
+        description:
+          "Convierte una foto o un logotipo en arte ASCII. Ajusta el ancho en caracteres, previsualiza para fondo claro u oscuro y copia el texto o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Convertisseur d’image en art ASCII",
+        description:
+          "Transformez une photo ou un logo en art ASCII. Réglez la largeur en caractères, prévisualisez sur fond clair ou sombre, puis copiez le texte ou téléchargez un fichier TXT.",
+      },
+      he: {
+        name: "ממיר תמונה לאמנות ASCII",
+        description:
+          "הפכו תמונה או לוגו לאמנות ASCII. התאימו את הרוחב בתווים, הציגו על רקע בהיר או כהה והעתיקו טקסט או הורידו קובץ TXT.",
+      },
+      hi: {
+        name: "इमेज से ASCII आर्ट परिवर्तक",
+        description:
+          "फ़ोटो या लोगो को ASCII आर्ट में बदलें। वर्णों में चौड़ाई तय करें, हल्की या गहरी पृष्ठभूमि पर देखें और टेक्स्ट कॉपी करें या TXT डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Gambar ke Seni ASCII",
+        description:
+          "Ubah foto atau logo menjadi seni ASCII. Atur lebar dalam karakter, pratinjau untuk latar terang atau gelap, lalu salin teks atau unduh TXT.",
+      },
+      it: {
+        name: "Convertitore da immagine ad arte ASCII",
+        description:
+          "Trasforma una foto o un logo in arte ASCII. Regola la larghezza in caratteri, visualizza l’anteprima su sfondo chiaro o scuro e copia il testo o scarica un file TXT.",
+      },
+      ja: {
+        name: "画像をアスキーアートに変換",
+        description:
+          "写真やロゴをアスキーアートに変換します。文字数で幅を調整し、明るい背景と暗い背景でプレビューして、テキストのコピーやTXTファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "이미지를 ASCII 아트로 변환",
+        description:
+          "사진이나 로고를 ASCII 아트로 바꾸세요. 문자 수로 너비를 조정하고 밝거나 어두운 배경에서 미리 본 뒤 텍스트를 복사하거나 TXT 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar Imej kepada Seni ASCII",
+        description:
+          "Tukar foto atau logo kepada seni ASCII. Laraskan lebar dalam aksara, pratonton untuk latar cerah atau gelap, kemudian salin teks atau muat turun TXT.",
+      },
+      nl: {
+        name: "Afbeelding naar ASCII-kunst",
+        description:
+          "Maak ASCII-kunst van een foto of logo. Pas de breedte in tekens aan, bekijk het resultaat op een lichte of donkere achtergrond en kopieer de tekst of download een TXT-bestand.",
+      },
+      no: {
+        name: "Bilde til ASCII-kunst",
+        description:
+          "Gjør et bilde eller en logo om til ASCII-kunst. Juster bredden i tegn, forhåndsvis for lys eller mørk bakgrunn og kopier teksten eller last ned en TXT-fil.",
+      },
+      pl: {
+        name: "Obraz na grafikę ASCII",
+        description:
+          "Zamień zdjęcie lub logo na grafikę ASCII. Dostosuj szerokość w znakach, obejrzyj podgląd na jasnym lub ciemnym tle i skopiuj tekst albo pobierz plik TXT.",
+      },
+      pt: {
+        name: "Conversor de imagem para arte ASCII",
+        description:
+          "Transforme uma foto ou logotipo em arte ASCII. Ajuste a largura em caracteres, visualize em fundo claro ou escuro e copie o texto ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Изображение в ASCII-арт",
+        description:
+          "Превратите фотографию или логотип в ASCII-арт. Настройте ширину в символах, просмотрите результат на светлом или тёмном фоне и скопируйте текст либо скачайте TXT-файл.",
+      },
+      sv: {
+        name: "Bild till ASCII-konst",
+        description:
+          "Gör ett foto eller en logotyp till ASCII-konst. Justera bredden i tecken, förhandsvisa för ljus eller mörk bakgrund och kopiera texten eller ladda ned en TXT-fil.",
+      },
+      th: {
+        name: "แปลงภาพเป็นศิลปะ ASCII",
+        description:
+          "เปลี่ยนภาพถ่ายหรือโลโก้เป็นศิลปะ ASCII ปรับความกว้างเป็นจำนวนอักขระ ดูตัวอย่างบนพื้นหลังสว่างหรือมืด แล้วคัดลอกข้อความหรือดาวน์โหลดไฟล์ TXT",
+      },
+      tr: {
+        name: "Görselden ASCII Sanatına Dönüştürücü",
+        description:
+          "Bir fotoğrafı veya logoyu ASCII sanatına dönüştürün. Genişliği karakter cinsinden ayarlayın, açık veya koyu arka planda önizleyin ve metni kopyalayın ya da TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh thành nghệ thuật ASCII",
+        description:
+          "Biến ảnh hoặc logo thành hình ASCII. Điều chỉnh chiều rộng theo số ký tự, xem trước trên nền sáng hoặc tối, rồi sao chép văn bản hoặc tải tệp TXT.",
+      },
+      "zh-CN": {
+        name: "图片转 ASCII 字符画",
+        description:
+          "将照片或标志转换为 ASCII 字符画。调整字符宽度、预览浅色或深色背景，然后复制文本或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "圖片轉 ASCII 字元畫",
+        description:
+          "將照片或標誌轉換為 ASCII 字元畫。調整字元寬度、預覽淺色或深色背景，再複製文字或下載 TXT 檔案。",
+      },
+    },
+    relatedGroups: ["text-art"],
+    relatedTools: [
+      "ascii-art-generator",
+      "image-cropper",
+      "image-to-text-converter",
+    ],
+  },
+  {
     slug: "image-to-avif-converter",
     category: "image",
     icon: "image",
@@ -170613,6 +170750,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-file-optimization"],
     relatedTools: ["png-optimizer", "image-resizer"],
+  },
+  "image-to-ascii-art": {
+    slug: "image-to-ascii-art",
+    category: "image",
+    secondaryCategories: ["text"],
+    icon: "file-image",
+    tags: [
+      "image to ASCII",
+      "ASCII art",
+      "photo to text art",
+      "picture to ASCII",
+      "character art",
+      "ASCII converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول الصور إلى فن ASCII",
+        description:
+          "حوّل صورة أو شعارًا إلى فن ASCII. اضبط العرض بالمحارف وعاين خلفية فاتحة أو داكنة، ثم انسخ النص أو نزّل ملف TXT.",
+      },
+      de: {
+        name: "Bild in ASCII-Kunst umwandeln",
+        description:
+          "Verwandle ein Foto oder Logo in ASCII-Kunst. Passe die Breite in Zeichen an, prüfe die Vorschau für hellen oder dunklen Hintergrund und kopiere den Text oder lade eine TXT-Datei herunter.",
+      },
+      en: {
+        name: "Image to ASCII Art Converter",
+        description:
+          "Turn a photo or logo into ASCII art. Adjust the width in characters, preview for a light or dark background, then copy the text or download a TXT file.",
+      },
+      es: {
+        name: "Conversor de imagen a arte ASCII",
+        description:
+          "Convierte una foto o un logotipo en arte ASCII. Ajusta el ancho en caracteres, previsualiza para fondo claro u oscuro y copia el texto o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Convertisseur d’image en art ASCII",
+        description:
+          "Transformez une photo ou un logo en art ASCII. Réglez la largeur en caractères, prévisualisez sur fond clair ou sombre, puis copiez le texte ou téléchargez un fichier TXT.",
+      },
+      he: {
+        name: "ממיר תמונה לאמנות ASCII",
+        description:
+          "הפכו תמונה או לוגו לאמנות ASCII. התאימו את הרוחב בתווים, הציגו על רקע בהיר או כהה והעתיקו טקסט או הורידו קובץ TXT.",
+      },
+      hi: {
+        name: "इमेज से ASCII आर्ट परिवर्तक",
+        description:
+          "फ़ोटो या लोगो को ASCII आर्ट में बदलें। वर्णों में चौड़ाई तय करें, हल्की या गहरी पृष्ठभूमि पर देखें और टेक्स्ट कॉपी करें या TXT डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Gambar ke Seni ASCII",
+        description:
+          "Ubah foto atau logo menjadi seni ASCII. Atur lebar dalam karakter, pratinjau untuk latar terang atau gelap, lalu salin teks atau unduh TXT.",
+      },
+      it: {
+        name: "Convertitore da immagine ad arte ASCII",
+        description:
+          "Trasforma una foto o un logo in arte ASCII. Regola la larghezza in caratteri, visualizza l’anteprima su sfondo chiaro o scuro e copia il testo o scarica un file TXT.",
+      },
+      ja: {
+        name: "画像をアスキーアートに変換",
+        description:
+          "写真やロゴをアスキーアートに変換します。文字数で幅を調整し、明るい背景と暗い背景でプレビューして、テキストのコピーやTXTファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "이미지를 ASCII 아트로 변환",
+        description:
+          "사진이나 로고를 ASCII 아트로 바꾸세요. 문자 수로 너비를 조정하고 밝거나 어두운 배경에서 미리 본 뒤 텍스트를 복사하거나 TXT 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar Imej kepada Seni ASCII",
+        description:
+          "Tukar foto atau logo kepada seni ASCII. Laraskan lebar dalam aksara, pratonton untuk latar cerah atau gelap, kemudian salin teks atau muat turun TXT.",
+      },
+      nl: {
+        name: "Afbeelding naar ASCII-kunst",
+        description:
+          "Maak ASCII-kunst van een foto of logo. Pas de breedte in tekens aan, bekijk het resultaat op een lichte of donkere achtergrond en kopieer de tekst of download een TXT-bestand.",
+      },
+      no: {
+        name: "Bilde til ASCII-kunst",
+        description:
+          "Gjør et bilde eller en logo om til ASCII-kunst. Juster bredden i tegn, forhåndsvis for lys eller mørk bakgrunn og kopier teksten eller last ned en TXT-fil.",
+      },
+      pl: {
+        name: "Obraz na grafikę ASCII",
+        description:
+          "Zamień zdjęcie lub logo na grafikę ASCII. Dostosuj szerokość w znakach, obejrzyj podgląd na jasnym lub ciemnym tle i skopiuj tekst albo pobierz plik TXT.",
+      },
+      pt: {
+        name: "Conversor de imagem para arte ASCII",
+        description:
+          "Transforme uma foto ou logotipo em arte ASCII. Ajuste a largura em caracteres, visualize em fundo claro ou escuro e copie o texto ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Изображение в ASCII-арт",
+        description:
+          "Превратите фотографию или логотип в ASCII-арт. Настройте ширину в символах, просмотрите результат на светлом или тёмном фоне и скопируйте текст либо скачайте TXT-файл.",
+      },
+      sv: {
+        name: "Bild till ASCII-konst",
+        description:
+          "Gör ett foto eller en logotyp till ASCII-konst. Justera bredden i tecken, förhandsvisa för ljus eller mörk bakgrund och kopiera texten eller ladda ned en TXT-fil.",
+      },
+      th: {
+        name: "แปลงภาพเป็นศิลปะ ASCII",
+        description:
+          "เปลี่ยนภาพถ่ายหรือโลโก้เป็นศิลปะ ASCII ปรับความกว้างเป็นจำนวนอักขระ ดูตัวอย่างบนพื้นหลังสว่างหรือมืด แล้วคัดลอกข้อความหรือดาวน์โหลดไฟล์ TXT",
+      },
+      tr: {
+        name: "Görselden ASCII Sanatına Dönüştürücü",
+        description:
+          "Bir fotoğrafı veya logoyu ASCII sanatına dönüştürün. Genişliği karakter cinsinden ayarlayın, açık veya koyu arka planda önizleyin ve metni kopyalayın ya da TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh thành nghệ thuật ASCII",
+        description:
+          "Biến ảnh hoặc logo thành hình ASCII. Điều chỉnh chiều rộng theo số ký tự, xem trước trên nền sáng hoặc tối, rồi sao chép văn bản hoặc tải tệp TXT.",
+      },
+      "zh-CN": {
+        name: "图片转 ASCII 字符画",
+        description:
+          "将照片或标志转换为 ASCII 字符画。调整字符宽度、预览浅色或深色背景，然后复制文本或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "圖片轉 ASCII 字元畫",
+        description:
+          "將照片或標誌轉換為 ASCII 字元畫。調整字元寬度、預覽淺色或深色背景，再複製文字或下載 TXT 檔案。",
+      },
+    },
+    relatedGroups: ["text-art"],
+    relatedTools: [
+      "ascii-art-generator",
+      "image-cropper",
+      "image-to-text-converter",
+    ],
   },
   "image-to-avif-converter": {
     slug: "image-to-avif-converter",

@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Penukar Imej kepada Seni ASCII",
+    slug: "image-to-ascii-art",
+  },
+  {
+    category: "image",
     name: "Penukar Imej kepada AVIF",
     slug: "image-to-avif-converter",
   },

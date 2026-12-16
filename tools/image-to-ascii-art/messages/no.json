@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et stillbilde her",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "sampleName": "Solnedgang i ørkenen",
+  "loading": "Leser bilde …",
+  "failed": "Kunne ikke lese bildet. Prøv et stillbilde i PNG, JPEG eller WebP.",
+  "width": "Bredde i tegn",
+  "dark": "Inverter for mørk bakgrunn",
+  "preview": "ASCII-kunst",
+  "rows": "Linjer",
+  "copy": "Kopier tekst",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned TXT",
+  "hint": "Bruk en skrifttype med fast tegnbredde og slå av linjebryting når du limer inn.",
+  "tall": "Bildet er svært høyt. Beskjær det eller reduser bredden for å holde deg innenfor 320 linjer."
+}
