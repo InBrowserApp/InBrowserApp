@@ -73,3 +73,13 @@ test("switches the known measurement and square units, copying only current resu
   edit("Diameter (d)", "2000000000000000")
   expect(screen.getByText("1E15")).toBeTruthy()
 })
+
+test.each(["area", "circumference"] as const)(
+  "rounds the supplied %s without recomputing it from the radius",
+  (field) => {
+    const value = "3.234567890145"
+    const known = calculate(field, value, "en")![field]
+    expect(known.eq(value)).toBe(true)
+    expect(known.toSignificantDigits(12).toString()).toBe("3.23456789015")
+  }
+)

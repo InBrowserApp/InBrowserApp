@@ -13,6 +13,10 @@ const example = { field: "diameter", text: "80", unit: "cm" } as const
 const selectClass =
   "h-11 w-full min-w-0 rounded-md border border-input bg-background px-2 text-sm"
 
+function unitLabel(unit: string, field: Field) {
+  return field === "area" ? unit + "²" : unit
+}
+
 export default function CircleCalculator({
   lang,
   messages: m,
@@ -50,14 +54,11 @@ export default function CircleCalculator({
     circumference: "C = 2πr",
     area: "A = πr²",
   }
-  function suffix(key: Field) {
-    return unit && (key === "area" ? unit + "²" : unit)
-  }
   const rows = fields.map((key) => {
     const n = result?.[key].toSignificantDigits(12)
     const value = n
       ? (n.e < -6 || n.e >= 15 ? scientific : normal).format(n.toNumber()) +
-        (unit ? " " + suffix(key) : "")
+        (unit ? " " + unitLabel(unit, key) : "")
       : "—"
     return { key, value }
   })
@@ -69,7 +70,7 @@ export default function CircleCalculator({
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset
         disabled={!ready}
-        className="grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
+        className="@container grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Label htmlFor={id + "known"} className="text-base">
@@ -103,7 +104,7 @@ export default function CircleCalculator({
             </option>
           ))}
         </select>
-        <div className="grid grid-cols-[1fr_minmax(5rem,36%)] gap-3">
+        <div className="grid gap-3 @sm:grid-cols-[1fr_10rem]">
           <div className="row-span-2 grid min-w-0 grid-rows-subgrid gap-2">
             <Label htmlFor={id + "value"}>
               {m[field]} ({symbols[field]})
@@ -137,8 +138,7 @@ export default function CircleCalculator({
               <option value="">{m.none}</option>
               {["mm", "cm", "m", "km", "in", "ft", "yd", "mi"].map((u) => (
                 <option key={u} value={u}>
-                  {u}
-                  {field === "area" ? "²" : ""}
+                  {unitLabel(u, field)}
                 </option>
               ))}
             </select>

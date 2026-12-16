@@ -24,5 +24,6 @@ export function calculate(field: Field, text: string, lang: string) {
     diameter,
     circumference: diameter.times(pi),
     area: radius.times(radius).times(pi),
+    [field]: value,
   }
 }
