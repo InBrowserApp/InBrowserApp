@@ -77,3 +77,15 @@ test("understands powers of ten with an implicit coefficient", () => {
   expect(convert("10⁻³", "en")).toEqual(convert("10^-3", "en"))
   expect(convert("10^3", "en")).toMatchObject({ decimal: "1000" })
 })
+test("handles signed implicit powers of ten and localized digits", () => {
+  expect(convert("−10⁻³", "en")).toEqual(convert("-0.001", "en"))
+  expect(convert("-10^3", "en")).toEqual(convert("-1000", "en"))
+  expect(convert("+10⁰", "en")).toEqual(convert("1", "en"))
+  expect(convert("١٫٢×١٠^٣", "ar")).toEqual(convert("1200", "ar"))
+  expect(convert("२ × १०⁻³", "hi")).toEqual(convert("0.002", "hi"))
+  expect(convert("2 × -10^3", "en")).toBe("invalid")
+})
+test("keeps the final nonzero digit after a long run of zeros", () => {
+  const text = "1." + "0".repeat(11996) + "1"
+  expect(convert(text, "en")).toMatchObject({ decimal: text })
+})

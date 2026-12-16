@@ -5,18 +5,17 @@ const plain = "0123456789-+"
 
 function normalizePower(text: string) {
   const normalized = text.replaceAll("−", "-")
-  const [base = "", power, extra] = normalized.split(/[×xX*·]/)
+  const [base = "", power, extra] = normalized.split(/[×xX*·]/, 3)
   if (extra !== undefined) return null
-  if (power === undefined && !/^10(?:\s*\^|[⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹])/.test(base))
-    return base
-  const coefficient = power === undefined ? "1" : base.trim()
-  if (/[eE]/.test(coefficient)) return null
-  const match = /^10(?:\s*\^\s*([+-]?\p{Nd}+)|([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+))$/u.exec(
-    (power ?? base).trim()
-  )
-  if (!match) return null
+  const match =
+    /^([+-]?)(?:10|١٠|१०)(?:\s*\^\s*([+-]?\p{Nd}+)|([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+))$/u.exec(
+      (power ?? base).trim()
+    )
+  if (!match) return power === undefined ? base : null
+  if (power !== undefined && (match[1] || /[eE]/.test(base))) return null
+  const coefficient = power === undefined ? match[1] + "1" : base.trim()
   const exponent =
-    match[1] ?? Array.from(match[2]!, (c) => plain[raised.indexOf(c)]).join("")
+    match[2] ?? Array.from(match[3]!, (c) => plain[raised.indexOf(c)]).join("")
   return coefficient + "e" + exponent
 }
 
@@ -48,7 +47,9 @@ export function convert(input: string, lang: string) {
     ? Number(power) + unpadded.length - fraction.length - 1
     : 0
   if (Math.abs(exponent) > 10000) return "limit"
-  const digits = unpadded.replace(/0+$/, "") || "0"
+  let end = unpadded.length
+  while (unpadded[end - 1] === "0") end--
+  const digits = unpadded.slice(0, end) || "0"
   const sign = unpadded && parsed.value.startsWith("-") ? "-" : ""
   const mark = decimalMark(lang)
   function place(point: number, separator = mark) {

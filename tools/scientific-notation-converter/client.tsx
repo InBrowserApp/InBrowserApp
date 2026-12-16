@@ -24,6 +24,7 @@ export default function ScientificNotationConverter({
     if (node) setInput(node.value)
   }, [])
   const result = convert(input, lang)
+  const output = typeof result === "object" ? result : null
   const error = typeof result === "string" ? result : null
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
@@ -55,14 +56,18 @@ export default function ScientificNotationConverter({
           autoCapitalize="off"
           autoCorrect="off"
           aria-invalid={!!error}
-          aria-describedby={id + "hint"}
+          aria-describedby={error ? id + "hint " + id + "error" : id + "hint"}
           onChange={(event) => setInput(event.currentTarget.value)}
         />
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
         </p>
         {error && (
-          <p role="alert" className="text-sm text-destructive">
+          <p
+            id={id + "error"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
             {m[error]}
           </p>
         )}
@@ -70,8 +75,7 @@ export default function ScientificNotationConverter({
       <div className="grid min-w-0 gap-3 sm:grid-cols-2">
         {(["decimal", "scientific", "e", "engineering"] as const).map(
           (format) => {
-            const value =
-              typeof result === "object" ? (result?.[format] ?? "") : ""
+            const value = output?.[format] ?? ""
             return (
               <div
                 key={format}
@@ -92,6 +96,7 @@ export default function ScientificNotationConverter({
                   />
                 </div>
                 <output
+                  aria-live="off"
                   id={id + format}
                   dir="ltr"
                   className="max-h-36 overflow-auto font-mono text-xl font-medium sm:text-2xl"
