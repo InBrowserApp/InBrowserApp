@@ -55202,6 +55202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "paint-calculator",
+    language: "ar",
+  },
+  {
+    slug: "paint-calculator",
+    language: "de",
+  },
+  {
+    slug: "paint-calculator",
+    language: "en",
+  },
+  {
+    slug: "paint-calculator",
+    language: "es",
+  },
+  {
+    slug: "paint-calculator",
+    language: "fr",
+  },
+  {
+    slug: "paint-calculator",
+    language: "he",
+  },
+  {
+    slug: "paint-calculator",
+    language: "hi",
+  },
+  {
+    slug: "paint-calculator",
+    language: "id",
+  },
+  {
+    slug: "paint-calculator",
+    language: "it",
+  },
+  {
+    slug: "paint-calculator",
+    language: "ja",
+  },
+  {
+    slug: "paint-calculator",
+    language: "ko",
+  },
+  {
+    slug: "paint-calculator",
+    language: "ms",
+  },
+  {
+    slug: "paint-calculator",
+    language: "nl",
+  },
+  {
+    slug: "paint-calculator",
+    language: "no",
+  },
+  {
+    slug: "paint-calculator",
+    language: "pl",
+  },
+  {
+    slug: "paint-calculator",
+    language: "pt",
+  },
+  {
+    slug: "paint-calculator",
+    language: "ru",
+  },
+  {
+    slug: "paint-calculator",
+    language: "sv",
+  },
+  {
+    slug: "paint-calculator",
+    language: "th",
+  },
+  {
+    slug: "paint-calculator",
+    language: "tr",
+  },
+  {
+    slug: "paint-calculator",
+    language: "vi",
+  },
+  {
+    slug: "paint-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "paint-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "parquet-viewer",
     language: "ar",
   },

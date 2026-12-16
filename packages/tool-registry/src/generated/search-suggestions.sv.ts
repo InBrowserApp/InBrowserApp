@@ -3003,6 +3003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Färgkalkylator",
+    slug: "paint-calculator",
+  },
+  {
     category: "developer",
     name: "Parquet-visare",
     slug: "parquet-viewer",

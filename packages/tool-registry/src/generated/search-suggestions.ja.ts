@@ -3003,6 +3003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "塗料の必要量計算機",
+    slug: "paint-calculator",
+  },
+  {
     category: "developer",
     name: "Parquet ビューアー",
     slug: "parquet-viewer",
