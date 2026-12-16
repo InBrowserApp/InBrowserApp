@@ -6,9 +6,9 @@ För en vägg, ett tak eller ett oregelbundet utrymme väljer du **Känd yta** o
 
 ## Från väggmått till burkar
 
-Ett rum på 4 m gånger 3 m med 2,5 m höga väggar har `2 × (4 + 3) × 2.5 = 35 m²` väggyta. Dra av 3 m² för en dörr och ett fönster så återstår **32 m²**. Två strykningar täcker totalt 64 m².
+Ett rum på 4 m gånger 3 m med 2,5 m höga väggar har `2 × (4 + 3) × 2,5 = 35 m²` väggyta. Dra av 3 m² för en dörr och ett fönster så återstår **32 m²**. Två strykningar täcker totalt 64 m².
 
-Dela totalen med täckförmågan för en strykning. Vid 10 m² per liter behöver du `64 ÷ 10 = 6.4 L`. Med burkar på 5 L köper du **2 burkar**. Kalkylatorn avrundar antalet burkar uppåt utifrån hela mängden före avrundning för visning.
+Dela totalen med täckförmågan för en strykning. Vid 10 m² per liter behöver du `64 ÷ 10 = 6,4 L`. Med burkar på 5 L köper du **2 burkar**. Kalkylatorn avrundar antalet burkar uppåt utifrån hela mängden före avrundning för visning.
 
 ## Vilken täckförmåga ska jag använda?
 

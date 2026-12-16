@@ -6,9 +6,9 @@ Para uma parede, teto ou espaço irregular, escolha **Área conhecida** e digite
 
 ## Das dimensões das paredes às latas
 
-Um cômodo de 4 m por 3 m com paredes de 2,5 m de altura tem `2 × (4 + 3) × 2.5 = 35 m²` de paredes. Desconte 3 m² de uma porta e uma janela para obter **32 m²**. Duas demãos cobrem 64 m² no total.
+Um cômodo de 4 m por 3 m com paredes de 2,5 m de altura tem `2 × (4 + 3) × 2,5 = 35 m²` de paredes. Desconte 3 m² de uma porta e uma janela para obter **32 m²**. Duas demãos cobrem 64 m² no total.
 
-Divida o total pelo rendimento de uma demão. A 10 m² por litro, são necessários `64 ÷ 10 = 6.4 L`. Com latas de 5 L, compre **2 latas**. A calculadora arredonda o número de latas para cima usando a quantidade completa antes do arredondamento exibido.
+Divida o total pelo rendimento de uma demão. A 10 m² por litro, são necessários `64 ÷ 10 = 6,4 L`. Com latas de 5 L, compre **2 latas**. A calculadora arredonda o número de latas para cima usando a quantidade completa antes do arredondamento exibido.
 
 ## Qual rendimento devo usar?
 

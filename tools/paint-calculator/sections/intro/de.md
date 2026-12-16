@@ -6,9 +6,9 @@ Für eine Wand, eine Decke oder einen unregelmäßigen Raum wähle **Bekannte Fl
 
 ## Von den Wandmaßen zu den Gebinden
 
-Ein Raum von 4 m mal 3 m mit 2,5 m hohen Wänden hat `2 × (4 + 3) × 2.5 = 35 m²` Wandfläche. Ziehe 3 m² für eine Tür und ein Fenster ab; es bleiben **32 m²**. Zwei Anstriche decken insgesamt 64 m².
+Ein Raum von 4 m mal 3 m mit 2,5 m hohen Wänden hat `2 × (4 + 3) × 2,5 = 35 m²` Wandfläche. Ziehe 3 m² für eine Tür und ein Fenster ab; es bleiben **32 m²**. Zwei Anstriche decken insgesamt 64 m².
 
-Teile die Gesamtfläche durch die Ergiebigkeit für einen Anstrich. Bei 10 m² pro Liter benötigst du `64 ÷ 10 = 6.4 L`. Bei 5-L-Gebinden kaufe **2 Gebinde**. Der Rechner rundet die Gebindezahl anhand der vollständigen Menge vor der Anzeigerundung auf.
+Teile die Gesamtfläche durch die Ergiebigkeit für einen Anstrich. Bei 10 m² pro Liter benötigst du `64 ÷ 10 = 6,4 L`. Bei 5-L-Gebinden kaufe **2 Gebinde**. Der Rechner rundet die Gebindezahl anhand der vollständigen Menge vor der Anzeigerundung auf.
 
 ## Welche Ergiebigkeit soll ich verwenden?
 

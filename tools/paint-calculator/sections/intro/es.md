@@ -6,9 +6,9 @@ Para una pared, un techo o un espacio irregular, elige **Área conocida** e intr
 
 ## De las dimensiones de las paredes a los botes
 
-Una habitación de 4 m por 3 m con paredes de 2,5 m de altura tiene `2 × (4 + 3) × 2.5 = 35 m²` de paredes. Resta 3 m² por una puerta y una ventana para obtener **32 m²**. Dos capas cubren 64 m² en total.
+Una habitación de 4 m por 3 m con paredes de 2,5 m de altura tiene `2 × (4 + 3) × 2,5 = 35 m²` de paredes. Resta 3 m² por una puerta y una ventana para obtener **32 m²**. Dos capas cubren 64 m² en total.
 
-Divide el total por el rendimiento de una capa. Con 10 m² por litro, necesitas `64 ÷ 10 = 6.4 L`. Con botes de 5 L, compra **2 botes**. La calculadora redondea hacia arriba el número de botes usando la cantidad completa antes del redondeo mostrado.
+Divide el total por el rendimiento de una capa. Con 10 m² por litro, necesitas `64 ÷ 10 = 6,4 L`. Con botes de 5 L, compra **2 botes**. La calculadora redondea hacia arriba el número de botes usando la cantidad completa antes del redondeo mostrado.
 
 ## ¿Qué rendimiento debo usar?
 

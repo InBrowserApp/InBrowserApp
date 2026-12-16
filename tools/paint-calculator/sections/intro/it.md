@@ -6,9 +6,9 @@ Per una parete, un soffitto o uno spazio irregolare, scegli **Superficie nota** 
 
 ## Dalle dimensioni delle pareti ai barattoli
 
-Una stanza di 4 m per 3 m con pareti alte 2,5 m ha `2 × (4 + 3) × 2.5 = 35 m²` di pareti. Sottrai 3 m² per una porta e una finestra per ottenere **32 m²**. Due mani coprono in totale 64 m².
+Una stanza di 4 m per 3 m con pareti alte 2,5 m ha `2 × (4 + 3) × 2,5 = 35 m²` di pareti. Sottrai 3 m² per una porta e una finestra per ottenere **32 m²**. Due mani coprono in totale 64 m².
 
-Dividi il totale per la resa di una mano. A 10 m² per litro servono `64 ÷ 10 = 6.4 L`. Con barattoli da 5 L, acquista **2 barattoli**. Il calcolatore arrotonda il numero di barattoli per eccesso usando la quantità completa prima dell’arrotondamento visualizzato.
+Dividi il totale per la resa di una mano. A 10 m² per litro servono `64 ÷ 10 = 6,4 L`. Con barattoli da 5 L, acquista **2 barattoli**. Il calcolatore arrotonda il numero di barattoli per eccesso usando la quantità completa prima dell’arrotondamento visualizzato.
 
 ## Quale resa usare?
 

@@ -71,7 +71,7 @@ test("retains separate metric and US edits, switches to known area and copies re
   edit(m.net, "350")
   fireEvent.click(button(m.copy))
   expect(writeText).toHaveBeenCalledWith(
-    "Paint needed: 2 US gal\nWhole cans: 2\nArea to paint: 350 ft²\nArea for all coats: 700 ft²"
+    "Paint needed: 2 US gal\nWhole cans: 2 × 1 US gal\nArea to paint: 350 ft²\nArea for all coats: 700 ft²"
   )
   fireEvent.click(button(m.metric))
   fireEvent.click(button(m.room))
@@ -88,4 +88,18 @@ test("starts with a valid sample in a comma-decimal locale", () => {
     "2,5"
   )
   expect(screen.getByText("6,4 L")).toBeTruthy()
+})
+
+test("updates the purchase size even if the number of cans stays the same", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  expect(screen.getByText("2 × 5 L")).toBeTruthy()
+  fireEvent.change(screen.getByLabelText(m.size, { exact: false }), {
+    target: { value: "4" },
+  })
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Whole cans: 2 × 4 L")
+  )
 })

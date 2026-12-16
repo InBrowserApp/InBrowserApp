@@ -6,9 +6,9 @@ Pour un mur, un plafond ou un espace irrégulier, choisissez **Surface connue** 
 
 ## Des dimensions des murs aux pots
 
-Une pièce de 4 m sur 3 m avec des murs de 2,5 m de haut a `2 × (4 + 3) × 2.5 = 35 m²` de murs. Déduisez 3 m² pour une porte et une fenêtre afin d’obtenir **32 m²**. Deux couches couvrent 64 m² au total.
+Une pièce de 4 m sur 3 m avec des murs de 2,5 m de haut a `2 × (4 + 3) × 2,5 = 35 m²` de murs. Déduisez 3 m² pour une porte et une fenêtre afin d’obtenir **32 m²**. Deux couches couvrent 64 m² au total.
 
-Divisez le total par le rendement d’une couche. À 10 m² par litre, il faut `64 ÷ 10 = 6.4 L`. Avec des pots de 5 L, achetez **2 pots**. Le calculateur arrondit le nombre de pots au supérieur à partir de la quantité complète avant l’arrondi affiché.
+Divisez le total par le rendement d’une couche. À 10 m² par litre, il faut `64 ÷ 10 = 6,4 L`. Avec des pots de 5 L, achetez **2 pots**. Le calculateur arrondit le nombre de pots au supérieur à partir de la quantité complète avant l’arrondi affiché.
 
 ## Quel rendement utiliser ?
 

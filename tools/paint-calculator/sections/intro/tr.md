@@ -6,9 +6,9 @@ Tek duvar, tavan veya düzensiz alan için **Bilinen alan** seçin ve bir katın
 
 ## Duvar ölçülerinden kutu sayısına
 
-4 m’ye 3 m boyutlarında ve 2,5 m yüksekliğinde duvarları olan odanın duvar alanı `2 × (4 + 3) × 2.5 = 35 m²` olur. Bir kapı ve pencere için 3 m² çıkararak **32 m²** elde edin. İki kat toplam 64 m² kaplar.
+4 m’ye 3 m boyutlarında ve 2,5 m yüksekliğinde duvarları olan odanın duvar alanı `2 × (4 + 3) × 2,5 = 35 m²` olur. Bir kapı ve pencere için 3 m² çıkararak **32 m²** elde edin. İki kat toplam 64 m² kaplar.
 
-Toplamı bir katın kaplama değerine bölün. Litre başına 10 m² ile `64 ÷ 10 = 6.4 L` gerekir. 5 L’lik kutularla **2 kutu** alın. Hesaplayıcı, gösterim yuvarlamasından önceki tam miktarı kullanarak kutu sayısını yukarı yuvarlar.
+Toplamı bir katın kaplama değerine bölün. Litre başına 10 m² ile `64 ÷ 10 = 6,4 L` gerekir. 5 L’lik kutularla **2 kutu** alın. Hesaplayıcı, gösterim yuvarlamasından önceki tam miktarı kullanarak kutu sayısını yukarı yuvarlar.
 
 ## Hangi kaplama değerini kullanmalıyım?
 

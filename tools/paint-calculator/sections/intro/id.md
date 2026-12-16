@@ -6,9 +6,9 @@ Untuk satu dinding, plafon, atau ruang tidak beraturan, pilih **Luas diketahui**
 
 ## Dari ukuran dinding ke kaleng
 
-Ruangan 4 m × 3 m dengan dinding setinggi 2,5 m memiliki luas dinding `2 × (4 + 3) × 2.5 = 35 m²`. Kurangi 3 m² untuk satu pintu dan jendela sehingga tersisa **32 m²**. Dua lapisan mencakup total 64 m².
+Ruangan 4 m × 3 m dengan dinding setinggi 2,5 m memiliki luas dinding `2 × (4 + 3) × 2,5 = 35 m²`. Kurangi 3 m² untuk satu pintu dan jendela sehingga tersisa **32 m²**. Dua lapisan mencakup total 64 m².
 
-Bagi total dengan daya sebar satu lapisan. Pada 10 m² per liter, diperlukan `64 ÷ 10 = 6.4 L`. Dengan kaleng 5 L, beli **2 kaleng**. Kalkulator membulatkan jumlah kaleng ke atas menggunakan jumlah penuh sebelum pembulatan tampilan.
+Bagi total dengan daya sebar satu lapisan. Pada 10 m² per liter, diperlukan `64 ÷ 10 = 6,4 L`. Dengan kaleng 5 L, beli **2 kaleng**. Kalkulator membulatkan jumlah kaleng ke atas menggunakan jumlah penuh sebelum pembulatan tampilan.
 
 ## Daya sebar mana yang digunakan?
 

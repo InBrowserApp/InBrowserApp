@@ -6,9 +6,9 @@ For én vegg, et tak eller et uregelmessig rom velger du **Kjent areal** og skri
 
 ## Fra veggmål til spann
 
-Et rom på 4 m ganger 3 m med 2,5 m høye vegger har `2 × (4 + 3) × 2.5 = 35 m²` veggareal. Trekk fra 3 m² for en dør og et vindu for å få **32 m²**. To strøk dekker totalt 64 m².
+Et rom på 4 m ganger 3 m med 2,5 m høye vegger har `2 × (4 + 3) × 2,5 = 35 m²` veggareal. Trekk fra 3 m² for en dør og et vindu for å få **32 m²**. To strøk dekker totalt 64 m².
 
-Del totalen på dekkevnen for ett strøk. Ved 10 m² per liter trenger du `64 ÷ 10 = 6.4 L`. Med spann på 5 L kjøper du **2 spann**. Kalkulatoren runder antall spann opp basert på hele mengden før avrunding for visning.
+Del totalen på dekkevnen for ett strøk. Ved 10 m² per liter trenger du `64 ÷ 10 = 6,4 L`. Med spann på 5 L kjøper du **2 spann**. Kalkulatoren runder antall spann opp basert på hele mengden før avrunding for visning.
 
 ## Hvilken dekkevne bør jeg bruke?
 

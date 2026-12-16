@@ -6,9 +6,9 @@ Kies voor één muur, een plafond of een onregelmatige ruimte **Bekende oppervla
 
 ## Van muurafmetingen naar blikken
 
-Een kamer van 4 m bij 3 m met muren van 2,5 m hoog heeft `2 × (4 + 3) × 2.5 = 35 m²` muuroppervlakte. Trek 3 m² af voor een deur en raam; er blijft **32 m²** over. Twee lagen beslaan samen 64 m².
+Een kamer van 4 m bij 3 m met muren van 2,5 m hoog heeft `2 × (4 + 3) × 2,5 = 35 m²` muuroppervlakte. Trek 3 m² af voor een deur en raam; er blijft **32 m²** over. Twee lagen beslaan samen 64 m².
 
-Deel het totaal door de dekking voor één laag. Bij 10 m² per liter heb je `64 ÷ 10 = 6.4 L` nodig. Koop bij blikken van 5 L **2 blikken**. De calculator rondt het aantal blikken naar boven af op basis van de volledige hoeveelheid vóór afronding voor weergave.
+Deel het totaal door de dekking voor één laag. Bij 10 m² per liter heb je `64 ÷ 10 = 6,4 L` nodig. Koop bij blikken van 5 L **2 blikken**. De calculator rondt het aantal blikken naar boven af op basis van de volledige hoeveelheid vóór afronding voor weergave.
 
 ## Welke dekking moet ik gebruiken?
 

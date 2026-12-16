@@ -6,9 +6,9 @@ Với một bức tường, trần hoặc không gian không đều, chọn **Di
 
 ## Từ kích thước tường đến số lon
 
-Phòng dài 4 m, rộng 3 m, tường cao 2,5 m có `2 × (4 + 3) × 2.5 = 35 m²` diện tích tường. Trừ 3 m² cửa ra vào và cửa sổ còn **32 m²**. Hai lớp phủ tổng cộng 64 m².
+Phòng dài 4 m, rộng 3 m, tường cao 2,5 m có `2 × (4 + 3) × 2,5 = 35 m²` diện tích tường. Trừ 3 m² cửa ra vào và cửa sổ còn **32 m²**. Hai lớp phủ tổng cộng 64 m².
 
-Chia tổng diện tích cho độ phủ một lớp. Với 10 m² mỗi lít, cần `64 ÷ 10 = 6.4 L`. Nếu mỗi lon 5 L, mua **2 lon**. Máy tính làm tròn số lon lên dựa trên lượng đầy đủ trước khi làm tròn hiển thị.
+Chia tổng diện tích cho độ phủ một lớp. Với 10 m² mỗi lít, cần `64 ÷ 10 = 6,4 L`. Nếu mỗi lon 5 L, mua **2 lon**. Máy tính làm tròn số lon lên dựa trên lượng đầy đủ trước khi làm tròn hiển thị.
 
 ## Nên dùng độ phủ nào?
 

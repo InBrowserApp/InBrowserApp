@@ -6,6 +6,9 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { estimate, examples, type Field } from "./core/paint"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+const fieldGrid =
+  "grid grid-cols-2 gap-x-3 gap-y-2 [&>div]:row-span-3 [&>div]:grid-rows-subgrid"
+
 export default function PaintCalculator({
   lang,
   messages: m,
@@ -17,7 +20,8 @@ export default function PaintCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [system, setSystem] = useState<keyof typeof examples>("metric")
-  const [room, setRoom] = useState(true)
+  const [mode, setMode] = useState<"room" | "area">("room")
+  const room = mode === "room"
   const [data, setData] = useState(() => ({
     ...examples,
     metric: {
@@ -33,13 +37,13 @@ export default function PaintCalculator({
   const result = estimate(input, room, lang)
   const rows = [
     ["paint", liquid],
-    ["cans", ""],
+    ["cans", "× " + input.size.trim() + " " + liquid],
     ["net", area],
     ["total", area],
   ] as const
   const copy = result.cans
     ? rows
-        .map(([key, unit]) => (m[key] + ": " + result[key] + " " + unit).trim())
+        .map(([key, unit]) => m[key] + ": " + result[key] + " " + unit)
         .join("\n")
     : ""
   function field(key: Field, unit = "") {
@@ -117,16 +121,16 @@ export default function PaintCalculator({
               type="button"
               key={key}
               className="h-auto min-h-11 min-w-0 whitespace-normal"
-              variant={(key === "room") === room ? "default" : "outline"}
-              aria-pressed={(key === "room") === room}
-              onClick={() => setRoom(key === "room")}
+              variant={key === mode ? "default" : "outline"}
+              aria-pressed={key === mode}
+              onClick={() => setMode(key)}
             >
               {m[key]}
             </Button>
           ))}
         </div>
         {room ? (
-          <div className="grid grid-cols-2 gap-x-3 gap-y-2 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
+          <div className={fieldGrid}>
             {field("length", length)}
             {field("width", length)}
             {field("height", length)}
@@ -135,7 +139,7 @@ export default function PaintCalculator({
         ) : (
           field("net", area)
         )}
-        <div className="grid grid-cols-2 gap-x-3 gap-y-2 border-t pt-4 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
+        <div className={fieldGrid + " border-t pt-4"}>
           {field("coats")}
           {field("coverage", area + "/" + liquid)}
         </div>
@@ -161,7 +165,7 @@ export default function PaintCalculator({
                     : "text-xl font-semibold"
                 }
               >
-                {result[key] ? (result[key] + " " + unit).trim() : "—"}
+                {result[key] ? result[key] + " " + unit : "—"}
               </dd>
             </div>
           ))}
