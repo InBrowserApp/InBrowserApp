@@ -879,6 +879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องสร้าง CSS clip-path",
+    slug: "css-clip-path-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องสร้าง CSS cubic-bezier",
     slug: "css-cubic-bezier-generator",
   },

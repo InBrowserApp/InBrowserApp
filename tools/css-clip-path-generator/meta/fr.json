@@ -1,0 +1,4 @@
+{
+  "name": "Générateur CSS clip-path",
+  "description": "Créez un polygone CSS clip-path en déplaçant des points sur un aperçu en direct. Partez d’un triangle, d’un hexagone ou d’une flèche et copiez le CSS adaptatif avec des coordonnées en pourcentage."
+}

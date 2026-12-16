@@ -1,0 +1,18 @@
+{
+  "preview": "Polygon preview",
+  "drag": "Drag a point or focus it and use the arrow keys.",
+  "shapes": "Starting shapes",
+  "hexagon": "Hexagon",
+  "triangle": "Triangle",
+  "diamond": "Diamond",
+  "arrow": "Arrow",
+  "slant": "Slant",
+  "star": "Star",
+  "point": "Point {n}",
+  "selected": "Selected point",
+  "add": "Add point",
+  "remove": "Remove point",
+  "copy": "Copy CSS",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

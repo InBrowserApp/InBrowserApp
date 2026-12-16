@@ -1,0 +1,18 @@
+{
+  "preview": "Polygonforhåndsvisning",
+  "drag": "Dra et punkt eller gi det fokus og bruk piltastene.",
+  "shapes": "Startformer",
+  "hexagon": "Sekskant",
+  "triangle": "Trekant",
+  "diamond": "Rombe",
+  "arrow": "Pil",
+  "slant": "Skråform",
+  "star": "Stjerne",
+  "point": "Punkt {n}",
+  "selected": "Valgt punkt",
+  "add": "Legg til punkt",
+  "remove": "Fjern punkt",
+  "copy": "Kopier CSS",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

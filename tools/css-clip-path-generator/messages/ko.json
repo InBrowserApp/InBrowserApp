@@ -1,0 +1,18 @@
+{
+  "preview": "다각형 미리보기",
+  "drag": "점을 드래그하거나 초점을 맞추고 방향키를 사용하세요.",
+  "shapes": "시작 모양",
+  "hexagon": "육각형",
+  "triangle": "삼각형",
+  "diamond": "마름모",
+  "arrow": "화살표",
+  "slant": "사선",
+  "star": "별",
+  "point": "점 {n}",
+  "selected": "선택한 점",
+  "add": "점 추가",
+  "remove": "점 제거",
+  "copy": "CSS 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

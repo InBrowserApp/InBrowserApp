@@ -1,0 +1,18 @@
+{
+  "preview": "Prévia do polígono",
+  "drag": "Arraste um ponto ou selecione-o e use as setas.",
+  "shapes": "Formas iniciais",
+  "hexagon": "Hexágono",
+  "triangle": "Triângulo",
+  "diamond": "Losango",
+  "arrow": "Seta",
+  "slant": "Inclinado",
+  "star": "Estrela",
+  "point": "Ponto {n}",
+  "selected": "Ponto selecionado",
+  "add": "Adicionar ponto",
+  "remove": "Remover ponto",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

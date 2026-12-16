@@ -879,6 +879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana CSS Clip-Path",
+    slug: "css-clip-path-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Bézier Kubik CSS",
     slug: "css-cubic-bezier-generator",
   },

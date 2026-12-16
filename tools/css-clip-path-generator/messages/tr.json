@@ -1,0 +1,18 @@
+{
+  "preview": "Çokgen önizlemesi",
+  "drag": "Bir noktayı sürükleyin veya odaklayıp ok tuşlarını kullanın.",
+  "shapes": "Başlangıç şekilleri",
+  "hexagon": "Altıgen",
+  "triangle": "Üçgen",
+  "diamond": "Eşkenar dörtgen",
+  "arrow": "Ok",
+  "slant": "Eğimli",
+  "star": "Yıldız",
+  "point": "Nokta {n}",
+  "selected": "Seçili nokta",
+  "add": "Nokta ekle",
+  "remove": "Noktayı kaldır",
+  "copy": "CSS kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

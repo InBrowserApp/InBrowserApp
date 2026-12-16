@@ -1,0 +1,4 @@
+{
+  "name": "CSS Clip-Path Generator",
+  "description": "Create a CSS clip-path polygon by dragging points on a live preview. Start with a triangle, hexagon or arrow and copy responsive CSS with percentage coordinates."
+}

@@ -1,0 +1,18 @@
+{
+  "preview": "Podgląd wielokąta",
+  "drag": "Przeciągnij punkt lub ustaw na nim fokus i użyj strzałek.",
+  "shapes": "Kształty początkowe",
+  "hexagon": "Sześciokąt",
+  "triangle": "Trójkąt",
+  "diamond": "Romb",
+  "arrow": "Strzałka",
+  "slant": "Skos",
+  "star": "Gwiazda",
+  "point": "Punkt {n}",
+  "selected": "Wybrany punkt",
+  "add": "Dodaj punkt",
+  "remove": "Usuń punkt",
+  "copy": "Kopiuj CSS",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

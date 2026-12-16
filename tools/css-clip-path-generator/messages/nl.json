@@ -1,0 +1,18 @@
+{
+  "preview": "Polygoonvoorbeeld",
+  "drag": "Versleep een punt of selecteer het en gebruik de pijltjestoetsen.",
+  "shapes": "Beginvormen",
+  "hexagon": "Zeshoek",
+  "triangle": "Driehoek",
+  "diamond": "Ruit",
+  "arrow": "Pijl",
+  "slant": "Schuine vorm",
+  "star": "Ster",
+  "point": "Punt {n}",
+  "selected": "Geselecteerd punt",
+  "add": "Punt toevoegen",
+  "remove": "Punt verwijderen",
+  "copy": "CSS kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

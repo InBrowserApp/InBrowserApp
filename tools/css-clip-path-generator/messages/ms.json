@@ -1,0 +1,18 @@
+{
+  "preview": "Pratonton poligon",
+  "drag": "Seret titik atau fokuskan dan gunakan kekunci anak panah.",
+  "shapes": "Bentuk awal",
+  "hexagon": "Segi enam",
+  "triangle": "Segi tiga",
+  "diamond": "Rombus",
+  "arrow": "Anak panah",
+  "slant": "Serong",
+  "star": "Bintang",
+  "point": "Titik {n}",
+  "selected": "Titik dipilih",
+  "add": "Tambah titik",
+  "remove": "Buang titik",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

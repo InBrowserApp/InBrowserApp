@@ -1,0 +1,4 @@
+{
+  "name": "Generatore CSS clip-path",
+  "description": "Crea un poligono CSS clip-path trascinando i punti su un’anteprima in tempo reale. Parti da triangolo, esagono o freccia e copia CSS adattabile con coordinate percentuali."
+}

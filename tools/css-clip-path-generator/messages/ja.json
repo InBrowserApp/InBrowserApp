@@ -1,0 +1,18 @@
+{
+  "preview": "多角形プレビュー",
+  "drag": "点をドラッグするか、フォーカスして矢印キーを使います。",
+  "shapes": "初期形状",
+  "hexagon": "六角形",
+  "triangle": "三角形",
+  "diamond": "ひし形",
+  "arrow": "矢印",
+  "slant": "斜め",
+  "star": "星",
+  "point": "点 {n}",
+  "selected": "選択中の点",
+  "add": "点を追加",
+  "remove": "点を削除",
+  "copy": "CSSをコピー",
+  "copied": "コピーしました",
+  "failed": "コピーできませんでした"
+}

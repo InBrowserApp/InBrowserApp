@@ -1,0 +1,18 @@
+{
+  "preview": "多边形预览",
+  "drag": "拖动点，或选中后使用方向键。",
+  "shapes": "初始形状",
+  "hexagon": "六边形",
+  "triangle": "三角形",
+  "diamond": "菱形",
+  "arrow": "箭头",
+  "slant": "斜切",
+  "star": "星形",
+  "point": "点 {n}",
+  "selected": "选中的点",
+  "add": "添加点",
+  "remove": "移除点",
+  "copy": "复制 CSS",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

@@ -1,0 +1,18 @@
+{
+  "preview": "Xem trước đa giác",
+  "drag": "Kéo điểm hoặc chọn điểm rồi dùng phím mũi tên.",
+  "shapes": "Hình ban đầu",
+  "hexagon": "Lục giác",
+  "triangle": "Tam giác",
+  "diamond": "Hình thoi",
+  "arrow": "Mũi tên",
+  "slant": "Xiên",
+  "star": "Ngôi sao",
+  "point": "Điểm {n}",
+  "selected": "Điểm đã chọn",
+  "add": "Thêm điểm",
+  "remove": "Xóa điểm",
+  "copy": "Sao chép CSS",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

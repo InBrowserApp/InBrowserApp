@@ -1,0 +1,18 @@
+{
+  "preview": "Pratinjau poligon",
+  "drag": "Seret titik atau fokuskan lalu gunakan tombol panah.",
+  "shapes": "Bentuk awal",
+  "hexagon": "Segi enam",
+  "triangle": "Segitiga",
+  "diamond": "Belah ketupat",
+  "arrow": "Panah",
+  "slant": "Miring",
+  "star": "Bintang",
+  "point": "Titik {n}",
+  "selected": "Titik terpilih",
+  "add": "Tambah titik",
+  "remove": "Hapus titik",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

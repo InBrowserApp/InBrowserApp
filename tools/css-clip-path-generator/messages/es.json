@@ -1,0 +1,18 @@
+{
+  "preview": "Vista previa del polígono",
+  "drag": "Arrastra un punto o selecciónalo y usa las flechas.",
+  "shapes": "Formas iniciales",
+  "hexagon": "Hexágono",
+  "triangle": "Triángulo",
+  "diamond": "Rombo",
+  "arrow": "Flecha",
+  "slant": "Inclinado",
+  "star": "Estrella",
+  "point": "Punto {n}",
+  "selected": "Punto seleccionado",
+  "add": "Añadir punto",
+  "remove": "Eliminar punto",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

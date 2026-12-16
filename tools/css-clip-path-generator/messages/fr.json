@@ -1,0 +1,18 @@
+{
+  "preview": "Aperçu du polygone",
+  "drag": "Déplacez un point ou sélectionnez-le et utilisez les flèches.",
+  "shapes": "Formes de départ",
+  "hexagon": "Hexagone",
+  "triangle": "Triangle",
+  "diamond": "Losange",
+  "arrow": "Flèche",
+  "slant": "Inclinaison",
+  "star": "Étoile",
+  "point": "Point {n}",
+  "selected": "Point sélectionné",
+  "add": "Ajouter un point",
+  "remove": "Supprimer le point",
+  "copy": "Copier le CSS",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
