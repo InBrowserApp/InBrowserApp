@@ -28,14 +28,15 @@ export default function IntervalTimer({ messages: m }: { messages: Messages }) {
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(initial)
   const [sound, setSound] = useState(true)
-  const { prepare, cue, blocked } = useCues()
   const [start, setStart] = useState<number | null>(null)
   const [elapsed, setElapsed] = useState<number | null>(null)
   const plan = schedule(input)
-  const current = plan && position(plan, elapsed ?? 0)
+  const ms = Math.min(elapsed ?? 0, plan?.total ?? 0)
+  const current = plan && position(plan, ms)
   const running = start !== null
   const done = current?.phase === "done"
   const paused = !running && !done && elapsed !== null
+  const { prepare, cue, blocked } = useCues(sound && (running || done))
   const clock = current ? format(current.left) : "––:––"
   const title = running && current ? clock + " · " + m[current.phase] : ""
   useEffect(() => {
@@ -58,7 +59,7 @@ export default function IntervalTimer({ messages: m }: { messages: Messages }) {
     if (start === null || !total) return
     const tick = () => {
       const ms = Math.max(0, Date.now() - start)
-      setElapsed(Math.floor(ms / 1000) * 1000)
+      setElapsed(ms)
       if (ms >= total) setStart(null)
     }
     const timer = window.setInterval(tick, 100)
@@ -122,17 +123,14 @@ export default function IntervalTimer({ messages: m }: { messages: Messages }) {
                 "h-full rounded-full " + (current ? colors[current.phase] : "")
               }
               style={{
-                width:
-                  (plan
-                    ? Math.min(100, (100 * (elapsed ?? 0)) / plan.total)
-                    : 0) + "%",
+                width: (plan ? (100 * ms) / plan.total : 0) + "%",
               }}
             />
           </div>
           <p className="text-sm text-muted-foreground">
             {elapsed === null ? m.total : m.remaining}{" "}
             <bdi dir="ltr" className="font-medium text-foreground tabular-nums">
-              {plan ? format(Math.max(0, plan.total - (elapsed ?? 0))) : "—"}
+              {plan ? format(plan.total - ms) : "—"}
             </bdi>
           </p>
         </div>
@@ -165,7 +163,7 @@ export default function IntervalTimer({ messages: m }: { messages: Messages }) {
         >
           <legend className="mb-4 font-semibold">{m.settings}</legend>
           {fields.map((key) => {
-            const error = read(input[key], key) === null
+            const error = !plan && read(input[key], key) === null
             const [min, max] = limits[key]
             return (
               <div key={key} className="grid gap-1">

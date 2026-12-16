@@ -1,7 +1,11 @@
 import { useEffect, useRef, useState } from "react"
 import type { Phase } from "./core/timer"
 
-export function useCues() {
+export function useCues(enabled: boolean) {
+  const pending = useRef<{ phase: Phase; at: number } | null>(null)
+  useEffect(() => {
+    if (!enabled) pending.current = null
+  }, [enabled])
   const audio = useRef<AudioContext | null>(null)
   const [blocked, setBlocked] = useState(false)
   async function prepare() {
@@ -10,6 +14,10 @@ export function useCues() {
       setBlocked(context.state !== "running")
       await context.resume()
       setBlocked(false)
+      // The first work interval may begin before the audio gesture resolves.
+      const waiting = pending.current
+      pending.current = null
+      if (waiting && Date.now() - waiting.at < 500) cue(waiting.phase)
     } catch {
       setBlocked(true)
     }
@@ -17,9 +25,11 @@ export function useCues() {
   function cue(phase: Phase) {
     const context = audio.current
     if (!context || context.state !== "running") {
+      pending.current = { phase, at: Date.now() }
       setBlocked(true)
       return
     }
+    pending.current = null
     const play = (start: number) => {
       const tone = context.createOscillator()
       const gain = context.createGain()
@@ -37,6 +47,7 @@ export function useCues() {
   }
   useEffect(
     () => () => {
+      pending.current = null
       void audio.current?.close()
     },
     []

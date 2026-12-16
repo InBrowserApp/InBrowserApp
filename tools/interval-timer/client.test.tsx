@@ -106,7 +106,7 @@ test("rejects invalid intervals and runs consecutive rounds when audio is unavai
   change(m.rounds, "3")
   expect(screen.getByText("00:03")).toBeTruthy()
 })
-test("signals each visible transition once and closes audio on unmount", async () => {
+function fakeAudio() {
   const tones: number[] = []
   const close = vi.fn()
   class Audio {
@@ -136,6 +136,10 @@ test("signals each visible transition once and closes audio on unmount", async (
       }
     }
   }
+  return { Audio, tones, close }
+}
+test("signals each visible transition once and closes audio on unmount", async () => {
+  const { Audio, tones, close } = fakeAudio()
   vi.stubGlobal("AudioContext", Audio)
   const view = render(page)
   toggle()
@@ -150,4 +154,50 @@ test("signals each visible transition once and closes audio on unmount", async (
   expect(tones).toEqual([880, 440, 880, 880])
   view.unmount()
   expect(close).toHaveBeenCalledOnce()
+})
+test("waits for audio activation without replaying after reset or resume", async () => {
+  const { Audio, tones } = fakeAudio()
+  let activate: () => void
+  class Delayed extends Audio {
+    override state = "suspended"
+    override resume() {
+      if (this.state === "running") return Promise.resolve()
+      return new Promise<void>((resolve) => {
+        activate = () => {
+          this.state = "running"
+          resolve()
+        }
+      })
+    }
+  }
+  vi.stubGlobal("AudioContext", Delayed)
+  const view = render(page)
+  change(m.prepTime, "0")
+  change(m.restTime, "0")
+  change(m.workTime, "1")
+  change(m.rounds, "2")
+  click(m.start)
+  expect(tones).toEqual([])
+  await act(async () => activate())
+  expect(tones).toEqual([880])
+  advance(750)
+  click(m.pause)
+  const bar = view.container.querySelector<HTMLElement>("[style]")!
+  expect(bar.style.width).toBe("37.5%")
+  await act(async () => {
+    click(m.resume)
+  })
+  advance(100)
+  expect(bar.style.width).toBe("42.5%")
+  advance(200)
+  expect(tones).toEqual([880, 880])
+  advance(1000)
+  expect(tones).toEqual([880, 880, 880, 880])
+  view.unmount()
+  render(page)
+  change(m.prepTime, "0")
+  click(m.start)
+  click(m.reset)
+  await act(async () => activate())
+  expect(tones).toHaveLength(4)
 })
