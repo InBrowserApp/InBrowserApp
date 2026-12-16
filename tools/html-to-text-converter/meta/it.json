@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da HTML a testo",
+  "description": "Rimuovi i tag HTML dal codice sorgente o da un file HTML. Decodifica le entità, conserva paragrafi ed elenchi, includi facoltativamente gli URL e copia o scarica testo semplice."
+}

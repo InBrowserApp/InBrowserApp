@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Tampal HTML atau buka fail .html",
+  "example": "Cuba contoh",
+  "sample": "<h2>Seni &amp; kraf</h2>\n<p>Berjumpa di <a href=\"https://example.org/map\">studio</a>.</p>\n<ul><li>Kertas</li><li>Cat</li></ul>",
+  "clear": "Kosongkan",
+  "openFile": "Buka fail",
+  "readError": "Fail ini tidak dapat dibaca. Tampal HTML atau buka fail UTF-8.",
+  "includeUrls": "Sertakan URL pautan",
+  "output": "Teks biasa",
+  "empty": "Teks tanpa tag HTML akan muncul di sini",
+  "none": "Tiada teks yang boleh dibaca ditemui dalam HTML ini.",
+  "working": "Sedang menukar…",
+  "error": "HTML ini tidak dapat ditukar. Cuba bahagian yang lebih pendek.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

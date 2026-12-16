@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "הדביקו HTML או פתחו קובץ .html",
+  "example": "ניסיון עם דוגמה",
+  "sample": "<h2>אמנות &amp; יצירה</h2>\n<p>ניפגש ב<a href=\"https://example.org/map\">סטודיו</a>.</p>\n<ul><li>נייר</li><li>צבע</li></ul>",
+  "clear": "ניקוי",
+  "openFile": "פתיחת קובץ",
+  "readError": "לא ניתן לקרוא את הקובץ. הדביקו HTML או פתחו קובץ UTF-8.",
+  "includeUrls": "כולל כתובות קישורים",
+  "output": "טקסט פשוט",
+  "empty": "כאן יופיע הטקסט ללא תגי HTML",
+  "none": "לא נמצא טקסט קריא ב־HTML הזה.",
+  "working": "ממיר…",
+  "error": "לא ניתן להמיר את ה־HTML. נסו קטע קצר יותר.",
+  "copy": "העתקת טקסט",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "download": "הורדת TXT"
+}

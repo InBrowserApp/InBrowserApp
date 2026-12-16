@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "الصق HTML أو افتح ملف .html",
+  "example": "جرّب مثالًا",
+  "sample": "<h2>الفنون &amp; الحرف</h2>\n<p>نلتقي في <a href=\"https://example.org/map\">المرسم</a>.</p>\n<ul><li>ورق</li><li>طلاء</li></ul>",
+  "clear": "مسح",
+  "openFile": "فتح ملف",
+  "readError": "تعذرت قراءة الملف. الصق HTML أو افتح ملف UTF-8.",
+  "includeUrls": "إضافة عناوين الروابط",
+  "output": "نص عادي",
+  "empty": "سيظهر النص دون علامات HTML هنا",
+  "none": "لم يُعثر على نص مقروء في HTML.",
+  "working": "جارٍ التحويل…",
+  "error": "تعذر تحويل HTML. جرّب جزءًا أقصر.",
+  "copy": "نسخ النص",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذر النسخ",
+  "download": "تنزيل TXT"
+}

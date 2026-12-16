@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "粘贴 HTML 或打开 .html 文件",
+  "example": "试用示例",
+  "sample": "<h2>艺术 &amp; 手工</h2>\n<p>在<a href=\"https://example.org/map\">工作室</a>见面。</p>\n<ul><li>纸</li><li>颜料</li></ul>",
+  "clear": "清除",
+  "openFile": "打开文件",
+  "readError": "无法读取此文件。请粘贴 HTML 或打开 UTF-8 文件。",
+  "includeUrls": "包含链接网址",
+  "output": "纯文本",
+  "empty": "不含 HTML 标签的文本将显示在这里",
+  "none": "此 HTML 中没有找到可读文本。",
+  "working": "正在转换……",
+  "error": "无法转换此 HTML。请尝试较短的片段。",
+  "copy": "复制文本",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 TXT"
+}

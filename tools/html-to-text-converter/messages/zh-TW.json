@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "貼上 HTML 或開啟 .html 檔案",
+  "example": "試用範例",
+  "sample": "<h2>藝術 &amp; 手作</h2>\n<p>在<a href=\"https://example.org/map\">工作室</a>見面。</p>\n<ul><li>紙</li><li>顏料</li></ul>",
+  "clear": "清除",
+  "openFile": "開啟檔案",
+  "readError": "無法讀取此檔案。請貼上 HTML 或開啟 UTF-8 檔案。",
+  "includeUrls": "包含連結網址",
+  "output": "純文字",
+  "empty": "不含 HTML 標籤的文字會顯示在這裡",
+  "none": "此 HTML 中找不到可讀文字。",
+  "working": "正在轉換……",
+  "error": "無法轉換此 HTML。請嘗試較短的片段。",
+  "copy": "複製文字",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 TXT"
+}

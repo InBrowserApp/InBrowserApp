@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Collez du HTML ou ouvrez un fichier .html",
+  "example": "Essayer un exemple",
+  "sample": "<h2>Arts &amp; loisirs créatifs</h2>\n<p>Rendez-vous à l’<a href=\"https://example.org/map\">atelier</a>.</p>\n<ul><li>Papier</li><li>Peinture</li></ul>",
+  "clear": "Effacer",
+  "openFile": "Ouvrir",
+  "readError": "Impossible de lire ce fichier. Collez du HTML ou ouvrez un fichier UTF-8.",
+  "includeUrls": "Inclure les URL des liens",
+  "output": "Texte brut",
+  "empty": "Le texte sans balises HTML apparaîtra ici",
+  "none": "Aucun texte lisible trouvé dans ce HTML.",
+  "working": "Conversion…",
+  "error": "Impossible de convertir ce HTML. Essayez une section plus courte.",
+  "copy": "Copier le texte",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "download": "Télécharger en TXT"
+}

@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "HTML yapıştırın veya bir .html dosyası açın",
+  "example": "Örneği dene",
+  "sample": "<h2>Sanat &amp; el işleri</h2>\n<p><a href=\"https://example.org/map\">Atölyede</a> buluşalım.</p>\n<ul><li>Kâğıt</li><li>Boya</li></ul>",
+  "clear": "Temizle",
+  "openFile": "Dosya aç",
+  "readError": "Dosya okunamadı. HTML yapıştırın veya UTF-8 dosyası açın.",
+  "includeUrls": "Bağlantı URL’lerini ekle",
+  "output": "Düz metin",
+  "empty": "HTML etiketleri olmayan metin burada görünür",
+  "none": "Bu HTML içinde okunabilir metin bulunamadı.",
+  "working": "Dönüştürülüyor…",
+  "error": "Bu HTML dönüştürülemedi. Daha kısa bir bölüm deneyin.",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "download": "TXT indir"
+}

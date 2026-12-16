@@ -1828,6 +1828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-to-png-converter",
   },
   {
+    category: "text",
+    name: "เครื่องแปลง HTML เป็นข้อความ",
+    slug: "html-to-text-converter",
+  },
+  {
     category: "document",
     name: "โปรแกรมดูเอกสาร HTML",
     slug: "html-viewer",

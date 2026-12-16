@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Lim inn HTML eller åpne en .html-fil",
+  "example": "Prøv eksempel",
+  "sample": "<h2>Kunst &amp; håndverk</h2>\n<p>Vi møtes i <a href=\"https://example.org/map\">atelieret</a>.</p>\n<ul><li>Papir</li><li>Maling</li></ul>",
+  "clear": "Tøm",
+  "openFile": "Åpne fil",
+  "readError": "Kunne ikke lese filen. Lim inn HTML eller åpne en UTF-8-fil.",
+  "includeUrls": "Ta med lenke-URL-er",
+  "output": "Ren tekst",
+  "empty": "Tekst uten HTML-tagger vises her",
+  "none": "Ingen lesbar tekst funnet i denne HTML-koden.",
+  "working": "Konverterer …",
+  "error": "Kunne ikke konvertere HTML-koden. Prøv en kortere del.",
+  "copy": "Kopier tekst",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

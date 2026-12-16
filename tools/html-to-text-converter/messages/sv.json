@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Klistra in HTML eller öppna en .html-fil",
+  "example": "Prova exempel",
+  "sample": "<h2>Konst &amp; hantverk</h2>\n<p>Vi ses i <a href=\"https://example.org/map\">ateljén</a>.</p>\n<ul><li>Papper</li><li>Färg</li></ul>",
+  "clear": "Rensa",
+  "openFile": "Öppna fil",
+  "readError": "Det gick inte att läsa filen. Klistra in HTML eller öppna en UTF-8-fil.",
+  "includeUrls": "Inkludera länk-URL:er",
+  "output": "Ren text",
+  "empty": "Text utan HTML-taggar visas här",
+  "none": "Ingen läsbar text hittades i denna HTML.",
+  "working": "Omvandlar …",
+  "error": "Det gick inte att omvandla HTML-koden. Prova ett kortare avsnitt.",
+  "copy": "Kopiera text",
+  "copied": "Kopierat",
+  "copyFailed": "Kopiering misslyckades",
+  "download": "Ladda ned TXT"
+}

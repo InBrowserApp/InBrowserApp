@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Incolla HTML o apri un file .html",
+  "example": "Prova un esempio",
+  "sample": "<h2>Arte &amp; lavoretti</h2>\n<p>Ci vediamo allo <a href=\"https://example.org/map\">studio</a>.</p>\n<ul><li>Carta</li><li>Colori</li></ul>",
+  "clear": "Cancella",
+  "openFile": "Apri file",
+  "readError": "Impossibile leggere il file. Incolla HTML o apri un file UTF-8.",
+  "includeUrls": "Includi gli URL dei link",
+  "output": "Testo semplice",
+  "empty": "Qui appare il testo senza tag HTML",
+  "none": "Nessun testo leggibile trovato in questo HTML.",
+  "working": "Conversione…",
+  "error": "Impossibile convertire questo HTML. Prova una sezione più breve.",
+  "copy": "Copia testo",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "download": "Scarica TXT"
+}

@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Plak HTML of open een .html-bestand",
+  "example": "Voorbeeld proberen",
+  "sample": "<h2>Kunst &amp; ambacht</h2>\n<p>We ontmoeten elkaar in het <a href=\"https://example.org/map\">atelier</a>.</p>\n<ul><li>Papier</li><li>Verf</li></ul>",
+  "clear": "Wissen",
+  "openFile": "Bestand openen",
+  "readError": "Bestand lezen mislukt. Plak HTML of open een UTF-8-bestand.",
+  "includeUrls": "Link-URL’s opnemen",
+  "output": "Platte tekst",
+  "empty": "Hier verschijnt tekst zonder HTML-tags",
+  "none": "Geen leesbare tekst gevonden in deze HTML.",
+  "working": "Omzetten…",
+  "error": "Deze HTML kon niet worden omgezet. Probeer een korter deel.",
+  "copy": "Tekst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

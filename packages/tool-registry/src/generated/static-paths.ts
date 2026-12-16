@@ -33582,6 +33582,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "html-to-text-converter",
+    language: "ar",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "de",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "en",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "es",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "fr",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "he",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "hi",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "id",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "it",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "ja",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "ko",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "ms",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "nl",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "no",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "pl",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "pt",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "ru",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "sv",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "th",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "tr",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "vi",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "html-to-text-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "html-viewer",
     language: "ar",
   },
