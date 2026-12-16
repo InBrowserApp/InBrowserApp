@@ -1,13 +1,18 @@
 // Check both boundaries so an oversized or non-ASCII token cannot yield
 // a shorter address by matching a suffix or prefix of it.
 const candidate =
-  /(?<![\p{L}\p{M}\p{N}._%+@!#$&*/=?^~|-])([A-Za-z0-9_%+-][A-Za-z0-9._%+'!#$&*/=?^~|-]{0,63})@([A-Za-z0-9.-]{1,256})(?![\p{L}\p{M}\p{N}._@-])/gu
+  /(?<![\p{L}\p{M}\p{N}._%+@!#$&*/=?^~'’-])(?:\*{1,3})?['’]?([A-Za-z0-9_%+-][A-Za-z0-9._%+'!#$&*/=?^~|-]{0,63})@([A-Za-z0-9.-]{1,256})(?![\p{L}\p{M}\p{N}._@-])/gu
 const label = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?$/
 const suffix = /^(?:[A-Za-z]{2,63}|[Xx][Nn]--[A-Za-z0-9-]+)$/
 
 export function extractEmails(text: string) {
   const emails: string[] = []
-  for (const match of text.matchAll(candidate)) {
+  // A pipe inside an address is possible. Treat pipes as cell separators
+  // on rows that start with one, as in a Markdown table.
+  const source = text.replace(/^[ \t]*\|.*$/gm, (row) =>
+    row.replaceAll("|", " ")
+  )
+  for (const match of source.matchAll(candidate)) {
     const local = match[1]!
     const domain = match[2]!.replace(/\.+$/, "")
     if (

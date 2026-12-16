@@ -51,3 +51,31 @@ test("never returns fragments of malformed, oversized or internationalized addre
 test("folds only domain case", () => {
   expect(emailKey("Ana+Tag@Example.COM")).toBe("Ana+Tag@example.com")
 })
+test("rejects suffixes after apostrophes within unsupported local parts", () => {
+  expect(
+    extractEmails(
+      [
+        "O’Connor@example.org",
+        "josé.o'connor@example.com",
+        "x".repeat(64) + "'bob@example.org",
+      ].join(" ")
+    )
+  ).toEqual([])
+  expect(extractEmails("'o'connor@example.org' ‘a@b.com’")).toEqual([
+    "o'connor@example.org",
+    "a@b.com",
+  ])
+})
+test("recognizes Markdown emphasis and adjacent table addresses", () => {
+  expect(
+    extractEmails("**ana@example.com**\n|Name|ana@example.org|sam@example.org|")
+  ).toEqual(["ana@example.com", "ana@example.org", "sam@example.org"])
+  expect(extractEmails("ana@example.org|sam@example.org")).toEqual([
+    "ana@example.org",
+    "sam@example.org",
+  ])
+  expect(extractEmails("one*two@example.com abc|def@example.com")).toEqual([
+    "one*two@example.com",
+    "abc|def@example.com",
+  ])
+})

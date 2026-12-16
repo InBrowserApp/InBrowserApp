@@ -37,7 +37,7 @@ export function TextExtractor({
   messages: m,
   extract,
   filename,
-  matchKey,
+  matchKey = (value) => value,
 }: Readonly<{
   lang: string
   messages: Messages
@@ -59,7 +59,7 @@ export function TextExtractor({
   const seen = new Set<string>()
   const items = unique
     ? matches.filter((value) => {
-        const key = matchKey ? matchKey(value) : value
+        const key = matchKey(value)
         if (seen.has(key)) return false
         seen.add(key)
         return true
