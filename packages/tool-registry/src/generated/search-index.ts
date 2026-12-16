@@ -20627,6 +20627,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "concrete-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "concrete calculator",
+      "concrete volume",
+      "slab",
+      "footing",
+      "post hole",
+      "column",
+      "cubic yards",
+      "concrete bags",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخرسانة",
+        description:
+          "قدّر حجم الخرسانة للبلاطات والقواعد والأعمدة الدائرية بالياردة والقدم والمتر المكعب. أضف نسبة للهدر واحسب الأكياس من ناتج الكيس الموضح على الملصق.",
+      },
+      de: {
+        name: "Betonrechner",
+        description:
+          "Schätze das Betonvolumen für Platten, Fundamente und runde Säulen in Kubikyard, Kubikfuß und Kubikmeter. Berücksichtige einen Zuschlag und berechne die Sackzahl anhand der Ergiebigkeit auf dem Etikett.",
+      },
+      en: {
+        name: "Concrete Calculator",
+        description:
+          "Estimate concrete volume for slabs, footings and round columns in cubic yards, feet and meters. Include extra for waste and calculate bags from the yield on the label.",
+      },
+      es: {
+        name: "Calculadora de concreto",
+        description:
+          "Estima el volumen de concreto para losas, zapatas y columnas redondas en yardas, pies y metros cúbicos. Añade un extra por desperdicio y calcula los sacos según el rendimiento indicado.",
+      },
+      fr: {
+        name: "Calculateur de béton",
+        description:
+          "Estimez le volume de béton pour dalles, semelles et colonnes rondes en yards, pieds et mètres cubes. Ajoutez une marge pour les pertes et calculez les sacs selon le rendement indiqué.",
+      },
+      he: {
+        name: "מחשבון בטון",
+        description:
+          "העריכו נפח בטון למשטחים, יסודות ועמודים עגולים ביארדים, רגלים ומטרים מעוקבים. הוסיפו פחת וחשבו שקיות לפי התפוקה שעל התווית.",
+      },
+      hi: {
+        name: "कंक्रीट कैलकुलेटर",
+        description:
+          "स्लैब, नींव और गोल स्तंभों के लिए घन यार्ड, फुट और मीटर में कंक्रीट का अनुमान लगाएँ। अतिरिक्त मात्रा जोड़ें और बैग पर लिखी मिश्रित उपज से बैग गिनें।",
+      },
+      id: {
+        name: "Kalkulator Beton",
+        description:
+          "Perkirakan volume beton untuk pelat, fondasi, dan kolom bundar dalam yard, kaki, dan meter kubik. Tambahkan cadangan dan hitung kantong dari hasil campuran pada label.",
+      },
+      it: {
+        name: "Calcolatore del calcestruzzo",
+        description:
+          "Stima il volume di calcestruzzo per solette, fondazioni e colonne rotonde in iarde, piedi e metri cubi. Aggiungi una quota per gli scarti e calcola i sacchi dal rendimento indicato.",
+      },
+      ja: {
+        name: "コンクリート必要量計算機",
+        description:
+          "スラブ、基礎、円柱に必要なコンクリート量を立方ヤード、立方フィート、立方メートルで見積もります。余分量を加え、袋に記載された練り上がり量から袋数を計算できます。",
+      },
+      ko: {
+        name: "콘크리트 계산기",
+        description:
+          "슬래브, 기초와 원형 기둥의 콘크리트 부피를 세제곱야드, 세제곱피트와 세제곱미터로 추정하세요. 여유분을 포함하고 포장에 표시된 혼합 후 부피로 포대 수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Konkrit",
+        description:
+          "Anggarkan isi padu konkrit untuk papak, tapak dan tiang bulat dalam ela, kaki dan meter padu. Tambah lebihan dan kira beg daripada hasil bancuhan pada label.",
+      },
+      nl: {
+        name: "Betoncalculator",
+        description:
+          "Schat het betonvolume voor platen, funderingen en ronde kolommen in kubieke yards, voet en meters. Voeg extra toe voor verlies en bereken zakken met de opbrengst op het etiket.",
+      },
+      no: {
+        name: "Betongkalkulator",
+        description:
+          "Beregn betongvolum for plater, fundamenter og runde søyler i kubikkyard, kubikkfot og kubikkmeter. Legg til svinn og beregn antall sekker ut fra utbyttet på etiketten.",
+      },
+      pl: {
+        name: "Kalkulator betonu",
+        description:
+          "Oszacuj objętość betonu na płyty, fundamenty i okrągłe słupy w jardach, stopach i metrach sześciennych. Dodaj zapas i oblicz liczbę worków z wydajności podanej na opakowaniu.",
+      },
+      pt: {
+        name: "Calculadora de concreto",
+        description:
+          "Estime o volume de concreto para lajes, sapatas e colunas redondas em jardas, pés e metros cúbicos. Inclua uma margem para perdas e calcule os sacos pelo rendimento indicado.",
+      },
+      ru: {
+        name: "Калькулятор бетона",
+        description:
+          "Оцените объём бетона для плит, фундаментов и круглых колонн в кубических ярдах, футах и метрах. Добавьте запас и рассчитайте число мешков по выходу на упаковке.",
+      },
+      sv: {
+        name: "Betongkalkylator",
+        description:
+          "Beräkna betongvolym för plattor, fundament och runda pelare i kubikyard, kubikfot och kubikmeter. Lägg till spill och beräkna säckar utifrån utbytet på etiketten.",
+      },
+      th: {
+        name: "เครื่องคำนวณคอนกรีต",
+        description:
+          "ประมาณปริมาตรคอนกรีตสำหรับพื้น ฐานราก และเสากลมเป็นลูกบาศก์หลา ฟุต และเมตร เพิ่มเผื่อสูญเสียและคำนวณจำนวนถุงจากปริมาตรหลังผสมบนฉลาก",
+      },
+      tr: {
+        name: "Beton Hesaplayıcı",
+        description:
+          "Döşeme, temel ve yuvarlak sütunlar için beton hacmini yarda küp, fit küp ve metreküp cinsinden tahmin edin. Fire payı ekleyin ve etiketteki verimden torba sayısını hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính bê tông",
+        description:
+          "Ước tính thể tích bê tông cho bản sàn, móng và cột tròn theo yard khối, foot khối và mét khối. Cộng phần hao hụt và tính số bao theo thể tích sau trộn trên nhãn.",
+      },
+      "zh-CN": {
+        name: "混凝土用量计算器",
+        description:
+          "估算板、基础和圆柱所需的混凝土体积，以立方码、立方英尺和立方米显示。可计入额外损耗，并根据包装所标拌合产量计算袋数。",
+      },
+      "zh-TW": {
+        name: "混凝土用量計算機",
+        description:
+          "估算板、基礎和圓柱所需的混凝土體積，以立方碼、立方英尺和立方公尺顯示。可計入額外損耗，並根據包裝所標拌合產量計算袋數。",
+      },
+    },
+  },
+  {
     slug: "cookie-parser",
     category: "web",
     icon: "network",

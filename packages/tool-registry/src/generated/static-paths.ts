@@ -14630,6 +14630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "concrete-calculator",
+    language: "ar",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "de",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "en",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "es",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "fr",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "he",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "hi",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "id",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "it",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "ja",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "ko",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "ms",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "nl",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "no",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "pl",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "pt",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "ru",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "sv",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "th",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "tr",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "vi",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "concrete-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cookie-parser",
     language: "ar",
   },

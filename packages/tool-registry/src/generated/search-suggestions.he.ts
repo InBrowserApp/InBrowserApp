@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compound-interest-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון בטון",
+    slug: "concrete-calculator",
+  },
+  {
     category: "web",
     name: "מפרש Cookie",
     slug: "cookie-parser",
