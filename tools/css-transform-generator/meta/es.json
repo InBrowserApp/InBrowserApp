@@ -1,0 +1,4 @@
+{
+  "name": "Generador CSS transform",
+  "description": "Previsualiza transformaciones CSS 2D al girar, escalar, sesgar y mover un elemento. Elige el origen de transformación y copia las declaraciones CSS para tu hoja de estilos."
+}

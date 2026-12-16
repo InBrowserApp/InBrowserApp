@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "css-specificity-calculator",
   },
   {
+    category: "web",
+    name: "CSS ट्रांसफ़ॉर्म जनरेटर",
+    slug: "css-transform-generator",
+  },
+  {
     category: "spreadsheet",
     name: "CSV संपादक",
     slug: "csv-editor",

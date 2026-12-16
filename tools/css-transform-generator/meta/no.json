@@ -1,0 +1,4 @@
+{
+  "name": "CSS transform-generator",
+  "description": "Forhåndsvis 2D-transformasjoner i CSS mens du roterer, skalerer, skråstiller og flytter et element. Velg transformasjonens origo og kopier CSS-deklarasjonene."
+}
