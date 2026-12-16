@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku-Löser",
+  "description": "Gib ein 9×9-Sudoku ein oder füge es als Text ein. Finde doppelte Ziffern, prüfe die Eindeutigkeit und lass dir ein Feld oder die ganze Lösung anzeigen."
+}

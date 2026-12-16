@@ -1,0 +1,4 @@
+{
+  "name": "Sudokuløser",
+  "description": "Skriv inn eller lim inn en sudoku på 9×9 ruter. Finn gjentatte tall og sjekk om oppgaven har én løsning. Vis én rute eller løs hele brettet og kopier svaret."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Solveur de sudoku",
+  "description": "Saisissez ou collez une grille de sudoku 9×9 pour repérer les doublons et vérifier si la solution est unique. Révélez une case ou résolvez la grille et copiez la solution."
+}

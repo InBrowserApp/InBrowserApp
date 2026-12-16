@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku Çözücü",
+  "description": "9×9 Sudoku tablosunu girin veya yapıştırın. Tekrarlanan rakamları bulun, çözümün tek olup olmadığını kontrol edin. Bir hücreyi açın ya da tüm çözümü kopyalayın."
+}

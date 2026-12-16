@@ -1,0 +1,4 @@
+{
+  "name": "Solucionador de sudoku",
+  "description": "Digite ou cole um sudoku 9×9 para encontrar números repetidos e verificar se há uma única solução. Revele uma casa ou resolva a grade inteira e copie a solução."
+}

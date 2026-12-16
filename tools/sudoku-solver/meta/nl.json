@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku-oplosser",
+  "description": "Voer een sudoku van 9×9 in of plak de puzzel. Spoor dubbele cijfers op en controleer of er één oplossing is. Onthul één vakje of kopieer de hele oplossing."
+}

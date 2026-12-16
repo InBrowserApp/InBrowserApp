@@ -1,0 +1,4 @@
+{
+  "name": "Sudokulösare",
+  "description": "Skriv in eller klistra in ett sudoku med 9×9 rutor. Hitta dubbletter och kontrollera om lösningen är unik. Visa en ruta eller lös hela sudokut och kopiera svaret."
+}

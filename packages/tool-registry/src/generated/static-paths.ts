@@ -74430,6 +74430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sudoku-solver",
+    language: "ar",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "de",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "en",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "es",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "fr",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "he",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "hi",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "id",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "it",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "ja",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "ko",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "ms",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "nl",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "no",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "pl",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "pt",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "ru",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "sv",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "th",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "tr",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "vi",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "zh-CN",
+  },
+  {
+    slug: "sudoku-solver",
+    language: "zh-TW",
+  },
+  {
     slug: "sup-to-srt-converter",
     language: "ar",
   },
