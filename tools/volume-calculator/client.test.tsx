@@ -85,3 +85,38 @@ test("switches shapes, changes units and clears invalid results before copying",
   })
   expect(screen.getByText("1E-15")).toBeTruthy()
 })
+
+test("keeps the same sphere when switching localized diameter and radius", () => {
+  render(<Calculator messages={m} lang="de" />)
+  fireEvent.change(screen.getByLabelText(m.shape), {
+    target: { value: "sphere" },
+  })
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  const type = (value: string) =>
+    fireEvent.change(screen.getByRole("textbox"), { target: { value } })
+  const result = () => screen.getAllByRole("definition")[0]!.textContent
+  click(m.clear)
+  click(m.radius)
+  expect(screen.getByRole("textbox")).toHaveProperty("value", "")
+  click(m.diameter)
+  fireEvent.change(screen.getByLabelText("Diameter · Unit"), {
+    target: { value: "in" },
+  })
+  type("21,5")
+  const volume = result()
+  click(m.radius)
+  click(m.radius)
+  expect(screen.getByRole("textbox")).toHaveProperty("value", "10,75")
+  expect(screen.getByLabelText("Radius · Unit")).toHaveProperty("value", "in")
+  expect(result()).toBe(volume)
+  type("17,25")
+  click(m.diameter)
+  expect(screen.getByRole("textbox")).toHaveProperty("value", "34,5")
+  type("9".repeat(24))
+  const large = result()
+  click(m.radius)
+  expect(result()).toBe(large)
+  click(m.diameter)
+  expect(screen.getByRole("textbox")).toHaveProperty("value", "9".repeat(24))
+})

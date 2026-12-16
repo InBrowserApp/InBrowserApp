@@ -5,6 +5,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
+  convertRound,
   formulas,
   symbols,
   units,
@@ -111,7 +112,14 @@ export default function VolumeCalculator({
                 aria-pressed={k === round}
                 className="h-auto min-h-11 whitespace-normal"
                 variant={k === round ? "default" : "outline"}
-                onClick={() => setRound(k)}
+                onClick={() => {
+                  if (k === round) return
+                  setInput({
+                    ...input,
+                    [k]: convertRound(input[round], k, lang),
+                  })
+                  setRound(k)
+                }}
               >
                 {m[k]}
               </Button>
@@ -139,7 +147,12 @@ export default function VolumeCalculator({
                   className="h-11 tabular-nums md:text-base"
                   aria-invalid={invalid}
                   aria-describedby={invalid ? id + "error" : undefined}
-                  onChange={(e) => change({ text: e.currentTarget.value })}
+                  onChange={(e) =>
+                    change({
+                      text: e.currentTarget.value,
+                      converted: undefined,
+                    })
+                  }
                 />
                 <select
                   className={selectClass}
@@ -176,7 +189,7 @@ export default function VolumeCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready || !volume}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}

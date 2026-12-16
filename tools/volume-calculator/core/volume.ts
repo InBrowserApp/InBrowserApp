@@ -37,12 +37,45 @@ export const symbols = {
   diameter: "d",
   radius: "r",
 }
-export type Field = keyof typeof symbols
-export type Measurement = { text: string; unit: keyof typeof lengths }
+type Field = keyof typeof symbols
+export type Measurement = {
+  text: string
+  unit: keyof typeof lengths
+  converted?: Decimal
+}
 export type Dimensions = Record<Field, Measurement>
 
 const D = Decimal.clone({ precision: 90 })
 const pi = D.acos(-1)
+
+function read(field: Measurement, lang: string) {
+  // A converted length may need more characters than the user's original input.
+  if (field.converted) return field.converted
+  const raw = field.text.trim()
+  if (raw.length > 24 || /[eE]/.test(raw)) return null
+  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+  if (parsed.kind !== "valid") return null
+  const n = new D(parsed.value)
+  return n.gt(0) ? n : null
+}
+
+export function convertRound(
+  field: Measurement,
+  target: Round,
+  lang: string
+): Measurement {
+  const value = read(field, lang)
+  if (!value) return field
+  const converted = target === "radius" ? value.div(2) : value.times(2)
+  const separator = new Intl.NumberFormat(lang)
+    .formatToParts(1.1)
+    .find((part) => part.type === "decimal")!.value
+  return {
+    text: converted.toFixed().replace(".", separator),
+    unit: field.unit,
+    converted,
+  }
+}
 
 export function calculate(
   shape: Shape,
@@ -61,15 +94,11 @@ export function calculate(
   const errors: Field[] = []
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
-    const { text, unit } = input[key]
-    const raw = text.trim()
-    if (!raw) continue
-    const parsed =
-      raw.length > 24 || /[eE]/.test(raw)
-        ? null
-        : parseDecimalText(raw, lang, { allowGrouping: false })
-    if (parsed?.kind !== "valid" || new D(parsed.value).lte(0)) errors.push(key)
-    else values[key] = new D(parsed.value).times(lengths[unit])
+    const field = input[key]
+    if (!field.text.trim()) continue
+    const value = read(field, lang)
+    if (value) values[key] = value.times(lengths[field.unit])
+    else errors.push(key)
   }
   if (fields.some((key) => !values[key])) return { fields, errors }
   const { length, width, side, height, diameter, radius } = values
