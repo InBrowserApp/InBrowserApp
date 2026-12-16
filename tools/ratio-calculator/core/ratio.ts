@@ -3,6 +3,7 @@ import {
   formatFraction,
   multiplyFractions,
   parseFraction,
+  reduceFraction,
   type Fraction,
 } from "@workspace/fraction-math"
 
@@ -11,7 +12,12 @@ export function parseTerm(text: string, lang: string) {
   const parsed = parseFraction(text, lang)
   if (parsed.kind === "empty") return null
   if (parsed.kind !== "valid" || parsed.value.numerator <= 0n) return "invalid"
-  return parsed.value
+  return reduceFraction(parsed.value)
+}
+
+function factor(value: Fraction) {
+  const text = formatFraction(value)
+  return value.denominator === 1n ? text : `(${text})`
 }
 
 function simplify(a: Fraction, b: Fraction) {
@@ -37,7 +43,7 @@ export function calculate(terms: (Fraction | null | "invalid")[]) {
       label: "missing",
       letter,
       value: formatFraction(divideFractions(multiplyFractions(x, y), z)),
-      step: `${letter} = ${formatFraction(x)} × ${formatFraction(y)} ÷ ${formatFraction(z)}`,
+      step: `${letter} = ${factor(x)} × ${factor(y)} ÷ ${factor(z)}`,
     } as const
   }
   if (b && c && d) return solve("A", b, c, d)

@@ -28,7 +28,7 @@ test("reduces either pair and compares without rounding", () => {
   expect(solve("1", "", "1", "")).toBeNull()
   expect(solve("3", "7", "6", "14")?.label).toBe("equal")
   expect(solve("3", "7", "6", "14.00000000000000001")?.label).toBe("unequal")
-  expect(parseTerm("0,75", "de")).toEqual({ numerator: 75n, denominator: 100n })
+  expect(parseTerm("0,75", "de")).toEqual({ numerator: 3n, denominator: 4n })
   for (const v of ["0", "-3", "a", "1/0", "1".repeat(81)])
     expect(solve("1", "2", "3", v)).toBeNull()
 })
@@ -42,6 +42,12 @@ test("tries the recipe, compares, recovers from an error and clears", () => {
   const c = screen.getByRole("textbox", { name: "Second ratio C" })
   const set = (value: string) => fireEvent.change(c, { target: { value } })
   set("0")
+  expect(c.getAttribute("aria-describedby")).toBe(
+    screen.getByText(m.invalid).id
+  )
+  expect(
+    screen.getAllByRole("textbox")[0]?.getAttribute("aria-describedby")
+  ).toBe(screen.getByText(m.hint).id)
   expect(screen.getByText(m.invalid)).toBeTruthy()
   expect(screen.queryByText(m.missing)).toBeNull()
   set("4.5")
@@ -51,4 +57,15 @@ test("tries the recipe, compares, recovers from an error and clears", () => {
   fireEvent.click(button(m.clear))
   expect(screen.queryByText(m.unequal)).toBeNull()
   expect(document.activeElement).toBe(screen.getAllByRole("textbox")[0])
+})
+
+test("groups and reduces fractional factors in the displayed expression", () => {
+  expect(solve("1", "0.50", "", "3")).toMatchObject({
+    value: "6",
+    step: "C = 1 × 3 ÷ (1/2)",
+  })
+  expect(solve("2/4", "3", "", "0.75")).toMatchObject({
+    value: "1/8",
+    step: "C = (1/2) × (3/4) ÷ 3",
+  })
 })

@@ -70,7 +70,9 @@ export default function RatioCalculator({
                     autoComplete="off"
                     spellCheck={false}
                     aria-invalid={terms[i] === "invalid"}
-                    aria-describedby={invalid ? hint + "-error" : hint}
+                    aria-describedby={
+                      terms[i] === "invalid" ? hint + "-error" : hint
+                    }
                     className="h-12 min-w-0 text-center font-mono text-foreground md:text-lg"
                     placeholder={
                       empty
