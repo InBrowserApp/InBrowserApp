@@ -71340,6 +71340,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mortgage-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "mortgage calculator",
+      "monthly mortgage payment",
+      "home loan",
+      "down payment",
+      "property tax",
+      "mortgage insurance",
+      "PMI",
+      "HOA fees",
+      "housing costs",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القرض العقاري",
+        description:
+          "احسب قسط القرض العقاري الشهري من سعر المنزل والدفعة الأولى والفائدة ومدة السداد. أضف الضريبة والتأمين والرسوم لتقدير تكلفة السكن الشهرية.",
+      },
+      de: {
+        name: "Rechner für Baufinanzierung",
+        description:
+          "Berechne deine Kreditrate pro Monat aus Kaufpreis, Eigenkapital, Sollzins und Laufzeit. Berücksichtige auch Grundsteuer, Versicherungen und Hausgeld.",
+      },
+      en: {
+        name: "Mortgage Calculator",
+        description:
+          "Estimate your monthly mortgage payment from home price, down payment, interest rate and term. Include property tax, insurance and fees to see your housing budget.",
+      },
+      es: {
+        name: "Simulador de hipoteca",
+        description:
+          "Calcula la cuota mensual de tu hipoteca según el precio, la entrada, el interés y el plazo. Suma impuestos, seguros y gastos de comunidad al presupuesto.",
+      },
+      fr: {
+        name: "Simulateur de prêt immobilier",
+        description:
+          "Estimez la mensualité de votre prêt immobilier selon le prix, l’apport, le taux et la durée. Ajoutez la taxe foncière, les assurances et les charges de copropriété.",
+      },
+      he: {
+        name: "מחשבון משכנתא",
+        description:
+          "חשבו את ההחזר החודשי לפי מחיר הדירה, ההון העצמי, הריבית ותקופת המשכנתא. הוסיפו ארנונה, ביטוח ודמי ועד בית כדי לאמוד את הוצאות הדיור.",
+      },
+      hi: {
+        name: "होम लोन EMI कैलकुलेटर",
+        description:
+          "घर की कीमत, डाउन पेमेंट, ब्याज दर और अवधि से होम लोन की EMI निकालें। प्रॉपर्टी टैक्स, बीमा और सोसाइटी शुल्क जोड़कर घर का मासिक खर्च जानें।",
+      },
+      id: {
+        name: "Kalkulator KPR",
+        description:
+          "Hitung cicilan KPR bulanan dari harga rumah, uang muka, suku bunga, dan tenor. Tambahkan pajak, asuransi, dan iuran untuk memperkirakan biaya hunian per bulan.",
+      },
+      it: {
+        name: "Calcolo rata mutuo",
+        description:
+          "Calcola la rata mensile del mutuo in base a prezzo della casa, anticipo, tasso e durata. Aggiungi imposte, assicurazioni e spese condominiali per stimare la spesa mensile.",
+      },
+      ja: {
+        name: "住宅ローンシミュレーション",
+        description:
+          "物件価格、頭金、金利、返済期間から住宅ローンの毎月の返済額と利息総額を試算。固定資産税や保険料、管理費を含めた毎月の住居費も確認できます。",
+      },
+      ko: {
+        name: "주택담보대출 계산기",
+        description:
+          "주택 가격, 자기자금, 연이율과 대출 기간을 입력해 매월 갚을 원리금과 총이자를 계산하세요. 재산세, 보험료, 관리비를 포함한 월 주거비도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pinjaman Rumah",
+        description:
+          "Kira ansuran bulanan pinjaman rumah berdasarkan harga rumah, deposit, kadar faedah dan tempoh pinjaman. Tambahkan cukai, insurans dan yuran untuk menganggarkan kos perumahan.",
+      },
+      nl: {
+        name: "Hypotheekcalculator",
+        description:
+          "Bereken je maandlasten op basis van de koopsom, je eigen inleg, de hypotheekrente en de looptijd. Tel belastingen, verzekeringen en de VvE-bijdrage mee.",
+      },
+      no: {
+        name: "Boliglånskalkulator",
+        description:
+          "Beregn hva boliglånet koster per måned ut fra kjøpesum, egenkapital, rente og løpetid. Ta med eiendomsskatt, forsikring og felleskostnader i budsjettet.",
+      },
+      pl: {
+        name: "Kalkulator kredytu hipotecznego",
+        description:
+          "Oblicz ratę kredytu hipotecznego według ceny nieruchomości, wkładu własnego, oprocentowania i okresu spłaty. Uwzględnij podatek, ubezpieczenia i opłaty.",
+      },
+      pt: {
+        name: "Simulador de financiamento imobiliário",
+        description:
+          "Calcule a parcela mensal pelo valor do imóvel, entrada, juros e prazo. Inclua imposto sobre o imóvel, seguros e condomínio para estimar o custo mensal da moradia.",
+      },
+      ru: {
+        name: "Ипотечный калькулятор",
+        description:
+          "Укажите цену жилья, взнос, ставку и срок для расчёта платежа по ипотеке. Добавьте налог, страховку и взносы в ТСЖ для оценки расходов.",
+      },
+      sv: {
+        name: "Bolånekalkyl",
+        description:
+          "Beräkna vad bolånet kostar per månad utifrån bostadens pris, kontantinsats, ränta och löptid. Ta med fastighetsskatt, försäkring och månadsavgift.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ่อนบ้าน",
+        description:
+          "คำนวณค่างวดบ้านและดอกเบี้ยรวมจากราคาบ้าน เงินดาวน์ อัตราดอกเบี้ย และระยะเวลากู้ พร้อมประเมินค่าใช้จ่ายรายเดือนเมื่อรวมภาษี เบี้ยประกัน และค่าส่วนกลาง",
+      },
+      tr: {
+        name: "Konut Kredisi Hesaplama",
+        description:
+          "Konut fiyatı, peşinat, yıllık faiz oranı ve vadeye göre aylık taksiti hesaplayın. Emlak vergisi, sigorta ve aidatı ekleyerek aylık konut giderinizi görün.",
+      },
+      vi: {
+        name: "Công cụ tính khoản vay mua nhà",
+        description:
+          "Tính số tiền trả góp mua nhà hằng tháng dựa trên giá nhà, khoản trả trước, lãi suất và thời hạn vay. Ước tính tổng chi phí khi cộng thêm thuế, bảo hiểm và phí quản lý.",
+      },
+      "zh-CN": {
+        name: "房贷计算器",
+        description:
+          "根据房价、首付、年利率和贷款年限计算等额本息月供及利息总额。加上房产税、保险和物业费，估算每月住房总支出。",
+      },
+      "zh-TW": {
+        name: "房貸試算",
+        description:
+          "輸入房價、頭期款、年利率和貸款年限，試算房貸月付金及總利息。加計房屋稅、保險費與管理費，掌握每月住房支出。",
+      },
+    },
+  },
+  {
     slug: "mouse-tester",
     category: "device",
     icon: "mouse",

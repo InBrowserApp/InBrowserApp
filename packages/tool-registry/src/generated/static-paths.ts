@@ -50878,6 +50878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mortgage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "de",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "en",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "es",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "he",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "id",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "it",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "no",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "th",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mortgage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "mouse-tester",
     language: "ar",
   },

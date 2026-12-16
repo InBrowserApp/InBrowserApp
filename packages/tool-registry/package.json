@@ -560,6 +560,7 @@
     "@tool/molecular-structure-viewer": "workspace:*",
     "@tool/monitor-gradient-test": "workspace:*",
     "@tool/morse-code-converter": "workspace:*",
+    "@tool/mortgage-calculator": "workspace:*",
     "@tool/mouse-tester": "workspace:*",
     "@tool/mov-to-mp4-converter": "workspace:*",
     "@tool/mp3-tag-editor": "workspace:*",

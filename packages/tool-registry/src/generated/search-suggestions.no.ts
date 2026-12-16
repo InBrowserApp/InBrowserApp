@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "morse-code-converter",
   },
   {
+    category: "finance",
+    name: "Boliglånskalkulator",
+    slug: "mortgage-calculator",
+  },
+  {
     category: "device",
     name: "Mustester",
     slug: "mouse-tester",

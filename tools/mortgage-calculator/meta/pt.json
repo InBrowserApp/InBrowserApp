@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de financiamento imobiliário",
+  "description": "Calcule a parcela mensal pelo valor do imóvel, entrada, juros e prazo. Inclua imposto sobre o imóvel, seguros e condomínio para estimar o custo mensal da moradia."
+}
