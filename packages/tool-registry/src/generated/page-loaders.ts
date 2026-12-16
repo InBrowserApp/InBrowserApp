@@ -851,6 +851,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "reverse-ip-lookup": () => import("@tool/reverse-ip-lookup/page"),
   "rhythm-dictation": () => import("@tool/rhythm-dictation/page"),
   "rich-text-cleaner": () => import("@tool/rich-text-cleaner/page"),
+  "right-triangle-calculator": () =>
+    import("@tool/right-triangle-calculator/page"),
   "ripemd128-hash-text-or-file": () =>
     import("@tool/ripemd128-hash-text-or-file/page"),
   "ripemd160-hash-text-or-file": () =>

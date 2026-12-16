@@ -3443,6 +3443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rich-text-cleaner",
   },
   {
+    category: "math",
+    name: "Kalkulator Segitiga Siku-siku",
+    slug: "right-triangle-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash RIPEMD-128 Teks atau File",
     slug: "ripemd128-hash-text-or-file",
