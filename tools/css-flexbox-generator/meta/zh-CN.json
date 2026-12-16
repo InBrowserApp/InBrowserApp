@@ -1,0 +1,4 @@
+{
+  "name": "CSS Flexbox 布局生成器",
+  "description": "通过实时预览构建 CSS Flexbox 布局。调整方向、换行、对齐和间距，然后复制弹性容器的 CSS。"
+}

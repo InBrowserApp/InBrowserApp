@@ -1,0 +1,17 @@
+{
+  "center": "居中排列",
+  "toolbar": "工具栏",
+  "tags": "换行标签",
+  "preview": "实时预览",
+  "count": "预览项目数",
+  "direction": "方向",
+  "wrap": "换行",
+  "justify": "主轴",
+  "align": "交叉轴",
+  "lines": "行对齐",
+  "gap": "间距",
+  "copy": "复制 CSS",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "hint": "CSS 应用于容器。带编号的项目和预览尺寸仅作示例。"
+}

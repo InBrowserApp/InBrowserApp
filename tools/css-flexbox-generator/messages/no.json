@@ -1,0 +1,17 @@
+{
+  "center": "Sentrer elementer",
+  "toolbar": "Verktøylinje",
+  "tags": "Etiketter med linjebryting",
+  "preview": "Direkte forhåndsvisning",
+  "count": "Forhåndsviste elementer",
+  "direction": "Retning",
+  "wrap": "Linjebryting",
+  "justify": "Hovedakse",
+  "align": "Tverrakse",
+  "lines": "Linjejustering",
+  "gap": "Mellomrom",
+  "copy": "Kopier CSS",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "hint": "CSS-en gjelder beholderen. De nummererte elementene og størrelsen på forhåndsvisningen er bare eksempler."
+}

@@ -1,0 +1,17 @@
+{
+  "center": "Elemente zentrieren",
+  "toolbar": "Werkzeugleiste",
+  "tags": "Umgebrochene Tags",
+  "preview": "Live-Vorschau",
+  "count": "Vorschauelemente",
+  "direction": "Richtung",
+  "wrap": "Umbruch",
+  "justify": "Hauptachse",
+  "align": "Querachse",
+  "lines": "Zeilenausrichtung",
+  "gap": "Abstand",
+  "copy": "CSS kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "hint": "Das CSS gilt für den Container. Die nummerierten Elemente und die Vorschaugröße sind nur Beispiele."
+}

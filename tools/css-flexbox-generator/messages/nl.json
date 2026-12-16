@@ -1,0 +1,17 @@
+{
+  "center": "Items centreren",
+  "toolbar": "Werkbalk",
+  "tags": "Doorlopende tags",
+  "preview": "Live voorbeeld",
+  "count": "Voorbeelditems",
+  "direction": "Richting",
+  "wrap": "Terugloop",
+  "justify": "Hoofdas",
+  "align": "Dwarsas",
+  "lines": "Regeluitlijning",
+  "gap": "Tussenruimte",
+  "copy": "CSS kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "hint": "De CSS geldt voor de container. De genummerde items en de voorbeeldgrootte zijn alleen voorbeelden."
+}

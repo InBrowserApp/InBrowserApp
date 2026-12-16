@@ -1,0 +1,17 @@
+{
+  "center": "Pusatkan item",
+  "toolbar": "Bilah alat",
+  "tags": "Tag membungkus",
+  "preview": "Pratinjau langsung",
+  "count": "Item pratinjau",
+  "direction": "Arah",
+  "wrap": "Pembungkusan",
+  "justify": "Sumbu utama",
+  "align": "Sumbu silang",
+  "lines": "Perataan baris",
+  "gap": "Jarak",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "hint": "CSS berlaku untuk kontainer. Item bernomor dan ukuran pratinjau hanyalah contoh."
+}

@@ -1,0 +1,17 @@
+{
+  "center": "Centrer les éléments",
+  "toolbar": "Barre d’outils",
+  "tags": "Étiquettes sur plusieurs lignes",
+  "preview": "Aperçu en direct",
+  "count": "Éléments d’exemple",
+  "direction": "Direction",
+  "wrap": "Retour à la ligne",
+  "justify": "Axe principal",
+  "align": "Axe transversal",
+  "lines": "Alignement des lignes",
+  "gap": "Espacement",
+  "copy": "Copier le CSS",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "hint": "Le CSS s’applique au conteneur. Les éléments numérotés et la taille de l’aperçu sont des exemples."
+}

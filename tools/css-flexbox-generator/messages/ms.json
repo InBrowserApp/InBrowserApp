@@ -1,0 +1,17 @@
+{
+  "center": "Tengahkan item",
+  "toolbar": "Bar alat",
+  "tags": "Tag berbalut",
+  "preview": "Pratonton langsung",
+  "count": "Item pratonton",
+  "direction": "Arah",
+  "wrap": "Pembalutan",
+  "justify": "Paksi utama",
+  "align": "Paksi silang",
+  "lines": "Penjajaran baris",
+  "gap": "Jarak",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "hint": "CSS digunakan pada bekas. Item bernombor dan saiz pratonton hanyalah contoh."
+}

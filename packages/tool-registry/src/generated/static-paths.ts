@@ -15918,6 +15918,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-flexbox-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "de",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "en",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "es",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "he",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "id",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "it",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "no",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "th",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-flexbox-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-gradient-generator",
     language: "ar",
   },

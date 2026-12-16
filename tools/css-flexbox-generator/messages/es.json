@@ -1,0 +1,17 @@
+{
+  "center": "Centrar elementos",
+  "toolbar": "Barra de herramientas",
+  "tags": "Etiquetas en varias líneas",
+  "preview": "Vista previa en directo",
+  "count": "Elementos de muestra",
+  "direction": "Dirección",
+  "wrap": "Ajuste de línea",
+  "justify": "Eje principal",
+  "align": "Eje transversal",
+  "lines": "Alineación de líneas",
+  "gap": "Espacio",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "hint": "El CSS se aplica al contenedor. Los elementos numerados y el tamaño de la vista previa son solo ejemplos."
+}

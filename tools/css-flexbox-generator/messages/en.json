@@ -1,0 +1,17 @@
+{
+  "center": "Center items",
+  "toolbar": "Toolbar",
+  "tags": "Wrapping tags",
+  "preview": "Live preview",
+  "count": "Preview items",
+  "direction": "Direction",
+  "wrap": "Wrapping",
+  "justify": "Main axis",
+  "align": "Cross axis",
+  "lines": "Line alignment",
+  "gap": "Gap",
+  "copy": "Copy CSS",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "hint": "The CSS applies to the container. The numbered items and preview size are examples only."
+}
