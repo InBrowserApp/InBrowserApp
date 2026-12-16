@@ -1,0 +1,21 @@
+{
+  "source": "Texte d’origine",
+  "paste": "Collez votre texte ici",
+  "example": "Essayer un exemple",
+  "clear": "Tout effacer",
+  "find": "Rechercher",
+  "query": "Texte à rechercher",
+  "replace": "Remplacer par",
+  "remove": "Laissez vide pour supprimer les occurrences",
+  "match": "Respecter la casse",
+  "result": "Résultat",
+  "preview": "Saisissez le texte d’origine et le texte à rechercher",
+  "matches": "Occurrences : {count}",
+  "none": "Aucune occurrence. Vérifiez l’orthographe et la casse.",
+  "deleted": "Tout le texte a été supprimé.",
+  "large": "L’aperçu est trop volumineux. Raccourcissez le texte d’origine ou le remplacement.",
+  "long": "Pour les recherches longues, activez Respecter la casse ou raccourcissez le texte recherché.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

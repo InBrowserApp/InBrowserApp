@@ -1,0 +1,21 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej tutaj tekst",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść wszystko",
+  "find": "Znajdź",
+  "query": "Tekst do znalezienia",
+  "replace": "Zamień na",
+  "remove": "Pozostaw puste, aby usunąć dopasowania",
+  "match": "Uwzględnij wielkość liter",
+  "result": "Wynik",
+  "preview": "Wpisz tekst źródłowy i szukany tekst",
+  "matches": "Dopasowania: {count}",
+  "none": "Brak dopasowań. Sprawdź pisownię i wielkość liter.",
+  "deleted": "Cały tekst usunięty.",
+  "large": "Podgląd jest zbyt duży. Skróć tekst źródłowy lub tekst zamienny.",
+  "long": "Przy długim wyszukiwaniu włącz uwzględnianie wielkości liter lub skróć szukany tekst.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

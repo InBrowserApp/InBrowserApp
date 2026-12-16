@@ -1,0 +1,21 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla qui il testo",
+  "example": "Prova un esempio",
+  "clear": "Cancella tutto",
+  "find": "Trova",
+  "query": "Testo da trovare",
+  "replace": "Sostituisci con",
+  "remove": "Lascia vuoto per eliminare le corrispondenze",
+  "match": "Distingui maiuscole e minuscole",
+  "result": "Risultato",
+  "preview": "Inserisci il testo originale e quello da trovare",
+  "matches": "Corrispondenze: {count}",
+  "none": "Nessuna corrispondenza. Controlla ortografia e maiuscole.",
+  "deleted": "Tutto il testo è stato rimosso.",
+  "large": "L’anteprima è troppo grande. Accorcia il testo originale o la sostituzione.",
+  "long": "Per ricerche lunghe, attiva Distingui maiuscole e minuscole o accorcia il testo cercato.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

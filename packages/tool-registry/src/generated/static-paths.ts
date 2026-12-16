@@ -26038,6 +26038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "find-and-replace-text",
+    language: "ar",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "de",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "en",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "es",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "fr",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "he",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "hi",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "id",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "it",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "ja",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "ko",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "ms",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "nl",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "no",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "pl",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "pt",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "ru",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "sv",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "th",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "tr",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "vi",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "zh-CN",
+  },
+  {
+    slug: "find-and-replace-text",
+    language: "zh-TW",
+  },
+  {
     slug: "finger-joint-box-generator",
     language: "ar",
   },

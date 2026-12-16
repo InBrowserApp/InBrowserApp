@@ -1,0 +1,21 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán văn bản vào đây",
+  "example": "Thử ví dụ",
+  "clear": "Xóa tất cả",
+  "find": "Tìm",
+  "query": "Văn bản cần tìm",
+  "replace": "Thay bằng",
+  "remove": "Để trống để xóa kết quả khớp",
+  "match": "Phân biệt chữ hoa thường",
+  "result": "Kết quả",
+  "preview": "Nhập văn bản gốc và nội dung cần tìm",
+  "matches": "Kết quả khớp: {count}",
+  "none": "Không có kết quả khớp. Hãy kiểm tra chính tả và chữ hoa thường.",
+  "deleted": "Đã xóa toàn bộ văn bản.",
+  "large": "Bản xem trước quá lớn. Hãy rút ngắn văn bản gốc hoặc nội dung thay thế.",
+  "long": "Với nội dung tìm dài, hãy bật phân biệt chữ hoa thường hoặc rút ngắn nội dung tìm.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

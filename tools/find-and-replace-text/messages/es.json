@@ -1,0 +1,21 @@
+{
+  "source": "Texto original",
+  "paste": "Pega aquí tu texto",
+  "example": "Probar ejemplo",
+  "clear": "Borrar todo",
+  "find": "Buscar",
+  "query": "Texto que buscar",
+  "replace": "Reemplazar por",
+  "remove": "Deja vacío para eliminar coincidencias",
+  "match": "Distinguir mayúsculas y minúsculas",
+  "result": "Resultado",
+  "preview": "Introduce el texto original y lo que deseas buscar",
+  "matches": "Coincidencias: {count}",
+  "none": "Sin coincidencias. Comprueba la ortografía y las mayúsculas.",
+  "deleted": "Se eliminó todo el texto.",
+  "large": "La vista previa es demasiado grande. Acorta el texto original o el reemplazo.",
+  "long": "Para búsquedas largas, activa Distinguir mayúsculas y minúsculas o acorta el texto de búsqueda.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

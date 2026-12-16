@@ -1,0 +1,21 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak hier je tekst",
+  "example": "Voorbeeld proberen",
+  "clear": "Alles wissen",
+  "find": "Zoeken",
+  "query": "Te zoeken tekst",
+  "replace": "Vervangen door",
+  "remove": "Laat leeg om treffers te verwijderen",
+  "match": "Hoofdlettergevoelig",
+  "result": "Resultaat",
+  "preview": "Voer de oorspronkelijke tekst en zoektekst in",
+  "matches": "Treffers: {count}",
+  "none": "Geen treffers. Controleer spelling en hoofdletters.",
+  "deleted": "Alle tekst verwijderd.",
+  "large": "Het voorbeeld is te groot. Verkort de oorspronkelijke tekst of vervanging.",
+  "long": "Schakel bij lange zoekopdrachten hoofdlettergevoelig zoeken in of verkort de zoektekst.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "Originaltekst",
+  "paste": "Lim inn teksten her",
+  "example": "Prøv eksempel",
+  "clear": "Tøm alt",
+  "find": "Finn",
+  "query": "Tekst som skal finnes",
+  "replace": "Erstatt med",
+  "remove": "La stå tomt for å slette treff",
+  "match": "Skill mellom store og små bokstaver",
+  "result": "Resultat",
+  "preview": "Skriv inn originalteksten og søketeksten",
+  "matches": "Treff: {count}",
+  "none": "Ingen treff. Sjekk stavemåte og store og små bokstaver.",
+  "deleted": "All tekst er fjernet.",
+  "large": "Forhåndsvisningen er for stor. Forkort originalteksten eller erstatningen.",
+  "long": "For lange søk, slå på skille mellom store og små bokstaver eller forkort søketeksten.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
