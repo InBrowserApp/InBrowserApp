@@ -939,8 +939,8 @@ catalogs:
       specifier: ^2.1.1
       version: 2.1.1
     cron-parser:
-      specifier: ^5.10.6
-      version: 5.10.6
+      specifier: ^5.10.7
+      version: 5.10.7
     cronstrue:
       specifier: ^3.41.0
       version: 3.41.0
@@ -10137,7 +10137,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       cron-parser:
         specifier: 'catalog:'
-        version: 5.10.6
+        version: 5.10.7
       cronstrue:
         specifier: 'catalog:'
         version: 3.41.0
@@ -36758,8 +36758,8 @@ packages:
     engines: {node: '>=12'}
     hasBin: true
 
-  cron-parser@5.10.6:
-    resolution: {integrity: sha512-kpoxgQyveO1l29nw+FWdvmotyV7eOSzGHQpxiXOEZIDOjqO1iR6kfgJ0PVHTuV26uBemKq3ppzma7dHFAG7viw==}
+  cron-parser@5.10.7:
+    resolution: {integrity: sha512-ST6Y7vq40qyah/5sGTKpj2DpABiRL9khy8xC+amICUXbwAWXzzzWs11wxyV/hG+SVQHMLyUKRxBZpqElsJo8+Q==}
     engines: {node: '>=18'}
 
   cronstrue@3.41.0:
@@ -47422,7 +47422,7 @@ snapshots:
       run-parallel: 1.2.0
       uint8-util: 2.3.2
 
-  cron-parser@5.10.6:
+  cron-parser@5.10.7:
     dependencies:
       luxon: 3.7.2
 
