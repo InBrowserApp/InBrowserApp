@@ -9,6 +9,11 @@ import { blank, generate } from "./core/tags"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const urls = {
+  page: "https://example.com/herbs",
+  image: "https://example.com/herbs.jpg",
+}
+
 export default function MetaTagGenerator({
   messages: m,
 }: Readonly<{ messages: Messages }>) {
@@ -32,7 +37,12 @@ export default function MetaTagGenerator({
       "aria-describedby": error ? id + key + "error" : undefined,
       onChange: (
         event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-      ) => setData({ ...data, [key]: event.currentTarget.value }),
+      ) => {
+        const next = { ...data, [key]: event.currentTarget.value }
+        if (key === "image" && (!next.image.trim() || data.alt === m.sampleAlt))
+          next.alt = ""
+        setData(next)
+      },
     }
     return (
       <div className="grid min-w-0 gap-2">
@@ -48,13 +58,7 @@ export default function MetaTagGenerator({
             className="h-11 md:text-base"
             inputMode={url ? "url" : "text"}
             spellCheck={url ? false : undefined}
-            placeholder={
-              key === "page"
-                ? "https://example.com/herbs"
-                : key === "image"
-                  ? "https://example.com/herbs.jpg"
-                  : undefined
-            }
+            placeholder={url ? urls[key] : undefined}
           />
         )}
         {error && (
@@ -87,8 +91,7 @@ export default function MetaTagGenerator({
                   ? {
                       title: m.sampleTitle,
                       description: m.sampleDescription,
-                      page: "https://example.com/herbs",
-                      image: "https://example.com/herbs.jpg",
+                      ...urls,
                       alt: m.sampleAlt,
                     }
                   : blank

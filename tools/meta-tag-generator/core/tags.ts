@@ -15,12 +15,13 @@ function escapeHtml(text: string) {
     .replaceAll('"', "&quot;")
 }
 
-function webUrl(input: string) {
+function webUrl(input: string, kind: "page" | "image") {
   const value = input.trim()
   if (!value) return ""
   if (!/^https?:\/\/[^/]/i.test(value) || /[\s\\]/.test(value)) return null
   try {
     const url = new URL(value)
+    if (kind === "page") url.hash = ""
     return url.username || url.password ? null : url.href
   } catch {
     return null
@@ -31,8 +32,8 @@ export function generate(data: Draft) {
   const title = data.title.trim()
   const description = data.description.trim().replace(/\s+/g, " ")
   const alt = data.alt.trim()
-  const page = webUrl(data.page)
-  const image = webUrl(data.image)
+  const page = webUrl(data.page, "page")
+  const image = webUrl(data.image, "image")
   const errors: Partial<
     Record<keyof Draft, "invalid" | "titleRequired" | "pageRequired">
   > = {}
@@ -42,7 +43,7 @@ export function generate(data: Draft) {
   else if (image && !page) errors.page = "pageRequired"
   if (image === null) errors.image = "invalid"
   const preview = { title, description, page }
-  if (!title || page === null || image === null || (image && !page))
+  if (!title || errors.page || errors.image)
     return { errors, preview, html: "" }
   const lines = ["<title>" + escapeHtml(title) + "</title>"]
   function meta(key: string, value: string) {
@@ -52,7 +53,7 @@ export function generate(data: Draft) {
   }
   meta("description", description)
   if (page) lines.push(`<link rel="canonical" href="${escapeHtml(page)}">`)
-  if (image) {
+  if (image && page) {
     lines.push("")
     meta("og:type", "website")
     meta("og:title", title)

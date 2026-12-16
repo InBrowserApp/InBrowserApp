@@ -11,11 +11,11 @@ afterEach(() => {
 test("preserves literal text when parsed as HTML, including reserved characters", () => {
   const title = 'A & B </title> <em>"hello"</em>'
   const page = "https://example.com/herbs?a=1&b=2"
-  const image = "https://example.com/photo.png?x=1&y=2"
+  const image = "https://example.com/photo.png?x=1&y=2#crop"
   const alt = 'Green "herbs" & pots'
   const { html } = generate({
     title,
-    page,
+    page: page + "#comments",
     image,
     description: "one\n two",
     alt,
@@ -107,4 +107,18 @@ test("keeps an omitted description out of the title-only preview", () => {
   expect(screen.getByRole("code").textContent).toBe(
     "<title>Just a title</title>"
   )
+})
+
+test("drops the sample alt on image replacement and clears hidden text with the URL", () => {
+  render(<Generator messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  const change = (key: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(key), { target: { value } })
+  change(m.image, "https://example.org/new.jpg")
+  expect(screen.getByLabelText(m.alt)).toHaveProperty("value", "")
+  change(m.alt, "Photo")
+  change(m.image, "https://example.org/new.png")
+  expect(screen.getByLabelText(m.alt)).toHaveProperty("value", "Photo")
+  for (const key of [m.image, m.page, m.description, m.title]) change(key, "")
+  expect(screen.getByRole("button", { name: m.example })).toBeTruthy()
 })
