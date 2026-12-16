@@ -192,6 +192,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "circle-calculator": () => import("@tool/circle-calculator/page"),
   "cityhash64-hash-text-or-file": () =>
     import("@tool/cityhash64-hash-text-or-file/page"),
+  "click-speed-test": () => import("@tool/click-speed-test/page"),
   "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>
     import("@tool/code-screenshot-generator/page"),

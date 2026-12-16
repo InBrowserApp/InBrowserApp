@@ -1,0 +1,16 @@
+{
+  "duration": "Duur",
+  "unit": "s",
+  "start": "Klik of tik om te starten",
+  "hint": "Je eerste klik telt mee.",
+  "active": "Blijf klikken",
+  "done": "Tijd om",
+  "interrupted": "Test onderbroken",
+  "lost": "De pagina verloor focus. Deze poging is niet gescoord.",
+  "retry": "Opnieuw proberen",
+  "remaining": "Resterende tijd",
+  "count": "Klikken",
+  "best": "Beste CPS",
+  "pace": "Klikken per seconde",
+  "second": "Seconde"
+}

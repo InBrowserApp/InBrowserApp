@@ -1,0 +1,16 @@
+{
+  "duration": "Durasi",
+  "unit": "dtk",
+  "start": "Klik atau ketuk untuk mulai",
+  "hint": "Klik pertama dihitung.",
+  "active": "Terus klik",
+  "done": "Waktu habis",
+  "interrupted": "Tes terhenti",
+  "lost": "Halaman kehilangan fokus. Percobaan ini tidak dinilai.",
+  "retry": "Coba lagi",
+  "remaining": "Waktu tersisa",
+  "count": "Klik",
+  "best": "CPS terbaik",
+  "pace": "Klik setiap detik",
+  "second": "Detik"
+}

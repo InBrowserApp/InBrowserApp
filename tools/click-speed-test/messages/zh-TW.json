@@ -1,0 +1,16 @@
+{
+  "duration": "時長",
+  "unit": "秒",
+  "start": "點擊或輕觸開始",
+  "hint": "第一次點擊也計數。",
+  "active": "繼續點擊",
+  "done": "時間到",
+  "interrupted": "測試中斷",
+  "lost": "頁面失去焦點，本次嘗試未計分。",
+  "retry": "再試一次",
+  "remaining": "剩餘時間",
+  "count": "點擊次數",
+  "best": "最佳 CPS",
+  "pace": "每秒點擊次數",
+  "second": "秒"
+}

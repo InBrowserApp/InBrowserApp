@@ -1,0 +1,16 @@
+{
+  "duration": "Längd",
+  "unit": "s",
+  "start": "Klicka eller tryck för att starta",
+  "hint": "Ditt första klick räknas.",
+  "active": "Fortsätt klicka",
+  "done": "Tiden är ute",
+  "interrupted": "Testet avbröts",
+  "lost": "Sidan tappade fokus. Försöket räknades inte.",
+  "retry": "Försök igen",
+  "remaining": "Återstående tid",
+  "count": "Klick",
+  "best": "Bästa CPS",
+  "pace": "Klick per sekund",
+  "second": "Sekund"
+}

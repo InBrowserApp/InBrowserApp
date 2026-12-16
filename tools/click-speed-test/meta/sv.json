@@ -1,0 +1,4 @@
+{
+  "name": "Klickhastighetstest (CPS)",
+  "description": "Testa antal klick per sekund under 1, 5, 10 eller 30 sekunder. Klicka eller tryck för att starta, se takten varje sekund och jämför ditt bästa resultat för samma längd."
+}

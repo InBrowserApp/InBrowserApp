@@ -1,0 +1,16 @@
+{
+  "duration": "Tempoh",
+  "unit": "s",
+  "start": "Klik atau ketik untuk mula",
+  "hint": "Klik pertama dikira.",
+  "active": "Terus klik",
+  "done": "Masa tamat",
+  "interrupted": "Ujian terganggu",
+  "lost": "Halaman hilang fokus. Percubaan ini tidak diberi skor.",
+  "retry": "Cuba lagi",
+  "remaining": "Masa berbaki",
+  "count": "Klik",
+  "best": "CPS terbaik",
+  "pace": "Klik setiap saat",
+  "second": "Saat"
+}

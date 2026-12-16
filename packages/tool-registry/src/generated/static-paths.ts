@@ -13342,6 +13342,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "click-speed-test",
+    language: "ar",
+  },
+  {
+    slug: "click-speed-test",
+    language: "de",
+  },
+  {
+    slug: "click-speed-test",
+    language: "en",
+  },
+  {
+    slug: "click-speed-test",
+    language: "es",
+  },
+  {
+    slug: "click-speed-test",
+    language: "fr",
+  },
+  {
+    slug: "click-speed-test",
+    language: "he",
+  },
+  {
+    slug: "click-speed-test",
+    language: "hi",
+  },
+  {
+    slug: "click-speed-test",
+    language: "id",
+  },
+  {
+    slug: "click-speed-test",
+    language: "it",
+  },
+  {
+    slug: "click-speed-test",
+    language: "ja",
+  },
+  {
+    slug: "click-speed-test",
+    language: "ko",
+  },
+  {
+    slug: "click-speed-test",
+    language: "ms",
+  },
+  {
+    slug: "click-speed-test",
+    language: "nl",
+  },
+  {
+    slug: "click-speed-test",
+    language: "no",
+  },
+  {
+    slug: "click-speed-test",
+    language: "pl",
+  },
+  {
+    slug: "click-speed-test",
+    language: "pt",
+  },
+  {
+    slug: "click-speed-test",
+    language: "ru",
+  },
+  {
+    slug: "click-speed-test",
+    language: "sv",
+  },
+  {
+    slug: "click-speed-test",
+    language: "th",
+  },
+  {
+    slug: "click-speed-test",
+    language: "tr",
+  },
+  {
+    slug: "click-speed-test",
+    language: "vi",
+  },
+  {
+    slug: "click-speed-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "click-speed-test",
+    language: "zh-TW",
+  },
+  {
     slug: "code-minifier",
     language: "ar",
   },

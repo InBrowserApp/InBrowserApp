@@ -1,0 +1,16 @@
+{
+  "duration": "Varighet",
+  "unit": "s",
+  "start": "Klikk eller trykk for å starte",
+  "hint": "Det første klikket teller.",
+  "active": "Fortsett å klikke",
+  "done": "Tiden er ute",
+  "interrupted": "Testen ble avbrutt",
+  "lost": "Siden mistet fokus. Forsøket ble ikke registrert.",
+  "retry": "Prøv igjen",
+  "remaining": "Tid igjen",
+  "count": "Klikk",
+  "best": "Beste CPS",
+  "pace": "Klikk per sekund",
+  "second": "Sekund"
+}

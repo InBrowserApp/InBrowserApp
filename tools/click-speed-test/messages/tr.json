@@ -1,0 +1,16 @@
+{
+  "duration": "Süre",
+  "unit": "sn",
+  "start": "Başlamak için tıklayın veya dokunun",
+  "hint": "İlk tıklamanız sayılır.",
+  "active": "Tıklamaya devam edin",
+  "done": "Süre doldu",
+  "interrupted": "Test kesintiye uğradı",
+  "lost": "Sayfa odağını kaybetti. Bu deneme puanlanmadı.",
+  "retry": "Tekrar dene",
+  "remaining": "Kalan süre",
+  "count": "Tıklamalar",
+  "best": "En iyi CPS",
+  "pace": "Saniye başına tıklama",
+  "second": "Saniye"
+}
