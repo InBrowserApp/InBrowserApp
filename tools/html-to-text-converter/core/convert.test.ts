@@ -57,3 +57,23 @@ test("ignores empty blocks and inline comments without joining words at link bou
   expect(read("<pre>   </pre>")).toBe("")
   expect(read("<table><colgroup><col></colgroup><tr><td>X</table>")).toBe("X")
 })
+
+test("supplies context for pasted rows and only reads actual cells", () => {
+  expect(read("<tr><td>Tea<td>2</tr><tr><td>Coffee<td>3</tr>")).toBe(
+    "Tea\t2\nCoffee\t3"
+  )
+  expect(read("\uFEFF  <TH>Name</TH><td>Price")).toBe("Name\tPrice")
+  expect(
+    read("<table><tr><td>A</td><script>bad</script><td>B</td></tr></table>")
+  ).toBe("A\tB")
+})
+
+test("keeps blocks inside wrappers and links within preformatted text", () => {
+  expect(read("<custom>A<pre>  x</pre>B</custom>")).toBe("A\n\n  x\n\nB")
+  expect(read('<a href="/x">Start<ul><li>A<li>B</ul>End</a>', true)).toBe(
+    "Start\n• A\n• B\nEnd (/x)"
+  )
+  expect(read('<pre>  <a href="/x">Code</a>  </pre>', true)).toBe(
+    "  Code (/x)  "
+  )
+})

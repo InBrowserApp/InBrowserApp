@@ -13,25 +13,14 @@ function visible(node: DefaultTreeAdapterTypes.ChildNode): node is Element {
 const skip =
   /^(head|title|script|style|template|iframe|noscript|object|embed|canvas|svg|audio|video)$/
 const block =
-  /^(address|article|aside|blockquote|details|dialog|div|dl|dt|dd|fieldset|figure|figcaption|footer|form|h[1-6]|header|hr|li|main|nav|p|section|summary)$/
+  /^(address|article|aside|blockquote|details|dialog|div|dl|dt|dd|fieldset|figure|figcaption|footer|form|h[1-6]|header|hr|li|main|nav|ol|ul|table|pre|p|section|summary)$/
 
 // Parse into plain nodes in a worker. No browser document or resource loading.
 export function convert({ source, includeUrls }: Request) {
-  function render(node: Parent, pre = false): string {
-    const parts: string[] = []
-    for (const child of node.childNodes) {
-      if ("value" in child)
-        parts.push(pre ? child.value : child.value.replace(/\n/g, " "))
-      else if (visible(child)) {
-        const text = element(child, pre)
-        parts.push(
-          !pre && block.test(child.tagName) ? "\n" + text + "\n" : text
-        )
-      }
-    }
-    return parts.join("")
-  }
-  function flow(node: Parent) {
+  function flow(
+    node: Parent,
+    mode: "normal" | "link" | "pre" = "normal"
+  ): string {
     const blocks: string[] = []
     let line = ""
     function flush() {
@@ -42,26 +31,44 @@ export function convert({ source, includeUrls }: Request) {
       if (text) blocks.push(text)
       line = ""
     }
-    for (const child of node.childNodes) {
-      if ("value" in child) line += child.value.replace(/\n/g, " ")
-      else if (visible(child)) {
+    function visit(parent: Parent) {
+      for (const child of parent.childNodes) {
+        if ("value" in child) {
+          line += mode === "pre" ? child.value : child.value.replace(/\n/g, " ")
+          continue
+        }
+        if (!visible(child) || skip.test(child.tagName)) continue
         const tag = child.tagName
-        if (block.test(tag) || /^(ol|ul|table|pre)$/.test(tag)) {
-          flush()
-          const text = element(child, false)
-          if (text) blocks.push(text)
-        } else line += element(child, false)
+        if (tag === "br") line += "\n"
+        else if (tag === "img") line += attr(child, "alt") ?? ""
+        else if (tag === "a" && includeUrls) {
+          const label = flow(child, mode === "pre" ? "pre" : "link")
+          line += link(label, attr(child, "href")?.trim())
+        } else if (mode !== "pre" && block.test(tag)) {
+          const text = element(child)
+          if (mode === "link") line += "\n" + text + "\n"
+          else {
+            flush()
+            if (text) blocks.push(text)
+          }
+        } else visit(child)
       }
     }
+    visit(node)
+    if (mode !== "normal") return line
     flush()
     return blocks.join("\n\n")
   }
-  function element(node: Element, pre: boolean): string {
+  function link(label: string, href?: string) {
+    const trimmed = label.trim()
+    if (!href || href === trimmed || href === "mailto:" + trimmed) return label
+    if (!trimmed) return href
+    const end = label.trimEnd()
+    return end + ` (${href})` + label.slice(end.length)
+  }
+  function element(node: Element): string {
     const tag = node.tagName
-    if (skip.test(tag)) return ""
-    if (tag === "br") return "\n"
-    if (tag === "img") return attr(node, "alt") ?? ""
-    if (tag === "pre" || pre) return render(node, true)
+    if (tag === "pre") return flow(node, "pre")
     if (tag === "ol" || tag === "ul") {
       const items = node.childNodes
         .filter(visible)
@@ -90,6 +97,9 @@ export function convert({ source, includeUrls }: Request) {
             lines.push(
               row.childNodes
                 .filter(visible)
+                .filter(
+                  (cell) => cell.tagName === "td" || cell.tagName === "th"
+                )
                 .map((cell) => flow(cell).replace(/[\n\t]+/g, " "))
                 .join("\t")
             )
@@ -97,18 +107,12 @@ export function convert({ source, includeUrls }: Request) {
       }
       return lines.join("\n")
     }
-    if (block.test(tag)) return flow(node)
-    const label = render(node)
-    if (tag === "a" && includeUrls) {
-      const href = attr(node, "href")?.trim()
-      if (href && href !== label.trim() && href !== "mailto:" + label.trim())
-        return label.trim()
-          ? label.trimEnd() + ` (${href})` + label.slice(label.trimEnd().length)
-          : href
-    }
-    return label
+    return flow(node)
   }
-  const doc = parse(source.replace(/^\uFEFF/, ""))
+  // Document parsing drops table tags outside a table, including pasted rows.
+  const input = source.replace(/^\uFEFF/, "")
+  const tableFragment = /^\s*<(?:caption|thead|tbody|tfoot|tr|td|th)(?=[\s/>])/i
+  const doc = parse(tableFragment.test(input) ? "<table>" + input : input)
   const html = doc.childNodes.find(visible)
   if (!html) return ""
   const body = html.childNodes.find(
