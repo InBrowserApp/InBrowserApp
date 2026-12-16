@@ -3443,6 +3443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rich-text-cleaner",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณสามเหลี่ยมมุมฉาก",
+    slug: "right-triangle-calculator",
+  },
+  {
     category: "crypto",
     name: "แฮช RIPEMD-128 ข้อความหรือไฟล์",
     slug: "ripemd128-hash-text-or-file",

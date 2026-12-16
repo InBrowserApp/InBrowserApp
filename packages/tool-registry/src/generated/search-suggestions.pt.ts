@@ -3443,6 +3443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rich-text-cleaner",
   },
   {
+    category: "math",
+    name: "Calculadora de triângulo retângulo",
+    slug: "right-triangle-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash RIPEMD-128 de Texto ou Arquivo",
     slug: "ripemd128-hash-text-or-file",

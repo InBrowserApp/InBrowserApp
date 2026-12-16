@@ -3443,6 +3443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rich-text-cleaner",
   },
   {
+    category: "math",
+    name: "समकोण त्रिभुज कैलकुलेटर",
+    slug: "right-triangle-calculator",
+  },
+  {
     category: "crypto",
     name: "RIPEMD-128 हैश टेक्स्ट या फ़ाइल",
     slug: "ripemd128-hash-text-or-file",

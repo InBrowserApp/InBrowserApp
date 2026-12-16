@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de triangle rectangle",
+  "description": "Saisissez deux côtés ou un côté et un angle aigu pour trouver les côtés manquants, l’hypoténuse, les angles, l’aire et le périmètre d’un triangle rectangle."
+}

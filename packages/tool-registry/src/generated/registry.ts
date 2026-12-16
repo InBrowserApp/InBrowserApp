@@ -90813,6 +90813,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unicode-invisible-character-checker", "text-statistics"],
   },
   {
+    slug: "right-triangle-calculator",
+    category: "math",
+    icon: "triangle-right",
+    tags: [
+      "right triangle",
+      "right angled triangle",
+      "Pythagorean theorem",
+      "hypotenuse",
+      "missing side",
+      "trigonometry",
+      "angle",
+      "area",
+      "perimeter",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المثلث القائم",
+        description:
+          "أدخل ضلعين أو ضلعًا وزاوية حادة لإيجاد الأضلاع والوتر والزوايا والمساحة والمحيط المجهولة.",
+      },
+      de: {
+        name: "Rechner für rechtwinklige Dreiecke",
+        description:
+          "Gib zwei Seiten oder eine Seite und einen spitzen Winkel ein, um fehlende Seiten, Hypotenuse, Winkel, Fläche und Umfang eines rechtwinkligen Dreiecks zu berechnen.",
+      },
+      en: {
+        name: "Right Triangle Calculator",
+        description:
+          "Enter two sides or one side and an acute angle to find the missing sides, hypotenuse, angles, area and perimeter of a right triangle.",
+      },
+      es: {
+        name: "Calculadora de triángulos rectángulos",
+        description:
+          "Introduce dos lados o un lado y un ángulo agudo para calcular los lados, la hipotenusa, los ángulos, el área y el perímetro que faltan.",
+      },
+      fr: {
+        name: "Calculateur de triangle rectangle",
+        description:
+          "Saisissez deux côtés ou un côté et un angle aigu pour trouver les côtés manquants, l’hypoténuse, les angles, l’aire et le périmètre d’un triangle rectangle.",
+      },
+      he: {
+        name: "מחשבון משולש ישר־זווית",
+        description:
+          "הזינו שתי צלעות או צלע וזווית חדה כדי למצוא צלעות חסרות, יתר, זוויות, שטח והיקף.",
+      },
+      hi: {
+        name: "समकोण त्रिभुज कैलकुलेटर",
+        description:
+          "दो भुजाएँ या एक भुजा और एक न्यून कोण दर्ज करके अज्ञात भुजाएँ, कर्ण, कोण, क्षेत्रफल और परिमाप निकालें।",
+      },
+      id: {
+        name: "Kalkulator Segitiga Siku-siku",
+        description:
+          "Masukkan dua sisi atau satu sisi dan sudut lancip untuk mencari sisi yang belum diketahui, sisi miring, sudut, luas, dan keliling.",
+      },
+      it: {
+        name: "Calcolatore di triangoli rettangoli",
+        description:
+          "Inserisci due lati o un lato e un angolo acuto per trovare lati mancanti, ipotenusa, angoli, area e perimetro di un triangolo rettangolo.",
+      },
+      ja: {
+        name: "直角三角形計算機",
+        description:
+          "2辺、または1辺と1つの鋭角を入力して、直角三角形の残りの辺、斜辺、角度、面積、周囲の長さを求めます。",
+      },
+      ko: {
+        name: "직각삼각형 계산기",
+        description:
+          "두 변 또는 한 변과 한 예각을 입력해 직각삼각형의 나머지 변, 빗변, 각도, 넓이와 둘레를 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Segi Tiga Sudut Tegak",
+        description:
+          "Masukkan dua sisi atau satu sisi dan sudut tirus untuk mencari sisi yang belum diketahui, hipotenus, sudut, luas dan perimeter.",
+      },
+      nl: {
+        name: "Rechthoekige driehoek calculator",
+        description:
+          "Voer twee zijden of één zijde en een scherpe hoek in om de ontbrekende zijden, schuine zijde, hoeken, oppervlakte en omtrek te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for rettvinklet trekant",
+        description:
+          "Skriv inn to sider eller én side og en spiss vinkel for å finne manglende sider, hypotenus, vinkler, areal og omkrets.",
+      },
+      pl: {
+        name: "Kalkulator trójkąta prostokątnego",
+        description:
+          "Wpisz dwa boki lub jeden bok i kąt ostry, aby obliczyć brakujące boki, przeciwprostokątną, kąty, pole i obwód.",
+      },
+      pt: {
+        name: "Calculadora de triângulo retângulo",
+        description:
+          "Digite dois lados ou um lado e um ângulo agudo para encontrar lados ausentes, hipotenusa, ângulos, área e perímetro de um triângulo retângulo.",
+      },
+      ru: {
+        name: "Калькулятор прямоугольного треугольника",
+        description:
+          "Введите две стороны или сторону и острый угол, чтобы найти недостающие стороны, гипотенузу, углы, площадь и периметр.",
+      },
+      sv: {
+        name: "Kalkylator för rätvinklig triangel",
+        description:
+          "Ange två sidor eller en sida och en spetsig vinkel för att beräkna saknade sidor, hypotenusa, vinklar, area och omkrets.",
+      },
+      th: {
+        name: "เครื่องคำนวณสามเหลี่ยมมุมฉาก",
+        description:
+          "ป้อนสองด้าน หรือหนึ่งด้านกับมุมแหลมหนึ่งมุม เพื่อหาด้านที่เหลือ ด้านตรงข้ามมุมฉาก มุม พื้นที่ และเส้นรอบรูป",
+      },
+      tr: {
+        name: "Dik Üçgen Hesaplayıcı",
+        description:
+          "Eksik kenarları, hipotenüsü, açıları, alanı ve çevreyi bulmak için iki kenar veya bir kenar ve bir dar açı girin.",
+      },
+      vi: {
+        name: "Máy tính tam giác vuông",
+        description:
+          "Nhập hai cạnh hoặc một cạnh và một góc nhọn để tìm các cạnh còn thiếu, cạnh huyền, góc, diện tích và chu vi của tam giác vuông.",
+      },
+      "zh-CN": {
+        name: "直角三角形计算器",
+        description:
+          "输入两条边，或一条边和一个锐角，计算直角三角形的未知边、斜边、角度、面积和周长。",
+      },
+      "zh-TW": {
+        name: "直角三角形計算機",
+        description:
+          "輸入兩條邊，或一條邊和一個銳角，計算直角三角形的未知邊、斜邊、角度、面積和周長。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "dynamic-geometry",
+      "unit-converter",
+      "quadratic-equation-solver",
+    ],
+  },
+  {
     slug: "ripemd128-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -210112,6 +210251,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-cleanup"],
     relatedTools: ["unicode-invisible-character-checker", "text-statistics"],
+  },
+  "right-triangle-calculator": {
+    slug: "right-triangle-calculator",
+    category: "math",
+    icon: "triangle-right",
+    tags: [
+      "right triangle",
+      "right angled triangle",
+      "Pythagorean theorem",
+      "hypotenuse",
+      "missing side",
+      "trigonometry",
+      "angle",
+      "area",
+      "perimeter",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المثلث القائم",
+        description:
+          "أدخل ضلعين أو ضلعًا وزاوية حادة لإيجاد الأضلاع والوتر والزوايا والمساحة والمحيط المجهولة.",
+      },
+      de: {
+        name: "Rechner für rechtwinklige Dreiecke",
+        description:
+          "Gib zwei Seiten oder eine Seite und einen spitzen Winkel ein, um fehlende Seiten, Hypotenuse, Winkel, Fläche und Umfang eines rechtwinkligen Dreiecks zu berechnen.",
+      },
+      en: {
+        name: "Right Triangle Calculator",
+        description:
+          "Enter two sides or one side and an acute angle to find the missing sides, hypotenuse, angles, area and perimeter of a right triangle.",
+      },
+      es: {
+        name: "Calculadora de triángulos rectángulos",
+        description:
+          "Introduce dos lados o un lado y un ángulo agudo para calcular los lados, la hipotenusa, los ángulos, el área y el perímetro que faltan.",
+      },
+      fr: {
+        name: "Calculateur de triangle rectangle",
+        description:
+          "Saisissez deux côtés ou un côté et un angle aigu pour trouver les côtés manquants, l’hypoténuse, les angles, l’aire et le périmètre d’un triangle rectangle.",
+      },
+      he: {
+        name: "מחשבון משולש ישר־זווית",
+        description:
+          "הזינו שתי צלעות או צלע וזווית חדה כדי למצוא צלעות חסרות, יתר, זוויות, שטח והיקף.",
+      },
+      hi: {
+        name: "समकोण त्रिभुज कैलकुलेटर",
+        description:
+          "दो भुजाएँ या एक भुजा और एक न्यून कोण दर्ज करके अज्ञात भुजाएँ, कर्ण, कोण, क्षेत्रफल और परिमाप निकालें।",
+      },
+      id: {
+        name: "Kalkulator Segitiga Siku-siku",
+        description:
+          "Masukkan dua sisi atau satu sisi dan sudut lancip untuk mencari sisi yang belum diketahui, sisi miring, sudut, luas, dan keliling.",
+      },
+      it: {
+        name: "Calcolatore di triangoli rettangoli",
+        description:
+          "Inserisci due lati o un lato e un angolo acuto per trovare lati mancanti, ipotenusa, angoli, area e perimetro di un triangolo rettangolo.",
+      },
+      ja: {
+        name: "直角三角形計算機",
+        description:
+          "2辺、または1辺と1つの鋭角を入力して、直角三角形の残りの辺、斜辺、角度、面積、周囲の長さを求めます。",
+      },
+      ko: {
+        name: "직각삼각형 계산기",
+        description:
+          "두 변 또는 한 변과 한 예각을 입력해 직각삼각형의 나머지 변, 빗변, 각도, 넓이와 둘레를 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Segi Tiga Sudut Tegak",
+        description:
+          "Masukkan dua sisi atau satu sisi dan sudut tirus untuk mencari sisi yang belum diketahui, hipotenus, sudut, luas dan perimeter.",
+      },
+      nl: {
+        name: "Rechthoekige driehoek calculator",
+        description:
+          "Voer twee zijden of één zijde en een scherpe hoek in om de ontbrekende zijden, schuine zijde, hoeken, oppervlakte en omtrek te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for rettvinklet trekant",
+        description:
+          "Skriv inn to sider eller én side og en spiss vinkel for å finne manglende sider, hypotenus, vinkler, areal og omkrets.",
+      },
+      pl: {
+        name: "Kalkulator trójkąta prostokątnego",
+        description:
+          "Wpisz dwa boki lub jeden bok i kąt ostry, aby obliczyć brakujące boki, przeciwprostokątną, kąty, pole i obwód.",
+      },
+      pt: {
+        name: "Calculadora de triângulo retângulo",
+        description:
+          "Digite dois lados ou um lado e um ângulo agudo para encontrar lados ausentes, hipotenusa, ângulos, área e perímetro de um triângulo retângulo.",
+      },
+      ru: {
+        name: "Калькулятор прямоугольного треугольника",
+        description:
+          "Введите две стороны или сторону и острый угол, чтобы найти недостающие стороны, гипотенузу, углы, площадь и периметр.",
+      },
+      sv: {
+        name: "Kalkylator för rätvinklig triangel",
+        description:
+          "Ange två sidor eller en sida och en spetsig vinkel för att beräkna saknade sidor, hypotenusa, vinklar, area och omkrets.",
+      },
+      th: {
+        name: "เครื่องคำนวณสามเหลี่ยมมุมฉาก",
+        description:
+          "ป้อนสองด้าน หรือหนึ่งด้านกับมุมแหลมหนึ่งมุม เพื่อหาด้านที่เหลือ ด้านตรงข้ามมุมฉาก มุม พื้นที่ และเส้นรอบรูป",
+      },
+      tr: {
+        name: "Dik Üçgen Hesaplayıcı",
+        description:
+          "Eksik kenarları, hipotenüsü, açıları, alanı ve çevreyi bulmak için iki kenar veya bir kenar ve bir dar açı girin.",
+      },
+      vi: {
+        name: "Máy tính tam giác vuông",
+        description:
+          "Nhập hai cạnh hoặc một cạnh và một góc nhọn để tìm các cạnh còn thiếu, cạnh huyền, góc, diện tích và chu vi của tam giác vuông.",
+      },
+      "zh-CN": {
+        name: "直角三角形计算器",
+        description:
+          "输入两条边，或一条边和一个锐角，计算直角三角形的未知边、斜边、角度、面积和周长。",
+      },
+      "zh-TW": {
+        name: "直角三角形計算機",
+        description:
+          "輸入兩條邊，或一條邊和一個銳角，計算直角三角形的未知邊、斜邊、角度、面積和周長。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "dynamic-geometry",
+      "unit-converter",
+      "quadratic-equation-solver",
+    ],
   },
   "ripemd128-hash-text-or-file": {
     slug: "ripemd128-hash-text-or-file",

@@ -63298,6 +63298,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "right-triangle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "de",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "en",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "es",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "he",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "id",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "it",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "no",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "th",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "right-triangle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ripemd128-hash-text-or-file",
     language: "ar",
   },

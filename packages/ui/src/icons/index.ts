@@ -171,6 +171,7 @@ export {
   RefreshCcw,
   RectangleHorizontal,
   Ruler,
+  TriangleRight,
   Rss,
   Save,
   Radius,
