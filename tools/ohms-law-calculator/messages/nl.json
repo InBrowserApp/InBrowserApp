@@ -1,0 +1,18 @@
+{
+  "known": "Bekende waarden",
+  "hint": "Voer twee positieve waarden in en laat de andere twee velden leeg.",
+  "V": "Spanning",
+  "I": "Stroomsterkte",
+  "R": "Weerstand",
+  "P": "Vermogen",
+  "unit": "Eenheid",
+  "results": "Resultaten",
+  "clear": "Wissen",
+  "example": "Voorbeeld",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "invalid": "Gebruik positieve getallen van maximaal 20 tekens zonder duizendtalscheidingstekens.",
+  "excess": "Wis een veld zodat er slechts twee waarden overblijven.",
+  "rounding": "Resultaten gebruiken de gekozen eenheden en maximaal 10 significante cijfers."
+}

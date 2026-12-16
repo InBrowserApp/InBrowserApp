@@ -1,0 +1,18 @@
+{
+  "known": "Bekannte Werte",
+  "hint": "Gib zwei positive Werte ein und lasse die beiden anderen Felder leer.",
+  "V": "Spannung",
+  "I": "Stromstärke",
+  "R": "Widerstand",
+  "P": "Leistung",
+  "unit": "Einheit",
+  "results": "Ergebnisse",
+  "clear": "Löschen",
+  "example": "Beispiel",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "invalid": "Verwende positive Zahlen mit höchstens 20 Zeichen ohne Tausendertrennzeichen.",
+  "excess": "Lösche ein Feld, sodass nur zwei Werte übrig bleiben.",
+  "rounding": "Ergebnisse verwenden die gewählten Einheiten und bis zu 10 signifikante Stellen."
+}

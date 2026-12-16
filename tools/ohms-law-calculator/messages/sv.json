@@ -1,0 +1,18 @@
+{
+  "known": "Kända värden",
+  "hint": "Ange två positiva värden och lämna de andra två fälten tomma.",
+  "V": "Spänning",
+  "I": "Ström",
+  "R": "Resistans",
+  "P": "Effekt",
+  "unit": "Enhet",
+  "results": "Resultat",
+  "clear": "Rensa",
+  "example": "Exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "invalid": "Använd positiva tal med högst 20 tecken utan tusentalsavgränsare.",
+  "excess": "Rensa ett fält så att bara två värden återstår.",
+  "rounding": "Resultaten använder valda enheter och upp till 10 värdesiffror."
+}

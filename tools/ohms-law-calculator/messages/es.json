@@ -1,0 +1,18 @@
+{
+  "known": "Valores conocidos",
+  "hint": "Introduce dos valores positivos y deja vacíos los otros dos campos.",
+  "V": "Tensión",
+  "I": "Corriente",
+  "R": "Resistencia",
+  "P": "Potencia",
+  "unit": "Unidad",
+  "results": "Resultados",
+  "clear": "Borrar",
+  "example": "Ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "invalid": "Usa números positivos de hasta 20 caracteres, sin separadores de miles.",
+  "excess": "Borra un campo para que solo queden dos valores.",
+  "rounding": "Los resultados usan las unidades elegidas y hasta 10 cifras significativas."
+}

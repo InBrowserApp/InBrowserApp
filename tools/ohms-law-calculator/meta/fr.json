@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de la loi d’Ohm",
+  "description": "Saisissez deux valeurs parmi tension, courant, résistance et puissance pour trouver les deux autres. Changez d’unité entre volts, milliampères, kiloohms et autres, et consultez les formules."
+}
