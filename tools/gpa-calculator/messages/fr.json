@@ -1,0 +1,23 @@
+{
+  "courses": "Cours du semestre",
+  "grade": "Note",
+  "credits": "Crédits",
+  "remove": "Supprimer le cours",
+  "add": "Ajouter un cours",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "prior": "Semestres précédents (facultatif)",
+  "priorGpa": "GPA précédent",
+  "priorCredits": "Crédits du GPA précédent",
+  "semester": "GPA semestriel",
+  "cumulative": "GPA cumulatif",
+  "total": "Crédits du semestre",
+  "points": "Total des points de note",
+  "scale": "Échelle de 4,0 · A+ et A valent tous deux 4,0. Omettez les cours sans effet sur le GPA.",
+  "creditError": "Saisissez des crédits positifs avec deux décimales maximum.",
+  "gpaError": "Saisissez un GPA de 0 à 4 avec quatre décimales maximum.",
+  "pair": "Saisissez les deux valeurs précédentes pour obtenir le GPA cumulatif.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

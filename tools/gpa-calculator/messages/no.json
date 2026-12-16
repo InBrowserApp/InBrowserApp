@@ -1,0 +1,23 @@
+{
+  "courses": "Emner dette semesteret",
+  "grade": "Karakter",
+  "credits": "Studiepoeng",
+  "remove": "Fjern emne",
+  "add": "Legg til emne",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "prior": "Tidligere semestre (valgfritt)",
+  "priorGpa": "Tidligere GPA",
+  "priorCredits": "Tidligere GPA-studiepoeng",
+  "semester": "Semester-GPA",
+  "cumulative": "Samlet GPA",
+  "total": "Studiepoeng dette semesteret",
+  "points": "Karakterpoeng totalt",
+  "scale": "4,0-skala · A+ og A teller begge som 4,0. Utelat emner som ikke påvirker GPA.",
+  "creditError": "Skriv inn positive studiepoeng med høyst to desimaler.",
+  "gpaError": "Skriv inn en GPA fra 0 til 4 med høyst fire desimaler.",
+  "pair": "Skriv inn begge tidligere verdier for samlet GPA.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

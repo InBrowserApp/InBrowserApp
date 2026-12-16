@@ -1,0 +1,23 @@
+{
+  "courses": "Kursy semestru",
+  "grade": "Ocena",
+  "credits": "Punkty",
+  "remove": "Usuń kurs",
+  "add": "Dodaj kurs",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "prior": "Poprzednie semestry (opcjonalnie)",
+  "priorGpa": "Poprzednie GPA",
+  "priorCredits": "Punkty poprzedniego GPA",
+  "semester": "GPA semestru",
+  "cumulative": "Łączne GPA",
+  "total": "Punkty semestru",
+  "points": "Suma punktów ocen",
+  "scale": "Skala 4,0 · A+ i A liczą się jako 4,0. Pomiń kursy niewpływające na GPA.",
+  "creditError": "Wpisz dodatnie punkty z maksymalnie dwoma miejscami po przecinku.",
+  "gpaError": "Wpisz GPA od 0 do 4 z maksymalnie czterema miejscami po przecinku.",
+  "pair": "Wpisz obie poprzednie wartości, aby obliczyć łączne GPA.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

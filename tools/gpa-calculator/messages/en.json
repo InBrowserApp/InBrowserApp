@@ -1,0 +1,23 @@
+{
+  "courses": "Semester courses",
+  "grade": "Grade",
+  "credits": "Credits",
+  "remove": "Remove course",
+  "add": "Add course",
+  "clear": "Clear",
+  "example": "Load example",
+  "prior": "Previous semesters (optional)",
+  "priorGpa": "Previous GPA",
+  "priorCredits": "Previous GPA credits",
+  "semester": "Semester GPA",
+  "cumulative": "Cumulative GPA",
+  "total": "Semester credits",
+  "points": "Total grade points",
+  "scale": "4.0 scale · A+ and A both count as 4.0. Omit courses that do not affect GPA.",
+  "creditError": "Enter positive credits with up to two decimal places.",
+  "gpaError": "Enter a GPA from 0 to 4 with up to four decimal places.",
+  "pair": "Enter both previous values for a cumulative GPA.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

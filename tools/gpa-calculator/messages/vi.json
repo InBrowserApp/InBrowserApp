@@ -1,0 +1,23 @@
+{
+  "courses": "Môn học trong kỳ",
+  "grade": "Điểm",
+  "credits": "Tín chỉ",
+  "remove": "Xóa môn",
+  "add": "Thêm môn",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "prior": "Các kỳ trước (không bắt buộc)",
+  "priorGpa": "GPA trước đó",
+  "priorCredits": "Tín chỉ tính GPA trước đó",
+  "semester": "GPA học kỳ",
+  "cumulative": "GPA tích lũy",
+  "total": "Tín chỉ học kỳ",
+  "points": "Tổng điểm quy đổi",
+  "scale": "Thang 4.0 · A+ và A đều tính là 4.0. Bỏ các môn không ảnh hưởng GPA.",
+  "creditError": "Nhập số tín chỉ dương với tối đa hai chữ số thập phân.",
+  "gpaError": "Nhập GPA từ 0 đến 4 với tối đa bốn chữ số thập phân.",
+  "pair": "Nhập cả hai giá trị trước đó để tính GPA tích lũy.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

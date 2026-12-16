@@ -1,0 +1,23 @@
+{
+  "courses": "Semestervakken",
+  "grade": "Cijfer",
+  "credits": "Studiepunten",
+  "remove": "Vak verwijderen",
+  "add": "Vak toevoegen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "prior": "Eerdere semesters (optioneel)",
+  "priorGpa": "Eerdere GPA",
+  "priorCredits": "Eerdere GPA-studiepunten",
+  "semester": "Semester-GPA",
+  "cumulative": "Cumulatieve GPA",
+  "total": "Studiepunten dit semester",
+  "points": "Totaal aantal cijferpunten",
+  "scale": "Schaal van 4,0 · A+ en A tellen beide als 4,0. Laat vakken weg die de GPA niet beïnvloeden.",
+  "creditError": "Voer positieve studiepunten met maximaal twee decimalen in.",
+  "gpaError": "Voer een GPA van 0 tot 4 met maximaal vier decimalen in.",
+  "pair": "Voer beide eerdere waarden in voor een cumulatieve GPA.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

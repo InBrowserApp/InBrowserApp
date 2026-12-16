@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore GPA",
+  "description": "Calcola il GPA semestrale su scala 4,0 dalle valutazioni in lettere e dai crediti dei corsi. Aggiungi GPA e crediti precedenti per stimare il GPA cumulativo."
+}

@@ -1633,6 +1633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "math",
+    name: "Kalkulator IPK",
+    slug: "gpa-calculator",
+  },
+  {
     category: "device",
     name: "Informasi GPU",
     slug: "gpu-information",

@@ -1,0 +1,23 @@
+{
+  "courses": "Kursus semester",
+  "grade": "Gred",
+  "credits": "Kredit",
+  "remove": "Buang kursus",
+  "add": "Tambah kursus",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "prior": "Semester terdahulu (pilihan)",
+  "priorGpa": "GPA terdahulu",
+  "priorCredits": "Kredit GPA terdahulu",
+  "semester": "GPA semester",
+  "cumulative": "GPA kumulatif",
+  "total": "Kredit semester",
+  "points": "Jumlah mata gred",
+  "scale": "Skala 4.0 · A+ dan A kedua-duanya bernilai 4.0. Abaikan kursus yang tidak mempengaruhi GPA.",
+  "creditError": "Masukkan kredit positif dengan sehingga dua tempat perpuluhan.",
+  "gpaError": "Masukkan GPA dari 0 hingga 4 dengan sehingga empat tempat perpuluhan.",
+  "pair": "Masukkan kedua-dua nilai terdahulu untuk GPA kumulatif.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

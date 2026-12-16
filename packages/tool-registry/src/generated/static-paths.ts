@@ -29994,6 +29994,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpa-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "de",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "en",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "es",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "he",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "id",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "it",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "no",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "th",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpa-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gpu-information",
     language: "ar",
   },

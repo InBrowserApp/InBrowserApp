@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator GPA",
+  "description": "Oblicz semestralne GPA w skali 4,0 na podstawie ocen literowych i punktów za kursy. Dodaj wcześniejsze GPA i punkty, aby oszacować łączne GPA."
+}

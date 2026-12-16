@@ -1,0 +1,4 @@
+{
+  "name": "GPA-Rechner",
+  "description": "Berechne deinen Semester-GPA auf einer 4,0-Skala aus Buchstabennoten und Credits. Ergänze bisherigen GPA und Credits für eine Schätzung des kumulativen GPA."
+}

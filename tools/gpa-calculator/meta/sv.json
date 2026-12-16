@@ -1,0 +1,4 @@
+{
+  "name": "GPA-kalkylator",
+  "description": "Beräkna terminens GPA på en 4,0-skala från bokstavsbetyg och kurspoäng. Lägg till tidigare GPA och poäng för att uppskatta sammanlagd GPA."
+}
