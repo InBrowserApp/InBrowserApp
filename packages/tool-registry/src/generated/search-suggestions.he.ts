@@ -1633,6 +1633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "math",
+    name: "מחשבון GPA",
+    slug: "gpa-calculator",
+  },
+  {
     category: "device",
     name: "מידע על ה-GPU",
     slug: "gpu-information",

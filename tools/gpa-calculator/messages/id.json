@@ -1,0 +1,23 @@
+{
+  "courses": "Mata kuliah semester",
+  "grade": "Nilai",
+  "credits": "SKS",
+  "remove": "Hapus mata kuliah",
+  "add": "Tambah mata kuliah",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "prior": "Semester sebelumnya (opsional)",
+  "priorGpa": "IPK sebelumnya",
+  "priorCredits": "SKS IPK sebelumnya",
+  "semester": "IP semester",
+  "cumulative": "IPK kumulatif",
+  "total": "SKS semester",
+  "points": "Total angka mutu",
+  "scale": "Skala 4,0 · A+ dan A sama-sama bernilai 4,0. Abaikan mata kuliah yang tidak memengaruhi IPK.",
+  "creditError": "Masukkan SKS positif dengan maksimal dua desimal.",
+  "gpaError": "Masukkan IPK dari 0 hingga 4 dengan maksimal empat desimal.",
+  "pair": "Masukkan kedua nilai sebelumnya untuk IPK kumulatif.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

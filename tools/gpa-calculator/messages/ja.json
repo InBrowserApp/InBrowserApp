@@ -1,0 +1,23 @@
+{
+  "courses": "今学期の科目",
+  "grade": "成績",
+  "credits": "単位数",
+  "remove": "科目を削除",
+  "add": "科目を追加",
+  "clear": "クリア",
+  "example": "例を読み込む",
+  "prior": "過去の学期（任意）",
+  "priorGpa": "過去のGPA",
+  "priorCredits": "過去のGPA対象単位数",
+  "semester": "学期GPA",
+  "cumulative": "累積GPA",
+  "total": "今学期の単位数",
+  "points": "成績点の合計",
+  "scale": "4.0スケール · A+とAはともに4.0です。GPAに影響しない科目は除いてください。",
+  "creditError": "0より大きい単位数を小数点以下2桁以内で入力してください。",
+  "gpaError": "0から4までのGPAを小数点以下4桁以内で入力してください。",
+  "pair": "累積GPAを求めるには過去の2つの値を両方入力してください。",
+  "copy": "結果をコピー",
+  "copied": "コピーしました",
+  "failed": "コピーできませんでした"
+}

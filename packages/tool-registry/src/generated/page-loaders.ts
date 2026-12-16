@@ -411,6 +411,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
   "google-shopping-feed-validator": () =>
     import("@tool/google-shopping-feed-validator/page"),
+  "gpa-calculator": () => import("@tool/gpa-calculator/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
   "gpx-time-shifter": () => import("@tool/gpx-time-shifter/page"),

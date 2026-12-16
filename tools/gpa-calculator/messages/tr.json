@@ -1,0 +1,23 @@
+{
+  "courses": "Dönem dersleri",
+  "grade": "Not",
+  "credits": "Kredi",
+  "remove": "Dersi kaldır",
+  "add": "Ders ekle",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "prior": "Önceki dönemler (isteğe bağlı)",
+  "priorGpa": "Önceki GNO",
+  "priorCredits": "Önceki GNO kredisi",
+  "semester": "Dönem ortalaması",
+  "cumulative": "Genel not ortalaması",
+  "total": "Dönem kredisi",
+  "points": "Toplam not puanı",
+  "scale": "4,0 ölçeği · A+ ve A 4,0 sayılır. GNO’yu etkilemeyen dersleri çıkarın.",
+  "creditError": "En fazla iki ondalık basamakla pozitif kredi girin.",
+  "gpaError": "En fazla dört ondalık basamakla 0 ile 4 arasında GNO girin.",
+  "pair": "Genel ortalama için önceki iki değeri de girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

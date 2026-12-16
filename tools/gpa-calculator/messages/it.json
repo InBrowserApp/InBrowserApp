@@ -1,0 +1,23 @@
+{
+  "courses": "Corsi del semestre",
+  "grade": "Voto",
+  "credits": "Crediti",
+  "remove": "Rimuovi corso",
+  "add": "Aggiungi corso",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "prior": "Semestri precedenti (facoltativo)",
+  "priorGpa": "GPA precedente",
+  "priorCredits": "Crediti del GPA precedente",
+  "semester": "GPA semestrale",
+  "cumulative": "GPA cumulativo",
+  "total": "Crediti del semestre",
+  "points": "Punti voto totali",
+  "scale": "Scala 4,0 · A+ e A valgono entrambi 4,0. Escludi i corsi che non incidono sul GPA.",
+  "creditError": "Inserisci crediti positivi con al massimo due decimali.",
+  "gpaError": "Inserisci un GPA da 0 a 4 con al massimo quattro decimali.",
+  "pair": "Inserisci entrambi i valori precedenti per il GPA cumulativo.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,23 @@
+{
+  "courses": "이번 학기 과목",
+  "grade": "성적",
+  "credits": "학점",
+  "remove": "과목 삭제",
+  "add": "과목 추가",
+  "clear": "지우기",
+  "example": "예시 불러오기",
+  "prior": "이전 학기 (선택)",
+  "priorGpa": "이전 GPA",
+  "priorCredits": "이전 GPA 반영 학점",
+  "semester": "학기 GPA",
+  "cumulative": "누적 GPA",
+  "total": "학기 학점",
+  "points": "총 성적 점수",
+  "scale": "4.0 척도 · A+와 A는 모두 4.0입니다. GPA에 영향을 주지 않는 과목은 제외하세요.",
+  "creditError": "소수점 이하 두 자리까지의 양수 학점을 입력하세요.",
+  "gpaError": "0부터 4까지의 GPA를 소수점 이하 네 자리까지 입력하세요.",
+  "pair": "누적 GPA를 계산하려면 이전 값 두 개를 모두 입력하세요.",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

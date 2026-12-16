@@ -1633,6 +1633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "math",
+    name: "GPA 학점 평균 계산기",
+    slug: "gpa-calculator",
+  },
+  {
     category: "device",
     name: "GPU 정보",
     slug: "gpu-information",

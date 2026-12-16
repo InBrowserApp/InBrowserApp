@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de GPA",
+  "description": "Calcula tu GPA semestral en una escala de 4,0 a partir de las calificaciones con letras y los créditos. Añade el GPA y los créditos anteriores para estimar el GPA acumulado."
+}

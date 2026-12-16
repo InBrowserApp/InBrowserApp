@@ -42208,6 +42208,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gpa-calculator",
+    category: "math",
+    icon: "book-open",
+    tags: [
+      "GPA calculator",
+      "grade point average",
+      "semester GPA",
+      "cumulative GPA",
+      "course credits",
+      "college grades",
+      "4.0 scale",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المعدل التراكمي GPA",
+        description:
+          "احسب معدل الفصل على مقياس 4.0 من التقديرات الحرفية وساعات المقررات. أضف معدلك السابق وساعاته لتقدير المعدل التراكمي.",
+      },
+      de: {
+        name: "GPA-Rechner",
+        description:
+          "Berechne deinen Semester-GPA auf einer 4,0-Skala aus Buchstabennoten und Credits. Ergänze bisherigen GPA und Credits für eine Schätzung des kumulativen GPA.",
+      },
+      en: {
+        name: "GPA Calculator",
+        description:
+          "Calculate your semester GPA on a 4.0 scale from letter grades and course credits. Add your previous GPA and credits to estimate your cumulative GPA.",
+      },
+      es: {
+        name: "Calculadora de GPA",
+        description:
+          "Calcula tu GPA semestral en una escala de 4,0 a partir de las calificaciones con letras y los créditos. Añade el GPA y los créditos anteriores para estimar el GPA acumulado.",
+      },
+      fr: {
+        name: "Calculateur de GPA",
+        description:
+          "Calculez votre GPA semestriel sur une échelle de 4,0 à partir des notes en lettres et des crédits. Ajoutez votre GPA et vos crédits précédents pour estimer le GPA cumulatif.",
+      },
+      he: {
+        name: "מחשבון GPA",
+        description:
+          "חשבו ממוצע סמסטריאלי בסולם 4.0 מציוני אותיות ונקודות זכות. הוסיפו ממוצע ונקודות זכות קודמים להערכת הממוצע המצטבר.",
+      },
+      hi: {
+        name: "GPA कैलकुलेटर",
+        description:
+          "अक्षर ग्रेड और पाठ्यक्रम क्रेडिट से 4.0 पैमाने पर सेमेस्टर GPA निकालें। संचयी GPA के अनुमान के लिए पिछला GPA और क्रेडिट जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator IPK",
+        description:
+          "Hitung IP semester pada skala 4,0 dari nilai huruf dan SKS. Tambahkan IPK dan SKS sebelumnya untuk memperkirakan IPK kumulatif.",
+      },
+      it: {
+        name: "Calcolatore GPA",
+        description:
+          "Calcola il GPA semestrale su scala 4,0 dalle valutazioni in lettere e dai crediti dei corsi. Aggiungi GPA e crediti precedenti per stimare il GPA cumulativo.",
+      },
+      ja: {
+        name: "GPA計算機",
+        description:
+          "科目の評語と単位数から米国式4.0スケールの学期GPAを計算します。過去のGPAと単位数を入力して累積GPAも試算できます。",
+      },
+      ko: {
+        name: "GPA 학점 평균 계산기",
+        description:
+          "문자 성적과 학점으로 미국식 4.0 척도의 학기 GPA를 계산하세요. 이전 GPA와 학점을 입력해 누적 GPA도 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator GPA",
+        description:
+          "Kira GPA semester pada skala 4.0 daripada gred huruf dan kredit kursus. Tambah GPA dan kredit terdahulu untuk menganggarkan GPA kumulatif.",
+      },
+      nl: {
+        name: "GPA-calculator",
+        description:
+          "Bereken je semester-GPA op een schaal van 4,0 uit lettercijfers en studiepunten. Voeg je eerdere GPA en studiepunten toe voor een schatting van je cumulatieve GPA.",
+      },
+      no: {
+        name: "GPA-kalkulator",
+        description:
+          "Beregn semesterets GPA på en 4,0-skala fra bokstavkarakterer og studiepoeng. Legg til tidligere GPA og poeng for å anslå samlet GPA.",
+      },
+      pl: {
+        name: "Kalkulator GPA",
+        description:
+          "Oblicz semestralne GPA w skali 4,0 na podstawie ocen literowych i punktów za kursy. Dodaj wcześniejsze GPA i punkty, aby oszacować łączne GPA.",
+      },
+      pt: {
+        name: "Calculadora de GPA",
+        description:
+          "Calcule seu GPA semestral em uma escala de 4,0 a partir das notas em letras e créditos das disciplinas. Adicione o GPA e os créditos anteriores para estimar o GPA acumulado.",
+      },
+      ru: {
+        name: "Калькулятор GPA",
+        description:
+          "Рассчитайте GPA за семестр по шкале 4,0 на основе буквенных оценок и кредитов курсов. Добавьте прежний GPA и кредиты для оценки общего GPA.",
+      },
+      sv: {
+        name: "GPA-kalkylator",
+        description:
+          "Beräkna terminens GPA på en 4,0-skala från bokstavsbetyg och kurspoäng. Lägg till tidigare GPA och poäng för att uppskatta sammanlagd GPA.",
+      },
+      th: {
+        name: "เครื่องคำนวณเกรดเฉลี่ย GPA",
+        description:
+          "คำนวณ GPA ภาคเรียนตามมาตรา 4.0 ของสหรัฐจากเกรดตัวอักษรและหน่วยกิต เพิ่ม GPA และหน่วยกิตก่อนหน้าเพื่อประมาณ GPA สะสม",
+      },
+      tr: {
+        name: "GNO Hesaplayıcı",
+        description:
+          "Harf notları ve ders kredilerinden 4,0 ölçeğinde dönem ortalamanızı hesaplayın. Genel not ortalamanızı tahmin etmek için önceki ortalama ve kredileri ekleyin.",
+      },
+      vi: {
+        name: "Máy tính GPA",
+        description:
+          "Tính GPA học kỳ theo thang 4.0 của Mỹ từ điểm chữ và số tín chỉ. Thêm GPA và tín chỉ trước đó để ước tính GPA tích lũy.",
+      },
+      "zh-CN": {
+        name: "GPA 平均绩点计算器",
+        description:
+          "根据字母成绩和课程学分，按美国 4.0 制计算学期 GPA。输入之前的 GPA 和学分，估算累计 GPA。",
+      },
+      "zh-TW": {
+        name: "GPA 平均績點計算機",
+        description:
+          "依字母成績和課程學分，按美國 4.0 制計算學期 GPA。輸入先前的 GPA 和學分，估算累計 GPA。",
+      },
+    },
+  },
+  {
     slug: "gpu-information",
     category: "device",
     icon: "cpu",

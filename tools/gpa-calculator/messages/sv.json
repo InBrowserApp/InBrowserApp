@@ -1,0 +1,23 @@
+{
+  "courses": "Terminskurser",
+  "grade": "Betyg",
+  "credits": "Kurspoäng",
+  "remove": "Ta bort kurs",
+  "add": "Lägg till kurs",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "prior": "Tidigare terminer (valfritt)",
+  "priorGpa": "Tidigare GPA",
+  "priorCredits": "Tidigare GPA-poäng",
+  "semester": "Termins-GPA",
+  "cumulative": "Sammanlagd GPA",
+  "total": "Terminens kurspoäng",
+  "points": "Totala betygspoäng",
+  "scale": "4,0-skala · A+ och A räknas båda som 4,0. Utelämna kurser som inte påverkar GPA.",
+  "creditError": "Ange positiva kurspoäng med högst två decimaler.",
+  "gpaError": "Ange en GPA från 0 till 4 med högst fyra decimaler.",
+  "pair": "Ange båda tidigare värdena för sammanlagd GPA.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

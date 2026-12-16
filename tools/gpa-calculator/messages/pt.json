@@ -1,0 +1,23 @@
+{
+  "courses": "Disciplinas do semestre",
+  "grade": "Nota",
+  "credits": "Créditos",
+  "remove": "Remover disciplina",
+  "add": "Adicionar disciplina",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "prior": "Semestres anteriores (opcional)",
+  "priorGpa": "GPA anterior",
+  "priorCredits": "Créditos do GPA anterior",
+  "semester": "GPA semestral",
+  "cumulative": "GPA acumulado",
+  "total": "Créditos do semestre",
+  "points": "Total de pontos das notas",
+  "scale": "Escala de 4,0 · A+ e A valem 4,0. Omita disciplinas que não afetam o GPA.",
+  "creditError": "Digite créditos positivos com até duas casas decimais.",
+  "gpaError": "Digite um GPA de 0 a 4 com até quatro casas decimais.",
+  "pair": "Digite os dois valores anteriores para obter o GPA acumulado.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

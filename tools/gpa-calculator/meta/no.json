@@ -1,0 +1,4 @@
+{
+  "name": "GPA-kalkulator",
+  "description": "Beregn semesterets GPA på en 4,0-skala fra bokstavkarakterer og studiepoeng. Legg til tidligere GPA og poeng for å anslå samlet GPA."
+}

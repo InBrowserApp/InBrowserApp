@@ -1,0 +1,23 @@
+{
+  "courses": "Semesterkurse",
+  "grade": "Note",
+  "credits": "Credits",
+  "remove": "Kurs entfernen",
+  "add": "Kurs hinzufügen",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "prior": "Frühere Semester (optional)",
+  "priorGpa": "Bisheriger GPA",
+  "priorCredits": "Bisherige GPA-Credits",
+  "semester": "Semester-GPA",
+  "cumulative": "Kumulativer GPA",
+  "total": "Semester-Credits",
+  "points": "Notenpunkte insgesamt",
+  "scale": "4,0-Skala · A+ und A zählen jeweils als 4,0. Kurse ohne Einfluss auf den GPA auslassen.",
+  "creditError": "Gib positive Credits mit höchstens zwei Nachkommastellen ein.",
+  "gpaError": "Gib einen GPA von 0 bis 4 mit höchstens vier Nachkommastellen ein.",
+  "pair": "Gib beide bisherigen Werte für den kumulativen GPA ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

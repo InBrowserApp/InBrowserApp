@@ -1,0 +1,23 @@
+{
+  "courses": "本学期课程",
+  "grade": "成绩",
+  "credits": "学分",
+  "remove": "移除课程",
+  "add": "添加课程",
+  "clear": "清除",
+  "example": "载入示例",
+  "prior": "之前的学期（可选）",
+  "priorGpa": "之前的 GPA",
+  "priorCredits": "之前计入 GPA 的学分",
+  "semester": "学期 GPA",
+  "cumulative": "累计 GPA",
+  "total": "本学期学分",
+  "points": "绩点总和",
+  "scale": "4.0 制 · A+ 和 A 均计为 4.0。不影响 GPA 的课程请勿计入。",
+  "creditError": "请输入大于零且最多两位小数的学分。",
+  "gpaError": "请输入 0 到 4 的 GPA，最多四位小数。",
+  "pair": "计算累计 GPA 时请同时输入之前的两个值。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}
