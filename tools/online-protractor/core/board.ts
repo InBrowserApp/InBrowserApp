@@ -160,6 +160,8 @@ export async function exportView(canvas: HTMLCanvasElement, text: string) {
   const ctx = output.getContext("2d")!
   ctx.fillStyle = "white"
   ctx.fillRect(0, 0, output.width, output.height)
+  ctx.fillStyle = getComputedStyle(canvas).backgroundColor
+  ctx.fillRect(0, 0, canvas.width, canvas.height)
   ctx.drawImage(canvas, 0, 0)
   ctx.fillStyle = "#0369a1"
   ctx.font = "bold 56px system-ui"

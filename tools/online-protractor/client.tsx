@@ -37,6 +37,7 @@ export default function OnlineProtractor({
   >(null)
   const [selected, select] = useState<Key>("vertex")
   const [points, setPoints] = useState(initial)
+  const placing = useRef(false)
   const drag = useRef<{ key: Key; offset: Point; id: number } | null>(null)
   const height = photo?.height ?? 560
   const info = angle(points)
@@ -56,6 +57,7 @@ export default function OnlineProtractor({
     setPoints(initial)
     select("vertex")
     drag.current = null
+    placing.current = false
   }
   async function open(file?: File) {
     const request = ++job.current
@@ -72,15 +74,21 @@ export default function OnlineProtractor({
   }
   async function save() {
     if (status === "saveFailed") setStatus(null)
-    const blob = await exportView(canvas.current!, value)
-    if (blob) downloadBlob(blob, "angle.png")
-    else setStatus("saveFailed")
+    try {
+      const blob = await exportView(canvas.current!, value)
+      if (!blob) throw new Error("PNG")
+      downloadBlob(blob, "angle.png")
+    } catch {
+      setStatus("saveFailed")
+    }
   }
   function place(key: Key, point: Point) {
     setPoints((prev) => ({ ...prev, [key]: clamp(point, height) }))
   }
-  function local(e: PointerEvent<HTMLCanvasElement>) {
-    const box = e.currentTarget.getBoundingClientRect()
+  function local(
+    e: PointerEvent<HTMLCanvasElement>,
+    box = e.currentTarget.getBoundingClientRect()
+  ) {
     return {
       x: ((e.clientX - box.left) * width) / box.width,
       y: ((e.clientY - box.top) * height) / box.height,
@@ -92,7 +100,10 @@ export default function OnlineProtractor({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div aria-live="polite" className="flex items-baseline gap-3">
             <span className="font-medium">{m.angle}</span>
-            <bdi dir="ltr" className="text-3xl font-semibold tabular-nums">
+            <bdi
+              dir="ltr"
+              className="min-w-[6ch] text-3xl font-semibold tabular-nums"
+            >
               {value || "—"}
             </bdi>
           </div>
@@ -111,10 +122,11 @@ export default function OnlineProtractor({
           height={height * 2}
           role="img"
           aria-label={m.angle + " " + value}
-          className="block h-auto w-full cursor-crosshair touch-none rounded-xl bg-muted/30 ring-1 ring-border"
+          className="block h-auto w-full cursor-crosshair touch-none rounded-xl bg-white ring-1 ring-border dark:bg-neutral-900"
           onPointerDown={(e) => {
             if (e.button !== 0 || !e.isPrimary) return
-            const p = local(e)
+            const box = e.currentTarget.getBoundingClientRect()
+            const p = local(e, box)
             const distance = (key: Key) =>
               Math.hypot(points[key].x - p.x, points[key].y - p.y)
             const nearest = keys.reduce(
@@ -122,10 +134,8 @@ export default function OnlineProtractor({
               selected
             )
             const hit =
-              (distance(nearest) *
-                e.currentTarget.getBoundingClientRect().width) /
-                width <=
-              20
+              !placing.current && distance(nearest) <= (20 * width) / box.width
+            placing.current = false
             const key = hit ? nearest : selected
             select(key)
             if (!hit) place(key, p)
@@ -155,11 +165,15 @@ export default function OnlineProtractor({
               variant={selected === key ? "default" : "outline"}
               aria-pressed={selected === key}
               className="h-auto min-h-11 flex-auto whitespace-normal"
-              onClick={() => select(key)}
+              onClick={() => {
+                select(key)
+                placing.current = true
+              }}
               onKeyDown={(e) => {
                 const delta = arrows[e.key]
                 if (!delta) return
                 e.preventDefault()
+                placing.current = false
                 select(key)
                 const step = e.shiftKey ? 10 : 1
                 place(key, {

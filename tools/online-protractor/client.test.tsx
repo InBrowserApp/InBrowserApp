@@ -40,13 +40,8 @@ beforeEach(() => {
     fillRect: vi.fn(),
     arc: vi.fn(),
     setTransform: vi.fn(),
-    translate: vi.fn(),
-    rotate: vi.fn(),
     fillText: vi.fn(),
     strokeText: vi.fn(),
-    scale: vi.fn(),
-    save: vi.fn(),
-    restore: vi.fn(),
     closePath: vi.fn(),
     fill: vi.fn(),
   }
@@ -113,9 +108,10 @@ test("moves by tap, drag and keyboard, blocks undefined readings and resets", ()
   expect(screen.getByText("90°")).toBeTruthy()
   pointer("pointerdown", 400, 20)
   expect(screen.getByText("90°")).toBeTruthy()
-  pointer("pointerdown", 400, 100)
-  expect(screen.getByText("90°")).toBeTruthy()
+  pointer("pointerdown", 680, 100)
+  expect(screen.getByText("45°")).toBeTruthy()
   pointer("lostpointercapture", 0, 0)
+  pointer("pointerdown", 400, 100)
   pointer("pointerdown", 720, 380)
   pointer("pointermove", 400, 380)
   expect(screen.getByText(m.overlap)).toBeTruthy()
@@ -139,6 +135,11 @@ test("loads a bounded image without stretching and exports an annotated PNG", as
   vi.mocked(canvasBlob).mockResolvedValueOnce(null)
   click(m.save)
   expect(await screen.findByText(m.saveFailed)).toBeTruthy()
+  vi.mocked(canvasBlob).mockRejectedValueOnce(Error())
+  await act(async () => {
+    click(m.save)
+  })
+  expect(screen.getByText(m.saveFailed)).toBeTruthy()
   const blob = new Blob()
   vi.mocked(canvasBlob).mockResolvedValueOnce(blob)
   await act(async () => {
@@ -166,4 +167,11 @@ test("ignores late decodes and errors after a newer file is selected", async () 
     failed.reject(Error())
   })
   expect(screen.queryByText(m.remove)).toBeNull()
+})
+test("places the chosen point inside another handle's hit radius", () => {
+  const { pointer } = setup()
+  click(m.second)
+  pointer("pointerdown", 400, 370)
+  expect(screen.getByText("90°")).toBeTruthy()
+  expect(screen.getByText(m.second).getAttribute("aria-pressed")).toBe("true")
 })
