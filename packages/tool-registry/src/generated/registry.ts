@@ -76675,6 +76675,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["timer", "stopwatch", "time-zone-converter"],
   },
   {
+    slug: "online-notepad",
+    category: "text",
+    icon: "file-pen-line",
+    tags: [
+      "online notepad",
+      "plain text editor",
+      "notes",
+      "scratchpad",
+      "autosave",
+      "TXT",
+      "memo",
+    ],
+    locales: {
+      ar: {
+        name: "مفكرة على الإنترنت",
+        description:
+          "اكتب النص العادي وعدّله. تُحفظ ملاحظتك تلقائيًا في هذا المتصفح. انسخها أو نزّل ملف TXT بترميز UTF-8 دون تسجيل دخول.",
+      },
+      de: {
+        name: "Online-Notizblock",
+        description:
+          "Schreibe und bearbeite einfachen Text online. Deine Notiz wird automatisch in diesem Browser gespeichert. Kopiere sie oder lade ohne Anmeldung eine UTF-8-TXT-Datei herunter.",
+      },
+      en: {
+        name: "Online Notepad",
+        description:
+          "Write and edit plain text online. Your note saves automatically in this browser. Copy it or download a UTF-8 TXT file without signing in.",
+      },
+      es: {
+        name: "Bloc de notas online",
+        description:
+          "Escribe y edita texto sin formato online. Tu nota se guarda automáticamente en este navegador. Cópiala o descarga un archivo TXT en UTF-8 sin iniciar sesión.",
+      },
+      fr: {
+        name: "Bloc-notes en ligne",
+        description:
+          "Rédigez et modifiez du texte brut en ligne. Votre note est enregistrée automatiquement dans ce navigateur. Copiez-la ou téléchargez un fichier TXT UTF-8 sans vous connecter.",
+      },
+      he: {
+        name: "פנקס רשימות מקוון",
+        description:
+          "כתבו וערכו טקסט פשוט. הפתק נשמר אוטומטית בדפדפן הזה. העתיקו אותו או הורידו קובץ TXT בקידוד UTF-8 ללא כניסה לחשבון.",
+      },
+      hi: {
+        name: "ऑनलाइन नोटपैड",
+        description:
+          "ऑनलाइन सादा टेक्स्ट लिखें और संपादित करें। नोट इसी ब्राउज़र में अपने आप सहेजता है। बिना साइन इन कॉपी करें या UTF-8 TXT डाउनलोड करें।",
+      },
+      id: {
+        name: "Notepad Online",
+        description:
+          "Tulis dan edit teks biasa secara online. Catatan tersimpan otomatis di browser ini. Salin atau unduh berkas TXT UTF-8 tanpa masuk.",
+      },
+      it: {
+        name: "Blocco note online",
+        description:
+          "Scrivi e modifica testo semplice online. La nota viene salvata automaticamente in questo browser. Copiala o scarica un file TXT UTF-8 senza accedere.",
+      },
+      ja: {
+        name: "オンラインメモ帳",
+        description:
+          "オンラインでプレーンテキストを作成・編集します。メモはこのブラウザに自動保存され、ログインせずにコピーやUTF-8 TXTファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "온라인 메모장",
+        description:
+          "온라인에서 일반 텍스트를 작성하고 편집하세요. 메모는 이 브라우저에 자동 저장되며 로그인 없이 복사하거나 UTF-8 TXT 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Notepad Dalam Talian",
+        description:
+          "Tulis dan edit teks biasa dalam talian. Nota disimpan secara automatik dalam pelayar ini. Salin atau muat turun fail TXT UTF-8 tanpa log masuk.",
+      },
+      nl: {
+        name: "Online kladblok",
+        description:
+          "Schrijf en bewerk platte tekst online. Je notitie wordt automatisch in deze browser opgeslagen. Kopieer haar of download zonder aanmelding een UTF-8-TXT-bestand.",
+      },
+      no: {
+        name: "Notisblokk på nett",
+        description:
+          "Skriv og rediger ren tekst på nett. Notatet lagres automatisk i denne nettleseren. Kopier det eller last ned en UTF-8-TXT-fil uten innlogging.",
+      },
+      pl: {
+        name: "Notatnik online",
+        description:
+          "Pisz i edytuj zwykły tekst online. Notatka zapisuje się automatycznie w tej przeglądarce. Skopiuj ją lub pobierz plik TXT w UTF-8 bez logowania.",
+      },
+      pt: {
+        name: "Bloco de notas online",
+        description:
+          "Escreva e edite texto simples online. Sua nota é salva automaticamente neste navegador. Copie-a ou baixe um arquivo TXT em UTF-8 sem entrar em uma conta.",
+      },
+      ru: {
+        name: "Блокнот онлайн",
+        description:
+          "Пишите и редактируйте простой текст онлайн. Заметка автоматически сохраняется в этом браузере. Скопируйте её или скачайте TXT-файл UTF-8 без входа в аккаунт.",
+      },
+      sv: {
+        name: "Anteckningsblock online",
+        description:
+          "Skriv och redigera ren text online. Anteckningen sparas automatiskt i den här webbläsaren. Kopiera den eller ladda ned en UTF-8-TXT-fil utan att logga in.",
+      },
+      th: {
+        name: "สมุดบันทึกออนไลน์",
+        description:
+          "เขียนและแก้ไขข้อความธรรมดาออนไลน์ บันทึกจะถูกบันทึกอัตโนมัติในเบราว์เซอร์นี้ คัดลอกหรือดาวน์โหลดไฟล์ TXT แบบ UTF-8 ได้โดยไม่ต้องเข้าสู่ระบบ",
+      },
+      tr: {
+        name: "Çevrimiçi Not Defteri",
+        description:
+          "Çevrimiçi düz metin yazın ve düzenleyin. Notunuz bu tarayıcıya otomatik kaydedilir. Oturum açmadan kopyalayın veya UTF-8 TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Sổ tay trực tuyến",
+        description:
+          "Viết và chỉnh sửa văn bản thuần trực tuyến. Ghi chú tự động lưu trong trình duyệt này. Sao chép hoặc tải tệp TXT UTF-8 mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "在线记事本",
+        description:
+          "在线编写和编辑纯文本。笔记自动保存在当前浏览器中，无需登录即可复制或下载 UTF-8 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "線上記事本",
+        description:
+          "在線上撰寫和編輯純文字。筆記會自動儲存在此瀏覽器中，無須登入即可複製或下載 UTF-8 TXT 檔案。",
+      },
+    },
+    relatedTools: [
+      "text-statistics",
+      "markdown-previewer",
+      "rich-text-cleaner",
+    ],
+  },
+  {
     slug: "online-piano",
     category: "music",
     icon: "piano",
@@ -196800,6 +196936,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["timers"],
     relatedTools: ["timer", "stopwatch", "time-zone-converter"],
+  },
+  "online-notepad": {
+    slug: "online-notepad",
+    category: "text",
+    icon: "file-pen-line",
+    tags: [
+      "online notepad",
+      "plain text editor",
+      "notes",
+      "scratchpad",
+      "autosave",
+      "TXT",
+      "memo",
+    ],
+    locales: {
+      ar: {
+        name: "مفكرة على الإنترنت",
+        description:
+          "اكتب النص العادي وعدّله. تُحفظ ملاحظتك تلقائيًا في هذا المتصفح. انسخها أو نزّل ملف TXT بترميز UTF-8 دون تسجيل دخول.",
+      },
+      de: {
+        name: "Online-Notizblock",
+        description:
+          "Schreibe und bearbeite einfachen Text online. Deine Notiz wird automatisch in diesem Browser gespeichert. Kopiere sie oder lade ohne Anmeldung eine UTF-8-TXT-Datei herunter.",
+      },
+      en: {
+        name: "Online Notepad",
+        description:
+          "Write and edit plain text online. Your note saves automatically in this browser. Copy it or download a UTF-8 TXT file without signing in.",
+      },
+      es: {
+        name: "Bloc de notas online",
+        description:
+          "Escribe y edita texto sin formato online. Tu nota se guarda automáticamente en este navegador. Cópiala o descarga un archivo TXT en UTF-8 sin iniciar sesión.",
+      },
+      fr: {
+        name: "Bloc-notes en ligne",
+        description:
+          "Rédigez et modifiez du texte brut en ligne. Votre note est enregistrée automatiquement dans ce navigateur. Copiez-la ou téléchargez un fichier TXT UTF-8 sans vous connecter.",
+      },
+      he: {
+        name: "פנקס רשימות מקוון",
+        description:
+          "כתבו וערכו טקסט פשוט. הפתק נשמר אוטומטית בדפדפן הזה. העתיקו אותו או הורידו קובץ TXT בקידוד UTF-8 ללא כניסה לחשבון.",
+      },
+      hi: {
+        name: "ऑनलाइन नोटपैड",
+        description:
+          "ऑनलाइन सादा टेक्स्ट लिखें और संपादित करें। नोट इसी ब्राउज़र में अपने आप सहेजता है। बिना साइन इन कॉपी करें या UTF-8 TXT डाउनलोड करें।",
+      },
+      id: {
+        name: "Notepad Online",
+        description:
+          "Tulis dan edit teks biasa secara online. Catatan tersimpan otomatis di browser ini. Salin atau unduh berkas TXT UTF-8 tanpa masuk.",
+      },
+      it: {
+        name: "Blocco note online",
+        description:
+          "Scrivi e modifica testo semplice online. La nota viene salvata automaticamente in questo browser. Copiala o scarica un file TXT UTF-8 senza accedere.",
+      },
+      ja: {
+        name: "オンラインメモ帳",
+        description:
+          "オンラインでプレーンテキストを作成・編集します。メモはこのブラウザに自動保存され、ログインせずにコピーやUTF-8 TXTファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "온라인 메모장",
+        description:
+          "온라인에서 일반 텍스트를 작성하고 편집하세요. 메모는 이 브라우저에 자동 저장되며 로그인 없이 복사하거나 UTF-8 TXT 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Notepad Dalam Talian",
+        description:
+          "Tulis dan edit teks biasa dalam talian. Nota disimpan secara automatik dalam pelayar ini. Salin atau muat turun fail TXT UTF-8 tanpa log masuk.",
+      },
+      nl: {
+        name: "Online kladblok",
+        description:
+          "Schrijf en bewerk platte tekst online. Je notitie wordt automatisch in deze browser opgeslagen. Kopieer haar of download zonder aanmelding een UTF-8-TXT-bestand.",
+      },
+      no: {
+        name: "Notisblokk på nett",
+        description:
+          "Skriv og rediger ren tekst på nett. Notatet lagres automatisk i denne nettleseren. Kopier det eller last ned en UTF-8-TXT-fil uten innlogging.",
+      },
+      pl: {
+        name: "Notatnik online",
+        description:
+          "Pisz i edytuj zwykły tekst online. Notatka zapisuje się automatycznie w tej przeglądarce. Skopiuj ją lub pobierz plik TXT w UTF-8 bez logowania.",
+      },
+      pt: {
+        name: "Bloco de notas online",
+        description:
+          "Escreva e edite texto simples online. Sua nota é salva automaticamente neste navegador. Copie-a ou baixe um arquivo TXT em UTF-8 sem entrar em uma conta.",
+      },
+      ru: {
+        name: "Блокнот онлайн",
+        description:
+          "Пишите и редактируйте простой текст онлайн. Заметка автоматически сохраняется в этом браузере. Скопируйте её или скачайте TXT-файл UTF-8 без входа в аккаунт.",
+      },
+      sv: {
+        name: "Anteckningsblock online",
+        description:
+          "Skriv och redigera ren text online. Anteckningen sparas automatiskt i den här webbläsaren. Kopiera den eller ladda ned en UTF-8-TXT-fil utan att logga in.",
+      },
+      th: {
+        name: "สมุดบันทึกออนไลน์",
+        description:
+          "เขียนและแก้ไขข้อความธรรมดาออนไลน์ บันทึกจะถูกบันทึกอัตโนมัติในเบราว์เซอร์นี้ คัดลอกหรือดาวน์โหลดไฟล์ TXT แบบ UTF-8 ได้โดยไม่ต้องเข้าสู่ระบบ",
+      },
+      tr: {
+        name: "Çevrimiçi Not Defteri",
+        description:
+          "Çevrimiçi düz metin yazın ve düzenleyin. Notunuz bu tarayıcıya otomatik kaydedilir. Oturum açmadan kopyalayın veya UTF-8 TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Sổ tay trực tuyến",
+        description:
+          "Viết và chỉnh sửa văn bản thuần trực tuyến. Ghi chú tự động lưu trong trình duyệt này. Sao chép hoặc tải tệp TXT UTF-8 mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "在线记事本",
+        description:
+          "在线编写和编辑纯文本。笔记自动保存在当前浏览器中，无需登录即可复制或下载 UTF-8 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "線上記事本",
+        description:
+          "在線上撰寫和編輯純文字。筆記會自動儲存在此瀏覽器中，無須登入即可複製或下載 UTF-8 TXT 檔案。",
+      },
+    },
+    relatedTools: [
+      "text-statistics",
+      "markdown-previewer",
+      "rich-text-cleaner",
+    ],
   },
   "online-piano": {
     slug: "online-piano",

@@ -1,0 +1,14 @@
+{
+  "note": "Ghi chú",
+  "placeholder": "Bắt đầu nhập hoặc dán văn bản thuần…",
+  "local": "Chỉ tự động lưu trong trình duyệt này",
+  "saved": "Đã lưu trong trình duyệt này",
+  "clear": "Xóa",
+  "undo": "Hoàn tác xóa",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "download": "Tải TXT",
+  "storage": "Không thể truy cập hoặc cập nhật ghi chú đã lưu. Hãy sao chép hoặc tải văn bản trước khi rời đi.",
+  "conflict": "Ghi chú đã lưu được thay đổi ở thẻ khác. Tự động lưu tại đây đã tạm dừng. Hãy sao chép hoặc tải văn bản trước khi tải lại."
+}

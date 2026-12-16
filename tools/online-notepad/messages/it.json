@@ -1,0 +1,14 @@
+{
+  "note": "Nota",
+  "placeholder": "Inizia a scrivere o incolla testo semplice…",
+  "local": "Salvataggio automatico solo in questo browser",
+  "saved": "Salvato in questo browser",
+  "clear": "Cancella",
+  "undo": "Annulla cancellazione",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica TXT",
+  "storage": "Impossibile leggere o aggiornare la nota salvata. Copia o scarica il testo prima di uscire.",
+  "conflict": "La nota salvata è cambiata in un’altra scheda. Il salvataggio automatico è sospeso qui. Copia o scarica il testo prima di ricaricare."
+}

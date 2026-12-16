@@ -1,0 +1,14 @@
+{
+  "note": "Note",
+  "placeholder": "Commencez à écrire ou collez du texte brut…",
+  "local": "Enregistrement automatique dans ce navigateur uniquement",
+  "saved": "Enregistré dans ce navigateur",
+  "clear": "Effacer",
+  "undo": "Annuler l’effacement",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger en TXT",
+  "storage": "Impossible de lire ou de mettre à jour la note enregistrée. Copiez ou téléchargez votre texte avant de quitter.",
+  "conflict": "La note enregistrée a changé dans un autre onglet. L’enregistrement automatique est suspendu ici. Copiez ou téléchargez votre texte avant d’actualiser."
+}

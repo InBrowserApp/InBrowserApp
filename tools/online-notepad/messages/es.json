@@ -1,0 +1,14 @@
+{
+  "note": "Nota",
+  "placeholder": "Empieza a escribir o pega texto sin formato…",
+  "local": "Guardado automático solo en este navegador",
+  "saved": "Guardado en este navegador",
+  "clear": "Borrar",
+  "undo": "Deshacer borrado",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Descargar TXT",
+  "storage": "No se pudo acceder a la nota guardada o actualizarla. Copia o descarga el texto antes de salir.",
+  "conflict": "La nota guardada cambió en otra pestaña. El guardado automático está pausado aquí. Copia o descarga el texto antes de recargar."
+}

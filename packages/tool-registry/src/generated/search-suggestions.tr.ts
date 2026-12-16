@@ -2908,6 +2908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-clock",
   },
   {
+    category: "text",
+    name: "Çevrimiçi Not Defteri",
+    slug: "online-notepad",
+  },
+  {
     category: "music",
     name: "Çevrimiçi Piyano",
     slug: "online-piano",
