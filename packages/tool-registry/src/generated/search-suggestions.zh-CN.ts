@@ -3018,6 +3018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-scoreboard",
   },
   {
+    category: "image",
+    name: "在线签名生成器",
+    slug: "online-signature-maker",
+  },
+  {
     category: "video",
     name: "在线提词器",
     slug: "online-teleprompter",

@@ -3018,6 +3018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-scoreboard",
   },
   {
+    category: "image",
+    name: "Online handtekening maken",
+    slug: "online-signature-maker",
+  },
+  {
     category: "video",
     name: "Online teleprompter",
     slug: "online-teleprompter",

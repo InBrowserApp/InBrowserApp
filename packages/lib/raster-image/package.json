@@ -11,6 +11,7 @@
     "./item-count": "./src/core/item-count.ts",
     "./failure": "./src/core/failure.ts",
     "./png": "./src/png.ts",
+    "./alpha-bounds": "./src/alpha-bounds.ts",
     "./browser-canvas": "./src/browser-canvas.ts",
     "./filename": "./src/filename.ts",
     "./animation-size": "./src/animation-size.ts",

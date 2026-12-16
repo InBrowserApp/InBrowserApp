@@ -55478,6 +55478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-signature-maker",
+    language: "ar",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "de",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "en",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "es",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "fr",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "he",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "hi",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "id",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "it",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "ja",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "ko",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "ms",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "nl",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "no",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "pl",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "pt",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "ru",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "sv",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "th",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "tr",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "vi",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-signature-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "online-teleprompter",
     language: "ar",
   },

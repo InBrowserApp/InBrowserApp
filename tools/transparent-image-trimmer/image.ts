@@ -1,3 +1,4 @@
+import { includeAlphaBounds } from "@workspace/raster-image/alpha-bounds"
 import {
   canvasBlob,
   loadImageSource,
@@ -5,12 +6,7 @@ import {
 } from "@workspace/raster-image/browser-canvas"
 import { detectImage } from "@workspace/raster-image/detect"
 import { readChunkType } from "@workspace/raster-image/png-chunks"
-import {
-  includeAlphaBounds,
-  paddedSize,
-  type Crop,
-  type Size,
-} from "./core/geometry"
+import { paddedSize, type Crop, type Size } from "./core/geometry"
 
 export type OpenImage = { source: LoadedImageSource; crop: Crop | null }
 
