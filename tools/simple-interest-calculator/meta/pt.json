@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de juros simples",
+  "description": "Calcule os juros simples e o valor total a partir do capital, taxa anual e prazo em anos, meses ou dias. Compare cálculos com anos de 365 e 360 dias."
+}

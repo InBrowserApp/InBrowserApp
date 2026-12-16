@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de interés simple",
+  "description": "Calcula el interés simple y el importe total a partir del capital, la tasa anual y el plazo en años, meses o días. Compara cálculos con años de 365 y 360 días."
+}
