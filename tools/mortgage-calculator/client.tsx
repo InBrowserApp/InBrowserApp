@@ -100,7 +100,7 @@ export default function MortgageCalculator({
           >
             <dt className="text-sm text-muted-foreground">{m[k]}</dt>
             <dd dir="ltr" className="min-w-0 font-medium tabular-nums">
-              {result![k]}
+              {result?.[k]}
             </dd>
           </div>
         ))}

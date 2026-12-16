@@ -31,6 +31,12 @@ test("adds recurring costs without counting them as interest", () => {
     interest: "278,011.65",
   })
 })
+test("reports zero interest when the monthly principal repeats", () => {
+  expect(calculate({ ...data, down: "-0" }, "en").result?.share).toBe("0")
+  expect(
+    calculate({ ...data, rate: "0", years: "15" }, "en").result?.interest
+  ).toBe("0.00")
+})
 test("handles zero rates, half cents and extreme down payments", () => {
   const zero = {
     ...data,

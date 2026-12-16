@@ -13,6 +13,7 @@ type Issue =
   | "rateError"
   | "termError"
 const D = Decimal.clone({ precision: 48 })
+const zero = new D(0)
 
 export function calculate(input: Record<Field, string>, lang: string) {
   const errors: Partial<Record<Field, Issue>> = {}
@@ -34,16 +35,17 @@ export function calculate(input: Record<Field, string>, lang: string) {
       if (n.lt(0) || n.gt(100) || n.dp() > 4) errors[key] = "rateError"
     } else if (n.lt(0) || n.gt(1e12) || n.dp() > 2) errors[key] = "amountError"
     else if (key === "price" && n.isZero()) errors.price = "positive"
-    return errors[key] ? undefined : n
+    if (errors[key]) return
+    return n.isZero() ? zero : n
   }
   const price = read("price")
   const down = read("down")
   const rate = read("rate")
   const years = read("years")
-  const tax = read("tax") ?? new D(0)
-  const home = read("home") ?? new D(0)
-  const insurance = read("insurance") ?? new D(0)
-  const fees = read("fees") ?? new D(0)
+  const tax = read("tax") ?? zero
+  const home = read("home") ?? zero
+  const insurance = read("insurance") ?? zero
+  const fees = read("fees") ?? zero
   if (price && down?.gte(price)) errors.down = "downError"
   if (!price || !down || !years || !rate || Object.keys(errors).length)
     return { errors, result: null }
@@ -82,7 +84,7 @@ export function calculate(input: Record<Field, string>, lang: string) {
       share: share.toNumber().toLocaleString(lang, {
         maximumFractionDigits: share.gt(99.99) || share.lt(0.01) ? 14 : 2,
       }),
-      interest: money(payment.times(months).minus(loan)),
+      interest: money(r.isZero() ? zero : payment.times(months).minus(loan)),
     },
   }
 }
