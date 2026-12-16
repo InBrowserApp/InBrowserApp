@@ -1,0 +1,17 @@
+{
+  "center": "置中項目",
+  "toolbar": "工具列",
+  "tags": "換行標籤",
+  "preview": "即時預覽",
+  "count": "預覽項目數",
+  "direction": "方向",
+  "wrap": "換行",
+  "justify": "主軸",
+  "align": "交叉軸",
+  "lines": "列對齊",
+  "gap": "間距",
+  "copy": "複製 CSS",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "hint": "CSS 套用於容器。編號項目和預覽尺寸僅供示範。"
+}

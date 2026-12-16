@@ -1,0 +1,17 @@
+{
+  "center": "Centrera objekt",
+  "toolbar": "Verktygsfält",
+  "tags": "Taggar med radbrytning",
+  "preview": "Direkt förhandsvisning",
+  "count": "Förhandsvisade objekt",
+  "direction": "Riktning",
+  "wrap": "Radbrytning",
+  "justify": "Huvudaxel",
+  "align": "Tvärgående axel",
+  "lines": "Radjustering",
+  "gap": "Mellanrum",
+  "copy": "Kopiera CSS",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "hint": "CSS gäller behållaren. De numrerade objekten och förhandsvisningens storlek är bara exempel."
+}

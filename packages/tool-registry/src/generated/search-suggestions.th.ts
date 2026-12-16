@@ -869,6 +869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องสร้าง CSS Flexbox",
+    slug: "css-flexbox-generator",
+  },
+  {
+    category: "web",
     name: "ตัวสร้างไล่สี CSS",
     slug: "css-gradient-generator",
   },

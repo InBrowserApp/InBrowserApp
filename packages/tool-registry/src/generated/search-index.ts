@@ -22415,6 +22415,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "css-flexbox-generator",
+    category: "web",
+    icon: "columns-2",
+    tags: [
+      "CSS",
+      "flexbox",
+      "display flex",
+      "justify-content",
+      "align-items",
+      "flex-wrap",
+      "gap",
+      "layout",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد CSS Flexbox",
+        description:
+          "أنشئ تخطيط CSS Flexbox مع معاينة مباشرة. اضبط الاتجاه والالتفاف والمحاذاة والفجوات، ثم انسخ CSS للحاوية.",
+      },
+      de: {
+        name: "CSS-Flexbox-Generator",
+        description:
+          "Erstelle ein CSS-Flexbox-Layout mit Live-Vorschau. Passe Richtung, Umbruch, Ausrichtung und Abstände an und kopiere das CSS für deinen Flex-Container.",
+      },
+      en: {
+        name: "CSS Flexbox Generator",
+        description:
+          "Build a CSS Flexbox layout with a live preview. Adjust direction, wrapping, alignment and gaps, then copy the CSS for your flex container.",
+      },
+      es: {
+        name: "Generador CSS Flexbox",
+        description:
+          "Crea una distribución CSS Flexbox con vista previa en directo. Ajusta la dirección, el ajuste de línea, la alineación y los espacios, y copia el CSS del contenedor flexible.",
+      },
+      fr: {
+        name: "Générateur CSS Flexbox",
+        description:
+          "Créez une disposition CSS Flexbox avec aperçu en direct. Réglez la direction, le retour à la ligne, l’alignement et les espaces, puis copiez le CSS du conteneur flex.",
+      },
+      he: {
+        name: "מחולל CSS Flexbox",
+        description:
+          "בנו פריסת CSS Flexbox עם תצוגה חיה. התאימו כיוון, גלישה, יישור ורווחים והעתיקו את ה־CSS למכל.",
+      },
+      hi: {
+        name: "CSS Flexbox जनरेटर",
+        description:
+          "लाइव पूर्वावलोकन के साथ CSS Flexbox लेआउट बनाएँ। दिशा, रैपिंग, संरेखण और अंतर बदलें, फिर कंटेनर का CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator CSS Flexbox",
+        description:
+          "Buat tata letak CSS Flexbox dengan pratinjau langsung. Atur arah, pembungkusan, perataan, dan jarak, lalu salin CSS untuk kontainer.",
+      },
+      it: {
+        name: "Generatore CSS Flexbox",
+        description:
+          "Crea un layout CSS Flexbox con anteprima in tempo reale. Regola direzione, disposizione su più righe, allineamento e spazi, poi copia il CSS del contenitore flex.",
+      },
+      ja: {
+        name: "CSS Flexboxジェネレーター",
+        description:
+          "ライブプレビューでCSS Flexboxレイアウトを作成します。方向、折り返し、配置、間隔を調整し、フレックスコンテナーのCSSをコピーできます。",
+      },
+      ko: {
+        name: "CSS Flexbox 생성기",
+        description:
+          "실시간 미리보기로 CSS Flexbox 레이아웃을 만드세요. 방향, 줄바꿈, 정렬과 간격을 조정하고 플렉스 컨테이너의 CSS를 복사합니다.",
+      },
+      ms: {
+        name: "Penjana CSS Flexbox",
+        description:
+          "Bina susun atur CSS Flexbox dengan pratonton langsung. Laraskan arah, pembalutan, penjajaran dan jarak, kemudian salin CSS untuk bekas.",
+      },
+      nl: {
+        name: "CSS Flexbox-generator",
+        description:
+          "Maak een CSS Flexbox-layout met live voorbeeld. Pas richting, terugloop, uitlijning en tussenruimte aan en kopieer de CSS voor je flexcontainer.",
+      },
+      no: {
+        name: "CSS Flexbox-generator",
+        description:
+          "Lag et CSS Flexbox-oppsett med direkte forhåndsvisning. Juster retning, linjebryting, justering og mellomrom, og kopier CSS for flex-beholderen.",
+      },
+      pl: {
+        name: "Generator CSS Flexbox",
+        description:
+          "Twórz układ CSS Flexbox z podglądem na żywo. Dostosuj kierunek, zawijanie, wyrównanie i odstępy, a następnie skopiuj CSS kontenera.",
+      },
+      pt: {
+        name: "Gerador CSS Flexbox",
+        description:
+          "Crie um layout CSS Flexbox com prévia ao vivo. Ajuste direção, quebra de linha, alinhamento e espaçamento e copie o CSS do contêiner flex.",
+      },
+      ru: {
+        name: "Генератор CSS Flexbox",
+        description:
+          "Создавайте макет CSS Flexbox с живым предпросмотром. Настройте направление, перенос, выравнивание и промежутки, затем скопируйте CSS контейнера.",
+      },
+      sv: {
+        name: "CSS Flexbox-generator",
+        description:
+          "Skapa en CSS Flexbox-layout med direkt förhandsvisning. Justera riktning, radbrytning, justering och mellanrum och kopiera CSS för din flexbehållare.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS Flexbox",
+        description:
+          "สร้างเลย์เอาต์ CSS Flexbox พร้อมตัวอย่างสด ปรับทิศทาง การขึ้นบรรทัด การจัดแนวและช่องว่าง แล้วคัดลอก CSS สำหรับคอนเทนเนอร์ flex",
+      },
+      tr: {
+        name: "CSS Flexbox Oluşturucu",
+        description:
+          "Canlı önizlemeyle CSS Flexbox düzeni oluşturun. Yönü, satıra kaydırmayı, hizalamayı ve aralıkları ayarlayın, ardından flex kapsayıcının CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS Flexbox",
+        description:
+          "Tạo bố cục CSS Flexbox với bản xem trước trực tiếp. Điều chỉnh hướng, xuống dòng, căn chỉnh và khoảng cách rồi sao chép CSS cho vùng chứa flex.",
+      },
+      "zh-CN": {
+        name: "CSS Flexbox 布局生成器",
+        description:
+          "通过实时预览构建 CSS Flexbox 布局。调整方向、换行、对齐和间距，然后复制弹性容器的 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS Flexbox 版面產生器",
+        description:
+          "透過即時預覽建立 CSS Flexbox 版面。調整方向、換行、對齊和間距，再複製彈性容器的 CSS。",
+      },
+    },
+  },
+  {
     slug: "css-gradient-generator",
     category: "web",
     icon: "image",

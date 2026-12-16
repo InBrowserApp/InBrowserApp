@@ -1,0 +1,17 @@
+{
+  "center": "Căn giữa mục",
+  "toolbar": "Thanh công cụ",
+  "tags": "Thẻ xuống dòng",
+  "preview": "Xem trước trực tiếp",
+  "count": "Số mục xem trước",
+  "direction": "Hướng",
+  "wrap": "Xuống dòng",
+  "justify": "Trục chính",
+  "align": "Trục chéo",
+  "lines": "Căn chỉnh dòng",
+  "gap": "Khoảng cách",
+  "copy": "Sao chép CSS",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "hint": "CSS áp dụng cho vùng chứa. Các mục đánh số và kích thước xem trước chỉ là ví dụ."
+}

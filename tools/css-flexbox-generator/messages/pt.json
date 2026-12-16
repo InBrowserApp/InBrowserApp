@@ -1,0 +1,17 @@
+{
+  "center": "Centralizar itens",
+  "toolbar": "Barra de ferramentas",
+  "tags": "Etiquetas em várias linhas",
+  "preview": "Prévia ao vivo",
+  "count": "Itens de exemplo",
+  "direction": "Direção",
+  "wrap": "Quebra de linha",
+  "justify": "Eixo principal",
+  "align": "Eixo transversal",
+  "lines": "Alinhamento das linhas",
+  "gap": "Espaçamento",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "hint": "O CSS se aplica ao contêiner. Os itens numerados e o tamanho da prévia são apenas exemplos."
+}

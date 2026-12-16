@@ -869,6 +869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana CSS Flexbox",
+    slug: "css-flexbox-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Gradien CSS",
     slug: "css-gradient-generator",
   },

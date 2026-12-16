@@ -1,0 +1,17 @@
+{
+  "center": "Centra elementi",
+  "toolbar": "Barra degli strumenti",
+  "tags": "Etichette su più righe",
+  "preview": "Anteprima in tempo reale",
+  "count": "Elementi di esempio",
+  "direction": "Direzione",
+  "wrap": "A capo",
+  "justify": "Asse principale",
+  "align": "Asse trasversale",
+  "lines": "Allineamento righe",
+  "gap": "Spazio",
+  "copy": "Copia CSS",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "hint": "Il CSS si applica al contenitore. Gli elementi numerati e le dimensioni dell’anteprima sono solo esempi."
+}

@@ -869,6 +869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generatore CSS Flexbox",
+    slug: "css-flexbox-generator",
+  },
+  {
+    category: "web",
     name: "Generatore di Gradienti CSS",
     slug: "css-gradient-generator",
   },

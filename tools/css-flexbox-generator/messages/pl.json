@@ -1,0 +1,17 @@
+{
+  "center": "Wyśrodkuj elementy",
+  "toolbar": "Pasek narzędzi",
+  "tags": "Zawijane tagi",
+  "preview": "Podgląd na żywo",
+  "count": "Elementy podglądu",
+  "direction": "Kierunek",
+  "wrap": "Zawijanie",
+  "justify": "Oś główna",
+  "align": "Oś poprzeczna",
+  "lines": "Wyrównanie wierszy",
+  "gap": "Odstęp",
+  "copy": "Kopiuj CSS",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "hint": "CSS dotyczy kontenera. Ponumerowane elementy i rozmiar podglądu są tylko przykładami."
+}

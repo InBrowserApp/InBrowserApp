@@ -1,0 +1,17 @@
+{
+  "center": "Öğeleri ortala",
+  "toolbar": "Araç çubuğu",
+  "tags": "Satıra kaydırılan etiketler",
+  "preview": "Canlı önizleme",
+  "count": "Örnek öğeler",
+  "direction": "Yön",
+  "wrap": "Satıra kaydırma",
+  "justify": "Ana eksen",
+  "align": "Çapraz eksen",
+  "lines": "Satır hizalaması",
+  "gap": "Aralık",
+  "copy": "CSS kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "hint": "CSS kapsayıcıya uygulanır. Numaralı öğeler ve önizleme boyutu yalnızca örnektir."
+}
