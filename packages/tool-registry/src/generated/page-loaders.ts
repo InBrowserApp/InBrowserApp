@@ -209,6 +209,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "compare-word-documents": () => import("@tool/compare-word-documents/page"),
   "compound-interest-calculator": () =>
     import("@tool/compound-interest-calculator/page"),
+  "concrete-calculator": () => import("@tool/concrete-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
   "countdown-to-date": () => import("@tool/countdown-to-date/page"),
   "crc-checksum-calculator": () => import("@tool/crc-checksum-calculator/page"),

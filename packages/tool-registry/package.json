@@ -166,6 +166,7 @@
     "@tool/compare-pdf": "workspace:*",
     "@tool/compare-word-documents": "workspace:*",
     "@tool/compound-interest-calculator": "workspace:*",
+    "@tool/concrete-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",
     "@tool/countdown-to-date": "workspace:*",
     "@tool/crc-checksum-calculator": "workspace:*",

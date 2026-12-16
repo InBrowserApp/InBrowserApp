@@ -1,0 +1,4 @@
+{
+  "name": "Betonrechner",
+  "description": "Schätze das Betonvolumen für Platten, Fundamente und runde Säulen in Kubikyard, Kubikfuß und Kubikmeter. Berücksichtige einen Zuschlag und berechne die Sackzahl anhand der Ergiebigkeit auf dem Etikett."
+}
