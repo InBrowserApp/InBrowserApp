@@ -53,7 +53,8 @@ test("copies monthly figures, handles a shortfall and clears the example", async
   render(<Calculator lang="en" messages={m} />)
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
-  expect(screen.getByText(m.empty)).toBeTruthy()
+  expect(screen.getByLabelText(m.pay)).toHaveProperty("required", true)
+  expect(screen.getAllByText(m.empty).length).toBeGreaterThan(0)
   click(m.example)
   expect(screen.getByText("1,180.00")).toBeTruthy()
   click(m.copy)

@@ -76,7 +76,7 @@ export function calculate(input: Budget, lang: string) {
   })
   const money = (value: Decimal) =>
     formatter.format(value.toFixed(2) as `${number}`)
-  const items = fields
+  const items = [...income, ...expenses]
     .filter((key) => input[key].amount.trim())
     .map((key) => ({ key, value: money(monthly[key]) }))
   return {

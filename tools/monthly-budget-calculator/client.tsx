@@ -35,18 +35,20 @@ export default function MonthlyBudgetCalculator({
   const { errors, result } = calculate(input, lang)
   const rows = result
     ? [
-        ...result.items.filter(({ key }) => key !== "savings"),
+        ...result.items,
         ...(["income", "expenses", "savings"] as const).map((key) => ({
           key,
           value: result[key],
         })),
-        { key: result.status, value: result.balance },
       ]
     : []
-  const copy = [
-    m.summary,
-    ...rows.map(({ key, value }) => m[key] + " — " + value),
-  ].join("\n")
+  const copy = result
+    ? [
+        m.summary,
+        ...rows.map(({ key, value }) => m[key] + " — " + value),
+        m[result.status] + " — " + result.balance,
+      ].join("\n")
+    : ""
 
   function field(key: Field) {
     const entry = input[key]
@@ -65,6 +67,7 @@ export default function MonthlyBudgetCalculator({
         <div className="flex min-w-0 flex-wrap gap-2">
           <Input
             id={id + key}
+            required={key === "pay"}
             ref={key === "pay" ? first : undefined}
             dir="ltr"
             inputMode="decimal"
@@ -126,6 +129,9 @@ export default function MonthlyBudgetCalculator({
         </div>
         <p className="text-sm text-muted-foreground">
           {m.tip}{" "}
+          {!input.pay.amount.trim() && (
+            <span className="md:hidden">{m.empty} </span>
+          )}
           <a
             className="inline-flex items-center gap-1 text-foreground underline underline-offset-4 md:hidden"
             href={"#" + id + "summary"}
@@ -173,7 +179,7 @@ export default function MonthlyBudgetCalculator({
         {result && (
           <>
             <dl className="divide-y">
-              {rows.slice(0, -1).map(({ key, value }) => (
+              {rows.map(({ key, value }) => (
                 <div
                   key={key}
                   className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2 text-sm"
