@@ -16,9 +16,19 @@ type Field = keyof Schedule
 export function calculate(input: Schedule, period: Period, lang: string) {
   const errors: Partial<Record<Field, `${Field}Error`>> = {}
   function read(key: Field, max: bigint) {
-    const text = input[key].trim()
+    let text = input[key].replace(/\p{Bidi_Control}/gu, "").trim()
     if (!text) return null
-    const options = { allowGrouping: key === "amount" }
+    // Accept pasted space separators only where the locale groups with spaces.
+    if (key === "amount" && /\s/.test(text)) {
+      const group = new Intl.NumberFormat(lang)
+        .formatToParts(12345)
+        .find((p) => p.type === "group")!.value
+      if (!group.trim()) text = text.replace(/[ \u00a0\u202f]/g, group)
+    }
+    // A fractional amount such as 0,125 must never turn into 125.
+    const options = {
+      allowGrouping: key === "amount" && !/^\+?[0٠०]/u.test(text),
+    }
     const local = parseDecimalText(text, lang, options)
     const parsed =
       local.kind === "valid"

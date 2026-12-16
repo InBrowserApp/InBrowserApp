@@ -32,6 +32,9 @@ test("copies converted annual pay, handles errors and restores the example", asy
   expect(screen.queryByText("37.50")).toBeNull()
   edit(m.weeks, "50")
   click(m.clear)
+  expect(screen.getByLabelText(m.period)).toHaveProperty("value", "annual")
+  expect(screen.getByLabelText(m.hours)).toHaveProperty("value", "32")
+  expect(screen.getByLabelText(m.weeks)).toHaveProperty("value", "50")
   expect(document.activeElement).toBe(screen.getByLabelText(m.amount))
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
     "disabled",

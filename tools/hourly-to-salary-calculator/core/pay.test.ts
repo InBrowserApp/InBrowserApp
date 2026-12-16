@@ -71,3 +71,26 @@ test.each([
   expect(errors[field]).toBe(field + "Error")
   expect(result).toBeNull()
 })
+test.each(["fr", "no", "sv", "pl", "ru"])(
+  "accepts a pasted space group in %s",
+  (lang) => {
+    const { result } = calculate(
+      { ...example, amount: "62 400" },
+      "annual",
+      lang
+    )
+    expect(result!.pay("hourly")).toBe("30,00")
+  }
+)
+test.each([
+  ["en", "0,125"],
+  ["de", "0.125"],
+  ["ar", "٠٬١٢٥"],
+  ["hi", "०,१२५"],
+  ["en", "62 400"],
+  ["fr", "6 24 00"],
+])("rejects ambiguous or misplaced groups in %s: %s", (lang, amount) => {
+  expect(calculate({ ...example, amount }, "hourly", lang).errors.amount).toBe(
+    "amountError"
+  )
+})
