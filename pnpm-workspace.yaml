@@ -11,7 +11,7 @@ packages:
 catalog:
   "@coderline/alphatab": 1.9.0
   "@coderline/alphatab-vite": 1.9.0
-  ag-psd: 34.2.3
+  ag-psd: 34.2.6
   rrule-temporal: 2.3.0
   "@loaders.gl/tiles": 5.0.10
   "@tarikjabiri/dxf": 2.10.1

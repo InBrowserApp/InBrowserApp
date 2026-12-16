@@ -864,8 +864,8 @@ catalogs:
       specifier: 6.7.3
       version: 6.7.3
     ag-psd:
-      specifier: 34.2.3
-      version: 34.2.3
+      specifier: 34.2.6
+      version: 34.2.6
     age-encryption:
       specifier: 0.3.1
       version: 0.3.1
@@ -24087,7 +24087,7 @@ importers:
         version: link:../../packages/ui
       ag-psd:
         specifier: 'catalog:'
-        version: 34.2.3
+        version: 34.2.6
       astro:
         specifier: 'catalog:'
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
@@ -35852,8 +35852,8 @@ packages:
     resolution: {integrity: sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==}
     engines: {node: '>=14.0'}
 
-  ag-psd@34.2.3:
-    resolution: {integrity: sha512-jSkiiHatGEk/jyc1sTCOlH7kynnjQqmHiA9xjfD1Gf7nnLkKH/Sl3q/qnELOaxRV7enyDRBty3WO26gUOkzYpQ==}
+  ag-psd@34.2.6:
+    resolution: {integrity: sha512-80hwHstHNAP9lS7ZG5pdsaypYf1WgV+wjDsJXTU1Z+llq3VMrLFOewHIah0obOSzDcahVvpEglF1LUEgebadng==}
 
   age-encryption@0.3.1:
     resolution: {integrity: sha512-bYgd7lxM7tEANmb9bXf7xTFB3Qpq+JGKinVSdFh5MV+t2fJJZSTdKhWkvXTFJQGysZd+K9Dt3F+n+4DKazXlnQ==}
@@ -46406,7 +46406,7 @@ snapshots:
 
   adm-zip@0.6.1: {}
 
-  ag-psd@34.2.3:
+  ag-psd@34.2.6:
     dependencies:
       base64-js: 1.5.1
       pako: 2.1.0
