@@ -4,7 +4,7 @@ Masukkan pokok yang belum dibayar dari laporan terakhir, suku bunga tahunan teta
 
 ## Berapa penghematan dari tambahan bulanan?
 
-Dengan sisa 10.000 pada 6% dan pembayaran bulanan 300, bunga bulan pertama adalah 50. Sisanya 250 mengurangi pokok. Pinjaman lunas dalam **37 bulan**, termasuk pembayaran terakhir 166,79. Total bunga 966,79.
+Dengan sisa 10000 pada 6% dan pembayaran bulanan 300, bunga bulan pertama adalah 50. Sisanya 250 mengurangi pokok. Pinjaman lunas dalam **37 bulan**, termasuk pembayaran terakhir 166,79. Total bunga 966,79.
 
 Tambahan 100 setiap bulan mengurangi jangka waktu menjadi **27 bulan** dan bunga menjadi 709,35. Ini menghemat **10 bulan dan 257,44** bunga. Kedua total hanya menghitung pembayaran mulai sekarang. Pembayaran terakhir yang lebih kecil dapat mengurangi bunga meskipun jumlah bulan sama.
 

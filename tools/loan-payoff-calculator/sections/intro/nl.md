@@ -4,7 +4,7 @@ Voer de openstaande hoofdsom van je laatste overzicht, de vaste jaarlijkse rente
 
 ## Hoeveel bespaart een extra maandelijkse aflossing?
 
-Bij 10.000 openstaand, 6% rente en een maandbetaling van 300 kost de eerste maand 50 aan rente. De overige 250 verlaagt de hoofdsom. De lening is na **37 maanden** afgelost, inclusief een laatste betaling van 166,79. De totale rente is 966,79.
+Bij 10000 openstaand, 6% rente en een maandbetaling van 300 kost de eerste maand 50 aan rente. De overige 250 verlaagt de hoofdsom. De lening is na **37 maanden** afgelost, inclusief een laatste betaling van 166,79. De totale rente is 966,79.
 
 Elke maand 100 extra betalen verkort de looptijd tot **27 maanden** en verlaagt de rente tot 709,35. Dat bespaart **10 maanden en 257,44** aan rente. Beide totalen tellen alleen betalingen vanaf nu. Een kleinere laatste betaling kan rente besparen, ook als het aantal maanden gelijk blijft.
 

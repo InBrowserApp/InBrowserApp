@@ -4,7 +4,7 @@ Nhập dư nợ gốc trên sao kê gần nhất, lãi suất năm cố định 
 
 ## Trả thêm mỗi tháng tiết kiệm được bao nhiêu?
 
-Với gốc còn lại 10.000, lãi suất 6% và trả 300 mỗi tháng, lãi tháng đầu là 50. Phần còn lại 250 giảm tiền gốc. Khoản vay được trả hết sau **37 tháng**, gồm khoản cuối 166,79. Tổng lãi là 966,79.
+Với gốc còn lại 10000, lãi suất 6% và trả 300 mỗi tháng, lãi tháng đầu là 50. Phần còn lại 250 giảm tiền gốc. Khoản vay được trả hết sau **37 tháng**, gồm khoản cuối 166,79. Tổng lãi là 966,79.
 
 Trả thêm 100 mỗi tháng rút thời hạn còn **27 tháng** và lãi còn 709,35. Bạn tiết kiệm **10 tháng và 257,44** tiền lãi. Cả hai tổng chỉ tính các khoản trả từ hiện tại. Khoản cuối nhỏ hơn có thể giảm lãi ngay cả khi số tháng không đổi.
 

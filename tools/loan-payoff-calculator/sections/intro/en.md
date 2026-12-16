@@ -4,7 +4,7 @@ Enter the unpaid principal from your latest statement, the fixed annual interest
 
 ## How much can an extra monthly payment save?
 
-With 10,000 remaining at 6% and a monthly payment of 300, the first month costs 50 in interest. The other 250 reduces the principal. The loan takes **37 months** to pay off, including a final payment of 166.79. Total interest is 966.79.
+With 10000 remaining at 6% and a monthly payment of 300, the first month costs 50 in interest. The other 250 reduces the principal. The loan takes **37 months** to pay off, including a final payment of 166.79. Total interest is 966.79.
 
 Paying an extra 100 every month reduces the term to **27 months** and interest to 709.35. That saves **10 months and 257.44** in interest. Both totals count only payments from now on. A smaller last payment can reduce interest even when the number of months stays the same.
 

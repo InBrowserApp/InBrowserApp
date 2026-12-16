@@ -27,14 +27,19 @@ export default function LoanPayoffCalculator({
   const [input, setInput] = useState(example)
   const empty = fields.every((k) => !input[k])
   const { errors, result } = calculate(input, lang)
-  const plans = (["regular", "faster"] as const).filter((k) => result?.[k])
+  const plans = (["regular", "faster"] as const).flatMap((k) => {
+    const plan = result?.[k]
+    return plan ? [{ k, plan }] : []
+  })
   const savings = result?.savings
-  const copy = plans.map((k) =>
-    [m[k], ...rows.map((row) => m[row] + " — " + result![k]![row])].join("\n")
+  const copy = plans.map(({ k, plan }) =>
+    [m[k], ...rows.map((row) => m[row] + " — " + plan[row])].join("\n")
   )
   if (savings)
     copy.push(metrics.map((k) => m[k] + " — " + savings[k]).join("\n"))
-  const problem = result?.extraProblem ?? result?.problem
+  const copyText = copy.join("\n\n")
+  const distinctProblem =
+    result?.extraProblem !== result?.problem ? result?.extraProblem : null
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-[2fr_3fr]">
       <fieldset
@@ -96,8 +101,8 @@ export default function LoanPayoffCalculator({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.results}</h2>
           <ToolCopyButton
-            key={copy.join("\n")}
-            value={copy.join("\n\n")}
+            key={copyText}
+            value={copyText}
             disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -121,10 +126,18 @@ export default function LoanPayoffCalculator({
               ))}
             </dl>
           )}
-          {result && problem && (
+          {result?.problem && (
             <p role="alert" className="text-sm text-destructive">
-              {result.faster && <strong>{m.regular} — </strong>}
-              {m[problem].replace("{amount}", result.firstInterest)}
+              {(result.faster || distinctProblem) && (
+                <strong>{m.regular} — </strong>
+              )}
+              {m[result.problem].replace("{amount}", result.firstInterest)}
+            </p>
+          )}
+          {result && distinctProblem && (
+            <p role="alert" className="text-sm text-destructive">
+              <strong>{m.faster} — </strong>
+              {m[distinctProblem].replace("{amount}", result.firstInterest)}
             </p>
           )}
           {!result && (
@@ -136,7 +149,7 @@ export default function LoanPayoffCalculator({
                 <thead>
                   <tr className="border-b">
                     <td />
-                    {plans.map((k) => (
+                    {plans.map(({ k }) => (
                       <th
                         className="min-w-20 ps-2 pb-3 text-end align-bottom font-medium hyphens-auto"
                         scope="col"
@@ -156,12 +169,12 @@ export default function LoanPayoffCalculator({
                       >
                         {m[row]}
                       </th>
-                      {plans.map((k) => (
+                      {plans.map(({ k, plan }) => (
                         <td
                           key={k}
                           className="py-3 ps-2 text-end font-medium whitespace-nowrap tabular-nums"
                         >
-                          <bdi dir="ltr">{result![k]![row]}</bdi>
+                          <bdi dir="ltr">{plan[row]}</bdi>
                         </td>
                       ))}
                     </tr>

@@ -4,7 +4,7 @@ Masukkan prinsipal belum dibayar daripada penyata terkini, kadar faedah tahunan 
 
 ## Berapa banyak bayaran tambahan bulanan boleh menjimatkan?
 
-Dengan baki 10,000 pada 6% dan bayaran bulanan 300, faedah bulan pertama ialah 50. Baki 250 mengurangkan prinsipal. Pinjaman mengambil **37 bulan** untuk dilunaskan, termasuk bayaran akhir 166.79. Jumlah faedah ialah 966.79.
+Dengan baki 10000 pada 6% dan bayaran bulanan 300, faedah bulan pertama ialah 50. Baki 250 mengurangkan prinsipal. Pinjaman mengambil **37 bulan** untuk dilunaskan, termasuk bayaran akhir 166.79. Jumlah faedah ialah 966.79.
 
 Bayaran tambahan 100 setiap bulan mengurangkan tempoh kepada **27 bulan** dan faedah kepada 709.35. Ini menjimatkan **10 bulan dan 257.44** faedah. Kedua-dua jumlah hanya mengira bayaran mulai sekarang. Bayaran akhir yang lebih kecil boleh mengurangkan faedah walaupun bilangan bulan kekal sama.
 

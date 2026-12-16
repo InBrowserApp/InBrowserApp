@@ -4,7 +4,7 @@ Ange obetalt kapital från ditt senaste besked, fast årsränta och din nuvarand
 
 ## Hur mycket kan en extra månadsbetalning spara?
 
-Med 10 000 kvar, 6 % ränta och en månadsbetalning på 300 kostar första månaden 50 i ränta. Resterande 250 minskar kapitalet. Lånet betalas av på **37 månader**, inklusive en slutbetalning på 166,79. Den totala räntan är 966,79.
+Med 10000 kvar, 6 % ränta och en månadsbetalning på 300 kostar första månaden 50 i ränta. Resterande 250 minskar kapitalet. Lånet betalas av på **37 månader**, inklusive en slutbetalning på 166,79. Den totala räntan är 966,79.
 
 En extra betalning på 100 varje månad förkortar tiden till **27 månader** och minskar räntan till 709,35. Det sparar **10 månader och 257,44** i ränta. Båda totalsummorna räknar bara betalningar från och med nu. En mindre slutbetalning kan spara ränta även om antalet månader är oförändrat.
 

@@ -4,7 +4,7 @@ Saisissez le capital restant dû figurant sur votre dernier relevé, le taux d�
 
 ## Combien un supplément mensuel peut-il économiser ?
 
-Avec 10 000 restants à 6 % et une mensualité de 300, le premier mois coûte 50 d’intérêts. Les 250 restants réduisent le capital. Le prêt est remboursé en **37 mois**, dernier paiement de 166,79 compris. Les intérêts totaux sont de 966,79.
+Avec 10000 restants à 6 % et une mensualité de 300, le premier mois coûte 50 d’intérêts. Les 250 restants réduisent le capital. Le prêt est remboursé en **37 mois**, dernier paiement de 166,79 compris. Les intérêts totaux sont de 966,79.
 
 Verser 100 de plus chaque mois réduit la durée à **27 mois** et les intérêts à 709,35. Cela économise **10 mois et 257,44** d’intérêts. Les deux totaux ne comptent que les paiements à partir de maintenant. Un dernier paiement plus faible peut réduire les intérêts même si le nombre de mois ne change pas.
 

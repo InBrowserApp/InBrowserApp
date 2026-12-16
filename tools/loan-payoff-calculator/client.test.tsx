@@ -11,6 +11,12 @@ test("switches between the comparison, infeasible and single plans, and clears e
   edit("payment", "50")
   screen.getByText(m.tooSmall.replace("{amount}", "50.00"))
   screen.getByText(m.faster)
+  edit("extra", "0.01")
+  screen.getByText(m.tooSmall.replace("{amount}", "50.00"))
+  screen.getByText(m.tooLong)
+  expect(
+    (screen.getByRole("button", { name: m.copy }) as HTMLButtonElement).disabled
+  ).toBe(true)
   edit("extra", "0")
   expect(screen.queryByRole("table")).toBeNull()
   edit("payment", "300")

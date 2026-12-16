@@ -4,7 +4,7 @@ Gib die offene Restschuld aus deiner letzten Abrechnung, den festen Jahreszinssa
 
 ## Wie viel spart eine monatliche Sonderzahlung?
 
-Bei 10.000 Restschuld, 6 % und einer Monatsrate von 300 fallen im ersten Monat 50 Zinsen an. Die übrigen 250 senken die Restschuld. Die Ablösung dauert **37 Monate**, einschließlich einer Schlussrate von 166,79. Die gesamten Zinsen betragen 966,79.
+Bei 10000 Restschuld, 6 % und einer Monatsrate von 300 fallen im ersten Monat 50 Zinsen an. Die übrigen 250 senken die Restschuld. Die Ablösung dauert **37 Monate**, einschließlich einer Schlussrate von 166,79. Die gesamten Zinsen betragen 966,79.
 
 Zusätzliche 100 pro Monat verkürzen die Laufzeit auf **27 Monate** und senken die Zinsen auf 709,35. Das spart **10 Monate und 257,44** an Zinsen. Beide Gesamtsummen zählen nur Zahlungen ab jetzt. Eine kleinere Schlussrate kann Zinsen sparen, auch wenn die Monatszahl gleich bleibt.
 

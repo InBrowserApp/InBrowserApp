@@ -4,7 +4,7 @@ Inserisci il capitale residuo dell’ultimo estratto, il tasso di interesse annu
 
 ## Quanto può far risparmiare un versamento mensile extra?
 
-Con 10.000 residui al 6% e una rata mensile di 300, il primo mese costa 50 di interessi. I restanti 250 riducono il capitale. Il prestito viene estinto in **37 mesi**, inclusa una rata finale di 166,79. Gli interessi totali sono 966,79.
+Con 10000 residui al 6% e una rata mensile di 300, il primo mese costa 50 di interessi. I restanti 250 riducono il capitale. Il prestito viene estinto in **37 mesi**, inclusa una rata finale di 166,79. Gli interessi totali sono 966,79.
 
 Versare 100 extra ogni mese riduce la durata a **27 mesi** e gli interessi a 709,35. Si risparmiano **10 mesi e 257,44** di interessi. Entrambi i totali contano solo i pagamenti da ora in poi. Una rata finale minore può ridurre gli interessi anche se il numero di mesi resta uguale.
 

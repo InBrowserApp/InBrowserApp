@@ -4,7 +4,7 @@ Introduce el capital pendiente del último extracto, la tasa de interés anual f
 
 ## ¿Cuánto puede ahorrar un pago mensual adicional?
 
-Con 10.000 pendientes al 6 % y un pago mensual de 300, el primer mes genera 50 de intereses. Los 250 restantes reducen el capital. El préstamo tarda **37 meses** en liquidarse, incluido un pago final de 166,79. Los intereses totales son 966,79.
+Con 10000 pendientes al 6 % y un pago mensual de 300, el primer mes genera 50 de intereses. Los 250 restantes reducen el capital. El préstamo tarda **37 meses** en liquidarse, incluido un pago final de 166,79. Los intereses totales son 966,79.
 
 Pagar 100 extra cada mes reduce el plazo a **27 meses** y los intereses a 709,35. Eso ahorra **10 meses y 257,44** en intereses. Ambos totales solo cuentan los pagos a partir de ahora. Un último pago menor puede reducir los intereses aunque el número de meses no cambie.
 

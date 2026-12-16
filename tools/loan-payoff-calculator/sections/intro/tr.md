@@ -4,7 +4,7 @@ Son ekstrenizdeki ödenmemiş anaparayı, sabit yıllık faiz oranını ve anapa
 
 ## Aylık ek ödeme ne kadar tasarruf sağlayabilir?
 
-%6 faizle 10.000 kalan borç ve 300 aylık ödemede ilk ay 50 faiz oluşur. Kalan 250 anaparayı azaltır. Kredi, 166,79 son ödeme dahil **37 ayda** kapanır. Toplam faiz 966,79’dur.
+%6 faizle 10000 kalan borç ve 300 aylık ödemede ilk ay 50 faiz oluşur. Kalan 250 anaparayı azaltır. Kredi, 166,79 son ödeme dahil **37 ayda** kapanır. Toplam faiz 966,79’dur.
 
 Her ay fazladan 100 ödemek vadeyi **27 aya** ve faizi 709,35’e düşürür. Böylece **10 ay ve 257,44** faiz tasarrufu sağlanır. Her iki toplam yalnızca bundan sonraki ödemeleri sayar. Daha küçük son ödeme, ay sayısı değişmese bile faizi azaltabilir.
 

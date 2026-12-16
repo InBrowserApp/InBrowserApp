@@ -4,7 +4,7 @@ Digite o principal não pago do último extrato, a taxa de juros anual fixa e su
 
 ## Quanto um pagamento extra mensal pode economizar?
 
-Com 10.000 restantes a 6% e parcela mensal de 300, o primeiro mês gera 50 de juros. Os outros 250 reduzem o principal. O empréstimo leva **37 meses** para ser quitado, incluindo um pagamento final de 166,79. Os juros totais são 966,79.
+Com 10000 restantes a 6% e parcela mensal de 300, o primeiro mês gera 50 de juros. Os outros 250 reduzem o principal. O empréstimo leva **37 meses** para ser quitado, incluindo um pagamento final de 166,79. Os juros totais são 966,79.
 
 Pagar 100 extras por mês reduz o prazo para **27 meses** e os juros para 709,35. Isso economiza **10 meses e 257,44** em juros. Ambos os totais contam apenas pagamentos a partir de agora. Um último pagamento menor pode reduzir os juros mesmo quando o número de meses permanece igual.
 

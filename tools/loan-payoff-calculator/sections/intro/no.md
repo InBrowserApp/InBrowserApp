@@ -4,7 +4,7 @@ Skriv inn utestående hovedstol fra siste oversikt, fast årsrente og nåværend
 
 ## Hvor mye kan ekstra månedsbetaling spare?
 
-Med 10 000 igjen, 6 % rente og en månedsbetaling på 300 koster første måned 50 i renter. De resterende 250 reduserer hovedstolen. Lånet nedbetales på **37 måneder**, inkludert en siste betaling på 166,79. Totale renter er 966,79.
+Med 10000 igjen, 6 % rente og en månedsbetaling på 300 koster første måned 50 i renter. De resterende 250 reduserer hovedstolen. Lånet nedbetales på **37 måneder**, inkludert en siste betaling på 166,79. Totale renter er 966,79.
 
 En ekstra betaling på 100 hver måned reduserer løpetiden til **27 måneder** og rentene til 709,35. Det sparer **10 måneder og 257,44** i renter. Begge totalsummene teller bare betalinger fra nå av. En mindre siste betaling kan spare renter selv om antall måneder er uendret.
 
