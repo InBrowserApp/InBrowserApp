@@ -1,0 +1,22 @@
+{
+  "preview": "CSS 濾鏡預覽",
+  "choose": "選擇圖片",
+  "sample": "使用範例",
+  "original": "顯示原圖",
+  "loading": "正在開啟圖片……",
+  "error": "請選擇可讀取的靜態 PNG、JPEG 或 WebP 圖片。",
+  "controls": "濾鏡",
+  "reset": "重設",
+  "brightness": "亮度",
+  "contrast": "對比度",
+  "saturate": "飽和度",
+  "hue-rotate": "色相旋轉",
+  "grayscale": "灰階",
+  "sepia": "棕褐色",
+  "invert": "反轉顏色",
+  "opacity": "不透明度",
+  "blur": "模糊",
+  "copy": "複製 CSS",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

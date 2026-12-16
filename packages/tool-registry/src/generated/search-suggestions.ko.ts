@@ -894,6 +894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 필터 생성기",
+    slug: "css-filter-generator",
+  },
+  {
+    category: "web",
     name: "CSS Flexbox 생성기",
     slug: "css-flexbox-generator",
   },

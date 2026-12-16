@@ -1,0 +1,22 @@
+{
+  "preview": "CSS-Filtervorschau",
+  "choose": "Bild auswählen",
+  "sample": "Beispiel verwenden",
+  "original": "Original anzeigen",
+  "loading": "Bild wird geöffnet …",
+  "error": "Wähle ein lesbares einzelnes PNG-, JPEG- oder WebP-Bild.",
+  "controls": "Filter",
+  "reset": "Zurücksetzen",
+  "brightness": "Helligkeit",
+  "contrast": "Kontrast",
+  "saturate": "Sättigung",
+  "hue-rotate": "Farbtondrehung",
+  "grayscale": "Graustufen",
+  "sepia": "Sepia",
+  "invert": "Farben umkehren",
+  "opacity": "Deckkraft",
+  "blur": "Unschärfe",
+  "copy": "CSS kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

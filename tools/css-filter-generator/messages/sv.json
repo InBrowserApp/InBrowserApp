@@ -1,0 +1,22 @@
+{
+  "preview": "Förhandsvisning av CSS-filter",
+  "choose": "Välj bild",
+  "sample": "Använd exempel",
+  "original": "Visa original",
+  "loading": "Öppnar bild …",
+  "error": "Välj en läsbar stillbild i PNG, JPEG eller WebP.",
+  "controls": "Filter",
+  "reset": "Återställ",
+  "brightness": "Ljusstyrka",
+  "contrast": "Kontrast",
+  "saturate": "Mättnad",
+  "hue-rotate": "Nyansrotation",
+  "grayscale": "Gråskala",
+  "sepia": "Sepia",
+  "invert": "Invertera färger",
+  "opacity": "Opacitet",
+  "blur": "Oskärpa",
+  "copy": "Kopiera CSS",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

@@ -1,0 +1,22 @@
+{
+  "preview": "CSS filter preview",
+  "choose": "Choose image",
+  "sample": "Use sample",
+  "original": "Show original",
+  "loading": "Opening image…",
+  "error": "Choose a readable, still PNG, JPEG or WebP image.",
+  "controls": "Filters",
+  "reset": "Reset",
+  "brightness": "Brightness",
+  "contrast": "Contrast",
+  "saturate": "Saturation",
+  "hue-rotate": "Hue rotation",
+  "grayscale": "Grayscale",
+  "sepia": "Sepia",
+  "invert": "Invert colors",
+  "opacity": "Opacity",
+  "blur": "Blur",
+  "copy": "Copy CSS",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

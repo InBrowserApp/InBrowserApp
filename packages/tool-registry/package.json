@@ -185,6 +185,7 @@
     "@tool/css-clamp-calculator": "workspace:*",
     "@tool/css-clip-path-generator": "workspace:*",
     "@tool/css-cubic-bezier-generator": "workspace:*",
+    "@tool/css-filter-generator": "workspace:*",
     "@tool/css-flexbox-generator": "workspace:*",
     "@tool/css-gradient-generator": "workspace:*",
     "@tool/css-grid-generator": "workspace:*",

@@ -894,6 +894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Penapis CSS",
+    slug: "css-filter-generator",
+  },
+  {
+    category: "web",
     name: "Penjana CSS Flexbox",
     slug: "css-flexbox-generator",
   },

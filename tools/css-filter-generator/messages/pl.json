@@ -1,0 +1,22 @@
+{
+  "preview": "Podgląd filtra CSS",
+  "choose": "Wybierz obraz",
+  "sample": "Użyj przykładu",
+  "original": "Pokaż oryginał",
+  "loading": "Otwieranie obrazu…",
+  "error": "Wybierz czytelny nieruchomy obraz PNG, JPEG lub WebP.",
+  "controls": "Filtry",
+  "reset": "Resetuj",
+  "brightness": "Jasność",
+  "contrast": "Kontrast",
+  "saturate": "Nasycenie",
+  "hue-rotate": "Obrót barwy",
+  "grayscale": "Skala szarości",
+  "sepia": "Sepia",
+  "invert": "Odwróć kolory",
+  "opacity": "Krycie",
+  "blur": "Rozmycie",
+  "copy": "Kopiuj CSS",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

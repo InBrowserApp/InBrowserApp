@@ -1,0 +1,22 @@
+{
+  "preview": "Pratinjau filter CSS",
+  "choose": "Pilih gambar",
+  "sample": "Gunakan contoh",
+  "original": "Tampilkan asli",
+  "loading": "Membuka gambar…",
+  "error": "Pilih gambar PNG, JPEG, atau WebP diam yang dapat dibaca.",
+  "controls": "Filter",
+  "reset": "Reset",
+  "brightness": "Kecerahan",
+  "contrast": "Kontras",
+  "saturate": "Saturasi",
+  "hue-rotate": "Rotasi rona",
+  "grayscale": "Skala abu-abu",
+  "sepia": "Sepia",
+  "invert": "Balik warna",
+  "opacity": "Opasitas",
+  "blur": "Blur",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,22 @@
+{
+  "preview": "CSS filtre önizlemesi",
+  "choose": "Görsel seç",
+  "sample": "Örneği kullan",
+  "original": "Orijinali göster",
+  "loading": "Görsel açılıyor…",
+  "error": "Okunabilir, sabit bir PNG, JPEG veya WebP görseli seçin.",
+  "controls": "Filtreler",
+  "reset": "Sıfırla",
+  "brightness": "Parlaklık",
+  "contrast": "Kontrast",
+  "saturate": "Doygunluk",
+  "hue-rotate": "Renk tonu döndürme",
+  "grayscale": "Gri tonlama",
+  "sepia": "Sepya",
+  "invert": "Renkleri ters çevir",
+  "opacity": "Opaklık",
+  "blur": "Bulanıklık",
+  "copy": "CSS kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

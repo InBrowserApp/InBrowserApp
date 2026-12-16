@@ -1,0 +1,22 @@
+{
+  "preview": "Xem trước bộ lọc CSS",
+  "choose": "Chọn ảnh",
+  "sample": "Dùng ảnh mẫu",
+  "original": "Hiện bản gốc",
+  "loading": "Đang mở ảnh…",
+  "error": "Chọn ảnh PNG, JPEG hoặc WebP tĩnh có thể đọc được.",
+  "controls": "Bộ lọc",
+  "reset": "Đặt lại",
+  "brightness": "Độ sáng",
+  "contrast": "Độ tương phản",
+  "saturate": "Độ bão hòa",
+  "hue-rotate": "Xoay sắc độ",
+  "grayscale": "Thang xám",
+  "sepia": "Nâu đỏ",
+  "invert": "Đảo màu",
+  "opacity": "Độ mờ đục",
+  "blur": "Làm mờ",
+  "copy": "Sao chép CSS",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}
