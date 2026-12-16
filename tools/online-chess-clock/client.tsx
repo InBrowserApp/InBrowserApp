@@ -52,8 +52,9 @@ export default function OnlineChessClock({
     +minutes <= 180 &&
     /^\d{1,2}$/.test(increment) &&
     +increment <= 60
-  const running = game !== null && game.since !== null
+  const running = game?.since != null
   const expired = game !== null && !game[game.active]
+  const activeLabel = expired ? m.expired : running ? m.active : m.paused
 
   useEffect(() => setReady(true), [])
   useEffect(() => {
@@ -89,26 +90,26 @@ export default function OnlineChessClock({
         ? remaining(game, now)
         : game[side]
       : +minutes * 60000
-    const label = active
-      ? expired
-        ? m.expired
-        : running
-          ? m.active
-          : m.paused
-      : m[side]
     const value = valid ? formatTime(time) : "–:––"
     return (
       <button
         key={side}
         type="button"
         disabled={!enabled}
-        aria-label={[m[side], value, enabled ? m.move : active ? label : null]
+        aria-label={[
+          m[side],
+          value,
+          active ? activeLabel : null,
+          enabled ? m.move : null,
+        ]
           .filter(Boolean)
           .join(" · ")}
         onClick={() => act(side)}
-        className={`[container-type:size] flex min-h-28 touch-manipulation flex-col items-center justify-center gap-1 rounded-xl border p-2 focus-visible:outline-2 focus-visible:outline-offset-2 ${side === "black" ? "rotate-180" : ""} ${enabled ? "cursor-pointer bg-emerald-700 text-white active:bg-emerald-800" : active && expired ? "bg-destructive text-white" : "bg-muted text-foreground"}`}
+        className={`[container-type:size] flex min-h-28 touch-manipulation flex-col items-center justify-center gap-1 rounded-xl border p-2 focus-visible:outline-2 focus-visible:outline-offset-2 ${side === "black" ? "rotate-180" : ""} ${enabled ? "cursor-pointer bg-emerald-700 text-white active:bg-emerald-800" : active && expired ? "bg-red-700 text-white" : "bg-muted text-foreground"}`}
       >
-        <span className="text-sm font-medium">{label}</span>
+        <span className="text-sm font-medium">
+          {active ? activeLabel : m[side]}
+        </span>
         <bdi
           dir="ltr"
           className="text-[min(24cqi,65cqh)] leading-none font-semibold tracking-tight whitespace-nowrap tabular-nums"
@@ -158,10 +159,7 @@ export default function OnlineChessClock({
         </div>
         {clock("white")}
         <span className="sr-only" role="status">
-          {game &&
-            m[game.active] +
-              " · " +
-              (expired ? m.expired : running ? m.active : m.paused)}
+          {game && m[game.active] + " · " + activeLabel}
         </span>
       </div>
     )
