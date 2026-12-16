@@ -1,0 +1,21 @@
+{
+  "presets": "Prasetel",
+  "rounded": "Membulat",
+  "pill": "Pil",
+  "opposite": "Sudut berlawanan",
+  "blob": "Bentuk organik",
+  "unit": "Satuan",
+  "linked": "Tautkan semua sudut",
+  "separate": "Pisahkan radius horizontal dan vertikal",
+  "horizontal": "Horizontal",
+  "vertical": "Vertikal",
+  "all": "Semua sudut",
+  "tl": "Kiri atas",
+  "tr": "Kanan atas",
+  "br": "Kanan bawah",
+  "bl": "Kiri bawah",
+  "preview": "Pratinjau bentuk",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

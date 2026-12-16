@@ -22400,6 +22400,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["public-key-inspection"],
   },
   {
+    slug: "css-border-radius-generator",
+    category: "web",
+    icon: "radius",
+    tags: [
+      "CSS",
+      "border-radius",
+      "rounded corners",
+      "pill",
+      "blob",
+      "elliptical corners",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد استدارة زوايا CSS",
+        description:
+          "عاين الزوايا المستديرة والأزرار الكبسولية والأشكال غير المتماثلة. اضبط كل زاوية بالبكسل أو النسبة المئوية وانسخ تصريح border-radius في CSS.",
+      },
+      de: {
+        name: "CSS-Rahmenradius-Generator",
+        description:
+          "Zeige abgerundete Ecken, pillenförmige Buttons und asymmetrische Formen in der Vorschau. Passe jede Ecke in Pixeln oder Prozent an und kopiere die CSS-Deklaration border-radius.",
+      },
+      en: {
+        name: "CSS Border Radius Generator",
+        description:
+          "Preview rounded corners, pill buttons and asymmetric shapes. Adjust each corner in pixels or percentages and copy the CSS border-radius declaration.",
+      },
+      es: {
+        name: "Generador CSS de bordes redondeados",
+        description:
+          "Previsualiza esquinas redondeadas, botones tipo píldora y formas asimétricas. Ajusta cada esquina en píxeles o porcentajes y copia la declaración CSS border-radius.",
+      },
+      fr: {
+        name: "Générateur CSS de coins arrondis",
+        description:
+          "Prévisualisez des coins arrondis, des boutons en pilule et des formes asymétriques. Ajustez chaque coin en pixels ou en pourcentage et copiez la déclaration CSS border-radius.",
+      },
+      he: {
+        name: "מחולל פינות מעוגלות ב־CSS",
+        description:
+          "הציגו פינות מעוגלות, כפתורי גלולה וצורות לא סימטריות. התאימו כל פינה בפיקסלים או באחוזים והעתיקו את הצהרת border-radius.",
+      },
+      hi: {
+        name: "CSS बॉर्डर रेडियस जनरेटर",
+        description:
+          "गोल कोने, पिल बटन और असममित आकार देखें। हर कोने को पिक्सेल या प्रतिशत में बदलें और CSS border-radius डिक्लेरेशन कॉपी करें।",
+      },
+      id: {
+        name: "Generator Border Radius CSS",
+        description:
+          "Pratinjau sudut membulat, tombol pil, dan bentuk asimetris. Atur setiap sudut dalam piksel atau persen dan salin deklarasi border-radius CSS.",
+      },
+      it: {
+        name: "Generatore CSS di bordi arrotondati",
+        description:
+          "Visualizza angoli arrotondati, pulsanti a pillola e forme asimmetriche. Regola ogni angolo in pixel o percentuale e copia la dichiarazione CSS border-radius.",
+      },
+      ja: {
+        name: "CSS角丸ジェネレーター",
+        description:
+          "角丸、ピル型ボタン、左右非対称の形をプレビューします。各角をピクセルまたはパーセントで調整し、CSSのborder-radius宣言をコピーできます。",
+      },
+      ko: {
+        name: "CSS 둥근 모서리 생성기",
+        description:
+          "둥근 모서리, 알약형 버튼, 비대칭 모양을 미리 보세요. 각 모서리를 픽셀이나 백분율로 조정하고 CSS border-radius 선언을 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Jejari Sempadan CSS",
+        description:
+          "Pratonton bucu bulat, butang pil dan bentuk tidak simetri. Laraskan setiap bucu dalam piksel atau peratus dan salin deklarasi border-radius CSS.",
+      },
+      nl: {
+        name: "CSS-border-radiusgenerator",
+        description:
+          "Bekijk afgeronde hoeken, pilvormige knoppen en asymmetrische vormen. Pas elke hoek aan in pixels of procenten en kopieer de CSS-declaratie border-radius.",
+      },
+      no: {
+        name: "CSS border-radius-generator",
+        description:
+          "Forhåndsvis avrundede hjørner, pilleformede knapper og asymmetriske former. Juster hvert hjørne i piksler eller prosent og kopier CSS-deklarasjonen border-radius.",
+      },
+      pl: {
+        name: "Generator CSS border-radius",
+        description:
+          "Podejrzyj zaokrąglone rogi, przyciski w kształcie pigułki i asymetryczne kształty. Dostosuj każdy róg w pikselach lub procentach i skopiuj deklarację CSS border-radius.",
+      },
+      pt: {
+        name: "Gerador CSS de bordas arredondadas",
+        description:
+          "Visualize cantos arredondados, botões em forma de pílula e formas assimétricas. Ajuste cada canto em pixels ou porcentagens e copie a declaração CSS border-radius.",
+      },
+      ru: {
+        name: "Генератор CSS border-radius",
+        description:
+          "Просматривайте скруглённые углы, кнопки-капсулы и асимметричные формы. Настраивайте каждый угол в пикселях или процентах и копируйте CSS-декларацию border-radius.",
+      },
+      sv: {
+        name: "CSS border-radius-generator",
+        description:
+          "Förhandsvisa rundade hörn, pillerformade knappar och asymmetriska former. Justera varje hörn i pixlar eller procent och kopiera CSS-deklarationen border-radius.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS มุมโค้ง",
+        description:
+          "ดูตัวอย่างมุมโค้ง ปุ่มทรงแคปซูล และรูปทรงไม่สมมาตร ปรับแต่ละมุมเป็นพิกเซลหรือเปอร์เซ็นต์แล้วคัดลอกคำประกาศ CSS border-radius",
+      },
+      tr: {
+        name: "CSS Kenar Yuvarlama Oluşturucu",
+        description:
+          "Yuvarlatılmış köşeleri, kapsül düğmeleri ve asimetrik şekilleri önizleyin. Her köşeyi piksel veya yüzdeyle ayarlayın ve CSS border-radius bildirimini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo góc bo CSS",
+        description:
+          "Xem trước góc bo, nút hình viên thuốc và hình bất đối xứng. Điều chỉnh từng góc bằng pixel hoặc phần trăm rồi sao chép khai báo CSS border-radius.",
+      },
+      "zh-CN": {
+        name: "CSS 圆角生成器",
+        description:
+          "预览圆角、胶囊按钮和不对称形状。以像素或百分比调整每个角，然后复制 CSS border-radius 声明。",
+      },
+      "zh-TW": {
+        name: "CSS 圓角產生器",
+        description:
+          "預覽圓角、膠囊按鈕和不對稱形狀。以像素或百分比調整每個角，再複製 CSS border-radius 宣告。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-box-shadow-generator", "css-gradient-generator"],
+  },
+  {
     slug: "css-box-shadow-generator",
     category: "web",
     icon: "image",
@@ -141566,6 +141699,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["public-key-inspection"],
+  },
+  "css-border-radius-generator": {
+    slug: "css-border-radius-generator",
+    category: "web",
+    icon: "radius",
+    tags: [
+      "CSS",
+      "border-radius",
+      "rounded corners",
+      "pill",
+      "blob",
+      "elliptical corners",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد استدارة زوايا CSS",
+        description:
+          "عاين الزوايا المستديرة والأزرار الكبسولية والأشكال غير المتماثلة. اضبط كل زاوية بالبكسل أو النسبة المئوية وانسخ تصريح border-radius في CSS.",
+      },
+      de: {
+        name: "CSS-Rahmenradius-Generator",
+        description:
+          "Zeige abgerundete Ecken, pillenförmige Buttons und asymmetrische Formen in der Vorschau. Passe jede Ecke in Pixeln oder Prozent an und kopiere die CSS-Deklaration border-radius.",
+      },
+      en: {
+        name: "CSS Border Radius Generator",
+        description:
+          "Preview rounded corners, pill buttons and asymmetric shapes. Adjust each corner in pixels or percentages and copy the CSS border-radius declaration.",
+      },
+      es: {
+        name: "Generador CSS de bordes redondeados",
+        description:
+          "Previsualiza esquinas redondeadas, botones tipo píldora y formas asimétricas. Ajusta cada esquina en píxeles o porcentajes y copia la declaración CSS border-radius.",
+      },
+      fr: {
+        name: "Générateur CSS de coins arrondis",
+        description:
+          "Prévisualisez des coins arrondis, des boutons en pilule et des formes asymétriques. Ajustez chaque coin en pixels ou en pourcentage et copiez la déclaration CSS border-radius.",
+      },
+      he: {
+        name: "מחולל פינות מעוגלות ב־CSS",
+        description:
+          "הציגו פינות מעוגלות, כפתורי גלולה וצורות לא סימטריות. התאימו כל פינה בפיקסלים או באחוזים והעתיקו את הצהרת border-radius.",
+      },
+      hi: {
+        name: "CSS बॉर्डर रेडियस जनरेटर",
+        description:
+          "गोल कोने, पिल बटन और असममित आकार देखें। हर कोने को पिक्सेल या प्रतिशत में बदलें और CSS border-radius डिक्लेरेशन कॉपी करें।",
+      },
+      id: {
+        name: "Generator Border Radius CSS",
+        description:
+          "Pratinjau sudut membulat, tombol pil, dan bentuk asimetris. Atur setiap sudut dalam piksel atau persen dan salin deklarasi border-radius CSS.",
+      },
+      it: {
+        name: "Generatore CSS di bordi arrotondati",
+        description:
+          "Visualizza angoli arrotondati, pulsanti a pillola e forme asimmetriche. Regola ogni angolo in pixel o percentuale e copia la dichiarazione CSS border-radius.",
+      },
+      ja: {
+        name: "CSS角丸ジェネレーター",
+        description:
+          "角丸、ピル型ボタン、左右非対称の形をプレビューします。各角をピクセルまたはパーセントで調整し、CSSのborder-radius宣言をコピーできます。",
+      },
+      ko: {
+        name: "CSS 둥근 모서리 생성기",
+        description:
+          "둥근 모서리, 알약형 버튼, 비대칭 모양을 미리 보세요. 각 모서리를 픽셀이나 백분율로 조정하고 CSS border-radius 선언을 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Jejari Sempadan CSS",
+        description:
+          "Pratonton bucu bulat, butang pil dan bentuk tidak simetri. Laraskan setiap bucu dalam piksel atau peratus dan salin deklarasi border-radius CSS.",
+      },
+      nl: {
+        name: "CSS-border-radiusgenerator",
+        description:
+          "Bekijk afgeronde hoeken, pilvormige knoppen en asymmetrische vormen. Pas elke hoek aan in pixels of procenten en kopieer de CSS-declaratie border-radius.",
+      },
+      no: {
+        name: "CSS border-radius-generator",
+        description:
+          "Forhåndsvis avrundede hjørner, pilleformede knapper og asymmetriske former. Juster hvert hjørne i piksler eller prosent og kopier CSS-deklarasjonen border-radius.",
+      },
+      pl: {
+        name: "Generator CSS border-radius",
+        description:
+          "Podejrzyj zaokrąglone rogi, przyciski w kształcie pigułki i asymetryczne kształty. Dostosuj każdy róg w pikselach lub procentach i skopiuj deklarację CSS border-radius.",
+      },
+      pt: {
+        name: "Gerador CSS de bordas arredondadas",
+        description:
+          "Visualize cantos arredondados, botões em forma de pílula e formas assimétricas. Ajuste cada canto em pixels ou porcentagens e copie a declaração CSS border-radius.",
+      },
+      ru: {
+        name: "Генератор CSS border-radius",
+        description:
+          "Просматривайте скруглённые углы, кнопки-капсулы и асимметричные формы. Настраивайте каждый угол в пикселях или процентах и копируйте CSS-декларацию border-radius.",
+      },
+      sv: {
+        name: "CSS border-radius-generator",
+        description:
+          "Förhandsvisa rundade hörn, pillerformade knappar och asymmetriska former. Justera varje hörn i pixlar eller procent och kopiera CSS-deklarationen border-radius.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS มุมโค้ง",
+        description:
+          "ดูตัวอย่างมุมโค้ง ปุ่มทรงแคปซูล และรูปทรงไม่สมมาตร ปรับแต่ละมุมเป็นพิกเซลหรือเปอร์เซ็นต์แล้วคัดลอกคำประกาศ CSS border-radius",
+      },
+      tr: {
+        name: "CSS Kenar Yuvarlama Oluşturucu",
+        description:
+          "Yuvarlatılmış köşeleri, kapsül düğmeleri ve asimetrik şekilleri önizleyin. Her köşeyi piksel veya yüzdeyle ayarlayın ve CSS border-radius bildirimini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo góc bo CSS",
+        description:
+          "Xem trước góc bo, nút hình viên thuốc và hình bất đối xứng. Điều chỉnh từng góc bằng pixel hoặc phần trăm rồi sao chép khai báo CSS border-radius.",
+      },
+      "zh-CN": {
+        name: "CSS 圆角生成器",
+        description:
+          "预览圆角、胶囊按钮和不对称形状。以像素或百分比调整每个角，然后复制 CSS border-radius 声明。",
+      },
+      "zh-TW": {
+        name: "CSS 圓角產生器",
+        description:
+          "預覽圓角、膠囊按鈕和不對稱形狀。以像素或百分比調整每個角，再複製 CSS border-radius 宣告。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-box-shadow-generator", "css-gradient-generator"],
   },
   "css-box-shadow-generator": {
     slug: "css-box-shadow-generator",

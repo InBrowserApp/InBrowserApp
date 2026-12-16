@@ -173,6 +173,7 @@ export {
   Ruler,
   Rss,
   Save,
+  Radius,
   Ratio,
   ReceiptText,
   RemoveFormatting,

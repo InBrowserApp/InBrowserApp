@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Kenar Yuvarlama Oluşturucu",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "CSS Box Shadow Oluşturucu",
     slug: "css-box-shadow-generator",
   },

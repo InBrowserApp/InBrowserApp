@@ -1,0 +1,21 @@
+{
+  "presets": "预设",
+  "rounded": "圆角",
+  "pill": "胶囊",
+  "opposite": "对角圆角",
+  "blob": "不规则形状",
+  "unit": "单位",
+  "linked": "联动所有角",
+  "separate": "分别设置水平和垂直半径",
+  "horizontal": "水平",
+  "vertical": "垂直",
+  "all": "所有角",
+  "tl": "左上",
+  "tr": "右上",
+  "br": "右下",
+  "bl": "左下",
+  "preview": "形状预览",
+  "copy": "复制 CSS",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

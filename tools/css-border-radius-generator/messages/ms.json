@@ -1,0 +1,21 @@
+{
+  "presets": "Pratetap",
+  "rounded": "Bulat",
+  "pill": "Pil",
+  "opposite": "Bucu bertentangan",
+  "blob": "Bentuk organik",
+  "unit": "Unit",
+  "linked": "Pautkan semua bucu",
+  "separate": "Asingkan jejari mendatar dan menegak",
+  "horizontal": "Mendatar",
+  "vertical": "Menegak",
+  "all": "Semua bucu",
+  "tl": "Kiri atas",
+  "tr": "Kanan atas",
+  "br": "Kanan bawah",
+  "bl": "Kiri bawah",
+  "preview": "Pratonton bentuk",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

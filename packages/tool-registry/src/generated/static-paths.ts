@@ -15550,6 +15550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-border-radius-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "de",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "en",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "es",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "he",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "id",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "it",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "no",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "th",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-border-radius-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-box-shadow-generator",
     language: "ar",
   },

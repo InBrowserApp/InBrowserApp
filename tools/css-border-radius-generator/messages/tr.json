@@ -1,0 +1,21 @@
+{
+  "presets": "Hazır ayarlar",
+  "rounded": "Yuvarlatılmış",
+  "pill": "Kapsül",
+  "opposite": "Karşıt köşeler",
+  "blob": "Organik şekil",
+  "unit": "Birim",
+  "linked": "Tüm köşeleri bağla",
+  "separate": "Yatay ve dikey yarıçapları ayır",
+  "horizontal": "Yatay",
+  "vertical": "Dikey",
+  "all": "Tüm köşeler",
+  "tl": "Sol üst",
+  "tr": "Sağ üst",
+  "br": "Sağ alt",
+  "bl": "Sol alt",
+  "preview": "Şekil önizlemesi",
+  "copy": "CSS kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

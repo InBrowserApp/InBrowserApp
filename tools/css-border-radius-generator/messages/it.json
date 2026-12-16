@@ -1,0 +1,21 @@
+{
+  "presets": "Predefiniti",
+  "rounded": "Arrotondato",
+  "pill": "Pillola",
+  "opposite": "Angoli opposti",
+  "blob": "Forma organica",
+  "unit": "Unità",
+  "linked": "Collega gli angoli",
+  "separate": "Separa raggi orizzontali e verticali",
+  "horizontal": "Orizzontale",
+  "vertical": "Verticale",
+  "all": "Tutti gli angoli",
+  "tl": "Alto sinistra",
+  "tr": "Alto destra",
+  "br": "Basso destra",
+  "bl": "Basso sinistra",
+  "preview": "Anteprima forma",
+  "copy": "Copia CSS",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,21 @@
+{
+  "presets": "Forhåndsvalg",
+  "rounded": "Avrundet",
+  "pill": "Pilleform",
+  "opposite": "Motstående hjørner",
+  "blob": "Organisk form",
+  "unit": "Enhet",
+  "linked": "Koble alle hjørner",
+  "separate": "Skill vannrette og loddrette radier",
+  "horizontal": "Vannrett",
+  "vertical": "Loddrett",
+  "all": "Alle hjørner",
+  "tl": "Øverst til venstre",
+  "tr": "Øverst til høyre",
+  "br": "Nederst til høyre",
+  "bl": "Nederst til venstre",
+  "preview": "Forhåndsvisning av form",
+  "copy": "Kopier CSS",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

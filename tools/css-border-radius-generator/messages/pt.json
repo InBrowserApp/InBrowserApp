@@ -1,0 +1,21 @@
+{
+  "presets": "Predefinições",
+  "rounded": "Arredondado",
+  "pill": "Pílula",
+  "opposite": "Cantos opostos",
+  "blob": "Forma orgânica",
+  "unit": "Unidade",
+  "linked": "Vincular cantos",
+  "separate": "Separar raios horizontal e vertical",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "all": "Todos os cantos",
+  "tl": "Superior esquerdo",
+  "tr": "Superior direito",
+  "br": "Inferior direito",
+  "bl": "Inferior esquerdo",
+  "preview": "Prévia da forma",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

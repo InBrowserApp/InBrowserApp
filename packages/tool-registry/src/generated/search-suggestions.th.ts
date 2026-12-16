@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องสร้าง CSS มุมโค้ง",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องมือสร้างเงากล่อง CSS",
     slug: "css-box-shadow-generator",
   },

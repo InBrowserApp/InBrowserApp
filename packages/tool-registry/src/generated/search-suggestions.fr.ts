@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Générateur CSS de coins arrondis",
+    slug: "css-border-radius-generator",
+  },
+  {
+    category: "web",
     name: "Générateur d'ombres CSS",
     slug: "css-box-shadow-generator",
   },
