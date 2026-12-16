@@ -9,37 +9,45 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 const key = "tools:online-notepad:note"
 
+function readSaved() {
+  return localStorage.getItem(key) ?? ""
+}
+
 export default function OnlineNotepad({ messages: m }: { messages: Messages }) {
   const editor = useRef<HTMLTextAreaElement>(null)
   const saved = useRef("")
-  const [draft, setText] = useState<string | null>(null)
+  const [draft, setDraft] = useState<string | null>(null)
   const text = draft ?? ""
   const [cleared, setCleared] = useState("")
   const [warning, setWarning] = useState<"conflict" | "storage" | null>(null)
 
   useEffect(() => {
     try {
-      saved.current = localStorage.getItem(key) ?? ""
+      saved.current = readSaved()
     } catch {
       setWarning("storage")
     }
-    setText(saved.current)
+    setDraft(saved.current)
     function check(event: StorageEvent) {
-      if (event.key === key || event.key === null) {
-        if ((event.newValue ?? "") !== saved.current) setWarning("conflict")
+      if (event.key !== key && event.key !== null) return
+      // The event may predate a more recent write in this tab.
+      try {
+        if (readSaved() !== saved.current) setWarning("conflict")
+      } catch {
+        setWarning((current) => current ?? "storage")
       }
     }
     window.addEventListener("storage", check)
     return () => window.removeEventListener("storage", check)
   }, [])
 
-  function edit(next: string) {
-    setText(next)
-    setCleared("")
+  function edit(next: string, undo = "") {
+    setDraft(next)
+    setCleared(undo)
     if (warning === "conflict") return
     try {
       // A storage event may still be queued when the user types.
-      if ((localStorage.getItem(key) ?? "") !== saved.current) {
+      if (readSaved() !== saved.current) {
         setWarning("conflict")
         return
       }
@@ -63,8 +71,7 @@ export default function OnlineNotepad({ messages: m }: { messages: Messages }) {
           className="min-h-10 max-w-full whitespace-normal"
           disabled={!text && !cleared}
           onClick={() => {
-            edit(cleared)
-            setCleared(text)
+            edit(cleared, text)
             editor.current!.focus()
           }}
         >
