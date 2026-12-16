@@ -65322,6 +65322,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "scientific-notation-converter",
+    language: "ar",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "de",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "en",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "es",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "fr",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "he",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "hi",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "id",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "it",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "ja",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "ko",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "ms",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "nl",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "no",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "pl",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "pt",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "ru",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "sv",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "th",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "tr",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "vi",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "scientific-notation-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "screen-recorder",
     language: "ar",
   },

@@ -3553,6 +3553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scientific-figure-panel-maker",
   },
   {
+    category: "math",
+    name: "Konverter Notasi Ilmiah",
+    slug: "scientific-notation-converter",
+  },
+  {
     category: "video",
     name: "Perekam Layar",
     slug: "screen-recorder",

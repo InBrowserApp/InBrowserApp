@@ -1,0 +1,15 @@
+{
+  "input": "Sayı",
+  "hint": "Ondalık noktası veya yerel ondalık ayırıcıyı kullanın. Binlik ayırıcı kullanmayın.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "decimal": "Ondalık gösterim",
+  "scientific": "Bilimsel gösterim",
+  "engineering": "Mühendislik gösterimi",
+  "e": "E gösterimi",
+  "invalid": "0.0000456, 4.56e-5 veya 4.56 × 10⁻⁵ gibi bir sayı girin.",
+  "limit": "En fazla 12.000 karakter ve −10.000 ile 10.000 arasında bir bilimsel üs kullanın.",
+  "copy": "{format} kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

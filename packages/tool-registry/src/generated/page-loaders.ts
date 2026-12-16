@@ -879,6 +879,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sbom-license-report": () => import("@tool/sbom-license-report/page"),
   "scientific-figure-panel-maker": () =>
     import("@tool/scientific-figure-panel-maker/page"),
+  "scientific-notation-converter": () =>
+    import("@tool/scientific-notation-converter/page"),
   "screen-recorder": () => import("@tool/screen-recorder/page"),
   "screen-size-ppi-calculator": () =>
     import("@tool/screen-size-ppi-calculator/page"),

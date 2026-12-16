@@ -1,0 +1,15 @@
+{
+  "input": "Số",
+  "hint": "Dùng dấu chấm thập phân hoặc dấu phân cách thập phân của ngôn ngữ; bỏ dấu phân cách hàng nghìn.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "decimal": "Dạng thập phân",
+  "scientific": "Ký pháp khoa học",
+  "engineering": "Ký pháp kỹ thuật",
+  "e": "Ký pháp E",
+  "invalid": "Nhập số như 0.0000456, 4.56e-5 hoặc 4.56 × 10⁻⁵.",
+  "limit": "Dùng tối đa 12.000 ký tự và số mũ khoa học từ −10.000 đến 10.000.",
+  "copy": "Sao chép {format}",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

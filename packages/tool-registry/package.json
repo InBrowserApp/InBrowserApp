@@ -717,6 +717,7 @@
     "@tool/sbom-diff": "workspace:*",
     "@tool/sbom-license-report": "workspace:*",
     "@tool/scientific-figure-panel-maker": "workspace:*",
+    "@tool/scientific-notation-converter": "workspace:*",
     "@tool/screen-recorder": "workspace:*",
     "@tool/screen-size-ppi-calculator": "workspace:*",
     "@tool/screenshot-redactor": "workspace:*",
