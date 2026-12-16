@@ -83,3 +83,22 @@ test("covers the full multiplier range and small IEC 60062:2016 tolerances", () 
     "4.7 MΩ"
   )
 })
+
+test("distinguishes metallic multipliers from tolerance bands", () => {
+  expect(
+    calculate(4, { ...initial, multiplier: "gold", tolerance: "silver" }, "en")
+  ).toMatchObject({
+    nominal: "4.7 Ω",
+    tolerance: "±10%",
+    minimum: "4.23 Ω",
+    maximum: "5.17 Ω",
+  })
+  expect(
+    calculate(4, { ...initial, multiplier: "silver", tolerance: "gold" }, "en")
+  ).toMatchObject({
+    nominal: "0.47 Ω",
+    tolerance: "±5%",
+    minimum: "0.4465 Ω",
+    maximum: "0.4935 Ω",
+  })
+})

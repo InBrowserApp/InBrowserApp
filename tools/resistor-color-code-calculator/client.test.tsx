@@ -12,11 +12,19 @@ test("changes band roles and keeps selections when switching counts", () => {
     target: { value: "brown" },
   })
   screen.getByText("47.1 kΩ ±5%")
-  screen.getByText("±100 ppm/K")
+  fireEvent.change(
+    screen.getByRole("combobox", { name: /Temperature coefficient/ }),
+    {
+      target: { value: "violet" },
+    }
+  )
+  screen.getByText("±5 ppm/K")
   fireEvent.click(screen.getByRole("radio", { name: "3" }))
   expect(screen.getAllByRole("combobox")).toHaveLength(3)
   screen.getByText("4.7 kΩ ±20%")
-  expect(screen.queryByText("±100 ppm/K")).toBeNull()
+  expect(screen.queryByText("±5 ppm/K")).toBeNull()
   fireEvent.click(screen.getByRole("radio", { name: "5" }))
   screen.getByText("47.1 kΩ ±5%")
+  fireEvent.click(screen.getByRole("radio", { name: "6" }))
+  screen.getByText("±5 ppm/K")
 })
