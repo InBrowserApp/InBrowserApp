@@ -2603,6 +2603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-simplifier",
   },
   {
+    category: "web",
+    name: "Generator Meta Tag",
+    slug: "meta-tag-generator",
+  },
+  {
     category: "music",
     name: "Metronom Online",
     slug: "metronome",

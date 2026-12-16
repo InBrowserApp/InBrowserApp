@@ -47842,6 +47842,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "meta-tag-generator",
+    language: "ar",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "de",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "en",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "es",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "fr",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "he",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "hi",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "id",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "it",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "ja",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "ko",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "ms",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "nl",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "no",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "pl",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "pt",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "ru",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "sv",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "th",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "tr",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "vi",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "meta-tag-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "metronome",
     language: "ar",
   },

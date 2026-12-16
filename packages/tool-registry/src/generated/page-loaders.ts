@@ -647,6 +647,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/mermaid-to-pdf-converter/page"),
   "mesh-inspector": () => import("@tool/mesh-inspector/page"),
   "mesh-simplifier": () => import("@tool/mesh-simplifier/page"),
+  "meta-tag-generator": () => import("@tool/meta-tag-generator/page"),
   metronome: () => import("@tool/metronome/page"),
   "mhtml-to-html-converter": () => import("@tool/mhtml-to-html-converter/page"),
   "mhtml-to-pdf-converter": () => import("@tool/mhtml-to-pdf-converter/page"),

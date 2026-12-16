@@ -527,6 +527,7 @@
     "@tool/mermaid-to-pdf-converter": "workspace:*",
     "@tool/mesh-inspector": "workspace:*",
     "@tool/mesh-simplifier": "workspace:*",
+    "@tool/meta-tag-generator": "workspace:*",
     "@tool/metronome": "workspace:*",
     "@tool/mhtml-to-html-converter": "workspace:*",
     "@tool/mhtml-to-pdf-converter": "workspace:*",

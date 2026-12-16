@@ -2603,6 +2603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-simplifier",
   },
   {
+    category: "web",
+    name: "Meta 標籤產生器",
+    slug: "meta-tag-generator",
+  },
+  {
     category: "music",
     name: "線上節拍器",
     slug: "metronome",
