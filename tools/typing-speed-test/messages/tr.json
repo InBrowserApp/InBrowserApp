@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "İstasyona vardığımızda yağmur durmuştu. İki çay aldık ve sabah treninin köprüden yavaşça geçmesini birlikte izledik.",
+    "Köşedeki fırın erken açılır. Cumartesi sabahları sıcak ekmek alır ve kahvaltı için eve büyük bir neşeyle dönerim.",
+    "Küçük bir tahta tekne taş duvarın yanından geçti. Yoldan ağaçların üstünde kırmızı bir uçurtma uçtuğunu gördük."
+  ],
+  "prompt": "Aşağıdaki metni yazın. Süre yazmaya başladığınızda başlar.",
+  "label": "Yazdığınız metin",
+  "placeholder": "Buraya yazmaya başlayın…",
+  "blocked": "Metni kendiniz yazın. Yapıştırma ve sürükleyip bırakma kapalıdır.",
+  "elapsed": "Süre",
+  "seconds": "sn",
+  "accuracy": "Doğruluk",
+  "progress": "Karakterler",
+  "finished": "Test tamamlandı",
+  "retry": "Tekrar dene",
+  "next": "Sonraki metin"
+}

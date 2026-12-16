@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "De kleine bakker opent vroeg in de ochtend. De geur van vers brood trekt door de straat en de eerste klanten komen al binnen.",
+    "Na de regen lopen we samen naar het station. Op de oude brug blijven we staan om een rode vogel boven de bomen te bekijken.",
+    "In de tuin groeien tomaten en verse kruiden. Tegen de avond plukken we wat blaadjes en maken we samen een warme soep."
+  ],
+  "prompt": "Typ de tekst hieronder. De tijd begint zodra je gaat typen.",
+  "label": "Jouw invoer",
+  "placeholder": "Begin hier met typen…",
+  "blocked": "Typ de tekst zelf. Plakken en slepen zijn uitgeschakeld.",
+  "elapsed": "Tijd",
+  "seconds": "s",
+  "accuracy": "Nauwkeurigheid",
+  "progress": "Tekens",
+  "finished": "Test voltooid",
+  "retry": "Opnieuw proberen",
+  "next": "Volgende tekst"
+}

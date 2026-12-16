@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Buổi sáng công viên yên tĩnh, vài chú chim hót trên cành cây. Tôi đi bộ chậm và ngắm ánh nắng trên lối nhỏ.",
+    "Cuối tuần cả nhà đi chợ mua rau và trái cây tươi. Về nhà, mọi người cùng nhau chuẩn bị một bữa trưa ngon.",
+    "Sau cơn mưa, lũ trẻ đi dạo bên bờ sông. Mặt nước in bóng trời xanh và một con thuyền nhỏ đi qua dưới cầu."
+  ],
+  "prompt": "Gõ đoạn văn bên dưới. Đồng hồ bắt đầu khi bạn gõ.",
+  "label": "Nội dung bạn gõ",
+  "placeholder": "Bắt đầu gõ tại đây…",
+  "blocked": "Hãy tự gõ văn bản. Không thể dán hoặc thả văn bản.",
+  "elapsed": "Thời gian",
+  "seconds": "giây",
+  "accuracy": "Độ chính xác",
+  "progress": "Ký tự",
+  "finished": "Hoàn thành",
+  "retry": "Thử lại",
+  "next": "Đoạn tiếp theo"
+}

@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Quando siamo arrivati alla stazione aveva smesso di piovere. Abbiamo preso un tè e visto il treno passare sul ponte.",
+    "Il forno vicino a casa apre presto. Il sabato compro il pane caldo e torno a casa per fare colazione con calma.",
+    "Una piccola barca di legno passava vicino al muro. Dal sentiero vedevamo un aquilone rosso sopra gli alberi verdi."
+  ],
+  "prompt": "Digita il testo qui sotto. Il tempo parte quando inizi a scrivere.",
+  "label": "Il tuo testo",
+  "placeholder": "Inizia a scrivere qui…",
+  "blocked": "Digita il testo personalmente. Incolla e trascinamento del testo sono disattivati.",
+  "elapsed": "Tempo",
+  "seconds": "s",
+  "accuracy": "Precisione",
+  "progress": "Caratteri",
+  "finished": "Test completato",
+  "retry": "Riprova",
+  "next": "Testo successivo"
+}

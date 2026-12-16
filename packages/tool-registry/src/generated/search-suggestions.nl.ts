@@ -4113,6 +4113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tuck-end-box-dieline-generator",
   },
   {
+    category: "text",
+    name: "Typsnelheidstest",
+    slug: "typing-speed-test",
+  },
+  {
     category: "document",
     name: "Typst-naar-PDF-converter",
     slug: "typst-to-pdf-converter",

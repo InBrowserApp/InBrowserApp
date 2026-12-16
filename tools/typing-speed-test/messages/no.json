@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Det lille bakeriet åpner tidlig om morgenen. Duften av varmt brød fyller gaten mens de første kundene kommer inn for frokost.",
+    "Etter regnet går vi sammen til stasjonen. På den gamle broen stanser vi og ser en rød fugl fly høyt over trærne ved elven.",
+    "I hagen vokser tomater og friske urter. Om kvelden plukker vi noen blader og lager en varm suppe sammen på det lille kjøkkenet."
+  ],
+  "prompt": "Skriv teksten under. Tiden starter når du begynner å skrive.",
+  "label": "Din tekst",
+  "placeholder": "Begynn å skrive her …",
+  "blocked": "Skriv teksten selv. Innliming og slipp er deaktivert.",
+  "elapsed": "Tid",
+  "seconds": "s",
+  "accuracy": "Nøyaktighet",
+  "progress": "Tegn",
+  "finished": "Test fullført",
+  "retry": "Prøv igjen",
+  "next": "Neste tekst"
+}
