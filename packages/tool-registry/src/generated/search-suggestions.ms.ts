@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Ekonomi Bahan Api",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Corak Manik Seterika",
     slug: "fuse-bead-pattern-maker",

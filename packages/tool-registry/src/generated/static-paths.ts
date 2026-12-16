@@ -27786,6 +27786,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fuel-economy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "de",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "en",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "es",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "he",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "id",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "it",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "no",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "th",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fuel-economy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fuse-bead-pattern-maker",
     language: "ar",
   },

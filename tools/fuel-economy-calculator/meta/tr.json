@@ -1,0 +1,4 @@
+{
+  "name": "Yakıt Tüketimi Hesaplayıcı",
+  "description": "Kullanılan yakıt ve yolculuk mesafesi veya kilometre sayacı okumalarından yakıt tüketimini hesaplayın. Depoyu doldurduktan sonra L/100 km, km/L, ABD MPG ve İngiliz MPG değerlerini karşılaştırın."
+}

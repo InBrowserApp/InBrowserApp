@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del consumo di carburante",
+  "description": "Calcola il consumo dal carburante usato e dalla distanza percorsa o dalle letture del contachilometri. Confronta L/100 km, km/L, MPG USA e MPG imperiali dopo un pieno."
+}

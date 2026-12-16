@@ -1,0 +1,4 @@
+{
+  "name": "Kraftstoffverbrauch-Rechner",
+  "description": "Berechne den Kraftstoffverbrauch aus getankter Menge und Fahrtstrecke oder Kilometerständen. Vergleiche L/100 km, km/L, US-MPG und britische MPG nach dem Tanken."
+}

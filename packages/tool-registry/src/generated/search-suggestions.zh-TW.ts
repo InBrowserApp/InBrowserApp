@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "油耗計算機",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "拼豆圖紙產生器",
     slug: "fuse-bead-pattern-maker",

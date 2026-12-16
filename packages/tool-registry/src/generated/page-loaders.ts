@@ -382,6 +382,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/fourier-waveform-synthesizer/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
   "fuel-cost-calculator": () => import("@tool/fuel-cost-calculator/page"),
+  "fuel-economy-calculator": () => import("@tool/fuel-economy-calculator/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcd-lcm-calculator": () => import("@tool/gcd-lcm-calculator/page"),

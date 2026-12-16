@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "Beregn drivstofforbruk",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "Lag mønster til perlebrett",
     slug: "fuse-bead-pattern-maker",

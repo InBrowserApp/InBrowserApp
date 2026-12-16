@@ -309,6 +309,7 @@
     "@tool/fourier-waveform-synthesizer": "workspace:*",
     "@tool/fraction-calculator": "workspace:*",
     "@tool/fuel-cost-calculator": "workspace:*",
+    "@tool/fuel-economy-calculator": "workspace:*",
     "@tool/fuse-bead-pattern-maker": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",
     "@tool/gcd-lcm-calculator": "workspace:*",

@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Konsumsi BBM",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Pola Manik-Manik Setrika",
     slug: "fuse-bead-pattern-maker",

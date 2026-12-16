@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "Yakıt Tüketimi Hesaplayıcı",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "Ütü Boncuğu Deseni Oluştur",
     slug: "fuse-bead-pattern-maker",

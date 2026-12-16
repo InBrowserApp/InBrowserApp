@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "ईंधन दक्षता कैलकुलेटर",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "फ़्यूज़ बीड्स के पैटर्न बनाएँ",
     slug: "fuse-bead-pattern-maker",
