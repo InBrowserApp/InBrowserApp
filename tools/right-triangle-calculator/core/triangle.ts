@@ -2,7 +2,7 @@ import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
 export const fields = ["a", "b", "c", "alpha", "beta"] as const
-export type Field = (typeof fields)[number]
+type Field = (typeof fields)[number]
 export type Input = Record<Field, string>
 
 // Keep guard digits when a leg and the hypotenuse agree to many places.
