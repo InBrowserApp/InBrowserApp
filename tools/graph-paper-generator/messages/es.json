@@ -1,0 +1,19 @@
+{
+  "paper": "Tamaño de papel",
+  "letter": "Carta estadounidense",
+  "style": "Estilo de cuadrícula",
+  "square": "Cuadrados",
+  "major": "Resaltar cada quinta línea",
+  "dots": "Puntos",
+  "spacing": "Separación de la cuadrícula",
+  "mm": "mm",
+  "inch": "pulg.",
+  "color": "Color de cuadrícula",
+  "gray": "Gris",
+  "blue": "Azul",
+  "preview": "Vista previa de la página",
+  "download": "Descargar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "hint": "Imprime a tamaño real (100 %) para mantener la separación elegida."
+}

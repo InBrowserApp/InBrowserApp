@@ -1,0 +1,19 @@
+{
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "style": "Style de grille",
+  "square": "Carreaux",
+  "major": "Épaissir une ligne sur cinq",
+  "dots": "Points",
+  "spacing": "Espacement de la grille",
+  "mm": "mm",
+  "inch": "po",
+  "color": "Couleur de la grille",
+  "gray": "Gris",
+  "blue": "Bleu",
+  "preview": "Aperçu de la page",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "hint": "Imprimez à taille réelle (100 %) pour conserver l’espacement choisi."
+}

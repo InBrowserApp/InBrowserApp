@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "Generator papieru w kratkę",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "Eksplorator schematów GraphQL",
     slug: "graphql-schema-explorer",

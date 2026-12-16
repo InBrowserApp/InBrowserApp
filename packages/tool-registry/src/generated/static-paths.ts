@@ -30454,6 +30454,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "graph-paper-generator",
+    language: "ar",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "de",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "en",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "es",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "fr",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "he",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "hi",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "id",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "it",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "ja",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "ko",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "ms",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "nl",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "no",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "pl",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "pt",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "ru",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "sv",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "th",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "tr",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "vi",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "graph-paper-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "graphql-schema-explorer",
     language: "ar",
   },

@@ -1,0 +1,19 @@
+{
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "style": "Izgara stili",
+  "square": "Kareler",
+  "major": "5 karede bir kalın çizgi",
+  "dots": "Noktalar",
+  "spacing": "Izgara aralığı",
+  "mm": "mm",
+  "inch": "inç",
+  "color": "Izgara rengi",
+  "gray": "Gri",
+  "blue": "Mavi",
+  "preview": "Sayfa önizlemesi",
+  "download": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "hint": "Seçilen aralığı korumak için gerçek boyutta (%100) yazdırın."
+}

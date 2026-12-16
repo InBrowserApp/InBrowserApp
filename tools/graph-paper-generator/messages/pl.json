@@ -1,0 +1,19 @@
+{
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "style": "Styl siatki",
+  "square": "Kratki",
+  "major": "Pogrub co piątą linię",
+  "dots": "Kropki",
+  "spacing": "Odstęp siatki",
+  "mm": "mm",
+  "inch": "cala",
+  "color": "Kolor siatki",
+  "gray": "Szary",
+  "blue": "Niebieski",
+  "preview": "Podgląd strony",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć PDF. Spróbuj ponownie.",
+  "hint": "Drukuj w rzeczywistym rozmiarze (100%), aby zachować wybrany odstęp."
+}

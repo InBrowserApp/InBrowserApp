@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "Generator Kertas Grafik",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "Penjelajah Skema GraphQL",
     slug: "graphql-schema-explorer",

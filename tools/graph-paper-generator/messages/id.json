@@ -1,0 +1,19 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "style": "Gaya kisi",
+  "square": "Kotak",
+  "major": "Garis tebal tiap 5 kotak",
+  "dots": "Titik",
+  "spacing": "Jarak kisi",
+  "mm": "mm",
+  "inch": "in",
+  "color": "Warna kisi",
+  "gray": "Abu-abu",
+  "blue": "Biru",
+  "preview": "Pratinjau halaman",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "hint": "Cetak pada ukuran sebenarnya (100%) agar jarak tetap sesuai pilihan."
+}

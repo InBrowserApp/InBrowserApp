@@ -1,0 +1,19 @@
+{
+  "paper": "用紙サイズ",
+  "letter": "US Letter",
+  "style": "方眼の種類",
+  "square": "方眼",
+  "major": "5本ごとに太線",
+  "dots": "ドット",
+  "spacing": "方眼の間隔",
+  "mm": "mm",
+  "inch": "in",
+  "color": "方眼の色",
+  "gray": "グレー",
+  "blue": "青",
+  "preview": "ページプレビュー",
+  "download": "PDFをダウンロード",
+  "preparing": "PDFを作成中…",
+  "failed": "PDFを作成できませんでした。もう一度お試しください。",
+  "hint": "選んだ間隔を保つには、実際のサイズ（100%）で印刷してください。"
+}

@@ -118,6 +118,7 @@ export {
   Keyboard,
   Layers2,
   Landmark,
+  Grid3X3,
   LayoutGrid,
   Layers,
   Lightbulb,

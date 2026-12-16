@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "مولّد ورق الرسم البياني",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "مستكشف مخطط GraphQL",
     slug: "graphql-schema-explorer",

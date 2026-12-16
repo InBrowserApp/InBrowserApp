@@ -1,0 +1,19 @@
+{
+  "paper": "용지 크기",
+  "letter": "US Letter",
+  "style": "격자 형태",
+  "square": "모눈",
+  "major": "다섯 번째 선마다 굵게",
+  "dots": "점",
+  "spacing": "격자 간격",
+  "mm": "mm",
+  "inch": "in",
+  "color": "격자 색상",
+  "gray": "회색",
+  "blue": "파란색",
+  "preview": "페이지 미리보기",
+  "download": "PDF 다운로드",
+  "preparing": "PDF 준비 중…",
+  "failed": "PDF를 만들지 못했습니다. 다시 시도하세요.",
+  "hint": "선택한 간격을 유지하려면 실제 크기(100%)로 인쇄하세요."
+}

@@ -1,0 +1,19 @@
+{
+  "paper": "纸张大小",
+  "letter": "US Letter",
+  "style": "网格样式",
+  "square": "方格",
+  "major": "每五条线加粗",
+  "dots": "点阵",
+  "spacing": "网格间距",
+  "mm": "毫米",
+  "inch": "英寸",
+  "color": "网格颜色",
+  "gray": "灰色",
+  "blue": "蓝色",
+  "preview": "页面预览",
+  "download": "下载 PDF",
+  "preparing": "正在生成 PDF……",
+  "failed": "无法生成 PDF，请重试。",
+  "hint": "按实际大小（100%）打印，以保持所选间距。"
+}

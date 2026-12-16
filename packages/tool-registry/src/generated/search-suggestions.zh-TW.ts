@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "方格紙產生器",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "GraphQL Schema 瀏覽器",
     slug: "graphql-schema-explorer",

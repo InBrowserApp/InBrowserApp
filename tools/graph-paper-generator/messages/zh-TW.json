@@ -1,0 +1,19 @@
+{
+  "paper": "紙張大小",
+  "letter": "US Letter",
+  "style": "網格樣式",
+  "square": "方格",
+  "major": "每五條線加粗",
+  "dots": "點陣",
+  "spacing": "網格間距",
+  "mm": "毫米",
+  "inch": "英吋",
+  "color": "網格顏色",
+  "gray": "灰色",
+  "blue": "藍色",
+  "preview": "頁面預覽",
+  "download": "下載 PDF",
+  "preparing": "正在產生 PDF……",
+  "failed": "無法產生 PDF，請再試一次。",
+  "hint": "以實際大小（100%）列印，以保持所選間距。"
+}

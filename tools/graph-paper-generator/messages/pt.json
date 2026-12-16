@@ -1,0 +1,19 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "style": "Estilo da grade",
+  "square": "Quadrados",
+  "major": "Destacar cada quinta linha",
+  "dots": "Pontos",
+  "spacing": "Espaçamento da grade",
+  "mm": "mm",
+  "inch": "pol.",
+  "color": "Cor da grade",
+  "gray": "Cinza",
+  "blue": "Azul",
+  "preview": "Prévia da página",
+  "download": "Baixar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "hint": "Imprima em tamanho real (100%) para manter o espaçamento escolhido."
+}

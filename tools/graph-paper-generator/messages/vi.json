@@ -1,0 +1,19 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "style": "Kiểu lưới",
+  "square": "Ô vuông",
+  "major": "Nét đậm mỗi 5 ô",
+  "dots": "Dấu chấm",
+  "spacing": "Khoảng cách lưới",
+  "mm": "mm",
+  "inch": "in",
+  "color": "Màu lưới",
+  "gray": "Xám",
+  "blue": "Xanh dương",
+  "preview": "Xem trước trang",
+  "download": "Tải PDF",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không thể tạo PDF. Hãy thử lại.",
+  "hint": "In ở kích thước thực (100%) để giữ khoảng cách đã chọn."
+}

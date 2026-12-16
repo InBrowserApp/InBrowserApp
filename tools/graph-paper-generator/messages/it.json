@@ -1,0 +1,19 @@
+{
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "style": "Stile griglia",
+  "square": "Quadretti",
+  "major": "Una linea spessa ogni 5",
+  "dots": "Punti",
+  "spacing": "Spaziatura griglia",
+  "mm": "mm",
+  "inch": "poll.",
+  "color": "Colore griglia",
+  "gray": "Grigio",
+  "blue": "Blu",
+  "preview": "Anteprima pagina",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "hint": "Stampa a dimensioni effettive (100%) per mantenere la spaziatura scelta."
+}

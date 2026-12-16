@@ -1,0 +1,19 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "style": "Rasterart",
+  "square": "Kästchen",
+  "major": "Jede fünfte Linie stärker",
+  "dots": "Punkte",
+  "spacing": "Rasterabstand",
+  "mm": "mm",
+  "inch": "Zoll",
+  "color": "Rasterfarbe",
+  "gray": "Grau",
+  "blue": "Blau",
+  "preview": "Seitenvorschau",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird erstellt …",
+  "failed": "PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "hint": "Drucke in Originalgröße (100 %), um den gewählten Abstand zu erhalten."
+}

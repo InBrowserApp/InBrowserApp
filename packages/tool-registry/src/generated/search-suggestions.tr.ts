@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "Kareli Kâğıt Oluşturucu",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "GraphQL Şema Gezgini",
     slug: "graphql-schema-explorer",

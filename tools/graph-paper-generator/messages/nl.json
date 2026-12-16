@@ -1,0 +1,19 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "style": "Rasterstijl",
+  "square": "Ruitjes",
+  "major": "Elke vijfde lijn dikker",
+  "dots": "Stippen",
+  "spacing": "Rasterafstand",
+  "mm": "mm",
+  "inch": "inch",
+  "color": "Rasterkleur",
+  "gray": "Grijs",
+  "blue": "Blauw",
+  "preview": "Paginavoorbeeld",
+  "download": "Pdf downloaden",
+  "preparing": "Pdf voorbereiden…",
+  "failed": "Pdf maken mislukt. Probeer opnieuw.",
+  "hint": "Print op ware grootte (100%) om de gekozen afstand te behouden."
+}

@@ -1,0 +1,19 @@
+{
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "style": "Rutnätsstil",
+  "square": "Rutor",
+  "major": "Fetare var femte linje",
+  "dots": "Prickar",
+  "spacing": "Rutavstånd",
+  "mm": "mm",
+  "inch": "tum",
+  "color": "Rutnätsfärg",
+  "gray": "Grå",
+  "blue": "Blå",
+  "preview": "Sidförhandsvisning",
+  "download": "Ladda ned PDF",
+  "preparing": "Förbereder PDF …",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "hint": "Skriv ut i faktisk storlek (100 %) för att behålla valt avstånd."
+}
