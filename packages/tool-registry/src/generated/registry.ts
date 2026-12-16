@@ -48352,6 +48352,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "html-to-text-converter",
+    category: "text",
+    secondaryCategories: ["web"],
+    icon: "remove-formatting",
+    tags: [
+      "html to text",
+      "strip html",
+      "strip tags",
+      "remove html tags",
+      "html to txt",
+      "html to plain text",
+      "extract text",
+      "decode html entities",
+    ],
+    locales: {
+      ar: {
+        name: "محول HTML إلى نص",
+        description:
+          "أزل علامات HTML من الشيفرة أو ملف HTML. فك مراجع المحارف واحتفظ بالفقرات والقوائم وأدرج عناوين الروابط اختياريًا، ثم انسخ النص العادي أو نزّله.",
+      },
+      de: {
+        name: "HTML in Text umwandeln",
+        description:
+          "Entferne HTML-Tags aus Quellcode oder einer HTML-Datei. Dekodiere Zeichenreferenzen, behalte Absätze und Listen, ergänze optional Link-URLs und kopiere oder lade reinen Text herunter.",
+      },
+      en: {
+        name: "HTML to Text Converter",
+        description:
+          "Remove HTML tags from source code or an HTML file. Decode entities, keep paragraphs and lists, optionally include link URLs, and copy or download plain text.",
+      },
+      es: {
+        name: "Conversor de HTML a texto",
+        description:
+          "Elimina etiquetas HTML del código fuente o de un archivo HTML. Decodifica entidades, conserva párrafos y listas, incluye opcionalmente las URL y copia o descarga texto sin formato.",
+      },
+      fr: {
+        name: "Convertisseur HTML en texte",
+        description:
+          "Supprimez les balises HTML du code source ou d’un fichier HTML. Décodez les entités, conservez paragraphes et listes, incluez éventuellement les URL et copiez ou téléchargez le texte brut.",
+      },
+      he: {
+        name: "ממיר HTML לטקסט",
+        description:
+          "הסירו תגי HTML מקוד מקור או מקובץ HTML. פענחו ישויות, שמרו פסקאות ורשימות, כללו כתובות קישורים לפי הצורך והעתיקו או הורידו טקסט פשוט.",
+      },
+      hi: {
+        name: "HTML से टेक्स्ट परिवर्तक",
+        description:
+          "सोर्स कोड या HTML फ़ाइल से टैग हटाएँ। इकाई संदर्भ डिकोड करें, पैराग्राफ और सूचियाँ रखें, चाहें तो लिंक URL शामिल करें और सादा टेक्स्ट कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter HTML ke Teks",
+        description:
+          "Hapus tag HTML dari kode sumber atau berkas HTML. Dekode entitas, pertahankan paragraf dan daftar, sertakan URL tautan bila perlu, lalu salin atau unduh teks biasa.",
+      },
+      it: {
+        name: "Convertitore da HTML a testo",
+        description:
+          "Rimuovi i tag HTML dal codice sorgente o da un file HTML. Decodifica le entità, conserva paragrafi ed elenchi, includi facoltativamente gli URL e copia o scarica testo semplice.",
+      },
+      ja: {
+        name: "HTMLテキスト変換",
+        description:
+          "ソースコードやHTMLファイルからタグを除去します。文字参照をデコードし、段落やリストを保持して、リンクURLの追加、コピー、テキストのダウンロードができます。",
+      },
+      ko: {
+        name: "HTML 텍스트 변환기",
+        description:
+          "소스 코드나 HTML 파일에서 태그를 제거하세요. 엔터티를 디코딩하고 문단과 목록을 유지하며 링크 URL을 선택적으로 포함해 일반 텍스트를 복사하거나 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar HTML kepada Teks",
+        description:
+          "Buang tag HTML daripada kod sumber atau fail HTML. Nyahkod entiti, kekalkan perenggan dan senarai, sertakan URL pautan jika perlu dan salin atau muat turun teks biasa.",
+      },
+      nl: {
+        name: "HTML naar tekst converteren",
+        description:
+          "Verwijder HTML-tags uit broncode of een HTML-bestand. Decodeer entiteiten, behoud alinea’s en lijsten, voeg eventueel link-URL’s toe en kopieer of download platte tekst.",
+      },
+      no: {
+        name: "HTML til tekst",
+        description:
+          "Fjern HTML-tagger fra kildekode eller en HTML-fil. Dekod tegnreferanser, behold avsnitt og lister, ta eventuelt med lenke-URL-er og kopier eller last ned ren tekst.",
+      },
+      pl: {
+        name: "Konwerter HTML na tekst",
+        description:
+          "Usuń tagi HTML z kodu źródłowego lub pliku HTML. Dekoduj encje, zachowaj akapity i listy, opcjonalnie dołącz adresy linków i skopiuj lub pobierz zwykły tekst.",
+      },
+      pt: {
+        name: "Conversor de HTML para texto",
+        description:
+          "Remova tags HTML do código-fonte ou de um arquivo HTML. Decodifique entidades, mantenha parágrafos e listas, inclua URLs opcionalmente e copie ou baixe texto simples.",
+      },
+      ru: {
+        name: "Конвертер HTML в текст",
+        description:
+          "Удаляйте HTML-теги из исходного кода или HTML-файла. Декодируйте символьные ссылки, сохраняйте абзацы и списки, при желании добавляйте URL ссылок и копируйте или скачивайте простой текст.",
+      },
+      sv: {
+        name: "HTML till text",
+        description:
+          "Ta bort HTML-taggar från källkod eller en HTML-fil. Avkoda teckenreferenser, behåll stycken och listor, inkludera länkar vid behov och kopiera eller ladda ned ren text.",
+      },
+      th: {
+        name: "เครื่องแปลง HTML เป็นข้อความ",
+        description:
+          "ลบแท็ก HTML จากซอร์สโค้ดหรือไฟล์ HTML ถอดรหัสเอนทิตี เก็บย่อหน้าและรายการ เลือกรวม URL ลิงก์ แล้วคัดลอกหรือดาวน์โหลดข้อความธรรมดา",
+      },
+      tr: {
+        name: "HTML’den Metne Dönüştürücü",
+        description:
+          "Kaynak kodundan veya HTML dosyasından HTML etiketlerini kaldırın. Varlıkları çözün, paragrafları ve listeleri koruyun, isteğe bağlı bağlantı URL’lerini ekleyin ve düz metni kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển HTML thành văn bản",
+        description:
+          "Xóa thẻ HTML khỏi mã nguồn hoặc tệp HTML. Giải mã thực thể, giữ đoạn và danh sách, tùy chọn thêm URL liên kết rồi sao chép hoặc tải văn bản thuần.",
+      },
+      "zh-CN": {
+        name: "HTML 转文本转换器",
+        description:
+          "从源代码或 HTML 文件中移除标签，解码实体并保留段落和列表。可选择包含链接网址，复制或下载纯文本。",
+      },
+      "zh-TW": {
+        name: "HTML 轉文字轉換器",
+        description:
+          "從原始碼或 HTML 檔案中移除標籤，解碼實體並保留段落和清單。可選擇包含連結網址，複製或下載純文字。",
+      },
+    },
+    relatedTools: [
+      "html-to-markdown-converter",
+      "rich-text-cleaner",
+      "markdown-to-text-converter",
+    ],
+  },
+  {
     slug: "html-viewer",
     category: "document",
     icon: "file-text",
@@ -170934,6 +171072,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "html-viewer",
       "html-to-pdf-converter",
       "code-screenshot-generator",
+    ],
+  },
+  "html-to-text-converter": {
+    slug: "html-to-text-converter",
+    category: "text",
+    secondaryCategories: ["web"],
+    icon: "remove-formatting",
+    tags: [
+      "html to text",
+      "strip html",
+      "strip tags",
+      "remove html tags",
+      "html to txt",
+      "html to plain text",
+      "extract text",
+      "decode html entities",
+    ],
+    locales: {
+      ar: {
+        name: "محول HTML إلى نص",
+        description:
+          "أزل علامات HTML من الشيفرة أو ملف HTML. فك مراجع المحارف واحتفظ بالفقرات والقوائم وأدرج عناوين الروابط اختياريًا، ثم انسخ النص العادي أو نزّله.",
+      },
+      de: {
+        name: "HTML in Text umwandeln",
+        description:
+          "Entferne HTML-Tags aus Quellcode oder einer HTML-Datei. Dekodiere Zeichenreferenzen, behalte Absätze und Listen, ergänze optional Link-URLs und kopiere oder lade reinen Text herunter.",
+      },
+      en: {
+        name: "HTML to Text Converter",
+        description:
+          "Remove HTML tags from source code or an HTML file. Decode entities, keep paragraphs and lists, optionally include link URLs, and copy or download plain text.",
+      },
+      es: {
+        name: "Conversor de HTML a texto",
+        description:
+          "Elimina etiquetas HTML del código fuente o de un archivo HTML. Decodifica entidades, conserva párrafos y listas, incluye opcionalmente las URL y copia o descarga texto sin formato.",
+      },
+      fr: {
+        name: "Convertisseur HTML en texte",
+        description:
+          "Supprimez les balises HTML du code source ou d’un fichier HTML. Décodez les entités, conservez paragraphes et listes, incluez éventuellement les URL et copiez ou téléchargez le texte brut.",
+      },
+      he: {
+        name: "ממיר HTML לטקסט",
+        description:
+          "הסירו תגי HTML מקוד מקור או מקובץ HTML. פענחו ישויות, שמרו פסקאות ורשימות, כללו כתובות קישורים לפי הצורך והעתיקו או הורידו טקסט פשוט.",
+      },
+      hi: {
+        name: "HTML से टेक्स्ट परिवर्तक",
+        description:
+          "सोर्स कोड या HTML फ़ाइल से टैग हटाएँ। इकाई संदर्भ डिकोड करें, पैराग्राफ और सूचियाँ रखें, चाहें तो लिंक URL शामिल करें और सादा टेक्स्ट कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter HTML ke Teks",
+        description:
+          "Hapus tag HTML dari kode sumber atau berkas HTML. Dekode entitas, pertahankan paragraf dan daftar, sertakan URL tautan bila perlu, lalu salin atau unduh teks biasa.",
+      },
+      it: {
+        name: "Convertitore da HTML a testo",
+        description:
+          "Rimuovi i tag HTML dal codice sorgente o da un file HTML. Decodifica le entità, conserva paragrafi ed elenchi, includi facoltativamente gli URL e copia o scarica testo semplice.",
+      },
+      ja: {
+        name: "HTMLテキスト変換",
+        description:
+          "ソースコードやHTMLファイルからタグを除去します。文字参照をデコードし、段落やリストを保持して、リンクURLの追加、コピー、テキストのダウンロードができます。",
+      },
+      ko: {
+        name: "HTML 텍스트 변환기",
+        description:
+          "소스 코드나 HTML 파일에서 태그를 제거하세요. 엔터티를 디코딩하고 문단과 목록을 유지하며 링크 URL을 선택적으로 포함해 일반 텍스트를 복사하거나 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar HTML kepada Teks",
+        description:
+          "Buang tag HTML daripada kod sumber atau fail HTML. Nyahkod entiti, kekalkan perenggan dan senarai, sertakan URL pautan jika perlu dan salin atau muat turun teks biasa.",
+      },
+      nl: {
+        name: "HTML naar tekst converteren",
+        description:
+          "Verwijder HTML-tags uit broncode of een HTML-bestand. Decodeer entiteiten, behoud alinea’s en lijsten, voeg eventueel link-URL’s toe en kopieer of download platte tekst.",
+      },
+      no: {
+        name: "HTML til tekst",
+        description:
+          "Fjern HTML-tagger fra kildekode eller en HTML-fil. Dekod tegnreferanser, behold avsnitt og lister, ta eventuelt med lenke-URL-er og kopier eller last ned ren tekst.",
+      },
+      pl: {
+        name: "Konwerter HTML na tekst",
+        description:
+          "Usuń tagi HTML z kodu źródłowego lub pliku HTML. Dekoduj encje, zachowaj akapity i listy, opcjonalnie dołącz adresy linków i skopiuj lub pobierz zwykły tekst.",
+      },
+      pt: {
+        name: "Conversor de HTML para texto",
+        description:
+          "Remova tags HTML do código-fonte ou de um arquivo HTML. Decodifique entidades, mantenha parágrafos e listas, inclua URLs opcionalmente e copie ou baixe texto simples.",
+      },
+      ru: {
+        name: "Конвертер HTML в текст",
+        description:
+          "Удаляйте HTML-теги из исходного кода или HTML-файла. Декодируйте символьные ссылки, сохраняйте абзацы и списки, при желании добавляйте URL ссылок и копируйте или скачивайте простой текст.",
+      },
+      sv: {
+        name: "HTML till text",
+        description:
+          "Ta bort HTML-taggar från källkod eller en HTML-fil. Avkoda teckenreferenser, behåll stycken och listor, inkludera länkar vid behov och kopiera eller ladda ned ren text.",
+      },
+      th: {
+        name: "เครื่องแปลง HTML เป็นข้อความ",
+        description:
+          "ลบแท็ก HTML จากซอร์สโค้ดหรือไฟล์ HTML ถอดรหัสเอนทิตี เก็บย่อหน้าและรายการ เลือกรวม URL ลิงก์ แล้วคัดลอกหรือดาวน์โหลดข้อความธรรมดา",
+      },
+      tr: {
+        name: "HTML’den Metne Dönüştürücü",
+        description:
+          "Kaynak kodundan veya HTML dosyasından HTML etiketlerini kaldırın. Varlıkları çözün, paragrafları ve listeleri koruyun, isteğe bağlı bağlantı URL’lerini ekleyin ve düz metni kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển HTML thành văn bản",
+        description:
+          "Xóa thẻ HTML khỏi mã nguồn hoặc tệp HTML. Giải mã thực thể, giữ đoạn và danh sách, tùy chọn thêm URL liên kết rồi sao chép hoặc tải văn bản thuần.",
+      },
+      "zh-CN": {
+        name: "HTML 转文本转换器",
+        description:
+          "从源代码或 HTML 文件中移除标签，解码实体并保留段落和列表。可选择包含链接网址，复制或下载纯文本。",
+      },
+      "zh-TW": {
+        name: "HTML 轉文字轉換器",
+        description:
+          "從原始碼或 HTML 檔案中移除標籤，解碼實體並保留段落和清單。可選擇包含連結網址，複製或下載純文字。",
+      },
+    },
+    relatedTools: [
+      "html-to-markdown-converter",
+      "rich-text-cleaner",
+      "markdown-to-text-converter",
     ],
   },
   "html-viewer": {

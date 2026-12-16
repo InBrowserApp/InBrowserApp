@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de HTML a texto",
+  "description": "Elimina etiquetas HTML del código fuente o de un archivo HTML. Decodifica entidades, conserva párrafos y listas, incluye opcionalmente las URL y copia o descarga texto sin formato."
+}

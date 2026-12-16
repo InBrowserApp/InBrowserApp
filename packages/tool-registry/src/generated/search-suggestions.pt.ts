@@ -1828,6 +1828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-to-png-converter",
   },
   {
+    category: "text",
+    name: "Conversor de HTML para texto",
+    slug: "html-to-text-converter",
+  },
+  {
     category: "document",
     name: "Visualizador de documentos HTML",
     slug: "html-viewer",

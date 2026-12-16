@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "HTML einfügen oder eine .html-Datei öffnen",
+  "example": "Beispiel ausprobieren",
+  "sample": "<h2>Kunst &amp; Handwerk</h2>\n<p>Treffen im <a href=\"https://example.org/map\">Atelier</a>.</p>\n<ul><li>Papier</li><li>Farbe</li></ul>",
+  "clear": "Löschen",
+  "openFile": "Datei öffnen",
+  "readError": "Die Datei konnte nicht gelesen werden. Füge HTML ein oder öffne eine UTF-8-Datei.",
+  "includeUrls": "Link-URLs einschließen",
+  "output": "Reiner Text",
+  "empty": "Hier erscheint Text ohne HTML-Tags",
+  "none": "Kein lesbarer Text in diesem HTML gefunden.",
+  "working": "Wird umgewandelt …",
+  "error": "Das HTML konnte nicht umgewandelt werden. Versuche einen kürzeren Abschnitt.",
+  "copy": "Text kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

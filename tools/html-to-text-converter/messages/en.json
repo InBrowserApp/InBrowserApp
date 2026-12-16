@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Paste HTML or open an .html file",
+  "example": "Try example",
+  "sample": "<h2>Arts &amp; crafts</h2>\n<p>Meet at the <a href=\"https://example.org/map\">studio</a>.</p>\n<ul><li>Paper</li><li>Paint</li></ul>",
+  "clear": "Clear",
+  "openFile": "Open file",
+  "readError": "Could not read this file. Paste HTML or open a UTF-8 file.",
+  "includeUrls": "Include link URLs",
+  "output": "Plain text",
+  "empty": "Text without HTML tags appears here",
+  "none": "No readable text found in this HTML.",
+  "working": "Converting…",
+  "error": "Could not convert this HTML. Try a shorter section.",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

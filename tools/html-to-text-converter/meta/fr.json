@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur HTML en texte",
+  "description": "Supprimez les balises HTML du code source ou d’un fichier HTML. Décodez les entités, conservez paragraphes et listes, incluez éventuellement les URL et copiez ou téléchargez le texte brut."
+}

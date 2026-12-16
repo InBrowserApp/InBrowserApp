@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "HTML을 붙여 넣거나 .html 파일 열기",
+  "example": "예시 사용",
+  "sample": "<h2>예술 &amp; 공예</h2>\n<p><a href=\"https://example.org/map\">작업실</a>에서 만나요.</p>\n<ul><li>종이</li><li>물감</li></ul>",
+  "clear": "지우기",
+  "openFile": "파일 열기",
+  "readError": "파일을 읽지 못했습니다. HTML을 붙여 넣거나 UTF-8 파일을 여세요.",
+  "includeUrls": "링크 URL 포함",
+  "output": "일반 텍스트",
+  "empty": "HTML 태그가 제거된 텍스트가 여기에 표시됩니다",
+  "none": "이 HTML에서 읽을 수 있는 텍스트를 찾지 못했습니다.",
+  "working": "변환 중…",
+  "error": "HTML을 변환하지 못했습니다. 더 짧은 부분을 사용해 보세요.",
+  "copy": "텍스트 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "TXT 다운로드"
+}

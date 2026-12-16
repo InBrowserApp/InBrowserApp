@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Tempel HTML atau buka berkas .html",
+  "example": "Coba contoh",
+  "sample": "<h2>Seni &amp; kerajinan</h2>\n<p>Bertemu di <a href=\"https://example.org/map\">studio</a>.</p>\n<ul><li>Kertas</li><li>Cat</li></ul>",
+  "clear": "Hapus",
+  "openFile": "Buka berkas",
+  "readError": "Berkas tidak dapat dibaca. Tempel HTML atau buka berkas UTF-8.",
+  "includeUrls": "Sertakan URL tautan",
+  "output": "Teks biasa",
+  "empty": "Teks tanpa tag HTML muncul di sini",
+  "none": "Tidak ada teks yang dapat dibaca dalam HTML ini.",
+  "working": "Mengonversi…",
+  "error": "HTML tidak dapat dikonversi. Coba bagian yang lebih pendek.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

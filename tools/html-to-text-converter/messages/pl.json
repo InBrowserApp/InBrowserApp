@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Wklej HTML lub otwórz plik .html",
+  "example": "Wypróbuj przykład",
+  "sample": "<h2>Sztuka &amp; rękodzieło</h2>\n<p>Spotkajmy się w <a href=\"https://example.org/map\">pracowni</a>.</p>\n<ul><li>Papier</li><li>Farba</li></ul>",
+  "clear": "Wyczyść",
+  "openFile": "Otwórz plik",
+  "readError": "Nie udało się odczytać pliku. Wklej HTML lub otwórz plik UTF-8.",
+  "includeUrls": "Dołącz adresy linków",
+  "output": "Zwykły tekst",
+  "empty": "Tutaj pojawi się tekst bez tagów HTML",
+  "none": "Nie znaleziono czytelnego tekstu w tym HTML.",
+  "working": "Konwertowanie…",
+  "error": "Nie udało się przekonwertować HTML. Wypróbuj krótszy fragment.",
+  "copy": "Kopiuj tekst",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

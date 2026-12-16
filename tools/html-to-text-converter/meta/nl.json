@@ -1,0 +1,4 @@
+{
+  "name": "HTML naar tekst converteren",
+  "description": "Verwijder HTML-tags uit broncode of een HTML-bestand. Decodeer entiteiten, behoud alinea’s en lijsten, voeg eventueel link-URL’s toe en kopieer of download platte tekst."
+}

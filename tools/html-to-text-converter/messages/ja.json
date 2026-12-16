@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "HTMLを貼り付けるか .html ファイルを開く",
+  "example": "例を試す",
+  "sample": "<h2>アート &amp; 工作</h2>\n<p><a href=\"https://example.org/map\">工房</a>で会いましょう。</p>\n<ul><li>紙</li><li>絵の具</li></ul>",
+  "clear": "クリア",
+  "openFile": "ファイルを開く",
+  "readError": "ファイルを読み込めませんでした。HTMLを貼り付けるかUTF-8ファイルを開いてください。",
+  "includeUrls": "リンクURLを含める",
+  "output": "プレーンテキスト",
+  "empty": "HTMLタグを除いたテキストがここに表示されます",
+  "none": "このHTMLに読み取れるテキストがありません。",
+  "working": "変換中…",
+  "error": "HTMLを変換できませんでした。短い範囲でお試しください。",
+  "copy": "テキストをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": "TXTをダウンロード"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "HTML to Text Converter",
+  "description": "Remove HTML tags from source code or an HTML file. Decode entities, keep paragraphs and lists, optionally include link URLs, and copy or download plain text."
+}

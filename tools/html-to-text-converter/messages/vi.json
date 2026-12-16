@@ -1,0 +1,19 @@
+{
+  "input": "HTML",
+  "placeholder": "Dán HTML hoặc mở tệp .html",
+  "example": "Thử ví dụ",
+  "sample": "<h2>Nghệ thuật &amp; thủ công</h2>\n<p>Gặp nhau tại <a href=\"https://example.org/map\">xưởng</a>.</p>\n<ul><li>Giấy</li><li>Màu vẽ</li></ul>",
+  "clear": "Xóa",
+  "openFile": "Mở tệp",
+  "readError": "Không thể đọc tệp này. Hãy dán HTML hoặc mở tệp UTF-8.",
+  "includeUrls": "Bao gồm URL liên kết",
+  "output": "Văn bản thuần",
+  "empty": "Văn bản không có thẻ HTML sẽ xuất hiện ở đây",
+  "none": "Không tìm thấy văn bản đọc được trong HTML này.",
+  "working": "Đang chuyển đổi…",
+  "error": "Không thể chuyển HTML này. Hãy thử phần ngắn hơn.",
+  "copy": "Sao chép văn bản",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép không thành công",
+  "download": "Tải TXT"
+}
