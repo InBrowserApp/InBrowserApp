@@ -936,6 +936,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "significant-figures-calculator": () =>
     import("@tool/significant-figures-calculator/page"),
   "similar-photo-finder": () => import("@tool/similar-photo-finder/page"),
+  "simple-interest-calculator": () =>
+    import("@tool/simple-interest-calculator/page"),
   "siphash-128-2-4-hash-text-or-file": () =>
     import("@tool/siphash-128-2-4-hash-text-or-file/page"),
   "siphash-2-4-hash-text-or-file": () =>

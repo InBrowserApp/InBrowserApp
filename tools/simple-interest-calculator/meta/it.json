@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di interesse semplice",
+  "description": "Calcola l’interesse semplice e il totale da capitale, tasso annuo e durata in anni, mesi o giorni. Confronta i calcoli su base 365 e 360 giorni."
+}

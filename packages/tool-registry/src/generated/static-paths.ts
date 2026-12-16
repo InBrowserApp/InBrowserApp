@@ -68726,6 +68726,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "simple-interest-calculator",
+    language: "ar",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "de",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "en",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "es",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "fr",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "he",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "hi",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "id",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "it",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "ja",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "ko",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "ms",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "nl",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "no",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "pl",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "pt",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "ru",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "sv",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "th",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "tr",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "vi",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "simple-interest-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     language: "ar",
   },

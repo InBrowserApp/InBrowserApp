@@ -3738,6 +3738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "similar-photo-finder",
   },
   {
+    category: "finance",
+    name: "单利计算器",
+    slug: "simple-interest-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 哈希文本或文件",
     slug: "siphash-128-2-4-hash-text-or-file",

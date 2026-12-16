@@ -96418,6 +96418,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "simple-interest-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "simple interest",
+      "interest calculator",
+      "principal",
+      "annual interest rate",
+      "daily interest",
+      "maturity amount",
+      "I = Prt",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الفائدة البسيطة",
+        description:
+          "احسب الفائدة البسيطة والمبلغ الإجمالي من أصل المبلغ والمعدل السنوي والمدة بالسنوات أو الأشهر أو الأيام. قارن حساب 365 و360 يومًا.",
+      },
+      de: {
+        name: "Rechner für einfache Zinsen",
+        description:
+          "Berechne einfache Zinsen und den Gesamtbetrag aus Kapital, Jahreszinssatz und Laufzeit in Jahren, Monaten oder Tagen. Vergleiche Berechnungen mit 365 und 360 Tagen.",
+      },
+      en: {
+        name: "Simple Interest Calculator",
+        description:
+          "Calculate simple interest and the total amount from a principal, annual rate and term in years, months or days. Compare 365-day and 360-day calculations.",
+      },
+      es: {
+        name: "Calculadora de interés simple",
+        description:
+          "Calcula el interés simple y el importe total a partir del capital, la tasa anual y el plazo en años, meses o días. Compara cálculos con años de 365 y 360 días.",
+      },
+      fr: {
+        name: "Calculateur d’intérêts simples",
+        description:
+          "Calculez les intérêts simples et le montant total à partir du capital, du taux annuel et de la durée en années, mois ou jours. Comparez les bases de 365 et 360 jours.",
+      },
+      he: {
+        name: "מחשבון ריבית פשוטה",
+        description:
+          "חשבו ריבית פשוטה וסכום כולל מקרן, ריבית שנתית ותקופה בשנים, חודשים או ימים. השוו חישוב לפי 365 ו־360 ימים.",
+      },
+      hi: {
+        name: "साधारण ब्याज कैलकुलेटर",
+        description:
+          "मूलधन, वार्षिक दर और वर्षों, महीनों या दिनों की अवधि से साधारण ब्याज और कुल राशि निकालें। 365 और 360 दिन के आधार की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Bunga Sederhana",
+        description:
+          "Hitung bunga sederhana dan jumlah total dari pokok, suku bunga tahunan, serta jangka waktu dalam tahun, bulan, atau hari. Bandingkan dasar 365 dan 360 hari.",
+      },
+      it: {
+        name: "Calcolatore di interesse semplice",
+        description:
+          "Calcola l’interesse semplice e il totale da capitale, tasso annuo e durata in anni, mesi o giorni. Confronta i calcoli su base 365 e 360 giorni.",
+      },
+      ja: {
+        name: "単利計算機",
+        description:
+          "元本、年利率、年・月・日で指定した期間から単利と元利合計を計算します。1年を365日または360日とする計算を比較できます。",
+      },
+      ko: {
+        name: "단리 계산기",
+        description:
+          "원금, 연이율과 년·개월·일 단위의 기간으로 단리와 원리금 합계를 계산하고 1년을 365일 또는 360일로 계산한 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Faedah Mudah",
+        description:
+          "Kira faedah mudah dan jumlah keseluruhan daripada prinsipal, kadar tahunan dan tempoh dalam tahun, bulan atau hari. Bandingkan asas 365 dan 360 hari.",
+      },
+      nl: {
+        name: "Enkelvoudige rente calculator",
+        description:
+          "Bereken enkelvoudige rente en het totaal uit hoofdsom, jaarrente en looptijd in jaren, maanden of dagen. Vergelijk berekeningen met 365 en 360 dagen.",
+      },
+      no: {
+        name: "Kalkulator for enkel rente",
+        description:
+          "Beregn enkel rente og totalbeløp fra hovedstol, årsrente og løpetid i år, måneder eller dager. Sammenlign beregninger med 365 og 360 dager.",
+      },
+      pl: {
+        name: "Kalkulator odsetek prostych",
+        description:
+          "Oblicz odsetki proste i kwotę końcową z kapitału, rocznej stopy i czasu w latach, miesiącach lub dniach. Porównaj obliczenia dla 365 i 360 dni.",
+      },
+      pt: {
+        name: "Calculadora de juros simples",
+        description:
+          "Calcule os juros simples e o valor total a partir do capital, taxa anual e prazo em anos, meses ou dias. Compare cálculos com anos de 365 e 360 dias.",
+      },
+      ru: {
+        name: "Калькулятор простых процентов",
+        description:
+          "Рассчитайте простые проценты и итоговую сумму по начальному капиталу, годовой ставке и сроку в годах, месяцах или днях. Сравните расчёты по 365 и 360 дням.",
+      },
+      sv: {
+        name: "Kalkylator för enkel ränta",
+        description:
+          "Beräkna enkel ränta och totalbelopp från kapital, årsränta och löptid i år, månader eller dagar. Jämför beräkningar med 365 och 360 dagar.",
+      },
+      th: {
+        name: "เครื่องคำนวณดอกเบี้ยอย่างง่าย",
+        description:
+          "คำนวณดอกเบี้ยอย่างง่ายและยอดรวมจากเงินต้น อัตรารายปี และระยะเวลาเป็นปี เดือน หรือวัน เปรียบเทียบการคำนวณแบบปีละ 365 และ 360 วัน",
+      },
+      tr: {
+        name: "Basit Faiz Hesaplayıcı",
+        description:
+          "Anapara, yıllık oran ve yıl, ay veya gün cinsinden vadeden basit faizi ve toplam tutarı hesaplayın. 365 ve 360 günlük hesaplamaları karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính lãi đơn",
+        description:
+          "Tính lãi đơn và tổng tiền từ vốn gốc, lãi suất năm và kỳ hạn theo năm, tháng hoặc ngày. So sánh cách tính năm 365 ngày và 360 ngày.",
+      },
+      "zh-CN": {
+        name: "单利计算器",
+        description:
+          "根据本金、年利率和以年、月或天表示的期限计算单利和本息总额，比较一年按 365 天或 360 天计算的结果。",
+      },
+      "zh-TW": {
+        name: "單利計算機",
+        description:
+          "根據本金、年利率和以年、月或天表示的期限計算單利和本息總額，比較一年按 365 天或 360 天計算的結果。",
+      },
+    },
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     category: "crypto",
     icon: "lock",

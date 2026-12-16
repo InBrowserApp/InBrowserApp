@@ -3738,6 +3738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "similar-photo-finder",
   },
   {
+    category: "finance",
+    name: "Calculadora de juros simples",
+    slug: "simple-interest-calculator",
+  },
+  {
     category: "crypto",
     name: "Gerar Hash SipHash-128-2-4 de Texto ou Arquivo",
     slug: "siphash-128-2-4-hash-text-or-file",

@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für einfache Zinsen",
+  "description": "Berechne einfache Zinsen und den Gesamtbetrag aus Kapital, Jahreszinssatz und Laufzeit in Jahren, Monaten oder Tagen. Vergleiche Berechnungen mit 365 und 360 Tagen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’intérêts simples",
+  "description": "Calculez les intérêts simples et le montant total à partir du capital, du taux annuel et de la durée en années, mois ou jours. Comparez les bases de 365 et 360 jours."
+}
