@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de texte en binaire",
+  "description": "Convertissez du texte en binaire ou du code binaire en texte. Affichez les octets UTF-8 de 8 bits pour ASCII, d’autres langues et les émojis, avec ou sans espaces."
+}

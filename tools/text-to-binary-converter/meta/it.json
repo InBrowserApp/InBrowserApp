@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da testo a binario",
+  "description": "Converti testo in binario o codice binario in testo. Visualizza i byte UTF-8 da 8 bit per ASCII, altre lingue ed emoji, con o senza spazi."
+}

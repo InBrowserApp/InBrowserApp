@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "text",
+    name: "Convertitore da testo a binario",
+    slug: "text-to-binary-converter",
+  },
+  {
     category: "audio",
     name: "Editor TextGrid",
     slug: "textgrid-editor",

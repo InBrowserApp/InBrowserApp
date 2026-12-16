@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "binary": "Binær",
+  "textHint": "Skriv eller lim inn tekst",
+  "binaryHint": "Skriv inn biter, for eksempel 01001000 01101001",
+  "hint": "Rediger en av sidene for å konvertere. Hver gruppe på 8 biter er én UTF-8-byte.",
+  "bytes": "Byte",
+  "bits": "Biter",
+  "group": "Grupper byte",
+  "compact": "Fjern mellomrom",
+  "copyText": "Kopier tekst",
+  "copyBinary": "Kopier binærkode",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm",
+  "example": "Eksempel",
+  "digits": "Bruk bare 0 og 1, eventuelt med mellomrom, tabulatorer eller linjeskift.",
+  "incomplete": "En byte trenger 8 biter. Fullfør den siste byten eller fjern overflødige biter.",
+  "utf8": "Disse bytene er ikke gyldig UTF-8. Sjekk om en byte mangler eller om kodingen er en annen.",
+  "unicode": "Teksten inneholder et ufullstendig Unicode-tegn.",
+  "limit": "Konverter opptil 65 536 byte om gangen. Forkort inndataene eller fjern overflødige skilletegn."
+}

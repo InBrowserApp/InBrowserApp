@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "text",
+    name: "Metinden İkiliye Dönüştürücü",
+    slug: "text-to-binary-converter",
+  },
+  {
     category: "audio",
     name: "TextGrid Düzenleyici",
     slug: "textgrid-editor",

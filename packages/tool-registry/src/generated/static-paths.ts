@@ -73326,6 +73326,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-to-binary-converter",
+    language: "ar",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "de",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "en",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "es",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "fr",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "he",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "hi",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "id",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "it",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "ja",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "ko",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "ms",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "nl",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "no",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "pl",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "pt",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "ru",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "sv",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "th",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "tr",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "vi",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-to-binary-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "textgrid-editor",
     language: "ar",
   },

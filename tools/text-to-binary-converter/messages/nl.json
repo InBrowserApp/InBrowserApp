@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "binary": "Binair",
+  "textHint": "Typ of plak tekst",
+  "binaryHint": "Voer bits in, bijvoorbeeld 01001000 01101001",
+  "hint": "Bewerk een van beide kanten om te converteren. Elke groep van 8 bits is één UTF-8-byte.",
+  "bytes": "Bytes",
+  "bits": "Bits",
+  "group": "Bytes groeperen",
+  "compact": "Spaties verwijderen",
+  "copyText": "Tekst kopiëren",
+  "copyBinary": "Binaire code kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld",
+  "digits": "Gebruik alleen 0 en 1, eventueel met spaties, tabs of regeleinden.",
+  "incomplete": "Een byte heeft 8 bits nodig. Maak de laatste byte af of verwijder de extra bits.",
+  "utf8": "Deze bytes zijn geen geldige UTF-8. Controleer of een byte ontbreekt of een andere codering is gebruikt.",
+  "unicode": "De tekst bevat een onvolledig Unicode-teken.",
+  "limit": "Converteer maximaal 65.536 bytes tegelijk. Verkort de invoer of verwijder extra scheidingstekens."
+}

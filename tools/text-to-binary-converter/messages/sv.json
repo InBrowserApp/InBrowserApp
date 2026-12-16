@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "binary": "Binärt",
+  "textHint": "Skriv eller klistra in text",
+  "binaryHint": "Ange bitar, till exempel 01001000 01101001",
+  "hint": "Redigera endera sidan för att omvandla. Varje grupp med 8 bitar motsvarar en UTF-8-byte.",
+  "bytes": "Byte",
+  "bits": "Bitar",
+  "group": "Gruppera byte",
+  "compact": "Ta bort mellanslag",
+  "copyText": "Kopiera text",
+  "copyBinary": "Kopiera binärkod",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "clear": "Rensa",
+  "example": "Exempel",
+  "digits": "Använd bara 0 och 1, eventuellt med mellanslag, tabbar eller radbrytningar.",
+  "incomplete": "En byte behöver 8 bitar. Slutför den sista byten eller ta bort överflödiga bitar.",
+  "utf8": "Dessa byte är inte giltig UTF-8. Kontrollera om en byte saknas eller en annan kodning används.",
+  "unicode": "Texten innehåller ett ofullständigt Unicode-tecken.",
+  "limit": "Omvandla högst 65 536 byte åt gången. Korta inmatningen eller ta bort extra avgränsare."
+}

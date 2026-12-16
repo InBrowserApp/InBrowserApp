@@ -996,6 +996,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "text-log-viewer": () => import("@tool/text-log-viewer/page"),
   "text-redactor": () => import("@tool/text-redactor/page"),
   "text-statistics": () => import("@tool/text-statistics/page"),
+  "text-to-binary-converter": () =>
+    import("@tool/text-to-binary-converter/page"),
   "textgrid-editor": () => import("@tool/textgrid-editor/page"),
   "tiff-merger-splitter": () => import("@tool/tiff-merger-splitter/page"),
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),

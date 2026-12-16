@@ -1,0 +1,4 @@
+{
+  "name": "Metinden İkiliye Dönüştürücü",
+  "description": "Metni ikiliye veya ikili kodu metne dönüştürün. ASCII, diğer diller ve emojiler için 8 bitlik UTF-8 baytlarını boşluklu veya boşluksuz görün."
+}

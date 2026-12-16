@@ -1,0 +1,22 @@
+{
+  "text": "Testo",
+  "binary": "Binario",
+  "textHint": "Digita o incolla il testo",
+  "binaryHint": "Inserisci bit, per esempio 01001000 01101001",
+  "hint": "Modifica uno dei due campi per convertire. Ogni gruppo di 8 bit rappresenta un byte UTF-8.",
+  "bytes": "Byte",
+  "bits": "Bit",
+  "group": "Raggruppa byte",
+  "compact": "Rimuovi spazi",
+  "copyText": "Copia testo",
+  "copyBinary": "Copia binario",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Esempio",
+  "digits": "Usa solo 0 e 1, con eventuali spazi, tabulazioni o interruzioni di riga.",
+  "incomplete": "Un byte richiede 8 bit. Completa l’ultimo byte o rimuovi i bit in eccesso.",
+  "utf8": "Questi byte non sono UTF-8 valido. Controlla se manca un byte o se viene usata un’altra codifica.",
+  "unicode": "Il testo contiene un carattere Unicode incompleto.",
+  "limit": "Converti fino a 65.536 byte alla volta. Accorcia l’input o rimuovi i separatori in eccesso."
+}

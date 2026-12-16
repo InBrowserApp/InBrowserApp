@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "binary": "Kod binarny",
+  "textHint": "Wpisz lub wklej tekst",
+  "binaryHint": "Wpisz bity, np. 01001000 01101001",
+  "hint": "Edytuj dowolną stronę, aby konwertować. Każda grupa 8 bitów to jeden bajt UTF-8.",
+  "bytes": "Bajty",
+  "bits": "Bity",
+  "group": "Grupuj bajty",
+  "compact": "Usuń spacje",
+  "copyText": "Kopiuj tekst",
+  "copyBinary": "Kopiuj kod binarny",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "example": "Przykład",
+  "digits": "Użyj tylko 0 i 1, opcjonalnie ze spacjami, tabulatorami lub znakami nowego wiersza.",
+  "incomplete": "Bajt wymaga 8 bitów. Uzupełnij ostatni bajt lub usuń nadmiarowe bity.",
+  "utf8": "Te bajty nie są poprawnym UTF-8. Sprawdź, czy nie brakuje bajtu lub czy kodowanie jest inne.",
+  "unicode": "Tekst zawiera niekompletny znak Unicode.",
+  "limit": "Konwertuj maksymalnie 65 536 bajtów naraz. Skróć dane lub usuń nadmiarowe separatory."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Text to Binary Converter",
+  "description": "Convert text to binary or translate binary code back to text. See 8-bit UTF-8 bytes for ASCII, other languages and emoji, with or without spaces."
+}

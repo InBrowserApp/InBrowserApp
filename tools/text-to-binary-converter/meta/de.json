@@ -1,0 +1,4 @@
+{
+  "name": "Text-Binär-Umrechner",
+  "description": "Wandle Text in Binärcode oder Binärcode zurück in Text um. Zeige UTF-8-Bytes mit 8 Bit für ASCII, andere Sprachen und Emojis mit oder ohne Leerzeichen."
+}
