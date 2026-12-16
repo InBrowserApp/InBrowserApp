@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "finance",
+    name: "월 예산 계산기",
+    slug: "monthly-budget-calculator",
+  },
+  {
     category: "text",
     name: "모스 부호 변환기",
     slug: "morse-code-converter",

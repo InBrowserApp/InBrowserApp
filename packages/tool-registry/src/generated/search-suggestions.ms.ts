@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "finance",
+    name: "Kalkulator Bajet Bulanan",
+    slug: "monthly-budget-calculator",
+  },
+  {
     category: "text",
     name: "Penukar Kod Morse",
     slug: "morse-code-converter",

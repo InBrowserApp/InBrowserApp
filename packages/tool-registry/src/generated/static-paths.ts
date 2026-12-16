@@ -50878,6 +50878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "monthly-budget-calculator",
+    language: "ar",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "de",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "en",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "es",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "fr",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "he",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "hi",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "id",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "it",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "ja",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "ko",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "ms",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "nl",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "no",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "pl",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "pt",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "ru",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "sv",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "th",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "tr",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "vi",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "monthly-budget-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "morse-code-converter",
     language: "ar",
   },
