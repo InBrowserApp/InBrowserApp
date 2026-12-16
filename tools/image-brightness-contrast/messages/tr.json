@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya buraya sabit bir görsel bırakın",
+  "privacy": "Görseliniz bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "sampleName": "Çölde gün batımı",
+  "loading": "Görsel okunuyor…",
+  "failed": "Görsel açılamadı. En fazla 24 megapiksel sabit bir PNG, JPEG veya WebP deneyin.",
+  "brightness": "Parlaklık",
+  "contrast": "Kontrast",
+  "saturation": "Doygunluk",
+  "original": "Orijinal",
+  "adjusted": "Ayarlanmış",
+  "reset": "Sıfırla",
+  "download": "PNG indir",
+  "saving": "PNG hazırlanıyor…",
+  "saveError": "PNG oluşturulamadı. Daha küçük bir görsel deneyin."
+}

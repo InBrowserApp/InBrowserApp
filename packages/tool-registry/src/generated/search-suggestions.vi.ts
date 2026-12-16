@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Điều chỉnh độ sáng và tương phản ảnh",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Công cụ ghép ảnh",
     slug: "image-combiner",
   },

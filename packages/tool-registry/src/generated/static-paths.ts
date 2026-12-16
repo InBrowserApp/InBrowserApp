@@ -35146,6 +35146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-brightness-contrast",
+    language: "ar",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "de",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "en",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "es",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "fr",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "he",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "hi",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "id",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "it",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "ja",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "ko",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "ms",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "nl",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "no",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "pl",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "pt",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "ru",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "sv",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "th",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "tr",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "vi",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-brightness-contrast",
+    language: "zh-TW",
+  },
+  {
     slug: "image-combiner",
     language: "ar",
   },

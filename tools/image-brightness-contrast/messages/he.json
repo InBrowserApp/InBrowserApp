@@ -1,0 +1,19 @@
+{
+  "chooseFile": "בחירת תמונה",
+  "changeFile": "החלפת תמונה",
+  "dropHint": "או גררו לכאן תמונה סטטית",
+  "privacy": "התמונה נשארת בדפדפן הזה.",
+  "example": "ניסיון עם דוגמה",
+  "sampleName": "שקיעה במדבר",
+  "loading": "קוראים תמונה…",
+  "failed": "לא ניתן לפתוח את התמונה. נסו PNG, JPEG או WebP סטטי עד 24 מגה־פיקסל.",
+  "brightness": "בהירות",
+  "contrast": "ניגודיות",
+  "saturation": "רוויה",
+  "original": "מקור",
+  "adjusted": "לאחר התאמה",
+  "reset": "איפוס",
+  "download": "הורדת PNG",
+  "saving": "מכינים PNG…",
+  "saveError": "לא ניתן ליצור PNG. נסו תמונה קטנה יותר."
+}

@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ปรับความสว่างและคอนทราสต์ของภาพ",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "เครื่องมือรวมรูปภาพ",
     slug: "image-combiner",
   },

@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "इमेज की चमक और कंट्रास्ट समायोजक",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "इमेज कंबाइनर",
     slug: "image-combiner",
   },

@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ضبط سطوع الصور وتباينها",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "دمج الصور",
     slug: "image-combiner",
   },

@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ajustar brillo y contraste de imagen",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Combinador de imágenes",
     slug: "image-combiner",
   },

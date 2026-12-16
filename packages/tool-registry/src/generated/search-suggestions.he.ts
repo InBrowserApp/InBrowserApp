@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "התאמת בהירות וניגודיות לתמונה",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "כלי לחיבור תמונות",
     slug: "image-combiner",
   },

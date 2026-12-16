@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en stillbild här",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "sampleName": "Solnedgång i öknen",
+  "loading": "Läser bild …",
+  "failed": "Det gick inte att öppna bilden. Prova en stillbild i PNG, JPEG eller WebP på högst 24 megapixlar.",
+  "brightness": "Ljusstyrka",
+  "contrast": "Kontrast",
+  "saturation": "Mättnad",
+  "original": "Original",
+  "adjusted": "Justerad",
+  "reset": "Återställ",
+  "download": "Ladda ned PNG",
+  "saving": "Förbereder PNG …",
+  "saveError": "Det gick inte att skapa PNG-filen. Prova en mindre bild."
+}

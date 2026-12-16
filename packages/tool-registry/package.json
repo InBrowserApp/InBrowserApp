@@ -389,6 +389,7 @@
     "@tool/iges-to-step-converter": "workspace:*",
     "@tool/iges-viewer": "workspace:*",
     "@tool/image-background-remover": "workspace:*",
+    "@tool/image-brightness-contrast": "workspace:*",
     "@tool/image-combiner": "workspace:*",
     "@tool/image-comparator": "workspace:*",
     "@tool/image-cropper": "workspace:*",

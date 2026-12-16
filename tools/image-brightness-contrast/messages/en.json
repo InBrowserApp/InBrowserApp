@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "dropHint": "or drop a still image here",
+  "privacy": "Your image stays in this browser.",
+  "example": "Try an example",
+  "sampleName": "Desert sunset",
+  "loading": "Reading image…",
+  "failed": "Could not open this image. Try a still PNG, JPEG or WebP up to 24 megapixels.",
+  "brightness": "Brightness",
+  "contrast": "Contrast",
+  "saturation": "Saturation",
+  "original": "Original",
+  "adjusted": "Adjusted",
+  "reset": "Reset",
+  "download": "Download PNG",
+  "saving": "Preparing PNG…",
+  "saveError": "Could not create the PNG. Try a smaller image."
+}

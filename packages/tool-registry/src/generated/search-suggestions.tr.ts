@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görsel Parlaklık ve Kontrast Ayarlayıcı",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Görsel Birleştirici",
     slug: "image-combiner",
   },

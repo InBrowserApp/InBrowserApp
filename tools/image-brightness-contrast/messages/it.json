@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Scegli immagine",
+  "changeFile": "Cambia immagine",
+  "dropHint": "oppure trascina qui un’immagine statica",
+  "privacy": "L’immagine rimane in questo browser.",
+  "example": "Prova un esempio",
+  "sampleName": "Tramonto nel deserto",
+  "loading": "Lettura immagine…",
+  "failed": "Impossibile aprire l’immagine. Prova un PNG, JPEG o WebP statico fino a 24 megapixel.",
+  "brightness": "Luminosità",
+  "contrast": "Contrasto",
+  "saturation": "Saturazione",
+  "original": "Originale",
+  "adjusted": "Modificata",
+  "reset": "Reimposta",
+  "download": "Scarica PNG",
+  "saving": "Preparazione PNG…",
+  "saveError": "Impossibile creare il PNG. Prova un’immagine più piccola."
+}
