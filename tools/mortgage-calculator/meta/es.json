@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de hipoteca",
+  "description": "Calcula la cuota mensual de tu hipoteca según el precio, la entrada, el interés y el plazo. Suma impuestos, seguros y gastos de comunidad al presupuesto."
+}
