@@ -47,10 +47,14 @@ export default function BpmToMsCalculator({
           />
         </div>
         <div className="grid gap-2">
-          <span className="text-sm font-medium text-muted-foreground">
+          <span
+            id={id + "-beat"}
+            className="text-sm font-medium text-muted-foreground"
+          >
             {m.beat}
           </span>
           <output
+            aria-labelledby={id + "-beat"}
             htmlFor={id}
             dir="ltr"
             className="flex min-h-12 flex-wrap items-center gap-1 text-xl font-semibold tabular-nums sm:text-3xl"

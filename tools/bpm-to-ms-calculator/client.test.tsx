@@ -10,6 +10,8 @@ afterEach(() => {
 })
 
 test("derives all durations from the tempo before rounding", () => {
+  expect(timings("120.0000000000000000001", "en")?.[6]?.times[1]).toBe("46.87")
+  expect(timings("1".repeat(65), "en")).toBeNull()
   const rows = timings("120", "en")!
   expect(rows).toHaveLength(7)
   expect(rows[0]?.times).toEqual(["2000", "3000", "1333.33"])
@@ -24,6 +26,9 @@ test("derives all durations from the tempo before rounding", () => {
 
 test("clears stale values for empty or invalid tempos and recovers", () => {
   render(<Calculator lang="en" messages={m} />)
+  expect(screen.getByRole("status", { name: m.beat }).textContent).toContain(
+    "500"
+  )
   const change = (value: string) =>
     fireEvent.change(screen.getByLabelText(m.tempo), { target: { value } })
   change("")
