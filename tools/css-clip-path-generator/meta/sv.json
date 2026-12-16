@@ -1,0 +1,4 @@
+{
+  "name": "CSS clip-path-generator",
+  "description": "Skapa en CSS-clip-path-polygon genom att dra punkter i en direkt förhandsvisning. Börja med en triangel, sexhörning eller pil och kopiera responsiv CSS med procentkoordinater."
+}

@@ -879,6 +879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد CSS Clip-Path",
+    slug: "css-clip-path-generator",
+  },
+  {
+    category: "web",
     name: "مولّد منحنى بيزييه التكعيبي في CSS",
     slug: "css-cubic-bezier-generator",
   },

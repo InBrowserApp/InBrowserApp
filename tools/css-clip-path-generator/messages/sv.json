@@ -1,0 +1,18 @@
+{
+  "preview": "Polygonförhandsvisning",
+  "drag": "Dra en punkt eller ge den fokus och använd piltangenterna.",
+  "shapes": "Startformer",
+  "hexagon": "Sexhörning",
+  "triangle": "Triangel",
+  "diamond": "Romb",
+  "arrow": "Pil",
+  "slant": "Sned form",
+  "star": "Stjärna",
+  "point": "Punkt {n}",
+  "selected": "Vald punkt",
+  "add": "Lägg till punkt",
+  "remove": "Ta bort punkt",
+  "copy": "Kopiera CSS",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

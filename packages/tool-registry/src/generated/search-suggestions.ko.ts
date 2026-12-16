@@ -879,6 +879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS clip-path 생성기",
+    slug: "css-clip-path-generator",
+  },
+  {
+    category: "web",
     name: "CSS cubic-bezier 생성기",
     slug: "css-cubic-bezier-generator",
   },

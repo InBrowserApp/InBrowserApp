@@ -1,0 +1,18 @@
+{
+  "preview": "Anteprima poligono",
+  "drag": "Trascina un punto o selezionalo e usa le frecce.",
+  "shapes": "Forme iniziali",
+  "hexagon": "Esagono",
+  "triangle": "Triangolo",
+  "diamond": "Rombo",
+  "arrow": "Freccia",
+  "slant": "Inclinato",
+  "star": "Stella",
+  "point": "Punto {n}",
+  "selected": "Punto selezionato",
+  "add": "Aggiungi punto",
+  "remove": "Rimuovi punto",
+  "copy": "Copia CSS",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

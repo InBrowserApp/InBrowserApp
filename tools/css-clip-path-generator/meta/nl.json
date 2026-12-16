@@ -1,0 +1,4 @@
+{
+  "name": "CSS clip-pathgenerator",
+  "description": "Maak een CSS-clip-path-polygoon door punten in een live voorbeeld te verslepen. Begin met een driehoek, zeshoek of pijl en kopieer responsieve CSS met procentcoördinaten."
+}

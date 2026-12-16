@@ -879,6 +879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS clip-path ジェネレーター",
+    slug: "css-clip-path-generator",
+  },
+  {
+    category: "web",
     name: "CSS cubic-bezier ジェネレーター",
     slug: "css-cubic-bezier-generator",
   },

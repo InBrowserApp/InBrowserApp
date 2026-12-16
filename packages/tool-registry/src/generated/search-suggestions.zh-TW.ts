@@ -879,6 +879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 裁切路徑產生器",
+    slug: "css-clip-path-generator",
+  },
+  {
+    category: "web",
     name: "CSS 三次貝茲曲線產生器",
     slug: "css-cubic-bezier-generator",
   },

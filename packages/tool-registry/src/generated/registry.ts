@@ -23202,6 +23202,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["css-grid-generator"],
   },
   {
+    slug: "css-clip-path-generator",
+    category: "web",
+    icon: "scissors",
+    tags: [
+      "CSS",
+      "clip-path",
+      "polygon",
+      "clip path maker",
+      "clipping",
+      "shapes",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد CSS Clip-Path",
+        description:
+          "أنشئ مضلع قص CSS بسحب النقاط على معاينة مباشرة. ابدأ بمثلث أو شكل سداسي أو سهم وانسخ CSS متجاوبًا بإحداثيات مئوية.",
+      },
+      de: {
+        name: "CSS-Clip-Path-Generator",
+        description:
+          "Erstelle ein CSS-clip-path-Polygon durch Ziehen von Punkten in einer Live-Vorschau. Beginne mit Dreieck, Sechseck oder Pfeil und kopiere responsives CSS mit Prozentkoordinaten.",
+      },
+      en: {
+        name: "CSS Clip-Path Generator",
+        description:
+          "Create a CSS clip-path polygon by dragging points on a live preview. Start with a triangle, hexagon or arrow and copy responsive CSS with percentage coordinates.",
+      },
+      es: {
+        name: "Generador CSS clip-path",
+        description:
+          "Crea un polígono CSS clip-path arrastrando puntos en una vista previa. Empieza con un triángulo, hexágono o flecha y copia CSS adaptable con coordenadas porcentuales.",
+      },
+      fr: {
+        name: "Générateur CSS clip-path",
+        description:
+          "Créez un polygone CSS clip-path en déplaçant des points sur un aperçu en direct. Partez d’un triangle, d’un hexagone ou d’une flèche et copiez le CSS adaptatif avec des coordonnées en pourcentage.",
+      },
+      he: {
+        name: "מחולל CSS Clip-Path",
+        description:
+          "צרו מצולע clip-path ב־CSS באמצעות גרירת נקודות בתצוגה חיה. התחילו במשולש, משושה או חץ והעתיקו CSS רספונסיבי עם קואורדינטות באחוזים.",
+      },
+      hi: {
+        name: "CSS Clip-Path जनरेटर",
+        description:
+          "लाइव पूर्वावलोकन पर बिंदु खींचकर CSS clip-path बहुभुज बनाएँ। त्रिभुज, षट्भुज या तीर से शुरू करें और प्रतिशत निर्देशांक वाला अनुकूल CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator CSS Clip-Path",
+        description:
+          "Buat poligon clip-path CSS dengan menyeret titik pada pratinjau langsung. Mulai dari segitiga, segi enam, atau panah dan salin CSS responsif dengan koordinat persen.",
+      },
+      it: {
+        name: "Generatore CSS clip-path",
+        description:
+          "Crea un poligono CSS clip-path trascinando i punti su un’anteprima in tempo reale. Parti da triangolo, esagono o freccia e copia CSS adattabile con coordinate percentuali.",
+      },
+      ja: {
+        name: "CSS clip-path ジェネレーター",
+        description:
+          "ライブプレビューの点をドラッグして CSS clip-path の多角形を作成します。三角形、六角形、矢印から始め、パーセント座標のレスポンシブな CSS をコピーできます。",
+      },
+      ko: {
+        name: "CSS clip-path 생성기",
+        description:
+          "실시간 미리보기의 점을 드래그해 CSS clip-path 다각형을 만드세요. 삼각형, 육각형 또는 화살표로 시작하고 백분율 좌표를 사용하는 반응형 CSS를 복사합니다.",
+      },
+      ms: {
+        name: "Penjana CSS Clip-Path",
+        description:
+          "Bina poligon clip-path CSS dengan menyeret titik pada pratonton langsung. Mulakan dengan segi tiga, segi enam atau anak panah dan salin CSS responsif dengan koordinat peratusan.",
+      },
+      nl: {
+        name: "CSS clip-pathgenerator",
+        description:
+          "Maak een CSS-clip-path-polygoon door punten in een live voorbeeld te verslepen. Begin met een driehoek, zeshoek of pijl en kopieer responsieve CSS met procentcoördinaten.",
+      },
+      no: {
+        name: "CSS clip-path-generator",
+        description:
+          "Lag et CSS-clip-path-polygon ved å dra punkter i en direkte forhåndsvisning. Start med en trekant, sekskant eller pil og kopier responsiv CSS med prosentkoordinater.",
+      },
+      pl: {
+        name: "Generator CSS clip-path",
+        description:
+          "Utwórz wielokąt CSS clip-path, przeciągając punkty na podglądzie na żywo. Zacznij od trójkąta, sześciokąta lub strzałki i skopiuj responsywny CSS ze współrzędnymi procentowymi.",
+      },
+      pt: {
+        name: "Gerador CSS clip-path",
+        description:
+          "Crie um polígono CSS clip-path arrastando pontos em uma prévia ao vivo. Comece com triângulo, hexágono ou seta e copie CSS responsivo com coordenadas percentuais.",
+      },
+      ru: {
+        name: "Генератор CSS clip-path",
+        description:
+          "Создайте многоугольник CSS clip-path, перетаскивая точки в живом предпросмотре. Начните с треугольника, шестиугольника или стрелки и скопируйте адаптивный CSS с координатами в процентах.",
+      },
+      sv: {
+        name: "CSS clip-path-generator",
+        description:
+          "Skapa en CSS-clip-path-polygon genom att dra punkter i en direkt förhandsvisning. Börja med en triangel, sexhörning eller pil och kopiera responsiv CSS med procentkoordinater.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS clip-path",
+        description:
+          "สร้างรูปหลายเหลี่ยม CSS clip-path โดยลากจุดบนตัวอย่างสด เริ่มจากสามเหลี่ยม หกเหลี่ยม หรือลูกศร แล้วคัดลอก CSS แบบตอบสนองที่ใช้พิกัดเปอร์เซ็นต์",
+      },
+      tr: {
+        name: "CSS clip-path Oluşturucu",
+        description:
+          "Canlı önizlemede noktaları sürükleyerek CSS clip-path çokgeni oluşturun. Üçgen, altıgen veya okla başlayın ve yüzde koordinatlı uyumlu CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS clip-path",
+        description:
+          "Tạo đa giác clip-path CSS bằng cách kéo các điểm trên bản xem trước. Bắt đầu với tam giác, lục giác hoặc mũi tên rồi sao chép CSS đáp ứng dùng tọa độ phần trăm.",
+      },
+      "zh-CN": {
+        name: "CSS 裁剪路径生成器",
+        description:
+          "在实时预览中拖动顶点，创建 CSS clip-path 多边形。从三角形、六边形或箭头开始，复制使用百分比坐标的响应式 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 裁切路徑產生器",
+        description:
+          "在即時預覽中拖曳頂點，建立 CSS clip-path 多邊形。從三角形、六邊形或箭頭開始，複製使用百分比座標的響應式 CSS。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-border-radius-generator", "css-gradient-generator"],
+  },
+  {
     slug: "css-cubic-bezier-generator",
     category: "web",
     icon: "chart-spline",
@@ -144682,6 +144815,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects", "css-sizing"],
     relatedTools: ["css-grid-generator"],
+  },
+  "css-clip-path-generator": {
+    slug: "css-clip-path-generator",
+    category: "web",
+    icon: "scissors",
+    tags: [
+      "CSS",
+      "clip-path",
+      "polygon",
+      "clip path maker",
+      "clipping",
+      "shapes",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد CSS Clip-Path",
+        description:
+          "أنشئ مضلع قص CSS بسحب النقاط على معاينة مباشرة. ابدأ بمثلث أو شكل سداسي أو سهم وانسخ CSS متجاوبًا بإحداثيات مئوية.",
+      },
+      de: {
+        name: "CSS-Clip-Path-Generator",
+        description:
+          "Erstelle ein CSS-clip-path-Polygon durch Ziehen von Punkten in einer Live-Vorschau. Beginne mit Dreieck, Sechseck oder Pfeil und kopiere responsives CSS mit Prozentkoordinaten.",
+      },
+      en: {
+        name: "CSS Clip-Path Generator",
+        description:
+          "Create a CSS clip-path polygon by dragging points on a live preview. Start with a triangle, hexagon or arrow and copy responsive CSS with percentage coordinates.",
+      },
+      es: {
+        name: "Generador CSS clip-path",
+        description:
+          "Crea un polígono CSS clip-path arrastrando puntos en una vista previa. Empieza con un triángulo, hexágono o flecha y copia CSS adaptable con coordenadas porcentuales.",
+      },
+      fr: {
+        name: "Générateur CSS clip-path",
+        description:
+          "Créez un polygone CSS clip-path en déplaçant des points sur un aperçu en direct. Partez d’un triangle, d’un hexagone ou d’une flèche et copiez le CSS adaptatif avec des coordonnées en pourcentage.",
+      },
+      he: {
+        name: "מחולל CSS Clip-Path",
+        description:
+          "צרו מצולע clip-path ב־CSS באמצעות גרירת נקודות בתצוגה חיה. התחילו במשולש, משושה או חץ והעתיקו CSS רספונסיבי עם קואורדינטות באחוזים.",
+      },
+      hi: {
+        name: "CSS Clip-Path जनरेटर",
+        description:
+          "लाइव पूर्वावलोकन पर बिंदु खींचकर CSS clip-path बहुभुज बनाएँ। त्रिभुज, षट्भुज या तीर से शुरू करें और प्रतिशत निर्देशांक वाला अनुकूल CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator CSS Clip-Path",
+        description:
+          "Buat poligon clip-path CSS dengan menyeret titik pada pratinjau langsung. Mulai dari segitiga, segi enam, atau panah dan salin CSS responsif dengan koordinat persen.",
+      },
+      it: {
+        name: "Generatore CSS clip-path",
+        description:
+          "Crea un poligono CSS clip-path trascinando i punti su un’anteprima in tempo reale. Parti da triangolo, esagono o freccia e copia CSS adattabile con coordinate percentuali.",
+      },
+      ja: {
+        name: "CSS clip-path ジェネレーター",
+        description:
+          "ライブプレビューの点をドラッグして CSS clip-path の多角形を作成します。三角形、六角形、矢印から始め、パーセント座標のレスポンシブな CSS をコピーできます。",
+      },
+      ko: {
+        name: "CSS clip-path 생성기",
+        description:
+          "실시간 미리보기의 점을 드래그해 CSS clip-path 다각형을 만드세요. 삼각형, 육각형 또는 화살표로 시작하고 백분율 좌표를 사용하는 반응형 CSS를 복사합니다.",
+      },
+      ms: {
+        name: "Penjana CSS Clip-Path",
+        description:
+          "Bina poligon clip-path CSS dengan menyeret titik pada pratonton langsung. Mulakan dengan segi tiga, segi enam atau anak panah dan salin CSS responsif dengan koordinat peratusan.",
+      },
+      nl: {
+        name: "CSS clip-pathgenerator",
+        description:
+          "Maak een CSS-clip-path-polygoon door punten in een live voorbeeld te verslepen. Begin met een driehoek, zeshoek of pijl en kopieer responsieve CSS met procentcoördinaten.",
+      },
+      no: {
+        name: "CSS clip-path-generator",
+        description:
+          "Lag et CSS-clip-path-polygon ved å dra punkter i en direkte forhåndsvisning. Start med en trekant, sekskant eller pil og kopier responsiv CSS med prosentkoordinater.",
+      },
+      pl: {
+        name: "Generator CSS clip-path",
+        description:
+          "Utwórz wielokąt CSS clip-path, przeciągając punkty na podglądzie na żywo. Zacznij od trójkąta, sześciokąta lub strzałki i skopiuj responsywny CSS ze współrzędnymi procentowymi.",
+      },
+      pt: {
+        name: "Gerador CSS clip-path",
+        description:
+          "Crie um polígono CSS clip-path arrastando pontos em uma prévia ao vivo. Comece com triângulo, hexágono ou seta e copie CSS responsivo com coordenadas percentuais.",
+      },
+      ru: {
+        name: "Генератор CSS clip-path",
+        description:
+          "Создайте многоугольник CSS clip-path, перетаскивая точки в живом предпросмотре. Начните с треугольника, шестиугольника или стрелки и скопируйте адаптивный CSS с координатами в процентах.",
+      },
+      sv: {
+        name: "CSS clip-path-generator",
+        description:
+          "Skapa en CSS-clip-path-polygon genom att dra punkter i en direkt förhandsvisning. Börja med en triangel, sexhörning eller pil och kopiera responsiv CSS med procentkoordinater.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS clip-path",
+        description:
+          "สร้างรูปหลายเหลี่ยม CSS clip-path โดยลากจุดบนตัวอย่างสด เริ่มจากสามเหลี่ยม หกเหลี่ยม หรือลูกศร แล้วคัดลอก CSS แบบตอบสนองที่ใช้พิกัดเปอร์เซ็นต์",
+      },
+      tr: {
+        name: "CSS clip-path Oluşturucu",
+        description:
+          "Canlı önizlemede noktaları sürükleyerek CSS clip-path çokgeni oluşturun. Üçgen, altıgen veya okla başlayın ve yüzde koordinatlı uyumlu CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS clip-path",
+        description:
+          "Tạo đa giác clip-path CSS bằng cách kéo các điểm trên bản xem trước. Bắt đầu với tam giác, lục giác hoặc mũi tên rồi sao chép CSS đáp ứng dùng tọa độ phần trăm.",
+      },
+      "zh-CN": {
+        name: "CSS 裁剪路径生成器",
+        description:
+          "在实时预览中拖动顶点，创建 CSS clip-path 多边形。从三角形、六边形或箭头开始，复制使用百分比坐标的响应式 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 裁切路徑產生器",
+        description:
+          "在即時預覽中拖曳頂點，建立 CSS clip-path 多邊形。從三角形、六邊形或箭頭開始，複製使用百分比座標的響應式 CSS。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-border-radius-generator", "css-gradient-generator"],
   },
   "css-cubic-bezier-generator": {
     slug: "css-cubic-bezier-generator",

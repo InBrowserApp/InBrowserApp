@@ -182,6 +182,7 @@
     "@tool/css-border-radius-generator": "workspace:*",
     "@tool/css-box-shadow-generator": "workspace:*",
     "@tool/css-clamp-calculator": "workspace:*",
+    "@tool/css-clip-path-generator": "workspace:*",
     "@tool/css-cubic-bezier-generator": "workspace:*",
     "@tool/css-flexbox-generator": "workspace:*",
     "@tool/css-gradient-generator": "workspace:*",

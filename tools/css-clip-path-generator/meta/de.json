@@ -1,0 +1,4 @@
+{
+  "name": "CSS-Clip-Path-Generator",
+  "description": "Erstelle ein CSS-clip-path-Polygon durch Ziehen von Punkten in einer Live-Vorschau. Beginne mit Dreieck, Sechseck oder Pfeil und kopiere responsives CSS mit Prozentkoordinaten."
+}

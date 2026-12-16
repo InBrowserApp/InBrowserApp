@@ -1,0 +1,18 @@
+{
+  "preview": "Polygonvorschau",
+  "drag": "Ziehe einen Punkt oder fokussiere ihn und nutze die Pfeiltasten.",
+  "shapes": "Ausgangsformen",
+  "hexagon": "Sechseck",
+  "triangle": "Dreieck",
+  "diamond": "Raute",
+  "arrow": "Pfeil",
+  "slant": "Schräge",
+  "star": "Stern",
+  "point": "Punkt {n}",
+  "selected": "Ausgewählter Punkt",
+  "add": "Punkt hinzufügen",
+  "remove": "Punkt entfernen",
+  "copy": "CSS kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

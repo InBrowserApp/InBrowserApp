@@ -16102,6 +16102,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-clip-path-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "de",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "en",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "es",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "he",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "id",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "it",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "no",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "th",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-clip-path-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-cubic-bezier-generator",
     language: "ar",
   },
