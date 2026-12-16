@@ -53,10 +53,11 @@ export function calculate(input: Input, lang: string): Answer {
     )
   }
   if (a && b) return triangle(a, b, D.hypot(a, b))
+  const hypotenuse = c!
   const leg = a ?? b!
-  if (c!.lte(leg)) return { error: "longest", field: "c" }
-  const other = c!.minus(leg).times(c!.plus(leg)).sqrt()
-  return triangle(a ?? other, b ?? other, c!)
+  if (hypotenuse.lte(leg)) return { error: "longest", field: "c" }
+  const other = hypotenuse.minus(leg).times(hypotenuse.plus(leg)).sqrt()
+  return triangle(a ?? other, b ?? other, hypotenuse)
 }
 
 function triangle(

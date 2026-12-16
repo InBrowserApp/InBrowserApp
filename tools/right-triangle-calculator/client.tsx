@@ -25,19 +25,22 @@ export default function RightTriangleCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const blank = fields.every((k) => !input[k].trim())
-  const answer = calculate(input, lang)
-  const error = answer.error
-  const result = answer.result
-  const format = new Intl.NumberFormat(lang, {
+  const { error, field, result } = calculate(input, lang)
+  const options = {
     maximumSignificantDigits: 12,
     useGrouping: false,
+  }
+  const format = new Intl.NumberFormat(lang, options)
+  const scientific = new Intl.NumberFormat(lang, {
+    ...options,
+    notation: "scientific",
   })
   const rows = outputs.map((k) => {
     const angle = k === "alpha" || k === "beta"
     const n = result?.[k].toSignificantDigits(12)
     const value = n
       ? (angle && n.eq(90) ? "< " : "") +
-        format.format(n.toNumber()) +
+        (n.e < -6 || n.e >= 15 ? scientific : format).format(n.toNumber()) +
         (angle ? "°" : "")
       : "—"
     return { label: m[k], value }
@@ -114,7 +117,6 @@ export default function RightTriangleCalculator({
         </svg>
         <div className="grid grid-cols-2 gap-3">
           {fields.map((k) => {
-            const invalid = answer.field === k
             return (
               <div
                 className={
@@ -124,7 +126,10 @@ export default function RightTriangleCalculator({
                 }
                 key={k}
               >
-                <Label htmlFor={id + k}>{m[k]}</Label>
+                <Label htmlFor={id + k}>
+                  {m[k]}
+                  {(k === "alpha" || k === "beta") && " (°)"}
+                </Label>
                 <Input
                   id={id + k}
                   ref={k === "a" ? first : undefined}
@@ -134,7 +139,7 @@ export default function RightTriangleCalculator({
                   autoComplete="off"
                   value={input[k]}
                   placeholder="—"
-                  aria-invalid={invalid}
+                  aria-invalid={field === k}
                   aria-describedby={error ? id + "error" : id + "hint"}
                   onChange={(e) =>
                     setInput({ ...input, [k]: e.currentTarget.value })
