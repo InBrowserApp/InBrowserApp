@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya buraya sabit bir görsel bırakın",
+  "privacy": "Görseliniz bu tarayıcıda kalır.",
+  "loading": "Görsel okunuyor…",
+  "failed": "Görsel okunamadı. Sabit bir PNG, JPEG veya WebP dosyası deneyin.",
+  "angle": "Açı",
+  "vertex": "Köşe O",
+  "first": "Nokta A",
+  "second": "Nokta B",
+  "hint": "Noktaları sürükleyin veya birini seçip yerleştirmek için görsele dokunun.",
+  "overlap": "Açıyı ölçmek için A ve B’yi köşeden uzaklaştırın.",
+  "reset": "Noktaları sıfırla",
+  "remove": "Görseli kaldır",
+  "copy": "Açıyı kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "save": "PNG kaydet",
+  "saveFailed": "PNG kaydedilemedi."
+}

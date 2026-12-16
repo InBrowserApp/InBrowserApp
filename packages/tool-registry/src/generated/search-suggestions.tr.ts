@@ -2933,6 +2933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "image",
+    name: "Çevrimiçi İletki",
+    slug: "online-protractor",
+  },
+  {
     category: "device",
     name: "Çevrimiçi Cetvel",
     slug: "online-ruler",

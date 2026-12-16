@@ -53914,6 +53914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-protractor",
+    language: "ar",
+  },
+  {
+    slug: "online-protractor",
+    language: "de",
+  },
+  {
+    slug: "online-protractor",
+    language: "en",
+  },
+  {
+    slug: "online-protractor",
+    language: "es",
+  },
+  {
+    slug: "online-protractor",
+    language: "fr",
+  },
+  {
+    slug: "online-protractor",
+    language: "he",
+  },
+  {
+    slug: "online-protractor",
+    language: "hi",
+  },
+  {
+    slug: "online-protractor",
+    language: "id",
+  },
+  {
+    slug: "online-protractor",
+    language: "it",
+  },
+  {
+    slug: "online-protractor",
+    language: "ja",
+  },
+  {
+    slug: "online-protractor",
+    language: "ko",
+  },
+  {
+    slug: "online-protractor",
+    language: "ms",
+  },
+  {
+    slug: "online-protractor",
+    language: "nl",
+  },
+  {
+    slug: "online-protractor",
+    language: "no",
+  },
+  {
+    slug: "online-protractor",
+    language: "pl",
+  },
+  {
+    slug: "online-protractor",
+    language: "pt",
+  },
+  {
+    slug: "online-protractor",
+    language: "ru",
+  },
+  {
+    slug: "online-protractor",
+    language: "sv",
+  },
+  {
+    slug: "online-protractor",
+    language: "th",
+  },
+  {
+    slug: "online-protractor",
+    language: "tr",
+  },
+  {
+    slug: "online-protractor",
+    language: "vi",
+  },
+  {
+    slug: "online-protractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-protractor",
+    language: "zh-TW",
+  },
+  {
     slug: "online-ruler",
     language: "ar",
   },

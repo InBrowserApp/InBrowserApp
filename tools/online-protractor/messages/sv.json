@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en stillbild här",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "loading": "Läser bild …",
+  "failed": "Det gick inte att läsa bilden. Prova en stillbild i PNG, JPEG eller WebP.",
+  "angle": "Vinkel",
+  "vertex": "Hörn O",
+  "first": "Punkt A",
+  "second": "Punkt B",
+  "hint": "Dra punkterna eller välj en och tryck på bilden för att placera den.",
+  "overlap": "Flytta A och B från hörnet för att mäta vinkeln.",
+  "reset": "Återställ punkter",
+  "remove": "Ta bort bild",
+  "copy": "Kopiera vinkel",
+  "copied": "Kopierat",
+  "copyFailed": "Kopiering misslyckades",
+  "save": "Spara PNG",
+  "saveFailed": "Det gick inte att spara PNG-filen."
+}

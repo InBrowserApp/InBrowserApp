@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "dropHint": "or drop a still image here",
+  "privacy": "Your image stays in this browser.",
+  "loading": "Reading image…",
+  "failed": "Could not read this image. Try a still PNG, JPEG or WebP file.",
+  "angle": "Angle",
+  "vertex": "Vertex O",
+  "first": "Point A",
+  "second": "Point B",
+  "hint": "Drag the points or select one and tap the image to place it.",
+  "overlap": "Move A and B away from the vertex to measure the angle.",
+  "reset": "Reset points",
+  "remove": "Remove image",
+  "copy": "Copy angle",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "save": "Save PNG",
+  "saveFailed": "Could not save the PNG."
+}

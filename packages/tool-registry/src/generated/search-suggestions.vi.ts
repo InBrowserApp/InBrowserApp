@@ -2933,6 +2933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "image",
+    name: "Thước đo góc trực tuyến",
+    slug: "online-protractor",
+  },
+  {
     category: "device",
     name: "Thước kẻ trực tuyến",
     slug: "online-ruler",

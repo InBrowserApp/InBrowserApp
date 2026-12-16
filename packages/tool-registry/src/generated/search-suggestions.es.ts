@@ -2933,6 +2933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "image",
+    name: "Transportador de ángulos online",
+    slug: "online-protractor",
+  },
+  {
     category: "device",
     name: "Regla online",
     slug: "online-ruler",

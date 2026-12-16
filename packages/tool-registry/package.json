@@ -593,6 +593,7 @@
     "@tool/online-clock": "workspace:*",
     "@tool/online-notepad": "workspace:*",
     "@tool/online-piano": "workspace:*",
+    "@tool/online-protractor": "workspace:*",
     "@tool/online-ruler": "workspace:*",
     "@tool/online-teleprompter": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",

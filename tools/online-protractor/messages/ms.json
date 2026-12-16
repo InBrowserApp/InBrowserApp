@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau lepaskan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "loading": "Membaca imej…",
+  "failed": "Imej tidak dapat dibaca. Cuba fail PNG, JPEG atau WebP pegun.",
+  "angle": "Sudut",
+  "vertex": "Bucu O",
+  "first": "Titik A",
+  "second": "Titik B",
+  "hint": "Seret titik atau pilih satu dan ketik imej untuk meletakkannya.",
+  "overlap": "Jauhkan A dan B daripada bucu untuk mengukur sudut.",
+  "reset": "Set semula titik",
+  "remove": "Buang imej",
+  "copy": "Salin sudut",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "save": "Simpan PNG",
+  "saveFailed": "PNG tidak dapat disimpan."
+}

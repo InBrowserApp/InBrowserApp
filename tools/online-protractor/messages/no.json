@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et stillbilde her",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "loading": "Leser bilde …",
+  "failed": "Kunne ikke lese bildet. Prøv et stillbilde i PNG, JPEG eller WebP.",
+  "angle": "Vinkel",
+  "vertex": "Toppunkt O",
+  "first": "Punkt A",
+  "second": "Punkt B",
+  "hint": "Dra punktene, eller velg ett og trykk på bildet for å plassere det.",
+  "overlap": "Flytt A og B bort fra toppunktet for å måle vinkelen.",
+  "reset": "Tilbakestill punkter",
+  "remove": "Fjern bilde",
+  "copy": "Kopier vinkel",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "save": "Lagre PNG",
+  "saveFailed": "Kunne ikke lagre PNG-filen."
+}

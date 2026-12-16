@@ -1,0 +1,21 @@
+{
+  "chooseFile": "이미지 선택",
+  "changeFile": "이미지 변경",
+  "dropHint": "또는 정지 이미지를 여기에 놓기",
+  "privacy": "이미지는 이 브라우저에 남습니다.",
+  "loading": "이미지 읽는 중…",
+  "failed": "이미지를 읽지 못했습니다. 정지 PNG, JPEG 또는 WebP 파일을 사용하세요.",
+  "angle": "각도",
+  "vertex": "꼭짓점 O",
+  "first": "점 A",
+  "second": "점 B",
+  "hint": "점을 드래그하거나 점을 선택한 뒤 이미지를 눌러 배치하세요.",
+  "overlap": "각도를 측정하려면 A와 B를 꼭짓점에서 멀리 옮기세요.",
+  "reset": "점 초기화",
+  "remove": "이미지 제거",
+  "copy": "각도 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "save": "PNG 저장",
+  "saveFailed": "PNG를 저장하지 못했습니다."
+}
