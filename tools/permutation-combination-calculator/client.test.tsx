@@ -49,6 +49,8 @@ test("recovers from impossible choices, empty and invalid fields", () => {
   expect(output()).toEqual(["4", "8"])
   edit(m.n, "0")
   expect(screen.getByText(m.empty)).toBeTruthy()
+  expect(screen.getByLabelText(m.n).getAttribute("aria-invalid")).toBe("true")
+  expect(screen.getByLabelText(m.r).getAttribute("aria-invalid")).toBe("false")
   edit(m.r, "0")
   expect(output()).toEqual(["1", "1"])
   edit(m.n, "")

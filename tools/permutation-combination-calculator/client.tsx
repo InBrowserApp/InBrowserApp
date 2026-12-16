@@ -27,15 +27,15 @@ export default function PermutationCombinationCalculator({
   const r = parseCount(values.r)
   const invalid = Number.isNaN(n) || Number.isNaN(r)
   const complete = n !== null && r !== null && !invalid
+  const empty = complete && n === 0 && r > 0
+  const tooMany = complete && !repeat && r > n && !empty
   const error = invalid
     ? m.invalid
-    : complete && r > n
-      ? n === 0
-        ? m.empty
-        : !repeat
-          ? m.tooMany
-          : null
-      : null
+    : empty
+      ? m.empty
+      : tooMany
+        ? m.tooMany
+        : null
   const counts = complete && !error ? selections(n, r, repeat) : null
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
@@ -60,7 +60,7 @@ export default function PermutationCombinationCalculator({
                 }
                 aria-invalid={
                   Number.isNaN(key === "n" ? n : r) ||
-                  (!invalid && !!error && key === "r")
+                  (key === "n" ? empty : tooMany)
                 }
                 aria-describedby={id + "hint"}
               />
@@ -94,12 +94,12 @@ export default function PermutationCombinationCalculator({
               n<sup>r</sup>
             </span>
           ) : (
-            "n! / (n − r)!"
+            "nPr = n! / (n − r)!"
           )
         ) : repeat ? (
           "C(n + r − 1, r)"
         ) : (
-          "n! / (r! × (n − r)!)"
+          "nCr = n! / (r! × (n − r)!)"
         )
         return (
           <div
@@ -124,6 +124,7 @@ export default function PermutationCombinationCalculator({
               {ordered ? m.ordered : m.unordered}
             </p>
             <output
+              key={long ? value : "short"}
               aria-live={long ? "off" : "polite"}
               aria-labelledby={id + key}
               className={
@@ -135,10 +136,7 @@ export default function PermutationCombinationCalculator({
               <bdi dir="ltr">{value || "—"}</bdi>
             </output>
             <p className="text-sm text-muted-foreground">
-              <bdi dir="ltr">
-                {!repeat && (ordered ? "nPr = " : "nCr = ")}
-                {formula}
-              </bdi>
+              <bdi dir="ltr">{counts && r === 0 ? "r = 0 → 1" : formula}</bdi>
             </p>
           </div>
         )
