@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Upah per Jam ke Gaji",
+    slug: "hourly-to-salary-calculator",
+  },
+  {
     category: "web",
     name: "Pemeriksa Hreflang",
     slug: "hreflang-checker",

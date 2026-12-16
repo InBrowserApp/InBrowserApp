@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Upah Sejam ke Gaji",
+    slug: "hourly-to-salary-calculator",
+  },
+  {
     category: "web",
     name: "Penyemak hreflang",
     slug: "hreflang-checker",

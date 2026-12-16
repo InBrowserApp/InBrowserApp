@@ -46379,6 +46379,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sha256-hash-text-or-file", "jwt-signer"],
   },
   {
+    slug: "hourly-to-salary-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "hourly to salary",
+      "salary to hourly",
+      "wage",
+      "gross pay",
+      "annual income",
+      "biweekly",
+      "semimonthly",
+      "paycheck",
+      "part time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأجر بالساعة والراتب",
+        description:
+          "حوّل الأجر بالساعة إلى راتب سنوي أو العكس. قارن الأجر الإجمالي الأسبوعي وكل أسبوعين ومرتين شهريًا والشهري وفق جدول عملك.",
+      },
+      de: {
+        name: "Stundenlohn-Gehaltsrechner",
+        description:
+          "Rechne Stundenlohn in Jahresgehalt oder Gehalt in Stundenlohn um. Vergleiche Bruttobeträge pro Woche, zwei Wochen, Halbmonat und Monat für deine Arbeitszeit.",
+      },
+      en: {
+        name: "Hourly to Salary Calculator",
+        description:
+          "Convert hourly pay to annual salary or salary to hourly pay. Compare weekly, biweekly, twice-monthly and monthly gross pay for your work schedule.",
+      },
+      es: {
+        name: "Calculadora de salario por hora",
+        description:
+          "Convierte el salario por hora a salario anual o viceversa. Compara la remuneración bruta semanal, cada dos semanas, dos veces al mes y mensual según tu jornada.",
+      },
+      fr: {
+        name: "Calculateur de salaire horaire",
+        description:
+          "Convertissez un salaire horaire en salaire annuel ou inversement. Comparez la rémunération brute hebdomadaire, toutes les deux semaines, deux fois par mois et mensuelle selon votre horaire.",
+      },
+      he: {
+        name: "מחשבון שכר שעתי לשנתי",
+        description:
+          "המירו שכר שעתי לשנתי או להפך. השוו שכר ברוטו שבועי, דו־שבועי, פעמיים בחודש וחודשי לפי לוח העבודה.",
+      },
+      hi: {
+        name: "घंटे से वार्षिक वेतन कैलकुलेटर",
+        description:
+          "प्रति घंटा वेतन को वार्षिक वेतन या इसका उल्टा बदलें। अपने कार्य समय के अनुसार साप्ताहिक, हर दो सप्ताह, महीने में दो बार और मासिक सकल वेतन की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Upah per Jam ke Gaji",
+        description:
+          "Konversi upah per jam ke gaji tahunan atau sebaliknya. Bandingkan gaji kotor mingguan, setiap dua minggu, dua kali sebulan, dan bulanan sesuai jadwal kerja.",
+      },
+      it: {
+        name: "Calcolatore da paga oraria a stipendio",
+        description:
+          "Converti la paga oraria in stipendio annuo o viceversa. Confronta la retribuzione lorda settimanale, ogni due settimane, due volte al mese e mensile in base al tuo orario.",
+      },
+      ja: {
+        name: "時給・年収換算ツール",
+        description:
+          "時給と年収を相互に換算します。勤務時間に応じて、週給、隔週給、月2回払い、月給の税引前金額を比較できます。",
+      },
+      ko: {
+        name: "시급 연봉 환산 계산기",
+        description:
+          "시급과 연봉을 서로 환산하세요. 근무 일정에 따른 세전 주급, 2주급, 월 2회 급여와 월급을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Upah Sejam ke Gaji",
+        description:
+          "Tukar upah sejam kepada gaji tahunan atau sebaliknya. Bandingkan gaji kasar mingguan, setiap dua minggu, dua kali sebulan dan bulanan mengikut jadual kerja.",
+      },
+      nl: {
+        name: "Uurloon naar jaarsalaris berekenen",
+        description:
+          "Reken uurloon om naar jaarsalaris of salaris naar uurloon. Vergelijk bruto bedragen per week, twee weken, halve maand en maand voor jouw werkrooster.",
+      },
+      no: {
+        name: "Timelønn til årslønn",
+        description:
+          "Regn om timelønn til årslønn eller lønn til timelønn. Sammenlign bruttolønn per uke, annenhver uke, to ganger i måneden og per måned for arbeidstiden din.",
+      },
+      pl: {
+        name: "Kalkulator stawki godzinowej i pensji",
+        description:
+          "Przelicz stawkę godzinową na roczną pensję lub pensję na stawkę godzinową. Porównaj wynagrodzenie brutto za tydzień, dwa tygodnie, pół miesiąca i miesiąc.",
+      },
+      pt: {
+        name: "Calculadora de salário por hora",
+        description:
+          "Converta o valor por hora em salário anual ou vice-versa. Compare a remuneração bruta semanal, a cada duas semanas, duas vezes por mês e mensal conforme sua jornada.",
+      },
+      ru: {
+        name: "Калькулятор почасовой и годовой зарплаты",
+        description:
+          "Переводите почасовую оплату в годовую зарплату и обратно. Сравнивайте оплату до вычетов за неделю, две недели, половину месяца и месяц.",
+      },
+      sv: {
+        name: "Timlön till årslön",
+        description:
+          "Räkna om timlön till årslön eller lön till timlön. Jämför bruttolön per vecka, varannan vecka, två gånger i månaden och per månad för ditt schema.",
+      },
+      th: {
+        name: "เครื่องคำนวณแปลงค่าจ้างรายชั่วโมงเป็นรายปี",
+        description:
+          "แปลงค่าจ้างรายชั่วโมงเป็นรายปีหรือกลับกัน เปรียบเทียบค่าจ้างก่อนหักรายสัปดาห์ ทุกสองสัปดาห์ เดือนละสองครั้ง และรายเดือนตามเวลาทำงาน",
+      },
+      tr: {
+        name: "Saatlik Ücretten Maaşa Hesaplayıcı",
+        description:
+          "Saatlik ücreti yıllık maaşa veya maaşı saatlik ücrete dönüştürün. Çalışma düzeninize göre haftalık, iki haftalık, ayda iki kez ve aylık brüt ödemeleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính quy đổi lương giờ và lương năm",
+        description:
+          "Quy đổi lương giờ sang lương năm hoặc ngược lại. So sánh lương gộp hàng tuần, hai tuần một lần, hai lần mỗi tháng và hàng tháng theo lịch làm việc.",
+      },
+      "zh-CN": {
+        name: "时薪与年薪换算器",
+        description:
+          "输入时薪、月薪或年薪，按带薪工时换算税前收入，比较每两周发薪和每月发薪两次的单次金额。",
+      },
+      "zh-TW": {
+        name: "時薪與年薪換算器",
+        description:
+          "在時薪和年薪之間換算，依工作安排比較稅前週薪、每兩週薪資、每月兩次薪資和月薪。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "percentage-change-calculator",
+      "savings-goal-calculator",
+    ],
+  },
+  {
     slug: "hreflang-checker",
     category: "web",
     icon: "languages",
@@ -165817,6 +165955,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["message-authentication"],
     relatedTools: ["sha256-hash-text-or-file", "jwt-signer"],
+  },
+  "hourly-to-salary-calculator": {
+    slug: "hourly-to-salary-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "hourly to salary",
+      "salary to hourly",
+      "wage",
+      "gross pay",
+      "annual income",
+      "biweekly",
+      "semimonthly",
+      "paycheck",
+      "part time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأجر بالساعة والراتب",
+        description:
+          "حوّل الأجر بالساعة إلى راتب سنوي أو العكس. قارن الأجر الإجمالي الأسبوعي وكل أسبوعين ومرتين شهريًا والشهري وفق جدول عملك.",
+      },
+      de: {
+        name: "Stundenlohn-Gehaltsrechner",
+        description:
+          "Rechne Stundenlohn in Jahresgehalt oder Gehalt in Stundenlohn um. Vergleiche Bruttobeträge pro Woche, zwei Wochen, Halbmonat und Monat für deine Arbeitszeit.",
+      },
+      en: {
+        name: "Hourly to Salary Calculator",
+        description:
+          "Convert hourly pay to annual salary or salary to hourly pay. Compare weekly, biweekly, twice-monthly and monthly gross pay for your work schedule.",
+      },
+      es: {
+        name: "Calculadora de salario por hora",
+        description:
+          "Convierte el salario por hora a salario anual o viceversa. Compara la remuneración bruta semanal, cada dos semanas, dos veces al mes y mensual según tu jornada.",
+      },
+      fr: {
+        name: "Calculateur de salaire horaire",
+        description:
+          "Convertissez un salaire horaire en salaire annuel ou inversement. Comparez la rémunération brute hebdomadaire, toutes les deux semaines, deux fois par mois et mensuelle selon votre horaire.",
+      },
+      he: {
+        name: "מחשבון שכר שעתי לשנתי",
+        description:
+          "המירו שכר שעתי לשנתי או להפך. השוו שכר ברוטו שבועי, דו־שבועי, פעמיים בחודש וחודשי לפי לוח העבודה.",
+      },
+      hi: {
+        name: "घंटे से वार्षिक वेतन कैलकुलेटर",
+        description:
+          "प्रति घंटा वेतन को वार्षिक वेतन या इसका उल्टा बदलें। अपने कार्य समय के अनुसार साप्ताहिक, हर दो सप्ताह, महीने में दो बार और मासिक सकल वेतन की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Upah per Jam ke Gaji",
+        description:
+          "Konversi upah per jam ke gaji tahunan atau sebaliknya. Bandingkan gaji kotor mingguan, setiap dua minggu, dua kali sebulan, dan bulanan sesuai jadwal kerja.",
+      },
+      it: {
+        name: "Calcolatore da paga oraria a stipendio",
+        description:
+          "Converti la paga oraria in stipendio annuo o viceversa. Confronta la retribuzione lorda settimanale, ogni due settimane, due volte al mese e mensile in base al tuo orario.",
+      },
+      ja: {
+        name: "時給・年収換算ツール",
+        description:
+          "時給と年収を相互に換算します。勤務時間に応じて、週給、隔週給、月2回払い、月給の税引前金額を比較できます。",
+      },
+      ko: {
+        name: "시급 연봉 환산 계산기",
+        description:
+          "시급과 연봉을 서로 환산하세요. 근무 일정에 따른 세전 주급, 2주급, 월 2회 급여와 월급을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Upah Sejam ke Gaji",
+        description:
+          "Tukar upah sejam kepada gaji tahunan atau sebaliknya. Bandingkan gaji kasar mingguan, setiap dua minggu, dua kali sebulan dan bulanan mengikut jadual kerja.",
+      },
+      nl: {
+        name: "Uurloon naar jaarsalaris berekenen",
+        description:
+          "Reken uurloon om naar jaarsalaris of salaris naar uurloon. Vergelijk bruto bedragen per week, twee weken, halve maand en maand voor jouw werkrooster.",
+      },
+      no: {
+        name: "Timelønn til årslønn",
+        description:
+          "Regn om timelønn til årslønn eller lønn til timelønn. Sammenlign bruttolønn per uke, annenhver uke, to ganger i måneden og per måned for arbeidstiden din.",
+      },
+      pl: {
+        name: "Kalkulator stawki godzinowej i pensji",
+        description:
+          "Przelicz stawkę godzinową na roczną pensję lub pensję na stawkę godzinową. Porównaj wynagrodzenie brutto za tydzień, dwa tygodnie, pół miesiąca i miesiąc.",
+      },
+      pt: {
+        name: "Calculadora de salário por hora",
+        description:
+          "Converta o valor por hora em salário anual ou vice-versa. Compare a remuneração bruta semanal, a cada duas semanas, duas vezes por mês e mensal conforme sua jornada.",
+      },
+      ru: {
+        name: "Калькулятор почасовой и годовой зарплаты",
+        description:
+          "Переводите почасовую оплату в годовую зарплату и обратно. Сравнивайте оплату до вычетов за неделю, две недели, половину месяца и месяц.",
+      },
+      sv: {
+        name: "Timlön till årslön",
+        description:
+          "Räkna om timlön till årslön eller lön till timlön. Jämför bruttolön per vecka, varannan vecka, två gånger i månaden och per månad för ditt schema.",
+      },
+      th: {
+        name: "เครื่องคำนวณแปลงค่าจ้างรายชั่วโมงเป็นรายปี",
+        description:
+          "แปลงค่าจ้างรายชั่วโมงเป็นรายปีหรือกลับกัน เปรียบเทียบค่าจ้างก่อนหักรายสัปดาห์ ทุกสองสัปดาห์ เดือนละสองครั้ง และรายเดือนตามเวลาทำงาน",
+      },
+      tr: {
+        name: "Saatlik Ücretten Maaşa Hesaplayıcı",
+        description:
+          "Saatlik ücreti yıllık maaşa veya maaşı saatlik ücrete dönüştürün. Çalışma düzeninize göre haftalık, iki haftalık, ayda iki kez ve aylık brüt ödemeleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính quy đổi lương giờ và lương năm",
+        description:
+          "Quy đổi lương giờ sang lương năm hoặc ngược lại. So sánh lương gộp hàng tuần, hai tuần một lần, hai lần mỗi tháng và hàng tháng theo lịch làm việc.",
+      },
+      "zh-CN": {
+        name: "时薪与年薪换算器",
+        description:
+          "输入时薪、月薪或年薪，按带薪工时换算税前收入，比较每两周发薪和每月发薪两次的单次金额。",
+      },
+      "zh-TW": {
+        name: "時薪與年薪換算器",
+        description:
+          "在時薪和年薪之間換算，依工作安排比較稅前週薪、每兩週薪資、每月兩次薪資和月薪。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "percentage-change-calculator",
+      "savings-goal-calculator",
+    ],
   },
   "hreflang-checker": {
     slug: "hreflang-checker",

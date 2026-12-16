@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "Máy tính quy đổi lương giờ và lương năm",
+    slug: "hourly-to-salary-calculator",
+  },
+  {
     category: "web",
     name: "Công cụ kiểm tra hreflang",
     slug: "hreflang-checker",

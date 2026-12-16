@@ -33,6 +33,7 @@ export {
   Building2,
   CalendarClock,
   CalendarDays,
+  Banknote,
   Calculator,
   Camera,
   Car,

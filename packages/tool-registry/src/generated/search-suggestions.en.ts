@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "Hourly to Salary Calculator",
+    slug: "hourly-to-salary-calculator",
+  },
+  {
     category: "web",
     name: "Hreflang Checker",
     slug: "hreflang-checker",
