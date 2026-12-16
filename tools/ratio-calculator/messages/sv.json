@@ -1,0 +1,15 @@
+{
+  "first": "Första förhållandet",
+  "second": "Andra förhållandet",
+  "hint": "Ange ett par för att förenkla. Fyll i tre värden för att hitta det fjärde eller alla fyra för att jämföra.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "invalid": "Använd positiva tal som 3, 0,5 eller 1/2, högst 80 tecken vardera.",
+  "simplified": "Förenklat förhållande",
+  "missing": "Saknat värde",
+  "equal": "Förhållandena är lika",
+  "unequal": "Förhållandena skiljer sig",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

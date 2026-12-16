@@ -91433,6 +91433,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
   {
+    slug: "ratio-calculator",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "simplify ratios",
+      "equivalent ratios",
+      "proportion calculator",
+      "solve for x",
+      "cross multiplication",
+      "missing value",
+      "recipe scaling",
+      "ratio simplifier",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة النسبة",
+        description:
+          "بسّط نسبة أو أوجد قيمة مجهولة في تناسب أو تحقق من تساوي نسبتين. أدخل أعدادًا صحيحة أو عشرية أو كسورًا لنتيجة دقيقة.",
+      },
+      de: {
+        name: "Verhältnisrechner",
+        description:
+          "Kürze ein Verhältnis, berechne einen fehlenden Wert in einer Verhältnisgleichung oder vergleiche zwei Verhältnisse. Gib ganze Zahlen, Dezimalzahlen oder Brüche für ein exaktes Ergebnis ein.",
+      },
+      en: {
+        name: "Ratio Calculator",
+        description:
+          "Simplify a ratio, solve for a missing value in a proportion, or check if two ratios are equal. Enter whole numbers, decimals or fractions for an exact result.",
+      },
+      es: {
+        name: "Calculadora de razones",
+        description:
+          "Simplifica una razón, encuentra un valor desconocido en una proporción o comprueba si dos razones son iguales. Introduce enteros, decimales o fracciones para obtener un resultado exacto.",
+      },
+      fr: {
+        name: "Calculateur de rapports",
+        description:
+          "Simplifiez un rapport, trouvez une valeur manquante dans une proportion ou vérifiez l’égalité de deux rapports. Saisissez des entiers, décimaux ou fractions pour un résultat exact.",
+      },
+      he: {
+        name: "מחשבון יחס",
+        description:
+          "צמצמו יחס, מצאו ערך חסר בפרופורציה או בדקו אם שני יחסים שווים. הזינו מספרים שלמים, עשרוניים או שברים לתוצאה מדויקת.",
+      },
+      hi: {
+        name: "अनुपात कैलकुलेटर",
+        description:
+          "अनुपात सरल करें, समानुपात में अज्ञात मान निकालें या दो अनुपातों की बराबरी जाँचें। सटीक परिणाम के लिए पूर्ण संख्या, दशमलव या भिन्न दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio",
+        description:
+          "Sederhanakan rasio, cari nilai yang hilang dalam proporsi, atau periksa kesamaan dua rasio. Masukkan bilangan bulat, desimal, atau pecahan untuk hasil tepat.",
+      },
+      it: {
+        name: "Calcolatore di rapporti",
+        description:
+          "Semplifica un rapporto, trova un valore mancante in una proporzione o verifica se due rapporti sono uguali. Inserisci interi, decimali o frazioni per un risultato esatto.",
+      },
+      ja: {
+        name: "比の計算機",
+        description:
+          "比を簡単にし、比例式の未知数を求めたり、2つの比が等しいか確認したりできます。整数、小数、分数を入力して正確な結果を得られます。",
+      },
+      ko: {
+        name: "비율 계산기",
+        description:
+          "비를 간단히 하거나 비례식의 미지수를 구하고 두 비가 같은지 확인하세요. 정수, 소수 또는 분수를 입력해 정확한 결과를 얻습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah",
+        description:
+          "Permudahkan nisbah, cari nilai yang hilang dalam perkadaran atau semak kesamaan dua nisbah. Masukkan nombor bulat, perpuluhan atau pecahan untuk hasil tepat.",
+      },
+      nl: {
+        name: "Verhouding berekenen",
+        description:
+          "Vereenvoudig een verhouding, bereken een ontbrekende waarde in een evenredigheid of vergelijk twee verhoudingen. Voer gehele getallen, decimalen of breuken in voor een exact resultaat.",
+      },
+      no: {
+        name: "Forholdskalkulator",
+        description:
+          "Forkort et forhold, finn en manglende verdi i en proporsjon eller sjekk om to forhold er like. Skriv inn heltall, desimaltall eller brøker for et eksakt resultat.",
+      },
+      pl: {
+        name: "Kalkulator proporcji",
+        description:
+          "Uprość stosunek, oblicz brakującą wartość w proporcji lub sprawdź równość dwóch stosunków. Wpisz liczby całkowite, dziesiętne lub ułamki, aby uzyskać dokładny wynik.",
+      },
+      pt: {
+        name: "Calculadora de razões",
+        description:
+          "Simplifique uma razão, encontre um valor desconhecido em uma proporção ou verifique se duas razões são iguais. Digite inteiros, decimais ou frações para obter um resultado exato.",
+      },
+      ru: {
+        name: "Калькулятор отношений",
+        description:
+          "Упростите отношение, найдите неизвестное значение в пропорции или проверьте равенство двух отношений. Вводите целые, десятичные числа или дроби для точного результата.",
+      },
+      sv: {
+        name: "Förhållandekalkylator",
+        description:
+          "Förenkla ett förhållande, beräkna ett saknat värde i en proportion eller kontrollera om två förhållanden är lika. Ange heltal, decimaltal eller bråk för ett exakt resultat.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วน",
+        description:
+          "ลดรูปอัตราส่วน หาค่าที่หายไปในสัดส่วน หรือตรวจสอบว่าอัตราส่วนสองค่าเท่ากันหรือไม่ ป้อนจำนวนเต็ม ทศนิยม หรือเศษส่วนเพื่อผลลัพธ์ที่แน่นอน",
+      },
+      tr: {
+        name: "Oran Hesaplayıcı",
+        description:
+          "Bir oranı sadeleştirin, orantıda eksik değeri bulun veya iki oranın eşit olup olmadığını kontrol edin. Tam, ondalık veya kesirli sayılarla kesin sonuç alın.",
+      },
+      vi: {
+        name: "Máy tính tỷ số",
+        description:
+          "Rút gọn tỷ số, tìm giá trị chưa biết trong tỷ lệ thức hoặc kiểm tra hai tỷ số bằng nhau. Nhập số nguyên, thập phân hoặc phân số để nhận kết quả chính xác.",
+      },
+      "zh-CN": {
+        name: "比与比例计算器",
+        description:
+          "化简比、解比例，或检查两个比是否相等。支持正整数、小数和分数，计算结果保留精确值。",
+      },
+      "zh-TW": {
+        name: "比率計算機",
+        description:
+          "化簡比、求比例中未知的值，或檢查兩個比是否相等。輸入整數、小數或分數，取得精確結果。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "fraction-calculator",
+      "gcd-lcm-calculator",
+      "aspect-ratio-calculator",
+    ],
+  },
+  {
     slug: "ray-optics-simulator",
     category: "science",
     secondaryCategories: ["diagram"],
@@ -213463,6 +213601,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["archive-files"],
     relatedTools: ["archive-viewer", "7z-to-zip-converter"],
+  },
+  "ratio-calculator": {
+    slug: "ratio-calculator",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "simplify ratios",
+      "equivalent ratios",
+      "proportion calculator",
+      "solve for x",
+      "cross multiplication",
+      "missing value",
+      "recipe scaling",
+      "ratio simplifier",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة النسبة",
+        description:
+          "بسّط نسبة أو أوجد قيمة مجهولة في تناسب أو تحقق من تساوي نسبتين. أدخل أعدادًا صحيحة أو عشرية أو كسورًا لنتيجة دقيقة.",
+      },
+      de: {
+        name: "Verhältnisrechner",
+        description:
+          "Kürze ein Verhältnis, berechne einen fehlenden Wert in einer Verhältnisgleichung oder vergleiche zwei Verhältnisse. Gib ganze Zahlen, Dezimalzahlen oder Brüche für ein exaktes Ergebnis ein.",
+      },
+      en: {
+        name: "Ratio Calculator",
+        description:
+          "Simplify a ratio, solve for a missing value in a proportion, or check if two ratios are equal. Enter whole numbers, decimals or fractions for an exact result.",
+      },
+      es: {
+        name: "Calculadora de razones",
+        description:
+          "Simplifica una razón, encuentra un valor desconocido en una proporción o comprueba si dos razones son iguales. Introduce enteros, decimales o fracciones para obtener un resultado exacto.",
+      },
+      fr: {
+        name: "Calculateur de rapports",
+        description:
+          "Simplifiez un rapport, trouvez une valeur manquante dans une proportion ou vérifiez l’égalité de deux rapports. Saisissez des entiers, décimaux ou fractions pour un résultat exact.",
+      },
+      he: {
+        name: "מחשבון יחס",
+        description:
+          "צמצמו יחס, מצאו ערך חסר בפרופורציה או בדקו אם שני יחסים שווים. הזינו מספרים שלמים, עשרוניים או שברים לתוצאה מדויקת.",
+      },
+      hi: {
+        name: "अनुपात कैलकुलेटर",
+        description:
+          "अनुपात सरल करें, समानुपात में अज्ञात मान निकालें या दो अनुपातों की बराबरी जाँचें। सटीक परिणाम के लिए पूर्ण संख्या, दशमलव या भिन्न दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio",
+        description:
+          "Sederhanakan rasio, cari nilai yang hilang dalam proporsi, atau periksa kesamaan dua rasio. Masukkan bilangan bulat, desimal, atau pecahan untuk hasil tepat.",
+      },
+      it: {
+        name: "Calcolatore di rapporti",
+        description:
+          "Semplifica un rapporto, trova un valore mancante in una proporzione o verifica se due rapporti sono uguali. Inserisci interi, decimali o frazioni per un risultato esatto.",
+      },
+      ja: {
+        name: "比の計算機",
+        description:
+          "比を簡単にし、比例式の未知数を求めたり、2つの比が等しいか確認したりできます。整数、小数、分数を入力して正確な結果を得られます。",
+      },
+      ko: {
+        name: "비율 계산기",
+        description:
+          "비를 간단히 하거나 비례식의 미지수를 구하고 두 비가 같은지 확인하세요. 정수, 소수 또는 분수를 입력해 정확한 결과를 얻습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah",
+        description:
+          "Permudahkan nisbah, cari nilai yang hilang dalam perkadaran atau semak kesamaan dua nisbah. Masukkan nombor bulat, perpuluhan atau pecahan untuk hasil tepat.",
+      },
+      nl: {
+        name: "Verhouding berekenen",
+        description:
+          "Vereenvoudig een verhouding, bereken een ontbrekende waarde in een evenredigheid of vergelijk twee verhoudingen. Voer gehele getallen, decimalen of breuken in voor een exact resultaat.",
+      },
+      no: {
+        name: "Forholdskalkulator",
+        description:
+          "Forkort et forhold, finn en manglende verdi i en proporsjon eller sjekk om to forhold er like. Skriv inn heltall, desimaltall eller brøker for et eksakt resultat.",
+      },
+      pl: {
+        name: "Kalkulator proporcji",
+        description:
+          "Uprość stosunek, oblicz brakującą wartość w proporcji lub sprawdź równość dwóch stosunków. Wpisz liczby całkowite, dziesiętne lub ułamki, aby uzyskać dokładny wynik.",
+      },
+      pt: {
+        name: "Calculadora de razões",
+        description:
+          "Simplifique uma razão, encontre um valor desconhecido em uma proporção ou verifique se duas razões são iguais. Digite inteiros, decimais ou frações para obter um resultado exato.",
+      },
+      ru: {
+        name: "Калькулятор отношений",
+        description:
+          "Упростите отношение, найдите неизвестное значение в пропорции или проверьте равенство двух отношений. Вводите целые, десятичные числа или дроби для точного результата.",
+      },
+      sv: {
+        name: "Förhållandekalkylator",
+        description:
+          "Förenkla ett förhållande, beräkna ett saknat värde i en proportion eller kontrollera om två förhållanden är lika. Ange heltal, decimaltal eller bråk för ett exakt resultat.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วน",
+        description:
+          "ลดรูปอัตราส่วน หาค่าที่หายไปในสัดส่วน หรือตรวจสอบว่าอัตราส่วนสองค่าเท่ากันหรือไม่ ป้อนจำนวนเต็ม ทศนิยม หรือเศษส่วนเพื่อผลลัพธ์ที่แน่นอน",
+      },
+      tr: {
+        name: "Oran Hesaplayıcı",
+        description:
+          "Bir oranı sadeleştirin, orantıda eksik değeri bulun veya iki oranın eşit olup olmadığını kontrol edin. Tam, ondalık veya kesirli sayılarla kesin sonuç alın.",
+      },
+      vi: {
+        name: "Máy tính tỷ số",
+        description:
+          "Rút gọn tỷ số, tìm giá trị chưa biết trong tỷ lệ thức hoặc kiểm tra hai tỷ số bằng nhau. Nhập số nguyên, thập phân hoặc phân số để nhận kết quả chính xác.",
+      },
+      "zh-CN": {
+        name: "比与比例计算器",
+        description:
+          "化简比、解比例，或检查两个比是否相等。支持正整数、小数和分数，计算结果保留精确值。",
+      },
+      "zh-TW": {
+        name: "比率計算機",
+        description:
+          "化簡比、求比例中未知的值，或檢查兩個比是否相等。輸入整數、小數或分數，取得精確結果。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "fraction-calculator",
+      "gcd-lcm-calculator",
+      "aspect-ratio-calculator",
+    ],
   },
   "ray-optics-simulator": {
     slug: "ray-optics-simulator",

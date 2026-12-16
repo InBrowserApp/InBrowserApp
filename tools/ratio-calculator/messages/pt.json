@@ -1,0 +1,15 @@
+{
+  "first": "Primeira razão",
+  "second": "Segunda razão",
+  "hint": "Digite um par para simplificá-lo. Preencha três valores para encontrar o quarto ou os quatro para comparar.",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "invalid": "Use números positivos como 3, 0,5 ou 1/2, com até 80 caracteres cada.",
+  "simplified": "Razão simplificada",
+  "missing": "Valor desconhecido",
+  "equal": "As razões são iguais",
+  "unequal": "As razões são diferentes",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

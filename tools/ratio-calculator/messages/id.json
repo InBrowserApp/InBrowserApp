@@ -1,0 +1,15 @@
+{
+  "first": "Rasio pertama",
+  "second": "Rasio kedua",
+  "hint": "Masukkan satu pasangan untuk menyederhanakan. Isi tiga nilai untuk mencari yang keempat, atau keempatnya untuk membandingkan.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "invalid": "Gunakan angka positif seperti 3, 0,5, atau 1/2, masing-masing hingga 80 karakter.",
+  "simplified": "Rasio paling sederhana",
+  "missing": "Nilai yang hilang",
+  "equal": "Rasio sama",
+  "unequal": "Rasio berbeda",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

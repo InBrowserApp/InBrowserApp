@@ -1,0 +1,15 @@
+{
+  "first": "Pierwszy stosunek",
+  "second": "Drugi stosunek",
+  "hint": "Wpisz parę, aby ją uprościć. Wpisz trzy wartości, aby znaleźć czwartą, lub wszystkie cztery do porównania.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "invalid": "Użyj liczb dodatnich, takich jak 3, 0,5 lub 1/2, do 80 znaków każda.",
+  "simplified": "Uproszczony stosunek",
+  "missing": "Brakująca wartość",
+  "equal": "Stosunki są równe",
+  "unequal": "Stosunki są różne",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

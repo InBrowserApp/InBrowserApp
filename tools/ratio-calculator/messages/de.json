@@ -1,0 +1,15 @@
+{
+  "first": "Erstes Verhältnis",
+  "second": "Zweites Verhältnis",
+  "hint": "Gib ein Paar zum Kürzen ein. Fülle drei Werte für den vierten oder alle vier zum Vergleichen aus.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Löschen",
+  "invalid": "Verwende positive Zahlen wie 3, 0,5 oder 1/2 mit jeweils höchstens 80 Zeichen.",
+  "simplified": "Gekürztes Verhältnis",
+  "missing": "Fehlender Wert",
+  "equal": "Die Verhältnisse sind gleich",
+  "unequal": "Die Verhältnisse sind verschieden",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
