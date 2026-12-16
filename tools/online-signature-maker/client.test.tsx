@@ -121,11 +121,11 @@ test("crops around visible ink and offers a new attempt after export errors", as
   sign()
   click(m.download)
   expect(await screen.findByRole("alert")).toBeTruthy()
-  sign()
   click(m.download)
   await waitFor(() =>
     expect(downloadBlob).toHaveBeenCalledWith(png, "signature.png")
   )
+  expect(screen.queryByRole("alert")).toBeNull()
   expect(encode.mock.instances[1]).toMatchObject({ width: 17, height: 17 })
   expect(context.drawImage).toHaveBeenCalledWith(context.canvas, 7, 6)
 })

@@ -33,6 +33,7 @@ export default function OnlineSignatureMaker({
   messages: Messages
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
+  const nameField = useRef<HTMLInputElement>(null)
   const pending = useRef<{ id: number; points: Point[] } | null>(null)
   const [ready, setReady] = useState(false)
   const [draw, setDraw] = useState(true)
@@ -51,7 +52,8 @@ export default function OnlineSignatureMaker({
     const enablePreview = () => setScriptReady(true)
     void document.fonts.load(fonts.script).then(enablePreview, enablePreview)
   }, [loading])
-  const empty = draw ? !lines.length : !name.trim()
+  const typedName = name.trim()
+  const empty = draw ? !lines.length : !typedName
   useEffect(() => setReady(true), [])
   useEffect(() => {
     const ctx = canvas.current!.getContext("2d")!
@@ -60,9 +62,33 @@ export default function OnlineSignatureMaker({
     ctx.lineWidth = widths[width]
     ctx.lineCap = ctx.lineJoin = "round"
     if (draw) for (const line of lines) stroke(ctx, line)
-    else if (!loading && name.trim()) typeName(ctx, name.trim(), fonts[font])
+    else if (!loading && typedName) {
+      ctx.direction = getComputedStyle(nameField.current!)
+        .direction as CanvasDirection
+      typeName(ctx, typedName, fonts[font])
+    }
     setError(false)
-  }, [draw, lines, ink, width, font, name, loading])
+  }, [draw, lines, ink, width, font, typedName, loading])
+
+  function choice<K extends keyof Messages>(
+    options: Record<K, string | number>,
+    value: K,
+    change: (key: K) => void
+  ) {
+    return (
+      <select
+        className={choices}
+        value={value}
+        onChange={(e) => change(e.currentTarget.value as K)}
+      >
+        {(Object.keys(options) as K[]).map((k) => (
+          <option value={k} key={k}>
+            {m[k]}
+          </option>
+        ))}
+      </select>
+    )
+  }
 
   function start(e: PointerEvent<HTMLCanvasElement>) {
     if (!ready || !draw || pending.current || e.button !== 0) return
@@ -97,6 +123,7 @@ export default function OnlineSignatureMaker({
         return
       }
       downloadBlob(png, "signature.png")
+      setError(false)
     } catch {
       setError(true)
     }
@@ -132,6 +159,7 @@ export default function OnlineSignatureMaker({
           <label className="grid gap-2 text-sm font-medium">
             {m.name}
             <Input
+              ref={nameField}
               dir="auto"
               autoComplete="off"
               spellCheck={false}
@@ -149,54 +177,18 @@ export default function OnlineSignatureMaker({
                 className="size-5 shrink-0 rounded-full border border-white/50"
                 style={{ backgroundColor: inks[ink] }}
               />
-              <select
-                className={choices}
-                value={ink}
-                onChange={(e) =>
-                  setInk(e.currentTarget.value as keyof typeof inks)
-                }
-              >
-                {Object.keys(inks).map((k) => (
-                  <option value={k} key={k}>
-                    {m[k as keyof typeof inks]}
-                  </option>
-                ))}
-              </select>
+              {choice(inks, ink, setInk)}
             </span>
           </label>
           {draw ? (
             <label className="grid min-w-0 gap-2 text-sm font-medium">
               {m.width}
-              <select
-                className={choices}
-                value={width}
-                onChange={(e) =>
-                  setWidth(e.currentTarget.value as keyof typeof widths)
-                }
-              >
-                {Object.keys(widths).map((k) => (
-                  <option value={k} key={k}>
-                    {m[k as keyof typeof widths]}
-                  </option>
-                ))}
-              </select>
+              {choice(widths, width, setWidth)}
             </label>
           ) : (
             <label className="grid min-w-0 gap-2 text-sm font-medium">
               {m.style}
-              <select
-                className={choices}
-                value={font}
-                onChange={(e) =>
-                  setFont(e.currentTarget.value as keyof typeof fonts)
-                }
-              >
-                {Object.keys(fonts).map((k) => (
-                  <option value={k} key={k}>
-                    {m[k as keyof typeof fonts]}
-                  </option>
-                ))}
-              </select>
+              {choice(fonts, font, setFont)}
             </label>
           )}
         </div>
