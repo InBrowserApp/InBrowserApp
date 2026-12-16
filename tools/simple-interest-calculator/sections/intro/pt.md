@@ -4,7 +4,7 @@ Digite o capital inicial, a taxa de juros anual em porcentagem e a duração do 
 
 Os juros simples são calculados apenas sobre o capital inicial. A fórmula é `I = P × (r / 100) × t`, em que `P` é o capital, `r` é a taxa percentual anual informada e `t` é o tempo em anos. Some os juros ao capital para obter o total.
 
-Por exemplo, 10.000 a 6% por 18 meses rendem 900 de juros. O cálculo é `10000 × 0.06 × (18 / 12) = 900`. O total é 10.900.
+Por exemplo, 10.000 a 6% por 18 meses rendem 900 de juros. O cálculo é `10000 × (6 / 100) × (18 / 12) = 900`. O total é 10.900.
 
 ## Meses, dias e base anual
 

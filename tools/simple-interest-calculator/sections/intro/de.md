@@ -4,7 +4,7 @@ Gib den ursprünglichen Betrag, den Jahreszinssatz in Prozent und die Laufzeit e
 
 Einfache Zinsen werden nur auf das ursprüngliche Kapital berechnet. Die Formel lautet `I = P × (r / 100) × t`, wobei `P` das Kapital, `r` der eingegebene Jahreszinssatz in Prozent und `t` die Zeit in Jahren ist. Addiere die Zinsen zum Kapital für den Gesamtbetrag.
 
-Beispielsweise ergeben 10.000 bei 6 % über 18 Monate Zinsen von 900. Die Rechnung lautet `10000 × 0.06 × (18 / 12) = 900`. Der Gesamtbetrag ist 10.900.
+Beispielsweise ergeben 10.000 bei 6 % über 18 Monate Zinsen von 900. Die Rechnung lautet `10000 × (6 / 100) × (18 / 12) = 900`. Der Gesamtbetrag ist 10.900.
 
 ## Monate, Tage und Jahresbasis
 

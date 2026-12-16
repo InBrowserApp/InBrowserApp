@@ -4,7 +4,7 @@ Wpisz kwotę początkową, roczną stopę procentową i czas. Dla stopy 6% roczn
 
 Odsetki proste oblicza się tylko od początkowego kapitału. Wzór to `I = P × (r / 100) × t`, gdzie `P` to kapitał, `r` to wpisana roczna stopa procentowa, a `t` to czas w latach. Dodaj odsetki do kapitału, aby otrzymać sumę.
 
-Na przykład 10 000 przy 6% przez 18 miesięcy daje 900 odsetek. Obliczenie to `10000 × 0.06 × (18 / 12) = 900`. Suma wynosi 10 900.
+Na przykład 10 000 przy 6% przez 18 miesięcy daje 900 odsetek. Obliczenie to `10000 × (6 / 100) × (18 / 12) = 900`. Suma wynosi 10 900.
 
 ## Miesiące, dni i podstawa roku
 

@@ -4,7 +4,7 @@ Introduce el capital inicial, la tasa de interés anual en porcentaje y la durac
 
 El interés simple se calcula solo sobre el capital inicial. La fórmula es `I = P × (r / 100) × t`, donde `P` es el capital, `r` es la tasa porcentual anual introducida y `t` es el tiempo en años. Suma el interés al capital para obtener el total.
 
-Por ejemplo, 10.000 al 6 % durante 18 meses generan 900 de interés. El cálculo es `10000 × 0.06 × (18 / 12) = 900`. El total es 10.900.
+Por ejemplo, 10.000 al 6 % durante 18 meses generan 900 de interés. El cálculo es `10000 × (6 / 100) × (18 / 12) = 900`. El total es 10.900.
 
 ## Meses, días y base anual
 

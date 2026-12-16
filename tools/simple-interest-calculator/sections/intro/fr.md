@@ -4,7 +4,7 @@ Saisissez le capital initial, le taux d’intérêt annuel en pourcentage et la 
 
 Les intérêts simples sont calculés uniquement sur le capital initial. La formule est `I = P × (r / 100) × t`, où `P` est le capital, `r` le taux annuel en pourcentage saisi et `t` la durée en années. Ajoutez les intérêts au capital pour obtenir le total.
 
-Par exemple, 10 000 à 6 % pendant 18 mois produisent 900 d’intérêts. Le calcul est `10000 × 0.06 × (18 / 12) = 900`. Le total est de 10 900.
+Par exemple, 10 000 à 6 % pendant 18 mois produisent 900 d’intérêts. Le calcul est `10000 × (6 / 100) × (18 / 12) = 900`. Le total est de 10 900.
 
 ## Mois, jours et base annuelle
 

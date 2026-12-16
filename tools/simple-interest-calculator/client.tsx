@@ -100,7 +100,7 @@ export default function SimpleInterestCalculator({
         </div>
         {field("principal")}
         {field("rate")}
-        <div className="grid grid-cols-2 items-start gap-3">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-2 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
           {field("term")}
           <div className="grid min-w-0 gap-2">
             <Label htmlFor={id + "unit"} className="leading-snug">
@@ -152,14 +152,14 @@ export default function SimpleInterestCalculator({
         <dl className="grid gap-5" aria-live="polite">
           <div className="grid gap-2">
             <dt className="font-medium">{m.interest}</dt>
-            <dd dir="ltr" className="text-3xl font-semibold tabular-nums">
-              {result?.interest ?? "—"}
+            <dd className="text-3xl font-semibold tabular-nums">
+              <bdi dir="ltr">{result?.interest ?? "—"}</bdi>
             </dd>
           </div>
           <div className="grid gap-1">
             <dt className="text-sm text-muted-foreground">{m.total}</dt>
-            <dd dir="ltr" className="text-xl font-medium tabular-nums">
-              {result?.total ?? "—"}
+            <dd className="text-xl font-medium tabular-nums">
+              <bdi dir="ltr">{result?.total ?? "—"}</bdi>
             </dd>
           </div>
         </dl>

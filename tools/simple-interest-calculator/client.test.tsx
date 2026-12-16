@@ -78,7 +78,11 @@ test("switches units, clears stale values, restores example and copies results",
     "Simple interest: 150.00\nPrincipal plus interest: 10,150.00\n10,000 × (6 / 100) × (90 / 360)"
   )
   edit(m.basis, "365")
+  expect(screen.getByText("147.95")).toBeTruthy()
+  expect(screen.queryByText(m.copied)).toBeNull()
   click(m.clear)
+  expect(screen.getByLabelText(m.unit)).toHaveProperty("value", "days")
+  expect(screen.getByLabelText(m.basis)).toHaveProperty("value", "365")
   expect(document.activeElement).toBe(screen.getByLabelText(m.principal))
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
     "disabled",

@@ -4,7 +4,7 @@ Ange det ursprungliga beloppet, årsräntan i procent och löptiden. För en år
 
 Enkel ränta beräknas bara på det ursprungliga kapitalet. Formeln är `I = P × (r / 100) × t`, där `P` är kapitalet, `r` den angivna årsräntan i procent och `t` tiden i år. Lägg räntan till kapitalet för att få totalen.
 
-Till exempel ger 10 000 med 6 % under 18 månader 900 i ränta. Beräkningen är `10000 × 0.06 × (18 / 12) = 900`. Totalen är 10 900.
+Till exempel ger 10 000 med 6 % under 18 månader 900 i ränta. Beräkningen är `10000 × (6 / 100) × (18 / 12) = 900`. Totalen är 10 900.
 
 ## Månader, dagar och årsbasis
 

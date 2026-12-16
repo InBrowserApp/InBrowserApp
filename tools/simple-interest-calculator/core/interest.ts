@@ -41,13 +41,12 @@ export function calculate(input: Input, lang: string) {
         if (value.lte(0) || !value.isInteger()) errors[field] = "daysError"
       } else if (value.lte(0)) errors[field] = "termError"
     }
-    return value
+    return errors[field] ? undefined : value
   }
   const principal = read("principal")
   const rate = read("rate")
   const term = read("term")
-  if (!principal || !rate || !term || Object.keys(errors).length)
-    return { errors, result: null }
+  if (!principal || !rate || !term) return { errors, result: null }
   const divisor = { years: 1, months: 12, days: input.basis }[input.unit]
   const interest = principal
     .times(rate)
@@ -59,8 +58,8 @@ export function calculate(input: Input, lang: string) {
     maximumFractionDigits: 2,
   })
   const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 18 })
-  const format = (value: Decimal) =>
-    number.format(value.toFixed() as `${number}`)
+  const format = (value: Decimal, formatter = number) =>
+    formatter.format(value.toFixed() as `${number}`)
   const time =
     divisor === 1
       ? format(term)
@@ -68,8 +67,8 @@ export function calculate(input: Input, lang: string) {
   return {
     errors,
     result: {
-      interest: money.format(interest.toFixed() as `${number}`),
-      total: money.format(principal.plus(interest).toFixed() as `${number}`),
+      interest: format(interest, money),
+      total: format(principal.plus(interest), money),
       formula: `${format(principal)} × (${format(rate)} / ${number.format(100)}) × ${time}`,
     },
   }

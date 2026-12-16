@@ -4,7 +4,7 @@ Başlangıç tutarını, yıllık faiz oranını yüzde olarak ve vade süresini
 
 Basit faiz yalnızca başlangıç anaparası üzerinden hesaplanır. Formül `I = P × (r / 100) × t` olup `P` anapara, `r` girilen yıllık yüzde oranı ve `t` yıl cinsinden süredir. Toplamı bulmak için faizi anaparaya ekleyin.
 
-Örneğin 10.000 tutar, 18 ay boyunca %6 oranla 900 faiz getirir. Hesaplama `10000 × 0.06 × (18 / 12) = 900` olur. Toplam 10.900’dür.
+Örneğin 10.000 tutar, 18 ay boyunca %6 oranla 900 faiz getirir. Hesaplama `10000 × (6 / 100) × (18 / 12) = 900` olur. Toplam 10.900’dür.
 
 ## Aylar, günler ve yıl esası
 

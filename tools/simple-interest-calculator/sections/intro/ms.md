@@ -4,7 +4,7 @@ Masukkan amaun asal, kadar faedah tahunan sebagai peratusan dan panjang tempoh. 
 
 Faedah mudah dikira atas prinsipal asal sahaja. Rumusnya `I = P × (r / 100) × t`, dengan `P` sebagai prinsipal, `r` sebagai kadar peratusan tahunan yang dimasukkan dan `t` sebagai masa dalam tahun. Tambahkan faedah kepada prinsipal untuk mendapat jumlah.
 
-Contohnya, 10,000 pada kadar 6% selama 18 bulan menghasilkan faedah 900. Pengiraannya ialah `10000 × 0.06 × (18 / 12) = 900`. Jumlahnya 10,900.
+Contohnya, 10,000 pada kadar 6% selama 18 bulan menghasilkan faedah 900. Pengiraannya ialah `10000 × (6 / 100) × (18 / 12) = 900`. Jumlahnya 10,900.
 
 ## Bulan, hari dan asas tahun
 

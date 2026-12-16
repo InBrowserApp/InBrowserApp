@@ -4,7 +4,7 @@ Enter the original amount, the annual interest rate as a percentage and the leng
 
 Simple interest is calculated only on the original principal. The formula is `I = P × (r / 100) × t`, where `P` is the principal, `r` is the annual percentage rate entered and `t` is the time in years. Add the interest to the principal to get the total.
 
-For example, 10,000 at 6% for 18 months earns 900 in interest. The calculation is `10000 × 0.06 × (18 / 12) = 900`. The total is 10,900.
+For example, 10,000 at 6% for 18 months earns 900 in interest. The calculation is `10000 × (6 / 100) × (18 / 12) = 900`. The total is 10,900.
 
 ## Months, days and the year basis
 

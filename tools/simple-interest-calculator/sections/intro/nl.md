@@ -4,7 +4,7 @@ Voer het oorspronkelijke bedrag, de jaarlijkse rente in procenten en de looptijd
 
 Enkelvoudige rente wordt alleen over de oorspronkelijke hoofdsom berekend. De formule is `I = P × (r / 100) × t`, waarbij `P` de hoofdsom is, `r` het ingevoerde jaarlijkse rentepercentage en `t` de tijd in jaren. Tel de rente bij de hoofdsom op voor het totaal.
 
-Bijvoorbeeld: 10.000 tegen 6% gedurende 18 maanden levert 900 rente op. De berekening is `10000 × 0.06 × (18 / 12) = 900`. Het totaal is 10.900.
+Bijvoorbeeld: 10.000 tegen 6% gedurende 18 maanden levert 900 rente op. De berekening is `10000 × (6 / 100) × (18 / 12) = 900`. Het totaal is 10.900.
 
 ## Maanden, dagen en jaarbasis
 

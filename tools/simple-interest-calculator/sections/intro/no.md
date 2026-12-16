@@ -4,7 +4,7 @@ Skriv inn det opprinnelige beløpet, årlig rente i prosent og løpetiden. For e
 
 Enkel rente beregnes bare på den opprinnelige hovedstolen. Formelen er `I = P × (r / 100) × t`, der `P` er hovedstolen, `r` er den oppgitte årsprosenten og `t` er tiden i år. Legg rentene til hovedstolen for å få totalen.
 
-For eksempel gir 10 000 med 6 % i 18 måneder 900 i renter. Beregningen er `10000 × 0.06 × (18 / 12) = 900`. Totalen er 10 900.
+For eksempel gir 10 000 med 6 % i 18 måneder 900 i renter. Beregningen er `10000 × (6 / 100) × (18 / 12) = 900`. Totalen er 10 900.
 
 ## Måneder, dager og årsgrunnlag
 

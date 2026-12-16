@@ -4,7 +4,7 @@ Nhập số tiền gốc, lãi suất năm theo phần trăm và thời hạn. V
 
 Lãi đơn chỉ được tính trên vốn gốc ban đầu. Công thức là `I = P × (r / 100) × t`, trong đó `P` là vốn gốc, `r` là tỷ lệ phần trăm lãi suất năm đã nhập và `t` là thời gian tính theo năm. Cộng lãi vào gốc để được tổng tiền.
 
-Ví dụ, vốn 10.000 với lãi suất 6% trong 18 tháng sinh lãi 900. Phép tính là `10000 × 0.06 × (18 / 12) = 900`. Tổng gốc và lãi là 10.900.
+Ví dụ, vốn 10.000 với lãi suất 6% trong 18 tháng sinh lãi 900. Phép tính là `10000 × (6 / 100) × (18 / 12) = 900`. Tổng gốc và lãi là 10.900.
 
 ## Tháng, ngày và số ngày trong năm
 

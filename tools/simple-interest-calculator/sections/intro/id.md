@@ -4,7 +4,7 @@ Masukkan jumlah awal, suku bunga tahunan dalam persen, dan jangka waktu. Untuk s
 
 Bunga sederhana dihitung hanya atas pokok awal. Rumusnya `I = P × (r / 100) × t`, dengan `P` sebagai pokok, `r` sebagai persentase suku bunga tahunan yang dimasukkan, dan `t` sebagai waktu dalam tahun. Tambahkan bunga ke pokok untuk mendapatkan total.
 
-Misalnya, 10.000 dengan suku bunga 6% selama 18 bulan menghasilkan bunga 900. Perhitungannya `10000 × 0.06 × (18 / 12) = 900`. Totalnya 10.900.
+Misalnya, 10.000 dengan suku bunga 6% selama 18 bulan menghasilkan bunga 900. Perhitungannya `10000 × (6 / 100) × (18 / 12) = 900`. Totalnya 10.900.
 
 ## Bulan, hari, dan dasar tahun
 

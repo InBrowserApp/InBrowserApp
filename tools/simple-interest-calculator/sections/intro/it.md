@@ -4,7 +4,7 @@ Inserisci il capitale iniziale, il tasso di interesse annuo in percentuale e la 
 
 L’interesse semplice è calcolato solo sul capitale iniziale. La formula è `I = P × (r / 100) × t`, dove `P` è il capitale, `r` è il tasso annuo percentuale inserito e `t` è il tempo in anni. Somma gli interessi al capitale per ottenere il totale.
 
-Per esempio, 10.000 al 6% per 18 mesi producono 900 di interesse. Il calcolo è `10000 × 0.06 × (18 / 12) = 900`. Il totale è 10.900.
+Per esempio, 10.000 al 6% per 18 mesi producono 900 di interesse. Il calcolo è `10000 × (6 / 100) × (18 / 12) = 900`. Il totale è 10.900.
 
 ## Mesi, giorni e base annuale
 
