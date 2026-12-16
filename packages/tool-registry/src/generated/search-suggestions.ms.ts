@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pelunasan Pinjaman",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Katalog fon tempatan",
     slug: "local-font-book",

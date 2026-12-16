@@ -44438,6 +44438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loan-payoff-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "de",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "en",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "es",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "he",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "id",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "it",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "no",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "th",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loan-payoff-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "local-font-book",
     language: "ar",
   },

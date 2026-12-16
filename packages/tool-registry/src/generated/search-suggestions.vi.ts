@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính thời gian trả hết khoản vay",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Sổ tay phông chữ cục bộ",
     slug: "local-font-book",

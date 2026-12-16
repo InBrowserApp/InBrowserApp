@@ -490,6 +490,7 @@
     "@tool/list-randomizer": "workspace:*",
     "@tool/lithophane-maker": "workspace:*",
     "@tool/loan-amortization-calculator": "workspace:*",
+    "@tool/loan-payoff-calculator": "workspace:*",
     "@tool/local-font-book": "workspace:*",
     "@tool/local-network-file-transfer": "workspace:*",
     "@tool/logic-circuit-simulator": "workspace:*",

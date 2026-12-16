@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة السداد المبكر للقرض",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "كتالوج الخطوط المحلية",
     slug: "local-font-book",

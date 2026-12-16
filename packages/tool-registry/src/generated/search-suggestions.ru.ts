@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор досрочного погашения кредита",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Каталог локальных шрифтов",
     slug: "local-font-book",
