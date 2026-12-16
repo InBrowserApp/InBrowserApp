@@ -1,3 +1,14 @@
+const dateOptions = { calendar: "gregory", timeZone: "UTC" }
+const localDigits =
+  "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९０１２３４５６７８９๐๑๒๓๔๕๖๗๘๙"
+
+export function parseYear(input: string) {
+  const digits = input
+    .trim()
+    .replace(/[٠-٩۰-۹०-९０-９๐-๙]/g, (d) => String(localDigits.indexOf(d) % 10))
+  return /^\d{1,4}$/.test(digits) ? Number(digits) : 0
+}
+
 export function calendar(
   year: number,
   month: number,
@@ -7,9 +18,8 @@ export function calendar(
   // Use the Gregorian calendar even when another calendar is the locale default.
   const date = new Date(0)
   date.setUTCFullYear(year, month, 1)
-  const options = { calendar: "gregory", timeZone: "UTC" }
   const title = new Intl.DateTimeFormat(lang, {
-    ...options,
+    ...dateOptions,
     month: "long",
     year: "numeric",
   }).format(date)
@@ -30,8 +40,7 @@ export function calendar(
 export function names(lang: string) {
   const formatter = (options: Intl.DateTimeFormatOptions) =>
     new Intl.DateTimeFormat(lang, {
-      timeZone: "UTC",
-      calendar: "gregory",
+      ...dateOptions,
       ...options,
     })
   const month = formatter({ month: "long" })

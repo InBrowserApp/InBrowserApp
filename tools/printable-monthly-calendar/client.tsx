@@ -3,7 +3,7 @@ import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ChevronLeft, ChevronRight, Printer } from "@workspace/ui/icons"
-import { calendar, names } from "./core/month"
+import { calendar, names, parseYear } from "./core/month"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english
@@ -21,21 +21,13 @@ export default function PrintableMonthlyCalendar({
   lang: string
   messages: Messages
 }) {
-  const [date, setDate] = useState({ year: "", month: 0 })
+  const [date, setDate] = useState({ year: null as string | null, month: 0 })
   useEffect(() => setDate(today()), [])
   const [start, setStart] = useState(1)
   const [paper, setPaper] = useState("A4")
   const { months, weekdays } = useMemo(() => names(lang), [lang])
-  const digits = date.year
-    .trim()
-    .replace(/[٠-٩۰-۹०-९０-９๐-๙]/g, (d) =>
-      String(
-        "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९０１２３４５６７８９๐๑๒๓๔๕๖๗๘๙".indexOf(
-          d
-        ) % 10
-      )
-    )
-  const year = /^\d{1,4}$/.test(digits) ? Number(digits) : 0
+  const input = date.year ?? ""
+  const year = parseYear(input)
   const month = date.month
   const grid = year ? calendar(year, month, start, lang) : null
   function shift(by: number) {
@@ -73,7 +65,10 @@ export default function PrintableMonthlyCalendar({
     </table>
   )
   return (
-    <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
+    <fieldset
+      disabled={date.year === null}
+      className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
+    >
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <label className="grid min-w-0 content-end gap-2 text-sm font-medium">
           {m.month}
@@ -98,8 +93,8 @@ export default function PrintableMonthlyCalendar({
             autoComplete="off"
             inputMode="numeric"
             className="h-11 font-normal md:text-base"
-            value={date.year}
-            aria-invalid={!year && !!date.year}
+            value={input}
+            aria-invalid={!year && !!input}
             onChange={(e) => setDate({ ...date, year: e.currentTarget.value })}
           />
         </label>
@@ -167,7 +162,7 @@ export default function PrintableMonthlyCalendar({
         </Button>
       </div>
       {table}
-      {!grid && date.year && (
+      {!grid && input && (
         <p role="alert" className="text-sm text-destructive">
           {m.invalid}
         </p>
@@ -179,6 +174,6 @@ export default function PrintableMonthlyCalendar({
           </div>,
           document.body
         )}
-    </div>
+    </fieldset>
   )
 }

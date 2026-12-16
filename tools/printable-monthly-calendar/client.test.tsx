@@ -1,7 +1,8 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Calendar from "./client"
-import { calendar, names } from "./core/month"
+import { calendar, names, parseYear } from "./core/month"
 import m from "./messages/en.json"
 afterEach(() => {
   cleanup()
@@ -60,4 +61,24 @@ test("prevents navigation beyond the supported years and disables invalid printi
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   expect(button(m.print)).toHaveProperty("disabled", true)
   expect(document.querySelector(".monthly-print")).toBeNull()
+})
+
+test("keeps server-rendered controls disabled until local time is available", () => {
+  const host = document.createElement("div")
+  host.innerHTML = renderToString(<Calendar lang="en" messages={m} />)
+  expect(host.querySelector("fieldset[disabled] input")).not.toBeNull()
+  render(<Calendar lang="en" messages={m} />)
+  edit(m.year, "")
+  expect(screen.getByLabelText(m.year).closest("fieldset")!.disabled).toBe(
+    false
+  )
+  edit(m.year, "2024")
+  expect(button(m.print)).toHaveProperty("disabled", false)
+})
+
+test("recognizes local digits and rejects invalid years", () => {
+  for (const year of ["२०२४", "๒๐๒๔", "２０２４", "۲۰۲۴", "٢٠٢٤"])
+    expect(parseYear(year)).toBe(2024)
+  for (const year of ["0000", "-1", "1.5", "10²", "10000"])
+    expect(parseYear(year)).toBe(0)
 })
