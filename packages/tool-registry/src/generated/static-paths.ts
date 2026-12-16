@@ -37170,6 +37170,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "interval-timer",
+    language: "ar",
+  },
+  {
+    slug: "interval-timer",
+    language: "de",
+  },
+  {
+    slug: "interval-timer",
+    language: "en",
+  },
+  {
+    slug: "interval-timer",
+    language: "es",
+  },
+  {
+    slug: "interval-timer",
+    language: "fr",
+  },
+  {
+    slug: "interval-timer",
+    language: "he",
+  },
+  {
+    slug: "interval-timer",
+    language: "hi",
+  },
+  {
+    slug: "interval-timer",
+    language: "id",
+  },
+  {
+    slug: "interval-timer",
+    language: "it",
+  },
+  {
+    slug: "interval-timer",
+    language: "ja",
+  },
+  {
+    slug: "interval-timer",
+    language: "ko",
+  },
+  {
+    slug: "interval-timer",
+    language: "ms",
+  },
+  {
+    slug: "interval-timer",
+    language: "nl",
+  },
+  {
+    slug: "interval-timer",
+    language: "no",
+  },
+  {
+    slug: "interval-timer",
+    language: "pl",
+  },
+  {
+    slug: "interval-timer",
+    language: "pt",
+  },
+  {
+    slug: "interval-timer",
+    language: "ru",
+  },
+  {
+    slug: "interval-timer",
+    language: "sv",
+  },
+  {
+    slug: "interval-timer",
+    language: "th",
+  },
+  {
+    slug: "interval-timer",
+    language: "tr",
+  },
+  {
+    slug: "interval-timer",
+    language: "vi",
+  },
+  {
+    slug: "interval-timer",
+    language: "zh-CN",
+  },
+  {
+    slug: "interval-timer",
+    language: "zh-TW",
+  },
+  {
     slug: "invoice-receipt-generator",
     language: "ar",
   },

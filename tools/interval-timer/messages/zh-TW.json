@@ -1,0 +1,23 @@
+{
+  "settings": "間歇設定",
+  "prep": "準備",
+  "work": "訓練",
+  "rest": "休息",
+  "done": "完成",
+  "round": "輪次",
+  "total": "總時間",
+  "remaining": "剩餘時間",
+  "prepTime": "準備（秒）",
+  "workTime": "訓練（秒）",
+  "restTime": "休息（秒）",
+  "rounds": "輪數",
+  "start": "開始",
+  "pause": "暫停",
+  "resume": "繼續",
+  "again": "重新開始",
+  "reset": "重設",
+  "sound": "聲音提示",
+  "blocked": "聲音無法使用。請檢查瀏覽器設定，或嘗試重新開啟聲音。",
+  "range": "請輸入 {min} 到 {max} 之間的整數。",
+  "note": "每一輪都包含休息，包括最後一輪。"
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "Khoảng tập",
+  "prep": "Chuẩn bị",
+  "work": "Tập",
+  "rest": "Nghỉ",
+  "done": "Hoàn thành",
+  "round": "Vòng",
+  "total": "Tổng thời gian",
+  "remaining": "Thời gian còn lại",
+  "prepTime": "Chuẩn bị (giây)",
+  "workTime": "Tập (giây)",
+  "restTime": "Nghỉ (giây)",
+  "rounds": "Số vòng",
+  "start": "Bắt đầu",
+  "pause": "Tạm dừng",
+  "resume": "Tiếp tục",
+  "again": "Bắt đầu lại",
+  "reset": "Đặt lại",
+  "sound": "Âm báo",
+  "blocked": "Không có âm thanh. Hãy kiểm tra cài đặt trình duyệt hoặc thử bật lại âm thanh.",
+  "range": "Nhập số nguyên từ {min} đến {max}.",
+  "note": "Mỗi vòng đều có nghỉ, kể cả vòng cuối."
+}

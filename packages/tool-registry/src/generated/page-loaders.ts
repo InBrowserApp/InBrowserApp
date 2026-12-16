@@ -499,6 +499,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
   "imei-validator": () => import("@tool/imei-validator/page"),
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
+  "interval-timer": () => import("@tool/interval-timer/page"),
   "invoice-receipt-generator": () =>
     import("@tool/invoice-receipt-generator/page"),
   "ios-provisioning-profile-viewer": () =>
