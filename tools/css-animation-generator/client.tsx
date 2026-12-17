@@ -30,14 +30,18 @@ export default function CssAnimationGenerator({
   const animation = useRef<Animation | null>(null)
   const tile = useRef<HTMLDivElement>(null)
   const css = cssFor(settings)
+  const pose = frame(settings[selected])
   useEffect(() => {
     setReady(true)
     return () => animation.current?.cancel()
   }, [])
-  function edit(values: Settings) {
+  function stopPreview() {
     animation.current?.cancel()
     animation.current = null
     setStatus("play")
+  }
+  function edit(values: Settings) {
+    stopPreview()
     setSettings(values)
   }
   function reset(key: Preset) {
@@ -140,7 +144,7 @@ export default function CssAnimationGenerator({
               className="h-auto min-h-9 min-w-0 flex-1 whitespace-normal max-md:scroll-mt-80"
               aria-pressed={key === selected}
               onClick={() => {
-                edit(settings)
+                stopPreview()
                 setSelected(key)
               }}
             >
@@ -208,11 +212,19 @@ export default function CssAnimationGenerator({
             dir="ltr"
             className="relative grid h-60 place-items-center overflow-hidden rounded-lg border bg-muted/40 [background-image:radial-gradient(var(--border)_1px,transparent_1px)] [background-size:16px_16px]"
           >
-            <div className="absolute size-16 rounded-2xl border border-dashed border-muted-foreground/50" />
+            <div
+              style={{
+                transform:
+                  status === "play" && pose.opacity === 0
+                    ? pose.transform
+                    : undefined,
+              }}
+              className="absolute size-16 rounded-2xl border border-dashed border-muted-foreground/50"
+            />
             <div
               ref={tile}
               className="size-16 rounded-2xl bg-linear-to-br from-sky-400 via-indigo-500 to-violet-700 shadow-md"
-              style={frame(settings[selected])}
+              style={pose}
             >
               <svg viewBox="0 0 64 64" aria-hidden="true">
                 <path d="M14 34 50 14 36 51 29 36Z" fill="white" />
@@ -230,7 +242,7 @@ export default function CssAnimationGenerator({
               {m[status]}
             </Button>
             <Button
-              disabled={!ready}
+              disabled={!ready || status === "play"}
               variant="outline"
               onClick={play}
               className="h-auto min-h-10 max-w-full whitespace-normal"

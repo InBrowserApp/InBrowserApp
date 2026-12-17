@@ -68,12 +68,11 @@ export function cssFor({ from, to, duration, easing, repeat }: Settings) {
     opacity: ${opacity};
   }`
   }
-  const iteration =
-    repeat === "once"
-      ? ""
-      : repeat === "loop"
-        ? " infinite"
-        : " infinite alternate"
+  const iteration = {
+    once: "",
+    loop: " infinite",
+    alternate: " infinite alternate",
+  }[repeat]
   return `@keyframes custom-motion {
 ${rule("from", from)}
 ${rule("to", to)}

@@ -110,3 +110,18 @@ test("edits each endpoint and the timing independently, cancels playback on edit
   click(m.reset)
   expect(code()).toBe(cssFor(presets.pulse))
 })
+
+test("keeps a movable outline for a transparent keyframe only while editing", () => {
+  const { tile } = setup()
+  const outline = tile.previousElementSibling as HTMLElement
+  expect(screen.getByRole("button", { name: m.replay })).toHaveProperty(
+    "disabled",
+    true
+  )
+  click(m.from)
+  change(m.x, "15")
+  expect(tile.style.opacity).toBe("0")
+  expect(outline.style.transform).toBe(tile.style.transform)
+  click(m.play)
+  expect(outline.style.transform).toBe("")
+})

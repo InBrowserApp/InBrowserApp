@@ -23869,7 +23869,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       nl: {
         name: "CSS-animatiegenerator",
         description:
-          "Maak een CSS-animatie met twee keyframes. Pas beweging, rotatie, schaal, dekking en timing aan. Bekijk het resultaat en kopieer de CSS-klasse en de @keyframes-regel.",
+          "Maak een CSS-animatie met twee keyframes. Pas beweging, rotatie, schaal, dekking en timing aan. Bekijk de animatie en kopieer de CSS-klasse en @keyframes.",
       },
       no: {
         name: "Generator for CSS-animasjoner",
@@ -23889,12 +23889,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ru: {
         name: "Генератор CSS-анимаций",
         description:
-          "Создайте CSS-анимацию с двумя ключевыми кадрами. Настройте смещение, поворот, масштаб, непрозрачность и темп. Проверьте и скопируйте класс CSS и правило @keyframes.",
+          "Создайте CSS-анимацию с двумя ключевыми кадрами. Задайте смещение, поворот, масштаб, непрозрачность и темп. Скопируйте класс CSS и правило @keyframes.",
       },
       sv: {
         name: "Generator för CSS-animationer",
         description:
-          "Skapa en CSS-animation med två nyckelbilder. Justera rörelse, rotation, skala, opacitet och tempo. Förhandsgranska och kopiera CSS-klassen och @keyframes-regeln.",
+          "Skapa en CSS-animation med två nyckelbilder. Justera rörelse, rotation, skala, opacitet och tempo. Förhandsgranska och kopiera CSS-klassen och @keyframes.",
       },
       th: {
         name: "เครื่องมือสร้างแอนิเมชัน CSS",
@@ -152964,7 +152964,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       nl: {
         name: "CSS-animatiegenerator",
         description:
-          "Maak een CSS-animatie met twee keyframes. Pas beweging, rotatie, schaal, dekking en timing aan. Bekijk het resultaat en kopieer de CSS-klasse en de @keyframes-regel.",
+          "Maak een CSS-animatie met twee keyframes. Pas beweging, rotatie, schaal, dekking en timing aan. Bekijk de animatie en kopieer de CSS-klasse en @keyframes.",
       },
       no: {
         name: "Generator for CSS-animasjoner",
@@ -152984,12 +152984,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ru: {
         name: "Генератор CSS-анимаций",
         description:
-          "Создайте CSS-анимацию с двумя ключевыми кадрами. Настройте смещение, поворот, масштаб, непрозрачность и темп. Проверьте и скопируйте класс CSS и правило @keyframes.",
+          "Создайте CSS-анимацию с двумя ключевыми кадрами. Задайте смещение, поворот, масштаб, непрозрачность и темп. Скопируйте класс CSS и правило @keyframes.",
       },
       sv: {
         name: "Generator för CSS-animationer",
         description:
-          "Skapa en CSS-animation med två nyckelbilder. Justera rörelse, rotation, skala, opacitet och tempo. Förhandsgranska och kopiera CSS-klassen och @keyframes-regeln.",
+          "Skapa en CSS-animation med två nyckelbilder. Justera rörelse, rotation, skala, opacitet och tempo. Förhandsgranska och kopiera CSS-klassen och @keyframes.",
       },
       th: {
         name: "เครื่องมือสร้างแอนิเมชัน CSS",
