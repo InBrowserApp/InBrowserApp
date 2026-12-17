@@ -2,11 +2,11 @@
 
 Masukkan nama not, frekuensi dalam hertz, atau nomor not MIDI. Dua kolom lainnya diperbarui saat Anda mengetik. Gunakan huruf A sampai G diikuti nomor oktaf. Untuk tuts hitam piano, gunakan kres atau mol. Contohnya, `F#4` dan `Gb4` adalah nada yang sama dalam temperamen sama.
 
-Dengan A4 pada 440 Hz, C tengah adalah `C4`, not MIDI 60, sekitar 261.626 Hz. Sebagian perangkat lunak musik menyebut C tengah sebagai C3 atau C5. Gunakan nomor MIDI 60 untuk membandingkan tuts yang sama antarprogram.
+Dengan A4 pada 440 Hz, C tengah adalah `C4`, not MIDI 60, sekitar 261,626 Hz. Sebagian perangkat lunak musik menyebut C tengah sebagai C3 atau C5. Gunakan nomor MIDI 60 untuk membandingkan tuts yang sama antarprogram.
 
 ## Apa arti selisih dalam sen?
 
-Masukkan 445 Hz dengan A4 pada 440 Hz. Not terdekat adalah A4, dan input sekitar 19.56 sen lebih tinggi. Nilai negatif berarti input lebih rendah dari not. Satu semiton terdiri dari 100 sen.
+Masukkan 445 Hz dengan A4 pada 440 Hz. Not terdekat adalah A4, dan input sekitar 19,56 sen lebih tinggi. Nilai negatif berarti input lebih rendah dari not. Satu semiton terdiri dari 100 sen.
 
 Atur acuan A4 sesuai instrumen atau sesi Anda, dari 400 hingga 480 Hz. Nilai yang terakhir diubah tetap, sementara nilai lain menyesuaikan. Untuk mengukur suara dengan mikrofon, gunakan [Tuner Kromatis](/id/tools/chromatic-tuner/).
 

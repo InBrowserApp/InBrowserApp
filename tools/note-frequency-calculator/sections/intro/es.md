@@ -4,11 +4,11 @@ Introduce el nombre de una nota, una frecuencia en hercios o un número de nota 
 
 En la notación anglosajona, `C`, `D`, `E`, `F`, `G`, `A` y `B` corresponden a do, re, mi, fa, sol, la y si.
 
-Con A4 ajustado a 440 Hz, el do central es `C4`, nota MIDI 60, a unos 261.626 Hz. Algunos programas musicales llaman C3 o C5 al do central. Usa el número MIDI 60 para comparar la misma tecla entre programas.
+Con A4 ajustado a 440 Hz, el do central es `C4`, nota MIDI 60, a unos 261,626 Hz. Algunos programas musicales llaman C3 o C5 al do central. Usa el número MIDI 60 para comparar la misma tecla entre programas.
 
 ## ¿Qué significa la diferencia en cents?
 
-Introduce 445 Hz con A4 en 440 Hz. La nota más cercana es A4 y la frecuencia introducida es unos 19.56 cents más alta. Un valor negativo indica que está por debajo de la nota. Un semitono equivale a 100 cents.
+Introduce 445 Hz con A4 en 440 Hz. La nota más cercana es A4 y la frecuencia introducida es unos 19,56 cents más alta. Un valor negativo indica que está por debajo de la nota. Un semitono equivale a 100 cents.
 
 Ajusta la referencia de A4 entre 400 y 480 Hz para adaptarla a tu instrumento o sesión. El último valor editado permanece fijo mientras los demás se ajustan. Para medir un sonido con el micrófono, usa el [afinador cromático](/es/tools/chromatic-tuner/).
 

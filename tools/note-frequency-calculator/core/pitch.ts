@@ -25,7 +25,7 @@ function decimal(text: string, lang: string) {
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (parsed.kind === "valid") return Number(parsed.value)
   // Accept a portable decimal point unless it could represent local grouping.
-  if (/^[1-9]\d{0,2}\.\d{3}$/.test(text)) return NaN
+  if (parseDecimalText(text, lang).kind === "valid") return NaN
   return /^\d*\.\d+$/.test(text) ? Number(text) : NaN
 }
 
@@ -40,7 +40,7 @@ export function calculate(
   if (!(a4 >= 400 && a4 <= 480)) return { error: "refError" } as const
   if (!value) return {}
   const frequency =
-    source === "hz" ? decimal(value.replace(/hz$/i, ""), lang) : 0
+    source === "hz" ? decimal(value.replace(/hz$/i, "").trimEnd(), lang) : 0
   const position =
     source === "hz"
       ? 69 + 12 * Math.log2(frequency / a4)

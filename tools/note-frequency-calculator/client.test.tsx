@@ -30,6 +30,9 @@ test("matches scientific pitch notation including enharmonic octave boundaries",
 test("finds the nearest note in log space and respects local decimal syntax", () => {
   expect(calculate("hz", "445 Hz", "440", "en").result?.cents).toBe(19.56)
   expect(calculate("hz", "440,5", "440.5", "de").result?.cents).toBe(0)
+  expect(calculate("hz", "445.5 Hz", "445,5", "de").result?.cents).toBe(0)
+  expect(calculate("hz", "261.626", "440", "fr").result?.note).toBe("C4")
+  expect(calculate("hz", "044.000", "440", "de").error).toBe("hzError")
   expect(calculate("hz", "1.000", "440", "de").error).toBe("hzError")
   const halfway = 440 * 2 ** (1 / 24)
   for (const sign of [-1, 1]) {

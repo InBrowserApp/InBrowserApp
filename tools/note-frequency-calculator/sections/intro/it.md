@@ -4,11 +4,11 @@ Inserisci il nome di una nota, una frequenza in hertz o un numero di nota MIDI. 
 
 Le lettere `C`, `D`, `E`, `F`, `G`, `A` e `B` corrispondono a do, re, mi, fa, sol, la e si.
 
-Con A4 impostato a 440 Hz, il do centrale è `C4`, nota MIDI 60, a circa 261.626 Hz. Alcuni software musicali chiamano il do centrale C3 o C5. Usa il numero MIDI 60 per confrontare lo stesso tasto tra programmi.
+Con A4 impostato a 440 Hz, il do centrale è `C4`, nota MIDI 60, a circa 261,626 Hz. Alcuni software musicali chiamano il do centrale C3 o C5. Usa il numero MIDI 60 per confrontare lo stesso tasto tra programmi.
 
 ## Che cosa significa la differenza in cent?
 
-Inserisci 445 Hz con A4 a 440 Hz. La nota più vicina è A4 e la frequenza inserita è circa 19.56 cent più alta. Un valore negativo indica che è più bassa della nota. Un semitono contiene 100 cent.
+Inserisci 445 Hz con A4 a 440 Hz. La nota più vicina è A4 e la frequenza inserita è circa 19,56 cent più alta. Un valore negativo indica che è più bassa della nota. Un semitono contiene 100 cent.
 
 Imposta il riferimento A4 tra 400 e 480 Hz per adattarlo allo strumento o alla sessione. L’ultimo valore modificato rimane fisso mentre gli altri si aggiornano. Per misurare un suono con un microfono, usa l’[accordatore cromatico](/it/tools/chromatic-tuner/).
 
