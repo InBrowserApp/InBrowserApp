@@ -27,6 +27,7 @@ import {
   ChartCandlestick,
   ChartBar,
   ChartPie,
+  ChartLine,
   ChartSpline,
   Car,
   CaseSensitive,
@@ -176,6 +177,7 @@ const iconMap: Record<string, ComponentType<LucideProps>> = {
   "chart-candlestick": ChartCandlestick,
   "chart-bar": ChartBar,
   "chart-pie": ChartPie,
+  "chart-line": ChartLine,
   "chart-spline": ChartSpline,
   "circle-dot": CircleDot,
   coins: Coins,
@@ -293,11 +295,7 @@ const iconMap: Record<string, ComponentType<LucideProps>> = {
   zap: Zap,
 }
 
-type ToolIconProps = LucideProps & {
-  icon: string
-}
-
-function ToolIcon({ icon, ...props }: ToolIconProps) {
+function ToolIcon({ icon, ...props }: LucideProps & { icon: string }) {
   const Icon = iconMap[icon] ?? Wrench
   return <Icon {...props} />
 }

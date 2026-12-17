@@ -1,0 +1,4 @@
+{
+  "name": "Skapa linjediagram",
+  "description": "Klistra in data från ett kalkylblad och skapa ett linjediagram med högst fyra linjer. Jämför trender på samma skala och ladda ner diagrammet som PNG eller SVG."
+}

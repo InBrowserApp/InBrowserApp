@@ -1,0 +1,19 @@
+{
+  "title": "Titolo del grafico (facoltativo)",
+  "data": "Dati del grafico",
+  "hint": "Inizia con una riga di intestazioni. Inserisci un’etichetta e da 1 a 4 valori per riga, separati da tabulazioni, virgole o punti e virgola. Le etichette sono equidistanti.",
+  "sampleTitle": "Ordini settimanali",
+  "sample": "Settimana,Online,In negozio\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Cancella tutto",
+  "example": "Carica esempio",
+  "zero": "Includi lo zero sull’asse verticale",
+  "chart": "Grafico a linee",
+  "png": "Scarica PNG",
+  "svg": "Scarica SVG",
+  "empty": "Incolla una tabella con una riga di intestazioni e almeno due righe di dati.",
+  "header": "Assegna un nome alla prima colonna e a ciascuna serie di dati (da 1 a 4). Usa un nome diverso per ogni serie.",
+  "invalid": "Controlla la riga {row}. Inserisci un’etichetta e un numero per serie. Usa al massimo 9 cifre intere e 4 decimali, senza separatori delle migliaia.",
+  "limit": "Usa da 2 a 60 righe di dati, al massimo 20 caratteri per etichetta o nome di colonna e 45 per il titolo.",
+  "format": "Controlla i separatori e le virgolette nella tabella.",
+  "failed": "Impossibile scaricare il grafico. Prova l’altro formato."
+}

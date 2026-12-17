@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtitel (optioneel)",
+  "data": "Diagramgegevens",
+  "hint": "Begin met een kopregel. Voer per rij een label en 1–4 waarden in, gescheiden door tabs, komma’s of puntkomma’s. De labels staan op gelijke afstand.",
+  "sampleTitle": "Bestellingen per week",
+  "sample": "Week,Online,In de winkel\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "zero": "Nul opnemen op de verticale as",
+  "chart": "Lijndiagram",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "empty": "Plak een tabel met een kopregel en minstens twee rijen met gegevens.",
+  "header": "Geef de eerste kolom en elk van de 1–4 gegevensreeksen een naam. Kies voor elke reeks een andere naam.",
+  "invalid": "Controleer rij {row}. Vul een label en één getal per reeks in. Gebruik maximaal 9 cijfers vóór en 4 na de komma, zonder scheidingstekens voor duizendtallen.",
+  "limit": "Gebruik 2–60 gegevensrijen, maximaal 20 tekens per label of kolomnaam en 45 tekens voor de titel.",
+  "format": "Controleer de scheidingstekens en aanhalingstekens in je tabel.",
+  "failed": "Het downloaden van het diagram is mislukt. Probeer het andere formaat."
+}

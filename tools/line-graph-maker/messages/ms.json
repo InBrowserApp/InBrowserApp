@@ -1,0 +1,19 @@
+{
+  "title": "Tajuk carta (pilihan)",
+  "data": "Data graf",
+  "hint": "Mulakan dengan baris pengepala. Masukkan satu label dan 1–4 nilai pada setiap baris seterusnya. Pisahkan dengan tab, koma atau koma bertitik. Jarak antara label adalah sama.",
+  "sampleTitle": "Pesanan mingguan",
+  "sample": "Minggu,Dalam talian,Di kedai\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "zero": "Sertakan sifar pada paksi menegak",
+  "chart": "Graf garisan",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "empty": "Tampal jadual yang mempunyai baris pengepala dan sekurang-kurangnya dua baris data.",
+  "header": "Namakan lajur pertama dan setiap siri data. Gunakan 1–4 siri dengan nama yang berbeza.",
+  "invalid": "Semak baris {row}. Masukkan satu label dan satu nombor bagi setiap siri. Gunakan maksimum 9 digit sebelum titik perpuluhan dan 4 digit selepasnya tanpa pemisah ribu.",
+  "limit": "Gunakan 2–60 baris data, maksimum 20 aksara bagi setiap label atau nama lajur dan 45 aksara untuk tajuk.",
+  "format": "Semak pemisah dan tanda petik dalam jadual.",
+  "failed": "Carta tidak dapat dimuat turun. Cuba format lain."
+}

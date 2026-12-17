@@ -1,0 +1,19 @@
+{
+  "title": "Titre du graphique (facultatif)",
+  "data": "Données du graphique",
+  "hint": "Commencez par une ligne d’en-têtes. Saisissez un libellé et 1 à 4 valeurs par ligne, séparés par des tabulations, des virgules ou des points-virgules. Les libellés sont espacés régulièrement.",
+  "sampleTitle": "Commandes par semaine",
+  "sample": "Semaine,En ligne,En magasin\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Tout effacer",
+  "example": "Charger un exemple",
+  "zero": "Inclure le zéro sur l’axe vertical",
+  "chart": "Graphique en courbes",
+  "png": "Télécharger le PNG",
+  "svg": "Télécharger le SVG",
+  "empty": "Collez un tableau avec une ligne d’en-têtes et au moins deux lignes de données.",
+  "header": "Nommez la première colonne et chacune des séries de données (1 à 4). Donnez un nom différent à chaque série.",
+  "invalid": "Vérifiez la ligne {row}. Indiquez un libellé et un nombre par série. Utilisez au plus 9 chiffres avant la virgule et 4 après, sans séparateur de milliers.",
+  "limit": "Utilisez de 2 à 60 lignes de données. Limitez chaque libellé ou nom de colonne à 20 caractères et le titre à 45.",
+  "format": "Vérifiez les séparateurs et les guillemets du tableau.",
+  "failed": "Impossible de télécharger le graphique. Essayez l’autre format."
+}

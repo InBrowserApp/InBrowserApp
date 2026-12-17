@@ -1,0 +1,19 @@
+{
+  "title": "Grafik başlığı (isteğe bağlı)",
+  "data": "Grafik verileri",
+  "hint": "İlk satıra sütun başlıklarını yazın. Her satıra bir etiket ve 1 ila 4 değer girin. Alanları sekme, virgül veya noktalı virgülle ayırın. Etiketler eşit aralıklarla gösterilir.",
+  "sampleTitle": "Haftalık siparişler",
+  "sample": "Hafta,İnternetten,Mağazadan\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "zero": "Dikey eksene sıfırı dahil et",
+  "chart": "Çizgi grafik",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "empty": "Başlık satırı ve en az iki veri satırı bulunan bir tablo yapıştırın.",
+  "header": "İlk sütuna ve her veri serisine bir ad verin. 1 ile 4 arasında seri kullanın ve her birine farklı bir ad verin.",
+  "invalid": "{row}. satırı kontrol edin. Bir etiket ve her seri için bir sayı girin. Virgülden önce en fazla 9, sonra en fazla 4 rakam kullanın. Binlik ayırıcı eklemeyin.",
+  "limit": "2 ile 60 arasında veri satırı kullanın. Etiketler ve sütun adları 20, grafik başlığı 45 karakteri geçmemelidir.",
+  "format": "Tablodaki ayırıcıları ve tırnak işaretlerini kontrol edin.",
+  "failed": "Grafik indirilemedi. Diğer biçimi deneyin."
+}

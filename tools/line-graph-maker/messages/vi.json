@@ -1,0 +1,19 @@
+{
+  "title": "Tiêu đề biểu đồ (không bắt buộc)",
+  "data": "Dữ liệu biểu đồ",
+  "hint": "Nhập tên cột ở hàng đầu. Mỗi hàng tiếp theo gồm một nhãn và 1–4 giá trị, ngăn cách bằng tab, dấu phẩy hoặc dấu chấm phẩy. Các nhãn cách đều nhau.",
+  "sampleTitle": "Số đơn hàng theo tuần",
+  "sample": "Tuần,Trực tuyến,Tại cửa hàng\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Xóa hết",
+  "example": "Tải ví dụ",
+  "zero": "Hiển thị mốc 0 trên trục tung",
+  "chart": "Biểu đồ đường",
+  "png": "Tải PNG",
+  "svg": "Tải SVG",
+  "empty": "Dán bảng có hàng tiêu đề và ít nhất 2 hàng dữ liệu.",
+  "header": "Đặt tên cho cột đầu tiên và 1–4 chuỗi dữ liệu. Mỗi chuỗi cần có tên riêng.",
+  "invalid": "Kiểm tra hàng {row}. Nhập một nhãn và một số cho mỗi chuỗi. Mỗi số có tối đa 9 chữ số ở phần nguyên và 4 chữ số ở phần thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "limit": "Nhập từ 2 đến 60 hàng dữ liệu. Mỗi nhãn hoặc tên cột dài tối đa 20 ký tự và tiêu đề tối đa 45 ký tự.",
+  "format": "Kiểm tra dấu phân cách và dấu ngoặc kép trong bảng.",
+  "failed": "Không tải được biểu đồ. Hãy thử định dạng còn lại."
+}

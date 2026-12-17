@@ -2458,6 +2458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-animated-sticker-checker",
   },
   {
+    category: "diagram",
+    name: "إنشاء رسم بياني خطي",
+    slug: "line-graph-maker",
+  },
+  {
     category: "math",
     name: "حاسبة الانحدار الخطي",
     slug: "linear-regression-calculator",

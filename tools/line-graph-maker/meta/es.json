@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos de líneas",
+  "description": "Pega datos de una hoja de cálculo para crear un gráfico de hasta cuatro líneas. Compara tendencias en una misma escala y descarga el gráfico en PNG o SVG."
+}

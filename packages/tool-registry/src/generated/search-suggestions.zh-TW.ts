@@ -2458,6 +2458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-animated-sticker-checker",
   },
   {
+    category: "diagram",
+    name: "線上折線圖產生器",
+    slug: "line-graph-maker",
+  },
+  {
     category: "math",
     name: "線性迴歸計算機",
     slug: "linear-regression-calculator",
