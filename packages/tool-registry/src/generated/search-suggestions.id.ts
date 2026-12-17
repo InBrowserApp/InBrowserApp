@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Anotasi Gambar",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Hapus Latar Belakang Gambar",
     slug: "image-background-remover",
   },

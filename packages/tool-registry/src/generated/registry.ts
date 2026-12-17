@@ -51787,6 +51787,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["step-viewer", "mesh-inspector"],
   },
   {
+    slug: "image-annotator",
+    category: "image",
+    icon: "file-pen-line",
+    tags: [
+      "image annotator",
+      "annotate image",
+      "screenshot markup",
+      "add arrows to image",
+      "draw on photos",
+      "numbered steps",
+      "add text to image",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة شروحات إلى الصور",
+        description:
+          "أضف أسهمًا ومستطيلات وخطوات مرقّمة ونصوصًا إلى الصور ولقطات الشاشة. الصق صورة أو افتحها في المتصفح ونزّلها بصيغة PNG بدقتها الأصلية.",
+      },
+      de: {
+        name: "Bilder beschriften und markieren",
+        description:
+          "Füge Pfeile, Rahmen, nummerierte Schritte und Text in Screenshots und Fotos ein. Speichere das Ergebnis direkt im Browser als PNG in voller Auflösung.",
+      },
+      en: {
+        name: "Image Annotator",
+        description:
+          "Annotate screenshots and photos with arrows, boxes, numbered steps and text. Paste or open an image and save a full-resolution PNG in your browser.",
+      },
+      es: {
+        name: "Anotar imágenes",
+        description:
+          "Añade flechas, recuadros, números y texto a capturas de pantalla y fotos. Abre o pega una imagen y descarga un PNG con la resolución original.",
+      },
+      fr: {
+        name: "Annoter une image",
+        description:
+          "Ajoutez des flèches, des cadres, des numéros et du texte à vos captures d’écran et photos. Collez ou ouvrez une image et exportez le PNG en taille réelle.",
+      },
+      he: {
+        name: "הוספת סימונים לתמונות",
+        description:
+          "הוסיפו לתמונות ולצילומי מסך חצים, מסגרות, שלבים ממוספרים וטקסט. הדביקו או פתחו תמונה בדפדפן והורידו קובץ PNG ברזולוציה המקורית.",
+      },
+      hi: {
+        name: "इमेज पर निशान लगाएँ",
+        description:
+          "स्क्रीनशॉट और फ़ोटो पर तीर, आयत, स्टेप नंबर और टेक्स्ट जोड़ें। इमेज पेस्ट करें या खोलें और ब्राउज़र में मूल रिज़ॉल्यूशन पर PNG सेव करें।",
+      },
+      id: {
+        name: "Anotasi Gambar",
+        description:
+          "Tambahkan panah, kotak, nomor langkah, dan teks pada tangkapan layar atau foto. Tempel atau buka gambar lalu simpan PNG dengan resolusi asli di browser.",
+      },
+      it: {
+        name: "Annotare immagini",
+        description:
+          "Aggiungi frecce, riquadri, numeri e testo a screenshot e foto. Apri o incolla un’immagine nel browser e scarica il PNG alla risoluzione originale.",
+      },
+      ja: {
+        name: "画像に注釈を追加",
+        description:
+          "スクリーンショットを貼り付けるか写真を開き、矢印、囲み枠、手順番号、文字を書き込めます。ブラウザー上で編集し、元の解像度のまま PNG で保存できます。",
+      },
+      ko: {
+        name: "이미지에 주석 달기",
+        description:
+          "스크린샷을 붙여넣거나 사진을 열어 화살표, 사각형, 단계별 번호와 글자를 추가하세요. 브라우저에서 편집한 이미지를 원본 해상도의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Anotasi Imej",
+        description:
+          "Tambahkan anak panah, kotak, nombor langkah dan teks pada tangkapan skrin atau foto. Tampal atau buka imej dan simpan PNG pada resolusi asal dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeeldingen annoteren",
+        description:
+          "Voeg pijlen, kaders, genummerde stappen en tekst toe aan screenshots en foto’s. Sla het resultaat in je browser op als PNG in de oorspronkelijke resolutie.",
+      },
+      no: {
+        name: "Marker og skriv på bilder",
+        description:
+          "Legg til piler, rammer, nummererte trinn og tekst på skjermbilder og bilder. Lagre resultatet som PNG i full oppløsning direkte i nettleseren.",
+      },
+      pl: {
+        name: "Dodawanie adnotacji do obrazów",
+        description:
+          "Dodaj strzałki, ramki, numery kroków i tekst do zrzutów ekranu i zdjęć. Zapisz obraz jako PNG w pełnej rozdzielczości bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Anotar imagens",
+        description:
+          "Adicione setas, quadros, números e texto a capturas de tela e fotos. Abra ou cole uma imagem no navegador e baixe o PNG na resolução original.",
+      },
+      ru: {
+        name: "Разметка изображений",
+        description:
+          "Добавляйте стрелки, рамки, номера шагов и текст на скриншоты и фотографии. Сохраняйте результат в формате PNG в исходном разрешении прямо в браузере.",
+      },
+      sv: {
+        name: "Rita och skriv på bilder",
+        description:
+          "Lägg till pilar, ramar, numrerade steg och text på skärmbilder och foton. Spara resultatet som PNG i full upplösning direkt i webbläsaren.",
+      },
+      th: {
+        name: "ใส่คำอธิบายบนรูปภาพ",
+        description:
+          "วางภาพหน้าจอหรือเปิดรูปถ่าย แล้วเพิ่มลูกศร กรอบสี่เหลี่ยม หมายเลขขั้นตอน และข้อความในเบราว์เซอร์ บันทึกเป็นไฟล์ PNG ที่ความละเอียดเดิมได้ทันที",
+      },
+      tr: {
+        name: "Görsel işaretleme",
+        description:
+          "Ekran görüntülerine ve fotoğraflara ok, çerçeve, numara ve metin ekleyin. Görseli tarayıcıda açın veya yapıştırın ve özgün çözünürlükte PNG olarak indirin.",
+      },
+      vi: {
+        name: "Thêm chú thích vào ảnh",
+        description:
+          "Dán ảnh chụp màn hình hoặc mở ảnh để thêm mũi tên, khung chữ nhật, số thứ tự và văn bản ngay trong trình duyệt. Lưu ảnh PNG với độ phân giải gốc.",
+      },
+      "zh-CN": {
+        name: "图片标注工具",
+        description:
+          "粘贴截图或打开照片，用箭头、矩形框、步骤编号和文字标出重点。直接在浏览器中标注，按原图分辨率下载 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "圖片標註工具",
+        description:
+          "貼上螢幕截圖或開啟相片，用箭頭、矩形框、步驟編號和文字標示重點。直接在瀏覽器中標註，並以原始解析度下載 PNG 圖片。",
+      },
+    },
+    relatedTools: [
+      "image-redactor",
+      "image-cropper",
+      "screenshot-stitcher",
+      "annotate-pdf",
+    ],
+  },
+  {
     slug: "image-background-remover",
     category: "image",
     icon: "scissors",
@@ -177405,6 +177542,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["step-viewer", "mesh-inspector"],
+  },
+  "image-annotator": {
+    slug: "image-annotator",
+    category: "image",
+    icon: "file-pen-line",
+    tags: [
+      "image annotator",
+      "annotate image",
+      "screenshot markup",
+      "add arrows to image",
+      "draw on photos",
+      "numbered steps",
+      "add text to image",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة شروحات إلى الصور",
+        description:
+          "أضف أسهمًا ومستطيلات وخطوات مرقّمة ونصوصًا إلى الصور ولقطات الشاشة. الصق صورة أو افتحها في المتصفح ونزّلها بصيغة PNG بدقتها الأصلية.",
+      },
+      de: {
+        name: "Bilder beschriften und markieren",
+        description:
+          "Füge Pfeile, Rahmen, nummerierte Schritte und Text in Screenshots und Fotos ein. Speichere das Ergebnis direkt im Browser als PNG in voller Auflösung.",
+      },
+      en: {
+        name: "Image Annotator",
+        description:
+          "Annotate screenshots and photos with arrows, boxes, numbered steps and text. Paste or open an image and save a full-resolution PNG in your browser.",
+      },
+      es: {
+        name: "Anotar imágenes",
+        description:
+          "Añade flechas, recuadros, números y texto a capturas de pantalla y fotos. Abre o pega una imagen y descarga un PNG con la resolución original.",
+      },
+      fr: {
+        name: "Annoter une image",
+        description:
+          "Ajoutez des flèches, des cadres, des numéros et du texte à vos captures d’écran et photos. Collez ou ouvrez une image et exportez le PNG en taille réelle.",
+      },
+      he: {
+        name: "הוספת סימונים לתמונות",
+        description:
+          "הוסיפו לתמונות ולצילומי מסך חצים, מסגרות, שלבים ממוספרים וטקסט. הדביקו או פתחו תמונה בדפדפן והורידו קובץ PNG ברזולוציה המקורית.",
+      },
+      hi: {
+        name: "इमेज पर निशान लगाएँ",
+        description:
+          "स्क्रीनशॉट और फ़ोटो पर तीर, आयत, स्टेप नंबर और टेक्स्ट जोड़ें। इमेज पेस्ट करें या खोलें और ब्राउज़र में मूल रिज़ॉल्यूशन पर PNG सेव करें।",
+      },
+      id: {
+        name: "Anotasi Gambar",
+        description:
+          "Tambahkan panah, kotak, nomor langkah, dan teks pada tangkapan layar atau foto. Tempel atau buka gambar lalu simpan PNG dengan resolusi asli di browser.",
+      },
+      it: {
+        name: "Annotare immagini",
+        description:
+          "Aggiungi frecce, riquadri, numeri e testo a screenshot e foto. Apri o incolla un’immagine nel browser e scarica il PNG alla risoluzione originale.",
+      },
+      ja: {
+        name: "画像に注釈を追加",
+        description:
+          "スクリーンショットを貼り付けるか写真を開き、矢印、囲み枠、手順番号、文字を書き込めます。ブラウザー上で編集し、元の解像度のまま PNG で保存できます。",
+      },
+      ko: {
+        name: "이미지에 주석 달기",
+        description:
+          "스크린샷을 붙여넣거나 사진을 열어 화살표, 사각형, 단계별 번호와 글자를 추가하세요. 브라우저에서 편집한 이미지를 원본 해상도의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Anotasi Imej",
+        description:
+          "Tambahkan anak panah, kotak, nombor langkah dan teks pada tangkapan skrin atau foto. Tampal atau buka imej dan simpan PNG pada resolusi asal dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeeldingen annoteren",
+        description:
+          "Voeg pijlen, kaders, genummerde stappen en tekst toe aan screenshots en foto’s. Sla het resultaat in je browser op als PNG in de oorspronkelijke resolutie.",
+      },
+      no: {
+        name: "Marker og skriv på bilder",
+        description:
+          "Legg til piler, rammer, nummererte trinn og tekst på skjermbilder og bilder. Lagre resultatet som PNG i full oppløsning direkte i nettleseren.",
+      },
+      pl: {
+        name: "Dodawanie adnotacji do obrazów",
+        description:
+          "Dodaj strzałki, ramki, numery kroków i tekst do zrzutów ekranu i zdjęć. Zapisz obraz jako PNG w pełnej rozdzielczości bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Anotar imagens",
+        description:
+          "Adicione setas, quadros, números e texto a capturas de tela e fotos. Abra ou cole uma imagem no navegador e baixe o PNG na resolução original.",
+      },
+      ru: {
+        name: "Разметка изображений",
+        description:
+          "Добавляйте стрелки, рамки, номера шагов и текст на скриншоты и фотографии. Сохраняйте результат в формате PNG в исходном разрешении прямо в браузере.",
+      },
+      sv: {
+        name: "Rita och skriv på bilder",
+        description:
+          "Lägg till pilar, ramar, numrerade steg och text på skärmbilder och foton. Spara resultatet som PNG i full upplösning direkt i webbläsaren.",
+      },
+      th: {
+        name: "ใส่คำอธิบายบนรูปภาพ",
+        description:
+          "วางภาพหน้าจอหรือเปิดรูปถ่าย แล้วเพิ่มลูกศร กรอบสี่เหลี่ยม หมายเลขขั้นตอน และข้อความในเบราว์เซอร์ บันทึกเป็นไฟล์ PNG ที่ความละเอียดเดิมได้ทันที",
+      },
+      tr: {
+        name: "Görsel işaretleme",
+        description:
+          "Ekran görüntülerine ve fotoğraflara ok, çerçeve, numara ve metin ekleyin. Görseli tarayıcıda açın veya yapıştırın ve özgün çözünürlükte PNG olarak indirin.",
+      },
+      vi: {
+        name: "Thêm chú thích vào ảnh",
+        description:
+          "Dán ảnh chụp màn hình hoặc mở ảnh để thêm mũi tên, khung chữ nhật, số thứ tự và văn bản ngay trong trình duyệt. Lưu ảnh PNG với độ phân giải gốc.",
+      },
+      "zh-CN": {
+        name: "图片标注工具",
+        description:
+          "粘贴截图或打开照片，用箭头、矩形框、步骤编号和文字标出重点。直接在浏览器中标注，按原图分辨率下载 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "圖片標註工具",
+        description:
+          "貼上螢幕截圖或開啟相片，用箭頭、矩形框、步驟編號和文字標示重點。直接在瀏覽器中標註，並以原始解析度下載 PNG 圖片。",
+      },
+    },
+    relatedTools: [
+      "image-redactor",
+      "image-cropper",
+      "screenshot-stitcher",
+      "annotate-pdf",
+    ],
   },
   "image-background-remover": {
     slug: "image-background-remover",

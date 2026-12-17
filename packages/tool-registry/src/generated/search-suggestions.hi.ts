@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "इमेज पर निशान लगाएँ",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "फ़ोटो का बैकग्राउंड हटाएँ",
     slug: "image-background-remover",
   },

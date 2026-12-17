@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ใส่คำอธิบายบนรูปภาพ",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "ลบพื้นหลังรูปภาพ",
     slug: "image-background-remover",
   },

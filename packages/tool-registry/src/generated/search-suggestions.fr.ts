@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Annoter une image",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Supprimer l’arrière-plan d’une image",
     slug: "image-background-remover",
   },

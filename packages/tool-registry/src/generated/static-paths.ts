@@ -35974,6 +35974,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-annotator",
+    language: "ar",
+  },
+  {
+    slug: "image-annotator",
+    language: "de",
+  },
+  {
+    slug: "image-annotator",
+    language: "en",
+  },
+  {
+    slug: "image-annotator",
+    language: "es",
+  },
+  {
+    slug: "image-annotator",
+    language: "fr",
+  },
+  {
+    slug: "image-annotator",
+    language: "he",
+  },
+  {
+    slug: "image-annotator",
+    language: "hi",
+  },
+  {
+    slug: "image-annotator",
+    language: "id",
+  },
+  {
+    slug: "image-annotator",
+    language: "it",
+  },
+  {
+    slug: "image-annotator",
+    language: "ja",
+  },
+  {
+    slug: "image-annotator",
+    language: "ko",
+  },
+  {
+    slug: "image-annotator",
+    language: "ms",
+  },
+  {
+    slug: "image-annotator",
+    language: "nl",
+  },
+  {
+    slug: "image-annotator",
+    language: "no",
+  },
+  {
+    slug: "image-annotator",
+    language: "pl",
+  },
+  {
+    slug: "image-annotator",
+    language: "pt",
+  },
+  {
+    slug: "image-annotator",
+    language: "ru",
+  },
+  {
+    slug: "image-annotator",
+    language: "sv",
+  },
+  {
+    slug: "image-annotator",
+    language: "th",
+  },
+  {
+    slug: "image-annotator",
+    language: "tr",
+  },
+  {
+    slug: "image-annotator",
+    language: "vi",
+  },
+  {
+    slug: "image-annotator",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-annotator",
+    language: "zh-TW",
+  },
+  {
     slug: "image-background-remover",
     language: "ar",
   },

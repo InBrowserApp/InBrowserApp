@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "הוספת סימונים לתמונות",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "הסרת רקע מתמונה",
     slug: "image-background-remover",
   },

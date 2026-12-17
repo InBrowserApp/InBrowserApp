@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Thêm chú thích vào ảnh",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Xóa nền ảnh",
     slug: "image-background-remover",
   },

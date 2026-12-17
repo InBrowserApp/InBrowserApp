@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görsel işaretleme",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Görsel Arka Planını Kaldırma",
     slug: "image-background-remover",
   },

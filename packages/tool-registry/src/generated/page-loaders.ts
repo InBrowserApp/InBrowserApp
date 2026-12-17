@@ -483,6 +483,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ifc-viewer": () => import("@tool/ifc-viewer/page"),
   "iges-to-step-converter": () => import("@tool/iges-to-step-converter/page"),
   "iges-viewer": () => import("@tool/iges-viewer/page"),
+  "image-annotator": () => import("@tool/image-annotator/page"),
   "image-background-remover": () =>
     import("@tool/image-background-remover/page"),
   "image-brightness-contrast": () =>

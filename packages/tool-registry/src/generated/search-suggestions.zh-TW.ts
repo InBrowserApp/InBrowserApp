@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片標註工具",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "圖片去背",
     slug: "image-background-remover",
   },
