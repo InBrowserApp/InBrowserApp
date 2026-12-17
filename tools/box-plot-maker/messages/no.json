@@ -20,7 +20,7 @@
   "iqr": "Kvartilbredde (IQR)",
   "low": "Nedre utstikker",
   "high": "Øvre utstikker",
-  "outliers": "Uteliggere",
+  "outliers": "Antall uteliggere",
   "summary": "Statistiske nøkkeltall",
   "legend": "Streken i boksen viser medianen. Sirklene viser uteliggere."
 }

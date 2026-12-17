@@ -20,7 +20,7 @@
   "iqr": "Écart interquartile (IQR)",
   "low": "Moustache inférieure",
   "high": "Moustache supérieure",
-  "outliers": "Valeurs atypiques",
+  "outliers": "Nombre de valeurs atypiques",
   "summary": "Résumé statistique",
   "legend": "Le trait dans la boîte indique la médiane. Les cercles signalent les valeurs atypiques."
 }

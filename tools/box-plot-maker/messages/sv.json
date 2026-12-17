@@ -20,7 +20,7 @@
   "iqr": "Kvartilavstånd (IQR)",
   "low": "Nedre sprötets ändpunkt",
   "high": "Övre sprötets ändpunkt",
-  "outliers": "Utliggare",
+  "outliers": "Antal utliggare",
   "summary": "Beskrivande statistik",
   "legend": "Strecket i lådan visar medianen. Cirklar markerar utliggare."
 }

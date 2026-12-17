@@ -20,7 +20,7 @@
   "iqr": "Rango intercuartílico (IQR)",
   "low": "Bigote inferior",
   "high": "Bigote superior",
-  "outliers": "Valores atípicos",
+  "outliers": "Número de valores atípicos",
   "summary": "Resumen estadístico",
   "legend": "La línea dentro de la caja indica la mediana. Los círculos señalan los valores atípicos."
 }

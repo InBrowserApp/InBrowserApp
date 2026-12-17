@@ -20,7 +20,7 @@
   "iqr": "Interkwartielafstand (IQR)",
   "low": "Onderste whisker",
   "high": "Bovenste whisker",
-  "outliers": "Uitschieters",
+  "outliers": "Aantal uitschieters",
   "summary": "Statistische kengetallen",
   "legend": "De lijn in de box geeft de mediaan aan. Cirkels geven uitschieters aan."
 }

@@ -20,7 +20,7 @@
   "iqr": "Amplitude interquartil (IQR)",
   "low": "Bigode inferior",
   "high": "Bigode superior",
-  "outliers": "Valores atípicos",
+  "outliers": "Quantidade de valores atípicos",
   "summary": "Resumo estatístico",
   "legend": "A linha dentro da caixa indica a mediana. Os círculos representam os valores atípicos."
 }

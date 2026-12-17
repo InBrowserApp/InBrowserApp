@@ -53,7 +53,7 @@ test("exports the visible plot, copies statistics, clears and recovers from inva
   click(m.copy)
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("Upper whisker — 8")
+    expect.stringContaining("Upper whisker — 8\nOutlier count — 1")
   )
   click(m.clear)
   expect(screen.getByText(m.empty)).toBeTruthy()

@@ -20,7 +20,7 @@
   "iqr": "Scarto interquartile (IQR)",
   "low": "Baffo inferiore",
   "high": "Baffo superiore",
-  "outliers": "Valori anomali",
+  "outliers": "Numero di valori anomali",
   "summary": "Riepilogo statistico",
   "legend": "La linea nella scatola indica la mediana. I cerchi segnalano i valori anomali."
 }

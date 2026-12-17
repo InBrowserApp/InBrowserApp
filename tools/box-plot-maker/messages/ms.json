@@ -20,7 +20,7 @@
   "iqr": "Julat antara kuartil (IQR)",
   "low": "Hujung misai bawah",
   "high": "Hujung misai atas",
-  "outliers": "Nilai terpencil",
+  "outliers": "Bilangan nilai terpencil",
   "summary": "Ringkasan statistik",
   "legend": "Garis di dalam kotak menunjukkan median. Bulatan menandakan nilai terpencil."
 }

@@ -20,7 +20,7 @@
   "iqr": "Rozstęp międzykwartylowy (IQR)",
   "low": "Dolny wąs",
   "high": "Górny wąs",
-  "outliers": "Wartości odstające",
+  "outliers": "Liczba wartości odstających",
   "summary": "Statystyki opisowe",
   "legend": "Linia w pudełku oznacza medianę. Kółka oznaczają wartości odstające."
 }

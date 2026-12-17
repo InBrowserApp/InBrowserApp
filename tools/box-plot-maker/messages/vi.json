@@ -20,7 +20,7 @@
   "iqr": "Khoảng tứ phân vị (IQR)",
   "low": "Đầu râu dưới",
   "high": "Đầu râu trên",
-  "outliers": "Giá trị ngoại lệ",
+  "outliers": "Số giá trị ngoại lệ",
   "summary": "Thống kê tóm tắt",
   "legend": "Vạch trong hộp biểu thị trung vị. Các vòng tròn đánh dấu giá trị ngoại lệ."
 }

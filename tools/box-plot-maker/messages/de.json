@@ -20,7 +20,7 @@
   "iqr": "Interquartilsabstand (IQR)",
   "low": "Untere Antenne",
   "high": "Obere Antenne",
-  "outliers": "Ausreißer",
+  "outliers": "Anzahl der Ausreißer",
   "summary": "Statistische Kennzahlen",
   "legend": "Der Strich in der Box markiert den Median. Kreise kennzeichnen Ausreißer."
 }

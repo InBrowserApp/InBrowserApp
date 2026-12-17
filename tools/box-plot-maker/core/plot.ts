@@ -59,7 +59,7 @@ export function analyze(text: string, lang: string) {
   const label = (v: Decimal) =>
     format.format(v.isZero() ? 0 : (v.toFixed() as `${number}`))
   const stats = {
-    count: String(count),
+    count: format.format(count),
     min: label(min),
     q1: label(q1),
     median: label(median),
@@ -68,7 +68,7 @@ export function analyze(text: string, lang: string) {
     iqr: label(iqr),
     low: label(low),
     high: label(high),
-    outliers: String(outside.length),
+    outliers: format.format(outside.length),
   }
   const ticks = range.isZero() ? [min] : [min, min.plus(range.div(2)), max]
   return {

@@ -22,6 +22,7 @@ export default function BoxPlotMaker({
   useEffect(() => setReady(true), [])
   const source = useRef<HTMLTextAreaElement>(null)
   const svg = useRef<SVGSVGElement>(null)
+  const hasText = text.trim().length > 0
   const chart = analyze(text, lang)
   const error =
     chart.kind === "invalid"
@@ -160,12 +161,12 @@ export default function BoxPlotMaker({
             className="min-h-10"
             disabled={!ready}
             onClick={() => {
-              setText(text.trim() ? "" : example)
+              setText(hasText ? "" : example)
               source.current!.focus()
             }}
           >
-            {text.trim() ? <Eraser /> : <BookOpen />}
-            {text.trim() ? m.clear : m.example}
+            {hasText ? <Eraser /> : <BookOpen />}
+            {hasText ? m.clear : m.example}
           </Button>
         </div>
         <Textarea

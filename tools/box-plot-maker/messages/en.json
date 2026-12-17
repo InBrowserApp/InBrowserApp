@@ -20,7 +20,7 @@
   "iqr": "Interquartile range (IQR)",
   "low": "Lower whisker",
   "high": "Upper whisker",
-  "outliers": "Outliers",
+  "outliers": "Outlier count",
   "summary": "Summary statistics",
   "legend": "The line inside the box marks the median. Circles mark outliers."
 }

@@ -20,7 +20,7 @@
   "iqr": "Çeyrekler açıklığı (IQR)",
   "low": "Alt bıyık",
   "high": "Üst bıyık",
-  "outliers": "Aykırı değerler",
+  "outliers": "Aykırı değer sayısı",
   "summary": "Özet istatistikler",
   "legend": "Kutunun içindeki çizgi medyanı, daireler aykırı değerleri gösterir."
 }

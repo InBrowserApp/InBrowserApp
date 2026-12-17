@@ -20,7 +20,7 @@
   "iqr": "Jangkauan antarkuartil (IQR)",
   "low": "Ujung garis bawah",
   "high": "Ujung garis atas",
-  "outliers": "Pencilan",
+  "outliers": "Jumlah pencilan",
   "summary": "Ringkasan statistik",
   "legend": "Garis di dalam kotak menunjukkan median. Lingkaran menandai pencilan."
 }
