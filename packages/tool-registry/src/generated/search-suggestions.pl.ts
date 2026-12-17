@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "Generator wykreślanek",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Wypełnianie szablonów Word z pliku CSV",
     slug: "word-template-filler",

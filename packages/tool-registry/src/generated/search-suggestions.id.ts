@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "Pembuat Teka-Teki Cari Kata",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Pengisi Templat Word",
     slug: "word-template-filler",

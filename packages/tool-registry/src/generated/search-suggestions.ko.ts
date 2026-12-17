@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "낱말 찾기 퍼즐 만들기",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Word 서식 파일 채우기",
     slug: "word-template-filler",

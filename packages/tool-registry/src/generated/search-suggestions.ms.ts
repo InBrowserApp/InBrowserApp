@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "Penjana Teka-Teki Cari Perkataan",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Pengisi Templat Word",
     slug: "word-template-filler",

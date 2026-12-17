@@ -87126,6 +87126,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-search-maker",
+    language: "ar",
+  },
+  {
+    slug: "word-search-maker",
+    language: "de",
+  },
+  {
+    slug: "word-search-maker",
+    language: "en",
+  },
+  {
+    slug: "word-search-maker",
+    language: "es",
+  },
+  {
+    slug: "word-search-maker",
+    language: "fr",
+  },
+  {
+    slug: "word-search-maker",
+    language: "he",
+  },
+  {
+    slug: "word-search-maker",
+    language: "hi",
+  },
+  {
+    slug: "word-search-maker",
+    language: "id",
+  },
+  {
+    slug: "word-search-maker",
+    language: "it",
+  },
+  {
+    slug: "word-search-maker",
+    language: "ja",
+  },
+  {
+    slug: "word-search-maker",
+    language: "ko",
+  },
+  {
+    slug: "word-search-maker",
+    language: "ms",
+  },
+  {
+    slug: "word-search-maker",
+    language: "nl",
+  },
+  {
+    slug: "word-search-maker",
+    language: "no",
+  },
+  {
+    slug: "word-search-maker",
+    language: "pl",
+  },
+  {
+    slug: "word-search-maker",
+    language: "pt",
+  },
+  {
+    slug: "word-search-maker",
+    language: "ru",
+  },
+  {
+    slug: "word-search-maker",
+    language: "sv",
+  },
+  {
+    slug: "word-search-maker",
+    language: "th",
+  },
+  {
+    slug: "word-search-maker",
+    language: "tr",
+  },
+  {
+    slug: "word-search-maker",
+    language: "vi",
+  },
+  {
+    slug: "word-search-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-search-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "word-template-filler",
     language: "ar",
   },

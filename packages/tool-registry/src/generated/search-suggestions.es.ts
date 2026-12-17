@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "Generador de sopas de letras",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Rellenar plantillas de Word",
     slug: "word-template-filler",

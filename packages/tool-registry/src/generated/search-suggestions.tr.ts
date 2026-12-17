@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "Kelime Avı Oluşturucu",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Word Şablonu Doldur",
     slug: "word-template-filler",

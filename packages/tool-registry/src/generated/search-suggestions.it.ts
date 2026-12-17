@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "Generatore di crucipuzzle",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Compila modelli Word",
     slug: "word-template-filler",
