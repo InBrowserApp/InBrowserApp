@@ -1,0 +1,23 @@
+{
+  "data": "Série de données",
+  "hint": "Séparez les nombres par des espaces, des points-virgules ou des sauts de ligne. Omettez les séparateurs de milliers.",
+  "example": "Charger un exemple",
+  "clear": "Tout effacer",
+  "plot": "Histogramme",
+  "download": "Télécharger le SVG",
+  "copy": "Copier le tableau",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "empty": "Saisissez au moins deux valeurs pour tracer l’histogramme.",
+  "invalid": "Vérifiez la valeur en position {position}. Utilisez au maximum 12 chiffres avant la virgule et 6 après.",
+  "limit": "La saisie est limitée à 10 000 valeurs et 200 000 caractères.",
+  "bins": "Nombre de classes",
+  "auto": "Automatique",
+  "constant": "Toutes les valeurs sont identiques. Le graphique affiche donc une seule barre.",
+  "table": "Tableau des effectifs et des fréquences",
+  "interval": "Intervalle",
+  "frequency": "Effectif",
+  "share": "Pourcentage",
+  "total": "Total",
+  "rule": "Chaque intervalle inclut sa borne inférieure. Seul le dernier inclut sa borne supérieure. Les bornes affichées peuvent être arrondies."
+}

@@ -1,0 +1,23 @@
+{
+  "data": "Dữ liệu",
+  "hint": "Phân tách các số bằng khoảng trắng, dấu chấm phẩy hoặc xuống dòng. Không dùng dấu phân cách hàng nghìn.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa hết",
+  "plot": "Biểu đồ tần số ghép nhóm",
+  "download": "Tải SVG",
+  "copy": "Sao chép bảng",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "empty": "Nhập ít nhất hai giá trị để vẽ biểu đồ.",
+  "invalid": "Kiểm tra giá trị thứ {position}. Nhập tối đa 12 chữ số trước dấu phẩy thập phân và 6 chữ số sau dấu phẩy.",
+  "limit": "Nhập tối đa 10.000 giá trị với tổng độ dài không quá 200.000 ký tự.",
+  "bins": "Số nhóm",
+  "auto": "Tự động",
+  "constant": "Tất cả các giá trị đều bằng nhau nên biểu đồ chỉ có một cột.",
+  "table": "Bảng tần số",
+  "interval": "Khoảng giá trị",
+  "frequency": "Tần số",
+  "share": "Tỷ lệ phần trăm",
+  "total": "Tổng",
+  "rule": "Mỗi khoảng đều bao gồm cận dưới. Chỉ khoảng cuối cùng bao gồm cả cận trên. Các cận có thể được làm tròn khi hiển thị."
+}

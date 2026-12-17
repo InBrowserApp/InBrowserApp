@@ -1,0 +1,4 @@
+{
+  "name": "Histogram Oluşturucu",
+  "description": "Sayıları yapıştırarak histogram oluşturun. Sınıf sayısını ayarlayın, yüzdeleri içeren frekans tablosunu kopyalayın ve grafiği SVG olarak indirin."
+}

@@ -1,0 +1,23 @@
+{
+  "data": "Kumpulan data",
+  "hint": "Pisahkan angka dengan spasi, titik koma, atau baris baru. Jangan gunakan pemisah ribuan.",
+  "example": "Gunakan contoh",
+  "clear": "Hapus semua",
+  "plot": "Histogram",
+  "download": "Unduh SVG",
+  "copy": "Salin tabel",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "empty": "Masukkan minimal dua nilai untuk membuat histogram.",
+  "invalid": "Periksa nilai ke-{position}. Gunakan hingga 12 digit sebelum koma desimal dan 6 digit setelahnya.",
+  "limit": "Masukkan maksimal 10.000 nilai dan 200.000 karakter.",
+  "bins": "Jumlah kelas",
+  "auto": "Otomatis",
+  "constant": "Semua nilai sama, jadi grafik hanya menampilkan satu batang.",
+  "table": "Tabel frekuensi",
+  "interval": "Interval",
+  "frequency": "Frekuensi",
+  "share": "Persentase",
+  "total": "Total",
+  "rule": "Setiap interval mencakup batas bawahnya. Hanya interval terakhir yang mencakup batas atasnya. Batas yang ditampilkan mungkin sudah dibulatkan."
+}

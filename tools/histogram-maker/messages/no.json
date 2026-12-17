@@ -1,0 +1,23 @@
+{
+  "data": "Datasett",
+  "hint": "Skill tallene med mellomrom, semikolon eller linjeskift. Ikke bruk tusenskilletegn.",
+  "example": "Vis eksempel",
+  "clear": "Tøm",
+  "plot": "Histogram",
+  "download": "Last ned SVG",
+  "copy": "Kopier tabell",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "empty": "Skriv inn minst to verdier for å tegne histogrammet.",
+  "invalid": "Sjekk verdien på plass {position}. Bruk høyst 12 sifre før og 6 sifre etter kommaet.",
+  "limit": "Bruk høyst 10 000 verdier og 200 000 tegn.",
+  "bins": "Antall intervaller",
+  "auto": "Automatisk",
+  "constant": "Alle verdiene er like, så histogrammet har bare én søyle.",
+  "table": "Frekvenstabell",
+  "interval": "Intervall",
+  "frequency": "Frekvens",
+  "share": "Prosentandel",
+  "total": "Totalt",
+  "rule": "Nedre grense er med i hvert intervall. Bare det siste intervallet tar med øvre grense. Grensene som vises, kan være avrundet."
+}

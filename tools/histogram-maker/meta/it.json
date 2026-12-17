@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di istogrammi",
+  "description": "Incolla i dati per creare un istogramma. Regola il numero di classi, copia la tabella delle frequenze con le percentuali e scarica il grafico in SVG."
+}

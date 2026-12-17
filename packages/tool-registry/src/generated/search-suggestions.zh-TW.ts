@@ -1823,6 +1823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "highwayhash-hash-text-or-file",
   },
   {
+    category: "math",
+    name: "直方圖產生器",
+    slug: "histogram-maker",
+  },
+  {
     category: "crypto",
     name: "HMAC 產生器",
     slug: "hmac-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Générateur d’histogrammes",
+  "description": "Collez vos données pour tracer un histogramme. Ajustez le nombre de classes, copiez le tableau des effectifs et des pourcentages ou téléchargez le graphique en SVG."
+}

@@ -33490,6 +33490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "histogram-maker",
+    language: "ar",
+  },
+  {
+    slug: "histogram-maker",
+    language: "de",
+  },
+  {
+    slug: "histogram-maker",
+    language: "en",
+  },
+  {
+    slug: "histogram-maker",
+    language: "es",
+  },
+  {
+    slug: "histogram-maker",
+    language: "fr",
+  },
+  {
+    slug: "histogram-maker",
+    language: "he",
+  },
+  {
+    slug: "histogram-maker",
+    language: "hi",
+  },
+  {
+    slug: "histogram-maker",
+    language: "id",
+  },
+  {
+    slug: "histogram-maker",
+    language: "it",
+  },
+  {
+    slug: "histogram-maker",
+    language: "ja",
+  },
+  {
+    slug: "histogram-maker",
+    language: "ko",
+  },
+  {
+    slug: "histogram-maker",
+    language: "ms",
+  },
+  {
+    slug: "histogram-maker",
+    language: "nl",
+  },
+  {
+    slug: "histogram-maker",
+    language: "no",
+  },
+  {
+    slug: "histogram-maker",
+    language: "pl",
+  },
+  {
+    slug: "histogram-maker",
+    language: "pt",
+  },
+  {
+    slug: "histogram-maker",
+    language: "ru",
+  },
+  {
+    slug: "histogram-maker",
+    language: "sv",
+  },
+  {
+    slug: "histogram-maker",
+    language: "th",
+  },
+  {
+    slug: "histogram-maker",
+    language: "tr",
+  },
+  {
+    slug: "histogram-maker",
+    language: "vi",
+  },
+  {
+    slug: "histogram-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "histogram-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "hmac-generator",
     language: "ar",
   },

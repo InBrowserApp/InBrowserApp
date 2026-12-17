@@ -1,0 +1,23 @@
+{
+  "data": "Datensatz",
+  "hint": "Trenne Zahlen durch Leerzeichen, Semikolons oder Zeilenumbrüche. Lass Tausendertrennzeichen weg.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "plot": "Histogramm",
+  "download": "SVG herunterladen",
+  "copy": "Tabelle kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "empty": "Gib mindestens zwei Werte ein, um das Histogramm zu zeichnen.",
+  "invalid": "Prüfe den Wert an Position {position}. Verwende höchstens 12 Stellen vor und 6 Stellen nach dem Komma.",
+  "limit": "Verwende höchstens 10.000 Werte und 200.000 Zeichen.",
+  "bins": "Anzahl der Klassen",
+  "auto": "Automatisch",
+  "constant": "Alle Werte sind gleich. Daher zeigt das Histogramm nur eine Säule.",
+  "table": "Häufigkeitstabelle",
+  "interval": "Intervall",
+  "frequency": "Häufigkeit",
+  "share": "Anteil in Prozent",
+  "total": "Gesamt",
+  "rule": "Die untere Grenze gehört jeweils zum Intervall, die obere nur beim letzten Intervall. Die angezeigten Grenzen können gerundet sein."
+}

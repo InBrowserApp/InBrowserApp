@@ -1,0 +1,4 @@
+{
+  "name": "Histogram Maker",
+  "description": "Paste numbers to make a histogram. Adjust the number of bins, copy a frequency table with percentages and download the chart as an SVG."
+}

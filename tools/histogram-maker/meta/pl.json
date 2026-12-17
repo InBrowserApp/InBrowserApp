@@ -1,0 +1,4 @@
+{
+  "name": "Generator histogramów",
+  "description": "Wklej liczby, aby utworzyć histogram. Wybierz liczbę przedziałów, skopiuj tabelę liczebności z udziałami procentowymi lub pobierz wykres w formacie SVG."
+}

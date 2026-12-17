@@ -1,0 +1,23 @@
+{
+  "data": "Dati",
+  "hint": "Separa i numeri con spazi, punti e virgola o interruzioni di riga. Ometti i separatori delle migliaia.",
+  "example": "Carica esempio",
+  "clear": "Cancella tutto",
+  "plot": "Istogramma",
+  "download": "Scarica SVG",
+  "copy": "Copia tabella",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "empty": "Inserisci almeno due valori per tracciare l’istogramma.",
+  "invalid": "Controlla il valore in posizione {position}. Usa al massimo 12 cifre prima della virgola e 6 dopo.",
+  "limit": "Puoi inserire fino a 10.000 valori e 200.000 caratteri.",
+  "bins": "Numero di classi",
+  "auto": "Automatico",
+  "constant": "Tutti i valori sono uguali, quindi il grafico mostra una sola barra.",
+  "table": "Tabella delle frequenze",
+  "interval": "Intervallo",
+  "frequency": "Frequenza assoluta",
+  "share": "Percentuale",
+  "total": "Totale",
+  "rule": "Ogni intervallo include l’estremo inferiore. Solo l’ultimo include quello superiore. Gli estremi visualizzati possono essere arrotondati."
+}
