@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del punto di rugiada",
+  "description": "Calcola il punto di rugiada in °C o °F dalla temperatura e dall’umidità relativa dell’aria. Valuta il rischio di condensa su un vetro o una parete."
+}

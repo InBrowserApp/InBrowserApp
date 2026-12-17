@@ -1,0 +1,22 @@
+{
+  "readings": "Air and surface readings",
+  "unit": "Temperature unit",
+  "air": "Air temperature",
+  "humidity": "Relative humidity",
+  "surface": "Surface temperature (optional)",
+  "result": "Dew point",
+  "spread": "Air temperature minus dew point",
+  "above": "The surface is warmer than the dew point. Condensation is unlikely at these readings.",
+  "below": "The surface is at or below the dew point. Condensation is possible.",
+  "freezing": "Below freezing, ice can form at a different temperature. This calculation uses liquid water.",
+  "hint": "Enter a surface temperature to check for condensation.",
+  "empty": "Enter air temperature and relative humidity.",
+  "temperatureError": "Enter a temperature from −40 to 60 °C (−40 to 140 °F).",
+  "humidityError": "Enter a relative humidity above 0% and at most 100%.",
+  "rangeError": "The estimated dew point is below −40 °C (−40 °F), outside the range of this calculation.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

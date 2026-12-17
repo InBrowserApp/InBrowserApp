@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Calcolatore del punto di rugiada",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "Visualizzatore DICOM",
     slug: "dicom-viewer",

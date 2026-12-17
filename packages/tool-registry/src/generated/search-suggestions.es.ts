@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Calculadora del punto de rocío",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "Visor DICOM",
     slug: "dicom-viewer",

@@ -1,0 +1,22 @@
+{
+  "readings": "Målinger av luft og overflate",
+  "unit": "Temperaturenhet",
+  "air": "Lufttemperatur",
+  "humidity": "Relativ luftfuktighet",
+  "surface": "Overflatetemperatur (valgfritt)",
+  "result": "Duggpunkt",
+  "spread": "Lufttemperatur minus duggpunkt",
+  "above": "Overflatetemperaturen er høyere enn duggpunktet. Med disse måleverdiene er det lite sannsynlig at det dannes kondens.",
+  "below": "Overflatetemperaturen er lik eller lavere enn duggpunktet. Det kan dannes kondens.",
+  "freezing": "Under frysepunktet kan det dannes is ved en annen temperatur. Beregningen gjelder flytende vann.",
+  "hint": "Oppgi overflatetemperaturen for å sjekke om det kan dannes kondens.",
+  "empty": "Oppgi lufttemperatur og relativ luftfuktighet.",
+  "temperatureError": "Oppgi en temperatur fra −40 til 60 °C (−40 til 140 °F).",
+  "humidityError": "Oppgi en relativ luftfuktighet over 0 % og opptil 100 %.",
+  "rangeError": "Det beregnede duggpunktet er under −40 °C (−40 °F) og ligger utenfor området for denne beregningen.",
+  "clear": "Tøm alle felt",
+  "example": "Hent eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

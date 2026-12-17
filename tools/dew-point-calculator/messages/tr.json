@@ -1,0 +1,22 @@
+{
+  "readings": "Hava ve yüzey ölçümleri",
+  "unit": "Sıcaklık birimi",
+  "air": "Hava sıcaklığı",
+  "humidity": "Bağıl nem",
+  "surface": "Yüzey sıcaklığı (isteğe bağlı)",
+  "result": "Çiy noktası",
+  "spread": "Hava sıcaklığı ile çiy noktası farkı",
+  "above": "Yüzey sıcaklığı çiy noktasının üzerinde. Bu koşullarda yoğuşma olasılığı düşük.",
+  "below": "Yüzey sıcaklığı çiy noktasına eşit veya daha düşük. Yoğuşma olabilir.",
+  "freezing": "Donma noktasının altında buz farklı bir sıcaklıkta oluşabilir. Hesaplamada sıvı su esas alınır.",
+  "hint": "Yoğuşma riskini değerlendirmek için yüzey sıcaklığını girin.",
+  "empty": "Hava sıcaklığını ve bağıl nemi girin.",
+  "temperatureError": "−40 ile 60 °C (−40 ile 140 °F) arasında bir sıcaklık girin.",
+  "humidityError": "Bağıl nem %0’dan büyük ve en fazla %100 olmalıdır.",
+  "rangeError": "Tahmini çiy noktası −40 °C (−40 °F) değerinin altında ve hesaplama aralığının dışında.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

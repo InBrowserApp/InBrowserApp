@@ -1,0 +1,22 @@
+{
+  "readings": "Bacaan udara dan permukaan",
+  "unit": "Unit suhu",
+  "air": "Suhu udara",
+  "humidity": "Kelembapan relatif",
+  "surface": "Suhu permukaan (pilihan)",
+  "result": "Takat embun",
+  "spread": "Beza antara suhu udara dengan takat embun",
+  "above": "Suhu permukaan melebihi takat embun. Berdasarkan bacaan ini, kemungkinan pemeluwapan berlaku adalah rendah.",
+  "below": "Suhu permukaan sama dengan atau lebih rendah daripada takat embun. Pemeluwapan mungkin berlaku.",
+  "freezing": "Di bawah takat beku, ais boleh terbentuk pada suhu yang berbeza. Pengiraan ini berdasarkan air dalam keadaan cecair.",
+  "hint": "Masukkan suhu permukaan untuk menyemak kemungkinan pemeluwapan.",
+  "empty": "Masukkan suhu udara dan kelembapan relatif.",
+  "temperatureError": "Masukkan suhu dari −40 hingga 60 °C (−40 hingga 140 °F).",
+  "humidityError": "Kelembapan relatif mestilah melebihi 0% dan tidak melebihi 100%.",
+  "rangeError": "Anggaran takat embun kurang daripada −40 °C (−40 °F) dan di luar julat pengiraan.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -19966,6 +19966,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dew-point-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "de",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "en",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "es",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "he",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "id",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "it",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "no",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "th",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dew-point-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dicom-viewer",
     language: "ar",
   },

@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Калькулятор точки росы",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "Просмотр DICOM",
     slug: "dicom-viewer",

@@ -1,0 +1,22 @@
+{
+  "readings": "Metingen van lucht en oppervlak",
+  "unit": "Temperatuureenheid",
+  "air": "Luchttemperatuur",
+  "humidity": "Relatieve luchtvochtigheid",
+  "surface": "Oppervlaktetemperatuur (optioneel)",
+  "result": "Dauwpunt",
+  "spread": "Luchttemperatuur min dauwpunt",
+  "above": "De oppervlaktetemperatuur ligt boven het dauwpunt. Bij deze meetwaarden is condens onwaarschijnlijk.",
+  "below": "De oppervlaktetemperatuur ligt op of onder het dauwpunt. Er kan condens ontstaan.",
+  "freezing": "Onder het vriespunt kan ijs bij een andere temperatuur ontstaan. De berekening gaat uit van vloeibaar water.",
+  "hint": "Vul de oppervlaktetemperatuur in om te controleren of er condens kan ontstaan.",
+  "empty": "Vul de luchttemperatuur en de relatieve luchtvochtigheid in.",
+  "temperatureError": "Vul een temperatuur van −40 tot en met 60 °C (−40 tot en met 140 °F) in.",
+  "humidityError": "Vul een relatieve luchtvochtigheid van meer dan 0% en maximaal 100% in.",
+  "rangeError": "Het geschatte dauwpunt ligt onder −40 °C (−40 °F) en valt buiten het bereik van deze berekening.",
+  "clear": "Alles wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

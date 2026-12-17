@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de point de rosée",
+  "description": "Calculez le point de rosée en °C ou °F à partir de la température et de l’humidité relative de l’air. Évaluez le risque de condensation sur une vitre ou un mur."
+}

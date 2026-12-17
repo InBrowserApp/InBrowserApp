@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณจุดน้ำค้าง",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "โปรแกรมดูภาพ DICOM",
     slug: "dicom-viewer",

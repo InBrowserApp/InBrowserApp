@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Çiy Noktası Hesaplama",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "DICOM Görüntüleyicisi",
     slug: "dicom-viewer",
