@@ -1,0 +1,10 @@
+{
+  "size": "Tamaño de la tabla",
+  "paper": "Tamaño de papel",
+  "letter": "Carta estadounidense",
+  "blank": "Imprimir sin respuestas",
+  "print": "Imprimir o guardar en PDF",
+  "title": "Tabla de multiplicar",
+  "practice": "Práctica de multiplicación",
+  "hint": "Selecciona una celda o usa las flechas para ver la operación."
+}

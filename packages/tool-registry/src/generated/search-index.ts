@@ -75576,6 +75576,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "multiplication-chart",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "multiplication chart",
+      "times tables",
+      "multiplication table",
+      "multiplication facts",
+      "blank worksheet",
+      "printable",
+      "12x12",
+      "10x10",
+      "20x20",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول الضرب",
+        description:
+          "استكشف جداول الضرب من 9×9 إلى 20×20. اختر ناتجاً لمعرفة عامليه، ثم اطبع جدولاً كاملاً أو ورقة تدريب فارغة بحجم A4 أو US Letter.",
+      },
+      de: {
+        name: "Einmaleins-Tabelle",
+        description:
+          "Erkunde Einmaleins-Tabellen von 9×9 bis 20×20. Wähle ein Produkt, um seine Faktoren zu sehen, und drucke eine vollständige Tabelle oder ein leeres Übungsblatt auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Multiplication Chart",
+        description:
+          "Explore times tables from 9×9 to 20×20. Select a product to see its factors, then print a full multiplication chart or blank practice sheet on A4 or US Letter.",
+      },
+      es: {
+        name: "Tabla de multiplicar",
+        description:
+          "Explora tablas de 9 × 9 a 20 × 20. Selecciona un producto para ver sus factores e imprime una tabla completa o una hoja de práctica sin respuestas en A4 o carta.",
+      },
+      fr: {
+        name: "Table de multiplication",
+        description:
+          "Explorez des tables de 9 × 9 à 20 × 20. Sélectionnez un produit pour voir ses facteurs, puis imprimez une table complète ou une grille d’exercice vierge en A4 ou US Letter.",
+      },
+      he: {
+        name: "לוח הכפל",
+        description:
+          "גלו את לוח הכפל מ־9×9 ועד 20×20. בחרו מכפלה כדי לראות את הגורמים שלה, ואז הדפיסו לוח מלא או דף תרגול ריק בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "गुणा तालिका",
+        description:
+          "9×9 से 20×20 तक की गुणा तालिकाएँ देखें। गुणनफल चुनकर उसके गुणनखंड देखें, फिर A4 या US Letter पर पूरी तालिका या खाली अभ्यास शीट प्रिंट करें।",
+      },
+      id: {
+        name: "Tabel Perkalian",
+        description:
+          "Jelajahi tabel perkalian dari 9×9 hingga 20×20. Pilih hasil untuk melihat faktor-faktornya, lalu cetak tabel lengkap atau lembar latihan kosong pada A4 atau US Letter.",
+      },
+      it: {
+        name: "Tavola pitagorica",
+        description:
+          "Esplora le tabelline da 9 × 9 a 20 × 20. Seleziona un prodotto per vedere i fattori, poi stampa una tavola completa o una scheda senza risposte in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "掛け算表",
+        description:
+          "9×9 から 20×20 までの掛け算表を調べます。積を選んで掛ける数を確認し、完全な表や空欄の練習表を A4 または US Letter で印刷できます。",
+      },
+      ko: {
+        name: "곱셈표",
+        description:
+          "9×9부터 20×20까지 곱셈표를 살펴보세요. 곱을 선택해 두 수를 확인하고 전체 곱셈표나 빈 연습표를 A4 또는 US Letter 용지에 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Sifir",
+        description:
+          "Terokai jadual sifir daripada 9×9 hingga 20×20. Pilih hasil darab untuk melihat faktornya, kemudian cetak jadual lengkap atau helaian latihan kosong pada A4 atau US Letter.",
+      },
+      nl: {
+        name: "Tafelkaart",
+        description:
+          "Verken tafels van 9×9 tot 20×20. Selecteer een product om de factoren te zien en druk een volledige tabel of een leeg oefenblad af op A4 of US Letter.",
+      },
+      no: {
+        name: "Gangetabell",
+        description:
+          "Utforsk gangetabeller fra 9×9 til 20×20. Velg et produkt for å se faktorene, og skriv ut en full tabell eller et tomt øvingsark på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Tabliczka mnożenia",
+        description:
+          "Poznaj tabliczki mnożenia od 9×9 do 20×20. Wybierz iloczyn, aby zobaczyć czynniki, a następnie wydrukuj pełną tabelę lub pusty arkusz ćwiczeń na A4 albo US Letter.",
+      },
+      pt: {
+        name: "Tabuada de multiplicação",
+        description:
+          "Explore tabuadas de 9 × 9 a 20 × 20. Selecione um produto para ver seus fatores e imprima uma tabuada completa ou uma folha de exercícios sem respostas em A4 ou US Letter.",
+      },
+      ru: {
+        name: "Таблица умножения",
+        description:
+          "Изучайте таблицы умножения от 9×9 до 20×20. Выберите произведение, чтобы увидеть множители, и распечатайте полную таблицу или пустой лист для упражнений на A4 или US Letter.",
+      },
+      sv: {
+        name: "Multiplikationstabell",
+        description:
+          "Utforska multiplikationstabeller från 9×9 till 20×20. Välj en produkt för att se faktorerna och skriv ut en fullständig tabell eller ett tomt övningsblad på A4 eller US Letter.",
+      },
+      th: {
+        name: "ตารางสูตรคูณ",
+        description:
+          "สำรวจตารางสูตรคูณตั้งแต่ 9×9 ถึง 20×20 เลือกผลคูณเพื่อดูตัวประกอบ แล้วพิมพ์ตารางพร้อมคำตอบหรือแบบฝึกหัดเปล่าบนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Çarpım Tablosu",
+        description:
+          "9 × 9 ile 20 × 20 arasındaki çarpım tablolarını inceleyin. Çarpanları görmek için bir sonuç seçin; ardından A4 veya US Letter boyutunda dolu tablo ya da boş alıştırma sayfası yazdırın.",
+      },
+      vi: {
+        name: "Bảng cửu chương",
+        description:
+          "Khám phá bảng nhân từ 9×9 đến 20×20. Chọn tích để xem các thừa số, rồi in bảng đầy đủ hoặc bảng trống để luyện tập trên giấy A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "乘法表",
+        description:
+          "探索 9×9 至 20×20 的乘法表。选择乘积查看因数，然后在 A4 或 US Letter 纸上打印完整乘法表或空白练习表。",
+      },
+      "zh-TW": {
+        name: "乘法表",
+        description:
+          "探索 9×9 到 20×20 的乘法表。選取乘積查看因數，然後以 A4 或 US Letter 紙張列印完整乘法表或空白練習表。",
+      },
+    },
+  },
+  {
     slug: "multitouch-test",
     category: "device",
     icon: "hand",

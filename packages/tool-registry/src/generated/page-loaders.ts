@@ -721,6 +721,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mp4-to-mp3-converter": () => import("@tool/mp4-to-mp3-converter/page"),
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),
+  "multiplication-chart": () => import("@tool/multiplication-chart/page"),
   "multitouch-test": () => import("@tool/multitouch-test/page"),
   "murmurhash3-x64-128-hash-text-or-file": () =>
     import("@tool/murmurhash3-x64-128-hash-text-or-file/page"),

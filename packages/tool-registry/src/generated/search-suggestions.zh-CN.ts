@@ -2928,6 +2928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
+    category: "math",
+    name: "乘法表",
+    slug: "multiplication-chart",
+  },
+  {
     category: "device",
     name: "触摸屏与多点触控测试",
     slug: "multitouch-test",

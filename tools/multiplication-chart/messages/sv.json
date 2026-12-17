@@ -1,0 +1,10 @@
+{
+  "size": "Tabellstorlek",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "blank": "Skriv ut utan svar",
+  "print": "Skriv ut eller spara PDF",
+  "title": "Multiplikationstabell",
+  "practice": "Öva multiplikation",
+  "hint": "Välj en cell eller använd piltangenterna för att se räkneuttrycket."
+}
