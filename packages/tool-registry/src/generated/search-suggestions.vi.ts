@@ -3653,6 +3653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "math",
+    name: "Điều chỉnh khẩu phần theo công thức",
+    slug: "recipe-scaler",
+  },
+  {
     category: "device",
     name: "Kiểm tra tần số quét màn hình",
     slug: "refresh-rate-test",

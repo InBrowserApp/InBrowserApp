@@ -3653,6 +3653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "math",
+    name: "Kalkulator Takaran Resep",
+    slug: "recipe-scaler",
+  },
+  {
     category: "device",
     name: "Tes Refresh Rate Layar",
     slug: "refresh-rate-test",

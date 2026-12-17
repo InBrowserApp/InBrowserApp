@@ -3653,6 +3653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "math",
+    name: "Kalkulator Sukatan Resipi",
+    slug: "recipe-scaler",
+  },
+  {
     category: "device",
     name: "Ujian Kadar Segar Semula Skrin",
     slug: "refresh-rate-test",

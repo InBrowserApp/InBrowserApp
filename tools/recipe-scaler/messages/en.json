@@ -1,0 +1,18 @@
+{
+  "from": "Original servings",
+  "to": "Desired servings",
+  "ingredients": "Ingredients",
+  "sample": "200 g rolled oats\n1 1/2 cups milk\n2 bananas\n½ tsp cinnamon",
+  "hint": "Start each line with an amount, then a space and the ingredient. Fractions like 1/2, ½ and 1 1/2 work too.",
+  "clear": "Clear list",
+  "example": "Try example",
+  "result": "Scaled ingredients",
+  "copy": "Copy list",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "empty": "Enter ingredients to see the new amounts.",
+  "servings": "Enter a positive number for each serving size.",
+  "line": "Check line {line}. Use one positive amount followed by a space and an ingredient. Choose one value for a range.",
+  "limit": "Use up to 100 ingredients and 10,000 characters. Keep each number within 30 characters.",
+  "note": "Only the first amount on each line changes. Check units, package sizes and seasonings."
+}

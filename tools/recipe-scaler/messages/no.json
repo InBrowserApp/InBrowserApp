@@ -1,0 +1,18 @@
+{
+  "from": "Porsjoner i oppskriften",
+  "to": "Ønsket antall porsjoner",
+  "ingredients": "Ingredienser",
+  "sample": "200 g havregryn\n1 1/2 kopper melk\n2 bananer\n½ ts kanel",
+  "hint": "Start hver linje med mengden, et mellomrom og ingrediensen. Du kan også bruke 1/2, ½ og 1 1/2.",
+  "clear": "Tøm listen",
+  "example": "Prøv et eksempel",
+  "result": "Omregnede mengder",
+  "copy": "Kopier listen",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "empty": "Skriv inn ingrediensene for å se de nye mengdene.",
+  "servings": "Oppgi et tall større enn null i begge feltene for porsjoner.",
+  "line": "Sjekk linje {line}. Skriv én positiv mengde, et mellomrom og ingrediensen. Velg én verdi hvis mengden er oppgitt som et intervall.",
+  "limit": "Bruk opptil 100 ingredienser og totalt 10 000 tegn. Hvert tall kan ha opptil 30 tegn.",
+  "note": "Bare den første mengden på hver linje endres. Sjekk måleenheter, pakningsstørrelser og kryddermengder."
+}

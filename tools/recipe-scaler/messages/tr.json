@@ -1,0 +1,18 @@
+{
+  "from": "Tarif kaç kişilik?",
+  "to": "Kaç kişilik olacak?",
+  "ingredients": "Malzemeler",
+  "sample": "200 g yulaf ezmesi\n1 1/2 su bardağı süt\n2 muz\n½ çay kaşığı tarçın",
+  "hint": "Her satıra miktarı yazın, bir boşluk bırakıp malzemeyi ekleyin. 1/2, ½ ve 1 1/2 gibi kesirler de kullanabilirsiniz.",
+  "clear": "Listeyi temizle",
+  "example": "Örneği dene",
+  "result": "Yeni malzeme ölçüleri",
+  "copy": "Listeyi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "empty": "Yeni ölçüleri görmek için malzemeleri girin.",
+  "servings": "Her iki alana da sıfırdan büyük bir kişi sayısı girin.",
+  "line": "{line}. satırı kontrol edin. Pozitif bir miktar yazın, bir boşluk bırakıp malzemeyi ekleyin. Bir aralık varsa tek bir değer seçin.",
+  "limit": "En fazla 100 malzeme ve toplam 10.000 karakter kullanın. Her sayı en fazla 30 karakter olabilir.",
+  "note": "Yalnızca satır başındaki miktar değişir. Birimleri, paket boyutlarını ve baharat miktarlarını kontrol edin."
+}

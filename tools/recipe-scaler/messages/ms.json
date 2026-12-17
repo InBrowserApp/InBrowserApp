@@ -1,0 +1,18 @@
+{
+  "from": "Bilangan hidangan asal",
+  "to": "Bilangan hidangan yang diingini",
+  "ingredients": "Bahan",
+  "sample": "200 gram oat keping\n1 1/2 cawan susu\n2 biji pisang\n½ sudu teh kayu manis",
+  "hint": "Mulakan setiap baris dengan sukatan, diikuti ruang dan nama bahan. Pecahan seperti 1/2, ½ dan 1 1/2 juga boleh digunakan.",
+  "clear": "Kosongkan senarai",
+  "example": "Cuba contoh",
+  "result": "Sukatan baharu",
+  "copy": "Salin senarai",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "empty": "Masukkan bahan untuk melihat sukatan baharu.",
+  "servings": "Masukkan bilangan hidangan yang melebihi sifar dalam kedua-dua medan.",
+  "line": "Semak baris {line}. Masukkan satu sukatan positif, diikuti ruang dan nama bahan. Jika sukatan diberi sebagai julat, pilih satu nilai.",
+  "limit": "Gunakan sehingga 100 bahan dan 10,000 aksara secara keseluruhan. Hadkan setiap nombor kepada 30 aksara.",
+  "note": "Hanya sukatan pertama pada setiap baris berubah. Semak unit, saiz bungkusan dan sukatan bahan perasa."
+}

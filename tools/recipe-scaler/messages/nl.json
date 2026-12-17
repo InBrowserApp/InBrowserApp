@@ -1,0 +1,18 @@
+{
+  "from": "Porties in het recept",
+  "to": "Gewenst aantal porties",
+  "ingredients": "Ingrediënten",
+  "sample": "200 g havermout\n1 1/2 kopjes melk\n2 bananen\n½ tl kaneel",
+  "hint": "Begin elke regel met een hoeveelheid, een spatie en het ingrediënt. Je kunt ook 1/2, ½ of 1 1/2 gebruiken.",
+  "clear": "Lijst wissen",
+  "example": "Voorbeeld proberen",
+  "result": "Omgerekende ingrediënten",
+  "copy": "Lijst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "empty": "Vul de ingrediënten in om de nieuwe hoeveelheden te zien.",
+  "servings": "Vul voor beide aantallen porties een getal groter dan nul in.",
+  "line": "Controleer regel {line}. Vul één positieve hoeveelheid in, gevolgd door een spatie en het ingrediënt. Kies bij een bereik één waarde.",
+  "limit": "Gebruik maximaal 100 ingrediënten en in totaal 10.000 tekens. Elk getal mag uit maximaal 30 tekens bestaan.",
+  "note": "Alleen de eerste hoeveelheid per regel verandert. Controleer de eenheden, verpakkingsgroottes en hoeveelheden kruiden en specerijen."
+}

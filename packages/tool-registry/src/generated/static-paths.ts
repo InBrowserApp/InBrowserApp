@@ -67162,6 +67162,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "recipe-scaler",
+    language: "ar",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "de",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "en",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "es",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "fr",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "he",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "hi",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "id",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "it",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "ja",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "ko",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "ms",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "nl",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "no",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "pl",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "pt",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "ru",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "sv",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "th",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "tr",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "vi",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "zh-CN",
+  },
+  {
+    slug: "recipe-scaler",
+    language: "zh-TW",
+  },
+  {
     slug: "refresh-rate-test",
     language: "ar",
   },

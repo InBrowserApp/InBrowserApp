@@ -1,0 +1,18 @@
+{
+  "from": "Porciones originales",
+  "to": "Porciones deseadas",
+  "ingredients": "Ingredientes",
+  "sample": "200 g de copos de avena\n1 1/2 tazas de leche\n2 plátanos\n½ cucharadita de canela",
+  "hint": "Empieza cada línea con la cantidad, un espacio y el ingrediente. También puedes usar 1/2, ½ o 1 1/2.",
+  "clear": "Borrar lista",
+  "example": "Probar ejemplo",
+  "result": "Ingredientes ajustados",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "empty": "Introduce los ingredientes para ver las nuevas cantidades.",
+  "servings": "Introduce un número de porciones mayor que cero en ambos campos.",
+  "line": "Revisa la línea {line}. Escribe una cantidad positiva, un espacio y el ingrediente. Si hay un intervalo, elige un solo valor.",
+  "limit": "Usa hasta 100 ingredientes y 10 000 caracteres en total. Cada número admite hasta 30 caracteres.",
+  "note": "Solo cambia la primera cantidad de cada línea. Revisa las unidades, el tamaño de los envases y los condimentos."
+}

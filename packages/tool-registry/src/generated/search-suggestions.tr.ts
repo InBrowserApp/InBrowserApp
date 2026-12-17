@@ -3653,6 +3653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "math",
+    name: "Tarif Ölçüsü Hesaplama",
+    slug: "recipe-scaler",
+  },
+  {
     category: "device",
     name: "Ekran Yenileme Hızı Testi",
     slug: "refresh-rate-test",

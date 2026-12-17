@@ -1,0 +1,18 @@
+{
+  "from": "Liczba porcji w przepisie",
+  "to": "Docelowa liczba porcji",
+  "ingredients": "Składniki",
+  "sample": "200 g płatków owsianych\n1 1/2 szklanki mleka\n2 banany\n½ łyżeczki cynamonu",
+  "hint": "Każdy wiersz zacznij od ilości, po niej wstaw spację i wpisz składnik. Możesz użyć zapisu 1/2, ½ lub 1 1/2.",
+  "clear": "Wyczyść listę",
+  "example": "Wypróbuj przykład",
+  "result": "Składniki po przeliczeniu",
+  "copy": "Kopiuj listę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować listy",
+  "empty": "Wpisz składniki, aby zobaczyć nowe ilości.",
+  "servings": "W obu polach liczby porcji podaj wartości większe od zera.",
+  "line": "Sprawdź wiersz {line}. Wpisz jedną dodatnią ilość, spację i składnik. Jeśli przepis podaje zakres, wybierz jedną wartość.",
+  "limit": "Wpisz maksymalnie 100 składników i łącznie do 10 000 znaków. Każda liczba może mieć do 30 znaków.",
+  "note": "Zmienia się tylko ilość na początku wiersza. Sprawdź jednostki, wielkość opakowań i ilość przypraw."
+}
