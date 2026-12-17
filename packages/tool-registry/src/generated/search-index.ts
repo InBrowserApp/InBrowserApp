@@ -69043,6 +69043,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "meme-generator",
+    category: "image",
+    icon: "captions",
+    tags: [
+      "meme generator",
+      "meme maker",
+      "make a meme",
+      "caption a photo",
+      "top text",
+      "bottom text",
+      "outlined text",
+      "image captions",
+      "no watermark",
+    ],
+    locales: {
+      ar: {
+        name: "صانع الميمز",
+        description:
+          "حوّل صورتك أو لقطة شاشة إلى ميم. أضف نصًا بحدود سوداء أعلى الصورة وأسفلها، ثم عاين النتيجة ونزّلها بصيغة PNG بلا علامة مائية ودون رفع الصورة.",
+      },
+      de: {
+        name: "Meme-Generator",
+        description:
+          "Mach aus Foto oder Screenshot ein Meme. Ergänze oben und unten Text mit Kontur. Prüfe die Vorschau und speichere ein PNG ohne Upload oder Wasserzeichen.",
+      },
+      en: {
+        name: "Meme Generator",
+        description:
+          "Make a meme from your own photo or screenshot. Add outlined top and bottom text, preview the captions and save a PNG without a watermark or upload.",
+      },
+      es: {
+        name: "Generador de memes",
+        description:
+          "Crea un meme sin subir tu foto o captura de pantalla. Añade texto con contorno arriba y abajo, revisa el resultado y descarga un PNG sin marca de agua.",
+      },
+      fr: {
+        name: "Générateur de mèmes",
+        description:
+          "Créez un mème à partir d’une photo ou d’une capture d’écran. Ajoutez du texte en haut et en bas. Téléchargez le PNG sans filigrane ni envoi de la photo.",
+      },
+      he: {
+        name: "מחולל ממים",
+        description:
+          "צרו מם מתמונה או מצילום מסך. הוסיפו כיתוב עם קו מתאר שחור למעלה ולמטה, צפו בתוצאה והורידו קובץ PNG ללא סימן מים ובלי להעלות את התמונה לשרת.",
+      },
+      hi: {
+        name: "मीम मेकर",
+        description:
+          "अपनी फ़ोटो या स्क्रीनशॉट से मीम बनाएँ। ऊपर और नीचे काली आउटलाइन वाला टेक्स्ट डालें, प्रीव्यू देखें और बिना वॉटरमार्क की PNG डाउनलोड करें। इमेज अपलोड नहीं होती।",
+      },
+      id: {
+        name: "Pembuat Meme",
+        description:
+          "Buat meme dari foto atau tangkapan layar Anda. Tambahkan teks bertepi hitam di atas dan bawah, lihat pratinjau, lalu unduh PNG tanpa tanda air dan tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Generatore di meme",
+        description:
+          "Crea un meme senza caricare la foto o lo screenshot su un server. Aggiungi testo in alto e in basso, vedi l’anteprima e scarica il PNG senza filigrana.",
+      },
+      ja: {
+        name: "ミーム画像作成ツール",
+        description:
+          "手持ちの写真やスクリーンショットの上下に縁取り文字を入れてミーム画像を作成。アップロードせずに仕上がりを確認し、透かしなしの PNG で保存できます。",
+      },
+      ko: {
+        name: "밈 만들기",
+        description:
+          "사진이나 스크린샷 위아래에 테두리가 있는 글자를 넣어 짤을 만드세요. 사진을 업로드하지 않고 미리 본 뒤 워터마크 없는 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Meme",
+        description:
+          "Cipta meme daripada foto atau tangkapan skrin anda. Tambah teks bergaris luar di atas dan bawah, lihat pratonton dan muat turun PNG tanpa tera air. Imej tidak dimuat naik.",
+      },
+      nl: {
+        name: "Meme maken",
+        description:
+          "Maak een meme van je foto of screenshot. Zet tekst met een rand boven en onder in beeld, bekijk het voorbeeld en bewaar de PNG zonder watermerk of upload.",
+      },
+      no: {
+        name: "Lag memer",
+        description:
+          "Lag et mem av et bilde eller skjermbilde. Legg til tekst med omriss øverst og nederst, se resultatet og lagre en PNG uten vannmerke eller opplasting.",
+      },
+      pl: {
+        name: "Generator memów",
+        description:
+          "Zrób mem ze zdjęcia lub zrzutu ekranu. Dodaj tekst z obrysem na górze i na dole, sprawdź podgląd i zapisz PNG bez znaku wodnego i wysyłania zdjęcia na serwer.",
+      },
+      pt: {
+        name: "Gerador de memes",
+        description:
+          "Crie um meme com uma foto ou captura de tela. Adicione texto com contorno em cima e embaixo, confira a prévia e baixe o PNG sem marca d’água nem upload.",
+      },
+      ru: {
+        name: "Генератор мемов",
+        description:
+          "Сделайте мем из фото или скриншота. Добавьте текст с обводкой сверху и снизу, проверьте результат и скачайте PNG без водяного знака и загрузки фото на сервер.",
+      },
+      sv: {
+        name: "Skapa memes",
+        description:
+          "Gör en meme av ett foto. Lägg till text med kontur upptill och nedtill, förhandsgranska och spara som PNG utan vattenstämpel eller uppladdning.",
+      },
+      th: {
+        name: "เครื่องมือสร้างมีม",
+        description:
+          "ทำมีมจากรูปถ่ายหรือภาพหน้าจอของคุณ ใส่ข้อความมีเส้นขอบด้านบนและด้านล่าง ดูตัวอย่างแล้วบันทึกเป็น PNG แบบไม่มีลายน้ำโดยไม่ต้องอัปโหลดภาพ",
+      },
+      tr: {
+        name: "Meme Oluşturucu",
+        description:
+          "Fotoğraf veya ekran görüntüsüyle caps hazırlayın. Üste ve alta siyah kenarlıklı yazı ekleyin, önizleyin ve görseli sunucuya yüklemeden filigransız PNG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo meme",
+        description:
+          "Tạo meme từ ảnh chụp hoặc ảnh màn hình. Chèn chữ có viền ở trên và dưới ảnh, xem trước rồi lưu PNG không có hình mờ mà không cần tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "表情包制作器",
+        description:
+          "用自己的照片或截图在线制作表情包。给图片上方和下方添加描边文字，实时预览并下载无水印 PNG，无需上传图片。",
+      },
+      "zh-TW": {
+        name: "線上梗圖產生器",
+        description:
+          "用自己的相片或螢幕截圖製作迷因梗圖。在圖片上方和下方加上描邊文字，即時預覽並下載無浮水印的 PNG 圖檔，不用上傳圖片。",
+      },
+    },
+  },
+  {
     slug: "merge-csv-files",
     category: "spreadsheet",
     icon: "merge",

@@ -2678,6 +2678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meeting-time-planner",
   },
   {
+    category: "image",
+    name: "線上梗圖產生器",
+    slug: "meme-generator",
+  },
+  {
     category: "spreadsheet",
     name: "合併 CSV 檔案",
     slug: "merge-csv-files",

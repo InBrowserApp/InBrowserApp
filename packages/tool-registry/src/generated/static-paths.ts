@@ -49222,6 +49222,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "meme-generator",
+    language: "ar",
+  },
+  {
+    slug: "meme-generator",
+    language: "de",
+  },
+  {
+    slug: "meme-generator",
+    language: "en",
+  },
+  {
+    slug: "meme-generator",
+    language: "es",
+  },
+  {
+    slug: "meme-generator",
+    language: "fr",
+  },
+  {
+    slug: "meme-generator",
+    language: "he",
+  },
+  {
+    slug: "meme-generator",
+    language: "hi",
+  },
+  {
+    slug: "meme-generator",
+    language: "id",
+  },
+  {
+    slug: "meme-generator",
+    language: "it",
+  },
+  {
+    slug: "meme-generator",
+    language: "ja",
+  },
+  {
+    slug: "meme-generator",
+    language: "ko",
+  },
+  {
+    slug: "meme-generator",
+    language: "ms",
+  },
+  {
+    slug: "meme-generator",
+    language: "nl",
+  },
+  {
+    slug: "meme-generator",
+    language: "no",
+  },
+  {
+    slug: "meme-generator",
+    language: "pl",
+  },
+  {
+    slug: "meme-generator",
+    language: "pt",
+  },
+  {
+    slug: "meme-generator",
+    language: "ru",
+  },
+  {
+    slug: "meme-generator",
+    language: "sv",
+  },
+  {
+    slug: "meme-generator",
+    language: "th",
+  },
+  {
+    slug: "meme-generator",
+    language: "tr",
+  },
+  {
+    slug: "meme-generator",
+    language: "vi",
+  },
+  {
+    slug: "meme-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "meme-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "merge-csv-files",
     language: "ar",
   },
