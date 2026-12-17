@@ -3983,6 +3983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "速さ・距離・時間の計算ツール",
+    slug: "speed-distance-time-calculator",
+  },
+  {
     category: "network",
     name: "SPFレコード構文チェックツール",
     slug: "spf-record-validator",

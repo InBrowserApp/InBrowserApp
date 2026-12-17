@@ -3983,6 +3983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Tính tốc độ, quãng đường và thời gian",
+    slug: "speed-distance-time-calculator",
+  },
+  {
     category: "network",
     name: "Kiểm tra cú pháp bản ghi SPF",
     slug: "spf-record-validator",
