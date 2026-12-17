@@ -1,0 +1,17 @@
+{
+  "dates": "Papar tarikh",
+  "date": "Mana-mana tarikh dalam minggu itu",
+  "first": "Hari pertama minggu",
+  "paper": "Saiz kertas",
+  "start": "Waktu mula",
+  "end": "Waktu tamat",
+  "slot": "Sela masa",
+  "hour": "1 jam",
+  "half": "30 minit",
+  "print": "Cetak atau simpan PDF",
+  "title": "Jadual mingguan",
+  "time": "Waktu",
+  "invalid": "Pilih tarikh yang merangkumi seminggu penuh dalam julat tahun 1 hingga 9999.",
+  "order": "Pilih waktu tamat yang lebih lewat daripada waktu mula.",
+  "letter": "US Letter"
+}

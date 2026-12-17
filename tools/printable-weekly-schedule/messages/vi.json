@@ -1,0 +1,17 @@
+{
+  "dates": "Hiện ngày tháng",
+  "date": "Một ngày bất kỳ trong tuần",
+  "first": "Ngày đầu tuần",
+  "paper": "Khổ giấy",
+  "start": "Giờ bắt đầu",
+  "end": "Giờ kết thúc",
+  "slot": "Độ dài mỗi khung giờ",
+  "hour": "1 giờ",
+  "half": "30 phút",
+  "print": "In hoặc lưu PDF",
+  "title": "Thời gian biểu tuần",
+  "time": "Giờ",
+  "invalid": "Chọn ngày sao cho cả tuần nằm trong khoảng từ năm 1 đến năm 9999.",
+  "order": "Chọn giờ kết thúc muộn hơn giờ bắt đầu.",
+  "letter": "US Letter"
+}

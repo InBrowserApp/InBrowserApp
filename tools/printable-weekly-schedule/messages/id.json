@@ -1,0 +1,17 @@
+{
+  "dates": "Tampilkan tanggal",
+  "date": "Tanggal mana saja dalam minggu itu",
+  "first": "Hari pertama dalam seminggu",
+  "paper": "Ukuran kertas",
+  "start": "Waktu mulai",
+  "end": "Waktu selesai",
+  "slot": "Interval waktu",
+  "hour": "1 jam",
+  "half": "30 menit",
+  "print": "Cetak atau simpan PDF",
+  "title": "Jadwal mingguan",
+  "time": "Waktu",
+  "invalid": "Pilih tanggal yang seluruh minggunya berada dalam rentang tahun 1 hingga 9999.",
+  "order": "Pilih waktu selesai yang lebih akhir dari waktu mulai.",
+  "letter": "US Letter"
+}

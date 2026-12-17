@@ -1,0 +1,17 @@
+{
+  "dates": "Pokaż daty",
+  "date": "Dowolna data w tygodniu",
+  "first": "Początek tygodnia",
+  "paper": "Format papieru",
+  "start": "Godzina rozpoczęcia",
+  "end": "Godzina zakończenia",
+  "slot": "Odstępy czasowe",
+  "hour": "1 godzina",
+  "half": "30 minut",
+  "print": "Drukuj lub zapisz jako PDF",
+  "title": "Plan tygodnia",
+  "time": "Godzina",
+  "invalid": "Wybierz datę tak, aby cały tydzień mieścił się w przedziale lat od 1 do 9999.",
+  "order": "Godzina zakończenia musi być późniejsza niż godzina rozpoczęcia.",
+  "letter": "US Letter"
+}

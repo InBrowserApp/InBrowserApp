@@ -1,0 +1,17 @@
+{
+  "dates": "Show dates",
+  "date": "Any date in the week",
+  "first": "First day of week",
+  "paper": "Paper size",
+  "start": "Start time",
+  "end": "End time",
+  "slot": "Time slots",
+  "hour": "1 hour",
+  "half": "30 minutes",
+  "print": "Print or save PDF",
+  "title": "Weekly schedule",
+  "time": "Time",
+  "invalid": "Choose a date with a full week between years 1 and 9999.",
+  "order": "Choose an end time later than the start time.",
+  "letter": "US Letter"
+}

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "time",
+    name: "Ukeplan til utskrift",
+    slug: "printable-weekly-schedule",
+  },
+  {
     category: "pdf",
     name: "Lag en testside for skriveren",
     slug: "printer-test-page-generator",

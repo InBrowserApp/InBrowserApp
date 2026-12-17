@@ -65046,6 +65046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-weekly-schedule",
+    language: "ar",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "de",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "en",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "es",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "fr",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "he",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "hi",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "id",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "it",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "ja",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "ko",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "ms",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "nl",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "no",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "pl",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "pt",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "ru",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "sv",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "th",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "tr",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "vi",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-weekly-schedule",
+    language: "zh-TW",
+  },
+  {
     slug: "printer-test-page-generator",
     language: "ar",
   },

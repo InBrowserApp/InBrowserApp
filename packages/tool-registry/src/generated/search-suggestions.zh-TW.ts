@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "time",
+    name: "可列印週計畫表",
+    slug: "printable-weekly-schedule",
+  },
+  {
     category: "pdf",
     name: "印表機測試頁產生器",
     slug: "printer-test-page-generator",

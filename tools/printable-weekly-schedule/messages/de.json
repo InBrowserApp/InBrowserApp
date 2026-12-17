@@ -1,0 +1,17 @@
+{
+  "dates": "Datum anzeigen",
+  "date": "Beliebiges Datum der Woche",
+  "first": "Wochenbeginn",
+  "paper": "Papierformat",
+  "start": "Startzeit",
+  "end": "Endzeit",
+  "slot": "Zeitintervalle",
+  "hour": "1 Stunde",
+  "half": "30 Minuten",
+  "print": "Drucken oder als PDF speichern",
+  "title": "Wochenplan",
+  "time": "Uhrzeit",
+  "invalid": "Wähle ein Datum, dessen gesamte Woche in den Jahren 1 bis 9999 liegt.",
+  "order": "Wähle eine Endzeit nach der Startzeit.",
+  "letter": "US Letter"
+}

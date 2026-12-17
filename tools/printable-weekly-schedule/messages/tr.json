@@ -1,0 +1,17 @@
+{
+  "dates": "Tarihleri göster",
+  "date": "Haftadan herhangi bir tarih",
+  "first": "Haftanın ilk günü",
+  "paper": "Kâğıt boyutu",
+  "start": "Başlangıç saati",
+  "end": "Bitiş saati",
+  "slot": "Zaman aralığı",
+  "hour": "1 saat",
+  "half": "30 dakika",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Haftalık program",
+  "time": "Saat",
+  "invalid": "Haftanın tamamı 1 ile 9999 yılları arasında kalacak şekilde bir tarih seçin.",
+  "order": "Bitiş saatini başlangıç saatinden daha geç bir saate ayarlayın.",
+  "letter": "US Letter"
+}

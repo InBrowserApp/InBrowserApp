@@ -1,0 +1,17 @@
+{
+  "dates": "Mostra date",
+  "date": "Una data della settimana",
+  "first": "Primo giorno della settimana",
+  "paper": "Formato carta",
+  "start": "Ora di inizio",
+  "end": "Ora di fine",
+  "slot": "Intervalli",
+  "hour": "1 ora",
+  "half": "30 minuti",
+  "print": "Stampa o salva in PDF",
+  "title": "Orario settimanale",
+  "time": "Ora",
+  "invalid": "Scegli una data la cui settimana rientri interamente tra gli anni 1 e 9999.",
+  "order": "Scegli un’ora di fine successiva a quella di inizio.",
+  "letter": "US Letter"
+}

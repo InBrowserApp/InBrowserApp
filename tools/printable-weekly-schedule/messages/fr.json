@@ -1,0 +1,17 @@
+{
+  "dates": "Afficher les dates",
+  "date": "Une date de la semaine",
+  "first": "Premier jour de la semaine",
+  "paper": "Format du papier",
+  "start": "Heure de début",
+  "end": "Heure de fin",
+  "slot": "Durée des créneaux",
+  "hour": "1 heure",
+  "half": "30 minutes",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Emploi du temps hebdomadaire",
+  "time": "Heure",
+  "invalid": "Choisissez une date dont la semaine entière est comprise entre les années 1 et 9999.",
+  "order": "Choisissez une heure de fin postérieure à l’heure de début.",
+  "letter": "US Letter"
+}

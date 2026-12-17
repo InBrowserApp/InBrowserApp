@@ -93676,6 +93676,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-weekly-schedule",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "calendar-clock",
+    tags: [
+      "weekly schedule",
+      "hourly planner",
+      "blank timetable",
+      "time blocking",
+      "class schedule",
+      "printable planner",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول أسبوعي للطباعة",
+        description:
+          "أنشئ جدولًا أسبوعيًا فارغًا بفترات مدتها ساعة أو نصف ساعة. حدّد الساعات وأظهر التواريخ أو أخفها، ثم اطبع على ورق A4 أو US Letter أو احفظ الجدول بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan zum Ausdrucken",
+        description:
+          "Erstelle einen leeren Wochenplan im Stunden- oder Halbstundentakt. Wähle die Uhrzeiten und optional das Datum. Drucke auf A4 oder US Letter oder speichere als PDF.",
+      },
+      en: {
+        name: "Printable Weekly Schedule",
+        description:
+          "Make a blank weekly timetable with hourly or half-hour slots. Choose the hours, add dates or leave them off, then print on A4 or US Letter or save as PDF.",
+      },
+      es: {
+        name: "Horario semanal para imprimir",
+        description:
+          "Crea un horario semanal en blanco con intervalos de una hora o media hora. Elige las horas y si quieres mostrar las fechas. Imprime en A4 o Carta o guarda en PDF.",
+      },
+      fr: {
+        name: "Emploi du temps hebdomadaire à imprimer",
+        description:
+          "Créez un emploi du temps vierge par heure ou demi-heure. Choisissez les horaires, avec ou sans dates, puis imprimez sur A4 ou US Letter ou enregistrez en PDF.",
+      },
+      he: {
+        name: "לוח זמנים שבועי להדפסה",
+        description:
+          "צרו לוח שבועי ריק בחלוקה לשעות או לחצאי שעות. בחרו את טווח השעות ואת הצגת התאריכים, הדפיסו על נייר A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य साप्ताहिक समय-सारणी",
+        description:
+          "एक घंटे या आधे घंटे के खानों वाली खाली साप्ताहिक समय-सारणी बनाएँ। समय चुनें, तारीखें दिखाएँ या छिपाएँ और A4 या US Letter पर प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Jadwal Mingguan Siap Cetak",
+        description:
+          "Buat jadwal mingguan kosong dengan interval satu jam atau setengah jam. Atur jam dan tampilan tanggal, lalu cetak di kertas A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Orario settimanale da stampare",
+        description:
+          "Crea un orario settimanale vuoto con intervalli di un’ora o mezz’ora. Scegli gli orari e se mostrare le date, poi stampa su A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷用週間スケジュール表",
+        description:
+          "1時間または30分刻みの空欄の週間予定表を作成します。時間帯と日付表示の有無を選び、A4やUS Letterで印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 주간 시간표",
+        description:
+          "1시간 또는 30분 단위로 빈 주간 시간표를 만드세요. 시간 범위와 날짜 표시 여부를 선택한 뒤 A4 또는 US Letter 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Mingguan Boleh Cetak",
+        description:
+          "Bina jadual mingguan kosong dengan sela sejam atau setengah jam. Tetapkan waktu, paparkan atau sembunyikan tarikh, kemudian cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Weekplanner om af te drukken",
+        description:
+          "Maak een lege weekplanner met vakken per uur of halfuur. Kies de tijden, toon of verberg de datums en druk af op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Ukeplan til utskrift",
+        description:
+          "Lag en tom ukeplan med hele eller halve timer. Velg klokkeslett, vis eller skjul datoene og skriv ut i A4- eller US Letter-format eller lagre som PDF.",
+      },
+      pl: {
+        name: "Plan tygodnia do druku",
+        description:
+          "Przygotuj pusty plan tygodnia z podziałem na godziny lub półgodziny. Wybierz godziny, pokaż lub ukryj daty i wydrukuj plan na A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Agenda semanal para imprimir",
+        description:
+          "Crie uma agenda semanal em branco com intervalos de uma hora ou meia hora. Escolha os horários e se quer exibir as datas. Imprima em A4 ou Carta ou salve em PDF.",
+      },
+      ru: {
+        name: "Расписание на неделю для печати",
+        description:
+          "Создайте пустое расписание на неделю с шагом в час или полчаса. Выберите время, включите или скройте даты. Распечатайте на A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Veckoschema att skriva ut",
+        description:
+          "Skapa ett tomt veckoschema med hela eller halva timmar. Välj tider, visa eller dölj datum och skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ตารางเวลารายสัปดาห์สำหรับพิมพ์",
+        description:
+          "สร้างตารางรายสัปดาห์แบบเว้นช่องว่างทุก 1 ชั่วโมงหรือ 30 นาที เลือกช่วงเวลาและเลือกว่าจะแสดงวันที่หรือไม่ แล้วพิมพ์ลงกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Haftalık Program",
+        description:
+          "Bir saatlik veya yarım saatlik aralıklarla boş bir haftalık program oluşturun. Saatleri seçin, isterseniz tarihleri ekleyin. A4 veya US Letter boyutunda yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Thời gian biểu tuần để in",
+        description:
+          "Tạo thời gian biểu tuần để trống với mỗi ô dài 1 giờ hoặc 30 phút. Chọn khoảng giờ, hiện hoặc ẩn ngày tháng rồi in trên giấy A4 hay US Letter hoặc lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "可打印周计划表",
+        description:
+          "制作按小时或半小时分格的空白周计划表。自选起止时间，显示或隐藏日期，用 A4 或 US Letter 纸打印，或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印週計畫表",
+        description:
+          "製作每小時或每半小時一格的空白週計畫表。自訂起訖時間，選擇是否顯示日期，再用 A4 或 US Letter 紙張列印或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-monthly-calendar",
+      "rotating-shift-schedule-generator",
+      "online-to-do-list",
+    ],
+  },
+  {
     slug: "printer-test-page-generator",
     category: "pdf",
     secondaryCategories: ["device"],
@@ -223463,6 +223602,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "rotating-shift-schedule-generator",
       "iso-week-number-calculator",
       "graph-paper-generator",
+    ],
+  },
+  "printable-weekly-schedule": {
+    slug: "printable-weekly-schedule",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "calendar-clock",
+    tags: [
+      "weekly schedule",
+      "hourly planner",
+      "blank timetable",
+      "time blocking",
+      "class schedule",
+      "printable planner",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول أسبوعي للطباعة",
+        description:
+          "أنشئ جدولًا أسبوعيًا فارغًا بفترات مدتها ساعة أو نصف ساعة. حدّد الساعات وأظهر التواريخ أو أخفها، ثم اطبع على ورق A4 أو US Letter أو احفظ الجدول بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan zum Ausdrucken",
+        description:
+          "Erstelle einen leeren Wochenplan im Stunden- oder Halbstundentakt. Wähle die Uhrzeiten und optional das Datum. Drucke auf A4 oder US Letter oder speichere als PDF.",
+      },
+      en: {
+        name: "Printable Weekly Schedule",
+        description:
+          "Make a blank weekly timetable with hourly or half-hour slots. Choose the hours, add dates or leave them off, then print on A4 or US Letter or save as PDF.",
+      },
+      es: {
+        name: "Horario semanal para imprimir",
+        description:
+          "Crea un horario semanal en blanco con intervalos de una hora o media hora. Elige las horas y si quieres mostrar las fechas. Imprime en A4 o Carta o guarda en PDF.",
+      },
+      fr: {
+        name: "Emploi du temps hebdomadaire à imprimer",
+        description:
+          "Créez un emploi du temps vierge par heure ou demi-heure. Choisissez les horaires, avec ou sans dates, puis imprimez sur A4 ou US Letter ou enregistrez en PDF.",
+      },
+      he: {
+        name: "לוח זמנים שבועי להדפסה",
+        description:
+          "צרו לוח שבועי ריק בחלוקה לשעות או לחצאי שעות. בחרו את טווח השעות ואת הצגת התאריכים, הדפיסו על נייר A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य साप्ताहिक समय-सारणी",
+        description:
+          "एक घंटे या आधे घंटे के खानों वाली खाली साप्ताहिक समय-सारणी बनाएँ। समय चुनें, तारीखें दिखाएँ या छिपाएँ और A4 या US Letter पर प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Jadwal Mingguan Siap Cetak",
+        description:
+          "Buat jadwal mingguan kosong dengan interval satu jam atau setengah jam. Atur jam dan tampilan tanggal, lalu cetak di kertas A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Orario settimanale da stampare",
+        description:
+          "Crea un orario settimanale vuoto con intervalli di un’ora o mezz’ora. Scegli gli orari e se mostrare le date, poi stampa su A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷用週間スケジュール表",
+        description:
+          "1時間または30分刻みの空欄の週間予定表を作成します。時間帯と日付表示の有無を選び、A4やUS Letterで印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 주간 시간표",
+        description:
+          "1시간 또는 30분 단위로 빈 주간 시간표를 만드세요. 시간 범위와 날짜 표시 여부를 선택한 뒤 A4 또는 US Letter 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Mingguan Boleh Cetak",
+        description:
+          "Bina jadual mingguan kosong dengan sela sejam atau setengah jam. Tetapkan waktu, paparkan atau sembunyikan tarikh, kemudian cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Weekplanner om af te drukken",
+        description:
+          "Maak een lege weekplanner met vakken per uur of halfuur. Kies de tijden, toon of verberg de datums en druk af op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Ukeplan til utskrift",
+        description:
+          "Lag en tom ukeplan med hele eller halve timer. Velg klokkeslett, vis eller skjul datoene og skriv ut i A4- eller US Letter-format eller lagre som PDF.",
+      },
+      pl: {
+        name: "Plan tygodnia do druku",
+        description:
+          "Przygotuj pusty plan tygodnia z podziałem na godziny lub półgodziny. Wybierz godziny, pokaż lub ukryj daty i wydrukuj plan na A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Agenda semanal para imprimir",
+        description:
+          "Crie uma agenda semanal em branco com intervalos de uma hora ou meia hora. Escolha os horários e se quer exibir as datas. Imprima em A4 ou Carta ou salve em PDF.",
+      },
+      ru: {
+        name: "Расписание на неделю для печати",
+        description:
+          "Создайте пустое расписание на неделю с шагом в час или полчаса. Выберите время, включите или скройте даты. Распечатайте на A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Veckoschema att skriva ut",
+        description:
+          "Skapa ett tomt veckoschema med hela eller halva timmar. Välj tider, visa eller dölj datum och skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ตารางเวลารายสัปดาห์สำหรับพิมพ์",
+        description:
+          "สร้างตารางรายสัปดาห์แบบเว้นช่องว่างทุก 1 ชั่วโมงหรือ 30 นาที เลือกช่วงเวลาและเลือกว่าจะแสดงวันที่หรือไม่ แล้วพิมพ์ลงกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Haftalık Program",
+        description:
+          "Bir saatlik veya yarım saatlik aralıklarla boş bir haftalık program oluşturun. Saatleri seçin, isterseniz tarihleri ekleyin. A4 veya US Letter boyutunda yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Thời gian biểu tuần để in",
+        description:
+          "Tạo thời gian biểu tuần để trống với mỗi ô dài 1 giờ hoặc 30 phút. Chọn khoảng giờ, hiện hoặc ẩn ngày tháng rồi in trên giấy A4 hay US Letter hoặc lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "可打印周计划表",
+        description:
+          "制作按小时或半小时分格的空白周计划表。自选起止时间，显示或隐藏日期，用 A4 或 US Letter 纸打印，或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印週計畫表",
+        description:
+          "製作每小時或每半小時一格的空白週計畫表。自訂起訖時間，選擇是否顯示日期，再用 A4 或 US Letter 紙張列印或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-monthly-calendar",
+      "rotating-shift-schedule-generator",
+      "online-to-do-list",
     ],
   },
   "printer-test-page-generator": {
