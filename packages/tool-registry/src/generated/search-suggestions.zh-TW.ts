@@ -4603,6 +4603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "diagram",
+    name: "文氏圖產生器",
+    slug: "venn-diagram-maker",
+  },
+  {
     category: "pdf",
     name: "驗證 PDF 數位簽章",
     slug: "verify-pdf-signatures",

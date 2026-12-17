@@ -4603,6 +4603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "diagram",
+    name: "वेन आरेख मेकर",
+    slug: "venn-diagram-maker",
+  },
+  {
     category: "pdf",
     name: "PDF के डिजिटल हस्ताक्षर जाँचें",
     slug: "verify-pdf-signatures",

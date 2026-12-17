@@ -24,6 +24,7 @@ export {
   BadgePercent,
   Barcode,
   Binary,
+  Blend,
   Bluetooth,
   Blocks,
   Bookmark,

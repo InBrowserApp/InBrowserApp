@@ -84642,6 +84642,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "venn-diagram-maker",
+    language: "ar",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "de",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "en",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "es",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "fr",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "he",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "hi",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "id",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "it",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "ja",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "ko",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "ms",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "nl",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "no",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "pl",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "pt",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "ru",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "sv",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "th",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "tr",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "vi",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "venn-diagram-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "verify-pdf-signatures",
     language: "ar",
   },
