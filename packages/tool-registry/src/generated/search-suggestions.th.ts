@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "random",
+    name: "โยนเหรียญหัวก้อยออนไลน์",
+    slug: "flip-a-coin",
+  },
+  {
     category: "3d-cad",
     name: "วัดแปลนพื้นตามมาตราส่วน",
     slug: "floor-plan-measurement",

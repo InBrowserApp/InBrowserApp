@@ -371,6 +371,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/finger-joint-box-generator/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "fits-viewer": () => import("@tool/fits-viewer/page"),
+  "flip-a-coin": () => import("@tool/flip-a-coin/page"),
   "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
   "floppy-disk-image-viewer": () =>
     import("@tool/floppy-disk-image-viewer/page"),

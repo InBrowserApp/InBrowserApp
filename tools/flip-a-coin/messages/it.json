@@ -1,0 +1,14 @@
+{
+  "heads": "Testa",
+  "tails": "Croce",
+  "ready": "Testa o croce?",
+  "flip": "Lancia la moneta",
+  "ten": "Lancia 10 volte",
+  "hundred": "Lancia 100 volte",
+  "last": "Ultimo lancio",
+  "total": "Lanci totali",
+  "reset": "Azzera",
+  "recent": "Ultimi 10 lanci, dal più recente",
+  "empty": "Qui appariranno i risultati.",
+  "error": "Impossibile generare un risultato casuale. Riprova con un browser che supporta Web Crypto."
+}

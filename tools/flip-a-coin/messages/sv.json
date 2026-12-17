@@ -1,0 +1,14 @@
+{
+  "heads": "Krona",
+  "tails": "Klave",
+  "ready": "Krona eller klave?",
+  "flip": "Singla slant",
+  "ten": "Kasta 10 gånger",
+  "hundred": "Kasta 100 gånger",
+  "last": "Senaste kastet",
+  "total": "Antal kast totalt",
+  "reset": "Nollställ",
+  "recent": "De 10 senaste kasten, nyaste först",
+  "empty": "Här visas dina resultat.",
+  "error": "Det gick inte att slumpa fram ett resultat. Försök igen i en webbläsare med stöd för Web Crypto."
+}

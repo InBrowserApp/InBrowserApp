@@ -1,0 +1,14 @@
+{
+  "heads": "Gambar",
+  "tails": "Angka",
+  "ready": "Gambar atau angka?",
+  "flip": "Lempar koin",
+  "ten": "Lempar 10 kali",
+  "hundred": "Lempar 100 kali",
+  "last": "Lemparan terakhir",
+  "total": "Total lemparan",
+  "reset": "Atur ulang",
+  "recent": "10 lemparan terakhir, dari yang terbaru",
+  "empty": "Hasil akan muncul di sini.",
+  "error": "Hasil acak tidak dapat dibuat. Coba lagi di browser yang mendukung Web Crypto."
+}

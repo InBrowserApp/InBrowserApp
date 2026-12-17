@@ -1,0 +1,14 @@
+{
+  "heads": "Cara",
+  "tails": "Cruz",
+  "ready": "¿Cara o cruz?",
+  "flip": "Lanzar moneda",
+  "ten": "Lanzar 10 veces",
+  "hundred": "Lanzar 100 veces",
+  "last": "Último lanzamiento",
+  "total": "Total de lanzamientos",
+  "reset": "Reiniciar",
+  "recent": "Últimos 10 lanzamientos, del más reciente al más antiguo",
+  "empty": "Aquí aparecerán los resultados.",
+  "error": "No se pudo generar un resultado aleatorio. Vuelve a intentarlo en un navegador compatible con Web Crypto."
+}

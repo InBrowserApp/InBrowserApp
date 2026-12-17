@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "random",
+    name: "온라인 동전 던지기",
+    slug: "flip-a-coin",
+  },
+  {
     category: "3d-cad",
     name: "평면도 축척 측정",
     slug: "floor-plan-measurement",

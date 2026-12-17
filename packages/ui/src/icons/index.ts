@@ -44,6 +44,7 @@ export {
   ChartSpline,
   Circle,
   CircleDot,
+  Coins,
   CaseSensitive,
   Check,
   ChevronDown,

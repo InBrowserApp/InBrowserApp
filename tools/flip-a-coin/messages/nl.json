@@ -1,0 +1,14 @@
+{
+  "heads": "Kop",
+  "tails": "Munt",
+  "ready": "Kop of munt?",
+  "flip": "Munt opgooien",
+  "ten": "10 keer gooien",
+  "hundred": "100 keer gooien",
+  "last": "Laatste worp",
+  "total": "Totaal aantal worpen",
+  "reset": "Opnieuw beginnen",
+  "recent": "Laatste 10 worpen, nieuwste eerst",
+  "empty": "Hier verschijnen je resultaten.",
+  "error": "Er kon geen willekeurige uitkomst worden bepaald. Probeer het in een browser die Web Crypto ondersteunt."
+}

@@ -1,0 +1,14 @@
+{
+  "heads": "Kepala",
+  "tails": "Ekor",
+  "ready": "Kepala atau ekor?",
+  "flip": "Lambung syiling",
+  "ten": "Lambung 10 kali",
+  "hundred": "Lambung 100 kali",
+  "last": "Lambungan terakhir",
+  "total": "Jumlah lambungan",
+  "reset": "Tetapkan semula",
+  "recent": "10 lambungan terakhir, yang terkini dahulu",
+  "empty": "Keputusan akan dipaparkan di sini.",
+  "error": "Keputusan rawak tidak dapat dijana. Cuba lagi dalam pelayar yang menyokong Web Crypto."
+}

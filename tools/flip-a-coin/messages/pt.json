@@ -1,0 +1,14 @@
+{
+  "heads": "Cara",
+  "tails": "Coroa",
+  "ready": "Cara ou coroa?",
+  "flip": "Jogar moeda",
+  "ten": "Jogar 10 vezes",
+  "hundred": "Jogar 100 vezes",
+  "last": "Último lançamento",
+  "total": "Total de lançamentos",
+  "reset": "Zerar",
+  "recent": "Últimos 10 lançamentos, do mais recente ao mais antigo",
+  "empty": "Os resultados aparecerão aqui.",
+  "error": "Não foi possível gerar um resultado aleatório. Tente novamente em um navegador compatível com a API Web Crypto."
+}

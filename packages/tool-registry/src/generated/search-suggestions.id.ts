@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "random",
+    name: "Lempar Koin",
+    slug: "flip-a-coin",
+  },
+  {
     category: "3d-cad",
     name: "Pengukuran Denah Berskala",
     slug: "floor-plan-measurement",

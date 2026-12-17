@@ -1,0 +1,14 @@
+{
+  "heads": "Orzeł",
+  "tails": "Reszka",
+  "ready": "Orzeł czy reszka?",
+  "flip": "Rzuć monetą",
+  "ten": "Rzuć 10 razy",
+  "hundred": "Rzuć 100 razy",
+  "last": "Ostatni rzut",
+  "total": "Liczba rzutów",
+  "reset": "Wyzeruj",
+  "recent": "Ostatnie 10 rzutów od najnowszego",
+  "empty": "Tutaj pojawią się wyniki.",
+  "error": "Nie udało się wylosować wyniku. Spróbuj ponownie w przeglądarce obsługującej Web Crypto."
+}

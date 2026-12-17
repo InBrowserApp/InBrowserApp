@@ -26958,6 +26958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flip-a-coin",
+    language: "ar",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "de",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "en",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "es",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "fr",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "he",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "hi",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "id",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "it",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "ja",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "ko",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "ms",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "nl",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "no",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "pl",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "pt",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "ru",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "sv",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "th",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "tr",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "vi",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "zh-CN",
+  },
+  {
+    slug: "flip-a-coin",
+    language: "zh-TW",
+  },
+  {
     slug: "floor-plan-measurement",
     language: "ar",
   },

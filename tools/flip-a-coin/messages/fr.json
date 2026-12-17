@@ -1,0 +1,14 @@
+{
+  "heads": "Face",
+  "tails": "Pile",
+  "ready": "Pile ou face ?",
+  "flip": "Lancer la pièce",
+  "ten": "Lancer 10 fois",
+  "hundred": "Lancer 100 fois",
+  "last": "Dernier lancer",
+  "total": "Nombre de lancers",
+  "reset": "Réinitialiser",
+  "recent": "10 derniers lancers, du plus récent au plus ancien",
+  "empty": "Vos résultats s’afficheront ici.",
+  "error": "Impossible de générer un résultat aléatoire. Réessayez dans un navigateur compatible avec Web Crypto."
+}
