@@ -23,8 +23,9 @@ export function calculate(input: Inputs, lang: string) {
   if (input.rate.trim() && (rate === null || rate < 0n || rate > 10000000n))
     errors.rate = true
   const flows: bigint[] = []
-  const lines = input.flows.trimEnd().split(/\r\n?|\n/)
-  if (input.flows.length > 12000 || lines.length > 360) errors.flows = "limit"
+  const lines =
+    input.flows.length > 12000 ? null : input.flows.trimEnd().split(/\r\n?|\n/)
+  if (!lines || lines.length > 360) errors.flows = "limit"
   else if (input.flows.trim()) {
     for (const [i, line] of lines.entries()) {
       const flow = fixed(line, lang, 2)
@@ -47,7 +48,8 @@ export function calculate(input: Inputs, lang: string) {
     maximumFractionDigits: 2,
   })
   const money = (cents: bigint) => currency.format(`${cents}e-2` as `${number}`)
-  const rows = [{ cash: money(-cost), present: money(-cost) }]
+  const initial = money(-cost)
+  const rows = [{ cash: initial, present: initial }]
   // With four decimal places in a percentage, the discount multiplier is
   // 1,000,000 / (1,000,000 + rate). Keep the sum over the current power's denominator.
   const base = 1000000n + rate
@@ -71,12 +73,7 @@ export function calculate(input: Inputs, lang: string) {
       rows,
       npv: money(npv),
       future: money(rounded(total, denominator)),
-      sign:
-        npv > 0n
-          ? ("positive" as const)
-          : npv < 0n
-            ? ("negative" as const)
-            : ("zero" as const),
-    },
+      sign: npv > 0n ? "positive" : npv < 0n ? "negative" : "zero",
+    } as const,
   }
 }

@@ -61,6 +61,7 @@ test("clears stale totals and supports retrying and restoring the example", () =
   change(m.rate, "-4")
   change(m.flows, "1\n\n-1")
   expect(screen.getAllByRole("alert")).toHaveLength(3)
+  expect(screen.queryByText(m.empty)).toBeNull()
   change(m.flows, "1\n".repeat(361))
   expect(screen.getByText(m.limit)).toBeTruthy()
   change(m.cost, "100")

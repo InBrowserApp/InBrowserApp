@@ -19,7 +19,7 @@ export default function NpvCalculator({
 }) {
   const [input, setInput] = useState(example)
   const { errors, result } = calculate(input, lang)
-  const empty = !input.cost && !input.rate && !input.flows
+  const empty = Object.values(input).every((v) => !v.trim())
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
   const number = new Intl.NumberFormat(lang)
@@ -127,9 +127,11 @@ export default function NpvCalculator({
           >
             {result?.npv ?? "—"}
           </strong>
-          <p className="text-sm text-muted-foreground">
-            {result ? m[result.sign] : m.empty}
-          </p>
+          {!Object.keys(errors).length && (
+            <p className="text-sm text-muted-foreground">
+              {result ? m[result.sign] : m.empty}
+            </p>
+          )}
         </div>
         {result && (
           <>
@@ -139,7 +141,13 @@ export default function NpvCalculator({
                 {result.future}
               </strong>
             </div>
-            <div className="max-h-80 min-w-0 overflow-auto rounded-lg border">
+            <div
+              role="region"
+              aria-label={m.flows + " · " + m.present}
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Enable keyboard scrolling through long cash flow tables.
+              tabIndex={0}
+              className="max-h-80 min-w-0 overflow-auto rounded-lg border focus-visible:outline-2 focus-visible:outline-ring"
+            >
               <table className="w-full text-end text-sm tabular-nums">
                 <thead className="sticky top-0 bg-muted">
                   <tr>
