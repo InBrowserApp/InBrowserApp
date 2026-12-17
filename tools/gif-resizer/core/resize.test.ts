@@ -24,9 +24,18 @@ test("rounds independently for presets and adjusts either field", () => {
     height: "180",
   })
   expect(scaled(source, 0.75)).toEqual({ width: "480", height: "270" })
+  expect(adjust(source, "width", "184")).toEqual({
+    width: "184",
+    height: "104",
+  })
+  expect(adjust({ width: 360, height: 640 }, "height", "184")).toEqual({
+    width: "104",
+    height: "184",
+  })
   expect(adjust(source, "width", "101")).toEqual({ width: "101", height: "57" })
   expect(adjust(source, "height", "1")).toEqual({ width: "2", height: "1" })
   expect(adjust(source, "height", "")).toEqual({ width: "", height: "" })
+  expect(adjust(source, "width", "1e2")).toEqual({ width: "1e2", height: "" })
   expect(scaled({ width: 1, height: 2 }, 0.25)).toEqual({
     width: "1",
     height: "1",

@@ -9,7 +9,6 @@
   },
   "dependencies": {
     "@workspace/localized-number": "workspace:*",
-    "@workspace/color-contrast": "workspace:*",
     "@workspace/raster-image": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"

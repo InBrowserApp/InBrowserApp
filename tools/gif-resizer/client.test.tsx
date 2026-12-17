@@ -80,6 +80,7 @@ test("updates dimensions and invalidates the previous download when settings cha
   expect(screen.getByLabelText(m.width)).toHaveProperty("value", "160")
   click(m.resize)
   finish({ kind: "result", poster: file, animation: file })
+  click("50%")
   expect(screen.getByRole("link").getAttribute("download")).toBe(
     "demo-resized.gif"
   )

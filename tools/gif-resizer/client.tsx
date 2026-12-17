@@ -164,7 +164,9 @@ export default function GifResizer({
                     className="px-1"
                     aria-pressed={selected}
                     variant={selected ? "secondary" : "outline"}
-                    onClick={() => change(preset)}
+                    onClick={() => {
+                      if (!selected) change(preset)
+                    }}
                   >
                     {(percent / 100).toLocaleString(lang, { style: "percent" })}
                   </Button>
