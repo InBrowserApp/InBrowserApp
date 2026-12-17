@@ -1,4 +1,5 @@
-import { useEffect, useId, useState } from "react"
+import { useLocalTime } from "@workspace/ui/lib/use-local-time"
+import { useId, useState } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
@@ -12,31 +13,6 @@ export type Messages = typeof english
 
 function twoDigits(n: number) {
   return String(n).padStart(2, "0")
-}
-
-function useLocalTime(seconds: boolean) {
-  const [now, setNow] = useState<Date>()
-  useEffect(() => {
-    const interval = seconds ? 1000 : 60000
-    let timeout: number
-    function refresh() {
-      window.clearTimeout(timeout)
-      if (document.hidden) return
-      const time = new Date()
-      setNow(time)
-      timeout = window.setTimeout(
-        refresh,
-        interval - (time.getTime() % interval)
-      )
-    }
-    refresh()
-    document.addEventListener("visibilitychange", refresh)
-    return () => {
-      window.clearTimeout(timeout)
-      document.removeEventListener("visibilitychange", refresh)
-    }
-  }, [seconds])
-  return now
 }
 
 export default function OnlineClock({

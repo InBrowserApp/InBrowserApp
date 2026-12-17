@@ -12,7 +12,7 @@ import {
 } from "@workspace/ui/components/ui/card"
 import { ChevronDown } from "@workspace/ui/icons"
 import { meetingEnd } from "../overlap"
-import { zoneName, type CityNames } from "../zones"
+import { zoneName, type CityNames } from "@workspace/ui/lib/time-zone-options"
 import type catalog from "../messages/en.json"
 
 const pageSize = 6

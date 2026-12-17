@@ -1,0 +1,13 @@
+{
+  "local": "Hora local",
+  "zone": "Fuso horário",
+  "searchZone": "Pesquisar cidades ou fusos horários",
+  "noZones": "Nenhum fuso horário encontrado",
+  "addZone": "Adicionar relógio",
+  "removeZone": "Remover {zone}",
+  "hours": "Formato de 24 horas",
+  "difference": "Diferença em relação à sua hora local",
+  "same": "Mesmo horário",
+  "notSaved": "Não foi possível salvar as alterações neste navegador. Você pode continuar usando os relógios aqui.",
+  "empty": "Adicione uma cidade ou um fuso horário para comparar o horário com o seu."
+}

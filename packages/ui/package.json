@@ -55,6 +55,7 @@
   },
   "exports": {
     "./globals.css": "./src/styles/globals.css",
+    "./time-zone-cities": "./src/lib/time-zone-cities.json",
     "./styles/*": "./src/styles/*",
     "./icons": "./src/icons/index.ts",
     "./lib/*": "./src/lib/*.ts",

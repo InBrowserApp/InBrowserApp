@@ -4768,6 +4768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "work-hours-calculator",
   },
   {
+    category: "time",
+    name: "Wereldklok",
+    slug: "world-clock",
+  },
+  {
     category: "document",
     name: "WPS-naar-PDF-converter",
     slug: "wps-to-pdf-converter",

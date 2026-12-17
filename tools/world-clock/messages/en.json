@@ -1,0 +1,13 @@
+{
+  "local": "Local time",
+  "zone": "Time zone",
+  "searchZone": "Search cities or time zones",
+  "noZones": "No matching time zones",
+  "addZone": "Add clock",
+  "removeZone": "Remove {zone}",
+  "hours": "24-hour time",
+  "difference": "Time difference from your local clock",
+  "same": "Same time",
+  "notSaved": "Couldn’t save changes in this browser. You can still use the clocks here.",
+  "empty": "Add a city or time zone to compare it with your local clock."
+}

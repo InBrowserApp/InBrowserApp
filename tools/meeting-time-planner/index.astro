@@ -6,8 +6,8 @@ import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import Client from "./client"
 import type messages from "./messages/en.json"
-import cities from "./city-names.json"
-import type { CityNames } from "./zones"
+import cities from "@workspace/ui/time-zone-cities"
+import type { CityNames } from "@workspace/ui/lib/time-zone-options"
 
 interface Props { lang: string }
 const { lang } = Astro.props

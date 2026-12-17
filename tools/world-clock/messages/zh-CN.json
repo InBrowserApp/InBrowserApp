@@ -1,0 +1,13 @@
+{
+  "local": "本地时间",
+  "zone": "时区",
+  "searchZone": "搜索城市或时区",
+  "noZones": "没有匹配的时区",
+  "addZone": "添加时钟",
+  "removeZone": "移除 {zone}",
+  "hours": "24 小时制",
+  "difference": "与本地的时差",
+  "same": "无时差",
+  "notSaved": "无法在此浏览器中保存更改。仍可在本页使用时钟。",
+  "empty": "添加城市或时区，即可与本地时间对比。"
+}
