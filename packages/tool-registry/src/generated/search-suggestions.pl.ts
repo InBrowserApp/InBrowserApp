@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-license-report",
   },
   {
+    category: "math",
+    name: "Kalkulator naukowy",
+    slug: "scientific-calculator",
+  },
+  {
     category: "image",
     name: "Kreator rycin naukowych",
     slug: "scientific-figure-panel-maker",

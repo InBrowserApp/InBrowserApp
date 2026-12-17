@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-license-report",
   },
   {
+    category: "math",
+    name: "Bilimsel Hesap Makinesi",
+    slug: "scientific-calculator",
+  },
+  {
     category: "image",
     name: "Bilimsel Şekil Oluşturucu",
     slug: "scientific-figure-panel-maker",
