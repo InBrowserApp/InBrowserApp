@@ -68,7 +68,9 @@ test("accepts local decimals, rejects ambiguous groups, invalid humidity and uns
   }
   expect(
     calculate({ ...example, surface: "61" }, "°C", "en").converted.surface
-  ).toBe("61")
+  ).toBe("141.8")
+  const bad = calculate({ ...example, air: "oops", surface: "?" }, "°C", "en")
+  expect(bad.converted).toEqual({ ...example, air: "oops", surface: "?" })
   expect(calculate({ ...example, air: "141" }, "°F", "en").invalid.air).toBe(
     true
   )
@@ -86,6 +88,16 @@ test("changes units, clears, restores, and explains incomplete and invalid readi
   fireEvent.click(screen.getByText(m.clear))
   expect(air).toHaveProperty("value", "")
   expect(screen.getByText(m.empty)).toBeTruthy()
+  fireEvent.click(screen.getByText(m.example))
+  expect(air).toHaveProperty("value", "71.6")
+  change(screen.getByRole("combobox"), "°C")
+  change(air!, "61")
+  change(screen.getByRole("combobox"), "°F")
+  expect(air).toHaveProperty("value", "141.8")
+  expect(screen.getByText(m.temperatureError)).toBeTruthy()
+  expect(screen.queryByText(m.empty)).toBeNull()
+  change(screen.getByRole("combobox"), "°C")
+  fireEvent.click(screen.getByText(m.clear))
   fireEvent.click(screen.getByText(m.example))
   change(surface!, "")
   expect(screen.getByText(m.hint)).toBeTruthy()

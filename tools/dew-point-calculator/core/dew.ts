@@ -37,9 +37,9 @@ export function calculate(values: Readings, unit: Unit, lang: string) {
     })
   }
   const converted = {
-    air: invalid.air ? values.air : convert(air),
+    air: Number.isNaN(air) ? values.air : convert(air),
     humidity: values.humidity,
-    surface: invalid.surface ? values.surface : convert(surface),
+    surface: Number.isNaN(surface) ? values.surface : convert(surface),
   }
   if (air === null || rh === null || invalid.air || invalid.humidity)
     return { invalid, converted }
@@ -49,13 +49,9 @@ export function calculate(values: Readings, unit: Unit, lang: string) {
   if (dew < -40) return { invalid, converted, outOfRange: true }
   const result = rh === 100 ? air : fahrenheit ? (dew * 9) / 5 + 32 : dew
   const spread = air - result
+  const surfaceC = surface === null || invalid.surface ? null : toC(surface)
   const comparison =
-    surface === null || invalid.surface
-      ? null
-      : toC(surface) > dew
-        ? "above"
-        : "below"
-  const freezing =
-    dew < 0 || (!invalid.surface && surface !== null && toC(surface) < 0)
+    surfaceC === null ? null : surfaceC > dew ? "above" : "below"
+  const freezing = dew < 0 || (surfaceC !== null && surfaceC < 0)
   return { invalid, converted, result, spread, comparison, freezing } as const
 }

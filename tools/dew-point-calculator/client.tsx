@@ -22,7 +22,7 @@ export default function DewPointCalculator({
   useEffect(() => setReady(true), [])
   const [values, setValues] = useState(example)
   const [unit, setUnit] = useState<Unit>("°C")
-  const empty = fields.every((k) => !values[k])
+  const empty = fields.every((k) => !values[k].trim())
   const {
     invalid,
     converted,
@@ -69,8 +69,13 @@ export default function DewPointCalculator({
             size="sm"
             className="h-auto min-h-9 max-w-full whitespace-normal"
             onClick={() => {
-              setValues(empty ? example : blank)
-              if (empty) setUnit("°C")
+              setValues(
+                !empty
+                  ? blank
+                  : unit === "°C"
+                    ? example
+                    : calculate(example, "°C", lang).converted
+              )
               first.current?.focus()
             }}
           >
@@ -175,6 +180,10 @@ export default function DewPointCalculator({
             <p role="alert" className="text-sm text-destructive">
               {m.rangeError}
             </p>
+          ) : invalid.air || invalid.humidity ? (
+            <span aria-hidden="true" className="text-4xl text-muted-foreground">
+              —
+            </span>
           ) : (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
