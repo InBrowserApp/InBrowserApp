@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Bảng trắng trực tuyến",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Công cụ tính độ lợi op-amp",
     slug: "op-amp-gain-calculator",

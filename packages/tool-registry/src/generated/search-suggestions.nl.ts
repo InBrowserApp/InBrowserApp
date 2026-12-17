@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Online whiteboard",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Versterking van een opamp berekenen",
     slug: "op-amp-gain-calculator",

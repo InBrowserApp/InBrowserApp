@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Lousa online",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Calculadora de ganho de amplificadores operacionais",
     slug: "op-amp-gain-calculator",

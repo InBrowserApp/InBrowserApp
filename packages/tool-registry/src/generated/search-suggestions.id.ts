@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Papan Tulis Online",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Kalkulator Penguatan Op-Amp",
     slug: "op-amp-gain-calculator",

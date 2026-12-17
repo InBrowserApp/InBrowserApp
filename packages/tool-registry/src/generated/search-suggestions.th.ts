@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "ไวท์บอร์ดออนไลน์",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
     slug: "op-amp-gain-calculator",

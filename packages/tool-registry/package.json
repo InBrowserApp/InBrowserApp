@@ -627,6 +627,7 @@
     "@tool/online-signature-maker": "workspace:*",
     "@tool/online-teleprompter": "workspace:*",
     "@tool/online-to-do-list": "workspace:*",
+    "@tool/online-whiteboard": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",
     "@tool/openapi-diff": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",

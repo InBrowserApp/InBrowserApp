@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Pizarra online",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Calculadora de ganancia de amplificadores operacionales",
     slug: "op-amp-gain-calculator",

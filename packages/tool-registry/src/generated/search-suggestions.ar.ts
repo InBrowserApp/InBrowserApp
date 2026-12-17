@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "سبورة بيضاء على الإنترنت",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "حاسبة كسب المضخّم التشغيلي",
     slug: "op-amp-gain-calculator",

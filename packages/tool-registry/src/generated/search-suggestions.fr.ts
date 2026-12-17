@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Tableau blanc en ligne",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Calculateur de gain pour amplificateur opérationnel",
     slug: "op-amp-gain-calculator",
