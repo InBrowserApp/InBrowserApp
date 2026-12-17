@@ -3629,7 +3629,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "引文图片制作器",
+    name: "语录图片生成器",
     slug: "quote-image-maker",
   },
   {

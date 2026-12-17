@@ -1,4 +1,10 @@
-import { wrap, type Theme, type Font } from "./core/quote"
+import {
+  quoteLimit,
+  creditLimit,
+  wrap,
+  type Theme,
+  type Font,
+} from "./core/quote"
 type Context = CanvasRenderingContext2D
 function backdrop(ctx: Context, theme: Theme) {
   const { width: w, height: h } = ctx.canvas
@@ -58,18 +64,40 @@ function backdrop(ctx: Context, theme: Theme) {
   return { ink: dark ? "#fff8e8" : "#1e3f35", accent }
 }
 
+function paragraphs(text: string) {
+  const probe = document.createElement("bdi")
+  probe.dir = "auto"
+  return text
+    .trim()
+    .split("\n")
+    .map((value) => {
+      probe.textContent = value
+      const direction: CanvasDirection = probe.matches(":dir(rtl)")
+        ? "rtl"
+        : "ltr"
+      return { value, direction }
+    })
+}
+
 function block(
   ctx: Context,
-  text: string,
+  text: ReturnType<typeof paragraphs>,
   px: number,
   font: string,
-  width: number,
-  rtl: boolean
+  width: number
 ) {
   ctx.font = px + "px " + font
-  ctx.direction = rtl ? "rtl" : "ltr"
-  const lines = wrap(text, (line) => ctx.measureText(line).width <= width)
-  const metrics = lines.map((line) => ctx.measureText(line))
+  const lines = text.flatMap(({ value, direction }) => {
+    ctx.direction = direction
+    return wrap(value, (line) => ctx.measureText(line).width <= width).map(
+      (line) => ({
+        line,
+        direction,
+        metrics: ctx.measureText(line),
+      })
+    )
+  })
+  const metrics = lines.map((l) => l.metrics)
   const asc = Math.max(
     0.8 * px,
     ...metrics.map((t) => t.actualBoundingBoxAscent)
@@ -88,10 +116,10 @@ function block(
     ),
     paint(top: number) {
       ctx.font = px + "px " + font
-      ctx.direction = rtl ? "rtl" : "ltr"
-      lines.forEach((line, i) =>
+      lines.forEach(({ line, direction }, i) => {
+        ctx.direction = direction
         ctx.fillText(line, ctx.canvas.width / 2, top + asc + i * step)
-      )
+      })
     },
   }
 }
@@ -101,14 +129,14 @@ export function draw(
   quote: string,
   credit: string,
   theme: Theme,
-  font: Font,
-  rtl: boolean,
-  creditRtl: boolean
+  font: Font
 ) {
   const ctx = canvas.getContext("2d")
   if (!ctx) return "failed"
   if (!quote.trim()) return "empty"
-  if (quote.length > 800 || credit.length > 160) return "long"
+  if (quote.length > quoteLimit || credit.length > creditLimit) return "long"
+  const body = paragraphs(quote)
+  const source = credit.trim() ? paragraphs(credit) : null
   const { width: w, height: h } = canvas
   const edge = Math.min(w, h)
   const width = w * 0.78
@@ -124,22 +152,20 @@ export function draw(
   ) {
     const main = block(
       ctx,
-      quote.trim(),
+      body,
       px,
       font === "serif"
         ? 'Georgia,"Times New Roman",serif'
         : "system-ui,sans-serif",
-      width,
-      rtl
+      width
     )
-    const by = credit.trim()
+    const by = source
       ? block(
           ctx,
-          credit.trim(),
+          source,
           Math.max(edge * 0.028, px * 0.46),
           "system-ui,sans-serif",
-          width,
-          creditRtl
+          width
         )
       : null
     const total = main.height + (by ? gap + by.height : 0)

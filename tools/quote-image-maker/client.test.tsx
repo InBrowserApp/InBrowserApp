@@ -21,12 +21,10 @@ afterEach(() => {
   vi.clearAllMocks()
 })
 test("keeps intentional line breaks and avoids splitting combining sequences or emoji", () => {
-  expect(wrap("A B C\n\nX", (s) => s.length <= 3)).toEqual([
-    "A B",
-    "C",
-    "",
-    "X",
-  ])
+  expect(wrap("A B C", (s) => s.length <= 3)).toEqual(["A B", "C"])
+  expect(wrap("「甲乙」", (s) => s.length <= 3)).toEqual(["「甲", "乙」"])
+  expect(wrap("甲乙「丙」", (s) => s.length <= 3)).toEqual(["甲乙", "「丙」"])
+  expect(wrap("Le jour !", (s) => s.length <= 6)).toEqual(["Le", "jour !"])
   expect(wrap("a\u0301b\u0301👩‍🚀", (s) => s.length <= 2)).toEqual([
     "a\u0301",
     "b\u0301",
@@ -125,10 +123,24 @@ test("retries a failed PNG export", async () => {
 test("keeps punctuation with the preceding character on wrapped lines", () => {
   expect(wrap("甲乙丙。", (s) => s.length <= 3)).toEqual(["甲乙", "丙。"])
 })
-test("paints right-to-left text in the direction of its input", () => {
-  vi.spyOn(window, "getComputedStyle").mockReturnValue({
-    direction: "rtl",
-  } as CSSStyleDeclaration)
+test("keeps explicit blank lines between paragraphs", () => {
   const ctx = setup()
+  const [text, credit] = screen.getAllByRole("textbox")
+  change(credit!, "")
+  const original = HTMLElement.prototype.matches
+  vi.spyOn(HTMLElement.prototype, "matches").mockImplementation(function (
+    this: HTMLElement,
+    selector
+  ) {
+    return selector === ":dir(rtl)"
+      ? this.textContent === "مرحبا!"
+      : original.call(this, selector)
+  })
+  change(text!, "Hello!\n\nمرحبا!")
+  expect(ctx.fillText.mock.calls.slice(-3).map((x) => x[0])).toEqual([
+    "Hello!",
+    "",
+    "مرحبا!",
+  ])
   expect(ctx).toHaveProperty("direction", "rtl")
 })

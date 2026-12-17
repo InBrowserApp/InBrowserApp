@@ -7,6 +7,8 @@ import { canvasBlob } from "@workspace/raster-image/browser-canvas"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   formats,
+  quoteLimit,
+  creditLimit,
   themes,
   type Format,
   type Font,
@@ -31,7 +33,6 @@ export default function QuoteImageMaker({
   const id = useId()
   const canvas = useRef<HTMLCanvasElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
-  const author = useRef<HTMLInputElement>(null)
   const [quote, setQuote] = useState(m.sample)
   const [credit, setCredit] = useState(m.source)
   const [theme, setTheme] = useState<Theme>("dawn")
@@ -46,17 +47,7 @@ export default function QuoteImageMaker({
   const empty = !quote && !credit
   useLayoutEffect(() => {
     setError(false)
-    setStatus(
-      draw(
-        canvas.current!,
-        quote,
-        credit,
-        theme,
-        font,
-        getComputedStyle(input.current!).direction === "rtl",
-        getComputedStyle(author.current!).direction === "rtl"
-      )
-    )
+    setStatus(draw(canvas.current!, quote, credit, theme, font))
   }, [quote, credit, theme, font, size])
   async function save() {
     setSaving(true)
@@ -103,27 +94,26 @@ export default function QuoteImageMaker({
             className="field-sizing-fixed min-h-28 text-base"
             value={quote}
             onChange={(e) => setQuote(e.currentTarget.value)}
-            aria-invalid={quote.length > 800}
+            aria-invalid={quote.length > quoteLimit}
           />
-          {quote.length > 800 && (
+          {quote.length > quoteLimit && (
             <bdi dir="ltr" className="text-sm text-destructive">
-              {quote.length} / 800
+              {quote.length} / {quoteLimit}
             </bdi>
           )}
         </div>
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.credit}
           <Input
-            ref={author}
             dir="auto"
             className="h-11 min-w-0 font-normal md:text-base"
             value={credit}
             onChange={(e) => setCredit(e.currentTarget.value)}
-            aria-invalid={credit.length > 160}
+            aria-invalid={credit.length > creditLimit}
           />
-          {credit.length > 160 && (
+          {credit.length > creditLimit && (
             <bdi dir="ltr" className="text-sm text-destructive">
-              {credit.length} / 160
+              {credit.length} / {creditLimit}
             </bdi>
           )}
         </label>

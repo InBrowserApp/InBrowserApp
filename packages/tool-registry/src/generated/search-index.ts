@@ -93910,14 +93910,14 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Biến lời của bạn thành ảnh trích dẫn và thêm tác giả hoặc nguồn nếu muốn. Chọn thiết kế, phông chữ và kích thước, xem trước bố cục rồi tải PNG không có hình mờ.",
       },
       "zh-CN": {
-        name: "引文图片制作器",
+        name: "语录图片生成器",
         description:
-          "将文字制作成引文图片，可添加作者或来源。选择设计、字体和尺寸，预览排版并下载无水印 PNG。",
+          "把摘录、诗句或自己的话做成语录卡片，可添加作者或来源。选择设计、字体和尺寸，预览排版并下载无水印 PNG。",
       },
       "zh-TW": {
-        name: "引文圖片製作工具",
+        name: "語錄圖片製作工具",
         description:
-          "將文字製作成引文圖片，可加入作者或來源。選擇設計、字型和尺寸，預覽版面並下載無浮水印 PNG。",
+          "將摘錄、詩句或自己的話做成語錄圖卡，可加入作者或來源。選擇設計、字型和尺寸，預覽版面並下載無浮水印 PNG。",
       },
     },
   },
