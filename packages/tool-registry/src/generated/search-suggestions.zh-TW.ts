@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片顏色取代工具",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "圖片拼接器",
     slug: "image-combiner",
   },

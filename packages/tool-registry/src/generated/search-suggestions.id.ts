@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ganti Warna Gambar",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "Penggabung Gambar",
     slug: "image-combiner",
   },

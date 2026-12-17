@@ -36802,6 +36802,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-color-replacer",
+    language: "ar",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "de",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "en",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "es",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "fr",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "he",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "hi",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "id",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "it",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "ja",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "ko",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "ms",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "nl",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "no",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "pl",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "pt",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "ru",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "sv",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "th",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "tr",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "vi",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-color-replacer",
+    language: "zh-TW",
+  },
+  {
     slug: "image-combiner",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Cambiar un color de una imagen",
+  "description": "Sustituye un color de una imagen PNG, JPEG o WebP por otro o hazlo transparente. Elige un píxel, ajusta la tolerancia y guarda un PNG al tamaño original."
+}

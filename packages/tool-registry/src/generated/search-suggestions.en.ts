@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Image Color Replacer",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "Image Combiner",
     slug: "image-combiner",
   },

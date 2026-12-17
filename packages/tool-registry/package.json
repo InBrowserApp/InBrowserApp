@@ -407,6 +407,7 @@
     "@tool/image-annotator": "workspace:*",
     "@tool/image-background-remover": "workspace:*",
     "@tool/image-brightness-contrast": "workspace:*",
+    "@tool/image-color-replacer": "workspace:*",
     "@tool/image-combiner": "workspace:*",
     "@tool/image-comparator": "workspace:*",
     "@tool/image-cropper": "workspace:*",

@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 색상 바꾸기",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "이미지 합치기",
     slug: "image-combiner",
   },

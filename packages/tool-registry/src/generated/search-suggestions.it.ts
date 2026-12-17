@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Sostituire un colore in un’immagine",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "Unisci immagini",
     slug: "image-combiner",
   },
