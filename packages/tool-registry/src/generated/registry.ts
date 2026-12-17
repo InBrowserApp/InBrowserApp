@@ -24460,6 +24460,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["color-picker", "css-gradient-generator"],
   },
   {
+    slug: "css-button-generator",
+    category: "web",
+    icon: "mouse-pointer-click",
+    tags: [
+      "CSS button generator",
+      "HTML button",
+      "button styles",
+      "hover",
+      "focus-visible",
+      "border radius",
+      "padding",
+      "text contrast",
+      "CSS editor",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أزرار ⁦CSS⁩",
+        description:
+          "صمّم زر ⁦HTML⁩، وعاين حالتي التحويم والتركيز بلوحة المفاتيح، وتحقق من تباين النص وانسخ ⁦CSS⁩ و⁦HTML⁩ لصفحتك.",
+      },
+      de: {
+        name: "CSS-Button-Generator",
+        description:
+          "Gestalte einen HTML-Button, prüfe Hover- und Tastaturfokus in der Vorschau sowie den Textkontrast und kopiere CSS und HTML für deine Seite.",
+      },
+      en: {
+        name: "CSS Button Generator",
+        description:
+          "Design an HTML button, preview its hover and keyboard focus states, check text contrast and copy the CSS and HTML for your page.",
+      },
+      es: {
+        name: "Generador de botones CSS",
+        description:
+          "Diseña un botón HTML, previsualiza sus estados al pasar el cursor y al recibir el foco del teclado, comprueba el contraste del texto y copia el CSS y HTML para tu página.",
+      },
+      fr: {
+        name: "Générateur de boutons CSS",
+        description:
+          "Créez un bouton HTML, prévisualisez ses états au survol et au focus clavier, vérifiez le contraste du texte et copiez le CSS et le HTML pour votre page.",
+      },
+      he: {
+        name: "מחולל כפתורי ⁦CSS⁩",
+        description:
+          "עצבו כפתור ⁦HTML⁩, הציגו מצבי ריחוף ומיקוד מקלדת, בדקו ניגודיות טקסט והעתיקו ⁦CSS⁩ ו־⁦HTML⁩ לדף שלכם.",
+      },
+      hi: {
+        name: "CSS बटन जनरेटर",
+        description:
+          "HTML बटन डिज़ाइन करें, होवर और कीबोर्ड फ़ोकस का प्रीव्यू देखें, टेक्स्ट कंट्रास्ट जाँचें और अपने पेज के लिए CSS व HTML कॉपी करें।",
+      },
+      id: {
+        name: "Generator Tombol CSS",
+        description:
+          "Rancang tombol HTML, lihat pratinjau keadaan hover dan fokus keyboard, periksa kontras teks, lalu salin CSS dan HTML untuk halaman Anda.",
+      },
+      it: {
+        name: "Generatore di pulsanti CSS",
+        description:
+          "Progetta un pulsante HTML, visualizza gli stati al passaggio del mouse e al focus da tastiera, verifica il contrasto del testo e copia CSS e HTML per la tua pagina.",
+      },
+      ja: {
+        name: "CSSボタンジェネレーター",
+        description:
+          "HTMLボタンをデザインし、ホバー時とキーボードフォーカス時の状態をプレビューできます。文字のコントラストを確認し、ページ用のCSSとHTMLをコピーできます。",
+      },
+      ko: {
+        name: "CSS 버튼 생성기",
+        description:
+          "HTML 버튼을 디자인하고 마우스 오버 및 키보드 포커스 상태를 미리 확인하세요. 텍스트 대비를 검사하고 페이지에 사용할 CSS와 HTML을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Butang CSS",
+        description:
+          "Reka butang HTML, pratonton keadaan tuding dan fokus papan kekunci, semak kontras teks dan salin CSS serta HTML untuk halaman anda.",
+      },
+      nl: {
+        name: "CSS-knopgenerator",
+        description:
+          "Ontwerp een HTML-knop, bekijk de hover- en toetsenbordfocusstatus, controleer het tekstcontrast en kopieer de CSS en HTML voor je pagina.",
+      },
+      no: {
+        name: "CSS-knappegenerator",
+        description:
+          "Utform en HTML-knapp, forhåndsvis peker- og tastaturfokus, sjekk tekstkontrast og kopier CSS og HTML til siden din.",
+      },
+      pl: {
+        name: "Generator przycisków CSS",
+        description:
+          "Zaprojektuj przycisk HTML, zobacz stan po najechaniu i fokus klawiatury, sprawdź kontrast tekstu oraz skopiuj CSS i HTML na swoją stronę.",
+      },
+      pt: {
+        name: "Gerador de botões CSS",
+        description:
+          "Crie um botão HTML, visualize os estados ao passar o cursor e ao receber foco pelo teclado, verifique o contraste do texto e copie o CSS e o HTML para sua página.",
+      },
+      ru: {
+        name: "Генератор CSS-кнопок",
+        description:
+          "Создайте кнопку HTML, проверьте состояния наведения и фокуса с клавиатуры и контраст текста, затем скопируйте CSS и HTML для своей страницы.",
+      },
+      sv: {
+        name: "CSS-knappgenerator",
+        description:
+          "Designa en HTML-knapp, förhandsvisa hovring och tangentbordsfokus, kontrollera textkontrast och kopiera CSS och HTML till din sida.",
+      },
+      th: {
+        name: "เครื่องสร้างปุ่ม CSS",
+        description:
+          "ออกแบบปุ่ม HTML ดูตัวอย่างสถานะเมื่อชี้เมาส์และเมื่อโฟกัสด้วยแป้นพิมพ์ ตรวจสอบความต่างระดับสีของข้อความ และคัดลอก CSS และ HTML สำหรับหน้าเว็บ",
+      },
+      tr: {
+        name: "CSS Düğme Oluşturucu",
+        description:
+          "Bir HTML düğmesi tasarlayın, üzerine gelme ve klavye odağı durumlarını önizleyin, metin kontrastını kontrol edin ve sayfanız için CSS ve HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo nút CSS",
+        description:
+          "Thiết kế nút HTML, xem trước trạng thái di chuột và tiêu điểm bàn phím, kiểm tra độ tương phản chữ và sao chép CSS cùng HTML cho trang của bạn.",
+      },
+      "zh-CN": {
+        name: "CSS 按钮生成器",
+        description:
+          "设计 HTML 按钮，预览悬停和键盘焦点状态，检查文字对比度，并复制适用于网页的 CSS 和 HTML。",
+      },
+      "zh-TW": {
+        name: "CSS 按鈕產生器",
+        description:
+          "設計 HTML 按鈕，預覽滑鼠懸停和鍵盤焦點狀態，檢查文字對比度，並複製網頁所需的 CSS 和 HTML。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "color-contrast-checker",
+      "css-border-radius-generator",
+      "css-box-shadow-generator",
+    ],
+  },
+  {
     slug: "css-clamp-calculator",
     category: "web",
     icon: "calculator",
@@ -155485,6 +155624,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects"],
     relatedTools: ["color-picker", "css-gradient-generator"],
+  },
+  "css-button-generator": {
+    slug: "css-button-generator",
+    category: "web",
+    icon: "mouse-pointer-click",
+    tags: [
+      "CSS button generator",
+      "HTML button",
+      "button styles",
+      "hover",
+      "focus-visible",
+      "border radius",
+      "padding",
+      "text contrast",
+      "CSS editor",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أزرار ⁦CSS⁩",
+        description:
+          "صمّم زر ⁦HTML⁩، وعاين حالتي التحويم والتركيز بلوحة المفاتيح، وتحقق من تباين النص وانسخ ⁦CSS⁩ و⁦HTML⁩ لصفحتك.",
+      },
+      de: {
+        name: "CSS-Button-Generator",
+        description:
+          "Gestalte einen HTML-Button, prüfe Hover- und Tastaturfokus in der Vorschau sowie den Textkontrast und kopiere CSS und HTML für deine Seite.",
+      },
+      en: {
+        name: "CSS Button Generator",
+        description:
+          "Design an HTML button, preview its hover and keyboard focus states, check text contrast and copy the CSS and HTML for your page.",
+      },
+      es: {
+        name: "Generador de botones CSS",
+        description:
+          "Diseña un botón HTML, previsualiza sus estados al pasar el cursor y al recibir el foco del teclado, comprueba el contraste del texto y copia el CSS y HTML para tu página.",
+      },
+      fr: {
+        name: "Générateur de boutons CSS",
+        description:
+          "Créez un bouton HTML, prévisualisez ses états au survol et au focus clavier, vérifiez le contraste du texte et copiez le CSS et le HTML pour votre page.",
+      },
+      he: {
+        name: "מחולל כפתורי ⁦CSS⁩",
+        description:
+          "עצבו כפתור ⁦HTML⁩, הציגו מצבי ריחוף ומיקוד מקלדת, בדקו ניגודיות טקסט והעתיקו ⁦CSS⁩ ו־⁦HTML⁩ לדף שלכם.",
+      },
+      hi: {
+        name: "CSS बटन जनरेटर",
+        description:
+          "HTML बटन डिज़ाइन करें, होवर और कीबोर्ड फ़ोकस का प्रीव्यू देखें, टेक्स्ट कंट्रास्ट जाँचें और अपने पेज के लिए CSS व HTML कॉपी करें।",
+      },
+      id: {
+        name: "Generator Tombol CSS",
+        description:
+          "Rancang tombol HTML, lihat pratinjau keadaan hover dan fokus keyboard, periksa kontras teks, lalu salin CSS dan HTML untuk halaman Anda.",
+      },
+      it: {
+        name: "Generatore di pulsanti CSS",
+        description:
+          "Progetta un pulsante HTML, visualizza gli stati al passaggio del mouse e al focus da tastiera, verifica il contrasto del testo e copia CSS e HTML per la tua pagina.",
+      },
+      ja: {
+        name: "CSSボタンジェネレーター",
+        description:
+          "HTMLボタンをデザインし、ホバー時とキーボードフォーカス時の状態をプレビューできます。文字のコントラストを確認し、ページ用のCSSとHTMLをコピーできます。",
+      },
+      ko: {
+        name: "CSS 버튼 생성기",
+        description:
+          "HTML 버튼을 디자인하고 마우스 오버 및 키보드 포커스 상태를 미리 확인하세요. 텍스트 대비를 검사하고 페이지에 사용할 CSS와 HTML을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Butang CSS",
+        description:
+          "Reka butang HTML, pratonton keadaan tuding dan fokus papan kekunci, semak kontras teks dan salin CSS serta HTML untuk halaman anda.",
+      },
+      nl: {
+        name: "CSS-knopgenerator",
+        description:
+          "Ontwerp een HTML-knop, bekijk de hover- en toetsenbordfocusstatus, controleer het tekstcontrast en kopieer de CSS en HTML voor je pagina.",
+      },
+      no: {
+        name: "CSS-knappegenerator",
+        description:
+          "Utform en HTML-knapp, forhåndsvis peker- og tastaturfokus, sjekk tekstkontrast og kopier CSS og HTML til siden din.",
+      },
+      pl: {
+        name: "Generator przycisków CSS",
+        description:
+          "Zaprojektuj przycisk HTML, zobacz stan po najechaniu i fokus klawiatury, sprawdź kontrast tekstu oraz skopiuj CSS i HTML na swoją stronę.",
+      },
+      pt: {
+        name: "Gerador de botões CSS",
+        description:
+          "Crie um botão HTML, visualize os estados ao passar o cursor e ao receber foco pelo teclado, verifique o contraste do texto e copie o CSS e o HTML para sua página.",
+      },
+      ru: {
+        name: "Генератор CSS-кнопок",
+        description:
+          "Создайте кнопку HTML, проверьте состояния наведения и фокуса с клавиатуры и контраст текста, затем скопируйте CSS и HTML для своей страницы.",
+      },
+      sv: {
+        name: "CSS-knappgenerator",
+        description:
+          "Designa en HTML-knapp, förhandsvisa hovring och tangentbordsfokus, kontrollera textkontrast och kopiera CSS och HTML till din sida.",
+      },
+      th: {
+        name: "เครื่องสร้างปุ่ม CSS",
+        description:
+          "ออกแบบปุ่ม HTML ดูตัวอย่างสถานะเมื่อชี้เมาส์และเมื่อโฟกัสด้วยแป้นพิมพ์ ตรวจสอบความต่างระดับสีของข้อความ และคัดลอก CSS และ HTML สำหรับหน้าเว็บ",
+      },
+      tr: {
+        name: "CSS Düğme Oluşturucu",
+        description:
+          "Bir HTML düğmesi tasarlayın, üzerine gelme ve klavye odağı durumlarını önizleyin, metin kontrastını kontrol edin ve sayfanız için CSS ve HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo nút CSS",
+        description:
+          "Thiết kế nút HTML, xem trước trạng thái di chuột và tiêu điểm bàn phím, kiểm tra độ tương phản chữ và sao chép CSS cùng HTML cho trang của bạn.",
+      },
+      "zh-CN": {
+        name: "CSS 按钮生成器",
+        description:
+          "设计 HTML 按钮，预览悬停和键盘焦点状态，检查文字对比度，并复制适用于网页的 CSS 和 HTML。",
+      },
+      "zh-TW": {
+        name: "CSS 按鈕產生器",
+        description:
+          "設計 HTML 按鈕，預覽滑鼠懸停和鍵盤焦點狀態，檢查文字對比度，並複製網頁所需的 CSS 和 HTML。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "color-contrast-checker",
+      "css-border-radius-generator",
+      "css-box-shadow-generator",
+    ],
   },
   "css-clamp-calculator": {
     slug: "css-clamp-calculator",

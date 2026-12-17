@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องสร้างปุ่ม CSS",
+    slug: "css-button-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องคำนวณ CSS clamp()",
     slug: "css-clamp-calculator",
   },
