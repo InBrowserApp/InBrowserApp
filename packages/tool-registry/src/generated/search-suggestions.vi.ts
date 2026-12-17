@@ -3028,6 +3028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "music",
+    name: "Máy tính tần số nốt nhạc",
+    slug: "note-frequency-calculator",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi notebook Jupyter",
     slug: "notebook-export",

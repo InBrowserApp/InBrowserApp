@@ -1,0 +1,23 @@
+{
+  "input": "Cao độ",
+  "hint": "Chỉnh sửa một trong ba giá trị để tính hai giá trị còn lại.",
+  "note": "Tên nốt",
+  "midi": "Số nốt MIDI",
+  "hz": "Tần số (Hz)",
+  "reference": "Tần số chuẩn A4 (Hz)",
+  "result": "Nốt gần nhất",
+  "target": "Tần số nốt",
+  "cents": "Độ lệch theo cent",
+  "high": "Tần số đầu vào cao hơn nốt này.",
+  "low": "Tần số đầu vào thấp hơn nốt này.",
+  "empty": "Nhập nốt, tần số hoặc số MIDI.",
+  "noteError": "Nhập nốt từ C−1 đến G9, chẳng hạn C4, F#3 hoặc Bb5.",
+  "midiError": "Nhập số nguyên từ 0 đến 127.",
+  "hzError": "Nhập tần số dương có nốt gần nhất nằm trong khoảng C−1 đến G9.",
+  "refError": "Nhập tần số A4 từ 400 đến 480 Hz.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

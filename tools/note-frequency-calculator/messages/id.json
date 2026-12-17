@@ -1,0 +1,23 @@
+{
+  "input": "Nada",
+  "hint": "Ubah salah satu dari tiga nilai untuk menghitung dua nilai lainnya.",
+  "note": "Nama not",
+  "midi": "Nomor not MIDI",
+  "hz": "Frekuensi (Hz)",
+  "reference": "Acuan A4 (Hz)",
+  "result": "Not terdekat",
+  "target": "Frekuensi not",
+  "cents": "Selisih dalam sen",
+  "high": "Frekuensi masukan lebih tinggi dari not.",
+  "low": "Frekuensi masukan lebih rendah dari not.",
+  "empty": "Masukkan not, frekuensi, atau nomor MIDI.",
+  "noteError": "Gunakan not dari C−1 hingga G9, seperti C4, F#3, atau Bb5.",
+  "midiError": "Masukkan bilangan bulat dari 0 hingga 127.",
+  "hzError": "Masukkan frekuensi positif yang not terdekatnya antara C−1 dan G9.",
+  "refError": "Masukkan frekuensi A4 dari 400 hingga 480 Hz.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

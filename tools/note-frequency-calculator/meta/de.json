@@ -1,0 +1,4 @@
+{
+  "name": "Notenfrequenz-Rechner",
+  "description": "Noten, Frequenzen in Hz und MIDI-Nummern umrechnen. Finde die nächstliegende Note und ihre Abweichung in Cent bei gleichstufiger Stimmung und einstellbarem Kammerton A4."
+}

@@ -1,0 +1,23 @@
+{
+  "input": "Tonehøyde",
+  "hint": "Endre én av de tre verdiene for å beregne de to andre.",
+  "note": "Tonenavn",
+  "midi": "MIDI-notenummer",
+  "hz": "Frekvens (Hz)",
+  "reference": "Referanse for A4 (Hz)",
+  "result": "Nærmeste tone",
+  "target": "Tonefrekvens",
+  "cents": "Forskjell i cent",
+  "high": "Den angitte frekvensen ligger over tonen.",
+  "low": "Den angitte frekvensen ligger under tonen.",
+  "empty": "Skriv inn en tone, frekvens eller et MIDI-nummer.",
+  "noteError": "Bruk en tone fra C−1 til G9, for eksempel C4, F#3 eller Bb5.",
+  "midiError": "Skriv inn et helt tall fra 0 til 127.",
+  "hzError": "Skriv inn en positiv frekvens med nærmeste tone mellom C−1 og G9.",
+  "refError": "Skriv inn en A4-frekvens fra 400 til 480 Hz.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

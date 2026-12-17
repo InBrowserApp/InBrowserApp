@@ -1,0 +1,23 @@
+{
+  "input": "Tonhöjd",
+  "hint": "Ändra ett av de tre värdena för att beräkna de andra två.",
+  "note": "Tonnamn",
+  "midi": "MIDI-notnummer",
+  "hz": "Frekvens (Hz)",
+  "reference": "Referens för A4 (Hz)",
+  "result": "Närmaste ton",
+  "target": "Tonfrekvens",
+  "cents": "Skillnad i cent",
+  "high": "Den angivna frekvensen ligger över tonen.",
+  "low": "Den angivna frekvensen ligger under tonen.",
+  "empty": "Ange en ton, frekvens eller ett MIDI-nummer.",
+  "noteError": "Använd en ton från C−1 till G9, till exempel C4, F#3 eller Bb5.",
+  "midiError": "Ange ett heltal från 0 till 127.",
+  "hzError": "Ange en positiv frekvens vars närmaste ton ligger mellan C−1 och G9.",
+  "refError": "Ange en A4-frekvens från 400 till 480 Hz.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

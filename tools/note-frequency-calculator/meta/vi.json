@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính tần số nốt nhạc",
+  "description": "Chuyển đổi nốt nhạc, tần số Hz và số MIDI. Tìm nốt gần nhất và độ lệch tính bằng cent theo hệ bình quân luật với A4 có thể điều chỉnh."
+}

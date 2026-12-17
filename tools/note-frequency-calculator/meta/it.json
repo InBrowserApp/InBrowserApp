@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della frequenza delle note",
+  "description": "Converti note, frequenze in Hz e numeri MIDI. Trova la nota più vicina e la differenza in cent usando il temperamento equabile e un riferimento A4 regolabile."
+}

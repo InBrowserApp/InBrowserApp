@@ -78194,6 +78194,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "note-frequency-calculator",
+    category: "music",
+    secondaryCategories: ["audio"],
+    icon: "music",
+    tags: [
+      "note frequency calculator",
+      "note to frequency",
+      "frequency to note",
+      "Hz to MIDI",
+      "MIDI note number",
+      "pitch",
+      "equal temperament",
+      "A440",
+      "cents",
+      "middle C",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تردد النغمات",
+        description:
+          "حوّل بين النغمات والترددات بالهرتز وأرقام ⁦MIDI⁩، واعثر على أقرب نغمة والفرق بالسنت باستخدام التوزيع المتساوي ومرجع ⁦A4⁩ قابل للتعديل.",
+      },
+      de: {
+        name: "Notenfrequenz-Rechner",
+        description:
+          "Noten, Frequenzen in Hz und MIDI-Nummern umrechnen. Finde die nächstliegende Note und ihre Abweichung in Cent bei gleichstufiger Stimmung und einstellbarem Kammerton A4.",
+      },
+      en: {
+        name: "Note Frequency Calculator",
+        description:
+          "Convert notes, frequencies in Hz and MIDI numbers. Find the nearest note and its pitch difference in cents using equal temperament and an adjustable A4.",
+      },
+      es: {
+        name: "Calculadora de frecuencia de notas",
+        description:
+          "Convierte notas, frecuencias en Hz y números MIDI. Encuentra la nota más cercana y su diferencia de altura en cents con temperamento igual y una referencia A4 ajustable.",
+      },
+      fr: {
+        name: "Calculateur de fréquence des notes",
+        description:
+          "Convertissez les notes, les fréquences en Hz et les numéros MIDI. Trouvez la note la plus proche et son écart en cents avec le tempérament égal et une référence La4 réglable.",
+      },
+      he: {
+        name: "מחשבון תדרי תווים",
+        description:
+          "המרת תווים, תדרים בהרץ ומספרי ⁦MIDI⁩. מציאת התו הקרוב והפרש הגובה בסנטים בכיוון מושווה עם תדר ייחוס ⁦A4⁩ מתכוונן.",
+      },
+      hi: {
+        name: "स्वर आवृत्ति कैलकुलेटर",
+        description:
+          "स्वर, Hz में आवृत्ति और MIDI संख्या बदलें। समस्वर प्रणाली और समायोज्य A4 से निकटतम स्वर और सेंट में अंतर जानें।",
+      },
+      id: {
+        name: "Kalkulator Frekuensi Not",
+        description:
+          "Konversi not, frekuensi dalam Hz, dan nomor MIDI. Temukan not terdekat dan selisih nadanya dalam sen dengan temperamen sama dan acuan A4 yang dapat diatur.",
+      },
+      it: {
+        name: "Calcolatore della frequenza delle note",
+        description:
+          "Converti note, frequenze in Hz e numeri MIDI. Trova la nota più vicina e la differenza in cent usando il temperamento equabile e un riferimento A4 regolabile.",
+      },
+      ja: {
+        name: "音符の周波数計算機",
+        description:
+          "音名、Hz単位の周波数、MIDI番号を相互変換します。平均律と調整可能なA4を使い、最も近い音とセント差を求めます。",
+      },
+      ko: {
+        name: "음표 주파수 계산기",
+        description:
+          "음 이름, Hz 주파수와 MIDI 번호를 변환합니다. 조절 가능한 A4와 평균율을 사용해 가장 가까운 음과 센트 차이를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Frekuensi Not",
+        description:
+          "Tukar not, frekuensi dalam Hz dan nombor MIDI. Cari not terdekat dan perbezaan nadanya dalam sen menggunakan temperamen sama dan rujukan A4 boleh laras.",
+      },
+      nl: {
+        name: "Nootfrequentie berekenen",
+        description:
+          "Reken noten, frequenties in Hz en MIDI-nummers om. Vind de dichtstbijzijnde noot en het toonhoogteverschil in cent met gelijkzwevende stemming en instelbare A4.",
+      },
+      no: {
+        name: "Beregn tonefrekvens",
+        description:
+          "Konverter toner, frekvenser i Hz og MIDI-numre. Finn nærmeste tone og forskjellen i cent med likesvevende stemming og justerbar A4.",
+      },
+      pl: {
+        name: "Kalkulator częstotliwości dźwięków",
+        description:
+          "Przeliczaj dźwięki, częstotliwości w Hz i numery MIDI. Znajdź najbliższy dźwięk i różnicę w centach w stroju równomiernie temperowanym z regulowanym A4.",
+      },
+      pt: {
+        name: "Calculadora de frequência de notas",
+        description:
+          "Converta notas, frequências em Hz e números MIDI. Encontre a nota mais próxima e sua diferença de altura em cents usando temperamento igual e uma referência A4 ajustável.",
+      },
+      ru: {
+        name: "Калькулятор частоты нот",
+        description:
+          "Переводите ноты, частоты в герцах и номера MIDI. Находите ближайшую ноту и разницу в центах в равномерно темперированном строе с настраиваемой частотой A4.",
+      },
+      sv: {
+        name: "Tonfrekvensräknare",
+        description:
+          "Omvandla toner, frekvenser i Hz och MIDI-nummer. Hitta närmaste ton och skillnaden i cent med liksvävande temperatur och justerbart A4.",
+      },
+      th: {
+        name: "เครื่องคำนวณความถี่โน้ต",
+        description:
+          "แปลงโน้ต ความถี่หน่วย Hz และหมายเลข MIDI หาโน้ตที่ใกล้ที่สุดและส่วนต่างเป็นเซนต์ด้วยระบบแบ่งช่วงเสียงเท่าและค่า A4 ที่ปรับได้",
+      },
+      tr: {
+        name: "Nota Frekansı Hesaplayıcı",
+        description:
+          "Notaları, Hz cinsinden frekansları ve MIDI numaralarını dönüştürün. Eşit aralık düzeni ve ayarlanabilir A4 ile en yakın notayı ve cent cinsinden perde farkını bulun.",
+      },
+      vi: {
+        name: "Máy tính tần số nốt nhạc",
+        description:
+          "Chuyển đổi nốt nhạc, tần số Hz và số MIDI. Tìm nốt gần nhất và độ lệch tính bằng cent theo hệ bình quân luật với A4 có thể điều chỉnh.",
+      },
+      "zh-CN": {
+        name: "音符频率计算器",
+        description:
+          "转换音符、赫兹频率和 MIDI 编号。使用可调 A4 和十二平均律查找最近音符及其音分差。",
+      },
+      "zh-TW": {
+        name: "音符頻率計算器",
+        description:
+          "轉換音符、赫茲頻率和 MIDI 編號。使用可調整的 A4 和十二平均律找出最接近的音符及其音分差。",
+      },
+    },
+  },
+  {
     slug: "notebook-export",
     category: "document",
     icon: "file-text",

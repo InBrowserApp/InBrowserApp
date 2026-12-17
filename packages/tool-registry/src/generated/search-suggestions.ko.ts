@@ -3028,6 +3028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "music",
+    name: "음표 주파수 계산기",
+    slug: "note-frequency-calculator",
+  },
+  {
     category: "document",
     name: "Jupyter 노트북 변환기",
     slug: "notebook-export",

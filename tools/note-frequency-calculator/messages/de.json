@@ -1,0 +1,23 @@
+{
+  "input": "Tonhöhe",
+  "hint": "Bearbeite einen der drei Werte, um die beiden anderen zu berechnen.",
+  "note": "Notenname",
+  "midi": "MIDI-Notennummer",
+  "hz": "Frequenz (Hz)",
+  "reference": "Kammerton A4 (Hz)",
+  "result": "Nächstliegende Note",
+  "target": "Notenfrequenz",
+  "cents": "Abweichung in Cent",
+  "high": "Die eingegebene Frequenz liegt über der Note.",
+  "low": "Die eingegebene Frequenz liegt unter der Note.",
+  "empty": "Gib eine Note, Frequenz oder MIDI-Nummer ein.",
+  "noteError": "Verwende eine Note von C−1 bis G9, zum Beispiel C4, F#3 oder Bb5.",
+  "midiError": "Gib eine ganze Zahl von 0 bis 127 ein.",
+  "hzError": "Gib eine positive Frequenz ein, deren nächste Note zwischen C−1 und G9 liegt.",
+  "refError": "Gib eine A4-Frequenz zwischen 400 und 480 Hz ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
