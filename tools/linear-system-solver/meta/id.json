@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Sistem Persamaan Linear",
+  "description": "Selesaikan SPLDV (2×2) atau SPLTV (3×3) dengan pecahan eksak. Ikuti langkah eliminasi Gauss–Jordan dan periksa jumlah solusi sistem persamaan linear."
+}

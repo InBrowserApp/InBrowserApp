@@ -45082,6 +45082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "linear-system-solver",
+    language: "ar",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "de",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "en",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "es",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "fr",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "he",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "hi",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "id",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "it",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "ja",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "ko",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "ms",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "nl",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "no",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "pl",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "pt",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "ru",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "sv",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "th",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "tr",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "vi",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "zh-CN",
+  },
+  {
+    slug: "linear-system-solver",
+    language: "zh-TW",
+  },
+  {
     slug: "list-comparer",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "equations": "Hệ phương trình",
+  "size": "Kích thước hệ",
+  "coefficient": "Phương trình {row}, hệ số của {variable}",
+  "constant": "Vế phải của phương trình {row}",
+  "hint": "Nhập số nguyên, số thập phân hoặc phân số. Nếu thiếu một ẩn, hãy nhập 0 cho hệ số của ẩn đó.",
+  "invalid": "Nhập số hoặc phân số như -3/4, tối đa 20 ký tự. Mẫu số phải khác 0.",
+  "clear": "Xóa hết",
+  "example": "Dùng ví dụ",
+  "solution": "Nghiệm",
+  "incomplete": "Điền đủ các ô để giải hệ phương trình.",
+  "unique": "Nghiệm duy nhất",
+  "none": "Vô nghiệm",
+  "infinite": "Vô số nghiệm",
+  "parameters": "Mỗi tham số có thể nhận giá trị thực bất kỳ.",
+  "contradiction": "Các phương trình dẫn đến mâu thuẫn.",
+  "steps": "Các bước khử",
+  "start": "Ma trận ban đầu",
+  "copy": "Sao chép nghiệm",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "System of Linear Equations Solver",
+  "description": "Solve a 2×2 or 3×3 system of linear equations with exact fractions. See elimination steps and check for a unique solution, no solution or infinitely many solutions."
+}

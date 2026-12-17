@@ -1,0 +1,22 @@
+{
+  "equations": "Vergelijkingen",
+  "size": "Grootte van het stelsel",
+  "coefficient": "Vergelijking {row}, coëfficiënt van {variable}",
+  "constant": "Vergelijking {row}, rechterlid",
+  "hint": "Voer gehele getallen, kommagetallen of breuken in. Vul 0 in als een term ontbreekt.",
+  "invalid": "Voer een getal of breuk zoals -3/4 in van maximaal 20 tekens. De noemer mag niet nul zijn.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "solution": "Oplossing",
+  "incomplete": "Vul alle velden in om het stelsel op te lossen.",
+  "unique": "Eén oplossing",
+  "none": "Geen oplossing",
+  "infinite": "Oneindig veel oplossingen",
+  "parameters": "Elke parameter kan een willekeurige reële waarde hebben.",
+  "contradiction": "De vergelijkingen leiden tot een tegenspraak.",
+  "steps": "Eliminatiestappen",
+  "start": "Beginmatrix",
+  "copy": "Oplossing kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

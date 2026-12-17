@@ -1,0 +1,22 @@
+{
+  "equations": "Equations",
+  "size": "System size",
+  "coefficient": "Equation {row}, coefficient of {variable}",
+  "constant": "Equation {row}, right-hand side",
+  "hint": "Enter integers, decimals or fractions. Use 0 for a missing term.",
+  "invalid": "Enter a number or fraction such as -3/4 in up to 20 characters. The denominator cannot be zero.",
+  "clear": "Clear",
+  "example": "Load example",
+  "solution": "Solution",
+  "incomplete": "Fill in every box to solve the system.",
+  "unique": "One solution",
+  "none": "No solution",
+  "infinite": "Infinitely many solutions",
+  "parameters": "Each parameter can be any real number.",
+  "contradiction": "The equations lead to a contradiction.",
+  "steps": "Elimination steps",
+  "start": "Starting matrix",
+  "copy": "Copy solution",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

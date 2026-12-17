@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de sistemas de ecuaciones lineales",
+  "description": "Resuelve sistemas lineales 2×2 o 3×3 con fracciones exactas. Sigue el método de Gauss-Jordan y comprueba si hay una solución, ninguna o infinitas."
+}

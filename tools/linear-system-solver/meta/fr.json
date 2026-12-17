@@ -1,0 +1,4 @@
+{
+  "name": "Résolveur de systèmes d’équations linéaires",
+  "description": "Résolvez un système linéaire 2×2 ou 3×3 en fractions exactes. Suivez les étapes de Gauss-Jordan pour savoir s’il a une solution, aucune ou une infinité."
+}

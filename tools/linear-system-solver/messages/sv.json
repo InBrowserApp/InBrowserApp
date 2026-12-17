@@ -1,0 +1,22 @@
+{
+  "equations": "Ekvationer",
+  "size": "Systemets storlek",
+  "coefficient": "Ekvation {row}, koefficient för {variable}",
+  "constant": "Ekvation {row}, högerled",
+  "hint": "Ange heltal, decimaltal eller bråk. Skriv 0 om en term saknas.",
+  "invalid": "Ange ett tal eller ett bråk som -3/4 med högst 20 tecken. Nämnaren får inte vara noll.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "solution": "Lösning",
+  "incomplete": "Fyll i alla fält för att lösa ekvationssystemet.",
+  "unique": "En enda lösning",
+  "none": "Ingen lösning",
+  "infinite": "Oändligt många lösningar",
+  "parameters": "Varje parameter kan vara vilket reellt tal som helst.",
+  "contradiction": "Ekvationerna leder till en motsägelse.",
+  "steps": "Eliminationssteg",
+  "start": "Ursprunglig matris",
+  "copy": "Kopiera lösning",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

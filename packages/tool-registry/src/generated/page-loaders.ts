@@ -602,6 +602,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/line-animated-sticker-checker/page"),
   "linear-regression-calculator": () =>
     import("@tool/linear-regression-calculator/page"),
+  "linear-system-solver": () => import("@tool/linear-system-solver/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),
   "list-randomizer": () => import("@tool/list-randomizer/page"),
   "lithophane-maker": () => import("@tool/lithophane-maker/page"),
