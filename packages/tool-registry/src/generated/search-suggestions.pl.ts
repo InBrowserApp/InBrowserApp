@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-video-sync-test",
   },
   {
+    category: "finance",
+    name: "Kalkulator kredytu samochodowego",
+    slug: "auto-loan-calculator",
+  },
+  {
     category: "ebook",
     name: "Konwerter AZW3 na PDF",
     slug: "azw3-to-pdf-converter",

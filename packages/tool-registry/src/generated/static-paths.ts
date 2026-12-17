@@ -5614,6 +5614,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "auto-loan-calculator",
+    language: "ar",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "de",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "en",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "es",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "fr",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "he",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "hi",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "id",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "it",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "ja",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "ko",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "ms",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "nl",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "no",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "pl",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "pt",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "ru",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "sv",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "th",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "tr",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "vi",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "auto-loan-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "azw3-to-pdf-converter",
     language: "ar",
   },

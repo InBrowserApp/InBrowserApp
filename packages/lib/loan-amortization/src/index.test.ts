@@ -1,6 +1,6 @@
 import { expect, test } from "vitest"
 
-import { amortizeLoan } from "./amortization"
+import { amortizeLoan } from "./index"
 
 test("rounds a fixed 12-month loan and adjusts the last payment to clear the balance", () => {
   const result = amortizeLoan({

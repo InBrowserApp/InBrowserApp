@@ -8136,6 +8136,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
   },
   {
+    slug: "auto-loan-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "auto loan calculator",
+      "car payment calculator",
+      "car finance",
+      "trade-in value",
+      "negative equity",
+      "monthly car payment",
+      "down payment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قرض السيارة",
+        description:
+          "قدّر قسط السيارة الشهري والمبلغ الممول وإجمالي الفائدة، مع احتساب الدفعة الأولى والضرائب والرسوم وقيمة السيارة المستبدلة ورصيد قرضها القديم.",
+      },
+      de: {
+        name: "Autokredit-Rechner",
+        description:
+          "Monatliche Autorate, Finanzierungsbetrag und Zinsen schätzen. Anzahlung, Steuern, Gebühren, Inzahlungnahme und Restschuld des alten Kredits berücksichtigen.",
+      },
+      en: {
+        name: "Auto Loan Calculator",
+        description:
+          "Estimate your monthly car payment, amount financed and total interest. Include a down payment, taxes, fees, trade-in value and the balance on your old car loan.",
+      },
+      es: {
+        name: "Calculadora de préstamo para auto",
+        description:
+          "Calcula la cuota mensual, el importe financiado y los intereses totales. Incluye entrada, impuestos, gastos, valor de entrega y saldo del préstamo anterior.",
+      },
+      fr: {
+        name: "Calculateur de crédit auto",
+        description:
+          "Estimez la mensualité, le montant financé et les intérêts totaux avec apport, taxes, frais, reprise et solde du prêt précédent.",
+      },
+      he: {
+        name: "מחשבון הלוואת רכב",
+        description:
+          "העריכו את התשלום החודשי, סכום המימון וסך הריבית, כולל מקדמה, מסים, עמלות, שווי טרייד אין ויתרת ההלוואה הישנה.",
+      },
+      hi: {
+        name: "कार लोन कैलकुलेटर",
+        description:
+          "मासिक कार किस्त, वित्तपोषित राशि और कुल ब्याज का अनुमान लगाएँ। डाउन पेमेंट, कर, शुल्क, पुरानी कार का ट्रेड-इन मूल्य और पुराने लोन की बकाया राशि शामिल करें।",
+      },
+      id: {
+        name: "Kalkulator Kredit Mobil",
+        description:
+          "Perkirakan cicilan mobil bulanan, jumlah pembiayaan, dan total bunga. Sertakan uang muka, pajak, biaya, nilai tukar tambah, dan sisa kredit mobil lama.",
+      },
+      it: {
+        name: "Calcolatore prestito auto",
+        description:
+          "Calcola la rata mensile, l’importo finanziato e gli interessi totali, includendo anticipo, imposte, spese, permuta e debito residuo.",
+      },
+      ja: {
+        name: "自動車ローン計算機",
+        description:
+          "頭金、税金、諸費用、下取り額、旧ローンの残債を含め、毎月の返済額、借入額、総利息を試算します。",
+      },
+      ko: {
+        name: "자동차 대출 계산기",
+        description:
+          "선수금, 세금, 수수료, 기존 차량 보상 판매액과 기존 대출 잔액을 포함해 월 납입액, 대출액과 총이자를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pinjaman Kereta",
+        description:
+          "Anggarkan bayaran kereta bulanan, jumlah dibiayai dan jumlah faedah. Sertakan bayaran pendahuluan, cukai, yuran, nilai tukar beli dan baki pinjaman kereta lama.",
+      },
+      nl: {
+        name: "Autolening berekenen",
+        description:
+          "Schat je maandlast, leenbedrag en totale rente. Neem aanbetaling, belastingen, kosten, inruilwaarde en de restschuld van je oude autolening mee.",
+      },
+      no: {
+        name: "Billånskalkulator",
+        description:
+          "Beregn månedlig bilbetaling, lånebeløp og totale renter. Ta med egenkapital, avgifter, innbytteverdi og restgjeld på det gamle billånet.",
+      },
+      pl: {
+        name: "Kalkulator kredytu samochodowego",
+        description:
+          "Oszacuj miesięczną ratę, kwotę kredytu i łączne odsetki. Uwzględnij wpłatę własną, podatki, opłaty, wartość auta w rozliczeniu i saldo starego kredytu.",
+      },
+      pt: {
+        name: "Calculadora de financiamento de veículo",
+        description:
+          "Estime a prestação mensal, o valor financiado e os juros totais, incluindo entrada, impostos, taxas, troca e saldo do empréstimo anterior.",
+      },
+      ru: {
+        name: "Калькулятор автокредита",
+        description:
+          "Рассчитайте примерный ежемесячный платёж, сумму кредита и проценты. Учтите первоначальный взнос, налоги, сборы, стоимость машины в зачёт и остаток старого кредита.",
+      },
+      sv: {
+        name: "Billånekalkylator",
+        description:
+          "Beräkna månadskostnad, lånebelopp och total ränta. Ta med kontantinsats, skatter, avgifter, inbytesvärde och kvarvarande billån.",
+      },
+      th: {
+        name: "เครื่องคำนวณสินเชื่อรถยนต์",
+        description:
+          "ประมาณค่างวดรถรายเดือน ยอดจัดสินเชื่อ และดอกเบี้ยรวม โดยรวมเงินดาวน์ ภาษี ค่าธรรมเนียม มูลค่ารถเก่า และยอดค้างชำระสินเชื่อเดิม",
+      },
+      tr: {
+        name: "Taşıt Kredisi Hesaplama",
+        description:
+          "Aylık taksiti, kredi tutarını ve toplam faizi tahmin edin. Peşinat, vergi, masraf, takas değeri ve eski kredi borcunu ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính khoản vay mua ô tô",
+        description:
+          "Ước tính khoản trả hằng tháng, số tiền vay và tổng lãi, bao gồm tiền trả trước, thuế, phí, giá trị xe cũ và dư nợ khoản vay cũ.",
+      },
+      "zh-CN": {
+        name: "汽车贷款计算器",
+        description:
+          "估算每月汽车贷款还款额、贷款金额和总利息，可计入首付款、税费、置换价值及旧车贷款余额。",
+      },
+      "zh-TW": {
+        name: "汽車貸款計算機",
+        description:
+          "估算每月車貸還款額、貸款金額及總利息，可計入頭期款、稅費、舊車折抵價值及舊貸款餘額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "loan-payoff-calculator",
+      "fuel-cost-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "azw3-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],
@@ -138338,6 +138476,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
+  },
+  "auto-loan-calculator": {
+    slug: "auto-loan-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "auto loan calculator",
+      "car payment calculator",
+      "car finance",
+      "trade-in value",
+      "negative equity",
+      "monthly car payment",
+      "down payment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قرض السيارة",
+        description:
+          "قدّر قسط السيارة الشهري والمبلغ الممول وإجمالي الفائدة، مع احتساب الدفعة الأولى والضرائب والرسوم وقيمة السيارة المستبدلة ورصيد قرضها القديم.",
+      },
+      de: {
+        name: "Autokredit-Rechner",
+        description:
+          "Monatliche Autorate, Finanzierungsbetrag und Zinsen schätzen. Anzahlung, Steuern, Gebühren, Inzahlungnahme und Restschuld des alten Kredits berücksichtigen.",
+      },
+      en: {
+        name: "Auto Loan Calculator",
+        description:
+          "Estimate your monthly car payment, amount financed and total interest. Include a down payment, taxes, fees, trade-in value and the balance on your old car loan.",
+      },
+      es: {
+        name: "Calculadora de préstamo para auto",
+        description:
+          "Calcula la cuota mensual, el importe financiado y los intereses totales. Incluye entrada, impuestos, gastos, valor de entrega y saldo del préstamo anterior.",
+      },
+      fr: {
+        name: "Calculateur de crédit auto",
+        description:
+          "Estimez la mensualité, le montant financé et les intérêts totaux avec apport, taxes, frais, reprise et solde du prêt précédent.",
+      },
+      he: {
+        name: "מחשבון הלוואת רכב",
+        description:
+          "העריכו את התשלום החודשי, סכום המימון וסך הריבית, כולל מקדמה, מסים, עמלות, שווי טרייד אין ויתרת ההלוואה הישנה.",
+      },
+      hi: {
+        name: "कार लोन कैलकुलेटर",
+        description:
+          "मासिक कार किस्त, वित्तपोषित राशि और कुल ब्याज का अनुमान लगाएँ। डाउन पेमेंट, कर, शुल्क, पुरानी कार का ट्रेड-इन मूल्य और पुराने लोन की बकाया राशि शामिल करें।",
+      },
+      id: {
+        name: "Kalkulator Kredit Mobil",
+        description:
+          "Perkirakan cicilan mobil bulanan, jumlah pembiayaan, dan total bunga. Sertakan uang muka, pajak, biaya, nilai tukar tambah, dan sisa kredit mobil lama.",
+      },
+      it: {
+        name: "Calcolatore prestito auto",
+        description:
+          "Calcola la rata mensile, l’importo finanziato e gli interessi totali, includendo anticipo, imposte, spese, permuta e debito residuo.",
+      },
+      ja: {
+        name: "自動車ローン計算機",
+        description:
+          "頭金、税金、諸費用、下取り額、旧ローンの残債を含め、毎月の返済額、借入額、総利息を試算します。",
+      },
+      ko: {
+        name: "자동차 대출 계산기",
+        description:
+          "선수금, 세금, 수수료, 기존 차량 보상 판매액과 기존 대출 잔액을 포함해 월 납입액, 대출액과 총이자를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pinjaman Kereta",
+        description:
+          "Anggarkan bayaran kereta bulanan, jumlah dibiayai dan jumlah faedah. Sertakan bayaran pendahuluan, cukai, yuran, nilai tukar beli dan baki pinjaman kereta lama.",
+      },
+      nl: {
+        name: "Autolening berekenen",
+        description:
+          "Schat je maandlast, leenbedrag en totale rente. Neem aanbetaling, belastingen, kosten, inruilwaarde en de restschuld van je oude autolening mee.",
+      },
+      no: {
+        name: "Billånskalkulator",
+        description:
+          "Beregn månedlig bilbetaling, lånebeløp og totale renter. Ta med egenkapital, avgifter, innbytteverdi og restgjeld på det gamle billånet.",
+      },
+      pl: {
+        name: "Kalkulator kredytu samochodowego",
+        description:
+          "Oszacuj miesięczną ratę, kwotę kredytu i łączne odsetki. Uwzględnij wpłatę własną, podatki, opłaty, wartość auta w rozliczeniu i saldo starego kredytu.",
+      },
+      pt: {
+        name: "Calculadora de financiamento de veículo",
+        description:
+          "Estime a prestação mensal, o valor financiado e os juros totais, incluindo entrada, impostos, taxas, troca e saldo do empréstimo anterior.",
+      },
+      ru: {
+        name: "Калькулятор автокредита",
+        description:
+          "Рассчитайте примерный ежемесячный платёж, сумму кредита и проценты. Учтите первоначальный взнос, налоги, сборы, стоимость машины в зачёт и остаток старого кредита.",
+      },
+      sv: {
+        name: "Billånekalkylator",
+        description:
+          "Beräkna månadskostnad, lånebelopp och total ränta. Ta med kontantinsats, skatter, avgifter, inbytesvärde och kvarvarande billån.",
+      },
+      th: {
+        name: "เครื่องคำนวณสินเชื่อรถยนต์",
+        description:
+          "ประมาณค่างวดรถรายเดือน ยอดจัดสินเชื่อ และดอกเบี้ยรวม โดยรวมเงินดาวน์ ภาษี ค่าธรรมเนียม มูลค่ารถเก่า และยอดค้างชำระสินเชื่อเดิม",
+      },
+      tr: {
+        name: "Taşıt Kredisi Hesaplama",
+        description:
+          "Aylık taksiti, kredi tutarını ve toplam faizi tahmin edin. Peşinat, vergi, masraf, takas değeri ve eski kredi borcunu ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính khoản vay mua ô tô",
+        description:
+          "Ước tính khoản trả hằng tháng, số tiền vay và tổng lãi, bao gồm tiền trả trước, thuế, phí, giá trị xe cũ và dư nợ khoản vay cũ.",
+      },
+      "zh-CN": {
+        name: "汽车贷款计算器",
+        description:
+          "估算每月汽车贷款还款额、贷款金额和总利息，可计入首付款、税费、置换价值及旧车贷款余额。",
+      },
+      "zh-TW": {
+        name: "汽車貸款計算機",
+        description:
+          "估算每月車貸還款額、貸款金額及總利息，可計入頭期款、稅費、舊車折抵價值及舊貸款餘額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "loan-payoff-calculator",
+      "fuel-cost-calculator",
+      "monthly-budget-calculator",
+    ],
   },
   "azw3-to-pdf-converter": {
     slug: "azw3-to-pdf-converter",
