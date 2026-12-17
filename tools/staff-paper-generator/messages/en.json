@@ -1,0 +1,20 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "style": "Staff type",
+  "plain": "Blank staff",
+  "treble": "Treble clef",
+  "bass": "Bass clef",
+  "piano": "Piano grand staff",
+  "tab": "Guitar tab (6 strings)",
+  "spacing": "Space between lines",
+  "mm": "mm",
+  "bars": "Measures per row",
+  "none": "No bar lines",
+  "rows": "Rows per page",
+  "preview": "Staff paper preview",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "hint": "Print at actual size (100%) to keep the selected spacing."
+}

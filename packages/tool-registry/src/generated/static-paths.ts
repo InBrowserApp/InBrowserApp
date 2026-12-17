@@ -74246,6 +74246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "staff-paper-generator",
+    language: "ar",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "de",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "en",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "es",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "fr",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "he",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "hi",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "id",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "it",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "ja",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "ko",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "ms",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "nl",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "no",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "pl",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "pt",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "ru",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "sv",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "th",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "tr",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "vi",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "staff-paper-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "standard-deviation-percentile-calculator",
     language: "ar",
   },

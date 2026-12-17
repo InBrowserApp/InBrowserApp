@@ -1,0 +1,20 @@
+{
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "style": "Type de portée",
+  "plain": "Portée vierge",
+  "treble": "Clé de sol",
+  "bass": "Clé de fa",
+  "piano": "Double portée pour piano",
+  "tab": "Tablature de guitare (6 cordes)",
+  "spacing": "Interligne",
+  "mm": "mm",
+  "bars": "Mesures par ligne",
+  "none": "Sans barres de mesure",
+  "rows": "Lignes par page",
+  "preview": "Aperçu du papier à musique",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "hint": "Imprimez à taille réelle (100 %) pour conserver l’interligne choisi."
+}

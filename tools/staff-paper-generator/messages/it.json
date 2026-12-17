@@ -1,0 +1,20 @@
+{
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "style": "Tipo di pentagramma",
+  "plain": "Pentagramma vuoto",
+  "treble": "Chiave di violino",
+  "bass": "Chiave di basso",
+  "piano": "Sistema per pianoforte",
+  "tab": "Tablatura per chitarra",
+  "spacing": "Distanza tra le linee",
+  "mm": "mm",
+  "bars": "Battute per riga",
+  "none": "Senza stanghette",
+  "rows": "Righe per pagina",
+  "preview": "Anteprima del foglio pentagrammato",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "hint": "Stampa a dimensioni effettive (100%) per mantenere la distanza scelta."
+}

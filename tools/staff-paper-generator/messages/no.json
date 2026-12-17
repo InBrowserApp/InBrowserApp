@@ -1,0 +1,20 @@
+{
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "style": "Type notesystem",
+  "plain": "Tomt notesystem",
+  "treble": "Diskantnøkkel",
+  "bass": "Bassnøkkel",
+  "piano": "Pianosystem",
+  "tab": "Gitartabulatur (6 strenger)",
+  "spacing": "Avstand mellom linjene",
+  "mm": "mm",
+  "bars": "Takter per rad",
+  "none": "Uten taktstreker",
+  "rows": "Rader per side",
+  "preview": "Forhåndsvisning av notepapir",
+  "download": "Last ned PDF",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke opprette PDF-filen. Prøv igjen.",
+  "hint": "Skriv ut i faktisk størrelse (100 %) for å beholde den valgte linjeavstanden."
+}

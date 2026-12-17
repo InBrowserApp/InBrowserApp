@@ -1,0 +1,20 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "style": "Type notenbalk",
+  "plain": "Lege notenbalk",
+  "treble": "Vioolsleutel",
+  "bass": "Bassleutel",
+  "piano": "Pianosysteem",
+  "tab": "Gitaartab (6 snaren)",
+  "spacing": "Afstand tussen de lijnen",
+  "mm": "mm",
+  "bars": "Maten per regel",
+  "none": "Geen maatstrepen",
+  "rows": "Regels per pagina",
+  "preview": "Voorbeeld van het notenpapier",
+  "download": "Pdf downloaden",
+  "preparing": "Pdf voorbereiden…",
+  "failed": "De pdf kon niet worden gemaakt. Probeer het opnieuw.",
+  "hint": "Druk af op ware grootte (100%) om de gekozen lijnafstand te behouden."
+}

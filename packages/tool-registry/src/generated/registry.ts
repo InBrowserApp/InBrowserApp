@@ -106897,6 +106897,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ssh-key-generator"],
   },
   {
+    slug: "staff-paper-generator",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "file-music",
+    tags: [
+      "staff paper generator",
+      "printable staff paper",
+      "blank sheet music",
+      "manuscript paper",
+      "music paper PDF",
+      "piano grand staff",
+      "blank guitar tab",
+      "treble clef",
+      "bass clef",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ورق النوتة الموسيقية",
+        description:
+          "أنشئ ورق نوتة فارغًا للطباعة وكتابة الألحان أو تدوين موسيقى البيانو والغيتار. اختر المفتاح وتباعد الخطوط وفواصل الموازير، ثم نزّل ملف PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Notenpapier zum Ausdrucken",
+        description:
+          "Erstelle Notenpapier für Klavier, Gitarre oder Melodien. Wähle Notenschlüssel, Linienabstand und Taktstriche und lade das PDF in A4 oder US Letter herunter.",
+      },
+      en: {
+        name: "Staff Paper Generator",
+        description:
+          "Make printable blank sheet music for piano, guitar or melody writing. Choose a clef, staff size and bar lines, then download an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Generador de papel pautado musical",
+        description:
+          "Crea pentagramas en blanco para piano, guitarra o melodías. Elige la clave, la separación entre líneas y los compases. Descarga un PDF en A4 o Carta.",
+      },
+      fr: {
+        name: "Générateur de papier à musique",
+        description:
+          "Créez des partitions vierges pour piano, guitare ou mélodie. Réglez la clé, l’interligne et les barres de mesure. Téléchargez le PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל דפי תווים",
+        description:
+          "צרו דפי תווים ריקים להדפסה לפסנתר, לגיטרה או לכתיבת מנגינה. בחרו מפתח, מרווח בין הקווים וקווי תיבה והורידו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "म्यूज़िक स्टाफ़ पेपर जनरेटर",
+        description:
+          "पियानो, गिटार या धुन लिखने के लिए खाली शीट म्यूज़िक प्रिंट करें। क्लेफ़, लाइनों के बीच की दूरी और बार लाइनें चुनें, फिर A4 या US Letter आकार का PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kertas Not Balok",
+        description:
+          "Buat kertas not balok kosong untuk piano, gitar, atau menulis melodi. Pilih kunci, jarak antargaris, dan garis birama, lalu unduh PDF siap cetak ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Generatore di fogli pentagrammati",
+        description:
+          "Crea spartiti vuoti per pianoforte, chitarra o melodie. Scegli la chiave, la distanza tra le linee e le battute. Scarica il PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "五線紙作成ツール",
+        description:
+          "メロディー用の五線紙、ピアノ用の大譜表、ギター用のTAB譜を作成。音部記号、線の間隔、小節線を選び、A4 または US Letter サイズの印刷用 PDF をダウンロードできます。",
+      },
+      ko: {
+        name: "오선지 만들기",
+        description:
+          "멜로디를 적을 오선지나 피아노용 큰보표, 기타 타브 악보를 만드세요. 음자리표와 줄 간격, 마디 수를 정하고 A4 또는 US Letter 크기의 인쇄용 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kertas Baluk Muzik",
+        description:
+          "Sediakan kertas baluk kosong untuk piano, gitar atau menulis melodi. Pilih klef, jarak antara garisan dan garis bar, kemudian muat turun PDF A4 atau US Letter untuk dicetak.",
+      },
+      nl: {
+        name: "Notenpapier om af te drukken",
+        description:
+          "Maak leeg notenpapier voor piano, gitaar of melodieën. Kies de sleutel, lijnafstand en maatstrepen en download een pdf op A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Notepapir til utskrift",
+        description:
+          "Lag blankt notepapir for piano, gitar eller melodier. Velg nøkkel, linjeavstand og taktstreker, og last ned en PDF i A4- eller US Letter-format.",
+      },
+      pl: {
+        name: "Generator papieru nutowego",
+        description:
+          "Przygotuj papier nutowy do zapisu melodii, partii fortepianu lub gitary. Wybierz klucz, odstępy i kreski taktowe. Pobierz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de papel pautado musical",
+        description:
+          "Crie partituras em branco para piano, violão ou guitarra. Escolha a clave, o espaço entre as linhas e os compassos. Baixe o PDF em formato A4 ou Carta.",
+      },
+      ru: {
+        name: "Нотная бумага для печати",
+        description:
+          "Подготовьте нотную бумагу для фортепиано, гитары или записи мелодий. Выберите ключ, интервал между линейками и такты. Скачайте PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Notpapper för utskrift",
+        description:
+          "Skapa tomt notpapper för piano, gitarr eller melodier. Välj klav, linjeavstånd och taktstreck och ladda ner en PDF i A4- eller US Letter-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกระดาษโน้ตดนตรี",
+        description:
+          "สร้างกระดาษโน้ตสำหรับเขียนทำนอง โน้ตเปียโน หรือแท็บกีตาร์ เลือกกุญแจประจำหลัก ระยะห่างระหว่างเส้น และเส้นกั้นห้อง แล้วดาวน์โหลด PDF สำหรับพิมพ์บนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Boş Nota Kâğıdı Oluşturucu",
+        description:
+          "Piyano, gitar veya melodi yazımı için boş nota kâğıdı hazırlayın. Anahtarı, çizgi aralığını ve ölçü sayısını seçip A4 veya US Letter boyutunda PDF indirin.",
+      },
+      vi: {
+        name: "Tạo giấy khuông nhạc",
+        description:
+          "Tạo giấy khuông nhạc trống để viết giai điệu, bản nhạc piano hoặc tab guitar. Chọn khóa nhạc, khoảng cách giữa các dòng kẻ và vạch nhịp rồi tải PDF khổ A4 hoặc US Letter để in.",
+      },
+      "zh-CN": {
+        name: "空白五线谱纸生成器",
+        description:
+          "制作可打印的空白五线谱、钢琴大谱表或吉他六线谱。选择谱号、线距和每行小节数，下载 A4 或 US Letter 尺寸的 PDF 谱纸。",
+      },
+      "zh-TW": {
+        name: "空白五線譜紙產生器",
+        description:
+          "製作可列印的空白五線譜、鋼琴大譜表或吉他六線譜。選擇譜號、線距與每行小節數，下載 A4 或 US Letter 尺寸的 PDF 譜紙。",
+      },
+    },
+    relatedGroups: ["music-notation"],
+    relatedTools: [
+      "sheet-music-editor",
+      "guitar-tab-editor",
+      "rhythm-dictation",
+      "graph-paper-generator",
+    ],
+  },
+  {
     slug: "standard-deviation-percentile-calculator",
     category: "math",
     icon: "chart-no-axes-column-increasing",
@@ -233622,6 +233763,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["public-key-inspection"],
     relatedTools: ["ssh-key-generator"],
+  },
+  "staff-paper-generator": {
+    slug: "staff-paper-generator",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "file-music",
+    tags: [
+      "staff paper generator",
+      "printable staff paper",
+      "blank sheet music",
+      "manuscript paper",
+      "music paper PDF",
+      "piano grand staff",
+      "blank guitar tab",
+      "treble clef",
+      "bass clef",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ورق النوتة الموسيقية",
+        description:
+          "أنشئ ورق نوتة فارغًا للطباعة وكتابة الألحان أو تدوين موسيقى البيانو والغيتار. اختر المفتاح وتباعد الخطوط وفواصل الموازير، ثم نزّل ملف PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Notenpapier zum Ausdrucken",
+        description:
+          "Erstelle Notenpapier für Klavier, Gitarre oder Melodien. Wähle Notenschlüssel, Linienabstand und Taktstriche und lade das PDF in A4 oder US Letter herunter.",
+      },
+      en: {
+        name: "Staff Paper Generator",
+        description:
+          "Make printable blank sheet music for piano, guitar or melody writing. Choose a clef, staff size and bar lines, then download an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Generador de papel pautado musical",
+        description:
+          "Crea pentagramas en blanco para piano, guitarra o melodías. Elige la clave, la separación entre líneas y los compases. Descarga un PDF en A4 o Carta.",
+      },
+      fr: {
+        name: "Générateur de papier à musique",
+        description:
+          "Créez des partitions vierges pour piano, guitare ou mélodie. Réglez la clé, l’interligne et les barres de mesure. Téléchargez le PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל דפי תווים",
+        description:
+          "צרו דפי תווים ריקים להדפסה לפסנתר, לגיטרה או לכתיבת מנגינה. בחרו מפתח, מרווח בין הקווים וקווי תיבה והורידו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "म्यूज़िक स्टाफ़ पेपर जनरेटर",
+        description:
+          "पियानो, गिटार या धुन लिखने के लिए खाली शीट म्यूज़िक प्रिंट करें। क्लेफ़, लाइनों के बीच की दूरी और बार लाइनें चुनें, फिर A4 या US Letter आकार का PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kertas Not Balok",
+        description:
+          "Buat kertas not balok kosong untuk piano, gitar, atau menulis melodi. Pilih kunci, jarak antargaris, dan garis birama, lalu unduh PDF siap cetak ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Generatore di fogli pentagrammati",
+        description:
+          "Crea spartiti vuoti per pianoforte, chitarra o melodie. Scegli la chiave, la distanza tra le linee e le battute. Scarica il PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "五線紙作成ツール",
+        description:
+          "メロディー用の五線紙、ピアノ用の大譜表、ギター用のTAB譜を作成。音部記号、線の間隔、小節線を選び、A4 または US Letter サイズの印刷用 PDF をダウンロードできます。",
+      },
+      ko: {
+        name: "오선지 만들기",
+        description:
+          "멜로디를 적을 오선지나 피아노용 큰보표, 기타 타브 악보를 만드세요. 음자리표와 줄 간격, 마디 수를 정하고 A4 또는 US Letter 크기의 인쇄용 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kertas Baluk Muzik",
+        description:
+          "Sediakan kertas baluk kosong untuk piano, gitar atau menulis melodi. Pilih klef, jarak antara garisan dan garis bar, kemudian muat turun PDF A4 atau US Letter untuk dicetak.",
+      },
+      nl: {
+        name: "Notenpapier om af te drukken",
+        description:
+          "Maak leeg notenpapier voor piano, gitaar of melodieën. Kies de sleutel, lijnafstand en maatstrepen en download een pdf op A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Notepapir til utskrift",
+        description:
+          "Lag blankt notepapir for piano, gitar eller melodier. Velg nøkkel, linjeavstand og taktstreker, og last ned en PDF i A4- eller US Letter-format.",
+      },
+      pl: {
+        name: "Generator papieru nutowego",
+        description:
+          "Przygotuj papier nutowy do zapisu melodii, partii fortepianu lub gitary. Wybierz klucz, odstępy i kreski taktowe. Pobierz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de papel pautado musical",
+        description:
+          "Crie partituras em branco para piano, violão ou guitarra. Escolha a clave, o espaço entre as linhas e os compassos. Baixe o PDF em formato A4 ou Carta.",
+      },
+      ru: {
+        name: "Нотная бумага для печати",
+        description:
+          "Подготовьте нотную бумагу для фортепиано, гитары или записи мелодий. Выберите ключ, интервал между линейками и такты. Скачайте PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Notpapper för utskrift",
+        description:
+          "Skapa tomt notpapper för piano, gitarr eller melodier. Välj klav, linjeavstånd och taktstreck och ladda ner en PDF i A4- eller US Letter-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกระดาษโน้ตดนตรี",
+        description:
+          "สร้างกระดาษโน้ตสำหรับเขียนทำนอง โน้ตเปียโน หรือแท็บกีตาร์ เลือกกุญแจประจำหลัก ระยะห่างระหว่างเส้น และเส้นกั้นห้อง แล้วดาวน์โหลด PDF สำหรับพิมพ์บนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Boş Nota Kâğıdı Oluşturucu",
+        description:
+          "Piyano, gitar veya melodi yazımı için boş nota kâğıdı hazırlayın. Anahtarı, çizgi aralığını ve ölçü sayısını seçip A4 veya US Letter boyutunda PDF indirin.",
+      },
+      vi: {
+        name: "Tạo giấy khuông nhạc",
+        description:
+          "Tạo giấy khuông nhạc trống để viết giai điệu, bản nhạc piano hoặc tab guitar. Chọn khóa nhạc, khoảng cách giữa các dòng kẻ và vạch nhịp rồi tải PDF khổ A4 hoặc US Letter để in.",
+      },
+      "zh-CN": {
+        name: "空白五线谱纸生成器",
+        description:
+          "制作可打印的空白五线谱、钢琴大谱表或吉他六线谱。选择谱号、线距和每行小节数，下载 A4 或 US Letter 尺寸的 PDF 谱纸。",
+      },
+      "zh-TW": {
+        name: "空白五線譜紙產生器",
+        description:
+          "製作可列印的空白五線譜、鋼琴大譜表或吉他六線譜。選擇譜號、線距與每行小節數，下載 A4 或 US Letter 尺寸的 PDF 譜紙。",
+      },
+    },
+    relatedGroups: ["music-notation"],
+    relatedTools: [
+      "sheet-music-editor",
+      "guitar-tab-editor",
+      "rhythm-dictation",
+      "graph-paper-generator",
+    ],
   },
   "standard-deviation-percentile-calculator": {
     slug: "standard-deviation-percentile-calculator",

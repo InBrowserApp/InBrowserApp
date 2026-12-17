@@ -1,0 +1,20 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "style": "Tipo de pauta",
+  "plain": "Pauta em branco",
+  "treble": "Clave de sol",
+  "bass": "Clave de fá",
+  "piano": "Pauta dupla para piano",
+  "tab": "Tablatura (6 cordas)",
+  "spacing": "Espaço entre as linhas",
+  "mm": "mm",
+  "bars": "Compassos por linha",
+  "none": "Sem barras de compasso",
+  "rows": "Linhas por página",
+  "preview": "Prévia do papel pautado",
+  "download": "Baixar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "hint": "Imprima em tamanho real (100%) para manter o espaçamento escolhido."
+}

@@ -1,0 +1,20 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "style": "Jenis paranada",
+  "plain": "Paranada kosong",
+  "treble": "Kunci G",
+  "bass": "Kunci F",
+  "piano": "Paranada ganda piano",
+  "tab": "Tab gitar (6 senar)",
+  "spacing": "Jarak antargaris",
+  "mm": "mm",
+  "bars": "Birama per baris",
+  "none": "Tanpa garis birama",
+  "rows": "Baris per halaman",
+  "preview": "Pratinjau kertas not balok",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "hint": "Cetak pada ukuran sebenarnya (100%) agar jarak antargaris tetap sesuai pilihan."
+}

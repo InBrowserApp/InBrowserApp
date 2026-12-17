@@ -1,0 +1,20 @@
+{
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "style": "Porte türü",
+  "plain": "Boş porte",
+  "treble": "Sol anahtarı",
+  "bass": "Fa anahtarı",
+  "piano": "Piyano için çift porte",
+  "tab": "Gitar tablatürü (6 tel)",
+  "spacing": "Çizgi aralığı",
+  "mm": "mm",
+  "bars": "Satır başına ölçü",
+  "none": "Ölçü çizgisi yok",
+  "rows": "Sayfa başına satır",
+  "preview": "Nota kâğıdı önizlemesi",
+  "download": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "hint": "Seçtiğiniz aralığı korumak için gerçek boyutta (%100) yazdırın."
+}

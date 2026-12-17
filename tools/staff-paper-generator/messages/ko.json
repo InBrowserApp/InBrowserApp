@@ -1,0 +1,20 @@
+{
+  "paper": "용지 크기",
+  "letter": "US Letter",
+  "style": "보표 종류",
+  "plain": "빈 오선",
+  "treble": "높은음자리표",
+  "bass": "낮은음자리표",
+  "piano": "피아노 큰보표",
+  "tab": "기타 타브 악보(6현)",
+  "spacing": "줄 간격",
+  "mm": "mm",
+  "bars": "한 단의 마디 수",
+  "none": "세로줄 없음",
+  "rows": "페이지당 단 수",
+  "preview": "오선지 미리보기",
+  "download": "PDF 다운로드",
+  "preparing": "PDF 준비 중…",
+  "failed": "PDF를 만들지 못했습니다. 다시 시도하세요.",
+  "hint": "선택한 간격을 유지하려면 실제 크기(100%)로 인쇄하세요."
+}

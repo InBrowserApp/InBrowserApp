@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "music",
+    name: "Нотная бумага для печати",
+    slug: "staff-paper-generator",
+  },
+  {
     category: "math",
     name: "Калькулятор стандартного отклонения и процентилей",
     slug: "standard-deviation-percentile-calculator",

@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "music",
+    name: "Penjana Kertas Baluk Muzik",
+    slug: "staff-paper-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator Sisihan Piawai dan Persentil",
     slug: "standard-deviation-percentile-calculator",

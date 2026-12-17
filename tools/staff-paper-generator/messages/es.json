@@ -1,0 +1,20 @@
+{
+  "paper": "Tamaño de papel",
+  "letter": "Carta estadounidense",
+  "style": "Tipo de pentagrama",
+  "plain": "Pentagrama en blanco",
+  "treble": "Clave de sol",
+  "bass": "Clave de fa",
+  "piano": "Sistema de piano",
+  "tab": "Tablatura de guitarra",
+  "spacing": "Separación entre líneas",
+  "mm": "mm",
+  "bars": "Compases por fila",
+  "none": "Sin barras de compás",
+  "rows": "Filas por página",
+  "preview": "Vista previa del papel pautado",
+  "download": "Descargar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "hint": "Imprime a tamaño real (100 %) para mantener la separación elegida."
+}

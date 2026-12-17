@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "music",
+    name: "Pembuat Kertas Not Balok",
+    slug: "staff-paper-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator Simpangan Baku dan Persentil",
     slug: "standard-deviation-percentile-calculator",
