@@ -54,7 +54,14 @@ test("adds, checks, removes, undoes and downloads the current list", async () =>
   click(m.clear)
   expect(localStorage.getItem(key)).toBeNull()
   click(m.undo)
+  const remove = screen.getByRole("button", { name: "Delete task 2" })
+  expect(fireEvent.keyDown(remove, { key: "Enter", repeat: true })).toBe(false)
+  expect(fireEvent.keyDown(remove, { key: "Enter" })).toBe(true)
   click("Delete task 2")
+  click("Edit task 1")
+  type(" One ", "Edit task 1")
+  click(m.save)
+  expect(screen.getByText(m.undo)).toBeTruthy()
   click(m.download)
   const [blob, filename] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(filename).toBe("checklist.txt")
@@ -77,6 +84,12 @@ test("edits in place, cancels changes and returns focus", () => {
   click(name)
   const field = screen.getByRole("textbox", { name })
   expect(document.activeElement).toBe(field)
+  for (const label of [m.download, m.copy])
+    expect(screen.getByRole("button", { name: label })).toHaveProperty(
+      "disabled",
+      true
+    )
+  fireEvent.keyDown(field, { key: "Enter" })
   type("", name)
   fireEvent.submit(field.closest("form")!)
   expect(screen.getByRole("button", { name: m.save })).toHaveProperty(

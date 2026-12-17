@@ -154,6 +154,9 @@ export default function OnlineToDoList({
                       <Pencil />
                     </Button>
                     <Button
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" && e.repeat) e.preventDefault()
+                      }}
                       aria-label={m.remove.replace("{number}", number)}
                       title={m.remove.replace("{number}", number)}
                       disabled={active}
@@ -181,6 +184,7 @@ export default function OnlineToDoList({
         <div className="flex min-w-0 flex-wrap gap-2">
           <ToolCopyButton
             key={text}
+            disabled={active}
             value={text}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -188,7 +192,7 @@ export default function OnlineToDoList({
             className="h-auto min-h-10 max-w-full whitespace-normal"
           />
           <Button
-            disabled={!text}
+            disabled={active || !text}
             variant="outline"
             className="h-auto min-h-10 max-w-full whitespace-normal"
             onClick={() =>

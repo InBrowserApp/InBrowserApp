@@ -23,17 +23,19 @@ export function TaskEditor({
   useEffect(() => {
     field.current!.focus()
   }, [])
+  const text = draft.trim()
   const edited = tasks.map((task, i) =>
-    i === editing ? { ...task, text: draft.trim() } : task
+    i === editing ? { ...task, text } : task
   )
   const editLimit = tooLarge(edited)
+  const canSave = !!text && !editLimit
   return (
     <form
       className="flex min-w-0 flex-1 flex-wrap items-center gap-1"
       onSubmit={(e) => {
         e.preventDefault()
-        if (!draft.trim() || editLimit) return
-        finish(edited)
+        if (!canSave) return
+        finish(text === tasks[editing]!.text ? undefined : edited)
       }}
     >
       <Input
@@ -50,7 +52,7 @@ export function TaskEditor({
       />
       <Button
         type="submit"
-        disabled={!draft.trim() || editLimit}
+        disabled={!canSave}
         size="icon"
         className="size-11"
         aria-label={m.save}
