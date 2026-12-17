@@ -10,5 +10,6 @@
   "include": "Stampa la soluzione su una seconda pagina",
   "print": "Stampa o salva in PDF",
   "hint": "Parti in alto a sinistra e trova l’uscita in basso a destra.",
-  "generated": "Labirinto {number} pronto."
+  "generated": "Labirinto {number} pronto.",
+  "letter": "US Letter"
 }

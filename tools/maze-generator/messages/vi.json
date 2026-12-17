@@ -10,5 +10,6 @@
   "include": "In lời giải ở trang thứ hai",
   "print": "In hoặc lưu PDF",
   "hint": "Xuất phát từ góc trên bên trái và tìm lối ra ở góc dưới bên phải.",
-  "generated": "Đã tạo mê cung số {number}."
+  "generated": "Đã tạo mê cung số {number}.",
+  "letter": "US Letter"
 }

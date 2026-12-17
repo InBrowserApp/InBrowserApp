@@ -28,7 +28,7 @@ export default function MazeGenerator({ messages: m }: { messages: Messages }) {
     return (
       <svg
         role="img"
-        aria-label={solution ? m.solution : m.hint}
+        aria-label={solution ? m.solution : m.puzzle}
         viewBox={`-0.1 -1.25 ${width + 0.2} ${height + 2.5}`}
         className="maze-drawing"
         fill="none"
@@ -61,7 +61,7 @@ export default function MazeGenerator({ messages: m }: { messages: Messages }) {
           >
             {(Object.keys(sizes) as Size[]).map((key) => (
               <option key={key} value={key}>
-                {`${m[key]} · \u200e${sizes[key]} × ${(sizes[key] * 5) / 4}\u200e`}
+                {`${m[key]} · \u200e${sizes[key].join(" × ")}\u200e`}
               </option>
             ))}
           </select>
@@ -82,7 +82,7 @@ export default function MazeGenerator({ messages: m }: { messages: Messages }) {
             onChange={(e) => setPaper(e.target.value)}
           >
             <option>A4</option>
-            <option value="Letter">US Letter</option>
+            <option value="Letter">{m.letter}</option>
           </select>
         </label>
         <label className="flex min-h-10 items-center gap-2">

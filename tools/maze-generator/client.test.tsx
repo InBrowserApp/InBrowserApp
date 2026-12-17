@@ -9,27 +9,40 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-test("marks a continuous, non-repeating path through open walls", () => {
+test("the printed walls form a tree and its only solution matches the key", () => {
   for (const size of ["small", "medium", "large"] as const) {
     const { width, height, walls, points } = generate(size)
-    const route = points.split(" ")
-    expect(route[0]).toBe("0.5,0")
-    expect(route.at(-1)).toBe(`${width - 0.5},${height}`)
-    const cells = route.slice(1, -1)
-    expect(new Set(cells).size).toBe(cells.length)
-    expect(cells[0]).toBe("0.5,0.5")
-    expect(cells.at(-1)).toBe(`${width - 0.5},${height - 0.5}`)
-    const segments = new Set(walls.split("M").slice(1))
-    for (let i = 1; i < cells.length; i++) {
-      const [x, y] = cells[i - 1]!.split(",").map(Number) as [number, number]
-      const [a, b] = cells[i]!.split(",").map(Number) as [number, number]
-      expect(Math.abs(x - a) + Math.abs(y - b)).toBe(1)
-      expect(
-        segments.has(
-          `${Math.min(x, a) + 0.5} ${Math.min(y, b) + 0.5}${x === a ? "h" : "v"}-1`
-        )
-      ).toBe(false)
+    const segments = new Set(walls.split("M"))
+    const count = width * height
+    const neighbors = Array.from({ length: count }, (): number[] => [])
+    let passages = 0
+    function connect(a: number, b: number) {
+      neighbors[a]!.push(b)
+      neighbors[b]!.push(a)
+      passages++
     }
+    for (let cell = 0; cell < count; cell++) {
+      const x = (cell % width) + 1
+      const y = Math.floor(cell / width) + 1
+      if (x < width && !segments.has(`${x} ${y}v-1`)) connect(cell, cell + 1)
+      if (y < height && !segments.has(`${x} ${y}h-1`))
+        connect(cell, cell + width)
+    }
+    expect(passages).toBe(count - 1)
+    const queue = [0]
+    const paths = new Map([[0, "0.5,0 0.5,0.5"]])
+    for (const cell of queue) {
+      for (const next of neighbors[cell]!) {
+        if (paths.has(next)) continue
+        paths.set(
+          next,
+          `${paths.get(cell)} ${(next % width) + 0.5},${Math.floor(next / width) + 0.5}`
+        )
+        queue.push(next)
+      }
+    }
+    expect(paths.size).toBe(count)
+    expect(points).toBe(`${paths.get(count - 1)} ${width - 0.5},${height}`)
   }
 })
 

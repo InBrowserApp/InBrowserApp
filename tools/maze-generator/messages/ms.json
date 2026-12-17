@@ -10,5 +10,6 @@
   "include": "Cetak penyelesaian pada halaman kedua",
   "print": "Cetak atau simpan PDF",
   "hint": "Mula di kiri atas dan cari jalan keluar di kanan bawah.",
-  "generated": "Pagar sesat nombor {number} sudah siap."
+  "generated": "Pagar sesat nombor {number} sudah siap.",
+  "letter": "US Letter"
 }

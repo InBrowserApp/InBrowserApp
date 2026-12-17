@@ -10,5 +10,6 @@
   "include": "Lösung auf einer zweiten Seite drucken",
   "print": "Drucken oder als PDF speichern",
   "hint": "Starte oben links und finde den Ausgang unten rechts.",
-  "generated": "Labyrinth {number} ist fertig."
+  "generated": "Labyrinth {number} ist fertig.",
+  "letter": "US Letter"
 }

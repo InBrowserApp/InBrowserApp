@@ -10,5 +10,6 @@
   "include": "在第二頁列印解答",
   "print": "列印或另存為 PDF",
   "hint": "從左上角出發，找到右下角的出口。",
-  "generated": "已產生第 {number} 個迷宮。"
+  "generated": "已產生第 {number} 個迷宮。",
+  "letter": "美式信紙（US Letter）"
 }

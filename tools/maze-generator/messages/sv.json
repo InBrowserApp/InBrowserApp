@@ -10,5 +10,6 @@
   "include": "Skriv ut facit på en andra sida",
   "print": "Skriv ut eller spara som PDF",
   "hint": "Börja längst upp till vänster och hitta utgången längst ned till höger.",
-  "generated": "Labyrint {number} är klar."
+  "generated": "Labyrint {number} är klar.",
+  "letter": "US Letter"
 }

@@ -10,5 +10,6 @@
   "include": "Imprimer la solution sur une deuxième page",
   "print": "Imprimer ou enregistrer en PDF",
   "hint": "Partez d’en haut à gauche et trouvez la sortie en bas à droite.",
-  "generated": "Le labyrinthe n° {number} est prêt."
+  "generated": "Le labyrinthe n° {number} est prêt.",
+  "letter": "US Letter"
 }

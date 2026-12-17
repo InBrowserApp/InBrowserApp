@@ -1,9 +1,12 @@
-export const sizes = { small: 8, medium: 16, large: 28 }
+export const sizes = {
+  small: [8, 10],
+  medium: [16, 20],
+  large: [28, 35],
+} as const
 export type Size = keyof typeof sizes
 
 export function generate(size: Size) {
-  const width = sizes[size]
-  const height = (width * 5) / 4
+  const [width, height] = sizes[size]
   const count = width * height
   // Each cell remembers the passage by which it was first reached.
   const parent = new Int32Array(count).fill(-1)

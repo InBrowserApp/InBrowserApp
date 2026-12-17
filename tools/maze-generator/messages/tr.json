@@ -10,5 +10,6 @@
   "include": "Çözümü ikinci sayfaya yazdır",
   "print": "Yazdır veya PDF olarak kaydet",
   "hint": "Sol üst köşeden başlayıp sağ alt köşedeki çıkışı bulun.",
-  "generated": "{number} numaralı labirent hazır."
+  "generated": "{number} numaralı labirent hazır.",
+  "letter": "US Letter"
 }

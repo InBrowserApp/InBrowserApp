@@ -10,5 +10,6 @@
   "include": "Oplossing op een tweede pagina afdrukken",
   "print": "Afdrukken of opslaan als pdf",
   "hint": "Begin linksboven en zoek de uitgang rechtsonder.",
-  "generated": "Doolhof {number} is klaar."
+  "generated": "Doolhof {number} is klaar.",
+  "letter": "US Letter"
 }

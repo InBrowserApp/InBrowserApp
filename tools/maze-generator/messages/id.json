@@ -10,5 +10,6 @@
   "include": "Cetak solusi di halaman kedua",
   "print": "Cetak atau simpan PDF",
   "hint": "Mulai dari kiri atas dan cari jalan keluar di kanan bawah.",
-  "generated": "Labirin nomor {number} siap."
+  "generated": "Labirin nomor {number} siap.",
+  "letter": "US Letter"
 }

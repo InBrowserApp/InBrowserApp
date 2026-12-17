@@ -10,5 +10,6 @@
   "include": "Imprimir a solução em uma segunda página",
   "print": "Imprimir ou salvar em PDF",
   "hint": "Comece no canto superior esquerdo e encontre a saída no canto inferior direito.",
-  "generated": "Labirinto {number} pronto."
+  "generated": "Labirinto {number} pronto.",
+  "letter": "Carta dos EUA"
 }
