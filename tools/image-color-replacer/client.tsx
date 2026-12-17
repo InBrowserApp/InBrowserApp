@@ -1,10 +1,10 @@
-import { useRef, useState, useEffect, useLayoutEffect } from "react"
+import { useRef, useState, useLayoutEffect } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { parseHex, pixelHex, pixelIndex, recolor } from "./core/recolor"
-import { Input } from "@workspace/ui/components/ui/input"
+import { ColorField } from "./color-field"
 import { canvasBlob } from "@workspace/raster-image/browser-canvas"
 import { openImage } from "./core/image"
 import type english from "./messages/en.json"
@@ -20,13 +20,6 @@ export default function ImageColorReplacer({ lang, messages: m }: Props) {
   const sequence = useRef(0)
   const [image, setImage] = useState<Photo | null>(null)
   const [status, setStatus] = useState<"loading" | "failed" | null>(null)
-  useEffect(
-    () => () => {
-      sequence.current++
-    },
-    []
-  )
-
   async function open(file?: File) {
     const id = ++sequence.current
     setStatus("loading")
@@ -77,7 +70,11 @@ function Editor({ image, lang, messages: m }: Props & { image: Photo }) {
   const [target, setTarget] = useState("#2563EB")
   const [transparent, setTransparent] = useState(false)
   const [tolerance, setTolerance] = useState(0)
-  const [count, setCount] = useState(0)
+  const [preview, setPreview] = useState<{ data: ImageData; count: number }>({
+    data: pixels,
+    count: 0,
+  })
+  const [failed, setFailed] = useState(false)
   const [state, setState] = useState<
     "saving" | "saveError" | "invisible" | null
   >(null)
@@ -85,18 +82,39 @@ function Editor({ image, lang, messages: m }: Props & { image: Photo }) {
     to = parseHex(target)
   const valid = from !== null && (transparent || to !== null)
   useLayoutEffect(() => {
-    const ctx = canvas.current!.getContext("2d")!
-    const result = (output.current ??= ctx.createImageData(
-      pixels.width,
-      pixels.height
-    ))
-    result.data.set(pixels.data)
-    setCount(
-      valid ? recolor(result.data, from, transparent ? null : to, tolerance) : 0
+    if (!valid) {
+      setPreview({ data: pixels, count: 0 })
+      return
+    }
+    try {
+      const data = (output.current ??= canvas
+        .current!.getContext("2d")!
+        .createImageData(pixels.width, pixels.height))
+      data.data.set(pixels.data)
+      setPreview({
+        data,
+        count: recolor(data.data, from, transparent ? null : to, tolerance),
+      })
+    } catch {
+      setFailed(true)
+    }
+  }, [pixels, valid, from, to, tolerance, transparent])
+  useLayoutEffect(() => {
+    try {
+      canvas
+        .current!.getContext("2d")!
+        .putImageData(view === "original" ? pixels : preview.data, 0, 0)
+    } catch {
+      setFailed(true)
+    }
+  }, [view, pixels, preview])
+  if (failed)
+    return (
+      <p role="alert" className="text-sm text-destructive">
+        {m.failed}
+      </p>
     )
-    ctx.putImageData(view === "original" ? pixels : result, 0, 0)
-  }, [pixels, valid, from, to, tolerance, transparent, view])
-
+  const { count } = preview
   function edit() {
     setView("result")
     setState(null)
@@ -106,7 +124,7 @@ function Editor({ image, lang, messages: m }: Props & { image: Photo }) {
     try {
       const el = canvas.current!
       if (view === "original") {
-        el.getContext("2d")!.putImageData(output.current!, 0, 0)
+        el.getContext("2d")!.putImageData(preview.data, 0, 0)
         setView("result")
       }
       const blob = await canvasBlob(el, "image/png", 1)
@@ -116,42 +134,6 @@ function Editor({ image, lang, messages: m }: Props & { image: Photo }) {
     } catch {
       setState("saveError")
     }
-  }
-  function color(label: string, value: string, change: (s: string) => void) {
-    const rgb = parseHex(value)
-    const invalid = rgb === null && (value !== "" || label === m.target)
-    function update(v: string) {
-      edit()
-      change(v)
-    }
-    return (
-      <div className="grid min-w-0 gap-1.5">
-        <span className="text-sm font-medium">{label}</span>
-        <div className="flex gap-2">
-          <input
-            type="color"
-            className="h-10 w-12 shrink-0 cursor-pointer rounded-md border bg-background p-1"
-            aria-label={label}
-            value={"#" + (rgb ?? 0).toString(16).padStart(6, "0")}
-            onChange={(e) => update(e.currentTarget.value.toUpperCase())}
-          />
-          <Input
-            className="h-10 font-mono"
-            aria-label={label + " (HEX)"}
-            dir="ltr"
-            placeholder="#FF8800"
-            value={value}
-            aria-invalid={invalid}
-            onChange={(e) => update(e.currentTarget.value)}
-          />
-        </div>
-        {invalid && (
-          <p role="alert" className="text-sm text-destructive">
-            {m.invalid}
-          </p>
-        )}
-      </div>
-    )
   }
   return (
     <div className="grid min-w-0 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(17rem,32%)]">
@@ -184,7 +166,7 @@ function Editor({ image, lang, messages: m }: Props & { image: Photo }) {
             style={
               { "--ratio": pixels.width / pixels.height } as React.CSSProperties
             }
-            className="block h-auto w-full max-w-[calc(36svh*var(--ratio))] cursor-crosshair bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px] md:max-w-[calc(32rem*var(--ratio))]"
+            className="block h-auto max-h-[36svh] min-h-2 w-full max-w-[calc(36svh*var(--ratio))] min-w-2 cursor-crosshair bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px] md:max-h-[32rem] md:max-w-[calc(32rem*var(--ratio))]"
             onClick={(e) => {
               if (state === "saving") return
               const rect = e.currentTarget.getBoundingClientRect()
@@ -219,8 +201,29 @@ function Editor({ image, lang, messages: m }: Props & { image: Photo }) {
         disabled={state === "saving"}
         className="grid min-w-0 gap-3 self-start rounded-xl border bg-card p-4 sm:p-5"
       >
-        {color(m.source, source, setSource)}
-        {!transparent && color(m.target, target, setTarget)}
+        <ColorField
+          label={m.source}
+          optional
+          value={source}
+          rgb={from}
+          error={m.invalid}
+          change={(v) => {
+            edit()
+            setSource(v)
+          }}
+        />
+        {!transparent && (
+          <ColorField
+            label={m.target}
+            value={target}
+            rgb={to}
+            error={m.invalid}
+            change={(v) => {
+              edit()
+              setTarget(v)
+            }}
+          />
+        )}
         <label className="flex min-h-9 items-center gap-2 text-sm font-medium">
           <input
             type="checkbox"

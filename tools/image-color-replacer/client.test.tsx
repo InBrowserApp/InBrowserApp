@@ -186,3 +186,17 @@ test("reports unavailable canvases and handles an empty file stem", async () => 
   await expect(openImage(file)).rejects.toThrow("Canvas allocation failed")
   expect((await openImage(new File(["x"], ".png"))).filename).toBe("image")
 })
+
+test("recovers when the preview canvas cannot allocate its output", async () => {
+  const pick = setup()
+  pick()
+  await screen.findByText(file.name)
+  vi.mocked(HTMLCanvasElement.prototype.getContext).mockReturnValueOnce(null)
+  fireEvent.change(screen.getByLabelText(m.source + " (HEX)"), {
+    target: { value: "ff0000" },
+  })
+  expect(screen.queryByText(m.download)).toBeNull()
+  expect(screen.getByText(m.failed)).toBeTruthy()
+  pick()
+  await screen.findByText(m.download)
+})
