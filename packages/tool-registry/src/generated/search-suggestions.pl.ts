@@ -3628,6 +3628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "image",
+    name: "Kreator obrazów z cytatami",
+    slug: "quote-image-maker",
+  },
+  {
     category: "time",
     name: "Synchronizacja radiowego kodu czasu",
     slug: "radio-timecode",

@@ -732,6 +732,7 @@
     "@tool/qr-code-reader": "workspace:*",
     "@tool/quadratic-equation-solver": "workspace:*",
     "@tool/quilt-layout-designer": "workspace:*",
+    "@tool/quote-image-maker": "workspace:*",
     "@tool/radio-timecode": "workspace:*",
     "@tool/random-coordinate-generator": "workspace:*",
     "@tool/random-date-generator": "workspace:*",

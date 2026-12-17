@@ -66702,6 +66702,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quote-image-maker",
+    language: "ar",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "de",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "en",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "es",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "fr",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "he",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "hi",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "id",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "it",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "ja",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "ko",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "ms",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "nl",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "no",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "pl",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "pt",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "ru",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "sv",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "th",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "tr",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "vi",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "quote-image-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "radio-timecode",
     language: "ar",
   },
