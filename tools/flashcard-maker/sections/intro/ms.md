@@ -1,6 +1,6 @@
 ## Cara mencipta kad imbas sendiri
 
-Tulis satu soalan dan jawapannya pada setiap baris. Contohnya, taip **Ibu negara Jepun | Tokyo**. Teks sebelum garis menegak ialah soalan. Semua teks selepasnya ialah jawapan. Baris kosong diabaikan.
+Tulis satu soalan dan jawapannya pada setiap baris. Contohnya, taip `7 × 8 | 56`. Teks sebelum garis menegak ialah soalan. Semua teks selepasnya ialah jawapan. Baris kosong diabaikan.
 
 Jika senarai kosa kata anda ada dalam hamparan, salin dua lajur tanpa baris pengepala dan tampalkan di sini. Aksara tab antara sel memisahkan kedua-dua muka kad. Pastikan kandungan setiap sel hanya satu baris. Anda juga boleh memadankan formula dengan maksudnya atau peristiwa sejarah dengan tarikhnya.
 

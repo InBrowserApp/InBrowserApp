@@ -1,6 +1,6 @@
 ## Zelf flashcards maken
 
-Zet elke vraag met het antwoord op één regel, bijvoorbeeld **Hoofdstad van Japan | Tokio**. De tekst vóór de verticale streep is de vraag, de rest is het antwoord. Lege regels worden overgeslagen.
+Zet elke vraag met het antwoord op één regel, bijvoorbeeld `7 × 8 | 56`. De tekst vóór de verticale streep is de vraag, de rest is het antwoord. Lege regels worden overgeslagen.
 
 Staat je woordenlijst in een spreadsheet? Kopieer dan de twee kolommen zonder kolomkoppen en plak ze hier. De tab tussen de cellen scheidt de twee kanten van de kaart. Gebruik per cel één regel. Je kunt ook een formule aan de betekenis ervan koppelen of een historische gebeurtenis aan een datum.
 

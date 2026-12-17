@@ -10,7 +10,7 @@ export function parseDeck(text: string) {
     const split = row.indexOf(row.includes("\t") ? "\t" : "|")
     const question = row.slice(0, split).trim()
     const answer = row.slice(split + 1).trim()
-    if (split < 0 || !question || !answer || answer.includes("\t"))
+    if (split < 0 || !question || !answer || row.lastIndexOf("\t") > split)
       return { kind: "invalid", line: index + 1 } as const
     cards.push({ question, answer })
   }

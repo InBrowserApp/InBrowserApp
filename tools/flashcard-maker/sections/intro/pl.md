@@ -1,6 +1,6 @@
 ## Jak przygotować własne fiszki?
 
-W każdym wierszu wpisz jedno pytanie z odpowiedzią, na przykład **Stolica Japonii | Tokio**. Tekst przed pionową kreską to pytanie, a reszta to odpowiedź. Puste wiersze są pomijane.
+W każdym wierszu wpisz jedno pytanie z odpowiedzią, na przykład `7 × 8 | 56`. Tekst przed pionową kreską to pytanie, a reszta to odpowiedź. Puste wiersze są pomijane.
 
 Jeśli masz listę słówek w arkuszu kalkulacyjnym, skopiuj dwie kolumny bez nagłówków i wklej je tutaj. Tabulator między komórkami rozdziela obie strony fiszki. Zawartość każdej komórki zapisz w jednym wierszu. Możesz też połączyć wzór z objaśnieniem lub wydarzenie historyczne z datą.
 

@@ -1,6 +1,6 @@
 ## Come creare le tue flashcard
 
-Inserisci una domanda e la relativa risposta su ogni riga. Per esempio, scrivi **Capitale del Giappone | Tokyo**. Il testo prima della barra verticale è la domanda e il resto è la risposta. Le righe vuote vengono ignorate.
+Inserisci una domanda e la relativa risposta su ogni riga. Per esempio, scrivi `7 × 8 | 56`. Il testo prima della barra verticale è la domanda e il resto è la risposta. Le righe vuote vengono ignorate.
 
 Se hai un elenco di vocaboli in un foglio di calcolo, copia due colonne senza le intestazioni e incollale qui. La tabulazione tra le celle separa il fronte e il retro di ogni carta. Mantieni il contenuto di ciascuna cella su una sola riga. Puoi anche abbinare una formula al suo significato o un evento storico alla sua data.
 

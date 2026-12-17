@@ -1,6 +1,6 @@
 ## Como criar seus próprios flashcards
 
-Escreva uma pergunta e a resposta correspondente em cada linha. Por exemplo, digite **Capital do Japão | Tóquio**. O texto antes da barra vertical é a pergunta e o restante é a resposta. As linhas em branco são ignoradas.
+Escreva uma pergunta e a resposta correspondente em cada linha. Por exemplo, digite `7 × 8 | 56`. O texto antes da barra vertical é a pergunta e o restante é a resposta. As linhas em branco são ignoradas.
 
 Se a sua lista de vocabulário estiver em uma planilha, copie duas colunas sem os cabeçalhos e cole aqui. A tabulação entre as células separa a frente e o verso de cada cartão. Mantenha o conteúdo de cada célula em uma única linha. Você também pode associar uma fórmula ao seu significado ou um evento histórico à sua data.
 

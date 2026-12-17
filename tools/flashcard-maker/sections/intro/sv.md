@@ -1,6 +1,6 @@
 ## Så skapar du egna flashkort
 
-Skriv en fråga och ett svar på varje rad, till exempel **Japans huvudstad | Tokyo**. Texten före det lodräta strecket är frågan. Resten är svaret. Tomma rader hoppas över.
+Skriv en fråga och ett svar på varje rad, till exempel `7 × 8 | 56`. Texten före det lodräta strecket är frågan. Resten är svaret. Tomma rader hoppas över.
 
 Har du en gloslista i ett kalkylblad kan du kopiera två kolumner utan rubriker och klistra in dem här. Tabbtecknet mellan cellerna skiljer kortets båda sidor åt. Använd en rad per cell. Du kan också para ihop en formel med en förklaring eller en historisk händelse med ett datum.
 

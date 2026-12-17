@@ -1,6 +1,6 @@
 ## Slik lager du egne puggekort
 
-Skriv ett spørsmål med svar på hver linje, for eksempel **Hovedstaden i Japan | Tokyo**. Teksten før den loddrette streken er spørsmålet. Resten er svaret. Tomme linjer hoppes over.
+Skriv ett spørsmål med svar på hver linje, for eksempel `7 × 8 | 56`. Teksten før den loddrette streken er spørsmålet. Resten er svaret. Tomme linjer hoppes over.
 
 Hvis du har en gloseliste i et regneark, kan du kopiere to kolonner uten overskrifter og lime dem inn her. Tabulatortegnet mellom cellene skiller de to sidene av kortet. Bruk én linje per celle. Du kan også koble en formel til forklaringen eller en historisk hendelse til datoen.
 

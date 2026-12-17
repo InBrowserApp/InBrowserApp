@@ -1,6 +1,6 @@
 ## Kendi çalışma kartlarınızı nasıl oluşturabilirsiniz?
 
-Her satıra bir soru ve yanıtını yazın. Örneğin **Japonya’nın başkenti | Tokyo** yazabilirsiniz. Dikey çizgiden önceki metin soru, sonraki metin ise yanıttır. Boş satırlar atlanır.
+Her satıra bir soru ve yanıtını yazın. Örneğin `7 × 8 | 56` yazabilirsiniz. Dikey çizgiden önceki metin soru, sonraki metin ise yanıttır. Boş satırlar atlanır.
 
 Kelime listeniz bir elektronik tablodaysa başlıkları almadan iki sütunu kopyalayıp buraya yapıştırın. Hücreler arasındaki sekme karakteri kartın ön ve arka yüzünü ayırır. Her hücrenin içeriği tek satırda olmalıdır. Bir formülü anlamıyla veya tarihî bir olayı gerçekleştiği tarihle de eşleştirebilirsiniz.
 

@@ -1,6 +1,6 @@
 ## Cách tự tạo thẻ ghi nhớ
 
-Nhập một cặp câu hỏi và câu trả lời trên mỗi dòng, chẳng hạn **Thủ đô Nhật Bản | Tokyo**. Phần trước dấu gạch đứng là câu hỏi, phần còn lại là câu trả lời. Các dòng trống sẽ được bỏ qua.
+Nhập một cặp câu hỏi và câu trả lời trên mỗi dòng, chẳng hạn `7 × 8 | 56`. Phần trước dấu gạch đứng là câu hỏi, phần còn lại là câu trả lời. Các dòng trống sẽ được bỏ qua.
 
 Nếu bạn có danh sách từ vựng trong bảng tính, hãy sao chép hai cột từ và nghĩa, bỏ qua hàng tiêu đề rồi dán vào đây. Ký tự tab giữa hai ô phân tách hai mặt của mỗi thẻ. Viết nội dung của mỗi ô trên một dòng. Bạn cũng có thể ghép công thức với ý nghĩa hoặc sự kiện lịch sử với ngày diễn ra.
 

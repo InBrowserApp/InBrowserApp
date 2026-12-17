@@ -1,6 +1,6 @@
 ## Comment créer vos propres cartes mémo ?
 
-Saisissez une question et sa réponse par ligne. Essayez par exemple **Capitale du Japon | Tokyo**. Le texte avant la barre verticale correspond à la question et le reste à la réponse. Les lignes vides sont ignorées.
+Saisissez une question et sa réponse par ligne. Essayez par exemple `7 × 8 | 56`. Le texte avant la barre verticale correspond à la question et le reste à la réponse. Les lignes vides sont ignorées.
 
 Si votre liste de vocabulaire se trouve dans un tableur, copiez deux colonnes sans les en-têtes et collez-les ici. La tabulation entre les cellules sépare le recto et le verso de chaque carte. Le contenu de chaque cellule doit tenir sur une seule ligne. Vous pouvez aussi associer une formule à sa signification ou un événement historique à sa date.
 

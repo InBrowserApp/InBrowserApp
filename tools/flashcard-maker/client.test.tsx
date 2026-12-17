@@ -18,7 +18,15 @@ test("parses rows without losing duplicates or vertical bars in spreadsheet cell
       { question: "|x|", answer: "绝对值" },
     ],
   })
-  for (const bad of ["|yes", "term |", "one side", "a\tb\tc", "\tx"])
+  for (const bad of [
+    "|yes",
+    "term |",
+    "one side",
+    "a\tb\tc",
+    "question\t\tnotes",
+    "a\tb\t",
+    "\tx",
+  ])
     expect(parseDeck("ab | cd\n\n" + bad)).toEqual({ kind: "invalid", line: 3 })
   expect(parseDeck("a|b\n".repeat(1000)).kind).toBe("valid")
   expect(parseDeck("a|b\n".repeat(1001)).kind).toBe("limit")
@@ -58,6 +66,7 @@ test("retries just missed cards and can restart the full deck", () => {
   click(m.restart)
   expect(screen.getByText("Card 1 of 2")).toBeTruthy()
   click(m.edit)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.deck))
   expect(screen.getByDisplayValue("a|b c|d")).toBeTruthy()
 })
 test("reports bad rows, supports undo and saves editable text", async () => {

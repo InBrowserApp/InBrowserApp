@@ -37,6 +37,7 @@ export default function FlashcardMaker({
   useEffect(() => setReady(true), [])
   useEffect(() => {
     if (round) stage.current!.focus()
+    else editor.current!.focus()
   }, [round])
   function begin(cards: Card[]) {
     if (!cards.length) {

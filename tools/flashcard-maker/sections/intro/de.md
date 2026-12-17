@@ -1,6 +1,6 @@
 ## So erstellst du eigene Karteikarten
 
-Schreibe in jede Zeile eine Frage und die passende Antwort, zum Beispiel **Hauptstadt Japans | Tokio**. Der Text vor dem senkrechten Strich ist die Frage, der Rest die Antwort. Leere Zeilen werden übersprungen.
+Schreibe in jede Zeile eine Frage und die passende Antwort, zum Beispiel `7 × 8 | 56`. Der Text vor dem senkrechten Strich ist die Frage, der Rest die Antwort. Leere Zeilen werden übersprungen.
 
 Hast du deine Vokabeln in einer Tabelle, kopiere beide Spalten ohne die Überschriften und füge sie hier ein. Der Tabulator zwischen den Zellen trennt die beiden Kartenseiten. Verwende pro Zelle nur eine Zeile. Du kannst auch eine Formel mit ihrer Bedeutung oder ein historisches Ereignis mit dem Datum verbinden.
 
