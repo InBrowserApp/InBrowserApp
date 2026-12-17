@@ -1,0 +1,4 @@
+{
+  "name": "Word Cloud Generator",
+  "description": "Turn text into a word cloud, filter out common words and check exact word counts. Download a PNG of the result without uploading your text."
+}

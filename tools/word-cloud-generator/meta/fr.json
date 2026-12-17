@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de nuages de mots",
+  "description": "Créez un nuage de mots, filtrez les mots courants et vérifiez le nombre exact d’occurrences. Téléchargez le PNG sans envoyer votre texte à un serveur."
+}

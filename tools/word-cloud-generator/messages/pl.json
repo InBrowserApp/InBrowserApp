@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "sample": "morze fale wiatr morze plaża słońce piasek fale morze woda wyspa niebo plaża morze błękit bryza piasek korale fale morze sól mewy plaża łódka muszle słońce morze przypływ woda horyzont fale błękit morze wybrzeże plaża lato bryza woda piasek promienie fale wiatr przypływ korale niebo łódka wyspa woda plaża fale morze wydmy latarnia odpływ morze plaża żagiel piasek",
+  "ignore": "Słowa do pominięcia",
+  "common": "a aby ale albo bo był była było były co czy dla do go i ich jak ja jego jej jest jestem już który która które lub ma mi mnie my na o od on ona oni po przez się są ta tak też ten to tu ty w we z za że ze",
+  "hint": "Zmień listę lub ją wyczyść, aby policzyć wszystkie słowa.",
+  "maximum": "Maksymalna liczba słów",
+  "palette": "Kolory",
+  "ocean": "Ocean",
+  "sunset": "Zachód słońca",
+  "forest": "Las",
+  "cloud": "Chmura słów",
+  "shown": "Wyświetlono {shown} z {total} różnych słów",
+  "counts": "Liczba wystąpień",
+  "clear": "Wyczyść tekst",
+  "example": "Wypróbuj przykład",
+  "empty": "Wklej tekst, aby utworzyć chmurę słów.",
+  "noWords": "Brak słów do wyświetlenia. Sprawdź tekst i listę słów do pominięcia.",
+  "limit": "Tekst może zawierać do 50 000 znaków, a lista słów do pominięcia do 2 000 znaków.",
+  "download": "Pobierz PNG",
+  "failed": "Nie udało się utworzyć obrazu. Spróbuj ponownie."
+}

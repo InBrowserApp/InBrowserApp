@@ -1,0 +1,22 @@
+{
+  "text": "Văn bản",
+  "sample": "Biển sóng gió biển cát nắng dừa sóng biển nước đảo trời cát biển xanh gió dừa cá sóng biển buồm muối cát thuyền ốc nắng biển bờ nước mây sóng xanh biển ghềnh cát hè gió nước dừa đá sóng gió bờ cá trời thuyền đảo nước cát sóng biển",
+  "ignore": "Từ cần bỏ qua",
+  "common": "và là của những các trong với cho từ đã đang sẽ được thì mà này đó có ở để về theo khi nếu vì hay hoặc nhưng do tôi bạn họ nó cũng như vào đến ra rằng chỉ nên",
+  "hint": "Chỉnh sửa danh sách hoặc xóa hết để đếm mọi từ.",
+  "maximum": "Số từ tối đa",
+  "palette": "Bảng màu",
+  "ocean": "Đại dương",
+  "sunset": "Hoàng hôn",
+  "forest": "Rừng",
+  "cloud": "Đám mây từ",
+  "shown": "Đang hiển thị {shown} trong số {total} từ khác nhau",
+  "counts": "Tần suất từ",
+  "clear": "Xóa văn bản",
+  "example": "Thử ví dụ",
+  "empty": "Dán văn bản để tạo đám mây từ.",
+  "noWords": "Không có từ nào để hiển thị. Hãy kiểm tra văn bản và danh sách từ cần bỏ qua.",
+  "limit": "Văn bản dài tối đa 50.000 ký tự và danh sách từ cần bỏ qua dài tối đa 2.000 ký tự.",
+  "download": "Tải PNG",
+  "failed": "Không thể tạo ảnh. Hãy thử lại."
+}

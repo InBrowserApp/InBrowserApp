@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "sample": "hav bølger vind hav strand solskinn sand bølger hav vann øy himmel strand hav blå bris sand koraller bølger hav salt måker strand båt skjell solskinn hav flo vann horisont bølger blå hav kyst strand sommer bris vann sand sol bølger vind flo koraller himmel båt øy vann strand bølger hav sanddyner fyr fjære hav strand seil sand",
+  "ignore": "Ord som skal utelates",
+  "common": "at av ble blir da de deg den denne deres det dette du en ei eller er et for fra ha han har henne hun i jeg kan med meg men og om oss på seg sin som til var vi vil å",
+  "hint": "Rediger listen eller tøm den for å telle med alle ordene.",
+  "maximum": "Maksimalt antall ord",
+  "palette": "Farger",
+  "ocean": "Hav",
+  "sunset": "Solnedgang",
+  "forest": "Skog",
+  "cloud": "Ordsky",
+  "shown": "Viser {shown} av {total} ulike ord",
+  "counts": "Antall per ord",
+  "clear": "Tøm tekstfeltet",
+  "example": "Prøv et eksempel",
+  "empty": "Lim inn tekst for å lage en ordsky.",
+  "noWords": "Ingen ord å vise. Sjekk teksten og listen over ord som skal utelates.",
+  "limit": "Bruk opptil 50 000 tegn i teksten og 2 000 tegn i listen over ord som skal utelates.",
+  "download": "Last ned PNG",
+  "failed": "Kunne ikke lage bildet. Prøv igjen."
+}

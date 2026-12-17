@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "text",
+    name: "Công cụ tạo đám mây từ",
+    slug: "word-cloud-generator",
+  },
+  {
     category: "document",
     name: "Công cụ dọn dẹp tài liệu Word",
     slug: "word-document-cleaner",

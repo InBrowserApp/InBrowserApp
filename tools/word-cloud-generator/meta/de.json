@@ -1,0 +1,4 @@
+{
+  "name": "Wortwolke erstellen",
+  "description": "Erstelle eine Wortwolke aus Text, filtere häufige Wörter heraus und prüfe die genauen Häufigkeiten. Speichere das Bild als PNG ohne Text-Upload."
+}

@@ -121411,6 +121411,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "word-cloud-generator",
+    category: "text",
+    secondaryCategories: ["diagram"],
+    icon: "text",
+    tags: [
+      "word cloud generator",
+      "word cloud maker",
+      "tag cloud",
+      "word frequency",
+      "word counts",
+      "survey responses",
+      "stop words",
+      "text visualization",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد سحابة الكلمات",
+        description:
+          "حوّل نصك إلى سحابة كلمات واستبعد الكلمات الشائعة وراجع عدد مرات ظهور كل كلمة معروضة. نزّل النتيجة بصيغة PNG دون رفع النص.",
+      },
+      de: {
+        name: "Wortwolke erstellen",
+        description:
+          "Erstelle eine Wortwolke aus Text, filtere häufige Wörter heraus und prüfe die genauen Häufigkeiten. Speichere das Bild als PNG ohne Text-Upload.",
+      },
+      en: {
+        name: "Word Cloud Generator",
+        description:
+          "Turn text into a word cloud, filter out common words and check exact word counts. Download a PNG of the result without uploading your text.",
+      },
+      es: {
+        name: "Generador de nubes de palabras",
+        description:
+          "Crea una nube de palabras a partir de un texto. Filtra palabras comunes, consulta la frecuencia exacta de cada término y descarga un PNG sin subir el texto.",
+      },
+      fr: {
+        name: "Générateur de nuages de mots",
+        description:
+          "Créez un nuage de mots, filtrez les mots courants et vérifiez le nombre exact d’occurrences. Téléchargez le PNG sans envoyer votre texte à un serveur.",
+      },
+      he: {
+        name: "מחולל ענן מילים",
+        description:
+          "הפכו טקסט לענן מילים, סננו מילים נפוצות ובדקו בדיוק כמה פעמים מופיעה כל מילה שמוצגת. הורידו את התוצאה כקובץ PNG בלי להעלות את הטקסט לשרת.",
+      },
+      hi: {
+        name: "वर्ड क्लाउड जनरेटर",
+        description:
+          "टेक्स्ट से वर्ड क्लाउड बनाएँ, आम शब्द हटाएँ और देखें कि हर दिखाया गया शब्द कितनी बार आया है। टेक्स्ट अपलोड किए बिना PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Awan Kata",
+        description:
+          "Ubah teks menjadi awan kata (word cloud), saring kata umum, dan periksa frekuensi setiap kata yang ditampilkan. Unduh PNG tanpa mengunggah teks.",
+      },
+      it: {
+        name: "Generatore di nuvole di parole",
+        description:
+          "Crea una nuvola di parole da un testo. Escludi le parole comuni, controlla le frequenze esatte e scarica un PNG senza inviare il testo a un server.",
+      },
+      ja: {
+        name: "ワードクラウド作成ツール",
+        description:
+          "テキストを貼り付けてワードクラウドを作成。よく使われる語を除外し、各単語の出現回数を確認できます。テキストをアップロードせずに PNG 画像を保存できます。",
+      },
+      ko: {
+        name: "워드 클라우드 만들기",
+        description:
+          "텍스트를 붙여넣어 워드 클라우드를 만들고 흔히 쓰이는 단어를 제외한 뒤 각 단어의 정확한 출현 횟수를 확인하세요. 텍스트를 업로드하지 않고 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Awan Perkataan",
+        description:
+          "Tukar teks kepada awan perkataan, tapis perkataan lazim dan semak kekerapan setiap perkataan yang dipaparkan. Muat turun PNG tanpa memuat naik teks anda.",
+      },
+      nl: {
+        name: "Woordwolk maken",
+        description:
+          "Maak een woordwolk van je tekst, filter veelgebruikte woorden uit en bekijk hoe vaak elk woord voorkomt. Download een PNG zonder je tekst te uploaden.",
+      },
+      no: {
+        name: "Lag en ordsky",
+        description:
+          "Lag en ordsky av tekst, filtrer bort vanlige ord og se nøyaktig hvor ofte hvert ord forekommer. Last ned bildet som PNG uten å laste opp teksten.",
+      },
+      pl: {
+        name: "Generator chmury słów",
+        description:
+          "Utwórz chmurę słów z tekstu, odfiltruj częste wyrazy i sprawdź liczbę wystąpień każdego słowa. Pobierz obraz PNG bez przesyłania tekstu na serwer.",
+      },
+      pt: {
+        name: "Gerador de nuvem de palavras",
+        description:
+          "Crie uma nuvem de palavras a partir de um texto. Filtre palavras comuns, confira as frequências exatas e baixe o PNG sem enviar o texto a um servidor.",
+      },
+      ru: {
+        name: "Генератор облака слов",
+        description:
+          "Создайте облако слов из текста, исключите частые слова и проверьте точное число повторений. Скачайте PNG без отправки текста на сервер.",
+      },
+      sv: {
+        name: "Skapa ordmoln",
+        description:
+          "Skapa ett ordmoln av text, filtrera bort vanliga ord och se exakt hur ofta varje ord förekommer. Ladda ned bilden som PNG utan att ladda upp din text.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง Word Cloud",
+        description:
+          "เปลี่ยนข้อความเป็นกลุ่มคำแบบ Word Cloud กรองคำที่ใช้บ่อยและดูจำนวนครั้งที่แต่ละคำปรากฏ ดาวน์โหลดภาพ PNG ได้โดยไม่ต้องอัปโหลดข้อความ",
+      },
+      tr: {
+        name: "Kelime Bulutu Oluşturucu",
+        description:
+          "Metinden kelime bulutu oluşturun. Yaygın kelimeleri eleyin, her kelimenin kaç kez geçtiğini görün ve metni sunucuya yüklemeden PNG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo đám mây từ",
+        description:
+          "Dán văn bản để tạo đám mây từ, lọc các từ thông dụng và xem số lần xuất hiện chính xác của từng từ. Tải ảnh PNG mà không cần tải văn bản lên máy chủ.",
+      },
+      "zh-CN": {
+        name: "词云生成器",
+        description:
+          "粘贴文本生成词云图，过滤常用词并查看每个词的准确出现次数。直接在浏览器中下载 PNG 图片，无需上传文本。",
+      },
+      "zh-TW": {
+        name: "文字雲產生器",
+        description:
+          "貼上文字製作文字雲，過濾常用詞並查看每個詞的確切出現次數。不必上傳文字，就能直接在瀏覽器中下載 PNG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "word-document-cleaner",
     category: "document",
     icon: "file-check",

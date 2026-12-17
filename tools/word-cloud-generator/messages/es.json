@@ -1,0 +1,22 @@
+{
+  "text": "Texto",
+  "sample": "Mar olas viento mar playa sol arena olas mar agua isla cielo playa mar azul brisa arena coral olas mar sal espuma playa barco conchas sol mar marea agua horizonte olas azul mar costa playa verano brisa agua arena sol olas viento marea coral cielo barco isla agua playa olas mar",
+  "ignore": "Palabras que se omiten",
+  "common": "a al ante con como de del desde el ella ellas ellos en entre es esa ese esta este fue ha han la las le les lo los me mi o para pero por que se si su sus te tu un una unas unos y yo",
+  "hint": "Edita la lista o déjala en blanco para contar todas las palabras.",
+  "maximum": "Máximo de palabras",
+  "palette": "Colores",
+  "ocean": "Océano",
+  "sunset": "Atardecer",
+  "forest": "Bosque",
+  "cloud": "Nube de palabras",
+  "shown": "Se muestran {shown} de {total} palabras distintas",
+  "counts": "Frecuencia de las palabras",
+  "clear": "Borrar texto",
+  "example": "Probar ejemplo",
+  "empty": "Pega un texto para crear una nube de palabras.",
+  "noWords": "No hay palabras que mostrar. Revisa el texto y la lista de palabras que se omiten.",
+  "limit": "Usa hasta 50 000 caracteres en el texto y 2000 en la lista de palabras que se omiten.",
+  "download": "Descargar PNG",
+  "failed": "No se pudo crear la imagen. Inténtalo de nuevo."
+}

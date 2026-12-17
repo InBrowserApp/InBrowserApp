@@ -1163,6 +1163,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
+  "word-cloud-generator": () => import("@tool/word-cloud-generator/page"),
   "word-document-cleaner": () => import("@tool/word-document-cleaner/page"),
   "word-template-filler": () => import("@tool/word-template-filler/page"),
   "work-hours-calculator": () => import("@tool/work-hours-calculator/page"),

@@ -86390,6 +86390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-cloud-generator",
+    language: "ar",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "de",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "en",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "es",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "fr",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "he",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "hi",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "id",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "it",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "ja",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "ko",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "ms",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "nl",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "no",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "pl",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "pt",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "ru",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "sv",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "th",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "tr",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "vi",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-cloud-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "word-document-cleaner",
     language: "ar",
   },
