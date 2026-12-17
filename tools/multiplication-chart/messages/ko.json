@@ -1,0 +1,10 @@
+{
+  "size": "표 크기",
+  "paper": "용지 크기",
+  "letter": "US Letter",
+  "blank": "답 없이 인쇄",
+  "print": "인쇄 또는 PDF로 저장",
+  "title": "곱셈표",
+  "practice": "곱셈 연습",
+  "hint": "칸을 선택하거나 방향키를 사용해 식을 확인하세요."
+}

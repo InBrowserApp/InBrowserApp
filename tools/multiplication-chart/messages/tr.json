@@ -1,0 +1,10 @@
+{
+  "size": "Tablo boyutu",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "blank": "Cevaplar olmadan yazdır",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Çarpım tablosu",
+  "practice": "Çarpma alıştırması",
+  "hint": "İşlemi görmek için bir hücre seçin veya ok tuşlarını kullanın."
+}

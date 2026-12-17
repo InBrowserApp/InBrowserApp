@@ -1,0 +1,10 @@
+{
+  "size": "Chart size",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "blank": "Print without answers",
+  "print": "Print or save PDF",
+  "title": "Multiplication chart",
+  "practice": "Multiplication practice",
+  "hint": "Select a cell or use the arrow keys to see the equation."
+}

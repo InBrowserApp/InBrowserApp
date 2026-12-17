@@ -53822,6 +53822,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "multiplication-chart",
+    language: "ar",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "de",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "en",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "es",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "fr",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "he",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "hi",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "id",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "it",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "ja",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "ko",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "ms",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "nl",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "no",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "pl",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "pt",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "ru",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "sv",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "th",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "tr",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "vi",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "zh-CN",
+  },
+  {
+    slug: "multiplication-chart",
+    language: "zh-TW",
+  },
+  {
     slug: "multitouch-test",
     language: "ar",
   },

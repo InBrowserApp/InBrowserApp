@@ -2928,6 +2928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
+    category: "math",
+    name: "Jadual Sifir",
+    slug: "multiplication-chart",
+  },
+  {
     category: "device",
     name: "Ujian Skrin Sentuh dan Multisentuh",
     slug: "multitouch-test",

@@ -1,0 +1,10 @@
+{
+  "size": "表格大小",
+  "paper": "纸张大小",
+  "letter": "US Letter",
+  "blank": "打印时不显示答案",
+  "print": "打印或保存为 PDF",
+  "title": "乘法表",
+  "practice": "乘法练习",
+  "hint": "选择单元格或使用方向键查看算式。"
+}

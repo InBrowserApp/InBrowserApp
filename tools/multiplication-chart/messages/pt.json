@@ -1,0 +1,10 @@
+{
+  "size": "Tamanho da tabuada",
+  "paper": "Tamanho do papel",
+  "letter": "US Letter",
+  "blank": "Imprimir sem respostas",
+  "print": "Imprimir ou salvar em PDF",
+  "title": "Tabuada de multiplicação",
+  "practice": "Exercícios de multiplicação",
+  "hint": "Selecione uma célula ou use as setas para ver a operação."
+}

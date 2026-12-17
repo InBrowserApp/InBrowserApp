@@ -1,0 +1,10 @@
+{
+  "size": "Tabellengröße",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "blank": "Ohne Lösungen drucken",
+  "print": "Drucken oder PDF speichern",
+  "title": "Einmaleins-Tabelle",
+  "practice": "Einmaleins üben",
+  "hint": "Wähle eine Zelle oder verwende die Pfeiltasten, um die Gleichung zu sehen."
+}

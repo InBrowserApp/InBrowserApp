@@ -592,6 +592,7 @@
     "@tool/mp4-subtitle-extractor": "workspace:*",
     "@tool/mp4-to-mp3-converter": "workspace:*",
     "@tool/msg-emlx-to-eml-converter": "workspace:*",
+    "@tool/multiplication-chart": "workspace:*",
     "@tool/multitouch-test": "workspace:*",
     "@tool/murmurhash3-x64-128-hash-text-or-file": "workspace:*",
     "@tool/murmurhash3-x86-128-hash-text-or-file": "workspace:*",

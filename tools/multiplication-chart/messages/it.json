@@ -1,0 +1,10 @@
+{
+  "size": "Dimensione della tavola",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "blank": "Stampa senza risposte",
+  "print": "Stampa o salva in PDF",
+  "title": "Tavola pitagorica",
+  "practice": "Esercizi di moltiplicazione",
+  "hint": "Seleziona una cella o usa i tasti freccia per vedere l’operazione."
+}
