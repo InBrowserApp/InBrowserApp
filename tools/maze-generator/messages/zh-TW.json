@@ -1,0 +1,15 @@
+{
+  "size": "網格大小",
+  "small": "小",
+  "medium": "中",
+  "large": "大",
+  "newMaze": "產生新迷宮",
+  "puzzle": "迷宮",
+  "solution": "解答",
+  "paper": "紙張大小",
+  "include": "在第二頁列印解答",
+  "print": "列印或另存為 PDF",
+  "hint": "從左上角出發，找到右下角的出口。",
+  "generated": "已產生第 {number} 個迷宮。",
+  "letter": "美式信紙（US Letter）"
+}

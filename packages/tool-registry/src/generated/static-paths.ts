@@ -48762,6 +48762,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "maze-generator",
+    language: "ar",
+  },
+  {
+    slug: "maze-generator",
+    language: "de",
+  },
+  {
+    slug: "maze-generator",
+    language: "en",
+  },
+  {
+    slug: "maze-generator",
+    language: "es",
+  },
+  {
+    slug: "maze-generator",
+    language: "fr",
+  },
+  {
+    slug: "maze-generator",
+    language: "he",
+  },
+  {
+    slug: "maze-generator",
+    language: "hi",
+  },
+  {
+    slug: "maze-generator",
+    language: "id",
+  },
+  {
+    slug: "maze-generator",
+    language: "it",
+  },
+  {
+    slug: "maze-generator",
+    language: "ja",
+  },
+  {
+    slug: "maze-generator",
+    language: "ko",
+  },
+  {
+    slug: "maze-generator",
+    language: "ms",
+  },
+  {
+    slug: "maze-generator",
+    language: "nl",
+  },
+  {
+    slug: "maze-generator",
+    language: "no",
+  },
+  {
+    slug: "maze-generator",
+    language: "pl",
+  },
+  {
+    slug: "maze-generator",
+    language: "pt",
+  },
+  {
+    slug: "maze-generator",
+    language: "ru",
+  },
+  {
+    slug: "maze-generator",
+    language: "sv",
+  },
+  {
+    slug: "maze-generator",
+    language: "th",
+  },
+  {
+    slug: "maze-generator",
+    language: "tr",
+  },
+  {
+    slug: "maze-generator",
+    language: "vi",
+  },
+  {
+    slug: "maze-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "maze-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "mbox-to-eml-converter",
     language: "ar",
   },

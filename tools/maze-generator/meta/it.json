@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di labirinti",
+  "description": "Crea un labirinto casuale con un’unica soluzione. Scegli le dimensioni della griglia, verifica il percorso e stampa la scheda in formato A4 o US Letter con o senza soluzione."
+}

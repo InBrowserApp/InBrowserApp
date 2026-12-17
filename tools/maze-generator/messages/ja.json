@@ -1,0 +1,15 @@
+{
+  "size": "マス数",
+  "small": "小",
+  "medium": "中",
+  "large": "大",
+  "newMaze": "新しい迷路を作る",
+  "puzzle": "迷路",
+  "solution": "解答",
+  "paper": "用紙サイズ",
+  "include": "2ページ目に解答を印刷",
+  "print": "印刷・PDF保存",
+  "hint": "左上からスタートして、右下の出口を探しましょう。",
+  "generated": "{number}個目の迷路ができました。",
+  "letter": "レター（US Letter）"
+}

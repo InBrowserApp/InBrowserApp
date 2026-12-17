@@ -1,0 +1,15 @@
+{
+  "size": "Størrelse på rutenettet",
+  "small": "Liten",
+  "medium": "Middels",
+  "large": "Stor",
+  "newMaze": "Ny labyrint",
+  "puzzle": "Labyrint",
+  "solution": "Fasit",
+  "paper": "Papirformat",
+  "include": "Skriv ut fasiten på side to",
+  "print": "Skriv ut eller lagre som PDF",
+  "hint": "Start øverst til venstre og finn utgangen nederst til høyre.",
+  "generated": "Labyrint {number} er klar.",
+  "letter": "US Letter"
+}

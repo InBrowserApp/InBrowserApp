@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de labirintos",
+  "description": "Crie um labirinto aleatório com uma única solução. Escolha o tamanho da grade, confira o caminho e imprima a atividade em A4 ou Carta com ou sem gabarito."
+}

@@ -1,0 +1,15 @@
+{
+  "size": "Grid size",
+  "small": "Small",
+  "medium": "Medium",
+  "large": "Large",
+  "newMaze": "New maze",
+  "puzzle": "Maze",
+  "solution": "Solution",
+  "paper": "Paper size",
+  "include": "Print the solution on a second page",
+  "print": "Print or save PDF",
+  "hint": "Start at the top left and find the exit at the bottom right.",
+  "generated": "Maze {number} ready.",
+  "letter": "US Letter"
+}

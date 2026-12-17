@@ -1,0 +1,4 @@
+{
+  "name": "Maze Generator",
+  "description": "Generate a random maze with one solution. Choose a grid size, preview the path and print an A4 or US Letter worksheet with an optional answer key."
+}

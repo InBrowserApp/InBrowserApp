@@ -1,0 +1,15 @@
+{
+  "size": "Kích thước lưới",
+  "small": "Nhỏ",
+  "medium": "Vừa",
+  "large": "Lớn",
+  "newMaze": "Tạo mê cung mới",
+  "puzzle": "Mê cung",
+  "solution": "Lời giải",
+  "paper": "Khổ giấy",
+  "include": "In lời giải ở trang thứ hai",
+  "print": "In hoặc lưu PDF",
+  "hint": "Xuất phát từ góc trên bên trái và tìm lối ra ở góc dưới bên phải.",
+  "generated": "Đã tạo mê cung số {number}.",
+  "letter": "US Letter"
+}
