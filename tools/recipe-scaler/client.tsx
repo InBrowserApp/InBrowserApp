@@ -113,14 +113,13 @@ export default function RecipeScaler({
           <ToolCopyButton
             key={output}
             value={output}
-            disabled={!output}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
             className="h-auto min-h-10 max-w-full whitespace-normal"
           />
         </div>
-        {output && result?.rows ? (
+        {result?.rows?.length ? (
           <>
             <div
               dir="ltr"

@@ -77,3 +77,20 @@ test("updates the list, hides stale quantities and restores the example", () => 
   expect(screen.getByText("300")).toBeTruthy()
   expect(button(m.copy)).toHaveProperty("disabled", false)
 })
+
+test("rejects ambiguous grouping and worded ranges without changing package labels", () => {
+  for (const [line, lang] of [
+    ["1.000 g Mehl", "de"],
+    ["2 o 3 huevos", "es"],
+    ["2 ou 3 pommes", "fr"],
+    ["2 oder 3 Eier", "de"],
+    ["2 至3 瓣蒜", "zh-CN"],
+  ] as const)
+    expect(convert(line, lang)).toEqual({ error: "line", line: 1 })
+  expect(convert("1.000 g flour").rows?.[0]?.amount).toBe("1 1/2")
+  expect(convert("1,000 g Mehl", "de").rows?.[0]?.amount).toBe("1 1/2")
+  expect(convert("1000 g Mehl", "de").rows?.[0]?.amount).toBe("1500")
+  expect(convert("2 tins (400 g each)").rows?.[0]?.ingredient).toBe(
+    "tins (400 g each)"
+  )
+})
