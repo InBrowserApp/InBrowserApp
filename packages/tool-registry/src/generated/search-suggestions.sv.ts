@@ -2928,6 +2928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "finance",
+    name: "Beräkna nettoförmögenhet",
+    slug: "net-worth-calculator",
+  },
+  {
     category: "developer",
     name: "NetCDF Classic-visare",
     slug: "netcdf-classic-viewer",

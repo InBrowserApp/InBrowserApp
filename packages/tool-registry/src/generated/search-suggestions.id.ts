@@ -2928,6 +2928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kekayaan Bersih",
+    slug: "net-worth-calculator",
+  },
+  {
     category: "developer",
     name: "Penampil NetCDF Classic",
     slug: "netcdf-classic-viewer",

@@ -77351,6 +77351,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
   {
+    slug: "net-worth-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "net worth calculator",
+      "personal net worth",
+      "household net worth",
+      "assets and liabilities",
+      "personal balance sheet",
+      "total debt",
+      "negative net worth",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي الثروة",
+        description:
+          "احسب صافي ثروتك أو ثروة أسرتك بطرح الديون من الأصول. أدخل القيم الحالية والأرصدة المتبقية للقروض لعرض الإجماليات دون ربط حساباتك المالية.",
+      },
+      de: {
+        name: "Nettovermögen berechnen",
+        description:
+          "Berechne dein Nettovermögen oder das deines Haushalts. Gib aktuelle Vermögenswerte und Restschulden ein. Dafür brauchst du keine Konten zu verknüpfen.",
+      },
+      en: {
+        name: "Net Worth Calculator",
+        description:
+          "Calculate personal or household net worth by subtracting debts from assets. Enter current values and loan balances to see your totals without linking accounts.",
+      },
+      es: {
+        name: "Calculadora de patrimonio neto",
+        description:
+          "Calcula tu patrimonio neto personal o familiar. Introduce el valor actual de tus activos y el saldo pendiente de tus deudas sin vincular cuentas bancarias.",
+      },
+      fr: {
+        name: "Calculateur de patrimoine net",
+        description:
+          "Calculez votre patrimoine net ou celui de votre foyer. Indiquez la valeur actuelle de vos actifs et vos dettes restantes sans connecter vos comptes bancaires.",
+      },
+      he: {
+        name: "מחשבון שווי נקי",
+        description:
+          "חשבו את השווי הנקי שלכם או של משק הבית על ידי הפחתת החובות מהנכסים. הזינו שווי נוכחי ויתרות הלוואות כדי לראות את הסכומים ללא חיבור לחשבונות פיננסיים.",
+      },
+      hi: {
+        name: "नेट वर्थ कैलकुलेटर",
+        description:
+          "कुल संपत्ति से कुल कर्ज़ घटाकर अपनी या अपने परिवार की नेट वर्थ निकालें। बिना खाते जोड़े संपत्ति की मौजूदा क़ीमत और लोन की बकाया रकम डालकर कुल रकम देखें।",
+      },
+      id: {
+        name: "Kalkulator Kekayaan Bersih",
+        description:
+          "Hitung kekayaan bersih pribadi atau rumah tangga dengan mengurangi total aset sebesar total utang. Masukkan nilai aset saat ini dan sisa pinjaman tanpa menghubungkan rekening.",
+      },
+      it: {
+        name: "Calcolatore del patrimonio netto",
+        description:
+          "Calcola il patrimonio netto personale o familiare. Inserisci il valore attuale dei beni e il saldo dei debiti residui senza collegare i conti bancari.",
+      },
+      ja: {
+        name: "純資産計算ツール",
+        description:
+          "資産合計から負債合計を差し引き、個人や世帯の純資産を計算します。金融口座と連携せずに、資産の時価やローン残高を入力するだけで合計額を確認できます。",
+      },
+      ko: {
+        name: "순자산 계산기",
+        description:
+          "총자산에서 총부채를 빼서 개인이나 가구의 순자산을 계산하세요. 금융 계좌를 연결할 필요 없이 자산의 현재 가치와 대출 잔액을 입력하면 합계를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Bersih",
+        description:
+          "Kira nilai bersih individu atau isi rumah dengan menolak jumlah hutang daripada jumlah aset. Masukkan nilai semasa dan baki pinjaman tanpa memautkan akaun kewangan.",
+      },
+      nl: {
+        name: "Nettovermogen berekenen",
+        description:
+          "Bereken je eigen nettovermogen of dat van je huishouden. Vul de actuele waarde van je bezittingen en je openstaande schulden in zonder rekeningen te koppelen.",
+      },
+      no: {
+        name: "Beregn nettoformue",
+        description:
+          "Beregn nettoformuen din eller husholdningens ved å trekke gjeld fra eiendeler. Oppgi dagens verdier og restgjeld uten å koble til kontoer.",
+      },
+      pl: {
+        name: "Kalkulator wartości netto majątku",
+        description:
+          "Oblicz wartość netto majątku osobistego lub całego gospodarstwa domowego. Podaj aktualną wartość aktywów i zadłużenie bez łączenia kont z kalkulatorem.",
+      },
+      pt: {
+        name: "Calculadora de patrimônio líquido",
+        description:
+          "Calcule seu patrimônio líquido pessoal ou familiar. Informe o valor atual dos bens e o saldo das dívidas sem conectar suas contas bancárias.",
+      },
+      ru: {
+        name: "Калькулятор чистого капитала",
+        description:
+          "Рассчитайте личный или семейный капитал за вычетом долгов. Введите текущую стоимость активов и остатки задолженности. Подключать счета не нужно.",
+      },
+      sv: {
+        name: "Beräkna nettoförmögenhet",
+        description:
+          "Beräkna din egen eller hushållets nettoförmögenhet. Ange tillgångarnas aktuella värde och kvarvarande skulder utan att koppla några konton till kalkylatorn.",
+      },
+      th: {
+        name: "เครื่องคำนวณความมั่งคั่งสุทธิ",
+        description:
+          "คำนวณความมั่งคั่งสุทธิส่วนบุคคลหรือของครัวเรือนโดยหักหนี้สินออกจากสินทรัพย์ กรอกมูลค่าปัจจุบันและยอดหนี้คงเหลือเพื่อดูยอดรวมโดยไม่ต้องเชื่อมต่อบัญชีการเงิน",
+      },
+      tr: {
+        name: "Net Varlık Hesaplama",
+        description:
+          "Kendinizin veya hanenizin net varlığını hesaplayın. Banka hesaplarınızı bağlamadan varlıklarınızın güncel değerini ve kalan borçlarınızı girin.",
+      },
+      vi: {
+        name: "Công cụ tính tài sản ròng",
+        description:
+          "Tính giá trị tài sản ròng của cá nhân hoặc hộ gia đình bằng cách lấy tổng tài sản trừ tổng nợ. Nhập giá trị hiện tại và dư nợ để xem kết quả mà không cần liên kết tài khoản tài chính.",
+      },
+      "zh-CN": {
+        name: "净资产计算器",
+        description:
+          "用总资产减去总负债，计算个人或家庭净资产。输入资产现值和未偿还的债务余额，即可查看汇总结果，无需关联金融账户。",
+      },
+      "zh-TW": {
+        name: "淨資產計算機",
+        description:
+          "用總資產減去總負債，計算個人或家庭的淨資產。輸入資產現值與未清償的債務餘額，即可查看加總結果，無須連結金融帳戶。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "loan-payoff-calculator",
+      "savings-goal-calculator",
+      "mortgage-calculator",
+    ],
+  },
+  {
     slug: "netcdf-classic-viewer",
     category: "developer",
     icon: "database",
@@ -204217,6 +204354,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["unique-identifiers"],
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
+  },
+  "net-worth-calculator": {
+    slug: "net-worth-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "net worth calculator",
+      "personal net worth",
+      "household net worth",
+      "assets and liabilities",
+      "personal balance sheet",
+      "total debt",
+      "negative net worth",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي الثروة",
+        description:
+          "احسب صافي ثروتك أو ثروة أسرتك بطرح الديون من الأصول. أدخل القيم الحالية والأرصدة المتبقية للقروض لعرض الإجماليات دون ربط حساباتك المالية.",
+      },
+      de: {
+        name: "Nettovermögen berechnen",
+        description:
+          "Berechne dein Nettovermögen oder das deines Haushalts. Gib aktuelle Vermögenswerte und Restschulden ein. Dafür brauchst du keine Konten zu verknüpfen.",
+      },
+      en: {
+        name: "Net Worth Calculator",
+        description:
+          "Calculate personal or household net worth by subtracting debts from assets. Enter current values and loan balances to see your totals without linking accounts.",
+      },
+      es: {
+        name: "Calculadora de patrimonio neto",
+        description:
+          "Calcula tu patrimonio neto personal o familiar. Introduce el valor actual de tus activos y el saldo pendiente de tus deudas sin vincular cuentas bancarias.",
+      },
+      fr: {
+        name: "Calculateur de patrimoine net",
+        description:
+          "Calculez votre patrimoine net ou celui de votre foyer. Indiquez la valeur actuelle de vos actifs et vos dettes restantes sans connecter vos comptes bancaires.",
+      },
+      he: {
+        name: "מחשבון שווי נקי",
+        description:
+          "חשבו את השווי הנקי שלכם או של משק הבית על ידי הפחתת החובות מהנכסים. הזינו שווי נוכחי ויתרות הלוואות כדי לראות את הסכומים ללא חיבור לחשבונות פיננסיים.",
+      },
+      hi: {
+        name: "नेट वर्थ कैलकुलेटर",
+        description:
+          "कुल संपत्ति से कुल कर्ज़ घटाकर अपनी या अपने परिवार की नेट वर्थ निकालें। बिना खाते जोड़े संपत्ति की मौजूदा क़ीमत और लोन की बकाया रकम डालकर कुल रकम देखें।",
+      },
+      id: {
+        name: "Kalkulator Kekayaan Bersih",
+        description:
+          "Hitung kekayaan bersih pribadi atau rumah tangga dengan mengurangi total aset sebesar total utang. Masukkan nilai aset saat ini dan sisa pinjaman tanpa menghubungkan rekening.",
+      },
+      it: {
+        name: "Calcolatore del patrimonio netto",
+        description:
+          "Calcola il patrimonio netto personale o familiare. Inserisci il valore attuale dei beni e il saldo dei debiti residui senza collegare i conti bancari.",
+      },
+      ja: {
+        name: "純資産計算ツール",
+        description:
+          "資産合計から負債合計を差し引き、個人や世帯の純資産を計算します。金融口座と連携せずに、資産の時価やローン残高を入力するだけで合計額を確認できます。",
+      },
+      ko: {
+        name: "순자산 계산기",
+        description:
+          "총자산에서 총부채를 빼서 개인이나 가구의 순자산을 계산하세요. 금융 계좌를 연결할 필요 없이 자산의 현재 가치와 대출 잔액을 입력하면 합계를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Bersih",
+        description:
+          "Kira nilai bersih individu atau isi rumah dengan menolak jumlah hutang daripada jumlah aset. Masukkan nilai semasa dan baki pinjaman tanpa memautkan akaun kewangan.",
+      },
+      nl: {
+        name: "Nettovermogen berekenen",
+        description:
+          "Bereken je eigen nettovermogen of dat van je huishouden. Vul de actuele waarde van je bezittingen en je openstaande schulden in zonder rekeningen te koppelen.",
+      },
+      no: {
+        name: "Beregn nettoformue",
+        description:
+          "Beregn nettoformuen din eller husholdningens ved å trekke gjeld fra eiendeler. Oppgi dagens verdier og restgjeld uten å koble til kontoer.",
+      },
+      pl: {
+        name: "Kalkulator wartości netto majątku",
+        description:
+          "Oblicz wartość netto majątku osobistego lub całego gospodarstwa domowego. Podaj aktualną wartość aktywów i zadłużenie bez łączenia kont z kalkulatorem.",
+      },
+      pt: {
+        name: "Calculadora de patrimônio líquido",
+        description:
+          "Calcule seu patrimônio líquido pessoal ou familiar. Informe o valor atual dos bens e o saldo das dívidas sem conectar suas contas bancárias.",
+      },
+      ru: {
+        name: "Калькулятор чистого капитала",
+        description:
+          "Рассчитайте личный или семейный капитал за вычетом долгов. Введите текущую стоимость активов и остатки задолженности. Подключать счета не нужно.",
+      },
+      sv: {
+        name: "Beräkna nettoförmögenhet",
+        description:
+          "Beräkna din egen eller hushållets nettoförmögenhet. Ange tillgångarnas aktuella värde och kvarvarande skulder utan att koppla några konton till kalkylatorn.",
+      },
+      th: {
+        name: "เครื่องคำนวณความมั่งคั่งสุทธิ",
+        description:
+          "คำนวณความมั่งคั่งสุทธิส่วนบุคคลหรือของครัวเรือนโดยหักหนี้สินออกจากสินทรัพย์ กรอกมูลค่าปัจจุบันและยอดหนี้คงเหลือเพื่อดูยอดรวมโดยไม่ต้องเชื่อมต่อบัญชีการเงิน",
+      },
+      tr: {
+        name: "Net Varlık Hesaplama",
+        description:
+          "Kendinizin veya hanenizin net varlığını hesaplayın. Banka hesaplarınızı bağlamadan varlıklarınızın güncel değerini ve kalan borçlarınızı girin.",
+      },
+      vi: {
+        name: "Công cụ tính tài sản ròng",
+        description:
+          "Tính giá trị tài sản ròng của cá nhân hoặc hộ gia đình bằng cách lấy tổng tài sản trừ tổng nợ. Nhập giá trị hiện tại và dư nợ để xem kết quả mà không cần liên kết tài khoản tài chính.",
+      },
+      "zh-CN": {
+        name: "净资产计算器",
+        description:
+          "用总资产减去总负债，计算个人或家庭净资产。输入资产现值和未偿还的债务余额，即可查看汇总结果，无需关联金融账户。",
+      },
+      "zh-TW": {
+        name: "淨資產計算機",
+        description:
+          "用總資產減去總負債，計算個人或家庭的淨資產。輸入資產現值與未清償的債務餘額，即可查看加總結果，無須連結金融帳戶。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "loan-payoff-calculator",
+      "savings-goal-calculator",
+      "mortgage-calculator",
+    ],
   },
   "netcdf-classic-viewer": {
     slug: "netcdf-classic-viewer",
