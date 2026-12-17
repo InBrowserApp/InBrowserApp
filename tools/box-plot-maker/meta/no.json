@@ -1,0 +1,4 @@
+{
+  "name": "Lag boksplott",
+  "description": "Lim inn tall og lag et boksplott med median, kvartiler, kvartilbredde og uteliggere. Kopier nøkkeltallene eller last ned diagrammet som SVG."
+}

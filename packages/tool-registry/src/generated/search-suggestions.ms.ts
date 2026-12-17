@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "borehole-log-generator",
   },
   {
+    category: "math",
+    name: "Penjana Plot Kotak",
+    slug: "box-plot-maker",
+  },
+  {
     category: "audio",
     name: "Pengesan BPM",
     slug: "bpm-detector",

@@ -12205,6 +12205,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "box-plot-maker",
+    category: "math",
+    secondaryCategories: ["science", "diagram"],
+    icon: "chart-candlestick",
+    tags: [
+      "box plot maker",
+      "box and whisker plot",
+      "boxplot generator",
+      "five number summary",
+      "quartiles",
+      "outliers",
+      "interquartile range",
+      "IQR",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم مخطط الصندوق وطرفيه",
+        description:
+          "ألصق الأرقام لرسم مخطط الصندوق وطرفيه وحساب الوسيط والربيعات والمدى الربيعي وتحديد القيم المتطرفة. انسخ الملخص الخماسي أو نزّل الرسم بصيغة SVG.",
+      },
+      de: {
+        name: "Boxplot erstellen",
+        description:
+          "Erstelle aus Zahlen einen Boxplot mit Median, Quartilen, Interquartilsabstand und Ausreißern. Kopiere die Kennzahlen oder lade das Diagramm als SVG herunter.",
+      },
+      en: {
+        name: "Box Plot Maker",
+        description:
+          "Paste numbers to make a box-and-whisker plot. Find the median, quartiles, IQR and outliers, copy the five-number summary or download the chart as SVG.",
+      },
+      es: {
+        name: "Generador de diagramas de caja y bigotes",
+        description:
+          "Pega tus datos para calcular la mediana, los cuartiles y el rango intercuartílico. Identifica valores atípicos, copia el resumen o descarga el gráfico en SVG.",
+      },
+      fr: {
+        name: "Générateur de boîtes à moustaches",
+        description:
+          "Collez vos données pour calculer la médiane, les quartiles et l’écart interquartile. Repérez les valeurs atypiques, copiez les résultats ou téléchargez le graphique en SVG.",
+      },
+      he: {
+        name: "מחולל תרשים קופסה ושפם",
+        description:
+          "הדביקו מספרים כדי ליצור תרשים קופסה ושפם, לחשב חציון, רבעונים וטווח בין־רבעוני ולזהות ערכים חריגים. העתיקו את סיכום חמשת המספרים או הורידו קובץ SVG.",
+      },
+      hi: {
+        name: "बॉक्स प्लॉट मेकर",
+        description:
+          "संख्याएँ पेस्ट करके बॉक्स प्लॉट बनाएँ। माध्यिका, चतुर्थक, IQR और बाहरी मान देखें। पाँच संख्याओं का सार कॉपी करें या चार्ट SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Box Plot",
+        description:
+          "Tempel angka untuk membuat diagram kotak garis. Lihat median, kuartil, IQR, dan pencilan. Salin ringkasan lima angka atau unduh diagram dalam format SVG.",
+      },
+      it: {
+        name: "Generatore di box plot",
+        description:
+          "Incolla i dati per creare un diagramma a scatola e baffi. Calcola mediana, quartili e scarto interquartile, individua i valori anomali e scarica il grafico in SVG.",
+      },
+      ja: {
+        name: "箱ひげ図作成ツール",
+        description:
+          "数値を貼り付けて箱ひげ図を作成し、中央値、四分位数、四分位範囲、外れ値を確認できます。五数要約を含む統計量のコピーや、SVG 形式での保存にも対応しています。",
+      },
+      ko: {
+        name: "상자 수염 그림 만들기",
+        description:
+          "숫자를 붙여 넣어 상자 수염 그림을 만들고 중앙값, 사분위수, 사분위 범위, 이상치를 확인하세요. 다섯 수치 요약을 복사하거나 그래프를 SVG로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Plot Kotak",
+        description:
+          "Tampal nombor untuk menghasilkan plot kotak dan misai. Lihat median, kuartil, IQR dan nilai terpencil. Salin ringkasan lima nombor atau muat turun carta SVG.",
+      },
+      nl: {
+        name: "Boxplot maken",
+        description:
+          "Plak getallen om een boxplot te maken met mediaan, kwartielen, interkwartielafstand en uitschieters. Kopieer de kengetallen of download de grafiek als SVG.",
+      },
+      no: {
+        name: "Lag boksplott",
+        description:
+          "Lim inn tall og lag et boksplott med median, kvartiler, kvartilbredde og uteliggere. Kopier nøkkeltallene eller last ned diagrammet som SVG.",
+      },
+      pl: {
+        name: "Generator wykresów pudełkowych",
+        description:
+          "Wklej liczby, aby utworzyć wykres pudełkowy. Sprawdź medianę, kwartyle, rozstęp międzykwartylowy i wartości odstające. Skopiuj statystyki lub pobierz plik SVG.",
+      },
+      pt: {
+        name: "Gerador de boxplot",
+        description:
+          "Cole os dados para criar um diagrama de caixa. Calcule a mediana, os quartis e a amplitude interquartil, identifique valores atípicos e baixe o gráfico em SVG.",
+      },
+      ru: {
+        name: "Построение диаграммы «ящик с усами»",
+        description:
+          "Вставьте числа, чтобы построить диаграмму размаха. Найдите медиану, квартили, межквартильный размах и выбросы. Скопируйте показатели или скачайте график в SVG.",
+      },
+      sv: {
+        name: "Skapa lådagram",
+        description:
+          "Klistra in tal och skapa ett lådagram med median, kvartiler, kvartilavstånd och utliggare. Kopiera de statistiska måtten eller ladda ner diagrammet som SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพกล่อง",
+        description:
+          "วางชุดตัวเลขเพื่อสร้างแผนภาพกล่อง ดูมัธยฐาน ควอร์ไทล์ พิสัยระหว่างควอร์ไทล์ และค่านอกเกณฑ์ คัดลอกค่าสรุปห้าจำนวนหรือดาวน์โหลดกราฟเป็นไฟล์ SVG",
+      },
+      tr: {
+        name: "Kutu Grafiği Oluşturucu",
+        description:
+          "Verilerinizi yapıştırarak kutu grafiği oluşturun. Medyanı, çeyrekleri ve çeyrekler açıklığını hesaplayın, aykırı değerleri görün ve grafiği SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ hộp",
+        description:
+          "Dán dãy số để vẽ biểu đồ hộp, xem trung vị, các tứ phân vị, khoảng tứ phân vị và giá trị ngoại lệ. Sao chép bộ năm số tóm tắt hoặc tải biểu đồ dạng SVG.",
+      },
+      "zh-CN": {
+        name: "在线箱线图生成器",
+        description:
+          "粘贴一组数字即可绘制箱线图，查看中位数、四分位数、四分位距和离群值。可复制五数概括等统计结果，或将图表下载为 SVG。",
+      },
+      "zh-TW": {
+        name: "盒鬚圖產生器",
+        description:
+          "貼上數據即可繪製盒鬚圖，查看中位數、四分位數、四分位距及離群值。可複製包含五數摘要的統計結果，或下載 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "bpm-detector",
     category: "audio",
     secondaryCategories: ["music"],

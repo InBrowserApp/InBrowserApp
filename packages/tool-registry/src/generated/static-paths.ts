@@ -8650,6 +8650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "box-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "box-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "bpm-detector",
     language: "ar",
   },
