@@ -7,6 +7,7 @@ import {
 } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import * as chartExport from "@workspace/ui/lib/chart-export"
 import Maker from "./client"
 import { compare } from "./core/venn"
 import m from "./messages/en.json"
@@ -75,5 +76,31 @@ test("keeps hidden set C and excludes list members from XML exports", async () =
   click(m.png)
   await waitFor(() =>
     expect(screen.getByRole("alert").textContent).toBe(m.failed)
+  )
+})
+
+test("resets only active lists and downloads a PNG of large counts", async () => {
+  const png = new Blob(["image"])
+  vi.spyOn(chartExport, "chartPng").mockResolvedValue(png)
+  render(<Maker messages={m} lang="en" />)
+  const third = screen.getByRole("checkbox")
+  const setC = m.items.replace("{set}", "C")
+  fireEvent.change(screen.getByLabelText(setC), { target: { value: "keep" } })
+  fireEvent.click(third)
+  for (const name of [m.clear, m.example]) {
+    fireEvent.click(screen.getByRole("button", { name }))
+    fireEvent.click(third)
+    expect(screen.getByDisplayValue("keep")).toBeTruthy()
+    fireEvent.click(third)
+  }
+  fireEvent.change(screen.getByLabelText(m.items.replace("{set}", "A")), {
+    target: {
+      value: Array.from({ length: 1000 }, (_, i) => "id" + i).join("\n"),
+    },
+  })
+  expect(screen.getByText("1000")).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: m.png }))
+  await waitFor(() =>
+    expect(downloadBlob).toHaveBeenCalledWith(png, "venn-diagram.png")
   )
 })

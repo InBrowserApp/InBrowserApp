@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useId } from "react"
+import { useMemo, useState, useEffect, useRef, useId } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -31,9 +31,9 @@ export default function VennDiagramMaker({
   const svg = useRef<SVGSVGElement>(null)
   const first = useRef<HTMLTextAreaElement>(null)
   const id = useId()
-  const lists = third ? data : data.slice(0, 2)
+  const lists = useMemo(() => (third ? data : data.slice(0, 2)), [data, third])
   const empty = lists.every((list) => !list.name && !list.items)
-  const { regions, total, error } = compare(lists)
+  const { regions, total, error } = useMemo(() => compare(lists), [lists])
   const counts = regions
     ?.slice(1)
     .map((region) => region.length.toLocaleString(lang, { useGrouping: false }))
@@ -79,7 +79,10 @@ export default function VennDiagramMaker({
             size="sm"
             onClick={() => {
               setData(
-                empty ? example : data.map(() => ({ name: "", items: "" }))
+                data.map((list, i) => {
+                  if (i >= lists.length) return list
+                  return empty ? example[i]! : { name: "", items: "" }
+                })
               )
               setSelected(third ? 7 : 3)
               setStatus(undefined)
@@ -199,7 +202,7 @@ export default function VennDiagramMaker({
                   ))}
                 </select>
                 <ToolCopyButton
-                  key={selected}
+                  key={items}
                   value={items}
                   copyLabel={m.copy}
                   copiedLabel={m.copied}
