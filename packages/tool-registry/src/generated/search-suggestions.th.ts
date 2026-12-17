@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-video-sync-test",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณสินเชื่อรถยนต์",
+    slug: "auto-loan-calculator",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมแปลง AZW3 เป็น PDF",
     slug: "azw3-to-pdf-converter",

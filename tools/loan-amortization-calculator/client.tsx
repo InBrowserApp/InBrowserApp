@@ -13,8 +13,8 @@ import {
   MAX_MONTHS,
   MIN_AMOUNT,
   repaymentMethods,
-} from "./core/amortization"
-import type { LoanMethod } from "./core/amortization"
+} from "@workspace/loan-amortization"
+import type { LoanMethod } from "@workspace/loan-amortization"
 import type englishMessages from "./messages/en.json"
 import { PaymentSchedule } from "./payment-schedule"
 

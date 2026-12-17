@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-video-sync-test",
   },
   {
+    category: "finance",
+    name: "Autokredit-Rechner",
+    slug: "auto-loan-calculator",
+  },
+  {
     category: "ebook",
     name: "AZW3-zu-PDF-Konverter",
     slug: "azw3-to-pdf-converter",

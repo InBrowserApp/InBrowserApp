@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-video-sync-test",
   },
   {
+    category: "finance",
+    name: "자동차 대출 계산기",
+    slug: "auto-loan-calculator",
+  },
+  {
     category: "ebook",
     name: "AZW3 PDF 변환기",
     slug: "azw3-to-pdf-converter",

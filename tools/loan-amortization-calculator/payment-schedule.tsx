@@ -5,7 +5,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { ChevronLeft, ChevronRight, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 
-import type { Payment } from "./core/amortization"
+import type { Payment } from "@workspace/loan-amortization"
 import type englishMessages from "./messages/en.json"
 
 const pageSize = 12
