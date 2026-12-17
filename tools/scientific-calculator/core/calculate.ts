@@ -166,7 +166,12 @@ function parse(text: string, degrees: boolean, answer?: Decimal) {
 export function calculate(input: string, degrees: boolean, answer?: Decimal) {
   try {
     const value = parse(input, degrees, answer)
-    return { value, display: value.toSignificantDigits(15).toString() } as const
+    // Keep a rounded result reusable even at the upper input boundary.
+    const rounded = value.toSD(15)
+    const display = (
+      rounded.e > 307 ? value.toSD(15, D.ROUND_DOWN) : rounded
+    ).toString()
+    return { value, display } as const
   } catch (err) {
     return {
       error: typeof err === "string" ? (err as Failure) : ("range" as const),

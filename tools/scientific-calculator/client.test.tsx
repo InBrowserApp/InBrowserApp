@@ -48,6 +48,14 @@ test("keeps guard digits for exact special angles and tiny nonzero results", () 
   expect(calculate("sin(1e-45)", false).display).toBe("1e-45")
 })
 
+test("keeps both signs of the largest displayed magnitudes reusable", () => {
+  for (const sign of ["", "-"]) {
+    const shown = calculate(sign + "1e307*9.9999999999999999", true).display!
+    expect(shown).toBe(sign + "9.99999999999999e+307")
+    expect(calculate(shown, true).display).toBe(shown)
+  }
+})
+
 test("rejects undefined, incomplete and excessive expressions", () => {
   const errors = {
     syntax: [
