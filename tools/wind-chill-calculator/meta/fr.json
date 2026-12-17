@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de refroidissement éolien",
+  "description": "Estimez le froid ressenti selon la température de l’air et la vitesse du vent, en °C ou °F et en km/h, mph, m/s ou nœuds."
+}

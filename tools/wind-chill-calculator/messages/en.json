@@ -1,0 +1,18 @@
+{
+  "readings": "Weather conditions",
+  "air": "Air temperature",
+  "speed": "Wind speed",
+  "unit": "Temperature unit",
+  "windUnit": "Wind speed unit",
+  "result": "Wind chill",
+  "spread": "Colder than the air by",
+  "note": "Wind speeds up heat loss from exposed skin. The air temperature stays the same.",
+  "empty": "Enter the air temperature and wind speed.",
+  "temperatureError": "Enter a temperature from −40 to 10 °C (−40 to 50 °F).",
+  "speedError": "Enter a wind speed in the range {range}.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

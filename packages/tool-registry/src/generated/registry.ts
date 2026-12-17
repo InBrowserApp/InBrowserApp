@@ -126463,6 +126463,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
   },
   {
+    slug: "wind-chill-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "wind chill calculator",
+      "windchill",
+      "feels like temperature",
+      "apparent temperature",
+      "wind speed",
+      "cold weather",
+      "NWS",
+      "Celsius",
+      "Fahrenheit",
+      "knots",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة برودة الرياح",
+        description:
+          "قدّر مدى الشعور بالبرد من درجة حرارة الهواء وسرعة الرياح. احسب برودة الرياح بوحدة °C أو °F باستخدام km/h أو mph أو m/s أو العقد.",
+      },
+      de: {
+        name: "Windchill-Rechner",
+        description:
+          "Schätze, wie kalt es sich bei Lufttemperatur und Windgeschwindigkeit anfühlt. Berechne den Windchill in °C oder °F mit km/h, mph, m/s oder Knoten.",
+      },
+      en: {
+        name: "Wind Chill Calculator",
+        description:
+          "Estimate how cold it feels from air temperature and wind speed. Calculate wind chill in °C or °F using km/h, mph, m/s or knots.",
+      },
+      es: {
+        name: "Calculadora de sensación térmica por viento",
+        description:
+          "Calcula la sensación de frío a partir de la temperatura del aire y la velocidad del viento en °C o °F, con km/h, mph, m/s o nudos.",
+      },
+      fr: {
+        name: "Calculateur de refroidissement éolien",
+        description:
+          "Estimez le froid ressenti selon la température de l’air et la vitesse du vent, en °C ou °F et en km/h, mph, m/s ou nœuds.",
+      },
+      he: {
+        name: "מחשבון עומס קור מרוח",
+        description:
+          "העריכו כמה קר מרגיש לפי טמפרטורת האוויר ומהירות הרוח. חשבו עומס קור ב-°C או °F באמצעות km/h, mph, m/s או קשרים.",
+      },
+      hi: {
+        name: "विंड चिल कैलकुलेटर",
+        description:
+          "हवा के तापमान और गति से ठंड का एहसास जानें। km/h, mph, m/s या नॉट में हवा की गति लेकर विंड चिल °C या °F में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Wind Chill",
+        description:
+          "Perkirakan sensasi dingin dari suhu udara dan kecepatan angin. Hitung wind chill dalam °C atau °F dengan km/h, mph, m/s, atau knot.",
+      },
+      it: {
+        name: "Calcolatore della temperatura percepita dal vento",
+        description:
+          "Stima il freddo percepito in base alla temperatura dell’aria e alla velocità del vento, in °C o °F e in km/h, mph, m/s o nodi.",
+      },
+      ja: {
+        name: "風冷指数計算機",
+        description:
+          "気温と風速から風による寒さを推定します。風速を km/h、mph、m/s またはノットで入力し、°C または °F で風冷指数を計算します。",
+      },
+      ko: {
+        name: "바람 냉각 지수 계산기",
+        description:
+          "기온과 풍속으로 바람에 의한 추위를 추정합니다. km/h, mph, m/s 또는 노트를 사용해 °C나 °F로 바람 냉각 지수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kesejukan Angin",
+        description:
+          "Anggarkan rasa sejuk berdasarkan suhu udara dan kelajuan angin. Kira kesejukan angin dalam °C atau °F menggunakan km/h, mph, m/s atau knot.",
+      },
+      nl: {
+        name: "Gevoelstemperatuur door wind berekenen",
+        description:
+          "Schat hoe koud het voelt bij een bepaalde luchttemperatuur en windsnelheid. Bereken de gevoelstemperatuur in °C of °F met km/u, mph, m/s of knopen.",
+      },
+      no: {
+        name: "Beregn vindavkjøling",
+        description:
+          "Se hvor kaldt det føles ut fra lufttemperatur og vindhastighet. Få resultatet i °C eller °F med km/t, mph, m/s eller knop.",
+      },
+      pl: {
+        name: "Kalkulator temperatury odczuwalnej przez wiatr",
+        description:
+          "Oszacuj odczuwalny chłód na podstawie temperatury powietrza i prędkości wiatru. Oblicz temperaturę w °C lub °F, używając km/h, mph, m/s lub węzłów.",
+      },
+      pt: {
+        name: "Calculadora de sensação térmica pelo vento",
+        description:
+          "Estime a sensação de frio a partir da temperatura do ar e da velocidade do vento, em °C ou °F e em km/h, mph, m/s ou nós.",
+      },
+      ru: {
+        name: "Калькулятор ветро-холодового индекса",
+        description:
+          "Оцените ощущаемый холод по температуре воздуха и скорости ветра. Рассчитайте индекс в °C или °F, используя км/ч, mph, м/с или узлы.",
+      },
+      sv: {
+        name: "Beräkna vindavkylning",
+        description:
+          "Se hur kallt det känns utifrån lufttemperatur och vindhastighet. Få resultatet i °C eller °F med km/h, mph, m/s eller knop.",
+      },
+      th: {
+        name: "เครื่องคำนวณอุณหภูมิจากลมหนาว",
+        description:
+          "ประมาณความหนาวที่รู้สึกจากอุณหภูมิอากาศและความเร็วลม คำนวณเป็น °C หรือ °F โดยใช้ km/h, mph, m/s หรือ knots",
+      },
+      tr: {
+        name: "Rüzgâr Soğuğu Hesaplayıcı",
+        description:
+          "Hava sıcaklığı ve rüzgâr hızından hissedilen soğuğu hesaplayın. °C veya °F ile km/sa, mph, m/s veya knot kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính độ lạnh do gió",
+        description:
+          "Ước tính cảm giác lạnh từ nhiệt độ không khí và tốc độ gió. Tính độ lạnh do gió theo °C hoặc °F với km/h, mph, m/s hoặc hải lý/giờ.",
+      },
+      "zh-CN": {
+        name: "风寒指数计算器",
+        description:
+          "根据气温和风速估算体感寒冷程度。使用 km/h、mph、m/s 或节，以 °C 或 °F 计算风寒指数。",
+      },
+      "zh-TW": {
+        name: "風寒指數計算機",
+        description:
+          "根據氣溫和風速估算體感寒冷程度。使用 km/h、mph、m/s 或節，以 °C 或 °F 計算風寒指數。",
+      },
+    },
+    relatedTools: ["dew-point-calculator", "unit-converter"],
+  },
+  {
     slug: "wkt-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],
@@ -256803,6 +256938,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["whirlpool-hash"],
     relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
+  },
+  "wind-chill-calculator": {
+    slug: "wind-chill-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "wind chill calculator",
+      "windchill",
+      "feels like temperature",
+      "apparent temperature",
+      "wind speed",
+      "cold weather",
+      "NWS",
+      "Celsius",
+      "Fahrenheit",
+      "knots",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة برودة الرياح",
+        description:
+          "قدّر مدى الشعور بالبرد من درجة حرارة الهواء وسرعة الرياح. احسب برودة الرياح بوحدة °C أو °F باستخدام km/h أو mph أو m/s أو العقد.",
+      },
+      de: {
+        name: "Windchill-Rechner",
+        description:
+          "Schätze, wie kalt es sich bei Lufttemperatur und Windgeschwindigkeit anfühlt. Berechne den Windchill in °C oder °F mit km/h, mph, m/s oder Knoten.",
+      },
+      en: {
+        name: "Wind Chill Calculator",
+        description:
+          "Estimate how cold it feels from air temperature and wind speed. Calculate wind chill in °C or °F using km/h, mph, m/s or knots.",
+      },
+      es: {
+        name: "Calculadora de sensación térmica por viento",
+        description:
+          "Calcula la sensación de frío a partir de la temperatura del aire y la velocidad del viento en °C o °F, con km/h, mph, m/s o nudos.",
+      },
+      fr: {
+        name: "Calculateur de refroidissement éolien",
+        description:
+          "Estimez le froid ressenti selon la température de l’air et la vitesse du vent, en °C ou °F et en km/h, mph, m/s ou nœuds.",
+      },
+      he: {
+        name: "מחשבון עומס קור מרוח",
+        description:
+          "העריכו כמה קר מרגיש לפי טמפרטורת האוויר ומהירות הרוח. חשבו עומס קור ב-°C או °F באמצעות km/h, mph, m/s או קשרים.",
+      },
+      hi: {
+        name: "विंड चिल कैलकुलेटर",
+        description:
+          "हवा के तापमान और गति से ठंड का एहसास जानें। km/h, mph, m/s या नॉट में हवा की गति लेकर विंड चिल °C या °F में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Wind Chill",
+        description:
+          "Perkirakan sensasi dingin dari suhu udara dan kecepatan angin. Hitung wind chill dalam °C atau °F dengan km/h, mph, m/s, atau knot.",
+      },
+      it: {
+        name: "Calcolatore della temperatura percepita dal vento",
+        description:
+          "Stima il freddo percepito in base alla temperatura dell’aria e alla velocità del vento, in °C o °F e in km/h, mph, m/s o nodi.",
+      },
+      ja: {
+        name: "風冷指数計算機",
+        description:
+          "気温と風速から風による寒さを推定します。風速を km/h、mph、m/s またはノットで入力し、°C または °F で風冷指数を計算します。",
+      },
+      ko: {
+        name: "바람 냉각 지수 계산기",
+        description:
+          "기온과 풍속으로 바람에 의한 추위를 추정합니다. km/h, mph, m/s 또는 노트를 사용해 °C나 °F로 바람 냉각 지수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kesejukan Angin",
+        description:
+          "Anggarkan rasa sejuk berdasarkan suhu udara dan kelajuan angin. Kira kesejukan angin dalam °C atau °F menggunakan km/h, mph, m/s atau knot.",
+      },
+      nl: {
+        name: "Gevoelstemperatuur door wind berekenen",
+        description:
+          "Schat hoe koud het voelt bij een bepaalde luchttemperatuur en windsnelheid. Bereken de gevoelstemperatuur in °C of °F met km/u, mph, m/s of knopen.",
+      },
+      no: {
+        name: "Beregn vindavkjøling",
+        description:
+          "Se hvor kaldt det føles ut fra lufttemperatur og vindhastighet. Få resultatet i °C eller °F med km/t, mph, m/s eller knop.",
+      },
+      pl: {
+        name: "Kalkulator temperatury odczuwalnej przez wiatr",
+        description:
+          "Oszacuj odczuwalny chłód na podstawie temperatury powietrza i prędkości wiatru. Oblicz temperaturę w °C lub °F, używając km/h, mph, m/s lub węzłów.",
+      },
+      pt: {
+        name: "Calculadora de sensação térmica pelo vento",
+        description:
+          "Estime a sensação de frio a partir da temperatura do ar e da velocidade do vento, em °C ou °F e em km/h, mph, m/s ou nós.",
+      },
+      ru: {
+        name: "Калькулятор ветро-холодового индекса",
+        description:
+          "Оцените ощущаемый холод по температуре воздуха и скорости ветра. Рассчитайте индекс в °C или °F, используя км/ч, mph, м/с или узлы.",
+      },
+      sv: {
+        name: "Beräkna vindavkylning",
+        description:
+          "Se hur kallt det känns utifrån lufttemperatur och vindhastighet. Få resultatet i °C eller °F med km/h, mph, m/s eller knop.",
+      },
+      th: {
+        name: "เครื่องคำนวณอุณหภูมิจากลมหนาว",
+        description:
+          "ประมาณความหนาวที่รู้สึกจากอุณหภูมิอากาศและความเร็วลม คำนวณเป็น °C หรือ °F โดยใช้ km/h, mph, m/s หรือ knots",
+      },
+      tr: {
+        name: "Rüzgâr Soğuğu Hesaplayıcı",
+        description:
+          "Hava sıcaklığı ve rüzgâr hızından hissedilen soğuğu hesaplayın. °C veya °F ile km/sa, mph, m/s veya knot kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính độ lạnh do gió",
+        description:
+          "Ước tính cảm giác lạnh từ nhiệt độ không khí và tốc độ gió. Tính độ lạnh do gió theo °C hoặc °F với km/h, mph, m/s hoặc hải lý/giờ.",
+      },
+      "zh-CN": {
+        name: "风寒指数计算器",
+        description:
+          "根据气温和风速估算体感寒冷程度。使用 km/h、mph、m/s 或节，以 °C 或 °F 计算风寒指数。",
+      },
+      "zh-TW": {
+        name: "風寒指數計算機",
+        description:
+          "根據氣溫和風速估算體感寒冷程度。使用 km/h、mph、m/s 或節，以 °C 或 °F 計算風寒指數。",
+      },
+    },
+    relatedTools: ["dew-point-calculator", "unit-converter"],
   },
   "wkt-geojson-converter": {
     slug: "wkt-geojson-converter",

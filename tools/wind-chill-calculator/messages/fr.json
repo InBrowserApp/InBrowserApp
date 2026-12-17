@@ -1,0 +1,18 @@
+{
+  "readings": "Conditions météorologiques",
+  "air": "Température de l’air",
+  "speed": "Vitesse du vent",
+  "unit": "Unité de température",
+  "windUnit": "Unité de vitesse du vent",
+  "result": "Refroidissement éolien",
+  "spread": "Écart avec la température de l’air",
+  "note": "Le vent accélère la perte de chaleur de la peau exposée. La température de l’air reste inchangée.",
+  "empty": "Saisissez la température de l’air et la vitesse du vent.",
+  "temperatureError": "Saisissez une température de −40 à 10 °C (−40 à 50 °F).",
+  "speedError": "Saisissez une vitesse équivalente à {range}.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

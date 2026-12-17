@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della temperatura percepita dal vento",
+  "description": "Stima il freddo percepito in base alla temperatura dell’aria e alla velocità del vento, in °C o °F e in km/h, mph, m/s o nodi."
+}

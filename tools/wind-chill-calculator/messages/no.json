@@ -1,0 +1,18 @@
+{
+  "readings": "Værforhold",
+  "air": "Lufttemperatur",
+  "speed": "Vindhastighet",
+  "unit": "Temperaturenhet",
+  "windUnit": "Enhet for vindhastighet",
+  "result": "Vindavkjøling",
+  "spread": "Kaldere enn lufta med",
+  "note": "Vind øker varmetapet fra bar hud. Lufttemperaturen er uendret.",
+  "empty": "Oppgi lufttemperatur og vindhastighet.",
+  "temperatureError": "Oppgi en temperatur fra −40 til 10 °C (−40 til 50 °F).",
+  "speedError": "Oppgi en vindhastighet tilsvarende {range}.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

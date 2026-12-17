@@ -1,0 +1,18 @@
+{
+  "readings": "Condições meteorológicas",
+  "air": "Temperatura do ar",
+  "speed": "Velocidade do vento",
+  "unit": "Unidade de temperatura",
+  "windUnit": "Unidade de velocidade do vento",
+  "result": "Sensação térmica pelo vento",
+  "spread": "Diferença em relação ao ar",
+  "note": "O vento acelera a perda de calor da pele exposta. A temperatura do ar permanece igual.",
+  "empty": "Informe a temperatura do ar e a velocidade do vento.",
+  "temperatureError": "Informe uma temperatura de −40 a 10 °C (−40 a 50 °F).",
+  "speedError": "Informe uma velocidade equivalente a {range}.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

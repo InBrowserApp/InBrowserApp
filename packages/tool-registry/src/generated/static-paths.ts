@@ -87770,6 +87770,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wind-chill-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "de",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "en",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "es",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "he",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "id",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "it",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "no",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "th",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wind-chill-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wkt-geojson-converter",
     language: "ar",
   },

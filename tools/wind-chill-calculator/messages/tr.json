@@ -1,0 +1,18 @@
+{
+  "readings": "Hava koşulları",
+  "air": "Hava sıcaklığı",
+  "speed": "Rüzgâr hızı",
+  "unit": "Sıcaklık birimi",
+  "windUnit": "Rüzgâr hızı birimi",
+  "result": "Rüzgâr soğuğu",
+  "spread": "Hava sıcaklığından farkı",
+  "note": "Rüzgâr, açıkta kalan derinin ısı kaybını hızlandırır. Hava sıcaklığı değişmez.",
+  "empty": "Hava sıcaklığını ve rüzgâr hızını girin.",
+  "temperatureError": "−40 ile 10 °C (−40 ile 50 °F) arasında sıcaklık girin.",
+  "speedError": "{range} karşılığı bir rüzgâr hızı girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}
