@@ -2928,6 +2928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณความมั่งคั่งสุทธิ",
+    slug: "net-worth-calculator",
+  },
+  {
     category: "developer",
     name: "ตัวดู NetCDF Classic",
     slug: "netcdf-classic-viewer",

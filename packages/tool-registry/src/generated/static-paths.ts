@@ -53822,6 +53822,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "net-worth-calculator",
+    language: "ar",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "de",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "en",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "es",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "fr",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "he",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "hi",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "id",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "it",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "ja",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "ko",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "ms",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "nl",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "no",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "pl",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "pt",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "ru",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "sv",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "th",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "tr",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "vi",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "net-worth-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "netcdf-classic-viewer",
     language: "ar",
   },

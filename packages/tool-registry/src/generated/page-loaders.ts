@@ -725,6 +725,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "musicxml-viewer": () => import("@tool/musicxml-viewer/page"),
   "my-ip-address": () => import("@tool/my-ip-address/page"),
   "nanoid-generator": () => import("@tool/nanoid-generator/page"),
+  "net-worth-calculator": () => import("@tool/net-worth-calculator/page"),
   "netcdf-classic-viewer": () => import("@tool/netcdf-classic-viewer/page"),
   "nfo-viewer": () => import("@tool/nfo-viewer/page"),
   "nft-metadata-batch-checker": () =>

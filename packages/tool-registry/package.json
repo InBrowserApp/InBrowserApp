@@ -592,6 +592,7 @@
     "@tool/musicxml-viewer": "workspace:*",
     "@tool/my-ip-address": "workspace:*",
     "@tool/nanoid-generator": "workspace:*",
+    "@tool/net-worth-calculator": "workspace:*",
     "@tool/netcdf-classic-viewer": "workspace:*",
     "@tool/nfo-viewer": "workspace:*",
     "@tool/nft-metadata-batch-checker": "workspace:*",

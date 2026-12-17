@@ -2928,6 +2928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "finance",
+    name: "Calculadora de patrimônio líquido",
+    slug: "net-worth-calculator",
+  },
+  {
     category: "developer",
     name: "Visualizador NetCDF Classic",
     slug: "netcdf-classic-viewer",
