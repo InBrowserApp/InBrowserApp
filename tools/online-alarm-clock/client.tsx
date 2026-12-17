@@ -7,6 +7,12 @@ import { useTone } from "./use-tone"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const options = Array.from({ length: 60 }, (_, i) => (
+  <option key={i} value={i}>
+    {format(i)}
+  </option>
+))
+
 export default function OnlineAlarmClock({
   lang,
   messages: m,
@@ -18,10 +24,20 @@ export default function OnlineAlarmClock({
   const [hour, setHour] = useState(7)
   const [minute, setMinute] = useState(0)
   const [label, setLabel] = useState("")
-  const [alarm, setAlarm] = useState<number | null>(null)
+  const [alarm, setAlarm] = useState<{ at: number; ringing: boolean } | null>(
+    null
+  )
   const { play, silence, blocked } = useTone()
+  const refresh = useEffectEvent(() => {
+    const time = Date.now()
+    setNow(time)
+    if (alarm && !alarm.ringing && time >= alarm.at) {
+      setAlarm({ ...alarm, ringing: true })
+      play(60)
+    }
+  })
   useEffect(() => {
-    const tick = () => setNow(Date.now())
+    const tick = () => refresh()
     const initial = new Date(Date.now() + 10 * minuteMs)
     setHour(initial.getHours())
     setMinute(initial.getMinutes())
@@ -33,18 +49,12 @@ export default function OnlineAlarmClock({
       document.removeEventListener("visibilitychange", tick)
     }
   }, [])
-  const ringing = alarm !== null && now !== null && now >= alarm
-  const ring = useEffectEvent(() => {
-    play(60)
-    return silence
-  })
+  const ringing = alarm?.ringing
   useEffect(() => {
     if (!ringing) return
     const title = document.title
     document.title = m.ring + " · " + title
-    const stopTone = ring()
     return () => {
-      stopTone()
       document.title = title
     }
   }, [ringing, m.ring])
@@ -52,30 +62,28 @@ export default function OnlineAlarmClock({
     const start = Date.now()
     play(0)
     setNow(start)
-    setAlarm(snooze ? start + 5 * minuteMs : nextAlarm(start, hour, minute))
+    setAlarm({
+      at: snooze ? start + 5 * minuteMs : nextAlarm(start, hour, minute),
+      ringing: false,
+    })
   }
   const current = now === null ? null : new Date(now)
   const minuteStart =
     now === null ? null : Math.floor(now / minuteMs) * minuteMs
-  const target = useMemo(
-    () =>
-      alarm ??
-      (minuteStart === null ? null : nextAlarm(minuteStart, hour, minute)),
-    [minuteStart, hour, minute, alarm]
-  )
-  const targetText =
-    target === null
-      ? "—"
-      : new Date(target).toLocaleString(lang, {
-          weekday: "short",
-          month: "short",
-          day: "numeric",
-          hour: "2-digit",
-          minute: "2-digit",
-          second: "2-digit",
-          hourCycle: "h23",
-          timeZoneName: "short",
-        })
+  const targetText = useMemo(() => {
+    if (minuteStart === null) return "—"
+    const target = alarm?.at ?? nextAlarm(minuteStart, hour, minute)
+    return new Date(target).toLocaleString(lang, {
+      weekday: "short",
+      month: "short",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hourCycle: "h23",
+      timeZoneName: "short",
+    })
+  }, [minuteStart, hour, minute, alarm, lang])
   function select(key: "hour" | "minute") {
     const hours = key === "hour"
     return (
@@ -89,11 +97,7 @@ export default function OnlineAlarmClock({
             (hours ? setHour : setMinute)(Number(e.target.value))
           }
         >
-          {Array.from({ length: hours ? 24 : 60 }, (_, i) => (
-            <option key={i} value={i}>
-              {format(i)}
-            </option>
-          ))}
+          {hours ? options.slice(0, 24) : options}
         </select>
       </label>
     )
@@ -179,7 +183,7 @@ export default function OnlineAlarmClock({
                     aria-label={m.left}
                     className="text-[16cqw] leading-none font-semibold tabular-nums"
                   >
-                    {remaining(alarm - now!)}
+                    {remaining(alarm.at - now!)}
                   </div>
                 </div>
               </>
