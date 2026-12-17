@@ -15,6 +15,7 @@
   "previous": "Grille précédente",
   "next": "Grille suivante",
   "shuffle": "Mélanger les cases",
+  "shuffled": "Cases mélangées.",
   "print": "Imprimer ou enregistrer en PDF",
   "needed": "Saisissez au moins {min} éléments différents. Nombre actuel : {count}.",
   "tooLong": "Limitez la ligne {line} à 16 caractères.",

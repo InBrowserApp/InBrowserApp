@@ -15,6 +15,7 @@
   "previous": "Previous card",
   "next": "Next card",
   "shuffle": "Shuffle cards",
+  "shuffled": "Cards shuffled",
   "print": "Print or save PDF",
   "needed": "Enter at least {min} different items. You have {count}.",
   "tooLong": "Shorten line {line} to 16 characters or fewer.",

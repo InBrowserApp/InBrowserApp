@@ -15,6 +15,7 @@
   "previous": "Poprzednia karta",
   "next": "Następna karta",
   "shuffle": "Wymieszaj pola",
+  "shuffled": "Pola zostały wymieszane",
   "print": "Drukuj lub zapisz jako PDF",
   "needed": "Wpisz co najmniej {min} różnych haseł. Obecna liczba haseł to {count}.",
   "tooLong": "Skróć wiersz {line} do maksymalnie 16 znaków.",

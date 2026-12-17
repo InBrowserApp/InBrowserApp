@@ -15,6 +15,7 @@
   "previous": "Vorherige Karte",
   "next": "Nächste Karte",
   "shuffle": "Karten neu mischen",
+  "shuffled": "Karten neu gemischt",
   "print": "Drucken oder als PDF speichern",
   "needed": "Gib mindestens {min} verschiedene Einträge ein. Bisher sind es {count}.",
   "tooLong": "Kürze Zeile {line} auf höchstens 16 Zeichen.",

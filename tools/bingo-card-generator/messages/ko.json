@@ -15,6 +15,7 @@
   "previous": "이전 빙고판",
   "next": "다음 빙고판",
   "shuffle": "다시 섞기",
+  "shuffled": "빙고판을 다시 섞었습니다",
   "print": "인쇄 또는 PDF로 저장",
   "needed": "서로 다른 항목을 {min}개 이상 입력하세요. 현재 {count}개입니다.",
   "tooLong": "{line}번째 줄을 16자 이내로 줄이세요.",

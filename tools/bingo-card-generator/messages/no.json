@@ -15,6 +15,7 @@
   "previous": "Forrige brett",
   "next": "Neste brett",
   "shuffle": "Bland rutene",
+  "shuffled": "Rutene er blandet",
   "print": "Skriv ut eller lagre som PDF",
   "needed": "Skriv inn minst {min} ulike oppføringer. Du har {count} nå.",
   "tooLong": "Kort ned linje {line} til maks 16 tegn.",

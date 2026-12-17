@@ -64,6 +64,7 @@ test("keeps preview and print pages in sync through title, count and paper edits
   expect(grid()).toBe(second)
   click(m.previous)
   click(m.shuffle)
+  expect(screen.getByRole("status").textContent).toBe(m.shuffled)
   change(screen.getByLabelText(m.count), "1")
   expect(pages()).toHaveLength(1)
   expect(screen.getByRole("button", { name: m.next })).toHaveProperty(

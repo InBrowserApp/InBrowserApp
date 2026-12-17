@@ -15,6 +15,7 @@
   "previous": "Kartu sebelumnya",
   "next": "Kartu berikutnya",
   "shuffle": "Acak isi kartu",
+  "shuffled": "Isi kartu sudah diacak",
   "print": "Cetak atau simpan sebagai PDF",
   "needed": "Masukkan setidaknya {min} entri berbeda. Saat ini ada {count}.",
   "tooLong": "Persingkat baris {line} menjadi maksimal 16 karakter.",

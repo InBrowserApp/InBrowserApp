@@ -15,6 +15,7 @@
   "previous": "上一張",
   "next": "下一張",
   "shuffle": "重新洗牌",
+  "shuffled": "賓果卡已重新洗牌",
   "print": "列印或另存為 PDF",
   "needed": "至少需要 {min} 個不同的項目，目前有 {count} 個。",
   "tooLong": "請將第 {line} 行縮短至 16 個字元以內。",

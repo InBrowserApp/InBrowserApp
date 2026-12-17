@@ -7,7 +7,7 @@
   font-size: clamp(0.8rem, 2.6vw, 1rem);
 }
 .bingo-grid td {
-  border: 1px solid var(--border);
+  border: 1px solid var(--muted-foreground);
   text-align: center;
   vertical-align: middle;
   height: 5.5rem;
@@ -52,7 +52,7 @@
     page: bingo-a4;
     color: #111;
     background: white;
-    --border: #222;
+    --muted-foreground: #222;
     --muted: white;
     text-align: center;
     overflow-wrap: anywhere;

@@ -15,6 +15,7 @@
   "previous": "Önceki kart",
   "next": "Sonraki kart",
   "shuffle": "Kartları karıştır",
+  "shuffled": "Kartlar karıştırıldı.",
   "print": "Yazdır veya PDF olarak kaydet",
   "needed": "En az {min} farklı öğe girin. Şu anda {count} öğe var.",
   "tooLong": "{line}. satırı en fazla 16 karakter olacak şekilde kısaltın.",

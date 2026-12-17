@@ -15,6 +15,7 @@
   "previous": "Vorige kaart",
   "next": "Volgende kaart",
   "shuffle": "Kaarten schudden",
+  "shuffled": "Kaarten geschud",
   "print": "Afdrukken of opslaan als pdf",
   "needed": "Vul minstens {min} verschillende items in. Je hebt er nu {count}.",
   "tooLong": "Kort regel {line} in tot maximaal 16 tekens.",

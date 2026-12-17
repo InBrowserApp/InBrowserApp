@@ -15,6 +15,7 @@
   "previous": "Thẻ trước",
   "next": "Thẻ tiếp theo",
   "shuffle": "Xáo trộn lại",
+  "shuffled": "Đã xáo trộn các thẻ",
   "print": "In hoặc lưu PDF",
   "needed": "Nhập ít nhất {min} mục khác nhau. Hiện có {count} mục.",
   "tooLong": "Rút gọn dòng {line} còn tối đa 16 ký tự.",

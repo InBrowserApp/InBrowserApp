@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef, useId } from "react"
+import { memo, useEffect, useState, useRef, useId } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -18,7 +18,13 @@ export type Messages = typeof english
 
 const selectClass =
   "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
-function Grid({ card, freeLabel }: { card: Card; freeLabel: string }) {
+const Grid = memo(function Grid({
+  card,
+  freeLabel,
+}: {
+  card: Card
+  freeLabel: string
+}) {
   const size = Math.sqrt(card.length)
   return (
     <table className="bingo-grid">
@@ -41,7 +47,7 @@ function Grid({ card, freeLabel }: { card: Card; freeLabel: string }) {
       </tbody>
     </table>
   )
-}
+})
 type Settings = {
   items: string[]
   needed: number
@@ -63,6 +69,7 @@ function Preview({
   m,
 }: Settings) {
   const [cards, setCards] = useState(() => makeCards(items, needed, free))
+  const [shuffles, setShuffles] = useState(0)
   const [page, setPage] = useState(0)
   const index = Math.min(page, count - 1)
   const progress = (i: number) =>
@@ -106,6 +113,7 @@ function Preview({
           variant="outline"
           onClick={() => {
             setCards(makeCards(items, needed, free))
+            setShuffles((n) => n + 1)
             setPage(0)
           }}
         >
@@ -119,6 +127,9 @@ function Preview({
           <Printer />
           {m.print}
         </Button>
+      </div>
+      <div role="status" className="sr-only">
+        {shuffles > 0 && <span key={shuffles}>{m.shuffled}</span>}
       </div>
       <p className="text-center text-sm text-muted-foreground">{m.note}</p>
       {createPortal(
@@ -166,7 +177,7 @@ export default function BingoCardGenerator({
               .replace("{min}", needed.toLocaleString(lang))
               .replace("{count}", items.length.toLocaleString(lang))
           : ""
-  const blank = !text.trim()
+  const blank = !parsed.error && items.length === 0
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
       <fieldset
