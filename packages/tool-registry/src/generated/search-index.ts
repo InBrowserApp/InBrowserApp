@@ -62130,6 +62130,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "kinetic-energy-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "kinetic energy calculator",
+      "kinetic energy formula",
+      "joules",
+      "mass",
+      "speed",
+      "velocity",
+      "linear momentum",
+      "classical mechanics",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الطاقة الحركية",
+        description:
+          "احسب الطاقة الحركية من الكتلة والسرعة أو أوجد الكتلة أو السرعة. اجمع بين الوحدات المترية والأمريكية واعرف مقدار الزخم وانسخ الحساب.",
+      },
+      de: {
+        name: "Rechner für kinetische Energie",
+        description:
+          "Berechne kinetische Energie, Masse oder Geschwindigkeit. Kombiniere metrische und US-Einheiten, lies den Impulsbetrag ab und kopiere die Berechnung.",
+      },
+      en: {
+        name: "Kinetic Energy Calculator",
+        description:
+          "Calculate kinetic energy from mass and speed, or solve for mass or speed. Mix metric and US units, see momentum and copy the calculation.",
+      },
+      es: {
+        name: "Calculadora de energía cinética",
+        description:
+          "Calcula la energía cinética a partir de la masa y la velocidad o despeja una de ellas. Combina unidades métricas y estadounidenses, consulta el momento lineal y copia el cálculo.",
+      },
+      fr: {
+        name: "Calculateur d’énergie cinétique",
+        description:
+          "Calculez l’énergie cinétique, la masse ou la vitesse. Combinez unités métriques et américaines, consultez la quantité de mouvement et copiez le calcul.",
+      },
+      he: {
+        name: "מחשבון אנרגיה קינטית",
+        description:
+          "חשבו אנרגיה קינטית לפי מסה ומהירות או מצאו את המסה או המהירות. שלבו יחידות מטריות ואמריקאיות, בדקו את גודל התנע והעתיקו את החישוב.",
+      },
+      hi: {
+        name: "गतिज ऊर्जा कैलकुलेटर",
+        description:
+          "द्रव्यमान और चाल से गतिज ऊर्जा निकालें या द्रव्यमान या चाल की गणना करें। मीट्रिक और अमेरिकी इकाइयाँ साथ इस्तेमाल करें, संवेग का परिमाण देखें और गणना कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Energi Kinetik",
+        description:
+          "Hitung energi kinetik dari massa dan kelajuan, atau cari massa atau kelajuan. Gabungkan satuan metrik dan AS, lihat besar momentum, lalu salin perhitungan.",
+      },
+      it: {
+        name: "Calcolatore di energia cinetica",
+        description:
+          "Calcola l’energia cinetica dalla massa e dalla velocità oppure ricava la massa o la velocità. Combina unità metriche e statunitensi, verifica la quantità di moto e copia il calcolo.",
+      },
+      ja: {
+        name: "運動エネルギー計算ツール",
+        description:
+          "質量と速さから運動エネルギーを計算し、質量や速さも逆算できます。メートル法と米国慣用単位を組み合わせて使え、運動量の大きさを確認したり計算内容をコピーしたりできます。",
+      },
+      ko: {
+        name: "운동 에너지 계산기",
+        description:
+          "질량과 속력으로 운동 에너지를 구하거나 질량과 속력을 역산하세요. 미터법과 미국식 단위를 함께 쓰고 운동량의 크기를 확인하거나 계산 내용을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tenaga Kinetik",
+        description:
+          "Kira tenaga kinetik daripada jisim dan kelajuan atau cari jisim atau kelajuan. Gabungkan unit metrik dan AS, lihat magnitud momentum dan salin pengiraan.",
+      },
+      nl: {
+        name: "Kinetische energie berekenen",
+        description:
+          "Bereken kinetische energie, massa of snelheid. Combineer metrische en Amerikaanse eenheden, bekijk de grootte van de impuls en kopieer de berekening.",
+      },
+      no: {
+        name: "Kalkulator for kinetisk energi",
+        description:
+          "Beregn kinetisk energi, masse eller fart. Kombiner metriske og amerikanske enheter, se størrelsen på bevegelsesmengden og kopier beregningen.",
+      },
+      pl: {
+        name: "Kalkulator energii kinetycznej",
+        description:
+          "Oblicz energię kinetyczną, masę lub prędkość. Łącz jednostki metryczne i amerykańskie, sprawdź wartość pędu i skopiuj obliczenia.",
+      },
+      pt: {
+        name: "Calculadora de energia cinética",
+        description:
+          "Calcule a energia cinética com a massa e a velocidade ou determine uma delas. Combine unidades métricas e dos EUA, confira a quantidade de movimento e copie o cálculo.",
+      },
+      ru: {
+        name: "Калькулятор кинетической энергии",
+        description:
+          "Рассчитайте кинетическую энергию, массу или скорость. Сочетайте метрические и американские единицы, узнайте модуль импульса и скопируйте расчёт.",
+      },
+      sv: {
+        name: "Beräkna kinetisk energi",
+        description:
+          "Beräkna rörelseenergi, massa eller fart. Kombinera metriska och amerikanska enheter, se rörelsemängdens storlek och kopiera beräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณพลังงานจลน์",
+        description:
+          "คำนวณพลังงานจลน์จากมวลและอัตราเร็ว หรือคำนวณย้อนหามวลหรืออัตราเร็ว ใช้หน่วยเมตริกร่วมกับหน่วยสหรัฐฯ ดูขนาดของโมเมนตัมและคัดลอกการคำนวณได้",
+      },
+      tr: {
+        name: "Kinetik Enerji Hesaplama",
+        description:
+          "Kütle ve süratten kinetik enerjiyi ya da diğer iki değerden kütleyi veya sürati hesaplayın. Metrik ve ABD birimlerini birlikte kullanın, momentumun büyüklüğünü görün ve hesabı kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính động năng",
+        description:
+          "Tính động năng từ khối lượng và tốc độ hoặc tính ngược lại để tìm khối lượng hay tốc độ. Có thể kết hợp hệ mét với đơn vị đo của Mỹ, xem độ lớn động lượng và sao chép phép tính.",
+      },
+      "zh-CN": {
+        name: "动能计算器",
+        description:
+          "根据质量和速率计算动能，也可反推质量或速率。支持公制和美制单位混用，可查看动量大小并复制计算内容。",
+      },
+      "zh-TW": {
+        name: "動能計算機",
+        description:
+          "依質量和速率計算動能，也可反推質量或速率。支援公制與美制單位混用，可查看動量大小並複製計算內容。",
+      },
+    },
+  },
+  {
     slug: "kml-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],

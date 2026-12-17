@@ -2408,6 +2408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kicad-viewer",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณพลังงานจลน์",
+    slug: "kinetic-energy-calculator",
+  },
+  {
     category: "geo",
     name: "เครื่องมือแปลง KML ↔ GeoJSON",
     slug: "kml-geojson-converter",

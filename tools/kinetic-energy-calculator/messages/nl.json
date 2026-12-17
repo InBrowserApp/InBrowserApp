@@ -1,0 +1,17 @@
+{
+  "solve": "Berekenen",
+  "energy": "Kinetische energie",
+  "mass": "Massa",
+  "speed": "Snelheid",
+  "momentum": "Grootte van de impuls",
+  "unit": "Eenheid voor {field}",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "empty": "Vul beide bekende waarden in.",
+  "invalid": "Gebruik getallen vanaf 0 zonder scheidingstekens voor duizendtallen (maximaal 20 tekens). De massa moet groter zijn dan 0.",
+  "positive": "Om de massa te berekenen moeten de energie en de snelheid allebei groter zijn dan 0.",
+  "limit": "Deze calculator gebruikt de klassieke mechanica en werkt alleen voor snelheden onder 10% van de lichtsnelheid.",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

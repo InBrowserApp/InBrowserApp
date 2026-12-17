@@ -1,0 +1,17 @@
+{
+  "solve": "Calcular",
+  "energy": "Energia cinética",
+  "mass": "Massa",
+  "speed": "Velocidade",
+  "momentum": "Módulo da quantidade de movimento",
+  "unit": "Unidade de {field}",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "empty": "Insira os dois valores conhecidos.",
+  "invalid": "Use números decimais não negativos sem separadores de milhar (até 20 caracteres). A massa deve ser maior que zero.",
+  "positive": "Para calcular a massa, insira valores de energia e velocidade maiores que zero.",
+  "limit": "Esta calculadora de mecânica clássica aceita apenas velocidades inferiores a 10% da velocidade da luz.",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

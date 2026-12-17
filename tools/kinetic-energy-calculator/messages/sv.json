@@ -1,0 +1,17 @@
+{
+  "solve": "Beräkna",
+  "energy": "Kinetisk energi",
+  "mass": "Massa",
+  "speed": "Fart",
+  "momentum": "Rörelsemängdens storlek",
+  "unit": "Enhet för {field}",
+  "clear": "Rensa",
+  "example": "Läs in exempel",
+  "empty": "Ange båda de kända värdena.",
+  "invalid": "Ange tal från 0 och uppåt utan tusentalsavgränsare (högst 20 tecken). Massan måste vara större än 0.",
+  "positive": "För att beräkna massan måste både energin och farten vara större än 0.",
+  "limit": "Kalkylatorn bygger på klassisk mekanik och gäller bara för farter under 10 % av ljusets hastighet.",
+  "copy": "Kopiera beräkningen",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

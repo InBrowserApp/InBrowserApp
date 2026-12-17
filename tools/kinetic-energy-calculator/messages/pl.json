@@ -1,0 +1,17 @@
+{
+  "solve": "Oblicz",
+  "energy": "Energia kinetyczna",
+  "mass": "Masa",
+  "speed": "Prędkość",
+  "momentum": "Wartość pędu",
+  "unit": "Jednostka ({field})",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "empty": "Podaj obie znane wartości.",
+  "invalid": "Wpisz liczby nieujemne bez separatorów tysięcy (do 20 znaków). Masa musi być dodatnia.",
+  "positive": "Aby obliczyć masę, podaj energię i prędkość większe od zera.",
+  "limit": "Kalkulator opiera się na mechanice klasycznej i uwzględnia tylko prędkości poniżej 10% prędkości światła.",
+  "copy": "Kopiuj obliczenia",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

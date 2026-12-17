@@ -1,0 +1,17 @@
+{
+  "solve": "Calculer",
+  "energy": "Énergie cinétique",
+  "mass": "Masse",
+  "speed": "Vitesse",
+  "momentum": "Norme de la quantité de mouvement",
+  "unit": "Unité du champ « {field} »",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "empty": "Saisissez les deux valeurs connues.",
+  "invalid": "Saisissez des nombres décimaux positifs ou nuls sans séparateur de milliers (20 caractères maximum). La masse doit être strictement positive.",
+  "positive": "Pour calculer la masse, saisissez une énergie et une vitesse strictement positives.",
+  "limit": "Ce calculateur de mécanique classique accepte uniquement les vitesses inférieures à 10 % de la vitesse de la lumière.",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

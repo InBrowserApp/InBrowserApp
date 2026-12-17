@@ -44254,6 +44254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kinetic-energy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "de",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "en",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "es",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "he",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "id",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "it",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "no",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "th",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "kinetic-energy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "kml-geojson-converter",
     language: "ar",
   },

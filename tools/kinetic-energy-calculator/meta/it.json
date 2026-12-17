@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di energia cinetica",
+  "description": "Calcola l’energia cinetica dalla massa e dalla velocità oppure ricava la massa o la velocità. Combina unità metriche e statunitensi, verifica la quantità di moto e copia il calcolo."
+}

@@ -1,0 +1,17 @@
+{
+  "solve": "Berechnen",
+  "energy": "Kinetische Energie",
+  "mass": "Masse",
+  "speed": "Geschwindigkeit",
+  "momentum": "Betrag des Impulses",
+  "unit": "Einheit für {field}",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "empty": "Gib beide bekannten Werte ein.",
+  "invalid": "Gib Zahlen ab 0 ohne Tausendertrennzeichen ein (maximal 20 Zeichen). Die Masse muss größer als 0 sein.",
+  "positive": "Um die Masse zu berechnen, müssen Energie und Geschwindigkeit beide größer als 0 sein.",
+  "limit": "Dieser Rechner für klassische Mechanik berücksichtigt nur Geschwindigkeiten unter 10 % der Lichtgeschwindigkeit.",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
