@@ -1,3 +1,4 @@
+import { colorLuminance, luminanceContrast } from "@workspace/color-contrast"
 import {
   canvasBlob,
   loadStillPhotoSource,
@@ -43,8 +44,6 @@ function paintMark(
   const size = Math.min(width, height) / 35
   const dx = to.x - from.x,
     dy = to.y - from.y
-  ctx.lineJoin = "round"
-  ctx.lineCap = "round"
   ctx.beginPath()
   if (tool === "arrow" || tool === "box") {
     if (tool === "box") {
@@ -82,9 +81,15 @@ function paintMark(
   ctx.strokeStyle = "white"
   ctx.stroke()
   const rgb = parseInt(color.slice(1), 16)
-  const light =
-    (rgb >> 16) * 0.299 + ((rgb >> 8) & 255) * 0.587 + (rgb & 255) * 0.114
-  ctx.fillStyle = light > 150 ? "black" : "white"
+  const light = colorLuminance({
+    r: rgb >> 16,
+    g: (rgb >> 8) & 255,
+    b: rgb & 255,
+  })
+  ctx.fillStyle =
+    luminanceContrast(light, 0) > luminanceContrast(light, 1)
+      ? "black"
+      : "white"
   ctx.fillText(label, x + w / 2, y + h / 2, w - size * 0.4)
 }
 
@@ -96,6 +101,10 @@ export function draw(
 ) {
   const ctx = canvas.getContext("2d")
   if (!ctx) throw new Error("Canvas unavailable")
+  // The detached export canvas does not inherit the page direction.
+  ctx.direction = document.documentElement.dir === "rtl" ? "rtl" : "ltr"
+  ctx.lineJoin = "round"
+  ctx.lineCap = "round"
   ctx.setTransform(
     canvas.width / source.width,
     0,

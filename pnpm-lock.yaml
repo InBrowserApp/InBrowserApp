@@ -16670,6 +16670,9 @@ importers:
 
   tools/image-annotator:
     dependencies:
+      '@workspace/color-contrast':
+        specifier: workspace:*
+        version: link:../../packages/lib/color-contrast
       '@workspace/raster-image':
         specifier: workspace:*
         version: link:../../packages/lib/raster-image

@@ -57,6 +57,7 @@ beforeEach(() => {
   } as unknown as CanvasRenderingContext2D)
 })
 afterEach(() => {
+  document.documentElement.dir = ""
   cleanup()
   vi.restoreAllMocks()
   vi.unstubAllGlobals()
@@ -123,6 +124,7 @@ test("places numbered marks and text, undoes, redoes, and exports", async () => 
   setup()()
   const area = await screen.findByRole("img", { name: m.canvas })
   addStep()
+  fireEvent.keyDown(area, { key: "Enter", repeat: true })
   addStep()
   expect(text).toHaveBeenLastCalledWith("2", 300, 200, expect.any(Number))
   fireEvent.click(screen.getByText(m.undo))
@@ -130,8 +132,9 @@ test("places numbered marks and text, undoes, redoes, and exports", async () => 
   fireEvent.click(screen.getByText(m.redo))
   expect(text).toHaveBeenLastCalledWith("2", 300, 200, expect.any(Number))
   fireEvent.click(screen.getByText(m.text))
+  document.documentElement.dir = "rtl"
   fireEvent.change(screen.getByLabelText(m.color), {
-    target: { value: "#ffffff" },
+    target: { value: "#00ff00" },
   })
   fireEvent.keyDown(area, { key: "Enter" })
   fireEvent.change(screen.getByLabelText(m.label), {
@@ -139,6 +142,10 @@ test("places numbered marks and text, undoes, redoes, and exports", async () => 
   })
   fireEvent.keyDown(area, { key: "ArrowRight", shiftKey: true })
   fireEvent.keyDown(area, { key: "Enter" })
+  expect((area as HTMLCanvasElement).getContext("2d")).toMatchObject({
+    fillStyle: "black",
+    direction: "rtl",
+  })
   expect(text).toHaveBeenLastCalledWith("Test", 310, 200, expect.any(Number))
   fireEvent.click(screen.getByText(m.download))
   await waitFor(() =>

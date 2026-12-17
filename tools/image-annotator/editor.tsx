@@ -240,7 +240,7 @@ export default function Editor({
               if (draft) setDraft({ mark: { ...draft.mark, to: next } })
             } else if (e.key === "Escape") {
               setDraft(undefined)
-            } else if (e.key === "Enter" && !needsLabel) {
+            } else if (e.key === "Enter" && !e.repeat && !needsLabel) {
               e.preventDefault()
               if (draft) commit(draft.mark)
               else if (line) setDraft({ mark: create(pos) })
@@ -253,7 +253,7 @@ export default function Editor({
         <span dir="ltr" className="text-sm text-muted-foreground">
           {width} × {height} px
         </span>
-        <Button disabled={!marks.length} onClick={save}>
+        <Button disabled={!marks.length || !!draft} onClick={save}>
           <Download />
           {saving ? m.saving : m.download}
         </Button>
