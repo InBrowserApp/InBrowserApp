@@ -45,6 +45,7 @@ it("assigns leftover cents in entry order and settles partial balances", () => {
   expect(settle([8, 8]).transfers).toEqual([])
 })
 it("keeps names literal and isolates mixed-direction text", () => {
+  expect(participant("J  Lee\u200b", "A")).toBe("J Lee")
   expect(participant(" \u202eJose\u0301 ", "A")).toBe("José")
   expect(instruction(m.transfer, "{to}", "$&", "1")).toBe(
     "\u2068{to}\u2069 pays \u2068$&\u2069 \u20681\u2069"
@@ -71,8 +72,16 @@ it("updates and copies transfers and hides stale results while editing", async (
   expect(screen.queryByRole("list")).toBeNull()
   change(6, " Alex ")
   screen.getByText(m.duplicate)
-  change(6, "")
   change(7, "-5")
+  screen.getByRole("textbox", {
+    name: "Person 4 · Name",
+    description: m.duplicate,
+  })
+  screen.getByRole("textbox", {
+    name: "Person 4 · Amount paid",
+    description: m.amountError,
+  })
+  change(6, "")
   screen.getByText(m.amountError)
   change(7, "0")
   screen.getByText("Person 4")

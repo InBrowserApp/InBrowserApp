@@ -3,7 +3,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 export function cents(raw: string, lang: string) {
   const text = raw.trim()
   if (!text) return null
-  if (text.length > 32 || /[eE]/.test(text)) return "invalid"
+  if (text.length > 32) return "invalid"
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (
     parsed.kind !== "valid" ||
@@ -46,7 +46,8 @@ export function settle(paid: number[]) {
 export function participant(name: string, fallback: string) {
   return (
     name
-      .replace(/\p{Bidi_Control}/gu, "")
+      .replace(/[\p{Bidi_Control}\u200B\u2060\uFEFF]/gu, "")
+      .replace(/\s+/g, " ")
       .trim()
       .normalize() || fallback
   )

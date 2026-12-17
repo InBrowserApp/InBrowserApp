@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react"
+import { useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -19,7 +19,6 @@ export default function GroupExpenseCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const grid = useRef<HTMLDivElement>(null)
   const example = [
     { name: m.first, paid: "120" },
     { name: m.second, paid: "45" },
@@ -35,11 +34,9 @@ export default function GroupExpenseCalculator({
     (name) => names.indexOf(name) !== names.lastIndexOf(name)
   )
   const amounts = people.map((p) => cents(p.paid, lang))
-  const error = duplicates.includes(true)
-    ? m.duplicate
-    : amounts.includes("invalid")
-      ? m.amountError
-      : null
+  const duplicate = duplicates.includes(true)
+  const invalid = amounts.includes("invalid")
+  const error = duplicate || invalid
   const result =
     !error && amounts.every((n) => typeof n === "number")
       ? settle(amounts)
@@ -66,7 +63,7 @@ export default function GroupExpenseCalculator({
   }
   function focus(index: number) {
     requestAnimationFrame(() =>
-      grid.current?.querySelectorAll("input")[index * 2]?.focus()
+      document.getElementById(id + "-name-" + index)?.focus()
     )
   }
   return (
@@ -87,10 +84,7 @@ export default function GroupExpenseCalculator({
             {empty ? m.example : m.clear}
           </Button>
         </div>
-        <div
-          ref={grid}
-          className="grid min-w-0 grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] items-center gap-2"
-        >
+        <div className="grid min-w-0 grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] items-center gap-2">
           <span className="text-sm font-medium">{m.name}</span>
           <span className="text-sm font-medium">{m.paid}</span>
           <span />
@@ -98,11 +92,13 @@ export default function GroupExpenseCalculator({
             <div key={i} className="contents">
               <Input
                 dir="auto"
+                id={id + "-name-" + i}
+                maxLength={100}
                 autoComplete="off"
                 aria-label={labels[i] + " · " + m.name}
                 placeholder={labels[i]}
                 aria-invalid={duplicates[i]}
-                aria-describedby={id}
+                aria-describedby={duplicates[i] ? id + "-duplicate" : undefined}
                 className="h-11 min-w-0 px-2 md:text-base"
                 value={p.name}
                 onChange={(e) => change(i, "name", e.target.value)}
@@ -113,7 +109,9 @@ export default function GroupExpenseCalculator({
                 inputMode="decimal"
                 aria-label={labels[i] + " · " + m.paid}
                 aria-invalid={amounts[i] === "invalid"}
-                aria-describedby={id}
+                aria-describedby={
+                  amounts[i] === "invalid" ? id + "-amount" : id
+                }
                 className="h-11 min-w-0 px-2 tabular-nums md:text-base"
                 value={p.paid}
                 onChange={(e) => change(i, "paid", e.target.value)}
@@ -149,15 +147,15 @@ export default function GroupExpenseCalculator({
           <Plus />
           {m.add}
         </Button>
-        <p
-          id={id}
-          role={error ? "alert" : undefined}
-          className={
-            error ? "text-sm text-destructive" : "text-sm text-muted-foreground"
-          }
-        >
-          {error ?? m.hint}
+        <p id={id} className="text-sm text-muted-foreground">
+          {m.hint}
         </p>
+        {error && (
+          <div role="alert" className="grid gap-1 text-sm text-destructive">
+            {duplicate && <p id={id + "-duplicate"}>{m.duplicate}</p>}
+            {invalid && <p id={id + "-amount"}>{m.amountError}</p>}
+          </div>
+        )}
       </div>
       <section className="grid min-w-0 gap-3 rounded-xl border bg-muted/40 p-4 sm:p-5">
         <div className="flex min-h-10 items-center justify-between gap-2">
