@@ -1823,6 +1823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "highwayhash-hash-text-or-file",
   },
   {
+    category: "math",
+    name: "Penjana Histogram",
+    slug: "histogram-maker",
+  },
+  {
     category: "crypto",
     name: "Penjana HMAC",
     slug: "hmac-generator",

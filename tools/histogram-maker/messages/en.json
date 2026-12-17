@@ -1,0 +1,23 @@
+{
+  "data": "Dataset",
+  "hint": "Separate numbers with spaces, semicolons or line breaks. Omit thousands separators.",
+  "example": "Load example",
+  "clear": "Clear",
+  "plot": "Histogram",
+  "download": "Download SVG",
+  "copy": "Copy table",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "empty": "Enter at least two values to draw the histogram.",
+  "invalid": "Check value {position}. Use a number with up to 12 digits before the decimal separator and 6 after it.",
+  "limit": "Use up to 10,000 values and 200,000 characters.",
+  "bins": "Number of bins",
+  "auto": "Auto",
+  "constant": "All values are equal, so the chart shows one bar.",
+  "table": "Frequency table",
+  "interval": "Interval",
+  "frequency": "Frequency",
+  "share": "Percentage",
+  "total": "Total",
+  "rule": "Each interval includes its lower bound. Only the last includes its upper bound. Displayed boundaries may be rounded."
+}

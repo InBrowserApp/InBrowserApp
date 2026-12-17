@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de histogramas",
+  "description": "Cole os dados para criar um histograma. Ajuste o número de classes, copie a tabela de frequências com porcentagens e baixe o gráfico em SVG."
+}

@@ -1,0 +1,23 @@
+{
+  "data": "Zbiór danych",
+  "hint": "Oddzielaj liczby spacjami, średnikami lub znakami nowego wiersza. Pomiń separatory tysięcy.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "plot": "Histogram",
+  "download": "Pobierz SVG",
+  "copy": "Kopiuj tabelę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "empty": "Wpisz co najmniej dwie wartości, aby narysować histogram.",
+  "invalid": "Sprawdź wartość na pozycji {position}. Wpisz liczbę z maksymalnie 12 cyframi przed przecinkiem i 6 po nim.",
+  "limit": "Wpisz maksymalnie 10 000 wartości i 200 000 znaków.",
+  "bins": "Liczba przedziałów",
+  "auto": "Automatycznie",
+  "constant": "Wszystkie wartości są równe, więc histogram ma tylko jeden słupek.",
+  "table": "Tabela liczebności",
+  "interval": "Przedział",
+  "frequency": "Liczebność",
+  "share": "Udział procentowy",
+  "total": "Razem",
+  "rule": "Każdy przedział zawiera dolną granicę. Tylko ostatni zawiera też górną granicę. Wyświetlane granice mogą być zaokrąglone."
+}

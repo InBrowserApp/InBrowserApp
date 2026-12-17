@@ -1,0 +1,4 @@
+{
+  "name": "Generador de histogramas",
+  "description": "Pega tus datos para crear un histograma. Ajusta el número de intervalos, copia la tabla de frecuencias con porcentajes y descarga el gráfico en SVG."
+}

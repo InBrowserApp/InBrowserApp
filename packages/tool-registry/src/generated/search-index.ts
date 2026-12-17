@@ -47189,6 +47189,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "histogram-maker",
+    category: "math",
+    secondaryCategories: ["science", "diagram"],
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "histogram maker",
+      "histogram generator",
+      "frequency distribution",
+      "frequency table",
+      "class intervals",
+      "bins",
+      "grouped data",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مدرج تكراري",
+        description:
+          "ألصق الأعداد لرسم مدرج تكراري. عدّل عدد الفئات، وانسخ جدول التكرارات مع النسب المئوية، ونزّل الرسم بصيغة SVG.",
+      },
+      de: {
+        name: "Histogramm erstellen",
+        description:
+          "Füge Zahlen ein und erstelle ein Histogramm. Wähle die Klassenanzahl, kopiere die Häufigkeitstabelle mit Prozentwerten oder lade das Diagramm als SVG herunter.",
+      },
+      en: {
+        name: "Histogram Maker",
+        description:
+          "Paste numbers to make a histogram. Adjust the number of bins, copy a frequency table with percentages and download the chart as an SVG.",
+      },
+      es: {
+        name: "Generador de histogramas",
+        description:
+          "Pega tus datos para crear un histograma. Ajusta el número de intervalos, copia la tabla de frecuencias con porcentajes y descarga el gráfico en SVG.",
+      },
+      fr: {
+        name: "Générateur d’histogrammes",
+        description:
+          "Collez vos données pour tracer un histogramme. Ajustez le nombre de classes, copiez le tableau des effectifs et des pourcentages ou téléchargez le graphique en SVG.",
+      },
+      he: {
+        name: "מחולל היסטוגרמות",
+        description:
+          "הדביקו מספרים ליצירת היסטוגרמה. שנו את מספר הטווחים, העתיקו טבלת שכיחויות עם אחוזים והורידו את התרשים כקובץ SVG.",
+      },
+      hi: {
+        name: "हिस्टोग्राम मेकर",
+        description:
+          "संख्याएँ पेस्ट करके हिस्टोग्राम बनाएँ। वर्गों की संख्या बदलें, प्रतिशत के साथ आवृत्ति तालिका कॉपी करें और चार्ट SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Histogram",
+        description:
+          "Tempel angka untuk membuat histogram. Atur jumlah kelas, salin tabel frekuensi beserta persentasenya, lalu unduh grafik dalam format SVG.",
+      },
+      it: {
+        name: "Generatore di istogrammi",
+        description:
+          "Incolla i dati per creare un istogramma. Regola il numero di classi, copia la tabella delle frequenze con le percentuali e scarica il grafico in SVG.",
+      },
+      ja: {
+        name: "ヒストグラム作成ツール",
+        description:
+          "数値を貼り付けてヒストグラムを作成。階級数を調整し、各階級の割合を含む度数分布表をコピーしたり、グラフを SVG 形式で保存したりできます。",
+      },
+      ko: {
+        name: "히스토그램 만들기",
+        description:
+          "숫자를 붙여 넣어 히스토그램을 만들고 계급 수를 조절하세요. 백분율이 포함된 도수분포표를 복사하거나 그래프를 SVG로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Histogram",
+        description:
+          "Tampal nombor untuk menghasilkan histogram. Laraskan bilangan kelas, salin jadual kekerapan berserta peratusan dan muat turun carta dalam format SVG.",
+      },
+      nl: {
+        name: "Histogram maken",
+        description:
+          "Plak getallen en maak een histogram. Kies het aantal klassen, kopieer de frequentietabel met percentages of download de grafiek als SVG.",
+      },
+      no: {
+        name: "Lag histogram",
+        description:
+          "Lim inn tall for å lage et histogram. Velg antall intervaller, kopier frekvenstabellen med prosentandeler eller last ned diagrammet som SVG.",
+      },
+      pl: {
+        name: "Generator histogramów",
+        description:
+          "Wklej liczby, aby utworzyć histogram. Wybierz liczbę przedziałów, skopiuj tabelę liczebności z udziałami procentowymi lub pobierz wykres w formacie SVG.",
+      },
+      pt: {
+        name: "Gerador de histogramas",
+        description:
+          "Cole os dados para criar um histograma. Ajuste o número de classes, copie a tabela de frequências com porcentagens e baixe o gráfico em SVG.",
+      },
+      ru: {
+        name: "Построение гистограммы",
+        description:
+          "Вставьте числа и постройте гистограмму распределения. Задайте число интервалов, скопируйте таблицу частот с процентами или скачайте график в формате SVG.",
+      },
+      sv: {
+        name: "Skapa histogram",
+        description:
+          "Klistra in tal för att skapa ett histogram. Välj antal klasser, kopiera frekvenstabellen med procentandelar eller ladda ner diagrammet som SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างฮิสโทแกรม",
+        description:
+          "วางชุดตัวเลขเพื่อสร้างฮิสโทแกรม ปรับจำนวนอันตรภาคชั้น คัดลอกตารางแจกแจงความถี่พร้อมร้อยละ หรือดาวน์โหลดกราฟเป็นไฟล์ SVG",
+      },
+      tr: {
+        name: "Histogram Oluşturucu",
+        description:
+          "Sayıları yapıştırarak histogram oluşturun. Sınıf sayısını ayarlayın, yüzdeleri içeren frekans tablosunu kopyalayın ve grafiği SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ tần số ghép nhóm",
+        description:
+          "Dán dãy số để vẽ biểu đồ tần số ghép nhóm (histogram). Điều chỉnh số nhóm, sao chép bảng tần số kèm tỷ lệ phần trăm hoặc tải biểu đồ dạng SVG.",
+      },
+      "zh-CN": {
+        name: "在线直方图生成器",
+        description:
+          "粘贴一组数字即可生成频数分布直方图。可调整组数、复制含百分比的频数分布表，或下载 SVG 格式的图表。",
+      },
+      "zh-TW": {
+        name: "直方圖產生器",
+        description:
+          "貼上數據即可繪製次數分配直方圖。可調整組數、複製含百分比的次數分配表，或下載 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "hmac-generator",
     category: "crypto",
     icon: "lock",

@@ -1,0 +1,23 @@
+{
+  "data": "Datos",
+  "hint": "Separa los números con espacios, punto y coma o saltos de línea. Omite los separadores de miles.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar todo",
+  "plot": "Histograma",
+  "download": "Descargar SVG",
+  "copy": "Copiar tabla",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "empty": "Introduce al menos dos valores para crear el histograma.",
+  "invalid": "Revisa el valor de la posición {position}. Usa como máximo 12 cifras antes de la coma y 6 después.",
+  "limit": "Puedes introducir hasta 10 000 valores y 200 000 caracteres.",
+  "bins": "Número de intervalos",
+  "auto": "Automático",
+  "constant": "Todos los valores son iguales, por eso el gráfico muestra una sola barra.",
+  "table": "Tabla de frecuencias",
+  "interval": "Intervalo",
+  "frequency": "Frecuencia absoluta",
+  "share": "Porcentaje",
+  "total": "Total",
+  "rule": "Cada intervalo incluye su límite inferior. Solo el último incluye el superior. Los límites mostrados pueden estar redondeados."
+}

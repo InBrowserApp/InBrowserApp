@@ -1,0 +1,23 @@
+{
+  "data": "Veri kümesi",
+  "hint": "Sayıları boşluk, noktalı virgül veya satır sonuyla ayırın. Binlik ayırıcı kullanmayın.",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "plot": "Histogram",
+  "download": "SVG indir",
+  "copy": "Tabloyu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "empty": "Histogram çizmek için en az iki değer girin.",
+  "invalid": "{position}. değeri kontrol edin. Virgülden önce en fazla 12, sonra en fazla 6 rakam kullanın.",
+  "limit": "En fazla 10.000 değer ve 200.000 karakter girebilirsiniz.",
+  "bins": "Sınıf sayısı",
+  "auto": "Otomatik",
+  "constant": "Tüm değerler eşit olduğundan grafikte tek sütun gösterilir.",
+  "table": "Frekans tablosu",
+  "interval": "Aralık",
+  "frequency": "Frekans",
+  "share": "Yüzde",
+  "total": "Toplam",
+  "rule": "Her aralık alt sınırını içerir. Yalnızca son aralık üst sınırını da içerir. Gösterilen sınırlar yuvarlanmış olabilir."
+}

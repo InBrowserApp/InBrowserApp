@@ -1,0 +1,4 @@
+{
+  "name": "Penjana Histogram",
+  "description": "Tampal nombor untuk menghasilkan histogram. Laraskan bilangan kelas, salin jadual kekerapan berserta peratusan dan muat turun carta dalam format SVG."
+}
