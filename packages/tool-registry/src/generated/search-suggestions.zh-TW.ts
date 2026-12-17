@@ -1773,6 +1773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "finance",
+    name: "多人代墊分帳計算機",
+    slug: "group-expense-calculator",
+  },
+  {
     category: "developer",
     name: "GS1 條碼解析器",
     slug: "gs1-barcode-parser",

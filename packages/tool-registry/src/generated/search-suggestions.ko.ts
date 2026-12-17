@@ -1773,6 +1773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "finance",
+    name: "모임 경비 정산 계산기",
+    slug: "group-expense-calculator",
+  },
+  {
     category: "developer",
     name: "GS1 바코드 파서",
     slug: "gs1-barcode-parser",

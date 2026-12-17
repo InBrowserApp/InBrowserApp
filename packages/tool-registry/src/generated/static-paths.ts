@@ -32570,6 +32570,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "group-expense-calculator",
+    language: "ar",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "de",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "en",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "es",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "fr",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "he",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "hi",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "id",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "it",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "ja",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "ko",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "ms",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "nl",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "no",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "pl",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "pt",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "ru",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "sv",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "th",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "tr",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "vi",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "group-expense-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gs1-barcode-parser",
     language: "ar",
   },

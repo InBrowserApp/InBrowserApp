@@ -441,6 +441,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
+  "group-expense-calculator": () =>
+    import("@tool/group-expense-calculator/page"),
   "gs1-barcode-parser": () => import("@tool/gs1-barcode-parser/page"),
   "gtfs-viewer": () => import("@tool/gtfs-viewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
