@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih GIF animasi",
+  "changeFile": "Ganti GIF",
+  "dropHint": "atau letakkan GIF di sini",
+  "privacy": "GIF Anda tetap di browser ini.",
+  "reading": "Membaca GIF…",
+  "original": "GIF asli",
+  "width": "Lebar (px)",
+  "height": "Tinggi (px)",
+  "hint": "Ubah lebar atau tinggi saja agar proporsi asli tetap terjaga.",
+  "resize": "Ubah ukuran GIF",
+  "working": "Mengubah ukuran…",
+  "cancel": "Batal",
+  "preview": "GIF setelah diubah ukurannya",
+  "play": "Putar",
+  "stop": "Hentikan",
+  "download": "Unduh GIF",
+  "invalid": "Pilih GIF animasi yang valid dengan setidaknya dua frame.",
+  "size": "Masukkan bilangan bulat dari 1 hingga 4.096 piksel untuk lebar dan tinggi.",
+  "same": "Pilih ukuran yang berbeda dari ukuran asli.",
+  "limit": "Animasi ini terlalu besar untuk diproses. Coba GIF yang lebih kecil atau kurangi dimensi hasilnya.",
+  "failed": "Ukuran GIF ini tidak dapat diubah. Coba file lain atau ukuran yang lebih kecil."
+}

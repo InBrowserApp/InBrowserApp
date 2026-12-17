@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj en animerad GIF",
+  "changeFile": "Byt GIF-fil",
+  "dropHint": "eller släpp en GIF-fil här",
+  "privacy": "Din GIF stannar i den här webbläsaren.",
+  "reading": "Läser in GIF…",
+  "original": "Original-GIF",
+  "width": "Bredd (px)",
+  "height": "Höjd (px)",
+  "hint": "Ändra bredden eller höjden. Proportionerna behålls.",
+  "resize": "Ändra storlek",
+  "working": "Ändrar storlek…",
+  "cancel": "Avbryt",
+  "preview": "GIF i ny storlek",
+  "play": "Spela upp",
+  "stop": "Stoppa",
+  "download": "Ladda ned GIF",
+  "invalid": "Välj en giltig animerad GIF med minst två bildrutor.",
+  "size": "Ange heltal från 1 till 4 096 pixlar för både bredd och höjd.",
+  "same": "Välj en annan storlek än originalets.",
+  "limit": "Animeringen är för stor för att bearbetas. Prova en mindre GIF eller minska resultatets mått i pixlar.",
+  "failed": "Det gick inte att ändra storlek på denna GIF. Prova en annan fil eller en mindre storlek."
+}

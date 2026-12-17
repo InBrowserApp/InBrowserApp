@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih GIF beranimasi",
+  "changeFile": "Tukar GIF",
+  "dropHint": "atau lepaskan GIF di sini",
+  "privacy": "GIF anda kekal dalam pelayar ini.",
+  "reading": "Membaca GIF…",
+  "original": "GIF asal",
+  "width": "Lebar (px)",
+  "height": "Tinggi (px)",
+  "hint": "Ubah lebar atau tinggi sahaja untuk mengekalkan nisbah asal.",
+  "resize": "Ubah saiz GIF",
+  "working": "Mengubah saiz…",
+  "cancel": "Batal",
+  "preview": "GIF bersaiz baharu",
+  "play": "Main",
+  "stop": "Henti",
+  "download": "Muat turun GIF",
+  "invalid": "Pilih GIF beranimasi yang sah dengan sekurang-kurangnya dua bingkai.",
+  "size": "Masukkan nombor bulat dari 1 hingga 4,096 piksel untuk lebar dan tinggi.",
+  "same": "Pilih saiz yang berbeza daripada saiz asal.",
+  "limit": "Animasi ini terlalu besar untuk diproses. Cuba GIF yang lebih kecil atau kurangkan dimensi output.",
+  "failed": "Saiz GIF ini tidak dapat diubah. Cuba fail lain atau saiz yang lebih kecil."
+}

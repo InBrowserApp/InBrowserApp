@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose an animated GIF",
+  "changeFile": "Change GIF",
+  "dropHint": "or drop a GIF here",
+  "privacy": "Your GIF stays in this browser.",
+  "reading": "Reading GIF…",
+  "original": "Original GIF",
+  "width": "Width (px)",
+  "height": "Height (px)",
+  "hint": "Change either dimension to keep the original proportions.",
+  "resize": "Resize GIF",
+  "working": "Resizing…",
+  "cancel": "Cancel",
+  "preview": "Resized GIF",
+  "play": "Play",
+  "stop": "Stop",
+  "download": "Download GIF",
+  "invalid": "Choose a valid animated GIF with at least two frames.",
+  "size": "Use whole numbers from 1 to 4,096 pixels for both dimensions.",
+  "same": "Choose a size different from the original.",
+  "limit": "This animation is too large to process. Try a smaller GIF or reduce the output dimensions.",
+  "failed": "Could not resize this GIF. Try a different file or a smaller size."
+}

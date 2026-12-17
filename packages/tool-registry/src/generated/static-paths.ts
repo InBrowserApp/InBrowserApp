@@ -30270,6 +30270,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gif-resizer",
+    language: "ar",
+  },
+  {
+    slug: "gif-resizer",
+    language: "de",
+  },
+  {
+    slug: "gif-resizer",
+    language: "en",
+  },
+  {
+    slug: "gif-resizer",
+    language: "es",
+  },
+  {
+    slug: "gif-resizer",
+    language: "fr",
+  },
+  {
+    slug: "gif-resizer",
+    language: "he",
+  },
+  {
+    slug: "gif-resizer",
+    language: "hi",
+  },
+  {
+    slug: "gif-resizer",
+    language: "id",
+  },
+  {
+    slug: "gif-resizer",
+    language: "it",
+  },
+  {
+    slug: "gif-resizer",
+    language: "ja",
+  },
+  {
+    slug: "gif-resizer",
+    language: "ko",
+  },
+  {
+    slug: "gif-resizer",
+    language: "ms",
+  },
+  {
+    slug: "gif-resizer",
+    language: "nl",
+  },
+  {
+    slug: "gif-resizer",
+    language: "no",
+  },
+  {
+    slug: "gif-resizer",
+    language: "pl",
+  },
+  {
+    slug: "gif-resizer",
+    language: "pt",
+  },
+  {
+    slug: "gif-resizer",
+    language: "ru",
+  },
+  {
+    slug: "gif-resizer",
+    language: "sv",
+  },
+  {
+    slug: "gif-resizer",
+    language: "th",
+  },
+  {
+    slug: "gif-resizer",
+    language: "tr",
+  },
+  {
+    slug: "gif-resizer",
+    language: "vi",
+  },
+  {
+    slug: "gif-resizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gif-resizer",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-to-animated-webp-converter",
     language: "ar",
   },

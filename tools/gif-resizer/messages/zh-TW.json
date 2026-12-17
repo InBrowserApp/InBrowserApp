@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 GIF 動畫",
+  "changeFile": "更換 GIF",
+  "dropHint": "或將 GIF 拖曳到這裡",
+  "privacy": "GIF 只會在目前的瀏覽器中處理。",
+  "reading": "正在讀取 GIF…",
+  "original": "原始 GIF",
+  "width": "寬度 (px)",
+  "height": "高度 (px)",
+  "hint": "修改寬度或高度，另一項會依原始比例自動調整。",
+  "resize": "調整 GIF 尺寸",
+  "working": "正在調整尺寸…",
+  "cancel": "取消",
+  "preview": "調整後的 GIF",
+  "play": "播放",
+  "stop": "停止",
+  "download": "下載 GIF",
+  "invalid": "請選擇至少含兩個影格的有效 GIF 動畫。",
+  "size": "寬度和高度都必須是 1 到 4,096 之間的整數，單位為像素。",
+  "same": "請選擇與原圖不同的尺寸。",
+  "limit": "動畫太大，無法處理。請改用較小的 GIF 或縮小輸出尺寸。",
+  "failed": "無法調整這個 GIF 的尺寸。請嘗試其他檔案或較小的尺寸。"
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Animiertes GIF auswählen",
+  "changeFile": "GIF wechseln",
+  "dropHint": "oder ein GIF hierher ziehen",
+  "privacy": "Dein GIF bleibt in diesem Browser.",
+  "reading": "GIF wird gelesen…",
+  "original": "Original-GIF",
+  "width": "Breite (px)",
+  "height": "Höhe (px)",
+  "hint": "Ändere die Breite oder die Höhe. Das Seitenverhältnis bleibt erhalten.",
+  "resize": "GIF skalieren",
+  "working": "Wird skaliert…",
+  "cancel": "Abbrechen",
+  "preview": "Skaliertes GIF",
+  "play": "Abspielen",
+  "stop": "Stoppen",
+  "download": "GIF herunterladen",
+  "invalid": "Wähle ein gültiges animiertes GIF mit mindestens zwei Einzelbildern aus.",
+  "size": "Gib für Breite und Höhe ganze Zahlen von 1 bis 4.096 Pixeln ein.",
+  "same": "Wähle eine andere Größe als die Originalgröße.",
+  "limit": "Die Animation ist zu groß für die Verarbeitung. Versuche ein kleineres GIF oder verringere die Ausgabegröße in Pixeln.",
+  "failed": "Das GIF konnte nicht skaliert werden. Versuche eine andere Datei oder eine kleinere Größe."
+}

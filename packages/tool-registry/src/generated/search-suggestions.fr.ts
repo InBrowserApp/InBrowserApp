@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Redimensionner un GIF",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "Convertisseur de GIF en WebP animé",
     slug: "gif-to-animated-webp-converter",
   },

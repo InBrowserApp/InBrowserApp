@@ -336,6 +336,7 @@
     "@tool/gguf-viewer": "workspace:*",
     "@tool/gif-compressor": "workspace:*",
     "@tool/gif-maker": "workspace:*",
+    "@tool/gif-resizer": "workspace:*",
     "@tool/gif-to-animated-webp-converter": "workspace:*",
     "@tool/gif-to-apng-converter": "workspace:*",
     "@tool/git-patch-viewer": "workspace:*",

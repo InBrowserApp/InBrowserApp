@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Kies een bewegende GIF",
+  "changeFile": "Andere GIF kiezen",
+  "dropHint": "of sleep hier een GIF naartoe",
+  "privacy": "Je GIF blijft in deze browser.",
+  "reading": "GIF lezen…",
+  "original": "Originele GIF",
+  "width": "Breedte (px)",
+  "height": "Hoogte (px)",
+  "hint": "Pas de breedte of hoogte aan. De beeldverhouding blijft gelijk.",
+  "resize": "GIF schalen",
+  "working": "Schalen…",
+  "cancel": "Annuleren",
+  "preview": "Geschaalde GIF",
+  "play": "Afspelen",
+  "stop": "Stoppen",
+  "download": "GIF downloaden",
+  "invalid": "Kies een geldige bewegende GIF met minstens twee frames.",
+  "size": "Gebruik voor de breedte en hoogte hele getallen van 1 tot en met 4.096 pixels.",
+  "same": "Kies andere afmetingen dan die van het origineel.",
+  "limit": "Deze animatie is te groot om te verwerken. Probeer een kleinere GIF of verklein de afmetingen van het resultaat.",
+  "failed": "Het schalen van deze GIF is mislukt. Probeer een ander bestand of kleinere afmetingen."
+}

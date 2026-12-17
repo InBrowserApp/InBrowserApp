@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Hareketli GIF seç",
+  "changeFile": "GIF dosyasını değiştir",
+  "dropHint": "veya bir GIF dosyasını buraya bırakın",
+  "privacy": "GIF dosyanız bu tarayıcıda kalır.",
+  "reading": "GIF okunuyor…",
+  "original": "Özgün GIF",
+  "width": "Genişlik (px)",
+  "height": "Yükseklik (px)",
+  "hint": "Genişliği veya yüksekliği değiştirin. Diğer değer en boy oranını koruyacak şekilde ayarlanır.",
+  "resize": "GIF’i yeniden boyutlandır",
+  "working": "Yeniden boyutlandırılıyor…",
+  "cancel": "İptal",
+  "preview": "Yeniden boyutlandırılmış GIF",
+  "play": "Oynat",
+  "stop": "Durdur",
+  "download": "GIF indir",
+  "invalid": "En az iki kare içeren geçerli bir hareketli GIF seçin.",
+  "size": "Genişlik ve yükseklik için 1 ile 4096 piksel arasında tam sayılar girin.",
+  "same": "Özgün boyutlardan farklı bir boyut seçin.",
+  "limit": "Bu animasyon işlenemeyecek kadar büyük. Daha küçük bir GIF deneyin veya çıktı boyutlarını küçültün.",
+  "failed": "Bu GIF yeniden boyutlandırılamadı. Farklı bir dosya veya daha küçük bir boyut deneyin."
+}
