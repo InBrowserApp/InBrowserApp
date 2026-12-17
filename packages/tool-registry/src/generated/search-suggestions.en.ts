@@ -1813,6 +1813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-tab-editor",
   },
   {
+    category: "time",
+    name: "Habit Tracker",
+    slug: "habit-tracker",
+  },
+  {
     category: "network",
     name: "HAR Network Analyzer",
     slug: "har-analyzer",

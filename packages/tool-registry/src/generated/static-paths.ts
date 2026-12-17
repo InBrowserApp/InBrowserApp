@@ -33306,6 +33306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "habit-tracker",
+    language: "ar",
+  },
+  {
+    slug: "habit-tracker",
+    language: "de",
+  },
+  {
+    slug: "habit-tracker",
+    language: "en",
+  },
+  {
+    slug: "habit-tracker",
+    language: "es",
+  },
+  {
+    slug: "habit-tracker",
+    language: "fr",
+  },
+  {
+    slug: "habit-tracker",
+    language: "he",
+  },
+  {
+    slug: "habit-tracker",
+    language: "hi",
+  },
+  {
+    slug: "habit-tracker",
+    language: "id",
+  },
+  {
+    slug: "habit-tracker",
+    language: "it",
+  },
+  {
+    slug: "habit-tracker",
+    language: "ja",
+  },
+  {
+    slug: "habit-tracker",
+    language: "ko",
+  },
+  {
+    slug: "habit-tracker",
+    language: "ms",
+  },
+  {
+    slug: "habit-tracker",
+    language: "nl",
+  },
+  {
+    slug: "habit-tracker",
+    language: "no",
+  },
+  {
+    slug: "habit-tracker",
+    language: "pl",
+  },
+  {
+    slug: "habit-tracker",
+    language: "pt",
+  },
+  {
+    slug: "habit-tracker",
+    language: "ru",
+  },
+  {
+    slug: "habit-tracker",
+    language: "sv",
+  },
+  {
+    slug: "habit-tracker",
+    language: "th",
+  },
+  {
+    slug: "habit-tracker",
+    language: "tr",
+  },
+  {
+    slug: "habit-tracker",
+    language: "vi",
+  },
+  {
+    slug: "habit-tracker",
+    language: "zh-CN",
+  },
+  {
+    slug: "habit-tracker",
+    language: "zh-TW",
+  },
+  {
     slug: "har-analyzer",
     language: "ar",
   },
