@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "time",
+    name: "לוח זמנים שבועי להדפסה",
+    slug: "printable-weekly-schedule",
+  },
+  {
     category: "pdf",
     name: "מחולל דף בדיקה למדפסת",
     slug: "printer-test-page-generator",

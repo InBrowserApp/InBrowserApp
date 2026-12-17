@@ -1,0 +1,16 @@
+{
+  "dates": "Visa datum",
+  "date": "Valfritt datum i veckan",
+  "first": "Veckan börjar på",
+  "paper": "Pappersformat",
+  "start": "Starttid",
+  "end": "Sluttid",
+  "slot": "Tidsintervall",
+  "hour": "1 timme",
+  "half": "30 minuter",
+  "print": "Skriv ut eller spara som PDF",
+  "title": "Veckoschema",
+  "time": "Tid",
+  "invalid": "Välj ett datum så att hela veckan ryms inom åren 1 till 9999.",
+  "order": "Välj en sluttid som är senare än starttiden."
+}

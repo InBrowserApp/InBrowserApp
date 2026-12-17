@@ -1,0 +1,16 @@
+{
+  "dates": "Datums tonen",
+  "date": "Een datum in de gewenste week",
+  "first": "Week begint op",
+  "paper": "Papierformaat",
+  "start": "Begintijd",
+  "end": "Eindtijd",
+  "slot": "Tijdvakken",
+  "hour": "1 uur",
+  "half": "30 minuten",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Weekplanning",
+  "time": "Tijd",
+  "invalid": "Kies een datum waarvan de hele week binnen de jaren 1 tot en met 9999 valt.",
+  "order": "Kies een eindtijd die later is dan de begintijd."
+}

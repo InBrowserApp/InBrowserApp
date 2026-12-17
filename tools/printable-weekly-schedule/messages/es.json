@@ -1,0 +1,16 @@
+{
+  "dates": "Mostrar fechas",
+  "date": "Cualquier fecha de la semana",
+  "first": "Primer día de la semana",
+  "paper": "Tamaño de papel",
+  "start": "Hora de inicio",
+  "end": "Hora de fin",
+  "slot": "Intervalos",
+  "hour": "1 hora",
+  "half": "30 minutos",
+  "print": "Imprimir o guardar en PDF",
+  "title": "Horario semanal",
+  "time": "Hora",
+  "invalid": "Elige una fecha cuya semana completa esté entre los años 1 y 9999.",
+  "order": "Elige una hora de fin posterior a la de inicio."
+}

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "time",
+    name: "Thời gian biểu tuần để in",
+    slug: "printable-weekly-schedule",
+  },
+  {
     category: "pdf",
     name: "Tạo trang kiểm tra máy in",
     slug: "printer-test-page-generator",

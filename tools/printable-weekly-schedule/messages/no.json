@@ -1,0 +1,16 @@
+{
+  "dates": "Vis datoer",
+  "date": "Valgfri dato i uken",
+  "first": "Uken starter på",
+  "paper": "Papirformat",
+  "start": "Starttid",
+  "end": "Sluttid",
+  "slot": "Tidsintervaller",
+  "hour": "1 time",
+  "half": "30 minutter",
+  "print": "Skriv ut eller lagre som PDF",
+  "title": "Ukeplan",
+  "time": "Tid",
+  "invalid": "Velg en dato slik at hele uken ligger innenfor årene 1 til 9999.",
+  "order": "Velg en sluttid som er senere enn starttiden."
+}

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "time",
+    name: "प्रिंट करने योग्य साप्ताहिक समय-सारणी",
+    slug: "printable-weekly-schedule",
+  },
+  {
     category: "pdf",
     name: "प्रिंटर टेस्ट पेज जनरेटर",
     slug: "printer-test-page-generator",

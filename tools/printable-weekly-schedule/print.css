@@ -1,0 +1,103 @@
+.weekly-sheet {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.weekly-sheet caption {
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding-bottom: 0.75rem;
+}
+.weekly-sheet :is(th, td) {
+  border: 1px solid var(--border);
+  text-align: center;
+}
+.weekly-sheet th {
+  font-weight: 500;
+  font-size: clamp(10px, 2.65vw, 14px);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.weekly-sheet th:first-child {
+  width: clamp(38px, 10vw, 76px);
+}
+.weekly-sheet thead th {
+  background: var(--muted);
+  padding: 8px 1px;
+}
+.weekly-sheet tbody th {
+  height: 2.25rem;
+}
+.weekly-print,
+.weekly-long {
+  display: none;
+}
+@media (min-width: 850px) {
+  .weekly-long {
+    display: inline;
+  }
+  .weekly-short {
+    display: none;
+  }
+}
+@media print {
+  @page week-a4 {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  @page week-letter {
+    size: letter portrait;
+    margin: 10mm;
+  }
+  body:has(> .weekly-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .weekly-print) > :not(.weekly-print) {
+    display: none !important;
+  }
+  .weekly-print {
+    display: block;
+    page: week-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+  }
+  .weekly-print[data-size="Letter"] {
+    page: week-letter;
+  }
+  .weekly-sheet {
+    height: 254mm;
+    break-inside: avoid;
+  }
+  .weekly-print[data-size="Letter"] .weekly-sheet {
+    height: 237mm;
+  }
+  .weekly-sheet caption {
+    font-size: 15pt;
+    line-height: 10mm;
+    padding-bottom: 3mm;
+  }
+  .weekly-sheet thead th {
+    font-size: 10pt;
+    height: 14mm;
+    padding: 0;
+  }
+  .weekly-sheet th:first-child {
+    width: 17mm;
+  }
+  .weekly-sheet tbody th {
+    height: auto;
+    font-size: 9pt;
+    padding: 0;
+  }
+  .weekly-long {
+    display: none;
+  }
+  .weekly-short {
+    display: inline;
+  }
+}
