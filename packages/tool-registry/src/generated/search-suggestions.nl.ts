@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Netto contante waarde berekenen (NCW)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Getallenbase Converter",
     slug: "number-base-converter",

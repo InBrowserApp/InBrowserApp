@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator NPV (Nilai Sekarang Bersih)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Konverter Basis Bilangan",
     slug: "number-base-converter",

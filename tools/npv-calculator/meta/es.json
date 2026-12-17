@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de valor actual neto (VAN)",
+  "description": "Calcula el VAN a partir de la inversión inicial, la tasa de descuento y los flujos de caja. Consulta el valor actual de cada periodo y copia los resultados."
+}

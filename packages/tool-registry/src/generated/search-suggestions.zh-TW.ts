@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "淨現值（NPV）計算機",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "進制轉換器",
     slug: "number-base-converter",

@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính giá trị hiện tại ròng (NPV)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Chuyển Đổi Cơ Số",
     slug: "number-base-converter",

@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Net Bugünkü Değer (NBD) Hesaplama",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Sayı Tabanı Dönüştürücü",
     slug: "number-base-converter",

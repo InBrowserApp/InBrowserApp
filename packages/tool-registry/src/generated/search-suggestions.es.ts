@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de valor actual neto (VAN)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Convertidor de Base Numérica",
     slug: "number-base-converter",

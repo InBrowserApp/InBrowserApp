@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del valore attuale netto (VAN)",
+  "description": "Calcola il VAN con l’investimento iniziale, il tasso di sconto e i flussi di cassa. Consulta il valore attuale di ogni periodo e copia i risultati."
+}

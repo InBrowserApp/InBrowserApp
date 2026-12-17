@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณมูลค่าปัจจุบันสุทธิ (NPV)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "ตัวแปลงฐานเลข",
     slug: "number-base-converter",

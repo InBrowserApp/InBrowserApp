@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de valeur actuelle nette (VAN)",
+  "description": "Calculez la VAN à partir de l’investissement initial, du taux d’actualisation et des flux de trésorerie. Consultez les flux actualisés et copiez les résultats."
+}

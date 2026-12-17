@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de valor presente líquido (VPL)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Conversor de Base Numérica",
     slug: "number-base-converter",

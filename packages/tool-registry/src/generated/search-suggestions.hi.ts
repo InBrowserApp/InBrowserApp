@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "शुद्ध वर्तमान मूल्य (NPV) कैलकुलेटर",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "संख्या आधार परिवर्तक",
     slug: "number-base-converter",
