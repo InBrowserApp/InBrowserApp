@@ -1,8 +1,13 @@
 export function chartSvg(svg: SVGSVGElement) {
   const copy = svg.cloneNode(true) as SVGSVGElement
   copy.removeAttribute("class")
-  copy.removeAttribute("style")
-  return new Blob([new XMLSerializer().serializeToString(copy)], {
+  const xml = new XMLSerializer().serializeToString(copy)
+  const safe = xml.replace(
+    // oxlint-disable-next-line no-control-regex -- XML 1.0 excludes these characters.
+    /[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/gu,
+    " "
+  )
+  return new Blob([safe], {
     type: "image/svg+xml;charset=utf-8",
   })
 }

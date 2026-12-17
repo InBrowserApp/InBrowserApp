@@ -48,6 +48,7 @@ export default function PieChartMaker({
   return (
     <fieldset
       disabled={!ready || busy}
+      onChange={() => setStatus(null)}
       className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal"
     >
       <div className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5">
@@ -116,7 +117,10 @@ export default function PieChartMaker({
                 className="px-1"
                 variant={donut === mode ? "outline" : "ghost"}
                 aria-pressed={donut === mode}
-                onClick={() => setDonut(mode)}
+                onClick={() => {
+                  setStatus(null)
+                  setDonut(mode)
+                }}
               >
                 {mode ? m.donut : m.pie}
               </Button>

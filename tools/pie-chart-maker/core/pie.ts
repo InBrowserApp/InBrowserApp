@@ -22,12 +22,12 @@ export function analyze(text: string, title: string, lang: string) {
   let total = new Decimal(0)
   for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
     if (!line.trim()) continue
-    const [label, amount, ...extras] = line
+    const [label, amount = "", ...extras] = line
       .split(line.includes("\t") ? "\t" : /[:：]/)
       .map((s) => s.trim())
     if (data.length >= colors.length || Array.from(label!).length > 30)
       return { kind: "limit" } as const
-    const n = parseDecimalText(amount ?? "", lang, { allowGrouping: false })
+    const n = parseDecimalText(amount, lang, { allowGrouping: false })
     if (
       !label ||
       extras.length ||
