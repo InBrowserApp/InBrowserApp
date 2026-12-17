@@ -81,6 +81,7 @@ export default function Client({
         <div className="flex flex-wrap items-center gap-4">
           <div className="flex items-center gap-2">
             <Switch
+              dir="ltr"
               id={id}
               checked={hours}
               onCheckedChange={(hours) => save({ zones, hours })}
@@ -131,9 +132,14 @@ export default function Client({
                   size="icon"
                   className="-my-1 -me-1 size-10 shrink-0 text-muted-foreground"
                   aria-label={m.removeZone.replace("{zone}", name)}
-                  onClick={() => {
+                  onClick={(event) => {
+                    const row = event.currentTarget.closest("li")!
+                    const adjacent =
+                      row.nextElementSibling ?? row.previousElementSibling
+                    const focus =
+                      adjacent?.querySelector("button") ?? add.current
                     save({ zones: zones.filter((z) => z !== zone), hours })
-                    add.current?.focus()
+                    focus?.focus()
                   }}
                 >
                   <X aria-hidden="true" />

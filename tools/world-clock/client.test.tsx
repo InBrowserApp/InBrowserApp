@@ -36,6 +36,9 @@ test("adds a quarter-hour zone by keyboard, stores canonical identifiers and res
   expect(screen.getByRole("switch").getAttribute("aria-checked")).toBe("false")
   expect(screen.getByText("UTC+05:45")).toBeTruthy()
   click("Remove Kathmandu")
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: "Remove UTC" })
+  )
   click("Remove UTC")
   expect(screen.getByText(m.empty)).toBeTruthy()
   expect(document.activeElement).toBe(
