@@ -36,7 +36,7 @@ export function useHabits() {
       try {
         if (read() !== saved.current) setWarning("conflict")
       } catch {
-        setWarning("storage")
+        setWarning((current) => current ?? "storage")
       }
     }
     window.addEventListener("storage", check)

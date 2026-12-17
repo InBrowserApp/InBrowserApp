@@ -25,11 +25,12 @@ export default function HabitTracker({
   const selected = habits[index]
   const name = draft.trim()
   const error =
-    name.length > 100 || (!editing && habits.length >= 50)
+    name.length > 100 || (!!name && !editing && habits.length >= 50)
       ? m.limit
       : habits.some((h, i) => h.name === name && (!editing || i !== index))
         ? m.duplicate
         : null
+  const canSubmit = !!name && !error && today !== undefined
   function finish() {
     setEditing(false)
     setDraft("")
@@ -50,7 +51,8 @@ export default function HabitTracker({
           className="flex min-w-0 flex-wrap gap-2"
           onSubmit={(e) => {
             e.preventDefault()
-            if (!name || error || today === undefined) return
+            if (!canSubmit) return
+            if (editing && name === selected?.name) return finish()
             if (editing)
               update(habits.map((h, i) => (index === i ? { ...h, name } : h)))
             else {
@@ -70,6 +72,7 @@ export default function HabitTracker({
               placeholder={m.example}
               value={draft}
               aria-invalid={!!error}
+              aria-describedby={error ? id + "-error" : undefined}
               onChange={(e) => setDraft(e.target.value)}
               onKeyDown={(e) => {
                 if (editing && e.key === "Escape" && !e.nativeEvent.isComposing)
@@ -78,14 +81,18 @@ export default function HabitTracker({
             />
           </label>
           {error && (
-            <p role="alert" className="basis-full text-sm text-destructive">
+            <p
+              id={id + "-error"}
+              role="alert"
+              className="basis-full text-sm text-destructive"
+            >
               {error}
             </p>
           )}
           <Button
             type="submit"
             className="h-auto min-h-11 flex-1 whitespace-normal"
-            disabled={!name || !!error || today === undefined}
+            disabled={!canSubmit}
           >
             {!editing && <Plus />}
             {editing ? m.save : m.add}
@@ -175,6 +182,7 @@ export default function HabitTracker({
                 <Button
                   className="h-auto min-h-10 max-w-full whitespace-normal"
                   variant="outline"
+                  disabled={editing}
                   onClick={() =>
                     downloadBlob(
                       new Blob([historyText(habits)], {
@@ -204,7 +212,7 @@ export default function HabitTracker({
                 size="icon"
                 aria-label={m.rename}
                 title={m.rename}
-                disabled={editing || !!draft}
+                disabled={editing || !!name}
                 onClick={() => {
                   setEditing(true)
                   setDraft(selected.name)
@@ -219,7 +227,11 @@ export default function HabitTracker({
                 aria-label={m.remove}
                 title={m.remove}
                 disabled={editing}
-                onClick={() => {
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" && e.repeat) e.preventDefault()
+                }}
+                onClick={(event) => {
+                  if (event.detail > 1) return
                   update(
                     habits.filter((_, i) => i !== index),
                     true

@@ -115,3 +115,35 @@ test("keeps a working copy on storage failure and protects unreadable history", 
   expect(streak(new Set([1, 2, 4, 5]), 6)).toBe(2)
   expect(streak(new Set([1, 2, 4, 5]), 7)).toBe(0)
 })
+test("ignores repeated deletion and preserves undo after saving an unchanged name", () => {
+  setup()
+  add("Walk")
+  add("Run")
+  add("Read")
+  expect(
+    fireEvent.keyDown(button(m.remove), { key: "Enter", repeat: true })
+  ).toBe(false)
+  click(m.remove)
+  fireEvent.click(button(m.remove), { detail: 2 })
+  expect(screen.getAllByRole("checkbox")).toHaveLength(2)
+  click(m.rename)
+  expect(button(m.download)).toHaveProperty("disabled", true)
+  click(m.save)
+  click(m.undo)
+  expect(screen.getAllByRole("checkbox")).toHaveLength(3)
+})
+test("reaching the habit limit leaves a blank field valid", () => {
+  localStorage.setItem(
+    key,
+    JSON.stringify(
+      Array.from({ length: 49 }, (_, i) => ({ name: String(i), days: [] }))
+    )
+  )
+  setup()
+  add("Walk")
+  expect(screen.queryByRole("alert")).toBeNull()
+  type("Read")
+  expect(screen.getByRole("alert").id).toBe(
+    screen.getByRole("textbox").getAttribute("aria-describedby")
+  )
+})

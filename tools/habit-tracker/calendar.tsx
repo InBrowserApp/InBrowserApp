@@ -57,7 +57,7 @@ export function Calendar({
           size="icon"
           aria-label={m.next}
           title={m.next}
-          disabled={start === current}
+          disabled={!toggle || start === current}
           onClick={() => setView(end === current ? undefined : end)}
         >
           <ChevronRight className="rtl:rotate-180" />
@@ -104,7 +104,11 @@ export function Calendar({
         ))}
       </dl>
       {start !== current && (
-        <Button variant="outline" onClick={() => setView(undefined)}>
+        <Button
+          disabled={!toggle}
+          variant="outline"
+          onClick={() => setView(undefined)}
+        >
           {m.today}
         </Button>
       )}
