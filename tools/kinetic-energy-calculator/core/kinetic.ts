@@ -63,7 +63,8 @@ export function calculate(
     if (!value || value.lt(0) || (k === "mass" && value.isZero()))
       invalid.push(k)
     else
-      known[k] = selected[k] === "km/h" ? value.div(3.6) : value.mul(factor(k))
+      known[k] =
+        selected[k] === "km/h" ? value.div(factor(k)) : value.mul(factor(k))
   }
   if (invalid.length) return { error: "invalid", invalid } as const
   const { mass, speed, energy } = known
@@ -74,17 +75,18 @@ export function calculate(
     } as const
   if (Object.keys(known).length !== 2) return { invalid }
   const v = speed ?? energy!.mul(2).div(mass!).sqrt()
-  if (v.gte(29979245.8))
-    return {
-      error: "limit",
-      invalid: fields.filter((k) => k !== target),
-    } as const
+  if (v.gte(29979245.8)) {
+    const affected: Field[] = speed ? ["speed"] : ["energy", "mass"]
+    return { error: "limit", invalid: affected } as const
+  }
   const m = mass ?? energy!.mul(2).div(v.pow(2))
   const si = { mass: m, speed: v, energy: energy ?? m.mul(v.pow(2)).div(2) }[
     target
   ]
   const amount =
-    selected[target] === "km/h" ? si.mul(3.6) : si.div(factor(target))
+    selected[target] === "km/h"
+      ? si.mul(factor(target))
+      : si.div(factor(target))
   return {
     invalid,
     result: format(amount.abs(), lang),

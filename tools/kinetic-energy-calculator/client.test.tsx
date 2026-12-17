@@ -42,13 +42,13 @@ test("validates local decimals, positive mass and classical speed limits", () =>
   expect(
     calculate("energy", { ...values, mass: "0.0000001" }, units, "en").result
   ).toBe("4.5E-7")
-  expect(
-    calculate("energy", { ...values, speed: "29979245.8" }, units, "en").error
-  ).toBe("limit")
+  for (const target of ["energy", "mass"] as const)
+    expect(
+      calculate(target, { ...values, speed: "29979245.8" }, units, "en")
+    ).toMatchObject({ error: "limit", invalid: ["speed"] })
   expect(
     calculate("speed", { ...values, energy: "900000000000000" }, units, "en")
-      .error
-  ).toBe("limit")
+  ).toMatchObject({ error: "limit", invalid: ["energy", "mass"] })
 })
 test("keeps input units when changing output units, clears and restores an example", () => {
   render(<Calculator lang="en" messages={m} />)
