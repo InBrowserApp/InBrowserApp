@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di box plot",
+  "description": "Incolla i dati per creare un diagramma a scatola e baffi. Calcola mediana, quartili e scarto interquartile, individua i valori anomali e scarica il grafico in SVG."
+}

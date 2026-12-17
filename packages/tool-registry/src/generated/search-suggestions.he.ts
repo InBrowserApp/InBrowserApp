@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "borehole-log-generator",
   },
   {
+    category: "math",
+    name: "מחולל תרשים קופסה ושפם",
+    slug: "box-plot-maker",
+  },
+  {
     category: "audio",
     name: "מזהה קצב מוזיקלי (BPM)",
     slug: "bpm-detector",

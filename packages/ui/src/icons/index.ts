@@ -40,6 +40,7 @@ export {
   CameraOff,
   Captions,
   ChartNoAxesColumnIncreasing,
+  ChartCandlestick,
   ChartSpline,
   Circle,
   CircleDot,

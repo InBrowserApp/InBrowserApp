@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "borehole-log-generator",
   },
   {
+    category: "math",
+    name: "أداة رسم مخطط الصندوق وطرفيه",
+    slug: "box-plot-maker",
+  },
+  {
     category: "audio",
     name: "كاشف سرعة الإيقاع (BPM)",
     slug: "bpm-detector",

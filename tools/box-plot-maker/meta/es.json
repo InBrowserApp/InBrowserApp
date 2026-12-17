@@ -1,0 +1,4 @@
+{
+  "name": "Generador de diagramas de caja y bigotes",
+  "description": "Pega tus datos para calcular la mediana, los cuartiles y el rango intercuartílico. Identifica valores atípicos, copia el resumen o descarga el gráfico en SVG."
+}

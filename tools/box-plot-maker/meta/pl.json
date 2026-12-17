@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów pudełkowych",
+  "description": "Wklej liczby, aby utworzyć wykres pudełkowy. Sprawdź medianę, kwartyle, rozstęp międzykwartylowy i wartości odstające. Skopiuj statystyki lub pobierz plik SVG."
+}

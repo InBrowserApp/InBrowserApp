@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de boxplot",
+  "description": "Cole os dados para criar um diagrama de caixa. Calcule a mediana, os quartis e a amplitude interquartil, identifique valores atípicos e baixe o gráfico em SVG."
+}

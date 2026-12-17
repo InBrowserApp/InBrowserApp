@@ -1,0 +1,4 @@
+{
+  "name": "Skapa lådagram",
+  "description": "Klistra in tal och skapa ett lådagram med median, kvartiler, kvartilavstånd och utliggare. Kopiera de statistiska måtten eller ladda ner diagrammet som SVG."
+}
