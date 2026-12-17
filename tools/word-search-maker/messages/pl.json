@@ -21,5 +21,6 @@
   "invalid": "Sprawdź wiersz {line}. Użyj od 2 do 12 liter bez cyfr i znaków interpunkcyjnych. Spacje się nie liczą.",
   "duplicate": "Słowo w wierszu {line} jest już na liście. Usuń je lub wpisz inne słowo.",
   "many": "Użyj maksymalnie 12 słów.",
-  "long": "Skróć listę tak, aby zawierała najwyżej 2000 znaków."
+  "long": "Skróć listę tak, aby zawierała najwyżej 2000 znaków.",
+  "cell": "Wiersz {row}, kolumna {column}"
 }

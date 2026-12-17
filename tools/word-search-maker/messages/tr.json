@@ -21,5 +21,6 @@
   "invalid": "{line}. satırı kontrol edin. Rakam ve noktalama işareti kullanmadan 2–12 harf girin. Boşluklar sayılmaz.",
   "duplicate": "{line}. satırdaki kelime listede zaten var. Silin veya başka bir kelime yazın.",
   "many": "En fazla 12 kelime kullanın.",
-  "long": "Listeyi en fazla 2.000 karakter olacak şekilde kısaltın."
+  "long": "Listeyi en fazla 2.000 karakter olacak şekilde kısaltın.",
+  "cell": "Satır {row}, sütun {column}"
 }

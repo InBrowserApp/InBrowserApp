@@ -21,5 +21,6 @@
   "invalid": "Semak baris {line}. Gunakan 2–12 huruf tanpa angka atau tanda baca. Ruang tidak dikira.",
   "duplicate": "Perkataan pada baris {line} sudah ada dalam senarai. Padamkan atau gantikan dengan perkataan lain.",
   "many": "Masukkan maksimum 12 perkataan.",
-  "long": "Pendekkan senarai supaya tidak melebihi 2,000 aksara."
+  "long": "Pendekkan senarai supaya tidak melebihi 2,000 aksara.",
+  "cell": "Baris {row}, lajur {column}"
 }

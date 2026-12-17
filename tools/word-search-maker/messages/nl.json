@@ -21,5 +21,6 @@
   "invalid": "Controleer regel {line}. Gebruik 2–12 letters zonder cijfers of leestekens. Spaties tellen niet mee.",
   "duplicate": "Het woord op regel {line} staat al in de lijst. Verwijder het of vul een ander woord in.",
   "many": "Gebruik maximaal 12 woorden.",
-  "long": "Kort de lijst in tot maximaal 2.000 tekens."
+  "long": "Kort de lijst in tot maximaal 2.000 tekens.",
+  "cell": "Rij {row}, kolom {column}"
 }

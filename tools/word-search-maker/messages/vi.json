@@ -21,5 +21,6 @@
   "invalid": "Kiểm tra dòng {line}. Dùng 2–12 chữ cái, không dùng chữ số hoặc dấu câu. Khoảng trắng không được tính.",
   "duplicate": "Từ ở dòng {line} đã có trong danh sách. Hãy xóa hoặc thay bằng từ khác.",
   "many": "Nhập tối đa 12 từ.",
-  "long": "Rút gọn danh sách còn tối đa 2.000 ký tự."
+  "long": "Rút gọn danh sách còn tối đa 2.000 ký tự.",
+  "cell": "Hàng {row}, cột {column}"
 }

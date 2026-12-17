@@ -21,5 +21,6 @@
   "invalid": "Periksa baris {line}. Gunakan 2–12 huruf tanpa angka atau tanda baca. Spasi tidak dihitung.",
   "duplicate": "Kata di baris {line} sudah ada dalam daftar. Hapus atau ganti dengan kata lain.",
   "many": "Masukkan maksimal 12 kata.",
-  "long": "Persingkat daftar hingga maksimal 2.000 karakter."
+  "long": "Persingkat daftar hingga maksimal 2.000 karakter.",
+  "cell": "Baris {row}, kolom {column}"
 }

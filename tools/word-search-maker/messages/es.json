@@ -21,5 +21,6 @@
   "invalid": "Revisa la línea {line}. Usa de 2 a 12 letras, sin números ni signos de puntuación. Los espacios no cuentan.",
   "duplicate": "La palabra de la línea {line} está repetida. Elimínala o escribe otra.",
   "many": "Usa un máximo de 12 palabras.",
-  "long": "Reduce la lista a un máximo de 2000 caracteres."
+  "long": "Reduce la lista a un máximo de 2000 caracteres.",
+  "cell": "Fila {row}, columna {column}"
 }

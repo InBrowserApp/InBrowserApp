@@ -21,5 +21,6 @@
   "invalid": "Check line {line}. Use 2–12 letters without numbers or punctuation. Spaces do not count.",
   "duplicate": "Line {line} repeats a word. Remove it or enter a different word.",
   "many": "Use at most 12 words.",
-  "long": "Shorten the list to 2,000 characters or fewer."
+  "long": "Shorten the list to 2,000 characters or fewer.",
+  "cell": "Row {row}, column {column}"
 }

@@ -69,10 +69,6 @@
     page: seek-a4;
     color: #111;
     background: white;
-    --muted-foreground: #222;
-    --muted: white;
-    text-align: center;
-    overflow-wrap: anywhere;
   }
   .seek-print[data-size="Letter"] {
     page: seek-letter;
@@ -96,7 +92,6 @@
   }
   .seek-grid svg {
     color: #000;
-    opacity: 0.34;
   }
   .seek-sheet ul {
     font-size: 11pt;

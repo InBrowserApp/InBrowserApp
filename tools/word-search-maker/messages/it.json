@@ -21,5 +21,6 @@
   "invalid": "Controlla la riga {line}. Usa da 2 a 12 lettere senza numeri né punteggiatura. Gli spazi non contano.",
   "duplicate": "La parola alla riga {line} è già nella lista. Eliminala o inseriscine un’altra.",
   "many": "Usa al massimo 12 parole.",
-  "long": "Riduci la lista a un massimo di 2000 caratteri."
+  "long": "Riduci la lista a un massimo di 2000 caratteri.",
+  "cell": "Riga {row}, colonna {column}"
 }

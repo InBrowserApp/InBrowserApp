@@ -21,5 +21,6 @@
   "invalid": "Sjekk linje {line}. Bruk 2–12 bokstaver uten tall eller skilletegn. Mellomrom teller ikke med.",
   "duplicate": "Ordet på linje {line} står allerede i listen. Fjern det eller skriv inn et annet ord.",
   "many": "Bruk høyst 12 ord.",
-  "long": "Kort ned listen til høyst 2 000 tegn."
+  "long": "Kort ned listen til høyst 2 000 tegn.",
+  "cell": "Rad {row}, kolonne {column}"
 }

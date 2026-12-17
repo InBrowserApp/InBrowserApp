@@ -23,6 +23,11 @@ function Preview({ words, all, title, include, paper, m }: Settings) {
   const [puzzle, setPuzzle] = useState(() => generate(words, all))
   const [key, setKey] = useState(false)
   const [shuffles, setShuffles] = useState(0)
+  function position(index: number) {
+    return m.cell
+      .replace("{row}", String(Math.floor(index / size) + 1))
+      .replace("{column}", String((index % size) + 1))
+  }
   function sheet(answers: boolean) {
     return (
       <div className="seek-sheet">
@@ -40,7 +45,20 @@ function Preview({ words, all, title, include, paper, m }: Settings) {
             <bdi key={i}>{c}</bdi>
           ))}
           {answers && (
-            <svg viewBox="0 0 12 12" aria-hidden="true">
+            <svg
+              viewBox="0 0 12 12"
+              role="img"
+              aria-label={puzzle.paths
+                .map((path) =>
+                  [
+                    path.map((i) => puzzle.cells[i]).join(""),
+                    position(path[0]!),
+                    "→",
+                    position(path.at(-1)!),
+                  ].join(" ")
+                )
+                .join(". ")}
+            >
               {puzzle.paths.map((path, i) => {
                 const first = path[0]!,
                   last = path.at(-1)!
@@ -235,7 +253,9 @@ export default function WordSearchMaker({
             all={all}
           />
         ) : (
-          <p className="py-10 text-center text-muted-foreground">{m.empty}</p>
+          <p className="py-10 text-center text-muted-foreground">
+            {error ? "—" : m.empty}
+          </p>
         )}
       </section>
     </div>

@@ -21,5 +21,6 @@
   "invalid": "Kontrollera rad {line}. Använd 2–12 bokstäver utan siffror eller skiljetecken. Mellanslag räknas inte.",
   "duplicate": "Ordet på rad {line} finns redan i listan. Ta bort det eller skriv in ett annat ord.",
   "many": "Använd högst 12 ord.",
-  "long": "Korta ned listan till högst 2 000 tecken."
+  "long": "Korta ned listan till högst 2 000 tecken.",
+  "cell": "Rad {row}, kolumn {column}"
 }

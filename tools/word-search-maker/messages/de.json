@@ -21,5 +21,6 @@
   "invalid": "Prüfe Zeile {line}. Verwende 2–12 Buchstaben ohne Ziffern oder Satzzeichen. Leerzeichen zählen nicht mit.",
   "duplicate": "Das Wort in Zeile {line} kommt schon vor. Entferne es oder gib ein anderes Wort ein.",
   "many": "Verwende höchstens 12 Wörter.",
-  "long": "Kürze die Liste auf höchstens 2.000 Zeichen."
+  "long": "Kürze die Liste auf höchstens 2.000 Zeichen.",
+  "cell": "Zeile {row}, Spalte {column}"
 }

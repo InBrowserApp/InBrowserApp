@@ -21,5 +21,6 @@
   "invalid": "Vérifiez la ligne {line}. Utilisez de 2 à 12 lettres sans chiffres ni ponctuation. Les espaces ne comptent pas.",
   "duplicate": "Le mot de la ligne {line} figure déjà dans la liste. Supprimez-le ou remplacez-le.",
   "many": "Utilisez au maximum 12 mots.",
-  "long": "Limitez la liste à 2 000 caractères."
+  "long": "Limitez la liste à 2 000 caractères.",
+  "cell": "Ligne {row}, colonne {column}"
 }

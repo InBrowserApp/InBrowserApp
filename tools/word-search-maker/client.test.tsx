@@ -91,3 +91,25 @@ test("keeps both print pages and answer paths aligned through edits", () => {
   click(m.example)
   expect(grid().children).toHaveLength(144)
 })
+test("adds filler from the same script for short lists", () => {
+  vi.spyOn(Math, "random").mockReturnValue(0.99)
+  for (const word of [
+    "妈妈",
+    "あお",
+    "カニ",
+    "도시",
+    "بحر",
+    "ים",
+    "जल",
+    "แมว",
+    "МОРЕ",
+    "ΝΕΡΟ",
+    "CAFE",
+  ]) {
+    const words = readWords(word, "en").words!
+    const puzzle = generate(words, false)
+    expect(new Set(puzzle.cells).size).toBeGreaterThan(
+      new Set(words.flat()).size
+    )
+  }
+})
