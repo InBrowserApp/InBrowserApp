@@ -46983,6 +46983,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unit-price-calculator", "sales-tax-calculator"],
   },
   {
+    slug: "group-expense-calculator",
+    category: "finance",
+    icon: "users-round",
+    tags: [
+      "group expense calculator",
+      "shared expense splitter",
+      "who owes whom",
+      "split trip expenses",
+      "settle up",
+      "split costs",
+      "group reimbursement",
+      "multiple payers",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم المصاريف المشتركة",
+        description:
+          "قسّم المصاريف بالتساوي بعد أن يدفع عدة أشخاص عن المجموعة. أدخل إجمالي ما دفعه كل شخص واعرف من يدفع لمن وكم، ثم انسخ تفاصيل التحويلات إلى محادثة المجموعة.",
+      },
+      de: {
+        name: "Gruppenausgaben aufteilen",
+        description:
+          "Teile gemeinsame Ausgaben gleichmäßig auf. Gib ein, wer wie viel ausgelegt hat, sieh, wer wem wie viel schuldet, und kopiere die Zahlungen in den Gruppenchat.",
+      },
+      en: {
+        name: "Group Expense Calculator",
+        description:
+          "Split shared expenses equally after several people have paid. Enter each person's total, see who owes whom and copy the transfers for your group chat.",
+      },
+      es: {
+        name: "Calculadora de gastos compartidos",
+        description:
+          "Reparte los gastos del grupo a partes iguales. Introduce lo que pagó cada persona, averigua quién debe dinero a quién y copia los pagos para el chat del grupo.",
+      },
+      fr: {
+        name: "Calculateur de dépenses partagées",
+        description:
+          "Partagez les dépenses du groupe à parts égales. Indiquez les sommes avancées par chacun, voyez qui doit combien à qui et copiez les remboursements à effectuer.",
+      },
+      he: {
+        name: "מחשבון חלוקת הוצאות משותפות",
+        description:
+          "חלקו הוצאות שווה בשווה אחרי שכמה אנשים שילמו עבור הקבוצה. הזינו כמה שילם כל אחד, בדקו מי חייב למי וכמה והעתיקו את פרטי ההעברות לצ׳אט הקבוצתי.",
+      },
+      hi: {
+        name: "साझा खर्च बाँटने का कैलकुलेटर",
+        description:
+          "जब कई लोगों ने ग्रुप के लिए पैसे दिए हों, तो खर्च बराबर बाँटें। हर व्यक्ति की दी हुई कुल रकम डालें, देखें कि किसे किसको कितना देना है और हिसाब ग्रुप चैट में भेजने के लिए कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Patungan Grup",
+        description:
+          "Bagi rata pengeluaran yang sudah dibayar beberapa orang. Masukkan total pembayaran tiap orang, lihat siapa harus membayar siapa, lalu salin rincian transfer ke obrolan grup.",
+      },
+      it: {
+        name: "Calcolatore di spese condivise",
+        description:
+          "Dividi le spese di gruppo in parti uguali. Inserisci quanto ha pagato ciascuno, scopri chi deve rimborsare chi e copia i rimborsi per la chat di gruppo.",
+      },
+      ja: {
+        name: "立て替え精算ツール",
+        description:
+          "旅行やイベントで複数人が立て替えた費用を均等に精算。各自の支払総額を入力すると、誰が誰にいくら払うかがわかります。送金先と金額をコピーしてグループチャットで共有できます。",
+      },
+      ko: {
+        name: "모임 경비 정산 계산기",
+        description:
+          "여행이나 모임에서 여러 명이 먼저 낸 비용을 똑같이 나눠 정산하세요. 각자 결제한 총액을 입력하면 누가 누구에게 얼마를 보내야 하는지 확인하고 단체 채팅방에 공유할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Perbelanjaan Bersama",
+        description:
+          "Bahagikan perbelanjaan sama rata selepas beberapa orang membuat bayaran. Masukkan jumlah bayaran setiap orang, semak siapa perlu membayar siapa dan salin butiran pindahan ke sembang kumpulan.",
+      },
+      nl: {
+        name: "Groepskosten verdelen",
+        description:
+          "Verdeel gezamenlijke kosten gelijk. Vul in hoeveel iedereen heeft voorgeschoten, bekijk wie aan wie moet betalen en kopieer de bedragen naar de groepschat.",
+      },
+      no: {
+        name: "Fordel fellesutgifter",
+        description:
+          "Del fellesutgiftene likt når flere har lagt ut penger. Oppgi beløpet for hver person, se hvem som skylder hvem penger, og kopier oppgjøret til gruppechatten.",
+      },
+      pl: {
+        name: "Kalkulator podziału wydatków",
+        description:
+          "Podziel wspólne wydatki po równo. Wpisz, ile zapłaciła każda osoba, sprawdź, kto komu i ile ma oddać, i skopiuj listę przelewów na czat grupowy.",
+      },
+      pt: {
+        name: "Calculadora de despesas em grupo",
+        description:
+          "Divida as despesas do grupo em partes iguais. Informe quanto cada pessoa pagou, veja quem deve a quem e copie os pagamentos para a conversa do grupo.",
+      },
+      ru: {
+        name: "Калькулятор общих расходов",
+        description:
+          "Разделите общие расходы поровну. Укажите, сколько заплатил каждый, узнайте, кто кому и сколько должен, и скопируйте список переводов в групповой чат.",
+      },
+      sv: {
+        name: "Dela gemensamma utgifter",
+        description:
+          "Dela kostnaderna lika när flera har lagt ut pengar. Ange hur mycket var och en har betalat, se vem som är skyldig vem och kopiera resultatet till gruppchatten.",
+      },
+      th: {
+        name: "เครื่องคำนวณหารค่าใช้จ่ายกลุ่ม",
+        description:
+          "หารค่าใช้จ่ายเท่ากันเมื่อหลายคนออกเงินไปก่อน กรอกยอดที่แต่ละคนจ่าย ดูว่าใครต้องโอนให้ใครเท่าไร แล้วคัดลอกรายละเอียดไปส่งในแชตกลุ่ม",
+      },
+      tr: {
+        name: "Ortak Masraf Hesaplama",
+        description:
+          "Grup harcamalarını eşit bölüşün. Herkesin ödediği tutarı girin, kimin kime ne kadar borcu olduğunu görün ve ödeme listesini grup sohbetine kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chia tiền nhóm",
+        description:
+          "Chia đều chi phí khi nhiều người đã ứng tiền cho cả nhóm. Nhập tổng số tiền từng người đã trả, xem ai cần chuyển bao nhiêu cho ai và sao chép kết quả vào nhóm chat.",
+      },
+      "zh-CN": {
+        name: "多人垫付分账计算器",
+        description:
+          "旅行或聚会时多人垫付了费用？输入每个人的垫付总额，自动算出均摊后谁该转给谁多少钱，还能复制转账明细发到群聊。",
+      },
+      "zh-TW": {
+        name: "多人代墊分帳計算機",
+        description:
+          "旅遊或聚餐時有好幾個人先付了錢？輸入每個人的代墊總額，算出平分後誰該轉多少錢給誰，還能複製轉帳明細貼到群組聊天室。",
+      },
+    },
+    relatedTools: [
+      "bill-splitter",
+      "tip-calculator",
+      "monthly-budget-calculator",
+      "fuel-cost-calculator",
+    ],
+  },
+  {
     slug: "gs1-barcode-parser",
     category: "developer",
     icon: "barcode",
@@ -173291,6 +173429,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pricing-calculations"],
     relatedTools: ["unit-price-calculator", "sales-tax-calculator"],
+  },
+  "group-expense-calculator": {
+    slug: "group-expense-calculator",
+    category: "finance",
+    icon: "users-round",
+    tags: [
+      "group expense calculator",
+      "shared expense splitter",
+      "who owes whom",
+      "split trip expenses",
+      "settle up",
+      "split costs",
+      "group reimbursement",
+      "multiple payers",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم المصاريف المشتركة",
+        description:
+          "قسّم المصاريف بالتساوي بعد أن يدفع عدة أشخاص عن المجموعة. أدخل إجمالي ما دفعه كل شخص واعرف من يدفع لمن وكم، ثم انسخ تفاصيل التحويلات إلى محادثة المجموعة.",
+      },
+      de: {
+        name: "Gruppenausgaben aufteilen",
+        description:
+          "Teile gemeinsame Ausgaben gleichmäßig auf. Gib ein, wer wie viel ausgelegt hat, sieh, wer wem wie viel schuldet, und kopiere die Zahlungen in den Gruppenchat.",
+      },
+      en: {
+        name: "Group Expense Calculator",
+        description:
+          "Split shared expenses equally after several people have paid. Enter each person's total, see who owes whom and copy the transfers for your group chat.",
+      },
+      es: {
+        name: "Calculadora de gastos compartidos",
+        description:
+          "Reparte los gastos del grupo a partes iguales. Introduce lo que pagó cada persona, averigua quién debe dinero a quién y copia los pagos para el chat del grupo.",
+      },
+      fr: {
+        name: "Calculateur de dépenses partagées",
+        description:
+          "Partagez les dépenses du groupe à parts égales. Indiquez les sommes avancées par chacun, voyez qui doit combien à qui et copiez les remboursements à effectuer.",
+      },
+      he: {
+        name: "מחשבון חלוקת הוצאות משותפות",
+        description:
+          "חלקו הוצאות שווה בשווה אחרי שכמה אנשים שילמו עבור הקבוצה. הזינו כמה שילם כל אחד, בדקו מי חייב למי וכמה והעתיקו את פרטי ההעברות לצ׳אט הקבוצתי.",
+      },
+      hi: {
+        name: "साझा खर्च बाँटने का कैलकुलेटर",
+        description:
+          "जब कई लोगों ने ग्रुप के लिए पैसे दिए हों, तो खर्च बराबर बाँटें। हर व्यक्ति की दी हुई कुल रकम डालें, देखें कि किसे किसको कितना देना है और हिसाब ग्रुप चैट में भेजने के लिए कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Patungan Grup",
+        description:
+          "Bagi rata pengeluaran yang sudah dibayar beberapa orang. Masukkan total pembayaran tiap orang, lihat siapa harus membayar siapa, lalu salin rincian transfer ke obrolan grup.",
+      },
+      it: {
+        name: "Calcolatore di spese condivise",
+        description:
+          "Dividi le spese di gruppo in parti uguali. Inserisci quanto ha pagato ciascuno, scopri chi deve rimborsare chi e copia i rimborsi per la chat di gruppo.",
+      },
+      ja: {
+        name: "立て替え精算ツール",
+        description:
+          "旅行やイベントで複数人が立て替えた費用を均等に精算。各自の支払総額を入力すると、誰が誰にいくら払うかがわかります。送金先と金額をコピーしてグループチャットで共有できます。",
+      },
+      ko: {
+        name: "모임 경비 정산 계산기",
+        description:
+          "여행이나 모임에서 여러 명이 먼저 낸 비용을 똑같이 나눠 정산하세요. 각자 결제한 총액을 입력하면 누가 누구에게 얼마를 보내야 하는지 확인하고 단체 채팅방에 공유할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Perbelanjaan Bersama",
+        description:
+          "Bahagikan perbelanjaan sama rata selepas beberapa orang membuat bayaran. Masukkan jumlah bayaran setiap orang, semak siapa perlu membayar siapa dan salin butiran pindahan ke sembang kumpulan.",
+      },
+      nl: {
+        name: "Groepskosten verdelen",
+        description:
+          "Verdeel gezamenlijke kosten gelijk. Vul in hoeveel iedereen heeft voorgeschoten, bekijk wie aan wie moet betalen en kopieer de bedragen naar de groepschat.",
+      },
+      no: {
+        name: "Fordel fellesutgifter",
+        description:
+          "Del fellesutgiftene likt når flere har lagt ut penger. Oppgi beløpet for hver person, se hvem som skylder hvem penger, og kopier oppgjøret til gruppechatten.",
+      },
+      pl: {
+        name: "Kalkulator podziału wydatków",
+        description:
+          "Podziel wspólne wydatki po równo. Wpisz, ile zapłaciła każda osoba, sprawdź, kto komu i ile ma oddać, i skopiuj listę przelewów na czat grupowy.",
+      },
+      pt: {
+        name: "Calculadora de despesas em grupo",
+        description:
+          "Divida as despesas do grupo em partes iguais. Informe quanto cada pessoa pagou, veja quem deve a quem e copie os pagamentos para a conversa do grupo.",
+      },
+      ru: {
+        name: "Калькулятор общих расходов",
+        description:
+          "Разделите общие расходы поровну. Укажите, сколько заплатил каждый, узнайте, кто кому и сколько должен, и скопируйте список переводов в групповой чат.",
+      },
+      sv: {
+        name: "Dela gemensamma utgifter",
+        description:
+          "Dela kostnaderna lika när flera har lagt ut pengar. Ange hur mycket var och en har betalat, se vem som är skyldig vem och kopiera resultatet till gruppchatten.",
+      },
+      th: {
+        name: "เครื่องคำนวณหารค่าใช้จ่ายกลุ่ม",
+        description:
+          "หารค่าใช้จ่ายเท่ากันเมื่อหลายคนออกเงินไปก่อน กรอกยอดที่แต่ละคนจ่าย ดูว่าใครต้องโอนให้ใครเท่าไร แล้วคัดลอกรายละเอียดไปส่งในแชตกลุ่ม",
+      },
+      tr: {
+        name: "Ortak Masraf Hesaplama",
+        description:
+          "Grup harcamalarını eşit bölüşün. Herkesin ödediği tutarı girin, kimin kime ne kadar borcu olduğunu görün ve ödeme listesini grup sohbetine kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chia tiền nhóm",
+        description:
+          "Chia đều chi phí khi nhiều người đã ứng tiền cho cả nhóm. Nhập tổng số tiền từng người đã trả, xem ai cần chuyển bao nhiêu cho ai và sao chép kết quả vào nhóm chat.",
+      },
+      "zh-CN": {
+        name: "多人垫付分账计算器",
+        description:
+          "旅行或聚会时多人垫付了费用？输入每个人的垫付总额，自动算出均摊后谁该转给谁多少钱，还能复制转账明细发到群聊。",
+      },
+      "zh-TW": {
+        name: "多人代墊分帳計算機",
+        description:
+          "旅遊或聚餐時有好幾個人先付了錢？輸入每個人的代墊總額，算出平分後誰該轉多少錢給誰，還能複製轉帳明細貼到群組聊天室。",
+      },
+    },
+    relatedTools: [
+      "bill-splitter",
+      "tip-calculator",
+      "monthly-budget-calculator",
+      "fuel-cost-calculator",
+    ],
   },
   "gs1-barcode-parser": {
     slug: "gs1-barcode-parser",

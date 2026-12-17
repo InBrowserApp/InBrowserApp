@@ -1773,6 +1773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de despesas em grupo",
+    slug: "group-expense-calculator",
+  },
+  {
     category: "developer",
     name: "Analisador de códigos de barras GS1",
     slug: "gs1-barcode-parser",

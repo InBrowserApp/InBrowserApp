@@ -361,6 +361,7 @@
     "@tool/graphql-schema-explorer": "workspace:*",
     "@tool/graphviz-dot-previewer": "workspace:*",
     "@tool/gross-margin-markup-calculator": "workspace:*",
+    "@tool/group-expense-calculator": "workspace:*",
     "@tool/gs1-barcode-parser": "workspace:*",
     "@tool/gtfs-viewer": "workspace:*",
     "@tool/guitar-chord-finder": "workspace:*",
