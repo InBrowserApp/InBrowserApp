@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "math",
+    name: "Adult BMI Calculator",
+    slug: "bmi-calculator",
+  },
+  {
     category: "geo",
     name: "Borehole Log Generator",
     slug: "borehole-log-generator",

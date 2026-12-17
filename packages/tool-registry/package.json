@@ -104,6 +104,7 @@
     "@tool/blake2s-hash-text-or-file": "workspace:*",
     "@tool/blake3-hash-text-or-file": "workspace:*",
     "@tool/bluetooth-le-explorer": "workspace:*",
+    "@tool/bmi-calculator": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",
     "@tool/box-plot-maker": "workspace:*",
     "@tool/bpm-detector": "workspace:*",

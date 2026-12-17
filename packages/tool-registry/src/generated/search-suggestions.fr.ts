@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "math",
+    name: "Calculateur d’IMC pour adultes",
+    slug: "bmi-calculator",
+  },
+  {
     category: "geo",
     name: "Générateur de coupes de sondage",
     slug: "borehole-log-generator",

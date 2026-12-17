@@ -1,0 +1,4 @@
+{
+  "name": "BMI-kalkylator för vuxna",
+  "description": "Beräkna kroppsmasseindex (BMI) utifrån längd och vikt i metriska eller brittiska enheter. Se CDC:s referensintervall för vuxna från 20 år."
+}

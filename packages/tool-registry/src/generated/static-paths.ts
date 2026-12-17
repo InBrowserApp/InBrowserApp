@@ -8926,6 +8926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bmi-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "de",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "en",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "es",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "he",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "id",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "it",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "no",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "th",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bmi-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },
