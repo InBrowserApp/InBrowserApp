@@ -1137,6 +1137,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vcard-csv-converter": () => import("@tool/vcard-csv-converter/page"),
   "vcard-generator": () => import("@tool/vcard-generator/page"),
   "vcf-merger": () => import("@tool/vcf-merger/page"),
+  "venn-diagram-maker": () => import("@tool/venn-diagram-maker/page"),
   "verify-pdf-signatures": () => import("@tool/verify-pdf-signatures/page"),
   "video-audio-editor": () => import("@tool/video-audio-editor/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),

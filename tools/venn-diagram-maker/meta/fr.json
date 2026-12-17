@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de diagrammes de Venn",
+  "description": "Créez un diagramme de Venn à partir de deux ou trois listes. Comptez les éléments communs ou propres à chaque ensemble, copiez ceux d’une zone et téléchargez le diagramme en PNG ou SVG."
+}

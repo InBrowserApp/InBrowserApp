@@ -4603,6 +4603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "diagram",
+    name: "Generador de diagramas de Venn",
+    slug: "venn-diagram-maker",
+  },
+  {
     category: "pdf",
     name: "Verificar firmas digitales en PDF",
     slug: "verify-pdf-signatures",

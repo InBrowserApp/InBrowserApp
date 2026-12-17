@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di diagrammi di Venn",
+  "description": "Crea un diagramma di Venn da due o tre elenchi. Conta gli elementi esclusivi e quelli in comune, copia gli elementi di ogni regione e scarica il diagramma in PNG o SVG."
+}

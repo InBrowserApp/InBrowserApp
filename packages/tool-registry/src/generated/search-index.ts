@@ -118948,6 +118948,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "venn-diagram-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "text"],
+    icon: "blend",
+    tags: [
+      "venn diagram maker",
+      "venn diagram generator",
+      "two sets",
+      "three sets",
+      "compare lists",
+      "set intersection",
+      "union",
+      "overlap",
+      "PNG",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد مخططات فن",
+        description:
+          "أنشئ مخطط فن من قائمتين أو ثلاث. احسب عدد العناصر المنفردة والمشتركة، وانسخ عناصر أي منطقة ونزّل المخطط بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Venn-Diagramm erstellen",
+        description:
+          "Erstelle aus zwei oder drei Listen ein Venn-Diagramm. Zähle gemeinsame Elemente, kopiere sie pro Bereich und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Venn Diagram Maker",
+        description:
+          "Make a Venn diagram from two or three lists. Count unique and shared items, copy the members of any region and download a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de diagramas de Venn",
+        description:
+          "Crea un diagrama de Venn con dos o tres listas. Cuenta los elementos exclusivos y comunes, copia los de cada región y descarga el diagrama en PNG o SVG.",
+      },
+      fr: {
+        name: "Générateur de diagrammes de Venn",
+        description:
+          "Créez un diagramme de Venn à partir de deux ou trois listes. Comptez les éléments communs ou propres à chaque ensemble, copiez ceux d’une zone et téléchargez le diagramme en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל דיאגרמות ון",
+        description:
+          "צרו דיאגרמת ון משתיים או שלוש רשימות. בדקו כמה איברים ייחודיים ומשותפים יש בהן, העתיקו את האיברים מכל אזור והורידו את הדיאגרמה כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "वेन आरेख मेकर",
+        description:
+          "दो या तीन सूचियों से वेन आरेख बनाएँ। अलग-अलग और साझा तत्व गिनें, किसी भी क्षेत्र के तत्व कॉपी करें और आरेख PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Venn",
+        description:
+          "Buat diagram Venn dari dua atau tiga daftar. Hitung anggota unik dan anggota bersama, salin isi setiap daerah, lalu unduh diagram dalam format PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di diagrammi di Venn",
+        description:
+          "Crea un diagramma di Venn da due o tre elenchi. Conta gli elementi esclusivi e quelli in comune, copia gli elementi di ogni regione e scarica il diagramma in PNG o SVG.",
+      },
+      ja: {
+        name: "ベン図作成ツール",
+        description:
+          "2つまたは3つのリストからベン図を作成します。各集合に固有の要素や共通する要素の数を調べ、領域ごとの要素をコピーしたり、図をPNGやSVGで保存したりできます。",
+      },
+      ko: {
+        name: "벤 다이어그램 만들기",
+        description:
+          "목록 두 개 또는 세 개로 벤 다이어그램을 만드세요. 각 집합에만 있는 원소와 공통 원소의 개수를 확인하고, 영역별 원소를 복사하거나 그림을 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Gambar Rajah Venn",
+        description:
+          "Bina gambar rajah Venn daripada dua atau tiga senarai. Kira unsur unik dan sepunya, salin unsur dalam mana-mana rantau dan muat turun gambar rajah sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Venndiagram maken",
+        description:
+          "Maak een venndiagram van twee of drie lijsten. Tel unieke en gedeelde elementen, kopieer ze per gebied en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et Venn-diagram",
+        description:
+          "Lag et Venn-diagram av to eller tre lister. Tell unike og felles elementer, kopier elementene i et område og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator diagramów Venna",
+        description:
+          "Utwórz diagram Venna z dwóch lub trzech list. Policz elementy unikalne i wspólne, skopiuj zawartość wybranego obszaru i pobierz diagram w formacie PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de diagramas de Venn",
+        description:
+          "Crie um diagrama de Venn com duas ou três listas. Conte os elementos exclusivos e os comuns, copie os de cada região e baixe o diagrama em PNG ou SVG.",
+      },
+      ru: {
+        name: "Генератор диаграмм Венна",
+        description:
+          "Постройте диаграмму Венна по двум или трём спискам. Подсчитайте уникальные и общие элементы, скопируйте содержимое любой области и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa ett venndiagram",
+        description:
+          "Skapa ett venndiagram av två eller tre listor. Räkna unika och gemensamma element, kopiera dem per område och ladda ned diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพเวนน์",
+        description:
+          "สร้างแผนภาพเวนน์จากรายการ 2 หรือ 3 ชุด นับสมาชิกที่มีเฉพาะในแต่ละเซตและสมาชิกที่มีร่วมกัน คัดลอกสมาชิกจากบริเวณที่เลือกและดาวน์โหลดภาพ PNG หรือ SVG",
+      },
+      tr: {
+        name: "Venn Şeması Oluşturucu",
+        description:
+          "İki veya üç listeden Venn şeması oluşturun. Ortak ve her kümeye özgü elemanları sayın, seçtiğiniz bölgenin elemanlarını kopyalayın ve şemayı PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo sơ đồ Venn",
+        description:
+          "Tạo sơ đồ Venn từ hai hoặc ba danh sách. Đếm các phần tử riêng và chung, sao chép phần tử trong từng vùng và tải sơ đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "维恩图生成器",
+        description:
+          "用两份或三份列表绘制维恩图，统计各集合独有和共有的元素数量。查看并复制任意区域的元素，下载 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "文氏圖產生器",
+        description:
+          "用兩份或三份清單繪製文氏圖，統計各集合獨有和共有的元素數量。可複製任一區域的元素，並下載 PNG 或 SVG 圖片。",
+      },
+    },
+  },
+  {
     slug: "verify-pdf-signatures",
     category: "pdf",
     icon: "file-check",

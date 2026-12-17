@@ -7,7 +7,7 @@ import { BookOpen, Download, Eraser } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Pie } from "./chart"
 import { analyze } from "./core/pie"
-import { chartSvg, chartPng } from "./export"
+import { chartSvg, chartPng } from "@workspace/ui/lib/chart-export"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
