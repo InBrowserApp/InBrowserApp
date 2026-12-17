@@ -46943,6 +46943,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "habit-tracker",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "habit tracker",
+      "daily habit tracker",
+      "streak counter",
+      "routine tracker",
+      "monthly habit calendar",
+      "daily check-in",
+      "habit log",
+    ],
+    locales: {
+      ar: {
+        name: "متتبّع العادات اليومية",
+        description:
+          "تتبّع عاداتك اليومية على تقويم شهري. سجّل إنجاز اليوم واطّلع على عدد الأيام المتتالية. احفظ تقدّمك في هذا المتصفح ونزّل سجلّك دون إنشاء حساب.",
+      },
+      de: {
+        name: "Gewohnheitstracker",
+        description:
+          "Hake tägliche Gewohnheiten ab und sieh deine aktuelle Serie im Monatskalender. Speichere Fortschritte im Browser und lade den Verlauf ohne Anmeldung herunter.",
+      },
+      en: {
+        name: "Habit Tracker",
+        description:
+          "Track daily habits online, check off today and see your current streak on a monthly calendar. Save progress in this browser and download your history without signing up.",
+      },
+      es: {
+        name: "Seguimiento de hábitos",
+        description:
+          "Marca tus hábitos diarios en un calendario mensual y consulta tu racha actual. Guarda el progreso en el navegador y descarga el historial sin registrarte.",
+      },
+      fr: {
+        name: "Suivi des habitudes",
+        description:
+          "Suivez vos habitudes et votre série en cours sur un calendrier mensuel. Enregistrez vos progrès dans le navigateur et téléchargez l’historique sans compte.",
+      },
+      he: {
+        name: "מעקב הרגלים יומי",
+        description:
+          "עקבו אחר הרגלים יומיים בלוח שנה חודשי, סמנו מה ביצעתם היום ובדקו כמה ימים נמשך הרצף הנוכחי. שמרו את ההתקדמות בדפדפן והורידו את ההיסטוריה ללא הרשמה.",
+      },
+      hi: {
+        name: "हैबिट ट्रैकर",
+        description:
+          "अपनी रोज़ की आदतों का रिकॉर्ड रखें। आज का काम पूरा होने पर टिक लगाएँ और मासिक कैलेंडर पर देखें कि कितने दिनों से सिलसिला जारी है। बिना साइन अप किए इसी ब्राउज़र में प्रगति सेव करें और रिकॉर्ड डाउनलोड करें।",
+      },
+      id: {
+        name: "Pelacak Kebiasaan",
+        description:
+          "Pantau kebiasaan harian, centang kegiatan hari ini, dan lihat berapa hari berturut-turut Anda melakukannya di kalender bulanan. Simpan progres di browser ini dan unduh riwayat tanpa mendaftar.",
+      },
+      it: {
+        name: "Monitoraggio delle abitudini",
+        description:
+          "Spunta le abitudini quotidiane sul calendario mensile e conta i giorni consecutivi. Salva i progressi nel browser e scarica lo storico senza account.",
+      },
+      ja: {
+        name: "習慣トラッカー",
+        description:
+          "毎日の習慣を記録し、今日の分をチェック。月間カレンダーで達成日や現在の連続日数を確認できます。記録はブラウザーに保存され、登録なしで履歴をダウンロードできます。",
+      },
+      ko: {
+        name: "습관 트래커",
+        description:
+          "매일 실천한 습관을 체크하고 월별 달력에서 실천한 날짜와 현재 연속 일수를 확인하세요. 기록은 이 브라우저에 저장되며 가입 없이 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjejak Tabiat",
+        description:
+          "Jejaki tabiat harian, tandakan aktiviti hari ini dan lihat bilangan hari berturut-turut pada kalendar bulanan. Simpan kemajuan dalam pelayar ini dan muat turun rekod tanpa mendaftar.",
+      },
+      nl: {
+        name: "Gewoontes bijhouden",
+        description:
+          "Vink dagelijkse gewoontes af en bekijk je huidige reeks op de maandkalender. Bewaar je voortgang in je browser en download je geschiedenis zonder account.",
+      },
+      no: {
+        name: "Følg med på vanene dine",
+        description:
+          "Kryss av i månedskalenderen og se hvor mange dager på rad du har holdt på vanene dine. Lagre fremgangen i nettleseren og last ned loggen uten konto.",
+      },
+      pl: {
+        name: "Śledzenie nawyków",
+        description:
+          "Zaznaczaj codzienne nawyki i sprawdzaj długość bieżącej serii w kalendarzu miesięcznym. Zapisuj postępy w przeglądarce i pobieraj historię bez rejestracji.",
+      },
+      pt: {
+        name: "Rastreador de hábitos",
+        description:
+          "Marque seus hábitos diários no calendário mensal e veja sua sequência atual. Salve o progresso no navegador e baixe o histórico sem fazer cadastro.",
+      },
+      ru: {
+        name: "Трекер привычек",
+        description:
+          "Отмечайте ежедневные привычки в календаре и следите за серией дней подряд. Сохраняйте прогресс в браузере и скачивайте историю без регистрации.",
+      },
+      sv: {
+        name: "Följ dina vanor",
+        description:
+          "Bocka av dina vanor i kalendern och se hur många dagar i rad du har hållit fast vid dem. Spara framstegen i webbläsaren och ladda ner historiken utan konto.",
+      },
+      th: {
+        name: "เครื่องมือติดตามนิสัย",
+        description:
+          "ติดตามนิสัยรายวันออนไลน์ ทำเครื่องหมายเมื่อทำสำเร็จวันนี้ ดูวันที่ทำได้และจำนวนวันต่อเนื่องบนปฏิทินรายเดือน บันทึกความคืบหน้าในเบราว์เซอร์และดาวน์โหลดประวัติได้โดยไม่ต้องสมัครสมาชิก",
+      },
+      tr: {
+        name: "Alışkanlık Takibi",
+        description:
+          "Günlük alışkanlıklarınızı aylık takvimde işaretleyin ve güncel serinizi görün. İlerlemenizi tarayıcıda saklayın, üye olmadan geçmişinizi indirin.",
+      },
+      vi: {
+        name: "Theo dõi thói quen",
+        description:
+          "Đánh dấu thói quen đã thực hiện hôm nay và xem chuỗi ngày liên tiếp trên lịch tháng. Lưu tiến độ trong trình duyệt và tải lịch sử xuống mà không cần đăng ký.",
+      },
+      "zh-CN": {
+        name: "习惯打卡日历",
+        description:
+          "在线记录每天的习惯，勾选今天完成的项目，在月历上查看打卡记录和当前连续天数。进度保存在当前浏览器中，无需注册即可下载历史记录。",
+      },
+      "zh-TW": {
+        name: "習慣追蹤器",
+        description:
+          "線上記錄每日習慣，勾選今天完成的項目，在月曆上查看打卡紀錄和目前連續天數。進度儲存在目前的瀏覽器中，免註冊即可下載歷史紀錄。",
+      },
+    },
+  },
+  {
     slug: "har-analyzer",
     category: "network",
     icon: "network",
