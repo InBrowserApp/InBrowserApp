@@ -102877,6 +102877,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "speed-distance-time-calculator",
+    category: "math",
+    secondaryCategories: ["time", "science"],
+    icon: "gauge",
+    tags: [
+      "speed distance time calculator",
+      "average speed",
+      "travel time",
+      "driving distance",
+      "mph",
+      "km/h",
+      "knots",
+      "distance formula",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السرعة والمسافة والزمن",
+        description:
+          "احسب السرعة المتوسطة أو المسافة أو زمن الرحلة من القيمتين الأخريين. استخدم الأميال والكيلومترات والأمتار والأميال البحرية، وأدخل الزمن بالساعات والدقائق والثواني.",
+      },
+      de: {
+        name: "Geschwindigkeit, Strecke und Zeit berechnen",
+        description:
+          "Berechne Durchschnittsgeschwindigkeit, Strecke oder Fahrzeit aus den beiden anderen Werten. Kombiniere Kilometer, Meter, Meilen und Seemeilen.",
+      },
+      en: {
+        name: "Speed, Distance and Time Calculator",
+        description:
+          "Find average speed, distance or travel time from the other two values. Mix miles, kilometers, meters and nautical miles, and enter hours, minutes and seconds.",
+      },
+      es: {
+        name: "Calculadora de velocidad, distancia y tiempo",
+        description:
+          "Calcula la velocidad media, la distancia o el tiempo de viaje. Combina kilómetros, metros, millas y millas náuticas. Usa horas, minutos y segundos.",
+      },
+      fr: {
+        name: "Calculateur de vitesse, de distance et de temps",
+        description:
+          "Calculez la vitesse moyenne, la distance ou le temps de trajet à partir des deux autres valeurs. Combinez mètres, kilomètres, miles et milles marins.",
+      },
+      he: {
+        name: "מחשבון מהירות, מרחק וזמן",
+        description:
+          "חשבו מהירות ממוצעת, מרחק או זמן נסיעה לפי שני הנתונים האחרים. שלבו מיילים, קילומטרים, מטרים ומיילים ימיים והזינו זמן בשעות, בדקות ובשניות.",
+      },
+      hi: {
+        name: "गति, दूरी और समय कैलकुलेटर",
+        description:
+          "दो मान डालकर औसत चाल, दूरी या यात्रा का समय निकालें। मील, किलोमीटर, मीटर और समुद्री मील का एक साथ इस्तेमाल करें और समय घंटे, मिनट और सेकंड में डालें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan, Jarak, dan Waktu",
+        description:
+          "Hitung kecepatan rata-rata, jarak, atau waktu tempuh dari dua nilai lainnya. Gunakan mil, kilometer, meter, dan mil laut serta masukkan jam, menit, dan detik.",
+      },
+      it: {
+        name: "Calcolatore di velocità, distanza e tempo",
+        description:
+          "Calcola la velocità media, la distanza o il tempo di percorrenza dagli altri due valori. Combina chilometri, metri, miglia e miglia nautiche.",
+      },
+      ja: {
+        name: "速さ・距離・時間の計算ツール",
+        description:
+          "平均の速さ、距離、所要時間のうち、2つの値から残りの1つを計算します。マイル、キロメートル、メートル、海里を組み合わせて使え、時間は時・分・秒で入力できます。",
+      },
+      ko: {
+        name: "속력·거리·시간 계산기",
+        description:
+          "평균 속력, 이동 거리, 소요 시간 중 두 값을 입력해 나머지 하나를 구하세요. 마일, 킬로미터, 미터, 해리를 조합할 수 있으며 시간은 시·분·초로 입력합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan, Jarak dan Masa",
+        description:
+          "Kira kelajuan purata, jarak atau masa perjalanan daripada dua nilai yang lain. Gabungkan unit batu, kilometer, meter dan batu nautika serta masukkan jam, minit dan saat.",
+      },
+      nl: {
+        name: "Snelheid, afstand en tijd berekenen",
+        description:
+          "Bereken de gemiddelde snelheid, afstand of reistijd met de andere twee waarden. Combineer kilometers, meters, mijlen en zeemijlen en vul de tijd in.",
+      },
+      no: {
+        name: "Beregn fart, strekning og tid",
+        description:
+          "Beregn gjennomsnittsfart, strekning eller reisetid ut fra de to andre verdiene. Kombiner kilometer, meter, engelske mil og nautiske mil.",
+      },
+      pl: {
+        name: "Kalkulator prędkości, drogi i czasu",
+        description:
+          "Oblicz średnią prędkość, drogę lub czas podróży na podstawie dwóch pozostałych wartości. Używaj kilometrów, metrów, mil lądowych i mil morskich.",
+      },
+      pt: {
+        name: "Calculadora de velocidade, distância e tempo",
+        description:
+          "Calcule a velocidade média, a distância ou o tempo de viagem. Combine quilômetros, metros, milhas e milhas náuticas. Informe horas, minutos e segundos.",
+      },
+      ru: {
+        name: "Калькулятор скорости, расстояния и времени",
+        description:
+          "Рассчитайте среднюю скорость, расстояние или время в пути по двум другим величинам. Используйте километры, метры, сухопутные и морские мили.",
+      },
+      sv: {
+        name: "Beräkna hastighet, sträcka och tid",
+        description:
+          "Räkna ut medelhastighet, sträcka eller restid med hjälp av de två andra värdena. Kombinera kilometer, meter, engelska mil och nautiska mil.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราเร็ว ระยะทาง และเวลา",
+        description:
+          "หาอัตราเร็วเฉลี่ย ระยะทาง หรือเวลาเดินทางจากอีกสองค่าที่ทราบ เลือกใช้ไมล์ กิโลเมตร เมตร และไมล์ทะเลร่วมกันได้ พร้อมป้อนเวลาเป็นชั่วโมง นาที และวินาที",
+      },
+      tr: {
+        name: "Hız, Mesafe ve Süre Hesaplama",
+        description:
+          "İki değeri girerek ortalama hızı, mesafeyi veya yolculuk süresini hesaplayın. Kilometre, metre, mil ve deniz mili ile saat, dakika ve saniye kullanın.",
+      },
+      vi: {
+        name: "Tính tốc độ, quãng đường và thời gian",
+        description:
+          "Tính tốc độ trung bình, quãng đường hoặc thời gian di chuyển từ hai giá trị đã biết. Kết hợp các đơn vị dặm, kilômét, mét và hải lý, nhập thời gian theo giờ, phút và giây.",
+      },
+      "zh-CN": {
+        name: "速度、路程和时间计算器",
+        description:
+          "输入任意两项，计算平均速度、路程或行程用时。支持英里、公里、米和海里之间的换算，时间可按小时、分钟和秒输入。",
+      },
+      "zh-TW": {
+        name: "速率、距離與時間計算機",
+        description:
+          "輸入任兩項數值，計算平均速率、移動距離或所需時間。支援英里、公里、公尺與海里換算，時間可分別輸入小時、分鐘和秒。",
+      },
+    },
+  },
+  {
     slug: "spf-record-validator",
     category: "network",
     icon: "mail",

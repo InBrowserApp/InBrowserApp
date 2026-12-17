@@ -73234,6 +73234,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "speed-distance-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "speed-distance-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "spf-record-validator",
     language: "ar",
   },

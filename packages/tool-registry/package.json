@@ -803,6 +803,7 @@
     "@tool/slug-generator": "workspace:*",
     "@tool/sm3-hash-text-or-file": "workspace:*",
     "@tool/solution-concentration-calculator": "workspace:*",
+    "@tool/speed-distance-time-calculator": "workspace:*",
     "@tool/spf-record-validator": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
     "@tool/sprite-sheet-tool": "workspace:*",

@@ -3983,6 +3983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "गति, दूरी और समय कैलकुलेटर",
+    slug: "speed-distance-time-calculator",
+  },
+  {
     category: "network",
     name: "SPF रिकॉर्ड सिंटैक्स चेकर",
     slug: "spf-record-validator",

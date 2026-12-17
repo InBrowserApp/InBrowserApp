@@ -995,6 +995,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sm3-hash-text-or-file": () => import("@tool/sm3-hash-text-or-file/page"),
   "solution-concentration-calculator": () =>
     import("@tool/solution-concentration-calculator/page"),
+  "speed-distance-time-calculator": () =>
+    import("@tool/speed-distance-time-calculator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
   "sprite-sheet-tool": () => import("@tool/sprite-sheet-tool/page"),
