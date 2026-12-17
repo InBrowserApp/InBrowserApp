@@ -44,7 +44,9 @@ export function paint(
   area: Crop,
   side: number
 ) {
-  canvas.width = canvas.height = side
+  // Reset the clip and clear transparent pixels on every draw.
+  canvas.width = side
+  if (canvas.height !== side) canvas.height = side
   const ctx = canvas.getContext("2d")
   if (!ctx) throw new Error("Canvas unavailable")
   ctx.beginPath()

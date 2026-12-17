@@ -154,6 +154,32 @@ test("supports preview, keyboard, pointer, zoom, reset and transparent PNG", asy
   )
 })
 
+test("zoom and reset end an active drag", async () => {
+  const pick = setup()
+  pick()
+  const canvas = await screen.findByRole("img", { name: m.preview })
+  canvas.setPointerCapture = vi.fn()
+  const slider = screen.getByRole("slider")
+  const down = () =>
+    fireEvent.pointerDown(canvas, {
+      pointerId: 1,
+      isPrimary: true,
+      button: 0,
+      clientX: 10,
+      clientY: 10,
+    })
+  const move = () =>
+    fireEvent.pointerMove(canvas, { pointerId: 1, clientX: 50, clientY: 10 })
+  down()
+  fireEvent.change(slider, { target: { value: "200" } })
+  move()
+  expect(draw.mock.lastCall!.slice(1, 5)).toEqual([200, 100, 200, 200])
+  down()
+  fireEvent.click(screen.getByText(m.reset))
+  move()
+  expect(draw.mock.lastCall!.slice(1, 5)).toEqual([100, 0, 400, 400])
+})
+
 test("handles oversize files and unavailable canvas", async () => {
   load.mockResolvedValueOnce({ ...source, width: 6000, height: 5000 })
   await expect(openImage(file)).rejects.toThrow("Image too large")

@@ -111,17 +111,20 @@ function Editor({
         {m.failed}
       </p>
     )
-  function move(start: Crop, dx: number, dy: number) {
-    setArea(
-      crop(
-        source,
-        start.zoom,
-        start.x + start.size / 2 - dx,
-        start.y + start.size / 2 - dy
-      )
+  function reposition(start: Crop, dx: number, dy: number, zoom = start.zoom) {
+    return crop(
+      source,
+      zoom,
+      start.x + start.size / 2 - dx,
+      start.y + start.size / 2 - dy
     )
   }
+  function adjust(next: Crop) {
+    drag.current = null
+    setArea(next)
+  }
   async function save() {
+    drag.current = null
     setStatus("saving")
     try {
       const blob = await exportPng(source, area)
@@ -160,10 +163,12 @@ function Editor({
           if (saving || !start || start.pointerId !== e.pointerId) return
           const scale =
             start.area.size / e.currentTarget.getBoundingClientRect().width
-          move(
-            start.area,
-            (e.clientX - start.x) * scale,
-            (e.clientY - start.y) * scale
+          setArea(
+            reposition(
+              start.area,
+              (e.clientX - start.x) * scale,
+              (e.clientY - start.y) * scale
+            )
           )
         }}
         onKeyDown={(e) => {
@@ -178,7 +183,7 @@ function Editor({
           const offset = delta[e.key]
           if (offset) {
             e.preventDefault()
-            move(area, ...offset)
+            adjust(reposition(area, ...offset))
           }
         }}
       />
@@ -202,14 +207,7 @@ function Editor({
             disabled={saving}
             aria-valuetext={zoom}
             onChange={(e) =>
-              setArea(
-                crop(
-                  source,
-                  e.currentTarget.valueAsNumber,
-                  area.x + area.size / 2,
-                  area.y + area.size / 2
-                )
-              )
+              adjust(reposition(area, 0, 0, e.currentTarget.valueAsNumber))
             }
           />
         </label>
@@ -227,7 +225,7 @@ function Editor({
           <Button
             disabled={saving}
             variant="outline"
-            onClick={() => setArea(crop(source))}
+            onClick={() => adjust(crop(source))}
           >
             <RotateCcw />
             {m.reset}
