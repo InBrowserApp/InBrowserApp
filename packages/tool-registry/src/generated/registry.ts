@@ -96101,6 +96101,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["craft-pattern-design"],
   },
   {
+    slug: "quote-image-maker",
+    category: "image",
+    secondaryCategories: ["text"],
+    icon: "quote",
+    tags: [
+      "quote image maker",
+      "quote maker",
+      "quote generator",
+      "quote poster",
+      "text to image",
+      "quote card",
+      "quote graphic",
+      "social media",
+      "PNG",
+      "typography",
+    ],
+    locales: {
+      ar: {
+        name: "صانع صور الاقتباسات",
+        description:
+          "حوّل كلماتك إلى صورة اقتباس مع اسم مؤلف أو مصدر اختياري. اختر التصميم والخط والحجم، وعاين التنسيق ونزّل ⁦PNG⁩ بلا علامة مائية.",
+      },
+      de: {
+        name: "Zitatbild erstellen",
+        description:
+          "Verwandle deine Worte in ein Zitatbild mit optionaler Angabe von Autor oder Quelle. Wähle Design, Schrift und Größe, prüfe die Vorschau und lade ein PNG ohne Wasserzeichen herunter.",
+      },
+      en: {
+        name: "Quote Image Maker",
+        description:
+          "Turn your words into a quote image with an optional author or source. Choose a design, font and size, preview the layout and download a PNG without a watermark.",
+      },
+      es: {
+        name: "Creador de imágenes con frases",
+        description:
+          "Convierte tus palabras en una imagen con una cita y un autor o fuente opcional. Elige un diseño, una fuente y un tamaño, previsualiza la composición y descarga un PNG sin marca de agua.",
+      },
+      fr: {
+        name: "Créateur d’images de citations",
+        description:
+          "Transformez vos mots en image de citation avec un auteur ou une source facultative. Choisissez un modèle, une police et une taille, prévisualisez la mise en page et téléchargez un PNG sans filigrane.",
+      },
+      he: {
+        name: "יצירת תמונת ציטוט",
+        description:
+          "הפכו את המילים שלכם לתמונת ציטוט עם אפשרות לציין מחבר או מקור. בחרו עיצוב, גופן וגודל, צפו בתוצאה והורידו ⁦PNG⁩ ללא סימן מים.",
+      },
+      hi: {
+        name: "उद्धरण इमेज मेकर",
+        description:
+          "अपने शब्दों से उद्धरण इमेज बनाएँ और चाहें तो लेखक या स्रोत जोड़ें। डिज़ाइन, फ़ॉन्ट और आकार चुनें, प्रीव्यू देखें और बिना वॉटरमार्क PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Kutipan",
+        description:
+          "Ubah kata-kata Anda menjadi gambar kutipan dengan nama penulis atau sumber opsional. Pilih desain, font, dan ukuran, lihat pratinjau, lalu unduh PNG tanpa tanda air.",
+      },
+      it: {
+        name: "Creatore di immagini con citazioni",
+        description:
+          "Trasforma le tue parole in un’immagine con citazione e autore o fonte facoltativi. Scegli design, carattere e dimensioni, visualizza l’anteprima e scarica un PNG senza filigrana.",
+      },
+      ja: {
+        name: "引用画像メーカー",
+        description:
+          "文章を引用画像にして、作者や出典を追加できます。デザイン、フォント、サイズを選び、レイアウトを確認して透かしなしのPNGをダウンロードできます。",
+      },
+      ko: {
+        name: "인용문 이미지 만들기",
+        description:
+          "문구를 인용문 이미지로 만들고 저자나 출처를 추가하세요. 디자인, 글꼴, 크기를 선택하고 레이아웃을 미리 본 뒤 워터마크 없는 PNG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuat Imej Petikan",
+        description:
+          "Tukarkan kata-kata anda kepada imej petikan dengan nama pengarang atau sumber pilihan. Pilih reka bentuk, fon dan saiz, lihat pratonton dan muat turun PNG tanpa tera air.",
+      },
+      nl: {
+        name: "Citaatafbeelding maken",
+        description:
+          "Maak een afbeelding van je woorden met een optionele auteur of bron. Kies een ontwerp, lettertype en formaat, bekijk het resultaat en download een PNG zonder watermerk.",
+      },
+      no: {
+        name: "Lag sitatbilde",
+        description:
+          "Gjør ordene dine om til et sitatbilde med valgfri forfatter eller kilde. Velg design, skrift og størrelse, forhåndsvis og last ned PNG uten vannmerke.",
+      },
+      pl: {
+        name: "Kreator obrazów z cytatami",
+        description:
+          "Zmień słowa w obraz z cytatem i opcjonalnym autorem lub źródłem. Wybierz projekt, czcionkę i rozmiar, sprawdź podgląd i pobierz PNG bez znaku wodnego.",
+      },
+      pt: {
+        name: "Criador de imagens com frases",
+        description:
+          "Transforme suas palavras em uma imagem com citação e autor ou fonte opcional. Escolha um design, uma fonte e um tamanho, visualize o layout e baixe um PNG sem marca-d’água.",
+      },
+      ru: {
+        name: "Создать изображение с цитатой",
+        description:
+          "Превратите слова в изображение с цитатой и при желании укажите автора или источник. Выберите оформление, шрифт и размер, посмотрите результат и скачайте PNG без водяного знака.",
+      },
+      sv: {
+        name: "Skapa citatbild",
+        description:
+          "Gör dina ord till en citatbild med valfri författare eller källa. Välj design, typsnitt och storlek, förhandsvisa och ladda ner en PNG utan vattenstämpel.",
+      },
+      th: {
+        name: "เครื่องสร้างภาพข้อความอ้างอิง",
+        description:
+          "เปลี่ยนข้อความของคุณเป็นภาพข้อความอ้างอิง พร้อมเพิ่มผู้เขียนหรือแหล่งที่มาได้ เลือกดีไซน์ แบบอักษรและขนาด ดูตัวอย่างแล้วดาวน์โหลด PNG โดยไม่มีลายน้ำ",
+      },
+      tr: {
+        name: "Alıntı Görseli Oluşturucu",
+        description:
+          "Sözlerinizi isteğe bağlı yazar veya kaynak bilgisiyle bir alıntı görseline dönüştürün. Tasarım, yazı tipi ve boyut seçin, düzeni önizleyin ve filigransız PNG indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh trích dẫn",
+        description:
+          "Biến lời của bạn thành ảnh trích dẫn và thêm tác giả hoặc nguồn nếu muốn. Chọn thiết kế, phông chữ và kích thước, xem trước bố cục rồi tải PNG không có hình mờ.",
+      },
+      "zh-CN": {
+        name: "语录图片生成器",
+        description:
+          "把摘录、诗句或自己的话做成语录卡片，可添加作者或来源。选择设计、字体和尺寸，预览排版并下载无水印 PNG。",
+      },
+      "zh-TW": {
+        name: "語錄圖片製作工具",
+        description:
+          "將摘錄、詩句或自己的話做成語錄圖卡，可加入作者或來源。選擇設計、字型和尺寸，預覽版面並下載無浮水印 PNG。",
+      },
+    },
+    relatedTools: ["image-resizer", "meme-generator", "word-cloud-generator"],
+  },
+  {
     slug: "radio-timecode",
     category: "time",
     icon: "clock3",
@@ -226990,6 +227126,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["craft-pattern-design"],
+  },
+  "quote-image-maker": {
+    slug: "quote-image-maker",
+    category: "image",
+    secondaryCategories: ["text"],
+    icon: "quote",
+    tags: [
+      "quote image maker",
+      "quote maker",
+      "quote generator",
+      "quote poster",
+      "text to image",
+      "quote card",
+      "quote graphic",
+      "social media",
+      "PNG",
+      "typography",
+    ],
+    locales: {
+      ar: {
+        name: "صانع صور الاقتباسات",
+        description:
+          "حوّل كلماتك إلى صورة اقتباس مع اسم مؤلف أو مصدر اختياري. اختر التصميم والخط والحجم، وعاين التنسيق ونزّل ⁦PNG⁩ بلا علامة مائية.",
+      },
+      de: {
+        name: "Zitatbild erstellen",
+        description:
+          "Verwandle deine Worte in ein Zitatbild mit optionaler Angabe von Autor oder Quelle. Wähle Design, Schrift und Größe, prüfe die Vorschau und lade ein PNG ohne Wasserzeichen herunter.",
+      },
+      en: {
+        name: "Quote Image Maker",
+        description:
+          "Turn your words into a quote image with an optional author or source. Choose a design, font and size, preview the layout and download a PNG without a watermark.",
+      },
+      es: {
+        name: "Creador de imágenes con frases",
+        description:
+          "Convierte tus palabras en una imagen con una cita y un autor o fuente opcional. Elige un diseño, una fuente y un tamaño, previsualiza la composición y descarga un PNG sin marca de agua.",
+      },
+      fr: {
+        name: "Créateur d’images de citations",
+        description:
+          "Transformez vos mots en image de citation avec un auteur ou une source facultative. Choisissez un modèle, une police et une taille, prévisualisez la mise en page et téléchargez un PNG sans filigrane.",
+      },
+      he: {
+        name: "יצירת תמונת ציטוט",
+        description:
+          "הפכו את המילים שלכם לתמונת ציטוט עם אפשרות לציין מחבר או מקור. בחרו עיצוב, גופן וגודל, צפו בתוצאה והורידו ⁦PNG⁩ ללא סימן מים.",
+      },
+      hi: {
+        name: "उद्धरण इमेज मेकर",
+        description:
+          "अपने शब्दों से उद्धरण इमेज बनाएँ और चाहें तो लेखक या स्रोत जोड़ें। डिज़ाइन, फ़ॉन्ट और आकार चुनें, प्रीव्यू देखें और बिना वॉटरमार्क PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Kutipan",
+        description:
+          "Ubah kata-kata Anda menjadi gambar kutipan dengan nama penulis atau sumber opsional. Pilih desain, font, dan ukuran, lihat pratinjau, lalu unduh PNG tanpa tanda air.",
+      },
+      it: {
+        name: "Creatore di immagini con citazioni",
+        description:
+          "Trasforma le tue parole in un’immagine con citazione e autore o fonte facoltativi. Scegli design, carattere e dimensioni, visualizza l’anteprima e scarica un PNG senza filigrana.",
+      },
+      ja: {
+        name: "引用画像メーカー",
+        description:
+          "文章を引用画像にして、作者や出典を追加できます。デザイン、フォント、サイズを選び、レイアウトを確認して透かしなしのPNGをダウンロードできます。",
+      },
+      ko: {
+        name: "인용문 이미지 만들기",
+        description:
+          "문구를 인용문 이미지로 만들고 저자나 출처를 추가하세요. 디자인, 글꼴, 크기를 선택하고 레이아웃을 미리 본 뒤 워터마크 없는 PNG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuat Imej Petikan",
+        description:
+          "Tukarkan kata-kata anda kepada imej petikan dengan nama pengarang atau sumber pilihan. Pilih reka bentuk, fon dan saiz, lihat pratonton dan muat turun PNG tanpa tera air.",
+      },
+      nl: {
+        name: "Citaatafbeelding maken",
+        description:
+          "Maak een afbeelding van je woorden met een optionele auteur of bron. Kies een ontwerp, lettertype en formaat, bekijk het resultaat en download een PNG zonder watermerk.",
+      },
+      no: {
+        name: "Lag sitatbilde",
+        description:
+          "Gjør ordene dine om til et sitatbilde med valgfri forfatter eller kilde. Velg design, skrift og størrelse, forhåndsvis og last ned PNG uten vannmerke.",
+      },
+      pl: {
+        name: "Kreator obrazów z cytatami",
+        description:
+          "Zmień słowa w obraz z cytatem i opcjonalnym autorem lub źródłem. Wybierz projekt, czcionkę i rozmiar, sprawdź podgląd i pobierz PNG bez znaku wodnego.",
+      },
+      pt: {
+        name: "Criador de imagens com frases",
+        description:
+          "Transforme suas palavras em uma imagem com citação e autor ou fonte opcional. Escolha um design, uma fonte e um tamanho, visualize o layout e baixe um PNG sem marca-d’água.",
+      },
+      ru: {
+        name: "Создать изображение с цитатой",
+        description:
+          "Превратите слова в изображение с цитатой и при желании укажите автора или источник. Выберите оформление, шрифт и размер, посмотрите результат и скачайте PNG без водяного знака.",
+      },
+      sv: {
+        name: "Skapa citatbild",
+        description:
+          "Gör dina ord till en citatbild med valfri författare eller källa. Välj design, typsnitt och storlek, förhandsvisa och ladda ner en PNG utan vattenstämpel.",
+      },
+      th: {
+        name: "เครื่องสร้างภาพข้อความอ้างอิง",
+        description:
+          "เปลี่ยนข้อความของคุณเป็นภาพข้อความอ้างอิง พร้อมเพิ่มผู้เขียนหรือแหล่งที่มาได้ เลือกดีไซน์ แบบอักษรและขนาด ดูตัวอย่างแล้วดาวน์โหลด PNG โดยไม่มีลายน้ำ",
+      },
+      tr: {
+        name: "Alıntı Görseli Oluşturucu",
+        description:
+          "Sözlerinizi isteğe bağlı yazar veya kaynak bilgisiyle bir alıntı görseline dönüştürün. Tasarım, yazı tipi ve boyut seçin, düzeni önizleyin ve filigransız PNG indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh trích dẫn",
+        description:
+          "Biến lời của bạn thành ảnh trích dẫn và thêm tác giả hoặc nguồn nếu muốn. Chọn thiết kế, phông chữ và kích thước, xem trước bố cục rồi tải PNG không có hình mờ.",
+      },
+      "zh-CN": {
+        name: "语录图片生成器",
+        description:
+          "把摘录、诗句或自己的话做成语录卡片，可添加作者或来源。选择设计、字体和尺寸，预览排版并下载无水印 PNG。",
+      },
+      "zh-TW": {
+        name: "語錄圖片製作工具",
+        description:
+          "將摘錄、詩句或自己的話做成語錄圖卡，可加入作者或來源。選擇設計、字型和尺寸，預覽版面並下載無浮水印 PNG。",
+      },
+    },
+    relatedTools: ["image-resizer", "meme-generator", "word-cloud-generator"],
   },
   "radio-timecode": {
     slug: "radio-timecode",

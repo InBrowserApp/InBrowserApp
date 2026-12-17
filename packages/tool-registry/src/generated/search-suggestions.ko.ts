@@ -3628,6 +3628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "image",
+    name: "인용문 이미지 만들기",
+    slug: "quote-image-maker",
+  },
+  {
     category: "time",
     name: "라디오 타임코드 동기화",
     slug: "radio-timecode",
