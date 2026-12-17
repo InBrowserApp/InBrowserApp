@@ -1,0 +1,23 @@
+{
+  "soft": "柔和陰影",
+  "glow": "發光",
+  "stacked": "堆疊",
+  "preview": "預覽",
+  "text": "預覽文字",
+  "sample": "陰影",
+  "foreground": "文字顏色",
+  "background": "背景",
+  "layer": "圖層 {index}",
+  "add": "新增圖層",
+  "remove": "移除圖層",
+  "up": "向前移",
+  "down": "向後移",
+  "x": "水平位移",
+  "y": "垂直位移",
+  "blur": "模糊半徑",
+  "opacity": "不透明度",
+  "color": "陰影顏色",
+  "copy": "複製 CSS",
+  "copied": "已複製",
+  "failed": "無法複製"
+}

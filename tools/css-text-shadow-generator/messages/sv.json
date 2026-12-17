@@ -1,0 +1,23 @@
+{
+  "soft": "Mjuk skugga",
+  "glow": "Glöd",
+  "stacked": "Staplad",
+  "preview": "Förhandsvisning",
+  "text": "Förhandsvisningstext",
+  "sample": "Skugga",
+  "foreground": "Textfärg",
+  "background": "Bakgrund",
+  "layer": "Lager {index}",
+  "add": "Lägg till lager",
+  "remove": "Ta bort lager",
+  "up": "Flytta framåt",
+  "down": "Flytta bakåt",
+  "x": "Horisontell förskjutning",
+  "y": "Vertikal förskjutning",
+  "blur": "Oskärperadie",
+  "opacity": "Opacitet",
+  "color": "Skuggfärg",
+  "copy": "Kopiera CSS",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

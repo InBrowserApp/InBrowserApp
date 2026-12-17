@@ -1,0 +1,23 @@
+{
+  "soft": "柔和阴影",
+  "glow": "发光",
+  "stacked": "叠层",
+  "preview": "预览",
+  "text": "预览文字",
+  "sample": "阴影",
+  "foreground": "文字颜色",
+  "background": "背景",
+  "layer": "图层 {index}",
+  "add": "添加图层",
+  "remove": "删除图层",
+  "up": "前移",
+  "down": "后移",
+  "x": "水平偏移",
+  "y": "垂直偏移",
+  "blur": "模糊半径",
+  "opacity": "不透明度",
+  "color": "阴影颜色",
+  "copy": "复制 CSS",
+  "copied": "已复制",
+  "failed": "无法复制"
+}

@@ -954,6 +954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد ظل النص CSS",
+    slug: "css-text-shadow-generator",
+  },
+  {
+    category: "web",
     name: "مولّد تحويلات CSS",
     slug: "css-transform-generator",
   },

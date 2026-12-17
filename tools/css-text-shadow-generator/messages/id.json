@@ -1,0 +1,23 @@
+{
+  "soft": "Bayangan lembut",
+  "glow": "Cahaya",
+  "stacked": "Bertumpuk",
+  "preview": "Pratinjau",
+  "text": "Teks pratinjau",
+  "sample": "Bayangan",
+  "foreground": "Warna teks",
+  "background": "Latar belakang",
+  "layer": "Lapisan {index}",
+  "add": "Tambah lapisan",
+  "remove": "Hapus lapisan",
+  "up": "Majukan",
+  "down": "Mundurkan",
+  "x": "Offset horizontal",
+  "y": "Offset vertikal",
+  "blur": "Radius blur",
+  "opacity": "Opasitas",
+  "color": "Warna bayangan",
+  "copy": "Salin CSS",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

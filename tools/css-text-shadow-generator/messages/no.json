@@ -1,0 +1,23 @@
+{
+  "soft": "Myk skygge",
+  "glow": "Glød",
+  "stacked": "Stablet",
+  "preview": "Forhåndsvisning",
+  "text": "Forhåndsvisningstekst",
+  "sample": "Skygge",
+  "foreground": "Tekstfarge",
+  "background": "Bakgrunn",
+  "layer": "Lag {index}",
+  "add": "Legg til lag",
+  "remove": "Fjern lag",
+  "up": "Flytt fremover",
+  "down": "Flytt bakover",
+  "x": "Vannrett forskyvning",
+  "y": "Loddrett forskyvning",
+  "blur": "Uskarphetsradius",
+  "opacity": "Dekkevne",
+  "color": "Skyggefarge",
+  "copy": "Kopier CSS",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

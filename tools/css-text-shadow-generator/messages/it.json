@@ -1,0 +1,23 @@
+{
+  "soft": "Ombra morbida",
+  "glow": "Bagliore",
+  "stacked": "Sovrapposto",
+  "preview": "Anteprima",
+  "text": "Testo di anteprima",
+  "sample": "Ombra",
+  "foreground": "Colore del testo",
+  "background": "Sfondo",
+  "layer": "Livello {index}",
+  "add": "Aggiungi livello",
+  "remove": "Rimuovi livello",
+  "up": "Porta avanti",
+  "down": "Porta indietro",
+  "x": "Spostamento orizzontale",
+  "y": "Spostamento verticale",
+  "blur": "Raggio di sfocatura",
+  "opacity": "Opacità",
+  "color": "Colore dell’ombra",
+  "copy": "Copia CSS",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}
