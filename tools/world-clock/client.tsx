@@ -132,6 +132,10 @@ export default function Client({
                   size="icon"
                   className="-my-1 -me-1 size-10 shrink-0 text-muted-foreground"
                   aria-label={m.removeZone.replace("{zone}", name)}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" && event.repeat)
+                      event.preventDefault()
+                  }}
                   onClick={(event) => {
                     const row = event.currentTarget.closest("li")!
                     const adjacent =
