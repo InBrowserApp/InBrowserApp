@@ -123,6 +123,7 @@ export default function LinedPaperGenerator({
             m[settings.style],
             settings.paper === "a4" ? "A4" : m.letter,
             mm(spacing[settings.spacing]),
+            m[settings.color],
           ].join(" · ")}
           viewBox={`0 0 ${width} ${height}`}
           className="max-h-[32rem] w-auto max-w-full bg-white shadow-sm"

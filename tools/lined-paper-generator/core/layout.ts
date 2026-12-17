@@ -39,16 +39,15 @@ export function layout(settings: Settings) {
   const pitch = practice ? step * 1.5 : step
   // A complete practice band needs space for ascenders and descenders.
   const count = Math.floor((height - edge - top) / pitch) + (practice ? 0 : 1)
+  function rule(y: number, dashed = false) {
+    lines.push({ x1: edge, y1: y, x2: width - edge, y2: y, ink, dashed })
+  }
   for (let i = 0; i < count; i++) {
     const y = top + i * pitch
-    const rule = { x1: edge, y1: y, x2: width - edge, y2: y, ink }
-    lines.push(rule)
+    rule(y)
     if (practice) {
-      const middle = y + step / 2
-      lines.push(
-        { ...rule, y1: middle, y2: middle, dashed: true },
-        { ...rule, y1: y + step, y2: y + step }
-      )
+      rule(y + step / 2, true)
+      rule(y + step)
     }
   }
   if (style === "left" || style === "right") {

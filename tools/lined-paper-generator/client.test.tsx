@@ -31,7 +31,7 @@ test("updates the preview and downloads the selected page", async () => {
   expect(image.querySelectorAll("line")).toHaveLength(39)
   expect(image.querySelectorAll("line[stroke-dasharray]")).toHaveLength(13)
   expect(image.getAttribute("aria-label")).toBe(
-    "Lined paper preview · Handwriting practice · US Letter · 12 mm"
+    "Lined paper preview · Handwriting practice · US Letter · 12 mm · Gray"
   )
   download()
   expect(screen.getByText(m.preparing)).toBeTruthy()
