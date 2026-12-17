@@ -24,6 +24,7 @@ export const units = {
 }
 export const modes = ["speed", "distance", "time"] as const
 export const parts = ["hours", "minutes", "seconds"] as const
+type TimePart = (typeof parts)[number]
 type Mode = (typeof modes)[number]
 export type InputData = {
   mode: Mode
@@ -72,7 +73,11 @@ function clock(seconds: Decimal) {
 
 export function calculate(input: InputData, lang: string) {
   const { mode } = input
-  const errors: Partial<Record<Mode, boolean>> = {}
+  const errors: {
+    speed?: boolean
+    distance?: boolean
+    time?: readonly TimePart[]
+  } = {}
   function quantity(key: "distance" | "speed", factor: number) {
     if (mode === key || !input[key].trim()) return null
     const value = read(input[key], lang)
@@ -86,26 +91,22 @@ export function calculate(input: InputData, lang: string) {
   const speed = quantity("speed", rates[input.speedUnit])
   let time = null
   if (mode !== "time" && parts.some((k) => input[k].trim())) {
-    const [h, m, s] = parts.map((k) => read(input[k].trim() || "0", lang))
-    if (
-      h?.isInteger() &&
-      m?.isInteger() &&
-      s &&
-      h.gte(0) &&
-      m.gte(0) &&
-      s.gte(0)
-    ) {
-      time = h.times(3600).plus(m.times(60)).plus(s)
+    const invalid: TimePart[] = []
+    let seconds = new Value(0)
+    const factors = { hours: 3600, minutes: 60, seconds: 1 }
+    for (const k of parts) {
+      const n = read(input[k].trim() || "0", lang)
+      if (!n || n.lt(0) || (k !== "seconds" && !n.isInteger())) invalid.push(k)
+      else seconds = seconds.plus(n.times(factors[k]))
     }
-    if (!time?.gt(0)) {
-      errors.time = true
-      time = null
-    }
+    if (invalid.length) errors.time = invalid
+    else if (seconds.isZero()) errors.time = parts
+    else time = seconds
   }
   const format = new Intl.NumberFormat(lang, { maximumSignificantDigits: 10 })
   function number(n: Decimal) {
     if (n.lt(0.000001) || n.gte(1e12)) return n.toExponential(9)
-    return format.format(n.toNumber())
+    return format.format(n.toSignificantDigits(10).toNumber())
   }
   function convert(n: Decimal, units: Record<string, number>, first?: string) {
     const entries = Object.entries(units)

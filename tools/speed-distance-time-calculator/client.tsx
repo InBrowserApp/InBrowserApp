@@ -21,9 +21,9 @@ export default function SpeedDistanceTimeCalculator({
   const { mode } = data
   const { errors, results } = calculate(data, lang)
   const empty =
-    (mode === "distance" || !data.distance) &&
-    (mode === "speed" || !data.speed) &&
-    (mode === "time" || parts.every((k) => !data[k]))
+    (mode === "distance" || !data.distance.trim()) &&
+    (mode === "speed" || !data.speed.trim()) &&
+    (mode === "time" || parts.every((k) => !data[k].trim()))
   const copy = results.length ? [m[mode], ...results].join("\n") : ""
   function field(k: "distance" | "speed") {
     const unit = k === "distance" ? "distanceUnit" : "speedUnit"
@@ -75,9 +75,14 @@ export default function SpeedDistanceTimeCalculator({
             size="sm"
             variant="ghost"
             className="h-auto min-h-10 max-w-full whitespace-normal"
-            onClick={() =>
+            onClick={() => {
               set(empty ? { ...example, mode } : { ...data, ...blank })
-            }
+              document
+                .getElementById(
+                  id + (mode === "distance" ? "speed" : "distance")
+                )
+                ?.focus()
+            }}
           >
             {empty ? <BookOpen /> : <Eraser />}
             {empty ? m.example : m.clear}
@@ -124,7 +129,7 @@ export default function SpeedDistanceTimeCalculator({
                     autoComplete="off"
                     inputMode={k === "seconds" ? "decimal" : "numeric"}
                     placeholder="0"
-                    aria-invalid={!!errors.time}
+                    aria-invalid={errors.time?.includes(k) ?? false}
                     aria-describedby={id + "hint"}
                     value={data[k]}
                     onChange={(e) => set({ ...data, [k]: e.target.value })}

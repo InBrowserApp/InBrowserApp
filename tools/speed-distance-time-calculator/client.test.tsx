@@ -18,6 +18,10 @@ function solve(changes: Partial<InputData>, locale = "en") {
   return calculate({ ...example, ...changes }, locale)
 }
 it("computes rates, distances and elapsed times across units", () => {
+  expect(
+    solve({ distance: "1.2345678904999999999", hours: "1", minutes: "" })
+      .results[0]
+  ).toBe("1.23456789 km/h")
   expect(solve({ minutes: "150", hours: "" }).results[0]).toBe("60 km/h")
   expect(
     solve({
@@ -60,7 +64,7 @@ it("distinguishes missing, zero, malformed and fractional fields", () => {
   for (const distance of ["0", "-2", "1,500", "1e9", "5".repeat(33)])
     expect(solve({ distance }).errors.distance).toBe(true)
   for (const hours of ["0", "-2", "1.5", "x"])
-    expect(solve({ hours, minutes: "0" }).errors.time).toBe(true)
+    expect(solve({ hours, minutes: "0" }).errors.time).toContain("hours")
   expect(solve({ hours: "", minutes: "" })).toEqual({ errors: {}, results: [] })
   expect(
     solve({
@@ -88,12 +92,26 @@ it("solves in each mode, copies and clears results", async () => {
     fireEvent.click(screen.getByRole("button", { name }))
   }
   screen.getByText("60 km/h")
+  press(m.clear)
+  expect(document.activeElement).toBe(
+    screen.getByRole("textbox", { name: m.distance })
+  )
+  change(m.distance, "   ")
+  press(m.example)
   change(m.distance, "0")
   screen.getByText(m.invalid)
   change(m.distance, "60")
   change(m.distanceUnit, "mi")
   change(m.hours, "-1")
   screen.getByText(m.invalidTime)
+  expect(
+    screen.getByRole("textbox", { name: m.hours }).getAttribute("aria-invalid")
+  ).toBe("true")
+  expect(
+    screen
+      .getByRole("textbox", { name: m.minutes })
+      .getAttribute("aria-invalid")
+  ).toBe("false")
   change(m.hours, "1")
   change(m.minutes, "")
   change(m.seconds, "0")
