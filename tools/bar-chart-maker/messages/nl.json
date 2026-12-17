@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtitel (optioneel)",
+  "data": "Categorieën en waarden",
+  "hint": "Scheid het label en het getal met een dubbele punt of plak twee kolommen zonder kopteksten.",
+  "sampleTitle": "Verschil in bestellingen deze week",
+  "sample": "Boeken: 24\nSpeelgoed: -8\nKleding: 16\nElektronica: 0\nMeubels: 6",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "original": "Origineel",
+  "descending": "Hoogste eerst",
+  "ascending": "Laagste eerst",
+  "chart": "Staafdiagram",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "empty": "Voer een categorie en een waarde in om een staafdiagram te maken.",
+  "invalid": "Controleer regel {line}. Gebruik een label en een getal met maximaal 10 cijfers vóór en 4 na de komma. Laat scheidingstekens voor duizendtallen weg.",
+  "limit": "Gebruik maximaal 20 categorieën, 30 tekens per label en 45 tekens voor de titel.",
+  "failed": "Het downloaden van het diagram is mislukt. Probeer het andere formaat."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtittel (valgfritt)",
+  "data": "Kategorier og verdier",
+  "hint": "Skill navn og tall med kolon eller lim inn to kolonner uten overskrifter.",
+  "sampleTitle": "Endring i antall bestillinger denne uken",
+  "sample": "Bøker: 24\nLeker: -8\nKlær: 16\nElektronikk: 0\nMøbler: 6",
+  "clear": "Tøm",
+  "example": "Vis eksempel",
+  "original": "Som angitt",
+  "descending": "Høyest først",
+  "ascending": "Lavest først",
+  "chart": "Liggende stolpediagram",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "empty": "Skriv inn en kategori og en verdi for å lage et stolpediagram.",
+  "invalid": "Sjekk linje {line}. Oppgi et navn og et tall med høyst 10 sifre før og 4 etter kommaet. Ikke bruk tusenskilletegn.",
+  "limit": "Bruk høyst 20 kategorier, 30 tegn per kategorinavn og 45 tegn i tittelen.",
+  "failed": "Kunne ikke laste ned diagrammet. Prøv det andre formatet."
+}

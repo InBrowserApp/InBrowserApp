@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di grafici a barre",
+  "description": "Crea un grafico a barre orizzontali con categorie e valori. Confronta aumenti e cali, ordina le barre per valore e scarica il grafico in PNG o SVG."
+}

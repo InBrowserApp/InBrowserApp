@@ -1,0 +1,19 @@
+{
+  "title": "Título do gráfico (opcional)",
+  "data": "Categorias e valores",
+  "hint": "Separe o rótulo do número com dois-pontos ou cole duas colunas sem cabeçalhos.",
+  "sampleTitle": "Variação dos pedidos nesta semana",
+  "sample": "Livros: 24\nBrinquedos: -8\nRoupas: 16\nEletrônicos: 0\nMóveis: 6",
+  "clear": "Limpar tudo",
+  "example": "Carregar exemplo",
+  "original": "Ordem de entrada",
+  "descending": "Do maior para o menor",
+  "ascending": "Do menor para o maior",
+  "chart": "Gráfico de barras",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "empty": "Insira uma categoria e um valor para criar o gráfico.",
+  "invalid": "Confira a linha {line}. Insira um rótulo e um número com até 10 dígitos inteiros e 4 casas decimais. Não use separadores de milhar.",
+  "limit": "Use até 20 categorias, 30 caracteres por rótulo e 45 para o título.",
+  "failed": "Não foi possível baixar o gráfico. Tente o outro formato."
+}

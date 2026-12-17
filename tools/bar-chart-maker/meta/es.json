@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos de barras",
+  "description": "Crea un gráfico de barras horizontales por categoría. Compara aumentos y descensos, ordena las barras por valor y descarga el gráfico en PNG o SVG."
+}

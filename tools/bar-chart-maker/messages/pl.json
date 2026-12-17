@@ -1,0 +1,19 @@
+{
+  "title": "Tytuł wykresu (opcjonalnie)",
+  "data": "Kategorie i wartości",
+  "hint": "Oddziel nazwę od liczby dwukropkiem lub wklej dwie kolumny bez nagłówków.",
+  "sampleTitle": "Zmiana liczby zamówień w tym tygodniu",
+  "sample": "Książki: 24\nZabawki: -8\nOdzież: 16\nElektronika: 0\nMeble: 6",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "original": "Kolejność wpisywania",
+  "descending": "Od największej",
+  "ascending": "Od najmniejszej",
+  "chart": "Wykres słupkowy",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "empty": "Wpisz kategorię i wartość, aby utworzyć wykres słupkowy.",
+  "invalid": "Sprawdź wiersz {line}. Podaj nazwę i liczbę z maksymalnie 10 cyframi przed przecinkiem i 4 po nim. Pomiń separatory tysięcy.",
+  "limit": "Użyj maksymalnie 20 kategorii, 30 znaków w nazwie kategorii i 45 znaków w tytule.",
+  "failed": "Nie udało się pobrać wykresu. Spróbuj użyć drugiego formatu."
+}

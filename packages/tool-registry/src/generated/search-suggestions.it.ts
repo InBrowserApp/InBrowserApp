@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "Generatore di grafici a barre",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "Generatore di Codici a Barre",
     slug: "barcode-generator",

@@ -1,0 +1,19 @@
+{
+  "title": "Titre du graphique (facultatif)",
+  "data": "Catégories et valeurs",
+  "hint": "Séparez le libellé et le nombre par deux-points ou collez deux colonnes sans en-têtes.",
+  "sampleTitle": "Évolution des commandes cette semaine",
+  "sample": "Livres: 24\nJouets: -8\nVêtements: 16\nÉlectronique: 0\nMeubles: 6",
+  "clear": "Tout effacer",
+  "example": "Charger un exemple",
+  "original": "Ordre de saisie",
+  "descending": "Ordre décroissant",
+  "ascending": "Ordre croissant",
+  "chart": "Graphique à barres",
+  "png": "Télécharger le PNG",
+  "svg": "Télécharger le SVG",
+  "empty": "Saisissez une catégorie et une valeur pour créer le graphique.",
+  "invalid": "Vérifiez la ligne {line}. Saisissez un libellé et un nombre avec au maximum 10 chiffres avant la virgule et 4 après. Omettez les séparateurs de milliers.",
+  "limit": "Utilisez au maximum 20 catégories, 30 caractères par libellé et 45 pour le titre.",
+  "failed": "Impossible de télécharger le graphique. Essayez l’autre format."
+}

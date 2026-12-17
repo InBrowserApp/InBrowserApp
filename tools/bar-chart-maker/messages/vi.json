@@ -1,0 +1,19 @@
+{
+  "title": "Tiêu đề biểu đồ (không bắt buộc)",
+  "data": "Danh mục và giá trị",
+  "hint": "Ngăn cách tên và số bằng dấu hai chấm hoặc dán hai cột dữ liệu không có hàng tiêu đề.",
+  "sampleTitle": "Thay đổi số đơn hàng tuần này",
+  "sample": "Sách: 24\nĐồ chơi: -8\nQuần áo: 16\nĐồ điện tử: 0\nNội thất: 6",
+  "clear": "Xóa hết",
+  "example": "Tải ví dụ",
+  "original": "Thứ tự nhập",
+  "descending": "Giảm dần",
+  "ascending": "Tăng dần",
+  "chart": "Biểu đồ thanh ngang",
+  "png": "Tải PNG",
+  "svg": "Tải SVG",
+  "empty": "Nhập tên danh mục và giá trị để vẽ biểu đồ thanh ngang.",
+  "invalid": "Kiểm tra dòng {line}. Nhập tên và một số có tối đa 10 chữ số ở phần nguyên và 4 chữ số ở phần thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "limit": "Nhập tối đa 20 danh mục. Mỗi tên danh mục dài tối đa 30 ký tự và tiêu đề tối đa 45 ký tự.",
+  "failed": "Không tải được biểu đồ. Hãy thử định dạng còn lại."
+}

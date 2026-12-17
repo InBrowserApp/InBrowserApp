@@ -5614,6 +5614,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bar-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "bar-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "barcode-generator",
     language: "ar",
   },

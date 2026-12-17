@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów słupkowych",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "Generator kodów kreskowych",
     slug: "barcode-generator",

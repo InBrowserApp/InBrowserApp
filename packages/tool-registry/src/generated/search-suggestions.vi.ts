@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "Công cụ vẽ biểu đồ thanh ngang",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "Trình tạo mã vạch",
     slug: "barcode-generator",
