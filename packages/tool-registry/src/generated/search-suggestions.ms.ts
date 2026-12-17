@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ubah Saiz GIF",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "Penukar GIF kepada WebP Beranimasi",
     slug: "gif-to-animated-webp-converter",
   },

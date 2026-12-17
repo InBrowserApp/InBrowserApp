@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ubah Ukuran GIF",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "Konverter GIF ke WebP Animasi",
     slug: "gif-to-animated-webp-converter",
   },

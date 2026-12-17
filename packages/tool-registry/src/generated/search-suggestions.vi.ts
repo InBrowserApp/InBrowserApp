@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Thay đổi kích thước ảnh GIF",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "Bộ chuyển đổi GIF sang WebP động",
     slug: "gif-to-animated-webp-converter",
   },

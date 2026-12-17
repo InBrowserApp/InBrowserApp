@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "تغيير حجم صور GIF",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "محول GIF إلى WebP متحرك",
     slug: "gif-to-animated-webp-converter",
   },

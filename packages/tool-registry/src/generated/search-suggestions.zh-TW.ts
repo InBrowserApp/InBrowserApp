@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIF 動畫尺寸調整器",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "GIF 轉動態 WebP 轉換器",
     slug: "gif-to-animated-webp-converter",
   },

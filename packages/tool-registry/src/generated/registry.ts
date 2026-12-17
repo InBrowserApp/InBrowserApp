@@ -43700,6 +43700,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["apng-maker", "animated-webp-maker", "video-to-gif"],
   },
   {
+    slug: "gif-resizer",
+    category: "image",
+    icon: "film",
+    tags: [
+      "gif resizer",
+      "resize animated gif",
+      "change GIF dimensions",
+      "scale gif",
+      "make gif smaller",
+      "gif width",
+      "resize animation",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير حجم صور GIF",
+        description:
+          "غيّر أبعاد صورة GIF متحركة بتحديد العرض أو الارتفاع أو النسبة المئوية مع الحفاظ على تناسب الأبعاد وتوقيت الإطارات وعدد مرات التكرار. عاين الصورة ونزّلها في متصفحك.",
+      },
+      de: {
+        name: "GIF-Größe ändern",
+        description:
+          "Ändere die Größe eines animierten GIFs per Breite, Höhe oder Prozentwert. Seitenverhältnis, Anzeigedauer und Wiederholungen bleiben erhalten. Mit Vorschau.",
+      },
+      en: {
+        name: "GIF Resizer",
+        description:
+          "Resize an animated GIF by width, height or percentage. Keep the aspect ratio, frame timing and loop count. Preview and download the GIF in your browser.",
+      },
+      es: {
+        name: "Redimensionar GIF",
+        description:
+          "Redimensiona un GIF animado por ancho, alto o porcentaje. Conserva la proporción, la duración de cada fotograma y las repeticiones. Previsualiza y descarga.",
+      },
+      fr: {
+        name: "Redimensionner un GIF",
+        description:
+          "Redimensionnez un GIF animé en pixels ou en pourcentage. Gardez les proportions, la durée des images et les boucles. Vérifiez puis téléchargez le GIF.",
+      },
+      he: {
+        name: "שינוי גודל של GIF מונפש",
+        description:
+          "שנו את הגודל של GIF מונפש לפי רוחב, גובה או אחוזים. יחס הממדים, תזמון הפריימים ומספר החזרות נשמרים. צפו בתוצאה והורידו את הקובץ בדפדפן.",
+      },
+      hi: {
+        name: "GIF का आकार बदलें",
+        description:
+          "चौड़ाई, ऊँचाई या प्रतिशत के आधार पर ऐनिमेटेड GIF का आकार बदलें। मूल अनुपात, हर फ़्रेम की अवधि और लूप की संख्या बनाए रखें। ब्राउज़र में प्रीव्यू देखें और GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Ukuran GIF",
+        description:
+          "Ubah ukuran GIF animasi berdasarkan lebar, tinggi, atau persentase. Rasio aspek, durasi tiap frame, dan jumlah pengulangan tetap terjaga. Pratinjau dan unduh GIF di browser.",
+      },
+      it: {
+        name: "Ridimensionare GIF",
+        description:
+          "Ridimensiona una GIF animata per larghezza, altezza o percentuale. Mantieni proporzioni, durata dei fotogrammi e ripetizioni. Vedi l’anteprima e scarica.",
+      },
+      ja: {
+        name: "GIFアニメのサイズ変更",
+        description:
+          "幅、高さ、倍率を指定して GIF アニメを拡大・縮小。縦横比、各フレームの表示時間、ループ回数を保ったまま、ブラウザーでプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "GIF 크기 조절",
+        description:
+          "움직이는 GIF의 너비, 높이 또는 비율을 지정해 크기를 조절하세요. 가로세로 비율, 프레임별 표시 시간과 반복 횟수를 유지하면서 브라우저에서 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Saiz GIF",
+        description:
+          "Ubah saiz GIF beranimasi mengikut lebar, tinggi atau peratusan. Kekalkan nisbah aspek, tempoh setiap bingkai dan bilangan ulangan. Pratonton dan muat turun GIF dalam pelayar.",
+      },
+      nl: {
+        name: "Formaat van een GIF wijzigen",
+        description:
+          "Pas de breedte, hoogte of schaal van een bewegende GIF aan. Behoud de beeldverhouding, frameduur en herhalingen. Bekijk en download de GIF in je browser.",
+      },
+      no: {
+        name: "Endre størrelse på GIF",
+        description:
+          "Endre størrelsen på en animert GIF med bredde, høyde eller prosent. Behold sideforhold, visningstid og antall repetisjoner. Se og last ned GIF-en i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana rozmiaru GIF",
+        description:
+          "Zmień rozmiar animowanego GIF-a, podając szerokość, wysokość lub procent. Zachowaj proporcje, czas wyświetlania klatek i liczbę powtórzeń. Sprawdź podgląd.",
+      },
+      pt: {
+        name: "Redimensionar GIF",
+        description:
+          "Redimensione um GIF animado por largura, altura ou porcentagem. Mantenha a proporção, a duração dos quadros e as repetições. Veja a prévia e baixe o GIF.",
+      },
+      ru: {
+        name: "Изменение размера GIF",
+        description:
+          "Измените размер анимированного GIF по ширине, высоте или в процентах. Сохраните пропорции, задержки кадров и число повторов. Проверьте и скачайте результат.",
+      },
+      sv: {
+        name: "Ändra storlek på GIF",
+        description:
+          "Ändra storlek på en animerad GIF med bredd, höjd eller procent. Behåll proportioner, visningstider och antal upprepningar. Förhandsgranska och ladda ned.",
+      },
+      th: {
+        name: "ปรับขนาด GIF",
+        description:
+          "ปรับขนาดภาพ GIF เคลื่อนไหวด้วยความกว้าง ความสูง หรือเปอร์เซ็นต์ โดยคงสัดส่วน ระยะเวลาแสดงผลของแต่ละเฟรม และจำนวนรอบการเล่นไว้ ดูตัวอย่างและดาวน์โหลด GIF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF Yeniden Boyutlandırma",
+        description:
+          "Hareketli GIF’i genişlik, yükseklik veya yüzdeye göre boyutlandırın. En boy oranını, kare sürelerini ve tekrar sayısını koruyun. Önizleyip indirin.",
+      },
+      vi: {
+        name: "Thay đổi kích thước ảnh GIF",
+        description:
+          "Đổi kích thước ảnh GIF động theo chiều rộng, chiều cao hoặc tỷ lệ phần trăm. Giữ nguyên tỷ lệ khung hình, thời gian hiển thị từng khung và số lần lặp. Xem trước và tải GIF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 动图尺寸调整工具",
+        description:
+          "按宽度、高度或百分比缩放 GIF 动图，保持原始宽高比、每帧显示时长和循环次数。直接在浏览器中预览并下载调整后的 GIF。",
+      },
+      "zh-TW": {
+        name: "GIF 動畫尺寸調整器",
+        description:
+          "依寬度、高度或百分比調整 GIF 動畫尺寸，保留原始長寬比、每個影格的顯示時間與循環播放次數。直接在瀏覽器中預覽並下載 GIF。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "gif-compressor",
+      "image-resizer",
+      "gif-maker",
+      "animation-frame-extractor",
+    ],
+  },
+  {
     slug: "gif-to-animated-webp-converter",
     category: "image",
     icon: "image",
@@ -169870,6 +170008,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["animated-image-creation"],
     relatedTools: ["apng-maker", "animated-webp-maker", "video-to-gif"],
+  },
+  "gif-resizer": {
+    slug: "gif-resizer",
+    category: "image",
+    icon: "film",
+    tags: [
+      "gif resizer",
+      "resize animated gif",
+      "change GIF dimensions",
+      "scale gif",
+      "make gif smaller",
+      "gif width",
+      "resize animation",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير حجم صور GIF",
+        description:
+          "غيّر أبعاد صورة GIF متحركة بتحديد العرض أو الارتفاع أو النسبة المئوية مع الحفاظ على تناسب الأبعاد وتوقيت الإطارات وعدد مرات التكرار. عاين الصورة ونزّلها في متصفحك.",
+      },
+      de: {
+        name: "GIF-Größe ändern",
+        description:
+          "Ändere die Größe eines animierten GIFs per Breite, Höhe oder Prozentwert. Seitenverhältnis, Anzeigedauer und Wiederholungen bleiben erhalten. Mit Vorschau.",
+      },
+      en: {
+        name: "GIF Resizer",
+        description:
+          "Resize an animated GIF by width, height or percentage. Keep the aspect ratio, frame timing and loop count. Preview and download the GIF in your browser.",
+      },
+      es: {
+        name: "Redimensionar GIF",
+        description:
+          "Redimensiona un GIF animado por ancho, alto o porcentaje. Conserva la proporción, la duración de cada fotograma y las repeticiones. Previsualiza y descarga.",
+      },
+      fr: {
+        name: "Redimensionner un GIF",
+        description:
+          "Redimensionnez un GIF animé en pixels ou en pourcentage. Gardez les proportions, la durée des images et les boucles. Vérifiez puis téléchargez le GIF.",
+      },
+      he: {
+        name: "שינוי גודל של GIF מונפש",
+        description:
+          "שנו את הגודל של GIF מונפש לפי רוחב, גובה או אחוזים. יחס הממדים, תזמון הפריימים ומספר החזרות נשמרים. צפו בתוצאה והורידו את הקובץ בדפדפן.",
+      },
+      hi: {
+        name: "GIF का आकार बदलें",
+        description:
+          "चौड़ाई, ऊँचाई या प्रतिशत के आधार पर ऐनिमेटेड GIF का आकार बदलें। मूल अनुपात, हर फ़्रेम की अवधि और लूप की संख्या बनाए रखें। ब्राउज़र में प्रीव्यू देखें और GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Ukuran GIF",
+        description:
+          "Ubah ukuran GIF animasi berdasarkan lebar, tinggi, atau persentase. Rasio aspek, durasi tiap frame, dan jumlah pengulangan tetap terjaga. Pratinjau dan unduh GIF di browser.",
+      },
+      it: {
+        name: "Ridimensionare GIF",
+        description:
+          "Ridimensiona una GIF animata per larghezza, altezza o percentuale. Mantieni proporzioni, durata dei fotogrammi e ripetizioni. Vedi l’anteprima e scarica.",
+      },
+      ja: {
+        name: "GIFアニメのサイズ変更",
+        description:
+          "幅、高さ、倍率を指定して GIF アニメを拡大・縮小。縦横比、各フレームの表示時間、ループ回数を保ったまま、ブラウザーでプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "GIF 크기 조절",
+        description:
+          "움직이는 GIF의 너비, 높이 또는 비율을 지정해 크기를 조절하세요. 가로세로 비율, 프레임별 표시 시간과 반복 횟수를 유지하면서 브라우저에서 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Saiz GIF",
+        description:
+          "Ubah saiz GIF beranimasi mengikut lebar, tinggi atau peratusan. Kekalkan nisbah aspek, tempoh setiap bingkai dan bilangan ulangan. Pratonton dan muat turun GIF dalam pelayar.",
+      },
+      nl: {
+        name: "Formaat van een GIF wijzigen",
+        description:
+          "Pas de breedte, hoogte of schaal van een bewegende GIF aan. Behoud de beeldverhouding, frameduur en herhalingen. Bekijk en download de GIF in je browser.",
+      },
+      no: {
+        name: "Endre størrelse på GIF",
+        description:
+          "Endre størrelsen på en animert GIF med bredde, høyde eller prosent. Behold sideforhold, visningstid og antall repetisjoner. Se og last ned GIF-en i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana rozmiaru GIF",
+        description:
+          "Zmień rozmiar animowanego GIF-a, podając szerokość, wysokość lub procent. Zachowaj proporcje, czas wyświetlania klatek i liczbę powtórzeń. Sprawdź podgląd.",
+      },
+      pt: {
+        name: "Redimensionar GIF",
+        description:
+          "Redimensione um GIF animado por largura, altura ou porcentagem. Mantenha a proporção, a duração dos quadros e as repetições. Veja a prévia e baixe o GIF.",
+      },
+      ru: {
+        name: "Изменение размера GIF",
+        description:
+          "Измените размер анимированного GIF по ширине, высоте или в процентах. Сохраните пропорции, задержки кадров и число повторов. Проверьте и скачайте результат.",
+      },
+      sv: {
+        name: "Ändra storlek på GIF",
+        description:
+          "Ändra storlek på en animerad GIF med bredd, höjd eller procent. Behåll proportioner, visningstider och antal upprepningar. Förhandsgranska och ladda ned.",
+      },
+      th: {
+        name: "ปรับขนาด GIF",
+        description:
+          "ปรับขนาดภาพ GIF เคลื่อนไหวด้วยความกว้าง ความสูง หรือเปอร์เซ็นต์ โดยคงสัดส่วน ระยะเวลาแสดงผลของแต่ละเฟรม และจำนวนรอบการเล่นไว้ ดูตัวอย่างและดาวน์โหลด GIF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF Yeniden Boyutlandırma",
+        description:
+          "Hareketli GIF’i genişlik, yükseklik veya yüzdeye göre boyutlandırın. En boy oranını, kare sürelerini ve tekrar sayısını koruyun. Önizleyip indirin.",
+      },
+      vi: {
+        name: "Thay đổi kích thước ảnh GIF",
+        description:
+          "Đổi kích thước ảnh GIF động theo chiều rộng, chiều cao hoặc tỷ lệ phần trăm. Giữ nguyên tỷ lệ khung hình, thời gian hiển thị từng khung và số lần lặp. Xem trước và tải GIF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 动图尺寸调整工具",
+        description:
+          "按宽度、高度或百分比缩放 GIF 动图，保持原始宽高比、每帧显示时长和循环次数。直接在浏览器中预览并下载调整后的 GIF。",
+      },
+      "zh-TW": {
+        name: "GIF 動畫尺寸調整器",
+        description:
+          "依寬度、高度或百分比調整 GIF 動畫尺寸，保留原始長寬比、每個影格的顯示時間與循環播放次數。直接在瀏覽器中預覽並下載 GIF。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "gif-compressor",
+      "image-resizer",
+      "gif-maker",
+      "animation-frame-extractor",
+    ],
   },
   "gif-to-animated-webp-converter": {
     slug: "gif-to-animated-webp-converter",

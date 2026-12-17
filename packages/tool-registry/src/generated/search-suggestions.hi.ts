@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIF का आकार बदलें",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "GIF से Animated WebP कन्वर्टर",
     slug: "gif-to-animated-webp-converter",
   },

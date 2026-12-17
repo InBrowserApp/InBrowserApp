@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ändra storlek på GIF",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "GIF till animerad WebP-konverterare",
     slug: "gif-to-animated-webp-converter",
   },

@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Formaat van een GIF wijzigen",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "GIF naar geanimeerde WebP-converter",
     slug: "gif-to-animated-webp-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "GIF Resizer",
+  "description": "Resize an animated GIF by width, height or percentage. Keep the aspect ratio, frame timing and loop count. Preview and download the GIF in your browser."
+}

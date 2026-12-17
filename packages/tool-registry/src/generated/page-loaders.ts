@@ -411,6 +411,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gguf-viewer": () => import("@tool/gguf-viewer/page"),
   "gif-compressor": () => import("@tool/gif-compressor/page"),
   "gif-maker": () => import("@tool/gif-maker/page"),
+  "gif-resizer": () => import("@tool/gif-resizer/page"),
   "gif-to-animated-webp-converter": () =>
     import("@tool/gif-to-animated-webp-converter/page"),
   "gif-to-apng-converter": () => import("@tool/gif-to-apng-converter/page"),

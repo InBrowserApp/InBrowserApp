@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择 GIF 动图",
+  "changeFile": "更换 GIF",
+  "dropHint": "或将 GIF 拖到此处",
+  "privacy": "GIF 仅在当前浏览器中处理。",
+  "reading": "正在读取 GIF…",
+  "original": "原始 GIF",
+  "width": "宽度 (px)",
+  "height": "高度 (px)",
+  "hint": "修改宽度或高度，另一项会按原比例自动调整。",
+  "resize": "调整 GIF 尺寸",
+  "working": "正在调整尺寸…",
+  "cancel": "取消",
+  "preview": "调整后的 GIF",
+  "play": "播放",
+  "stop": "停止",
+  "download": "下载 GIF",
+  "invalid": "请选择至少包含两帧的有效 GIF 动图。",
+  "size": "宽度和高度都必须是 1 到 4,096 之间的整数，单位为像素。",
+  "same": "请选择与原图不同的尺寸。",
+  "limit": "动图过大，无法处理。请换用较小的 GIF 或调低输出尺寸。",
+  "failed": "无法调整此 GIF 的尺寸。请尝试其他文件或更小的尺寸。"
+}

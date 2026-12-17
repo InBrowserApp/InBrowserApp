@@ -1649,6 +1649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "שינוי גודל של GIF מונפש",
+    slug: "gif-resizer",
+  },
+  {
+    category: "image",
     name: "ממיר GIF מונפש ל-WebP מונפש",
     slug: "gif-to-animated-webp-converter",
   },

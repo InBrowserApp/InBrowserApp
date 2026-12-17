@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn ảnh GIF động",
+  "changeFile": "Đổi GIF",
+  "dropHint": "hoặc thả ảnh GIF vào đây",
+  "privacy": "Ảnh GIF chỉ được xử lý trong trình duyệt này.",
+  "reading": "Đang đọc GIF…",
+  "original": "GIF gốc",
+  "width": "Chiều rộng (px)",
+  "height": "Chiều cao (px)",
+  "hint": "Chỉ cần đổi một chiều, chiều còn lại sẽ tự điều chỉnh để giữ tỷ lệ gốc.",
+  "resize": "Đổi kích thước GIF",
+  "working": "Đang đổi kích thước…",
+  "cancel": "Hủy",
+  "preview": "GIF sau khi đổi kích thước",
+  "play": "Phát",
+  "stop": "Dừng",
+  "download": "Tải GIF xuống",
+  "invalid": "Hãy chọn ảnh GIF động hợp lệ có ít nhất 2 khung hình.",
+  "size": "Chiều rộng và chiều cao đều phải là số nguyên từ 1 đến 4.096 pixel.",
+  "same": "Hãy chọn kích thước khác với ảnh gốc.",
+  "limit": "Ảnh động quá lớn nên không thể xử lý. Hãy thử GIF nhỏ hơn hoặc giảm kích thước ảnh đầu ra.",
+  "failed": "Không thể đổi kích thước ảnh GIF này. Hãy thử tệp khác hoặc chọn kích thước nhỏ hơn."
+}
