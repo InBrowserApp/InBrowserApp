@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Генератор CSS-анимаций",
+    slug: "css-animation-generator",
+  },
+  {
+    category: "web",
     name: "Генератор CSS border-radius",
     slug: "css-border-radius-generator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de animações CSS",
+  "description": "Crie uma animação CSS com dois quadros-chave. Ajuste deslocamento, rotação, escala, opacidade e ritmo. Veja a prévia e copie a classe CSS e a regra @keyframes."
+}

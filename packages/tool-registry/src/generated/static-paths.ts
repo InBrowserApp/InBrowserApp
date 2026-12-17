@@ -16470,6 +16470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-animation-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "de",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "en",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "es",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "he",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "id",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "it",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "no",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "th",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-animation-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-border-radius-generator",
     language: "ar",
   },
