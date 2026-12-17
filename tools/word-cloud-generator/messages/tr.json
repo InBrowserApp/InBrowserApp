@@ -1,0 +1,22 @@
+{
+  "text": "Metin",
+  "sample": "Deniz dalga rüzgâr deniz plaj güneş kum dalga deniz su ada gökyüzü plaj deniz mavi esinti kum mercan dalga deniz tuz köpük plaj tekne midye güneş deniz gelgit su ufuk dalga mavi deniz kıyı plaj yaz esinti su kum güneş dalga rüzgâr gelgit mercan gökyüzü tekne ada su plaj dalga deniz",
+  "ignore": "Yok sayılacak kelimeler",
+  "common": "ama ancak ben beni benim biz bizi bizim bu buna bunu bunun çünkü da de diye gibi hem için ile ise ki mi mı mu mü o ona onu onun onlar sen seni senin siz sizin şu veya ve ya",
+  "hint": "Listeyi düzenleyin veya tüm kelimeleri saymak için listeyi temizleyin.",
+  "maximum": "En fazla gösterilecek kelime sayısı",
+  "palette": "Renkler",
+  "ocean": "Okyanus",
+  "sunset": "Gün batımı",
+  "forest": "Orman",
+  "cloud": "Kelime bulutu",
+  "shown": "Gösterilen kelime sayısı: {shown} / {total} farklı kelime",
+  "counts": "Kelime sıklıkları",
+  "clear": "Metni temizle",
+  "example": "Örneği dene",
+  "empty": "Kelime bulutu oluşturmak için metin yapıştırın.",
+  "noWords": "Gösterilecek kelime yok. Metni ve yok sayılacak kelimeler listesini kontrol edin.",
+  "limit": "Metin en fazla 50.000, yok sayılacak kelimeler listesi ise en fazla 2.000 karakter olabilir.",
+  "download": "PNG indir",
+  "failed": "Görsel oluşturulamadı. Tekrar deneyin."
+}

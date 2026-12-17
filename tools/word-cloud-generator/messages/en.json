@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "sample": "Ocean waves wind ocean beach sunshine sand waves ocean water island sky beach ocean blue breeze sand coral waves ocean sea salt beach boat shells sunshine ocean tide water horizon waves blue ocean coast beach summer breeze water sand sun waves wind tide coral sky boat island water beach waves ocean",
+  "ignore": "Words to ignore",
+  "common": "a an and are as at be by for from has have he her his i in is it its of on or our she that the their they this to was we were will with you your",
+  "hint": "Edit the list or clear it to count every word.",
+  "maximum": "Maximum words",
+  "palette": "Colors",
+  "ocean": "Ocean",
+  "sunset": "Sunset",
+  "forest": "Forest",
+  "cloud": "Word cloud",
+  "shown": "Showing {shown} of {total} distinct words",
+  "counts": "Word counts",
+  "clear": "Clear text",
+  "example": "Try example",
+  "empty": "Paste text to create a word cloud.",
+  "noWords": "No words to show. Check the text and the words to ignore.",
+  "limit": "Use up to 50,000 characters of text and 2,000 characters in the ignore list.",
+  "download": "Download PNG",
+  "failed": "Could not create the image. Try again."
+}

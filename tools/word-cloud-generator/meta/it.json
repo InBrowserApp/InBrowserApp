@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di nuvole di parole",
+  "description": "Crea una nuvola di parole da un testo. Escludi le parole comuni, controlla le frequenze esatte e scarica un PNG senza inviare il testo a un server."
+}

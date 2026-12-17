@@ -1,0 +1,22 @@
+{
+  "text": "Teks",
+  "sample": "Laut ombak angin laut pantai matahari pasir ombak laut air pulau langit pantai laut biru angin pasir karang ombak laut garam kerang pantai perahu kelapa matahari laut pasang air cakrawala ombak biru laut teluk pantai senja angin air pasir camar ombak angin pasang karang langit perahu pulau air pantai ombak laut",
+  "ignore": "Kata yang diabaikan",
+  "common": "yang dan di ke dari ini itu pada untuk dengan atau dalam sebagai oleh adalah saya kami kita mereka ia dia anda akan telah sudah juga karena jika bagi agar bahwa saat antara kepada serta tersebut",
+  "hint": "Edit daftar ini atau kosongkan untuk menghitung semua kata.",
+  "maximum": "Jumlah kata maksimum",
+  "palette": "Warna",
+  "ocean": "Samudra",
+  "sunset": "Matahari terbenam",
+  "forest": "Hutan",
+  "cloud": "Awan kata",
+  "shown": "Menampilkan {shown} dari {total} kata berbeda",
+  "counts": "Frekuensi kata",
+  "clear": "Hapus teks",
+  "example": "Coba contoh",
+  "empty": "Tempel teks untuk membuat awan kata.",
+  "noWords": "Tidak ada kata untuk ditampilkan. Periksa teks dan daftar kata yang diabaikan.",
+  "limit": "Gunakan maksimal 50.000 karakter untuk teks dan 2.000 karakter untuk daftar kata yang diabaikan.",
+  "download": "Unduh PNG",
+  "failed": "Gambar tidak dapat dibuat. Coba lagi."
+}

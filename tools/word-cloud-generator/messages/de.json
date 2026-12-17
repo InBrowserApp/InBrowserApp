@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "sample": "Meer Wellen Wind Meer Strand Sonnenschein Sand Wellen Meer Wasser Insel Himmel Strand Meer Blau Brise Sand Korallen Wellen Meer Salz Möwen Strand Boot Muscheln Sonnenschein Meer Flut Wasser Horizont Wellen Blau Meer Küste Strand Sommer Brise Wasser Sand Sonne Wellen Wind Flut Korallen Himmel Boot Insel Wasser Strand Wellen Meer Dünen Leuchtturm Ebbe Meer Strand Segel Sand",
+  "ignore": "Wörter ausschließen",
+  "common": "aber als am an auch auf aus bei bin bis bist da das dass dem den der des die diese dieser dieses du ein eine einem einen einer eines er es für habe haben hat ich ihm ihn ihr ihre im in ist mit nach oder sich sie sind so und uns von vor war waren was wenn wie wir wird zu zum zur",
+  "hint": "Bearbeite die Liste oder leere sie, um jedes Wort mitzuzählen.",
+  "maximum": "Maximale Wortanzahl",
+  "palette": "Farben",
+  "ocean": "Ozean",
+  "sunset": "Sonnenuntergang",
+  "forest": "Wald",
+  "cloud": "Wortwolke",
+  "shown": "{shown} von {total} verschiedenen Wörtern sichtbar",
+  "counts": "Worthäufigkeiten",
+  "clear": "Text löschen",
+  "example": "Beispiel ausprobieren",
+  "empty": "Füge Text ein, um eine Wortwolke zu erstellen.",
+  "noWords": "Keine Wörter zum Anzeigen. Prüfe den Text und die Liste der ausgeschlossenen Wörter.",
+  "limit": "Verwende höchstens 50.000 Zeichen im Text und 2.000 Zeichen in der Ausschlussliste.",
+  "download": "PNG herunterladen",
+  "failed": "Das Bild konnte nicht erstellt werden. Versuche es erneut."
+}

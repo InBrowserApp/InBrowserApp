@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "sample": "zee golven wind zee strand zonlicht zand golven zee water eiland lucht strand zee blauw bries zand koraal golven zee zout meeuwen strand boot schelpen zonlicht zee vloed water horizon golven blauw zee kust strand zomer bries water zand zon golven wind vloed koraal lucht boot eiland water strand golven zee duinen vuurtoren eb zee strand zeil zand",
+  "ignore": "Woorden om te negeren",
+  "common": "aan als bij dat de deze die dit door een en er haar heb hebben heeft hem het hij hun ik in is je jij me met mijn naar of om ons onze op te tot uit van voor waar was we wat wij wordt ze zij zijn",
+  "hint": "Pas de lijst aan of maak hem leeg om alle woorden mee te tellen.",
+  "maximum": "Maximumaantal woorden",
+  "palette": "Kleuren",
+  "ocean": "Oceaan",
+  "sunset": "Zonsondergang",
+  "forest": "Bos",
+  "cloud": "Woordwolk",
+  "shown": "{shown} van de {total} verschillende woorden zichtbaar",
+  "counts": "Aantal per woord",
+  "clear": "Tekst wissen",
+  "example": "Voorbeeld proberen",
+  "empty": "Plak tekst om een woordwolk te maken.",
+  "noWords": "Geen woorden om weer te geven. Controleer de tekst en de lijst met te negeren woorden.",
+  "limit": "Gebruik maximaal 50.000 tekens in de tekst en 2.000 in de lijst met te negeren woorden.",
+  "download": "PNG downloaden",
+  "failed": "De afbeelding kon niet worden gemaakt. Probeer het opnieuw."
+}

@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "text",
+    name: "Generatore di nuvole di parole",
+    slug: "word-cloud-generator",
+  },
+  {
     category: "document",
     name: "Pulisci documenti Word",
     slug: "word-document-cleaner",

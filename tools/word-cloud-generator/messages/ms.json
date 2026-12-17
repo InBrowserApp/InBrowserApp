@@ -1,0 +1,22 @@
+{
+  "text": "Teks",
+  "sample": "Laut ombak angin laut pantai mentari pasir ombak laut air pulau langit pantai laut biru bayu pasir karang ombak laut garam cangkerang pantai perahu kelapa mentari laut pasang air ufuk ombak biru laut teluk pantai senja bayu air pasir camar ombak angin pasang karang langit perahu pulau air pantai ombak laut",
+  "ignore": "Perkataan yang diabaikan",
+  "common": "yang dan di ke dari daripada kepada ini itu pada untuk dengan atau dalam sebagai oleh ialah adalah saya kami kita mereka ia dia anda akan telah sudah juga jika bagi agar bahawa serta tersebut",
+  "hint": "Edit senarai ini atau kosongkannya untuk mengira semua perkataan.",
+  "maximum": "Bilangan maksimum perkataan",
+  "palette": "Warna",
+  "ocean": "Lautan",
+  "sunset": "Matahari terbenam",
+  "forest": "Hutan",
+  "cloud": "Awan perkataan",
+  "shown": "Memaparkan {shown} daripada {total} perkataan berbeza",
+  "counts": "Kekerapan perkataan",
+  "clear": "Kosongkan teks",
+  "example": "Cuba contoh",
+  "empty": "Tampal teks untuk menghasilkan awan perkataan.",
+  "noWords": "Tiada perkataan untuk dipaparkan. Semak teks dan senarai perkataan yang diabaikan.",
+  "limit": "Gunakan maksimum 50,000 aksara untuk teks dan 2,000 aksara untuk senarai perkataan yang diabaikan.",
+  "download": "Muat turun PNG",
+  "failed": "Imej tidak dapat dihasilkan. Cuba lagi."
+}

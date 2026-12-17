@@ -1,0 +1,22 @@
+{
+  "text": "Texte",
+  "sample": "Mer vagues vent mer plage soleil sable vagues mer eau île ciel plage mer bleu brise sable corail vagues mer sel écume plage bateau coquillages soleil mer marée eau horizon vagues bleu mer côte plage été brise eau sable soleil vagues vent marée corail ciel bateau île eau plage vagues mer",
+  "ignore": "Mots à ignorer",
+  "common": "à au aux avec ce ces cette dans de des du elle elles en est et il ils je la le les leur leurs lui ma mais me mes mon nous on ou par pour que qui sa se ses son sur tu un une vous",
+  "hint": "Modifiez la liste ou videz-la pour compter tous les mots.",
+  "maximum": "Nombre maximal de mots",
+  "palette": "Couleurs",
+  "ocean": "Océan",
+  "sunset": "Coucher de soleil",
+  "forest": "Forêt",
+  "cloud": "Nuage de mots",
+  "shown": "Mots distincts affichés : {shown} sur {total}",
+  "counts": "Fréquence des mots",
+  "clear": "Effacer le texte",
+  "example": "Essayer un exemple",
+  "empty": "Collez un texte pour créer un nuage de mots.",
+  "noWords": "Aucun mot à afficher. Vérifiez le texte et la liste des mots à ignorer.",
+  "limit": "Limitez le texte à 50 000 caractères et la liste des mots à ignorer à 2 000 caractères.",
+  "download": "Télécharger le PNG",
+  "failed": "Impossible de créer l’image. Réessayez."
+}

@@ -1,0 +1,22 @@
+{
+  "text": "Testo",
+  "sample": "Mare onde vento mare spiaggia sole sabbia onde mare acqua isola cielo spiaggia mare blu brezza sabbia corallo onde mare sale schiuma spiaggia barca conchiglie sole mare marea acqua orizzonte onde blu mare costa spiaggia estate brezza acqua sabbia sole onde vento marea corallo cielo barca isola acqua spiaggia onde mare",
+  "ignore": "Parole da ignorare",
+  "common": "a ad ai al alla alle allo che chi ci con da dal dalla dei del della delle di e è gli ha i il in io la le li lo ma mi nel nella noi o per se si sono su tra tu un una uno voi",
+  "hint": "Modifica la lista o svuotala per contare tutte le parole.",
+  "maximum": "Numero massimo di parole",
+  "palette": "Colori",
+  "ocean": "Oceano",
+  "sunset": "Tramonto",
+  "forest": "Foresta",
+  "cloud": "Nuvola di parole",
+  "shown": "Parole distinte visualizzate: {shown} su {total}",
+  "counts": "Frequenza delle parole",
+  "clear": "Cancella testo",
+  "example": "Prova un esempio",
+  "empty": "Incolla un testo per creare una nuvola di parole.",
+  "noWords": "Nessuna parola da mostrare. Controlla il testo e la lista delle parole da ignorare.",
+  "limit": "Usa al massimo 50.000 caratteri per il testo e 2.000 per la lista delle parole da ignorare.",
+  "download": "Scarica PNG",
+  "failed": "Impossibile creare l’immagine. Riprova."
+}

@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "text",
+    name: "Lag en ordsky",
+    slug: "word-cloud-generator",
+  },
+  {
     category: "document",
     name: "Rens Word-dokument",
     slug: "word-document-cleaner",

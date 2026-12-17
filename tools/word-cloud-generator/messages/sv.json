@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "sample": "hav vågor vind hav strand solsken sand vågor hav vatten ö himmel strand hav blå bris sand koraller vågor hav salt måsar strand båt snäckor solsken hav tidvatten vatten horisont vågor blå hav kust strand sommar bris vatten sand sol vågor vind tidvatten koraller himmel båt ö vatten strand vågor hav sanddyner fyr badplats hav strand segel sand",
+  "ignore": "Ord att utesluta",
+  "common": "att av de dem den denna deras det detta du en eller ett för från han har henne hon honom i jag kan med men mig och om oss på sig sin som till var vi vill är åt",
+  "hint": "Redigera listan eller töm den för att räkna alla ord.",
+  "maximum": "Högsta antal ord",
+  "palette": "Färger",
+  "ocean": "Hav",
+  "sunset": "Solnedgång",
+  "forest": "Skog",
+  "cloud": "Ordmoln",
+  "shown": "Visar {shown} av {total} olika ord",
+  "counts": "Antal per ord",
+  "clear": "Rensa text",
+  "example": "Prova ett exempel",
+  "empty": "Klistra in text för att skapa ett ordmoln.",
+  "noWords": "Inga ord att visa. Kontrollera texten och listan över ord att utesluta.",
+  "limit": "Använd högst 50 000 tecken i texten och 2 000 tecken i listan över ord att utesluta.",
+  "download": "Ladda ned PNG",
+  "failed": "Det gick inte att skapa bilden. Försök igen."
+}

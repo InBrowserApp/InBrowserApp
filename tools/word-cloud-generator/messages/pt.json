@@ -1,0 +1,22 @@
+{
+  "text": "Texto",
+  "sample": "Mar ondas vento mar praia sol areia ondas mar água ilha céu praia mar azul brisa areia coral ondas mar sal espuma praia barco conchas sol mar maré água horizonte ondas azul mar costa praia verão brisa água areia sol ondas vento maré coral céu barco ilha água praia ondas mar",
+  "ignore": "Palavras a ignorar",
+  "common": "a ao aos as com da das de do dos e é ela elas ele eles em essa esse esta este eu foi lhe mas me meu minha na nas no nos nós o os ou para pela pelo por que se seu sua um uma uns umas você",
+  "hint": "Edite a lista ou deixe-a vazia para contar todas as palavras.",
+  "maximum": "Número máximo de palavras",
+  "palette": "Cores",
+  "ocean": "Oceano",
+  "sunset": "Pôr do sol",
+  "forest": "Floresta",
+  "cloud": "Nuvem de palavras",
+  "shown": "Exibindo {shown} de {total} palavras distintas",
+  "counts": "Frequência das palavras",
+  "clear": "Limpar texto",
+  "example": "Testar exemplo",
+  "empty": "Cole um texto para criar uma nuvem de palavras.",
+  "noWords": "Nenhuma palavra para exibir. Confira o texto e a lista de palavras a ignorar.",
+  "limit": "Use até 50.000 caracteres no texto e 2.000 na lista de palavras a ignorar.",
+  "download": "Baixar PNG",
+  "failed": "Não foi possível criar a imagem. Tente novamente."
+}
