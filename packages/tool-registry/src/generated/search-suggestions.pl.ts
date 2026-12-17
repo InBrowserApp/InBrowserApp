@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Generator fiszek",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Rzut monetą online",
     slug: "flip-a-coin",

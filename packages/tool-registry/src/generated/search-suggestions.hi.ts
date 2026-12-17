@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "फ़्लैशकार्ड मेकर",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "ऑनलाइन सिक्का उछालें",
     slug: "flip-a-coin",

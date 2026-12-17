@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Creador de fichas de estudio",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Cara o cruz online",
     slug: "flip-a-coin",

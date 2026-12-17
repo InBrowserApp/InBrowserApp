@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Создание карточек для запоминания",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Подбросить монету онлайн",
     slug: "flip-a-coin",

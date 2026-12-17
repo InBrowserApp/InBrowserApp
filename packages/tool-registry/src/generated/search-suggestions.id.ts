@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Pembuat Kartu Belajar",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Lempar Koin",
     slug: "flip-a-coin",

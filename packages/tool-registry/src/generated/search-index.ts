@@ -38078,6 +38078,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "flashcard-maker",
+    category: "text",
+    icon: "layers",
+    tags: [
+      "flashcard maker",
+      "online flashcards",
+      "study cards",
+      "vocabulary",
+      "revision cards",
+      "practice test",
+      "active recall",
+      "term and definition",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء بطاقات تعليمية",
+        description:
+          "حوّل ملاحظاتك أو عمودين من جدول بيانات إلى بطاقات تعليمية. اختبر نفسك واخلط البطاقات وراجع ما لم تتذكّره ونزّل نسخة نصية دون إنشاء حساب.",
+      },
+      de: {
+        name: "Karteikarten erstellen",
+        description:
+          "Erstelle Lernkarten aus Notizen oder zwei Tabellenspalten. Mische die Karten, übe schwierige Fragen und speichere den Stapel ohne Anmeldung als TXT.",
+      },
+      en: {
+        name: "Flashcard Maker",
+        description:
+          "Make flashcards from notes or two spreadsheet columns. Quiz yourself, shuffle the deck, retry missed cards and save a text copy without an account.",
+      },
+      es: {
+        name: "Creador de fichas de estudio",
+        description:
+          "Crea fichas con tus apuntes o dos columnas de una hoja de cálculo. Mezcla las fichas, repasa las que fallaste y guarda una copia en TXT sin registrarte.",
+      },
+      fr: {
+        name: "Créateur de cartes mémo",
+        description:
+          "Créez des flashcards à partir de vos notes ou de deux colonnes de tableur. Mélangez les cartes, révisez vos erreurs et enregistrez une copie en TXT sans compte.",
+      },
+      he: {
+        name: "יצירת כרטיסיות לימוד",
+        description:
+          "צרו כרטיסיות לימוד מסיכומים או משתי עמודות בגיליון אלקטרוני. בחנו את עצמכם, ערבבו כרטיסיות, חזרו על מה שלא זכרתם והורידו קובץ טקסט ללא הרשמה.",
+      },
+      hi: {
+        name: "फ़्लैशकार्ड मेकर",
+        description:
+          "नोट्स या स्प्रेडशीट के दो कॉलम से फ़्लैशकार्ड बनाएँ। खुद को परखें, कार्ड फेंटें, भूले हुए जवाब दोहराएँ और बिना खाता बनाए टेक्स्ट फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kartu Belajar",
+        description:
+          "Buat flashcard dari catatan atau dua kolom spreadsheet. Uji ingatan, acak kartu, ulangi yang belum dikuasai, dan unduh salinan teks tanpa akun.",
+      },
+      it: {
+        name: "Creatore di flashcard",
+        description:
+          "Crea flashcard dai tuoi appunti o da due colonne di un foglio di calcolo. Mescola le carte, ripassa gli errori e salva una copia in formato TXT senza registrarti.",
+      },
+      ja: {
+        name: "フラッシュカード作成ツール",
+        description:
+          "ノートや表計算ソフトの2列のデータから暗記カードを作成。順番をシャッフルして自分で確認し、覚えていないカードだけを復習できます。登録不要でテキスト保存も可能です。",
+      },
+      ko: {
+        name: "플래시카드 만들기",
+        description:
+          "노트나 스프레드시트의 두 열로 암기카드를 만들어 보세요. 카드를 섞어 스스로 테스트하고 모르는 카드만 복습할 수 있습니다. 가입 없이 텍스트 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kad Imbas",
+        description:
+          "Cipta kad imbas daripada nota atau dua lajur hamparan. Uji ingatan, susun kad secara rawak, ulang kaji kad yang sukar dan muat turun salinan teks tanpa akaun.",
+      },
+      nl: {
+        name: "Flashcards maken",
+        description:
+          "Maak flashcards van notities of twee kolommen uit een spreadsheet. Overhoor jezelf, schud de kaarten en oefen lastige vragen opnieuw. Bewaar ze zonder account.",
+      },
+      no: {
+        name: "Lag puggekort",
+        description:
+          "Lag puggekort fra notater eller to kolonner i et regneark. Test deg selv, bland kortene, øv mer på det du bommet på og lagre en tekstfil uten konto.",
+      },
+      pl: {
+        name: "Generator fiszek",
+        description:
+          "Twórz fiszki z notatek lub dwóch kolumn arkusza. Tasuj karty, sprawdzaj swoją wiedzę i powtarzaj trudne pytania. Zapisz fiszki w pliku TXT bez zakładania konta.",
+      },
+      pt: {
+        name: "Criador de flashcards",
+        description:
+          "Crie cartões de estudo com suas anotações ou duas colunas de uma planilha. Embaralhe os cartões, revise os erros e salve uma cópia em TXT sem criar uma conta.",
+      },
+      ru: {
+        name: "Создание карточек для запоминания",
+        description:
+          "Создавайте карточки из заметок или двух столбцов таблицы. Перемешивайте их, проверяйте себя и повторяйте сложные вопросы. Сохраняйте в TXT без регистрации.",
+      },
+      sv: {
+        name: "Skapa flashkort",
+        description:
+          "Gör flashkort av anteckningar eller två kolumner i ett kalkylblad. Förhör dig själv, blanda korten och öva på det du missade. Spara som textfil utan konto.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแฟลชการ์ด",
+        description:
+          "สร้างแฟลชการ์ดจากโน้ตหรือข้อมูลสองคอลัมน์ในสเปรดชีต สลับลำดับการ์ดเพื่อทดสอบตัวเอง ทบทวนเฉพาะใบที่ยังจำไม่ได้ และดาวน์โหลดไฟล์ข้อความโดยไม่ต้องสมัครสมาชิก",
+      },
+      tr: {
+        name: "Çalışma Kartı Oluşturucu",
+        description:
+          "Notlarınızdan veya bir tablonun iki sütunundan çalışma kartları oluşturun. Kartları karıştırın, bilemediklerinize tekrar çalışın ve üye olmadan TXT olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo thẻ ghi nhớ",
+        description:
+          "Tạo thẻ ghi nhớ từ ghi chú hoặc hai cột trong bảng tính. Xáo trộn thẻ để tự kiểm tra, ôn lại các thẻ chưa nhớ và tải tệp văn bản mà không cần tài khoản.",
+      },
+      "zh-CN": {
+        name: "在线闪卡制作工具",
+        description:
+          "用笔记或电子表格中的两列数据制作记忆卡片。打乱顺序自测，单独复习没记住的卡片，还能下载 TXT 文件保存，无需注册。",
+      },
+      "zh-TW": {
+        name: "線上單字卡製作工具",
+        description:
+          "用筆記或試算表的兩欄資料製作單字卡和問答卡。可打亂順序自我測驗、重練沒記住的卡片，並下載 TXT 檔保存，免註冊。",
+      },
+    },
+  },
+  {
     slug: "flip-a-coin",
     category: "random",
     secondaryCategories: ["games"],

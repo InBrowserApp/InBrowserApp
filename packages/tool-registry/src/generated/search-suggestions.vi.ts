@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Công cụ tạo thẻ ghi nhớ",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Tung đồng xu trực tuyến",
     slug: "flip-a-coin",

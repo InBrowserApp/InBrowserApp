@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Créateur de cartes mémo",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Pile ou face en ligne",
     slug: "flip-a-coin",

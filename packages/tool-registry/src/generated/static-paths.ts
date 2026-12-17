@@ -27050,6 +27050,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flashcard-maker",
+    language: "ar",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "de",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "en",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "es",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "fr",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "he",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "hi",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "id",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "it",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "ja",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "ko",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "ms",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "nl",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "no",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "pl",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "pt",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "ru",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "sv",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "th",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "tr",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "vi",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "flashcard-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "flip-a-coin",
     language: "ar",
   },

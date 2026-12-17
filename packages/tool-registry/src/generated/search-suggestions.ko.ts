@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "플래시카드 만들기",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "온라인 동전 던지기",
     slug: "flip-a-coin",
