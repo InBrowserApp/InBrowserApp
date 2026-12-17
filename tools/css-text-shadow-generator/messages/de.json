@@ -1,0 +1,23 @@
+{
+  "soft": "Weicher Schatten",
+  "glow": "Leuchten",
+  "stacked": "Gestapelt",
+  "preview": "Vorschau",
+  "text": "Vorschautext",
+  "sample": "Schatten",
+  "foreground": "Textfarbe",
+  "background": "Hintergrund",
+  "layer": "Ebene {index}",
+  "add": "Ebene hinzufügen",
+  "remove": "Ebene entfernen",
+  "up": "Nach vorne",
+  "down": "Nach hinten",
+  "x": "Horizontaler Versatz",
+  "y": "Vertikaler Versatz",
+  "blur": "Unschärferadius",
+  "opacity": "Deckkraft",
+  "color": "Schattenfarbe",
+  "copy": "CSS kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,23 @@
+{
+  "soft": "Soft shadow",
+  "glow": "Glow",
+  "stacked": "Stacked",
+  "preview": "Preview",
+  "text": "Preview text",
+  "sample": "Shadow",
+  "foreground": "Text color",
+  "background": "Background",
+  "layer": "Layer {index}",
+  "add": "Add layer",
+  "remove": "Remove layer",
+  "up": "Move forward",
+  "down": "Move backward",
+  "x": "Horizontal offset",
+  "y": "Vertical offset",
+  "blur": "Blur radius",
+  "opacity": "Opacity",
+  "color": "Shadow color",
+  "copy": "Copy CSS",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

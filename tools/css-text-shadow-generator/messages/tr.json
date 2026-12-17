@@ -1,0 +1,23 @@
+{
+  "soft": "Yumuşak gölge",
+  "glow": "Işıma",
+  "stacked": "Katmanlı",
+  "preview": "Önizleme",
+  "text": "Önizleme metni",
+  "sample": "Gölge",
+  "foreground": "Metin rengi",
+  "background": "Arka plan",
+  "layer": "Katman {index}",
+  "add": "Katman ekle",
+  "remove": "Katmanı kaldır",
+  "up": "Öne taşı",
+  "down": "Arkaya taşı",
+  "x": "Yatay kayma",
+  "y": "Dikey kayma",
+  "blur": "Bulanıklık yarıçapı",
+  "opacity": "Opaklık",
+  "color": "Gölge rengi",
+  "copy": "CSS kodunu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

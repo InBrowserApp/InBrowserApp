@@ -17482,6 +17482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-text-shadow-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "de",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "en",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "es",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "he",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "id",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "it",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "no",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "th",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-text-shadow-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-transform-generator",
     language: "ar",
   },

@@ -1,0 +1,23 @@
+{
+  "soft": "부드러운 그림자",
+  "glow": "빛 번짐",
+  "stacked": "겹치기",
+  "preview": "미리보기",
+  "text": "미리보기 텍스트",
+  "sample": "그림자",
+  "foreground": "글자색",
+  "background": "배경",
+  "layer": "레이어 {index}",
+  "add": "레이어 추가",
+  "remove": "레이어 삭제",
+  "up": "앞으로 이동",
+  "down": "뒤로 이동",
+  "x": "가로 오프셋",
+  "y": "세로 오프셋",
+  "blur": "흐림 반경",
+  "opacity": "불투명도",
+  "color": "그림자 색",
+  "copy": "CSS 복사",
+  "copied": "복사됨",
+  "failed": "복사할 수 없음"
+}

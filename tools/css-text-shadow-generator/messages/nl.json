@@ -1,0 +1,23 @@
+{
+  "soft": "Zachte schaduw",
+  "glow": "Gloed",
+  "stacked": "Gestapeld",
+  "preview": "Voorbeeld",
+  "text": "Voorbeeldtekst",
+  "sample": "Schaduw",
+  "foreground": "Tekstkleur",
+  "background": "Achtergrond",
+  "layer": "Laag {index}",
+  "add": "Laag toevoegen",
+  "remove": "Laag verwijderen",
+  "up": "Naar voren",
+  "down": "Naar achteren",
+  "x": "Horizontale verschuiving",
+  "y": "Verticale verschuiving",
+  "blur": "Vervagingsstraal",
+  "opacity": "Dekking",
+  "color": "Schaduwkleur",
+  "copy": "CSS kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

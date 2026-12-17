@@ -25242,6 +25242,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["css-grid-generator", "css-clamp-calculator"],
   },
   {
+    slug: "css-text-shadow-generator",
+    category: "web",
+    icon: "text",
+    tags: [
+      "CSS text shadow generator",
+      "text-shadow",
+      "text glow",
+      "layered shadows",
+      "typography",
+      "CSS effects",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ظل النص CSS",
+        description:
+          "عاين ظل نص CSS على كلماتك. اضبط الإزاحات والتمويه واللون والعتامة، وأضف طبقات للتوهج أو التأثير المتراكم، ثم انسخ CSS.",
+      },
+      de: {
+        name: "CSS-Textschatten-Generator",
+        description:
+          "Vorschau eines CSS-Textschattens mit eigenem Text. Versatz, Unschärfe, Farbe und Deckkraft einstellen, Schatten für Leucht- oder Stapeleffekte kombinieren und CSS kopieren.",
+      },
+      en: {
+        name: "CSS Text Shadow Generator",
+        description:
+          "Preview a CSS text shadow on your own words. Adjust offsets, blur, color and opacity, layer shadows for a glow or stacked effect, then copy the CSS.",
+      },
+      es: {
+        name: "Generador de sombras de texto CSS",
+        description:
+          "Previsualiza una sombra CSS en tu propio texto. Ajusta desplazamientos, desenfoque, color y opacidad, combina capas y copia el CSS.",
+      },
+      fr: {
+        name: "Générateur d’ombre de texte CSS",
+        description:
+          "Prévisualisez une ombre CSS sur votre texte. Réglez les décalages, le flou, la couleur et l’opacité, superposez les ombres et copiez le CSS.",
+      },
+      he: {
+        name: "מחולל צל טקסט ב-CSS",
+        description:
+          "הציגו צל טקסט על המילים שלכם. כוונו היסטים, טשטוש, צבע ואטימות, הוסיפו שכבות לזוהר או לאפקט מדורג והעתיקו את ה-CSS.",
+      },
+      hi: {
+        name: "CSS टेक्स्ट शैडो जनरेटर",
+        description:
+          "अपने शब्दों पर CSS टेक्स्ट शैडो का प्रीव्यू देखें। ऑफ़सेट, ब्लर, रंग और अपारदर्शिता बदलें, चमक या स्टैक्ड प्रभाव के लिए शैडो की परतें जोड़ें, फिर CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator Bayangan Teks CSS",
+        description:
+          "Pratinjau bayangan teks CSS pada kata-kata Anda. Atur offset, blur, warna, dan opasitas, susun lapisan untuk efek cahaya atau bertumpuk, lalu salin CSS.",
+      },
+      it: {
+        name: "Generatore di ombre per testo CSS",
+        description:
+          "Visualizza un’ombra CSS sul tuo testo. Regola spostamenti, sfocatura, colore e opacità, sovrapponi le ombre e copia il CSS.",
+      },
+      ja: {
+        name: "CSSテキストシャドウジェネレーター",
+        description:
+          "入力した文字にCSSの影をプレビュー。オフセット、ぼかし、色、不透明度を調整し、影を重ねて光彩や立体的な効果を作り、CSSをコピーできます。",
+      },
+      ko: {
+        name: "CSS 텍스트 그림자 생성기",
+        description:
+          "직접 입력한 글자에 CSS 그림자를 미리 보세요. 오프셋, 흐림, 색과 불투명도를 조절하고 그림자를 겹쳐 빛 번짐이나 겹친 효과를 만든 뒤 CSS를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Bayang Teks CSS",
+        description:
+          "Pratonton bayang teks CSS pada perkataan anda. Laraskan ofset, kabur, warna dan kelegapan, lapiskan bayang untuk kesan cahaya atau bertindan, kemudian salin CSS.",
+      },
+      nl: {
+        name: "Generator voor CSS-tekstschaduw",
+        description:
+          "Bekijk een CSS-tekstschaduw met je eigen tekst. Pas verschuiving, vervaging, kleur en dekking aan, combineer schaduwen voor een gloed of gestapeld effect en kopieer de CSS.",
+      },
+      no: {
+        name: "CSS-tekstskyggegenerator",
+        description:
+          "Forhåndsvis en CSS-tekstskygge med din egen tekst. Juster forskyvning, uskarphet, farge og dekkevne, kombiner skygger for glød eller stablet effekt, og kopier CSS-koden.",
+      },
+      pl: {
+        name: "Generator cienia tekstu CSS",
+        description:
+          "Zobacz podgląd cienia CSS na własnym tekście. Dostosuj przesunięcie, rozmycie, kolor i krycie, połącz cienie w efekt poświaty lub warstw i skopiuj CSS.",
+      },
+      pt: {
+        name: "Gerador de sombra de texto CSS",
+        description:
+          "Pré-visualize uma sombra CSS no seu texto. Ajuste deslocamentos, desfoque, cor e opacidade, sobreponha sombras e copie o CSS.",
+      },
+      ru: {
+        name: "Генератор тени текста CSS",
+        description:
+          "Посмотрите, как CSS-тень выглядит на вашем тексте. Настройте смещение, размытие, цвет и непрозрачность, объедините тени для свечения или объёма и скопируйте CSS.",
+      },
+      sv: {
+        name: "CSS-textskuggegenerator",
+        description:
+          "Förhandsvisa en CSS-textskugga med egen text. Justera förskjutning, oskärpa, färg och opacitet, kombinera skuggor för glöd eller staplad effekt och kopiera CSS-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเงาข้อความ CSS",
+        description:
+          "ดูตัวอย่างเงา CSS บนข้อความของคุณ ปรับระยะเยื้อง ความเบลอ สี และความทึบ ซ้อนเงาเพื่อสร้างแสงเรืองหรือเอฟเฟกต์ซ้อนชั้น แล้วคัดลอก CSS",
+      },
+      tr: {
+        name: "CSS Metin Gölgesi Oluşturucu",
+        description:
+          "Kendi metninizde CSS metin gölgesini önizleyin. Kaymaları, bulanıklığı, rengi ve opaklığı ayarlayın, gölgeleri katmanlayın ve CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo bóng chữ CSS",
+        description:
+          "Xem trước bóng chữ CSS trên nội dung của bạn. Điều chỉnh độ lệch, độ mờ, màu sắc và độ mờ đục; xếp lớp bóng để tạo hiệu ứng phát sáng hoặc chồng lớp rồi sao chép CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 文字阴影生成器",
+        description:
+          "在自己的文字上预览 CSS 阴影。调整偏移、模糊、颜色和不透明度，叠加阴影以创建发光或叠层效果，然后复制 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 文字陰影產生器",
+        description:
+          "預覽自己的文字套用 CSS 陰影後的效果。調整位移、模糊、顏色和不透明度，堆疊陰影製作發光或堆疊效果，然後複製 CSS。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "css-box-shadow-generator",
+      "css-gradient-generator",
+      "color-picker",
+    ],
+  },
+  {
     slug: "css-transform-generator",
     category: "web",
     icon: "rotate-cw",
@@ -155308,6 +155444,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects"],
     relatedTools: ["css-grid-generator", "css-clamp-calculator"],
+  },
+  "css-text-shadow-generator": {
+    slug: "css-text-shadow-generator",
+    category: "web",
+    icon: "text",
+    tags: [
+      "CSS text shadow generator",
+      "text-shadow",
+      "text glow",
+      "layered shadows",
+      "typography",
+      "CSS effects",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ظل النص CSS",
+        description:
+          "عاين ظل نص CSS على كلماتك. اضبط الإزاحات والتمويه واللون والعتامة، وأضف طبقات للتوهج أو التأثير المتراكم، ثم انسخ CSS.",
+      },
+      de: {
+        name: "CSS-Textschatten-Generator",
+        description:
+          "Vorschau eines CSS-Textschattens mit eigenem Text. Versatz, Unschärfe, Farbe und Deckkraft einstellen, Schatten für Leucht- oder Stapeleffekte kombinieren und CSS kopieren.",
+      },
+      en: {
+        name: "CSS Text Shadow Generator",
+        description:
+          "Preview a CSS text shadow on your own words. Adjust offsets, blur, color and opacity, layer shadows for a glow or stacked effect, then copy the CSS.",
+      },
+      es: {
+        name: "Generador de sombras de texto CSS",
+        description:
+          "Previsualiza una sombra CSS en tu propio texto. Ajusta desplazamientos, desenfoque, color y opacidad, combina capas y copia el CSS.",
+      },
+      fr: {
+        name: "Générateur d’ombre de texte CSS",
+        description:
+          "Prévisualisez une ombre CSS sur votre texte. Réglez les décalages, le flou, la couleur et l’opacité, superposez les ombres et copiez le CSS.",
+      },
+      he: {
+        name: "מחולל צל טקסט ב-CSS",
+        description:
+          "הציגו צל טקסט על המילים שלכם. כוונו היסטים, טשטוש, צבע ואטימות, הוסיפו שכבות לזוהר או לאפקט מדורג והעתיקו את ה-CSS.",
+      },
+      hi: {
+        name: "CSS टेक्स्ट शैडो जनरेटर",
+        description:
+          "अपने शब्दों पर CSS टेक्स्ट शैडो का प्रीव्यू देखें। ऑफ़सेट, ब्लर, रंग और अपारदर्शिता बदलें, चमक या स्टैक्ड प्रभाव के लिए शैडो की परतें जोड़ें, फिर CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator Bayangan Teks CSS",
+        description:
+          "Pratinjau bayangan teks CSS pada kata-kata Anda. Atur offset, blur, warna, dan opasitas, susun lapisan untuk efek cahaya atau bertumpuk, lalu salin CSS.",
+      },
+      it: {
+        name: "Generatore di ombre per testo CSS",
+        description:
+          "Visualizza un’ombra CSS sul tuo testo. Regola spostamenti, sfocatura, colore e opacità, sovrapponi le ombre e copia il CSS.",
+      },
+      ja: {
+        name: "CSSテキストシャドウジェネレーター",
+        description:
+          "入力した文字にCSSの影をプレビュー。オフセット、ぼかし、色、不透明度を調整し、影を重ねて光彩や立体的な効果を作り、CSSをコピーできます。",
+      },
+      ko: {
+        name: "CSS 텍스트 그림자 생성기",
+        description:
+          "직접 입력한 글자에 CSS 그림자를 미리 보세요. 오프셋, 흐림, 색과 불투명도를 조절하고 그림자를 겹쳐 빛 번짐이나 겹친 효과를 만든 뒤 CSS를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Bayang Teks CSS",
+        description:
+          "Pratonton bayang teks CSS pada perkataan anda. Laraskan ofset, kabur, warna dan kelegapan, lapiskan bayang untuk kesan cahaya atau bertindan, kemudian salin CSS.",
+      },
+      nl: {
+        name: "Generator voor CSS-tekstschaduw",
+        description:
+          "Bekijk een CSS-tekstschaduw met je eigen tekst. Pas verschuiving, vervaging, kleur en dekking aan, combineer schaduwen voor een gloed of gestapeld effect en kopieer de CSS.",
+      },
+      no: {
+        name: "CSS-tekstskyggegenerator",
+        description:
+          "Forhåndsvis en CSS-tekstskygge med din egen tekst. Juster forskyvning, uskarphet, farge og dekkevne, kombiner skygger for glød eller stablet effekt, og kopier CSS-koden.",
+      },
+      pl: {
+        name: "Generator cienia tekstu CSS",
+        description:
+          "Zobacz podgląd cienia CSS na własnym tekście. Dostosuj przesunięcie, rozmycie, kolor i krycie, połącz cienie w efekt poświaty lub warstw i skopiuj CSS.",
+      },
+      pt: {
+        name: "Gerador de sombra de texto CSS",
+        description:
+          "Pré-visualize uma sombra CSS no seu texto. Ajuste deslocamentos, desfoque, cor e opacidade, sobreponha sombras e copie o CSS.",
+      },
+      ru: {
+        name: "Генератор тени текста CSS",
+        description:
+          "Посмотрите, как CSS-тень выглядит на вашем тексте. Настройте смещение, размытие, цвет и непрозрачность, объедините тени для свечения или объёма и скопируйте CSS.",
+      },
+      sv: {
+        name: "CSS-textskuggegenerator",
+        description:
+          "Förhandsvisa en CSS-textskugga med egen text. Justera förskjutning, oskärpa, färg och opacitet, kombinera skuggor för glöd eller staplad effekt och kopiera CSS-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเงาข้อความ CSS",
+        description:
+          "ดูตัวอย่างเงา CSS บนข้อความของคุณ ปรับระยะเยื้อง ความเบลอ สี และความทึบ ซ้อนเงาเพื่อสร้างแสงเรืองหรือเอฟเฟกต์ซ้อนชั้น แล้วคัดลอก CSS",
+      },
+      tr: {
+        name: "CSS Metin Gölgesi Oluşturucu",
+        description:
+          "Kendi metninizde CSS metin gölgesini önizleyin. Kaymaları, bulanıklığı, rengi ve opaklığı ayarlayın, gölgeleri katmanlayın ve CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo bóng chữ CSS",
+        description:
+          "Xem trước bóng chữ CSS trên nội dung của bạn. Điều chỉnh độ lệch, độ mờ, màu sắc và độ mờ đục; xếp lớp bóng để tạo hiệu ứng phát sáng hoặc chồng lớp rồi sao chép CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 文字阴影生成器",
+        description:
+          "在自己的文字上预览 CSS 阴影。调整偏移、模糊、颜色和不透明度，叠加阴影以创建发光或叠层效果，然后复制 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 文字陰影產生器",
+        description:
+          "預覽自己的文字套用 CSS 陰影後的效果。調整位移、模糊、顏色和不透明度，堆疊陰影製作發光或堆疊效果，然後複製 CSS。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "css-box-shadow-generator",
+      "css-gradient-generator",
+      "color-picker",
+    ],
   },
   "css-transform-generator": {
     slug: "css-transform-generator",

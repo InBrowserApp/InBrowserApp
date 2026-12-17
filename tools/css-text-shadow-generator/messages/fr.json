@@ -1,0 +1,23 @@
+{
+  "soft": "Ombre douce",
+  "glow": "Lueur",
+  "stacked": "Empilé",
+  "preview": "Aperçu",
+  "text": "Texte de l’aperçu",
+  "sample": "Ombre",
+  "foreground": "Couleur du texte",
+  "background": "Arrière-plan",
+  "layer": "Calque {index}",
+  "add": "Ajouter un calque",
+  "remove": "Supprimer le calque",
+  "up": "Avancer",
+  "down": "Reculer",
+  "x": "Décalage horizontal",
+  "y": "Décalage vertical",
+  "blur": "Rayon de flou",
+  "opacity": "Opacité",
+  "color": "Couleur de l’ombre",
+  "copy": "Copier le CSS",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

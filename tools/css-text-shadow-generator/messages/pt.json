@@ -1,0 +1,23 @@
+{
+  "soft": "Sombra suave",
+  "glow": "Brilho",
+  "stacked": "Empilhado",
+  "preview": "Pré-visualização",
+  "text": "Texto de pré-visualização",
+  "sample": "Sombra",
+  "foreground": "Cor do texto",
+  "background": "Fundo",
+  "layer": "Camada {index}",
+  "add": "Adicionar camada",
+  "remove": "Remover camada",
+  "up": "Mover para a frente",
+  "down": "Mover para trás",
+  "x": "Deslocamento horizontal",
+  "y": "Deslocamento vertical",
+  "blur": "Raio de desfoque",
+  "opacity": "Opacidade",
+  "color": "Cor da sombra",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

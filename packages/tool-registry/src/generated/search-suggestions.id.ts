@@ -954,6 +954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generator Bayangan Teks CSS",
+    slug: "css-text-shadow-generator",
+  },
+  {
+    category: "web",
     name: "Generator Transformasi CSS",
     slug: "css-transform-generator",
   },

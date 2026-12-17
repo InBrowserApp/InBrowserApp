@@ -954,6 +954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Bayang Teks CSS",
+    slug: "css-text-shadow-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Transformasi CSS",
     slug: "css-transform-generator",
   },

@@ -197,6 +197,7 @@
     "@tool/css-gradient-generator": "workspace:*",
     "@tool/css-grid-generator": "workspace:*",
     "@tool/css-specificity-calculator": "workspace:*",
+    "@tool/css-text-shadow-generator": "workspace:*",
     "@tool/css-transform-generator": "workspace:*",
     "@tool/csv-editor": "workspace:*",
     "@tool/csv-excel-coordinate-map": "workspace:*",

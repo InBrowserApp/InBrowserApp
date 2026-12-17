@@ -954,6 +954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generador de sombras de texto CSS",
+    slug: "css-text-shadow-generator",
+  },
+  {
+    category: "web",
     name: "Generador CSS transform",
     slug: "css-transform-generator",
   },

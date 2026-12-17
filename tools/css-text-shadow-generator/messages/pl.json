@@ -1,0 +1,23 @@
+{
+  "soft": "Miękki cień",
+  "glow": "Poświata",
+  "stacked": "Warstwowy",
+  "preview": "Podgląd",
+  "text": "Tekst podglądu",
+  "sample": "Cień",
+  "foreground": "Kolor tekstu",
+  "background": "Tło",
+  "layer": "Warstwa {index}",
+  "add": "Dodaj warstwę",
+  "remove": "Usuń warstwę",
+  "up": "Przesuń do przodu",
+  "down": "Przesuń do tyłu",
+  "x": "Przesunięcie poziome",
+  "y": "Przesunięcie pionowe",
+  "blur": "Promień rozmycia",
+  "opacity": "Krycie",
+  "color": "Kolor cienia",
+  "copy": "Kopiuj CSS",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

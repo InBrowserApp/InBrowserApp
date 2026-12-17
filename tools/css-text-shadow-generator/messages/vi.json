@@ -1,0 +1,23 @@
+{
+  "soft": "Bóng mềm",
+  "glow": "Phát sáng",
+  "stacked": "Xếp lớp",
+  "preview": "Xem trước",
+  "text": "Văn bản xem trước",
+  "sample": "Bóng",
+  "foreground": "Màu chữ",
+  "background": "Nền",
+  "layer": "Lớp {index}",
+  "add": "Thêm lớp",
+  "remove": "Xóa lớp",
+  "up": "Đưa ra trước",
+  "down": "Đưa ra sau",
+  "x": "Độ lệch ngang",
+  "y": "Độ lệch dọc",
+  "blur": "Bán kính mờ",
+  "opacity": "Độ mờ đục",
+  "color": "Màu bóng",
+  "copy": "Sao chép CSS",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
