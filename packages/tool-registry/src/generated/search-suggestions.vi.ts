@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "Công cụ tạo giấy kẻ ngang",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "Trình so sánh danh sách",
     slug: "list-comparer",

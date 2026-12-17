@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "लाइनदार पेपर जनरेटर",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "सूची तुलना टूल",
     slug: "list-comparer",

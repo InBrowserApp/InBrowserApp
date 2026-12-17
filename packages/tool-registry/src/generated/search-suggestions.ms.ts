@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "Penjana Kertas Bergaris",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "Pembanding Senarai",
     slug: "list-comparer",

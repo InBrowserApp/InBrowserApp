@@ -64058,6 +64058,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "lined-paper-generator",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "file-text",
+    tags: [
+      "lined paper generator",
+      "printable lined paper",
+      "ruled paper",
+      "college ruled",
+      "wide ruled",
+      "narrow ruled",
+      "handwriting practice",
+      "notebook paper",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ورق مسطّر",
+        description:
+          "أنشئ ورقًا مسطّرًا للطباعة وتدوين الملاحظات أو التدرّب على الكتابة. اختر تباعدًا ضيقًا أو جامعيًا أو واسعًا وأضف خط هامش، ثم نزّل ملف PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Liniertes Papier zum Ausdrucken",
+        description:
+          "Erstelle liniertes Papier für Notizen oder Schreibübungen. Wähle Linienabstand, Randlinie und Farbe und lade das PDF in A4 oder US Letter herunter.",
+      },
+      en: {
+        name: "Lined Paper Generator",
+        description:
+          "Make printable lined paper for notes or handwriting practice. Choose college, wide or narrow ruling, add a margin line and download an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Generador de hojas rayadas",
+        description:
+          "Crea hojas rayadas para tomar apuntes o practicar la escritura. Elige el interlineado, añade una línea de margen y descarga un PDF en A4 o Carta.",
+      },
+      fr: {
+        name: "Générateur de papier ligné",
+        description:
+          "Créez du papier ligné pour prendre des notes ou vous exercer à écrire. Choisissez l’interligne, ajoutez une marge et téléchargez le PDF en A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל דפי שורות",
+        description:
+          "צרו דפי שורות להדפסה לסיכומים או לתרגול כתיבה. בחרו מרווח צר, מרווח קולג׳ או מרווח רחב, הוסיפו קו שוליים והורידו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "लाइनदार पेपर जनरेटर",
+        description:
+          "नोट्स लिखने या लिखावट का अभ्यास करने के लिए लाइनदार कागज़ बनाएँ। लाइनों के बीच दूरी का विकल्प चुनें, मार्जिन लगाएँ और A4 या US Letter का PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kertas Bergaris",
+        description:
+          "Buat kertas bergaris siap cetak untuk catatan atau latihan menulis. Pilih jarak garis rapat, standar college, atau lebar, tambahkan garis margin, lalu unduh PDF A4 atau US Letter.",
+      },
+      it: {
+        name: "Generatore di fogli a righe",
+        description:
+          "Crea fogli a righe per prendere appunti o esercitarti a scrivere. Scegli la distanza tra le righe, aggiungi un margine e scarica il PDF in A4 o US Letter.",
+      },
+      ja: {
+        name: "横罫ノート用紙作成ツール",
+        description:
+          "メモや手書き練習に使える横罫用紙を作成。狭め、米国大学ノート、広めから罫線の間隔を選び、余白線を加えて A4 または US Letter の PDF をダウンロードできます。",
+      },
+      ko: {
+        name: "줄노트 만들기",
+        description:
+          "필기나 글씨 연습에 쓸 줄노트를 만드세요. 좁은 줄, 미국식 대학 노트 줄, 넓은 줄 중에서 고르고 여백선을 추가해 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kertas Bergaris",
+        description:
+          "Sediakan kertas bergaris untuk menulis nota atau berlatih menulis tangan. Pilih jarak rapat, kolej atau lebar, tambah garisan margin dan muat turun PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Lijntjespapier maken",
+        description:
+          "Maak gelinieerd papier voor notities of schrijfoefeningen. Kies de regelafstand en een kantlijn en download een pdf op A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Lag linjert papir",
+        description:
+          "Lag linjeark til notater eller skriveøvelser. Velg linjeavstand, farge og margstrek, og last ned en PDF i A4- eller US Letter-format til utskrift.",
+      },
+      pl: {
+        name: "Generator papieru w linie",
+        description:
+          "Przygotuj papier w linie do notatek lub ćwiczeń pisania. Wybierz odstęp między liniami, dodaj margines i pobierz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de papel pautado",
+        description:
+          "Crie folhas pautadas para anotações ou exercícios de caligrafia. Escolha o espaçamento entre as linhas, adicione uma margem e baixe o PDF em A4 ou Carta.",
+      },
+      ru: {
+        name: "Генератор бумаги в линейку",
+        description:
+          "Подготовьте бумагу в линейку для заметок или тренировки почерка. Выберите интервал между строками, добавьте поля и скачайте PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa linjerat papper",
+        description:
+          "Skapa linjerat papper för anteckningar eller skrivövningar. Välj radavstånd, färg och marginallinje och ladda ner en PDF i A4- eller US Letter-format.",
+      },
+      th: {
+        name: "เครื่องสร้างกระดาษมีเส้นบรรทัด",
+        description:
+          "ทำกระดาษมีเส้นสำหรับจดบันทึกหรือฝึกคัดลายมือ เลือกระยะบรรทัดแคบ แบบวิทยาลัย หรือกว้าง เพิ่มเส้นขอบกระดาษ แล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Çizgili Kâğıt Oluşturucu",
+        description:
+          "Not almak veya el yazısı çalışmak için çizgili kâğıt hazırlayın. Satır aralığını seçin, kenar çizgisi ekleyin ve PDF’yi A4 veya US Letter boyutunda indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo giấy kẻ ngang",
+        description:
+          "Tạo giấy kẻ ngang để in, ghi chép hoặc luyện viết. Chọn dòng hẹp, dòng kiểu Mỹ dành cho sinh viên hoặc dòng rộng, thêm đường kẻ lề rồi tải PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "横线纸生成器",
+        description:
+          "制作可打印的横线纸，用来记笔记或练习书写。选择窄行距、美式大学行距或宽行距，添加页边竖线，下载 A4 或 US Letter 尺寸的 PDF。",
+      },
+      "zh-TW": {
+        name: "橫線紙產生器",
+        description:
+          "製作可列印的橫線筆記紙或手寫練習紙。選擇窄行距、美式大學行距或寬行距，加上頁邊直線，下載 A4 或 US Letter 尺寸的 PDF。",
+      },
+    },
+  },
+  {
     slug: "list-comparer",
     category: "text",
     icon: "file-text",

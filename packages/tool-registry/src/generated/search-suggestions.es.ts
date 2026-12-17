@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "Generador de hojas rayadas",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "Comparador de listas",
     slug: "list-comparer",

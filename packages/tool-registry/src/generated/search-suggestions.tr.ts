@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "Çizgili Kâğıt Oluşturucu",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "Liste Karşılaştırıcı",
     slug: "list-comparer",

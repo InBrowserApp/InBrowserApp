@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "مولّد ورق مسطّر",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "مقارن القوائم",
     slug: "list-comparer",

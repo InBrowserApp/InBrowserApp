@@ -45634,6 +45634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lined-paper-generator",
+    language: "ar",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "de",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "en",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "es",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "fr",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "he",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "hi",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "id",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "it",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "ja",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "ko",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "ms",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "nl",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "no",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "pl",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "pt",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "ru",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "sv",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "th",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "tr",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "vi",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "lined-paper-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "list-comparer",
     language: "ar",
   },

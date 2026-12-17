@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "เครื่องสร้างกระดาษมีเส้นบรรทัด",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "เครื่องมือเปรียบเทียบรายการ",
     slug: "list-comparer",

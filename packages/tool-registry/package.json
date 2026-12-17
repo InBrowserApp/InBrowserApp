@@ -503,6 +503,7 @@
     "@tool/line-graph-maker": "workspace:*",
     "@tool/linear-regression-calculator": "workspace:*",
     "@tool/linear-system-solver": "workspace:*",
+    "@tool/lined-paper-generator": "workspace:*",
     "@tool/list-comparer": "workspace:*",
     "@tool/list-randomizer": "workspace:*",
     "@tool/lithophane-maker": "workspace:*",

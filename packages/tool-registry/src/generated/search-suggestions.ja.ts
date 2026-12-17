@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "横罫ノート用紙作成ツール",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "リスト比較ツール",
     slug: "list-comparer",
