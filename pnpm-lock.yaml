@@ -1541,7 +1541,7 @@ overrides:
   xlsx: file:vendor/xlsx-0.20.3.tgz
   basic-ftp@<6.2.6: ^6.2.6
   dompurify@<3.4.18: ^3.4.18
-  glob@>=9 <14.0.6: ^14.0.6
+  glob@>=9 <14.0.6: ^14.0.9
   minimatch@>=7 <11.0.8: ^11.0.10
 
 patchedDependencies:
@@ -39093,8 +39093,8 @@ packages:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
     engines: {node: '>= 6'}
 
-  glob@14.0.6:
-    resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
+  glob@14.0.9:
+    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
   glob@7.2.3:
@@ -46567,7 +46567,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.12.0
       dotenv: 17.4.2
-      glob: 14.0.6
+      glob: 14.0.9
       magic-string: 1.4.5
       oxc-parser: 0.152.0
       sentry: 0.49.0
@@ -49923,7 +49923,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@14.0.6:
+  glob@14.0.9:
     dependencies:
       minimatch: 11.0.10
       minipass: 7.1.3
@@ -51104,7 +51104,7 @@ snapshots:
 
   mhtml-to-html@2.2.1:
     dependencies:
-      glob: 14.0.6
+      glob: 14.0.9
       parse5: 8.1.1
 
   micromark-core-commonmark@2.0.4:

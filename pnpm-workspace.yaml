@@ -348,7 +348,7 @@ catalog:
   gifenc: 1.0.3
   gifuct-js: ^2.1.2
   github-slugger: ^2.0.0
-  glob: ^14.0.6
+  glob: ^14.0.9
   happy-dom: ^21.0.4
   hyparquet: 1.33.1
   hyparquet-compressors: 1.1.3
