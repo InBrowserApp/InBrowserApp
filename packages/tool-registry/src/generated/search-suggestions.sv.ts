@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Beräkna aktievinst",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Stoppur",
     slug: "stopwatch",

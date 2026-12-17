@@ -76914,6 +76914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stock-profit-calculator",
+    language: "ar",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "de",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "en",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "es",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "fr",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "he",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "hi",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "id",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "it",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "ja",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "ko",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "ms",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "nl",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "no",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "pl",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "pt",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "ru",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "sv",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "th",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "tr",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "vi",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "stock-profit-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "stopwatch",
     language: "ar",
   },

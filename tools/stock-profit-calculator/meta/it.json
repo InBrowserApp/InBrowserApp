@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di guadagni e perdite su azioni",
+  "description": "Calcola il guadagno o la perdita al netto delle commissioni. Combina più acquisti per trovare il costo medio, il prezzo di pareggio e il rendimento vendendo tutte le azioni."
+}

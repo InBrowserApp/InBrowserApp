@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Untung Rugi Saham",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Jam randik",
     slug: "stopwatch",

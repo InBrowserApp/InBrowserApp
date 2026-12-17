@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณกำไรขาดทุนหุ้น",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "นาฬิกาจับเวลา",
     slug: "stopwatch",

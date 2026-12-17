@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "주식 손익 계산기",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "스톱워치",
     slug: "stopwatch",

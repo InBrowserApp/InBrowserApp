@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "शेयर लाभ-हानि कैलकुलेटर",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "स्टॉपवॉच",
     slug: "stopwatch",

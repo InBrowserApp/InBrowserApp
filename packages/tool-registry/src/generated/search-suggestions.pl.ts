@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator zysku z akcji",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Stoper",
     slug: "stopwatch",

@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de lucro e prejuízo em ações",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Cronômetro",
     slug: "stopwatch",

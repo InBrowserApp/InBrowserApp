@@ -108149,6 +108149,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stock-profit-calculator",
+    category: "finance",
+    icon: "chart-candlestick",
+    tags: [
+      "stock profit calculator",
+      "stock return",
+      "stock gain or loss",
+      "stock average calculator",
+      "average cost per share",
+      "trading fees",
+      "break-even share price",
+      "ROI",
+      "fractional shares",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أرباح الأسهم",
+        description:
+          "احسب ربح بيع الأسهم أو خسارته بعد خصم عمولات التداول. اجمع عدة عمليات شراء لمعرفة متوسط التكلفة وسعر التعادل والعائد عند بيع جميع الأسهم.",
+      },
+      de: {
+        name: "Aktiengewinnrechner",
+        description:
+          "Berechne Gewinn oder Verlust nach Ordergebühren. Ermittle den Durchschnittspreis mehrerer Käufe, die Gewinnschwelle und die Rendite beim Verkauf aller Aktien.",
+      },
+      en: {
+        name: "Stock Profit Calculator",
+        description:
+          "Calculate stock profit or loss after trading fees. Combine multiple buys to find your average cost, break-even price and return if you sell all shares.",
+      },
+      es: {
+        name: "Calculadora de ganancias y pérdidas en acciones",
+        description:
+          "Calcula la ganancia o pérdida tras las comisiones. Combina varias compras para conocer el coste medio, el precio de equilibrio y la rentabilidad al vender todas las acciones.",
+      },
+      fr: {
+        name: "Calculateur de gains et pertes en bourse",
+        description:
+          "Calculez votre gain ou votre perte après frais de courtage. Regroupez vos achats pour connaître le prix de revient moyen, le seuil de rentabilité et le rendement à la vente de toutes vos actions.",
+      },
+      he: {
+        name: "מחשבון רווח ממניות",
+        description:
+          "חשבו רווח או הפסד ממכירת מניות אחרי עמלות מסחר. שלבו כמה קניות כדי לבדוק את העלות הממוצעת, מחיר האיזון והתשואה במכירת כל המניות.",
+      },
+      hi: {
+        name: "शेयर लाभ-हानि कैलकुलेटर",
+        description:
+          "ट्रेडिंग शुल्क घटाकर शेयरों की बिक्री पर मुनाफ़ा या नुकसान निकालें। कई खरीद की औसत लागत, ब्रेक-ईवन भाव और सभी शेयर बेचने पर मिलने वाला रिटर्न जानें।",
+      },
+      id: {
+        name: "Kalkulator Untung Rugi Saham",
+        description:
+          "Hitung untung atau rugi saham setelah biaya transaksi. Gabungkan beberapa pembelian untuk melihat biaya rata-rata, harga impas, dan imbal hasil jika semua saham dijual.",
+      },
+      it: {
+        name: "Calcolatore di guadagni e perdite su azioni",
+        description:
+          "Calcola il guadagno o la perdita al netto delle commissioni. Combina più acquisti per trovare il costo medio, il prezzo di pareggio e il rendimento vendendo tutte le azioni.",
+      },
+      ja: {
+        name: "株式売買損益計算ツール",
+        description:
+          "売買手数料を差し引いた株式の損益を計算します。複数回の買い付けをまとめて、平均取得単価、損益分岐点となる株価、全株売却時の収益率を確認できます。",
+      },
+      ko: {
+        name: "주식 손익 계산기",
+        description:
+          "거래 수수료를 뺀 주식 손익을 계산하세요. 여러 차례에 걸친 매수 내역을 합산해 주당 평균 매입 단가와 손익분기점, 전량 매도 시 수익률을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Untung Rugi Saham",
+        description:
+          "Kira untung atau rugi saham selepas fi urus niaga. Gabungkan beberapa pembelian untuk melihat kos purata, harga pulang modal dan pulangan jika semua saham dijual.",
+      },
+      nl: {
+        name: "Winst op aandelen berekenen",
+        description:
+          "Bereken winst of verlies na transactiekosten. Combineer aankopen om de gemiddelde kosten, de break-evenkoers en het rendement bij verkoop van alle aandelen te zien.",
+      },
+      no: {
+        name: "Aksjegevinstkalkulator",
+        description:
+          "Beregn gevinst eller tap etter kurtasje. Se gjennomsnittlig kostpris for flere kjøp, kursen du går i null på og avkastningen hvis du selger alle aksjene.",
+      },
+      pl: {
+        name: "Kalkulator zysku z akcji",
+        description:
+          "Oblicz zysk lub stratę po odjęciu prowizji. Połącz kilka zakupów, aby poznać średni koszt akcji, próg rentowności i stopę zwrotu ze sprzedaży wszystkich akcji.",
+      },
+      pt: {
+        name: "Calculadora de lucro e prejuízo em ações",
+        description:
+          "Calcule o lucro ou prejuízo após as taxas. Combine várias compras para saber o preço médio, o preço de equilíbrio e a rentabilidade na venda de todas as ações.",
+      },
+      ru: {
+        name: "Калькулятор прибыли по акциям",
+        description:
+          "Рассчитайте прибыль или убыток после комиссий по нескольким покупкам. Узнайте среднюю стоимость акции, цену безубыточности и доходность при продаже всех акций.",
+      },
+      sv: {
+        name: "Beräkna aktievinst",
+        description:
+          "Beräkna vinst eller förlust efter courtage. Se snittkostnaden för flera köp, kursen där du går jämnt upp och avkastningen om du säljer alla aktier.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำไรขาดทุนหุ้น",
+        description:
+          "คำนวณกำไรหรือขาดทุนจากหุ้นหลังหักค่าธรรมเนียม รวมรายการซื้อหลายครั้งเพื่อดูต้นทุนเฉลี่ยต่อหุ้น ราคาขายที่คุ้มทุน และผลตอบแทนเมื่อขายหุ้นทั้งหมด",
+      },
+      tr: {
+        name: "Hisse Senedi Kâr Zarar Hesaplama",
+        description:
+          "Komisyonlar düşüldükten sonra kârınızı veya zararınızı hesaplayın. Alımları birleştirerek ortalama maliyeti, başa baş fiyatını ve tüm hisseleri sattığınızda elde edeceğiniz getiriyi görün.",
+      },
+      vi: {
+        name: "Công cụ tính lãi lỗ cổ phiếu",
+        description:
+          "Tính lãi hoặc lỗ khi bán cổ phiếu sau khi trừ phí giao dịch. Gộp nhiều lần mua để xem giá vốn bình quân, giá bán hòa vốn và tỷ suất sinh lời khi bán toàn bộ cổ phiếu.",
+      },
+      "zh-CN": {
+        name: "股票盈亏计算器",
+        description:
+          "计算扣除交易手续费后的股票盈亏。合并多笔买入记录，查看每股平均成本、保本卖出价和一次性卖出全部持股的收益率。",
+      },
+      "zh-TW": {
+        name: "股票損益計算機",
+        description:
+          "試算扣除交易手續費後的股票損益。合併多筆買進紀錄，查看每股平均成本、損益兩平價，以及一次賣出全部持股的報酬率。",
+      },
+    },
+  },
+  {
     slug: "stopwatch",
     category: "time",
     icon: "wrench",
