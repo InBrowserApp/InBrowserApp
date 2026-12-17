@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et stillbilde her",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "sampleName": "Solnedgang i ørkenen",
+  "loading": "Leser bilde …",
+  "failed": "Kunne ikke åpne bildet. Prøv et stillbilde i PNG, JPEG eller WebP på opptil 24 megapiksler.",
+  "preview": "Forhåndsvisning av rundt utsnitt",
+  "move": "Dra bildet eller bruk piltastene for å plassere det.",
+  "zoom": "Zoom",
+  "size": "PNG-mål i piksler",
+  "reset": "Tilbakestill",
+  "download": "Last ned PNG",
+  "saving": "Klargjør PNG …",
+  "saveError": "Kunne ikke lage PNG-filen. Prøv et mindre bilde."
+}

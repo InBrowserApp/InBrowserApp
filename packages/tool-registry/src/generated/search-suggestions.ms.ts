@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "Pangkas Gambar Jadi Bulatan",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "Hash CityHash64 Teks atau Fail",
     slug: "cityhash64-hash-text-or-file",

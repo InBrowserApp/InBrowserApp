@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Afbeelding wijzigen",
+  "dropHint": "of sleep hier een stilstaande afbeelding naartoe",
+  "privacy": "Je afbeelding blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "sampleName": "Zonsondergang in de woestijn",
+  "loading": "Afbeelding lezen…",
+  "failed": "Afbeelding openen mislukt. Probeer een stilstaand PNG-, JPEG- of WebP-bestand tot 24 megapixels.",
+  "preview": "Voorbeeld van de ronde uitsnede",
+  "move": "Versleep de afbeelding of verplaats deze met de pijltjestoetsen.",
+  "zoom": "Zoom",
+  "size": "Afmetingen van de PNG",
+  "reset": "Resetten",
+  "download": "PNG downloaden",
+  "saving": "PNG voorbereiden…",
+  "saveError": "PNG maken mislukt. Probeer een kleinere afbeelding."
+}

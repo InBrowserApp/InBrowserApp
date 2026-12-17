@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "ตัดรูปเป็นวงกลมออนไลน์",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "แฮช CityHash64 สำหรับข้อความหรือไฟล์",
     slug: "cityhash64-hash-text-or-file",

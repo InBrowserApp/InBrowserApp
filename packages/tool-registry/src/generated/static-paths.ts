@@ -13434,6 +13434,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "circle-image-cropper",
+    language: "ar",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "de",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "en",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "es",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "fr",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "he",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "hi",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "id",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "it",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "ja",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "ko",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "ms",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "nl",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "no",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "pl",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "pt",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "ru",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "sv",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "th",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "tr",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "vi",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "zh-CN",
+  },
+  {
+    slug: "circle-image-cropper",
+    language: "zh-TW",
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     language: "ar",
   },

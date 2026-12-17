@@ -192,6 +192,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cidr-parser": () => import("@tool/cidr-parser/page"),
   "cidrs-merger-excluder": () => import("@tool/cidrs-merger-excluder/page"),
   "circle-calculator": () => import("@tool/circle-calculator/page"),
+  "circle-image-cropper": () => import("@tool/circle-image-cropper/page"),
   "cityhash64-hash-text-or-file": () =>
     import("@tool/cityhash64-hash-text-or-file/page"),
   "click-speed-test": () => import("@tool/click-speed-test/page"),

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild ändern",
+  "dropHint": "oder ein Einzelbild hier ablegen",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "sampleName": "Sonnenuntergang in der Wüste",
+  "loading": "Bild wird gelesen …",
+  "failed": "Das Bild konnte nicht geöffnet werden. Versuche ein einzelnes PNG-, JPEG- oder WebP-Bild bis 24 Megapixel.",
+  "preview": "Vorschau des runden Bildausschnitts",
+  "move": "Ziehe das Bild oder verschiebe es mit den Pfeiltasten.",
+  "zoom": "Zoom",
+  "size": "PNG-Abmessungen",
+  "reset": "Zurücksetzen",
+  "download": "PNG herunterladen",
+  "saving": "PNG wird vorbereitet …",
+  "saveError": "Das PNG konnte nicht erstellt werden. Versuche ein kleineres Bild."
+}

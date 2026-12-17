@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "或将静态图片拖放到此处",
+  "privacy": "图片保留在此浏览器中。",
+  "example": "试用示例",
+  "sampleName": "沙漠日落",
+  "loading": "正在读取图片……",
+  "failed": "无法打开图片。请尝试不超过 2400 万像素的静态 PNG、JPEG 或 WebP 文件。",
+  "preview": "圆形裁剪预览",
+  "move": "拖动图片或用方向键调整位置。",
+  "zoom": "缩放",
+  "size": "PNG 尺寸",
+  "reset": "重置",
+  "download": "下载 PNG",
+  "saving": "正在准备 PNG……",
+  "saveError": "无法生成 PNG。请尝试较小的图片。"
+}

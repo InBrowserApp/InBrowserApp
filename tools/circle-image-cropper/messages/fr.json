@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image fixe ici",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "sampleName": "Coucher de soleil dans le désert",
+  "loading": "Lecture de l’image…",
+  "failed": "Impossible d’ouvrir cette image. Essayez un PNG, JPEG ou WebP fixe de 24 mégapixels maximum.",
+  "preview": "Aperçu du recadrage circulaire",
+  "move": "Faites glisser l’image ou utilisez les flèches du clavier pour la positionner.",
+  "zoom": "Zoom",
+  "size": "Dimensions du PNG",
+  "reset": "Réinitialiser",
+  "download": "Télécharger le PNG",
+  "saving": "Préparation du PNG…",
+  "saveError": "Impossible de créer le PNG. Essayez une image plus petite."
+}

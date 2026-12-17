@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau lepaskan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "sampleName": "Matahari terbenam di gurun",
+  "loading": "Membaca imej…",
+  "failed": "Imej tidak dapat dibuka. Cuba PNG, JPEG atau WebP pegun sehingga 24 megapiksel.",
+  "preview": "Pratonton pangkasan bulat",
+  "move": "Seret imej atau gunakan kekunci anak panah untuk melaraskan kedudukannya.",
+  "zoom": "Zum",
+  "size": "Dimensi PNG",
+  "reset": "Set semula",
+  "download": "Muat turun PNG",
+  "saving": "Menyediakan PNG…",
+  "saveError": "PNG tidak dapat dibuat. Cuba imej lebih kecil."
+}
