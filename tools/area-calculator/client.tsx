@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -19,22 +19,21 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 const selectClass =
   "h-11 w-full min-w-0 rounded-md border border-input bg-background px-2 text-sm"
-function dimensions(): Dimensions {
-  const measure = (
-    text: string,
-    unit: Measurement["unit"] = "m"
-  ): Measurement => ({ text, unit })
-  return {
-    length: measure("4"),
-    width: measure("350", "cm"),
-    side: measure("3"),
-    base: measure("6"),
-    height: measure("3"),
-    otherBase: measure("4"),
-    diameter: measure("4"),
-    horizontal: measure("6"),
-    vertical: measure("4"),
-  }
+
+const measure = (
+  text: string,
+  unit: Measurement["unit"] = "m"
+): Measurement => ({ text, unit })
+const examples: Dimensions = {
+  length: measure("4"),
+  width: measure("350", "cm"),
+  side: measure("3"),
+  base: measure("6"),
+  height: measure("3"),
+  otherBase: measure("4"),
+  diameter: measure("4"),
+  horizontal: measure("6"),
+  vertical: measure("4"),
 }
 export default function AreaCalculator({
   lang,
@@ -44,11 +43,12 @@ export default function AreaCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [shape, setShape] = useState<Shape>("rectangle")
 
-  const [input, setInput] = useState(dimensions)
+  const [input, setInput] = useState(examples)
   const { fields, errors, area } = calculate(shape, input, lang)
   const blank = fields.every((key) => !input[key].text.trim())
 
@@ -83,10 +83,10 @@ export default function AreaCalculator({
             className="min-h-9"
             onClick={() => {
               const next = { ...input }
-              const examples = dimensions()
               for (const key of fields)
                 next[key] = blank ? examples[key] : { ...input[key], text: "" }
               setInput(next)
+              if (!blank) first.current!.focus()
             }}
           >
             {blank ? <BookOpen /> : <Eraser />}
@@ -119,6 +119,7 @@ export default function AreaCalculator({
               </label>
               <div className="grid grid-cols-[minmax(0,1fr)_5rem] gap-2">
                 <Input
+                  ref={key === fields[0] ? first : undefined}
                   id={id + key}
                   value={field.text}
                   dir="ltr"
@@ -184,7 +185,9 @@ export default function AreaCalculator({
         </div>
         <div aria-live="polite">
           {!area ? (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {errors.length ? "—" : m.empty}
+            </p>
           ) : (
             <dl className="divide-y">
               {rows.map(({ label, value }) => (

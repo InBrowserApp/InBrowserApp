@@ -72,7 +72,9 @@ test("copies current results and clears the active shape without discarding unre
   change(screen.getByRole("textbox"), "0")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   expect(screen.queryAllByRole("definition")).toHaveLength(0)
+  expect(screen.queryByText(m.empty)).toBeNull()
   click(m.clear)
+  expect(document.activeElement).toBe(screen.getByRole("textbox"))
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
     "disabled",
     true
