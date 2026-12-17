@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Winst op aandelen berekenen",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Stopwatch",
     slug: "stopwatch",

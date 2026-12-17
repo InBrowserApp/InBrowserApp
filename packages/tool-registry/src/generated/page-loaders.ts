@@ -1040,6 +1040,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stl-to-3mf-converter": () => import("@tool/stl-to-3mf-converter/page"),
   "stl-to-obj-converter": () => import("@tool/stl-to-obj-converter/page"),
   "stl-viewer": () => import("@tool/stl-viewer/page"),
+  "stock-profit-calculator": () => import("@tool/stock-profit-calculator/page"),
   stopwatch: () => import("@tool/stopwatch/page"),
   "storyboard-editor": () => import("@tool/storyboard-editor/page"),
   "stripe-payout-reconciliation": () =>

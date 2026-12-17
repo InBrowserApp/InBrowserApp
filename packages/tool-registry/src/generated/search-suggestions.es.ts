@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de ganancias y pérdidas en acciones",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Cronómetro",
     slug: "stopwatch",

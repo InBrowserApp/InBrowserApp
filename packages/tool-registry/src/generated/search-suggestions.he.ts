@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "מחשבון רווח ממניות",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "סטופר",
     slug: "stopwatch",

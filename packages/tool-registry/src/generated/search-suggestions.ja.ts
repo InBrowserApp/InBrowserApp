@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "株式売買損益計算ツール",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "ストップウォッチ",
     slug: "stopwatch",

@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Калькулятор прибыли по акциям",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Секундомер",
     slug: "stopwatch",

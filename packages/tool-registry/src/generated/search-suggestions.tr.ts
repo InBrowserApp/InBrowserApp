@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stl-viewer",
   },
   {
+    category: "finance",
+    name: "Hisse Senedi Kâr Zarar Hesaplama",
+    slug: "stock-profit-calculator",
+  },
+  {
     category: "time",
     name: "Kronometre",
     slug: "stopwatch",
