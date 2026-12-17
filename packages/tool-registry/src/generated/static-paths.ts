@@ -56582,6 +56582,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-to-do-list",
+    language: "ar",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "de",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "en",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "es",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "fr",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "he",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "hi",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "id",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "it",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "ja",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "ko",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "ms",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "nl",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "no",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "pl",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "pt",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "ru",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "sv",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "th",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "tr",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "vi",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-to-do-list",
+    language: "zh-TW",
+  },
+  {
     slug: "op-amp-gain-calculator",
     language: "ar",
   },

@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nuove attività",
+  "placeholder": "Scrivi un’attività o incolla più righe…",
+  "add": "Aggiungi",
+  "hint": "Invio per aggiungere. Maiusc + Invio per andare a capo.",
+  "progress": "Attività completate: {done} su {total}",
+  "edit": "Modifica attività {number}",
+  "remove": "Elimina attività {number}",
+  "save": "Salva",
+  "cancel": "Annulla",
+  "clear": "Elimina completate",
+  "undo": "Annulla eliminazione",
+  "copy": "Copia lista",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica TXT",
+  "local": "Salvataggio automatico solo in questo browser",
+  "storage": "Impossibile salvare la lista nel browser. Copiala o scaricala prima di uscire.",
+  "conflict": "La lista salvata è cambiata in un’altra scheda. Il salvataggio qui è sospeso. Copia o scarica questa lista prima di ricaricare la pagina.",
+  "limit": "La lista può contenere fino a 500 attività e 100.000 caratteri."
+}

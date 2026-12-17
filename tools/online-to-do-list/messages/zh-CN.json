@@ -1,0 +1,21 @@
+{
+  "newTasks": "新任务",
+  "placeholder": "输入一项任务或粘贴多行内容…",
+  "add": "添加",
+  "hint": "按 Enter 添加，按 Shift + Enter 换行。",
+  "progress": "已完成 {done} 项，共 {total} 项",
+  "edit": "编辑第 {number} 项任务",
+  "remove": "删除第 {number} 项任务",
+  "save": "保存",
+  "cancel": "取消",
+  "clear": "清除已完成项",
+  "undo": "撤销删除",
+  "copy": "复制清单",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "下载 TXT",
+  "local": "仅在当前浏览器中自动保存",
+  "storage": "无法在浏览器中保存清单。离开前请先复制或下载。",
+  "conflict": "另一个标签页修改了已保存的清单，当前页面已暂停保存。请先复制或下载这份清单，再刷新页面。",
+  "limit": "清单最多包含 500 项任务，总长度不能超过 100,000 个字符。"
+}

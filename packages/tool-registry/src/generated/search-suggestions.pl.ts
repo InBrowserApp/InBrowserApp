@@ -3078,6 +3078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-teleprompter",
   },
   {
+    category: "text",
+    name: "Lista zadań online",
+    slug: "online-to-do-list",
+  },
+  {
     category: "developer",
     name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
     slug: "op-amp-gain-calculator",

@@ -79448,6 +79448,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-to-do-list",
+    category: "text",
+    icon: "list-todo",
+    tags: [
+      "online to-do list",
+      "todo list",
+      "checklist maker",
+      "task list",
+      "shopping list",
+      "packing checklist",
+      "Markdown checklist",
+    ],
+    locales: {
+      ar: {
+        name: "قائمة مهام عبر الإنترنت",
+        description:
+          "أنشئ قائمة مهام دون تسجيل. الصق المهام وضع علامة على ما أنجزته وتابع تقدّمك. احفظ قائمة واحدة في متصفحك أو نزّلها كملف نصي.",
+      },
+      de: {
+        name: "Online-To-do-Liste",
+        description:
+          "Erstelle eine Checkliste ohne Anmeldung. Füge Aufgaben ein, hake sie ab und verfolge deinen Fortschritt. Speichere die Liste im Browser oder als Textdatei.",
+      },
+      en: {
+        name: "Online To-Do List",
+        description:
+          "Make a checklist without signing up. Paste tasks, check them off and track progress. Save one list in your browser or download it as a text file.",
+      },
+      es: {
+        name: "Lista de tareas en línea",
+        description:
+          "Crea una lista de tareas sin registrarte. Pega varias tareas, marca las que completes y sigue tu progreso. Guarda la lista en el navegador o descárgala en TXT.",
+      },
+      fr: {
+        name: "Liste de tâches en ligne",
+        description:
+          "Créez une liste sans inscription. Collez vos tâches, cochez-les et suivez votre progression. Gardez la liste dans le navigateur ou téléchargez-la en TXT.",
+      },
+      he: {
+        name: "רשימת משימות אונליין",
+        description:
+          "צרו רשימת משימות ללא הרשמה. הדביקו משימות, סמנו מה סיימתם ועקבו אחר ההתקדמות. שמרו רשימה אחת בדפדפן או הורידו אותה כקובץ טקסט.",
+      },
+      hi: {
+        name: "ऑनलाइन टू-डू लिस्ट",
+        description:
+          "बिना साइन अप किए चेकलिस्ट बनाएँ। काम पेस्ट करें, पूरे हो चुके कामों पर टिक लगाएँ और प्रगति देखें। एक लिस्ट ब्राउज़र में सेव करें या टेक्स्ट फ़ाइल के रूप में डाउनलोड करें।",
+      },
+      id: {
+        name: "Daftar Tugas Online",
+        description:
+          "Buat checklist tanpa mendaftar. Tempel tugas, centang yang sudah selesai, dan pantau progres. Simpan satu daftar di browser atau unduh sebagai file teks.",
+      },
+      it: {
+        name: "Lista di cose da fare online",
+        description:
+          "Crea una checklist senza registrarti. Incolla le attività, spunta quelle completate e segui i progressi. Salva la lista nel browser o scaricala in formato TXT.",
+      },
+      ja: {
+        name: "オンラインToDoリスト",
+        description:
+          "登録不要でチェックリストを作成。タスクをまとめて貼り付け、終わった項目にチェックを入れて進捗を確認できます。リストはブラウザに自動保存され、テキストファイルとしてダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 할 일 목록",
+        description:
+          "회원 가입 없이 체크리스트를 만드세요. 여러 할 일을 한 번에 붙여넣고 완료한 항목을 체크해 진행 상황을 확인하세요. 목록은 브라우저에 자동 저장되며 텍스트 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Senarai Tugas Dalam Talian",
+        description:
+          "Buat senarai semak tanpa perlu mendaftar. Tampal tugas, tandakan tugas yang selesai dan pantau kemajuan. Simpan satu senarai dalam pelayar atau muat turun sebagai fail teks.",
+      },
+      nl: {
+        name: "Online takenlijst",
+        description:
+          "Maak een checklist zonder account. Plak taken, vink ze af en houd je voortgang bij. Bewaar je lijst in je browser of download hem als tekstbestand.",
+      },
+      no: {
+        name: "Huskeliste på nett",
+        description:
+          "Lag en sjekkliste uten å registrere deg. Lim inn gjøremål, kryss dem av og følg med på fremdriften. Lagre listen i nettleseren eller last den ned som tekstfil.",
+      },
+      pl: {
+        name: "Lista zadań online",
+        description:
+          "Utwórz listę zadań bez rejestracji. Wklej zadania, odhaczaj je i śledź postępy. Zapisz listę w przeglądarce lub pobierz ją jako plik tekstowy.",
+      },
+      pt: {
+        name: "Lista de tarefas online",
+        description:
+          "Crie uma lista de tarefas sem cadastro. Cole as tarefas, marque as concluídas e acompanhe o progresso. Salve a lista no navegador ou baixe em TXT.",
+      },
+      ru: {
+        name: "Список дел онлайн",
+        description:
+          "Создайте чек-лист без регистрации. Вставляйте задачи, отмечайте выполненные и следите за прогрессом. Сохраните список в браузере или скачайте текстовый файл.",
+      },
+      sv: {
+        name: "Att-göra-lista online",
+        description:
+          "Skapa en checklista utan konto. Klistra in uppgifter, bocka av dem och se hur långt du har kommit. Spara listan i webbläsaren eller ladda ner den som textfil.",
+      },
+      th: {
+        name: "รายการสิ่งที่ต้องทำออนไลน์",
+        description:
+          "สร้างเช็กลิสต์ได้โดยไม่ต้องสมัครสมาชิก วางงานหลายรายการ ทำเครื่องหมายเมื่องานเสร็จ และติดตามความคืบหน้า บันทึกรายการไว้ในเบราว์เซอร์หรือดาวน์โหลดเป็นไฟล์ข้อความ",
+      },
+      tr: {
+        name: "Çevrimiçi Yapılacaklar Listesi",
+        description:
+          "Üye olmadan görevleri yapıştırın, tamamladıklarınızı işaretleyin ve ilerlemenizi izleyin. Listeyi tarayıcıda saklayın veya TXT olarak indirin.",
+      },
+      vi: {
+        name: "Danh sách việc cần làm trực tuyến",
+        description:
+          "Tạo danh sách việc cần làm mà không cần đăng ký. Dán nhiều việc cùng lúc, đánh dấu việc đã xong và theo dõi tiến độ. Lưu danh sách trong trình duyệt hoặc tải về dưới dạng tệp văn bản.",
+      },
+      "zh-CN": {
+        name: "在线待办清单",
+        description:
+          "无需注册即可创建待办清单。批量粘贴任务，勾选已完成的事项，随时查看进度。清单自动保存在当前浏览器中，也可下载为 TXT 文本文件。",
+      },
+      "zh-TW": {
+        name: "線上待辦清單",
+        description:
+          "免註冊即可建立待辦清單。一次貼上多項待辦事項，勾選已完成的項目並查看進度。清單會自動儲存在目前的瀏覽器中，也可下載為 TXT 文字檔。",
+      },
+    },
+  },
+  {
     slug: "op-amp-gain-calculator",
     category: "developer",
     secondaryCategories: ["science"],

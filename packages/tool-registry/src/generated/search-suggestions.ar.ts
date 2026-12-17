@@ -3078,6 +3078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-teleprompter",
   },
   {
+    category: "text",
+    name: "قائمة مهام عبر الإنترنت",
+    slug: "online-to-do-list",
+  },
+  {
     category: "developer",
     name: "حاسبة كسب المضخّم التشغيلي",
     slug: "op-amp-gain-calculator",

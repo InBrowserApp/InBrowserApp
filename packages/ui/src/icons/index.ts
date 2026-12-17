@@ -133,6 +133,7 @@ export {
   LockOpen,
   List,
   ListTree,
+  ListTodo,
   ListMusic,
   Merge,
   Mic,

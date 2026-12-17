@@ -3078,6 +3078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-teleprompter",
   },
   {
+    category: "text",
+    name: "Danh sách việc cần làm trực tuyến",
+    slug: "online-to-do-list",
+  },
+  {
     category: "developer",
     name: "Công cụ tính độ lợi op-amp",
     slug: "op-amp-gain-calculator",

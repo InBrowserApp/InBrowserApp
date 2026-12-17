@@ -1,0 +1,21 @@
+{
+  "newTasks": "Tugas baharu",
+  "placeholder": "Taip tugas atau tampal beberapa baris…",
+  "add": "Tambah",
+  "hint": "Tekan Enter untuk menambah tugas atau Shift + Enter untuk baris baharu.",
+  "progress": "{done} daripada {total} selesai",
+  "edit": "Edit tugas {number}",
+  "remove": "Padam tugas {number}",
+  "save": "Simpan",
+  "cancel": "Batal",
+  "clear": "Padam tugas yang selesai",
+  "undo": "Buat asal pemadaman",
+  "copy": "Salin senarai",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "download": "Muat turun TXT",
+  "local": "Disimpan secara automatik dalam pelayar ini sahaja",
+  "storage": "Senarai ini tidak dapat disimpan dalam pelayar. Salin atau muat turun senarai sebelum meninggalkan halaman.",
+  "conflict": "Senarai yang disimpan telah berubah dalam tab lain. Penyimpanan dalam tab ini dijeda. Salin atau muat turun senarai ini sebelum memuatkan semula halaman.",
+  "limit": "Hadkan senarai kepada 500 tugas dan 100,000 aksara secara keseluruhan."
+}

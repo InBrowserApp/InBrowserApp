@@ -1,0 +1,21 @@
+{
+  "newTasks": "Novas tarefas",
+  "placeholder": "Digite uma tarefa ou cole várias linhas…",
+  "add": "Adicionar",
+  "hint": "Enter para adicionar. Shift + Enter para ir à próxima linha.",
+  "progress": "Tarefas concluídas: {done} de {total}",
+  "edit": "Editar tarefa {number}",
+  "remove": "Excluir tarefa {number}",
+  "save": "Salvar",
+  "cancel": "Cancelar",
+  "clear": "Excluir concluídas",
+  "undo": "Desfazer exclusão",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar TXT",
+  "local": "Salvamento automático apenas neste navegador",
+  "storage": "Não foi possível salvar a lista no navegador. Copie ou baixe a lista antes de sair.",
+  "conflict": "A lista salva foi alterada em outra aba. O salvamento está pausado aqui. Copie ou baixe esta lista antes de recarregar a página.",
+  "limit": "A lista pode ter até 500 tarefas e 100.000 caracteres."
+}

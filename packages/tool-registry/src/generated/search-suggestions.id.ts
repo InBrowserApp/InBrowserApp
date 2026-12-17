@@ -3078,6 +3078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-teleprompter",
   },
   {
+    category: "text",
+    name: "Daftar Tugas Online",
+    slug: "online-to-do-list",
+  },
+  {
     category: "developer",
     name: "Kalkulator Penguatan Op-Amp",
     slug: "op-amp-gain-calculator",
