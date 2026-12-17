@@ -12,6 +12,7 @@
   "monthly": "Monthly car payment",
   "equity": "Net trade-in value",
   "loan": "Amount financed",
+  "payments": "Number of monthly payments",
   "last": "Final payment",
   "interest": "Total interest",
   "total": "Total loan payments",

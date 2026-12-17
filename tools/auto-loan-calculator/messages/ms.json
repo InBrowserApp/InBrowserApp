@@ -27,5 +27,6 @@
   "example": "Muat contoh",
   "copy": "Salin anggaran",
   "copied": "Disalin",
-  "failed": "Tidak dapat menyalin"
+  "failed": "Tidak dapat menyalin",
+  "payments": "Bilangan bayaran bulanan"
 }

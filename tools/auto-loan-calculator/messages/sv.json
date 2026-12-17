@@ -27,5 +27,6 @@
   "example": "Ladda exempel",
   "copy": "Kopiera uppskattning",
   "copied": "Kopierat",
-  "failed": "Kunde inte kopiera"
+  "failed": "Kunde inte kopiera",
+  "payments": "Antal månadsbetalningar"
 }

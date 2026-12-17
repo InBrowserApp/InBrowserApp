@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, required, optional, type Field } from "./core/auto"
+import { calculate, purchase, extras, type Field } from "./core/auto"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -26,7 +26,14 @@ const blank = {
   trade: "",
   payoff: "",
 }
-const summary = ["equity", "loan", "last", "interest", "total"] as const
+const summary = [
+  "equity",
+  "loan",
+  "payments",
+  "last",
+  "interest",
+  "total",
+] as const
 
 export default function AutoLoanCalculator({
   lang,
@@ -39,7 +46,7 @@ export default function AutoLoanCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState(blank)
   const empty = Object.values(input).every((v) => !v.trim())
   const { errors, result, rollover, cash } = calculate(input, lang)
   const copy = result
@@ -68,12 +75,7 @@ export default function AutoLoanCalculator({
           dir="ltr"
           className="h-11 tabular-nums md:text-base"
           placeholder={
-            key === "down" ||
-            key === "trade" ||
-            key === "fees" ||
-            key === "payoff"
-              ? "0"
-              : undefined
+            key === "down" || extras.some((k) => k === key) ? "0" : undefined
           }
           value={input[key]}
           aria-invalid={!!error}
@@ -90,23 +92,6 @@ export default function AutoLoanCalculator({
           </p>
         )}
       </div>
-    )
-  }
-  function rows(keys: readonly (keyof NonNullable<typeof result>)[]) {
-    return (
-      <dl className="divide-y">
-        {keys.map((k) => (
-          <div
-            key={k}
-            className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2.5"
-          >
-            <dt className="text-sm text-muted-foreground">{m[k]}</dt>
-            <dd dir="ltr" className="min-w-0 font-medium tabular-nums">
-              {result?.[k]}
-            </dd>
-          </div>
-        ))}
-      </dl>
     )
   }
   return (
@@ -131,11 +116,11 @@ export default function AutoLoanCalculator({
           </Button>
         </div>
         <div className="grid gap-3 @[310px]:grid-cols-2">
-          {required.map(field)}
+          {purchase.map(field)}
         </div>
         <h3 className="border-t pt-4 font-medium">{m.costs}</h3>
         <div className="grid gap-3 @[310px]:grid-cols-2">
-          {optional.map(field)}
+          {extras.map(field)}
         </div>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </fieldset>
@@ -161,7 +146,19 @@ export default function AutoLoanCalculator({
               >
                 {result.monthly}
               </div>
-              {rows(summary)}
+              <dl className="divide-y">
+                {summary.map((k) => (
+                  <div
+                    key={k}
+                    className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2.5"
+                  >
+                    <dt className="text-sm text-muted-foreground">{m[k]}</dt>
+                    <dd dir="ltr" className="min-w-0 font-medium tabular-nums">
+                      {result[k]}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
               {(cash || rollover) && (
                 <p className="text-sm text-muted-foreground">
                   {cash ? m.cash : m.rollover}

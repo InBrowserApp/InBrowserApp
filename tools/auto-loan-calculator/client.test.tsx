@@ -87,6 +87,8 @@ test("rejects invalid amounts, terms and ambiguous grouping", () => {
 })
 test("warns on rollover, supports a cash purchase and resets the estimate", () => {
   render(<Calculator messages={m} lang="en" />)
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
   expect(screen.getByText(m.rollover)).toBeTruthy()
   const down = screen.getByLabelText(m.down)
   fireEvent.change(down, { target: { value: "33500" } })
@@ -102,4 +104,24 @@ test("warns on rollover, supports a cash purchase and resets the estimate", () =
   expect(document.activeElement).toBe(screen.getByLabelText(m.price))
   fireEvent.click(screen.getByRole("button", { name: m.example }))
   expect(screen.getByText("589.65")).toBeTruthy()
+})
+
+test("identifies cash purchases before rate entry and reports the actual payoff month", () => {
+  const purchase = {
+    ...input,
+    down: "",
+    fees: "",
+    trade: "",
+    payoff: "",
+    months: "",
+    rate: "",
+  }
+  expect(calculate({ ...purchase, down: "30000" }, "en")).toMatchObject({
+    cash: true,
+    result: { payments: "0" },
+  })
+  expect(
+    calculate({ ...purchase, months: "240", rate: "100" }, "en").result
+      ?.payments
+  ).toBe("157")
 })

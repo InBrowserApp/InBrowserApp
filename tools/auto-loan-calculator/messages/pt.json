@@ -27,5 +27,6 @@
   "example": "Carregar exemplo",
   "copy": "Copiar estimativa",
   "copied": "Copiado",
-  "failed": "Não foi possível copiar"
+  "failed": "Não foi possível copiar",
+  "payments": "Número de prestações"
 }

@@ -27,5 +27,6 @@
   "example": "載入範例",
   "copy": "複製估算結果",
   "copied": "已複製",
-  "failed": "無法複製"
+  "failed": "無法複製",
+  "payments": "實際還款月數"
 }

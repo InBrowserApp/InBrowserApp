@@ -27,5 +27,6 @@
   "example": "Tải ví dụ",
   "copy": "Sao chép kết quả ước tính",
   "copied": "Đã sao chép",
-  "failed": "Không thể sao chép"
+  "failed": "Không thể sao chép",
+  "payments": "Số kỳ thanh toán hằng tháng thực tế"
 }

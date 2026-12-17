@@ -27,5 +27,6 @@
   "example": "Beispiel laden",
   "copy": "Schätzung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "payments": "Anzahl der Monatsraten"
 }

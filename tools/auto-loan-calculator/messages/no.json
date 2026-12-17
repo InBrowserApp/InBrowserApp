@@ -27,5 +27,6 @@
   "example": "Last eksempel",
   "copy": "Kopier estimat",
   "copied": "Kopiert",
-  "failed": "Kunne ikke kopiere"
+  "failed": "Kunne ikke kopiere",
+  "payments": "Antall månedlige betalinger"
 }

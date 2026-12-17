@@ -27,5 +27,6 @@
   "example": "Carica esempio",
   "copy": "Copia stima",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "payments": "Numero di rate"
 }

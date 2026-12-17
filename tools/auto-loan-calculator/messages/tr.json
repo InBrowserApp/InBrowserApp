@@ -27,5 +27,6 @@
   "example": "Örneği yükle",
   "copy": "Tahmini kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "payments": "Taksit sayısı"
 }

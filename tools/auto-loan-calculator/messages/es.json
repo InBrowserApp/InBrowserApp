@@ -27,5 +27,6 @@
   "example": "Cargar ejemplo",
   "copy": "Copiar cálculo",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "payments": "Número de cuotas"
 }

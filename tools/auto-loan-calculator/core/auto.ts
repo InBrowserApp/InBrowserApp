@@ -3,9 +3,9 @@ import { parseDecimalText } from "@workspace/localized-number"
 import { amortizeLoan } from "@workspace/loan-amortization"
 import { Decimal } from "decimal.js"
 
-export const required = ["price", "down", "rate", "months"] as const
-export const optional = ["fees", "trade", "payoff"] as const
-export type Field = (typeof required)[number] | (typeof optional)[number]
+export const purchase = ["price", "down", "rate", "months"] as const
+export const extras = ["fees", "trade", "payoff"] as const
+export type Field = (typeof purchase)[number] | (typeof extras)[number]
 type Issue = "invalid" | "amountError" | "positive" | "rateError" | "termError"
 const D = Decimal.clone({ precision: 48 })
 const zero = new D(0)
@@ -40,18 +40,19 @@ export function calculate(input: Record<Field, string>, lang: string) {
   const fees = read("fees") ?? zero
   const trade = read("trade") ?? zero
   const payoff = read("payoff") ?? zero
-  if (!price || !rate || !months || Object.keys(errors).length)
-    return { errors, result: null }
+  if (!price || Object.keys(errors).length) return { errors, result: null }
   const equity = trade.minus(payoff)
   const loan = price.plus(fees).minus(down).minus(equity)
-  const schedule = loan.gt(0)
-    ? amortizeLoan({
-        amount: loan.toNumber(),
-        annualRate: rate.toNumber(),
-        months: months.toNumber(),
-        method: "fixedPayment",
-      })
-    : null
+  let schedule
+  if (loan.gt(0)) {
+    if (!rate || !months) return { errors, result: null }
+    schedule = amortizeLoan({
+      amount: loan.toNumber(),
+      annualRate: rate.toNumber(),
+      months: months.toNumber(),
+      method: "fixedPayment",
+    })
+  }
   const currency = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
@@ -65,6 +66,7 @@ export function calculate(input: Record<Field, string>, lang: string) {
       monthly: money(schedule?.payments[0]?.payment ?? zero),
       equity: money(equity),
       loan: money(schedule?.borrowed ?? zero),
+      payments: (schedule?.payments.length ?? 0).toLocaleString(lang),
       last: money(schedule?.payments.at(-1)?.payment ?? zero),
       interest: money(schedule?.totalInterest ?? zero),
       total: money(schedule?.totalPaid ?? zero),

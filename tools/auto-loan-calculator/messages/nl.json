@@ -27,5 +27,6 @@
   "example": "Voorbeeld laden",
   "copy": "Schatting kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "payments": "Aantal maandbetalingen"
 }
