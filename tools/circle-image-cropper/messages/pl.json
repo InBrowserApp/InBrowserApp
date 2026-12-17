@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść tutaj obraz bez animacji",
+  "privacy": "Obraz pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "sampleName": "Zachód słońca na pustyni",
+  "loading": "Odczytywanie obrazu…",
+  "failed": "Nie udało się otworzyć obrazu. Wybierz plik PNG, JPEG lub WebP bez animacji o rozdzielczości do 24 megapikseli.",
+  "preview": "Podgląd okrągłego kadru",
+  "move": "Przeciągnij obraz lub użyj klawiszy strzałek, aby ustawić jego położenie.",
+  "zoom": "Powiększenie",
+  "size": "Wymiary obrazu PNG",
+  "reset": "Resetuj",
+  "download": "Pobierz PNG",
+  "saving": "Przygotowywanie PNG…",
+  "saveError": "Nie udało się utworzyć PNG. Wypróbuj mniejszy obraz."
+}

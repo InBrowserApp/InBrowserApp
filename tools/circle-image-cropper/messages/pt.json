@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "dropHint": "ou solte uma imagem estática aqui",
+  "privacy": "Sua imagem permanece neste navegador.",
+  "example": "Testar exemplo",
+  "sampleName": "Pôr do sol no deserto",
+  "loading": "Lendo imagem…",
+  "failed": "Não foi possível abrir a imagem. Tente um PNG, JPEG ou WebP estático de até 24 megapixels.",
+  "preview": "Prévia do recorte circular",
+  "move": "Arraste a imagem ou use as setas do teclado para posicioná-la.",
+  "zoom": "Zoom",
+  "size": "Dimensões do PNG",
+  "reset": "Redefinir",
+  "download": "Baixar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "Não foi possível criar o PNG. Tente uma imagem menor."
+}

@@ -19395,6 +19395,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "circle-image-cropper",
+    category: "image",
+    icon: "circle-dot",
+    tags: [
+      "circle crop",
+      "circle image cropper",
+      "round photo",
+      "circular image",
+      "profile picture",
+      "avatar",
+      "transparent PNG",
+      "crop image into circle",
+    ],
+    locales: {
+      ar: {
+        name: "قص الصور بشكل دائري",
+        description:
+          "قصّ صورتك على شكل دائرة لاستخدامها في ملفك الشخصي أو كشعار. اسحب الصورة لضبط موضعها وكبّرها، ثم نزّلها بصيغة PNG بزوايا شفافة.",
+      },
+      de: {
+        name: "Bild rund zuschneiden",
+        description:
+          "Schneide dein Profilbild, deinen Avatar oder dein Logo rund zu. Verschiebe das Bild, zoome hinein und lade das PNG mit transparenten Ecken herunter.",
+      },
+      en: {
+        name: "Circle Image Cropper",
+        description:
+          "Crop a photo into a circle for a profile picture, avatar or logo. Drag to position, zoom in and download a PNG with transparent corners.",
+      },
+      es: {
+        name: "Recortar imagen en círculo",
+        description:
+          "Recorta una foto en círculo para tu perfil, avatar o logotipo. Arrastra la imagen, ajusta el zoom y descarga un PNG con las esquinas transparentes.",
+      },
+      fr: {
+        name: "Recadrer une image en cercle",
+        description:
+          "Créez une photo de profil, un avatar ou un logo rond. Déplacez l’image, ajustez le zoom et téléchargez un PNG aux coins transparents.",
+      },
+      he: {
+        name: "חיתוך תמונה לעיגול",
+        description:
+          "חתכו תמונה לעיגול לשימוש כתמונת פרופיל, כאווטאר או כלוגו. גררו את התמונה למיקום הרצוי, הגדילו אותה והורידו קובץ PNG עם פינות שקופות.",
+      },
+      hi: {
+        name: "फ़ोटो को गोल क्रॉप करें",
+        description:
+          "प्रोफ़ाइल फ़ोटो, अवतार या लोगो के लिए इमेज को गोल आकार में क्रॉप करें। फ़ोटो खिसकाएँ, ज़ूम करें और पारदर्शी कोनों वाली PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Potong Foto Jadi Lingkaran",
+        description:
+          "Potong foto menjadi lingkaran untuk foto profil, avatar, atau logo. Geser dan perbesar gambar, lalu unduh PNG dengan sudut transparan.",
+      },
+      it: {
+        name: "Ritaglio circolare di immagini",
+        description:
+          "Ritaglia una foto a forma di cerchio per il profilo, un avatar o un logo. Trascina l’immagine, regola lo zoom e scarica un PNG con gli angoli trasparenti.",
+      },
+      ja: {
+        name: "画像の円形トリミング",
+        description:
+          "写真を丸く切り抜いてプロフィール画像やアイコン、ロゴを作成。ドラッグで位置を調整し、拡大してから四隅が透明な PNG 画像をダウンロードできます。",
+      },
+      ko: {
+        name: "이미지 원형 자르기",
+        description:
+          "사진을 동그랗게 잘라 프로필 사진이나 아바타, 로고를 만드세요. 이미지를 드래그하고 확대해 위치를 맞춘 뒤 네 모서리가 투명한 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Gambar Jadi Bulatan",
+        description:
+          "Pangkas gambar dalam bentuk bulatan untuk foto profil, avatar atau logo. Seret dan zum imej, kemudian muat turun PNG dengan penjuru lutsinar.",
+      },
+      nl: {
+        name: "Afbeelding rond uitsnijden",
+        description:
+          "Snijd een foto rond uit voor een profielfoto, avatar of logo. Versleep de afbeelding, zoom in en download een PNG met transparante hoeken.",
+      },
+      no: {
+        name: "Beskjær bilde til en sirkel",
+        description:
+          "Lag et rundt profilbilde, en avatar eller en logo. Dra bildet på plass, zoom inn og last ned en PNG-fil med gjennomsiktige hjørner.",
+      },
+      pl: {
+        name: "Przycinanie zdjęć do koła",
+        description:
+          "Przytnij zdjęcie do koła, aby utworzyć zdjęcie profilowe, awatar lub logo. Przesuń i powiększ obraz, a następnie pobierz PNG z przezroczystymi rogami.",
+      },
+      pt: {
+        name: "Cortar imagem em círculo",
+        description:
+          "Crie uma foto de perfil, um avatar ou um logotipo redondo. Arraste a imagem, ajuste o zoom e baixe um PNG com os cantos transparentes.",
+      },
+      ru: {
+        name: "Обрезать фото по кругу",
+        description:
+          "Сделайте круглое фото для профиля, аватарку или логотип. Перетащите изображение, настройте масштаб и скачайте PNG с прозрачными углами.",
+      },
+      sv: {
+        name: "Beskär bilden till en cirkel",
+        description:
+          "Gör en rund profilbild, avatar eller logotyp. Dra bilden på plats, zooma in och ladda ned en PNG-fil med genomskinliga hörn.",
+      },
+      th: {
+        name: "ตัดรูปเป็นวงกลมออนไลน์",
+        description:
+          "ตัดรูปเป็นวงกลมสำหรับรูปโปรไฟล์ อวตาร หรือโลโก้ ลากรูปเพื่อจัดตำแหน่ง ซูมเข้า แล้วดาวน์โหลดเป็นไฟล์ PNG ที่มีมุมทั้งสี่โปร่งใส",
+      },
+      tr: {
+        name: "Yuvarlak Fotoğraf Kırpma",
+        description:
+          "Profil fotoğrafı, avatar veya logo için görselinizi daire şeklinde kırpın. Görseli sürükleyin, yakınlaştırın ve köşeleri saydam bir PNG olarak indirin.",
+      },
+      vi: {
+        name: "Cắt ảnh hình tròn trực tuyến",
+        description:
+          "Cắt ảnh thành hình tròn để làm ảnh đại diện hoặc logo. Kéo ảnh để chỉnh vị trí, phóng to rồi tải xuống tệp PNG có bốn góc trong suốt.",
+      },
+      "zh-CN": {
+        name: "图片圆形裁剪工具",
+        description:
+          "在线把照片裁剪成圆形头像或标志。拖动图片调整位置，放大取景，下载四角透明的 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "圖片圓形裁切工具",
+        description:
+          "線上將照片裁成圓形大頭貼、頭像或標誌。拖曳圖片調整位置，放大取景後下載四角透明的 PNG 圖檔。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-cropper",
+      "image-resizer",
+      "image-background-remover",
+      "image-size-compressor",
+    ],
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -144315,6 +144454,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "right-triangle-calculator",
       "unit-converter",
       "dynamic-geometry",
+    ],
+  },
+  "circle-image-cropper": {
+    slug: "circle-image-cropper",
+    category: "image",
+    icon: "circle-dot",
+    tags: [
+      "circle crop",
+      "circle image cropper",
+      "round photo",
+      "circular image",
+      "profile picture",
+      "avatar",
+      "transparent PNG",
+      "crop image into circle",
+    ],
+    locales: {
+      ar: {
+        name: "قص الصور بشكل دائري",
+        description:
+          "قصّ صورتك على شكل دائرة لاستخدامها في ملفك الشخصي أو كشعار. اسحب الصورة لضبط موضعها وكبّرها، ثم نزّلها بصيغة PNG بزوايا شفافة.",
+      },
+      de: {
+        name: "Bild rund zuschneiden",
+        description:
+          "Schneide dein Profilbild, deinen Avatar oder dein Logo rund zu. Verschiebe das Bild, zoome hinein und lade das PNG mit transparenten Ecken herunter.",
+      },
+      en: {
+        name: "Circle Image Cropper",
+        description:
+          "Crop a photo into a circle for a profile picture, avatar or logo. Drag to position, zoom in and download a PNG with transparent corners.",
+      },
+      es: {
+        name: "Recortar imagen en círculo",
+        description:
+          "Recorta una foto en círculo para tu perfil, avatar o logotipo. Arrastra la imagen, ajusta el zoom y descarga un PNG con las esquinas transparentes.",
+      },
+      fr: {
+        name: "Recadrer une image en cercle",
+        description:
+          "Créez une photo de profil, un avatar ou un logo rond. Déplacez l’image, ajustez le zoom et téléchargez un PNG aux coins transparents.",
+      },
+      he: {
+        name: "חיתוך תמונה לעיגול",
+        description:
+          "חתכו תמונה לעיגול לשימוש כתמונת פרופיל, כאווטאר או כלוגו. גררו את התמונה למיקום הרצוי, הגדילו אותה והורידו קובץ PNG עם פינות שקופות.",
+      },
+      hi: {
+        name: "फ़ोटो को गोल क्रॉप करें",
+        description:
+          "प्रोफ़ाइल फ़ोटो, अवतार या लोगो के लिए इमेज को गोल आकार में क्रॉप करें। फ़ोटो खिसकाएँ, ज़ूम करें और पारदर्शी कोनों वाली PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Potong Foto Jadi Lingkaran",
+        description:
+          "Potong foto menjadi lingkaran untuk foto profil, avatar, atau logo. Geser dan perbesar gambar, lalu unduh PNG dengan sudut transparan.",
+      },
+      it: {
+        name: "Ritaglio circolare di immagini",
+        description:
+          "Ritaglia una foto a forma di cerchio per il profilo, un avatar o un logo. Trascina l’immagine, regola lo zoom e scarica un PNG con gli angoli trasparenti.",
+      },
+      ja: {
+        name: "画像の円形トリミング",
+        description:
+          "写真を丸く切り抜いてプロフィール画像やアイコン、ロゴを作成。ドラッグで位置を調整し、拡大してから四隅が透明な PNG 画像をダウンロードできます。",
+      },
+      ko: {
+        name: "이미지 원형 자르기",
+        description:
+          "사진을 동그랗게 잘라 프로필 사진이나 아바타, 로고를 만드세요. 이미지를 드래그하고 확대해 위치를 맞춘 뒤 네 모서리가 투명한 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Gambar Jadi Bulatan",
+        description:
+          "Pangkas gambar dalam bentuk bulatan untuk foto profil, avatar atau logo. Seret dan zum imej, kemudian muat turun PNG dengan penjuru lutsinar.",
+      },
+      nl: {
+        name: "Afbeelding rond uitsnijden",
+        description:
+          "Snijd een foto rond uit voor een profielfoto, avatar of logo. Versleep de afbeelding, zoom in en download een PNG met transparante hoeken.",
+      },
+      no: {
+        name: "Beskjær bilde til en sirkel",
+        description:
+          "Lag et rundt profilbilde, en avatar eller en logo. Dra bildet på plass, zoom inn og last ned en PNG-fil med gjennomsiktige hjørner.",
+      },
+      pl: {
+        name: "Przycinanie zdjęć do koła",
+        description:
+          "Przytnij zdjęcie do koła, aby utworzyć zdjęcie profilowe, awatar lub logo. Przesuń i powiększ obraz, a następnie pobierz PNG z przezroczystymi rogami.",
+      },
+      pt: {
+        name: "Cortar imagem em círculo",
+        description:
+          "Crie uma foto de perfil, um avatar ou um logotipo redondo. Arraste a imagem, ajuste o zoom e baixe um PNG com os cantos transparentes.",
+      },
+      ru: {
+        name: "Обрезать фото по кругу",
+        description:
+          "Сделайте круглое фото для профиля, аватарку или логотип. Перетащите изображение, настройте масштаб и скачайте PNG с прозрачными углами.",
+      },
+      sv: {
+        name: "Beskär bilden till en cirkel",
+        description:
+          "Gör en rund profilbild, avatar eller logotyp. Dra bilden på plats, zooma in och ladda ned en PNG-fil med genomskinliga hörn.",
+      },
+      th: {
+        name: "ตัดรูปเป็นวงกลมออนไลน์",
+        description:
+          "ตัดรูปเป็นวงกลมสำหรับรูปโปรไฟล์ อวตาร หรือโลโก้ ลากรูปเพื่อจัดตำแหน่ง ซูมเข้า แล้วดาวน์โหลดเป็นไฟล์ PNG ที่มีมุมทั้งสี่โปร่งใส",
+      },
+      tr: {
+        name: "Yuvarlak Fotoğraf Kırpma",
+        description:
+          "Profil fotoğrafı, avatar veya logo için görselinizi daire şeklinde kırpın. Görseli sürükleyin, yakınlaştırın ve köşeleri saydam bir PNG olarak indirin.",
+      },
+      vi: {
+        name: "Cắt ảnh hình tròn trực tuyến",
+        description:
+          "Cắt ảnh thành hình tròn để làm ảnh đại diện hoặc logo. Kéo ảnh để chỉnh vị trí, phóng to rồi tải xuống tệp PNG có bốn góc trong suốt.",
+      },
+      "zh-CN": {
+        name: "图片圆形裁剪工具",
+        description:
+          "在线把照片裁剪成圆形头像或标志。拖动图片调整位置，放大取景，下载四角透明的 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "圖片圓形裁切工具",
+        description:
+          "線上將照片裁成圓形大頭貼、頭像或標誌。拖曳圖片調整位置，放大取景後下載四角透明的 PNG 圖檔。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-cropper",
+      "image-resizer",
+      "image-background-remover",
+      "image-size-compressor",
     ],
   },
   "cityhash64-hash-text-or-file": {

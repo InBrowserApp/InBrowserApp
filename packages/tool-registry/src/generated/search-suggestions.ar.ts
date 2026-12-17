@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "قص الصور بشكل دائري",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "تجزئة النص أو الملف باستخدام CityHash64",
     slug: "cityhash64-hash-text-or-file",

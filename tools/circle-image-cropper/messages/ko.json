@@ -1,0 +1,18 @@
+{
+  "chooseFile": "이미지 선택",
+  "changeFile": "이미지 변경",
+  "dropHint": "또는 정지 이미지를 여기에 놓기",
+  "privacy": "이미지는 이 브라우저에 남습니다.",
+  "example": "예시 사용",
+  "sampleName": "사막의 일몰",
+  "loading": "이미지 읽는 중…",
+  "failed": "이미지를 열지 못했습니다. 24메가픽셀 이하의 정지 PNG, JPEG 또는 WebP를 사용하세요.",
+  "preview": "원형 자르기 미리보기",
+  "move": "이미지를 드래그하거나 방향키로 위치를 조정하세요.",
+  "zoom": "확대/축소",
+  "size": "PNG 크기",
+  "reset": "초기화",
+  "download": "PNG 다운로드",
+  "saving": "PNG 준비 중…",
+  "saveError": "PNG를 만들지 못했습니다. 더 작은 이미지를 사용해 보세요."
+}

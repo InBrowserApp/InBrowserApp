@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "图片圆形裁剪工具",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "CityHash64 文本或文件哈希",
     slug: "cityhash64-hash-text-or-file",

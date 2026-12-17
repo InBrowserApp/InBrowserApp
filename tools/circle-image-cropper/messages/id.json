@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar diam di sini",
+  "privacy": "Gambar Anda tetap di browser ini.",
+  "example": "Coba contoh",
+  "sampleName": "Matahari terbenam di gurun",
+  "loading": "Membaca gambar…",
+  "failed": "Gambar tidak dapat dibuka. Coba PNG, JPEG, atau WebP diam hingga 24 megapiksel.",
+  "preview": "Pratinjau potongan lingkaran",
+  "move": "Geser gambar atau gunakan tombol panah untuk mengatur posisinya.",
+  "zoom": "Perbesaran",
+  "size": "Dimensi PNG",
+  "reset": "Reset",
+  "download": "Unduh PNG",
+  "saving": "Menyiapkan PNG…",
+  "saveError": "PNG tidak dapat dibuat. Coba gambar lebih kecil."
+}

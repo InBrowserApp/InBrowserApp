@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "画像の円形トリミング",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "CityHash64 テキストまたはファイルのハッシュ",
     slug: "cityhash64-hash-text-or-file",

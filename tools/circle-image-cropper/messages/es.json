@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen fija",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "sampleName": "Atardecer en el desierto",
+  "loading": "Leyendo imagen…",
+  "failed": "No se pudo abrir la imagen. Prueba un PNG, JPEG o WebP sin animación de hasta 24 megapíxeles.",
+  "preview": "Vista previa del recorte circular",
+  "move": "Arrastra la imagen o usa las flechas del teclado para colocarla.",
+  "zoom": "Zoom",
+  "size": "Dimensiones del PNG",
+  "reset": "Restablecer",
+  "download": "Descargar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear el PNG. Prueba una imagen más pequeña."
+}

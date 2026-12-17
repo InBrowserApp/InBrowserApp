@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "Cắt ảnh hình tròn trực tuyến",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "Băm văn bản hoặc tệp bằng CityHash64",
     slug: "cityhash64-hash-text-or-file",

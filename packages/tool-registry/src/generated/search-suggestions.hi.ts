@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "फ़ोटो को गोल क्रॉप करें",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "CityHash64 हैश टेक्स्ट या फ़ाइल",
     slug: "cityhash64-hash-text-or-file",

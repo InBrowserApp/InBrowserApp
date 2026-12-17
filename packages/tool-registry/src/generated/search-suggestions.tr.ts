@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "Yuvarlak Fotoğraf Kırpma",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "CityHash64 Metin veya Dosya Hash'i",
     slug: "cityhash64-hash-text-or-file",

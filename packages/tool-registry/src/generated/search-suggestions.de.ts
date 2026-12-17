@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "Bild rund zuschneiden",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "CityHash64-Hash fuer Text oder Datei",
     slug: "cityhash64-hash-text-or-file",

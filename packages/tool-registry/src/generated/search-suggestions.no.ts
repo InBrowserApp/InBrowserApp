@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-calculator",
   },
   {
+    category: "image",
+    name: "Beskjær bilde til en sirkel",
+    slug: "circle-image-cropper",
+  },
+  {
     category: "crypto",
     name: "CityHash64-hash tekst eller fil",
     slug: "cityhash64-hash-text-or-file",
