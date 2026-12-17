@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Calculateur d’aire",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Hacher un mot de passe avec Argon2",
     slug: "argon2-hash-password",

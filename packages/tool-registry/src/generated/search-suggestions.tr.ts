@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Alan Hesaplama",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Argon2 Parola Hash Oluşturucu",
     slug: "argon2-hash-password",

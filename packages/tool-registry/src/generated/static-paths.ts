@@ -3406,6 +3406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "area-calculator",
+    language: "ar",
+  },
+  {
+    slug: "area-calculator",
+    language: "de",
+  },
+  {
+    slug: "area-calculator",
+    language: "en",
+  },
+  {
+    slug: "area-calculator",
+    language: "es",
+  },
+  {
+    slug: "area-calculator",
+    language: "fr",
+  },
+  {
+    slug: "area-calculator",
+    language: "he",
+  },
+  {
+    slug: "area-calculator",
+    language: "hi",
+  },
+  {
+    slug: "area-calculator",
+    language: "id",
+  },
+  {
+    slug: "area-calculator",
+    language: "it",
+  },
+  {
+    slug: "area-calculator",
+    language: "ja",
+  },
+  {
+    slug: "area-calculator",
+    language: "ko",
+  },
+  {
+    slug: "area-calculator",
+    language: "ms",
+  },
+  {
+    slug: "area-calculator",
+    language: "nl",
+  },
+  {
+    slug: "area-calculator",
+    language: "no",
+  },
+  {
+    slug: "area-calculator",
+    language: "pl",
+  },
+  {
+    slug: "area-calculator",
+    language: "pt",
+  },
+  {
+    slug: "area-calculator",
+    language: "ru",
+  },
+  {
+    slug: "area-calculator",
+    language: "sv",
+  },
+  {
+    slug: "area-calculator",
+    language: "th",
+  },
+  {
+    slug: "area-calculator",
+    language: "tr",
+  },
+  {
+    slug: "area-calculator",
+    language: "vi",
+  },
+  {
+    slug: "area-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "area-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "argon2-hash-password",
     language: "ar",
   },

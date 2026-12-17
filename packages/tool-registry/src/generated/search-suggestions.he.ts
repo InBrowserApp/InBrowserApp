@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון שטח",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "גיבוב סיסמה עם Argon2",
     slug: "argon2-hash-password",

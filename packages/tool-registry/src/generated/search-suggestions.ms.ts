@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Luas",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash Kata Laluan Argon2",
     slug: "argon2-hash-password",

@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator pola figur",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Generator hashy haseł Argon2",
     slug: "argon2-hash-password",
