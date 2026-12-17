@@ -41,9 +41,8 @@ export default function WavelengthCalculator({
   const selected = { ...chosen, [target]: outputUnits[target] }
   if (preset) selected.speed = "m/s"
   const known = fields.filter((k) => k !== target)
-  const empty = known.every(
-    (k) => (k === "speed" && preset) || !input[k].trim()
-  )
+  const editable = known.filter((k) => k !== "speed" || !preset)
+  const empty = editable.every((k) => !input[k].trim())
   const { invalid, result, period } = calculate(target, values, selected, lang)
   const copy = result
     ? [
@@ -92,7 +91,12 @@ export default function WavelengthCalculator({
                   setChosen(initialUnits)
                   setOutputUnits(initialUnits)
                   setMedium("light")
-                } else setInput({ wavelength: "", frequency: "", speed: "" })
+                } else {
+                  const next = { ...input }
+                  for (const k of editable) next[k] = ""
+                  setInput(next)
+                }
+                document.getElementById(id + editable[0])?.focus()
               }}
             >
               {empty ? <BookOpen /> : <Eraser />}
@@ -135,28 +139,26 @@ export default function WavelengthCalculator({
             )}
           </div>
         )}
-        {known.map((k) =>
-          k === "speed" && preset ? null : (
-            <div key={k} className="grid gap-2">
-              <Label htmlFor={id + k}>{m[k]}</Label>
-              <div className="flex gap-2">
-                <Input
-                  id={id + k}
-                  dir="ltr"
-                  inputMode="decimal"
-                  aria-invalid={invalid.includes(k)}
-                  aria-describedby={
-                    invalid.includes(k) ? id + "error" : undefined
-                  }
-                  className="h-11 min-w-0 tabular-nums md:text-base"
-                  value={input[k]}
-                  onChange={(e) => setInput({ ...input, [k]: e.target.value })}
-                />
-                {unit(k)}
-              </div>
+        {editable.map((k) => (
+          <div key={k} className="grid gap-2">
+            <Label htmlFor={id + k}>{m[k]}</Label>
+            <div className="flex gap-2">
+              <Input
+                id={id + k}
+                dir="ltr"
+                inputMode="decimal"
+                aria-invalid={invalid.includes(k)}
+                aria-describedby={
+                  invalid.includes(k) ? id + "error" : undefined
+                }
+                className="h-11 min-w-0 tabular-nums md:text-base"
+                value={input[k]}
+                onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+              />
+              {unit(k)}
             </div>
-          )
-        )}
+          </div>
+        ))}
         {invalid.length > 0 && (
           <p
             id={id + "error"}

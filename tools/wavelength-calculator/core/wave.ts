@@ -34,7 +34,11 @@ function read(raw: string, lang: string) {
   const parsed = parseDecimalText(text, lang, options)
   if (parsed.kind === "valid") return new D(parsed.value)
   // Don't reinterpret an ambiguous localized thousands group as a decimal.
-  if (/^\+?[1-9]\d{0,2}\.\d{3}$/.test(text)) return null
+  if (
+    /^\+?[1-9]\d{0,2}\.\d{3}$/.test(text) &&
+    parseDecimalText(text, lang).kind === "valid"
+  )
+    return null
   const decimal = parseDecimalText(text, "en", options)
   return decimal.kind === "valid" ? new D(decimal.value) : null
 }

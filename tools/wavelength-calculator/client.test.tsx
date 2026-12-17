@@ -30,6 +30,18 @@ test("respects decimal separators, avoids ambiguous grouping and rejects nonposi
       calculate("wavelength", { ...values, frequency }, units, "de").invalid
     ).toEqual(["frequency"])
   }
+  expect(
+    calculate("wavelength", { ...values, frequency: "1,000" }, units, "de")
+      .result
+  ).toBe("343")
+  expect(
+    calculate(
+      "wavelength",
+      { ...values, frequency: "5.347", speed: "5347" },
+      units,
+      "fr"
+    ).result
+  ).toBe("1000")
   for (const frequency of ["0.5", "0,5"]) {
     expect(
       calculate("wavelength", { ...values, frequency }, units, "de").result
@@ -54,6 +66,7 @@ test("keeps source units independent of output conversions and recovers after cl
   const result = () => container.querySelector("output")?.textContent
   expect(result()).toBe("2.99792458")
   click(m.clear)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.frequency))
   expect(result()).toBe("—")
   click(m.example)
   edit(m.medium, "sound")
