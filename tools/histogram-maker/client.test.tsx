@@ -58,6 +58,9 @@ test("adjusts bins, copies tab-separated rows, downloads and recovers from inval
   click(m.auto)
   click(m.download)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "histogram.svg")
+  const xml = await vi.mocked(downloadBlob).mock.calls[0]![0].text()
+  expect(xml).toContain("<desc>Interval\tFrequency\tPercentage")
+  expect(xml).toContain("[90; 100]\t2\t12.5%")
   click(m.copy)
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(

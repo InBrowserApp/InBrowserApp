@@ -31,8 +31,7 @@ export function parseSample(text: string, lang: string) {
   const min = D.min(...values)
   const max = D.max(...values)
   const range = max.minus(min)
-  const auto = range.isZero() ? 1 : 1 + Math.ceil(Math.log2(count))
-  return { kind: "valid", values, min, range, auto } as const
+  return { kind: "valid", values, min, range } as const
 }
 
 export function histogram(
@@ -40,9 +39,11 @@ export function histogram(
   lang: string,
   requested: number | null
 ) {
-  const { values, min, range, auto } = sample
+  const { values, min, range } = sample
   const constant = range.isZero()
-  const bins = constant ? 1 : (requested ?? auto)
+  const bins = constant
+    ? 1
+    : (requested ?? 1 + Math.ceil(Math.log2(values.length)))
   const counts = Array<number>(bins).fill(0)
   for (const value of values) {
     // Scale before dividing so a value on an internal edge enters the next bin.

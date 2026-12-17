@@ -69,7 +69,13 @@ export default function HistogramMaker({
               {m.download}
             </Button>
           </div>
-          <Chart chart={chart} label={m.plot} lang={lang} svg={svg} />
+          <Chart
+            summary={summary}
+            chart={chart}
+            label={m.plot}
+            lang={lang}
+            svg={svg}
+          />
         </div>
         <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5 md:col-span-2">
           <div className="flex flex-wrap items-center justify-between gap-2">

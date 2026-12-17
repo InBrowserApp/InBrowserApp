@@ -6,10 +6,12 @@ export function Chart({
   lang,
   label,
   svg,
+  summary,
 }: {
   chart: ReturnType<typeof histogram>
   lang: string
   label: string
+  summary: string
   svg: Ref<SVGSVGElement>
 }) {
   const { rows, edges, constant } = chart
@@ -17,9 +19,10 @@ export function Chart({
   const step = Math.ceil(max / 4)
   const lines = Math.ceil(max / step)
   const width = 480 / rows.length
-  const long = edges.some((s) => s.length > 7)
-  const wide = edges.some((s) => s.length > 4)
-  const stride = Math.ceil(rows.length / (wide ? 2 : 6))
+  const longest = Math.max(...edges.map((text) => text.length))
+  const wide = longest > 4
+  const intervals = longest > 7 ? 1 : wide ? 2 : 6
+  const stride = Math.ceil(rows.length / intervals)
   return (
     <svg
       ref={svg}
@@ -34,6 +37,7 @@ export function Chart({
       fill="#1e293b"
       className="h-auto w-full rounded-lg border"
     >
+      <desc>{summary}</desc>
       <rect width="600" height="316" fill="white" />
       {Array.from({ length: lines + 1 }, (_, i) => {
         const y = 258 - (i * 228) / lines
@@ -70,7 +74,7 @@ export function Chart({
       ) : (
         edges.map((text, i) => {
           const last = i === rows.length
-          if (i && !last && (long || i % stride || rows.length - i < stride))
+          if (i && !last && (i % stride || rows.length - i < stride))
             return null
           return (
             <text
