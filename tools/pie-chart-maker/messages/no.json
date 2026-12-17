@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtittel (valgfritt)",
+  "data": "Kategorier og verdier",
+  "hint": "Én kategori per linje. Skill navn og verdi med kolon eller tabulatortegn.",
+  "sampleTitle": "Slik kommer vi oss til jobb",
+  "sample": "Tog: 18\nBil: 12\nSykkel: 6\nTil fots: 4",
+  "clear": "Tøm",
+  "example": "Vis eksempel",
+  "pie": "Sektordiagram",
+  "donut": "Hjuldiagram",
+  "total": "Totalt",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "empty": "Skriv inn en kategori og en verdi for å lage et diagram.",
+  "invalid": "Sjekk linje {line}. Oppgi et navn og et tall fra 0 og oppover med høyst 12 sifre før og 4 etter kommaet. Ikke bruk tusenskilletegn.",
+  "limit": "Bruk høyst 10 kategorier, 30 tegn per kategorinavn og 45 tegn i tittelen.",
+  "zero": "Oppgi minst én verdi større enn null.",
+  "failed": "Kunne ikke lage PNG-filen. Prøv å laste ned SVG-filen."
+}

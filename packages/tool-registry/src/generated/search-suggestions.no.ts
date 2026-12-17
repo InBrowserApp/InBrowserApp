@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "diagram",
+    name: "Lag sektordiagram",
+    slug: "pie-chart-maker",
+  },
+  {
     category: "image",
     name: "Rediger pikselgrafikk og animasjon",
     slug: "pixel-art-editor",

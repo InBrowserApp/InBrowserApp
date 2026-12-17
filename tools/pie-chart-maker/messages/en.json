@@ -1,0 +1,19 @@
+{
+  "title": "Chart title (optional)",
+  "data": "Categories and values",
+  "hint": "One category per line. Separate the label and value with a colon or a tab.",
+  "sampleTitle": "How we get to work",
+  "sample": "Train: 18\nCar: 12\nBicycle: 6\nWalking: 4",
+  "clear": "Clear",
+  "example": "Load example",
+  "pie": "Pie chart",
+  "donut": "Doughnut chart",
+  "total": "Total",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "empty": "Enter a category and value to create a chart.",
+  "invalid": "Check line {line}. Use a label and a nonnegative number with up to 12 integer digits and 4 decimal places. Omit thousands separators.",
+  "limit": "Use up to 10 categories, 30 characters per label and 45 for the title.",
+  "zero": "Enter at least one value greater than zero.",
+  "failed": "Could not create the PNG. Try downloading the SVG."
+}

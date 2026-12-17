@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico de pizza",
+  "description": "Crie um gráfico de pizza ou de rosca com categorias e valores. Calcule as porcentagens automaticamente e baixe o gráfico com título e legenda em PNG ou SVG."
+}

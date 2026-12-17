@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "diagram",
+    name: "Pasta Grafiği Oluşturucu",
+    slug: "pie-chart-maker",
+  },
+  {
     category: "image",
     name: "Piksel Sanatı ve Animasyon Düzenleyicisi",
     slug: "pixel-art-editor",

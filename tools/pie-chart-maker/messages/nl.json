@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtitel (optioneel)",
+  "data": "Categorieën en waarden",
+  "hint": "Eén categorie per regel. Scheid het label en de waarde met een dubbele punt of een tab.",
+  "sampleTitle": "Hoe we naar het werk gaan",
+  "sample": "Trein: 18\nAuto: 12\nFiets: 6\nLopend: 4",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "pie": "Cirkeldiagram",
+  "donut": "Ringdiagram",
+  "total": "Totaal",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "empty": "Voer een categorie en een waarde in om een diagram te maken.",
+  "invalid": "Controleer regel {line}. Gebruik een label en een getal vanaf 0 met maximaal 12 cijfers vóór en 4 na de komma. Laat scheidingstekens voor duizendtallen weg.",
+  "limit": "Gebruik maximaal 10 categorieën, 30 tekens per label en 45 tekens voor de titel.",
+  "zero": "Voer minstens één waarde groter dan nul in.",
+  "failed": "Het PNG-bestand kon niet worden gemaakt. Probeer het SVG-bestand te downloaden."
+}

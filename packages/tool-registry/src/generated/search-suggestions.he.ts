@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "diagram",
+    name: "מחולל תרשימי עוגה",
+    slug: "pie-chart-maker",
+  },
+  {
     category: "image",
     name: "עורך פיקסל ארט ואנימציה",
     slug: "pixel-art-editor",

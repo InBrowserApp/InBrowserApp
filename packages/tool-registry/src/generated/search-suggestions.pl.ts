@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów kołowych",
+    slug: "pie-chart-maker",
+  },
+  {
     category: "image",
     name: "Edytor grafiki pikselowej i animacji",
     slug: "pixel-art-editor",

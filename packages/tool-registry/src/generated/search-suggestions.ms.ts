@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "diagram",
+    name: "Penjana Carta Pai",
+    slug: "pie-chart-maker",
+  },
+  {
     category: "image",
     name: "Penyunting Seni Piksel dan Animasi",
     slug: "pixel-art-editor",

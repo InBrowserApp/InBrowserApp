@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "diagram",
+    name: "원그래프 만들기",
+    slug: "pie-chart-maker",
+  },
+  {
     category: "image",
     name: "픽셀 아트 및 애니메이션 편집기",
     slug: "pixel-art-editor",

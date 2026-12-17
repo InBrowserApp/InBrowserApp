@@ -1,0 +1,19 @@
+{
+  "title": "Tytuł wykresu (opcjonalnie)",
+  "data": "Kategorie i wartości",
+  "hint": "Jedna kategoria w każdym wierszu. Oddziel nazwę od wartości dwukropkiem lub tabulatorem.",
+  "sampleTitle": "Jak dojeżdżamy do pracy",
+  "sample": "Pociąg: 18\nSamochód: 12\nRower: 6\nPieszo: 4",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "pie": "Wykres kołowy",
+  "donut": "Wykres pierścieniowy",
+  "total": "Razem",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "empty": "Wpisz kategorię i wartość, aby utworzyć wykres.",
+  "invalid": "Sprawdź wiersz {line}. Podaj nazwę i liczbę nieujemną z maksymalnie 12 cyframi przed przecinkiem i 4 po nim. Pomiń separatory tysięcy.",
+  "limit": "Użyj maksymalnie 10 kategorii, 30 znaków w nazwie kategorii i 45 znaków w tytule.",
+  "zero": "Wpisz co najmniej jedną wartość większą od zera.",
+  "failed": "Nie udało się utworzyć pliku PNG. Spróbuj pobrać plik SVG."
+}

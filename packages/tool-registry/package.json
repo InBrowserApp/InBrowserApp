@@ -667,6 +667,7 @@
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
+    "@tool/pie-chart-maker": "workspace:*",
     "@tool/pixel-art-editor": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",
     "@tool/playback-speed-calculator": "workspace:*",

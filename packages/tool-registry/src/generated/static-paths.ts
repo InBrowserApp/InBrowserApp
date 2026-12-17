@@ -60722,6 +60722,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pie-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "pie-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "pixel-art-editor",
     language: "ar",
   },
