@@ -4773,6 +4773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whirlpool-hash-text-or-file",
   },
   {
+    category: "science",
+    name: "风寒指数计算器",
+    slug: "wind-chill-calculator",
+  },
+  {
     category: "geo",
     name: "WKT ↔ GeoJSON 转换器",
     slug: "wkt-geojson-converter",

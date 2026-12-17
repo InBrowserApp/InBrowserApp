@@ -1,0 +1,18 @@
+{
+  "readings": "Điều kiện thời tiết",
+  "air": "Nhiệt độ không khí",
+  "speed": "Tốc độ gió",
+  "unit": "Đơn vị nhiệt độ",
+  "windUnit": "Đơn vị tốc độ gió",
+  "result": "Độ lạnh do gió",
+  "spread": "Thấp hơn nhiệt độ không khí",
+  "note": "Gió làm da tiếp xúc với không khí mất nhiệt nhanh hơn. Nhiệt độ không khí vẫn không đổi.",
+  "empty": "Nhập nhiệt độ không khí và tốc độ gió.",
+  "temperatureError": "Nhập nhiệt độ từ −40 đến 10 °C (−40 đến 50 °F).",
+  "speedError": "Nhập tốc độ gió tương đương 5–100 km/h.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

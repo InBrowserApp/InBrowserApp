@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator temperatury odczuwalnej przez wiatr",
+  "description": "Oszacuj odczuwalny chłód na podstawie temperatury powietrza i prędkości wiatru. Oblicz temperaturę w °C lub °F, używając km/h, mph, m/s lub węzłów."
+}

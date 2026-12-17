@@ -217,6 +217,7 @@ export {
   Volleyball,
   Volume2,
   VolumeX,
+  Wind,
   Wrench,
   Workflow,
   Upload,

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de sensação térmica pelo vento",
+  "description": "Estime a sensação de frio a partir da temperatura do ar e da velocidade do vento, em °C ou °F e em km/h, mph, m/s ou nós."
+}

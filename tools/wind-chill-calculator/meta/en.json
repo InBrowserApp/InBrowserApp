@@ -1,0 +1,4 @@
+{
+  "name": "Wind Chill Calculator",
+  "description": "Estimate how cold it feels from air temperature and wind speed. Calculate wind chill in °C or °F using km/h, mph, m/s or knots."
+}

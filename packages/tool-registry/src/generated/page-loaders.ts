@@ -1181,6 +1181,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),
+  "wind-chill-calculator": () => import("@tool/wind-chill-calculator/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
   "word-cloud-generator": () => import("@tool/word-cloud-generator/page"),
   "word-document-cleaner": () => import("@tool/word-document-cleaner/page"),

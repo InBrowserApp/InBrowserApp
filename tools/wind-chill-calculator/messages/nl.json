@@ -1,0 +1,18 @@
+{
+  "readings": "Weersomstandigheden",
+  "air": "Luchttemperatuur",
+  "speed": "Windsnelheid",
+  "unit": "Temperatuureenheid",
+  "windUnit": "Eenheid windsnelheid",
+  "result": "Gevoelstemperatuur door wind",
+  "spread": "Kouder dan de lucht met",
+  "note": "Wind versnelt het warmteverlies van onbedekte huid. De luchttemperatuur blijft gelijk.",
+  "empty": "Vul de luchttemperatuur en windsnelheid in.",
+  "temperatureError": "Vul een temperatuur van −40 tot 10 °C (−40 tot 50 °F) in.",
+  "speedError": "Vul een windsnelheid in die overeenkomt met 5–100 km/u.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
