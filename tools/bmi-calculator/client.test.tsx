@@ -113,3 +113,20 @@ test("preserves measurements while switching units, clears invalid readings and 
   edit(fields()[2]!, "180")
   screen.getByText("24.41")
 })
+
+test("imperial displays can be entered again at both metric limits", () => {
+  for (const [height, weight] of [
+    ["50", "10"],
+    ["300", "700"],
+  ] as const) {
+    const base = calculate({ ...blank, height, weight }, "en")
+    const imperial = {
+      ...blank,
+      ...base.showHeight("ft"),
+      heightUnit: "ft",
+      weight: base.showWeight("lb"),
+      weightUnit: "lb",
+    } as const
+    expect(calculate(imperial, "en").errors).toEqual({})
+  }
+})

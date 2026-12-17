@@ -1,12 +1,12 @@
 ## Cách tính BMI
 
-Lấy cân nặng tính bằng kilôgam chia cho bình phương chiều cao tính bằng mét. Ví dụ, với chiều cao 170 cm và cân nặng 65 kg, phép tính là `65 ÷ (1.70 × 1.70) ≈ 22.49 kg/m²`.
+Lấy cân nặng tính bằng kilôgam chia cho bình phương chiều cao tính bằng mét. Ví dụ, với chiều cao 170 cm và cân nặng 65 kg, phép tính là `65 ÷ (1,70 × 1,70) ≈ 22,49 kg/m²`.
 
-Chọn đơn vị cho từng số đo. Bạn có thể kết hợp feet và inch với kilôgam, hoặc centimet với pound. Nhập số feet nguyên và số inch còn lại riêng biệt. Ví dụ, 5 feet 8 inch tổng cộng là 68 inch. Máy tính dùng 1 inch bằng 2.54 cm và 1 pound bằng 0.45359237 kg.
+Chọn đơn vị cho từng số đo. Bạn có thể kết hợp feet và inch với kilôgam, hoặc centimet với pound. Nhập số feet nguyên và số inch còn lại riêng biệt. Ví dụ, 5 feet 8 inch tổng cộng là 68 inch. Máy tính dùng 1 inch bằng 2,54 cm và 1 pound bằng 0,45359237 kg.
 
 ## Đọc các khoảng BMI cho người lớn
 
-Máy tính này dùng bốn [nhóm BMI chính của CDC cho người lớn](https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html) từ 20 tuổi. BMI dưới 18.5 thuộc nhóm thiếu cân. Nhóm cân nặng khỏe mạnh bắt đầu từ 18.5, thừa cân từ 25 và béo phì từ 30. Việc so sánh dùng BMI chưa làm tròn. Thay đổi nhỏ gần ngưỡng có thể đổi nhóm mà không có thay đổi đáng kể về sức khỏe.
+Máy tính này dùng bốn [nhóm BMI chính của CDC cho người lớn](https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html) từ 20 tuổi. BMI dưới 18,5 thuộc nhóm thiếu cân. Nhóm cân nặng khỏe mạnh bắt đầu từ 18,5, thừa cân từ 25 và béo phì từ 30. Việc so sánh dùng BMI chưa làm tròn. Thay đổi nhỏ gần ngưỡng có thể đổi nhóm mà không có thay đổi đáng kể về sức khỏe.
 
 ## BMI không cho biết điều gì
 
