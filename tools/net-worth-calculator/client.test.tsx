@@ -47,6 +47,8 @@ it("copies only totals, clears and hides stale results on error", async () => {
   expect(button(m.copy).hasAttribute("disabled")).toBe(true)
   fireEvent.click(button(m.example))
   expect(document.activeElement).toBe(cash)
+  await waitFor(() => expect((cash as HTMLInputElement).selectionEnd).toBe(4))
+  expect((cash as HTMLInputElement).selectionStart).toBe(0)
   screen.getByText("88,000.00")
   fireEvent.click(button(m.copy))
   await waitFor(() =>

@@ -42,6 +42,7 @@ export default function NetWorthCalculator({
           onClick={() => {
             set(empty ? example : {})
             first.current?.focus()
+            if (empty) requestAnimationFrame(() => first.current?.select())
           }}
         >
           {empty ? <BookOpen /> : <Eraser />}
