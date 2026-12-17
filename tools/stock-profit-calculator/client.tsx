@@ -24,15 +24,16 @@ export default function StockProfitCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const next = useRef(2)
+  const next = useRef(sample.length)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [rows, setRows] = useState(sample)
   const [sale, setSale] = useState(sampleSale)
   const empty =
-    rows.every((row) => fields.every((k) => !row[k])) &&
-    !sale.sell &&
-    !sale.sellFee
+    rows.every((row) => fields.every((k) => !row[k].trim())) &&
+    !sale.sell.trim() &&
+    !sale.sellFee.trim()
+  const primary = sale.sell.trim() ? "profit" : "average"
   const { invalid, missing, result } = calculate(rows, sale, lang)
   const keys = outputs.filter((k) => result[k])
   const copy = keys.map((k) => m[k] + " " + result[k]).join("\n")
@@ -68,12 +69,7 @@ export default function StockProfitCalculator({
             className="h-auto min-h-10 max-w-full whitespace-normal"
             onClick={() => {
               setRows(
-                empty
-                  ? sample
-                  : [
-                      { id: 0, ...blank },
-                      { id: 1, ...blank },
-                    ]
+                empty ? sample : sample.map(({ id }) => ({ id, ...blank }))
               )
               setSale(empty ? sampleSale : { sell: "", sellFee: "" })
               focus(0)
@@ -174,9 +170,7 @@ export default function StockProfitCalculator({
       </fieldset>
       <section className="grid min-w-0 gap-2 rounded-xl border bg-card p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-semibold">
-            {result.profit ? m.profit : m.average}
-          </h2>
+          <h2 className="font-semibold">{m[primary]}</h2>
           <ToolCopyButton
             key={copy}
             value={copy}
@@ -192,7 +186,7 @@ export default function StockProfitCalculator({
             dir="ltr"
             className="justify-self-start text-3xl font-semibold tabular-nums"
           >
-            {result.profit ?? result.average ?? "—"}
+            {result[primary] ?? "—"}
           </bdi>
           {!result.profit && !invalid.size && !missing.size && (
             <p className="text-sm text-muted-foreground">
@@ -201,7 +195,7 @@ export default function StockProfitCalculator({
           )}
           <dl className="divide-y">
             {keys
-              .filter((k) => k !== (result.profit ? "profit" : "average"))
+              .filter((k) => k !== primary)
               .map((k) => (
                 <div
                   key={k}

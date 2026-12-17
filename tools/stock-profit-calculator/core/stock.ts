@@ -51,22 +51,23 @@ export function calculate(rows: Purchase[], sale: Sale, lang: string) {
   if (sellFee === null) invalid.add("sellFee")
   const result: Partial<Record<(typeof outputs)[number], string>> = {}
   if (!invalid.size && !missing.size && total.gt(0)) {
-    function format(n: Decimal, min = 2, max = 12) {
+    function format(n: Decimal, options: Intl.NumberFormatOptions = {}) {
       return new Intl.NumberFormat(lang, {
-        minimumFractionDigits: min,
-        maximumFractionDigits: max,
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 12,
+        ...options,
       }).format(n.toFixed() as `${number}`)
     }
-    result.total = format(total, 0, 6)
+    const quote = { useGrouping: false, maximumFractionDigits: 6 }
+    result.total = format(total, { minimumFractionDigits: 0 })
     result.cost = format(cost)
-    result.average = format(cost.div(total), 2, 6)
+    result.average = format(cost.div(total), quote)
     result.even = format(
       cost
         .add(sellFee ?? 0)
         .div(total)
         .toDecimalPlaces(6, D.ROUND_CEIL),
-      2,
-      6
+      quote
     )
     if (sell) {
       const net = total.mul(sell).minus(sellFee ?? 0)

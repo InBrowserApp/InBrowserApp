@@ -99,6 +99,17 @@ test("adds, edits and removes purchases and separates a blank sale from zero", (
   click("Remove purchase 2")
   click(m.clear)
   expect(screen.getByText(m.empty)).toBeTruthy()
+  fill("Purchase 1 · Shares", "   ")
   click(m.example)
   expect(screen.getByText("8.62%")).toBeTruthy()
+})
+
+test("the displayed break-even quote can be used as the sale price", () => {
+  for (const lang of ["en", "de"]) {
+    const purchases = [{ ...row, price: "1234" }]
+    const sell = calculate(purchases, sale, lang).result.even!
+    expect(calculate(purchases, { ...sale, sell }, lang).result.profit).toBe(
+      lang === "en" ? "0.000002" : "0,000002"
+    )
+  }
 })
