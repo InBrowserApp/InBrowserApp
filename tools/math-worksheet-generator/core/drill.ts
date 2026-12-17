@@ -6,6 +6,8 @@ export const symbols = {
 } as const
 export type Operation = keyof typeof symbols
 export const operations = Object.keys(symbols) as Operation[]
+// Each count must split evenly across one to four operations and fit the smallest pool.
+export const counts = [12, 24, 36]
 export type Settings = {
   selected: Operation[]
   limit: number

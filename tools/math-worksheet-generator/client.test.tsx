@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Generator from "./client"
-import { generate, initial, operations } from "./core/drill"
+import { counts, generate, initial, operations } from "./core/drill"
 import m from "./messages/en.json"
 
 afterEach(() => {
@@ -12,7 +12,7 @@ afterEach(() => {
 test("balances all operation combinations without repeating an equation", () => {
   for (let mask = 1; mask < 16; mask++) {
     const selected = operations.filter((_, i) => mask & (1 << i))
-    for (const count of [12, 24, 36]) {
+    for (const count of counts) {
       const items = generate({ ...initial, selected, count, limit: 10 })
       expect(new Set(items.map(({ a, b, op }) => [a, b, op].join())).size).toBe(
         count

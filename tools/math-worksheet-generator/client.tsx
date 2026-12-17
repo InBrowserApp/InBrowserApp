@@ -3,6 +3,7 @@ import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Printer, Shuffle } from "@workspace/ui/icons"
 import {
+  counts,
   generate,
   initial,
   operations,
@@ -131,7 +132,7 @@ export default function MathWorksheetGenerator({
             [10, 12, 20],
             !selected.includes("multiply") && !selected.includes("divide")
           )}
-          {select("count", [12, 24, 36])}
+          {select("count", counts)}
           <label className="grid min-w-0 gap-1.5 text-sm font-medium">
             {m.paper}
             <select

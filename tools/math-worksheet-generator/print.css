@@ -80,9 +80,6 @@
   .drill-print[data-size="Letter"] {
     page: drill-letter;
   }
-  .drill-sheet {
-    break-inside: avoid;
-  }
   .drill-sheet + .drill-sheet {
     break-before: page;
   }
@@ -92,6 +89,7 @@
     margin-bottom: 4mm;
   }
   .drill-sheet {
+    break-inside: avoid;
     background: white;
     border: 0;
     padding: 0;
