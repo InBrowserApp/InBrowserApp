@@ -16,6 +16,7 @@ test("starts with an accessible 12 by 12 chart and a single tab stop", () => {
   expect(container.querySelectorAll('td button[tabindex="0"]')).toHaveLength(1)
   const cell = screen.getByRole("button", { name: "7 × 8 = 56" })
   cell.focus()
+  fireEvent.click(cell)
   function move(key: string, expected: string) {
     fireEvent.keyDown(document.activeElement!, { key })
     expect(document.activeElement?.getAttribute("aria-label")).toBe(expected)

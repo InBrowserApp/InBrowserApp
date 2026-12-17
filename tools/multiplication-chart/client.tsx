@@ -73,7 +73,7 @@ export default function MultiplicationChart({
           <tr>
             <th scope="col">×</th>
             {factors.map((c) => (
-              <th scope="col" key={c} data-active={c === col}>
+              <th scope="col" key={c} data-active={!print && c === col}>
                 {c}
               </th>
             ))}
@@ -82,13 +82,16 @@ export default function MultiplicationChart({
         <tbody>
           {factors.map((r) => (
             <tr key={r}>
-              <th scope="row" data-active={r === row}>
+              <th scope="row" data-active={!print && r === row}>
                 {r}
               </th>
               {factors.map((c) => {
                 const active = r === row && c === col
+                function choose() {
+                  if (!active) select([r, c])
+                }
                 return (
-                  <td key={c} data-guide={r === row || c === col}>
+                  <td key={c} data-guide={!print && (r === row || c === col)}>
                     {print ? (
                       blank ? null : (
                         r * c
@@ -100,8 +103,8 @@ export default function MultiplicationChart({
                         aria-pressed={active}
                         tabIndex={active ? 0 : -1}
                         onKeyDown={move}
-                        onFocus={() => select([r, c])}
-                        onClick={() => select([r, c])}
+                        onFocus={choose}
+                        onClick={choose}
                       >
                         {r * c}
                       </button>
