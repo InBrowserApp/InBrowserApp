@@ -762,6 +762,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "online-signature-maker": () => import("@tool/online-signature-maker/page"),
   "online-teleprompter": () => import("@tool/online-teleprompter/page"),
   "online-to-do-list": () => import("@tool/online-to-do-list/page"),
+  "online-whiteboard": () => import("@tool/online-whiteboard/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>

@@ -82027,6 +82027,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "online-whiteboard",
+    category: "diagram",
+    secondaryCategories: ["image"],
+    icon: "presentation",
+    tags: [
+      "online whiteboard",
+      "drawing board",
+      "online drawing pad",
+      "virtual whiteboard",
+      "sketch pad",
+      "freehand drawing",
+      "digital whiteboard",
+      "classroom",
+    ],
+    locales: {
+      ar: {
+        name: "سبورة بيضاء على الإنترنت",
+        description:
+          "ارسم على سبورة فارغة بالقلم والممحاة والأشكال. استخدم الفأرة أو اللمس أو القلم الرقمي، واعرض السبورة بملء الشاشة ونزّل رسمك بصيغة PNG دون تسجيل الدخول.",
+      },
+      de: {
+        name: "Online-Whiteboard",
+        description:
+          "Zeichne mit Maus, Finger oder Stift auf einem leeren Whiteboard. Nutze Formen, Radierer und Vollbildmodus und lade deine Skizze ohne Anmeldung als PNG herunter.",
+      },
+      en: {
+        name: "Online Whiteboard",
+        description:
+          "Draw on a blank whiteboard with a pen, eraser and shapes. Sketch with a mouse, touch or stylus, go full screen and download a PNG without signing in.",
+      },
+      es: {
+        name: "Pizarra online",
+        description:
+          "Dibuja con el ratón, el dedo o un lápiz digital. Usa el rotulador, la goma y las formas, activa la pantalla completa y descarga un PNG sin registrarte.",
+      },
+      fr: {
+        name: "Tableau blanc en ligne",
+        description:
+          "Dessinez à la souris, au doigt ou au stylet avec le feutre, la gomme et les formes. Passez en plein écran et téléchargez votre dessin en PNG sans inscription.",
+      },
+      he: {
+        name: "לוח לבן אונליין",
+        description:
+          "ציירו על לוח ריק בעזרת עט, מחק וצורות. השתמשו בעכבר, במגע או בעט דיגיטלי, עברו למסך מלא והורידו את הציור כקובץ PNG ללא התחברות.",
+      },
+      hi: {
+        name: "ऑनलाइन व्हाइटबोर्ड",
+        description:
+          "खाली व्हाइटबोर्ड पर पेन, रबर और आकृतियों से ड्रॉ करें। माउस, उँगली या स्टाइलस से स्केच बनाएँ, फ़ुल स्क्रीन में काम करें और बिना साइन इन किए PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Papan Tulis Online",
+        description:
+          "Gambar di papan tulis kosong dengan pena, penghapus, dan bentuk. Buat sketsa dengan mouse, sentuhan, atau stylus, gunakan layar penuh, lalu unduh PNG tanpa login.",
+      },
+      it: {
+        name: "Lavagna online",
+        description:
+          "Disegna con il mouse, il dito o una penna digitale. Usa penna, gomma e forme, passa a schermo intero e scarica il disegno in PNG senza registrarti.",
+      },
+      ja: {
+        name: "オンラインホワイトボード",
+        description:
+          "マウス、指、タッチペンで白いボードに自由に書き込めます。ペン、消しゴム、図形を使って全画面で描き、ログインせずに PNG 画像をダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 화이트보드",
+        description:
+          "마우스, 손가락, 스타일러스 펜으로 빈 화이트보드에 글씨를 쓰거나 그림을 그리세요. 펜과 지우개, 도형을 사용할 수 있으며 전체 화면으로 그린 뒤 로그인 없이 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Putih Dalam Talian",
+        description:
+          "Lukis pada papan putih kosong dengan pen, pemadam dan bentuk. Buat lakaran dengan tetikus, sentuhan atau stilus, gunakan skrin penuh dan muat turun PNG tanpa log masuk.",
+      },
+      nl: {
+        name: "Online whiteboard",
+        description:
+          "Teken met muis, vinger of stylus op een leeg whiteboard. Gebruik de pen, gum en vormen, werk op volledig scherm en download je schets als PNG zonder account.",
+      },
+      no: {
+        name: "Digital tavle på nett",
+        description:
+          "Tegn på en tom tavle med mus, finger eller digital penn. Bruk penn, viskelær og figurer, gå til fullskjerm og last ned en PNG uten å logge inn.",
+      },
+      pl: {
+        name: "Tablica online",
+        description:
+          "Rysuj myszą, palcem lub rysikiem na pustej tablicy. Używaj pisaka, gumki i kształtów, włącz pełny ekran i pobierz szkic jako PNG bez logowania.",
+      },
+      pt: {
+        name: "Lousa online",
+        description:
+          "Desenhe com o mouse, o dedo ou uma caneta digital. Use caneta, borracha e formas, ative a tela cheia e baixe o desenho em PNG sem fazer cadastro.",
+      },
+      ru: {
+        name: "Онлайн-доска для рисования",
+        description:
+          "Рисуйте мышью, пальцем или стилусом на чистой доске. Используйте перо, ластик и фигуры, разверните доску на весь экран и скачайте PNG без регистрации.",
+      },
+      sv: {
+        name: "Whiteboard online",
+        description:
+          "Rita på en tom whiteboard med mus, finger eller ritpenna. Använd penna, radergummi och former, växla till helskärm och ladda ned en PNG utan att logga in.",
+      },
+      th: {
+        name: "ไวท์บอร์ดออนไลน์",
+        description:
+          "เขียนและวาดบนไวท์บอร์ดด้วยเมาส์ นิ้ว หรือปากกาสไตลัส ใช้ปากกา ยางลบ และรูปทรงต่าง ๆ วาดแบบเต็มหน้าจอแล้วดาวน์โหลดเป็น PNG ได้โดยไม่ต้องเข้าสู่ระบบ",
+      },
+      tr: {
+        name: "Çevrimiçi Beyaz Tahta",
+        description:
+          "Fare, parmak veya dijital kalemle çizim yapın. Kalem, silgi ve şekilleri kullanın, tam ekrana geçin ve üye olmadan çiziminizi PNG olarak indirin.",
+      },
+      vi: {
+        name: "Bảng trắng trực tuyến",
+        description:
+          "Viết và vẽ trên bảng trắng bằng chuột, ngón tay hoặc bút cảm ứng. Dùng bút, tẩy và các hình có sẵn, mở toàn màn hình rồi tải ảnh PNG xuống mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "在线白板",
+        description:
+          "用鼠标、手指或触控笔在空白白板上写字和画图。使用画笔、橡皮擦和形状工具绘制草图，支持全屏显示，无需登录即可下载 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "線上白板",
+        description:
+          "用滑鼠、手指或觸控筆在空白白板上書寫和繪圖。使用畫筆、橡皮擦和圖形工具繪製草圖，支援全螢幕顯示，免登入即可下載 PNG 圖片。",
+      },
+    },
+    relatedTools: [
+      "image-annotator",
+      "online-notepad",
+      "graph-paper-generator",
+      "pixel-art-editor",
+    ],
+  },
+  {
     slug: "op-amp-gain-calculator",
     category: "developer",
     secondaryCategories: ["science"],
@@ -209029,6 +209168,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pomodoro-timer",
       "markdown-previewer",
       "printable-monthly-calendar",
+    ],
+  },
+  "online-whiteboard": {
+    slug: "online-whiteboard",
+    category: "diagram",
+    secondaryCategories: ["image"],
+    icon: "presentation",
+    tags: [
+      "online whiteboard",
+      "drawing board",
+      "online drawing pad",
+      "virtual whiteboard",
+      "sketch pad",
+      "freehand drawing",
+      "digital whiteboard",
+      "classroom",
+    ],
+    locales: {
+      ar: {
+        name: "سبورة بيضاء على الإنترنت",
+        description:
+          "ارسم على سبورة فارغة بالقلم والممحاة والأشكال. استخدم الفأرة أو اللمس أو القلم الرقمي، واعرض السبورة بملء الشاشة ونزّل رسمك بصيغة PNG دون تسجيل الدخول.",
+      },
+      de: {
+        name: "Online-Whiteboard",
+        description:
+          "Zeichne mit Maus, Finger oder Stift auf einem leeren Whiteboard. Nutze Formen, Radierer und Vollbildmodus und lade deine Skizze ohne Anmeldung als PNG herunter.",
+      },
+      en: {
+        name: "Online Whiteboard",
+        description:
+          "Draw on a blank whiteboard with a pen, eraser and shapes. Sketch with a mouse, touch or stylus, go full screen and download a PNG without signing in.",
+      },
+      es: {
+        name: "Pizarra online",
+        description:
+          "Dibuja con el ratón, el dedo o un lápiz digital. Usa el rotulador, la goma y las formas, activa la pantalla completa y descarga un PNG sin registrarte.",
+      },
+      fr: {
+        name: "Tableau blanc en ligne",
+        description:
+          "Dessinez à la souris, au doigt ou au stylet avec le feutre, la gomme et les formes. Passez en plein écran et téléchargez votre dessin en PNG sans inscription.",
+      },
+      he: {
+        name: "לוח לבן אונליין",
+        description:
+          "ציירו על לוח ריק בעזרת עט, מחק וצורות. השתמשו בעכבר, במגע או בעט דיגיטלי, עברו למסך מלא והורידו את הציור כקובץ PNG ללא התחברות.",
+      },
+      hi: {
+        name: "ऑनलाइन व्हाइटबोर्ड",
+        description:
+          "खाली व्हाइटबोर्ड पर पेन, रबर और आकृतियों से ड्रॉ करें। माउस, उँगली या स्टाइलस से स्केच बनाएँ, फ़ुल स्क्रीन में काम करें और बिना साइन इन किए PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Papan Tulis Online",
+        description:
+          "Gambar di papan tulis kosong dengan pena, penghapus, dan bentuk. Buat sketsa dengan mouse, sentuhan, atau stylus, gunakan layar penuh, lalu unduh PNG tanpa login.",
+      },
+      it: {
+        name: "Lavagna online",
+        description:
+          "Disegna con il mouse, il dito o una penna digitale. Usa penna, gomma e forme, passa a schermo intero e scarica il disegno in PNG senza registrarti.",
+      },
+      ja: {
+        name: "オンラインホワイトボード",
+        description:
+          "マウス、指、タッチペンで白いボードに自由に書き込めます。ペン、消しゴム、図形を使って全画面で描き、ログインせずに PNG 画像をダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 화이트보드",
+        description:
+          "마우스, 손가락, 스타일러스 펜으로 빈 화이트보드에 글씨를 쓰거나 그림을 그리세요. 펜과 지우개, 도형을 사용할 수 있으며 전체 화면으로 그린 뒤 로그인 없이 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Putih Dalam Talian",
+        description:
+          "Lukis pada papan putih kosong dengan pen, pemadam dan bentuk. Buat lakaran dengan tetikus, sentuhan atau stilus, gunakan skrin penuh dan muat turun PNG tanpa log masuk.",
+      },
+      nl: {
+        name: "Online whiteboard",
+        description:
+          "Teken met muis, vinger of stylus op een leeg whiteboard. Gebruik de pen, gum en vormen, werk op volledig scherm en download je schets als PNG zonder account.",
+      },
+      no: {
+        name: "Digital tavle på nett",
+        description:
+          "Tegn på en tom tavle med mus, finger eller digital penn. Bruk penn, viskelær og figurer, gå til fullskjerm og last ned en PNG uten å logge inn.",
+      },
+      pl: {
+        name: "Tablica online",
+        description:
+          "Rysuj myszą, palcem lub rysikiem na pustej tablicy. Używaj pisaka, gumki i kształtów, włącz pełny ekran i pobierz szkic jako PNG bez logowania.",
+      },
+      pt: {
+        name: "Lousa online",
+        description:
+          "Desenhe com o mouse, o dedo ou uma caneta digital. Use caneta, borracha e formas, ative a tela cheia e baixe o desenho em PNG sem fazer cadastro.",
+      },
+      ru: {
+        name: "Онлайн-доска для рисования",
+        description:
+          "Рисуйте мышью, пальцем или стилусом на чистой доске. Используйте перо, ластик и фигуры, разверните доску на весь экран и скачайте PNG без регистрации.",
+      },
+      sv: {
+        name: "Whiteboard online",
+        description:
+          "Rita på en tom whiteboard med mus, finger eller ritpenna. Använd penna, radergummi och former, växla till helskärm och ladda ned en PNG utan att logga in.",
+      },
+      th: {
+        name: "ไวท์บอร์ดออนไลน์",
+        description:
+          "เขียนและวาดบนไวท์บอร์ดด้วยเมาส์ นิ้ว หรือปากกาสไตลัส ใช้ปากกา ยางลบ และรูปทรงต่าง ๆ วาดแบบเต็มหน้าจอแล้วดาวน์โหลดเป็น PNG ได้โดยไม่ต้องเข้าสู่ระบบ",
+      },
+      tr: {
+        name: "Çevrimiçi Beyaz Tahta",
+        description:
+          "Fare, parmak veya dijital kalemle çizim yapın. Kalem, silgi ve şekilleri kullanın, tam ekrana geçin ve üye olmadan çiziminizi PNG olarak indirin.",
+      },
+      vi: {
+        name: "Bảng trắng trực tuyến",
+        description:
+          "Viết và vẽ trên bảng trắng bằng chuột, ngón tay hoặc bút cảm ứng. Dùng bút, tẩy và các hình có sẵn, mở toàn màn hình rồi tải ảnh PNG xuống mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "在线白板",
+        description:
+          "用鼠标、手指或触控笔在空白白板上写字和画图。使用画笔、橡皮擦和形状工具绘制草图，支持全屏显示，无需登录即可下载 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "線上白板",
+        description:
+          "用滑鼠、手指或觸控筆在空白白板上書寫和繪圖。使用畫筆、橡皮擦和圖形工具繪製草圖，支援全螢幕顯示，免登入即可下載 PNG 圖片。",
+      },
+    },
+    relatedTools: [
+      "image-annotator",
+      "online-notepad",
+      "graph-paper-generator",
+      "pixel-art-editor",
     ],
   },
   "op-amp-gain-calculator": {

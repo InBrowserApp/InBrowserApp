@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Papan Putih Dalam Talian",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Kalkulator Gandaan Penguat Kendalian",
     slug: "op-amp-gain-calculator",

@@ -57042,6 +57042,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-whiteboard",
+    language: "ar",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "de",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "en",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "es",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "fr",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "he",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "hi",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "id",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "it",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "ja",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "ko",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "ms",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "nl",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "no",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "pl",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "pt",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "ru",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "sv",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "th",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "tr",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "vi",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-whiteboard",
+    language: "zh-TW",
+  },
+  {
     slug: "op-amp-gain-calculator",
     language: "ar",
   },

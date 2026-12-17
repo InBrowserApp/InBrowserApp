@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Whiteboard online",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Beräkna förstärkning för operationsförstärkare",
     slug: "op-amp-gain-calculator",

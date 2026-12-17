@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Çevrimiçi Beyaz Tahta",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
     slug: "op-amp-gain-calculator",

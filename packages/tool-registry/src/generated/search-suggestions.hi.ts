@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "ऑनलाइन व्हाइटबोर्ड",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "ऑप-एम्प गेन कैलकुलेटर",
     slug: "op-amp-gain-calculator",

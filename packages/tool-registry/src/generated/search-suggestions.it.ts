@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Lavagna online",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Calcolatore di guadagno per amplificatori operazionali",
     slug: "op-amp-gain-calculator",

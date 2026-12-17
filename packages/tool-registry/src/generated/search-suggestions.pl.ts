@@ -3103,6 +3103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-to-do-list",
   },
   {
+    category: "diagram",
+    name: "Tablica online",
+    slug: "online-whiteboard",
+  },
+  {
     category: "developer",
     name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
     slug: "op-amp-gain-calculator",
