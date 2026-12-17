@@ -38,12 +38,23 @@ test("evaluates a bounded decimal grammar with powers before unary signs", () =>
     "1"
   )
 })
+test("keeps guard digits for exact special angles and tiny nonzero results", () => {
+  for (const expr of ["sqrt(cos(60)-0.5)", "sqrt(2)^2-2", "1/3*3-1"])
+    expect(calculate(expr, true).display).toBe("0")
+  expect(calculate("1/(cos(60)-0.5)", true).error).toBe("zero")
+  expect(calculate("asin(1)!", true).display).toBe("1.48571596448176e+138")
+  expect(calculate("cos(pi/3)-0.5", false).display).toBe("0")
+  expect(calculate("asin(1)-pi/2", false).display).toBe("0")
+  expect(calculate("sin(1e-45)", false).display).toBe("1e-45")
+})
+
 test("rejects undefined, incomplete and excessive expressions", () => {
   const errors = {
     syntax: [
       "",
       "2(5)",
       "sin 2",
+      ".",
       "(3",
       "sin()",
       "3+",
@@ -99,6 +110,9 @@ test("edits selected text, chains keypad results, handles errors and changes ang
   press("4")
   type("Enter")
   expect(result()).toBe("5")
+  type(",")
+  expect(input.value).toBe(",")
+  type("Escape")
   press("2", m.square, m.equals)
   expect(result()).toBe("4")
   press(m.clear, m.sqrt, "9", ")", m.equals)
@@ -108,6 +122,9 @@ test("edits selected text, chains keypad results, handles errors and changes ang
   expect(screen.getByRole("alert").textContent).toBe(m.syntax)
   type("Escape")
   press("1", ".", "5")
+  input.setSelectionRange(1, 2)
+  press("2")
+  expect(input.value).toBe("125")
   input.setSelectionRange(1, 3)
   press(m.back)
   expect(input.value).toBe("1")

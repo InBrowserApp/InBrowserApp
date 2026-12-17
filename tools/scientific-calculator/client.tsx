@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import type { Decimal } from "decimal.js"
-import { calculate } from "./core/calculate"
+import { calculate, normalize } from "./core/calculate"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -86,16 +86,16 @@ export default function ScientificCalculator({
   }
   function press(key: string) {
     if (key === "=") return solve()
+    if (key === "AC") {
+      edit("")
+      return
+    }
     const field = input.current!
     let start = field.selectionStart!
     const end = field.selectionEnd!
     let insert =
       inserts[key] ??
       (key === "." ? point : /^[a-z]{2,}$/.test(key) ? key + "(" : key)
-    if (key === "AC") {
-      edit("")
-      return
-    }
     if (key === "⌫") {
       if (start === end) start = Math.max(0, start - 1)
       insert = ""
@@ -106,9 +106,11 @@ export default function ScientificCalculator({
       )
         insert = "Ans" + insert
     }
-    field.setRangeText(insert, start, end, "end")
+    const caret = start + insert.length
+    field.value = text.slice(0, start) + insert + text.slice(end)
+    field.setSelectionRange(caret, caret)
     edit(field.value)
-    field.scrollLeft = field.scrollWidth
+    if (caret === field.value.length) field.scrollLeft = field.scrollWidth
   }
   return (
     <fieldset
@@ -170,7 +172,7 @@ export default function ScientificCalculator({
               !e.ctrlKey &&
               !e.metaKey &&
               !e.altKey &&
-              /^[0-9+*/^!.-]$/.test(e.key)
+              /^[0-9+*/^!.-]$/.test(normalize(e.key))
             ) {
               e.preventDefault()
               press(e.key)

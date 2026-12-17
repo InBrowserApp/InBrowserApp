@@ -1,6 +1,6 @@
 import { Decimal } from "decimal.js"
 
-const D = Decimal.clone({ precision: 50 })
+const D = Decimal.clone({ precision: 70 })
 const pi = D.acos(-1)
 const quarter = pi.div(2)
 const e = D.exp(1)
@@ -28,6 +28,13 @@ function factorial(n: Decimal) {
   return result
 }
 
+// Allow guard digits for angle conversion and transcendental operations.
+// Only shorten a result if rounding reveals a simple decimal, even at tiny scales.
+function clean(value: Decimal) {
+  const rounded = value.toSD(50)
+  return rounded.sd() <= 15 ? rounded : value
+}
+
 function apply(name: string, x: Decimal, degrees: boolean) {
   switch (name) {
     case "sqrt":
@@ -41,7 +48,7 @@ function apply(name: string, x: Decimal, degrees: boolean) {
     case "atan": {
       const angle =
         name === "asin" ? x.asin() : name === "acos" ? x.acos() : x.atan()
-      return degrees ? angle.times(180).div(pi) : angle
+      return degrees ? clean(angle.times(180).div(pi)) : angle
     }
     case "sin":
     case "cos":
@@ -51,27 +58,28 @@ function apply(name: string, x: Decimal, degrees: boolean) {
       // Account for rounding of expressions such as 3*pi/2.
       if (
         turn.isInt() ||
-        (!turn.round().isZero() && turn.minus(turn.round()).abs().lt("1e-36"))
+        (!turn.round().isZero() && turn.minus(turn.round()).abs().lt("1e-55"))
       ) {
         const i = (turn.round().mod(4).toNumber() + 4) % 4
         if (name === "tan" && i % 2) fail("domain")
         return new D(name === "cos" ? [1, 0, -1, 0][i]! : [0, 1, 0, -1][i]!)
       }
       const angle = degrees ? x.times(pi).div(180) : x
-      return name === "sin"
-        ? angle.sin()
-        : name === "cos"
-          ? angle.cos()
-          : angle.tan()
+      return clean(
+        name === "sin"
+          ? angle.sin()
+          : name === "cos"
+            ? angle.cos()
+            : angle.tan()
+      )
     }
     default:
       return fail("syntax")
   }
 }
 
-function parse(text: string, degrees: boolean, answer?: Decimal) {
-  if (text.length > 256) fail("limit")
-  const input = text
+export function normalize(text: string) {
+  return text
     .toLowerCase()
     .replaceAll("−", "-")
     .replaceAll("×", "*")
@@ -86,6 +94,11 @@ function parse(text: string, degrees: boolean, answer?: Decimal) {
         ) % 10
       )
     )
+}
+
+function parse(text: string, degrees: boolean, answer?: Decimal) {
+  if (text.length > 256) fail("limit")
+  const input = normalize(text)
   const tokens =
     input.match(/(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?|[a-z]+|\S/g) ?? []
   let pos = 0
@@ -107,7 +120,7 @@ function parse(text: string, degrees: boolean, answer?: Decimal) {
     if (token === "pi") return pi
     if (token === "e") return e
     if (token === "ans") return answer ?? fail("missing")
-    if (/^[.0-9]/.test(token)) {
+    if (/^\.?\d/.test(token)) {
       if (/e[+-]?\d{5}/.test(token)) fail("range")
       return check(new D(token))
     }
@@ -123,18 +136,18 @@ function parse(text: string, degrees: boolean, answer?: Decimal) {
       if (x.isZero() && y.lte(0)) fail("domain")
       const result = x.pow(y)
       if (!x.isZero() && result.isZero()) fail("range")
-      return check(result)
+      return clean(check(result))
     }
     return x
   }
   function product() {
     let x = power()
     while (true) {
-      if (eat("*")) x = check(x.mul(power()))
+      if (eat("*")) x = clean(check(x.mul(power())))
       else if (eat("/")) {
         const divisor = power()
         if (divisor.isZero()) fail("zero")
-        x = check(x.div(divisor))
+        x = clean(check(x.div(divisor)))
       } else return x
     }
   }
