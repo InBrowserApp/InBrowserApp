@@ -2678,6 +2678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meeting-time-planner",
   },
   {
+    category: "image",
+    name: "Công cụ tạo meme",
+    slug: "meme-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Gộp tệp CSV",
     slug: "merge-csv-files",
