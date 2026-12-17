@@ -7,7 +7,7 @@ import {
 } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
-import cities from "./city-names.json"
+import cities from "@workspace/ui/time-zone-cities"
 import m from "./messages/en.json"
 
 afterEach(() => {

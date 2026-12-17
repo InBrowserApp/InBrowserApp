@@ -1,0 +1,13 @@
+{
+  "local": "Giờ địa phương của bạn",
+  "zone": "Múi giờ",
+  "searchZone": "Tìm thành phố hoặc múi giờ",
+  "noZones": "Không tìm thấy múi giờ phù hợp",
+  "addZone": "Thêm đồng hồ",
+  "removeZone": "Bỏ {zone}",
+  "hours": "Định dạng 24 giờ",
+  "difference": "Chênh lệch so với giờ của bạn",
+  "same": "Cùng giờ",
+  "notSaved": "Không thể lưu thay đổi trong trình duyệt này. Bạn vẫn có thể dùng các đồng hồ trên trang.",
+  "empty": "Thêm thành phố hoặc múi giờ để so sánh với giờ địa phương của bạn."
+}

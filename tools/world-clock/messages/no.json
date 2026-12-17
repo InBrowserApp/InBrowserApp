@@ -1,0 +1,13 @@
+{
+  "local": "Lokal tid",
+  "zone": "Tidssone",
+  "searchZone": "Søk etter byer eller tidssoner",
+  "noZones": "Ingen tidssoner samsvarer med søket",
+  "addZone": "Legg til klokke",
+  "removeZone": "Fjern {zone}",
+  "hours": "24-timersformat",
+  "difference": "Tidsforskjell fra lokal tid",
+  "same": "Samme klokkeslett",
+  "notSaved": "Kunne ikke lagre endringene i denne nettleseren. Du kan fortsatt bruke klokkene her.",
+  "empty": "Legg til en by eller tidssone for å sammenligne med lokal tid."
+}

@@ -1,0 +1,13 @@
+{
+  "local": "Lokale tijd",
+  "zone": "Tijdzone",
+  "searchZone": "Zoek steden of tijdzones",
+  "noZones": "Geen passende tijdzones",
+  "addZone": "Klok toevoegen",
+  "removeZone": "{zone} verwijderen",
+  "hours": "24-uursnotatie",
+  "difference": "Tijdsverschil met je lokale tijd",
+  "same": "Dezelfde tijd",
+  "notSaved": "De wijzigingen konden niet worden opgeslagen in deze browser. Je kunt de klokken hier wel blijven gebruiken.",
+  "empty": "Voeg een stad of tijdzone toe om de tijd daar te vergelijken met je lokale tijd."
+}

@@ -123266,6 +123266,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "world-clock",
+    category: "time",
+    icon: "globe",
+    tags: [
+      "world clock",
+      "world time",
+      "current time",
+      "local time",
+      "city clocks",
+      "international clock",
+      "time difference",
+      "time zones",
+      "UTC offset",
+      "daylight saving time",
+    ],
+    locales: {
+      ar: {
+        name: "الساعة العالمية",
+        description:
+          "اعرف الوقت والتاريخ الآن في عدة مدن. أضف مناطق زمنية وقارن كل ساعة بتوقيتك المحلي واطّلع على فرق التوقيت عن UTC مع مراعاة التوقيت الصيفي.",
+      },
+      de: {
+        name: "Weltuhr",
+        description:
+          "Vergleichen Sie Uhrzeit und Datum in mehreren Städten mit Ihrer Ortszeit. Die Weltuhr zeigt die Zeitverschiebung und den UTC-Versatz inklusive Sommerzeit.",
+      },
+      en: {
+        name: "World Clock",
+        description:
+          "See the current time and date in multiple cities. Add time zones, compare each clock with your local time and see UTC offsets with daylight saving applied.",
+      },
+      es: {
+        name: "Reloj mundial",
+        description:
+          "Consulta la fecha y la hora actual en varias ciudades. Añade zonas horarias y compara la hora con la tuya y con UTC, con el horario de verano incluido.",
+      },
+      fr: {
+        name: "Horloge mondiale",
+        description:
+          "Consultez la date et l’heure dans plusieurs villes. Ajoutez des fuseaux horaires et comparez les heures à la vôtre et à l’UTC en tenant compte de l’heure d’été.",
+      },
+      he: {
+        name: "שעון עולמי",
+        description:
+          "בדקו מה השעה ומה התאריך עכשיו בכמה ערים. הוסיפו אזורי זמן, השוו כל שעון לשעה המקומית שלכם וראו את הפרשי השעות מ־UTC בהתחשב בשעון הקיץ.",
+      },
+      hi: {
+        name: "वर्ल्ड क्लॉक",
+        description:
+          "कई शहरों में अभी का समय और तारीख देखें। समय क्षेत्र जोड़ें, हर घड़ी की तुलना अपने स्थानीय समय से करें और डेलाइट सेविंग के हिसाब से UTC ऑफ़सेट जानें।",
+      },
+      id: {
+        name: "Jam Dunia",
+        description:
+          "Lihat waktu dan tanggal saat ini di beberapa kota. Tambahkan zona waktu, bandingkan setiap jam dengan waktu Anda, dan lihat selisih dari UTC dengan penyesuaian waktu musim panas.",
+      },
+      it: {
+        name: "Orologio mondiale",
+        description:
+          "Controlla la data e l’ora in più città. Aggiungi fusi orari e confronta gli orari con il tuo e con l’UTC, tenendo conto dell’ora legale.",
+      },
+      ja: {
+        name: "世界時計",
+        description:
+          "世界の複数の都市の現在時刻と日付を一覧で確認できます。タイムゾーンを追加して、現在地との時差や夏時間を反映した UTC オフセットを比較できます。",
+      },
+      ko: {
+        name: "세계 시계",
+        description:
+          "세계 여러 도시의 현재 시간과 날짜를 한눈에 확인하세요. 시간대를 추가해 내 지역과의 시차를 비교하고 서머타임이 반영된 UTC 오프셋을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Jam Dunia",
+        description:
+          "Lihat waktu dan tarikh semasa di beberapa bandar. Bandingkan waktu tempatan anda dengan zon masa lain dan lihat ofset UTC yang diselaraskan untuk waktu musim panas.",
+      },
+      nl: {
+        name: "Wereldklok",
+        description:
+          "Bekijk de actuele tijd en datum in meerdere steden. Vergelijk elke klok met je lokale tijd en bekijk het verschil met UTC, inclusief de zomertijd.",
+      },
+      no: {
+        name: "Verdensklokke",
+        description:
+          "Se klokkeslett og dato i flere byer. Legg til tidssoner og sammenlign med lokal tid og UTC. Verdensklokken tar hensyn til sommertid.",
+      },
+      pl: {
+        name: "Zegary świata",
+        description:
+          "Sprawdź aktualną godzinę i datę w kilku miastach. Porównaj czas z lokalnym i sprawdź przesunięcie względem UTC z uwzględnieniem czasu letniego.",
+      },
+      pt: {
+        name: "Relógio mundial",
+        description:
+          "Veja a data e a hora atual em várias cidades. Adicione fusos horários e compare os horários com o seu e com o UTC, já com o ajuste do horário de verão.",
+      },
+      ru: {
+        name: "Мировые часы",
+        description:
+          "Узнайте текущее время и дату в разных городах. Сравните показания часов с местным временем и проверьте смещение относительно UTC с учётом летнего времени.",
+      },
+      sv: {
+        name: "Världsklocka",
+        description:
+          "Se aktuell tid och datum i flera städer. Lägg till tidszoner och jämför med din lokala tid och UTC. Världsklockan tar hänsyn till sommartid.",
+      },
+      th: {
+        name: "นาฬิกาโลก",
+        description:
+          "ดูวันที่และเวลาปัจจุบันของหลายเมืองพร้อมกัน เพิ่มเขตเวลาเพื่อเทียบกับเวลาท้องถิ่นของคุณ และดูส่วนต่างจาก UTC ที่ปรับตามเวลาออมแสงแล้ว",
+      },
+      tr: {
+        name: "Dünya Saatleri",
+        description:
+          "Farklı şehirlerde güncel tarih ve saati görün. Saat dilimleri ekleyin, yaz saati uygulamasını da hesaba katarak yerel saatinize ve UTC’ye göre saat farklarını karşılaştırın.",
+      },
+      vi: {
+        name: "Đồng hồ thế giới",
+        description:
+          "Xem ngày giờ hiện tại ở nhiều thành phố cùng lúc. Thêm múi giờ để so sánh với giờ của bạn và xem độ lệch so với UTC đã tính đến giờ mùa hè.",
+      },
+      "zh-CN": {
+        name: "世界时钟",
+        description:
+          "同时查看世界各地城市的当前时间和日期。添加时区，对比各地与本地的时差，并查看已考虑夏令时的 UTC 偏移量。",
+      },
+      "zh-TW": {
+        name: "世界時鐘",
+        description:
+          "同時查看世界各地城市的目前時間與日期。新增時區、比較各地與本地的時差，並查看已套用夏令時間的 UTC 偏移量。",
+      },
+    },
+  },
+  {
     slug: "wps-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

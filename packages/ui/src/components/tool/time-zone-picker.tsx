@@ -1,14 +1,9 @@
 import { useState, type Ref } from "react"
-import { Button } from "@workspace/ui/components/ui/button"
-import { Input } from "@workspace/ui/components/ui/input"
-import {
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from "@workspace/ui/components/ui/popover"
-import { ChevronDown, Plus, Search } from "@workspace/ui/icons"
-import type catalog from "../messages/en.json"
-import { zoneSearchKey, type ZoneOption } from "../zones"
+import { Button } from "../ui/button"
+import { Input } from "../ui/input"
+import { Popover, PopoverContent, PopoverTrigger } from "../ui/popover"
+import { ChevronDown, Plus, Search } from "../../icons"
+import { zoneSearchKey, type ZoneOption } from "../../lib/time-zone-options"
 
 export function ZonePicker({
   zone,
@@ -20,7 +15,12 @@ export function ZonePicker({
   zone?: string
   options: readonly ZoneOption[]
   buttonRef?: Ref<HTMLButtonElement>
-  messages: Pick<typeof catalog, "zone" | "searchZone" | "addZone" | "noZones">
+  messages: {
+    zone: string
+    searchZone: string
+    addZone: string
+    noZones: string
+  }
   onChange: (zone: string) => void
 }) {
   const [open, setOpen] = useState(false)

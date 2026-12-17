@@ -6,8 +6,11 @@ import {
   readClock,
   type Hours,
 } from "./overlap"
-import { buildZoneOptions, zoneSearchKey } from "./zones"
-import cities from "./city-names.json"
+import {
+  buildZoneOptions,
+  zoneSearchKey,
+} from "@workspace/ui/lib/time-zone-options"
+import cities from "@workspace/ui/time-zone-cities"
 
 function hours(zone: string, start: string, end: string): Hours {
   return { zone, start: readClock(start)!, end: readClock(end)! }

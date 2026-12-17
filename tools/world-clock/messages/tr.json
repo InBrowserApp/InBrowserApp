@@ -1,0 +1,13 @@
+{
+  "local": "Yerel saat",
+  "zone": "Saat dilimi",
+  "searchZone": "Şehir veya saat dilimi ara",
+  "noZones": "Eşleşen saat dilimi yok",
+  "addZone": "Saat ekle",
+  "removeZone": "{zone} saatini kaldır",
+  "hours": "24 saat biçimi",
+  "difference": "Yerel saatinize göre fark",
+  "same": "Saat aynı",
+  "notSaved": "Değişiklikler bu tarayıcıda kaydedilemedi. Saatleri burada kullanmaya devam edebilirsiniz.",
+  "empty": "Yerel saatinizle karşılaştırmak için bir şehir veya saat dilimi ekleyin."
+}

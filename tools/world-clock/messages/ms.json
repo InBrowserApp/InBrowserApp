@@ -1,0 +1,13 @@
+{
+  "local": "Waktu tempatan",
+  "zone": "Zon masa",
+  "searchZone": "Cari bandar atau zon masa",
+  "noZones": "Tiada zon masa yang sepadan",
+  "addZone": "Tambah jam",
+  "removeZone": "Buang {zone}",
+  "hours": "Format 24 jam",
+  "difference": "Beza waktu dengan waktu tempatan anda",
+  "same": "Waktu yang sama",
+  "notSaved": "Perubahan tidak dapat disimpan dalam pelayar ini. Anda masih boleh menggunakan jam di sini.",
+  "empty": "Tambah bandar atau zon masa untuk membandingkan waktunya dengan waktu tempatan anda."
+}

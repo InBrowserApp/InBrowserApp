@@ -1,0 +1,13 @@
+{
+  "local": "Heure locale",
+  "zone": "Fuseau horaire",
+  "searchZone": "Rechercher une ville ou un fuseau horaire",
+  "noZones": "Aucun fuseau horaire correspondant",
+  "addZone": "Ajouter une horloge",
+  "removeZone": "Retirer {zone}",
+  "hours": "Format 24 heures",
+  "difference": "Décalage avec votre heure locale",
+  "same": "Même heure",
+  "notSaved": "Impossible d’enregistrer les modifications dans ce navigateur. Vous pouvez continuer à utiliser les horloges ici.",
+  "empty": "Ajoutez une ville ou un fuseau horaire pour comparer son heure à la vôtre."
+}

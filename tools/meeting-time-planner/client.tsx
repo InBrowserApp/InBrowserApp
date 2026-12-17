@@ -11,9 +11,13 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { X } from "@workspace/ui/icons"
 import { Results } from "./components/results"
-import { ZonePicker } from "./components/zone-picker"
+import { ZonePicker } from "@workspace/ui/components/tool/time-zone-picker"
 import { dateInZone, findMeetingStarts, readClock, type Hours } from "./overlap"
-import { buildZoneOptions, zoneName, type CityNames } from "./zones"
+import {
+  buildZoneOptions,
+  zoneName,
+  type CityNames,
+} from "@workspace/ui/lib/time-zone-options"
 import type catalog from "./messages/en.json"
 
 type Location = { id: number; zone: string; start: string; end: string }

@@ -1,0 +1,13 @@
+{
+  "local": "Ortszeit",
+  "zone": "Zeitzone",
+  "searchZone": "Städte oder Zeitzonen suchen",
+  "noZones": "Keine passende Zeitzone gefunden",
+  "addZone": "Uhr hinzufügen",
+  "removeZone": "{zone} entfernen",
+  "hours": "24-Stunden-Format",
+  "difference": "Zeitunterschied zur eigenen Ortszeit",
+  "same": "Gleiche Uhrzeit",
+  "notSaved": "Die Änderungen konnten in diesem Browser nicht gespeichert werden. Sie können die Uhren hier weiterhin nutzen.",
+  "empty": "Fügen Sie eine Stadt oder Zeitzone hinzu, um die Uhrzeit mit Ihrer Ortszeit zu vergleichen."
+}

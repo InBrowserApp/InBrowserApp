@@ -1,0 +1,13 @@
+{
+  "local": "Lokal tid",
+  "zone": "Tidszon",
+  "searchZone": "Sök efter städer eller tidszoner",
+  "noZones": "Inga matchande tidszoner",
+  "addZone": "Lägg till klocka",
+  "removeZone": "Ta bort {zone}",
+  "hours": "24-timmarsformat",
+  "difference": "Tidsskillnad mot din lokala tid",
+  "same": "Samma tid",
+  "notSaved": "Det gick inte att spara ändringarna i webbläsaren. Du kan fortfarande använda klockorna här.",
+  "empty": "Lägg till en stad eller tidszon för att jämföra med din lokala tid."
+}

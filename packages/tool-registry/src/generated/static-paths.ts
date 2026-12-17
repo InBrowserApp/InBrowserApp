@@ -87678,6 +87678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "world-clock",
+    language: "ar",
+  },
+  {
+    slug: "world-clock",
+    language: "de",
+  },
+  {
+    slug: "world-clock",
+    language: "en",
+  },
+  {
+    slug: "world-clock",
+    language: "es",
+  },
+  {
+    slug: "world-clock",
+    language: "fr",
+  },
+  {
+    slug: "world-clock",
+    language: "he",
+  },
+  {
+    slug: "world-clock",
+    language: "hi",
+  },
+  {
+    slug: "world-clock",
+    language: "id",
+  },
+  {
+    slug: "world-clock",
+    language: "it",
+  },
+  {
+    slug: "world-clock",
+    language: "ja",
+  },
+  {
+    slug: "world-clock",
+    language: "ko",
+  },
+  {
+    slug: "world-clock",
+    language: "ms",
+  },
+  {
+    slug: "world-clock",
+    language: "nl",
+  },
+  {
+    slug: "world-clock",
+    language: "no",
+  },
+  {
+    slug: "world-clock",
+    language: "pl",
+  },
+  {
+    slug: "world-clock",
+    language: "pt",
+  },
+  {
+    slug: "world-clock",
+    language: "ru",
+  },
+  {
+    slug: "world-clock",
+    language: "sv",
+  },
+  {
+    slug: "world-clock",
+    language: "th",
+  },
+  {
+    slug: "world-clock",
+    language: "tr",
+  },
+  {
+    slug: "world-clock",
+    language: "vi",
+  },
+  {
+    slug: "world-clock",
+    language: "zh-CN",
+  },
+  {
+    slug: "world-clock",
+    language: "zh-TW",
+  },
+  {
     slug: "wps-to-pdf-converter",
     language: "ar",
   },
