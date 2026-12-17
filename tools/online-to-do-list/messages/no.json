@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nye gjøremål",
+  "placeholder": "Skriv inn et gjøremål eller lim inn flere linjer…",
+  "add": "Legg til",
+  "hint": "Trykk på Enter for å legge til eller Shift + Enter for ny linje.",
+  "progress": "{done} av {total} fullført",
+  "edit": "Rediger gjøremål {number}",
+  "remove": "Slett gjøremål {number}",
+  "save": "Lagre",
+  "cancel": "Avbryt",
+  "clear": "Slett fullførte",
+  "undo": "Angre sletting",
+  "copy": "Kopier listen",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "download": "Last ned TXT",
+  "local": "Lagres automatisk bare i denne nettleseren",
+  "storage": "Kunne ikke lagre listen i nettleseren. Kopier eller last ned listen før du forlater siden.",
+  "conflict": "Den lagrede listen ble endret i en annen fane. Lagringen er satt på pause her. Kopier eller last ned denne listen før du laster inn siden på nytt.",
+  "limit": "Listen kan inneholde opptil 500 gjøremål og 100 000 tegn."
+}

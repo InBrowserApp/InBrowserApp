@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nieuwe taken",
+  "placeholder": "Typ een taak of plak meerdere regels…",
+  "add": "Toevoegen",
+  "hint": "Druk op Enter om toe te voegen of op Shift + Enter voor een nieuwe regel.",
+  "progress": "{done} van {total} voltooid",
+  "edit": "Taak {number} bewerken",
+  "remove": "Taak {number} verwijderen",
+  "save": "Opslaan",
+  "cancel": "Annuleren",
+  "clear": "Voltooide taken verwijderen",
+  "undo": "Verwijderen ongedaan maken",
+  "copy": "Lijst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden",
+  "local": "Wordt alleen in deze browser automatisch opgeslagen",
+  "storage": "De lijst kon niet in de browser worden opgeslagen. Kopieer of download de lijst voordat je de pagina verlaat.",
+  "conflict": "De opgeslagen lijst is in een ander tabblad gewijzigd. Automatisch opslaan is hier onderbroken. Kopieer of download deze lijst voordat je de pagina opnieuw laadt.",
+  "limit": "De lijst mag maximaal 500 taken en 100.000 tekens bevatten."
+}

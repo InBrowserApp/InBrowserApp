@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nuevas tareas",
+  "placeholder": "Escribe una tarea o pega varias líneas…",
+  "add": "Añadir",
+  "hint": "Pulsa Intro para añadir o Mayús + Intro para pasar a otra línea.",
+  "progress": "Completadas: {done} de {total}",
+  "edit": "Editar la tarea {number}",
+  "remove": "Eliminar la tarea {number}",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "clear": "Eliminar completadas",
+  "undo": "Deshacer eliminación",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Descargar TXT",
+  "local": "Se guarda automáticamente solo en este navegador",
+  "storage": "No se pudo guardar la lista en el navegador. Cópiala o descárgala antes de salir.",
+  "conflict": "La lista guardada cambió en otra pestaña. El guardado automático está en pausa aquí. Copia o descarga esta lista antes de recargar la página.",
+  "limit": "La lista admite hasta 500 tareas y 100 000 caracteres."
+}

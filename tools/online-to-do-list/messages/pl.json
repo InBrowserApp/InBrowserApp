@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nowe zadania",
+  "placeholder": "Wpisz zadanie lub wklej kilka wierszy…",
+  "add": "Dodaj",
+  "hint": "Naciśnij Enter, aby dodać zadania, lub Shift + Enter, aby zacząć nowy wiersz.",
+  "progress": "Ukończono {done} z {total}",
+  "edit": "Edytuj zadanie nr {number}",
+  "remove": "Usuń zadanie nr {number}",
+  "save": "Zapisz",
+  "cancel": "Anuluj",
+  "clear": "Usuń ukończone",
+  "undo": "Cofnij usunięcie",
+  "copy": "Kopiuj listę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować listy",
+  "download": "Pobierz TXT",
+  "local": "Automatyczny zapis tylko w tej przeglądarce",
+  "storage": "Nie udało się zapisać listy w przeglądarce. Skopiuj ją lub pobierz przed opuszczeniem strony.",
+  "conflict": "Zapisaną listę zmieniono na innej karcie. Zapis na tej karcie został wstrzymany. Skopiuj lub pobierz tę listę przed odświeżeniem strony.",
+  "limit": "Lista może zawierać maksymalnie 500 zadań i 100 000 znaków."
+}

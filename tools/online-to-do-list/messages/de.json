@@ -1,0 +1,21 @@
+{
+  "newTasks": "Neue Aufgaben",
+  "placeholder": "Aufgabe eingeben oder mehrere Zeilen einfügen…",
+  "add": "Hinzufügen",
+  "hint": "Mit der Eingabetaste hinzufügen, mit Umschalt + Eingabetaste eine neue Zeile beginnen.",
+  "progress": "{done} von {total} erledigt",
+  "edit": "Aufgabe {number} bearbeiten",
+  "remove": "Aufgabe {number} löschen",
+  "save": "Speichern",
+  "cancel": "Abbrechen",
+  "clear": "Erledigte löschen",
+  "undo": "Löschen rückgängig machen",
+  "copy": "Liste kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen",
+  "local": "Automatische Speicherung nur in diesem Browser",
+  "storage": "Die Liste konnte nicht im Browser gespeichert werden. Kopiere sie oder lade sie herunter, bevor du die Seite verlässt.",
+  "conflict": "Die gespeicherte Liste wurde in einem anderen Tab geändert. Das Speichern ist hier pausiert. Kopiere diese Liste oder lade sie herunter, bevor du die Seite neu lädst.",
+  "limit": "Die Liste darf höchstens 500 Aufgaben und 100.000 Zeichen enthalten."
+}

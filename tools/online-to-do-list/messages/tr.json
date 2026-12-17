@@ -1,0 +1,21 @@
+{
+  "newTasks": "Yeni görevler",
+  "placeholder": "Bir görev yazın veya birkaç satır yapıştırın…",
+  "add": "Ekle",
+  "hint": "Eklemek için Enter, yeni satır için Shift + Enter tuşlarına basın.",
+  "progress": "Tamamlanan görevler: {done} / {total}",
+  "edit": "{number}. görevi düzenle",
+  "remove": "{number}. görevi sil",
+  "save": "Kaydet",
+  "cancel": "İptal",
+  "clear": "Tamamlananları sil",
+  "undo": "Silmeyi geri al",
+  "copy": "Listeyi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": "TXT indir",
+  "local": "Yalnızca bu tarayıcıda otomatik olarak kaydedilir",
+  "storage": "Liste tarayıcıya kaydedilemedi. Sayfadan ayrılmadan önce listeyi kopyalayın veya indirin.",
+  "conflict": "Kayıtlı liste başka bir sekmede değişti. Bu sekmede kayıt duraklatıldı. Sayfayı yenilemeden önce bu listeyi kopyalayın veya indirin.",
+  "limit": "Liste en fazla 500 görev ve 100.000 karakter içerebilir."
+}

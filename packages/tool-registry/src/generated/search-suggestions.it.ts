@@ -3078,6 +3078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-teleprompter",
   },
   {
+    category: "text",
+    name: "Lista di cose da fare online",
+    slug: "online-to-do-list",
+  },
+  {
     category: "developer",
     name: "Calcolatore di guadagno per amplificatori operazionali",
     slug: "op-amp-gain-calculator",

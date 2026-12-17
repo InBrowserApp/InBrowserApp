@@ -1,0 +1,21 @@
+{
+  "newTasks": "Tugas baru",
+  "placeholder": "Ketik tugas atau tempel beberapa baris…",
+  "add": "Tambah",
+  "hint": "Tekan Enter untuk menambah atau Shift + Enter untuk membuat baris baru.",
+  "progress": "{done} dari {total} selesai",
+  "edit": "Edit tugas {number}",
+  "remove": "Hapus tugas {number}",
+  "save": "Simpan",
+  "cancel": "Batal",
+  "clear": "Hapus tugas yang selesai",
+  "undo": "Urungkan penghapusan",
+  "copy": "Salin daftar",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT",
+  "local": "Tersimpan otomatis hanya di browser ini",
+  "storage": "Daftar tidak dapat disimpan di browser. Salin atau unduh daftar sebelum meninggalkan halaman.",
+  "conflict": "Daftar tersimpan berubah di tab lain. Penyimpanan di tab ini dijeda. Salin atau unduh daftar ini sebelum memuat ulang halaman.",
+  "limit": "Batasi daftar hingga 500 tugas dan total 100.000 karakter."
+}

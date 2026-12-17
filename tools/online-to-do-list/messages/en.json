@@ -1,0 +1,21 @@
+{
+  "newTasks": "New tasks",
+  "placeholder": "Type a task or paste several lines…",
+  "add": "Add",
+  "hint": "Enter to add. Shift + Enter for another line.",
+  "progress": "{done} of {total} completed",
+  "edit": "Edit task {number}",
+  "remove": "Delete task {number}",
+  "save": "Save",
+  "cancel": "Cancel",
+  "clear": "Clear completed",
+  "undo": "Undo removal",
+  "copy": "Copy list",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT",
+  "local": "Autosaves in this browser only",
+  "storage": "Could not save this list in the browser. Copy or download it before leaving.",
+  "conflict": "Another tab changed the saved list. Saving is paused here. Copy or download this list before reloading.",
+  "limit": "Keep the list within 500 tasks and 100,000 characters."
+}

@@ -1,0 +1,21 @@
+{
+  "newTasks": "Việc mới",
+  "placeholder": "Nhập một việc hoặc dán nhiều dòng…",
+  "add": "Thêm",
+  "hint": "Nhấn Enter để thêm, Shift + Enter để xuống dòng.",
+  "progress": "Đã hoàn thành {done}/{total} việc",
+  "edit": "Chỉnh sửa việc thứ {number}",
+  "remove": "Xóa việc thứ {number}",
+  "save": "Lưu",
+  "cancel": "Hủy",
+  "clear": "Xóa việc đã xong",
+  "undo": "Hoàn tác xóa",
+  "copy": "Sao chép danh sách",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "download": "Tải tệp TXT",
+  "local": "Chỉ tự động lưu trong trình duyệt này",
+  "storage": "Không thể lưu danh sách trong trình duyệt. Hãy sao chép hoặc tải danh sách xuống trước khi rời trang.",
+  "conflict": "Danh sách đã lưu vừa thay đổi ở một thẻ khác. Thẻ này đã tạm dừng lưu. Hãy sao chép hoặc tải danh sách hiện tại xuống trước khi tải lại trang.",
+  "limit": "Danh sách có tối đa 500 việc và tổng cộng không quá 100.000 ký tự."
+}

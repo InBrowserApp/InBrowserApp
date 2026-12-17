@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nya uppgifter",
+  "placeholder": "Skriv en uppgift eller klistra in flera rader…",
+  "add": "Lägg till",
+  "hint": "Tryck på Enter för att lägga till eller Skift + Enter för en ny rad.",
+  "progress": "Klart: {done} av {total}",
+  "edit": "Redigera uppgift {number}",
+  "remove": "Ta bort uppgift {number}",
+  "save": "Spara",
+  "cancel": "Avbryt",
+  "clear": "Ta bort slutförda",
+  "undo": "Ångra borttagning",
+  "copy": "Kopiera listan",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "download": "Ladda ner TXT",
+  "local": "Sparas automatiskt bara i den här webbläsaren",
+  "storage": "Det gick inte att spara listan i webbläsaren. Kopiera eller ladda ner den innan du lämnar sidan.",
+  "conflict": "Den sparade listan ändrades på en annan flik. Här har sparandet pausats. Kopiera eller ladda ner den här listan innan du läser in sidan igen.",
+  "limit": "Listan får innehålla högst 500 uppgifter och 100 000 tecken."
+}

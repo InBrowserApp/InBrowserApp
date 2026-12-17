@@ -1,0 +1,21 @@
+{
+  "newTasks": "Nouvelles tâches",
+  "placeholder": "Saisissez une tâche ou collez plusieurs lignes…",
+  "add": "Ajouter",
+  "hint": "Entrée pour ajouter. Maj + Entrée pour passer à la ligne.",
+  "progress": "Tâches terminées : {done} sur {total}",
+  "edit": "Modifier la tâche {number}",
+  "remove": "Supprimer la tâche {number}",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "clear": "Supprimer les tâches terminées",
+  "undo": "Annuler la suppression",
+  "copy": "Copier la liste",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger en TXT",
+  "local": "Enregistrement automatique dans ce navigateur uniquement",
+  "storage": "Impossible d’enregistrer la liste dans le navigateur. Copiez-la ou téléchargez-la avant de quitter la page.",
+  "conflict": "La liste enregistrée a changé dans un autre onglet. L’enregistrement est suspendu ici. Copiez ou téléchargez cette liste avant de recharger la page.",
+  "limit": "La liste est limitée à 500 tâches et à 100 000 caractères."
+}
