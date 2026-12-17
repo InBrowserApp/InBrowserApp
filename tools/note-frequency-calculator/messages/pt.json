@@ -1,0 +1,23 @@
+{
+  "input": "Altura",
+  "hint": "Edite qualquer um dos três valores para calcular os outros dois.",
+  "note": "Nome da nota",
+  "midi": "Número da nota MIDI",
+  "hz": "Frequência (Hz)",
+  "reference": "Referência de A4 (Hz)",
+  "result": "Nota mais próxima",
+  "target": "Frequência da nota",
+  "cents": "Diferença em cents",
+  "high": "A frequência inserida está acima da nota.",
+  "low": "A frequência inserida está abaixo da nota.",
+  "empty": "Insira uma nota, frequência ou número MIDI.",
+  "noteError": "Use uma nota de C−1 a G9, como C4, F#3 ou Bb5.",
+  "midiError": "Insira um número inteiro de 0 a 127.",
+  "hzError": "Insira uma frequência positiva cuja nota mais próxima esteja entre C−1 e G9.",
+  "refError": "Insira uma frequência de A4 entre 400 e 480 Hz.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

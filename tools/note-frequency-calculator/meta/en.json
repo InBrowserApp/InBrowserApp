@@ -1,0 +1,4 @@
+{
+  "name": "Note Frequency Calculator",
+  "description": "Convert notes, frequencies in Hz and MIDI numbers. Find the nearest note and its pitch difference in cents using equal temperament and an adjustable A4."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Nota Frekansı Hesaplayıcı",
+  "description": "Notaları, Hz cinsinden frekansları ve MIDI numaralarını dönüştürün. Eşit aralık düzeni ve ayarlanabilir A4 ile en yakın notayı ve cent cinsinden perde farkını bulun."
+}

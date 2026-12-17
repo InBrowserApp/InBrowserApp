@@ -1,0 +1,23 @@
+{
+  "input": "Toonhoogte",
+  "hint": "Bewerk een van de drie waarden om de andere twee te berekenen.",
+  "note": "Nootnaam",
+  "midi": "MIDI-nootnummer",
+  "hz": "Frequentie (Hz)",
+  "reference": "Referentie A4 (Hz)",
+  "result": "Dichtstbijzijnde noot",
+  "target": "Nootfrequentie",
+  "cents": "Verschil in cent",
+  "high": "De ingevoerde frequentie ligt boven de noot.",
+  "low": "De ingevoerde frequentie ligt onder de noot.",
+  "empty": "Voer een noot, frequentie of MIDI-nummer in.",
+  "noteError": "Gebruik een noot van C−1 tot G9, zoals C4, F#3 of Bb5.",
+  "midiError": "Voer een geheel getal van 0 tot 127 in.",
+  "hzError": "Voer een positieve frequentie in waarvan de dichtstbijzijnde noot tussen C−1 en G9 ligt.",
+  "refError": "Voer een A4-frequentie van 400 tot 480 Hz in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

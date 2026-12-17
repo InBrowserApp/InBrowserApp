@@ -1,0 +1,23 @@
+{
+  "input": "Ses perdesi",
+  "hint": "Diğer ikisini hesaplamak için üç değerden birini düzenleyin.",
+  "note": "Nota adı",
+  "midi": "MIDI nota numarası",
+  "hz": "Frekans (Hz)",
+  "reference": "A4 referansı (Hz)",
+  "result": "En yakın nota",
+  "target": "Nota frekansı",
+  "cents": "Cent cinsinden fark",
+  "high": "Girilen frekans notanın üzerindedir.",
+  "low": "Girilen frekans notanın altındadır.",
+  "empty": "Bir nota, frekans veya MIDI numarası girin.",
+  "noteError": "C4, F#3 veya Bb5 gibi C−1 ile G9 arasında bir nota kullanın.",
+  "midiError": "0 ile 127 arasında bir tam sayı girin.",
+  "hzError": "En yakın notası C−1 ile G9 arasında olan pozitif bir frekans girin.",
+  "refError": "400 ile 480 Hz arasında bir A4 frekansı girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

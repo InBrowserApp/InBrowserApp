@@ -55662,6 +55662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "note-frequency-calculator",
+    language: "ar",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "de",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "en",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "es",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "fr",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "he",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "hi",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "id",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "it",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "ja",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "ko",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "ms",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "nl",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "no",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "pl",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "pt",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "ru",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "sv",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "th",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "tr",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "vi",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "note-frequency-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "notebook-export",
     language: "ar",
   },

@@ -1,0 +1,23 @@
+{
+  "input": "Hauteur",
+  "hint": "Modifiez une des trois valeurs pour calculer les deux autres.",
+  "note": "Nom de la note",
+  "midi": "Numéro de note MIDI",
+  "hz": "Fréquence (Hz)",
+  "reference": "Référence du La4 (Hz)",
+  "result": "Note la plus proche",
+  "target": "Fréquence de la note",
+  "cents": "Écart en cents",
+  "high": "La fréquence saisie est au-dessus de la note.",
+  "low": "La fréquence saisie est au-dessous de la note.",
+  "empty": "Saisissez une note, une fréquence ou un numéro MIDI.",
+  "noteError": "Utilisez une note de C−1 à G9, comme C4, F#3 ou Bb5.",
+  "midiError": "Saisissez un nombre entier de 0 à 127.",
+  "hzError": "Saisissez une fréquence positive dont la note la plus proche est comprise entre C−1 et G9.",
+  "refError": "Saisissez une fréquence du La4 comprise entre 400 et 480 Hz.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Impossible de copier"
+}

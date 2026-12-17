@@ -1,0 +1,23 @@
+{
+  "input": "Wysokość dźwięku",
+  "hint": "Zmień jedną z trzech wartości, aby obliczyć pozostałe dwie.",
+  "note": "Nazwa dźwięku",
+  "midi": "Numer nuty MIDI",
+  "hz": "Częstotliwość (Hz)",
+  "reference": "Częstotliwość odniesienia A4 (Hz)",
+  "result": "Najbliższy dźwięk",
+  "target": "Częstotliwość dźwięku",
+  "cents": "Różnica w centach",
+  "high": "Wprowadzona częstotliwość jest wyższa od dźwięku.",
+  "low": "Wprowadzona częstotliwość jest niższa od dźwięku.",
+  "empty": "Wprowadź dźwięk, częstotliwość lub numer MIDI.",
+  "noteError": "Użyj dźwięku od C−1 do G9, na przykład C4, F#3 lub Bb5.",
+  "midiError": "Wprowadź liczbę całkowitą od 0 do 127.",
+  "hzError": "Wprowadź dodatnią częstotliwość, której najbliższy dźwięk mieści się między C−1 a G9.",
+  "refError": "Wprowadź częstotliwość A4 od 400 do 480 Hz.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

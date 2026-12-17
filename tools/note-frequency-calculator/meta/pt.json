@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de frequência de notas",
+  "description": "Converta notas, frequências em Hz e números MIDI. Encontre a nota mais próxima e sua diferença de altura em cents usando temperamento igual e uma referência A4 ajustável."
+}

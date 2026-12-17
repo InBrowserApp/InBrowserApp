@@ -1,0 +1,23 @@
+{
+  "input": "Pitch",
+  "hint": "Edit any one of the three values to calculate the other two.",
+  "note": "Note name",
+  "midi": "MIDI note number",
+  "hz": "Frequency (Hz)",
+  "reference": "A4 reference (Hz)",
+  "result": "Nearest note",
+  "target": "Note frequency",
+  "cents": "Difference in cents",
+  "high": "The input frequency is above the note.",
+  "low": "The input frequency is below the note.",
+  "empty": "Enter a note, frequency or MIDI number.",
+  "noteError": "Use a note from C−1 to G9, such as C4, F#3 or Bb5.",
+  "midiError": "Enter a whole number from 0 to 127.",
+  "hzError": "Enter a positive frequency whose nearest note is between C−1 and G9.",
+  "refError": "Enter an A4 frequency from 400 to 480 Hz.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}
