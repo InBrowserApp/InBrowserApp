@@ -38,14 +38,17 @@ export function layout({ paper, style, spacing, bars }: Settings) {
     ({ "1.5": 12, "2": 10, "3": 6 } as const)[spacing] / (piano ? 2 : 1)
   const left = piano ? 18 : 14
   const right = width - 14
-  const rowHeight = (piano ? 14 : style === "tab" ? 5 : 4) * gap
+  const lineCount = style === "tab" ? 6 : 5
+  const rowHeight = (lineCount - 1 + (piano ? 10 : 0)) * gap
+  const measures = Number(bars)
+  const start = left + (style === "plain" || style === "tab" ? 0 : 5 * gap)
   const step = (height - 34 - rowHeight) / (count - 1)
   const lines: { x1: number; y1: number; x2: number; y2: number }[] = []
   const symbols: { x: number; y: number; path: string }[] = []
   for (let i = 0; i < count; i++) {
     const top = 17 + i * step
     function staff(y: number, clef: Settings["style"]) {
-      for (let j = 0; j < (clef === "tab" ? 6 : 5); j++) {
+      for (let j = 0; j < lineCount; j++) {
         const line = y + j * gap
         lines.push({ x1: left, y1: line, x2: right, y2: line })
       }
@@ -65,9 +68,8 @@ export function layout({ paper, style, spacing, bars }: Settings) {
       vertical(left)
       symbols.push({ x: left - 0.6 * gap, y: top, path: brace })
     }
-    const start = left + (style === "plain" || style === "tab" ? 0 : 5 * gap)
-    for (let j = 1; j <= Number(bars); j++)
-      vertical(start + ((right - start) * j) / Number(bars))
+    for (let j = 1; j <= measures; j++)
+      vertical(start + ((right - start) * j) / measures)
   }
   return {
     width,

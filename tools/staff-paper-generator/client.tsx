@@ -105,7 +105,12 @@ export default function StaffPaperGenerator({
       <div className="flex justify-center rounded-xl border bg-muted/40 p-4">
         <svg
           role="img"
-          aria-label={m.preview}
+          aria-label={[
+            m.preview,
+            m[settings.style],
+            settings.paper === "a4" ? "A4" : m.letter,
+            Number(settings.spacing).toLocaleString(lang) + " " + m.mm,
+          ].join(" · ")}
           viewBox={`0 0 ${width} ${height}`}
           className="max-h-[32rem] w-auto max-w-full bg-white shadow-sm"
         >

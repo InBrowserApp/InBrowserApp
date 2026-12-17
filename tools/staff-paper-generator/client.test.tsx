@@ -22,13 +22,18 @@ const select = (name: string, value: string) =>
   fireEvent.change(screen.getByLabelText(name), { target: { value } })
 test("updates the preview and downloads the selected page", async () => {
   const download = setup()
-  const image = screen.getByRole("img", { name: m.preview })
+  const image = screen.getByRole("img", {
+    name: "Staff paper preview · Blank staff · A4 · 2 mm",
+  })
   expect(image.querySelectorAll("line")).toHaveLength(50)
   select(m.paper, "letter")
   select(m.style, "piano")
   select(m.spacing, "1.5")
   select(m.bars, "4")
   expect(image.querySelectorAll("line")).toHaveLength(90)
+  expect(image.getAttribute("aria-label")).toBe(
+    "Staff paper preview · Piano grand staff · US Letter · 1.5 mm"
+  )
   expect(image.querySelectorAll("path")).toHaveLength(18)
   download()
   expect(screen.getByText(m.preparing)).toBeTruthy()
