@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties } from "react"
+import { useEffect, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Moon, Sun, SunMoon, RotateCcw } from "@workspace/ui/icons"
 import type english from "./messages/en.json"
@@ -61,12 +61,6 @@ export default function FlipACoin({
             className="coin-flip-disc"
             aria-hidden="true"
             data-toss={total || undefined}
-            style={
-              {
-                "--start-angle":
-                  last === stats.recent[1] ? "-720deg" : "-900deg",
-              } as CSSProperties
-            }
           >
             <span className="coin-flip-face">
               <Face className="size-20" strokeWidth={1.6} />
@@ -128,6 +122,7 @@ export default function FlipACoin({
           {(["heads", "tails"] as const).map((side) => {
             const Icon = icons[side]
             const count = stats[side]
+            const share = total ? count / total : 0
             return (
               <div key={side} className="grid gap-2">
                 <dl className="flex flex-wrap items-center justify-between gap-2">
@@ -137,7 +132,7 @@ export default function FlipACoin({
                   </dt>
                   <dd className="font-medium tabular-nums">
                     {count.toLocaleString(lang)}
-                    {total > 0 && " · " + percent.format(count / total)}
+                    {total > 0 && " · " + percent.format(share)}
                   </dd>
                 </dl>
                 <div
@@ -147,7 +142,7 @@ export default function FlipACoin({
                   <div
                     className="h-full rounded-full bg-foreground"
                     style={{
-                      width: total ? (count / total) * 100 + "%" : "0%",
+                      width: share * 100 + "%",
                     }}
                   />
                 </div>

@@ -32,7 +32,7 @@
   }
   @keyframes coin-flip-toss {
     0% {
-      transform: translateY(0) rotateX(var(--start-angle));
+      transform: translateY(0) rotateX(-810deg);
     }
     42% {
       transform: translateY(-1.25rem) rotateX(-405deg);
