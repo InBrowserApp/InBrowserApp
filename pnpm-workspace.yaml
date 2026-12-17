@@ -246,7 +246,7 @@ catalog:
   caj2pdf-rust: 0.8.1
   foliate-js: 1.0.1
   docx: 9.16.0
-  "@ofdjs/viewer": 0.1.1
+  "@ofdjs/viewer": 0.1.2
   postal-mime: 4.2.1
   potpack: 2.1.0
   mimetext: 3.0.28
