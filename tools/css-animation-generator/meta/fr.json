@@ -1,0 +1,4 @@
+{
+  "name": "Générateur d’animations CSS",
+  "description": "Créez une animation CSS avec deux images clés. Réglez le déplacement, la rotation, l’échelle, l’opacité et le rythme. Prévisualisez le résultat et copiez la classe CSS et la règle @keyframes."
+}

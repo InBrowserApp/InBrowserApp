@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องมือสร้างแอนิเมชัน CSS",
+    slug: "css-animation-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องสร้าง CSS มุมโค้ง",
     slug: "css-border-radius-generator",
   },

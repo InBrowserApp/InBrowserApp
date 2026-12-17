@@ -23230,6 +23230,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "css-animation-generator",
+    category: "web",
+    icon: "film",
+    tags: [
+      "CSS animation generator",
+      "CSS keyframes",
+      "@keyframes",
+      "animation maker",
+      "CSS animation preview",
+      "fade in",
+      "slide in",
+      "spin",
+      "pulse",
+      "animation timing function",
+      "reduced motion",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد حركات CSS",
+        description:
+          "أنشئ حركة CSS بإطارين رئيسيين. اضبط الإزاحة والدوران والمقياس والعتامة والتوقيت، ثم عاين الحركة وانسخ فئة CSS وقاعدة @keyframes.",
+      },
+      de: {
+        name: "CSS-Animationsgenerator",
+        description:
+          "Erstelle eine CSS-Animation mit zwei Keyframes. Passe Bewegung, Drehung, Größe, Deckkraft und Timing an. Teste und kopiere die Klasse samt @keyframes.",
+      },
+      en: {
+        name: "CSS Animation Generator",
+        description:
+          "Create a CSS animation with two keyframes. Adjust movement, rotation, scale, opacity and timing, preview the motion and copy the CSS class and @keyframes rule.",
+      },
+      es: {
+        name: "Generador de animaciones CSS",
+        description:
+          "Crea una animación CSS con dos fotogramas clave. Ajusta el movimiento, la rotación, la escala, la opacidad y el ritmo. Previsualiza el resultado y copia la clase CSS y la regla @keyframes.",
+      },
+      fr: {
+        name: "Générateur d’animations CSS",
+        description:
+          "Créez une animation CSS avec deux images clés. Réglez le déplacement, la rotation, l’échelle, l’opacité et le rythme. Prévisualisez le résultat et copiez la classe CSS et la règle @keyframes.",
+      },
+      he: {
+        name: "מחולל אנימציות CSS",
+        description:
+          "צרו אנימציית CSS עם שני פריימים מרכזיים. התאימו את ההזזה, הסיבוב, קנה המידה, האטימות והתזמון, צפו בתוצאה והעתיקו את מחלקת ה־CSS ואת הכלל @keyframes.",
+      },
+      hi: {
+        name: "CSS ऐनिमेशन जनरेटर",
+        description:
+          "दो कीफ़्रेम से CSS ऐनिमेशन बनाएँ। खिसकाव, घुमाव, स्केल, अपारदर्शिता और टाइमिंग बदलें। प्रीव्यू देखें और CSS क्लास के साथ @keyframes नियम कॉपी करें।",
+      },
+      id: {
+        name: "Generator Animasi CSS",
+        description:
+          "Buat animasi CSS dengan dua keyframe. Atur pergeseran, rotasi, skala, opasitas, dan waktu, lalu lihat pratinjau dan salin kelas CSS beserta aturan @keyframes.",
+      },
+      it: {
+        name: "Generatore di animazioni CSS",
+        description:
+          "Crea un’animazione CSS con due fotogrammi chiave. Regola spostamento, rotazione, scala, opacità e ritmo. Guarda l’anteprima e copia la classe CSS e la regola @keyframes.",
+      },
+      ja: {
+        name: "CSS アニメーションジェネレーター",
+        description:
+          "2つのキーフレームで CSS アニメーションを作成。移動、回転、拡大縮小、不透明度、タイミングを調整し、動きをプレビューして CSS クラスと @keyframes ルールをコピーできます。",
+      },
+      ko: {
+        name: "CSS 애니메이션 생성기",
+        description:
+          "키프레임 두 개로 CSS 애니메이션을 만드세요. 이동, 회전, 크기, 불투명도와 재생 속도를 조절하고 동작을 미리 본 뒤 CSS 클래스와 @keyframes 규칙을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Animasi CSS",
+        description:
+          "Cipta animasi CSS dengan dua bingkai kekunci. Laraskan pergerakan, putaran, skala, kelegapan dan pemasaan. Lihat pratonton dan salin kelas CSS serta peraturan @keyframes.",
+      },
+      nl: {
+        name: "CSS-animatiegenerator",
+        description:
+          "Maak een CSS-animatie met twee keyframes. Pas beweging, rotatie, schaal, dekking en timing aan. Bekijk de animatie en kopieer de CSS-klasse en @keyframes.",
+      },
+      no: {
+        name: "Generator for CSS-animasjoner",
+        description:
+          "Lag en CSS-animasjon med to nøkkelbilder. Juster bevegelse, rotasjon, størrelse, opasitet og tempo. Se resultatet og kopier CSS-klassen og @keyframes-regelen.",
+      },
+      pl: {
+        name: "Generator animacji CSS",
+        description:
+          "Utwórz animację CSS z dwiema klatkami kluczowymi. Ustaw ruch, obrót, skalę, krycie i tempo. Sprawdź podgląd i skopiuj klasę CSS oraz regułę @keyframes.",
+      },
+      pt: {
+        name: "Gerador de animações CSS",
+        description:
+          "Crie uma animação CSS com dois quadros-chave. Ajuste deslocamento, rotação, escala, opacidade e ritmo. Veja a prévia e copie a classe CSS e a regra @keyframes.",
+      },
+      ru: {
+        name: "Генератор CSS-анимаций",
+        description:
+          "Создайте CSS-анимацию с двумя ключевыми кадрами. Задайте смещение, поворот, масштаб, непрозрачность и темп. Скопируйте класс CSS и правило @keyframes.",
+      },
+      sv: {
+        name: "Generator för CSS-animationer",
+        description:
+          "Skapa en CSS-animation med två nyckelbilder. Justera rörelse, rotation, skala, opacitet och tempo. Förhandsgranska och kopiera CSS-klassen och @keyframes.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแอนิเมชัน CSS",
+        description:
+          "สร้างแอนิเมชัน CSS ด้วยคีย์เฟรม 2 จุด ปรับการเลื่อน การหมุน ขนาด ความทึบ และจังหวะการเคลื่อนไหว ดูตัวอย่างแล้วคัดลอกคลาส CSS และกฎ @keyframes",
+      },
+      tr: {
+        name: "CSS Animasyon Oluşturucu",
+        description:
+          "İki anahtar kareyle CSS animasyonu oluşturun. Hareketi, dönüşü, ölçeği, opaklığı ve zamanlamayı ayarlayın. Animasyonu önizleyip CSS sınıfını ve @keyframes kuralını kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo hoạt ảnh CSS",
+        description:
+          "Tạo hoạt ảnh CSS với hai khung hình chính. Điều chỉnh vị trí, góc xoay, tỷ lệ, độ đục và nhịp chuyển động, xem trước rồi sao chép lớp CSS và quy tắc @keyframes.",
+      },
+      "zh-CN": {
+        name: "CSS 动画生成器",
+        description:
+          "用两个关键帧创建 CSS 动画。调整位移、旋转、缩放、不透明度和播放节奏，预览效果并复制 CSS 类和 @keyframes 规则。",
+      },
+      "zh-TW": {
+        name: "CSS 動畫產生器",
+        description:
+          "用兩個關鍵影格製作 CSS 動畫。調整位移、旋轉、縮放、不透明度與播放節奏，預覽效果並複製 CSS 類別和 @keyframes 規則。",
+      },
+    },
+  },
+  {
     slug: "css-border-radius-generator",
     category: "web",
     icon: "radius",

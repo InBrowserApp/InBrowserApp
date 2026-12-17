@@ -232,6 +232,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "crystal-unit-cell-viewer": () =>
     import("@tool/crystal-unit-cell-viewer/page"),
   "csr-generator": () => import("@tool/csr-generator/page"),
+  "css-animation-generator": () => import("@tool/css-animation-generator/page"),
   "css-border-radius-generator": () =>
     import("@tool/css-border-radius-generator/page"),
   "css-box-shadow-generator": () =>

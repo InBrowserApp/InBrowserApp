@@ -1,0 +1,4 @@
+{
+  "name": "Generator för CSS-animationer",
+  "description": "Skapa en CSS-animation med två nyckelbilder. Justera rörelse, rotation, skala, opacitet och tempo. Förhandsgranska och kopiera CSS-klassen och @keyframes."
+}

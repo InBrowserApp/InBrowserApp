@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל אנימציות CSS",
+    slug: "css-animation-generator",
+  },
+  {
+    category: "web",
     name: "מחולל פינות מעוגלות ב־CSS",
     slug: "css-border-radius-generator",
   },

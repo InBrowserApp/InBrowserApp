@@ -1,0 +1,4 @@
+{
+  "name": "Generador de animaciones CSS",
+  "description": "Crea una animación CSS con dos fotogramas clave. Ajusta el movimiento, la rotación, la escala, la opacidad y el ritmo. Previsualiza el resultado y copia la clase CSS y la regla @keyframes."
+}
