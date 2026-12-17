@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "finance",
+    name: "Công cụ tính ngân sách hằng tháng",
+    slug: "monthly-budget-calculator",
+  },
+  {
     category: "text",
     name: "Bộ Chuyển Đổi Mã Morse",
     slug: "morse-code-converter",

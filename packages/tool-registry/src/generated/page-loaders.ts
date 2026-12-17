@@ -684,6 +684,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "molecular-structure-viewer": () =>
     import("@tool/molecular-structure-viewer/page"),
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
+  "monthly-budget-calculator": () =>
+    import("@tool/monthly-budget-calculator/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mortgage-calculator": () => import("@tool/mortgage-calculator/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),

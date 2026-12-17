@@ -73002,6 +73002,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["display-tests"],
   },
   {
+    slug: "monthly-budget-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "monthly budget calculator",
+      "budget planner",
+      "household budget",
+      "personal finance",
+      "monthly expenses",
+      "income and expenses",
+      "budget shortfall",
+      "take-home pay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الميزانية الشهرية",
+        description:
+          "قارن صافي راتبك بنفقات الأسرة ومدخراتك المخططة. أدخل مبالغ أسبوعية أو كل أسبوعين أو شهرية أو سنوية لمعرفة الفائض أو العجز الشهري.",
+      },
+      de: {
+        name: "Haushaltsrechner",
+        description:
+          "Berechne, wie viel dir monatlich bleibt oder fehlt. Vergleiche Nettolohn, Ausgaben und Sparbeträge pro Woche, alle zwei Wochen, pro Monat oder pro Jahr.",
+      },
+      en: {
+        name: "Monthly Budget Calculator",
+        description:
+          "Compare take-home pay, household expenses and planned savings. Mix weekly, biweekly, monthly and yearly amounts to see your monthly balance or shortfall.",
+      },
+      es: {
+        name: "Calculadora de presupuesto mensual",
+        description:
+          "Compara tu sueldo neto, los gastos del hogar y el ahorro previsto. Combina importes semanales, cada dos semanas, mensuales o anuales para ver cuánto te sobra o te falta al mes.",
+      },
+      fr: {
+        name: "Calculateur de budget mensuel",
+        description:
+          "Comparez salaire net, dépenses du foyer et épargne prévue. Saisissez les montants selon leur fréquence pour connaître votre excédent ou votre déficit mensuel.",
+      },
+      he: {
+        name: "מחשבון תקציב חודשי",
+        description:
+          "השוו את השכר נטו להוצאות משק הבית ולחיסכון המתוכנן. הזינו סכומים שבועיים, אחת לשבועיים, חודשיים או שנתיים ובדקו כמה נשאר או חסר בכל חודש.",
+      },
+      hi: {
+        name: "मासिक बजट कैलकुलेटर",
+        description:
+          "हाथ में मिलने वाली सैलरी, घरेलू खर्च और बचत की तुलना करें। हर हफ़्ते, दो हफ़्ते, महीने या साल की रकम से जानें कि महीने में कितना पैसा बचेगा या कम पड़ेगा।",
+      },
+      id: {
+        name: "Kalkulator Anggaran Bulanan",
+        description:
+          "Hitung sisa atau kekurangan anggaran bulanan dari gaji bersih, pengeluaran, dan tabungan mingguan, dua mingguan, bulanan, atau tahunan.",
+      },
+      it: {
+        name: "Calcolatore del budget mensile",
+        description:
+          "Confronta stipendio netto, spese di casa e risparmi previsti. Inserisci gli importi con le rispettive frequenze per scoprire quanto ti resta o ti manca ogni mese.",
+      },
+      ja: {
+        name: "家計の月間予算シミュレーター",
+        description:
+          "手取り給与や生活費、貯蓄予定額を週ごと、2週間ごと、月ごと、年ごとに入力。月平均の収支を計算し、手元に残る金額や不足額を確認できます。",
+      },
+      ko: {
+        name: "월 예산 계산기",
+        description:
+          "실수령 급여, 생활비, 저축 예정액을 매주, 2주마다, 매월, 매년 중 원하는 주기로 입력하세요. 월평균 수입과 지출을 비교해 남는 금액이나 부족한 금액을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Bajet Bulanan",
+        description:
+          "Kira baki atau kekurangan bajet bulanan berdasarkan gaji bersih, perbelanjaan dan simpanan. Pilih kekerapan bagi setiap amaun.",
+      },
+      nl: {
+        name: "Maandbegroting maken",
+        description:
+          "Bereken hoeveel je per maand overhoudt of tekortkomt na je uitgaven en spaargeld. Vul inkomsten en kosten per week, twee weken, maand of jaar in.",
+      },
+      no: {
+        name: "Budsjettkalkulator",
+        description:
+          "Se hvor mye du har til overs eller mangler hver måned etter utgifter og sparing. Oppgi beløp per uke, annenhver uke, per måned eller per år.",
+      },
+      pl: {
+        name: "Kalkulator budżetu domowego",
+        description:
+          "Oblicz, ile zostaje lub brakuje co miesiąc po uwzględnieniu wydatków i oszczędności. Podaj kwoty za tydzień, dwa tygodnie, miesiąc lub rok.",
+      },
+      pt: {
+        name: "Calculadora de orçamento mensal",
+        description:
+          "Compare salário líquido, despesas da casa e o valor que pretende guardar. Combine diferentes frequências para descobrir quanto sobra ou falta por mês.",
+      },
+      ru: {
+        name: "Калькулятор семейного бюджета",
+        description:
+          "Сравните доходы, расходы и накопления за месяц. Укажите суммы за неделю, две недели, месяц или год и узнайте, сколько денег останется или не хватит.",
+      },
+      sv: {
+        name: "Budgetkalkyl",
+        description:
+          "Se hur mycket du har kvar eller saknar varje månad efter utgifter och sparande. Ange belopp per vecka, varannan vecka, per månad eller per år.",
+      },
+      th: {
+        name: "เครื่องคำนวณงบประมาณรายเดือน",
+        description:
+          "เปรียบเทียบรายได้สุทธิ ค่าใช้จ่ายในครัวเรือน และเงินที่ตั้งใจออม กรอกยอดรายสัปดาห์ ทุก 2 สัปดาห์ รายเดือน หรือรายปี เพื่อดูว่าแต่ละเดือนมีเงินเหลือหรือขาดเท่าไร",
+      },
+      tr: {
+        name: "Aylık Bütçe Hesaplama",
+        description:
+          "Net maaşınızı, ev giderlerinizi ve planladığınız birikimi karşılaştırın. Farklı dönemlere ait tutarları girerek aylık bütçe fazlasını veya açığını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính ngân sách hằng tháng",
+        description:
+          "So sánh lương thực nhận, chi tiêu gia đình và tiền dự định tiết kiệm. Nhập số tiền theo tuần, hai tuần, tháng hoặc năm để xem mỗi tháng còn dư hay thiếu bao nhiêu.",
+      },
+      "zh-CN": {
+        name: "月度预算计算器",
+        description:
+          "输入到手工资、家庭开支和计划储蓄金额，分别选择每周、每两周、每月或每年，算出平均每月的结余或缺口。",
+      },
+      "zh-TW": {
+        name: "每月預算計算機",
+        description:
+          "輸入實領薪資、家庭支出與預計儲蓄金額，依各項收支選擇每週、每兩週、每月或每年，算出平均每月的結餘或缺口。",
+      },
+    },
+    relatedTools: [
+      "savings-goal-calculator",
+      "hourly-to-salary-calculator",
+      "loan-payoff-calculator",
+      "mortgage-calculator",
+    ],
+  },
+  {
     slug: "morse-code-converter",
     category: "text",
     icon: "file-text",
@@ -197507,6 +197645,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
+  },
+  "monthly-budget-calculator": {
+    slug: "monthly-budget-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "monthly budget calculator",
+      "budget planner",
+      "household budget",
+      "personal finance",
+      "monthly expenses",
+      "income and expenses",
+      "budget shortfall",
+      "take-home pay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الميزانية الشهرية",
+        description:
+          "قارن صافي راتبك بنفقات الأسرة ومدخراتك المخططة. أدخل مبالغ أسبوعية أو كل أسبوعين أو شهرية أو سنوية لمعرفة الفائض أو العجز الشهري.",
+      },
+      de: {
+        name: "Haushaltsrechner",
+        description:
+          "Berechne, wie viel dir monatlich bleibt oder fehlt. Vergleiche Nettolohn, Ausgaben und Sparbeträge pro Woche, alle zwei Wochen, pro Monat oder pro Jahr.",
+      },
+      en: {
+        name: "Monthly Budget Calculator",
+        description:
+          "Compare take-home pay, household expenses and planned savings. Mix weekly, biweekly, monthly and yearly amounts to see your monthly balance or shortfall.",
+      },
+      es: {
+        name: "Calculadora de presupuesto mensual",
+        description:
+          "Compara tu sueldo neto, los gastos del hogar y el ahorro previsto. Combina importes semanales, cada dos semanas, mensuales o anuales para ver cuánto te sobra o te falta al mes.",
+      },
+      fr: {
+        name: "Calculateur de budget mensuel",
+        description:
+          "Comparez salaire net, dépenses du foyer et épargne prévue. Saisissez les montants selon leur fréquence pour connaître votre excédent ou votre déficit mensuel.",
+      },
+      he: {
+        name: "מחשבון תקציב חודשי",
+        description:
+          "השוו את השכר נטו להוצאות משק הבית ולחיסכון המתוכנן. הזינו סכומים שבועיים, אחת לשבועיים, חודשיים או שנתיים ובדקו כמה נשאר או חסר בכל חודש.",
+      },
+      hi: {
+        name: "मासिक बजट कैलकुलेटर",
+        description:
+          "हाथ में मिलने वाली सैलरी, घरेलू खर्च और बचत की तुलना करें। हर हफ़्ते, दो हफ़्ते, महीने या साल की रकम से जानें कि महीने में कितना पैसा बचेगा या कम पड़ेगा।",
+      },
+      id: {
+        name: "Kalkulator Anggaran Bulanan",
+        description:
+          "Hitung sisa atau kekurangan anggaran bulanan dari gaji bersih, pengeluaran, dan tabungan mingguan, dua mingguan, bulanan, atau tahunan.",
+      },
+      it: {
+        name: "Calcolatore del budget mensile",
+        description:
+          "Confronta stipendio netto, spese di casa e risparmi previsti. Inserisci gli importi con le rispettive frequenze per scoprire quanto ti resta o ti manca ogni mese.",
+      },
+      ja: {
+        name: "家計の月間予算シミュレーター",
+        description:
+          "手取り給与や生活費、貯蓄予定額を週ごと、2週間ごと、月ごと、年ごとに入力。月平均の収支を計算し、手元に残る金額や不足額を確認できます。",
+      },
+      ko: {
+        name: "월 예산 계산기",
+        description:
+          "실수령 급여, 생활비, 저축 예정액을 매주, 2주마다, 매월, 매년 중 원하는 주기로 입력하세요. 월평균 수입과 지출을 비교해 남는 금액이나 부족한 금액을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Bajet Bulanan",
+        description:
+          "Kira baki atau kekurangan bajet bulanan berdasarkan gaji bersih, perbelanjaan dan simpanan. Pilih kekerapan bagi setiap amaun.",
+      },
+      nl: {
+        name: "Maandbegroting maken",
+        description:
+          "Bereken hoeveel je per maand overhoudt of tekortkomt na je uitgaven en spaargeld. Vul inkomsten en kosten per week, twee weken, maand of jaar in.",
+      },
+      no: {
+        name: "Budsjettkalkulator",
+        description:
+          "Se hvor mye du har til overs eller mangler hver måned etter utgifter og sparing. Oppgi beløp per uke, annenhver uke, per måned eller per år.",
+      },
+      pl: {
+        name: "Kalkulator budżetu domowego",
+        description:
+          "Oblicz, ile zostaje lub brakuje co miesiąc po uwzględnieniu wydatków i oszczędności. Podaj kwoty za tydzień, dwa tygodnie, miesiąc lub rok.",
+      },
+      pt: {
+        name: "Calculadora de orçamento mensal",
+        description:
+          "Compare salário líquido, despesas da casa e o valor que pretende guardar. Combine diferentes frequências para descobrir quanto sobra ou falta por mês.",
+      },
+      ru: {
+        name: "Калькулятор семейного бюджета",
+        description:
+          "Сравните доходы, расходы и накопления за месяц. Укажите суммы за неделю, две недели, месяц или год и узнайте, сколько денег останется или не хватит.",
+      },
+      sv: {
+        name: "Budgetkalkyl",
+        description:
+          "Se hur mycket du har kvar eller saknar varje månad efter utgifter och sparande. Ange belopp per vecka, varannan vecka, per månad eller per år.",
+      },
+      th: {
+        name: "เครื่องคำนวณงบประมาณรายเดือน",
+        description:
+          "เปรียบเทียบรายได้สุทธิ ค่าใช้จ่ายในครัวเรือน และเงินที่ตั้งใจออม กรอกยอดรายสัปดาห์ ทุก 2 สัปดาห์ รายเดือน หรือรายปี เพื่อดูว่าแต่ละเดือนมีเงินเหลือหรือขาดเท่าไร",
+      },
+      tr: {
+        name: "Aylık Bütçe Hesaplama",
+        description:
+          "Net maaşınızı, ev giderlerinizi ve planladığınız birikimi karşılaştırın. Farklı dönemlere ait tutarları girerek aylık bütçe fazlasını veya açığını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính ngân sách hằng tháng",
+        description:
+          "So sánh lương thực nhận, chi tiêu gia đình và tiền dự định tiết kiệm. Nhập số tiền theo tuần, hai tuần, tháng hoặc năm để xem mỗi tháng còn dư hay thiếu bao nhiêu.",
+      },
+      "zh-CN": {
+        name: "月度预算计算器",
+        description:
+          "输入到手工资、家庭开支和计划储蓄金额，分别选择每周、每两周、每月或每年，算出平均每月的结余或缺口。",
+      },
+      "zh-TW": {
+        name: "每月預算計算機",
+        description:
+          "輸入實領薪資、家庭支出與預計儲蓄金額，依各項收支選擇每週、每兩週、每月或每年，算出平均每月的結餘或缺口。",
+      },
+    },
+    relatedTools: [
+      "savings-goal-calculator",
+      "hourly-to-salary-calculator",
+      "loan-payoff-calculator",
+      "mortgage-calculator",
+    ],
   },
   "morse-code-converter": {
     slug: "morse-code-converter",

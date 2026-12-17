@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "finance",
+    name: "Калькулятор семейного бюджета",
+    slug: "monthly-budget-calculator",
+  },
+  {
     category: "text",
     name: "Конвертер кода Морзе",
     slug: "morse-code-converter",
