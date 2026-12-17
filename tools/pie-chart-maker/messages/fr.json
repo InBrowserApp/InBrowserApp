@@ -1,0 +1,19 @@
+{
+  "title": "Titre du graphique (facultatif)",
+  "data": "Catégories et valeurs",
+  "hint": "Une catégorie par ligne. Séparez le libellé et la valeur par deux-points ou une tabulation.",
+  "sampleTitle": "Nos trajets domicile-travail",
+  "sample": "Train: 18\nVoiture: 12\nVélo: 6\nMarche: 4",
+  "clear": "Tout effacer",
+  "example": "Charger un exemple",
+  "pie": "Graphique à secteurs",
+  "donut": "Graphique en anneau",
+  "total": "Total",
+  "png": "Télécharger le PNG",
+  "svg": "Télécharger le SVG",
+  "empty": "Saisissez une catégorie et une valeur pour créer le graphique.",
+  "invalid": "Vérifiez la ligne {line}. Saisissez un libellé et un nombre positif ou nul, avec au maximum 12 chiffres avant la virgule et 4 après. Omettez les séparateurs de milliers.",
+  "limit": "Utilisez au maximum 10 catégories, 30 caractères par libellé et 45 pour le titre.",
+  "zero": "Saisissez au moins une valeur supérieure à zéro.",
+  "failed": "Impossible de créer le PNG. Essayez de télécharger le SVG."
+}

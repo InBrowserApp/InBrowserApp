@@ -1,0 +1,19 @@
+{
+  "title": "Tajuk carta (pilihan)",
+  "data": "Kategori dan nilai",
+  "hint": "Satu kategori setiap baris. Asingkan label dan nilai dengan titik bertindih atau tab.",
+  "sampleTitle": "Cara kami ke tempat kerja",
+  "sample": "Kereta api: 18\nKereta: 12\nBasikal: 6\nBerjalan kaki: 4",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "pie": "Carta pai",
+  "donut": "Carta donat",
+  "total": "Jumlah",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "empty": "Masukkan kategori dan nilai untuk menghasilkan carta.",
+  "invalid": "Semak baris {line}. Masukkan label dan nombor sifar atau positif dengan maksimum 12 digit sebelum titik perpuluhan dan 4 digit selepasnya. Jangan gunakan pemisah ribu.",
+  "limit": "Gunakan maksimum 10 kategori, 30 aksara bagi setiap label dan 45 aksara untuk tajuk.",
+  "zero": "Masukkan sekurang-kurangnya satu nilai yang lebih besar daripada sifar.",
+  "failed": "Fail PNG tidak dapat dihasilkan. Cuba muat turun SVG."
+}

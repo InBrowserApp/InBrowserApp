@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di grafici a torta",
+  "description": "Crea un grafico a torta o ad anello a partire da categorie e valori. Calcola le percentuali in automatico e scarica il grafico con titolo e legenda in PNG o SVG."
+}

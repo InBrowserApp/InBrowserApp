@@ -1,0 +1,19 @@
+{
+  "title": "Título do gráfico (opcional)",
+  "data": "Categorias e valores",
+  "hint": "Uma categoria por linha. Separe o rótulo do valor com dois-pontos ou uma tabulação.",
+  "sampleTitle": "Como vamos ao trabalho",
+  "sample": "Trem: 18\nCarro: 12\nBicicleta: 6\nA pé: 4",
+  "clear": "Limpar tudo",
+  "example": "Carregar exemplo",
+  "pie": "Gráfico de pizza",
+  "donut": "Gráfico de rosca",
+  "total": "Total",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "empty": "Insira uma categoria e um valor para criar o gráfico.",
+  "invalid": "Confira a linha {line}. Insira um rótulo e um número maior ou igual a zero, com até 12 dígitos inteiros e 4 casas decimais. Não use separadores de milhar.",
+  "limit": "Use até 10 categorias, 30 caracteres por rótulo e 45 para o título.",
+  "zero": "Insira pelo menos um valor maior que zero.",
+  "failed": "Não foi possível criar o PNG. Tente baixar o SVG."
+}

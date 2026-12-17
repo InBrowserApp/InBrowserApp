@@ -1,0 +1,19 @@
+{
+  "title": "Diagrammtitel (optional)",
+  "data": "Kategorien und Werte",
+  "hint": "Eine Kategorie pro Zeile. Trenne Bezeichnung und Wert mit einem Doppelpunkt oder Tabulator.",
+  "sampleTitle": "So kommen wir zur Arbeit",
+  "sample": "Zug: 18\nAuto: 12\nFahrrad: 6\nZu Fuß: 4",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "pie": "Kreisdiagramm",
+  "donut": "Ringdiagramm",
+  "total": "Gesamt",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "empty": "Gib eine Kategorie und einen Wert ein, um ein Diagramm zu erstellen.",
+  "invalid": "Prüfe Zeile {line}. Gib eine Bezeichnung und eine Zahl ab 0 mit höchstens 12 Stellen vor und 4 Stellen nach dem Komma ein. Lass Tausendertrennzeichen weg.",
+  "limit": "Verwende höchstens 10 Kategorien, 30 Zeichen je Bezeichnung und 45 Zeichen für den Titel.",
+  "zero": "Gib mindestens einen Wert größer als null ein.",
+  "failed": "Die PNG-Datei konnte nicht erstellt werden. Versuche, die SVG-Datei herunterzuladen."
+}

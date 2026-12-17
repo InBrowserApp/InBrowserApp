@@ -1,0 +1,19 @@
+{
+  "title": "Tiêu đề biểu đồ (không bắt buộc)",
+  "data": "Danh mục và giá trị",
+  "hint": "Mỗi dòng một danh mục. Ngăn cách tên và giá trị bằng dấu hai chấm hoặc ký tự tab.",
+  "sampleTitle": "Cách chúng ta đi làm",
+  "sample": "Tàu hỏa: 18\nÔ tô: 12\nXe đạp: 6\nĐi bộ: 4",
+  "clear": "Xóa hết",
+  "example": "Tải ví dụ",
+  "pie": "Biểu đồ tròn",
+  "donut": "Biểu đồ vành khuyên",
+  "total": "Tổng",
+  "png": "Tải PNG",
+  "svg": "Tải SVG",
+  "empty": "Nhập tên danh mục và giá trị để vẽ biểu đồ.",
+  "invalid": "Kiểm tra dòng {line}. Nhập tên và một số không âm có tối đa 12 chữ số ở phần nguyên và 4 chữ số ở phần thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "limit": "Nhập tối đa 10 danh mục. Mỗi tên danh mục dài tối đa 30 ký tự và tiêu đề tối đa 45 ký tự.",
+  "zero": "Nhập ít nhất một giá trị lớn hơn 0.",
+  "failed": "Không thể tạo tệp PNG. Hãy thử tải tệp SVG."
+}

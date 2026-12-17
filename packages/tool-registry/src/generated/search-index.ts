@@ -85251,6 +85251,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pie-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["math"],
+    icon: "chart-pie",
+    tags: [
+      "pie chart maker",
+      "pie graph",
+      "circle graph",
+      "pie chart generator",
+      "donut chart",
+      "doughnut chart",
+      "percentage graph",
+      "category shares",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط دائري",
+        description:
+          "أنشئ مخططًا دائريًا أو حلقيًا من الفئات والقيم. تُحسب النسب المئوية تلقائيًا، ويمكنك تنزيل المخطط مع العنوان ومفتاح الألوان بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Kreisdiagramm erstellen",
+        description:
+          "Erstelle ein Kreis- oder Ringdiagramm mit automatisch berechneten Prozentanteilen. Lade das Diagramm mit Titel und Legende als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Pie Chart Maker",
+        description:
+          "Create a pie or doughnut chart from categories and values. Calculate percentages automatically and download a PNG or SVG with a title and legend.",
+      },
+      es: {
+        name: "Generador de gráficos circulares",
+        description:
+          "Crea un gráfico circular o de anillo con tus categorías y valores. Calcula los porcentajes automáticamente y descarga el gráfico con título y leyenda en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de diagrammes circulaires",
+        description:
+          "Créez un graphique à secteurs ou en anneau à partir de vos données. Les pourcentages sont calculés automatiquement. Téléchargez le PNG ou le SVG avec titre et légende.",
+      },
+      he: {
+        name: "מחולל תרשימי עוגה",
+        description:
+          "צרו תרשים עוגה או טבעת מקטגוריות וערכים. האחוזים מחושבים אוטומטית ותוכלו להוריד את התרשים עם כותרת ומקרא כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "पाई चार्ट मेकर",
+        description:
+          "श्रेणियों और उनके मानों से पाई या डोनट चार्ट बनाएँ। प्रतिशत अपने आप निकलता है। शीर्षक और रंगों की कुंजी के साथ चार्ट PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Lingkaran",
+        description:
+          "Buat diagram lingkaran atau donat dari kategori dan nilai. Persentase dihitung otomatis. Unduh diagram beserta judul dan legenda dalam format PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a torta",
+        description:
+          "Crea un grafico a torta o ad anello a partire da categorie e valori. Calcola le percentuali in automatico e scarica il grafico con titolo e legenda in PNG o SVG.",
+      },
+      ja: {
+        name: "円グラフ作成ツール",
+        description:
+          "項目名と数値を入力して円グラフやドーナツグラフを作成。各項目の割合を自動で計算し、タイトルと凡例付きのグラフを PNG または SVG 形式で保存できます。",
+      },
+      ko: {
+        name: "원그래프 만들기",
+        description:
+          "항목과 값을 입력해 원그래프나 도넛형 차트를 만드세요. 항목별 백분율이 자동으로 계산되며 제목과 범례가 포함된 그래프를 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Carta Pai",
+        description:
+          "Cipta carta pai atau donat daripada kategori dan nilai. Peratusan dikira secara automatik. Muat turun carta dengan tajuk dan petunjuk dalam format PNG atau SVG.",
+      },
+      nl: {
+        name: "Cirkeldiagram maken",
+        description:
+          "Maak een cirkel- of ringdiagram van categorieën en waarden. Laat de percentages berekenen en download het diagram met titel en legenda als PNG of SVG.",
+      },
+      no: {
+        name: "Lag sektordiagram",
+        description:
+          "Lag et sektor- eller hjuldiagram av kategorier og verdier. Få prosentandelene beregnet automatisk og last ned PNG eller SVG med tittel og tegnforklaring.",
+      },
+      pl: {
+        name: "Generator wykresów kołowych",
+        description:
+          "Utwórz wykres kołowy lub pierścieniowy z kategorii i wartości. Generator obliczy procenty. Pobierz wykres z tytułem i legendą w formacie PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de pizza",
+        description:
+          "Crie um gráfico de pizza ou de rosca com categorias e valores. Calcule as porcentagens automaticamente e baixe o gráfico com título e legenda em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение круговой диаграммы",
+        description:
+          "Создайте круговую или кольцевую диаграмму по категориям и значениям. Проценты рассчитаются автоматически. Скачайте PNG или SVG с заголовком и легендой.",
+      },
+      sv: {
+        name: "Skapa cirkeldiagram",
+        description:
+          "Skapa ett cirkel- eller ringdiagram av kategorier och värden. Procentandelarna räknas ut automatiskt. Ladda ner PNG eller SVG med rubrik och teckenförklaring.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิวงกลม",
+        description:
+          "ป้อนชื่อหมวดหมู่และค่าเพื่อสร้างแผนภูมิวงกลมหรือแผนภูมิโดนัท คำนวณเปอร์เซ็นต์อัตโนมัติและดาวน์โหลดเป็นไฟล์ PNG หรือ SVG พร้อมชื่อแผนภูมิและคำอธิบายสี",
+      },
+      tr: {
+        name: "Pasta Grafiği Oluşturucu",
+        description:
+          "Kategori ve değerleri girerek pasta veya halka grafiği oluşturun. Yüzdeler otomatik hesaplanır. Grafiği başlık ve göstergeyle birlikte PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ tròn",
+        description:
+          "Nhập danh mục và giá trị để vẽ biểu đồ tròn hoặc biểu đồ vành khuyên. Tỷ lệ phần trăm được tính tự động. Tải biểu đồ có tiêu đề và chú giải dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线饼图生成器",
+        description:
+          "输入类别和数值，在线制作饼图或圆环图。自动计算各项占比，下载带标题和图例的 PNG 或 SVG 图表。",
+      },
+      "zh-TW": {
+        name: "線上圓餅圖產生器",
+        description:
+          "輸入類別和數值，製作圓餅圖或環圈圖。自動計算各類別的百分比，並下載含標題和圖例的 PNG 或 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "pixel-art-editor",
     category: "image",
     icon: "film",

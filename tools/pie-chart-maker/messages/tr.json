@@ -1,0 +1,19 @@
+{
+  "title": "Grafik başlığı (isteğe bağlı)",
+  "data": "Kategoriler ve değerler",
+  "hint": "Her satıra bir kategori yazın. Etiket ile değeri iki nokta veya sekme karakteriyle ayırın.",
+  "sampleTitle": "İşe nasıl gidiyoruz?",
+  "sample": "Tren: 18\nOtomobil: 12\nBisiklet: 6\nYürüyerek: 4",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "pie": "Pasta grafiği",
+  "donut": "Halka grafiği",
+  "total": "Toplam",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "empty": "Grafik oluşturmak için bir kategori ve değer girin.",
+  "invalid": "{line}. satırı kontrol edin. Bir etiket ve sıfır veya daha büyük bir sayı girin. Virgülden önce en fazla 12, sonra en fazla 4 rakam kullanın. Binlik ayırıcı eklemeyin.",
+  "limit": "En fazla 10 kategori kullanın. Etiketler 30, başlık 45 karakteri geçmemelidir.",
+  "zero": "Sıfırdan büyük en az bir değer girin.",
+  "failed": "PNG oluşturulamadı. SVG dosyasını indirmeyi deneyin."
+}

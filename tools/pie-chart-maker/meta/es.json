@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos circulares",
+  "description": "Crea un gráfico circular o de anillo con tus categorías y valores. Calcula los porcentajes automáticamente y descarga el gráfico con título y leyenda en PNG o SVG."
+}

@@ -41,6 +41,7 @@ export {
   Captions,
   ChartNoAxesColumnIncreasing,
   ChartCandlestick,
+  ChartPie,
   ChartSpline,
   Circle,
   CircleDot,

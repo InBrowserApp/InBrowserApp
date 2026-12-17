@@ -1,0 +1,19 @@
+{
+  "title": "Judul diagram (opsional)",
+  "data": "Kategori dan nilai",
+  "hint": "Satu kategori per baris. Pisahkan label dan nilai dengan titik dua atau tab.",
+  "sampleTitle": "Cara kami pergi ke tempat kerja",
+  "sample": "Kereta api: 18\nMobil: 12\nSepeda: 6\nJalan kaki: 4",
+  "clear": "Hapus semua",
+  "example": "Muat contoh",
+  "pie": "Diagram lingkaran",
+  "donut": "Diagram donat",
+  "total": "Total",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "empty": "Masukkan kategori dan nilai untuk membuat diagram.",
+  "invalid": "Periksa baris {line}. Masukkan label dan bilangan nonnegatif dengan maksimal 12 digit sebelum koma dan 4 digit setelahnya. Jangan gunakan pemisah ribuan.",
+  "limit": "Gunakan maksimal 10 kategori, 30 karakter per label, dan 45 karakter untuk judul.",
+  "zero": "Masukkan setidaknya satu nilai yang lebih besar dari nol.",
+  "failed": "PNG tidak dapat dibuat. Coba unduh SVG."
+}

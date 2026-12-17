@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów kołowych",
+  "description": "Utwórz wykres kołowy lub pierścieniowy z kategorii i wartości. Generator obliczy procenty. Pobierz wykres z tytułem i legendą w formacie PNG lub SVG."
+}
