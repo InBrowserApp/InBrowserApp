@@ -64886,6 +64886,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["apng-compressor", "gif-to-apng-converter", "apng-maker"],
   },
   {
+    slug: "line-graph-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-line",
+    tags: [
+      "line graph maker",
+      "line chart maker",
+      "line graph generator",
+      "multiple lines",
+      "plot spreadsheet data",
+      "trend chart",
+      "time series",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء رسم بياني خطي",
+        description:
+          "الصق بيانات من جدول لإنشاء رسم بياني يضم ما يصل إلى أربعة خطوط. قارن الاتجاهات على مقياس واحد ونزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Liniendiagramm erstellen",
+        description:
+          "Erstelle aus Tabellendaten ein Liniendiagramm mit bis zu vier Linien. Vergleiche Trends auf derselben Skala und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Line Graph Maker",
+        description:
+          "Paste spreadsheet data to make a line graph with up to four lines. Compare trends on a shared scale and download the chart as a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de líneas",
+        description:
+          "Pega datos de una hoja de cálculo para crear un gráfico de hasta cuatro líneas. Compara tendencias en una misma escala y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de graphiques en courbes",
+        description:
+          "Collez les données d’un tableur pour tracer jusqu’à quatre courbes. Comparez les tendances sur une même échelle et téléchargez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל גרפים קוויים",
+        description:
+          "הדביקו נתונים מגיליון אלקטרוני כדי ליצור גרף עם עד ארבעה קווים. השוו מגמות על אותו סולם והורידו את הגרף כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "लाइन ग्राफ़ मेकर",
+        description:
+          "स्प्रेडशीट से डेटा पेस्ट करके चार रेखाओं तक का लाइन ग्राफ़ बनाएँ। एक ही पैमाने पर रुझानों की तुलना करें और ग्राफ़ को PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Grafik Garis",
+        description:
+          "Tempel data dari spreadsheet untuk membuat grafik dengan hingga empat garis. Bandingkan tren pada skala yang sama dan unduh grafik sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a linee",
+        description:
+          "Incolla i dati di un foglio di calcolo per tracciare fino a quattro linee. Confronta gli andamenti sulla stessa scala e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "折れ線グラフ作成ツール",
+        description:
+          "表計算ソフトからデータを貼り付けて、最大4本の折れ線を描けます。同じ目盛りで推移を比較し、グラフを PNG または SVG 形式で保存できます。",
+      },
+      ko: {
+        name: "꺾은선 그래프 만들기",
+        description:
+          "스프레드시트 데이터를 붙여넣어 최대 4개의 선으로 꺾은선 그래프를 만드세요. 같은 눈금으로 추세를 비교하고 그래프를 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Graf Garisan",
+        description:
+          "Tampal data hamparan untuk menghasilkan graf dengan sehingga empat garisan. Bandingkan trend pada skala yang sama dan muat turun graf dalam format PNG atau SVG.",
+      },
+      nl: {
+        name: "Lijndiagram maken",
+        description:
+          "Plak gegevens uit een spreadsheet en maak een lijndiagram met maximaal vier lijnen. Vergelijk trends op dezelfde schaal en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag linjediagram",
+        description:
+          "Lim inn data fra et regneark og lag et linjediagram med opptil fire linjer. Sammenlign trender på samme skala og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów liniowych",
+        description:
+          "Wklej dane z arkusza i utwórz wykres liniowy z maksymalnie czterema seriami danych. Porównaj trendy na wspólnej skali i pobierz wykres jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de linhas",
+        description:
+          "Cole dados de uma planilha para criar um gráfico com até quatro linhas. Compare tendências na mesma escala e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение линейного графика",
+        description:
+          "Вставьте данные из таблицы и постройте график для 1–4 рядов данных. Сравните динамику на одной шкале и скачайте график в формате PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa linjediagram",
+        description:
+          "Klistra in data från ett kalkylblad och skapa ett linjediagram med högst fyra linjer. Jämför trender på samma skala och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟเส้น",
+        description:
+          "วางข้อมูลจากสเปรดชีตเพื่อสร้างกราฟเส้นได้สูงสุด 4 เส้น เปรียบเทียบแนวโน้มด้วยมาตราส่วนเดียวกัน แล้วดาวน์โหลดกราฟเป็นไฟล์ PNG หรือ SVG",
+      },
+      tr: {
+        name: "Çizgi Grafik Oluşturucu",
+        description:
+          "Tablo verilerini yapıştırarak en fazla dört çizgi içeren bir grafik oluşturun. Eğilimleri aynı ölçekte karşılaştırın ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ đường",
+        description:
+          "Dán dữ liệu từ bảng tính để vẽ biểu đồ có tối đa 4 đường. So sánh xu hướng trên cùng một thang đo và tải biểu đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线折线图生成器",
+        description:
+          "粘贴电子表格数据，在线制作最多含 4 条折线的图表。在同一刻度下比较变化趋势，并下载 PNG 或 SVG 图表。",
+      },
+      "zh-TW": {
+        name: "線上折線圖產生器",
+        description:
+          "貼上試算表資料，製作最多含 4 條折線的圖表。使用相同刻度比較變化趨勢，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "bar-chart-maker",
+      "pie-chart-maker",
+      "error-bar-graph-maker",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "linear-regression-calculator",
     category: "math",
     icon: "activity",
@@ -191472,6 +191611,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["apng-compressor", "gif-to-apng-converter", "apng-maker"],
+  },
+  "line-graph-maker": {
+    slug: "line-graph-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-line",
+    tags: [
+      "line graph maker",
+      "line chart maker",
+      "line graph generator",
+      "multiple lines",
+      "plot spreadsheet data",
+      "trend chart",
+      "time series",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء رسم بياني خطي",
+        description:
+          "الصق بيانات من جدول لإنشاء رسم بياني يضم ما يصل إلى أربعة خطوط. قارن الاتجاهات على مقياس واحد ونزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Liniendiagramm erstellen",
+        description:
+          "Erstelle aus Tabellendaten ein Liniendiagramm mit bis zu vier Linien. Vergleiche Trends auf derselben Skala und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Line Graph Maker",
+        description:
+          "Paste spreadsheet data to make a line graph with up to four lines. Compare trends on a shared scale and download the chart as a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de líneas",
+        description:
+          "Pega datos de una hoja de cálculo para crear un gráfico de hasta cuatro líneas. Compara tendencias en una misma escala y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de graphiques en courbes",
+        description:
+          "Collez les données d’un tableur pour tracer jusqu’à quatre courbes. Comparez les tendances sur une même échelle et téléchargez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל גרפים קוויים",
+        description:
+          "הדביקו נתונים מגיליון אלקטרוני כדי ליצור גרף עם עד ארבעה קווים. השוו מגמות על אותו סולם והורידו את הגרף כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "लाइन ग्राफ़ मेकर",
+        description:
+          "स्प्रेडशीट से डेटा पेस्ट करके चार रेखाओं तक का लाइन ग्राफ़ बनाएँ। एक ही पैमाने पर रुझानों की तुलना करें और ग्राफ़ को PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Grafik Garis",
+        description:
+          "Tempel data dari spreadsheet untuk membuat grafik dengan hingga empat garis. Bandingkan tren pada skala yang sama dan unduh grafik sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a linee",
+        description:
+          "Incolla i dati di un foglio di calcolo per tracciare fino a quattro linee. Confronta gli andamenti sulla stessa scala e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "折れ線グラフ作成ツール",
+        description:
+          "表計算ソフトからデータを貼り付けて、最大4本の折れ線を描けます。同じ目盛りで推移を比較し、グラフを PNG または SVG 形式で保存できます。",
+      },
+      ko: {
+        name: "꺾은선 그래프 만들기",
+        description:
+          "스프레드시트 데이터를 붙여넣어 최대 4개의 선으로 꺾은선 그래프를 만드세요. 같은 눈금으로 추세를 비교하고 그래프를 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Graf Garisan",
+        description:
+          "Tampal data hamparan untuk menghasilkan graf dengan sehingga empat garisan. Bandingkan trend pada skala yang sama dan muat turun graf dalam format PNG atau SVG.",
+      },
+      nl: {
+        name: "Lijndiagram maken",
+        description:
+          "Plak gegevens uit een spreadsheet en maak een lijndiagram met maximaal vier lijnen. Vergelijk trends op dezelfde schaal en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag linjediagram",
+        description:
+          "Lim inn data fra et regneark og lag et linjediagram med opptil fire linjer. Sammenlign trender på samme skala og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów liniowych",
+        description:
+          "Wklej dane z arkusza i utwórz wykres liniowy z maksymalnie czterema seriami danych. Porównaj trendy na wspólnej skali i pobierz wykres jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de linhas",
+        description:
+          "Cole dados de uma planilha para criar um gráfico com até quatro linhas. Compare tendências na mesma escala e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение линейного графика",
+        description:
+          "Вставьте данные из таблицы и постройте график для 1–4 рядов данных. Сравните динамику на одной шкале и скачайте график в формате PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa linjediagram",
+        description:
+          "Klistra in data från ett kalkylblad och skapa ett linjediagram med högst fyra linjer. Jämför trender på samma skala och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟเส้น",
+        description:
+          "วางข้อมูลจากสเปรดชีตเพื่อสร้างกราฟเส้นได้สูงสุด 4 เส้น เปรียบเทียบแนวโน้มด้วยมาตราส่วนเดียวกัน แล้วดาวน์โหลดกราฟเป็นไฟล์ PNG หรือ SVG",
+      },
+      tr: {
+        name: "Çizgi Grafik Oluşturucu",
+        description:
+          "Tablo verilerini yapıştırarak en fazla dört çizgi içeren bir grafik oluşturun. Eğilimleri aynı ölçekte karşılaştırın ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ đường",
+        description:
+          "Dán dữ liệu từ bảng tính để vẽ biểu đồ có tối đa 4 đường. So sánh xu hướng trên cùng một thang đo và tải biểu đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线折线图生成器",
+        description:
+          "粘贴电子表格数据，在线制作最多含 4 条折线的图表。在同一刻度下比较变化趋势，并下载 PNG 或 SVG 图表。",
+      },
+      "zh-TW": {
+        name: "線上折線圖產生器",
+        description:
+          "貼上試算表資料，製作最多含 4 條折線的圖表。使用相同刻度比較變化趨勢，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "bar-chart-maker",
+      "pie-chart-maker",
+      "error-bar-graph-maker",
+      "csv-editor",
+    ],
   },
   "linear-regression-calculator": {
     slug: "linear-regression-calculator",

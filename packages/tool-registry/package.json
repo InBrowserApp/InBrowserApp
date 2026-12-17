@@ -498,6 +498,7 @@
     "@tool/legacy-motorola-system-key-generator": "workspace:*",
     "@tool/lighting-diagram-editor": "workspace:*",
     "@tool/line-animated-sticker-checker": "workspace:*",
+    "@tool/line-graph-maker": "workspace:*",
     "@tool/linear-regression-calculator": "workspace:*",
     "@tool/linear-system-solver": "workspace:*",
     "@tool/list-comparer": "workspace:*",

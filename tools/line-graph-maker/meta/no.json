@@ -1,0 +1,4 @@
+{
+  "name": "Lag linjediagram",
+  "description": "Lim inn data fra et regneark og lag et linjediagram med opptil fire linjer. Sammenlign trender på samme skala og last ned diagrammet som PNG eller SVG."
+}

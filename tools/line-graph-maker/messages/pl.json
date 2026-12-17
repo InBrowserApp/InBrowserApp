@@ -1,0 +1,19 @@
+{
+  "title": "Tytuł wykresu (opcjonalnie)",
+  "data": "Dane wykresu",
+  "hint": "Zacznij od wiersza nagłówków. W każdym wierszu podaj etykietę i 1–4 wartości oddzielone tabulatorami, przecinkami lub średnikami. Odstępy między etykietami są równe.",
+  "sampleTitle": "Zamówienia tygodniowe",
+  "sample": "Tydzień,Online,W sklepie\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "zero": "Uwzględnij zero na osi pionowej",
+  "chart": "Wykres liniowy",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "empty": "Wklej tabelę z wierszem nagłówków i co najmniej dwoma wierszami danych.",
+  "header": "Nazwij pierwszą kolumnę i każdą z 1–4 serii danych. Każda seria musi mieć inną nazwę.",
+  "invalid": "Sprawdź wiersz {row}. Podaj etykietę i po jednej liczbie dla każdej serii. Użyj maksymalnie 9 cyfr przed przecinkiem i 4 po nim. Pomiń separatory tysięcy.",
+  "limit": "Użyj 2–60 wierszy danych, maksymalnie 20 znaków na etykietę lub nazwę kolumny i 45 znaków na tytuł.",
+  "format": "Sprawdź separatory i cudzysłowy w tabeli.",
+  "failed": "Nie udało się pobrać wykresu. Spróbuj użyć drugiego formatu."
+}

@@ -603,6 +603,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "lighting-diagram-editor": () => import("@tool/lighting-diagram-editor/page"),
   "line-animated-sticker-checker": () =>
     import("@tool/line-animated-sticker-checker/page"),
+  "line-graph-maker": () => import("@tool/line-graph-maker/page"),
   "linear-regression-calculator": () =>
     import("@tool/linear-regression-calculator/page"),
   "linear-system-solver": () => import("@tool/linear-system-solver/page"),

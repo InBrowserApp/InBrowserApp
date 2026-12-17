@@ -2458,6 +2458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-animated-sticker-checker",
   },
   {
+    category: "diagram",
+    name: "Liniendiagramm erstellen",
+    slug: "line-graph-maker",
+  },
+  {
     category: "math",
     name: "Rechner für lineare Regression",
     slug: "linear-regression-calculator",

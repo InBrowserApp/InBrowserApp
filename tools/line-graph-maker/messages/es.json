@@ -1,0 +1,19 @@
+{
+  "title": "Título del gráfico (opcional)",
+  "data": "Datos del gráfico",
+  "hint": "Empieza con una fila de encabezados. Escribe una etiqueta y de 1 a 4 valores por fila. Separa los campos con tabulaciones, comas o puntos y coma. Las etiquetas se sitúan a intervalos iguales.",
+  "sampleTitle": "Pedidos semanales",
+  "sample": "Semana,En línea,En tienda\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Borrar todo",
+  "example": "Cargar ejemplo",
+  "zero": "Incluir el cero en el eje vertical",
+  "chart": "Gráfico de líneas",
+  "png": "Descargar PNG",
+  "svg": "Descargar SVG",
+  "empty": "Pega una tabla con una fila de encabezados y al menos dos filas de datos.",
+  "header": "Pon nombre a la primera columna y a cada serie de datos (de 1 a 4). Usa un nombre distinto para cada serie.",
+  "invalid": "Revisa la fila {row}. Incluye una etiqueta y un número por serie. Usa hasta 9 cifras enteras y 4 decimales, sin separadores de miles.",
+  "limit": "Usa de 2 a 60 filas de datos, hasta 20 caracteres por etiqueta o nombre de columna y 45 para el título.",
+  "format": "Revisa los separadores y las comillas de la tabla.",
+  "failed": "No se pudo descargar el gráfico. Prueba con el otro formato."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Diagramrubrik (valfri)",
+  "data": "Diagramdata",
+  "hint": "Börja med en rubrikrad. Ange en etikett och 1–4 värden per rad. Skilj dem åt med tabbtecken, kommatecken eller semikolon. Etiketterna placeras med jämna mellanrum.",
+  "sampleTitle": "Beställningar per vecka",
+  "sample": "Vecka,Online,I butik\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Rensa",
+  "example": "Visa exempel",
+  "zero": "Ta med noll på den lodräta axeln",
+  "chart": "Linjediagram",
+  "png": "Ladda ner PNG",
+  "svg": "Ladda ner SVG",
+  "empty": "Klistra in en tabell med en rubrikrad och minst två datarader.",
+  "header": "Ge den första kolumnen och var och en av de 1–4 dataserierna ett namn. Använd olika namn för serierna.",
+  "invalid": "Kontrollera rad {row}. Ange en etikett och ett tal per serie. Använd högst 9 siffror före och 4 efter kommatecknet, utan tusentalsavgränsare.",
+  "limit": "Använd 2–60 datarader, högst 20 tecken per etikett eller kolumnnamn och 45 tecken i rubriken.",
+  "format": "Kontrollera avgränsare och citattecken i tabellen.",
+  "failed": "Det gick inte att ladda ner diagrammet. Prova det andra formatet."
+}

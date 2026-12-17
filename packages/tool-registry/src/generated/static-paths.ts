@@ -45174,6 +45174,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "line-graph-maker",
+    language: "ar",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "de",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "en",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "es",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "fr",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "he",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "hi",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "id",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "it",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "ja",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "ko",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "ms",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "nl",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "no",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "pl",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "pt",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "ru",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "sv",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "th",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "tr",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "vi",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "line-graph-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-regression-calculator",
     language: "ar",
   },

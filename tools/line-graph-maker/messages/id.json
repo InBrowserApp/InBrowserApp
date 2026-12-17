@@ -1,0 +1,19 @@
+{
+  "title": "Judul diagram (opsional)",
+  "data": "Data grafik",
+  "hint": "Awali dengan baris judul kolom. Isi setiap baris berikutnya dengan satu label dan 1–4 nilai. Pisahkan dengan tab, koma, atau titik koma. Jarak antarlabel sama.",
+  "sampleTitle": "Pesanan mingguan",
+  "sample": "Minggu,Online,Di toko\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Hapus semua",
+  "example": "Muat contoh",
+  "zero": "Sertakan nol pada sumbu vertikal",
+  "chart": "Grafik garis",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "empty": "Tempel tabel dengan baris judul kolom dan setidaknya dua baris data.",
+  "header": "Beri nama kolom pertama dan setiap seri data. Gunakan 1–4 seri dengan nama yang berbeda.",
+  "invalid": "Periksa baris {row}. Masukkan satu label dan satu angka untuk setiap seri. Gunakan maksimal 9 digit sebelum tanda desimal dan 4 digit setelahnya, tanpa pemisah ribuan.",
+  "limit": "Gunakan 2–60 baris data, maksimal 20 karakter untuk setiap label atau nama kolom dan 45 karakter untuk judul.",
+  "format": "Periksa pemisah dan tanda kutip dalam tabel.",
+  "failed": "Diagram tidak dapat diunduh. Coba format lain."
+}

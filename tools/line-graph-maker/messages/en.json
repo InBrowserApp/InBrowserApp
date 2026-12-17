@@ -1,0 +1,19 @@
+{
+  "title": "Chart title (optional)",
+  "data": "Chart data",
+  "hint": "Start with a header row. Enter a label and 1–4 values per row, separated by tabs, commas or semicolons. Labels are spaced evenly.",
+  "sampleTitle": "Weekly orders",
+  "sample": "Week,Online,In store\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Clear",
+  "example": "Load example",
+  "zero": "Include zero on the vertical axis",
+  "chart": "Line graph",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "empty": "Paste a table with a header and at least two data rows.",
+  "header": "Name the first column and each of the 1–4 data series. Use a different name for each series.",
+  "invalid": "Check row {row}. Include a label and one number per series. Use up to 9 integer digits and 4 decimal places without thousands separators.",
+  "limit": "Use 2–60 data rows, up to 20 characters per label or column name and 45 for the title.",
+  "format": "Check the separators and quotation marks in your table.",
+  "failed": "Could not download the graph. Try the other format."
+}

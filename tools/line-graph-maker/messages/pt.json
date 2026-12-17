@@ -1,0 +1,19 @@
+{
+  "title": "Título do gráfico (opcional)",
+  "data": "Dados do gráfico",
+  "hint": "Comece com uma linha de cabeçalhos. Insira um rótulo e de 1 a 4 valores por linha, separados por tabulações, vírgulas ou ponto e vírgula. O espaçamento entre os rótulos é uniforme.",
+  "sampleTitle": "Pedidos por semana",
+  "sample": "Semana,Online,Na loja\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Limpar tudo",
+  "example": "Carregar exemplo",
+  "zero": "Incluir o zero no eixo vertical",
+  "chart": "Gráfico de linhas",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "empty": "Cole uma tabela com uma linha de cabeçalhos e pelo menos duas linhas de dados.",
+  "header": "Dê um nome à primeira coluna e a cada série de dados (de 1 a 4). Use um nome diferente para cada série.",
+  "invalid": "Confira a linha {row}. Inclua um rótulo e um número por série. Use até 9 dígitos inteiros e 4 casas decimais, sem separadores de milhar.",
+  "limit": "Use de 2 a 60 linhas de dados, até 20 caracteres por rótulo ou nome de coluna e 45 para o título.",
+  "format": "Confira os separadores e as aspas da tabela.",
+  "failed": "Não foi possível baixar o gráfico. Tente o outro formato."
+}

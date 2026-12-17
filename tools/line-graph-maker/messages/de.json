@@ -1,0 +1,19 @@
+{
+  "title": "Diagrammtitel (optional)",
+  "data": "Diagrammdaten",
+  "hint": "Beginne mit einer Kopfzeile. Gib pro Zeile eine Beschriftung und 1–4 Werte ein, getrennt durch Tabulatoren, Kommas oder Semikolons. Die Abstände auf der Achse sind gleich.",
+  "sampleTitle": "Bestellungen pro Woche",
+  "sample": "Woche,Online,Im Laden\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "zero": "Null auf der senkrechten Achse einschließen",
+  "chart": "Liniendiagramm",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "empty": "Füge eine Tabelle mit Kopfzeile und mindestens zwei Datenzeilen ein.",
+  "header": "Benenne die erste Spalte und jede der 1–4 Datenreihen. Verwende für jede Reihe einen anderen Namen.",
+  "invalid": "Prüfe Zeile {row}. Gib eine Beschriftung und pro Datenreihe eine Zahl mit höchstens 9 Stellen vor und 4 nach dem Komma ein. Lass Tausendertrennzeichen weg.",
+  "limit": "Verwende 2–60 Datenzeilen, höchstens 20 Zeichen je Beschriftung oder Spaltenname und 45 Zeichen für den Titel.",
+  "format": "Prüfe die Trennzeichen und Anführungszeichen in deiner Tabelle.",
+  "failed": "Das Diagramm konnte nicht heruntergeladen werden. Versuche das andere Format."
+}

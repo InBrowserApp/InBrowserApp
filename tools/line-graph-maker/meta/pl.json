@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów liniowych",
+  "description": "Wklej dane z arkusza i utwórz wykres liniowy z maksymalnie czterema seriami danych. Porównaj trendy na wspólnej skali i pobierz wykres jako PNG lub SVG."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtittel (valgfritt)",
+  "data": "Diagramdata",
+  "hint": "Start med en overskriftsrad. Skriv inn en etikett og 1–4 verdier per rad. Skill dem med tabulatortegn, komma eller semikolon. Etikettene får lik avstand.",
+  "sampleTitle": "Bestillinger per uke",
+  "sample": "Uke,På nett,I butikk\n1,24,18\n2,32,22\n3,28,30\n4,41,27\n5,38,34\n6,52,39",
+  "clear": "Tøm",
+  "example": "Vis eksempel",
+  "zero": "Ta med null på den loddrette aksen",
+  "chart": "Linjediagram",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "empty": "Lim inn en tabell med en overskriftsrad og minst to datarader.",
+  "header": "Gi den første kolonnen og hver av de 1–4 dataseriene et navn. Bruk ulike navn på seriene.",
+  "invalid": "Sjekk rad {row}. Oppgi en etikett og ett tall per serie. Bruk høyst 9 sifre før og 4 etter kommaet, uten tusenskilletegn.",
+  "limit": "Bruk 2–60 datarader, høyst 20 tegn per etikett eller kolonnenavn og 45 tegn i tittelen.",
+  "format": "Sjekk skilletegn og anførselstegn i tabellen.",
+  "failed": "Kunne ikke laste ned diagrammet. Prøv det andre formatet."
+}
