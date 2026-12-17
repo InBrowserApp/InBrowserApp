@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "warc-viewer",
   },
   {
+    category: "science",
+    name: "तरंगदैर्घ्य कैलकुलेटर",
+    slug: "wavelength-calculator",
+  },
+  {
     category: "document",
     name: "WebArchive से HTML कन्वर्टर",
     slug: "webarchive-to-html-converter",

@@ -1,0 +1,19 @@
+{
+  "solve": "Oblicz",
+  "wavelength": "Długość fali",
+  "frequency": "Częstotliwość",
+  "speed": "Prędkość fali",
+  "period": "Okres",
+  "medium": "Wybierz prędkość fali",
+  "light": "Światło w próżni",
+  "sound": "Dźwięk w powietrzu w temperaturze 20 °C",
+  "custom": "Własna prędkość",
+  "unit": "Jednostka ({field})",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "empty": "Podaj obie znane wartości, aby zobaczyć wynik.",
+  "invalid": "Wpisz dodatnią liczbę dziesiętną bez separatorów tysięcy (maksymalnie 20 znaków).",
+  "copy": "Kopiuj obliczenia",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

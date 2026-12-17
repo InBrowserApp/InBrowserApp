@@ -124574,6 +124574,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
   },
   {
+    slug: "wavelength-calculator",
+    category: "science",
+    secondaryCategories: ["audio"],
+    icon: "activity",
+    tags: [
+      "wavelength calculator",
+      "frequency to wavelength",
+      "wavelength to frequency",
+      "wave speed",
+      "wave period",
+      "speed of light",
+      "speed of sound",
+      "radio frequency",
+      "MHz to meters",
+      "acoustics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الطول الموجي",
+        description:
+          "حوّل التردد إلى طول موجي أو احسب التردد أو سرعة الموجة. اختر سرعة الضوء في الفراغ أو الصوت في الهواء أو أدخل سرعة مخصّصة، واعرف الزمن الدوري للموجة.",
+      },
+      de: {
+        name: "Wellenlängenrechner",
+        description:
+          "Berechne Wellenlänge, Frequenz oder Wellengeschwindigkeit und sieh die Periodendauer. Wähle Licht, Schall in Luft oder eine eigene Geschwindigkeit.",
+      },
+      en: {
+        name: "Wavelength Calculator",
+        description:
+          "Convert frequency to wavelength or find frequency and wave speed. Use the speed of light, sound in air or a custom speed and see the wave period.",
+      },
+      es: {
+        name: "Calculadora de longitud de onda",
+        description:
+          "Calcula la longitud de onda, la frecuencia o la velocidad de propagación y consulta el período. Usa la velocidad de la luz, la del sonido en el aire o un valor propio.",
+      },
+      fr: {
+        name: "Calculateur de longueur d’onde",
+        description:
+          "Calculez la longueur d’onde, la fréquence ou la célérité et consultez la période. Utilisez la vitesse de la lumière, celle du son dans l’air ou une valeur personnalisée.",
+      },
+      he: {
+        name: "מחשבון אורך גל",
+        description:
+          "המירו תדר לאורך גל או חשבו תדר ומהירות גל. בחרו במהירות האור בריק או במהירות הקול באוויר, או הזינו מהירות משלכם. התוצאה כוללת גם את זמן המחזור.",
+      },
+      hi: {
+        name: "तरंगदैर्घ्य कैलकुलेटर",
+        description:
+          "आवृत्ति से तरंगदैर्घ्य निकालें या आवृत्ति और तरंग की चाल की गणना करें। प्रकाश या ध्वनि की चाल चुनें या चाल खुद दर्ज करें। साथ में आवर्तकाल भी देखें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Gelombang",
+        description:
+          "Ubah frekuensi menjadi panjang gelombang atau hitung frekuensi dan cepat rambat gelombang. Pilih kecepatan cahaya, bunyi, atau nilai sendiri dan lihat periodenya.",
+      },
+      it: {
+        name: "Calcolatore della lunghezza d’onda",
+        description:
+          "Calcola la lunghezza d’onda, la frequenza o la velocità di propagazione e verifica il periodo. Usa la velocità della luce, quella del suono nell’aria o un valore a scelta.",
+      },
+      ja: {
+        name: "波長計算ツール",
+        description:
+          "周波数から波長を求めたり、周波数や波の速さを逆算したりできます。真空中の光速、空気中の音速、任意の速さを使って計算し、波の周期も確認できます。",
+      },
+      ko: {
+        name: "파장 계산기",
+        description:
+          "주파수를 파장으로 변환하거나 주파수와 파동의 속력을 구하세요. 진공에서의 빛의 속력, 공기 중의 음속 또는 직접 입력한 속력으로 계산하고 주기도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Gelombang",
+        description:
+          "Tukar frekuensi kepada panjang gelombang atau kira frekuensi dan laju gelombang. Pilih laju cahaya, laju bunyi atau nilai sendiri dan lihat tempoh gelombang.",
+      },
+      nl: {
+        name: "Golflengte berekenen",
+        description:
+          "Bereken de golflengte, frequentie of golfsnelheid en bekijk de periode. Gebruik de lichtsnelheid, de geluidssnelheid in lucht of een eigen snelheid.",
+      },
+      no: {
+        name: "Bølgelengdekalkulator",
+        description:
+          "Beregn bølgelengde, frekvens eller bølgefart og se periodetiden. Bruk lysfarten, lydfarten i luft eller en fart du oppgir selv.",
+      },
+      pl: {
+        name: "Kalkulator długości fali",
+        description:
+          "Oblicz długość, częstotliwość lub prędkość fali i sprawdź okres. Wybierz prędkość światła lub dźwięku w powietrzu albo podaj własną wartość.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de onda",
+        description:
+          "Calcule o comprimento de onda, a frequência ou a velocidade de propagação e veja o período. Use a velocidade da luz, a do som no ar ou um valor personalizado.",
+      },
+      ru: {
+        name: "Калькулятор длины волны",
+        description:
+          "Рассчитайте длину волны, частоту или скорость и узнайте период колебаний. Выберите скорость света в вакууме, звука в воздухе или задайте своё значение.",
+      },
+      sv: {
+        name: "Våglängdskalkylator",
+        description:
+          "Beräkna våglängd, frekvens eller våghastighet och se periodtiden. Använd ljusets hastighet, ljudets hastighet i luft eller ange en egen hastighet.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวคลื่น",
+        description:
+          "แปลงความถี่เป็นความยาวคลื่น หรือคำนวณความถี่และอัตราเร็วคลื่น เลือกอัตราเร็วแสงในสุญญากาศ อัตราเร็วเสียงในอากาศ หรือกำหนดอัตราเร็วเอง พร้อมดูคาบของคลื่น",
+      },
+      tr: {
+        name: "Dalga Boyu Hesaplama",
+        description:
+          "Dalga boyunu, frekansı veya dalga hızını hesaplayın ve periyodu görün. Işık hızını ya da sesin havadaki hızını kullanın veya kendi hız değerinizi girin.",
+      },
+      vi: {
+        name: "Công cụ tính bước sóng",
+        description:
+          "Đổi tần số sang bước sóng hoặc tính tần số và tốc độ truyền sóng. Chọn tốc độ ánh sáng trong chân không, tốc độ âm trong không khí hoặc tự nhập tốc độ để xem cả chu kỳ sóng.",
+      },
+      "zh-CN": {
+        name: "波长计算器",
+        description:
+          "将频率换算为波长，也可反向计算频率或求出波速。选择真空光速、空气中的声速或自定义波速，同时查看波的周期。",
+      },
+      "zh-TW": {
+        name: "波長計算機",
+        description:
+          "將頻率換算成波長，也可反過來求頻率或計算波速。選擇真空中的光速、空氣中的聲速或自訂波速，並查看波的週期。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "room-mode-calculator",
+      "audio-test-signal-generator",
+      "ray-optics-simulator",
+      "scientific-notation-converter",
+    ],
+  },
+  {
     slug: "webarchive-to-html-converter",
     category: "document",
     icon: "globe",
@@ -253946,6 +254088,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-archives"],
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
+  },
+  "wavelength-calculator": {
+    slug: "wavelength-calculator",
+    category: "science",
+    secondaryCategories: ["audio"],
+    icon: "activity",
+    tags: [
+      "wavelength calculator",
+      "frequency to wavelength",
+      "wavelength to frequency",
+      "wave speed",
+      "wave period",
+      "speed of light",
+      "speed of sound",
+      "radio frequency",
+      "MHz to meters",
+      "acoustics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الطول الموجي",
+        description:
+          "حوّل التردد إلى طول موجي أو احسب التردد أو سرعة الموجة. اختر سرعة الضوء في الفراغ أو الصوت في الهواء أو أدخل سرعة مخصّصة، واعرف الزمن الدوري للموجة.",
+      },
+      de: {
+        name: "Wellenlängenrechner",
+        description:
+          "Berechne Wellenlänge, Frequenz oder Wellengeschwindigkeit und sieh die Periodendauer. Wähle Licht, Schall in Luft oder eine eigene Geschwindigkeit.",
+      },
+      en: {
+        name: "Wavelength Calculator",
+        description:
+          "Convert frequency to wavelength or find frequency and wave speed. Use the speed of light, sound in air or a custom speed and see the wave period.",
+      },
+      es: {
+        name: "Calculadora de longitud de onda",
+        description:
+          "Calcula la longitud de onda, la frecuencia o la velocidad de propagación y consulta el período. Usa la velocidad de la luz, la del sonido en el aire o un valor propio.",
+      },
+      fr: {
+        name: "Calculateur de longueur d’onde",
+        description:
+          "Calculez la longueur d’onde, la fréquence ou la célérité et consultez la période. Utilisez la vitesse de la lumière, celle du son dans l’air ou une valeur personnalisée.",
+      },
+      he: {
+        name: "מחשבון אורך גל",
+        description:
+          "המירו תדר לאורך גל או חשבו תדר ומהירות גל. בחרו במהירות האור בריק או במהירות הקול באוויר, או הזינו מהירות משלכם. התוצאה כוללת גם את זמן המחזור.",
+      },
+      hi: {
+        name: "तरंगदैर्घ्य कैलकुलेटर",
+        description:
+          "आवृत्ति से तरंगदैर्घ्य निकालें या आवृत्ति और तरंग की चाल की गणना करें। प्रकाश या ध्वनि की चाल चुनें या चाल खुद दर्ज करें। साथ में आवर्तकाल भी देखें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Gelombang",
+        description:
+          "Ubah frekuensi menjadi panjang gelombang atau hitung frekuensi dan cepat rambat gelombang. Pilih kecepatan cahaya, bunyi, atau nilai sendiri dan lihat periodenya.",
+      },
+      it: {
+        name: "Calcolatore della lunghezza d’onda",
+        description:
+          "Calcola la lunghezza d’onda, la frequenza o la velocità di propagazione e verifica il periodo. Usa la velocità della luce, quella del suono nell’aria o un valore a scelta.",
+      },
+      ja: {
+        name: "波長計算ツール",
+        description:
+          "周波数から波長を求めたり、周波数や波の速さを逆算したりできます。真空中の光速、空気中の音速、任意の速さを使って計算し、波の周期も確認できます。",
+      },
+      ko: {
+        name: "파장 계산기",
+        description:
+          "주파수를 파장으로 변환하거나 주파수와 파동의 속력을 구하세요. 진공에서의 빛의 속력, 공기 중의 음속 또는 직접 입력한 속력으로 계산하고 주기도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Gelombang",
+        description:
+          "Tukar frekuensi kepada panjang gelombang atau kira frekuensi dan laju gelombang. Pilih laju cahaya, laju bunyi atau nilai sendiri dan lihat tempoh gelombang.",
+      },
+      nl: {
+        name: "Golflengte berekenen",
+        description:
+          "Bereken de golflengte, frequentie of golfsnelheid en bekijk de periode. Gebruik de lichtsnelheid, de geluidssnelheid in lucht of een eigen snelheid.",
+      },
+      no: {
+        name: "Bølgelengdekalkulator",
+        description:
+          "Beregn bølgelengde, frekvens eller bølgefart og se periodetiden. Bruk lysfarten, lydfarten i luft eller en fart du oppgir selv.",
+      },
+      pl: {
+        name: "Kalkulator długości fali",
+        description:
+          "Oblicz długość, częstotliwość lub prędkość fali i sprawdź okres. Wybierz prędkość światła lub dźwięku w powietrzu albo podaj własną wartość.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de onda",
+        description:
+          "Calcule o comprimento de onda, a frequência ou a velocidade de propagação e veja o período. Use a velocidade da luz, a do som no ar ou um valor personalizado.",
+      },
+      ru: {
+        name: "Калькулятор длины волны",
+        description:
+          "Рассчитайте длину волны, частоту или скорость и узнайте период колебаний. Выберите скорость света в вакууме, звука в воздухе или задайте своё значение.",
+      },
+      sv: {
+        name: "Våglängdskalkylator",
+        description:
+          "Beräkna våglängd, frekvens eller våghastighet och se periodtiden. Använd ljusets hastighet, ljudets hastighet i luft eller ange en egen hastighet.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวคลื่น",
+        description:
+          "แปลงความถี่เป็นความยาวคลื่น หรือคำนวณความถี่และอัตราเร็วคลื่น เลือกอัตราเร็วแสงในสุญญากาศ อัตราเร็วเสียงในอากาศ หรือกำหนดอัตราเร็วเอง พร้อมดูคาบของคลื่น",
+      },
+      tr: {
+        name: "Dalga Boyu Hesaplama",
+        description:
+          "Dalga boyunu, frekansı veya dalga hızını hesaplayın ve periyodu görün. Işık hızını ya da sesin havadaki hızını kullanın veya kendi hız değerinizi girin.",
+      },
+      vi: {
+        name: "Công cụ tính bước sóng",
+        description:
+          "Đổi tần số sang bước sóng hoặc tính tần số và tốc độ truyền sóng. Chọn tốc độ ánh sáng trong chân không, tốc độ âm trong không khí hoặc tự nhập tốc độ để xem cả chu kỳ sóng.",
+      },
+      "zh-CN": {
+        name: "波长计算器",
+        description:
+          "将频率换算为波长，也可反向计算频率或求出波速。选择真空光速、空气中的声速或自定义波速，同时查看波的周期。",
+      },
+      "zh-TW": {
+        name: "波長計算機",
+        description:
+          "將頻率換算成波長，也可反過來求頻率或計算波速。選擇真空中的光速、空氣中的聲速或自訂波速，並查看波的週期。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "room-mode-calculator",
+      "audio-test-signal-generator",
+      "ray-optics-simulator",
+      "scientific-notation-converter",
+    ],
   },
   "webarchive-to-html-converter": {
     slug: "webarchive-to-html-converter",

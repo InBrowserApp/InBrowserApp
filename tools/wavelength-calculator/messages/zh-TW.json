@@ -1,0 +1,19 @@
+{
+  "solve": "計算項目",
+  "wavelength": "波長",
+  "frequency": "頻率",
+  "speed": "波速",
+  "period": "週期",
+  "medium": "預設波速",
+  "light": "真空中的光速",
+  "sound": "20 °C 空氣中的聲速",
+  "custom": "自訂波速",
+  "unit": "{field}單位",
+  "clear": "清除",
+  "example": "載入範例",
+  "empty": "輸入兩個已知數值即可查看結果。",
+  "invalid": "請輸入大於零的十進位數，最多 20 個字元，請勿使用千分位符號。",
+  "copy": "複製計算內容",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

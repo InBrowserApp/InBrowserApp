@@ -1,0 +1,19 @@
+{
+  "solve": "Beregn",
+  "wavelength": "Bølgelengde",
+  "frequency": "Frekvens",
+  "speed": "Bølgefart",
+  "period": "Periodetid",
+  "medium": "Velg bølgefart",
+  "light": "Lys i vakuum",
+  "sound": "Lyd i luft ved 20 °C",
+  "custom": "Egendefinert fart",
+  "unit": "Enhet for {field}",
+  "clear": "Tøm",
+  "example": "Hent eksempel",
+  "empty": "Oppgi begge de kjente verdiene for å se resultatet.",
+  "invalid": "Skriv inn et positivt desimaltall uten tusenskilletegn (maks 20 tegn).",
+  "copy": "Kopier beregningen",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
