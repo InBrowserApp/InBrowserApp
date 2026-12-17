@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "क्षेत्रफल कैलकुलेटर",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Argon2 पासवर्ड हैश जनरेटर",
     slug: "argon2-hash-password",

@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Máy tính diện tích",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Băm mật khẩu Argon2",
     slug: "argon2-hash-password",

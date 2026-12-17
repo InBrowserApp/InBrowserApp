@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "도형 넓이 계산기",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Argon2 비밀번호 해시",
     slug: "argon2-hash-password",

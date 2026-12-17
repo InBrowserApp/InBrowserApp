@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Oppervlakte berekenen",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Argon2 Wachtwoordhash",
     slug: "argon2-hash-password",

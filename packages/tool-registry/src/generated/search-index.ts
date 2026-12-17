@@ -4804,6 +4804,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "area-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "area calculator",
+      "square footage",
+      "square meters",
+      "rectangle",
+      "triangle",
+      "parallelogram",
+      "trapezoid",
+      "trapezium",
+      "ellipse",
+      "circle",
+      "acres",
+      "hectares",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المساحة",
+        description:
+          "احسب مساحة المستطيل والمربع والمثلث ومتوازي الأضلاع وشبه المنحرف والدائرة والقطع الناقص. اجمع بين وحدات قياس مختلفة واعرض النتائج بالمتر المربع والقدم المربعة والأكر.",
+      },
+      de: {
+        name: "Flächenrechner",
+        description:
+          "Berechne die Fläche von Rechteck, Quadrat, Dreieck, Parallelogramm, Trapez, Kreis oder Ellipse. Kombiniere Einheiten und sieh die Fläche in m², ft² und Acres.",
+      },
+      en: {
+        name: "Area Calculator",
+        description:
+          "Calculate the area of a rectangle, square, triangle, parallelogram, trapezoid, circle or ellipse. Mix units and see square meters, square feet and acres.",
+      },
+      es: {
+        name: "Calculadora de áreas",
+        description:
+          "Calcula el área de un rectángulo, cuadrado, triángulo, paralelogramo, trapecio, círculo o elipse. Combina unidades y consulta el área en m², ft² y acres.",
+      },
+      fr: {
+        name: "Calculateur d’aire",
+        description:
+          "Calculez l’aire d’un rectangle, carré, triangle, parallélogramme, trapèze, disque ou ellipse. Combinez les unités et obtenez l’aire en m², ft² et acres.",
+      },
+      he: {
+        name: "מחשבון שטח",
+        description:
+          "חשבו שטח של מלבן, ריבוע, משולש, מקבילית, טרפז, עיגול או אליפסה. שלבו יחידות אורך שונות וקבלו תוצאות במטרים רבועים, ברגליים רבועות ובאקרים.",
+      },
+      hi: {
+        name: "क्षेत्रफल कैलकुलेटर",
+        description:
+          "आयत, वर्ग, त्रिभुज, समांतर चतुर्भुज, समलंब चतुर्भुज, वृत्त या दीर्घवृत्त का क्षेत्रफल निकालें। अलग-अलग इकाइयों में माप डालें और नतीजे वर्ग मीटर, वर्ग फुट और एकड़ में देखें।",
+      },
+      id: {
+        name: "Kalkulator Luas Bangun Datar",
+        description:
+          "Hitung luas persegi panjang, persegi, segitiga, jajar genjang, trapesium, lingkaran, atau elips. Gunakan satuan berbeda dan lihat hasil dalam m², ft², dan acre.",
+      },
+      it: {
+        name: "Calcolatore dell’area",
+        description:
+          "Calcola l’area di rettangolo, quadrato, triangolo, parallelogramma, trapezio, cerchio o ellisse. Combina unità diverse e ottieni il risultato in m², ft² e acri.",
+      },
+      ja: {
+        name: "面積計算機",
+        description:
+          "長方形、正方形、三角形、平行四辺形、台形、円、楕円の面積を計算します。寸法ごとに異なる単位を選び、平方メートル、平方フィート、エーカーなどで結果を確認できます。",
+      },
+      ko: {
+        name: "도형 넓이 계산기",
+        description:
+          "직사각형, 정사각형, 삼각형, 평행사변형, 사다리꼴, 원, 타원의 넓이를 계산하세요. 길이마다 단위를 다르게 지정하고 제곱미터, 제곱피트, 에이커 등으로 면적을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Luas",
+        description:
+          "Kira luas segi empat tepat, segi empat sama, segi tiga, segi empat selari, trapezium, bulatan atau elips. Gabungkan unit dan lihat hasil dalam meter persegi, kaki persegi dan ekar.",
+      },
+      nl: {
+        name: "Oppervlakte berekenen",
+        description:
+          "Bereken de oppervlakte van een rechthoek, vierkant, driehoek, parallellogram, trapezium, cirkel of ellips. Combineer eenheden en bekijk m², ft² en acres.",
+      },
+      no: {
+        name: "Arealkalkulator",
+        description:
+          "Finn arealet av rektangler, kvadrater, trekanter, parallellogrammer, trapeser, sirkler og ellipser. Kombiner enheter og se resultatet i m², ft² og acre.",
+      },
+      pl: {
+        name: "Kalkulator pola figur",
+        description:
+          "Oblicz pole prostokąta, kwadratu, trójkąta, równoległoboku, trapezu, koła lub elipsy. Łącz różne jednostki i sprawdź wynik w m², ft² i akrach.",
+      },
+      pt: {
+        name: "Calculadora de área",
+        description:
+          "Calcule a área de retângulo, quadrado, triângulo, paralelogramo, trapézio, círculo ou elipse. Combine unidades e veja o resultado em m², ft² e acres.",
+      },
+      ru: {
+        name: "Калькулятор площади фигур",
+        description:
+          "Рассчитайте площадь прямоугольника, квадрата, треугольника, параллелограмма, трапеции, круга или эллипса. Получите результат в м², ft² и акрах.",
+      },
+      sv: {
+        name: "Areaberäknare",
+        description:
+          "Beräkna arean av en rektangel, kvadrat, triangel, parallellogram, parallelltrapets, cirkel eller ellips. Blanda enheter och se resultatet i m², ft² och acre.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่",
+        description:
+          "คำนวณพื้นที่สี่เหลี่ยมผืนผ้า สี่เหลี่ยมจัตุรัส สามเหลี่ยม สี่เหลี่ยมด้านขนาน สี่เหลี่ยมคางหมู วงกลม และวงรี ใช้หน่วยความยาวต่างกันได้ ดูผลเป็นตารางเมตร ตารางฟุต และเอเคอร์",
+      },
+      tr: {
+        name: "Alan Hesaplama",
+        description:
+          "Dikdörtgen, kare, üçgen, paralelkenar, yamuk, daire veya elips alanını hesaplayın. Farklı birimler kullanın ve sonucu m², ft² ve akre cinsinden görün.",
+      },
+      vi: {
+        name: "Máy tính diện tích",
+        description:
+          "Tính diện tích hình chữ nhật, hình vuông, tam giác, hình bình hành, hình thang, hình tròn hoặc elip. Nhập độ dài theo nhiều đơn vị và xem kết quả bằng mét vuông, feet vuông hoặc mẫu Anh.",
+      },
+      "zh-CN": {
+        name: "面积计算器",
+        description:
+          "计算长方形、正方形、三角形、平行四边形、梯形、圆或椭圆的面积。各项尺寸可使用不同单位，结果以平方米、平方英尺和英亩等单位显示。",
+      },
+      "zh-TW": {
+        name: "面積計算機",
+        description:
+          "計算長方形、正方形、三角形、平行四邊形、梯形、圓形或橢圓形的面積。各項尺寸可使用不同單位，結果會以平方公尺、平方英尺和英畝等單位顯示。",
+      },
+    },
+  },
+  {
     slug: "argon2-hash-password",
     category: "crypto",
     icon: "lock",

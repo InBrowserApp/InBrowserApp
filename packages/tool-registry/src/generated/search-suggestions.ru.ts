@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Калькулятор площади фигур",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Хеширование пароля Argon2",
     slug: "argon2-hash-password",

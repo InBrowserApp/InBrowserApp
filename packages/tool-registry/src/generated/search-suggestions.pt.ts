@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "archive-viewer",
   },
   {
+    category: "math",
+    name: "Calculadora de área",
+    slug: "area-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash Argon2 de Palavra-passe",
     slug: "argon2-hash-password",
