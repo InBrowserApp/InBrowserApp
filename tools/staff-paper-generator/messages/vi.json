@@ -1,0 +1,20 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "style": "Loại khuông nhạc",
+  "plain": "Khuông nhạc trống",
+  "treble": "Khóa Sol",
+  "bass": "Khóa Fa",
+  "piano": "Khuông kép piano",
+  "tab": "Tab guitar (6 dây)",
+  "spacing": "Khoảng cách giữa các dòng kẻ",
+  "mm": "mm",
+  "bars": "Số ô nhịp mỗi hàng",
+  "none": "Không có vạch nhịp",
+  "rows": "Số hàng mỗi trang",
+  "preview": "Xem trước giấy khuông nhạc",
+  "download": "Tải PDF",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không thể tạo PDF. Hãy thử lại.",
+  "hint": "In ở kích thước thực (100%) để giữ khoảng cách đã chọn."
+}

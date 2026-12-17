@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "music",
+    name: "오선지 만들기",
+    slug: "staff-paper-generator",
+  },
+  {
     category: "math",
     name: "표준편차와 백분위수 계산기",
     slug: "standard-deviation-percentile-calculator",

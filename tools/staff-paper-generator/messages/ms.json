@@ -1,0 +1,20 @@
+{
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "style": "Jenis baluk",
+  "plain": "Baluk kosong",
+  "treble": "Klef trebel",
+  "bass": "Klef bes",
+  "piano": "Baluk berganda piano",
+  "tab": "Tab gitar (6 tali)",
+  "spacing": "Jarak antara garisan",
+  "mm": "mm",
+  "bars": "Bilangan bar sebaris",
+  "none": "Tanpa garis bar",
+  "rows": "Bilangan baris sehalaman",
+  "preview": "Pratonton kertas baluk",
+  "download": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dibuat. Cuba lagi.",
+  "hint": "Cetak pada saiz sebenar (100%) untuk mengekalkan jarak antara garisan yang dipilih."
+}

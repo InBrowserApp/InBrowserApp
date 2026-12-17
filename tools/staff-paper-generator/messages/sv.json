@@ -1,0 +1,20 @@
+{
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "style": "Typ av notsystem",
+  "plain": "Tomt notsystem",
+  "treble": "Diskantklav",
+  "bass": "Basklav",
+  "piano": "Pianosystem",
+  "tab": "Gitarrtabulatur",
+  "spacing": "Avstånd mellan linjerna",
+  "mm": "mm",
+  "bars": "Takter per rad",
+  "none": "Utan taktstreck",
+  "rows": "Rader per sida",
+  "preview": "Förhandsvisning av notpapper",
+  "download": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "hint": "Skriv ut i verklig storlek (100 %) för att behålla det valda linjeavståndet."
+}

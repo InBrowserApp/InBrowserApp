@@ -1,0 +1,20 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "style": "Art des Notensystems",
+  "plain": "Leeres Notensystem",
+  "treble": "Violinschlüssel",
+  "bass": "Bassschlüssel",
+  "piano": "Klaviersystem",
+  "tab": "Gitarrentabulatur (6 Saiten)",
+  "spacing": "Linienabstand",
+  "mm": "mm",
+  "bars": "Takte pro Zeile",
+  "none": "Ohne Taktstriche",
+  "rows": "Zeilen pro Seite",
+  "preview": "Vorschau des Notenpapiers",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird vorbereitet…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "hint": "Drucke in tatsächlicher Größe (100 %), damit der gewählte Linienabstand erhalten bleibt."
+}

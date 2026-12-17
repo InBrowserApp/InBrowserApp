@@ -1,0 +1,20 @@
+{
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "style": "Rodzaj pięciolinii",
+  "plain": "Pusta pięciolinia",
+  "treble": "Klucz wiolinowy",
+  "bass": "Klucz basowy",
+  "piano": "Układ fortepianowy",
+  "tab": "Tabulatura gitarowa",
+  "spacing": "Odstęp między liniami",
+  "mm": "mm",
+  "bars": "Takty w wierszu",
+  "none": "Bez kresek taktowych",
+  "rows": "Wiersze na stronie",
+  "preview": "Podgląd papieru nutowego",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie pliku PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "hint": "Drukuj w rozmiarze rzeczywistym (100%), aby zachować wybrany odstęp między liniami."
+}

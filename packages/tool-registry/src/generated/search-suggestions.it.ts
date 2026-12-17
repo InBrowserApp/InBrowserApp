@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "music",
+    name: "Generatore di fogli pentagrammati",
+    slug: "staff-paper-generator",
+  },
+  {
     category: "math",
     name: "Calcolatore di deviazione standard e percentili",
     slug: "standard-deviation-percentile-calculator",

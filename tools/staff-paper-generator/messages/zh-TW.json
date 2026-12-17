@@ -1,0 +1,20 @@
+{
+  "paper": "紙張大小",
+  "letter": "US Letter",
+  "style": "譜表類型",
+  "plain": "空白五線譜",
+  "treble": "高音譜號",
+  "bass": "低音譜號",
+  "piano": "鋼琴大譜表",
+  "tab": "吉他六線譜（6 弦）",
+  "spacing": "譜線間距",
+  "mm": "毫米",
+  "bars": "每行小節數",
+  "none": "不加小節線",
+  "rows": "每頁行數",
+  "preview": "譜紙預覽",
+  "download": "下載 PDF",
+  "preparing": "正在產生 PDF……",
+  "failed": "無法產生 PDF，請再試一次。",
+  "hint": "以實際大小（100%）列印，以保持所選間距。"
+}

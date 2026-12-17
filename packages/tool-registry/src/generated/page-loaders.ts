@@ -1009,6 +1009,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ssh-key-generator": () => import("@tool/ssh-key-generator/page"),
   "ssh-public-key-fingerprint": () =>
     import("@tool/ssh-public-key-fingerprint/page"),
+  "staff-paper-generator": () => import("@tool/staff-paper-generator/page"),
   "standard-deviation-percentile-calculator": () =>
     import("@tool/standard-deviation-percentile-calculator/page"),
   "step-to-glb-converter": () => import("@tool/step-to-glb-converter/page"),

@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "music",
+    name: "Generator papieru nutowego",
+    slug: "staff-paper-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator odchylenia standardowego i percentyli",
     slug: "standard-deviation-percentile-calculator",
