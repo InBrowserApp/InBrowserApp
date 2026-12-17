@@ -1,0 +1,22 @@
+{
+  "readings": "Mätvärden för luft och yta",
+  "unit": "Temperaturenhet",
+  "air": "Lufttemperatur",
+  "humidity": "Relativ luftfuktighet",
+  "surface": "Yttemperatur (valfritt)",
+  "result": "Daggpunkt",
+  "spread": "Lufttemperatur minus daggpunkt",
+  "above": "Yttemperaturen ligger över daggpunkten. Med de här mätvärdena är det osannolikt att kondens bildas.",
+  "below": "Yttemperaturen ligger vid eller under daggpunkten. Kondens kan bildas.",
+  "freezing": "Under fryspunkten kan is bildas vid en annan temperatur. Beräkningen gäller flytande vatten.",
+  "hint": "Ange yttemperaturen för att kontrollera om kondens kan bildas.",
+  "empty": "Ange lufttemperatur och relativ luftfuktighet.",
+  "temperatureError": "Ange en temperatur från −40 till 60 °C (−40 till 140 °F).",
+  "humidityError": "Ange en relativ luftfuktighet över 0 % och högst 100 %.",
+  "rangeError": "Den beräknade daggpunkten ligger under −40 °C (−40 °F), utanför beräkningens temperaturintervall.",
+  "clear": "Rensa allt",
+  "example": "Läs in exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

@@ -1,0 +1,22 @@
+{
+  "readings": "Số đo không khí và bề mặt",
+  "unit": "Đơn vị nhiệt độ",
+  "air": "Nhiệt độ không khí",
+  "humidity": "Độ ẩm tương đối",
+  "surface": "Nhiệt độ bề mặt (không bắt buộc)",
+  "result": "Điểm sương",
+  "spread": "Chênh lệch giữa nhiệt độ không khí và điểm sương",
+  "above": "Nhiệt độ bề mặt cao hơn điểm sương. Với các số đo này, hơi nước ít có khả năng ngưng tụ.",
+  "below": "Nhiệt độ bề mặt bằng hoặc thấp hơn điểm sương. Hơi nước có thể ngưng tụ.",
+  "freezing": "Dưới điểm đóng băng, sương giá có thể hình thành ở nhiệt độ khác với điểm sương. Phép tính này lấy nước ở thể lỏng làm chuẩn.",
+  "hint": "Nhập nhiệt độ bề mặt để kiểm tra khả năng ngưng tụ.",
+  "empty": "Nhập nhiệt độ không khí và độ ẩm tương đối.",
+  "temperatureError": "Nhập nhiệt độ từ −40 đến 60 °C (−40 đến 140 °F).",
+  "humidityError": "Nhập độ ẩm tương đối lớn hơn 0% và không quá 100%.",
+  "rangeError": "Điểm sương ước tính thấp hơn −40 °C (−40 °F), nằm ngoài phạm vi tính toán.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

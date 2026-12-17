@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "이슬점 계산기",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "DICOM 뷰어",
     slug: "dicom-viewer",

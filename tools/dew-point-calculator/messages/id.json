@@ -1,0 +1,22 @@
+{
+  "readings": "Pengukuran udara dan permukaan",
+  "unit": "Satuan suhu",
+  "air": "Suhu udara",
+  "humidity": "Kelembapan relatif",
+  "surface": "Suhu permukaan (opsional)",
+  "result": "Titik embun",
+  "spread": "Selisih suhu udara dan titik embun",
+  "above": "Suhu permukaan di atas titik embun. Berdasarkan hasil pengukuran ini, kemungkinan pengembunan kecil.",
+  "below": "Suhu permukaan sama dengan atau di bawah titik embun. Pengembunan bisa terjadi.",
+  "freezing": "Di bawah titik beku, es bisa terbentuk pada suhu yang berbeda. Perhitungan ini mengacu pada air dalam wujud cair.",
+  "hint": "Masukkan suhu permukaan untuk memeriksa kemungkinan pengembunan.",
+  "empty": "Masukkan suhu udara dan kelembapan relatif.",
+  "temperatureError": "Masukkan suhu dari −40 hingga 60 °C (−40 hingga 140 °F).",
+  "humidityError": "Kelembapan relatif harus lebih dari 0% dan tidak boleh melebihi 100%.",
+  "rangeError": "Perkiraan titik embun di bawah −40 °C (−40 °F), di luar rentang perhitungan.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

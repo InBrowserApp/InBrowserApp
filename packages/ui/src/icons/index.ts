@@ -43,6 +43,7 @@ export {
   ChartCandlestick,
   ChartBar,
   ChartPie,
+  Droplets,
   ChartLine,
   ChartSpline,
   Circle,

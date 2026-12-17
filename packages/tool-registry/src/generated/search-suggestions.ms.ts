@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Kalkulator Takat Embun",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "Pemapar DICOM",
     slug: "dicom-viewer",

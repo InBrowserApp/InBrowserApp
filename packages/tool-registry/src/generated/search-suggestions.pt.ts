@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Calculadora de ponto de orvalho",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "Visualizador DICOM",
     slug: "dicom-viewer",

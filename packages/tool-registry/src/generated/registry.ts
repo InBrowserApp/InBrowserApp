@@ -28809,6 +28809,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dew-point-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "dew point calculator",
+      "dewpoint",
+      "relative humidity",
+      "air temperature",
+      "condensation",
+      "window condensation",
+      "Magnus formula",
+      "surface temperature",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة الندى",
+        description:
+          "احسب نقطة الندى بالدرجة المئوية أو الفهرنهايت من درجة حرارة الهواء والرطوبة النسبية. قارنها بدرجة حرارة زجاج النافذة أو الجدار لمعرفة احتمال التكاثف.",
+      },
+      de: {
+        name: "Taupunktrechner",
+        description:
+          "Berechne den Taupunkt aus Lufttemperatur und relativer Luftfeuchtigkeit in °C oder °F. Prüfe, ob sich an Fenstern oder Wänden Kondenswasser bilden kann.",
+      },
+      en: {
+        name: "Dew Point Calculator",
+        description:
+          "Calculate dew point from air temperature and relative humidity in °C or °F. Compare a window or wall temperature with the dew point to check for condensation.",
+      },
+      es: {
+        name: "Calculadora del punto de rocío",
+        description:
+          "Calcula el punto de rocío en °C o °F con la temperatura y la humedad relativa del aire. Comprueba si puede haber condensación en una ventana o pared.",
+      },
+      fr: {
+        name: "Calculateur de point de rosée",
+        description:
+          "Calculez le point de rosée en °C ou °F à partir de la température et de l’humidité relative de l’air. Évaluez le risque de condensation sur une vitre ou un mur.",
+      },
+      he: {
+        name: "מחשבון נקודת הטל",
+        description:
+          "חשבו את נקודת הטל בצלזיוס או בפרנהייט לפי טמפרטורת האוויר והלחות היחסית. השוו אותה לטמפרטורה של חלון או קיר כדי לבדוק אם עלולה להתרחש התעבות.",
+      },
+      hi: {
+        name: "ओसांक कैलकुलेटर",
+        description:
+          "हवा के तापमान और सापेक्ष आर्द्रता से °C या °F में ओसांक निकालें। खिड़की या दीवार की सतह के तापमान से इसकी तुलना करके जानें कि पानी की बूँदें बन सकती हैं या नहीं।",
+      },
+      id: {
+        name: "Kalkulator Titik Embun",
+        description:
+          "Hitung titik embun dalam °C atau °F dari suhu udara dan kelembapan relatif. Bandingkan dengan suhu kaca jendela atau dinding untuk mengetahui kemungkinan pengembunan.",
+      },
+      it: {
+        name: "Calcolatore del punto di rugiada",
+        description:
+          "Calcola il punto di rugiada in °C o °F dalla temperatura e dall’umidità relativa dell’aria. Valuta il rischio di condensa su un vetro o una parete.",
+      },
+      ja: {
+        name: "露点温度計算ツール",
+        description:
+          "気温と相対湿度から露点温度を計算します。摂氏と華氏に対応し、窓ガラスや壁の表面温度と露点を比較して結露の可能性を確認できます。",
+      },
+      ko: {
+        name: "이슬점 계산기",
+        description:
+          "기온과 상대 습도로 이슬점 온도를 계산하세요. 섭씨와 화씨를 지원하며 창문이나 벽의 표면 온도를 이슬점과 비교해 결로 가능성을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Takat Embun",
+        description:
+          "Kira takat embun dalam °C atau °F daripada suhu udara dan kelembapan relatif. Bandingkan dengan suhu kaca tingkap atau dinding untuk menyemak kemungkinan pemeluwapan.",
+      },
+      nl: {
+        name: "Dauwpunt berekenen",
+        description:
+          "Bereken het dauwpunt in °C of °F met de luchttemperatuur en relatieve luchtvochtigheid. Controleer of er condens kan ontstaan op een raam of muur.",
+      },
+      no: {
+        name: "Duggpunktkalkulator",
+        description:
+          "Beregn duggpunktet i °C eller °F ut fra lufttemperatur og relativ luftfuktighet. Sjekk om det kan dannes kondens på et vindu eller en vegg.",
+      },
+      pl: {
+        name: "Kalkulator punktu rosy",
+        description:
+          "Oblicz temperaturę punktu rosy w °C lub °F na podstawie temperatury i wilgotności względnej powietrza. Sprawdź, czy na szybie lub ścianie może skraplać się woda.",
+      },
+      pt: {
+        name: "Calculadora de ponto de orvalho",
+        description:
+          "Calcule o ponto de orvalho em °C ou °F com a temperatura e a umidade relativa do ar. Avalie o risco de condensação em janelas e paredes.",
+      },
+      ru: {
+        name: "Калькулятор точки росы",
+        description:
+          "Рассчитайте точку росы в °C или °F по температуре и относительной влажности воздуха. Проверьте, может ли на окне или стене образоваться конденсат.",
+      },
+      sv: {
+        name: "Daggpunktskalkylator",
+        description:
+          "Beräkna daggpunkten i °C eller °F utifrån lufttemperatur och relativ luftfuktighet. Kontrollera om det kan bildas kondens på ett fönster eller en vägg.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดน้ำค้าง",
+        description:
+          "คำนวณอุณหภูมิจุดน้ำค้างจากอุณหภูมิอากาศและความชื้นสัมพัทธ์ได้ทั้งหน่วย °C และ °F เปรียบเทียบกับอุณหภูมิผิวกระจกหรือผนังเพื่อดูว่ามีโอกาสเกิดหยดน้ำหรือไม่",
+      },
+      tr: {
+        name: "Çiy Noktası Hesaplama",
+        description:
+          "Hava sıcaklığı ve bağıl nemden çiy noktasını °C veya °F cinsinden hesaplayın. Cam veya duvar sıcaklığını girerek yoğuşma riskini değerlendirin.",
+      },
+      vi: {
+        name: "Công cụ tính điểm sương",
+        description:
+          "Tính nhiệt độ điểm sương theo °C hoặc °F từ nhiệt độ không khí và độ ẩm tương đối. So sánh nhiệt độ bề mặt kính hoặc tường với điểm sương để xem hơi nước có thể ngưng tụ hay không.",
+      },
+      "zh-CN": {
+        name: "露点计算器",
+        description:
+          "根据气温和相对湿度计算露点温度，支持摄氏度和华氏度。将窗玻璃或墙面的温度与露点比较，判断是否可能结露。",
+      },
+      "zh-TW": {
+        name: "露點計算機",
+        description:
+          "輸入氣溫與相對濕度即可計算露點溫度，支援攝氏與華氏。比較窗戶玻璃或牆面的溫度與露點，判斷是否可能結露。",
+      },
+    },
+    relatedTools: ["unit-converter", "scientific-calculator"],
+  },
+  {
     slug: "dicom-viewer",
     category: "image",
     icon: "scan-line",
@@ -157348,6 +157483,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "keyboard-tester",
       "webcam-test",
     ],
+  },
+  "dew-point-calculator": {
+    slug: "dew-point-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "dew point calculator",
+      "dewpoint",
+      "relative humidity",
+      "air temperature",
+      "condensation",
+      "window condensation",
+      "Magnus formula",
+      "surface temperature",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة الندى",
+        description:
+          "احسب نقطة الندى بالدرجة المئوية أو الفهرنهايت من درجة حرارة الهواء والرطوبة النسبية. قارنها بدرجة حرارة زجاج النافذة أو الجدار لمعرفة احتمال التكاثف.",
+      },
+      de: {
+        name: "Taupunktrechner",
+        description:
+          "Berechne den Taupunkt aus Lufttemperatur und relativer Luftfeuchtigkeit in °C oder °F. Prüfe, ob sich an Fenstern oder Wänden Kondenswasser bilden kann.",
+      },
+      en: {
+        name: "Dew Point Calculator",
+        description:
+          "Calculate dew point from air temperature and relative humidity in °C or °F. Compare a window or wall temperature with the dew point to check for condensation.",
+      },
+      es: {
+        name: "Calculadora del punto de rocío",
+        description:
+          "Calcula el punto de rocío en °C o °F con la temperatura y la humedad relativa del aire. Comprueba si puede haber condensación en una ventana o pared.",
+      },
+      fr: {
+        name: "Calculateur de point de rosée",
+        description:
+          "Calculez le point de rosée en °C ou °F à partir de la température et de l’humidité relative de l’air. Évaluez le risque de condensation sur une vitre ou un mur.",
+      },
+      he: {
+        name: "מחשבון נקודת הטל",
+        description:
+          "חשבו את נקודת הטל בצלזיוס או בפרנהייט לפי טמפרטורת האוויר והלחות היחסית. השוו אותה לטמפרטורה של חלון או קיר כדי לבדוק אם עלולה להתרחש התעבות.",
+      },
+      hi: {
+        name: "ओसांक कैलकुलेटर",
+        description:
+          "हवा के तापमान और सापेक्ष आर्द्रता से °C या °F में ओसांक निकालें। खिड़की या दीवार की सतह के तापमान से इसकी तुलना करके जानें कि पानी की बूँदें बन सकती हैं या नहीं।",
+      },
+      id: {
+        name: "Kalkulator Titik Embun",
+        description:
+          "Hitung titik embun dalam °C atau °F dari suhu udara dan kelembapan relatif. Bandingkan dengan suhu kaca jendela atau dinding untuk mengetahui kemungkinan pengembunan.",
+      },
+      it: {
+        name: "Calcolatore del punto di rugiada",
+        description:
+          "Calcola il punto di rugiada in °C o °F dalla temperatura e dall’umidità relativa dell’aria. Valuta il rischio di condensa su un vetro o una parete.",
+      },
+      ja: {
+        name: "露点温度計算ツール",
+        description:
+          "気温と相対湿度から露点温度を計算します。摂氏と華氏に対応し、窓ガラスや壁の表面温度と露点を比較して結露の可能性を確認できます。",
+      },
+      ko: {
+        name: "이슬점 계산기",
+        description:
+          "기온과 상대 습도로 이슬점 온도를 계산하세요. 섭씨와 화씨를 지원하며 창문이나 벽의 표면 온도를 이슬점과 비교해 결로 가능성을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Takat Embun",
+        description:
+          "Kira takat embun dalam °C atau °F daripada suhu udara dan kelembapan relatif. Bandingkan dengan suhu kaca tingkap atau dinding untuk menyemak kemungkinan pemeluwapan.",
+      },
+      nl: {
+        name: "Dauwpunt berekenen",
+        description:
+          "Bereken het dauwpunt in °C of °F met de luchttemperatuur en relatieve luchtvochtigheid. Controleer of er condens kan ontstaan op een raam of muur.",
+      },
+      no: {
+        name: "Duggpunktkalkulator",
+        description:
+          "Beregn duggpunktet i °C eller °F ut fra lufttemperatur og relativ luftfuktighet. Sjekk om det kan dannes kondens på et vindu eller en vegg.",
+      },
+      pl: {
+        name: "Kalkulator punktu rosy",
+        description:
+          "Oblicz temperaturę punktu rosy w °C lub °F na podstawie temperatury i wilgotności względnej powietrza. Sprawdź, czy na szybie lub ścianie może skraplać się woda.",
+      },
+      pt: {
+        name: "Calculadora de ponto de orvalho",
+        description:
+          "Calcule o ponto de orvalho em °C ou °F com a temperatura e a umidade relativa do ar. Avalie o risco de condensação em janelas e paredes.",
+      },
+      ru: {
+        name: "Калькулятор точки росы",
+        description:
+          "Рассчитайте точку росы в °C или °F по температуре и относительной влажности воздуха. Проверьте, может ли на окне или стене образоваться конденсат.",
+      },
+      sv: {
+        name: "Daggpunktskalkylator",
+        description:
+          "Beräkna daggpunkten i °C eller °F utifrån lufttemperatur och relativ luftfuktighet. Kontrollera om det kan bildas kondens på ett fönster eller en vägg.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดน้ำค้าง",
+        description:
+          "คำนวณอุณหภูมิจุดน้ำค้างจากอุณหภูมิอากาศและความชื้นสัมพัทธ์ได้ทั้งหน่วย °C และ °F เปรียบเทียบกับอุณหภูมิผิวกระจกหรือผนังเพื่อดูว่ามีโอกาสเกิดหยดน้ำหรือไม่",
+      },
+      tr: {
+        name: "Çiy Noktası Hesaplama",
+        description:
+          "Hava sıcaklığı ve bağıl nemden çiy noktasını °C veya °F cinsinden hesaplayın. Cam veya duvar sıcaklığını girerek yoğuşma riskini değerlendirin.",
+      },
+      vi: {
+        name: "Công cụ tính điểm sương",
+        description:
+          "Tính nhiệt độ điểm sương theo °C hoặc °F từ nhiệt độ không khí và độ ẩm tương đối. So sánh nhiệt độ bề mặt kính hoặc tường với điểm sương để xem hơi nước có thể ngưng tụ hay không.",
+      },
+      "zh-CN": {
+        name: "露点计算器",
+        description:
+          "根据气温和相对湿度计算露点温度，支持摄氏度和华氏度。将窗玻璃或墙面的温度与露点比较，判断是否可能结露。",
+      },
+      "zh-TW": {
+        name: "露點計算機",
+        description:
+          "輸入氣溫與相對濕度即可計算露點溫度，支援攝氏與華氏。比較窗戶玻璃或牆面的溫度與露點，判斷是否可能結露。",
+      },
+    },
+    relatedTools: ["unit-converter", "scientific-calculator"],
   },
   "dicom-viewer": {
     slug: "dicom-viewer",

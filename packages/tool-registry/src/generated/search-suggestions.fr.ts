@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "device-information",
   },
   {
+    category: "science",
+    name: "Calculateur de point de rosée",
+    slug: "dew-point-calculator",
+  },
+  {
     category: "image",
     name: "Visionneuse DICOM",
     slug: "dicom-viewer",

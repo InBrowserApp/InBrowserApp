@@ -1,0 +1,22 @@
+{
+  "readings": "Messwerte für Luft und Oberfläche",
+  "unit": "Temperatureinheit",
+  "air": "Lufttemperatur",
+  "humidity": "Relative Luftfeuchtigkeit",
+  "surface": "Oberflächentemperatur (optional)",
+  "result": "Taupunkt",
+  "spread": "Lufttemperatur minus Taupunkt",
+  "above": "Die Oberflächentemperatur liegt über dem Taupunkt. Bei diesen Messwerten ist Kondensation unwahrscheinlich.",
+  "below": "Die Oberflächentemperatur liegt am oder unter dem Taupunkt. Es kann sich Kondenswasser bilden.",
+  "freezing": "Unter dem Gefrierpunkt kann sich Eis bei einer anderen Temperatur bilden. Die Berechnung bezieht sich auf flüssiges Wasser.",
+  "hint": "Gib die Oberflächentemperatur ein, um zu prüfen, ob sich Kondenswasser bilden kann.",
+  "empty": "Gib die Lufttemperatur und die relative Luftfeuchtigkeit ein.",
+  "temperatureError": "Gib eine Temperatur von −40 bis 60 °C (−40 bis 140 °F) ein.",
+  "humidityError": "Gib eine relative Luftfeuchtigkeit von mehr als 0 % und höchstens 100 % ein.",
+  "rangeError": "Der geschätzte Taupunkt liegt unter −40 °C (−40 °F) und damit außerhalb des Berechnungsbereichs.",
+  "clear": "Alles leeren",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

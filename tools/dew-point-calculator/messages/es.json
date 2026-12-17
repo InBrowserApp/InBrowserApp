@@ -1,0 +1,22 @@
+{
+  "readings": "Mediciones del aire y la superficie",
+  "unit": "Unidad de temperatura",
+  "air": "Temperatura del aire",
+  "humidity": "Humedad relativa",
+  "surface": "Temperatura de la superficie (opcional)",
+  "result": "Punto de rocío",
+  "spread": "Temperatura del aire menos punto de rocío",
+  "above": "La temperatura de la superficie supera el punto de rocío. Con estas mediciones, es poco probable que se forme condensación.",
+  "below": "La temperatura de la superficie es igual o inferior al punto de rocío. Puede formarse condensación.",
+  "freezing": "Por debajo del punto de congelación, el hielo puede formarse a otra temperatura. Este cálculo se basa en el agua líquida.",
+  "hint": "Introduce la temperatura de la superficie para comprobar si puede haber condensación.",
+  "empty": "Introduce la temperatura del aire y la humedad relativa.",
+  "temperatureError": "Introduce una temperatura de −40 a 60 °C (de −40 a 140 °F).",
+  "humidityError": "Introduce una humedad relativa superior al 0 % y de hasta el 100 %.",
+  "rangeError": "El punto de rocío estimado es inferior a −40 °C (−40 °F) y queda fuera del intervalo de cálculo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

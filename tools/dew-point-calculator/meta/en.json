@@ -1,0 +1,4 @@
+{
+  "name": "Dew Point Calculator",
+  "description": "Calculate dew point from air temperature and relative humidity in °C or °F. Compare a window or wall temperature with the dew point to check for condensation."
+}

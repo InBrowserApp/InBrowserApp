@@ -1,0 +1,22 @@
+{
+  "readings": "Medições do ar e da superfície",
+  "unit": "Unidade de temperatura",
+  "air": "Temperatura do ar",
+  "humidity": "Umidade relativa",
+  "surface": "Temperatura da superfície (opcional)",
+  "result": "Ponto de orvalho",
+  "spread": "Temperatura do ar menos ponto de orvalho",
+  "above": "A temperatura da superfície está acima do ponto de orvalho. Nessas condições, a condensação é pouco provável.",
+  "below": "A temperatura da superfície é igual ou inferior ao ponto de orvalho. Pode ocorrer condensação.",
+  "freezing": "Abaixo do ponto de congelamento, o gelo pode se formar em outra temperatura. O cálculo usa a água líquida como referência.",
+  "hint": "Informe a temperatura da superfície para avaliar o risco de condensação.",
+  "empty": "Informe a temperatura do ar e a umidade relativa.",
+  "temperatureError": "Digite uma temperatura de −40 a 60 °C (de −40 a 140 °F).",
+  "humidityError": "Informe uma umidade relativa maior que 0% e de no máximo 100%.",
+  "rangeError": "O ponto de orvalho estimado está abaixo de −40 °C (−40 °F), fora da faixa de cálculo.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

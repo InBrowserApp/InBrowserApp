@@ -1,5 +1,4 @@
-import type { LucideProps } from "lucide-react"
-import type { ComponentType } from "react"
+import type { LucideIcon, LucideProps } from "lucide-react"
 
 import {
   Activity,
@@ -27,6 +26,7 @@ import {
   ChartCandlestick,
   ChartBar,
   ChartPie,
+  Droplets,
   ChartLine,
   ChartSpline,
   Car,
@@ -148,7 +148,7 @@ import {
   Zap,
 } from "@workspace/ui/icons"
 
-const iconMap: Record<string, ComponentType<LucideProps>> = {
+const iconMap: Record<string, LucideIcon> = {
   activity: Activity,
   atom: Atom,
   "arrow-left-right": ArrowLeftRight,
@@ -177,6 +177,7 @@ const iconMap: Record<string, ComponentType<LucideProps>> = {
   "chart-candlestick": ChartCandlestick,
   "chart-bar": ChartBar,
   "chart-pie": ChartPie,
+  droplets: Droplets,
   "chart-line": ChartLine,
   "chart-spline": ChartSpline,
   "circle-dot": CircleDot,

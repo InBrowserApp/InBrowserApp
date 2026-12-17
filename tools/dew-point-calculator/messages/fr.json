@@ -1,0 +1,22 @@
+{
+  "readings": "Mesures de l’air et de la surface",
+  "unit": "Unité de température",
+  "air": "Température de l’air",
+  "humidity": "Humidité relative",
+  "surface": "Température de surface (facultative)",
+  "result": "Point de rosée",
+  "spread": "Température de l’air moins point de rosée",
+  "above": "La température de surface dépasse le point de rosée. La condensation est peu probable dans ces conditions.",
+  "below": "La température de surface est égale ou inférieure au point de rosée. De la condensation peut se former.",
+  "freezing": "Sous le point de congélation, la glace peut se former à une autre température. Ce calcul se réfère à l’eau liquide.",
+  "hint": "Indiquez la température de surface pour évaluer le risque de condensation.",
+  "empty": "Saisissez la température de l’air et l’humidité relative.",
+  "temperatureError": "Saisissez une température de −40 à 60 °C (de −40 à 140 °F).",
+  "humidityError": "Saisissez une humidité relative supérieure à 0 % et inférieure ou égale à 100 %.",
+  "rangeError": "Le point de rosée estimé est inférieur à −40 °C (−40 °F), hors de la plage de calcul.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

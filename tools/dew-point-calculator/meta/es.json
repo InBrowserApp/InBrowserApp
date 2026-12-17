@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del punto de rocío",
+  "description": "Calcula el punto de rocío en °C o °F con la temperatura y la humedad relativa del aire. Comprueba si puede haber condensación en una ventana o pared."
+}

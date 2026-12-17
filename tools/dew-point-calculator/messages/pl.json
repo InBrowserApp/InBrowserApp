@@ -1,0 +1,22 @@
+{
+  "readings": "Pomiary powietrza i powierzchni",
+  "unit": "Jednostka temperatury",
+  "air": "Temperatura powietrza",
+  "humidity": "Wilgotność względna",
+  "surface": "Temperatura powierzchni (opcjonalnie)",
+  "result": "Punkt rosy",
+  "spread": "Temperatura powietrza minus temperatura punktu rosy",
+  "above": "Temperatura powierzchni jest wyższa od temperatury punktu rosy. Przy tych odczytach skraplanie jest mało prawdopodobne.",
+  "below": "Temperatura powierzchni jest równa temperaturze punktu rosy lub niższa. Para wodna może się skraplać.",
+  "freezing": "Poniżej 0 °C lód może powstawać w innej temperaturze. Obliczenia dotyczą wody w stanie ciekłym.",
+  "hint": "Podaj temperaturę powierzchni, aby sprawdzić, czy para wodna może się skraplać.",
+  "empty": "Podaj temperaturę powietrza i wilgotność względną.",
+  "temperatureError": "Podaj temperaturę od −40 do 60 °C (od −40 do 140 °F).",
+  "humidityError": "Podaj wilgotność względną większą niż 0% i nie większą niż 100%.",
+  "rangeError": "Szacowana temperatura punktu rosy jest niższa niż −40 °C (−40 °F) i wykracza poza zakres obliczeń.",
+  "clear": "Wyczyść wszystko",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

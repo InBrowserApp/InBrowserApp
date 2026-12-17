@@ -1,0 +1,22 @@
+{
+  "readings": "Misure dell’aria e della superficie",
+  "unit": "Unità di temperatura",
+  "air": "Temperatura dell’aria",
+  "humidity": "Umidità relativa",
+  "surface": "Temperatura superficiale (facoltativa)",
+  "result": "Punto di rugiada",
+  "spread": "Temperatura dell’aria meno punto di rugiada",
+  "above": "La temperatura superficiale supera il punto di rugiada. In queste condizioni è poco probabile che si formi condensa.",
+  "below": "La temperatura superficiale è pari o inferiore al punto di rugiada. Può formarsi condensa.",
+  "freezing": "Sotto il punto di congelamento, il ghiaccio può formarsi a una temperatura diversa. Il calcolo si basa sull’acqua liquida.",
+  "hint": "Inserisci la temperatura superficiale per valutare il rischio di condensa.",
+  "empty": "Inserisci la temperatura dell’aria e l’umidità relativa.",
+  "temperatureError": "Inserisci una temperatura da −40 a 60 °C (da −40 a 140 °F).",
+  "humidityError": "Inserisci un’umidità relativa superiore allo 0% e non oltre il 100%.",
+  "rangeError": "Il punto di rugiada stimato è inferiore a −40 °C (−40 °F) e non rientra nell’intervallo di calcolo.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}
