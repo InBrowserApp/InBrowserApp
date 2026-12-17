@@ -1,0 +1,14 @@
+{
+  "heads": "Heads",
+  "tails": "Tails",
+  "ready": "Heads or tails?",
+  "flip": "Flip a coin",
+  "ten": "Flip 10 times",
+  "hundred": "Flip 100 times",
+  "last": "Last flip",
+  "total": "Total flips",
+  "reset": "Reset",
+  "recent": "Last 10 flips, newest first",
+  "empty": "Your results will appear here.",
+  "error": "Could not generate a random result. Try again in a browser with Web Crypto support."
+}

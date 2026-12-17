@@ -38849,6 +38849,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
   },
   {
+    slug: "flip-a-coin",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "coins",
+    tags: [
+      "flip a coin",
+      "coin flip",
+      "heads or tails",
+      "coin toss",
+      "coin flipper",
+      "coin flip simulator",
+      "probability",
+    ],
+    locales: {
+      ar: {
+        name: "رمي عملة معدنية",
+        description:
+          "صورة أم كتابة؟ ارمِ عملة افتراضية مرة واحدة أو ١٠ أو ١٠٠ مرة دفعة واحدة. راجع آخر النتائج وعدد مرات ظهور كل وجه ونسبته المئوية.",
+      },
+      de: {
+        name: "Münze werfen",
+        description:
+          "Kopf oder Zahl? Wirf eine virtuelle Münze einmal, 10-mal oder 100-mal. Sieh dir die letzten Würfe sowie die Anzahl und den Anteil beider Ergebnisse an.",
+      },
+      en: {
+        name: "Flip a Coin",
+        description:
+          "Flip a virtual coin for heads or tails, or run 10 or 100 tosses at once. See the latest results, counts and percentages for both sides.",
+      },
+      es: {
+        name: "Cara o cruz online",
+        description:
+          "Lanza una moneda virtual una vez, 10 o 100 veces. Consulta los últimos resultados y comprueba cuántas veces ha salido cada lado y en qué porcentaje.",
+      },
+      fr: {
+        name: "Pile ou face en ligne",
+        description:
+          "Lancez une pièce virtuelle 1, 10 ou 100 fois. Consultez les derniers résultats, le nombre de fois où chaque côté est sorti et les pourcentages correspondants.",
+      },
+      he: {
+        name: "הטלת מטבע",
+        description:
+          "עץ או פלי? הטילו מטבע וירטואלי פעם אחת, 10 או 100 פעמים בבת אחת. בדקו את התוצאות האחרונות, כמה פעמים התקבל כל צד ומה שיעורו באחוזים.",
+      },
+      hi: {
+        name: "ऑनलाइन सिक्का उछालें",
+        description:
+          "चित या पट? वर्चुअल सिक्का एक बार उछालें या एक साथ 10 या 100 टॉस करें। हाल के नतीजे देखें और जानें कि चित और पट कितनी बार और कितने प्रतिशत आए।",
+      },
+      id: {
+        name: "Lempar Koin",
+        description:
+          "Gambar atau angka? Lempar koin virtual sekali atau lakukan 10 atau 100 lemparan sekaligus. Lihat hasil terbaru, jumlah, dan persentase tiap sisi.",
+      },
+      it: {
+        name: "Testa o croce online",
+        description:
+          "Lancia una moneta virtuale una volta oppure fai 10 o 100 lanci insieme. Consulta gli ultimi risultati, i conteggi e le percentuali di testa e croce.",
+      },
+      ja: {
+        name: "オンラインコイントス",
+        description:
+          "コインを投げて表か裏かを決められます。1回ずつ投げるほか、10回または100回まとめて投げて、直近の結果や表と裏の回数・割合を確認できます。",
+      },
+      ko: {
+        name: "온라인 동전 던지기",
+        description:
+          "동전을 던져 앞면과 뒷면 중 어느 쪽이 나오는지 확인하세요. 한 번씩 던지거나 10번 또는 100번씩 던져 최근 결과와 각 면이 나온 횟수 및 비율을 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Lambung Syiling",
+        description:
+          "Kepala atau ekor? Lambung syiling maya sekali atau buat 10 atau 100 lambungan serentak. Lihat keputusan terkini, bilangan dan peratusan bagi setiap sisi.",
+      },
+      nl: {
+        name: "Kop of munt",
+        description:
+          "Gooi online een munt op, één keer of 10 of 100 keer tegelijk. Bekijk de laatste worpen en vergelijk de aantallen en percentages voor kop en munt.",
+      },
+      no: {
+        name: "Mynt og kron",
+        description:
+          "Slå mynt og kron på nett. Kast én gang eller ta 10 eller 100 kast på én gang. Se de siste kastene, antall og prosentandel for hver side.",
+      },
+      pl: {
+        name: "Rzut monetą online",
+        description:
+          "Orzeł czy reszka? Rzuć wirtualną monetą raz lub wykonaj serię 10 albo 100 rzutów. Sprawdź ostatnie wyniki, liczbę i odsetek orłów oraz reszek.",
+      },
+      pt: {
+        name: "Cara ou coroa online",
+        description:
+          "Jogue uma moeda virtual uma vez ou faça 10 ou 100 lançamentos de uma só vez. Veja os últimos resultados, a contagem e a porcentagem de caras e coroas.",
+      },
+      ru: {
+        name: "Подбросить монету онлайн",
+        description:
+          "Орёл или решка? Подбросьте виртуальную монету один раз или серией из 10 или 100 бросков. Посмотрите последние броски, количество и долю каждого исхода.",
+      },
+      sv: {
+        name: "Singla slant",
+        description:
+          "Krona eller klave? Singla slant en gång eller gör 10 eller 100 kast på en gång. Se de senaste kasten samt antal och andel för varje sida.",
+      },
+      th: {
+        name: "โยนเหรียญหัวก้อยออนไลน์",
+        description:
+          "โยนเหรียญออนไลน์เพื่อดูว่าออกหัวหรือก้อย เลือกโยนครั้งเดียวหรือทีละ 10 หรือ 100 ครั้ง ดูผลล่าสุดพร้อมจำนวนครั้งและเปอร์เซ็นต์ที่ออกแต่ละด้าน",
+      },
+      tr: {
+        name: "Yazı Tura At",
+        description:
+          "Sanal parayla bir kez yazı tura atın veya tek seferde 10 ya da 100 atış yapın. Son sonuçları, yazı ve tura sayılarını ve yüzdelerini görün.",
+      },
+      vi: {
+        name: "Tung đồng xu trực tuyến",
+        description:
+          "Tung đồng xu để xem mặt ngửa hay mặt sấp. Bạn có thể tung từng lần hoặc tung 10 hay 100 lần cùng lúc, xem kết quả gần nhất, số lần và tỷ lệ xuất hiện của mỗi mặt.",
+      },
+      "zh-CN": {
+        name: "在线抛硬币",
+        description:
+          "在线抛硬币，看看是正面还是反面。可以抛一次，也可以一次抛 10 次或 100 次，查看最近的结果和正反面各自出现的次数与占比。",
+      },
+      "zh-TW": {
+        name: "線上擲硬幣",
+        description:
+          "線上擲硬幣，看看是正面還是反面。可以擲一次，也能一次擲 10 次或 100 次，查看最近的結果及正反面各自出現的次數與比例。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "random-number-generator",
+      "random-name-picker",
+      "random-team-generator",
+      "probability-distribution-calculator",
+    ],
+  },
+  {
     slug: "floor-plan-measurement",
     category: "3d-cad",
     secondaryCategories: ["pdf", "diagram"],
@@ -163631,6 +163770,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
+  },
+  "flip-a-coin": {
+    slug: "flip-a-coin",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "coins",
+    tags: [
+      "flip a coin",
+      "coin flip",
+      "heads or tails",
+      "coin toss",
+      "coin flipper",
+      "coin flip simulator",
+      "probability",
+    ],
+    locales: {
+      ar: {
+        name: "رمي عملة معدنية",
+        description:
+          "صورة أم كتابة؟ ارمِ عملة افتراضية مرة واحدة أو ١٠ أو ١٠٠ مرة دفعة واحدة. راجع آخر النتائج وعدد مرات ظهور كل وجه ونسبته المئوية.",
+      },
+      de: {
+        name: "Münze werfen",
+        description:
+          "Kopf oder Zahl? Wirf eine virtuelle Münze einmal, 10-mal oder 100-mal. Sieh dir die letzten Würfe sowie die Anzahl und den Anteil beider Ergebnisse an.",
+      },
+      en: {
+        name: "Flip a Coin",
+        description:
+          "Flip a virtual coin for heads or tails, or run 10 or 100 tosses at once. See the latest results, counts and percentages for both sides.",
+      },
+      es: {
+        name: "Cara o cruz online",
+        description:
+          "Lanza una moneda virtual una vez, 10 o 100 veces. Consulta los últimos resultados y comprueba cuántas veces ha salido cada lado y en qué porcentaje.",
+      },
+      fr: {
+        name: "Pile ou face en ligne",
+        description:
+          "Lancez une pièce virtuelle 1, 10 ou 100 fois. Consultez les derniers résultats, le nombre de fois où chaque côté est sorti et les pourcentages correspondants.",
+      },
+      he: {
+        name: "הטלת מטבע",
+        description:
+          "עץ או פלי? הטילו מטבע וירטואלי פעם אחת, 10 או 100 פעמים בבת אחת. בדקו את התוצאות האחרונות, כמה פעמים התקבל כל צד ומה שיעורו באחוזים.",
+      },
+      hi: {
+        name: "ऑनलाइन सिक्का उछालें",
+        description:
+          "चित या पट? वर्चुअल सिक्का एक बार उछालें या एक साथ 10 या 100 टॉस करें। हाल के नतीजे देखें और जानें कि चित और पट कितनी बार और कितने प्रतिशत आए।",
+      },
+      id: {
+        name: "Lempar Koin",
+        description:
+          "Gambar atau angka? Lempar koin virtual sekali atau lakukan 10 atau 100 lemparan sekaligus. Lihat hasil terbaru, jumlah, dan persentase tiap sisi.",
+      },
+      it: {
+        name: "Testa o croce online",
+        description:
+          "Lancia una moneta virtuale una volta oppure fai 10 o 100 lanci insieme. Consulta gli ultimi risultati, i conteggi e le percentuali di testa e croce.",
+      },
+      ja: {
+        name: "オンラインコイントス",
+        description:
+          "コインを投げて表か裏かを決められます。1回ずつ投げるほか、10回または100回まとめて投げて、直近の結果や表と裏の回数・割合を確認できます。",
+      },
+      ko: {
+        name: "온라인 동전 던지기",
+        description:
+          "동전을 던져 앞면과 뒷면 중 어느 쪽이 나오는지 확인하세요. 한 번씩 던지거나 10번 또는 100번씩 던져 최근 결과와 각 면이 나온 횟수 및 비율을 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Lambung Syiling",
+        description:
+          "Kepala atau ekor? Lambung syiling maya sekali atau buat 10 atau 100 lambungan serentak. Lihat keputusan terkini, bilangan dan peratusan bagi setiap sisi.",
+      },
+      nl: {
+        name: "Kop of munt",
+        description:
+          "Gooi online een munt op, één keer of 10 of 100 keer tegelijk. Bekijk de laatste worpen en vergelijk de aantallen en percentages voor kop en munt.",
+      },
+      no: {
+        name: "Mynt og kron",
+        description:
+          "Slå mynt og kron på nett. Kast én gang eller ta 10 eller 100 kast på én gang. Se de siste kastene, antall og prosentandel for hver side.",
+      },
+      pl: {
+        name: "Rzut monetą online",
+        description:
+          "Orzeł czy reszka? Rzuć wirtualną monetą raz lub wykonaj serię 10 albo 100 rzutów. Sprawdź ostatnie wyniki, liczbę i odsetek orłów oraz reszek.",
+      },
+      pt: {
+        name: "Cara ou coroa online",
+        description:
+          "Jogue uma moeda virtual uma vez ou faça 10 ou 100 lançamentos de uma só vez. Veja os últimos resultados, a contagem e a porcentagem de caras e coroas.",
+      },
+      ru: {
+        name: "Подбросить монету онлайн",
+        description:
+          "Орёл или решка? Подбросьте виртуальную монету один раз или серией из 10 или 100 бросков. Посмотрите последние броски, количество и долю каждого исхода.",
+      },
+      sv: {
+        name: "Singla slant",
+        description:
+          "Krona eller klave? Singla slant en gång eller gör 10 eller 100 kast på en gång. Se de senaste kasten samt antal och andel för varje sida.",
+      },
+      th: {
+        name: "โยนเหรียญหัวก้อยออนไลน์",
+        description:
+          "โยนเหรียญออนไลน์เพื่อดูว่าออกหัวหรือก้อย เลือกโยนครั้งเดียวหรือทีละ 10 หรือ 100 ครั้ง ดูผลล่าสุดพร้อมจำนวนครั้งและเปอร์เซ็นต์ที่ออกแต่ละด้าน",
+      },
+      tr: {
+        name: "Yazı Tura At",
+        description:
+          "Sanal parayla bir kez yazı tura atın veya tek seferde 10 ya da 100 atış yapın. Son sonuçları, yazı ve tura sayılarını ve yüzdelerini görün.",
+      },
+      vi: {
+        name: "Tung đồng xu trực tuyến",
+        description:
+          "Tung đồng xu để xem mặt ngửa hay mặt sấp. Bạn có thể tung từng lần hoặc tung 10 hay 100 lần cùng lúc, xem kết quả gần nhất, số lần và tỷ lệ xuất hiện của mỗi mặt.",
+      },
+      "zh-CN": {
+        name: "在线抛硬币",
+        description:
+          "在线抛硬币，看看是正面还是反面。可以抛一次，也可以一次抛 10 次或 100 次，查看最近的结果和正反面各自出现的次数与占比。",
+      },
+      "zh-TW": {
+        name: "線上擲硬幣",
+        description:
+          "線上擲硬幣，看看是正面還是反面。可以擲一次，也能一次擲 10 次或 100 次，查看最近的結果及正反面各自出現的次數與比例。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "random-number-generator",
+      "random-name-picker",
+      "random-team-generator",
+      "probability-distribution-calculator",
+    ],
   },
   "floor-plan-measurement": {
     slug: "floor-plan-measurement",

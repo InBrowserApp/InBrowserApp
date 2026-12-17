@@ -1,0 +1,14 @@
+{
+  "heads": "Kopf",
+  "tails": "Zahl",
+  "ready": "Kopf oder Zahl?",
+  "flip": "Münze werfen",
+  "ten": "10-mal werfen",
+  "hundred": "100-mal werfen",
+  "last": "Letzter Wurf",
+  "total": "Würfe insgesamt",
+  "reset": "Zurücksetzen",
+  "recent": "Letzte 10 Würfe, neuester zuerst",
+  "empty": "Hier erscheinen deine Ergebnisse.",
+  "error": "Es konnte kein Zufallsergebnis erzeugt werden. Versuche es in einem Browser, der Web Crypto unterstützt."
+}

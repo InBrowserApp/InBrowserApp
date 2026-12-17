@@ -1,0 +1,14 @@
+{
+  "heads": "Ngửa",
+  "tails": "Sấp",
+  "ready": "Ngửa hay sấp?",
+  "flip": "Tung đồng xu",
+  "ten": "Tung 10 lần",
+  "hundred": "Tung 100 lần",
+  "last": "Lần tung gần nhất",
+  "total": "Tổng số lần tung",
+  "reset": "Đặt lại",
+  "recent": "10 lần tung gần nhất, mới nhất trước",
+  "empty": "Kết quả tung đồng xu sẽ hiện ở đây.",
+  "error": "Không tạo được kết quả ngẫu nhiên. Hãy thử lại bằng trình duyệt hỗ trợ Web Crypto."
+}

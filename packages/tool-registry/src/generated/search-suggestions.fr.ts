@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "random",
+    name: "Pile ou face en ligne",
+    slug: "flip-a-coin",
+  },
+  {
     category: "3d-cad",
     name: "Mesure à l’échelle sur plan d’étage",
     slug: "floor-plan-measurement",

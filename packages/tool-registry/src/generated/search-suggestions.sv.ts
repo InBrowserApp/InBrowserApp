@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "random",
+    name: "Singla slant",
+    slug: "flip-a-coin",
+  },
+  {
     category: "3d-cad",
     name: "Mätning på planritning",
     slug: "floor-plan-measurement",

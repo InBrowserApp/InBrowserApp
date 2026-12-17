@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "random",
+    name: "Cara o cruz online",
+    slug: "flip-a-coin",
+  },
+  {
     category: "3d-cad",
     name: "Medición a escala de planos de planta",
     slug: "floor-plan-measurement",

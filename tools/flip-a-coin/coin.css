@@ -1,0 +1,50 @@
+.coin-flip-disc {
+  display: block;
+  position: relative;
+  width: 10rem;
+  aspect-ratio: 1;
+  transform-style: preserve-3d;
+}
+
+.coin-flip-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 2px solid #b77919;
+  background: linear-gradient(130deg, #f6b641, #fff2ae 45%, #f2aa34 90%);
+  box-shadow:
+    inset 0 0 0 5px #ffe396,
+    inset 0 0 0 8px #c48221,
+    inset 0 0 0 10px #ffdf81;
+  color: #79410b;
+  border-radius: 50%;
+  backface-visibility: hidden;
+}
+
+.coin-flip-face:last-child {
+  transform: rotateX(180deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .coin-flip-disc[data-toss] {
+    animation: coin-flip-toss 520ms ease-out;
+  }
+  @keyframes coin-flip-toss {
+    0% {
+      transform: translateY(0) rotateX(-810deg);
+    }
+    42% {
+      transform: translateY(-1.25rem) rotateX(-405deg);
+    }
+    100% {
+      transform: translateY(0) rotateX(0deg);
+    }
+  }
+}
+
+@media (forced-colors: active) {
+  .coin-flip-face {
+    border-color: ButtonText;
+  }
+}

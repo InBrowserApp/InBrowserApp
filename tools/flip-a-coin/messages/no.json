@@ -1,0 +1,14 @@
+{
+  "heads": "Kron",
+  "tails": "Mynt",
+  "ready": "Mynt eller kron?",
+  "flip": "Kast mynten",
+  "ten": "Kast 10 ganger",
+  "hundred": "Kast 100 ganger",
+  "last": "Siste kast",
+  "total": "Antall kast totalt",
+  "reset": "Nullstill",
+  "recent": "Siste 10 kast, nyeste først",
+  "empty": "Resultatene vises her.",
+  "error": "Kunne ikke generere et tilfeldig resultat. Prøv igjen i en nettleser som støtter Web Crypto."
+}

@@ -1,0 +1,14 @@
+{
+  "heads": "Tura",
+  "tails": "Yazı",
+  "ready": "Yazı mı, tura mı?",
+  "flip": "Yazı tura at",
+  "ten": "10 kez at",
+  "hundred": "100 kez at",
+  "last": "Son atış",
+  "total": "Toplam atış",
+  "reset": "Sıfırla",
+  "recent": "Son 10 atış, en yeniden en eskiye",
+  "empty": "Sonuçlarınız burada görünecek.",
+  "error": "Rastgele sonuç üretilemedi. Web Crypto destekleyen bir tarayıcıda tekrar deneyin."
+}
