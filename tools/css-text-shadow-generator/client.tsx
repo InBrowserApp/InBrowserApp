@@ -7,6 +7,13 @@ import { presets, soft, shadowValue, type Layer } from "./core/shadow"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const sliders = [
+  { key: "x", min: -24, max: 24, unit: "px" },
+  { key: "y", min: -24, max: 24, unit: "px" },
+  { key: "blur", min: 0, max: 40, unit: "px" },
+  { key: "opacity", min: 0, max: 100, unit: "%" },
+] as const
+
 function Color({
   label,
   value,
@@ -40,6 +47,7 @@ export default function CssTextShadowGenerator({
   const [style, setStyle] = useState(presets.soft)
   const [active, setActive] = useState(0)
   const { layers, background, foreground } = style
+  const multiple = layers.length > 1
   const layer = layers[active]!
   const shadow = shadowValue(layers)
   const css = "text-shadow: " + shadow + ";"
@@ -61,7 +69,7 @@ export default function CssTextShadowGenerator({
   return (
     <fieldset
       disabled={!ready}
-      className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2"
+      className="group/shadows grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2"
     >
       <div className="flex flex-wrap gap-2 md:col-span-2">
         {(["soft", "glow", "stacked"] as const).map((k) => (
@@ -83,7 +91,7 @@ export default function CssTextShadowGenerator({
           className={
             "top-0 z-10 grid min-h-40 place-items-center overflow-hidden rounded-xl border px-10 py-10 text-center md:min-h-64" +
             (text.length <= 14
-              ? " [@media(min-height:36rem)_and_(max-width:47.99rem)]:sticky"
+              ? " group-has-[:focus-visible]/shadows:static [@media(min-height:36rem)_and_(max-width:47.99rem)]:sticky"
               : "")
           }
           style={{ backgroundColor: background, color: foreground }}
@@ -127,23 +135,28 @@ export default function CssTextShadowGenerator({
       </div>
       <div className="grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4">
         <div className="flex flex-wrap items-center gap-2">
-          <select
-            className="h-10 min-w-0 flex-1 basis-28 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
-            aria-label={m.layer.replace("{index}", String(active + 1))}
-            value={active}
-            onChange={(e) => setActive(Number(e.target.value))}
-          >
-            {layers.map((_, i) => (
-              <option key={i} value={i}>
-                {m.layer.replace("{index}", String(i + 1))}
-              </option>
-            ))}
-          </select>
+          {multiple && (
+            <select
+              className="h-10 min-w-0 flex-1 basis-28 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
+              aria-label={m.layer.replace("{index}", String(active + 1))}
+              value={active}
+              onChange={(e) => setActive(Number(e.target.value))}
+            >
+              {layers.map((_, i) => (
+                <option key={i} value={i}>
+                  {m.layer.replace("{index}", String(i + 1))}
+                </option>
+              ))}
+            </select>
+          )}
           <div className="flex flex-wrap gap-1">
             <Button
               variant="outline"
-              size="icon"
-              className="size-10"
+              className={
+                multiple
+                  ? "size-10 p-0"
+                  : "h-auto min-h-10 max-w-full whitespace-normal"
+              }
               aria-label={m.add}
               title={m.add}
               disabled={layers.length === 4}
@@ -153,57 +166,62 @@ export default function CssTextShadowGenerator({
               }}
             >
               <Plus />
+              {!multiple && m.add}
             </Button>
-            <Button
-              variant="outline"
-              size="icon"
-              className="size-10"
-              aria-label={m.up}
-              title={m.up}
-              disabled={!active}
-              onClick={() => move(active - 1)}
-            >
-              <ArrowUp />
-            </Button>
-            <Button
-              variant="outline"
-              size="icon"
-              className="size-10"
-              aria-label={m.down}
-              title={m.down}
-              disabled={active === layers.length - 1}
-              onClick={() => move(active + 1)}
-            >
-              <ArrowDown />
-            </Button>
-            <Button
-              variant="outline"
-              size="icon"
-              className="size-10"
-              aria-label={m.remove}
-              title={m.remove}
-              disabled={layers.length === 1}
-              onClick={() => {
-                setStyle({
-                  ...style,
-                  layers: layers.filter((_, i) => i !== active),
-                })
-                setActive(Math.max(0, active - 1))
-              }}
-            >
-              <Trash2 />
-            </Button>
+            {multiple && (
+              <>
+                {" "}
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="size-10"
+                  aria-label={m.up}
+                  title={m.up}
+                  disabled={!active}
+                  onClick={() => move(active - 1)}
+                >
+                  <ArrowUp />
+                </Button>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="size-10"
+                  aria-label={m.down}
+                  title={m.down}
+                  disabled={active === layers.length - 1}
+                  onClick={() => move(active + 1)}
+                >
+                  <ArrowDown />
+                </Button>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="size-10"
+                  aria-label={m.remove}
+                  title={m.remove}
+
+                  onClick={() => {
+                    setStyle({
+                      ...style,
+                      layers: layers.filter((_, i) => i !== active),
+                    })
+                    setActive(Math.max(0, active - 1))
+                  }}
+                >
+                  <Trash2 />
+                </Button>
+              </>
+            )}
           </div>
         </div>
-        {(["x", "y", "blur", "opacity"] as const).map((k) => {
-          const suffix = k === "opacity" ? "%" : "px"
+        {sliders.map(({ key: k, min, max, unit }) => {
+          const display = layer[k] + unit
           return (
             <label key={k} className="grid gap-1 text-sm font-medium">
               <span className="flex justify-between gap-1">
                 {m[k]}{" "}
                 <bdi className="font-mono tabular-nums" dir="ltr">
-                  {layer[k]}
-                  {suffix}
+                  {display}
                 </bdi>
               </span>
               <input
@@ -211,9 +229,9 @@ export default function CssTextShadowGenerator({
                 type="range"
                 dir="ltr"
                 aria-label={m[k]}
-                aria-valuetext={layer[k] + suffix}
-                min={k === "x" || k === "y" ? -24 : 0}
-                max={k === "opacity" ? 100 : k === "blur" ? 40 : 24}
+                aria-valuetext={display}
+                min={min}
+                max={max}
                 value={layer[k]}
                 onChange={(e) => update({ [k]: e.target.valueAsNumber })}
               />

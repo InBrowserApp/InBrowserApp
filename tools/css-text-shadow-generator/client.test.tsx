@@ -13,7 +13,7 @@ const output = () => screen.getByText(/^text-shadow:/).textContent
 test("uses the first CSS layer as the foreground shadow", () => {
   expect(shadowValue(presets.soft.layers)).toBe("0px 3px 6px rgb(0 0 0 / 30%)")
   render(<Generator messages={m} />)
-  expect(button(m.remove)).toHaveProperty("disabled", true)
+  expect(screen.queryByRole("button", { name: m.remove })).toBeNull()
   click(m.stacked)
   click(m.add)
   expect(button(m.add)).toHaveProperty("disabled", true)
