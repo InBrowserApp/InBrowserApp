@@ -1,0 +1,4 @@
+{
+  "name": "Generador de botones CSS",
+  "description": "Diseña un botón HTML, previsualiza sus estados al pasar el cursor y al recibir el foco del teclado, comprueba el contraste del texto y copia el CSS y HTML para tu página."
+}

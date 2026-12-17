@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS-knappgenerator",
+    slug: "css-button-generator",
+  },
+  {
+    category: "web",
     name: "Kalkylator för CSS clamp()",
     slug: "css-clamp-calculator",
   },

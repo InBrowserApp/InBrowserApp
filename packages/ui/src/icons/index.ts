@@ -141,6 +141,7 @@ export {
   Merge,
   Mic,
   Mouse,
+  MousePointerClick,
   Music,
   PawPrint,
   Plane,

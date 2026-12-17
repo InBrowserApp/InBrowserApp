@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد أزرار ⁦CSS⁩",
+    slug: "css-button-generator",
+  },
+  {
+    category: "web",
     name: "حاسبة ⁦CSS clamp()⁩",
     slug: "css-clamp-calculator",
   },

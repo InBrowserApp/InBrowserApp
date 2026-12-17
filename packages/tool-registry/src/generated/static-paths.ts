@@ -16930,6 +16930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-button-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-button-generator",
+    language: "de",
+  },
+  {
+    slug: "css-button-generator",
+    language: "en",
+  },
+  {
+    slug: "css-button-generator",
+    language: "es",
+  },
+  {
+    slug: "css-button-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-button-generator",
+    language: "he",
+  },
+  {
+    slug: "css-button-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-button-generator",
+    language: "id",
+  },
+  {
+    slug: "css-button-generator",
+    language: "it",
+  },
+  {
+    slug: "css-button-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-button-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-button-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-button-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-button-generator",
+    language: "no",
+  },
+  {
+    slug: "css-button-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-button-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-button-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-button-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-button-generator",
+    language: "th",
+  },
+  {
+    slug: "css-button-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-button-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-button-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-button-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-clamp-calculator",
     language: "ar",
   },

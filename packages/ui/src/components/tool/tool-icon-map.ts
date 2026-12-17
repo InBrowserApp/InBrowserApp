@@ -1,5 +1,3 @@
-import type { LucideIcon } from "lucide-react"
-
 import {
   Activity,
   Atom,
@@ -93,6 +91,7 @@ import {
   Minimize2,
   Monitor,
   Mouse,
+  MousePointerClick,
   Music,
   Map,
   Magnet,
@@ -150,7 +149,7 @@ import {
   Zap,
 } from "@workspace/ui/icons"
 
-export const iconMap: Record<string, LucideIcon> = {
+export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   activity: Activity,
   atom: Atom,
   "arrow-left-right": ArrowLeftRight,
@@ -242,6 +241,7 @@ export const iconMap: Record<string, LucideIcon> = {
   mic: Mic,
   "minimize-2": Minimize2,
   mouse: Mouse,
+  "mouse-pointer-click": MousePointerClick,
   music: Music,
   monitor: Monitor,
   magnet: Magnet,
