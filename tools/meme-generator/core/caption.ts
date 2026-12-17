@@ -36,7 +36,13 @@ function wrap(text: string, fits: (line: string) => boolean) {
         line = next
         continue
       }
-      if (line) lines.push(line)
+      if (line) {
+        lines.push(line)
+        if (fits(word)) {
+          line = word
+          continue
+        }
+      }
       line = ""
       for (const { segment } of graphemes.segment(word)) {
         if (line && !fits(line + segment)) {
@@ -73,7 +79,7 @@ export function caption(
   for (
     let px = Math.max(min, Math.round(edge * sizes[size]));
     px >= min;
-    px = Math.floor(px * 0.9)
+    px = px === min ? 0 : Math.max(min, Math.floor(px * 0.9))
   ) {
     ctx.font = "900 " + px + 'px Impact, "Arial Black", sans-serif'
     ctx.lineWidth = px * 0.12

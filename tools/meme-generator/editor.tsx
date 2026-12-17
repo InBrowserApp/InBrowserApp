@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from "react"
+import { useId, useLayoutEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, Eraser } from "@workspace/ui/icons"
@@ -20,14 +20,19 @@ export default function Editor({
   const canvas = useRef<HTMLCanvasElement>(null)
   const first = useRef<HTMLTextAreaElement>(null)
   const last = useRef<HTMLTextAreaElement>(null)
-  const [top, setTop] = useState(sample ? m.sampleTop : "")
-  const [bottom, setBottom] = useState(sample ? m.sampleBottom : "")
+  const errorId = useId()
+  const [captions, setCaptions] = useState({
+    top: sample ? m.sampleTop : "",
+    bottom: sample ? m.sampleBottom : "",
+  })
+  const { top, bottom } = captions
   const [size, setSize] = useState<Size>("medium")
   const [yellow, setYellow] = useState(false)
   const [problem, setProblem] = useState<
-    "tooLong" | "saveError" | "failed" | null
+    { top: boolean; bottom: boolean } | "saveError" | "failed" | null
   >(null)
   const [saving, setSaving] = useState(false)
+  const invalid = typeof problem === "object" ? problem : null
   const empty = !top.trim() && !bottom.trim()
   useLayoutEffect(() => {
     const ctx = canvas.current!.getContext("2d")
@@ -39,10 +44,12 @@ export default function Editor({
     ctx.drawImage(source.image, 0, 0)
     ctx.direction = getComputedStyle(first.current!)
       .direction as CanvasDirection
-    const a = caption(ctx, top.trim(), true, size, yellow)
+    const topFits = caption(ctx, top.trim(), true, size, yellow)
     ctx.direction = getComputedStyle(last.current!).direction as CanvasDirection
-    const b = caption(ctx, bottom.trim(), false, size, yellow)
-    setProblem(a && b ? null : "tooLong")
+    const bottomFits = caption(ctx, bottom.trim(), false, size, yellow)
+    setProblem(
+      topFits && bottomFits ? null : { top: !topFits, bottom: !bottomFits }
+    )
   }, [top, bottom, source, size, yellow])
   async function download() {
     setSaving(true)
@@ -73,16 +80,18 @@ export default function Editor({
               dir="auto"
               rows={2}
               className="field-sizing-fixed max-h-44 min-h-16 resize-y font-normal md:text-base"
-              value={k === "top" ? top : bottom}
+              value={captions[k]}
+              aria-invalid={invalid?.[k]}
+              aria-describedby={invalid?.[k] ? errorId : undefined}
               onChange={(e) =>
-                (k === "top" ? setTop : setBottom)(e.target.value)
+                setCaptions({ ...captions, [k]: e.target.value })
               }
             />
           </label>
         ))}
         <div className="flex flex-wrap items-center justify-between gap-2">
-          {problem === "tooLong" ? (
-            <p role="alert" className="text-sm text-destructive">
+          {invalid ? (
+            <p id={errorId} role="alert" className="text-sm text-destructive">
               {m.tooLong}
             </p>
           ) : (
@@ -93,8 +102,7 @@ export default function Editor({
             size="sm"
             disabled={!top && !bottom}
             onClick={() => {
-              setTop("")
-              setBottom("")
+              setCaptions({ top: "", bottom: "" })
               first.current!.focus()
             }}
           >
@@ -147,16 +155,14 @@ export default function Editor({
           </bdi>
           <Button
             className="h-auto min-h-11 whitespace-normal"
-            disabled={
-              empty || saving || problem === "tooLong" || problem === "failed"
-            }
+            disabled={empty || saving || !!invalid || problem === "failed"}
             onClick={download}
           >
             <Download />
             {saving ? m.saving : m.download}
           </Button>
         </div>
-        {problem && problem !== "tooLong" && (
+        {typeof problem === "string" && (
           <p role="alert" className="text-sm text-destructive">
             {m[problem]}
           </p>

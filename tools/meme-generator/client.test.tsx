@@ -76,6 +76,9 @@ test("wraps words, newlines and long grapheme sequences within their band", () =
   expect(
     caption(ctx, "One two three\n🎉".repeat(2), true, "small", false)
   ).toBe(true)
+  expect(caption(ctx, "short " + "x".repeat(16), true, "small", false)).toBe(
+    true
+  )
   expect(ink.mock.calls[0]![0]).toBe("One two")
   ink.mockClear()
   expect(caption(ctx, "🎉".repeat(13), false, "large", true)).toBe(true)
@@ -121,6 +124,10 @@ test("opens the original example, updates captions and retries PNG encoding", as
     target: { value: "x".repeat(241) },
   })
   expect(screen.getByRole("alert").textContent).toBe(m.tooLong)
+  expect(screen.getByLabelText(m.top).getAttribute("aria-invalid")).toBe("true")
+  expect(screen.getByLabelText(m.bottom).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
   fireEvent.change(screen.getByLabelText(m.top), { target: { value: "Hello" } })
   fireEvent.change(screen.getByLabelText(m.bottom), {
     target: { value: "World" },
@@ -158,4 +165,14 @@ test("rejects a single oversized grapheme rather than clipping it", () => {
   expect(
     caption(surface(128, 128), "a" + "\u0301".repeat(40), true, "small", false)
   ).toBe(false)
+})
+
+test("always tries the smallest size when 14 lines fit only at 23 px", () => {
+  const ctx = surface(1200, 900)
+  for (const size of ["small", "medium", "large"] as const) {
+    expect(
+      caption(ctx, Array(14).fill("A").join("\n"), true, size, false)
+    ).toBe(true)
+    expect(ctx.font).toContain("23px")
+  }
 })

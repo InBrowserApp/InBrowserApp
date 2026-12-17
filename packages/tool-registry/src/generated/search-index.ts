@@ -69066,7 +69066,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       de: {
         name: "Meme-Generator",
         description:
-          "Mach aus Foto oder Screenshot ein Meme. Ergänze oben und unten Text mit Kontur. Prüfe die Vorschau und speichere ein PNG ohne Upload oder Wasserzeichen.",
+          "Mach ein Meme aus einem Foto oder Screenshot. Füge oben und unten Text mit Kontur ein. Speichere das PNG ohne Upload oder Wasserzeichen.",
       },
       en: {
         name: "Meme Generator",
@@ -69131,7 +69131,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pl: {
         name: "Generator memów",
         description:
-          "Zrób mem ze zdjęcia lub zrzutu ekranu. Dodaj tekst z obrysem na górze i na dole, sprawdź podgląd i zapisz PNG bez znaku wodnego i wysyłania zdjęcia na serwer.",
+          "Zrób mema ze zdjęcia lub zrzutu ekranu. Dodaj tekst z obrysem na górze i na dole, sprawdź podgląd i zapisz PNG bez znaku wodnego i wysyłania zdjęcia na serwer.",
       },
       pt: {
         name: "Gerador de memes",
@@ -69146,7 +69146,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       sv: {
         name: "Skapa memes",
         description:
-          "Gör en meme av ett foto. Lägg till text med kontur upptill och nedtill, förhandsgranska och spara som PNG utan vattenstämpel eller uppladdning.",
+          "Gör en meme av ett foto eller en skärmbild. Lägg till text med kontur upptill och nedtill, spara sedan som PNG utan vattenstämpel eller uppladdning.",
       },
       th: {
         name: "เครื่องมือสร้างมีม",
