@@ -97033,6 +97033,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["crop-pdf", "pdf-page-organizer", "pdf-merger"],
   },
   {
+    slug: "retirement-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "retirement calculator",
+      "retirement savings",
+      "retirement income",
+      "pension",
+      "monthly savings",
+      "retirement planning",
+      "real return",
+      "withdrawals",
+      "savings shortfall",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التقاعد",
+        description:
+          "قدّر المدخرات اللازمة للتقاعد وما تحتاج إلى ادّخاره شهريًا وما يمكنك إنفاقه بعد التقاعد. أدخل معاش التقاعد وعوائد الاستثمار بعد احتساب التضخم.",
+      },
+      de: {
+        name: "Ruhestandsrechner",
+        description:
+          "Berechne, wie viel Kapital du im Ruhestand brauchst, wie viel du monatlich sparen und später ausgeben kannst. Berücksichtige Rente und Rendite nach Inflation.",
+      },
+      en: {
+        name: "Retirement Calculator",
+        description:
+          "Estimate how much you need to retire, how much to save each month and what you could spend in retirement. Include pension income and returns after inflation.",
+      },
+      es: {
+        name: "Calculadora de ahorro para la jubilación",
+        description:
+          "Estima cuánto necesitas para jubilarte, cuánto ahorrar al mes y cuánto podrás gastar. Incluye tu pensión y la rentabilidad ajustada por inflación.",
+      },
+      fr: {
+        name: "Calculateur d’épargne retraite",
+        description:
+          "Estimez le capital nécessaire à la retraite, l’épargne mensuelle à prévoir et vos dépenses possibles. Tenez compte de votre pension et du rendement réel.",
+      },
+      he: {
+        name: "מחשבון חיסכון לפרישה",
+        description:
+          "העריכו כמה כסף תצטרכו בפרישה, כמה לחסוך בכל חודש וכמה תוכלו להוציא לאחר הפרישה. הביאו בחשבון את קצבת הפנסיה ואת התשואה לאחר ניכוי האינפלציה.",
+      },
+      hi: {
+        name: "रिटायरमेंट कैलकुलेटर",
+        description:
+          "अनुमान लगाएँ कि रिटायरमेंट के लिए कितनी रकम चाहिए, हर महीने कितनी बचत करें और रिटायरमेंट के बाद कितना खर्च कर सकते हैं। पेंशन और महँगाई के बाद का रिटर्न भी जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Dana Pensiun",
+        description:
+          "Perkirakan kebutuhan dana pensiun, jumlah yang perlu ditabung setiap bulan, dan pengeluaran yang bisa ditanggung saat pensiun. Perhitungkan uang pensiun dan imbal hasil setelah inflasi.",
+      },
+      it: {
+        name: "Calcolatore del risparmio per la pensione",
+        description:
+          "Stima il capitale necessario per la pensione, quanto risparmiare al mese e quanto potrai spendere. Includi la pensione e i rendimenti reali.",
+      },
+      ja: {
+        name: "老後資金シミュレーター",
+        description:
+          "退職時に必要な老後資金、毎月の積立額、退職後に毎月使える金額を試算します。年金収入やインフレを考慮した実質利回りも反映できます。",
+      },
+      ko: {
+        name: "은퇴자금 계산기",
+        description:
+          "은퇴 시 필요한 노후 자금과 매달 저축할 금액, 은퇴 후 매달 쓸 수 있는 금액을 추정하세요. 연금 수입과 물가 상승을 반영한 실질 수익률을 적용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Simpanan Persaraan",
+        description:
+          "Anggarkan jumlah simpanan yang diperlukan untuk bersara, amaun yang perlu disimpan setiap bulan dan perbelanjaan yang mampu ditampung semasa bersara. Ambil kira pencen dan pulangan selepas inflasi.",
+      },
+      nl: {
+        name: "Pensioensparen berekenen",
+        description:
+          "Bereken hoeveel vermogen je nodig hebt voor je pensioen, hoeveel je per maand moet sparen en wat je later kunt uitgeven. Neem pensioen en inflatie mee.",
+      },
+      no: {
+        name: "Kalkulator for pensjonssparing",
+        description:
+          "Beregn hvor mye du trenger når du går av med pensjon, hva du må spare hver måned og hva du kan bruke som pensjonist. Ta med pensjon og realavkastning.",
+      },
+      pl: {
+        name: "Kalkulator oszczędności emerytalnych",
+        description:
+          "Oblicz, ile pieniędzy zgromadzić na emeryturę, ile odkładać co miesiąc i ile można będzie wydawać. Uwzględnij emeryturę i realną stopę zwrotu.",
+      },
+      pt: {
+        name: "Calculadora de aposentadoria",
+        description:
+          "Estime quanto acumular para se aposentar, quanto poupar por mês e quanto poderá gastar. Considere a renda da aposentadoria e a rentabilidade real.",
+      },
+      ru: {
+        name: "Калькулятор пенсионных накоплений",
+        description:
+          "Рассчитайте, сколько накопить к пенсии, сколько откладывать в месяц и сколько можно будет тратить. Учтите пенсию и доходность за вычетом инфляции.",
+      },
+      sv: {
+        name: "Kalkylator för pensionssparande",
+        description:
+          "Beräkna hur mycket du behöver när du går i pension, hur mycket du bör spara varje månad och vad du kan ha att röra dig med. Ta med pension och real avkastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเกษียณ",
+        description:
+          "ประเมินเงินที่ต้องมีในวันเกษียณ ยอดที่ต้องออมต่อเดือน และค่าใช้จ่ายต่อเดือนที่รองรับได้หลังเกษียณ โดยรวมรายได้จากบำนาญและผลตอบแทนหลังหักเงินเฟ้อ",
+      },
+      tr: {
+        name: "Emeklilik Birikimi Hesaplama",
+        description:
+          "Emeklilik için gereken birikimi, her ay ne kadar tasarruf etmeniz gerektiğini ve emekli olunca ne kadar harcayabileceğinizi reel getiriyle hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tiền nghỉ hưu",
+        description:
+          "Ước tính số tiền cần có khi nghỉ hưu, khoản cần tiết kiệm mỗi tháng và mức chi tiêu sau khi nghỉ hưu. Tính cả lương hưu và tỷ suất sinh lời sau khi điều chỉnh lạm phát.",
+      },
+      "zh-CN": {
+        name: "退休储蓄计算器",
+        description:
+          "估算退休时需要存多少钱、退休前每月要存多少，以及退休后每月可支配的金额。计算时可计入养老金和扣除通胀后的投资收益。",
+      },
+      "zh-TW": {
+        name: "退休金試算",
+        description:
+          "估算退休時需要準備多少存款、退休前每月要存多少，以及退休後每月可以花多少。試算時可納入退休年金和扣除通膨後的投資報酬率。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "monthly-budget-calculator",
+      "savings-goal-calculator",
+      "compound-interest-calculator",
+      "net-worth-calculator",
+    ],
+  },
+  {
     slug: "reverberation-time-calculator",
     category: "audio",
     secondaryCategories: ["science"],
@@ -224459,6 +224599,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["crop-pdf", "pdf-page-organizer", "pdf-merger"],
+  },
+  "retirement-calculator": {
+    slug: "retirement-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "retirement calculator",
+      "retirement savings",
+      "retirement income",
+      "pension",
+      "monthly savings",
+      "retirement planning",
+      "real return",
+      "withdrawals",
+      "savings shortfall",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التقاعد",
+        description:
+          "قدّر المدخرات اللازمة للتقاعد وما تحتاج إلى ادّخاره شهريًا وما يمكنك إنفاقه بعد التقاعد. أدخل معاش التقاعد وعوائد الاستثمار بعد احتساب التضخم.",
+      },
+      de: {
+        name: "Ruhestandsrechner",
+        description:
+          "Berechne, wie viel Kapital du im Ruhestand brauchst, wie viel du monatlich sparen und später ausgeben kannst. Berücksichtige Rente und Rendite nach Inflation.",
+      },
+      en: {
+        name: "Retirement Calculator",
+        description:
+          "Estimate how much you need to retire, how much to save each month and what you could spend in retirement. Include pension income and returns after inflation.",
+      },
+      es: {
+        name: "Calculadora de ahorro para la jubilación",
+        description:
+          "Estima cuánto necesitas para jubilarte, cuánto ahorrar al mes y cuánto podrás gastar. Incluye tu pensión y la rentabilidad ajustada por inflación.",
+      },
+      fr: {
+        name: "Calculateur d’épargne retraite",
+        description:
+          "Estimez le capital nécessaire à la retraite, l’épargne mensuelle à prévoir et vos dépenses possibles. Tenez compte de votre pension et du rendement réel.",
+      },
+      he: {
+        name: "מחשבון חיסכון לפרישה",
+        description:
+          "העריכו כמה כסף תצטרכו בפרישה, כמה לחסוך בכל חודש וכמה תוכלו להוציא לאחר הפרישה. הביאו בחשבון את קצבת הפנסיה ואת התשואה לאחר ניכוי האינפלציה.",
+      },
+      hi: {
+        name: "रिटायरमेंट कैलकुलेटर",
+        description:
+          "अनुमान लगाएँ कि रिटायरमेंट के लिए कितनी रकम चाहिए, हर महीने कितनी बचत करें और रिटायरमेंट के बाद कितना खर्च कर सकते हैं। पेंशन और महँगाई के बाद का रिटर्न भी जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Dana Pensiun",
+        description:
+          "Perkirakan kebutuhan dana pensiun, jumlah yang perlu ditabung setiap bulan, dan pengeluaran yang bisa ditanggung saat pensiun. Perhitungkan uang pensiun dan imbal hasil setelah inflasi.",
+      },
+      it: {
+        name: "Calcolatore del risparmio per la pensione",
+        description:
+          "Stima il capitale necessario per la pensione, quanto risparmiare al mese e quanto potrai spendere. Includi la pensione e i rendimenti reali.",
+      },
+      ja: {
+        name: "老後資金シミュレーター",
+        description:
+          "退職時に必要な老後資金、毎月の積立額、退職後に毎月使える金額を試算します。年金収入やインフレを考慮した実質利回りも反映できます。",
+      },
+      ko: {
+        name: "은퇴자금 계산기",
+        description:
+          "은퇴 시 필요한 노후 자금과 매달 저축할 금액, 은퇴 후 매달 쓸 수 있는 금액을 추정하세요. 연금 수입과 물가 상승을 반영한 실질 수익률을 적용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Simpanan Persaraan",
+        description:
+          "Anggarkan jumlah simpanan yang diperlukan untuk bersara, amaun yang perlu disimpan setiap bulan dan perbelanjaan yang mampu ditampung semasa bersara. Ambil kira pencen dan pulangan selepas inflasi.",
+      },
+      nl: {
+        name: "Pensioensparen berekenen",
+        description:
+          "Bereken hoeveel vermogen je nodig hebt voor je pensioen, hoeveel je per maand moet sparen en wat je later kunt uitgeven. Neem pensioen en inflatie mee.",
+      },
+      no: {
+        name: "Kalkulator for pensjonssparing",
+        description:
+          "Beregn hvor mye du trenger når du går av med pensjon, hva du må spare hver måned og hva du kan bruke som pensjonist. Ta med pensjon og realavkastning.",
+      },
+      pl: {
+        name: "Kalkulator oszczędności emerytalnych",
+        description:
+          "Oblicz, ile pieniędzy zgromadzić na emeryturę, ile odkładać co miesiąc i ile można będzie wydawać. Uwzględnij emeryturę i realną stopę zwrotu.",
+      },
+      pt: {
+        name: "Calculadora de aposentadoria",
+        description:
+          "Estime quanto acumular para se aposentar, quanto poupar por mês e quanto poderá gastar. Considere a renda da aposentadoria e a rentabilidade real.",
+      },
+      ru: {
+        name: "Калькулятор пенсионных накоплений",
+        description:
+          "Рассчитайте, сколько накопить к пенсии, сколько откладывать в месяц и сколько можно будет тратить. Учтите пенсию и доходность за вычетом инфляции.",
+      },
+      sv: {
+        name: "Kalkylator för pensionssparande",
+        description:
+          "Beräkna hur mycket du behöver när du går i pension, hur mycket du bör spara varje månad och vad du kan ha att röra dig med. Ta med pension och real avkastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเกษียณ",
+        description:
+          "ประเมินเงินที่ต้องมีในวันเกษียณ ยอดที่ต้องออมต่อเดือน และค่าใช้จ่ายต่อเดือนที่รองรับได้หลังเกษียณ โดยรวมรายได้จากบำนาญและผลตอบแทนหลังหักเงินเฟ้อ",
+      },
+      tr: {
+        name: "Emeklilik Birikimi Hesaplama",
+        description:
+          "Emeklilik için gereken birikimi, her ay ne kadar tasarruf etmeniz gerektiğini ve emekli olunca ne kadar harcayabileceğinizi reel getiriyle hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tiền nghỉ hưu",
+        description:
+          "Ước tính số tiền cần có khi nghỉ hưu, khoản cần tiết kiệm mỗi tháng và mức chi tiêu sau khi nghỉ hưu. Tính cả lương hưu và tỷ suất sinh lời sau khi điều chỉnh lạm phát.",
+      },
+      "zh-CN": {
+        name: "退休储蓄计算器",
+        description:
+          "估算退休时需要存多少钱、退休前每月要存多少，以及退休后每月可支配的金额。计算时可计入养老金和扣除通胀后的投资收益。",
+      },
+      "zh-TW": {
+        name: "退休金試算",
+        description:
+          "估算退休時需要準備多少存款、退休前每月要存多少，以及退休後每月可以花多少。試算時可納入退休年金和扣除通膨後的投資報酬率。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "monthly-budget-calculator",
+      "savings-goal-calculator",
+      "compound-interest-calculator",
+      "net-worth-calculator",
+    ],
   },
   "reverberation-time-calculator": {
     slug: "reverberation-time-calculator",

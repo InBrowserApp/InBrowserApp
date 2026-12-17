@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "Calculateur d’épargne retraite",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "Calculateur du temps de réverbération",
     slug: "reverberation-time-calculator",

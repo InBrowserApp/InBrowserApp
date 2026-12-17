@@ -67438,6 +67438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "retirement-calculator",
+    language: "ar",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "de",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "en",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "es",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "fr",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "he",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "hi",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "id",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "it",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "ja",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "ko",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "ms",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "nl",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "no",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "pl",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "pt",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "ru",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "sv",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "th",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "tr",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "vi",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "retirement-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "reverberation-time-calculator",
     language: "ar",
   },

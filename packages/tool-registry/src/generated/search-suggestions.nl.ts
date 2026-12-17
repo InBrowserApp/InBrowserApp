@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "Pensioensparen berekenen",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "Nagalmtijd berekenen",
     slug: "reverberation-time-calculator",

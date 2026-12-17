@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "Kalkylator för pensionssparande",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "Beräkna efterklangstid",
     slug: "reverberation-time-calculator",
