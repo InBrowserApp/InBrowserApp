@@ -1,0 +1,22 @@
+{
+  "equations": "Denklemler",
+  "size": "Sistem boyutu",
+  "coefficient": "{row}. denklem, {variable} değişkeninin katsayısı",
+  "constant": "{row}. denklem, sağ taraf",
+  "hint": "Tam sayı, ondalık sayı veya kesir girin. Eksik terimler için 0 yazın.",
+  "invalid": "En fazla 20 karakter kullanarak bir sayı veya -3/4 gibi bir kesir girin. Payda sıfır olamaz.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "solution": "Çözüm",
+  "incomplete": "Sistemi çözmek için tüm alanları doldurun.",
+  "unique": "Tek çözüm",
+  "none": "Çözüm yok",
+  "infinite": "Sonsuz sayıda çözüm",
+  "parameters": "Her parametre herhangi bir gerçek sayı olabilir.",
+  "contradiction": "Denklemler bir çelişkiye yol açıyor.",
+  "steps": "Eleme adımları",
+  "start": "Başlangıç matrisi",
+  "copy": "Çözümü kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-regression-calculator",
   },
   {
+    category: "math",
+    name: "रैखिक समीकरण निकाय हल करें",
+    slug: "linear-system-solver",
+  },
+  {
     category: "text",
     name: "सूची तुलना टूल",
     slug: "list-comparer",

@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-regression-calculator",
   },
   {
+    category: "math",
+    name: "Løs lineære ligningssystemer",
+    slug: "linear-system-solver",
+  },
+  {
     category: "text",
     name: "Listesammenligning",
     slug: "list-comparer",

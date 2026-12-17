@@ -1,0 +1,22 @@
+{
+  "equations": "Persamaan",
+  "size": "Ukuran sistem",
+  "coefficient": "Persamaan {row}, koefisien {variable}",
+  "constant": "Persamaan {row}, ruas kanan",
+  "hint": "Masukkan bilangan bulat, desimal, atau pecahan. Isi 0 untuk suku yang tidak ada.",
+  "invalid": "Masukkan bilangan atau pecahan seperti -3/4 dalam maksimal 20 karakter. Penyebut tidak boleh nol.",
+  "clear": "Hapus semua",
+  "example": "Muat contoh",
+  "solution": "Solusi",
+  "incomplete": "Isi semua kotak untuk menyelesaikan sistem persamaan.",
+  "unique": "Solusi tunggal",
+  "none": "Tidak ada solusi",
+  "infinite": "Tak hingga banyak solusi",
+  "parameters": "Setiap parameter dapat bernilai sembarang bilangan real.",
+  "contradiction": "Persamaan-persamaan ini menghasilkan kontradiksi.",
+  "steps": "Langkah eliminasi",
+  "start": "Matriks awal",
+  "copy": "Salin solusi",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

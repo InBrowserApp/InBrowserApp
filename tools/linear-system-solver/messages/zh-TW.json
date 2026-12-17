@@ -1,0 +1,22 @@
+{
+  "equations": "聯立方程式",
+  "size": "方程組大小",
+  "coefficient": "第 {row} 個方程式中 {variable} 的係數",
+  "constant": "第 {row} 個方程式的等號右側",
+  "hint": "請輸入整數、小數或分數。未出現的未知數，其係數填 0。",
+  "invalid": "請輸入數字或分數（例如 -3/4），最多 20 個字元。分母不能為零。",
+  "clear": "清空",
+  "example": "載入範例",
+  "solution": "解答",
+  "incomplete": "請填妥所有欄位以求解。",
+  "unique": "唯一解",
+  "none": "無解",
+  "infinite": "無限多組解",
+  "parameters": "每個參數都可以是任意實數。",
+  "contradiction": "這些方程式會導出矛盾。",
+  "steps": "消去步驟",
+  "start": "起始矩陣",
+  "copy": "複製解答",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

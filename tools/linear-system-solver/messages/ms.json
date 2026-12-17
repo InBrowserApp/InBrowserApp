@@ -1,0 +1,22 @@
+{
+  "equations": "Persamaan",
+  "size": "Saiz sistem",
+  "coefficient": "Persamaan {row}, pekali {variable}",
+  "constant": "Persamaan {row}, sebelah kanan",
+  "hint": "Masukkan integer, perpuluhan atau pecahan. Isikan 0 bagi sebutan yang tiada.",
+  "invalid": "Masukkan nombor atau pecahan seperti -3/4 dengan maksimum 20 aksara. Penyebut tidak boleh sifar.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "solution": "Penyelesaian",
+  "incomplete": "Isi semua kotak untuk menyelesaikan sistem persamaan.",
+  "unique": "Penyelesaian unik",
+  "none": "Tiada penyelesaian",
+  "infinite": "Penyelesaian tak terhingga",
+  "parameters": "Setiap parameter boleh mengambil sebarang nilai nyata.",
+  "contradiction": "Persamaan ini menghasilkan percanggahan.",
+  "steps": "Langkah penghapusan",
+  "start": "Matriks awal",
+  "copy": "Salin penyelesaian",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

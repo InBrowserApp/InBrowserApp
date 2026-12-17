@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-regression-calculator",
   },
   {
+    category: "math",
+    name: "Rozwiązywanie układów równań liniowych",
+    slug: "linear-system-solver",
+  },
+  {
     category: "text",
     name: "Porównywanie list",
     slug: "list-comparer",

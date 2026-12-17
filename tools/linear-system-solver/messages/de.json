@@ -1,0 +1,22 @@
+{
+  "equations": "Gleichungen",
+  "size": "Größe des Systems",
+  "coefficient": "Gleichung {row}, Koeffizient von {variable}",
+  "constant": "Gleichung {row}, rechte Seite",
+  "hint": "Gib ganze Zahlen, Dezimalzahlen oder Brüche ein. Fehlt ein Term, gib 0 ein.",
+  "invalid": "Gib eine Zahl oder einen Bruch wie -3/4 mit höchstens 20 Zeichen ein. Der Nenner darf nicht null sein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "solution": "Lösung",
+  "incomplete": "Fülle alle Felder aus, um das Gleichungssystem zu lösen.",
+  "unique": "Genau eine Lösung",
+  "none": "Keine Lösung",
+  "infinite": "Unendlich viele Lösungen",
+  "parameters": "Jeder Parameter kann eine beliebige reelle Zahl sein.",
+  "contradiction": "Die Gleichungen führen zu einem Widerspruch.",
+  "steps": "Eliminationsschritte",
+  "start": "Ausgangsmatrix",
+  "copy": "Lösung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -64746,6 +64746,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "linear-system-solver",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "system of equations calculator",
+      "linear system solver",
+      "simultaneous equations",
+      "2x2",
+      "3x3",
+      "Gauss-Jordan elimination",
+      "linear equations",
+      "augmented matrix",
+    ],
+    locales: {
+      ar: {
+        name: "حل نظام معادلات خطية",
+        description:
+          "حلّ نظام معادلات خطية 2×2 أو 3×3 بكسور دقيقة. تتبّع خطوات الحذف واعرف إن كان للنظام حل وحيد أو عدد لا نهائي من الحلول أو لم يكن له حل.",
+      },
+      de: {
+        name: "Lineares Gleichungssystem lösen",
+        description:
+          "Löse ein lineares Gleichungssystem (2×2 oder 3×3) mit exakten Brüchen. Sieh Schritt für Schritt, ob es eine, keine oder unendlich viele Lösungen gibt.",
+      },
+      en: {
+        name: "System of Linear Equations Solver",
+        description:
+          "Solve a 2×2 or 3×3 system of linear equations with exact fractions. See elimination steps and check for a unique solution, no solution or infinitely many solutions.",
+      },
+      es: {
+        name: "Calculadora de sistemas de ecuaciones lineales",
+        description:
+          "Resuelve sistemas lineales 2×2 o 3×3 con fracciones exactas. Sigue el método de Gauss-Jordan y comprueba si hay una solución, ninguna o infinitas.",
+      },
+      fr: {
+        name: "Résolveur de systèmes d’équations linéaires",
+        description:
+          "Résolvez un système linéaire 2×2 ou 3×3 en fractions exactes. Suivez les étapes de Gauss-Jordan pour savoir s’il a une solution, aucune ou une infinité.",
+      },
+      he: {
+        name: "מחשבון לפתרון מערכת משוואות ליניאריות",
+        description:
+          "פתרו מערכת משוואות ליניאריות בגודל 2×2 או 3×3 בחישוב מדויק עם שברים. עקבו אחר שלבי הדירוג ובדקו אם יש פתרון יחיד, אין פתרון או יש אינסוף פתרונות.",
+      },
+      hi: {
+        name: "रैखिक समीकरण निकाय हल करें",
+        description:
+          "2×2 या 3×3 के रैखिक समीकरण निकाय को सटीक भिन्नों के साथ हल करें। विलोपन के चरण देखें और जानें कि एक हल है, कोई हल नहीं है या अनंत हल हैं।",
+      },
+      id: {
+        name: "Kalkulator Sistem Persamaan Linear",
+        description:
+          "Selesaikan SPLDV (2×2) atau SPLTV (3×3) dengan pecahan eksak. Ikuti langkah eliminasi Gauss–Jordan dan periksa jumlah solusi sistem persamaan linear.",
+      },
+      it: {
+        name: "Risolutore di sistemi di equazioni lineari",
+        description:
+          "Risolvi sistemi lineari 2×2 o 3×3 con frazioni esatte. Segui i passaggi di Gauss-Jordan e scopri se il sistema ha una soluzione, nessuna o infinite soluzioni.",
+      },
+      ja: {
+        name: "連立一次方程式の計算機",
+        description:
+          "2元または3元の連立一次方程式を分数で正確に解きます。消去の手順をたどり、解が1つに定まるか、解がないか、無数にあるかを確認できます。",
+      },
+      ko: {
+        name: "연립일차방정식 계산기",
+        description:
+          "미지수가 2개 또는 3개인 연립일차방정식을 분수로 정확하게 풉니다. 소거 과정을 따라가며 해가 하나인지, 없는지, 무수히 많은지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sistem Persamaan Linear",
+        description:
+          "Selesaikan sistem persamaan linear 2×2 atau 3×3 dengan pecahan tepat. Ikuti langkah penghapusan Gauss–Jordan dan semak bilangan penyelesaian.",
+      },
+      nl: {
+        name: "Stelsel van lineaire vergelijkingen oplossen",
+        description:
+          "Los een lineair stelsel van 2×2 of 3×3 op met exacte breuken. Bekijk stap voor stap of er één oplossing, geen oplossing of oneindig veel oplossingen zijn.",
+      },
+      no: {
+        name: "Løs lineære ligningssystemer",
+        description:
+          "Løs et lineært ligningssystem på 2×2 eller 3×3 med eksakte brøker. Se trinn for trinn om systemet har én, ingen eller uendelig mange løsninger.",
+      },
+      pl: {
+        name: "Rozwiązywanie układów równań liniowych",
+        description:
+          "Rozwiąż układ równań liniowych 2×2 lub 3×3 na ułamkach zwykłych. Prześledź eliminację krok po kroku i sprawdź, ile rozwiązań ma układ.",
+      },
+      pt: {
+        name: "Calculadora de sistemas de equações lineares",
+        description:
+          "Resolva sistemas lineares 2×2 ou 3×3 com frações exatas. Veja o método de Gauss-Jordan passo a passo e descubra se há uma, nenhuma ou infinitas soluções.",
+      },
+      ru: {
+        name: "Решение систем линейных уравнений",
+        description:
+          "Решите систему линейных уравнений 2×2 или 3×3 в обыкновенных дробях без округления. Проследите шаги метода Жордана — Гаусса и узнайте число решений.",
+      },
+      sv: {
+        name: "Lös linjära ekvationssystem",
+        description:
+          "Lös ett linjärt ekvationssystem på 2×2 eller 3×3 med exakta bråktal. Se steg för steg om systemet har en, ingen eller oändligt många lösningar.",
+      },
+      th: {
+        name: "เครื่องแก้ระบบสมการเชิงเส้น",
+        description:
+          "แก้ระบบสมการเชิงเส้น 2 หรือ 3 ตัวแปรโดยคำนวณด้วยเศษส่วนอย่างแม่นยำ ดูขั้นตอนการกำจัดตัวแปรและตรวจสอบว่าระบบมีคำตอบเดียว ไม่มีคำตอบ หรือมีคำตอบไม่จำกัดจำนวน",
+      },
+      tr: {
+        name: "Doğrusal Denklem Sistemi Çözücü",
+        description:
+          "2×2 veya 3×3 doğrusal denklem sistemlerini kesirlerle yuvarlama yapmadan çözün. Gauss-Jordan yönteminin adımlarını izleyin ve çözüm sayısını öğrenin.",
+      },
+      vi: {
+        name: "Giải hệ phương trình tuyến tính",
+        description:
+          "Giải hệ phương trình bậc nhất 2 ẩn hoặc 3 ẩn bằng phép tính phân số chính xác. Xem từng bước khử để biết hệ có nghiệm duy nhất, vô nghiệm hay có vô số nghiệm.",
+      },
+      "zh-CN": {
+        name: "线性方程组求解器",
+        description:
+          "用精确的分数运算求解二元或三元一次方程组。逐步查看消元过程，判断方程组有唯一解、无解还是有无穷多解。",
+      },
+      "zh-TW": {
+        name: "聯立一次方程式求解器",
+        description:
+          "以分數精確求解二元或三元一次聯立方程式。逐步查看消去過程，判斷方程組有唯一解、無解或有無限多組解。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "matrix-calculator",
+      "quadratic-equation-solver",
+      "fraction-calculator",
+      "equation-editor",
+    ],
+  },
+  {
     slug: "list-comparer",
     category: "text",
     icon: "file-text",
@@ -190639,6 +190778,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "plot-digitizer",
       "standard-deviation-percentile-calculator",
+    ],
+  },
+  "linear-system-solver": {
+    slug: "linear-system-solver",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "system of equations calculator",
+      "linear system solver",
+      "simultaneous equations",
+      "2x2",
+      "3x3",
+      "Gauss-Jordan elimination",
+      "linear equations",
+      "augmented matrix",
+    ],
+    locales: {
+      ar: {
+        name: "حل نظام معادلات خطية",
+        description:
+          "حلّ نظام معادلات خطية 2×2 أو 3×3 بكسور دقيقة. تتبّع خطوات الحذف واعرف إن كان للنظام حل وحيد أو عدد لا نهائي من الحلول أو لم يكن له حل.",
+      },
+      de: {
+        name: "Lineares Gleichungssystem lösen",
+        description:
+          "Löse ein lineares Gleichungssystem (2×2 oder 3×3) mit exakten Brüchen. Sieh Schritt für Schritt, ob es eine, keine oder unendlich viele Lösungen gibt.",
+      },
+      en: {
+        name: "System of Linear Equations Solver",
+        description:
+          "Solve a 2×2 or 3×3 system of linear equations with exact fractions. See elimination steps and check for a unique solution, no solution or infinitely many solutions.",
+      },
+      es: {
+        name: "Calculadora de sistemas de ecuaciones lineales",
+        description:
+          "Resuelve sistemas lineales 2×2 o 3×3 con fracciones exactas. Sigue el método de Gauss-Jordan y comprueba si hay una solución, ninguna o infinitas.",
+      },
+      fr: {
+        name: "Résolveur de systèmes d’équations linéaires",
+        description:
+          "Résolvez un système linéaire 2×2 ou 3×3 en fractions exactes. Suivez les étapes de Gauss-Jordan pour savoir s’il a une solution, aucune ou une infinité.",
+      },
+      he: {
+        name: "מחשבון לפתרון מערכת משוואות ליניאריות",
+        description:
+          "פתרו מערכת משוואות ליניאריות בגודל 2×2 או 3×3 בחישוב מדויק עם שברים. עקבו אחר שלבי הדירוג ובדקו אם יש פתרון יחיד, אין פתרון או יש אינסוף פתרונות.",
+      },
+      hi: {
+        name: "रैखिक समीकरण निकाय हल करें",
+        description:
+          "2×2 या 3×3 के रैखिक समीकरण निकाय को सटीक भिन्नों के साथ हल करें। विलोपन के चरण देखें और जानें कि एक हल है, कोई हल नहीं है या अनंत हल हैं।",
+      },
+      id: {
+        name: "Kalkulator Sistem Persamaan Linear",
+        description:
+          "Selesaikan SPLDV (2×2) atau SPLTV (3×3) dengan pecahan eksak. Ikuti langkah eliminasi Gauss–Jordan dan periksa jumlah solusi sistem persamaan linear.",
+      },
+      it: {
+        name: "Risolutore di sistemi di equazioni lineari",
+        description:
+          "Risolvi sistemi lineari 2×2 o 3×3 con frazioni esatte. Segui i passaggi di Gauss-Jordan e scopri se il sistema ha una soluzione, nessuna o infinite soluzioni.",
+      },
+      ja: {
+        name: "連立一次方程式の計算機",
+        description:
+          "2元または3元の連立一次方程式を分数で正確に解きます。消去の手順をたどり、解が1つに定まるか、解がないか、無数にあるかを確認できます。",
+      },
+      ko: {
+        name: "연립일차방정식 계산기",
+        description:
+          "미지수가 2개 또는 3개인 연립일차방정식을 분수로 정확하게 풉니다. 소거 과정을 따라가며 해가 하나인지, 없는지, 무수히 많은지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sistem Persamaan Linear",
+        description:
+          "Selesaikan sistem persamaan linear 2×2 atau 3×3 dengan pecahan tepat. Ikuti langkah penghapusan Gauss–Jordan dan semak bilangan penyelesaian.",
+      },
+      nl: {
+        name: "Stelsel van lineaire vergelijkingen oplossen",
+        description:
+          "Los een lineair stelsel van 2×2 of 3×3 op met exacte breuken. Bekijk stap voor stap of er één oplossing, geen oplossing of oneindig veel oplossingen zijn.",
+      },
+      no: {
+        name: "Løs lineære ligningssystemer",
+        description:
+          "Løs et lineært ligningssystem på 2×2 eller 3×3 med eksakte brøker. Se trinn for trinn om systemet har én, ingen eller uendelig mange løsninger.",
+      },
+      pl: {
+        name: "Rozwiązywanie układów równań liniowych",
+        description:
+          "Rozwiąż układ równań liniowych 2×2 lub 3×3 na ułamkach zwykłych. Prześledź eliminację krok po kroku i sprawdź, ile rozwiązań ma układ.",
+      },
+      pt: {
+        name: "Calculadora de sistemas de equações lineares",
+        description:
+          "Resolva sistemas lineares 2×2 ou 3×3 com frações exatas. Veja o método de Gauss-Jordan passo a passo e descubra se há uma, nenhuma ou infinitas soluções.",
+      },
+      ru: {
+        name: "Решение систем линейных уравнений",
+        description:
+          "Решите систему линейных уравнений 2×2 или 3×3 в обыкновенных дробях без округления. Проследите шаги метода Жордана — Гаусса и узнайте число решений.",
+      },
+      sv: {
+        name: "Lös linjära ekvationssystem",
+        description:
+          "Lös ett linjärt ekvationssystem på 2×2 eller 3×3 med exakta bråktal. Se steg för steg om systemet har en, ingen eller oändligt många lösningar.",
+      },
+      th: {
+        name: "เครื่องแก้ระบบสมการเชิงเส้น",
+        description:
+          "แก้ระบบสมการเชิงเส้น 2 หรือ 3 ตัวแปรโดยคำนวณด้วยเศษส่วนอย่างแม่นยำ ดูขั้นตอนการกำจัดตัวแปรและตรวจสอบว่าระบบมีคำตอบเดียว ไม่มีคำตอบ หรือมีคำตอบไม่จำกัดจำนวน",
+      },
+      tr: {
+        name: "Doğrusal Denklem Sistemi Çözücü",
+        description:
+          "2×2 veya 3×3 doğrusal denklem sistemlerini kesirlerle yuvarlama yapmadan çözün. Gauss-Jordan yönteminin adımlarını izleyin ve çözüm sayısını öğrenin.",
+      },
+      vi: {
+        name: "Giải hệ phương trình tuyến tính",
+        description:
+          "Giải hệ phương trình bậc nhất 2 ẩn hoặc 3 ẩn bằng phép tính phân số chính xác. Xem từng bước khử để biết hệ có nghiệm duy nhất, vô nghiệm hay có vô số nghiệm.",
+      },
+      "zh-CN": {
+        name: "线性方程组求解器",
+        description:
+          "用精确的分数运算求解二元或三元一次方程组。逐步查看消元过程，判断方程组有唯一解、无解还是有无穷多解。",
+      },
+      "zh-TW": {
+        name: "聯立一次方程式求解器",
+        description:
+          "以分數精確求解二元或三元一次聯立方程式。逐步查看消去過程，判斷方程組有唯一解、無解或有無限多組解。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "matrix-calculator",
+      "quadratic-equation-solver",
+      "fraction-calculator",
+      "equation-editor",
     ],
   },
   "list-comparer": {

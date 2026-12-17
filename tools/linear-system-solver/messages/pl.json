@@ -1,0 +1,22 @@
+{
+  "equations": "Równania",
+  "size": "Rozmiar układu",
+  "coefficient": "Równanie {row}, współczynnik przy {variable}",
+  "constant": "Równanie {row}, prawa strona",
+  "hint": "Wpisz liczby całkowite, ułamki dziesiętne lub zwykłe. Jeśli brakuje składnika, wpisz 0.",
+  "invalid": "Wpisz liczbę lub ułamek, np. -3/4. Użyj maksymalnie 20 znaków. Mianownik nie może być zerem.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "solution": "Rozwiązanie",
+  "incomplete": "Wypełnij wszystkie pola, aby rozwiązać układ równań.",
+  "unique": "Jedno rozwiązanie",
+  "none": "Brak rozwiązań",
+  "infinite": "Nieskończenie wiele rozwiązań",
+  "parameters": "Każdy parametr może być dowolną liczbą rzeczywistą.",
+  "contradiction": "Równania prowadzą do sprzeczności.",
+  "steps": "Kroki eliminacji",
+  "start": "Macierz początkowa",
+  "copy": "Kopiuj rozwiązanie",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie się nie powiodło"
+}

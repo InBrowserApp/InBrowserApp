@@ -1,0 +1,22 @@
+{
+  "equations": "方程组",
+  "size": "方程组规模",
+  "coefficient": "第 {row} 个方程中 {variable} 的系数",
+  "constant": "第 {row} 个方程的右端常数",
+  "hint": "请输入整数、小数或分数。缺少某一项时，其系数填 0。",
+  "invalid": "请输入数字或分数（如 -3/4），最多 20 个字符。分母不能为零。",
+  "clear": "清空",
+  "example": "加载示例",
+  "solution": "方程组的解",
+  "incomplete": "请填完所有输入框以求解方程组。",
+  "unique": "唯一解",
+  "none": "无解",
+  "infinite": "无穷多解",
+  "parameters": "每个参数都可以取任意实数。",
+  "contradiction": "由这些方程可以推出矛盾。",
+  "steps": "消元步骤",
+  "start": "初始矩阵",
+  "copy": "复制解",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

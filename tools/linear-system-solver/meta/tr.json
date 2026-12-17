@@ -1,0 +1,4 @@
+{
+  "name": "Doğrusal Denklem Sistemi Çözücü",
+  "description": "2×2 veya 3×3 doğrusal denklem sistemlerini kesirlerle yuvarlama yapmadan çözün. Gauss-Jordan yönteminin adımlarını izleyin ve çözüm sayısını öğrenin."
+}

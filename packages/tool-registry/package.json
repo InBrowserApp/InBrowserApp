@@ -497,6 +497,7 @@
     "@tool/lighting-diagram-editor": "workspace:*",
     "@tool/line-animated-sticker-checker": "workspace:*",
     "@tool/linear-regression-calculator": "workspace:*",
+    "@tool/linear-system-solver": "workspace:*",
     "@tool/list-comparer": "workspace:*",
     "@tool/list-randomizer": "workspace:*",
     "@tool/lithophane-maker": "workspace:*",

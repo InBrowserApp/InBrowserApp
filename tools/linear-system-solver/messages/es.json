@@ -1,0 +1,22 @@
+{
+  "equations": "Ecuaciones",
+  "size": "Tamaño del sistema",
+  "coefficient": "Ecuación {row}, coeficiente de {variable}",
+  "constant": "Ecuación {row}, término independiente",
+  "hint": "Introduce enteros, decimales o fracciones. Escribe 0 si falta un término.",
+  "invalid": "Introduce un número o una fracción como -3/4 en un máximo de 20 caracteres. El denominador no puede ser cero.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "solution": "Solución",
+  "incomplete": "Completa todas las casillas para resolver el sistema.",
+  "unique": "Solución única",
+  "none": "Sin solución",
+  "infinite": "Infinitas soluciones",
+  "parameters": "Cada parámetro puede tomar cualquier valor real.",
+  "contradiction": "Las ecuaciones llevan a una contradicción.",
+  "steps": "Pasos de eliminación",
+  "start": "Matriz inicial",
+  "copy": "Copiar solución",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

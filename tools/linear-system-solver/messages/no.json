@@ -1,0 +1,22 @@
+{
+  "equations": "Ligninger",
+  "size": "Størrelse på systemet",
+  "coefficient": "Ligning {row}, koeffisienten til {variable}",
+  "constant": "Ligning {row}, høyre side",
+  "hint": "Skriv inn heltall, desimaltall eller brøker. Bruk 0 hvis et ledd mangler.",
+  "invalid": "Skriv inn et tall eller en brøk som -3/4 med høyst 20 tegn. Nevneren kan ikke være null.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "solution": "Løsning",
+  "incomplete": "Fyll ut alle feltene for å løse ligningssystemet.",
+  "unique": "Én løsning",
+  "none": "Ingen løsning",
+  "infinite": "Uendelig mange løsninger",
+  "parameters": "Hver parameter kan være et hvilket som helst reelt tall.",
+  "contradiction": "Ligningene fører til en motsigelse.",
+  "steps": "Eliminasjonstrinn",
+  "start": "Startmatrise",
+  "copy": "Kopier løsning",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

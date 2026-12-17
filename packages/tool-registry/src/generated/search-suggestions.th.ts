@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-regression-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องแก้ระบบสมการเชิงเส้น",
+    slug: "linear-system-solver",
+  },
+  {
     category: "text",
     name: "เครื่องมือเปรียบเทียบรายการ",
     slug: "list-comparer",
