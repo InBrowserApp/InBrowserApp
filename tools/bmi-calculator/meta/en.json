@@ -1,0 +1,4 @@
+{
+  "name": "Adult BMI Calculator",
+  "description": "Calculate body mass index (BMI) from height and weight in metric or imperial units. See the CDC reference ranges for adults aged 20 and older."
+}

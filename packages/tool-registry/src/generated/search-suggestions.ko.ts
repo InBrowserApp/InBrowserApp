@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "math",
+    name: "성인 BMI 계산기",
+    slug: "bmi-calculator",
+  },
+  {
     category: "geo",
     name: "시추주상도 작성기",
     slug: "borehole-log-generator",

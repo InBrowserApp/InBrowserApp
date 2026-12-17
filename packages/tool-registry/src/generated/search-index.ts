@@ -12608,6 +12608,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bmi-calculator",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "BMI calculator",
+      "body mass index",
+      "adult BMI",
+      "BMI formula",
+      "BMI categories",
+      "height and weight",
+      "kg/m²",
+      "feet and inches",
+      "pounds",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مؤشر كتلة الجسم للبالغين",
+        description:
+          "احسب مؤشر كتلة الجسم (⁦BMI⁩) من الطول والوزن بالوحدات المترية أو الإمبراطورية. اعرض النطاقات المرجعية لمراكز ⁦CDC⁩ للبالغين من عمر ⁦20⁩ سنة فأكثر.",
+      },
+      de: {
+        name: "BMI-Rechner für Erwachsene",
+        description:
+          "Berechne den Body-Mass-Index (BMI) aus Körpergröße und Gewicht in metrischen oder angloamerikanischen Einheiten. Sieh die CDC-Referenzbereiche für Erwachsene ab 20 Jahren.",
+      },
+      en: {
+        name: "Adult BMI Calculator",
+        description:
+          "Calculate body mass index (BMI) from height and weight in metric or imperial units. See the CDC reference ranges for adults aged 20 and older.",
+      },
+      es: {
+        name: "Calculadora de IMC para adultos",
+        description:
+          "Calcula el índice de masa corporal (IMC) a partir de la estatura y el peso en unidades métricas o imperiales. Consulta los rangos de referencia del CDC para adultos de 20 años o más.",
+      },
+      fr: {
+        name: "Calculateur d’IMC pour adultes",
+        description:
+          "Calculez l’indice de masse corporelle (IMC) à partir de la taille et du poids en unités métriques ou impériales. Consultez les fourchettes de référence du CDC pour les adultes de 20 ans et plus.",
+      },
+      he: {
+        name: "מחשבון ⁦BMI⁩ למבוגרים",
+        description:
+          "חישוב מדד מסת גוף (⁦BMI⁩) לפי גובה ומשקל ביחידות מטריות או אימפריאליות. הצגת טווחי הייחוס של ⁦CDC⁩ למבוגרים מגיל ⁦20⁩ ומעלה.",
+      },
+      hi: {
+        name: "वयस्क BMI कैलकुलेटर",
+        description:
+          "लंबाई और वजन से मीट्रिक या इम्पीरियल इकाइयों में बॉडी मास इंडेक्स (BMI) निकालें। 20 वर्ष और उससे अधिक उम्र के वयस्कों के लिए CDC की संदर्भ श्रेणियाँ देखें।",
+      },
+      id: {
+        name: "Kalkulator IMT Dewasa",
+        description:
+          "Hitung indeks massa tubuh (IMT) dari tinggi dan berat badan dalam satuan metrik atau imperial. Lihat rentang acuan CDC untuk orang dewasa berusia 20 tahun ke atas.",
+      },
+      it: {
+        name: "Calcolatore IMC per adulti",
+        description:
+          "Calcola l’indice di massa corporea (IMC) da altezza e peso in unità metriche o imperiali. Consulta gli intervalli di riferimento CDC per adulti dai 20 anni in su.",
+      },
+      ja: {
+        name: "成人のBMI計算機",
+        description:
+          "メートル法またはヤード・ポンド法の身長と体重からBMI（体格指数）を計算し、20歳以上の成人に対するCDCの参考範囲を確認できます。",
+      },
+      ko: {
+        name: "성인 BMI 계산기",
+        description:
+          "미터법 또는 야드파운드법의 키와 체중으로 체질량지수(BMI)를 계산하고 20세 이상 성인에 대한 CDC 참고 범위를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator BMI Dewasa",
+        description:
+          "Kira indeks jisim badan (BMI) daripada tinggi dan berat dalam unit metrik atau imperial. Lihat julat rujukan CDC untuk orang dewasa berumur 20 tahun ke atas.",
+      },
+      nl: {
+        name: "BMI-calculator voor volwassenen",
+        description:
+          "Bereken de body mass index (BMI) uit lengte en gewicht in metrische of Britse eenheden. Bekijk de CDC-referentiebereiken voor volwassenen vanaf 20 jaar.",
+      },
+      no: {
+        name: "KMI-kalkulator for voksne",
+        description:
+          "Beregn kroppsmasseindeks (KMI) fra høyde og vekt i metriske eller britiske enheter. Se CDCs referanseområder for voksne fra 20 år.",
+      },
+      pl: {
+        name: "Kalkulator BMI dla dorosłych",
+        description:
+          "Oblicz wskaźnik masy ciała (BMI) na podstawie wzrostu i masy w jednostkach metrycznych lub imperialnych. Sprawdź zakresy referencyjne CDC dla dorosłych od 20 lat.",
+      },
+      pt: {
+        name: "Calculadora de IMC para adultos",
+        description:
+          "Calcule o índice de massa corporal (IMC) a partir da altura e do peso em unidades métricas ou imperiais. Consulte as faixas de referência do CDC para adultos a partir de 20 anos.",
+      },
+      ru: {
+        name: "Калькулятор ИМТ для взрослых",
+        description:
+          "Рассчитайте индекс массы тела (ИМТ) по росту и весу в метрических или английских единицах. Посмотрите диапазоны CDC для взрослых от 20 лет.",
+      },
+      sv: {
+        name: "BMI-kalkylator för vuxna",
+        description:
+          "Beräkna kroppsmasseindex (BMI) utifrån längd och vikt i metriska eller brittiska enheter. Se CDC:s referensintervall för vuxna från 20 år.",
+      },
+      th: {
+        name: "เครื่องคำนวณ BMI สำหรับผู้ใหญ่",
+        description:
+          "คำนวณดัชนีมวลกาย (BMI) จากส่วนสูงและน้ำหนักด้วยหน่วยเมตริกหรือหน่วยอังกฤษ พร้อมดูช่วงอ้างอิงของ CDC สำหรับผู้ใหญ่อายุ 20 ปีขึ้นไป",
+      },
+      tr: {
+        name: "Yetişkinler için VKİ Hesaplayıcı",
+        description:
+          "Boy ve kilodan metrik veya İngiliz ölçü birimleriyle vücut kitle indeksini (VKİ) hesaplayın. 20 yaş ve üzeri yetişkinler için CDC referans aralıklarını görün.",
+      },
+      vi: {
+        name: "Máy tính BMI cho người lớn",
+        description:
+          "Tính chỉ số khối cơ thể (BMI) từ chiều cao và cân nặng theo đơn vị mét hoặc Anh. Xem khoảng tham chiếu CDC cho người lớn từ 20 tuổi.",
+      },
+      "zh-CN": {
+        name: "成人 BMI 计算器",
+        description:
+          "使用公制或英制身高和体重计算体质指数（BMI），查看 CDC 对 20 岁及以上成人的参考范围。",
+      },
+      "zh-TW": {
+        name: "成人 BMI 計算器",
+        description:
+          "使用公制或英制身高及體重計算身體質量指數（BMI），查看 CDC 對 20 歲及以上成人的參考範圍。",
+      },
+    },
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",
