@@ -120,7 +120,7 @@ export default function CssButtonGenerator({
             </div>
           )}
         </section>
-        <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 md:p-5">
+        <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 md:p-5 max-md:[&_button]:scroll-mt-96 max-md:[&_input]:scroll-mt-96">
           <fieldset className="flex min-w-0 flex-wrap gap-2">
             <legend className="mb-2 text-sm font-medium">{m.style}</legend>
             {(Object.keys(presets) as (keyof typeof presets)[]).map((k) => (
@@ -150,7 +150,7 @@ export default function CssButtonGenerator({
               maxLength={80}
               aria-invalid={!html}
               onChange={(e) => setText(e.target.value)}
-              className="h-10 scroll-mt-96 font-normal md:text-base"
+              className="h-10 font-normal md:text-base"
             />
           </label>
           <div className="grid min-w-0 gap-3 sm:grid-cols-2">
@@ -166,7 +166,7 @@ export default function CssButtonGenerator({
                     onChange={(e) => set({ ...s, [k]: e.target.value })}
                   />
                   <Input
-                    className="h-10 min-w-0 scroll-mt-96 px-2 font-mono"
+                    className="h-10 min-w-0 px-2 font-mono"
                     dir="ltr"
                     aria-label={m[k] + " HEX"}
                     spellCheck={false}
@@ -188,7 +188,7 @@ export default function CssButtonGenerator({
               </span>
               <input
                 type="range"
-                className="h-8 w-full min-w-0 cursor-pointer accent-primary max-md:scroll-mt-96"
+                className="h-8 w-full min-w-0 cursor-pointer accent-primary"
                 aria-label={m[k]}
                 dir="ltr"
                 aria-valuetext={s[k] + "px"}
@@ -201,10 +201,8 @@ export default function CssButtonGenerator({
           ))}
         </div>
       </div>
-      <div className="grid min-w-0 gap-4">
-        {output("HTML", html, m.copyHtml)}
-        {output("CSS", css, m.copyCss)}
-      </div>
+      {output("HTML", html, m.copyHtml)}
+      {output("CSS", css, m.copyCss)}
     </fieldset>
   )
 }
