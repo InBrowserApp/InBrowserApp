@@ -1,0 +1,19 @@
+{
+  "title": "Título del gráfico (opcional)",
+  "data": "Categorías y valores",
+  "hint": "Separa la etiqueta y el número con dos puntos o pega dos columnas sin encabezados.",
+  "sampleTitle": "Variación de los pedidos esta semana",
+  "sample": "Libros: 24\nJuguetes: -8\nRopa: 16\nElectrónica: 0\nMuebles: 6",
+  "clear": "Borrar todo",
+  "example": "Cargar ejemplo",
+  "original": "Orden de entrada",
+  "descending": "De mayor a menor",
+  "ascending": "De menor a mayor",
+  "chart": "Gráfico de barras",
+  "png": "Descargar PNG",
+  "svg": "Descargar SVG",
+  "empty": "Introduce una categoría y un valor para crear el gráfico.",
+  "invalid": "Revisa la línea {line}. Escribe una etiqueta y un número con hasta 10 cifras enteras y 4 decimales. Omite los separadores de miles.",
+  "limit": "Usa hasta 20 categorías, 30 caracteres por etiqueta y 45 para el título.",
+  "failed": "No se pudo descargar el gráfico. Prueba con el otro formato."
+}

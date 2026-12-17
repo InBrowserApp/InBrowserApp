@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "가로 막대 그래프 만들기",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "바코드 생성기",
     slug: "barcode-generator",

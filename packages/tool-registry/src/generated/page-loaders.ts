@@ -83,6 +83,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-trimmer-merger": () => import("@tool/audio-trimmer-merger/page"),
   "audio-video-sync-test": () => import("@tool/audio-video-sync-test/page"),
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
+  "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),
   "barcode-generator": () => import("@tool/barcode-generator/page"),
   "barcode-reader": () => import("@tool/barcode-reader/page"),
   "base16-decoder": () => import("@tool/base16-decoder/page"),

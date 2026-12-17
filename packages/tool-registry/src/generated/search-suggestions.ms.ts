@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "Penjana Carta Bar",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "Penjana Kod Bar",
     slug: "barcode-generator",

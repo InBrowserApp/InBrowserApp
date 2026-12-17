@@ -1,0 +1,19 @@
+{
+  "title": "Tajuk carta (pilihan)",
+  "data": "Kategori dan nilai",
+  "hint": "Pisahkan label dan nombor dengan titik bertindih atau tampal dua lajur tanpa baris pengepala.",
+  "sampleTitle": "Perubahan bilangan pesanan minggu ini",
+  "sample": "Buku: 24\nMainan: -8\nPakaian: 16\nElektronik: 0\nPerabot: 6",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "original": "Urutan asal",
+  "descending": "Tertinggi dahulu",
+  "ascending": "Terendah dahulu",
+  "chart": "Carta bar",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "empty": "Masukkan kategori dan nilai untuk menghasilkan carta bar.",
+  "invalid": "Semak baris {line}. Masukkan label dan nombor dengan maksimum 10 digit sebelum titik perpuluhan dan 4 digit selepasnya. Jangan gunakan pemisah ribu.",
+  "limit": "Gunakan maksimum 20 kategori, 30 aksara bagi setiap label dan 45 aksara untuk tajuk.",
+  "failed": "Carta tidak dapat dimuat turun. Cuba format lain."
+}

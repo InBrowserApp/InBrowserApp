@@ -1,0 +1,19 @@
+{
+  "title": "Diagramrubrik (valfri)",
+  "data": "Kategorier och värden",
+  "hint": "Skilj namn och tal åt med kolon eller klistra in två kolumner utan rubriker.",
+  "sampleTitle": "Förändring i antalet beställningar i veckan",
+  "sample": "Böcker: 24\nLeksaker: -8\nKläder: 16\nElektronik: 0\nMöbler: 6",
+  "clear": "Rensa",
+  "example": "Visa exempel",
+  "original": "Ursprunglig ordning",
+  "descending": "Högst först",
+  "ascending": "Lägst först",
+  "chart": "Liggande stapeldiagram",
+  "png": "Ladda ner PNG",
+  "svg": "Ladda ner SVG",
+  "empty": "Ange en kategori och ett värde för att skapa ett stapeldiagram.",
+  "invalid": "Kontrollera rad {line}. Ange ett namn och ett tal med högst 10 siffror före och 4 efter kommatecknet. Utelämna tusentalsavgränsare.",
+  "limit": "Använd högst 20 kategorier, 30 tecken per kategorinamn och 45 tecken i rubriken.",
+  "failed": "Det gick inte att ladda ner diagrammet. Prova det andra formatet."
+}

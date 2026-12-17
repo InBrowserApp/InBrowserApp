@@ -1,0 +1,19 @@
+{
+  "title": "Titolo del grafico (facoltativo)",
+  "data": "Categorie e valori",
+  "hint": "Separa l’etichetta dal numero con i due punti o incolla due colonne senza intestazioni.",
+  "sampleTitle": "Variazione degli ordini questa settimana",
+  "sample": "Libri: 24\nGiocattoli: -8\nAbbigliamento: 16\nElettronica: 0\nMobili: 6",
+  "clear": "Cancella tutto",
+  "example": "Carica esempio",
+  "original": "Originale",
+  "descending": "Decrescente",
+  "ascending": "Crescente",
+  "chart": "Grafico a barre",
+  "png": "Scarica PNG",
+  "svg": "Scarica SVG",
+  "empty": "Inserisci una categoria e un valore per creare il grafico.",
+  "invalid": "Controlla la riga {line}. Inserisci un’etichetta e un numero con al massimo 10 cifre intere e 4 decimali. Ometti i separatori delle migliaia.",
+  "limit": "Usa al massimo 20 categorie, 30 caratteri per etichetta e 45 per il titolo.",
+  "failed": "Impossibile scaricare il grafico. Prova l’altro formato."
+}

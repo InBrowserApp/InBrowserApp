@@ -1,0 +1,4 @@
+{
+  "name": "Skapa stapeldiagram",
+  "description": "Skapa ett liggande stapeldiagram med kategorier och värden. Jämför ökningar och minskningar, sortera efter värde och ladda ner diagrammet som PNG eller SVG."
+}

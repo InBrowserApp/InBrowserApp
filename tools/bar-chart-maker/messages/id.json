@@ -1,0 +1,19 @@
+{
+  "title": "Judul diagram (opsional)",
+  "data": "Kategori dan nilai",
+  "hint": "Pisahkan label dan angka dengan titik dua atau tempel dua kolom tanpa baris judul.",
+  "sampleTitle": "Perubahan jumlah pesanan minggu ini",
+  "sample": "Buku: 24\nMainan: -8\nPakaian: 16\nElektronik: 0\nFurnitur: 6",
+  "clear": "Hapus semua",
+  "example": "Muat contoh",
+  "original": "Urutan input",
+  "descending": "Tertinggi dulu",
+  "ascending": "Terendah dulu",
+  "chart": "Diagram batang",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "empty": "Masukkan kategori dan nilai untuk membuat diagram batang.",
+  "invalid": "Periksa baris {line}. Masukkan label dan angka dengan maksimal 10 digit di bagian bulat dan 4 angka desimal. Jangan gunakan pemisah ribuan.",
+  "limit": "Gunakan maksimal 20 kategori, 30 karakter per label, dan 45 karakter untuk judul.",
+  "failed": "Diagram tidak dapat diunduh. Coba format lain."
+}

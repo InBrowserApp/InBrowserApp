@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "線上長條圖產生器",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "條碼產生器",
     slug: "barcode-generator",

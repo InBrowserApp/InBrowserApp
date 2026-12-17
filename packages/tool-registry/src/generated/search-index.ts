@@ -7922,6 +7922,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bar-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["math"],
+    icon: "chart-bar",
+    tags: [
+      "bar chart maker",
+      "bar graph maker",
+      "horizontal bar chart",
+      "bar chart generator",
+      "compare categories",
+      "negative values",
+      "ranked bar graph",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء رسم بياني شريطي",
+        description:
+          "أنشئ رسمًا بيانيًا بأشرطة أفقية من الفئات والقيم. قارن بين الزيادة والنقصان، ورتّب الأشرطة حسب القيمة، ونزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Balkendiagramm erstellen",
+        description:
+          "Erstelle ein horizontales Balkendiagramm. Vergleiche Zu- und Abnahmen, sortiere nach Wert und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Bar Chart Maker",
+        description:
+          "Make a horizontal bar graph from categories and values. Compare gains and losses, sort bars by value and download your chart as a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de barras",
+        description:
+          "Crea un gráfico de barras horizontales por categoría. Compara aumentos y descensos, ordena las barras por valor y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de graphiques à barres",
+        description:
+          "Créez un graphique à barres horizontales par catégorie. Comparez hausses et baisses, triez les barres par valeur et téléchargez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל תרשימי עמודות אופקיים",
+        description:
+          "צרו תרשים עמודות אופקי מקטגוריות וערכים. השוו בין עליות לירידות, מיינו את העמודות לפי ערך והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "बार चार्ट मेकर",
+        description:
+          "श्रेणियों और उनके मानों से क्षैतिज बार ग्राफ़ बनाएँ। बढ़त और गिरावट की तुलना करें, बार को मान के हिसाब से क्रम में लगाएँ और चार्ट PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Batang",
+        description:
+          "Buat diagram batang horizontal dari kategori dan nilai. Bandingkan kenaikan dan penurunan, urutkan batang berdasarkan nilai, lalu unduh diagram sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a barre",
+        description:
+          "Crea un grafico a barre orizzontali con categorie e valori. Confronta aumenti e cali, ordina le barre per valore e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "横棒グラフ作成ツール",
+        description:
+          "項目名と数値を入力して横棒グラフを作成。正負の値で増減を比較し、数値の順に並べ替えて PNG または SVG 形式で保存できます。",
+      },
+      ko: {
+        name: "가로 막대 그래프 만들기",
+        description:
+          "항목과 값을 입력해 가로 막대 그래프를 만드세요. 양수와 음수로 증감을 비교하고 값에 따라 정렬한 뒤 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Carta Bar",
+        description:
+          "Cipta carta bar mendatar daripada kategori dan nilai. Bandingkan kenaikan dan penurunan, susun bar mengikut nilai dan muat turun carta dalam format PNG atau SVG.",
+      },
+      nl: {
+        name: "Staafdiagram maken",
+        description:
+          "Maak een horizontaal staafdiagram van categorieën en waarden. Vergelijk stijgingen en dalingen, sorteer op waarde en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag stolpediagram",
+        description:
+          "Lag et liggende stolpediagram med kategorier og verdier. Sammenlign økninger og nedganger, sorter etter verdi og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów słupkowych",
+        description:
+          "Utwórz poziomy wykres słupkowy na podstawie kategorii i wartości. Porównaj wzrosty i spadki, posortuj słupki według wartości i pobierz wykres jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de barras",
+        description:
+          "Crie um gráfico de barras horizontais por categoria. Compare aumentos e quedas, ordene as barras por valor e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение линейчатой диаграммы",
+        description:
+          "Создайте диаграмму с горизонтальными полосами по категориям и значениям. Сравните рост и снижение, отсортируйте полосы и скачайте диаграмму в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa stapeldiagram",
+        description:
+          "Skapa ett liggande stapeldiagram med kategorier och värden. Jämför ökningar och minskningar, sortera efter värde och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิแท่ง",
+        description:
+          "ป้อนชื่อหมวดหมู่และค่าเพื่อสร้างกราฟแท่งแนวนอน เปรียบเทียบยอดที่เพิ่มขึ้นและลดลง เรียงแท่งตามค่า แล้วดาวน์โหลดเป็นไฟล์ PNG หรือ SVG",
+      },
+      tr: {
+        name: "Çubuk Grafik Oluşturucu",
+        description:
+          "Yatay çubuk grafik oluşturun. Artış ve azalışları karşılaştırın, çubukları değere göre sıralayın ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ thanh ngang",
+        description:
+          "Nhập danh mục và giá trị để vẽ biểu đồ thanh ngang. So sánh mức tăng giảm, sắp xếp các thanh theo giá trị và tải biểu đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线条形图生成器",
+        description:
+          "输入类别和数值，在线制作横向条形图。用正负数对比各项增减，按数值大小排序，下载 PNG 或 SVG 图表。",
+      },
+      "zh-TW": {
+        name: "線上長條圖產生器",
+        description:
+          "輸入類別與數值，線上製作橫向長條圖。用正負值比較各項增減，依數值大小排序，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "barcode-generator",
     category: "image",
     icon: "image",

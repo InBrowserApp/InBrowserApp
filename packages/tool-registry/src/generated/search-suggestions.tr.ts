@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "Çubuk Grafik Oluşturucu",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "Barkod Oluşturucu",
     slug: "barcode-generator",

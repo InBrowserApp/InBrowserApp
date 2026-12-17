@@ -1,0 +1,19 @@
+{
+  "title": "Chart title (optional)",
+  "data": "Categories and values",
+  "hint": "Separate the label and number with a colon or paste two columns without headers.",
+  "sampleTitle": "Change in orders this week",
+  "sample": "Books: 24\nToys: -8\nClothing: 16\nElectronics: 0\nFurniture: 6",
+  "clear": "Clear",
+  "example": "Load example",
+  "original": "Input order",
+  "descending": "Highest first",
+  "ascending": "Lowest first",
+  "chart": "Bar chart",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "empty": "Enter a category and value to create a bar chart.",
+  "invalid": "Check line {line}. Use a label and a number with up to 10 integer digits and 4 decimal places. Omit thousands separators.",
+  "limit": "Use up to 20 categories, 30 characters per label and 45 for the title.",
+  "failed": "Could not download the chart. Try the other format."
+}

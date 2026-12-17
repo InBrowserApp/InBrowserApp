@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów słupkowych",
+  "description": "Utwórz poziomy wykres słupkowy na podstawie kategorii i wartości. Porównaj wzrosty i spadki, posortuj słupki według wartości i pobierz wykres jako PNG lub SVG."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Diagrammtitel (optional)",
+  "data": "Kategorien und Werte",
+  "hint": "Trenne Bezeichnung und Zahl mit einem Doppelpunkt oder füge zwei Spalten ohne Kopfzeile ein.",
+  "sampleTitle": "Bestellungen im Wochenvergleich",
+  "sample": "Bücher: 24\nSpielzeug: -8\nKleidung: 16\nElektronik: 0\nMöbel: 6",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "original": "Original",
+  "descending": "Absteigend",
+  "ascending": "Aufsteigend",
+  "chart": "Balkendiagramm",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "empty": "Gib eine Kategorie und einen Wert ein, um ein Balkendiagramm zu erstellen.",
+  "invalid": "Prüfe Zeile {line}. Gib eine Bezeichnung und eine Zahl mit höchstens 10 Stellen vor und 4 Stellen nach dem Komma ein. Lass Tausendertrennzeichen weg.",
+  "limit": "Verwende höchstens 20 Kategorien, 30 Zeichen je Bezeichnung und 45 Zeichen für den Titel.",
+  "failed": "Das Diagramm konnte nicht heruntergeladen werden. Versuche das andere Format."
+}

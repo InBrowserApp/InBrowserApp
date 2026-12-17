@@ -1,0 +1,19 @@
+{
+  "title": "Grafik başlığı (isteğe bağlı)",
+  "data": "Kategoriler ve değerler",
+  "hint": "Etiketle sayı arasına iki nokta koyun veya başlıksız iki sütun yapıştırın.",
+  "sampleTitle": "Bu haftaki sipariş sayısındaki değişim",
+  "sample": "Kitap: 24\nOyuncak: -8\nGiyim: 16\nElektronik: 0\nMobilya: 6",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "original": "Giriş sırası",
+  "descending": "Büyükten küçüğe",
+  "ascending": "Küçükten büyüğe",
+  "chart": "Çubuk grafik",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "empty": "Grafik oluşturmak için bir kategori ve değer girin.",
+  "invalid": "{line}. satırı kontrol edin. Bir etiket ve bir sayı girin. Virgülden önce en fazla 10, sonra en fazla 4 rakam kullanın. Binlik ayırıcı eklemeyin.",
+  "limit": "En fazla 20 kategori kullanın. Etiketler 30, başlık 45 karakteri geçmemelidir.",
+  "failed": "Grafik indirilemedi. Diğer biçimi deneyin."
+}

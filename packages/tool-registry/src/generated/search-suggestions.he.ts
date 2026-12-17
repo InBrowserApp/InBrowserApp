@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "diagram",
+    name: "מחולל תרשימי עמודות אופקיים",
+    slug: "bar-chart-maker",
+  },
+  {
     category: "image",
     name: "מחולל ברקוד",
     slug: "barcode-generator",
