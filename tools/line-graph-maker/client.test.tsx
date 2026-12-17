@@ -40,8 +40,34 @@ test("plots quoted labels, signed decimals, a zero baseline and close readings",
     series: [{ points: [{ text: "0", ratio: 0.5 }, { ratio: 0.5 }] }],
   })
 })
+test("distinguishes decimal commas from column separators", () => {
+  for (const delimiter of [";", "\t"]) {
+    const input = ["Datum;Preis, EUR", "Mo;1,50", "Di;2,50"]
+      .join("\n")
+      .replaceAll(";", delimiter)
+    expect(analyze(input, "de", false)).toMatchObject({
+      labels: ["Mo", "Di"],
+      series: [
+        { name: "Preis, EUR", points: [{ text: "1,5" }, { text: "2,5" }] },
+      ],
+    })
+  }
+  expect(
+    analyze("sep=,\nDay;time,Price\nMo;1,50\nDi;2,50", "de", false)
+  ).toMatchObject({ labels: ["Mo;1", "Di;2"] })
+  expect(
+    analyze('"Day;time",Price\n"Mo;1",50\n"Di;2",50', "de", false)
+  ).toMatchObject({ labels: ["Mo;1", "Di;2"] })
+})
 test("rejects missing cells, ambiguous headings and malformed CSV", () => {
-  for (const header of ["A", "a,,b", "a,b,b", ",a", "a,b,c,d,e,f"])
+  for (const header of [
+    "A",
+    "a,,b",
+    "a,b,b",
+    "a,b,b\u2060",
+    ",a",
+    "a,b,c,d,e,f",
+  ])
     expect(analyze(header + "\nx,0\ny,0", "en", false).kind).toBe("header")
   for (const row of [
     "z,",

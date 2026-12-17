@@ -65,11 +65,12 @@ export function Lines({
     216,
     Math.max(64, ...ticks.map((t) => t.text.length * 13 + 24))
   )
-  const x = (i: number) => left + ((660 - left) * i) / (labels.length - 1)
+  const spacing = (660 - left) / (labels.length - 1)
+  const x = (i: number) => left + spacing * i
   const y = (ratio: number) => top + ratio * 310
   const count = Math.min(
     labels.length,
-    Math.max(...labels.map((s) => s.length)) > 6 ? 4 : 6
+    labels.some((s) => s.length > 6) ? 4 : 6
   )
   const legendWidth = series.length === 1 ? 660 : 330
   return (
@@ -142,7 +143,7 @@ export function Lines({
             text={labels[i]!}
             width={Math.min(
               104,
-              Math.floor((labels.length - 1) / (count - 1)) * (x(1) - left) - 8
+              Math.floor((labels.length - 1) / (count - 1)) * spacing - 8
             )}
           />
         )
@@ -161,7 +162,7 @@ export function Lines({
           {line.points.map((p, j) => (
             <g
               key={j}
-              transform={`translate(${x(j)} ${y(p.ratio)}) scale(${labels.length > 35 ? 0.55 : 1})`}
+              transform={`translate(${x(j)} ${y(p.ratio)}) scale(${Math.min(1, spacing / 18)})`}
             >
               <title>{labels[j] + " · " + line.name + " · " + p.text}</title>
               <Marker i={i} />

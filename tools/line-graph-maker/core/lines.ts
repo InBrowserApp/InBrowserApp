@@ -33,7 +33,7 @@ function axis(values: number[], zero: boolean) {
 
 function label(s: string) {
   return s
-    .replace(/[\p{Bidi_Control}\u200B\uFEFF]/gu, "")
+    .replace(/[\p{Bidi_Control}\u200B\u2060\uFEFF]/gu, "")
     .replace(/\s+/g, " ")
     .trim()
     .normalize()
@@ -44,7 +44,19 @@ export function analyze(text: string, lang: string, zero: boolean) {
   if (!text.trim()) return { kind: "empty" } as const
   let rows: string[][]
   try {
-    rows = parseCsv(text).rows
+    // A decimal comma can look like a column boundary in every row.
+    // Prefer consistent spreadsheet separators when no quotes or directive disambiguate them.
+    const records = text.trimEnd().split(/\r\n?|\n/)
+    const separator = /"|^\uFEFF?sep=/i.test(text)
+      ? undefined
+      : ["\t", ";"].find((delimiter) => {
+          const width = records[0]!.split(delimiter).length
+          return (
+            width > 1 &&
+            records.every((row) => row.split(delimiter).length === width)
+          )
+        })
+    rows = parseCsv(text, "", "utf-8", separator).rows
   } catch {
     return { kind: "format" } as const
   }
