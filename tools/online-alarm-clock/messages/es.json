@@ -1,0 +1,18 @@
+{
+  "now": "Hora local",
+  "hour": "Hora (0–23)",
+  "minute": "Minutos",
+  "label": "Etiqueta (opcional)",
+  "placeholder": "Reunión de equipo",
+  "test": "Probar sonido",
+  "set": "Programar alarma",
+  "next": "Próxima alarma",
+  "active": "Alarma programada para",
+  "left": "Tiempo restante",
+  "cancel": "Cancelar alarma",
+  "ring": "¡Alarma!",
+  "stop": "Detener",
+  "snooze": "Posponer 5 minutos",
+  "blocked": "El sonido no está disponible. Revisa los ajustes de audio del navegador. El aviso en pantalla sigue funcionando.",
+  "warning": "Deja esta pestaña abierta y evita que el dispositivo entre en reposo. Recargar la página cancela la alarma. El modo silencio o las restricciones en segundo plano pueden silenciarla o retrasarla."
+}

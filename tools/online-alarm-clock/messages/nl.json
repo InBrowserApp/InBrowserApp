@@ -1,0 +1,18 @@
+{
+  "now": "Lokale tijd",
+  "hour": "Uur (0–23)",
+  "minute": "Minuut",
+  "label": "Naam (optioneel)",
+  "placeholder": "Teamoverleg",
+  "test": "Geluid testen",
+  "set": "Wekker zetten",
+  "next": "Eerstvolgende wektijd",
+  "active": "Wekker ingesteld op",
+  "left": "Resterende tijd",
+  "cancel": "Wekker uitzetten",
+  "ring": "De wekker gaat!",
+  "stop": "Stoppen",
+  "snooze": "5 minuten sluimeren",
+  "blocked": "Geen geluid beschikbaar. Controleer de geluidsinstellingen van je browser. De melding op het scherm werkt nog wel.",
+  "warning": "Houd dit tabblad open en zorg dat je apparaat niet in de slaapstand gaat. Als je de pagina opnieuw laadt, gaat de wekker uit. Gedempt geluid of beperkingen op de achtergrond kunnen het signaal onderdrukken of vertragen."
+}

@@ -1,0 +1,18 @@
+{
+  "now": "Giờ địa phương",
+  "hour": "Giờ (0–23)",
+  "minute": "Phút",
+  "label": "Nhãn (không bắt buộc)",
+  "placeholder": "Họp nhóm",
+  "test": "Nghe thử chuông",
+  "set": "Đặt báo thức",
+  "next": "Lần báo thức tiếp theo",
+  "active": "Đã đặt báo thức lúc",
+  "left": "Thời gian còn lại",
+  "cancel": "Hủy báo thức",
+  "ring": "Đến giờ rồi!",
+  "stop": "Dừng",
+  "snooze": "Báo lại sau 5 phút",
+  "blocked": "Không phát được âm thanh. Hãy kiểm tra cài đặt âm thanh của trình duyệt. Thông báo vẫn sẽ hiện trên màn hình.",
+  "warning": "Giữ thẻ này mở và đừng để thiết bị chuyển sang chế độ ngủ. Tải lại trang sẽ hủy báo thức. Chế độ tắt tiếng hoặc giới hạn hoạt động nền có thể khiến chuông không reo hoặc reo muộn."
+}

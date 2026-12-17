@@ -1,0 +1,18 @@
+{
+  "now": "Hora local",
+  "hour": "Hora (0–23)",
+  "minute": "Minutos",
+  "label": "Nome do alarme (opcional)",
+  "placeholder": "Reunião de equipe",
+  "test": "Testar som",
+  "set": "Definir alarme",
+  "next": "Próximo toque",
+  "active": "Alarme definido para",
+  "left": "Tempo restante",
+  "cancel": "Cancelar alarme",
+  "ring": "Alarme!",
+  "stop": "Parar",
+  "snooze": "Soneca de 5 minutos",
+  "blocked": "O som está indisponível. Confira as configurações de áudio do navegador. O aviso na tela continua funcionando.",
+  "warning": "Deixe esta aba aberta e mantenha o dispositivo ativo. Recarregar a página cancela o alarme. O modo silencioso ou as restrições em segundo plano podem silenciar ou atrasar o alarme."
+}

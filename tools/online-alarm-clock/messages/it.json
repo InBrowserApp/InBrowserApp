@@ -1,0 +1,18 @@
+{
+  "now": "Ora locale",
+  "hour": "Ora (0–23)",
+  "minute": "Minuti",
+  "label": "Etichetta (facoltativa)",
+  "placeholder": "Riunione del team",
+  "test": "Prova suono",
+  "set": "Imposta sveglia",
+  "next": "Prossima sveglia",
+  "active": "Sveglia impostata per",
+  "left": "Tempo rimanente",
+  "cancel": "Annulla sveglia",
+  "ring": "Sveglia!",
+  "stop": "Ferma",
+  "snooze": "Posticipa di 5 minuti",
+  "blocked": "Audio non disponibile. Controlla le impostazioni audio del browser. L’avviso sullo schermo funziona comunque.",
+  "warning": "Tieni aperta questa scheda ed evita che il dispositivo vada in sospensione. Ricaricare la pagina annulla la sveglia. La modalità silenziosa o le restrizioni in background possono impedire o ritardare la suoneria."
+}

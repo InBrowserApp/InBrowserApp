@@ -760,6 +760,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "office-media-extractor": () => import("@tool/office-media-extractor/page"),
   "ofx-to-excel": () => import("@tool/ofx-to-excel/page"),
   "ohms-law-calculator": () => import("@tool/ohms-law-calculator/page"),
+  "online-alarm-clock": () => import("@tool/online-alarm-clock/page"),
   "online-chess-clock": () => import("@tool/online-chess-clock/page"),
   "online-clock": () => import("@tool/online-clock/page"),
   "online-notepad": () => import("@tool/online-notepad/page"),

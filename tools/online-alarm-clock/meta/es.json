@@ -1,0 +1,4 @@
+{
+  "name": "Despertador online",
+  "description": "Programa una alarma de un solo uso en hora local. Prueba el sonido, consulta cuánto falta y pospón la alarma 5 minutos. Mantén el dispositivo activo."
+}

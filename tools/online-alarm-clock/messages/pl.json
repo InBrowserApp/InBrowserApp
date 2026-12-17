@@ -1,0 +1,18 @@
+{
+  "now": "Czas lokalny",
+  "hour": "Godzina (0–23)",
+  "minute": "Minuta",
+  "label": "Nazwa (opcjonalnie)",
+  "placeholder": "Spotkanie zespołu",
+  "test": "Sprawdź dźwięk",
+  "set": "Ustaw budzik",
+  "next": "Najbliższy termin alarmu",
+  "active": "Budzik ustawiony na",
+  "left": "Pozostały czas",
+  "cancel": "Anuluj alarm",
+  "ring": "Alarm!",
+  "stop": "Wyłącz",
+  "snooze": "Drzemka na 5 minut",
+  "blocked": "Dźwięk jest niedostępny. Sprawdź ustawienia dźwięku w przeglądarce. Powiadomienie na ekranie nadal działa.",
+  "warning": "Nie zamykaj tej karty ani nie usypiaj urządzenia. Odświeżenie strony anuluje alarm. Wyciszenie lub ograniczenia pracy w tle mogą opóźnić sygnał albo sprawić, że go nie usłyszysz."
+}

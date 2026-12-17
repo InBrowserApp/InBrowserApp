@@ -1,0 +1,18 @@
+{
+  "now": "Waktu setempat",
+  "hour": "Jam (0–23)",
+  "minute": "Menit",
+  "label": "Label (opsional)",
+  "placeholder": "Rapat tim",
+  "test": "Uji suara",
+  "set": "Setel alarm",
+  "next": "Jadwal berikutnya",
+  "active": "Waktu alarm",
+  "left": "Sisa waktu",
+  "cancel": "Batalkan alarm",
+  "ring": "Alarm!",
+  "stop": "Hentikan",
+  "snooze": "Tunda 5 menit",
+  "blocked": "Suara tidak tersedia. Periksa pengaturan audio peramban. Peringatan di layar tetap muncul.",
+  "warning": "Biarkan tab ini terbuka dan pastikan perangkat tidak masuk mode tidur. Memuat ulang halaman akan membatalkan alarm. Jika suara dibisukan atau aktivitas latar belakang dibatasi, alarm bisa tidak terdengar atau terlambat berbunyi."
+}

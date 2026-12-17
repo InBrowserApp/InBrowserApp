@@ -1,0 +1,18 @@
+{
+  "now": "Yerel saat",
+  "hour": "Saat (0–23)",
+  "minute": "Dakika",
+  "label": "Etiket (isteğe bağlı)",
+  "placeholder": "Ekip toplantısı",
+  "test": "Sesi dene",
+  "set": "Alarm kur",
+  "next": "Sonraki alarm zamanı",
+  "active": "Alarm zamanı",
+  "left": "Kalan süre",
+  "cancel": "Alarmı iptal et",
+  "ring": "Alarm!",
+  "stop": "Durdur",
+  "snooze": "5 dakika ertele",
+  "blocked": "Ses çalınamıyor. Tarayıcınızın ses ayarlarını kontrol edin. Ekrandaki uyarı çalışmaya devam eder.",
+  "warning": "Bu sekmeyi açık tutun ve cihazınızın uyku moduna geçmesini önleyin. Sayfayı yenilemek alarmı iptal eder. Sessiz mod veya arka plan kısıtlamaları alarmın sesini kesebilir ya da alarmı geciktirebilir."
+}

@@ -1,0 +1,18 @@
+{
+  "now": "Heure locale",
+  "hour": "Heure (0–23)",
+  "minute": "Minutes",
+  "label": "Libellé (facultatif)",
+  "placeholder": "Réunion d’équipe",
+  "test": "Tester le son",
+  "set": "Régler l’alarme",
+  "next": "Prochaine sonnerie",
+  "active": "Alarme réglée pour",
+  "left": "Temps restant",
+  "cancel": "Annuler l’alarme",
+  "ring": "Alarme !",
+  "stop": "Arrêter",
+  "snooze": "Reporter de 5 minutes",
+  "blocked": "Le son est indisponible. Vérifiez les paramètres audio de votre navigateur. L’alerte à l’écran reste active.",
+  "warning": "Gardez cet onglet ouvert et empêchez la mise en veille de l’appareil. Recharger la page annule l’alarme. Le mode silencieux ou les restrictions en arrière-plan peuvent couper le son ou retarder l’alerte."
+}
