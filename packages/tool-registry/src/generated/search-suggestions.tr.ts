@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görselde Renk Değiştirme",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "Görsel Birleştirici",
     slug: "image-combiner",
   },

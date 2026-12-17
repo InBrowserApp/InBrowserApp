@@ -1,0 +1,4 @@
+{
+  "name": "Trocar uma cor da imagem",
+  "description": "Troque uma cor de uma imagem PNG, JPEG ou WebP ou deixe a cor transparente. Escolha um pixel, ajuste a tolerância e salve o PNG no tamanho original."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Farbe im Bild ersetzen",
+  "description": "Ersetze eine Farbe in PNG-, JPEG- oder WebP-Bildern oder mache sie transparent. Passe die Toleranz an und speichere das PNG im Browser in Originalgröße."
+}

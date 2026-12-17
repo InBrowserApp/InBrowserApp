@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Bytt farge i et bilde",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "Sett sammen bilder",
     slug: "image-combiner",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Image Color Replacer",
+  "description": "Replace a color in a PNG, JPEG or WebP image with another color or transparency. Pick a pixel, adjust tolerance and save a full-size PNG in your browser."
+}

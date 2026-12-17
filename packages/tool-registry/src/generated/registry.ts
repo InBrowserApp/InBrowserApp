@@ -53026,6 +53026,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-histogram", "image-cropper", "image-resizer"],
   },
   {
+    slug: "image-color-replacer",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "replace color in image",
+      "image color replacer",
+      "change PNG color",
+      "make a color transparent",
+      "replace background color",
+      "recolor logo",
+      "color tolerance",
+      "color key",
+    ],
+    locales: {
+      ar: {
+        name: "استبدال لون في الصورة",
+        description:
+          "استبدل لونًا في صورة PNG أو JPEG أو WebP بلون آخر أو اجعله شفافًا. اختر بكسلًا واضبط التفاوت اللوني ثم احفظ الصورة بأبعادها الأصلية بصيغة PNG في متصفحك.",
+      },
+      de: {
+        name: "Farbe im Bild ersetzen",
+        description:
+          "Ersetze eine Farbe in PNG-, JPEG- oder WebP-Bildern oder mache sie transparent. Passe die Toleranz an und speichere das PNG im Browser in Originalgröße.",
+      },
+      en: {
+        name: "Image Color Replacer",
+        description:
+          "Replace a color in a PNG, JPEG or WebP image with another color or transparency. Pick a pixel, adjust tolerance and save a full-size PNG in your browser.",
+      },
+      es: {
+        name: "Cambiar un color de una imagen",
+        description:
+          "Sustituye un color de una imagen PNG, JPEG o WebP por otro o hazlo transparente. Elige un píxel, ajusta la tolerancia y guarda un PNG al tamaño original.",
+      },
+      fr: {
+        name: "Remplacer une couleur dans une image",
+        description:
+          "Remplacez une couleur dans un PNG, JPEG ou WebP ou rendez-la transparente. Choisissez un pixel, réglez la tolérance et enregistrez le PNG à sa taille d’origine.",
+      },
+      he: {
+        name: "החלפת צבע בתמונה",
+        description:
+          "החליפו צבע בתמונת PNG,‏ JPEG או WebP בצבע אחר או הפכו אותו לשקוף. בחרו פיקסל, התאימו את הסבילות ושמרו בדפדפן קובץ PNG בממדים המקוריים.",
+      },
+      hi: {
+        name: "इमेज का रंग बदलें",
+        description:
+          "PNG, JPEG या WebP इमेज में किसी रंग को दूसरे रंग से बदलें या पारदर्शी बनाएँ। पिक्सेल चुनें, टॉलरेंस तय करें और ब्राउज़र में मूल आकार की PNG सेव करें।",
+      },
+      id: {
+        name: "Ganti Warna Gambar",
+        description:
+          "Ganti satu warna dalam gambar PNG, JPEG, atau WebP dengan warna lain atau jadikan transparan. Pilih piksel, atur toleransi, dan simpan PNG berukuran asli di browser.",
+      },
+      it: {
+        name: "Sostituire un colore in un’immagine",
+        description:
+          "Sostituisci un colore in un’immagine PNG, JPEG o WebP o rendilo trasparente. Scegli un pixel, regola la tolleranza e salva il PNG nelle dimensioni originali.",
+      },
+      ja: {
+        name: "画像の色置換ツール",
+        description:
+          "PNG、JPEG、WebP 画像の指定した色を別の色に置き換えたり、透明にしたりできます。ブラウザーで色を選び、許容値を調整して元のサイズの PNG で保存できます。",
+      },
+      ko: {
+        name: "이미지 색상 바꾸기",
+        description:
+          "PNG, JPEG, WebP 이미지에서 특정 색상을 다른 색으로 바꾸거나 투명하게 만드세요. 브라우저에서 색상을 선택하고 허용치를 조절한 뒤 원본 크기의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Warna Imej",
+        description:
+          "Gantikan satu warna dalam imej PNG, JPEG atau WebP dengan warna lain atau jadikannya lut sinar. Pilih piksel, laraskan toleransi dan simpan PNG bersaiz asal dalam pelayar.",
+      },
+      nl: {
+        name: "Kleur in afbeelding vervangen",
+        description:
+          "Vervang een kleur in een PNG, JPEG of WebP of maak de kleur transparant. Pas de tolerantie aan en sla de PNG in je browser op in het oorspronkelijke formaat.",
+      },
+      no: {
+        name: "Bytt farge i et bilde",
+        description:
+          "Bytt ut en farge i et PNG-, JPEG- eller WebP-bilde eller gjør den gjennomsiktig. Juster toleransen og lagre en PNG i full størrelse i nettleseren.",
+      },
+      pl: {
+        name: "Zamiana koloru na obrazie",
+        description:
+          "Zamień kolor w pliku PNG, JPEG lub WebP na inny lub ustaw przezroczystość. Dostosuj tolerancję i zapisz PNG w oryginalnym rozmiarze w przeglądarce.",
+      },
+      pt: {
+        name: "Trocar uma cor da imagem",
+        description:
+          "Troque uma cor de uma imagem PNG, JPEG ou WebP ou deixe a cor transparente. Escolha um pixel, ajuste a tolerância e salve o PNG no tamanho original.",
+      },
+      ru: {
+        name: "Замена цвета на изображении",
+        description:
+          "Замените цвет на изображении PNG, JPEG или WebP либо сделайте его прозрачным. Настройте допуск и сохраните PNG в исходном размере прямо в браузере.",
+      },
+      sv: {
+        name: "Byt färg i en bild",
+        description:
+          "Byt ut en färg i en PNG-, JPEG- eller WebP-bild eller gör den genomskinlig. Välj en pixel, justera toleransen och spara en PNG i originalstorlek i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนสีในรูปภาพ",
+        description:
+          "เปลี่ยนสีที่เลือกในภาพ PNG, JPEG หรือ WebP เป็นสีใหม่หรือทำให้โปร่งใส เลือกสีจากภาพ ปรับช่วงสี และบันทึกเป็น PNG ขนาดเดิมได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görselde Renk Değiştirme",
+        description:
+          "PNG, JPEG veya WebP görselindeki bir rengi değiştirin ya da şeffaf yapın. Bir piksel seçin, toleransı ayarlayın ve PNG’yi özgün boyutunda kaydedin.",
+      },
+      vi: {
+        name: "Công cụ thay màu trong ảnh",
+        description:
+          "Thay một màu trong ảnh PNG, JPEG hoặc WebP bằng màu khác hoặc làm trong suốt. Lấy màu từ ảnh, chỉnh dung sai và lưu PNG ở kích thước gốc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片颜色替换工具",
+        description:
+          "将 PNG、JPEG 或 WebP 图片中的指定颜色换成新颜色或设为透明。直接在浏览器中取色、调整容差，并按原尺寸保存为 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片顏色取代工具",
+        description:
+          "將 PNG、JPEG 或 WebP 圖片中的指定顏色換成新色或設為透明。直接在瀏覽器中取色、調整容許度，並以原始尺寸儲存 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "color-picker",
+      "image-background-remover",
+      "transparent-image-trimmer",
+      "image-brightness-contrast",
+    ],
+  },
+  {
     slug: "image-combiner",
     category: "image",
     icon: "layout-grid",
@@ -181426,6 +181565,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-color-analysis"],
     relatedTools: ["image-histogram", "image-cropper", "image-resizer"],
+  },
+  "image-color-replacer": {
+    slug: "image-color-replacer",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "replace color in image",
+      "image color replacer",
+      "change PNG color",
+      "make a color transparent",
+      "replace background color",
+      "recolor logo",
+      "color tolerance",
+      "color key",
+    ],
+    locales: {
+      ar: {
+        name: "استبدال لون في الصورة",
+        description:
+          "استبدل لونًا في صورة PNG أو JPEG أو WebP بلون آخر أو اجعله شفافًا. اختر بكسلًا واضبط التفاوت اللوني ثم احفظ الصورة بأبعادها الأصلية بصيغة PNG في متصفحك.",
+      },
+      de: {
+        name: "Farbe im Bild ersetzen",
+        description:
+          "Ersetze eine Farbe in PNG-, JPEG- oder WebP-Bildern oder mache sie transparent. Passe die Toleranz an und speichere das PNG im Browser in Originalgröße.",
+      },
+      en: {
+        name: "Image Color Replacer",
+        description:
+          "Replace a color in a PNG, JPEG or WebP image with another color or transparency. Pick a pixel, adjust tolerance and save a full-size PNG in your browser.",
+      },
+      es: {
+        name: "Cambiar un color de una imagen",
+        description:
+          "Sustituye un color de una imagen PNG, JPEG o WebP por otro o hazlo transparente. Elige un píxel, ajusta la tolerancia y guarda un PNG al tamaño original.",
+      },
+      fr: {
+        name: "Remplacer une couleur dans une image",
+        description:
+          "Remplacez une couleur dans un PNG, JPEG ou WebP ou rendez-la transparente. Choisissez un pixel, réglez la tolérance et enregistrez le PNG à sa taille d’origine.",
+      },
+      he: {
+        name: "החלפת צבע בתמונה",
+        description:
+          "החליפו צבע בתמונת PNG,‏ JPEG או WebP בצבע אחר או הפכו אותו לשקוף. בחרו פיקסל, התאימו את הסבילות ושמרו בדפדפן קובץ PNG בממדים המקוריים.",
+      },
+      hi: {
+        name: "इमेज का रंग बदलें",
+        description:
+          "PNG, JPEG या WebP इमेज में किसी रंग को दूसरे रंग से बदलें या पारदर्शी बनाएँ। पिक्सेल चुनें, टॉलरेंस तय करें और ब्राउज़र में मूल आकार की PNG सेव करें।",
+      },
+      id: {
+        name: "Ganti Warna Gambar",
+        description:
+          "Ganti satu warna dalam gambar PNG, JPEG, atau WebP dengan warna lain atau jadikan transparan. Pilih piksel, atur toleransi, dan simpan PNG berukuran asli di browser.",
+      },
+      it: {
+        name: "Sostituire un colore in un’immagine",
+        description:
+          "Sostituisci un colore in un’immagine PNG, JPEG o WebP o rendilo trasparente. Scegli un pixel, regola la tolleranza e salva il PNG nelle dimensioni originali.",
+      },
+      ja: {
+        name: "画像の色置換ツール",
+        description:
+          "PNG、JPEG、WebP 画像の指定した色を別の色に置き換えたり、透明にしたりできます。ブラウザーで色を選び、許容値を調整して元のサイズの PNG で保存できます。",
+      },
+      ko: {
+        name: "이미지 색상 바꾸기",
+        description:
+          "PNG, JPEG, WebP 이미지에서 특정 색상을 다른 색으로 바꾸거나 투명하게 만드세요. 브라우저에서 색상을 선택하고 허용치를 조절한 뒤 원본 크기의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Warna Imej",
+        description:
+          "Gantikan satu warna dalam imej PNG, JPEG atau WebP dengan warna lain atau jadikannya lut sinar. Pilih piksel, laraskan toleransi dan simpan PNG bersaiz asal dalam pelayar.",
+      },
+      nl: {
+        name: "Kleur in afbeelding vervangen",
+        description:
+          "Vervang een kleur in een PNG, JPEG of WebP of maak de kleur transparant. Pas de tolerantie aan en sla de PNG in je browser op in het oorspronkelijke formaat.",
+      },
+      no: {
+        name: "Bytt farge i et bilde",
+        description:
+          "Bytt ut en farge i et PNG-, JPEG- eller WebP-bilde eller gjør den gjennomsiktig. Juster toleransen og lagre en PNG i full størrelse i nettleseren.",
+      },
+      pl: {
+        name: "Zamiana koloru na obrazie",
+        description:
+          "Zamień kolor w pliku PNG, JPEG lub WebP na inny lub ustaw przezroczystość. Dostosuj tolerancję i zapisz PNG w oryginalnym rozmiarze w przeglądarce.",
+      },
+      pt: {
+        name: "Trocar uma cor da imagem",
+        description:
+          "Troque uma cor de uma imagem PNG, JPEG ou WebP ou deixe a cor transparente. Escolha um pixel, ajuste a tolerância e salve o PNG no tamanho original.",
+      },
+      ru: {
+        name: "Замена цвета на изображении",
+        description:
+          "Замените цвет на изображении PNG, JPEG или WebP либо сделайте его прозрачным. Настройте допуск и сохраните PNG в исходном размере прямо в браузере.",
+      },
+      sv: {
+        name: "Byt färg i en bild",
+        description:
+          "Byt ut en färg i en PNG-, JPEG- eller WebP-bild eller gör den genomskinlig. Välj en pixel, justera toleransen och spara en PNG i originalstorlek i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนสีในรูปภาพ",
+        description:
+          "เปลี่ยนสีที่เลือกในภาพ PNG, JPEG หรือ WebP เป็นสีใหม่หรือทำให้โปร่งใส เลือกสีจากภาพ ปรับช่วงสี และบันทึกเป็น PNG ขนาดเดิมได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görselde Renk Değiştirme",
+        description:
+          "PNG, JPEG veya WebP görselindeki bir rengi değiştirin ya da şeffaf yapın. Bir piksel seçin, toleransı ayarlayın ve PNG’yi özgün boyutunda kaydedin.",
+      },
+      vi: {
+        name: "Công cụ thay màu trong ảnh",
+        description:
+          "Thay một màu trong ảnh PNG, JPEG hoặc WebP bằng màu khác hoặc làm trong suốt. Lấy màu từ ảnh, chỉnh dung sai và lưu PNG ở kích thước gốc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片颜色替换工具",
+        description:
+          "将 PNG、JPEG 或 WebP 图片中的指定颜色换成新颜色或设为透明。直接在浏览器中取色、调整容差，并按原尺寸保存为 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片顏色取代工具",
+        description:
+          "將 PNG、JPEG 或 WebP 圖片中的指定顏色換成新色或設為透明。直接在瀏覽器中取色、調整容許度，並以原始尺寸儲存 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "color-picker",
+      "image-background-remover",
+      "transparent-image-trimmer",
+      "image-brightness-contrast",
+    ],
   },
   "image-combiner": {
     slug: "image-combiner",

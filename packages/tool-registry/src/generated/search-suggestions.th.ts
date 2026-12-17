@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "เครื่องมือเปลี่ยนสีในรูปภาพ",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "เครื่องมือรวมรูปภาพ",
     slug: "image-combiner",
   },

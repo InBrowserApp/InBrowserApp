@@ -495,6 +495,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/image-background-remover/page"),
   "image-brightness-contrast": () =>
     import("@tool/image-brightness-contrast/page"),
+  "image-color-replacer": () => import("@tool/image-color-replacer/page"),
   "image-combiner": () => import("@tool/image-combiner/page"),
   "image-comparator": () => import("@tool/image-comparator/page"),
   "image-cropper": () => import("@tool/image-cropper/page"),

@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "इमेज का रंग बदलें",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "इमेज कंबाइनर",
     slug: "image-combiner",
   },

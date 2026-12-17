@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Kleur in afbeelding vervangen",
+    slug: "image-color-replacer",
+  },
+  {
+    category: "image",
     name: "Afbeeldingen combineren",
     slug: "image-combiner",
   },
