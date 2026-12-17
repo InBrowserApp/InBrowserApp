@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "text",
+    name: "Çalışma Kartı Oluşturucu",
+    slug: "flashcard-maker",
+  },
+  {
     category: "random",
     name: "Yazı Tura At",
     slug: "flip-a-coin",

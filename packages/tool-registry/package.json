@@ -301,6 +301,7 @@
     "@tool/finger-joint-box-generator": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
     "@tool/fits-viewer": "workspace:*",
+    "@tool/flashcard-maker": "workspace:*",
     "@tool/flip-a-coin": "workspace:*",
     "@tool/floor-plan-measurement": "workspace:*",
     "@tool/floppy-disk-image-viewer": "workspace:*",
