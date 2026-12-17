@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "حاسبة صافي القيمة الحالية (NPV)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "محول الأنظمة العددية",
     slug: "number-base-converter",

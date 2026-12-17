@@ -1,0 +1,4 @@
+{
+  "name": "NPV Calculator",
+  "description": "Calculate net present value from an initial investment, a discount rate and a series of cash flows. See each period’s present value and copy the results."
+}

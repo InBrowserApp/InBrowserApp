@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Nuvärdeskalkyl (NPV)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Talbas-konverterare",
     slug: "number-base-converter",

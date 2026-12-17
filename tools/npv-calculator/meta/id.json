@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator NPV (Nilai Sekarang Bersih)",
+  "description": "Hitung nilai sekarang bersih dari investasi awal, tingkat diskonto, dan arus kas. Lihat nilai sekarang dari arus kas tiap periode dan salin hasilnya."
+}

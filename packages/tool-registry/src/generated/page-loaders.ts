@@ -740,6 +740,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "nmea-to-gpx-converter": () => import("@tool/nmea-to-gpx-converter/page"),
   "notebook-export": () => import("@tool/notebook-export/page"),
   "notebook-viewer": () => import("@tool/notebook-viewer/page"),
+  "npv-calculator": () => import("@tool/npv-calculator/page"),
   "number-base-converter": () => import("@tool/number-base-converter/page"),
   "numbers-to-xlsx-converter": () =>
     import("@tool/numbers-to-xlsx-converter/page"),

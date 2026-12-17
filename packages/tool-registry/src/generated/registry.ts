@@ -79242,6 +79242,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["notebook-export", "ipynb-to-pdf-converter"],
   },
   {
+    slug: "npv-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "NPV calculator",
+      "net present value",
+      "discounted cash flow",
+      "DCF",
+      "discount rate",
+      "present value of cash flows",
+      "capital budgeting",
+      "investment analysis",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي القيمة الحالية (NPV)",
+        description:
+          "احسب صافي القيمة الحالية من مبلغ الاستثمار الأولي ومعدل الخصم والتدفقات النقدية. اطّلع على القيمة الحالية لكل فترة وانسخ النتائج.",
+      },
+      de: {
+        name: "Kapitalwertrechner (NPV)",
+        description:
+          "Berechne den Kapitalwert aus Anfangsinvestition, Kalkulationszins und Zahlungsüberschüssen. Sieh dir den Barwert je Periode an und kopiere die Ergebnisse.",
+      },
+      en: {
+        name: "NPV Calculator",
+        description:
+          "Calculate net present value from an initial investment, a discount rate and a series of cash flows. See each period’s present value and copy the results.",
+      },
+      es: {
+        name: "Calculadora de valor actual neto (VAN)",
+        description:
+          "Calcula el VAN a partir de la inversión inicial, la tasa de descuento y los flujos de caja. Consulta el valor actual de cada periodo y copia los resultados.",
+      },
+      fr: {
+        name: "Calculateur de valeur actuelle nette (VAN)",
+        description:
+          "Calculez la VAN à partir de l’investissement initial, du taux d’actualisation et des flux de trésorerie. Consultez les flux actualisés et copiez les résultats.",
+      },
+      he: {
+        name: "מחשבון ערך נוכחי נקי (NPV)",
+        description:
+          "חשבו ערך נוכחי נקי לפי ההשקעה הראשונית, שיעור ההיוון ותזרימי המזומנים. בדקו את הערך הנוכחי של התזרים בכל תקופה והעתיקו את התוצאות.",
+      },
+      hi: {
+        name: "शुद्ध वर्तमान मूल्य (NPV) कैलकुलेटर",
+        description:
+          "शुरुआती निवेश, डिस्काउंट रेट और नकदी प्रवाह से शुद्ध वर्तमान मूल्य निकालें। हर अवधि के नकदी प्रवाह का वर्तमान मूल्य देखें और नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator NPV (Nilai Sekarang Bersih)",
+        description:
+          "Hitung nilai sekarang bersih dari investasi awal, tingkat diskonto, dan arus kas. Lihat nilai sekarang dari arus kas tiap periode dan salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore del valore attuale netto (VAN)",
+        description:
+          "Calcola il VAN con l’investimento iniziale, il tasso di sconto e i flussi di cassa. Consulta il valore attuale di ogni periodo e copia i risultati.",
+      },
+      ja: {
+        name: "正味現在価値（NPV）計算ツール",
+        description:
+          "初期投資額、割引率、各期のキャッシュフローから正味現在価値（NPV）を計算します。各期の現在価値を確認し、計算結果をコピーできます。",
+      },
+      ko: {
+        name: "순현재가치(NPV) 계산기",
+        description:
+          "초기 투자액과 할인율, 기간별 순현금흐름을 입력해 순현재가치(NPV)를 계산하세요. 각 기간의 현재가치를 확인하고 계산 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Kini Bersih (NPV)",
+        description:
+          "Kira nilai kini bersih berdasarkan pelaburan awal, kadar diskaun dan aliran tunai. Semak nilai kini aliran tunai bagi setiap tempoh dan salin hasilnya.",
+      },
+      nl: {
+        name: "Netto contante waarde berekenen (NCW)",
+        description:
+          "Bereken de netto contante waarde met de begininvestering, de discontovoet en de kasstromen. Bekijk de contante waarde per periode en kopieer de resultaten.",
+      },
+      no: {
+        name: "Kalkulator for netto nåverdi (NNV)",
+        description:
+          "Beregn netto nåverdi ut fra investeringsbeløp, kalkulasjonsrente og kontantstrømmer. Se nåverdien for hver periode og kopier resultatene.",
+      },
+      pl: {
+        name: "Kalkulator NPV",
+        description:
+          "Oblicz wartość bieżącą netto na podstawie nakładu początkowego, stopy dyskontowej i przepływów pieniężnych. Sprawdź wartość bieżącą dla każdego okresu i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Calculadora de valor presente líquido (VPL)",
+        description:
+          "Calcule o VPL com o investimento inicial, a taxa de desconto e os fluxos de caixa. Confira o valor presente de cada período e copie os resultados.",
+      },
+      ru: {
+        name: "Калькулятор NPV",
+        description:
+          "Рассчитайте чистую приведённую стоимость по начальным вложениям, ставке дисконтирования и денежным потокам. Посмотрите приведённую стоимость за каждый период и скопируйте результаты.",
+      },
+      sv: {
+        name: "Nuvärdeskalkyl (NPV)",
+        description:
+          "Beräkna nettonuvärdet utifrån grundinvesteringen, kalkylräntan och kassaflödena. Se nuvärdet för varje period och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่าปัจจุบันสุทธิ (NPV)",
+        description:
+          "คำนวณมูลค่าปัจจุบันสุทธิ (NPV) จากเงินลงทุนเริ่มแรก อัตราคิดลด และกระแสเงินสดสุทธิแต่ละงวด ดูมูลค่าปัจจุบันรายงวดและคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Net Bugünkü Değer (NBD) Hesaplama",
+        description:
+          "İlk yatırım tutarı, iskonto oranı ve nakit akışlarıyla net bugünkü değeri hesaplayın. Her dönemin bugünkü değerini görün ve sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính giá trị hiện tại ròng (NPV)",
+        description:
+          "Tính giá trị hiện tại ròng (NPV) từ vốn đầu tư ban đầu, tỷ lệ chiết khấu và dòng tiền thuần từng kỳ. Xem giá trị hiện tại của từng khoản và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "净现值（NPV）计算器",
+        description:
+          "输入初始投资额、折现率和各期净现金流量，计算项目净现值（NPV）。查看每期现金流的现值并复制计算结果。",
+      },
+      "zh-TW": {
+        name: "淨現值（NPV）計算機",
+        description:
+          "輸入初始投資金額、折現率與各期淨現金流量，試算投資案的淨現值（NPV）。可查看各期現值並複製計算結果。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "cagr-calculator",
+      "compound-interest-calculator",
+      "break-even-calculator",
+      "simple-interest-calculator",
+    ],
+  },
+  {
     slug: "number-base-converter",
     category: "math",
     icon: "binary",
@@ -207503,6 +207642,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["notebook-document"],
     relatedTools: ["notebook-export", "ipynb-to-pdf-converter"],
+  },
+  "npv-calculator": {
+    slug: "npv-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "NPV calculator",
+      "net present value",
+      "discounted cash flow",
+      "DCF",
+      "discount rate",
+      "present value of cash flows",
+      "capital budgeting",
+      "investment analysis",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي القيمة الحالية (NPV)",
+        description:
+          "احسب صافي القيمة الحالية من مبلغ الاستثمار الأولي ومعدل الخصم والتدفقات النقدية. اطّلع على القيمة الحالية لكل فترة وانسخ النتائج.",
+      },
+      de: {
+        name: "Kapitalwertrechner (NPV)",
+        description:
+          "Berechne den Kapitalwert aus Anfangsinvestition, Kalkulationszins und Zahlungsüberschüssen. Sieh dir den Barwert je Periode an und kopiere die Ergebnisse.",
+      },
+      en: {
+        name: "NPV Calculator",
+        description:
+          "Calculate net present value from an initial investment, a discount rate and a series of cash flows. See each period’s present value and copy the results.",
+      },
+      es: {
+        name: "Calculadora de valor actual neto (VAN)",
+        description:
+          "Calcula el VAN a partir de la inversión inicial, la tasa de descuento y los flujos de caja. Consulta el valor actual de cada periodo y copia los resultados.",
+      },
+      fr: {
+        name: "Calculateur de valeur actuelle nette (VAN)",
+        description:
+          "Calculez la VAN à partir de l’investissement initial, du taux d’actualisation et des flux de trésorerie. Consultez les flux actualisés et copiez les résultats.",
+      },
+      he: {
+        name: "מחשבון ערך נוכחי נקי (NPV)",
+        description:
+          "חשבו ערך נוכחי נקי לפי ההשקעה הראשונית, שיעור ההיוון ותזרימי המזומנים. בדקו את הערך הנוכחי של התזרים בכל תקופה והעתיקו את התוצאות.",
+      },
+      hi: {
+        name: "शुद्ध वर्तमान मूल्य (NPV) कैलकुलेटर",
+        description:
+          "शुरुआती निवेश, डिस्काउंट रेट और नकदी प्रवाह से शुद्ध वर्तमान मूल्य निकालें। हर अवधि के नकदी प्रवाह का वर्तमान मूल्य देखें और नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator NPV (Nilai Sekarang Bersih)",
+        description:
+          "Hitung nilai sekarang bersih dari investasi awal, tingkat diskonto, dan arus kas. Lihat nilai sekarang dari arus kas tiap periode dan salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore del valore attuale netto (VAN)",
+        description:
+          "Calcola il VAN con l’investimento iniziale, il tasso di sconto e i flussi di cassa. Consulta il valore attuale di ogni periodo e copia i risultati.",
+      },
+      ja: {
+        name: "正味現在価値（NPV）計算ツール",
+        description:
+          "初期投資額、割引率、各期のキャッシュフローから正味現在価値（NPV）を計算します。各期の現在価値を確認し、計算結果をコピーできます。",
+      },
+      ko: {
+        name: "순현재가치(NPV) 계산기",
+        description:
+          "초기 투자액과 할인율, 기간별 순현금흐름을 입력해 순현재가치(NPV)를 계산하세요. 각 기간의 현재가치를 확인하고 계산 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Kini Bersih (NPV)",
+        description:
+          "Kira nilai kini bersih berdasarkan pelaburan awal, kadar diskaun dan aliran tunai. Semak nilai kini aliran tunai bagi setiap tempoh dan salin hasilnya.",
+      },
+      nl: {
+        name: "Netto contante waarde berekenen (NCW)",
+        description:
+          "Bereken de netto contante waarde met de begininvestering, de discontovoet en de kasstromen. Bekijk de contante waarde per periode en kopieer de resultaten.",
+      },
+      no: {
+        name: "Kalkulator for netto nåverdi (NNV)",
+        description:
+          "Beregn netto nåverdi ut fra investeringsbeløp, kalkulasjonsrente og kontantstrømmer. Se nåverdien for hver periode og kopier resultatene.",
+      },
+      pl: {
+        name: "Kalkulator NPV",
+        description:
+          "Oblicz wartość bieżącą netto na podstawie nakładu początkowego, stopy dyskontowej i przepływów pieniężnych. Sprawdź wartość bieżącą dla każdego okresu i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Calculadora de valor presente líquido (VPL)",
+        description:
+          "Calcule o VPL com o investimento inicial, a taxa de desconto e os fluxos de caixa. Confira o valor presente de cada período e copie os resultados.",
+      },
+      ru: {
+        name: "Калькулятор NPV",
+        description:
+          "Рассчитайте чистую приведённую стоимость по начальным вложениям, ставке дисконтирования и денежным потокам. Посмотрите приведённую стоимость за каждый период и скопируйте результаты.",
+      },
+      sv: {
+        name: "Nuvärdeskalkyl (NPV)",
+        description:
+          "Beräkna nettonuvärdet utifrån grundinvesteringen, kalkylräntan och kassaflödena. Se nuvärdet för varje period och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่าปัจจุบันสุทธิ (NPV)",
+        description:
+          "คำนวณมูลค่าปัจจุบันสุทธิ (NPV) จากเงินลงทุนเริ่มแรก อัตราคิดลด และกระแสเงินสดสุทธิแต่ละงวด ดูมูลค่าปัจจุบันรายงวดและคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Net Bugünkü Değer (NBD) Hesaplama",
+        description:
+          "İlk yatırım tutarı, iskonto oranı ve nakit akışlarıyla net bugünkü değeri hesaplayın. Her dönemin bugünkü değerini görün ve sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính giá trị hiện tại ròng (NPV)",
+        description:
+          "Tính giá trị hiện tại ròng (NPV) từ vốn đầu tư ban đầu, tỷ lệ chiết khấu và dòng tiền thuần từng kỳ. Xem giá trị hiện tại của từng khoản và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "净现值（NPV）计算器",
+        description:
+          "输入初始投资额、折现率和各期净现金流量，计算项目净现值（NPV）。查看每期现金流的现值并复制计算结果。",
+      },
+      "zh-TW": {
+        name: "淨現值（NPV）計算機",
+        description:
+          "輸入初始投資金額、折現率與各期淨現金流量，試算投資案的淨現值（NPV）。可查看各期現值並複製計算結果。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "cagr-calculator",
+      "compound-interest-calculator",
+      "break-even-calculator",
+      "simple-interest-calculator",
+    ],
   },
   "number-base-converter": {
     slug: "number-base-converter",

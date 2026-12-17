@@ -55110,6 +55110,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "npv-calculator",
+    language: "ar",
+  },
+  {
+    slug: "npv-calculator",
+    language: "de",
+  },
+  {
+    slug: "npv-calculator",
+    language: "en",
+  },
+  {
+    slug: "npv-calculator",
+    language: "es",
+  },
+  {
+    slug: "npv-calculator",
+    language: "fr",
+  },
+  {
+    slug: "npv-calculator",
+    language: "he",
+  },
+  {
+    slug: "npv-calculator",
+    language: "hi",
+  },
+  {
+    slug: "npv-calculator",
+    language: "id",
+  },
+  {
+    slug: "npv-calculator",
+    language: "it",
+  },
+  {
+    slug: "npv-calculator",
+    language: "ja",
+  },
+  {
+    slug: "npv-calculator",
+    language: "ko",
+  },
+  {
+    slug: "npv-calculator",
+    language: "ms",
+  },
+  {
+    slug: "npv-calculator",
+    language: "nl",
+  },
+  {
+    slug: "npv-calculator",
+    language: "no",
+  },
+  {
+    slug: "npv-calculator",
+    language: "pl",
+  },
+  {
+    slug: "npv-calculator",
+    language: "pt",
+  },
+  {
+    slug: "npv-calculator",
+    language: "ru",
+  },
+  {
+    slug: "npv-calculator",
+    language: "sv",
+  },
+  {
+    slug: "npv-calculator",
+    language: "th",
+  },
+  {
+    slug: "npv-calculator",
+    language: "tr",
+  },
+  {
+    slug: "npv-calculator",
+    language: "vi",
+  },
+  {
+    slug: "npv-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "npv-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "number-base-converter",
     language: "ar",
   },

@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "NPV Calculator",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Number Base Converter",
     slug: "number-base-converter",

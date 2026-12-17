@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "מחשבון ערך נוכחי נקי (NPV)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "ממיר בסיסי מספרים",
     slug: "number-base-converter",

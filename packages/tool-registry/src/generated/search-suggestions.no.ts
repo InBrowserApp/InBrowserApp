@@ -2998,6 +2998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator for netto nåverdi (NNV)",
+    slug: "npv-calculator",
+  },
+  {
     category: "math",
     name: "Tallbase-konverterer",
     slug: "number-base-converter",
