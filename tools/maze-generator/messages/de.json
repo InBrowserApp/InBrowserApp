@@ -1,0 +1,14 @@
+{
+  "size": "Rastergröße",
+  "small": "Klein",
+  "medium": "Mittel",
+  "large": "Groß",
+  "newMaze": "Neues Labyrinth",
+  "puzzle": "Labyrinth",
+  "solution": "Lösung",
+  "paper": "Papierformat",
+  "include": "Lösung auf einer zweiten Seite drucken",
+  "print": "Drucken oder als PDF speichern",
+  "hint": "Starte oben links und finde den Ausgang unten rechts.",
+  "generated": "Labyrinth {number} ist fertig."
+}

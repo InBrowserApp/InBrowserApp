@@ -537,6 +537,7 @@
     "@tool/markdown-to-word-converter": "workspace:*",
     "@tool/markdown-toc-generator": "workspace:*",
     "@tool/matrix-calculator": "workspace:*",
+    "@tool/maze-generator": "workspace:*",
     "@tool/mbox-to-eml-converter": "workspace:*",
     "@tool/mbox-viewer": "workspace:*",
     "@tool/mbtiles-to-pmtiles-converter": "workspace:*",

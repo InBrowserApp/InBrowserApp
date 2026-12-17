@@ -1,0 +1,14 @@
+{
+  "size": "Izgara boyutu",
+  "small": "Küçük",
+  "medium": "Orta",
+  "large": "Büyük",
+  "newMaze": "Yeni labirent",
+  "puzzle": "Labirent",
+  "solution": "Çözüm",
+  "paper": "Kâğıt boyutu",
+  "include": "Çözümü ikinci sayfaya yazdır",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "hint": "Sol üst köşeden başlayıp sağ alt köşedeki çıkışı bulun.",
+  "generated": "{number} numaralı labirent hazır."
+}

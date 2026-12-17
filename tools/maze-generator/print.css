@@ -1,0 +1,62 @@
+.maze-drawing {
+  width: 100%;
+  max-height: 32rem;
+}
+.maze-guide {
+  color: #1758bc;
+}
+@media screen {
+  .dark .maze-guide {
+    color: #75caff;
+  }
+}
+.maze-print {
+  display: none;
+}
+@media print {
+  @page maze-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page maze-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .maze-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .maze-print) > :not(.maze-print) {
+    display: none !important;
+  }
+  .maze-print {
+    display: block;
+    page: maze-a4;
+    color: #111;
+    background: white;
+  }
+  .maze-print[data-size="Letter"] {
+    page: maze-letter;
+  }
+  .maze-print section {
+    text-align: center;
+    break-inside: avoid;
+  }
+  .maze-print section + section {
+    break-before: page;
+  }
+  .maze-print h2 {
+    font-size: 16pt;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 3mm;
+  }
+  .maze-print .maze-drawing {
+    height: 232mm;
+    max-height: none;
+  }
+  .maze-print .maze-guide {
+    color: #555;
+  }
+}

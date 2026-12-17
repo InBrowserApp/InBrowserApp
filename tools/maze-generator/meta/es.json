@@ -1,0 +1,4 @@
+{
+  "name": "Generador de laberintos",
+  "description": "Crea un laberinto aleatorio con una única solución. Elige el tamaño de la cuadrícula, comprueba el recorrido e imprime la ficha en A4 o Carta con o sin solución."
+}

@@ -1,0 +1,14 @@
+{
+  "size": "격자 크기",
+  "small": "작게",
+  "medium": "보통",
+  "large": "크게",
+  "newMaze": "새 미로 만들기",
+  "puzzle": "미로",
+  "solution": "정답",
+  "paper": "용지 크기",
+  "include": "두 번째 페이지에 정답 인쇄",
+  "print": "인쇄 또는 PDF 저장",
+  "hint": "왼쪽 위에서 출발해 오른쪽 아래의 출구를 찾으세요.",
+  "generated": "{number}번째 미로가 준비되었습니다."
+}

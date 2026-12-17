@@ -2653,6 +2653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "matrix-calculator",
   },
   {
+    category: "games",
+    name: "Penjana Pagar Sesat",
+    slug: "maze-generator",
+  },
+  {
     category: "document",
     name: "Penukar MBOX ke EML",
     slug: "mbox-to-eml-converter",

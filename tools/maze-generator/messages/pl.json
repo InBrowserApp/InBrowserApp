@@ -1,0 +1,14 @@
+{
+  "size": "Rozmiar siatki",
+  "small": "Mały",
+  "medium": "Średni",
+  "large": "Duży",
+  "newMaze": "Nowy labirynt",
+  "puzzle": "Labirynt",
+  "solution": "Rozwiązanie",
+  "paper": "Format papieru",
+  "include": "Drukuj rozwiązanie na drugiej stronie",
+  "print": "Drukuj lub zapisz jako PDF",
+  "hint": "Zacznij w lewym górnym rogu i znajdź wyjście w prawym dolnym rogu.",
+  "generated": "Labirynt nr {number} jest gotowy."
+}

@@ -656,6 +656,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/markdown-to-word-converter/page"),
   "markdown-toc-generator": () => import("@tool/markdown-toc-generator/page"),
   "matrix-calculator": () => import("@tool/matrix-calculator/page"),
+  "maze-generator": () => import("@tool/maze-generator/page"),
   "mbox-to-eml-converter": () => import("@tool/mbox-to-eml-converter/page"),
   "mbox-viewer": () => import("@tool/mbox-viewer/page"),
   "mbtiles-to-pmtiles-converter": () =>

@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de labyrinthes",
+  "description": "Créez un labyrinthe aléatoire à solution unique. Choisissez la taille de la grille, affichez le chemin et imprimez la fiche au format A4 ou US Letter avec ou sans corrigé."
+}

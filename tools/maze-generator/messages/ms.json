@@ -1,0 +1,14 @@
+{
+  "size": "Saiz grid",
+  "small": "Kecil",
+  "medium": "Sederhana",
+  "large": "Besar",
+  "newMaze": "Pagar sesat baharu",
+  "puzzle": "Pagar sesat",
+  "solution": "Penyelesaian",
+  "paper": "Saiz kertas",
+  "include": "Cetak penyelesaian pada halaman kedua",
+  "print": "Cetak atau simpan PDF",
+  "hint": "Mula di kiri atas dan cari jalan keluar di kanan bawah.",
+  "generated": "Pagar sesat nombor {number} sudah siap."
+}

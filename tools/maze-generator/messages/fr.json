@@ -1,0 +1,14 @@
+{
+  "size": "Taille de la grille",
+  "small": "Petite",
+  "medium": "Moyenne",
+  "large": "Grande",
+  "newMaze": "Nouveau labyrinthe",
+  "puzzle": "Labyrinthe",
+  "solution": "Solution",
+  "paper": "Format du papier",
+  "include": "Imprimer la solution sur une deuxième page",
+  "print": "Imprimer ou enregistrer en PDF",
+  "hint": "Partez d’en haut à gauche et trouvez la sortie en bas à droite.",
+  "generated": "Le labyrinthe n° {number} est prêt."
+}

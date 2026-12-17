@@ -1,0 +1,14 @@
+{
+  "size": "Tamanho da grade",
+  "small": "Pequena",
+  "medium": "Média",
+  "large": "Grande",
+  "newMaze": "Novo labirinto",
+  "puzzle": "Labirinto",
+  "solution": "Solução",
+  "paper": "Tamanho do papel",
+  "include": "Imprimir a solução em uma segunda página",
+  "print": "Imprimir ou salvar em PDF",
+  "hint": "Comece no canto superior esquerdo e encontre a saída no canto inferior direito.",
+  "generated": "Labirinto {number} pronto."
+}

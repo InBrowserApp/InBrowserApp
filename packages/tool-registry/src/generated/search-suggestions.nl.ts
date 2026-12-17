@@ -2653,6 +2653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "matrix-calculator",
   },
   {
+    category: "games",
+    name: "Doolhof maken",
+    slug: "maze-generator",
+  },
+  {
     category: "document",
     name: "MBOX naar EML-converter",
     slug: "mbox-to-eml-converter",

@@ -1,0 +1,14 @@
+{
+  "size": "Rutnätets storlek",
+  "small": "Liten",
+  "medium": "Mellanstor",
+  "large": "Stor",
+  "newMaze": "Ny labyrint",
+  "puzzle": "Labyrint",
+  "solution": "Facit",
+  "paper": "Pappersformat",
+  "include": "Skriv ut facit på en andra sida",
+  "print": "Skriv ut eller spara som PDF",
+  "hint": "Börja längst upp till vänster och hitta utgången längst ned till höger.",
+  "generated": "Labyrint {number} är klar."
+}

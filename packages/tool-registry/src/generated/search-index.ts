@@ -68421,6 +68421,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "maze-generator",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "route",
+    tags: [
+      "maze generator",
+      "maze maker",
+      "printable mazes",
+      "random maze",
+      "maze worksheet",
+      "labyrinth",
+      "maze with solution",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد المتاهات",
+        description:
+          "أنشئ متاهة عشوائية لها حل واحد. اختر حجم الشبكة وعاين المسار واطبع ورقة عمل بمقاس A4 أو US Letter مع صفحة للحل إذا أردت.",
+      },
+      de: {
+        name: "Labyrinth-Generator",
+        description:
+          "Erstelle ein zufälliges Labyrinth mit nur einer Lösung. Wähle die Größe, prüfe den Weg und drucke es auf A4 oder US Letter mit oder ohne Lösungsblatt.",
+      },
+      en: {
+        name: "Maze Generator",
+        description:
+          "Generate a random maze with one solution. Choose a grid size, preview the path and print an A4 or US Letter worksheet with an optional answer key.",
+      },
+      es: {
+        name: "Generador de laberintos",
+        description:
+          "Crea un laberinto aleatorio con una única solución. Elige el tamaño de la cuadrícula, comprueba el recorrido e imprime la ficha en A4 o Carta con o sin solución.",
+      },
+      fr: {
+        name: "Générateur de labyrinthes",
+        description:
+          "Créez un labyrinthe aléatoire à solution unique. Choisissez la taille de la grille, affichez le chemin et imprimez la fiche au format A4 ou US Letter avec ou sans corrigé.",
+      },
+      he: {
+        name: "מחולל מבוכים",
+        description:
+          "צרו מבוך אקראי עם פתרון אחד. בחרו את גודל הרשת, בדקו את המסלול והדפיסו דף עבודה בגודל A4 או US Letter עם אפשרות לצרף דף פתרון.",
+      },
+      hi: {
+        name: "भूलभुलैया जनरेटर",
+        description:
+          "हर बार एक नए नक्शे वाली भूलभुलैया बनाएँ जिसका सिर्फ़ एक हल हो। ग्रिड का आकार चुनें, सही रास्ता देखें और चाहें तो हल के साथ A4 या US Letter पर वर्कशीट प्रिंट करें।",
+      },
+      id: {
+        name: "Generator Labirin",
+        description:
+          "Buat labirin acak dengan satu solusi. Pilih ukuran kisi, lihat jalur yang benar, lalu cetak lembar kerja ukuran A4 atau US Letter dengan atau tanpa kunci jawaban.",
+      },
+      it: {
+        name: "Generatore di labirinti",
+        description:
+          "Crea un labirinto casuale con un’unica soluzione. Scegli le dimensioni della griglia, verifica il percorso e stampa la scheda in formato A4 o US Letter con o senza soluzione.",
+      },
+      ja: {
+        name: "迷路作成ツール",
+        description:
+          "正解の道が1本だけの迷路をランダムに作成。マス数を選んでルートを確認し、A4 または US Letter で印刷できます。解答を別のページに付けることもできます。",
+      },
+      ko: {
+        name: "미로 만들기",
+        description:
+          "정답 경로가 하나뿐인 미로를 무작위로 만드세요. 격자 크기를 선택하고 경로를 미리 본 뒤 A4 또는 US Letter 용지에 활동지를 인쇄할 수 있습니다. 정답지도 함께 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pagar Sesat",
+        description:
+          "Jana teka-teki pagar sesat secara rawak dengan satu penyelesaian. Pilih saiz grid, lihat laluan dan cetak lembaran kerja A4 atau US Letter dengan atau tanpa jawapan.",
+      },
+      nl: {
+        name: "Doolhof maken",
+        description:
+          "Maak een willekeurig doolhof met één oplossing. Kies de grootte, bekijk de route en druk de puzzel af op A4 of US Letter, met of zonder oplossing.",
+      },
+      no: {
+        name: "Lag en labyrint",
+        description:
+          "Lag en tilfeldig labyrint med én løsning. Velg størrelse, se veien ut og skriv ut et oppgaveark i A4- eller US Letter-format med eller uten fasit.",
+      },
+      pl: {
+        name: "Generator labiryntów",
+        description:
+          "Wygeneruj losowy labirynt z jednym rozwiązaniem. Wybierz rozmiar, sprawdź trasę i wydrukuj zadanie na A4 lub US Letter z rozwiązaniem lub bez niego.",
+      },
+      pt: {
+        name: "Gerador de labirintos",
+        description:
+          "Crie um labirinto aleatório com uma única solução. Escolha o tamanho da grade, confira o caminho e imprima a atividade em A4 ou Carta com ou sem gabarito.",
+      },
+      ru: {
+        name: "Генератор лабиринтов",
+        description:
+          "Создайте случайный лабиринт с одним решением. Выберите размер, проверьте путь и распечатайте задание на A4 или US Letter с ответом или без него.",
+      },
+      sv: {
+        name: "Labyrintgenerator",
+        description:
+          "Skapa en slumpmässig labyrint med en enda lösning. Välj storlek, se vägen ut och skriv ut ett arbetsblad i A4 eller US Letter med eller utan facit.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเขาวงกต",
+        description:
+          "สุ่มสร้างเขาวงกตที่มีเส้นทางไปถึงทางออกเพียงเส้นเดียว เลือกขนาดตาราง ดูเส้นทางเฉลย แล้วพิมพ์ใบงานลงกระดาษ A4 หรือ US Letter พร้อมหน้าเฉลยได้ตามต้องการ",
+      },
+      tr: {
+        name: "Labirent Oluşturucu",
+        description:
+          "Tek çözümü olan rastgele bir labirent oluşturun. Izgara boyutunu seçin, yolu kontrol edin ve çalışma kâğıdını A4 veya US Letter boyutunda dilerseniz cevap anahtarıyla yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo mê cung",
+        description:
+          "Tạo mê cung ngẫu nhiên chỉ có một lời giải. Chọn kích thước lưới, xem trước đường đi và in phiếu bài tập trên giấy A4 hoặc US Letter, kèm trang đáp án nếu muốn.",
+      },
+      "zh-CN": {
+        name: "迷宫生成器",
+        description:
+          "随机生成只有一条正确路线的迷宫。选择网格大小，预览解题路线，用 A4 或 US Letter 纸打印迷宫练习纸，还可另附答案页。",
+      },
+      "zh-TW": {
+        name: "迷宮產生器",
+        description:
+          "隨機產生只有一條正確路線的迷宮。選擇網格大小、預覽解答路線，並用 A4 或 US Letter 紙張列印迷宮學習單，還能加印解答頁。",
+      },
+    },
+  },
+  {
     slug: "mbox-to-eml-converter",
     category: "document",
     icon: "split",
