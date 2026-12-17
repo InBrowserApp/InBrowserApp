@@ -1,0 +1,19 @@
+{
+  "solve": "Calculer",
+  "wavelength": "Longueur d’onde",
+  "frequency": "Fréquence",
+  "speed": "Célérité de l’onde",
+  "period": "Période",
+  "medium": "Vitesse prédéfinie",
+  "light": "Lumière dans le vide",
+  "sound": "Son dans l’air à 20 °C",
+  "custom": "Vitesse personnalisée",
+  "unit": "Unité du champ « {field} »",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "empty": "Saisissez les deux valeurs connues pour afficher le résultat.",
+  "invalid": "Saisissez un nombre décimal strictement positif sans séparateur de milliers (20 caractères maximum).",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

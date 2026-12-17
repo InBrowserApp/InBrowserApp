@@ -1,0 +1,19 @@
+{
+  "solve": "Đại lượng cần tính",
+  "wavelength": "Bước sóng",
+  "frequency": "Tần số",
+  "speed": "Tốc độ truyền sóng",
+  "period": "Chu kỳ",
+  "medium": "Tốc độ có sẵn",
+  "light": "Ánh sáng trong chân không",
+  "sound": "Âm thanh trong không khí ở 20 °C",
+  "custom": "Tự nhập tốc độ",
+  "unit": "Đơn vị của {field}",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "empty": "Nhập cả hai giá trị đã biết để xem kết quả.",
+  "invalid": "Nhập số thập phân dương, tối đa 20 ký tự và không dùng dấu phân cách hàng nghìn.",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

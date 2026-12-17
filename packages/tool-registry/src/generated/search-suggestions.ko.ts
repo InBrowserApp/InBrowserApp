@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "warc-viewer",
   },
   {
+    category: "science",
+    name: "파장 계산기",
+    slug: "wavelength-calculator",
+  },
+  {
     category: "document",
     name: "WebArchive에서 HTML로 변환",
     slug: "webarchive-to-html-converter",

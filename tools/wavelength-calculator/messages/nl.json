@@ -1,0 +1,19 @@
+{
+  "solve": "Berekenen",
+  "wavelength": "Golflengte",
+  "frequency": "Frequentie",
+  "speed": "Golfsnelheid",
+  "period": "Periode",
+  "medium": "Golfsnelheid kiezen",
+  "light": "Licht in vacuüm",
+  "sound": "Geluid in lucht bij 20 °C",
+  "custom": "Eigen snelheid",
+  "unit": "Eenheid voor {field}",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "empty": "Vul beide bekende waarden in om het resultaat te zien.",
+  "invalid": "Voer een positief decimaal getal in zonder scheidingstekens voor duizendtallen (maximaal 20 tekens).",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

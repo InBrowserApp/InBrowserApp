@@ -1,0 +1,19 @@
+{
+  "solve": "Kuantiti yang hendak dikira",
+  "wavelength": "Panjang gelombang",
+  "frequency": "Frekuensi",
+  "speed": "Laju gelombang",
+  "period": "Tempoh",
+  "medium": "Pilihan laju gelombang",
+  "light": "Cahaya dalam vakum",
+  "sound": "Bunyi di udara pada 20 °C",
+  "custom": "Laju tersuai",
+  "unit": "Unit bagi {field}",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "empty": "Masukkan kedua-dua nilai yang diketahui untuk melihat hasilnya.",
+  "invalid": "Masukkan nombor perpuluhan positif tanpa pemisah ribu, maksimum 20 aksara.",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

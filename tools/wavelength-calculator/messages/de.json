@@ -1,0 +1,19 @@
+{
+  "solve": "Berechnen",
+  "wavelength": "Wellenlänge",
+  "frequency": "Frequenz",
+  "speed": "Wellengeschwindigkeit",
+  "period": "Periodendauer",
+  "medium": "Geschwindigkeit auswählen",
+  "light": "Licht im Vakuum",
+  "sound": "Schall in Luft bei 20 °C",
+  "custom": "Eigene Geschwindigkeit",
+  "unit": "Einheit für {field}",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "empty": "Gib beide bekannten Werte ein, um das Ergebnis zu sehen.",
+  "invalid": "Gib eine positive Dezimalzahl ohne Tausendertrennzeichen ein (maximal 20 Zeichen).",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

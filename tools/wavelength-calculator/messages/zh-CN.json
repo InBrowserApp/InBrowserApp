@@ -1,0 +1,19 @@
+{
+  "solve": "计算目标",
+  "wavelength": "波长",
+  "frequency": "频率",
+  "speed": "波速",
+  "period": "周期",
+  "medium": "波速预设",
+  "light": "真空中的光速",
+  "sound": "20 °C 空气中的声速",
+  "custom": "自定义波速",
+  "unit": "{field}单位",
+  "clear": "清空",
+  "example": "载入示例",
+  "empty": "输入两个已知量即可查看结果。",
+  "invalid": "请输入大于零的十进制数，不要使用千位分隔符，最多 20 个字符。",
+  "copy": "复制计算内容",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

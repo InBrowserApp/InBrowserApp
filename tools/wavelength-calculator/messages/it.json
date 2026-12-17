@@ -1,0 +1,19 @@
+{
+  "solve": "Calcola",
+  "wavelength": "Lunghezza d’onda",
+  "frequency": "Frequenza",
+  "speed": "Velocità di propagazione",
+  "period": "Periodo",
+  "medium": "Velocità predefinita",
+  "light": "Luce nel vuoto",
+  "sound": "Suono nell’aria a 20 °C",
+  "custom": "Velocità personalizzata",
+  "unit": "Unità per {field}",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "empty": "Inserisci i due valori noti per vedere il risultato.",
+  "invalid": "Inserisci un numero decimale positivo senza separatori delle migliaia (massimo 20 caratteri).",
+  "copy": "Copia calcolo",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}

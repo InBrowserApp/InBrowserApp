@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de longitud de onda",
+  "description": "Calcula la longitud de onda, la frecuencia o la velocidad de propagación y consulta el período. Usa la velocidad de la luz, la del sonido en el aire o un valor propio."
+}

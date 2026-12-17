@@ -1,0 +1,19 @@
+{
+  "solve": "Calculate",
+  "wavelength": "Wavelength",
+  "frequency": "Frequency",
+  "speed": "Wave speed",
+  "period": "Period",
+  "medium": "Wave speed preset",
+  "light": "Light in a vacuum",
+  "sound": "Sound in air at 20 °C",
+  "custom": "Custom speed",
+  "unit": "Unit for {field}",
+  "clear": "Clear",
+  "example": "Load example",
+  "empty": "Enter both known values to see the result.",
+  "invalid": "Enter a positive decimal number without thousands separators (up to 20 characters).",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

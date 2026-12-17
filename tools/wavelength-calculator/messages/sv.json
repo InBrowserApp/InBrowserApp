@@ -1,0 +1,19 @@
+{
+  "solve": "Beräkna",
+  "wavelength": "Våglängd",
+  "frequency": "Frekvens",
+  "speed": "Våghastighet",
+  "period": "Periodtid",
+  "medium": "Välj våghastighet",
+  "light": "Ljus i vakuum",
+  "sound": "Ljud i luft vid 20 °C",
+  "custom": "Egen hastighet",
+  "unit": "Enhet för {field}",
+  "clear": "Rensa",
+  "example": "Läs in exempel",
+  "empty": "Ange båda de kända värdena för att se resultatet.",
+  "invalid": "Ange ett positivt decimaltal utan tusentalsavgränsare (högst 20 tecken).",
+  "copy": "Kopiera beräkningen",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

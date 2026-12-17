@@ -86482,6 +86482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wavelength-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "de",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "en",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "es",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "he",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "id",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "it",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "no",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "th",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wavelength-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "webarchive-to-html-converter",
     language: "ar",
   },

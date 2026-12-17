@@ -1,0 +1,19 @@
+{
+  "solve": "Besaran yang dihitung",
+  "wavelength": "Panjang gelombang",
+  "frequency": "Frekuensi",
+  "speed": "Cepat rambat gelombang",
+  "period": "Periode",
+  "medium": "Pilihan cepat rambat",
+  "light": "Cahaya di ruang hampa",
+  "sound": "Bunyi di udara pada 20 °C",
+  "custom": "Masukkan sendiri",
+  "unit": "Satuan untuk {field}",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua nilai yang diketahui untuk melihat hasilnya.",
+  "invalid": "Masukkan bilangan desimal positif tanpa pemisah ribuan, maksimal 20 karakter.",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

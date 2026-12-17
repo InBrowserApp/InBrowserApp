@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "warc-viewer",
   },
   {
+    category: "science",
+    name: "Golflengte berekenen",
+    slug: "wavelength-calculator",
+  },
+  {
     category: "document",
     name: "WebArchive naar HTML converteren",
     slug: "webarchive-to-html-converter",
