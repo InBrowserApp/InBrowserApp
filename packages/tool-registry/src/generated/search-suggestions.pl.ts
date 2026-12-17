@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Dodawanie adnotacji do obrazów",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Usuwanie tła ze zdjęć",
     slug: "image-background-remover",
   },

@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지에 주석 달기",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "이미지 배경 제거",
     slug: "image-background-remover",
   },

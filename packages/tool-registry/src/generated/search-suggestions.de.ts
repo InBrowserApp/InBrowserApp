@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Bilder beschriften und markieren",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Bildhintergrund entfernen",
     slug: "image-background-remover",
   },

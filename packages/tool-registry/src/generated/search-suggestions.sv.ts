@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Rita och skriv på bilder",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Ta bort bakgrund från bild",
     slug: "image-background-remover",
   },

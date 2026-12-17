@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Разметка изображений",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "Удаление фона с изображения",
     slug: "image-background-remover",
   },

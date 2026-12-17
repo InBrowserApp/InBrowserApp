@@ -398,6 +398,7 @@
     "@tool/ifc-viewer": "workspace:*",
     "@tool/iges-to-step-converter": "workspace:*",
     "@tool/iges-viewer": "workspace:*",
+    "@tool/image-annotator": "workspace:*",
     "@tool/image-background-remover": "workspace:*",
     "@tool/image-brightness-contrast": "workspace:*",
     "@tool/image-combiner": "workspace:*",

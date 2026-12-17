@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "إضافة شروحات إلى الصور",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "إزالة خلفية الصورة",
     slug: "image-background-remover",
   },

@@ -1959,6 +1959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像に注釈を追加",
+    slug: "image-annotator",
+  },
+  {
+    category: "image",
     name: "画像の背景を削除",
     slug: "image-background-remover",
   },
