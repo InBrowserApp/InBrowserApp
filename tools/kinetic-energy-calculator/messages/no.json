@@ -1,0 +1,17 @@
+{
+  "solve": "Beregn",
+  "energy": "Kinetisk energi",
+  "mass": "Masse",
+  "speed": "Fart",
+  "momentum": "Størrelsen på bevegelsesmengden",
+  "unit": "Enhet for {field}",
+  "clear": "Tøm",
+  "example": "Hent eksempel",
+  "empty": "Oppgi begge de kjente verdiene.",
+  "invalid": "Bruk tall fra og med 0 uten tusenskilletegn (maks 20 tegn). Massen må være større enn 0.",
+  "positive": "For å finne massen må både energien og farten være større enn 0.",
+  "limit": "Kalkulatoren bruker klassisk mekanikk og gjelder bare for fart under 10 % av lysfarten.",
+  "copy": "Kopier beregningen",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

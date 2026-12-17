@@ -1,0 +1,17 @@
+{
+  "solve": "Kuantiti yang hendak dikira",
+  "energy": "Tenaga kinetik",
+  "mass": "Jisim",
+  "speed": "Kelajuan",
+  "momentum": "Magnitud momentum",
+  "unit": "Unit bagi {field}",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "empty": "Masukkan kedua-dua nilai yang diketahui.",
+  "invalid": "Masukkan nombor perpuluhan bukan negatif tanpa pemisah ribu, maksimum 20 aksara bagi setiap nombor. Jisim mesti positif.",
+  "positive": "Untuk mencari jisim, tenaga dan kelajuan mestilah lebih besar daripada sifar.",
+  "limit": "Kalkulator mekanik klasik ini hanya menerima kelajuan kurang daripada 10% kelajuan cahaya.",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

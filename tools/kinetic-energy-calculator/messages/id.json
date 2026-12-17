@@ -1,0 +1,17 @@
+{
+  "solve": "Besaran yang dihitung",
+  "energy": "Energi kinetik",
+  "mass": "Massa",
+  "speed": "Kelajuan",
+  "momentum": "Besar momentum",
+  "unit": "Satuan untuk {field}",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua nilai yang diketahui.",
+  "invalid": "Masukkan bilangan desimal nonnegatif tanpa pemisah ribuan, maksimal 20 karakter per angka. Massa harus positif.",
+  "positive": "Untuk mencari massa, energi dan kelajuan harus lebih besar dari nol.",
+  "limit": "Kalkulator mekanika klasik ini hanya berlaku untuk kelajuan di bawah 10% kelajuan cahaya.",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

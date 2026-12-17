@@ -1,0 +1,17 @@
+{
+  "solve": "Calculate",
+  "energy": "Kinetic energy",
+  "mass": "Mass",
+  "speed": "Speed",
+  "momentum": "Momentum magnitude",
+  "unit": "Unit for {field}",
+  "clear": "Clear",
+  "example": "Load example",
+  "empty": "Enter both known values.",
+  "invalid": "Use nonnegative decimals without thousands separators (up to 20 characters). Mass must be positive.",
+  "positive": "To find mass, enter both energy and speed greater than zero.",
+  "limit": "This classical calculator only covers speeds below 10% of the speed of light.",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

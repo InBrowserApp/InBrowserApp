@@ -488,6 +488,7 @@
     "@tool/keccak-hash-text-or-file": "workspace:*",
     "@tool/keyboard-tester": "workspace:*",
     "@tool/kicad-viewer": "workspace:*",
+    "@tool/kinetic-energy-calculator": "workspace:*",
     "@tool/kml-geojson-converter": "workspace:*",
     "@tool/kml-kmz-converter": "workspace:*",
     "@tool/kml-viewer": "workspace:*",

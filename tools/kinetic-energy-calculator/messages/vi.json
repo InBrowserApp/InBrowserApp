@@ -1,0 +1,17 @@
+{
+  "solve": "Đại lượng cần tính",
+  "energy": "Động năng",
+  "mass": "Khối lượng",
+  "speed": "Tốc độ",
+  "momentum": "Độ lớn động lượng",
+  "unit": "Đơn vị của {field}",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "empty": "Nhập cả hai giá trị đã biết.",
+  "invalid": "Nhập số thập phân không âm, tối đa 20 ký tự và không dùng dấu phân cách hàng nghìn. Khối lượng phải lớn hơn 0.",
+  "positive": "Để tính khối lượng, hãy nhập động năng và tốc độ đều lớn hơn 0.",
+  "limit": "Công cụ dùng công thức cơ học cổ điển nên chỉ áp dụng cho tốc độ dưới 10% tốc độ ánh sáng.",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
