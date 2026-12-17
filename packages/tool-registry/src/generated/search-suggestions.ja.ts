@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "計算プリント作成",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "行列計算機",
     slug: "matrix-calculator",
   },

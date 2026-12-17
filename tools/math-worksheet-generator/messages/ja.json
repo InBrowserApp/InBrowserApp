@@ -1,0 +1,22 @@
+{
+  "operations": "計算の種類",
+  "add": "足し算",
+  "subtract": "引き算",
+  "multiply": "掛け算",
+  "divide": "割り算",
+  "limit": "足し算・引き算の上限",
+  "factor": "掛け算の上限",
+  "count": "問題数",
+  "paper": "用紙サイズ",
+  "letter": "US Letter",
+  "include": "2ページ目に解答を印刷",
+  "shuffle": "問題を作り直す",
+  "changed": "新しい問題を作成しました。",
+  "print": "印刷・PDF保存",
+  "sheet": "問題",
+  "key": "解答",
+  "title": "計算練習",
+  "name": "名前",
+  "date": "日付",
+  "empty": "問題を作るには計算の種類を1つ以上選んでください。"
+}

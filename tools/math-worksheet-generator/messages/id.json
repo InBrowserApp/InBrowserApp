@@ -1,0 +1,22 @@
+{
+  "operations": "Operasi",
+  "add": "Penjumlahan",
+  "subtract": "Pengurangan",
+  "multiply": "Perkalian",
+  "divide": "Pembagian",
+  "limit": "Penjumlahan dan pengurangan sampai",
+  "factor": "Tabel perkalian sampai",
+  "count": "Soal",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "include": "Cetak kunci jawaban di halaman kedua",
+  "shuffle": "Soal baru",
+  "changed": "Soal baru telah dibuat.",
+  "print": "Cetak atau simpan PDF",
+  "sheet": "Lembar kerja",
+  "key": "Kunci jawaban",
+  "title": "Latihan berhitung",
+  "name": "Nama",
+  "date": "Tanggal",
+  "empty": "Pilih setidaknya satu operasi untuk membuat lembar kerja."
+}

@@ -1,0 +1,22 @@
+{
+  "operations": "Regnearter",
+  "add": "Addisjon",
+  "subtract": "Subtraksjon",
+  "multiply": "Multiplikasjon",
+  "divide": "Divisjon",
+  "limit": "Addisjon og subtraksjon opptil",
+  "factor": "Gangetabeller opptil",
+  "count": "Oppgaver",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "include": "Skriv ut fasit på en egen side",
+  "shuffle": "Nye oppgaver",
+  "changed": "Nye oppgaver laget.",
+  "print": "Skriv ut eller lagre som PDF",
+  "sheet": "Arbeidsark",
+  "key": "Fasit",
+  "title": "Regneøving",
+  "name": "Navn",
+  "date": "Dato",
+  "empty": "Velg minst én regneart for å lage et arbeidsark."
+}

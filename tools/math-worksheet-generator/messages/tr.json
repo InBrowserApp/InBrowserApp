@@ -1,0 +1,22 @@
+{
+  "operations": "İşlemler",
+  "add": "Toplama",
+  "subtract": "Çıkarma",
+  "multiply": "Çarpma",
+  "divide": "Bölme",
+  "limit": "Toplama ve çıkarma üst sınırı",
+  "factor": "Çarpım tabloları üst sınırı",
+  "count": "Soru sayısı",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "include": "Cevap anahtarını ikinci sayfaya yazdır",
+  "shuffle": "Yeni sorular",
+  "changed": "Yeni sorular oluşturuldu.",
+  "print": "Yazdır veya PDF kaydet",
+  "sheet": "Çalışma kâğıdı",
+  "key": "Cevap anahtarı",
+  "title": "Aritmetik alıştırmaları",
+  "name": "Ad",
+  "date": "Tarih",
+  "empty": "Çalışma kâğıdı oluşturmak için en az bir işlem seçin."
+}

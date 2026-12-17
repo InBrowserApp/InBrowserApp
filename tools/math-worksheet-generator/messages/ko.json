@@ -1,0 +1,22 @@
+{
+  "operations": "연산",
+  "add": "덧셈",
+  "subtract": "뺄셈",
+  "multiply": "곱셈",
+  "divide": "나눗셈",
+  "limit": "덧셈과 뺄셈 범위",
+  "factor": "곱셈표 범위",
+  "count": "문항 수",
+  "paper": "용지 크기",
+  "letter": "US Letter",
+  "include": "둘째 페이지에 정답 인쇄",
+  "shuffle": "새 문제",
+  "changed": "새 문제가 생성되었습니다.",
+  "print": "인쇄 또는 PDF 저장",
+  "sheet": "문제지",
+  "key": "정답지",
+  "title": "산수 연습",
+  "name": "이름",
+  "date": "날짜",
+  "empty": "문제지를 만들려면 연산을 하나 이상 선택하세요."
+}

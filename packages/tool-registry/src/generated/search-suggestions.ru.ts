@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Генератор заданий по математике",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Калькулятор матриц",
     slug: "matrix-calculator",
   },

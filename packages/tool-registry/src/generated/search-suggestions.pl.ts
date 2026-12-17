@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Generator kart pracy z matematyki",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Kalkulator macierzy",
     slug: "matrix-calculator",
   },

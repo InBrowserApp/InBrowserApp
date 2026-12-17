@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "مولّد أوراق عمل الرياضيات",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "حاسبة المصفوفات",
     slug: "matrix-calculator",
   },

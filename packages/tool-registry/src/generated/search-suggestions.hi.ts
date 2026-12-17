@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "गणित वर्कशीट जनरेटर",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "मैट्रिक्स कैलकुलेटर",
     slug: "matrix-calculator",
   },

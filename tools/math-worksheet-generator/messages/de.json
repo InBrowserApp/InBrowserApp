@@ -1,0 +1,22 @@
+{
+  "operations": "Rechenarten",
+  "add": "Addition",
+  "subtract": "Subtraktion",
+  "multiply": "Multiplikation",
+  "divide": "Division",
+  "limit": "Addition und Subtraktion bis",
+  "factor": "Einmaleins bis",
+  "count": "Aufgaben",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "include": "Lösungsblatt auf zweiter Seite drucken",
+  "shuffle": "Neue Aufgaben",
+  "changed": "Neue Aufgaben erstellt.",
+  "print": "Drucken oder als PDF speichern",
+  "sheet": "Arbeitsblatt",
+  "key": "Lösungsblatt",
+  "title": "Rechenübungen",
+  "name": "Name",
+  "date": "Datum",
+  "empty": "Wähle mindestens eine Rechenart für das Arbeitsblatt."
+}

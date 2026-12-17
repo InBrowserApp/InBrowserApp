@@ -1,0 +1,22 @@
+{
+  "operations": "Operations",
+  "add": "Addition",
+  "subtract": "Subtraction",
+  "multiply": "Multiplication",
+  "divide": "Division",
+  "limit": "Addition and subtraction up to",
+  "factor": "Times tables up to",
+  "count": "Questions",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "include": "Print answer key on a second page",
+  "shuffle": "New questions",
+  "changed": "New questions generated.",
+  "print": "Print or save PDF",
+  "sheet": "Worksheet",
+  "key": "Answer key",
+  "title": "Arithmetic practice",
+  "name": "Name",
+  "date": "Date",
+  "empty": "Select at least one operation to generate a worksheet."
+}

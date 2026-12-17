@@ -1,0 +1,22 @@
+{
+  "operations": "Operazioni",
+  "add": "Addizione",
+  "subtract": "Sottrazione",
+  "multiply": "Moltiplicazione",
+  "divide": "Divisione",
+  "limit": "Addizioni e sottrazioni fino a",
+  "factor": "Tabelline fino a",
+  "count": "Esercizi",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "include": "Stampa le soluzioni su una seconda pagina",
+  "shuffle": "Nuovi esercizi",
+  "changed": "Nuovi esercizi generati.",
+  "print": "Stampa o salva PDF",
+  "sheet": "Scheda di esercizi",
+  "key": "Soluzioni",
+  "title": "Esercizi di aritmetica",
+  "name": "Nome",
+  "date": "Data",
+  "empty": "Seleziona almeno un’operazione per generare una scheda."
+}

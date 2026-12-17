@@ -1,0 +1,22 @@
+{
+  "operations": "Phép tính",
+  "add": "Phép cộng",
+  "subtract": "Phép trừ",
+  "multiply": "Phép nhân",
+  "divide": "Phép chia",
+  "limit": "Giới hạn cộng và trừ",
+  "factor": "Bảng nhân đến",
+  "count": "Số câu",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "include": "In đáp án ở trang thứ hai",
+  "shuffle": "Tạo đề mới",
+  "changed": "Đã tạo đề mới.",
+  "print": "In hoặc lưu PDF",
+  "sheet": "Phiếu bài tập",
+  "key": "Đáp án",
+  "title": "Luyện tính",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "empty": "Chọn ít nhất một phép tính để tạo phiếu bài tập."
+}

@@ -1,0 +1,22 @@
+{
+  "operations": "Operaciones",
+  "add": "Suma",
+  "subtract": "Resta",
+  "multiply": "Multiplicación",
+  "divide": "División",
+  "limit": "Sumas y restas hasta",
+  "factor": "Tablas de multiplicar hasta",
+  "count": "Ejercicios",
+  "paper": "Tamaño del papel",
+  "letter": "Carta estadounidense",
+  "include": "Imprimir soluciones en una segunda página",
+  "shuffle": "Nuevos ejercicios",
+  "changed": "Se han generado nuevos ejercicios.",
+  "print": "Imprimir o guardar PDF",
+  "sheet": "Ficha de ejercicios",
+  "key": "Soluciones",
+  "title": "Práctica de aritmética",
+  "name": "Nombre",
+  "date": "Fecha",
+  "empty": "Selecciona al menos una operación para generar una ficha."
+}
