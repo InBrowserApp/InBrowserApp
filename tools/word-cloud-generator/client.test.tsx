@@ -113,3 +113,24 @@ test("omits words that cannot fit and retries failed exports", async () => {
     expect(downloadBlob).toHaveBeenCalledWith(blob, "word-cloud.png")
   )
 })
+
+test("unrenderable terms do not consume slots or shrink the remaining cloud", () => {
+  const ink = setup()
+  change(m.maximum, "10")
+  const long = Array.from({ length: 10 }, (_, i) => "x".repeat(121) + i).join(
+    " "
+  )
+  const short = "sun sun sun moon moon stars"
+  change(m.text, short)
+  const expected = ink.mock.calls.slice(-3)
+  change(m.text, (long + " ").repeat(30) + short)
+  expect(screen.getByRole("status").textContent).toBe(
+    "Showing 3 of 13 distinct words"
+  )
+  expect(ink.mock.calls.slice(-3)).toEqual(expected)
+  change(m.maximum, "60")
+  change(m.text, Array.from({ length: 60 }, (_, i) => "sun" + i).join(" "))
+  expect(screen.getByRole("status").textContent).toBe(
+    "Showing 60 of 60 distinct words"
+  )
+})

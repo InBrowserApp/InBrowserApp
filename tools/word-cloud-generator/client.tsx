@@ -11,7 +11,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { BookOpen, Download, Eraser } from "@workspace/ui/icons"
 import { canvasBlob } from "@workspace/raster-image/browser-canvas"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { analyze, type Term } from "./core/words"
+import { analyze, textLimit, ignoreLimit, type Term } from "./core/words"
 import { draw, palettes, type Palette } from "./render"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -35,13 +35,13 @@ export default function WordCloudGenerator({
   const canvas = useRef<HTMLCanvasElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
   const terms = useMemo(() => analyze(text, ignore, lang), [text, ignore, lang])
-  const empty = !text.trim()
+  const textInvalid = text.length > textLimit
+  const ignoreInvalid = ignore.length > ignoreLimit
+  const empty = !textInvalid && !text.trim()
   useEffect(() => setReady(true), [])
   useLayoutEffect(() => {
     setShown(
-      terms?.length
-        ? draw(canvas.current!, terms.slice(0, maximum), palette)
-        : []
+      terms?.length ? draw(canvas.current!, terms, maximum, palette) : []
     )
     setStatus(null)
   }, [terms, maximum, palette])
@@ -87,8 +87,8 @@ export default function WordCloudGenerator({
           dir="auto"
           id={id}
           value={text}
-          aria-invalid={text.length > 50000}
-          aria-describedby={text.length > 50000 ? id + "-error" : undefined}
+          aria-invalid={textInvalid}
+          aria-describedby={textInvalid ? id + "-error" : undefined}
           onChange={(e) => setText(e.target.value)}
         />
         <label className="grid gap-1.5 text-sm font-medium">
@@ -97,8 +97,8 @@ export default function WordCloudGenerator({
             className="field-sizing-fixed h-24 font-normal"
             dir="auto"
             value={ignore}
-            aria-invalid={ignore.length > 2000}
-            aria-describedby={ignore.length > 2000 ? id + "-error" : undefined}
+            aria-invalid={ignoreInvalid}
+            aria-describedby={ignoreInvalid ? id + "-error" : undefined}
             onChange={(e) => setIgnore(e.target.value)}
           />
         </label>

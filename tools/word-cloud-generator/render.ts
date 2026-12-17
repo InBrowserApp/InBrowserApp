@@ -8,13 +8,17 @@ export type Palette = keyof typeof palettes
 const width = 1600,
   height = 1000
 type Box = { x: number; y: number; w: number; h: number }
+// Follow an elliptical spiral out from the most frequent word.
+const spiral = Array.from({ length: 4800 }, (_, i) => {
+  const angle = Math.sqrt(i) * 0.6
+  const radius = angle * 16
+  return {
+    x: width / 2 + Math.cos(angle) * radius * 1.6,
+    y: height / 2 + Math.sin(angle) * radius,
+  }
+})
 function position(w: number, h: number, placed: Box[]) {
-  // Follow an elliptical spiral out from the most frequent word.
-  for (let i = 0; i < 4800; i++) {
-    const angle = Math.sqrt(i) * 0.6
-    const radius = angle * 16
-    const x = width / 2 + Math.cos(angle) * radius * 1.6
-    const y = height / 2 + Math.sin(angle) * radius
+  for (const { x, y } of spiral) {
     if (x < w + 20 || x > width - w - 20 || y < h + 20 || y > height - h - 20)
       continue
     if (
@@ -31,46 +35,54 @@ function position(w: number, h: number, placed: Box[]) {
 export function draw(
   canvas: HTMLCanvasElement,
   terms: Term[],
+  maximum: number,
   palette: Palette
 ) {
   const ctx = canvas.getContext("2d")
   if (!ctx) return null
-  ctx.fillStyle = "white"
-  ctx.fillRect(0, 0, width, height)
   ctx.textAlign = "center"
   ctx.textBaseline = "alphabetic"
   const colors = palettes[palette]
-  const shown: Term[] = []
-  const boxes: Box[] = []
   const font = (px: number) => "bold " + px + "px sans-serif"
   ctx.font = font(100)
-  const sized = terms
-    .filter((t) => t.word.length <= 120)
-    .map((t) => {
-      const weight = (t.count / terms[0]!.count) ** 0.65
-      const ratio = ctx.measureText(t.word).width / 100
-      return { term: t, weight, ratio }
-    })
-  // Scale the whole cloud to its estimated ink area before fitting long labels.
+  const sized: { term: Term; weight: number; ratio: number }[] = []
+  for (const term of terms) {
+    if (term.word.length > 120) continue
+    const ratio = ctx.measureText(term.word).width / 100
+    if (ratio * 20 > 1450) continue
+    const weight = (term.count / (sized[0]?.term.count ?? term.count)) ** 0.65
+    sized.push({ term, weight, ratio })
+    if (sized.length === maximum) break
+  }
   const area = sized.reduce((sum, t) => sum + t.ratio * t.weight * t.weight, 0)
-  const scale = Math.min(245, Math.sqrt((width * height * 0.67) / area))
-  for (const { term, weight, ratio } of sized) {
-    const px = Math.floor(Math.min(1450 / ratio, Math.max(30, scale * weight)))
-    if (px < 20) continue
-    ctx.font = font(px)
-    const m = ctx.measureText(term.word)
-    const w = (m.actualBoundingBoxLeft + m.actualBoundingBoxRight) / 2
-    const h = (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 2
-    const box = position(w + 10, h + 10, boxes)
-    if (!box) continue
-    ctx.fillStyle = colors[shown.length % colors.length]!
-    ctx.fillText(
-      term.word,
-      box.x + m.actualBoundingBoxLeft - w,
-      box.y + m.actualBoundingBoxAscent - h
-    )
-    boxes.push(box)
-    shown.push(term)
+  // Leave more whitespace on a second pass if similarly sized words crowd each other.
+  const shown: Term[] = []
+  for (const coverage of [0.67, 0.3]) {
+    const boxes: Box[] = []
+    shown.length = 0
+    ctx.fillStyle = "white"
+    ctx.fillRect(0, 0, width, height)
+    const scale = Math.min(245, Math.sqrt((width * height * coverage) / area))
+    for (const { term, weight, ratio } of sized) {
+      const px = Math.floor(
+        Math.min(1450 / ratio, Math.max(30, scale * weight))
+      )
+      ctx.font = font(px)
+      const m = ctx.measureText(term.word)
+      const w = (m.actualBoundingBoxLeft + m.actualBoundingBoxRight) / 2
+      const h = (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 2
+      const box = position(w + 10, h + 10, boxes)
+      if (!box) continue
+      ctx.fillStyle = colors[shown.length % colors.length]!
+      ctx.fillText(
+        term.word,
+        box.x + m.actualBoundingBoxLeft - w,
+        box.y + m.actualBoundingBoxAscent - h
+      )
+      boxes.push(box)
+      shown.push(term)
+    }
+    if (shown.length === sized.length) break
   }
   return shown
 }
