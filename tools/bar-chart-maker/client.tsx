@@ -26,8 +26,10 @@ export default function BarChartMaker({
   const [status, setStatus] = useState<"saving" | "failed" | null>(null)
   const area = useRef<HTMLTextAreaElement>(null)
   const svg = useRef<SVGSVGElement>(null)
-  const chart = analyze(text, title, lang, order)
-  const empty = !text.trim()
+  const titleInvalid = Array.from(title).length > 45
+  const chart = analyze(text, lang, order)
+  const dataInvalid = chart.kind === "invalid" || chart.kind === "limit"
+  const empty = chart.kind === "empty"
   const busy = status === "saving"
   useEffect(() => setReady(true), [])
   async function save(png: boolean) {
@@ -52,10 +54,21 @@ export default function BarChartMaker({
         <Input
           id={id}
           value={title}
+          aria-invalid={titleInvalid}
+          aria-describedby={titleInvalid ? id + "title-error" : undefined}
           dir="auto"
           className="h-11"
           onChange={(e) => setTitle(e.currentTarget.value)}
         />
+        {titleInvalid && (
+          <p
+            role="alert"
+            id={id + "title-error"}
+            className="text-sm text-destructive"
+          >
+            {m.limit}
+          </p>
+        )}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Label htmlFor={id + "data"}>{m.data}</Label>
           <Button
@@ -81,26 +94,31 @@ export default function BarChartMaker({
           placeholder={m.sample}
           className="max-h-80 min-h-36 leading-relaxed md:text-base"
           spellCheck={false}
-          aria-describedby={id + "hint"}
-          aria-invalid={chart.kind === "invalid"}
+          aria-describedby={dataInvalid ? id + "error" : id + "hint"}
+          aria-invalid={dataInvalid}
           onChange={(e) => setText(e.currentTarget.value)}
         />
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
         </p>
-        {chart.kind === "valid" ? null : chart.kind === "empty" ? (
+        {empty && (
           <p role="status" className="text-sm">
             {m.empty}
           </p>
-        ) : (
-          <p role="alert" className="text-sm text-destructive">
+        )}
+        {dataInvalid && (
+          <p
+            id={id + "error"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
             {chart.kind === "invalid"
               ? m.invalid.replace("{line}", chart.line.toLocaleString(lang))
               : m[chart.kind]}
           </p>
         )}
       </div>
-      {chart.kind === "valid" && (
+      {!titleInvalid && chart.kind === "valid" && (
         <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-3 sm:p-5">
           <div className="flex flex-wrap rounded-xl bg-muted p-1 [overflow-wrap:normal]">
             {(["original", "descending", "ascending"] as const).map((mode) => (

@@ -2,14 +2,8 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 export type Order = "original" | "descending" | "ascending"
 
-export function analyze(
-  text: string,
-  title: string,
-  lang: string,
-  order: Order = "original"
-) {
-  if (text.length > 5000 || Array.from(title).length > 45)
-    return { kind: "limit" } as const
+export function analyze(text: string, lang: string, order: Order = "original") {
+  if (text.length > 5000) return { kind: "limit" } as const
   const data: { label: string; value: number }[] = []
   for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
     if (!line.trim()) continue

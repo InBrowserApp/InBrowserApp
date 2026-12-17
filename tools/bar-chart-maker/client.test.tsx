@@ -19,7 +19,7 @@ afterEach(() => {
 })
 test("aligns signed decimal bars and preserves ties when sorting", () => {
   const data = "Train：-0,1\n\nBike\t0,3\nWalk:0\nCar:-0,1"
-  expect(analyze(data, "", "de", "descending")).toMatchObject({
+  expect(analyze(data, "de", "descending")).toMatchObject({
     kind: "valid",
     zero: 0.25,
     rows: [
@@ -29,15 +29,15 @@ test("aligns signed decimal bars and preserves ties when sorting", () => {
       { label: "Car", ratio: -0.25 },
     ],
   })
-  expect(analyze("A:3\nB:1", "", "en", "ascending")).toMatchObject({
+  expect(analyze("A:3\nB:1", "en", "ascending")).toMatchObject({
     zero: 0,
     rows: [{ label: "B" }, { ratio: 1 }],
   })
-  expect(analyze("B:-3", "", "en")).toMatchObject({
+  expect(analyze("B:-3", "en")).toMatchObject({
     zero: 1,
     rows: [{ ratio: -1 }],
   })
-  expect(analyze("B:-0", "", "en")).toMatchObject({
+  expect(analyze("B:-0", "en")).toMatchObject({
     rows: [{ ratio: 0, amount: "0" }],
   })
 })
@@ -52,7 +52,7 @@ test("bounds rows, label sizes and numeric precision and rejects missing cells",
     "x:1e5",
     "x:1,000",
   ])
-    expect(analyze("A:2\n" + data, "", "en")).toEqual({
+    expect(analyze("A:2\n" + data, "en")).toEqual({
       kind: "invalid",
       line: 2,
     })
@@ -61,7 +61,7 @@ test("bounds rows, label sizes and numeric precision and rejects missing cells",
     "x".repeat(31) + ":1",
     "x:1\n".repeat(21),
   ])
-    expect(analyze(data, "", "en").kind).toBe("limit")
+    expect(analyze(data, "en").kind).toBe("limit")
 })
 test("sorts bars, escapes XML and recovers after an export failure", async () => {
   const prototype = Object.getPrototypeOf(
@@ -115,8 +115,16 @@ test("sorts bars, escapes XML and recovers after an export failure", async () =>
   click(m.example)
   change(m.title, "X".repeat(46))
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
+  expect(screen.getByLabelText(m.title).getAttribute("aria-describedby")).toBe(
+    screen.getByRole("alert").id
+  )
   change(m.title, "")
+  change(m.data, "a:1\n".repeat(21))
+  expect(screen.getByRole("alert").textContent).toBe(m.limit)
   change(m.data, "A:wrong")
+  expect(screen.getByLabelText(m.data).getAttribute("aria-describedby")).toBe(
+    screen.getByRole("alert").id
+  )
   expect(screen.getByRole("alert").textContent).toBe(
     m.invalid.replace("{line}", "1")
   )
