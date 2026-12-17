@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-license-report",
   },
   {
+    category: "math",
+    name: "Kalkulator Ilmiah",
+    slug: "scientific-calculator",
+  },
+  {
     category: "image",
     name: "Penyusun Panel Gambar Ilmiah",
     slug: "scientific-figure-panel-maker",

@@ -99085,6 +99085,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sbom-diff", "csv-editor", "json-formatter"],
   },
   {
+    slug: "scientific-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "calculator",
+    tags: [
+      "scientific calculator",
+      "online calculator",
+      "trigonometry",
+      "sine cosine tangent",
+      "logarithm",
+      "exponents",
+      "square root",
+      "factorial",
+      "degrees radians",
+      "math expressions",
+    ],
+    locales: {
+      ar: {
+        name: "آلة حاسبة علمية",
+        description:
+          "احسب القوى والجذور واللوغاريتمات ومضروب الأعداد والدوال المثلثية. اكتب التعبير أو استخدم لوحة المفاتيح، وبدّل بين الدرجات والراديان وانسخ النتيجة.",
+      },
+      de: {
+        name: "Wissenschaftlicher Taschenrechner",
+        description:
+          "Berechne Potenzen, Wurzeln, Logarithmen, Fakultäten und Winkelfunktionen online. Nutze das Tastenfeld, wähle Grad oder Bogenmaß und kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Scientific Calculator",
+        description:
+          "Calculate powers, roots, logarithms, factorials and trigonometric functions online. Type an expression or use the keypad, switch between degrees and radians, and copy the result.",
+      },
+      es: {
+        name: "Calculadora científica",
+        description:
+          "Calcula potencias, raíces, logaritmos, factoriales y funciones trigonométricas en línea. Escribe la expresión o usa los botones, elige grados o radianes y copia el resultado.",
+      },
+      fr: {
+        name: "Calculatrice scientifique",
+        description:
+          "Calculez puissances, racines, logarithmes, factorielles et fonctions trigonométriques en ligne. Saisissez une expression, choisissez degrés ou radians et copiez le résultat.",
+      },
+      he: {
+        name: "מחשבון מדעי",
+        description:
+          "חשבו חזקות, שורשים, לוגריתמים, עצרות ופונקציות טריגונומטריות. הקלידו ביטוי או השתמשו בלוח המקשים, עברו בין מעלות לרדיאנים והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "वैज्ञानिक कैलकुलेटर",
+        description:
+          "घात, मूल, लॉगरिदम, फ़ैक्टोरियल और त्रिकोणमितीय फलनों के मान निकालें। व्यंजक टाइप करें या कीपैड इस्तेमाल करें। डिग्री या रेडियन चुनें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Ilmiah",
+        description:
+          "Hitung pangkat, akar, logaritma, faktorial, dan fungsi trigonometri. Ketik ekspresi atau gunakan tombol, pilih derajat atau radian, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatrice scientifica",
+        description:
+          "Calcola potenze, radici, logaritmi, fattoriali e funzioni trigonometriche online. Digita l’espressione o usa i tasti, scegli gradi o radianti e copia il risultato.",
+      },
+      ja: {
+        name: "オンライン関数電卓",
+        description:
+          "累乗、平方根、対数、階乗、三角関数を計算できます。数式を直接入力するか画面のキーを使い、度とラジアンの切り替えや計算結果のコピーもできます。",
+      },
+      ko: {
+        name: "온라인 공학용 계산기",
+        description:
+          "거듭제곱, 제곱근, 로그, 팩토리얼, 삼각함수를 계산하세요. 수식을 직접 입력하거나 화면 키패드를 사용할 수 있습니다. 각도 단위를 도와 라디안 중에서 선택하고 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saintifik",
+        description:
+          "Kira kuasa, punca, logaritma, faktorial dan fungsi trigonometri. Taip ungkapan atau gunakan pad kekunci, pilih darjah atau radian dan salin hasilnya.",
+      },
+      nl: {
+        name: "Wetenschappelijke rekenmachine",
+        description:
+          "Bereken online machten, wortels, logaritmen, faculteiten en goniometrische functies. Kies graden of radialen, voer je berekening in en kopieer de uitkomst.",
+      },
+      no: {
+        name: "Vitenskapelig kalkulator",
+        description:
+          "Regn ut potenser, røtter, logaritmer, fakultet og trigonometriske funksjoner. Skriv inn et uttrykk, velg grader eller radianer og kopier resultatet.",
+      },
+      pl: {
+        name: "Kalkulator naukowy",
+        description:
+          "Obliczaj potęgi, pierwiastki, logarytmy, silnie i wartości funkcji trygonometrycznych online. Wpisz wyrażenie, wybierz stopnie lub radiany i skopiuj wynik.",
+      },
+      pt: {
+        name: "Calculadora científica",
+        description:
+          "Calcule potências, raízes, logaritmos, fatoriais e funções trigonométricas online. Digite a expressão ou use as teclas, escolha graus ou radianos e copie o resultado.",
+      },
+      ru: {
+        name: "Научный калькулятор",
+        description:
+          "Вычисляйте степени, корни, логарифмы, факториалы и значения тригонометрических функций онлайн. Выберите градусы или радианы и скопируйте ответ.",
+      },
+      sv: {
+        name: "Funktionsräknare",
+        description:
+          "Beräkna potenser, rötter, logaritmer, fakulteter och trigonometriska funktioner online. Skriv ett uttryck, välj grader eller radianer och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคิดเลขวิทยาศาสตร์ออนไลน์",
+        description:
+          "คำนวณเลขยกกำลัง รากที่สอง ลอการิทึม แฟกทอเรียล และฟังก์ชันตรีโกณมิติ พิมพ์นิพจน์หรือใช้แป้นบนหน้าจอ สลับระหว่างองศากับเรเดียน และคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Bilimsel Hesap Makinesi",
+        description:
+          "Üs, kök, logaritma, faktöriyel ve trigonometrik fonksiyonları hesaplayın. İfadeyi yazın veya tuşları kullanın, derece ya da radyanı seçin ve sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính khoa học trực tuyến",
+        description:
+          "Tính lũy thừa, căn bậc hai, logarit, giai thừa và các hàm lượng giác. Nhập biểu thức hoặc dùng bàn phím trên màn hình, chuyển giữa độ và radian rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "在线科学计算器",
+        description:
+          "计算乘方、开方、对数、阶乘和三角函数。可直接输入表达式或使用屏幕按键，在角度制和弧度制之间切换，并复制计算结果。",
+      },
+      "zh-TW": {
+        name: "線上科學計算機",
+        description:
+          "計算次方、開根號、對數、階乘和三角函數。可直接輸入算式或使用螢幕按鍵，切換角度與弧度，並複製計算結果。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "scientific-notation-converter",
+      "fraction-calculator",
+      "right-triangle-calculator",
+      "equation-editor",
+    ],
+  },
+  {
     slug: "scientific-figure-panel-maker",
     category: "image",
     secondaryCategories: ["diagram"],
@@ -224421,6 +224563,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["software-supply-chain"],
     relatedTools: ["sbom-diff", "csv-editor", "json-formatter"],
+  },
+  "scientific-calculator": {
+    slug: "scientific-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "calculator",
+    tags: [
+      "scientific calculator",
+      "online calculator",
+      "trigonometry",
+      "sine cosine tangent",
+      "logarithm",
+      "exponents",
+      "square root",
+      "factorial",
+      "degrees radians",
+      "math expressions",
+    ],
+    locales: {
+      ar: {
+        name: "آلة حاسبة علمية",
+        description:
+          "احسب القوى والجذور واللوغاريتمات ومضروب الأعداد والدوال المثلثية. اكتب التعبير أو استخدم لوحة المفاتيح، وبدّل بين الدرجات والراديان وانسخ النتيجة.",
+      },
+      de: {
+        name: "Wissenschaftlicher Taschenrechner",
+        description:
+          "Berechne Potenzen, Wurzeln, Logarithmen, Fakultäten und Winkelfunktionen online. Nutze das Tastenfeld, wähle Grad oder Bogenmaß und kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Scientific Calculator",
+        description:
+          "Calculate powers, roots, logarithms, factorials and trigonometric functions online. Type an expression or use the keypad, switch between degrees and radians, and copy the result.",
+      },
+      es: {
+        name: "Calculadora científica",
+        description:
+          "Calcula potencias, raíces, logaritmos, factoriales y funciones trigonométricas en línea. Escribe la expresión o usa los botones, elige grados o radianes y copia el resultado.",
+      },
+      fr: {
+        name: "Calculatrice scientifique",
+        description:
+          "Calculez puissances, racines, logarithmes, factorielles et fonctions trigonométriques en ligne. Saisissez une expression, choisissez degrés ou radians et copiez le résultat.",
+      },
+      he: {
+        name: "מחשבון מדעי",
+        description:
+          "חשבו חזקות, שורשים, לוגריתמים, עצרות ופונקציות טריגונומטריות. הקלידו ביטוי או השתמשו בלוח המקשים, עברו בין מעלות לרדיאנים והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "वैज्ञानिक कैलकुलेटर",
+        description:
+          "घात, मूल, लॉगरिदम, फ़ैक्टोरियल और त्रिकोणमितीय फलनों के मान निकालें। व्यंजक टाइप करें या कीपैड इस्तेमाल करें। डिग्री या रेडियन चुनें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Ilmiah",
+        description:
+          "Hitung pangkat, akar, logaritma, faktorial, dan fungsi trigonometri. Ketik ekspresi atau gunakan tombol, pilih derajat atau radian, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatrice scientifica",
+        description:
+          "Calcola potenze, radici, logaritmi, fattoriali e funzioni trigonometriche online. Digita l’espressione o usa i tasti, scegli gradi o radianti e copia il risultato.",
+      },
+      ja: {
+        name: "オンライン関数電卓",
+        description:
+          "累乗、平方根、対数、階乗、三角関数を計算できます。数式を直接入力するか画面のキーを使い、度とラジアンの切り替えや計算結果のコピーもできます。",
+      },
+      ko: {
+        name: "온라인 공학용 계산기",
+        description:
+          "거듭제곱, 제곱근, 로그, 팩토리얼, 삼각함수를 계산하세요. 수식을 직접 입력하거나 화면 키패드를 사용할 수 있습니다. 각도 단위를 도와 라디안 중에서 선택하고 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saintifik",
+        description:
+          "Kira kuasa, punca, logaritma, faktorial dan fungsi trigonometri. Taip ungkapan atau gunakan pad kekunci, pilih darjah atau radian dan salin hasilnya.",
+      },
+      nl: {
+        name: "Wetenschappelijke rekenmachine",
+        description:
+          "Bereken online machten, wortels, logaritmen, faculteiten en goniometrische functies. Kies graden of radialen, voer je berekening in en kopieer de uitkomst.",
+      },
+      no: {
+        name: "Vitenskapelig kalkulator",
+        description:
+          "Regn ut potenser, røtter, logaritmer, fakultet og trigonometriske funksjoner. Skriv inn et uttrykk, velg grader eller radianer og kopier resultatet.",
+      },
+      pl: {
+        name: "Kalkulator naukowy",
+        description:
+          "Obliczaj potęgi, pierwiastki, logarytmy, silnie i wartości funkcji trygonometrycznych online. Wpisz wyrażenie, wybierz stopnie lub radiany i skopiuj wynik.",
+      },
+      pt: {
+        name: "Calculadora científica",
+        description:
+          "Calcule potências, raízes, logaritmos, fatoriais e funções trigonométricas online. Digite a expressão ou use as teclas, escolha graus ou radianos e copie o resultado.",
+      },
+      ru: {
+        name: "Научный калькулятор",
+        description:
+          "Вычисляйте степени, корни, логарифмы, факториалы и значения тригонометрических функций онлайн. Выберите градусы или радианы и скопируйте ответ.",
+      },
+      sv: {
+        name: "Funktionsräknare",
+        description:
+          "Beräkna potenser, rötter, logaritmer, fakulteter och trigonometriska funktioner online. Skriv ett uttryck, välj grader eller radianer och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคิดเลขวิทยาศาสตร์ออนไลน์",
+        description:
+          "คำนวณเลขยกกำลัง รากที่สอง ลอการิทึม แฟกทอเรียล และฟังก์ชันตรีโกณมิติ พิมพ์นิพจน์หรือใช้แป้นบนหน้าจอ สลับระหว่างองศากับเรเดียน และคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Bilimsel Hesap Makinesi",
+        description:
+          "Üs, kök, logaritma, faktöriyel ve trigonometrik fonksiyonları hesaplayın. İfadeyi yazın veya tuşları kullanın, derece ya da radyanı seçin ve sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính khoa học trực tuyến",
+        description:
+          "Tính lũy thừa, căn bậc hai, logarit, giai thừa và các hàm lượng giác. Nhập biểu thức hoặc dùng bàn phím trên màn hình, chuyển giữa độ và radian rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "在线科学计算器",
+        description:
+          "计算乘方、开方、对数、阶乘和三角函数。可直接输入表达式或使用屏幕按键，在角度制和弧度制之间切换，并复制计算结果。",
+      },
+      "zh-TW": {
+        name: "線上科學計算機",
+        description:
+          "計算次方、開根號、對數、階乘和三角函數。可直接輸入算式或使用螢幕按鍵，切換角度與弧度，並複製計算結果。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "scientific-notation-converter",
+      "fraction-calculator",
+      "right-triangle-calculator",
+      "equation-editor",
+    ],
   },
   "scientific-figure-panel-maker": {
     slug: "scientific-figure-panel-maker",

@@ -68910,6 +68910,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "scientific-calculator",
+    language: "ar",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "de",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "en",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "es",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "fr",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "he",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "hi",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "id",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "it",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "ja",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "ko",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "ms",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "nl",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "no",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "pl",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "pt",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "ru",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "sv",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "th",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "tr",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "vi",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "scientific-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-figure-panel-maker",
     language: "ar",
   },
