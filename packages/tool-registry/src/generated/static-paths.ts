@@ -56858,6 +56858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-alarm-clock",
+    language: "ar",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "de",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "en",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "es",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "fr",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "he",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "hi",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "id",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "it",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "ja",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "ko",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "ms",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "nl",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "no",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "pl",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "pt",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "ru",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "sv",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "th",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "tr",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "vi",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-alarm-clock",
+    language: "zh-TW",
+  },
+  {
     slug: "online-chess-clock",
     language: "ar",
   },

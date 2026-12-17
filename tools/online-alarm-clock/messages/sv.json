@@ -1,0 +1,18 @@
+{
+  "now": "Lokal tid",
+  "hour": "Timme (0–23)",
+  "minute": "Minut",
+  "label": "Namn (valfritt)",
+  "placeholder": "Teammöte",
+  "test": "Testa ljudet",
+  "set": "Ställ in alarm",
+  "next": "Nästa alarmtid",
+  "active": "Alarm inställt på",
+  "left": "Tid kvar",
+  "cancel": "Avbryt alarm",
+  "ring": "Alarm!",
+  "stop": "Stoppa",
+  "snooze": "Snooza i 5 minuter",
+  "blocked": "Ljudet är inte tillgängligt. Kontrollera ljudinställningarna i webbläsaren. Aviseringen på skärmen fungerar fortfarande.",
+  "warning": "Håll fliken öppen och enheten vaken. Om du laddar om sidan avbryts alarmet. Om ljudet är avstängt eller webbläsaren begränsar bakgrundsaktivitet kan signalen utebli eller fördröjas."
+}

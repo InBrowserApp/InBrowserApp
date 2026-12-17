@@ -1,0 +1,18 @@
+{
+  "now": "Waktu tempatan",
+  "hour": "Jam (0–23)",
+  "minute": "Minit",
+  "label": "Label (pilihan)",
+  "placeholder": "Mesyuarat pasukan",
+  "test": "Uji bunyi",
+  "set": "Tetapkan penggera",
+  "next": "Waktu seterusnya",
+  "active": "Waktu penggera ditetapkan",
+  "left": "Baki masa",
+  "cancel": "Batalkan penggera",
+  "ring": "Penggera!",
+  "stop": "Hentikan",
+  "snooze": "Tunda 5 minit",
+  "blocked": "Bunyi tidak tersedia. Semak tetapan audio pelayar anda. Peringatan pada skrin masih akan dipaparkan.",
+  "warning": "Biarkan tab ini terbuka dan pastikan peranti tidak memasuki mod tidur. Memuatkan semula halaman akan membatalkan penggera. Jika bunyi disenyapkan atau aktiviti latar belakang dihadkan, penggera mungkin tidak kedengaran atau lewat berbunyi."
+}

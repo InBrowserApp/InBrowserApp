@@ -1,0 +1,18 @@
+{
+  "now": "Local time",
+  "hour": "Hour (0–23)",
+  "minute": "Minute",
+  "label": "Label (optional)",
+  "placeholder": "Team meeting",
+  "test": "Test sound",
+  "set": "Set alarm",
+  "next": "Next occurrence",
+  "active": "Alarm set for",
+  "left": "Time remaining",
+  "cancel": "Cancel alarm",
+  "ring": "Alarm!",
+  "stop": "Stop",
+  "snooze": "Snooze 5 minutes",
+  "blocked": "Sound is unavailable. Check your browser’s audio settings. The on-screen alert still works.",
+  "warning": "Keep this tab open and your device awake. Reloading cancels the alarm. Muting or background restrictions can silence or delay it."
+}

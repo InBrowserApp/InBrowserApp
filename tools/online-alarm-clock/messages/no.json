@@ -1,0 +1,18 @@
+{
+  "now": "Lokal tid",
+  "hour": "Time (0–23)",
+  "minute": "Minutt",
+  "label": "Navn (valgfritt)",
+  "placeholder": "Teammøte",
+  "test": "Test lyden",
+  "set": "Still inn alarm",
+  "next": "Neste alarmtidspunkt",
+  "active": "Alarm satt til",
+  "left": "Tid igjen",
+  "cancel": "Avbryt alarm",
+  "ring": "Alarm!",
+  "stop": "Stopp",
+  "snooze": "Slumre i 5 minutter",
+  "blocked": "Lyden er ikke tilgjengelig. Sjekk lydinnstillingene i nettleseren. Varselet på skjermen fungerer fortsatt.",
+  "warning": "Hold denne fanen åpen og enheten våken. Laster du siden på nytt, avbrytes alarmen. Hvis lyden er slått av eller nettleseren begrenser bakgrunnsaktivitet, kan lyden utebli eller bli forsinket."
+}

@@ -79853,6 +79853,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-alarm-clock",
+    category: "time",
+    icon: "calendar-clock",
+    tags: [
+      "online alarm clock",
+      "set alarm",
+      "browser alarm",
+      "alarm with sound",
+      "snooze",
+      "local time",
+      "reminder",
+      "web alarm",
+    ],
+    locales: {
+      ar: {
+        name: "منبّه أون لاين",
+        description:
+          "اضبط منبّهًا لمرة واحدة بالتوقيت المحلي في علامة التبويب هذه. اختبر الصوت وتابع الوقت المتبقي وأجّل الرنين خمس دقائق. أبقِ جهازك خارج وضع السكون.",
+      },
+      de: {
+        name: "Online-Wecker",
+        description:
+          "Stelle einen einmaligen Wecker nach Ortszeit. Teste den Ton, prüfe die Restzeit und schlummere fünf Minuten. Lass Tab und Gerät aktiv.",
+      },
+      en: {
+        name: "Online Alarm Clock",
+        description:
+          "Set a one-time alarm for a local time in this tab. Test the sound, see the time remaining and snooze for five minutes. Keep your device awake.",
+      },
+      es: {
+        name: "Despertador online",
+        description:
+          "Programa una alarma de un solo uso en hora local. Prueba el sonido, consulta cuánto falta y pospón la alarma 5 minutos. Mantén el dispositivo activo.",
+      },
+      fr: {
+        name: "Réveil en ligne",
+        description:
+          "Réglez une alarme ponctuelle à l’heure locale. Testez le son, suivez le temps restant et reportez la sonnerie de 5 minutes. Gardez votre appareil éveillé.",
+      },
+      he: {
+        name: "שעון מעורר אונליין",
+        description:
+          "כוונו שעון מעורר חד־פעמי לפי השעה המקומית בלשונית הזו. בדקו את הצליל, ראו כמה זמן נשאר ודחו את הצלצול בחמש דקות. השאירו את המכשיר ער.",
+      },
+      hi: {
+        name: "ऑनलाइन अलार्म घड़ी",
+        description:
+          "इस टैब में स्थानीय समय के अनुसार एक बार बजने वाला अलार्म लगाएँ। आवाज़ जाँचें, बचा समय देखें और अलार्म पाँच मिनट के लिए टालें। डिवाइस को स्लीप मोड में न जाने दें।",
+      },
+      id: {
+        name: "Jam Alarm Online",
+        description:
+          "Pasang alarm satu kali sesuai waktu setempat di tab ini. Uji suara, lihat sisa waktu, dan tunda alarm lima menit. Pastikan perangkat tidak masuk mode tidur.",
+      },
+      it: {
+        name: "Sveglia online",
+        description:
+          "Imposta una sveglia per una sola volta all’ora locale. Prova il suono, controlla il tempo rimasto e posticipa di 5 minuti. Mantieni il dispositivo attivo.",
+      },
+      ja: {
+        name: "オンラインアラーム",
+        description:
+          "このタブで現地時刻に合わせて一度だけ鳴るアラームを設定できます。アラーム音の試聴、残り時間の確認、5分間のスヌーズが可能です。端末がスリープしないようにしてください。",
+      },
+      ko: {
+        name: "온라인 알람 시계",
+        description:
+          "이 탭에서 현지 시각에 맞춰 한 번 울리는 알람을 설정하세요. 알람음을 미리 듣고 남은 시간을 확인하거나 5분 후에 다시 울리도록 할 수 있습니다. 기기가 절전 모드로 전환되지 않도록 하세요.",
+      },
+      ms: {
+        name: "Jam Penggera Dalam Talian",
+        description:
+          "Tetapkan penggera sekali sahaja mengikut waktu tempatan dalam tab ini. Uji bunyi, lihat baki masa dan tunda penggera selama lima minit. Elakkan mod tidur.",
+      },
+      nl: {
+        name: "Online wekker",
+        description:
+          "Zet in dit tabblad een eenmalige wekker op lokale tijd. Test het geluid, bekijk de resterende tijd en sluimer vijf minuten. Houd je apparaat uit de slaapstand.",
+      },
+      no: {
+        name: "Vekkerklokke på nett",
+        description:
+          "Still inn en engangsalarm etter lokal tid i denne fanen. Test lyden, se hvor lenge det er igjen og slumre i fem minutter. Hold enheten våken.",
+      },
+      pl: {
+        name: "Budzik online",
+        description:
+          "Ustaw w tej karcie jednorazowy alarm według czasu lokalnego. Sprawdź dźwięk i pozostały czas. Możesz włączyć drzemkę na 5 minut. Nie usypiaj urządzenia.",
+      },
+      pt: {
+        name: "Despertador online",
+        description:
+          "Programe um alarme para tocar uma vez no horário local. Teste o som, veja quanto tempo falta e adie por 5 minutos. Mantenha o dispositivo ativo.",
+      },
+      ru: {
+        name: "Будильник онлайн",
+        description:
+          "Установите разовый будильник по местному времени в этой вкладке. Проверьте звук и оставшееся время. Сигнал можно отложить на 5 минут. Не усыпляйте устройство.",
+      },
+      sv: {
+        name: "Väckarklocka online",
+        description:
+          "Ställ in ett engångsalarm i den här fliken med lokal tid. Testa ljudet, se hur lång tid som är kvar och snooza i fem minuter. Håll enheten vaken.",
+      },
+      th: {
+        name: "นาฬิกาปลุกออนไลน์",
+        description:
+          "ตั้งปลุกครั้งเดียวตามเวลาท้องถิ่นในแท็บนี้ ทดลองฟังเสียงปลุก ดูเวลาที่เหลือ และเลื่อนปลุกไปอีก 5 นาทีได้ อย่าให้อุปกรณ์เข้าสู่โหมดพักเครื่อง",
+      },
+      tr: {
+        name: "Online Alarm Kur",
+        description:
+          "Yerel saate göre tek seferlik alarm kurun. Sesi deneyin, kalan süreyi görün ve alarmı 5 dakika erteleyin. Cihazınızın uyku moduna geçmesini önleyin.",
+      },
+      vi: {
+        name: "Đồng hồ báo thức trực tuyến",
+        description:
+          "Đặt báo thức một lần theo giờ địa phương trong thẻ này. Nghe thử chuông, xem thời gian còn lại và chọn báo lại sau 5 phút. Đừng để thiết bị chuyển sang chế độ ngủ.",
+      },
+      "zh-CN": {
+        name: "在线闹钟",
+        description:
+          "按本地时间在当前标签页设置一次性闹钟。可试听铃声、查看剩余时间，到点后还能选择 5 分钟后再响。请勿让设备进入休眠。",
+      },
+      "zh-TW": {
+        name: "線上鬧鐘",
+        description:
+          "依照當地時間在目前的分頁設定一次性鬧鐘。可試聽鈴聲、查看剩餘時間，也能選擇 5 分鐘後再響。請勿讓裝置進入睡眠模式。",
+      },
+    },
+  },
+  {
     slug: "online-chess-clock",
     category: "games",
     secondaryCategories: ["time"],

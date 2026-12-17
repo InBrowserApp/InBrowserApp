@@ -1,0 +1,18 @@
+{
+  "now": "Ortszeit",
+  "hour": "Stunde (0–23)",
+  "minute": "Minute",
+  "label": "Bezeichnung (optional)",
+  "placeholder": "Teambesprechung",
+  "test": "Ton testen",
+  "set": "Wecker stellen",
+  "next": "Nächste Weckzeit",
+  "active": "Wecker gestellt auf",
+  "left": "Verbleibende Zeit",
+  "cancel": "Wecker ausschalten",
+  "ring": "Weckzeit!",
+  "stop": "Stopp",
+  "snooze": "5 Minuten schlummern",
+  "blocked": "Kein Ton verfügbar. Prüfe die Audioeinstellungen deines Browsers. Der Hinweis auf dem Bildschirm erscheint trotzdem.",
+  "warning": "Lass diesen Tab offen und verhindere, dass dein Gerät in den Ruhezustand wechselt. Beim Neuladen wird der Wecker ausgeschaltet. Bei Stummschaltung oder Einschränkungen im Hintergrund kann der Ton ausbleiben oder sich verzögern."
+}
