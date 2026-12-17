@@ -74,10 +74,11 @@ export default function OnlineWhiteboard({
   }
   function sync() {
     board!.preview(canvas())
-    setStatus(null)
+    if (status === "failed") setStatus(null)
     refresh((n) => n + 1)
   }
   function start(p: Point, id?: number) {
+    if (tool === "eraser" && board!.blank) return
     draft.current = {
       id,
       mark: { tool, color: inks[ink], size: sizes[size], points: [p] },
@@ -87,7 +88,7 @@ export default function OnlineWhiteboard({
   function finish(commit: boolean) {
     if (!draft.current) return
     const { mark } = draft.current
-    if (commit && !(mark.tool === "eraser" && board!.blank)) board!.commit(mark)
+    if (commit) board!.commit(mark)
     draft.current = null
     sync()
   }
@@ -97,21 +98,21 @@ export default function OnlineWhiteboard({
     board!.preview(canvas(), draft.current.mark)
   }
   function action(key: "undo" | "redo" | "clear") {
-    finish(false)
+    draft.current = null
     if (key === "clear") board!.commit(null)
     else board![key]()
     sync()
   }
   function keyDown(e: KeyboardEvent<HTMLCanvasElement>) {
+    if (e.key === "Escape" && draft.current) {
+      e.preventDefault()
+      finish(false)
+      return
+    }
     if (!board || draft.current?.id !== undefined) return
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
       e.preventDefault()
       action(e.shiftKey ? "redo" : "undo")
-      return
-    }
-    if (e.key === "Escape" && draft.current) {
-      e.preventDefault()
-      finish(false)
       return
     }
     const p = cursor ?? center
@@ -241,7 +242,7 @@ export default function OnlineWhiteboard({
               }}
               onPointerUp={(e) => {
                 if (draft.current?.id === e.pointerId) {
-                  move(point(e))
+                  extend(draft.current.mark, point(e))
                   finish(true)
                 }
               }}
@@ -254,7 +255,7 @@ export default function OnlineWhiteboard({
               }}
               onBlur={() => {
                 setCursor(undefined)
-                finish(false)
+                finish(draft.current?.id === undefined)
               }}
             />
             {cursor && (
