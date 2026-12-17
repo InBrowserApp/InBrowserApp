@@ -6,6 +6,11 @@ import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { calculate, fields, kind, type Inputs } from "./core/retirement"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+const inputModes = {
+  years: "numeric",
+  rate: "text",
+  amount: "decimal",
+} as const
 const example: Inputs = {
   years: "25",
   saved: "50000",
@@ -99,13 +104,7 @@ export default function RetirementCalculator({
                   dir="ltr"
                   className="h-11 tabular-nums md:text-base"
                   autoComplete="off"
-                  inputMode={
-                    kind(key) === "years"
-                      ? "numeric"
-                      : kind(key) === "rate"
-                        ? "text"
-                        : "decimal"
-                  }
+                  inputMode={inputModes[kind(key)]}
                   ref={key === "years" ? first : undefined}
                   aria-invalid={!!error}
                   aria-describedby={error ? id + key + "error" : undefined}

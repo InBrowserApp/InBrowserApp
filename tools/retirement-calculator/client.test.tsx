@@ -117,3 +117,25 @@ test("copies the current estimate, omits future deposits for retirees and recove
   enter(m.deposit, "0")
   expect(screen.getByText(m.matched)).toBeTruthy()
 })
+
+test("does not add a cent when each deposit funds a withdrawal exactly one year later", () => {
+  for (const rate of [-5, 0, 5, 20]) {
+    const data = {
+      years: "1",
+      retired: "1",
+      saved: "0",
+      income: "0",
+      deposit: "800",
+      before: String(rate),
+      after: String(rate),
+    }
+    const payment = 800 + rate * 8
+    expect(plan({ ...data, spending: String(payment) }).result).toMatchObject({
+      required: "800.00",
+      status: "matched",
+    })
+    expect(
+      plan({ ...data, spending: String(payment + 0.01) }).result?.required
+    ).toBe(rate < 0 ? "800.02" : "800.01")
+  }
+})

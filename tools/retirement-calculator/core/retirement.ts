@@ -85,10 +85,10 @@ export function calculate(input: Inputs, lang: string) {
     const save = factors(years, before)
     const initial = saved.times(save.growth)
     balance = initial.plus(deposit.times(save.payments))
-    required = D.max(
-      0,
-      target.minus(initial).div(save.payments)
-    ).toDecimalPlaces(2, D.ROUND_CEIL)
+    // Remove residual digits from the monthly roots before rounding up to cents.
+    required = D.max(0, target.minus(initial).div(save.payments))
+      .toDecimalPlaces(30)
+      .toDecimalPlaces(2, D.ROUND_CEIL)
   }
   const supported = income.plus(balance.times(draw.growth).div(draw.payments))
   const difference = balance.toDecimalPlaces(2).minus(target.toDecimalPlaces(2))
