@@ -12,5 +12,6 @@
   "title": "Haftalık program",
   "time": "Saat",
   "invalid": "Haftanın tamamı 1 ile 9999 yılları arasında kalacak şekilde bir tarih seçin.",
-  "order": "Bitiş saatini başlangıç saatinden daha geç bir saate ayarlayın."
+  "order": "Bitiş saatini başlangıç saatinden daha geç bir saate ayarlayın.",
+  "letter": "US Letter"
 }

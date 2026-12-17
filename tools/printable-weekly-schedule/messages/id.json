@@ -12,5 +12,6 @@
   "title": "Jadwal mingguan",
   "time": "Waktu",
   "invalid": "Pilih tanggal yang seluruh minggunya berada dalam rentang tahun 1 hingga 9999.",
-  "order": "Pilih waktu selesai yang lebih akhir dari waktu mulai."
+  "order": "Pilih waktu selesai yang lebih akhir dari waktu mulai.",
+  "letter": "US Letter"
 }

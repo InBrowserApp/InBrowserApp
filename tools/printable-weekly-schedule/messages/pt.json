@@ -12,5 +12,6 @@
   "title": "Agenda semanal",
   "time": "Hora",
   "invalid": "Escolha uma data cuja semana inteira esteja entre os anos 1 e 9999.",
-  "order": "Escolha um horário de término posterior ao de início."
+  "order": "Escolha um horário de término posterior ao de início.",
+  "letter": "Carta dos EUA"
 }

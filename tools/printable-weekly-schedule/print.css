@@ -33,7 +33,7 @@
 .weekly-long {
   display: none;
 }
-@media (min-width: 850px) {
+@media screen and (min-width: 850px) {
   .weekly-long {
     display: inline;
   }
@@ -93,11 +93,5 @@
     height: auto;
     font-size: 9pt;
     padding: 0;
-  }
-  .weekly-long {
-    display: none;
-  }
-  .weekly-short {
-    display: inline;
   }
 }

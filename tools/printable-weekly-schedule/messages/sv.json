@@ -12,5 +12,6 @@
   "title": "Veckoschema",
   "time": "Tid",
   "invalid": "Välj ett datum så att hela veckan ryms inom åren 1 till 9999.",
-  "order": "Välj en sluttid som är senare än starttiden."
+  "order": "Välj en sluttid som är senare än starttiden.",
+  "letter": "US Letter"
 }

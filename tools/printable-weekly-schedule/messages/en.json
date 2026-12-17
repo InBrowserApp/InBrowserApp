@@ -12,5 +12,6 @@
   "title": "Weekly schedule",
   "time": "Time",
   "invalid": "Choose a date with a full week between years 1 and 9999.",
-  "order": "Choose an end time later than the start time."
+  "order": "Choose an end time later than the start time.",
+  "letter": "US Letter"
 }

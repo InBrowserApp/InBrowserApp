@@ -12,5 +12,6 @@
   "title": "Ukeplan",
   "time": "Tid",
   "invalid": "Velg en dato slik at hele uken ligger innenfor årene 1 til 9999.",
-  "order": "Velg en sluttid som er senere enn starttiden."
+  "order": "Velg en sluttid som er senere enn starttiden.",
+  "letter": "US Letter"
 }

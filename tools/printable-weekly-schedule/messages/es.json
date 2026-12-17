@@ -12,5 +12,6 @@
   "title": "Horario semanal",
   "time": "Hora",
   "invalid": "Elige una fecha cuya semana completa esté entre los años 1 y 9999.",
-  "order": "Elige una hora de fin posterior a la de inicio."
+  "order": "Elige una hora de fin posterior a la de inicio.",
+  "letter": "Carta (EE. UU.)"
 }

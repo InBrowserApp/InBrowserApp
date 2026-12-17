@@ -12,5 +12,6 @@
   "title": "Jadual mingguan",
   "time": "Waktu",
   "invalid": "Pilih tarikh yang merangkumi seminggu penuh dalam julat tahun 1 hingga 9999.",
-  "order": "Pilih waktu tamat yang lebih lewat daripada waktu mula."
+  "order": "Pilih waktu tamat yang lebih lewat daripada waktu mula.",
+  "letter": "US Letter"
 }

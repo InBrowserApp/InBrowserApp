@@ -12,5 +12,6 @@
   "title": "Emploi du temps hebdomadaire",
   "time": "Heure",
   "invalid": "Choisissez une date dont la semaine entière est comprise entre les années 1 et 9999.",
-  "order": "Choisissez une heure de fin postérieure à l’heure de début."
+  "order": "Choisissez une heure de fin postérieure à l’heure de début.",
+  "letter": "US Letter"
 }

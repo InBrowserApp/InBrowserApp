@@ -12,5 +12,6 @@
   "title": "Orario settimanale",
   "time": "Ora",
   "invalid": "Scegli una data la cui settimana rientri interamente tra gli anni 1 e 9999.",
-  "order": "Scegli un’ora di fine successiva a quella di inizio."
+  "order": "Scegli un’ora di fine successiva a quella di inizio.",
+  "letter": "US Letter"
 }

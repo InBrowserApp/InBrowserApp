@@ -53,9 +53,16 @@ test("prevents printing invalid ranges and allows undated sheets", () => {
   edit(m.end, "8")
   expect(screen.getByRole("alert").textContent).toBe(m.order)
   expect(screen.getByRole("button")).toHaveProperty("disabled", true)
+  for (const label of [m.start, m.end])
+    expect(screen.getByLabelText(label).getAttribute("aria-describedby")).toBe(
+      screen.getByRole("alert").id
+    )
   edit(m.end, "9")
   edit(m.date, "")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+  expect(screen.getByLabelText(m.date).getAttribute("aria-invalid")).toBe(
+    "true"
+  )
   expect(document.querySelector(".weekly-print")).toBeNull()
   fireEvent.click(screen.getByRole("checkbox"))
   expect(container.querySelector("caption")?.textContent).toContain(m.title)

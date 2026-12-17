@@ -12,5 +12,6 @@
   "title": "Wochenplan",
   "time": "Uhrzeit",
   "invalid": "Wähle ein Datum, dessen gesamte Woche in den Jahren 1 bis 9999 liegt.",
-  "order": "Wähle eine Endzeit nach der Startzeit."
+  "order": "Wähle eine Endzeit nach der Startzeit.",
+  "letter": "US Letter"
 }

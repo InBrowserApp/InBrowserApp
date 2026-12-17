@@ -12,5 +12,6 @@
   "title": "Plan tygodnia",
   "time": "Godzina",
   "invalid": "Wybierz datę tak, aby cały tydzień mieścił się w przedziale lat od 1 do 9999.",
-  "order": "Godzina zakończenia musi być późniejsza niż godzina rozpoczęcia."
+  "order": "Godzina zakończenia musi być późniejsza niż godzina rozpoczęcia.",
+  "letter": "US Letter"
 }

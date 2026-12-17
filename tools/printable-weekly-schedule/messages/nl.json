@@ -12,5 +12,6 @@
   "title": "Weekplanning",
   "time": "Tijd",
   "invalid": "Kies een datum waarvan de hele week binnen de jaren 1 tot en met 9999 valt.",
-  "order": "Kies een eindtijd die later is dan de begintijd."
+  "order": "Kies een eindtijd die later is dan de begintijd.",
+  "letter": "US Letter"
 }

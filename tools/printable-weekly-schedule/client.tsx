@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { createPortal } from "react-dom"
 import {
   MAX_ISO_DATE,
@@ -13,7 +13,11 @@ import type english from "./messages/en.json"
 import "./print.css"
 
 export type Messages = typeof english
-const hours = Array.from({ length: 24 }, (_, i) => i)
+const hours = Array.from({ length: 25 }, (_, i) => (
+  <option key={i} value={i}>
+    {clock(i * 60)}
+  </option>
+))
 const format = { calendar: "gregory", timeZone: "UTC" }
 
 export default function PrintableWeeklySchedule({
@@ -32,8 +36,14 @@ export default function PrintableWeeklySchedule({
   const [step, setStep] = useState(60)
   const [paper, setPaper] = useState("A4")
   const days = week(dated ? (date ?? "") : "2024-01-07", first)
+  const errorId = useId()
   const error =
-    start >= end ? m.order : !days && date !== null ? m.invalid : null
+    start >= end ? "order" : !days && date !== null ? "invalid" : null
+  function validation(issue: "order" | "invalid") {
+    return error === issue
+      ? { "aria-invalid": true, "aria-describedby": errorId }
+      : {}
+  }
   const full = new Intl.DateTimeFormat(lang, { ...format, weekday: "long" })
   const short = new Intl.DateTimeFormat(lang, { ...format, weekday: "short" })
   const number = new Intl.NumberFormat(lang)
@@ -97,6 +107,7 @@ export default function PrintableWeeklySchedule({
           <Input
             className="h-11 w-full min-w-0 text-base font-normal md:text-base dark:scheme-dark"
             type="date"
+            {...validation("invalid")}
             disabled={!dated}
             min={MIN_ISO_DATE}
             max={MAX_ISO_DATE}
@@ -121,23 +132,20 @@ export default function PrintableWeeklySchedule({
           {m.start}
           <select
             value={start}
+            {...validation("order")}
             onChange={(e) => setStart(Number(e.target.value))}
           >
-            {hours.map((i) => (
-              <option key={i} value={i}>
-                {clock(i * 60)}
-              </option>
-            ))}
+            {hours.slice(0, 24)}
           </select>
         </label>
         <label>
           {m.end}
-          <select value={end} onChange={(e) => setEnd(Number(e.target.value))}>
-            {hours.map((i) => (
-              <option key={i} value={i + 1}>
-                {clock((i + 1) * 60)}
-              </option>
-            ))}
+          <select
+            value={end}
+            {...validation("order")}
+            onChange={(e) => setEnd(Number(e.target.value))}
+          >
+            {hours.slice(1)}
           </select>
         </label>
         <label>
@@ -154,7 +162,7 @@ export default function PrintableWeeklySchedule({
           {m.paper}
           <select value={paper} onChange={(e) => setPaper(e.target.value)}>
             <option>A4</option>
-            <option value="Letter">US Letter</option>
+            <option value="Letter">{m.letter}</option>
           </select>
         </label>
       </div>
@@ -178,8 +186,8 @@ export default function PrintableWeeklySchedule({
         </Button>
       </div>
       {error && (
-        <p role="alert" className="text-sm text-destructive">
-          {error}
+        <p id={errorId} role="alert" className="text-sm text-destructive">
+          {m[error]}
         </p>
       )}
       {sheet}

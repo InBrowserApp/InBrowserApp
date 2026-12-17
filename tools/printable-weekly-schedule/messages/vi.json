@@ -12,5 +12,6 @@
   "title": "Thời gian biểu tuần",
   "time": "Giờ",
   "invalid": "Chọn ngày sao cho cả tuần nằm trong khoảng từ năm 1 đến năm 9999.",
-  "order": "Chọn giờ kết thúc muộn hơn giờ bắt đầu."
+  "order": "Chọn giờ kết thúc muộn hơn giờ bắt đầu.",
+  "letter": "US Letter"
 }
