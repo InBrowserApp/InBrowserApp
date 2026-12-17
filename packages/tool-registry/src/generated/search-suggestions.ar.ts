@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "حاسبة التقاعد",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "حاسبة زمن الارتداد الصوتي",
     slug: "reverberation-time-calculator",

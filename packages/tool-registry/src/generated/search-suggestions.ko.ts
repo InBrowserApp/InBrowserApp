@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "은퇴자금 계산기",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "잔향 시간 계산기",
     slug: "reverberation-time-calculator",

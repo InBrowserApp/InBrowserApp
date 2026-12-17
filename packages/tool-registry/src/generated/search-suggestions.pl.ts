@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "Kalkulator oszczędności emerytalnych",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "Kalkulator czasu pogłosu",
     slug: "reverberation-time-calculator",

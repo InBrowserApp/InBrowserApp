@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณเงินเกษียณ",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "เครื่องคำนวณระยะเวลาก้อง (RT60)",
     slug: "reverberation-time-calculator",

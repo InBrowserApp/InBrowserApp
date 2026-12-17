@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "Công cụ tính tiền nghỉ hưu",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "Tính thời gian âm vang (RT60)",
     slug: "reverberation-time-calculator",

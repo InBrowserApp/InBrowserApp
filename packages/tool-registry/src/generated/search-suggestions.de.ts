@@ -3668,6 +3668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "finance",
+    name: "Ruhestandsrechner",
+    slug: "retirement-calculator",
+  },
+  {
     category: "audio",
     name: "Nachhallzeit-Rechner",
     slug: "reverberation-time-calculator",
