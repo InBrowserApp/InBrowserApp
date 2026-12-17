@@ -125489,6 +125489,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "word-search-maker",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "word search maker",
+      "word search generator",
+      "word find puzzle",
+      "wordsearch",
+      "printable word search",
+      "answer key",
+      "custom vocabulary worksheet",
+      "classroom",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء لعبة البحث عن الكلمات",
+        description:
+          "أنشئ لعبة بحث عن الكلمات قابلة للطباعة من قائمتك الخاصة. اختر اتجاهات الكلمات وغيّر توزيع الحروف واطبع ورقة عمل مع صفحة للحل إذا أردت.",
+      },
+      de: {
+        name: "Wortsuchrätsel erstellen",
+        description:
+          "Erstelle ein Suchsel mit eigenen Wörtern zum Ausdrucken. Wähle die Suchrichtungen, mische die Buchstaben neu und drucke auf Wunsch ein Lösungsblatt mit aus.",
+      },
+      en: {
+        name: "Word Search Maker",
+        description:
+          "Make a printable word search from your own list. Choose easy or all directions, shuffle the letters and print a worksheet with an optional answer key.",
+      },
+      es: {
+        name: "Generador de sopas de letras",
+        description:
+          "Crea una sopa de letras para imprimir con tus propias palabras. Elige las direcciones, mezcla las letras e imprime la ficha con o sin soluciones.",
+      },
+      fr: {
+        name: "Générateur de mots mêlés",
+        description:
+          "Créez une grille de mots mêlés à imprimer avec votre liste. Choisissez les directions, mélangez les lettres et imprimez la fiche avec ou sans corrigé.",
+      },
+      he: {
+        name: "מחולל תפזורות",
+        description:
+          "צרו תפזורת להדפסה מרשימת מילים משלכם. בחרו את כיווני המילים, ערבבו את האותיות והדפיסו דף עבודה עם אפשרות לצרף דף פתרון.",
+      },
+      hi: {
+        name: "शब्द खोज पहेली मेकर",
+        description:
+          "अपनी शब्द सूची से प्रिंट करने लायक शब्द खोज पहेली बनाएँ। शब्दों की दिशाएँ चुनें, अक्षरों का क्रम बदलें और चाहें तो वर्कशीट के साथ हल भी प्रिंट करें।",
+      },
+      id: {
+        name: "Pembuat Teka-Teki Cari Kata",
+        description:
+          "Buat teka-teki cari kata siap cetak dari daftar kata sendiri. Pilih arah kata, acak huruf, lalu cetak lembar kerja dengan atau tanpa kunci jawaban.",
+      },
+      it: {
+        name: "Generatore di crucipuzzle",
+        description:
+          "Crea un crucipuzzle da stampare con le tue parole. Scegli le direzioni, mescola le lettere e stampa la scheda con o senza la soluzione.",
+      },
+      ja: {
+        name: "ワードサーチ作成ツール",
+        description:
+          "好きな言葉で印刷用のワードサーチを作成できます。右・下の2方向と全8方向から選び、文字をシャッフルして、解答付きのプリントやPDFを作れます。",
+      },
+      ko: {
+        name: "낱말 찾기 퍼즐 만들기",
+        description:
+          "원하는 단어로 인쇄용 낱말 찾기 퍼즐을 만드세요. 오른쪽과 아래쪽 또는 8방향 전체를 선택하고 글자를 섞은 뒤 정답지를 함께 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Teka-Teki Cari Perkataan",
+        description:
+          "Bina teka-teki cari perkataan daripada senarai sendiri. Pilih arah perkataan, susun semula huruf secara rawak dan cetak lembaran kerja dengan atau tanpa jawapan.",
+      },
+      nl: {
+        name: "Woordzoeker maken",
+        description:
+          "Maak een woordzoeker met je eigen woorden. Kies de zoekrichtingen, schud de letters en druk het werkblad af met of zonder oplossingenblad.",
+      },
+      no: {
+        name: "Lag en ordjakt",
+        description:
+          "Lag en ordjakt med egne ord. Velg søkeretninger, bland bokstavene og skriv ut et oppgaveark med eller uten fasit på en egen side.",
+      },
+      pl: {
+        name: "Generator wykreślanek",
+        description:
+          "Stwórz wykreślankę do druku z własnych słów. Wybierz kierunki, wymieszaj litery i wydrukuj kartę pracy z rozwiązaniem na osobnej stronie lub bez niego.",
+      },
+      pt: {
+        name: "Gerador de caça-palavras",
+        description:
+          "Crie um caça-palavras para imprimir com sua lista. Escolha as direções, embaralhe as letras e imprima a atividade com ou sem gabarito.",
+      },
+      ru: {
+        name: "Генератор головоломок «Найди слова»",
+        description:
+          "Создайте головоломку «Найди слова» по своему списку. Выберите направления, перемешайте буквы и распечатайте задание с ответами на отдельной странице или без них.",
+      },
+      sv: {
+        name: "Skapa ett ordsök",
+        description:
+          "Skapa en ordgömma med egna ord. Välj sökriktningar, blanda bokstäverna och skriv ut ett arbetsblad med eller utan facit på en separat sida.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเกมค้นหาคำ",
+        description:
+          "สร้างใบงานเกมค้นหาคำจากรายการคำของคุณเอง เลือกซ่อนคำไปทางขวาและลงล่างหรือครบ 8 ทิศทาง สุ่มตำแหน่งใหม่ แล้วพิมพ์หรือบันทึกเป็น PDF พร้อมหน้าเฉลยได้",
+      },
+      tr: {
+        name: "Kelime Avı Oluşturucu",
+        description:
+          "Kendi listenizle yazdırılabilir bir kelime avı hazırlayın. Kelime yönlerini seçin, harfleri karıştırın ve dilerseniz cevap anahtarıyla birlikte yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo trò chơi tìm từ",
+        description:
+          "Tạo phiếu tìm từ ẩn từ danh sách của bạn. Chọn chiều ngang và dọc hoặc cả 8 hướng, xáo trộn các chữ cái rồi in hoặc lưu PDF kèm trang đáp án nếu muốn.",
+      },
+      "zh-CN": {
+        name: "找词游戏生成器",
+        description:
+          "用自己的词表制作可打印的找词游戏。选择横竖两个方向或全部八个方向，随机重排方格，打印练习纸或保存为 PDF，还可另附答案页。",
+      },
+      "zh-TW": {
+        name: "搜字遊戲產生器",
+        description:
+          "用自己的詞語製作可列印的搜字遊戲。可選橫向與直向或全部八個方向，隨機重排題目，列印學習單或另存為 PDF，還能加印解答頁。",
+      },
+    },
+    relatedTools: [
+      "bingo-card-generator",
+      "flashcard-maker",
+      "list-randomizer",
+    ],
+  },
+  {
     slug: "word-template-filler",
     category: "document",
     icon: "file-pen-line",
@@ -254162,6 +254301,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "microsoft-word-viewer",
       "compare-word-documents",
       "image-metadata-cleaner",
+    ],
+  },
+  "word-search-maker": {
+    slug: "word-search-maker",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "word search maker",
+      "word search generator",
+      "word find puzzle",
+      "wordsearch",
+      "printable word search",
+      "answer key",
+      "custom vocabulary worksheet",
+      "classroom",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء لعبة البحث عن الكلمات",
+        description:
+          "أنشئ لعبة بحث عن الكلمات قابلة للطباعة من قائمتك الخاصة. اختر اتجاهات الكلمات وغيّر توزيع الحروف واطبع ورقة عمل مع صفحة للحل إذا أردت.",
+      },
+      de: {
+        name: "Wortsuchrätsel erstellen",
+        description:
+          "Erstelle ein Suchsel mit eigenen Wörtern zum Ausdrucken. Wähle die Suchrichtungen, mische die Buchstaben neu und drucke auf Wunsch ein Lösungsblatt mit aus.",
+      },
+      en: {
+        name: "Word Search Maker",
+        description:
+          "Make a printable word search from your own list. Choose easy or all directions, shuffle the letters and print a worksheet with an optional answer key.",
+      },
+      es: {
+        name: "Generador de sopas de letras",
+        description:
+          "Crea una sopa de letras para imprimir con tus propias palabras. Elige las direcciones, mezcla las letras e imprime la ficha con o sin soluciones.",
+      },
+      fr: {
+        name: "Générateur de mots mêlés",
+        description:
+          "Créez une grille de mots mêlés à imprimer avec votre liste. Choisissez les directions, mélangez les lettres et imprimez la fiche avec ou sans corrigé.",
+      },
+      he: {
+        name: "מחולל תפזורות",
+        description:
+          "צרו תפזורת להדפסה מרשימת מילים משלכם. בחרו את כיווני המילים, ערבבו את האותיות והדפיסו דף עבודה עם אפשרות לצרף דף פתרון.",
+      },
+      hi: {
+        name: "शब्द खोज पहेली मेकर",
+        description:
+          "अपनी शब्द सूची से प्रिंट करने लायक शब्द खोज पहेली बनाएँ। शब्दों की दिशाएँ चुनें, अक्षरों का क्रम बदलें और चाहें तो वर्कशीट के साथ हल भी प्रिंट करें।",
+      },
+      id: {
+        name: "Pembuat Teka-Teki Cari Kata",
+        description:
+          "Buat teka-teki cari kata siap cetak dari daftar kata sendiri. Pilih arah kata, acak huruf, lalu cetak lembar kerja dengan atau tanpa kunci jawaban.",
+      },
+      it: {
+        name: "Generatore di crucipuzzle",
+        description:
+          "Crea un crucipuzzle da stampare con le tue parole. Scegli le direzioni, mescola le lettere e stampa la scheda con o senza la soluzione.",
+      },
+      ja: {
+        name: "ワードサーチ作成ツール",
+        description:
+          "好きな言葉で印刷用のワードサーチを作成できます。右・下の2方向と全8方向から選び、文字をシャッフルして、解答付きのプリントやPDFを作れます。",
+      },
+      ko: {
+        name: "낱말 찾기 퍼즐 만들기",
+        description:
+          "원하는 단어로 인쇄용 낱말 찾기 퍼즐을 만드세요. 오른쪽과 아래쪽 또는 8방향 전체를 선택하고 글자를 섞은 뒤 정답지를 함께 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Teka-Teki Cari Perkataan",
+        description:
+          "Bina teka-teki cari perkataan daripada senarai sendiri. Pilih arah perkataan, susun semula huruf secara rawak dan cetak lembaran kerja dengan atau tanpa jawapan.",
+      },
+      nl: {
+        name: "Woordzoeker maken",
+        description:
+          "Maak een woordzoeker met je eigen woorden. Kies de zoekrichtingen, schud de letters en druk het werkblad af met of zonder oplossingenblad.",
+      },
+      no: {
+        name: "Lag en ordjakt",
+        description:
+          "Lag en ordjakt med egne ord. Velg søkeretninger, bland bokstavene og skriv ut et oppgaveark med eller uten fasit på en egen side.",
+      },
+      pl: {
+        name: "Generator wykreślanek",
+        description:
+          "Stwórz wykreślankę do druku z własnych słów. Wybierz kierunki, wymieszaj litery i wydrukuj kartę pracy z rozwiązaniem na osobnej stronie lub bez niego.",
+      },
+      pt: {
+        name: "Gerador de caça-palavras",
+        description:
+          "Crie um caça-palavras para imprimir com sua lista. Escolha as direções, embaralhe as letras e imprima a atividade com ou sem gabarito.",
+      },
+      ru: {
+        name: "Генератор головоломок «Найди слова»",
+        description:
+          "Создайте головоломку «Найди слова» по своему списку. Выберите направления, перемешайте буквы и распечатайте задание с ответами на отдельной странице или без них.",
+      },
+      sv: {
+        name: "Skapa ett ordsök",
+        description:
+          "Skapa en ordgömma med egna ord. Välj sökriktningar, blanda bokstäverna och skriv ut ett arbetsblad med eller utan facit på en separat sida.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเกมค้นหาคำ",
+        description:
+          "สร้างใบงานเกมค้นหาคำจากรายการคำของคุณเอง เลือกซ่อนคำไปทางขวาและลงล่างหรือครบ 8 ทิศทาง สุ่มตำแหน่งใหม่ แล้วพิมพ์หรือบันทึกเป็น PDF พร้อมหน้าเฉลยได้",
+      },
+      tr: {
+        name: "Kelime Avı Oluşturucu",
+        description:
+          "Kendi listenizle yazdırılabilir bir kelime avı hazırlayın. Kelime yönlerini seçin, harfleri karıştırın ve dilerseniz cevap anahtarıyla birlikte yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo trò chơi tìm từ",
+        description:
+          "Tạo phiếu tìm từ ẩn từ danh sách của bạn. Chọn chiều ngang và dọc hoặc cả 8 hướng, xáo trộn các chữ cái rồi in hoặc lưu PDF kèm trang đáp án nếu muốn.",
+      },
+      "zh-CN": {
+        name: "找词游戏生成器",
+        description:
+          "用自己的词表制作可打印的找词游戏。选择横竖两个方向或全部八个方向，随机重排方格，打印练习纸或保存为 PDF，还可另附答案页。",
+      },
+      "zh-TW": {
+        name: "搜字遊戲產生器",
+        description:
+          "用自己的詞語製作可列印的搜字遊戲。可選橫向與直向或全部八個方向，隨機重排題目，列印學習單或另存為 PDF，還能加印解答頁。",
+      },
+    },
+    relatedTools: [
+      "bingo-card-generator",
+      "flashcard-maker",
+      "list-randomizer",
     ],
   },
   "word-template-filler": {

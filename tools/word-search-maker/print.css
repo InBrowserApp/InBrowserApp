@@ -1,0 +1,107 @@
+.seek-sheet {
+  min-width: 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+.seek-sheet h2 {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.seek-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+  aspect-ratio: 1;
+  border: 1px solid var(--border);
+  font-size: 4cqi;
+  font-weight: 600;
+  line-height: 1;
+}
+.seek-grid bdi {
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  white-space: nowrap;
+}
+.seek-grid svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--primary);
+  opacity: 0.34;
+  pointer-events: none;
+}
+.seek-sheet ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.seek-print {
+  display: none;
+}
+@media print {
+  @page seek-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page seek-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .seek-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .seek-print) > :not(.seek-print) {
+    display: none !important;
+  }
+  .seek-print {
+    display: block;
+    page: seek-a4;
+    color: #111;
+    background: white;
+    --muted-foreground: #222;
+    --muted: white;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .seek-print[data-size="Letter"] {
+    page: seek-letter;
+  }
+  .seek-sheet {
+    break-inside: avoid;
+  }
+  .seek-sheet + .seek-sheet {
+    break-before: page;
+  }
+  .seek-sheet h2 {
+    font-size: 16pt;
+    line-height: 1.2;
+    margin: 0 0 4mm;
+  }
+  .seek-grid {
+    width: 160mm;
+    margin: auto;
+    font-size: 17pt;
+    border-color: #444;
+  }
+  .seek-grid svg {
+    color: #000;
+    opacity: 0.34;
+  }
+  .seek-sheet ul {
+    font-size: 11pt;
+    gap: 2mm 4mm;
+    line-height: 1.35;
+    margin-top: 5mm;
+  }
+}

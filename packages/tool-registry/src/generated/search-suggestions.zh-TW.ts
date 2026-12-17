@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "games",
+    name: "搜字遊戲產生器",
+    slug: "word-search-maker",
+  },
+  {
     category: "document",
     name: "Word 範本填寫工具",
     slug: "word-template-filler",
