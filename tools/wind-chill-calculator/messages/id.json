@@ -9,7 +9,7 @@
   "note": "Angin mempercepat hilangnya panas dari kulit yang terbuka. Suhu udara tetap sama.",
   "empty": "Masukkan suhu udara dan kecepatan angin.",
   "temperatureError": "Masukkan suhu dari −40 hingga 10 °C (−40 hingga 50 °F).",
-  "speedError": "Masukkan kecepatan angin setara 5–100 km/h.",
+  "speedError": "Masukkan kecepatan angin setara {range}.",
   "clear": "Bersihkan",
   "example": "Muat contoh",
   "copy": "Salin hasil",

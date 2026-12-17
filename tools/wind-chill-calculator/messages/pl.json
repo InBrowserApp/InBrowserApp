@@ -9,7 +9,7 @@
   "note": "Wiatr przyspiesza utratę ciepła przez odsłoniętą skórę. Temperatura powietrza pozostaje taka sama.",
   "empty": "Podaj temperaturę powietrza i prędkość wiatru.",
   "temperatureError": "Podaj temperaturę od −40 do 10 °C (−40 do 50 °F).",
-  "speedError": "Podaj prędkość wiatru odpowiadającą 5–100 km/h.",
+  "speedError": "Podaj prędkość wiatru odpowiadającą {range}.",
   "clear": "Wyczyść",
   "example": "Wczytaj przykład",
   "copy": "Kopiuj wyniki",

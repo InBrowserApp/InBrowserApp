@@ -9,7 +9,7 @@
   "note": "Vind ökar värmeförlusten från bar hud. Lufttemperaturen är densamma.",
   "empty": "Ange lufttemperatur och vindhastighet.",
   "temperatureError": "Ange en temperatur från −40 till 10 °C (−40 till 50 °F).",
-  "speedError": "Ange en vindhastighet motsvarande 5–100 km/h.",
+  "speedError": "Ange en vindhastighet motsvarande {range}.",
   "clear": "Rensa",
   "example": "Ladda exempel",
   "copy": "Kopiera resultat",

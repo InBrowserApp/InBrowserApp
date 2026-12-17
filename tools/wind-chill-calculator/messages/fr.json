@@ -9,7 +9,7 @@
   "note": "Le vent accélère la perte de chaleur de la peau exposée. La température de l’air reste inchangée.",
   "empty": "Saisissez la température de l’air et la vitesse du vent.",
   "temperatureError": "Saisissez une température de −40 à 10 °C (−40 à 50 °F).",
-  "speedError": "Saisissez une vitesse équivalente à 5–100 km/h.",
+  "speedError": "Saisissez une vitesse équivalente à {range}.",
   "clear": "Effacer",
   "example": "Charger un exemple",
   "copy": "Copier les résultats",

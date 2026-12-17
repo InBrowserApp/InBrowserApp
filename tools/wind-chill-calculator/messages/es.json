@@ -9,7 +9,7 @@
   "note": "El viento acelera la pérdida de calor de la piel expuesta. La temperatura del aire no cambia.",
   "empty": "Introduce la temperatura del aire y la velocidad del viento.",
   "temperatureError": "Introduce una temperatura entre −40 y 10 °C (−40 y 50 °F).",
-  "speedError": "Introduce una velocidad equivalente a 5–100 km/h.",
+  "speedError": "Introduce una velocidad equivalente a {range}.",
   "clear": "Borrar",
   "example": "Cargar ejemplo",
   "copy": "Copiar resultados",

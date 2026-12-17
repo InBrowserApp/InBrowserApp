@@ -9,7 +9,7 @@
   "note": "Gió làm da tiếp xúc với không khí mất nhiệt nhanh hơn. Nhiệt độ không khí vẫn không đổi.",
   "empty": "Nhập nhiệt độ không khí và tốc độ gió.",
   "temperatureError": "Nhập nhiệt độ từ −40 đến 10 °C (−40 đến 50 °F).",
-  "speedError": "Nhập tốc độ gió tương đương 5–100 km/h.",
+  "speedError": "Nhập tốc độ gió tương đương {range}.",
   "clear": "Xóa",
   "example": "Tải ví dụ",
   "copy": "Sao chép kết quả",

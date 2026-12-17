@@ -4,10 +4,21 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Button } from "@workspace/ui/components/ui/button"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, speeds, type Speed, type Temperature } from "./core/wind"
+import {
+  calculate,
+  speedRange,
+  speeds,
+  type Speed,
+  type Temperature,
+} from "./core/wind"
 import type english from "./messages/en.json"
 export type Messages = typeof english
-const blank = { air: "", speed: "", source: "km/h" as Speed }
+const blank = {
+  air: "",
+  speed: "",
+  source: "km/h" as Speed,
+  temperature: "°C" as Temperature,
+}
 export default function WindChillCalculator({
   lang,
   messages: m,
@@ -26,10 +37,23 @@ export default function WindChillCalculator({
   const { invalid, converted, convertSpeed, result, spread } = calculate(
     values.air,
     values.speed,
-    unit,
+    values.temperature,
     values.source,
-    lang
+    lang,
+    unit
   )
+  const air = unit === values.temperature ? values.air : converted
+  function reading(text: string) {
+    return lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
+  }
+  function speedError() {
+    const { min, max } = speedRange(windUnit)
+    const fmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 6 })
+    return m.speedError.replace(
+      "{range}",
+      reading(fmt.format(min) + "–" + fmt.format(max) + " " + windUnit)
+    )
+  }
   const speed =
     windUnit === values.source ? values.speed : convertSpeed(windUnit)
   function format(n: number) {
@@ -46,10 +70,10 @@ export default function WindChillCalculator({
     result === undefined
       ? ""
       : [
-          m.air + " " + values.air.trim() + " " + unit,
-          m.speed + " " + speed.trim() + " " + windUnit,
-          m.result + " " + format(result),
-          m.spread + " " + format(spread),
+          m.air + " " + reading(air.trim() + " " + unit),
+          m.speed + " " + reading(speed.trim() + " " + windUnit),
+          m.result + " " + reading(format(result)),
+          m.spread + " " + reading(format(spread)),
           m.note,
         ].join("\n")
   return (
@@ -65,15 +89,7 @@ export default function WindChillCalculator({
             size="sm"
             className="h-auto min-h-9 max-w-full whitespace-normal"
             onClick={() => {
-              setValues(
-                empty
-                  ? {
-                      air: unit === "°C" ? "-10" : "14",
-                      speed: "20",
-                      source: "km/h",
-                    }
-                  : blank
-              )
+              setValues(empty ? { ...blank, air: "-10", speed: "20" } : blank)
               first.current?.focus()
             }}
           >
@@ -91,7 +107,7 @@ export default function WindChillCalculator({
               <Input
                 id={id + k}
                 ref={k === "air" ? first : undefined}
-                value={k === "air" ? values.air : speed}
+                value={k === "air" ? air : speed}
                 autoComplete="off"
                 dir="ltr"
                 inputMode={k === "speed" ? "decimal" : "text"}
@@ -101,7 +117,11 @@ export default function WindChillCalculator({
                 onChange={(e) =>
                   setValues(
                     k === "air"
-                      ? { ...values, air: e.currentTarget.value }
+                      ? {
+                          ...values,
+                          air: e.currentTarget.value,
+                          temperature: unit,
+                        }
                       : {
                           ...values,
                           speed: e.currentTarget.value,
@@ -118,7 +138,6 @@ export default function WindChillCalculator({
                 onChange={(e) => {
                   const next = e.currentTarget.value
                   if (k === "air") {
-                    setValues({ ...values, air: converted })
                     setUnit(next as Temperature)
                   } else {
                     setWindUnit(next as Speed)
@@ -136,7 +155,7 @@ export default function WindChillCalculator({
                 id={id + k + "error"}
                 className="text-sm text-destructive"
               >
-                {k === "speed" ? m.speedError : m.temperatureError}
+                {k === "speed" ? speedError() : m.temperatureError}
               </p>
             )}
           </div>

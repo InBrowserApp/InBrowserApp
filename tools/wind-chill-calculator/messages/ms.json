@@ -9,7 +9,7 @@
   "note": "Angin mempercepat kehilangan haba daripada kulit yang terdedah. Suhu udara tetap sama.",
   "empty": "Masukkan suhu udara dan kelajuan angin.",
   "temperatureError": "Masukkan suhu dari −40 hingga 10 °C (−40 hingga 50 °F).",
-  "speedError": "Masukkan kelajuan angin bersamaan 5–100 km/h.",
+  "speedError": "Masukkan kelajuan angin bersamaan {range}.",
   "clear": "Kosongkan",
   "example": "Muat contoh",
   "copy": "Salin hasil",

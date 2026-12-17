@@ -15,12 +15,19 @@ function read(text: string, lang: string) {
   return decimal.kind === "valid" ? Number(decimal.value) : NaN
 }
 
+export function speedRange(unit: Speed) {
+  return {
+    min: Math.ceil(5e6 / speeds[unit]) / 1e6,
+    max: Math.floor(100e6 / speeds[unit]) / 1e6,
+  }
+}
 export function calculate(
   air: string,
   speed: string,
   unit: Temperature,
   windUnit: Speed,
-  lang: string
+  lang: string,
+  displayUnit: Temperature = unit
 ) {
   const t = read(air, lang)
   const v = read(speed, lang)
@@ -39,18 +46,22 @@ export function calculate(
   function convertSpeed(next: Speed) {
     if (v === null || !Number.isFinite(v)) return speed
     const value = (v * speeds[windUnit]) / speeds[next]
-    // Round toward the valid interval at its endpoints.
-    if (!invalid.speed) {
-      const min = Math.ceil(5e6 / speeds[next]) / 1e6
-      const max = Math.floor(100e6 / speeds[next]) / 1e6
-      return format(Math.max(min, Math.min(max, value)))
-    }
-    return format(value)
+    // Keep the displayed value on the same side of the limit after rounding.
+    const { min, max } = speedRange(next)
+    if (invalid.speed)
+      return format(
+        value < min ? Math.min(value, min - 1e-6) : Math.max(value, max + 1e-6)
+      )
+    return format(Math.max(min, Math.min(max, value)))
   }
-  const converted =
-    t === null || !Number.isFinite(t)
-      ? air
-      : format(fahrenheit ? ((t - 32) * 5) / 9 : (t * 9) / 5 + 32)
+  function convertAir(n: number) {
+    const value = fahrenheit ? ((n - 32) * 5) / 9 : (n * 9) / 5 + 32
+    if (n < -40) return format(Math.min(value, -40.000001))
+    if (n > (fahrenheit ? 50 : 10))
+      return format(Math.max(value, fahrenheit ? 10.000001 : 50.000001))
+    return format(Math.abs(value) < 0.0000005 ? 0 : value)
+  }
+  const converted = t === null || !Number.isFinite(t) ? air : convertAir(t)
   if (t === null || kmh === null || invalid.air || invalid.speed)
     return { invalid, converted, convertSpeed }
 
@@ -58,6 +69,12 @@ export function calculate(
   const f = fahrenheit ? t : (t * 9) / 5 + 32
   const wind = (kmh / speeds.mph) ** 0.16
   const chill = 35.74 + 0.6215 * f - 35.75 * wind + 0.4275 * f * wind
-  const result = fahrenheit ? chill : ((chill - 32) * 5) / 9
-  return { invalid, converted, convertSpeed, result, spread: t - result }
+  const result = displayUnit === "°F" ? chill : ((chill - 32) * 5) / 9
+  return {
+    invalid,
+    converted,
+    convertSpeed,
+    result,
+    spread: displayUnit === "°F" ? f - chill : ((f - chill) * 5) / 9,
+  }
 }

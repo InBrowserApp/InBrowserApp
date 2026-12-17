@@ -9,7 +9,7 @@
   "note": "风会加快裸露皮肤的散热，气温本身不变。",
   "empty": "请输入气温和风速。",
   "temperatureError": "请输入 −40 至 10 °C（−40 至 50 °F）的温度。",
-  "speedError": "请输入相当于 5–100 km/h 的风速。",
+  "speedError": "风速范围为 {range}。",
   "clear": "清除",
   "example": "加载示例",
   "copy": "复制结果",

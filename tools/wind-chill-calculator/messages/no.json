@@ -9,7 +9,7 @@
   "note": "Vind øker varmetapet fra bar hud. Lufttemperaturen er uendret.",
   "empty": "Oppgi lufttemperatur og vindhastighet.",
   "temperatureError": "Oppgi en temperatur fra −40 til 10 °C (−40 til 50 °F).",
-  "speedError": "Oppgi en vindhastighet tilsvarende 5–100 km/t.",
+  "speedError": "Oppgi en vindhastighet tilsvarende {range}.",
   "clear": "Tøm",
   "example": "Last eksempel",
   "copy": "Kopier resultater",

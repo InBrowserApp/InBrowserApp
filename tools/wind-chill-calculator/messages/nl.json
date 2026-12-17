@@ -9,7 +9,7 @@
   "note": "Wind versnelt het warmteverlies van onbedekte huid. De luchttemperatuur blijft gelijk.",
   "empty": "Vul de luchttemperatuur en windsnelheid in.",
   "temperatureError": "Vul een temperatuur van −40 tot 10 °C (−40 tot 50 °F) in.",
-  "speedError": "Vul een windsnelheid in die overeenkomt met 5–100 km/u.",
+  "speedError": "Vul een windsnelheid in die overeenkomt met {range}.",
   "clear": "Wissen",
   "example": "Voorbeeld laden",
   "copy": "Resultaten kopiëren",

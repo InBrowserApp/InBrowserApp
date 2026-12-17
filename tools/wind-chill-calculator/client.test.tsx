@@ -60,7 +60,7 @@ test("switches units, retains typed wind speed and restores an example in select
   change(wind!, "mph")
   expect((speed as HTMLInputElement).value).toBe("15")
   change(speed!, "0")
-  screen.getByText(m.speedError)
+  screen.getByText(/3.106856–62.137119 mph/)
   change(air!, "51")
   screen.getByText(m.temperatureError)
   change(wind!, "kn")
@@ -78,4 +78,43 @@ test("rounds tiny negative results to zero without a minus sign", () => {
     target: { value: "4.13" },
   })
   screen.getByText("0.0 °C")
+})
+
+test("preserves the original Fahrenheit input across conversions", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const air = screen.getAllByRole("textbox")[0] as HTMLInputElement
+  const unit = screen.getByRole("combobox", { name: m.unit })
+  for (const value of ["0", "2", "-40", "50"]) {
+    fireEvent.change(unit, { target: { value: "°F" } })
+    fireEvent.change(air, { target: { value } })
+    fireEvent.change(unit, { target: { value: "°C" } })
+    fireEvent.change(unit, { target: { value: "°F" } })
+    expect(air.value).toBe(value)
+  }
+})
+test("converted out-of-range readings remain outside displayed limits", () => {
+  for (const [air, speed] of [
+    ["-40.0000001", "4.99999999"],
+    ["10.0000001", "100.0000001"],
+  ] as const) {
+    const c = calculate(air, speed, "°C", "km/h", "en")
+    const next = calculate(
+      c.converted,
+      c.convertSpeed("mph"),
+      "°F",
+      "mph",
+      "en"
+    )
+    expect(next.invalid).toEqual({ air: true, speed: true })
+  }
+})
+test("isolates RTL ranges and converts freezing point to zero", () => {
+  expect(calculate("32", "15", "°F", "mph", "en").converted).toBe("0")
+  render(<Calculator lang="he" messages={m} />)
+  fireEvent.change(screen.getAllByRole("textbox")[1]!, {
+    target: { value: "0" },
+  })
+  expect(screen.getByRole("alert").textContent).toContain(
+    "\u20665–100 km/h\u2069"
+  )
 })

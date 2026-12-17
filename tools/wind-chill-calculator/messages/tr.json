@@ -9,7 +9,7 @@
   "note": "Rüzgâr, açıkta kalan derinin ısı kaybını hızlandırır. Hava sıcaklığı değişmez.",
   "empty": "Hava sıcaklığını ve rüzgâr hızını girin.",
   "temperatureError": "−40 ile 10 °C (−40 ile 50 °F) arasında sıcaklık girin.",
-  "speedError": "5–100 km/sa karşılığı bir rüzgâr hızı girin.",
+  "speedError": "{range} karşılığı bir rüzgâr hızı girin.",
   "clear": "Temizle",
   "example": "Örneği yükle",
   "copy": "Sonuçları kopyala",

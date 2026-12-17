@@ -9,7 +9,7 @@
   "note": "Wind speeds up heat loss from exposed skin. The air temperature stays the same.",
   "empty": "Enter the air temperature and wind speed.",
   "temperatureError": "Enter a temperature from −40 to 10 °C (−40 to 50 °F).",
-  "speedError": "Enter a wind speed equivalent to 5–100 km/h.",
+  "speedError": "Enter a wind speed in the range {range}.",
   "clear": "Clear",
   "example": "Load example",
   "copy": "Copy results",

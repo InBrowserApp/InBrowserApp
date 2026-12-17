@@ -9,7 +9,7 @@
   "note": "Il vento accelera la perdita di calore della pelle esposta. La temperatura dell’aria rimane invariata.",
   "empty": "Inserisci la temperatura dell’aria e la velocità del vento.",
   "temperatureError": "Inserisci una temperatura da −40 a 10 °C (da −40 a 50 °F).",
-  "speedError": "Inserisci una velocità equivalente a 5–100 km/h.",
+  "speedError": "Inserisci una velocità equivalente a {range}.",
   "clear": "Cancella",
   "example": "Carica esempio",
   "copy": "Copia risultati",
