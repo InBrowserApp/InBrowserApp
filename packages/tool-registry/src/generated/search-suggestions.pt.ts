@@ -453,6 +453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "binary-plist-json-converter",
   },
   {
+    category: "games",
+    name: "Gerador de cartelas de bingo",
+    slug: "bingo-card-generator",
+  },
+  {
     category: "random",
     name: "Gerador de frases mnemônicas BIP39",
     slug: "bip39-mnemonic-generator",

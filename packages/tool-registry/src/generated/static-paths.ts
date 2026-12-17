@@ -8282,6 +8282,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bingo-card-generator",
+    language: "ar",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "de",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "en",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "es",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "fr",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "he",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "hi",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "id",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "it",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "ja",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "ko",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "ms",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "nl",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "no",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "pl",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "pt",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "ru",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "sv",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "th",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "tr",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "vi",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bingo-card-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "bip39-mnemonic-generator",
     language: "ar",
   },

@@ -11983,6 +11983,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-formatter", "cbor-messagepack-converter"],
   },
   {
+    slug: "bingo-card-generator",
+    category: "games",
+    secondaryCategories: ["random", "pdf"],
+    icon: "layout-grid",
+    tags: [
+      "bingo card generator",
+      "bingo maker",
+      "printable bingo cards",
+      "word bingo",
+      "custom bingo",
+      "classroom",
+      "vocabulary",
+      "PDF",
+      "3x3",
+      "5x5",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء بطاقات بنغو",
+        description:
+          "أنشئ حتى 50 بطاقة بنغو للطباعة بكلمات من اختيارك. وزّع الكلمات عشوائيًا في شبكة 3×3 أو 5×5 مع خيار خانة وسطى مجانية، ثم اطبع البطاقات أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Bingokarten erstellen",
+        description:
+          "Erstelle bis zu 50 eigene Bingokarten. Mische 3×3- oder 5×5-Felder mit optionalem Freifeld in der Mitte. Drucke die Karten oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Bingo Card Generator",
+        description:
+          "Make up to 50 printable bingo cards from your own words. Shuffle 3×3 or 5×5 grids, add a free center and print or save the cards as a PDF.",
+      },
+      es: {
+        name: "Generador de cartones de bingo",
+        description:
+          "Crea hasta 50 cartones de bingo con tus palabras. Mezcla las casillas de cuadrículas de 3×3 o 5×5, deja el centro libre e imprime o guarda en PDF.",
+      },
+      fr: {
+        name: "Générateur de grilles de bingo",
+        description:
+          "Créez jusqu’à 50 grilles de bingo avec vos mots. Mélangez les cases au format 3×3 ou 5×5, laissez le centre libre et imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "מחולל כרטיסי בינגו",
+        description:
+          "צרו עד 50 כרטיסי בינגו להדפסה עם מילים משלכם. ערבבו את המילים בלוח 3×3 או 5×5, הוסיפו משבצת חופשית במרכז והדפיסו או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "बिंगो कार्ड मेकर",
+        description:
+          "अपने शब्दों से प्रिंट करने के लिए 50 तक बिंगो कार्ड बनाएँ। 3×3 या 5×5 ग्रिड में शब्द फेंटें, बीच के खाने में पहले से निशान लगाएँ और कार्ड प्रिंट करें या PDF में सेव करें।",
+      },
+      id: {
+        name: "Pembuat Kartu Bingo",
+        description:
+          "Buat hingga 50 kartu bingo siap cetak dengan kata-kata pilihan Anda. Acak isi kisi 3×3 atau 5×5, tambahkan kotak bebas di tengah, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di cartelle per il bingo",
+        description:
+          "Crea fino a 50 cartelle del bingo con le tue parole. Mescola le caselle delle griglie 3×3 o 5×5, lascia libero il centro e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "ビンゴカード作成ツール",
+        description:
+          "好きな言葉で印刷用のビンゴカードを最大 50 枚作成。3×3 または 5×5 のマスをシャッフルし、中央をフリーマスにできます。印刷も PDF 保存も可能です。",
+      },
+      ko: {
+        name: "빙고판 만들기",
+        description:
+          "원하는 단어로 인쇄용 빙고판을 최대 50장까지 만드세요. 3×3 또는 5×5 칸을 무작위로 섞고 가운데를 자유 칸으로 설정한 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kad Bingo",
+        description:
+          "Cipta sehingga 50 kad bingo untuk dicetak dengan perkataan pilihan anda. Susun perkataan secara rawak dalam grid 3×3 atau 5×5, tambah petak bebas di tengah dan cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Bingokaarten maken",
+        description:
+          "Maak tot 50 bingokaarten met eigen woorden. Schud de vakjes in een raster van 3×3 of 5×5 met een optioneel vrij middenvak. Print ze of bewaar ze als pdf.",
+      },
+      no: {
+        name: "Lag bingobrett",
+        description:
+          "Lag opptil 50 bingobrett med egne ord. Bland rutene på brett med 3×3 eller 5×5 ruter, velg om midtruten skal være fri, og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator kart do bingo",
+        description:
+          "Przygotuj do 50 kart do bingo z własnymi słowami. Wymieszaj pola w siatce 3×3 lub 5×5, dodaj wolne pole pośrodku i wydrukuj karty lub zapisz je jako PDF.",
+      },
+      pt: {
+        name: "Gerador de cartelas de bingo",
+        description:
+          "Crie até 50 cartelas de bingo com suas palavras. Embaralhe as casas em grades de 3×3 ou 5×5, deixe o centro livre e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор карточек бинго",
+        description:
+          "Создайте до 50 карточек бинго со своими словами. Выберите поле 3×3 или 5×5 со свободной клеткой в центре или без неё. Печатайте или сохраняйте в PDF.",
+      },
+      sv: {
+        name: "Skapa bingobrickor",
+        description:
+          "Skapa upp till 50 bingobrickor med egna ord. Blanda rutorna på brickor med 3×3 eller 5×5 rutor, välj en fri mittruta och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างการ์ดบิงโก",
+        description:
+          "ทำการ์ดบิงโกสำหรับพิมพ์ได้สูงสุด 50 ใบด้วยคำที่คุณเลือก สุ่มตำแหน่งในตาราง 3×3 หรือ 5×5 เลือกให้ช่องกลางเป็นช่องฟรี แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Tombala Kartı Oluşturucu",
+        description:
+          "Kendi kelimelerinizle 50’ye kadar tombala kartı hazırlayın. 3×3 veya 5×5 kartları karıştırın, ortayı serbest bırakın ve yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình tạo thẻ bingo",
+        description:
+          "Tạo tối đa 50 thẻ bingo để in từ danh sách từ của bạn. Xáo trộn các ô trên lưới 3×3 hoặc 5×5, tùy chọn đánh dấu sẵn ô giữa rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "宾果卡生成器",
+        description:
+          "用自己的词语制作最多 50 张可打印的宾果卡。随机排列 3×3 或 5×5 方格，可自动标记中心格，直接打印或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "賓果卡產生器",
+        description:
+          "用自己的詞語製作最多 50 張可列印的賓果卡。隨機排列 3×3 或 5×5 方格，可將中央格設為送分格，直接列印或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "flashcard-maker",
+      "list-randomizer",
+      "random-name-picker",
+      "random-team-generator",
+    ],
+  },
+  {
     slug: "bip39-mnemonic-generator",
     category: "random",
     icon: "lock",
@@ -139268,6 +139409,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["binary-data-formats"],
     relatedTools: ["json-formatter", "cbor-messagepack-converter"],
+  },
+  "bingo-card-generator": {
+    slug: "bingo-card-generator",
+    category: "games",
+    secondaryCategories: ["random", "pdf"],
+    icon: "layout-grid",
+    tags: [
+      "bingo card generator",
+      "bingo maker",
+      "printable bingo cards",
+      "word bingo",
+      "custom bingo",
+      "classroom",
+      "vocabulary",
+      "PDF",
+      "3x3",
+      "5x5",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء بطاقات بنغو",
+        description:
+          "أنشئ حتى 50 بطاقة بنغو للطباعة بكلمات من اختيارك. وزّع الكلمات عشوائيًا في شبكة 3×3 أو 5×5 مع خيار خانة وسطى مجانية، ثم اطبع البطاقات أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Bingokarten erstellen",
+        description:
+          "Erstelle bis zu 50 eigene Bingokarten. Mische 3×3- oder 5×5-Felder mit optionalem Freifeld in der Mitte. Drucke die Karten oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Bingo Card Generator",
+        description:
+          "Make up to 50 printable bingo cards from your own words. Shuffle 3×3 or 5×5 grids, add a free center and print or save the cards as a PDF.",
+      },
+      es: {
+        name: "Generador de cartones de bingo",
+        description:
+          "Crea hasta 50 cartones de bingo con tus palabras. Mezcla las casillas de cuadrículas de 3×3 o 5×5, deja el centro libre e imprime o guarda en PDF.",
+      },
+      fr: {
+        name: "Générateur de grilles de bingo",
+        description:
+          "Créez jusqu’à 50 grilles de bingo avec vos mots. Mélangez les cases au format 3×3 ou 5×5, laissez le centre libre et imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "מחולל כרטיסי בינגו",
+        description:
+          "צרו עד 50 כרטיסי בינגו להדפסה עם מילים משלכם. ערבבו את המילים בלוח 3×3 או 5×5, הוסיפו משבצת חופשית במרכז והדפיסו או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "बिंगो कार्ड मेकर",
+        description:
+          "अपने शब्दों से प्रिंट करने के लिए 50 तक बिंगो कार्ड बनाएँ। 3×3 या 5×5 ग्रिड में शब्द फेंटें, बीच के खाने में पहले से निशान लगाएँ और कार्ड प्रिंट करें या PDF में सेव करें।",
+      },
+      id: {
+        name: "Pembuat Kartu Bingo",
+        description:
+          "Buat hingga 50 kartu bingo siap cetak dengan kata-kata pilihan Anda. Acak isi kisi 3×3 atau 5×5, tambahkan kotak bebas di tengah, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di cartelle per il bingo",
+        description:
+          "Crea fino a 50 cartelle del bingo con le tue parole. Mescola le caselle delle griglie 3×3 o 5×5, lascia libero il centro e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "ビンゴカード作成ツール",
+        description:
+          "好きな言葉で印刷用のビンゴカードを最大 50 枚作成。3×3 または 5×5 のマスをシャッフルし、中央をフリーマスにできます。印刷も PDF 保存も可能です。",
+      },
+      ko: {
+        name: "빙고판 만들기",
+        description:
+          "원하는 단어로 인쇄용 빙고판을 최대 50장까지 만드세요. 3×3 또는 5×5 칸을 무작위로 섞고 가운데를 자유 칸으로 설정한 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kad Bingo",
+        description:
+          "Cipta sehingga 50 kad bingo untuk dicetak dengan perkataan pilihan anda. Susun perkataan secara rawak dalam grid 3×3 atau 5×5, tambah petak bebas di tengah dan cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Bingokaarten maken",
+        description:
+          "Maak tot 50 bingokaarten met eigen woorden. Schud de vakjes in een raster van 3×3 of 5×5 met een optioneel vrij middenvak. Print ze of bewaar ze als pdf.",
+      },
+      no: {
+        name: "Lag bingobrett",
+        description:
+          "Lag opptil 50 bingobrett med egne ord. Bland rutene på brett med 3×3 eller 5×5 ruter, velg om midtruten skal være fri, og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator kart do bingo",
+        description:
+          "Przygotuj do 50 kart do bingo z własnymi słowami. Wymieszaj pola w siatce 3×3 lub 5×5, dodaj wolne pole pośrodku i wydrukuj karty lub zapisz je jako PDF.",
+      },
+      pt: {
+        name: "Gerador de cartelas de bingo",
+        description:
+          "Crie até 50 cartelas de bingo com suas palavras. Embaralhe as casas em grades de 3×3 ou 5×5, deixe o centro livre e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор карточек бинго",
+        description:
+          "Создайте до 50 карточек бинго со своими словами. Выберите поле 3×3 или 5×5 со свободной клеткой в центре или без неё. Печатайте или сохраняйте в PDF.",
+      },
+      sv: {
+        name: "Skapa bingobrickor",
+        description:
+          "Skapa upp till 50 bingobrickor med egna ord. Blanda rutorna på brickor med 3×3 eller 5×5 rutor, välj en fri mittruta och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างการ์ดบิงโก",
+        description:
+          "ทำการ์ดบิงโกสำหรับพิมพ์ได้สูงสุด 50 ใบด้วยคำที่คุณเลือก สุ่มตำแหน่งในตาราง 3×3 หรือ 5×5 เลือกให้ช่องกลางเป็นช่องฟรี แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Tombala Kartı Oluşturucu",
+        description:
+          "Kendi kelimelerinizle 50’ye kadar tombala kartı hazırlayın. 3×3 veya 5×5 kartları karıştırın, ortayı serbest bırakın ve yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình tạo thẻ bingo",
+        description:
+          "Tạo tối đa 50 thẻ bingo để in từ danh sách từ của bạn. Xáo trộn các ô trên lưới 3×3 hoặc 5×5, tùy chọn đánh dấu sẵn ô giữa rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "宾果卡生成器",
+        description:
+          "用自己的词语制作最多 50 张可打印的宾果卡。随机排列 3×3 或 5×5 方格，可自动标记中心格，直接打印或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "賓果卡產生器",
+        description:
+          "用自己的詞語製作最多 50 張可列印的賓果卡。隨機排列 3×3 或 5×5 方格，可將中央格設為送分格，直接列印或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "flashcard-maker",
+      "list-randomizer",
+      "random-name-picker",
+      "random-team-generator",
+    ],
   },
   "bip39-mnemonic-generator": {
     slug: "bip39-mnemonic-generator",

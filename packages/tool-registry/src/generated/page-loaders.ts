@@ -117,6 +117,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "binary-file-comparison": () => import("@tool/binary-file-comparison/page"),
   "binary-plist-json-converter": () =>
     import("@tool/binary-plist-json-converter/page"),
+  "bingo-card-generator": () => import("@tool/bingo-card-generator/page"),
   "bip39-mnemonic-generator": () =>
     import("@tool/bip39-mnemonic-generator/page"),
   "blake2b-hash-text-or-file": () =>
