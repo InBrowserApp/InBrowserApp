@@ -17,8 +17,11 @@ export function read(value: string, lang: string) {
   return parsed.kind === "valid" ? reduceFraction(parsed.value) : "invalid"
 }
 
-function magnitude(value: Fraction) {
-  return formatFraction(fraction(abs(value.numerator), value.denominator))
+function multiplier(value: Fraction) {
+  const amount = formatFraction(
+    fraction(abs(value.numerator), value.denominator)
+  )
+  return amount === "1" ? "" : amount + " × "
 }
 
 function expression(row: Fraction[], parameters: string[]) {
@@ -30,8 +33,7 @@ function expression(row: Fraction[], parameters: string[]) {
     // Moving a free variable to the right reverses its sign.
     if (coefficient.numerator > 0n) text += text ? " - " : "-"
     else if (text) text += " + "
-    const factor = magnitude(coefficient)
-    text += (factor === "1" ? "" : factor + " × ") + name
+    text += multiplier(coefficient) + name
   })
   return text || "0"
 }
@@ -68,13 +70,12 @@ export function solve(input: Fraction[][]) {
         subtractFractions(cell, multiplyFractions(factor, rows[r]![j]!))
       )
       const target = "R" + (i + 1)
-      const amount = magnitude(factor)
       record(
         target +
           " ← " +
           target +
           (factor.numerator < 0n ? " + " : " − ") +
-          (amount === "1" ? "" : amount + " × ") +
+          multiplier(factor) +
           name
       )
     })

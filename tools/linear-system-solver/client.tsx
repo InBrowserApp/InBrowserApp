@@ -32,14 +32,13 @@ export default function LinearSystemSolver({
   const [size, setSize] = useState<2 | 3>(2)
   const [systems, setSystems] = useState(examples)
   const cells = systems[size]
-  const empty = cells.every((row) => row.every((cell) => !cell.trim()))
   const values = cells.map((row) => row.map((cell) => read(cell, lang)))
   const invalid = values.some((row) => row.includes("invalid"))
-  const numbers = values.map((row) =>
-    row.filter((cell) => cell !== null && cell !== "invalid")
+  const empty = values.every((row) => row.every((cell) => cell === null))
+  const result = values.every((row) =>
+    row.every((cell) => cell !== null && cell !== "invalid")
   )
-  const result = numbers.every((row) => row.length === size + 1)
-    ? solve(numbers)
+    ? solve(values)
     : null
   const copy = result
     ? [
@@ -90,7 +89,7 @@ export default function LinearSystemSolver({
         </div>
         <div dir="ltr" className="grid min-w-0 gap-2">
           {cells.map((row, i) => (
-            <div key={i} className="flex min-w-0 items-center gap-1 sm:gap-2">
+            <div key={i} className="flex min-w-0 items-center gap-0.5 sm:gap-2">
               {row.map((cell, j) => {
                 const name = (j === size ? m.constant : m.coefficient)
                   .replace("{row}", (i + 1).toLocaleString(lang))
@@ -102,12 +101,13 @@ export default function LinearSystemSolver({
                     )}
                     <Input
                       ref={i === 0 && j === 0 ? first : undefined}
-                      className="h-11 min-w-0 flex-1 px-1 text-center tabular-nums md:text-base"
+                      className="h-11 min-w-0 flex-1 px-0.5 text-center text-ellipsis tabular-nums focus:text-clip sm:px-1 md:text-base"
                       autoComplete="off"
                       aria-label={name}
                       aria-invalid={values[i]![j] === "invalid"}
                       aria-describedby={id}
                       value={cell}
+                      title={cell}
                       onChange={(e) => {
                         const next = cells.slice()
                         next[i] = row.slice()
