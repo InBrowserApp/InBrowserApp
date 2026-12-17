@@ -2483,6 +2483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "pdf",
+    name: "מחולל דפי שורות",
+    slug: "lined-paper-generator",
+  },
+  {
     category: "text",
     name: "כלי להשוואת רשימות",
     slug: "list-comparer",
