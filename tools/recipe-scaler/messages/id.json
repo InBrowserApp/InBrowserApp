@@ -1,0 +1,18 @@
+{
+  "from": "Porsi awal",
+  "to": "Porsi yang diinginkan",
+  "ingredients": "Bahan",
+  "sample": "200 gram oat pipih\n1 1/2 cangkir susu\n2 buah pisang\n½ sendok teh kayu manis",
+  "hint": "Awali setiap baris dengan takaran, lalu spasi dan nama bahan. Pecahan seperti 1/2, ½, dan 1 1/2 juga bisa digunakan.",
+  "clear": "Hapus daftar",
+  "example": "Coba contoh",
+  "result": "Takaran baru",
+  "copy": "Salin daftar",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "empty": "Masukkan bahan untuk melihat takaran baru.",
+  "servings": "Masukkan jumlah porsi lebih dari nol di kedua kolom.",
+  "line": "Periksa baris {line}. Masukkan satu takaran positif, lalu spasi dan nama bahan. Jika ada rentang, pilih satu angka.",
+  "limit": "Gunakan maksimal 100 bahan dan total 10.000 karakter. Batasi setiap bilangan hingga 30 karakter.",
+  "note": "Hanya takaran pertama di setiap baris yang berubah. Periksa satuan, ukuran kemasan, dan takaran bumbu."
+}

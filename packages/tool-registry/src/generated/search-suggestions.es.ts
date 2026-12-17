@@ -3653,6 +3653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "math",
+    name: "Calculadora de porciones para recetas",
+    slug: "recipe-scaler",
+  },
+  {
     category: "device",
     name: "Prueba de frecuencia de actualización",
     slug: "refresh-rate-test",

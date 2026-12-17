@@ -1,0 +1,18 @@
+{
+  "from": "Portionen im Rezept",
+  "to": "Gewünschte Portionen",
+  "ingredients": "Zutaten",
+  "sample": "200 g Haferflocken\n1 1/2 Tassen Milch\n2 Bananen\n½ TL Zimt",
+  "hint": "Beginne jede Zeile mit der Menge, einem Leerzeichen und der Zutat. Auch 1/2, ½ und 1 1/2 sind möglich.",
+  "clear": "Liste leeren",
+  "example": "Beispiel ausprobieren",
+  "result": "Umgerechnete Zutaten",
+  "copy": "Liste kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "empty": "Gib Zutaten ein, um die neuen Mengen zu sehen.",
+  "servings": "Gib für beide Portionszahlen einen Wert größer als null ein.",
+  "line": "Prüfe Zeile {line}. Gib eine positive Menge ein, gefolgt von einem Leerzeichen und der Zutat. Wähle bei einer Spanne einen einzelnen Wert.",
+  "limit": "Verwende höchstens 100 Zutaten und insgesamt 10.000 Zeichen. Jede Zahl darf bis zu 30 Zeichen lang sein.",
+  "note": "Nur die erste Menge jeder Zeile ändert sich. Prüfe Einheiten, Packungsgrößen und Gewürzmengen."
+}

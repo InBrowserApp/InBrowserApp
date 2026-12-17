@@ -1,0 +1,18 @@
+{
+  "from": "Số khẩu phần ban đầu",
+  "to": "Số khẩu phần mong muốn",
+  "ingredients": "Nguyên liệu",
+  "sample": "200 g yến mạch cán dẹt\n1 1/2 cốc sữa\n2 quả chuối\n½ thìa cà phê bột quế",
+  "hint": "Bắt đầu mỗi dòng bằng số lượng, thêm một khoảng trắng rồi nhập nguyên liệu. Có thể dùng 1/2, ½ hoặc 1 1/2.",
+  "clear": "Xóa danh sách",
+  "example": "Thử ví dụ",
+  "result": "Nguyên liệu sau khi điều chỉnh",
+  "copy": "Sao chép danh sách",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "empty": "Nhập nguyên liệu để xem số lượng mới.",
+  "servings": "Nhập số lớn hơn 0 cho cả hai ô khẩu phần.",
+  "line": "Kiểm tra dòng {line}. Nhập một số dương, thêm một khoảng trắng rồi nhập nguyên liệu. Nếu công thức ghi một khoảng, hãy chọn một giá trị.",
+  "limit": "Nhập tối đa 100 nguyên liệu và tổng cộng không quá 10.000 ký tự. Mỗi số dài tối đa 30 ký tự.",
+  "note": "Chỉ số lượng đầu dòng thay đổi. Hãy kiểm tra đơn vị, quy cách đóng gói và lượng gia vị."
+}

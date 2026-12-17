@@ -96670,6 +96670,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mouse-tester", "keyboard-tester", "refresh-rate-test"],
   },
   {
+    slug: "recipe-scaler",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "recipe scaler",
+      "recipe converter",
+      "recipe multiplier",
+      "serving size calculator",
+      "ingredient calculator",
+      "double a recipe",
+      "halve a recipe",
+      "cooking fractions",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقادير الوصفات",
+        description:
+          "عدّل مقادير الوصفة حسب عدد الحصص. الصق قائمة المكوّنات وضاعف الكميات أو خفّضها إلى النصف، ثم انسخ المقادير الجديدة بكسور دقيقة ووحدات القياس الأصلية.",
+      },
+      de: {
+        name: "Rezept umrechnen",
+        description:
+          "Rechne ein Rezept auf mehr oder weniger Portionen um. Verdopple oder halbiere die Mengen und kopiere die Zutatenliste mit Brüchen und Originaleinheiten.",
+      },
+      en: {
+        name: "Recipe Scaler",
+        description:
+          "Scale a recipe to more or fewer servings. Paste your ingredients, double or halve the amounts and copy a new list with exact fractions and the original units.",
+      },
+      es: {
+        name: "Calculadora de porciones para recetas",
+        description:
+          "Ajusta una receta a más o menos porciones. Pega los ingredientes, duplica o reduce las cantidades a la mitad y copia la lista con fracciones exactas.",
+      },
+      fr: {
+        name: "Calculateur de quantités pour recettes",
+        description:
+          "Adaptez une recette au nombre de portions. Collez les ingrédients, doublez ou divisez les quantités par deux et copiez la liste avec les unités d’origine.",
+      },
+      he: {
+        name: "מחשבון כמויות למתכון",
+        description:
+          "התאימו את כמויות המצרכים למספר המנות הרצוי. הדביקו רשימת מצרכים, הכפילו או חצו את הכמויות והעתיקו רשימה חדשה עם שברים מדויקים ויחידות המידה המקוריות.",
+      },
+      hi: {
+        name: "रेसिपी स्केलर",
+        description:
+          "कम या ज़्यादा लोगों के लिए रेसिपी की मात्रा बदलें। सामग्री की सूची पेस्ट करें, मात्रा दोगुनी या आधी करें और सटीक भिन्नों व मूल इकाइयों के साथ नई सूची कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Takaran Resep",
+        description:
+          "Sesuaikan takaran resep dengan jumlah porsi. Tempel daftar bahan, gandakan atau kurangi takaran menjadi setengah, lalu salin daftar baru dengan pecahan tepat dan satuan asli.",
+      },
+      it: {
+        name: "Calcolatore delle dosi per ricette",
+        description:
+          "Adatta le dosi di una ricetta al numero di porzioni. Incolla gli ingredienti, raddoppia o dimezza le quantità e copia la lista con le unità originali.",
+      },
+      ja: {
+        name: "レシピ分量計算ツール",
+        description:
+          "材料リストを貼り付けて、作りたい人数に合わせて分量を計算。倍量や半量にも変更できます。元の単位を保ち、分数で正確に表示された材料リストをコピーできます。",
+      },
+      ko: {
+        name: "레시피 분량 계산기",
+        description:
+          "재료 목록을 붙여넣고 인분에 맞춰 양을 조절하세요. 두 배나 절반으로 바꾸고 원래 단위와 정확한 분수로 표시된 새 재료 목록을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Sukatan Resipi",
+        description:
+          "Laraskan sukatan resipi mengikut bilangan hidangan. Tampal senarai bahan, gandakan atau kurangkan sukatan kepada separuh, kemudian salin senarai baharu dengan pecahan tepat dan unit asal.",
+      },
+      nl: {
+        name: "Recept omrekenen",
+        description:
+          "Reken een recept om naar meer of minder porties. Verdubbel of halveer de hoeveelheden en kopieer de ingrediëntenlijst met exacte breuken en dezelfde eenheden.",
+      },
+      no: {
+        name: "Regn om oppskrifter",
+        description:
+          "Tilpass oppskriften til flere eller færre porsjoner. Doble eller halver mengdene og kopier ingredienslisten med nøyaktige brøker og samme måleenheter.",
+      },
+      pl: {
+        name: "Przelicznik proporcji przepisu",
+        description:
+          "Przelicz składniki na inną liczbę porcji. Podwój ilości lub zmniejsz je o połowę i skopiuj listę z dokładnymi ułamkami i oryginalnymi jednostkami.",
+      },
+      pt: {
+        name: "Calculadora de porções para receitas",
+        description:
+          "Ajuste uma receita para mais ou menos porções. Cole os ingredientes, dobre as quantidades ou reduza à metade e copie a lista com as unidades originais.",
+      },
+      ru: {
+        name: "Пересчёт ингредиентов по порциям",
+        description:
+          "Пересчитайте рецепт на нужное число порций. Удвойте или уменьшите вдвое количество ингредиентов и скопируйте список с точными дробями и исходными единицами.",
+      },
+      sv: {
+        name: "Räkna om recept",
+        description:
+          "Anpassa ett recept till fler eller färre portioner. Dubbla eller halvera mängderna och kopiera ingredienslistan med exakta bråk och samma måttenheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรับสูตรอาหาร",
+        description:
+          "ปรับปริมาณวัตถุดิบตามจำนวนที่เสิร์ฟ วางรายการวัตถุดิบ เพิ่มเป็นสองเท่าหรือลดเหลือครึ่งหนึ่ง แล้วคัดลอกรายการใหม่ที่แสดงปริมาณเป็นเศษส่วนอย่างแม่นยำในหน่วยเดิม",
+      },
+      tr: {
+        name: "Tarif Ölçüsü Hesaplama",
+        description:
+          "Tarifinizi istediğiniz kişi sayısına göre ayarlayın. Malzemeleri yapıştırın, ölçüleri iki katına çıkarın veya yarıya indirin ve yeni listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Điều chỉnh khẩu phần theo công thức",
+        description:
+          "Dán danh sách nguyên liệu để tăng hoặc giảm số khẩu phần, làm gấp đôi hay giảm một nửa. Sao chép danh sách mới với số lượng chính xác dưới dạng phân số và đơn vị ban đầu.",
+      },
+      "zh-CN": {
+        name: "食谱分量换算器",
+        description:
+          "按用餐人数增减食谱分量。粘贴食材清单，将用量翻倍、减半或按人数调整，再复制新清单。保留原有单位，用分数精确表示用量。",
+      },
+      "zh-TW": {
+        name: "食譜份量換算器",
+        description:
+          "依用餐人數調整食譜份量。貼上食材清單，將用量加倍、減半或按比例換算，再複製新清單。保留原本的單位，並以分數精確顯示用量。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "ratio-calculator",
+      "unit-converter",
+      "fraction-calculator",
+      "unit-price-calculator",
+    ],
+  },
+  {
     slug: "refresh-rate-test",
     category: "device",
     icon: "activity",
@@ -224792,6 +224931,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester", "keyboard-tester", "refresh-rate-test"],
+  },
+  "recipe-scaler": {
+    slug: "recipe-scaler",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "recipe scaler",
+      "recipe converter",
+      "recipe multiplier",
+      "serving size calculator",
+      "ingredient calculator",
+      "double a recipe",
+      "halve a recipe",
+      "cooking fractions",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقادير الوصفات",
+        description:
+          "عدّل مقادير الوصفة حسب عدد الحصص. الصق قائمة المكوّنات وضاعف الكميات أو خفّضها إلى النصف، ثم انسخ المقادير الجديدة بكسور دقيقة ووحدات القياس الأصلية.",
+      },
+      de: {
+        name: "Rezept umrechnen",
+        description:
+          "Rechne ein Rezept auf mehr oder weniger Portionen um. Verdopple oder halbiere die Mengen und kopiere die Zutatenliste mit Brüchen und Originaleinheiten.",
+      },
+      en: {
+        name: "Recipe Scaler",
+        description:
+          "Scale a recipe to more or fewer servings. Paste your ingredients, double or halve the amounts and copy a new list with exact fractions and the original units.",
+      },
+      es: {
+        name: "Calculadora de porciones para recetas",
+        description:
+          "Ajusta una receta a más o menos porciones. Pega los ingredientes, duplica o reduce las cantidades a la mitad y copia la lista con fracciones exactas.",
+      },
+      fr: {
+        name: "Calculateur de quantités pour recettes",
+        description:
+          "Adaptez une recette au nombre de portions. Collez les ingrédients, doublez ou divisez les quantités par deux et copiez la liste avec les unités d’origine.",
+      },
+      he: {
+        name: "מחשבון כמויות למתכון",
+        description:
+          "התאימו את כמויות המצרכים למספר המנות הרצוי. הדביקו רשימת מצרכים, הכפילו או חצו את הכמויות והעתיקו רשימה חדשה עם שברים מדויקים ויחידות המידה המקוריות.",
+      },
+      hi: {
+        name: "रेसिपी स्केलर",
+        description:
+          "कम या ज़्यादा लोगों के लिए रेसिपी की मात्रा बदलें। सामग्री की सूची पेस्ट करें, मात्रा दोगुनी या आधी करें और सटीक भिन्नों व मूल इकाइयों के साथ नई सूची कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Takaran Resep",
+        description:
+          "Sesuaikan takaran resep dengan jumlah porsi. Tempel daftar bahan, gandakan atau kurangi takaran menjadi setengah, lalu salin daftar baru dengan pecahan tepat dan satuan asli.",
+      },
+      it: {
+        name: "Calcolatore delle dosi per ricette",
+        description:
+          "Adatta le dosi di una ricetta al numero di porzioni. Incolla gli ingredienti, raddoppia o dimezza le quantità e copia la lista con le unità originali.",
+      },
+      ja: {
+        name: "レシピ分量計算ツール",
+        description:
+          "材料リストを貼り付けて、作りたい人数に合わせて分量を計算。倍量や半量にも変更できます。元の単位を保ち、分数で正確に表示された材料リストをコピーできます。",
+      },
+      ko: {
+        name: "레시피 분량 계산기",
+        description:
+          "재료 목록을 붙여넣고 인분에 맞춰 양을 조절하세요. 두 배나 절반으로 바꾸고 원래 단위와 정확한 분수로 표시된 새 재료 목록을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Sukatan Resipi",
+        description:
+          "Laraskan sukatan resipi mengikut bilangan hidangan. Tampal senarai bahan, gandakan atau kurangkan sukatan kepada separuh, kemudian salin senarai baharu dengan pecahan tepat dan unit asal.",
+      },
+      nl: {
+        name: "Recept omrekenen",
+        description:
+          "Reken een recept om naar meer of minder porties. Verdubbel of halveer de hoeveelheden en kopieer de ingrediëntenlijst met exacte breuken en dezelfde eenheden.",
+      },
+      no: {
+        name: "Regn om oppskrifter",
+        description:
+          "Tilpass oppskriften til flere eller færre porsjoner. Doble eller halver mengdene og kopier ingredienslisten med nøyaktige brøker og samme måleenheter.",
+      },
+      pl: {
+        name: "Przelicznik proporcji przepisu",
+        description:
+          "Przelicz składniki na inną liczbę porcji. Podwój ilości lub zmniejsz je o połowę i skopiuj listę z dokładnymi ułamkami i oryginalnymi jednostkami.",
+      },
+      pt: {
+        name: "Calculadora de porções para receitas",
+        description:
+          "Ajuste uma receita para mais ou menos porções. Cole os ingredientes, dobre as quantidades ou reduza à metade e copie a lista com as unidades originais.",
+      },
+      ru: {
+        name: "Пересчёт ингредиентов по порциям",
+        description:
+          "Пересчитайте рецепт на нужное число порций. Удвойте или уменьшите вдвое количество ингредиентов и скопируйте список с точными дробями и исходными единицами.",
+      },
+      sv: {
+        name: "Räkna om recept",
+        description:
+          "Anpassa ett recept till fler eller färre portioner. Dubbla eller halvera mängderna och kopiera ingredienslistan med exakta bråk och samma måttenheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรับสูตรอาหาร",
+        description:
+          "ปรับปริมาณวัตถุดิบตามจำนวนที่เสิร์ฟ วางรายการวัตถุดิบ เพิ่มเป็นสองเท่าหรือลดเหลือครึ่งหนึ่ง แล้วคัดลอกรายการใหม่ที่แสดงปริมาณเป็นเศษส่วนอย่างแม่นยำในหน่วยเดิม",
+      },
+      tr: {
+        name: "Tarif Ölçüsü Hesaplama",
+        description:
+          "Tarifinizi istediğiniz kişi sayısına göre ayarlayın. Malzemeleri yapıştırın, ölçüleri iki katına çıkarın veya yarıya indirin ve yeni listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Điều chỉnh khẩu phần theo công thức",
+        description:
+          "Dán danh sách nguyên liệu để tăng hoặc giảm số khẩu phần, làm gấp đôi hay giảm một nửa. Sao chép danh sách mới với số lượng chính xác dưới dạng phân số và đơn vị ban đầu.",
+      },
+      "zh-CN": {
+        name: "食谱分量换算器",
+        description:
+          "按用餐人数增减食谱分量。粘贴食材清单，将用量翻倍、减半或按人数调整，再复制新清单。保留原有单位，用分数精确表示用量。",
+      },
+      "zh-TW": {
+        name: "食譜份量換算器",
+        description:
+          "依用餐人數調整食譜份量。貼上食材清單，將用量加倍、減半或按比例換算，再複製新清單。保留原本的單位，並以分數精確顯示用量。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "ratio-calculator",
+      "unit-converter",
+      "fraction-calculator",
+      "unit-price-calculator",
+    ],
   },
   "refresh-rate-test": {
     slug: "refresh-rate-test",

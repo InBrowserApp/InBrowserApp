@@ -1,0 +1,18 @@
+{
+  "from": "Porzioni originali",
+  "to": "Porzioni desiderate",
+  "ingredients": "Ingredienti",
+  "sample": "200 g di fiocchi d’avena\n1 1/2 tazze di latte\n2 banane\n½ cucchiaino di cannella",
+  "hint": "Inizia ogni riga con la quantità, uno spazio e l’ingrediente. Puoi usare anche 1/2, ½ e 1 1/2.",
+  "clear": "Cancella lista",
+  "example": "Prova un esempio",
+  "result": "Dosi ricalcolate",
+  "copy": "Copia lista",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "empty": "Inserisci gli ingredienti per vedere le nuove dosi.",
+  "servings": "Inserisci un numero di porzioni maggiore di zero in entrambi i campi.",
+  "line": "Controlla la riga {line}. Scrivi una quantità positiva seguita da uno spazio e dall’ingrediente. Se trovi un intervallo, scegli un solo valore.",
+  "limit": "Usa al massimo 100 ingredienti e 10.000 caratteri in totale. Ogni numero può contenere fino a 30 caratteri.",
+  "note": "Cambia solo la quantità iniziale di ogni riga. Controlla le unità, il formato delle confezioni e i condimenti."
+}

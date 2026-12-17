@@ -1,0 +1,18 @@
+{
+  "from": "Portioner i receptet",
+  "to": "Önskat antal portioner",
+  "ingredients": "Ingredienser",
+  "sample": "200 g havregryn\n1 1/2 koppar mjölk\n2 bananer\n½ tsk kanel",
+  "hint": "Börja varje rad med mängden, ett mellanslag och ingrediensen. Du kan även använda 1/2, ½ och 1 1/2.",
+  "clear": "Rensa listan",
+  "example": "Prova ett exempel",
+  "result": "Omräknade mängder",
+  "copy": "Kopiera listan",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "empty": "Ange ingredienser för att se de nya mängderna.",
+  "servings": "Ange ett tal större än noll i båda fälten för antal portioner.",
+  "line": "Kontrollera rad {line}. Ange en positiv mängd följd av ett mellanslag och en ingrediens. Välj ett enda värde om mängden anges som ett intervall.",
+  "limit": "Använd högst 100 ingredienser och totalt 10 000 tecken. Varje tal får ha högst 30 tecken.",
+  "note": "Bara den första mängden på varje rad ändras. Kontrollera måttenheter, förpackningsstorlekar och kryddmängder."
+}

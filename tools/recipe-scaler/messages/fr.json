@@ -1,0 +1,18 @@
+{
+  "from": "Portions de la recette",
+  "to": "Portions souhaitées",
+  "ingredients": "Ingrédients",
+  "sample": "200 g de flocons d’avoine\n1 1/2 tasse de lait\n2 bananes\n½ c. à café de cannelle",
+  "hint": "Commencez chaque ligne par la quantité, une espace et l’ingrédient. Les fractions comme 1/2, ½ et 1 1/2 sont acceptées.",
+  "clear": "Effacer la liste",
+  "example": "Essayer un exemple",
+  "result": "Quantités ajustées",
+  "copy": "Copier la liste",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "empty": "Saisissez les ingrédients pour voir les nouvelles quantités.",
+  "servings": "Indiquez un nombre de portions supérieur à zéro dans chaque champ.",
+  "line": "Vérifiez la ligne {line}. Indiquez une quantité positive suivie d’une espace et de l’ingrédient. Pour une fourchette, choisissez une seule valeur.",
+  "limit": "Limitez la liste à 100 ingrédients et à 10 000 caractères au total. Chaque nombre peut comporter jusqu’à 30 caractères.",
+  "note": "Seule la première quantité de chaque ligne change. Vérifiez les unités, le format des emballages et l’assaisonnement."
+}

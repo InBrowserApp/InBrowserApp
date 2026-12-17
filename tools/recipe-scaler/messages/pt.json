@@ -1,0 +1,18 @@
+{
+  "from": "Porções da receita original",
+  "to": "Porções desejadas",
+  "ingredients": "Ingredientes",
+  "sample": "200 g de aveia em flocos\n1 1/2 xícaras de leite\n2 bananas\n½ colher de chá de canela",
+  "hint": "Comece cada linha com a quantidade, um espaço e o ingrediente. Você também pode usar 1/2, ½ e 1 1/2.",
+  "clear": "Limpar lista",
+  "example": "Testar exemplo",
+  "result": "Ingredientes ajustados",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "empty": "Insira os ingredientes para ver as novas quantidades.",
+  "servings": "Informe um número de porções maior que zero nos dois campos.",
+  "line": "Confira a linha {line}. Digite uma quantidade positiva, um espaço e o ingrediente. Se houver um intervalo, escolha um único valor.",
+  "limit": "Use até 100 ingredientes e 10.000 caracteres no total. Cada número pode ter até 30 caracteres.",
+  "note": "Só a primeira quantidade de cada linha muda. Confira as unidades, o tamanho das embalagens e os temperos."
+}
