@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "image",
+    name: "Tambahkan Bingkai ke Gambar",
+    slug: "add-border-to-image",
+  },
+  {
     category: "text",
     name: "Tambahkan Awalan dan Akhiran pada Baris",
     slug: "add-prefix-suffix",

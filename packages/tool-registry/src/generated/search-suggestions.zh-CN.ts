@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "image",
+    name: "为图片添加边框",
+    slug: "add-border-to-image",
+  },
+  {
     category: "text",
     name: "为每行添加前缀和后缀",
     slug: "add-prefix-suffix",

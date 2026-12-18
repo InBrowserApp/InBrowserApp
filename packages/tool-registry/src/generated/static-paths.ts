@@ -1290,6 +1290,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "add-border-to-image",
+    language: "ar",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "de",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "en",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "es",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "fr",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "he",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "hi",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "id",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "it",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "ja",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "ko",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "ms",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "nl",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "no",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "pl",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "pt",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "ru",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "sv",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "th",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "tr",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "vi",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "zh-CN",
+  },
+  {
+    slug: "add-border-to-image",
+    language: "zh-TW",
+  },
+  {
     slug: "add-prefix-suffix",
     language: "ar",
   },
