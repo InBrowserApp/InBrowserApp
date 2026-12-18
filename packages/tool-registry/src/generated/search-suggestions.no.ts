@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF til PowerPoint",
+    slug: "pdf-to-pptx-converter",
+  },
+  {
+    category: "pdf",
     name: "PDF-viser",
     slug: "pdf-viewer",
   },

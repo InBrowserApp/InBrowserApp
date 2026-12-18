@@ -710,6 +710,7 @@
     "@tool/pdf-to-image-converter": "workspace:*",
     "@tool/pdf-to-markdown-converter": "workspace:*",
     "@tool/pdf-to-pdfa-converter": "workspace:*",
+    "@tool/pdf-to-pptx-converter": "workspace:*",
     "@tool/pdf-viewer": "workspace:*",
     "@tool/pdf-watermark": "workspace:*",
     "@tool/percentage-calculator": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "PDF 转 PowerPoint",
+  "description": "在浏览器中将 PDF 转为 PPTX。每页作为单独幻灯片上的图片，预览演示文稿并下载，无需上传 PDF。"
+}
