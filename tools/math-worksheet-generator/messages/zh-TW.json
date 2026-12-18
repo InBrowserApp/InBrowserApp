@@ -1,0 +1,22 @@
+{
+  "operations": "運算",
+  "add": "加法",
+  "subtract": "減法",
+  "multiply": "乘法",
+  "divide": "除法",
+  "limit": "加減法上限",
+  "factor": "乘法表上限",
+  "count": "題目數量",
+  "paper": "紙張大小",
+  "letter": "US Letter",
+  "include": "在第二頁列印答案",
+  "shuffle": "換一組題目",
+  "changed": "已產生新題目。",
+  "print": "列印或儲存 PDF",
+  "sheet": "練習題",
+  "key": "答案",
+  "title": "算術練習",
+  "name": "姓名",
+  "date": "日期",
+  "empty": "請至少選擇一種運算來產生練習題。"
+}

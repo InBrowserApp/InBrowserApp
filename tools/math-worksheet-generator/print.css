@@ -1,0 +1,113 @@
+.drill-sheet {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  min-width: 0;
+  padding: clamp(0.85rem, 4vw, 2rem);
+  background: var(--card);
+}
+.drill-sheet h2 {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.drill-info {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.drill-info span {
+  display: flex;
+  align-items: end;
+  gap: 0.5rem;
+}
+.drill-info span::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+}
+.drill-sheet ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem 2rem;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.125rem;
+}
+.drill-sheet li {
+  display: flex;
+  align-items: baseline;
+  white-space: nowrap;
+  gap: 0.5em;
+}
+.drill-sheet li span {
+  font-size: 0.75em;
+  width: 2em;
+  text-align: right;
+  color: var(--muted-foreground);
+}
+.drill-sheet strong {
+  width: 3em;
+  text-align: center;
+  border-bottom: 1px solid currentColor;
+}
+.drill-print {
+  display: none;
+}
+@media print {
+  @page drill-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page drill-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .drill-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .drill-print) > :not(.drill-print) {
+    display: none !important;
+  }
+  .drill-print {
+    display: block;
+    page: drill-a4;
+    color: #111;
+    background: white;
+  }
+  .drill-print[data-size="Letter"] {
+    page: drill-letter;
+  }
+  .drill-sheet + .drill-sheet {
+    break-before: page;
+  }
+  .drill-sheet h2 {
+    font-size: 16pt;
+    line-height: 1.25;
+    margin-bottom: 4mm;
+  }
+  .drill-sheet {
+    break-inside: avoid;
+    background: white;
+    border: 0;
+    padding: 0;
+  }
+  .drill-info {
+    font-size: 12pt;
+    line-height: 1.4;
+    margin-bottom: 4mm;
+  }
+  .drill-sheet ol {
+    grid-template-columns: repeat(2, 1fr);
+    height: 218mm;
+    gap: 0 8mm;
+    font-size: 14pt;
+    line-height: 1.4;
+    align-items: center;
+  }
+  .drill-sheet li span {
+    color: #444;
+  }
+}

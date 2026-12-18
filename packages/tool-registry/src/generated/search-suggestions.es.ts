@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Generador de fichas de matemáticas",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Calculadora de matrices",
     slug: "matrix-calculator",
   },

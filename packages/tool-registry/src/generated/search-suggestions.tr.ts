@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Matematik Çalışma Kâğıdı Oluşturucu",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Matris Hesaplayıcı",
     slug: "matrix-calculator",
   },

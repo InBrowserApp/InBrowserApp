@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tạo phiếu bài tập toán",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Máy tính ma trận",
     slug: "matrix-calculator",
   },

@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Penjana Lembaran Kerja Matematik",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Matriks",
     slug: "matrix-calculator",
   },

@@ -70623,6 +70623,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["markdown-previewer", "markdown-local-link-checker"],
   },
   {
+    slug: "math-worksheet-generator",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "calculator",
+    tags: [
+      "math worksheet generator",
+      "printable math worksheets",
+      "arithmetic practice",
+      "addition",
+      "subtraction",
+      "multiplication",
+      "division",
+      "mixed operations",
+      "answer key",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوراق عمل الرياضيات",
+        description:
+          "أنشئ أوراق عمل رياضيات قابلة للطباعة للجمع أو الطرح أو الضرب أو القسمة. امزج العمليات وحدد نطاق الأعداد واطبع مفتاح إجابة منفصلًا.",
+      },
+      de: {
+        name: "Mathe-Arbeitsblatt-Generator",
+        description:
+          "Erstelle druckbare Mathe-Arbeitsblätter mit Addition, Subtraktion, Multiplikation oder Division. Kombiniere Rechenarten, lege Zahlenbereiche fest und drucke ein separates Lösungsblatt.",
+      },
+      en: {
+        name: "Math Worksheet Generator",
+        description:
+          "Make printable math worksheets with addition, subtraction, multiplication or division. Mix operations, set number ranges and print a separate answer key.",
+      },
+      es: {
+        name: "Generador de fichas de matemáticas",
+        description:
+          "Crea fichas de matemáticas imprimibles con sumas, restas, multiplicaciones o divisiones. Combina operaciones, ajusta los rangos e imprime las soluciones por separado.",
+      },
+      fr: {
+        name: "Générateur de fiches de maths",
+        description:
+          "Créez des fiches de maths à imprimer avec des additions, soustractions, multiplications ou divisions. Mélangez les opérations, réglez les nombres et imprimez un corrigé séparé.",
+      },
+      he: {
+        name: "מחולל דפי עבודה בחשבון",
+        description:
+          "צרו דפי עבודה להדפסה בחיבור, חיסור, כפל או חילוק. שלבו פעולות, הגדירו טווחי מספרים והדפיסו דף תשובות נפרד.",
+      },
+      hi: {
+        name: "गणित वर्कशीट जनरेटर",
+        description:
+          "जोड़, घटाव, गुणा या भाग की प्रिंट करने योग्य गणित वर्कशीट बनाएँ। संक्रियाएँ मिलाएँ, संख्या की सीमाएँ तय करें और अलग उत्तरमाला प्रिंट करें।",
+      },
+      id: {
+        name: "Generator Lembar Kerja Matematika",
+        description:
+          "Buat lembar kerja matematika siap cetak untuk penjumlahan, pengurangan, perkalian, atau pembagian. Gabungkan operasi, tentukan rentang angka, dan cetak kunci jawaban terpisah.",
+      },
+      it: {
+        name: "Generatore di schede di matematica",
+        description:
+          "Crea schede di matematica stampabili con addizioni, sottrazioni, moltiplicazioni o divisioni. Combina le operazioni, imposta gli intervalli e stampa le soluzioni a parte.",
+      },
+      ja: {
+        name: "計算プリント作成",
+        description:
+          "足し算・引き算・掛け算・割り算の印刷用計算プリントを作成します。計算を組み合わせ、数の範囲を設定し、解答を別ページに印刷できます。",
+      },
+      ko: {
+        name: "수학 학습지 생성기",
+        description:
+          "덧셈, 뺄셈, 곱셈 또는 나눗셈 학습지를 만들어 인쇄하세요. 연산을 섞고 숫자 범위를 정하고 별도의 정답지를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Kerja Matematik",
+        description:
+          "Bina lembaran kerja matematik boleh cetak untuk tambah, tolak, darab atau bahagi. Gabungkan operasi, tetapkan julat nombor dan cetak skema jawapan berasingan.",
+      },
+      nl: {
+        name: "Rekenwerkblad maken",
+        description:
+          "Maak afdrukbare rekenwerkbladen met optellen, aftrekken, vermenigvuldigen of delen. Combineer bewerkingen, stel getalbereiken in en druk een apart antwoordblad af.",
+      },
+      no: {
+        name: "Lag arbeidsark i matematikk",
+        description:
+          "Lag utskrivbare arbeidsark med addisjon, subtraksjon, multiplikasjon eller divisjon. Bland regnearter, angi tallområder og skriv ut en egen fasit.",
+      },
+      pl: {
+        name: "Generator kart pracy z matematyki",
+        description:
+          "Twórz karty pracy do druku z dodawania, odejmowania, mnożenia lub dzielenia. Łącz działania, ustawiaj zakresy liczb i drukuj osobny klucz odpowiedzi.",
+      },
+      pt: {
+        name: "Gerador de atividades de matemática",
+        description:
+          "Crie atividades de matemática para imprimir com adição, subtração, multiplicação ou divisão. Misture operações, defina os intervalos e imprima um gabarito separado.",
+      },
+      ru: {
+        name: "Генератор заданий по математике",
+        description:
+          "Создавайте рабочие листы для печати со сложением, вычитанием, умножением или делением. Сочетайте действия, задавайте диапазоны чисел и печатайте ответы отдельно.",
+      },
+      sv: {
+        name: "Skapa arbetsblad i matematik",
+        description:
+          "Skapa utskrivbara arbetsblad med addition, subtraktion, multiplikation eller division. Blanda räknesätt, ange talområden och skriv ut ett separat facit.",
+      },
+      th: {
+        name: "เครื่องสร้างใบงานคณิตศาสตร์",
+        description:
+          "สร้างใบงานคณิตศาสตร์สำหรับพิมพ์ ทั้งบวก ลบ คูณ หรือหาร ผสมการคำนวณ กำหนดช่วงตัวเลข และพิมพ์เฉลยแยกหน้าได้",
+      },
+      tr: {
+        name: "Matematik Çalışma Kâğıdı Oluşturucu",
+        description:
+          "Toplama, çıkarma, çarpma veya bölme içeren yazdırılabilir matematik çalışma kâğıtları hazırlayın. İşlemleri karıştırın, sayı aralıklarını belirleyin ve ayrı bir cevap anahtarı yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo phiếu bài tập toán",
+        description:
+          "Tạo phiếu bài tập toán có thể in với phép cộng, trừ, nhân hoặc chia. Kết hợp các phép tính, đặt phạm vi số và in đáp án riêng.",
+      },
+      "zh-CN": {
+        name: "数学练习题生成器",
+        description:
+          "制作可打印的加减乘除数学练习题。混合运算、设置数字范围，并打印单独的答案页。",
+      },
+      "zh-TW": {
+        name: "數學練習題產生器",
+        description:
+          "製作可列印的加減乘除數學練習題。混合運算、設定數字範圍，並列印獨立的答案頁。",
+      },
+    },
+    relatedTools: [
+      "multiplication-chart",
+      "flashcard-maker",
+      "graph-paper-generator",
+    ],
+  },
+  {
     slug: "matrix-calculator",
     category: "math",
     icon: "layout-grid",
@@ -201787,6 +201927,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["markdown-authoring"],
     relatedTools: ["markdown-previewer", "markdown-local-link-checker"],
+  },
+  "math-worksheet-generator": {
+    slug: "math-worksheet-generator",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "calculator",
+    tags: [
+      "math worksheet generator",
+      "printable math worksheets",
+      "arithmetic practice",
+      "addition",
+      "subtraction",
+      "multiplication",
+      "division",
+      "mixed operations",
+      "answer key",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوراق عمل الرياضيات",
+        description:
+          "أنشئ أوراق عمل رياضيات قابلة للطباعة للجمع أو الطرح أو الضرب أو القسمة. امزج العمليات وحدد نطاق الأعداد واطبع مفتاح إجابة منفصلًا.",
+      },
+      de: {
+        name: "Mathe-Arbeitsblatt-Generator",
+        description:
+          "Erstelle druckbare Mathe-Arbeitsblätter mit Addition, Subtraktion, Multiplikation oder Division. Kombiniere Rechenarten, lege Zahlenbereiche fest und drucke ein separates Lösungsblatt.",
+      },
+      en: {
+        name: "Math Worksheet Generator",
+        description:
+          "Make printable math worksheets with addition, subtraction, multiplication or division. Mix operations, set number ranges and print a separate answer key.",
+      },
+      es: {
+        name: "Generador de fichas de matemáticas",
+        description:
+          "Crea fichas de matemáticas imprimibles con sumas, restas, multiplicaciones o divisiones. Combina operaciones, ajusta los rangos e imprime las soluciones por separado.",
+      },
+      fr: {
+        name: "Générateur de fiches de maths",
+        description:
+          "Créez des fiches de maths à imprimer avec des additions, soustractions, multiplications ou divisions. Mélangez les opérations, réglez les nombres et imprimez un corrigé séparé.",
+      },
+      he: {
+        name: "מחולל דפי עבודה בחשבון",
+        description:
+          "צרו דפי עבודה להדפסה בחיבור, חיסור, כפל או חילוק. שלבו פעולות, הגדירו טווחי מספרים והדפיסו דף תשובות נפרד.",
+      },
+      hi: {
+        name: "गणित वर्कशीट जनरेटर",
+        description:
+          "जोड़, घटाव, गुणा या भाग की प्रिंट करने योग्य गणित वर्कशीट बनाएँ। संक्रियाएँ मिलाएँ, संख्या की सीमाएँ तय करें और अलग उत्तरमाला प्रिंट करें।",
+      },
+      id: {
+        name: "Generator Lembar Kerja Matematika",
+        description:
+          "Buat lembar kerja matematika siap cetak untuk penjumlahan, pengurangan, perkalian, atau pembagian. Gabungkan operasi, tentukan rentang angka, dan cetak kunci jawaban terpisah.",
+      },
+      it: {
+        name: "Generatore di schede di matematica",
+        description:
+          "Crea schede di matematica stampabili con addizioni, sottrazioni, moltiplicazioni o divisioni. Combina le operazioni, imposta gli intervalli e stampa le soluzioni a parte.",
+      },
+      ja: {
+        name: "計算プリント作成",
+        description:
+          "足し算・引き算・掛け算・割り算の印刷用計算プリントを作成します。計算を組み合わせ、数の範囲を設定し、解答を別ページに印刷できます。",
+      },
+      ko: {
+        name: "수학 학습지 생성기",
+        description:
+          "덧셈, 뺄셈, 곱셈 또는 나눗셈 학습지를 만들어 인쇄하세요. 연산을 섞고 숫자 범위를 정하고 별도의 정답지를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Kerja Matematik",
+        description:
+          "Bina lembaran kerja matematik boleh cetak untuk tambah, tolak, darab atau bahagi. Gabungkan operasi, tetapkan julat nombor dan cetak skema jawapan berasingan.",
+      },
+      nl: {
+        name: "Rekenwerkblad maken",
+        description:
+          "Maak afdrukbare rekenwerkbladen met optellen, aftrekken, vermenigvuldigen of delen. Combineer bewerkingen, stel getalbereiken in en druk een apart antwoordblad af.",
+      },
+      no: {
+        name: "Lag arbeidsark i matematikk",
+        description:
+          "Lag utskrivbare arbeidsark med addisjon, subtraksjon, multiplikasjon eller divisjon. Bland regnearter, angi tallområder og skriv ut en egen fasit.",
+      },
+      pl: {
+        name: "Generator kart pracy z matematyki",
+        description:
+          "Twórz karty pracy do druku z dodawania, odejmowania, mnożenia lub dzielenia. Łącz działania, ustawiaj zakresy liczb i drukuj osobny klucz odpowiedzi.",
+      },
+      pt: {
+        name: "Gerador de atividades de matemática",
+        description:
+          "Crie atividades de matemática para imprimir com adição, subtração, multiplicação ou divisão. Misture operações, defina os intervalos e imprima um gabarito separado.",
+      },
+      ru: {
+        name: "Генератор заданий по математике",
+        description:
+          "Создавайте рабочие листы для печати со сложением, вычитанием, умножением или делением. Сочетайте действия, задавайте диапазоны чисел и печатайте ответы отдельно.",
+      },
+      sv: {
+        name: "Skapa arbetsblad i matematik",
+        description:
+          "Skapa utskrivbara arbetsblad med addition, subtraktion, multiplikation eller division. Blanda räknesätt, ange talområden och skriv ut ett separat facit.",
+      },
+      th: {
+        name: "เครื่องสร้างใบงานคณิตศาสตร์",
+        description:
+          "สร้างใบงานคณิตศาสตร์สำหรับพิมพ์ ทั้งบวก ลบ คูณ หรือหาร ผสมการคำนวณ กำหนดช่วงตัวเลข และพิมพ์เฉลยแยกหน้าได้",
+      },
+      tr: {
+        name: "Matematik Çalışma Kâğıdı Oluşturucu",
+        description:
+          "Toplama, çıkarma, çarpma veya bölme içeren yazdırılabilir matematik çalışma kâğıtları hazırlayın. İşlemleri karıştırın, sayı aralıklarını belirleyin ve ayrı bir cevap anahtarı yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo phiếu bài tập toán",
+        description:
+          "Tạo phiếu bài tập toán có thể in với phép cộng, trừ, nhân hoặc chia. Kết hợp các phép tính, đặt phạm vi số và in đáp án riêng.",
+      },
+      "zh-CN": {
+        name: "数学练习题生成器",
+        description:
+          "制作可打印的加减乘除数学练习题。混合运算、设置数字范围，并打印单独的答案页。",
+      },
+      "zh-TW": {
+        name: "數學練習題產生器",
+        description:
+          "製作可列印的加減乘除數學練習題。混合運算、設定數字範圍，並列印獨立的答案頁。",
+      },
+    },
+    relatedTools: [
+      "multiplication-chart",
+      "flashcard-maker",
+      "graph-paper-generator",
+    ],
   },
   "matrix-calculator": {
     slug: "matrix-calculator",

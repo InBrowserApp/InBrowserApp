@@ -1,0 +1,22 @@
+{
+  "operations": "Bewerkingen",
+  "add": "Optellen",
+  "subtract": "Aftrekken",
+  "multiply": "Vermenigvuldigen",
+  "divide": "Delen",
+  "limit": "Optellen en aftrekken tot",
+  "factor": "Tafels tot",
+  "count": "Opgaven",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "include": "Antwoordblad op een tweede pagina afdrukken",
+  "shuffle": "Nieuwe opgaven",
+  "changed": "Nieuwe opgaven gemaakt.",
+  "print": "Afdrukken of opslaan als PDF",
+  "sheet": "Werkblad",
+  "key": "Antwoordblad",
+  "title": "Rekenen oefenen",
+  "name": "Naam",
+  "date": "Datum",
+  "empty": "Kies minstens één bewerking om een werkblad te maken."
+}

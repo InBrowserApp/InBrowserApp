@@ -1,0 +1,22 @@
+{
+  "operations": "运算",
+  "add": "加法",
+  "subtract": "减法",
+  "multiply": "乘法",
+  "divide": "除法",
+  "limit": "加减法上限",
+  "factor": "乘法表上限",
+  "count": "题目数量",
+  "paper": "纸张大小",
+  "letter": "US Letter",
+  "include": "在第二页打印答案",
+  "shuffle": "换一组题",
+  "changed": "已生成新题目。",
+  "print": "打印或保存 PDF",
+  "sheet": "练习题",
+  "key": "答案",
+  "title": "算术练习",
+  "name": "姓名",
+  "date": "日期",
+  "empty": "请至少选择一种运算来生成练习题。"
+}

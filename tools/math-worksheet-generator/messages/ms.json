@@ -1,0 +1,22 @@
+{
+  "operations": "Operasi",
+  "add": "Tambah",
+  "subtract": "Tolak",
+  "multiply": "Darab",
+  "divide": "Bahagi",
+  "limit": "Tambah dan tolak hingga",
+  "factor": "Sifir hingga",
+  "count": "Soalan",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "include": "Cetak skema jawapan pada halaman kedua",
+  "shuffle": "Soalan baharu",
+  "changed": "Soalan baharu telah dijana.",
+  "print": "Cetak atau simpan PDF",
+  "sheet": "Lembaran kerja",
+  "key": "Skema jawapan",
+  "title": "Latihan aritmetik",
+  "name": "Nama",
+  "date": "Tarikh",
+  "empty": "Pilih sekurang-kurangnya satu operasi untuk menjana lembaran kerja."
+}

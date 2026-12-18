@@ -49130,6 +49130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "math-worksheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "de",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "en",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "es",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "he",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "id",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "it",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "no",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "th",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "math-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "matrix-calculator",
     language: "ar",
   },

@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องสร้างใบงานคณิตศาสตร์",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณเมทริกซ์",
     slug: "matrix-calculator",
   },

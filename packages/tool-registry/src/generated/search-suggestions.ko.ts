@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "수학 학습지 생성기",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "행렬 계산기",
     slug: "matrix-calculator",
   },

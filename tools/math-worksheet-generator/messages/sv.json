@@ -1,0 +1,22 @@
+{
+  "operations": "Räknesätt",
+  "add": "Addition",
+  "subtract": "Subtraktion",
+  "multiply": "Multiplikation",
+  "divide": "Division",
+  "limit": "Addition och subtraktion upp till",
+  "factor": "Multiplikationstabeller upp till",
+  "count": "Uppgifter",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "include": "Skriv ut facit på en andra sida",
+  "shuffle": "Nya uppgifter",
+  "changed": "Nya uppgifter skapade.",
+  "print": "Skriv ut eller spara som PDF",
+  "sheet": "Arbetsblad",
+  "key": "Facit",
+  "title": "Räkneövning",
+  "name": "Namn",
+  "date": "Datum",
+  "empty": "Välj minst ett räknesätt för att skapa ett arbetsblad."
+}

@@ -541,6 +541,7 @@
     "@tool/markdown-to-text-converter": "workspace:*",
     "@tool/markdown-to-word-converter": "workspace:*",
     "@tool/markdown-toc-generator": "workspace:*",
+    "@tool/math-worksheet-generator": "workspace:*",
     "@tool/matrix-calculator": "workspace:*",
     "@tool/maze-generator": "workspace:*",
     "@tool/mbox-to-eml-converter": "workspace:*",

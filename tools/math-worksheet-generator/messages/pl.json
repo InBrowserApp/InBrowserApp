@@ -1,0 +1,22 @@
+{
+  "operations": "Działania",
+  "add": "Dodawanie",
+  "subtract": "Odejmowanie",
+  "multiply": "Mnożenie",
+  "divide": "Dzielenie",
+  "limit": "Dodawanie i odejmowanie do",
+  "factor": "Tabliczka mnożenia do",
+  "count": "Zadania",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "include": "Drukuj odpowiedzi na drugiej stronie",
+  "shuffle": "Nowe zadania",
+  "changed": "Utworzono nowe zadania.",
+  "print": "Drukuj lub zapisz jako PDF",
+  "sheet": "Karta pracy",
+  "key": "Odpowiedzi",
+  "title": "Ćwiczenia rachunkowe",
+  "name": "Imię",
+  "date": "Data",
+  "empty": "Wybierz co najmniej jedno działanie, aby utworzyć kartę pracy."
+}

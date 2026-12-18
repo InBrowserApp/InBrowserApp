@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Lag arbeidsark i matematikk",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "Matrisekalkulator",
     slug: "matrix-calculator",
   },

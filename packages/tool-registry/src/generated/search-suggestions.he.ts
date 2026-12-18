@@ -2674,6 +2674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחולל דפי עבודה בחשבון",
+    slug: "math-worksheet-generator",
+  },
+  {
+    category: "math",
     name: "מחשבון מטריצות",
     slug: "matrix-calculator",
   },

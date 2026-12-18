@@ -1,0 +1,22 @@
+{
+  "operations": "Opérations",
+  "add": "Addition",
+  "subtract": "Soustraction",
+  "multiply": "Multiplication",
+  "divide": "Division",
+  "limit": "Additions et soustractions jusqu’à",
+  "factor": "Tables de multiplication jusqu’à",
+  "count": "Questions",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "include": "Imprimer le corrigé sur une deuxième page",
+  "shuffle": "Nouvelles questions",
+  "changed": "Nouvelles questions générées.",
+  "print": "Imprimer ou enregistrer en PDF",
+  "sheet": "Fiche d’exercices",
+  "key": "Corrigé",
+  "title": "Exercices de calcul",
+  "name": "Nom",
+  "date": "Date",
+  "empty": "Sélectionnez au moins une opération pour générer une fiche."
+}
