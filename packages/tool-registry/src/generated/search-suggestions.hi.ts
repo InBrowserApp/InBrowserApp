@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "फोटो कोलाज मेकर",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "फ़ोटो इंडेक्स शीट बनाएँ",
     slug: "photo-contact-sheet-generator",
   },

@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "صانع كولاج الصور",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "إنشاء ورقة فهرس الصور",
     slug: "photo-contact-sheet-generator",
   },

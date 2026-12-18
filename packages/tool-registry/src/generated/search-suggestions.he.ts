@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "יוצר קולאז׳ תמונות",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "מחולל דפי אינדקס לתמונות",
     slug: "photo-contact-sheet-generator",
   },

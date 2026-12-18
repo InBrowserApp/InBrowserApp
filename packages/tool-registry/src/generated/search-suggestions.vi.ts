@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Tạo ảnh ghép",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "Tạo bảng ảnh thu nhỏ",
     slug: "photo-contact-sheet-generator",
   },

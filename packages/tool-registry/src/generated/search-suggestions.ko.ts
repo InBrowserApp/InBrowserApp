@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "사진 콜라주 만들기",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "사진 밀착 인화 만들기",
     slug: "photo-contact-sheet-generator",
   },

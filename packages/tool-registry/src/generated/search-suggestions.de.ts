@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Fotocollage erstellen",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "Kontaktabzug erstellen",
     slug: "photo-contact-sheet-generator",
   },

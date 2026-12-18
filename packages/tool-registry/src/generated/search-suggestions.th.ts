@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "เครื่องทำภาพคอลลาจ",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "สร้างแผ่นรวมภาพขนาดย่อ",
     slug: "photo-contact-sheet-generator",
   },

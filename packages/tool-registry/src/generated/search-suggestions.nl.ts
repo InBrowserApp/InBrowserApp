@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Fotocollage maken",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "Contactblad maken",
     slug: "photo-contact-sheet-generator",
   },
