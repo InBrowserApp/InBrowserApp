@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "finance",
+    name: "Máy tính khấu hao",
+    slug: "depreciation-calculator",
+  },
+  {
     category: "image",
     name: "Mô phỏng độ sâu trường ảnh",
     slug: "depth-of-field-simulator",

@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "finance",
+    name: "Avskrivningskalkulator",
+    slug: "depreciation-calculator",
+  },
+  {
     category: "image",
     name: "Simulator for dybdeskarphet",
     slug: "depth-of-field-simulator",

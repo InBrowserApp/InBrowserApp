@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de depreciación",
+  "description": "Calcula la depreciación anual, la depreciación acumulada y el valor contable. Compara los métodos lineal, de saldo doblemente decreciente y de suma de dígitos de los años."
+}

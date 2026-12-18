@@ -240,6 +240,7 @@
     "@tool/dem-elevation-profile": "workspace:*",
     "@tool/density-calculator": "workspace:*",
     "@tool/dependency-tree-editor": "workspace:*",
+    "@tool/depreciation-calculator": "workspace:*",
     "@tool/depth-of-field-simulator": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dew-point-calculator": "workspace:*",

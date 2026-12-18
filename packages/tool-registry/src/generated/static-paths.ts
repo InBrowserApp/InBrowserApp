@@ -21438,6 +21438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "depreciation-calculator",
+    language: "ar",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "de",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "en",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "es",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "fr",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "he",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "hi",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "id",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "it",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "ja",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "ko",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "ms",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "nl",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "no",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "pl",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "pt",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "ru",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "sv",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "th",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "tr",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "vi",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "depreciation-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "depth-of-field-simulator",
     language: "ar",
   },

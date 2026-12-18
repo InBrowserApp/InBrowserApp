@@ -48,6 +48,7 @@ export {
   Droplets,
   ChartLine,
   ChartSpline,
+  TrendingDown,
   Circle,
   CircleDot,
   Coffee,

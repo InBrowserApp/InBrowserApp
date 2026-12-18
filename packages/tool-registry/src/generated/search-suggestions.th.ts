@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณค่าเสื่อมราคา",
+    slug: "depreciation-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องมือจำลองระยะชัดลึก",
     slug: "depth-of-field-simulator",
