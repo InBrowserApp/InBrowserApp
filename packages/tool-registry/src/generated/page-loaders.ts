@@ -889,6 +889,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "pie-chart-maker": () => import("@tool/pie-chart-maker/page"),
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
+  "place-card-maker": () => import("@tool/place-card-maker/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
   "playback-speed-calculator": () =>

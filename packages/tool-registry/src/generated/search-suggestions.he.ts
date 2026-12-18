@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "יוצר כרטיסי הושבה להדפסה",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "מחולל תמונות שומר מקום",
     slug: "placeholder-image-generator",

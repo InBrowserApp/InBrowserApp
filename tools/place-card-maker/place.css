@@ -1,0 +1,86 @@
+.place-face {
+  container-type: inline-size;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 90/42;
+  overflow: hidden;
+  font:
+    normal 1rem/1.35 Arial,
+    sans-serif;
+  white-space: pre;
+  print-color-adjust: exact;
+}
+.place-face svg {
+  width: 26%;
+  margin-bottom: 2cqw;
+}
+.place-face bdi + bdi {
+  margin-top: 1.5cqw;
+}
+.place-face span {
+  border-top: 0.4cqw solid currentColor;
+  width: 16%;
+  margin-top: 3cqw;
+}
+.place-print {
+  display: none;
+}
+@media print {
+  @page place-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page place-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .place-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .place-print) > :not(.place-print) {
+    display: none !important;
+  }
+  .place-print {
+    display: block;
+    page: place-a4;
+  }
+  .place-print[data-paper="letter"] {
+    page: place-letter;
+  }
+  .place-sheet {
+    display: grid;
+    grid-template-columns: 90mm 90mm;
+    grid-auto-rows: 84mm;
+    width: 180mm;
+    padding-top: 22.5mm;
+    margin-inline: auto;
+    break-inside: avoid;
+  }
+  .place-print[data-paper="letter"] .place-sheet {
+    padding-top: 13.7mm;
+  }
+  .place-sheet + .place-sheet {
+    break-before: page;
+  }
+  .place-pair {
+    position: relative;
+    outline: 0.2mm solid #666;
+  }
+  .place-pair::after {
+    position: absolute;
+    content: "";
+    top: 50%;
+    left: 0;
+    right: 0;
+    border-top: 0.2mm dashed #777;
+  }
+  .place-pair .place-face:first-child {
+    transform: rotate(180deg);
+  }
+}

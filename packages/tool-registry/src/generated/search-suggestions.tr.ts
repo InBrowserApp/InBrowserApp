@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir Yer Kartı Oluşturucu",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Yer Tutucu Görüntü Oluşturucu",
     slug: "placeholder-image-generator",

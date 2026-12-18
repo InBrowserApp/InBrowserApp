@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "เครื่องทำการ์ดชื่อที่นั่งสำหรับพิมพ์",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "ตัวสร้างภาพตัวยึดตำแหน่ง",
     slug: "placeholder-image-generator",

@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Creador de marcasitios imprimibles",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Generador de Imágenes de Marcador",
     slug: "placeholder-image-generator",

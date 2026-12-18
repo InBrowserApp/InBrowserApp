@@ -1,0 +1,23 @@
+{
+  "list": "Gjesteliste",
+  "hint": "Ett navn per linje, opptil 180 kort. Legg til bord eller en kort merknad etter |, eller lim inn to regnearkkolonner.",
+  "sample": "Anne Hansen | Bord 4\nLars Olsen | Bord 4\nNora Berg | Bord 5",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "design": "Design",
+  "classic": "Klassisk",
+  "botanical": "Botanisk",
+  "plain": "Minimalistisk",
+  "paper": "Papirstørrelse",
+  "preview": "Forhåndsvisning av brettet kort",
+  "sampleLabel": "Eksempelkort",
+  "previous": "Forrige kort",
+  "next": "Neste kort",
+  "count": "Kort {index} av {total}",
+  "sheets": "Ark som skal skrives ut: {count}",
+  "print": "Skriv ut eller lagre som PDF",
+  "instructions": "Skriv ut ensidig i 100 %. Klipp langs heltrukne linjer og brett langs stiplede linjer.",
+  "limit": "Bruk opptil 180 kort og 50 000 tegn per omgang.",
+  "invalid": "Sjekk linje {line}. Skriv inn et navn og høyst én valgfri opplysning.",
+  "long": "Forkort navnet eller opplysningen på linje {line} så den får plass."
+}

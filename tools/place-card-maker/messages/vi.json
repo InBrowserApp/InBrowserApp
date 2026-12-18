@@ -1,0 +1,23 @@
+{
+  "list": "Danh sách khách",
+  "hint": "Mỗi dòng một tên, tối đa 180 thẻ. Thêm bàn hoặc ghi chú ngắn sau | hoặc dán hai cột bảng tính.",
+  "sample": "Nguyễn Minh Anh | Bàn 4\nTrần Gia Huy | Bàn 4\nLê Thu Hà | Bàn 5",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "design": "Thiết kế",
+  "classic": "Cổ điển",
+  "botanical": "Hoa lá",
+  "plain": "Tối giản",
+  "paper": "Khổ giấy",
+  "preview": "Xem trước thẻ gấp",
+  "sampleLabel": "Thẻ mẫu",
+  "previous": "Thẻ trước",
+  "next": "Thẻ tiếp",
+  "count": "Thẻ {index} trên {total}",
+  "sheets": "Số tờ cần in: {count}",
+  "print": "In hoặc lưu PDF",
+  "instructions": "In một mặt ở tỷ lệ 100%. Cắt theo nét liền và gấp theo nét đứt.",
+  "limit": "Mỗi lần tối đa 180 thẻ và 50.000 ký tự.",
+  "invalid": "Kiểm tra dòng {line}. Nhập tên và tối đa một thông tin tùy chọn.",
+  "long": "Rút ngắn tên hoặc thông tin ở dòng {line} để vừa thẻ."
+}

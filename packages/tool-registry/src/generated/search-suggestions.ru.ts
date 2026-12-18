@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Создание рассадочных карточек для печати",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Генератор изображений-заполнителей",
     slug: "placeholder-image-generator",

@@ -1,0 +1,23 @@
+{
+  "list": "Senarai tetamu",
+  "hint": "Satu nama setiap baris, sehingga 180 kad. Tambah meja atau nota ringkas selepas | atau tampal dua lajur hamparan.",
+  "sample": "Aina Rahman | Meja 4\nAmir Hassan | Meja 4\nMaya Ali | Meja 5",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "design": "Reka bentuk",
+  "classic": "Klasik",
+  "botanical": "Botani",
+  "plain": "Minimal",
+  "paper": "Saiz kertas",
+  "preview": "Pratonton kad lipat",
+  "sampleLabel": "Kad contoh",
+  "previous": "Kad sebelumnya",
+  "next": "Kad seterusnya",
+  "count": "Kad {index} daripada {total}",
+  "sheets": "Helaian untuk dicetak: {count}",
+  "print": "Cetak atau simpan PDF",
+  "instructions": "Cetak sebelah sahaja pada skala 100%. Potong pada garis penuh dan lipat pada garis putus-putus.",
+  "limit": "Gunakan sehingga 180 kad dan 50,000 aksara setiap kelompok.",
+  "invalid": "Semak baris {line}. Masukkan nama dan paling banyak satu butiran pilihan.",
+  "long": "Pendekkan nama atau butiran pada baris {line} supaya muat."
+}

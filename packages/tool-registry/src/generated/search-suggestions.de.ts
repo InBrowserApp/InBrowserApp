@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Tischkarten zum Ausdrucken erstellen",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Platzhalter-Bildgenerator",
     slug: "placeholder-image-generator",

@@ -1,0 +1,23 @@
+{
+  "list": "Lista degli invitati",
+  "hint": "Un nome per riga, fino a 180 cartoncini. Aggiungi un tavolo o una breve nota dopo | oppure incolla due colonne di un foglio di calcolo.",
+  "sample": "Giulia Rossi | Tavolo 4\nMarco Bianchi | Tavolo 4\nAnna Romano | Tavolo 5",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "design": "Design",
+  "classic": "Classico",
+  "botanical": "Botanico",
+  "plain": "Minimal",
+  "paper": "Formato carta",
+  "preview": "Anteprima del segnaposto piegato",
+  "sampleLabel": "Segnaposto di esempio",
+  "previous": "Segnaposto precedente",
+  "next": "Segnaposto successivo",
+  "count": "Cartoncino {index} di {total}",
+  "sheets": "Fogli da stampare: {count}",
+  "print": "Stampa o salva PDF",
+  "instructions": "Stampa solo fronte al 100%. Taglia lungo le linee continue e piega lungo quelle tratteggiate.",
+  "limit": "Usa fino a 180 cartoncini e 50.000 caratteri per gruppo.",
+  "invalid": "Controlla la riga {line}. Inserisci un nome e al massimo un dettaglio facoltativo.",
+  "long": "Accorcia il nome o il dettaglio alla riga {line} per farlo entrare nel cartoncino."
+}

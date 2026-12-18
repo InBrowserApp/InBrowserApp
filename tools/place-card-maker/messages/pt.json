@@ -1,0 +1,23 @@
+{
+  "list": "Lista de convidados",
+  "hint": "Um nome por linha, até 180 cartões. Adicione uma mesa ou nota curta após | ou cole duas colunas de uma planilha.",
+  "sample": "Ana Silva | Mesa 4\nPedro Santos | Mesa 4\nMariana Costa | Mesa 5",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "design": "Design",
+  "classic": "Clássico",
+  "botanical": "Botânico",
+  "plain": "Minimalista",
+  "paper": "Tamanho do papel",
+  "preview": "Prévia do cartão dobrado",
+  "sampleLabel": "Cartão de exemplo",
+  "previous": "Cartão anterior",
+  "next": "Próximo cartão",
+  "count": "Cartão {index} de {total}",
+  "sheets": "Folhas para imprimir: {count}",
+  "print": "Imprimir ou salvar PDF",
+  "instructions": "Imprima em um lado, a 100%. Corte nas linhas contínuas e dobre nas linhas tracejadas.",
+  "limit": "Use até 180 cartões e 50.000 caracteres por lote.",
+  "invalid": "Confira a linha {line}. Digite um nome e no máximo um detalhe opcional.",
+  "long": "Encurte o nome ou detalhe na linha {line} para caber no cartão."
+}

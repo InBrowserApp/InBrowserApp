@@ -1,0 +1,23 @@
+{
+  "list": "Gästlista",
+  "hint": "Ett namn per rad, högst 180 kort. Lägg till bord eller en kort uppgift efter | eller klistra in två kalkylbladskolumner.",
+  "sample": "Anna Berg | Bord 4\nErik Lind | Bord 4\nMaja Svensson | Bord 5",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "design": "Design",
+  "classic": "Klassisk",
+  "botanical": "Botanisk",
+  "plain": "Minimalistisk",
+  "paper": "Pappersstorlek",
+  "preview": "Förhandsvisning av vikt kort",
+  "sampleLabel": "Exempelkort",
+  "previous": "Föregående kort",
+  "next": "Nästa kort",
+  "count": "Kort {index} av {total}",
+  "sheets": "Ark att skriva ut: {count}",
+  "print": "Skriv ut eller spara som PDF",
+  "instructions": "Skriv ut enkelsidigt i 100 %. Klipp längs heldragna linjer och vik längs streckade linjer.",
+  "limit": "Använd högst 180 kort och 50 000 tecken per omgång.",
+  "invalid": "Kontrollera rad {line}. Ange ett namn och högst en valfri uppgift.",
+  "long": "Korta namnet eller uppgiften på rad {line} så att den får plats."
+}
