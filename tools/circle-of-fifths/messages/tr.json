@@ -1,0 +1,13 @@
+{
+  "wheel": "Beşliler çemberi",
+  "hint": "Bir çift seçin. Majör tonlar dışta, ilgili minörleri içtedir.",
+  "signature": "Donanım",
+  "none": "Diyez veya bemol yok",
+  "major": "Majör",
+  "minor": "Doğal minör",
+  "notes": "Dizi notaları",
+  "chords": "Diyatonik üçlü akorlar",
+  "play": "Diziyi çal",
+  "stop": "Durdur",
+  "error": "Dizi çalınamadı. Tarayıcınızın ses ayarlarını kontrol edip yeniden deneyin."
+}

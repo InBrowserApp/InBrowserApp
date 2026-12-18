@@ -202,6 +202,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cidrs-merger-excluder": () => import("@tool/cidrs-merger-excluder/page"),
   "circle-calculator": () => import("@tool/circle-calculator/page"),
   "circle-image-cropper": () => import("@tool/circle-image-cropper/page"),
+  "circle-of-fifths": () => import("@tool/circle-of-fifths/page"),
   "cityhash64-hash-text-or-file": () =>
     import("@tool/cityhash64-hash-text-or-file/page"),
   "classroom-seating-chart-maker": () =>

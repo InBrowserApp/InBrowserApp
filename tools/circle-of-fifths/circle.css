@@ -1,0 +1,68 @@
+.fifths-wheel {
+  container-type: inline-size;
+  position: relative;
+  isolation: isolate;
+  border-radius: 50%;
+  overflow: hidden;
+  width: 100%;
+  max-width: 28rem;
+  aspect-ratio: 1;
+  background: var(--background);
+}
+.fifths-sector {
+  position: absolute;
+  top: 0;
+  left: 36.603%;
+  width: 26.794%;
+  height: 32%;
+  transform-origin: 50% 156.25%;
+  clip-path: polygon(1% 0, 99% 0, 67% 100%, 33% 100%);
+  cursor: pointer;
+  background: radial-gradient(
+    circle at 50% 156.25%,
+    var(--muted) 0 62.2%,
+    color-mix(in srgb, var(--foreground) 13%, var(--background)) 62.2%
+  );
+}
+.fifths-sector:hover {
+  background: color-mix(in srgb, var(--foreground) 22%, var(--background));
+}
+.fifths-sector[aria-pressed="true"] {
+  background: #11675d;
+  color: white;
+}
+.dark .fifths-sector[aria-pressed="true"] {
+  background: #6ce1ca;
+  color: #052f2b;
+}
+.fifths-sector:focus-visible span {
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+.fifths-sector span {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset-inline: 0;
+  height: 50%;
+  top: 0;
+  font-size: 5.6cqw;
+  font-weight: 650;
+  line-height: 1;
+}
+.fifths-sector span + span {
+  top: 50%;
+  font-size: 4.1cqw;
+  font-weight: 500;
+}
+.fifths-center {
+  position: absolute;
+  inset: 17.8%;
+  border-radius: 50%;
+  pointer-events: none;
+  border: 2px solid var(--background);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.8cqw;
+}

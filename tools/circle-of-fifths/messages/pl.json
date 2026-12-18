@@ -1,0 +1,13 @@
+{
+  "wheel": "Koło kwintowe",
+  "hint": "Wybierz parę. Tonacje durowe są na zewnątrz, a równoległe molowe wewnątrz.",
+  "signature": "Znaki przykluczowe",
+  "none": "Bez krzyżyków i bemoli",
+  "major": "Dur",
+  "minor": "Moll naturalny",
+  "notes": "Dźwięki gamy",
+  "chords": "Trójdźwięki diatoniczne",
+  "play": "Odtwórz gamę",
+  "stop": "Zatrzymaj",
+  "error": "Nie udało się odtworzyć gamy. Sprawdź ustawienia dźwięku przeglądarki i spróbuj ponownie."
+}

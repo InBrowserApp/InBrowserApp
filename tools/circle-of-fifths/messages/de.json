@@ -1,0 +1,13 @@
+{
+  "wheel": "Quintenzirkel",
+  "hint": "Wähle ein Paar. Dur steht außen, die Mollparallele innen.",
+  "signature": "Vorzeichen",
+  "none": "Keine Kreuze oder Bs",
+  "major": "Dur",
+  "minor": "Natürliches Moll",
+  "notes": "Tonleitertöne",
+  "chords": "Leitereigene Dreiklänge",
+  "play": "Tonleiter abspielen",
+  "stop": "Stopp",
+  "error": "Die Tonleiter konnte nicht abgespielt werden. Prüfe die Audioeinstellungen deines Browsers und versuche es erneut."
+}

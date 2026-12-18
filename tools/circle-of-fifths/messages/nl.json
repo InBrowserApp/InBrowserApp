@@ -1,0 +1,13 @@
+{
+  "wheel": "Kwintencirkel",
+  "hint": "Kies een paar. Majeur staat buiten en de parallelle mineurtoonsoort binnen.",
+  "signature": "Voortekening",
+  "none": "Geen kruisen of mollen",
+  "major": "Majeur",
+  "minor": "Natuurlijk mineur",
+  "notes": "Tonen van de toonladder",
+  "chords": "Toonladderdrieklanken",
+  "play": "Toonladder afspelen",
+  "stop": "Stoppen",
+  "error": "De toonladder kon niet worden afgespeeld. Controleer de audio-instellingen van je browser en probeer opnieuw."
+}
