@@ -1,0 +1,19 @@
+{
+  "dividend": "被除数",
+  "divisor": "除数",
+  "quotient": "商",
+  "remainder": "余数",
+  "clear": "清除",
+  "example": "使用示例",
+  "invalid": "请输入 1 至 12 位数字，不要使用分隔符。",
+  "zero": "除数不能为零。",
+  "check": "验算",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "无法复制",
+  "diagram": "除法竖式",
+  "steps": "逐步计算",
+  "start": "从 {part} 开始。",
+  "bring": "把下一位 {digit} 移下来，得到 {part}。",
+  "write": "这一位商 {digit}。"
+}

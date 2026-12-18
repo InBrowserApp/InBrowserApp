@@ -1,0 +1,19 @@
+{
+  "dividend": "Dividend",
+  "divisor": "Divisor",
+  "quotient": "Quotient",
+  "remainder": "Remainder",
+  "clear": "Clear",
+  "example": "Use example",
+  "invalid": "Use 1 to 12 digits without separators.",
+  "zero": "The divisor cannot be zero.",
+  "check": "Check",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Couldn’t copy",
+  "diagram": "Long division",
+  "steps": "Step by step",
+  "start": "Start with {part}.",
+  "bring": "Bring down {digit} to get {part}.",
+  "write": "Write {digit} in the quotient."
+}

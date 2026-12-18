@@ -1,0 +1,19 @@
+{
+  "dividend": "Nombor yang dibahagi",
+  "divisor": "Pembahagi",
+  "quotient": "Hasil bahagi",
+  "remainder": "Baki",
+  "clear": "Kosongkan",
+  "example": "Gunakan contoh",
+  "invalid": "Gunakan 1 hingga 12 digit tanpa pemisah.",
+  "zero": "Pembahagi tidak boleh sifar.",
+  "check": "Semak",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "diagram": "Bahagi panjang",
+  "steps": "Langkah demi langkah",
+  "start": "Mulakan dengan {part}.",
+  "bring": "Turunkan {digit} untuk mendapat {part}.",
+  "write": "Tulis {digit} dalam hasil bahagi."
+}

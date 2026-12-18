@@ -1,0 +1,19 @@
+{
+  "dividend": "나누어지는 수",
+  "divisor": "나누는 수",
+  "quotient": "몫",
+  "remainder": "나머지",
+  "clear": "지우기",
+  "example": "예제 사용",
+  "invalid": "구분 기호 없이 1~12자리 숫자를 입력하세요.",
+  "zero": "나누는 수는 0이 될 수 없습니다.",
+  "check": "검산",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사하지 못했습니다",
+  "diagram": "나눗셈 세로셈",
+  "steps": "단계별 풀이",
+  "start": "{part}부터 시작합니다.",
+  "bring": "다음 숫자 {digit}까지 내리면 {part}입니다.",
+  "write": "몫에 쓸 숫자는 {digit}입니다."
+}

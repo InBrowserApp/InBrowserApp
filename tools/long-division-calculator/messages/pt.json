@@ -1,0 +1,19 @@
+{
+  "dividend": "Dividendo",
+  "divisor": "Divisor",
+  "quotient": "Quociente",
+  "remainder": "Resto",
+  "clear": "Limpar",
+  "example": "Usar exemplo",
+  "invalid": "Use de 1 a 12 algarismos sem separadores.",
+  "zero": "O divisor não pode ser zero.",
+  "check": "Verificação",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "diagram": "Divisão armada",
+  "steps": "Passo a passo",
+  "start": "Comece com {part}.",
+  "bring": "Abaixe {digit} para obter {part}.",
+  "write": "Escreva {digit} no quociente."
+}

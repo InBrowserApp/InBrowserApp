@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "logic-circuit-simulator",
   },
   {
+    category: "math",
+    name: "Калькулятор деления столбиком",
+    slug: "long-division-calculator",
+  },
+  {
     category: "text",
     name: "Генератор Lorem Ipsum",
     slug: "lorem-ipsum-generator",

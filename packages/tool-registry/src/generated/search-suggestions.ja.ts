@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "logic-circuit-simulator",
   },
   {
+    category: "math",
+    name: "筆算の割り算計算機",
+    slug: "long-division-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum ジェネレーター",
     slug: "lorem-ipsum-generator",

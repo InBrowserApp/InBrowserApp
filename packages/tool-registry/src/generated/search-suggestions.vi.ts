@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "logic-circuit-simulator",
   },
   {
+    category: "math",
+    name: "Máy tính chia dài",
+    slug: "long-division-calculator",
+  },
+  {
     category: "text",
     name: "Trình tạo Lorem Ipsum",
     slug: "lorem-ipsum-generator",

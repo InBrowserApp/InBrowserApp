@@ -1,0 +1,19 @@
+{
+  "dividend": "Dividend",
+  "divisor": "Divisor",
+  "quotient": "Quotient",
+  "remainder": "Rest",
+  "clear": "Leeren",
+  "example": "Beispiel verwenden",
+  "invalid": "Verwende 1 bis 12 Ziffern ohne Trennzeichen.",
+  "zero": "Der Divisor darf nicht null sein.",
+  "check": "Probe",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "diagram": "Schriftliche Division",
+  "steps": "Schritt für Schritt",
+  "start": "Beginne mit {part}.",
+  "bring": "Hole {digit} herunter, sodass {part} entsteht.",
+  "write": "Schreibe {digit} in den Quotienten."
+}

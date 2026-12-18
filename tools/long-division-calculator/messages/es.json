@@ -1,0 +1,19 @@
+{
+  "dividend": "Dividendo",
+  "divisor": "Divisor",
+  "quotient": "Cociente",
+  "remainder": "Resto",
+  "clear": "Borrar",
+  "example": "Usar ejemplo",
+  "invalid": "Usa de 1 a 12 cifras sin separadores.",
+  "zero": "El divisor no puede ser cero.",
+  "check": "Comprobación",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "diagram": "División larga",
+  "steps": "Paso a paso",
+  "start": "Empieza con {part}.",
+  "bring": "Baja {digit} para obtener {part}.",
+  "write": "Escribe {digit} en el cociente."
+}

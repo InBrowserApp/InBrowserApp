@@ -1,0 +1,19 @@
+{
+  "dividend": "Bilangan yang dibagi",
+  "divisor": "Pembagi",
+  "quotient": "Hasil bagi",
+  "remainder": "Sisa",
+  "clear": "Hapus",
+  "example": "Gunakan contoh",
+  "invalid": "Gunakan 1 hingga 12 digit tanpa pemisah.",
+  "zero": "Pembagi tidak boleh nol.",
+  "check": "Periksa",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "diagram": "Pembagian bersusun",
+  "steps": "Langkah demi langkah",
+  "start": "Mulai dengan {part}.",
+  "bring": "Turunkan {digit} untuk mendapatkan {part}.",
+  "write": "Tulis {digit} pada hasil bagi."
+}

@@ -49498,6 +49498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "long-division-calculator",
+    language: "ar",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "de",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "en",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "es",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "fr",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "he",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "hi",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "id",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "it",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "ja",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "ko",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "ms",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "nl",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "no",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "pl",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "pt",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "ru",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "sv",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "th",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "tr",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "vi",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "long-division-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "lorem-ipsum-generator",
     language: "ar",
   },

@@ -1,0 +1,19 @@
+{
+  "dividend": "Dzielna",
+  "divisor": "Dzielnik",
+  "quotient": "Iloraz",
+  "remainder": "Reszta",
+  "clear": "Wyczyść",
+  "example": "Użyj przykładu",
+  "invalid": "Użyj od 1 do 12 cyfr bez separatorów.",
+  "zero": "Dzielnik nie może być zerem.",
+  "check": "Sprawdzenie",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "diagram": "Dzielenie pisemne",
+  "steps": "Krok po kroku",
+  "start": "Zacznij od {part}.",
+  "bring": "Sprowadź cyfrę {digit}, otrzymując {part}.",
+  "write": "Wpisz {digit} w ilorazie."
+}
