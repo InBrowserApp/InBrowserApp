@@ -104090,6 +104090,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["pdf-protection"],
   },
   {
+    slug: "rental-yield-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "rental yield",
+      "gross yield",
+      "net yield",
+      "buy to let",
+      "rental property",
+      "vacancy rate",
+      "net operating income",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد الإيجاري",
+        description:
+          "احسب العائد الإيجاري الإجمالي والصافي من سعر الشراء والإيجار، واعرف أثر الشغور وتكاليف الشراء والمصاريف قبل التمويل وضريبة الدخل.",
+      },
+      de: {
+        name: "Mietrendite-Rechner",
+        description:
+          "Berechne Brutto- und Nettomietrendite aus Kaufpreis und Miete. Sieh, wie Leerstand, Kaufnebenkosten und jährliche Ausgaben den Ertrag vor Finanzierung und Einkommensteuer beeinflussen.",
+      },
+      en: {
+        name: "Rental Yield Calculator",
+        description:
+          "Calculate gross and net rental yield from purchase price and rent. See how vacancy, buying costs and annual expenses affect income before financing and income tax.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad del alquiler",
+        description:
+          "Calcula la rentabilidad bruta y neta del alquiler a partir del precio de compra y la renta. Comprueba cómo afectan la desocupación, los gastos de compra y los gastos anuales a los ingresos antes de financiación e impuestos sobre la renta.",
+      },
+      fr: {
+        name: "Calculatrice de rendement locatif",
+        description:
+          "Calculez le rendement locatif brut et net à partir du prix d’achat et du loyer. Mesurez l’effet de la vacance, des frais d’achat et des charges annuelles sur les revenus avant financement et impôt sur le revenu.",
+      },
+      he: {
+        name: "מחשבון תשואת שכירות",
+        description:
+          "חשבו תשואת שכירות ברוטו ונטו לפי מחיר הרכישה ודמי השכירות, וראו את השפעת התקופות ללא שוכר, עלויות הרכישה וההוצאות לפני מימון ומס הכנסה.",
+      },
+      hi: {
+        name: "रेंटल यील्ड कैलकुलेटर",
+        description:
+          "खरीद मूल्य और किराए से सकल और शुद्ध किराया प्रतिफल निकालें। वित्तपोषण और आयकर से पहले खाली अवधि, खरीद लागत और सालाना खर्च का असर देखें।",
+      },
+      id: {
+        name: "Kalkulator Rental Yield",
+        description:
+          "Hitung imbal hasil sewa bruto dan neto dari harga beli dan sewa. Lihat dampak kekosongan, biaya pembelian, dan biaya tahunan sebelum pembiayaan dan pajak penghasilan.",
+      },
+      it: {
+        name: "Calcolatore rendimento da affitto",
+        description:
+          "Calcola il rendimento lordo e netto da locazione in base al prezzo d’acquisto e al canone. Scopri l’effetto di sfitto, costi d’acquisto e spese annuali sui redditi prima di finanziamento e imposte sul reddito.",
+      },
+      ja: {
+        name: "不動産賃貸利回り計算",
+        description:
+          "購入価格と家賃から表面利回りと実質利回りを計算。空室、購入諸費用、年間経費が融資・所得税控除前の収入に与える影響を確認できます。",
+      },
+      ko: {
+        name: "임대 수익률 계산기",
+        description:
+          "매입가와 임대료로 표면 및 순 임대 수익률을 계산하고 공실, 취득비와 연간 비용의 영향을 확인하세요. 금융비용과 소득세는 제외됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Sewa",
+        description:
+          "Kira pulangan sewa kasar dan bersih daripada harga beli dan sewa. Lihat kesan kekosongan, kos pembelian dan perbelanjaan tahunan sebelum pembiayaan dan cukai pendapatan.",
+      },
+      nl: {
+        name: "Huurrendement berekenen",
+        description:
+          "Bereken bruto en netto huurrendement uit aankoopprijs en huur. Bekijk het effect van leegstand, aankoopkosten en jaarlijkse uitgaven vóór financiering en inkomstenbelasting.",
+      },
+      no: {
+        name: "Kalkulator for utleieavkastning",
+        description:
+          "Beregn brutto og netto utleieavkastning fra kjøpesum og leie. Se hvordan ledighet, kjøpskostnader og årlige utgifter påvirker inntekten før finansiering og inntektsskatt.",
+      },
+      pl: {
+        name: "Kalkulator rentowności najmu",
+        description:
+          "Oblicz rentowność najmu brutto i netto na podstawie ceny zakupu i czynszu. Zobacz wpływ pustostanów, kosztów zakupu i rocznych wydatków przed finansowaniem i podatkiem dochodowym.",
+      },
+      pt: {
+        name: "Calculadora de rentabilidade de aluguel",
+        description:
+          "Calcule a rentabilidade bruta e líquida do aluguel com base no preço de compra e no aluguel. Veja o efeito da vacância, dos custos de compra e das despesas anuais sobre a renda antes do financiamento e do imposto de renda.",
+      },
+      ru: {
+        name: "Калькулятор доходности аренды",
+        description:
+          "Рассчитайте валовую и чистую доходность аренды по цене покупки и арендной плате. Узнайте влияние простоя и расходов до учёта финансирования и подоходного налога.",
+      },
+      sv: {
+        name: "Kalkylator för hyresavkastning",
+        description:
+          "Beräkna brutto- och nettoavkastning från inköpspris och hyra. Se hur vakans, köpkostnader och årliga utgifter påverkar intäkten före finansiering och inkomstskatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนค่าเช่า",
+        description:
+          "คำนวณผลตอบแทนค่าเช่าขั้นต้นและสุทธิจากราคาซื้อและค่าเช่า ดูผลของห้องว่าง ค่าใช้จ่ายซื้อและค่าใช้จ่ายรายปีก่อนค่ากู้และภาษีเงินได้",
+      },
+      tr: {
+        name: "Kira Getirisi Hesaplama",
+        description:
+          "Satın alma fiyatı ve kiradan brüt ve net kira getirisini hesaplayın. Boş kalma, satın alma masrafları ve yıllık giderlerin finansman ve gelir vergisi öncesi geliri nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất lợi nhuận cho thuê",
+        description:
+          "Tính tỷ suất cho thuê gộp và ròng từ giá mua và tiền thuê, xem ảnh hưởng của thời gian trống, chi phí mua và vận hành trước chi phí vay và thuế thu nhập.",
+      },
+      "zh-CN": {
+        name: "租金回报率计算器",
+        description:
+          "根据购入价格和租金计算毛租金回报率与净租金回报率，查看空置、购置费用和年度支出的影响；不含融资和所得税。",
+      },
+      "zh-TW": {
+        name: "租金報酬率計算機",
+        description:
+          "依購買價格和租金計算毛租金報酬率與淨租金報酬率，查看空置、購置費用和年度支出的影響；不含融資與所得稅。",
+      },
+    },
+    relatedTools: [
+      "mortgage-calculator",
+      "net-worth-calculator",
+      "npv-calculator",
+    ],
+  },
+  {
     slug: "resistor-color-code-calculator",
     category: "science",
     secondaryCategories: ["developer"],
@@ -241070,6 +241206,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["pdf-protection"],
+  },
+  "rental-yield-calculator": {
+    slug: "rental-yield-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "rental yield",
+      "gross yield",
+      "net yield",
+      "buy to let",
+      "rental property",
+      "vacancy rate",
+      "net operating income",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد الإيجاري",
+        description:
+          "احسب العائد الإيجاري الإجمالي والصافي من سعر الشراء والإيجار، واعرف أثر الشغور وتكاليف الشراء والمصاريف قبل التمويل وضريبة الدخل.",
+      },
+      de: {
+        name: "Mietrendite-Rechner",
+        description:
+          "Berechne Brutto- und Nettomietrendite aus Kaufpreis und Miete. Sieh, wie Leerstand, Kaufnebenkosten und jährliche Ausgaben den Ertrag vor Finanzierung und Einkommensteuer beeinflussen.",
+      },
+      en: {
+        name: "Rental Yield Calculator",
+        description:
+          "Calculate gross and net rental yield from purchase price and rent. See how vacancy, buying costs and annual expenses affect income before financing and income tax.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad del alquiler",
+        description:
+          "Calcula la rentabilidad bruta y neta del alquiler a partir del precio de compra y la renta. Comprueba cómo afectan la desocupación, los gastos de compra y los gastos anuales a los ingresos antes de financiación e impuestos sobre la renta.",
+      },
+      fr: {
+        name: "Calculatrice de rendement locatif",
+        description:
+          "Calculez le rendement locatif brut et net à partir du prix d’achat et du loyer. Mesurez l’effet de la vacance, des frais d’achat et des charges annuelles sur les revenus avant financement et impôt sur le revenu.",
+      },
+      he: {
+        name: "מחשבון תשואת שכירות",
+        description:
+          "חשבו תשואת שכירות ברוטו ונטו לפי מחיר הרכישה ודמי השכירות, וראו את השפעת התקופות ללא שוכר, עלויות הרכישה וההוצאות לפני מימון ומס הכנסה.",
+      },
+      hi: {
+        name: "रेंटल यील्ड कैलकुलेटर",
+        description:
+          "खरीद मूल्य और किराए से सकल और शुद्ध किराया प्रतिफल निकालें। वित्तपोषण और आयकर से पहले खाली अवधि, खरीद लागत और सालाना खर्च का असर देखें।",
+      },
+      id: {
+        name: "Kalkulator Rental Yield",
+        description:
+          "Hitung imbal hasil sewa bruto dan neto dari harga beli dan sewa. Lihat dampak kekosongan, biaya pembelian, dan biaya tahunan sebelum pembiayaan dan pajak penghasilan.",
+      },
+      it: {
+        name: "Calcolatore rendimento da affitto",
+        description:
+          "Calcola il rendimento lordo e netto da locazione in base al prezzo d’acquisto e al canone. Scopri l’effetto di sfitto, costi d’acquisto e spese annuali sui redditi prima di finanziamento e imposte sul reddito.",
+      },
+      ja: {
+        name: "不動産賃貸利回り計算",
+        description:
+          "購入価格と家賃から表面利回りと実質利回りを計算。空室、購入諸費用、年間経費が融資・所得税控除前の収入に与える影響を確認できます。",
+      },
+      ko: {
+        name: "임대 수익률 계산기",
+        description:
+          "매입가와 임대료로 표면 및 순 임대 수익률을 계산하고 공실, 취득비와 연간 비용의 영향을 확인하세요. 금융비용과 소득세는 제외됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Sewa",
+        description:
+          "Kira pulangan sewa kasar dan bersih daripada harga beli dan sewa. Lihat kesan kekosongan, kos pembelian dan perbelanjaan tahunan sebelum pembiayaan dan cukai pendapatan.",
+      },
+      nl: {
+        name: "Huurrendement berekenen",
+        description:
+          "Bereken bruto en netto huurrendement uit aankoopprijs en huur. Bekijk het effect van leegstand, aankoopkosten en jaarlijkse uitgaven vóór financiering en inkomstenbelasting.",
+      },
+      no: {
+        name: "Kalkulator for utleieavkastning",
+        description:
+          "Beregn brutto og netto utleieavkastning fra kjøpesum og leie. Se hvordan ledighet, kjøpskostnader og årlige utgifter påvirker inntekten før finansiering og inntektsskatt.",
+      },
+      pl: {
+        name: "Kalkulator rentowności najmu",
+        description:
+          "Oblicz rentowność najmu brutto i netto na podstawie ceny zakupu i czynszu. Zobacz wpływ pustostanów, kosztów zakupu i rocznych wydatków przed finansowaniem i podatkiem dochodowym.",
+      },
+      pt: {
+        name: "Calculadora de rentabilidade de aluguel",
+        description:
+          "Calcule a rentabilidade bruta e líquida do aluguel com base no preço de compra e no aluguel. Veja o efeito da vacância, dos custos de compra e das despesas anuais sobre a renda antes do financiamento e do imposto de renda.",
+      },
+      ru: {
+        name: "Калькулятор доходности аренды",
+        description:
+          "Рассчитайте валовую и чистую доходность аренды по цене покупки и арендной плате. Узнайте влияние простоя и расходов до учёта финансирования и подоходного налога.",
+      },
+      sv: {
+        name: "Kalkylator för hyresavkastning",
+        description:
+          "Beräkna brutto- och nettoavkastning från inköpspris och hyra. Se hur vakans, köpkostnader och årliga utgifter påverkar intäkten före finansiering och inkomstskatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนค่าเช่า",
+        description:
+          "คำนวณผลตอบแทนค่าเช่าขั้นต้นและสุทธิจากราคาซื้อและค่าเช่า ดูผลของห้องว่าง ค่าใช้จ่ายซื้อและค่าใช้จ่ายรายปีก่อนค่ากู้และภาษีเงินได้",
+      },
+      tr: {
+        name: "Kira Getirisi Hesaplama",
+        description:
+          "Satın alma fiyatı ve kiradan brüt ve net kira getirisini hesaplayın. Boş kalma, satın alma masrafları ve yıllık giderlerin finansman ve gelir vergisi öncesi geliri nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất lợi nhuận cho thuê",
+        description:
+          "Tính tỷ suất cho thuê gộp và ròng từ giá mua và tiền thuê, xem ảnh hưởng của thời gian trống, chi phí mua và vận hành trước chi phí vay và thuế thu nhập.",
+      },
+      "zh-CN": {
+        name: "租金回报率计算器",
+        description:
+          "根据购入价格和租金计算毛租金回报率与净租金回报率，查看空置、购置费用和年度支出的影响；不含融资和所得税。",
+      },
+      "zh-TW": {
+        name: "租金報酬率計算機",
+        description:
+          "依購買價格和租金計算毛租金報酬率與淨租金報酬率，查看空置、購置費用和年度支出的影響；不含融資與所得稅。",
+      },
+    },
+    relatedTools: [
+      "mortgage-calculator",
+      "net-worth-calculator",
+      "npv-calculator",
+    ],
   },
   "resistor-color-code-calculator": {
     slug: "resistor-color-code-calculator",

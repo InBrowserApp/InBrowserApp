@@ -3923,6 +3923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "finance",
+    name: "Calculatrice de rendement locatif",
+    slug: "rental-yield-calculator",
+  },
+  {
     category: "science",
     name: "Calculateur de code couleur des résistances",
     slug: "resistor-color-code-calculator",

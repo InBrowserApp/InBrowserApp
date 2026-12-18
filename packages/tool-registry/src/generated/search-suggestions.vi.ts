@@ -3923,6 +3923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ suất lợi nhuận cho thuê",
+    slug: "rental-yield-calculator",
+  },
+  {
     category: "science",
     name: "Máy tính mã màu điện trở",
     slug: "resistor-color-code-calculator",
