@@ -503,6 +503,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "html-color-names": () => import("@tool/html-color-names/page"),
   "html-entity-encoder-decoder": () =>
     import("@tool/html-entity-encoder-decoder/page"),
+  "html-to-csv-converter": () => import("@tool/html-to-csv-converter/page"),
   "html-to-markdown-converter": () =>
     import("@tool/html-to-markdown-converter/page"),
   "html-to-pdf-converter": () => import("@tool/html-to-pdf-converter/page"),

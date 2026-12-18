@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de tabla HTML a CSV",
+  "description": "Pega una tabla HTML o abre un archivo HTML local. Selecciona una tabla, previsualiza sus filas y copia o descarga un CSV UTF-8. Tus datos permanecen en el navegador."
+}

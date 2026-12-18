@@ -53781,6 +53781,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unicode-escape-unescape", "url-component-encoder-decoder"],
   },
   {
+    slug: "html-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "table-2",
+    tags: [
+      "HTML to CSV",
+      "HTML table",
+      "extract table",
+      "web table",
+      "spreadsheet",
+      "Excel",
+      "table to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "محول جدول HTML إلى CSV",
+        description:
+          "الصق جدول HTML أو افتح ملف HTML محليًا. اختر جدولًا وعاين صفوفه وانسخ CSV بترميز UTF-8 أو نزّله. تبقى بياناتك في متصفحك.",
+      },
+      de: {
+        name: "HTML-Tabelle in CSV umwandeln",
+        description:
+          "Füge eine HTML-Tabelle ein oder öffne eine lokale HTML-Datei. Wähle eine Tabelle, prüfe die Vorschau und kopiere oder lade UTF-8-CSV herunter. Deine Daten bleiben im Browser.",
+      },
+      en: {
+        name: "HTML Table to CSV Converter",
+        description:
+          "Paste an HTML table or open a local HTML file. Select a table, preview its rows and copy or download a UTF-8 CSV. Your data stays in your browser.",
+      },
+      es: {
+        name: "Convertidor de tabla HTML a CSV",
+        description:
+          "Pega una tabla HTML o abre un archivo HTML local. Selecciona una tabla, previsualiza sus filas y copia o descarga un CSV UTF-8. Tus datos permanecen en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur de tableau HTML en CSV",
+        description:
+          "Collez un tableau HTML ou ouvrez un fichier HTML local. Sélectionnez un tableau, prévisualisez ses lignes et copiez ou téléchargez un CSV UTF-8. Vos données restent dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר טבלת HTML ל־CSV",
+        description:
+          "הדביקו טבלת HTML או פתחו קובץ HTML מקומי. בחרו טבלה, הציגו תצוגה מקדימה והעתיקו או הורידו CSV בקידוד UTF-8. הנתונים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "HTML टेबल से CSV कन्वर्टर",
+        description:
+          "HTML टेबल पेस्ट करें या स्थानीय HTML फ़ाइल खोलें। टेबल चुनें, पंक्तियों का प्रीव्यू देखें और UTF-8 CSV कॉपी या डाउनलोड करें। डेटा आपके ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter Tabel HTML ke CSV",
+        description:
+          "Tempel tabel HTML atau buka file HTML lokal. Pilih tabel, pratinjau baris, lalu salin atau unduh CSV UTF-8. Data tetap di browser Anda.",
+      },
+      it: {
+        name: "Convertitore da tabella HTML a CSV",
+        description:
+          "Incolla una tabella HTML o apri un file HTML locale. Seleziona una tabella, visualizza le righe e copia o scarica un CSV UTF-8. I dati restano nel browser.",
+      },
+      ja: {
+        name: "HTML表をCSVに変換",
+        description:
+          "HTML表を貼り付けるかローカルHTMLファイルを開き、表を選択してプレビュー。UTF-8 CSVをコピーまたはダウンロードできます。データはブラウザ内に留まります。",
+      },
+      ko: {
+        name: "HTML 표를 CSV로 변환",
+        description:
+          "HTML 표를 붙여 넣거나 로컬 HTML 파일을 열어 표를 선택하고 미리 본 뒤 UTF-8 CSV를 복사하거나 다운로드하세요. 데이터는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar Jadual HTML kepada CSV",
+        description:
+          "Tampal jadual HTML atau buka fail HTML setempat. Pilih jadual, pratonton baris dan salin atau muat turun CSV UTF-8. Data kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "HTML-tabel naar CSV converteren",
+        description:
+          "Plak een HTML-tabel of open een lokaal HTML-bestand. Kies een tabel, bekijk de rijen en kopieer of download UTF-8 CSV. Je gegevens blijven in je browser.",
+      },
+      no: {
+        name: "Konverter HTML-tabell til CSV",
+        description:
+          "Lim inn en HTML-tabell eller åpne en lokal HTML-fil. Velg tabell, forhåndsvis radene og kopier eller last ned UTF-8 CSV. Dataene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter tabeli HTML na CSV",
+        description:
+          "Wklej tabelę HTML lub otwórz lokalny plik HTML. Wybierz tabelę, sprawdź podgląd i skopiuj lub pobierz CSV w UTF-8. Dane pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de tabela HTML para CSV",
+        description:
+          "Cole uma tabela HTML ou abra um arquivo HTML local. Selecione uma tabela, visualize as linhas e copie ou baixe um CSV UTF-8. Seus dados permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер таблицы HTML в CSV",
+        description:
+          "Вставьте HTML-таблицу или откройте локальный HTML-файл. Выберите таблицу, просмотрите строки и скопируйте или скачайте CSV в UTF-8. Данные остаются в браузере.",
+      },
+      sv: {
+        name: "Konvertera HTML-tabell till CSV",
+        description:
+          "Klistra in en HTML-tabell eller öppna en lokal HTML-fil. Välj tabell, förhandsgranska rader och kopiera eller ladda ner UTF-8 CSV. Dina data stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลงตาราง HTML เป็น CSV",
+        description:
+          "วางตาราง HTML หรือเปิดไฟล์ HTML ในเครื่อง เลือกตาราง ดูตัวอย่าง แล้วคัดลอกหรือดาวน์โหลด CSV แบบ UTF-8 ข้อมูลอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "HTML Tablosunu CSV’ye Dönüştürme",
+        description:
+          "Bir HTML tablosu yapıştırın veya yerel bir HTML dosyası açın. Tablo seçin, satırlarını önizleyin ve UTF-8 CSV kopyalayın veya indirin. Verileriniz tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển bảng HTML sang CSV",
+        description:
+          "Dán bảng HTML hoặc mở tệp HTML cục bộ, chọn bảng và xem trước rồi sao chép hoặc tải CSV UTF-8. Dữ liệu ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HTML 表格转 CSV 转换器",
+        description:
+          "粘贴 HTML 表格或打开本地 HTML 文件，选择表格并预览，然后复制或下载 UTF-8 CSV。数据保留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "HTML 表格轉 CSV 轉換器",
+        description:
+          "貼上 HTML 表格或開啟本機 HTML 檔案，選擇表格並預覽，再複製或下載 UTF-8 CSV。資料保留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-to-html-table-converter",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "html-to-text-converter",
+    ],
+  },
+  {
     slug: "html-to-markdown-converter",
     category: "text",
     icon: "file-text",
@@ -190897,6 +191036,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-text-encoding"],
     relatedTools: ["unicode-escape-unescape", "url-component-encoder-decoder"],
+  },
+  "html-to-csv-converter": {
+    slug: "html-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "table-2",
+    tags: [
+      "HTML to CSV",
+      "HTML table",
+      "extract table",
+      "web table",
+      "spreadsheet",
+      "Excel",
+      "table to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "محول جدول HTML إلى CSV",
+        description:
+          "الصق جدول HTML أو افتح ملف HTML محليًا. اختر جدولًا وعاين صفوفه وانسخ CSV بترميز UTF-8 أو نزّله. تبقى بياناتك في متصفحك.",
+      },
+      de: {
+        name: "HTML-Tabelle in CSV umwandeln",
+        description:
+          "Füge eine HTML-Tabelle ein oder öffne eine lokale HTML-Datei. Wähle eine Tabelle, prüfe die Vorschau und kopiere oder lade UTF-8-CSV herunter. Deine Daten bleiben im Browser.",
+      },
+      en: {
+        name: "HTML Table to CSV Converter",
+        description:
+          "Paste an HTML table or open a local HTML file. Select a table, preview its rows and copy or download a UTF-8 CSV. Your data stays in your browser.",
+      },
+      es: {
+        name: "Convertidor de tabla HTML a CSV",
+        description:
+          "Pega una tabla HTML o abre un archivo HTML local. Selecciona una tabla, previsualiza sus filas y copia o descarga un CSV UTF-8. Tus datos permanecen en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur de tableau HTML en CSV",
+        description:
+          "Collez un tableau HTML ou ouvrez un fichier HTML local. Sélectionnez un tableau, prévisualisez ses lignes et copiez ou téléchargez un CSV UTF-8. Vos données restent dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר טבלת HTML ל־CSV",
+        description:
+          "הדביקו טבלת HTML או פתחו קובץ HTML מקומי. בחרו טבלה, הציגו תצוגה מקדימה והעתיקו או הורידו CSV בקידוד UTF-8. הנתונים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "HTML टेबल से CSV कन्वर्टर",
+        description:
+          "HTML टेबल पेस्ट करें या स्थानीय HTML फ़ाइल खोलें। टेबल चुनें, पंक्तियों का प्रीव्यू देखें और UTF-8 CSV कॉपी या डाउनलोड करें। डेटा आपके ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter Tabel HTML ke CSV",
+        description:
+          "Tempel tabel HTML atau buka file HTML lokal. Pilih tabel, pratinjau baris, lalu salin atau unduh CSV UTF-8. Data tetap di browser Anda.",
+      },
+      it: {
+        name: "Convertitore da tabella HTML a CSV",
+        description:
+          "Incolla una tabella HTML o apri un file HTML locale. Seleziona una tabella, visualizza le righe e copia o scarica un CSV UTF-8. I dati restano nel browser.",
+      },
+      ja: {
+        name: "HTML表をCSVに変換",
+        description:
+          "HTML表を貼り付けるかローカルHTMLファイルを開き、表を選択してプレビュー。UTF-8 CSVをコピーまたはダウンロードできます。データはブラウザ内に留まります。",
+      },
+      ko: {
+        name: "HTML 표를 CSV로 변환",
+        description:
+          "HTML 표를 붙여 넣거나 로컬 HTML 파일을 열어 표를 선택하고 미리 본 뒤 UTF-8 CSV를 복사하거나 다운로드하세요. 데이터는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar Jadual HTML kepada CSV",
+        description:
+          "Tampal jadual HTML atau buka fail HTML setempat. Pilih jadual, pratonton baris dan salin atau muat turun CSV UTF-8. Data kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "HTML-tabel naar CSV converteren",
+        description:
+          "Plak een HTML-tabel of open een lokaal HTML-bestand. Kies een tabel, bekijk de rijen en kopieer of download UTF-8 CSV. Je gegevens blijven in je browser.",
+      },
+      no: {
+        name: "Konverter HTML-tabell til CSV",
+        description:
+          "Lim inn en HTML-tabell eller åpne en lokal HTML-fil. Velg tabell, forhåndsvis radene og kopier eller last ned UTF-8 CSV. Dataene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter tabeli HTML na CSV",
+        description:
+          "Wklej tabelę HTML lub otwórz lokalny plik HTML. Wybierz tabelę, sprawdź podgląd i skopiuj lub pobierz CSV w UTF-8. Dane pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de tabela HTML para CSV",
+        description:
+          "Cole uma tabela HTML ou abra um arquivo HTML local. Selecione uma tabela, visualize as linhas e copie ou baixe um CSV UTF-8. Seus dados permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер таблицы HTML в CSV",
+        description:
+          "Вставьте HTML-таблицу или откройте локальный HTML-файл. Выберите таблицу, просмотрите строки и скопируйте или скачайте CSV в UTF-8. Данные остаются в браузере.",
+      },
+      sv: {
+        name: "Konvertera HTML-tabell till CSV",
+        description:
+          "Klistra in en HTML-tabell eller öppna en lokal HTML-fil. Välj tabell, förhandsgranska rader och kopiera eller ladda ner UTF-8 CSV. Dina data stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลงตาราง HTML เป็น CSV",
+        description:
+          "วางตาราง HTML หรือเปิดไฟล์ HTML ในเครื่อง เลือกตาราง ดูตัวอย่าง แล้วคัดลอกหรือดาวน์โหลด CSV แบบ UTF-8 ข้อมูลอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "HTML Tablosunu CSV’ye Dönüştürme",
+        description:
+          "Bir HTML tablosu yapıştırın veya yerel bir HTML dosyası açın. Tablo seçin, satırlarını önizleyin ve UTF-8 CSV kopyalayın veya indirin. Verileriniz tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển bảng HTML sang CSV",
+        description:
+          "Dán bảng HTML hoặc mở tệp HTML cục bộ, chọn bảng và xem trước rồi sao chép hoặc tải CSV UTF-8. Dữ liệu ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HTML 表格转 CSV 转换器",
+        description:
+          "粘贴 HTML 表格或打开本地 HTML 文件，选择表格并预览，然后复制或下载 UTF-8 CSV。数据保留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "HTML 表格轉 CSV 轉換器",
+        description:
+          "貼上 HTML 表格或開啟本機 HTML 檔案，選擇表格並預覽，再複製或下載 UTF-8 CSV。資料保留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-to-html-table-converter",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "html-to-text-converter",
+    ],
   },
   "html-to-markdown-converter": {
     slug: "html-to-markdown-converter",

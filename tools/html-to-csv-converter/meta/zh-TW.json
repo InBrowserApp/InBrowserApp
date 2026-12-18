@@ -1,0 +1,4 @@
+{
+  "name": "HTML 表格轉 CSV 轉換器",
+  "description": "貼上 HTML 表格或開啟本機 HTML 檔案，選擇表格並預覽，再複製或下載 UTF-8 CSV。資料保留在瀏覽器中。"
+}

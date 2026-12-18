@@ -1,0 +1,4 @@
+{
+  "name": "Konverter HTML-tabell til CSV",
+  "description": "Lim inn en HTML-tabell eller åpne en lokal HTML-fil. Velg tabell, forhåndsvis radene og kopier eller last ned UTF-8 CSV. Dataene blir i nettleseren."
+}
