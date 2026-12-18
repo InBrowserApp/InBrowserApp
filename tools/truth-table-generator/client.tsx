@@ -20,6 +20,19 @@ const symbols = {
 const example = "(P → Q) ↔ (¬P ∨ Q)"
 const action = "min-h-10 h-auto max-w-full whitespace-normal"
 
+function FormulaError({ message }: { message: string }) {
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    const timer = window.setTimeout(() => setVisible(true), 500)
+    return () => window.clearTimeout(timer)
+  }, [])
+  return (
+    <p aria-live="polite" className="text-destructive">
+      {visible && message}
+    </p>
+  )
+}
+
 export default function TruthTableGenerator({
   lang,
   messages: m,
@@ -112,11 +125,7 @@ export default function TruthTableGenerator({
           className="grid gap-1 text-sm text-muted-foreground"
         >
           {m.hint}
-          {error && (
-            <p role="alert" className="text-destructive">
-              {error}
-            </p>
-          )}
+          {error && <FormulaError key={text} message={error} />}
         </div>
       </fieldset>
       {data && (
@@ -149,9 +158,9 @@ export default function TruthTableGenerator({
               <input
                 type="checkbox"
                 className="size-4 shrink-0 accent-primary"
-                checked={steps}
+                checked={data.hasSteps && steps}
                 onChange={(e) => setSteps(e.target.checked)}
-                disabled={!ready}
+                disabled={!ready || !data.hasSteps}
               />
               {m.steps}
             </label>
@@ -176,26 +185,28 @@ export default function TruthTableGenerator({
                       scope="col"
                       className="min-w-8 border-b px-1.5 py-3 sm:min-w-12 sm:px-3"
                     >
-                      <span className="block w-max max-w-56">{h}</span>
+                      <span className="mx-auto block w-max max-w-56">{h}</span>
                     </th>
                   ))}
                   <th
                     scope="col"
-                    className="sticky right-0 max-w-40 border-b border-l bg-secondary px-1.5 py-3 sm:px-3"
+                    className="sticky right-0 max-w-40 border-b border-l bg-secondary px-1.5 py-3 shadow-[-4px_0_5px_-4px_rgb(0_0_0/0.3)] sm:px-3"
                   >
-                    <bdi className="block w-max max-w-32">{m.result}</bdi>
+                    <bdi className="mx-auto block w-max max-w-32">
+                      {m.result}
+                    </bdi>
                   </th>
                 </tr>
               </thead>
               <tbody>
                 {data.rows.map((row, i) => (
-                  <tr key={i} className="group hover:bg-muted/50">
+                  <tr key={i} className="hover:bg-muted/50">
                     {row.map((n, j) => (
                       <td
                         key={j}
                         className={
                           j === row.length - 1
-                            ? "sticky right-0 border-l bg-secondary px-1.5 py-2 font-bold sm:px-3"
+                            ? "sticky right-0 border-l bg-secondary px-1.5 py-2 font-bold shadow-[-4px_0_5px_-4px_rgb(0_0_0/0.3)] sm:px-3"
                             : "px-1.5 py-2 sm:px-3"
                         }
                       >

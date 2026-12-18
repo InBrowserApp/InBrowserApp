@@ -56,6 +56,9 @@ function compile(text: string) {
   function fail(error: Problem): never {
     throw new SyntaxIssue(error, tokens[index]?.position ?? text.length + 1)
   }
+  function unexpected() {
+    fail(/^[A-Z01(¬]$/.test(peek()) ? "operator" : "unknown")
+  }
   function add(node: Node) {
     if (++operations > 32) fail("limit")
     columns.set(node.text, node)
@@ -68,7 +71,7 @@ function compile(text: string) {
       index++
       const inside = expression()
       if (!peek()) fail("missing")
-      if (peek() !== ")") fail("operator")
+      if (peek() !== ")") unexpected()
       index++
       return inside
     }
@@ -104,7 +107,7 @@ function compile(text: string) {
   }
   const final = expression()
   if (peek() === ")") fail("extra")
-  if (peek()) fail(/^[A-Z01(¬]$/.test(peek()) ? "operator" : "unknown")
+  if (peek()) unexpected()
   columns.delete(final.text)
   return {
     variables: [...variables].sort(),
@@ -130,6 +133,7 @@ export function calculate(text: string, steps: boolean) {
       return [...inputs, ...visible.map((c) => c.evaluate(row)), value]
     })
     return {
+      hasSteps: columns.length > 0,
       headers: [...variables, ...visible.map((c) => c.text)],
       formula: final.text,
       rows,

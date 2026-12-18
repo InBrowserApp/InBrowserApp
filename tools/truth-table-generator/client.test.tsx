@@ -58,10 +58,18 @@ test("rejects malformed expressions and bounds table size", () => {
     ["X".repeat(161), "limit"],
   ] as const)
     expect(calculate(s, true)).toMatchObject({ error: key })
+  expect(calculate("(P + Q)", true)).toMatchObject({
+    error: "unknown",
+    position: 4,
+  })
+  expect(calculate("(P Q)", true)).toMatchObject({
+    error: "operator",
+    position: 4,
+  })
   expect(calculate("P ∧ @", true)).toMatchObject({ position: 5 })
   expect(calculate("A&B&C&D&E&F&G&H", false)).toMatchObject({ count: 1 })
 })
-test("edits at the cursor, hides intermediate columns, clears and restores an example", () => {
+test("edits at the cursor, hides intermediate columns, clears and restores an example", async () => {
   render(<Client lang="en" messages={m} />)
   const input = screen.getByRole("textbox") as HTMLInputElement
   const click = (name: string) =>
@@ -73,10 +81,12 @@ test("edits at the cursor, hides intermediate columns, clears and restores an ex
   click(m.clear)
   expect(screen.queryByRole("table")).toBeNull()
   fireEvent.change(input, { target: { value: "\u202eP Q" } })
-  screen.getByRole("alert")
+  expect(screen.queryByRole("table")).toBeNull()
+  await screen.findByText(m.operator.replace("{n}", "3"))
   input.setSelectionRange(1, 2)
   click(m.xor)
   expect(input.value).toBe("P⊕Q")
+  expect((screen.getByRole("checkbox") as HTMLInputElement).disabled).toBe(true)
   screen.getByText(m.contingency)
   click(m.clear)
   click(m.example)
