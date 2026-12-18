@@ -75,6 +75,7 @@ export default function CircleOfFifths({
         >
           {circle(selected).map((pair, i) => {
             const angle = i * 30
+            const upright = { transform: "rotate(" + -angle + "deg)" }
             return (
               <button
                 type="button"
@@ -85,12 +86,8 @@ export default function CircleOfFifths({
                 className="fifths-sector"
                 style={{ transform: "rotate(" + angle + "deg)" }}
               >
-                <span style={{ transform: "rotate(" + -angle + "deg)" }}>
-                  {pair.major.notes[0]}
-                </span>
-                <span style={{ transform: "rotate(" + -angle + "deg)" }}>
-                  {pair.minor.chords[0]}
-                </span>
+                <span style={upright}>{pair.major.notes[0]}</span>
+                <span style={upright}>{pair.minor.chords[0]}</span>
               </button>
             )
           })}
@@ -121,7 +118,7 @@ export default function CircleOfFifths({
             ))}
           </select>
         </label>
-        <p role="status" className="sr-only">
+        <p dir="ltr" role="status" className="sr-only">
           {key.pair} · {key.accidentals.join(" ") || m.none}
         </p>
         {modes.map((mode) => {
@@ -140,7 +137,7 @@ export default function CircleOfFifths({
                 <Button
                   variant={active ? "default" : "outline"}
                   className="h-auto min-h-11 max-w-full whitespace-normal"
-                  aria-label={action + " · " + m[mode]}
+                  aria-label={action + " · " + scale.notes[0] + " · " + m[mode]}
                   onClick={() => void play(mode)}
                 >
                   {active ? <Square /> : <Play />}
@@ -155,14 +152,10 @@ export default function CircleOfFifths({
                       dir="ltr"
                       className="grid grid-cols-7 text-center text-sm font-medium max-[360px]:text-[13px] sm:text-base"
                     >
-                      {scale[row].map((note, i) => (
+                      {scale[row].map((note) => (
                         <span
                           key={note}
-                          className={
-                            i === 0
-                              ? "rounded-md bg-muted py-1 font-bold"
-                              : "py-1"
-                          }
+                          className="py-1 first:rounded-md first:bg-muted first:font-bold"
                         >
                           {note}{" "}
                         </span>

@@ -50,8 +50,8 @@ async function click(name: string) {
     fireEvent.click(btn(name))
   })
 }
-const major = "Play scale · Major"
-const minor = "Play scale · Natural minor"
+const major = "Play scale · C · Major"
+const minor = "Play scale · A · Natural minor"
 
 test("retains the chosen spelling and shows each pitch class exactly once", () => {
   for (const { fifths } of keys) {
@@ -74,15 +74,15 @@ test("switches relative keys and stops on selection, completion, replay and unmo
   await click(minor)
   expect(tones[8]?.frequency.value).toBe(440)
   act(() => tones[7]!.onended())
-  await click("Stop · Natural minor")
+  await click("Stop · A · Natural minor")
   await click("D / Bm")
   expect(screen.getByRole("status").textContent).toContain("F♯ C♯")
-  await click(major)
+  await click("Play scale · D · Major")
   act(() => tones.at(-1)!.onended())
-  await click(minor)
+  await click("Play scale · B · Natural minor")
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "-6" } })
   expect(btn("G♭ / E♭m").getAttribute("aria-pressed")).toBe("true")
-  await click(major)
+  await click("Play scale · G♭ · Major")
   view.unmount()
   expect(close).toHaveBeenCalledTimes(5)
 })
