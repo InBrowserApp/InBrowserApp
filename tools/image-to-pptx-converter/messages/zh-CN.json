@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "添加图片",
+  "dropHint": "将一张或多张图片拖到此处",
+  "privacy": "图片保留在此设备上。",
+  "format": "幻灯片尺寸",
+  "wide": "宽屏（16:9）",
+  "match": "匹配第一张图片",
+  "hint": "每张幻灯片一张图片，居中且不裁剪。",
+  "reading": "正在准备第 {page} 张图片，共 {total} 张…",
+  "saving": "正在创建演示文稿…",
+  "cancel": "取消",
+  "download": "下载 PPTX",
+  "clear": "全部清除",
+  "previous": "向前移动",
+  "next": "向后移动",
+  "remove": "移除",
+  "slide": "第 {page} 张幻灯片，共 {total} 张",
+  "skipped": "已跳过的文件",
+  "invalid": "请使用静态 JPG、PNG 或 WebP 图片，每张不超过 20 MiB、2400 万像素且每边不超过 8192 像素。",
+  "limit": "最多使用 40 张图片，处理后的图片合计不超过 40 MiB。",
+  "failed": "无法创建演示文稿。请尝试减少图片数量。"
+}

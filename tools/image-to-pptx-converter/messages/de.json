@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Bilder auswählen",
+  "changeFile": "Bilder hinzufügen",
+  "dropHint": "Ein oder mehrere Bilder hier ablegen",
+  "privacy": "Deine Bilder bleiben auf diesem Gerät.",
+  "format": "Foliengröße",
+  "wide": "Breitbild (16:9)",
+  "match": "An erstes Bild anpassen",
+  "hint": "Ein Bild pro Folie, zentriert und ohne Zuschnitt.",
+  "reading": "Bild {page} von {total} wird vorbereitet…",
+  "saving": "Präsentation wird erstellt…",
+  "cancel": "Abbrechen",
+  "download": "PPTX herunterladen",
+  "clear": "Alle entfernen",
+  "previous": "Nach vorne verschieben",
+  "next": "Nach hinten verschieben",
+  "remove": "Entfernen",
+  "slide": "Folie {page} von {total}",
+  "skipped": "Diese Dateien wurden übersprungen",
+  "invalid": "Verwende nicht animierte JPG-, PNG- oder WebP-Bilder mit höchstens 20 MiB, 24 Megapixeln und 8.192 Pixeln pro Seite.",
+  "limit": "Verwende höchstens 40 Bilder und insgesamt 40 MiB verarbeitete Bilder.",
+  "failed": "Die Präsentation konnte nicht erstellt werden. Versuche es mit weniger Bildern."
+}

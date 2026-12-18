@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Escolher imagens",
+  "changeFile": "Adicionar imagens",
+  "dropHint": "Solte uma ou mais imagens aqui",
+  "privacy": "Suas imagens permanecem neste dispositivo.",
+  "format": "Tamanho do slide",
+  "wide": "Tela ampla (16:9)",
+  "match": "Igualar à primeira imagem",
+  "hint": "Uma imagem por slide, centralizada sem corte.",
+  "reading": "Preparando imagem {page} de {total}…",
+  "saving": "Criando apresentação…",
+  "cancel": "Cancelar",
+  "download": "Baixar PPTX",
+  "clear": "Limpar tudo",
+  "previous": "Mover para antes",
+  "next": "Mover para depois",
+  "remove": "Remover",
+  "slide": "Slide {page} de {total}",
+  "skipped": "Arquivos ignorados",
+  "invalid": "Use imagens JPG, PNG ou WebP estáticas de até 20 MiB, 24 megapixels e 8.192 pixels por lado.",
+  "limit": "Use até 40 imagens e 40 MiB de imagens processadas no total.",
+  "failed": "Não foi possível criar a apresentação. Tente menos imagens."
+}

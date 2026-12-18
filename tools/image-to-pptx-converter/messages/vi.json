@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Thêm ảnh",
+  "dropHint": "Thả một hoặc nhiều ảnh vào đây",
+  "privacy": "Ảnh của bạn ở lại trên thiết bị này.",
+  "format": "Kích thước trang chiếu",
+  "wide": "Màn hình rộng (16:9)",
+  "match": "Khớp ảnh đầu tiên",
+  "hint": "Mỗi trang chiếu một ảnh, căn giữa và không cắt.",
+  "reading": "Đang chuẩn bị ảnh {page} trên {total}…",
+  "saving": "Đang tạo bản trình bày…",
+  "cancel": "Hủy",
+  "download": "Tải PPTX",
+  "clear": "Xóa tất cả",
+  "previous": "Chuyển lên trước",
+  "next": "Chuyển xuống sau",
+  "remove": "Xóa",
+  "slide": "Trang chiếu {page} trên {total}",
+  "skipped": "Các tệp đã bỏ qua",
+  "invalid": "Dùng ảnh tĩnh JPG, PNG hoặc WebP tối đa 20 MiB, 24 megapixel và 8.192 pixel mỗi cạnh.",
+  "limit": "Dùng tối đa 40 ảnh và tổng ảnh đã xử lý tối đa 40 MiB.",
+  "failed": "Không thể tạo bản trình bày. Hãy thử ít ảnh hơn."
+}

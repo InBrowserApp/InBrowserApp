@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "新增圖片",
+  "dropHint": "將一張或多張圖片拖曳到此處",
+  "privacy": "圖片保留在此裝置上。",
+  "format": "投影片大小",
+  "wide": "寬螢幕（16:9）",
+  "match": "符合第一張圖片",
+  "hint": "每張投影片一張圖片，置中且不裁切。",
+  "reading": "正在準備第 {page} 張圖片，共 {total} 張…",
+  "saving": "正在建立簡報…",
+  "cancel": "取消",
+  "download": "下載 PPTX",
+  "clear": "全部清除",
+  "previous": "向前移動",
+  "next": "向後移動",
+  "remove": "移除",
+  "slide": "第 {page} 張投影片，共 {total} 張",
+  "skipped": "已略過的檔案",
+  "invalid": "請使用靜態 JPG、PNG 或 WebP 圖片，每張不超過 20 MiB、2400 萬畫素且每邊不超過 8192 畫素。",
+  "limit": "最多使用 40 張圖片，處理後的圖片合計不超過 40 MiB。",
+  "failed": "無法建立簡報。請嘗試減少圖片數量。"
+}

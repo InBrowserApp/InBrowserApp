@@ -5,8 +5,11 @@ import {
   PasswordException,
   type PDFPageProxy,
 } from "pdfjs-dist"
-import PptxGenJS from "pptxgenjs"
-import { fit, slideSize, jpegSize } from "./core/deck"
+import {
+  pictureBytes,
+  writeDeck,
+  type Picture,
+} from "@workspace/picture-slides"
 import {
   ConversionError,
   limit,
@@ -58,7 +61,7 @@ export async function convert(
     const total = pdf.numPages
     if (!total) throw new ConversionError("invalid")
     if (total > 100) throw new ConversionError("limit")
-    const pages: { data: string; width: number; height: number }[] = []
+    const pages: Picture[] = []
     const canvas = document.createElement("canvas")
     let size = 0
 
@@ -72,7 +75,7 @@ export async function convert(
           signal.throwIfAborted()
           const data = await render(page, canvas, signal)
 
-          size += jpegSize(data)
+          size += pictureBytes(data)
           if (size > limit) throw new ConversionError("limit")
           pages.push({ data, width: canvas.width, height: canvas.height })
         } catch (error) {
@@ -97,24 +100,8 @@ export async function convert(
     .then(async (pages) => {
       signal.throwIfAborted()
       progress("saving")
-      const pptx = new PptxGenJS()
-      const first = pages[0]!
-      const slide = slideSize(layout, first.width / first.height)
-      pptx.defineLayout({ name: "PDF", ...slide })
-      pptx.layout = "PDF"
-      for (const [index, { data, width, height }] of pages.entries()) {
-        pptx.addSlide().addImage({
-          data,
-          altText: slideLabel(index + 1, pages.length),
-          ...fit(slide, width, height),
-        })
-      }
-      const blob = (await pptx.write({ outputType: "blob" })) as Blob
+      const deck = await writeDeck(pages, layout, slideLabel)
       signal.throwIfAborted()
-      return {
-        file: blob,
-        images: pages.map((p) => p.data),
-        ratio: slide.width / slide.height,
-      }
+      return { ...deck, images: pages.map((p) => p.data) }
     })
 }

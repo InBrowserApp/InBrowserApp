@@ -57431,6 +57431,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "image-to-pptx-converter",
+    category: "document",
+    secondaryCategories: ["image"],
+    icon: "presentation",
+    tags: [
+      "JPG to PPT",
+      "PNG to PowerPoint",
+      "images to PPTX",
+      "photos to slides",
+      "photo slideshow",
+      "WebP to PowerPoint",
+      "presentation",
+    ],
+    locales: {
+      ar: {
+        name: "محول الصور إلى PowerPoint",
+        description:
+          "حوّل صور JPG وPNG وWebP إلى عرض PowerPoint. رتّب الصور ولقطات الشاشة، وعاين صورة واحدة لكل شريحة ونزّل PPTX دون رفع الملفات.",
+      },
+      de: {
+        name: "Bilder in PowerPoint",
+        description:
+          "Wandle JPG-, PNG- und WebP-Bilder in eine PowerPoint-Präsentation um. Ordne Fotos und Screenshots, zeige ein Bild pro Folie an und lade PPTX herunter, ohne Dateien hochzuladen.",
+      },
+      en: {
+        name: "Image to PowerPoint Converter",
+        description:
+          "Turn JPG, PNG and WebP images into a PowerPoint presentation. Arrange photos and screenshots, preview one image per slide and download a PPTX without uploading files.",
+      },
+      es: {
+        name: "Convertidor de imágenes a PowerPoint",
+        description:
+          "Convierte imágenes JPG, PNG y WebP en una presentación de PowerPoint. Ordena fotos y capturas, previsualiza una imagen por diapositiva y descarga un PPTX sin subir archivos.",
+      },
+      fr: {
+        name: "Convertisseur d’images en PowerPoint",
+        description:
+          "Transformez des images JPG, PNG et WebP en présentation PowerPoint. Organisez photos et captures, prévisualisez une image par diapositive et téléchargez un PPTX sans envoyer les fichiers.",
+      },
+      he: {
+        name: "ממיר תמונות ל־PowerPoint",
+        description:
+          "הפכו תמונות JPG, PNG ו־WebP למצגת PowerPoint. סדרו תמונות וצילומי מסך, צפו בתמונה אחת לכל שקופית והורידו PPTX בלי להעלות קבצים.",
+      },
+      hi: {
+        name: "छवि से PowerPoint कनवर्टर",
+        description:
+          "JPG, PNG और WebP छवियों को PowerPoint प्रस्तुति बनाएँ। फ़ोटो और स्क्रीनशॉट क्रम में रखें, प्रति स्लाइड एक चित्र देखें और फ़ाइल अपलोड किए बिना PPTX डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Gambar ke PowerPoint",
+        description:
+          "Ubah gambar JPG, PNG, dan WebP menjadi presentasi PowerPoint. Susun foto dan tangkapan layar, pratinjau satu gambar per slide, dan unduh PPTX tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da immagini a PowerPoint",
+        description:
+          "Trasforma immagini JPG, PNG e WebP in una presentazione PowerPoint. Ordina foto e schermate, visualizza un’immagine per diapositiva e scarica un PPTX senza caricare file.",
+      },
+      ja: {
+        name: "画像をPowerPointに変換",
+        description:
+          "JPG、PNG、WebP画像をPowerPointプレゼンテーションに変換します。写真やスクリーンショットを並べ、1スライド1画像をプレビューし、アップロードせずにPPTXをダウンロードできます。",
+      },
+      ko: {
+        name: "이미지를 PowerPoint로 변환",
+        description:
+          "JPG, PNG, WebP 이미지를 PowerPoint 프레젠테이션으로 만듭니다. 사진과 스크린샷을 정렬하고 슬라이드당 이미지 하나를 미리 본 뒤 업로드 없이 PPTX를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Imej kepada PowerPoint",
+        description:
+          "Tukar imej JPG, PNG dan WebP kepada pembentangan PowerPoint. Susun foto dan tangkap layar, pratonton satu imej setiap slaid dan muat turun PPTX tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Afbeeldingen naar PowerPoint",
+        description:
+          "Zet JPG-, PNG- en WebP-afbeeldingen om in een PowerPoint-presentatie. Orden foto’s en schermafbeeldingen, bekijk één afbeelding per dia en download PPTX zonder bestanden te uploaden.",
+      },
+      no: {
+        name: "Bilder til PowerPoint",
+        description:
+          "Gjør JPG-, PNG- og WebP-bilder om til en PowerPoint-presentasjon. Ordne bilder og skjermbilder, forhåndsvis ett bilde per lysbilde og last ned PPTX uten å laste opp filer.",
+      },
+      pl: {
+        name: "Obrazy na PowerPoint",
+        description:
+          "Zamień obrazy JPG, PNG i WebP na prezentację PowerPoint. Uporządkuj zdjęcia i zrzuty ekranu, obejrzyj po jednym obrazie na slajdzie i pobierz PPTX bez przesyłania plików.",
+      },
+      pt: {
+        name: "Conversor de imagem para PowerPoint",
+        description:
+          "Transforme imagens JPG, PNG e WebP em uma apresentação PowerPoint. Organize fotos e capturas, visualize uma imagem por slide e baixe um PPTX sem enviar arquivos.",
+      },
+      ru: {
+        name: "Изображения в PowerPoint",
+        description:
+          "Преобразуйте изображения JPG, PNG и WebP в презентацию PowerPoint. Расположите фотографии и снимки экрана, просмотрите по одному изображению на слайде и скачайте PPTX без загрузки файлов.",
+      },
+      sv: {
+        name: "Bilder till PowerPoint",
+        description:
+          "Gör JPG-, PNG- och WebP-bilder till en PowerPoint-presentation. Ordna foton och skärmbilder, förhandsvisa en bild per presentationsbild och ladda ner PPTX utan att ladda upp filer.",
+      },
+      th: {
+        name: "แปลงรูปภาพเป็น PowerPoint",
+        description:
+          "เปลี่ยนภาพ JPG, PNG และ WebP เป็นงานนำเสนอ PowerPoint จัดลำดับภาพและภาพหน้าจอ ดูตัวอย่างสไลด์ละหนึ่งภาพ และดาวน์โหลด PPTX โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "Resimden PowerPoint’e Dönüştürücü",
+        description:
+          "JPG, PNG ve WebP resimlerini PowerPoint sunumuna dönüştürün. Fotoğrafları ve ekran görüntülerini sıralayın, slayt başına bir resmi önizleyin ve dosya yüklemeden PPTX indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang PowerPoint",
+        description:
+          "Biến ảnh JPG, PNG và WebP thành bản trình bày PowerPoint. Sắp xếp ảnh và ảnh chụp màn hình, xem trước mỗi trang chiếu một ảnh và tải PPTX mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "图片转 PowerPoint",
+        description:
+          "将 JPG、PNG 和 WebP 图片转换为 PowerPoint 演示文稿。排列照片和截图，预览每页一张图片，并无需上传文件即可下载 PPTX。",
+      },
+      "zh-TW": {
+        name: "圖片轉 PowerPoint",
+        description:
+          "將 JPG、PNG 和 WebP 圖片轉換為 PowerPoint 簡報。排列照片和螢幕截圖，預覽每頁一張圖片，無須上傳檔案即可下載 PPTX。",
+      },
+    },
+  },
+  {
     slug: "image-to-text-converter",
     category: "image",
     icon: "scan-text",

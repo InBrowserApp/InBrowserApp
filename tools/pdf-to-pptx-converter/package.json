@@ -11,7 +11,7 @@
     "@workspace/pdf-reader": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "pptxgenjs": "catalog:",
+    "@workspace/picture-slides": "workspace:*",
     "pdfjs-dist": "catalog:"
   },
   "peerDependencies": {

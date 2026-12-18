@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg bilder",
+  "changeFile": "Legg til bilder",
+  "dropHint": "Slipp ett eller flere bilder her",
+  "privacy": "Bildene blir på denne enheten.",
+  "format": "Lysbildestørrelse",
+  "wide": "Bredformat (16:9)",
+  "match": "Tilpass første bilde",
+  "hint": "Ett bilde per lysbilde, sentrert uten beskjæring.",
+  "reading": "Klargjør bilde {page} av {total}…",
+  "saving": "Oppretter presentasjon…",
+  "cancel": "Avbryt",
+  "download": "Last ned PPTX",
+  "clear": "Fjern alle",
+  "previous": "Flytt tidligere",
+  "next": "Flytt senere",
+  "remove": "Fjern",
+  "slide": "Lysbilde {page} av {total}",
+  "skipped": "Disse filene ble hoppet over",
+  "invalid": "Bruk ikke-animerte JPG-, PNG- eller WebP-bilder på opptil 20 MiB, 24 megapiksler og 8 192 piksler per side.",
+  "limit": "Bruk opptil 40 bilder og totalt 40 MiB behandlede bilder.",
+  "failed": "Kunne ikke opprette presentasjonen. Prøv færre bilder."
+}
