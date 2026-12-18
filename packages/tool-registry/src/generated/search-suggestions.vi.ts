@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "image",
+    name: "Thêm viền vào ảnh",
+    slug: "add-border-to-image",
+  },
+  {
     category: "text",
     name: "Thêm tiền tố và hậu tố cho từng dòng",
     slug: "add-prefix-suffix",

@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "image",
+    name: "Add Border to Image",
+    slug: "add-border-to-image",
+  },
+  {
     category: "text",
     name: "Add Prefix and Suffix to Lines",
     slug: "add-prefix-suffix",

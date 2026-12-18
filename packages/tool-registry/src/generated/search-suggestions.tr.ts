@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "image",
+    name: "Resme Kenarlık Ekle",
+    slug: "add-border-to-image",
+  },
+  {
     category: "text",
     name: "Satırlara Ön Ek ve Son Ek Ekle",
     slug: "add-prefix-suffix",

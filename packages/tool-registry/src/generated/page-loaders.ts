@@ -24,6 +24,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/abc-notation-to-pdf-converter/page"),
   "acid-base-titration-curve": () =>
     import("@tool/acid-base-titration-curve/page"),
+  "add-border-to-image": () => import("@tool/add-border-to-image/page"),
   "add-prefix-suffix": () => import("@tool/add-prefix-suffix/page"),
   "adler32-hash-text-or-file": () =>
     import("@tool/adler32-hash-text-or-file/page"),

@@ -1868,6 +1868,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "add-border-to-image",
+    category: "image",
+    icon: "image",
+    tags: [
+      "add border to image",
+      "white photo border",
+      "image padding",
+      "transparent margin",
+      "make image square without cropping",
+      "extend canvas",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة إطار إلى صورة",
+        description:
+          "أضف إطارًا أبيض أو ملونًا أو شفافًا إلى صورة. اضبط كل هامش بالبكسل أو اجعل الصورة مربعة دون قص. نزّل ملف PNG في متصفحك.",
+      },
+      de: {
+        name: "Bild mit Rahmen versehen",
+        description:
+          "Füge einem Foto einen weißen, farbigen oder transparenten Rahmen hinzu. Lege jeden Rand in Pixeln fest oder mache ein Bild ohne Zuschneiden quadratisch. Lade ein PNG im Browser herunter.",
+      },
+      en: {
+        name: "Add Border to Image",
+        description:
+          "Add a white, colored or transparent border to a photo. Set each margin in pixels or make an image square without cropping. Download a PNG in your browser.",
+      },
+      es: {
+        name: "Añadir borde a una imagen",
+        description:
+          "Añade un borde blanco, de color o transparente a una foto. Ajusta cada margen en píxeles o convierte una imagen en cuadrada sin recortarla. Descarga un PNG en tu navegador.",
+      },
+      fr: {
+        name: "Ajouter une bordure à une image",
+        description:
+          "Ajoutez une bordure blanche, colorée ou transparente à une photo. Réglez chaque marge en pixels ou créez une image carrée sans recadrage. Téléchargez un PNG dans votre navigateur.",
+      },
+      he: {
+        name: "הוספת מסגרת לתמונה",
+        description:
+          "הוסיפו לתמונה מסגרת לבנה, צבעונית או שקופה. הגדירו כל שוליים בפיקסלים או הפכו תמונה לריבוע ללא חיתוך. הורידו PNG בדפדפן.",
+      },
+      hi: {
+        name: "छवि में बॉर्डर जोड़ें",
+        description:
+          "फ़ोटो में सफ़ेद, रंगीन या पारदर्शी बॉर्डर जोड़ें। हर मार्जिन पिक्सेल में सेट करें या बिना काटे छवि को वर्गाकार बनाएँ। ब्राउज़र में PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Tambahkan Bingkai ke Gambar",
+        description:
+          "Tambahkan bingkai putih, berwarna, atau transparan ke foto. Atur setiap margin dalam piksel atau buat gambar persegi tanpa memotongnya. Unduh PNG di browser.",
+      },
+      it: {
+        name: "Aggiungere un bordo a un’immagine",
+        description:
+          "Aggiungi un bordo bianco, colorato o trasparente a una foto. Imposta ogni margine in pixel o rendi quadrata un’immagine senza ritagliarla. Scarica un PNG nel browser.",
+      },
+      ja: {
+        name: "画像に枠線を追加",
+        description:
+          "写真に白、カラー、または透明の枠線を追加します。各辺の余白をピクセル単位で設定したり、トリミングせずに画像を正方形にしたりできます。ブラウザで PNG をダウンロードできます。",
+      },
+      ko: {
+        name: "이미지에 테두리 추가",
+        description:
+          "사진에 흰색, 색상 또는 투명 테두리를 추가하세요. 각 여백을 픽셀 단위로 설정하거나 자르지 않고 이미지를 정사각형으로 만듭니다. 브라우저에서 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Tambah Bingkai pada Imej",
+        description:
+          "Tambahkan bingkai putih, berwarna atau lutsinar pada foto. Tetapkan setiap margin dalam piksel atau jadikan imej segi empat sama tanpa memangkasnya. Muat turun PNG dalam pelayar.",
+      },
+      nl: {
+        name: "Rand aan afbeelding toevoegen",
+        description:
+          "Voeg een witte, gekleurde of transparante rand toe aan een foto. Stel elke marge in pixels in of maak een afbeelding vierkant zonder bijsnijden. Download een PNG in je browser.",
+      },
+      no: {
+        name: "Legg til kant på bilde",
+        description:
+          "Legg til en hvit, farget eller gjennomsiktig kant på et bilde. Angi hver marg i piksler eller gjør bildet kvadratisk uten beskjæring. Last ned en PNG i nettleseren.",
+      },
+      pl: {
+        name: "Dodaj obramowanie do obrazu",
+        description:
+          "Dodaj białe, kolorowe lub przezroczyste obramowanie do zdjęcia. Ustaw każdy margines w pikselach lub nadaj obrazowi kwadratowy kształt bez przycinania. Pobierz PNG w przeglądarce.",
+      },
+      pt: {
+        name: "Adicionar borda à imagem",
+        description:
+          "Adicione uma borda branca, colorida ou transparente a uma foto. Defina cada margem em pixels ou deixe uma imagem quadrada sem cortá-la. Baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Добавить рамку к изображению",
+        description:
+          "Добавьте белую, цветную или прозрачную рамку к фотографии. Задайте каждый отступ в пикселях или сделайте изображение квадратным без обрезки. Скачайте PNG в браузере.",
+      },
+      sv: {
+        name: "Lägg till ram på bild",
+        description:
+          "Lägg till en vit, färgad eller genomskinlig ram på ett foto. Ange varje marginal i pixlar eller gör bilden kvadratisk utan beskärning. Ladda ner en PNG i webbläsaren.",
+      },
+      th: {
+        name: "เพิ่มขอบให้รูปภาพ",
+        description:
+          "เพิ่มขอบสีขาว สีอื่น หรือขอบโปร่งใสให้ภาพ ตั้งค่าระยะขอบแต่ละด้านเป็นพิกเซล หรือทำภาพเป็นสี่เหลี่ยมจัตุรัสโดยไม่ครอบตัด แล้วดาวน์โหลด PNG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Resme Kenarlık Ekle",
+        description:
+          "Bir fotoğrafa beyaz, renkli veya şeffaf kenarlık ekleyin. Her kenar boşluğunu piksel olarak ayarlayın veya resmi kırpmadan kare yapın. Tarayıcınızda PNG indirin.",
+      },
+      vi: {
+        name: "Thêm viền vào ảnh",
+        description:
+          "Thêm viền trắng, có màu hoặc trong suốt vào ảnh. Đặt lề từng cạnh theo pixel hoặc tạo ảnh vuông không cần cắt. Tải PNG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "为图片添加边框",
+        description:
+          "为照片添加白色、彩色或透明边框。可分别设置四边的宽度，也可保留完整原图，居中补成正方形。在浏览器中处理并下载 PNG。",
+      },
+      "zh-TW": {
+        name: "為圖片加上邊框",
+        description:
+          "為照片加入白色、彩色或透明邊框。可分別設定四邊的寬度，也能保留完整原圖，將圖片置中補成正方形。在瀏覽器中下載 PNG。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-cropper",
+      "image-resizer",
+      "transparent-image-trimmer",
+      "circle-image-cropper",
+    ],
+  },
+  {
     slug: "add-prefix-suffix",
     category: "text",
     icon: "braces",
@@ -135396,6 +135533,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "solution-concentration-calculator",
       "chemistry-lab-diagram-maker",
+    ],
+  },
+  "add-border-to-image": {
+    slug: "add-border-to-image",
+    category: "image",
+    icon: "image",
+    tags: [
+      "add border to image",
+      "white photo border",
+      "image padding",
+      "transparent margin",
+      "make image square without cropping",
+      "extend canvas",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة إطار إلى صورة",
+        description:
+          "أضف إطارًا أبيض أو ملونًا أو شفافًا إلى صورة. اضبط كل هامش بالبكسل أو اجعل الصورة مربعة دون قص. نزّل ملف PNG في متصفحك.",
+      },
+      de: {
+        name: "Bild mit Rahmen versehen",
+        description:
+          "Füge einem Foto einen weißen, farbigen oder transparenten Rahmen hinzu. Lege jeden Rand in Pixeln fest oder mache ein Bild ohne Zuschneiden quadratisch. Lade ein PNG im Browser herunter.",
+      },
+      en: {
+        name: "Add Border to Image",
+        description:
+          "Add a white, colored or transparent border to a photo. Set each margin in pixels or make an image square without cropping. Download a PNG in your browser.",
+      },
+      es: {
+        name: "Añadir borde a una imagen",
+        description:
+          "Añade un borde blanco, de color o transparente a una foto. Ajusta cada margen en píxeles o convierte una imagen en cuadrada sin recortarla. Descarga un PNG en tu navegador.",
+      },
+      fr: {
+        name: "Ajouter une bordure à une image",
+        description:
+          "Ajoutez une bordure blanche, colorée ou transparente à une photo. Réglez chaque marge en pixels ou créez une image carrée sans recadrage. Téléchargez un PNG dans votre navigateur.",
+      },
+      he: {
+        name: "הוספת מסגרת לתמונה",
+        description:
+          "הוסיפו לתמונה מסגרת לבנה, צבעונית או שקופה. הגדירו כל שוליים בפיקסלים או הפכו תמונה לריבוע ללא חיתוך. הורידו PNG בדפדפן.",
+      },
+      hi: {
+        name: "छवि में बॉर्डर जोड़ें",
+        description:
+          "फ़ोटो में सफ़ेद, रंगीन या पारदर्शी बॉर्डर जोड़ें। हर मार्जिन पिक्सेल में सेट करें या बिना काटे छवि को वर्गाकार बनाएँ। ब्राउज़र में PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Tambahkan Bingkai ke Gambar",
+        description:
+          "Tambahkan bingkai putih, berwarna, atau transparan ke foto. Atur setiap margin dalam piksel atau buat gambar persegi tanpa memotongnya. Unduh PNG di browser.",
+      },
+      it: {
+        name: "Aggiungere un bordo a un’immagine",
+        description:
+          "Aggiungi un bordo bianco, colorato o trasparente a una foto. Imposta ogni margine in pixel o rendi quadrata un’immagine senza ritagliarla. Scarica un PNG nel browser.",
+      },
+      ja: {
+        name: "画像に枠線を追加",
+        description:
+          "写真に白、カラー、または透明の枠線を追加します。各辺の余白をピクセル単位で設定したり、トリミングせずに画像を正方形にしたりできます。ブラウザで PNG をダウンロードできます。",
+      },
+      ko: {
+        name: "이미지에 테두리 추가",
+        description:
+          "사진에 흰색, 색상 또는 투명 테두리를 추가하세요. 각 여백을 픽셀 단위로 설정하거나 자르지 않고 이미지를 정사각형으로 만듭니다. 브라우저에서 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Tambah Bingkai pada Imej",
+        description:
+          "Tambahkan bingkai putih, berwarna atau lutsinar pada foto. Tetapkan setiap margin dalam piksel atau jadikan imej segi empat sama tanpa memangkasnya. Muat turun PNG dalam pelayar.",
+      },
+      nl: {
+        name: "Rand aan afbeelding toevoegen",
+        description:
+          "Voeg een witte, gekleurde of transparante rand toe aan een foto. Stel elke marge in pixels in of maak een afbeelding vierkant zonder bijsnijden. Download een PNG in je browser.",
+      },
+      no: {
+        name: "Legg til kant på bilde",
+        description:
+          "Legg til en hvit, farget eller gjennomsiktig kant på et bilde. Angi hver marg i piksler eller gjør bildet kvadratisk uten beskjæring. Last ned en PNG i nettleseren.",
+      },
+      pl: {
+        name: "Dodaj obramowanie do obrazu",
+        description:
+          "Dodaj białe, kolorowe lub przezroczyste obramowanie do zdjęcia. Ustaw każdy margines w pikselach lub nadaj obrazowi kwadratowy kształt bez przycinania. Pobierz PNG w przeglądarce.",
+      },
+      pt: {
+        name: "Adicionar borda à imagem",
+        description:
+          "Adicione uma borda branca, colorida ou transparente a uma foto. Defina cada margem em pixels ou deixe uma imagem quadrada sem cortá-la. Baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Добавить рамку к изображению",
+        description:
+          "Добавьте белую, цветную или прозрачную рамку к фотографии. Задайте каждый отступ в пикселях или сделайте изображение квадратным без обрезки. Скачайте PNG в браузере.",
+      },
+      sv: {
+        name: "Lägg till ram på bild",
+        description:
+          "Lägg till en vit, färgad eller genomskinlig ram på ett foto. Ange varje marginal i pixlar eller gör bilden kvadratisk utan beskärning. Ladda ner en PNG i webbläsaren.",
+      },
+      th: {
+        name: "เพิ่มขอบให้รูปภาพ",
+        description:
+          "เพิ่มขอบสีขาว สีอื่น หรือขอบโปร่งใสให้ภาพ ตั้งค่าระยะขอบแต่ละด้านเป็นพิกเซล หรือทำภาพเป็นสี่เหลี่ยมจัตุรัสโดยไม่ครอบตัด แล้วดาวน์โหลด PNG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Resme Kenarlık Ekle",
+        description:
+          "Bir fotoğrafa beyaz, renkli veya şeffaf kenarlık ekleyin. Her kenar boşluğunu piksel olarak ayarlayın veya resmi kırpmadan kare yapın. Tarayıcınızda PNG indirin.",
+      },
+      vi: {
+        name: "Thêm viền vào ảnh",
+        description:
+          "Thêm viền trắng, có màu hoặc trong suốt vào ảnh. Đặt lề từng cạnh theo pixel hoặc tạo ảnh vuông không cần cắt. Tải PNG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "为图片添加边框",
+        description:
+          "为照片添加白色、彩色或透明边框。可分别设置四边的宽度，也可保留完整原图，居中补成正方形。在浏览器中处理并下载 PNG。",
+      },
+      "zh-TW": {
+        name: "為圖片加上邊框",
+        description:
+          "為照片加入白色、彩色或透明邊框。可分別設定四邊的寬度，也能保留完整原圖，將圖片置中補成正方形。在瀏覽器中下載 PNG。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-cropper",
+      "image-resizer",
+      "transparent-image-trimmer",
+      "circle-image-cropper",
     ],
   },
   "add-prefix-suffix": {
