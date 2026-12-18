@@ -95,13 +95,17 @@ test("keeps the source area clear, moves it with margins and saves at full size"
   setup()()
   const download = await screen.findByText(m.download)
   expect(clear).toHaveBeenCalledWith(20, 20, 2, 1)
+  change(m.hex, "#ff6600")
   change(m.width, "-1")
+  expect((screen.getByLabelText(m.color) as HTMLInputElement).value).toBe(
+    "#ff6600"
+  )
   expect(screen.getByRole("alert").textContent).toBe(m.pixels)
   change(m.mode, "custom")
   change(m.left, "3")
   change(m.top, "0")
   expect(draw).toHaveBeenLastCalledWith(source.image, 3, 0, 2, 1)
-  change(m.color, "#ff6600")
+  change(m.color, "#ff6611")
   change(m.hex, "#zz")
   expect(download.closest("button")!.disabled).toBe(true)
   fireEvent.click(screen.getByLabelText(m.transparent))
@@ -137,7 +141,10 @@ test("releases superseded images and keeps a good result after a bad file", asyn
 })
 test("loads the sample and recovers from an unavailable canvas", async () => {
   vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ blob: () => file }))
-  vi.mocked(HTMLCanvasElement.prototype.getContext).mockReturnValueOnce(null)
+  vi.mocked(HTMLCanvasElement.prototype.getContext).mockReturnValueOnce({
+    fillRect: vi.fn(),
+    getImageData: () => ({ data: [0, 0, 0, 0] }),
+  } as unknown as CanvasRenderingContext2D)
   setup()
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText(m.saveError)

@@ -1,6 +1,15 @@
 type Size = { width: number; height: number }
-export const sides = ["top", "bottom", "left", "right"] as const
-export type Mode = "uniform" | "custom" | "square"
+export const fieldsByMode = {
+  uniform: ["width"],
+  custom: ["top", "bottom", "left", "right"],
+  square: [],
+} as const
+export type Mode = keyof typeof fieldsByMode
+export const isPixels = (s: string) => /^\d+$/.test(s)
+export function hex(value: string) {
+  const digits = value.trim().replace(/^#/, "")
+  return /^[a-f\d]{6}$/i.test(digits) ? "#" + digits : null
+}
 
 export function fits({ width, height }: Size) {
   return Math.max(width, height) <= 8192 && width * height <= 24_000_000
@@ -27,9 +36,7 @@ export function layout(
   settings: ReturnType<typeof defaults>
 ) {
   const { mode, color, transparent } = settings
-  const fields =
-    mode === "uniform" ? ["width" as const] : mode === "custom" ? sides : []
-  if (fields.some((k) => !/^\d+$/.test(settings[k]))) return "pixels"
+  if (fieldsByMode[mode].some((k) => !isPixels(settings[k]))) return "pixels"
   const w = Number(settings.width)
   const size = Math.max(width, height)
   const custom = mode === "custom"
@@ -50,9 +57,7 @@ export function layout(
           y: top,
         }
   if (!fits(result)) return "limit"
-  if (!transparent && !/^#?[a-f\d]{6}$/i.test(color.trim())) return "invalid"
-  return {
-    ...result,
-    fill: transparent ? null : "#" + color.trim().replace(/^#/, ""),
-  }
+  const fill = transparent ? null : hex(color)
+  if (!transparent && !fill) return "invalid"
+  return { ...result, fill }
 }

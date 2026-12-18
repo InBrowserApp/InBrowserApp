@@ -9,7 +9,15 @@ import {
   loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
-import { defaults, fits, layout, sides, type Mode } from "./core/edge"
+import {
+  defaults,
+  fits,
+  layout,
+  fieldsByMode,
+  isPixels,
+  hex,
+  type Mode,
+} from "./core/edge"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Photo = LoadedImageSource & { name: string; id: number }
@@ -42,7 +50,7 @@ export default function AddBorderToImage({
           type: "image/jpeg",
         })
       }
-      const photo = await loadStillPhotoSource(input)
+      const photo = await loadStillPhotoSource(input, undefined, fits)
       if (id !== sequence.current || !fits(photo)) {
         photo.cleanup?.()
         if (id === sequence.current) setStatus("failed")
@@ -88,13 +96,18 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
   const result = useMemo(() => layout(photo, settings), [photo, settings])
   const valid = typeof result !== "string"
   const { width, height } = valid ? result : photo
+  const allocated = useRef("")
   useLayoutEffect(() => {
     try {
       const ctx = canvas.current!.getContext("2d")!
-      ctx.fillStyle = "#000"
-      ctx.fillRect(0, 0, 1, 1)
-      if (ctx.getImageData(0, 0, 1, 1).data[3] !== 255)
-        throw new Error("Canvas unavailable")
+      const size = width + "x" + height
+      if (allocated.current !== size) {
+        ctx.fillStyle = "#000"
+        ctx.fillRect(0, 0, 1, 1)
+        if (ctx.getImageData(0, 0, 1, 1).data[3] !== 255)
+          throw new Error("Canvas unavailable")
+        allocated.current = size
+      }
       if (valid && result.fill) {
         ctx.fillStyle = result.fill
         ctx.fillRect(0, 0, width, height)
@@ -109,6 +122,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
       )
       setFailed(false)
     } catch {
+      allocated.current = ""
       setFailed(true)
     }
   }, [photo, result, valid, width, height])
@@ -131,12 +145,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
     set({ ...settings, ...change })
     setState(null)
   }
-  const fields =
-    settings.mode === "custom"
-      ? sides
-      : settings.mode === "uniform"
-        ? ["width" as const]
-        : []
+  const fields = fieldsByMode[settings.mode]
   return (
     <div className="grid min-w-0 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(17rem,32%)]">
       <div className="grid min-w-0 content-start gap-3">
@@ -206,7 +215,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
                   dir="ltr"
                   inputMode="numeric"
                   value={settings[k]}
-                  aria-invalid={!/^\d+$/.test(settings[k])}
+                  aria-invalid={!isPixels(settings[k])}
                   onChange={(e) => edit({ [k]: e.currentTarget.value })}
                 />
               </label>
@@ -221,7 +230,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
                 type="color"
                 aria-label={m.color}
                 className="h-10 w-12 shrink-0 cursor-pointer rounded-md border bg-background p-1"
-                value={valid ? result.fill!.toLowerCase() : "#ffffff"}
+                value={hex(settings.color) ?? "#ffffff"}
                 onChange={(e) =>
                   edit({ color: e.currentTarget.value.toUpperCase() })
                 }

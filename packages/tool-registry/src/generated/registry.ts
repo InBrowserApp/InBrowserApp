@@ -1988,12 +1988,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-CN": {
         name: "为图片添加边框",
         description:
-          "为照片添加白色、彩色或透明边框。以像素设置各边边距，或不裁剪地将图片变为正方形。在浏览器中下载 PNG。",
+          "为照片添加白色、彩色或透明边框。可分别设置四边的宽度，也可保留完整原图，居中补成正方形。在浏览器中处理并下载 PNG。",
       },
       "zh-TW": {
         name: "為圖片加上邊框",
         description:
-          "為照片加入白色、彩色或透明邊框。以像素設定各邊邊距，或不裁切地將圖片變成正方形。在瀏覽器中下載 PNG。",
+          "為照片加入白色、彩色或透明邊框。可分別設定四邊的寬度，也能保留完整原圖，將圖片置中補成正方形。在瀏覽器中下載 PNG。",
       },
     },
     relatedGroups: ["image-dimensions"],
@@ -135656,12 +135656,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-CN": {
         name: "为图片添加边框",
         description:
-          "为照片添加白色、彩色或透明边框。以像素设置各边边距，或不裁剪地将图片变为正方形。在浏览器中下载 PNG。",
+          "为照片添加白色、彩色或透明边框。可分别设置四边的宽度，也可保留完整原图，居中补成正方形。在浏览器中处理并下载 PNG。",
       },
       "zh-TW": {
         name: "為圖片加上邊框",
         description:
-          "為照片加入白色、彩色或透明邊框。以像素設定各邊邊距，或不裁切地將圖片變成正方形。在瀏覽器中下載 PNG。",
+          "為照片加入白色、彩色或透明邊框。可分別設定四邊的寬度，也能保留完整原圖，將圖片置中補成正方形。在瀏覽器中下載 PNG。",
       },
     },
     relatedGroups: ["image-dimensions"],

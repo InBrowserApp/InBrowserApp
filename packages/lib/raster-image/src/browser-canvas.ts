@@ -1,3 +1,4 @@
+import { photoSize } from "./core/photo-size"
 import { detectImage } from "./core/detect"
 import { readChunkType } from "./png-chunks"
 
@@ -71,7 +72,8 @@ export async function loadStillPhotoSource(
     "JPEG",
     "PNG",
     "WEBP",
-  ]
+  ],
+  acceptsSize?: (size: { width: number; height: number }) => boolean
 ): Promise<LoadedImageSource> {
   const data = await file.arrayBuffer()
   const bytes = new Uint8Array(data)
@@ -90,6 +92,8 @@ export async function loadStillPhotoSource(
     throw new Error("Unsupported source format")
   }
 
+  if (acceptsSize && !acceptsSize(photoSize(data, image.format)))
+    throw new Error("Image too large")
   return loadImageSource(file)
 }
 
