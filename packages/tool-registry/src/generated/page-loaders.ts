@@ -459,6 +459,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "group-expense-calculator": () =>
     import("@tool/group-expense-calculator/page"),
   "gs1-barcode-parser": () => import("@tool/gs1-barcode-parser/page"),
+  "gs1-check-digit-calculator": () =>
+    import("@tool/gs1-check-digit-calculator/page"),
   "gtfs-viewer": () => import("@tool/gtfs-viewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
   "guitar-pro-viewer": () => import("@tool/guitar-pro-viewer/page"),

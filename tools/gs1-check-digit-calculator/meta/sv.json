@@ -1,0 +1,4 @@
+{
+  "name": "GS1-kontrollsifferkalkylator",
+  "description": "Beräkna eller kontrollera GS1-kontrollsiffror för GTIN, UPC-A, EAN, GLN och SSCC. Klistra in en lista och kopiera resultaten i ordning."
+}

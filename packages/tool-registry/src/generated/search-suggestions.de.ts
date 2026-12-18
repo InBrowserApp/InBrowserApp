@@ -1843,6 +1843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gs1-barcode-parser",
   },
   {
+    category: "developer",
+    name: "GS1-Prüfziffer berechnen",
+    slug: "gs1-check-digit-calculator",
+  },
+  {
     category: "geo",
     name: "GTFS-Betrachter",
     slug: "gtfs-viewer",

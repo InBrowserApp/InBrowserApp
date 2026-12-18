@@ -1,0 +1,4 @@
+{
+  "name": "GS1-kontrollsifferkalkulator",
+  "description": "Beregn eller kontroller GS1-kontrollsiffer for GTIN, UPC-A, EAN, GLN og SSCC. Lim inn en liste og kopier resultatene i rekkefølge."
+}

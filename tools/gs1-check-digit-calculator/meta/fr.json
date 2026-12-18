@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de chiffre de contrôle GS1",
+  "description": "Calculez ou vérifiez les chiffres de contrôle GS1 des GTIN, UPC-A, EAN, GLN et SSCC. Collez une liste pour vérifier chaque numéro et copier les résultats dans l’ordre."
+}

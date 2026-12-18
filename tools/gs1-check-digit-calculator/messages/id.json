@@ -1,0 +1,22 @@
+{
+  "format": "Format nomor",
+  "input": "Nomor, satu per baris",
+  "hint": "Masukkan semua digit atau hilangkan digit periksa terakhir. Pertahankan nol di depan. Maksimal 500 nomor.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "results": "Hasil",
+  "line": "Baris",
+  "number": "Nomor",
+  "digit": "Digit periksa",
+  "status": "Status",
+  "valid": "Checksum valid",
+  "added": "Digit ditambahkan",
+  "mismatch": "Digit salah. Seharusnya {digit}.",
+  "digits": "Gunakan hanya digit 0–9.",
+  "length": "Masukkan {short} atau {full} digit.",
+  "limit": "Gunakan maksimal 500 nomor dan 20.000 karakter.",
+  "copy": "Salin nomor lengkap",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "fix": "Perbaiki baris yang ditandai untuk menyalin semua nomor."
+}

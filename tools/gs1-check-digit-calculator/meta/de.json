@@ -1,0 +1,4 @@
+{
+  "name": "GS1-Prüfziffer berechnen",
+  "description": "Prüfziffern für GTIN, UPC-A, EAN, GLN und SSCC berechnen oder prüfen. Eine Liste einfügen und die Ergebnisse der Reihe nach kopieren."
+}

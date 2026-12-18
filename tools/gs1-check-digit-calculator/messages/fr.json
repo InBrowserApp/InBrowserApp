@@ -1,0 +1,22 @@
+{
+  "format": "Format du numéro",
+  "input": "Numéros, un par ligne",
+  "hint": "Saisissez tous les chiffres ou omettez le dernier chiffre de contrôle. Conservez les zéros initiaux. 500 numéros maximum.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "results": "Résultats",
+  "line": "Ligne",
+  "number": "Numéro",
+  "digit": "Chiffre de contrôle",
+  "status": "État",
+  "valid": "Chiffre de contrôle valide",
+  "added": "Chiffre ajouté",
+  "mismatch": "Chiffre incorrect. Chiffre attendu : {digit}.",
+  "digits": "Utilisez uniquement les chiffres de 0 à 9.",
+  "length": "Saisissez {short} ou {full} chiffres.",
+  "limit": "Utilisez au maximum 500 numéros et 20 000 caractères.",
+  "copy": "Copier les numéros complets",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "fix": "Corrigez les lignes signalées pour copier tous les numéros."
+}

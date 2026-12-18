@@ -25,5 +25,9 @@ export function inspectCode(code: string, length: Length) {
   const completed = body + digit
   if (code.length === length && code !== completed)
     return { status: "mismatch", digit } as const
-  return { status: code === completed ? "valid" : "added", digit, completed } as const
+  return {
+    status: code === completed ? "valid" : "added",
+    digit,
+    completed,
+  } as const
 }

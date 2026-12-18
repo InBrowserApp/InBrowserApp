@@ -1,0 +1,22 @@
+{
+  "format": "Định dạng số",
+  "input": "Các số, mỗi dòng một số",
+  "hint": "Nhập đầy đủ chữ số hoặc bỏ chữ số kiểm tra cuối. Giữ các số 0 ở đầu. Tối đa 500 số.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "results": "Kết quả",
+  "line": "Dòng",
+  "number": "Số",
+  "digit": "Số kiểm tra",
+  "status": "Trạng thái",
+  "valid": "Số kiểm tra hợp lệ",
+  "added": "Đã thêm số kiểm tra",
+  "mismatch": "Số kiểm tra sai. Giá trị đúng là {digit}.",
+  "digits": "Chỉ dùng chữ số 0–9.",
+  "length": "Nhập {short} hoặc {full} chữ số.",
+  "limit": "Tối đa 500 số và 20.000 ký tự.",
+  "copy": "Sao chép số đầy đủ",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "fix": "Sửa các dòng được đánh dấu để sao chép tất cả số."
+}

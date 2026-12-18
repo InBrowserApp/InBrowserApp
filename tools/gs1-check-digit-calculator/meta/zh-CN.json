@@ -1,0 +1,4 @@
+{
+  "name": "GS1 校验位计算器",
+  "description": "计算或验证 GTIN、UPC-A、EAN、GLN 和 SSCC 的 GS1 校验位。粘贴列表即可逐个检查并按顺序复制结果。"
+}

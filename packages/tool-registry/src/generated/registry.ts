@@ -48918,6 +48918,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["bulk-barcode-scanner", "barcode-reader", "qr-code-reader"],
   },
   {
+    slug: "gs1-check-digit-calculator",
+    category: "developer",
+    icon: "barcode",
+    tags: [
+      "GS1 check digit calculator",
+      "GTIN",
+      "EAN-13",
+      "EAN-8",
+      "UPC-A",
+      "GTIN-14",
+      "SSCC",
+      "GLN",
+      "barcode checksum",
+      "modulo 10",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رقم التحقق GS1",
+        description:
+          "احسب رقم التحقق أو تحقّق منه لأرقام GTIN وUPC-A وEAN وGLN وSSCC. ألصق قائمة لفحص كل رقم ونسخ النتائج بالترتيب.",
+      },
+      de: {
+        name: "GS1-Prüfziffer berechnen",
+        description:
+          "Prüfziffern für GTIN, UPC-A, EAN, GLN und SSCC berechnen oder prüfen. Eine Liste einfügen und die Ergebnisse der Reihe nach kopieren.",
+      },
+      en: {
+        name: "GS1 Check Digit Calculator",
+        description:
+          "Calculate or verify GS1 check digits for GTIN, UPC-A, EAN, GLN and SSCC. Paste a list to check each number and copy the results in order.",
+      },
+      es: {
+        name: "Calculadora del dígito de control GS1",
+        description:
+          "Calcula o verifica los dígitos de control GS1 de GTIN, UPC-A, EAN, GLN y SSCC. Pega una lista para comprobar cada número y copiar los resultados en orden.",
+      },
+      fr: {
+        name: "Calculateur de chiffre de contrôle GS1",
+        description:
+          "Calculez ou vérifiez les chiffres de contrôle GS1 des GTIN, UPC-A, EAN, GLN et SSCC. Collez une liste pour vérifier chaque numéro et copier les résultats dans l’ordre.",
+      },
+      he: {
+        name: "מחשבון ספרת ביקורת GS1",
+        description:
+          "חישוב או אימות ספרת ביקורת של GTIN, UPC-A, EAN, GLN ו-SSCC. אפשר להדביק רשימה, לבדוק כל מספר ולהעתיק את התוצאות לפי הסדר.",
+      },
+      hi: {
+        name: "GS1 चेक डिजिट कैलकुलेटर",
+        description:
+          "GTIN, UPC-A, EAN, GLN और SSCC के लिए चेक डिजिट की गणना या जांच करें। हर नंबर जांचने और परिणाम क्रम में कॉपी करने के लिए सूची पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator Digit Periksa GS1",
+        description:
+          "Hitung atau verifikasi digit periksa GS1 untuk GTIN, UPC-A, EAN, GLN, dan SSCC. Tempel daftar untuk memeriksa setiap nomor dan menyalin hasil secara berurutan.",
+      },
+      it: {
+        name: "Calcolatore della cifra di controllo GS1",
+        description:
+          "Calcola o verifica le cifre di controllo GS1 per GTIN, UPC-A, EAN, GLN e SSCC. Incolla un elenco per controllare ogni numero e copiare i risultati in ordine.",
+      },
+      ja: {
+        name: "GS1 チェックデジット計算機",
+        description:
+          "GTIN、UPC-A、EAN、GLN、SSCC の GS1 チェックデジットを計算・検証します。リストを貼り付けて番号を確認し、結果を順番にコピーできます。",
+      },
+      ko: {
+        name: "GS1 체크 디지트 계산기",
+        description:
+          "GTIN, UPC-A, EAN, GLN 및 SSCC의 GS1 체크 디지트를 계산하거나 검증합니다. 목록을 붙여 넣어 각 번호를 확인하고 결과를 순서대로 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Digit Semak GS1",
+        description:
+          "Kira atau sahkan digit semak GS1 untuk GTIN, UPC-A, EAN, GLN dan SSCC. Tampal senarai untuk menyemak setiap nombor dan menyalin hasil mengikut turutan.",
+      },
+      nl: {
+        name: "GS1-controlecijfer berekenen",
+        description:
+          "Bereken of controleer GS1-controlecijfers voor GTIN, UPC-A, EAN, GLN en SSCC. Plak een lijst en kopieer de resultaten op volgorde.",
+      },
+      no: {
+        name: "GS1-kontrollsifferkalkulator",
+        description:
+          "Beregn eller kontroller GS1-kontrollsiffer for GTIN, UPC-A, EAN, GLN og SSCC. Lim inn en liste og kopier resultatene i rekkefølge.",
+      },
+      pl: {
+        name: "Kalkulator cyfry kontrolnej GS1",
+        description:
+          "Oblicz lub sprawdź cyfry kontrolne GS1 dla GTIN, UPC-A, EAN, GLN i SSCC. Wklej listę i skopiuj wyniki w kolejności.",
+      },
+      pt: {
+        name: "Calculadora de dígito de verificação GS1",
+        description:
+          "Calcule ou verifique dígitos de verificação GS1 para GTIN, UPC-A, EAN, GLN e SSCC. Cole uma lista para verificar cada número e copiar os resultados em ordem.",
+      },
+      ru: {
+        name: "Калькулятор контрольной цифры GS1",
+        description:
+          "Рассчитайте или проверьте контрольные цифры GS1 для GTIN, UPC-A, EAN, GLN и SSCC. Вставьте список и скопируйте результаты по порядку.",
+      },
+      sv: {
+        name: "GS1-kontrollsifferkalkylator",
+        description:
+          "Beräkna eller kontrollera GS1-kontrollsiffror för GTIN, UPC-A, EAN, GLN och SSCC. Klistra in en lista och kopiera resultaten i ordning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเลขตรวจสอบ GS1",
+        description:
+          "คำนวณหรือตรวจสอบเลขตรวจสอบ GS1 สำหรับ GTIN, UPC-A, EAN, GLN และ SSCC วางรายการเพื่อตรวจสอบแต่ละหมายเลขและคัดลอกผลตามลำดับ",
+      },
+      tr: {
+        name: "GS1 Kontrol Basamağı Hesaplayıcı",
+        description:
+          "GTIN, UPC-A, EAN, GLN ve SSCC için GS1 kontrol basamaklarını hesaplayın veya doğrulayın. Her numarayı kontrol etmek ve sonuçları sırayla kopyalamak için bir liste yapıştırın.",
+      },
+      vi: {
+        name: "Công cụ tính số kiểm tra GS1",
+        description:
+          "Tính hoặc xác minh số kiểm tra GS1 cho GTIN, UPC-A, EAN, GLN và SSCC. Dán danh sách để kiểm tra từng số và sao chép kết quả theo thứ tự.",
+      },
+      "zh-CN": {
+        name: "GS1 校验位计算器",
+        description:
+          "计算或验证 GTIN、UPC-A、EAN、GLN 和 SSCC 的 GS1 校验位。粘贴列表即可逐个检查并按顺序复制结果。",
+      },
+      "zh-TW": {
+        name: "GS1 檢查碼計算機",
+        description:
+          "計算或驗證 GTIN、UPC-A、EAN、GLN 和 SSCC 的 GS1 檢查碼。貼上清單即可逐一檢查並依序複製結果。",
+      },
+    },
+    relatedGroups: ["barcode"],
+    relatedTools: [
+      "barcode-generator",
+      "gs1-barcode-parser",
+      "bulk-barcode-label-generator",
+      "random-upc-generator",
+    ],
+  },
+  {
     slug: "gtfs-viewer",
     category: "geo",
     icon: "route",
@@ -181889,6 +182030,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["barcode"],
     relatedTools: ["bulk-barcode-scanner", "barcode-reader", "qr-code-reader"],
+  },
+  "gs1-check-digit-calculator": {
+    slug: "gs1-check-digit-calculator",
+    category: "developer",
+    icon: "barcode",
+    tags: [
+      "GS1 check digit calculator",
+      "GTIN",
+      "EAN-13",
+      "EAN-8",
+      "UPC-A",
+      "GTIN-14",
+      "SSCC",
+      "GLN",
+      "barcode checksum",
+      "modulo 10",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رقم التحقق GS1",
+        description:
+          "احسب رقم التحقق أو تحقّق منه لأرقام GTIN وUPC-A وEAN وGLN وSSCC. ألصق قائمة لفحص كل رقم ونسخ النتائج بالترتيب.",
+      },
+      de: {
+        name: "GS1-Prüfziffer berechnen",
+        description:
+          "Prüfziffern für GTIN, UPC-A, EAN, GLN und SSCC berechnen oder prüfen. Eine Liste einfügen und die Ergebnisse der Reihe nach kopieren.",
+      },
+      en: {
+        name: "GS1 Check Digit Calculator",
+        description:
+          "Calculate or verify GS1 check digits for GTIN, UPC-A, EAN, GLN and SSCC. Paste a list to check each number and copy the results in order.",
+      },
+      es: {
+        name: "Calculadora del dígito de control GS1",
+        description:
+          "Calcula o verifica los dígitos de control GS1 de GTIN, UPC-A, EAN, GLN y SSCC. Pega una lista para comprobar cada número y copiar los resultados en orden.",
+      },
+      fr: {
+        name: "Calculateur de chiffre de contrôle GS1",
+        description:
+          "Calculez ou vérifiez les chiffres de contrôle GS1 des GTIN, UPC-A, EAN, GLN et SSCC. Collez une liste pour vérifier chaque numéro et copier les résultats dans l’ordre.",
+      },
+      he: {
+        name: "מחשבון ספרת ביקורת GS1",
+        description:
+          "חישוב או אימות ספרת ביקורת של GTIN, UPC-A, EAN, GLN ו-SSCC. אפשר להדביק רשימה, לבדוק כל מספר ולהעתיק את התוצאות לפי הסדר.",
+      },
+      hi: {
+        name: "GS1 चेक डिजिट कैलकुलेटर",
+        description:
+          "GTIN, UPC-A, EAN, GLN और SSCC के लिए चेक डिजिट की गणना या जांच करें। हर नंबर जांचने और परिणाम क्रम में कॉपी करने के लिए सूची पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator Digit Periksa GS1",
+        description:
+          "Hitung atau verifikasi digit periksa GS1 untuk GTIN, UPC-A, EAN, GLN, dan SSCC. Tempel daftar untuk memeriksa setiap nomor dan menyalin hasil secara berurutan.",
+      },
+      it: {
+        name: "Calcolatore della cifra di controllo GS1",
+        description:
+          "Calcola o verifica le cifre di controllo GS1 per GTIN, UPC-A, EAN, GLN e SSCC. Incolla un elenco per controllare ogni numero e copiare i risultati in ordine.",
+      },
+      ja: {
+        name: "GS1 チェックデジット計算機",
+        description:
+          "GTIN、UPC-A、EAN、GLN、SSCC の GS1 チェックデジットを計算・検証します。リストを貼り付けて番号を確認し、結果を順番にコピーできます。",
+      },
+      ko: {
+        name: "GS1 체크 디지트 계산기",
+        description:
+          "GTIN, UPC-A, EAN, GLN 및 SSCC의 GS1 체크 디지트를 계산하거나 검증합니다. 목록을 붙여 넣어 각 번호를 확인하고 결과를 순서대로 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Digit Semak GS1",
+        description:
+          "Kira atau sahkan digit semak GS1 untuk GTIN, UPC-A, EAN, GLN dan SSCC. Tampal senarai untuk menyemak setiap nombor dan menyalin hasil mengikut turutan.",
+      },
+      nl: {
+        name: "GS1-controlecijfer berekenen",
+        description:
+          "Bereken of controleer GS1-controlecijfers voor GTIN, UPC-A, EAN, GLN en SSCC. Plak een lijst en kopieer de resultaten op volgorde.",
+      },
+      no: {
+        name: "GS1-kontrollsifferkalkulator",
+        description:
+          "Beregn eller kontroller GS1-kontrollsiffer for GTIN, UPC-A, EAN, GLN og SSCC. Lim inn en liste og kopier resultatene i rekkefølge.",
+      },
+      pl: {
+        name: "Kalkulator cyfry kontrolnej GS1",
+        description:
+          "Oblicz lub sprawdź cyfry kontrolne GS1 dla GTIN, UPC-A, EAN, GLN i SSCC. Wklej listę i skopiuj wyniki w kolejności.",
+      },
+      pt: {
+        name: "Calculadora de dígito de verificação GS1",
+        description:
+          "Calcule ou verifique dígitos de verificação GS1 para GTIN, UPC-A, EAN, GLN e SSCC. Cole uma lista para verificar cada número e copiar os resultados em ordem.",
+      },
+      ru: {
+        name: "Калькулятор контрольной цифры GS1",
+        description:
+          "Рассчитайте или проверьте контрольные цифры GS1 для GTIN, UPC-A, EAN, GLN и SSCC. Вставьте список и скопируйте результаты по порядку.",
+      },
+      sv: {
+        name: "GS1-kontrollsifferkalkylator",
+        description:
+          "Beräkna eller kontrollera GS1-kontrollsiffror för GTIN, UPC-A, EAN, GLN och SSCC. Klistra in en lista och kopiera resultaten i ordning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเลขตรวจสอบ GS1",
+        description:
+          "คำนวณหรือตรวจสอบเลขตรวจสอบ GS1 สำหรับ GTIN, UPC-A, EAN, GLN และ SSCC วางรายการเพื่อตรวจสอบแต่ละหมายเลขและคัดลอกผลตามลำดับ",
+      },
+      tr: {
+        name: "GS1 Kontrol Basamağı Hesaplayıcı",
+        description:
+          "GTIN, UPC-A, EAN, GLN ve SSCC için GS1 kontrol basamaklarını hesaplayın veya doğrulayın. Her numarayı kontrol etmek ve sonuçları sırayla kopyalamak için bir liste yapıştırın.",
+      },
+      vi: {
+        name: "Công cụ tính số kiểm tra GS1",
+        description:
+          "Tính hoặc xác minh số kiểm tra GS1 cho GTIN, UPC-A, EAN, GLN và SSCC. Dán danh sách để kiểm tra từng số và sao chép kết quả theo thứ tự.",
+      },
+      "zh-CN": {
+        name: "GS1 校验位计算器",
+        description:
+          "计算或验证 GTIN、UPC-A、EAN、GLN 和 SSCC 的 GS1 校验位。粘贴列表即可逐个检查并按顺序复制结果。",
+      },
+      "zh-TW": {
+        name: "GS1 檢查碼計算機",
+        description:
+          "計算或驗證 GTIN、UPC-A、EAN、GLN 和 SSCC 的 GS1 檢查碼。貼上清單即可逐一檢查並依序複製結果。",
+      },
+    },
+    relatedGroups: ["barcode"],
+    relatedTools: [
+      "barcode-generator",
+      "gs1-barcode-parser",
+      "bulk-barcode-label-generator",
+      "random-upc-generator",
+    ],
   },
   "gtfs-viewer": {
     slug: "gtfs-viewer",

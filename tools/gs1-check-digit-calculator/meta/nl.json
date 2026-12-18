@@ -1,0 +1,4 @@
+{
+  "name": "GS1-controlecijfer berekenen",
+  "description": "Bereken of controleer GS1-controlecijfers voor GTIN, UPC-A, EAN, GLN en SSCC. Plak een lijst en kopieer de resultaten op volgorde."
+}
