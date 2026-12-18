@@ -3,7 +3,7 @@
   "defaultTitle": "Palavras cruzadas",
   "words": "Respostas e pistas",
   "hint": "Insira de 2 a 8 linhas. Separe cada resposta e pista com | ou tabulação. Use de 2 a 12 letras por resposta e até 40 caracteres por pista.",
-  "sample": "GATO | Animal que ronrona\nTREM | Veículo sobre trilhos\nMAR | Grande extensão de água\nRATO | Pequeno roedor\nARVORE | Planta com tronco",
+  "sample": "GATO | Animal que ronrona\nTREM | Veículo sobre trilhos\nMAR | Grande extensão de água\nRATO | Pequeno roedor\nÁRVORE | Planta com tronco",
   "clear": "Limpar",
   "example": "Carregar exemplo",
   "paper": "Tamanho do papel",

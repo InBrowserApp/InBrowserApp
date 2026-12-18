@@ -3,7 +3,7 @@
   "defaultTitle": "Çengel bulmaca",
   "words": "Cevaplar ve ipuçları",
   "hint": "2–8 satır girin. Her cevap ve ipucunu | veya sekmeyle ayırın. Cevap başına 2–12 harf, ipucu başına en fazla 40 karakter kullanın.",
-  "sample": "KEDI | Miyavlayan evcil hayvan\nDENIZ | Geniş tuzlu su alanı\nIZMIR | Ege bölgesinde bir şehir\nMASA | Üzerinde yemek yenir\nARABA | Dört tekerlekli taşıt",
+  "sample": "KEDİ | Miyavlayan evcil hayvan\nDENİZ | Geniş tuzlu su alanı\nİZMİR | Ege bölgesinde bir şehir\nMASA | Üzerinde yemek yenir\nARABA | Dört tekerlekli taşıt",
   "clear": "Temizle",
   "example": "Örneği yükle",
   "paper": "Kâğıt boyutu",
@@ -19,6 +19,6 @@
   "long": "Listeyi 2.000 veya daha az karaktere kısaltın.",
   "direction": "Tüm cevaplar için aynı yazı yönünü kullanın.",
   "fit": "Tüm cevaplar 15 × 15 tabloda bağlanamadı. Daha fazla ortak harfli kelimeler deneyin veya bir kelime çıkarın.",
-  "across": "Soldan sağa",
+  "across": "Yatay",
   "down": "Yukarıdan aşağıya"
 }

@@ -8,8 +8,10 @@ export function read(text: string, lang: string) {
   for (const [i, line] of text.split(/\r\n?|\n/).entries()) {
     if (!line.trim()) continue
     if (entries.length === 8) return { error: "many" } as const
-    const [raw = "", ...rest] = line.split(/[|\t]/)
-    const clue = rest.join("|").trim()
+    const separator = line.search(/[|\t]/)
+    if (separator < 0) return { error: "invalid", line: i + 1 } as const
+    const raw = line.slice(0, separator)
+    const clue = line.slice(separator + 1).trim()
     const word = raw.replace(/\s+/gu, "").toLocaleUpperCase(lang).normalize()
     const letters = Array.from(segmenter.segment(word), (s) => s.segment)
     if (

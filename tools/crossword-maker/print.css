@@ -122,3 +122,15 @@
     padding-block: 0.4mm;
   }
 }
+@media screen {
+  .cross-scroll {
+    overflow-x: auto;
+    padding: 2px;
+  }
+  .cross-grid {
+    min-width: calc(var(--cols) * 2.25rem);
+  }
+  .cross-cell small {
+    font-size: calc(29cqw / var(--cols));
+  }
+}

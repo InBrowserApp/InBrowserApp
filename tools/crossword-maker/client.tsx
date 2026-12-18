@@ -41,21 +41,29 @@ function Sheet({
         )}
       </h2>
       <div
-        className="cross-grid"
+        className="cross-scroll"
         dir={reverse ? "rtl" : "ltr"}
-        style={
-          {
-            "--cols": grid.width,
-            "--span": Math.max(grid.width, grid.height),
-          } as CSSProperties
-        }
+        role="region"
+        aria-label={answers ? m.key : m.puzzle}
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling on narrow screens.
+        tabIndex={grid.width >= 7 ? 0 : undefined}
       >
-        {grid.cells.map(({ letter, number }, i) => (
-          <div key={i} className={letter ? "cross-cell" : undefined}>
-            {number > 0 && <small>{number}</small>}
-            {answers && letter && <bdi>{letter}</bdi>}
-          </div>
-        ))}
+        <div
+          className="cross-grid"
+          style={
+            {
+              "--cols": grid.width,
+              "--span": Math.max(grid.width, grid.height),
+            } as CSSProperties
+          }
+        >
+          {grid.cells.map(({ letter, number }, i) => (
+            <div key={i} className={letter ? "cross-cell" : undefined}>
+              {number > 0 && <small>{number}</small>}
+              {answers && letter && <bdi>{letter}</bdi>}
+            </div>
+          ))}
+        </div>
       </div>
       <div className="cross-clues">
         {[false, true].map((down) => (
@@ -99,6 +107,10 @@ export default function CrosswordMaker({
     () => (ready ? read(text, lang) : {}),
     [ready, text, lang]
   )
+  function edit(value: string) {
+    setShowAnswers(false)
+    setText(value)
+  }
   const blank = !text.trim()
   const sheet = (answers: boolean) =>
     grid && (
@@ -134,7 +146,7 @@ export default function CrosswordMaker({
             className="h-auto min-h-10 whitespace-normal"
             variant="ghost"
             onClick={() => {
-              setText(blank ? m.sample : "")
+              edit(blank ? m.sample : "")
               editor.current!.focus()
             }}
           >
@@ -150,10 +162,7 @@ export default function CrosswordMaker({
           value={text}
           aria-invalid={!!error}
           aria-describedby={id + "-info"}
-          onChange={(e) => {
-            setShowAnswers(false)
-            setText(e.target.value)
-          }}
+          onChange={(e) => edit(e.target.value)}
         />
         <div
           id={id + "-info"}

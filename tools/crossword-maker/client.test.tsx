@@ -74,6 +74,7 @@ test("keeps the print puzzle blank while previewing answers and clears invalid o
   const area = screen.getByLabelText(m.words)
   const sheets = () => document.querySelectorAll(".cross-print .cross-sheet")
   expect(sheets()).toHaveLength(2)
+  fireEvent.change(area, { target: { value: "CROSSWORD|Puzzle\nCODE|Secret" } })
   click(m.key)
   expect(view.container.querySelector(".cross-cell bdi")).toBeTruthy()
   expect(sheets()[0]!.querySelector(".cross-cell bdi")).toBeNull()
@@ -91,10 +92,11 @@ test("keeps the print puzzle blank while previewing answers and clears invalid o
   click(m.clear)
   expect(sheets()).toHaveLength(0)
   click(m.example)
+  expect(view.container.querySelector(".cross-cell bdi")).toBeNull()
   fireEvent.change(area, { target: { value: "שלום|one\nשם|two" } })
-  expect(view.container.querySelector(".cross-grid")?.getAttribute("dir")).toBe(
-    "rtl"
-  )
+  expect(
+    view.container.querySelector(".cross-scroll")?.getAttribute("dir")
+  ).toBe("rtl")
   fireEvent.change(area, { target: { value: "bad" } })
   expect(screen.getByText(m.invalid.replace("{line}", "1"))).toBeTruthy()
   fireEvent.change(area, { target: { value: "AB|one\nCD|two" } })

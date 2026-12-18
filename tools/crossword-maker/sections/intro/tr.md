@@ -1,6 +1,6 @@
 ## Çengel bulmaca nasıl oluşturulur?
 
-Her satıra bir cevap ve ipucu girin. `KEDI | Miyavlayan evcil hayvan` örneğinde olduğu gibi dikey çizgiyle ayırın. Elektronik tablodan cevaplar önce gelecek şekilde iki sütun da yapıştırabilirsiniz. 2 ila 8 farklı cevap kullanın ve her ipucunu en fazla 40 karakterle sınırlayın.
+Her satıra bir cevap ve ipucu girin. `KEDİ | Miyavlayan evcil hayvan` örneğinde olduğu gibi dikey çizgiyle ayırın. Elektronik tablodan cevaplar önce gelecek şekilde iki sütun da yapıştırabilirsiniz. 2 ila 8 farklı cevap kullanın ve her ipucunu en fazla 40 karakterle sınırlayın.
 
 Düzenleme sırasında tablo güncellenir. A4 veya ABD Letter seçin, ardından çalışma kâğıdını yazdırın veya tarayıcıda PDF olarak kaydet seçeneğini seçin. İlk sayfa her zaman boş kareler içerir. Bulmacayı önizlerken bile doldurulmuş cevap anahtarı istiyorsanız ikinci sayfayı dahil edin.
 
