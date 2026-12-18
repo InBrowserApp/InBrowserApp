@@ -774,6 +774,7 @@
     "@tool/retirement-calculator": "workspace:*",
     "@tool/reverberation-time-calculator": "workspace:*",
     "@tool/reverse-ip-lookup": "workspace:*",
+    "@tool/reverse-text": "workspace:*",
     "@tool/rhythm-dictation": "workspace:*",
     "@tool/rich-text-cleaner": "workspace:*",
     "@tool/right-triangle-calculator": "workspace:*",

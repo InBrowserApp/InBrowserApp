@@ -1,0 +1,19 @@
+{
+  "mode": "Yang dibalik",
+  "all": "Seluruh teks",
+  "each": "Karakter pada setiap baris",
+  "words": "Urutan kata pada setiap baris",
+  "lines": "Urutan baris",
+  "input": "Teks asli",
+  "paste": "Ketik atau tempel teks",
+  "example": "Muat contoh",
+  "sample": "Selamat pagi ☀️\nKopi dulu",
+  "clear": "Hapus",
+  "output": "Teks terbalik",
+  "preview": "Hasil akan muncul di sini",
+  "long": "Gunakan hingga 50.000 unit kode UTF-16. Beberapa emoji memakai beberapa unit.",
+  "unsupported": "Perbarui browser untuk membalik karakter, atau pilih urutan kata atau baris.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}

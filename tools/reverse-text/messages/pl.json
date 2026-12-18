@@ -1,0 +1,19 @@
+{
+  "mode": "Co odwrócić",
+  "all": "Cały tekst",
+  "each": "Znaki w każdym wierszu",
+  "words": "Kolejność słów w każdym wierszu",
+  "lines": "Kolejność wierszy",
+  "input": "Tekst oryginalny",
+  "paste": "Wpisz lub wklej tekst",
+  "example": "Wczytaj przykład",
+  "sample": "Dzień dobry ☀️\nNajpierw kawa",
+  "clear": "Wyczyść",
+  "output": "Odwrócony tekst",
+  "preview": "Wynik pojawi się tutaj",
+  "long": "Użyj maksymalnie 50 000 jednostek kodowych UTF-16. Niektóre emoji zajmują kilka jednostek.",
+  "unsupported": "Zaktualizuj przeglądarkę, aby odwracać znaki, albo wybierz kolejność słów lub wierszy.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

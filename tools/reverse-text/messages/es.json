@@ -1,0 +1,19 @@
+{
+  "mode": "Qué invertir",
+  "all": "Todo el texto",
+  "each": "Caracteres de cada línea",
+  "words": "Orden de palabras de cada línea",
+  "lines": "Orden de líneas",
+  "input": "Texto original",
+  "paste": "Escribe o pega texto",
+  "example": "Cargar ejemplo",
+  "sample": "Buenos días ☀️\nCafé primero",
+  "clear": "Borrar",
+  "output": "Texto invertido",
+  "preview": "El resultado aparecerá aquí",
+  "long": "Usa hasta 50.000 unidades de código UTF-16. Algunos emojis usan varias unidades.",
+  "unsupported": "Actualiza el navegador para invertir caracteres o elige el orden de palabras o líneas.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

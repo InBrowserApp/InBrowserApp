@@ -1,0 +1,19 @@
+{
+  "mode": "Hva skal snus",
+  "all": "Hele teksten",
+  "each": "Tegn på hver linje",
+  "words": "Ordrekkefølge på hver linje",
+  "lines": "Linjerekkefølge",
+  "input": "Originaltekst",
+  "paste": "Skriv eller lim inn tekst",
+  "example": "Last eksempel",
+  "sample": "God morgen ☀️\nKaffe først",
+  "clear": "Tøm",
+  "output": "Snudd tekst",
+  "preview": "Resultatet vises her",
+  "long": "Bruk opptil 50 000 UTF-16-kodeenheter. Noen emoji bruker flere enheter.",
+  "unsupported": "Oppdater nettleseren for å snu tegn, eller velg ord- eller linjerekkefølge.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

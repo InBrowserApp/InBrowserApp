@@ -3838,6 +3838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "text",
+    name: "Invertir texto",
+    slug: "reverse-text",
+  },
+  {
     category: "music",
     name: "Dictado rítmico",
     slug: "rhythm-dictation",

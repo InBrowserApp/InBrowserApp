@@ -1,0 +1,19 @@
+{
+  "mode": "Éléments à inverser",
+  "all": "Tout le texte",
+  "each": "Caractères de chaque ligne",
+  "words": "Ordre des mots de chaque ligne",
+  "lines": "Ordre des lignes",
+  "input": "Texte original",
+  "paste": "Saisissez ou collez du texte",
+  "example": "Charger un exemple",
+  "sample": "Bonjour ☀️\nCafé d’abord",
+  "clear": "Effacer",
+  "output": "Texte inversé",
+  "preview": "Le résultat apparaîtra ici",
+  "long": "Utilisez jusqu’à 50 000 unités de code UTF-16. Certains émojis utilisent plusieurs unités.",
+  "unsupported": "Mettez votre navigateur à jour pour inverser les caractères ou choisissez l’ordre des mots ou des lignes.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

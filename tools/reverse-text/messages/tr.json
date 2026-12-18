@@ -1,0 +1,19 @@
+{
+  "mode": "Ters çevrilecek bölüm",
+  "all": "Metnin tamamı",
+  "each": "Her satırdaki karakterler",
+  "words": "Her satırdaki kelime sırası",
+  "lines": "Satır sırası",
+  "input": "Orijinal metin",
+  "paste": "Metin yazın veya yapıştırın",
+  "example": "Örneği yükle",
+  "sample": "Günaydın ☀️\nÖnce kahve",
+  "clear": "Temizle",
+  "output": "Ters çevrilmiş metin",
+  "preview": "Sonuç burada görünecek",
+  "long": "En fazla 50.000 UTF-16 kod birimi kullanın. Bazı emojiler birden çok birim kullanır.",
+  "unsupported": "Karakterleri ters çevirmek için tarayıcınızı güncelleyin veya kelime ya da satır sırasını seçin.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

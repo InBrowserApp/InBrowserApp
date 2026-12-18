@@ -1,0 +1,19 @@
+{
+  "mode": "Wat omkeren",
+  "all": "Hele tekst",
+  "each": "Tekens op elke regel",
+  "words": "Woordvolgorde op elke regel",
+  "lines": "Regelvolgorde",
+  "input": "Oorspronkelijke tekst",
+  "paste": "Typ of plak tekst",
+  "example": "Voorbeeld laden",
+  "sample": "Goedemorgen ☀️\nEerst koffie",
+  "clear": "Wissen",
+  "output": "Omgekeerde tekst",
+  "preview": "Het resultaat verschijnt hier",
+  "long": "Gebruik maximaal 50.000 UTF-16-code-eenheden. Sommige emoji gebruiken meerdere eenheden.",
+  "unsupported": "Werk je browser bij om tekens om te keren, of kies woord- of regelvolgorde.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

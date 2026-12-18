@@ -1,0 +1,19 @@
+{
+  "mode": "O que inverter",
+  "all": "Todo o texto",
+  "each": "Caracteres de cada linha",
+  "words": "Ordem das palavras em cada linha",
+  "lines": "Ordem das linhas",
+  "input": "Texto original",
+  "paste": "Digite ou cole o texto",
+  "example": "Carregar exemplo",
+  "sample": "Bom dia ☀️\nCafé primeiro",
+  "clear": "Limpar",
+  "output": "Texto invertido",
+  "preview": "O resultado aparecerá aqui",
+  "long": "Use até 50.000 unidades de código UTF-16. Alguns emojis usam várias unidades.",
+  "unsupported": "Atualize o navegador para inverter caracteres ou escolha a ordem das palavras ou linhas.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

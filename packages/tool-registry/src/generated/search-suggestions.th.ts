@@ -3838,6 +3838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "text",
+    name: "กลับข้อความ",
+    slug: "reverse-text",
+  },
+  {
     category: "music",
     name: "ฝึกฟังและบันทึกจังหวะ",
     slug: "rhythm-dictation",

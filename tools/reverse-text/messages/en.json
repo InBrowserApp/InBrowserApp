@@ -1,0 +1,19 @@
+{
+  "mode": "What to reverse",
+  "all": "Entire text",
+  "each": "Characters on each line",
+  "words": "Word order on each line",
+  "lines": "Line order",
+  "input": "Original text",
+  "paste": "Type or paste text",
+  "example": "Load example",
+  "sample": "Good morning ☀️\nCoffee first",
+  "clear": "Clear",
+  "output": "Reversed text",
+  "preview": "The result will appear here",
+  "long": "Use up to 50,000 UTF-16 code units. Some emoji use several units.",
+  "unsupported": "Update your browser to reverse characters, or choose word or line order.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

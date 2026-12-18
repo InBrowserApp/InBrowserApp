@@ -948,6 +948,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "reverberation-time-calculator": () =>
     import("@tool/reverberation-time-calculator/page"),
   "reverse-ip-lookup": () => import("@tool/reverse-ip-lookup/page"),
+  "reverse-text": () => import("@tool/reverse-text/page"),
   "rhythm-dictation": () => import("@tool/rhythm-dictation/page"),
   "rich-text-cleaner": () => import("@tool/rich-text-cleaner/page"),
   "right-triangle-calculator": () =>

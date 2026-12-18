@@ -1,0 +1,19 @@
+{
+  "mode": "Nội dung cần đảo",
+  "all": "Toàn bộ văn bản",
+  "each": "Ký tự trên từng dòng",
+  "words": "Thứ tự từ trên từng dòng",
+  "lines": "Thứ tự dòng",
+  "input": "Văn bản gốc",
+  "paste": "Nhập hoặc dán văn bản",
+  "example": "Tải ví dụ",
+  "sample": "Chào buổi sáng ☀️\nCà phê trước",
+  "clear": "Xóa",
+  "output": "Văn bản đã đảo",
+  "preview": "Kết quả sẽ xuất hiện tại đây",
+  "long": "Dùng tối đa 50.000 đơn vị mã UTF-16. Một số emoji dùng nhiều đơn vị.",
+  "unsupported": "Cập nhật trình duyệt để đảo ký tự, hoặc chọn thứ tự từ hay dòng.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
