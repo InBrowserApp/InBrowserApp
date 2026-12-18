@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für ideale Gase",
+  "description": "Löse PV = nRT nach Druck, Volumen, Stoffmenge oder Temperatur auf. Kombiniere Einheiten wie atm, Liter und °C, zeige SI-Werte an und kopiere die Berechnung."
+}

@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "id-photo-maker",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณกฎของแก๊สอุดมคติ",
+    slug: "ideal-gas-law-calculator",
+  },
+  {
     category: "3d-cad",
     name: "โปรแกรมดู IFC",
     slug: "ifc-viewer",

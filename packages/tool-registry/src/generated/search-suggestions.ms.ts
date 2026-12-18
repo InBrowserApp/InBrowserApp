@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "id-photo-maker",
   },
   {
+    category: "science",
+    name: "Kalkulator Hukum Gas Unggul",
+    slug: "ideal-gas-law-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Pemapar IFC",
     slug: "ifc-viewer",

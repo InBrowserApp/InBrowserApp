@@ -1,0 +1,4 @@
+{
+  "name": "İdeal Gaz Yasası Hesaplama",
+  "description": "PV = nRT denklemiyle basınç, hacim, mol veya sıcaklığı hesaplayın. atm, litre ve °C gibi birimleri birlikte kullanın, SI değerlerini görün ve hesaplamayı kopyalayın."
+}

@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "id-photo-maker",
   },
   {
+    category: "science",
+    name: "Calculadora da lei dos gases ideais",
+    slug: "ideal-gas-law-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Visualizador de IFC",
     slug: "ifc-viewer",

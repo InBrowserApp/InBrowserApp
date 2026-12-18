@@ -37630,6 +37630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ideal-gas-law-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "de",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "en",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "es",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "he",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "id",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "it",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "no",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "th",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ideal-gas-law-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ifc-viewer",
     language: "ar",
   },

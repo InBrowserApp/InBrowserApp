@@ -1,0 +1,17 @@
+{
+  "solve": "Calcular",
+  "pressure": "Pressão absoluta",
+  "volume": "Volume",
+  "amount": "Quantidade de matéria",
+  "temperature": "Temperatura",
+  "unit": "Unidade de {field}",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "empty": "Insira os três valores conhecidos.",
+  "invalid": "Use decimais de até 20 caracteres sem separadores de milhar. Pressão, volume e quantidade devem ser positivos.",
+  "cold": "A temperatura deve estar acima do zero absoluto (0 K, −273.15 °C ou −459.67 °F).",
+  "si": "Valores em unidades SI",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

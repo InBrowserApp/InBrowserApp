@@ -1,0 +1,17 @@
+{
+  "solve": "Beräkna",
+  "pressure": "Absolut tryck",
+  "volume": "Volym",
+  "amount": "Substansmängd",
+  "temperature": "Temperatur",
+  "unit": "Enhet för {field}",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "empty": "Ange de tre kända värdena.",
+  "invalid": "Ange decimaltal med högst 20 tecken utan tusentalsavgränsare. Tryck, volym och substansmängd måste vara positiva.",
+  "cold": "Temperaturen måste vara över absoluta nollpunkten (0 K, −273.15 °C eller −459.67 °F).",
+  "si": "Värden i SI-enheter",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

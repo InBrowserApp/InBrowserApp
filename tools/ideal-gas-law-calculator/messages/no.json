@@ -1,0 +1,17 @@
+{
+  "solve": "Beregn",
+  "pressure": "Absolutt trykk",
+  "volume": "Volum",
+  "amount": "Stoffmengde",
+  "temperature": "Temperatur",
+  "unit": "Enhet for {field}",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "empty": "Skriv inn de tre kjente verdiene.",
+  "invalid": "Bruk desimaltall på opptil 20 tegn uten tusenskilletegn. Trykk, volum og stoffmengde må være positive.",
+  "cold": "Temperaturen må være over det absolutte nullpunktet (0 K, −273.15 °C eller −459.67 °F).",
+  "si": "Verdier i SI-enheter",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

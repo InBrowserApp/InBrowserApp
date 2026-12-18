@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la ley de los gases ideales",
+  "description": "Resuelve PV = nRT para presión, volumen, moles o temperatura. Combina unidades como atm, litros y °C, consulta los valores SI y copia el cálculo."
+}
