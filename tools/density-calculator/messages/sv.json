@@ -1,0 +1,14 @@
+{
+  "solve": "Beräkna",
+  "density": "Densitet",
+  "mass": "Massa",
+  "volume": "Volym",
+  "unit": "Enhet för {field}",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "empty": "Ange båda kända värdena.",
+  "invalid": "Ange positiva decimaltal utan tusentalsavgränsare, högst 20 tecken vardera.",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

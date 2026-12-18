@@ -226,6 +226,7 @@
     "@tool/dead-pixel-test": "workspace:*",
     "@tool/delta-e-2000-calculator": "workspace:*",
     "@tool/dem-elevation-profile": "workspace:*",
+    "@tool/density-calculator": "workspace:*",
     "@tool/dependency-tree-editor": "workspace:*",
     "@tool/depth-of-field-simulator": "workspace:*",
     "@tool/device-information": "workspace:*",

@@ -20150,6 +20150,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "density-calculator",
+    language: "ar",
+  },
+  {
+    slug: "density-calculator",
+    language: "de",
+  },
+  {
+    slug: "density-calculator",
+    language: "en",
+  },
+  {
+    slug: "density-calculator",
+    language: "es",
+  },
+  {
+    slug: "density-calculator",
+    language: "fr",
+  },
+  {
+    slug: "density-calculator",
+    language: "he",
+  },
+  {
+    slug: "density-calculator",
+    language: "hi",
+  },
+  {
+    slug: "density-calculator",
+    language: "id",
+  },
+  {
+    slug: "density-calculator",
+    language: "it",
+  },
+  {
+    slug: "density-calculator",
+    language: "ja",
+  },
+  {
+    slug: "density-calculator",
+    language: "ko",
+  },
+  {
+    slug: "density-calculator",
+    language: "ms",
+  },
+  {
+    slug: "density-calculator",
+    language: "nl",
+  },
+  {
+    slug: "density-calculator",
+    language: "no",
+  },
+  {
+    slug: "density-calculator",
+    language: "pl",
+  },
+  {
+    slug: "density-calculator",
+    language: "pt",
+  },
+  {
+    slug: "density-calculator",
+    language: "ru",
+  },
+  {
+    slug: "density-calculator",
+    language: "sv",
+  },
+  {
+    slug: "density-calculator",
+    language: "th",
+  },
+  {
+    slug: "density-calculator",
+    language: "tr",
+  },
+  {
+    slug: "density-calculator",
+    language: "vi",
+  },
+  {
+    slug: "density-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "density-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dependency-tree-editor",
     language: "ar",
   },

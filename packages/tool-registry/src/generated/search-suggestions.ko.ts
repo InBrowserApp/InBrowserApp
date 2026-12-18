@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dem-elevation-profile",
   },
   {
+    category: "science",
+    name: "밀도 계산기",
+    slug: "density-calculator",
+  },
+  {
     category: "diagram",
     name: "의존 구문 트리 편집기",
     slug: "dependency-tree-editor",

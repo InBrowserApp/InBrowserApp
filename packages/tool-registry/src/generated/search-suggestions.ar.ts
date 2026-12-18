@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dem-elevation-profile",
   },
   {
+    category: "science",
+    name: "حاسبة الكثافة",
+    slug: "density-calculator",
+  },
+  {
     category: "diagram",
     name: "محرّر أشجار الاعتماد النحوي",
     slug: "dependency-tree-editor",

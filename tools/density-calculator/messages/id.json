@@ -1,0 +1,14 @@
+{
+  "solve": "Hitung",
+  "density": "Massa jenis",
+  "mass": "Massa",
+  "volume": "Volume",
+  "unit": "Satuan untuk {field}",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua nilai yang diketahui.",
+  "invalid": "Masukkan desimal positif tanpa pemisah ribuan, maksimal 20 karakter masing-masing.",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

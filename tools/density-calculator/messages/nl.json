@@ -1,0 +1,14 @@
+{
+  "solve": "Berekenen",
+  "density": "Dichtheid",
+  "mass": "Massa",
+  "volume": "Volume",
+  "unit": "Eenheid voor {field}",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "empty": "Voer beide bekende waarden in.",
+  "invalid": "Voer positieve decimale getallen zonder scheidingsteken voor duizendtallen in, elk maximaal 20 tekens.",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

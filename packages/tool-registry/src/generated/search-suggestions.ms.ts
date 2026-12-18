@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dem-elevation-profile",
   },
   {
+    category: "science",
+    name: "Kalkulator Ketumpatan",
+    slug: "density-calculator",
+  },
+  {
     category: "diagram",
     name: "Penyunting Pohon Kebergantungan",
     slug: "dependency-tree-editor",

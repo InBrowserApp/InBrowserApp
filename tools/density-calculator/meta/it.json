@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di densità",
+  "description": "Calcola densità, massa o volume dagli altri due valori. Combina unità metriche e statunitensi, visualizza la formula e confronta i risultati in g/cm³, kg/m³ e lb/ft³."
+}

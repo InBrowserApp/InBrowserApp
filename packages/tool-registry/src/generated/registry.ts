@@ -29104,6 +29104,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geotiff-viewer", "geotiff-cropper", "gpx-viewer"],
   },
   {
+    slug: "density-calculator",
+    category: "science",
+    icon: "scale",
+    tags: [
+      "density calculator",
+      "mass density",
+      "density formula",
+      "mass",
+      "volume",
+      "g/cm³",
+      "kg/m³",
+      "bulk density",
+      "water displacement",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الكثافة",
+        description:
+          "احسب الكثافة أو الكتلة أو الحجم من القيمتين الأخريين. امزج الوحدات المترية والأمريكية، واعرض المعادلة وقارن النتائج بوحدات g/cm³ وkg/m³ وlb/ft³.",
+      },
+      de: {
+        name: "Dichte-Rechner",
+        description:
+          "Berechne Dichte, Masse oder Volumen aus den beiden anderen Werten. Kombiniere metrische und US-Einheiten, sieh die Formel und vergleiche Ergebnisse in g/cm³, kg/m³ und lb/ft³.",
+      },
+      en: {
+        name: "Density Calculator",
+        description:
+          "Calculate density, mass or volume from the other two values. Mix metric and US units, see the formula and compare results in g/cm³, kg/m³ and lb/ft³.",
+      },
+      es: {
+        name: "Calculadora de densidad",
+        description:
+          "Calcula la densidad, la masa o el volumen a partir de los otros dos valores. Combina unidades métricas y estadounidenses, consulta la fórmula y compara resultados en g/cm³, kg/m³ y lb/ft³.",
+      },
+      fr: {
+        name: "Calculateur de masse volumique",
+        description:
+          "Calculez la masse volumique, la masse ou le volume à partir des deux autres valeurs. Combinez unités métriques et américaines, consultez la formule et comparez les résultats en g/cm³, kg/m³ et lb/ft³.",
+      },
+      he: {
+        name: "מחשבון צפיפות",
+        description:
+          "חשבו צפיפות, מסה או נפח מתוך שני הערכים האחרים. שלבו יחידות מטריות ואמריקאיות, ראו את הנוסחה והשוו תוצאות ב־g/cm³, kg/m³ ו־lb/ft³.",
+      },
+      hi: {
+        name: "घनत्व कैलकुलेटर",
+        description:
+          "अन्य दो मानों से घनत्व, द्रव्यमान या आयतन निकालें। मीट्रिक और अमेरिकी इकाइयाँ मिलाएँ, सूत्र देखें और g/cm³, kg/m³ तथा lb/ft³ में परिणाम की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Massa Jenis",
+        description:
+          "Hitung massa jenis, massa, atau volume dari dua nilai lainnya. Gabungkan satuan metrik dan AS, lihat rumus, dan bandingkan hasil dalam g/cm³, kg/m³, dan lb/ft³.",
+      },
+      it: {
+        name: "Calcolatore di densità",
+        description:
+          "Calcola densità, massa o volume dagli altri due valori. Combina unità metriche e statunitensi, visualizza la formula e confronta i risultati in g/cm³, kg/m³ e lb/ft³.",
+      },
+      ja: {
+        name: "密度計算機",
+        description:
+          "密度・質量・体積のうち2つから残りを計算。メートル法と米国単位を組み合わせ、公式やg/cm³、kg/m³、lb/ft³での結果を確認できます。",
+      },
+      ko: {
+        name: "밀도 계산기",
+        description:
+          "밀도, 질량, 부피 중 두 값으로 나머지를 계산합니다. 미터법과 미국 단위를 섞어 쓰고 공식을 확인하며 g/cm³, kg/m³, lb/ft³ 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ketumpatan",
+        description:
+          "Kira ketumpatan, jisim atau isi padu daripada dua nilai yang lain. Gabungkan unit metrik dan AS, lihat formula dan bandingkan hasil dalam g/cm³, kg/m³ dan lb/ft³.",
+      },
+      nl: {
+        name: "Dichtheid berekenen",
+        description:
+          "Bereken dichtheid, massa of volume uit de andere twee waarden. Combineer metrische en Amerikaanse eenheden, bekijk de formule en vergelijk resultaten in g/cm³, kg/m³ en lb/ft³.",
+      },
+      no: {
+        name: "Tetthetskalkulator",
+        description:
+          "Beregn tetthet, masse eller volum fra de to andre verdiene. Kombiner metriske og amerikanske enheter, se formelen og sammenlign resultater i g/cm³, kg/m³ og lb/ft³.",
+      },
+      pl: {
+        name: "Kalkulator gęstości",
+        description:
+          "Oblicz gęstość, masę lub objętość z pozostałych dwóch wartości. Łącz jednostki metryczne i amerykańskie, zobacz wzór i porównaj wyniki w g/cm³, kg/m³ i lb/ft³.",
+      },
+      pt: {
+        name: "Calculadora de densidade",
+        description:
+          "Calcule densidade, massa ou volume a partir dos outros dois valores. Combine unidades métricas e americanas, veja a fórmula e compare resultados em g/cm³, kg/m³ e lb/ft³.",
+      },
+      ru: {
+        name: "Калькулятор плотности",
+        description:
+          "Рассчитайте плотность, массу или объём по двум другим значениям. Сочетайте метрические и американские единицы, смотрите формулу и сравнивайте результаты в g/cm³, kg/m³ и lb/ft³.",
+      },
+      sv: {
+        name: "Densitetskalkylator",
+        description:
+          "Beräkna densitet, massa eller volym från de två andra värdena. Kombinera metriska och amerikanska enheter, se formeln och jämför resultat i g/cm³, kg/m³ och lb/ft³.",
+      },
+      th: {
+        name: "เครื่องคำนวณความหนาแน่น",
+        description:
+          "คำนวณความหนาแน่น มวล หรือปริมาตรจากอีกสองค่าที่ทราบ ใช้หน่วยเมตริกและหน่วยสหรัฐฯ ร่วมกัน ดูสูตรและเปรียบเทียบผลใน g/cm³, kg/m³ และ lb/ft³",
+      },
+      tr: {
+        name: "Yoğunluk Hesaplayıcı",
+        description:
+          "Diğer iki değerden yoğunluğu, kütleyi veya hacmi hesaplayın. Metrik ve ABD birimlerini birlikte kullanın, formülü görün ve sonuçları g/cm³, kg/m³ ve lb/ft³ cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính khối lượng riêng",
+        description:
+          "Tính khối lượng riêng, khối lượng hoặc thể tích từ hai giá trị còn lại. Kết hợp đơn vị hệ mét và Mỹ, xem công thức và so sánh kết quả theo g/cm³, kg/m³ và lb/ft³.",
+      },
+      "zh-CN": {
+        name: "密度计算器",
+        description:
+          "根据另外两个数值计算密度、质量或体积。可混用公制和美制单位，查看公式并比较 g/cm³、kg/m³ 和 lb/ft³ 的结果。",
+      },
+      "zh-TW": {
+        name: "密度計算器",
+        description:
+          "根據另外兩個數值計算密度、質量或體積。可混用公制和美制單位，查看公式並比較 g/cm³、kg/m³ 和 lb/ft³ 的結果。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "volume-calculator",
+      "unit-converter",
+      "solution-concentration-calculator",
+    ],
+  },
+  {
     slug: "dependency-tree-editor",
     category: "diagram",
     icon: "network",
@@ -161377,6 +161517,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geotiff-processing"],
     relatedTools: ["geotiff-viewer", "geotiff-cropper", "gpx-viewer"],
+  },
+  "density-calculator": {
+    slug: "density-calculator",
+    category: "science",
+    icon: "scale",
+    tags: [
+      "density calculator",
+      "mass density",
+      "density formula",
+      "mass",
+      "volume",
+      "g/cm³",
+      "kg/m³",
+      "bulk density",
+      "water displacement",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الكثافة",
+        description:
+          "احسب الكثافة أو الكتلة أو الحجم من القيمتين الأخريين. امزج الوحدات المترية والأمريكية، واعرض المعادلة وقارن النتائج بوحدات g/cm³ وkg/m³ وlb/ft³.",
+      },
+      de: {
+        name: "Dichte-Rechner",
+        description:
+          "Berechne Dichte, Masse oder Volumen aus den beiden anderen Werten. Kombiniere metrische und US-Einheiten, sieh die Formel und vergleiche Ergebnisse in g/cm³, kg/m³ und lb/ft³.",
+      },
+      en: {
+        name: "Density Calculator",
+        description:
+          "Calculate density, mass or volume from the other two values. Mix metric and US units, see the formula and compare results in g/cm³, kg/m³ and lb/ft³.",
+      },
+      es: {
+        name: "Calculadora de densidad",
+        description:
+          "Calcula la densidad, la masa o el volumen a partir de los otros dos valores. Combina unidades métricas y estadounidenses, consulta la fórmula y compara resultados en g/cm³, kg/m³ y lb/ft³.",
+      },
+      fr: {
+        name: "Calculateur de masse volumique",
+        description:
+          "Calculez la masse volumique, la masse ou le volume à partir des deux autres valeurs. Combinez unités métriques et américaines, consultez la formule et comparez les résultats en g/cm³, kg/m³ et lb/ft³.",
+      },
+      he: {
+        name: "מחשבון צפיפות",
+        description:
+          "חשבו צפיפות, מסה או נפח מתוך שני הערכים האחרים. שלבו יחידות מטריות ואמריקאיות, ראו את הנוסחה והשוו תוצאות ב־g/cm³, kg/m³ ו־lb/ft³.",
+      },
+      hi: {
+        name: "घनत्व कैलकुलेटर",
+        description:
+          "अन्य दो मानों से घनत्व, द्रव्यमान या आयतन निकालें। मीट्रिक और अमेरिकी इकाइयाँ मिलाएँ, सूत्र देखें और g/cm³, kg/m³ तथा lb/ft³ में परिणाम की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Massa Jenis",
+        description:
+          "Hitung massa jenis, massa, atau volume dari dua nilai lainnya. Gabungkan satuan metrik dan AS, lihat rumus, dan bandingkan hasil dalam g/cm³, kg/m³, dan lb/ft³.",
+      },
+      it: {
+        name: "Calcolatore di densità",
+        description:
+          "Calcola densità, massa o volume dagli altri due valori. Combina unità metriche e statunitensi, visualizza la formula e confronta i risultati in g/cm³, kg/m³ e lb/ft³.",
+      },
+      ja: {
+        name: "密度計算機",
+        description:
+          "密度・質量・体積のうち2つから残りを計算。メートル法と米国単位を組み合わせ、公式やg/cm³、kg/m³、lb/ft³での結果を確認できます。",
+      },
+      ko: {
+        name: "밀도 계산기",
+        description:
+          "밀도, 질량, 부피 중 두 값으로 나머지를 계산합니다. 미터법과 미국 단위를 섞어 쓰고 공식을 확인하며 g/cm³, kg/m³, lb/ft³ 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ketumpatan",
+        description:
+          "Kira ketumpatan, jisim atau isi padu daripada dua nilai yang lain. Gabungkan unit metrik dan AS, lihat formula dan bandingkan hasil dalam g/cm³, kg/m³ dan lb/ft³.",
+      },
+      nl: {
+        name: "Dichtheid berekenen",
+        description:
+          "Bereken dichtheid, massa of volume uit de andere twee waarden. Combineer metrische en Amerikaanse eenheden, bekijk de formule en vergelijk resultaten in g/cm³, kg/m³ en lb/ft³.",
+      },
+      no: {
+        name: "Tetthetskalkulator",
+        description:
+          "Beregn tetthet, masse eller volum fra de to andre verdiene. Kombiner metriske og amerikanske enheter, se formelen og sammenlign resultater i g/cm³, kg/m³ og lb/ft³.",
+      },
+      pl: {
+        name: "Kalkulator gęstości",
+        description:
+          "Oblicz gęstość, masę lub objętość z pozostałych dwóch wartości. Łącz jednostki metryczne i amerykańskie, zobacz wzór i porównaj wyniki w g/cm³, kg/m³ i lb/ft³.",
+      },
+      pt: {
+        name: "Calculadora de densidade",
+        description:
+          "Calcule densidade, massa ou volume a partir dos outros dois valores. Combine unidades métricas e americanas, veja a fórmula e compare resultados em g/cm³, kg/m³ e lb/ft³.",
+      },
+      ru: {
+        name: "Калькулятор плотности",
+        description:
+          "Рассчитайте плотность, массу или объём по двум другим значениям. Сочетайте метрические и американские единицы, смотрите формулу и сравнивайте результаты в g/cm³, kg/m³ и lb/ft³.",
+      },
+      sv: {
+        name: "Densitetskalkylator",
+        description:
+          "Beräkna densitet, massa eller volym från de två andra värdena. Kombinera metriska och amerikanska enheter, se formeln och jämför resultat i g/cm³, kg/m³ och lb/ft³.",
+      },
+      th: {
+        name: "เครื่องคำนวณความหนาแน่น",
+        description:
+          "คำนวณความหนาแน่น มวล หรือปริมาตรจากอีกสองค่าที่ทราบ ใช้หน่วยเมตริกและหน่วยสหรัฐฯ ร่วมกัน ดูสูตรและเปรียบเทียบผลใน g/cm³, kg/m³ และ lb/ft³",
+      },
+      tr: {
+        name: "Yoğunluk Hesaplayıcı",
+        description:
+          "Diğer iki değerden yoğunluğu, kütleyi veya hacmi hesaplayın. Metrik ve ABD birimlerini birlikte kullanın, formülü görün ve sonuçları g/cm³, kg/m³ ve lb/ft³ cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính khối lượng riêng",
+        description:
+          "Tính khối lượng riêng, khối lượng hoặc thể tích từ hai giá trị còn lại. Kết hợp đơn vị hệ mét và Mỹ, xem công thức và so sánh kết quả theo g/cm³, kg/m³ và lb/ft³.",
+      },
+      "zh-CN": {
+        name: "密度计算器",
+        description:
+          "根据另外两个数值计算密度、质量或体积。可混用公制和美制单位，查看公式并比较 g/cm³、kg/m³ 和 lb/ft³ 的结果。",
+      },
+      "zh-TW": {
+        name: "密度計算器",
+        description:
+          "根據另外兩個數值計算密度、質量或體積。可混用公制和美制單位，查看公式並比較 g/cm³、kg/m³ 和 lb/ft³ 的結果。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "volume-calculator",
+      "unit-converter",
+      "solution-concentration-calculator",
+    ],
   },
   "dependency-tree-editor": {
     slug: "dependency-tree-editor",

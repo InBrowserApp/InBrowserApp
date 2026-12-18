@@ -1,0 +1,14 @@
+{
+  "solve": "Berechnen",
+  "density": "Dichte",
+  "mass": "Masse",
+  "volume": "Volumen",
+  "unit": "Einheit für {field}",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "empty": "Gib beide bekannten Werte ein.",
+  "invalid": "Gib positive Dezimalzahlen ohne Tausendertrennzeichen mit jeweils höchstens 20 Zeichen ein.",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

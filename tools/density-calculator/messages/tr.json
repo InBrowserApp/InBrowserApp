@@ -1,0 +1,14 @@
+{
+  "solve": "Hesaplanacak değer",
+  "density": "Yoğunluk",
+  "mass": "Kütle",
+  "volume": "Hacim",
+  "unit": "{field} birimi",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "empty": "Bilinen iki değeri girin.",
+  "invalid": "Binlik ayırıcı kullanmadan, her biri en fazla 20 karakter olan pozitif ondalık sayılar girin.",
+  "copy": "Hesaplamayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

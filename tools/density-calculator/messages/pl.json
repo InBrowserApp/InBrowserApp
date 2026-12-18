@@ -1,0 +1,14 @@
+{
+  "solve": "Oblicz",
+  "density": "Gęstość",
+  "mass": "Masa",
+  "volume": "Objętość",
+  "unit": "Jednostka dla {field}",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "empty": "Wpisz obie znane wartości.",
+  "invalid": "Wpisz dodatnie liczby dziesiętne bez separatorów tysięcy, każda do 20 znaków.",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}
