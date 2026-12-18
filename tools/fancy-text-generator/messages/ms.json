@@ -1,0 +1,25 @@
+{
+  "input": "Teks anda",
+  "hint": "Gaya digunakan pada A–Z, a–z dan 0–9 jika tersedia. Aksara lain kekal tidak berubah.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "empty": "Masukkan teks untuk pratonton gaya.",
+  "unchanged": "Tambah huruf Latin tanpa aksen atau digit 0 hingga 9 untuk melihat gaya.",
+  "long": "Pendekkan teks kepada 280 titik kod Unicode atau kurang. Sesetengah emoji mengandungi beberapa titik kod.",
+  "copy": "Salin",
+  "copyStyle": "Salin {style}",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "styles": {
+    "bold": "Tebal",
+    "script": "Kursif",
+    "double": "Garis berganda",
+    "circled": "Berbulat",
+    "italic": "Condong",
+    "fraktur": "Fraktur",
+    "boldScript": "Kursif tebal",
+    "sansBold": "Sans serif tebal",
+    "mono": "Monospace",
+    "wide": "Lebar penuh"
+  }
+}

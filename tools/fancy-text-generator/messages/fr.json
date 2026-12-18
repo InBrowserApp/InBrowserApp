@@ -1,0 +1,25 @@
+{
+  "input": "Votre texte",
+  "hint": "Les styles s’appliquent à A–Z, a–z et, lorsqu’ils sont disponibles, à 0–9. Les autres caractères restent inchangés.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "empty": "Saisissez du texte pour prévisualiser les styles.",
+  "unchanged": "Ajoutez une lettre latine sans accent ou un chiffre de 0 à 9 pour voir les styles.",
+  "long": "Limitez le texte à 280 points de code Unicode. Certains émojis en comptent plusieurs.",
+  "copy": "Copier",
+  "copyStyle": "Copier {style}",
+  "copied": "Copié",
+  "failed": "Copie impossible",
+  "styles": {
+    "bold": "Gras",
+    "script": "Manuscrit",
+    "double": "Double barre",
+    "circled": "Encerclé",
+    "italic": "Italique",
+    "fraktur": "Fraktur",
+    "boldScript": "Manuscrit gras",
+    "sansBold": "Sans empattement gras",
+    "mono": "Chasse fixe",
+    "wide": "Pleine chasse"
+  }
+}

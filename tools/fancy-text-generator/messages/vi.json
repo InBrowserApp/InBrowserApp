@@ -1,0 +1,25 @@
+{
+  "input": "Văn bản của bạn",
+  "hint": "Kiểu áp dụng cho A–Z, a–z và 0–9 ở những kiểu có hỗ trợ. Các ký tự khác giữ nguyên.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "empty": "Nhập văn bản để xem trước các kiểu.",
+  "unchanged": "Thêm chữ Latin không dấu hoặc chữ số từ 0 đến 9 để xem kiểu.",
+  "long": "Rút ngắn văn bản còn tối đa 280 điểm mã Unicode. Một số emoji gồm nhiều điểm mã.",
+  "copy": "Sao chép",
+  "copyStyle": "Sao chép {style}",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "styles": {
+    "bold": "In đậm",
+    "script": "Chữ viết tay",
+    "double": "Nét đôi",
+    "circled": "Khoanh tròn",
+    "italic": "In nghiêng",
+    "fraktur": "Fraktur",
+    "boldScript": "Chữ viết tay đậm",
+    "sansBold": "Không chân đậm",
+    "mono": "Đơn cách",
+    "wide": "Toàn chiều rộng"
+  }
+}

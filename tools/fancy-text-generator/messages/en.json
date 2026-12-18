@@ -1,0 +1,25 @@
+{
+  "input": "Your text",
+  "hint": "Styles apply to A–Z, a–z and, where available, 0–9. Other characters stay unchanged.",
+  "example": "Load example",
+  "clear": "Clear",
+  "empty": "Enter text to preview styles.",
+  "unchanged": "Add an unaccented Latin letter or a digit from 0 to 9 to see styles.",
+  "long": "Shorten the text to 280 Unicode code points or fewer. Some emoji count as several.",
+  "copy": "Copy",
+  "copyStyle": "Copy {style}",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "styles": {
+    "bold": "Bold",
+    "script": "Cursive",
+    "double": "Double-struck",
+    "circled": "Circled",
+    "italic": "Italic",
+    "fraktur": "Fraktur",
+    "boldScript": "Bold cursive",
+    "sansBold": "Bold sans serif",
+    "mono": "Monospace",
+    "wide": "Fullwidth"
+  }
+}

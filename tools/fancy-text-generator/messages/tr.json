@@ -1,0 +1,25 @@
+{
+  "input": "Metniniz",
+  "hint": "Stiller A–Z, a–z ve mevcut olduklarında 0–9 için uygulanır. Diğer karakterler değişmez.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "empty": "Stilleri önizlemek için metin girin.",
+  "unchanged": "Stilleri görmek için aksansız bir Latin harfi veya 0–9 arasında bir rakam ekleyin.",
+  "long": "Metni en fazla 280 Unicode kod noktasına indirin. Bazı emojiler birkaç kod noktası sayılır.",
+  "copy": "Kopyala",
+  "copyStyle": "{style} stilini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "styles": {
+    "bold": "Kalın",
+    "script": "El yazısı",
+    "double": "Çift çizgili",
+    "circled": "Daire içinde",
+    "italic": "İtalik",
+    "fraktur": "Fraktur",
+    "boldScript": "Kalın el yazısı",
+    "sansBold": "Kalın serifsiz",
+    "mono": "Sabit genişlikli",
+    "wide": "Tam genişlikli"
+  }
+}

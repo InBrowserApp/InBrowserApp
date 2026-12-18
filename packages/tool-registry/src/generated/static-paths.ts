@@ -26130,6 +26130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fancy-text-generator",
+    language: "ar",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "de",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "en",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "es",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "fr",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "he",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "hi",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "id",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "it",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "ja",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "ko",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "ms",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "nl",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "no",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "pl",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "pt",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "ru",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "sv",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "th",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "tr",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "vi",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fancy-text-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "fatturapa-xml-viewer",
     language: "ar",
   },

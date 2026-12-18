@@ -1,0 +1,25 @@
+{
+  "input": "輸入文字",
+  "hint": "樣式適用於 A–Z、a–z，部分樣式也適用於 0–9。其他字元維持不變。",
+  "example": "載入範例",
+  "clear": "清除",
+  "empty": "輸入文字以預覽樣式。",
+  "unchanged": "加入不帶重音的拉丁字母或 0 到 9 的數字以查看樣式。",
+  "long": "請將文字縮短至 280 個 Unicode 碼點以內。某些表情符號佔多個碼點。",
+  "copy": "複製",
+  "copyStyle": "複製{style}",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "styles": {
+    "bold": "粗體",
+    "script": "花體",
+    "double": "雙線體",
+    "circled": "帶圈",
+    "italic": "斜體",
+    "fraktur": "哥德體",
+    "boldScript": "粗花體",
+    "sansBold": "無襯線粗體",
+    "mono": "等寬",
+    "wide": "全形"
+  }
+}

@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "text",
+    name: "花体字生成器",
+    slug: "fancy-text-generator",
+  },
+  {
     category: "document",
     name: "意大利电子发票查看器（FatturaPA XML）",
     slug: "fatturapa-xml-viewer",

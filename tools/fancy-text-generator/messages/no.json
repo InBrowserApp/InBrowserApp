@@ -1,0 +1,25 @@
+{
+  "input": "Teksten din",
+  "hint": "Stilene gjelder A–Z, a–z og der det er tilgjengelig 0–9. Andre tegn forblir uendret.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "empty": "Skriv inn tekst for å forhåndsvise stiler.",
+  "unchanged": "Legg til en latinsk bokstav uten aksent eller et siffer fra 0 til 9 for å se stiler.",
+  "long": "Kort ned teksten til høyst 280 Unicode-kodepunkter. Noen emojier teller som flere.",
+  "copy": "Kopier",
+  "copyStyle": "Kopier {style}",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "styles": {
+    "bold": "Fet",
+    "script": "Håndskrift",
+    "double": "Dobbel strek",
+    "circled": "Innringet",
+    "italic": "Kursiv",
+    "fraktur": "Fraktur",
+    "boldScript": "Fet håndskrift",
+    "sansBold": "Fet uten seriffer",
+    "mono": "Fast bredde",
+    "wide": "Full bredde"
+  }
+}

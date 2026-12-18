@@ -291,6 +291,7 @@
     "@tool/exposure-triangle-practice": "workspace:*",
     "@tool/extract-pdf-attachments": "workspace:*",
     "@tool/extract-pdf-tables": "workspace:*",
+    "@tool/fancy-text-generator": "workspace:*",
     "@tool/fatturapa-xml-viewer": "workspace:*",
     "@tool/favicon-assets-generator": "workspace:*",
     "@tool/fb2-reader": "workspace:*",
