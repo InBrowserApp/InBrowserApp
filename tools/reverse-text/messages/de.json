@@ -1,0 +1,19 @@
+{
+  "mode": "Was umkehren",
+  "all": "Gesamter Text",
+  "each": "Zeichen in jeder Zeile",
+  "words": "Wortfolge in jeder Zeile",
+  "lines": "Zeilenfolge",
+  "input": "Originaltext",
+  "paste": "Text eingeben oder einfügen",
+  "example": "Beispiel laden",
+  "sample": "Guten Morgen ☀️\nErst Kaffee",
+  "clear": "Löschen",
+  "output": "Umgekehrter Text",
+  "preview": "Das Ergebnis erscheint hier",
+  "long": "Verwende höchstens 50.000 UTF-16-Codeeinheiten. Manche Emoji benötigen mehrere Einheiten.",
+  "unsupported": "Aktualisiere deinen Browser, um Zeichen umzukehren, oder wähle die Wort- oder Zeilenfolge.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

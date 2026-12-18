@@ -1,0 +1,19 @@
+{
+  "mode": "Apa yang hendak diterbalikkan",
+  "all": "Seluruh teks",
+  "each": "Aksara pada setiap baris",
+  "words": "Susunan perkataan pada setiap baris",
+  "lines": "Susunan baris",
+  "input": "Teks asal",
+  "paste": "Taip atau tampal teks",
+  "example": "Muat contoh",
+  "sample": "Selamat pagi ☀️\nKopi dahulu",
+  "clear": "Kosongkan",
+  "output": "Teks terbalik",
+  "preview": "Hasil akan muncul di sini",
+  "long": "Gunakan sehingga 50,000 unit kod UTF-16. Sesetengah emoji menggunakan beberapa unit.",
+  "unsupported": "Kemas kini pelayar untuk menterbalikkan aksara, atau pilih susunan perkataan atau baris.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

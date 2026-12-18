@@ -70566,6 +70566,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reverse-text",
+    language: "ar",
+  },
+  {
+    slug: "reverse-text",
+    language: "de",
+  },
+  {
+    slug: "reverse-text",
+    language: "en",
+  },
+  {
+    slug: "reverse-text",
+    language: "es",
+  },
+  {
+    slug: "reverse-text",
+    language: "fr",
+  },
+  {
+    slug: "reverse-text",
+    language: "he",
+  },
+  {
+    slug: "reverse-text",
+    language: "hi",
+  },
+  {
+    slug: "reverse-text",
+    language: "id",
+  },
+  {
+    slug: "reverse-text",
+    language: "it",
+  },
+  {
+    slug: "reverse-text",
+    language: "ja",
+  },
+  {
+    slug: "reverse-text",
+    language: "ko",
+  },
+  {
+    slug: "reverse-text",
+    language: "ms",
+  },
+  {
+    slug: "reverse-text",
+    language: "nl",
+  },
+  {
+    slug: "reverse-text",
+    language: "no",
+  },
+  {
+    slug: "reverse-text",
+    language: "pl",
+  },
+  {
+    slug: "reverse-text",
+    language: "pt",
+  },
+  {
+    slug: "reverse-text",
+    language: "ru",
+  },
+  {
+    slug: "reverse-text",
+    language: "sv",
+  },
+  {
+    slug: "reverse-text",
+    language: "th",
+  },
+  {
+    slug: "reverse-text",
+    language: "tr",
+  },
+  {
+    slug: "reverse-text",
+    language: "vi",
+  },
+  {
+    slug: "reverse-text",
+    language: "zh-CN",
+  },
+  {
+    slug: "reverse-text",
+    language: "zh-TW",
+  },
+  {
     slug: "rhythm-dictation",
     language: "ar",
   },

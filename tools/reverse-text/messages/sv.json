@@ -1,0 +1,19 @@
+{
+  "mode": "Vad ska vändas",
+  "all": "Hela texten",
+  "each": "Tecken på varje rad",
+  "words": "Ordordning på varje rad",
+  "lines": "Radordning",
+  "input": "Originaltext",
+  "paste": "Skriv eller klistra in text",
+  "example": "Ladda exempel",
+  "sample": "God morgon ☀️\nKaffe först",
+  "clear": "Rensa",
+  "output": "Vänd text",
+  "preview": "Resultatet visas här",
+  "long": "Använd högst 50 000 UTF-16-kodenheter. Vissa emoji använder flera enheter.",
+  "unsupported": "Uppdatera webbläsaren för att vända tecken eller välj ord- eller radordning.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

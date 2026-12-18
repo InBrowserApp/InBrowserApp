@@ -99259,6 +99259,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "reverse-text",
+    category: "text",
+    icon: "arrow-left-right",
+    tags: [
+      "reverse text",
+      "text reverser",
+      "backwards text",
+      "reverse string",
+      "reverse letters",
+      "reverse word order",
+      "reverse lines",
+      "reverse list",
+      "Unicode",
+    ],
+    locales: {
+      ar: {
+        name: "عكس النص",
+        description:
+          "اكتب النص بالمقلوب، أو اعكس المحارف أو الكلمات في كل سطر، أو اعكس ترتيب قائمة. احتفظ بالإيموجي والعلامات المركبة معًا وانسخ النتيجة.",
+      },
+      de: {
+        name: "Text umkehren",
+        description:
+          "Schreibe Text rückwärts, kehre Zeichen oder Wörter jeder Zeile um oder ändere die Reihenfolge einer Liste. Emoji und kombinierende Akzente bleiben zusammen. Kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Reverse Text",
+        description:
+          "Write text backwards, reverse characters or words on each line, or flip the order of a list. Keep emoji and combining accents together and copy the result.",
+      },
+      es: {
+        name: "Invertir texto",
+        description:
+          "Escribe texto al revés, invierte caracteres o palabras en cada línea o cambia el orden de una lista. Mantén unidos los emojis y los acentos combinados y copia el resultado.",
+      },
+      fr: {
+        name: "Inverser le texte",
+        description:
+          "Écrivez du texte à l’envers, inversez les caractères ou les mots de chaque ligne, ou inversez l’ordre d’une liste. Gardez les émojis et accents combinés ensemble et copiez le résultat.",
+      },
+      he: {
+        name: "היפוך טקסט",
+        description:
+          "כתבו טקסט בסדר הפוך, הפכו תווים או מילים בכל שורה או הפכו את סדר הרשימה. סמלי אמוג׳י וסימנים מצטרפים נשארים יחד ואפשר להעתיק את התוצאה.",
+      },
+      hi: {
+        name: "टेक्स्ट उलटें",
+        description:
+          "टेक्स्ट को उल्टा लिखें, हर पंक्ति के अक्षर या शब्द उलटें या सूची का क्रम उलटें। इमोजी और संयुक्त चिह्नों को साथ रखें और परिणाम कॉपी करें।",
+      },
+      id: {
+        name: "Balik Teks",
+        description:
+          "Tulis teks secara terbalik, balik karakter atau kata pada setiap baris, atau balik urutan daftar. Pertahankan emoji dan aksen gabungan bersama dan salin hasilnya.",
+      },
+      it: {
+        name: "Invertire testo",
+        description:
+          "Scrivi il testo al contrario, inverti caratteri o parole su ogni riga oppure cambia l’ordine di un elenco. Mantieni insieme emoji e accenti combinati e copia il risultato.",
+      },
+      ja: {
+        name: "テキスト反転",
+        description:
+          "テキスト全体や各行の文字、単語の順序を逆にしたり、リストの行順を反転したりできます。絵文字や結合アクセントをまとめて保ち、結果をコピーできます。",
+      },
+      ko: {
+        name: "텍스트 뒤집기",
+        description:
+          "텍스트 전체나 각 줄의 문자 또는 단어 순서를 뒤집고 목록의 줄 순서를 바꿉니다. 이모지와 결합 악센트를 함께 유지하고 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Terbalikkan Teks",
+        description:
+          "Tulis teks secara terbalik, terbalikkan aksara atau perkataan pada setiap baris, atau terbalikkan susunan senarai. Kekalkan emoji dan aksen gabungan bersama dan salin hasilnya.",
+      },
+      nl: {
+        name: "Tekst omkeren",
+        description:
+          "Schrijf tekst achterstevoren, keer tekens of woorden per regel om of draai de volgorde van een lijst om. Houd emoji en gecombineerde accenten bij elkaar en kopieer het resultaat.",
+      },
+      no: {
+        name: "Snu tekst",
+        description:
+          "Skriv tekst baklengs, snu tegn eller ord på hver linje, eller snu rekkefølgen i en liste. Behold emoji og kombinerende aksenter sammen og kopier resultatet.",
+      },
+      pl: {
+        name: "Odwracanie tekstu",
+        description:
+          "Zapisz tekst wspak, odwróć znaki lub kolejność słów w każdym wierszu albo odwróć kolejność listy. Zachowaj emoji i łączące znaki diakrytyczne razem i skopiuj wynik.",
+      },
+      pt: {
+        name: "Inverter texto",
+        description:
+          "Escreva texto ao contrário, inverta caracteres ou palavras em cada linha ou inverta a ordem de uma lista. Mantenha emojis e acentos combinados juntos e copie o resultado.",
+      },
+      ru: {
+        name: "Перевернуть текст",
+        description:
+          "Напишите текст задом наперёд, переверните символы или порядок слов в каждой строке либо измените порядок строк списка. Эмодзи и комбинируемые акценты останутся вместе; результат можно скопировать.",
+      },
+      sv: {
+        name: "Vänd text",
+        description:
+          "Skriv text baklänges, vänd tecken eller ord på varje rad eller vänd ordningen i en lista. Behåll emoji och kombinerande accenter tillsammans och kopiera resultatet.",
+      },
+      th: {
+        name: "กลับข้อความ",
+        description:
+          "กลับลำดับข้อความทั้งชุด ตัวอักษรหรือคำในแต่ละบรรทัด หรือกลับลำดับบรรทัดในรายการ โดยคงอีโมจิและเครื่องหมายเน้นเสียงแบบผสมไว้ด้วยกัน แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Metni Ters Çevir",
+        description:
+          "Metni tersten yazın, her satırdaki karakterleri veya kelimeleri ters çevirin ya da listenin sırasını değiştirin. Emojileri ve birleşen aksanları bir arada tutup sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Đảo ngược văn bản",
+        description:
+          "Đảo ngược toàn bộ văn bản, ký tự hoặc thứ tự từ trên từng dòng, hay đảo thứ tự các dòng trong danh sách. Giữ emoji và dấu kết hợp cùng nhau rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "文本反转",
+        description:
+          "将文本倒序排列，反转每行的字符或词语顺序，或颠倒列表行的顺序。保持表情符号和组合重音完整，并复制结果。",
+      },
+      "zh-TW": {
+        name: "文字反轉",
+        description:
+          "將文字倒序排列，反轉每行的字元或詞語順序，或顛倒清單行的順序。保持表情符號和組合重音完整，並複製結果。",
+      },
+    },
+  },
+  {
     slug: "rhythm-dictation",
     category: "music",
     icon: "ear",

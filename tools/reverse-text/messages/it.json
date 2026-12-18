@@ -1,0 +1,19 @@
+{
+  "mode": "Cosa invertire",
+  "all": "Tutto il testo",
+  "each": "Caratteri di ogni riga",
+  "words": "Ordine delle parole in ogni riga",
+  "lines": "Ordine delle righe",
+  "input": "Testo originale",
+  "paste": "Scrivi o incolla il testo",
+  "example": "Carica esempio",
+  "sample": "Buongiorno ☀️\nPrima il caffè",
+  "clear": "Cancella",
+  "output": "Testo invertito",
+  "preview": "Il risultato apparirà qui",
+  "long": "Usa fino a 50.000 unità di codice UTF-16. Alcune emoji usano più unità.",
+  "unsupported": "Aggiorna il browser per invertire i caratteri oppure scegli l’ordine delle parole o delle righe.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}
