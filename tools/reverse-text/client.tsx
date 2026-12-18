@@ -19,7 +19,7 @@ export default function ReverseText({ messages: m }: { messages: Messages }) {
   useEffect(() => setReady(true), [])
   const [text, setText] = useState("")
   const [mode, setMode] = useState<Mode>("all")
-  const { value, error } = reverse(text, mode)
+  const { value = "", error } = reverse(text, mode)
   return (
     <fieldset
       disabled={!ready}
@@ -91,7 +91,7 @@ export default function ReverseText({ messages: m }: { messages: Messages }) {
             key={value}
             className={action}
             variant="default"
-            value={value ?? ""}
+            value={value}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -103,7 +103,7 @@ export default function ReverseText({ messages: m }: { messages: Messages }) {
           readOnly
           spellCheck={false}
           className={editor}
-          value={value ?? ""}
+          value={value}
           placeholder={m.preview}
         />
       </div>

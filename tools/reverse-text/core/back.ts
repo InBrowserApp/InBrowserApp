@@ -3,11 +3,9 @@ export type Mode = (typeof modes)[number]
 
 function reverseRows(text: string) {
   const rows = text.split("\n")
-  if (text.endsWith("\n")) {
-    rows.pop()
-    return rows.reverse().join("\n") + "\n"
-  }
-  return rows.reverse().join("\n")
+  const trailing = text.endsWith("\n")
+  if (trailing) rows.pop()
+  return rows.reverse().join("\n") + (trailing ? "\n" : "")
 }
 
 function reverseWords(line: string) {
