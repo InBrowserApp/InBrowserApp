@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณชำระหนี้แบบสโนว์บอลและอวาลานช์",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณสัดส่วนภาระหนี้ต่อรายได้",
     slug: "debt-to-income-ratio-calculator",
   },

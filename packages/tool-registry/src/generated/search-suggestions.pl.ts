@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Spłata długów: kula śnieżna czy lawina",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator wskaźnika DTI",
     slug: "debt-to-income-ratio-calculator",
   },

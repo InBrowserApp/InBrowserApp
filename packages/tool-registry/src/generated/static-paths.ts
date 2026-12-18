@@ -20794,6 +20794,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "debt-payoff-calculator",
+    language: "ar",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "de",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "en",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "es",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "fr",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "he",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "hi",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "id",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "it",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "ja",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "ko",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "ms",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "nl",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "no",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "pl",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "pt",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "ru",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "sv",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "th",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "tr",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "vi",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "debt-payoff-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "debt-to-income-ratio-calculator",
     language: "ar",
   },

@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Nedbetaling: snøball eller skred",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for gjeldsbetaling mot inntekt",
     slug: "debt-to-income-ratio-calculator",
   },

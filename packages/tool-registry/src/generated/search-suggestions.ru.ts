@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Погашение долгов: снежный ком или лавина",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор долговой нагрузки DTI",
     slug: "debt-to-income-ratio-calculator",
   },

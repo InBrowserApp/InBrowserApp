@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة سداد الديون: كرة الثلج والانهيار",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة نسبة مدفوعات الديون إلى الدخل",
     slug: "debt-to-income-ratio-calculator",
   },

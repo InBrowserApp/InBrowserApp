@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de dívidas: bola de neve ou avalanche",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de comprometimento da renda com dívidas",
     slug: "debt-to-income-ratio-calculator",
   },

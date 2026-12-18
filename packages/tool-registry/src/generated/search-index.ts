@@ -29342,6 +29342,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "debt-payoff-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "debt snowball",
+      "debt avalanche",
+      "debt payoff calculator",
+      "credit card payoff",
+      "multiple debts",
+      "repayment plan",
+      "interest savings",
+      "minimum payment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سداد الديون: كرة الثلج والانهيار",
+        description:
+          "قارن طريقتين لسداد ديون متعددة بالميزانية الشهرية نفسها. شاهد الدفعات الأولى وأشهر السداد وإجمالي الفائدة وفرق التكلفة.",
+      },
+      de: {
+        name: "Schulden tilgen: Schneeball oder Lawine",
+        description:
+          "Vergleiche zwei Wege zur Tilgung mehrerer Schulden mit demselben Monatsbudget. Sieh erste Zahlungen, Tilgungsmonate, Gesamtzinsen und Kostenunterschied.",
+      },
+      en: {
+        name: "Debt Snowball vs. Avalanche Calculator",
+        description:
+          "Compare two ways to pay off multiple debts on the same monthly budget. See first payments, payoff months, total interest and the difference in cost.",
+      },
+      es: {
+        name: "Calculadora de deudas: bola de nieve o avalancha",
+        description:
+          "Compara dos formas de liquidar varias deudas con el mismo presupuesto mensual. Consulta los primeros pagos, los meses de liquidación, los intereses totales y la diferencia de coste.",
+      },
+      fr: {
+        name: "Calculateur de remboursement : boule de neige ou avalanche",
+        description:
+          "Comparez deux méthodes pour rembourser plusieurs dettes avec le même budget mensuel. Consultez les premiers paiements, les mois de remboursement, les intérêts totaux et l’écart de coût.",
+      },
+      he: {
+        name: "מחשבון פירעון חובות: כדור שלג ומפולת",
+        description:
+          "השוו שתי דרכים לפירעון כמה חובות באותו תקציב חודשי. ראו תשלומים ראשונים, חודשי סיום, סך ריבית והפרש עלויות.",
+      },
+      hi: {
+        name: "कर्ज चुकौती कैलकुलेटर: स्नोबॉल और एवलांच",
+        description:
+          "एक ही मासिक बजट पर कई कर्ज चुकाने के दो तरीके तुलना करें। पहले भुगतान, चुकौती के महीने, कुल ब्याज और लागत का अंतर देखें।",
+      },
+      id: {
+        name: "Kalkulator Pelunasan Utang: Snowball dan Avalanche",
+        description:
+          "Bandingkan dua cara melunasi beberapa utang dengan anggaran bulanan yang sama. Lihat pembayaran pertama, bulan pelunasan, total bunga, dan selisih biaya.",
+      },
+      it: {
+        name: "Calcolatore debiti: palla di neve o valanga",
+        description:
+          "Confronta due modi per estinguere più debiti con lo stesso budget mensile. Consulta primi pagamenti, mesi di estinzione, interessi totali e differenza di costo.",
+      },
+      ja: {
+        name: "借金返済スノーボール・アバランチ比較",
+        description:
+          "同じ月予算で複数の借入を返す2つの方法を比較します。初月の返済額、完済月、利息総額と費用の差を確認できます。",
+      },
+      ko: {
+        name: "부채 눈덩이·눈사태 상환 계산기",
+        description:
+          "같은 월 예산으로 여러 부채를 갚는 두 방법을 비교합니다. 첫 달 납부액, 상환 완료 월, 총이자와 비용 차이를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pelunasan Hutang: Bola Salji dan Avalanche",
+        description:
+          "Bandingkan dua cara melunaskan beberapa hutang dengan bajet bulanan yang sama. Lihat bayaran pertama, bulan pelunasan, jumlah faedah dan perbezaan kos.",
+      },
+      nl: {
+        name: "Schulden aflossen: sneeuwbal of lawine",
+        description:
+          "Vergelijk twee manieren om meerdere schulden met hetzelfde maandbudget af te lossen. Bekijk eerste betalingen, aflosmaanden, totale rente en het kostenverschil.",
+      },
+      no: {
+        name: "Nedbetaling: snøball eller skred",
+        description:
+          "Sammenlign to måter å betale flere lån med samme månedsbudsjett. Se første betalinger, nedbetalingsmåneder, samlede renter og kostnadsforskjell.",
+      },
+      pl: {
+        name: "Spłata długów: kula śnieżna czy lawina",
+        description:
+          "Porównaj dwa sposoby spłaty wielu długów przy tym samym miesięcznym budżecie. Sprawdź pierwsze wpłaty, miesiące spłaty, sumę odsetek i różnicę kosztów.",
+      },
+      pt: {
+        name: "Calculadora de dívidas: bola de neve ou avalanche",
+        description:
+          "Compare duas formas de quitar várias dívidas com o mesmo orçamento mensal. Veja os primeiros pagamentos, meses de quitação, juros totais e diferença de custo.",
+      },
+      ru: {
+        name: "Погашение долгов: снежный ком или лавина",
+        description:
+          "Сравните два способа погасить несколько долгов при одном месячном бюджете. Посмотрите первые платежи, месяцы погашения, общие проценты и разницу расходов.",
+      },
+      sv: {
+        name: "Betala skulder: snöboll eller lavin",
+        description:
+          "Jämför två sätt att betala flera skulder med samma månadsbudget. Se första betalningar, slutmånader, total ränta och kostnadsskillnad.",
+      },
+      th: {
+        name: "เครื่องคำนวณชำระหนี้แบบสโนว์บอลและอวาลานช์",
+        description:
+          "เปรียบเทียบสองวิธีชำระหนี้หลายรายการด้วยงบรายเดือนเท่ากัน ดูยอดจ่ายเดือนแรก เดือนที่ปลดหนี้ ดอกเบี้ยรวม และส่วนต่างค่าใช้จ่าย",
+      },
+      tr: {
+        name: "Borç Ödeme: Kartopu ve Çığ Hesaplama",
+        description:
+          "Aynı aylık bütçeyle birden fazla borcu ödemenin iki yolunu karşılaştırın. İlk ödemeleri, borçların biteceği ayları, toplam faizi ve maliyet farkını görün.",
+      },
+      vi: {
+        name: "Máy tính trả nợ quả cầu tuyết và tuyết lở",
+        description:
+          "So sánh hai cách trả nhiều khoản nợ với cùng ngân sách hàng tháng. Xem khoản trả đầu tiên, tháng trả hết, tổng lãi và chênh lệch chi phí.",
+      },
+      "zh-CN": {
+        name: "债务雪球法与雪崩法计算器",
+        description:
+          "以相同月度预算比较两种偿还多笔债务的方法。查看首月付款、还清月份、总利息及成本差额。",
+      },
+      "zh-TW": {
+        name: "債務雪球法與雪崩法計算機",
+        description:
+          "以相同月度預算比較兩種償還多筆債務的方法。查看首月付款、還清月份、總利息及成本差額。",
+      },
+    },
+  },
+  {
     slug: "debt-to-income-ratio-calculator",
     category: "finance",
     icon: "badge-percent",

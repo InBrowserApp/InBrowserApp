@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "债务雪球法与雪崩法计算器",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "债务收入比计算器",
     slug: "debt-to-income-ratio-calculator",
   },
