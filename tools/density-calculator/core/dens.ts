@@ -78,14 +78,12 @@ export function calculate(
     if (!value || value.lte(0)) invalid.push(k)
     else known[k] = value.mul(units[k][selected[k]]!)
   }
-  if (Object.keys(known).length !== 2) return { invalid }
   const { mass, volume, density } = known
-  const amount =
-    target === "density"
-      ? mass!.div(volume!)
-      : target === "mass"
-        ? density!.mul(volume!)
-        : mass!.div(density!)
+  let amount: Decimal
+  if (mass && volume) amount = mass.div(volume)
+  else if (density && volume) amount = density.mul(volume)
+  else if (mass && density) amount = mass.div(density)
+  else return { invalid }
   const convert = (unit: string) =>
     format(amount.div(units[target][unit]!), lang)
   const alternatives = Object.keys(units[target])

@@ -34,7 +34,7 @@ export default function DensityCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("density")
-  const [input, setInput] = useState<Values>(example)
+  const [input, setInput] = useState<Values>({ ...example, density: "" })
   const [chosen, setChosen] = useState<Values>(initialUnits)
   const [outputUnits, setOutputUnits] = useState<Values>(initialUnits)
   const selected = { ...chosen, [target]: outputUnits[target] }
@@ -91,7 +91,7 @@ export default function DensityCalculator({
               className="h-auto min-h-9 max-w-full whitespace-normal"
               onClick={() => {
                 if (empty) {
-                  setInput(example)
+                  setInput({ ...example, [target]: "" })
                   setChosen(initialUnits)
                   setOutputUnits(initialUnits)
                 } else {
@@ -131,7 +131,12 @@ export default function DensityCalculator({
                 }
                 className="h-11 min-w-0 tabular-nums md:text-base"
                 value={input[k]}
-                onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+                onChange={(e) =>
+                  setInput({
+                    ...input,
+                    [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                  })
+                }
               />
               {unit(k)}
             </div>
@@ -161,8 +166,13 @@ export default function DensityCalculator({
           />
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <output className="text-3xl font-semibold tabular-nums" dir="ltr">
-            {result ?? "—"}
+          <output
+            aria-label={m[target]}
+            className="text-3xl font-semibold tabular-nums"
+            dir="ltr"
+          >
+            <span>{result ?? "—"}</span>
+            <span className="sr-only"> {selected[target]}</span>
           </output>
           {unit(target)}
         </div>

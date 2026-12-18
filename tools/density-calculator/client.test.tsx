@@ -45,7 +45,13 @@ test("keeps input and output units separate and resets the example", () => {
   screen.getByText("2700 kg/m³")
   edit("Unit for Density", "kg/m³")
   screen.getByText("2700")
+  expect(screen.getByRole("status", { name: m.density }).textContent).toBe(
+    "2700 kg/m³"
+  )
+  screen.getByText("2.7 g/cm³")
+  expect(screen.queryByText("2700 kg/m³")).toBeNull()
   edit(m.solve, "mass")
+  expect(screen.getByLabelText(m.density)).toHaveProperty("value", "")
   edit(m.density, "0.92")
   edit("Unit for Volume", "L")
   edit(m.volume, "2")
@@ -63,4 +69,15 @@ test("keeps input and output units separate and resets the example", () => {
   screen.getByText(m.empty)
   click(m.example)
   screen.getByText("2.7")
+})
+
+test("removes direction controls before displaying and parsing pasted values", () => {
+  render(<Calculator lang="de" messages={m} />)
+  const field = screen.getByLabelText(m.mass)
+  fireEvent.change(field, { target: { value: "\u202E123" } })
+  expect(field).toHaveProperty("value", "123")
+  screen.getByText("1,23")
+  fireEvent.change(field, { target: { value: "\u200E1.000" } })
+  expect(field).toHaveProperty("value", "1.000")
+  screen.getByText(m.invalid)
 })
