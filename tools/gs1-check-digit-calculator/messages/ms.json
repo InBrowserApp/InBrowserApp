@@ -1,0 +1,22 @@
+{
+  "format": "Format nombor",
+  "input": "Nombor, satu setiap baris",
+  "hint": "Masukkan semua digit atau tinggalkan digit semak terakhir. Kekalkan sifar di hadapan. Maksimum 500 nombor.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "results": "Hasil",
+  "line": "Baris",
+  "number": "Nombor",
+  "digit": "Digit semak",
+  "status": "Status",
+  "valid": "Checksum sah",
+  "added": "Digit ditambah",
+  "mismatch": "Digit salah. Sepatutnya {digit}.",
+  "digits": "Gunakan digit 0–9 sahaja.",
+  "length": "Masukkan {short} atau {full} digit.",
+  "limit": "Gunakan maksimum 500 nombor dan 20,000 aksara.",
+  "copy": "Salin nombor lengkap",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "fix": "Betulkan baris yang ditandakan untuk menyalin semua nombor."
+}

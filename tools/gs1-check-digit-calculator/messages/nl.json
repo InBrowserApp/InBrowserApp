@@ -1,0 +1,22 @@
+{
+  "format": "Nummerformaat",
+  "input": "Nummers, één per regel",
+  "hint": "Voer alle cijfers in of laat het laatste controlecijfer weg. Behoud voorloopnullen. Maximaal 500 nummers.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "results": "Resultaten",
+  "line": "Regel",
+  "number": "Nummer",
+  "digit": "Controlecijfer",
+  "status": "Status",
+  "valid": "Controlecijfer geldig",
+  "added": "Cijfer toegevoegd",
+  "mismatch": "Onjuist cijfer. Verwacht: {digit}.",
+  "digits": "Gebruik alleen cijfers 0–9.",
+  "length": "Voer {short} of {full} cijfers in.",
+  "limit": "Gebruik maximaal 500 nummers en 20.000 tekens.",
+  "copy": "Volledige nummers kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "fix": "Corrigeer de gemarkeerde regels om alle nummers te kopiëren."
+}

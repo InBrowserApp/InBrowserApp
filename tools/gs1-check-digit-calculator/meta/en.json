@@ -1,0 +1,4 @@
+{
+  "name": "GS1 Check Digit Calculator",
+  "description": "Calculate or verify GS1 check digits for GTIN, UPC-A, EAN, GLN and SSCC. Paste a list to check each number and copy the results in order."
+}

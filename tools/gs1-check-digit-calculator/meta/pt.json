@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de dígito de verificação GS1",
+  "description": "Calcule ou verifique dígitos de verificação GS1 para GTIN, UPC-A, EAN, GLN e SSCC. Cole uma lista para verificar cada número e copiar os resultados em ordem."
+}

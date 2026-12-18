@@ -1,0 +1,22 @@
+{
+  "format": "Nummerformat",
+  "input": "Numre, ett per linje",
+  "hint": "Skriv inn alle sifrene eller utelat det siste kontrollsifferet. Behold innledende nuller. Opptil 500 numre.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "results": "Resultater",
+  "line": "Linje",
+  "number": "Nummer",
+  "digit": "Kontrollsiffer",
+  "status": "Status",
+  "valid": "Gyldig kontrollsiffer",
+  "added": "Siffer lagt til",
+  "mismatch": "Feil siffer. Forventet {digit}.",
+  "digits": "Bruk bare sifrene 0–9.",
+  "length": "Skriv inn {short} eller {full} sifre.",
+  "limit": "Bruk opptil 500 numre og 20 000 tegn.",
+  "copy": "Kopier fullstendige numre",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "fix": "Rett de markerte linjene for å kopiere alle numrene."
+}

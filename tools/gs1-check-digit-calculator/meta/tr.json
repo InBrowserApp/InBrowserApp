@@ -1,0 +1,4 @@
+{
+  "name": "GS1 Kontrol Basamağı Hesaplayıcı",
+  "description": "GTIN, UPC-A, EAN, GLN ve SSCC için GS1 kontrol basamaklarını hesaplayın veya doğrulayın. Her numarayı kontrol etmek ve sonuçları sırayla kopyalamak için bir liste yapıştırın."
+}

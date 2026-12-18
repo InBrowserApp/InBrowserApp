@@ -1,0 +1,22 @@
+{
+  "format": "Nummerformat",
+  "input": "Nummer, ett per rad",
+  "hint": "Ange alla siffror eller utelämna den sista kontrollsiffran. Behåll inledande nollor. Högst 500 nummer.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "results": "Resultat",
+  "line": "Rad",
+  "number": "Nummer",
+  "digit": "Kontrollsiffra",
+  "status": "Status",
+  "valid": "Giltig kontrollsiffra",
+  "added": "Siffra tillagd",
+  "mismatch": "Fel siffra. Förväntat: {digit}.",
+  "digits": "Använd endast siffrorna 0–9.",
+  "length": "Ange {short} eller {full} siffror.",
+  "limit": "Använd högst 500 nummer och 20 000 tecken.",
+  "copy": "Kopiera fullständiga nummer",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "fix": "Rätta de markerade raderna för att kopiera alla nummer."
+}

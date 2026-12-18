@@ -33858,6 +33858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gs1-check-digit-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "de",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "en",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "es",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "he",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "id",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "it",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "no",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "th",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gs1-check-digit-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gtfs-viewer",
     language: "ar",
   },

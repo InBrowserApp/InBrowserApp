@@ -1,0 +1,22 @@
+{
+  "format": "Zahlenformat",
+  "input": "Zahlen, eine pro Zeile",
+  "hint": "Alle Ziffern eingeben oder die letzte Prüfziffer weglassen. Führende Nullen beibehalten. Bis zu 500 Zahlen.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "results": "Ergebnisse",
+  "line": "Zeile",
+  "number": "Zahl",
+  "digit": "Prüfziffer",
+  "status": "Status",
+  "valid": "Prüfziffer gültig",
+  "added": "Ziffer ergänzt",
+  "mismatch": "Falsche Ziffer. Erwartet: {digit}.",
+  "digits": "Nur Ziffern von 0–9 verwenden.",
+  "length": "{short} oder {full} Ziffern eingeben.",
+  "limit": "Maximal 500 Zahlen und 20.000 Zeichen verwenden.",
+  "copy": "Vollständige Zahlen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "fix": "Markierte Zeilen korrigieren, um alle Zahlen zu kopieren."
+}

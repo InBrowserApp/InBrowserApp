@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Digit Periksa GS1",
+  "description": "Hitung atau verifikasi digit periksa GS1 untuk GTIN, UPC-A, EAN, GLN, dan SSCC. Tempel daftar untuk memeriksa setiap nomor dan menyalin hasil secara berurutan."
+}

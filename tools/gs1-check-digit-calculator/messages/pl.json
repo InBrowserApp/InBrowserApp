@@ -1,0 +1,22 @@
+{
+  "format": "Format numeru",
+  "input": "Numery, po jednym w wierszu",
+  "hint": "Wprowadź wszystkie cyfry lub pomiń ostatnią cyfrę kontrolną. Zachowaj zera na początku. Maksymalnie 500 numerów.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "results": "Wyniki",
+  "line": "Wiersz",
+  "number": "Numer",
+  "digit": "Cyfra kontrolna",
+  "status": "Status",
+  "valid": "Poprawna cyfra kontrolna",
+  "added": "Dodano cyfrę",
+  "mismatch": "Nieprawidłowa cyfra. Oczekiwano {digit}.",
+  "digits": "Użyj tylko cyfr 0–9.",
+  "length": "Wprowadź {short} lub {full} cyfr.",
+  "limit": "Użyj maksymalnie 500 numerów i 20 000 znaków.",
+  "copy": "Kopiuj pełne numery",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "fix": "Popraw oznaczone wiersze, aby skopiować wszystkie numery."
+}

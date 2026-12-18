@@ -1,0 +1,22 @@
+{
+  "format": "Numara biçimi",
+  "input": "Numaralar, her satıra bir tane",
+  "hint": "Tüm rakamları girin veya son kontrol basamağını atlayın. Baştaki sıfırları koruyun. En fazla 500 numara.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "results": "Sonuçlar",
+  "line": "Satır",
+  "number": "Numara",
+  "digit": "Kontrol basamağı",
+  "status": "Durum",
+  "valid": "Kontrol basamağı geçerli",
+  "added": "Basamak eklendi",
+  "mismatch": "Hatalı basamak. Beklenen: {digit}.",
+  "digits": "Yalnızca 0–9 arası rakamları kullanın.",
+  "length": "{short} veya {full} rakam girin.",
+  "limit": "En fazla 500 numara ve 20.000 karakter kullanın.",
+  "copy": "Tam numaraları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "fix": "Tüm numaraları kopyalamak için işaretli satırları düzeltin."
+}

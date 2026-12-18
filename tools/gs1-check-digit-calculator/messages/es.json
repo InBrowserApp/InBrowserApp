@@ -1,0 +1,22 @@
+{
+  "format": "Formato del número",
+  "input": "Números, uno por línea",
+  "hint": "Introduce todos los dígitos u omite el último dígito de control. Conserva los ceros iniciales. Hasta 500 números.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "results": "Resultados",
+  "line": "Línea",
+  "number": "Número",
+  "digit": "Dígito de control",
+  "status": "Estado",
+  "valid": "Dígito de control válido",
+  "added": "Dígito añadido",
+  "mismatch": "Dígito incorrecto. Se esperaba {digit}.",
+  "digits": "Usa solo dígitos del 0 al 9.",
+  "length": "Introduce {short} o {full} dígitos.",
+  "limit": "Usa como máximo 500 números y 20.000 caracteres.",
+  "copy": "Copiar números completos",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "fix": "Corrige las líneas marcadas para copiar todos los números."
+}

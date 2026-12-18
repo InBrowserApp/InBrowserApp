@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính số kiểm tra GS1",
+  "description": "Tính hoặc xác minh số kiểm tra GS1 cho GTIN, UPC-A, EAN, GLN và SSCC. Dán danh sách để kiểm tra từng số và sao chép kết quả theo thứ tự."
+}

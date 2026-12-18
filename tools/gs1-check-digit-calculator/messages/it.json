@@ -1,0 +1,22 @@
+{
+  "format": "Formato del numero",
+  "input": "Numeri, uno per riga",
+  "hint": "Inserisci tutte le cifre o ometti l’ultima cifra di controllo. Mantieni gli zeri iniziali. Massimo 500 numeri.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "results": "Risultati",
+  "line": "Riga",
+  "number": "Numero",
+  "digit": "Cifra di controllo",
+  "status": "Stato",
+  "valid": "Cifra di controllo valida",
+  "added": "Cifra aggiunta",
+  "mismatch": "Cifra errata. Prevista: {digit}.",
+  "digits": "Usa solo cifre da 0 a 9.",
+  "length": "Inserisci {short} o {full} cifre.",
+  "limit": "Usa al massimo 500 numeri e 20.000 caratteri.",
+  "copy": "Copia numeri completi",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "fix": "Correggi le righe segnalate per copiare tutti i numeri."
+}

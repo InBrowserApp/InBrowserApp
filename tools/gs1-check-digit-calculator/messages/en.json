@@ -1,0 +1,22 @@
+{
+  "format": "Number format",
+  "input": "Numbers, one per line",
+  "hint": "Enter all digits or omit the last check digit. Keep leading zeros. Up to 500 numbers.",
+  "clear": "Clear",
+  "example": "Load example",
+  "results": "Results",
+  "line": "Line",
+  "number": "Number",
+  "digit": "Check digit",
+  "status": "Status",
+  "valid": "Valid checksum",
+  "added": "Digit added",
+  "mismatch": "Incorrect digit. Expected {digit}.",
+  "digits": "Use digits 0–9 only.",
+  "length": "Enter {short} or {full} digits.",
+  "limit": "Use up to 500 numbers and 20,000 characters.",
+  "copy": "Copy complete numbers",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "fix": "Fix the marked lines to copy all numbers."
+}

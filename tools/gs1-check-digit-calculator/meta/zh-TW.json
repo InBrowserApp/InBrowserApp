@@ -1,0 +1,4 @@
+{
+  "name": "GS1 檢查碼計算機",
+  "description": "計算或驗證 GTIN、UPC-A、EAN、GLN 和 SSCC 的 GS1 檢查碼。貼上清單即可逐一檢查並依序複製結果。"
+}
