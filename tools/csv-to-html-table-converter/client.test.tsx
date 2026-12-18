@@ -47,11 +47,12 @@ test("escapes the caption and cells in a standalone document without interpretin
     { ...defaults, caption, rowHeaders: true }
   )
   const doc = new DOMParser().parseFromString(
-    documentHtml(table, caption),
+    documentHtml(table, caption, "fr"),
     "text/html"
   )
+  expect(doc.documentElement.lang).toBe("fr")
   expect(doc.title).toBe(caption)
-  expect(documentHtml(table, "")).toContain("<title>CSV</title>")
+  expect(documentHtml(table, "", "en")).toContain("<title>CSV</title>")
   expect(doc.querySelector("caption")?.textContent).toBe(caption)
   expect(doc.querySelector("img,b")).toBeNull()
   expect(doc.querySelector("th[scope=row]")?.textContent).toBe("<b>")
@@ -109,4 +110,25 @@ test("reads UTF-8 files and blocks exports when import fails", async () => {
   screen.getByText(m.invalid)
   edit(m.caption, "a".repeat(limit + 1))
   screen.getByText(m.large)
+})
+
+test("detects tabular decimal commas without splitting quoted tabs or overriding a delimiter", () => {
+  const text = "1,25\t2,50\n3,50\t5,75"
+  expect(parse(text, "")?.records).toEqual([
+    ["1,25", "2,50"],
+    ["3,50", "5,75"],
+  ])
+  expect(parse(text, ",")?.width).toBe(3)
+  expect(parse('a,"b\tc"', "")?.records).toEqual([["a", "b\tc"]])
+  expect(parse("a,b\nx,y\tz", "")?.records).toEqual([
+    ["a", "b"],
+    ["x", "y\tz"],
+  ])
+  expect(parse("sep=;\na;b\tc", "")?.records).toEqual([["a", "b\tc"]])
+  expect(parse("\t\n\t", "")?.records).toEqual([
+    ["", ""],
+    ["", ""],
+  ])
+  expect(parse("\t", "\t")?.records).toEqual([["", ""]])
+  expect(parse("sep=\t\n\n", "")).toBeNull()
 })

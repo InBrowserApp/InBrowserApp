@@ -8,21 +8,33 @@ export const separators = {
   pipe: "|",
 }
 export const limit = 64 * 1024
+export const previewRows = 10
+export function overLimit(text: string) {
+  return text.length > limit || new TextEncoder().encode(text).length > limit
+}
 export const defaults = { caption: "", columnHeaders: true, rowHeaders: false }
 export type Options = typeof defaults
 
+// A spreadsheet range may contain more decimal commas than tabs. Let the
+// shared parser resolve quoted field boundaries and explicit sep= directives.
+function read(text: string, delimiter: string) {
+  if (!delimiter && text.includes("\t") && !text.includes('"')) {
+    const tsv = parseCsv(text, "paste.tsv")
+    const rows = tsv.rows.filter((_, i) => !tsv.blankRows?.has(i))
+    const width = rows[0]?.length
+    if (width && width > 1 && rows.every((row) => row.length === width))
+      return tsv
+  }
+  return parseCsv(text, "", "utf-8", delimiter || undefined)
+}
+
 export function parse(text: string, delimiter: string) {
-  if (text.length > limit || new TextEncoder().encode(text).length > limit)
-    return { error: "large" } as const
-  if (!text.trim()) return null
+  if (overLimit(text)) return { error: "large" } as const
+  if (!text.trim() && !text.includes("\t")) return null
   try {
-    const { rows, blankRows, format } = parseCsv(
-      text,
-      "",
-      "utf-8",
-      delimiter || undefined
-    )
+    const { rows, blankRows, format } = read(text, delimiter)
     const records = rows.filter((_, i) => !blankRows?.has(i))
+    if (!records.length) return null
     const width = records[0]!.length
     if (width > 50 || width * records.length > 2000)
       return { error: "large" } as const
@@ -75,10 +87,10 @@ export function format(records: string[][], options: Options) {
   return lines.join("\n")
 }
 
-export function documentHtml(table: string, caption: string) {
+export function documentHtml(table: string, caption: string, lang: string) {
   return [
     "<!doctype html>",
-    "<html>",
+    '<html lang="' + escape(lang).replaceAll('"', "&quot;") + '">',
     "<head>",
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',

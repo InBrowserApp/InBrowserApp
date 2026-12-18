@@ -14,6 +14,8 @@ import {
   documentHtml,
   format,
   limit,
+  overLimit,
+  previewRows,
   parse,
   separators,
 } from "./core/htable"
@@ -53,8 +55,8 @@ export default function CsvToHtmlTable({
     setSource(text)
   }
   function open(file: File) {
-    task.cancel()
     if (file.size > limit) {
+      task.cancel()
       setReading(false)
       setFileError(m.large)
       return
@@ -75,7 +77,7 @@ export default function CsvToHtmlTable({
     )
   }
   const parsed = useMemo(() => parse(source, delimiter), [source, delimiter])
-  const captionError = new TextEncoder().encode(options.caption).length > limit
+  const captionError = overLimit(options.caption)
   const result =
     !reading && !fileError && !captionError && parsed?.records ? parsed : null
   const error =
@@ -86,7 +88,10 @@ export default function CsvToHtmlTable({
         ? m.uneven.replace("{row}", parsed.row.toLocaleString(lang))
         : m[parsed.error]
       : "")
-  const table = result ? format(result.records, options) : ""
+  const table = useMemo(
+    () => (result ? format(result.records, options) : ""),
+    [result, options]
+  )
   const separator = Object.entries(separators).find(
     ([, d]) => d === result?.delimiter
   )?.[0] as keyof typeof separators | undefined
@@ -222,7 +227,7 @@ export default function CsvToHtmlTable({
                   options={options}
                   label={m.preview}
                 />
-                {result.records.length > 10 && (
+                {result.records.length > previewRows && (
                   <p className="text-sm text-muted-foreground">{m.limited}</p>
                 )}
               </>
@@ -248,7 +253,7 @@ export default function CsvToHtmlTable({
             disabled={!table}
             onClick={() =>
               downloadBlob(
-                new Blob([documentHtml(table, options.caption)], {
+                new Blob([documentHtml(table, options.caption, lang)], {
                   type: "text/html;charset=utf-8",
                 }),
                 "table.html"

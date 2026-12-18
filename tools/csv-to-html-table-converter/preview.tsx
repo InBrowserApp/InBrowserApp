@@ -1,4 +1,4 @@
-import { scope, type Options } from "./core/htable"
+import { previewRows, scope, type Options } from "./core/htable"
 
 export function Preview({
   records,
@@ -45,7 +45,7 @@ export function Preview({
         {options.columnHeaders && <thead>{row(records[0]!, 0)}</thead>}
         <tbody>
           {records
-            .slice(0, 10)
+            .slice(0, previewRows)
             .map((cells, r) =>
               options.columnHeaders && r === 0 ? null : row(cells, r)
             )}
