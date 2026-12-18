@@ -70,7 +70,10 @@ function simulate(
       a.balance += cost
       pay(a, a.minimum)
     }
-    for (const a of order) pay(a, available)
+    for (const a of order) {
+      if (!available) break
+      pay(a, available)
+    }
     if (accounts.every((a) => a.last)) return { months, interest, accounts }
   }
   return null
@@ -88,5 +91,10 @@ export function compare(debts: Debt[], extra: bigint) {
     snowball,
     avalanche,
     difference: diff !== null && diff < 0n ? -diff : diff,
+    lower: diff
+      ? diff < 0n
+        ? ("snowball" as const)
+        : ("avalanche" as const)
+      : null,
   }
 }

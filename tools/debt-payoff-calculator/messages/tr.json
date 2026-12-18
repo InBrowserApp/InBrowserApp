@@ -29,8 +29,9 @@
   "positive": "Pozitif bir tutar girin.",
   "rateError": "Dört ondalık basamağa kadar 0 ile 100 arasında oran girin.",
   "low": "Faizi karşılamak için gereken asgari tutar: {amount}",
-  "long": "Ödeme 600 aydan uzun sürer. Aylık bütçeyi artırın.",
+  "long": "Bu bütçeyle tüm borçlar 600 ay içinde kapanmaz. Aylık bütçeyi artırın.",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
-  "copyFailed": "Kopyalanamadı"
+  "copyFailed": "Kopyalanamadı",
+  "saved": "Faiz tasarrufu"
 }

@@ -29,8 +29,9 @@
   "positive": "Saisissez un montant positif.",
   "rateError": "Saisissez un taux de 0 à 100 avec quatre décimales maximum.",
   "low": "Minimum nécessaire pour couvrir les intérêts : {amount}",
-  "long": "Le remboursement prendrait plus de 600 mois. Augmentez le budget mensuel.",
+  "long": "Ce budget ne permet pas de rembourser toutes les dettes en 600 mois. Augmentez le budget mensuel.",
   "copy": "Copier les résultats",
   "copied": "Copié",
-  "copyFailed": "Échec de la copie"
+  "copyFailed": "Échec de la copie",
+  "saved": "Économies d’intérêts"
 }

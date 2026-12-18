@@ -29,8 +29,9 @@
   "positive": "Enter a positive amount.",
   "rateError": "Enter a rate from 0 to 100 with up to four decimal places.",
   "low": "Minimum required to cover interest: {amount}",
-  "long": "Payoff would take more than 600 months. Increase the monthly budget.",
+  "long": "This budget does not pay off all debts within 600 months. Increase the monthly budget.",
   "copy": "Copy results",
   "copied": "Copied",
-  "copyFailed": "Copy failed"
+  "copyFailed": "Copy failed",
+  "saved": "Interest saved"
 }

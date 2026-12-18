@@ -29,8 +29,9 @@
   "positive": "Masukkan amaun positif.",
   "rateError": "Masukkan kadar dari 0 hingga 100 dengan sehingga empat tempat perpuluhan.",
   "low": "Minimum untuk meliputi faedah: {amount}",
-  "long": "Pelunasan mengambil lebih 600 bulan. Tambah bajet bulanan.",
+  "long": "Bajet ini tidak mencukupi untuk melangsaikan semua hutang dalam 600 bulan. Tambah bajet bulanan.",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "copyFailed": "Gagal menyalin"
+  "copyFailed": "Gagal menyalin",
+  "saved": "Penjimatan faedah"
 }

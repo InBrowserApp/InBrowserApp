@@ -50,6 +50,7 @@ test("reports the absolute interest gap even when cent rounding favors the lower
   expect(plan.snowball?.interest).toBe(175n)
   expect(plan.avalanche?.interest).toBe(177n)
   expect(plan.difference).toBe(2n)
+  expect(plan.lower).toBe("snowball")
 })
 test("models exactly 600 payments and flags a longer term", () => {
   const d = { balance: 600n, rate: 0n, minimum: 1n }
@@ -67,8 +68,9 @@ test("compares both strategies and validates edited rows", () => {
   const f = setup()
   for (const amount of ["459.43", "382.69", "76.74"])
     expect(screen.getByText(amount)).toBeTruthy()
+  expect(screen.getByText("Interest saved · Avalanche")).toBeTruthy()
   enter(f[0]!, "Card\u202e A")
-  expect(screen.getAllByText("Debt 1 · Card A")).toHaveLength(2)
+  expect(screen.getAllByText("Card A")).toHaveLength(2)
   enter(f[3]!, "1")
   expect(screen.getByText(/cover interest: 5.00/)).toBeTruthy()
   expect(screen.queryByText("459.43")).toBeNull()
@@ -90,4 +92,12 @@ test("shows the horizon instead of displaying a truncated total", () => {
   enter(f[3]!, "5")
   enter(f[7]!, "45")
   expect(screen.getAllByText(m.long)).toHaveLength(2)
+})
+
+test("shows a tie without crediting either method and suppresses missing-field hints on invalid extras", () => {
+  const f = setup()
+  enter(f[2]!, "18")
+  expect(screen.getByText(m.difference)).toBeTruthy()
+  enter(f[8]!, "-1")
+  expect(screen.queryByText(m.empty)).toBeNull()
 })

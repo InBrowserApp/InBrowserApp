@@ -29,8 +29,9 @@
   "positive": "Masukkan jumlah positif.",
   "rateError": "Masukkan tingkat dari 0 hingga 100 dengan maksimal empat desimal.",
   "low": "Minimum untuk menutup bunga: {amount}",
-  "long": "Pelunasan memerlukan lebih dari 600 bulan. Tingkatkan anggaran bulanan.",
+  "long": "Dengan anggaran ini, semua utang belum lunas setelah 600 bulan. Tingkatkan anggaran bulanan.",
   "copy": "Salin hasil",
   "copied": "Tersalin",
-  "copyFailed": "Gagal menyalin"
+  "copyFailed": "Gagal menyalin",
+  "saved": "Penghematan bunga"
 }

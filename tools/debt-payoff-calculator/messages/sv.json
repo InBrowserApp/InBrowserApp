@@ -29,8 +29,9 @@
   "positive": "Ange ett positivt belopp.",
   "rateError": "Ange en ränta från 0 till 100 med högst fyra decimaler.",
   "low": "Minsta belopp för att täcka räntan: {amount}",
-  "long": "Återbetalningen skulle ta mer än 600 månader. Öka månadsbudgeten.",
+  "long": "Med den här budgeten är inte alla skulder betalda efter 600 månader. Öka månadsbudgeten.",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "copyFailed": "Kopiering misslyckades"
+  "copyFailed": "Kopiering misslyckades",
+  "saved": "Sparad ränta"
 }

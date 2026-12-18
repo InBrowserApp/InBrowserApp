@@ -36,9 +36,10 @@ export default function DebtPayoffCalculator({
   const labels = rows.map((_, i) =>
     m.debt.replace("{number}", number.format(i + 1))
   )
-  const names = rows.map(({ name }, i) =>
-    [labels[i], name.trim()].filter(Boolean).join(" · ")
-  )
+  const names = rows.map(({ name }, i) => ({
+    label: labels[i]!,
+    name: name.trim(),
+  }))
   const checked = rows.map((r) => read(r, lang))
   const debts = checked.flatMap((r) => (r.debt ? [r.debt] : []))
   const addition = parse(extra, "extra", lang)
@@ -210,6 +211,10 @@ export default function DebtPayoffCalculator({
         result={result}
         m={m}
         names={names}
+        invalid={
+          typeof addition === "string" ||
+          checked.some((r) => Object.keys(r.errors).length > 0)
+        }
         number={number}
         money={money}
         ready={ready}

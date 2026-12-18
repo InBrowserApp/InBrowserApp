@@ -5,13 +5,15 @@ export function Results({
   result,
   m,
   names,
+  invalid,
   number,
   money,
   ready,
 }: {
   result: ReturnType<typeof compare> | null
   m: Messages
-  names: string[]
+  names: { label: string; name: string }[]
+  invalid: boolean
   number: Intl.NumberFormat
   money: (n: bigint) => string
   ready: boolean
@@ -22,7 +24,12 @@ export function Results({
         [m.budget, money(result.budget)],
         ...(result.difference === null
           ? []
-          : [[m.difference, money(result.difference)]]),
+          : [
+              [
+                result.lower ? m.saved + " · " + m[result.lower] : m.difference,
+                money(result.difference),
+              ],
+            ]),
       ]
     : []
   const plans = result
@@ -36,11 +43,11 @@ export function Results({
             ]
           : []
         const payments =
-          plan?.accounts.map((a, i) => [
-            names[i]!,
-            money(a.first),
-            number.format(a.last),
-          ]) ?? []
+          plan?.accounts.map((a, i) => ({
+            ...names[i]!,
+            first: money(a.first),
+            last: number.format(a.last),
+          })) ?? []
         return {
           key,
           hint: key === "snowball" ? m.small : m.high,
@@ -58,17 +65,12 @@ export function Results({
             m[p.key] + " · " + p.hint,
             ...p.metrics.map((line) => line.join(" — ")),
             ...(p.payments.length
-              ? p.payments.map(
-                  ([name, first, last]) =>
-                    name +
-                    " · " +
-                    m.first +
-                    " " +
-                    first +
-                    " · " +
-                    m.last +
-                    " " +
-                    last
+              ? p.payments.map(({ label, name, first, last }) =>
+                  [
+                    [label, name].filter(Boolean).join(" · "),
+                    m.first + " " + first,
+                    m.last + " " + last,
+                  ].join(" · ")
                 )
               : [m.long]),
           ].join("\n")
@@ -82,7 +84,7 @@ export function Results({
         <ToolCopyButton
           key={copy}
           value={copy}
-          disabled={!copy || !ready}
+          disabled={!ready}
           copyLabel={m.copy}
           copiedLabel={m.copied}
           failedLabel={m.copyFailed}
@@ -93,7 +95,9 @@ export function Results({
         {result ? (
           <Stats entries={summary} />
         ) : (
-          <p className="text-sm text-muted-foreground">{m.empty}</p>
+          <p className="text-sm text-muted-foreground">
+            {invalid ? "—" : m.empty}
+          </p>
         )}
       </div>
       {plans.map(({ key, hint, metrics, payments }) => (
@@ -125,13 +129,19 @@ export function Results({
                   </tr>
                 </thead>
                 <tbody>
-                  {payments.map(([name, first, last]) => (
-                    <tr key={name}>
+                  {payments.map(({ label, name, first, last }) => (
+                    <tr key={label}>
                       <th
                         scope="row"
                         className="py-1.5 pe-2 text-start font-medium"
                       >
-                        <bdi>{name}</bdi>
+                        {label}
+                        {name && (
+                          <>
+                            {" "}
+                            · <bdi>{name}</bdi>
+                          </>
+                        )}
                       </th>
                       <td className="text-end whitespace-nowrap">
                         <bdi dir="ltr">{first}</bdi>

@@ -29,8 +29,9 @@
   "positive": "Insira um valor positivo.",
   "rateError": "Insira uma taxa de 0 a 100 com até quatro casas decimais.",
   "low": "Mínimo necessário para cobrir juros: {amount}",
-  "long": "A quitação levaria mais de 600 meses. Aumente o orçamento mensal.",
+  "long": "Com este orçamento, não é possível quitar todas as dívidas em 600 meses. Aumente o orçamento mensal.",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "copyFailed": "Falha ao copiar"
+  "copyFailed": "Falha ao copiar",
+  "saved": "Economia de juros"
 }

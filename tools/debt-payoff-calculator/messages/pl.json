@@ -29,8 +29,9 @@
   "positive": "Wpisz dodatnią kwotę.",
   "rateError": "Wpisz oprocentowanie od 0 do 100 z maksymalnie czterema miejscami po przecinku.",
   "low": "Minimum potrzebne na pokrycie odsetek: {amount}",
-  "long": "Spłata potrwa ponad 600 miesięcy. Zwiększ miesięczny budżet.",
+  "long": "Ten budżet nie wystarczy na spłatę wszystkich długów w ciągu 600 miesięcy. Zwiększ miesięczny budżet.",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
-  "copyFailed": "Nie udało się skopiować"
+  "copyFailed": "Nie udało się skopiować",
+  "saved": "Oszczędność na odsetkach"
 }

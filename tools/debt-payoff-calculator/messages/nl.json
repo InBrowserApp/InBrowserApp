@@ -29,8 +29,9 @@
   "positive": "Voer een positief bedrag in.",
   "rateError": "Voer een rente van 0 tot 100 in met maximaal vier decimalen.",
   "low": "Minimaal nodig om rente te dekken: {amount}",
-  "long": "Aflossen duurt meer dan 600 maanden. Verhoog het maandbudget.",
+  "long": "Met dit budget zijn na 600 maanden nog niet alle schulden afgelost. Verhoog het maandbudget.",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "copyFailed": "Kopiëren mislukt"
+  "copyFailed": "Kopiëren mislukt",
+  "saved": "Rentebesparing"
 }

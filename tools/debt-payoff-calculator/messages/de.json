@@ -29,8 +29,9 @@
   "positive": "Gib einen positiven Betrag ein.",
   "rateError": "Gib einen Zinssatz von 0 bis 100 mit höchstens vier Nachkommastellen ein.",
   "low": "Zum Decken der Zinsen mindestens erforderlich: {amount}",
-  "long": "Die Tilgung würde mehr als 600 Monate dauern. Erhöhe das Monatsbudget.",
+  "long": "Mit diesem Budget sind die Schulden nach 600 Monaten noch nicht getilgt. Erhöhe das Monatsbudget.",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
-  "copyFailed": "Kopieren fehlgeschlagen"
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "saved": "Zinsersparnis"
 }

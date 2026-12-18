@@ -29,8 +29,9 @@
   "positive": "Nhập số tiền dương.",
   "rateError": "Nhập lãi suất từ 0 đến 100, tối đa bốn chữ số thập phân.",
   "low": "Số tiền tối thiểu để trả lãi: {amount}",
-  "long": "Cần hơn 600 tháng để trả hết. Hãy tăng ngân sách hàng tháng.",
+  "long": "Với ngân sách này, bạn không thể trả hết nợ trong 600 tháng. Hãy tăng ngân sách hàng tháng.",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "copyFailed": "Sao chép thất bại"
+  "copyFailed": "Sao chép thất bại",
+  "saved": "Tiền lãi tiết kiệm được"
 }

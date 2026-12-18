@@ -29,8 +29,9 @@
   "positive": "Skriv inn et positivt beløp.",
   "rateError": "Skriv inn en rente fra 0 til 100 med opptil fire desimaler.",
   "low": "Minstebeløp for å dekke renter: {amount}",
-  "long": "Nedbetalingen vil ta mer enn 600 måneder. Øk månedsbudsjettet.",
+  "long": "Med dette budsjettet blir ikke all gjeld nedbetalt innen 600 måneder. Øk månedsbudsjettet.",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "copyFailed": "Kopiering mislyktes"
+  "copyFailed": "Kopiering mislyktes",
+  "saved": "Sparte renter"
 }
