@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Comparatore di prestiti",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore di estinzione del prestito",
     slug: "loan-payoff-calculator",
   },

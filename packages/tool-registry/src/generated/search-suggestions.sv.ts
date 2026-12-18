@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Jämför lån",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för återbetalning av lån",
     slug: "loan-payoff-calculator",
   },

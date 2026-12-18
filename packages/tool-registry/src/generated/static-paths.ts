@@ -46922,6 +46922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loan-comparison-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "de",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "en",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "es",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "he",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "id",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "it",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "no",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "th",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loan-comparison-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "loan-payoff-calculator",
     language: "ar",
   },

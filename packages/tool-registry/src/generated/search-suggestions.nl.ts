@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Leningen vergelijken",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Lening vervroegd aflossen calculator",
     slug: "loan-payoff-calculator",
   },

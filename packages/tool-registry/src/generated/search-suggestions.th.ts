@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณเปรียบเทียบสินเชื่อ",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณเวลาปิดหนี้เงินกู้",
     slug: "loan-payoff-calculator",
   },
