@@ -27,6 +27,7 @@ test("checks all coordinates and understands decimal signs", () => {
     expect(Math.abs(p.lon)).toBeLessThanOrEqual(180)
   }
   expect(coordinate("−٧٤٫٠١", 180)).toBe(-74.01)
+  expect(coordinate("40.712800001", 90)).toBe(40.712800001)
   expect(coordinate("４０,７１", 90)).toBe(40.71)
   for (const text of ["", "91", "1e1", "10,2.3"])
     expect(coordinate(text, 90)).toBeNull()
@@ -40,18 +41,12 @@ test("matches published USNO times within a minute and distinguishes polar day a
     calculate([{ start, end: start + 60000 }], 40.71, -74.01).times.rise
   ).toEqual([])
   for (const [key, value] of [
-    ["rise", "09:25"],
-    ["set", "00:31"],
-    ["dawn", "08:52"],
-    ["dusk", "01:04"],
+    ["rise", "2026-06-21T09:25:00Z"],
+    ["set", "2026-06-22T00:31:00Z"],
+    ["dawn", "2026-06-21T08:52:00Z"],
+    ["dusk", "2026-06-22T01:04:00Z"],
   ] as const) {
-    const reference = Date.parse(
-      "2026-06-" +
-        (value.startsWith("0") && value < "02" ? "22" : "21") +
-        "T" +
-        value +
-        ":00Z"
-    )
+    const reference = Date.parse(value)
     expect(Math.abs(ny.times[key][0]! - reference)).toBeLessThan(60000)
   }
   const tromso = (date: string) =>
@@ -75,6 +70,12 @@ test("validates custom settings and resets the date in the selected zone", () =>
   change(m.date, "2026-06-21")
   change(m.lat, "90")
   screen.getByText(m.allDay)
+  const latitude = screen.getByLabelText(m.lat)
+  fireEvent.focus(latitude)
+  change(m.lat, "-")
+  expect(screen.queryByText(m.invalidLat)).toBeNull()
+  fireEvent.blur(latitude)
+  screen.getByText(m.invalidLat)
   change(m.lat, "-90")
   screen.getByText(m.allNight)
   change(m.lat, "")
@@ -90,4 +91,30 @@ test("validates custom settings and resets the date in the selected zone", () =>
   fireEvent.click(button(m.today))
   fireEvent.click(button(m.city))
   expect(button(m.copy)).toHaveProperty("disabled", false)
+})
+
+test("keeps late sunsets on their local date and custom zones independent", () => {
+  render(<Client cityNames={{}} lang="en" messages={m} />)
+  const choose = (value: string) => {
+    fireEvent.click(
+      screen.getByRole("button", { name: /^(Reference city|Time zone) .+/ })
+    )
+    const search = screen.getByRole("searchbox")
+    fireEvent.change(search, { target: { value } })
+    fireEvent.keyDown(search, { key: "Enter" })
+  }
+  choose("Nuuk")
+  fireEvent.change(screen.getByLabelText(m.date), {
+    target: { value: "2026-07-23" },
+  })
+  expect(document.querySelectorAll("dd")[1]?.textContent).toContain("23:59")
+  const mode = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  mode(m.custom)
+  choose("UTC")
+  mode(m.city)
+  choose("Tokyo")
+  mode(m.custom)
+  screen.getByText("UTC", { selector: "bdi[dir=ltr]" })
+  expect(screen.getByLabelText(m.lat)).toHaveProperty("value", "64.18333")
 })

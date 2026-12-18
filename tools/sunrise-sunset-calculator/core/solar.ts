@@ -7,6 +7,7 @@ import {
 } from "astronomy-engine"
 import { parseISODateInput } from "@workspace/calendar-date"
 import {
+  getSupportedTimeZones,
   getTimeZoneOffsetMs,
   getZonedParts,
 } from "@workspace/calendar-date/time-zone"
@@ -14,7 +15,6 @@ import {
   buildZoneOptions,
   type CityNames,
 } from "@workspace/ui/lib/time-zone-options"
-import { getSupportedTimeZones } from "@workspace/calendar-date/time-zone"
 import points from "./points.json"
 
 // IANA tzdb 2026b zone.tab, public domain. ISO 6709 degrees/minutes[/seconds] converted to decimal degrees.
@@ -41,7 +41,7 @@ export function coordinate(raw: string, max: number) {
     .replace(/[٠-٩۰-۹]/g, (c) => String(c.charCodeAt(0) & 15))
     .replace("−", "-")
     .replace(/[,٫]/, ".")
-  if (!/^[+-]?(?:\d{1,3}(?:\.\d{0,8})?|\.\d{1,8})$/.test(text)) return null
+  if (!/^[+-]?(?:\d{1,3}(?:\.\d*)?|\.\d+)$/.test(text)) return null
   const n = Number(text)
   return Math.abs(n) <= max ? n : null
 }

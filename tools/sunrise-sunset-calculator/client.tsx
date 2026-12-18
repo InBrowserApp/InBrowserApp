@@ -4,7 +4,11 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { ZonePicker } from "@workspace/ui/components/tool/time-zone-picker"
-import type { CityNames } from "@workspace/ui/lib/time-zone-options"
+import {
+  buildZoneOptions,
+  type CityNames,
+  type ZoneOption,
+} from "@workspace/ui/lib/time-zone-options"
 import { useLocalTime } from "@workspace/ui/lib/use-local-time"
 import {
   calculate,
@@ -34,7 +38,7 @@ function Calculator({
 }: Props & { now: Date }) {
   const id = useId()
   const options = useMemo(() => places(cityNames), [cityNames])
-  const [place, setPlace] = useState(() => {
+  const [city, setCity] = useState(() => {
     const local = Intl.DateTimeFormat().resolvedOptions().timeZone
     return (
       options.find((o) => o.value === local || o.identifier === local) ??
@@ -42,17 +46,32 @@ function Calculator({
     )
   })
   const [custom, setCustom] = useState(false)
-  const [input, setInput] = useState({ lat: "", lon: "" })
+  const zones = [...buildZoneOptions(["UTC"], cityNames), ...options]
+  const [editing, setEditing] = useState<string>()
+  const [draft, setDraft] = useState<{
+    place: ZoneOption
+    lat: string
+    lon: string
+  }>()
+  const input = draft ?? {
+    place: city,
+    lat: String(city.lat),
+    lon: String(city.lon),
+  }
+  const place = custom ? input.place : city
   const [selected, setSelected] = useState<string>()
   const zone = place.value
   const value = selected ?? today(zone, now)
-  const periods = spans(value, zone)
-  const lat = custom ? coordinate(input.lat, 90) : place.lat
-  const lon = custom ? coordinate(input.lon, 180) : place.lon
-  const result =
-    lat !== null && lon !== null && periods.length
-      ? calculate(periods, lat, lon)
-      : null
+  const periods = useMemo(() => spans(value, zone), [value, zone])
+  const lat = custom ? coordinate(input.lat, 90) : city.lat
+  const lon = custom ? coordinate(input.lon, 180) : city.lon
+  const result = useMemo(
+    () =>
+      lat !== null && lon !== null && periods.length
+        ? calculate(periods, lat, lon)
+        : null,
+    [periods, lat, lon]
+  )
   const clock = new Intl.DateTimeFormat(lang, {
     timeZone: zone,
     hourCycle: "h23",
@@ -64,7 +83,13 @@ function Calculator({
     label: m[k],
     time:
       result?.times[k]
-        .map((t) => clock.format(Math.round(t / 60000) * 60000))
+        .map((t) => {
+          // Keep the event on its local date and side of a clock change.
+          const rounded = Math.round(t / 60000) * 60000
+          return clock.format(
+            periods.some((p) => p.end === rounded && t < rounded) ? t : rounded
+          )
+        })
         .join(" · ") || m.none,
   }))
   function unit(n: number, u: string) {
@@ -91,7 +116,8 @@ function Calculator({
       ].join("\n")
     : ""
   function field(key: "lat" | "lon", n: number | null) {
-    const error = n === null && !!input[key].trim()
+    const pending = editing === key && /^[+−-]?[.,٫]?$/.test(input[key].trim())
+    const error = n === null && !pending
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={id + key}>{m[key]}</Label>
@@ -99,11 +125,13 @@ function Calculator({
           id={id + key}
           dir="ltr"
           autoComplete="off"
+          onFocus={() => setEditing(key)}
+          onBlur={() => setEditing(undefined)}
           value={input[key]}
           aria-invalid={error}
           aria-describedby={error ? id + key + "err" : undefined}
           className="h-11 md:text-base"
-          onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+          onChange={(e) => setDraft({ ...input, [key]: e.target.value })}
         />
         {error && (
           <p
@@ -127,11 +155,7 @@ function Calculator({
               variant={custom === mode ? "outline" : "ghost"}
               aria-pressed={custom === mode}
               className="h-auto min-h-11 min-w-0 whitespace-normal"
-              onClick={() => {
-                if (mode && !input.lat && !input.lon)
-                  setInput({ lat: String(place.lat), lon: String(place.lon) })
-                setCustom(mode)
-              }}
+              onClick={() => setCustom(mode)}
             >
               {mode ? m.custom : m.city}
             </Button>
@@ -143,9 +167,13 @@ function Calculator({
           </span>
           <ZonePicker
             zone={zone}
-            options={options}
+            options={custom ? zones : options}
             messages={custom ? m : { ...m, zone: m.city }}
-            onChange={(v) => setPlace(options.find((o) => o.value === v)!)}
+            onChange={(v) => {
+              if (custom)
+                setDraft({ ...input, place: zones.find((o) => o.value === v)! })
+              else setCity(options.find((o) => o.value === v)!)
+            }}
           />
           <div className="flex flex-wrap items-baseline justify-between gap-1 text-sm text-muted-foreground">
             <bdi dir="ltr">{place.identifier}</bdi>
