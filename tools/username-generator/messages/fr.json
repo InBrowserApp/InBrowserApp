@@ -17,5 +17,6 @@
   "failed": "Échec de la copie",
   "invalid": "Commencez par une lettre. Utilisez uniquement des lettres et des chiffres, sans espaces.",
   "long": "Avec ces réglages, utilisez au maximum {max} caractères pour le mot-clé.",
-  "notice": "Les idées sont générées sur votre appareil. Leur disponibilité n’est pas vérifiée."
+  "notice": "Les idées sont générées sur votre appareil. Leur disponibilité n’est pas vérifiée.",
+  "updated": "12 nouvelles suggestions de noms d’utilisateur ont été générées."
 }

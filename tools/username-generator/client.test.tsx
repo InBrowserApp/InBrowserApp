@@ -73,7 +73,9 @@ test("preserves settings on refresh and copies one idea or all lines", async () 
   change(m.limit, "12")
   change(m.separator, "_")
   fireEvent.click(screen.getByLabelText(m.digits))
+  expect(screen.getByRole("status").textContent).toBe("")
   click(m.refresh)
+  expect(screen.getByRole("status").textContent).toBe(m.updated)
   const names = screen
     .getAllByRole("listitem")
     .map((li) => li.querySelector("bdi")!.textContent!)
@@ -83,6 +85,13 @@ test("preserves settings on refresh and copies one idea or all lines", async () 
   await waitFor(() => expect(writeText).toHaveBeenCalledWith(names[0]))
   click(m.all)
   await waitFor(() => expect(writeText).toHaveBeenCalledWith(names.join("\n")))
+  writeText.mockRejectedValueOnce(new Error("Denied"))
+  const another = m.copyOne.replace("{name}", names[1]!)
+  click(another)
+  const failed = await screen.findByRole("button", {
+    name: m.failed + ": " + another,
+  })
+  expect(failed.querySelector("svg.text-destructive")).toBeTruthy()
   change(m.keyword, "keyword")
   expect(screen.getByRole("alert").textContent).toBe(
     m.long.replace("{max}", "6")

@@ -17,5 +17,6 @@
   "failed": "Kopyalanamadı",
   "invalid": "Bir harfle başlayın. Boşluk olmadan yalnızca harf ve rakam kullanın.",
   "long": "Bu ayarlarla anahtar kelimede en fazla {max} karakter kullanın.",
-  "notice": "Fikirler cihazınızda oluşturulur. Kullanılabilirlik kontrol edilmez."
+  "notice": "Fikirler cihazınızda oluşturulur. Kullanılabilirlik kontrol edilmez.",
+  "updated": "12 yeni kullanıcı adı önerisi oluşturuldu."
 }

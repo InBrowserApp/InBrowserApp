@@ -17,5 +17,6 @@
   "failed": "Copia non riuscita",
   "invalid": "Inizia con una lettera. Usa solo lettere e cifre, senza spazi.",
   "long": "Con queste impostazioni usa al massimo {max} caratteri per la parola chiave.",
-  "notice": "Le idee sono generate sul dispositivo. La disponibilità non viene verificata."
+  "notice": "Le idee sono generate sul dispositivo. La disponibilità non viene verificata.",
+  "updated": "Sono stati generati 12 nuovi suggerimenti di nomi utente."
 }

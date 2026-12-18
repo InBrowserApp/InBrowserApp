@@ -55,7 +55,8 @@ export function suggestions(
 ) {
   const term = keyword.trim()
   const budget = limit - separator.length - (digits ? 2 : 0)
-  if (term.length > 2 * (budget - 3)) return budget - 3
+  const max = budget - 3
+  if (term.length > 2 * max) return max
   if (
     term &&
     (!/^\p{L}[\p{L}\p{M}\p{Nd}]*$/u.test(term) ||
@@ -63,12 +64,13 @@ export function suggestions(
   )
     return "invalid"
   const length = Array.from(term).length
-  if (length > budget - 3) return budget - 3
+  if (length > max) return max
+  const lower = term.toLowerCase()
   const names = new Set<string>()
   const used = new Set<string>()
   for (const last of words.last) {
     const room = budget - last.length
-    if (room < (length || 3) || last === term.toLowerCase()) continue
+    if (room < (length || 3) || last === lower) continue
     const first =
       term ||
       words.first.find(

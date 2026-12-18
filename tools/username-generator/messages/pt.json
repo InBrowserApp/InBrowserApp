@@ -17,5 +17,6 @@
   "failed": "Falha ao copiar",
   "invalid": "Comece com uma letra. Use apenas letras e dígitos, sem espaços.",
   "long": "Com estas configurações, use no máximo {max} caracteres na palavra-chave.",
-  "notice": "As ideias são geradas no seu dispositivo. A disponibilidade não é verificada."
+  "notice": "As ideias são geradas no seu dispositivo. A disponibilidade não é verificada.",
+  "updated": "12 novas sugestões de nomes de usuário foram geradas."
 }

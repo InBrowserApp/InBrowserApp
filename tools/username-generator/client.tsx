@@ -19,6 +19,7 @@ export default function UsernameGenerator({
   const id = useId()
   const [settings, set] = useState(initial)
   const [words, shuffle] = useState<ReturnType<typeof draw>>()
+  const [batch, setBatch] = useState(0)
   useEffect(() => shuffle(draw()), [])
   const result = suggestions(settings, words ?? preview)
   const error =
@@ -28,6 +29,7 @@ export default function UsernameGenerator({
         ? m.invalid
         : null
   const names = Array.isArray(result) ? result : []
+  const all = names.join("\n")
   const copy = {
     disabled: !words,
     copiedLabel: m.copied,
@@ -38,13 +40,15 @@ export default function UsernameGenerator({
       className="grid min-w-0 gap-5 [overflow-wrap:anywhere]"
       data-suppress-language-suggestion={!!settings.keyword || undefined}
     >
-      <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
+      <fieldset
+        disabled={!words}
+        className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
+      >
         <div className="grid min-w-0 gap-3 min-[480px]:grid-cols-2 md:grid-cols-[2fr_1fr_1.35fr]">
           <label className={label + " min-[480px]:max-md:col-span-2"}>
             {m.keyword}
             <Input
               type="search"
-              disabled={!words}
               dir="auto"
               autoComplete="off"
               autoCapitalize="off"
@@ -64,7 +68,6 @@ export default function UsernameGenerator({
             {m.limit}
             <select
               className={select}
-              disabled={!words}
               value={settings.limit}
               onChange={(e) =>
                 set({ ...settings, limit: Number(e.currentTarget.value) })
@@ -79,7 +82,6 @@ export default function UsernameGenerator({
             {m.separator}
             <select
               className={select}
-              disabled={!words}
               value={settings.separator}
               onChange={(e) =>
                 set({ ...settings, separator: e.currentTarget.value })
@@ -97,7 +99,6 @@ export default function UsernameGenerator({
             <input
               className="size-4 shrink-0 accent-primary"
               type="checkbox"
-              disabled={!words}
               checked={settings.digits}
               onChange={(e) =>
                 set({ ...settings, digits: e.currentTarget.checked })
@@ -107,8 +108,11 @@ export default function UsernameGenerator({
           </label>
           <Button
             className="h-auto min-h-11 whitespace-normal max-sm:w-full"
-            disabled={!words || !!error}
-            onClick={() => shuffle(draw())}
+            disabled={!!error}
+            onClick={() => {
+              shuffle(draw())
+              setBatch((n) => n + 1)
+            }}
           >
             <RefreshCcw aria-hidden="true" />
             {m.refresh}
@@ -119,6 +123,9 @@ export default function UsernameGenerator({
             {error}
           </p>
         )}
+      </fieldset>
+      <div role="status" className="sr-only">
+        {batch > 0 && <span key={batch}>{m.updated}</span>}
       </div>
       {!error && (
         <div className="grid min-w-0 gap-3">
@@ -126,8 +133,8 @@ export default function UsernameGenerator({
             <h2 className="font-semibold">{m.ideas}</h2>
             <ToolCopyButton
               {...copy}
-              key={names.join()}
-              value={names.join("\n")}
+              key={all}
+              value={all}
               copyLabel={m.all}
               className="h-auto min-h-11 whitespace-normal"
             />
