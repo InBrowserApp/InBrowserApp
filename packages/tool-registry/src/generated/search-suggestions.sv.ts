@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Betala skulder: snöboll eller lavin",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för skuldbetalningar i förhållande till inkomst",
     slug: "debt-to-income-ratio-calculator",
   },

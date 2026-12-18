@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pelunasan Hutang: Bola Salji dan Avalanche",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Nisbah Bayaran Hutang kepada Pendapatan",
     slug: "debt-to-income-ratio-calculator",
   },

@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Schulden aflossen: sneeuwbal of lawine",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Schuldenlast ten opzichte van inkomen berekenen",
     slug: "debt-to-income-ratio-calculator",
   },

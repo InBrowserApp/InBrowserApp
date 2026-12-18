@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pelunasan Utang: Snowball dan Avalanche",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Rasio Cicilan terhadap Pendapatan",
     slug: "debt-to-income-ratio-calculator",
   },

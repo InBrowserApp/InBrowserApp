@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Debt Snowball vs. Avalanche Calculator",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Debt-to-Income Ratio Calculator",
     slug: "debt-to-income-ratio-calculator",
   },

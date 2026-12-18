@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "कर्ज चुकौती कैलकुलेटर: स्नोबॉल और एवलांच",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "ऋण भुगतान और आय अनुपात कैलकुलेटर",
     slug: "debt-to-income-ratio-calculator",
   },

@@ -233,6 +233,7 @@
     "@tool/dcp-package-checker": "workspace:*",
     "@tool/dds-ktx2-viewer": "workspace:*",
     "@tool/dead-pixel-test": "workspace:*",
+    "@tool/debt-payoff-calculator": "workspace:*",
     "@tool/debt-to-income-ratio-calculator": "workspace:*",
     "@tool/delta-e-2000-calculator": "workspace:*",
     "@tool/dem-elevation-profile": "workspace:*",

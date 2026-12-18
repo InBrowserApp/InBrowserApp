@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de remboursement : boule de neige ou avalanche",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de taux d’endettement",
     slug: "debt-to-income-ratio-calculator",
   },

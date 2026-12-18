@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Borç Ödeme: Kartopu ve Çığ Hesaplama",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "Borç Ödemesi Gelir Oranı Hesaplayıcı",
     slug: "debt-to-income-ratio-calculator",
   },

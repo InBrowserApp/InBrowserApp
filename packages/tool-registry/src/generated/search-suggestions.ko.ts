@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "부채 눈덩이·눈사태 상환 계산기",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "총부채상환비율 계산기",
     slug: "debt-to-income-ratio-calculator",
   },

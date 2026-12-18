@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון פירעון חובות: כדור שלג ומפולת",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון יחס החזר חובות להכנסה",
     slug: "debt-to-income-ratio-calculator",
   },

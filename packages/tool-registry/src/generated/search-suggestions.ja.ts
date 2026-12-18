@@ -1134,6 +1134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "借金返済スノーボール・アバランチ比較",
+    slug: "debt-payoff-calculator",
+  },
+  {
+    category: "finance",
     name: "返済負担率（DTI）計算機",
     slug: "debt-to-income-ratio-calculator",
   },
