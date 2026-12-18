@@ -1,0 +1,16 @@
+{
+  "root": "Fondamentale",
+  "scale": "Gamme",
+  "major": "Majeure",
+  "minor": "Mineure naturelle",
+  "majorPentatonic": "Pentatonique majeure",
+  "minorPentatonic": "Pentatonique mineure",
+  "blues": "Blues mineure",
+  "labels": "Afficher",
+  "notes": "Noms des notes",
+  "degrees": "Degrés de la gamme",
+  "board": "Manche de guitare",
+  "hint": "Touchez une note pour l’écouter. Les carrés indiquent la fondamentale. La case 0 correspond à la corde à vide.",
+  "position": "Corde {string}, case {fret}, {note}, degré {degree}",
+  "error": "Impossible de jouer la note. Vérifiez les paramètres audio du navigateur et réessayez."
+}

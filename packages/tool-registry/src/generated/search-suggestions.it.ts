@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Trova scale per chitarra",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Editor di tablature per chitarra",
     slug: "guitar-tab-editor",
   },

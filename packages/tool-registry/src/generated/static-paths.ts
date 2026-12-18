@@ -35514,6 +35514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "guitar-scale-finder",
+    language: "ar",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "de",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "en",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "es",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "fr",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "he",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "hi",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "id",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "it",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "ja",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "ko",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "ms",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "nl",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "no",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "pl",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "pt",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "ru",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "sv",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "th",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "tr",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "vi",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "zh-CN",
+  },
+  {
+    slug: "guitar-scale-finder",
+    language: "zh-TW",
+  },
+  {
     slug: "guitar-tab-editor",
     language: "ar",
   },

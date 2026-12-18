@@ -1,0 +1,16 @@
+{
+  "root": "Grundton",
+  "scale": "Skala",
+  "major": "Dur",
+  "minor": "Naturlig moll",
+  "majorPentatonic": "Durpentatonik",
+  "minorPentatonic": "Mollpentatonik",
+  "blues": "Mollblues",
+  "labels": "Visa",
+  "notes": "Tonnamn",
+  "degrees": "Skalsteg",
+  "board": "Gitarrens greppbräda",
+  "hint": "Tryck på en ton för att höra den. Fyrkanter markerar grundtonen. Band 0 är lös sträng.",
+  "position": "Sträng {string}, band {fret}, {note}, steg {degree}",
+  "error": "Kunde inte spela tonen. Kontrollera webbläsarens ljudinställningar och försök igen."
+}

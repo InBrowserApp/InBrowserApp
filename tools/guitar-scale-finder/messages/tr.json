@@ -1,0 +1,16 @@
+{
+  "root": "Kök nota",
+  "scale": "Gam",
+  "major": "Majör",
+  "minor": "Doğal minör",
+  "majorPentatonic": "Majör pentatonik",
+  "minorPentatonic": "Minör pentatonik",
+  "blues": "Minör blues",
+  "labels": "Göster",
+  "notes": "Nota adları",
+  "degrees": "Gam dereceleri",
+  "board": "Gitar klavyesi",
+  "hint": "Dinlemek için bir notaya dokunun. Kareler kök notayı gösterir. 0. perde açık teldir.",
+  "position": "Tel {string}, perde {fret}, {note}, derece {degree}",
+  "error": "Nota çalınamadı. Tarayıcınızın ses ayarlarını kontrol edip tekrar deneyin."
+}

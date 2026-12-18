@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Hitta gitarrskalor",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Tabulaturredigerare för gitarr",
     slug: "guitar-tab-editor",
   },

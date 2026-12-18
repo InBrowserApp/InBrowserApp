@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Pencari Tangga Nada Gitar",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Editor Tab Gitar",
     slug: "guitar-tab-editor",
   },

@@ -1,0 +1,16 @@
+{
+  "root": "근음",
+  "scale": "스케일",
+  "major": "메이저",
+  "minor": "내추럴 마이너",
+  "majorPentatonic": "메이저 펜타토닉",
+  "minorPentatonic": "마이너 펜타토닉",
+  "blues": "마이너 블루스",
+  "labels": "표시",
+  "notes": "음 이름",
+  "degrees": "스케일 도수",
+  "board": "기타 지판",
+  "hint": "음을 누르면 소리가 납니다. 사각형은 근음이고 0프렛은 개방현입니다.",
+  "position": "{string}번 줄, {fret}프렛, {note}, 도수 {degree}",
+  "error": "음을 재생할 수 없습니다. 브라우저 오디오 설정을 확인하고 다시 시도하세요."
+}

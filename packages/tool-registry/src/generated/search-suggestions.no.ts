@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Finn gitarskalaer",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Redigeringsverktøy for gitartabulatur",
     slug: "guitar-tab-editor",
   },

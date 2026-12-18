@@ -1,0 +1,91 @@
+@reference "../../packages/ui/src/styles/globals.css";
+.fret-options label {
+  @apply flex min-w-0 flex-col justify-between gap-1.5 text-sm font-medium;
+}
+.fret-options select {
+  @apply h-11 w-full rounded-md border border-input bg-background px-2 text-base shadow-xs focus-visible:outline-2 focus-visible:outline-ring;
+}
+.fret-wrap {
+  container-type: inline-size;
+}
+.fret-board {
+  display: grid;
+  grid-template-columns: 2rem repeat(13, 1fr);
+  grid-template-rows: 2rem repeat(6, 3rem);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.875rem;
+}
+.fret-board > * {
+  display: grid;
+  place-items: center;
+  grid-column: calc(var(--fret) + 2);
+  grid-row: calc(var(--string) + 1);
+}
+.fret-number {
+  color: var(--muted-foreground);
+}
+.fret-cell {
+  position: relative;
+  background: var(--muted);
+  border-right: 2px solid var(--border);
+}
+.fret-cell[data-open="true"] {
+  background: transparent;
+  border-right: 3px solid var(--muted-foreground);
+}
+.fret-cell::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: calc(0.6px + var(--string) * 0.35px);
+  background: var(--muted-foreground);
+  opacity: 0.65;
+}
+.fret-cell button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.125rem;
+  height: 2.125rem;
+  border-radius: 50%;
+  background: var(--background);
+  border: 1px solid var(--muted-foreground);
+  font-weight: 600;
+  cursor: pointer;
+}
+.fret-cell button[data-root="true"] {
+  border-radius: 0.4rem;
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.fret-cell button:is(:focus-visible, :hover, [data-playing="true"]) {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+@container (width < 40rem) {
+  .fret-board {
+    --vertical: 1;
+    grid-template-columns: 1.5rem repeat(6, 1fr);
+    grid-template-rows: 1.5rem repeat(13, 2.625rem);
+  }
+  .fret-board > * {
+    grid-row: calc(var(--fret) + 2);
+    grid-column: calc(8 - var(--string));
+  }
+  .fret-board > .fret-number {
+    grid-column: 1;
+  }
+  .fret-cell {
+    border-right: 0;
+    border-bottom: 2px solid var(--border);
+  }
+  .fret-cell[data-open="true"] {
+    border-right: 0;
+    border-bottom: 3px solid var(--muted-foreground);
+  }
+  .fret-cell::before {
+    width: calc(0.6px + var(--string) * 0.35px);
+    height: 100%;
+  }
+}

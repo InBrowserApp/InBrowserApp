@@ -1,0 +1,16 @@
+{
+  "root": "Root note",
+  "scale": "Scale",
+  "major": "Major",
+  "minor": "Natural minor",
+  "majorPentatonic": "Major pentatonic",
+  "minorPentatonic": "Minor pentatonic",
+  "blues": "Minor blues",
+  "labels": "Show",
+  "notes": "Note names",
+  "degrees": "Scale degrees",
+  "board": "Guitar fretboard",
+  "hint": "Tap a note to hear it. Squares mark the root. Fret 0 is the open string.",
+  "position": "String {string}, fret {fret}, {note}, degree {degree}",
+  "error": "Couldn’t play the note. Check your browser’s audio settings and try again."
+}

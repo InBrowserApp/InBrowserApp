@@ -1,0 +1,16 @@
+{
+  "root": "Tonica",
+  "scale": "Scala",
+  "major": "Maggiore",
+  "minor": "Minore naturale",
+  "majorPentatonic": "Pentatonica maggiore",
+  "minorPentatonic": "Pentatonica minore",
+  "blues": "Blues minore",
+  "labels": "Mostra",
+  "notes": "Nomi delle note",
+  "degrees": "Gradi della scala",
+  "board": "Tastiera della chitarra",
+  "hint": "Tocca una nota per ascoltarla. I quadrati indicano la tonica. Il tasto 0 è la corda a vuoto.",
+  "position": "Corda {string}, tasto {fret}, {note}, grado {degree}",
+  "error": "Impossibile riprodurre la nota. Controlla le impostazioni audio del browser e riprova."
+}

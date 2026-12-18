@@ -1,0 +1,16 @@
+{
+  "root": "Grunntone",
+  "scale": "Skala",
+  "major": "Dur",
+  "minor": "Naturlig moll",
+  "majorPentatonic": "Durpentatonikk",
+  "minorPentatonic": "Mollpentatonikk",
+  "blues": "Mollblues",
+  "labels": "Vis",
+  "notes": "Tonenavn",
+  "degrees": "Skalatrinn",
+  "board": "Gitarens gripebrett",
+  "hint": "Trykk på en tone for å høre den. Firkanter markerer grunntonen. Bånd 0 er løs streng.",
+  "position": "Streng {string}, bånd {fret}, {note}, trinn {degree}",
+  "error": "Kunne ikke spille tonen. Sjekk lydinnstillingene i nettleseren og prøv igjen."
+}

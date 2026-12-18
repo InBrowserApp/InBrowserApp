@@ -51402,6 +51402,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "guitar-scale-finder",
+    category: "music",
+    icon: "guitar",
+    tags: [
+      "guitar",
+      "scales",
+      "fretboard",
+      "pentatonic",
+      "blues",
+      "scale degrees",
+    ],
+    locales: {
+      ar: {
+        name: "باحث سلالم الغيتار",
+        description:
+          "اكتشف السلالم الكبيرة والصغيرة والخماسية والبلوز على لوحة الغيتار. اعرض النغمات أو درجات السلم حتى الفريت 12 واستمع إليها.",
+      },
+      de: {
+        name: "Gitarren-Tonleitern finden",
+        description:
+          "Finde Dur-, Moll-, Pentatonik- und Blues-Tonleitern auf dem Gitarrengriffbrett. Sieh Grundtöne, Töne oder Stufen bis zum 12. Bund und höre markierte Töne an.",
+      },
+      en: {
+        name: "Guitar Scale Finder",
+        description:
+          "Find major, minor, pentatonic and blues scales on a guitar fretboard. See roots, notes or scale degrees from open strings to fret 12 and tap any marked note to hear it.",
+      },
+      es: {
+        name: "Buscador de escalas de guitarra",
+        description:
+          "Encuentra escalas mayores, menores, pentatónicas y de blues en el diapasón. Consulta tónicas, notas o grados desde las cuerdas al aire hasta el traste 12 y pulsa una nota marcada para escucharla.",
+      },
+      fr: {
+        name: "Recherche de gammes de guitare",
+        description:
+          "Trouvez les gammes majeures, mineures, pentatoniques et blues sur le manche. Affichez fondamentales, notes ou degrés des cordes à vide à la case 12 et touchez une note pour l’écouter.",
+      },
+      he: {
+        name: "מאתר סולמות לגיטרה",
+        description:
+          "מצאו סולמות מז׳וריים, מינוריים, פנטטוניים ובלוז על צוואר הגיטרה. הציגו צלילים או דרגות עד שריג 12 והאזינו להם.",
+      },
+      hi: {
+        name: "गिटार स्केल फाइंडर",
+        description:
+          "गिटार फ्रेटबोर्ड पर मेजर, माइनर, पेंटाटोनिक और ब्लूज़ स्केल खोजें। खुले तार से फ्रेट 12 तक नोट या डिग्री देखें और सुनें।",
+      },
+      id: {
+        name: "Pencari Tangga Nada Gitar",
+        description:
+          "Temukan tangga nada mayor, minor, pentatonik, dan blues pada fretboard gitar. Lihat nada atau derajat hingga fret 12 dan dengarkan setiap nada.",
+      },
+      it: {
+        name: "Trova scale per chitarra",
+        description:
+          "Trova scale maggiori, minori, pentatoniche e blues sulla tastiera della chitarra. Visualizza toniche, note o gradi dalle corde a vuoto al tasto 12 e tocca una nota per ascoltarla.",
+      },
+      ja: {
+        name: "ギタースケール検索",
+        description:
+          "ギター指板でメジャー、マイナー、ペンタトニック、ブルーススケールを検索。開放弦から12フレットまで音名や度数を表示し、音を再生できます。",
+      },
+      ko: {
+        name: "기타 스케일 찾기",
+        description:
+          "기타 지판에서 메이저, 마이너, 펜타토닉과 블루스 스케일을 찾아보세요. 개방현부터 12프렛까지 음과 도수를 보고 소리를 들을 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Skala Gitar",
+        description:
+          "Cari skala major, minor, pentatonik dan blues pada papan fret gitar. Lihat not atau darjah sehingga fret 12 dan dengar setiap not.",
+      },
+      nl: {
+        name: "Gitaar toonladders zoeken",
+        description:
+          "Vind majeur, mineur, pentatonische en bluestoonladders op de gitaarhals. Bekijk grondtonen, noten of trappen tot fret 12 en tik op een noot om die te horen.",
+      },
+      no: {
+        name: "Finn gitarskalaer",
+        description:
+          "Finn dur-, moll-, pentatoniske og bluesskalaer på gitarens gripebrett. Se grunntoner, toner eller skalatrinn til bånd 12 og trykk på en tone for å høre den.",
+      },
+      pl: {
+        name: "Wyszukiwarka skal gitarowych",
+        description:
+          "Znajdź skale durowe, molowe, pentatoniczne i bluesowe na gryfie gitary. Zobacz prymy, dźwięki lub stopnie do 12. progu i posłuchaj zaznaczonych dźwięków.",
+      },
+      pt: {
+        name: "Localizador de escalas de guitarra",
+        description:
+          "Encontre escalas maiores, menores, pentatônicas e blues no braço da guitarra. Veja tônicas, notas ou graus das cordas soltas à casa 12 e toque em uma nota para ouvi-la.",
+      },
+      ru: {
+        name: "Поиск гамм на гитаре",
+        description:
+          "Найдите мажорные, минорные, пентатонические и блюзовые гаммы на грифе гитары. Смотрите тоники, ноты или ступени до 12-го лада и слушайте ноты.",
+      },
+      sv: {
+        name: "Hitta gitarrskalor",
+        description:
+          "Hitta dur, moll, pentatoniska skalor och bluesskalor på gitarrens greppbräda. Se grundtoner, toner eller skalsteg till band 12 och tryck för att lyssna.",
+      },
+      th: {
+        name: "ค้นหาสเกลกีตาร์",
+        description:
+          "ค้นหาสเกลเมเจอร์ ไมเนอร์ เพนทาโทนิกและบลูส์บนคอกีตาร์ ดูโน้ตหรือขั้นเสียงตั้งแต่สายเปล่าถึงเฟรต 12 และแตะเพื่อฟัง",
+      },
+      tr: {
+        name: "Gitar Gamı Bulucu",
+        description:
+          "Gitar klavyesinde majör, minör, pentatonik ve blues gamlarını bulun. Açık tellerden 12. perdeye kadar kökleri, notaları veya dereceleri görün ve işaretli bir notaya dokunarak dinleyin.",
+      },
+      vi: {
+        name: "Tìm âm giai guitar",
+        description:
+          "Tìm âm giai trưởng, thứ, ngũ cung và blues trên cần đàn guitar. Xem nốt hoặc bậc từ dây buông đến ngăn 12 và chạm để nghe.",
+      },
+      "zh-CN": {
+        name: "吉他音阶查找器",
+        description:
+          "在吉他指板上查找大调、小调、五声音阶和布鲁斯音阶，查看空弦至 12 品的音名或级数并点击试听。",
+      },
+      "zh-TW": {
+        name: "吉他音階查詢",
+        description:
+          "在吉他指板上查找大調、小調、五聲音階和藍調音階，查看空弦至 12 格的音名或級數並點擊試聽。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["guitar-chord-finder", "circle-of-fifths", "metronome"],
+  },
+  {
     slug: "guitar-tab-editor",
     category: "music",
     icon: "guitar",
@@ -188112,6 +188244,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "guitar-chord-finder",
       "musicxml-viewer",
     ],
+  },
+  "guitar-scale-finder": {
+    slug: "guitar-scale-finder",
+    category: "music",
+    icon: "guitar",
+    tags: [
+      "guitar",
+      "scales",
+      "fretboard",
+      "pentatonic",
+      "blues",
+      "scale degrees",
+    ],
+    locales: {
+      ar: {
+        name: "باحث سلالم الغيتار",
+        description:
+          "اكتشف السلالم الكبيرة والصغيرة والخماسية والبلوز على لوحة الغيتار. اعرض النغمات أو درجات السلم حتى الفريت 12 واستمع إليها.",
+      },
+      de: {
+        name: "Gitarren-Tonleitern finden",
+        description:
+          "Finde Dur-, Moll-, Pentatonik- und Blues-Tonleitern auf dem Gitarrengriffbrett. Sieh Grundtöne, Töne oder Stufen bis zum 12. Bund und höre markierte Töne an.",
+      },
+      en: {
+        name: "Guitar Scale Finder",
+        description:
+          "Find major, minor, pentatonic and blues scales on a guitar fretboard. See roots, notes or scale degrees from open strings to fret 12 and tap any marked note to hear it.",
+      },
+      es: {
+        name: "Buscador de escalas de guitarra",
+        description:
+          "Encuentra escalas mayores, menores, pentatónicas y de blues en el diapasón. Consulta tónicas, notas o grados desde las cuerdas al aire hasta el traste 12 y pulsa una nota marcada para escucharla.",
+      },
+      fr: {
+        name: "Recherche de gammes de guitare",
+        description:
+          "Trouvez les gammes majeures, mineures, pentatoniques et blues sur le manche. Affichez fondamentales, notes ou degrés des cordes à vide à la case 12 et touchez une note pour l’écouter.",
+      },
+      he: {
+        name: "מאתר סולמות לגיטרה",
+        description:
+          "מצאו סולמות מז׳וריים, מינוריים, פנטטוניים ובלוז על צוואר הגיטרה. הציגו צלילים או דרגות עד שריג 12 והאזינו להם.",
+      },
+      hi: {
+        name: "गिटार स्केल फाइंडर",
+        description:
+          "गिटार फ्रेटबोर्ड पर मेजर, माइनर, पेंटाटोनिक और ब्लूज़ स्केल खोजें। खुले तार से फ्रेट 12 तक नोट या डिग्री देखें और सुनें।",
+      },
+      id: {
+        name: "Pencari Tangga Nada Gitar",
+        description:
+          "Temukan tangga nada mayor, minor, pentatonik, dan blues pada fretboard gitar. Lihat nada atau derajat hingga fret 12 dan dengarkan setiap nada.",
+      },
+      it: {
+        name: "Trova scale per chitarra",
+        description:
+          "Trova scale maggiori, minori, pentatoniche e blues sulla tastiera della chitarra. Visualizza toniche, note o gradi dalle corde a vuoto al tasto 12 e tocca una nota per ascoltarla.",
+      },
+      ja: {
+        name: "ギタースケール検索",
+        description:
+          "ギター指板でメジャー、マイナー、ペンタトニック、ブルーススケールを検索。開放弦から12フレットまで音名や度数を表示し、音を再生できます。",
+      },
+      ko: {
+        name: "기타 스케일 찾기",
+        description:
+          "기타 지판에서 메이저, 마이너, 펜타토닉과 블루스 스케일을 찾아보세요. 개방현부터 12프렛까지 음과 도수를 보고 소리를 들을 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Skala Gitar",
+        description:
+          "Cari skala major, minor, pentatonik dan blues pada papan fret gitar. Lihat not atau darjah sehingga fret 12 dan dengar setiap not.",
+      },
+      nl: {
+        name: "Gitaar toonladders zoeken",
+        description:
+          "Vind majeur, mineur, pentatonische en bluestoonladders op de gitaarhals. Bekijk grondtonen, noten of trappen tot fret 12 en tik op een noot om die te horen.",
+      },
+      no: {
+        name: "Finn gitarskalaer",
+        description:
+          "Finn dur-, moll-, pentatoniske og bluesskalaer på gitarens gripebrett. Se grunntoner, toner eller skalatrinn til bånd 12 og trykk på en tone for å høre den.",
+      },
+      pl: {
+        name: "Wyszukiwarka skal gitarowych",
+        description:
+          "Znajdź skale durowe, molowe, pentatoniczne i bluesowe na gryfie gitary. Zobacz prymy, dźwięki lub stopnie do 12. progu i posłuchaj zaznaczonych dźwięków.",
+      },
+      pt: {
+        name: "Localizador de escalas de guitarra",
+        description:
+          "Encontre escalas maiores, menores, pentatônicas e blues no braço da guitarra. Veja tônicas, notas ou graus das cordas soltas à casa 12 e toque em uma nota para ouvi-la.",
+      },
+      ru: {
+        name: "Поиск гамм на гитаре",
+        description:
+          "Найдите мажорные, минорные, пентатонические и блюзовые гаммы на грифе гитары. Смотрите тоники, ноты или ступени до 12-го лада и слушайте ноты.",
+      },
+      sv: {
+        name: "Hitta gitarrskalor",
+        description:
+          "Hitta dur, moll, pentatoniska skalor och bluesskalor på gitarrens greppbräda. Se grundtoner, toner eller skalsteg till band 12 och tryck för att lyssna.",
+      },
+      th: {
+        name: "ค้นหาสเกลกีตาร์",
+        description:
+          "ค้นหาสเกลเมเจอร์ ไมเนอร์ เพนทาโทนิกและบลูส์บนคอกีตาร์ ดูโน้ตหรือขั้นเสียงตั้งแต่สายเปล่าถึงเฟรต 12 และแตะเพื่อฟัง",
+      },
+      tr: {
+        name: "Gitar Gamı Bulucu",
+        description:
+          "Gitar klavyesinde majör, minör, pentatonik ve blues gamlarını bulun. Açık tellerden 12. perdeye kadar kökleri, notaları veya dereceleri görün ve işaretli bir notaya dokunarak dinleyin.",
+      },
+      vi: {
+        name: "Tìm âm giai guitar",
+        description:
+          "Tìm âm giai trưởng, thứ, ngũ cung và blues trên cần đàn guitar. Xem nốt hoặc bậc từ dây buông đến ngăn 12 và chạm để nghe.",
+      },
+      "zh-CN": {
+        name: "吉他音阶查找器",
+        description:
+          "在吉他指板上查找大调、小调、五声音阶和布鲁斯音阶，查看空弦至 12 品的音名或级数并点击试听。",
+      },
+      "zh-TW": {
+        name: "吉他音階查詢",
+        description:
+          "在吉他指板上查找大調、小調、五聲音階和藍調音階，查看空弦至 12 格的音名或級數並點擊試聽。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["guitar-chord-finder", "circle-of-fifths", "metronome"],
   },
   "guitar-tab-editor": {
     slug: "guitar-tab-editor",

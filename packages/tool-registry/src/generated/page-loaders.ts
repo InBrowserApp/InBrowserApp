@@ -481,6 +481,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gtfs-viewer": () => import("@tool/gtfs-viewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
   "guitar-pro-viewer": () => import("@tool/guitar-pro-viewer/page"),
+  "guitar-scale-finder": () => import("@tool/guitar-scale-finder/page"),
   "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "habit-tracker": () => import("@tool/habit-tracker/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
