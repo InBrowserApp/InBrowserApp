@@ -1,0 +1,17 @@
+{
+  "clues": "Số chữ số cho sẵn mỗi câu",
+  "count": "Số câu mỗi trang",
+  "new": "Câu đố mới",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "include": "In đáp án ở trang thứ hai",
+  "print": "In hoặc lưu PDF",
+  "puzzles": "Câu đố",
+  "answers": "Đáp án",
+  "puzzle": "Sudoku {number}",
+  "generated": "Phiếu bài tập {number} đã sẵn sàng.",
+  "copy": "Sao chép câu đố",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "hint": "Dùng các chữ số 1–9 đúng một lần trong mỗi hàng, cột và khối 3×3."
+}

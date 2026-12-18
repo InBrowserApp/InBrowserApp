@@ -1,0 +1,120 @@
+.sudoku-grid {
+  width: 100%;
+  max-width: 27rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.sudoku-grid caption {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.sudoku-grid td {
+  border: 1px solid currentColor;
+  padding: 0;
+  line-height: 1;
+  font-weight: 600;
+}
+.sudoku-grid td::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  padding-top: 100%;
+}
+.sudoku-grid td:nth-child(3n + 1) {
+  border-left-width: 3px;
+}
+.sudoku-grid td:last-child {
+  border-right-width: 3px;
+}
+.sudoku-grid tr:nth-child(3n + 1) td {
+  border-top-width: 3px;
+}
+.sudoku-grid tr:last-child td {
+  border-bottom-width: 3px;
+}
+.sudoku-grid span {
+  color: #1758bc;
+  font-weight: 400;
+}
+@media screen {
+  .dark .sudoku-grid span {
+    color: #75caff;
+  }
+  .sudoku-grid {
+    font-size: clamp(1rem, 6cqw, 1.5rem);
+  }
+}
+.sudoku-print {
+  display: none;
+}
+@media print {
+  @page sudoku-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page sudoku-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .sudoku-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .sudoku-print) > :not(.sudoku-print) {
+    display: none !important;
+  }
+  .sudoku-print {
+    display: block;
+    page: sudoku-a4;
+    color: #111;
+    background: white;
+    text-align: center;
+  }
+  .sudoku-print[data-size="Letter"] {
+    page: sudoku-letter;
+  }
+  .sudoku-print section {
+    break-inside: avoid;
+  }
+  .sudoku-print section + section {
+    break-before: page;
+  }
+  .sudoku-print h2 {
+    font-size: 16pt;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 5mm;
+  }
+  .sudoku-print [data-count] {
+    display: grid;
+    justify-items: center;
+    gap: 8mm;
+  }
+  .sudoku-print [data-count="4"] {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sudoku-print .sudoku-grid {
+    max-width: 175mm;
+    font-size: 28pt;
+  }
+  .sudoku-print [data-count="2"] .sudoku-grid {
+    max-width: 102mm;
+    font-size: 18pt;
+  }
+  .sudoku-print [data-count="4"] .sudoku-grid {
+    max-width: 86mm;
+    font-size: 15pt;
+  }
+  .sudoku-print .sudoku-grid caption {
+    font-size: 11pt;
+    line-height: 1.2;
+    margin-bottom: 2mm;
+  }
+  .sudoku-print .sudoku-grid span {
+    color: #555;
+  }
+}

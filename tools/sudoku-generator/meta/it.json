@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di sudoku stampabili",
+  "description": "Genera sudoku 9×9 con soluzione unica. Stampa 1, 2 o 4 schemi per pagina A4 o Letter USA, con un foglio di soluzioni facoltativo, oppure salva in PDF."
+}

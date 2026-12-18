@@ -1,0 +1,17 @@
+{
+  "clues": "每题已知数个数",
+  "count": "每页题数",
+  "new": "生成新题",
+  "paper": "纸张大小",
+  "letter": "美式信纸（Letter）",
+  "include": "在第二页打印答案",
+  "print": "打印或保存 PDF",
+  "puzzles": "题目",
+  "answers": "答案",
+  "puzzle": "数独 {number}",
+  "generated": "练习纸 {number} 已准备好。",
+  "copy": "复制题目",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "hint": "每行、每列及每个 3×3 宫中，数字 1–9 各出现一次。"
+}

@@ -1,0 +1,17 @@
+{
+  "clues": "Given digits per puzzle",
+  "count": "Puzzles per page",
+  "new": "New puzzles",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "include": "Print answers on a second page",
+  "print": "Print or save PDF",
+  "puzzles": "Puzzles",
+  "answers": "Answers",
+  "puzzle": "Sudoku {number}",
+  "generated": "Worksheet {number} ready.",
+  "copy": "Copy puzzle",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "hint": "Use the digits 1–9 once in each row, column and 3×3 box."
+}

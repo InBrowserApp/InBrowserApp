@@ -1,0 +1,4 @@
+{
+  "name": "Generador de sudokus imprimibles",
+  "description": "Genera sudokus de 9×9 con una solución única. Imprime 1, 2 o 4 sudokus por página en A4 o Carta estadounidense, con una hoja de respuestas opcional, o guárdalos como PDF."
+}

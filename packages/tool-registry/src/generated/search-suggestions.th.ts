@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "เครื่องมือสร้างซูโดกุสำหรับพิมพ์",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "เครื่องมือเฉลยซูโดกุ",
     slug: "sudoku-solver",
   },

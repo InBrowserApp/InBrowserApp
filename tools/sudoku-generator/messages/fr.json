@@ -1,0 +1,17 @@
+{
+  "clues": "Chiffres donnés par grille",
+  "count": "Grilles par page",
+  "new": "Nouvelles grilles",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "include": "Imprimer les réponses sur une deuxième page",
+  "print": "Imprimer ou enregistrer en PDF",
+  "puzzles": "Grilles",
+  "answers": "Réponses",
+  "puzzle": "Sudoku {number}",
+  "generated": "Fiche {number} prête.",
+  "copy": "Copier la grille",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "hint": "Utilisez les chiffres de 1 à 9 une fois dans chaque ligne, colonne et bloc 3×3."
+}

@@ -880,6 +880,7 @@
     "@tool/subtitle-checker": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/subtitle-drift-fixer": "workspace:*",
+    "@tool/sudoku-generator": "workspace:*",
     "@tool/sudoku-solver": "workspace:*",
     "@tool/sunrise-sunset-calculator": "workspace:*",
     "@tool/sup-to-srt-converter": "workspace:*",

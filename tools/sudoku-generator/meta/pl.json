@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku do wydruku",
+  "description": "Generuj sudoku 9×9 z jednym rozwiązaniem. Drukuj 1, 2 lub 4 łamigłówki na stronie A4 lub US Letter, opcjonalnie z arkuszem odpowiedzi, albo zapisz jako PDF."
+}

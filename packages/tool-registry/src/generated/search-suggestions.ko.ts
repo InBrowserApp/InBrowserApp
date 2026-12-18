@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "인쇄용 스도쿠 생성기",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "스도쿠 풀이기",
     slug: "sudoku-solver",
   },

@@ -113065,6 +113065,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sudoku-generator",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "sudoku generator",
+      "printable sudoku",
+      "9x9 sudoku",
+      "number puzzle",
+      "sudoku worksheet",
+      "sudoku with answers",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ سودوكو قابل للطباعة",
+        description:
+          "أنشئ ألغاز سودوكو 9×9 ذات حل وحيد. اطبع لغزًا أو لغزين أو أربعة في الصفحة بحجم A4 أو US Letter، مع ورقة إجابات اختيارية، أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Sudoku zum Ausdrucken",
+        description:
+          "Erstelle 9×9-Sudokus mit eindeutiger Lösung. Drucke 1, 2 oder 4 Rätsel pro Seite auf A4 oder US Letter, optional mit Lösungsblatt, oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Sudoku Generator",
+        description:
+          "Generate 9×9 Sudoku puzzles with a unique solution. Print 1, 2 or 4 puzzles per page on A4 or US Letter, with an optional answer sheet, or save as PDF.",
+      },
+      es: {
+        name: "Generador de sudokus imprimibles",
+        description:
+          "Genera sudokus de 9×9 con una solución única. Imprime 1, 2 o 4 sudokus por página en A4 o Carta estadounidense, con una hoja de respuestas opcional, o guárdalos como PDF.",
+      },
+      fr: {
+        name: "Générateur de sudokus à imprimer",
+        description:
+          "Générez des sudokus 9×9 à solution unique. Imprimez 1, 2 ou 4 grilles par page A4 ou Lettre US, avec une page de réponses facultative, ou enregistrez-les en PDF.",
+      },
+      he: {
+        name: "מחולל סודוקו להדפסה",
+        description:
+          "צרו חידות סודוקו 9×9 עם פתרון יחיד. הדפיסו 1, 2 או 4 חידות בעמוד A4 או US Letter, עם דף תשובות אופציונלי, או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य सुडोकू जनरेटर",
+        description:
+          "एक ही हल वाली 9×9 सुडोकू पहेलियाँ बनाएँ। A4 या US Letter पर प्रति पेज 1, 2 या 4 पहेलियाँ और वैकल्पिक उत्तर पत्रक प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Generator Sudoku Siap Cetak",
+        description:
+          "Buat teka-teki Sudoku 9×9 dengan solusi tunggal. Cetak 1, 2, atau 4 teka-teki per halaman A4 atau US Letter, dengan lembar jawaban opsional, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di sudoku stampabili",
+        description:
+          "Genera sudoku 9×9 con soluzione unica. Stampa 1, 2 o 4 schemi per pagina A4 o Letter USA, con un foglio di soluzioni facoltativo, oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷できる数独ジェネレーター",
+        description:
+          "解が一意の 9×9 数独を作成します。A4 または US レターに1、2、4問を印刷し、解答ページを付けることも PDF に保存することもできます。",
+      },
+      ko: {
+        name: "인쇄용 스도쿠 생성기",
+        description:
+          "해답이 하나인 9×9 스도쿠를 만듭니다. A4 또는 미국 Letter에 페이지당 1개, 2개 또는 4개를 인쇄하고 선택적으로 답안지를 추가하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Penjana Sudoku Boleh Cetak",
+        description:
+          "Jana teka-teki Sudoku 9×9 dengan penyelesaian unik. Cetak 1, 2 atau 4 teka-teki setiap halaman A4 atau US Letter, dengan helaian jawapan pilihan, atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Sudoku om af te drukken",
+        description:
+          "Maak 9×9-sudoku’s met een unieke oplossing. Print 1, 2 of 4 puzzels per pagina op A4 of US Letter, met een optioneel antwoordenblad, of sla ze op als PDF.",
+      },
+      no: {
+        name: "Sudoku til utskrift",
+        description:
+          "Lag 9×9-sudoku med én entydig løsning. Skriv ut 1, 2 eller 4 oppgaver per side på A4 eller US Letter, med valgfritt løsningsark, eller lagre som PDF.",
+      },
+      pl: {
+        name: "Sudoku do wydruku",
+        description:
+          "Generuj sudoku 9×9 z jednym rozwiązaniem. Drukuj 1, 2 lub 4 łamigłówki na stronie A4 lub US Letter, opcjonalnie z arkuszem odpowiedzi, albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Gerador de sudoku para imprimir",
+        description:
+          "Gere sudokus 9×9 com solução única. Imprima 1, 2 ou 4 jogos por página A4 ou Carta dos EUA, com gabarito opcional, ou salve em PDF.",
+      },
+      ru: {
+        name: "Судоку для печати",
+        description:
+          "Создавайте судоку 9×9 с единственным решением. Печатайте по 1, 2 или 4 головоломки на странице A4 или US Letter, при желании с листом ответов, или сохраняйте в PDF.",
+      },
+      sv: {
+        name: "Sudoku för utskrift",
+        description:
+          "Skapa 9×9-sudoku med en unik lösning. Skriv ut 1, 2 eller 4 pussel per sida på A4 eller US Letter, med valfritt facit, eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างซูโดกุสำหรับพิมพ์",
+        description:
+          "สร้างซูโดกุ 9×9 ที่มีคำตอบเดียว พิมพ์ 1, 2 หรือ 4 ตารางต่อหน้า A4 หรือ US Letter เลือกพิมพ์เฉลยหรือบันทึกเป็น PDF ได้",
+      },
+      tr: {
+        name: "Yazdırılabilir Sudoku Oluşturucu",
+        description:
+          "Tek çözümü olan 9×9 sudoku bulmacaları oluşturun. A4 veya ABD Letter sayfasına 1, 2 ya da 4 bulmaca yazdırın, isteğe bağlı cevap sayfası ekleyin veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo Sudoku để in",
+        description:
+          "Tạo câu đố Sudoku 9×9 có nghiệm duy nhất. In 1, 2 hoặc 4 câu mỗi trang A4 hoặc US Letter, tùy chọn thêm trang đáp án, hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "可打印数独生成器",
+        description:
+          "生成具有唯一解的 9×9 数独题。每页可排 1、2 或 4 题，支持 A4 和美式信纸，可另附答案页，直接打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印數獨產生器",
+        description:
+          "產生具有唯一解的 9×9 數獨題。每頁可排 1、2 或 4 題，支援 A4 和美式信紙，可另附解答頁，直接列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "sudoku-solver",
     category: "games",
     secondaryCategories: ["math"],

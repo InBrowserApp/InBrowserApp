@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Sudoku do wydruku",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "Rozwiązywanie sudoku online",
     slug: "sudoku-solver",
   },

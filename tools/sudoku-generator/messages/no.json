@@ -1,0 +1,17 @@
+{
+  "clues": "Oppgitte sifre per oppgave",
+  "count": "Oppgaver per side",
+  "new": "Nye oppgaver",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "include": "Skriv ut løsninger på en side til",
+  "print": "Skriv ut eller lagre PDF",
+  "puzzles": "Oppgaver",
+  "answers": "Løsninger",
+  "puzzle": "Sudoku {number}",
+  "generated": "Arbeidsark {number} er klart.",
+  "copy": "Kopier oppgave",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "hint": "Bruk sifrene 1–9 nøyaktig én gang i hver rad, kolonne og 3×3-boks."
+}

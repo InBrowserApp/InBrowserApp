@@ -1,0 +1,4 @@
+{
+  "name": "Generator Sudoku Siap Cetak",
+  "description": "Buat teka-teki Sudoku 9×9 dengan solusi tunggal. Cetak 1, 2, atau 4 teka-teki per halaman A4 atau US Letter, dengan lembar jawaban opsional, atau simpan sebagai PDF."
+}

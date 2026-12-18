@@ -1,0 +1,17 @@
+{
+  "clues": "每題提示數",
+  "count": "每頁題數",
+  "new": "產生新題",
+  "paper": "紙張大小",
+  "letter": "美式信紙（Letter）",
+  "include": "在第二頁列印答案",
+  "print": "列印或儲存 PDF",
+  "puzzles": "題目",
+  "answers": "答案",
+  "puzzle": "數獨 {number}",
+  "generated": "練習紙 {number} 已準備好。",
+  "copy": "複製題目",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "hint": "每列、每行及每個 3×3 宮中，數字 1–9 各出現一次。"
+}

@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Generator Sudoku Siap Cetak",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "Pemecah Sudoku",
     slug: "sudoku-solver",
   },

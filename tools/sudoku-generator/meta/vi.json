@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tạo Sudoku để in",
+  "description": "Tạo câu đố Sudoku 9×9 có nghiệm duy nhất. In 1, 2 hoặc 4 câu mỗi trang A4 hoặc US Letter, tùy chọn thêm trang đáp án, hoặc lưu PDF."
+}

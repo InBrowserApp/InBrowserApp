@@ -1,0 +1,17 @@
+{
+  "clues": "Digit diberi bagi setiap teka-teki",
+  "count": "Teka-teki setiap halaman",
+  "new": "Teka-teki baharu",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "include": "Cetak jawapan pada halaman kedua",
+  "print": "Cetak atau simpan PDF",
+  "puzzles": "Teka-teki",
+  "answers": "Jawapan",
+  "puzzle": "Sudoku {number}",
+  "generated": "Lembaran kerja {number} sudah sedia.",
+  "copy": "Salin teka-teki",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "hint": "Gunakan digit 1–9 sekali dalam setiap baris, lajur dan kotak 3×3."
+}

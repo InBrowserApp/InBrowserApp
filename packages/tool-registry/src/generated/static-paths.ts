@@ -80318,6 +80318,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sudoku-generator",
+    language: "ar",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "de",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "en",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "es",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "fr",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "he",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "hi",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "id",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "it",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "ja",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "ko",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "ms",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "nl",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "no",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "pl",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "pt",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "ru",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "sv",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "th",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "tr",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "vi",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sudoku-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "sudoku-solver",
     language: "ar",
   },

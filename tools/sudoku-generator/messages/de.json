@@ -1,0 +1,17 @@
+{
+  "clues": "Vorgegebene Ziffern pro Rätsel",
+  "count": "Rätsel pro Seite",
+  "new": "Neue Rätsel",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "include": "Lösungen auf zweiter Seite drucken",
+  "print": "Drucken oder als PDF speichern",
+  "puzzles": "Rätsel",
+  "answers": "Lösungen",
+  "puzzle": "Sudoku {number}",
+  "generated": "Arbeitsblatt {number} ist fertig.",
+  "copy": "Rätsel kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "hint": "Verwende die Ziffern 1–9 genau einmal in jeder Zeile, Spalte und jedem 3×3-Block."
+}

@@ -1,0 +1,17 @@
+{
+  "clues": "Números dados por sudoku",
+  "count": "Sudokus por página",
+  "new": "Novos sudokus",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "include": "Imprimir respostas em uma segunda página",
+  "print": "Imprimir ou salvar PDF",
+  "puzzles": "Sudokus",
+  "answers": "Respostas",
+  "puzzle": "Sudoku {number}",
+  "generated": "Folha {number} pronta.",
+  "copy": "Copiar sudoku",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "hint": "Use os números de 1 a 9 uma vez em cada linha, coluna e bloco 3×3."
+}

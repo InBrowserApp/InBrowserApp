@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de sudoku para imprimir",
+  "description": "Gere sudokus 9×9 com solução única. Imprima 1, 2 ou 4 jogos por página A4 ou Carta dos EUA, com gabarito opcional, ou salve em PDF."
+}

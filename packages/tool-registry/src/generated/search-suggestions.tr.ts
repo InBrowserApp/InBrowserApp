@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Yazdırılabilir Sudoku Oluşturucu",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "Sudoku Çözücü",
     slug: "sudoku-solver",
   },
