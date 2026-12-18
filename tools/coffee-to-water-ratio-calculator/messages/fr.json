@@ -1,0 +1,23 @@
+{
+  "known": "Quelle quantité connaissez-vous ?",
+  "coffee": "Café moulu",
+  "water": "Eau totale",
+  "ratio": "Ratio café-eau",
+  "ratioHint": "Grammes d’eau par gramme de café sec.",
+  "pours": "Versements après la préinfusion",
+  "reset": "Réinitialiser",
+  "coffeeError": "Saisissez de 1 à 1000 g avec une décimale au maximum.",
+  "waterError": "Saisissez de 30 à 10000 g avec une décimale au maximum.",
+  "ratioError": "Saisissez un nombre de 4 à 30 avec deux décimales au maximum.",
+  "plan": "Plan de versement",
+  "hint": "Gardez la tasse, le porte-filtre et le café moulu sur la balance. Faites la tare une seule fois avant la préinfusion.",
+  "stage": "Étape",
+  "bloom": "Préinfusion",
+  "pour": "Versement {n}",
+  "add": "Eau à ajouter",
+  "total": "Lecture de la balance",
+  "note": "Le total comprend la préinfusion. Une partie de l’eau reste dans le café moulu.",
+  "copy": "Copier la recette",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

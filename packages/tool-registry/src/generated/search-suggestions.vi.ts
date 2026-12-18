@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "math",
+    name: "Máy tính tỷ lệ cà phê và nước",
+    slug: "coffee-to-water-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Trình mô phỏng mù màu",
     slug: "color-blindness-simulator",

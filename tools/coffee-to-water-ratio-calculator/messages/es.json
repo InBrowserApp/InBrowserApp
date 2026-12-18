@@ -1,0 +1,23 @@
+{
+  "known": "¿Qué cantidad conoces?",
+  "coffee": "Café molido",
+  "water": "Agua total",
+  "ratio": "Proporción de café y agua",
+  "ratioHint": "Gramos de agua por gramo de café seco.",
+  "pours": "Vertidos después de la preinfusión",
+  "reset": "Restablecer",
+  "coffeeError": "Introduce de 1 a 1000 g con hasta un decimal.",
+  "waterError": "Introduce de 30 a 10000 g con hasta un decimal.",
+  "ratioError": "Introduce un número entre 4 y 30 con hasta dos decimales.",
+  "plan": "Plan de vertido",
+  "hint": "Mantén la taza, el dispositivo y el café molido en la balanza. Ponla a cero una sola vez antes de la preinfusión.",
+  "stage": "Etapa",
+  "bloom": "Preinfusión",
+  "pour": "Vertido {n}",
+  "add": "Agua que añadir",
+  "total": "Lectura de la balanza",
+  "note": "El total incluye la preinfusión. Parte del agua queda en el café molido.",
+  "copy": "Copiar receta",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

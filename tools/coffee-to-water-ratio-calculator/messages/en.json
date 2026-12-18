@@ -1,0 +1,23 @@
+{
+  "known": "What do you know?",
+  "coffee": "Ground coffee",
+  "water": "Total water",
+  "ratio": "Coffee to water ratio",
+  "ratioHint": "Grams of water per gram of dry coffee.",
+  "pours": "Pours after the bloom",
+  "reset": "Reset",
+  "coffeeError": "Enter 1 to 1000 g with up to one decimal place.",
+  "waterError": "Enter 30 to 10000 g with up to one decimal place.",
+  "ratioError": "Enter a number from 4 to 30 with up to two decimal places.",
+  "plan": "Pour-over plan",
+  "hint": "Keep the cup, brewer and grounds on the scale. Zero it just once before the bloom.",
+  "stage": "Stage",
+  "bloom": "Bloom",
+  "pour": "Pour {n}",
+  "add": "Water to add",
+  "total": "Scale reading",
+  "note": "The total includes the bloom. Some water stays in the grounds.",
+  "copy": "Copy recipe",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

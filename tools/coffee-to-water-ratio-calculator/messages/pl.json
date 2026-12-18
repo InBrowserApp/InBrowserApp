@@ -1,0 +1,23 @@
+{
+  "known": "Co wiesz?",
+  "coffee": "Kawa mielona",
+  "water": "Całkowita ilość wody",
+  "ratio": "Proporcja kawy do wody",
+  "ratioHint": "Gramy wody na gram suchej kawy.",
+  "pours": "Zalania po preinfuzji",
+  "reset": "Resetuj",
+  "coffeeError": "Wpisz od 1 do 1000 g z maksymalnie jednym miejscem po przecinku.",
+  "waterError": "Wpisz od 30 do 10000 g z maksymalnie jednym miejscem po przecinku.",
+  "ratioError": "Wpisz liczbę od 4 do 30 z maksymalnie dwoma miejscami po przecinku.",
+  "plan": "Plan parzenia przelewowego",
+  "hint": "Pozostaw filiżankę, dripper i kawę na wadze. Wyzeruj ją tylko raz przed preinfuzją.",
+  "stage": "Etap",
+  "bloom": "Preinfuzja",
+  "pour": "Zalanie {n}",
+  "add": "Woda do dodania",
+  "total": "Wskazanie wagi",
+  "note": "Suma obejmuje preinfuzję. Część wody pozostaje w kawie.",
+  "copy": "Kopiuj przepis",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -165,6 +165,7 @@
     "@tool/click-speed-test": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",
+    "@tool/coffee-to-water-ratio-calculator": "workspace:*",
     "@tool/color-blindness-simulator": "workspace:*",
     "@tool/color-contrast-checker": "workspace:*",
     "@tool/color-contrast-matrix": "workspace:*",

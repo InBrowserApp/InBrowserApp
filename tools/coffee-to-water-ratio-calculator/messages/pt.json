@@ -1,0 +1,23 @@
+{
+  "known": "Qual quantidade você conhece?",
+  "coffee": "Café moído",
+  "water": "Água total",
+  "ratio": "Proporção de café e água",
+  "ratioHint": "Gramas de água por grama de café seco.",
+  "pours": "Despejos após a pré-infusão",
+  "reset": "Redefinir",
+  "coffeeError": "Insira de 1 a 1000 g com até uma casa decimal.",
+  "waterError": "Insira de 30 a 10000 g com até uma casa decimal.",
+  "ratioError": "Insira um número de 4 a 30 com até duas casas decimais.",
+  "plan": "Plano de preparo",
+  "hint": "Mantenha a xícara, o suporte e o café moído na balança. Zere-a apenas uma vez antes da pré-infusão.",
+  "stage": "Etapa",
+  "bloom": "Pré-infusão",
+  "pour": "Despejo {n}",
+  "add": "Água a adicionar",
+  "total": "Leitura da balança",
+  "note": "O total inclui a pré-infusão. Parte da água fica no café moído.",
+  "copy": "Copiar receita",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

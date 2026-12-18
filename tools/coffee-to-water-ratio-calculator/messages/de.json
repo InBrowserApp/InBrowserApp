@@ -1,0 +1,23 @@
+{
+  "known": "Was ist bekannt?",
+  "coffee": "Kaffeemehl",
+  "water": "Gesamtes Wasser",
+  "ratio": "Kaffee-Wasser-Verhältnis",
+  "ratioHint": "Gramm Wasser pro Gramm trockenes Kaffeemehl.",
+  "pours": "Aufgüsse nach dem Blooming",
+  "reset": "Zurücksetzen",
+  "coffeeError": "Gib 1 bis 1000 g mit höchstens einer Nachkommastelle ein.",
+  "waterError": "Gib 30 bis 10000 g mit höchstens einer Nachkommastelle ein.",
+  "ratioError": "Gib eine Zahl von 4 bis 30 mit höchstens zwei Nachkommastellen ein.",
+  "plan": "Handfilter-Plan",
+  "hint": "Lass Tasse, Filterhalter und Kaffeemehl auf der Waage. Tariere nur einmal vor dem Blooming.",
+  "stage": "Schritt",
+  "bloom": "Blooming",
+  "pour": "Aufguss {n}",
+  "add": "Zugabe",
+  "total": "Waage",
+  "note": "Die Gesamtmenge enthält das Blooming. Ein Teil des Wassers bleibt im Kaffeemehl.",
+  "copy": "Rezept kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

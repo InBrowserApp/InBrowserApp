@@ -1,0 +1,23 @@
+{
+  "known": "Wat weet je?",
+  "coffee": "Gemalen koffie",
+  "water": "Totaal water",
+  "ratio": "Koffie-waterverhouding",
+  "ratioHint": "Gram water per gram droge koffie.",
+  "pours": "Schenkingen na de bloom",
+  "reset": "Resetten",
+  "coffeeError": "Voer 1 tot 1000 g in met maximaal één decimaal.",
+  "waterError": "Voer 30 tot 10000 g in met maximaal één decimaal.",
+  "ratioError": "Voer een getal van 4 tot 30 in met maximaal twee decimalen.",
+  "plan": "Opschenkplan",
+  "hint": "Laat kop, filterhouder en koffie op de weegschaal staan. Tarreer slechts eenmaal vóór de bloom.",
+  "stage": "Fase",
+  "bloom": "Bloom",
+  "pour": "Schenking {n}",
+  "add": "Toevoegen",
+  "total": "Weegschaal",
+  "note": "Het totaal omvat de bloom. Een deel van het water blijft in de koffie achter.",
+  "copy": "Recept kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

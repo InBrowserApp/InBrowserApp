@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "math",
+    name: "מחשבון יחס קפה למים",
+    slug: "coffee-to-water-ratio-calculator",
+  },
+  {
     category: "image",
     name: "סימולטור עיוורון צבעים",
     slug: "color-blindness-simulator",

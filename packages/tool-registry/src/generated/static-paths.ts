@@ -14538,6 +14538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "coffee-to-water-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "color-blindness-simulator",
     language: "ar",
   },

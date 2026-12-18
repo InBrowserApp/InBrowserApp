@@ -1,0 +1,23 @@
+{
+  "known": "Apa yang anda tahu?",
+  "coffee": "Kopi kisar",
+  "water": "Jumlah air",
+  "ratio": "Nisbah kopi kepada air",
+  "ratioHint": "Gram air bagi setiap gram kopi kering.",
+  "pours": "Tuangan selepas blooming",
+  "reset": "Set semula",
+  "coffeeError": "Masukkan 1 hingga 1000 g dengan sehingga satu tempat perpuluhan.",
+  "waterError": "Masukkan 30 hingga 10000 g dengan sehingga satu tempat perpuluhan.",
+  "ratioError": "Masukkan nombor dari 4 hingga 30 dengan sehingga dua tempat perpuluhan.",
+  "plan": "Pelan pour-over",
+  "hint": "Biarkan cawan, alat bancuhan dan kopi kisar di atas penimbang. Sifarkan sekali sahaja sebelum blooming.",
+  "stage": "Peringkat",
+  "bloom": "Blooming",
+  "pour": "Tuangan {n}",
+  "add": "Air untuk ditambah",
+  "total": "Bacaan penimbang",
+  "note": "Jumlah termasuk blooming. Sebahagian air kekal dalam hampas kopi.",
+  "copy": "Salin resipi",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
