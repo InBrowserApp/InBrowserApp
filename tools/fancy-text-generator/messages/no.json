@@ -21,5 +21,6 @@
     "sansBold": "Fet uten seriffer",
     "mono": "Fast bredde",
     "wide": "Full bredde"
-  }
+  },
+  "unsupported": "Oppdater nettleseren for å endre stilen på tekst med tegn utenfor ASCII."
 }

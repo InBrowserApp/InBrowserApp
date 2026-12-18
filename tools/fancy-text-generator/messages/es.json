@@ -21,5 +21,6 @@
     "sansBold": "Palo seco en negrita",
     "mono": "Monoespaciada",
     "wide": "Ancho completo"
-  }
+  },
+  "unsupported": "Actualiza el navegador para aplicar estilos a textos con caracteres que no sean ASCII."
 }

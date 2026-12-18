@@ -21,5 +21,6 @@
     "sansBold": "Không chân đậm",
     "mono": "Đơn cách",
     "wide": "Toàn chiều rộng"
-  }
+  },
+  "unsupported": "Hãy cập nhật trình duyệt để tạo kiểu cho văn bản chứa ký tự ngoài bảng mã ASCII."
 }

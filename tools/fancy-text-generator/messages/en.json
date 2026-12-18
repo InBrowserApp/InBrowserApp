@@ -21,5 +21,6 @@
     "sansBold": "Bold sans serif",
     "mono": "Monospace",
     "wide": "Fullwidth"
-  }
+  },
+  "unsupported": "Update your browser to style text containing non-ASCII characters."
 }

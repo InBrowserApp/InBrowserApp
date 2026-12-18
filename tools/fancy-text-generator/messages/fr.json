@@ -21,5 +21,6 @@
     "sansBold": "Sans empattement gras",
     "mono": "Chasse fixe",
     "wide": "Pleine chasse"
-  }
+  },
+  "unsupported": "Mettez à jour votre navigateur pour styliser un texte contenant des caractères hors ASCII."
 }

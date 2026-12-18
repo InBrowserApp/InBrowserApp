@@ -12,17 +12,15 @@ const example = "Mia 24"
 
 export default function FancyTextGenerator({
   messages: m,
-  lang,
 }: {
   messages: Messages
-  lang: string
 }) {
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [text, setText] = useState(example)
   const input = useRef<HTMLTextAreaElement>(null)
   const id = useId()
-  const results = preview(text, lang)
+  const results = preview(text)
   return (
     <div className="grid min-w-0 gap-5 [overflow-wrap:anywhere]">
       <div className="grid min-w-0 gap-2">
@@ -58,18 +56,15 @@ export default function FancyTextGenerator({
         />
         <div id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
+          <p
+            role="status"
+            className={results === "long" ? "text-destructive" : undefined}
+          >
+            {typeof results === "string" && m[results]}
+          </p>
         </div>
       </div>
-      {typeof results === "string" ? (
-        <p
-          role="status"
-          className={
-            results === "long" ? "text-destructive" : "text-muted-foreground"
-          }
-        >
-          {m[results]}
-        </p>
-      ) : (
+      {typeof results !== "string" && (
         <div className="grid min-w-0 gap-3 md:grid-cols-2">
           {results.map(({ id: style, value }) => (
             <section

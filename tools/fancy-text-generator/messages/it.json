@@ -21,5 +21,6 @@
     "sansBold": "Senza grazie grassetto",
     "mono": "Spaziatura fissa",
     "wide": "Larghezza intera"
-  }
+  },
+  "unsupported": "Aggiorna il browser per applicare stili a testi con caratteri non ASCII."
 }

@@ -21,5 +21,6 @@
     "sansBold": "Fet sans-serif",
     "mono": "Fast bredd",
     "wide": "Full bredd"
-  }
+  },
+  "unsupported": "Uppdatera webbläsaren för att ändra stil på text med tecken utanför ASCII."
 }

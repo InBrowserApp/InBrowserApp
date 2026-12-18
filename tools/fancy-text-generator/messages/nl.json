@@ -21,5 +21,6 @@
     "sansBold": "Vet schreefloos",
     "mono": "Vaste breedte",
     "wide": "Volledige breedte"
-  }
+  },
+  "unsupported": "Werk je browser bij om tekst met niet-ASCII-tekens op te maken."
 }

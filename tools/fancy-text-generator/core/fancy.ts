@@ -53,11 +53,19 @@ function substitute(cluster: string, style: Style) {
   return exceptions[point] ?? String.fromCodePoint(point)
 }
 
-export function preview(text: string, lang: string) {
+const segmenter =
+  typeof Intl.Segmenter === "function"
+    ? new Intl.Segmenter(undefined, { granularity: "grapheme" })
+    : null
+
+export function preview(text: string) {
   if (text.length > 560 || Array.from(text).length > 280) return "long"
   if (!text.trim()) return "empty"
-  const segments = new Intl.Segmenter(lang, { granularity: "grapheme" })
-  const clusters = Array.from(segments.segment(text), (s) => s.segment)
+  // Only ASCII is safe to transform without grapheme segmentation.
+  if (!segmenter && /[^\p{ASCII}]/u.test(text)) return "unsupported"
+  const clusters = segmenter
+    ? Array.from(segmenter.segment(text), (s) => s.segment)
+    : Array.from(text)
   const results = styles
     .map((style) => ({
       id: style.id,

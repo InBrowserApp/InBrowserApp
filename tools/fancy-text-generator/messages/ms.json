@@ -21,5 +21,6 @@
     "sansBold": "Sans serif tebal",
     "mono": "Monospace",
     "wide": "Lebar penuh"
-  }
+  },
+  "unsupported": "Kemas kini pelayar untuk menggayakan teks yang mengandungi aksara bukan ASCII."
 }

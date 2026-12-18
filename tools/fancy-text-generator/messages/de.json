@@ -21,5 +21,6 @@
     "sansBold": "Fett serifenlos",
     "mono": "Nichtproportional",
     "wide": "Volle Breite"
-  }
+  },
+  "unsupported": "Aktualisiere deinen Browser, um Text mit Zeichen außerhalb von ASCII zu gestalten."
 }

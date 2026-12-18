@@ -21,5 +21,6 @@
     "sansBold": "Pogrubienie bezszeryfowe",
     "mono": "Stała szerokość",
     "wide": "Pełna szerokość"
-  }
+  },
+  "unsupported": "Zaktualizuj przeglądarkę, aby nadać styl tekstowi ze znakami spoza zestawu ASCII."
 }

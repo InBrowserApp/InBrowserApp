@@ -21,5 +21,6 @@
     "sansBold": "無襯線粗體",
     "mono": "等寬",
     "wide": "全形"
-  }
+  },
+  "unsupported": "文字含有非 ASCII 字元，請更新瀏覽器後再轉換。"
 }
