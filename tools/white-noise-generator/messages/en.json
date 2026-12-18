@@ -1,0 +1,20 @@
+{
+  "sound": "Choose a sound",
+  "white": "White noise",
+  "pink": "Pink noise",
+  "brown": "Brown noise",
+  "whiteHint": "Bright, steady hiss",
+  "pinkHint": "Softer, like steady rain",
+  "brownHint": "Deep, low rumble",
+  "volume": "Volume",
+  "timer": "Sleep timer",
+  "off": "No timer",
+  "start": "Play noise",
+  "stop": "Stop",
+  "starting": "Starting audio…",
+  "playing": "Playing",
+  "remaining": "Time left",
+  "finished": "Timer finished",
+  "quiet": "Start with your device volume low, especially with headphones.",
+  "error": "Couldn’t play audio. Check browser sound permissions and try again."
+}

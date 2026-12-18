@@ -1,0 +1,20 @@
+{
+  "sound": "Scegli un suono",
+  "white": "Rumore bianco",
+  "pink": "Rumore rosa",
+  "brown": "Rumore marrone",
+  "whiteHint": "Fruscio chiaro e costante",
+  "pinkHint": "Più morbido, come pioggia costante",
+  "brownHint": "Rombo basso e profondo",
+  "volume": "Volume",
+  "timer": "Timer di spegnimento",
+  "off": "Nessun timer",
+  "start": "Riproduci rumore",
+  "stop": "Ferma",
+  "starting": "Avvio audio…",
+  "playing": "In riproduzione",
+  "remaining": "Tempo rimanente",
+  "finished": "Timer terminato",
+  "quiet": "Inizia con il volume del dispositivo basso, soprattutto con le cuffie.",
+  "error": "Impossibile riprodurre l’audio. Controlla le autorizzazioni audio del browser e riprova."
+}

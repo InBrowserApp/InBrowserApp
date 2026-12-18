@@ -4968,6 +4968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whirlpool-hash-text-or-file",
   },
   {
+    category: "audio",
+    name: "Generator białego szumu",
+    slug: "white-noise-generator",
+  },
+  {
     category: "science",
     name: "Kalkulator temperatury odczuwalnej przez wiatr",
     slug: "wind-chill-calculator",

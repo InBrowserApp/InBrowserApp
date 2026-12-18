@@ -1,0 +1,20 @@
+{
+  "sound": "Chọn âm thanh",
+  "white": "Tiếng ồn trắng",
+  "pink": "Tiếng ồn hồng",
+  "brown": "Tiếng ồn nâu",
+  "whiteHint": "Tiếng xì đều và sáng",
+  "pinkHint": "Dịu như tiếng mưa đều",
+  "brownHint": "Âm trầm sâu",
+  "volume": "Âm lượng",
+  "timer": "Hẹn giờ ngủ",
+  "off": "Không hẹn giờ",
+  "start": "Phát tiếng ồn",
+  "stop": "Dừng",
+  "starting": "Đang khởi động âm thanh…",
+  "playing": "Đang phát",
+  "remaining": "Thời gian còn lại",
+  "finished": "Đã hết giờ",
+  "quiet": "Hãy bắt đầu với âm lượng thiết bị thấp, đặc biệt khi dùng tai nghe.",
+  "error": "Không thể phát âm thanh. Hãy kiểm tra quyền âm thanh của trình duyệt và thử lại."
+}

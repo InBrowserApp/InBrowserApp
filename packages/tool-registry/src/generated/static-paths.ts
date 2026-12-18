@@ -91358,6 +91358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "white-noise-generator",
+    language: "ar",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "de",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "en",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "es",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "fr",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "he",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "hi",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "id",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "it",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "ja",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "ko",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "ms",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "nl",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "no",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "pl",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "pt",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "ru",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "sv",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "th",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "tr",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "vi",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "white-noise-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "wind-chill-calculator",
     language: "ar",
   },

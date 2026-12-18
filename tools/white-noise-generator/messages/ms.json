@@ -1,0 +1,20 @@
+{
+  "sound": "Pilih bunyi",
+  "white": "Hingar putih",
+  "pink": "Hingar merah jambu",
+  "brown": "Hingar Brown",
+  "whiteHint": "Desisan terang dan sekata",
+  "pinkHint": "Lebih lembut, seperti hujan berterusan",
+  "brownHint": "Gegaran dalam dan rendah",
+  "volume": "Kelantangan",
+  "timer": "Pemasa tidur",
+  "off": "Tiada pemasa",
+  "start": "Mainkan bunyi",
+  "stop": "Henti",
+  "starting": "Memulakan audio…",
+  "playing": "Sedang dimainkan",
+  "remaining": "Masa berbaki",
+  "finished": "Pemasa tamat",
+  "quiet": "Mulakan dengan kelantangan peranti yang rendah, terutama apabila menggunakan fon kepala.",
+  "error": "Audio tidak dapat dimainkan. Semak kebenaran bunyi pelayar dan cuba lagi."
+}

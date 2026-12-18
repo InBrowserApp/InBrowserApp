@@ -1,0 +1,20 @@
+{
+  "sound": "Escolha um som",
+  "white": "Ruído branco",
+  "pink": "Ruído rosa",
+  "brown": "Ruído marrom",
+  "whiteHint": "Chiado claro e constante",
+  "pinkHint": "Mais suave, como chuva constante",
+  "brownHint": "Ronco grave e profundo",
+  "volume": "Volume",
+  "timer": "Temporizador para dormir",
+  "off": "Sem temporizador",
+  "start": "Reproduzir ruído",
+  "stop": "Parar",
+  "starting": "Iniciando áudio…",
+  "playing": "Reproduzindo",
+  "remaining": "Tempo restante",
+  "finished": "Temporizador encerrado",
+  "quiet": "Comece com o volume do dispositivo baixo, especialmente ao usar fones de ouvido.",
+  "error": "Não foi possível reproduzir o áudio. Verifique as permissões de som do navegador e tente novamente."
+}

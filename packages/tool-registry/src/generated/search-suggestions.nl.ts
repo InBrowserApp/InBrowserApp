@@ -4968,6 +4968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whirlpool-hash-text-or-file",
   },
   {
+    category: "audio",
+    name: "Witte ruis generator",
+    slug: "white-noise-generator",
+  },
+  {
     category: "science",
     name: "Gevoelstemperatuur door wind berekenen",
     slug: "wind-chill-calculator",

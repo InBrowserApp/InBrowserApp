@@ -1,0 +1,20 @@
+{
+  "sound": "選擇聲音",
+  "white": "白噪音",
+  "pink": "粉紅噪音",
+  "brown": "棕噪音",
+  "whiteHint": "明亮而穩定的嘶聲",
+  "pinkHint": "柔和，如持續的雨聲",
+  "brownHint": "深沉的低頻聲",
+  "volume": "音量",
+  "timer": "睡眠計時器",
+  "off": "不計時",
+  "start": "播放噪音",
+  "stop": "停止",
+  "starting": "正在啟動音訊…",
+  "playing": "播放中",
+  "remaining": "剩餘時間",
+  "finished": "計時結束",
+  "quiet": "請先降低裝置音量，使用耳機時尤其重要。",
+  "error": "無法播放音訊。請檢查瀏覽器聲音權限後再試。"
+}
