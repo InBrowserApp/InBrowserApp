@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Nabız Bölgesi Hesaplayıcı",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Onaltılık Düzenleyici",
     slug: "hex-editor",

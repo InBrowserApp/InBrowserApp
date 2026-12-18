@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Calculateur de zones de fréquence cardiaque",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Éditeur hexadécimal",
     slug: "hex-editor",

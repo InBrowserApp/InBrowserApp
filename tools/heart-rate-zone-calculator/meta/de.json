@@ -1,0 +1,4 @@
+{
+  "name": "Herzfrequenzzonen-Rechner",
+  "description": "Berechne fünf Herzfrequenzzonen in bpm anhand der maximalen Herzfrequenz oder der Herzfrequenzreserve nach Karvonen. Schätze das Maximum anhand des Alters oder gib einen bekannten Wert ein."
+}

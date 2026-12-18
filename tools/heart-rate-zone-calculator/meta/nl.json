@@ -1,0 +1,4 @@
+{
+  "name": "Hartslagzones berekenen",
+  "description": "Bereken vijf hartslagzones in bpm op basis van je maximale hartslag of de hartslagreserve volgens Karvonen. Schat je maximum op basis van leeftijd of voer een bekende waarde in."
+}

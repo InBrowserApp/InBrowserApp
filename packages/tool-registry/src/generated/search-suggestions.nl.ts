@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Hartslagzones berekenen",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Hex-editor",
     slug: "hex-editor",

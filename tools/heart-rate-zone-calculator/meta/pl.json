@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator stref tętna",
+  "description": "Oblicz pięć stref tętna w bpm na podstawie tętna maksymalnego lub rezerwy tętna metodą Karvonena. Oszacuj maksimum według wieku albo wpisz znaną wartość."
+}

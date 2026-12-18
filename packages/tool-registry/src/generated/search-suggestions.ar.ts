@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة مناطق معدل ضربات القلب",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "محرّر سداسي عشري",
     slug: "hex-editor",

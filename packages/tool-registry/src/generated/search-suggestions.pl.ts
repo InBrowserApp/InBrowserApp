@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator stref tętna",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Edytor szesnastkowy",
     slug: "hex-editor",

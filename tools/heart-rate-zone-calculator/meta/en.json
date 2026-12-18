@@ -1,0 +1,4 @@
+{
+  "name": "Heart Rate Zone Calculator",
+  "description": "Calculate five heart rate zones in bpm using maximum heart rate or the Karvonen heart rate reserve method. Estimate your maximum by age or enter a known value."
+}

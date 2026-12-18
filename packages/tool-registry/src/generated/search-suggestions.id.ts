@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Zona Detak Jantung",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Editor Heksadesimal",
     slug: "hex-editor",

@@ -34502,6 +34502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "heart-rate-zone-calculator",
+    language: "ar",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "de",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "en",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "es",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "fr",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "he",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "hi",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "id",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "it",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "ja",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "ko",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "ms",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "nl",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "no",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "pl",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "pt",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "ru",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "sv",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "th",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "tr",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "vi",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "hex-editor",
     language: "ar",
   },

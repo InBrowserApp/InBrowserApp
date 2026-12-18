@@ -464,6 +464,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
   "hdf5-viewer": () => import("@tool/hdf5-viewer/page"),
   "hdr-image-viewer": () => import("@tool/hdr-image-viewer/page"),
+  "heart-rate-zone-calculator": () =>
+    import("@tool/heart-rate-zone-calculator/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),
   "highwayhash-hash-text-or-file": () =>

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính vùng nhịp tim",
+  "description": "Tính năm vùng nhịp tim theo bpm bằng nhịp tim tối đa hoặc phương pháp nhịp tim dự trữ Karvonen. Ước tính nhịp tim tối đa theo tuổi hoặc nhập giá trị đã biết."
+}

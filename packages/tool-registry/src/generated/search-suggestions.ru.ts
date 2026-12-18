@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Калькулятор пульсовых зон",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Hex-редактор",
     slug: "hex-editor",

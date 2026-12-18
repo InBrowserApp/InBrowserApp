@@ -1,0 +1,4 @@
+{
+  "name": "Pulssonekalkulator",
+  "description": "Beregn fem pulssoner i bpm med makspuls eller pulsreserve etter Karvonen-metoden. Estimer makspulsen ut fra alder eller oppgi en kjent verdi."
+}
