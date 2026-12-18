@@ -74,38 +74,39 @@ export default function AudioReverser({ messages: m }: { messages: Messages }) {
             ? m.processing
             : null}
       </span>
-      {selection &&
-        (selection.result instanceof Blob ? (
-          <Comparison
-            file={selection.file}
-            output={selection.result}
-            messages={m}
+      {selection?.result instanceof Blob ? (
+        <Comparison
+          file={selection.file}
+          output={selection.result}
+          messages={m}
+        />
+      ) : selection?.result === "processing" ? (
+        <div className="flex flex-wrap items-center justify-center gap-3 text-sm">
+          <LoaderCircle
+            className="size-4 motion-safe:animate-spin"
+            aria-hidden="true"
           />
-        ) : selection.result === "processing" ? (
-          <div className="flex flex-wrap items-center justify-center gap-3 text-sm">
-            <LoaderCircle
-              className="size-4 motion-safe:animate-spin"
-              aria-hidden="true"
-            />
-            {m.processing}
-            <Button
-              type="button"
-              variant="outline"
-              className="min-h-11"
-              onClick={() => {
-                active.current?.abort()
-                setSelection(undefined)
-              }}
-            >
-              {m.cancel}
-            </Button>
-          </div>
-        ) : (
+          {m.processing}
+          <Button
+            type="button"
+            variant="outline"
+            className="min-h-11"
+            onClick={() => {
+              active.current?.abort()
+              setSelection(undefined)
+            }}
+          >
+            {m.cancel}
+          </Button>
+        </div>
+      ) : (
+        selection && (
           <Alert variant="destructive">
             <TriangleAlert aria-hidden="true" />
             <AlertDescription>{m[selection.result]}</AlertDescription>
           </Alert>
-        ))}
+        )
+      )}
     </div>
   )
 }
@@ -128,12 +129,16 @@ function Comparison({
     <ToolPanelCard>
       <ToolPanelCardContent className="gap-4">
         <div className="grid gap-4 md:grid-cols-2">
-          {(["original", "reversed"] as const).map((key) => {
-            const first = key === "original"
+          {(
+            [
+              ["original", original, source, target],
+              ["reversed", reversed, target, source],
+            ] as const
+          ).map(([key, url, player, other]) => {
             return (
               <div className="grid min-w-0 content-start gap-2" key={key}>
                 <h2 className="text-sm font-semibold">{m[key]}</h2>
-                {first && failed ? (
+                {key === "original" && failed ? (
                   <p className="text-sm text-muted-foreground">{m.noPreview}</p>
                 ) : (
                   /* oxlint-disable-next-line jsx-a11y/media-has-caption -- Plays a local recording supplied by the user. */
@@ -142,10 +147,10 @@ function Comparison({
                     controls
                     preload="metadata"
                     aria-label={m[key]}
-                    ref={first ? source : target}
-                    src={(first ? original : reversed) ?? undefined}
-                    onPlay={() => (first ? target : source).current?.pause()}
-                    onError={() => first && setFailed(true)}
+                    ref={player}
+                    src={url ?? undefined}
+                    onPlay={() => other.current?.pause()}
+                    onError={() => key === "original" && setFailed(true)}
                   />
                 )}
               </div>
