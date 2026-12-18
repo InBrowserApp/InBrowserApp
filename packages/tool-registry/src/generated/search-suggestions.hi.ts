@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "सूर्योदय और सूर्यास्त कैलकुलेटर",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "SUP से SRT कन्वर्टर",
     slug: "sup-to-srt-converter",

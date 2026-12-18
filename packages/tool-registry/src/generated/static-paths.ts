@@ -79030,6 +79030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sunrise-sunset-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "de",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "en",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "es",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "he",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "id",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "it",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "no",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "th",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sunrise-sunset-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sup-to-srt-converter",
     language: "ar",
   },

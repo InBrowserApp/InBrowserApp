@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "حاسبة الشروق والغروب",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "تحويل SUP وPGS إلى SRT",
     slug: "sup-to-srt-converter",

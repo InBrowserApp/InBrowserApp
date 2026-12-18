@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "Gün Doğumu ve Gün Batımı Hesaplayıcı",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "SUP'tan SRT'ye Altyazı Dönüştürücü",
     slug: "sup-to-srt-converter",

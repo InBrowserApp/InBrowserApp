@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "Công cụ tính giờ mặt trời mọc và lặn",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "Chuyển SUP sang SRT",
     slug: "sup-to-srt-converter",

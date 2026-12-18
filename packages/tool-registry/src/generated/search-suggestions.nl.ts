@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "Zonsopkomst en zonsondergang berekenen",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "SUP naar SRT converteren",
     slug: "sup-to-srt-converter",

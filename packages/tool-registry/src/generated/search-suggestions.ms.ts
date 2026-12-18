@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "Kalkulator Matahari Terbit dan Terbenam",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "Penukar Sari Kata SUP ke SRT",
     slug: "sup-to-srt-converter",
