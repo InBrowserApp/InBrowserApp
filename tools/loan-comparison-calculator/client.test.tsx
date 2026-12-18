@@ -93,3 +93,14 @@ test("clears stale results and handles equal offers", () => {
   expect(document.activeElement).toBe(input)
   screen.getByText(m.empty)
 })
+
+test("removes pasted direction controls while preserving Arabic numerals", () => {
+  render(<Generator lang="ar" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  const amount = screen.getByLabelText(m.amount)
+  fireEvent.change(amount, { target: { value: "\u202e12345" } })
+  expect(amount).toHaveProperty("value", "12345")
+  fireEvent.change(amount, { target: { value: "\u2066١٢٣٤٥\u2069" } })
+  expect(amount).toHaveProperty("value", "١٢٣٤٥")
+  screen.getByRole("table")
+})

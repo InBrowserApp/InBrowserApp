@@ -6,7 +6,7 @@ Use a taxa de juros indicada no contrato. Uma taxa anual que inclui o custo tota
 
 ## Um empréstimo sem juros pode custar mais?
 
-Suponha que os dois credores ofereçam 10.000 por 12 meses. O empréstimo A cobra 0% de juros e uma taxa de 200. O empréstimo B cobra 3% de juros sem taxa.
+Suponha que os dois credores ofereçam 10000 por 12 meses. O empréstimo A cobra 0% de juros e uma taxa de 200. O empréstimo B cobra 3% de juros sem taxa.
 
 - O empréstimo A começa em 833,33 por mês. Incluindo a taxa, você paga 10.200,00 no total.
 - O empréstimo B começa em 846,94 por mês. Seus juros totais são 163,25, então você paga 10.163,25 no total.

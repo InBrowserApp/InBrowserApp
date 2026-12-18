@@ -6,7 +6,7 @@ Gebruik de rente uit de leningsovereenkomst. Het jaarlijks kostenpercentage (JKP
 
 ## Kan een renteloze lening meer kosten?
 
-Stel dat beide aanbieders 10.000 lenen voor 12 maanden. Lening A rekent 0% rente en 200 aan kosten. Lening B rekent 3% rente zonder kosten.
+Stel dat beide aanbieders 10000 lenen voor 12 maanden. Lening A rekent 0% rente en 200 aan kosten. Lening B rekent 3% rente zonder kosten.
 
 - Lening A begint met 833,33 per maand. Inclusief kosten betaal je in totaal 10.200,00.
 - Lening B begint met 846,94 per maand. De totale rente is 163,25, dus betaal je in totaal 10.163,25.

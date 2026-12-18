@@ -6,7 +6,7 @@ Usa il tasso di interesse indicato nel contratto. Il tasso annuo effettivo globa
 
 ## Un prestito senza interessi può costare di più?
 
-Supponiamo che entrambi gli istituti offrano 10.000 per 12 mesi. Il prestito A applica lo 0% di interesse e una spesa di 200. Il prestito B applica il 3% senza spese.
+Supponiamo che entrambi gli istituti offrano 10000 per 12 mesi. Il prestito A applica lo 0% di interesse e una spesa di 200. Il prestito B applica il 3% senza spese.
 
 - Il prestito A parte da 833,33 al mese. Incluse le spese, paghi 10.200,00 in totale.
 - Il prestito B parte da 846,94 al mese. Gli interessi totali sono 163,25, quindi paghi 10.163,25 in totale.

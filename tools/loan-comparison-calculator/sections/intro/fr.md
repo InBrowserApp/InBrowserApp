@@ -6,7 +6,7 @@ Utilisez le taux d’intérêt indiqué dans le contrat. Le taux annuel effectif
 
 ## Un prêt sans intérêt peut-il coûter plus cher ?
 
-Supposons que les deux prêteurs proposent 10 000 sur 12 mois. Le prêt A applique 0 % d’intérêt et des frais de 200. Le prêt B applique 3 % d’intérêt sans frais.
+Supposons que les deux prêteurs proposent 10000 sur 12 mois. Le prêt A applique 0 % d’intérêt et des frais de 200. Le prêt B applique 3 % d’intérêt sans frais.
 
 - Le prêt A commence à 833,33 par mois. Avec les frais, vous payez 10 200,00 au total.
 - Le prêt B commence à 846,94 par mois. Ses intérêts totaux sont de 163,25, soit 10 163,25 payés au total.

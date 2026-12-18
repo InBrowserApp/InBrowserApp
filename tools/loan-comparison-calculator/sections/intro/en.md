@@ -6,7 +6,7 @@ Use the interest rate stated in the loan agreement. An annual percentage rate (A
 
 ## Can a zero-interest loan cost more?
 
-Suppose both lenders offer 10,000 for 12 months. Loan A charges 0% interest and a fee of 200. Loan B charges 3% interest with no fee.
+Suppose both lenders offer 10000 for 12 months. Loan A charges 0% interest and a fee of 200. Loan B charges 3% interest with no fee.
 
 - Loan A starts at 833.33 per month. Including the fee, you pay 10,200.00 in total.
 - Loan B starts at 846.94 per month. Its total interest is 163.25, so you pay 10,163.25 in total.

@@ -6,7 +6,7 @@ Dùng lãi suất ghi trong hợp đồng vay. Tỷ lệ phần trăm hàng năm
 
 ## Khoản vay không lãi có thể tốn kém hơn không?
 
-Giả sử cả hai bên đều cho vay 10.000 trong 12 tháng. Khoản vay A có lãi suất 0% và phí 200. Khoản vay B có lãi suất 3% và không có phí.
+Giả sử cả hai bên đều cho vay 10000 trong 12 tháng. Khoản vay A có lãi suất 0% và phí 200. Khoản vay B có lãi suất 3% và không có phí.
 
 - Khoản vay A có khoản trả tháng đầu là 833,33. Gồm cả phí, tổng số tiền trả là 10.200,00.
 - Khoản vay B có khoản trả tháng đầu là 846,94. Tổng tiền lãi là 163,25, nên tổng số tiền trả là 10.163,25.

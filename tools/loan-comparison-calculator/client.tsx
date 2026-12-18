@@ -48,14 +48,15 @@ export default function LoanComparisonCalculator({
   const [input, setInput] = useState(blank)
   const empty = Object.values(input).every((v) => !v.trim())
   const { errors, result } = calculate(input, lang)
-  function difference(k: (typeof highlights)[number]) {
-    const diff = result![k]
-    return diff
+  const comparisons = highlights.map((key) => {
+    const diff = result?.[key]
+    const text = diff
       ? m.lower
           .replace("{loan}", m[diff.loan])
           .replace("{value}", "\u2066" + diff.value + "\u2069")
       : m.equal
-  }
+    return { key, text }
+  })
   const copy = result
     ? [
         m.amount + " — " + input.amount,
@@ -67,7 +68,7 @@ export default function LoanComparisonCalculator({
             ...rows.map((k) => m[k] + " — " + result[loan][k]),
           ].join("\n")
         ),
-        ...highlights.map((k) => m[k] + " — " + difference(k)),
+        ...comparisons.map(({ key, text }) => m[key] + " — " + text),
       ].join("\n\n")
     : ""
   function field(key: Field, label: string) {
@@ -88,7 +89,12 @@ export default function LoanComparisonCalculator({
           aria-describedby={error ? id + key + "error" : undefined}
           placeholder={key.endsWith("fee") ? "0" : undefined}
           value={input[key]}
-          onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+          onChange={(e) =>
+            setInput({
+              ...input,
+              [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+            })
+          }
         />
         {error && (
           <p
@@ -158,11 +164,11 @@ export default function LoanComparisonCalculator({
           {result ? (
             <>
               <dl className="grid min-w-0 gap-3 rounded-lg bg-muted p-4">
-                {highlights.map((k) => (
+                {comparisons.map(({ key: k, text }) => (
                   <div key={k}>
                     <dt className="text-sm text-muted-foreground">{m[k]}</dt>
                     <dd className="text-lg font-semibold tabular-nums">
-                      {difference(k)}
+                      {text}
                     </dd>
                   </div>
                 ))}
@@ -213,9 +219,7 @@ export default function LoanComparisonCalculator({
               </div>
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">
-              {Object.keys(errors).length ? "—" : m.empty}
-            </p>
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
       </section>

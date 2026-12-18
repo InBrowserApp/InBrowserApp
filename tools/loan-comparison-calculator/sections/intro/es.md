@@ -6,7 +6,7 @@ Usa el tipo de interés indicado en el contrato. La tasa anual equivalente (TAE)
 
 ## ¿Puede costar más un préstamo sin intereses?
 
-Supongamos que ambas entidades ofrecen 10.000 a 12 meses. El préstamo A cobra un 0 % de interés y una comisión de 200. El préstamo B cobra un 3 % de interés sin comisión.
+Supongamos que ambas entidades ofrecen 10000 a 12 meses. El préstamo A cobra un 0 % de interés y una comisión de 200. El préstamo B cobra un 3 % de interés sin comisión.
 
 - El préstamo A comienza con 833,33 al mes. Con la comisión, pagas 10.200,00 en total.
 - El préstamo B comienza con 846,94 al mes. Sus intereses totales son 163,25, por lo que pagas 10.163,25 en total.

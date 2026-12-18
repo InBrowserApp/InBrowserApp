@@ -22,10 +22,9 @@ type Issue = "invalid" | "rateError" | "amountError" | "feeError" | "termError"
 
 export function calculate(input: InputValues, lang: string) {
   const errors: Partial<Record<Field, Issue>> = {}
-  function read(field: Term | "amount", loan?: Loan) {
-    const key = loan ? (`${loan}_${field}` as Field) : "amount"
+  function read(key: Field) {
     const raw = input[key].trim().replaceAll("−", "-")
-    if (!raw) return field === "fee" ? 0 : undefined
+    if (!raw) return key.endsWith("fee") ? 0 : undefined
     const parsed =
       raw.length > 32 || /[eE]/.test(raw)
         ? null
@@ -35,26 +34,26 @@ export function calculate(input: InputValues, lang: string) {
       return
     }
     const n = new Decimal(parsed.value)
-    if (field === "months") {
+    if (key.endsWith("months")) {
       if (!n.isInteger() || n.lt(1) || n.gt(600)) errors[key] = "termError"
-    } else if (field === "rate") {
+    } else if (key.endsWith("rate")) {
       if (n.lt(0) || n.gt(100) || n.dp() > 4) errors[key] = "rateError"
     } else if (
       n.lt(0) ||
       n.gt(MAX_AMOUNT) ||
       n.dp() > 2 ||
-      (field === "amount" && n.isZero())
+      (key === "amount" && n.isZero())
     ) {
-      errors[key] = field === "amount" ? "amountError" : "feeError"
+      errors[key] = key === "amount" ? "amountError" : "feeError"
     }
     if (errors[key]) return
     return n.toNumber() || 0
   }
   const amount = read("amount")
   const [first, second] = loans.map((id) => {
-    const annualRate = read("rate", id),
-      months = read("months", id),
-      fee = read("fee", id)
+    const annualRate = read(`${id}_rate`),
+      months = read(`${id}_months`),
+      fee = read(`${id}_fee`)
     if (!amount || annualRate === undefined || !months || fee === undefined)
       return
     return { amount, annualRate, months, fee, method: "fixedPayment" as const }

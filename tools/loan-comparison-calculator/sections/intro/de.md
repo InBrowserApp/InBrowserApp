@@ -6,7 +6,7 @@ Verwende den im Kreditvertrag angegebenen Zinssatz. Der effektive Jahreszins kan
 
 ## Kann ein zinsloser Kredit mehr kosten?
 
-Angenommen, beide Anbieter verleihen 10.000 für 12 Monate. Kredit A verlangt 0 % Zinsen und eine Gebühr von 200. Kredit B verlangt 3 % Zinsen ohne Gebühr.
+Angenommen, beide Anbieter verleihen 10000 für 12 Monate. Kredit A verlangt 0 % Zinsen und eine Gebühr von 200. Kredit B verlangt 3 % Zinsen ohne Gebühr.
 
 - Kredit A beginnt mit 833,33 monatlich. Einschließlich Gebühr zahlst du insgesamt 10.200,00.
 - Kredit B beginnt mit 846,94 monatlich. Die Zinsen betragen insgesamt 163,25, sodass du insgesamt 10.163,25 zahlst.

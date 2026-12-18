@@ -6,7 +6,7 @@ Gunakan suku bunga dalam perjanjian pinjaman. Tingkat persentase tahunan (APR) m
 
 ## Bisakah pinjaman tanpa bunga lebih mahal?
 
-Misalkan kedua pemberi pinjaman menawarkan 10.000 selama 12 bulan. Pinjaman A mengenakan bunga 0% dan biaya 200. Pinjaman B mengenakan bunga 3% tanpa biaya.
+Misalkan kedua pemberi pinjaman menawarkan 10000 selama 12 bulan. Pinjaman A mengenakan bunga 0% dan biaya 200. Pinjaman B mengenakan bunga 3% tanpa biaya.
 
 - Pinjaman A dimulai dengan 833,33 per bulan. Termasuk biaya, total yang dibayar 10.200,00.
 - Pinjaman B dimulai dengan 846,94 per bulan. Total bunganya 163,25, sehingga total yang dibayar 10.163,25.

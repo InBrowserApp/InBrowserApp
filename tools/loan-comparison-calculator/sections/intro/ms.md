@@ -6,7 +6,7 @@ Gunakan kadar faedah dalam perjanjian pinjaman. Kadar peratusan tahunan (APR) mu
 
 ## Bolehkah pinjaman tanpa faedah lebih mahal?
 
-Katakan kedua-dua pemberi pinjaman menawarkan 10,000 untuk 12 bulan. Pinjaman A mengenakan faedah 0% dan yuran 200. Pinjaman B mengenakan faedah 3% tanpa yuran.
+Katakan kedua-dua pemberi pinjaman menawarkan 10000 untuk 12 bulan. Pinjaman A mengenakan faedah 0% dan yuran 200. Pinjaman B mengenakan faedah 3% tanpa yuran.
 
 - Pinjaman A bermula pada 833.33 sebulan. Termasuk yuran, jumlah yang dibayar ialah 10,200.00.
 - Pinjaman B bermula pada 846.94 sebulan. Jumlah faedahnya ialah 163.25, jadi jumlah yang dibayar ialah 10,163.25.

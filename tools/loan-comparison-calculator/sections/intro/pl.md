@@ -6,7 +6,7 @@ Użyj oprocentowania podanego w umowie. Rzeczywista roczna stopa oprocentowania 
 
 ## Czy pożyczka bez odsetek może kosztować więcej?
 
-Załóżmy, że obaj pożyczkodawcy oferują 10 000 na 12 miesięcy. Pożyczka A ma oprocentowanie 0% i opłatę 200. Pożyczka B ma oprocentowanie 3% i nie ma opłaty.
+Załóżmy, że obaj pożyczkodawcy oferują 10000 na 12 miesięcy. Pożyczka A ma oprocentowanie 0% i opłatę 200. Pożyczka B ma oprocentowanie 3% i nie ma opłaty.
 
 - Pierwsza rata pożyczki A wynosi 833,33 miesięcznie. Z opłatą zapłacisz łącznie 10 200,00.
 - Pierwsza rata pożyczki B wynosi 846,94 miesięcznie. Łączne odsetki to 163,25, więc zapłacisz łącznie 10 163,25.

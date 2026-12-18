@@ -6,7 +6,7 @@ Bruk renten som står i låneavtalen. Effektiv rente kan allerede inkludere geby
 
 ## Kan et rentefritt lån koste mer?
 
-Anta at begge långiverne tilbyr 10 000 i 12 måneder. Lån A har 0 % rente og et gebyr på 200. Lån B har 3 % rente uten gebyr.
+Anta at begge långiverne tilbyr 10000 i 12 måneder. Lån A har 0 % rente og et gebyr på 200. Lån B har 3 % rente uten gebyr.
 
 - Lån A starter på 833,33 per måned. Inkludert gebyret betaler du totalt 10 200,00.
 - Lån B starter på 846,94 per måned. Samlede renter er 163,25, så du betaler totalt 10 163,25.

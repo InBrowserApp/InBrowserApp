@@ -6,7 +6,7 @@ Använd räntan som anges i låneavtalet. Effektiv ränta kan redan innehålla a
 
 ## Kan ett räntefritt lån kosta mer?
 
-Anta att båda långivarna erbjuder 10 000 i 12 månader. Lån A har 0 % ränta och en avgift på 200. Lån B har 3 % ränta utan avgift.
+Anta att båda långivarna erbjuder 10000 i 12 månader. Lån A har 0 % ränta och en avgift på 200. Lån B har 3 % ränta utan avgift.
 
 - Lån A börjar på 833,33 per månad. Inklusive avgiften betalar du totalt 10 200,00.
 - Lån B börjar på 846,94 per månad. Den totala räntan är 163,25, så du betalar totalt 10 163,25.
