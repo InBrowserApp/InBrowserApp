@@ -11,6 +11,15 @@ export type Card = {
   detailSize: number
 }
 const visible = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u
+// Accept escaped spreadsheet quotes but never turn part of a multiline cell into a guest.
+function cell(raw: string) {
+  const text = raw.trim()
+  if (!text.startsWith('"')) return visible.test(text) ? text : ""
+  if (!/^"(?:[^"]|"")*"$/.test(text)) return null
+  const value = text.slice(1, -1).replaceAll('""', '"').trim()
+  return visible.test(value) ? value : ""
+}
+
 export function readCards(text: string, design: Design) {
   if (text.length > 50000) return { error: "limit", line: 0 } as const
   const cards: Card[] = []
@@ -23,10 +32,8 @@ export function readCards(text: string, design: Design) {
   for (const [i, row] of text.split(/\r\n?|\n/).entries()) {
     if (!visible.test(row)) continue
     if (cards.length === 180) return { error: "limit", line: 0 } as const
-    const [name = "", detail = "", extra] = row
-      .split(/[|\t]/, 3)
-      .map((s) => s.trim())
-    if (!visible.test(name) || extra !== undefined)
+    const [name = "", detail = "", extra] = row.split(/[|\t]/, 3).map(cell)
+    if (!name || detail === null || extra !== undefined)
       return { error: "invalid", line: i + 1 } as const
     const nameSize = size(name, styles[design].font, 9)
     const detailSize = size(detail, "Arial, sans-serif", 5)

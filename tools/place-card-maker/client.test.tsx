@@ -39,6 +39,16 @@ test("preserves duplicates, blank details and commas in two spreadsheet columns"
   expect(readCards("A|B|C", "classic").error).toBe("invalid")
   expect(readCards("\u200b|B", "classic").error).toBe("invalid")
 })
+test("rejects multiline cells and decodes escaped double quotes", () => {
+  expect(readCards('Ada\nAlex\t"Table 4\nVegetarian"', "plain")).toEqual({
+    error: "invalid",
+    line: 2,
+  })
+  expect(
+    readCards('"Ann ""Annie"" Smith"\t\u200b', "classic").cards?.[0]
+  ).toMatchObject({ name: 'Ann "Annie" Smith', detail: "" })
+  expect(readCards('Lee | "\u200b"', "plain").cards?.[0]?.detail).toBe("")
+})
 test("fits long lines and rejects a whole invalid batch", () => {
   expect(readCards("A".repeat(30), "plain").cards?.[0]?.nameSize).toBeCloseTo(
     82 / 15
@@ -61,6 +71,10 @@ test("isolates the preview and keeps both faces and the last sheet in order", ()
   fireEvent.click(button(m.next))
   expect(screen.getByRole("group", { name: m.preview }).textContent).toBe(
     "Alex ChenTable 4"
+  )
+  edit(m.sample.replace("Alex Chen", "Alex Tan"))
+  expect(screen.getByRole("group", { name: m.preview }).textContent).toBe(
+    "Alex TanTable 4"
   )
   fireEvent.click(button(m.previous))
   edit("A\nB\nC\nD\nE\nF\nG | Seven")

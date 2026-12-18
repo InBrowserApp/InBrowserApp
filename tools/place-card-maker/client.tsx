@@ -48,6 +48,7 @@ function Face({ card, design }: { card: Card; design: Design }) {
     </div>
   )
 }
+const cardsPerSheet = 6
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 export default function PlaceCardMaker({
   messages: m,
@@ -57,7 +58,7 @@ export default function PlaceCardMaker({
   const [text, setText] = useState("")
   const [paper, setPaper] = useState("a4")
   const [design, setDesign] = useState<Design>("classic")
-  const [index, setIndex] = useState(0)
+  const [selected, setIndex] = useState(0)
   const [ready, setReady] = useState(false)
   const id = useId()
   useEffect(() => setReady(true), [])
@@ -66,6 +67,8 @@ export default function PlaceCardMaker({
     [ready, text, design]
   )
   const cards = result?.cards ?? []
+  const index = Math.min(selected, cards.length - 1)
+  const sheetCount = Math.ceil(cards.length / cardsPerSheet)
   const error =
     result?.error && m[result.error].replace("{line}", String(result.line))
   const [name, detail] = m.sample
@@ -75,7 +78,7 @@ export default function PlaceCardMaker({
   const sample = { name: name!, detail: detail!, nameSize: 9, detailSize: 5 }
   function edit(value: string) {
     setText(value)
-    setIndex(0)
+    if (!value) setIndex(0)
   }
   return (
     <fieldset
@@ -105,27 +108,14 @@ export default function PlaceCardMaker({
           )}
           {m.hint}
         </div>
-        <div className="flex flex-wrap gap-2">
-          {text ? (
-            <Button
-              type="button"
-              variant="outline"
-              className={action}
-              onClick={() => edit("")}
-            >
-              {m.clear}
-            </Button>
-          ) : (
-            <Button
-              type="button"
-              variant="outline"
-              className={action}
-              onClick={() => edit(m.sample)}
-            >
-              {m.example}
-            </Button>
-          )}
-        </div>
+        <Button
+          type="button"
+          variant="outline"
+          className={action + " justify-self-start"}
+          onClick={() => edit(text ? "" : m.sample)}
+        >
+          {text ? m.clear : m.example}
+        </Button>
         <div className="flex flex-wrap gap-3 [&_label]:flex [&_label]:min-w-0 [&_label]:flex-col [&_label]:justify-between [&_label]:gap-1.5 [&_label]:text-sm [&_label]:font-medium [&_label:first-child]:flex-[2_1_12rem] [&_label:last-child]:flex-[1_1_7rem] [&_select]:h-11 [&_select]:w-full [&_select]:min-w-0 [&_select]:rounded-lg [&_select]:border [&_select]:border-input [&_select]:bg-background [&_select]:px-2 [&_select]:text-base [&_select]:font-normal dark:[&_select]:scheme-dark">
           <label>
             {m.design}
@@ -192,7 +182,7 @@ export default function PlaceCardMaker({
         </div>
         {cards.length > 0 && (
           <p className="text-sm">
-            {m.sheets.replace("{count}", String(Math.ceil(cards.length / 6)))}
+            {m.sheets.replace("{count}", String(sheetCount))}
           </p>
         )}
         <Button
@@ -209,14 +199,16 @@ export default function PlaceCardMaker({
       {ready &&
         createPortal(
           <div className="place-print" data-paper={paper} aria-hidden="true">
-            {Array.from({ length: Math.ceil(cards.length / 6) }, (_, i) => (
+            {Array.from({ length: sheetCount }, (_, i) => (
               <div className="place-sheet" key={i} dir="ltr">
-                {cards.slice(i * 6, i * 6 + 6).map((card, j) => (
-                  <div className="place-pair" key={j}>
-                    <Face card={card} design={design} />
-                    <Face card={card} design={design} />
-                  </div>
-                ))}
+                {cards
+                  .slice(i * cardsPerSheet, (i + 1) * cardsPerSheet)
+                  .map((card, j) => (
+                    <div className="place-pair" key={j}>
+                      <Face card={card} design={design} />
+                      <Face card={card} design={design} />
+                    </div>
+                  ))}
               </div>
             ))}
           </div>,
