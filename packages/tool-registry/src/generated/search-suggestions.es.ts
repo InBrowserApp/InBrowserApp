@@ -4518,6 +4518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "math",
+    name: "Generador de tablas de verdad",
+    slug: "truth-table-generator",
+  },
+  {
     category: "pdf",
     name: "Generador de troqueles para cajas con solapas opuestas",
     slug: "tuck-end-box-dieline-generator",

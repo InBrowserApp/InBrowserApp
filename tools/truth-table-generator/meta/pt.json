@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de tabela verdade",
+  "description": "Gere uma tabela verdade para uma expressão booleana com até oito variáveis. Confira etapas intermediárias, identifique tautologias e copie a tabela para uma planilha."
+}

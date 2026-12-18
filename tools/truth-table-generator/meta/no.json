@@ -1,0 +1,4 @@
+{
+  "name": "Lag sannhetstabell",
+  "description": "Lag en sannhetstabell for et boolsk uttrykk med opptil åtte variabler. Se mellomsteg, finn tautologier og kopier tabellen til et regneark."
+}

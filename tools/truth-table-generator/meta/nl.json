@@ -1,0 +1,4 @@
+{
+  "name": "Waarheidstabel maken",
+  "description": "Maak een waarheidstabel voor een Booleaanse expressie met maximaal acht variabelen. Bekijk tussenstappen, herken tautologieën en kopieer de tabel naar een spreadsheet."
+}

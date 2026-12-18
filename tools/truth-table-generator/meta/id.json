@@ -1,0 +1,4 @@
+{
+  "name": "Generator Tabel Kebenaran",
+  "description": "Buat tabel kebenaran untuk ekspresi Boolean dengan hingga delapan variabel. Periksa langkah antara, kenali tautologi, dan salin tabel ke spreadsheet."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generator tabel prawdy",
+  "description": "Utwórz tabelę prawdy wyrażenia logicznego z maksymalnie ośmioma zmiennymi. Sprawdź kroki pośrednie, rozpoznaj tautologie i skopiuj tabelę do arkusza."
+}

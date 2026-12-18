@@ -4518,6 +4518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "math",
+    name: "Wahrheitstabelle erstellen",
+    slug: "truth-table-generator",
+  },
+  {
     category: "pdf",
     name: "Stanzkontur-Generator für Faltschachteln mit Einstecklaschen",
     slug: "tuck-end-box-dieline-generator",

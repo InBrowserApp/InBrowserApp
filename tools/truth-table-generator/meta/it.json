@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di tavole di verità",
+  "description": "Genera una tavola di verità per un’espressione booleana con fino a otto variabili. Controlla i passaggi intermedi, individua le tautologie e copia la tabella in un foglio di calcolo."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Wahrheitstabelle erstellen",
+  "description": "Erzeuge eine Wahrheitstabelle für einen booleschen Ausdruck mit bis zu acht Variablen. Prüfe Zwischenschritte, erkenne Tautologien und kopiere die Tabelle in eine Tabellenkalkulation."
+}

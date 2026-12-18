@@ -1,0 +1,4 @@
+{
+  "name": "Truth Table Generator",
+  "description": "Generate a truth table for a Boolean expression with up to eight variables. Check intermediate steps, identify tautologies and copy the table into a spreadsheet."
+}

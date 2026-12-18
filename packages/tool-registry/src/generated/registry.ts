@@ -119765,6 +119765,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "truth-table-generator",
+    category: "math",
+    secondaryCategories: ["developer"],
+    icon: "table-2",
+    tags: [
+      "truth table generator",
+      "truth table calculator",
+      "propositional logic",
+      "Boolean expression",
+      "logical operators",
+      "tautology",
+      "contradiction",
+      "logical equivalence",
+      "implication",
+      "XOR",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جدول الحقيقة",
+        description:
+          "أنشئ جدول حقيقة لعبارة منطقية تضم حتى ثمانية متغيرات. تحقق من الخطوات الوسيطة والعبارات الصادقة دائماً وانسخ الجدول إلى جدول بيانات.",
+      },
+      de: {
+        name: "Wahrheitstabelle erstellen",
+        description:
+          "Erzeuge eine Wahrheitstabelle für einen booleschen Ausdruck mit bis zu acht Variablen. Prüfe Zwischenschritte, erkenne Tautologien und kopiere die Tabelle in eine Tabellenkalkulation.",
+      },
+      en: {
+        name: "Truth Table Generator",
+        description:
+          "Generate a truth table for a Boolean expression with up to eight variables. Check intermediate steps, identify tautologies and copy the table into a spreadsheet.",
+      },
+      es: {
+        name: "Generador de tablas de verdad",
+        description:
+          "Genera una tabla de verdad para una expresión booleana de hasta ocho variables. Comprueba los pasos intermedios, identifica tautologías y copia la tabla a una hoja de cálculo.",
+      },
+      fr: {
+        name: "Générateur de tables de vérité",
+        description:
+          "Générez la table de vérité d’une expression booléenne comportant jusqu’à huit variables. Vérifiez les étapes intermédiaires, repérez les tautologies et copiez la table dans un tableur.",
+      },
+      he: {
+        name: "מחולל טבלת אמת",
+        description:
+          "צרו טבלת אמת לביטוי בוליאני עם עד שמונה משתנים. בדקו שלבי ביניים, זהו טאוטולוגיות והעתיקו את הטבלה לגיליון.",
+      },
+      hi: {
+        name: "सत्यता सारणी जनरेटर",
+        description:
+          "आठ चर तक वाले बूलीय व्यंजक की सत्यता सारणी बनाएँ। मध्यवर्ती चरण जाँचें, सर्वसत्य पहचानें और सारणी स्प्रेडशीट में कॉपी करें।",
+      },
+      id: {
+        name: "Generator Tabel Kebenaran",
+        description:
+          "Buat tabel kebenaran untuk ekspresi Boolean dengan hingga delapan variabel. Periksa langkah antara, kenali tautologi, dan salin tabel ke spreadsheet.",
+      },
+      it: {
+        name: "Generatore di tavole di verità",
+        description:
+          "Genera una tavola di verità per un’espressione booleana con fino a otto variabili. Controlla i passaggi intermedi, individua le tautologie e copia la tabella in un foglio di calcolo.",
+      },
+      ja: {
+        name: "真理値表生成",
+        description:
+          "8変数までのブール式から真理値表を生成。中間結果の確認、恒真式の判定、表計算ソフトへのコピーができます。",
+      },
+      ko: {
+        name: "진리표 생성기",
+        description:
+          "변수가 최대 8개인 불리언 식의 진리표를 만듭니다. 중간 단계를 확인하고 항진식을 판별하며 표를 스프레드시트에 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Jadual Kebenaran",
+        description:
+          "Jana jadual kebenaran untuk ungkapan Boolean dengan sehingga lapan pemboleh ubah. Semak langkah perantaraan, kenal pasti tautologi dan salin jadual ke hamparan.",
+      },
+      nl: {
+        name: "Waarheidstabel maken",
+        description:
+          "Maak een waarheidstabel voor een Booleaanse expressie met maximaal acht variabelen. Bekijk tussenstappen, herken tautologieën en kopieer de tabel naar een spreadsheet.",
+      },
+      no: {
+        name: "Lag sannhetstabell",
+        description:
+          "Lag en sannhetstabell for et boolsk uttrykk med opptil åtte variabler. Se mellomsteg, finn tautologier og kopier tabellen til et regneark.",
+      },
+      pl: {
+        name: "Generator tabel prawdy",
+        description:
+          "Utwórz tabelę prawdy wyrażenia logicznego z maksymalnie ośmioma zmiennymi. Sprawdź kroki pośrednie, rozpoznaj tautologie i skopiuj tabelę do arkusza.",
+      },
+      pt: {
+        name: "Gerador de tabela verdade",
+        description:
+          "Gere uma tabela verdade para uma expressão booleana com até oito variáveis. Confira etapas intermediárias, identifique tautologias e copie a tabela para uma planilha.",
+      },
+      ru: {
+        name: "Генератор таблиц истинности",
+        description:
+          "Создайте таблицу истинности булева выражения с числом переменных до восьми. Проверьте промежуточные шаги, найдите тавтологии и скопируйте таблицу в электронную таблицу.",
+      },
+      sv: {
+        name: "Skapa sanningstabell",
+        description:
+          "Skapa en sanningstabell för ett booleskt uttryck med upp till åtta variabler. Granska mellansteg, identifiera tautologier och kopiera tabellen till ett kalkylblad.",
+      },
+      th: {
+        name: "เครื่องมือสร้างตารางค่าความจริง",
+        description:
+          "สร้างตารางค่าความจริงจากนิพจน์บูลีนที่มีตัวแปรสูงสุดแปดตัว ตรวจสอบขั้นกลาง ระบุสัจนิรันดร์ และคัดลอกตารางลงสเปรดชีต",
+      },
+      tr: {
+        name: "Doğruluk Tablosu Oluşturucu",
+        description:
+          "En fazla sekiz değişkenli bir Boole ifadesi için doğruluk tablosu oluşturun. Ara adımları inceleyin, totolojileri belirleyin ve tabloyu elektronik tabloya kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bảng chân trị",
+        description:
+          "Tạo bảng chân trị cho biểu thức Boolean có tối đa tám biến. Kiểm tra các bước trung gian, xác định hằng đúng và sao chép bảng vào bảng tính.",
+      },
+      "zh-CN": {
+        name: "真值表生成器",
+        description:
+          "为最多包含八个变量的布尔表达式生成真值表。查看中间步骤、判断重言式，并将表格复制到电子表格。",
+      },
+      "zh-TW": {
+        name: "真值表產生器",
+        description:
+          "為最多包含八個變數的布林運算式產生真值表。查看中間步驟、判斷恆真式，並將表格複製到試算表。",
+      },
+    },
+    relatedGroups: ["digital-logic"],
+    relatedTools: [
+      "karnaugh-map-solver",
+      "logic-circuit-simulator",
+      "equation-editor",
+    ],
+  },
+  {
     slug: "tuck-end-box-dieline-generator",
     category: "pdf",
     icon: "box",
@@ -252594,6 +252735,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-cropper",
       "image-background-remover",
       "image-resizer",
+    ],
+  },
+  "truth-table-generator": {
+    slug: "truth-table-generator",
+    category: "math",
+    secondaryCategories: ["developer"],
+    icon: "table-2",
+    tags: [
+      "truth table generator",
+      "truth table calculator",
+      "propositional logic",
+      "Boolean expression",
+      "logical operators",
+      "tautology",
+      "contradiction",
+      "logical equivalence",
+      "implication",
+      "XOR",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جدول الحقيقة",
+        description:
+          "أنشئ جدول حقيقة لعبارة منطقية تضم حتى ثمانية متغيرات. تحقق من الخطوات الوسيطة والعبارات الصادقة دائماً وانسخ الجدول إلى جدول بيانات.",
+      },
+      de: {
+        name: "Wahrheitstabelle erstellen",
+        description:
+          "Erzeuge eine Wahrheitstabelle für einen booleschen Ausdruck mit bis zu acht Variablen. Prüfe Zwischenschritte, erkenne Tautologien und kopiere die Tabelle in eine Tabellenkalkulation.",
+      },
+      en: {
+        name: "Truth Table Generator",
+        description:
+          "Generate a truth table for a Boolean expression with up to eight variables. Check intermediate steps, identify tautologies and copy the table into a spreadsheet.",
+      },
+      es: {
+        name: "Generador de tablas de verdad",
+        description:
+          "Genera una tabla de verdad para una expresión booleana de hasta ocho variables. Comprueba los pasos intermedios, identifica tautologías y copia la tabla a una hoja de cálculo.",
+      },
+      fr: {
+        name: "Générateur de tables de vérité",
+        description:
+          "Générez la table de vérité d’une expression booléenne comportant jusqu’à huit variables. Vérifiez les étapes intermédiaires, repérez les tautologies et copiez la table dans un tableur.",
+      },
+      he: {
+        name: "מחולל טבלת אמת",
+        description:
+          "צרו טבלת אמת לביטוי בוליאני עם עד שמונה משתנים. בדקו שלבי ביניים, זהו טאוטולוגיות והעתיקו את הטבלה לגיליון.",
+      },
+      hi: {
+        name: "सत्यता सारणी जनरेटर",
+        description:
+          "आठ चर तक वाले बूलीय व्यंजक की सत्यता सारणी बनाएँ। मध्यवर्ती चरण जाँचें, सर्वसत्य पहचानें और सारणी स्प्रेडशीट में कॉपी करें।",
+      },
+      id: {
+        name: "Generator Tabel Kebenaran",
+        description:
+          "Buat tabel kebenaran untuk ekspresi Boolean dengan hingga delapan variabel. Periksa langkah antara, kenali tautologi, dan salin tabel ke spreadsheet.",
+      },
+      it: {
+        name: "Generatore di tavole di verità",
+        description:
+          "Genera una tavola di verità per un’espressione booleana con fino a otto variabili. Controlla i passaggi intermedi, individua le tautologie e copia la tabella in un foglio di calcolo.",
+      },
+      ja: {
+        name: "真理値表生成",
+        description:
+          "8変数までのブール式から真理値表を生成。中間結果の確認、恒真式の判定、表計算ソフトへのコピーができます。",
+      },
+      ko: {
+        name: "진리표 생성기",
+        description:
+          "변수가 최대 8개인 불리언 식의 진리표를 만듭니다. 중간 단계를 확인하고 항진식을 판별하며 표를 스프레드시트에 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Jadual Kebenaran",
+        description:
+          "Jana jadual kebenaran untuk ungkapan Boolean dengan sehingga lapan pemboleh ubah. Semak langkah perantaraan, kenal pasti tautologi dan salin jadual ke hamparan.",
+      },
+      nl: {
+        name: "Waarheidstabel maken",
+        description:
+          "Maak een waarheidstabel voor een Booleaanse expressie met maximaal acht variabelen. Bekijk tussenstappen, herken tautologieën en kopieer de tabel naar een spreadsheet.",
+      },
+      no: {
+        name: "Lag sannhetstabell",
+        description:
+          "Lag en sannhetstabell for et boolsk uttrykk med opptil åtte variabler. Se mellomsteg, finn tautologier og kopier tabellen til et regneark.",
+      },
+      pl: {
+        name: "Generator tabel prawdy",
+        description:
+          "Utwórz tabelę prawdy wyrażenia logicznego z maksymalnie ośmioma zmiennymi. Sprawdź kroki pośrednie, rozpoznaj tautologie i skopiuj tabelę do arkusza.",
+      },
+      pt: {
+        name: "Gerador de tabela verdade",
+        description:
+          "Gere uma tabela verdade para uma expressão booleana com até oito variáveis. Confira etapas intermediárias, identifique tautologias e copie a tabela para uma planilha.",
+      },
+      ru: {
+        name: "Генератор таблиц истинности",
+        description:
+          "Создайте таблицу истинности булева выражения с числом переменных до восьми. Проверьте промежуточные шаги, найдите тавтологии и скопируйте таблицу в электронную таблицу.",
+      },
+      sv: {
+        name: "Skapa sanningstabell",
+        description:
+          "Skapa en sanningstabell för ett booleskt uttryck med upp till åtta variabler. Granska mellansteg, identifiera tautologier och kopiera tabellen till ett kalkylblad.",
+      },
+      th: {
+        name: "เครื่องมือสร้างตารางค่าความจริง",
+        description:
+          "สร้างตารางค่าความจริงจากนิพจน์บูลีนที่มีตัวแปรสูงสุดแปดตัว ตรวจสอบขั้นกลาง ระบุสัจนิรันดร์ และคัดลอกตารางลงสเปรดชีต",
+      },
+      tr: {
+        name: "Doğruluk Tablosu Oluşturucu",
+        description:
+          "En fazla sekiz değişkenli bir Boole ifadesi için doğruluk tablosu oluşturun. Ara adımları inceleyin, totolojileri belirleyin ve tabloyu elektronik tabloya kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bảng chân trị",
+        description:
+          "Tạo bảng chân trị cho biểu thức Boolean có tối đa tám biến. Kiểm tra các bước trung gian, xác định hằng đúng và sao chép bảng vào bảng tính.",
+      },
+      "zh-CN": {
+        name: "真值表生成器",
+        description:
+          "为最多包含八个变量的布尔表达式生成真值表。查看中间步骤、判断重言式，并将表格复制到电子表格。",
+      },
+      "zh-TW": {
+        name: "真值表產生器",
+        description:
+          "為最多包含八個變數的布林運算式產生真值表。查看中間步驟、判斷恆真式，並將表格複製到試算表。",
+      },
+    },
+    relatedGroups: ["digital-logic"],
+    relatedTools: [
+      "karnaugh-map-solver",
+      "logic-circuit-simulator",
+      "equation-editor",
     ],
   },
   "tuck-end-box-dieline-generator": {

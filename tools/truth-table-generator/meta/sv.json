@@ -1,0 +1,4 @@
+{
+  "name": "Skapa sanningstabell",
+  "description": "Skapa en sanningstabell för ett booleskt uttryck med upp till åtta variabler. Granska mellansteg, identifiera tautologier och kopiera tabellen till ett kalkylblad."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de tables de vérité",
+  "description": "Générez la table de vérité d’une expression booléenne comportant jusqu’à huit variables. Vérifiez les étapes intermédiaires, repérez les tautologies et copiez la table dans un tableur."
+}
