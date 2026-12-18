@@ -1,0 +1,21 @@
+{
+  "inputs": "Investimento",
+  "cost": "Investimento iniziale",
+  "flows": "Flussi di cassa netti",
+  "hint": "Inserisci un importo per periodo, a partire dalla fine del periodo 1. Usa 0 per un periodo senza pagamento.",
+  "costError": "Inserisci un investimento positivo con fino a 12 cifre intere e 2 decimali, senza separatori delle migliaia.",
+  "lineError": "Controlla la riga {line}. Inserisci un importo con fino a 12 cifre intere e 2 decimali, senza separatori delle migliaia. Usa 0 per un periodo vuoto.",
+  "limit": "Usa fino a 360 periodi e 12.000 caratteri.",
+  "missing": "Includi almeno un flusso di cassa positivo dopo l’investimento.",
+  "multiple": "Un costo dopo un flusso positivo può produrre più tassi o nessuno. Questo calcolatore richiede tutti i costi prima del primo incasso.",
+  "clear": "Cancella",
+  "example": "Prova esempio",
+  "irr": "Tasso interno di rendimento (TIR)",
+  "periodic": "Tasso per periodo, arrotondato a quattro decimali. Flussi mensili producono un tasso mensile.",
+  "empty": "Inserisci investimento e flussi per calcolare il TIR.",
+  "periods": "Numero di periodi",
+  "net": "Guadagno o perdita netta prima dell’attualizzazione",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

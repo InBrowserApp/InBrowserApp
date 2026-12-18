@@ -1,0 +1,21 @@
+{
+  "inputs": "Investering",
+  "cost": "Begininvestering",
+  "flows": "Netto kasstromen",
+  "hint": "Voer één bedrag per periode in, vanaf het einde van periode 1. Gebruik 0 voor een periode zonder betaling.",
+  "costError": "Voer een positieve investering in met maximaal 12 cijfers vóór en 2 na de komma, zonder duizendtalscheiding.",
+  "lineError": "Controleer regel {line}. Voer één bedrag in met maximaal 12 cijfers vóór en 2 na de komma, zonder duizendtalscheiding. Gebruik 0 voor een lege periode.",
+  "limit": "Gebruik maximaal 360 perioden en 12.000 tekens.",
+  "missing": "Voeg na de investering ten minste één positieve kasstroom toe.",
+  "multiple": "Een uitgave na een positieve kasstroom kan meerdere rendementen of geen rendement opleveren. Deze calculator vereist alle uitgaven vóór de eerste ontvangst.",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen",
+  "irr": "Interne-opbrengstvoet (IRR)",
+  "periodic": "Rendement per periode, afgerond op vier decimalen. Maandelijkse kasstromen geven een maandrendement.",
+  "empty": "Voer de investering en kasstromen in om de IRR te berekenen.",
+  "periods": "Aantal perioden",
+  "net": "Nettowinst of -verlies vóór discontering",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

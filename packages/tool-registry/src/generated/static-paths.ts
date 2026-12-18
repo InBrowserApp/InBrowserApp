@@ -42046,6 +42046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "irr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "irr-calculator",
+    language: "de",
+  },
+  {
+    slug: "irr-calculator",
+    language: "en",
+  },
+  {
+    slug: "irr-calculator",
+    language: "es",
+  },
+  {
+    slug: "irr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "irr-calculator",
+    language: "he",
+  },
+  {
+    slug: "irr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "irr-calculator",
+    language: "id",
+  },
+  {
+    slug: "irr-calculator",
+    language: "it",
+  },
+  {
+    slug: "irr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "irr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "irr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "irr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "irr-calculator",
+    language: "no",
+  },
+  {
+    slug: "irr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "irr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "irr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "irr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "irr-calculator",
+    language: "th",
+  },
+  {
+    slug: "irr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "irr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "irr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "irr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "isbn-validator",
     language: "ar",
   },

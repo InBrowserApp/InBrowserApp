@@ -2288,6 +2288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ipynb-to-pdf-converter",
   },
   {
+    category: "finance",
+    name: "מחשבון שיעור תשואה פנימי",
+    slug: "irr-calculator",
+  },
+  {
     category: "text",
     name: "מאמת ISBN",
     slug: "isbn-validator",

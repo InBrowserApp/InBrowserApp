@@ -2288,6 +2288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ipynb-to-pdf-converter",
   },
   {
+    category: "finance",
+    name: "IRR-kalkulator",
+    slug: "irr-calculator",
+  },
+  {
     category: "text",
     name: "ISBN-validator",
     slug: "isbn-validator",

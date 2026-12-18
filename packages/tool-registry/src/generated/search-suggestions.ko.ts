@@ -2288,6 +2288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ipynb-to-pdf-converter",
   },
   {
+    category: "finance",
+    name: "내부수익률 계산기",
+    slug: "irr-calculator",
+  },
+  {
     category: "text",
     name: "ISBN 검증기",
     slug: "isbn-validator",

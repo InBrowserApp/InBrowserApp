@@ -1,0 +1,21 @@
+{
+  "inputs": "Inwestycja",
+  "cost": "Inwestycja początkowa",
+  "flows": "Przepływy pieniężne netto",
+  "hint": "Wpisz jedną kwotę na okres, począwszy od końca okresu 1. Użyj 0 dla okresu bez płatności.",
+  "costError": "Wpisz dodatnią kwotę inwestycji z maksymalnie 12 cyframi przed i 2 po przecinku, bez separatorów tysięcy.",
+  "lineError": "Sprawdź wiersz {line}. Wpisz jedną kwotę z maksymalnie 12 cyframi przed i 2 po przecinku, bez separatorów tysięcy. Użyj 0 dla pustego okresu.",
+  "limit": "Użyj maksymalnie 360 okresów i 12 000 znaków.",
+  "missing": "Uwzględnij co najmniej jeden dodatni przepływ po inwestycji.",
+  "multiple": "Wydatek po dodatnim przepływie może dać wiele stóp lub żadnej. Kalkulator wymaga wszystkich wydatków przed pierwszym wpływem.",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład",
+  "irr": "Wewnętrzna stopa zwrotu (IRR)",
+  "periodic": "Stopa na okres, zaokrąglona do czterech miejsc po przecinku. Miesięczne przepływy dają stopę miesięczną.",
+  "empty": "Wpisz inwestycję i przepływy, aby obliczyć IRR.",
+  "periods": "Liczba okresów",
+  "net": "Zysk lub strata netto przed dyskontowaniem",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

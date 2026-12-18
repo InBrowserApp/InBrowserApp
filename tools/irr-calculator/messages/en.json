@@ -1,0 +1,21 @@
+{
+  "inputs": "Investment",
+  "cost": "Initial investment",
+  "flows": "Net cash flows",
+  "hint": "Enter one amount per period, starting at the end of period 1. Use 0 for a period without a payment.",
+  "costError": "Enter a positive investment with up to 12 whole digits and 2 decimal places, without thousands separators.",
+  "lineError": "Check line {line}. Enter one amount with up to 12 whole digits and 2 decimal places, without thousands separators. Use 0 for an empty period.",
+  "limit": "Use up to 360 periods and 12,000 characters.",
+  "missing": "Include at least one positive cash flow after the investment.",
+  "multiple": "A cost after a positive cash flow can lead to multiple rates or none. This calculator requires all costs before the first receipt.",
+  "clear": "Clear",
+  "example": "Try example",
+  "irr": "Internal rate of return (IRR)",
+  "periodic": "Rate per period, rounded to four decimal places. Monthly cash flows give a monthly rate.",
+  "empty": "Enter the investment and cash flows to calculate IRR.",
+  "periods": "Number of periods",
+  "net": "Net gain or loss before discounting",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

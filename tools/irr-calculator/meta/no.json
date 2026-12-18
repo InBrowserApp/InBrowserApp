@@ -1,0 +1,4 @@
+{
+  "name": "IRR-kalkulator",
+  "description": "Beregn internrenten (IRR) for en investering med kontantstrømmer med like lange mellomrom. Lim inn en kolonne med beløp for å se periodisk rente og netto gevinst eller tap."
+}
