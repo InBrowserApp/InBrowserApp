@@ -269,6 +269,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
   "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-splitter": () => import("@tool/csv-splitter/page"),
+  "csv-to-html-table-converter": () =>
+    import("@tool/csv-to-html-table-converter/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-ofx-converter": () => import("@tool/csv-to-ofx-converter/page"),
   "csv-to-parquet-converter": () =>

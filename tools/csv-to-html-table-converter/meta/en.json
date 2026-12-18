@@ -1,0 +1,4 @@
+{
+  "name": "CSV to HTML Table Converter",
+  "description": "Convert CSV or pasted spreadsheet cells into an HTML table with a caption and row or column headers. Preview the table, copy the code or download an HTML file."
+}

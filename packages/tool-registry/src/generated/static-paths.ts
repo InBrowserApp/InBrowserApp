@@ -19046,6 +19046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-html-table-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-html-table-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-json-converter",
     language: "ar",
   },
