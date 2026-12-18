@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Calculadora de relación deuda-ingresos",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Calculadora Delta E 2000 por lotes",
     slug: "delta-e-2000-calculator",

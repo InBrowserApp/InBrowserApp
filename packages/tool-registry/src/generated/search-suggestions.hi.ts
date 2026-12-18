@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "ऋण भुगतान और आय अनुपात कैलकुलेटर",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "बैच Delta E 2000 रंग अंतर कैलकुलेटर",
     slug: "delta-e-2000-calculator",

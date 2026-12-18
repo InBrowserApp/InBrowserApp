@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Borç Ödemesi Gelir Oranı Hesaplayıcı",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Toplu Delta E 2000 Hesaplama",
     slug: "delta-e-2000-calculator",

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "حاسبة نسبة مدفوعات الديون إلى الدخل",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "حاسبة فروق الألوان ΔE00 على دفعات",
     slug: "delta-e-2000-calculator",

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio Cicilan terhadap Pendapatan",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
     slug: "delta-e-2000-calculator",

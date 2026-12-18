@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Schuldendienstquote berechnen",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Delta E 2000 für mehrere Farbproben berechnen",
     slug: "delta-e-2000-calculator",

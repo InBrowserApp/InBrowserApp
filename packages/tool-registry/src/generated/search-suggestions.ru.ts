@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Калькулятор долговой нагрузки DTI",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Пакетный расчёт цветового различия Delta E 2000",
     slug: "delta-e-2000-calculator",

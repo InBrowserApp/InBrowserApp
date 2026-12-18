@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de relación deuda-ingresos",
+  "description": "Calcula la proporción de pagos mensuales de deuda e ingresos brutos y la parte destinada a vivienda. Fija un objetivo para estimar el límite de pago de vivienda."
+}

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "債務收入比計算器",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "批次 ΔE00 色差計算器",
     slug: "delta-e-2000-calculator",

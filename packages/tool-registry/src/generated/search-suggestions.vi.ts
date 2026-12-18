@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Công cụ tính tỷ lệ nợ trên thu nhập",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Tính độ lệch màu Delta E 2000 hàng loạt",
     slug: "delta-e-2000-calculator",

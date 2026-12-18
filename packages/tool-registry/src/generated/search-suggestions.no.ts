@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Kalkulator for gjeldsbetaling mot inntekt",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Beregn Delta E 2000 for flere fargeprøver",
     slug: "delta-e-2000-calculator",

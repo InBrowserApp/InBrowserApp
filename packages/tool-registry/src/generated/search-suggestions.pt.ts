@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Calculadora de comprometimento da renda com dívidas",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Calculadora Delta E 2000 em lote",
     slug: "delta-e-2000-calculator",

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Kalkulator wskaźnika DTI",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Kalkulator różnicy barw Delta E 2000 dla wielu próbek",
     slug: "delta-e-2000-calculator",

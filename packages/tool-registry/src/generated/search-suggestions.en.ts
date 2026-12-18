@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Debt-to-Income Ratio Calculator",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Batch Delta E 2000 Calculator",
     slug: "delta-e-2000-calculator",
