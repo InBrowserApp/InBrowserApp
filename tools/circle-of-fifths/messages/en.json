@@ -1,0 +1,13 @@
+{
+  "wheel": "Circle of fifths",
+  "hint": "Select a pair. Major keys are on the outside and their relative minors are on the inside.",
+  "signature": "Key signature",
+  "none": "No sharps or flats",
+  "major": "Major",
+  "minor": "Natural minor",
+  "notes": "Scale notes",
+  "chords": "Diatonic triads",
+  "play": "Play scale",
+  "stop": "Stop",
+  "error": "Could not play the scale. Check your browser’s audio settings and try again."
+}

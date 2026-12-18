@@ -1,0 +1,13 @@
+{
+  "wheel": "Bulatan kuin",
+  "hint": "Pilih pasangan. Nada major di luar dan minor relatifnya di dalam.",
+  "signature": "Tanda nada",
+  "none": "Tiada syap atau flet",
+  "major": "Major",
+  "minor": "Minor asli",
+  "notes": "Not skala",
+  "chords": "Kord triad diatonik",
+  "play": "Mainkan skala",
+  "stop": "Berhenti",
+  "error": "Skala tidak dapat dimainkan. Semak tetapan audio pelayar dan cuba lagi."
+}

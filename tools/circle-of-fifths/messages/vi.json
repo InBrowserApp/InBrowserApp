@@ -1,0 +1,13 @@
+{
+  "wheel": "Vòng quãng năm",
+  "hint": "Chọn một cặp. Giọng trưởng ở vòng ngoài, giọng thứ tương đối ở vòng trong.",
+  "signature": "Bộ dấu hóa",
+  "none": "Không có dấu thăng hoặc giáng",
+  "major": "Trưởng",
+  "minor": "Thứ tự nhiên",
+  "notes": "Các nốt trong gam",
+  "chords": "Hợp âm ba trong giọng",
+  "play": "Phát gam",
+  "stop": "Dừng",
+  "error": "Không thể phát gam. Kiểm tra cài đặt âm thanh của trình duyệt rồi thử lại."
+}

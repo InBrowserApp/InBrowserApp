@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-image-cropper",
   },
   {
+    category: "music",
+    name: "Интерактивный квинтовый круг",
+    slug: "circle-of-fifths",
+  },
+  {
     category: "crypto",
     name: "CityHash64-хеш текста или файла",
     slug: "cityhash64-hash-text-or-file",

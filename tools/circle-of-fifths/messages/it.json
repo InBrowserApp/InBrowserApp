@@ -1,0 +1,13 @@
+{
+  "wheel": "Circolo delle quinte",
+  "hint": "Seleziona una coppia. Le tonalità maggiori sono all’esterno e le relative minori all’interno.",
+  "signature": "Armatura di chiave",
+  "none": "Nessun diesis o bemolle",
+  "major": "Maggiore",
+  "minor": "Minore naturale",
+  "notes": "Note della scala",
+  "chords": "Triadi diatoniche",
+  "play": "Riproduci scala",
+  "stop": "Ferma",
+  "error": "Impossibile riprodurre la scala. Controlla le impostazioni audio del browser e riprova."
+}

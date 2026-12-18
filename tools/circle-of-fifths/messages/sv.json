@@ -1,0 +1,13 @@
+{
+  "wheel": "Kvintcirkel",
+  "hint": "Välj ett par. Durtonarter finns ytterst och parallellmoll innerst.",
+  "signature": "Tonartsförtecken",
+  "none": "Inga kors eller b-förtecken",
+  "major": "Dur",
+  "minor": "Naturlig moll",
+  "notes": "Skalans toner",
+  "chords": "Diatoniska treklanger",
+  "play": "Spela skala",
+  "stop": "Stoppa",
+  "error": "Skalan kunde inte spelas. Kontrollera webbläsarens ljudinställningar och försök igen."
+}

@@ -1,0 +1,13 @@
+{
+  "wheel": "Cycle des quintes",
+  "hint": "Sélectionnez une paire. Les tonalités majeures sont à l’extérieur et leurs relatives mineures à l’intérieur.",
+  "signature": "Armure",
+  "none": "Aucun dièse ni bémol",
+  "major": "Majeur",
+  "minor": "Mineur naturel",
+  "notes": "Notes de la gamme",
+  "chords": "Accords parfaits diatoniques",
+  "play": "Écouter la gamme",
+  "stop": "Arrêter",
+  "error": "Impossible de jouer la gamme. Vérifiez les paramètres audio du navigateur et réessayez."
+}

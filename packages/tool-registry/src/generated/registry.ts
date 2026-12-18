@@ -20784,6 +20784,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "circle-of-fifths",
+    category: "music",
+    icon: "disc",
+    tags: [
+      "circle of fifths",
+      "circle of fourths",
+      "key signatures",
+      "relative minor",
+      "major scales",
+      "natural minor scales",
+      "music theory",
+      "diatonic chords",
+      "sharps and flats",
+    ],
+    locales: {
+      ar: {
+        name: "دائرة الخامسات التفاعلية",
+        description:
+          "استكشف علامات مفاتيح السلالم الكبيرة والصغيرة النسبية الخمسة عشر. شاهد ترتيب علامات الرفع والخفض، واعثر على التآلفات الدياتونية واستمع إلى السلالم الكبيرة والصغيرة الطبيعية.",
+      },
+      de: {
+        name: "Interaktiver Quintenzirkel",
+        description:
+          "Entdecke alle 15 Dur-Tonarten und ihre Mollparallelen. Sieh Kreuze und Bs in Reihenfolge, finde leitereigene Akkorde und höre Dur- und natürliche Molltonleitern.",
+      },
+      en: {
+        name: "Interactive Circle of Fifths",
+        description:
+          "Explore all 15 major and relative minor key signatures. See sharps and flats in order, find diatonic chords and listen to major and natural minor scales.",
+      },
+      es: {
+        name: "Círculo de quintas interactivo",
+        description:
+          "Explora las 15 armaduras de tonalidades mayores y menores relativas. Consulta sostenidos y bemoles en orden, encuentra acordes diatónicos y escucha escalas mayores y menores naturales.",
+      },
+      fr: {
+        name: "Cycle des quintes interactif",
+        description:
+          "Explorez les 15 armures majeures et mineures relatives. Retrouvez les dièses et bémols dans l’ordre, les accords diatoniques et écoutez les gammes majeures et mineures naturelles.",
+      },
+      he: {
+        name: "מעגל הקווינטות האינטראקטיבי",
+        description:
+          "גלו את כל 15 סימני ההיתק של סולמות מז׳ור ומינור מקבילים. ראו את סדר הדיאזים והבמולים, מצאו אקורדים דיאטוניים והאזינו לסולמות מז׳ור ומינור טבעי.",
+      },
+      hi: {
+        name: "इंटरैक्टिव पंचम चक्र",
+        description:
+          "सभी 15 मेजर और उनके सापेक्ष माइनर के की सिग्नेचर देखें। शार्प और फ्लैट का क्रम, डायटोनिक कॉर्ड और मेजर तथा प्राकृतिक माइनर स्केल सुनें।",
+      },
+      id: {
+        name: "Lingkaran Kuint Interaktif",
+        description:
+          "Jelajahi semua 15 tanda mula mayor dan minor relatifnya. Lihat urutan kres dan mol, temukan akor diatonis, dan dengarkan tangga nada mayor dan minor alami.",
+      },
+      it: {
+        name: "Circolo delle quinte interattivo",
+        description:
+          "Esplora tutte le 15 armature di tonalità maggiori e relative minori. Consulta diesis e bemolli in ordine, trova accordi diatonici e ascolta scale maggiori e minori naturali.",
+      },
+      ja: {
+        name: "インタラクティブ五度圏",
+        description:
+          "15種類すべての長調と平行短調の調号を調べます。シャープとフラットの順序、ダイアトニックコードを確認し、長音階と自然短音階を聴けます。",
+      },
+      ko: {
+        name: "대화형 오도권",
+        description:
+          "15가지 장조와 나란한조 단조의 조표를 살펴보세요. 올림표와 내림표의 순서, 다이어토닉 화음을 확인하고 장음계와 자연단음계를 들어 보세요.",
+      },
+      ms: {
+        name: "Bulatan Kuin Interaktif",
+        description:
+          "Terokai semua 15 tanda nada major dan minor relatif. Lihat susunan syap dan flet, cari kord diatonik dan dengar skala major serta minor asli.",
+      },
+      nl: {
+        name: "Interactieve kwintencirkel",
+        description:
+          "Verken alle 15 majeurtoonsoorten en hun parallelle mineurtoonsoorten. Bekijk kruisen en mollen op volgorde, vind toonladderakkoorden en beluister majeur- en natuurlijke mineurtoonladders.",
+      },
+      no: {
+        name: "Interaktiv kvintsirkel",
+        description:
+          "Utforsk alle 15 durtonearter og parallellmoll. Se kryss og b-er i rekkefølge, finn diatoniske akkorder og lytt til dur- og naturlige mollskalaer.",
+      },
+      pl: {
+        name: "Interaktywne koło kwintowe",
+        description:
+          "Poznaj wszystkie 15 tonacji durowych i ich tonacje molowe równoległe. Zobacz kolejność krzyżyków i bemoli, znajdź akordy diatoniczne i posłuchaj gam durowych oraz molowych naturalnych.",
+      },
+      pt: {
+        name: "Círculo das quintas interativo",
+        description:
+          "Explore as 15 armaduras de tonalidades maiores e menores relativas. Veja sustenidos e bemóis em ordem, encontre acordes diatônicos e ouça escalas maiores e menores naturais.",
+      },
+      ru: {
+        name: "Интерактивный квинтовый круг",
+        description:
+          "Изучите все 15 мажорных и параллельных минорных тональностей. Посмотрите порядок диезов и бемолей, найдите диатонические аккорды и прослушайте мажорные и натуральные минорные гаммы.",
+      },
+      sv: {
+        name: "Interaktiv kvintcirkel",
+        description:
+          "Utforska alla 15 durtonarter och deras parallellmoll. Se kors och b-förtecken i ordning, hitta diatoniska ackord och lyssna på dur- och naturliga mollskalor.",
+      },
+      th: {
+        name: "วงจรคู่ห้าแบบโต้ตอบ",
+        description:
+          "สำรวจเครื่องหมายประจำบันไดเสียงเมเจอร์และไมเนอร์สัมพันธ์ทั้ง 15 แบบ ดูลำดับชาร์ปและแฟลต ค้นหาคอร์ดในบันไดเสียง และฟังบันไดเสียงเมเจอร์และไมเนอร์ธรรมชาติ",
+      },
+      tr: {
+        name: "Etkileşimli Beşliler Çemberi",
+        description:
+          "15 majör ve ilgili minör tonun donanımını keşfedin. Diyez ve bemolleri sırasıyla görün, diyatonik akorları bulun ve majör ile doğal minör dizileri dinleyin.",
+      },
+      vi: {
+        name: "Vòng quãng năm tương tác",
+        description:
+          "Khám phá cả 15 cách ghi dấu hóa của giọng trưởng và giọng thứ tương đối. Xem thứ tự dấu thăng, dấu giáng, tìm hợp âm trong giọng và nghe gam trưởng, gam thứ tự nhiên.",
+      },
+      "zh-CN": {
+        name: "交互式五度圈",
+        description:
+          "点选五度圈，查看 15 种调号的升降记号、关系大小调和调内三和弦，试听大调与自然小调音阶。",
+      },
+      "zh-TW": {
+        name: "互動式五度圈",
+        description:
+          "點選五度圈，查看 15 種調號的升降記號、關係大小調和調內三和弦，試聽大調與自然小調音階。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "chord-progression-builder",
+      "online-piano",
+      "interval-ear-training",
+      "staff-paper-generator",
+    ],
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -155835,6 +155975,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-resizer",
       "image-background-remover",
       "image-size-compressor",
+    ],
+  },
+  "circle-of-fifths": {
+    slug: "circle-of-fifths",
+    category: "music",
+    icon: "disc",
+    tags: [
+      "circle of fifths",
+      "circle of fourths",
+      "key signatures",
+      "relative minor",
+      "major scales",
+      "natural minor scales",
+      "music theory",
+      "diatonic chords",
+      "sharps and flats",
+    ],
+    locales: {
+      ar: {
+        name: "دائرة الخامسات التفاعلية",
+        description:
+          "استكشف علامات مفاتيح السلالم الكبيرة والصغيرة النسبية الخمسة عشر. شاهد ترتيب علامات الرفع والخفض، واعثر على التآلفات الدياتونية واستمع إلى السلالم الكبيرة والصغيرة الطبيعية.",
+      },
+      de: {
+        name: "Interaktiver Quintenzirkel",
+        description:
+          "Entdecke alle 15 Dur-Tonarten und ihre Mollparallelen. Sieh Kreuze und Bs in Reihenfolge, finde leitereigene Akkorde und höre Dur- und natürliche Molltonleitern.",
+      },
+      en: {
+        name: "Interactive Circle of Fifths",
+        description:
+          "Explore all 15 major and relative minor key signatures. See sharps and flats in order, find diatonic chords and listen to major and natural minor scales.",
+      },
+      es: {
+        name: "Círculo de quintas interactivo",
+        description:
+          "Explora las 15 armaduras de tonalidades mayores y menores relativas. Consulta sostenidos y bemoles en orden, encuentra acordes diatónicos y escucha escalas mayores y menores naturales.",
+      },
+      fr: {
+        name: "Cycle des quintes interactif",
+        description:
+          "Explorez les 15 armures majeures et mineures relatives. Retrouvez les dièses et bémols dans l’ordre, les accords diatoniques et écoutez les gammes majeures et mineures naturelles.",
+      },
+      he: {
+        name: "מעגל הקווינטות האינטראקטיבי",
+        description:
+          "גלו את כל 15 סימני ההיתק של סולמות מז׳ור ומינור מקבילים. ראו את סדר הדיאזים והבמולים, מצאו אקורדים דיאטוניים והאזינו לסולמות מז׳ור ומינור טבעי.",
+      },
+      hi: {
+        name: "इंटरैक्टिव पंचम चक्र",
+        description:
+          "सभी 15 मेजर और उनके सापेक्ष माइनर के की सिग्नेचर देखें। शार्प और फ्लैट का क्रम, डायटोनिक कॉर्ड और मेजर तथा प्राकृतिक माइनर स्केल सुनें।",
+      },
+      id: {
+        name: "Lingkaran Kuint Interaktif",
+        description:
+          "Jelajahi semua 15 tanda mula mayor dan minor relatifnya. Lihat urutan kres dan mol, temukan akor diatonis, dan dengarkan tangga nada mayor dan minor alami.",
+      },
+      it: {
+        name: "Circolo delle quinte interattivo",
+        description:
+          "Esplora tutte le 15 armature di tonalità maggiori e relative minori. Consulta diesis e bemolli in ordine, trova accordi diatonici e ascolta scale maggiori e minori naturali.",
+      },
+      ja: {
+        name: "インタラクティブ五度圏",
+        description:
+          "15種類すべての長調と平行短調の調号を調べます。シャープとフラットの順序、ダイアトニックコードを確認し、長音階と自然短音階を聴けます。",
+      },
+      ko: {
+        name: "대화형 오도권",
+        description:
+          "15가지 장조와 나란한조 단조의 조표를 살펴보세요. 올림표와 내림표의 순서, 다이어토닉 화음을 확인하고 장음계와 자연단음계를 들어 보세요.",
+      },
+      ms: {
+        name: "Bulatan Kuin Interaktif",
+        description:
+          "Terokai semua 15 tanda nada major dan minor relatif. Lihat susunan syap dan flet, cari kord diatonik dan dengar skala major serta minor asli.",
+      },
+      nl: {
+        name: "Interactieve kwintencirkel",
+        description:
+          "Verken alle 15 majeurtoonsoorten en hun parallelle mineurtoonsoorten. Bekijk kruisen en mollen op volgorde, vind toonladderakkoorden en beluister majeur- en natuurlijke mineurtoonladders.",
+      },
+      no: {
+        name: "Interaktiv kvintsirkel",
+        description:
+          "Utforsk alle 15 durtonearter og parallellmoll. Se kryss og b-er i rekkefølge, finn diatoniske akkorder og lytt til dur- og naturlige mollskalaer.",
+      },
+      pl: {
+        name: "Interaktywne koło kwintowe",
+        description:
+          "Poznaj wszystkie 15 tonacji durowych i ich tonacje molowe równoległe. Zobacz kolejność krzyżyków i bemoli, znajdź akordy diatoniczne i posłuchaj gam durowych oraz molowych naturalnych.",
+      },
+      pt: {
+        name: "Círculo das quintas interativo",
+        description:
+          "Explore as 15 armaduras de tonalidades maiores e menores relativas. Veja sustenidos e bemóis em ordem, encontre acordes diatônicos e ouça escalas maiores e menores naturais.",
+      },
+      ru: {
+        name: "Интерактивный квинтовый круг",
+        description:
+          "Изучите все 15 мажорных и параллельных минорных тональностей. Посмотрите порядок диезов и бемолей, найдите диатонические аккорды и прослушайте мажорные и натуральные минорные гаммы.",
+      },
+      sv: {
+        name: "Interaktiv kvintcirkel",
+        description:
+          "Utforska alla 15 durtonarter och deras parallellmoll. Se kors och b-förtecken i ordning, hitta diatoniska ackord och lyssna på dur- och naturliga mollskalor.",
+      },
+      th: {
+        name: "วงจรคู่ห้าแบบโต้ตอบ",
+        description:
+          "สำรวจเครื่องหมายประจำบันไดเสียงเมเจอร์และไมเนอร์สัมพันธ์ทั้ง 15 แบบ ดูลำดับชาร์ปและแฟลต ค้นหาคอร์ดในบันไดเสียง และฟังบันไดเสียงเมเจอร์และไมเนอร์ธรรมชาติ",
+      },
+      tr: {
+        name: "Etkileşimli Beşliler Çemberi",
+        description:
+          "15 majör ve ilgili minör tonun donanımını keşfedin. Diyez ve bemolleri sırasıyla görün, diyatonik akorları bulun ve majör ile doğal minör dizileri dinleyin.",
+      },
+      vi: {
+        name: "Vòng quãng năm tương tác",
+        description:
+          "Khám phá cả 15 cách ghi dấu hóa của giọng trưởng và giọng thứ tương đối. Xem thứ tự dấu thăng, dấu giáng, tìm hợp âm trong giọng và nghe gam trưởng, gam thứ tự nhiên.",
+      },
+      "zh-CN": {
+        name: "交互式五度圈",
+        description:
+          "点选五度圈，查看 15 种调号的升降记号、关系大小调和调内三和弦，试听大调与自然小调音阶。",
+      },
+      "zh-TW": {
+        name: "互動式五度圈",
+        description:
+          "點選五度圈，查看 15 種調號的升降記號、關係大小調和調內三和弦，試聽大調與自然小調音階。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "chord-progression-builder",
+      "online-piano",
+      "interval-ear-training",
+      "staff-paper-generator",
     ],
   },
   "cityhash64-hash-text-or-file": {

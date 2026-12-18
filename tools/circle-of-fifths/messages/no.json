@@ -1,0 +1,13 @@
+{
+  "wheel": "Kvintsirkel",
+  "hint": "Velg et par. Dur står ytterst og parallellmoll innerst.",
+  "signature": "Fortegn",
+  "none": "Ingen kryss eller b-er",
+  "major": "Dur",
+  "minor": "Naturlig moll",
+  "notes": "Skalatoner",
+  "chords": "Diatoniske treklanger",
+  "play": "Spill skala",
+  "stop": "Stopp",
+  "error": "Kunne ikke spille skalaen. Kontroller lydinnstillingene i nettleseren og prøv igjen."
+}

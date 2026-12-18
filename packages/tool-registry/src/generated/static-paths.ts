@@ -14354,6 +14354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "circle-of-fifths",
+    language: "ar",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "de",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "en",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "es",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "fr",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "he",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "hi",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "id",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "it",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "ja",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "ko",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "ms",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "nl",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "no",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "pl",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "pt",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "ru",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "sv",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "th",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "tr",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "vi",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "zh-CN",
+  },
+  {
+    slug: "circle-of-fifths",
+    language: "zh-TW",
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     language: "ar",
   },

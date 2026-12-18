@@ -1,0 +1,13 @@
+{
+  "wheel": "Lingkaran kuint",
+  "hint": "Pilih pasangan. Kunci mayor di luar dan minor relatifnya di dalam.",
+  "signature": "Tanda mula",
+  "none": "Tanpa kres atau mol",
+  "major": "Mayor",
+  "minor": "Minor alami",
+  "notes": "Nada tangga nada",
+  "chords": "Akor trinada diatonis",
+  "play": "Putar tangga nada",
+  "stop": "Hentikan",
+  "error": "Tangga nada tidak dapat diputar. Periksa pengaturan audio browser dan coba lagi."
+}

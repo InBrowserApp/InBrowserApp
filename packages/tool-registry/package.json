@@ -163,6 +163,7 @@
     "@tool/cidrs-merger-excluder": "workspace:*",
     "@tool/circle-calculator": "workspace:*",
     "@tool/circle-image-cropper": "workspace:*",
+    "@tool/circle-of-fifths": "workspace:*",
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
     "@tool/classroom-seating-chart-maker": "workspace:*",
     "@tool/click-speed-test": "workspace:*",

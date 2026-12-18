@@ -1,0 +1,13 @@
+{
+  "wheel": "Círculo de quintas",
+  "hint": "Selecciona un par. Las tonalidades mayores están fuera y sus relativas menores dentro.",
+  "signature": "Armadura",
+  "none": "Sin sostenidos ni bemoles",
+  "major": "Mayor",
+  "minor": "Menor natural",
+  "notes": "Notas de la escala",
+  "chords": "Tríadas diatónicas",
+  "play": "Reproducir escala",
+  "stop": "Detener",
+  "error": "No se pudo reproducir la escala. Comprueba el audio del navegador e inténtalo de nuevo."
+}
