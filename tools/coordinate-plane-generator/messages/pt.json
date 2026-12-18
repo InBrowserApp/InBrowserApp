@@ -1,0 +1,21 @@
+{
+  "quadrants": "Quadrantes",
+  "four": "Todos os quatro quadrantes",
+  "first": "Primeiro quadrante",
+  "range": "Intervalo nos dois eixos",
+  "numbers": "Números dos eixos",
+  "auto": "Automático",
+  "fives": "A cada 5 unidades",
+  "none": "Sem números",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "copies": "Grades por página",
+  "pdf": "Baixar PDF",
+  "svg": "Baixar SVG",
+  "preparing": "Preparando PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "preview": "Prévia de uma grade",
+  "spacing": "Cada quadrado representa 1 unidade. Os números aparecem a cada {step} unidades.",
+  "every": "Cada quadrado representa 1 unidade. Cada unidade é numerada.",
+  "blank": "Cada quadrado representa 1 unidade. Os eixos não têm números."
+}

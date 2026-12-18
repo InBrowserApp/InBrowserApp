@@ -1,0 +1,4 @@
+{
+  "name": "Generador de plano cartesiano",
+  "description": "Imprime cuadrículas de coordenadas vacías con ejes x e y. Elige uno o cuatro cuadrantes, ajusta el rango y los números y descarga un PDF A4 o Carta, o un SVG."
+}

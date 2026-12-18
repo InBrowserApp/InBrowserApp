@@ -1,0 +1,21 @@
+{
+  "quadrants": "Quadranti",
+  "four": "Tutti e quattro i quadranti",
+  "first": "Primo quadrante",
+  "range": "Intervallo su entrambi gli assi",
+  "numbers": "Numeri sugli assi",
+  "auto": "Automatico",
+  "fives": "Ogni 5 unità",
+  "none": "Senza numeri",
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "copies": "Griglie per pagina",
+  "pdf": "Scarica PDF",
+  "svg": "Scarica SVG",
+  "preparing": "Preparazione PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "preview": "Anteprima di una griglia",
+  "spacing": "Un quadrato rappresenta 1 unità. I numeri appaiono ogni {step} unità.",
+  "every": "Un quadrato rappresenta 1 unità. Ogni unità è numerata.",
+  "blank": "Un quadrato rappresenta 1 unità. Gli assi non hanno numeri."
+}

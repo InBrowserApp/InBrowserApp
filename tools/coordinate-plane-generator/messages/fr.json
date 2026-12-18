@@ -1,0 +1,21 @@
+{
+  "quadrants": "Quadrants",
+  "four": "Les quatre quadrants",
+  "first": "Premier quadrant",
+  "range": "Étendue sur les deux axes",
+  "numbers": "Nombres sur les axes",
+  "auto": "Automatique",
+  "fives": "Toutes les 5 unités",
+  "none": "Sans nombres",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "copies": "Grilles par page",
+  "pdf": "Télécharger le PDF",
+  "svg": "Télécharger le SVG",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "preview": "Aperçu d’une grille",
+  "spacing": "Un carré représente 1 unité. Les nombres apparaissent toutes les {step} unités.",
+  "every": "Un carré représente 1 unité. Chaque unité est numérotée.",
+  "blank": "Un carré représente 1 unité. Les axes ne portent pas de nombres."
+}

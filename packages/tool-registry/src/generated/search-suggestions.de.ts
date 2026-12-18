@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Koordinatensystem-Generator",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Countdown bis zu einem Datum",
     slug: "countdown-to-date",

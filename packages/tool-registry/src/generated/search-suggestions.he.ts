@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "מחולל מערכת צירים",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "ספירה לאחור לתאריך",
     slug: "countdown-to-date",

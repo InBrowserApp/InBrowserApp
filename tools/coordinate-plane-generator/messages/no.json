@@ -1,0 +1,21 @@
+{
+  "quadrants": "Kvadranter",
+  "four": "Alle fire kvadranter",
+  "first": "Første kvadrant",
+  "range": "Område på begge aksene",
+  "numbers": "Tall på aksene",
+  "auto": "Automatisk",
+  "fives": "Hver 5. enhet",
+  "none": "Ingen tall",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "copies": "Rutenett per side",
+  "pdf": "Last ned PDF",
+  "svg": "Last ned SVG",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke opprette PDF-filen. Prøv igjen.",
+  "preview": "Forhåndsvisning av ett rutenett",
+  "spacing": "Én rute er 1 enhet. Tallene vises med {step} enheters mellomrom.",
+  "every": "Én rute er 1 enhet. Hver enhet har et tall.",
+  "blank": "Én rute er 1 enhet. Aksene har ingen tall."
+}

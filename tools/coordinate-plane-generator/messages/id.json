@@ -1,0 +1,21 @@
+{
+  "quadrants": "Kuadran",
+  "four": "Keempat kuadran",
+  "first": "Kuadran pertama",
+  "range": "Rentang pada kedua sumbu",
+  "numbers": "Angka sumbu",
+  "auto": "Otomatis",
+  "fives": "Setiap 5 satuan",
+  "none": "Tanpa angka",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "copies": "Kisi per halaman",
+  "pdf": "Unduh PDF",
+  "svg": "Unduh SVG",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "preview": "Pratinjau satu kisi",
+  "spacing": "Satu kotak adalah 1 satuan. Angka muncul setiap {step} satuan.",
+  "every": "Satu kotak adalah 1 satuan. Setiap satuan diberi angka.",
+  "blank": "Satu kotak adalah 1 satuan. Sumbu tidak memiliki angka."
+}

@@ -1,0 +1,21 @@
+{
+  "quadrants": "Ćwiartki",
+  "four": "Wszystkie cztery ćwiartki",
+  "first": "Pierwsza ćwiartka",
+  "range": "Zakres na obu osiach",
+  "numbers": "Liczby na osiach",
+  "auto": "Automatycznie",
+  "fives": "Co 5 jednostek",
+  "none": "Bez liczb",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "copies": "Siatek na stronę",
+  "pdf": "Pobierz PDF",
+  "svg": "Pobierz SVG",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć PDF. Spróbuj ponownie.",
+  "preview": "Podgląd jednej siatki",
+  "spacing": "Jedna kratka to 1 jednostka. Odstęp między liczbami: {step}.",
+  "every": "Jedna kratka to 1 jednostka. Każda jednostka jest opisana liczbą.",
+  "blank": "Jedna kratka to 1 jednostka. Osie nie mają liczb."
+}

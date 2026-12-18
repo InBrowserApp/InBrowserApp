@@ -22745,6 +22745,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "coordinate-plane-generator",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "coordinate plane generator",
+      "printable coordinate grid",
+      "cartesian plane",
+      "graph paper with axes",
+      "four quadrants",
+      "ordered pairs",
+      "xy grid",
+      "math worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ المستوى الإحداثي",
+        description:
+          "اطبع شبكات إحداثية فارغة بمحوري x وy. اختر ربعًا واحدًا أو أربعة أرباع واضبط المدى والأرقام، ثم نزّل PDF بحجم A4 أو Letter أو ملف SVG واحدًا.",
+      },
+      de: {
+        name: "Koordinatensystem-Generator",
+        description:
+          "Drucke leere Koordinatengitter mit x- und y-Achse. Wähle einen oder vier Quadranten, passe Bereich und Zahlen an und lade ein PDF in A4 oder Letter oder ein einzelnes SVG herunter.",
+      },
+      en: {
+        name: "Coordinate Plane Generator",
+        description:
+          "Print blank coordinate grids with x and y axes. Choose one or four quadrants, adjust the range and numbers, and download an A4 or Letter PDF or a single SVG.",
+      },
+      es: {
+        name: "Generador de plano cartesiano",
+        description:
+          "Imprime cuadrículas de coordenadas vacías con ejes x e y. Elige uno o cuatro cuadrantes, ajusta el rango y los números y descarga un PDF A4 o Carta, o un SVG.",
+      },
+      fr: {
+        name: "Générateur de repère cartésien",
+        description:
+          "Imprimez des grilles de coordonnées vierges avec axes x et y. Choisissez un ou quatre quadrants, réglez l’étendue et la numérotation, puis téléchargez un PDF A4 ou Lettre ou un SVG.",
+      },
+      he: {
+        name: "מחולל מערכת צירים",
+        description:
+          "הדפיסו רשתות קואורדינטות ריקות עם צירי x ו־y. בחרו רבע אחד או ארבעה, התאימו את הטווח והמספרים והורידו PDF בגודל A4 או Letter או SVG יחיד.",
+      },
+      hi: {
+        name: "निर्देशांक तल जनरेटर",
+        description:
+          "x और y अक्षों वाली खाली निर्देशांक ग्रिड प्रिंट करें। एक या चार चतुर्थांश चुनें, सीमा और संख्याएँ बदलें और A4 या Letter PDF या एक SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Bidang Koordinat",
+        description:
+          "Cetak kisi koordinat kosong dengan sumbu x dan y. Pilih satu atau empat kuadran, sesuaikan rentang dan angka, lalu unduh PDF A4 atau Letter atau satu SVG.",
+      },
+      it: {
+        name: "Generatore di piano cartesiano",
+        description:
+          "Stampa griglie di coordinate vuote con assi x e y. Scegli uno o quattro quadranti, regola intervallo e numeri e scarica un PDF A4 o Letter oppure un SVG.",
+      },
+      ja: {
+        name: "座標平面ジェネレーター",
+        description:
+          "x軸とy軸のある空白の座標グリッドを印刷できます。第1象限または4象限を選び、範囲と数字を調整して、A4またはレターサイズのPDFや単一のSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "좌표평면 생성기",
+        description:
+          "x축과 y축이 있는 빈 좌표 격자를 인쇄하세요. 제1사분면 또는 네 사분면을 선택하고 범위와 숫자를 조정해 A4 또는 Letter PDF나 단일 SVG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Penjana Satah Koordinat",
+        description:
+          "Cetak grid koordinat kosong dengan paksi x dan y. Pilih satu atau empat kuadran, laraskan julat dan nombor, kemudian muat turun PDF A4 atau Letter atau satu SVG.",
+      },
+      nl: {
+        name: "Coördinatenstelsel maken",
+        description:
+          "Print lege coördinatenroosters met x- en y-as. Kies één of vier kwadranten, pas bereik en getallen aan en download een PDF op A4 of Letter of één SVG.",
+      },
+      no: {
+        name: "Lag et koordinatsystem",
+        description:
+          "Skriv ut tomme koordinatrutenett med x- og y-akser. Velg én eller fire kvadranter, juster område og tall, og last ned en PDF i A4 eller Letter eller én SVG.",
+      },
+      pl: {
+        name: "Generator układu współrzędnych",
+        description:
+          "Drukuj puste siatki współrzędnych z osiami x i y. Wybierz jedną lub cztery ćwiartki, dostosuj zakres i liczby oraz pobierz PDF A4 lub Letter albo pojedynczy SVG.",
+      },
+      pt: {
+        name: "Gerador de plano cartesiano",
+        description:
+          "Imprima grades de coordenadas em branco com eixos x e y. Escolha um ou quatro quadrantes, ajuste o intervalo e os números e baixe um PDF A4 ou Carta ou um SVG.",
+      },
+      ru: {
+        name: "Генератор координатной плоскости",
+        description:
+          "Распечатайте пустые координатные сетки с осями x и y. Выберите одну или четыре четверти, настройте диапазон и числа и скачайте PDF формата A4 или Letter либо один SVG.",
+      },
+      sv: {
+        name: "Skapa koordinatsystem",
+        description:
+          "Skriv ut tomma koordinatnät med x- och y-axlar. Välj en eller fyra kvadranter, anpassa intervall och siffror och ladda ner en PDF i A4 eller Letter eller en enskild SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างระนาบพิกัด",
+        description:
+          "พิมพ์ตารางพิกัดเปล่าพร้อมแกน x และ y เลือกจตุภาคที่หนึ่งหรือทั้งสี่จตุภาค ปรับช่วงและตัวเลข แล้วดาวน์โหลด PDF ขนาด A4 หรือ Letter หรือ SVG หนึ่งตาราง",
+      },
+      tr: {
+        name: "Koordinat Düzlemi Oluşturucu",
+        description:
+          "x ve y eksenli boş koordinat ızgaraları yazdırın. Bir veya dört bölge seçin, aralığı ve sayıları ayarlayın; A4 veya Letter PDF ya da tek SVG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo mặt phẳng tọa độ",
+        description:
+          "In lưới tọa độ trống có trục x và y. Chọn một hoặc bốn góc phần tư, điều chỉnh phạm vi và số, rồi tải PDF khổ A4 hoặc Letter hay một SVG.",
+      },
+      "zh-CN": {
+        name: "平面直角坐标系生成器",
+        description:
+          "生成带 x 轴和 y 轴的空白坐标纸，支持第一象限或四个象限。设置坐标范围和刻度标注，下载 A4 或 Letter 尺寸的 PDF，也可单独导出 SVG。",
+      },
+      "zh-TW": {
+        name: "座標平面產生器",
+        description:
+          "列印帶 x 軸和 y 軸的空白座標網格。選擇第一象限或四個象限，調整範圍和數字，下載 A4 或 Letter PDF 或單個 SVG。",
+      },
+    },
+  },
+  {
     slug: "countdown-to-date",
     category: "time",
     icon: "calendar-clock",

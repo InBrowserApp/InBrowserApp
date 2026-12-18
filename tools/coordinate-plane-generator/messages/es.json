@@ -1,0 +1,21 @@
+{
+  "quadrants": "Cuadrantes",
+  "four": "Los cuatro cuadrantes",
+  "first": "Primer cuadrante",
+  "range": "Rango en ambos ejes",
+  "numbers": "Números de los ejes",
+  "auto": "Automático",
+  "fives": "Cada 5 unidades",
+  "none": "Sin números",
+  "paper": "Tamaño de papel",
+  "letter": "Carta estadounidense",
+  "copies": "Cuadrículas por página",
+  "pdf": "Descargar PDF",
+  "svg": "Descargar SVG",
+  "preparing": "Preparando PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "preview": "Vista previa de una cuadrícula",
+  "spacing": "Cada cuadrado es 1 unidad. Los números aparecen cada {step} unidades.",
+  "every": "Cada cuadrado es 1 unidad. Se numera cada unidad.",
+  "blank": "Cada cuadrado es 1 unidad. Los ejes no tienen números."
+}

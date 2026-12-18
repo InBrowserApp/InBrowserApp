@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di piano cartesiano",
+  "description": "Stampa griglie di coordinate vuote con assi x e y. Scegli uno o quattro quadranti, regola intervallo e numeri e scarica un PDF A4 o Letter oppure un SVG."
+}

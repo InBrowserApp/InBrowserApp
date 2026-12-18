@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Генератор координатной плоскости",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Обратный отсчёт до даты",
     slug: "countdown-to-date",

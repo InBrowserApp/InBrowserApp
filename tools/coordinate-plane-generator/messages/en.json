@@ -1,0 +1,21 @@
+{
+  "quadrants": "Quadrants",
+  "four": "All four quadrants",
+  "first": "First quadrant",
+  "range": "Range on both axes",
+  "numbers": "Axis numbers",
+  "auto": "Automatic",
+  "fives": "Every 5 units",
+  "none": "No numbers",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "copies": "Grids per page",
+  "pdf": "Download PDF",
+  "svg": "Download SVG",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "preview": "Single grid preview",
+  "spacing": "One square is 1 unit. Numbers appear every {step} units.",
+  "every": "One square is 1 unit. Every unit is numbered.",
+  "blank": "One square is 1 unit. The axes have no numbers."
+}

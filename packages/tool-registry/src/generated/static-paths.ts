@@ -16102,6 +16102,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "coordinate-plane-generator",
+    language: "ar",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "de",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "en",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "es",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "fr",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "he",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "hi",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "id",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "it",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "ja",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "ko",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "ms",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "nl",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "no",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "pl",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "pt",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "ru",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "sv",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "th",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "tr",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "vi",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "coordinate-plane-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "countdown-to-date",
     language: "ar",
   },

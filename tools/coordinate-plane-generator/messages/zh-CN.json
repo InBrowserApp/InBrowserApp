@@ -1,0 +1,21 @@
+{
+  "quadrants": "象限",
+  "four": "全部四个象限",
+  "first": "第一象限",
+  "range": "两轴范围",
+  "numbers": "坐标轴数字",
+  "auto": "自动",
+  "fives": "每 5 个单位",
+  "none": "不显示数字",
+  "paper": "纸张大小",
+  "letter": "美式 Letter",
+  "copies": "每页网格数",
+  "pdf": "下载 PDF",
+  "svg": "下载 SVG",
+  "preparing": "正在准备 PDF…",
+  "failed": "无法创建 PDF。请重试。",
+  "preview": "单个网格预览",
+  "spacing": "每格代表 1 个单位。每 {step} 个单位显示数字。",
+  "every": "每格代表 1 个单位。每个单位都标有数字。",
+  "blank": "每格代表 1 个单位。坐标轴不显示数字。"
+}

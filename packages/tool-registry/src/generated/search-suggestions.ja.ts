@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "座標平面ジェネレーター",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "日付までのカウントダウン",
     slug: "countdown-to-date",

@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatensystem-Generator",
+  "description": "Drucke leere Koordinatengitter mit x- und y-Achse. Wähle einen oder vier Quadranten, passe Bereich und Zahlen an und lade ein PDF in A4 oder Letter oder ein einzelnes SVG herunter."
+}

@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "좌표평면 생성기",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "날짜까지 카운트다운",
     slug: "countdown-to-date",

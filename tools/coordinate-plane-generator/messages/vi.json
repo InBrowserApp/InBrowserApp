@@ -1,0 +1,21 @@
+{
+  "quadrants": "Góc phần tư",
+  "four": "Cả bốn góc phần tư",
+  "first": "Góc phần tư thứ nhất",
+  "range": "Phạm vi trên cả hai trục",
+  "numbers": "Số trên trục",
+  "auto": "Tự động",
+  "fives": "Cách 5 đơn vị",
+  "none": "Không có số",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "copies": "Số lưới mỗi trang",
+  "pdf": "Tải PDF",
+  "svg": "Tải SVG",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không thể tạo PDF. Vui lòng thử lại.",
+  "preview": "Xem trước một lưới",
+  "spacing": "Mỗi ô là 1 đơn vị. Số xuất hiện cách nhau {step} đơn vị.",
+  "every": "Mỗi ô là 1 đơn vị. Mọi đơn vị đều được đánh số.",
+  "blank": "Mỗi ô là 1 đơn vị. Các trục không có số."
+}

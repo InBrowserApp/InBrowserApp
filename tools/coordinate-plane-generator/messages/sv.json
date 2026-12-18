@@ -1,0 +1,21 @@
+{
+  "quadrants": "Kvadranter",
+  "four": "Alla fyra kvadranter",
+  "first": "Första kvadranten",
+  "range": "Intervall på båda axlarna",
+  "numbers": "Tal på axlarna",
+  "auto": "Automatiskt",
+  "fives": "Var 5:e enhet",
+  "none": "Inga tal",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "copies": "Rutnät per sida",
+  "pdf": "Ladda ner PDF",
+  "svg": "Ladda ner SVG",
+  "preparing": "Förbereder PDF…",
+  "failed": "PDF-filen kunde inte skapas. Försök igen.",
+  "preview": "Förhandsvisning av ett rutnät",
+  "spacing": "En ruta är 1 enhet. Tal visas med {step} enheters mellanrum.",
+  "every": "En ruta är 1 enhet. Varje enhet har ett tal.",
+  "blank": "En ruta är 1 enhet. Axlarna har inga tal."
+}

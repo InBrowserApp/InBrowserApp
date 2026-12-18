@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "निर्देशांक तल जनरेटर",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "तारीख तक उलटी गिनती",
     slug: "countdown-to-date",

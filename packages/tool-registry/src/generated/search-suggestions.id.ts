@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Generator Bidang Koordinat",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Hitung Mundur ke Tanggal",
     slug: "countdown-to-date",
