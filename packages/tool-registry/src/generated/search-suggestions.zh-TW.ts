@@ -2193,6 +2193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "music",
+    name: "音程聽力訓練",
+    slug: "interval-ear-training",
+  },
+  {
     category: "time",
     name: "間歇計時器",
     slug: "interval-timer",

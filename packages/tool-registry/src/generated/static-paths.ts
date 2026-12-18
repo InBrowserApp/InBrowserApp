@@ -40298,6 +40298,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "interval-ear-training",
+    language: "ar",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "de",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "en",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "es",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "fr",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "he",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "hi",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "id",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "it",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "ja",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "ko",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "ms",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "nl",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "no",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "pl",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "pt",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "ru",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "sv",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "th",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "tr",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "vi",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "zh-CN",
+  },
+  {
+    slug: "interval-ear-training",
+    language: "zh-TW",
+  },
+  {
     slug: "interval-timer",
     language: "ar",
   },
