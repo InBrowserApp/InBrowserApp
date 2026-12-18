@@ -23,7 +23,8 @@ function setup() {
 
 test("previews the slides and replaces the deck when the layout changes", async () => {
   vi.mocked(convert).mockImplementation(
-    async (_file, _layout, _signal, report) => {
+    async (_file, _layout, _signal, report, label) => {
+      expect(label(1, 2)).toBe("Slide 1 of 2")
       report({ page: 1, total: 2 })
       report("saving")
       return { images: ["one", "two"], file: new Blob(), ratio: 1 }
@@ -81,4 +82,20 @@ test("cancels in-flight work without showing an error", async () => {
   expect(vi.mocked(convert).mock.calls[0]![2].aborted).toBe(true)
   await screen.findByText(m.open)
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("keeps the same single-page file ready on reselection", async () => {
+  vi.mocked(convert).mockResolvedValue({
+    images: ["one"],
+    file: new Blob(),
+    ratio: 1,
+  })
+  const choose = setup()
+  const file = new File(["pdf"], "single.pdf")
+  choose(file)
+  await screen.findByRole("link")
+  choose(file)
+  expect(screen.getByRole("link").getAttribute("download")).toBe("single.pptx")
+  expect(screen.queryByLabelText(m.next)).toBeNull()
+  expect(convert).toHaveBeenCalledOnce()
 })

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { DocumentWorkspace } from "@workspace/ui/components/tool/document-workspace"
 import {
@@ -23,6 +24,17 @@ import {
 } from "@workspace/ui/icons"
 import { ConversionError, limit, type Layout } from "./types"
 import type { Messages, Result } from "./types"
+
+function pageLabel(
+  template: string,
+  lang: string,
+  page: number,
+  total: number
+) {
+  return template
+    .replace("{page}", page.toLocaleString(lang))
+    .replace("{total}", total.toLocaleString(lang))
+}
 
 const extension = /\.pdf$/i
 type State =
@@ -63,19 +75,23 @@ export default function Client({
     }
     const controller = new AbortController()
     const { signal } = controller
-    const number = new Intl.NumberFormat(lang)
+
     void import("./convert")
       .then(async ({ convert }) => {
         signal.throwIfAborted()
-        const result = await convert(file, layout, signal, (progress) => {
-          const message =
-            progress === "saving"
-              ? m.saving
-              : m.packing
-                  .replace("{page}", number.format(progress.page))
-                  .replace("{total}", number.format(progress.total))
-          update({ status: "working", message })
-        })
+        const result = await convert(
+          file,
+          layout,
+          signal,
+          (progress) => {
+            const message =
+              progress === "saving"
+                ? m.saving
+                : pageLabel(m.packing, lang, progress.page, progress.total)
+            update({ status: "working", message })
+          },
+          (page, total) => pageLabel(m.slide, lang, page, total)
+        )
         update({ status: "ready", result })
       })
       .catch((reason: unknown) => {
@@ -84,7 +100,10 @@ export default function Client({
         update({
           status: "error",
           message: error
-            ? m[error.code].replace("{page}", number.format(error.page ?? 0))
+            ? m[error.code].replace(
+                "{page}",
+                (error.page ?? 0).toLocaleString(lang)
+              )
             : m.invalid,
         })
       })
@@ -93,7 +112,7 @@ export default function Client({
 
   const slideLabel =
     job?.status === "ready"
-      ? m.slide.replace("{page}", (index + 1).toLocaleString(lang))
+      ? pageLabel(m.slide, lang, index + 1, job.result.images.length)
       : ""
   return (
     <div className="grid min-w-0 gap-3 [overflow-wrap:anywhere]">
@@ -118,9 +137,13 @@ export default function Client({
         </label>
       </div>
       <DocumentWorkspace
+        lang={lang}
         tool="pdf-to-pptx-converter"
         file={file}
-        onFile={chooseFile}
+        fitContent
+        onFile={(next) => {
+          if (next !== file) chooseFile(next)
+        }}
         accept=".pdf,application/pdf"
         active={false}
         messages={job?.status === "working" ? { ...m, clear: m.cancel } : m}
@@ -159,30 +182,29 @@ export default function Client({
           <div className="grid min-w-0 gap-4 p-4">
             <div className="flex flex-wrap items-center justify-center gap-3 sm:justify-between">
               <div className="flex items-center gap-2">
-                <Button
-                  variant="outline"
-                  size="icon"
-                  aria-label={m.previous}
-                  disabled={!index}
-                  onClick={() => setIndex(index - 1)}
-                >
-                  <ChevronLeft className="rtl:rotate-180" />
-                </Button>
+                {job.result.images.length > 1 && (
+                  <DocumentIconButton
+                    variant="outline"
+                    label={m.previous}
+                    disabled={!index}
+                    onClick={() => setIndex(index - 1)}
+                  >
+                    <ChevronLeft className="rtl:rotate-180" />
+                  </DocumentIconButton>
+                )}
                 <span role="status" className="text-sm tabular-nums">
-                  {slideLabel.replace(
-                    "{total}",
-                    job.result.images.length.toLocaleString(lang)
-                  )}
+                  {slideLabel}
                 </span>
-                <Button
-                  variant="outline"
-                  size="icon"
-                  aria-label={m.next}
-                  disabled={index === job.result.images.length - 1}
-                  onClick={() => setIndex(index + 1)}
-                >
-                  <ChevronRight className="rtl:rotate-180" />
-                </Button>
+                {job.result.images.length > 1 && (
+                  <DocumentIconButton
+                    variant="outline"
+                    label={m.next}
+                    disabled={index === job.result.images.length - 1}
+                    onClick={() => setIndex(index + 1)}
+                  >
+                    <ChevronRight className="rtl:rotate-180" />
+                  </DocumentIconButton>
+                )}
               </div>
               <DocumentDownload
                 file={job.result.file}
@@ -191,10 +213,7 @@ export default function Client({
               />
             </div>
             <img
-              alt={slideLabel.replace(
-                "{total}",
-                job.result.images.length.toLocaleString(lang)
-              )}
+              alt={slideLabel}
               className="mx-auto block h-auto w-full border bg-white object-contain"
               style={{
                 aspectRatio: job.result.ratio,

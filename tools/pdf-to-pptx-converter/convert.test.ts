@@ -75,7 +75,13 @@ function setup(numPages = 2, password = false) {
     .mockReturnValue(jpeg)
   const report = vi.fn()
   const run = () =>
-    convert(new File(["data"], "test.pdf"), "match", controller.signal, report)
+    convert(
+      new File(["data"], "test.pdf"),
+      "match",
+      controller.signal,
+      report,
+      (page, total) => page + "/" + total
+    )
   return { run, controller, report, page, cleanup, destroy, cancel, encode }
 }
 test("packs one picture per page after releasing the PDF", async () => {
@@ -87,7 +93,10 @@ test("packs one picture per page after releasing the PDF", async () => {
   const result = await run()
   expect(result.ratio).toBe(2)
   expect(result.images).toEqual([jpeg, jpeg])
-  expect(addImage).toHaveBeenCalledTimes(2)
+  expect(addImage.mock.calls.map(([image]) => image.altText)).toEqual([
+    "1/2",
+    "2/2",
+  ])
   expect(report.mock.calls.flat()).toEqual([
     { page: 1, total: 2 },
     { page: 2, total: 2 },

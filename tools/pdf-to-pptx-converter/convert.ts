@@ -49,7 +49,8 @@ export async function convert(
   file: File,
   layout: Layout,
   signal: AbortSignal,
-  progress: (p: Progress) => void
+  progress: (p: Progress) => void,
+  slideLabel: (page: number, total: number) => string
 ): Promise<Result> {
   const bytes = new Uint8Array(await file.arrayBuffer())
   signal.throwIfAborted()
@@ -101,8 +102,12 @@ export async function convert(
       const slide = slideSize(layout, first.width / first.height)
       pptx.defineLayout({ name: "PDF", ...slide })
       pptx.layout = "PDF"
-      for (const { data, width, height } of pages) {
-        pptx.addSlide().addImage({ data, ...fit(slide, width, height) })
+      for (const [index, { data, width, height }] of pages.entries()) {
+        pptx.addSlide().addImage({
+          data,
+          altText: slideLabel(index + 1, pages.length),
+          ...fit(slide, width, height),
+        })
       }
       const blob = (await pptx.write({ outputType: "blob" })) as Blob
       signal.throwIfAborted()
