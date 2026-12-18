@@ -721,6 +721,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "monthly-budget-calculator": () =>
     import("@tool/monthly-budget-calculator/page"),
+  "moon-phase-calculator": () => import("@tool/moon-phase-calculator/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mortgage-calculator": () => import("@tool/mortgage-calculator/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),

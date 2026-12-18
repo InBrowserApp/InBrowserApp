@@ -2918,6 +2918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monthly-budget-calculator",
   },
   {
+    category: "science",
+    name: "달의 위상 계산기",
+    slug: "moon-phase-calculator",
+  },
+  {
     category: "text",
     name: "모스 부호 변환기",
     slug: "morse-code-converter",

@@ -313,6 +313,7 @@ catalog:
   ajv: ^8.20.0
   ajv-formats: ^3.0.1
   astro: ^7.4.14
+  astronomy-engine: 2.1.19
   bcrypt-pbkdf: ^1.0.2
   bcrypt-ts: ^9.0.3
   bpmn-js: 18.33.1
