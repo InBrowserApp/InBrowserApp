@@ -1,4 +1,4 @@
-import { useRef, useState } from "react"
+import { useMemo, useRef, useState } from "react"
 import { ToolPanelCard } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -19,17 +19,19 @@ export default function SymbolPicker({
     item: Entry
     ok: boolean
   } | null>(null)
-  const [focused, setFocused] = useState("")
+  const [focused, setFocused] = useState(0)
   const input = useRef<HTMLInputElement>(null)
   const grid = useRef<HTMLDivElement>(null)
   const request = useRef(0)
-  const items = matches(catalog, category, query)
-  const active = items.find((e) => e.glyph === focused) ?? items[0]
+  const items = useMemo(
+    () => matches(catalog, category, query),
+    [catalog, category, query]
+  )
   function search(value: string) {
     request.current++
     setQuery(value)
     setSelection(null)
-    setFocused("")
+    setFocused(0)
   }
   async function copy(item: Entry) {
     const id = ++request.current
@@ -120,29 +122,22 @@ export default function SymbolPicker({
             dir="ltr"
             className="grid grid-cols-[repeat(auto-fill,minmax(3.5rem,1fr))] gap-1 p-2 sm:grid-cols-[repeat(auto-fill,minmax(4.25rem,1fr))] sm:gap-2 sm:p-4"
             onKeyDown={(event) => {
-              const buttons = event.currentTarget.querySelectorAll("button")
-              const index = Array.from(buttons).findIndex(
-                (b) => b === event.target
-              )
-              const cols = getComputedStyle(
-                event.currentTarget
-              ).gridTemplateColumns.split(" ").length
-              const moves: Partial<Record<string, number>> = {
-                ArrowRight: index + 1,
-                ArrowLeft: index - 1,
-                ArrowUp: index - cols,
-                ArrowDown: index + cols,
-                Home: 0,
-                End: buttons.length - 1,
-              }
-              const next = moves[event.key]
-              if (next !== undefined) {
-                event.preventDefault()
-                buttons[next]?.focus()
-              }
+              const panel = event.currentTarget
+              let next
+              if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+                const cols =
+                  getComputedStyle(panel).gridTemplateColumns.split(" ").length
+                next = focused + (event.key === "ArrowUp" ? -cols : cols)
+              } else if (event.key === "ArrowLeft") next = focused - 1
+              else if (event.key === "ArrowRight") next = focused + 1
+              else if (event.key === "Home") next = 0
+              else if (event.key === "End") next = items.length - 1
+              else return
+              event.preventDefault()
+              panel.querySelectorAll("button")[next]?.focus()
             }}
           >
-            {items.map((item) => {
+            {items.map((item, index) => {
               const chosen = selection?.item === item
               return (
                 <button
@@ -150,8 +145,8 @@ export default function SymbolPicker({
                   type="button"
                   title={item.name}
                   aria-label={item.name + " " + item.code}
-                  tabIndex={active === item ? 0 : -1}
-                  onFocus={() => setFocused(item.glyph)}
+                  tabIndex={focused === index ? 0 : -1}
+                  onFocus={() => setFocused(index)}
                   onClick={() => void copy(item)}
                   data-selected={chosen}
                   className="relative grid min-h-17 cursor-pointer scroll-mb-44 place-items-center rounded-lg border py-2 hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring data-[selected=true]:border-foreground data-[selected=true]:bg-muted"
@@ -182,15 +177,25 @@ export default function SymbolPicker({
                   : "flex flex-col-reverse gap-2 border-t p-3"
               }
             >
-              <input
-                readOnly
-                dir="ltr"
-                aria-label={selection.item.name}
-                className="size-12 rounded-md border bg-background text-center text-2xl"
-                value={selection.item.glyph}
-                onFocus={(e) => e.target.select()}
-                onClick={(e) => e.currentTarget.select()}
-              />
+              {selection.ok ? (
+                <span
+                  aria-hidden
+                  dir="ltr"
+                  className="grid size-12 place-items-center rounded-md border text-2xl"
+                >
+                  {selection.item.glyph}
+                </span>
+              ) : (
+                <input
+                  readOnly
+                  dir="ltr"
+                  aria-label={selection.item.name}
+                  className="size-12 rounded-md border bg-background text-center text-2xl"
+                  value={selection.item.glyph}
+                  onFocus={(e) => e.target.select()}
+                  onClick={(e) => e.currentTarget.select()}
+                />
+              )}
               <div className="min-w-0 flex-1 text-sm">
                 <div className="font-semibold">
                   {selection.item.name}{" "}

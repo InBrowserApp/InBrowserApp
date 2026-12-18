@@ -24,15 +24,15 @@ export function matches(catalog: Entry[], category: Category, query: string) {
     return Array.from(groups[category], (glyph) =>
       catalog.find((e) => e.glyph === glyph)!
     )
-  const exact = catalog.find(
-    (e) => e.glyph === term.replace(/[\uFE0E\uFE0F]$/u, "")
-  )
+  const glyph = term.replace(/[\uFE0E\uFE0F]$/u, "")
+  const exact = catalog.find((e) => e.glyph === glyph)
   if (exact) return [exact]
   const code = /^(?:U\+|0x)?([a-f\d]{4,6})$/i.exec(term)
-  if (code)
-    return catalog.filter(
-      (e) => e.glyph.codePointAt(0) === Number.parseInt(code[1]!, 16)
-    )
-  const words = normalize(term).split(/\s+/)
+  if (code) {
+    const point = Number.parseInt(code[1]!, 16)
+    return catalog.filter((e) => e.glyph.codePointAt(0) === point)
+  }
+  const words = normalize(term).split(/\s+/).filter(Boolean)
+  if (!words.length) return []
   return catalog.filter((e) => words.every((word) => e.terms.includes(word)))
 }

@@ -35,18 +35,20 @@ const loaders: Record<string, () => Promise<{ default: Data }>> = {
 }
 function names(data: Data, m: typeof english, glyph: string) {
   const extra: Record<string, string> = m.extra
-  const plain = glyph.normalize("NFKC")
+  const info = data.annotations.annotations[glyph]
+  const terms = info ? [...info.tts, ...(info.default ?? [])] : []
   if (groups.powers.includes(glyph)) {
-    const label = plain.includes("⁄")
+    const plain = glyph.normalize("NFKC").replace("⁄", "/")
+    const label = plain.includes("/")
       ? extra.fraction
       : glyph >= "₀"
         ? extra.sub
         : extra.sup
-    return [label + " " + plain.replace("⁄", "/")]
+    terms.unshift(label + " " + plain)
+  } else if (extra[glyph]) {
+    terms.unshift(extra[glyph])
   }
-  if (extra[glyph]) return [extra[glyph]]
-  const info = data.annotations.annotations[glyph]!
-  return [...info.tts, ...(info.default ?? [])]
+  return terms
 }
 
 // Keep the full CLDR files out of the hydrated picker.
@@ -58,12 +60,6 @@ export async function loadSymbolCatalog(
   const en = (await loaders.en!()).default
   return Array.from(new Set(Object.values(groups).join("")), (glyph) => {
     const labels = names(local, m, glyph)
-    const category = Object.entries(groups)
-      .filter(([k, value]) => k !== "popular" && value.includes(glyph))
-      .flatMap(([k]) => [
-        m[k as keyof typeof groups],
-        english[k as keyof typeof groups],
-      ])
     return {
       glyph,
       name: labels[0]!,
@@ -71,9 +67,7 @@ export async function loadSymbolCatalog(
         "U+" +
         glyph.codePointAt(0)!.toString(16).toUpperCase().padStart(4, "0"),
       terms: normalize(
-        [
-          ...new Set([...labels, ...names(en, english, glyph), ...category]),
-        ].join(" ")
+        [...new Set([...labels, ...names(en, english, glyph)])].join(" ")
       ),
     }
   })
