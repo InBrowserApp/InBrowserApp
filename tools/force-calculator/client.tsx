@@ -43,12 +43,13 @@ export default function ForceCalculator({
     selected,
     lang
   )
+  const showSI = fields.some((k) => selected[k] !== siUnits[k])
   const copy = result
     ? [
         ...known.map((k) => m[k] + " " + input[k].trim() + " " + selected[k]),
         formula[target],
         m[target] + " " + result + " " + selected[target],
-        m.si + " " + si.join(" · "),
+        ...(showSI ? [m.si + " " + si.join(" · ")] : []),
       ].join("\n")
     : ""
 
@@ -91,9 +92,7 @@ export default function ForceCalculator({
                   setChosen(siUnits)
                   setOutputUnits(siUnits)
                 } else {
-                  const next = { ...input }
-                  for (const k of known) next[k] = ""
-                  setInput(next)
+                  setInput({ force: "", mass: "", acceleration: "" })
                 }
                 document.getElementById(id + known[0])?.focus()
               }}
@@ -165,7 +164,9 @@ export default function ForceCalculator({
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <output className="text-3xl font-semibold tabular-nums" dir="ltr">
-            {result ?? "—"}
+            <span className="sr-only">{m[target]} </span>
+            <span>{result ?? "—"}</span>
+            {result && <span className="sr-only"> {selected[target]}</span>}
           </output>
           {unit(target)}
         </div>
@@ -175,7 +176,7 @@ export default function ForceCalculator({
         >
           {formula[target]}
         </bdi>
-        {si && (
+        {showSI && si && (
           <div className="grid gap-2 border-t pt-4 text-sm">
             <h3 className="text-muted-foreground">{m.si}</h3>
             <div
