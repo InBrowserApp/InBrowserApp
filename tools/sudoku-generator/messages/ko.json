@@ -1,0 +1,18 @@
+{
+  "clues": "문제당 주어진 숫자 수",
+  "count": "페이지당 문제 수",
+  "new": "새 문제",
+  "paper": "용지 크기",
+  "letter": "미국 Letter",
+  "include": "두 번째 페이지에 답 인쇄",
+  "print": "인쇄 또는 PDF 저장",
+  "puzzles": "문제",
+  "answers": "답",
+  "puzzle": "스도쿠 {number}",
+  "generated": "학습지 {number} 준비 완료.",
+  "copy": "문제 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "hint": "각 행, 열, 3×3 구역에 숫자 1–9를 한 번씩 넣으세요.",
+  "answerDigit": "정답 {digit}"
+}

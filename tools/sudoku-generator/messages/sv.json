@@ -1,0 +1,18 @@
+{
+  "clues": "Givna siffror per pussel",
+  "count": "Pussel per sida",
+  "new": "Nya pussel",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "include": "Skriv ut facit på en andra sida",
+  "print": "Skriv ut eller spara PDF",
+  "puzzles": "Pussel",
+  "answers": "Facit",
+  "puzzle": "Sudoku {number}",
+  "generated": "Arbetsblad {number} är klart.",
+  "copy": "Kopiera pussel",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "hint": "Använd siffrorna 1–9 exakt en gång i varje rad, kolumn och 3×3-ruta.",
+  "answerDigit": "Svar {digit}"
+}

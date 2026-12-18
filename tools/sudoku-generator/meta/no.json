@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku til utskrift",
+  "description": "Lag 9×9-sudoku med én entydig løsning. Skriv ut 1, 2 eller 4 oppgaver per side på A4 eller US Letter, med valgfritt løsningsark, eller lagre som PDF."
+}

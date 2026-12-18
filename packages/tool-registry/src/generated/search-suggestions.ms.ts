@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Penjana Sudoku Boleh Cetak",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "Penyelesai Sudoku",
     slug: "sudoku-solver",
   },

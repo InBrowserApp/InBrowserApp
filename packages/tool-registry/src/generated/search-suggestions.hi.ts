@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "प्रिंट करने योग्य सुडोकू जनरेटर",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "सुडोकू सॉल्वर",
     slug: "sudoku-solver",
   },

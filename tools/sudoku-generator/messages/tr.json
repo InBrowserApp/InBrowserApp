@@ -1,0 +1,18 @@
+{
+  "clues": "Bulmaca başına verilen rakamlar",
+  "count": "Sayfa başına bulmaca",
+  "new": "Yeni bulmacalar",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "include": "Cevapları ikinci sayfaya yazdır",
+  "print": "Yazdır veya PDF kaydet",
+  "puzzles": "Bulmacalar",
+  "answers": "Cevaplar",
+  "puzzle": "Sudoku {number}",
+  "generated": "Çalışma kâğıdı {number} hazır.",
+  "copy": "Bulmacayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "hint": "Her satır, sütun ve 3×3 kutuda 1–9 rakamlarını birer kez kullanın.",
+  "answerDigit": "Cevap {digit}"
+}

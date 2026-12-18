@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku för utskrift",
+  "description": "Skapa 9×9-sudoku med en unik lösning. Skriv ut 1, 2 eller 4 pussel per sida på A4 eller US Letter, med valfritt facit, eller spara som PDF."
+}

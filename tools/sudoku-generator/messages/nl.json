@@ -1,0 +1,18 @@
+{
+  "clues": "Gegeven cijfers per puzzel",
+  "count": "Puzzels per pagina",
+  "new": "Nieuwe puzzels",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "include": "Antwoorden op een tweede pagina afdrukken",
+  "print": "Afdrukken of PDF opslaan",
+  "puzzles": "Puzzels",
+  "answers": "Antwoorden",
+  "puzzle": "Sudoku {number}",
+  "generated": "Werkblad {number} is klaar.",
+  "copy": "Puzzel kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "hint": "Gebruik de cijfers 1–9 precies één keer in elke rij, kolom en elk 3×3-blok.",
+  "answerDigit": "Antwoord {digit}"
+}

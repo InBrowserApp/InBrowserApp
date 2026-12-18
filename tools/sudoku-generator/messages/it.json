@@ -1,0 +1,18 @@
+{
+  "clues": "Cifre iniziali per schema",
+  "count": "Schemi per pagina",
+  "new": "Nuovi sudoku",
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "include": "Stampa le soluzioni su una seconda pagina",
+  "print": "Stampa o salva PDF",
+  "puzzles": "Sudoku",
+  "answers": "Soluzioni",
+  "puzzle": "Sudoku {number}",
+  "generated": "Scheda {number} pronta.",
+  "copy": "Copia sudoku",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "hint": "Usa le cifre da 1 a 9 una volta in ogni riga, colonna e riquadro 3×3.",
+  "answerDigit": "Risposta {digit}"
+}

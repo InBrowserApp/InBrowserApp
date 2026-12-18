@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "印刷できる数独ジェネレーター",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "ナンプレ解答ツール",
     slug: "sudoku-solver",
   },

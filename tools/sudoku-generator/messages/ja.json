@@ -1,0 +1,18 @@
+{
+  "clues": "各問題の与えられた数字の数",
+  "count": "1ページの問題数",
+  "new": "新しい問題",
+  "paper": "用紙サイズ",
+  "letter": "US レター",
+  "include": "2ページ目に解答を印刷",
+  "print": "印刷または PDF に保存",
+  "puzzles": "問題",
+  "answers": "解答",
+  "puzzle": "数独 {number}",
+  "generated": "ワークシート {number} の準備ができました。",
+  "copy": "問題をコピー",
+  "copied": "コピーしました",
+  "failed": "コピーに失敗しました",
+  "hint": "各行、各列、各 3×3 ブロックに 1～9 の数字を1回ずつ入れます。",
+  "answerDigit": "解答 {digit}"
+}

@@ -4369,6 +4369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Судоку для печати",
+    slug: "sudoku-generator",
+  },
+  {
+    category: "games",
     name: "Решатель судоку онлайн",
     slug: "sudoku-solver",
   },

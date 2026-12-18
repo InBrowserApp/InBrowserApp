@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de sudokus à imprimer",
+  "description": "Générez des sudokus 9×9 à solution unique. Imprimez 1, 2 ou 4 grilles par page A4 ou Lettre US, avec une page de réponses facultative, ou enregistrez-les en PDF."
+}

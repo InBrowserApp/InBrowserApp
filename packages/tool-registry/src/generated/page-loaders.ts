@@ -1092,6 +1092,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "subtitle-checker": () => import("@tool/subtitle-checker/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),
+  "sudoku-generator": () => import("@tool/sudoku-generator/page"),
   "sudoku-solver": () => import("@tool/sudoku-solver/page"),
   "sunrise-sunset-calculator": () =>
     import("@tool/sunrise-sunset-calculator/page"),

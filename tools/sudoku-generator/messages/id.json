@@ -1,0 +1,18 @@
+{
+  "clues": "Angka yang diberikan per teka-teki",
+  "count": "Teka-teki per halaman",
+  "new": "Teka-teki baru",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "include": "Cetak jawaban di halaman kedua",
+  "print": "Cetak atau simpan PDF",
+  "puzzles": "Teka-teki",
+  "answers": "Jawaban",
+  "puzzle": "Sudoku {number}",
+  "generated": "Lembar kerja {number} siap.",
+  "copy": "Salin teka-teki",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "hint": "Gunakan angka 1–9 sekali pada setiap baris, kolom, dan kotak 3×3.",
+  "answerDigit": "Jawaban {digit}"
+}

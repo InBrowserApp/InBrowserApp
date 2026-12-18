@@ -1,0 +1,4 @@
+{
+  "name": "Printable Sudoku Generator",
+  "description": "Generate 9×9 Sudoku puzzles with a unique solution. Print 1, 2 or 4 puzzles per page on A4 or US Letter, with an optional answer sheet, or save as PDF."
+}

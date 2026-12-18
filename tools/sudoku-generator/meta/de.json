@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku zum Ausdrucken",
+  "description": "Erstelle 9×9-Sudokus mit eindeutiger Lösung. Drucke 1, 2 oder 4 Rätsel pro Seite auf A4 oder US Letter, optional mit Lösungsblatt, oder speichere sie als PDF."
+}

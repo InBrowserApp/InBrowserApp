@@ -1,0 +1,18 @@
+{
+  "clues": "Podane cyfry w łamigłówce",
+  "count": "Łamigłówki na stronę",
+  "new": "Nowe łamigłówki",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "include": "Drukuj odpowiedzi na drugiej stronie",
+  "print": "Drukuj lub zapisz PDF",
+  "puzzles": "Łamigłówki",
+  "answers": "Odpowiedzi",
+  "puzzle": "Sudoku {number}",
+  "generated": "Arkusz {number} jest gotowy.",
+  "copy": "Kopiuj łamigłówkę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "hint": "Użyj cyfr 1–9 dokładnie raz w każdym wierszu, kolumnie i bloku 3×3.",
+  "answerDigit": "Odpowiedź {digit}"
+}
