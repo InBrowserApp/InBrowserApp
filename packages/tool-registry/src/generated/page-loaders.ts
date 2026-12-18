@@ -132,6 +132,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/blake3-hash-text-or-file/page"),
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "bmi-calculator": () => import("@tool/bmi-calculator/page"),
+  "bmr-calculator": () => import("@tool/bmr-calculator/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "box-plot-maker": () => import("@tool/box-plot-maker/page"),
   "bpm-detector": () => import("@tool/bpm-detector/page"),

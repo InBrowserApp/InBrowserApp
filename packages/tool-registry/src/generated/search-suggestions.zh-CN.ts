@@ -508,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmi-calculator",
   },
   {
+    category: "math",
+    name: "基础代谢率和每日总能量消耗计算器",
+    slug: "bmr-calculator",
+  },
+  {
     category: "geo",
     name: "钻孔柱状图生成器",
     slug: "borehole-log-generator",
