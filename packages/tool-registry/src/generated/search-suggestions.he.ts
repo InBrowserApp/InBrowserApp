@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "היפוך אודיו",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "הסרת קטעי שקט מהקלטות",
     slug: "audio-silence-remover",
   },

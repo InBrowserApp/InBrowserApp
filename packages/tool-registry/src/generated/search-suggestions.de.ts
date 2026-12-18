@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio umkehren",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Lange Audiopausen kürzen",
     slug: "audio-silence-remover",
   },

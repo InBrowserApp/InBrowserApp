@@ -6999,6 +6999,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-reverser",
+    category: "audio",
+    icon: "rewind",
+    tags: [
+      "reverse audio",
+      "play backwards",
+      "reverse song",
+      "reverse voice",
+      "mp3",
+      "wav",
+      "sound effects",
+    ],
+    locales: {
+      ar: {
+        name: "عكس الصوت",
+        description:
+          "شغّل أغنية أو تسجيلًا صوتيًا بالعكس. اعكس صوت MP3 أو WAV أو M4A أو FLAC أو OGG في متصفحك، وقارن النسختين ونزّل ملف WAV.",
+      },
+      de: {
+        name: "Audio umkehren",
+        description:
+          "Spiele ein Lied oder eine Sprachaufnahme rückwärts ab. Kehre MP3-, WAV-, M4A-, FLAC- oder OGG-Audio im Browser um, vergleiche beide Versionen und lade eine WAV-Datei herunter.",
+      },
+      en: {
+        name: "Audio Reverser",
+        description:
+          "Play a song or voice recording backwards. Reverse MP3, WAV, M4A, FLAC or OGG audio in your browser, compare both versions and download a WAV.",
+      },
+      es: {
+        name: "Invertir audio",
+        description:
+          "Reproduce una canción o grabación de voz al revés. Invierte audio MP3, WAV, M4A, FLAC u OGG en tu navegador, compara ambas versiones y descarga un WAV.",
+      },
+      fr: {
+        name: "Inverser un audio",
+        description:
+          "Écoutez une chanson ou un enregistrement vocal à l’envers. Inversez un audio MP3, WAV, M4A, FLAC ou OGG dans votre navigateur, comparez les deux versions et téléchargez un WAV.",
+      },
+      he: {
+        name: "היפוך אודיו",
+        description:
+          "השמיעו שיר או הקלטה מהסוף להתחלה. הפכו אודיו מסוג MP3, WAV, M4A, FLAC או OGG בדפדפן, השוו בין הגרסאות והורידו WAV.",
+      },
+      hi: {
+        name: "ऑडियो उलटें",
+        description:
+          "गाना या आवाज़ की रिकॉर्डिंग उलटी चलाएँ। ब्राउज़र में MP3, WAV, M4A, FLAC या OGG ऑडियो उलटें, दोनों संस्करणों की तुलना करें और WAV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembalik Audio",
+        description:
+          "Putar lagu atau rekaman suara secara terbalik. Balik audio MP3, WAV, M4A, FLAC, atau OGG di browser, bandingkan kedua versi, dan unduh WAV.",
+      },
+      it: {
+        name: "Invertire audio",
+        description:
+          "Riproduci un brano o una registrazione vocale al contrario. Inverti audio MP3, WAV, M4A, FLAC o OGG nel browser, confronta le versioni e scarica un WAV.",
+      },
+      ja: {
+        name: "音声逆再生ツール",
+        description:
+          "曲や音声録音を逆再生します。MP3、WAV、M4A、FLAC、OGG をブラウザ内で反転し、両方を聞き比べて WAV をダウンロードできます。",
+      },
+      ko: {
+        name: "오디오 역재생 도구",
+        description:
+          "노래나 음성 녹음을 거꾸로 재생하세요. 브라우저에서 MP3, WAV, M4A, FLAC 또는 OGG를 뒤집고 두 버전을 비교한 뒤 WAV를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembalik Audio",
+        description:
+          "Mainkan lagu atau rakaman suara secara terbalik. Terbalikkan audio MP3, WAV, M4A, FLAC atau OGG dalam pelayar, bandingkan kedua-dua versi dan muat turun WAV.",
+      },
+      nl: {
+        name: "Audio omkeren",
+        description:
+          "Speel een lied of spraakopname achterstevoren af. Keer MP3-, WAV-, M4A-, FLAC- of OGG-audio om in je browser, vergelijk beide versies en download een WAV.",
+      },
+      no: {
+        name: "Snu lyd",
+        description:
+          "Spill en sang eller et stemmeopptak baklengs. Snu MP3, WAV, M4A, FLAC eller OGG i nettleseren, sammenlign begge versjonene og last ned en WAV-fil.",
+      },
+      pl: {
+        name: "Odwracanie dźwięku",
+        description:
+          "Odtwórz utwór lub nagranie głosowe od tyłu. Odwróć dźwięk MP3, WAV, M4A, FLAC lub OGG w przeglądarce, porównaj obie wersje i pobierz WAV.",
+      },
+      pt: {
+        name: "Inverter áudio",
+        description:
+          "Reproduza uma música ou gravação de voz ao contrário. Inverta áudio MP3, WAV, M4A, FLAC ou OGG no navegador, compare as versões e baixe um WAV.",
+      },
+      ru: {
+        name: "Реверс аудио",
+        description:
+          "Воспроизведите песню или голосовую запись задом наперёд. Разверните запись в формате MP3, WAV, M4A, FLAC или OGG в браузере, сравните обе версии и скачайте WAV.",
+      },
+      sv: {
+        name: "Vänd ljud",
+        description:
+          "Spela upp en låt eller röstinspelning baklänges. Vänd MP3, WAV, M4A, FLAC eller OGG i webbläsaren, jämför båda versionerna och ladda ner en WAV-fil.",
+      },
+      th: {
+        name: "เครื่องมือเล่นเสียงย้อนกลับ",
+        description:
+          "เล่นเพลงหรือเสียงบันทึกย้อนกลับ กลับเสียง MP3, WAV, M4A, FLAC หรือ OGG ในเบราว์เซอร์ เปรียบเทียบทั้งสองเวอร์ชันและดาวน์โหลด WAV",
+      },
+      tr: {
+        name: "Ses Ters Çevirme",
+        description:
+          "Bir şarkıyı veya ses kaydını tersten dinleyin. MP3, WAV, M4A, FLAC veya OGG sesi tarayıcınızda ters çevirin, iki sürümü karşılaştırın ve WAV indirin.",
+      },
+      vi: {
+        name: "Công cụ đảo ngược âm thanh",
+        description:
+          "Phát ngược bài hát hoặc bản ghi âm. Đảo âm thanh MP3, WAV, M4A, FLAC hoặc OGG trong trình duyệt, so sánh hai phiên bản và tải WAV.",
+      },
+      "zh-CN": {
+        name: "音频倒放工具",
+        description:
+          "倒放歌曲或语音录音。在浏览器中反转 MP3、WAV、M4A、FLAC 或 OGG，比较两个版本并下载 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊倒放工具",
+        description:
+          "倒放歌曲或語音錄音。在瀏覽器中反轉 MP3、WAV、M4A、FLAC 或 OGG，比較兩個版本並下載 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-silence-remover",
     category: "audio",
     icon: "scissors",

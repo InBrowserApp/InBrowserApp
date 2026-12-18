@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Escolher arquivo de áudio",
+  "changeFile": "Alterar arquivo",
+  "dropHint": "Ou solte um arquivo de áudio aqui",
+  "privacy": "O áudio permanece no seu dispositivo.",
+  "limits": "Mono ou estéreo · Até 5 minutos · Até 48 kHz",
+  "example": "Testar um som de três notas",
+  "processing": "Invertendo áudio…",
+  "cancel": "Cancelar",
+  "ready": "O áudio invertido está pronto.",
+  "original": "Original",
+  "reversed": "Invertido",
+  "download": "Baixar WAV invertido",
+  "error": "Não foi possível inverter este arquivo. Tente outra gravação ou converta-a para WAV.",
+  "unsupported": "Escolha áudio mono ou estéreo de até 48 kHz.",
+  "tooLong": "Esta gravação excede 5 minutos. Corte-a primeiro ou escolha um trecho menor.",
+  "noPreview": "Seu navegador não consegue reproduzir o arquivo original. Você ainda pode ouvir o WAV invertido."
+}

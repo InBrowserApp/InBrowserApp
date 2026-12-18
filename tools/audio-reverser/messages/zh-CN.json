@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择音频文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖到此处",
+  "privacy": "音频保留在您的设备上。",
+  "limits": "单声道或立体声 · 最长 5 分钟 · 最高 48 kHz",
+  "example": "试试三音符示例",
+  "processing": "正在倒放音频…",
+  "cancel": "取消",
+  "ready": "倒放音频已准备好。",
+  "original": "原始音频",
+  "reversed": "倒放音频",
+  "download": "下载倒放的 WAV",
+  "error": "无法倒放此文件。请尝试其他录音或将其转换为 WAV。",
+  "unsupported": "请选择 48 kHz 或以下的单声道或立体声音频。",
+  "tooLong": "录音超过 5 分钟。请先剪辑或选择较短的片段。",
+  "noPreview": "浏览器无法播放原文件，您仍可收听倒放的 WAV。"
+}

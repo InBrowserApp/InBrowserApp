@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pembalik Audio",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Buang Jeda Senyap daripada Audio",
     slug: "audio-silence-remover",
   },

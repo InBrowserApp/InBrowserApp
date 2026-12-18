@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en lydfil her",
+  "privacy": "Lyden blir på enheten din.",
+  "limits": "Mono eller stereo · Opptil 5 minutter · Opptil 48 kHz",
+  "example": "Prøv en klang med tre toner",
+  "processing": "Snur lyden…",
+  "cancel": "Avbryt",
+  "ready": "Den snudde lyden er klar.",
+  "original": "Original",
+  "reversed": "Snudd",
+  "download": "Last ned snudd WAV",
+  "error": "Kunne ikke snu filen. Prøv et annet opptak eller konverter det til WAV.",
+  "unsupported": "Velg mono- eller stereolyd på 48 kHz eller lavere.",
+  "tooLong": "Opptaket er lengre enn 5 minutter. Klipp det først eller velg et kortere klipp.",
+  "noPreview": "Nettleseren kan ikke spille originalfilen. Du kan likevel lytte til den snudde WAV-filen."
+}

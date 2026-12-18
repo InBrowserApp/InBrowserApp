@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya buraya bir ses dosyası bırakın",
+  "privacy": "Ses cihazınızda kalır.",
+  "limits": "Mono veya stereo · En fazla 5 dakika · En fazla 48 kHz",
+  "example": "Üç notalı bir ses deneyin",
+  "processing": "Ses ters çevriliyor…",
+  "cancel": "İptal",
+  "ready": "Ters çevrilmiş ses hazır.",
+  "original": "Orijinal",
+  "reversed": "Ters çevrilmiş",
+  "download": "Ters çevrilmiş WAV dosyasını indir",
+  "error": "Bu dosya ters çevrilemedi. Başka bir kayıt deneyin veya WAV biçimine dönüştürün.",
+  "unsupported": "48 kHz veya daha düşük mono ya da stereo ses seçin.",
+  "tooLong": "Bu kayıt 5 dakikayı aşıyor. Önce kırpın veya daha kısa bir kayıt seçin.",
+  "noPreview": "Tarayıcınız orijinal dosyayı çalamıyor. Yine de ters çevrilmiş WAV dosyasını dinleyebilirsiniz."
+}

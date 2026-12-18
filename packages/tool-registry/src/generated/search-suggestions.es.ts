@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Invertir audio",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Eliminar silencios del audio",
     slug: "audio-silence-remover",
   },

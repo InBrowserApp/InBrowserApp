@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音訊倒放工具",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "音訊靜音移除",
     slug: "audio-silence-remover",
   },

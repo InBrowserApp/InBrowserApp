@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj en ljudfil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp en ljudfil här",
+  "privacy": "Ljudet stannar på din enhet.",
+  "limits": "Mono eller stereo · Högst 5 minuter · Högst 48 kHz",
+  "example": "Prova en klang med tre toner",
+  "processing": "Vänder ljudet…",
+  "cancel": "Avbryt",
+  "ready": "Det vända ljudet är klart.",
+  "original": "Original",
+  "reversed": "Vänt",
+  "download": "Ladda ner vänd WAV",
+  "error": "Filen kunde inte vändas. Prova en annan inspelning eller konvertera den till WAV.",
+  "unsupported": "Välj mono- eller stereoljud på högst 48 kHz.",
+  "tooLong": "Inspelningen är längre än 5 minuter. Klipp den först eller välj ett kortare klipp.",
+  "noPreview": "Webbläsaren kan inte spela originalfilen. Du kan ändå lyssna på den vända WAV-filen."
+}

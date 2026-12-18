@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Vänd ljud",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Ta bort tystnad ur ljud",
     slug: "audio-silence-remover",
   },

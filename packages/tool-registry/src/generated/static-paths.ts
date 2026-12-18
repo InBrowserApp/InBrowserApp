@@ -4970,6 +4970,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-reverser",
+    language: "ar",
+  },
+  {
+    slug: "audio-reverser",
+    language: "de",
+  },
+  {
+    slug: "audio-reverser",
+    language: "en",
+  },
+  {
+    slug: "audio-reverser",
+    language: "es",
+  },
+  {
+    slug: "audio-reverser",
+    language: "fr",
+  },
+  {
+    slug: "audio-reverser",
+    language: "he",
+  },
+  {
+    slug: "audio-reverser",
+    language: "hi",
+  },
+  {
+    slug: "audio-reverser",
+    language: "id",
+  },
+  {
+    slug: "audio-reverser",
+    language: "it",
+  },
+  {
+    slug: "audio-reverser",
+    language: "ja",
+  },
+  {
+    slug: "audio-reverser",
+    language: "ko",
+  },
+  {
+    slug: "audio-reverser",
+    language: "ms",
+  },
+  {
+    slug: "audio-reverser",
+    language: "nl",
+  },
+  {
+    slug: "audio-reverser",
+    language: "no",
+  },
+  {
+    slug: "audio-reverser",
+    language: "pl",
+  },
+  {
+    slug: "audio-reverser",
+    language: "pt",
+  },
+  {
+    slug: "audio-reverser",
+    language: "ru",
+  },
+  {
+    slug: "audio-reverser",
+    language: "sv",
+  },
+  {
+    slug: "audio-reverser",
+    language: "th",
+  },
+  {
+    slug: "audio-reverser",
+    language: "tr",
+  },
+  {
+    slug: "audio-reverser",
+    language: "vi",
+  },
+  {
+    slug: "audio-reverser",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-reverser",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-silence-remover",
     language: "ar",
   },

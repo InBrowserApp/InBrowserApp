@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih file audio",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau jatuhkan file audio di sini",
+  "privacy": "Audio tetap di perangkat Anda.",
+  "limits": "Mono atau stereo · Hingga 5 menit · Hingga 48 kHz",
+  "example": "Coba denting tiga nada",
+  "processing": "Membalik audio…",
+  "cancel": "Batal",
+  "ready": "Audio terbalik siap.",
+  "original": "Asli",
+  "reversed": "Terbalik",
+  "download": "Unduh WAV terbalik",
+  "error": "File ini tidak dapat dibalik. Coba rekaman lain atau konversikan ke WAV.",
+  "unsupported": "Pilih audio mono atau stereo pada 48 kHz atau lebih rendah.",
+  "tooLong": "Rekaman ini melebihi 5 menit. Pangkas dahulu atau pilih klip yang lebih pendek.",
+  "noPreview": "Browser tidak dapat memutar file asli. Anda masih dapat mendengarkan WAV terbalik."
+}
