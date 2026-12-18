@@ -17,5 +17,6 @@
   "failed": "Không thể sao chép",
   "clear": "Xóa",
   "example": "Tải ví dụ",
-  "swap": "Dùng kết quả làm đầu vào"
+  "swap": "Dùng kết quả làm đầu vào",
+  "decodedLong": "Văn bản sau khi chuyển đổi dài quá 200 ký tự. Hãy nhập ít từ mã hơn."
 }

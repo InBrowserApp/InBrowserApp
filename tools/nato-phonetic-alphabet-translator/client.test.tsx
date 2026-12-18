@@ -31,10 +31,10 @@ test("does not silently change non-ASCII letters or unknown tokens", () => {
     position: 2,
   })
   expect(translate("A".repeat(201), "encode").error).toBe("long")
-  expect(translate("Alfa ".repeat(201), "decode").error).toBe("long")
+  expect(translate("Alfa ".repeat(201), "decode").error).toBe("decodedLong")
   expect(translate(" ".repeat(2501), "decode").error).toBe("long")
 })
-test("switches directions, reports invalid input and copies only a valid result", () => {
+test("switches directions, reports invalid input and disables actions for invalid results", () => {
   render(<Generator lang="en" messages={m} />)
   const button = (name: string) => screen.getByRole("button", { name })
   const input = screen.getByRole("textbox")
@@ -48,7 +48,18 @@ test("switches directions, reports invalid input and copies only a valid result"
   fireEvent.click(button(m.clear))
   fireEvent.click(button(m.example))
   screen.getByText("AL BX")
-  fireEvent.change(input, { target: { value: "Alfa typo" } })
+  for (const value of ["A", "Al", "Alf", "Alfa", "Alfa B", "Alfa X-"]) {
+    fireEvent.change(input, { target: { value } })
+    expect(screen.queryByRole("alert")).toBeNull()
+  }
+  expect(button(m.copy)).toHaveProperty("disabled", true)
+  fireEvent.blur(input)
+  screen.getByRole("alert")
+  fireEvent.focus(input)
+  for (const value of ["Alfa B ", "B B", "Alfa typo"]) {
+    fireEvent.change(input, { target: { value } })
+    screen.getByRole("alert")
+  }
   screen.getByText(m.unknown.replace("{position}", "2"))
   expect(button(m.swap)).toHaveProperty("disabled", true)
   fireEvent.click(screen.getByLabelText(m.encode))

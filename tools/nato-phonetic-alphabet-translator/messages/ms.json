@@ -17,5 +17,6 @@
   "failed": "Tidak dapat menyalin",
   "clear": "Kosongkan",
   "example": "Muat contoh",
-  "swap": "Gunakan hasil sebagai input"
+  "swap": "Gunakan hasil sebagai input",
+  "decodedLong": "Teks yang terhasil melebihi 200 aksara. Kurangkan bilangan perkataan kod."
 }

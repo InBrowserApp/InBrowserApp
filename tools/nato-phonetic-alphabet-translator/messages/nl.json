@@ -17,5 +17,6 @@
   "failed": "Kopiëren mislukt",
   "clear": "Wissen",
   "example": "Voorbeeld laden",
-  "swap": "Resultaat als invoer gebruiken"
+  "swap": "Resultaat als invoer gebruiken",
+  "decodedLong": "De omgezette tekst is langer dan 200 tekens. Voer minder codewoorden in."
 }

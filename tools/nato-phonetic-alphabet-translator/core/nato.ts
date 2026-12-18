@@ -26,6 +26,16 @@ export const alphabet = {
   Y: "Yankee",
   Z: "Zulu",
 }
+const symbols = {
+  "@": "At",
+  ".": "Dot",
+  "-": "Dash",
+  _: "Underscore",
+  "+": "Plus",
+  "/": "Slash",
+  "'": "Apostrophe",
+}
+export const symbolList = Object.keys(symbols).join(" ")
 export const extra = {
   0: "Zero",
   1: "One",
@@ -37,13 +47,7 @@ export const extra = {
   7: "Seven",
   8: "Eight",
   9: "Nine",
-  "@": "At",
-  ".": "Dot",
-  "-": "Dash",
-  _: "Underscore",
-  "+": "Plus",
-  "/": "Slash",
-  "'": "Apostrophe",
+  ...symbols,
 }
 const words = new Map(Object.entries({ ...alphabet, ...extra }))
 const characters = new Map([...words].map(([c, w]) => [w.toLowerCase(), c]))
@@ -52,16 +56,19 @@ characters.set("juliet", "J")
 characters.set("xray", "X")
 characters.set("niner", "9")
 
+const codeWords = [...characters.keys()]
+
 export type Mode = "encode" | "decode"
 type Translation =
   | { value: string; error?: never }
-  | {
-      error: "unsupported" | "unknown" | "long"
-      position?: number
-      value?: never
-    }
+  | { error: "unsupported" | "unknown"; position: number; value?: never }
+  | { error: "long" | "decodedLong"; value?: never }
 
-export function translate(raw: string, mode: Mode): Translation {
+export function translate(
+  raw: string,
+  mode: Mode,
+  editing = false
+): Translation {
   if (raw.length > (mode === "encode" ? 200 : 2500)) return { error: "long" }
   if (mode === "encode") {
     const tokens: string[] = []
@@ -82,18 +89,30 @@ export function translate(raw: string, mode: Mode): Translation {
   }
   let value = ""
   let position = 0
-  for (const group of raw.split("/")) {
-    const tokens = group.match(/\S+/g)
-    if (!tokens) continue
-    if (value) value += " "
-    for (const token of tokens) {
-      position++
-      const c =
-        /^[A-Za-z-]+$/.test(token) && characters.get(token.toLowerCase())
-      if (!c) return { error: "unknown", position }
-      value += c
+  let space = false
+  for (const match of raw.matchAll(/[^\s/]+|\//g)) {
+    const token = match[0]
+    if (token === "/") {
+      space = true
+      continue
     }
+    position++
+    const word = /^[A-Za-z-]+$/.test(token) ? token.toLowerCase() : ""
+    const c = characters.get(word)
+    if (!c) {
+      if (
+        editing &&
+        word &&
+        match.index + token.length === raw.length &&
+        codeWords.some((w) => w.startsWith(word))
+      )
+        return { value: "" }
+      return { error: "unknown", position }
+    }
+    if (space && value) value += " "
+    value += c
+    space = false
   }
-  if (value.length > 200) return { error: "long" }
+  if (value.length > 200) return { error: "decodedLong" }
   return { value }
 }

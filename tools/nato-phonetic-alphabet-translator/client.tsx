@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser, ArrowLeftRight } from "@workspace/ui/icons"
-import { alphabet, extra, translate, type Mode } from "./core/nato"
+import { alphabet, extra, symbolList, translate, type Mode } from "./core/nato"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -51,18 +51,19 @@ export default function NatoPhoneticAlphabetTranslator({
   const id = useId()
   const input = useRef<HTMLTextAreaElement>(null)
   const text = inputs[mode]
-  const result = translate(text, mode)
+  const [editing, setEditing] = useState(false)
+  const result = translate(text, mode, editing)
   const encode = mode === "encode"
   const other = encode ? "decode" : "encode"
   const hint = encode ? m.hint : m.decodeHint
   const error =
     result.error &&
-    (result.error === "long"
-      ? m.long
-      : m[result.error].replace(
+    ("position" in result
+      ? m[result.error].replace(
           "{position}",
-          result.position!.toLocaleString(lang)
-        ))
+          result.position.toLocaleString(lang)
+        )
+      : m[result.error])
   function edit(value: string) {
     setInputs({ ...inputs, [mode]: value })
   }
@@ -109,11 +110,15 @@ export default function NatoPhoneticAlphabetTranslator({
               dir="ltr"
               ref={input}
               value={text}
+              onFocus={() => setEditing(true)}
+              onBlur={() => setEditing(false)}
               onChange={(e) => edit(e.target.value)}
               aria-invalid={!!error}
               aria-describedby={id + "hint"}
               spellCheck={false}
               autoCapitalize="off"
+              autoCorrect="off"
+              autoComplete="off"
               placeholder={examples[mode]}
               className="field-sizing-fixed min-h-28 text-base md:min-h-36 md:text-base"
             />
@@ -132,7 +137,7 @@ export default function NatoPhoneticAlphabetTranslator({
                   <>
                     {" "}
                     <bdi dir="ltr" className="font-mono text-foreground">
-                      {Object.keys(extra).slice(10).join(" ")}
+                      {symbolList}
                     </bdi>
                   </>
                 )}
@@ -152,7 +157,11 @@ export default function NatoPhoneticAlphabetTranslator({
               />
             </div>
             <div
-              className="max-h-80 min-h-28 overflow-auto rounded-lg bg-muted/60 p-3 md:min-h-36"
+              className="max-h-80 min-h-28 overflow-auto rounded-lg bg-muted/60 p-3 focus-visible:outline-2 focus-visible:outline-offset-2 md:min-h-36"
+              role="region"
+              aria-label={encode ? m.words : m.text}
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Let keyboard users scroll long translations.
+              tabIndex={0}
               aria-live="polite"
             >
               {result.value ? (

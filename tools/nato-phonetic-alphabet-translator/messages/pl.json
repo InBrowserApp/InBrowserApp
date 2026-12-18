@@ -17,5 +17,6 @@
   "failed": "Nie udało się skopiować",
   "clear": "Wyczyść",
   "example": "Wczytaj przykład",
-  "swap": "Użyj wyniku jako danych wejściowych"
+  "swap": "Użyj wyniku jako danych wejściowych",
+  "decodedLong": "Otrzymany tekst przekracza 200 znaków. Wpisz mniej słów kodowych."
 }

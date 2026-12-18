@@ -17,5 +17,6 @@
   "failed": "Kunde inte kopiera",
   "clear": "Rensa",
   "example": "Ladda exempel",
-  "swap": "Använd resultatet som indata"
+  "swap": "Använd resultatet som indata",
+  "decodedLong": "Den omvandlade texten är längre än 200 tecken. Ange färre kodord."
 }

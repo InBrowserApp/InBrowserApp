@@ -17,5 +17,6 @@
   "failed": "Could not copy",
   "clear": "Clear",
   "example": "Load example",
-  "swap": "Use result as input"
+  "swap": "Use result as input",
+  "decodedLong": "The decoded text exceeds 200 characters. Enter fewer code words."
 }

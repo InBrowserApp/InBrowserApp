@@ -17,5 +17,6 @@
   "failed": "Kopieren fehlgeschlagen",
   "clear": "Löschen",
   "example": "Beispiel laden",
-  "swap": "Ergebnis als Eingabe verwenden"
+  "swap": "Ergebnis als Eingabe verwenden",
+  "decodedLong": "Der entschlüsselte Text ist länger als 200 Zeichen. Kürze die Liste der Codewörter."
 }

@@ -17,5 +17,6 @@
   "failed": "Kopyalanamadı",
   "clear": "Temizle",
   "example": "Örneği yükle",
-  "swap": "Sonucu girdi olarak kullan"
+  "swap": "Sonucu girdi olarak kullan",
+  "decodedLong": "Dönüştürülen metin 200 karakteri aşıyor. Daha az kod sözcüğü girin."
 }

@@ -17,5 +17,6 @@
   "failed": "Não foi possível copiar",
   "clear": "Limpar",
   "example": "Carregar exemplo",
-  "swap": "Usar resultado como entrada"
+  "swap": "Usar resultado como entrada",
+  "decodedLong": "O texto resultante ultrapassa 200 caracteres. Insira menos palavras de código."
 }

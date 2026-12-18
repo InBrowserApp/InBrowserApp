@@ -17,5 +17,6 @@
   "failed": "Kunne ikke kopiere",
   "clear": "Tøm",
   "example": "Last inn eksempel",
-  "swap": "Bruk resultatet som inndata"
+  "swap": "Bruk resultatet som inndata",
+  "decodedLong": "Teksten blir lengre enn 200 tegn. Skriv inn færre kodeord."
 }

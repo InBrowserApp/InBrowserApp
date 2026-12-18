@@ -17,5 +17,6 @@
   "failed": "Gagal menyalin",
   "clear": "Hapus",
   "example": "Muat contoh",
-  "swap": "Gunakan hasil sebagai masukan"
+  "swap": "Gunakan hasil sebagai masukan",
+  "decodedLong": "Teks hasil konversi melebihi 200 karakter. Kurangi jumlah kata kode."
 }
