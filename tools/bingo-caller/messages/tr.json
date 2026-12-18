@@ -1,0 +1,21 @@
+{
+  "game": "Oyun",
+  "b75": "75 toplu bingo",
+  "b90": "90 toplu bingo",
+  "interval": "Otomatik çekiliş aralığı",
+  "seconds": "{n} saniye",
+  "next": "Sonraki sayıyı çek",
+  "auto": "Otomatik çekiliş",
+  "pause": "Duraklat",
+  "newGame": "Yeni oyun",
+  "undo": "Oyunu geri yükle",
+  "open": "Tam ekran",
+  "close": "Tam ekrandan çık",
+  "current": "Son çekilen",
+  "recent": "Önceki sayılar",
+  "board": "Bingo panosu",
+  "progress": "{total} sayıdan {n} tanesi çekildi",
+  "history": "Tüm çekilişler sırayla",
+  "done": "Tüm sayılar çekildi",
+  "failed": "Sayı çekilemedi. Web Crypto destekleyen bir tarayıcıyla tekrar deneyin."
+}

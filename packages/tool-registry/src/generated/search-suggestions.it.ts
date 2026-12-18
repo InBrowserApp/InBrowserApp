@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Estrazione numeri bingo online",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Generatore di cartelle per il bingo",
     slug: "bingo-card-generator",
   },

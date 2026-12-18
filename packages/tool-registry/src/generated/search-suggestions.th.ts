@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "เครื่องสุ่มเลขบิงโกออนไลน์",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "เครื่องมือสร้างการ์ดบิงโก",
     slug: "bingo-card-generator",
   },

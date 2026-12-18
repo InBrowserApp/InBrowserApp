@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "מחולל מספרי בינגו מקוון",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "מחולל כרטיסי בינגו",
     slug: "bingo-card-generator",
   },

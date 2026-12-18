@@ -1,0 +1,21 @@
+{
+  "game": "Spel",
+  "b75": "75-ballenbingo",
+  "b90": "90-ballenbingo",
+  "interval": "Interval automatisch trekken",
+  "seconds": "{n} seconden",
+  "next": "Volgende trekken",
+  "auto": "Automatisch trekken",
+  "pause": "Pauzeren",
+  "newGame": "Nieuw spel",
+  "undo": "Spel herstellen",
+  "open": "Volledig scherm",
+  "close": "Volledig scherm sluiten",
+  "current": "Laatst getrokken",
+  "recent": "Eerdere trekkingen",
+  "board": "Bingobord",
+  "progress": "{n} van {total} getrokken",
+  "history": "Alle trekkingen op volgorde",
+  "done": "Alle nummers getrokken",
+  "failed": "Nummer trekken mislukt. Probeer een browser met Web Crypto-ondersteuning."
+}

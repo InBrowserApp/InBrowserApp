@@ -12538,6 +12538,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-formatter", "cbor-messagepack-converter"],
   },
   {
+    slug: "bingo-caller",
+    category: "games",
+    secondaryCategories: ["random"],
+    icon: "circle-dot",
+    tags: [
+      "online bingo caller",
+      "bingo number generator",
+      "75 ball bingo",
+      "90 ball bingo",
+      "bingo board",
+      "bingo flashboard",
+      "random draw",
+    ],
+    locales: {
+      ar: {
+        name: "ساحب أرقام بينغو أونلاين",
+        description:
+          "أدر لعبة بينغو من 75 أو 90 كرة. اسحب أرقامًا دون تكرار واضبط السحب التلقائي واعرض آخر رقم ولوحة الأرقام بملء الشاشة.",
+      },
+      de: {
+        name: "Online-Bingo-Ziehung",
+        description:
+          "Leite ein 75- oder 90-Ball-Bingospiel. Ziehe Zahlen ohne Wiederholung, stelle ein automatisches Intervall ein und zeige die letzte Zahl und die markierte Tafel im Vollbild.",
+      },
+      en: {
+        name: "Online Bingo Caller",
+        description:
+          "Host a 75-ball or 90-ball bingo game. Draw numbers without repeats, set an automatic interval and show the latest call and marked board in full screen.",
+      },
+      es: {
+        name: "Generador de números de bingo online",
+        description:
+          "Organiza una partida de bingo de 75 o 90 bolas. Extrae números sin repetir, ajusta el intervalo automático y muestra el último número y el tablero marcado a pantalla completa.",
+      },
+      fr: {
+        name: "Tirage de bingo en ligne",
+        description:
+          "Organisez une partie de bingo à 75 ou 90 boules. Tirez les numéros sans répétition, réglez un intervalle automatique et affichez le dernier numéro et la grille en plein écran.",
+      },
+      he: {
+        name: "מחולל מספרי בינגו מקוון",
+        description:
+          "נהלו משחק בינגו של 75 או 90 כדורים. הגרילו מספרים ללא חזרות, הגדירו מרווח אוטומטי והציגו את המספר האחרון והלוח במסך מלא.",
+      },
+      hi: {
+        name: "ऑनलाइन बिंगो कॉलर",
+        description:
+          "75 या 90 गेंदों वाला बिंगो खेल चलाएँ। बिना दोहराव नंबर निकालें, स्वचालित अंतराल सेट करें और पूरा बोर्ड फ़ुल स्क्रीन में दिखाएँ।",
+      },
+      id: {
+        name: "Pemanggil Bingo Online",
+        description:
+          "Pandu bingo 75 atau 90 bola. Undi angka tanpa pengulangan, atur interval otomatis, dan tampilkan angka terbaru serta papan dalam layar penuh.",
+      },
+      it: {
+        name: "Estrazione numeri bingo online",
+        description:
+          "Organizza una partita di bingo a 75 o 90 palline. Estrai numeri senza ripetizioni, imposta un intervallo automatico e mostra l’ultimo numero e il tabellone a schermo intero.",
+      },
+      ja: {
+        name: "オンラインビンゴ抽選機",
+        description:
+          "75球または90球のビンゴを開催。重複なしで番号を抽選し、間隔を設定して全画面に表示できます。",
+      },
+      ko: {
+        name: "온라인 빙고 추첨기",
+        description:
+          "75볼 또는 90볼 빙고를 진행하세요. 중복 없이 번호를 뽑고 자동 간격과 전체 화면을 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemanggil Bingo Dalam Talian",
+        description:
+          "Kendalikan bingo 75 atau 90 bola. Cabut nombor tanpa pengulangan, tetapkan sela automatik dan paparkan nombor terkini serta papan dalam skrin penuh.",
+      },
+      nl: {
+        name: "Online bingotrekker",
+        description:
+          "Organiseer 75- of 90-ballenbingo. Trek nummers zonder herhaling, stel een automatisch interval in en toon het laatste nummer en het gemarkeerde bord op volledig scherm.",
+      },
+      no: {
+        name: "Bingotrekker på nett",
+        description:
+          "Led et spill med 75- eller 90-tallsbingo. Trekk tall uten gjentakelser, velg automatisk intervall og vis siste tall og markert tavle i fullskjerm.",
+      },
+      pl: {
+        name: "Losowanie liczb bingo online",
+        description:
+          "Poprowadź grę w bingo 75- lub 90-kulowe. Losuj liczby bez powtórzeń, ustaw odstęp automatycznego losowania i wyświetl tablicę na pełnym ekranie.",
+      },
+      pt: {
+        name: "Sorteador de bingo online",
+        description:
+          "Organize um bingo de 75 ou 90 bolas. Sorteie números sem repetição, defina um intervalo automático e mostre o último número e o painel em tela cheia.",
+      },
+      ru: {
+        name: "Онлайн-ведущий бинго",
+        description:
+          "Проводите бинго на 75 или 90 шаров. Выбирайте номера без повторений, задавайте интервал и показывайте последний номер и отмеченное табло на весь экран.",
+      },
+      sv: {
+        name: "Bingoutropare online",
+        description:
+          "Led ett bingospel med 75 eller 90 bollar. Dra nummer utan upprepning, ställ in automatiskt intervall och visa senaste numret och tavlan i helskärm.",
+      },
+      th: {
+        name: "เครื่องสุ่มเลขบิงโกออนไลน์",
+        description:
+          "จัดเกมบิงโก 75 หรือ 90 ลูก สุ่มเลขไม่ซ้ำ ตั้งช่วงเวลาอัตโนมัติและแสดงกระดานเต็มหน้าจอ",
+      },
+      tr: {
+        name: "Çevrimiçi Bingo Sayı Çekici",
+        description:
+          "75 veya 90 toplu bir bingo oyunu yönetin. Sayıları tekrarsız çekin, otomatik aralık ayarlayın ve son sayıyla işaretli panoyu tam ekranda gösterin.",
+      },
+      vi: {
+        name: "Công cụ gọi số bingo trực tuyến",
+        description:
+          "Tổ chức bingo 75 hoặc 90 bóng, rút số không lặp, đặt khoảng tự động và hiển thị bảng toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "在线宾果抽号器",
+        description:
+          "主持 75 球或 90 球宾果游戏，不重复抽号，设置自动间隔并全屏显示号码和棋盘。",
+      },
+      "zh-TW": {
+        name: "線上賓果抽號器",
+        description:
+          "主持 75 球或 90 球賓果遊戲，不重複抽號，設定自動間隔並全螢幕顯示號碼和棋盤。",
+      },
+    },
+    relatedTools: [
+      "bingo-card-generator",
+      "random-number-generator",
+      "list-randomizer",
+      "online-scoreboard",
+    ],
+  },
+  {
     slug: "bingo-card-generator",
     category: "games",
     secondaryCategories: ["random", "pdf"],
@@ -149110,6 +149248,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["binary-data-formats"],
     relatedTools: ["json-formatter", "cbor-messagepack-converter"],
+  },
+  "bingo-caller": {
+    slug: "bingo-caller",
+    category: "games",
+    secondaryCategories: ["random"],
+    icon: "circle-dot",
+    tags: [
+      "online bingo caller",
+      "bingo number generator",
+      "75 ball bingo",
+      "90 ball bingo",
+      "bingo board",
+      "bingo flashboard",
+      "random draw",
+    ],
+    locales: {
+      ar: {
+        name: "ساحب أرقام بينغو أونلاين",
+        description:
+          "أدر لعبة بينغو من 75 أو 90 كرة. اسحب أرقامًا دون تكرار واضبط السحب التلقائي واعرض آخر رقم ولوحة الأرقام بملء الشاشة.",
+      },
+      de: {
+        name: "Online-Bingo-Ziehung",
+        description:
+          "Leite ein 75- oder 90-Ball-Bingospiel. Ziehe Zahlen ohne Wiederholung, stelle ein automatisches Intervall ein und zeige die letzte Zahl und die markierte Tafel im Vollbild.",
+      },
+      en: {
+        name: "Online Bingo Caller",
+        description:
+          "Host a 75-ball or 90-ball bingo game. Draw numbers without repeats, set an automatic interval and show the latest call and marked board in full screen.",
+      },
+      es: {
+        name: "Generador de números de bingo online",
+        description:
+          "Organiza una partida de bingo de 75 o 90 bolas. Extrae números sin repetir, ajusta el intervalo automático y muestra el último número y el tablero marcado a pantalla completa.",
+      },
+      fr: {
+        name: "Tirage de bingo en ligne",
+        description:
+          "Organisez une partie de bingo à 75 ou 90 boules. Tirez les numéros sans répétition, réglez un intervalle automatique et affichez le dernier numéro et la grille en plein écran.",
+      },
+      he: {
+        name: "מחולל מספרי בינגו מקוון",
+        description:
+          "נהלו משחק בינגו של 75 או 90 כדורים. הגרילו מספרים ללא חזרות, הגדירו מרווח אוטומטי והציגו את המספר האחרון והלוח במסך מלא.",
+      },
+      hi: {
+        name: "ऑनलाइन बिंगो कॉलर",
+        description:
+          "75 या 90 गेंदों वाला बिंगो खेल चलाएँ। बिना दोहराव नंबर निकालें, स्वचालित अंतराल सेट करें और पूरा बोर्ड फ़ुल स्क्रीन में दिखाएँ।",
+      },
+      id: {
+        name: "Pemanggil Bingo Online",
+        description:
+          "Pandu bingo 75 atau 90 bola. Undi angka tanpa pengulangan, atur interval otomatis, dan tampilkan angka terbaru serta papan dalam layar penuh.",
+      },
+      it: {
+        name: "Estrazione numeri bingo online",
+        description:
+          "Organizza una partita di bingo a 75 o 90 palline. Estrai numeri senza ripetizioni, imposta un intervallo automatico e mostra l’ultimo numero e il tabellone a schermo intero.",
+      },
+      ja: {
+        name: "オンラインビンゴ抽選機",
+        description:
+          "75球または90球のビンゴを開催。重複なしで番号を抽選し、間隔を設定して全画面に表示できます。",
+      },
+      ko: {
+        name: "온라인 빙고 추첨기",
+        description:
+          "75볼 또는 90볼 빙고를 진행하세요. 중복 없이 번호를 뽑고 자동 간격과 전체 화면을 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemanggil Bingo Dalam Talian",
+        description:
+          "Kendalikan bingo 75 atau 90 bola. Cabut nombor tanpa pengulangan, tetapkan sela automatik dan paparkan nombor terkini serta papan dalam skrin penuh.",
+      },
+      nl: {
+        name: "Online bingotrekker",
+        description:
+          "Organiseer 75- of 90-ballenbingo. Trek nummers zonder herhaling, stel een automatisch interval in en toon het laatste nummer en het gemarkeerde bord op volledig scherm.",
+      },
+      no: {
+        name: "Bingotrekker på nett",
+        description:
+          "Led et spill med 75- eller 90-tallsbingo. Trekk tall uten gjentakelser, velg automatisk intervall og vis siste tall og markert tavle i fullskjerm.",
+      },
+      pl: {
+        name: "Losowanie liczb bingo online",
+        description:
+          "Poprowadź grę w bingo 75- lub 90-kulowe. Losuj liczby bez powtórzeń, ustaw odstęp automatycznego losowania i wyświetl tablicę na pełnym ekranie.",
+      },
+      pt: {
+        name: "Sorteador de bingo online",
+        description:
+          "Organize um bingo de 75 ou 90 bolas. Sorteie números sem repetição, defina um intervalo automático e mostre o último número e o painel em tela cheia.",
+      },
+      ru: {
+        name: "Онлайн-ведущий бинго",
+        description:
+          "Проводите бинго на 75 или 90 шаров. Выбирайте номера без повторений, задавайте интервал и показывайте последний номер и отмеченное табло на весь экран.",
+      },
+      sv: {
+        name: "Bingoutropare online",
+        description:
+          "Led ett bingospel med 75 eller 90 bollar. Dra nummer utan upprepning, ställ in automatiskt intervall och visa senaste numret och tavlan i helskärm.",
+      },
+      th: {
+        name: "เครื่องสุ่มเลขบิงโกออนไลน์",
+        description:
+          "จัดเกมบิงโก 75 หรือ 90 ลูก สุ่มเลขไม่ซ้ำ ตั้งช่วงเวลาอัตโนมัติและแสดงกระดานเต็มหน้าจอ",
+      },
+      tr: {
+        name: "Çevrimiçi Bingo Sayı Çekici",
+        description:
+          "75 veya 90 toplu bir bingo oyunu yönetin. Sayıları tekrarsız çekin, otomatik aralık ayarlayın ve son sayıyla işaretli panoyu tam ekranda gösterin.",
+      },
+      vi: {
+        name: "Công cụ gọi số bingo trực tuyến",
+        description:
+          "Tổ chức bingo 75 hoặc 90 bóng, rút số không lặp, đặt khoảng tự động và hiển thị bảng toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "在线宾果抽号器",
+        description:
+          "主持 75 球或 90 球宾果游戏，不重复抽号，设置自动间隔并全屏显示号码和棋盘。",
+      },
+      "zh-TW": {
+        name: "線上賓果抽號器",
+        description:
+          "主持 75 球或 90 球賓果遊戲，不重複抽號，設定自動間隔並全螢幕顯示號碼和棋盤。",
+      },
+    },
+    relatedTools: [
+      "bingo-card-generator",
+      "random-number-generator",
+      "list-randomizer",
+      "online-scoreboard",
+    ],
   },
   "bingo-card-generator": {
     slug: "bingo-card-generator",

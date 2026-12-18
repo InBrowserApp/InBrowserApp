@@ -1,0 +1,21 @@
+{
+  "game": "Jogo",
+  "b75": "Bingo de 75 bolas",
+  "b90": "Bingo de 90 bolas",
+  "interval": "Intervalo do sorteio automático",
+  "seconds": "{n} segundos",
+  "next": "Sortear próximo",
+  "auto": "Sorteio automático",
+  "pause": "Pausar",
+  "newGame": "Novo jogo",
+  "undo": "Restaurar jogo",
+  "open": "Tela cheia",
+  "close": "Sair da tela cheia",
+  "current": "Último número",
+  "recent": "Números anteriores",
+  "board": "Painel do bingo",
+  "progress": "Números sorteados · {n} de {total}",
+  "history": "Todos os sorteios em ordem",
+  "done": "Todos os números foram sorteados",
+  "failed": "Não foi possível sortear um número. Tente novamente em um navegador compatível com Web Crypto."
+}

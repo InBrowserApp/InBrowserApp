@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Онлайн-ведущий бинго",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Генератор карточек бинго",
     slug: "bingo-card-generator",
   },

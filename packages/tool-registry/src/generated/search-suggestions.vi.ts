@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Công cụ gọi số bingo trực tuyến",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Trình tạo thẻ bingo",
     slug: "bingo-card-generator",
   },

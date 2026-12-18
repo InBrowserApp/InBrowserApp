@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Pemanggil Bingo Dalam Talian",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Penjana Kad Bingo",
     slug: "bingo-card-generator",
   },

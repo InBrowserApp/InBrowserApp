@@ -1,0 +1,21 @@
+{
+  "game": "Trò chơi",
+  "b75": "Bingo 75 bóng",
+  "b90": "Bingo 90 bóng",
+  "interval": "Khoảng rút tự động",
+  "seconds": "{n} giây",
+  "next": "Rút số tiếp theo",
+  "auto": "Rút tự động",
+  "pause": "Tạm dừng",
+  "newGame": "Trò chơi mới",
+  "undo": "Khôi phục trò chơi",
+  "open": "Toàn màn hình",
+  "close": "Thoát toàn màn hình",
+  "current": "Số mới nhất",
+  "recent": "Các số trước",
+  "board": "Bảng bingo",
+  "progress": "Đã rút {n} trên {total}",
+  "history": "Tất cả số theo thứ tự",
+  "done": "Đã rút hết số",
+  "failed": "Không thể rút số. Hãy thử lại trong trình duyệt hỗ trợ Web Crypto."
+}

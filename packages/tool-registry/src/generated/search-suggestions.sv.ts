@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Bingoutropare online",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Skapa bingobrickor",
     slug: "bingo-card-generator",
   },

@@ -1,0 +1,21 @@
+{
+  "game": "Spill",
+  "b75": "75-tallsbingo",
+  "b90": "90-tallsbingo",
+  "interval": "Intervall for automatisk trekning",
+  "seconds": "{n} sekunder",
+  "next": "Trekk neste",
+  "auto": "Automatisk trekning",
+  "pause": "Pause",
+  "newGame": "Nytt spill",
+  "undo": "Gjenopprett spill",
+  "open": "Fullskjerm",
+  "close": "Avslutt fullskjerm",
+  "current": "Siste tall",
+  "recent": "Tidligere tall",
+  "board": "Bingotavle",
+  "progress": "{n} av {total} trukket",
+  "history": "Alle tall i rekkefølge",
+  "done": "Alle tall er trukket",
+  "failed": "Kunne ikke trekke et tall. Prøv en nettleser med støtte for Web Crypto."
+}
