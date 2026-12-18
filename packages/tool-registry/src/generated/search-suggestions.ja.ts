@@ -508,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmi-calculator",
   },
   {
+    category: "math",
+    name: "基礎代謝量・総消費エネルギー計算機",
+    slug: "bmr-calculator",
+  },
+  {
     category: "geo",
     name: "ボーリング柱状図作成ツール",
     slug: "borehole-log-generator",

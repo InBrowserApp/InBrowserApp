@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
-import { blank, calculate, example } from "./core/bmi"
+import { blank, example } from "@workspace/body-measurements"
+import { calculate } from "./core/bmi"
 import Calculator from "./client"
 import m from "./messages/en.json"
 afterEach(cleanup)

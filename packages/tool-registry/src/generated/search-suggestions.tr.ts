@@ -508,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmi-calculator",
   },
   {
+    category: "math",
+    name: "Bazal Metabolizma ve Günlük Enerji Hesaplayıcı",
+    slug: "bmr-calculator",
+  },
+  {
     category: "geo",
     name: "Sondaj Logu Oluşturma Aracı",
     slug: "borehole-log-generator",

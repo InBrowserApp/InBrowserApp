@@ -9294,6 +9294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bmr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "de",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "en",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "es",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "he",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "id",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "it",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "no",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "th",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bmr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },

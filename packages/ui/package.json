@@ -15,6 +15,7 @@
     "tw-animate-css": "catalog:",
     "dompurify": "catalog:",
     "@workspace/archive": "workspace:*",
+    "@workspace/body-measurements": "workspace:*",
     "@workspace/email": "workspace:*",
     "@workspace/spreadsheet-conversion": "workspace:*",
     "@workspace/raster-image": "workspace:*",

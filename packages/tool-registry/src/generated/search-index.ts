@@ -13137,6 +13137,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bmr-calculator",
+    category: "math",
+    icon: "activity",
+    tags: [
+      "BMR calculator",
+      "TDEE calculator",
+      "resting metabolic rate",
+      "basal metabolic rate",
+      "Mifflin St Jeor",
+      "daily energy expenditure",
+      "activity factor",
+      "calories burned",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة BMR وTDEE",
+        description:
+          "قدّر الطاقة أثناء الراحة بمعادلة ميفلين–سانت جيور وقارن إجمالي إنفاق الطاقة اليومي عند خمسة مستويات نشاط. للبالغين من 19 إلى 78 سنة.",
+      },
+      de: {
+        name: "BMR- und TDEE-Rechner",
+        description:
+          "Schätze den Ruheenergieverbrauch mit der Mifflin–St-Jeor-Gleichung und vergleiche den täglichen Gesamtenergieverbrauch bei fünf Aktivitätsstufen. Für Erwachsene von 19 bis 78 Jahren.",
+      },
+      en: {
+        name: "BMR and TDEE Calculator",
+        description:
+          "Estimate resting calories with the Mifflin–St Jeor equation and compare total daily energy expenditure at five activity levels. For adults aged 19 to 78.",
+      },
+      es: {
+        name: "Calculadora de metabolismo basal y gasto energético diario",
+        description:
+          "Estima las calorías en reposo con la ecuación de Mifflin–St Jeor y compara el gasto energético diario total en cinco niveles de actividad. Para adultos de 19 a 78 años.",
+      },
+      fr: {
+        name: "Calculateur de métabolisme de base et dépense énergétique",
+        description:
+          "Estimez les calories au repos avec l’équation de Mifflin–St Jeor et comparez la dépense énergétique quotidienne totale à cinq niveaux d’activité. Pour les adultes de 19 à 78 ans.",
+      },
+      he: {
+        name: "מחשבון BMR ו־TDEE",
+        description:
+          "העריכו הוצאת אנרגיה במנוחה לפי משוואת מיפלין–סנט ז׳אור והשוו הוצאת אנרגיה יומית כוללת בחמש רמות פעילות. למבוגרים בגיל 19 עד 78.",
+      },
+      hi: {
+        name: "BMR और TDEE कैलकुलेटर",
+        description:
+          "मिफ्लिन–सेंट जियोर समीकरण से आराम की ऊर्जा का अनुमान लगाएँ और पाँच गतिविधि स्तरों पर कुल दैनिक ऊर्जा व्यय की तुलना करें। 19 से 78 वर्ष के वयस्कों के लिए।",
+      },
+      id: {
+        name: "Kalkulator BMR dan TDEE",
+        description:
+          "Perkirakan energi istirahat dengan persamaan Mifflin–St Jeor dan bandingkan pengeluaran energi harian total pada lima tingkat aktivitas. Untuk orang dewasa usia 19 hingga 78 tahun.",
+      },
+      it: {
+        name: "Calcolatore metabolismo basale e dispendio energetico",
+        description:
+          "Stima le calorie a riposo con l’equazione di Mifflin–St Jeor e confronta il dispendio energetico giornaliero totale a cinque livelli di attività. Per adulti da 19 a 78 anni.",
+      },
+      ja: {
+        name: "基礎代謝量・総消費エネルギー計算機",
+        description:
+          "Mifflin–St Jeor の式で安静時の消費カロリーを推定し、5段階の活動量で1日の総消費エネルギーを比較します。19～78歳の成人向けです。",
+      },
+      ko: {
+        name: "기초대사량 및 일일 총 에너지 소비량 계산기",
+        description:
+          "Mifflin–St Jeor 방정식으로 휴식 시 에너지 소비량을 추정하고 다섯 활동 수준별 일일 총 에너지 소비량을 비교합니다. 19~78세 성인용입니다.",
+      },
+      ms: {
+        name: "Kalkulator BMR dan TDEE",
+        description:
+          "Anggarkan tenaga rehat dengan persamaan Mifflin–St Jeor dan bandingkan jumlah penggunaan tenaga harian pada lima tahap aktiviti. Untuk orang dewasa berumur 19 hingga 78 tahun.",
+      },
+      nl: {
+        name: "BMR- en TDEE-calculator",
+        description:
+          "Schat het energieverbruik in rust met de Mifflin–St Jeor-vergelijking en vergelijk het totale dagelijkse energieverbruik bij vijf activiteitsniveaus. Voor volwassenen van 19 tot 78 jaar.",
+      },
+      no: {
+        name: "BMR- og TDEE-kalkulator",
+        description:
+          "Beregn et anslag for energiforbruk i hvile med Mifflin–St Jeor-ligningen og sammenlign totalt daglig energiforbruk ved fem aktivitetsnivåer. For voksne fra 19 til 78 år.",
+      },
+      pl: {
+        name: "Kalkulator BMR i TDEE",
+        description:
+          "Oszacuj spoczynkowy wydatek energetyczny równaniem Mifflina–St Jeora i porównaj całkowity dzienny wydatek energetyczny dla pięciu poziomów aktywności. Dla dorosłych w wieku 19–78 lat.",
+      },
+      pt: {
+        name: "Calculadora de metabolismo basal e gasto energético",
+        description:
+          "Estime calorias em repouso com a equação de Mifflin–St Jeor e compare o gasto energético diário total em cinco níveis de atividade. Para adultos de 19 a 78 anos.",
+      },
+      ru: {
+        name: "Калькулятор BMR и TDEE",
+        description:
+          "Оцените расход энергии в покое по уравнению Миффлина — Сан Жеора и сравните общий суточный расход при пяти уровнях активности. Для взрослых от 19 до 78 лет.",
+      },
+      sv: {
+        name: "BMR- och TDEE-kalkylator",
+        description:
+          "Uppskatta energiförbrukning i vila med Mifflin–St Jeor-ekvationen och jämför total daglig energiförbrukning vid fem aktivitetsnivåer. För vuxna mellan 19 och 78 år.",
+      },
+      th: {
+        name: "เครื่องคำนวณ BMR และ TDEE",
+        description:
+          "ประมาณพลังงานขณะพักด้วยสมการ Mifflin–St Jeor และเปรียบเทียบพลังงานที่ใช้ทั้งหมดต่อวันในห้าระดับกิจกรรม สำหรับผู้ใหญ่อายุ 19 ถึง 78 ปี",
+      },
+      tr: {
+        name: "Bazal Metabolizma ve Günlük Enerji Hesaplayıcı",
+        description:
+          "Mifflin–St Jeor denklemiyle dinlenme kalorilerini tahmin edin ve beş aktivite düzeyinde toplam günlük enerji harcamasını karşılaştırın. 19–78 yaş arası yetişkinler için.",
+      },
+      vi: {
+        name: "Máy tính BMR và TDEE",
+        description:
+          "Ước tính năng lượng khi nghỉ bằng phương trình Mifflin–St Jeor và so sánh tổng năng lượng tiêu hao hàng ngày ở năm mức hoạt động. Dành cho người lớn từ 19 đến 78 tuổi.",
+      },
+      "zh-CN": {
+        name: "基础代谢率和每日总能量消耗计算器",
+        description:
+          "使用 Mifflin–St Jeor 公式估算静息热量消耗，比较五种活动水平下的每日总能量消耗。适用于 19 至 78 岁的成人。",
+      },
+      "zh-TW": {
+        name: "基礎代謝率與每日總能量消耗計算機",
+        description:
+          "使用 Mifflin–St Jeor 公式估算靜息熱量消耗，比較五種活動程度下的每日總能量消耗。適用於19至78歲成人。",
+      },
+    },
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",

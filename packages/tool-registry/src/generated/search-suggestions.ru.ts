@@ -508,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmi-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор BMR и TDEE",
+    slug: "bmr-calculator",
+  },
+  {
     category: "geo",
     name: "Генератор геологических колонок скважин",
     slug: "borehole-log-generator",

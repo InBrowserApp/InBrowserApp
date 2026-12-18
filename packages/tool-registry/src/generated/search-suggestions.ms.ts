@@ -508,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmi-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator BMR dan TDEE",
+    slug: "bmr-calculator",
+  },
+  {
     category: "geo",
     name: "Penjana Log Lubang Gerudi",
     slug: "borehole-log-generator",

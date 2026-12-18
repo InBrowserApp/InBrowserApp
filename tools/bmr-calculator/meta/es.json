@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de metabolismo basal y gasto energético diario",
+  "description": "Estima las calorías en reposo con la ecuación de Mifflin–St Jeor y compara el gasto energético diario total en cinco niveles de actividad. Para adultos de 19 a 78 años."
+}

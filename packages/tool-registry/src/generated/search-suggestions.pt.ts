@@ -508,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmi-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de metabolismo basal e gasto energético",
+    slug: "bmr-calculator",
+  },
+  {
     category: "geo",
     name: "Gerador de perfis de sondagem",
     slug: "borehole-log-generator",
