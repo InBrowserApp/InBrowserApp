@@ -1,0 +1,21 @@
+{
+  "keyword": "Palabra clave (opcional)",
+  "placeholder": "p. ej., luna",
+  "limit": "Longitud máxima",
+  "separator": "Separador",
+  "none": "Ninguno",
+  "underscore": "Guion bajo (_)",
+  "dot": "Punto (.)",
+  "hyphen": "Guion (-)",
+  "digits": "Añadir dos dígitos",
+  "refresh": "Nuevas ideas",
+  "ideas": "Ideas de nombres de usuario",
+  "copy": "Copiar",
+  "copyOne": "Copiar {name}",
+  "all": "Copiar todo",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "invalid": "Empieza con una letra. Usa solo letras y dígitos, sin espacios.",
+  "long": "Con estos ajustes, usa como máximo {max} caracteres para la palabra clave.",
+  "notice": "Las ideas se generan en tu dispositivo. No se comprueba su disponibilidad."
+}

@@ -1,0 +1,21 @@
+{
+  "keyword": "Stichwort (optional)",
+  "placeholder": "z. B. luna",
+  "limit": "Maximale Länge",
+  "separator": "Trennzeichen",
+  "none": "Keines",
+  "underscore": "Unterstrich (_)",
+  "dot": "Punkt (.)",
+  "hyphen": "Bindestrich (-)",
+  "digits": "Zwei Ziffern hinzufügen",
+  "refresh": "Neue Ideen",
+  "ideas": "Nutzernamen-Ideen",
+  "copy": "Kopieren",
+  "copyOne": "{name} kopieren",
+  "all": "Alle kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "invalid": "Beginne mit einem Buchstaben. Verwende nur Buchstaben und Ziffern ohne Leerzeichen.",
+  "long": "Verwende bei diesen Einstellungen höchstens {max} Zeichen für das Stichwort.",
+  "notice": "Die Ideen werden auf deinem Gerät erzeugt. Die Verfügbarkeit wird nicht geprüft."
+}

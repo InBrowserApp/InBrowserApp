@@ -1,0 +1,21 @@
+{
+  "keyword": "Nøkkelord (valgfritt)",
+  "placeholder": "f.eks. luna",
+  "limit": "Maksimal lengde",
+  "separator": "Skilletegn",
+  "none": "Ingen",
+  "underscore": "Understrek (_)",
+  "dot": "Punktum (.)",
+  "hyphen": "Bindestrek (-)",
+  "digits": "Legg til to sifre",
+  "refresh": "Nye forslag",
+  "ideas": "Forslag til brukernavn",
+  "copy": "Kopier",
+  "copyOne": "Kopier {name}",
+  "all": "Kopier alle",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "invalid": "Start med en bokstav. Bruk bare bokstaver og sifre uten mellomrom.",
+  "long": "Bruk høyst {max} tegn i nøkkelordet med disse innstillingene.",
+  "notice": "Forslagene lages på enheten din. Tilgjengelighet kontrolleres ikke."
+}

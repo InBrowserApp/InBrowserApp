@@ -1,0 +1,21 @@
+{
+  "keyword": "关键词（可选）",
+  "placeholder": "例如 luna",
+  "limit": "最大长度",
+  "separator": "分隔符",
+  "none": "无",
+  "underscore": "下划线 (_)",
+  "dot": "句点 (.)",
+  "hyphen": "连字符 (-)",
+  "digits": "添加两位数字",
+  "refresh": "换一批",
+  "ideas": "候选用户名",
+  "copy": "复制",
+  "copyOne": "复制 {name}",
+  "all": "复制全部",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "invalid": "请以字母开头，只使用字母和数字，不要使用空格。",
+  "long": "按当前设置，关键词最多使用 {max} 个字符。",
+  "notice": "用户名在本地生成，是否可用请在目标平台确认。"
+}

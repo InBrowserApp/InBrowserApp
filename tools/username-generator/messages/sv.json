@@ -1,0 +1,21 @@
+{
+  "keyword": "Nyckelord (valfritt)",
+  "placeholder": "t.ex. luna",
+  "limit": "Maximal längd",
+  "separator": "Avgränsare",
+  "none": "Ingen",
+  "underscore": "Understreck (_)",
+  "dot": "Punkt (.)",
+  "hyphen": "Bindestreck (-)",
+  "digits": "Lägg till två siffror",
+  "refresh": "Nya idéer",
+  "ideas": "Idéer till användarnamn",
+  "copy": "Kopiera",
+  "copyOne": "Kopiera {name}",
+  "all": "Kopiera alla",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "invalid": "Börja med en bokstav. Använd bara bokstäver och siffror utan mellanslag.",
+  "long": "Använd högst {max} tecken i nyckelordet med dessa inställningar.",
+  "notice": "Idéerna skapas på din enhet. Tillgänglighet kontrolleras inte."
+}

@@ -1165,6 +1165,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "usb-device-inspector": () => import("@tool/usb-device-inspector/page"),
   "usdz-viewer": () => import("@tool/usdz-viewer/page"),
   "user-agent-parser": () => import("@tool/user-agent-parser/page"),
+  "username-generator": () => import("@tool/username-generator/page"),
   "utm-link-builder": () => import("@tool/utm-link-builder/page"),
   "uuid-base64-hex-decimal-octal-binary-converter": () =>
     import("@tool/uuid-base64-hex-decimal-octal-binary-converter/page"),

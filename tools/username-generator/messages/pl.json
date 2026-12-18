@@ -1,0 +1,21 @@
+{
+  "keyword": "Słowo kluczowe (opcjonalnie)",
+  "placeholder": "np. luna",
+  "limit": "Maksymalna długość",
+  "separator": "Separator",
+  "none": "Brak",
+  "underscore": "Podkreślenie (_)",
+  "dot": "Kropka (.)",
+  "hyphen": "Łącznik (-)",
+  "digits": "Dodaj dwie cyfry",
+  "refresh": "Nowe pomysły",
+  "ideas": "Pomysły na nazwę użytkownika",
+  "copy": "Kopiuj",
+  "copyOne": "Kopiuj {name}",
+  "all": "Kopiuj wszystkie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "invalid": "Zacznij od litery. Używaj tylko liter i cyfr, bez spacji.",
+  "long": "Przy tych ustawieniach użyj najwyżej {max} znaków w słowie kluczowym.",
+  "notice": "Pomysły są tworzone na Twoim urządzeniu. Dostępność nie jest sprawdzana."
+}

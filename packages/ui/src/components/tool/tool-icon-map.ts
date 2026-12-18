@@ -1,6 +1,7 @@
 import {
   Activity,
   Atom,
+  AtSign,
   ArrowLeftRight,
   AudioLines,
   BadgeCheck,
@@ -152,6 +153,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...timeIcons,
   activity: Activity,
   atom: Atom,
+  "at-sign": AtSign,
   "arrow-left-right": ArrowLeftRight,
   archive: FileArchive,
   "audio-lines": AudioLines,

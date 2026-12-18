@@ -1,0 +1,21 @@
+{
+  "keyword": "Từ khóa (không bắt buộc)",
+  "placeholder": "ví dụ: luna",
+  "limit": "Độ dài tối đa",
+  "separator": "Dấu phân cách",
+  "none": "Không có",
+  "underscore": "Dấu gạch dưới (_)",
+  "dot": "Dấu chấm (.)",
+  "hyphen": "Dấu gạch nối (-)",
+  "digits": "Thêm hai chữ số",
+  "refresh": "Ý tưởng mới",
+  "ideas": "Ý tưởng tên người dùng",
+  "copy": "Sao chép",
+  "copyOne": "Sao chép {name}",
+  "all": "Sao chép tất cả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "invalid": "Bắt đầu bằng chữ cái. Chỉ dùng chữ cái và chữ số, không có khoảng trắng.",
+  "long": "Với cài đặt này, từ khóa được dùng tối đa {max} ký tự.",
+  "notice": "Ý tưởng được tạo trên thiết bị của bạn. Không kiểm tra tính khả dụng."
+}

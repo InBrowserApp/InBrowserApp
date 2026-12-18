@@ -1,0 +1,21 @@
+{
+  "keyword": "Mot-clé (facultatif)",
+  "placeholder": "p. ex. luna",
+  "limit": "Longueur maximale",
+  "separator": "Séparateur",
+  "none": "Aucun",
+  "underscore": "Tiret bas (_)",
+  "dot": "Point (.)",
+  "hyphen": "Trait d’union (-)",
+  "digits": "Ajouter deux chiffres",
+  "refresh": "Nouvelles idées",
+  "ideas": "Idées de noms d’utilisateur",
+  "copy": "Copier",
+  "copyOne": "Copier {name}",
+  "all": "Tout copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "invalid": "Commencez par une lettre. Utilisez uniquement des lettres et des chiffres, sans espaces.",
+  "long": "Avec ces réglages, utilisez au maximum {max} caractères pour le mot-clé.",
+  "notice": "Les idées sont générées sur votre appareil. Leur disponibilité n’est pas vérifiée."
+}

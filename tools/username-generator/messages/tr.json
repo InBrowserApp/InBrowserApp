@@ -1,0 +1,21 @@
+{
+  "keyword": "Anahtar kelime (isteğe bağlı)",
+  "placeholder": "ör. luna",
+  "limit": "En fazla uzunluk",
+  "separator": "Ayırıcı",
+  "none": "Yok",
+  "underscore": "Alt çizgi (_)",
+  "dot": "Nokta (.)",
+  "hyphen": "Kısa çizgi (-)",
+  "digits": "İki rakam ekle",
+  "refresh": "Yeni fikirler",
+  "ideas": "Kullanıcı adı fikirleri",
+  "copy": "Kopyala",
+  "copyOne": "{name} adını kopyala",
+  "all": "Tümünü kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "invalid": "Bir harfle başlayın. Boşluk olmadan yalnızca harf ve rakam kullanın.",
+  "long": "Bu ayarlarla anahtar kelimede en fazla {max} karakter kullanın.",
+  "notice": "Fikirler cihazınızda oluşturulur. Kullanılabilirlik kontrol edilmez."
+}
