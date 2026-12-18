@@ -2,7 +2,7 @@
 
 Substitua o exemplo por até 12 palavras, uma por linha. Adicione um título que indique o tema, como “Espaço”. Os alunos reorganizam as letras de cada linha e escrevem a resposta. Por exemplo, `LUA` pode aparecer como `UAL`.
 
-A atividade segue a ordem da lista. Embaralhe as letras novamente para criar outra versão. Uma palavra de apenas duas letras diferentes, como `LÁ`, pode ter uma única combinação embaralhada.
+A atividade segue a ordem da lista. Embaralhe as letras novamente para criar outra versão. Uma palavra de duas letras como `LÁ` só pode ser invertida. Se todas tiverem duas letras, o botão de embaralhar fica desativado.
 
 ## Escolha palavras com respostas claras
 

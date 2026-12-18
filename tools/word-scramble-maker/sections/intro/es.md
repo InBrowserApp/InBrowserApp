@@ -2,7 +2,7 @@
 
 Sustituye el ejemplo por hasta 12 palabras, una por línea. Añade un título que sugiera el tema, como «Espacio». El alumnado ordena las letras de cada fila y escribe la respuesta en la línea. Por ejemplo, `LUNA` podría aparecer como `NULA`.
 
-La ficha sigue el orden de tu lista. Vuelve a mezclar las letras para crear otra versión. Una palabra de solo dos letras diferentes, como `YA`, puede tener una sola combinación desordenada.
+La ficha sigue el orden de tu lista. Vuelve a mezclar las letras para crear otra versión. Una palabra de dos letras como `YA` solo se puede invertir. Si todas tienen dos letras, el botón para mezclar se desactiva.
 
 ## Elige palabras con respuestas claras
 

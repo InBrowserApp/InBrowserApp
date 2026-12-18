@@ -2,7 +2,7 @@
 
 Örneğin yerine her satıra bir tane olmak üzere en fazla 12 kelime yazın. Konuya işaret eden “Uzay” gibi bir başlık ekleyin. Öğrenciler her satırdaki harfleri sıralayıp cevabı çizgiye yazar. Örneğin `UZAY`, `ZAYU` olarak görünebilir.
 
-Çalışma kağıdı listenizin sırasını izler. Başka bir sürüm oluşturmak için harfleri yeniden karıştırın. Yalnızca iki farklı harften oluşan `SU` gibi iki harfli bir kelimenin tek bir karışık biçimi olabilir.
+Çalışma kağıdı listenizin sırasını izler. Başka bir sürüm oluşturmak için harfleri yeniden karıştırın. `SU` gibi iki harfli kelimelerde yalnızca harflerin yeri değiştirilebilir. Tüm kelimeler iki harfliyse karıştırma düğmesi devre dışı kalır.
 
 ## Cevabı açık kelimeler seçin
 

@@ -2,7 +2,7 @@
 
 Vervang het voorbeeld door maximaal 12 oefenwoorden, één per regel. Voeg een titel toe die het thema aangeeft, zoals ‘Ruimte’. Leerlingen zetten de letters op elke regel in de juiste volgorde en schrijven het antwoord op de lijn. `MAAN` kan bijvoorbeeld `ANMA` worden. Beide A’s zijn nodig.
 
-Het werkblad volgt de volgorde van je lijst. Hussel de letters opnieuw voor een andere versie. Een woord met slechts twee verschillende letters, zoals `GA`, kan maar één mogelijke husseling hebben.
+Het werkblad volgt de volgorde van je lijst. Hussel de letters opnieuw voor een andere versie. Een woord van twee letters zoals `GA` kun je alleen omdraaien. Als alle woorden twee letters lang zijn, is de knop om te husselen uitgeschakeld.
 
 ## Woorden kiezen met duidelijke antwoorden
 

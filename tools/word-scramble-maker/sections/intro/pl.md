@@ -2,7 +2,7 @@
 
 Zastąp przykład maksymalnie 12 słowami do ćwiczeń, po jednym w wierszu. Dodaj tytuł wskazujący temat, na przykład „Kosmos”. Uczniowie układają litery w każdym wierszu i zapisują odpowiedź na linii. Na przykład `KOSMOS` może pojawić się jako `SOMKOS`. Obie litery O są potrzebne.
 
-Karta pracy zachowuje kolejność listy. Pomieszaj litery ponownie, aby utworzyć inną wersję. Słowo złożone tylko z dwóch różnych liter, takie jak `DO`, może mieć tylko jedną możliwą rozsypankę.
+Karta pracy zachowuje kolejność listy. Pomieszaj litery ponownie, aby utworzyć inną wersję. W wyrazie dwuliterowym, takim jak `DO`, można tylko odwrócić kolejność liter. Jeśli wszystkie wyrazy mają po dwie litery, przycisk mieszania jest nieaktywny.
 
 ## Wybieranie słów z jasnymi odpowiedziami
 

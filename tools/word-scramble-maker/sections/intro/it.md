@@ -2,7 +2,7 @@
 
 Sostituisci l’esempio con al massimo 12 parole, una per riga. Aggiungi un titolo che suggerisca il tema, come «Spazio». Chi svolge l’esercizio riordina le lettere di ogni riga e scrive la risposta. Per esempio, `LUNA` potrebbe apparire come `NULA`.
 
-La scheda segue l’ordine della lista. Mescola di nuovo le lettere per creare un’altra versione. Una parola di sole due lettere diverse, come `RE`, può avere una sola combinazione mescolata.
+La scheda segue l’ordine della lista. Mescola di nuovo le lettere per creare un’altra versione. Per una parola di due lettere come `RE` puoi solo invertire l’ordine. Se tutte le parole hanno due lettere, il pulsante per mescolarle è disattivato.
 
 ## Scegli parole con risposte chiare
 

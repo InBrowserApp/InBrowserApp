@@ -2,7 +2,7 @@
 
 Remplacez l’exemple par 12 mots au maximum, un par ligne. Ajoutez un titre qui indique le thème, comme « Espace ». Les élèves remettent les lettres de chaque ligne dans l’ordre et écrivent leur réponse. Par exemple, `LUNE` peut apparaître sous la forme `NLEU`.
 
-La fiche suit l’ordre de votre liste. Mélangez à nouveau les lettres pour créer une autre version. Un mot de deux lettres différentes seulement, comme `SI`, peut n’avoir qu’un seul mélange possible.
+La fiche suit l’ordre de votre liste. Mélangez à nouveau les lettres pour créer une autre version. Un mot de deux lettres comme `SI` ne peut donner que l’ordre inverse. Si tous les mots ont deux lettres, le bouton de mélange est désactivé.
 
 ## Choisir des mots aux réponses claires
 

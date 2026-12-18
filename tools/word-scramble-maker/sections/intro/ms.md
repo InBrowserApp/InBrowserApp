@@ -2,7 +2,7 @@
 
 Gantikan contoh dengan sehingga 12 perkataan, satu setiap baris. Tambah tajuk yang membayangkan tema, seperti “Angkasa”. Pelajar menyusun semula huruf pada setiap baris dan menulis jawapan. Contohnya, `MOON` mungkin muncul sebagai `ONOM`. Kedua-dua huruf O diperlukan.
 
-Lembaran kerja mengikut urutan senarai anda. Acak huruf sekali lagi untuk menghasilkan versi lain. Perkataan dengan hanya dua huruf berlainan, seperti `GO`, mungkin hanya mempunyai satu susunan acak.
+Lembaran kerja mengikut urutan senarai anda. Acak huruf sekali lagi untuk menghasilkan versi lain. Perkataan dua huruf seperti `GO` hanya boleh diterbalikkan. Jika semua perkataan terdiri daripada dua huruf, butang acak dinyahaktifkan.
 
 ## Pilih perkataan dengan jawapan yang jelas
 

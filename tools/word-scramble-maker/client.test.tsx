@@ -20,6 +20,8 @@ test("checks normalized letters and prevents anagram conflicts", () => {
     line: 3,
   })
   expect(readWords("cafe\u0301\nCAFÉ", "fr").error).toBe("duplicate")
+  expect(readWords("A\uFE0FA", "en").error).toBe("invalid")
+  expect(readWords("STOP\nPO\u034FST", "en").error).toBe("invalid")
   expect(readWords("oo", "en").error).toBe("same")
   for (const bad of [
     "a",
@@ -76,6 +78,7 @@ test("matches the printed answers to the visible prompts through edits", () => {
   expect(container.querySelector(".jumble-prompt")?.getAttribute("dir")).toBe(
     "rtl"
   )
+  expect(container.querySelector(".jumble-answer")?.textContent).toBe("بحر")
   change(area, "GO")
   expect(screen.getByRole("button", { name: m.shuffle })).toHaveProperty(
     "disabled",

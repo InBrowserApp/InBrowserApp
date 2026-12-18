@@ -11,6 +11,7 @@ export function readWords(text: string, lang: string) {
     const line = index + 1
     const letters = Array.from(segmenter.segment(word), (c) => c.segment)
     if (
+      /\p{Default_Ignorable_Code_Point}/u.test(word) ||
       letters.length < 2 ||
       letters.length > 12 ||
       letters.some((c) => !/^\p{L}[\p{L}\p{M}]*$/u.test(c) || c.length > 8)
@@ -30,7 +31,8 @@ export function scramble(word: string[], previous?: string[]) {
   const answer = word.join("")
   const last = previous?.join("")
   const letters = [...word]
-  for (let attempt = 0; attempt < 12; attempt++) {
+  const attempts = word.length === 2 ? 0 : 12
+  for (let attempt = 0; attempt < attempts; attempt++) {
     for (let i = letters.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1))
       ;[letters[i], letters[j]] = [letters[j]!, letters[i]!]

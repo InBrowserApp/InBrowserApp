@@ -17,12 +17,21 @@ type Settings = {
   include: boolean
   paper: string
   m: Messages
+  showAnswers: boolean
+  setShowAnswers: (show: boolean) => void
 }
-function Preview({ words, title, include, paper, m }: Settings) {
+function Preview({
+  words,
+  title,
+  include,
+  paper,
+  m,
+  showAnswers,
+  setShowAnswers,
+}: Settings) {
   const [puzzle, setPuzzle] = useState(() =>
     words.map((word) => scramble(word))
   )
-  const [key, setKey] = useState(false)
   const [shuffles, setShuffles] = useState(0)
   function sheet(answers: boolean) {
     return (
@@ -67,16 +76,16 @@ function Preview({ words, title, include, paper, m }: Settings) {
         {[false, true].map((show) => (
           <Button
             key={String(show)}
-            variant={key === show ? "outline" : "ghost"}
+            variant={showAnswers === show ? "outline" : "ghost"}
             className="h-auto min-h-10 max-w-full whitespace-normal"
-            aria-pressed={key === show}
-            onClick={() => setKey(show)}
+            aria-pressed={showAnswers === show}
+            onClick={() => setShowAnswers(show)}
           >
             {show ? m.key : m.puzzle}
           </Button>
         ))}
       </div>
-      {sheet(key)}
+      {sheet(showAnswers)}
       <div className="flex flex-wrap justify-center gap-2">
         <Button
           variant="outline"
@@ -118,6 +127,7 @@ export default function WordScrambleMaker({
   lang: string
   messages: Messages
 }) {
+  const [showAnswers, setShowAnswers] = useState(false)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [text, setText] = useState(m.sample)
@@ -175,13 +185,12 @@ export default function WordScrambleMaker({
           className="grid gap-1 font-normal text-muted-foreground"
         >
           <p>{m.hint}</p>
-          {error && (
-            <p role="status" className="text-destructive">
-              {line
+          <p aria-live="polite" className="text-destructive">
+            {error &&
+              (line
                 ? m[error].replace("{line}", line.toLocaleString(lang))
-                : m[error]}
-            </p>
-          )}
+                : m[error])}
+          </p>
         </div>
         <label className="grid gap-1.5">
           {m.paper}
@@ -209,6 +218,8 @@ export default function WordScrambleMaker({
           <Preview
             key={JSON.stringify(words)}
             words={words}
+            showAnswers={showAnswers}
+            setShowAnswers={setShowAnswers}
             m={m}
             title={title.trim() || m.defaultTitle}
             paper={paper}

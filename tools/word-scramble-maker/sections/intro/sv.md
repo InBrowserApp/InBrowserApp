@@ -2,7 +2,7 @@
 
 Ersätt exemplet med högst 12 övningsord, ett per rad. Lägg till en titel som antyder temat, till exempel ”Rymden”. Eleverna ordnar bokstäverna på varje rad och skriver svaret på linjen. `MÅNE` kan till exempel visas som `ÅNEM`.
 
-Arbetsbladet följer listans ordning. Blanda bokstäverna igen för en ny version. Ett ord med bara två olika bokstäver, som `IS`, kan ha bara en möjlig omkastning.
+Arbetsbladet följer listans ordning. Blanda bokstäverna igen för en ny version. Ett ord på två bokstäver som `IS` kan bara vändas bak och fram. Om alla ord har två bokstäver är knappen för att blanda inaktiverad.
 
 ## Välj ord med tydliga svar
 

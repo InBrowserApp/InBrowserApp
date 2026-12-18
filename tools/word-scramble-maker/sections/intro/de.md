@@ -2,7 +2,7 @@
 
 Ersetze das Beispiel durch bis zu 12 Lernwörter, eines pro Zeile. Ergänze einen Titel als Hinweis auf das Thema, etwa „Weltraum“. Die Lernenden ordnen die Buchstaben jeder Zeile und schreiben die Lösung auf die Linie. `MOND` könnte zum Beispiel als `ODNM` erscheinen.
 
-Das Arbeitsblatt übernimmt die Reihenfolge deiner Liste. Mische die Buchstaben erneut für eine andere Version. Ein Wort mit nur zwei verschiedenen Buchstaben wie `AB` kann nur eine mögliche Mischung haben.
+Das Arbeitsblatt übernimmt die Reihenfolge deiner Liste. Mische die Buchstaben erneut für eine andere Version. Bei einem Wort aus zwei Buchstaben wie `AB` lässt sich nur die Reihenfolge umkehren. Sind alle Wörter zwei Buchstaben lang, ist die Schaltfläche zum Mischen deaktiviert.
 
 ## Wörter mit eindeutigen Lösungen auswählen
 

@@ -2,7 +2,7 @@
 
 Erstatt eksempelet med opptil 12 øvingsord, ett per linje. Legg til en tittel som antyder temaet, for eksempel «Verdensrommet». Elevene setter bokstavene på hver rad i riktig rekkefølge og skriver svaret på linjen. `MÅNE` kan for eksempel bli `ÅNEM`.
 
-Arbeidsarket følger rekkefølgen i listen. Stokk bokstavene på nytt for å lage en annen versjon. Et ord med bare to ulike bokstaver, som `IS`, kan ha bare én mulig omstokking.
+Arbeidsarket følger rekkefølgen i listen. Stokk bokstavene på nytt for å lage en annen versjon. Et ord på to bokstaver som `IS` kan bare skrives baklengs. Hvis alle ordene har to bokstaver, er knappen for omstokking deaktivert.
 
 ## Velg ord med tydelige svar
 

@@ -2,7 +2,7 @@
 
 Thay ví dụ bằng tối đa 12 từ, mỗi dòng một từ. Thêm tiêu đề gợi chủ đề, chẳng hạn “Không gian”. Người học sắp xếp lại các chữ trên mỗi dòng và viết đáp án vào chỗ trống. Ví dụ, `MOON` có thể hiện thành `ONOM`; cần dùng cả hai chữ O.
 
-Bài tập giữ thứ tự danh sách. Xáo lại chữ để tạo phiên bản khác. Từ chỉ có hai chữ khác nhau như `GO` có thể chỉ có một cách xáo.
+Bài tập giữ thứ tự danh sách. Xáo lại chữ để tạo phiên bản khác. Từ dài hai chữ cái như `GO` chỉ có thể đảo ngược. Nếu mọi từ đều dài hai chữ cái, nút xáo chữ sẽ bị vô hiệu hóa.
 
 ## Chọn từ có đáp án rõ ràng
 

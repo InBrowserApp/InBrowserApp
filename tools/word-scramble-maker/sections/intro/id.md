@@ -2,7 +2,7 @@
 
 Ganti contoh dengan hingga 12 kata ejaan, satu kata per baris. Tambahkan judul yang memberi petunjuk tema, misalnya “Angkasa”. Peserta menyusun ulang huruf pada setiap baris dan menulis jawabannya. Misalnya, `MOON` bisa muncul sebagai `ONOM`. Kedua huruf O diperlukan.
 
-Lembar kerja mengikuti urutan daftar Anda. Acak lagi untuk membuat versi lain. Kata dengan hanya dua huruf berbeda, seperti `GO`, mungkin hanya memiliki satu susunan acak.
+Lembar kerja mengikuti urutan daftar Anda. Acak lagi untuk membuat versi lain. Kata sepanjang dua huruf seperti `GO` hanya dapat dibalik. Jika semua kata terdiri dari dua huruf, tombol acak dinonaktifkan.
 
 ## Memilih kata dengan jawaban yang jelas
 
