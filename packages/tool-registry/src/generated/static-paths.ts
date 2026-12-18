@@ -10582,6 +10582,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "business-card-maker",
+    language: "ar",
+  },
+  {
+    slug: "business-card-maker",
+    language: "de",
+  },
+  {
+    slug: "business-card-maker",
+    language: "en",
+  },
+  {
+    slug: "business-card-maker",
+    language: "es",
+  },
+  {
+    slug: "business-card-maker",
+    language: "fr",
+  },
+  {
+    slug: "business-card-maker",
+    language: "he",
+  },
+  {
+    slug: "business-card-maker",
+    language: "hi",
+  },
+  {
+    slug: "business-card-maker",
+    language: "id",
+  },
+  {
+    slug: "business-card-maker",
+    language: "it",
+  },
+  {
+    slug: "business-card-maker",
+    language: "ja",
+  },
+  {
+    slug: "business-card-maker",
+    language: "ko",
+  },
+  {
+    slug: "business-card-maker",
+    language: "ms",
+  },
+  {
+    slug: "business-card-maker",
+    language: "nl",
+  },
+  {
+    slug: "business-card-maker",
+    language: "no",
+  },
+  {
+    slug: "business-card-maker",
+    language: "pl",
+  },
+  {
+    slug: "business-card-maker",
+    language: "pt",
+  },
+  {
+    slug: "business-card-maker",
+    language: "ru",
+  },
+  {
+    slug: "business-card-maker",
+    language: "sv",
+  },
+  {
+    slug: "business-card-maker",
+    language: "th",
+  },
+  {
+    slug: "business-card-maker",
+    language: "tr",
+  },
+  {
+    slug: "business-card-maker",
+    language: "vi",
+  },
+  {
+    slug: "business-card-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "business-card-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "business-days-calculator",
     language: "ar",
   },

@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "burn-subtitles-into-video",
   },
   {
+    category: "document",
+    name: "Visitenkarten erstellen",
+    slug: "business-card-maker",
+  },
+  {
     category: "time",
     name: "Arbeitstage-Rechner",
     slug: "business-days-calculator",

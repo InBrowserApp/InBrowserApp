@@ -15367,6 +15367,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "business-card-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "contact-round",
+    tags: [
+      "business cards",
+      "visiting card",
+      "name card",
+      "printable template",
+      "crop marks",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "صانع بطاقات العمل",
+        description:
+          "صمّم بطاقة عمل في متصفحك، وعاين بياناتك واطبع 10 بطاقات بعلامات قص على ورق A4 أو US Letter، أو احفظ الورقة بصيغة PDF.",
+      },
+      de: {
+        name: "Visitenkarten erstellen",
+        description:
+          "Gestalte eine Visitenkarte im Browser. Prüfe die Vorschau und drucke zehn Karten mit Schnittmarken auf A4 oder US Letter oder speichere das Blatt als PDF.",
+      },
+      en: {
+        name: "Business Card Maker",
+        description:
+          "Design a business card in your browser. Preview your details and print 10 cards with trim marks on A4 or US Letter, or save the sheet as a PDF.",
+      },
+      es: {
+        name: "Creador de tarjetas de visita",
+        description:
+          "Diseña una tarjeta de visita en el navegador. Previsualiza tus datos e imprime 10 tarjetas con marcas de corte en A4 o carta, o guarda la hoja como PDF.",
+      },
+      fr: {
+        name: "Créateur de cartes de visite",
+        description:
+          "Créez une carte de visite dans votre navigateur. Prévisualisez vos coordonnées et imprimez 10 cartes avec repères de coupe sur A4 ou US Letter, ou enregistrez la feuille en PDF.",
+      },
+      he: {
+        name: "יוצר כרטיסי ביקור",
+        description:
+          "עצבו כרטיס ביקור בדפדפן, הציגו תצוגה מקדימה והדפיסו 10 כרטיסים עם סימני חיתוך על A4 או US Letter, או שמרו את הגיליון כקובץ PDF.",
+      },
+      hi: {
+        name: "बिज़नेस कार्ड मेकर",
+        description:
+          "ब्राउज़र में बिज़नेस कार्ड डिज़ाइन करें। जानकारी का प्रीव्यू देखें और A4 या US Letter पर कटिंग निशानों के साथ 10 कार्ड प्रिंट करें या शीट PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Nama",
+        description:
+          "Desain kartu nama di browser. Pratinjau detail Anda dan cetak 10 kartu dengan tanda potong pada A4 atau US Letter, atau simpan lembar sebagai PDF.",
+      },
+      it: {
+        name: "Creatore di biglietti da visita",
+        description:
+          "Crea un biglietto da visita nel browser. Visualizza l’anteprima e stampa 10 biglietti con segni di taglio su A4 o US Letter, oppure salva il foglio in PDF.",
+      },
+      ja: {
+        name: "名刺作成ツール",
+        description:
+          "ブラウザで名刺を作成。内容をプレビューし、A4または米国レター用紙にトンボ付きで10枚印刷、またはPDF保存できます。",
+      },
+      ko: {
+        name: "명함 만들기",
+        description:
+          "브라우저에서 명함을 디자인하고 미리 본 뒤 A4 또는 미국 레터 용지에 재단선이 있는 명함 10장을 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Pembuat Kad Nama",
+        description:
+          "Reka kad nama dalam pelayar. Pratonton butiran anda dan cetak 10 kad dengan tanda potong pada A4 atau US Letter, atau simpan helaian sebagai PDF.",
+      },
+      nl: {
+        name: "Visitekaartjes maken",
+        description:
+          "Ontwerp een visitekaartje in je browser. Bekijk je gegevens en print tien kaartjes met snijtekens op A4 of US Letter, of sla het vel op als pdf.",
+      },
+      no: {
+        name: "Lag visittkort",
+        description:
+          "Lag et visittkort i nettleseren. Se forhåndsvisningen og skriv ut ti kort med skjæremerker på A4 eller US Letter, eller lagre arket som PDF.",
+      },
+      pl: {
+        name: "Kreator wizytówek",
+        description:
+          "Zaprojektuj wizytówkę w przeglądarce. Sprawdź podgląd i wydrukuj 10 wizytówek ze znacznikami cięcia na A4 lub US Letter albo zapisz arkusz jako PDF.",
+      },
+      pt: {
+        name: "Criador de cartão de visita",
+        description:
+          "Crie um cartão de visita no navegador. Confira seus dados e imprima 10 cartões com marcas de corte em A4 ou Carta, ou salve a folha em PDF.",
+      },
+      ru: {
+        name: "Создание визиток",
+        description:
+          "Создайте визитку в браузере. Проверьте данные и распечатайте 10 визиток с метками реза на A4 или US Letter либо сохраните лист в PDF.",
+      },
+      sv: {
+        name: "Skapa visitkort",
+        description:
+          "Designa ett visitkort i webbläsaren. Förhandsgranska uppgifterna och skriv ut tio kort med skärmärken på A4 eller US Letter, eller spara arket som PDF.",
+      },
+      th: {
+        name: "เครื่องทำนามบัตร",
+        description:
+          "ออกแบบนามบัตรในเบราว์เซอร์ ดูตัวอย่างและพิมพ์ 10 ใบพร้อมเครื่องหมายตัดบนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Kartvizit Oluşturucu",
+        description:
+          "Tarayıcınızda kartvizit tasarlayın. Bilgilerinizi önizleyin ve A4 veya US Letter kağıda kesim işaretleriyle 10 kart basın ya da sayfayı PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo danh thiếp",
+        description:
+          "Thiết kế danh thiếp trong trình duyệt, xem trước và in 10 thẻ có dấu cắt trên giấy A4 hoặc US Letter, hoặc lưu trang thành PDF.",
+      },
+      "zh-CN": {
+        name: "名片制作工具",
+        description:
+          "在浏览器中设计名片，预览信息并在 A4 或美式 Letter 纸上打印带裁切标记的 10 张名片，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "名片製作工具",
+        description:
+          "在瀏覽器設計名片，預覽資料並在 A4 或美式 Letter 紙上列印附裁切標記的 10 張名片，或儲存為 PDF。",
+      },
+    },
+    relatedTools: ["vcard-generator", "mailing-label-printer"],
+  },
+  {
     slug: "business-days-calculator",
     category: "time",
     icon: "calendar-days",
@@ -151531,6 +151665,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-drift-fixer",
       "video-compressor",
     ],
+  },
+  "business-card-maker": {
+    slug: "business-card-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "contact-round",
+    tags: [
+      "business cards",
+      "visiting card",
+      "name card",
+      "printable template",
+      "crop marks",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "صانع بطاقات العمل",
+        description:
+          "صمّم بطاقة عمل في متصفحك، وعاين بياناتك واطبع 10 بطاقات بعلامات قص على ورق A4 أو US Letter، أو احفظ الورقة بصيغة PDF.",
+      },
+      de: {
+        name: "Visitenkarten erstellen",
+        description:
+          "Gestalte eine Visitenkarte im Browser. Prüfe die Vorschau und drucke zehn Karten mit Schnittmarken auf A4 oder US Letter oder speichere das Blatt als PDF.",
+      },
+      en: {
+        name: "Business Card Maker",
+        description:
+          "Design a business card in your browser. Preview your details and print 10 cards with trim marks on A4 or US Letter, or save the sheet as a PDF.",
+      },
+      es: {
+        name: "Creador de tarjetas de visita",
+        description:
+          "Diseña una tarjeta de visita en el navegador. Previsualiza tus datos e imprime 10 tarjetas con marcas de corte en A4 o carta, o guarda la hoja como PDF.",
+      },
+      fr: {
+        name: "Créateur de cartes de visite",
+        description:
+          "Créez une carte de visite dans votre navigateur. Prévisualisez vos coordonnées et imprimez 10 cartes avec repères de coupe sur A4 ou US Letter, ou enregistrez la feuille en PDF.",
+      },
+      he: {
+        name: "יוצר כרטיסי ביקור",
+        description:
+          "עצבו כרטיס ביקור בדפדפן, הציגו תצוגה מקדימה והדפיסו 10 כרטיסים עם סימני חיתוך על A4 או US Letter, או שמרו את הגיליון כקובץ PDF.",
+      },
+      hi: {
+        name: "बिज़नेस कार्ड मेकर",
+        description:
+          "ब्राउज़र में बिज़नेस कार्ड डिज़ाइन करें। जानकारी का प्रीव्यू देखें और A4 या US Letter पर कटिंग निशानों के साथ 10 कार्ड प्रिंट करें या शीट PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Nama",
+        description:
+          "Desain kartu nama di browser. Pratinjau detail Anda dan cetak 10 kartu dengan tanda potong pada A4 atau US Letter, atau simpan lembar sebagai PDF.",
+      },
+      it: {
+        name: "Creatore di biglietti da visita",
+        description:
+          "Crea un biglietto da visita nel browser. Visualizza l’anteprima e stampa 10 biglietti con segni di taglio su A4 o US Letter, oppure salva il foglio in PDF.",
+      },
+      ja: {
+        name: "名刺作成ツール",
+        description:
+          "ブラウザで名刺を作成。内容をプレビューし、A4または米国レター用紙にトンボ付きで10枚印刷、またはPDF保存できます。",
+      },
+      ko: {
+        name: "명함 만들기",
+        description:
+          "브라우저에서 명함을 디자인하고 미리 본 뒤 A4 또는 미국 레터 용지에 재단선이 있는 명함 10장을 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Pembuat Kad Nama",
+        description:
+          "Reka kad nama dalam pelayar. Pratonton butiran anda dan cetak 10 kad dengan tanda potong pada A4 atau US Letter, atau simpan helaian sebagai PDF.",
+      },
+      nl: {
+        name: "Visitekaartjes maken",
+        description:
+          "Ontwerp een visitekaartje in je browser. Bekijk je gegevens en print tien kaartjes met snijtekens op A4 of US Letter, of sla het vel op als pdf.",
+      },
+      no: {
+        name: "Lag visittkort",
+        description:
+          "Lag et visittkort i nettleseren. Se forhåndsvisningen og skriv ut ti kort med skjæremerker på A4 eller US Letter, eller lagre arket som PDF.",
+      },
+      pl: {
+        name: "Kreator wizytówek",
+        description:
+          "Zaprojektuj wizytówkę w przeglądarce. Sprawdź podgląd i wydrukuj 10 wizytówek ze znacznikami cięcia na A4 lub US Letter albo zapisz arkusz jako PDF.",
+      },
+      pt: {
+        name: "Criador de cartão de visita",
+        description:
+          "Crie um cartão de visita no navegador. Confira seus dados e imprima 10 cartões com marcas de corte em A4 ou Carta, ou salve a folha em PDF.",
+      },
+      ru: {
+        name: "Создание визиток",
+        description:
+          "Создайте визитку в браузере. Проверьте данные и распечатайте 10 визиток с метками реза на A4 или US Letter либо сохраните лист в PDF.",
+      },
+      sv: {
+        name: "Skapa visitkort",
+        description:
+          "Designa ett visitkort i webbläsaren. Förhandsgranska uppgifterna och skriv ut tio kort med skärmärken på A4 eller US Letter, eller spara arket som PDF.",
+      },
+      th: {
+        name: "เครื่องทำนามบัตร",
+        description:
+          "ออกแบบนามบัตรในเบราว์เซอร์ ดูตัวอย่างและพิมพ์ 10 ใบพร้อมเครื่องหมายตัดบนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Kartvizit Oluşturucu",
+        description:
+          "Tarayıcınızda kartvizit tasarlayın. Bilgilerinizi önizleyin ve A4 veya US Letter kağıda kesim işaretleriyle 10 kart basın ya da sayfayı PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo danh thiếp",
+        description:
+          "Thiết kế danh thiếp trong trình duyệt, xem trước và in 10 thẻ có dấu cắt trên giấy A4 hoặc US Letter, hoặc lưu trang thành PDF.",
+      },
+      "zh-CN": {
+        name: "名片制作工具",
+        description:
+          "在浏览器中设计名片，预览信息并在 A4 或美式 Letter 纸上打印带裁切标记的 10 张名片，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "名片製作工具",
+        description:
+          "在瀏覽器設計名片，預覽資料並在 A4 或美式 Letter 紙上列印附裁切標記的 10 張名片，或儲存為 PDF。",
+      },
+    },
+    relatedTools: ["vcard-generator", "mailing-label-printer"],
   },
   "business-days-calculator": {
     slug: "business-days-calculator",
