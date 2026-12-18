@@ -42,33 +42,42 @@ export default function IntervalEarTraining({
   const [pair, setPair] = useState<Pair>()
   const [answer, setAnswer] = useState<Interval>()
   const [score, setScore] = useState({ hits: 0, total: 0 })
-  const [playing, setPlaying] = useState(false)
-  const [error, setError] = useState(false)
+  const [state, setState] = useState<"loading" | "idle" | "playing" | "error">(
+    "loading"
+  )
+  const playing = state === "playing"
   const primary = useRef<HTMLButtonElement>(null)
   const audio = useRef<AudioContext | null>(null)
   const options = all ? intervals : basic
   const number = new Intl.NumberFormat(lang).format
-  useEffect(() => () => close(audio), [])
+  useEffect(() => {
+    setState("idle")
+    return () => close(audio)
+  }, [])
   function stop() {
     close(audio)
-    setPlaying(false)
+    setState("idle")
   }
   function reset() {
     stop()
-    setError(false)
     setAnswer(undefined)
     setPair(undefined)
     setScore({ hits: 0, total: 0 })
   }
   async function play(question: Pair, choice?: Interval) {
     primary.current?.focus()
-    setError(false)
+    let timer: number | undefined
     let run: AudioContext | undefined
     try {
       run = new AudioContext()
       audio.current = run
-      setPlaying(true)
-      await run.resume()
+      setState("playing")
+      await Promise.race([
+        run.resume(),
+        new Promise((_, reject) => {
+          timer = window.setTimeout(reject, 5000)
+        }),
+      ])
       if (audio.current !== run) return
       playPair(
         run,
@@ -82,8 +91,10 @@ export default function IntervalEarTraining({
       )
     } catch {
       if (run && audio.current !== run) return
-      stop()
-      setError(true)
+      close(audio)
+      setState("error")
+    } finally {
+      window.clearTimeout(timer)
     }
   }
   function next() {
@@ -95,13 +106,23 @@ export default function IntervalEarTraining({
     primary.current?.focus()
     setAnswer(k)
     setScore({
-      hits: score.hits + Number(k === pair!.interval),
+      hits: score.hits + Number(k === pair?.interval),
       total: score.total + 1,
     })
   }
-  const correct = answer === pair?.interval
+  const correct = answer && answer === pair?.interval
+  const main = playing
+    ? { icon: Square, label: m.stop, click: stop }
+    : answer
+      ? { icon: SkipForward, label: m.next, click: next }
+      : pair
+        ? { icon: Play, label: m.again, click: () => void play(pair) }
+        : { icon: Play, label: m.play, click: next }
   return (
-    <div className="rounded-xl border bg-card p-4 [overflow-wrap:anywhere] sm:p-6">
+    <fieldset
+      disabled={state === "loading"}
+      className="min-w-0 rounded-xl border bg-card p-4 [overflow-wrap:anywhere] sm:p-6"
+    >
       <div className="mx-auto grid max-w-3xl grid-cols-1 gap-5">
         <div className="grid grid-cols-1 items-end gap-3 sm:grid-cols-2">
           <label className="grid min-w-0 gap-2 text-sm font-medium">
@@ -149,29 +170,9 @@ export default function IntervalEarTraining({
           </Button>
         </div>
         <div className="flex flex-wrap justify-center gap-2">
-          <Button
-            ref={primary}
-            className={action}
-            onClick={() =>
-              playing ? stop() : answer || !pair ? next() : void play(pair)
-            }
-          >
-            {playing ? (
-              <>
-                <Square />
-                {m.stop}
-              </>
-            ) : answer ? (
-              <>
-                <SkipForward />
-                {m.next}
-              </>
-            ) : (
-              <>
-                <Play />
-                {pair ? m.again : m.play}
-              </>
-            )}
+          <Button ref={primary} className={action} onClick={main.click}>
+            <main.icon />
+            {main.label}
           </Button>
           {answer && pair && (
             <>
@@ -198,7 +199,7 @@ export default function IntervalEarTraining({
             </>
           )}
         </div>
-        {error && (
+        {state === "error" && (
           <p className="text-center text-sm text-destructive" role="alert">
             {m.error}
           </p>
@@ -215,7 +216,7 @@ export default function IntervalEarTraining({
               </p>
             </>
           ) : (
-            <p className="font-medium">{m.question}</p>
+            <p className="min-h-6 font-medium">{pair && m.question}</p>
           )}
         </div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -241,6 +242,6 @@ export default function IntervalEarTraining({
           })}
         </div>
       </div>
-    </div>
+    </fieldset>
   )
 }
