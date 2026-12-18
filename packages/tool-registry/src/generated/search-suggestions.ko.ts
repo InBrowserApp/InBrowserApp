@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "기호 복사 및 붙여넣기",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "통사 수형도 생성기",
     slug: "syntax-tree-generator",

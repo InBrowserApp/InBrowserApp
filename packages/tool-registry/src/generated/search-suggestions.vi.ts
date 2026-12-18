@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "Sao chép và dán ký hiệu",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "Công cụ vẽ cây cú pháp",
     slug: "syntax-tree-generator",

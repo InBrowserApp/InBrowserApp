@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "Symbol Copy & Paste",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "Syntax Tree Generator",
     slug: "syntax-tree-generator",

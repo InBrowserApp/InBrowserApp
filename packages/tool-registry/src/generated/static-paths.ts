@@ -81698,6 +81698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "symbol-picker",
+    language: "ar",
+  },
+  {
+    slug: "symbol-picker",
+    language: "de",
+  },
+  {
+    slug: "symbol-picker",
+    language: "en",
+  },
+  {
+    slug: "symbol-picker",
+    language: "es",
+  },
+  {
+    slug: "symbol-picker",
+    language: "fr",
+  },
+  {
+    slug: "symbol-picker",
+    language: "he",
+  },
+  {
+    slug: "symbol-picker",
+    language: "hi",
+  },
+  {
+    slug: "symbol-picker",
+    language: "id",
+  },
+  {
+    slug: "symbol-picker",
+    language: "it",
+  },
+  {
+    slug: "symbol-picker",
+    language: "ja",
+  },
+  {
+    slug: "symbol-picker",
+    language: "ko",
+  },
+  {
+    slug: "symbol-picker",
+    language: "ms",
+  },
+  {
+    slug: "symbol-picker",
+    language: "nl",
+  },
+  {
+    slug: "symbol-picker",
+    language: "no",
+  },
+  {
+    slug: "symbol-picker",
+    language: "pl",
+  },
+  {
+    slug: "symbol-picker",
+    language: "pt",
+  },
+  {
+    slug: "symbol-picker",
+    language: "ru",
+  },
+  {
+    slug: "symbol-picker",
+    language: "sv",
+  },
+  {
+    slug: "symbol-picker",
+    language: "th",
+  },
+  {
+    slug: "symbol-picker",
+    language: "tr",
+  },
+  {
+    slug: "symbol-picker",
+    language: "vi",
+  },
+  {
+    slug: "symbol-picker",
+    language: "zh-CN",
+  },
+  {
+    slug: "symbol-picker",
+    language: "zh-TW",
+  },
+  {
     slug: "syntax-tree-generator",
     language: "ar",
   },

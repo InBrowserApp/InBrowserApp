@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "העתקה והדבקה של סמלים",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "מחולל עצים תחביריים",
     slug: "syntax-tree-generator",

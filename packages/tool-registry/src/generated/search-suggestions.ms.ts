@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "Salin dan Tampal Simbol",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "Penjana Rajah Pohon Sintaksis",
     slug: "syntax-tree-generator",

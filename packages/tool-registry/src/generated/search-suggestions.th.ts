@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "คัดลอกและวางสัญลักษณ์",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือวาดแผนภูมิต้นไม้ทางวากยสัมพันธ์",
     slug: "syntax-tree-generator",
