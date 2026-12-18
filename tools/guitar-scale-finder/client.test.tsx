@@ -1,3 +1,4 @@
+/// <reference lib="es2024.promise" />
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
@@ -77,11 +78,25 @@ test("arrows skip unmarked frets, select the closest note and keep one tab stop"
   expect(container.querySelectorAll('[tabindex="0"]')).toHaveLength(1)
 })
 
+test("on a vertical neck arrows follow the visible string and fret axes", () => {
+  render(<Client messages={m} />)
+  screen
+    .getByRole("group", { name: m.board })
+    .style.setProperty("--vertical", "1")
+  const first = button("String 1, fret 0, E, degree 5")
+  fireEvent.keyDown(first, { key: "ArrowDown" })
+  expect(document.activeElement).toBe(button("String 1, fret 3, G, degree ♭7"))
+  fireEvent.keyDown(document.activeElement!, { key: "ArrowLeft" })
+  expect(document.activeElement).toBe(button("String 2, fret 3, D, degree 4"))
+})
+
 test("recovers from blocked audio and releases the context", async () => {
   vi.useFakeTimers()
+  const startup = Promise.withResolvers<void>()
   const resume = vi
     .fn(() => Promise.resolve())
     .mockImplementationOnce(() => new Promise(() => {}))
+    .mockReturnValue(startup.promise)
   const close = vi.fn()
   const tone = {
     frequency: { value: 0 },
@@ -117,9 +132,13 @@ test("recovers from blocked audio and releases the context", async () => {
     await vi.advanceTimersByTimeAsync(5000)
   })
   expect(screen.getByRole("alert").textContent).toBe(m.error)
+  const e = button("String 1, fret 0, E, degree 5")
   await act(async () => {
+    fireEvent.click(e)
     fireEvent.click(a)
+    startup.resolve()
   })
+  expect(tone.start).toHaveBeenCalledTimes(1)
   expect(screen.queryByRole("alert")).toBeNull()
   expect(tone.frequency.value).toBe(110)
   expect(a.dataset.playing).toBe("true")

@@ -59,9 +59,14 @@
   background: var(--primary);
   color: var(--primary-foreground);
 }
-.fret-cell button:is(:focus-visible, :hover, [data-playing="true"]) {
+.fret-cell button:is(:hover, [data-playing="true"]) {
   outline: 2px solid var(--ring);
   outline-offset: 2px;
+}
+.fret-cell button:focus-visible {
+  z-index: 1;
+  outline: 2px solid var(--foreground);
+  outline-offset: 1px;
 }
 @container (width < 40rem) {
   .fret-board {

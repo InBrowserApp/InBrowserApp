@@ -13,7 +13,6 @@ import type english from "./messages/en.json"
 import "./fret.css"
 
 export type Messages = typeof english
-const strings = "EBGDAE"
 const arrows: Record<string, [number, number]> = {
   ArrowLeft: [-1, 0],
   ArrowRight: [1, 0],
@@ -38,40 +37,41 @@ export default function GuitarScaleFinder({
     tone: OscillatorNode
     index: number
   }>()
-  const [cursor, setCursor] = useState<number>()
+  const [cursor, setCursor] = useState(0)
   const audio = useRef<AudioContext | null>(null)
+  const request = useRef(0)
   const notes = scaleNotes(root, scale)
   const cells = positions(notes)
-  const active =
-    cells.find((c, i) => c.note && i === cursor) ?? cells.find((c) => c.note)!
+  const active = cells[cursor]?.note ? cells[cursor] : cells.find((c) => c.note)
   const board = useRef<HTMLDivElement>(null)
   useEffect(() => {
     setReady(true)
     return () => {
+      request.current = 0
       void audio.current?.close()
       audio.current = null
     }
   }, [])
   async function play(midi: number, index: number) {
     let timeout: number | undefined
-    let context = audio.current
+    const id = ++request.current
     try {
-      context = audio.current ??= new AudioContext()
+      const context = (audio.current ??= new AudioContext())
       await Promise.race([
         context.resume(),
         new Promise((_, reject) => {
           timeout = window.setTimeout(reject, 5000)
         }),
       ])
-      if (audio.current !== context) return
+      if (id !== request.current) return
       const tone = playNote(context, midi)
       tone.onended = () =>
         setPlaying((value) => (value?.tone === tone ? undefined : value))
       setPlaying({ tone, index })
       setError(false)
     } catch {
-      if (audio.current !== context) return
-      void context?.close()
+      if (id !== request.current) return
+      void audio.current?.close()
       audio.current = null
       setError(true)
     } finally {
@@ -155,9 +155,9 @@ export default function GuitarScaleFinder({
               {i}
             </span>
           ))}
-          {tuning.map((pitch, i) => (
+          {tuning.map(({ pitch, name }, i) => (
             <strong key={pitch} style={place(i + 1, -1)}>
-              {strings[i]}
+              {name}
             </strong>
           ))}
           {cells.map((cell, index) => {

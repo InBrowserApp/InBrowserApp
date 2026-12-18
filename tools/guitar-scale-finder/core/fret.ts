@@ -1,6 +1,13 @@
 const letters = "CDEFGAB"
 const natural = [0, 2, 4, 5, 7, 9, 11]
-export const tuning = [64, 59, 55, 50, 45, 40] // string 1 (high E) first
+export const tuning = [
+  { name: "E", pitch: 64 },
+  { name: "B", pitch: 59 },
+  { name: "G", pitch: 55 },
+  { name: "D", pitch: 50 },
+  { name: "A", pitch: 45 },
+  { name: "E", pitch: 40 },
+] // string 1 (high E) first
 export const patterns = {
   major: ["1", "2", "3", "4", "5", "6", "7"],
   minor: ["1", "2", "♭3", "4", "5", "♭6", "♭7"],
@@ -33,7 +40,7 @@ export function scaleNotes(root: number, scale: Scale) {
 export function positions(notes: ReturnType<typeof scaleNotes>) {
   return tuning.flatMap((open, row) =>
     Array.from({ length: 13 }, (_, fret) => {
-      const midi = open + fret
+      const midi = open.pitch + fret
       const note = notes.find((n) => n.pitch === midi % 12)
       return { string: row + 1, fret, midi, note }
     })
@@ -47,25 +54,16 @@ export function neighbor(
   dx: number,
   dy: number
 ) {
-  if (dx) {
-    for (let fret = current.fret + dx; fret >= 0 && fret <= 12; fret += dx) {
-      const cell = cells.find(
-        (c) => c.string === current.string && c.fret === fret
-      )
-      if (cell?.note) return cell
-    }
-    return
-  }
   let nearest: Position | undefined
+  let distance = Infinity
   for (const cell of cells) {
-    if (
-      cell.string === current.string + dy &&
-      cell.note &&
-      (!nearest ||
-        Math.abs(cell.fret - current.fret) <
-          Math.abs(nearest.fret - current.fret))
-    )
+    if (!cell.note || cell.string !== current.string + dy) continue
+    const offset = cell.fret - current.fret
+    if (dx && Math.sign(offset) !== dx) continue
+    if (Math.abs(offset) < distance) {
       nearest = cell
+      distance = Math.abs(offset)
+    }
   }
   return nearest
 }
