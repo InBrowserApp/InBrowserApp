@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Pencari Skala Gitar",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Penyunting Tab Gitar",
     slug: "guitar-tab-editor",
   },

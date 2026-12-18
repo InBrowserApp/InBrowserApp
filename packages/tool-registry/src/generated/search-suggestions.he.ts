@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "מאתר סולמות לגיטרה",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "עורך טאבים לגיטרה",
     slug: "guitar-tab-editor",
   },

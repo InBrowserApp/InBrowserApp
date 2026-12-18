@@ -1,0 +1,16 @@
+{
+  "root": "Nota tônica",
+  "scale": "Escala",
+  "major": "Maior",
+  "minor": "Menor natural",
+  "majorPentatonic": "Pentatônica maior",
+  "minorPentatonic": "Pentatônica menor",
+  "blues": "Blues menor",
+  "labels": "Mostrar",
+  "notes": "Nomes das notas",
+  "degrees": "Graus da escala",
+  "board": "Braço da guitarra",
+  "hint": "Toque em uma nota para ouvi-la. Os quadrados indicam a tônica. A casa 0 é a corda solta.",
+  "position": "Corda {string}, casa {fret}, {note}, grau {degree}",
+  "error": "Não foi possível tocar a nota. Verifique as configurações de áudio do navegador e tente novamente."
+}

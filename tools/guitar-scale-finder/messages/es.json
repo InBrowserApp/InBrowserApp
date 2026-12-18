@@ -1,0 +1,16 @@
+{
+  "root": "Nota tónica",
+  "scale": "Escala",
+  "major": "Mayor",
+  "minor": "Menor natural",
+  "majorPentatonic": "Pentatónica mayor",
+  "minorPentatonic": "Pentatónica menor",
+  "blues": "Blues menor",
+  "labels": "Mostrar",
+  "notes": "Nombres de notas",
+  "degrees": "Grados de la escala",
+  "board": "Diapasón de guitarra",
+  "hint": "Pulsa una nota para escucharla. Los cuadrados indican la tónica. El traste 0 es la cuerda al aire.",
+  "position": "Cuerda {string}, traste {fret}, {note}, grado {degree}",
+  "error": "No se pudo reproducir la nota. Comprueba la configuración de audio del navegador e inténtalo de nuevo."
+}

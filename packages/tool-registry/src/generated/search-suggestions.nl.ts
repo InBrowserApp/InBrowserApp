@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Gitaar toonladders zoeken",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Editor voor gitaartabulatuur",
     slug: "guitar-tab-editor",
   },

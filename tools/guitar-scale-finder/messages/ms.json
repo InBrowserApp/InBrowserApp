@@ -1,0 +1,16 @@
+{
+  "root": "Not asas",
+  "scale": "Skala",
+  "major": "Major",
+  "minor": "Minor semula jadi",
+  "majorPentatonic": "Pentatonik major",
+  "minorPentatonic": "Pentatonik minor",
+  "blues": "Blues minor",
+  "labels": "Paparkan",
+  "notes": "Nama not",
+  "degrees": "Darjah skala",
+  "board": "Papan fret gitar",
+  "hint": "Ketik not untuk mendengarnya. Petak menandakan not asas. Fret 0 ialah tali terbuka.",
+  "position": "Tali {string}, fret {fret}, not {note}, darjah {degree}",
+  "error": "Not tidak dapat dimainkan. Semak tetapan audio pelayar dan cuba lagi."
+}

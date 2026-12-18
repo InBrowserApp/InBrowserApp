@@ -1,0 +1,16 @@
+{
+  "root": "Grundton",
+  "scale": "Tonleiter",
+  "major": "Dur",
+  "minor": "Natürliches Moll",
+  "majorPentatonic": "Dur-Pentatonik",
+  "minorPentatonic": "Moll-Pentatonik",
+  "blues": "Moll-Blues",
+  "labels": "Anzeigen",
+  "notes": "Tonnamen",
+  "degrees": "Tonleiterstufen",
+  "board": "Gitarrengriffbrett",
+  "hint": "Tippe auf einen Ton, um ihn zu hören. Quadrate markieren den Grundton. Bund 0 ist die leere Saite.",
+  "position": "Saite {string}, Bund {fret}, {note}, Stufe {degree}",
+  "error": "Ton konnte nicht abgespielt werden. Prüfe die Audioeinstellungen des Browsers und versuche es erneut."
+}

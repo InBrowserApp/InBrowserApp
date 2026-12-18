@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "باحث سلالم الغيتار",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "محرّر تابات الغيتار",
     slug: "guitar-tab-editor",
   },

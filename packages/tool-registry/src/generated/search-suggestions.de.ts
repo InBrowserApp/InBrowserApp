@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Gitarren-Tonleitern finden",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Gitarrentabulatur-Editor",
     slug: "guitar-tab-editor",
   },

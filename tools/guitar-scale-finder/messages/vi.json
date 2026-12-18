@@ -1,0 +1,16 @@
+{
+  "root": "Nốt chủ",
+  "scale": "Âm giai",
+  "major": "Trưởng",
+  "minor": "Thứ tự nhiên",
+  "majorPentatonic": "Ngũ cung trưởng",
+  "minorPentatonic": "Ngũ cung thứ",
+  "blues": "Blues thứ",
+  "labels": "Hiển thị",
+  "notes": "Tên nốt",
+  "degrees": "Bậc âm giai",
+  "board": "Cần đàn guitar",
+  "hint": "Chạm nốt để nghe. Hình vuông đánh dấu nốt chủ; ngăn 0 là dây buông.",
+  "position": "Dây {string}, ngăn {fret}, {note}, bậc {degree}",
+  "error": "Không thể phát nốt. Hãy kiểm tra cài đặt âm thanh của trình duyệt và thử lại."
+}

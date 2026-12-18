@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Wyszukiwarka skal gitarowych",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Edytor tabulatur gitarowych",
     slug: "guitar-tab-editor",
   },

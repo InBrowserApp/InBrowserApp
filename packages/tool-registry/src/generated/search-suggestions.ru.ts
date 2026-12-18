@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Поиск гамм на гитаре",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "Редактор гитарных табулатур",
     slug: "guitar-tab-editor",
   },

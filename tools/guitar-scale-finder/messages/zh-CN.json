@@ -1,0 +1,16 @@
+{
+  "root": "主音",
+  "scale": "音阶",
+  "major": "大调",
+  "minor": "自然小调",
+  "majorPentatonic": "大调五声音阶",
+  "minorPentatonic": "小调五声音阶",
+  "blues": "小调布鲁斯音阶",
+  "labels": "显示",
+  "notes": "音名",
+  "degrees": "音阶级数",
+  "board": "吉他指板",
+  "hint": "点击音符试听。方块标记主音，0 品表示空弦。",
+  "position": "第 {string} 弦，第 {fret} 品，{note}，级数 {degree}",
+  "error": "无法播放音符。请检查浏览器音频设置后重试。"
+}

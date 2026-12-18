@@ -1,0 +1,16 @@
+{
+  "root": "Pryma",
+  "scale": "Skala",
+  "major": "Durowa",
+  "minor": "Molowa naturalna",
+  "majorPentatonic": "Pentatonika durowa",
+  "minorPentatonic": "Pentatonika molowa",
+  "blues": "Bluesowa molowa",
+  "labels": "Pokaż",
+  "notes": "Nazwy dźwięków",
+  "degrees": "Stopnie skali",
+  "board": "Gryf gitary",
+  "hint": "Dotknij dźwięku, aby go usłyszeć. Kwadraty oznaczają prymę. Próg 0 to pusta struna.",
+  "position": "Struna {string}, próg {fret}, {note}, stopień {degree}",
+  "error": "Nie udało się odtworzyć dźwięku. Sprawdź ustawienia dźwięku przeglądarki i spróbuj ponownie."
+}

@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "기타 스케일 찾기",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "기타 타브 악보 편집기",
     slug: "guitar-tab-editor",
   },

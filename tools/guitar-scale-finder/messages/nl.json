@@ -1,0 +1,16 @@
+{
+  "root": "Grondtoon",
+  "scale": "Toonladder",
+  "major": "Majeur",
+  "minor": "Natuurlijk mineur",
+  "majorPentatonic": "Majeurpentatoniek",
+  "minorPentatonic": "Mineurpentatoniek",
+  "blues": "Mineurblues",
+  "labels": "Weergeven",
+  "notes": "Nootnamen",
+  "degrees": "Toontrappen",
+  "board": "Gitaarhals",
+  "hint": "Tik op een noot om die te horen. Vierkanten markeren de grondtoon. Fret 0 is de open snaar.",
+  "position": "Snaar {string}, fret {fret}, {note}, trap {degree}",
+  "error": "De noot kon niet worden afgespeeld. Controleer de audio-instellingen van je browser en probeer opnieuw."
+}

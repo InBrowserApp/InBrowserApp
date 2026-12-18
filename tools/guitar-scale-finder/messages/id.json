@@ -1,0 +1,16 @@
+{
+  "root": "Nada dasar",
+  "scale": "Tangga nada",
+  "major": "Mayor",
+  "minor": "Minor alami",
+  "majorPentatonic": "Pentatonik mayor",
+  "minorPentatonic": "Pentatonik minor",
+  "blues": "Blues minor",
+  "labels": "Tampilkan",
+  "notes": "Nama nada",
+  "degrees": "Derajat tangga nada",
+  "board": "Fretboard gitar",
+  "hint": "Ketuk nada untuk mendengarnya. Kotak menandai nada dasar. Fret 0 adalah senar terbuka.",
+  "position": "Senar {string}, fret {fret}, nada {note}, derajat {degree}",
+  "error": "Nada tidak dapat diputar. Periksa pengaturan audio browser dan coba lagi."
+}

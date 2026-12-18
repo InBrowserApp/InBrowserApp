@@ -1,0 +1,16 @@
+{
+  "root": "ルート音",
+  "scale": "スケール",
+  "major": "メジャー",
+  "minor": "ナチュラルマイナー",
+  "majorPentatonic": "メジャーペンタトニック",
+  "minorPentatonic": "マイナーペンタトニック",
+  "blues": "マイナーブルース",
+  "labels": "表示",
+  "notes": "音名",
+  "degrees": "度数",
+  "board": "ギター指板",
+  "hint": "音をタップして再生。四角はルート音、0フレットは開放弦です。",
+  "position": "{string}弦、{fret}フレット、{note}、度数 {degree}",
+  "error": "音を再生できませんでした。ブラウザの音声設定を確認して再試行してください。"
+}

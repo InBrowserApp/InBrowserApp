@@ -1,0 +1,16 @@
+{
+  "root": "主音",
+  "scale": "音階",
+  "major": "大調",
+  "minor": "自然小調",
+  "majorPentatonic": "大調五聲音階",
+  "minorPentatonic": "小調五聲音階",
+  "blues": "小調藍調音階",
+  "labels": "顯示",
+  "notes": "音名",
+  "degrees": "音階級數",
+  "board": "吉他指板",
+  "hint": "點選音符試聽。方塊標記主音，0 格代表空弦。",
+  "position": "第 {string} 弦，第 {fret} 格，{note}，級數 {degree}",
+  "error": "無法播放音符。請檢查瀏覽器音訊設定後重試。"
+}

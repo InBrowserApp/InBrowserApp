@@ -1934,6 +1934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "吉他音阶查找器",
+    slug: "guitar-scale-finder",
+  },
+  {
+    category: "music",
     name: "吉他六线谱编辑器",
     slug: "guitar-tab-editor",
   },
