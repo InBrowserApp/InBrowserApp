@@ -12,7 +12,7 @@ Suppose a property costs 240,000 and rents for 1,500 a month. Buying costs are 1
 - A 5% vacancy allowance reduces rent by 900. Subtracting 3,600 from the remaining 17,100 leaves 13,500 in net operating income.
 - **Net rental yield** is `13500 ÷ 250000 × 100 = 5.40%`. The denominator includes the purchase price plus one-time buying costs.
 
-Use the vacancy rate for the share of potential rent you expect to lose. If the rent you entered already allows for empty periods, leave vacancy at zero. Vacancy loss is rounded to two decimal places before expenses are deducted. A negative net yield means operating costs exceed expected rent.
+Use the vacancy rate for the share of potential rent you expect to lose. Vacancy loss is rounded to two decimal places before expenses are deducted. A negative net yield means operating costs exceed expected rent.
 
 ## Which property costs count?
 

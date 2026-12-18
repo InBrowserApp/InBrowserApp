@@ -12,7 +12,7 @@ Giả sử giá mua là 240.000, tiền thuê tháng 1.500, chi phí mua 10.000,
 - Trống 5% làm mất 900; trừ 3.600 từ 17.100 còn lại được thu nhập hoạt động ròng 13.500.
 - Tỷ suất cho thuê ròng là `13500 ÷ 250000 × 100 = 5.40%`. Mẫu số gồm giá mua và chi phí mua một lần.
 
-Nhập tỷ lệ tiền thuê tiềm năng dự kiến mất do trống. Nếu tiền thuê đã tính thời gian trống, để tỷ lệ bằng không. Khoản mất do trống được làm tròn đến hai chữ số thập phân trước khi trừ chi phí. Tỷ suất ròng âm nghĩa là chi phí vận hành vượt tiền thuê dự kiến.
+Nhập tỷ lệ tiền thuê tiềm năng dự kiến mất do trống. Khoản mất do trống được làm tròn đến hai chữ số thập phân trước khi trừ chi phí. Tỷ suất ròng âm nghĩa là chi phí vận hành vượt tiền thuê dự kiến.
 
 ## Tính những chi phí nào?
 

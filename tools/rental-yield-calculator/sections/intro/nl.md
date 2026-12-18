@@ -12,7 +12,7 @@ Een woning kost 240.000 en levert 1.500 huur per maand op. De aankoopkosten zijn
 - Door 5% leegstand daalt de huur met 900. Na aftrek van 3.600 van de resterende 17.100 blijft 13.500 netto-exploitatieopbrengst over.
 - Het **netto huurrendement** is `13500 ÷ 250000 × 100 = 5,40%`. De noemer bevat de aankoopprijs plus eenmalige aankoopkosten.
 
-Gebruik het leegstandspercentage voor het deel van de mogelijke huur dat je verwacht mis te lopen. Is leegstand al verwerkt in de ingevulde huur, laat dit percentage dan op nul. Het huurverlies wordt vóór aftrek van kosten op twee decimalen afgerond. Een negatief nettorendement betekent dat de exploitatiekosten hoger zijn dan de verwachte huur.
+Gebruik het leegstandspercentage voor het deel van de mogelijke huur dat je verwacht mis te lopen. Het huurverlies wordt vóór aftrek van kosten op twee decimalen afgerond. Een negatief nettorendement betekent dat de exploitatiekosten hoger zijn dan de verwachte huur.
 
 ## Welke vastgoedkosten tellen mee?
 

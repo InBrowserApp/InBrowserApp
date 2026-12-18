@@ -2,7 +2,7 @@
   "property": "Uthyrningsfastighet",
   "currency": "Använd samma valuta genomgående. Ange belopp utan tusentalsavgränsare.",
   "price": "Inköpspris",
-  "rent": "Hyra",
+  "rent": "Hyra vid full uthyrning",
   "period": "Hyresperiod",
   "monthly": "Månadsvis",
   "weekly": "Veckovis",

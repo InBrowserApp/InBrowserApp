@@ -12,7 +12,7 @@ En fastighet kostar 240 000 och hyrs ut för 1 500 i månaden. Köpkostnaderna �
 - En vakans på 5 % minskar hyran med 900. Efter avdrag för 3 600 från återstående 17 100 blir driftnettot 13 500.
 - **Nettoavkastningen** är `13500 ÷ 250000 × 100 = 5,40 %`. Nämnaren omfattar inköpspris och engångskostnader vid köpet.
 
-Ange vakansgraden som den andel av möjlig hyra du förväntar dig att förlora. Om hyran redan tar hänsyn till tomma perioder, låt vakansen vara noll. Hyresbortfallet avrundas till två decimaler innan kostnaderna dras av. Negativ nettoavkastning betyder att driftskostnaderna överstiger den förväntade hyran.
+Ange vakansgraden som den andel av möjlig hyra du förväntar dig att förlora. Hyresbortfallet avrundas till två decimaler innan kostnaderna dras av. Negativ nettoavkastning betyder att driftskostnaderna överstiger den förväntade hyran.
 
 ## Vilka fastighetskostnader räknas?
 

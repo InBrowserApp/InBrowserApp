@@ -2,7 +2,7 @@
   "property": "Imóvel para aluguel",
   "currency": "Use uma única moeda. Digite valores sem separadores de milhar.",
   "price": "Preço de compra",
-  "rent": "Aluguel",
+  "rent": "Aluguel com ocupação total",
   "period": "Período do aluguel",
   "monthly": "Mensal",
   "weekly": "Semanal",

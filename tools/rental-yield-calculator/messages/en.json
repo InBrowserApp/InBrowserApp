@@ -2,7 +2,7 @@
   "property": "Rental property",
   "currency": "Use one currency throughout. Enter amounts without thousands separators.",
   "price": "Purchase price",
-  "rent": "Rent",
+  "rent": "Rent at full occupancy",
   "period": "Rent period",
   "monthly": "Monthly",
   "weekly": "Weekly",

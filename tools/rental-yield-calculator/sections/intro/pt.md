@@ -12,7 +12,7 @@ Suponha que um imóvel custe 240.000 e seja alugado por 1.500 ao mês. Os custos
 - Uma vacância de 5% reduz o aluguel em 900. Subtraindo 3.600 dos 17.100 restantes, sobram 13.500 de receita operacional líquida.
 - A **rentabilidade líquida do aluguel** é `13500 ÷ 250000 × 100 = 5,40%`. O denominador inclui o preço de compra e os custos de compra pontuais.
 
-Use a taxa de vacância para a parcela do aluguel potencial que você espera perder. Se o aluguel informado já considerar períodos vagos, deixe a vacância em zero. A perda por vacância é arredondada para duas casas decimais antes da dedução das despesas. Uma rentabilidade líquida negativa significa que os custos operacionais superam o aluguel previsto.
+Use a taxa de vacância para a parcela do aluguel potencial que você espera perder. A perda por vacância é arredondada para duas casas decimais antes da dedução das despesas. Uma rentabilidade líquida negativa significa que os custos operacionais superam o aluguel previsto.
 
 ## Quais custos do imóvel entram?
 

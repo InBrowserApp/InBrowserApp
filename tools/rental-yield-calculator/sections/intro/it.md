@@ -12,7 +12,7 @@ Supponiamo che un immobile costi 240.000 e sia affittato a 1.500 al mese. I cost
 - Uno sfitto del 5% riduce il canone di 900. Sottraendo 3.600 dai 17.100 rimanenti si ottengono 13.500 di reddito operativo netto.
 - Il **rendimento netto da locazione** è `13500 ÷ 250000 × 100 = 5,40%`. Il denominatore include il prezzo d’acquisto e i costi d’acquisto una tantum.
 
-Usa il tasso di sfitto per la quota di canone potenziale che prevedi di perdere. Se il canone inserito considera già i periodi vuoti, lascia lo sfitto a zero. La perdita per sfitto viene arrotondata a due decimali prima di sottrarre le spese. Un rendimento netto negativo indica che le spese operative superano il canone previsto.
+Usa il tasso di sfitto per la quota di canone potenziale che prevedi di perdere. La perdita per sfitto viene arrotondata a due decimali prima di sottrarre le spese. Un rendimento netto negativo indica che le spese operative superano il canone previsto.
 
 ## Quali costi dell’immobile includere?
 

@@ -12,7 +12,7 @@ Nieruchomość kosztuje 240 000, a miesięczny czynsz wynosi 1 500. Koszty zakup
 - Pustostan 5% zmniejsza czynsz o 900. Po odjęciu 3 600 od pozostałych 17 100 zostaje 13 500 dochodu operacyjnego netto.
 - **Rentowność najmu netto** to `13500 ÷ 250000 × 100 = 5,40%`. Mianownik obejmuje cenę zakupu i jednorazowe koszty nabycia.
 
-Wskaźnik pustostanów oznacza część możliwego czynszu, którą spodziewasz się utracić. Jeśli wpisany czynsz uwzględnia już puste okresy, pozostaw zero. Utracony czynsz jest zaokrąglany do dwóch miejsc po przecinku przed odjęciem kosztów. Ujemna rentowność netto oznacza, że koszty operacyjne przewyższają oczekiwany czynsz.
+Wskaźnik pustostanów oznacza część możliwego czynszu, którą spodziewasz się utracić. Utracony czynsz jest zaokrąglany do dwóch miejsc po przecinku przed odjęciem kosztów. Ujemna rentowność netto oznacza, że koszty operacyjne przewyższają oczekiwany czynsz.
 
 ## Jakie koszty nieruchomości uwzględnić?
 

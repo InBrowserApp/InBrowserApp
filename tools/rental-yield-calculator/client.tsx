@@ -120,7 +120,7 @@ export default function RentalYieldCalculator({
         </div>
         <p className="text-sm text-muted-foreground">{m.currency}</p>
         {field("price")}
-        <div className="grid items-start gap-3 sm:grid-cols-2">
+        <div className="grid gap-3 sm:grid-cols-2 sm:[&>div]:row-span-3 sm:[&>div]:grid-rows-subgrid">
           {field("rent")}
           <div className="grid min-w-0 gap-1.5">
             <Label htmlFor={id} className="leading-snug">
@@ -146,24 +146,25 @@ export default function RentalYieldCalculator({
         {field("expenses")}
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </fieldset>
-      <fieldset
-        disabled={!ready}
-        className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
-      >
+      <section className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.summary}</h2>
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready}
+
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
             className="h-auto min-h-10 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite" className="grid min-w-0 gap-4 tabular-nums">
-          <dl className="grid grid-cols-2 gap-2 rounded-lg bg-muted p-3">
+        <div className="grid min-w-0 gap-4 tabular-nums">
+          <dl
+            aria-live="polite"
+            aria-atomic="true"
+            className="grid grid-cols-2 gap-2 rounded-lg bg-muted p-3"
+          >
             {yields.map((k) => (
               <div
                 key={k}
@@ -184,7 +185,7 @@ export default function RentalYieldCalculator({
                   className="flex flex-wrap items-baseline justify-between gap-1 py-2"
                 >
                   <dt>{m[k]}</dt>
-                  <dd className="font-medium">
+                  <dd className="ms-auto font-medium">
                     <bdi dir="ltr">{result[k]}</bdi>
                   </dd>
                 </div>
@@ -197,7 +198,7 @@ export default function RentalYieldCalculator({
           )}
         </div>
         <p className="text-sm text-muted-foreground">{m.basis}</p>
-      </fieldset>
+      </section>
     </div>
   )
 }

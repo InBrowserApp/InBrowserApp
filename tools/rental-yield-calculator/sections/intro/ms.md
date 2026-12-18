@@ -12,7 +12,7 @@ Katakan harga hartanah ialah 240,000 dan sewanya 1,500 sebulan. Kos pembelian ia
 - Kekosongan 5% mengurangkan sewa sebanyak 900. Setelah menolak 3,600 daripada baki 17,100, pendapatan operasi bersih ialah 13,500.
 - **Pulangan sewa bersih** ialah `13500 ÷ 250000 × 100 = 5.40%`. Penyebut termasuk harga beli dan kos pembelian sekali sahaja.
 
-Gunakan kadar kekosongan untuk bahagian sewa berpotensi yang dijangka hilang. Jika sewa yang dimasukkan sudah mengambil kira tempoh kosong, biarkan kadarnya sifar. Kehilangan sewa dibundarkan kepada dua tempat perpuluhan sebelum perbelanjaan ditolak. Pulangan bersih negatif bermakna kos operasi melebihi sewa yang dijangka.
+Gunakan kadar kekosongan untuk bahagian sewa berpotensi yang dijangka hilang. Kehilangan sewa dibundarkan kepada dua tempat perpuluhan sebelum perbelanjaan ditolak. Pulangan bersih negatif bermakna kos operasi melebihi sewa yang dijangka.
 
 ## Kos hartanah mana yang diambil kira?
 

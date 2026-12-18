@@ -2,7 +2,7 @@
   "property": "Inmueble en alquiler",
   "currency": "Usa una sola moneda. Introduce importes sin separadores de miles.",
   "price": "Precio de compra",
-  "rent": "Alquiler",
+  "rent": "Alquiler con ocupación completa",
   "period": "Periodo del alquiler",
   "monthly": "Mensual",
   "weekly": "Semanal",

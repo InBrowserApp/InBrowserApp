@@ -12,7 +12,7 @@ Supongamos que un inmueble cuesta 240.000 y se alquila por 1.500 al mes. Los gas
 - Una desocupación del 5 % reduce el alquiler en 900. Al restar 3.600 de los 17.100 restantes quedan 13.500 de ingreso neto de explotación.
 - La **rentabilidad neta del alquiler** es `13500 ÷ 250000 × 100 = 5,40 %`. El denominador incluye el precio de compra y los gastos de compra únicos.
 
-Usa la tasa de desocupación para la parte del alquiler potencial que prevés perder. Si el alquiler introducido ya contempla periodos vacíos, deja la desocupación en cero. La pérdida por desocupación se redondea a dos decimales antes de restar los gastos. Una rentabilidad neta negativa significa que los gastos de explotación superan el alquiler previsto.
+Usa la tasa de desocupación para la parte del alquiler potencial que prevés perder. La pérdida por desocupación se redondea a dos decimales antes de restar los gastos. Una rentabilidad neta negativa significa que los gastos de explotación superan el alquiler previsto.
 
 ## ¿Qué gastos del inmueble se incluyen?
 

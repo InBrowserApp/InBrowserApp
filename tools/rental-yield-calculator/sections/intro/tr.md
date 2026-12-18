@@ -12,7 +12,7 @@ Bir mülkün 240.000 tutarında olduğunu ve aylık 1.500 kiraya verildiğini va
 - %5 boş kalma payı kirayı 900 azaltır. Kalan 17.100 tutarından 3.600 çıkarılınca 13.500 net işletme geliri kalır.
 - **Net kira getirisi** `13500 ÷ 250000 × 100 = %5,40` olur. Payda satın alma fiyatı ile tek seferlik satın alma masraflarını içerir.
 
-Boş kalma oranını, kaybetmeyi beklediğiniz potansiyel kira payı için kullanın. Girdiğiniz kira boş dönemleri zaten hesaba katıyorsa oranı sıfır bırakın. Boş kalma kaybı giderler çıkarılmadan önce iki ondalık basamağa yuvarlanır. Negatif net getiri, işletme giderlerinin beklenen kirayı aştığı anlamına gelir.
+Boş kalma oranını, kaybetmeyi beklediğiniz potansiyel kira payı için kullanın. Boş kalma kaybı giderler çıkarılmadan önce iki ondalık basamağa yuvarlanır. Negatif net getiri, işletme giderlerinin beklenen kirayı aştığı anlamına gelir.
 
 ## Hangi mülk giderleri sayılır?
 

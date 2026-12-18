@@ -12,7 +12,7 @@ En eiendom koster 240 000 og leies ut for 1 500 per måned. Kjøpskostnadene er 
 - 5 % ledighet reduserer leien med 900. Etter at 3 600 trekkes fra de resterende 17 100, er netto driftsinntekt 13 500.
 - **Netto utleieavkastning** er `13500 ÷ 250000 × 100 = 5,40 %`. Nevneren inkluderer kjøpesum og engangskostnader ved kjøpet.
 
-Bruk ledighetsgraden for andelen av mulig leie du forventer å miste. Hvis leien allerede tar høyde for ledighet, la den stå på null. Leietapet avrundes til to desimaler før utgifter trekkes fra. Negativ nettoavkastning betyr at driftskostnadene overstiger forventet leie.
+Bruk ledighetsgraden for andelen av mulig leie du forventer å miste. Leietapet avrundes til to desimaler før utgifter trekkes fra. Negativ nettoavkastning betyr at driftskostnadene overstiger forventet leie.
 
 ## Hvilke eiendomskostnader teller?
 

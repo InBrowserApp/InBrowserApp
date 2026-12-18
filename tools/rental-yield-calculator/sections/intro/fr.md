@@ -12,7 +12,7 @@ Supposons qu’un bien coûte 240 000 et se loue 1 500 par mois. Les frais d’a
 - Une vacance de 5 % réduit le loyer de 900. En soustrayant 3 600 des 17 100 restants, on obtient 13 500 de revenu net d’exploitation.
 - Le **rendement locatif net** est `13500 ÷ 250000 × 100 = 5,40 %`. Le dénominateur comprend le prix d’achat et les frais d’achat ponctuels.
 
-Utilisez le taux de vacance pour la part du loyer potentiel que vous prévoyez de perdre. Si le loyer saisi tient déjà compte des périodes vacantes, laissez ce taux à zéro. La perte liée à la vacance est arrondie à deux décimales avant déduction des charges. Un rendement net négatif signifie que les charges d’exploitation dépassent le loyer prévu.
+Utilisez le taux de vacance pour la part du loyer potentiel que vous prévoyez de perdre. La perte liée à la vacance est arrondie à deux décimales avant déduction des charges. Un rendement net négatif signifie que les charges d’exploitation dépassent le loyer prévu.
 
 ## Quels frais du bien prendre en compte ?
 

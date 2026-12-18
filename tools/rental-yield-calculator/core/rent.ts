@@ -70,11 +70,7 @@ export function calculate(input: typeof blank, period: Period, lang: string) {
       ...(tiny
         ? { maximumSignificantDigits: 2 }
         : { minimumFractionDigits: 2, maximumFractionDigits: 2 }),
-    }).format(
-      (tiny
-        ? value.toSignificantDigits(2).toFixed()
-        : value.toFixed(4)) as `${number}`
-    )
+    }).format(value.toFixed() as `${number}`)
   }
   return {
     errors,

@@ -18,6 +18,10 @@ test("annualizes scheduled rent and uses the full acquisition cost only for net 
   }
   expect(calculate(example, "monthly", "en").result).toEqual(expected)
   expect(
+    calculate({ ...blank, price: "20000", rent: "1" }, "annual", "en").result
+      ?.gross
+  ).toBe("0.01%")
+  expect(
     calculate({ ...example, rent: "18000" }, "annual", "en").result
   ).toEqual(expected)
   expect(

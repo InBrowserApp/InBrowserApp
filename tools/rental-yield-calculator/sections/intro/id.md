@@ -12,7 +12,7 @@ Misalkan harga properti 240.000 dan sewanya 1.500 per bulan. Biaya pembelian 10.
 - Kekosongan 5% mengurangi sewa sebesar 900. Setelah 3.600 dikurangi dari sisa 17.100, pendapatan operasional neto menjadi 13.500.
 - **Imbal hasil sewa neto** adalah `13500 ÷ 250000 × 100 = 5.40%` (5,40%). Penyebut mencakup harga beli dan biaya pembelian satu kali.
 
-Gunakan tingkat kekosongan untuk bagian sewa potensial yang diperkirakan hilang. Jika sewa yang dimasukkan sudah memperhitungkan periode kosong, biarkan tingkatnya nol. Kehilangan sewa dibulatkan ke dua angka desimal sebelum biaya dikurangi. Imbal hasil neto negatif berarti biaya operasional melebihi perkiraan sewa.
+Gunakan tingkat kekosongan untuk bagian sewa potensial yang diperkirakan hilang. Kehilangan sewa dibulatkan ke dua angka desimal sebelum biaya dikurangi. Imbal hasil neto negatif berarti biaya operasional melebihi perkiraan sewa.
 
 ## Biaya properti apa yang dihitung?
 

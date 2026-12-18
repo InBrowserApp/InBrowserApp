@@ -12,7 +12,7 @@ Eine Immobilie kostet 240.000 und bringt monatlich 1.500 Miete. Die Kaufnebenkos
 - 5 % Leerstand mindern die Miete um 900. Nach Abzug von 3.600 von den verbleibenden 17.100 bleiben 13.500 Netto-Betriebsertrag.
 - Die **Nettomietrendite** beträgt `13500 ÷ 250000 × 100 = 5,40 %`. Der Nenner enthält Kaufpreis und einmalige Kaufnebenkosten.
 
-Gib als Leerstandsquote den voraussichtlich ausfallenden Anteil der möglichen Miete ein. Ist Leerstand bereits in der eingegebenen Miete berücksichtigt, lasse die Quote bei null. Der Mietausfall wird vor Abzug der Kosten auf zwei Nachkommastellen gerundet. Eine negative Nettorendite bedeutet, dass die Betriebskosten die erwartete Miete übersteigen.
+Gib als Leerstandsquote den voraussichtlich ausfallenden Anteil der möglichen Miete ein. Der Mietausfall wird vor Abzug der Kosten auf zwei Nachkommastellen gerundet. Eine negative Nettorendite bedeutet, dass die Betriebskosten die erwartete Miete übersteigen.
 
 ## Welche Kosten zählen?
 

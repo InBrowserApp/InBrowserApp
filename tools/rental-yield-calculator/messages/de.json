@@ -2,7 +2,7 @@
   "property": "Mietobjekt",
   "currency": "Verwende durchgehend dieselbe Währung. Gib Beträge ohne Tausendertrennzeichen ein.",
   "price": "Kaufpreis",
-  "rent": "Miete",
+  "rent": "Miete bei voller Vermietung",
   "period": "Mietzeitraum",
   "monthly": "Monatlich",
   "weekly": "Wöchentlich",
