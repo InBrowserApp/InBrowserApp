@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-entity-encoder-decoder",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển bảng HTML sang CSV",
+    slug: "html-to-csv-converter",
+  },
+  {
     category: "text",
     name: "Trình chuyển HTML sang Markdown",
     slug: "html-to-markdown-converter",

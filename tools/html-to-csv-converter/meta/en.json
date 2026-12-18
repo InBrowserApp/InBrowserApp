@@ -1,0 +1,4 @@
+{
+  "name": "HTML Table to CSV Converter",
+  "description": "Paste an HTML table or open a local HTML file. Select a table, preview its rows and copy or download a UTF-8 CSV. Your data stays in your browser."
+}

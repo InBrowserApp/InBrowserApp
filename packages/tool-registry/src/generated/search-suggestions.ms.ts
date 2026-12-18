@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-entity-encoder-decoder",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar Jadual HTML kepada CSV",
+    slug: "html-to-csv-converter",
+  },
+  {
     category: "text",
     name: "Penukar HTML ke Markdown",
     slug: "html-to-markdown-converter",

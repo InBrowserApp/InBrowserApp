@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-entity-encoder-decoder",
   },
   {
+    category: "spreadsheet",
+    name: "HTML Table to CSV Converter",
+    slug: "html-to-csv-converter",
+  },
+  {
     category: "text",
     name: "HTML to Markdown Converter",
     slug: "html-to-markdown-converter",
