@@ -1,0 +1,21 @@
+{
+  "game": "Jeu",
+  "b75": "Bingo à 75 boules",
+  "b90": "Bingo à 90 boules",
+  "interval": "Intervalle du tirage automatique",
+  "seconds": "{n} secondes",
+  "next": "Tirer le numéro suivant",
+  "auto": "Tirage automatique",
+  "pause": "Pause",
+  "newGame": "Nouvelle partie",
+  "undo": "Restaurer la partie",
+  "open": "Plein écran",
+  "close": "Quitter le plein écran",
+  "current": "Dernier numéro",
+  "recent": "Numéros précédents",
+  "board": "Grille de bingo",
+  "progress": "Tirages · {n} sur {total}",
+  "history": "Tous les tirages dans l’ordre",
+  "done": "Tous les numéros ont été tirés",
+  "failed": "Impossible de tirer un numéro. Réessayez dans un navigateur compatible avec Web Crypto."
+}

@@ -1,0 +1,21 @@
+{
+  "game": "Partita",
+  "b75": "Bingo a 75 palline",
+  "b90": "Bingo a 90 palline",
+  "interval": "Intervallo estrazione automatica",
+  "seconds": "{n} secondi",
+  "next": "Estrai prossimo",
+  "auto": "Estrazione automatica",
+  "pause": "Pausa",
+  "newGame": "Nuova partita",
+  "undo": "Ripristina partita",
+  "open": "Schermo intero",
+  "close": "Esci da schermo intero",
+  "current": "Ultimo numero",
+  "recent": "Numeri precedenti",
+  "board": "Tabellone bingo",
+  "progress": "Estrazioni · {n} su {total}",
+  "history": "Tutte le estrazioni in ordine",
+  "done": "Tutti i numeri estratti",
+  "failed": "Impossibile estrarre un numero. Riprova con un browser che supporti Web Crypto."
+}

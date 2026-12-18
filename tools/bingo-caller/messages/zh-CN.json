@@ -1,0 +1,21 @@
+{
+  "game": "游戏",
+  "b75": "75 球宾果",
+  "b90": "90 球宾果",
+  "interval": "自动抽号间隔",
+  "seconds": "{n} 秒",
+  "next": "抽取下一个",
+  "auto": "自动抽号",
+  "pause": "暂停",
+  "newGame": "新游戏",
+  "undo": "恢复游戏",
+  "open": "全屏",
+  "close": "退出全屏",
+  "current": "最新号码",
+  "recent": "之前的号码",
+  "board": "宾果棋盘",
+  "progress": "已抽取 {n} / {total}",
+  "history": "按顺序查看所有号码",
+  "done": "所有号码已抽出",
+  "failed": "无法抽取号码。请在支持 Web Crypto 的浏览器中重试。"
+}

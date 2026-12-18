@@ -1,0 +1,21 @@
+{
+  "game": "Juego",
+  "b75": "Bingo de 75 bolas",
+  "b90": "Bingo de 90 bolas",
+  "interval": "Intervalo de extracción automática",
+  "seconds": "{n} segundos",
+  "next": "Extraer siguiente",
+  "auto": "Extracción automática",
+  "pause": "Pausar",
+  "newGame": "Nueva partida",
+  "undo": "Restaurar partida",
+  "open": "Pantalla completa",
+  "close": "Salir de pantalla completa",
+  "current": "Último número",
+  "recent": "Números anteriores",
+  "board": "Tablero de bingo",
+  "progress": "Números extraídos · {n} de {total}",
+  "history": "Todos los números en orden",
+  "done": "Todos los números extraídos",
+  "failed": "No se pudo extraer un número. Inténtalo de nuevo en un navegador compatible con Web Crypto."
+}

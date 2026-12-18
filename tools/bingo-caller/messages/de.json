@@ -1,0 +1,21 @@
+{
+  "game": "Spiel",
+  "b75": "75-Ball-Bingo",
+  "b90": "90-Ball-Bingo",
+  "interval": "Intervall für automatische Ziehung",
+  "seconds": "{n} Sekunden",
+  "next": "Nächste Zahl ziehen",
+  "auto": "Automatisch ziehen",
+  "pause": "Pause",
+  "newGame": "Neues Spiel",
+  "undo": "Spiel wiederherstellen",
+  "open": "Vollbild",
+  "close": "Vollbild verlassen",
+  "current": "Letzte Zahl",
+  "recent": "Vorherige Zahlen",
+  "board": "Bingotafel",
+  "progress": "{n} von {total} gezogen",
+  "history": "Alle Zahlen in Reihenfolge",
+  "done": "Alle Zahlen gezogen",
+  "failed": "Zahl konnte nicht gezogen werden. Versuche es in einem Browser mit Web-Crypto-Unterstützung erneut."
+}

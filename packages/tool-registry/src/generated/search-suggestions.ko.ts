@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "온라인 빙고 추첨기",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "빙고판 만들기",
     slug: "bingo-card-generator",
   },

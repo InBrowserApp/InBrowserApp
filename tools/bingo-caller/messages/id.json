@@ -1,0 +1,21 @@
+{
+  "game": "Permainan",
+  "b75": "Bingo 75 bola",
+  "b90": "Bingo 90 bola",
+  "interval": "Interval undian otomatis",
+  "seconds": "{n} detik",
+  "next": "Undi berikutnya",
+  "auto": "Undi otomatis",
+  "pause": "Jeda",
+  "newGame": "Permainan baru",
+  "undo": "Pulihkan permainan",
+  "open": "Layar penuh",
+  "close": "Keluar dari layar penuh",
+  "current": "Angka terbaru",
+  "recent": "Angka sebelumnya",
+  "board": "Papan bingo",
+  "progress": "{n} dari {total} diundi",
+  "history": "Semua angka berurutan",
+  "done": "Semua angka telah diundi",
+  "failed": "Tidak dapat mengundi angka. Coba lagi di browser yang mendukung Web Crypto."
+}

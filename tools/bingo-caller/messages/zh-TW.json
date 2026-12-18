@@ -1,0 +1,21 @@
+{
+  "game": "遊戲",
+  "b75": "75 球賓果",
+  "b90": "90 球賓果",
+  "interval": "自動抽號間隔",
+  "seconds": "{n} 秒",
+  "next": "抽取下一個",
+  "auto": "自動抽號",
+  "pause": "暫停",
+  "newGame": "新遊戲",
+  "undo": "還原遊戲",
+  "open": "全螢幕",
+  "close": "退出全螢幕",
+  "current": "最新號碼",
+  "recent": "先前號碼",
+  "board": "賓果棋盤",
+  "progress": "已抽取 {n} / {total}",
+  "history": "依順序查看所有號碼",
+  "done": "所有號碼已抽出",
+  "failed": "無法抽取號碼。請在支援 Web Crypto 的瀏覽器中重試。"
+}

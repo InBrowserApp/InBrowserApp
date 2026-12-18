@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "ساحب أرقام بينغو أونلاين",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "إنشاء بطاقات بنغو",
     slug: "bingo-card-generator",
   },

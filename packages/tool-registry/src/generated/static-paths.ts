@@ -8650,6 +8650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bingo-caller",
+    language: "ar",
+  },
+  {
+    slug: "bingo-caller",
+    language: "de",
+  },
+  {
+    slug: "bingo-caller",
+    language: "en",
+  },
+  {
+    slug: "bingo-caller",
+    language: "es",
+  },
+  {
+    slug: "bingo-caller",
+    language: "fr",
+  },
+  {
+    slug: "bingo-caller",
+    language: "he",
+  },
+  {
+    slug: "bingo-caller",
+    language: "hi",
+  },
+  {
+    slug: "bingo-caller",
+    language: "id",
+  },
+  {
+    slug: "bingo-caller",
+    language: "it",
+  },
+  {
+    slug: "bingo-caller",
+    language: "ja",
+  },
+  {
+    slug: "bingo-caller",
+    language: "ko",
+  },
+  {
+    slug: "bingo-caller",
+    language: "ms",
+  },
+  {
+    slug: "bingo-caller",
+    language: "nl",
+  },
+  {
+    slug: "bingo-caller",
+    language: "no",
+  },
+  {
+    slug: "bingo-caller",
+    language: "pl",
+  },
+  {
+    slug: "bingo-caller",
+    language: "pt",
+  },
+  {
+    slug: "bingo-caller",
+    language: "ru",
+  },
+  {
+    slug: "bingo-caller",
+    language: "sv",
+  },
+  {
+    slug: "bingo-caller",
+    language: "th",
+  },
+  {
+    slug: "bingo-caller",
+    language: "tr",
+  },
+  {
+    slug: "bingo-caller",
+    language: "vi",
+  },
+  {
+    slug: "bingo-caller",
+    language: "zh-CN",
+  },
+  {
+    slug: "bingo-caller",
+    language: "zh-TW",
+  },
+  {
     slug: "bingo-card-generator",
     language: "ar",
   },

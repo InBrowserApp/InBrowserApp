@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Sorteador de bingo online",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Gerador de cartelas de bingo",
     slug: "bingo-card-generator",
   },

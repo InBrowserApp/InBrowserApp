@@ -1,0 +1,21 @@
+{
+  "game": "Spel",
+  "b75": "75-bollarsbingo",
+  "b90": "90-bollarsbingo",
+  "interval": "Intervall för automatisk dragning",
+  "seconds": "{n} sekunder",
+  "next": "Dra nästa",
+  "auto": "Automatisk dragning",
+  "pause": "Pausa",
+  "newGame": "Nytt spel",
+  "undo": "Återställ spel",
+  "open": "Helskärm",
+  "close": "Avsluta helskärm",
+  "current": "Senaste numret",
+  "recent": "Tidigare nummer",
+  "board": "Bingotavla",
+  "progress": "Dragna nummer · {n} av {total}",
+  "history": "Alla nummer i ordning",
+  "done": "Alla nummer är dragna",
+  "failed": "Kunde inte dra ett nummer. Försök med en webbläsare som stöder Web Crypto."
+}

@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Losowanie liczb bingo online",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Generator kart do bingo",
     slug: "bingo-card-generator",
   },

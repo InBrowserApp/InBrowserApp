@@ -101,6 +101,7 @@
     "@tool/bin-cue-viewer": "workspace:*",
     "@tool/binary-file-comparison": "workspace:*",
     "@tool/binary-plist-json-converter": "workspace:*",
+    "@tool/bingo-caller": "workspace:*",
     "@tool/bingo-card-generator": "workspace:*",
     "@tool/bip39-mnemonic-generator": "workspace:*",
     "@tool/blake2b-hash-text-or-file": "workspace:*",

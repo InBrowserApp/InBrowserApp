@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "線上賓果抽號器",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "賓果卡產生器",
     slug: "bingo-card-generator",
   },

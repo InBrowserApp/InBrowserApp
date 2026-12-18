@@ -1,0 +1,21 @@
+{
+  "game": "Game",
+  "b75": "75-ball bingo",
+  "b90": "90-ball bingo",
+  "interval": "Auto draw interval",
+  "seconds": "{n} seconds",
+  "next": "Draw next",
+  "auto": "Auto draw",
+  "pause": "Pause",
+  "newGame": "New game",
+  "undo": "Restore game",
+  "open": "Full screen",
+  "close": "Exit full screen",
+  "current": "Latest call",
+  "recent": "Previous calls",
+  "board": "Bingo board",
+  "progress": "{n} of {total} drawn",
+  "history": "All calls in order",
+  "done": "All numbers drawn",
+  "failed": "Couldn’t draw a number. Try again in a browser with Web Crypto support."
+}

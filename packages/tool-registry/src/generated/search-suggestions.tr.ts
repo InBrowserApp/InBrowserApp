@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Çevrimiçi Bingo Sayı Çekici",
+    slug: "bingo-caller",
+  },
+  {
+    category: "games",
     name: "Tombala Kartı Oluşturucu",
     slug: "bingo-card-generator",
   },

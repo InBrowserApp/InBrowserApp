@@ -1,0 +1,21 @@
+{
+  "game": "Gra",
+  "b75": "Bingo 75-kulowe",
+  "b90": "Bingo 90-kulowe",
+  "interval": "Odstęp automatycznego losowania",
+  "seconds": "{n} sekund",
+  "next": "Losuj następną",
+  "auto": "Losowanie automatyczne",
+  "pause": "Pauza",
+  "newGame": "Nowa gra",
+  "undo": "Przywróć grę",
+  "open": "Pełny ekran",
+  "close": "Zamknij pełny ekran",
+  "current": "Ostatnia liczba",
+  "recent": "Poprzednie liczby",
+  "board": "Tablica bingo",
+  "progress": "Wylosowano {n} z {total}",
+  "history": "Wszystkie liczby po kolei",
+  "done": "Wylosowano wszystkie liczby",
+  "failed": "Nie udało się wylosować liczby. Spróbuj w przeglądarce obsługującej Web Crypto."
+}

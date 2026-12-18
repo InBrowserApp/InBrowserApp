@@ -1,0 +1,4 @@
+{
+  "name": "Generador de números de bingo online",
+  "description": "Organiza una partida de bingo de 75 o 90 bolas. Extrae números sin repetir, ajusta el intervalo automático y muestra el último número y el tablero marcado a pantalla completa."
+}

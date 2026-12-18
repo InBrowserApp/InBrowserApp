@@ -1,0 +1,21 @@
+{
+  "game": "Permainan",
+  "b75": "Bingo 75 bola",
+  "b90": "Bingo 90 bola",
+  "interval": "Sela cabutan automatik",
+  "seconds": "{n} saat",
+  "next": "Cabut seterusnya",
+  "auto": "Cabutan automatik",
+  "pause": "Jeda",
+  "newGame": "Permainan baharu",
+  "undo": "Pulihkan permainan",
+  "open": "Skrin penuh",
+  "close": "Keluar skrin penuh",
+  "current": "Nombor terkini",
+  "recent": "Nombor terdahulu",
+  "board": "Papan bingo",
+  "progress": "{n} daripada {total} dicabut",
+  "history": "Semua nombor mengikut urutan",
+  "done": "Semua nombor telah dicabut",
+  "failed": "Nombor tidak dapat dicabut. Cuba lagi dalam pelayar yang menyokong Web Crypto."
+}
