@@ -1,0 +1,4 @@
+{
+  "name": "Modificare l’altezza audio",
+  "description": "Alza o abbassa un brano fino a 12 semitoni mantenendo il tempo. Confronta l’audio originale e modificato nel browser e scarica un WAV."
+}

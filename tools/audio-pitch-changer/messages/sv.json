@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj en ljudfil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp en ljudfil här",
+  "privacy": "Ljudet stannar på din enhet.",
+  "example": "Prova en klang med tre toner",
+  "shift": "Tonhöjdsändring (halvtoner)",
+  "lower": "Sänk en halvton",
+  "higher": "Höj en halvton",
+  "reference": "Referenston",
+  "unchanged": "Välj ett annat värde än noll för att ändra tonhöjden.",
+  "apply": "Ändra tonhöjd",
+  "processing": "Ändrar tonhöjd…",
+  "cancel": "Avbryt",
+  "ready": "Ljudet med ändrad tonhöjd är klart.",
+  "original": "Original",
+  "adjusted": "Ändrad tonhöjd",
+  "download": "Ladda ner WAV",
+  "error": "Tonhöjden kunde inte ändras. Prova ett längre klipp eller en annan ljudfil.",
+  "tooLong": "Resultatet är längre än 10 minuter. Klipp inspelningen eller välj ett kortare klipp.",
+  "noPreview": "Webbläsaren kan inte spela originalfilen. Du kan ändå lyssna på den ändrade WAV-filen."
+}

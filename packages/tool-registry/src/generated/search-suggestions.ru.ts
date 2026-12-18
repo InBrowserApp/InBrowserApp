@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Изменить высоту звука",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Аудиорекордер",
     slug: "audio-recorder",
   },

@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音频变调工具",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "音频录音器",
     slug: "audio-recorder",
   },

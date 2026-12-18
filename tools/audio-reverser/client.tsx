@@ -1,14 +1,10 @@
 import { useEffect, useRef, useState } from "react"
-import { encodeWav } from "@workspace/pcm-audio"
+import { exampleChime } from "@workspace/pcm-audio"
 import { AudioFilePicker } from "@workspace/ui/components/tool/audio-file-picker"
-import {
-  ToolPanelCard,
-  ToolPanelCardContent,
-} from "@workspace/ui/components/tool/tool-panel-card"
+import { AudioComparison } from "@workspace/ui/components/tool/audio-comparison"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Download, LoaderCircle, TriangleAlert } from "@workspace/ui/icons"
-import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
+import { LoaderCircle, TriangleAlert } from "@workspace/ui/icons"
 import type { reverseAudio } from "./core/reverse"
 import type englishMessages from "./messages/en.json"
 
@@ -16,26 +12,6 @@ type Messages = typeof englishMessages
 type Selection = {
   file: File
   result: Awaited<ReturnType<typeof reverseAudio>> | "processing"
-}
-
-function chime() {
-  const rate = 24000
-  const samples = new Float32Array(rate * 2)
-  for (const [i, hz] of [440, 554, 659].entries()) {
-    for (let j = 0; j < rate; j++) {
-      const t = j / rate
-      const index = (i * rate) / 2 + j
-      samples[index] =
-        samples[index]! +
-        0.4 *
-          Math.min(1, 300 * t) *
-          Math.exp(-7 * t) *
-          Math.sin(2 * Math.PI * hz * t)
-    }
-  }
-  return new File([encodeWav([samples], rate, 0)], "chime.wav", {
-    type: "audio/wav",
-  })
 }
 
 export default function AudioReverser({ messages: m }: { messages: Messages }) {
@@ -62,7 +38,7 @@ export default function AudioReverser({ messages: m }: { messages: Messages }) {
         name={selection?.file.name ?? ""}
         labels={m}
         onFile={open}
-        example={{ label: m.example, onClick: () => void open(chime()) }}
+        example={{ label: m.example, onClick: () => void open(exampleChime()) }}
       />
       <p className="text-center text-sm text-balance text-muted-foreground">
         {m.limits}
@@ -75,10 +51,11 @@ export default function AudioReverser({ messages: m }: { messages: Messages }) {
             : null}
       </span>
       {selection?.result instanceof Blob ? (
-        <Comparison
+        <AudioComparison
+          suffix="reversed"
           file={selection.file}
           output={selection.result}
-          messages={m}
+          messages={{ ...m, adjusted: m.reversed }}
         />
       ) : selection?.result === "processing" ? (
         <div className="flex flex-wrap items-center justify-center gap-3 text-sm">
@@ -108,68 +85,5 @@ export default function AudioReverser({ messages: m }: { messages: Messages }) {
         )
       )}
     </div>
-  )
-}
-
-function Comparison({
-  file,
-  output,
-  messages: m,
-}: {
-  file: File
-  output: Blob
-  messages: Messages
-}) {
-  const original = useObjectUrl(file)
-  const reversed = useObjectUrl(output)
-  const [failed, setFailed] = useState(false)
-  const source = useRef<HTMLAudioElement>(null)
-  const target = useRef<HTMLAudioElement>(null)
-  return (
-    <ToolPanelCard>
-      <ToolPanelCardContent className="gap-4">
-        <div className="grid gap-4 md:grid-cols-2">
-          {(
-            [
-              ["original", original, source, target],
-              ["reversed", reversed, target, source],
-            ] as const
-          ).map(([key, url, player, other]) => {
-            return (
-              <div className="grid min-w-0 content-start gap-2" key={key}>
-                <h2 className="text-sm font-semibold">{m[key]}</h2>
-                {key === "original" && failed ? (
-                  <p className="text-sm text-muted-foreground">{m.noPreview}</p>
-                ) : (
-                  /* oxlint-disable-next-line jsx-a11y/media-has-caption -- Plays a local recording supplied by the user. */
-                  <audio
-                    className="h-11 w-full min-w-0"
-                    controls
-                    preload="metadata"
-                    aria-label={m[key]}
-                    ref={player}
-                    src={url ?? undefined}
-                    onPlay={() => other.current?.pause()}
-                    onError={() => key === "original" && setFailed(true)}
-                  />
-                )}
-              </div>
-            )
-          })}
-        </div>
-        <Button
-          asChild
-          className="h-auto min-h-11 w-full whitespace-normal sm:w-fit"
-        >
-          <a
-            href={reversed ?? undefined}
-            download={`${file.name.replace(/\.[^.]+$/, "")}-reversed.wav`}
-          >
-            <Download data-icon="inline-start" aria-hidden="true" />
-            {m.download}
-          </a>
-        </Button>
-      </ToolPanelCardContent>
-    </ToolPanelCard>
   )
 }

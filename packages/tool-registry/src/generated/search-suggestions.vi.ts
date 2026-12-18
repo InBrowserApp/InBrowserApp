@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Công cụ thay đổi cao độ âm thanh",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Trình ghi âm",
     slug: "audio-recorder",
   },

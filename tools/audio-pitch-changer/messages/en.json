@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Audio stays on your device.",
+  "example": "Try a three-note chime",
+  "shift": "Pitch shift (semitones)",
+  "lower": "Lower by one semitone",
+  "higher": "Raise by one semitone",
+  "reference": "Reference tone",
+  "unchanged": "Choose a value other than zero to change the pitch.",
+  "apply": "Change pitch",
+  "processing": "Changing pitch…",
+  "cancel": "Cancel",
+  "ready": "The pitch-shifted audio is ready.",
+  "original": "Original",
+  "adjusted": "Pitch shifted",
+  "download": "Download WAV",
+  "error": "Could not change the pitch. Try a longer clip or another audio file.",
+  "tooLong": "The output exceeds 10 minutes. Trim the recording or choose a shorter clip.",
+  "noPreview": "Your browser cannot play the original file. You can still listen to the pitch-shifted WAV."
+}

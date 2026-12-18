@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Cambiar tono de audio",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Grabadora de audio",
     slug: "audio-recorder",
   },

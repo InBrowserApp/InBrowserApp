@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Toonhoogte wijzigen",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Audiorecorder",
     slug: "audio-recorder",
   },

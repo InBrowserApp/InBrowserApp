@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio Pitch Changer",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Audio Recorder",
     slug: "audio-recorder",
   },

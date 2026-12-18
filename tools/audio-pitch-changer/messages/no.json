@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en lydfil her",
+  "privacy": "Lyden blir på enheten din.",
+  "example": "Prøv en klang med tre toner",
+  "shift": "Endring i tonehøyde (halvtoner)",
+  "lower": "Senk én halvtone",
+  "higher": "Hev én halvtone",
+  "reference": "Referansetone",
+  "unchanged": "Velg en annen verdi enn null for å endre tonehøyden.",
+  "apply": "Endre tonehøyde",
+  "processing": "Endrer tonehøyde…",
+  "cancel": "Avbryt",
+  "ready": "Lyden med endret tonehøyde er klar.",
+  "original": "Original",
+  "adjusted": "Endret tonehøyde",
+  "download": "Last ned WAV",
+  "error": "Kunne ikke endre tonehøyden. Prøv et lengre klipp eller en annen lydfil.",
+  "tooLong": "Resultatet er lengre enn 10 minutter. Klipp opptaket eller velg et kortere klipp.",
+  "noPreview": "Nettleseren kan ikke spille originalfilen. Du kan likevel lytte til den endrede WAV-filen."
+}

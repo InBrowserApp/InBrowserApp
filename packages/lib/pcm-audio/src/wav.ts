@@ -53,3 +53,23 @@ export function encodeWav(
   }
   return buffer
 }
+
+export function exampleChime() {
+  const rate = 24000
+  const samples = new Float32Array(rate * 2)
+  for (const [i, hz] of [440, 554, 659].entries()) {
+    for (let j = 0; j < rate; j++) {
+      const t = j / rate
+      const index = (i * rate) / 2 + j
+      samples[index] =
+        samples[index]! +
+        0.4 *
+          Math.min(1, 300 * t) *
+          Math.exp(-7 * t) *
+          Math.sin(2 * Math.PI * hz * t)
+    }
+  }
+  return new File([encodeWav([samples], rate, 0)], "chime.wav", {
+    type: "audio/wav",
+  })
+}

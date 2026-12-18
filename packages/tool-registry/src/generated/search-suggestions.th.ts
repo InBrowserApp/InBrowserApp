@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องมือเปลี่ยนระดับเสียง",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "เครื่องบันทึกเสียง",
     slug: "audio-recorder",
   },

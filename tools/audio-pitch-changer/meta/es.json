@@ -1,0 +1,4 @@
+{
+  "name": "Cambiar tono de audio",
+  "description": "Sube o baja una canción hasta 12 semitonos conservando el tempo. Compara el audio original y modificado en tu navegador y descarga un WAV."
+}

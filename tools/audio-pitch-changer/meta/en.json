@@ -1,0 +1,4 @@
+{
+  "name": "Audio Pitch Changer",
+  "description": "Raise or lower a song by up to 12 semitones while keeping the tempo. Compare the original and shifted audio in your browser and download a WAV."
+}

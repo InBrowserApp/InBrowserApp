@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Zmień wysokość dźwięku",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Rejestrator audio",
     slug: "audio-recorder",
   },
