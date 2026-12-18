@@ -74,6 +74,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/audio-loudness-normalizer/page"),
   "audio-noise-reduction": () => import("@tool/audio-noise-reduction/page"),
   "audio-pitch-analyzer": () => import("@tool/audio-pitch-analyzer/page"),
+  "audio-pitch-changer": () => import("@tool/audio-pitch-changer/page"),
   "audio-recorder": () => import("@tool/audio-recorder/page"),
   "audio-reverser": () => import("@tool/audio-reverser/page"),
   "audio-silence-remover": () => import("@tool/audio-silence-remover/page"),

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir archivo de audio",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrastra un archivo de audio aquí",
+  "privacy": "El audio permanece en tu dispositivo. La salida WAV admite hasta 10 minutos.",
+  "example": "Probar un sonido de tres notas",
+  "shift": "Cambio de tono (semitonos)",
+  "lower": "Bajar un semitono",
+  "higher": "Subir un semitono",
+  "reference": "Tono de referencia",
+  "unchanged": "Elige un valor distinto de cero para cambiar el tono.",
+  "apply": "Cambiar tono",
+  "processing": "Cambiando tono…",
+  "cancel": "Cancelar",
+  "ready": "El audio con el tono modificado está listo.",
+  "original": "Original",
+  "adjusted": "Tono modificado",
+  "download": "Descargar WAV",
+  "error": "No se pudo cambiar el tono. Prueba con un fragmento más largo u otro archivo de audio.",
+  "tooLong": "La salida supera los 10 minutos. Recorta la grabación o elige un fragmento más corto.",
+  "noPreview": "Tu navegador no puede reproducir el archivo original. Aun así, puedes escuchar el WAV modificado.",
+  "short": "Los fragmentos muy cortos pueden perder parte del final. Escúchalos antes de descargar."
+}

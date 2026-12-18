@@ -4878,6 +4878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-pitch-changer",
+    language: "ar",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "de",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "en",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "es",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "fr",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "he",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "hi",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "id",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "it",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "ja",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "ko",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "ms",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "nl",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "no",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "pl",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "pt",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "ru",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "sv",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "th",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "tr",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "vi",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-pitch-changer",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-recorder",
     language: "ar",
   },

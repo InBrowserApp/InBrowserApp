@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Escolher arquivo de áudio",
+  "changeFile": "Alterar arquivo",
+  "dropHint": "Ou solte um arquivo de áudio aqui",
+  "privacy": "O áudio permanece no seu dispositivo. A saída WAV pode ter até 10 minutos.",
+  "example": "Testar um som de três notas",
+  "shift": "Alteração de altura (semitons)",
+  "lower": "Diminuir um semitom",
+  "higher": "Aumentar um semitom",
+  "reference": "Som de referência",
+  "unchanged": "Escolha um valor diferente de zero para alterar a altura.",
+  "apply": "Alterar altura",
+  "processing": "Alterando altura…",
+  "cancel": "Cancelar",
+  "ready": "O áudio com altura alterada está pronto.",
+  "original": "Original",
+  "adjusted": "Altura alterada",
+  "download": "Baixar WAV",
+  "error": "Não foi possível alterar a altura. Tente um trecho mais longo ou outro arquivo de áudio.",
+  "tooLong": "A saída excede 10 minutos. Corte a gravação ou escolha um trecho menor.",
+  "noPreview": "Seu navegador não consegue reproduzir o arquivo original. Você ainda pode ouvir o WAV alterado.",
+  "short": "Trechos muito curtos podem perder parte do final. Ouça antes de baixar."
+}

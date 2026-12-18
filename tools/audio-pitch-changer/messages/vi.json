@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn tệp âm thanh",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp âm thanh vào đây",
+  "privacy": "Âm thanh ở lại trên thiết bị của bạn. WAV đầu ra dài tối đa 10 phút.",
+  "example": "Thử tiếng chuông ba nốt",
+  "shift": "Đổi cao độ (nửa cung)",
+  "lower": "Giảm một nửa cung",
+  "higher": "Tăng một nửa cung",
+  "reference": "Âm tham chiếu",
+  "unchanged": "Chọn giá trị khác không để đổi cao độ.",
+  "apply": "Đổi cao độ",
+  "processing": "Đang đổi cao độ…",
+  "cancel": "Hủy",
+  "ready": "Âm thanh đã đổi cao độ sẵn sàng.",
+  "original": "Bản gốc",
+  "adjusted": "Đã đổi cao độ",
+  "download": "Tải WAV",
+  "error": "Không thể đổi cao độ. Hãy thử đoạn âm thanh dài hơn hoặc tệp âm thanh khác.",
+  "tooLong": "Đầu ra dài quá 10 phút. Hãy cắt bản ghi hoặc chọn đoạn ngắn hơn.",
+  "noPreview": "Trình duyệt không thể phát tệp gốc. Bạn vẫn có thể nghe WAV đã đổi cao độ.",
+  "short": "Đoạn âm thanh rất ngắn có thể mất một phần cuối. Hãy nghe trước khi tải xuống."
+}

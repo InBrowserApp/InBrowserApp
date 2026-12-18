@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "تغيير طبقة الصوت",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "مسجل الصوت",
     slug: "audio-recorder",
   },

@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pengubah Nada Audio",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Perakam Audio",
     slug: "audio-recorder",
   },

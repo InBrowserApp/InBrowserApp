@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Datei ändern",
+  "dropHint": "Oder eine Audiodatei hier ablegen",
+  "privacy": "Die Audiodatei bleibt auf deinem Gerät. WAV-Ausgabe bis zu 10 Minuten.",
+  "example": "Dreiklang ausprobieren",
+  "shift": "Tonhöhenänderung (Halbtöne)",
+  "lower": "Um einen Halbton senken",
+  "higher": "Um einen Halbton erhöhen",
+  "reference": "Referenzton",
+  "unchanged": "Wähle einen Wert ungleich null, um die Tonhöhe zu ändern.",
+  "apply": "Tonhöhe ändern",
+  "processing": "Tonhöhe wird geändert…",
+  "cancel": "Abbrechen",
+  "ready": "Das Audio mit geänderter Tonhöhe ist bereit.",
+  "original": "Original",
+  "adjusted": "Tonhöhe geändert",
+  "download": "WAV herunterladen",
+  "error": "Die Tonhöhe konnte nicht geändert werden. Versuche einen längeren Ausschnitt oder eine andere Audiodatei.",
+  "tooLong": "Das Ergebnis ist länger als 10 Minuten. Schneide die Aufnahme zu oder wähle einen kürzeren Ausschnitt.",
+  "noPreview": "Dein Browser kann die Originaldatei nicht abspielen. Das bearbeitete WAV kannst du dennoch anhören.",
+  "short": "Bei sehr kurzen Ausschnitten kann ein Teil des Endes verloren gehen. Höre vor dem Herunterladen hinein."
+}

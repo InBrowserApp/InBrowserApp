@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Endre tonehøyde",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Lydopptaker",
     slug: "audio-recorder",
   },

@@ -60,6 +60,7 @@
     "@tool/audio-loudness-normalizer": "workspace:*",
     "@tool/audio-noise-reduction": "workspace:*",
     "@tool/audio-pitch-analyzer": "workspace:*",
+    "@tool/audio-pitch-changer": "workspace:*",
     "@tool/audio-recorder": "workspace:*",
     "@tool/audio-reverser": "workspace:*",
     "@tool/audio-silence-remover": "workspace:*",

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择音频文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖到此处",
+  "privacy": "音频保留在您的设备上。WAV 输出最长10分钟。",
+  "example": "试试三音符示例",
+  "shift": "音高调整（半音）",
+  "lower": "降低一个半音",
+  "higher": "升高一个半音",
+  "reference": "参考音",
+  "unchanged": "请选择非零值以改变音高。",
+  "apply": "改变音高",
+  "processing": "正在改变音高…",
+  "cancel": "取消",
+  "ready": "变调音频已准备好。",
+  "original": "原始音频",
+  "adjusted": "变调音频",
+  "download": "下载 WAV",
+  "error": "无法改变音高。请尝试较长的片段或其他音频文件。",
+  "tooLong": "输出超过 10 分钟。请剪辑录音或选择较短的片段。",
+  "noPreview": "浏览器无法播放原文件，您仍可收听变调后的 WAV。",
+  "short": "极短的片段可能丢失部分结尾。下载前请先试听。"
+}

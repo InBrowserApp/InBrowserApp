@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "שינוי גובה צליל",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "מקליט שמע",
     slug: "audio-recorder",
   },

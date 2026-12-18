@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Perdesi Değiştirici",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "Ses Kaydedici",
     slug: "audio-recorder",
   },

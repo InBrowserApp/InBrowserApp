@@ -269,6 +269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ऑडियो पिच बदलें",
+    slug: "audio-pitch-changer",
+  },
+  {
+    category: "audio",
     name: "ऑडियो रिकॉर्डर",
     slug: "audio-recorder",
   },

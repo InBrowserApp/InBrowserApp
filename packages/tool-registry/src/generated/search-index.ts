@@ -6880,6 +6880,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-pitch-changer",
+    category: "audio",
+    secondaryCategories: ["music"],
+    icon: "music",
+    tags: [
+      "audio pitch changer",
+      "pitch shifter",
+      "transpose song",
+      "change key",
+      "lower pitch",
+      "semitones",
+      "backing track",
+      "karaoke",
+      "mp3",
+      "wav",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير طبقة الصوت",
+        description:
+          "ارفع طبقة أغنية أو اخفضها حتى 12 نصف نغمة مع الحفاظ على السرعة. قارن الصوت الأصلي والمعدّل في متصفحك ونزّل WAV.",
+      },
+      de: {
+        name: "Tonhöhe ändern",
+        description:
+          "Erhöhe oder senke ein Lied um bis zu 12 Halbtöne bei gleichem Tempo. Vergleiche Original und bearbeitetes Audio im Browser und lade eine WAV-Datei herunter.",
+      },
+      en: {
+        name: "Audio Pitch Changer",
+        description:
+          "Raise or lower a song by up to 12 semitones while keeping the tempo. Compare the original and shifted audio in your browser and download a WAV.",
+      },
+      es: {
+        name: "Cambiar tono de audio",
+        description:
+          "Sube o baja una canción hasta 12 semitonos conservando el tempo. Compara el audio original y modificado en tu navegador y descarga un WAV.",
+      },
+      fr: {
+        name: "Modifier la hauteur audio",
+        description:
+          "Montez ou baissez une chanson jusqu’à 12 demi-tons tout en conservant le tempo. Comparez les versions dans votre navigateur et téléchargez un WAV.",
+      },
+      he: {
+        name: "שינוי גובה צליל",
+        description:
+          "הגביהו או הנמיכו שיר בעד 12 חצאי טונים תוך שמירה על הקצב. השוו בין האודיו המקורי למוזז בדפדפן והורידו WAV.",
+      },
+      hi: {
+        name: "ऑडियो पिच बदलें",
+        description:
+          "टेम्पो बनाए रखते हुए गाने की पिच अधिकतम 12 अर्धस्वर ऊपर या नीचे करें। ब्राउज़र में मूल और बदले ऑडियो की तुलना करें और WAV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengubah Nada Audio",
+        description:
+          "Naikkan atau turunkan nada lagu hingga 12 setengah nada sambil mempertahankan tempo. Bandingkan audio asli dan yang diubah di browser dan unduh WAV.",
+      },
+      it: {
+        name: "Modificare l’altezza audio",
+        description:
+          "Alza o abbassa un brano fino a 12 semitoni mantenendo il tempo. Confronta l’audio originale e modificato nel browser e scarica un WAV.",
+      },
+      ja: {
+        name: "音声ピッチ変更ツール",
+        description:
+          "テンポを保ちながら曲の音高を最大12半音上げ下げします。ブラウザで元の音声と変更後の音声を聞き比べ、WAV をダウンロードできます。",
+      },
+      ko: {
+        name: "오디오 피치 변경기",
+        description:
+          "템포를 유지하면서 노래의 음높이를 최대 12반음 올리거나 내립니다. 브라우저에서 원본과 변경된 오디오를 비교하고 WAV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengubah Nada Audio",
+        description:
+          "Naikkan atau turunkan nada lagu sehingga 12 semiton sambil mengekalkan tempo. Bandingkan audio asal dan yang diubah dalam pelayar dan muat turun WAV.",
+      },
+      nl: {
+        name: "Toonhoogte wijzigen",
+        description:
+          "Verhoog of verlaag een lied met maximaal 12 halve tonen terwijl het tempo behouden blijft. Vergelijk het origineel en de aangepaste audio in je browser en download een WAV.",
+      },
+      no: {
+        name: "Endre tonehøyde",
+        description:
+          "Hev eller senk en sang med opptil 12 halvtoner mens tempoet beholdes. Sammenlign original og endret lyd i nettleseren og last ned en WAV-fil.",
+      },
+      pl: {
+        name: "Zmień wysokość dźwięku",
+        description:
+          "Podwyższ lub obniż utwór o maksymalnie 12 półtonów przy zachowaniu tempa. Porównaj oryginał ze zmienionym dźwiękiem w przeglądarce i pobierz WAV.",
+      },
+      pt: {
+        name: "Alterar tom de áudio",
+        description:
+          "Aumente ou diminua uma música em até 12 semitons mantendo o andamento. Compare o áudio original e o alterado no navegador e baixe um WAV.",
+      },
+      ru: {
+        name: "Изменить высоту звука",
+        description:
+          "Повысьте или понизьте песню до 12 полутонов с сохранением темпа. Сравните оригинал и изменённое аудио в браузере и скачайте WAV.",
+      },
+      sv: {
+        name: "Ändra tonhöjd",
+        description:
+          "Höj eller sänk en låt med upp till 12 halvtoner och behåll tempot. Jämför originalet och det ändrade ljudet i webbläsaren och ladda ner en WAV-fil.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนระดับเสียง",
+        description:
+          "เพิ่มหรือลดระดับเสียงเพลงได้สูงสุด 12 ครึ่งเสียงโดยคงจังหวะ เปรียบเทียบเสียงต้นฉบับและเสียงที่ปรับในเบราว์เซอร์ แล้วดาวน์โหลด WAV",
+      },
+      tr: {
+        name: "Ses Perdesi Değiştirici",
+        description:
+          "Bir şarkının perdesini tempoyu koruyarak 12 yarım sese kadar yükseltin veya düşürün. Orijinal ve değiştirilmiş sesi tarayıcınızda karşılaştırıp WAV indirin.",
+      },
+      vi: {
+        name: "Công cụ thay đổi cao độ âm thanh",
+        description:
+          "Tăng hoặc giảm cao độ bài hát tối đa 12 nửa cung mà vẫn giữ nhịp độ. So sánh bản gốc và bản đã đổi trong trình duyệt rồi tải WAV.",
+      },
+      "zh-CN": {
+        name: "音频变调工具",
+        description:
+          "在保持节奏的同时将歌曲升高或降低最多 12 个半音。在浏览器中比较原音和变调音频，下载 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊變調工具",
+        description:
+          "在保持節奏的同時將歌曲升高或降低最多 12 個半音。在瀏覽器中比較原音和變調音訊，下載 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-recorder",
     category: "audio",
     icon: "mic",
