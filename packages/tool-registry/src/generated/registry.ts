@@ -58091,6 +58091,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "interval-ear-training",
+    category: "music",
+    icon: "ear",
+    tags: [
+      "interval ear training",
+      "music intervals",
+      "interval identification",
+      "relative pitch",
+      "melodic intervals",
+      "harmonic intervals",
+      "ear trainer",
+      "music theory",
+    ],
+    locales: {
+      ar: {
+        name: "تدريب الأذن على الفواصل الموسيقية",
+        description:
+          "تدرّب على تمييز الفواصل الموسيقية بالسمع. استمع إلى نغمات صاعدة أو هابطة أو متزامنة، وأعد الزوج وقارن الإجابة الخاطئة بالفاصل الصحيح.",
+      },
+      de: {
+        name: "Intervall-Gehörbildung",
+        description:
+          "Übe, musikalische Intervalle nach Gehör zu erkennen. Höre aufsteigende, absteigende oder gleichzeitig gespielte Töne und vergleiche falsche Antworten mit dem richtigen Intervall.",
+      },
+      en: {
+        name: "Interval Ear Training",
+        description:
+          "Practice identifying musical intervals by ear. Listen to ascending, descending or simultaneous notes, replay each pair and compare a wrong answer with the correct interval.",
+      },
+      es: {
+        name: "Entrenamiento auditivo de intervalos",
+        description:
+          "Practica la identificación de intervalos musicales de oído. Escucha notas ascendentes, descendentes o simultáneas, repite cada par y compara una respuesta incorrecta con el intervalo correcto.",
+      },
+      fr: {
+        name: "Entraînement auditif aux intervalles",
+        description:
+          "Entraînez-vous à reconnaître les intervalles à l’oreille. Écoutez des notes ascendantes, descendantes ou simultanées, réécoutez chaque paire et comparez une erreur à l’intervalle correct.",
+      },
+      he: {
+        name: "אימון שמיעה למרווחים מוזיקליים",
+        description:
+          "תרגלו זיהוי מרווחים מוזיקליים בשמיעה. האזינו לצלילים עולים, יורדים או יחד, השמיעו שוב והשוו תשובה שגויה למרווח הנכון.",
+      },
+      hi: {
+        name: "संगीत अंतराल श्रवण अभ्यास",
+        description:
+          "सुनकर संगीत अंतराल पहचानने का अभ्यास करें। आरोही, अवरोही या साथ बजते स्वर सुनें और गलत उत्तर की सही अंतराल से तुलना करें।",
+      },
+      id: {
+        name: "Latihan Pendengaran Interval Musik",
+        description:
+          "Berlatih mengenali interval musik melalui pendengaran. Dengarkan nada naik, turun, atau bersamaan, putar ulang dan bandingkan jawaban salah dengan interval yang benar.",
+      },
+      it: {
+        name: "Allenamento dell’orecchio sugli intervalli",
+        description:
+          "Esercitati a riconoscere gli intervalli musicali a orecchio. Ascolta note ascendenti, discendenti o simultanee, ripeti ogni coppia e confronta una risposta errata con l’intervallo corretto.",
+      },
+      ja: {
+        name: "音程の聴音トレーニング",
+        description:
+          "音程を耳で聞き分ける練習。上行、下行、同時に鳴る2音を繰り返し聞き、間違えた答えと正しい音程を比較できます。",
+      },
+      ko: {
+        name: "음정 듣기 훈련",
+        description:
+          "음악의 음정을 듣고 구별하는 연습을 하세요. 상행, 하행 또는 동시에 울리는 두 음을 반복해서 듣고 오답과 정답 음정을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Pendengaran Selang Muzik",
+        description:
+          "Berlatih mengenal pasti selang muzik melalui pendengaran. Dengar nada menaik, menurun atau serentak, ulang dan bandingkan jawapan salah dengan selang yang betul.",
+      },
+      nl: {
+        name: "Intervallen gehoortraining",
+        description:
+          "Oefen het herkennen van muzikale intervallen op gehoor. Luister naar stijgende, dalende of gelijktijdige tonen en vergelijk een fout antwoord met het juiste interval.",
+      },
+      no: {
+        name: "Gehørtrening for intervaller",
+        description:
+          "Øv på å kjenne igjen musikalske intervaller på gehør. Lytt til stigende, synkende eller samtidige toner og sammenlign et feil svar med riktig intervall.",
+      },
+      pl: {
+        name: "Trening słuchowy interwałów",
+        description:
+          "Ćwicz rozpoznawanie interwałów muzycznych ze słuchu. Słuchaj dźwięków w górę, w dół lub jednocześnie i porównuj błędną odpowiedź z poprawnym interwałem.",
+      },
+      pt: {
+        name: "Treino auditivo de intervalos",
+        description:
+          "Pratique a identificação de intervalos musicais de ouvido. Ouça notas ascendentes, descendentes ou simultâneas, repita cada par e compare uma resposta errada com o intervalo correto.",
+      },
+      ru: {
+        name: "Тренировка слуха: интервалы",
+        description:
+          "Учитесь определять музыкальные интервалы на слух. Слушайте восходящие, нисходящие или одновременные звуки и сравнивайте неверный ответ с правильным интервалом.",
+      },
+      sv: {
+        name: "Gehörsträning för intervall",
+        description:
+          "Öva på att känna igen musikaliska intervall på gehör. Lyssna på stigande, fallande eller samtidiga toner och jämför ett felaktigt svar med rätt intervall.",
+      },
+      th: {
+        name: "ฝึกฟังขั้นคู่เสียง",
+        description:
+          "ฝึกแยกขั้นคู่เสียงด้วยหู ฟังโน้ตขาขึ้น ขาลง หรือพร้อมกัน เล่นซ้ำและเปรียบเทียบคำตอบที่ผิดกับขั้นคู่ที่ถูกต้อง",
+      },
+      tr: {
+        name: "Aralık İşitme Eğitimi",
+        description:
+          "Müzikal aralıkları kulaktan tanıma alıştırması yapın. Çıkıcı, inici veya eşzamanlı notaları dinleyin, her çifti tekrar çalın ve yanlış yanıtı doğru aralıkla karşılaştırın.",
+      },
+      vi: {
+        name: "Luyện nghe quãng nhạc",
+        description:
+          "Luyện nhận biết quãng bằng tai. Nghe hai nốt đi lên, đi xuống hoặc cùng lúc, phát lại và so sánh câu trả lời sai với quãng đúng.",
+      },
+      "zh-CN": {
+        name: "音程听力训练",
+        description:
+          "练习听辨音乐音程。聆听上行、下行或同时发出的两个音，反复播放，并将错误答案与正确音程比较。",
+      },
+      "zh-TW": {
+        name: "音程聽力訓練",
+        description:
+          "練習聽辨音樂音程。聆聽上行、下行或同時發出的兩個音，反覆播放，並將錯誤答案與正確音程比較。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "rhythm-dictation",
+      "online-piano",
+      "note-frequency-calculator",
+      "chromatic-tuner",
+    ],
+  },
+  {
     slug: "interval-timer",
     category: "time",
     icon: "timer",
@@ -190781,6 +190920,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "hex-editor",
       "binary-file-comparison",
       "file-checksum-verifier",
+    ],
+  },
+  "interval-ear-training": {
+    slug: "interval-ear-training",
+    category: "music",
+    icon: "ear",
+    tags: [
+      "interval ear training",
+      "music intervals",
+      "interval identification",
+      "relative pitch",
+      "melodic intervals",
+      "harmonic intervals",
+      "ear trainer",
+      "music theory",
+    ],
+    locales: {
+      ar: {
+        name: "تدريب الأذن على الفواصل الموسيقية",
+        description:
+          "تدرّب على تمييز الفواصل الموسيقية بالسمع. استمع إلى نغمات صاعدة أو هابطة أو متزامنة، وأعد الزوج وقارن الإجابة الخاطئة بالفاصل الصحيح.",
+      },
+      de: {
+        name: "Intervall-Gehörbildung",
+        description:
+          "Übe, musikalische Intervalle nach Gehör zu erkennen. Höre aufsteigende, absteigende oder gleichzeitig gespielte Töne und vergleiche falsche Antworten mit dem richtigen Intervall.",
+      },
+      en: {
+        name: "Interval Ear Training",
+        description:
+          "Practice identifying musical intervals by ear. Listen to ascending, descending or simultaneous notes, replay each pair and compare a wrong answer with the correct interval.",
+      },
+      es: {
+        name: "Entrenamiento auditivo de intervalos",
+        description:
+          "Practica la identificación de intervalos musicales de oído. Escucha notas ascendentes, descendentes o simultáneas, repite cada par y compara una respuesta incorrecta con el intervalo correcto.",
+      },
+      fr: {
+        name: "Entraînement auditif aux intervalles",
+        description:
+          "Entraînez-vous à reconnaître les intervalles à l’oreille. Écoutez des notes ascendantes, descendantes ou simultanées, réécoutez chaque paire et comparez une erreur à l’intervalle correct.",
+      },
+      he: {
+        name: "אימון שמיעה למרווחים מוזיקליים",
+        description:
+          "תרגלו זיהוי מרווחים מוזיקליים בשמיעה. האזינו לצלילים עולים, יורדים או יחד, השמיעו שוב והשוו תשובה שגויה למרווח הנכון.",
+      },
+      hi: {
+        name: "संगीत अंतराल श्रवण अभ्यास",
+        description:
+          "सुनकर संगीत अंतराल पहचानने का अभ्यास करें। आरोही, अवरोही या साथ बजते स्वर सुनें और गलत उत्तर की सही अंतराल से तुलना करें।",
+      },
+      id: {
+        name: "Latihan Pendengaran Interval Musik",
+        description:
+          "Berlatih mengenali interval musik melalui pendengaran. Dengarkan nada naik, turun, atau bersamaan, putar ulang dan bandingkan jawaban salah dengan interval yang benar.",
+      },
+      it: {
+        name: "Allenamento dell’orecchio sugli intervalli",
+        description:
+          "Esercitati a riconoscere gli intervalli musicali a orecchio. Ascolta note ascendenti, discendenti o simultanee, ripeti ogni coppia e confronta una risposta errata con l’intervallo corretto.",
+      },
+      ja: {
+        name: "音程の聴音トレーニング",
+        description:
+          "音程を耳で聞き分ける練習。上行、下行、同時に鳴る2音を繰り返し聞き、間違えた答えと正しい音程を比較できます。",
+      },
+      ko: {
+        name: "음정 듣기 훈련",
+        description:
+          "음악의 음정을 듣고 구별하는 연습을 하세요. 상행, 하행 또는 동시에 울리는 두 음을 반복해서 듣고 오답과 정답 음정을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Pendengaran Selang Muzik",
+        description:
+          "Berlatih mengenal pasti selang muzik melalui pendengaran. Dengar nada menaik, menurun atau serentak, ulang dan bandingkan jawapan salah dengan selang yang betul.",
+      },
+      nl: {
+        name: "Intervallen gehoortraining",
+        description:
+          "Oefen het herkennen van muzikale intervallen op gehoor. Luister naar stijgende, dalende of gelijktijdige tonen en vergelijk een fout antwoord met het juiste interval.",
+      },
+      no: {
+        name: "Gehørtrening for intervaller",
+        description:
+          "Øv på å kjenne igjen musikalske intervaller på gehør. Lytt til stigende, synkende eller samtidige toner og sammenlign et feil svar med riktig intervall.",
+      },
+      pl: {
+        name: "Trening słuchowy interwałów",
+        description:
+          "Ćwicz rozpoznawanie interwałów muzycznych ze słuchu. Słuchaj dźwięków w górę, w dół lub jednocześnie i porównuj błędną odpowiedź z poprawnym interwałem.",
+      },
+      pt: {
+        name: "Treino auditivo de intervalos",
+        description:
+          "Pratique a identificação de intervalos musicais de ouvido. Ouça notas ascendentes, descendentes ou simultâneas, repita cada par e compare uma resposta errada com o intervalo correto.",
+      },
+      ru: {
+        name: "Тренировка слуха: интервалы",
+        description:
+          "Учитесь определять музыкальные интервалы на слух. Слушайте восходящие, нисходящие или одновременные звуки и сравнивайте неверный ответ с правильным интервалом.",
+      },
+      sv: {
+        name: "Gehörsträning för intervall",
+        description:
+          "Öva på att känna igen musikaliska intervall på gehör. Lyssna på stigande, fallande eller samtidiga toner och jämför ett felaktigt svar med rätt intervall.",
+      },
+      th: {
+        name: "ฝึกฟังขั้นคู่เสียง",
+        description:
+          "ฝึกแยกขั้นคู่เสียงด้วยหู ฟังโน้ตขาขึ้น ขาลง หรือพร้อมกัน เล่นซ้ำและเปรียบเทียบคำตอบที่ผิดกับขั้นคู่ที่ถูกต้อง",
+      },
+      tr: {
+        name: "Aralık İşitme Eğitimi",
+        description:
+          "Müzikal aralıkları kulaktan tanıma alıştırması yapın. Çıkıcı, inici veya eşzamanlı notaları dinleyin, her çifti tekrar çalın ve yanlış yanıtı doğru aralıkla karşılaştırın.",
+      },
+      vi: {
+        name: "Luyện nghe quãng nhạc",
+        description:
+          "Luyện nhận biết quãng bằng tai. Nghe hai nốt đi lên, đi xuống hoặc cùng lúc, phát lại và so sánh câu trả lời sai với quãng đúng.",
+      },
+      "zh-CN": {
+        name: "音程听力训练",
+        description:
+          "练习听辨音乐音程。聆听上行、下行或同时发出的两个音，反复播放，并将错误答案与正确音程比较。",
+      },
+      "zh-TW": {
+        name: "音程聽力訓練",
+        description:
+          "練習聽辨音樂音程。聆聽上行、下行或同時發出的兩個音，反覆播放，並將錯誤答案與正確音程比較。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "rhythm-dictation",
+      "online-piano",
+      "note-frequency-calculator",
+      "chromatic-tuner",
     ],
   },
   "interval-timer": {
