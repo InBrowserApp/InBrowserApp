@@ -1,3 +1,4 @@
+import { chartIcons } from "./chart-icon-map"
 import {
   Activity,
   Atom,
@@ -20,13 +21,7 @@ import {
   Calculator,
   Camera,
   Captions,
-  ChartNoAxesColumnIncreasing,
-  ChartCandlestick,
-  ChartBar,
-  ChartPie,
   Droplets,
-  ChartLine,
-  ChartSpline,
   Car,
   CaseSensitive,
   CircleDot,
@@ -151,6 +146,7 @@ import { timeIcons } from "./time-icon-map"
 
 export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...timeIcons,
+  ...chartIcons,
   activity: Activity,
   atom: Atom,
   "at-sign": AtSign,
@@ -175,13 +171,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   captions: Captions,
   car: Car,
   "case-sensitive": CaseSensitive,
-  "chart-no-axes-column-increasing": ChartNoAxesColumnIncreasing,
-  "chart-candlestick": ChartCandlestick,
-  "chart-bar": ChartBar,
-  "chart-pie": ChartPie,
   droplets: Droplets,
-  "chart-line": ChartLine,
-  "chart-spline": ChartSpline,
   "circle-dot": CircleDot,
   coffee: Coffee,
   coins: Coins,

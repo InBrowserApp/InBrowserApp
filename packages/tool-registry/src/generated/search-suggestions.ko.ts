@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "finance",
+    name: "감가상각 계산기",
+    slug: "depreciation-calculator",
+  },
+  {
     category: "image",
     name: "피사계 심도 시뮬레이터",
     slug: "depth-of-field-simulator",

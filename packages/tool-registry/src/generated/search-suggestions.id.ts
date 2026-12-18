@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator Penyusutan",
+    slug: "depreciation-calculator",
+  },
+  {
     category: "image",
     name: "Simulator Kedalaman Bidang",
     slug: "depth-of-field-simulator",

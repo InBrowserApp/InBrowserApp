@@ -300,6 +300,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dem-elevation-profile": () => import("@tool/dem-elevation-profile/page"),
   "density-calculator": () => import("@tool/density-calculator/page"),
   "dependency-tree-editor": () => import("@tool/dependency-tree-editor/page"),
+  "depreciation-calculator": () => import("@tool/depreciation-calculator/page"),
   "depth-of-field-simulator": () =>
     import("@tool/depth-of-field-simulator/page"),
   "device-information": () => import("@tool/device-information/page"),

@@ -31042,6 +31042,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["syntax-tree-generator"],
   },
   {
+    slug: "depreciation-calculator",
+    category: "finance",
+    icon: "trending-down",
+    tags: [
+      "depreciation calculator",
+      "fixed assets",
+      "straight-line depreciation",
+      "double declining balance",
+      "sum of years digits",
+      "depreciation schedule",
+      "salvage value",
+      "book value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الإهلاك",
+        description:
+          "احسب الإهلاك السنوي والإهلاك المتراكم والقيمة الدفترية. قارن جداول القسط الثابت والرصيد المتناقص المضاعف ومجموع أرقام السنوات.",
+      },
+      de: {
+        name: "Abschreibungsrechner",
+        description:
+          "Berechne jährliche und kumulierte Abschreibung sowie Buchwert. Vergleiche lineare, doppelt degressive und digitale Abschreibungspläne.",
+      },
+      en: {
+        name: "Depreciation Calculator",
+        description:
+          "Calculate annual depreciation, accumulated depreciation and book value. Compare straight-line, double declining balance and sum-of-the-years’ digits schedules.",
+      },
+      es: {
+        name: "Calculadora de depreciación",
+        description:
+          "Calcula la depreciación anual, la depreciación acumulada y el valor contable. Compara los métodos lineal, de saldo doblemente decreciente y de suma de dígitos de los años.",
+      },
+      fr: {
+        name: "Calculateur d’amortissement",
+        description:
+          "Calculez l’amortissement annuel, les amortissements cumulés et la valeur comptable. Comparez les tableaux linéaire, dégressif à taux double et à somme des années.",
+      },
+      he: {
+        name: "מחשבון פחת",
+        description:
+          "חשבו פחת שנתי, פחת נצבר וערך בספרים. השוו לוחות בקו ישר, יתרה פוחתת כפולה וסכום ספרות השנים.",
+      },
+      hi: {
+        name: "मूल्यह्रास कैलकुलेटर",
+        description:
+          "वार्षिक मूल्यह्रास, संचित मूल्यह्रास और पुस्तकीय मूल्य की गणना करें। सीधी रेखा, दोहरे घटते शेष और वर्षों के अंकों के योग की अनुसूचियों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Penyusutan",
+        description:
+          "Hitung penyusutan tahunan, akumulasi penyusutan, dan nilai buku. Bandingkan jadwal garis lurus, saldo menurun ganda, dan jumlah angka tahun.",
+      },
+      it: {
+        name: "Calcolatore di ammortamento",
+        description:
+          "Calcola ammortamento annuo, ammortamento accumulato e valore contabile. Confronta i piani a quote costanti, saldo decrescente doppio e somma degli anni.",
+      },
+      ja: {
+        name: "減価償却計算機",
+        description:
+          "年間償却費、累計償却額、帳簿価額を計算します。定額法、倍額定率法、級数法の償却表を比較できます。",
+      },
+      ko: {
+        name: "감가상각 계산기",
+        description:
+          "연간 감가상각비, 감가상각 누계액과 장부가액을 계산합니다. 정액법, 이중체감잔액법, 연수합계법의 상각표를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Susut Nilai",
+        description:
+          "Kira susut nilai tahunan, susut nilai terkumpul dan nilai buku. Bandingkan jadual garis lurus, baki berkurangan berganda dan jumlah digit tahun.",
+      },
+      nl: {
+        name: "Afschrijvingscalculator",
+        description:
+          "Bereken jaarlijkse afschrijving, cumulatieve afschrijving en boekwaarde. Vergelijk lineaire, dubbel degressieve en jaarsommethode-schema’s.",
+      },
+      no: {
+        name: "Avskrivningskalkulator",
+        description:
+          "Beregn årlig avskrivning, akkumulert avskrivning og bokført verdi. Sammenlign lineær, dobbel saldoavskrivning og årssiffermetoden.",
+      },
+      pl: {
+        name: "Kalkulator amortyzacji",
+        description:
+          "Oblicz roczną i skumulowaną amortyzację oraz wartość księgową. Porównaj harmonogramy liniowy, podwójnie degresywny i według sumy cyfr lat.",
+      },
+      pt: {
+        name: "Calculadora de depreciação",
+        description:
+          "Calcule depreciação anual, depreciação acumulada e valor contábil. Compare os cronogramas linear, saldo decrescente duplo e soma dos dígitos dos anos.",
+      },
+      ru: {
+        name: "Калькулятор амортизации",
+        description:
+          "Рассчитайте годовую и накопленную амортизацию и балансовую стоимость. Сравните линейный метод, метод двойного убывающего остатка и метод суммы чисел лет.",
+      },
+      sv: {
+        name: "Avskrivningskalkylator",
+        description:
+          "Beräkna årlig avskrivning, ackumulerad avskrivning och bokfört värde. Jämför linjär avskrivning, dubbel degressiv avskrivning och årssiffremetoden.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเสื่อมราคา",
+        description:
+          "คำนวณค่าเสื่อมราคารายปี ค่าเสื่อมราคาสะสม และมูลค่าตามบัญชี เปรียบเทียบตารางวิธีเส้นตรง วิธียอดคงเหลือลดลงสองเท่า และวิธีผลรวมจำนวนปี",
+      },
+      tr: {
+        name: "Amortisman Hesaplama",
+        description:
+          "Yıllık amortismanı, birikmiş amortismanı ve defter değerini hesaplayın. Doğrusal, çift azalan bakiye ve yıl sayıları toplamı yöntemlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính khấu hao",
+        description:
+          "Tính khấu hao hàng năm, khấu hao lũy kế và giá trị sổ sách. So sánh lịch khấu hao đường thẳng, số dư giảm dần kép và tổng số năm.",
+      },
+      "zh-CN": {
+        name: "折旧计算器",
+        description:
+          "计算年度折旧、累计折旧和账面价值。比较直线法、双倍余额递减法和年数总和法的折旧表。",
+      },
+      "zh-TW": {
+        name: "折舊計算機",
+        description:
+          "計算年度折舊、累計折舊和帳面價值。比較直線法、雙倍餘額遞減法和年數合計法的折舊表。",
+      },
+    },
+    relatedTools: [
+      "break-even-calculator",
+      "npv-calculator",
+      "net-worth-calculator",
+    ],
+  },
+  {
     slug: "depth-of-field-simulator",
     category: "image",
     icon: "layers",
@@ -166931,6 +167068,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["linguistics-diagrams"],
     relatedTools: ["syntax-tree-generator"],
+  },
+  "depreciation-calculator": {
+    slug: "depreciation-calculator",
+    category: "finance",
+    icon: "trending-down",
+    tags: [
+      "depreciation calculator",
+      "fixed assets",
+      "straight-line depreciation",
+      "double declining balance",
+      "sum of years digits",
+      "depreciation schedule",
+      "salvage value",
+      "book value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الإهلاك",
+        description:
+          "احسب الإهلاك السنوي والإهلاك المتراكم والقيمة الدفترية. قارن جداول القسط الثابت والرصيد المتناقص المضاعف ومجموع أرقام السنوات.",
+      },
+      de: {
+        name: "Abschreibungsrechner",
+        description:
+          "Berechne jährliche und kumulierte Abschreibung sowie Buchwert. Vergleiche lineare, doppelt degressive und digitale Abschreibungspläne.",
+      },
+      en: {
+        name: "Depreciation Calculator",
+        description:
+          "Calculate annual depreciation, accumulated depreciation and book value. Compare straight-line, double declining balance and sum-of-the-years’ digits schedules.",
+      },
+      es: {
+        name: "Calculadora de depreciación",
+        description:
+          "Calcula la depreciación anual, la depreciación acumulada y el valor contable. Compara los métodos lineal, de saldo doblemente decreciente y de suma de dígitos de los años.",
+      },
+      fr: {
+        name: "Calculateur d’amortissement",
+        description:
+          "Calculez l’amortissement annuel, les amortissements cumulés et la valeur comptable. Comparez les tableaux linéaire, dégressif à taux double et à somme des années.",
+      },
+      he: {
+        name: "מחשבון פחת",
+        description:
+          "חשבו פחת שנתי, פחת נצבר וערך בספרים. השוו לוחות בקו ישר, יתרה פוחתת כפולה וסכום ספרות השנים.",
+      },
+      hi: {
+        name: "मूल्यह्रास कैलकुलेटर",
+        description:
+          "वार्षिक मूल्यह्रास, संचित मूल्यह्रास और पुस्तकीय मूल्य की गणना करें। सीधी रेखा, दोहरे घटते शेष और वर्षों के अंकों के योग की अनुसूचियों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Penyusutan",
+        description:
+          "Hitung penyusutan tahunan, akumulasi penyusutan, dan nilai buku. Bandingkan jadwal garis lurus, saldo menurun ganda, dan jumlah angka tahun.",
+      },
+      it: {
+        name: "Calcolatore di ammortamento",
+        description:
+          "Calcola ammortamento annuo, ammortamento accumulato e valore contabile. Confronta i piani a quote costanti, saldo decrescente doppio e somma degli anni.",
+      },
+      ja: {
+        name: "減価償却計算機",
+        description:
+          "年間償却費、累計償却額、帳簿価額を計算します。定額法、倍額定率法、級数法の償却表を比較できます。",
+      },
+      ko: {
+        name: "감가상각 계산기",
+        description:
+          "연간 감가상각비, 감가상각 누계액과 장부가액을 계산합니다. 정액법, 이중체감잔액법, 연수합계법의 상각표를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Susut Nilai",
+        description:
+          "Kira susut nilai tahunan, susut nilai terkumpul dan nilai buku. Bandingkan jadual garis lurus, baki berkurangan berganda dan jumlah digit tahun.",
+      },
+      nl: {
+        name: "Afschrijvingscalculator",
+        description:
+          "Bereken jaarlijkse afschrijving, cumulatieve afschrijving en boekwaarde. Vergelijk lineaire, dubbel degressieve en jaarsommethode-schema’s.",
+      },
+      no: {
+        name: "Avskrivningskalkulator",
+        description:
+          "Beregn årlig avskrivning, akkumulert avskrivning og bokført verdi. Sammenlign lineær, dobbel saldoavskrivning og årssiffermetoden.",
+      },
+      pl: {
+        name: "Kalkulator amortyzacji",
+        description:
+          "Oblicz roczną i skumulowaną amortyzację oraz wartość księgową. Porównaj harmonogramy liniowy, podwójnie degresywny i według sumy cyfr lat.",
+      },
+      pt: {
+        name: "Calculadora de depreciação",
+        description:
+          "Calcule depreciação anual, depreciação acumulada e valor contábil. Compare os cronogramas linear, saldo decrescente duplo e soma dos dígitos dos anos.",
+      },
+      ru: {
+        name: "Калькулятор амортизации",
+        description:
+          "Рассчитайте годовую и накопленную амортизацию и балансовую стоимость. Сравните линейный метод, метод двойного убывающего остатка и метод суммы чисел лет.",
+      },
+      sv: {
+        name: "Avskrivningskalkylator",
+        description:
+          "Beräkna årlig avskrivning, ackumulerad avskrivning och bokfört värde. Jämför linjär avskrivning, dubbel degressiv avskrivning och årssiffremetoden.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเสื่อมราคา",
+        description:
+          "คำนวณค่าเสื่อมราคารายปี ค่าเสื่อมราคาสะสม และมูลค่าตามบัญชี เปรียบเทียบตารางวิธีเส้นตรง วิธียอดคงเหลือลดลงสองเท่า และวิธีผลรวมจำนวนปี",
+      },
+      tr: {
+        name: "Amortisman Hesaplama",
+        description:
+          "Yıllık amortismanı, birikmiş amortismanı ve defter değerini hesaplayın. Doğrusal, çift azalan bakiye ve yıl sayıları toplamı yöntemlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính khấu hao",
+        description:
+          "Tính khấu hao hàng năm, khấu hao lũy kế và giá trị sổ sách. So sánh lịch khấu hao đường thẳng, số dư giảm dần kép và tổng số năm.",
+      },
+      "zh-CN": {
+        name: "折旧计算器",
+        description:
+          "计算年度折旧、累计折旧和账面价值。比较直线法、双倍余额递减法和年数总和法的折旧表。",
+      },
+      "zh-TW": {
+        name: "折舊計算機",
+        description:
+          "計算年度折舊、累計折舊和帳面價值。比較直線法、雙倍餘額遞減法和年數合計法的折舊表。",
+      },
+    },
+    relatedTools: [
+      "break-even-calculator",
+      "npv-calculator",
+      "net-worth-calculator",
+    ],
   },
   "depth-of-field-simulator": {
     slug: "depth-of-field-simulator",
