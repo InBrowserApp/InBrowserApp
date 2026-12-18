@@ -7,13 +7,13 @@ Pilih besaran yang tidak diketahui dalam `PV = nRT` dan masukkan tiga besaran la
 - **n** adalah jumlah gas dalam mol. Bagi massa dalam gram dengan [massa molar](/id/tools/molar-mass-calculator/) dalam gram per mol untuk mendapatkannya.
 - **T** adalah suhu absolut. Kalkulator mengonversi Celsius atau Fahrenheit ke kelvin sebelum menyelesaikan persamaan.
 
-Perhitungan menggunakan pascal, meter kubik, mol, dan kelvin dengan konstanta gas `R = 8.31446261815324 J/(mol·K)`. Hasil menampilkan hingga sepuluh angka penting.
+Perhitungan menggunakan pascal, meter kubik, mol, dan kelvin dengan konstanta gas `R = 8,31446261815324 J/(mol·K)`. Hasil menampilkan hingga sepuluh angka penting.
 
 ## Berapa volume satu mol gas?
 
-Pada `0 °C` dan `100 kPa`, gunakan `V = nRT / P`. Dengan `n = 1 mol`, `T = 273.15 K`, dan `P = 100000 Pa`, hasilnya sekitar `0.022711 m³` atau `22.711 L`.
+Pada `0 °C` dan `100 kPa`, gunakan `V = nRT / P`. Dengan `n = 1 mol`, `T = 273,15 K`, dan `P = 100000 Pa`, hasilnya sekitar `0,022711 m³` atau `22,711 L`.
 
-Pada suhu yang sama tetapi `1 atm` (`101325 Pa`), hasilnya sekitar `22.414 L`. Kedua nilai muncul dalam tabel kondisi standar. Periksa tekanan yang digunakan soal Anda.
+Pada suhu yang sama tetapi `1 atm` (`101325 Pa`), hasilnya sekitar `22,414 L`. Kedua nilai muncul dalam tabel kondisi standar. Periksa tekanan yang digunakan soal Anda.
 
 ## Kapan pendekatan ini berguna?
 

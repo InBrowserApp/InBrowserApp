@@ -10,13 +10,13 @@ Velg den ukjente størrelsen i `PV = nRT` og skriv inn de tre andre. Velg en enh
 
 - **T** er absolutt temperatur. Kalkulatoren omregner Celsius eller Fahrenheit til kelvin før beregningen.
 
-Beregningen bruker pascal, kubikkmeter, mol og kelvin med gasskonstanten `R = 8.31446261815324 J/(mol·K)`. Resultater viser opptil ti gjeldende sifre.
+Beregningen bruker pascal, kubikkmeter, mol og kelvin med gasskonstanten `R = 8,31446261815324 J/(mol·K)`. Resultater viser opptil ti gjeldende sifre.
 
 ## Hvilket volum opptar ett mol gass?
 
-Ved `0 °C` og `100 kPa` brukes `V = nRT / P`. Med `n = 1 mol`, `T = 273.15 K` og `P = 100000 Pa` blir resultatet omtrent `0.022711 m³`, eller `22.711 L`.
+Ved `0 °C` og `100 kPa` brukes `V = nRT / P`. Med `n = 1 mol`, `T = 273,15 K` og `P = 100000 Pa` blir resultatet omtrent `0,022711 m³`, eller `22,711 L`.
 
-Ved samme temperatur, men `1 atm` (`101325 Pa`), er resultatet omtrent `22.414 L`. Begge verdiene finnes i tabeller for standardbetingelser. Kontroller hvilket trykk oppgaven bruker.
+Ved samme temperatur, men `1 atm` (`101325 Pa`), er resultatet omtrent `22,414 L`. Begge verdiene finnes i tabeller for standardbetingelser. Kontroller hvilket trykk oppgaven bruker.
 
 ## Når er denne tilnærmingen nyttig?
 

@@ -9,7 +9,7 @@
   "example": "Muat contoh",
   "empty": "Masukkan tiga nilai yang diketahui.",
   "invalid": "Gunakan desimal hingga 20 karakter tanpa pemisah kelompok digit. Tekanan, volume, dan jumlah zat harus positif.",
-  "cold": "Suhu harus di atas nol mutlak (0 K, −273.15 °C, atau −459.67 °F).",
+  "cold": "Suhu harus di atas nol mutlak (0 K, −273,15 °C, atau −459,67 °F).",
   "si": "Nilai dalam satuan SI",
   "copy": "Salin perhitungan",
   "copied": "Tersalin",

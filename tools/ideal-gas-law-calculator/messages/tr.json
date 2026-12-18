@@ -9,7 +9,7 @@
   "example": "Örneği yükle",
   "empty": "Bilinen üç değeri girin.",
   "invalid": "Gruplama ayırıcıları olmadan en fazla 20 karakterli ondalık sayılar kullanın. Basınç, hacim ve miktar pozitif olmalıdır.",
-  "cold": "Sıcaklık mutlak sıfırın üzerinde olmalıdır (0 K, −273.15 °C veya −459.67 °F).",
+  "cold": "Sıcaklık mutlak sıfırın üzerinde olmalıdır (0 K, −273,15 °C veya −459,67 °F).",
   "si": "SI birimlerinde değerler",
   "copy": "Hesaplamayı kopyala",
   "copied": "Kopyalandı",

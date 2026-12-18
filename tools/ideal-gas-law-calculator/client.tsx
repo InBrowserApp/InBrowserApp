@@ -24,6 +24,13 @@ const defaults = {
   amount: "mol",
   temperature: "°C",
 }
+const example = {
+  pressure: "100",
+  volume: "24",
+  amount: "1",
+  temperature: "0",
+}
+const gasConstant = `R = ${R} J/(mol·K)`
 const blank = { pressure: "", volume: "", amount: "", temperature: "" }
 
 const selectClass =
@@ -36,12 +43,6 @@ export default function IdealGasLawCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const example = {
-    pressure: "100",
-    volume: "24",
-    amount: "1",
-    temperature: "0",
-  }
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("volume")
@@ -51,20 +52,21 @@ export default function IdealGasLawCalculator({
   const selected = { ...chosen, [target]: outputUnits[target] }
   const known = fields.filter((k) => k !== target)
   const empty = known.every((k) => !input[k].trim())
-  const { invalid, error, result, si } = calculate(
+  const { invalid, cold, error, result, si } = calculate(
     target,
     input,
     selected,
     lang
   )
   const showSI = fields.some((k) => selected[k] !== siUnits[k])
+  const siLines = si && fields.map((k, i) => symbols[k] + " = " + si[i])
   const copy = result
     ? [
         ...known.map((k) => m[k] + " " + input[k].trim() + " " + selected[k]),
         formula[target],
-        "R = " + R + " J/(mol·K)",
+        gasConstant,
         m[target] + " " + result + " " + selected[target],
-        ...(showSI ? [m.si + " " + si.join(" · ")] : []),
+        ...(showSI ? [m.si + " " + siLines!.join(" · ")] : []),
       ].join("\n")
     : ""
 
@@ -161,6 +163,7 @@ export default function IdealGasLawCalculator({
             className="text-sm text-destructive"
           >
             {m[error]}
+            {cold && error === "invalid" && " " + m.cold}
           </p>
         )}
       </fieldset>
@@ -190,19 +193,18 @@ export default function IdealGasLawCalculator({
           dir="ltr"
         >
           {formula[target]}
-          <br />R = {R} J/(mol·K)
+          <br />
+          {gasConstant}
         </bdi>
-        {showSI && si && (
+        {showSI && siLines && (
           <div className="grid gap-2 border-t pt-4 text-sm">
             <h3 className="text-muted-foreground">{m.si}</h3>
             <div
               dir="ltr"
               className="flex flex-wrap gap-x-5 gap-y-2 tabular-nums"
             >
-              {si.map((v, i) => (
-                <bdi key={fields[i]}>
-                  {symbols[fields[i]!]} = {v}
-                </bdi>
+              {siLines.map((line) => (
+                <bdi key={line}>{line}</bdi>
               ))}
             </div>
           </div>

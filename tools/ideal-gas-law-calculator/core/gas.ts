@@ -95,6 +95,7 @@ export function calculate(
   if (invalid.length)
     return {
       invalid,
+      cold,
       error: cold && invalid.length === 1 ? "cold" : "invalid",
     } as const
   if (Object.keys(known).length !== 3) return { invalid }
@@ -109,9 +110,17 @@ export function calculate(
           : p!.mul(v!).div(n!.mul(R))
   known[target] = value
   const si = fields.map((k) => format(known[k]!, lang) + " " + siUnits[k])
-  const output = value
-    .div(factor(target))
-    .minus(target === "temperature" ? offset : 0)
+  // Convert before division so a temperature of exactly 0 °F stays zero.
+  // Drop guard digits from repeating pressure factors before subtracting the offset.
+  const output =
+    target === "temperature"
+      ? p!
+          .mul(v!)
+          .mul(selected.temperature === "°F" ? 1.8 : 1)
+          .div(n!.mul(R))
+          .toSignificantDigits(70)
+          .minus(offset)
+      : value.div(factor(target))
   // A positive Kelvin temperature can round to the absolute-zero boundary in °C or °F.
   const bound =
     target === "temperature" && output.toSignificantDigits(10).eq(-offset)

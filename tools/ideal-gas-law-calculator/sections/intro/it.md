@@ -7,13 +7,13 @@ Scegli l’incognita in `PV = nRT` e inserisci le altre tre grandezze. Seleziona
 - **n** è la quantità di gas in moli. Dividi la massa in grammi per la [massa molare](/it/tools/molar-mass-calculator/) in grammi per mole per ottenerla.
 - **T** è la temperatura assoluta. Il calcolatore converte Celsius o Fahrenheit in kelvin prima di risolvere l’equazione.
 
-Il calcolo usa pascal, metri cubi, moli e kelvin con la costante dei gas `R = 8.31446261815324 J/(mol·K)`. I risultati mostrano fino a dieci cifre significative.
+Il calcolo usa pascal, metri cubi, moli e kelvin con la costante dei gas `R = 8,31446261815324 J/(mol·K)`. I risultati mostrano fino a dieci cifre significative.
 
 ## Quale volume occupa una mole di gas?
 
-A `0 °C` e `100 kPa`, usa `V = nRT / P`. Con `n = 1 mol`, `T = 273.15 K` e `P = 100000 Pa`, il risultato è circa `0.022711 m³`, ossia `22.711 L`.
+A `0 °C` e `100 kPa`, usa `V = nRT / P`. Con `n = 1 mol`, `T = 273,15 K` e `P = 100000 Pa`, il risultato è circa `0,022711 m³`, ossia `22,711 L`.
 
-Alla stessa temperatura ma a `1 atm` (`101325 Pa`), il risultato è circa `22.414 L`. Entrambi i valori compaiono nelle tabelle delle condizioni standard. Controlla quale pressione usa il problema.
+Alla stessa temperatura ma a `1 atm` (`101325 Pa`), il risultato è circa `22,414 L`. Entrambi i valori compaiono nelle tabelle delle condizioni standard. Controlla quale pressione usa il problema.
 
 ## Quando è utile questa approssimazione?
 

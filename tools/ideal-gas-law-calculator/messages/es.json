@@ -9,7 +9,7 @@
   "example": "Cargar ejemplo",
   "empty": "Introduce los tres valores conocidos.",
   "invalid": "Usa decimales de hasta 20 caracteres sin separadores de miles. La presión, el volumen y la cantidad deben ser positivos.",
-  "cold": "La temperatura debe estar por encima del cero absoluto (0 K, −273.15 °C o −459.67 °F).",
+  "cold": "La temperatura debe estar por encima del cero absoluto (0 K, −273,15 °C o −459,67 °F).",
   "si": "Valores en unidades SI",
   "copy": "Copiar cálculo",
   "copied": "Copiado",

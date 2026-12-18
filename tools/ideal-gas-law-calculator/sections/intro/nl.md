@@ -10,13 +10,13 @@ Kies de onbekende in `PV = nRT` en voer de andere drie grootheden in. Kies voor 
 
 - **T** is de absolute temperatuur. De calculator zet Celsius of Fahrenheit vóór de berekening om naar kelvin.
 
-De berekening gebruikt pascal, kubieke meter, mol en kelvin met de gasconstante `R = 8.31446261815324 J/(mol·K)`. Resultaten tonen maximaal tien significante cijfers.
+De berekening gebruikt pascal, kubieke meter, mol en kelvin met de gasconstante `R = 8,31446261815324 J/(mol·K)`. Resultaten tonen maximaal tien significante cijfers.
 
 ## Welk volume neemt één mol gas in?
 
-Gebruik bij `0 °C` en `100 kPa` de formule `V = nRT / P`. Met `n = 1 mol`, `T = 273.15 K` en `P = 100000 Pa` is het resultaat ongeveer `0.022711 m³`, oftewel `22.711 L`.
+Gebruik bij `0 °C` en `100 kPa` de formule `V = nRT / P`. Met `n = 1 mol`, `T = 273,15 K` en `P = 100000 Pa` is het resultaat ongeveer `0,022711 m³`, oftewel `22,711 L`.
 
-Bij dezelfde temperatuur maar `1 atm` (`101325 Pa`) is het resultaat ongeveer `22.414 L`. Beide waarden staan in tabellen met standaardomstandigheden. Controleer welke druk je opgave gebruikt.
+Bij dezelfde temperatuur maar `1 atm` (`101325 Pa`) is het resultaat ongeveer `22,414 L`. Beide waarden staan in tabellen met standaardomstandigheden. Controleer welke druk je opgave gebruikt.
 
 ## Wanneer is deze benadering bruikbaar?
 

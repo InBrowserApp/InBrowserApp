@@ -10,13 +10,13 @@ Wybierz niewiadomą w `PV = nRT` i wpisz pozostałe trzy wielkości. Wybierz jed
 
 - **T** to temperatura bezwzględna. Kalkulator przelicza stopnie Celsjusza lub Fahrenheita na kelwiny przed rozwiązaniem równania.
 
-Obliczenie używa paskali, metrów sześciennych, moli i kelwinów oraz stałej gazowej `R = 8.31446261815324 J/(mol·K)`. Wyniki pokazują do dziesięciu cyfr znaczących.
+Obliczenie używa paskali, metrów sześciennych, moli i kelwinów oraz stałej gazowej `R = 8,31446261815324 J/(mol·K)`. Wyniki pokazują do dziesięciu cyfr znaczących.
 
 ## Jaką objętość zajmuje jeden mol gazu?
 
-Dla `0 °C` i `100 kPa` użyj `V = nRT / P`. Dla `n = 1 mol`, `T = 273.15 K` i `P = 100000 Pa` wynik wynosi około `0.022711 m³`, czyli `22.711 L`.
+Dla `0 °C` i `100 kPa` użyj `V = nRT / P`. Dla `n = 1 mol`, `T = 273,15 K` i `P = 100000 Pa` wynik wynosi około `0,022711 m³`, czyli `22,711 L`.
 
-Przy tej samej temperaturze, ale `1 atm` (`101325 Pa`), wynik wynosi około `22.414 L`. Obie wartości występują w tabelach warunków standardowych. Sprawdź, jakiego ciśnienia dotyczy zadanie.
+Przy tej samej temperaturze, ale `1 atm` (`101325 Pa`), wynik wynosi około `22,414 L`. Obie wartości występują w tabelach warunków standardowych. Sprawdź, jakiego ciśnienia dotyczy zadanie.
 
 ## Kiedy to przybliżenie jest przydatne?
 

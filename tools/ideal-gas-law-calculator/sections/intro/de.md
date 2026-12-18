@@ -10,13 +10,13 @@ Wähle die unbekannte Größe in `PV = nRT` und gib die anderen drei Größen ei
 
 - **T** ist die absolute Temperatur. Der Rechner wandelt Celsius oder Fahrenheit vor der Berechnung in Kelvin um.
 
-Die Berechnung verwendet Pascal, Kubikmeter, Mol und Kelvin mit der Gaskonstante `R = 8.31446261815324 J/(mol·K)`. Ergebnisse zeigen bis zu zehn signifikante Stellen.
+Die Berechnung verwendet Pascal, Kubikmeter, Mol und Kelvin mit der Gaskonstante `R = 8,31446261815324 J/(mol·K)`. Ergebnisse zeigen bis zu zehn signifikante Stellen.
 
 ## Welches Volumen nimmt ein Mol Gas ein?
 
-Bei `0 °C` und `100 kPa` verwende `V = nRT / P`. Mit `n = 1 mol`, `T = 273.15 K` und `P = 100000 Pa` beträgt das Ergebnis etwa `0.022711 m³` oder `22.711 L`.
+Bei `0 °C` und `100 kPa` verwende `V = nRT / P`. Mit `n = 1 mol`, `T = 273,15 K` und `P = 100000 Pa` beträgt das Ergebnis etwa `0,022711 m³` oder `22,711 L`.
 
-Bei derselben Temperatur, aber `1 atm` (`101325 Pa`), beträgt das Ergebnis etwa `22.414 L`. Beide Werte erscheinen in Tabellen für Standardbedingungen. Prüfe, welchen Druck deine Aufgabe verwendet.
+Bei derselben Temperatur, aber `1 atm` (`101325 Pa`), beträgt das Ergebnis etwa `22,414 L`. Beide Werte erscheinen in Tabellen für Standardbedingungen. Prüfe, welchen Druck deine Aufgabe verwendet.
 
 ## Wann ist diese Näherung sinnvoll?
 

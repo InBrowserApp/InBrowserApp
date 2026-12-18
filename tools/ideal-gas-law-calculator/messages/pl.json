@@ -9,7 +9,7 @@
   "example": "Wczytaj przykład",
   "empty": "Wprowadź trzy znane wartości.",
   "invalid": "Użyj liczb dziesiętnych do 20 znaków bez separatorów tysięcy. Ciśnienie, objętość i ilość substancji muszą być dodatnie.",
-  "cold": "Temperatura musi być wyższa od zera bezwzględnego (0 K, −273.15 °C lub −459.67 °F).",
+  "cold": "Temperatura musi być wyższa od zera bezwzględnego (0 K, −273,15 °C lub −459,67 °F).",
   "si": "Wartości w jednostkach SI",
   "copy": "Kopiuj obliczenie",
   "copied": "Skopiowano",

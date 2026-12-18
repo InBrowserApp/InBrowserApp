@@ -9,7 +9,7 @@
   "example": "Voorbeeld laden",
   "empty": "Voer de drie bekende waarden in.",
   "invalid": "Gebruik decimalen van maximaal 20 tekens zonder duizendtalscheiding. Druk, volume en hoeveelheid stof moeten positief zijn.",
-  "cold": "De temperatuur moet boven het absolute nulpunt liggen (0 K, −273.15 °C of −459.67 °F).",
+  "cold": "De temperatuur moet boven het absolute nulpunt liggen (0 K, −273,15 °C of −459,67 °F).",
   "si": "Waarden in SI-eenheden",
   "copy": "Berekening kopiëren",
   "copied": "Gekopieerd",

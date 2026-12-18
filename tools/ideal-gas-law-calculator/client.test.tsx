@@ -117,6 +117,8 @@ test("preserves input units independently from result units, clears and restores
   expect((screen.getByLabelText(m.volume) as HTMLInputElement).value).toBe("24")
   edit(m.temperature, "-290")
   expect(screen.getByRole("alert").textContent).toBe(m.cold)
+  edit(m.amount, "0")
+  expect(screen.getByRole("alert").textContent).toBe(m.invalid + " " + m.cold)
   click(m.clear)
   expect(document.activeElement).toBe(screen.getByLabelText(m.volume))
   screen.getByText(m.empty)
@@ -124,4 +126,16 @@ test("preserves input units independently from result units, clears and restores
   for (const k of fields) edit(m.unit.replace("{field}", m[k]), siUnits[k])
   edit(m.temperature, "300")
   expect(screen.queryByText(m.si)).toBeNull()
+})
+
+test("keeps zero Fahrenheit exact without erasing small temperature differences", () => {
+  const solve = (pressure: string) =>
+    calculate(
+      "temperature",
+      { pressure, volume: "8.31446261815324", amount: "9", temperature: "" },
+      { ...siUnits, temperature: "°F" },
+      "en"
+    ).result
+  expect(solve("2298.35")).toBe("0")
+  expect(solve("2298.3500000000001")).toBe("2E-14")
 })

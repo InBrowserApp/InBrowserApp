@@ -9,7 +9,7 @@
   "example": "Tải ví dụ",
   "empty": "Nhập ba giá trị đã biết.",
   "invalid": "Nhập số thập phân tối đa 20 ký tự, không có dấu phân nhóm. Áp suất, thể tích và lượng chất phải dương.",
-  "cold": "Nhiệt độ phải cao hơn độ không tuyệt đối (0 K, −273.15 °C hoặc −459.67 °F).",
+  "cold": "Nhiệt độ phải cao hơn độ không tuyệt đối (0 K, −273,15 °C hoặc −459,67 °F).",
   "si": "Giá trị theo đơn vị SI",
   "copy": "Sao chép phép tính",
   "copied": "Đã sao chép",

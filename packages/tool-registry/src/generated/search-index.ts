@@ -53131,7 +53131,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "理想气体状态方程计算器",
         description:
-          "用 PV = nRT 求压力、体积、物质的量或温度。可混用 atm、升和 °C 等单位，查看国际单位制数值并复制计算过程。",
+          "用 PV = nRT 求压强、体积、物质的量或温度。可混用 atm、升和 °C 等单位，查看国际单位制（SI）并复制计算过程。",
       },
       "zh-TW": {
         name: "理想氣體狀態方程計算機",

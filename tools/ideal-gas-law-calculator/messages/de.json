@@ -9,7 +9,7 @@
   "example": "Beispiel laden",
   "empty": "Gib die drei bekannten Werte ein.",
   "invalid": "Verwende Dezimalzahlen mit höchstens 20 Zeichen ohne Tausendertrennzeichen. Druck, Volumen und Stoffmenge müssen positiv sein.",
-  "cold": "Die Temperatur muss über dem absoluten Nullpunkt liegen (0 K, −273.15 °C oder −459.67 °F).",
+  "cold": "Die Temperatur muss über dem absoluten Nullpunkt liegen (0 K, −273,15 °C oder −459,67 °F).",
   "si": "Werte in SI-Einheiten",
   "copy": "Berechnung kopieren",
   "copied": "Kopiert",
