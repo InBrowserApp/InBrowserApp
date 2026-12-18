@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "games",
+    name: "Pembuat Teka Silang Kata",
+    slug: "crossword-maker",
+  },
+  {
     category: "science",
     name: "Pemapar Sel Unit Hablur Kiub",
     slug: "crystal-unit-cell-viewer",

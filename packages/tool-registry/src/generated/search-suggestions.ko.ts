@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "games",
+    name: "십자말 풀이 만들기",
+    slug: "crossword-maker",
+  },
+  {
     category: "science",
     name: "입방 결정 단위 격자 뷰어",
     slug: "crystal-unit-cell-viewer",
