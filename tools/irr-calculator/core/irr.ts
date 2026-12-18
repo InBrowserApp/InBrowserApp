@@ -8,7 +8,8 @@ function cents(text: string, lang: string) {
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return null
   const [whole, fraction = ""] = parsed.value.split(".")
-  if (fraction.length > 2 || Math.abs(Number(whole)) >= 1e12) return null
+  if (fraction.length > 2 || whole!.replace(/^[+-]/, "").length > 12)
+    return null
   return BigInt(whole + fraction.padEnd(2, "0"))
 }
 

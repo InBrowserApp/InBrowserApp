@@ -2,7 +2,7 @@
 
 Başlangıç yatırımını pozitif tutar olarak girin. Hesaplama aracı bunu sıfır anında nakit çıkışı olarak değerlendirir. Sonraki net nakit akışlarını aynı para biriminde, satır başına bir tutar olacak şekilde sırayla yapıştırın. Ek harcama için eksi işareti, ödeme olmayan dönem için `0` kullanın. Bir sıfırı silmek sonraki ödemeleri öne alır ve getiriyi değiştirir.
 
-Her satır eşit uzunluktaki bir dönemin sonunu temsil eder. Yıllık ödemeler yıllık, aylık ödemeler aylık iç verim oranı verir. Aylık oranı yıllıklaştırmak için `(1 + r)^12 − 1` kullanın; r, ondalık biçimdeki aylık orandır. Düzensiz tarihler için hesap tablosundaki XIRR işlevini kullanın.
+Her satır eşit uzunluktaki bir dönemin sonunu temsil eder. Yıllık ödemeler yıllık, aylık ödemeler aylık iç verim oranı verir. Aylık oranı yıllıklaştırmak için `(1 + r)^12 − 1` kullanın; r, ondalık biçimdeki aylık orandır. Düzensiz tarihler için hesap tablosundaki AİÇVERİMORANI işlevini kullanın.
 
 ## İç verim oranı formülü ve örnek
 
@@ -10,7 +10,7 @@ Her satır eşit uzunluktaki bir dönemin sonunu temsil eder. Yıllık ödemeler
 
 `−1000 + 300 / 1.1 + 400 / 1.1² + 528 / 1.1³ = 0`
 
-Tahsilatlar toplam 1.228 olup iskonto edilmemiş kazanç 228’dir. Excel’de `-1000`, `300`, `400` ve `528` değerlerini A1–A4 hücrelerine girip `=IRR(A1:A4)` kullanın. Sonuç negatif olabilir. 1.000 yatırıp bir yıl sonra yalnızca 900 almak −%10 verir.
+Tahsilatlar toplam 1.228 olup iskonto edilmemiş kazanç 228’dir. Excel’de `-1000`, `300`, `400` ve `528` değerlerini A1–A4 hücrelerine girip `=İÇ_VERİM_ORANI(A1:A4)` kullanın. Sonuç negatif olabilir. 1.000 yatırıp bir yıl sonra yalnızca 900 almak −%10 verir.
 
 ## İç verim oranı ne zaman tektir?
 

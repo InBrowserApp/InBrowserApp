@@ -1,6 +1,6 @@
 {
   "inputs": "Investment",
-  "cost": "Initial investment",
+  "cost": "Initial investment (positive amount)",
   "flows": "Net cash flows",
   "hint": "Enter one amount per period, starting at the end of period 1. Use 0 for a period without a payment.",
   "costError": "Enter a positive investment with up to 12 whole digits and 2 decimal places, without thousands separators.",

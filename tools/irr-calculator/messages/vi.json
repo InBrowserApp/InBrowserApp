@@ -1,6 +1,6 @@
 {
   "inputs": "Đầu tư",
-  "cost": "Vốn đầu tư ban đầu",
+  "cost": "Vốn đầu tư ban đầu (số dương)",
   "flows": "Dòng tiền ròng",
   "hint": "Nhập một số tiền mỗi kỳ, bắt đầu từ cuối kỳ 1. Dùng 0 cho kỳ không có khoản thanh toán.",
   "costError": "Nhập vốn đầu tư dương với tối đa 12 chữ số phần nguyên và 2 chữ số thập phân, không có dấu phân cách hàng nghìn.",

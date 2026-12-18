@@ -1,6 +1,6 @@
 {
   "inputs": "Investimento",
-  "cost": "Investimento inicial",
+  "cost": "Investimento inicial (valor positivo)",
   "flows": "Fluxos de caixa líquidos",
   "hint": "Insira um valor por período, começando no fim do período 1. Use 0 para um período sem pagamento.",
   "costError": "Insira um investimento positivo com até 12 dígitos inteiros e 2 casas decimais, sem separadores de milhar.",

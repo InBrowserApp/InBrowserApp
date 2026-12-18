@@ -1,6 +1,6 @@
 {
   "inputs": "Investimento",
-  "cost": "Investimento iniziale",
+  "cost": "Investimento iniziale (importo positivo)",
   "flows": "Flussi di cassa netti",
   "hint": "Inserisci un importo per periodo, a partire dalla fine del periodo 1. Usa 0 per un periodo senza pagamento.",
   "costError": "Inserisci un investimento positivo con fino a 12 cifre intere e 2 decimali, senza separatori delle migliaia.",

@@ -1,6 +1,6 @@
 {
   "inputs": "Investering",
-  "cost": "Grundinvestering",
+  "cost": "Grundinvestering (positivt belopp)",
   "flows": "Nettokassaflöden",
   "hint": "Ange ett belopp per period, med början vid slutet av period 1. Använd 0 för en period utan betalning.",
   "costError": "Ange en positiv investering med högst 12 heltalssiffror och 2 decimaler, utan tusentalsavgränsare.",

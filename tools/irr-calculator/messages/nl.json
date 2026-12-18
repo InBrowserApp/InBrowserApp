@@ -1,6 +1,6 @@
 {
   "inputs": "Investering",
-  "cost": "Begininvestering",
+  "cost": "Begininvestering (positief bedrag)",
   "flows": "Netto kasstromen",
   "hint": "Voer één bedrag per periode in, vanaf het einde van periode 1. Gebruik 0 voor een periode zonder betaling.",
   "costError": "Voer een positieve investering in met maximaal 12 cijfers vóór en 2 na de komma, zonder duizendtalscheiding.",

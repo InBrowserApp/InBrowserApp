@@ -2,7 +2,7 @@
 
 Inserisci l’investimento iniziale come importo positivo. Il calcolatore lo considera un’uscita al tempo zero. Incolla i flussi di cassa netti successivi in ordine, un importo per riga, nella stessa valuta. Usa il segno meno per una spesa aggiuntiva e inserisci `0` per un periodo senza pagamenti. Eliminare uno zero anticipa i pagamenti successivi e modifica il rendimento.
 
-Ogni riga rappresenta la fine di un periodo di uguale durata. Pagamenti annuali danno un TIR annuale; pagamenti mensili un TIR mensile. Per annualizzare un tasso mensile usa `(1 + r)^12 − 1`, dove r è il tasso mensile in forma decimale. Per date irregolari usa la funzione XIRR di un foglio di calcolo.
+Ogni riga rappresenta la fine di un periodo di uguale durata. Pagamenti annuali danno un TIR annuale; pagamenti mensili un TIR mensile. Per annualizzare un tasso mensile usa `(1 + r)^12 − 1`, dove r è il tasso mensile in forma decimale. Per date irregolari usa la funzione TIR.X di un foglio di calcolo.
 
 ## Formula ed esempio del TIR
 
@@ -10,7 +10,7 @@ Il TIR è il tasso di sconto che rende nullo il valore attuale netto. Per un inv
 
 `−1000 + 300 / 1.1 + 400 / 1.1² + 528 / 1.1³ = 0`
 
-Gli incassi ammontano a 1.228, con un guadagno non attualizzato di 228. In Excel inserisci `-1000`, `300`, `400` e `528` nelle celle da A1 a A4 e usa `=IRR(A1:A4)`. Il risultato può essere negativo. Investire 1.000 e ricevere solo 900 un anno dopo dà −10%.
+Gli incassi ammontano a 1.228, con un guadagno non attualizzato di 228. In Excel inserisci `-1000`, `300`, `400` e `528` nelle celle da A1 a A4 e usa `=TIR.COST(A1:A4)`. Il risultato può essere negativo. Investire 1.000 e ricevere solo 900 un anno dopo dà −10%.
 
 ## Quando il TIR è unico?
 

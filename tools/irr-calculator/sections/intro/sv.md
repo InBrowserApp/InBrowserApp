@@ -10,7 +10,7 @@ IRR är den diskonteringsränta som ger nettonuvärdet noll. För en investering
 
 `−1000 + 300 / 1.1 + 400 / 1.1² + 528 / 1.1³ = 0`
 
-Inbetalningarna uppgår till 1 228 och ger en odiskonterad vinst på 228. Skriv i Excel `-1000`, `300`, `400` och `528` i cellerna A1 till A4 och använd `=IRR(A1:A4)`. Resultatet kan vara negativt. En investering på 1 000 och en återbetalning på endast 900 ett år senare ger −10%.
+Inbetalningarna uppgår till 1 228 och ger en odiskonterad vinst på 228. Skriv i Excel `-1000`, `300`, `400` och `528` i cellerna A1 till A4 och använd `=IR(A1:A4)`. Resultatet kan vara negativt. En investering på 1 000 och en återbetalning på endast 900 ett år senare ger −10%.
 
 ## När är internräntan entydig?
 

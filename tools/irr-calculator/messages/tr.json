@@ -1,6 +1,6 @@
 {
   "inputs": "Yatırım",
-  "cost": "Başlangıç yatırımı",
+  "cost": "Başlangıç yatırımı (pozitif tutar)",
   "flows": "Net nakit akışları",
   "hint": "1. dönemin sonundan başlayarak dönem başına bir tutar girin. Ödeme olmayan dönem için 0 kullanın.",
   "costError": "Binlik ayırıcı olmadan en fazla 12 tam sayı basamağı ve 2 ondalık basamak içeren pozitif bir yatırım girin.",

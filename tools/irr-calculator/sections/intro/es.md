@@ -2,7 +2,7 @@
 
 Introduce la inversión inicial como importe positivo. La calculadora la trata como una salida en el momento cero. Pega los flujos de caja netos posteriores en orden, un importe por línea y en la misma moneda. Usa un signo negativo para un desembolso adicional e introduce `0` para un período sin pago. Eliminar un cero adelanta los pagos posteriores y cambia la rentabilidad.
 
-Cada línea representa el final de un período de igual duración. Los pagos anuales dan una TIR anual y los mensuales una TIR mensual. Para anualizar una tasa mensual usa `(1 + r)^12 − 1`, donde r es la tasa mensual en forma decimal. Para fechas irregulares, usa la función XIRR de una hoja de cálculo.
+Cada línea representa el final de un período de igual duración. Los pagos anuales dan una TIR anual y los mensuales una TIR mensual. Para anualizar una tasa mensual usa `(1 + r)^12 − 1`, donde r es la tasa mensual en forma decimal. Para fechas irregulares, usa la función TIR.NO.PER de una hoja de cálculo.
 
 ## Fórmula y ejemplo de TIR
 
@@ -10,7 +10,7 @@ La TIR es la tasa de descuento que hace que el valor actual neto sea cero. Para 
 
 `−1000 + 300 / 1.1 + 400 / 1.1² + 528 / 1.1³ = 0`
 
-Los cobros suman 1.228, con una ganancia sin descontar de 228. En Excel, coloca `-1000`, `300`, `400` y `528` en las celdas A1 a A4 y usa `=IRR(A1:A4)`. El resultado puede ser negativo. Invertir 1.000 y recibir solo 900 un año después da −10%.
+Los cobros suman 1.228, con una ganancia sin descontar de 228. En Excel, coloca `-1000`, `300`, `400` y `528` en las celdas A1 a A4 y usa `=TIR(A1:A4)`. El resultado puede ser negativo. Invertir 1.000 y recibir solo 900 un año después da −10%.
 
 ## ¿Cuándo existe una única TIR?
 

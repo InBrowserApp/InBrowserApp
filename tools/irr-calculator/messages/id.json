@@ -1,6 +1,6 @@
 {
   "inputs": "Investasi",
-  "cost": "Investasi awal",
+  "cost": "Investasi awal (nilai positif)",
   "flows": "Arus kas bersih",
   "hint": "Masukkan satu jumlah per periode, mulai dari akhir periode 1. Gunakan 0 untuk periode tanpa pembayaran.",
   "costError": "Masukkan investasi positif dengan maksimal 12 digit bilangan bulat dan 2 tempat desimal, tanpa pemisah ribuan.",

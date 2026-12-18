@@ -1,6 +1,6 @@
 {
   "inputs": "Investering",
-  "cost": "Startinvestering",
+  "cost": "Startinvestering (positivt beløp)",
   "flows": "Netto kontantstrømmer",
   "hint": "Skriv inn ett beløp per periode, fra slutten av periode 1. Bruk 0 for en periode uten betaling.",
   "costError": "Skriv inn en positiv investering med opptil 12 heltallssifre og 2 desimaler, uten tusenskilletegn.",

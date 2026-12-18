@@ -41,6 +41,7 @@ test("rejects additional sign changes, missing payments and invalid amounts", ()
     "1,000",
     "1".repeat(33),
     "1000000000000",
+    "0000000000001",
   ])
     expect(run(cost, "100").errors.cost).toBe(true)
   for (const flows of ["0\n".repeat(361), "1".repeat(12001)])

@@ -2,7 +2,7 @@
 
 Skriv inn startinvesteringen som et positivt beløp. Kalkulatoren behandler den som en utbetaling ved tidspunkt null. Lim inn påfølgende netto kontantstrømmer i rekkefølge, ett beløp per linje, i samme valuta. Bruk minustegn for en ekstra utbetaling og `0` for en periode uten betaling. Hvis du sletter en null, flyttes senere betalinger tidligere og avkastningen endres.
 
-Hver linje representerer slutten på en like lang periode. Årlige betalinger gir årlig IRR; månedlige betalinger gir månedlig IRR. For å omregne en månedlig rente til årsrente bruker du `(1 + r)^12 − 1`, der r er månedsrenten som desimaltall. For uregelmessige datoer bruker du XIRR-funksjonen i et regneark.
+Hver linje representerer slutten på en like lang periode. Årlige betalinger gir årlig IRR; månedlige betalinger gir månedlig IRR. For å omregne en månedlig rente til årsrente bruker du `(1 + r)^12 − 1`, der r er månedsrenten som desimaltall. For uregelmessige datoer bruker du XIR-funksjonen i et regneark.
 
 ## IRR-formel og eksempel
 
@@ -10,7 +10,7 @@ IRR er diskonteringsrenten som gir netto nåverdi lik null. For en investering p
 
 `−1000 + 300 / 1.1 + 400 / 1.1² + 528 / 1.1³ = 0`
 
-Innbetalingene utgjør totalt 1 228, med en udiskontert gevinst på 228. I Excel setter du `-1000`, `300`, `400` og `528` i cellene A1 til A4 og bruker `=IRR(A1:A4)`. Resultatet kan være negativt. En investering på 1 000 og bare 900 tilbake etter ett år gir −10%.
+Innbetalingene utgjør totalt 1 228, med en udiskontert gevinst på 228. I Excel setter du `-1000`, `300`, `400` og `528` i cellene A1 til A4 og bruker `=IR(A1:A4)`. Resultatet kan være negativt. En investering på 1 000 og bare 900 tilbake etter ett år gir −10%.
 
 ## Når er internrenten entydig?
 

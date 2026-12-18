@@ -1,6 +1,6 @@
 {
   "inputs": "Inwestycja",
-  "cost": "Inwestycja początkowa",
+  "cost": "Inwestycja początkowa (kwota dodatnia)",
   "flows": "Przepływy pieniężne netto",
   "hint": "Wpisz jedną kwotę na okres, począwszy od końca okresu 1. Użyj 0 dla okresu bez płatności.",
   "costError": "Wpisz dodatnią kwotę inwestycji z maksymalnie 12 cyframi przed i 2 po przecinku, bez separatorów tysięcy.",

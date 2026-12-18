@@ -1,6 +1,6 @@
 {
   "inputs": "Investition",
-  "cost": "Anfangsinvestition",
+  "cost": "Anfangsinvestition (positiver Betrag)",
   "flows": "Nettozahlungen",
   "hint": "Gib einen Betrag pro Periode ein, beginnend am Ende von Periode 1. Verwende 0 für eine Periode ohne Zahlung.",
   "costError": "Gib eine positive Investition mit höchstens 12 Vorkomma- und 2 Nachkommastellen ohne Tausendertrennzeichen ein.",

@@ -22,7 +22,6 @@ export default function IrrCalculator({
   const empty = Object.values(input).every((v) => !v.trim())
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
-  const number = new Intl.NumberFormat(lang)
   const copy = result
     ? (["irr", "periods", "net"] as const)
         .map((k) => m[k] + "\t" + result[k])
@@ -90,7 +89,10 @@ export default function IrrCalculator({
           >
             {typeof errors.flows === "string"
               ? m[errors.flows]
-              : m.lineError.replace("{line}", number.format(errors.flows))}
+              : m.lineError.replace(
+                  "{line}",
+                  errors.flows.toLocaleString(lang)
+                )}
           </p>
         )}
         <p id={id + "hint"} className="text-sm text-muted-foreground">

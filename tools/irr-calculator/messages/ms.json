@@ -1,6 +1,6 @@
 {
   "inputs": "Pelaburan",
-  "cost": "Pelaburan awal",
+  "cost": "Pelaburan awal (nilai positif)",
   "flows": "Aliran tunai bersih",
   "hint": "Masukkan satu amaun bagi setiap tempoh, bermula pada akhir tempoh 1. Gunakan 0 untuk tempoh tanpa bayaran.",
   "costError": "Masukkan pelaburan positif dengan sehingga 12 digit bulat dan 2 tempat perpuluhan, tanpa pemisah ribu.",
