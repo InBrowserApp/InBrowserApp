@@ -1,0 +1,17 @@
+{
+  "solve": "Berekenen",
+  "force": "Resulterende kracht",
+  "mass": "Massa",
+  "acceleration": "Versnelling",
+  "si": "Waarden in SI-eenheden",
+  "unit": "Eenheid voor {field}",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "empty": "Vul beide bekende waarden in.",
+  "invalid": "Voer decimalen zonder duizendtalscheiding in (maximaal 20 tekens). De massa moet positief zijn.",
+  "zero": "Bij nul kracht en nul versnelling is elke positieve massa mogelijk.",
+  "inconsistent": "Bij positieve massa moeten kracht en versnelling hetzelfde teken hebben of beide nul zijn.",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

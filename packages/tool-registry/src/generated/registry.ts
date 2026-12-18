@@ -42261,6 +42261,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["sports-tactics"],
   },
   {
+    slug: "force-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "force calculator",
+      "net force",
+      "F = ma",
+      "Newton's second law",
+      "mass",
+      "acceleration",
+      "newtons",
+      "pound-force",
+      "classical mechanics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القوة",
+        description:
+          "احسب القوة المحصلة أو الكتلة أو التسارع باستخدام قانون نيوتن الثاني (F = ma). امزج الوحدات المترية والأمريكية، وتحقق من إشارات الاتجاه وانسخ الحساب.",
+      },
+      de: {
+        name: "Kraftrechner",
+        description:
+          "Berechne resultierende Kraft, Masse oder Beschleunigung mit Newtons zweitem Gesetz (F = ma). Kombiniere metrische und US-Einheiten, prüfe Vorzeichen und kopiere die Rechnung.",
+      },
+      en: {
+        name: "Force Calculator",
+        description:
+          "Calculate net force, mass or acceleration with Newton’s second law (F = ma). Mix metric and US units, check direction signs and copy the calculation.",
+      },
+      es: {
+        name: "Calculadora de fuerza",
+        description:
+          "Calcula la fuerza neta, la masa o la aceleración con la segunda ley de Newton (F = ma). Combina unidades métricas y estadounidenses, comprueba los signos y copia el cálculo.",
+      },
+      fr: {
+        name: "Calculateur de force",
+        description:
+          "Calculez la force résultante, la masse ou l’accélération avec la deuxième loi de Newton (F = ma). Combinez les unités métriques et américaines, vérifiez les signes et copiez le calcul.",
+      },
+      he: {
+        name: "מחשבון כוח",
+        description:
+          "חשבו כוח שקול, מסה או תאוצה באמצעות החוק השני של ניוטון (F = ma). שלבו יחידות מטריות ואמריקאיות, בדקו סימני כיוון והעתיקו את החישוב.",
+      },
+      hi: {
+        name: "बल कैलकुलेटर",
+        description:
+          "न्यूटन के दूसरे नियम (F = ma) से कुल बल, द्रव्यमान या त्वरण की गणना करें। मीट्रिक और अमेरिकी इकाइयाँ मिलाएँ, दिशा के चिह्न जाँचें और गणना कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Gaya",
+        description:
+          "Hitung gaya resultan, massa, atau percepatan dengan hukum kedua Newton (F = ma). Gabungkan satuan metrik dan AS, periksa tanda arah, dan salin perhitungan.",
+      },
+      it: {
+        name: "Calcolatore di forza",
+        description:
+          "Calcola forza risultante, massa o accelerazione con la seconda legge di Newton (F = ma). Combina unità metriche e statunitensi, controlla i segni e copia il calcolo.",
+      },
+      ja: {
+        name: "力の計算機",
+        description:
+          "ニュートンの運動の第2法則（F = ma）で合力、質量、加速度を計算します。メートル法と米国単位を組み合わせ、方向の符号を確認して計算結果をコピーできます。",
+      },
+      ko: {
+        name: "힘 계산기",
+        description:
+          "뉴턴의 운동 제2법칙(F = ma)으로 알짜힘, 질량 또는 가속도를 계산합니다. 미터법과 미국 단위를 혼용하고 방향의 부호를 확인하며 계산 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Daya",
+        description:
+          "Kira daya paduan, jisim atau pecutan dengan hukum kedua Newton (F = ma). Gabungkan unit metrik dan AS, semak tanda arah dan salin pengiraan.",
+      },
+      nl: {
+        name: "Krachtcalculator",
+        description:
+          "Bereken resulterende kracht, massa of versnelling met de tweede wet van Newton (F = ma). Combineer metrische en Amerikaanse eenheden, controleer richtingstekens en kopieer de berekening.",
+      },
+      no: {
+        name: "Kraftkalkulator",
+        description:
+          "Beregn resultantkraft, masse eller akselerasjon med Newtons andre lov (F = ma). Kombiner metriske og amerikanske enheter, kontroller fortegn og kopier beregningen.",
+      },
+      pl: {
+        name: "Kalkulator siły",
+        description:
+          "Oblicz siłę wypadkową, masę lub przyspieszenie z drugiej zasady dynamiki Newtona (F = ma). Łącz jednostki metryczne i amerykańskie, sprawdzaj znaki kierunku i kopiuj obliczenia.",
+      },
+      pt: {
+        name: "Calculadora de força",
+        description:
+          "Calcule a força resultante, a massa ou a aceleração com a segunda lei de Newton (F = ma). Combine unidades métricas e americanas, confira os sinais e copie o cálculo.",
+      },
+      ru: {
+        name: "Калькулятор силы",
+        description:
+          "Рассчитайте равнодействующую силу, массу или ускорение по второму закону Ньютона (F = ma). Сочетайте метрические и американские единицы, проверяйте знаки направления и копируйте расчёт.",
+      },
+      sv: {
+        name: "Kraftkalkylator",
+        description:
+          "Beräkna resulterande kraft, massa eller acceleration med Newtons andra lag (F = ma). Blanda metriska och amerikanska enheter, kontrollera riktningens tecken och kopiera beräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรง",
+        description:
+          "คำนวณแรงลัพธ์ มวล หรือความเร่งด้วยกฎข้อที่สองของนิวตัน (F = ma) ใช้หน่วยเมตริกและหน่วยสหรัฐร่วมกัน ตรวจสอบเครื่องหมายทิศทาง และคัดลอกผลการคำนวณ",
+      },
+      tr: {
+        name: "Kuvvet Hesaplama",
+        description:
+          "Newton’un ikinci yasasıyla (F = ma) net kuvveti, kütleyi veya ivmeyi hesaplayın. Metrik ve ABD birimlerini birlikte kullanın, yön işaretlerini kontrol edin ve hesaplamayı kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính lực",
+        description:
+          "Tính hợp lực, khối lượng hoặc gia tốc bằng định luật II Newton (F = ma). Kết hợp đơn vị mét và Mỹ, kiểm tra dấu chỉ hướng và sao chép phép tính.",
+      },
+      "zh-CN": {
+        name: "力计算器",
+        description:
+          "使用牛顿第二定律（F = ma）计算合力、质量或加速度。支持公制和美制单位，检查方向符号并复制计算结果。",
+      },
+      "zh-TW": {
+        name: "力計算機",
+        description:
+          "使用牛頓第二運動定律（F = ma）計算合力、質量或加速度。支援公制和美制單位，檢查方向符號並複製計算結果。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "kinetic-energy-calculator",
+      "speed-distance-time-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "fourier-waveform-synthesizer",
     category: "audio",
     secondaryCategories: ["math"],
@@ -175373,6 +175512,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["sports-tactics"],
+  },
+  "force-calculator": {
+    slug: "force-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "force calculator",
+      "net force",
+      "F = ma",
+      "Newton's second law",
+      "mass",
+      "acceleration",
+      "newtons",
+      "pound-force",
+      "classical mechanics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القوة",
+        description:
+          "احسب القوة المحصلة أو الكتلة أو التسارع باستخدام قانون نيوتن الثاني (F = ma). امزج الوحدات المترية والأمريكية، وتحقق من إشارات الاتجاه وانسخ الحساب.",
+      },
+      de: {
+        name: "Kraftrechner",
+        description:
+          "Berechne resultierende Kraft, Masse oder Beschleunigung mit Newtons zweitem Gesetz (F = ma). Kombiniere metrische und US-Einheiten, prüfe Vorzeichen und kopiere die Rechnung.",
+      },
+      en: {
+        name: "Force Calculator",
+        description:
+          "Calculate net force, mass or acceleration with Newton’s second law (F = ma). Mix metric and US units, check direction signs and copy the calculation.",
+      },
+      es: {
+        name: "Calculadora de fuerza",
+        description:
+          "Calcula la fuerza neta, la masa o la aceleración con la segunda ley de Newton (F = ma). Combina unidades métricas y estadounidenses, comprueba los signos y copia el cálculo.",
+      },
+      fr: {
+        name: "Calculateur de force",
+        description:
+          "Calculez la force résultante, la masse ou l’accélération avec la deuxième loi de Newton (F = ma). Combinez les unités métriques et américaines, vérifiez les signes et copiez le calcul.",
+      },
+      he: {
+        name: "מחשבון כוח",
+        description:
+          "חשבו כוח שקול, מסה או תאוצה באמצעות החוק השני של ניוטון (F = ma). שלבו יחידות מטריות ואמריקאיות, בדקו סימני כיוון והעתיקו את החישוב.",
+      },
+      hi: {
+        name: "बल कैलकुलेटर",
+        description:
+          "न्यूटन के दूसरे नियम (F = ma) से कुल बल, द्रव्यमान या त्वरण की गणना करें। मीट्रिक और अमेरिकी इकाइयाँ मिलाएँ, दिशा के चिह्न जाँचें और गणना कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Gaya",
+        description:
+          "Hitung gaya resultan, massa, atau percepatan dengan hukum kedua Newton (F = ma). Gabungkan satuan metrik dan AS, periksa tanda arah, dan salin perhitungan.",
+      },
+      it: {
+        name: "Calcolatore di forza",
+        description:
+          "Calcola forza risultante, massa o accelerazione con la seconda legge di Newton (F = ma). Combina unità metriche e statunitensi, controlla i segni e copia il calcolo.",
+      },
+      ja: {
+        name: "力の計算機",
+        description:
+          "ニュートンの運動の第2法則（F = ma）で合力、質量、加速度を計算します。メートル法と米国単位を組み合わせ、方向の符号を確認して計算結果をコピーできます。",
+      },
+      ko: {
+        name: "힘 계산기",
+        description:
+          "뉴턴의 운동 제2법칙(F = ma)으로 알짜힘, 질량 또는 가속도를 계산합니다. 미터법과 미국 단위를 혼용하고 방향의 부호를 확인하며 계산 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Daya",
+        description:
+          "Kira daya paduan, jisim atau pecutan dengan hukum kedua Newton (F = ma). Gabungkan unit metrik dan AS, semak tanda arah dan salin pengiraan.",
+      },
+      nl: {
+        name: "Krachtcalculator",
+        description:
+          "Bereken resulterende kracht, massa of versnelling met de tweede wet van Newton (F = ma). Combineer metrische en Amerikaanse eenheden, controleer richtingstekens en kopieer de berekening.",
+      },
+      no: {
+        name: "Kraftkalkulator",
+        description:
+          "Beregn resultantkraft, masse eller akselerasjon med Newtons andre lov (F = ma). Kombiner metriske og amerikanske enheter, kontroller fortegn og kopier beregningen.",
+      },
+      pl: {
+        name: "Kalkulator siły",
+        description:
+          "Oblicz siłę wypadkową, masę lub przyspieszenie z drugiej zasady dynamiki Newtona (F = ma). Łącz jednostki metryczne i amerykańskie, sprawdzaj znaki kierunku i kopiuj obliczenia.",
+      },
+      pt: {
+        name: "Calculadora de força",
+        description:
+          "Calcule a força resultante, a massa ou a aceleração com a segunda lei de Newton (F = ma). Combine unidades métricas e americanas, confira os sinais e copie o cálculo.",
+      },
+      ru: {
+        name: "Калькулятор силы",
+        description:
+          "Рассчитайте равнодействующую силу, массу или ускорение по второму закону Ньютона (F = ma). Сочетайте метрические и американские единицы, проверяйте знаки направления и копируйте расчёт.",
+      },
+      sv: {
+        name: "Kraftkalkylator",
+        description:
+          "Beräkna resulterande kraft, massa eller acceleration med Newtons andra lag (F = ma). Blanda metriska och amerikanska enheter, kontrollera riktningens tecken och kopiera beräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรง",
+        description:
+          "คำนวณแรงลัพธ์ มวล หรือความเร่งด้วยกฎข้อที่สองของนิวตัน (F = ma) ใช้หน่วยเมตริกและหน่วยสหรัฐร่วมกัน ตรวจสอบเครื่องหมายทิศทาง และคัดลอกผลการคำนวณ",
+      },
+      tr: {
+        name: "Kuvvet Hesaplama",
+        description:
+          "Newton’un ikinci yasasıyla (F = ma) net kuvveti, kütleyi veya ivmeyi hesaplayın. Metrik ve ABD birimlerini birlikte kullanın, yön işaretlerini kontrol edin ve hesaplamayı kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính lực",
+        description:
+          "Tính hợp lực, khối lượng hoặc gia tốc bằng định luật II Newton (F = ma). Kết hợp đơn vị mét và Mỹ, kiểm tra dấu chỉ hướng và sao chép phép tính.",
+      },
+      "zh-CN": {
+        name: "力计算器",
+        description:
+          "使用牛顿第二定律（F = ma）计算合力、质量或加速度。支持公制和美制单位，检查方向符号并复制计算结果。",
+      },
+      "zh-TW": {
+        name: "力計算機",
+        description:
+          "使用牛頓第二運動定律（F = ma）計算合力、質量或加速度。支援公制和美制單位，檢查方向符號並複製計算結果。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "kinetic-energy-calculator",
+      "speed-distance-time-calculator",
+      "unit-converter",
+    ],
   },
   "fourier-waveform-synthesizer": {
     slug: "fourier-waveform-synthesizer",

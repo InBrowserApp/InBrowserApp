@@ -1,0 +1,17 @@
+{
+  "solve": "Calculer",
+  "force": "Force résultante",
+  "mass": "Masse",
+  "acceleration": "Accélération",
+  "si": "Valeurs en unités SI",
+  "unit": "Unité de {field}",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "empty": "Saisissez les deux valeurs connues.",
+  "invalid": "Saisissez des décimaux sans séparateur de milliers (20 caractères maximum). La masse doit être positive.",
+  "zero": "Avec une force et une accélération nulles, toute masse positive est possible.",
+  "inconsistent": "Pour une masse positive, la force et l’accélération doivent avoir le même signe ou être toutes deux nulles.",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

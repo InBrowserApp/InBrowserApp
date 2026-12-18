@@ -1,0 +1,17 @@
+{
+  "solve": "Calcular",
+  "force": "Fuerza neta",
+  "mass": "Masa",
+  "acceleration": "Aceleración",
+  "si": "Valores en unidades SI",
+  "unit": "Unidad de {field}",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "empty": "Introduce los dos valores conocidos.",
+  "invalid": "Introduce decimales sin separadores de miles (hasta 20 caracteres). La masa debe ser positiva.",
+  "zero": "Con fuerza y aceleración cero, cualquier masa positiva es posible.",
+  "inconsistent": "Para una masa positiva, la fuerza y la aceleración deben tener el mismo signo o ser ambas cero.",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

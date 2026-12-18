@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "football-tactics-board",
   },
   {
+    category: "science",
+    name: "מחשבון כוח",
+    slug: "force-calculator",
+  },
+  {
     category: "audio",
     name: "מסנתז צורות גל בשיטת פורייה",
     slug: "fourier-waveform-synthesizer",

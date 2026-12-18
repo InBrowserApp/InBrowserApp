@@ -325,6 +325,7 @@
     "@tool/font-subset-generator": "workspace:*",
     "@tool/font-to-woff2": "workspace:*",
     "@tool/football-tactics-board": "workspace:*",
+    "@tool/force-calculator": "workspace:*",
     "@tool/fourier-waveform-synthesizer": "workspace:*",
     "@tool/fraction-calculator": "workspace:*",
     "@tool/fuel-cost-calculator": "workspace:*",

@@ -1,0 +1,17 @@
+{
+  "solve": "Oblicz",
+  "force": "Siła wypadkowa",
+  "mass": "Masa",
+  "acceleration": "Przyspieszenie",
+  "si": "Wartości w jednostkach SI",
+  "unit": "Jednostka dla {field}",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "empty": "Wprowadź obie znane wartości.",
+  "invalid": "Wprowadź liczby dziesiętne bez separatorów tysięcy (do 20 znaków). Masa musi być dodatnia.",
+  "zero": "Przy zerowej sile i zerowym przyspieszeniu możliwa jest dowolna dodatnia masa.",
+  "inconsistent": "Dla dodatniej masy siła i przyspieszenie muszą mieć ten sam znak lub oba być zerem.",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

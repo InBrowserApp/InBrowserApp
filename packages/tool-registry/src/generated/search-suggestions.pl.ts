@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "football-tactics-board",
   },
   {
+    category: "science",
+    name: "Kalkulator siły",
+    slug: "force-calculator",
+  },
+  {
     category: "audio",
     name: "Synteza przebiegów metodą Fouriera",
     slug: "fourier-waveform-synthesizer",

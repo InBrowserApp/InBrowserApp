@@ -1,0 +1,17 @@
+{
+  "solve": "Tính",
+  "force": "Hợp lực",
+  "mass": "Khối lượng",
+  "acceleration": "Gia tốc",
+  "si": "Giá trị theo đơn vị SI",
+  "unit": "Đơn vị của {field}",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "empty": "Nhập cả hai giá trị đã biết.",
+  "invalid": "Nhập số thập phân không có dấu phân cách hàng nghìn (tối đa 20 ký tự). Khối lượng phải dương.",
+  "zero": "Khi lực và gia tốc đều bằng không, mọi khối lượng dương đều có thể xảy ra.",
+  "inconsistent": "Với khối lượng dương, lực và gia tốc phải cùng dấu hoặc cùng bằng không.",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
