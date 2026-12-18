@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "相片拼貼製作工具",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "照片縮圖目錄產生器",
     slug: "photo-contact-sheet-generator",
   },

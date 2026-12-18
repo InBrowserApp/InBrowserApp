@@ -94762,6 +94762,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ssh-key-generator"],
   },
   {
+    slug: "photo-collage-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "photo collage",
+      "picture grid",
+      "photo montage",
+      "story",
+      "photo layout",
+      "crop",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "صانع كولاج الصور",
+        description:
+          "اجمع من صورتين إلى 6 صور في كولاج، واضبط القص والمسافات ونزّل PNG في متصفحك.",
+      },
+      de: {
+        name: "Fotocollage erstellen",
+        description:
+          "Ordne 2 bis 6 Fotos in einer quadratischen, Hochformat-, Story- oder Querformat-Collage an. Verschiebe und zoome Fotos, ändere die Abstände und lade ein PNG herunter.",
+      },
+      en: {
+        name: "Photo Collage Maker",
+        description:
+          "Fit 2 to 6 photos into a square, portrait, story or landscape collage. Drag and zoom each photo, adjust spacing and download a PNG in your browser.",
+      },
+      es: {
+        name: "Creador de collages de fotos",
+        description:
+          "Combina de 2 a 6 fotos en un collage cuadrado, vertical, para historias u horizontal. Arrastra y amplía cada foto, ajusta el espacio y descarga un PNG en el navegador.",
+      },
+      fr: {
+        name: "Créateur de collage photo",
+        description:
+          "Assemblez 2 à 6 photos dans un collage carré, portrait, story ou paysage. Déplacez et agrandissez chaque photo, réglez les espacements et téléchargez un PNG dans votre navigateur.",
+      },
+      he: {
+        name: "יוצר קולאז׳ תמונות",
+        description:
+          "שלבו 2 עד 6 תמונות בקולאז׳, כוונו חיתוך ומרווחים והורידו PNG בדפדפן.",
+      },
+      hi: {
+        name: "फोटो कोलाज मेकर",
+        description:
+          "2 से 6 फ़ोटो का कोलाज बनाएँ, क्रॉप और दूरी समायोजित करें और ब्राउज़र में PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kolase Foto",
+        description:
+          "Susun 2 hingga 6 foto dalam kolase, atur potongan dan jarak, lalu unduh PNG di browser.",
+      },
+      it: {
+        name: "Creatore di collage di foto",
+        description:
+          "Combina da 2 a 6 foto in un collage quadrato, verticale, storia o orizzontale. Trascina e ingrandisci le foto, regola la spaziatura e scarica un PNG nel browser.",
+      },
+      ja: {
+        name: "写真コラージュ作成",
+        description:
+          "2〜6枚の写真を配置し、位置や間隔を調整してブラウザでPNGを保存できます。",
+      },
+      ko: {
+        name: "사진 콜라주 만들기",
+        description:
+          "사진 2~6장을 배치하고 위치와 간격을 조절해 브라우저에서 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Pembuat Kolaj Foto",
+        description:
+          "Susun 2 hingga 6 foto dalam kolaj, laraskan pangkasan dan jarak, lalu muat turun PNG dalam pelayar.",
+      },
+      nl: {
+        name: "Fotocollage maken",
+        description:
+          "Combineer 2 tot 6 foto’s in een vierkante, staande, story- of liggende collage. Versleep en zoom foto’s, pas de tussenruimte aan en download een PNG.",
+      },
+      no: {
+        name: "Lag fotokollasj",
+        description:
+          "Sett sammen 2 til 6 bilder i en kvadratisk, stående, story- eller liggende kollasj. Dra og zoom bildene, juster avstanden og last ned en PNG.",
+      },
+      pl: {
+        name: "Kreator kolaży ze zdjęć",
+        description:
+          "Połącz od 2 do 6 zdjęć w kolaż kwadratowy, pionowy, poziomy lub do relacji. Przesuwaj i powiększaj zdjęcia, zmieniaj odstępy i pobierz PNG.",
+      },
+      pt: {
+        name: "Criador de colagem de fotos",
+        description:
+          "Combine de 2 a 6 fotos em uma colagem quadrada, vertical, para story ou horizontal. Arraste e amplie cada foto, ajuste o espaçamento e baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Создание фотоколлажа",
+        description:
+          "Объедините от 2 до 6 фотографий в квадратный, вертикальный, горизонтальный коллаж или историю. Перемещайте и масштабируйте фото, меняйте отступы и скачивайте PNG.",
+      },
+      sv: {
+        name: "Skapa fotokollage",
+        description:
+          "Samla 2 till 6 foton i ett kvadratiskt, stående, story- eller liggande kollage. Dra och zooma foton, justera mellanrum och ladda ner en PNG.",
+      },
+      th: {
+        name: "เครื่องทำภาพคอลลาจ",
+        description:
+          "รวมภาพ 2 ถึง 6 ภาพ ปรับตำแหน่งและระยะห่างแล้วดาวน์โหลด PNG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Fotoğraf Kolajı Oluşturucu",
+        description:
+          "2 ila 6 fotoğrafı kare, dikey, hikâye veya yatay bir kolajda birleştirin. Fotoğrafları sürükleyip yakınlaştırın, aralıkları ayarlayın ve tarayıcınızda PNG indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh ghép",
+        description:
+          "Ghép 2 đến 6 ảnh, điều chỉnh vị trí và khoảng cách rồi tải PNG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片拼贴制作工具",
+        description:
+          "用 2 到 6 张照片在线拼图，选择方形、竖版或横版画布。逐张拖动、缩放取景，调整间距，下载 PNG 拼贴图。",
+      },
+      "zh-TW": {
+        name: "相片拼貼製作工具",
+        description:
+          "將 2 到 6 張相片拼成正方形、直式、限時動態或橫式圖片。逐張拖曳、縮放取景，調整間距後下載 PNG 拼貼圖。",
+      },
+    },
+    relatedGroups: ["image-composition"],
+    relatedTools: [
+      "image-combiner",
+      "image-cropper",
+      "photo-contact-sheet-generator",
+    ],
+  },
+  {
     slug: "photo-contact-sheet-generator",
     category: "image",
     secondaryCategories: ["pdf"],
@@ -231060,6 +231197,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["public-key-inspection"],
     relatedTools: ["ssh-key-generator"],
+  },
+  "photo-collage-maker": {
+    slug: "photo-collage-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "photo collage",
+      "picture grid",
+      "photo montage",
+      "story",
+      "photo layout",
+      "crop",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "صانع كولاج الصور",
+        description:
+          "اجمع من صورتين إلى 6 صور في كولاج، واضبط القص والمسافات ونزّل PNG في متصفحك.",
+      },
+      de: {
+        name: "Fotocollage erstellen",
+        description:
+          "Ordne 2 bis 6 Fotos in einer quadratischen, Hochformat-, Story- oder Querformat-Collage an. Verschiebe und zoome Fotos, ändere die Abstände und lade ein PNG herunter.",
+      },
+      en: {
+        name: "Photo Collage Maker",
+        description:
+          "Fit 2 to 6 photos into a square, portrait, story or landscape collage. Drag and zoom each photo, adjust spacing and download a PNG in your browser.",
+      },
+      es: {
+        name: "Creador de collages de fotos",
+        description:
+          "Combina de 2 a 6 fotos en un collage cuadrado, vertical, para historias u horizontal. Arrastra y amplía cada foto, ajusta el espacio y descarga un PNG en el navegador.",
+      },
+      fr: {
+        name: "Créateur de collage photo",
+        description:
+          "Assemblez 2 à 6 photos dans un collage carré, portrait, story ou paysage. Déplacez et agrandissez chaque photo, réglez les espacements et téléchargez un PNG dans votre navigateur.",
+      },
+      he: {
+        name: "יוצר קולאז׳ תמונות",
+        description:
+          "שלבו 2 עד 6 תמונות בקולאז׳, כוונו חיתוך ומרווחים והורידו PNG בדפדפן.",
+      },
+      hi: {
+        name: "फोटो कोलाज मेकर",
+        description:
+          "2 से 6 फ़ोटो का कोलाज बनाएँ, क्रॉप और दूरी समायोजित करें और ब्राउज़र में PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kolase Foto",
+        description:
+          "Susun 2 hingga 6 foto dalam kolase, atur potongan dan jarak, lalu unduh PNG di browser.",
+      },
+      it: {
+        name: "Creatore di collage di foto",
+        description:
+          "Combina da 2 a 6 foto in un collage quadrato, verticale, storia o orizzontale. Trascina e ingrandisci le foto, regola la spaziatura e scarica un PNG nel browser.",
+      },
+      ja: {
+        name: "写真コラージュ作成",
+        description:
+          "2〜6枚の写真を配置し、位置や間隔を調整してブラウザでPNGを保存できます。",
+      },
+      ko: {
+        name: "사진 콜라주 만들기",
+        description:
+          "사진 2~6장을 배치하고 위치와 간격을 조절해 브라우저에서 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Pembuat Kolaj Foto",
+        description:
+          "Susun 2 hingga 6 foto dalam kolaj, laraskan pangkasan dan jarak, lalu muat turun PNG dalam pelayar.",
+      },
+      nl: {
+        name: "Fotocollage maken",
+        description:
+          "Combineer 2 tot 6 foto’s in een vierkante, staande, story- of liggende collage. Versleep en zoom foto’s, pas de tussenruimte aan en download een PNG.",
+      },
+      no: {
+        name: "Lag fotokollasj",
+        description:
+          "Sett sammen 2 til 6 bilder i en kvadratisk, stående, story- eller liggende kollasj. Dra og zoom bildene, juster avstanden og last ned en PNG.",
+      },
+      pl: {
+        name: "Kreator kolaży ze zdjęć",
+        description:
+          "Połącz od 2 do 6 zdjęć w kolaż kwadratowy, pionowy, poziomy lub do relacji. Przesuwaj i powiększaj zdjęcia, zmieniaj odstępy i pobierz PNG.",
+      },
+      pt: {
+        name: "Criador de colagem de fotos",
+        description:
+          "Combine de 2 a 6 fotos em uma colagem quadrada, vertical, para story ou horizontal. Arraste e amplie cada foto, ajuste o espaçamento e baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Создание фотоколлажа",
+        description:
+          "Объедините от 2 до 6 фотографий в квадратный, вертикальный, горизонтальный коллаж или историю. Перемещайте и масштабируйте фото, меняйте отступы и скачивайте PNG.",
+      },
+      sv: {
+        name: "Skapa fotokollage",
+        description:
+          "Samla 2 till 6 foton i ett kvadratiskt, stående, story- eller liggande kollage. Dra och zooma foton, justera mellanrum och ladda ner en PNG.",
+      },
+      th: {
+        name: "เครื่องทำภาพคอลลาจ",
+        description:
+          "รวมภาพ 2 ถึง 6 ภาพ ปรับตำแหน่งและระยะห่างแล้วดาวน์โหลด PNG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Fotoğraf Kolajı Oluşturucu",
+        description:
+          "2 ila 6 fotoğrafı kare, dikey, hikâye veya yatay bir kolajda birleştirin. Fotoğrafları sürükleyip yakınlaştırın, aralıkları ayarlayın ve tarayıcınızda PNG indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh ghép",
+        description:
+          "Ghép 2 đến 6 ảnh, điều chỉnh vị trí và khoảng cách rồi tải PNG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片拼贴制作工具",
+        description:
+          "用 2 到 6 张照片在线拼图，选择方形、竖版或横版画布。逐张拖动、缩放取景，调整间距，下载 PNG 拼贴图。",
+      },
+      "zh-TW": {
+        name: "相片拼貼製作工具",
+        description:
+          "將 2 到 6 張相片拼成正方形、直式、限時動態或橫式圖片。逐張拖曳、縮放取景，調整間距後下載 PNG 拼貼圖。",
+      },
+    },
+    relatedGroups: ["image-composition"],
+    relatedTools: [
+      "image-combiner",
+      "image-cropper",
+      "photo-contact-sheet-generator",
+    ],
   },
   "photo-contact-sheet-generator": {
     slug: "photo-contact-sheet-generator",

@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Pembuat Kolase Foto",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "Pembuat Lembar Indeks Foto",
     slug: "photo-contact-sheet-generator",
   },

@@ -65690,6 +65690,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "photo-collage-maker",
+    language: "ar",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "de",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "en",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "es",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "fr",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "he",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "hi",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "id",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "it",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "ja",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "ko",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "ms",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "nl",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "no",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "pl",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "pt",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "ru",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "sv",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "th",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "tr",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "vi",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "photo-collage-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "photo-contact-sheet-generator",
     language: "ar",
   },

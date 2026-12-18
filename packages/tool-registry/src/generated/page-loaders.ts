@@ -879,6 +879,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "permutation-combination-calculator": () =>
     import("@tool/permutation-combination-calculator/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
+  "photo-collage-maker": () => import("@tool/photo-collage-maker/page"),
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),

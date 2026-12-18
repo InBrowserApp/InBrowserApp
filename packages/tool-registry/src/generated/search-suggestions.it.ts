@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Creatore di collage di foto",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "Generatore di provini a contatto",
     slug: "photo-contact-sheet-generator",
   },

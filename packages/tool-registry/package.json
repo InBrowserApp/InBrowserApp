@@ -721,6 +721,7 @@
     "@tool/periodic-table": "workspace:*",
     "@tool/permutation-combination-calculator": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
+    "@tool/photo-collage-maker": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",

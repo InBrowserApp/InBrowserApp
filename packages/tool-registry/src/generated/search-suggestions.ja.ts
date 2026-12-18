@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "写真コラージュ作成",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "コンタクトシート作成ツール",
     slug: "photo-contact-sheet-generator",
   },

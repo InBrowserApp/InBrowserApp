@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Kreator kolaży ze zdjęć",
+    slug: "photo-collage-maker",
+  },
+  {
+    category: "image",
     name: "Tworzenie stykówki ze zdjęć",
     slug: "photo-contact-sheet-generator",
   },
