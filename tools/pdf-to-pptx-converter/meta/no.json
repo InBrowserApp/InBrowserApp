@@ -1,0 +1,4 @@
+{
+  "name": "PDF til PowerPoint",
+  "description": "Konverter PDF til PPTX i nettleseren. Hver side blir et bilde på sitt eget lysbilde. Forhåndsvis presentasjonen og last den ned uten å laste opp PDF-filen."
+}

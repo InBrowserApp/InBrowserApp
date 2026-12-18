@@ -76,7 +76,8 @@ export default defineConfig({
         path: require.resolve("path-browserify"),
         // MSG ANSI decoding uses iconv-lite through these browser packages.
         buffer: require.resolve("buffer/index.js"),
-        string_decoder: require.resolve("string_decoder/lib/string_decoder.js"),
+        // readable-stream also imports "string_decoder/" with a trailing slash.
+        string_decoder: dirname(require.resolve("string_decoder/package.json")),
         "node:perf_hooks": fileURLToPath(
           new URL("./src/shims/perf-hooks.ts", import.meta.url)
         ),

@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Konverter PDF ke PowerPoint",
+    slug: "pdf-to-pptx-converter",
+  },
+  {
+    category: "pdf",
     name: "Penampil PDF",
     slug: "pdf-viewer",
   },

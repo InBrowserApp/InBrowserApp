@@ -426,6 +426,7 @@ catalog:
   "@types/svg-to-pdfkit": 0.1.5
   proj4: ^2.23.0
   pdfjs-dist: ^6.5.438
+  pptxgenjs: ^4.0.1
   prettier: ^3.10.1
   prettier-plugin-svelte: ^4.1.1
   punycode: ^2.3.1

@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Penukar PDF kepada PowerPoint",
+    slug: "pdf-to-pptx-converter",
+  },
+  {
+    category: "pdf",
     name: "Pemapar PDF",
     slug: "pdf-viewer",
   },

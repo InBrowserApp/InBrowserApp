@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "محول PDF إلى PowerPoint",
+    slug: "pdf-to-pptx-converter",
+  },
+  {
+    category: "pdf",
     name: "عارض PDF",
     slug: "pdf-viewer",
   },

@@ -90991,6 +90991,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-to-pptx-converter",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "presentation",
+    tags: [
+      "PDF to PowerPoint",
+      "PDF to PPTX",
+      "PDF to PPT",
+      "PDF slides",
+      "presentation",
+      "image slides",
+      "convert PDF to PowerPoint",
+    ],
+    locales: {
+      ar: {
+        name: "محول PDF إلى PowerPoint",
+        description:
+          "حوّل PDF إلى PPTX في متصفحك. احتفظ بكل صفحة صورةً في شريحة مستقلة، وعاين العرض ونزّله دون رفع ملف PDF.",
+      },
+      de: {
+        name: "PDF in PowerPoint umwandeln",
+        description:
+          "Wandle PDF im Browser in PPTX um. Jede Seite wird als Bild auf einer eigenen Folie gespeichert. Sieh die Präsentation an und lade sie herunter, ohne das PDF hochzuladen.",
+      },
+      en: {
+        name: "PDF to PowerPoint Converter",
+        description:
+          "Convert a PDF to PPTX in your browser. Keep each page as an image on its own slide, preview the presentation and download it without uploading your PDF.",
+      },
+      es: {
+        name: "Convertidor de PDF a PowerPoint",
+        description:
+          "Convierte un PDF a PPTX en tu navegador. Cada página queda como una imagen en su propia diapositiva. Previsualiza y descarga la presentación sin subir el PDF.",
+      },
+      fr: {
+        name: "Convertisseur PDF en PowerPoint",
+        description:
+          "Convertissez un PDF en PPTX dans votre navigateur. Chaque page devient une image sur sa propre diapositive. Prévisualisez et téléchargez la présentation sans envoyer le PDF.",
+      },
+      he: {
+        name: "ממיר PDF ל־PowerPoint",
+        description:
+          "המירו PDF ל־PPTX בדפדפן. כל עמוד נשמר כתמונה בשקופית נפרדת; הציגו תצוגה מקדימה והורידו בלי להעלות את ה־PDF.",
+      },
+      hi: {
+        name: "PDF से PowerPoint कनवर्टर",
+        description:
+          "ब्राउज़र में PDF को PPTX में बदलें। हर पेज को अलग स्लाइड पर चित्र रखें, प्रस्तुति देखें और PDF अपलोड किए बिना डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PDF ke PowerPoint",
+        description:
+          "Konversi PDF ke PPTX di browser. Setiap halaman menjadi gambar pada slide sendiri; pratinjau presentasi dan unduh tanpa mengunggah PDF.",
+      },
+      it: {
+        name: "Convertitore da PDF a PowerPoint",
+        description:
+          "Converti un PDF in PPTX nel browser. Ogni pagina diventa un’immagine su una diapositiva. Visualizza e scarica la presentazione senza caricare il PDF.",
+      },
+      ja: {
+        name: "PDFをPowerPointに変換",
+        description:
+          "ブラウザでPDFをPPTXに変換します。各ページを個別のスライド上の画像にし、PDFをアップロードせずにプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "PDF를 PowerPoint로 변환",
+        description:
+          "브라우저에서 PDF를 PPTX로 변환합니다. 각 페이지를 별도 슬라이드의 이미지로 보존하고 PDF 업로드 없이 미리 보고 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar PDF kepada PowerPoint",
+        description:
+          "Tukar PDF kepada PPTX dalam pelayar. Setiap halaman menjadi imej pada slaid sendiri; pratonton pembentangan dan muat turun tanpa memuat naik PDF.",
+      },
+      nl: {
+        name: "PDF naar PowerPoint",
+        description:
+          "Converteer een PDF naar PPTX in je browser. Elke pagina wordt een afbeelding op een eigen dia. Bekijk de presentatie en download die zonder je PDF te uploaden.",
+      },
+      no: {
+        name: "PDF til PowerPoint",
+        description:
+          "Konverter PDF til PPTX i nettleseren. Hver side blir et bilde på sitt eget lysbilde. Forhåndsvis presentasjonen og last den ned uten å laste opp PDF-filen.",
+      },
+      pl: {
+        name: "PDF na PowerPoint",
+        description:
+          "Konwertuj PDF na PPTX w przeglądarce. Każda strona staje się obrazem na osobnym slajdzie. Obejrzyj prezentację i pobierz ją bez przesyłania PDF.",
+      },
+      pt: {
+        name: "Conversor de PDF para PowerPoint",
+        description:
+          "Converta um PDF em PPTX no navegador. Cada página vira uma imagem em seu próprio slide. Visualize e baixe a apresentação sem enviar o PDF.",
+      },
+      ru: {
+        name: "PDF в PowerPoint",
+        description:
+          "Преобразуйте PDF в PPTX в браузере. Каждая страница станет изображением на отдельном слайде. Просмотрите презентацию и скачайте её без загрузки PDF на сервер.",
+      },
+      sv: {
+        name: "PDF till PowerPoint",
+        description:
+          "Konvertera PDF till PPTX i webbläsaren. Varje sida blir en bild på en egen presentationsbild. Förhandsvisa presentationen och ladda ner den utan att ladda upp PDF-filen.",
+      },
+      th: {
+        name: "แปลง PDF เป็น PowerPoint",
+        description:
+          "แปลง PDF เป็น PPTX ในเบราว์เซอร์ เก็บแต่ละหน้าเป็นภาพบนสไลด์แยก ดูตัวอย่างและดาวน์โหลดโดยไม่ต้องอัปโหลด PDF",
+      },
+      tr: {
+        name: "PDF’den PowerPoint’e Dönüştürücü",
+        description:
+          "PDF dosyasını tarayıcınızda PPTX biçimine dönüştürün. Her sayfa kendi slaydında bir resim olur. PDF’yi yüklemeden sunumu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Chuyển PDF sang PowerPoint",
+        description:
+          "Chuyển PDF sang PPTX trong trình duyệt. Mỗi trang là một ảnh trên một trang chiếu riêng; xem trước và tải xuống mà không tải PDF lên.",
+      },
+      "zh-CN": {
+        name: "PDF 转 PowerPoint",
+        description:
+          "在浏览器中将 PDF 转为 PPTX。每页作为单独幻灯片上的图片，预览演示文稿并下载，无需上传 PDF。",
+      },
+      "zh-TW": {
+        name: "PDF 轉 PowerPoint",
+        description:
+          "在瀏覽器中將 PDF 轉為 PPTX。每頁作為獨立投影片上的圖片，預覽簡報並下載，無須上傳 PDF。",
+      },
+    },
+  },
+  {
     slug: "pdf-viewer",
     category: "pdf",
     icon: "file-text",

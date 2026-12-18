@@ -64678,6 +64678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-to-pptx-converter",
+    language: "ar",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "de",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "en",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "es",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "fr",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "he",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "hi",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "id",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "it",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "ja",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "ko",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "ms",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "nl",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "no",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "pl",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "pt",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "ru",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "sv",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "th",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "tr",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "vi",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-to-pptx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-viewer",
     language: "ar",
   },
