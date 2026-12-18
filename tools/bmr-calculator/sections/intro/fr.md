@@ -4,6 +4,8 @@ Le métabolisme de base décrit l’énergie nécessaire aux fonctions essentiel
 
 Choisissez le coefficient de sexe, saisissez votre âge en années entières, puis votre taille et votre poids. Vous pouvez passer des centimètres aux mètres ou aux pieds et pouces, et des kilogrammes aux livres. Choisissez le niveau d’activité correspondant à une semaine type, travail et trajets compris. En cas de doute, comparez les lignes voisines. Les facteurs tiennent déjà compte de l’activité : ajouter à nouveau les calories des entraînements les compterait deux fois.
 
+Un travail de bureau accompagné de courtes marches peut correspondre à une activité légère. Aller régulièrement au travail à vélo à vive allure peut correspondre à une activité modérée. Un travail physique avec des entraînements intenses fréquents peut correspondre à très actif.
+
 ## Comment l’estimation est calculée
 
 L’[étude de Mifflin–St Jeor](https://doi.org/10.1093/ajcn/51.2.241) portait sur 498 adultes de 19 à 78 ans. Ses équations simplifiées utilisent le poids en kilogrammes, la taille en centimètres et l’âge en années. Calculez `10 × poids + 6,25 × taille − 5 × âge`, puis ajoutez 5 pour les hommes ou soustrayez 161 pour les femmes.

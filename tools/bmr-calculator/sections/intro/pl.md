@@ -4,6 +4,8 @@ Podstawowa przemiana materii (BMR) opisuje energię potrzebną do podtrzymania p
 
 Wybierz współczynnik płci i wpisz wiek w pełnych latach, wzrost oraz masę ciała. Możesz przełączać centymetry, metry lub stopy i cale oraz kilogramy i funty. Wybierz poziom aktywności z typowego tygodnia, uwzględniając pracę i dojazdy. W razie wątpliwości porównaj sąsiednie wiersze. Współczynniki uwzględniają już aktywność, więc dodanie kalorii z treningu oznaczałoby podwójne liczenie.
 
+Praca biurowa z krótkimi spacerami może odpowiadać lekkiej aktywności. Regularna szybka jazda rowerem do pracy może odpowiadać umiarkowanej aktywności. Praca fizyczna i częste ciężkie treningi mogą pasować do bardzo aktywnego trybu.
+
 ## Jak obliczany jest szacunek
 
 [Badanie Mifflina–St Jeora](https://doi.org/10.1093/ajcn/51.2.241) objęło 498 dorosłych w wieku od 19 do 78 lat. Uproszczone równania wykorzystują masę w kilogramach, wzrost w centymetrach i wiek w latach. Oblicz `10 × masa ciała + 6,25 × wzrost − 5 × wiek`, a następnie dodaj 5 dla mężczyzn lub odejmij 161 dla kobiet.

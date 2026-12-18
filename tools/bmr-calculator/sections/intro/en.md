@@ -4,6 +4,8 @@ Basal metabolic rate (BMR) describes energy used to sustain essential functions 
 
 Select the sex used in the equation, enter your age in whole years, then enter height and weight. You can switch between centimeters, meters or feet and inches, and between kilograms and pounds. Find the row that best reflects a typical week, including work and commuting. Compare adjacent rows if you are unsure. The factors already account for activity, so adding workout calories again would count them twice.
 
+A desk job with short walks may fit light activity. Regular brisk cycling to work may fit moderate activity. A physical job with frequent hard workouts may put you in the very active group.
+
 ## How the estimate is calculated
 
 The [Mifflin–St Jeor study](https://doi.org/10.1093/ajcn/51.2.241) included 498 adults aged 19 to 78. Its simplified equations use weight in kilograms, height in centimeters and age in years. Calculate `10 × weight + 6.25 × height − 5 × age`, then add 5 for men or subtract 161 for women.

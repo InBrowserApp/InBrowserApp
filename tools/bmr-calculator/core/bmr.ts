@@ -23,21 +23,23 @@ export function calculate(
   const age = readMeasurement(years, lang)
   const ageError =
     age !== null && (!age.isInteger() || age.lt(19) || age.gt(78))
-  function result() {
-    if (!age || ageError || !data.metric || !sex) return
-    const { kg, cm } = data.metric
-    // Simplified Mifflin–St Jeor equations for resting energy (PMID 2305711).
-    const resting = kg
-      .times(10)
-      .plus(cm.times("6.25"))
-      .minus(age.times(5))
-      .plus(sex === "male" ? 5 : -161)
-    const daily = (factor: number) =>
-      resting.times(factor).toDecimalPlaces(0).toNumber().toLocaleString(lang)
-    return {
+  if (!age || ageError || !data.metric || !sex)
+    return { data, ageError, result: undefined }
+  const { kg, cm } = data.metric
+  // Simplified Mifflin–St Jeor equations for resting energy (PMID 2305711).
+  const resting = kg
+    .times(10)
+    .plus(cm.times("6.25"))
+    .minus(age.times(5))
+    .plus(sex === "male" ? 5 : -161)
+  const daily = (factor: number) =>
+    resting.times(factor).toDecimalPlaces(0).toNumber().toLocaleString(lang)
+  return {
+    data,
+    ageError,
+    result: {
       resting: daily(1),
       totals: activities.map(([, factor]) => daily(factor)),
-    }
+    },
   }
-  return { data, ageError, result: result() }
 }

@@ -4,6 +4,8 @@ Basalstoffskiftet (BMR) beskriver energien til livsviktige funksjoner under stre
 
 Velg kjønnskoeffisient og skriv inn alder i hele år, høyde og vekt. Du kan bytte mellom centimeter, meter eller fot og tommer, og mellom kilogram og pund. Velg aktivitetsnivået for en vanlig uke, inkludert arbeid og reisevei. Sammenlign tilstøtende rader hvis du er usikker. Faktorene inkluderer allerede aktivitet, så ekstra treningskalorier ville telles dobbelt.
 
+En kontorjobb med korte gåturer kan passe med lett aktivitet. Regelmessig rask sykling til jobb kan passe med moderat aktivitet. Fysisk arbeid med hyppige harde treningsøkter kan passe med svært aktiv.
+
 ## Slik beregnes anslaget
 
 [Mifflin–St Jeor-studien](https://doi.org/10.1093/ajcn/51.2.241) omfattet 498 voksne fra 19 til 78 år. De forenklede ligningene bruker vekt i kilogram, høyde i centimeter og alder i år. Beregn `10 × vekt + 6,25 × høyde − 5 × alder`, og legg til 5 for menn eller trekk fra 161 for kvinner.

@@ -4,6 +4,8 @@ Il metabolismo basale descrive l’energia usata per sostenere le funzioni essen
 
 Scegli il coefficiente del sesso, inserisci l’età in anni interi, poi altezza e peso. Puoi passare tra centimetri, metri o piedi e pollici, e tra chilogrammi e libbre. Scegli il livello di attività che rispecchia una settimana tipica, inclusi lavoro e spostamenti. Se sei incerto, confronta le righe adiacenti. I fattori includono già l’attività: aggiungere di nuovo le calorie dell’allenamento le conterebbe due volte.
 
+Un lavoro d’ufficio con brevi passeggiate può corrispondere ad attività leggera. Andare regolarmente al lavoro in bici a passo sostenuto può corrispondere ad attività moderata. Un lavoro fisico con allenamenti impegnativi frequenti può corrispondere a molto attivo.
+
 ## Come viene calcolata la stima
 
 Lo [studio di Mifflin–St Jeor](https://doi.org/10.1093/ajcn/51.2.241) comprendeva 498 adulti dai 19 ai 78 anni. Le equazioni semplificate usano peso in chilogrammi, altezza in centimetri ed età in anni. Calcola `10 × peso + 6,25 × altezza − 5 × età`, poi aggiungi 5 per gli uomini o sottrai 161 per le donne.

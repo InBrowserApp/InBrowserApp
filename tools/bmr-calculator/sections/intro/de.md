@@ -4,6 +4,8 @@ Der Grundumsatz (BMR) beschreibt die Energie für lebenswichtige Funktionen unte
 
 Wähle den Geschlechtskoeffizienten und gib Alter in ganzen Jahren, Körpergröße und Gewicht ein. Du kannst zwischen Zentimetern, Metern oder Fuß und Zoll sowie Kilogramm und Pfund wechseln. Wähle die Aktivitätsstufe einer typischen Woche einschließlich Arbeit und Arbeitsweg. Vergleiche bei Unsicherheit benachbarte Zeilen. Die Faktoren berücksichtigen Aktivität bereits; zusätzlich gezählte Trainingskalorien würden doppelt zählen.
 
+Ein Bürojob mit kurzen Spaziergängen kann zu leichter Aktivität passen. Regelmäßiges zügiges Radfahren zur Arbeit kann mittlerer Aktivität entsprechen. Körperliche Arbeit mit häufigem intensivem Training kann zu sehr aktiv passen.
+
 ## So wird die Schätzung berechnet
 
 Die [Mifflin–St-Jeor-Studie](https://doi.org/10.1093/ajcn/51.2.241) umfasste 498 Erwachsene im Alter von 19 bis 78 Jahren. Ihre vereinfachten Gleichungen verwenden Gewicht in Kilogramm, Körpergröße in Zentimetern und Alter in Jahren. Berechne `10 × Gewicht + 6,25 × Körpergröße − 5 × Alter` und addiere 5 für Männer oder subtrahiere 161 für Frauen.

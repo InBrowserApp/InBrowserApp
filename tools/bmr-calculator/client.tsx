@@ -73,6 +73,7 @@ export default function BmrCalculator({
             >
               <input
                 type="radio"
+                ref={key === "female" ? first : undefined}
                 className="size-4 shrink-0 accent-primary"
                 name={id}
                 value={key}
@@ -86,7 +87,6 @@ export default function BmrCalculator({
         <label className="grid gap-2 text-sm font-medium">
           {m.age}
           <Input
-            ref={first}
             className="h-11 font-mono md:text-base"
             autoComplete="off"
             inputMode="numeric"
@@ -121,40 +121,43 @@ export default function BmrCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite" className="grid min-w-0 gap-4">
-          <div className="rounded-lg bg-muted p-4 text-center">
-            {result || ageError || Object.keys(data.errors).length ? (
-              <p className="text-3xl font-semibold tabular-nums">
-                <bdi>{result?.resting ?? "—"}</bdi>{" "}
-                <span className="text-base">{m.unit}</span>
-              </p>
-            ) : (
-              <p className="text-sm text-muted-foreground">{m.empty}</p>
-            )}
-          </div>
-          <h3 className="font-medium">
-            {m.total}{" "}
-            <span className="text-sm text-muted-foreground">({m.unit})</span>
-          </h3>
-          <dl className="divide-y text-sm">
-            {rows.map((row) => (
-              <div
-                key={row.name}
-                className="flex items-center justify-between gap-3 py-2.5"
-              >
-                <dt>
-                  {row.name}{" "}
-                  <bdi dir="ltr" className="inline-block text-muted-foreground">
-                    {row.multiplier}
-                  </bdi>
-                </dt>
-                <dd className="shrink-0 font-mono text-base font-semibold">
-                  <bdi>{row.value ?? "—"}</bdi>
-                </dd>
-              </div>
-            ))}
-          </dl>
+        <div
+          aria-live="polite"
+          aria-atomic="true"
+          className="rounded-lg bg-muted p-4 text-center"
+        >
+          <span className="sr-only">{m.result} </span>
+          {result || ageError || Object.keys(data.errors).length ? (
+            <p className="text-3xl font-semibold tabular-nums">
+              <bdi>{result?.resting ?? "—"}</bdi>{" "}
+              <span className="text-base">{m.unit}</span>
+            </p>
+          ) : (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )}
         </div>
+        <h3 className="font-medium">
+          {m.total}{" "}
+          <span className="text-sm text-muted-foreground">({m.unit})</span>
+        </h3>
+        <dl className="divide-y text-sm">
+          {rows.map((row) => (
+            <div
+              key={row.name}
+              className="flex items-center justify-between gap-3 py-2.5"
+            >
+              <dt>
+                {row.name}{" "}
+                <bdi dir="ltr" className="inline-block text-muted-foreground">
+                  {row.multiplier}
+                </bdi>
+              </dt>
+              <dd className="shrink-0 font-mono text-base font-semibold">
+                <bdi>{row.value ?? "—"}</bdi>
+              </dd>
+            </div>
+          ))}
+        </dl>
         <p className="text-sm text-muted-foreground">{m.note}</p>
       </section>
     </div>

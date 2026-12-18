@@ -82,6 +82,7 @@ test("loads a worked example, updates the sex coefficient and clears estimates o
   screen.getByText(m.ageError)
   expect(screen.queryByText("2,430")).toBeNull()
   click(m.clear)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.female))
   screen.getByText(m.empty)
   expect(
     screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")

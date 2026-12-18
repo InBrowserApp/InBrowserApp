@@ -4,6 +4,8 @@ La tasa metabólica basal (TMB) describe la energía usada para mantener funcion
 
 Elige el coeficiente de sexo, introduce la edad en años enteros y después la estatura y el peso. Puedes cambiar entre centímetros, metros o pies y pulgadas, y entre kilogramos y libras. Elige el nivel de actividad que refleje una semana típica, incluidos trabajo y desplazamientos. Si tienes dudas, compara filas adyacentes. Los factores ya incluyen la actividad, por lo que sumar de nuevo las calorías del ejercicio las contaría dos veces.
 
+Un trabajo de oficina con caminatas cortas puede corresponder a actividad ligera. Ir al trabajo en bicicleta a paso rápido con regularidad puede corresponder a actividad moderada. Un trabajo físico con entrenamientos exigentes frecuentes puede corresponder a muy activo.
+
 ## Cómo se calcula la estimación
 
 El [estudio de Mifflin–St Jeor](https://doi.org/10.1093/ajcn/51.2.241) incluyó 498 adultos de 19 a 78 años. Sus ecuaciones simplificadas usan peso en kilogramos, estatura en centímetros y edad en años. Calcula `10 × peso + 6,25 × estatura − 5 × edad`, y suma 5 para hombres o resta 161 para mujeres.

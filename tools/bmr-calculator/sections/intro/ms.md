@@ -4,6 +4,8 @@ Kadar metabolisme basal (BMR) menerangkan tenaga yang digunakan untuk mengekalka
 
 Pilih pekali jantina, masukkan umur dalam tahun penuh, kemudian tinggi dan berat. Anda boleh bertukar antara sentimeter, meter atau kaki dan inci, serta antara kilogram dan paun. Pilih tahap aktiviti yang mencerminkan minggu biasa, termasuk kerja dan perjalanan. Bandingkan baris bersebelahan jika tidak pasti. Faktor tersebut sudah mengambil kira aktiviti, jadi menambah kalori senaman sekali lagi akan mengiranya dua kali.
 
+Kerja pejabat dengan berjalan kaki sebentar mungkin sesuai dengan aktiviti ringan. Berbasikal pantas ke tempat kerja secara tetap mungkin sesuai dengan aktiviti sederhana. Kerja fizikal dengan senaman berat yang kerap mungkin sesuai dengan tahap sangat aktif.
+
 ## Cara anggaran dikira
 
 [Kajian Mifflin–St Jeor](https://doi.org/10.1093/ajcn/51.2.241) melibatkan 498 orang dewasa berumur 19 hingga 78 tahun. Persamaan ringkasnya menggunakan berat dalam kilogram, tinggi dalam sentimeter dan umur dalam tahun. Kira `10 × berat + 6.25 × tinggi − 5 × umur`, kemudian tambah 5 untuk lelaki atau tolak 161 untuk wanita.

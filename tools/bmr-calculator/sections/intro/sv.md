@@ -4,6 +4,8 @@ Basalmetabolismen (BMR) beskriver energin för livsviktiga funktioner under stri
 
 Välj könskoefficient och ange ålder i hela år, längd och vikt. Du kan växla mellan centimeter, meter eller fot och tum samt mellan kilogram och pund. Välj aktivitetsnivån för en vanlig vecka, inklusive arbete och pendling. Jämför intilliggande rader om du är osäker. Faktorerna inkluderar redan aktivitet, så extra träningskalorier skulle räknas dubbelt.
 
+Ett kontorsjobb med korta promenader kan passa lätt aktivitet. Regelbunden rask cykling till jobbet kan passa måttlig aktivitet. Ett fysiskt arbete med täta hårda träningspass kan passa mycket aktiv.
+
 ## Så beräknas uppskattningen
 
 [Mifflin–St Jeor-studien](https://doi.org/10.1093/ajcn/51.2.241) omfattade 498 vuxna mellan 19 och 78 år. De förenklade ekvationerna använder vikt i kilogram, längd i centimeter och ålder i år. Beräkna `10 × vikt + 6,25 × längd − 5 × ålder` och lägg till 5 för män eller dra av 161 för kvinnor.

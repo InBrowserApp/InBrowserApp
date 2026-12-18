@@ -4,6 +4,8 @@ Bazal metabolizma hızı, katı dinlenme ve açlık koşullarında temel işlevl
 
 Cinsiyet katsayısını seçin, yaşınızı tam yıl olarak, ardından boy ve kilonuzu girin. Santimetre, metre veya fit ve inç arasında; kilogram ve libre arasında geçiş yapabilirsiniz. İş ve ulaşım dahil tipik bir haftayı yansıtan aktivite düzeyini seçin. Emin değilseniz komşu satırları karşılaştırın. Katsayılar aktiviteyi zaten içerir; egzersiz kalorilerini yeniden eklemek onları iki kez sayar.
 
+Kısa yürüyüşler içeren bir masa başı iş hafif aktiviteye uyabilir. İşe düzenli olarak tempolu bisiklet sürmek orta düzey aktiviteye uyabilir. Fiziksel bir iş ve sık yapılan zorlu antrenmanlar çok aktif düzeyine uyabilir.
+
 ## Tahmin nasıl hesaplanır?
 
 [Mifflin–St Jeor çalışması](https://doi.org/10.1093/ajcn/51.2.241) 19–78 yaş arasında 498 yetişkini içeriyordu. Basitleştirilmiş denklemler kilogram cinsinden kilo, santimetre cinsinden boy ve yıl cinsinden yaş kullanır. `10 × kilo + 6,25 × boy − 5 × yaş` hesaplayın; erkekler için 5 ekleyin, kadınlar için 161 çıkarın.

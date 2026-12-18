@@ -4,6 +4,8 @@ Tốc độ chuyển hóa cơ bản (BMR) mô tả năng lượng dùng để du
 
 Chọn hệ số giới tính, nhập tuổi nguyên, chiều cao và cân nặng. Bạn có thể đổi giữa centimet, mét hoặc feet và inch, cũng như giữa kilôgam và pound. Chọn mức hoạt động phản ánh một tuần điển hình, gồm cả công việc và đi lại. Nếu chưa chắc, hãy so sánh các hàng liền kề. Hệ số đã tính hoạt động nên cộng thêm calo tập luyện sẽ tính hai lần.
 
+Công việc bàn giấy kèm đi bộ ngắn có thể thuộc mức hoạt động nhẹ. Thường xuyên đạp xe nhanh đi làm có thể thuộc mức hoạt động vừa. Công việc thể lực cùng các buổi tập nặng thường xuyên có thể thuộc mức hoạt động nhiều.
+
 ## Cách tính ước lượng
 
 [Nghiên cứu Mifflin–St Jeor](https://doi.org/10.1093/ajcn/51.2.241) gồm 498 người lớn từ 19 đến 78 tuổi. Phương trình rút gọn dùng cân nặng theo kilôgam, chiều cao theo centimet và tuổi theo năm. Tính `10 × cân nặng + 6,25 × chiều cao − 5 × tuổi`, sau đó cộng 5 cho nam hoặc trừ 161 cho nữ.
