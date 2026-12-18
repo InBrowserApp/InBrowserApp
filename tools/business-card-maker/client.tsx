@@ -10,6 +10,7 @@ export type Messages = typeof english
 const fields = ["name", "role", "company", "phone", "email", "web"] as const
 type Field = (typeof fields)[number]
 const empty = { name: "", role: "", company: "", phone: "", email: "", web: "" }
+const visible = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u
 const colors = {
   blue: "#183f70",
   green: "#08675e",
@@ -32,11 +33,15 @@ export default function BusinessCardMaker({
   const [accent, setAccent] = useState(colors.blue)
   const [paper, setPaper] = useState<Paper>("a4")
   const [ready, setReady] = useState(false)
-  const [errors, setErrors] = useState<string[]>([])
-  const sheet = useRef<HTMLDivElement>(null)
+  const [overflow, setOverflow] = useState<string[]>([])
+  const firstCard = useRef<HTMLDivElement>(null)
   const id = useId()
   const { width, height } = sizes[paper]
-  const example = !fields.some((field) => details[field].trim())
+  const example = !fields.some((field) => visible.test(details[field]))
+  const hasName = visible.test(details.name)
+  // Keep large pastes editable without laying them out in every print copy.
+  const oversized = fields.filter((field) => details[field].length > 512)
+  const errors = [...oversized, ...overflow]
   const values = example
     ? {
         name: m.sampleName,
@@ -50,11 +55,9 @@ export default function BusinessCardMaker({
   useEffect(() => setReady(true), [])
   // Measure at print size, independent of the responsive preview.
   useLayoutEffect(() => {
-    if (!sheet.current) return
-    const lines = sheet.current.querySelectorAll<HTMLElement>(
-      ":scope > :first-child [data-line]"
-    )
-    setErrors(
+    if (!firstCard.current) return
+    const lines = firstCard.current.querySelectorAll<HTMLElement>("[data-line]")
+    setOverflow(
       Array.from(lines)
         .filter(
           (line) =>
@@ -64,12 +67,13 @@ export default function BusinessCardMaker({
         .map((line) => line.dataset.line!)
     )
   }, [ready, details, paper, layout])
-  const valid = ready && !!details.name.trim() && !errors.length
+  const valid = ready && hasName && !errors.length
 
   function line(field: Field) {
+    if (oversized.includes(field)) return null
     const text = values[field].trim()
     return (
-      text && (
+      visible.test(text) && (
         <div key={field} data-line={field}>
           <bdi dir={field === "phone" ? "ltr" : "auto"}>{text}</bdi>
         </div>
@@ -109,6 +113,13 @@ export default function BusinessCardMaker({
                 <Input
                   className="h-11 w-full text-base font-normal md:text-base"
                   dir={field === "phone" ? "ltr" : "auto"}
+                  inputMode={
+                    field === "phone"
+                      ? "tel"
+                      : field === "email"
+                        ? "email"
+                        : undefined
+                  }
                   autoComplete="off"
                   value={details[field]}
                   onChange={(e) =>
@@ -183,13 +194,13 @@ export default function BusinessCardMaker({
             type="button"
             variant="outline"
             className="h-11"
-            disabled={details === empty}
+            disabled={!fields.some((field) => details[field])}
             onClick={() => setDetails(empty)}
           >
             {m.clear}
           </Button>
         </div>
-        {!details.name.trim() && (
+        {!hasName && (
           <p className="text-sm text-muted-foreground">{m.missing}</p>
         )}
       </section>
@@ -202,12 +213,13 @@ export default function BusinessCardMaker({
             aria-hidden="true"
           >
             <div
-              ref={sheet}
               className="biz-grid"
               style={{ width: 2 * width + "mm", height: 5 * height + "mm" }}
             >
               {Array.from({ length: 10 }, (_, i) => (
-                <div key={i}>{card}</div>
+                <div key={i} ref={i === 0 ? firstCard : undefined}>
+                  {card}
+                </div>
               ))}
               <svg
                 className="biz-marks"
