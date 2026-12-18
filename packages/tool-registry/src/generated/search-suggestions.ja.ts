@@ -4968,6 +4968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whirlpool-hash-text-or-file",
   },
   {
+    category: "audio",
+    name: "ホワイトノイズ生成",
+    slug: "white-noise-generator",
+  },
+  {
     category: "science",
     name: "風冷指数計算機",
     slug: "wind-chill-calculator",

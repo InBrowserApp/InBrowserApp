@@ -131875,6 +131875,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
   },
   {
+    slug: "white-noise-generator",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "white noise generator",
+      "pink noise",
+      "brown noise",
+      "red noise",
+      "background noise",
+      "sound masking",
+      "sleep timer",
+      "focus sounds",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد الضوضاء البيضاء",
+        description:
+          "شغّل الضوضاء البيضاء أو الوردية أو البنية في متصفحك. بدّل الصوت واضبط مستوى الصوت ومؤقت النوم للقراءة أو العمل أو الراحة.",
+      },
+      de: {
+        name: "Generator für weißes Rauschen",
+        description:
+          "Spiele weißes, rosa oder braunes Rauschen im Browser ab. Wähle einen Klang, die Lautstärke und einen Schlaftimer für gleichmäßige Hintergrundgeräusche beim Lesen, Arbeiten oder Ausruhen.",
+      },
+      en: {
+        name: "White Noise Generator",
+        description:
+          "Play white, pink or brown noise in your browser. Switch sounds, set the volume and choose a sleep timer for steady background noise while you read, work or rest.",
+      },
+      es: {
+        name: "Generador de ruido blanco",
+        description:
+          "Reproduce ruido blanco, rosa o marrón en el navegador. Cambia el sonido, ajusta el volumen y elige un temporizador para leer, trabajar o descansar.",
+      },
+      fr: {
+        name: "Générateur de bruit blanc",
+        description:
+          "Écoutez du bruit blanc, rose ou brun dans votre navigateur. Changez de son, réglez le volume et choisissez une minuterie pour lire, travailler ou vous reposer.",
+      },
+      he: {
+        name: "מחולל רעש לבן",
+        description:
+          "השמיעו רעש לבן, ורוד או חום בדפדפן. החליפו צלילים, כוונו את עוצמת הקול ובחרו טיימר שינה לרקע בזמן קריאה, עבודה או מנוחה.",
+      },
+      hi: {
+        name: "व्हाइट नॉइज़ जनरेटर",
+        description:
+          "ब्राउज़र में व्हाइट, पिंक या ब्राउन नॉइज़ चलाएँ। पढ़ाई, काम या आराम के लिए आवाज़ बदलें, वॉल्यूम सेट करें और स्लीप टाइमर चुनें।",
+      },
+      id: {
+        name: "Generator White Noise",
+        description:
+          "Putar white noise, pink noise, atau brown noise di browser. Ganti suara, atur volume, dan pilih pengatur waktu tidur untuk menemani membaca, bekerja, atau beristirahat.",
+      },
+      it: {
+        name: "Generatore di rumore bianco",
+        description:
+          "Riproduci rumore bianco, rosa o marrone nel browser. Cambia suono, regola il volume e scegli un timer per leggere, lavorare o riposare.",
+      },
+      ja: {
+        name: "ホワイトノイズ生成",
+        description:
+          "ブラウザでホワイト、ピンク、ブラウンノイズを再生。音量とスリープタイマーを設定できます。",
+      },
+      ko: {
+        name: "백색 소음 생성기",
+        description:
+          "브라우저에서 백색, 핑크, 브라운 노이즈를 재생하고 음량과 수면 타이머를 설정하세요.",
+      },
+      ms: {
+        name: "Penjana White Noise",
+        description:
+          "Mainkan hingar putih, hingar merah jambu atau hingar Brown dalam pelayar. Tukar bunyi, laraskan kelantangan dan pilih pemasa tidur untuk menemani bacaan, kerja atau rehat.",
+      },
+      nl: {
+        name: "Witte ruis generator",
+        description:
+          "Speel witte, roze of bruine ruis af in je browser. Kies een geluid, volume en slaaptimer voor gelijkmatig achtergrondgeluid tijdens het lezen, werken of rusten.",
+      },
+      no: {
+        name: "Hvit støy-generator",
+        description:
+          "Spill av hvit, rosa eller brun støy i nettleseren. Velg lyd, volum og innsovningstimer for jevn bakgrunnslyd mens du leser, arbeider eller hviler.",
+      },
+      pl: {
+        name: "Generator białego szumu",
+        description:
+          "Odtwarzaj biały, różowy lub brązowy szum w przeglądarce. Wybierz dźwięk, głośność i wyłącznik czasowy, by słuchać jednostajnego tła podczas czytania, pracy lub odpoczynku.",
+      },
+      pt: {
+        name: "Gerador de ruído branco",
+        description:
+          "Reproduza ruído branco, rosa ou marrom no navegador. Troque o som, ajuste o volume e escolha um temporizador para ler, trabalhar ou descansar.",
+      },
+      ru: {
+        name: "Генератор белого шума",
+        description:
+          "Включайте белый, розовый или коричневый шум в браузере. Выберите звук, громкость и таймер сна для ровного фонового шума во время чтения, работы или отдыха.",
+      },
+      sv: {
+        name: "Generator för vitt brus",
+        description:
+          "Spela vitt, rosa eller brunt brus i webbläsaren. Välj ljud, volym och insomningstimer för jämnt bakgrundsljud när du läser, arbetar eller vilar.",
+      },
+      th: {
+        name: "เครื่องสร้างเสียงไวท์นอยส์",
+        description:
+          "เล่นเสียงไวท์ พิงก์ หรือบราวน์นอยส์ในเบราว์เซอร์ ปรับระดับเสียงและตั้งเวลาปิดได้",
+      },
+      tr: {
+        name: "Beyaz Gürültü Üretici",
+        description:
+          "Tarayıcınızda beyaz, pembe veya kahverengi gürültü dinleyin. Okurken, çalışırken veya dinlenirken sesi değiştirin, ses düzeyini ayarlayın ve uyku zamanlayıcısını seçin.",
+      },
+      vi: {
+        name: "Tạo tiếng ồn trắng",
+        description:
+          "Phát tiếng ồn trắng, hồng hoặc nâu trong trình duyệt, điều chỉnh âm lượng và đặt hẹn giờ ngủ.",
+      },
+      "zh-CN": {
+        name: "白噪音生成器",
+        description:
+          "在浏览器中播放白噪音、粉红噪音或棕噪音，调整音量并设置睡眠定时器。",
+      },
+      "zh-TW": {
+        name: "白噪音產生器",
+        description:
+          "在瀏覽器播放白噪音、粉紅噪音或棕噪音，調整音量並設定睡眠計時器。",
+      },
+    },
+    relatedTools: [
+      "audio-test-signal-generator",
+      "pomodoro-timer",
+      "timer",
+      "audio-spectrum-analyzer",
+    ],
+  },
+  {
     slug: "wind-chill-calculator",
     category: "science",
     icon: "wind",
@@ -267901,6 +268039,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["whirlpool-hash"],
     relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
+  },
+  "white-noise-generator": {
+    slug: "white-noise-generator",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "white noise generator",
+      "pink noise",
+      "brown noise",
+      "red noise",
+      "background noise",
+      "sound masking",
+      "sleep timer",
+      "focus sounds",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد الضوضاء البيضاء",
+        description:
+          "شغّل الضوضاء البيضاء أو الوردية أو البنية في متصفحك. بدّل الصوت واضبط مستوى الصوت ومؤقت النوم للقراءة أو العمل أو الراحة.",
+      },
+      de: {
+        name: "Generator für weißes Rauschen",
+        description:
+          "Spiele weißes, rosa oder braunes Rauschen im Browser ab. Wähle einen Klang, die Lautstärke und einen Schlaftimer für gleichmäßige Hintergrundgeräusche beim Lesen, Arbeiten oder Ausruhen.",
+      },
+      en: {
+        name: "White Noise Generator",
+        description:
+          "Play white, pink or brown noise in your browser. Switch sounds, set the volume and choose a sleep timer for steady background noise while you read, work or rest.",
+      },
+      es: {
+        name: "Generador de ruido blanco",
+        description:
+          "Reproduce ruido blanco, rosa o marrón en el navegador. Cambia el sonido, ajusta el volumen y elige un temporizador para leer, trabajar o descansar.",
+      },
+      fr: {
+        name: "Générateur de bruit blanc",
+        description:
+          "Écoutez du bruit blanc, rose ou brun dans votre navigateur. Changez de son, réglez le volume et choisissez une minuterie pour lire, travailler ou vous reposer.",
+      },
+      he: {
+        name: "מחולל רעש לבן",
+        description:
+          "השמיעו רעש לבן, ורוד או חום בדפדפן. החליפו צלילים, כוונו את עוצמת הקול ובחרו טיימר שינה לרקע בזמן קריאה, עבודה או מנוחה.",
+      },
+      hi: {
+        name: "व्हाइट नॉइज़ जनरेटर",
+        description:
+          "ब्राउज़र में व्हाइट, पिंक या ब्राउन नॉइज़ चलाएँ। पढ़ाई, काम या आराम के लिए आवाज़ बदलें, वॉल्यूम सेट करें और स्लीप टाइमर चुनें।",
+      },
+      id: {
+        name: "Generator White Noise",
+        description:
+          "Putar white noise, pink noise, atau brown noise di browser. Ganti suara, atur volume, dan pilih pengatur waktu tidur untuk menemani membaca, bekerja, atau beristirahat.",
+      },
+      it: {
+        name: "Generatore di rumore bianco",
+        description:
+          "Riproduci rumore bianco, rosa o marrone nel browser. Cambia suono, regola il volume e scegli un timer per leggere, lavorare o riposare.",
+      },
+      ja: {
+        name: "ホワイトノイズ生成",
+        description:
+          "ブラウザでホワイト、ピンク、ブラウンノイズを再生。音量とスリープタイマーを設定できます。",
+      },
+      ko: {
+        name: "백색 소음 생성기",
+        description:
+          "브라우저에서 백색, 핑크, 브라운 노이즈를 재생하고 음량과 수면 타이머를 설정하세요.",
+      },
+      ms: {
+        name: "Penjana White Noise",
+        description:
+          "Mainkan hingar putih, hingar merah jambu atau hingar Brown dalam pelayar. Tukar bunyi, laraskan kelantangan dan pilih pemasa tidur untuk menemani bacaan, kerja atau rehat.",
+      },
+      nl: {
+        name: "Witte ruis generator",
+        description:
+          "Speel witte, roze of bruine ruis af in je browser. Kies een geluid, volume en slaaptimer voor gelijkmatig achtergrondgeluid tijdens het lezen, werken of rusten.",
+      },
+      no: {
+        name: "Hvit støy-generator",
+        description:
+          "Spill av hvit, rosa eller brun støy i nettleseren. Velg lyd, volum og innsovningstimer for jevn bakgrunnslyd mens du leser, arbeider eller hviler.",
+      },
+      pl: {
+        name: "Generator białego szumu",
+        description:
+          "Odtwarzaj biały, różowy lub brązowy szum w przeglądarce. Wybierz dźwięk, głośność i wyłącznik czasowy, by słuchać jednostajnego tła podczas czytania, pracy lub odpoczynku.",
+      },
+      pt: {
+        name: "Gerador de ruído branco",
+        description:
+          "Reproduza ruído branco, rosa ou marrom no navegador. Troque o som, ajuste o volume e escolha um temporizador para ler, trabalhar ou descansar.",
+      },
+      ru: {
+        name: "Генератор белого шума",
+        description:
+          "Включайте белый, розовый или коричневый шум в браузере. Выберите звук, громкость и таймер сна для ровного фонового шума во время чтения, работы или отдыха.",
+      },
+      sv: {
+        name: "Generator för vitt brus",
+        description:
+          "Spela vitt, rosa eller brunt brus i webbläsaren. Välj ljud, volym och insomningstimer för jämnt bakgrundsljud när du läser, arbetar eller vilar.",
+      },
+      th: {
+        name: "เครื่องสร้างเสียงไวท์นอยส์",
+        description:
+          "เล่นเสียงไวท์ พิงก์ หรือบราวน์นอยส์ในเบราว์เซอร์ ปรับระดับเสียงและตั้งเวลาปิดได้",
+      },
+      tr: {
+        name: "Beyaz Gürültü Üretici",
+        description:
+          "Tarayıcınızda beyaz, pembe veya kahverengi gürültü dinleyin. Okurken, çalışırken veya dinlenirken sesi değiştirin, ses düzeyini ayarlayın ve uyku zamanlayıcısını seçin.",
+      },
+      vi: {
+        name: "Tạo tiếng ồn trắng",
+        description:
+          "Phát tiếng ồn trắng, hồng hoặc nâu trong trình duyệt, điều chỉnh âm lượng và đặt hẹn giờ ngủ.",
+      },
+      "zh-CN": {
+        name: "白噪音生成器",
+        description:
+          "在浏览器中播放白噪音、粉红噪音或棕噪音，调整音量并设置睡眠定时器。",
+      },
+      "zh-TW": {
+        name: "白噪音產生器",
+        description:
+          "在瀏覽器播放白噪音、粉紅噪音或棕噪音，調整音量並設定睡眠計時器。",
+      },
+    },
+    relatedTools: [
+      "audio-test-signal-generator",
+      "pomodoro-timer",
+      "timer",
+      "audio-spectrum-analyzer",
+    ],
   },
   "wind-chill-calculator": {
     slug: "wind-chill-calculator",

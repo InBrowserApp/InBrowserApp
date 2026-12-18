@@ -1,0 +1,20 @@
+{
+  "sound": "Choisir un son",
+  "white": "Bruit blanc",
+  "pink": "Bruit rose",
+  "brown": "Bruit brun",
+  "whiteHint": "Souffle clair et régulier",
+  "pinkHint": "Plus doux, comme une pluie régulière",
+  "brownHint": "Grondement grave et profond",
+  "volume": "Volume",
+  "timer": "Minuterie de sommeil",
+  "off": "Sans minuterie",
+  "start": "Lire le bruit",
+  "stop": "Arrêter",
+  "starting": "Démarrage audio…",
+  "playing": "Lecture en cours",
+  "remaining": "Temps restant",
+  "finished": "Minuterie terminée",
+  "quiet": "Commencez avec un volume faible sur votre appareil, surtout avec un casque.",
+  "error": "Lecture audio impossible. Vérifiez les autorisations audio du navigateur et réessayez."
+}

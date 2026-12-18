@@ -1,0 +1,20 @@
+{
+  "sound": "选择声音",
+  "white": "白噪音",
+  "pink": "粉红噪音",
+  "brown": "棕噪音",
+  "whiteHint": "明亮而均匀的嘶声",
+  "pinkHint": "柔和，如持续的雨声",
+  "brownHint": "深沉的低频声",
+  "volume": "音量",
+  "timer": "睡眠定时器",
+  "off": "不定时",
+  "start": "播放噪音",
+  "stop": "停止",
+  "starting": "正在启动音频…",
+  "playing": "播放中",
+  "remaining": "剩余时间",
+  "finished": "定时结束",
+  "quiet": "请先调低设备音量，尤其是使用耳机时。",
+  "error": "无法播放音频。请检查浏览器声音权限后重试。"
+}

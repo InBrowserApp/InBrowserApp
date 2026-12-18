@@ -1,0 +1,20 @@
+{
+  "sound": "Ton auswählen",
+  "white": "Weißes Rauschen",
+  "pink": "Rosa Rauschen",
+  "brown": "Braunes Rauschen",
+  "whiteHint": "Helles, gleichmäßiges Rauschen",
+  "pinkHint": "Sanfter, wie gleichmäßiger Regen",
+  "brownHint": "Tiefes, dunkles Rumpeln",
+  "volume": "Lautstärke",
+  "timer": "Schlaftimer",
+  "off": "Kein Timer",
+  "start": "Rauschen abspielen",
+  "stop": "Stopp",
+  "starting": "Audio wird gestartet…",
+  "playing": "Wiedergabe läuft",
+  "remaining": "Verbleibende Zeit",
+  "finished": "Timer abgelaufen",
+  "quiet": "Beginne mit niedriger Gerätelautstärke, besonders bei Kopfhörern.",
+  "error": "Audio konnte nicht abgespielt werden. Prüfe die Tonberechtigungen im Browser und versuche es erneut."
+}

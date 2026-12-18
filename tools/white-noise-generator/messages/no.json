@@ -1,0 +1,20 @@
+{
+  "sound": "Velg en lyd",
+  "white": "Hvit støy",
+  "pink": "Rosa støy",
+  "brown": "Brun støy",
+  "whiteHint": "Lys, jevn susing",
+  "pinkHint": "Mykere, som jevnt regn",
+  "brownHint": "Dyp, lav rumling",
+  "volume": "Volum",
+  "timer": "Innsovningstimer",
+  "off": "Ingen timer",
+  "start": "Spill av støy",
+  "stop": "Stopp",
+  "starting": "Starter lyd…",
+  "playing": "Spiller av",
+  "remaining": "Tid igjen",
+  "finished": "Timeren er ferdig",
+  "quiet": "Start med lavt volum på enheten, særlig med hodetelefoner.",
+  "error": "Kunne ikke spille av lyd. Sjekk nettleserens lydtillatelser og prøv igjen."
+}

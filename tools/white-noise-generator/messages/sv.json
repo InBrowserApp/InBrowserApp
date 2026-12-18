@@ -1,0 +1,20 @@
+{
+  "sound": "Välj ett ljud",
+  "white": "Vitt brus",
+  "pink": "Rosa brus",
+  "brown": "Brunt brus",
+  "whiteHint": "Ljust, jämnt sus",
+  "pinkHint": "Mjukare, som jämnt regn",
+  "brownHint": "Djupt, lågt muller",
+  "volume": "Volym",
+  "timer": "Insomningstimer",
+  "off": "Ingen timer",
+  "start": "Spela brus",
+  "stop": "Stoppa",
+  "starting": "Startar ljud…",
+  "playing": "Spelas upp",
+  "remaining": "Återstående tid",
+  "finished": "Timern är klar",
+  "quiet": "Börja med låg volym på enheten, särskilt med hörlurar.",
+  "error": "Ljudet kunde inte spelas upp. Kontrollera webbläsarens ljudbehörigheter och försök igen."
+}

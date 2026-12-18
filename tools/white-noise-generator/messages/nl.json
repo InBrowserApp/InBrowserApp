@@ -1,0 +1,20 @@
+{
+  "sound": "Kies een geluid",
+  "white": "Witte ruis",
+  "pink": "Roze ruis",
+  "brown": "Bruine ruis",
+  "whiteHint": "Helder, gelijkmatig geruis",
+  "pinkHint": "Zachter, als gestage regen",
+  "brownHint": "Diep, laag gerommel",
+  "volume": "Volume",
+  "timer": "Slaaptimer",
+  "off": "Geen timer",
+  "start": "Ruis afspelen",
+  "stop": "Stoppen",
+  "starting": "Audio starten…",
+  "playing": "Speelt af",
+  "remaining": "Resterende tijd",
+  "finished": "Timer afgelopen",
+  "quiet": "Begin met een laag apparaatvolume, vooral met een hoofdtelefoon.",
+  "error": "Audio afspelen is mislukt. Controleer de geluidsrechten van je browser en probeer het opnieuw."
+}

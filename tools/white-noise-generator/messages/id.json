@@ -1,0 +1,20 @@
+{
+  "sound": "Pilih suara",
+  "white": "White noise",
+  "pink": "Pink noise",
+  "brown": "Brown noise",
+  "whiteHint": "Desis terang dan stabil",
+  "pinkHint": "Lebih lembut, seperti hujan terus-menerus",
+  "brownHint": "Gemuruh rendah dan dalam",
+  "volume": "Volume",
+  "timer": "Pengatur waktu tidur",
+  "off": "Tanpa timer",
+  "start": "Putar suara",
+  "stop": "Berhenti",
+  "starting": "Memulai audio…",
+  "playing": "Diputar",
+  "remaining": "Sisa waktu",
+  "finished": "Timer selesai",
+  "quiet": "Mulai dengan volume perangkat rendah, terutama saat memakai headphone.",
+  "error": "Audio tidak dapat diputar. Periksa izin suara browser dan coba lagi."
+}

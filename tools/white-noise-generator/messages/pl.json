@@ -1,0 +1,20 @@
+{
+  "sound": "Wybierz dźwięk",
+  "white": "Biały szum",
+  "pink": "Różowy szum",
+  "brown": "Brązowy szum",
+  "whiteHint": "Jasny, jednostajny szum",
+  "pinkHint": "Łagodniejszy, jak równy deszcz",
+  "brownHint": "Głęboki, niski pomruk",
+  "volume": "Głośność",
+  "timer": "Wyłącznik czasowy",
+  "off": "Bez limitu czasu",
+  "start": "Odtwórz szum",
+  "stop": "Zatrzymaj",
+  "starting": "Uruchamianie dźwięku…",
+  "playing": "Odtwarzanie",
+  "remaining": "Pozostały czas",
+  "finished": "Czas minął",
+  "quiet": "Zacznij od niskiej głośności urządzenia, zwłaszcza w słuchawkach.",
+  "error": "Nie udało się odtworzyć dźwięku. Sprawdź uprawnienia dźwięku w przeglądarce i spróbuj ponownie."
+}

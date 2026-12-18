@@ -1,0 +1,20 @@
+{
+  "sound": "Bir ses seçin",
+  "white": "Beyaz gürültü",
+  "pink": "Pembe gürültü",
+  "brown": "Kahverengi gürültü",
+  "whiteHint": "Parlak ve sürekli bir uğultu",
+  "pinkHint": "Sürekli yağmur gibi daha yumuşak",
+  "brownHint": "Derin ve kalın bir uğultu",
+  "volume": "Ses düzeyi",
+  "timer": "Uyku zamanlayıcısı",
+  "off": "Zamanlayıcı yok",
+  "start": "Gürültüyü oynat",
+  "stop": "Durdur",
+  "starting": "Ses başlatılıyor…",
+  "playing": "Çalıyor",
+  "remaining": "Kalan süre",
+  "finished": "Zamanlayıcı tamamlandı",
+  "quiet": "Özellikle kulaklık kullanırken cihazınızın ses düzeyini düşük tutarak başlayın.",
+  "error": "Ses çalınamadı. Tarayıcının ses izinlerini kontrol edip tekrar deneyin."
+}
