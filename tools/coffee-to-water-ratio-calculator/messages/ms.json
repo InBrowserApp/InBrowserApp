@@ -10,7 +10,7 @@
   "waterError": "Masukkan 30 hingga 10000 g dengan sehingga satu tempat perpuluhan.",
   "ratioError": "Masukkan nombor dari 4 hingga 30 dengan sehingga dua tempat perpuluhan.",
   "plan": "Pelan pour-over",
-  "hint": "Sifarkan penimbang dengan kopi kisar di atasnya. Biarkan ia hidup antara tuangan.",
+  "hint": "Biarkan cawan, alat bancuhan dan kopi kisar di atas penimbang. Sifarkan sekali sahaja sebelum blooming.",
   "stage": "Peringkat",
   "bloom": "Blooming",
   "pour": "Tuangan {n}",

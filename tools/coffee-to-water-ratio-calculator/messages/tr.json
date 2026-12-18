@@ -10,7 +10,7 @@
   "waterError": "Bir ondalık basamağa kadar 30 ile 10000 g arasında değer girin.",
   "ratioError": "İki ondalık basamağa kadar 4 ile 30 arasında sayı girin.",
   "plan": "Dökerek demleme planı",
-  "hint": "Kahve yerindeyken tartıyı sıfırlayın. Döküşler arasında açık tutun.",
+  "hint": "Fincanı, demleme ekipmanını ve öğütülmüş kahveyi tartıda tutun. Tartıyı ön demlemeden önce yalnızca bir kez sıfırlayın.",
   "stage": "Aşama",
   "bloom": "Ön demleme",
   "pour": "Döküş {n}",

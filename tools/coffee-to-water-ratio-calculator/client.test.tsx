@@ -41,6 +41,22 @@ test("switches input, recovers errors, copies scale targets and resets", async (
     fireEvent.click(screen.getByRole("button", { name }))
   const change = (name: string, value: string) =>
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  change(m.coffee, "25")
+  click(m.water)
+  expect((screen.getByLabelText(m.water) as HTMLInputElement).value).toBe("400")
+  change(m.water, "500")
+  click(m.coffee)
+  expect((screen.getByLabelText(m.coffee) as HTMLInputElement).value).toBe(
+    "31.3"
+  )
+  expect(screen.getByText("31.3 g")).toBeTruthy()
+  click(m.water)
+  expect((screen.getByLabelText(m.water) as HTMLInputElement).value).toBe("500")
+  click(m.water)
+  change(m.water, "10000")
+  change(m.ratio, "4")
+  click(m.coffee)
+  expect(screen.getByRole("alert").textContent).toBe(m.coffeeError)
   change(m.coffee, "0")
   expect(screen.getByRole("alert").textContent).toBe(m.coffeeError)
   expect(screen.queryByRole("table")).toBeNull()

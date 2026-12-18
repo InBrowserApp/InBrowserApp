@@ -10,7 +10,7 @@
   "waterError": "Wpisz od 30 do 10000 g z maksymalnie jednym miejscem po przecinku.",
   "ratioError": "Wpisz liczbę od 4 do 30 z maksymalnie dwoma miejscami po przecinku.",
   "plan": "Plan parzenia przelewowego",
-  "hint": "Wyzeruj wagę z kawą na miejscu. Pozostaw ją włączoną między zalaniami.",
+  "hint": "Pozostaw filiżankę, dripper i kawę na wadze. Wyzeruj ją tylko raz przed preinfuzją.",
   "stage": "Etap",
   "bloom": "Preinfuzja",
   "pour": "Zalanie {n}",

@@ -10,7 +10,7 @@
   "waterError": "Saisissez de 30 à 10000 g avec une décimale au maximum.",
   "ratioError": "Saisissez un nombre de 4 à 30 avec deux décimales au maximum.",
   "plan": "Plan de versement",
-  "hint": "Tarez la balance avec le café moulu en place. Laissez-la allumée entre les versements.",
+  "hint": "Gardez la tasse, le porte-filtre et le café moulu sur la balance. Faites la tare une seule fois avant la préinfusion.",
   "stage": "Étape",
   "bloom": "Préinfusion",
   "pour": "Versement {n}",

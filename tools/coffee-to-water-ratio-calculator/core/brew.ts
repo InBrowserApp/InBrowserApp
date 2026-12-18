@@ -1,5 +1,6 @@
 import { parseDecimalText } from "@workspace/localized-number"
-export type Known = "coffee" | "water"
+export const keys = ["coffee", "water"] as const
+export type Known = (typeof keys)[number]
 const limits = {
   coffee: [1, 1000],
   water: [30, 10000],

@@ -10,7 +10,7 @@
   "waterError": "Insira de 30 a 10000 g com até uma casa decimal.",
   "ratioError": "Insira um número de 4 a 30 com até duas casas decimais.",
   "plan": "Plano de preparo",
-  "hint": "Zere a balança com o café moído no lugar. Mantenha-a ligada entre os despejos.",
+  "hint": "Mantenha a xícara, o suporte e o café moído na balança. Zere-a apenas uma vez antes da pré-infusão.",
   "stage": "Etapa",
   "bloom": "Pré-infusão",
   "pour": "Despejo {n}",

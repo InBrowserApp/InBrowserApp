@@ -10,7 +10,7 @@
   "waterError": "Enter 30 to 10000 g with up to one decimal place.",
   "ratioError": "Enter a number from 4 to 30 with up to two decimal places.",
   "plan": "Pour-over plan",
-  "hint": "Zero the scale with the grounds in place. Keep it running between pours.",
+  "hint": "Keep the cup, brewer and grounds on the scale. Zero it just once before the bloom.",
   "stage": "Stage",
   "bloom": "Bloom",
   "pour": "Pour {n}",

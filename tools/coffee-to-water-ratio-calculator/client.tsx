@@ -3,18 +3,19 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { RotateCcw } from "@workspace/ui/icons"
-import { read, brew, type Known } from "./core/brew"
+import { read, brew, keys, type Known } from "./core/brew"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
 const initial = {
   known: "coffee" as Known,
+  basis: "coffee" as Known,
   coffee: "20",
   water: "320",
   ratio: "16",
   pours: 3,
 }
-const keys = ["coffee", "water"] as const
+
 export default function CoffeeToWaterRatioCalculator({
   lang,
   messages: m,
@@ -23,15 +24,30 @@ export default function CoffeeToWaterRatioCalculator({
   messages: Messages
 }) {
   const [data, set] = useState(initial)
-  const { known, pours } = data
+  const { known, basis, pours } = data
   const id = useId()
-  const amount = read(data[known], known, lang)
+  const amount = read(data[basis], basis, lang)
   const ratio = read(data.ratio, "ratio", lang)
-  const result = amount && ratio ? brew(known, amount, ratio, pours) : null
+  const result = amount && ratio ? brew(basis, amount, ratio, pours) : null
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
     maximumFractionDigits: 2,
   })
+  // Keep the original amount until an edit so switching twice cannot compound rounding.
+  function switchTo(next: Known) {
+    if (next === known) return
+    const converted = result ? format.format(result[next] / 10) : data[next]
+    if (!result || read(converted, next, lang) === null) {
+      set({ ...data, known: next, basis: next, [next]: converted })
+    } else {
+      set({
+        ...data,
+        known: next,
+        [next]: next === basis ? data[next] : converted,
+      })
+    }
+  }
+  const headers = [m.stage, m.add, m.total]
   const grams = (weight: number) => format.format(weight / 10) + " g"
   const rows = result?.stages.map(
     ({ add, total }, i) =>
@@ -48,7 +64,7 @@ export default function CoffeeToWaterRatioCalculator({
           m.water + "  " + grams(result.water),
           m.ratio + "  1:" + format.format(result.ratio / 100),
           "",
-          [m.stage, m.add, m.total].join("\t"),
+          headers.join("\t"),
           ...rows.map((row) => row.join("\t")),
         ].join("\n")
       : ""
@@ -69,10 +85,16 @@ export default function CoffeeToWaterRatioCalculator({
             inputMode="decimal"
             value={data[key]}
             aria-invalid={value === null}
-            aria-describedby={id + key + "hint"}
-            onChange={(e) => set({ ...data, [key]: e.currentTarget.value })}
+            aria-describedby={
+              key === "ratio" || value === null
+                ? id + key + "hint"
+                : id + "unit"
+            }
+            onChange={(e) =>
+              set({ ...data, basis: known, [key]: e.currentTarget.value })
+            }
           />
-          {key !== "ratio" && <span>g</span>}
+          {key !== "ratio" && <span id={id + "unit"}>g</span>}
         </div>
         <div id={id + key + "hint"} className="text-sm empty:hidden">
           {value === null ? (
@@ -97,7 +119,7 @@ export default function CoffeeToWaterRatioCalculator({
               variant={known === k ? "outline" : "ghost"}
               className="h-auto min-h-10 min-w-0 px-2 whitespace-normal"
               aria-pressed={known === k}
-              onClick={() => set({ ...data, known: k })}
+              onClick={() => switchTo(k)}
             >
               {m[k]}
             </Button>
@@ -156,7 +178,7 @@ export default function CoffeeToWaterRatioCalculator({
             <table className="w-full table-fixed text-start text-sm tabular-nums">
               <thead>
                 <tr>
-                  {[m.stage, m.add, m.total].map((label, i) => (
+                  {headers.map((label, i) => (
                     <th
                       key={i}
                       scope="col"

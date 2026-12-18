@@ -10,7 +10,7 @@
   "waterError": "Ange 30 till 10000 g med högst en decimal.",
   "ratioError": "Ange ett tal från 4 till 30 med högst två decimaler.",
   "plan": "Plan för handbryggning",
-  "hint": "Nollställ vågen med kaffet på plats. Låt den vara på mellan hällningarna.",
+  "hint": "Låt koppen, bryggaren och kaffet stå på vågen. Nollställ bara en gång före blomningen.",
   "stage": "Steg",
   "bloom": "Blomning",
   "pour": "Hällning {n}",

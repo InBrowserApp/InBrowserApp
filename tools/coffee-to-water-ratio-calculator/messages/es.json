@@ -10,7 +10,7 @@
   "waterError": "Introduce de 30 a 10000 g con hasta un decimal.",
   "ratioError": "Introduce un número entre 4 y 30 con hasta dos decimales.",
   "plan": "Plan de vertido",
-  "hint": "Pon la balanza a cero con el café molido colocado. Déjala encendida entre vertidos.",
+  "hint": "Mantén la taza, el dispositivo y el café molido en la balanza. Ponla a cero una sola vez antes de la preinfusión.",
   "stage": "Etapa",
   "bloom": "Preinfusión",
   "pour": "Vertido {n}",

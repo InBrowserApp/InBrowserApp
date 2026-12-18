@@ -10,7 +10,7 @@
   "waterError": "Skriv inn 30 til 10000 g med høyst én desimal.",
   "ratioError": "Skriv inn et tall fra 4 til 30 med høyst to desimaler.",
   "plan": "Håndbryggplan",
-  "hint": "Nullstill vekten med kaffen på plass. La den stå på mellom hellingene.",
+  "hint": "La koppen, bryggeren og kaffen stå på vekten. Nullstill bare én gang før blomstringen.",
   "stage": "Trinn",
   "bloom": "Blomstring",
   "pour": "Helling {n}",

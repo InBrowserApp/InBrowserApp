@@ -10,7 +10,7 @@
   "waterError": "Nhập từ 30 đến 10000 g, tối đa một chữ số thập phân.",
   "ratioError": "Nhập từ 4 đến 30, tối đa hai chữ số thập phân.",
   "plan": "Kế hoạch pha pour over",
-  "hint": "Đặt cà phê xay vào rồi đưa cân về 0. Giữ cân hoạt động giữa các lần rót.",
+  "hint": "Giữ cốc, dụng cụ pha và cà phê xay trên cân. Chỉ trừ bì một lần trước khi ủ nở.",
   "stage": "Giai đoạn",
   "bloom": "Ủ nở",
   "pour": "Lần rót {n}",

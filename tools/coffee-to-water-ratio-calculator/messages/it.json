@@ -10,7 +10,7 @@
   "waterError": "Inserisci da 30 a 10000 g con al massimo una cifra decimale.",
   "ratioError": "Inserisci un numero da 4 a 30 con al massimo due cifre decimali.",
   "plan": "Piano di versamento",
-  "hint": "Azzera la bilancia con il caffè macinato già posizionato. Lasciala accesa tra i versamenti.",
+  "hint": "Tieni tazza, dispositivo e caffè macinato sulla bilancia. Azzerala una sola volta prima della preinfusione.",
   "stage": "Fase",
   "bloom": "Preinfusione",
   "pour": "Versamento {n}",
