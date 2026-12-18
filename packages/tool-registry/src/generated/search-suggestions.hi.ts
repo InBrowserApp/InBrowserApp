@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ऋण तुलना कैलकुलेटर",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "लोन जल्दी चुकाने का कैलकुलेटर",
     slug: "loan-payoff-calculator",
   },

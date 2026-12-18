@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính so sánh khoản vay",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính thời gian trả hết khoản vay",
     slug: "loan-payoff-calculator",
   },

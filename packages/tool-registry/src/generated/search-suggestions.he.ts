@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון השוואת הלוואות",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון סילוק הלוואה",
     slug: "loan-payoff-calculator",
   },

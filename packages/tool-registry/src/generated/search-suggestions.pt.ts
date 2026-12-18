@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Comparador de empréstimos",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de quitação de empréstimo",
     slug: "loan-payoff-calculator",
   },

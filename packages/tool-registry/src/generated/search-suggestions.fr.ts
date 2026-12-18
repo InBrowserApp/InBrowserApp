@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Comparateur de prêts",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de remboursement anticipé de prêt",
     slug: "loan-payoff-calculator",
   },

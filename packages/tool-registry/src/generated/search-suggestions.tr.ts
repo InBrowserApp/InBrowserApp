@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredi Karşılaştırma Hesaplayıcı",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Kredi Borcu Kapatma Hesaplayıcı",
     slug: "loan-payoff-calculator",
   },

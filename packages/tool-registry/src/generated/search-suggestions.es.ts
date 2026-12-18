@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Comparador de préstamos",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de liquidación de préstamos",
     slug: "loan-payoff-calculator",
   },

@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "贷款比较计算器",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "贷款提前还款计算器",
     slug: "loan-payoff-calculator",
   },

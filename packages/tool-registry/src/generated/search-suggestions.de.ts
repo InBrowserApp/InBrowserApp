@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kreditvergleichsrechner",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Rechner für Sondertilgungen",
     slug: "loan-payoff-calculator",
   },

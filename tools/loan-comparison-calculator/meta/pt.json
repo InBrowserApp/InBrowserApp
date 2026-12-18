@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de empréstimos",
+  "description": "Compare dois empréstimos de taxa fixa com o mesmo valor. Veja qual tem a menor parcela mensal e qual custa menos no total, incluindo juros e taxas iniciais."
+}

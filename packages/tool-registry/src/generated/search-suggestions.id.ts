@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Perbandingan Pinjaman",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pelunasan Pinjaman",
     slug: "loan-payoff-calculator",
   },

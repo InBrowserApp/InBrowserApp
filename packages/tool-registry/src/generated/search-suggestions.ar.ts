@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة مقارنة القروض",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة السداد المبكر للقرض",
     slug: "loan-payoff-calculator",
   },

@@ -2554,6 +2554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор сравнения кредитов",
+    slug: "loan-comparison-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор досрочного погашения кредита",
     slug: "loan-payoff-calculator",
   },

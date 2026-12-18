@@ -67491,6 +67491,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["interest-calculations"],
   },
   {
+    slug: "loan-comparison-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "loan comparison calculator",
+      "compare two loans",
+      "loan offers",
+      "monthly payment",
+      "upfront fees",
+      "origination fee",
+      "fixed rate loan",
+      "borrowing cost",
+      "total interest",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقارنة القروض",
+        description:
+          "قارن قرضين بفائدة ثابتة للمبلغ نفسه. اعرف أيهما أقل قسطًا شهريًا وأيهما أقل تكلفة إجمالية بعد الفائدة والرسوم المقدمة.",
+      },
+      de: {
+        name: "Kreditvergleichsrechner",
+        description:
+          "Vergleiche zwei Festzinskredite über denselben Betrag. Sieh, welcher eine niedrigere Monatsrate und nach Zinsen und Anfangsgebühren geringere Gesamtkosten hat.",
+      },
+      en: {
+        name: "Loan Comparison Calculator",
+        description:
+          "Compare two fixed-rate loans for the same amount. See which has the lower monthly payment and which costs less overall after interest and upfront fees.",
+      },
+      es: {
+        name: "Comparador de préstamos",
+        description:
+          "Compara dos préstamos a tipo fijo por el mismo importe. Descubre cuál tiene la cuota mensual más baja y cuál cuesta menos en total con intereses y comisiones iniciales.",
+      },
+      fr: {
+        name: "Comparateur de prêts",
+        description:
+          "Comparez deux prêts à taux fixe de même montant. Découvrez lequel offre la mensualité la plus faible et lequel coûte le moins au total avec les intérêts et les frais initiaux.",
+      },
+      he: {
+        name: "מחשבון השוואת הלוואות",
+        description:
+          "השוו שתי הלוואות בריבית קבועה לאותו סכום. ראו למי תשלום חודשי נמוך יותר ומי זולה יותר בסך הכול אחרי ריבית ועמלות מראש.",
+      },
+      hi: {
+        name: "ऋण तुलना कैलकुलेटर",
+        description:
+          "समान राशि के दो निश्चित दर वाले ऋणों की तुलना करें। जानें किसकी मासिक किस्त कम है और ब्याज व शुरुआती शुल्क के बाद कुल लागत किसकी कम है।",
+      },
+      id: {
+        name: "Kalkulator Perbandingan Pinjaman",
+        description:
+          "Bandingkan dua pinjaman berbunga tetap dengan jumlah yang sama. Lihat angsuran bulanan yang lebih rendah dan biaya keseluruhan setelah bunga dan biaya di muka.",
+      },
+      it: {
+        name: "Comparatore di prestiti",
+        description:
+          "Confronta due prestiti a tasso fisso dello stesso importo. Scopri quale ha la rata mensile più bassa e quale costa meno in totale tra interessi e spese iniziali.",
+      },
+      ja: {
+        name: "ローン比較計算機",
+        description:
+          "同じ借入額の固定金利ローンを2つ比較します。月々の返済額と、利息や初期費用を含む総費用を確認できます。",
+      },
+      ko: {
+        name: "대출 비교 계산기",
+        description:
+          "같은 금액의 고정금리 대출 두 개를 비교하세요. 월 상환액과 이자 및 초기 수수료를 포함한 총비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Perbandingan Pinjaman",
+        description:
+          "Bandingkan dua pinjaman berkadar tetap untuk jumlah yang sama. Lihat bayaran bulanan yang lebih rendah dan kos keseluruhan selepas faedah dan yuran pendahuluan.",
+      },
+      nl: {
+        name: "Leningen vergelijken",
+        description:
+          "Vergelijk twee leningen met vaste rente voor hetzelfde bedrag. Bekijk welke een lager maandbedrag heeft en welke na rente en kosten vooraf in totaal minder kost.",
+      },
+      no: {
+        name: "Sammenlign lån",
+        description:
+          "Sammenlign to fastrentelån med samme beløp. Se hvilket som har lavest månedsbetaling og lavest samlet kostnad etter renter og gebyrer ved oppstart.",
+      },
+      pl: {
+        name: "Porównywarka pożyczek",
+        description:
+          "Porównaj dwie pożyczki o stałym oprocentowaniu i tej samej kwocie. Sprawdź, która ma niższą ratę oraz niższy łączny koszt po uwzględnieniu odsetek i opłat początkowych.",
+      },
+      pt: {
+        name: "Comparador de empréstimos",
+        description:
+          "Compare dois empréstimos de taxa fixa com o mesmo valor. Veja qual tem a menor parcela mensal e qual custa menos no total, incluindo juros e taxas iniciais.",
+      },
+      ru: {
+        name: "Калькулятор сравнения кредитов",
+        description:
+          "Сравните два кредита на одинаковую сумму с фиксированной ставкой. Узнайте, где ниже ежемесячный платёж и общая стоимость с учётом процентов и первоначальных комиссий.",
+      },
+      sv: {
+        name: "Jämför lån",
+        description:
+          "Jämför två lån med fast ränta och samma belopp. Se vilket som har lägre månadsbetalning och lägre totalkostnad efter ränta och avgifter vid start.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปรียบเทียบสินเชื่อ",
+        description:
+          "เปรียบเทียบสินเชื่ออัตราดอกเบี้ยคงที่สองรายการที่มีวงเงินเท่ากัน ดูยอดผ่อนรายเดือนและต้นทุนรวมดอกเบี้ยกับค่าธรรมเนียมแรกเข้า",
+      },
+      tr: {
+        name: "Kredi Karşılaştırma Hesaplayıcı",
+        description:
+          "Aynı tutarda iki sabit faizli krediyi karşılaştırın. Hangi kredinin aylık taksitinin daha düşük olduğunu ve faiz ile peşin ücretler dahil toplamda daha az maliyetli olduğunu görün.",
+      },
+      vi: {
+        name: "Máy tính so sánh khoản vay",
+        description:
+          "So sánh hai khoản vay lãi suất cố định cùng số tiền. Xem khoản trả hàng tháng và tổng chi phí sau khi cộng lãi và phí trả trước.",
+      },
+      "zh-CN": {
+        name: "贷款比较计算器",
+        description:
+          "比较相同金额的两笔固定利率贷款，查看哪笔月供较低，以及计入利息和前期费用后哪笔总成本较低。",
+      },
+      "zh-TW": {
+        name: "貸款比較計算器",
+        description:
+          "比較相同金額的兩筆固定利率貸款，查看哪筆月付金較低，以及計入利息和前期費用後哪筆總成本較低。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "loan-payoff-calculator",
+      "auto-loan-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "loan-payoff-calculator",
     category: "finance",
     icon: "landmark",
@@ -198795,6 +198935,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["interest-calculations"],
+  },
+  "loan-comparison-calculator": {
+    slug: "loan-comparison-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "loan comparison calculator",
+      "compare two loans",
+      "loan offers",
+      "monthly payment",
+      "upfront fees",
+      "origination fee",
+      "fixed rate loan",
+      "borrowing cost",
+      "total interest",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقارنة القروض",
+        description:
+          "قارن قرضين بفائدة ثابتة للمبلغ نفسه. اعرف أيهما أقل قسطًا شهريًا وأيهما أقل تكلفة إجمالية بعد الفائدة والرسوم المقدمة.",
+      },
+      de: {
+        name: "Kreditvergleichsrechner",
+        description:
+          "Vergleiche zwei Festzinskredite über denselben Betrag. Sieh, welcher eine niedrigere Monatsrate und nach Zinsen und Anfangsgebühren geringere Gesamtkosten hat.",
+      },
+      en: {
+        name: "Loan Comparison Calculator",
+        description:
+          "Compare two fixed-rate loans for the same amount. See which has the lower monthly payment and which costs less overall after interest and upfront fees.",
+      },
+      es: {
+        name: "Comparador de préstamos",
+        description:
+          "Compara dos préstamos a tipo fijo por el mismo importe. Descubre cuál tiene la cuota mensual más baja y cuál cuesta menos en total con intereses y comisiones iniciales.",
+      },
+      fr: {
+        name: "Comparateur de prêts",
+        description:
+          "Comparez deux prêts à taux fixe de même montant. Découvrez lequel offre la mensualité la plus faible et lequel coûte le moins au total avec les intérêts et les frais initiaux.",
+      },
+      he: {
+        name: "מחשבון השוואת הלוואות",
+        description:
+          "השוו שתי הלוואות בריבית קבועה לאותו סכום. ראו למי תשלום חודשי נמוך יותר ומי זולה יותר בסך הכול אחרי ריבית ועמלות מראש.",
+      },
+      hi: {
+        name: "ऋण तुलना कैलकुलेटर",
+        description:
+          "समान राशि के दो निश्चित दर वाले ऋणों की तुलना करें। जानें किसकी मासिक किस्त कम है और ब्याज व शुरुआती शुल्क के बाद कुल लागत किसकी कम है।",
+      },
+      id: {
+        name: "Kalkulator Perbandingan Pinjaman",
+        description:
+          "Bandingkan dua pinjaman berbunga tetap dengan jumlah yang sama. Lihat angsuran bulanan yang lebih rendah dan biaya keseluruhan setelah bunga dan biaya di muka.",
+      },
+      it: {
+        name: "Comparatore di prestiti",
+        description:
+          "Confronta due prestiti a tasso fisso dello stesso importo. Scopri quale ha la rata mensile più bassa e quale costa meno in totale tra interessi e spese iniziali.",
+      },
+      ja: {
+        name: "ローン比較計算機",
+        description:
+          "同じ借入額の固定金利ローンを2つ比較します。月々の返済額と、利息や初期費用を含む総費用を確認できます。",
+      },
+      ko: {
+        name: "대출 비교 계산기",
+        description:
+          "같은 금액의 고정금리 대출 두 개를 비교하세요. 월 상환액과 이자 및 초기 수수료를 포함한 총비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Perbandingan Pinjaman",
+        description:
+          "Bandingkan dua pinjaman berkadar tetap untuk jumlah yang sama. Lihat bayaran bulanan yang lebih rendah dan kos keseluruhan selepas faedah dan yuran pendahuluan.",
+      },
+      nl: {
+        name: "Leningen vergelijken",
+        description:
+          "Vergelijk twee leningen met vaste rente voor hetzelfde bedrag. Bekijk welke een lager maandbedrag heeft en welke na rente en kosten vooraf in totaal minder kost.",
+      },
+      no: {
+        name: "Sammenlign lån",
+        description:
+          "Sammenlign to fastrentelån med samme beløp. Se hvilket som har lavest månedsbetaling og lavest samlet kostnad etter renter og gebyrer ved oppstart.",
+      },
+      pl: {
+        name: "Porównywarka pożyczek",
+        description:
+          "Porównaj dwie pożyczki o stałym oprocentowaniu i tej samej kwocie. Sprawdź, która ma niższą ratę oraz niższy łączny koszt po uwzględnieniu odsetek i opłat początkowych.",
+      },
+      pt: {
+        name: "Comparador de empréstimos",
+        description:
+          "Compare dois empréstimos de taxa fixa com o mesmo valor. Veja qual tem a menor parcela mensal e qual custa menos no total, incluindo juros e taxas iniciais.",
+      },
+      ru: {
+        name: "Калькулятор сравнения кредитов",
+        description:
+          "Сравните два кредита на одинаковую сумму с фиксированной ставкой. Узнайте, где ниже ежемесячный платёж и общая стоимость с учётом процентов и первоначальных комиссий.",
+      },
+      sv: {
+        name: "Jämför lån",
+        description:
+          "Jämför två lån med fast ränta och samma belopp. Se vilket som har lägre månadsbetalning och lägre totalkostnad efter ränta och avgifter vid start.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปรียบเทียบสินเชื่อ",
+        description:
+          "เปรียบเทียบสินเชื่ออัตราดอกเบี้ยคงที่สองรายการที่มีวงเงินเท่ากัน ดูยอดผ่อนรายเดือนและต้นทุนรวมดอกเบี้ยกับค่าธรรมเนียมแรกเข้า",
+      },
+      tr: {
+        name: "Kredi Karşılaştırma Hesaplayıcı",
+        description:
+          "Aynı tutarda iki sabit faizli krediyi karşılaştırın. Hangi kredinin aylık taksitinin daha düşük olduğunu ve faiz ile peşin ücretler dahil toplamda daha az maliyetli olduğunu görün.",
+      },
+      vi: {
+        name: "Máy tính so sánh khoản vay",
+        description:
+          "So sánh hai khoản vay lãi suất cố định cùng số tiền. Xem khoản trả hàng tháng và tổng chi phí sau khi cộng lãi và phí trả trước.",
+      },
+      "zh-CN": {
+        name: "贷款比较计算器",
+        description:
+          "比较相同金额的两笔固定利率贷款，查看哪笔月供较低，以及计入利息和前期费用后哪笔总成本较低。",
+      },
+      "zh-TW": {
+        name: "貸款比較計算器",
+        description:
+          "比較相同金額的兩筆固定利率貸款，查看哪筆月付金較低，以及計入利息和前期費用後哪筆總成本較低。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "loan-payoff-calculator",
+      "auto-loan-calculator",
+      "monthly-budget-calculator",
+    ],
   },
   "loan-payoff-calculator": {
     slug: "loan-payoff-calculator",
