@@ -1,9 +1,9 @@
 export const formats = {
-  8: "GTIN-8 (EAN-8)",
-  12: "GTIN-12 (UPC-A)",
-  13: "GTIN-13 (EAN-13) / GLN",
-  14: "GTIN-14",
-  18: "SSCC-18",
+  8: { label: "GTIN-8 (EAN-8)", example: "0234567" },
+  12: { label: "GTIN-12 (UPC-A)", example: "08404412743" },
+  13: { label: "GTIN-13 (EAN-13) / GLN", example: "400638133393" },
+  14: { label: "GTIN-14", example: "0952123454321" },
+  18: { label: "SSCC-18", example: "12345678901234567" },
 } as const
 
 export type Length = keyof typeof formats

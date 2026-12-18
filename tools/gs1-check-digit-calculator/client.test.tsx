@@ -38,3 +38,15 @@ test("rejects oversized input instead of copying a partial batch", () => {
   enter("400638133393\n".repeat(500))
   expect(screen.getAllByRole("listitem")).toHaveLength(500)
 })
+
+test("switches sample codes with the format and leaves pasted codes alone", () => {
+  render(<Client messages={m} />)
+  const select = screen.getByRole("combobox")
+  const field = screen.getByRole("textbox") as HTMLTextAreaElement
+  fireEvent.change(select, { target: { value: "8" } })
+  expect(field.value).toBe("0234567")
+  enter("416000336108")
+  fireEvent.change(select, { target: { value: "12" } })
+  expect(field.value).toBe("416000336108")
+  screen.getByText(m.valid)
+})

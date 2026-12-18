@@ -7,13 +7,6 @@ import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { formats, inspectCode, type Length } from "./core/gsdigit"
 
 export type Messages = typeof import("./messages/en.json")
-const examples = {
-  8: "0234567",
-  12: "08404412743",
-  13: "400638133393",
-  14: "0952123454321",
-  18: "12345678901234567",
-}
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const grid =
   "grid grid-cols-[2rem_minmax(0,1fr)] items-center gap-x-2 gap-y-1 px-3 py-2 sm:grid-cols-[4rem_1fr_1fr]"
@@ -42,7 +35,8 @@ export default function Gs1CheckDigitCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [length, setLength] = useState<Length>(13)
-  const [input, setInput] = useState(examples[13])
+  const [edited, setEdited] = useState<string | null>(null)
+  const input = edited ?? formats[length].example
   const rows = parse(input, length)
   const invalid = rows?.some((row) => !row.completed)
   const copy =
@@ -64,7 +58,7 @@ export default function Gs1CheckDigitCalculator({
         >
           {Object.entries(formats).map(([k, v]) => (
             <option key={k} value={k}>
-              {v}
+              {v.label}
             </option>
           ))}
         </select>
@@ -74,7 +68,7 @@ export default function Gs1CheckDigitCalculator({
             variant="ghost"
             className={action}
             onClick={() => {
-              setInput(blank ? examples[length] : "")
+              setEdited(blank ? null : "")
               field.current!.focus()
             }}
           >
@@ -89,10 +83,10 @@ export default function Gs1CheckDigitCalculator({
           spellCheck={false}
           autoComplete="off"
           value={input}
-          onChange={(e) => setInput(e.currentTarget.value)}
+          onChange={(e) => setEdited(e.currentTarget.value)}
           aria-invalid={!rows || invalid}
           aria-describedby={id + "hint"}
-          className="min-h-24 resize-y font-mono text-base md:text-base"
+          className="max-h-80 min-h-24 resize-y overflow-y-auto font-mono text-base md:text-base"
         />
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
