@@ -10,7 +10,7 @@ function read(raw: string, lang: string, places: number) {
   if (text.length > 32 || /e/i.test(text)) return null
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return null
-  const [whole, fraction = ""] = parsed.value.split(".")
+  const [whole, fraction = ""] = parsed.value.replace(/^\+/, "").split(".")
   if (whole!.startsWith("-") || whole!.length > 12 || fraction.length > places)
     return null
   return BigInt(whole + fraction.padEnd(places, "0"))
@@ -31,7 +31,7 @@ export function calculate(input: Inputs, method: Method, lang: string) {
   if (cost === 0n) errors.cost = "zero"
   if (residual === null) errors.residual = "amountError"
   if (cost && residual && residual > cost) errors.residual = "tooHigh"
-  if (years === null || years === 0n || (years && years > 100n))
+  if (years !== undefined && (years === null || years < 1n || years > 100n))
     errors.years = "yearsError"
   if (!cost || residual == null || !years || Object.keys(errors).length)
     return { errors, result: null }

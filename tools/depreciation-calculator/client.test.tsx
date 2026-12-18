@@ -39,12 +39,14 @@ test("reconciles balances down to the last cent", () => {
           expect(row.book).toBe(book)
           expect(row.accumulated).toBe(101n - book)
         }
-        expect(book).toBe(101n - result.total)
+        expect(book).toBe(BigInt(residual.replace(".", "")))
+        expect(result.total).toBe(101n - book)
       }
     }
   }
 })
 test("handles localized decimals and rejects invalid or ambiguous entries", () => {
+  expect(plan("+123456789012.34", "0", "1").result?.total).toBe(12345678901234n)
   expect(plan("12,40", "0,40", "3", "straight", "de").result?.total).toBe(1200n)
   expect(plan("١٢٫٤٠", "٠", "٢", "straight", "ar").result?.total).toBe(1240n)
   expect(plan("0", "1.003", "101").errors).toEqual({
@@ -74,6 +76,7 @@ test("copies a schedule, invalidates stale results and restores the example", as
   expect(screen.getByRole("status").textContent).toContain("4,800.00")
   fireEvent.click(screen.getByText(m.copy))
   await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0]).toContain(m.switchHint)
   expect(writeText.mock.calls[0]![0]).toContain(
     "2\t2,880.00\t7,680.00\t4,320.00"
   )

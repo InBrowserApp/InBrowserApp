@@ -37,7 +37,7 @@ export default function DepreciationCalculator({
     ]) ?? []
   const copy = result
     ? [
-        [m.method, m[method]],
+        [m.method, m[method], method === "double" ? m.switchHint : ""],
         [m.total, money(result.total)],
         [],
         headings,
@@ -149,8 +149,8 @@ export default function DepreciationCalculator({
               tabIndex={0}
               className="max-h-96 min-w-0 overflow-auto rounded-lg border focus-visible:outline-2 focus-visible:outline-ring"
             >
-              <table className="w-full text-end text-sm tabular-nums">
-                <thead className="sticky top-0 bg-muted [overflow-wrap:normal]">
+              <table className="w-full text-end text-sm tabular-nums max-sm:block">
+                <thead className="bg-muted [overflow-wrap:normal] max-sm:sr-only sm:sticky sm:top-0">
                   <tr>
                     {headings.map((h) => (
                       <th
@@ -163,17 +163,30 @@ export default function DepreciationCalculator({
                     ))}
                   </tr>
                 </thead>
-                <tbody className="divide-y">
+                <tbody className="divide-y max-sm:block">
                   {rows.map(([year, ...amounts]) => (
-                    <tr key={year}>
-                      <th scope="row" className="p-2 text-start font-normal">
+                    <tr
+                      key={year}
+                      className="max-sm:grid max-sm:gap-1 max-sm:p-2"
+                    >
+                      <th
+                        scope="row"
+                        className="text-start sm:p-2 sm:font-normal"
+                      >
+                        <span className="sm:hidden">{m.year} </span>
                         {year}
                       </th>
                       {amounts.map((amount, i) => (
                         <td
                           key={headings[i + 1]}
-                          className="p-2 whitespace-nowrap"
+                          className="max-sm:flex max-sm:flex-wrap max-sm:items-baseline max-sm:justify-between max-sm:gap-x-2 sm:p-2 sm:whitespace-nowrap"
                         >
+                          <span
+                            aria-hidden="true"
+                            className="text-start text-muted-foreground sm:hidden"
+                          >
+                            {headings[i + 1]}
+                          </span>
                           <bdi dir="ltr">{amount}</bdi>
                         </td>
                       ))}
