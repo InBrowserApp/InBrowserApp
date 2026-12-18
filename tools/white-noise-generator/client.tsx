@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useId, useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Play, Square, Volume2, Timer } from "@workspace/ui/icons"
 import { colors, play, type Color } from "./core/noise"
@@ -17,6 +17,7 @@ export default function NoiseGenerator({
   lang: string
   messages: Messages
 }) {
+  const id = useId()
   const [color, setColor] = useState<Color>("white")
   const [volume, setVolume] = useState(20)
   const [minutes, setMinutes] = useState(0)
@@ -28,13 +29,13 @@ export default function NoiseGenerator({
   const audio = useRef<AudioContext | null>(null)
   const active = state === "playing"
   const loading = state === "starting"
+  function dispose() {
+    const context = audio.current
+    audio.current = null
+    session.current = null
+    void context?.close()
+  }
   useEffect(() => {
-    function dispose() {
-      const context = audio.current
-      audio.current = null
-      session.current = null
-      void context?.close()
-    }
     function leave() {
       dispose()
       setState("idle")
@@ -71,17 +72,14 @@ export default function NoiseGenerator({
       if (audio.current !== context) return
       session.current = play(context, minutes, color, volume, () => {
         if (audio.current !== context) return
-        session.current = null
-        audio.current = null
-        void context.close()
+        dispose()
         setState("finished")
       })
       setLeft(minutes * 60)
       setState("playing")
     } catch {
       if (context && context !== audio.current) return
-      void context?.close()
-      audio.current = null
+      dispose()
       setState("error")
     } finally {
       window.clearTimeout(timeout)
@@ -109,7 +107,7 @@ export default function NoiseGenerator({
         {colors.map((c) => (
           <label
             key={c}
-            aria-label={m[c]}
+            htmlFor={id + c}
             className="flex min-w-0 cursor-pointer items-center gap-3 rounded-xl border px-3 py-3 hover:bg-muted/50 has-checked:border-foreground has-checked:bg-muted/60 sm:flex-col sm:text-center"
           >
             <span
@@ -121,13 +119,19 @@ export default function NoiseGenerator({
             />
             <span className="grid min-w-0 flex-1 gap-1">
               <span className="font-medium">{m[c]}</span>
-              <span className="text-sm text-muted-foreground">
+              <span
+                id={id + c + "Hint"}
+                className="text-sm text-muted-foreground"
+              >
                 {m[`${c}Hint`]}
               </span>
             </span>
             <input
               type="radio"
-              name="noise-color"
+              name={id}
+              id={id + c}
+              aria-label={m[c]}
+              aria-describedby={id + c + "Hint"}
               checked={c === color}
               onChange={() => {
                 setColor(c)
@@ -184,8 +188,11 @@ export default function NoiseGenerator({
       <div className="flex flex-wrap items-center gap-3 border-t pt-4">
         <Button
           className="h-auto min-h-12 min-w-32 whitespace-normal"
-          disabled={loading}
-          onClick={active ? stop : start}
+          aria-disabled={loading}
+          onClick={loading ? undefined : active ? stop : start}
+          onKeyDown={(e) => {
+            if (e.repeat && e.key === "Enter") e.preventDefault()
+          }}
         >
           {active ? <Square /> : <Play />}
           {active ? m.stop : m.start}

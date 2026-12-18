@@ -8,6 +8,7 @@ function fillNoise(buffer: AudioBuffer) {
   const brown = buffer.getChannelData(2)
   for (let i = 0; i < white.length; i++) white[i] = 2 * Math.random() - 1
   // Sum octave-spaced low-pass filters with equal energy per octave.
+  // The 20 Hz stage also supplies brown noise with a low-frequency cutoff.
   // Run the end of the loop through each filter first so its state wraps smoothly.
   for (let hz = 5; hz < rate / 2; hz *= 2) {
     const alpha = 1 - Math.exp((-2 * Math.PI * hz) / rate)
@@ -39,12 +40,12 @@ export function play(
 ) {
   // Use the output rate on common devices, but cap memory on high-rate interfaces.
   const rate = Math.min(48000, context.sampleRate)
-  const buffer = context.createBuffer(3, rate * 20, rate)
+  const buffer = context.createBuffer(colors.length, rate * 20, rate)
   fillNoise(buffer)
   const source = context.createBufferSource()
   source.buffer = buffer
   source.loop = true
-  const split = context.createChannelSplitter(3)
+  const split = context.createChannelSplitter(colors.length)
   source.connect(split)
   const level = context.createGain()
   level.gain.value = volume / 100
