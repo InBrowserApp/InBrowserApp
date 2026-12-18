@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { Fragment, useEffect, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { useFullscreenDialog } from "@workspace/ui/lib/use-fullscreen-dialog"
 import {
@@ -33,6 +33,8 @@ export default function BingoCaller({
   const { order, count } = round
   const done = count === game
   const calls = order.slice(0, count)
+  const perBand = game === 75 ? 15 : 10
+  const previous = calls.slice(-5, -1).reverse()
   const current = calls.at(-1)
   const marked = new Set(calls)
   const format = (n: number) => formatCall(n, game)
@@ -77,6 +79,13 @@ export default function BingoCaller({
     setRound(backup ?? empty)
     setError(false)
   }
+  const history = calls.map((n, index) => (
+    <Fragment key={n}>
+      {index > 0 && " · "}
+      <span className="inline-block whitespace-nowrap">{format(n)}</span>
+    </Fragment>
+  ))
+
   function display(expanded: boolean) {
     return (
       <fieldset
@@ -172,18 +181,15 @@ export default function BingoCaller({
               <span className="text-sm text-muted-foreground">{m.recent}</span>
               <div className="flex min-h-8 flex-wrap items-center justify-center gap-1 font-medium tabular-nums">
                 {count > 1
-                  ? calls
-                      .slice(-5, -1)
-                      .reverse()
-                      .map((n) => (
-                        <bdi
-                          dir="ltr"
-                          key={n}
-                          className="rounded border bg-background px-2 py-1"
-                        >
-                          {format(n)}
-                        </bdi>
-                      ))
+                  ? previous.map((n) => (
+                      <bdi
+                        dir="ltr"
+                        key={n}
+                        className="rounded border bg-background px-2 py-1"
+                      >
+                        {format(n)}
+                      </bdi>
+                    ))
                   : "—"}
               </div>
             </div>
@@ -200,11 +206,11 @@ export default function BingoCaller({
           dir="ltr"
           aria-hidden="true"
         >
-          {Array.from({ length: game === 75 ? 5 : 9 }, (_, i) => (
+          {Array.from({ length: game / perBand }, (_, i) => (
             <div key={i} className="bingo-band">
               {game === 75 && <span className="font-bold">{letters[i]}</span>}
-              {Array.from({ length: game === 75 ? 15 : 10 }, (_, j) => {
-                const n = i * (game === 75 ? 15 : 10) + j + 1
+              {Array.from({ length: perBand }, (_, j) => {
+                const n = i * perBand + j + 1
                 return (
                   <span
                     key={n}
@@ -224,7 +230,7 @@ export default function BingoCaller({
               {m.history}
             </summary>
             <p className="leading-8 tabular-nums" dir="ltr">
-              {calls.map(format).join(" · ") || "—"}
+              {count ? history : "—"}
             </p>
           </details>
           <Button

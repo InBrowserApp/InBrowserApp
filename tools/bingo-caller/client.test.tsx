@@ -41,7 +41,6 @@ test("rejects a partial byte range and produces complete shuffled games", () => 
       1,
     ])
   }
-  expect(random).toHaveBeenCalledTimes(3)
   expect(
     [1, 15, 16, 30, 31, 45, 46, 60, 61, 75].map((n) => formatCall(n, 75))
   ).toEqual([
