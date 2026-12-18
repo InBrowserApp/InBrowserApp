@@ -1,0 +1,21 @@
+{
+  "text": "Texte",
+  "words": "Mots de code",
+  "direction": "Sens de conversion",
+  "encode": "Texte vers mots de code",
+  "decode": "Mots de code vers texte",
+  "hint": "Utilisez A–Z, 0–9, des espaces ou ces symboles",
+  "decodeHint": "Séparez les mots par des espaces. Utilisez / entre les groupes.",
+  "chart": "Alphabet phonétique de l’OTAN",
+  "extra": "Chiffres et symboles",
+  "empty": "Saisissez du texte ou chargez l’exemple pour voir le résultat.",
+  "unsupported": "Caractère non pris en charge à la position {position}. Consultez le tableau.",
+  "unknown": "Mot de code inconnu à la position {position}. Vérifiez son orthographe.",
+  "long": "Utilisez au maximum 200 caractères de texte ou 2 500 caractères de mots de code.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Copie impossible",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "swap": "Utiliser le résultat comme entrée"
+}

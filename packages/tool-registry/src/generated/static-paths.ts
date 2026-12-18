@@ -55386,6 +55386,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "ar",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "de",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "en",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "es",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "fr",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "he",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "hi",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "id",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "it",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "ja",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "ko",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "ms",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "nl",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "no",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "pl",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "pt",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "ru",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "sv",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "th",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "tr",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "vi",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "zh-CN",
+  },
+  {
+    slug: "nato-phonetic-alphabet-translator",
+    language: "zh-TW",
+  },
+  {
     slug: "net-worth-calculator",
     language: "ar",
   },

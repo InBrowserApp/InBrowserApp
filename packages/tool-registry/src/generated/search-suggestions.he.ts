@@ -3013,6 +3013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "text",
+    name: "מתרגם האלפבית הפונטי של נאט״ו",
+    slug: "nato-phonetic-alphabet-translator",
+  },
+  {
     category: "finance",
     name: "מחשבון שווי נקי",
     slug: "net-worth-calculator",

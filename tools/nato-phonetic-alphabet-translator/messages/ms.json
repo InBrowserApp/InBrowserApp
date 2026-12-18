@@ -1,0 +1,21 @@
+{
+  "text": "Teks",
+  "words": "Perkataan kod",
+  "direction": "Arah terjemahan",
+  "encode": "Teks kepada perkataan kod",
+  "decode": "Perkataan kod kepada teks",
+  "hint": "Gunakan A–Z, 0–9, ruang atau simbol ini",
+  "decodeHint": "Pisahkan perkataan kod dengan ruang. Gunakan / antara kumpulan.",
+  "chart": "Abjad fonetik NATO",
+  "extra": "Digit dan simbol",
+  "empty": "Masukkan teks atau muat contoh untuk melihat hasil.",
+  "unsupported": "Aksara tidak disokong pada kedudukan {position}. Semak carta di bawah.",
+  "unknown": "Perkataan kod tidak dikenali pada kedudukan {position}. Semak ejaan di bawah.",
+  "long": "Gunakan sehingga 200 aksara teks atau 2,500 aksara perkataan kod.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "swap": "Gunakan hasil sebagai input"
+}

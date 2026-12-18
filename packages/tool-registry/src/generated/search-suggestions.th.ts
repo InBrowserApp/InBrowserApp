@@ -3013,6 +3013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "text",
+    name: "ตัวแปลงอักษรสะกดคำ NATO",
+    slug: "nato-phonetic-alphabet-translator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณความมั่งคั่งสุทธิ",
     slug: "net-worth-calculator",

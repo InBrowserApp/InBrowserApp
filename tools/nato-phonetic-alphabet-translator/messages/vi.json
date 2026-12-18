@@ -1,0 +1,21 @@
+{
+  "text": "Văn bản",
+  "words": "Từ mã",
+  "direction": "Chiều chuyển đổi",
+  "encode": "Văn bản sang từ mã",
+  "decode": "Từ mã sang văn bản",
+  "hint": "Dùng A–Z, 0–9, dấu cách hoặc các ký hiệu này",
+  "decodeHint": "Ngăn cách các từ mã bằng dấu cách, các nhóm bằng /.",
+  "chart": "Bảng chữ cái ngữ âm NATO",
+  "extra": "Chữ số và ký hiệu",
+  "empty": "Nhập văn bản hoặc tải ví dụ để xem kết quả.",
+  "unsupported": "Ký tự ở vị trí {position} không được hỗ trợ. Hãy xem bảng bên dưới.",
+  "unknown": "Không nhận diện được từ mã ở vị trí {position}. Hãy kiểm tra cách viết bên dưới.",
+  "long": "Nhập tối đa 200 ký tự văn bản hoặc 2.500 ký tự từ mã.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "swap": "Dùng kết quả làm đầu vào"
+}

@@ -1,0 +1,21 @@
+{
+  "text": "Tekst",
+  "words": "Codewoorden",
+  "direction": "Vertaalrichting",
+  "encode": "Tekst naar codewoorden",
+  "decode": "Codewoorden naar tekst",
+  "hint": "Gebruik A–Z, 0–9, spaties of deze tekens",
+  "decodeHint": "Scheid codewoorden met spaties en groepen met /.",
+  "chart": "NAVO-spellingsalfabet",
+  "extra": "Cijfers en tekens",
+  "empty": "Voer tekst in of laad het voorbeeld om het resultaat te zien.",
+  "unsupported": "Niet-ondersteund teken op positie {position}. Bekijk het overzicht hieronder.",
+  "unknown": "Onbekend codewoord op positie {position}. Controleer de spelling hieronder.",
+  "long": "Gebruik maximaal 200 teksttekens of 2.500 tekens aan codewoorden.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "swap": "Resultaat als invoer gebruiken"
+}

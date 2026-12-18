@@ -1,0 +1,21 @@
+{
+  "text": "Teks",
+  "words": "Kata kode",
+  "direction": "Arah penerjemahan",
+  "encode": "Teks ke kata kode",
+  "decode": "Kata kode ke teks",
+  "hint": "Gunakan A–Z, 0–9, spasi, atau simbol berikut",
+  "decodeHint": "Pisahkan kata kode dengan spasi. Gunakan / di antara kelompok.",
+  "chart": "Alfabet fonetik NATO",
+  "extra": "Angka dan simbol",
+  "empty": "Masukkan teks atau muat contoh untuk melihat hasil.",
+  "unsupported": "Karakter tidak didukung pada posisi {position}. Periksa tabel di bawah.",
+  "unknown": "Kata kode tidak dikenal pada posisi {position}. Periksa ejaannya di bawah.",
+  "long": "Gunakan maksimal 200 karakter teks atau 2.500 karakter kata kode.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "swap": "Gunakan hasil sebagai masukan"
+}
