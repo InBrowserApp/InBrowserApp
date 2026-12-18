@@ -1,0 +1,21 @@
+{
+  "names": "Nama murid",
+  "hint": "Satu nama setiap baris. Mengedit senarai atau grid menetapkan semula susunan dan kunci.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "rows": "Baris",
+  "columns": "Tempat duduk setiap baris",
+  "count": "{names} murid · {seats} tempat duduk",
+  "overflow": "Tambah tempat duduk atau pendekkan senarai. Grid memuatkan sehingga 64 murid.",
+  "long": "Gunakan sehingga 16 aksara setiap nama. Sesetengah simbol dikira sebagai beberapa aksara.",
+  "shuffle": "Acak tempat duduk",
+  "front": "Hadapan kelas",
+  "seat": "Tempat duduk {n}",
+  "empty": "Kosong",
+  "locked": "Dikunci",
+  "lock": "Kunci tempat duduk",
+  "unlock": "Buka kunci",
+  "help": "Pilih dua tempat duduk yang tidak dikunci untuk menukar kedudukannya. Pilih satu untuk mengunci atau membuka kunci.",
+  "paper": "Saiz kertas",
+  "print": "Cetak atau simpan PDF"
+}

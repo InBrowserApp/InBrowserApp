@@ -19899,6 +19899,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "classroom-seating-chart-maker",
+    category: "random",
+    secondaryCategories: ["pdf"],
+    icon: "layout-grid",
+    tags: [
+      "classroom seating chart",
+      "random seating plan",
+      "student seating arrangement",
+      "desk layout",
+      "seat generator",
+      "teacher",
+      "printable",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "صانع مخطط جلوس الفصل",
+        description:
+          "الصق قائمة الفصل لإنشاء مخطط جلوس قابل للطباعة. وزّع الطلاب عشوائياً، وبدّل المقاعد وثبّتها، ثم اطبع المخطط أو احفظه PDF.",
+      },
+      de: {
+        name: "Sitzplan für die Klasse erstellen",
+        description:
+          "Erstelle aus einer Klassenliste einen druckbaren Sitzplan. Mische die Plätze, tausche und sperre sie und drucke den Plan oder speichere ihn als PDF.",
+      },
+      en: {
+        name: "Classroom Seating Chart Maker",
+        description:
+          "Paste a class list to make a printable seating chart. Shuffle students, swap desks, lock seats and print the classroom layout or save it as a PDF.",
+      },
+      es: {
+        name: "Creador de planos de asientos para clase",
+        description:
+          "Pega una lista de alumnos para crear un plano imprimible. Mezcla alumnos, intercambia pupitres, bloquea asientos e imprime o guarda el plano en PDF.",
+      },
+      fr: {
+        name: "Créateur de plan de classe",
+        description:
+          "Collez une liste d’élèves pour créer un plan de classe imprimable. Mélangez les élèves, échangez les places, verrouillez-les et imprimez le plan ou enregistrez-le en PDF.",
+      },
+      he: {
+        name: "יוצר מפת ישיבה לכיתה",
+        description:
+          "הדביקו רשימת תלמידים ליצירת מפת ישיבה להדפסה. ערבבו תלמידים, החליפו מקומות, נעלו מושבים והדפיסו או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "कक्षा बैठक व्यवस्था चार्ट मेकर",
+        description:
+          "कक्षा सूची पेस्ट करके प्रिंट योग्य बैठक चार्ट बनाएँ। छात्रों को फेरें, सीटें बदलें, लॉक करें और चार्ट प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Denah Tempat Duduk Kelas",
+        description:
+          "Tempel daftar kelas untuk membuat denah tempat duduk siap cetak. Acak siswa, tukar dan kunci kursi, lalu cetak denah atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Creatore di piantine dei posti in classe",
+        description:
+          "Incolla l’elenco degli studenti per creare una piantina stampabile. Mescola gli studenti, scambia e blocca i posti, poi stampa o salva il piano in PDF.",
+      },
+      ja: {
+        name: "教室の座席表作成",
+        description:
+          "クラス名簿を貼り付けて印刷用の座席表を作成。席のシャッフル、交換、固定ができ、印刷やPDF保存もできます。",
+      },
+      ko: {
+        name: "교실 자리 배치표 만들기",
+        description:
+          "학급 명단을 붙여 넣어 인쇄할 자리 배치표를 만드세요. 자리를 섞거나 교환하고 고정한 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Pelan Tempat Duduk Kelas",
+        description:
+          "Tampal senarai kelas untuk membuat pelan tempat duduk yang boleh dicetak. Acak murid, tukar dan kunci tempat duduk, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Klassenplattegrond maken",
+        description:
+          "Maak van een klassenlijst een afdrukbare plattegrond. Hussel leerlingen, wissel plaatsen, zet plaatsen vast en druk af of sla op als pdf.",
+      },
+      no: {
+        name: "Lag sitteplan for klassen",
+        description:
+          "Lim inn klasselisten og lag en utskrivbar sitteplan. Bland elever, bytt og lås plasser, og skriv ut eller lagre planen som PDF.",
+      },
+      pl: {
+        name: "Generator planu miejsc w klasie",
+        description:
+          "Wklej listę uczniów i utwórz plan miejsc do wydrukowania. Losuj, zamieniaj i blokuj miejsca oraz drukuj plan lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Criador de mapa de sala de aula",
+        description:
+          "Cole uma lista de alunos para criar um mapa de sala imprimível. Embaralhe alunos, troque carteiras, bloqueie lugares e imprima ou salve o mapa em PDF.",
+      },
+      ru: {
+        name: "План рассадки в классе",
+        description:
+          "Вставьте список класса и создайте план рассадки для печати. Перемешивайте учеников, меняйте и закрепляйте места, печатайте план или сохраняйте его в PDF.",
+      },
+      sv: {
+        name: "Skapa placeringsschema för klassrummet",
+        description:
+          "Klistra in klasslistan och skapa ett utskrivbart placeringsschema. Blanda elever, byt och lås platser och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "สร้างผังที่นั่งในห้องเรียน",
+        description:
+          "วางรายชื่อนักเรียนเพื่อสร้างผังที่นั่งสำหรับพิมพ์ สุ่มที่นั่ง สลับโต๊ะ ล็อกที่นั่ง แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Sınıf Oturma Planı Oluşturucu",
+        description:
+          "Yazdırılabilir bir oturma planı oluşturmak için sınıf listesini yapıştırın. Öğrencileri karıştırın, sıraları değiştirin, yerleri kilitleyin ve planı yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ chỗ ngồi lớp học",
+        description:
+          "Dán danh sách lớp để tạo sơ đồ chỗ ngồi có thể in. Xáo vị trí, đổi bàn, khóa chỗ và in hoặc lưu sơ đồ dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "教室座位表生成器",
+        description:
+          "粘贴班级名单，生成可打印的座位表。随机安排学生、交换桌位、锁定座位，并打印布局或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "教室座位表產生器",
+        description:
+          "貼上班級名單，產生可列印的座位表。隨機安排學生、交換桌位、鎖定座位，並列印配置或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "click-speed-test",
     category: "games",
     secondaryCategories: ["device"],

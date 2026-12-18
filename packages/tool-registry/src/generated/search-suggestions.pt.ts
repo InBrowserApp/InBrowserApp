@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cityhash64-hash-text-or-file",
   },
   {
+    category: "random",
+    name: "Criador de mapa de sala de aula",
+    slug: "classroom-seating-chart-maker",
+  },
+  {
     category: "games",
     name: "Teste de velocidade de clique (CPS)",
     slug: "click-speed-test",

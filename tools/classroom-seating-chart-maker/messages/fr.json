@@ -1,0 +1,21 @@
+{
+  "names": "Noms des élèves",
+  "hint": "Un nom par ligne. Modifier la liste ou la grille réinitialise les places et les verrouillages.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "rows": "Rangées",
+  "columns": "Places par rangée",
+  "count": "{names} élèves · {seats} places",
+  "overflow": "Ajoutez des places ou raccourcissez la liste. La grille peut accueillir 64 élèves au maximum.",
+  "long": "Utilisez 16 caractères maximum par nom. Certains symboles comptent pour plusieurs caractères.",
+  "shuffle": "Mélanger les places",
+  "front": "Avant de la classe",
+  "seat": "Place {n}",
+  "empty": "Vide",
+  "locked": "Verrouillée",
+  "lock": "Verrouiller la place",
+  "unlock": "Déverrouiller la place",
+  "help": "Sélectionnez deux places déverrouillées pour les échanger. Sélectionnez une place pour la verrouiller ou la déverrouiller.",
+  "paper": "Format du papier",
+  "print": "Imprimer ou enregistrer en PDF"
+}

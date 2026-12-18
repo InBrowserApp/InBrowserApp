@@ -1,0 +1,21 @@
+{
+  "names": "Namen van leerlingen",
+  "hint": "Eén naam per regel. Wijzigingen in lijst of raster zetten de indeling en vergrendelingen terug.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "rows": "Rijen",
+  "columns": "Plaatsen per rij",
+  "count": "{names} leerlingen · {seats} plaatsen",
+  "overflow": "Voeg plaatsen toe of kort de lijst in. Het raster biedt plaats aan maximaal 64 leerlingen.",
+  "long": "Gebruik maximaal 16 tekens per naam. Sommige symbolen tellen als meerdere tekens.",
+  "shuffle": "Plaatsen husselen",
+  "front": "Voorkant van het lokaal",
+  "seat": "Plaats {n}",
+  "empty": "Leeg",
+  "locked": "Vergrendeld",
+  "lock": "Plaats vergrendelen",
+  "unlock": "Plaats ontgrendelen",
+  "help": "Selecteer twee ontgrendelde plaatsen om te wisselen. Selecteer één plaats om deze te vergrendelen of ontgrendelen.",
+  "paper": "Papierformaat",
+  "print": "Afdrukken of pdf opslaan"
+}

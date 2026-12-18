@@ -1,0 +1,21 @@
+{
+  "names": "Elevnavn",
+  "hint": "Ett navn per linje. Endring av listen eller rutenettet nullstiller plassering og låser.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "rows": "Rader",
+  "columns": "Plasser per rad",
+  "count": "{names} elever · {seats} plasser",
+  "overflow": "Legg til plasser eller kort ned listen. Rutenettet har plass til høyst 64 elever.",
+  "long": "Bruk høyst 16 tegn per navn. Noen symboler teller som flere tegn.",
+  "shuffle": "Bland plasser",
+  "front": "Foran i klasserommet",
+  "seat": "Plass {n}",
+  "empty": "Tom",
+  "locked": "Låst",
+  "lock": "Lås plass",
+  "unlock": "Lås opp plass",
+  "help": "Velg to ulåste plasser for å bytte dem. Velg én plass for å låse eller låse opp.",
+  "paper": "Papirstørrelse",
+  "print": "Skriv ut eller lagre PDF"
+}

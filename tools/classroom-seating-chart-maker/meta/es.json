@@ -1,0 +1,4 @@
+{
+  "name": "Creador de planos de asientos para clase",
+  "description": "Pega una lista de alumnos para crear un plano imprimible. Mezcla alumnos, intercambia pupitres, bloquea asientos e imprime o guarda el plano en PDF."
+}

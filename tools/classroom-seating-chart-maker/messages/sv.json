@@ -1,0 +1,21 @@
+{
+  "names": "Elevernas namn",
+  "hint": "Ett namn per rad. Ändringar i listan eller rutnätet återställer placering och lås.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "rows": "Rader",
+  "columns": "Platser per rad",
+  "count": "{names} elever · {seats} platser",
+  "overflow": "Lägg till platser eller korta listan. Rutnätet rymmer högst 64 elever.",
+  "long": "Använd högst 16 tecken per namn. Vissa symboler räknas som flera tecken.",
+  "shuffle": "Blanda platser",
+  "front": "Fram i klassrummet",
+  "seat": "Plats {n}",
+  "empty": "Tom",
+  "locked": "Låst",
+  "lock": "Lås plats",
+  "unlock": "Lås upp plats",
+  "help": "Välj två olåsta platser för att byta dem. Välj en plats för att låsa eller låsa upp den.",
+  "paper": "Pappersstorlek",
+  "print": "Skriv ut eller spara PDF"
+}

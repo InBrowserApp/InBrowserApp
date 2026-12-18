@@ -1,0 +1,21 @@
+{
+  "names": "Tên học sinh",
+  "hint": "Mỗi dòng một tên. Sửa danh sách hoặc lưới sẽ đặt lại chỗ ngồi và khóa.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "rows": "Số hàng",
+  "columns": "Số chỗ mỗi hàng",
+  "count": "{names} học sinh · {seats} chỗ",
+  "overflow": "Thêm chỗ hoặc rút ngắn danh sách. Lưới chứa tối đa 64 học sinh.",
+  "long": "Mỗi tên tối đa 16 ký tự. Một số ký hiệu được tính là nhiều ký tự.",
+  "shuffle": "Xáo chỗ ngồi",
+  "front": "Phía trước lớp",
+  "seat": "Chỗ {n}",
+  "empty": "Trống",
+  "locked": "Đã khóa",
+  "lock": "Khóa chỗ",
+  "unlock": "Mở khóa",
+  "help": "Chọn hai chỗ chưa khóa để đổi chỗ. Chọn một chỗ để khóa hoặc mở khóa.",
+  "paper": "Khổ giấy",
+  "print": "In hoặc lưu PDF"
+}

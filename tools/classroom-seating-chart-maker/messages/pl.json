@@ -1,0 +1,21 @@
+{
+  "names": "Imiona uczniów",
+  "hint": "Jedno imię w wierszu. Edycja listy lub siatki resetuje rozmieszczenie i blokady.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "rows": "Rzędy",
+  "columns": "Miejsca w rzędzie",
+  "count": "Uczniowie: {names} · miejsca: {seats}",
+  "overflow": "Dodaj miejsca lub skróć listę. Siatka mieści maksymalnie 64 uczniów.",
+  "long": "Użyj maksymalnie 16 znaków na imię. Niektóre symbole liczą się jako kilka znaków.",
+  "shuffle": "Losuj miejsca",
+  "front": "Przód klasy",
+  "seat": "Miejsce {n}",
+  "empty": "Puste",
+  "locked": "Zablokowane",
+  "lock": "Zablokuj miejsce",
+  "unlock": "Odblokuj miejsce",
+  "help": "Wybierz dwa odblokowane miejsca, aby je zamienić. Wybierz jedno, aby je zablokować lub odblokować.",
+  "paper": "Rozmiar papieru",
+  "print": "Drukuj lub zapisz PDF"
+}

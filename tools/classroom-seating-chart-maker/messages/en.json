@@ -1,0 +1,21 @@
+{
+  "names": "Student names",
+  "hint": "One name per line. Editing the list or grid resets seating and locks.",
+  "clear": "Clear",
+  "example": "Load example",
+  "rows": "Rows",
+  "columns": "Seats per row",
+  "count": "{names} students · {seats} seats",
+  "overflow": "Add more seats or shorten the list. The grid holds up to 64 students.",
+  "long": "Use up to 16 characters per name. Some symbols count as multiple characters.",
+  "shuffle": "Shuffle seats",
+  "front": "Front of classroom",
+  "seat": "Seat {n}",
+  "empty": "Empty",
+  "locked": "Locked",
+  "lock": "Lock seat",
+  "unlock": "Unlock seat",
+  "help": "Select two unlocked seats to swap them. Select one seat to lock or unlock it.",
+  "paper": "Paper size",
+  "print": "Print or save PDF"
+}

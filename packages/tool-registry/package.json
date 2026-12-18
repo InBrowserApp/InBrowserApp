@@ -160,6 +160,7 @@
     "@tool/circle-calculator": "workspace:*",
     "@tool/circle-image-cropper": "workspace:*",
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
+    "@tool/classroom-seating-chart-maker": "workspace:*",
     "@tool/click-speed-test": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",
