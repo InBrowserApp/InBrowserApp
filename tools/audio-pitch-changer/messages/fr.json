@@ -2,7 +2,7 @@
   "chooseFile": "Choisir un fichier audio",
   "changeFile": "Changer de fichier",
   "dropHint": "Ou déposez un fichier audio ici",
-  "privacy": "L’audio reste sur votre appareil.",
+  "privacy": "L’audio reste sur votre appareil. La sortie WAV peut durer jusqu’à 10 minutes.",
   "example": "Essayer un carillon à trois notes",
   "shift": "Décalage de hauteur (demi-tons)",
   "lower": "Baisser d’un demi-ton",
@@ -18,5 +18,6 @@
   "download": "Télécharger le WAV",
   "error": "Impossible de modifier la hauteur. Essayez un extrait plus long ou un autre fichier audio.",
   "tooLong": "La sortie dépasse 10 minutes. Coupez l’enregistrement ou choisissez un extrait plus court.",
-  "noPreview": "Votre navigateur ne peut pas lire le fichier original. Vous pouvez tout de même écouter le WAV transposé."
+  "noPreview": "Votre navigateur ne peut pas lire le fichier original. Vous pouvez tout de même écouter le WAV transposé.",
+  "short": "Les extraits très courts peuvent perdre une partie de leur fin. Écoutez-les avant de télécharger."
 }

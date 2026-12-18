@@ -2,7 +2,7 @@
   "chooseFile": "Pilih file audio",
   "changeFile": "Ganti file",
   "dropHint": "Atau jatuhkan file audio di sini",
-  "privacy": "Audio tetap di perangkat Anda.",
+  "privacy": "Audio tetap di perangkat Anda. Hasil WAV maksimal 10 menit.",
   "example": "Coba denting tiga nada",
   "shift": "Pergeseran nada (setengah nada)",
   "lower": "Turunkan satu setengah nada",
@@ -18,5 +18,6 @@
   "download": "Unduh WAV",
   "error": "Nada tidak dapat diubah. Coba klip yang lebih panjang atau file audio lain.",
   "tooLong": "Hasil melebihi 10 menit. Pangkas rekaman atau pilih klip lebih pendek.",
-  "noPreview": "Browser tidak dapat memutar file asli. Anda masih dapat mendengarkan WAV dengan nada yang diubah."
+  "noPreview": "Browser tidak dapat memutar file asli. Anda masih dapat mendengarkan WAV dengan nada yang diubah.",
+  "short": "Klip yang sangat pendek dapat kehilangan sebagian akhir. Dengarkan sebelum mengunduh."
 }

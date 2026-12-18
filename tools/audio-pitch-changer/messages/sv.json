@@ -2,7 +2,7 @@
   "chooseFile": "Välj en ljudfil",
   "changeFile": "Byt fil",
   "dropHint": "Eller släpp en ljudfil här",
-  "privacy": "Ljudet stannar på din enhet.",
+  "privacy": "Ljudet stannar på din enhet. WAV-resultatet kan vara upp till 10 minuter.",
   "example": "Prova en klang med tre toner",
   "shift": "Tonhöjdsändring (halvtoner)",
   "lower": "Sänk en halvton",
@@ -18,5 +18,6 @@
   "download": "Ladda ner WAV",
   "error": "Tonhöjden kunde inte ändras. Prova ett längre klipp eller en annan ljudfil.",
   "tooLong": "Resultatet är längre än 10 minuter. Klipp inspelningen eller välj ett kortare klipp.",
-  "noPreview": "Webbläsaren kan inte spela originalfilen. Du kan ändå lyssna på den ändrade WAV-filen."
+  "noPreview": "Webbläsaren kan inte spela originalfilen. Du kan ändå lyssna på den ändrade WAV-filen.",
+  "short": "Mycket korta klipp kan förlora en del av slutet. Lyssna före nedladdning."
 }

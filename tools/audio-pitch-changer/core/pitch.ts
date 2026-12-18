@@ -55,8 +55,12 @@ export async function changePitch(
     const header = new DataView(bytes.buffer, bytes.byteOffset, 44)
     if (header.getUint32(36) !== 0x64617461) return "error"
     const channels = header.getUint16(22, true)
-    if (bytes.length > 44 + limit * channels * 2) return "tooLong"
-    return new Blob([bytes], { type: "audio/wav" })
+    const frames = (bytes.length - 44) / (channels * 2)
+    if (frames > limit) return "tooLong"
+    return {
+      audio: new Blob([bytes], { type: "audio/wav" }),
+      short: frames < rate,
+    }
   } finally {
     close()
   }

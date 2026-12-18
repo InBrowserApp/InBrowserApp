@@ -2,7 +2,7 @@
   "chooseFile": "Pilih fail audio",
   "changeFile": "Tukar fail",
   "dropHint": "Atau lepaskan fail audio di sini",
-  "privacy": "Audio kekal pada peranti anda.",
+  "privacy": "Audio kekal pada peranti anda. Output WAV sehingga 10 minit.",
   "example": "Cuba dentingan tiga nada",
   "shift": "Anjakan nada (semiton)",
   "lower": "Turunkan satu semiton",
@@ -18,5 +18,6 @@
   "download": "Muat turun WAV",
   "error": "Nada tidak dapat diubah. Cuba klip yang lebih panjang atau fail audio lain.",
   "tooLong": "Output melebihi 10 minit. Pangkas rakaman atau pilih klip lebih pendek.",
-  "noPreview": "Pelayar tidak dapat memainkan fail asal. Anda masih boleh mendengar WAV dengan nada yang diubah."
+  "noPreview": "Pelayar tidak dapat memainkan fail asal. Anda masih boleh mendengar WAV dengan nada yang diubah.",
+  "short": "Klip yang sangat pendek mungkin kehilangan sebahagian penghujungnya. Dengarkan sebelum memuat turun."
 }

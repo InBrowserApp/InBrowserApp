@@ -2,7 +2,7 @@
   "chooseFile": "Kies een audiobestand",
   "changeFile": "Bestand wijzigen",
   "dropHint": "Of zet hier een audiobestand neer",
-  "privacy": "De audio blijft op je apparaat.",
+  "privacy": "De audio blijft op je apparaat. WAV-uitvoer tot 10 minuten.",
   "example": "Probeer een geluid met drie tonen",
   "shift": "Toonhoogteverschuiving (halve tonen)",
   "lower": "Eén halve toon lager",
@@ -18,5 +18,6 @@
   "download": "WAV downloaden",
   "error": "De toonhoogte kon niet worden gewijzigd. Probeer een langer fragment of een ander audiobestand.",
   "tooLong": "Het resultaat duurt langer dan 10 minuten. Knip de opname bij of kies een korter fragment.",
-  "noPreview": "Je browser kan het oorspronkelijke bestand niet afspelen. Je kunt de aangepaste WAV wel beluisteren."
+  "noPreview": "Je browser kan het oorspronkelijke bestand niet afspelen. Je kunt de aangepaste WAV wel beluisteren.",
+  "short": "Bij zeer korte fragmenten kan een deel van het einde wegvallen. Luister vóór het downloaden."
 }

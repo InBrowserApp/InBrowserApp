@@ -2,7 +2,7 @@
   "chooseFile": "Scegli un file audio",
   "changeFile": "Cambia file",
   "dropHint": "Oppure trascina qui un file audio",
-  "privacy": "L’audio rimane sul dispositivo.",
+  "privacy": "L’audio rimane sul dispositivo. Il WAV risultante può durare fino a 10 minuti.",
   "example": "Prova un suono a tre note",
   "shift": "Variazione di altezza (semitoni)",
   "lower": "Abbassa di un semitono",
@@ -18,5 +18,6 @@
   "download": "Scarica WAV",
   "error": "Impossibile cambiare l’altezza. Prova un brano più lungo o un altro file audio.",
   "tooLong": "Il risultato supera 10 minuti. Taglia la registrazione o scegli una clip più breve.",
-  "noPreview": "Il browser non può riprodurre il file originale. Puoi comunque ascoltare il WAV trasposto."
+  "noPreview": "Il browser non può riprodurre il file originale. Puoi comunque ascoltare il WAV trasposto.",
+  "short": "Le clip molto brevi possono perdere parte della fine. Ascoltale prima di scaricarle."
 }

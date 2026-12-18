@@ -25,6 +25,7 @@ export default function AudioPitchChanger({
   const [file, setFile] = useState<File>()
   const [shift, setShift] = useState(-2)
   const [result, setResult] = useState<Result>()
+  const output = typeof result === "object" ? result : null
   const busy = result === "processing"
   const label = shift > 0 ? "+" + shift : String(shift)
   const tone = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }).format(
@@ -70,9 +71,10 @@ export default function AudioPitchChanger({
               <label className="text-sm font-medium" htmlFor={id}>
                 {m.shift}
               </label>
-              <bdi dir="ltr" className="font-semibold tabular-nums">
-                {label}
-              </bdi>
+              <output htmlFor={id} className="font-semibold tabular-nums">
+                <span className="sr-only">{m.shift} </span>
+                <bdi dir="ltr">{label}</bdi>
+              </output>
             </div>
             <div className="flex items-center gap-3" dir="ltr">
               <Button
@@ -114,31 +116,28 @@ export default function AudioPitchChanger({
                   440 Hz → {tone} Hz
                 </bdi>
               </p>
-              {busy ? (
+              {!output && (
                 <Button
-                  variant="outline"
-                  className="min-h-11 max-sm:w-full"
-                  onClick={cancel}
-                >
-                  <LoaderCircle
-                    aria-hidden="true"
-                    className="motion-safe:animate-spin"
-                  />
-                  {m.cancel}
-                </Button>
-              ) : result instanceof Blob ? null : (
-                <Button
+                  variant={busy ? "outline" : "default"}
                   className="h-auto min-h-11 whitespace-normal max-sm:w-full"
                   disabled={!shift}
-                  onClick={() => void process(file)}
+                  onClick={busy ? cancel : () => void process(file)}
                 >
-                  {m.apply}
+                  {busy && (
+                    <LoaderCircle
+                      aria-hidden="true"
+                      className="motion-safe:animate-spin"
+                    />
+                  )}
+                  {busy ? m.cancel : m.apply}
                 </Button>
               )}
             </div>
             <p
               className={
-                busy || !shift ? "text-sm text-muted-foreground" : "sr-only"
+                busy || !shift || output?.short
+                  ? "text-sm text-muted-foreground"
+                  : "sr-only"
               }
               role="status"
             >
@@ -146,8 +145,10 @@ export default function AudioPitchChanger({
                 ? m.processing
                 : !shift
                   ? m.unchanged
-                  : result instanceof Blob
-                    ? m.ready
+                  : output
+                    ? output.short
+                      ? m.short
+                      : m.ready
                     : null}
             </p>
             {(result === "error" || result === "tooLong") && (
@@ -158,10 +159,10 @@ export default function AudioPitchChanger({
           </ToolPanelCardContent>
         </ToolPanelCard>
       )}
-      {file && result instanceof Blob && (
+      {file && output && (
         <AudioComparison
           file={file}
-          output={result}
+          output={output.audio}
           suffix={"pitch" + label}
           messages={m}
         />

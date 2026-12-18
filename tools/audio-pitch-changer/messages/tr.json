@@ -2,7 +2,7 @@
   "chooseFile": "Ses dosyası seç",
   "changeFile": "Dosyayı değiştir",
   "dropHint": "Veya buraya bir ses dosyası bırakın",
-  "privacy": "Ses cihazınızda kalır.",
+  "privacy": "Ses cihazınızda kalır. WAV çıktısı en fazla 10 dakika olabilir.",
   "example": "Üç notalı bir ses deneyin",
   "shift": "Perde değişimi (yarım ses)",
   "lower": "Bir yarım ses düşür",
@@ -18,5 +18,6 @@
   "download": "WAV indir",
   "error": "Sesin perdesi değiştirilemedi. Daha uzun bir kayıt veya başka bir ses dosyası deneyin.",
   "tooLong": "Çıktı 10 dakikayı aşıyor. Kaydı kırpın veya daha kısa bir kayıt seçin.",
-  "noPreview": "Tarayıcınız orijinal dosyayı çalamıyor. Yine de perdesi değiştirilmiş WAV dosyasını dinleyebilirsiniz."
+  "noPreview": "Tarayıcınız orijinal dosyayı çalamıyor. Yine de perdesi değiştirilmiş WAV dosyasını dinleyebilirsiniz.",
+  "short": "Çok kısa kayıtların sonunun bir kısmı kaybolabilir. İndirmeden önce dinleyin."
 }

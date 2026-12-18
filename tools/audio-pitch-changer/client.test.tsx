@@ -1,3 +1,4 @@
+/// <reference lib="es2024.promise" />
 import {
   act,
   cleanup,
@@ -50,6 +51,7 @@ test("compensates the rounded sample rate and discards outdated downloads", asyn
   expect(screen.getByText(/392 Hz/)).toBeTruthy()
   click(m.apply)
   const link = await screen.findByRole("link")
+  expect(screen.getByText(m.short)).toBeTruthy()
   expect(link.getAttribute("download")).toBe("chime-pitch-2.wav")
   expect(ffmpeg.exec.mock.calls[0]![0]).toContain(
     "aresample=48000,asetrate=42763,aresample=48000,atempo=" +
@@ -64,24 +66,28 @@ test("compensates the rounded sample rate and discards outdated downloads", asyn
   expect(screen.getByText(m.unchanged)).toBeTruthy()
   click(m.lower)
   fireEvent.change(screen.getByRole("slider"), { target: { value: "12" } })
+  expect(screen.getByText("+12").closest("output")?.textContent).toBe(
+    m.shift + " +12"
+  )
+  ffmpeg.readFile.mockResolvedValueOnce(
+    new Uint8Array(encodeWav([new Float32Array(48000)], 48000, 0))
+  )
   expect(button(m.higher).disabled).toBe(true)
   click(m.apply)
   expect((await screen.findByRole("link")).getAttribute("download")).toBe(
     "chime-pitch+12.wav"
   )
+  expect(screen.queryByText(m.short)).toBeNull()
+  expect(screen.getByText(m.ready)).toBeTruthy()
   expect(ffmpeg.exec.mock.calls[1]![0]).toContainEqual(
     expect.stringContaining("asetrate=96000,aresample=48000,atempo=0.5")
   )
 })
 test("aborts rendering, reports codec failures and accepts another file", async () => {
   const { ffmpeg } = engine()
-  let finish!: (n: number) => void
+  const { promise, resolve: finish } = Promise.withResolvers<number>()
   ffmpeg.exec
-    .mockReturnValueOnce(
-      new Promise<number>((resolve) => {
-        finish = resolve
-      })
-    )
+    .mockReturnValueOnce(promise)
     .mockRejectedValueOnce(new Error("decode"))
   const replace = setup()
   click(m.apply)

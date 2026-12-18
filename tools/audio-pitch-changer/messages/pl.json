@@ -2,7 +2,7 @@
   "chooseFile": "Wybierz plik audio",
   "changeFile": "Zmień plik",
   "dropHint": "Lub upuść plik audio tutaj",
-  "privacy": "Dźwięk pozostaje na Twoim urządzeniu.",
+  "privacy": "Dźwięk pozostaje na Twoim urządzeniu. Wynik WAV może trwać do 10 minut.",
   "example": "Wypróbuj dźwięk z trzema tonami",
   "shift": "Zmiana wysokości (półtony)",
   "lower": "Obniż o półton",
@@ -18,5 +18,6 @@
   "download": "Pobierz WAV",
   "error": "Nie udało się zmienić wysokości dźwięku. Spróbuj użyć dłuższego fragmentu lub innego pliku audio.",
   "tooLong": "Wynik trwa ponad 10 minut. Przytnij nagranie lub wybierz krótszy fragment.",
-  "noPreview": "Przeglądarka nie może odtworzyć oryginału. Nadal możesz odsłuchać zmieniony WAV."
+  "noPreview": "Przeglądarka nie może odtworzyć oryginału. Nadal możesz odsłuchać zmieniony WAV.",
+  "short": "Bardzo krótkie fragmenty mogą utracić część końcówki. Odsłuchaj je przed pobraniem."
 }
