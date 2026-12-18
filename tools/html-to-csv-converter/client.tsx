@@ -27,8 +27,10 @@ export default function HtmlToCsvConverter({
   const area = useRef<HTMLTextAreaElement>(null)
   const [request, setRequest] = useState({ source: "", index: 0 })
   const { source, index } = request
-  const [labels, setLabels] = useState<string[]>([])
+  const hasSource = !!source.trim()
   const [result, setResult] = useState<Result>()
+  const labels = result?.labels ?? []
+  const current = result && index >= labels.length ? 0 : index
   const [issue, setIssue] = useState<"readError" | "error" | "large">()
   const [reading, setReading] = useState(false)
   const task = useTextFileImport(async (file) =>
@@ -41,36 +43,27 @@ export default function HtmlToCsvConverter({
       })
   )
   const convert = useEffectEvent(() => {
-    run(
-      request,
-      (reply) => {
-        setResult(reply)
-        setLabels(reply.labels)
-      },
-      () => setIssue("error")
-    )
+    run(request, setResult, () => setIssue("error"))
   })
   useEffect(() => {
-    if (reading || !request.source.trim() || issue) return
+    if (reading || !hasSource || issue) return
     const timer = window.setTimeout(convert, 120)
     return () => {
       window.clearTimeout(timer)
       cancel()
     }
-  }, [request, reading, issue, cancel])
-  function edit(value: string) {
+  }, [request, hasSource, reading, issue, cancel])
+  function edit(value: string, selection = 0) {
     task.cancel()
     setReading(false)
     const large = value.length > limit || new Blob([value]).size > limit
     setIssue(large ? "large" : undefined)
-    setRequest({ source: value, index: 0 })
+    setRequest({ source: value, index: value.trim() ? selection : 0 })
     setResult(undefined)
-    setLabels([])
   }
   function open(file: File) {
     task.cancel()
     setResult(undefined)
-    setLabels([])
     setIssue(file.size > limit ? "large" : undefined)
     setReading(file.size <= limit)
     if (file.size > limit) return
@@ -81,7 +74,7 @@ export default function HtmlToCsvConverter({
   }
   const data = result?.data
   const error = issue ?? result?.error
-  const clear = source || reading || issue
+  const clear = hasSource || reading || issue
   const sample = `<table>
   <tr><th>${m.item}</th><th>${m.quantity}</th></tr>
   <tr><td>${m.tea}</td><td>2</td></tr>
@@ -133,25 +126,27 @@ export default function HtmlToCsvConverter({
           autoCorrect="off"
           placeholder={m.placeholder}
           value={source}
-          onChange={(e) => edit(e.target.value)}
+          onChange={(e) => edit(e.target.value, current)}
           onPaste={(e) => {
             const html = e.clipboardData.getData("text/html")
             if (!/<table[\s>]/i.test(html)) return
             e.preventDefault()
             const target = e.currentTarget
+            const replaceAll =
+              target.selectionEnd - target.selectionStart === source.length
             target.setRangeText(
               html,
               target.selectionStart,
               target.selectionEnd,
               "end"
             )
-            edit(target.value)
+            edit(target.value, replaceAll ? 0 : current)
           }}
         />
       </div>
       <div
         className={panel}
-        aria-busy={reading || (!!source.trim() && !result && !error)}
+        aria-busy={reading || (hasSource && !data && !error)}
       >
         <div className={actions + " justify-between"}>
           <h2 className="font-medium">{m.output}</h2>
@@ -186,11 +181,11 @@ export default function HtmlToCsvConverter({
             {m.choose}
             <select
               className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
-              value={index}
+              value={current}
               onChange={(e) => {
                 setRequest({ source, index: Number(e.target.value) })
                 setIssue(undefined)
-                setResult(undefined)
+                setResult({ labels })
               }}
             >
               {labels.map((label, i) => (
@@ -207,7 +202,7 @@ export default function HtmlToCsvConverter({
             {m[error]}
           </p>
         ) : (
-          !source.trim() &&
+          !hasSource &&
           !reading && <p className="text-sm text-muted-foreground">{m.empty}</p>
         )}
         {data && (
@@ -219,15 +214,13 @@ export default function HtmlToCsvConverter({
             </p>
             <div
               role="region"
+              dir="ltr"
               aria-label={m.output}
               // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling of the grid.
               tabIndex={0}
               className="max-h-80 overflow-auto rounded-md focus-visible:ring-2 focus-visible:ring-ring"
             >
-              <table
-                dir="ltr"
-                className="w-max min-w-full border-collapse text-sm"
-              >
+              <table className="w-max min-w-full border-collapse text-sm">
                 <tbody>
                   {data.preview.map((row, i) => (
                     <tr key={i}>

@@ -61,3 +61,12 @@ test("ignores non-cell children and bounds trailing blank row groups", () => {
     ).error
   ).toBe("grid")
 })
+
+test("separates block text and falls back when a selected table was removed", () => {
+  expect(
+    parse(
+      "<table><tr><td>12<hr>34<td><dl><dt>Price</dt><dd>10</dd></dl><td>49<b>.99</b><td>A<table></table>B",
+      3
+    ).data?.preview
+  ).toEqual([["12 34", "Price 10", "49.99", "A B"]])
+})

@@ -28,17 +28,24 @@ function visible(node: DefaultTreeAdapterTypes.ChildNode): node is Element {
   )
 }
 
+function children(parent: Element, tag: string) {
+  return parent.childNodes.filter(visible).filter((c) => c.tagName === tag)
+}
+
 function text(node: Element) {
   const parts = [""]
   function visit(parent: Parent) {
     for (const child of parent.childNodes) {
       if ("value" in child) parts[parts.length - 1] += child.value
-      else if (visible(child) && child.tagName !== "table") {
+      else if (visible(child)) {
         if (child.tagName === "br") parts.push("")
         else {
-          const block = /^(p|li|div|section|h[1-6])$/.test(child.tagName)
+          const block =
+            /^(address|article|aside|blockquote|details|dialog|div|dl|dt|dd|fieldset|figure|figcaption|footer|form|h[1-6]|header|hr|li|main|nav|ol|p|pre|section|summary|table|ul)$/.test(
+              child.tagName
+            )
           if (block) parts[parts.length - 1] += " "
-          visit(child)
+          if (child.tagName !== "table") visit(child)
           if (block) parts[parts.length - 1] += " "
         }
       }
@@ -63,23 +70,18 @@ export function convert({ source, index }: Request): Result {
   collect(parse(source))
   if (tables.length > 50) return { labels: [], error: "large" }
   const labels = tables.map((t) => {
-    const caption = t.childNodes
-      .filter(visible)
-      .find((c) => c.tagName === "caption")
+    const caption = children(t, "caption")[0]
     return (caption ? text(caption) : (attr(t, "id") ?? "")).slice(0, 80)
   })
-  const table = tables[index]
+  const table = tables[index] ?? tables[0]
   if (!table) return { labels, error: "none" }
-  const groups = table.childNodes.filter(visible)
   const rows: string[][] = []
   let columns = 0
   let escaped = false
   // Row spans are confined to the current row group, including rowspan="0".
   for (const tag of ["thead", "tbody", "tfoot"]) {
-    for (const group of groups.filter((g) => g.tagName === tag)) {
-      const sourceRows = group.childNodes
-        .filter(visible)
-        .filter((r) => r.tagName === "tr")
+    for (const group of children(table, tag)) {
+      const sourceRows = children(group, "tr")
       const start = rows.length
       const end = start + sourceRows.length
       for (const _ of sourceRows) rows.push([])

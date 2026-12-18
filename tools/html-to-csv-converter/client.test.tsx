@@ -44,13 +44,16 @@ test("disables stale exports and downloads the selected table with a UTF-8 BOM",
   await screen.findByText(m.emptyTable)
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "1" } })
   await screen.findByText(m.protected)
+  edit('<table></table><table id="demo"><tr><td>=13</table>')
+  await screen.findByText(m.protected)
+  expect(screen.getByRole("combobox")).toHaveProperty("value", "1")
   fireEvent.click(button(m.download))
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(name).toBe("table.csv")
   expect([...new Uint8Array(await blob.arrayBuffer()).slice(0, 3)]).toEqual([
     239, 187, 191,
   ])
-  expect(await blob.text()).toContain('"\'=12"')
+  expect(await blob.text()).toContain('"\'=13"')
   fireEvent.click(button(m.clear))
   expect(area()).toHaveProperty("value", "")
 })
@@ -59,7 +62,11 @@ test("uses rich clipboard HTML at the caret and leaves ordinary text paste alone
   const paste = (html: string) =>
     fireEvent.paste(area(), { clipboardData: { getData: () => html } })
   expect(paste("hello")).toBe(true)
-  expect(paste("<table>" + "<tr><td>A".repeat(11))).toBe(false)
+  edit("before OLD after")
+  ;(area() as HTMLTextAreaElement).setSelectionRange(7, 10)
+  const html = "<table>" + "<tr><td>A".repeat(11) + "</table>"
+  expect(paste(html)).toBe(false)
+  expect(area()).toHaveProperty("value", "before " + html + " after")
   await screen.findByText(m.partial)
   expect(screen.getAllByRole("row")).toHaveLength(10)
 })
