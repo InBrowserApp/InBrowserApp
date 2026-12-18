@@ -25,24 +25,29 @@ export function localDate(d: Date) {
   ].join("-")
 }
 
+export const earliest = "1900-01-01"
+export const latest = "2100-12-31"
+
 export function noon(value: string) {
-  if (
-    !/^\d{4}-\d{2}-\d{2}$/.test(value) ||
-    value < "1900-01-01" ||
-    value > "2100-12-31"
-  )
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || value < earliest || value > latest)
     return null
   const date = new Date(value + "T12:00:00")
-  return localDate(date) === value && date.getHours() === 12 ? date : null
+  return localDate(date) === value &&
+    date.getHours() === 12 &&
+    date.getMinutes() === 0
+    ? date
+    : null
 }
 
-export function adjacent(date: Date, days: number) {
-  const next = new Date(date)
-  next.setDate(next.getDate() + days)
-  // A skipped civil date can normalize back to the starting day.
-  if (localDate(next) === localDate(date))
-    next.setDate(next.getDate() + days * 2)
-  return localDate(next)
+export function adjacent(date: Date, days: 1 | -1) {
+  // Step through calendar dates without carrying the current clock time across DST.
+  const day = new Date(localDate(date))
+  function step() {
+    day.setUTCDate(day.getUTCDate() + days)
+    return day.toISOString().slice(0, 10)
+  }
+  const candidate = step()
+  return noon(candidate) ? candidate : step()
 }
 
 export function calculate(date: Date) {

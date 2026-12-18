@@ -5,7 +5,14 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { ChevronLeft, ChevronRight } from "@workspace/ui/icons"
 import { useLocalTime } from "@workspace/ui/lib/use-local-time"
-import { calculate, localDate, noon, adjacent } from "./core/luna"
+import {
+  earliest,
+  latest,
+  calculate,
+  localDate,
+  noon,
+  adjacent,
+} from "./core/luna"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -63,17 +70,21 @@ export default function MoonPhaseCalculator({
   const result = date && calculate(date)
   const formatter = new Intl.DateTimeFormat(lang, {
     calendar: "gregory",
-    dateStyle: "medium",
-    timeStyle: "short",
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+    timeZoneName: "shortOffset",
   })
   const zone = formatter.resolvedOptions().timeZone
-  const copy = result
-    ? [
-        zone,
-        ...result.events.map(
-          (e) => m[e.phase] + " · " + formatter.format(e.instant)
-        ),
-      ].join("\n")
+  const events = result?.events.map(({ phase, instant }) => ({
+    label: m[phase],
+    instant,
+    time: formatter.format(instant),
+  }))
+  const copy = events
+    ? [zone, ...events.map((e) => e.label + " · " + e.time)].join("\n")
     : ""
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
@@ -86,7 +97,7 @@ export default function MoonPhaseCalculator({
               size="icon"
               className="size-11 shrink-0"
               aria-label={m.previous}
-              disabled={!date || value === "1900-01-01"}
+              disabled={!date || value === earliest}
               onClick={() => setSelected(adjacent(date!, -1))}
             >
               <ChevronLeft className="rtl:rotate-180" />
@@ -95,8 +106,8 @@ export default function MoonPhaseCalculator({
               type="date"
               id={id}
               dir="ltr"
-              min="1900-01-01"
-              max="2100-12-31"
+              min={earliest}
+              max={latest}
               value={value}
               onChange={(e) => setSelected(e.target.value)}
               aria-invalid={!date}
@@ -108,7 +119,7 @@ export default function MoonPhaseCalculator({
               size="icon"
               className="size-11 shrink-0"
               aria-label={m.next}
-              disabled={!date || value === "2100-12-31"}
+              disabled={!date || value === latest}
               onClick={() => setSelected(adjacent(date!, 1))}
             >
               <ChevronRight className="rtl:rotate-180" />
@@ -117,13 +128,15 @@ export default function MoonPhaseCalculator({
           <Button
             variant="outline"
             className="h-auto min-h-11 whitespace-normal"
-            onClick={() => setSelected(undefined)}
+            onClick={() =>
+              setSelected(selected === undefined ? value : undefined)
+            }
           >
-            {m.now}
+            {selected === undefined ? m.noon : m.now}
           </Button>
         </div>
       </div>
-      {!date || !result ? (
+      {!date || !result || !events ? (
         <p id={id + "error"} role="alert" className="text-destructive">
           {m.invalid}
         </p>
@@ -166,18 +179,18 @@ export default function MoonPhaseCalculator({
                 />
               </div>
               <dl className="divide-y">
-                {result.events.map(({ instant, phase }) => (
+                {events.map(({ instant, label, time }) => (
                   <div
-                    key={phase}
+                    key={instant.toISOString()}
                     className="flex flex-wrap items-baseline justify-between gap-2 py-4"
                   >
-                    <dt className="font-medium">{m[phase]}</dt>
+                    <dt className="font-medium">{label}</dt>
                     <dd>
                       <time
                         dateTime={instant.toISOString()}
                         className="tabular-nums"
                       >
-                        {formatter.format(instant)}
+                        {time}
                       </time>
                     </dd>
                   </div>

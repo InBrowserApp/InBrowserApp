@@ -41,8 +41,12 @@ test("steps by civil date and rejects normalized invalid dates", () => {
   expect(adjacent(noon("2024-02-28")!, 1)).toBe("2024-02-29")
   expect(localDate(noon("2100-12-31")!)).toBe("2100-12-31")
   vi.stubEnv("TZ", "Pacific/Apia")
+  expect(adjacent(noon("2011-12-29")!, 1)).toBe("2011-12-31")
   expect(noon("2011-12-30")).toBeNull()
   expect(adjacent(noon("2011-12-31")!, -1)).toBe("2011-12-29")
+  vi.stubEnv("TZ", "Africa/Khartoum")
+  expect(adjacent(noon("2000-01-14")!, 1)).toBe("2000-01-16")
+  expect(adjacent(noon("2000-01-16")!, -1)).toBe("2000-01-14")
 })
 
 test("switches from live time to local noon, steps dates, clears stale events and returns to now", () => {
@@ -55,6 +59,8 @@ test("switches from live time to local noon, steps dates, clears stale events an
   expect(field.value).toBe("2026-01-02")
   act(() => vi.advanceTimersByTime(1000))
   expect(field.value).toBe("2026-01-03")
+  fireEvent.click(button(m.noon))
+  screen.getByText(m.noon)
   fireEvent.click(button(m.previous))
   expect(field.value).toBe("2026-01-02")
   fireEvent.click(button(m.next))
