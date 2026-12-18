@@ -1,0 +1,4 @@
+{
+  "name": "CSV til HTML-tabell",
+  "description": "Konverter CSV eller innlimte regnearkceller til en HTML-tabell med tabelltittel og rad- eller kolonneoverskrifter. Forhåndsvis tabellen, kopier koden eller last ned en HTML-fil."
+}

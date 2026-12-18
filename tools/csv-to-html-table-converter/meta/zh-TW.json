@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 HTML 表格",
+  "description": "將 CSV 或貼上的試算表儲存格轉換為帶標題及列或欄標題的 HTML 表格。預覽表格、複製程式碼或下載 HTML 檔案。"
+}

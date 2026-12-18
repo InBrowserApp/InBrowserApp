@@ -1038,6 +1038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV in HTML-Tabelle umwandeln",
+    slug: "csv-to-html-table-converter",
+  },
+  {
     category: "json",
     name: "CSV → JSON Konverter",
     slug: "csv-to-json-converter",

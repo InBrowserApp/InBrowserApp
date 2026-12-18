@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de CSV a tabla HTML",
+  "description": "Convierte CSV o celdas de una hoja de cálculo en una tabla HTML con título y encabezados de filas o columnas. Previsualiza la tabla, copia el código o descarga un archivo HTML."
+}

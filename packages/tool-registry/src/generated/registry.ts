@@ -27574,6 +27574,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-to-html-table-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "table-2",
+    tags: [
+      "CSV to HTML",
+      "TSV to HTML",
+      "Excel to HTML table",
+      "HTML table generator",
+      "table headers",
+      "spreadsheet to HTML",
+      "table caption",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى جدول HTML",
+        description:
+          "حوّل CSV أو خلايا جدول بيانات ملصقة إلى جدول HTML مع عنوان ورؤوس صفوف أو أعمدة. عاين الجدول وانسخ الرمز أو نزّل ملف HTML.",
+      },
+      de: {
+        name: "CSV in HTML-Tabelle umwandeln",
+        description:
+          "Wandle CSV oder eingefügte Tabellenzellen in eine HTML-Tabelle mit Beschriftung und Zeilen- oder Spaltenüberschriften um. Zeige die Vorschau, kopiere den Code oder lade eine HTML-Datei herunter.",
+      },
+      en: {
+        name: "CSV to HTML Table Converter",
+        description:
+          "Convert CSV or pasted spreadsheet cells into an HTML table with a caption and row or column headers. Preview the table, copy the code or download an HTML file.",
+      },
+      es: {
+        name: "Convertidor de CSV a tabla HTML",
+        description:
+          "Convierte CSV o celdas de una hoja de cálculo en una tabla HTML con título y encabezados de filas o columnas. Previsualiza la tabla, copia el código o descarga un archivo HTML.",
+      },
+      fr: {
+        name: "Convertisseur CSV en tableau HTML",
+        description:
+          "Convertissez des cellules CSV ou de tableur en tableau HTML avec légende et en-têtes de lignes ou de colonnes. Prévisualisez le tableau, copiez le code ou téléchargez un fichier HTML.",
+      },
+      he: {
+        name: "ממיר CSV לטבלת HTML",
+        description:
+          "המירו CSV או תאים מגיליון אלקטרוני לטבלת HTML עם כותרת טבלה וכותרות שורה או עמודה. הציגו תצוגה מקדימה, העתיקו קוד או הורידו קובץ HTML.",
+      },
+      hi: {
+        name: "CSV से HTML तालिका कनवर्टर",
+        description:
+          "CSV या पेस्ट की गई स्प्रेडशीट सेल को कैप्शन और पंक्ति या कॉलम हेडर वाली HTML तालिका में बदलें। तालिका देखें, कोड कॉपी करें या HTML फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Tabel HTML",
+        description:
+          "Konversi CSV atau sel spreadsheet yang ditempel menjadi tabel HTML dengan keterangan dan header baris atau kolom. Pratinjau tabel, salin kode, atau unduh file HTML.",
+      },
+      it: {
+        name: "Convertitore CSV in tabella HTML",
+        description:
+          "Converti CSV o celle di un foglio di calcolo in una tabella HTML con didascalia e intestazioni di righe o colonne. Visualizza l’anteprima, copia il codice o scarica un file HTML.",
+      },
+      ja: {
+        name: "CSVからHTML表への変換",
+        description:
+          "CSVや貼り付けたスプレッドシートのセルを、キャプションと行・列見出し付きのHTML表に変換します。プレビュー、コードのコピー、HTMLファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "CSV를 HTML 표로 변환",
+        description:
+          "CSV 또는 붙여넣은 스프레드시트 셀을 캡션과 행 또는 열 머리글이 있는 HTML 표로 변환합니다. 표를 미리 보고 코드를 복사하거나 HTML 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar CSV kepada Jadual HTML",
+        description:
+          "Tukar CSV atau sel hamparan yang ditampal kepada jadual HTML dengan kapsyen dan pengepala baris atau lajur. Pratonton jadual, salin kod atau muat turun fail HTML.",
+      },
+      nl: {
+        name: "CSV naar HTML-tabel",
+        description:
+          "Zet CSV of geplakte spreadsheetcellen om in een HTML-tabel met bijschrift en rij- of kolomkoppen. Bekijk de tabel, kopieer de code of download een HTML-bestand.",
+      },
+      no: {
+        name: "CSV til HTML-tabell",
+        description:
+          "Konverter CSV eller innlimte regnearkceller til en HTML-tabell med tabelltittel og rad- eller kolonneoverskrifter. Forhåndsvis tabellen, kopier koden eller last ned en HTML-fil.",
+      },
+      pl: {
+        name: "CSV na tabelę HTML",
+        description:
+          "Zamień CSV lub wklejone komórki arkusza na tabelę HTML z podpisem i nagłówkami wierszy lub kolumn. Zobacz podgląd, skopiuj kod lub pobierz plik HTML.",
+      },
+      pt: {
+        name: "Conversor de CSV para tabela HTML",
+        description:
+          "Converta CSV ou células de planilha em uma tabela HTML com legenda e cabeçalhos de linhas ou colunas. Visualize a tabela, copie o código ou baixe um arquivo HTML.",
+      },
+      ru: {
+        name: "CSV в таблицу HTML",
+        description:
+          "Преобразуйте CSV или вставленные ячейки электронной таблицы в HTML-таблицу с подписью и заголовками строк или столбцов. Просмотрите таблицу, скопируйте код или скачайте HTML-файл.",
+      },
+      sv: {
+        name: "CSV till HTML-tabell",
+        description:
+          "Konvertera CSV eller inklistrade kalkylbladsceller till en HTML-tabell med tabellrubrik och rad- eller kolumnrubriker. Förhandsvisa tabellen, kopiera koden eller ladda ner en HTML-fil.",
+      },
+      th: {
+        name: "แปลง CSV เป็นตาราง HTML",
+        description:
+          "แปลง CSV หรือเซลล์สเปรดชีตที่วางเป็นตาราง HTML พร้อมคำบรรยายและหัวแถวหรือหัวคอลัมน์ ดูตัวอย่าง คัดลอกโค้ด หรือดาวน์โหลดไฟล์ HTML",
+      },
+      tr: {
+        name: "CSV’den HTML Tablosuna Dönüştürücü",
+        description:
+          "CSV veya yapıştırılmış elektronik tablo hücrelerini açıklama ve satır ya da sütun başlıkları içeren HTML tablosuna dönüştürün. Tabloyu önizleyin, kodu kopyalayın veya HTML dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV thành bảng HTML",
+        description:
+          "Chuyển CSV hoặc ô bảng tính được dán thành bảng HTML có chú thích và tiêu đề hàng hoặc cột. Xem trước, sao chép mã hoặc tải tệp HTML.",
+      },
+      "zh-CN": {
+        name: "CSV 转 HTML 表格",
+        description:
+          "将 CSV 或粘贴的电子表格单元格转换为带标题及行表头或列表头的 HTML 表格。预览表格、复制代码或下载 HTML 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 HTML 表格",
+        description:
+          "將 CSV 或貼上的試算表儲存格轉換為帶標題及列或欄標題的 HTML 表格。預覽表格、複製程式碼或下載 HTML 檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "markdown-table-editor",
+      "spreadsheet-data-export",
+      "html-entity-encoder-decoder",
+    ],
+  },
+  {
     slug: "csv-to-json-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],
@@ -162486,6 +162625,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "join-csv-files",
       "csv-editor",
       "csv-random-sampler",
+    ],
+  },
+  "csv-to-html-table-converter": {
+    slug: "csv-to-html-table-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "table-2",
+    tags: [
+      "CSV to HTML",
+      "TSV to HTML",
+      "Excel to HTML table",
+      "HTML table generator",
+      "table headers",
+      "spreadsheet to HTML",
+      "table caption",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى جدول HTML",
+        description:
+          "حوّل CSV أو خلايا جدول بيانات ملصقة إلى جدول HTML مع عنوان ورؤوس صفوف أو أعمدة. عاين الجدول وانسخ الرمز أو نزّل ملف HTML.",
+      },
+      de: {
+        name: "CSV in HTML-Tabelle umwandeln",
+        description:
+          "Wandle CSV oder eingefügte Tabellenzellen in eine HTML-Tabelle mit Beschriftung und Zeilen- oder Spaltenüberschriften um. Zeige die Vorschau, kopiere den Code oder lade eine HTML-Datei herunter.",
+      },
+      en: {
+        name: "CSV to HTML Table Converter",
+        description:
+          "Convert CSV or pasted spreadsheet cells into an HTML table with a caption and row or column headers. Preview the table, copy the code or download an HTML file.",
+      },
+      es: {
+        name: "Convertidor de CSV a tabla HTML",
+        description:
+          "Convierte CSV o celdas de una hoja de cálculo en una tabla HTML con título y encabezados de filas o columnas. Previsualiza la tabla, copia el código o descarga un archivo HTML.",
+      },
+      fr: {
+        name: "Convertisseur CSV en tableau HTML",
+        description:
+          "Convertissez des cellules CSV ou de tableur en tableau HTML avec légende et en-têtes de lignes ou de colonnes. Prévisualisez le tableau, copiez le code ou téléchargez un fichier HTML.",
+      },
+      he: {
+        name: "ממיר CSV לטבלת HTML",
+        description:
+          "המירו CSV או תאים מגיליון אלקטרוני לטבלת HTML עם כותרת טבלה וכותרות שורה או עמודה. הציגו תצוגה מקדימה, העתיקו קוד או הורידו קובץ HTML.",
+      },
+      hi: {
+        name: "CSV से HTML तालिका कनवर्टर",
+        description:
+          "CSV या पेस्ट की गई स्प्रेडशीट सेल को कैप्शन और पंक्ति या कॉलम हेडर वाली HTML तालिका में बदलें। तालिका देखें, कोड कॉपी करें या HTML फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Tabel HTML",
+        description:
+          "Konversi CSV atau sel spreadsheet yang ditempel menjadi tabel HTML dengan keterangan dan header baris atau kolom. Pratinjau tabel, salin kode, atau unduh file HTML.",
+      },
+      it: {
+        name: "Convertitore CSV in tabella HTML",
+        description:
+          "Converti CSV o celle di un foglio di calcolo in una tabella HTML con didascalia e intestazioni di righe o colonne. Visualizza l’anteprima, copia il codice o scarica un file HTML.",
+      },
+      ja: {
+        name: "CSVからHTML表への変換",
+        description:
+          "CSVや貼り付けたスプレッドシートのセルを、キャプションと行・列見出し付きのHTML表に変換します。プレビュー、コードのコピー、HTMLファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "CSV를 HTML 표로 변환",
+        description:
+          "CSV 또는 붙여넣은 스프레드시트 셀을 캡션과 행 또는 열 머리글이 있는 HTML 표로 변환합니다. 표를 미리 보고 코드를 복사하거나 HTML 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar CSV kepada Jadual HTML",
+        description:
+          "Tukar CSV atau sel hamparan yang ditampal kepada jadual HTML dengan kapsyen dan pengepala baris atau lajur. Pratonton jadual, salin kod atau muat turun fail HTML.",
+      },
+      nl: {
+        name: "CSV naar HTML-tabel",
+        description:
+          "Zet CSV of geplakte spreadsheetcellen om in een HTML-tabel met bijschrift en rij- of kolomkoppen. Bekijk de tabel, kopieer de code of download een HTML-bestand.",
+      },
+      no: {
+        name: "CSV til HTML-tabell",
+        description:
+          "Konverter CSV eller innlimte regnearkceller til en HTML-tabell med tabelltittel og rad- eller kolonneoverskrifter. Forhåndsvis tabellen, kopier koden eller last ned en HTML-fil.",
+      },
+      pl: {
+        name: "CSV na tabelę HTML",
+        description:
+          "Zamień CSV lub wklejone komórki arkusza na tabelę HTML z podpisem i nagłówkami wierszy lub kolumn. Zobacz podgląd, skopiuj kod lub pobierz plik HTML.",
+      },
+      pt: {
+        name: "Conversor de CSV para tabela HTML",
+        description:
+          "Converta CSV ou células de planilha em uma tabela HTML com legenda e cabeçalhos de linhas ou colunas. Visualize a tabela, copie o código ou baixe um arquivo HTML.",
+      },
+      ru: {
+        name: "CSV в таблицу HTML",
+        description:
+          "Преобразуйте CSV или вставленные ячейки электронной таблицы в HTML-таблицу с подписью и заголовками строк или столбцов. Просмотрите таблицу, скопируйте код или скачайте HTML-файл.",
+      },
+      sv: {
+        name: "CSV till HTML-tabell",
+        description:
+          "Konvertera CSV eller inklistrade kalkylbladsceller till en HTML-tabell med tabellrubrik och rad- eller kolumnrubriker. Förhandsvisa tabellen, kopiera koden eller ladda ner en HTML-fil.",
+      },
+      th: {
+        name: "แปลง CSV เป็นตาราง HTML",
+        description:
+          "แปลง CSV หรือเซลล์สเปรดชีตที่วางเป็นตาราง HTML พร้อมคำบรรยายและหัวแถวหรือหัวคอลัมน์ ดูตัวอย่าง คัดลอกโค้ด หรือดาวน์โหลดไฟล์ HTML",
+      },
+      tr: {
+        name: "CSV’den HTML Tablosuna Dönüştürücü",
+        description:
+          "CSV veya yapıştırılmış elektronik tablo hücrelerini açıklama ve satır ya da sütun başlıkları içeren HTML tablosuna dönüştürün. Tabloyu önizleyin, kodu kopyalayın veya HTML dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV thành bảng HTML",
+        description:
+          "Chuyển CSV hoặc ô bảng tính được dán thành bảng HTML có chú thích và tiêu đề hàng hoặc cột. Xem trước, sao chép mã hoặc tải tệp HTML.",
+      },
+      "zh-CN": {
+        name: "CSV 转 HTML 表格",
+        description:
+          "将 CSV 或粘贴的电子表格单元格转换为带标题及行表头或列表头的 HTML 表格。预览表格、复制代码或下载 HTML 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 HTML 表格",
+        description:
+          "將 CSV 或貼上的試算表儲存格轉換為帶標題及列或欄標題的 HTML 表格。預覽表格、複製程式碼或下載 HTML 檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "markdown-table-editor",
+      "spreadsheet-data-export",
+      "html-entity-encoder-decoder",
     ],
   },
   "csv-to-json-converter": {
