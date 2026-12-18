@@ -75,9 +75,8 @@ test("preserves usable photos on failed input, caps batches and recovers from ex
   const add = setup()
   vi.mocked(loadStillPhotoSource).mockRejectedValueOnce(new Error())
   add("bad", "1", "2", "3", "4", "5", "6", "7")
-  expect((await screen.findByRole("alert")).textContent).toBe(
-    m.invalid + " " + m.limit
-  )
+  expect((await screen.findByRole("alert")).textContent).toBe(m.invalid)
+  expect(screen.getByText(m.limit)).toBeTruthy()
   expect(loadStillPhotoSource).toHaveBeenCalledTimes(7)
   change(m.format, "story")
   change(m.layout, "featured")
@@ -129,4 +128,31 @@ test("captures the primary drag, clamps the crop and ignores movement after rele
   fireEvent.pointerMove(button, { ...start, clientX: -1600, clientY: -1500 })
   expect(screen.getByLabelText(m.x)).toHaveProperty("value", "100")
   expect(screen.getByLabelText(m.y)).toHaveProperty("value", "100")
+})
+test("a delayed import cannot overwrite a drag made while controls are disabled", async () => {
+  const add = setup()
+  add("one", "two")
+  const button = await screen.findByLabelText("Photo 1 of 2 · one")
+  button.setPointerCapture = vi.fn()
+  const source = { image: new Image(), width: 70, height: 70 }
+  let finish!: (image: typeof source) => void
+  vi.mocked(loadStillPhotoSource).mockReturnValueOnce(
+    new Promise((resolve) => {
+      finish = resolve
+    })
+  )
+  add("three")
+  await screen.findByText(m.reading)
+  fireEvent.pointerDown(button, {
+    pointerId: 1,
+    isPrimary: true,
+    button: 0,
+    clientX: 90,
+    clientY: 70,
+  })
+  fireEvent.pointerMove(button, { pointerId: 1, clientX: 10, clientY: 70 })
+  expect(button.setPointerCapture).not.toHaveBeenCalled()
+  finish(source)
+  await screen.findByLabelText("Photo 3 of 3 · three")
+  expect(screen.getByLabelText(m.x)).toHaveProperty("value", "50")
 })

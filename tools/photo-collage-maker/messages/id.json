@@ -27,8 +27,8 @@
   "x": "Posisi horizontal",
   "y": "Posisi vertikal",
   "reset": "Reset pemotongan",
-  "previous": "Pindahkan ke awal",
-  "next": "Pindahkan ke akhir",
+  "previous": "Geser satu posisi ke depan",
+  "next": "Geser satu posisi ke belakang",
   "remove": "Hapus foto",
   "clear": "Hapus semua",
   "download": "Unduh PNG"

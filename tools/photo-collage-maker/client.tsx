@@ -1,5 +1,5 @@
 import { Adjustment } from "./adjustment"
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { canvasBlob } from "@workspace/raster-image/browser-canvas"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
@@ -49,7 +49,10 @@ export default function Client({
   }, [])
   const size = sizes[format]
   const photo = photos[selected]
-  const cells = frames(size, photos.length, featured, gap)
+  const cells = useMemo(
+    () => frames(size, photos.length, featured, gap),
+    [size, photos.length, featured, gap]
+  )
   const area = photo && crop(photo, cells[selected]!)
   const label = (i: number) =>
     m.photo
@@ -60,12 +63,8 @@ export default function Client({
     setError("")
     const next = [...photos]
     let invalid = false
-    let limit = false
     for (const file of files) {
-      if (next.length === 6) {
-        limit = true
-        break
-      }
+      if (next.length === 6) break
       try {
         next.push(await prepare(file))
       } catch {
@@ -75,7 +74,7 @@ export default function Client({
     }
     setPhotos(next)
     setBusy("")
-    setError([invalid && m.invalid, limit && m.limit].filter(Boolean).join(" "))
+    setError(invalid ? m.invalid : "")
   }
   async function save() {
     setBusy(m.saving)
@@ -110,9 +109,9 @@ export default function Client({
   }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
-      {busy ? (
+      {busy || photos.length === 6 ? (
         <p role="status" className="rounded-lg border p-4 text-sm">
-          {busy}
+          {busy || m.limit}
         </p>
       ) : (
         <FileDropPicker
@@ -145,6 +144,7 @@ export default function Client({
             cells={cells}
             background={background}
             selected={selected}
+            busy={!!busy}
             select={select}
             adjust={adjust}
             canvas={canvas}
@@ -204,9 +204,7 @@ export default function Client({
                   title={m[axis]}
                   value={photo[axis]}
                   change={(value) => adjust(selected, { [axis]: value })}
-                  disabled={
-                    (axis === "x" ? area.travelX : area.travelY) < 0.001
-                  }
+                  disabled={!(axis === "x" ? area.travelX : area.travelY)}
                 />
               ))}
             </div>

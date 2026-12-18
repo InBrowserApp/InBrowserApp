@@ -92546,12 +92546,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "照片拼贴制作工具",
         description:
-          "将 2 至 6 张照片拼成图片，调整位置和间距并在浏览器中下载 PNG。",
+          "用 2 到 6 张照片在线拼图，选择方形、竖版或横版画布。逐张拖动、缩放取景，调整间距，下载 PNG 拼贴图。",
       },
       "zh-TW": {
         name: "相片拼貼製作工具",
         description:
-          "將 2 至 6 張相片拼成圖片，調整位置與間距並在瀏覽器下載 PNG。",
+          "將 2 到 6 張相片拼成正方形、直式、限時動態或橫式圖片。逐張拖曳、縮放取景，調整間距後下載 PNG 拼貼圖。",
       },
     },
   },

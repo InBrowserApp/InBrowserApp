@@ -26,6 +26,7 @@ export function Preview({
   background,
   selected,
   select,
+  busy,
   adjust,
   canvas,
   label,
@@ -37,6 +38,7 @@ export function Preview({
   background: string
   selected: number
   select: (index: number) => void
+  busy: boolean
   adjust: (index: number, patch: Partial<typeof centered>) => void
   canvas: RefObject<HTMLCanvasElement | null>
   label: (i: number) => string
@@ -44,6 +46,7 @@ export function Preview({
 }) {
   const hint = useId()
   const drag = useRef<{
+    ratio: number
     id: number
     left: number
     top: number
@@ -78,7 +81,7 @@ export function Preview({
               aria-pressed={i === selected}
               aria-label={label(i) + " · " + photo.name}
               aria-describedby={hint}
-              className="absolute cursor-grab touch-none select-none focus-visible:z-10 focus-visible:outline-4 focus-visible:outline-offset-[-8px] focus-visible:outline-black active:cursor-grabbing aria-pressed:shadow-[inset_0_0_0_2px_white,inset_0_0_0_4px_#2563eb]"
+              className="absolute cursor-grab touch-none select-none focus-visible:z-10 focus-visible:shadow-[inset_0_0_0_8px_white] focus-visible:outline-4 focus-visible:outline-offset-[-4px] focus-visible:outline-black active:cursor-grabbing aria-pressed:shadow-[inset_0_0_0_2px_white,inset_0_0_0_4px_#2563eb]"
               style={{
                 left: (cell.left * 100) / size.width + "%",
                 top: (cell.top * 100) / size.height + "%",
@@ -87,10 +90,12 @@ export function Preview({
               }}
               onClick={() => select(i)}
               onPointerDown={(e) => {
-                if (!e.isPrimary || e.button !== 0) return
+                if (!e.isPrimary || e.button !== 0 || busy) return
                 e.currentTarget.setPointerCapture(e.pointerId)
                 drag.current = {
                   id: e.pointerId,
+                  ratio:
+                    size.width / canvas.current!.getBoundingClientRect().width,
                   left: e.clientX,
                   top: e.clientY,
                   x: photo.x,
@@ -103,24 +108,22 @@ export function Preview({
               }}
               onPointerMove={(e) => {
                 const start = drag.current
-                if (!start || start.id !== e.pointerId) return
-                const ratio =
-                  size.width / canvas.current!.getBoundingClientRect().width
+                if (!start || start.id !== e.pointerId || busy) return
                 adjust(i, {
-                  x:
-                    travelX > 0.001
-                      ? clamp(
-                          start.x -
-                            ((e.clientX - start.left) * ratio * 100) / travelX
-                        )
-                      : start.x,
-                  y:
-                    travelY > 0.001
-                      ? clamp(
-                          start.y -
-                            ((e.clientY - start.top) * ratio * 100) / travelY
-                        )
-                      : start.y,
+                  x: travelX
+                    ? clamp(
+                        start.x -
+                          ((e.clientX - start.left) * start.ratio * 100) /
+                            travelX
+                      )
+                    : start.x,
+                  y: travelY
+                    ? clamp(
+                        start.y -
+                          ((e.clientY - start.top) * start.ratio * 100) /
+                            travelY
+                      )
+                    : start.y,
                 })
               }}
               onKeyDown={(e) => {
@@ -129,8 +132,8 @@ export function Preview({
                 e.preventDefault()
                 select(i)
                 adjust(i, {
-                  x: travelX > 0.001 ? clamp(photo.x + delta[0]) : photo.x,
-                  y: travelY > 0.001 ? clamp(photo.y + delta[1]) : photo.y,
+                  x: travelX ? clamp(photo.x + delta[0]) : photo.x,
+                  y: travelY ? clamp(photo.y + delta[1]) : photo.y,
                 })
               }}
             />

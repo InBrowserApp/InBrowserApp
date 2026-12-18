@@ -61,8 +61,8 @@ export function crop({ image, x, y, zoom }: Photo, frame: Frame) {
     top: (dy * y) / 100,
     width,
     height,
-    travelX: dx * scale,
-    travelY: dy * scale,
+    travelX: dx * scale > 0.001 ? dx * scale : 0,
+    travelY: dy * scale > 0.001 ? dy * scale : 0,
   }
 }
 export function paint(

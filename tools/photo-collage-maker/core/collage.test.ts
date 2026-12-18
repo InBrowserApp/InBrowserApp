@@ -111,3 +111,15 @@ test("bounds decode size and releases both accepted and oversized sources", asyn
   await expect(prepare(file)).rejects.toThrow("too large")
   expect(open).toHaveBeenCalledTimes(2)
 })
+
+test("a tall image at minimum zoom can only move vertically", () => {
+  const image = document.createElement("canvas")
+  image.width = 100
+  image.height = 200
+  const area = crop(
+    { image, name: "portrait", ...centered },
+    { left: 0, top: 0, width: 317, height: 317 }
+  )
+  expect(area.travelX).toBe(0)
+  expect(area.travelY).toBeCloseTo(317)
+})
