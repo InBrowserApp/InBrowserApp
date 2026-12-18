@@ -1,0 +1,17 @@
+{
+  "solve": "Berechnen",
+  "force": "Resultierende Kraft",
+  "mass": "Masse",
+  "acceleration": "Beschleunigung",
+  "si": "Werte in SI-Einheiten",
+  "unit": "Einheit für {field}",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "empty": "Gib beide bekannten Werte ein.",
+  "invalid": "Gib Dezimalzahlen ohne Tausendertrennzeichen ein (bis zu 20 Zeichen). Die Masse muss positiv sein.",
+  "zero": "Bei Kraft und Beschleunigung null ist jede positive Masse möglich.",
+  "inconsistent": "Bei positiver Masse müssen Kraft und Beschleunigung dasselbe Vorzeichen haben oder beide null sein.",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

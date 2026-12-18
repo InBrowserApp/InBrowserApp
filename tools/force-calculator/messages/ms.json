@@ -1,0 +1,17 @@
+{
+  "solve": "Kira",
+  "force": "Daya paduan",
+  "mass": "Jisim",
+  "acceleration": "Pecutan",
+  "si": "Nilai dalam unit SI",
+  "unit": "Unit untuk {field}",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua-dua nilai yang diketahui.",
+  "invalid": "Masukkan perpuluhan tanpa pemisah ribu (hingga 20 aksara). Jisim mesti positif.",
+  "zero": "Apabila daya dan pecutan sifar, sebarang jisim positif adalah mungkin.",
+  "inconsistent": "Untuk jisim positif, daya dan pecutan mesti bertanda sama atau kedua-duanya sifar.",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

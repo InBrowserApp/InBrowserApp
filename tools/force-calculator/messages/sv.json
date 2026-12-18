@@ -1,0 +1,17 @@
+{
+  "solve": "Beräkna",
+  "force": "Resulterande kraft",
+  "mass": "Massa",
+  "acceleration": "Acceleration",
+  "si": "Värden i SI-enheter",
+  "unit": "Enhet för {field}",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "empty": "Ange båda kända värdena.",
+  "invalid": "Ange decimaltal utan tusentalsavgränsare (högst 20 tecken). Massan måste vara positiv.",
+  "zero": "Vid noll kraft och noll acceleration är varje positiv massa möjlig.",
+  "inconsistent": "För positiv massa måste kraft och acceleration ha samma tecken eller båda vara noll.",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

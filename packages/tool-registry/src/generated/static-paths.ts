@@ -29258,6 +29258,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "force-calculator",
+    language: "ar",
+  },
+  {
+    slug: "force-calculator",
+    language: "de",
+  },
+  {
+    slug: "force-calculator",
+    language: "en",
+  },
+  {
+    slug: "force-calculator",
+    language: "es",
+  },
+  {
+    slug: "force-calculator",
+    language: "fr",
+  },
+  {
+    slug: "force-calculator",
+    language: "he",
+  },
+  {
+    slug: "force-calculator",
+    language: "hi",
+  },
+  {
+    slug: "force-calculator",
+    language: "id",
+  },
+  {
+    slug: "force-calculator",
+    language: "it",
+  },
+  {
+    slug: "force-calculator",
+    language: "ja",
+  },
+  {
+    slug: "force-calculator",
+    language: "ko",
+  },
+  {
+    slug: "force-calculator",
+    language: "ms",
+  },
+  {
+    slug: "force-calculator",
+    language: "nl",
+  },
+  {
+    slug: "force-calculator",
+    language: "no",
+  },
+  {
+    slug: "force-calculator",
+    language: "pl",
+  },
+  {
+    slug: "force-calculator",
+    language: "pt",
+  },
+  {
+    slug: "force-calculator",
+    language: "ru",
+  },
+  {
+    slug: "force-calculator",
+    language: "sv",
+  },
+  {
+    slug: "force-calculator",
+    language: "th",
+  },
+  {
+    slug: "force-calculator",
+    language: "tr",
+  },
+  {
+    slug: "force-calculator",
+    language: "vi",
+  },
+  {
+    slug: "force-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "force-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fourier-waveform-synthesizer",
     language: "ar",
   },

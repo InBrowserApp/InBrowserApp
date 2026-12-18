@@ -1,0 +1,17 @@
+{
+  "solve": "Calculate",
+  "force": "Net force",
+  "mass": "Mass",
+  "acceleration": "Acceleration",
+  "si": "Values in SI units",
+  "unit": "Unit for {field}",
+  "clear": "Clear",
+  "example": "Load example",
+  "empty": "Enter both known values.",
+  "invalid": "Enter decimals without thousands separators (up to 20 characters). Mass must be positive.",
+  "zero": "With zero force and zero acceleration, any positive mass is possible.",
+  "inconsistent": "For a positive mass, force and acceleration must have the same sign or both be zero.",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

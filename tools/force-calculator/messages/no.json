@@ -1,0 +1,17 @@
+{
+  "solve": "Beregn",
+  "force": "Resultantkraft",
+  "mass": "Masse",
+  "acceleration": "Akselerasjon",
+  "si": "Verdier i SI-enheter",
+  "unit": "Enhet for {field}",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "empty": "Skriv inn begge kjente verdier.",
+  "invalid": "Skriv inn desimaltall uten tusenskilletegn (opptil 20 tegn). Massen må være positiv.",
+  "zero": "Når kraft og akselerasjon er null, er enhver positiv masse mulig.",
+  "inconsistent": "For positiv masse må kraft og akselerasjon ha samme fortegn eller begge være null.",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

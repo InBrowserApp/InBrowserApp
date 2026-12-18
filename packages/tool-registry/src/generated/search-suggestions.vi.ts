@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "football-tactics-board",
   },
   {
+    category: "science",
+    name: "Máy tính lực",
+    slug: "force-calculator",
+  },
+  {
     category: "audio",
     name: "Tổng hợp dạng sóng Fourier",
     slug: "fourier-waveform-synthesizer",

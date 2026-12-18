@@ -1,0 +1,17 @@
+{
+  "solve": "Hitung",
+  "force": "Gaya resultan",
+  "mass": "Massa",
+  "acceleration": "Percepatan",
+  "si": "Nilai dalam satuan SI",
+  "unit": "Satuan untuk {field}",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua nilai yang diketahui.",
+  "invalid": "Masukkan desimal tanpa pemisah ribuan (maksimal 20 karakter). Massa harus positif.",
+  "zero": "Jika gaya dan percepatan nol, semua massa positif mungkin.",
+  "inconsistent": "Untuk massa positif, gaya dan percepatan harus bertanda sama atau keduanya nol.",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}
