@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Tạo thẻ tên bàn tiệc để in",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Trình tạo ảnh giữ chỗ",
     slug: "placeholder-image-generator",

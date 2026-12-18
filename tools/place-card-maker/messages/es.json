@@ -1,0 +1,23 @@
+{
+  "list": "Lista de invitados",
+  "hint": "Un nombre por línea, hasta 180 tarjetas. Añade una mesa o nota breve después de | o pega dos columnas de una hoja de cálculo.",
+  "sample": "Lucía García | Mesa 4\nPablo Ruiz | Mesa 4\nAna Martín | Mesa 5",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "design": "Diseño",
+  "classic": "Clásico",
+  "botanical": "Botánico",
+  "plain": "Minimalista",
+  "paper": "Tamaño del papel",
+  "preview": "Vista previa de la tarjeta plegada",
+  "sampleLabel": "Tarjeta de ejemplo",
+  "previous": "Tarjeta anterior",
+  "next": "Tarjeta siguiente",
+  "count": "Tarjeta {index} de {total}",
+  "sheets": "Hojas para imprimir: {count}",
+  "print": "Imprimir o guardar PDF",
+  "instructions": "Imprime por una cara al 100 %. Corta por las líneas continuas y dobla por las discontinuas.",
+  "limit": "Usa hasta 180 tarjetas y 50.000 caracteres por lote.",
+  "invalid": "Revisa la línea {line}. Introduce un nombre y como máximo un dato opcional.",
+  "long": "Acorta el nombre o dato de la línea {line} para que quepa en la tarjeta."
+}

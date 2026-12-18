@@ -1,0 +1,23 @@
+{
+  "list": "Liste des invités",
+  "hint": "Un nom par ligne, jusqu’à 180 cartes. Ajoutez une table ou une note courte après | ou collez deux colonnes de tableur.",
+  "sample": "Camille Martin | Table 4\nAlex Moreau | Table 4\nLéa Bernard | Table 5",
+  "example": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "design": "Modèle",
+  "classic": "Classique",
+  "botanical": "Botanique",
+  "plain": "Minimaliste",
+  "paper": "Format du papier",
+  "preview": "Aperçu du marque-place plié",
+  "sampleLabel": "Exemple de carte",
+  "previous": "Carte précédente",
+  "next": "Carte suivante",
+  "count": "Carte {index} sur {total}",
+  "sheets": "Feuilles à imprimer : {count}",
+  "print": "Imprimer ou enregistrer en PDF",
+  "instructions": "Imprimez en recto à 100 %. Découpez sur les lignes continues et pliez sur les pointillés.",
+  "limit": "Utilisez au maximum 180 cartes et 50 000 caractères par lot.",
+  "invalid": "Vérifiez la ligne {line}. Saisissez un nom et au plus une information facultative.",
+  "long": "Raccourcissez le nom ou l’information à la ligne {line} pour qu’ils tiennent sur la carte."
+}

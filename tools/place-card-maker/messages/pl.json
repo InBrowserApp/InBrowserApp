@@ -1,0 +1,23 @@
+{
+  "list": "Lista gości",
+  "hint": "Jedno imię i nazwisko w wierszu, maksymalnie 180 winietek. Dodaj stolik lub krótką informację po | albo wklej dwie kolumny arkusza.",
+  "sample": "Anna Kowalska | Stół 4\nJan Nowak | Stół 4\nMaja Wiśniewska | Stół 5",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "design": "Projekt",
+  "classic": "Klasyczny",
+  "botanical": "Botaniczny",
+  "plain": "Minimalistyczny",
+  "paper": "Rozmiar papieru",
+  "preview": "Podgląd złożonej winietki",
+  "sampleLabel": "Przykładowa winietka",
+  "previous": "Poprzednia winietka",
+  "next": "Następna winietka",
+  "count": "Winietka {index} z {total}",
+  "sheets": "Arkusze do wydruku: {count}",
+  "print": "Drukuj lub zapisz PDF",
+  "instructions": "Drukuj jednostronnie w skali 100%. Wytnij po liniach ciągłych i złóż po liniach przerywanych.",
+  "limit": "W jednej partii użyj maksymalnie 180 winietek i 50 000 znaków.",
+  "invalid": "Sprawdź wiersz {line}. Wpisz imię i nazwisko oraz najwyżej jedną opcjonalną informację.",
+  "long": "Skróć imię i nazwisko lub informację w wierszu {line}, aby się zmieściły."
+}

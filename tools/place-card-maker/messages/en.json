@@ -1,0 +1,23 @@
+{
+  "list": "Guest list",
+  "hint": "One name per line, up to 180 cards. Add a table or short note after | or paste two spreadsheet columns.",
+  "sample": "Sam Rivera | Table 4\nAlex Chen | Table 4\nMaya Patel | Table 5",
+  "example": "Use example",
+  "clear": "Clear",
+  "design": "Design",
+  "classic": "Classic",
+  "botanical": "Botanical",
+  "plain": "Minimal",
+  "paper": "Paper size",
+  "preview": "Folded card preview",
+  "sampleLabel": "Sample card",
+  "previous": "Previous card",
+  "next": "Next card",
+  "count": "Card {index} of {total}",
+  "sheets": "Sheets to print: {count}",
+  "print": "Print or save PDF",
+  "instructions": "Print single-sided at 100%. Cut along the solid lines and fold along the dashed lines.",
+  "limit": "Use up to 180 cards and 50,000 characters per batch.",
+  "invalid": "Check line {line}. Enter a name and at most one optional detail.",
+  "long": "Shorten the name or detail on line {line} to fit the card."
+}

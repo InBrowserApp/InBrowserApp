@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "印刷用席札メーカー",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "プレースホルダー画像ジェネレーター",
     slug: "placeholder-image-generator",

@@ -1,0 +1,23 @@
+{
+  "list": "Daftar tamu",
+  "hint": "Satu nama per baris, maksimal 180 kartu. Tambahkan meja atau catatan singkat setelah | atau tempel dua kolom spreadsheet.",
+  "sample": "Dewi Putri | Meja 4\nBudi Santoso | Meja 4\nSari Putri | Meja 5",
+  "example": "Gunakan contoh",
+  "clear": "Hapus",
+  "design": "Desain",
+  "classic": "Klasik",
+  "botanical": "Botani",
+  "plain": "Minimalis",
+  "paper": "Ukuran kertas",
+  "preview": "Pratinjau kartu lipat",
+  "sampleLabel": "Contoh kartu",
+  "previous": "Kartu sebelumnya",
+  "next": "Kartu berikutnya",
+  "count": "Kartu {index} dari {total}",
+  "sheets": "Lembar untuk dicetak: {count}",
+  "print": "Cetak atau simpan PDF",
+  "instructions": "Cetak satu sisi pada skala 100%. Potong pada garis utuh dan lipat pada garis putus-putus.",
+  "limit": "Gunakan maksimal 180 kartu dan 50.000 karakter per batch.",
+  "invalid": "Periksa baris {line}. Masukkan nama dan paling banyak satu detail opsional.",
+  "long": "Persingkat nama atau detail pada baris {line} agar muat."
+}

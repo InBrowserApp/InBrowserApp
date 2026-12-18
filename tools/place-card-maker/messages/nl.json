@@ -1,0 +1,23 @@
+{
+  "list": "Gastenlijst",
+  "hint": "Eén naam per regel, maximaal 180 kaartjes. Voeg na | een tafel of korte tekst toe of plak twee spreadsheetkolommen.",
+  "sample": "Sanne de Vries | Tafel 4\nDaan Jansen | Tafel 4\nEva Bakker | Tafel 5",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "design": "Ontwerp",
+  "classic": "Klassiek",
+  "botanical": "Botanisch",
+  "plain": "Minimalistisch",
+  "paper": "Papierformaat",
+  "preview": "Voorbeeld gevouwen kaartje",
+  "sampleLabel": "Voorbeeldkaartje",
+  "previous": "Vorig kaartje",
+  "next": "Volgend kaartje",
+  "count": "Kaartje {index} van {total}",
+  "sheets": "Te printen vellen: {count}",
+  "print": "Printen of opslaan als pdf",
+  "instructions": "Print enkelzijdig op 100%. Knip langs de doorgetrokken lijnen en vouw langs de stippellijnen.",
+  "limit": "Gebruik maximaal 180 kaartjes en 50.000 tekens per keer.",
+  "invalid": "Controleer regel {line}. Vul een naam en maximaal één optioneel detail in.",
+  "long": "Maak de naam of het detail op regel {line} korter zodat het past."
+}

@@ -93478,6 +93478,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "place-card-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "contact-round",
+    tags: [
+      "place cards",
+      "folded name cards",
+      "name tents",
+      "wedding",
+      "table names",
+      "guests",
+      "printable template",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "صانع بطاقات أماكن الجلوس للطباعة",
+        description:
+          "الصق أسماء الضيوف وأرقام الطاولات الاختيارية لإنشاء بطاقات مطوية للأعراس والمناسبات. اطبع ست بطاقات لكل ورقة A4 أو US Letter أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Tischkarten zum Ausdrucken erstellen",
+        description:
+          "Erstelle gefaltete Tischkarten für Hochzeiten und Feiern aus Gästenamen und optionalen Tischnummern. Drucke sechs pro A4- oder US-Letter-Blatt oder speichere ein PDF.",
+      },
+      en: {
+        name: "Printable Place Card Maker",
+        description:
+          "Paste guest names and optional table numbers to make folded place cards for weddings or events. Print six per A4 or US Letter sheet or save as PDF.",
+      },
+      es: {
+        name: "Creador de marcasitios imprimibles",
+        description:
+          "Pega los nombres de los invitados y, si quieres, sus números de mesa para crear tarjetas plegables para bodas o eventos. Imprime seis por hoja A4 o carta, o guarda en PDF.",
+      },
+      fr: {
+        name: "Créateur de marque-places à imprimer",
+        description:
+          "Collez les noms des invités et, si vous le souhaitez, les numéros de table pour créer des marque-places pliés pour un mariage ou un événement. Imprimez-en six par feuille A4 ou US Letter, ou enregistrez en PDF.",
+      },
+      he: {
+        name: "יוצר כרטיסי הושבה להדפסה",
+        description:
+          "הדביקו שמות אורחים ומספרי שולחן אופציונליים ליצירת כרטיסים מתקפלים לחתונות ואירועים. הדפיסו שישה בגיליון A4 או US Letter או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य प्लेस कार्ड मेकर",
+        description:
+          "मेहमानों के नाम और वैकल्पिक टेबल नंबर पेस्ट करके शादी या कार्यक्रम के लिए मुड़ने वाले कार्ड बनाएँ। A4 या US Letter पर छह कार्ड प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Tempat Duduk Siap Cetak",
+        description:
+          "Tempel nama tamu dan nomor meja opsional untuk membuat kartu lipat pernikahan atau acara. Cetak enam per lembar A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Creatore di segnaposto stampabili",
+        description:
+          "Incolla i nomi degli invitati e i numeri dei tavoli facoltativi per creare segnaposto pieghevoli per matrimoni o eventi. Stampane sei per foglio A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷用席札メーカー",
+        description:
+          "ゲスト名と任意のテーブル番号を貼り付け、結婚式やイベント用の二つ折り席札を作成。A4または米国レター用紙に6枚印刷、PDF保存できます。",
+      },
+      ko: {
+        name: "인쇄용 네임카드 만들기",
+        description:
+          "하객 이름과 선택적인 테이블 번호로 결혼식이나 행사에 쓸 접이식 네임카드를 만드세요. A4 또는 미국 레터 용지 한 장에 6개를 인쇄하거나 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Pembuat Kad Tempat Duduk Boleh Cetak",
+        description:
+          "Tampal nama tetamu dan nombor meja pilihan untuk membuat kad lipat majlis perkahwinan atau acara. Cetak enam pada setiap helaian A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Tafelkaartjes maken en printen",
+        description:
+          "Maak gevouwen naamkaartjes voor bruiloften of evenementen met gastnamen en optionele tafelnummers. Print zes per A4- of US Letter-vel of sla op als pdf.",
+      },
+      no: {
+        name: "Lag bordkort til utskrift",
+        description:
+          "Lim inn gjestenavn og valgfrie bordnumre for å lage brettede bordkort til bryllup eller arrangementer. Skriv ut seks per A4- eller US Letter-ark, eller lagre som PDF.",
+      },
+      pl: {
+        name: "Kreator winietek do druku",
+        description:
+          "Wklej nazwiska gości i opcjonalne numery stołów, aby utworzyć składane winietki na wesele lub wydarzenie. Drukuj po sześć na arkuszu A4 lub US Letter albo zapisz PDF.",
+      },
+      pt: {
+        name: "Criador de marcadores de lugar para imprimir",
+        description:
+          "Cole nomes de convidados e números de mesa opcionais para criar identificadores de mesa dobráveis para casamentos ou eventos. Imprima seis por folha A4 ou Carta dos EUA ou salve em PDF.",
+      },
+      ru: {
+        name: "Создание рассадочных карточек для печати",
+        description:
+          "Вставьте имена гостей и при желании номера столов, чтобы создать складные карточки для свадьбы или мероприятия. Печатайте по шесть на листе A4 или US Letter либо сохраняйте PDF.",
+      },
+      sv: {
+        name: "Skapa placeringskort att skriva ut",
+        description:
+          "Klistra in gästnamn och valfria bordsnummer för att skapa vikta placeringskort till bröllop eller evenemang. Skriv ut sex per A4- eller US Letter-ark eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องทำการ์ดชื่อที่นั่งสำหรับพิมพ์",
+        description:
+          "วางรายชื่อแขกและหมายเลขโต๊ะเพื่อทำการ์ดพับสำหรับงานแต่งหรืองานอีเวนต์ พิมพ์หกใบต่อกระดาษ A4 หรือ US Letter หรือบันทึก PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Yer Kartı Oluşturucu",
+        description:
+          "Düğünler veya etkinlikler için katlanır yer kartları oluşturmak üzere konuk adlarını ve isteğe bağlı masa numaralarını yapıştırın. A4 veya US Letter sayfasına altı kart yazdırın ya da PDF kaydedin.",
+      },
+      vi: {
+        name: "Tạo thẻ tên bàn tiệc để in",
+        description:
+          "Dán tên khách và số bàn tùy chọn để tạo thẻ gấp cho đám cưới hoặc sự kiện. In sáu thẻ trên mỗi tờ A4 hoặc US Letter hay lưu PDF.",
+      },
+      "zh-CN": {
+        name: "可打印席位卡制作工具",
+        description:
+          "粘贴宾客姓名和可选桌号，制作婚礼或活动折叠席位卡。每张 A4 或美式 Letter 纸打印六张，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印席位卡製作工具",
+        description:
+          "貼上賓客姓名與選填桌號，製作婚禮或活動折疊席位卡。每張 A4 或美式 Letter 紙列印六張，也可儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "placeholder-image-generator",
     category: "image",
     icon: "image",

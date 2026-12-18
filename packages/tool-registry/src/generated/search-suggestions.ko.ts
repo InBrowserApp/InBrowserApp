@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "인쇄용 네임카드 만들기",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "플레이스홀더 이미지 생성기",
     slug: "placeholder-image-generator",

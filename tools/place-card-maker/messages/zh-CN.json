@@ -1,0 +1,23 @@
+{
+  "list": "宾客名单",
+  "hint": "每行一个姓名，最多 180 张。在 | 后添加桌号或简短备注，也可粘贴电子表格中的两列。",
+  "sample": "李明 | 第4桌\n王芳 | 第4桌\n陈悦 | 第5桌",
+  "example": "使用示例",
+  "clear": "清除",
+  "design": "设计",
+  "classic": "经典",
+  "botanical": "植物",
+  "plain": "简约",
+  "paper": "纸张尺寸",
+  "preview": "折叠卡片预览",
+  "sampleLabel": "示例卡片",
+  "previous": "上一张",
+  "next": "下一张",
+  "count": "第 {index} 张，共 {total} 张",
+  "sheets": "需打印纸张：{count} 张",
+  "print": "打印或保存 PDF",
+  "instructions": "以 100% 比例单面打印。沿实线裁切，沿虚线折叠。",
+  "limit": "每批最多 180 张卡片及 50,000 个字符。",
+  "invalid": "请检查第 {line} 行。输入姓名以及最多一项可选信息。",
+  "long": "请缩短第 {line} 行的姓名或备注以适应卡片。"
+}

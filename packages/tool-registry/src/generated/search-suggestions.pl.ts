@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Kreator winietek do druku",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Generator obrazów zastępczych",
     slug: "placeholder-image-generator",

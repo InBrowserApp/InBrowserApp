@@ -1,0 +1,23 @@
+{
+  "list": "Davetli listesi",
+  "hint": "Her satıra bir ad, en fazla 180 kart. | işaretinden sonra masa veya kısa not ekleyin ya da bir hesap tablosundan iki sütun yapıştırın.",
+  "sample": "Deniz Yılmaz | Masa 4\nEce Demir | Masa 4\nCan Kaya | Masa 5",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "design": "Tasarım",
+  "classic": "Klasik",
+  "botanical": "Botanik",
+  "plain": "Sade",
+  "paper": "Kağıt boyutu",
+  "preview": "Katlanmış kart önizlemesi",
+  "sampleLabel": "Örnek kart",
+  "previous": "Önceki kart",
+  "next": "Sonraki kart",
+  "count": "Kart {index} / {total}",
+  "sheets": "Yazdırılacak sayfa: {count}",
+  "print": "Yazdır veya PDF kaydet",
+  "instructions": "Tek yüze %100 ölçekte yazdırın. Düz çizgilerden kesin ve kesikli çizgilerden katlayın.",
+  "limit": "Her grupta en fazla 180 kart ve 50.000 karakter kullanın.",
+  "invalid": "{line}. satırı kontrol edin. Bir ad ve en fazla bir isteğe bağlı bilgi girin.",
+  "long": "Karta sığması için {line}. satırdaki adı veya bilgiyi kısaltın."
+}

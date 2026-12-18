@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Lag bordkort til utskrift",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Plassholder-bildegenerator",
     slug: "placeholder-image-generator",

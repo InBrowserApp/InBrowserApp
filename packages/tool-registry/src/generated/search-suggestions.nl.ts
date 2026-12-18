@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Tafelkaartjes maken en printen",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Plaatshouder Afbeelding Generator",
     slug: "placeholder-image-generator",

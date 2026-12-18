@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Pembuat Kad Tempat Duduk Boleh Cetak",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Penjana Imej Pemegang Tempat",
     slug: "placeholder-image-generator",

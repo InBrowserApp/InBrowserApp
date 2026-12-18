@@ -66426,6 +66426,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "place-card-maker",
+    language: "ar",
+  },
+  {
+    slug: "place-card-maker",
+    language: "de",
+  },
+  {
+    slug: "place-card-maker",
+    language: "en",
+  },
+  {
+    slug: "place-card-maker",
+    language: "es",
+  },
+  {
+    slug: "place-card-maker",
+    language: "fr",
+  },
+  {
+    slug: "place-card-maker",
+    language: "he",
+  },
+  {
+    slug: "place-card-maker",
+    language: "hi",
+  },
+  {
+    slug: "place-card-maker",
+    language: "id",
+  },
+  {
+    slug: "place-card-maker",
+    language: "it",
+  },
+  {
+    slug: "place-card-maker",
+    language: "ja",
+  },
+  {
+    slug: "place-card-maker",
+    language: "ko",
+  },
+  {
+    slug: "place-card-maker",
+    language: "ms",
+  },
+  {
+    slug: "place-card-maker",
+    language: "nl",
+  },
+  {
+    slug: "place-card-maker",
+    language: "no",
+  },
+  {
+    slug: "place-card-maker",
+    language: "pl",
+  },
+  {
+    slug: "place-card-maker",
+    language: "pt",
+  },
+  {
+    slug: "place-card-maker",
+    language: "ru",
+  },
+  {
+    slug: "place-card-maker",
+    language: "sv",
+  },
+  {
+    slug: "place-card-maker",
+    language: "th",
+  },
+  {
+    slug: "place-card-maker",
+    language: "tr",
+  },
+  {
+    slug: "place-card-maker",
+    language: "vi",
+  },
+  {
+    slug: "place-card-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "place-card-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "placeholder-image-generator",
     language: "ar",
   },

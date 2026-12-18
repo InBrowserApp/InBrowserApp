@@ -1,0 +1,23 @@
+{
+  "list": "Gästeliste",
+  "hint": "Ein Name pro Zeile, bis zu 180 Karten. Nach | einen Tisch oder kurzen Hinweis ergänzen oder zwei Tabellenspalten einfügen.",
+  "sample": "Anna Weber | Tisch 4\nLukas Müller | Tisch 4\nMia Fischer | Tisch 5",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "design": "Design",
+  "classic": "Klassisch",
+  "botanical": "Botanisch",
+  "plain": "Minimalistisch",
+  "paper": "Papierformat",
+  "preview": "Vorschau der gefalteten Karte",
+  "sampleLabel": "Beispielkarte",
+  "previous": "Vorherige Karte",
+  "next": "Nächste Karte",
+  "count": "Karte {index} von {total}",
+  "sheets": "Blätter zum Drucken: {count}",
+  "print": "Drucken oder als PDF speichern",
+  "instructions": "Einseitig bei 100 % drucken. An den durchgezogenen Linien schneiden und an den gestrichelten Linien falten.",
+  "limit": "Pro Durchgang höchstens 180 Karten und 50.000 Zeichen verwenden.",
+  "invalid": "Zeile {line} prüfen. Gib einen Namen und höchstens eine optionale Angabe ein.",
+  "long": "Kürze den Namen oder die Angabe in Zeile {line}, damit sie auf die Karte passen."
+}

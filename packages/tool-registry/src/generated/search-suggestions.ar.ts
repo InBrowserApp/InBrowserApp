@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "صانع بطاقات أماكن الجلوس للطباعة",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "مولد الصور النائبة",
     slug: "placeholder-image-generator",

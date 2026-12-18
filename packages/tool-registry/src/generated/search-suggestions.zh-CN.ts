@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "可打印席位卡制作工具",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "占位图生成器",
     slug: "placeholder-image-generator",

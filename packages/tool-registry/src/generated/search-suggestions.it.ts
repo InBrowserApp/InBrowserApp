@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "document",
+    name: "Creatore di segnaposto stampabili",
+    slug: "place-card-maker",
+  },
+  {
     category: "image",
     name: "Generatore di Immagini Segnaposto",
     slug: "placeholder-image-generator",
