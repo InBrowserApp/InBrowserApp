@@ -5,7 +5,7 @@
   "example": "Charger l’exemple",
   "rows": "Rangées",
   "columns": "Places par rangée",
-  "count": "{names} élèves · {seats} places",
+  "count": "Élèves : {names} · Places : {seats}",
   "overflow": "Ajoutez des places ou raccourcissez la liste. La grille peut accueillir 64 élèves au maximum.",
   "long": "Utilisez 16 caractères maximum par nom. Certains symboles comptent pour plusieurs caractères.",
   "shuffle": "Mélanger les places",
@@ -17,5 +17,7 @@
   "unlock": "Déverrouiller la place",
   "help": "Sélectionnez deux places déverrouillées pour les échanger. Sélectionnez une place pour la verrouiller ou la déverrouiller.",
   "paper": "Format du papier",
-  "print": "Imprimer ou enregistrer en PDF"
+  "print": "Imprimer ou enregistrer en PDF",
+  "shuffled": "Places mélangées.",
+  "unlocked": "Déverrouillée"
 }

@@ -17,5 +17,7 @@
   "unlock": "Mở khóa",
   "help": "Chọn hai chỗ chưa khóa để đổi chỗ. Chọn một chỗ để khóa hoặc mở khóa.",
   "paper": "Khổ giấy",
-  "print": "In hoặc lưu PDF"
+  "print": "In hoặc lưu PDF",
+  "shuffled": "Đã xáo chỗ ngồi",
+  "unlocked": "Chưa khóa"
 }

@@ -5,7 +5,7 @@
   "example": "Örneği yükle",
   "rows": "Sıra sayısı",
   "columns": "Sıradaki yer sayısı",
-  "count": "{names} öğrenci · {seats} yer",
+  "count": "Öğrenci: {names} · Yer: {seats}",
   "overflow": "Yer ekleyin veya listeyi kısaltın. Tablo en fazla 64 öğrenci alır.",
   "long": "Her ad için en fazla 16 karakter kullanın. Bazı simgeler birden fazla karakter sayılır.",
   "shuffle": "Yerleri karıştır",
@@ -17,5 +17,7 @@
   "unlock": "Kilidi aç",
   "help": "Yer değiştirmek için kilitli olmayan iki yer seçin. Kilitlemek veya kilidi açmak için bir yer seçin.",
   "paper": "Kağıt boyutu",
-  "print": "Yazdır veya PDF kaydet"
+  "print": "Yazdır veya PDF kaydet",
+  "shuffled": "Yerler karıştırıldı.",
+  "unlocked": "Kilidi açık"
 }

@@ -5,7 +5,7 @@
   "example": "Load example",
   "rows": "Rows",
   "columns": "Seats per row",
-  "count": "{names} students · {seats} seats",
+  "count": "Students: {names} · Seats: {seats}",
   "overflow": "Add more seats or shorten the list. The grid holds up to 64 students.",
   "long": "Use up to 16 characters per name. Some symbols count as multiple characters.",
   "shuffle": "Shuffle seats",
@@ -17,5 +17,7 @@
   "unlock": "Unlock seat",
   "help": "Select two unlocked seats to swap them. Select one seat to lock or unlock it.",
   "paper": "Paper size",
-  "print": "Print or save PDF"
+  "print": "Print or save PDF",
+  "shuffled": "Seats shuffled",
+  "unlocked": "Unlocked"
 }

@@ -5,7 +5,7 @@
   "example": "Carica esempio",
   "rows": "File",
   "columns": "Posti per fila",
-  "count": "{names} studenti · {seats} posti",
+  "count": "Studenti: {names} · Posti: {seats}",
   "overflow": "Aggiungi posti o accorcia l’elenco. La griglia contiene fino a 64 studenti.",
   "long": "Usa fino a 16 caratteri per nome. Alcuni simboli contano come più caratteri.",
   "shuffle": "Mescola posti",
@@ -17,5 +17,7 @@
   "unlock": "Sblocca posto",
   "help": "Seleziona due posti sbloccati per scambiarli. Seleziona un posto per bloccarlo o sbloccarlo.",
   "paper": "Formato carta",
-  "print": "Stampa o salva PDF"
+  "print": "Stampa o salva PDF",
+  "shuffled": "Posti mescolati.",
+  "unlocked": "Sbloccato"
 }

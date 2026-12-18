@@ -17,5 +17,7 @@
   "unlock": "Buka kunci",
   "help": "Pilih dua tempat duduk yang tidak dikunci untuk menukar kedudukannya. Pilih satu untuk mengunci atau membuka kunci.",
   "paper": "Saiz kertas",
-  "print": "Cetak atau simpan PDF"
+  "print": "Cetak atau simpan PDF",
+  "shuffled": "Tempat duduk telah diacak.",
+  "unlocked": "Tidak dikunci"
 }

@@ -5,7 +5,7 @@
   "example": "Cargar ejemplo",
   "rows": "Filas",
   "columns": "Asientos por fila",
-  "count": "{names} alumnos · {seats} asientos",
+  "count": "Alumnos: {names} · Asientos: {seats}",
   "overflow": "Añade asientos o acorta la lista. La cuadrícula admite hasta 64 alumnos.",
   "long": "Usa hasta 16 caracteres por nombre. Algunos símbolos cuentan como varios caracteres.",
   "shuffle": "Mezclar asientos",
@@ -17,5 +17,7 @@
   "unlock": "Desbloquear asiento",
   "help": "Selecciona dos asientos desbloqueados para intercambiarlos. Selecciona uno para bloquearlo o desbloquearlo.",
   "paper": "Tamaño del papel",
-  "print": "Imprimir o guardar PDF"
+  "print": "Imprimir o guardar PDF",
+  "shuffled": "Asientos mezclados.",
+  "unlocked": "Desbloqueado"
 }

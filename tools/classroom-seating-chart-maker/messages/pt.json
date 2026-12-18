@@ -5,7 +5,7 @@
   "example": "Carregar exemplo",
   "rows": "Fileiras",
   "columns": "Lugares por fileira",
-  "count": "{names} alunos · {seats} lugares",
+  "count": "Alunos: {names} · Lugares: {seats}",
   "overflow": "Adicione lugares ou reduza a lista. A grade comporta até 64 alunos.",
   "long": "Use até 16 caracteres por nome. Alguns símbolos contam como vários caracteres.",
   "shuffle": "Embaralhar lugares",
@@ -17,5 +17,7 @@
   "unlock": "Desbloquear lugar",
   "help": "Selecione dois lugares desbloqueados para trocá-los. Selecione um lugar para bloqueá-lo ou desbloqueá-lo.",
   "paper": "Tamanho do papel",
-  "print": "Imprimir ou salvar PDF"
+  "print": "Imprimir ou salvar PDF",
+  "shuffled": "Lugares embaralhados.",
+  "unlocked": "Desbloqueado"
 }

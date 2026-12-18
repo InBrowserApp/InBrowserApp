@@ -1,5 +1,5 @@
 import { useId, useState, useEffect } from "react"
-import { createPortal } from "react-dom"
+import { PrintChart } from "./print-chart"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import {
@@ -37,18 +37,16 @@ export default function ClassroomSeatingChartMaker({
   const [paper, setPaper] = useState("A4")
   const names = readNames(roster)
   const size = rows * columns
-  const error =
-    names.length > size
-      ? m.overflow
-      : names.some((n) => Array.from(n).length > 16)
-        ? m.long
-        : null
+  const long = names.findIndex((n) => Array.from(n).length > 16)
+  const error = names.length > size ? m.overflow : long >= 0 ? m.long : null
   const number = new Intl.NumberFormat(lang).format
+  const [notice, announce] = useState("")
   const [plan, setPlan] = useState<string[]>()
   const [locks, setLocks] = useState(new Set<number>())
   const [selected, select] = useState<number>()
   const seats = plan ?? Array.from({ length: size }, (_, i) => names[i] ?? "")
   function reset() {
+    announce("")
     setPlan(undefined)
     setLocks(new Set())
     select(undefined)
@@ -61,6 +59,11 @@ export default function ClassroomSeatingChartMaker({
       const next = seats.slice()
       next[i] = seats[selected]!
       next[selected] = seats[i]!
+      announce(
+        [selected, i]
+          .map((j) => label(j) + " · " + (next[j] || m.empty))
+          .join(", ")
+      )
       setPlan(next)
       select(undefined)
     }
@@ -69,6 +72,8 @@ export default function ClassroomSeatingChartMaker({
     const next = new Set(locks)
     if (next.has(i)) next.delete(i)
     else next.add(i)
+    announce(label(i) + " · " + (next.has(i) ? m.locked : m.unlocked))
+    document.getElementById(id + i)?.focus()
     setLocks(next)
     select(undefined)
   }
@@ -100,6 +105,7 @@ export default function ClassroomSeatingChartMaker({
   const label = (i: number) => m.seat.replace("{n}", number(i + 1))
   const grid = { gridTemplateColumns: "repeat(" + columns + ",minmax(0,1fr))" }
   const fontSize = columns <= 5 && rows <= 6 ? "12pt" : "10pt"
+  const RosterIcon = names.length ? Eraser : BookOpen
   const canShuffle = new Set(seats.filter((_, i) => !locks.has(i))).size > 1
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4 [overflow-wrap:anywhere]">
@@ -117,8 +123,8 @@ export default function ClassroomSeatingChartMaker({
               size="sm"
               className="h-auto min-h-9 max-w-full whitespace-normal"
               onClick={() => {
-                setRoster(roster ? "" : example)
-                if (!roster) {
+                setRoster(names.length ? "" : example)
+                if (!names.length) {
                   setRows(4)
                   setColumns(5)
                 }
@@ -126,17 +132,8 @@ export default function ClassroomSeatingChartMaker({
                 document.getElementById(id)?.focus()
               }}
             >
-              {roster ? (
-                <>
-                  <Eraser />
-                  {m.clear}
-                </>
-              ) : (
-                <>
-                  <BookOpen />
-                  {m.example}
-                </>
-              )}
+              <RosterIcon />
+              {names.length ? m.clear : m.example}
             </Button>
           </div>
           <Textarea
@@ -151,7 +148,7 @@ export default function ClassroomSeatingChartMaker({
             aria-invalid={!!error}
             aria-describedby={id + "hint"}
             onChange={(e) => {
-              setRoster(e.target.value)
+              setRoster(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
               reset()
             }}
           />
@@ -162,7 +159,7 @@ export default function ClassroomSeatingChartMaker({
             {m.hint}
             {error && (
               <p role="alert" className="text-destructive">
-                {error}
+                {error === m.long ? error + " #" + number(long + 1) : error}
               </p>
             )}
           </div>
@@ -182,7 +179,16 @@ export default function ClassroomSeatingChartMaker({
               className={action}
               disabled={!!error || !canShuffle}
               onClick={() => {
-                setPlan(shuffle(seats, locks))
+                const next = shuffle(seats, locks)
+                const first = next.findIndex((name, i) => name !== seats[i])
+                announce(
+                  m.shuffled +
+                    " · " +
+                    label(first) +
+                    " · " +
+                    (next[first] || m.empty)
+                )
+                setPlan(next)
                 select(undefined)
               }}
             >
@@ -192,6 +198,14 @@ export default function ClassroomSeatingChartMaker({
           </div>
         </div>
       </fieldset>
+      <p className="sr-only" role="status">
+        {notice}
+      </p>
+      {ready && (
+        <PrintChart
+          {...{ error, paper, grid, seats, fontSize, number, front: m.front }}
+        />
+      )}
       {!error && (
         <section className="grid min-w-0 grid-cols-1 gap-3 rounded-xl border bg-card p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -227,6 +241,7 @@ export default function ClassroomSeatingChartMaker({
               {seats.map((name, i) => (
                 <button
                   key={i}
+                  id={id + i}
                   type="button"
                   aria-pressed={selected === i}
                   aria-label={[
@@ -276,21 +291,6 @@ export default function ClassroomSeatingChartMaker({
               {m.print}
             </Button>
           </div>
-          {ready &&
-            createPortal(
-              <div className="desks-print" data-size={paper}>
-                <h2>{m.front}</h2>
-                <div dir="ltr" style={{ ...grid, fontSize }}>
-                  {seats.map((name, i) => (
-                    <div key={i}>
-                      <small>{number(i + 1)}</small>
-                      <bdi>{name}</bdi>
-                    </div>
-                  ))}
-                </div>
-              </div>,
-              document.body
-            )}
         </section>
       )}
     </div>

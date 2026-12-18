@@ -769,7 +769,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
-    name: "कक्षा बैठक व्यवस्था चार्ट मेकर",
+    name: "कक्षा का सीटिंग चार्ट बनाएँ",
     slug: "classroom-seating-chart-maker",
   },
   {

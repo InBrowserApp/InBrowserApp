@@ -17,5 +17,7 @@
   "unlock": "Buka kunci",
   "help": "Pilih dua kursi yang tidak terkunci untuk menukar. Pilih satu kursi untuk mengunci atau membukanya.",
   "paper": "Ukuran kertas",
-  "print": "Cetak atau simpan PDF"
+  "print": "Cetak atau simpan PDF",
+  "shuffled": "Kursi telah diacak.",
+  "unlocked": "Tidak terkunci"
 }
