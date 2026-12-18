@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "games",
+    name: "Kruiswoordpuzzel maken",
+    slug: "crossword-maker",
+  },
+  {
     category: "science",
     name: "Kubische eenheidscellen bekijken",
     slug: "crystal-unit-cell-viewer",

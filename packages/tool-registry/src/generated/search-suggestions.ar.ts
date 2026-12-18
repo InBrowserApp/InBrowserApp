@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "games",
+    name: "منشئ الكلمات المتقاطعة",
+    slug: "crossword-maker",
+  },
+  {
     category: "science",
     name: "عارض خلية الوحدة للبلورات المكعّبة",
     slug: "crystal-unit-cell-viewer",

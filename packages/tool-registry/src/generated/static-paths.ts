@@ -17206,6 +17206,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "crossword-maker",
+    language: "ar",
+  },
+  {
+    slug: "crossword-maker",
+    language: "de",
+  },
+  {
+    slug: "crossword-maker",
+    language: "en",
+  },
+  {
+    slug: "crossword-maker",
+    language: "es",
+  },
+  {
+    slug: "crossword-maker",
+    language: "fr",
+  },
+  {
+    slug: "crossword-maker",
+    language: "he",
+  },
+  {
+    slug: "crossword-maker",
+    language: "hi",
+  },
+  {
+    slug: "crossword-maker",
+    language: "id",
+  },
+  {
+    slug: "crossword-maker",
+    language: "it",
+  },
+  {
+    slug: "crossword-maker",
+    language: "ja",
+  },
+  {
+    slug: "crossword-maker",
+    language: "ko",
+  },
+  {
+    slug: "crossword-maker",
+    language: "ms",
+  },
+  {
+    slug: "crossword-maker",
+    language: "nl",
+  },
+  {
+    slug: "crossword-maker",
+    language: "no",
+  },
+  {
+    slug: "crossword-maker",
+    language: "pl",
+  },
+  {
+    slug: "crossword-maker",
+    language: "pt",
+  },
+  {
+    slug: "crossword-maker",
+    language: "ru",
+  },
+  {
+    slug: "crossword-maker",
+    language: "sv",
+  },
+  {
+    slug: "crossword-maker",
+    language: "th",
+  },
+  {
+    slug: "crossword-maker",
+    language: "tr",
+  },
+  {
+    slug: "crossword-maker",
+    language: "vi",
+  },
+  {
+    slug: "crossword-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "crossword-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "crystal-unit-cell-viewer",
     language: "ar",
   },

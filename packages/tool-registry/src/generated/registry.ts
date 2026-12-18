@@ -24901,6 +24901,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["craft-pattern-design"],
   },
   {
+    slug: "crossword-maker",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "crossword maker",
+      "crossword puzzle generator",
+      "printable crossword",
+      "criss cross",
+      "clues",
+      "answer key",
+      "classroom",
+      "vocabulary",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ الكلمات المتقاطعة",
+        description:
+          "أنشئ كلمات متقاطعة قابلة للطباعة من إجاباتك وتلميحاتك. عاين الشبكة المرقمة واطبعها أو احفظ PDF مع مفتاح إجابات اختياري.",
+      },
+      de: {
+        name: "Kreuzworträtsel erstellen",
+        description:
+          "Erstelle ein druckbares Kreuzworträtsel aus eigenen Wörtern und Hinweisen. Zeige das nummerierte Gitter und drucke oder speichere ein PDF mit optionalem Lösungsblatt.",
+      },
+      en: {
+        name: "Crossword Maker",
+        description:
+          "Make a printable crossword from your own words and clues. Preview the numbered grid and print or save a PDF with an optional answer key.",
+      },
+      es: {
+        name: "Creador de crucigramas",
+        description:
+          "Crea un crucigrama imprimible con tus propias palabras y pistas. Previsualiza la cuadrícula numerada e imprime o guarda un PDF con soluciones opcionales.",
+      },
+      fr: {
+        name: "Créateur de mots croisés",
+        description:
+          "Créez une grille de mots croisés à imprimer avec vos mots et définitions. Prévisualisez la grille numérotée et imprimez ou enregistrez un PDF avec corrigé facultatif.",
+      },
+      he: {
+        name: "מחולל תשבצים",
+        description:
+          "צרו תשבץ להדפסה מהמילים ומהרמזים שלכם. הציגו רשת ממוספרת והדפיסו או שמרו PDF עם פתרון אופציונלי.",
+      },
+      hi: {
+        name: "वर्ग पहेली निर्माता",
+        description:
+          "अपने शब्दों और संकेतों से प्रिंट करने योग्य वर्ग पहेली बनाएँ। क्रमांकित ग्रिड देखें और वैकल्पिक उत्तर कुंजी के साथ प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Teka-Teki Silang",
+        description:
+          "Buat teka-teki silang siap cetak dari kata dan petunjuk Anda. Pratinjau kisi bernomor dan cetak atau simpan PDF dengan kunci jawaban opsional.",
+      },
+      it: {
+        name: "Creatore di cruciverba",
+        description:
+          "Crea un cruciverba stampabile con parole e definizioni personali. Visualizza la griglia numerata e stampa o salva un PDF con soluzioni facoltative.",
+      },
+      ja: {
+        name: "クロスワード作成ツール",
+        description:
+          "自分の単語とヒントで印刷できるクロスワードを作成します。番号付きのマス目をプレビューし、解答を付けて印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "십자말 풀이 만들기",
+        description:
+          "직접 만든 단어와 단서로 인쇄용 십자말 풀이를 만드세요. 번호가 있는 격자를 미리 보고 선택적으로 답안을 포함해 인쇄하거나 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Pembuat Teka Silang Kata",
+        description:
+          "Bina teka silang kata boleh cetak daripada perkataan dan petunjuk anda. Pratonton grid bernombor dan cetak atau simpan PDF dengan skema jawapan pilihan.",
+      },
+      nl: {
+        name: "Kruiswoordpuzzel maken",
+        description:
+          "Maak een afdrukbare kruiswoordpuzzel met je eigen woorden en aanwijzingen. Bekijk het genummerde rooster en print of bewaar een PDF met optioneel antwoordenblad.",
+      },
+      no: {
+        name: "Lag kryssord",
+        description:
+          "Lag et utskrivbart kryssord med egne ord og ledetråder. Se det nummererte rutenettet og skriv ut eller lagre PDF med valgfri fasit.",
+      },
+      pl: {
+        name: "Tworzenie krzyżówki",
+        description:
+          "Utwórz krzyżówkę do wydrukowania z własnych słów i wskazówek. Zobacz ponumerowaną planszę i wydrukuj lub zapisz PDF z opcjonalnym rozwiązaniem.",
+      },
+      pt: {
+        name: "Criador de palavras cruzadas",
+        description:
+          "Crie palavras cruzadas para imprimir com suas próprias palavras e pistas. Visualize a grade numerada e imprima ou salve um PDF com gabarito opcional.",
+      },
+      ru: {
+        name: "Создать кроссворд",
+        description:
+          "Создайте кроссворд для печати из своих слов и подсказок. Просмотрите сетку с номерами и распечатайте или сохраните PDF с необязательным листом ответов.",
+      },
+      sv: {
+        name: "Skapa korsord",
+        description:
+          "Skapa ett utskrivbart korsord med egna ord och ledtrådar. Förhandsvisa det numrerade rutnätet och skriv ut eller spara en PDF med valfritt facit.",
+      },
+      th: {
+        name: "เครื่องมือสร้างอักษรไขว้",
+        description:
+          "สร้างอักษรไขว้สำหรับพิมพ์จากคำตอบและคำใบ้ของคุณ ดูตัวอย่างตารางพร้อมหมายเลข แล้วพิมพ์หรือบันทึก PDF พร้อมเฉลยได้",
+      },
+      tr: {
+        name: "Bulmaca Oluşturucu",
+        description:
+          "Kendi kelime ve ipuçlarınızla yazdırılabilir çengel bulmaca oluşturun. Numaralı tabloyu önizleyin ve isteğe bağlı cevap anahtarıyla yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo ô chữ",
+        description:
+          "Tạo ô chữ để in từ từ và gợi ý của bạn. Xem trước lưới đánh số, in hoặc lưu PDF kèm đáp án tùy chọn.",
+      },
+      "zh-CN": {
+        name: "填字游戏制作器",
+        description:
+          "用自己的词语和线索制作可打印的填字游戏。预览带编号的网格，打印或保存 PDF，并可选择附答案页。",
+      },
+      "zh-TW": {
+        name: "填字遊戲製作器",
+        description:
+          "用自己的詞語和線索製作可列印的填字遊戲。預覽附編號的網格，列印或儲存 PDF，並可選擇附答案頁。",
+      },
+    },
+    relatedTools: [
+      "word-search-maker",
+      "word-scramble-maker",
+      "flashcard-maker",
+    ],
+  },
+  {
     slug: "crystal-unit-cell-viewer",
     category: "science",
     icon: "box",
@@ -160373,6 +160512,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["craft-pattern-design"],
+  },
+  "crossword-maker": {
+    slug: "crossword-maker",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "crossword maker",
+      "crossword puzzle generator",
+      "printable crossword",
+      "criss cross",
+      "clues",
+      "answer key",
+      "classroom",
+      "vocabulary",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ الكلمات المتقاطعة",
+        description:
+          "أنشئ كلمات متقاطعة قابلة للطباعة من إجاباتك وتلميحاتك. عاين الشبكة المرقمة واطبعها أو احفظ PDF مع مفتاح إجابات اختياري.",
+      },
+      de: {
+        name: "Kreuzworträtsel erstellen",
+        description:
+          "Erstelle ein druckbares Kreuzworträtsel aus eigenen Wörtern und Hinweisen. Zeige das nummerierte Gitter und drucke oder speichere ein PDF mit optionalem Lösungsblatt.",
+      },
+      en: {
+        name: "Crossword Maker",
+        description:
+          "Make a printable crossword from your own words and clues. Preview the numbered grid and print or save a PDF with an optional answer key.",
+      },
+      es: {
+        name: "Creador de crucigramas",
+        description:
+          "Crea un crucigrama imprimible con tus propias palabras y pistas. Previsualiza la cuadrícula numerada e imprime o guarda un PDF con soluciones opcionales.",
+      },
+      fr: {
+        name: "Créateur de mots croisés",
+        description:
+          "Créez une grille de mots croisés à imprimer avec vos mots et définitions. Prévisualisez la grille numérotée et imprimez ou enregistrez un PDF avec corrigé facultatif.",
+      },
+      he: {
+        name: "מחולל תשבצים",
+        description:
+          "צרו תשבץ להדפסה מהמילים ומהרמזים שלכם. הציגו רשת ממוספרת והדפיסו או שמרו PDF עם פתרון אופציונלי.",
+      },
+      hi: {
+        name: "वर्ग पहेली निर्माता",
+        description:
+          "अपने शब्दों और संकेतों से प्रिंट करने योग्य वर्ग पहेली बनाएँ। क्रमांकित ग्रिड देखें और वैकल्पिक उत्तर कुंजी के साथ प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Teka-Teki Silang",
+        description:
+          "Buat teka-teki silang siap cetak dari kata dan petunjuk Anda. Pratinjau kisi bernomor dan cetak atau simpan PDF dengan kunci jawaban opsional.",
+      },
+      it: {
+        name: "Creatore di cruciverba",
+        description:
+          "Crea un cruciverba stampabile con parole e definizioni personali. Visualizza la griglia numerata e stampa o salva un PDF con soluzioni facoltative.",
+      },
+      ja: {
+        name: "クロスワード作成ツール",
+        description:
+          "自分の単語とヒントで印刷できるクロスワードを作成します。番号付きのマス目をプレビューし、解答を付けて印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "십자말 풀이 만들기",
+        description:
+          "직접 만든 단어와 단서로 인쇄용 십자말 풀이를 만드세요. 번호가 있는 격자를 미리 보고 선택적으로 답안을 포함해 인쇄하거나 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Pembuat Teka Silang Kata",
+        description:
+          "Bina teka silang kata boleh cetak daripada perkataan dan petunjuk anda. Pratonton grid bernombor dan cetak atau simpan PDF dengan skema jawapan pilihan.",
+      },
+      nl: {
+        name: "Kruiswoordpuzzel maken",
+        description:
+          "Maak een afdrukbare kruiswoordpuzzel met je eigen woorden en aanwijzingen. Bekijk het genummerde rooster en print of bewaar een PDF met optioneel antwoordenblad.",
+      },
+      no: {
+        name: "Lag kryssord",
+        description:
+          "Lag et utskrivbart kryssord med egne ord og ledetråder. Se det nummererte rutenettet og skriv ut eller lagre PDF med valgfri fasit.",
+      },
+      pl: {
+        name: "Tworzenie krzyżówki",
+        description:
+          "Utwórz krzyżówkę do wydrukowania z własnych słów i wskazówek. Zobacz ponumerowaną planszę i wydrukuj lub zapisz PDF z opcjonalnym rozwiązaniem.",
+      },
+      pt: {
+        name: "Criador de palavras cruzadas",
+        description:
+          "Crie palavras cruzadas para imprimir com suas próprias palavras e pistas. Visualize a grade numerada e imprima ou salve um PDF com gabarito opcional.",
+      },
+      ru: {
+        name: "Создать кроссворд",
+        description:
+          "Создайте кроссворд для печати из своих слов и подсказок. Просмотрите сетку с номерами и распечатайте или сохраните PDF с необязательным листом ответов.",
+      },
+      sv: {
+        name: "Skapa korsord",
+        description:
+          "Skapa ett utskrivbart korsord med egna ord och ledtrådar. Förhandsvisa det numrerade rutnätet och skriv ut eller spara en PDF med valfritt facit.",
+      },
+      th: {
+        name: "เครื่องมือสร้างอักษรไขว้",
+        description:
+          "สร้างอักษรไขว้สำหรับพิมพ์จากคำตอบและคำใบ้ของคุณ ดูตัวอย่างตารางพร้อมหมายเลข แล้วพิมพ์หรือบันทึก PDF พร้อมเฉลยได้",
+      },
+      tr: {
+        name: "Bulmaca Oluşturucu",
+        description:
+          "Kendi kelime ve ipuçlarınızla yazdırılabilir çengel bulmaca oluşturun. Numaralı tabloyu önizleyin ve isteğe bağlı cevap anahtarıyla yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo ô chữ",
+        description:
+          "Tạo ô chữ để in từ từ và gợi ý của bạn. Xem trước lưới đánh số, in hoặc lưu PDF kèm đáp án tùy chọn.",
+      },
+      "zh-CN": {
+        name: "填字游戏制作器",
+        description:
+          "用自己的词语和线索制作可打印的填字游戏。预览带编号的网格，打印或保存 PDF，并可选择附答案页。",
+      },
+      "zh-TW": {
+        name: "填字遊戲製作器",
+        description:
+          "用自己的詞語和線索製作可列印的填字遊戲。預覽附編號的網格，列印或儲存 PDF，並可選擇附答案頁。",
+      },
+    },
+    relatedTools: [
+      "word-search-maker",
+      "word-scramble-maker",
+      "flashcard-maker",
+    ],
   },
   "crystal-unit-cell-viewer": {
     slug: "crystal-unit-cell-viewer",
