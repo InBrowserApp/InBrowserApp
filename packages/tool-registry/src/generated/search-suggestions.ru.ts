@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Генератор слов из перепутанных букв",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Генератор головоломок «Найди слова»",
     slug: "word-search-maker",
   },

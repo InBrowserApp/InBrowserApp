@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Skapa bokstavsblandning",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Skapa ett ordsök",
     slug: "word-search-maker",
   },

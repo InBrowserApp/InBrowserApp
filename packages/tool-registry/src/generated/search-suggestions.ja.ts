@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "文字並べ替えプリント作成",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "ワードサーチ作成ツール",
     slug: "word-search-maker",
   },

@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "낱말 섞기 학습지 만들기",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "낱말 찾기 퍼즐 만들기",
     slug: "word-search-maker",
   },

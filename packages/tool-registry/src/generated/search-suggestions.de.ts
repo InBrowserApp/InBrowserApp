@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Buchstabensalat erstellen",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Wortsuchrätsel erstellen",
     slug: "word-search-maker",
   },

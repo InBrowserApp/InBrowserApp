@@ -125280,6 +125280,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "word-scramble-maker",
+    category: "games",
+    secondaryCategories: ["pdf"],
+    icon: "shuffle",
+    tags: [
+      "word scramble generator",
+      "word scramble maker",
+      "word jumble",
+      "unscramble words",
+      "spelling",
+      "vocabulary worksheet",
+      "printable puzzle",
+      "answer key",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "صانع الكلمات المبعثرة",
+        description:
+          "حوّل قائمة كلماتك إلى ورقة عمل قابلة للطباعة لترتيب الحروف. اخلط الحروف وعاين الإجابات واطبع أو احفظ PDF مع مفتاح إجابة اختياري.",
+      },
+      de: {
+        name: "Buchstabensalat erstellen",
+        description:
+          "Erstelle aus deiner Wörterliste ein druckbares Buchstabensalat-Arbeitsblatt. Mische die Buchstaben, prüfe die Lösungen und drucke oder speichere ein PDF mit optionalem Lösungsblatt.",
+      },
+      en: {
+        name: "Word Scramble Maker",
+        description:
+          "Turn your spelling list into a printable word scramble worksheet. Shuffle the letters, preview the answers and print or save a PDF with an optional answer key.",
+      },
+      es: {
+        name: "Generador de palabras desordenadas",
+        description:
+          "Convierte tu lista de palabras en una ficha imprimible de letras desordenadas. Mezcla las letras, consulta las respuestas e imprime o guarda un PDF con un solucionario opcional.",
+      },
+      fr: {
+        name: "Générateur de mots mélangés",
+        description:
+          "Transformez votre liste de mots en fiche imprimable de lettres mélangées. Mélangez les lettres, consultez les réponses et imprimez ou enregistrez un PDF avec corrigé facultatif.",
+      },
+      he: {
+        name: "מחולל דפי עבודה לסידור אותיות",
+        description:
+          "הפכו רשימת מילים לדף עבודה להדפסה עם אותיות מעורבבות. ערבבו אותיות, הציגו תשובות והדפיסו או שמרו PDF עם דף תשובות לבחירה.",
+      },
+      hi: {
+        name: "शब्दों के उलझे अक्षर वर्कशीट बनाएं",
+        description:
+          "अपनी शब्द सूची से प्रिंट करने योग्य अक्षर जमाने की वर्कशीट बनाएँ। अक्षर फेरें, उत्तर देखें और वैकल्पिक उत्तर कुंजी सहित प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Soal Acak Kata",
+        description:
+          "Ubah daftar kata menjadi lembar kerja acak huruf yang siap dicetak. Acak huruf, pratinjau jawaban, lalu cetak atau simpan PDF dengan kunci jawaban opsional.",
+      },
+      it: {
+        name: "Generatore di parole con lettere mescolate",
+        description:
+          "Trasforma la tua lista di parole in una scheda stampabile con lettere mescolate. Mescola le lettere, consulta le soluzioni e stampa o salva un PDF con soluzioni facoltative.",
+      },
+      ja: {
+        name: "文字並べ替えプリント作成",
+        description:
+          "単語リストから印刷できる文字並べ替えプリントを作成。文字をシャッフルし、答えを確認して印刷やPDF保存ができます。解答ページも追加できます。",
+      },
+      ko: {
+        name: "낱말 섞기 학습지 만들기",
+        description:
+          "단어 목록으로 인쇄 가능한 낱말 섞기 학습지를 만드세요. 글자를 섞고 정답을 확인한 뒤 정답지와 함께 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Teka-teki Susun Huruf",
+        description:
+          "Tukar senarai perkataan anda kepada lembaran kerja susun huruf yang boleh dicetak. Acak huruf, pratonton jawapan dan cetak atau simpan PDF dengan skema jawapan pilihan.",
+      },
+      nl: {
+        name: "Woordhussel maken",
+        description:
+          "Maak van je woordenlijst een afdrukbaar werkblad met gehusselde letters. Hussel de letters, bekijk de antwoorden en druk af of bewaar een pdf met optioneel antwoordenblad.",
+      },
+      no: {
+        name: "Lag bokstavstokking",
+        description:
+          "Lag et utskrivbart arbeidsark med stokkede bokstaver fra ordlisten din. Stokk bokstavene, se svarene og skriv ut eller lagre som PDF med valgfri fasit.",
+      },
+      pl: {
+        name: "Generator rozsypanek literowych",
+        description:
+          "Zmień listę słów w kartę pracy z rozsypanką literową do wydrukowania. Pomieszaj litery, sprawdź odpowiedzi i wydrukuj lub zapisz PDF z opcjonalnym kluczem odpowiedzi.",
+      },
+      pt: {
+        name: "Gerador de palavras embaralhadas",
+        description:
+          "Transforme sua lista de palavras em uma atividade imprimível de letras embaralhadas. Embaralhe as letras, confira as respostas e imprima ou salve um PDF com gabarito opcional.",
+      },
+      ru: {
+        name: "Генератор слов из перепутанных букв",
+        description:
+          "Создайте рабочий лист из своего списка слов с перепутанными буквами. Перемешайте буквы, проверьте ответы и распечатайте или сохраните PDF с необязательным листом ответов.",
+      },
+      sv: {
+        name: "Skapa bokstavsblandning",
+        description:
+          "Gör ett utskrivbart arbetsblad med omkastade bokstäver från din ordlista. Blanda bokstäverna, förhandsvisa svaren och skriv ut eller spara en PDF med valfritt facit.",
+      },
+      th: {
+        name: "สร้างใบงานเรียงตัวอักษร",
+        description:
+          "เปลี่ยนรายการคำเป็นใบงานเรียงตัวอักษรที่พิมพ์ได้ สลับตัวอักษร ดูเฉลย แล้วพิมพ์หรือบันทึกเป็น PDF พร้อมเลือกเพิ่มหน้าเฉลย",
+      },
+      tr: {
+        name: "Karışık Kelime Oluşturucu",
+        description:
+          "Kelime listenizi yazdırılabilir bir harf karıştırma etkinliğine dönüştürün. Harfleri karıştırın, cevapları önizleyin ve isteğe bağlı cevap anahtarıyla yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Tạo bài tập xáo chữ",
+        description:
+          "Biến danh sách từ vựng thành bài tập xáo chữ có thể in. Xáo chữ cái, xem đáp án và in hoặc lưu PDF, có thể kèm trang đáp án.",
+      },
+      "zh-CN": {
+        name: "词语重组练习生成器",
+        description:
+          "输入中文词语或英文单词，打乱汉字或字母顺序，生成可打印的重组练习。支持预览答案、单独打印答案页或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "單字重組練習產生器",
+        description:
+          "輸入中文詞語或英文單字，打亂漢字或字母順序，製作可列印的重組練習。可預覽答案、另印解答頁或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "word-search-maker",
     category: "games",
     secondaryCategories: ["pdf"],

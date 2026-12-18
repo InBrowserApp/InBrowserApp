@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Generatore di parole con lettere mescolate",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Generatore di crucipuzzle",
     slug: "word-search-maker",
   },

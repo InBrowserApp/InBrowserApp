@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Gerador de palavras embaralhadas",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Gerador de caça-palavras",
     slug: "word-search-maker",
   },
