@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Nisbah Kopi kepada Air",
+    slug: "coffee-to-water-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Simulator Buta Warna",
     slug: "color-blindness-simulator",

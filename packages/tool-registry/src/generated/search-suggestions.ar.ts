@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "math",
+    name: "حاسبة نسبة القهوة إلى الماء",
+    slug: "coffee-to-water-ratio-calculator",
+  },
+  {
     category: "image",
     name: "محاكي عمى الألوان",
     slug: "color-blindness-simulator",

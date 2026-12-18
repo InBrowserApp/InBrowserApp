@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "math",
+    name: "Kaffe-til-vann-forhold kalkulator",
+    slug: "coffee-to-water-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Simuler fargeblindhet",
     slug: "color-blindness-simulator",

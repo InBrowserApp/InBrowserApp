@@ -1,0 +1,23 @@
+{
+  "known": "Apa yang Anda ketahui?",
+  "coffee": "Kopi bubuk",
+  "water": "Total air",
+  "ratio": "Rasio kopi dan air",
+  "ratioHint": "Gram air per gram kopi kering.",
+  "pours": "Tuangan setelah blooming",
+  "reset": "Atur ulang",
+  "coffeeError": "Masukkan 1 hingga 1000 g dengan maksimal satu angka desimal.",
+  "waterError": "Masukkan 30 hingga 10000 g dengan maksimal satu angka desimal.",
+  "ratioError": "Masukkan angka dari 4 hingga 30 dengan maksimal dua angka desimal.",
+  "plan": "Rencana pour-over",
+  "hint": "Nolkan timbangan dengan kopi bubuk di atasnya. Biarkan menyala di antara tuangan.",
+  "stage": "Tahap",
+  "bloom": "Blooming",
+  "pour": "Tuangan {n}",
+  "add": "Air yang ditambahkan",
+  "total": "Angka timbangan",
+  "note": "Total mencakup blooming. Sebagian air tertinggal dalam ampas kopi.",
+  "copy": "Salin resep",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

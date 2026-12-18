@@ -1,0 +1,23 @@
+{
+  "known": "Quale quantità conosci?",
+  "coffee": "Caffè macinato",
+  "water": "Acqua totale",
+  "ratio": "Rapporto caffè-acqua",
+  "ratioHint": "Grammi d’acqua per grammo di caffè secco.",
+  "pours": "Versamenti dopo la preinfusione",
+  "reset": "Ripristina",
+  "coffeeError": "Inserisci da 1 a 1000 g con al massimo una cifra decimale.",
+  "waterError": "Inserisci da 30 a 10000 g con al massimo una cifra decimale.",
+  "ratioError": "Inserisci un numero da 4 a 30 con al massimo due cifre decimali.",
+  "plan": "Piano di versamento",
+  "hint": "Azzera la bilancia con il caffè macinato già posizionato. Lasciala accesa tra i versamenti.",
+  "stage": "Fase",
+  "bloom": "Preinfusione",
+  "pour": "Versamento {n}",
+  "add": "Acqua da aggiungere",
+  "total": "Lettura della bilancia",
+  "note": "Il totale include la preinfusione. Parte dell’acqua rimane nel caffè macinato.",
+  "copy": "Copia ricetta",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

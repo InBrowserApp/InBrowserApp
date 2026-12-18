@@ -1,0 +1,23 @@
+{
+  "known": "Hangi miktarı biliyorsunuz?",
+  "coffee": "Öğütülmüş kahve",
+  "water": "Toplam su",
+  "ratio": "Kahve su oranı",
+  "ratioHint": "Bir gram kuru kahve başına su miktarı (gram).",
+  "pours": "Ön demlemeden sonraki döküşler",
+  "reset": "Sıfırla",
+  "coffeeError": "Bir ondalık basamağa kadar 1 ile 1000 g arasında değer girin.",
+  "waterError": "Bir ondalık basamağa kadar 30 ile 10000 g arasında değer girin.",
+  "ratioError": "İki ondalık basamağa kadar 4 ile 30 arasında sayı girin.",
+  "plan": "Dökerek demleme planı",
+  "hint": "Kahve yerindeyken tartıyı sıfırlayın. Döküşler arasında açık tutun.",
+  "stage": "Aşama",
+  "bloom": "Ön demleme",
+  "pour": "Döküş {n}",
+  "add": "Eklenecek su",
+  "total": "Tartı göstergesi",
+  "note": "Toplama ön demleme dahildir. Suyun bir kısmı kahvede kalır.",
+  "copy": "Tarifi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

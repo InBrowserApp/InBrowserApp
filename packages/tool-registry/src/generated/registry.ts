@@ -21027,6 +21027,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["prettier-code-formatter"],
   },
   {
+    slug: "coffee-to-water-ratio-calculator",
+    category: "math",
+    icon: "coffee",
+    tags: [
+      "coffee to water ratio",
+      "coffee ratio calculator",
+      "brew ratio",
+      "pour over coffee",
+      "filter coffee",
+      "coffee grams",
+      "bloom water",
+      "coffee scale",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة القهوة إلى الماء",
+        description:
+          "احسب القهوة المطحونة أو الماء بالغرام حسب نسبة التحضير. احصل على خطة ترشيح تتضمن ماء التزهير وكل صبّة والإجمالي المتراكم على الميزان.",
+      },
+      de: {
+        name: "Kaffee-Wasser-Verhältnis berechnen",
+        description:
+          "Berechne Kaffeemehl oder Wasser in Gramm für dein Brühverhältnis. Erhalte einen Handfilter-Plan mit Wasser für das Blooming, jedem Aufguss und dem Gesamtgewicht auf der Waage.",
+      },
+      en: {
+        name: "Coffee to Water Ratio Calculator",
+        description:
+          "Calculate ground coffee or water in grams for your brew ratio. Get a pour-over plan with bloom water, each pour and the running total on your scale.",
+      },
+      es: {
+        name: "Calculadora de proporción café-agua",
+        description:
+          "Calcula los gramos de café molido o agua para tu proporción. Obtén un plan con preinfusión, vertidos y total acumulado en la balanza.",
+      },
+      fr: {
+        name: "Calculateur de ratio café-eau",
+        description:
+          "Calculez les grammes de café moulu ou d’eau selon votre ratio. Obtenez un plan avec préinfusion, versements et total cumulé sur la balance.",
+      },
+      he: {
+        name: "מחשבון יחס קפה למים",
+        description:
+          "חשבו קפה טחון או מים בגרמים לפי יחס החליטה. קבלו תוכנית מזיגה הכוללת מים לפריחה, כל מזיגה והסכום המצטבר על המשקל.",
+      },
+      hi: {
+        name: "कॉफी और पानी अनुपात कैलकुलेटर",
+        description:
+          "अपने ब्रू अनुपात के लिए पिसी कॉफी या पानी की मात्रा ग्राम में निकालें। ब्लूम का पानी, हर बार डाली जाने वाली मात्रा और तराजू का कुल पढ़ने के साथ पोर-ओवर योजना पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Rasio Kopi dan Air",
+        description:
+          "Hitung kopi bubuk atau air dalam gram sesuai rasio seduh. Dapatkan rencana pour-over dengan air blooming, setiap tuangan, dan jumlah kumulatif pada timbangan.",
+      },
+      it: {
+        name: "Calcolatore rapporto caffè-acqua",
+        description:
+          "Calcola i grammi di caffè macinato o acqua in base al rapporto scelto. Ottieni un piano con preinfusione, versamenti e totale sulla bilancia.",
+      },
+      ja: {
+        name: "コーヒーとお湯の比率計算機",
+        description:
+          "抽出比率に合うコーヒー粉またはお湯の量を計算し、蒸らし、各注湯量、スケールの累計値を表示します。",
+      },
+      ko: {
+        name: "커피 대 물 비율 계산기",
+        description:
+          "추출 비율에 맞는 원두 가루 또는 물의 양을 계산하고 뜸 물, 각 붓기와 저울 누적값을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Kopi kepada Air",
+        description:
+          "Kira kopi kisar atau air dalam gram mengikut nisbah bancuhan. Dapatkan pelan pour-over dengan air blooming, setiap tuangan dan jumlah terkumpul pada penimbang.",
+      },
+      nl: {
+        name: "Koffie-waterverhouding calculator",
+        description:
+          "Bereken gemalen koffie of water in gram voor je zetverhouding. Krijg een opschenkplan met water voor de bloom, elke schenking en de tussenstand op je weegschaal.",
+      },
+      no: {
+        name: "Kaffe-til-vann-forhold kalkulator",
+        description:
+          "Beregn malt kaffe eller vann i gram for bryggeforholdet ditt. Få en håndbryggplan med vann til blomstring, hver helling og samlet vekt på vekten.",
+      },
+      pl: {
+        name: "Kalkulator proporcji kawy do wody",
+        description:
+          "Oblicz ilość mielonej kawy lub wody w gramach dla wybranych proporcji. Otrzymaj plan przelewu z wodą do preinfuzji, kolejnymi zalaniami i wskazaniami wagi.",
+      },
+      pt: {
+        name: "Calculadora de proporção de café e água",
+        description:
+          "Calcule os gramas de café moído ou água para sua proporção. Receba um plano com pré-infusão, cada despejo e o total acumulado na balança.",
+      },
+      ru: {
+        name: "Калькулятор соотношения кофе и воды",
+        description:
+          "Рассчитайте количество молотого кофе или воды в граммах для нужной пропорции. Получите план приготовления в пуровере с водой для предсмачивания, каждым вливанием и общим показанием весов.",
+      },
+      sv: {
+        name: "Kalkylator för kaffe-vattenförhållande",
+        description:
+          "Beräkna malet kaffe eller vatten i gram för ditt bryggförhållande. Få en plan för handbryggning med vatten till blomning, varje hällning och den löpande vikten på vågen.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนกาแฟต่อน้ำ",
+        description:
+          "คำนวณกาแฟบดหรือน้ำเป็นกรัมตามอัตราส่วนชง พร้อมแผนดริปที่ระบุน้ำบลูม แต่ละรอบเท และค่าสะสมบนตาชั่ง",
+      },
+      tr: {
+        name: "Kahve Su Oranı Hesaplama",
+        description:
+          "Demleme oranınıza göre gram cinsinden öğütülmüş kahve veya su miktarını hesaplayın. Ön demleme, her döküş ve tartıdaki toplamla bir plan alın.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ cà phê và nước",
+        description:
+          "Tính lượng cà phê xay hoặc nước theo gam và nhận kế hoạch pour over gồm nước ủ nở, từng lần rót và số cân tích lũy.",
+      },
+      "zh-CN": {
+        name: "咖啡粉水比计算器",
+        description:
+          "根据冲煮比例计算咖啡粉或水的克数，获取包含闷蒸、各次注水及秤上累计读数的手冲方案。",
+      },
+      "zh-TW": {
+        name: "咖啡粉水比計算機",
+        description:
+          "依沖煮比例計算咖啡粉或水的克數，取得包含悶蒸、各次注水及秤上累計讀數的手沖方案。",
+      },
+    },
+    relatedTools: [
+      "recipe-scaler",
+      "ratio-calculator",
+      "unit-converter",
+      "stopwatch",
+    ],
+  },
+  {
     slug: "color-blindness-simulator",
     category: "image",
     icon: "eye",
@@ -154830,6 +154968,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["code-presentation"],
     relatedTools: ["prettier-code-formatter"],
+  },
+  "coffee-to-water-ratio-calculator": {
+    slug: "coffee-to-water-ratio-calculator",
+    category: "math",
+    icon: "coffee",
+    tags: [
+      "coffee to water ratio",
+      "coffee ratio calculator",
+      "brew ratio",
+      "pour over coffee",
+      "filter coffee",
+      "coffee grams",
+      "bloom water",
+      "coffee scale",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة القهوة إلى الماء",
+        description:
+          "احسب القهوة المطحونة أو الماء بالغرام حسب نسبة التحضير. احصل على خطة ترشيح تتضمن ماء التزهير وكل صبّة والإجمالي المتراكم على الميزان.",
+      },
+      de: {
+        name: "Kaffee-Wasser-Verhältnis berechnen",
+        description:
+          "Berechne Kaffeemehl oder Wasser in Gramm für dein Brühverhältnis. Erhalte einen Handfilter-Plan mit Wasser für das Blooming, jedem Aufguss und dem Gesamtgewicht auf der Waage.",
+      },
+      en: {
+        name: "Coffee to Water Ratio Calculator",
+        description:
+          "Calculate ground coffee or water in grams for your brew ratio. Get a pour-over plan with bloom water, each pour and the running total on your scale.",
+      },
+      es: {
+        name: "Calculadora de proporción café-agua",
+        description:
+          "Calcula los gramos de café molido o agua para tu proporción. Obtén un plan con preinfusión, vertidos y total acumulado en la balanza.",
+      },
+      fr: {
+        name: "Calculateur de ratio café-eau",
+        description:
+          "Calculez les grammes de café moulu ou d’eau selon votre ratio. Obtenez un plan avec préinfusion, versements et total cumulé sur la balance.",
+      },
+      he: {
+        name: "מחשבון יחס קפה למים",
+        description:
+          "חשבו קפה טחון או מים בגרמים לפי יחס החליטה. קבלו תוכנית מזיגה הכוללת מים לפריחה, כל מזיגה והסכום המצטבר על המשקל.",
+      },
+      hi: {
+        name: "कॉफी और पानी अनुपात कैलकुलेटर",
+        description:
+          "अपने ब्रू अनुपात के लिए पिसी कॉफी या पानी की मात्रा ग्राम में निकालें। ब्लूम का पानी, हर बार डाली जाने वाली मात्रा और तराजू का कुल पढ़ने के साथ पोर-ओवर योजना पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Rasio Kopi dan Air",
+        description:
+          "Hitung kopi bubuk atau air dalam gram sesuai rasio seduh. Dapatkan rencana pour-over dengan air blooming, setiap tuangan, dan jumlah kumulatif pada timbangan.",
+      },
+      it: {
+        name: "Calcolatore rapporto caffè-acqua",
+        description:
+          "Calcola i grammi di caffè macinato o acqua in base al rapporto scelto. Ottieni un piano con preinfusione, versamenti e totale sulla bilancia.",
+      },
+      ja: {
+        name: "コーヒーとお湯の比率計算機",
+        description:
+          "抽出比率に合うコーヒー粉またはお湯の量を計算し、蒸らし、各注湯量、スケールの累計値を表示します。",
+      },
+      ko: {
+        name: "커피 대 물 비율 계산기",
+        description:
+          "추출 비율에 맞는 원두 가루 또는 물의 양을 계산하고 뜸 물, 각 붓기와 저울 누적값을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Kopi kepada Air",
+        description:
+          "Kira kopi kisar atau air dalam gram mengikut nisbah bancuhan. Dapatkan pelan pour-over dengan air blooming, setiap tuangan dan jumlah terkumpul pada penimbang.",
+      },
+      nl: {
+        name: "Koffie-waterverhouding calculator",
+        description:
+          "Bereken gemalen koffie of water in gram voor je zetverhouding. Krijg een opschenkplan met water voor de bloom, elke schenking en de tussenstand op je weegschaal.",
+      },
+      no: {
+        name: "Kaffe-til-vann-forhold kalkulator",
+        description:
+          "Beregn malt kaffe eller vann i gram for bryggeforholdet ditt. Få en håndbryggplan med vann til blomstring, hver helling og samlet vekt på vekten.",
+      },
+      pl: {
+        name: "Kalkulator proporcji kawy do wody",
+        description:
+          "Oblicz ilość mielonej kawy lub wody w gramach dla wybranych proporcji. Otrzymaj plan przelewu z wodą do preinfuzji, kolejnymi zalaniami i wskazaniami wagi.",
+      },
+      pt: {
+        name: "Calculadora de proporção de café e água",
+        description:
+          "Calcule os gramas de café moído ou água para sua proporção. Receba um plano com pré-infusão, cada despejo e o total acumulado na balança.",
+      },
+      ru: {
+        name: "Калькулятор соотношения кофе и воды",
+        description:
+          "Рассчитайте количество молотого кофе или воды в граммах для нужной пропорции. Получите план приготовления в пуровере с водой для предсмачивания, каждым вливанием и общим показанием весов.",
+      },
+      sv: {
+        name: "Kalkylator för kaffe-vattenförhållande",
+        description:
+          "Beräkna malet kaffe eller vatten i gram för ditt bryggförhållande. Få en plan för handbryggning med vatten till blomning, varje hällning och den löpande vikten på vågen.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนกาแฟต่อน้ำ",
+        description:
+          "คำนวณกาแฟบดหรือน้ำเป็นกรัมตามอัตราส่วนชง พร้อมแผนดริปที่ระบุน้ำบลูม แต่ละรอบเท และค่าสะสมบนตาชั่ง",
+      },
+      tr: {
+        name: "Kahve Su Oranı Hesaplama",
+        description:
+          "Demleme oranınıza göre gram cinsinden öğütülmüş kahve veya su miktarını hesaplayın. Ön demleme, her döküş ve tartıdaki toplamla bir plan alın.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ cà phê và nước",
+        description:
+          "Tính lượng cà phê xay hoặc nước theo gam và nhận kế hoạch pour over gồm nước ủ nở, từng lần rót và số cân tích lũy.",
+      },
+      "zh-CN": {
+        name: "咖啡粉水比计算器",
+        description:
+          "根据冲煮比例计算咖啡粉或水的克数，获取包含闷蒸、各次注水及秤上累计读数的手冲方案。",
+      },
+      "zh-TW": {
+        name: "咖啡粉水比計算機",
+        description:
+          "依沖煮比例計算咖啡粉或水的克數，取得包含悶蒸、各次注水及秤上累計讀數的手沖方案。",
+      },
+    },
+    relatedTools: [
+      "recipe-scaler",
+      "ratio-calculator",
+      "unit-converter",
+      "stopwatch",
+    ],
   },
   "color-blindness-simulator": {
     slug: "color-blindness-simulator",

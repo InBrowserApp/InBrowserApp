@@ -1,0 +1,23 @@
+{
+  "known": "Bạn đã biết lượng nào?",
+  "coffee": "Cà phê xay",
+  "water": "Tổng lượng nước",
+  "ratio": "Tỷ lệ cà phê và nước",
+  "ratioHint": "Số gam nước trên mỗi gam cà phê khô.",
+  "pours": "Số lần rót sau khi ủ nở",
+  "reset": "Đặt lại",
+  "coffeeError": "Nhập từ 1 đến 1000 g, tối đa một chữ số thập phân.",
+  "waterError": "Nhập từ 30 đến 10000 g, tối đa một chữ số thập phân.",
+  "ratioError": "Nhập từ 4 đến 30, tối đa hai chữ số thập phân.",
+  "plan": "Kế hoạch pha pour over",
+  "hint": "Đặt cà phê xay vào rồi đưa cân về 0. Giữ cân hoạt động giữa các lần rót.",
+  "stage": "Giai đoạn",
+  "bloom": "Ủ nở",
+  "pour": "Lần rót {n}",
+  "add": "Nước cần thêm",
+  "total": "Số trên cân",
+  "note": "Tổng lượng gồm cả nước ủ nở. Một phần nước còn trong bã cà phê.",
+  "copy": "Sao chép công thức",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

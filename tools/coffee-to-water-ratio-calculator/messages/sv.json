@@ -1,0 +1,23 @@
+{
+  "known": "Vad vet du?",
+  "coffee": "Malet kaffe",
+  "water": "Totalt vatten",
+  "ratio": "Kaffe-vattenförhållande",
+  "ratioHint": "Gram vatten per gram torrt kaffe.",
+  "pours": "Hällningar efter blomningen",
+  "reset": "Återställ",
+  "coffeeError": "Ange 1 till 1000 g med högst en decimal.",
+  "waterError": "Ange 30 till 10000 g med högst en decimal.",
+  "ratioError": "Ange ett tal från 4 till 30 med högst två decimaler.",
+  "plan": "Plan för handbryggning",
+  "hint": "Nollställ vågen med kaffet på plats. Låt den vara på mellan hällningarna.",
+  "stage": "Steg",
+  "bloom": "Blomning",
+  "pour": "Hällning {n}",
+  "add": "Vatten att tillsätta",
+  "total": "Vågens visning",
+  "note": "Totalen inkluderar blomningen. En del vatten stannar i kaffet.",
+  "copy": "Kopiera recept",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

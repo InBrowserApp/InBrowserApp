@@ -49,6 +49,7 @@ export {
   ChartSpline,
   Circle,
   CircleDot,
+  Coffee,
   Coins,
   CaseSensitive,
   Check,

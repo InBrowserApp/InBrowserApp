@@ -1,0 +1,23 @@
+{
+  "known": "Hva vet du?",
+  "coffee": "Malt kaffe",
+  "water": "Totalt vann",
+  "ratio": "Kaffe-til-vann-forhold",
+  "ratioHint": "Gram vann per gram tørr kaffe.",
+  "pours": "Hellinger etter blomstring",
+  "reset": "Tilbakestill",
+  "coffeeError": "Skriv inn 1 til 1000 g med høyst én desimal.",
+  "waterError": "Skriv inn 30 til 10000 g med høyst én desimal.",
+  "ratioError": "Skriv inn et tall fra 4 til 30 med høyst to desimaler.",
+  "plan": "Håndbryggplan",
+  "hint": "Nullstill vekten med kaffen på plass. La den stå på mellom hellingene.",
+  "stage": "Trinn",
+  "bloom": "Blomstring",
+  "pour": "Helling {n}",
+  "add": "Vann som tilsettes",
+  "total": "Vektens visning",
+  "note": "Totalen inkluderer blomstringen. Noe vann blir igjen i kaffen.",
+  "copy": "Kopier oppskrift",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

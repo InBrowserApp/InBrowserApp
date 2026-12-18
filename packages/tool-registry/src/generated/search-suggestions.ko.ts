@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "math",
+    name: "커피 대 물 비율 계산기",
+    slug: "coffee-to-water-ratio-calculator",
+  },
+  {
     category: "image",
     name: "색각 이상 시뮬레이터",
     slug: "color-blindness-simulator",
