@@ -149,6 +149,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),
   "burn-subtitles-into-video": () =>
     import("@tool/burn-subtitles-into-video/page"),
+  "business-card-maker": () => import("@tool/business-card-maker/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
   "bvh-viewer": () => import("@tool/bvh-viewer/page"),

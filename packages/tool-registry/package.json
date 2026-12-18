@@ -122,6 +122,7 @@
     "@tool/bulk-barcode-label-generator": "workspace:*",
     "@tool/bulk-barcode-scanner": "workspace:*",
     "@tool/burn-subtitles-into-video": "workspace:*",
+    "@tool/business-card-maker": "workspace:*",
     "@tool/business-days-calculator": "workspace:*",
     "@tool/bvh-viewer": "workspace:*",
     "@tool/cad-measurement": "workspace:*",

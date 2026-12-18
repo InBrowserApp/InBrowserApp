@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "burn-subtitles-into-video",
   },
   {
+    category: "document",
+    name: "명함 만들기",
+    slug: "business-card-maker",
+  },
+  {
     category: "time",
     name: "영업일 계산기",
     slug: "business-days-calculator",

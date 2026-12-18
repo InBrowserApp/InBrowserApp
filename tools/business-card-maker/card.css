@@ -1,0 +1,99 @@
+.biz-card {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  text-align: start;
+  print-color-adjust: exact;
+}
+.biz-card > div {
+  margin-inline: 7cqw;
+  font-size: 3.65cqw;
+  color: #242833;
+  line-height: 1.36;
+}
+.biz-card > div:first-child {
+  font-size: 4cqw;
+  color: inherit;
+}
+.biz-card > div + div:not(:empty)::before {
+  content: "";
+  display: block;
+  width: 13cqw;
+  border-top: 0.55cqw solid currentColor;
+  margin-block: 3.75cqw;
+}
+.biz-card[data-layout="center"] {
+  text-align: center;
+}
+.biz-card[data-layout="center"] > div + div::before {
+  margin-inline: auto;
+}
+.biz-card [data-line] {
+  white-space: pre;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.biz-card [data-line="name"] {
+  font-size: 6.55cqw;
+  font-weight: 700;
+}
+.biz-card [data-line="role"] {
+  color: #242833;
+}
+.biz-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+}
+.biz-marks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+@media screen {
+  .biz-print {
+    position: fixed;
+    inset: 0;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+}
+@media print {
+  @page biz-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page biz-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .biz-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .biz-print) > :not(.biz-print),
+  .biz-print[data-valid="false"] {
+    display: none !important;
+  }
+  .biz-print {
+    page: biz-a4;
+    padding-top: 11mm;
+  }
+  .biz-print[data-paper="letter"] {
+    page: biz-letter;
+    padding-top: 12.7mm;
+  }
+  .biz-grid {
+    margin-inline: auto;
+  }
+}

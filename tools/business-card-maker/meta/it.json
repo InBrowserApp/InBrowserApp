@@ -1,0 +1,4 @@
+{
+  "name": "Creatore di biglietti da visita",
+  "description": "Crea un biglietto da visita nel browser. Visualizza l’anteprima e stampa 10 biglietti con segni di taglio su A4 o US Letter, oppure salva il foglio in PDF."
+}
