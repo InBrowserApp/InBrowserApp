@@ -1,0 +1,22 @@
+{
+  "start": "Nombre de départ",
+  "step": "Pas",
+  "intervals": "Intervalles",
+  "labels": "Étiquettes des graduations",
+  "all": "Toutes les graduations",
+  "ends": "Extrémités uniquement",
+  "none": "Sans étiquettes",
+  "negative": "Nombres négatifs",
+  "quarters": "Pas de 1/4",
+  "reset": "Réinitialiser",
+  "invalid": "Saisissez un entier de −100 à 100 comme nombre de départ.",
+  "preview": "Droite graduée",
+  "summary": "De {start} à {end} par pas de {step}",
+  "svg": "Télécharger le SVG",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "copies": "Droites par page",
+  "pdf": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez."
+}

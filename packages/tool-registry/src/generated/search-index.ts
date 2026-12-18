@@ -80980,6 +80980,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "number-line-generator",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "ruler",
+    tags: [
+      "number line generator",
+      "printable number line",
+      "negative numbers",
+      "fraction number line",
+      "blank number line",
+      "skip counting",
+      "math worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مستقيم الأعداد",
+        description:
+          "أنشئ مستقيم أعداد قابلًا للطباعة بأعداد صحيحة أو كسور. اضبط البداية والخطوة والتسميات، ثم نزّل مخطط SVG أو ورقة عمل PDF من صفحة واحدة.",
+      },
+      de: {
+        name: "Zahlengeraden-Generator",
+        description:
+          "Erstelle eine druckbare Zahlengerade mit ganzen Zahlen oder Brüchen. Lege Startwert, Schrittweite und Beschriftung fest und lade eine SVG-Grafik oder ein einseitiges PDF-Arbeitsblatt herunter.",
+      },
+      en: {
+        name: "Number Line Generator",
+        description:
+          "Make a printable number line with integers or fractions. Set the start, step and labels, then download an SVG diagram or a one-page PDF worksheet.",
+      },
+      es: {
+        name: "Generador de rectas numéricas",
+        description:
+          "Crea una recta numérica imprimible con enteros o fracciones. Define el inicio, el paso y las etiquetas, y descarga un diagrama SVG o una ficha PDF de una página.",
+      },
+      fr: {
+        name: "Générateur de droite graduée",
+        description:
+          "Créez une droite graduée imprimable avec des entiers ou des fractions. Réglez le départ, le pas et les étiquettes, puis téléchargez un schéma SVG ou une fiche PDF d’une page.",
+      },
+      he: {
+        name: "מחולל ציר מספרים",
+        description:
+          "צרו ציר מספרים להדפסה עם מספרים שלמים או שברים. הגדירו התחלה, גודל צעד ותוויות והורידו תרשים SVG או דף עבודה בן עמוד אחד כ־PDF.",
+      },
+      hi: {
+        name: "संख्या रेखा जनरेटर",
+        description:
+          "पूर्णांकों या भिन्नों वाली प्रिंट करने योग्य संख्या रेखा बनाएँ। शुरुआत, चरण और लेबल तय करें, फिर SVG आरेख या एक पेज की PDF वर्कशीट डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Garis Bilangan",
+        description:
+          "Buat garis bilangan yang dapat dicetak dengan bilangan bulat atau pecahan. Atur awal, langkah, dan label, lalu unduh diagram SVG atau lembar kerja PDF satu halaman.",
+      },
+      it: {
+        name: "Generatore di retta dei numeri",
+        description:
+          "Crea una retta dei numeri stampabile con interi o frazioni. Imposta inizio, passo ed etichette, poi scarica un diagramma SVG o una scheda PDF di una pagina.",
+      },
+      ja: {
+        name: "数直線ジェネレーター",
+        description:
+          "整数や分数を使った印刷可能な数直線を作成します。始点、刻み幅、ラベルを設定し、SVG 図または1ページの PDF ワークシートをダウンロードできます。",
+      },
+      ko: {
+        name: "수직선 생성기",
+        description:
+          "정수 또는 분수가 있는 인쇄용 수직선을 만드세요. 시작값, 간격과 눈금 라벨을 설정한 뒤 SVG 그림이나 한 페이지 PDF 학습지를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Garis Nombor",
+        description:
+          "Bina garis nombor boleh cetak dengan integer atau pecahan. Tetapkan permulaan, langkah dan label, kemudian muat turun rajah SVG atau lembaran kerja PDF satu halaman.",
+      },
+      nl: {
+        name: "Getallenlijngenerator",
+        description:
+          "Maak een afdrukbare getallenlijn met gehele getallen of breuken. Stel begin, stapgrootte en labels in en download een SVG-diagram of een werkblad van één PDF-pagina.",
+      },
+      no: {
+        name: "Tallinjegenerator",
+        description:
+          "Lag en utskrivbar tallinje med heltall eller brøker. Velg start, steglengde og etiketter, og last ned et SVG-diagram eller et arbeidsark på én PDF-side.",
+      },
+      pl: {
+        name: "Generator osi liczbowej",
+        description:
+          "Utwórz oś liczbową do wydrukowania z liczbami całkowitymi lub ułamkami. Ustaw początek, krok i etykiety, a następnie pobierz diagram SVG lub jednostronicowy arkusz PDF.",
+      },
+      pt: {
+        name: "Gerador de reta numérica",
+        description:
+          "Crie uma reta numérica para impressão com números inteiros ou frações. Defina o início, o passo e os rótulos e baixe um diagrama SVG ou uma atividade em PDF de uma página.",
+      },
+      ru: {
+        name: "Генератор числовой прямой",
+        description:
+          "Создайте числовую прямую с целыми числами или дробями для печати. Задайте начало, шаг и подписи, затем скачайте схему SVG или одностраничное задание PDF.",
+      },
+      sv: {
+        name: "Tallinjegenerator",
+        description:
+          "Skapa en utskrivbar tallinje med heltal eller bråk. Ange start, steglängd och etiketter och ladda ner ett SVG-diagram eller ett arbetsblad på en PDF-sida.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเส้นจำนวน",
+        description:
+          "สร้างเส้นจำนวนจำนวนเต็มหรือเศษส่วนสำหรับพิมพ์ กำหนดจุดเริ่มต้น ขนาดช่วง และป้ายกำกับ แล้วดาวน์โหลดแผนภาพ SVG หรือใบงาน PDF หนึ่งหน้า",
+      },
+      tr: {
+        name: "Sayı Doğrusu Oluşturucu",
+        description:
+          "Tam sayılar veya kesirlerle yazdırılabilir bir sayı doğrusu oluşturun. Başlangıcı, adım aralığını ve etiketleri ayarlayıp SVG çizimi veya tek sayfalık PDF çalışma kâğıdı indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo trục số",
+        description:
+          "Tạo trục số có số nguyên hoặc phân số để in. Đặt điểm đầu, bước nhảy và nhãn, rồi tải sơ đồ SVG hoặc phiếu bài tập PDF một trang.",
+      },
+      "zh-CN": {
+        name: "数轴生成器",
+        description:
+          "制作可打印的整数或分数数轴。设置起点、步长和标签，然后下载 SVG 图示或单页 PDF 练习纸。",
+      },
+      "zh-TW": {
+        name: "數線產生器",
+        description:
+          "製作可列印的整數或分數數線。設定起點、步長和標籤，然後下載 SVG 圖示或單頁 PDF 練習紙。",
+      },
+    },
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",

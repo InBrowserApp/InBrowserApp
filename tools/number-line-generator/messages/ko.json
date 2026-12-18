@@ -1,0 +1,22 @@
+{
+  "start": "시작 숫자",
+  "step": "눈금 간격",
+  "intervals": "구간 수",
+  "labels": "눈금 라벨",
+  "all": "모든 눈금",
+  "ends": "양 끝만",
+  "none": "라벨 없음",
+  "negative": "음수",
+  "quarters": "1/4 간격",
+  "reset": "초기화",
+  "invalid": "시작 숫자로 −100부터 100까지의 정수를 입력하세요.",
+  "preview": "수직선",
+  "summary": "{start}부터 {end}까지 {step} 간격",
+  "svg": "SVG 다운로드",
+  "paper": "용지 크기",
+  "letter": "미국 Letter",
+  "copies": "페이지당 수직선 수",
+  "pdf": "PDF 다운로드",
+  "preparing": "PDF 준비 중…",
+  "failed": "PDF를 만들 수 없습니다. 다시 시도하세요."
+}

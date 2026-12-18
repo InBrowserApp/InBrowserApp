@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "מחולל ציר מספרים",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר Numbers ל-XLSX",
     slug: "numbers-to-xlsx-converter",

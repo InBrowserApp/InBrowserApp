@@ -1,0 +1,4 @@
+{
+  "name": "Zahlengeraden-Generator",
+  "description": "Erstelle eine druckbare Zahlengerade mit ganzen Zahlen oder Brüchen. Lege Startwert, Schrittweite und Beschriftung fest und lade eine SVG-Grafik oder ein einseitiges PDF-Arbeitsblatt herunter."
+}

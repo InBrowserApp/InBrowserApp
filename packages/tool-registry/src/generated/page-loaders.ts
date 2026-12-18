@@ -777,6 +777,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "notebook-viewer": () => import("@tool/notebook-viewer/page"),
   "npv-calculator": () => import("@tool/npv-calculator/page"),
   "number-base-converter": () => import("@tool/number-base-converter/page"),
+  "number-line-generator": () => import("@tool/number-line-generator/page"),
   "numbers-to-xlsx-converter": () =>
     import("@tool/numbers-to-xlsx-converter/page"),
   "numpy-viewer": () => import("@tool/numpy-viewer/page"),

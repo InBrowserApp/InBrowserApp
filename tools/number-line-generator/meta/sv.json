@@ -1,0 +1,4 @@
+{
+  "name": "Tallinjegenerator",
+  "description": "Skapa en utskrivbar tallinje med heltal eller bråk. Ange start, steglängd och etiketter och ladda ner ett SVG-diagram eller ett arbetsblad på en PDF-sida."
+}

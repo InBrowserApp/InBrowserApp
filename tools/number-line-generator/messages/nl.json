@@ -1,0 +1,22 @@
+{
+  "start": "Begingetal",
+  "step": "Stapgrootte",
+  "intervals": "Intervallen",
+  "labels": "Labels bij streepjes",
+  "all": "Elk streepje",
+  "ends": "Alleen eindpunten",
+  "none": "Geen labels",
+  "negative": "Negatieve getallen",
+  "quarters": "Stappen van een kwart",
+  "reset": "Resetten",
+  "invalid": "Voer een geheel begingetal van −100 tot 100 in.",
+  "preview": "Getallenlijn",
+  "summary": "Van {start} tot {end} in stappen van {step}",
+  "svg": "SVG downloaden",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "copies": "Lijnen per pagina",
+  "pdf": "PDF downloaden",
+  "preparing": "PDF voorbereiden…",
+  "failed": "De PDF kon niet worden gemaakt. Probeer het opnieuw."
+}

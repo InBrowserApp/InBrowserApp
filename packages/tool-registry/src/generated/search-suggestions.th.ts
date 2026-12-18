@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "เครื่องมือสร้างเส้นจำนวน",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง Numbers เป็น XLSX",
     slug: "numbers-to-xlsx-converter",

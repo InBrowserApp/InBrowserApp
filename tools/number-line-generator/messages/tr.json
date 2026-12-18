@@ -1,0 +1,22 @@
+{
+  "start": "Başlangıç sayısı",
+  "step": "Adım aralığı",
+  "intervals": "Aralık sayısı",
+  "labels": "İşaret etiketleri",
+  "all": "Her işaret",
+  "ends": "Yalnızca uçlar",
+  "none": "Etiket yok",
+  "negative": "Negatif sayılar",
+  "quarters": "1/4 adımları",
+  "reset": "Sıfırla",
+  "invalid": "Başlangıç sayısı olarak −100 ile 100 arasında bir tam sayı girin.",
+  "preview": "Sayı doğrusu",
+  "summary": "{start} ile {end} arası, {step} adımlarla",
+  "svg": "SVG indir",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "copies": "Sayfa başına doğru",
+  "pdf": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Yeniden deneyin."
+}

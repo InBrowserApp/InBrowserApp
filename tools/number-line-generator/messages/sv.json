@@ -1,0 +1,22 @@
+{
+  "start": "Starttal",
+  "step": "Steglängd",
+  "intervals": "Intervall",
+  "labels": "Markeringarnas etiketter",
+  "all": "Varje markering",
+  "ends": "Endast ändpunkter",
+  "none": "Inga etiketter",
+  "negative": "Negativa tal",
+  "quarters": "Steg om en fjärdedel",
+  "reset": "Återställ",
+  "invalid": "Ange ett heltal från −100 till 100 som starttal.",
+  "preview": "Tallinje",
+  "summary": "Från {start} till {end} i steg om {step}",
+  "svg": "Ladda ner SVG",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "copies": "Linjer per sida",
+  "pdf": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "PDF-filen kunde inte skapas. Försök igen."
+}

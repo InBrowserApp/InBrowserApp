@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "Generator osi liczbowej",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Konwerter Numbers na XLSX",
     slug: "numbers-to-xlsx-converter",

@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "수직선 생성기",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers → XLSX 변환기",
     slug: "numbers-to-xlsx-converter",

@@ -1,0 +1,22 @@
+{
+  "start": "Numero iniziale",
+  "step": "Ampiezza del passo",
+  "intervals": "Intervalli",
+  "labels": "Etichette delle tacche",
+  "all": "Ogni tacca",
+  "ends": "Solo estremi",
+  "none": "Nessuna etichetta",
+  "negative": "Numeri negativi",
+  "quarters": "Passi di 1/4",
+  "reset": "Ripristina",
+  "invalid": "Inserisci un numero intero da −100 a 100 come numero iniziale.",
+  "preview": "Retta dei numeri",
+  "summary": "Da {start} a {end} con passi di {step}",
+  "svg": "Scarica SVG",
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "copies": "Rette per pagina",
+  "pdf": "Scarica PDF",
+  "preparing": "Preparazione PDF…",
+  "failed": "Impossibile creare il PDF. Riprova."
+}

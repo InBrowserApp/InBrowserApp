@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "Generator Garis Bilangan",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Konverter Numbers ke XLSX",
     slug: "numbers-to-xlsx-converter",

@@ -1,0 +1,22 @@
+{
+  "start": "Startzahl",
+  "step": "Schrittweite",
+  "intervals": "Intervalle",
+  "labels": "Beschriftung",
+  "all": "Jede Markierung",
+  "ends": "Nur Endpunkte",
+  "none": "Keine Beschriftung",
+  "negative": "Negative Zahlen",
+  "quarters": "Viertelschritte",
+  "reset": "Zurücksetzen",
+  "invalid": "Gib eine ganze Zahl von −100 bis 100 als Startzahl ein.",
+  "preview": "Zahlengerade",
+  "summary": "Von {start} bis {end} in Schritten von {step}",
+  "svg": "SVG herunterladen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "copies": "Geraden pro Seite",
+  "pdf": "PDF herunterladen",
+  "preparing": "PDF wird vorbereitet…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut."
+}

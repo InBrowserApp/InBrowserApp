@@ -1,0 +1,22 @@
+{
+  "start": "Liczba początkowa",
+  "step": "Wielkość kroku",
+  "intervals": "Przedziały",
+  "labels": "Etykiety kresek",
+  "all": "Każda kreska",
+  "ends": "Tylko końce",
+  "none": "Bez etykiet",
+  "negative": "Liczby ujemne",
+  "quarters": "Kroki co ćwierć",
+  "reset": "Resetuj",
+  "invalid": "Wpisz liczbę całkowitą od −100 do 100 jako liczbę początkową.",
+  "preview": "Oś liczbowa",
+  "summary": "Od {start} do {end} co {step}",
+  "svg": "Pobierz SVG",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "copies": "Osie na stronę",
+  "pdf": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie."
+}

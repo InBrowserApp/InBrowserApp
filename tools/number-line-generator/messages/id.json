@@ -1,0 +1,22 @@
+{
+  "start": "Bilangan awal",
+  "step": "Ukuran langkah",
+  "intervals": "Interval",
+  "labels": "Label tanda",
+  "all": "Setiap tanda",
+  "ends": "Hanya titik ujung",
+  "none": "Tanpa label",
+  "negative": "Bilangan negatif",
+  "quarters": "Langkah seperempat",
+  "reset": "Atur ulang",
+  "invalid": "Masukkan bilangan bulat dari −100 hingga 100 sebagai bilangan awal.",
+  "preview": "Garis bilangan",
+  "summary": "Dari {start} hingga {end} dengan langkah {step}",
+  "svg": "Unduh SVG",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "copies": "Garis per halaman",
+  "pdf": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi."
+}

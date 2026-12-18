@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "Penjana Garis Nombor",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Penukar Numbers ke XLSX",
     slug: "numbers-to-xlsx-converter",

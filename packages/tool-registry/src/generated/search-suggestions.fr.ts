@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "Générateur de droite graduée",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Convertisseur Numbers en XLSX",
     slug: "numbers-to-xlsx-converter",

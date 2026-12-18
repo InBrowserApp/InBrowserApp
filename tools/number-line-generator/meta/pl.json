@@ -1,0 +1,4 @@
+{
+  "name": "Generator osi liczbowej",
+  "description": "Utwórz oś liczbową do wydrukowania z liczbami całkowitymi lub ułamkami. Ustaw początek, krok i etykiety, a następnie pobierz diagram SVG lub jednostronicowy arkusz PDF."
+}
