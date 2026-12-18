@@ -17,7 +17,7 @@
   "example": "Beispiel laden",
   "clear": "Löschen",
   "zones": "Herzfrequenzzonen",
-  "empty": "Gib oben die Werte ein, um fünf Zonen zu sehen.",
+  "empty": "Sobald alle Angaben gültig sind, erscheinen die fünf Zonen.",
   "zone": "Zone {n}",
   "none": "Kein ganzzahliger bpm-Wert",
   "note": "Schätzwerte für Erwachsene. Diese Bereiche zeigen nicht, welche Belastung für dich sicher ist.",

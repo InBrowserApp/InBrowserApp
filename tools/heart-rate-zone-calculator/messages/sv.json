@@ -17,7 +17,7 @@
   "example": "Ladda exempel",
   "clear": "Rensa",
   "zones": "Pulszoner",
-  "empty": "Ange värdena ovan för att se fem zoner.",
+  "empty": "De fem zonerna visas när alla värden är giltiga.",
   "zone": "Zon {n}",
   "none": "Inga hela bpm",
   "note": "Uppskattningar för vuxna. Intervallen visar inte vilken ansträngning som är säker för dig.",

@@ -17,7 +17,7 @@
   "example": "Tải ví dụ",
   "clear": "Xóa",
   "zones": "Vùng nhịp tim",
-  "empty": "Nhập các giá trị trên để xem năm vùng.",
+  "empty": "Năm vùng sẽ xuất hiện khi tất cả giá trị đều hợp lệ.",
   "zone": "Vùng {n}",
   "none": "Không có bpm nguyên",
   "note": "Ước tính dành cho người lớn. Các khoảng này không cho biết mức gắng sức nào an toàn với bạn.",

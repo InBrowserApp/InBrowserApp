@@ -77,3 +77,29 @@ test("only fills active fields and hides results until the inputs are valid", ()
   click(m.example)
   screen.getByText("132–143 bpm")
 })
+test("waits for complete numbers before reporting range errors", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByLabelText(m.known))
+  const field = screen.getByLabelText(m.max)
+  fireEvent.focus(field)
+  for (const value of ["1", "18", "180", "18"]) {
+    fireEvent.change(field, { target: { value } })
+    expect(screen.queryByRole("alert")).toBeNull()
+  }
+  expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
+    "disabled",
+    true
+  )
+  fireEvent.blur(field)
+  screen.getByText(m.maxError)
+  expect(
+    calculate({ ...sample, max: "59" }, "known", "percent", "max").errors.max
+  ).toBe("maxError")
+  expect(
+    calculate({ ...sample, age: "000" }, "estimate", "percent", "age").errors
+      .age
+  ).toBe("ageError")
+  expect(
+    calculate({ ...sample, max: "01" }, "known", "percent", "max").errors.max
+  ).toBe("maxError")
+})

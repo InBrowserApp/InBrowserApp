@@ -17,7 +17,7 @@
   "example": "Load example",
   "clear": "Clear",
   "zones": "Heart rate zones",
-  "empty": "Enter the values above to see five zones.",
+  "empty": "Five zones appear when all values are valid.",
   "zone": "Zone {n}",
   "none": "No whole bpm",
   "note": "Estimates for adults. These ranges cannot tell you what effort is safe for you.",

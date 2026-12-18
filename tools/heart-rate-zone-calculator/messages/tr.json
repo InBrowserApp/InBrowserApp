@@ -17,7 +17,7 @@
   "example": "Örneği yükle",
   "clear": "Temizle",
   "zones": "Nabız bölgeleri",
-  "empty": "Beş bölgeyi görmek için yukarıdaki değerleri girin.",
+  "empty": "Tüm değerler geçerli olduğunda beş bölge görüntülenir.",
   "zone": "Bölge {n}",
   "none": "Tam bpm yok",
   "note": "Yetişkinler için tahminlerdir. Bu aralıklar sizin için hangi eforun güvenli olduğunu göstermez.",

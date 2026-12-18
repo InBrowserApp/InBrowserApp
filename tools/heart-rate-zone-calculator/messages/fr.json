@@ -17,7 +17,7 @@
   "example": "Charger l’exemple",
   "clear": "Effacer",
   "zones": "Zones de fréquence cardiaque",
-  "empty": "Saisissez les valeurs ci-dessus pour afficher cinq zones.",
+  "empty": "Les cinq zones s’affichent une fois toutes les valeurs valides.",
   "zone": "Zone {n}",
   "none": "Aucun bpm entier",
   "note": "Estimations pour adultes. Ces plages ne déterminent pas quel effort est sans danger pour vous.",

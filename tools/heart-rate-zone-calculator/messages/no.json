@@ -17,7 +17,7 @@
   "example": "Last inn eksempel",
   "clear": "Tøm",
   "zones": "Pulssoner",
-  "empty": "Skriv inn verdiene ovenfor for å se fem soner.",
+  "empty": "De fem sonene vises når alle verdiene er gyldige.",
   "zone": "Sone {n}",
   "none": "Ingen hele bpm",
   "note": "Estimater for voksne. Områdene viser ikke hvilken belastning som er trygg for deg.",

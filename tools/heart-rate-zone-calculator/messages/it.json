@@ -17,7 +17,7 @@
   "example": "Carica esempio",
   "clear": "Cancella",
   "zones": "Zone di frequenza cardiaca",
-  "empty": "Inserisci i valori sopra per vedere cinque zone.",
+  "empty": "Le cinque zone appaiono quando tutti i valori sono validi.",
   "zone": "Zona {n}",
   "none": "Nessun bpm intero",
   "note": "Stime per adulti. Questi intervalli non indicano quale sforzo sia sicuro per te.",

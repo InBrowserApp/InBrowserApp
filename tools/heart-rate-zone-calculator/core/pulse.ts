@@ -1,30 +1,42 @@
-import { normalizeDigits } from "@workspace/ui/lib/file-size-input"
-
 export const blank = { age: "", max: "", rest: "" }
 export const sample = { age: "40", max: "180", rest: "60" }
 export type Source = "estimate" | "known"
 export type Method = "percent" | "reserve"
 
-function read(raw: string, min: number, max: number) {
-  const text = raw.trim()
+const digits = "０１２３４５６７８９٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙"
+
+function read(value: string, min: number, max: number, editing: boolean) {
+  const text = value
+    .trim()
+    .replace(/[０-９٠-٩۰-۹०-९๐-๙]/g, (d) => String(digits.indexOf(d) % 10))
   if (!text) return null
-  if (!/^[0-9０-９٠-٩۰-۹०-९๐-๙]{1,3}$/.test(text)) return NaN
-  const n = Number(
-    normalizeDigits(text).replace(/[०-९๐-๙]/g, (c) =>
-      String(c.charCodeAt(0) - (c >= "๐" ? 0xe50 : 0x966))
-    )
+  if (!/^\d{1,3}$/.test(text)) return NaN
+  const n = Number(text)
+  // A partial entry such as 18 in 180 is incomplete until the field loses focus.
+  if (
+    editing &&
+    n < min &&
+    (text.length === 1 ||
+      (text.length === 2 && n * 10 <= max && n * 10 + 9 >= min))
   )
+    return null
   return n >= min && n <= max ? n : NaN
 }
-export function calculate(input: typeof blank, source: Source, method: Method) {
+export function calculate(
+  input: typeof blank,
+  source: Source,
+  method: Method,
+  editing?: keyof typeof blank
+) {
   const estimated = source === "estimate"
-  const age = estimated ? read(input.age, 18, 100) : null
+  const age = estimated ? read(input.age, 18, 100, editing === "age") : null
   const max = estimated
     ? age === null
       ? null
       : 220 - age
-    : read(input.max, 60, 250)
-  const rest = method === "reserve" ? read(input.rest, 20, 200) : 0
+    : read(input.max, 60, 250, editing === "max")
+  const rest =
+    method === "reserve" ? read(input.rest, 20, 200, editing === "rest") : 0
   const errors = {
     age: Number.isNaN(age) ? "ageError" : null,
     max: !estimated && Number.isNaN(max) ? "maxError" : null,
@@ -34,8 +46,7 @@ export function calculate(input: typeof blank, source: Source, method: Method) {
         ? "order"
         : null,
   } as const
-  if (!max || rest === null || Number.isNaN(rest) || rest >= max)
-    return { errors, max, zones: null }
+  if (!max || rest === null || errors.rest) return { errors, max, zones: null }
 
   // Assign exact boundaries to the next zone. Only the last upper bound is inclusive.
   const boundary = (percent: number) =>

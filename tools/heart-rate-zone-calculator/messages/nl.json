@@ -17,7 +17,7 @@
   "example": "Voorbeeld laden",
   "clear": "Wissen",
   "zones": "Hartslagzones",
-  "empty": "Voer hierboven de waarden in om vijf zones te zien.",
+  "empty": "De vijf zones verschijnen zodra alle waarden geldig zijn.",
   "zone": "Zone {n}",
   "none": "Geen hele bpm",
   "note": "Schattingen voor volwassenen. Deze bereiken bepalen niet welke inspanning veilig voor je is.",

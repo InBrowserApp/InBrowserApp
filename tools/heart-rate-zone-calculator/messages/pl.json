@@ -17,7 +17,7 @@
   "example": "Wczytaj przykład",
   "clear": "Wyczyść",
   "zones": "Strefy tętna",
-  "empty": "Wpisz powyższe wartości, aby zobaczyć pięć stref.",
+  "empty": "Pięć stref pojawi się po podaniu prawidłowych wartości.",
   "zone": "Strefa {n}",
   "none": "Brak pełnych bpm",
   "note": "Szacunki dla dorosłych. Zakresy te nie określają bezpiecznego dla Ciebie wysiłku.",

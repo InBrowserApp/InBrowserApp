@@ -17,7 +17,7 @@
   "example": "Muat contoh",
   "clear": "Hapus",
   "zones": "Zona detak jantung",
-  "empty": "Masukkan nilai di atas untuk melihat lima zona.",
+  "empty": "Kelima zona akan muncul setelah semua nilai valid.",
   "zone": "Zona {n}",
   "none": "Tidak ada bpm bulat",
   "note": "Perkiraan untuk orang dewasa. Rentang ini tidak menentukan intensitas yang aman bagi Anda.",

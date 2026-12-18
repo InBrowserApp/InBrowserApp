@@ -28,10 +28,11 @@ export default function HeartRateZoneCalculator({
   const [source, setSource] = useState<Source>("estimate")
   const [method, setMethod] = useState<Method>("percent")
   const [values, setValues] = useState(blank)
+  const [editing, setEditing] = useState<keyof typeof blank>()
   const first = useRef<HTMLInputElement>(null)
   const primary = source === "estimate" ? "age" : "max"
   const empty = !values[primary] && (method === "percent" || !values.rest)
-  const { errors, max, zones } = calculate(values, source, method)
+  const { errors, max, zones } = calculate(values, source, method, editing)
   const number = (n: number) => n.toLocaleString(lang)
   const rows = zones?.map(({ percent, low, high }, i) => ({
     label: m.zone.replace("{n}", number(i + 1)),
@@ -101,6 +102,8 @@ export default function HeartRateZoneCalculator({
           dir="ltr"
           className="h-11 md:text-base"
           value={values[k]}
+          onFocus={() => setEditing(k)}
+          onBlur={() => setEditing(undefined)}
           onChange={(e) => setValues({ ...values, [k]: e.target.value })}
           aria-invalid={!!err}
           aria-describedby={err ? id + k + "error" : undefined}
@@ -128,7 +131,7 @@ export default function HeartRateZoneCalculator({
         {source === "estimate" && (
           <div className="flex flex-wrap justify-between gap-2 text-sm text-muted-foreground">
             <span>
-              {m.estimated} ({m.formula})
+              {m.estimated} (<bdi dir="ltr">{m.formula}</bdi>)
             </span>
             <bdi dir="ltr" className="font-semibold text-foreground">
               {max ? number(max) + " bpm" : "—"}
