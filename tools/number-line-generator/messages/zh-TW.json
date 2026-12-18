@@ -1,0 +1,22 @@
+{
+  "start": "起始數",
+  "step": "步長",
+  "intervals": "間隔數",
+  "labels": "刻度標籤",
+  "all": "每個刻度",
+  "ends": "僅端點",
+  "none": "無標籤",
+  "negative": "負數",
+  "quarters": "四分之一步長",
+  "reset": "重設",
+  "invalid": "請輸入 −100 到 100 之間的整數作為起始數。",
+  "preview": "數線",
+  "summary": "從 {start} 到 {end}，步長為 {step}",
+  "svg": "下載 SVG",
+  "paper": "紙張大小",
+  "letter": "美式 Letter",
+  "copies": "每頁數線數量",
+  "pdf": "下載 PDF",
+  "preparing": "正在準備 PDF…",
+  "failed": "無法建立 PDF。請重試。"
+}

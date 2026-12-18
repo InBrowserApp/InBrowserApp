@@ -1,0 +1,22 @@
+{
+  "start": "Nombor permulaan",
+  "step": "Saiz langkah",
+  "intervals": "Selang",
+  "labels": "Label tanda",
+  "all": "Setiap tanda",
+  "ends": "Titik hujung sahaja",
+  "none": "Tiada label",
+  "negative": "Nombor negatif",
+  "quarters": "Langkah suku",
+  "reset": "Set semula",
+  "invalid": "Masukkan integer dari −100 hingga 100 sebagai nombor permulaan.",
+  "preview": "Garis nombor",
+  "summary": "Dari {start} hingga {end} dengan langkah {step}",
+  "svg": "Muat turun SVG",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "copies": "Garis setiap halaman",
+  "pdf": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dihasilkan. Cuba lagi."
+}

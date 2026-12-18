@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "منشئ مستقيم الأعداد",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "محول Numbers إلى XLSX",
     slug: "numbers-to-xlsx-converter",

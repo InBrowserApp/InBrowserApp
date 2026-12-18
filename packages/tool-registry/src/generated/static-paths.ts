@@ -57594,6 +57594,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "number-line-generator",
+    language: "ar",
+  },
+  {
+    slug: "number-line-generator",
+    language: "de",
+  },
+  {
+    slug: "number-line-generator",
+    language: "en",
+  },
+  {
+    slug: "number-line-generator",
+    language: "es",
+  },
+  {
+    slug: "number-line-generator",
+    language: "fr",
+  },
+  {
+    slug: "number-line-generator",
+    language: "he",
+  },
+  {
+    slug: "number-line-generator",
+    language: "hi",
+  },
+  {
+    slug: "number-line-generator",
+    language: "id",
+  },
+  {
+    slug: "number-line-generator",
+    language: "it",
+  },
+  {
+    slug: "number-line-generator",
+    language: "ja",
+  },
+  {
+    slug: "number-line-generator",
+    language: "ko",
+  },
+  {
+    slug: "number-line-generator",
+    language: "ms",
+  },
+  {
+    slug: "number-line-generator",
+    language: "nl",
+  },
+  {
+    slug: "number-line-generator",
+    language: "no",
+  },
+  {
+    slug: "number-line-generator",
+    language: "pl",
+  },
+  {
+    slug: "number-line-generator",
+    language: "pt",
+  },
+  {
+    slug: "number-line-generator",
+    language: "ru",
+  },
+  {
+    slug: "number-line-generator",
+    language: "sv",
+  },
+  {
+    slug: "number-line-generator",
+    language: "th",
+  },
+  {
+    slug: "number-line-generator",
+    language: "tr",
+  },
+  {
+    slug: "number-line-generator",
+    language: "vi",
+  },
+  {
+    slug: "number-line-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "number-line-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     language: "ar",
   },

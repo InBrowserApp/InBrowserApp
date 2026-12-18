@@ -1,0 +1,22 @@
+{
+  "start": "Starting number",
+  "step": "Step size",
+  "intervals": "Intervals",
+  "labels": "Tick labels",
+  "all": "Every tick",
+  "ends": "Endpoints only",
+  "none": "No labels",
+  "negative": "Negative numbers",
+  "quarters": "Quarters",
+  "reset": "Reset",
+  "invalid": "Enter an integer from −100 to 100 as the starting number.",
+  "preview": "Number line",
+  "summary": "From {start} to {end} in steps of {step}",
+  "svg": "Download SVG",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "copies": "Lines per page",
+  "pdf": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again."
+}

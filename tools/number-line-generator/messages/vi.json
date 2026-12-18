@@ -1,0 +1,22 @@
+{
+  "start": "Số bắt đầu",
+  "step": "Bước nhảy",
+  "intervals": "Số khoảng",
+  "labels": "Nhãn vạch chia",
+  "all": "Mọi vạch",
+  "ends": "Chỉ hai đầu",
+  "none": "Không có nhãn",
+  "negative": "Số âm",
+  "quarters": "Bước 1/4",
+  "reset": "Đặt lại",
+  "invalid": "Nhập số nguyên từ −100 đến 100 làm số bắt đầu.",
+  "preview": "Trục số",
+  "summary": "Từ {start} đến {end}, bước nhảy {step}",
+  "svg": "Tải SVG",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "copies": "Số trục mỗi trang",
+  "pdf": "Tải PDF",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không thể tạo PDF. Vui lòng thử lại."
+}

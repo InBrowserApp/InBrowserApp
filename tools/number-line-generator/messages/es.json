@@ -1,0 +1,22 @@
+{
+  "start": "Número inicial",
+  "step": "Tamaño del paso",
+  "intervals": "Intervalos",
+  "labels": "Etiquetas de las marcas",
+  "all": "Todas las marcas",
+  "ends": "Solo extremos",
+  "none": "Sin etiquetas",
+  "negative": "Números negativos",
+  "quarters": "Pasos de 1/4",
+  "reset": "Restablecer",
+  "invalid": "Introduce un número entero entre −100 y 100 como número inicial.",
+  "preview": "Recta numérica",
+  "summary": "De {start} a {end} en pasos de {step}",
+  "svg": "Descargar SVG",
+  "paper": "Tamaño de papel",
+  "letter": "Carta estadounidense",
+  "copies": "Rectas por página",
+  "pdf": "Descargar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo."
+}

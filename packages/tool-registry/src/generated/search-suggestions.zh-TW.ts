@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "數線產生器",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers 轉 XLSX 轉換器",
     slug: "numbers-to-xlsx-converter",

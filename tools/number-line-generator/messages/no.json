@@ -1,0 +1,22 @@
+{
+  "start": "Starttall",
+  "step": "Steglengde",
+  "intervals": "Intervaller",
+  "labels": "Etiketter ved markeringene",
+  "all": "Alle markeringer",
+  "ends": "Bare endepunkter",
+  "none": "Ingen etiketter",
+  "negative": "Negative tall",
+  "quarters": "Steg på en fjerdedel",
+  "reset": "Tilbakestill",
+  "invalid": "Skriv inn et heltall fra −100 til 100 som starttall.",
+  "preview": "Tallinje",
+  "summary": "Fra {start} til {end} i steg på {step}",
+  "svg": "Last ned SVG",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "copies": "Linjer per side",
+  "pdf": "Last ned PDF",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke opprette PDF-filen. Prøv igjen."
+}

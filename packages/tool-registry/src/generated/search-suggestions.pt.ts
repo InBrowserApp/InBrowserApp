@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "Gerador de reta numérica",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Conversor de Numbers para XLSX",
     slug: "numbers-to-xlsx-converter",

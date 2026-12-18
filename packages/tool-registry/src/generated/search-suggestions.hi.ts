@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "math",
+    name: "संख्या रेखा जनरेटर",
+    slug: "number-line-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers से XLSX कन्वर्टर",
     slug: "numbers-to-xlsx-converter",

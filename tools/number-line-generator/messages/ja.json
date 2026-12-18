@@ -1,0 +1,22 @@
+{
+  "start": "開始する数",
+  "step": "刻み幅",
+  "intervals": "区間数",
+  "labels": "目盛りラベル",
+  "all": "すべての目盛り",
+  "ends": "両端のみ",
+  "none": "ラベルなし",
+  "negative": "負の数",
+  "quarters": "1/4刻み",
+  "reset": "リセット",
+  "invalid": "開始する数には −100 から 100 までの整数を入力してください。",
+  "preview": "数直線",
+  "summary": "{start} から {end} まで、刻み幅 {step}",
+  "svg": "SVG をダウンロード",
+  "paper": "用紙サイズ",
+  "letter": "US レター",
+  "copies": "1ページの数直線の数",
+  "pdf": "PDF をダウンロード",
+  "preparing": "PDF を準備中…",
+  "failed": "PDF を作成できませんでした。もう一度お試しください。"
+}

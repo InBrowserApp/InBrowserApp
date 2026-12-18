@@ -1,0 +1,22 @@
+{
+  "start": "Número inicial",
+  "step": "Tamanho do passo",
+  "intervals": "Intervalos",
+  "labels": "Rótulos das marcas",
+  "all": "Todas as marcas",
+  "ends": "Somente extremos",
+  "none": "Sem rótulos",
+  "negative": "Números negativos",
+  "quarters": "Passos de 1/4",
+  "reset": "Redefinir",
+  "invalid": "Insira um número inteiro de −100 a 100 como número inicial.",
+  "preview": "Reta numérica",
+  "summary": "De {start} a {end} em passos de {step}",
+  "svg": "Baixar SVG",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "copies": "Retas por página",
+  "pdf": "Baixar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente."
+}

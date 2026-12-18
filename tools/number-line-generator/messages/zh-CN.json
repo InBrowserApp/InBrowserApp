@@ -1,0 +1,22 @@
+{
+  "start": "起始数",
+  "step": "步长",
+  "intervals": "间隔数",
+  "labels": "刻度标签",
+  "all": "每个刻度",
+  "ends": "仅端点",
+  "none": "无标签",
+  "negative": "负数",
+  "quarters": "步长 1/4",
+  "reset": "重置",
+  "invalid": "请输入 −100 到 100 之间的整数作为起始数。",
+  "preview": "数轴",
+  "summary": "从 {start} 到 {end}，步长为 {step}",
+  "svg": "下载 SVG",
+  "paper": "纸张大小",
+  "letter": "美式 Letter",
+  "copies": "每页数轴数量",
+  "pdf": "下载 PDF",
+  "preparing": "正在准备 PDF…",
+  "failed": "无法创建 PDF。请重试。"
+}

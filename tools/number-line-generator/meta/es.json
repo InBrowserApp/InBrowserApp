@@ -1,0 +1,4 @@
+{
+  "name": "Generador de rectas numéricas",
+  "description": "Crea una recta numérica imprimible con enteros o fracciones. Define el inicio, el paso y las etiquetas, y descarga un diagrama SVG o una ficha PDF de una página."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di retta dei numeri",
+  "description": "Crea una retta dei numeri stampabile con interi o frazioni. Imposta inizio, passo ed etichette, poi scarica un diagramma SVG o una scheda PDF di una pagina."
+}
