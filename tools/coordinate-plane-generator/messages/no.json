@@ -17,5 +17,7 @@
   "preview": "Forhåndsvisning av ett rutenett",
   "spacing": "Én rute er 1 enhet. Tallene vises med {step} enheters mellomrom.",
   "every": "Én rute er 1 enhet. Hver enhet har et tall.",
-  "blank": "Én rute er 1 enhet. Aksene har ingen tall."
+  "blank": "Én rute er 1 enhet. Aksene har ingen tall.",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut"
 }

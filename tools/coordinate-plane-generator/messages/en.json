@@ -17,5 +17,7 @@
   "preview": "Single grid preview",
   "spacing": "One square is 1 unit. Numbers appear every {step} units.",
   "every": "One square is 1 unit. Every unit is numbered.",
-  "blank": "One square is 1 unit. The axes have no numbers."
+  "blank": "One square is 1 unit. The axes have no numbers.",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out"
 }

@@ -17,5 +17,7 @@
   "preview": "Vista previa de una cuadrícula",
   "spacing": "Cada cuadrado es 1 unidad. Los números aparecen cada {step} unidades.",
   "every": "Cada cuadrado es 1 unidad. Se numera cada unidad.",
-  "blank": "Cada cuadrado es 1 unidad. Los ejes no tienen números."
+  "blank": "Cada cuadrado es 1 unidad. Los ejes no tienen números.",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar"
 }

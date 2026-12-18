@@ -17,5 +17,7 @@
   "preview": "Pratonton satu grid",
   "spacing": "Satu petak ialah 1 unit. Nombor muncul setiap {step} unit.",
   "every": "Satu petak ialah 1 unit. Setiap unit bernombor.",
-  "blank": "Satu petak ialah 1 unit. Paksi tidak bernombor."
+  "blank": "Satu petak ialah 1 unit. Paksi tidak bernombor.",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar"
 }

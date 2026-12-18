@@ -35,6 +35,14 @@ test("uses equal axis scales and leaves room for negative labels", () => {
 })
 test("exports just the configured plane without hidden numbers", async () => {
   render(<CoordinatePlaneGenerator title="Coordinate plane" messages={m} />)
+  click(m.zoomIn)
+  const viewport = screen.getByRole("region")
+  expect(viewport.tabIndex).toBe(0)
+  choose(m.quadrants, "first")
+  expect(viewport.scrollLeft).toBe(0)
+  choose(m.quadrants, "four")
+  click(m.zoomOut)
+  expect(viewport.hasAttribute("tabindex")).toBe(false)
   choose(m.range, "20")
   expect(screen.getByRole("status").textContent).toBe(
     m.spacing.replace("{step}", "2")

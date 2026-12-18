@@ -17,5 +17,7 @@
   "preview": "Prévia de uma grade",
   "spacing": "Cada quadrado representa 1 unidade. Os números aparecem a cada {step} unidades.",
   "every": "Cada quadrado representa 1 unidade. Cada unidade é numerada.",
-  "blank": "Cada quadrado representa 1 unidade. Os eixos não têm números."
+  "blank": "Cada quadrado representa 1 unidade. Os eixos não têm números.",
+  "zoomIn": "Aumentar zoom",
+  "zoomOut": "Diminuir zoom"
 }

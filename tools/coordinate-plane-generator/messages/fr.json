@@ -17,5 +17,7 @@
   "preview": "Aperçu d’une grille",
   "spacing": "Un carré représente 1 unité. Les nombres apparaissent toutes les {step} unités.",
   "every": "Un carré représente 1 unité. Chaque unité est numérotée.",
-  "blank": "Un carré représente 1 unité. Les axes ne portent pas de nombres."
+  "blank": "Un carré représente 1 unité. Les axes ne portent pas de nombres.",
+  "zoomIn": "Agrandir",
+  "zoomOut": "Réduire"
 }

@@ -2,6 +2,11 @@ export const initial = { quadrants: "four", range: 10, numbers: "auto" }
 export function bounds(quadrants: string, range: number) {
   return quadrants === "four" ? -range : 0
 }
+export const strokes = [
+  { key: "grid", width: 1.3, color: [119, 136, 153] },
+  { key: "axes", width: 2.8, color: [20, 31, 46] },
+] as const
+
 type Line = [number, number, number, number]
 
 export function plane({ quadrants, range, numbers }: typeof initial) {

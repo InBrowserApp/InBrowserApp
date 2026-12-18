@@ -17,5 +17,7 @@
   "preview": "Anteprima di una griglia",
   "spacing": "Un quadrato rappresenta 1 unità. I numeri appaiono ogni {step} unità.",
   "every": "Un quadrato rappresenta 1 unità. Ogni unità è numerata.",
-  "blank": "Un quadrato rappresenta 1 unità. Gli assi non hanno numeri."
+  "blank": "Un quadrato rappresenta 1 unità. Gli assi non hanno numeri.",
+  "zoomIn": "Aumenta zoom",
+  "zoomOut": "Riduci zoom"
 }

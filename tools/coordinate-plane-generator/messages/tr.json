@@ -17,5 +17,7 @@
   "preview": "Tek ızgara önizlemesi",
   "spacing": "Bir kare 1 birimdir. Sayılar her {step} birimde gösterilir.",
   "every": "Bir kare 1 birimdir. Her birim numaralandırılır.",
-  "blank": "Bir kare 1 birimdir. Eksenlerde sayı yoktur."
+  "blank": "Bir kare 1 birimdir. Eksenlerde sayı yoktur.",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
 }

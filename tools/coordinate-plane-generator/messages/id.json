@@ -17,5 +17,7 @@
   "preview": "Pratinjau satu kisi",
   "spacing": "Satu kotak adalah 1 satuan. Angka muncul setiap {step} satuan.",
   "every": "Satu kotak adalah 1 satuan. Setiap satuan diberi angka.",
-  "blank": "Satu kotak adalah 1 satuan. Sumbu tidak memiliki angka."
+  "blank": "Satu kotak adalah 1 satuan. Sumbu tidak memiliki angka.",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil"
 }

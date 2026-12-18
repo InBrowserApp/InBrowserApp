@@ -1,8 +1,8 @@
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Download } from "@workspace/ui/icons"
+import { Download, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { bounds, initial, plane } from "./core/plane"
+import { bounds, initial, plane, strokes } from "./core/plane"
 import type english from "./messages/en.json"
 
 const defaults = { ...initial, paper: "A4", copies: 1 }
@@ -21,6 +21,15 @@ export default function CoordinatePlaneGenerator({
   const { quadrants, range, numbers, paper, copies } = settings
   const [status, setStatus] = useState<"busy" | "failed" | null>(null)
   const ref = useRef<SVGSVGElement>(null)
+  const [zoomed, zoom] = useState(false)
+  const viewport = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const view = viewport.current!
+    view.scrollLeft =
+      zoomed && quadrants === "four"
+        ? (view.scrollWidth - view.clientWidth) / 2
+        : 0
+  }, [zoomed, quadrants])
   const d = plane(settings)
   const spacing = !d.step
     ? m.blank
@@ -145,52 +154,77 @@ export default function CoordinatePlaneGenerator({
         )}
       </div>
       <div className="grid min-w-0 content-start gap-2">
-        <h2 className="text-sm font-semibold">{m.preview}</h2>
-        <div className="rounded-xl border bg-white p-1">
-          <svg
-            ref={ref}
-            role="img"
-            aria-label={[
-              m.preview,
-              quadrants === "four" ? m.four : m.first,
-              "\u2066" + interval(range) + "\u2069",
-              spacing,
-            ].join(", ")}
-            width="720"
-            height="720"
-            viewBox="0 0 720 720"
-            className="h-auto w-full"
-            direction="ltr"
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="text-sm font-semibold">{m.preview}</h2>
+          <Button
+            variant="outline"
+            className="min-h-11 shrink-0"
+            aria-label={zoomed ? m.zoomOut : m.zoomIn}
+            onClick={() => zoom(!zoomed)}
           >
-            <rect width="720" height="720" fill="white" />
-            {[d.grid, d.axes].map((lines, index) => (
+            {zoomed ? (
+              <ZoomOut aria-hidden="true" />
+            ) : (
+              <ZoomIn aria-hidden="true" />
+            )}
+            <bdi dir="ltr">{zoomed ? "1×" : "2×"}</bdi>
+          </Button>
+        </div>
+        <div
+          ref={viewport}
+          role="region"
+          aria-label={m.preview}
+          dir="ltr"
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Scroll the enlarged grid with arrow keys.
+          tabIndex={zoomed ? 0 : undefined}
+          className="min-w-0 overflow-x-auto rounded-xl border bg-white p-1 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset"
+        >
+          <div className={zoomed ? "w-[200%]" : undefined}>
+            <svg
+              ref={ref}
+              role="img"
+              aria-label={[
+                m.preview,
+                quadrants === "four" ? m.four : m.first,
+                "\u2066" + interval(range) + "\u2069",
+                spacing,
+              ].join(", ")}
+              width="720"
+              height="720"
+              viewBox="0 0 720 720"
+              className="h-auto w-full"
+              direction="ltr"
+            >
+              <rect width="720" height="720" fill="white" />
+              {strokes.map(({ key, width, color }) => (
+                <g
+                  key={key}
+                  stroke={`rgb(${color.join(",")})`}
+                  strokeWidth={width}
+                  strokeLinecap="round"
+                >
+                  {d[key].map(([x1, y1, x2, y2], i) => (
+                    <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} />
+                  ))}
+                </g>
+              ))}
               <g
-                key={index}
-                stroke={index ? "#141f2e" : "#bac2ca"}
-                strokeWidth={index ? 2.8 : 1.3}
-                strokeLinecap="round"
+                fontSize="16"
+                textRendering="geometricPrecision"
+                fontFamily="Arial, sans-serif"
+                fill="#141f2e"
+                stroke="white"
+                strokeWidth="3"
+                paintOrder="stroke"
               >
-                {lines.map(([x1, y1, x2, y2], i) => (
-                  <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} />
+                {d.labels.map(({ x, y, text, end }, i) => (
+                  <text key={i} x={x} y={y} textAnchor={end ? "end" : "middle"}>
+                    {text}
+                  </text>
                 ))}
               </g>
-            ))}
-            <g
-              fontSize="16"
-              textRendering="geometricPrecision"
-              fontFamily="Arial, sans-serif"
-              fill="#141f2e"
-              stroke="white"
-              strokeWidth="3"
-              paintOrder="stroke"
-            >
-              {d.labels.map(({ x, y, text, end }, i) => (
-                <text key={i} x={x} y={y} textAnchor={end ? "end" : "middle"}>
-                  {text}
-                </text>
-              ))}
-            </g>
-          </svg>
+            </svg>
+          </div>
         </div>
         <p role="status" className="text-sm text-muted-foreground">
           {spacing}

@@ -17,5 +17,7 @@
   "preview": "Voorbeeld van één rooster",
   "spacing": "Eén vakje is 1 eenheid. Getallen staan op afstanden van {step} eenheden.",
   "every": "Eén vakje is 1 eenheid. Elke eenheid heeft een getal.",
-  "blank": "Eén vakje is 1 eenheid. De assen hebben geen getallen."
+  "blank": "Eén vakje is 1 eenheid. De assen hebben geen getallen.",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
 }

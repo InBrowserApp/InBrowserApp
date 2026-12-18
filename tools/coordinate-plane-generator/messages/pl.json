@@ -17,5 +17,7 @@
   "preview": "Podgląd jednej siatki",
   "spacing": "Jedna kratka to 1 jednostka. Odstęp między liczbami: {step}.",
   "every": "Jedna kratka to 1 jednostka. Każda jednostka jest opisana liczbą.",
-  "blank": "Jedna kratka to 1 jednostka. Osie nie mają liczb."
+  "blank": "Jedna kratka to 1 jednostka. Osie nie mają liczb.",
+  "zoomIn": "Powiększ",
+  "zoomOut": "Pomniejsz"
 }

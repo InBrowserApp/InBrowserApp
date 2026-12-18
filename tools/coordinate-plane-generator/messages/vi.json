@@ -17,5 +17,7 @@
   "preview": "Xem trước một lưới",
   "spacing": "Mỗi ô là 1 đơn vị. Số xuất hiện cách nhau {step} đơn vị.",
   "every": "Mỗi ô là 1 đơn vị. Mọi đơn vị đều được đánh số.",
-  "blank": "Mỗi ô là 1 đơn vị. Các trục không có số."
+  "blank": "Mỗi ô là 1 đơn vị. Các trục không có số.",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ"
 }

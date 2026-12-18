@@ -1,5 +1,5 @@
 import { PDFDocument, PageSizes, StandardFonts, rgb } from "pdf-lib"
-import type { Plane } from "./plane"
+import { strokes, type Plane } from "./plane"
 
 export async function worksheet(
   d: Plane,
@@ -25,14 +25,18 @@ export async function worksheet(
       x: cx + (x - 360) * scale,
       y: cy + (360 - y) * scale,
     })
-    for (const lines of [d.grid, d.axes]) {
-      const isGrid = lines === d.grid
-      for (const [x, y, u, v] of lines)
+    for (const {
+      key,
+      width,
+      color: [r, g, b],
+    } of strokes) {
+      const color = rgb(r / 255, g / 255, b / 255)
+      for (const [x, y, u, v] of d[key])
         page.drawLine({
           start: at(x, y),
           end: at(u, v),
-          thickness: (isGrid ? 1.3 : 2.8) * scale,
-          color: isGrid ? rgb(0.73, 0.76, 0.79) : rgb(0.08, 0.12, 0.18),
+          thickness: width * scale,
+          color,
         })
     }
     for (const label of d.labels) {
