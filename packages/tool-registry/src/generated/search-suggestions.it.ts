@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "Calcolatore di alba e tramonto",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "Convertitore da SUP a SRT",
     slug: "sup-to-srt-converter",

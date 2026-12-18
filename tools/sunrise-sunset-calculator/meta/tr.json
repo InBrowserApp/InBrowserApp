@@ -1,0 +1,4 @@
+{
+  "name": "Gün Doğumu ve Gün Batımı Hesaplayıcı",
+  "description": "Bir tarih için yerel gün doğumu, gün batımı, sivil tan ve alacakaranlık saatlerini ve gün ışığı süresini bulun. Bir referans şehri seçin veya koordinat ve saat dilimi girin."
+}

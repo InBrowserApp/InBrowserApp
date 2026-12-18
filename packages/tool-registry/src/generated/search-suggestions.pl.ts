@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sudoku-solver",
   },
   {
+    category: "science",
+    name: "Kalkulator wschodu i zachodu słońca",
+    slug: "sunrise-sunset-calculator",
+  },
+  {
     category: "video",
     name: "Konwerter napisów SUP i PGS na SRT",
     slug: "sup-to-srt-converter",

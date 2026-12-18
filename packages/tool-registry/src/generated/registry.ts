@@ -113996,6 +113996,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["stopwatch", "chess-board-editor"],
   },
   {
+    slug: "sunrise-sunset-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "sun",
+    tags: [
+      "sunrise time",
+      "sunset time",
+      "sunrise sunset calculator",
+      "dawn",
+      "dusk",
+      "daylight hours",
+      "day length",
+      "civil twilight",
+      "midnight sun",
+      "polar night",
+      "solar calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشروق والغروب",
+        description:
+          "اعرف أوقات الشروق والغروب وبداية الشفق المدني ونهايته وساعات النهار محلياً لتاريخ معين. اختر مدينة مرجعية أو أدخل الإحداثيات والمنطقة الزمنية.",
+      },
+      de: {
+        name: "Sonnenaufgang und Sonnenuntergang berechnen",
+        description:
+          "Berechne Sonnenaufgang, Sonnenuntergang, bürgerliche Dämmerung und Tageslichtdauer für ein Datum. Wähle eine Referenzstadt oder gib Koordinaten und Zeitzone ein.",
+      },
+      en: {
+        name: "Sunrise and Sunset Calculator",
+        description:
+          "Find local sunrise, sunset, civil dawn, dusk and daylight hours for a date. Choose a reference city or enter coordinates and a time zone.",
+      },
+      es: {
+        name: "Calculadora de salida y puesta del sol",
+        description:
+          "Consulta la salida y puesta del sol, el amanecer y anochecer civiles y las horas de luz de una fecha. Elige una ciudad de referencia o introduce coordenadas y zona horaria.",
+      },
+      fr: {
+        name: "Calculateur de lever et coucher du soleil",
+        description:
+          "Trouvez les heures locales de lever et coucher du soleil, d’aube et de crépuscule civils et la durée du jour. Choisissez une ville de référence ou saisissez des coordonnées et un fuseau horaire.",
+      },
+      he: {
+        name: "מחשבון זריחה ושקיעה",
+        description:
+          "מצאו זמני זריחה, שקיעה, תחילת וסיום דמדומים אזרחיים ומשך אור יום מקומיים לתאריך נבחר. בחרו עיר ייחוס או הזינו קואורדינטות ואזור זמן.",
+      },
+      hi: {
+        name: "सूर्योदय और सूर्यास्त कैलकुलेटर",
+        description:
+          "किसी तारीख के लिए स्थानीय सूर्योदय, सूर्यास्त, नागरिक उषाकाल और संध्याकाल तथा दिन के उजाले की अवधि जानें। संदर्भ शहर चुनें या निर्देशांक और समय क्षेत्र दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Matahari Terbit dan Terbenam",
+        description:
+          "Temukan waktu setempat matahari terbit, terbenam, fajar dan senja sipil, serta lama siang untuk suatu tanggal. Pilih kota acuan atau masukkan koordinat dan zona waktu.",
+      },
+      it: {
+        name: "Calcolatore di alba e tramonto",
+        description:
+          "Trova gli orari locali di alba, tramonto, inizio e fine del crepuscolo civile e la durata del giorno. Scegli una città di riferimento o inserisci coordinate e fuso orario.",
+      },
+      ja: {
+        name: "日の出・日の入り時刻計算機",
+        description:
+          "指定日の現地の日の出、日の入り、市民薄明の始まりと終わり、昼の長さを調べます。基準都市を選ぶか、座標とタイムゾーンを入力できます。",
+      },
+      ko: {
+        name: "일출 일몰 계산기",
+        description:
+          "날짜에 따른 현지 일출, 일몰, 시민박명 시작과 끝, 낮 길이를 확인하세요. 기준 도시를 선택하거나 좌표와 시간대를 입력할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matahari Terbit dan Terbenam",
+        description:
+          "Cari waktu tempatan matahari terbit, terbenam, fajar dan senja sivil serta tempoh siang bagi sesuatu tarikh. Pilih bandar rujukan atau masukkan koordinat dan zon waktu.",
+      },
+      nl: {
+        name: "Zonsopkomst en zonsondergang berekenen",
+        description:
+          "Bereken zonsopkomst, zonsondergang, burgerlijke schemering en daglichtduur voor een datum. Kies een referentiestad of voer coördinaten en een tijdzone in.",
+      },
+      no: {
+        name: "Kalkulator for soloppgang og solnedgang",
+        description:
+          "Finn lokal soloppgang, solnedgang, borgerlig tussmørke og dagslyslengde for en dato. Velg en referanseby eller oppgi koordinater og tidssone.",
+      },
+      pl: {
+        name: "Kalkulator wschodu i zachodu słońca",
+        description:
+          "Sprawdź lokalny wschód i zachód słońca, świt i zmierzch cywilny oraz długość dnia dla wybranej daty. Wybierz miasto odniesienia lub podaj współrzędne i strefę czasową.",
+      },
+      pt: {
+        name: "Calculadora de nascer e pôr do sol",
+        description:
+          "Encontre os horários locais de nascer e pôr do sol, início e fim do crepúsculo civil e duração da luz do dia. Escolha uma cidade de referência ou informe coordenadas e fuso horário.",
+      },
+      ru: {
+        name: "Калькулятор восхода и заката",
+        description:
+          "Узнайте местное время восхода, заката, гражданских сумерек и продолжительность светового дня на выбранную дату. Выберите опорный город или введите координаты и часовой пояс.",
+      },
+      sv: {
+        name: "Kalkylator för soluppgång och solnedgång",
+        description:
+          "Hitta lokal soluppgång, solnedgång, borgerlig gryning och skymning samt dagsljusets längd för ett datum. Välj en referensstad eller ange koordinater och tidszon.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาพระอาทิตย์ขึ้นและตก",
+        description:
+          "หาเวลาพระอาทิตย์ขึ้น พระอาทิตย์ตก สนธยาพลเรือนช่วงเช้าและเย็น และระยะเวลากลางวันตามวันที่ เลือกเมืองอ้างอิงหรือป้อนพิกัดและเขตเวลา",
+      },
+      tr: {
+        name: "Gün Doğumu ve Gün Batımı Hesaplayıcı",
+        description:
+          "Bir tarih için yerel gün doğumu, gün batımı, sivil tan ve alacakaranlık saatlerini ve gün ışığı süresini bulun. Bir referans şehri seçin veya koordinat ve saat dilimi girin.",
+      },
+      vi: {
+        name: "Công cụ tính giờ mặt trời mọc và lặn",
+        description:
+          "Tìm giờ mặt trời mọc, lặn, bắt đầu và kết thúc chạng vạng dân dụng cùng thời lượng ban ngày theo ngày và giờ địa phương. Chọn thành phố tham chiếu hoặc nhập tọa độ và múi giờ.",
+      },
+      "zh-CN": {
+        name: "日出日落时间计算器",
+        description:
+          "查询指定日期的当地日出、日落、民用晨曦、民用暮光及日照时长。选择参考城市，或输入坐标和时区。",
+      },
+      "zh-TW": {
+        name: "日出日落時間計算器",
+        description:
+          "查詢指定日期的當地日出、日落、民用晨光、民用暮光及日照時長。選擇參考城市，或輸入座標和時區。",
+      },
+    },
+    relatedTools: [
+      "moon-phase-calculator",
+      "world-clock",
+      "time-zone-converter",
+    ],
+  },
+  {
     slug: "sup-to-srt-converter",
     category: "video",
     icon: "captions",
@@ -246128,6 +246269,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["stopwatch", "chess-board-editor"],
+  },
+  "sunrise-sunset-calculator": {
+    slug: "sunrise-sunset-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "sun",
+    tags: [
+      "sunrise time",
+      "sunset time",
+      "sunrise sunset calculator",
+      "dawn",
+      "dusk",
+      "daylight hours",
+      "day length",
+      "civil twilight",
+      "midnight sun",
+      "polar night",
+      "solar calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشروق والغروب",
+        description:
+          "اعرف أوقات الشروق والغروب وبداية الشفق المدني ونهايته وساعات النهار محلياً لتاريخ معين. اختر مدينة مرجعية أو أدخل الإحداثيات والمنطقة الزمنية.",
+      },
+      de: {
+        name: "Sonnenaufgang und Sonnenuntergang berechnen",
+        description:
+          "Berechne Sonnenaufgang, Sonnenuntergang, bürgerliche Dämmerung und Tageslichtdauer für ein Datum. Wähle eine Referenzstadt oder gib Koordinaten und Zeitzone ein.",
+      },
+      en: {
+        name: "Sunrise and Sunset Calculator",
+        description:
+          "Find local sunrise, sunset, civil dawn, dusk and daylight hours for a date. Choose a reference city or enter coordinates and a time zone.",
+      },
+      es: {
+        name: "Calculadora de salida y puesta del sol",
+        description:
+          "Consulta la salida y puesta del sol, el amanecer y anochecer civiles y las horas de luz de una fecha. Elige una ciudad de referencia o introduce coordenadas y zona horaria.",
+      },
+      fr: {
+        name: "Calculateur de lever et coucher du soleil",
+        description:
+          "Trouvez les heures locales de lever et coucher du soleil, d’aube et de crépuscule civils et la durée du jour. Choisissez une ville de référence ou saisissez des coordonnées et un fuseau horaire.",
+      },
+      he: {
+        name: "מחשבון זריחה ושקיעה",
+        description:
+          "מצאו זמני זריחה, שקיעה, תחילת וסיום דמדומים אזרחיים ומשך אור יום מקומיים לתאריך נבחר. בחרו עיר ייחוס או הזינו קואורדינטות ואזור זמן.",
+      },
+      hi: {
+        name: "सूर्योदय और सूर्यास्त कैलकुलेटर",
+        description:
+          "किसी तारीख के लिए स्थानीय सूर्योदय, सूर्यास्त, नागरिक उषाकाल और संध्याकाल तथा दिन के उजाले की अवधि जानें। संदर्भ शहर चुनें या निर्देशांक और समय क्षेत्र दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Matahari Terbit dan Terbenam",
+        description:
+          "Temukan waktu setempat matahari terbit, terbenam, fajar dan senja sipil, serta lama siang untuk suatu tanggal. Pilih kota acuan atau masukkan koordinat dan zona waktu.",
+      },
+      it: {
+        name: "Calcolatore di alba e tramonto",
+        description:
+          "Trova gli orari locali di alba, tramonto, inizio e fine del crepuscolo civile e la durata del giorno. Scegli una città di riferimento o inserisci coordinate e fuso orario.",
+      },
+      ja: {
+        name: "日の出・日の入り時刻計算機",
+        description:
+          "指定日の現地の日の出、日の入り、市民薄明の始まりと終わり、昼の長さを調べます。基準都市を選ぶか、座標とタイムゾーンを入力できます。",
+      },
+      ko: {
+        name: "일출 일몰 계산기",
+        description:
+          "날짜에 따른 현지 일출, 일몰, 시민박명 시작과 끝, 낮 길이를 확인하세요. 기준 도시를 선택하거나 좌표와 시간대를 입력할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matahari Terbit dan Terbenam",
+        description:
+          "Cari waktu tempatan matahari terbit, terbenam, fajar dan senja sivil serta tempoh siang bagi sesuatu tarikh. Pilih bandar rujukan atau masukkan koordinat dan zon waktu.",
+      },
+      nl: {
+        name: "Zonsopkomst en zonsondergang berekenen",
+        description:
+          "Bereken zonsopkomst, zonsondergang, burgerlijke schemering en daglichtduur voor een datum. Kies een referentiestad of voer coördinaten en een tijdzone in.",
+      },
+      no: {
+        name: "Kalkulator for soloppgang og solnedgang",
+        description:
+          "Finn lokal soloppgang, solnedgang, borgerlig tussmørke og dagslyslengde for en dato. Velg en referanseby eller oppgi koordinater og tidssone.",
+      },
+      pl: {
+        name: "Kalkulator wschodu i zachodu słońca",
+        description:
+          "Sprawdź lokalny wschód i zachód słońca, świt i zmierzch cywilny oraz długość dnia dla wybranej daty. Wybierz miasto odniesienia lub podaj współrzędne i strefę czasową.",
+      },
+      pt: {
+        name: "Calculadora de nascer e pôr do sol",
+        description:
+          "Encontre os horários locais de nascer e pôr do sol, início e fim do crepúsculo civil e duração da luz do dia. Escolha uma cidade de referência ou informe coordenadas e fuso horário.",
+      },
+      ru: {
+        name: "Калькулятор восхода и заката",
+        description:
+          "Узнайте местное время восхода, заката, гражданских сумерек и продолжительность светового дня на выбранную дату. Выберите опорный город или введите координаты и часовой пояс.",
+      },
+      sv: {
+        name: "Kalkylator för soluppgång och solnedgång",
+        description:
+          "Hitta lokal soluppgång, solnedgång, borgerlig gryning och skymning samt dagsljusets längd för ett datum. Välj en referensstad eller ange koordinater och tidszon.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาพระอาทิตย์ขึ้นและตก",
+        description:
+          "หาเวลาพระอาทิตย์ขึ้น พระอาทิตย์ตก สนธยาพลเรือนช่วงเช้าและเย็น และระยะเวลากลางวันตามวันที่ เลือกเมืองอ้างอิงหรือป้อนพิกัดและเขตเวลา",
+      },
+      tr: {
+        name: "Gün Doğumu ve Gün Batımı Hesaplayıcı",
+        description:
+          "Bir tarih için yerel gün doğumu, gün batımı, sivil tan ve alacakaranlık saatlerini ve gün ışığı süresini bulun. Bir referans şehri seçin veya koordinat ve saat dilimi girin.",
+      },
+      vi: {
+        name: "Công cụ tính giờ mặt trời mọc và lặn",
+        description:
+          "Tìm giờ mặt trời mọc, lặn, bắt đầu và kết thúc chạng vạng dân dụng cùng thời lượng ban ngày theo ngày và giờ địa phương. Chọn thành phố tham chiếu hoặc nhập tọa độ và múi giờ.",
+      },
+      "zh-CN": {
+        name: "日出日落时间计算器",
+        description:
+          "查询指定日期的当地日出、日落、民用晨曦、民用暮光及日照时长。选择参考城市，或输入坐标和时区。",
+      },
+      "zh-TW": {
+        name: "日出日落時間計算器",
+        description:
+          "查詢指定日期的當地日出、日落、民用晨光、民用暮光及日照時長。選擇參考城市，或輸入座標和時區。",
+      },
+    },
+    relatedTools: [
+      "moon-phase-calculator",
+      "world-clock",
+      "time-zone-converter",
+    ],
   },
   "sup-to-srt-converter": {
     slug: "sup-to-srt-converter",

@@ -3,6 +3,7 @@ import {
   CalendarDays,
   Clock3,
   Moon,
+  Sun,
   Timer,
 } from "@workspace/ui/icons"
 
@@ -11,5 +12,6 @@ export const timeIcons = {
   "calendar-days": CalendarDays,
   clock3: Clock3,
   moon: Moon,
+  sun: Sun,
   timer: Timer,
 }
