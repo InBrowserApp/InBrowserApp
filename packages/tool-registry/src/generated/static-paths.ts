@@ -72130,6 +72130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rental-yield-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "de",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "en",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "es",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "he",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "id",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "it",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "no",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "th",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rental-yield-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "resistor-color-code-calculator",
     language: "ar",
   },

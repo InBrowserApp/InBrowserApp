@@ -3923,6 +3923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "finance",
+    name: "Huurrendement berekenen",
+    slug: "rental-yield-calculator",
+  },
+  {
     category: "science",
     name: "Weerstandskleurcode calculator",
     slug: "resistor-color-code-calculator",

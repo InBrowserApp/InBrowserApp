@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rentabilidad del alquiler",
+  "description": "Calcula la rentabilidad bruta y neta del alquiler a partir del precio de compra y la renta. Comprueba cómo afectan la desocupación, los gastos de compra y los gastos anuales a los ingresos antes de financiación e impuestos sobre la renta."
+}

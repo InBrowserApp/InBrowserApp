@@ -3923,6 +3923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pulangan Sewa",
+    slug: "rental-yield-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Kod Warna Perintang",
     slug: "resistor-color-code-calculator",
