@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tạo bảng chân trị",
+  "description": "Tạo bảng chân trị cho biểu thức Boolean có tối đa tám biến. Kiểm tra các bước trung gian, xác định hằng đúng và sao chép bảng vào bảng tính."
+}

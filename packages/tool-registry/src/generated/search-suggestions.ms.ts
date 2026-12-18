@@ -4518,6 +4518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "math",
+    name: "Penjana Jadual Kebenaran",
+    slug: "truth-table-generator",
+  },
+  {
     category: "pdf",
     name: "Penjana Pola Kotak Karton Penutup Selit",
     slug: "tuck-end-box-dieline-generator",

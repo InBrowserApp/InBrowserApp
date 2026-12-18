@@ -4518,6 +4518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "math",
+    name: "Waarheidstabel maken",
+    slug: "truth-table-generator",
+  },
+  {
     category: "pdf",
     name: "Stanstekening voor een vouwdoos met insteekkleppen",
     slug: "tuck-end-box-dieline-generator",

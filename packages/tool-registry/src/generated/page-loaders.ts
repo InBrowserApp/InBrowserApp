@@ -1125,6 +1125,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/tournament-bracket-scheduler/page"),
   "transparent-image-trimmer": () =>
     import("@tool/transparent-image-trimmer/page"),
+  "truth-table-generator": () => import("@tool/truth-table-generator/page"),
   "tuck-end-box-dieline-generator": () =>
     import("@tool/tuck-end-box-dieline-generator/page"),
   "typing-speed-test": () => import("@tool/typing-speed-test/page"),

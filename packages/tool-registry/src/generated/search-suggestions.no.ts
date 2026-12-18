@@ -4518,6 +4518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "math",
+    name: "Lag sannhetstabell",
+    slug: "truth-table-generator",
+  },
+  {
     category: "pdf",
     name: "Stansemal for kartongeske med innstikksklaffer",
     slug: "tuck-end-box-dieline-generator",

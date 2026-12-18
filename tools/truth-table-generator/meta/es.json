@@ -1,0 +1,4 @@
+{
+  "name": "Generador de tablas de verdad",
+  "description": "Genera una tabla de verdad para una expresión booleana de hasta ocho variables. Comprueba los pasos intermedios, identifica tautologías y copia la tabla a una hoja de cálculo."
+}

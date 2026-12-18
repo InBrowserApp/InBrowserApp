@@ -83078,6 +83078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "truth-table-generator",
+    language: "ar",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "de",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "en",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "es",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "fr",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "he",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "hi",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "id",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "it",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "ja",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "ko",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "ms",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "nl",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "no",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "pl",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "pt",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "ru",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "sv",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "th",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "tr",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "vi",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "truth-table-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "tuck-end-box-dieline-generator",
     language: "ar",
   },
