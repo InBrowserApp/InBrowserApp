@@ -1,0 +1,23 @@
+{
+  "names": "Nomi degli studenti",
+  "hint": "Un nome per riga. Modificare elenco o griglia reimposta posti e blocchi.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "rows": "File",
+  "columns": "Posti per fila",
+  "count": "Studenti: {names} · Posti: {seats}",
+  "overflow": "Aggiungi posti o accorcia l’elenco. La griglia contiene fino a 64 studenti.",
+  "long": "Usa fino a 16 caratteri per nome. Alcuni simboli contano come più caratteri.",
+  "shuffle": "Mescola posti",
+  "front": "Fronte della classe",
+  "seat": "Posto {n}",
+  "empty": "Vuoto",
+  "locked": "Bloccato",
+  "lock": "Blocca posto",
+  "unlock": "Sblocca posto",
+  "help": "Seleziona due posti sbloccati per scambiarli. Seleziona un posto per bloccarlo o sbloccarlo.",
+  "paper": "Formato carta",
+  "print": "Stampa o salva PDF",
+  "shuffled": "Posti mescolati.",
+  "unlocked": "Sbloccato"
+}

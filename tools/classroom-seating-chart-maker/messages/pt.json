@@ -1,0 +1,23 @@
+{
+  "names": "Nomes dos alunos",
+  "hint": "Um nome por linha. Alterar a lista ou a grade redefine os lugares e desbloqueia todos.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "rows": "Fileiras",
+  "columns": "Lugares por fileira",
+  "count": "Alunos: {names} · Lugares: {seats}",
+  "overflow": "Adicione lugares ou reduza a lista. A grade comporta até 64 alunos.",
+  "long": "Use até 16 caracteres por nome. Alguns símbolos contam como vários caracteres.",
+  "shuffle": "Embaralhar lugares",
+  "front": "Frente da sala",
+  "seat": "Lugar {n}",
+  "empty": "Vazio",
+  "locked": "Bloqueado",
+  "lock": "Bloquear lugar",
+  "unlock": "Desbloquear lugar",
+  "help": "Selecione dois lugares desbloqueados para trocá-los. Selecione um lugar para bloqueá-lo ou desbloqueá-lo.",
+  "paper": "Tamanho do papel",
+  "print": "Imprimir ou salvar PDF",
+  "shuffled": "Lugares embaralhados.",
+  "unlocked": "Desbloqueado"
+}

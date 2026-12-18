@@ -1,0 +1,57 @@
+.desks-print {
+  display: none;
+}
+@media print {
+  @page desk-a4 {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  @page desk-letter {
+    size: letter portrait;
+    margin: 10mm;
+  }
+  body:has(> .desks-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .desks-print) > :not(.desks-print) {
+    display: none !important;
+  }
+  .desks-print {
+    display: block;
+    page: desk-a4;
+    color: #111;
+    font: 10pt/1.2 sans-serif;
+  }
+  .desks-print[data-size="Letter"] {
+    page: desk-letter;
+  }
+  .desks-print h2 {
+    text-align: center;
+    font-size: 14pt;
+    font-weight: bold;
+    margin-bottom: 5mm;
+  }
+  .desks-print > div {
+    display: grid;
+    min-height: 220mm;
+    grid-auto-rows: 1fr;
+    gap: 1.5mm;
+  }
+  .desks-print > div > div {
+    border: 1px solid #555;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    align-items: center;
+    padding: 1mm;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .desks-print small {
+    display: block;
+    text-align: left;
+    font-size: 8pt;
+    margin-bottom: 1mm;
+  }
+}

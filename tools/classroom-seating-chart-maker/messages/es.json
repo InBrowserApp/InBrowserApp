@@ -1,0 +1,23 @@
+{
+  "names": "Nombres de alumnos",
+  "hint": "Un nombre por línea. Editar la lista o la cuadrícula restablece los asientos y bloqueos.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "rows": "Filas",
+  "columns": "Asientos por fila",
+  "count": "Alumnos: {names} · Asientos: {seats}",
+  "overflow": "Añade asientos o acorta la lista. La cuadrícula admite hasta 64 alumnos.",
+  "long": "Usa hasta 16 caracteres por nombre. Algunos símbolos cuentan como varios caracteres.",
+  "shuffle": "Mezclar asientos",
+  "front": "Frente del aula",
+  "seat": "Asiento {n}",
+  "empty": "Vacío",
+  "locked": "Bloqueado",
+  "lock": "Bloquear asiento",
+  "unlock": "Desbloquear asiento",
+  "help": "Selecciona dos asientos desbloqueados para intercambiarlos. Selecciona uno para bloquearlo o desbloquearlo.",
+  "paper": "Tamaño del papel",
+  "print": "Imprimir o guardar PDF",
+  "shuffled": "Asientos mezclados.",
+  "unlocked": "Desbloqueado"
+}

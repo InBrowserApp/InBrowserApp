@@ -1,0 +1,23 @@
+{
+  "names": "Namen der Schüler",
+  "hint": "Ein Name pro Zeile. Änderungen an Liste oder Raster setzen Sitzordnung und Sperren zurück.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "rows": "Reihen",
+  "columns": "Plätze pro Reihe",
+  "count": "Schüler: {names} · Plätze: {seats}",
+  "overflow": "Füge Plätze hinzu oder kürze die Liste. Das Raster fasst höchstens 64 Schüler.",
+  "long": "Verwende höchstens 16 Zeichen pro Name. Manche Symbole zählen mehrfach.",
+  "shuffle": "Plätze mischen",
+  "shuffled": "Plätze gemischt.",
+  "front": "Vorne im Klassenzimmer",
+  "seat": "Platz {n}",
+  "empty": "Leer",
+  "locked": "Gesperrt",
+  "unlocked": "Entsperrt",
+  "lock": "Platz sperren",
+  "unlock": "Platz entsperren",
+  "help": "Wähle zwei ungesperrte Plätze zum Tauschen. Wähle einen Platz zum Sperren oder Entsperren.",
+  "paper": "Papierformat",
+  "print": "Drucken oder PDF speichern"
+}

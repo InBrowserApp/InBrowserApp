@@ -200,6 +200,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "circle-image-cropper": () => import("@tool/circle-image-cropper/page"),
   "cityhash64-hash-text-or-file": () =>
     import("@tool/cityhash64-hash-text-or-file/page"),
+  "classroom-seating-chart-maker": () =>
+    import("@tool/classroom-seating-chart-maker/page"),
   "click-speed-test": () => import("@tool/click-speed-test/page"),
   "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>

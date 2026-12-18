@@ -1,0 +1,23 @@
+{
+  "names": "Öğrenci adları",
+  "hint": "Her satıra bir ad yazın. Listeyi veya tabloyu düzenlemek yerleri ve kilitleri sıfırlar.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "rows": "Sıra sayısı",
+  "columns": "Sıradaki yer sayısı",
+  "count": "Öğrenci: {names} · Yer: {seats}",
+  "overflow": "Yer ekleyin veya listeyi kısaltın. Tablo en fazla 64 öğrenci alır.",
+  "long": "Her ad için en fazla 16 karakter kullanın. Bazı simgeler birden fazla karakter sayılır.",
+  "shuffle": "Yerleri karıştır",
+  "front": "Sınıfın önü",
+  "seat": "Yer {n}",
+  "empty": "Boş",
+  "locked": "Kilitli",
+  "lock": "Yeri kilitle",
+  "unlock": "Kilidi aç",
+  "help": "Yer değiştirmek için kilitli olmayan iki yer seçin. Kilitlemek veya kilidi açmak için bir yer seçin.",
+  "paper": "Kağıt boyutu",
+  "print": "Yazdır veya PDF kaydet",
+  "shuffled": "Yerler karıştırıldı.",
+  "unlocked": "Kilidi açık"
+}

@@ -1,0 +1,23 @@
+{
+  "names": "Nama siswa",
+  "hint": "Satu nama per baris. Mengedit daftar atau kisi mengatur ulang tempat duduk dan kunci.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "rows": "Baris",
+  "columns": "Kursi per baris",
+  "count": "{names} siswa · {seats} kursi",
+  "overflow": "Tambah kursi atau persingkat daftar. Kisi menampung hingga 64 siswa.",
+  "long": "Gunakan maksimal 16 karakter per nama. Beberapa simbol dihitung sebagai beberapa karakter.",
+  "shuffle": "Acak kursi",
+  "front": "Depan kelas",
+  "seat": "Kursi {n}",
+  "empty": "Kosong",
+  "locked": "Terkunci",
+  "lock": "Kunci kursi",
+  "unlock": "Buka kunci",
+  "help": "Pilih dua kursi yang tidak terkunci untuk menukar. Pilih satu kursi untuk mengunci atau membukanya.",
+  "paper": "Ukuran kertas",
+  "print": "Cetak atau simpan PDF",
+  "shuffled": "Kursi telah diacak.",
+  "unlocked": "Tidak terkunci"
+}

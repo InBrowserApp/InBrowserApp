@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cityhash64-hash-text-or-file",
   },
   {
+    category: "random",
+    name: "कक्षा का सीटिंग चार्ट बनाएँ",
+    slug: "classroom-seating-chart-maker",
+  },
+  {
     category: "games",
     name: "क्लिक स्पीड टेस्ट (CPS)",
     slug: "click-speed-test",

@@ -14078,6 +14078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "classroom-seating-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "classroom-seating-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "click-speed-test",
     language: "ar",
   },
