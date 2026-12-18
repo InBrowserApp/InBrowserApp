@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "מחולל דפי עבודה לסידור אותיות",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "מחולל תפזורות",
     slug: "word-search-maker",
   },

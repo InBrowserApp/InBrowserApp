@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "صانع الكلمات المبعثرة",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "إنشاء لعبة البحث عن الكلمات",
     slug: "word-search-maker",
   },

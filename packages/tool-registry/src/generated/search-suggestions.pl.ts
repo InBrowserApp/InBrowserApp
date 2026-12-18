@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Generator rozsypanek literowych",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Generator wykreślanek",
     slug: "word-search-maker",
   },

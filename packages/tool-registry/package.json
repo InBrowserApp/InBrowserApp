@@ -975,6 +975,7 @@
     "@tool/wkt-geojson-converter": "workspace:*",
     "@tool/word-cloud-generator": "workspace:*",
     "@tool/word-document-cleaner": "workspace:*",
+    "@tool/word-scramble-maker": "workspace:*",
     "@tool/word-search-maker": "workspace:*",
     "@tool/word-template-filler": "workspace:*",
     "@tool/work-hours-calculator": "workspace:*",

@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "單字重組練習產生器",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "搜字遊戲產生器",
     slug: "word-search-maker",
   },

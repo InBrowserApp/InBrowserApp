@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Karışık Kelime Oluşturucu",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Kelime Avı Oluşturucu",
     slug: "word-search-maker",
   },

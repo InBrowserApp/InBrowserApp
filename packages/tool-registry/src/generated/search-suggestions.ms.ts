@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Pembuat Teka-teki Susun Huruf",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Penjana Teka-Teki Cari Perkataan",
     slug: "word-search-maker",
   },

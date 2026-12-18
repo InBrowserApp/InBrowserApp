@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Pembuat Soal Acak Kata",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Pembuat Teka-Teki Cari Kata",
     slug: "word-search-maker",
   },

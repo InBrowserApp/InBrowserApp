@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Générateur de mots mélangés",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Générateur de mots mêlés",
     slug: "word-search-maker",
   },

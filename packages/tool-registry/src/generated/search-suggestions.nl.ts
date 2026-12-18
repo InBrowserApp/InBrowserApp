@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Woordhussel maken",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Woordzoeker maken",
     slug: "word-search-maker",
   },

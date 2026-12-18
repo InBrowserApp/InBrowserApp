@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "शब्दों के उलझे अक्षर वर्कशीट बनाएं",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "शब्द खोज पहेली मेकर",
     slug: "word-search-maker",
   },

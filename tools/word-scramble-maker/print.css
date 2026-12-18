@@ -1,0 +1,105 @@
+.jumble-sheet {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+.jumble-sheet h2 {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-block: 0.5rem;
+}
+.jumble-sheet li {
+  display: grid;
+  grid-template-columns: 1.6em minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75em;
+  padding-block: 0.65rem;
+}
+.jumble-sheet li span {
+  font-size: 0.85em;
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
+.jumble-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.2em;
+  font-weight: 600;
+}
+.jumble-answer {
+  border-bottom: 1px solid currentColor;
+  min-height: 1.6em;
+  text-align: center;
+}
+@container (width < 27rem) {
+  .jumble-sheet li {
+    grid-template-columns: 1.5em minmax(0, 1fr);
+    gap: 0.2em 0.5em;
+  }
+  .jumble-answer {
+    grid-column: 2;
+  }
+}
+.jumble-print {
+  display: none;
+}
+@media print {
+  @page jumble-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page jumble-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .jumble-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .jumble-print) > :not(.jumble-print) {
+    display: none !important;
+  }
+  .jumble-print {
+    display: block;
+    page: jumble-a4;
+    color: #111;
+    background: white;
+  }
+  .jumble-print[data-size="Letter"] {
+    page: jumble-letter;
+  }
+  .jumble-sheet {
+    break-inside: avoid;
+  }
+  .jumble-sheet + .jumble-sheet {
+    break-before: page;
+  }
+  .jumble-sheet h2 {
+    font-size: 16pt;
+    line-height: 1.2;
+    margin: 0 0 4mm;
+  }
+  .jumble-sheet li {
+    grid-template-columns: 8mm 82mm 1fr;
+    font-size: 13pt;
+    line-height: 1.35;
+    min-height: 16mm;
+    padding: 0;
+    gap: 4mm;
+    break-inside: avoid;
+  }
+  .jumble-sheet ol:not(:has(li:nth-child(11))) li {
+    min-height: 20mm;
+  }
+  .jumble-sheet li span {
+    color: #444;
+  }
+  .jumble-answer {
+    grid-column: auto;
+  }
+  .jumble-prompt {
+    gap: 0 0.12em;
+  }
+}

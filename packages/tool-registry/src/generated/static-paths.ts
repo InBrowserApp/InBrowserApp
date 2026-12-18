@@ -89058,6 +89058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-scramble-maker",
+    language: "ar",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "de",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "en",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "es",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "fr",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "he",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "hi",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "id",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "it",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "ja",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "ko",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "ms",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "nl",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "no",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "pl",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "pt",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "ru",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "sv",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "th",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "tr",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "vi",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-scramble-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "word-search-maker",
     language: "ar",
   },

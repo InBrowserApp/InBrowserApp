@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Generador de palabras desordenadas",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Generador de sopas de letras",
     slug: "word-search-maker",
   },

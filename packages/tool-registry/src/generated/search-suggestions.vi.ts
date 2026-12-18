@@ -4844,6 +4844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Tạo bài tập xáo chữ",
+    slug: "word-scramble-maker",
+  },
+  {
+    category: "games",
     name: "Công cụ tạo trò chơi tìm từ",
     slug: "word-search-maker",
   },
