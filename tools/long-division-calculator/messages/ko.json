@@ -14,6 +14,6 @@
   "diagram": "나눗셈 세로셈",
   "steps": "단계별 풀이",
   "start": "{part}부터 시작합니다.",
-  "bring": "{digit}을 내려 {part}를 만듭니다.",
-  "write": "몫에 {digit}을 씁니다."
+  "bring": "다음 숫자 {digit}까지 내리면 {part}입니다.",
+  "write": "몫에 쓸 숫자는 {digit}입니다."
 }

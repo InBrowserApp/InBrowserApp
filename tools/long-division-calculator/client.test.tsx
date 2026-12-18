@@ -58,6 +58,8 @@ test("explains steps, clears the work and associates each error with its input",
   fireEvent.click(screen.getByText(m.clear))
   expect(document.activeElement).toBe(a)
   expect(screen.queryByRole("list")).toBeNull()
+  expect(a.hasAttribute("placeholder")).toBe(false)
+  fireEvent.change(a, { target: { value: "  " } })
   fireEvent.click(screen.getByText(m.example))
   fireEvent.change(b, { target: { value: "٠٠" } })
   expect(screen.getByRole("alert").textContent).toBe(m.zero)

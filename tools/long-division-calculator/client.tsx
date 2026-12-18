@@ -25,13 +25,7 @@ export default function LongDivisionCalculator({
       ? divide(dividend, divisor)
       : null
   const check = result
-    ? result.divisor +
-      " × " +
-      result.quotient +
-      " + " +
-      result.remainder +
-      " = " +
-      result.dividend
+    ? `${result.divisor} × ${result.quotient} + ${result.remainder} = ${result.dividend}`
     : ""
   const copy = result
     ? [
@@ -40,7 +34,7 @@ export default function LongDivisionCalculator({
         check,
       ].join("\n")
     : ""
-  const blank = !values.dividend && !values.divisor
+  const blank = dividend === null && divisor === null
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
       <div className="grid gap-4 md:grid-cols-2">
@@ -64,7 +58,7 @@ export default function LongDivisionCalculator({
                     inputMode="numeric"
                     autoComplete="off"
                     value={values[key]}
-                    placeholder={sample[key]}
+
                     onChange={(e) =>
                       setValues({ ...values, [key]: e.target.value })
                     }

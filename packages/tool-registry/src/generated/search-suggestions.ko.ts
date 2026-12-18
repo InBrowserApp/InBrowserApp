@@ -2694,7 +2694,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "나눗셈 계산기",
+    name: "나눗셈 세로셈 계산기",
     slug: "long-division-calculator",
   },
   {

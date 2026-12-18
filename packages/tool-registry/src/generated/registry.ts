@@ -71410,7 +71410,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "整数の割り算を筆算で表示。引き算の各手順、商と余り、掛け算による検算を確認できます。",
       },
       ko: {
-        name: "나눗셈 계산기",
+        name: "나눗셈 세로셈 계산기",
         description:
           "세로셈으로 자연수의 나눗셈 과정을 보고 몫과 나머지를 구한 뒤 곱셈으로 검산하세요.",
       },
@@ -71435,7 +71435,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Podziel liczby całkowite z pisemnym zapisem działań. Śledź odejmowanie, zobacz iloraz i resztę oraz sprawdź wynik przez mnożenie.",
       },
       pt: {
-        name: "Calculadora de divisão",
+        name: "Calculadora de divisão armada",
         description:
           "Divida números inteiros com uma divisão armada. Acompanhe cada subtração, veja o quociente e o resto e confira a resposta por multiplicação.",
       },
@@ -207984,7 +207984,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "整数の割り算を筆算で表示。引き算の各手順、商と余り、掛け算による検算を確認できます。",
       },
       ko: {
-        name: "나눗셈 계산기",
+        name: "나눗셈 세로셈 계산기",
         description:
           "세로셈으로 자연수의 나눗셈 과정을 보고 몫과 나머지를 구한 뒤 곱셈으로 검산하세요.",
       },
@@ -208009,7 +208009,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Podziel liczby całkowite z pisemnym zapisem działań. Śledź odejmowanie, zobacz iloraz i resztę oraz sprawdź wynik przez mnożenie.",
       },
       pt: {
-        name: "Calculadora de divisão",
+        name: "Calculadora de divisão armada",
         description:
           "Divida números inteiros com uma divisão armada. Acompanhe cada subtração, veja o quociente e o resto e confira a resposta por multiplicação.",
       },

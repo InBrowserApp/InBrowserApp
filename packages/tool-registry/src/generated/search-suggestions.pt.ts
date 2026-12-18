@@ -2694,7 +2694,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Calculadora de divisão",
+    name: "Calculadora de divisão armada",
     slug: "long-division-calculator",
   },
   {
