@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Tambah gambar",
+  "dropHint": "Jatuhkan satu atau lebih gambar di sini",
+  "privacy": "Gambar Anda tetap di perangkat ini.",
+  "format": "Ukuran slide",
+  "wide": "Layar lebar (16:9)",
+  "match": "Sesuaikan gambar pertama",
+  "hint": "Satu gambar per slide, di tengah tanpa dipotong.",
+  "reading": "Menyiapkan gambar {page} dari {total}…",
+  "saving": "Membuat presentasi…",
+  "cancel": "Batal",
+  "download": "Unduh PPTX",
+  "clear": "Hapus semua",
+  "previous": "Pindahkan lebih awal",
+  "next": "Pindahkan lebih akhir",
+  "remove": "Hapus",
+  "slide": "Slide {page} dari {total}",
+  "skipped": "File yang dilewati",
+  "invalid": "Gunakan gambar diam JPG, PNG, atau WebP hingga 20 MiB, 24 megapiksel, dan 8.192 piksel per sisi.",
+  "limit": "Gunakan hingga 40 gambar dan total 40 MiB gambar yang diproses.",
+  "failed": "Presentasi tidak dapat dibuat. Coba lebih sedikit gambar."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose images",
+  "changeFile": "Add images",
+  "dropHint": "Drop one or more images here",
+  "privacy": "Your images stay on this device.",
+  "format": "Slide size",
+  "wide": "Widescreen (16:9)",
+  "match": "Match first image",
+  "hint": "One image per slide, centered without cropping.",
+  "reading": "Preparing image {page} of {total}…",
+  "saving": "Creating presentation…",
+  "cancel": "Cancel",
+  "download": "Download PPTX",
+  "clear": "Clear all",
+  "previous": "Move earlier",
+  "next": "Move later",
+  "remove": "Remove",
+  "slide": "Slide {page} of {total}",
+  "skipped": "Skipped these files",
+  "invalid": "Use still JPG, PNG or WebP images up to 20 MiB, 24 megapixels and 8,192 pixels per side.",
+  "limit": "Use up to 40 images and 40 MiB of processed pictures in total.",
+  "failed": "Couldn’t create the presentation. Try fewer images."
+}

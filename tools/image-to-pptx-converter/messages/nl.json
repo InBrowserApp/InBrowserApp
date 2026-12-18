@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Afbeeldingen kiezen",
+  "changeFile": "Afbeeldingen toevoegen",
+  "dropHint": "Zet hier één of meer afbeeldingen neer",
+  "privacy": "Je afbeeldingen blijven op dit apparaat.",
+  "format": "Diaformaat",
+  "wide": "Breedbeeld (16:9)",
+  "match": "Aan eerste afbeelding aanpassen",
+  "hint": "Eén afbeelding per dia, gecentreerd zonder bijsnijden.",
+  "reading": "Afbeelding {page} van {total} voorbereiden…",
+  "saving": "Presentatie maken…",
+  "cancel": "Annuleren",
+  "download": "PPTX downloaden",
+  "clear": "Alles wissen",
+  "previous": "Eerder plaatsen",
+  "next": "Later plaatsen",
+  "remove": "Verwijderen",
+  "slide": "Dia {page} van {total}",
+  "skipped": "Deze bestanden zijn overgeslagen",
+  "invalid": "Gebruik stilstaande JPG-, PNG- of WebP-afbeeldingen van maximaal 20 MiB, 24 megapixels en 8.192 pixels per zijde.",
+  "limit": "Gebruik maximaal 40 afbeeldingen en in totaal 40 MiB verwerkte afbeeldingen.",
+  "failed": "De presentatie kon niet worden gemaakt. Probeer minder afbeeldingen."
+}

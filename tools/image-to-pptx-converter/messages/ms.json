@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tambah imej",
+  "dropHint": "Lepaskan satu atau lebih imej di sini",
+  "privacy": "Imej anda kekal pada peranti ini.",
+  "format": "Saiz slaid",
+  "wide": "Skrin lebar (16:9)",
+  "match": "Padankan imej pertama",
+  "hint": "Satu imej setiap slaid, di tengah tanpa dipangkas.",
+  "reading": "Menyediakan imej {page} daripada {total}…",
+  "saving": "Mencipta pembentangan…",
+  "cancel": "Batal",
+  "download": "Muat turun PPTX",
+  "clear": "Kosongkan semua",
+  "previous": "Alihkan lebih awal",
+  "next": "Alihkan lebih lewat",
+  "remove": "Buang",
+  "slide": "Slaid {page} daripada {total}",
+  "skipped": "Fail yang dilangkau",
+  "invalid": "Gunakan imej pegun JPG, PNG atau WebP sehingga 20 MiB, 24 megapiksel dan 8,192 piksel setiap sisi.",
+  "limit": "Gunakan sehingga 40 imej dan jumlah 40 MiB gambar yang diproses.",
+  "failed": "Pembentangan tidak dapat dicipta. Cuba lebih sedikit imej."
+}

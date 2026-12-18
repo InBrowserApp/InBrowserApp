@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Resim seç",
+  "changeFile": "Resim ekle",
+  "dropHint": "Bir veya daha fazla resmi buraya bırakın",
+  "privacy": "Resimleriniz bu cihazda kalır.",
+  "format": "Slayt boyutu",
+  "wide": "Geniş ekran (16:9)",
+  "match": "İlk resme eşleştir",
+  "hint": "Slayt başına bir resim, kırpılmadan ortalanır.",
+  "reading": "{total} resmin {page}. resmi hazırlanıyor…",
+  "saving": "Sunum oluşturuluyor…",
+  "cancel": "İptal",
+  "download": "PPTX indir",
+  "clear": "Tümünü temizle",
+  "previous": "Öne taşı",
+  "next": "Sonraya taşı",
+  "remove": "Kaldır",
+  "slide": "{total} slaydın {page}. slaydı",
+  "skipped": "Atlanan dosyalar",
+  "invalid": "En fazla 20 MiB, 24 megapiksel ve kenar başına 8.192 piksel olan hareketsiz JPG, PNG veya WebP resimleri kullanın.",
+  "limit": "En fazla 40 resim ve toplam 40 MiB işlenmiş resim kullanın.",
+  "failed": "Sunum oluşturulamadı. Daha az resim deneyin."
+}

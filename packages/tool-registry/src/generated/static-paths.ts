@@ -40758,6 +40758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-to-pptx-converter",
+    language: "ar",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "de",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "en",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "es",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "fr",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "he",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "hi",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "id",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "it",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "ja",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "ko",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "ms",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "nl",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "no",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "pl",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "pt",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "ru",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "sv",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "th",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "tr",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "vi",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-to-pptx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "image-to-text-converter",
     language: "ar",
   },

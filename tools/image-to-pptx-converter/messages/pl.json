@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz obrazy",
+  "changeFile": "Dodaj obrazy",
+  "dropHint": "Upuść tutaj jeden lub więcej obrazów",
+  "privacy": "Obrazy pozostają na tym urządzeniu.",
+  "format": "Rozmiar slajdu",
+  "wide": "Panoramiczny (16:9)",
+  "match": "Dopasuj do pierwszego obrazu",
+  "hint": "Jeden obraz na slajdzie, wyśrodkowany bez przycinania.",
+  "reading": "Przygotowywanie obrazu {page} z {total}…",
+  "saving": "Tworzenie prezentacji…",
+  "cancel": "Anuluj",
+  "download": "Pobierz PPTX",
+  "clear": "Wyczyść wszystko",
+  "previous": "Przesuń wcześniej",
+  "next": "Przesuń później",
+  "remove": "Usuń",
+  "slide": "Slajd {page} z {total}",
+  "skipped": "Pominięte pliki",
+  "invalid": "Użyj nieruchomych obrazów JPG, PNG lub WebP o maksymalnie 20 MiB, 24 megapikselach i 8 192 pikselach na bok.",
+  "limit": "Użyj maksymalnie 40 obrazów i łącznie 40 MiB przetworzonych obrazów.",
+  "failed": "Nie udało się utworzyć prezentacji. Spróbuj z mniejszą liczbą obrazów."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj bilder",
+  "changeFile": "Lägg till bilder",
+  "dropHint": "Släpp en eller flera bilder här",
+  "privacy": "Bilderna stannar på den här enheten.",
+  "format": "Bildstorlek",
+  "wide": "Bredbild (16:9)",
+  "match": "Anpassa efter första bilden",
+  "hint": "En bild per presentationsbild, centrerad utan beskärning.",
+  "reading": "Förbereder bild {page} av {total}…",
+  "saving": "Skapar presentation…",
+  "cancel": "Avbryt",
+  "download": "Ladda ner PPTX",
+  "clear": "Rensa alla",
+  "previous": "Flytta tidigare",
+  "next": "Flytta senare",
+  "remove": "Ta bort",
+  "slide": "Bild {page} av {total}",
+  "skipped": "Dessa filer hoppades över",
+  "invalid": "Använd stillbilder i JPG, PNG eller WebP på högst 20 MiB, 24 megapixlar och 8 192 pixlar per sida.",
+  "limit": "Använd högst 40 bilder och totalt 40 MiB bearbetade bilder.",
+  "failed": "Presentationen kunde inte skapas. Prova färre bilder."
+}

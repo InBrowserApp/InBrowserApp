@@ -2218,6 +2218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "image-to-png-converter",
   },
   {
+    category: "document",
+    name: "이미지를 PowerPoint로 변환",
+    slug: "image-to-pptx-converter",
+  },
+  {
     category: "image",
     name: "이미지 텍스트 추출 (OCR)",
     slug: "image-to-text-converter",

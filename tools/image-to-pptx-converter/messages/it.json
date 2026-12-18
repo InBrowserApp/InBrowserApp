@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Scegli immagini",
+  "changeFile": "Aggiungi immagini",
+  "dropHint": "Trascina qui una o più immagini",
+  "privacy": "Le immagini rimangono su questo dispositivo.",
+  "format": "Dimensione diapositiva",
+  "wide": "Schermo panoramico (16:9)",
+  "match": "Adatta alla prima immagine",
+  "hint": "Un’immagine per diapositiva, centrata senza ritaglio.",
+  "reading": "Preparazione immagine {page} di {total}…",
+  "saving": "Creazione presentazione…",
+  "cancel": "Annulla",
+  "download": "Scarica PPTX",
+  "clear": "Cancella tutto",
+  "previous": "Sposta prima",
+  "next": "Sposta dopo",
+  "remove": "Rimuovi",
+  "slide": "Diapositiva {page} di {total}",
+  "skipped": "File ignorati",
+  "invalid": "Usa immagini JPG, PNG o WebP statiche fino a 20 MiB, 24 megapixel e 8.192 pixel per lato.",
+  "limit": "Usa fino a 40 immagini e 40 MiB totali di immagini elaborate.",
+  "failed": "Impossibile creare la presentazione. Prova con meno immagini."
+}

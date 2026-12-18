@@ -2218,6 +2218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "image-to-png-converter",
   },
   {
+    category: "document",
+    name: "Resimden PowerPoint’e Dönüştürücü",
+    slug: "image-to-pptx-converter",
+  },
+  {
     category: "image",
     name: "Görselden Metne Dönüştürücü (OCR)",
     slug: "image-to-text-converter",
