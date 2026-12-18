@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "מחשבון יחס החזר חובות להכנסה",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "מחשבון הפרשי צבע Delta E 2000 באצווה",
     slug: "delta-e-2000-calculator",

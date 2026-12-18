@@ -281,6 +281,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dcp-package-checker": () => import("@tool/dcp-package-checker/page"),
   "dds-ktx2-viewer": () => import("@tool/dds-ktx2-viewer/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
+  "debt-to-income-ratio-calculator": () =>
+    import("@tool/debt-to-income-ratio-calculator/page"),
   "delta-e-2000-calculator": () => import("@tool/delta-e-2000-calculator/page"),
   "dem-elevation-profile": () => import("@tool/dem-elevation-profile/page"),
   "density-calculator": () => import("@tool/density-calculator/page"),

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณสัดส่วนภาระหนี้ต่อรายได้",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "คำนวณความต่างสี Delta E 2000 หลายตัวอย่าง",
     slug: "delta-e-2000-calculator",

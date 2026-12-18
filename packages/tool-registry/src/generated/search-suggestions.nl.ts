@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Schuldenlast ten opzichte van inkomen berekenen",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Delta E 2000-calculator voor meerdere kleurmetingen",
     slug: "delta-e-2000-calculator",

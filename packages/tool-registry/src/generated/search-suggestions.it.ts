@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Calcolatore del rapporto rate-reddito",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Calcolatore Delta E 2000 per più campioni",
     slug: "delta-e-2000-calculator",

@@ -28284,6 +28284,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "debt-to-income-ratio-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "debt to income ratio",
+      "DTI calculator",
+      "monthly debt payments",
+      "gross monthly income",
+      "housing ratio",
+      "front-end ratio",
+      "back-end ratio",
+      "mortgage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة مدفوعات الديون إلى الدخل",
+        description:
+          "احسب نسبة مدفوعات الديون وحصة السكن من الدخل الإجمالي. حدد نسبة مستهدفة لتقدير الحد الشهري لدفعة السكن.",
+      },
+      de: {
+        name: "Schuldendienstquote berechnen",
+        description:
+          "Berechne die monatliche Schuldendienstquote und den Wohnkostenanteil am Bruttoeinkommen. Lege eine Zielquote fest, um die maximalen monatlichen Wohnkosten zu schätzen.",
+      },
+      en: {
+        name: "Debt-to-Income Ratio Calculator",
+        description:
+          "Calculate your debt-to-income ratio (DTI) and housing share from gross income and monthly payments. Set a target DTI to estimate a housing payment limit.",
+      },
+      es: {
+        name: "Calculadora de relación deuda-ingresos",
+        description:
+          "Calcula la proporción de pagos mensuales de deuda e ingresos brutos y la parte destinada a vivienda. Fija un objetivo para estimar el límite de pago de vivienda.",
+      },
+      fr: {
+        name: "Calculateur de taux d’endettement",
+        description:
+          "Calculez la part des mensualités de dettes et du logement dans vos revenus bruts. Fixez un taux cible pour estimer une limite de paiement du logement.",
+      },
+      he: {
+        name: "מחשבון יחס החזר חובות להכנסה",
+        description:
+          "חשבו את יחס תשלומי החוב ואת חלק הדיור מתוך ההכנסה ברוטו. הגדירו יחס יעד לאומדן תקרת תשלום הדיור החודשי.",
+      },
+      hi: {
+        name: "ऋण भुगतान और आय अनुपात कैलकुलेटर",
+        description:
+          "सकल आय और मासिक भुगतानों से ऋण भुगतान अनुपात और आवास का हिस्सा निकालें। आवास भुगतान सीमा के अनुमान के लिए लक्ष्य DTI तय करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Cicilan terhadap Pendapatan",
+        description:
+          "Hitung rasio pembayaran utang dan porsi perumahan dari pendapatan bruto bulanan. Tetapkan target DTI untuk memperkirakan batas pembayaran perumahan.",
+      },
+      it: {
+        name: "Calcolatore del rapporto rate-reddito",
+        description:
+          "Calcola la quota delle rate mensili e dell’abitazione sul reddito lordo. Imposta un rapporto obiettivo per stimare il limite di pagamento della casa.",
+      },
+      ja: {
+        name: "返済負担率（DTI）計算機",
+        description:
+          "税引前収入と毎月の支払額から返済負担率（DTI）と住居費の割合を計算。目標DTIを設定して月々の住居費の上限を見積もれます。",
+      },
+      ko: {
+        name: "총부채상환비율 계산기",
+        description:
+          "세전 소득과 월별 납부액으로 총부채상환비율(DTI)과 주거비 비중을 계산하세요. 목표 DTI를 설정해 월 주거비 한도를 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Bayaran Hutang kepada Pendapatan",
+        description:
+          "Kira nisbah bayaran hutang dan bahagian perumahan daripada pendapatan kasar bulanan. Tetapkan sasaran DTI untuk menganggar had bayaran perumahan.",
+      },
+      nl: {
+        name: "Schuldenlast ten opzichte van inkomen berekenen",
+        description:
+          "Bereken het aandeel van verplichte maandelijkse betalingen en woonlasten in je bruto-inkomen. Stel een doelpercentage in voor een geschatte maximale woonbetaling.",
+      },
+      no: {
+        name: "Kalkulator for gjeldsbetaling mot inntekt",
+        description:
+          "Beregn månedlige gjeldsbetalinger og boutgifter som andel av bruttoinntekten. Sett et mål for å anslå en grense for boligbetaling.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika DTI",
+        description:
+          "Oblicz udział miesięcznych płatności i kosztów mieszkaniowych w dochodzie brutto. Ustaw docelowy wskaźnik DTI, aby oszacować limit płatności za mieszkanie.",
+      },
+      pt: {
+        name: "Calculadora de comprometimento da renda com dívidas",
+        description:
+          "Calcule a parcela da renda bruta destinada aos pagamentos mensais de dívidas e à moradia. Defina uma meta para estimar o limite de pagamento da moradia.",
+      },
+      ru: {
+        name: "Калькулятор долговой нагрузки DTI",
+        description:
+          "Рассчитайте долю ежемесячных платежей и расходов на жильё в валовом доходе. Задайте целевой DTI, чтобы оценить предел платежа за жильё.",
+      },
+      sv: {
+        name: "Kalkylator för skuldbetalningar i förhållande till inkomst",
+        description:
+          "Beräkna månatliga skuldbetalningar och boendekostnad som andel av bruttoinkomsten. Ange ett målvärde för att uppskatta en gräns för boendebetalningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณสัดส่วนภาระหนี้ต่อรายได้",
+        description:
+          "คำนวณสัดส่วนภาระหนี้ต่อรายได้ (DTI) และสัดส่วนค่าที่อยู่อาศัยจากรายได้ก่อนหักและยอดชำระรายเดือน ตั้ง DTI เป้าหมายเพื่อประมาณวงเงินค่าที่อยู่อาศัยรายเดือน",
+      },
+      tr: {
+        name: "Borç Ödemesi Gelir Oranı Hesaplayıcı",
+        description:
+          "Aylık borç ödemelerinin ve konut giderinin brüt gelire oranını hesaplayın. Konut ödemesi sınırını tahmin etmek için hedef oran belirleyin.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ nợ trên thu nhập",
+        description:
+          "Tính tỷ lệ khoản trả nợ trên thu nhập (DTI) và tỷ trọng chi phí nhà ở từ thu nhập trước khấu trừ và khoản thanh toán hàng tháng. Đặt DTI mục tiêu để ước tính giới hạn chi phí nhà ở.",
+      },
+      "zh-CN": {
+        name: "债务收入比计算器",
+        description:
+          "根据税前收入和每月还款额计算债务收入比（DTI）及住房支出占比。设置目标 DTI，估算住房月支出上限。",
+      },
+      "zh-TW": {
+        name: "債務收入比計算器",
+        description:
+          "根據稅前收入和每月還款額計算債務收入比（DTI）及住房支出占比。設定目標 DTI，估算住房月支出上限。",
+      },
+    },
+  },
+  {
     slug: "delta-e-2000-calculator",
     category: "web",
     icon: "gauge",

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Kalkylator för skuldbetalningar i förhållande till inkomst",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Beräkna Delta E 2000 för flera färgprov",
     slug: "delta-e-2000-calculator",

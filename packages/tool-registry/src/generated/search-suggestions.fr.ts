@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "Calculateur de taux d’endettement",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Calculateur Delta E 2000 par lots",
     slug: "delta-e-2000-calculator",

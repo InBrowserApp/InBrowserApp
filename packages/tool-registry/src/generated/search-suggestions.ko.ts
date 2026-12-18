@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "finance",
+    name: "총부채상환비율 계산기",
+    slug: "debt-to-income-ratio-calculator",
+  },
+  {
     category: "web",
     name: "Delta E 2000 색차 일괄 계산기",
     slug: "delta-e-2000-calculator",

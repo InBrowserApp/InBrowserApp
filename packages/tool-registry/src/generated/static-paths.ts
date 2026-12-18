@@ -20058,6 +20058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "debt-to-income-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "debt-to-income-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "delta-e-2000-calculator",
     language: "ar",
   },
