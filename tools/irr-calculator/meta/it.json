@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore TIR",
+  "description": "Calcola il tasso interno di rendimento (TIR) di un investimento con flussi di cassa a intervalli regolari. Incolla una colonna di importi per vedere il tasso periodico e il guadagno o la perdita netta."
+}

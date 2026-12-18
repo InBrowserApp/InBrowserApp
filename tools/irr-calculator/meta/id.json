@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator IRR",
+  "description": "Hitung tingkat pengembalian internal (IRR) investasi dengan arus kas berjarak sama. Tempel kolom jumlah untuk melihat tingkat per periode dan laba atau rugi bersih."
+}

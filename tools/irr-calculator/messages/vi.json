@@ -1,0 +1,21 @@
+{
+  "inputs": "Đầu tư",
+  "cost": "Vốn đầu tư ban đầu (số dương)",
+  "flows": "Dòng tiền ròng",
+  "hint": "Nhập một số tiền mỗi kỳ, bắt đầu từ cuối kỳ 1. Dùng 0 cho kỳ không có khoản thanh toán.",
+  "costError": "Nhập vốn đầu tư dương với tối đa 12 chữ số phần nguyên và 2 chữ số thập phân, không có dấu phân cách hàng nghìn.",
+  "lineError": "Kiểm tra dòng {line}. Nhập một số tiền với tối đa 12 chữ số phần nguyên và 2 chữ số thập phân, không có dấu phân cách hàng nghìn. Dùng 0 cho kỳ trống.",
+  "limit": "Dùng tối đa 360 kỳ và 12.000 ký tự.",
+  "missing": "Bao gồm ít nhất một dòng tiền dương sau khoản đầu tư.",
+  "multiple": "Chi phí sau dòng tiền dương có thể dẫn đến nhiều tỷ suất hoặc không có nghiệm. Máy tính này yêu cầu mọi chi phí trước khoản thu đầu tiên.",
+  "clear": "Xóa",
+  "example": "Thử ví dụ",
+  "irr": "Tỷ suất hoàn vốn nội bộ (IRR)",
+  "periodic": "Tỷ suất mỗi kỳ, làm tròn đến bốn chữ số thập phân. Dòng tiền hàng tháng cho tỷ suất tháng.",
+  "empty": "Nhập vốn đầu tư và dòng tiền để tính IRR.",
+  "periods": "Số kỳ",
+  "net": "Lãi hoặc lỗ ròng trước chiết khấu",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

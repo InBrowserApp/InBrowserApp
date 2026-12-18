@@ -2288,6 +2288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ipynb-to-pdf-converter",
   },
   {
+    category: "finance",
+    name: "İç Verim Oranı Hesaplama",
+    slug: "irr-calculator",
+  },
+  {
     category: "text",
     name: "ISBN Doğrulayıcı",
     slug: "isbn-validator",

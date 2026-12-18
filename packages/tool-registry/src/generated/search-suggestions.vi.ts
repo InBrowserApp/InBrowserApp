@@ -2288,6 +2288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ipynb-to-pdf-converter",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ suất hoàn vốn nội bộ",
+    slug: "irr-calculator",
+  },
+  {
     category: "text",
     name: "Trình xác thực ISBN",
     slug: "isbn-validator",

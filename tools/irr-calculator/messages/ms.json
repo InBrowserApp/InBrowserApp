@@ -1,0 +1,21 @@
+{
+  "inputs": "Pelaburan",
+  "cost": "Pelaburan awal (nilai positif)",
+  "flows": "Aliran tunai bersih",
+  "hint": "Masukkan satu amaun bagi setiap tempoh, bermula pada akhir tempoh 1. Gunakan 0 untuk tempoh tanpa bayaran.",
+  "costError": "Masukkan pelaburan positif dengan sehingga 12 digit bulat dan 2 tempat perpuluhan, tanpa pemisah ribu.",
+  "lineError": "Semak baris {line}. Masukkan satu amaun dengan sehingga 12 digit bulat dan 2 tempat perpuluhan, tanpa pemisah ribu. Gunakan 0 untuk tempoh kosong.",
+  "limit": "Gunakan sehingga 360 tempoh dan 12,000 aksara.",
+  "missing": "Sertakan sekurang-kurangnya satu aliran tunai positif selepas pelaburan.",
+  "multiple": "Kos selepas aliran tunai positif boleh menghasilkan beberapa kadar atau tiada kadar. Kalkulator ini memerlukan semua kos sebelum penerimaan pertama.",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "irr": "Kadar pulangan dalaman (IRR)",
+  "periodic": "Kadar setiap tempoh, dibundarkan kepada empat tempat perpuluhan. Aliran tunai bulanan menghasilkan kadar bulanan.",
+  "empty": "Masukkan pelaburan dan aliran tunai untuk mengira IRR.",
+  "periods": "Bilangan tempoh",
+  "net": "Untung atau rugi bersih sebelum pendiskaunan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

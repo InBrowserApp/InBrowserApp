@@ -55,6 +55,8 @@ jobs:
           git diff --exit-code -- packages/tool-registry/src/generated
 
       - name: Typecheck
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
         run: pnpm typecheck
 
       - name: Dep boundaries

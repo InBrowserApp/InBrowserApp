@@ -1,0 +1,21 @@
+{
+  "inputs": "Yatırım",
+  "cost": "Başlangıç yatırımı (pozitif tutar)",
+  "flows": "Net nakit akışları",
+  "hint": "1. dönemin sonundan başlayarak dönem başına bir tutar girin. Ödeme olmayan dönem için 0 kullanın.",
+  "costError": "Binlik ayırıcı olmadan en fazla 12 tam sayı basamağı ve 2 ondalık basamak içeren pozitif bir yatırım girin.",
+  "lineError": "{line}. satırı kontrol edin. Binlik ayırıcı olmadan en fazla 12 tam sayı basamağı ve 2 ondalık basamak içeren bir tutar girin. Boş dönem için 0 kullanın.",
+  "limit": "En fazla 360 dönem ve 12.000 karakter kullanın.",
+  "missing": "Yatırımdan sonra en az bir pozitif nakit akışı ekleyin.",
+  "multiple": "Pozitif nakit akışından sonraki bir maliyet birden fazla orana veya hiç orana yol açmayabilir. Bu hesaplama aracı tüm maliyetlerin ilk tahsilattan önce olmasını gerektirir.",
+  "clear": "Temizle",
+  "example": "Örneği dene",
+  "irr": "İç verim oranı (İVO)",
+  "periodic": "Dönem başına oran, dört ondalık basamağa yuvarlanır. Aylık nakit akışları aylık oran verir.",
+  "empty": "İç verim oranını hesaplamak için yatırımı ve nakit akışlarını girin.",
+  "periods": "Dönem sayısı",
+  "net": "İskonto öncesi net kazanç veya kayıp",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

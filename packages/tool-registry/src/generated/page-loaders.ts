@@ -563,6 +563,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ipv6-address-to-mac-address-converter/page"),
   "ipv6-ula-generator": () => import("@tool/ipv6-ula-generator/page"),
   "ipynb-to-pdf-converter": () => import("@tool/ipynb-to-pdf-converter/page"),
+  "irr-calculator": () => import("@tool/irr-calculator/page"),
   "isbn-validator": () => import("@tool/isbn-validator/page"),
   "iso-viewer": () => import("@tool/iso-viewer/page"),
   "iso-week-number-calculator": () =>

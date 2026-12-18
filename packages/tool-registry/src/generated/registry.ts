@@ -60581,6 +60581,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["notebook-viewer", "notebook-export", "pdf-viewer"],
   },
   {
+    slug: "irr-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "IRR calculator",
+      "internal rate of return",
+      "periodic cash flows",
+      "discount rate",
+      "net present value",
+      "investment return",
+      "capital budgeting",
+      "project finance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل العائد الداخلي",
+        description:
+          "احسب معدل العائد الداخلي (IRR) لاستثمار ذي تدفقات نقدية متساوية الفترات. الصق عمودًا من المبالغ لمعرفة معدل الفترة وصافي الربح أو الخسارة.",
+      },
+      de: {
+        name: "IRR-Rechner",
+        description:
+          "Berechne den internen Zinsfuß (IRR) einer Investition mit Zahlungsströmen in gleichen Zeitabständen. Füge eine Betragsspalte ein, um die Periodenrendite und den Nettogewinn oder -verlust zu sehen.",
+      },
+      en: {
+        name: "IRR Calculator",
+        description:
+          "Calculate the internal rate of return (IRR) for an investment with evenly spaced cash flows. Paste a column of amounts to see the periodic rate and net gain or loss.",
+      },
+      es: {
+        name: "Calculadora de TIR",
+        description:
+          "Calcula la tasa interna de retorno (TIR) de una inversión con flujos de caja a intervalos iguales. Pega una columna de importes para ver la tasa periódica y la ganancia o pérdida neta.",
+      },
+      fr: {
+        name: "Calculateur de TRI",
+        description:
+          "Calculez le taux de rentabilité interne (TRI) d’un investissement avec des flux de trésorerie réguliers. Collez une colonne de montants pour voir le taux périodique et le gain ou la perte nette.",
+      },
+      he: {
+        name: "מחשבון שיעור תשואה פנימי",
+        description:
+          "חשבו שיעור תשואה פנימי (IRR) להשקעה עם תזרימי מזומנים במרווחים שווים. הדביקו עמודת סכומים לקבלת התשואה לתקופה והרווח או ההפסד הנקי.",
+      },
+      hi: {
+        name: "आंतरिक प्रतिफल दर कैलकुलेटर",
+        description:
+          "समान अंतराल वाले नकदी प्रवाह के साथ निवेश की आंतरिक प्रतिफल दर (IRR) निकालें। प्रति अवधि दर और शुद्ध लाभ या हानि देखने के लिए राशियों का कॉलम पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator IRR",
+        description:
+          "Hitung tingkat pengembalian internal (IRR) investasi dengan arus kas berjarak sama. Tempel kolom jumlah untuk melihat tingkat per periode dan laba atau rugi bersih.",
+      },
+      it: {
+        name: "Calcolatore TIR",
+        description:
+          "Calcola il tasso interno di rendimento (TIR) di un investimento con flussi di cassa a intervalli regolari. Incolla una colonna di importi per vedere il tasso periodico e il guadagno o la perdita netta.",
+      },
+      ja: {
+        name: "内部収益率計算機",
+        description:
+          "等間隔のキャッシュフローを持つ投資の内部収益率（IRR）を計算します。金額の列を貼り付け、期間ごとの利回りと純損益を確認できます。",
+      },
+      ko: {
+        name: "내부수익률 계산기",
+        description:
+          "일정한 간격의 현금 흐름이 있는 투자의 내부수익률(IRR)을 계산합니다. 금액 열을 붙여넣어 기간별 수익률과 순이익 또는 손실을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator IRR",
+        description:
+          "Kira kadar pulangan dalaman (IRR) bagi pelaburan dengan aliran tunai pada sela masa yang sama. Tampal lajur amaun untuk melihat kadar setiap tempoh dan untung atau rugi bersih.",
+      },
+      nl: {
+        name: "IRR-calculator",
+        description:
+          "Bereken de interne-opbrengstvoet (IRR) van een investering met kasstromen op gelijke tijdsintervallen. Plak een kolom bedragen om het periodieke rendement en de nettowinst of het nettoverlies te zien.",
+      },
+      no: {
+        name: "IRR-kalkulator",
+        description:
+          "Beregn internrenten (IRR) for en investering med kontantstrømmer med like lange mellomrom. Lim inn en kolonne med beløp for å se periodisk rente og netto gevinst eller tap.",
+      },
+      pl: {
+        name: "Kalkulator IRR",
+        description:
+          "Oblicz wewnętrzną stopę zwrotu (IRR) inwestycji dla przepływów pieniężnych w równych odstępach. Wklej kolumnę kwot, aby poznać stopę za okres i zysk lub stratę netto.",
+      },
+      pt: {
+        name: "Calculadora de TIR",
+        description:
+          "Calcule a taxa interna de retorno (TIR) de um investimento com fluxos de caixa em intervalos iguais. Cole uma coluna de valores para ver a taxa periódica e o ganho ou perda líquida.",
+      },
+      ru: {
+        name: "Калькулятор IRR",
+        description:
+          "Рассчитайте внутреннюю норму доходности (IRR) инвестиций с денежными потоками через равные промежутки. Вставьте столбец сумм, чтобы узнать ставку за период и чистую прибыль или убыток.",
+      },
+      sv: {
+        name: "IRR-kalkylator",
+        description:
+          "Beräkna internräntan (IRR) för en investering med kassaflöden med jämna mellanrum. Klistra in en kolumn med belopp för att se periodräntan och nettovinsten eller förlusten.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราผลตอบแทนภายใน",
+        description:
+          "คำนวณอัตราผลตอบแทนภายใน (IRR) ของการลงทุนที่มีกระแสเงินสดเป็นช่วงเท่ากัน วางคอลัมน์จำนวนเงินเพื่อดูอัตราต่องวดและกำไรหรือขาดทุนสุทธิ",
+      },
+      tr: {
+        name: "İç Verim Oranı Hesaplama",
+        description:
+          "Eşit aralıklı nakit akışlarına sahip bir yatırımın iç verim oranını hesaplayın. Dönemlik oranı ve net kazanç veya kaybı görmek için tutar sütununu yapıştırın.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất hoàn vốn nội bộ",
+        description:
+          "Tính tỷ suất hoàn vốn nội bộ (IRR) của khoản đầu tư có dòng tiền cách đều. Dán một cột số tiền để xem tỷ suất mỗi kỳ và lãi hoặc lỗ ròng.",
+      },
+      "zh-CN": {
+        name: "内部收益率计算器",
+        description:
+          "计算等间隔现金流投资的内部收益率（IRR）。粘贴一列金额，查看每期收益率和净收益或亏损。",
+      },
+      "zh-TW": {
+        name: "內部報酬率計算機",
+        description:
+          "計算等間隔現金流投資的內部報酬率（IRR）。貼上一欄金額，查看每期報酬率和淨收益或虧損。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "npv-calculator",
+      "cagr-calculator",
+      "compound-interest-calculator",
+    ],
+  },
+  {
     slug: "isbn-validator",
     category: "text",
     icon: "file-text",
@@ -193972,6 +194110,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["notebook-document"],
     relatedTools: ["notebook-viewer", "notebook-export", "pdf-viewer"],
+  },
+  "irr-calculator": {
+    slug: "irr-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "IRR calculator",
+      "internal rate of return",
+      "periodic cash flows",
+      "discount rate",
+      "net present value",
+      "investment return",
+      "capital budgeting",
+      "project finance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل العائد الداخلي",
+        description:
+          "احسب معدل العائد الداخلي (IRR) لاستثمار ذي تدفقات نقدية متساوية الفترات. الصق عمودًا من المبالغ لمعرفة معدل الفترة وصافي الربح أو الخسارة.",
+      },
+      de: {
+        name: "IRR-Rechner",
+        description:
+          "Berechne den internen Zinsfuß (IRR) einer Investition mit Zahlungsströmen in gleichen Zeitabständen. Füge eine Betragsspalte ein, um die Periodenrendite und den Nettogewinn oder -verlust zu sehen.",
+      },
+      en: {
+        name: "IRR Calculator",
+        description:
+          "Calculate the internal rate of return (IRR) for an investment with evenly spaced cash flows. Paste a column of amounts to see the periodic rate and net gain or loss.",
+      },
+      es: {
+        name: "Calculadora de TIR",
+        description:
+          "Calcula la tasa interna de retorno (TIR) de una inversión con flujos de caja a intervalos iguales. Pega una columna de importes para ver la tasa periódica y la ganancia o pérdida neta.",
+      },
+      fr: {
+        name: "Calculateur de TRI",
+        description:
+          "Calculez le taux de rentabilité interne (TRI) d’un investissement avec des flux de trésorerie réguliers. Collez une colonne de montants pour voir le taux périodique et le gain ou la perte nette.",
+      },
+      he: {
+        name: "מחשבון שיעור תשואה פנימי",
+        description:
+          "חשבו שיעור תשואה פנימי (IRR) להשקעה עם תזרימי מזומנים במרווחים שווים. הדביקו עמודת סכומים לקבלת התשואה לתקופה והרווח או ההפסד הנקי.",
+      },
+      hi: {
+        name: "आंतरिक प्रतिफल दर कैलकुलेटर",
+        description:
+          "समान अंतराल वाले नकदी प्रवाह के साथ निवेश की आंतरिक प्रतिफल दर (IRR) निकालें। प्रति अवधि दर और शुद्ध लाभ या हानि देखने के लिए राशियों का कॉलम पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator IRR",
+        description:
+          "Hitung tingkat pengembalian internal (IRR) investasi dengan arus kas berjarak sama. Tempel kolom jumlah untuk melihat tingkat per periode dan laba atau rugi bersih.",
+      },
+      it: {
+        name: "Calcolatore TIR",
+        description:
+          "Calcola il tasso interno di rendimento (TIR) di un investimento con flussi di cassa a intervalli regolari. Incolla una colonna di importi per vedere il tasso periodico e il guadagno o la perdita netta.",
+      },
+      ja: {
+        name: "内部収益率計算機",
+        description:
+          "等間隔のキャッシュフローを持つ投資の内部収益率（IRR）を計算します。金額の列を貼り付け、期間ごとの利回りと純損益を確認できます。",
+      },
+      ko: {
+        name: "내부수익률 계산기",
+        description:
+          "일정한 간격의 현금 흐름이 있는 투자의 내부수익률(IRR)을 계산합니다. 금액 열을 붙여넣어 기간별 수익률과 순이익 또는 손실을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator IRR",
+        description:
+          "Kira kadar pulangan dalaman (IRR) bagi pelaburan dengan aliran tunai pada sela masa yang sama. Tampal lajur amaun untuk melihat kadar setiap tempoh dan untung atau rugi bersih.",
+      },
+      nl: {
+        name: "IRR-calculator",
+        description:
+          "Bereken de interne-opbrengstvoet (IRR) van een investering met kasstromen op gelijke tijdsintervallen. Plak een kolom bedragen om het periodieke rendement en de nettowinst of het nettoverlies te zien.",
+      },
+      no: {
+        name: "IRR-kalkulator",
+        description:
+          "Beregn internrenten (IRR) for en investering med kontantstrømmer med like lange mellomrom. Lim inn en kolonne med beløp for å se periodisk rente og netto gevinst eller tap.",
+      },
+      pl: {
+        name: "Kalkulator IRR",
+        description:
+          "Oblicz wewnętrzną stopę zwrotu (IRR) inwestycji dla przepływów pieniężnych w równych odstępach. Wklej kolumnę kwot, aby poznać stopę za okres i zysk lub stratę netto.",
+      },
+      pt: {
+        name: "Calculadora de TIR",
+        description:
+          "Calcule a taxa interna de retorno (TIR) de um investimento com fluxos de caixa em intervalos iguais. Cole uma coluna de valores para ver a taxa periódica e o ganho ou perda líquida.",
+      },
+      ru: {
+        name: "Калькулятор IRR",
+        description:
+          "Рассчитайте внутреннюю норму доходности (IRR) инвестиций с денежными потоками через равные промежутки. Вставьте столбец сумм, чтобы узнать ставку за период и чистую прибыль или убыток.",
+      },
+      sv: {
+        name: "IRR-kalkylator",
+        description:
+          "Beräkna internräntan (IRR) för en investering med kassaflöden med jämna mellanrum. Klistra in en kolumn med belopp för att se periodräntan och nettovinsten eller förlusten.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราผลตอบแทนภายใน",
+        description:
+          "คำนวณอัตราผลตอบแทนภายใน (IRR) ของการลงทุนที่มีกระแสเงินสดเป็นช่วงเท่ากัน วางคอลัมน์จำนวนเงินเพื่อดูอัตราต่องวดและกำไรหรือขาดทุนสุทธิ",
+      },
+      tr: {
+        name: "İç Verim Oranı Hesaplama",
+        description:
+          "Eşit aralıklı nakit akışlarına sahip bir yatırımın iç verim oranını hesaplayın. Dönemlik oranı ve net kazanç veya kaybı görmek için tutar sütununu yapıştırın.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất hoàn vốn nội bộ",
+        description:
+          "Tính tỷ suất hoàn vốn nội bộ (IRR) của khoản đầu tư có dòng tiền cách đều. Dán một cột số tiền để xem tỷ suất mỗi kỳ và lãi hoặc lỗ ròng.",
+      },
+      "zh-CN": {
+        name: "内部收益率计算器",
+        description:
+          "计算等间隔现金流投资的内部收益率（IRR）。粘贴一列金额，查看每期收益率和净收益或亏损。",
+      },
+      "zh-TW": {
+        name: "內部報酬率計算機",
+        description:
+          "計算等間隔現金流投資的內部報酬率（IRR）。貼上一欄金額，查看每期報酬率和淨收益或虧損。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "npv-calculator",
+      "cagr-calculator",
+      "compound-interest-calculator",
+    ],
   },
   "isbn-validator": {
     slug: "isbn-validator",

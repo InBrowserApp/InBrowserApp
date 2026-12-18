@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator IRR",
+  "description": "Oblicz wewnętrzną stopę zwrotu (IRR) inwestycji dla przepływów pieniężnych w równych odstępach. Wklej kolumnę kwot, aby poznać stopę za okres i zysk lub stratę netto."
+}

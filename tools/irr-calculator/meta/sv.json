@@ -1,0 +1,4 @@
+{
+  "name": "IRR-kalkylator",
+  "description": "Beräkna internräntan (IRR) för en investering med kassaflöden med jämna mellanrum. Klistra in en kolumn med belopp för att se periodräntan och nettovinsten eller förlusten."
+}

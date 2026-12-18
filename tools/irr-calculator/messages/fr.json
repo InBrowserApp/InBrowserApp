@@ -1,0 +1,21 @@
+{
+  "inputs": "Investissement",
+  "cost": "Investissement initial (montant positif)",
+  "flows": "Flux de trésorerie nets",
+  "hint": "Saisissez un montant par période, à partir de la fin de la période 1. Utilisez 0 pour une période sans paiement.",
+  "costError": "Saisissez un investissement positif de 12 chiffres entiers et 2 décimales au maximum, sans séparateur de milliers.",
+  "lineError": "Vérifiez la ligne {line}. Saisissez un montant de 12 chiffres entiers et 2 décimales au maximum, sans séparateur de milliers. Utilisez 0 pour une période vide.",
+  "limit": "Utilisez au maximum 360 périodes et 12 000 caractères.",
+  "missing": "Incluez au moins un flux de trésorerie positif après l’investissement.",
+  "multiple": "Une dépense après un flux positif peut produire plusieurs taux ou aucun. Ce calculateur exige que toutes les dépenses précèdent le premier encaissement.",
+  "clear": "Effacer",
+  "example": "Essayer l’exemple",
+  "irr": "Taux de rentabilité interne (TRI)",
+  "periodic": "Taux par période, arrondi à quatre décimales. Des flux mensuels donnent un taux mensuel.",
+  "empty": "Saisissez l’investissement et les flux pour calculer le TRI.",
+  "periods": "Nombre de périodes",
+  "net": "Gain ou perte nette avant actualisation",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

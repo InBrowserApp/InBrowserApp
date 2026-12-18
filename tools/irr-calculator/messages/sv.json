@@ -1,0 +1,21 @@
+{
+  "inputs": "Investering",
+  "cost": "Grundinvestering (positivt belopp)",
+  "flows": "Nettokassaflöden",
+  "hint": "Ange ett belopp per period, med början vid slutet av period 1. Använd 0 för en period utan betalning.",
+  "costError": "Ange en positiv investering med högst 12 heltalssiffror och 2 decimaler, utan tusentalsavgränsare.",
+  "lineError": "Kontrollera rad {line}. Ange ett belopp med högst 12 heltalssiffror och 2 decimaler, utan tusentalsavgränsare. Använd 0 för en tom period.",
+  "limit": "Använd högst 360 perioder och 12 000 tecken.",
+  "missing": "Ange minst ett positivt kassaflöde efter investeringen.",
+  "multiple": "En utbetalning efter ett positivt kassaflöde kan ge flera räntor eller ingen alls. Kalkylatorn kräver alla utbetalningar före den första inbetalningen.",
+  "clear": "Rensa",
+  "example": "Prova exempel",
+  "irr": "Internränta (IRR)",
+  "periodic": "Ränta per period, avrundad till fyra decimaler. Månatliga kassaflöden ger en månadsränta.",
+  "empty": "Ange investering och kassaflöden för att beräkna IRR.",
+  "periods": "Antal perioder",
+  "net": "Nettovinst eller förlust före diskontering",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

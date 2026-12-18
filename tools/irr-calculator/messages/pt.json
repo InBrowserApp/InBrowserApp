@@ -1,0 +1,21 @@
+{
+  "inputs": "Investimento",
+  "cost": "Investimento inicial (valor positivo)",
+  "flows": "Fluxos de caixa líquidos",
+  "hint": "Insira um valor por período, começando no fim do período 1. Use 0 para um período sem pagamento.",
+  "costError": "Insira um investimento positivo com até 12 dígitos inteiros e 2 casas decimais, sem separadores de milhar.",
+  "lineError": "Verifique a linha {line}. Insira um valor com até 12 dígitos inteiros e 2 casas decimais, sem separadores de milhar. Use 0 para um período vazio.",
+  "limit": "Use até 360 períodos e 12.000 caracteres.",
+  "missing": "Inclua pelo menos um fluxo de caixa positivo após o investimento.",
+  "multiple": "Um custo após um fluxo positivo pode gerar várias taxas ou nenhuma. Esta calculadora exige todos os custos antes do primeiro recebimento.",
+  "clear": "Limpar",
+  "example": "Testar exemplo",
+  "irr": "Taxa interna de retorno (TIR)",
+  "periodic": "Taxa por período, arredondada a quatro casas decimais. Fluxos mensais geram uma taxa mensal.",
+  "empty": "Insira o investimento e os fluxos para calcular a TIR.",
+  "periods": "Número de períodos",
+  "net": "Ganho ou perda líquida antes do desconto",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

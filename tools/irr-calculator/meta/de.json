@@ -1,0 +1,4 @@
+{
+  "name": "IRR-Rechner",
+  "description": "Berechne den internen Zinsfuß (IRR) einer Investition mit Zahlungsströmen in gleichen Zeitabständen. Füge eine Betragsspalte ein, um die Periodenrendite und den Nettogewinn oder -verlust zu sehen."
+}

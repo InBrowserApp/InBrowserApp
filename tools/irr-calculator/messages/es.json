@@ -1,0 +1,21 @@
+{
+  "inputs": "Inversión",
+  "cost": "Inversión inicial (importe positivo)",
+  "flows": "Flujos de caja netos",
+  "hint": "Introduce un importe por período, comenzando al final del período 1. Usa 0 para un período sin pago.",
+  "costError": "Introduce una inversión positiva de hasta 12 dígitos enteros y 2 decimales, sin separadores de miles.",
+  "lineError": "Revisa la línea {line}. Introduce un importe de hasta 12 dígitos enteros y 2 decimales, sin separadores de miles. Usa 0 para un período vacío.",
+  "limit": "Usa hasta 360 períodos y 12.000 caracteres.",
+  "missing": "Incluye al menos un flujo de caja positivo después de la inversión.",
+  "multiple": "Un gasto después de un flujo positivo puede dar lugar a varias tasas o a ninguna. Esta calculadora requiere que todos los gastos precedan al primer cobro.",
+  "clear": "Borrar",
+  "example": "Probar ejemplo",
+  "irr": "Tasa interna de retorno (TIR)",
+  "periodic": "Tasa por período, redondeada a cuatro decimales. Los flujos mensuales dan una tasa mensual.",
+  "empty": "Introduce la inversión y los flujos para calcular la TIR.",
+  "periods": "Número de períodos",
+  "net": "Ganancia o pérdida neta sin descontar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de TIR",
+  "description": "Calcule a taxa interna de retorno (TIR) de um investimento com fluxos de caixa em intervalos iguais. Cole uma coluna de valores para ver a taxa periódica e o ganho ou perda líquida."
+}

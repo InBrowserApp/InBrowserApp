@@ -1,0 +1,4 @@
+{
+  "name": "IRR Calculator",
+  "description": "Calculate the internal rate of return (IRR) for an investment with evenly spaced cash flows. Paste a column of amounts to see the periodic rate and net gain or loss."
+}

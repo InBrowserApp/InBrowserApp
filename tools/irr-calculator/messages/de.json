@@ -1,0 +1,21 @@
+{
+  "inputs": "Investition",
+  "cost": "Anfangsinvestition (positiver Betrag)",
+  "flows": "Nettozahlungen",
+  "hint": "Gib einen Betrag pro Periode ein, beginnend am Ende von Periode 1. Verwende 0 für eine Periode ohne Zahlung.",
+  "costError": "Gib eine positive Investition mit höchstens 12 Vorkomma- und 2 Nachkommastellen ohne Tausendertrennzeichen ein.",
+  "lineError": "Prüfe Zeile {line}. Gib einen Betrag mit höchstens 12 Vorkomma- und 2 Nachkommastellen ohne Tausendertrennzeichen ein. Verwende 0 für eine Periode ohne Zahlung.",
+  "limit": "Verwende höchstens 360 Perioden und 12.000 Zeichen.",
+  "missing": "Gib nach der Investition mindestens eine positive Zahlung ein.",
+  "multiple": "Eine Ausgabe nach einer positiven Zahlung kann mehrere oder keine Renditen ergeben. Dieser Rechner verlangt alle Ausgaben vor der ersten Einnahme.",
+  "clear": "Löschen",
+  "example": "Beispiel ausprobieren",
+  "irr": "Interner Zinsfuß (IRR)",
+  "periodic": "Rendite pro Periode, auf vier Nachkommastellen gerundet. Monatliche Zahlungsströme ergeben eine Monatsrendite.",
+  "empty": "Gib die Investition und Zahlungsströme zur Berechnung des IRR ein.",
+  "periods": "Anzahl der Perioden",
+  "net": "Nettogewinn oder -verlust vor Abzinsung",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

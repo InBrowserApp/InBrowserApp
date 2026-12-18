@@ -1,0 +1,21 @@
+{
+  "inputs": "Investering",
+  "cost": "Startinvestering (positivt beløp)",
+  "flows": "Netto kontantstrømmer",
+  "hint": "Skriv inn ett beløp per periode, fra slutten av periode 1. Bruk 0 for en periode uten betaling.",
+  "costError": "Skriv inn en positiv investering med opptil 12 heltallssifre og 2 desimaler, uten tusenskilletegn.",
+  "lineError": "Kontroller linje {line}. Skriv inn ett beløp med opptil 12 heltallssifre og 2 desimaler, uten tusenskilletegn. Bruk 0 for en tom periode.",
+  "limit": "Bruk opptil 360 perioder og 12 000 tegn.",
+  "missing": "Ta med minst én positiv kontantstrøm etter investeringen.",
+  "multiple": "En utbetaling etter en positiv kontantstrøm kan gi flere renter eller ingen. Kalkulatoren krever alle utbetalinger før første innbetaling.",
+  "clear": "Tøm",
+  "example": "Prøv eksempel",
+  "irr": "Internrente (IRR)",
+  "periodic": "Rente per periode, avrundet til fire desimaler. Månedlige kontantstrømmer gir månedlig rente.",
+  "empty": "Skriv inn investeringen og kontantstrømmene for å beregne IRR.",
+  "periods": "Antall perioder",
+  "net": "Netto gevinst eller tap før diskontering",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

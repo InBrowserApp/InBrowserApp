@@ -2288,6 +2288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ipynb-to-pdf-converter",
   },
   {
+    category: "finance",
+    name: "आंतरिक प्रतिफल दर कैलकुलेटर",
+    slug: "irr-calculator",
+  },
+  {
     category: "text",
     name: "ISBN सत्यापनकर्ता",
     slug: "isbn-validator",

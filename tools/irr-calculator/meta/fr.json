@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de TRI",
+  "description": "Calculez le taux de rentabilité interne (TRI) d’un investissement avec des flux de trésorerie réguliers. Collez une colonne de montants pour voir le taux périodique et le gain ou la perte nette."
+}

@@ -1,0 +1,21 @@
+{
+  "inputs": "Investasi",
+  "cost": "Investasi awal (nilai positif)",
+  "flows": "Arus kas bersih",
+  "hint": "Masukkan satu jumlah per periode, mulai dari akhir periode 1. Gunakan 0 untuk periode tanpa pembayaran.",
+  "costError": "Masukkan investasi positif dengan maksimal 12 digit bilangan bulat dan 2 tempat desimal, tanpa pemisah ribuan.",
+  "lineError": "Periksa baris {line}. Masukkan satu jumlah dengan maksimal 12 digit bilangan bulat dan 2 tempat desimal, tanpa pemisah ribuan. Gunakan 0 untuk periode kosong.",
+  "limit": "Gunakan hingga 360 periode dan 12.000 karakter.",
+  "missing": "Sertakan setidaknya satu arus kas positif setelah investasi.",
+  "multiple": "Biaya setelah arus kas positif dapat menghasilkan beberapa tingkat atau tidak ada. Kalkulator ini mengharuskan semua biaya sebelum penerimaan pertama.",
+  "clear": "Hapus",
+  "example": "Coba contoh",
+  "irr": "Tingkat pengembalian internal (IRR)",
+  "periodic": "Tingkat per periode, dibulatkan ke empat tempat desimal. Arus kas bulanan menghasilkan tingkat bulanan.",
+  "empty": "Masukkan investasi dan arus kas untuk menghitung IRR.",
+  "periods": "Jumlah periode",
+  "net": "Laba atau rugi bersih sebelum didiskontokan",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
