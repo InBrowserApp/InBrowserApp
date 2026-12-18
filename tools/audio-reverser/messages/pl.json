@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik audio tutaj",
+  "privacy": "Dźwięk pozostaje na Twoim urządzeniu.",
+  "limits": "Mono lub stereo · Do 5 minut · Do 48 kHz",
+  "example": "Wypróbuj dźwięk z trzema tonami",
+  "processing": "Odwracanie dźwięku…",
+  "cancel": "Anuluj",
+  "ready": "Odwrócony dźwięk jest gotowy.",
+  "original": "Oryginał",
+  "reversed": "Odwrócony",
+  "download": "Pobierz odwrócony WAV",
+  "error": "Nie udało się odwrócić pliku. Spróbuj innego nagrania lub przekonwertuj je do WAV.",
+  "unsupported": "Wybierz dźwięk mono lub stereo o częstotliwości do 48 kHz.",
+  "tooLong": "Nagranie trwa ponad 5 minut. Najpierw je przytnij lub wybierz krótszy fragment.",
+  "noPreview": "Przeglądarka nie może odtworzyć oryginalnego pliku. Nadal możesz odsłuchać odwrócony WAV."
+}

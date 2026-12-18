@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio Reverser",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Audio Silence Remover",
     slug: "audio-silence-remover",
   },

@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音声逆再生ツール",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "音声の無音部分を削除",
     slug: "audio-silence-remover",
   },

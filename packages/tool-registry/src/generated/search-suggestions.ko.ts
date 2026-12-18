@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "오디오 역재생 도구",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "오디오 무음 제거",
     slug: "audio-silence-remover",
   },

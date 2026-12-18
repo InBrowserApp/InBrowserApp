@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choisir un fichier audio",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez un fichier audio ici",
+  "privacy": "L’audio reste sur votre appareil.",
+  "limits": "Mono ou stéréo · 5 minutes maximum · 48 kHz maximum",
+  "example": "Essayer un carillon à trois notes",
+  "processing": "Inversion de l’audio…",
+  "cancel": "Annuler",
+  "ready": "L’audio inversé est prêt.",
+  "original": "Original",
+  "reversed": "Inversé",
+  "download": "Télécharger le WAV inversé",
+  "error": "Impossible d’inverser ce fichier. Essayez un autre enregistrement ou convertissez-le en WAV.",
+  "unsupported": "Choisissez un audio mono ou stéréo à 48 kHz maximum.",
+  "tooLong": "Cet enregistrement dépasse 5 minutes. Coupez-le d’abord ou choisissez un extrait plus court.",
+  "noPreview": "Votre navigateur ne peut pas lire le fichier original. Vous pouvez tout de même écouter le WAV inversé."
+}

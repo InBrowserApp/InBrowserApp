@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Ters Çevirme",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Ses Kaydından Sessizliği Kaldırma",
     slug: "audio-silence-remover",
   },

@@ -5,6 +5,7 @@ export {
   FlipHorizontal2,
   FlipVertical2,
   RotateCcw,
+  Rewind,
   RotateCw,
   Dot,
   DraftingCompass,

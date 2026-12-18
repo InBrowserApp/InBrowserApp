@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ऑडियो उलटें",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "ऑडियो से लंबी चुप्पियाँ हटाएँ",
     slug: "audio-silence-remover",
   },

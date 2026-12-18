@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇音訊檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將音訊檔案拖曳到此處",
+  "privacy": "音訊保留在您的裝置上。",
+  "limits": "單聲道或立體聲 · 最長 5 分鐘 · 最高 48 kHz",
+  "example": "試試三音符範例",
+  "processing": "正在倒放音訊…",
+  "cancel": "取消",
+  "ready": "倒放音訊已準備好。",
+  "original": "原始音訊",
+  "reversed": "倒放音訊",
+  "download": "下載倒放的 WAV",
+  "error": "無法倒放此檔案。請嘗試其他錄音或將其轉換為 WAV。",
+  "unsupported": "請選擇 48 kHz 或以下的單聲道或立體聲音訊。",
+  "tooLong": "錄音超過 5 分鐘。請先剪輯或選擇較短的片段。",
+  "noPreview": "瀏覽器無法播放原始檔案，您仍可聆聽倒放的 WAV。"
+}

@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Odwracanie dźwięku",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Usuwanie ciszy z nagrań",
     slug: "audio-silence-remover",
   },

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Audio stays on your device.",
+  "limits": "Mono or stereo · Up to 5 minutes · Up to 48 kHz",
+  "example": "Try a three-note chime",
+  "processing": "Reversing audio…",
+  "cancel": "Cancel",
+  "ready": "Reversed audio is ready.",
+  "original": "Original",
+  "reversed": "Reversed",
+  "download": "Download reversed WAV",
+  "error": "Could not reverse this file. Try a different recording or convert it to WAV.",
+  "unsupported": "Choose mono or stereo audio at 48 kHz or lower.",
+  "tooLong": "This recording exceeds 5 minutes. Trim it first or choose a shorter clip.",
+  "noPreview": "Your browser cannot play the original file. You can still listen to the reversed WAV."
+}

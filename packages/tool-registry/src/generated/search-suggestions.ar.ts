@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "عكس الصوت",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "إزالة الصمت من الصوت",
     slug: "audio-silence-remover",
   },

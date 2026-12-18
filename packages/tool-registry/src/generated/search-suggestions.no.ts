@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Snu lyd",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Fjern stillhet fra lyd",
     slug: "audio-silence-remover",
   },

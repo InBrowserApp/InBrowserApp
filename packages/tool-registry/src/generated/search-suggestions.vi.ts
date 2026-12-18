@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Công cụ đảo ngược âm thanh",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Cắt khoảng lặng trong âm thanh",
     slug: "audio-silence-remover",
   },

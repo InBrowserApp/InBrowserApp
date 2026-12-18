@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Datei ändern",
+  "dropHint": "Oder eine Audiodatei hier ablegen",
+  "privacy": "Die Audiodatei bleibt auf deinem Gerät.",
+  "limits": "Mono oder Stereo · Bis zu 5 Minuten · Bis zu 48 kHz",
+  "example": "Dreiklang ausprobieren",
+  "processing": "Audio wird umgekehrt…",
+  "cancel": "Abbrechen",
+  "ready": "Umgekehrtes Audio ist bereit.",
+  "original": "Original",
+  "reversed": "Umgekehrt",
+  "download": "Umgekehrtes WAV herunterladen",
+  "error": "Die Datei konnte nicht umgekehrt werden. Versuche eine andere Aufnahme oder wandle sie in WAV um.",
+  "unsupported": "Wähle Mono- oder Stereo-Audio mit höchstens 48 kHz.",
+  "tooLong": "Diese Aufnahme ist länger als 5 Minuten. Schneide sie zuerst zu oder wähle einen kürzeren Ausschnitt.",
+  "noPreview": "Dein Browser kann die Originaldatei nicht abspielen. Das umgekehrte WAV kannst du dennoch anhören."
+}

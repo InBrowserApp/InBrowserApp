@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio omkeren",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "Stiltes uit audio verwijderen",
     slug: "audio-silence-remover",
   },

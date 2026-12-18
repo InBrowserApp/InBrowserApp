@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Kies een audiobestand",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Of zet hier een audiobestand neer",
+  "privacy": "De audio blijft op je apparaat.",
+  "limits": "Mono of stereo · Maximaal 5 minuten · Maximaal 48 kHz",
+  "example": "Probeer een geluid met drie tonen",
+  "processing": "Audio omkeren…",
+  "cancel": "Annuleren",
+  "ready": "De omgekeerde audio is klaar.",
+  "original": "Origineel",
+  "reversed": "Omgekeerd",
+  "download": "Omgekeerde WAV downloaden",
+  "error": "Dit bestand kon niet worden omgekeerd. Probeer een andere opname of converteer deze naar WAV.",
+  "unsupported": "Kies mono- of stereoaudio van maximaal 48 kHz.",
+  "tooLong": "Deze opname duurt langer dan 5 minuten. Knip haar eerst bij of kies een korter fragment.",
+  "noPreview": "Je browser kan het oorspronkelijke bestand niet afspelen. Je kunt de omgekeerde WAV wel beluisteren."
+}

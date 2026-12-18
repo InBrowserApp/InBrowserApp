@@ -274,6 +274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องมือเล่นเสียงย้อนกลับ",
+    slug: "audio-reverser",
+  },
+  {
+    category: "audio",
     name: "ตัดช่วงเงียบในไฟล์เสียง",
     slug: "audio-silence-remover",
   },
