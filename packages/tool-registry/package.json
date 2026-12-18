@@ -182,6 +182,7 @@
     "@tool/compound-interest-calculator": "workspace:*",
     "@tool/concrete-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",
+    "@tool/coordinate-plane-generator": "workspace:*",
     "@tool/countdown-to-date": "workspace:*",
     "@tool/crc-checksum-calculator": "workspace:*",
     "@tool/create-fillable-pdf": "workspace:*",

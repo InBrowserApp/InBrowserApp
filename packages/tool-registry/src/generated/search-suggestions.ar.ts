@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "منشئ المستوى الإحداثي",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "العد التنازلي إلى تاريخ",
     slug: "countdown-to-date",

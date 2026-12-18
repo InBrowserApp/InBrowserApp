@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Générateur de repère cartésien",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Compte à rebours jusqu’à une date",
     slug: "countdown-to-date",

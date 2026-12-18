@@ -1,0 +1,4 @@
+{
+  "name": "Generator Bidang Koordinat",
+  "description": "Cetak kisi koordinat kosong dengan sumbu x dan y. Pilih satu atau empat kuadran, sesuaikan rentang dan angka, lalu unduh PDF A4 atau Letter atau satu SVG."
+}

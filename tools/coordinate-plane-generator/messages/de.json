@@ -1,0 +1,23 @@
+{
+  "quadrants": "Quadranten",
+  "four": "Alle vier Quadranten",
+  "first": "Erster Quadrant",
+  "range": "Bereich auf beiden Achsen",
+  "numbers": "Achsenbeschriftung",
+  "auto": "Automatisch",
+  "fives": "Alle 5 Einheiten",
+  "none": "Keine Zahlen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "copies": "Gitter pro Seite",
+  "pdf": "PDF herunterladen",
+  "svg": "SVG herunterladen",
+  "preparing": "PDF wird vorbereitet…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "preview": "Vorschau eines Gitters",
+  "spacing": "Ein Kästchen entspricht 1 Einheit. Zahlen stehen im Abstand von {step} Einheiten.",
+  "every": "Ein Kästchen entspricht 1 Einheit. Jede Einheit ist beschriftet.",
+  "blank": "Ein Kästchen entspricht 1 Einheit. Die Achsen haben keine Zahlen.",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern"
+}

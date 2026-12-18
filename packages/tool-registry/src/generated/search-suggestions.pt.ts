@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Gerador de plano cartesiano",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Contagem regressiva para uma data",
     slug: "countdown-to-date",

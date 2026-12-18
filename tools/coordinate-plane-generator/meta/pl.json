@@ -1,0 +1,4 @@
+{
+  "name": "Generator układu współrzędnych",
+  "description": "Drukuj puste siatki współrzędnych z osiami x i y. Wybierz jedną lub cztery ćwiartki, dostosuj zakres i liczby oraz pobierz PDF A4 lub Letter albo pojedynczy SVG."
+}

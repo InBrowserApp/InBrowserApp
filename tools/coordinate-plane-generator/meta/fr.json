@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de repère cartésien",
+  "description": "Imprimez des grilles de coordonnées vierges avec axes x et y. Choisissez un ou quatre quadrants, réglez l’étendue et la numérotation, puis téléchargez un PDF A4 ou Lettre ou un SVG."
+}

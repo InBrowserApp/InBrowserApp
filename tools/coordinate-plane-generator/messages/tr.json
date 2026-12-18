@@ -1,0 +1,23 @@
+{
+  "quadrants": "Bölgeler",
+  "four": "Dört bölgenin tamamı",
+  "first": "Birinci bölge",
+  "range": "Her iki eksende aralık",
+  "numbers": "Eksen sayıları",
+  "auto": "Otomatik",
+  "fives": "Her 5 birimde",
+  "none": "Sayı yok",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "copies": "Sayfa başına ızgara",
+  "pdf": "PDF indir",
+  "svg": "SVG indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Yeniden deneyin.",
+  "preview": "Tek ızgara önizlemesi",
+  "spacing": "Bir kare 1 birimdir. Sayılar her {step} birimde gösterilir.",
+  "every": "Bir kare 1 birimdir. Her birim numaralandırılır.",
+  "blank": "Bir kare 1 birimdir. Eksenlerde sayı yoktur.",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
+}

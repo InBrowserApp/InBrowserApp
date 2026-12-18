@@ -1,0 +1,23 @@
+{
+  "quadrants": "Kwadranten",
+  "four": "Alle vier kwadranten",
+  "first": "Eerste kwadrant",
+  "range": "Bereik op beide assen",
+  "numbers": "Getallen op de assen",
+  "auto": "Automatisch",
+  "fives": "Elke 5 eenheden",
+  "none": "Geen getallen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "copies": "Roosters per pagina",
+  "pdf": "PDF downloaden",
+  "svg": "SVG downloaden",
+  "preparing": "PDF voorbereiden…",
+  "failed": "De PDF kon niet worden gemaakt. Probeer het opnieuw.",
+  "preview": "Voorbeeld van één rooster",
+  "spacing": "Eén vakje is 1 eenheid. Getallen staan op afstanden van {step} eenheden.",
+  "every": "Eén vakje is 1 eenheid. Elke eenheid heeft een getal.",
+  "blank": "Eén vakje is 1 eenheid. De assen hebben geen getallen.",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
+}

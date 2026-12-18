@@ -1,0 +1,4 @@
+{
+  "name": "Penjana Satah Koordinat",
+  "description": "Cetak grid koordinat kosong dengan paksi x dan y. Pilih satu atau empat kuadran, laraskan julat dan nombor, kemudian muat turun PDF A4 atau Letter atau satu SVG."
+}

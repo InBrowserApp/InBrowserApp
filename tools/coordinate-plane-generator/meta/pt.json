@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de plano cartesiano",
+  "description": "Imprima grades de coordenadas em branco com eixos x e y. Escolha um ou quatro quadrantes, ajuste o intervalo e os números e baixe um PDF A4 ou Carta ou um SVG."
+}

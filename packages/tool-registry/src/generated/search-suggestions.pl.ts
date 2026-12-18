@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Generator układu współrzędnych",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Odliczanie do daty",
     slug: "countdown-to-date",

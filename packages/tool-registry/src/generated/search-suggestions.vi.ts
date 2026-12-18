@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "math",
+    name: "Công cụ tạo mặt phẳng tọa độ",
+    slug: "coordinate-plane-generator",
+  },
+  {
     category: "time",
     name: "Đếm ngược đến một ngày",
     slug: "countdown-to-date",
