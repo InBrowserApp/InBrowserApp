@@ -1,0 +1,19 @@
+{
+  "dividend": "Dividend",
+  "divisor": "Divisor",
+  "quotient": "Kvot",
+  "remainder": "Rest",
+  "clear": "Rensa",
+  "example": "Använd exempel",
+  "invalid": "Använd 1 till 12 siffror utan avgränsare.",
+  "zero": "Divisorn kan inte vara noll.",
+  "check": "Kontroll",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "diagram": "Uppställd division",
+  "steps": "Steg för steg",
+  "start": "Börja med {part}.",
+  "bring": "Ta ner {digit} så att du får {part}.",
+  "write": "Skriv {digit} i kvoten."
+}

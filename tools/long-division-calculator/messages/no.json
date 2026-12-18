@@ -1,0 +1,19 @@
+{
+  "dividend": "Dividend",
+  "divisor": "Divisor",
+  "quotient": "Kvotient",
+  "remainder": "Rest",
+  "clear": "Tøm",
+  "example": "Bruk eksempel",
+  "invalid": "Bruk 1 til 12 sifre uten skilletegn.",
+  "zero": "Divisor kan ikke være null.",
+  "check": "Kontroll",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "diagram": "Skriftlig divisjon",
+  "steps": "Steg for steg",
+  "start": "Start med {part}.",
+  "bring": "Ta ned {digit} slik at du får {part}.",
+  "write": "Skriv {digit} i kvotienten."
+}

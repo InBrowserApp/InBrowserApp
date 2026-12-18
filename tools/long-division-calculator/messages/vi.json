@@ -1,0 +1,19 @@
+{
+  "dividend": "Số bị chia",
+  "divisor": "Số chia",
+  "quotient": "Thương",
+  "remainder": "Số dư",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "invalid": "Nhập 1 đến 12 chữ số, không có dấu phân cách.",
+  "zero": "Số chia không thể bằng không.",
+  "check": "Kiểm tra",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "diagram": "Phép chia đặt tính",
+  "steps": "Từng bước",
+  "start": "Bắt đầu với {part}.",
+  "bring": "Hạ {digit} được {part}.",
+  "write": "Viết {digit} vào thương."
+}

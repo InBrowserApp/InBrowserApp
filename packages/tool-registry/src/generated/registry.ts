@@ -71346,6 +71346,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "long-division-calculator",
+    category: "math",
+    icon: "divide",
+    tags: [
+      "long division",
+      "division with remainders",
+      "quotient",
+      "dividend",
+      "divisor",
+      "written division",
+      "partial products",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القسمة المطولة",
+        description:
+          "اقسم الأعداد الصحيحة بمخطط القسمة المطولة. تابع خطوات الطرح وشاهد خارج القسمة والباقي وتحقق بالضرب.",
+      },
+      de: {
+        name: "Rechner für schriftliche Division",
+        description:
+          "Dividiere ganze Zahlen mit einer schriftlichen Darstellung. Verfolge jede Subtraktion, sieh Quotient und Rest und prüfe das Ergebnis durch Multiplikation.",
+      },
+      en: {
+        name: "Long Division Calculator",
+        description:
+          "Divide whole numbers with a written long division diagram. Follow each subtraction, see the quotient and remainder, and check your answer by multiplication.",
+      },
+      es: {
+        name: "Calculadora de división larga",
+        description:
+          "Divide números enteros paso a paso. Sigue cada resta, consulta el cociente y el resto, y comprueba el resultado mediante una multiplicación.",
+      },
+      fr: {
+        name: "Calculatrice de division posée",
+        description:
+          "Divisez des nombres entiers avec une division posée. Suivez chaque soustraction, consultez le quotient et le reste, puis vérifiez le résultat par multiplication.",
+      },
+      he: {
+        name: "מחשבון חילוק ארוך",
+        description:
+          "חלקו מספרים שלמים בתרשים חילוק ארוך. עקבו אחר החיסור, ראו את המנה והשארית ובדקו בכפל.",
+      },
+      hi: {
+        name: "लंबी भाग विधि कैलकुलेटर",
+        description:
+          "पूर्ण संख्याओं को लंबी भाग विधि के चित्र से भाग दें। हर घटाव, भागफल और शेषफल देखें और गुणा से जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Pembagian Bersusun",
+        description:
+          "Bagi bilangan bulat dengan diagram pembagian bersusun. Ikuti setiap pengurangan, lihat hasil bagi dan sisa, lalu periksa dengan perkalian.",
+      },
+      it: {
+        name: "Calcolatrice divisioni in colonna",
+        description:
+          "Dividi numeri interi con una divisione in colonna. Segui ogni sottrazione, consulta quoziente e resto e verifica il risultato con una moltiplicazione.",
+      },
+      ja: {
+        name: "筆算の割り算計算機",
+        description:
+          "整数の割り算を筆算で表示。引き算の各手順、商と余り、掛け算による検算を確認できます。",
+      },
+      ko: {
+        name: "나눗셈 계산기",
+        description:
+          "세로셈으로 자연수의 나눗셈 과정을 보고 몫과 나머지를 구한 뒤 곱셈으로 검산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bahagi Panjang",
+        description:
+          "Bahagikan nombor bulat dengan rajah bahagi panjang. Ikuti setiap penolakan, lihat hasil bahagi dan baki, serta semak dengan pendaraban.",
+      },
+      nl: {
+        name: "Staartdeling calculator",
+        description:
+          "Deel gehele getallen met een uitgeschreven staartdeling. Volg elke aftrekking, bekijk quotiënt en rest en controleer met vermenigvuldiging.",
+      },
+      no: {
+        name: "Kalkulator for skriftlig divisjon",
+        description:
+          "Del hele tall med en skriftlig divisjon. Følg hver subtraksjon, se kvotient og rest og kontroller svaret med multiplikasjon.",
+      },
+      pl: {
+        name: "Kalkulator dzielenia pisemnego",
+        description:
+          "Podziel liczby całkowite z pisemnym zapisem działań. Śledź odejmowanie, zobacz iloraz i resztę oraz sprawdź wynik przez mnożenie.",
+      },
+      pt: {
+        name: "Calculadora de divisão",
+        description:
+          "Divida números inteiros com uma divisão armada. Acompanhe cada subtração, veja o quociente e o resto e confira a resposta por multiplicação.",
+      },
+      ru: {
+        name: "Калькулятор деления столбиком",
+        description:
+          "Делите целые числа с записью столбиком. Следите за каждым вычитанием, смотрите частное и остаток и проверяйте ответ умножением.",
+      },
+      sv: {
+        name: "Kalkylator för uppställd division",
+        description:
+          "Dividera heltal med en uppställd division. Följ varje subtraktion, se kvot och rest och kontrollera svaret med multiplikation.",
+      },
+      th: {
+        name: "เครื่องคิดเลขหารยาว",
+        description:
+          "หารจำนวนเต็มด้วยแผนภาพหารยาว ดูขั้นตอนการลบ ผลหารและเศษ พร้อมตรวจคำตอบด้วยการคูณ",
+      },
+      tr: {
+        name: "Uzun Bölme Hesaplayıcı",
+        description:
+          "Tam sayıları yazılı uzun bölme şemasıyla bölün. Her çıkarma adımını izleyin, bölümü ve kalanı görün, sonucu çarpmayla kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính chia dài",
+        description:
+          "Chia số nguyên bằng phép chia đặt tính, xem từng bước trừ, thương và số dư rồi kiểm tra bằng phép nhân.",
+      },
+      "zh-CN": {
+        name: "除法竖式计算器",
+        description:
+          "用除法竖式计算整数，查看每一步减法、商和余数，并用乘法验算。",
+      },
+      "zh-TW": {
+        name: "直式除法計算機",
+        description:
+          "用除法直式計算整數，查看每一步減法、商和餘數，並用乘法驗算。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "fraction-calculator",
+      "multiplication-chart",
+      "math-worksheet-generator",
+    ],
+  },
+  {
     slug: "lorem-ipsum-generator",
     category: "text",
     icon: "file-text",
@@ -207780,6 +207917,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "karnaugh-map-solver",
       "timing-diagram-editor",
       "number-base-converter",
+    ],
+  },
+  "long-division-calculator": {
+    slug: "long-division-calculator",
+    category: "math",
+    icon: "divide",
+    tags: [
+      "long division",
+      "division with remainders",
+      "quotient",
+      "dividend",
+      "divisor",
+      "written division",
+      "partial products",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القسمة المطولة",
+        description:
+          "اقسم الأعداد الصحيحة بمخطط القسمة المطولة. تابع خطوات الطرح وشاهد خارج القسمة والباقي وتحقق بالضرب.",
+      },
+      de: {
+        name: "Rechner für schriftliche Division",
+        description:
+          "Dividiere ganze Zahlen mit einer schriftlichen Darstellung. Verfolge jede Subtraktion, sieh Quotient und Rest und prüfe das Ergebnis durch Multiplikation.",
+      },
+      en: {
+        name: "Long Division Calculator",
+        description:
+          "Divide whole numbers with a written long division diagram. Follow each subtraction, see the quotient and remainder, and check your answer by multiplication.",
+      },
+      es: {
+        name: "Calculadora de división larga",
+        description:
+          "Divide números enteros paso a paso. Sigue cada resta, consulta el cociente y el resto, y comprueba el resultado mediante una multiplicación.",
+      },
+      fr: {
+        name: "Calculatrice de division posée",
+        description:
+          "Divisez des nombres entiers avec une division posée. Suivez chaque soustraction, consultez le quotient et le reste, puis vérifiez le résultat par multiplication.",
+      },
+      he: {
+        name: "מחשבון חילוק ארוך",
+        description:
+          "חלקו מספרים שלמים בתרשים חילוק ארוך. עקבו אחר החיסור, ראו את המנה והשארית ובדקו בכפל.",
+      },
+      hi: {
+        name: "लंबी भाग विधि कैलकुलेटर",
+        description:
+          "पूर्ण संख्याओं को लंबी भाग विधि के चित्र से भाग दें। हर घटाव, भागफल और शेषफल देखें और गुणा से जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Pembagian Bersusun",
+        description:
+          "Bagi bilangan bulat dengan diagram pembagian bersusun. Ikuti setiap pengurangan, lihat hasil bagi dan sisa, lalu periksa dengan perkalian.",
+      },
+      it: {
+        name: "Calcolatrice divisioni in colonna",
+        description:
+          "Dividi numeri interi con una divisione in colonna. Segui ogni sottrazione, consulta quoziente e resto e verifica il risultato con una moltiplicazione.",
+      },
+      ja: {
+        name: "筆算の割り算計算機",
+        description:
+          "整数の割り算を筆算で表示。引き算の各手順、商と余り、掛け算による検算を確認できます。",
+      },
+      ko: {
+        name: "나눗셈 계산기",
+        description:
+          "세로셈으로 자연수의 나눗셈 과정을 보고 몫과 나머지를 구한 뒤 곱셈으로 검산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bahagi Panjang",
+        description:
+          "Bahagikan nombor bulat dengan rajah bahagi panjang. Ikuti setiap penolakan, lihat hasil bahagi dan baki, serta semak dengan pendaraban.",
+      },
+      nl: {
+        name: "Staartdeling calculator",
+        description:
+          "Deel gehele getallen met een uitgeschreven staartdeling. Volg elke aftrekking, bekijk quotiënt en rest en controleer met vermenigvuldiging.",
+      },
+      no: {
+        name: "Kalkulator for skriftlig divisjon",
+        description:
+          "Del hele tall med en skriftlig divisjon. Følg hver subtraksjon, se kvotient og rest og kontroller svaret med multiplikasjon.",
+      },
+      pl: {
+        name: "Kalkulator dzielenia pisemnego",
+        description:
+          "Podziel liczby całkowite z pisemnym zapisem działań. Śledź odejmowanie, zobacz iloraz i resztę oraz sprawdź wynik przez mnożenie.",
+      },
+      pt: {
+        name: "Calculadora de divisão",
+        description:
+          "Divida números inteiros com uma divisão armada. Acompanhe cada subtração, veja o quociente e o resto e confira a resposta por multiplicação.",
+      },
+      ru: {
+        name: "Калькулятор деления столбиком",
+        description:
+          "Делите целые числа с записью столбиком. Следите за каждым вычитанием, смотрите частное и остаток и проверяйте ответ умножением.",
+      },
+      sv: {
+        name: "Kalkylator för uppställd division",
+        description:
+          "Dividera heltal med en uppställd division. Följ varje subtraktion, se kvot och rest och kontrollera svaret med multiplikation.",
+      },
+      th: {
+        name: "เครื่องคิดเลขหารยาว",
+        description:
+          "หารจำนวนเต็มด้วยแผนภาพหารยาว ดูขั้นตอนการลบ ผลหารและเศษ พร้อมตรวจคำตอบด้วยการคูณ",
+      },
+      tr: {
+        name: "Uzun Bölme Hesaplayıcı",
+        description:
+          "Tam sayıları yazılı uzun bölme şemasıyla bölün. Her çıkarma adımını izleyin, bölümü ve kalanı görün, sonucu çarpmayla kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính chia dài",
+        description:
+          "Chia số nguyên bằng phép chia đặt tính, xem từng bước trừ, thương và số dư rồi kiểm tra bằng phép nhân.",
+      },
+      "zh-CN": {
+        name: "除法竖式计算器",
+        description:
+          "用除法竖式计算整数，查看每一步减法、商和余数，并用乘法验算。",
+      },
+      "zh-TW": {
+        name: "直式除法計算機",
+        description:
+          "用除法直式計算整數，查看每一步減法、商和餘數，並用乘法驗算。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "fraction-calculator",
+      "multiplication-chart",
+      "math-worksheet-generator",
     ],
   },
   "lorem-ipsum-generator": {

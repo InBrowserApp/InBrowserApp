@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "logic-circuit-simulator",
   },
   {
+    category: "math",
+    name: "लंबी भाग विधि कैलकुलेटर",
+    slug: "long-division-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum जनरेटर",
     slug: "lorem-ipsum-generator",

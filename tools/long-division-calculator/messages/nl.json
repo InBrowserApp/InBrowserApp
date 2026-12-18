@@ -1,0 +1,19 @@
+{
+  "dividend": "Deeltal",
+  "divisor": "Deler",
+  "quotient": "Quotiënt",
+  "remainder": "Rest",
+  "clear": "Wissen",
+  "example": "Voorbeeld gebruiken",
+  "invalid": "Gebruik 1 tot 12 cijfers zonder scheidingstekens.",
+  "zero": "De deler mag niet nul zijn.",
+  "check": "Controle",
+  "copy": "Uitkomst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "diagram": "Staartdeling",
+  "steps": "Stap voor stap",
+  "start": "Begin met {part}.",
+  "bring": "Haal {digit} naar beneden om {part} te krijgen.",
+  "write": "Schrijf {digit} in het quotiënt."
+}

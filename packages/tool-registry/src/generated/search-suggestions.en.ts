@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "logic-circuit-simulator",
   },
   {
+    category: "math",
+    name: "Long Division Calculator",
+    slug: "long-division-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum Generator",
     slug: "lorem-ipsum-generator",

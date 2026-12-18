@@ -1,0 +1,19 @@
+{
+  "dividend": "Bölünen",
+  "divisor": "Bölen",
+  "quotient": "Bölüm",
+  "remainder": "Kalan",
+  "clear": "Temizle",
+  "example": "Örneği kullan",
+  "invalid": "Ayırıcı olmadan 1 ila 12 basamak girin.",
+  "zero": "Bölen sıfır olamaz.",
+  "check": "Kontrol",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "diagram": "Uzun bölme",
+  "steps": "Adım adım",
+  "start": "{part} ile başlayın.",
+  "bring": "{part} elde etmek için {digit} rakamını aşağı indirin.",
+  "write": "Bölüme {digit} yazın."
+}

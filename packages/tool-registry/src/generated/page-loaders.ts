@@ -664,6 +664,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "local-network-file-transfer": () =>
     import("@tool/local-network-file-transfer/page"),
   "logic-circuit-simulator": () => import("@tool/logic-circuit-simulator/page"),
+  "long-division-calculator": () =>
+    import("@tool/long-division-calculator/page"),
   "lorem-ipsum-generator": () => import("@tool/lorem-ipsum-generator/page"),
   "lossless-audio-converter": () =>
     import("@tool/lossless-audio-converter/page"),

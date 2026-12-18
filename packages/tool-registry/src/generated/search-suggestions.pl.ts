@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "logic-circuit-simulator",
   },
   {
+    category: "math",
+    name: "Kalkulator dzielenia pisemnego",
+    slug: "long-division-calculator",
+  },
+  {
     category: "text",
     name: "Generator Lorem Ipsum",
     slug: "lorem-ipsum-generator",

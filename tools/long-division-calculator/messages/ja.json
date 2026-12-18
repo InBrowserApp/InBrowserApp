@@ -1,0 +1,19 @@
+{
+  "dividend": "割られる数",
+  "divisor": "割る数",
+  "quotient": "商",
+  "remainder": "余り",
+  "clear": "クリア",
+  "example": "例を使う",
+  "invalid": "区切りなしで1〜12桁の数字を入力してください。",
+  "zero": "割る数をゼロにはできません。",
+  "check": "検算",
+  "copy": "結果をコピー",
+  "copied": "コピーしました",
+  "failed": "コピーできませんでした",
+  "diagram": "割り算の筆算",
+  "steps": "計算手順",
+  "start": "{part} から始めます。",
+  "bring": "{digit} を下ろして {part} にします。",
+  "write": "商に {digit} を書きます。"
+}
