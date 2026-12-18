@@ -49834,6 +49834,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-viewer", "image-histogram", "exif-viewer"],
   },
   {
+    slug: "heart-rate-zone-calculator",
+    category: "math",
+    icon: "activity",
+    tags: [
+      "heart rate zones",
+      "target heart rate",
+      "Zone 2",
+      "maximum heart rate",
+      "resting heart rate",
+      "Karvonen",
+      "HRR",
+      "heart rate reserve",
+      "running",
+      "cycling",
+      "bpm",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مناطق معدل ضربات القلب",
+        description:
+          "احسب خمس مناطق لمعدل ضربات القلب بوحدة bpm باستخدام المعدل الأقصى أو طريقة احتياطي معدل ضربات القلب لكارفونين. قدّر الحد الأقصى من العمر أو أدخل قيمة معروفة.",
+      },
+      de: {
+        name: "Herzfrequenzzonen-Rechner",
+        description:
+          "Berechne fünf Herzfrequenzzonen in bpm anhand der maximalen Herzfrequenz oder der Herzfrequenzreserve nach Karvonen. Schätze das Maximum anhand des Alters oder gib einen bekannten Wert ein.",
+      },
+      en: {
+        name: "Heart Rate Zone Calculator",
+        description:
+          "Calculate five heart rate zones in bpm using maximum heart rate or the Karvonen heart rate reserve method. Estimate your maximum by age or enter a known value.",
+      },
+      es: {
+        name: "Calculadora de zonas de frecuencia cardíaca",
+        description:
+          "Calcula cinco zonas de frecuencia cardíaca en bpm usando la frecuencia máxima o el método de reserva cardíaca de Karvonen. Estima tu máximo por edad o introduce un valor conocido.",
+      },
+      fr: {
+        name: "Calculateur de zones de fréquence cardiaque",
+        description:
+          "Calculez cinq zones de fréquence cardiaque en bpm à partir de la fréquence maximale ou de la réserve cardiaque selon Karvonen. Estimez votre maximum selon votre âge ou saisissez une valeur connue.",
+      },
+      he: {
+        name: "מחשבון אזורי דופק",
+        description:
+          "חשבו חמישה אזורי דופק ב־bpm לפי דופק מרבי או בשיטת עתודת הדופק של קרבונן. העריכו דופק מרבי לפי גיל או הזינו ערך ידוע.",
+      },
+      hi: {
+        name: "हृदय गति ज़ोन कैलकुलेटर",
+        description:
+          "अधिकतम हृदय गति या कार्वोनेन हृदय गति रिज़र्व विधि से bpm में पाँच ज़ोन निकालें। उम्र से अधिकतम का अनुमान लगाएँ या ज्ञात मान दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Zona Detak Jantung",
+        description:
+          "Hitung lima zona detak jantung dalam bpm menggunakan detak jantung maksimum atau metode cadangan detak jantung Karvonen. Perkirakan maksimum dari usia atau masukkan nilai yang diketahui.",
+      },
+      it: {
+        name: "Calcolatore delle zone di frequenza cardiaca",
+        description:
+          "Calcola cinque zone di frequenza cardiaca in bpm usando la frequenza massima o la riserva cardiaca con il metodo Karvonen. Stima il massimo in base all’età o inserisci un valore noto.",
+      },
+      ja: {
+        name: "心拍数ゾーン計算機",
+        description:
+          "最大心拍数またはカルボーネン法（心拍予備量）を使い、5つの心拍数ゾーンをbpmで計算します。年齢から推定するか、既知の最大心拍数を入力できます。",
+      },
+      ko: {
+        name: "심박수 구간 계산기",
+        description:
+          "최대 심박수 또는 카르보넨 심박수 예비량 방식으로 다섯 심박수 구간을 bpm으로 계산합니다. 나이로 최대 심박수를 추정하거나 알고 있는 값을 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Zon Kadar Denyutan Jantung",
+        description:
+          "Kira lima zon kadar denyutan jantung dalam bpm menggunakan kadar maksimum atau kaedah rizab kadar denyutan jantung Karvonen. Anggarkan maksimum berdasarkan umur atau masukkan nilai yang diketahui.",
+      },
+      nl: {
+        name: "Hartslagzones berekenen",
+        description:
+          "Bereken vijf hartslagzones in bpm op basis van je maximale hartslag of de hartslagreserve volgens Karvonen. Schat je maximum op basis van leeftijd of voer een bekende waarde in.",
+      },
+      no: {
+        name: "Pulssonekalkulator",
+        description:
+          "Beregn fem pulssoner i bpm med makspuls eller pulsreserve etter Karvonen-metoden. Estimer makspulsen ut fra alder eller oppgi en kjent verdi.",
+      },
+      pl: {
+        name: "Kalkulator stref tętna",
+        description:
+          "Oblicz pięć stref tętna w bpm na podstawie tętna maksymalnego lub rezerwy tętna metodą Karvonena. Oszacuj maksimum według wieku albo wpisz znaną wartość.",
+      },
+      pt: {
+        name: "Calculadora de zonas de frequência cardíaca",
+        description:
+          "Calcule cinco zonas de frequência cardíaca em bpm usando a frequência máxima ou a reserva cardíaca pelo método Karvonen. Estime o máximo pela idade ou informe um valor conhecido.",
+      },
+      ru: {
+        name: "Калькулятор пульсовых зон",
+        description:
+          "Рассчитайте пять пульсовых зон в bpm по максимальному пульсу или по резерву пульса методом Карвонена. Оцените максимум по возрасту или введите известное значение.",
+      },
+      sv: {
+        name: "Pulszoner – kalkylator",
+        description:
+          "Beräkna fem pulszoner i bpm med maxpuls eller pulsreserv enligt Karvonens metod. Uppskatta maxpulsen utifrån ålder eller ange ett känt värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณโซนอัตราการเต้นหัวใจ",
+        description:
+          "คำนวณโซนอัตราการเต้นหัวใจ 5 โซนเป็น bpm ด้วยอัตราการเต้นหัวใจสูงสุดหรือวิธีอัตราการเต้นหัวใจสำรองของ Karvonen ประมาณค่าสูงสุดจากอายุหรือป้อนค่าที่ทราบ",
+      },
+      tr: {
+        name: "Nabız Bölgesi Hesaplayıcı",
+        description:
+          "Maksimum nabız veya Karvonen nabız rezervi yöntemiyle beş nabız bölgesini bpm cinsinden hesaplayın. Maksimumu yaşa göre tahmin edin ya da bilinen değeri girin.",
+      },
+      vi: {
+        name: "Công cụ tính vùng nhịp tim",
+        description:
+          "Tính năm vùng nhịp tim theo bpm bằng nhịp tim tối đa hoặc phương pháp nhịp tim dự trữ Karvonen. Ước tính nhịp tim tối đa theo tuổi hoặc nhập giá trị đã biết.",
+      },
+      "zh-CN": {
+        name: "心率区间计算器",
+        description:
+          "根据最大心率或 Karvonen 储备心率法计算五个心率区间（bpm）。可按年龄估算最大心率，也可输入已知值。",
+      },
+      "zh-TW": {
+        name: "心率區間計算器",
+        description:
+          "使用最大心率或 Karvonen 心率儲備法計算五個心率區間（bpm）。可依年齡估算最大心率，或輸入已知數值。",
+      },
+    },
+    relatedTools: ["running-pace-calculator", "interval-timer", "fit-viewer"],
+  },
+  {
     slug: "hex-editor",
     category: "developer",
     icon: "binary",
@@ -181551,6 +181687,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["image-viewer", "image-histogram", "exif-viewer"],
+  },
+  "heart-rate-zone-calculator": {
+    slug: "heart-rate-zone-calculator",
+    category: "math",
+    icon: "activity",
+    tags: [
+      "heart rate zones",
+      "target heart rate",
+      "Zone 2",
+      "maximum heart rate",
+      "resting heart rate",
+      "Karvonen",
+      "HRR",
+      "heart rate reserve",
+      "running",
+      "cycling",
+      "bpm",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مناطق معدل ضربات القلب",
+        description:
+          "احسب خمس مناطق لمعدل ضربات القلب بوحدة bpm باستخدام المعدل الأقصى أو طريقة احتياطي معدل ضربات القلب لكارفونين. قدّر الحد الأقصى من العمر أو أدخل قيمة معروفة.",
+      },
+      de: {
+        name: "Herzfrequenzzonen-Rechner",
+        description:
+          "Berechne fünf Herzfrequenzzonen in bpm anhand der maximalen Herzfrequenz oder der Herzfrequenzreserve nach Karvonen. Schätze das Maximum anhand des Alters oder gib einen bekannten Wert ein.",
+      },
+      en: {
+        name: "Heart Rate Zone Calculator",
+        description:
+          "Calculate five heart rate zones in bpm using maximum heart rate or the Karvonen heart rate reserve method. Estimate your maximum by age or enter a known value.",
+      },
+      es: {
+        name: "Calculadora de zonas de frecuencia cardíaca",
+        description:
+          "Calcula cinco zonas de frecuencia cardíaca en bpm usando la frecuencia máxima o el método de reserva cardíaca de Karvonen. Estima tu máximo por edad o introduce un valor conocido.",
+      },
+      fr: {
+        name: "Calculateur de zones de fréquence cardiaque",
+        description:
+          "Calculez cinq zones de fréquence cardiaque en bpm à partir de la fréquence maximale ou de la réserve cardiaque selon Karvonen. Estimez votre maximum selon votre âge ou saisissez une valeur connue.",
+      },
+      he: {
+        name: "מחשבון אזורי דופק",
+        description:
+          "חשבו חמישה אזורי דופק ב־bpm לפי דופק מרבי או בשיטת עתודת הדופק של קרבונן. העריכו דופק מרבי לפי גיל או הזינו ערך ידוע.",
+      },
+      hi: {
+        name: "हृदय गति ज़ोन कैलकुलेटर",
+        description:
+          "अधिकतम हृदय गति या कार्वोनेन हृदय गति रिज़र्व विधि से bpm में पाँच ज़ोन निकालें। उम्र से अधिकतम का अनुमान लगाएँ या ज्ञात मान दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Zona Detak Jantung",
+        description:
+          "Hitung lima zona detak jantung dalam bpm menggunakan detak jantung maksimum atau metode cadangan detak jantung Karvonen. Perkirakan maksimum dari usia atau masukkan nilai yang diketahui.",
+      },
+      it: {
+        name: "Calcolatore delle zone di frequenza cardiaca",
+        description:
+          "Calcola cinque zone di frequenza cardiaca in bpm usando la frequenza massima o la riserva cardiaca con il metodo Karvonen. Stima il massimo in base all’età o inserisci un valore noto.",
+      },
+      ja: {
+        name: "心拍数ゾーン計算機",
+        description:
+          "最大心拍数またはカルボーネン法（心拍予備量）を使い、5つの心拍数ゾーンをbpmで計算します。年齢から推定するか、既知の最大心拍数を入力できます。",
+      },
+      ko: {
+        name: "심박수 구간 계산기",
+        description:
+          "최대 심박수 또는 카르보넨 심박수 예비량 방식으로 다섯 심박수 구간을 bpm으로 계산합니다. 나이로 최대 심박수를 추정하거나 알고 있는 값을 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Zon Kadar Denyutan Jantung",
+        description:
+          "Kira lima zon kadar denyutan jantung dalam bpm menggunakan kadar maksimum atau kaedah rizab kadar denyutan jantung Karvonen. Anggarkan maksimum berdasarkan umur atau masukkan nilai yang diketahui.",
+      },
+      nl: {
+        name: "Hartslagzones berekenen",
+        description:
+          "Bereken vijf hartslagzones in bpm op basis van je maximale hartslag of de hartslagreserve volgens Karvonen. Schat je maximum op basis van leeftijd of voer een bekende waarde in.",
+      },
+      no: {
+        name: "Pulssonekalkulator",
+        description:
+          "Beregn fem pulssoner i bpm med makspuls eller pulsreserve etter Karvonen-metoden. Estimer makspulsen ut fra alder eller oppgi en kjent verdi.",
+      },
+      pl: {
+        name: "Kalkulator stref tętna",
+        description:
+          "Oblicz pięć stref tętna w bpm na podstawie tętna maksymalnego lub rezerwy tętna metodą Karvonena. Oszacuj maksimum według wieku albo wpisz znaną wartość.",
+      },
+      pt: {
+        name: "Calculadora de zonas de frequência cardíaca",
+        description:
+          "Calcule cinco zonas de frequência cardíaca em bpm usando a frequência máxima ou a reserva cardíaca pelo método Karvonen. Estime o máximo pela idade ou informe um valor conhecido.",
+      },
+      ru: {
+        name: "Калькулятор пульсовых зон",
+        description:
+          "Рассчитайте пять пульсовых зон в bpm по максимальному пульсу или по резерву пульса методом Карвонена. Оцените максимум по возрасту или введите известное значение.",
+      },
+      sv: {
+        name: "Pulszoner – kalkylator",
+        description:
+          "Beräkna fem pulszoner i bpm med maxpuls eller pulsreserv enligt Karvonens metod. Uppskatta maxpulsen utifrån ålder eller ange ett känt värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณโซนอัตราการเต้นหัวใจ",
+        description:
+          "คำนวณโซนอัตราการเต้นหัวใจ 5 โซนเป็น bpm ด้วยอัตราการเต้นหัวใจสูงสุดหรือวิธีอัตราการเต้นหัวใจสำรองของ Karvonen ประมาณค่าสูงสุดจากอายุหรือป้อนค่าที่ทราบ",
+      },
+      tr: {
+        name: "Nabız Bölgesi Hesaplayıcı",
+        description:
+          "Maksimum nabız veya Karvonen nabız rezervi yöntemiyle beş nabız bölgesini bpm cinsinden hesaplayın. Maksimumu yaşa göre tahmin edin ya da bilinen değeri girin.",
+      },
+      vi: {
+        name: "Công cụ tính vùng nhịp tim",
+        description:
+          "Tính năm vùng nhịp tim theo bpm bằng nhịp tim tối đa hoặc phương pháp nhịp tim dự trữ Karvonen. Ước tính nhịp tim tối đa theo tuổi hoặc nhập giá trị đã biết.",
+      },
+      "zh-CN": {
+        name: "心率区间计算器",
+        description:
+          "根据最大心率或 Karvonen 储备心率法计算五个心率区间（bpm）。可按年龄估算最大心率，也可输入已知值。",
+      },
+      "zh-TW": {
+        name: "心率區間計算器",
+        description:
+          "使用最大心率或 Karvonen 心率儲備法計算五個心率區間（bpm）。可依年齡估算最大心率，或輸入已知數值。",
+      },
+    },
+    relatedTools: ["running-pace-calculator", "interval-timer", "fit-viewer"],
   },
   "hex-editor": {
     slug: "hex-editor",

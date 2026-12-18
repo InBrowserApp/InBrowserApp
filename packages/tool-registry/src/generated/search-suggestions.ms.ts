@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Zon Kadar Denyutan Jantung",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "Penyunting Heksadesimal",
     slug: "hex-editor",

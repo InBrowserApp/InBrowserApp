@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Zona Detak Jantung",
+  "description": "Hitung lima zona detak jantung dalam bpm menggunakan detak jantung maksimum atau metode cadangan detak jantung Karvonen. Perkirakan maksimum dari usia atau masukkan nilai yang diketahui."
+}

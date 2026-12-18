@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de zonas de frecuencia cardíaca",
+  "description": "Calcula cinco zonas de frecuencia cardíaca en bpm usando la frecuencia máxima o el método de reserva cardíaca de Karvonen. Estima tu máximo por edad o introduce un valor conocido."
+}

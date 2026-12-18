@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณโซนอัตราการเต้นหัวใจ",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "เครื่องมือแก้ไขไฟล์เลขฐานสิบหก",
     slug: "hex-editor",

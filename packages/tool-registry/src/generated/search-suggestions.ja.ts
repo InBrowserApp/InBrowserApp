@@ -1878,6 +1878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "math",
+    name: "心拍数ゾーン計算機",
+    slug: "heart-rate-zone-calculator",
+  },
+  {
     category: "developer",
     name: "バイナリエディター",
     slug: "hex-editor",

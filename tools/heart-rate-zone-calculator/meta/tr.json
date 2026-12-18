@@ -1,0 +1,4 @@
+{
+  "name": "Nabız Bölgesi Hesaplayıcı",
+  "description": "Maksimum nabız veya Karvonen nabız rezervi yöntemiyle beş nabız bölgesini bpm cinsinden hesaplayın. Maksimumu yaşa göre tahmin edin ya da bilinen değeri girin."
+}
