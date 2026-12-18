@@ -2918,6 +2918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monthly-budget-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Fase Bulan",
+    slug: "moon-phase-calculator",
+  },
+  {
     category: "text",
     name: "Konverter Kode Morse",
     slug: "morse-code-converter",

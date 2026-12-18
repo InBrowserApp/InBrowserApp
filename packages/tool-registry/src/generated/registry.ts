@@ -77156,6 +77156,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "moon-phase-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "moon",
+    tags: [
+      "moon phase today",
+      "moon phase calculator",
+      "lunar phases",
+      "full moon",
+      "new moon",
+      "moon illumination",
+      "waxing",
+      "waning",
+      "astronomy",
+      "next full moon",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أطوار القمر",
+        description:
+          "تحقق من طور القمر اليوم أو اختر تاريخاً. اعرف نسبة إضاءة القمر ومواعيد البدر والمحاق والتربيعين التالية بالتوقيت المحلي.",
+      },
+      de: {
+        name: "Mondphasen-Rechner",
+        description:
+          "Prüfe die heutige Mondphase oder wähle ein Datum. Sieh den beleuchteten Anteil und die nächsten Zeitpunkte von Vollmond, Neumond und Viertelphasen in Ortszeit.",
+      },
+      en: {
+        name: "Moon Phase Calculator",
+        description:
+          "Check today’s Moon phase or choose a date. See how much of the Moon is illuminated and when the next full moon, new moon and quarter phases occur in local time.",
+      },
+      es: {
+        name: "Calculadora de fases lunares",
+        description:
+          "Consulta la fase lunar de hoy o elige una fecha. Descubre qué parte de la Luna está iluminada y cuándo ocurren la próxima luna llena, luna nueva y cuartos en hora local.",
+      },
+      fr: {
+        name: "Calculateur de phases lunaires",
+        description:
+          "Consultez la phase de la Lune aujourd’hui ou choisissez une date. Découvrez sa fraction éclairée et les dates de la prochaine pleine lune, nouvelle lune et des quartiers en heure locale.",
+      },
+      he: {
+        name: "מחשבון מופעי הירח",
+        description:
+          "בדקו את מופע הירח היום או בחרו תאריך. ראו את שיעור ההארה ואת מועדי הירח המלא, הירח החדש ומופעי הרבע הבאים בזמן מקומי.",
+      },
+      hi: {
+        name: "चंद्रमा की कलाओं का कैलकुलेटर",
+        description:
+          "आज की चंद्रकला देखें या तारीख चुनें। चंद्रमा का प्रकाशित भाग और अगली पूर्णिमा, अमावस्या और अर्धचंद्र के समय स्थानीय समय में देखें।",
+      },
+      id: {
+        name: "Kalkulator Fase Bulan",
+        description:
+          "Periksa fase Bulan hari ini atau pilih tanggal. Lihat bagian Bulan yang diterangi serta waktu purnama, bulan baru, dan kuartal berikutnya dalam waktu setempat.",
+      },
+      it: {
+        name: "Calcolatore delle fasi lunari",
+        description:
+          "Scopri la fase lunare di oggi o scegli una data. Visualizza la parte illuminata della Luna e quando si verificano la prossima luna piena, luna nuova e i quarti nell’ora locale.",
+      },
+      ja: {
+        name: "月相計算機",
+        description:
+          "今日または指定日の月相と月面の輝面割合を確認。次の満月、新月、上弦、下弦の日時を現地時間で表示します。",
+      },
+      ko: {
+        name: "달의 위상 계산기",
+        description:
+          "오늘 또는 선택한 날짜의 달의 위상과 밝게 보이는 비율을 확인하고, 다음 보름달, 삭, 상현과 하현 시각을 현지 시간으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Fasa Bulan",
+        description:
+          "Semak fasa Bulan hari ini atau pilih tarikh. Lihat bahagian Bulan yang diterangi serta waktu bulan purnama, bulan baharu dan suku seterusnya dalam waktu tempatan.",
+      },
+      nl: {
+        name: "Maanfase berekenen",
+        description:
+          "Bekijk de maanfase van vandaag of kies een datum. Zie het verlichte deel en de volgende volle maan, nieuwe maan en kwartieren in lokale tijd.",
+      },
+      no: {
+        name: "Månefasekalkulator",
+        description:
+          "Se dagens månefase eller velg en dato. Se hvor mye av månen som er belyst og når neste fullmåne, nymåne og kvarter inntreffer i lokal tid.",
+      },
+      pl: {
+        name: "Kalkulator faz Księżyca",
+        description:
+          "Sprawdź dzisiejszą fazę Księżyca lub wybierz datę. Zobacz oświetloną część oraz terminy najbliższej pełni, nowiu i kwadr w czasie lokalnym.",
+      },
+      pt: {
+        name: "Calculadora de fases da Lua",
+        description:
+          "Confira a fase da Lua hoje ou escolha uma data. Veja a parte iluminada e quando ocorrem a próxima lua cheia, lua nova e os quartos no horário local.",
+      },
+      ru: {
+        name: "Калькулятор фаз Луны",
+        description:
+          "Узнайте фазу Луны сегодня или выберите дату. Посмотрите освещённую долю и время ближайшего полнолуния, новолуния и четвертей по местному времени.",
+      },
+      sv: {
+        name: "Månfaskalkylator",
+        description:
+          "Se dagens månfas eller välj ett datum. Se hur stor del av månen som är belyst och när nästa fullmåne, nymåne och halvmåne inträffar i lokal tid.",
+      },
+      th: {
+        name: "เครื่องคำนวณข้างขึ้นข้างแรม",
+        description:
+          "ดูดิถีดวงจันทร์วันนี้หรือวันที่เลือก สัดส่วนด้านสว่าง และเวลาท้องถิ่นของจันทร์เพ็ญ จันทร์ดับ และจันทร์ครึ่งดวงครั้งถัดไป",
+      },
+      tr: {
+        name: "Ay Evresi Hesaplayıcı",
+        description:
+          "Ay’ın bugünkü evresine bakın veya bir tarih seçin. Ay’ın ne kadarının aydınlandığını ve sıradaki dolunay, yeni ay ve dördün evrelerinin yerel saatlerini görün.",
+      },
+      vi: {
+        name: "Công cụ tính pha Mặt Trăng",
+        description:
+          "Xem pha Mặt Trăng hôm nay hoặc vào ngày đã chọn, tỷ lệ phần sáng và thời điểm trăng tròn, trăng mới, thượng huyền và hạ huyền tiếp theo theo giờ địa phương.",
+      },
+      "zh-CN": {
+        name: "月相计算器",
+        description:
+          "查看今天或指定日期的月相、月面照亮比例，以及下一次满月、新月和弦月发生的当地时间。",
+      },
+      "zh-TW": {
+        name: "月相計算器",
+        description:
+          "查看今天或指定日期的月相、月面照亮比例，以及下一次滿月、新月和弦月發生的當地時間。",
+      },
+    },
+    relatedTools: [
+      "chinese-lunar-calendar-converter",
+      "world-clock",
+      "time-zone-converter",
+    ],
+  },
+  {
     slug: "morse-code-converter",
     category: "text",
     icon: "file-text",
@@ -209147,6 +209287,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "hourly-to-salary-calculator",
       "loan-payoff-calculator",
       "mortgage-calculator",
+    ],
+  },
+  "moon-phase-calculator": {
+    slug: "moon-phase-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "moon",
+    tags: [
+      "moon phase today",
+      "moon phase calculator",
+      "lunar phases",
+      "full moon",
+      "new moon",
+      "moon illumination",
+      "waxing",
+      "waning",
+      "astronomy",
+      "next full moon",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أطوار القمر",
+        description:
+          "تحقق من طور القمر اليوم أو اختر تاريخاً. اعرف نسبة إضاءة القمر ومواعيد البدر والمحاق والتربيعين التالية بالتوقيت المحلي.",
+      },
+      de: {
+        name: "Mondphasen-Rechner",
+        description:
+          "Prüfe die heutige Mondphase oder wähle ein Datum. Sieh den beleuchteten Anteil und die nächsten Zeitpunkte von Vollmond, Neumond und Viertelphasen in Ortszeit.",
+      },
+      en: {
+        name: "Moon Phase Calculator",
+        description:
+          "Check today’s Moon phase or choose a date. See how much of the Moon is illuminated and when the next full moon, new moon and quarter phases occur in local time.",
+      },
+      es: {
+        name: "Calculadora de fases lunares",
+        description:
+          "Consulta la fase lunar de hoy o elige una fecha. Descubre qué parte de la Luna está iluminada y cuándo ocurren la próxima luna llena, luna nueva y cuartos en hora local.",
+      },
+      fr: {
+        name: "Calculateur de phases lunaires",
+        description:
+          "Consultez la phase de la Lune aujourd’hui ou choisissez une date. Découvrez sa fraction éclairée et les dates de la prochaine pleine lune, nouvelle lune et des quartiers en heure locale.",
+      },
+      he: {
+        name: "מחשבון מופעי הירח",
+        description:
+          "בדקו את מופע הירח היום או בחרו תאריך. ראו את שיעור ההארה ואת מועדי הירח המלא, הירח החדש ומופעי הרבע הבאים בזמן מקומי.",
+      },
+      hi: {
+        name: "चंद्रमा की कलाओं का कैलकुलेटर",
+        description:
+          "आज की चंद्रकला देखें या तारीख चुनें। चंद्रमा का प्रकाशित भाग और अगली पूर्णिमा, अमावस्या और अर्धचंद्र के समय स्थानीय समय में देखें।",
+      },
+      id: {
+        name: "Kalkulator Fase Bulan",
+        description:
+          "Periksa fase Bulan hari ini atau pilih tanggal. Lihat bagian Bulan yang diterangi serta waktu purnama, bulan baru, dan kuartal berikutnya dalam waktu setempat.",
+      },
+      it: {
+        name: "Calcolatore delle fasi lunari",
+        description:
+          "Scopri la fase lunare di oggi o scegli una data. Visualizza la parte illuminata della Luna e quando si verificano la prossima luna piena, luna nuova e i quarti nell’ora locale.",
+      },
+      ja: {
+        name: "月相計算機",
+        description:
+          "今日または指定日の月相と月面の輝面割合を確認。次の満月、新月、上弦、下弦の日時を現地時間で表示します。",
+      },
+      ko: {
+        name: "달의 위상 계산기",
+        description:
+          "오늘 또는 선택한 날짜의 달의 위상과 밝게 보이는 비율을 확인하고, 다음 보름달, 삭, 상현과 하현 시각을 현지 시간으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Fasa Bulan",
+        description:
+          "Semak fasa Bulan hari ini atau pilih tarikh. Lihat bahagian Bulan yang diterangi serta waktu bulan purnama, bulan baharu dan suku seterusnya dalam waktu tempatan.",
+      },
+      nl: {
+        name: "Maanfase berekenen",
+        description:
+          "Bekijk de maanfase van vandaag of kies een datum. Zie het verlichte deel en de volgende volle maan, nieuwe maan en kwartieren in lokale tijd.",
+      },
+      no: {
+        name: "Månefasekalkulator",
+        description:
+          "Se dagens månefase eller velg en dato. Se hvor mye av månen som er belyst og når neste fullmåne, nymåne og kvarter inntreffer i lokal tid.",
+      },
+      pl: {
+        name: "Kalkulator faz Księżyca",
+        description:
+          "Sprawdź dzisiejszą fazę Księżyca lub wybierz datę. Zobacz oświetloną część oraz terminy najbliższej pełni, nowiu i kwadr w czasie lokalnym.",
+      },
+      pt: {
+        name: "Calculadora de fases da Lua",
+        description:
+          "Confira a fase da Lua hoje ou escolha uma data. Veja a parte iluminada e quando ocorrem a próxima lua cheia, lua nova e os quartos no horário local.",
+      },
+      ru: {
+        name: "Калькулятор фаз Луны",
+        description:
+          "Узнайте фазу Луны сегодня или выберите дату. Посмотрите освещённую долю и время ближайшего полнолуния, новолуния и четвертей по местному времени.",
+      },
+      sv: {
+        name: "Månfaskalkylator",
+        description:
+          "Se dagens månfas eller välj ett datum. Se hur stor del av månen som är belyst och när nästa fullmåne, nymåne och halvmåne inträffar i lokal tid.",
+      },
+      th: {
+        name: "เครื่องคำนวณข้างขึ้นข้างแรม",
+        description:
+          "ดูดิถีดวงจันทร์วันนี้หรือวันที่เลือก สัดส่วนด้านสว่าง และเวลาท้องถิ่นของจันทร์เพ็ญ จันทร์ดับ และจันทร์ครึ่งดวงครั้งถัดไป",
+      },
+      tr: {
+        name: "Ay Evresi Hesaplayıcı",
+        description:
+          "Ay’ın bugünkü evresine bakın veya bir tarih seçin. Ay’ın ne kadarının aydınlandığını ve sıradaki dolunay, yeni ay ve dördün evrelerinin yerel saatlerini görün.",
+      },
+      vi: {
+        name: "Công cụ tính pha Mặt Trăng",
+        description:
+          "Xem pha Mặt Trăng hôm nay hoặc vào ngày đã chọn, tỷ lệ phần sáng và thời điểm trăng tròn, trăng mới, thượng huyền và hạ huyền tiếp theo theo giờ địa phương.",
+      },
+      "zh-CN": {
+        name: "月相计算器",
+        description:
+          "查看今天或指定日期的月相、月面照亮比例，以及下一次满月、新月和弦月发生的当地时间。",
+      },
+      "zh-TW": {
+        name: "月相計算器",
+        description:
+          "查看今天或指定日期的月相、月面照亮比例，以及下一次滿月、新月和弦月發生的當地時間。",
+      },
+    },
+    relatedTools: [
+      "chinese-lunar-calendar-converter",
+      "world-clock",
+      "time-zone-converter",
     ],
   },
   "morse-code-converter": {

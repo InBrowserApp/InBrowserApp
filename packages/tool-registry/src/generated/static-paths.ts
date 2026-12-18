@@ -53638,6 +53638,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "moon-phase-calculator",
+    language: "ar",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "de",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "en",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "es",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "fr",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "he",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "hi",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "id",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "it",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "ja",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "ko",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "ms",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "nl",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "no",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "pl",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "pt",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "ru",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "sv",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "th",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "tr",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "vi",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "moon-phase-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "morse-code-converter",
     language: "ar",
   },
