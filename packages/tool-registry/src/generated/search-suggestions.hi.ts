@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "चिह्न कॉपी और पेस्ट करें",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "वाक्यविन्यास वृक्ष जनरेटर",
     slug: "syntax-tree-generator",

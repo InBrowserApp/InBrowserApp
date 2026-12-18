@@ -117915,6 +117915,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["svg-optimizer", "svg-to-image-converter"],
   },
   {
+    slug: "symbol-picker",
+    category: "text",
+    icon: "keyboard",
+    tags: [
+      "special characters",
+      "symbol picker",
+      "copy and paste symbols",
+      "character map",
+      "Unicode code point",
+      "check mark",
+      "arrows",
+      "math symbols",
+      "currency symbols",
+      "superscript",
+      "punctuation",
+    ],
+    locales: {
+      ar: {
+        name: "نسخ الرموز ولصقها",
+        description:
+          "اعثر على المحارف الخاصة والأسهم وعلامات الصح والرموز الرياضية والعملات والكسور وانسخها. ابحث بالاسم أو المحرف أو نقطة ترميز Unicode.",
+      },
+      de: {
+        name: "Symbole kopieren",
+        description:
+          "Finde und kopiere Sonderzeichen, Pfeile, Häkchen, mathematische Symbole, Währungszeichen und Brüche. Suche nach Name, Zeichen oder Unicode-Codepunkt.",
+      },
+      en: {
+        name: "Symbol Copy & Paste",
+        description:
+          "Find and copy special characters, arrows, check marks, math symbols, currency signs and fractions. Search by name, character or Unicode code point.",
+      },
+      es: {
+        name: "Copiar y pegar símbolos",
+        description:
+          "Encuentra y copia caracteres especiales, flechas, marcas de verificación, símbolos matemáticos, monedas y fracciones. Busca por nombre, carácter o punto de código Unicode.",
+      },
+      fr: {
+        name: "Copier-coller des symboles",
+        description:
+          "Trouvez et copiez des caractères spéciaux, flèches, coches, symboles mathématiques, signes monétaires et fractions. Recherchez par nom, caractère ou point de code Unicode.",
+      },
+      he: {
+        name: "העתקה והדבקה של סמלים",
+        description:
+          "מצאו והעתיקו תווים מיוחדים, חצים, סימוני וי, סמלים מתמטיים, סימני מטבע ושברים. חפשו לפי שם, תו או נקודת קוד Unicode.",
+      },
+      hi: {
+        name: "चिह्न कॉपी और पेस्ट करें",
+        description:
+          "विशेष वर्ण, तीर, सही के निशान, गणितीय चिह्न, मुद्रा चिह्न और भिन्न खोजें और कॉपी करें। नाम, वर्ण या Unicode कोड पॉइंट से खोजें।",
+      },
+      id: {
+        name: "Salin dan Tempel Simbol",
+        description:
+          "Temukan dan salin karakter khusus, panah, tanda centang, simbol matematika, mata uang, dan pecahan. Cari berdasarkan nama, karakter, atau titik kode Unicode.",
+      },
+      it: {
+        name: "Copia e incolla simboli",
+        description:
+          "Trova e copia caratteri speciali, frecce, segni di spunta, simboli matematici, valute e frazioni. Cerca per nome, carattere o punto di codice Unicode.",
+      },
+      ja: {
+        name: "記号のコピー＆ペースト",
+        description:
+          "特殊文字、矢印、チェックマーク、数学記号、通貨記号、分数を探してコピーします。名前、文字、Unicodeコードポイントで検索できます。",
+      },
+      ko: {
+        name: "기호 복사 및 붙여넣기",
+        description:
+          "특수 문자, 화살표, 체크 표시, 수학 기호, 통화 기호와 분수를 찾아 복사하세요. 이름, 문자 또는 유니코드 코드 포인트로 검색할 수 있습니다.",
+      },
+      ms: {
+        name: "Salin dan Tampal Simbol",
+        description:
+          "Cari dan salin aksara khas, anak panah, tanda semak, simbol matematik, tanda mata wang dan pecahan. Cari mengikut nama, aksara atau titik kod Unicode.",
+      },
+      nl: {
+        name: "Symbolen kopiëren",
+        description:
+          "Zoek en kopieer speciale tekens, pijlen, vinkjes, wiskundige symbolen, valutatekens en breuken. Zoek op naam, teken of Unicode-codepunt.",
+      },
+      no: {
+        name: "Kopier symboler",
+        description:
+          "Finn og kopier spesialtegn, piler, hakemerker, matematiske symboler, valutategn og brøker. Søk etter navn, tegn eller Unicode-kodepunkt.",
+      },
+      pl: {
+        name: "Kopiuj symbole",
+        description:
+          "Znajdź i skopiuj znaki specjalne, strzałki, znaki wyboru, symbole matematyczne, waluty i ułamki. Szukaj według nazwy, znaku lub punktu kodowego Unicode.",
+      },
+      pt: {
+        name: "Copiar e colar símbolos",
+        description:
+          "Encontre e copie caracteres especiais, setas, marcas de seleção, símbolos matemáticos, moedas e frações. Pesquise por nome, caractere ou ponto de código Unicode.",
+      },
+      ru: {
+        name: "Копировать символы",
+        description:
+          "Находите и копируйте специальные символы, стрелки, галочки, математические знаки, валюты и дроби. Ищите по названию, символу или кодовой точке Unicode.",
+      },
+      sv: {
+        name: "Kopiera symboler",
+        description:
+          "Hitta och kopiera specialtecken, pilar, bockar, matematiska symboler, valutatecken och bråk. Sök efter namn, tecken eller Unicode-kodpunkt.",
+      },
+      th: {
+        name: "คัดลอกและวางสัญลักษณ์",
+        description:
+          "ค้นหาและคัดลอกอักขระพิเศษ ลูกศร เครื่องหมายถูก สัญลักษณ์คณิตศาสตร์ สกุลเงิน และเศษส่วน ค้นหาด้วยชื่อ อักขระ หรือจุดรหัส Unicode",
+      },
+      tr: {
+        name: "Sembol Kopyala ve Yapıştır",
+        description:
+          "Özel karakterleri, okları, onay işaretlerini, matematik ve para birimi sembollerini ve kesirleri bulun ve kopyalayın. Ada, karaktere veya Unicode kod noktasına göre arayın.",
+      },
+      vi: {
+        name: "Sao chép và dán ký hiệu",
+        description:
+          "Tìm và sao chép ký tự đặc biệt, mũi tên, dấu kiểm, ký hiệu toán học, tiền tệ và phân số. Tìm theo tên, ký tự hoặc điểm mã Unicode.",
+      },
+      "zh-CN": {
+        name: "符号复制粘贴",
+        description:
+          "查找并复制特殊字符、箭头、勾选符号、数学符号、货币符号和分数。按名称、字符或 Unicode 码点搜索。",
+      },
+      "zh-TW": {
+        name: "符號複製貼上",
+        description:
+          "尋找並複製特殊字元、箭頭、勾選符號、數學符號、貨幣符號和分數。按名稱、字元或 Unicode 碼點搜尋。",
+      },
+    },
+    relatedGroups: ["unicode-text"],
+    relatedTools: [
+      "emoji-picker",
+      "html-entity-encoder-decoder",
+      "unicode-escape-unescape",
+      "ipa-keyboard",
+    ],
+  },
+  {
     slug: "syntax-tree-generator",
     category: "diagram",
     icon: "list-tree",
@@ -253107,6 +253249,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["svg-processing"],
     relatedTools: ["svg-optimizer", "svg-to-image-converter"],
+  },
+  "symbol-picker": {
+    slug: "symbol-picker",
+    category: "text",
+    icon: "keyboard",
+    tags: [
+      "special characters",
+      "symbol picker",
+      "copy and paste symbols",
+      "character map",
+      "Unicode code point",
+      "check mark",
+      "arrows",
+      "math symbols",
+      "currency symbols",
+      "superscript",
+      "punctuation",
+    ],
+    locales: {
+      ar: {
+        name: "نسخ الرموز ولصقها",
+        description:
+          "اعثر على المحارف الخاصة والأسهم وعلامات الصح والرموز الرياضية والعملات والكسور وانسخها. ابحث بالاسم أو المحرف أو نقطة ترميز Unicode.",
+      },
+      de: {
+        name: "Symbole kopieren",
+        description:
+          "Finde und kopiere Sonderzeichen, Pfeile, Häkchen, mathematische Symbole, Währungszeichen und Brüche. Suche nach Name, Zeichen oder Unicode-Codepunkt.",
+      },
+      en: {
+        name: "Symbol Copy & Paste",
+        description:
+          "Find and copy special characters, arrows, check marks, math symbols, currency signs and fractions. Search by name, character or Unicode code point.",
+      },
+      es: {
+        name: "Copiar y pegar símbolos",
+        description:
+          "Encuentra y copia caracteres especiales, flechas, marcas de verificación, símbolos matemáticos, monedas y fracciones. Busca por nombre, carácter o punto de código Unicode.",
+      },
+      fr: {
+        name: "Copier-coller des symboles",
+        description:
+          "Trouvez et copiez des caractères spéciaux, flèches, coches, symboles mathématiques, signes monétaires et fractions. Recherchez par nom, caractère ou point de code Unicode.",
+      },
+      he: {
+        name: "העתקה והדבקה של סמלים",
+        description:
+          "מצאו והעתיקו תווים מיוחדים, חצים, סימוני וי, סמלים מתמטיים, סימני מטבע ושברים. חפשו לפי שם, תו או נקודת קוד Unicode.",
+      },
+      hi: {
+        name: "चिह्न कॉपी और पेस्ट करें",
+        description:
+          "विशेष वर्ण, तीर, सही के निशान, गणितीय चिह्न, मुद्रा चिह्न और भिन्न खोजें और कॉपी करें। नाम, वर्ण या Unicode कोड पॉइंट से खोजें।",
+      },
+      id: {
+        name: "Salin dan Tempel Simbol",
+        description:
+          "Temukan dan salin karakter khusus, panah, tanda centang, simbol matematika, mata uang, dan pecahan. Cari berdasarkan nama, karakter, atau titik kode Unicode.",
+      },
+      it: {
+        name: "Copia e incolla simboli",
+        description:
+          "Trova e copia caratteri speciali, frecce, segni di spunta, simboli matematici, valute e frazioni. Cerca per nome, carattere o punto di codice Unicode.",
+      },
+      ja: {
+        name: "記号のコピー＆ペースト",
+        description:
+          "特殊文字、矢印、チェックマーク、数学記号、通貨記号、分数を探してコピーします。名前、文字、Unicodeコードポイントで検索できます。",
+      },
+      ko: {
+        name: "기호 복사 및 붙여넣기",
+        description:
+          "특수 문자, 화살표, 체크 표시, 수학 기호, 통화 기호와 분수를 찾아 복사하세요. 이름, 문자 또는 유니코드 코드 포인트로 검색할 수 있습니다.",
+      },
+      ms: {
+        name: "Salin dan Tampal Simbol",
+        description:
+          "Cari dan salin aksara khas, anak panah, tanda semak, simbol matematik, tanda mata wang dan pecahan. Cari mengikut nama, aksara atau titik kod Unicode.",
+      },
+      nl: {
+        name: "Symbolen kopiëren",
+        description:
+          "Zoek en kopieer speciale tekens, pijlen, vinkjes, wiskundige symbolen, valutatekens en breuken. Zoek op naam, teken of Unicode-codepunt.",
+      },
+      no: {
+        name: "Kopier symboler",
+        description:
+          "Finn og kopier spesialtegn, piler, hakemerker, matematiske symboler, valutategn og brøker. Søk etter navn, tegn eller Unicode-kodepunkt.",
+      },
+      pl: {
+        name: "Kopiuj symbole",
+        description:
+          "Znajdź i skopiuj znaki specjalne, strzałki, znaki wyboru, symbole matematyczne, waluty i ułamki. Szukaj według nazwy, znaku lub punktu kodowego Unicode.",
+      },
+      pt: {
+        name: "Copiar e colar símbolos",
+        description:
+          "Encontre e copie caracteres especiais, setas, marcas de seleção, símbolos matemáticos, moedas e frações. Pesquise por nome, caractere ou ponto de código Unicode.",
+      },
+      ru: {
+        name: "Копировать символы",
+        description:
+          "Находите и копируйте специальные символы, стрелки, галочки, математические знаки, валюты и дроби. Ищите по названию, символу или кодовой точке Unicode.",
+      },
+      sv: {
+        name: "Kopiera symboler",
+        description:
+          "Hitta och kopiera specialtecken, pilar, bockar, matematiska symboler, valutatecken och bråk. Sök efter namn, tecken eller Unicode-kodpunkt.",
+      },
+      th: {
+        name: "คัดลอกและวางสัญลักษณ์",
+        description:
+          "ค้นหาและคัดลอกอักขระพิเศษ ลูกศร เครื่องหมายถูก สัญลักษณ์คณิตศาสตร์ สกุลเงิน และเศษส่วน ค้นหาด้วยชื่อ อักขระ หรือจุดรหัส Unicode",
+      },
+      tr: {
+        name: "Sembol Kopyala ve Yapıştır",
+        description:
+          "Özel karakterleri, okları, onay işaretlerini, matematik ve para birimi sembollerini ve kesirleri bulun ve kopyalayın. Ada, karaktere veya Unicode kod noktasına göre arayın.",
+      },
+      vi: {
+        name: "Sao chép và dán ký hiệu",
+        description:
+          "Tìm và sao chép ký tự đặc biệt, mũi tên, dấu kiểm, ký hiệu toán học, tiền tệ và phân số. Tìm theo tên, ký tự hoặc điểm mã Unicode.",
+      },
+      "zh-CN": {
+        name: "符号复制粘贴",
+        description:
+          "查找并复制特殊字符、箭头、勾选符号、数学符号、货币符号和分数。按名称、字符或 Unicode 码点搜索。",
+      },
+      "zh-TW": {
+        name: "符號複製貼上",
+        description:
+          "尋找並複製特殊字元、箭頭、勾選符號、數學符號、貨幣符號和分數。按名稱、字元或 Unicode 碼點搜尋。",
+      },
+    },
+    relatedGroups: ["unicode-text"],
+    relatedTools: [
+      "emoji-picker",
+      "html-entity-encoder-decoder",
+      "unicode-escape-unescape",
+      "ipa-keyboard",
+    ],
   },
   "syntax-tree-generator": {
     slug: "syntax-tree-generator",

@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "記号のコピー＆ペースト",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "構文木ジェネレーター",
     slug: "syntax-tree-generator",

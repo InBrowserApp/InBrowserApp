@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "نسخ الرموز ولصقها",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "مولّد أشجار التركيب النحوي",
     slug: "syntax-tree-generator",

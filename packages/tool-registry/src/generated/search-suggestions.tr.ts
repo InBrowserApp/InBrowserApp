@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "Sembol Kopyala ve Yapıştır",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "Sözdizim Ağacı Oluşturucu",
     slug: "syntax-tree-generator",

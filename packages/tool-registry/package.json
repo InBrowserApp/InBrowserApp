@@ -895,6 +895,7 @@
     "@tool/svg-to-pdf-converter": "workspace:*",
     "@tool/svg-to-react-converter": "workspace:*",
     "@tool/svg-viewer": "workspace:*",
+    "@tool/symbol-picker": "workspace:*",
     "@tool/syntax-tree-generator": "workspace:*",
     "@tool/tally-counter": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",

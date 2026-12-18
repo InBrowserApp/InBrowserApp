@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "符号复制粘贴",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "句法树生成器",
     slug: "syntax-tree-generator",

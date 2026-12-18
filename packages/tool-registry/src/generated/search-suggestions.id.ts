@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "text",
+    name: "Salin dan Tempel Simbol",
+    slug: "symbol-picker",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Pohon Sintaksis",
     slug: "syntax-tree-generator",
