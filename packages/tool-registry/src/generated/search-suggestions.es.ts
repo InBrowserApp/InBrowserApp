@@ -3013,6 +3013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "text",
+    name: "Traductor del alfabeto fonético de la OTAN",
+    slug: "nato-phonetic-alphabet-translator",
+  },
+  {
     category: "finance",
     name: "Calculadora de patrimonio neto",
     slug: "net-worth-calculator",

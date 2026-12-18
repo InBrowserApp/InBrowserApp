@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "words": "Słowa kodowe",
+  "direction": "Kierunek tłumaczenia",
+  "encode": "Tekst na słowa kodowe",
+  "decode": "Słowa kodowe na tekst",
+  "hint": "Użyj A–Z, 0–9, spacji lub tych znaków",
+  "decodeHint": "Oddziel słowa kodowe spacjami, a grupy znakiem /.",
+  "chart": "Alfabet fonetyczny NATO",
+  "extra": "Cyfry i symbole",
+  "empty": "Wpisz tekst lub wczytaj przykład, aby zobaczyć wynik.",
+  "unsupported": "Nieobsługiwany znak na pozycji {position}. Sprawdź tabelę poniżej.",
+  "unknown": "Nieznane słowo kodowe na pozycji {position}. Sprawdź pisownię poniżej.",
+  "long": "Użyj maksymalnie 200 znaków tekstu lub 2500 znaków słów kodowych.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "swap": "Użyj wyniku jako danych wejściowych",
+  "decodedLong": "Otrzymany tekst przekracza 200 znaków. Wpisz mniej słów kodowych."
+}

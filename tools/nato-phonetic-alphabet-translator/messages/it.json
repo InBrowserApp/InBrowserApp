@@ -1,0 +1,22 @@
+{
+  "text": "Testo",
+  "words": "Parole in codice",
+  "direction": "Direzione di conversione",
+  "encode": "Da testo a parole in codice",
+  "decode": "Da parole in codice a testo",
+  "hint": "Usa A–Z, 0–9, spazi o questi simboli",
+  "decodeHint": "Separa le parole con spazi. Usa / tra i gruppi.",
+  "chart": "Alfabeto fonetico NATO",
+  "extra": "Numeri e simboli",
+  "empty": "Inserisci il testo o carica l’esempio per vedere il risultato.",
+  "unsupported": "Carattere non supportato alla posizione {position}. Consulta la tabella.",
+  "unknown": "Parola in codice sconosciuta alla posizione {position}. Controlla la scrittura.",
+  "long": "Usa fino a 200 caratteri di testo o 2.500 caratteri di parole in codice.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "swap": "Usa risultato come input",
+  "decodedLong": "Il testo ottenuto supera i 200 caratteri. Inserisci meno parole in codice."
+}

@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "words": "Code words",
+  "direction": "Translation direction",
+  "encode": "Text to code words",
+  "decode": "Code words to text",
+  "hint": "Use A–Z, 0–9, spaces or these symbols",
+  "decodeHint": "Separate code words with spaces. Use / between groups.",
+  "chart": "NATO phonetic alphabet",
+  "extra": "Digits and symbols",
+  "empty": "Enter text or load the example to see the result.",
+  "unsupported": "Unsupported character at position {position}. Check the chart below.",
+  "unknown": "Unknown code word at position {position}. Check the spelling below.",
+  "long": "Use up to 200 characters of text or 2,500 characters of code words.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "clear": "Clear",
+  "example": "Load example",
+  "swap": "Use result as input",
+  "decodedLong": "The decoded text exceeds 200 characters. Enter fewer code words."
+}

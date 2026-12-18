@@ -1,0 +1,22 @@
+{
+  "text": "Metin",
+  "words": "Kod sözcükleri",
+  "direction": "Çeviri yönü",
+  "encode": "Metinden kod sözcüklerine",
+  "decode": "Kod sözcüklerinden metne",
+  "hint": "A–Z, 0–9, boşluk veya bu simgeleri kullanın",
+  "decodeHint": "Kod sözcüklerini boşlukla ayırın. Gruplar arasında / kullanın.",
+  "chart": "NATO fonetik alfabesi",
+  "extra": "Rakamlar ve simgeler",
+  "empty": "Sonucu görmek için metin girin veya örneği yükleyin.",
+  "unsupported": "{position} konumunda desteklenmeyen karakter var. Aşağıdaki tabloya bakın.",
+  "unknown": "{position} konumunda bilinmeyen kod sözcüğü var. Yazımını kontrol edin.",
+  "long": "En fazla 200 karakter metin veya 2.500 karakter kod sözcüğü kullanın.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "swap": "Sonucu girdi olarak kullan",
+  "decodedLong": "Dönüştürülen metin 200 karakteri aşıyor. Daha az kod sözcüğü girin."
+}

@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "words": "Kodord",
+  "direction": "Översättningsriktning",
+  "encode": "Text till kodord",
+  "decode": "Kodord till text",
+  "hint": "Använd A–Z, 0–9, mellanslag eller dessa tecken",
+  "decodeHint": "Separera kodord med mellanslag och grupper med /.",
+  "chart": "Natos bokstaveringsalfabet",
+  "extra": "Siffror och symboler",
+  "empty": "Skriv text eller ladda exemplet för att se resultatet.",
+  "unsupported": "Tecknet på position {position} stöds inte. Se tabellen nedan.",
+  "unknown": "Okänt kodord på position {position}. Kontrollera stavningen nedan.",
+  "long": "Använd högst 200 texttecken eller 2 500 tecken med kodord.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "swap": "Använd resultatet som indata",
+  "decodedLong": "Den omvandlade texten är längre än 200 tecken. Ange färre kodord."
+}

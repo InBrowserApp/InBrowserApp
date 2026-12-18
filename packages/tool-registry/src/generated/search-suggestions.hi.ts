@@ -3013,6 +3013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "text",
+    name: "नाटो ध्वन्यात्मक वर्णमाला अनुवादक",
+    slug: "nato-phonetic-alphabet-translator",
+  },
+  {
     category: "finance",
     name: "नेट वर्थ कैलकुलेटर",
     slug: "net-worth-calculator",

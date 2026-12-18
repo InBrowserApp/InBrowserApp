@@ -1,0 +1,22 @@
+{
+  "text": "Tekst",
+  "words": "Kodeord",
+  "direction": "Oversettelsesretning",
+  "encode": "Tekst til kodeord",
+  "decode": "Kodeord til tekst",
+  "hint": "Bruk A–Z, 0–9, mellomrom eller disse tegnene",
+  "decodeHint": "Skill kodeord med mellomrom og grupper med /.",
+  "chart": "NATOs bokstaveringsalfabet",
+  "extra": "Tall og symboler",
+  "empty": "Skriv inn tekst eller last inn eksempelet for å se resultatet.",
+  "unsupported": "Tegnet på posisjon {position} støttes ikke. Se oversikten nedenfor.",
+  "unknown": "Ukjent kodeord på posisjon {position}. Kontroller stavemåten nedenfor.",
+  "long": "Bruk høyst 200 teksttegn eller 2 500 tegn med kodeord.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "swap": "Bruk resultatet som inndata",
+  "decodedLong": "Teksten blir lengre enn 200 tegn. Skriv inn færre kodeord."
+}

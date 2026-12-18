@@ -79710,6 +79710,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
   {
+    slug: "nato-phonetic-alphabet-translator",
+    category: "text",
+    icon: "phone",
+    tags: [
+      "NATO phonetic alphabet",
+      "spelling alphabet",
+      "ICAO alphabet",
+      "radio alphabet",
+      "military alphabet",
+      "Alpha Bravo Charlie",
+      "Alfa Bravo Charlie",
+      "phonetic alphabet translator",
+      "call sign",
+      "code words",
+    ],
+    locales: {
+      ar: {
+        name: "مترجم الأبجدية الصوتية للناتو",
+        description:
+          "تهجَّ الأسماء وعناوين البريد والرموز بكلمات الناتو، أو حوّل الكلمات إلى حروف. يتضمن جدولاً مرجعياً.",
+      },
+      de: {
+        name: "NATO-Alphabet-Übersetzer",
+        description:
+          "Namen, E-Mail-Adressen und Codes mit dem NATO-Alphabet buchstabieren oder Codewörter zurück in Text umwandeln. Mit A–Z-Übersicht.",
+      },
+      en: {
+        name: "NATO Phonetic Alphabet Translator",
+        description:
+          "Spell names, email addresses and codes with NATO phonetic alphabet words, or turn Alfa Bravo Charlie back into ABC. Includes an A–Z reference chart.",
+      },
+      es: {
+        name: "Traductor del alfabeto fonético de la OTAN",
+        description:
+          "Deletrea nombres, correos y códigos con el alfabeto fonético de la OTAN, o convierte Alfa Bravo Charlie en ABC. Incluye una tabla de la A a la Z.",
+      },
+      fr: {
+        name: "Traducteur de l’alphabet phonétique de l’OTAN",
+        description:
+          "Épelez des noms, adresses e-mail et codes avec l’alphabet phonétique de l’OTAN, ou convertissez Alfa Bravo Charlie en ABC. Tableau de A à Z inclus.",
+      },
+      he: {
+        name: "מתרגם האלפבית הפונטי של נאט״ו",
+        description:
+          "אייתו שמות, כתובות דוא״ל וקודים במילות האלפבית הפונטי של נאט״ו, או המירו אותן בחזרה לאותיות. כולל טבלת עזר.",
+      },
+      hi: {
+        name: "नाटो ध्वन्यात्मक वर्णमाला अनुवादक",
+        description:
+          "नाम, ईमेल पते और कोड नाटो के शब्दों से बोलें या कोड शब्दों को अक्षरों में बदलें। A–Z तालिका भी देखें।",
+      },
+      id: {
+        name: "Penerjemah Alfabet Fonetik NATO",
+        description:
+          "Eja nama, alamat email, dan kode dengan kata fonetik NATO, atau ubah kata kode kembali menjadi huruf. Termasuk tabel A–Z.",
+      },
+      it: {
+        name: "Traduttore dell’alfabeto fonetico NATO",
+        description:
+          "Compita nomi, indirizzi email e codici con l’alfabeto fonetico NATO oppure converti Alfa Bravo Charlie in ABC. Include una tabella dalla A alla Z.",
+      },
+      ja: {
+        name: "NATOフォネティックコード変換",
+        description:
+          "名前やメールアドレス、コードをNATOフォネティックコードで伝えたり、Alfa Bravo CharlieをABCに戻したりできます。A〜Zの一覧表付き。",
+      },
+      ko: {
+        name: "NATO 음성 문자 변환기",
+        description:
+          "이름, 이메일 주소와 코드를 NATO 음성 문자로 읽거나 Alfa Bravo Charlie를 ABC로 되돌립니다. A–Z 대조표도 제공합니다.",
+      },
+      ms: {
+        name: "Penterjemah Abjad Fonetik NATO",
+        description:
+          "Eja nama, alamat e-mel dan kod dengan perkataan fonetik NATO, atau tukarkan perkataan kod kembali kepada huruf. Termasuk carta A–Z.",
+      },
+      nl: {
+        name: "NAVO-spellingsalfabet vertaler",
+        description:
+          "Spel namen, e-mailadressen en codes met het NAVO-spellingsalfabet of zet codewoorden terug om naar tekst. Met een A–Z-overzicht.",
+      },
+      no: {
+        name: "Oversetter for NATOs bokstaveringsalfabet",
+        description:
+          "Stav navn, e-postadresser og koder med NATOs bokstaveringsalfabet, eller gjør kodeord om til tekst. Inkluderer en A–Z-oversikt.",
+      },
+      pl: {
+        name: "Tłumacz alfabetu fonetycznego NATO",
+        description:
+          "Literuj nazwy, adresy e-mail i kody za pomocą alfabetu fonetycznego NATO lub zamieniaj słowa kodowe na tekst. Zawiera tabelę A–Z.",
+      },
+      pt: {
+        name: "Tradutor do alfabeto fonético da OTAN",
+        description:
+          "Soletra nomes, endereços de e-mail e códigos com o alfabeto fonético da OTAN ou converte Alfa Bravo Charlie em ABC. Inclui uma tabela de A a Z.",
+      },
+      ru: {
+        name: "Переводчик фонетического алфавита НАТО",
+        description:
+          "Передавайте имена, адреса электронной почты и коды словами фонетического алфавита НАТО или преобразуйте кодовые слова обратно в текст. Есть таблица A–Z.",
+      },
+      sv: {
+        name: "Översättare för Natos bokstaveringsalfabet",
+        description:
+          "Bokstavera namn, e-postadresser och koder med Natos bokstaveringsalfabet eller omvandla kodord till text. Innehåller en A–Z-tabell.",
+      },
+      th: {
+        name: "ตัวแปลงอักษรสะกดคำ NATO",
+        description:
+          "สะกดชื่อ อีเมล และรหัสด้วยอักษรสะกดคำ NATO หรือแปลง Alfa Bravo Charlie กลับเป็น ABC พร้อมตาราง A–Z",
+      },
+      tr: {
+        name: "NATO Fonetik Alfabesi Çevirici",
+        description:
+          "İsimleri, e-posta adreslerini ve kodları NATO fonetik alfabesiyle heceleyin veya Alfa Bravo Charlie sözcüklerini ABC’ye çevirin. A–Z tablosu içerir.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi bảng chữ cái ngữ âm NATO",
+        description:
+          "Đánh vần tên, địa chỉ email và mã bằng bảng chữ cái ngữ âm NATO, hoặc chuyển Alfa Bravo Charlie về ABC. Có bảng tra A–Z.",
+      },
+      "zh-CN": {
+        name: "北约音标字母翻译器",
+        description:
+          "使用北约音标字母拼读姓名、电子邮箱和代码，或将 Alfa Bravo Charlie 转回 ABC。附 A–Z 对照表。",
+      },
+      "zh-TW": {
+        name: "北約音標字母翻譯器",
+        description:
+          "使用北約音標字母拼讀姓名、電子郵件地址和代碼，或將 Alfa Bravo Charlie 轉回 ABC。附 A–Z 對照表。",
+      },
+    },
+    relatedTools: ["morse-code-converter", "ipa-keyboard", "case-converter"],
+  },
+  {
     slug: "net-worth-calculator",
     category: "finance",
     icon: "scale",
@@ -211154,6 +211289,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["unique-identifiers"],
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
+  },
+  "nato-phonetic-alphabet-translator": {
+    slug: "nato-phonetic-alphabet-translator",
+    category: "text",
+    icon: "phone",
+    tags: [
+      "NATO phonetic alphabet",
+      "spelling alphabet",
+      "ICAO alphabet",
+      "radio alphabet",
+      "military alphabet",
+      "Alpha Bravo Charlie",
+      "Alfa Bravo Charlie",
+      "phonetic alphabet translator",
+      "call sign",
+      "code words",
+    ],
+    locales: {
+      ar: {
+        name: "مترجم الأبجدية الصوتية للناتو",
+        description:
+          "تهجَّ الأسماء وعناوين البريد والرموز بكلمات الناتو، أو حوّل الكلمات إلى حروف. يتضمن جدولاً مرجعياً.",
+      },
+      de: {
+        name: "NATO-Alphabet-Übersetzer",
+        description:
+          "Namen, E-Mail-Adressen und Codes mit dem NATO-Alphabet buchstabieren oder Codewörter zurück in Text umwandeln. Mit A–Z-Übersicht.",
+      },
+      en: {
+        name: "NATO Phonetic Alphabet Translator",
+        description:
+          "Spell names, email addresses and codes with NATO phonetic alphabet words, or turn Alfa Bravo Charlie back into ABC. Includes an A–Z reference chart.",
+      },
+      es: {
+        name: "Traductor del alfabeto fonético de la OTAN",
+        description:
+          "Deletrea nombres, correos y códigos con el alfabeto fonético de la OTAN, o convierte Alfa Bravo Charlie en ABC. Incluye una tabla de la A a la Z.",
+      },
+      fr: {
+        name: "Traducteur de l’alphabet phonétique de l’OTAN",
+        description:
+          "Épelez des noms, adresses e-mail et codes avec l’alphabet phonétique de l’OTAN, ou convertissez Alfa Bravo Charlie en ABC. Tableau de A à Z inclus.",
+      },
+      he: {
+        name: "מתרגם האלפבית הפונטי של נאט״ו",
+        description:
+          "אייתו שמות, כתובות דוא״ל וקודים במילות האלפבית הפונטי של נאט״ו, או המירו אותן בחזרה לאותיות. כולל טבלת עזר.",
+      },
+      hi: {
+        name: "नाटो ध्वन्यात्मक वर्णमाला अनुवादक",
+        description:
+          "नाम, ईमेल पते और कोड नाटो के शब्दों से बोलें या कोड शब्दों को अक्षरों में बदलें। A–Z तालिका भी देखें।",
+      },
+      id: {
+        name: "Penerjemah Alfabet Fonetik NATO",
+        description:
+          "Eja nama, alamat email, dan kode dengan kata fonetik NATO, atau ubah kata kode kembali menjadi huruf. Termasuk tabel A–Z.",
+      },
+      it: {
+        name: "Traduttore dell’alfabeto fonetico NATO",
+        description:
+          "Compita nomi, indirizzi email e codici con l’alfabeto fonetico NATO oppure converti Alfa Bravo Charlie in ABC. Include una tabella dalla A alla Z.",
+      },
+      ja: {
+        name: "NATOフォネティックコード変換",
+        description:
+          "名前やメールアドレス、コードをNATOフォネティックコードで伝えたり、Alfa Bravo CharlieをABCに戻したりできます。A〜Zの一覧表付き。",
+      },
+      ko: {
+        name: "NATO 음성 문자 변환기",
+        description:
+          "이름, 이메일 주소와 코드를 NATO 음성 문자로 읽거나 Alfa Bravo Charlie를 ABC로 되돌립니다. A–Z 대조표도 제공합니다.",
+      },
+      ms: {
+        name: "Penterjemah Abjad Fonetik NATO",
+        description:
+          "Eja nama, alamat e-mel dan kod dengan perkataan fonetik NATO, atau tukarkan perkataan kod kembali kepada huruf. Termasuk carta A–Z.",
+      },
+      nl: {
+        name: "NAVO-spellingsalfabet vertaler",
+        description:
+          "Spel namen, e-mailadressen en codes met het NAVO-spellingsalfabet of zet codewoorden terug om naar tekst. Met een A–Z-overzicht.",
+      },
+      no: {
+        name: "Oversetter for NATOs bokstaveringsalfabet",
+        description:
+          "Stav navn, e-postadresser og koder med NATOs bokstaveringsalfabet, eller gjør kodeord om til tekst. Inkluderer en A–Z-oversikt.",
+      },
+      pl: {
+        name: "Tłumacz alfabetu fonetycznego NATO",
+        description:
+          "Literuj nazwy, adresy e-mail i kody za pomocą alfabetu fonetycznego NATO lub zamieniaj słowa kodowe na tekst. Zawiera tabelę A–Z.",
+      },
+      pt: {
+        name: "Tradutor do alfabeto fonético da OTAN",
+        description:
+          "Soletra nomes, endereços de e-mail e códigos com o alfabeto fonético da OTAN ou converte Alfa Bravo Charlie em ABC. Inclui uma tabela de A a Z.",
+      },
+      ru: {
+        name: "Переводчик фонетического алфавита НАТО",
+        description:
+          "Передавайте имена, адреса электронной почты и коды словами фонетического алфавита НАТО или преобразуйте кодовые слова обратно в текст. Есть таблица A–Z.",
+      },
+      sv: {
+        name: "Översättare för Natos bokstaveringsalfabet",
+        description:
+          "Bokstavera namn, e-postadresser och koder med Natos bokstaveringsalfabet eller omvandla kodord till text. Innehåller en A–Z-tabell.",
+      },
+      th: {
+        name: "ตัวแปลงอักษรสะกดคำ NATO",
+        description:
+          "สะกดชื่อ อีเมล และรหัสด้วยอักษรสะกดคำ NATO หรือแปลง Alfa Bravo Charlie กลับเป็น ABC พร้อมตาราง A–Z",
+      },
+      tr: {
+        name: "NATO Fonetik Alfabesi Çevirici",
+        description:
+          "İsimleri, e-posta adreslerini ve kodları NATO fonetik alfabesiyle heceleyin veya Alfa Bravo Charlie sözcüklerini ABC’ye çevirin. A–Z tablosu içerir.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi bảng chữ cái ngữ âm NATO",
+        description:
+          "Đánh vần tên, địa chỉ email và mã bằng bảng chữ cái ngữ âm NATO, hoặc chuyển Alfa Bravo Charlie về ABC. Có bảng tra A–Z.",
+      },
+      "zh-CN": {
+        name: "北约音标字母翻译器",
+        description:
+          "使用北约音标字母拼读姓名、电子邮箱和代码，或将 Alfa Bravo Charlie 转回 ABC。附 A–Z 对照表。",
+      },
+      "zh-TW": {
+        name: "北約音標字母翻譯器",
+        description:
+          "使用北約音標字母拼讀姓名、電子郵件地址和代碼，或將 Alfa Bravo Charlie 轉回 ABC。附 A–Z 對照表。",
+      },
+    },
+    relatedTools: ["morse-code-converter", "ipa-keyboard", "case-converter"],
   },
   "net-worth-calculator": {
     slug: "net-worth-calculator",

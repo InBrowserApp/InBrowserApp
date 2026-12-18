@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "words": "Codewörter",
+  "direction": "Übersetzungsrichtung",
+  "encode": "Text in Codewörter",
+  "decode": "Codewörter in Text",
+  "hint": "A–Z, 0–9, Leerzeichen oder diese Zeichen verwenden",
+  "decodeHint": "Codewörter durch Leerzeichen trennen. Gruppen mit / trennen.",
+  "chart": "NATO-Alphabet",
+  "extra": "Ziffern und Zeichen",
+  "empty": "Text eingeben oder Beispiel laden, um das Ergebnis zu sehen.",
+  "unsupported": "Nicht unterstütztes Zeichen an Position {position}. Siehe Übersicht unten.",
+  "unknown": "Unbekanntes Codewort an Position {position}. Schreibweise unten prüfen.",
+  "long": "Bis zu 200 Textzeichen oder 2.500 Zeichen in Codewörtern verwenden.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "swap": "Ergebnis als Eingabe verwenden",
+  "decodedLong": "Der entschlüsselte Text ist länger als 200 Zeichen. Kürze die Liste der Codewörter."
+}
