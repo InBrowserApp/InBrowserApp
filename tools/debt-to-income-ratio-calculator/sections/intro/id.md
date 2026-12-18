@@ -2,7 +2,7 @@
 
 Rasio ini mengukur bagian pendapatan bruto bulanan yang digunakan untuk pembayaran wajib. Jumlahkan pembayaran bulanan, bagi dengan pendapatan bulanan sebelum pajak dan potongan, lalu kalikan 100. Porsi perumahan hanya menggunakan pembayaran perumahan sebagai pembilang.
 
-Misalnya, pendapatan bulanan 6.000, pembayaran KPR 1.500, pembayaran mobil 100, dan pembayaran utang lain 400 menghasilkan total 2.000. DTI Anda `2000 ÷ 6000 × 100 ≈ 33.33%` dan perumahan sebesar 25% dari pendapatan bruto.
+Misalnya, pendapatan bulanan 6000, pembayaran KPR 1500, pembayaran mobil 100, dan pembayaran utang lain 400 menghasilkan total 2000. DTI Anda `2000 ÷ 6000 × 100 ≈ 33,33%` dan perumahan sebesar 25% dari pendapatan bruto.
 
 ## Pembayaran apa yang dihitung?
 
@@ -14,6 +14,6 @@ Gunakan mata uang yang sama. Kalkulator merata-ratakan 52 pembayaran mingguan at
 
 ## Berapa pembayaran perumahan sesuai target DTI?
 
-Pilih persentase target sendiri. Pada 35% dari 6.000, total pembayaran bulanan dapat mencapai 2.100. Setelah dikurangi pembayaran nonperumahan 500, tersisa **maksimum total pembayaran perumahan 1.600**. Ini menggantikan pembayaran perumahan awal 1.500. Perhitungan menggunakan pendapatan sebelum pembulatan dan membulatkan batas ke bawah hingga dua desimal.
+Pilih persentase target sendiri. Pada 35% dari 6000, total pembayaran bulanan dapat mencapai 2100. Setelah dikurangi pembayaran nonperumahan 500, tersisa **maksimum total pembayaran perumahan 1600**. Ini menggantikan pembayaran perumahan awal 1500. Perhitungan menggunakan pendapatan sebelum pembulatan dan membulatkan batas ke bawah hingga dua desimal.
 
 [Biro Perlindungan Keuangan Konsumen AS](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) menjelaskan DTI. Pemberi pinjaman dan program pinjaman berbeda dalam menghitung pendapatan, perumahan, dan kewajiban lain. Perkiraan ini tidak menentukan persetujuan pinjaman.

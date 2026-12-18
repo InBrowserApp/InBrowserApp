@@ -2,7 +2,7 @@
 
 Your debt-to-income ratio (DTI) measures the share of gross monthly income that goes toward required payments. Add the monthly payments, divide by monthly income before taxes and deductions, then multiply by 100. The housing share uses only the housing payment in the numerator.
 
-For example, with 6,000 in monthly income, a 1,500 mortgage payment, a 100 car payment and 400 in other debt payments, the total is 2,000. Your DTI is `2000 ÷ 6000 × 100 ≈ 33.33%` and housing accounts for 25% of gross income.
+For example, with 6000 in monthly income, a 1500 mortgage payment, a 100 car payment and 400 in other debt payments, the total is 2000. Your DTI is `2000 ÷ 6000 × 100 ≈ 33.33%` and housing accounts for 25% of gross income.
 
 ## Which payments count?
 
@@ -14,6 +14,6 @@ Use the same currency throughout. The calculator averages 52 weekly or 26 biweek
 
 ## What housing payment fits a target DTI?
 
-Choose your own target percentage. At 35% of 6,000, total monthly payments can reach 2,100. After subtracting the 500 in non-housing payments, that leaves a maximum **total housing payment of 1,600**. This replaces the original 1,500 housing payment. The calculation uses unrounded income and rounds the limit down to the nearest hundredth.
+Choose your own target percentage. At 35% of 6000, total monthly payments can reach 2100. After subtracting the 500 in non-housing payments, that leaves a maximum **total housing payment of 1600**. This replaces the original 1500 housing payment. The calculation uses unrounded income and rounds the limit down to the nearest hundredth.
 
 The [US Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) explains how DTI works. Lenders and loan programs differ in how they count income, housing and other obligations. This estimate cannot determine loan approval.

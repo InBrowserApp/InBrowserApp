@@ -19,7 +19,7 @@
   "total": "Toplam aylık ödemeler",
   "limit": "Azami aylık konut ödemesi",
   "exceeded": "Diğer borçlar tek başına hedefi aşıyor.",
-  "note": "Bu sınır yukarıdaki konut ödemesinin yerine geçer. Kredi verenlerin ölçütleri farklıdır.",
+  "note": "Bu sınır aylık toplam konut ödemesi için geçerlidir. Kredi verenlerin ölçütleri farklıdır.",
   "empty": "Vergi ve kesintiler öncesi gelirinizi girin.",
   "invalid": "Binlik ayırıcı olmadan en fazla 12 tam basamak ve 2 ondalık basamak kullanın. Gelir en az 1 olmalı, ödemeler negatif olmamalıdır.",
   "targetError": "0 ile 100 arasında, en fazla 2 ondalık basamaklı bir yüzde girin.",

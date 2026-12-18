@@ -19,7 +19,7 @@
   "total": "Månedlige betalinger totalt",
   "limit": "Maksimal månedlig boligbetaling",
   "exceeded": "Annen gjeld alene overstiger målet.",
-  "note": "Denne grensen erstatter boligbetalingen ovenfor. Långivere bruker ulike kriterier.",
+  "note": "Grensen gjelder de samlede månedlige boutgiftene. Långivere bruker ulike kriterier.",
   "empty": "Oppgi inntekten før skatt og trekk.",
   "invalid": "Bruk høyst 12 heltallssifre og 2 desimaler uten tusenskilletegn. Inntekten må være minst 1, og betalinger kan ikke være negative.",
   "targetError": "Oppgi en prosent fra 0 til 100 med høyst 2 desimaler.",

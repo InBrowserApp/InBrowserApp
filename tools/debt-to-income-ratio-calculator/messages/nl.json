@@ -19,7 +19,7 @@
   "total": "Totale maandelijkse betalingen",
   "limit": "Maximale maandelijkse woonbetaling",
   "exceeded": "Overige schulden alleen overschrijden je doel.",
-  "note": "Deze limiet vervangt de woonbetaling hierboven. Kredietverstrekkers gebruiken verschillende criteria.",
+  "note": "Dit maximum geldt voor de totale maandelijkse woonlasten. Kredietverstrekkers gebruiken verschillende criteria.",
   "empty": "Voer je inkomen vóór belasting en inhoudingen in.",
   "invalid": "Gebruik maximaal 12 cijfers vóór en 2 na het decimaalteken, zonder groepering. Inkomen moet minstens 1 zijn; betalingen mogen niet negatief zijn.",
   "targetError": "Voer een percentage van 0 tot 100 in met maximaal 2 decimalen.",

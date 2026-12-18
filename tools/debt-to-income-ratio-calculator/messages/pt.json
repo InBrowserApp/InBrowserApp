@@ -19,7 +19,7 @@
   "total": "Total de pagamentos mensais",
   "limit": "Pagamento mensal máximo da moradia",
   "exceeded": "As outras dívidas já ultrapassam a meta.",
-  "note": "Este limite substitui o pagamento da moradia acima. Credores usam critérios diferentes.",
+  "note": "Este limite se aplica ao pagamento mensal total da moradia. Credores usam critérios diferentes.",
   "empty": "Informe sua renda antes de impostos e descontos.",
   "invalid": "Use até 12 dígitos inteiros e 2 casas decimais sem separadores de milhar. A renda deve ser no mínimo 1 e os pagamentos não podem ser negativos.",
   "targetError": "Informe uma porcentagem de 0 a 100 com até 2 casas decimais.",

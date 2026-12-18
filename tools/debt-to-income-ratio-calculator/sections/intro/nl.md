@@ -2,7 +2,7 @@
 
 De debt-to-income ratio (DTI) meet welk deel van je bruto maandinkomen naar verplichte betalingen gaat. Tel de maandelijkse betalingen op, deel door het inkomen vóór belasting en inhoudingen en vermenigvuldig met 100. Voor het aandeel woonlasten telt alleen de woonbetaling mee.
 
-Bij 6.000 maandinkomen, 1.500 hypotheekbetaling, 100 autobetalingen en 400 andere schuldbetalingen is het totaal 2.000. De DTI is `2000 ÷ 6000 × 100 ≈ 33.33%` en wonen is 25% van het bruto-inkomen.
+Bij 6000 maandinkomen, 1500 hypotheekbetaling, 100 autobetalingen en 400 andere schuldbetalingen is het totaal 2000. De DTI is `2000 ÷ 6000 × 100 ≈ 33,33%` en wonen is 25% van het bruto-inkomen.
 
 ## Welke betalingen tellen mee?
 
@@ -14,6 +14,6 @@ Gebruik overal dezelfde valuta. De calculator verdeelt 52 wekelijkse of 26 tweew
 
 ## Welke woonbetaling past bij een doelpercentage?
 
-Kies zelf een doelpercentage. Bij 35% van 6.000 mogen de totale maandbetalingen 2.100 bedragen. Na aftrek van 500 aan overige betalingen blijft maximaal **1.600 totale woonbetaling** over. Dit vervangt de oorspronkelijke 1.500. De berekening gebruikt onafgerond inkomen en rondt de limiet naar beneden af op honderdsten.
+Kies zelf een doelpercentage. Bij 35% van 6000 mogen de totale maandbetalingen 2100 bedragen. Na aftrek van 500 aan overige betalingen blijft maximaal **1600 totale woonbetaling** over. Dit vervangt de oorspronkelijke 1500. De berekening gebruikt onafgerond inkomen en rondt de limiet naar beneden af op honderdsten.
 
 De [Amerikaanse consumentenbeschermingsdienst CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) legt DTI uit. Kredietverstrekkers en leenprogramma’s tellen inkomen, woonlasten en andere verplichtingen verschillend mee. Deze schatting bepaalt geen goedkeuring.

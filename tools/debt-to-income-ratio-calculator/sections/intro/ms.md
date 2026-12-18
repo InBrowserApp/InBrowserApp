@@ -2,7 +2,7 @@
 
 Nisbah ini mengukur bahagian pendapatan kasar bulanan yang digunakan untuk bayaran wajib. Jumlahkan bayaran bulanan, bahagi dengan pendapatan bulanan sebelum cukai dan potongan, kemudian darab 100. Bahagian perumahan hanya menggunakan bayaran perumahan sebagai pengangka.
 
-Contohnya, pendapatan bulanan 6,000, bayaran gadai janji 1,500, bayaran kereta 100 dan bayaran hutang lain 400 menghasilkan jumlah 2,000. DTI ialah `2000 ÷ 6000 × 100 ≈ 33.33%` dan perumahan ialah 25% daripada pendapatan kasar.
+Contohnya, pendapatan bulanan 6000, bayaran gadai janji 1500, bayaran kereta 100 dan bayaran hutang lain 400 menghasilkan jumlah 2000. DTI ialah `2000 ÷ 6000 × 100 ≈ 33.33%` dan perumahan ialah 25% daripada pendapatan kasar.
 
 ## Bayaran manakah yang dikira?
 
@@ -14,6 +14,6 @@ Gunakan mata wang yang sama. Kalkulator memuratakan 52 bayaran mingguan atau 26 
 
 ## Bayaran perumahan yang sesuai dengan sasaran DTI
 
-Pilih peratus sasaran sendiri. Pada 35% daripada 6,000, jumlah bayaran bulanan boleh mencapai 2,100. Selepas menolak 500 bayaran bukan perumahan, baki **bayaran perumahan keseluruhan maksimum ialah 1,600**. Ini menggantikan bayaran perumahan asal 1,500. Pengiraan menggunakan pendapatan yang belum dibundarkan dan membundarkan had ke bawah kepada perseratus terdekat.
+Pilih peratus sasaran sendiri. Pada 35% daripada 6000, jumlah bayaran bulanan boleh mencapai 2100. Selepas menolak 500 bayaran bukan perumahan, baki **bayaran perumahan keseluruhan maksimum ialah 1600**. Ini menggantikan bayaran perumahan asal 1500. Pengiraan menggunakan pendapatan yang belum dibundarkan dan membundarkan had ke bawah kepada perseratus terdekat.
 
 [Biro Perlindungan Kewangan Pengguna AS](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) menerangkan DTI. Pemberi pinjaman dan program pinjaman berbeza dalam mengira pendapatan, perumahan dan kewajipan lain. Anggaran ini tidak menentukan kelulusan pinjaman.

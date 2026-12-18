@@ -76,6 +76,8 @@ test("loads and resets the example, changes pay frequency and shows errors", () 
   screen.getByText("33.33%")
   edit(m.target, "101")
   screen.getByText(m.targetError)
+  screen.getByText("33.33%")
+  expect(btn(m.copy)).toHaveProperty("disabled", false)
   edit(m.target, "")
   edit(m.auto, "-1")
   screen.getByText(m.invalid)
@@ -83,4 +85,20 @@ test("loads and resets the example, changes pay frequency and shows errors", () 
   fireEvent.click(btn(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.income))
   screen.getByText(m.empty)
+})
+
+test("distinguishes a zero target from an invalid or absent one", () => {
+  const plan = { ...blank, income: "500" }
+  expect(
+    calculate({ ...plan, target: "0" }, "monthly", "en").result?.target?.limit
+  ).toBe("0.00")
+  for (const target of ["", "bad", "101"]) {
+    const { result, errors } = calculate(
+      { ...example, target },
+      "monthly",
+      "en"
+    )
+    expect(result).toMatchObject({ ratio: "33.33%", target: null })
+    expect(errors.has("target")).toBe(!!target)
+  }
 })

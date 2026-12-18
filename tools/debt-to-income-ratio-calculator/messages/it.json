@@ -19,7 +19,7 @@
   "total": "Totale pagamenti mensili",
   "limit": "Pagamento mensile massimo abitazione",
   "exceeded": "Gli altri debiti superano già l’obiettivo.",
-  "note": "Questo limite sostituisce il pagamento abitazione sopra. I finanziatori usano criteri diversi.",
+  "note": "Il limite si applica alla spesa mensile complessiva per la casa. I finanziatori usano criteri diversi.",
   "empty": "Inserisci il reddito prima di imposte e trattenute.",
   "invalid": "Usa fino a 12 cifre intere e 2 decimali senza separatori delle migliaia. Il reddito deve essere almeno 1 e i pagamenti non possono essere negativi.",
   "targetError": "Inserisci una percentuale da 0 a 100 con massimo 2 decimali.",

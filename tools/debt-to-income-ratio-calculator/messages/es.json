@@ -19,7 +19,7 @@
   "total": "Total de pagos mensuales",
   "limit": "Pago mensual máximo de vivienda",
   "exceeded": "Las demás deudas ya superan el objetivo.",
-  "note": "Este límite sustituye el pago de vivienda anterior. Cada prestamista usa criterios distintos.",
+  "note": "El límite se aplica al pago mensual total de la vivienda. Cada prestamista usa criterios distintos.",
   "empty": "Introduce tus ingresos antes de impuestos y deducciones.",
   "invalid": "Usa hasta 12 dígitos enteros y 2 decimales sin separadores de miles. Los ingresos deben ser al menos 1 y los pagos no pueden ser negativos.",
   "targetError": "Introduce un porcentaje de 0 a 100 con hasta 2 decimales.",

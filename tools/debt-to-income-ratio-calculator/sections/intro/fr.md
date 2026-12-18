@@ -2,7 +2,7 @@
 
 Le taux d’endettement (DTI) mesure la part du revenu mensuel brut consacrée aux paiements exigés. Additionnez les paiements mensuels, divisez par le revenu mensuel avant impôts et déductions, puis multipliez par 100. La part du logement ne prend en compte que son paiement au numérateur.
 
-Par exemple, avec 6,000 de revenu mensuel, 1,500 de mensualité immobilière, 100 pour la voiture et 400 d’autres dettes, le total est de 2,000. Le taux est `2000 ÷ 6000 × 100 ≈ 33.33%` et le logement représente 25% du revenu brut.
+Par exemple, avec 6000 de revenu mensuel, 1500 de mensualité immobilière, 100 pour la voiture et 400 d’autres dettes, le total est de 2000. Le taux est `2000 ÷ 6000 × 100 ≈ 33,33 %` et le logement représente 25 % du revenu brut.
 
 ## Quels paiements inclure ?
 
@@ -14,6 +14,6 @@ Utilisez une seule devise. Le calculateur répartit 52 paiements hebdomadaires o
 
 ## Quel paiement de logement pour un taux cible ?
 
-Choisissez votre pourcentage cible. À 35% de 6,000, les paiements mensuels totaux peuvent atteindre 2,100. Après déduction des 500 de paiements hors logement, il reste un **paiement total maximal de logement de 1,600**. Il remplace le paiement initial de 1,500. Le calcul utilise le revenu non arrondi et arrondit la limite au centième inférieur.
+Choisissez votre pourcentage cible. À 35 % de 6000, les paiements mensuels totaux peuvent atteindre 2100. Après déduction des 500 de paiements hors logement, il reste un **paiement total maximal de logement de 1600**. Il remplace le paiement initial de 1500. Le calcul utilise le revenu non arrondi et arrondit la limite au centième inférieur.
 
 Le [Bureau américain de protection financière des consommateurs](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) explique le DTI. Les prêteurs et programmes de prêt comptabilisent différemment revenus, logement et autres obligations. Cette estimation ne détermine pas l’acceptation d’un prêt.

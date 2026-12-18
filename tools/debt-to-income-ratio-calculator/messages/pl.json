@@ -19,7 +19,7 @@
   "total": "Suma miesięcznych płatności",
   "limit": "Maksymalna miesięczna płatność mieszkaniowa",
   "exceeded": "Same inne zobowiązania przekraczają cel.",
-  "note": "Ten limit zastępuje powyższą płatność mieszkaniową. Kredytodawcy stosują różne kryteria.",
+  "note": "Limit dotyczy całkowitych miesięcznych kosztów mieszkania. Kredytodawcy stosują różne kryteria.",
   "empty": "Wpisz dochód przed podatkami i potrąceniami.",
   "invalid": "Użyj do 12 cyfr całkowitych i 2 miejsc po przecinku bez separatorów grup. Dochód musi wynosić co najmniej 1, a płatności nie mogą być ujemne.",
   "targetError": "Wpisz procent od 0 do 100 z maksymalnie 2 miejscami po przecinku.",

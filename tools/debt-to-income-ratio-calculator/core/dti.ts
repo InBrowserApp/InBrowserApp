@@ -11,8 +11,7 @@ export const payments = [
   "student",
   "other",
 ] as const
-const keys = ["income", ...payments, "target"] as const
-export type Field = (typeof keys)[number]
+export type Field = "income" | (typeof payments)[number] | "target"
 export type Values = Record<Field, string>
 export const blank: Values = {
   income: "",
@@ -35,35 +34,33 @@ export const example = {
 const D = Decimal.clone({ precision: 44 })
 export function calculate(input: Values, period: Period, lang: string) {
   const errors = new Set<Field>()
-  const values = {} as Record<Field, Decimal>
-  for (const key of keys) {
+  function read(key: Field) {
     const text = input[key].trim()
-    if (!text) {
-      values[key] = new D(0)
-      continue
-    }
+    if (!text) return null
     const parsed =
       text.length > 32 || /e/i.test(text)
         ? null
         : parseDecimalText(text, lang, { allowGrouping: false })
-    if (parsed?.kind !== "valid") {
-      errors.add(key)
-      continue
+    if (parsed?.kind === "valid" && !/\.\d{3}/.test(parsed.value)) {
+      const value = new D(parsed.value)
+      if (
+        value.gte(key === "income" ? 1 : 0) &&
+        value.lt(1e12) &&
+        (key !== "target" || value.lte(100))
+      )
+        return value.abs()
     }
-    const n = new D(parsed.value)
-    if (
-      n.lt(key === "income" ? 1 : 0) ||
-      n.gte(1e12) ||
-      /\.\d{3}/.test(parsed.value) ||
-      (key === "target" && n.gt(100))
-    )
-      errors.add(key)
-    values[key] = n
+    errors.add(key)
+    return null
   }
-  if (errors.size || values.income.isZero()) return { errors, result: null }
-  const annual = values.income.mul(periods[period])
-  const total = D.sum(...payments.map((k) => values[k]))
-  const other = total.minus(values.housing)
+  const income = read("income")
+  const housing = read("housing") ?? new D(0)
+  const other = D.sum(...payments.slice(1).map((k) => read(k) ?? 0))
+  const rate = read("target")
+  if (!income || payments.some((k) => errors.has(k)))
+    return { errors, result: null }
+  const annual = income.mul(periods[period])
+  const total = other.plus(housing)
   const money = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
@@ -77,21 +74,22 @@ export function calculate(input: Values, period: Period, lang: string) {
   const ratio = (x: Decimal) =>
     percent.format(x.mul(12).div(annual).toFixed(4) as `${number}`)
   // Apply the target before dividing by 12. Never round a housing ceiling upward.
-  const ceiling = annual.mul(values.target).div(1200).minus(other)
-  const target = input.target.trim()
-    ? {
-        rate: percent.format(values.target.div(100).toNumber()),
-        limit: ceiling.lt(0)
-          ? null
-          : amount(ceiling.toDecimalPlaces(2, Decimal.ROUND_FLOOR)),
-      }
-    : null
+  let target = null
+  if (rate) {
+    const ceiling = annual.mul(rate).div(1200).minus(other)
+    target = {
+      rate: percent.format(rate.div(100).toNumber()),
+      limit: ceiling.lt(0)
+        ? null
+        : amount(ceiling.toDecimalPlaces(2, Decimal.ROUND_FLOOR)),
+    }
+  }
   return {
     errors,
     result: {
       gross: amount(annual.div(12)),
       total: amount(total),
-      share: ratio(values.housing),
+      share: ratio(housing),
       ratio: ratio(total),
       target,
     },

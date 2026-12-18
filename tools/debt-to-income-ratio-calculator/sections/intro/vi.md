@@ -2,7 +2,7 @@
 
 Tỷ lệ nợ trên thu nhập (DTI) đo phần thu nhập gộp hàng tháng dành cho các khoản phải trả. Cộng các khoản thanh toán tháng, chia cho thu nhập tháng trước thuế và khấu trừ, rồi nhân 100. Tỷ trọng nhà ở chỉ dùng khoản thanh toán nhà ở ở tử số.
 
-Ví dụ, thu nhập tháng 6.000, trả thế chấp 1.500, trả vay xe 100 và nợ khác 400 thì tổng là 2.000. DTI là `2000 ÷ 6000 × 100 ≈ 33.33%`, còn nhà ở chiếm 25% thu nhập gộp.
+Ví dụ, thu nhập tháng 6000, trả thế chấp 1500, trả vay xe 100 và nợ khác 400 thì tổng là 2000. DTI là `2000 ÷ 6000 × 100 ≈ 33,33%`, còn nhà ở chiếm 25% thu nhập gộp.
 
 ## Những khoản nào được tính?
 
@@ -14,6 +14,6 @@ Dùng cùng một loại tiền. Công cụ lấy trung bình 52 kỳ hàng tu�
 
 ## Chi phí nhà ở nào phù hợp DTI mục tiêu?
 
-Tự chọn tỷ lệ mục tiêu. 35% của 6.000 là 2.100, tức tổng thanh toán tháng có thể đạt 2.100. Trừ 500 khoản không phải nhà ở thì còn **tổng chi phí nhà ở tối đa 1.600 mỗi tháng**, thay cho mức 1.500 ban đầu. Phép tính dùng thu nhập chưa làm tròn và làm tròn xuống giới hạn đến hàng phần trăm.
+Tự chọn tỷ lệ mục tiêu. 35% của 6000 là 2100, tức tổng thanh toán tháng có thể đạt 2100. Trừ 500 khoản không phải nhà ở thì còn **tổng chi phí nhà ở tối đa 1600 mỗi tháng**, thay cho mức 1500 ban đầu. Phép tính dùng thu nhập chưa làm tròn và làm tròn xuống giới hạn đến hàng phần trăm.
 
 [Cục Bảo vệ Tài chính Người tiêu dùng Hoa Kỳ](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) giải thích cách hoạt động của DTI. Các bên cho vay và chương trình vay có cách tính thu nhập, nhà ở và nghĩa vụ khác nhau. Ước tính này không quyết định việc duyệt vay.

@@ -2,7 +2,7 @@
 
 Borç-gelir oranı (DTI), brüt aylık gelirin zorunlu ödemelere ayrılan payını ölçer. Aylık ödemeleri toplayın, vergi ve kesintiler öncesi aylık gelire bölün ve 100 ile çarpın. Konut payının payında yalnızca konut ödemesi bulunur.
 
-Örneğin aylık gelir 6,000, konut kredisi ödemesi 1,500, taşıt ödemesi 100 ve diğer borç ödemeleri 400 ise toplam 2,000 olur. Oran `2000 ÷ 6000 × 100 ≈ 33.33%` ve konut payı brüt gelirin %25’idir.
+Örneğin aylık gelir 6000, konut kredisi ödemesi 1500, taşıt ödemesi 100 ve diğer borç ödemeleri 400 ise toplam 2000 olur. Oran `2000 ÷ 6000 × 100 ≈ %33,33` ve konut payı brüt gelirin %25’idir.
 
 ## Hangi ödemeler dahil edilir?
 
@@ -14,6 +14,6 @@ Her yerde aynı para birimini kullanın. Hesaplayıcı 52 haftalık veya iki haf
 
 ## Hedef orana hangi konut ödemesi sığar?
 
-Hedef yüzdenizi seçin. 6,000 tutarının %35’i toplam aylık ödemeler için 2,100 eder. Konut dışı 500 ödeme çıkarıldığında **azami toplam konut ödemesi 1,600** kalır. Bu, ilk 1,500 konut ödemesinin yerine geçer. Hesaplama yuvarlanmamış geliri kullanır ve sınırı en yakın yüzde bire aşağı yuvarlar.
+Hedef yüzdenizi seçin. 6000 tutarının %35’i toplam aylık ödemeler için 2100 eder. Konut dışı 500 ödeme çıkarıldığında **azami toplam konut ödemesi 1600** kalır. Bu, ilk 1500 konut ödemesinin yerine geçer. Hesaplama yuvarlanmamış geliri kullanır ve sınırı en yakın yüzde bire aşağı yuvarlar.
 
 [ABD Tüketici Finansmanı Koruma Bürosu](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) DTI oranını açıklar. Kredi verenler ve programlar gelir, konut ve diğer yükümlülükleri farklı sayar. Bu tahmin kredi onayını belirlemez.

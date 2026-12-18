@@ -19,7 +19,7 @@
   "total": "Total monthly payments",
   "limit": "Maximum monthly housing payment",
   "exceeded": "Other debts alone exceed your target.",
-  "note": "This limit replaces the housing payment above. Lenders use different criteria.",
+  "note": "This is the limit for the entire monthly housing payment. Lenders use different criteria.",
   "empty": "Enter your income before taxes and deductions.",
   "invalid": "Use up to 12 whole digits and 2 decimal places without grouping. Income must be at least 1 and payments cannot be negative.",
   "targetError": "Enter a percentage from 0 to 100 with up to 2 decimal places.",

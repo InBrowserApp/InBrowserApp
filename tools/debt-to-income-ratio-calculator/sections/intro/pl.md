@@ -2,7 +2,7 @@
 
 Wskaźnik debt-to-income (DTI) mierzy udział wymaganych płatności w miesięcznym dochodzie brutto. Dodaj miesięczne płatności, podziel przez dochód przed podatkami i potrąceniami, a następnie pomnóż przez 100. Udział mieszkaniowy uwzględnia w liczniku tylko płatność mieszkaniową.
 
-Przy miesięcznym dochodzie 6 000, racie hipotecznej 1 500, racie samochodowej 100 i innych płatnościach 400 suma wynosi 2 000. DTI to `2000 ÷ 6000 × 100 ≈ 33.33%`, a mieszkanie stanowi 25% dochodu brutto.
+Przy miesięcznym dochodzie 6000, racie hipotecznej 1500, racie samochodowej 100 i innych płatnościach 400 suma wynosi 2000. DTI to `2000 ÷ 6000 × 100 ≈ 33,33%`, a mieszkanie stanowi 25% dochodu brutto.
 
 ## Które płatności uwzględnić?
 
@@ -14,6 +14,6 @@ Używaj jednej waluty. Kalkulator rozkłada 52 płatności tygodniowe lub 26 pł
 
 ## Jaka płatność mieszkaniowa odpowiada docelowemu DTI?
 
-Wybierz własny procent docelowy. Przy 35% z 6 000 suma miesięcznych płatności może wynosić 2 100. Po odjęciu 500 innych płatności pozostaje maksymalnie **1 600 łącznej płatności mieszkaniowej**. Zastępuje ona pierwotne 1 500. Obliczenie używa niezaokrąglonego dochodu i zaokrągla limit w dół do setnych.
+Wybierz własny procent docelowy. Przy 35% z 6000 suma miesięcznych płatności może wynosić 2100. Po odjęciu 500 innych płatności pozostaje maksymalnie **1600 łącznej płatności mieszkaniowej**. Zastępuje ona pierwotne 1500. Obliczenie używa niezaokrąglonego dochodu i zaokrągla limit w dół do setnych.
 
 [Amerykański urząd ochrony konsumentów CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) wyjaśnia DTI. Kredytodawcy i programy różnie traktują dochód, mieszkanie i inne zobowiązania. Szacunek nie przesądza o przyznaniu kredytu.

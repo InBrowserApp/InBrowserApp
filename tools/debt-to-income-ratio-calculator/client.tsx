@@ -46,6 +46,7 @@ export default function DebtToIncomeCalculator({
       ].join("\n")
     : ""
   function field(k: Field) {
+    const payment = k !== "income" && k !== "target"
     const invalid = errors.has(k)
     return (
       <div key={k} className="grid min-w-0 content-start gap-1.5">
@@ -59,12 +60,10 @@ export default function DebtToIncomeCalculator({
           autoComplete="off"
           dir="ltr"
           className="h-11 tabular-nums md:text-base"
-          placeholder={k === "target" || k === "income" ? undefined : "0"}
+          placeholder={payment ? "0" : undefined}
           aria-invalid={invalid}
           aria-describedby={
-            invalid
-              ? id + (k === "income" || k === "target" ? k : "payments") + "err"
-              : undefined
+            invalid ? id + (payment ? "payments" : k) + "err" : undefined
           }
           value={input[k]}
           onChange={(e) =>
@@ -74,7 +73,7 @@ export default function DebtToIncomeCalculator({
             })
           }
         />
-        {invalid && (k === "income" || k === "target") && (
+        {invalid && !payment && (
           <p
             id={id + k + "err"}
             role="alert"
@@ -92,6 +91,31 @@ export default function DebtToIncomeCalculator({
         disabled={!ready}
         className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
       >
+        <div className="flex justify-end">
+          {" "}
+          <Button
+            size="sm"
+            variant="ghost"
+            className="h-auto min-h-10 max-w-full whitespace-normal"
+            onClick={() => {
+              setInput(empty ? example : blank)
+              setPeriod("monthly")
+              first.current?.focus()
+            }}
+          >
+            {empty ? (
+              <>
+                <BookOpen />
+                {m.example}
+              </>
+            ) : (
+              <>
+                <Eraser />
+                {m.clear}
+              </>
+            )}
+          </Button>
+        </div>
         <div className="grid items-start gap-3 sm:grid-cols-2">
           {field("income")}
           <div className="grid min-w-0 gap-1.5">
@@ -113,31 +137,7 @@ export default function DebtToIncomeCalculator({
           </div>
         </div>
         <div className="grid gap-1 border-t pt-3">
-          <div className="flex flex-wrap items-center justify-between gap-1">
-            <h2 className="font-medium">{m.debts}</h2>
-            <Button
-              size="sm"
-              variant="ghost"
-              className="h-auto min-h-10 max-w-full whitespace-normal"
-              onClick={() => {
-                setInput(empty ? example : blank)
-                setPeriod("monthly")
-                first.current?.focus()
-              }}
-            >
-              {empty ? (
-                <>
-                  <BookOpen />
-                  {m.example}
-                </>
-              ) : (
-                <>
-                  <Eraser />
-                  {m.clear}
-                </>
-              )}
-            </Button>
-          </div>
+          <h2 className="font-medium">{m.debts}</h2>
           <p className="text-sm text-muted-foreground">{m.hint}</p>
         </div>
         {field("housing")}

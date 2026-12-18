@@ -19,7 +19,7 @@
   "total": "Tổng thanh toán hàng tháng",
   "limit": "Chi phí nhà ở tối đa hàng tháng",
   "exceeded": "Chỉ riêng nợ khác đã vượt mục tiêu.",
-  "note": "Giới hạn này thay cho chi phí nhà ở ở trên. Mỗi bên cho vay có tiêu chí khác nhau.",
+  "note": "Giới hạn này áp dụng cho tổng chi phí nhà ở hằng tháng. Mỗi bên cho vay có tiêu chí khác nhau.",
   "empty": "Nhập thu nhập trước thuế và các khoản khấu trừ.",
   "invalid": "Nhập tối đa 12 chữ số phần nguyên và 2 chữ số thập phân, không có dấu phân nhóm. Thu nhập ít nhất là 1 và khoản thanh toán không được âm.",
   "targetError": "Nhập tỷ lệ từ 0 đến 100 với tối đa 2 chữ số thập phân.",

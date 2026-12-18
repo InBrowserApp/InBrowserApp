@@ -2,7 +2,7 @@
 
 Die Schuldendienstquote (DTI) misst den Anteil des monatlichen Bruttoeinkommens, der für Pflichtzahlungen aufgewendet wird. Addiere die monatlichen Zahlungen, teile sie durch das Einkommen vor Steuern und Abzügen und multipliziere mit 100. Für den Wohnkostenanteil zählen nur die monatlichen Wohnkosten.
 
-Bei 6.000 monatlichem Einkommen, 1.500 Hypothekenzahlung, 100 Autokreditrate und 400 sonstigen Schuldenzahlungen beträgt die Summe 2.000. Die Quote ist `2000 ÷ 6000 × 100 ≈ 33,33 %`; Wohnen macht 25 % des Bruttoeinkommens aus.
+Bei 6000 monatlichem Einkommen, 1500 Hypothekenzahlung, 100 Autokreditrate und 400 sonstigen Schuldenzahlungen beträgt die Summe 2000. Die Quote ist `2000 ÷ 6000 × 100 ≈ 33,33 %`; Wohnen macht 25 % des Bruttoeinkommens aus.
 
 ## Welche Zahlungen zählen?
 
@@ -14,6 +14,6 @@ Verwende durchgehend dieselbe Währung. Der Rechner verteilt 52 wöchentliche od
 
 ## Wie hoch dürfen die Wohnkosten bei der Zielquote sein?
 
-Wähle deine eigene Zielquote. Bei 35 % von 6.000 dürfen die monatlichen Zahlungen insgesamt 2.100 erreichen. Nach Abzug von 500 für die übrigen Verpflichtungen bleiben höchstens **1.600 für die gesamten monatlichen Wohnkosten**. Dieser Wert ersetzt die ursprünglichen 1.500. Die Berechnung nutzt ungerundetes Einkommen und rundet den Grenzwert auf die nächste Hundertstelstelle ab.
+Wähle deine eigene Zielquote. Bei 35 % von 6000 dürfen die monatlichen Zahlungen insgesamt 2100 erreichen. Nach Abzug von 500 für die übrigen Verpflichtungen bleiben höchstens **1600 für die gesamten monatlichen Wohnkosten**. Dieser Wert ersetzt die ursprünglichen 1500. Die Berechnung nutzt ungerundetes Einkommen und rundet den Grenzwert auf die nächste Hundertstelstelle ab.
 
 Die [US-Verbraucherschutzbehörde CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) erklärt die DTI. Kreditgeber und Programme berücksichtigen Einkommen, Wohnen und andere Verpflichtungen unterschiedlich. Diese Schätzung entscheidet nicht über eine Kreditzusage.

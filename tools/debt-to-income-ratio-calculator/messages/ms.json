@@ -19,7 +19,7 @@
   "total": "Jumlah bayaran bulanan",
   "limit": "Bayaran perumahan bulanan maksimum",
   "exceeded": "Bayaran hutang lain sahaja melebihi sasaran anda.",
-  "note": "Had ini menggantikan bayaran perumahan di atas. Kriteria pemberi pinjaman berbeza.",
+  "note": "Had ini meliputi jumlah bayaran perumahan bulanan. Kriteria pemberi pinjaman berbeza.",
   "empty": "Masukkan pendapatan sebelum cukai dan potongan.",
   "invalid": "Gunakan sehingga 12 digit bulat dan 2 tempat perpuluhan tanpa pemisah ribu. Pendapatan sekurang-kurangnya 1 dan bayaran tidak boleh negatif.",
   "targetError": "Masukkan peratus dari 0 hingga 100 dengan sehingga 2 tempat perpuluhan.",

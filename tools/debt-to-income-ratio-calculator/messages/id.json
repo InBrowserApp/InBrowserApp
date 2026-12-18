@@ -19,7 +19,7 @@
   "total": "Total pembayaran bulanan",
   "limit": "Pembayaran perumahan bulanan maksimum",
   "exceeded": "Pembayaran utang lain saja melebihi target Anda.",
-  "note": "Batas ini menggantikan pembayaran perumahan di atas. Kriteria pemberi pinjaman berbeda-beda.",
+  "note": "Batas ini berlaku untuk seluruh pembayaran hunian per bulan. Kriteria pemberi pinjaman berbeda-beda.",
   "empty": "Masukkan pendapatan sebelum pajak dan potongan.",
   "invalid": "Gunakan hingga 12 digit bulat dan 2 digit desimal tanpa pemisah ribuan. Pendapatan minimal 1 dan pembayaran tidak boleh negatif.",
   "targetError": "Masukkan persentase 0 hingga 100 dengan maksimal 2 digit desimal.",

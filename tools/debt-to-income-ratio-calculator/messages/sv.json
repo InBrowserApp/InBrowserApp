@@ -19,7 +19,7 @@
   "total": "Totala månadsbetalningar",
   "limit": "Maximal månatlig boendebetalning",
   "exceeded": "Övriga skulder överstiger ensamma målet.",
-  "note": "Gränsen ersätter boendebetalningen ovan. Långivare använder olika kriterier.",
+  "note": "Gränsen gäller den totala månadskostnaden för boendet. Långivare använder olika kriterier.",
   "empty": "Ange inkomsten före skatt och avdrag.",
   "invalid": "Använd högst 12 heltalssiffror och 2 decimaler utan tusentalsavgränsare. Inkomsten måste vara minst 1 och betalningar får inte vara negativa.",
   "targetError": "Ange en procentandel från 0 till 100 med högst 2 decimaler.",
