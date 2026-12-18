@@ -1,3 +1,4 @@
+/// <reference lib="es2024.promise" />
 import { afterEach, test, expect, vi } from "vitest"
 import {
   cleanup,
@@ -67,10 +68,13 @@ test("keeps good files on failures and respects count and size caps", async () =
   add("invalid", "large", "good")
   await screen.findByText("good")
   expect(screen.getByRole("alert").textContent).toContain("invalid, large")
-  add(...Array.from({ length: 40 }, (_, i) => "img" + i))
+  add(...Array.from({ length: 49 }, (_, i) => "img" + i))
   await screen.findByText("img38")
   expect(screen.getAllByRole("listitem")).toHaveLength(40)
   expect(screen.getByRole("alert").textContent).toContain("img39")
+  expect(screen.getByRole("alert").textContent).toContain("(10)")
+  expect(screen.getByRole("alert").textContent).toContain("+6")
+  expect(screen.getByRole("alert").textContent).not.toContain("img43")
   vi.spyOn(slides, "writeDeck").mockRejectedValue(new Error())
   fireEvent.click(screen.getByText(m.download))
   await screen.findByText(m.failed)
@@ -78,15 +82,11 @@ test("keeps good files on failures and respects count and size caps", async () =
 })
 test("cancelling prevents a late read or download", async () => {
   const add = setup()
-  let complete!: (v: typeof picture) => void
-  vi.mocked(prepare).mockReturnValueOnce(
-    new Promise((resolve) => {
-      complete = resolve
-    })
-  )
+  const pending = Promise.withResolvers<typeof picture>()
+  vi.mocked(prepare).mockReturnValueOnce(pending.promise)
   add("late")
   fireEvent.click(screen.getByText(m.cancel))
-  complete(picture)
+  pending.resolve(picture)
   add("current")
   await screen.findByText("current")
   expect(screen.queryByText("late")).toBeNull()

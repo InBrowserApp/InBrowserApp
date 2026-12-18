@@ -41,6 +41,7 @@ export default function Client({
   )
   const first = photos[0]
   const size = first && slideSize(layout, first.width / first.height)
+  const ratio = size && size.width / size.height
   function label(page: number, total: number, template = m.slide) {
     return template
       .replace("{page}", page.toLocaleString(lang))
@@ -51,12 +52,12 @@ export default function Client({
     setError("")
     const next = [...photos]
     let bytes = photos.reduce((sum, p) => sum + pictureBytes(p.data), 0)
-    const invalid: string[] = []
+    let invalid = 0
     const skipped: string[] = []
     for (const [index, file] of files.entries()) {
       if (next.length >= 40) {
-        skipped.push(...files.slice(index, index + 4).map((f) => f.name))
-        break
+        skipped.push(file.name)
+        continue
       }
       setBusy(label(index + 1, files.length, m.reading))
       try {
@@ -68,23 +69,34 @@ export default function Client({
           next.push({ ...picture, name: file.name, id: ++serial.current })
         }
       } catch {
-        invalid.push(file.name)
+        invalid++
+        skipped.push(file.name)
       }
       if (token !== job.current) return
     }
     setPhotos(next)
     setBusy("")
-    setError(
-      [
-        invalid.length ? m.invalid : "",
-        skipped.length ? m.limit : "",
-        invalid.length || skipped.length
-          ? m.skipped + " — " + [...invalid, ...skipped].join(", ")
-          : "",
-      ]
-        .filter(Boolean)
-        .join(" ")
-    )
+    if (skipped.length) {
+      const names = skipped.slice(0, 4).join(", ")
+      const more =
+        skipped.length > 4
+          ? " … +" + (skipped.length - 4).toLocaleString(lang)
+          : ""
+      setError(
+        [
+          invalid ? m.invalid : "",
+          skipped.length > invalid ? m.limit : "",
+          m.skipped +
+            " (" +
+            skipped.length.toLocaleString(lang) +
+            ") — " +
+            names +
+            more,
+        ]
+          .filter(Boolean)
+          .join(" ")
+      )
+    }
   }
   async function save() {
     const token = ++job.current
@@ -101,7 +113,8 @@ export default function Client({
   }
   function move(index: number, offset: number) {
     const next = [...photos]
-    next.splice(index + offset, 0, ...next.splice(index, 1))
+    next[index] = photos[index + offset]!
+    next[index + offset] = photos[index]!
     setPhotos(next)
   }
   return (
@@ -154,12 +167,12 @@ export default function Client({
           {error}
         </p>
       )}
-      {size && (
-        <>
+      {ratio && (
+        <fieldset disabled={!!busy} className="grid min-w-0 gap-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <Button
               variant="outline"
-              disabled={!!busy}
+
               onClick={() => {
                 setPhotos([])
                 setError("")
@@ -167,7 +180,7 @@ export default function Client({
             >
               {m.clear}
             </Button>
-            <Button disabled={!!busy} onClick={save}>
+            <Button onClick={save}>
               <Download />
               {m.download}
             </Button>
@@ -183,8 +196,8 @@ export default function Client({
                   <img
                     className="mx-auto w-full border bg-white object-contain"
                     style={{
-                      aspectRatio: size.width / size.height,
-                      maxWidth: (size.width / size.height) * 240,
+                      aspectRatio: ratio,
+                      maxWidth: ratio * 240,
                     }}
                     loading="lazy"
                     src={photo.data}
@@ -197,23 +210,28 @@ export default function Client({
                     <span className="me-auto text-sm tabular-nums">
                       {(index + 1).toLocaleString(lang)}
                     </span>
-                    <DocumentIconButton
-                      label={m.previous + " · " + slide}
-                      disabled={!!busy || !index}
-                      onClick={() => move(index, -1)}
-                    >
-                      <ChevronLeft className="rtl:rotate-180" />
-                    </DocumentIconButton>
-                    <DocumentIconButton
-                      label={m.next + " · " + slide}
-                      disabled={!!busy || index === photos.length - 1}
-                      onClick={() => move(index, 1)}
-                    >
-                      <ChevronRight className="rtl:rotate-180" />
-                    </DocumentIconButton>
+                    {photos.length > 1 && (
+                      <>
+                        {" "}
+                        <DocumentIconButton
+                          label={m.previous + " · " + slide}
+                          disabled={!index}
+                          onClick={() => move(index, -1)}
+                        >
+                          <ChevronLeft className="rtl:rotate-180" />
+                        </DocumentIconButton>
+                        <DocumentIconButton
+                          label={m.next + " · " + slide}
+                          disabled={index === photos.length - 1}
+                          onClick={() => move(index, 1)}
+                        >
+                          <ChevronRight className="rtl:rotate-180" />
+                        </DocumentIconButton>
+                      </>
+                    )}{" "}
                     <DocumentIconButton
                       label={m.remove + " · " + slide}
-                      disabled={!!busy}
+
                       onClick={() => {
                         setPhotos(photos.filter((p) => p !== photo))
                         setError("")
@@ -226,7 +244,7 @@ export default function Client({
               )
             })}
           </ol>
-        </>
+        </fieldset>
       )}
     </div>
   )
