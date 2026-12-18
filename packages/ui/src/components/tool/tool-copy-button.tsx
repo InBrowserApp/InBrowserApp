@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
-import { Check, Copy } from "@workspace/ui/icons"
+import { Check, Copy, TriangleAlert } from "@workspace/ui/icons"
 
 type ToolCopyButtonProps = Readonly<{
   value: string | (() => string)
@@ -102,6 +102,8 @@ function ToolCopyButton({
     >
       {copied ? (
         <Check data-icon="inline-start" />
+      ) : status === "failed" && size === "icon-sm" ? (
+        <TriangleAlert data-icon="inline-start" className="text-destructive" />
       ) : (
         <Copy data-icon="inline-start" />
       )}

@@ -4673,6 +4673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "user-agent-parser",
   },
   {
+    category: "random",
+    name: "उपयोगकर्ता नाम जनरेटर",
+    slug: "username-generator",
+  },
+  {
     category: "web",
     name: "UTM लिंक जनरेटर",
     slug: "utm-link-builder",

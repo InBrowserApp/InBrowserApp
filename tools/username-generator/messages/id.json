@@ -1,0 +1,22 @@
+{
+  "keyword": "Kata kunci (opsional)",
+  "placeholder": "mis. luna",
+  "limit": "Panjang maksimum",
+  "separator": "Pemisah",
+  "none": "Tidak ada",
+  "underscore": "Garis bawah (_)",
+  "dot": "Titik (.)",
+  "hyphen": "Tanda hubung (-)",
+  "digits": "Tambahkan dua angka",
+  "refresh": "Ide baru",
+  "ideas": "Ide nama pengguna",
+  "copy": "Salin",
+  "copyOne": "Salin {name}",
+  "all": "Salin semua",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Mulai dengan huruf. Gunakan hanya huruf dan angka, tanpa spasi.",
+  "long": "Gunakan maksimal {max} karakter untuk kata kunci dengan pengaturan ini.",
+  "notice": "Ide dibuat di perangkat Anda. Ketersediaan tidak diperiksa.",
+  "updated": "12 saran nama pengguna baru telah dibuat."
+}

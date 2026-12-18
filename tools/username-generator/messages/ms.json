@@ -1,0 +1,22 @@
+{
+  "keyword": "Kata kunci (pilihan)",
+  "placeholder": "cth. luna",
+  "limit": "Panjang maksimum",
+  "separator": "Pemisah",
+  "none": "Tiada",
+  "underscore": "Garis bawah (_)",
+  "dot": "Titik (.)",
+  "hyphen": "Sempang (-)",
+  "digits": "Tambah dua digit",
+  "refresh": "Idea baharu",
+  "ideas": "Idea nama pengguna",
+  "copy": "Salin",
+  "copyOne": "Salin {name}",
+  "all": "Salin semua",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Mulakan dengan huruf. Gunakan huruf dan digit sahaja, tanpa ruang.",
+  "long": "Gunakan maksimum {max} aksara untuk kata kunci dengan tetapan ini.",
+  "notice": "Idea dijana pada peranti anda. Ketersediaan tidak disemak.",
+  "updated": "12 cadangan nama pengguna baharu telah dijana."
+}

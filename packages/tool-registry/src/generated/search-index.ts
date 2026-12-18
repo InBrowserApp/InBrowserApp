@@ -120870,6 +120870,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "username-generator",
+    category: "random",
+    icon: "at-sign",
+    tags: [
+      "username generator",
+      "random usernames",
+      "social media handle",
+      "nickname",
+      "gamertag",
+      "gaming names",
+      "usernames with keywords",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ أسماء المستخدمين",
+        description:
+          "احصل على 12 فكرة لاسم مستخدم لوسائل التواصل أو الألعاب. أضف كلمة مفتاحية وحدد الطول واختر فاصلًا وأضف رقمين. انسخ فكرة أو القائمة كلها.",
+      },
+      de: {
+        name: "Nutzernamen finden",
+        description:
+          "Erhalte 12 Ideen für Nutzernamen für soziale Medien oder Spiele. Gib ein Stichwort ein, begrenze die Länge, wähle ein Trennzeichen und füge Ziffern hinzu. Kopiere eine Idee oder die ganze Liste.",
+      },
+      en: {
+        name: "Username Generator",
+        description:
+          "Get 12 username ideas for social media or games. Include a keyword, set a length limit, choose a separator and add digits. Copy one idea or the whole list.",
+      },
+      es: {
+        name: "Generador de nombres de usuario",
+        description:
+          "Obtén 12 ideas de nombres de usuario para redes sociales o juegos. Incluye una palabra clave, limita la longitud, elige un separador y añade dígitos. Copia una idea o toda la lista.",
+      },
+      fr: {
+        name: "Générateur de noms d’utilisateur",
+        description:
+          "Obtenez 12 idées de noms d’utilisateur pour les réseaux sociaux ou les jeux. Ajoutez un mot-clé, limitez la longueur, choisissez un séparateur et ajoutez des chiffres. Copiez une idée ou toute la liste.",
+      },
+      he: {
+        name: "מחולל שמות משתמש",
+        description:
+          "קבלו 12 רעיונות לשמות משתמש לרשתות חברתיות או למשחקים. הוסיפו מילת מפתח, הגדירו אורך מרבי, בחרו מפריד והוסיפו ספרות. העתיקו רעיון אחד או את הרשימה.",
+      },
+      hi: {
+        name: "उपयोगकर्ता नाम जनरेटर",
+        description:
+          "सोशल मीडिया या गेम के लिए उपयोगकर्ता नाम के 12 सुझाव पाएँ। कीवर्ड शामिल करें, लंबाई की सीमा और विभाजक चुनें और अंक जोड़ें। एक सुझाव या पूरी सूची कॉपी करें।",
+      },
+      id: {
+        name: "Generator Nama Pengguna",
+        description:
+          "Dapatkan 12 ide nama pengguna untuk media sosial atau gim. Sertakan kata kunci, tetapkan batas panjang, pilih pemisah, dan tambahkan angka. Salin satu ide atau seluruh daftar.",
+      },
+      it: {
+        name: "Generatore di nomi utente",
+        description:
+          "Ottieni 12 idee per nomi utente per social o giochi. Inserisci una parola chiave, imposta la lunghezza, scegli un separatore e aggiungi cifre. Copia un’idea o l’intero elenco.",
+      },
+      ja: {
+        name: "ユーザー名ジェネレーター",
+        description:
+          "SNSやゲーム向けのユーザー名を12件提案します。キーワード、最大文字数、区切り文字、数字の追加を設定し、1件または全件をコピーできます。",
+      },
+      ko: {
+        name: "사용자 이름 생성기",
+        description:
+          "소셜 미디어나 게임에 쓸 사용자 이름 12개를 제안합니다. 키워드와 최대 길이, 구분자를 설정하고 숫자를 추가해 하나 또는 전체 목록을 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Nama Pengguna",
+        description:
+          "Dapatkan 12 idea nama pengguna untuk media sosial atau permainan. Sertakan kata kunci, tetapkan had panjang, pilih pemisah dan tambah digit. Salin satu idea atau seluruh senarai.",
+      },
+      nl: {
+        name: "Gebruikersnaam maken",
+        description:
+          "Krijg 12 ideeën voor gebruikersnamen voor sociale media of games. Voeg een trefwoord toe, stel een lengtelimiet in, kies een scheidingsteken en voeg cijfers toe. Kopieer één idee of de hele lijst.",
+      },
+      no: {
+        name: "Lag brukernavn",
+        description:
+          "Få 12 forslag til brukernavn for sosiale medier eller spill. Ta med et nøkkelord, sett en lengdegrense, velg et skilletegn og legg til sifre. Kopier ett forslag eller hele listen.",
+      },
+      pl: {
+        name: "Generator nazw użytkownika",
+        description:
+          "Otrzymaj 12 pomysłów na nazwę użytkownika do mediów społecznościowych lub gier. Dodaj słowo kluczowe, ustaw limit długości, wybierz separator i dodaj cyfry. Skopiuj jeden pomysł lub całą listę.",
+      },
+      pt: {
+        name: "Gerador de nomes de usuário",
+        description:
+          "Receba 12 ideias de nomes de usuário para redes sociais ou jogos. Inclua uma palavra-chave, limite o tamanho, escolha um separador e adicione dígitos. Copie uma ideia ou a lista inteira.",
+      },
+      ru: {
+        name: "Генератор имён",
+        description:
+          "Получите 12 идей для имени пользователя в соцсетях или играх. Добавьте ключевое слово, задайте предел длины, выберите разделитель и добавьте цифры. Скопируйте одну идею или весь список.",
+      },
+      sv: {
+        name: "Skapa användarnamn",
+        description:
+          "Få 12 idéer till användarnamn för sociala medier eller spel. Lägg till ett nyckelord, ange en längdgräns, välj avgränsare och lägg till siffror. Kopiera en idé eller hela listan.",
+      },
+      th: {
+        name: "เครื่องมือสร้างชื่อผู้ใช้",
+        description:
+          "รับไอเดียชื่อผู้ใช้ 12 ชื่อสำหรับโซเชียลมีเดียหรือเกม ใส่คำสำคัญ กำหนดความยาว เลือกตัวคั่นและเพิ่มตัวเลข แล้วคัดลอกหนึ่งชื่อหรือทั้งรายการ",
+      },
+      tr: {
+        name: "Kullanıcı Adı Oluşturucu",
+        description:
+          "Sosyal medya veya oyunlar için 12 kullanıcı adı fikri alın. Anahtar kelime ekleyin, uzunluk sınırını belirleyin, ayırıcı seçin ve rakam ekleyin. Bir fikri veya tüm listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo tên người dùng",
+        description:
+          "Nhận 12 ý tưởng tên người dùng cho mạng xã hội hoặc trò chơi. Thêm từ khóa, đặt giới hạn độ dài, chọn dấu phân cách và thêm chữ số. Sao chép một tên hoặc cả danh sách.",
+      },
+      "zh-CN": {
+        name: "用户名生成器",
+        description:
+          "为社交账号或游戏角色生成 12 个候选用户名。添加关键词、设置长度上限、选择分隔符并添加数字。复制单个名称或整个列表。",
+      },
+      "zh-TW": {
+        name: "使用者名稱產生器",
+        description:
+          "一次產生 12 個適合社群帳號或遊戲角色的使用者名稱。加入關鍵字、設定長度上限、選擇分隔符並加入數字。複製單一名稱或整份清單。",
+      },
+    },
+  },
+  {
     slug: "utm-link-builder",
     category: "web",
     icon: "link-2",

@@ -1,0 +1,22 @@
+{
+  "keyword": "Trefwoord (optioneel)",
+  "placeholder": "bijv. luna",
+  "limit": "Maximale lengte",
+  "separator": "Scheidingsteken",
+  "none": "Geen",
+  "underscore": "Liggend streepje (_)",
+  "dot": "Punt (.)",
+  "hyphen": "Koppelteken (-)",
+  "digits": "Twee cijfers toevoegen",
+  "refresh": "Nieuwe ideeën",
+  "updated": "12 nieuwe suggesties voor gebruikersnamen gegenereerd.",
+  "ideas": "Ideeën voor gebruikersnamen",
+  "copy": "Kopiëren",
+  "copyOne": "{name} kopiëren",
+  "all": "Alles kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "invalid": "Begin met een letter. Gebruik alleen letters en cijfers, zonder spaties.",
+  "long": "Gebruik met deze instellingen maximaal {max} tekens voor het trefwoord.",
+  "notice": "Ideeën worden op je apparaat gegenereerd. Beschikbaarheid wordt niet gecontroleerd."
+}

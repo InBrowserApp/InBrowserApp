@@ -85930,6 +85930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "username-generator",
+    language: "ar",
+  },
+  {
+    slug: "username-generator",
+    language: "de",
+  },
+  {
+    slug: "username-generator",
+    language: "en",
+  },
+  {
+    slug: "username-generator",
+    language: "es",
+  },
+  {
+    slug: "username-generator",
+    language: "fr",
+  },
+  {
+    slug: "username-generator",
+    language: "he",
+  },
+  {
+    slug: "username-generator",
+    language: "hi",
+  },
+  {
+    slug: "username-generator",
+    language: "id",
+  },
+  {
+    slug: "username-generator",
+    language: "it",
+  },
+  {
+    slug: "username-generator",
+    language: "ja",
+  },
+  {
+    slug: "username-generator",
+    language: "ko",
+  },
+  {
+    slug: "username-generator",
+    language: "ms",
+  },
+  {
+    slug: "username-generator",
+    language: "nl",
+  },
+  {
+    slug: "username-generator",
+    language: "no",
+  },
+  {
+    slug: "username-generator",
+    language: "pl",
+  },
+  {
+    slug: "username-generator",
+    language: "pt",
+  },
+  {
+    slug: "username-generator",
+    language: "ru",
+  },
+  {
+    slug: "username-generator",
+    language: "sv",
+  },
+  {
+    slug: "username-generator",
+    language: "th",
+  },
+  {
+    slug: "username-generator",
+    language: "tr",
+  },
+  {
+    slug: "username-generator",
+    language: "vi",
+  },
+  {
+    slug: "username-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "username-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "utm-link-builder",
     language: "ar",
   },

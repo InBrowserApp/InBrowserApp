@@ -1,0 +1,22 @@
+{
+  "keyword": "Parola chiave (facoltativa)",
+  "placeholder": "es. luna",
+  "limit": "Lunghezza massima",
+  "separator": "Separatore",
+  "none": "Nessuno",
+  "underscore": "Trattino basso (_)",
+  "dot": "Punto (.)",
+  "hyphen": "Trattino (-)",
+  "digits": "Aggiungi due cifre",
+  "refresh": "Nuove idee",
+  "ideas": "Idee per nomi utente",
+  "copy": "Copia",
+  "copyOne": "Copia {name}",
+  "all": "Copia tutto",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "invalid": "Inizia con una lettera. Usa solo lettere e cifre, senza spazi.",
+  "long": "Con queste impostazioni usa al massimo {max} caratteri per la parola chiave.",
+  "notice": "Le idee sono generate sul dispositivo. La disponibilità non viene verificata.",
+  "updated": "Sono stati generati 12 nuovi suggerimenti di nomi utente."
+}

@@ -1,0 +1,22 @@
+{
+  "keyword": "Keyword (optional)",
+  "placeholder": "e.g. luna",
+  "limit": "Maximum length",
+  "separator": "Separator",
+  "none": "None",
+  "underscore": "Underscore (_)",
+  "dot": "Period (.)",
+  "hyphen": "Hyphen (-)",
+  "digits": "Add two digits",
+  "refresh": "New ideas",
+  "updated": "Generated 12 new username suggestions.",
+  "ideas": "Username ideas",
+  "copy": "Copy",
+  "copyOne": "Copy {name}",
+  "all": "Copy all",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "invalid": "Start with a letter. Use only letters and digits, without spaces.",
+  "long": "Use at most {max} characters for the keyword with these settings.",
+  "notice": "Ideas are generated on your device. Availability is not checked."
+}
