@@ -23,6 +23,8 @@ test("reduces exact steps across zero and counts gaps", () => {
   expect(diagram({ ...initial, start: "-100" })!.ticks.at(-1)!.value).toBe(
     "−90"
   )
+  for (const start of ["－５", "−٥", "-۵", "-५", "-๕", "\u061c-5"])
+    expect(diagram({ ...initial, start })!.ticks[0]!.value).toBe("−5")
   const line = diagram({ ...initial, start: "−1", step: "1/4", intervals: 8 })!
   expect(line.ticks.map((t) => t.value)).toEqual([
     "−1",
@@ -39,6 +41,9 @@ test("reduces exact steps across zero and counts gaps", () => {
   for (const start of ["101", "-101", "", "1e1", "3.5"])
     expect(diagram({ ...initial, start })).toBeNull()
   for (const intervals of [12, 20]) {
+    expect(diagram({ ...initial, intervals })!.size).toBe(
+      intervals === 20 ? 18 : 24
+    )
     const d = diagram({
       ...initial,
       start: "-100",
@@ -51,7 +56,7 @@ test("reduces exact steps across zero and counts gaps", () => {
     )
   }
 })
-test("resets invalid input and exports selected labels", () => {
+test("resets invalid input and exports selected labels", async () => {
   render(<NumberLineGenerator messages={m} title="Number line" />)
   click(m.negative)
   expect(screen.getByText("−5")).toBeTruthy()
@@ -63,10 +68,18 @@ test("resets invalid input and exports selected labels", () => {
   select(m.intervals, "6")
   select(m.labels, "ends")
   expect(screen.getByRole("img").textContent).toBe("02")
+  click(m.svg)
+  const endpoints = await vi.mocked(downloadBlob).mock.calls[0]![0].text()
+  expect(endpoints).toContain("0 … 2")
+  expect(endpoints).not.toContain("1/3")
   select(m.labels, "none")
   expect(screen.getByRole("img").textContent).toBe("")
   click(m.svg)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "number-line.svg")
+  const blank = await vi.mocked(downloadBlob).mock.calls[1]![0].text()
+  expect(blank).toContain(m.none)
+  expect(blank).not.toContain("0 … 2")
+  expect(blank).not.toContain("1/3")
   click(m.reset)
   expect(screen.getByRole("img").textContent).toBe("012345678910")
 })
@@ -79,6 +92,7 @@ test("downloads both page sizes and recovers from a failed export", async () => 
   expect(screen.getByText(m.preparing)).toBeTruthy()
   expect((await screen.findByRole("alert")).textContent).toBe(m.failed)
   select(m.paper, "Letter")
+  expect(screen.queryByRole("alert")).toBeNull()
   select(m.copies, "8")
   click(m.quarters)
   click(m.pdf)

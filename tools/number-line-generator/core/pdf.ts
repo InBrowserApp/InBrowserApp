@@ -14,7 +14,7 @@ export async function worksheet(
   const scale = (width - 72) / 1100
   const size = d.size * scale
   for (let i = 0; i < copies; i++) {
-    const center = height - ((i + 0.5) * height) / copies
+    const center = height - 24 - ((i + 0.5) * (height - 48)) / copies
     const at = (x: number, y: number) => ({
       x: 36 + x * scale,
       y: center + (80 - y) * scale,

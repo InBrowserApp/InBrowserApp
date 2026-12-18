@@ -7,6 +7,7 @@ import { diagram, initial, steps } from "./core/ticks"
 import type english from "./messages/en.json"
 
 type Messages = typeof english
+const defaults = { ...initial, paper: "A4", copies: 6 }
 const selectClass =
   "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
 const labelClass = "grid min-w-0 content-end gap-1.5 text-sm font-medium"
@@ -19,9 +20,8 @@ export default function NumberLineGenerator({
   messages: Messages
   title: string
 }) {
-  const [settings, set] = useState(initial)
-  const [paper, setPaper] = useState("A4")
-  const [copies, setCopies] = useState(6)
+  const [settings, set] = useState(defaults)
+  const { paper, copies } = settings
   const [status, setStatus] = useState<"busy" | "failed" | null>(null)
   const ref = useRef<SVGSVGElement>(null)
   const error = useId()
@@ -32,7 +32,7 @@ export default function NumberLineGenerator({
         .replace("{end}", "\u2066" + d.ticks.at(-1)!.value + "\u2069")
         .replace("{step}", "\u2066" + settings.step + "\u2069")
     : ""
-  function update(change: Partial<typeof initial>) {
+  function update(change: Partial<typeof defaults>) {
     set({ ...settings, ...change })
     setStatus(null)
   }
@@ -133,11 +133,7 @@ export default function NumberLineGenerator({
           <Button
             variant="ghost"
             className={buttonClass + " ms-auto"}
-            onClick={() => {
-              update(initial)
-              setPaper("A4")
-              setCopies(6)
-            }}
+            onClick={() => update(defaults)}
           >
             <RotateCcw />
             {m.reset}
@@ -161,9 +157,24 @@ export default function NumberLineGenerator({
                 viewBox="0 0 1100 166"
                 width="1100"
                 height="166"
-                style={{ width: "100%", height: "auto" }}
+                className="h-auto w-full"
                 role="img"
-                aria-label={summary}
+                aria-label={
+                  settings.labels === "all"
+                    ? summary
+                    : [
+                        m.preview,
+                        m.intervals + " " + settings.intervals,
+                        settings.labels === "ends"
+                          ? m.ends +
+                            " \u2066" +
+                            d.ticks[0]!.value +
+                            " … " +
+                            d.ticks.at(-1)!.value +
+                            "\u2069"
+                          : m.none,
+                      ].join(", ")
+                }
                 direction="ltr"
                 fontSize={d.size}
                 fontFamily="Arial, sans-serif"
@@ -204,7 +215,7 @@ export default function NumberLineGenerator({
           <select
             className={selectClass}
             value={paper}
-            onChange={(e) => setPaper(e.currentTarget.value)}
+            onChange={(e) => update({ paper: e.currentTarget.value })}
           >
             <option>A4</option>
             <option value="Letter">{m.letter}</option>
@@ -215,7 +226,7 @@ export default function NumberLineGenerator({
           <select
             className={selectClass}
             value={copies}
-            onChange={(e) => setCopies(Number(e.currentTarget.value))}
+            onChange={(e) => update({ copies: Number(e.currentTarget.value) })}
           >
             {[1, 2, 4, 6, 8].map((n) => (
               <option key={n}>{n}</option>

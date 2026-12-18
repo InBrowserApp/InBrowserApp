@@ -19,12 +19,18 @@ function fraction(n: number, d: number) {
   const g = gcd(Math.abs(n), d)
   return String(n / g).replace("-", "−") + (g === d ? "" : "/" + d / g)
 }
+const digits = "０１２３４５６７８９٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙"
 export function diagram({ start, step, intervals, labels }: typeof initial) {
-  const input = start.trim().replace(/^−/, "-")
+  const input = start
+    .replace(/[\u061c\u200e\u200f\u2066-\u2069]/g, "")
+    .trim()
+    .replace(/^[−－]/, "-")
+    .replace(/[０-９٠-٩۰-۹०-९๐-๙]/g, (c) => String(digits.indexOf(c) % 10))
   if (!/^[+-]?\d+$/.test(input) || Math.abs(Number(input)) > 100) return null
   const [unit, denominator = 1] = step.split("/").map(Number)
+  const first = Number(input) * denominator
   const ticks = Array.from({ length: intervals + 1 }, (_, i) => {
-    const value = fraction(Number(input) * denominator + i * unit!, denominator)
+    const value = fraction(first + i * unit!, denominator)
     const show =
       labels === "all" || (labels === "ends" && (i === 0 || i === intervals))
     return { x: 60 + (i * 980) / intervals, value, show }
@@ -40,7 +46,8 @@ export function diagram({ start, step, intervals, labels }: typeof initial) {
   const compact = ticks.every(
     (t) => !t.show || t.value.split("/")[0]!.length <= 2
   )
-  const size = intervals > 14 ? 18 : intervals > 10 ? 24 : compact ? 44 : 30
+  const gaps = labels === "all" ? intervals : 1
+  const size = gaps > 14 ? 18 : gaps > 10 ? 24 : compact ? 44 : 30
   for (const { x, value, show } of ticks) {
     lines.push([x, 24, x, 52])
     if (!show) continue
