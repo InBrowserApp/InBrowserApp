@@ -8,6 +8,7 @@
   "print": "Print or save PDF",
   "puzzles": "Puzzles",
   "answers": "Answers",
+  "answerDigit": "Answer {digit}",
   "puzzle": "Sudoku {number}",
   "generated": "Worksheet {number} ready.",
   "copy": "Copy puzzle",

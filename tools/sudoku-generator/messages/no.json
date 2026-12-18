@@ -13,5 +13,6 @@
   "copy": "Kopier oppgave",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes",
-  "hint": "Bruk sifrene 1–9 nøyaktig én gang i hver rad, kolonne og 3×3-boks."
+  "hint": "Bruk sifrene 1–9 nøyaktig én gang i hver rad, kolonne og 3×3-boks.",
+  "answerDigit": "Svar {digit}"
 }

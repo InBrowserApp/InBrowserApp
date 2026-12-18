@@ -13,5 +13,6 @@
   "copy": "Puzzel kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
-  "hint": "Gebruik de cijfers 1–9 precies één keer in elke rij, kolom en elk 3×3-blok."
+  "hint": "Gebruik de cijfers 1–9 precies één keer in elke rij, kolom en elk 3×3-blok.",
+  "answerDigit": "Antwoord {digit}"
 }

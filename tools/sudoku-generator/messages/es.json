@@ -13,5 +13,6 @@
   "copy": "Copiar sudoku",
   "copied": "Copiado",
   "failed": "No se pudo copiar",
-  "hint": "Usa las cifras del 1 al 9 una vez en cada fila, columna y bloque de 3×3."
+  "hint": "Usa las cifras del 1 al 9 una vez en cada fila, columna y bloque de 3×3.",
+  "answerDigit": "Respuesta {digit}"
 }

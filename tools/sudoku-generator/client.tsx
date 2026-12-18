@@ -12,10 +12,12 @@ function Grid({
   grid,
   title,
   answer,
+  answerDigit,
 }: {
   grid: string
   title: string
   answer: string | undefined
+  answerDigit: string
 }) {
   return (
     <table dir="ltr" className="sudoku-grid">
@@ -25,9 +27,14 @@ function Grid({
           <tr key={r}>
             {Array.from({ length: 9 }, (_, c) => {
               const i = r * 9 + c
+              if (grid[i] !== "0") return <td key={c}>{grid[i]}</td>
+              const digit = answer?.[i]
               return (
-                <td key={c}>
-                  {grid[i] === "0" ? <span>{answer?.[i]}</span> : grid[i]}
+                <td
+                  key={c}
+                  aria-label={digit && answerDigit.replace("{digit}", digit)}
+                >
+                  {digit && <span>{digit}</span>}
                 </td>
               )
             })}
@@ -66,6 +73,7 @@ export default function SudokuGenerator({
               key={title}
               title={title}
               grid={grid}
+              answerDigit={m.answerDigit}
               answer={answers ? answer : undefined}
             />
           ))}
@@ -184,6 +192,7 @@ export default function SudokuGenerator({
               <Grid
                 grid={grid}
                 title={title}
+                answerDigit={m.answerDigit}
                 answer={show ? answer : undefined}
               />
               <ToolCopyButton

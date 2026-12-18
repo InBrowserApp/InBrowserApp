@@ -13,5 +13,6 @@
   "copy": "Kopiera pussel",
   "copied": "Kopierat",
   "failed": "Kopiering misslyckades",
-  "hint": "Använd siffrorna 1–9 exakt en gång i varje rad, kolumn och 3×3-ruta."
+  "hint": "Använd siffrorna 1–9 exakt en gång i varje rad, kolumn och 3×3-ruta.",
+  "answerDigit": "Svar {digit}"
 }

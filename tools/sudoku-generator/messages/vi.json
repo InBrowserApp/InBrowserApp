@@ -13,5 +13,6 @@
   "copy": "Sao chép câu đố",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại",
-  "hint": "Dùng các chữ số 1–9 đúng một lần trong mỗi hàng, cột và khối 3×3."
+  "hint": "Dùng các chữ số 1–9 đúng một lần trong mỗi hàng, cột và khối 3×3.",
+  "answerDigit": "Đáp án {digit}"
 }

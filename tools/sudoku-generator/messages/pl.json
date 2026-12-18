@@ -13,5 +13,6 @@
   "copy": "Kopiuj łamigłówkę",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
-  "hint": "Użyj cyfr 1–9 dokładnie raz w każdym wierszu, kolumnie i bloku 3×3."
+  "hint": "Użyj cyfr 1–9 dokładnie raz w każdym wierszu, kolumnie i bloku 3×3.",
+  "answerDigit": "Odpowiedź {digit}"
 }

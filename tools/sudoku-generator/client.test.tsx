@@ -79,6 +79,16 @@ test("keeps the original puzzle for copying and printing while answers are visib
   expect(grid()).toBe(first)
   click(m.answers)
   expect(grid()).not.toContain("0")
+  const cells = container.querySelector("table")!.querySelectorAll("td")
+  const blank = first.indexOf("0")
+  expect(cells[blank]!.getAttribute("aria-label")).toBe(
+    m.answerDigit.replace("{digit}", grid()[blank]!)
+  )
+  expect(
+    cells[Array.from(first).findIndex((d) => d !== "0")]!.hasAttribute(
+      "aria-label"
+    )
+  ).toBe(false)
   click(m.copy + " · Sudoku 1")
   await waitFor(() => expect(writeText).toHaveBeenCalledWith(first))
   change(m.paper, "Letter")

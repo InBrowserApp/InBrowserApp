@@ -71,11 +71,8 @@ export function generate(first: number, candidates: number[]) {
   const rows = axis(),
     cols = axis()
   const positions = rows.flatMap((r) => cols.map((c) => r * 9 + c))
-  const names = shuffle(digits)
-  const start = solution[positions[0]!]! - 1
-  const swap = names.indexOf(first)
-  names[swap] = names[start]!
-  names[start] = first
+  const names = shuffle(digits.filter((n) => n !== first))
+  names.splice(solution[positions[0]!]! - 1, 0, first)
   const answer = positions.map((i) => names[solution[i]! - 1]).join("")
   const random = remove(candidates)
   // If a removal order gets stuck, row-major removal on the base grid reaches 49.

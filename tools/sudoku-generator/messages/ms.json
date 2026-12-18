@@ -13,5 +13,6 @@
   "copy": "Salin teka-teki",
   "copied": "Disalin",
   "failed": "Gagal menyalin",
-  "hint": "Gunakan digit 1–9 sekali dalam setiap baris, lajur dan kotak 3×3."
+  "hint": "Gunakan digit 1–9 sekali dalam setiap baris, lajur dan kotak 3×3.",
+  "answerDigit": "Jawapan {digit}"
 }

@@ -13,5 +13,6 @@
   "copy": "Rätsel kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
-  "hint": "Verwende die Ziffern 1–9 genau einmal in jeder Zeile, Spalte und jedem 3×3-Block."
+  "hint": "Verwende die Ziffern 1–9 genau einmal in jeder Zeile, Spalte und jedem 3×3-Block.",
+  "answerDigit": "Lösung {digit}"
 }

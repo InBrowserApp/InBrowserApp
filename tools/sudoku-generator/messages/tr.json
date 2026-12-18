@@ -13,5 +13,6 @@
   "copy": "Bulmacayı kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalanamadı",
-  "hint": "Her satır, sütun ve 3×3 kutuda 1–9 rakamlarını birer kez kullanın."
+  "hint": "Her satır, sütun ve 3×3 kutuda 1–9 rakamlarını birer kez kullanın.",
+  "answerDigit": "Cevap {digit}"
 }
