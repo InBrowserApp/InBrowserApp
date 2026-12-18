@@ -1,0 +1,17 @@
+{
+  "solve": "Calculate",
+  "pressure": "Absolute pressure",
+  "volume": "Volume",
+  "amount": "Amount of substance",
+  "temperature": "Temperature",
+  "unit": "Unit for {field}",
+  "clear": "Clear",
+  "example": "Load example",
+  "empty": "Enter the three known values.",
+  "invalid": "Use decimals up to 20 characters without grouping. Pressure, volume and amount must be positive.",
+  "cold": "Temperature must be above absolute zero (0 K, −273.15 °C or −459.67 °F).",
+  "si": "Values in SI units",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

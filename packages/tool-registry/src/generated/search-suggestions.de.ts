@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "id-photo-maker",
   },
   {
+    category: "science",
+    name: "Rechner für ideale Gase",
+    slug: "ideal-gas-law-calculator",
+  },
+  {
     category: "3d-cad",
     name: "IFC-Betrachter",
     slug: "ifc-viewer",

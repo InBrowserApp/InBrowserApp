@@ -508,6 +508,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ics-csv-converter": () => import("@tool/ics-csv-converter/page"),
   "ics-merger": () => import("@tool/ics-merger/page"),
   "id-photo-maker": () => import("@tool/id-photo-maker/page"),
+  "ideal-gas-law-calculator": () =>
+    import("@tool/ideal-gas-law-calculator/page"),
   "ifc-viewer": () => import("@tool/ifc-viewer/page"),
   "iges-to-step-converter": () => import("@tool/iges-to-step-converter/page"),
   "iges-viewer": () => import("@tool/iges-viewer/page"),

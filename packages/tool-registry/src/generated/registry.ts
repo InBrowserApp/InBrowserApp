@@ -54310,6 +54310,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
   },
   {
+    slug: "ideal-gas-law-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "ideal gas law calculator",
+      "PV = nRT",
+      "gas constant",
+      "absolute pressure",
+      "gas volume",
+      "moles of gas",
+      "kelvin",
+      "molar volume",
+      "thermodynamics",
+      "chemistry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قانون الغازات المثالية",
+        description:
+          "احسب الضغط أو الحجم أو عدد المولات أو درجة الحرارة باستخدام PV = nRT. امزج وحدات مثل atm واللتر و°C، وشاهد قيم النظام الدولي وانسخ حسابك.",
+      },
+      de: {
+        name: "Rechner für ideale Gase",
+        description:
+          "Löse PV = nRT nach Druck, Volumen, Stoffmenge oder Temperatur auf. Kombiniere Einheiten wie atm, Liter und °C, zeige SI-Werte an und kopiere die Berechnung.",
+      },
+      en: {
+        name: "Ideal Gas Law Calculator",
+        description:
+          "Solve PV = nRT for pressure, volume, moles or temperature. Mix units such as atm, liters and °C, see the SI values and copy your calculation.",
+      },
+      es: {
+        name: "Calculadora de la ley de los gases ideales",
+        description:
+          "Resuelve PV = nRT para presión, volumen, moles o temperatura. Combina unidades como atm, litros y °C, consulta los valores SI y copia el cálculo.",
+      },
+      fr: {
+        name: "Calculateur de la loi des gaz parfaits",
+        description:
+          "Résolvez PV = nRT pour la pression, le volume, les moles ou la température. Combinez atm, litres et °C, consultez les valeurs SI et copiez le calcul.",
+      },
+      he: {
+        name: "מחשבון חוק הגז האידיאלי",
+        description:
+          "פתרו PV = nRT למציאת לחץ, נפח, מולים או טמפרטורה. שלבו יחידות כגון atm, ליטר ו־°C, הציגו ערכים ביחידות SI והעתיקו את החישוב.",
+      },
+      hi: {
+        name: "आदर्श गैस नियम कैलकुलेटर",
+        description:
+          "PV = nRT से दाब, आयतन, मोल या तापमान निकालें। atm, लीटर और °C जैसी इकाइयाँ मिलाएँ, SI मान देखें और गणना कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Hukum Gas Ideal",
+        description:
+          "Hitung tekanan, volume, mol, atau suhu dengan PV = nRT. Gabungkan satuan seperti atm, liter, dan °C, lihat nilai SI, dan salin perhitungan.",
+      },
+      it: {
+        name: "Calcolatore legge dei gas perfetti",
+        description:
+          "Risolvi PV = nRT per pressione, volume, moli o temperatura. Combina unità come atm, litri e °C, consulta i valori SI e copia il calcolo.",
+      },
+      ja: {
+        name: "理想気体の状態方程式計算機",
+        description:
+          "PV = nRT から圧力、体積、物質量、温度を求めます。atm、リットル、°C などを組み合わせ、SI単位の値を確認して計算をコピーできます。",
+      },
+      ko: {
+        name: "이상기체 법칙 계산기",
+        description:
+          "PV = nRT로 압력, 부피, 몰수 또는 온도를 구합니다. atm, 리터, °C 등의 단위를 섞어 쓰고 SI 단위 값과 계산을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Hukum Gas Unggul",
+        description:
+          "Selesaikan PV = nRT untuk tekanan, isi padu, mol atau suhu. Gabungkan unit seperti atm, liter dan °C, lihat nilai SI dan salin pengiraan.",
+      },
+      nl: {
+        name: "Ideale gaswet calculator",
+        description:
+          "Los PV = nRT op voor druk, volume, mol of temperatuur. Combineer eenheden zoals atm, liter en °C, bekijk de SI-waarden en kopieer je berekening.",
+      },
+      no: {
+        name: "Kalkulator for ideell gasslov",
+        description:
+          "Løs PV = nRT for trykk, volum, stoffmengde eller temperatur. Kombiner enheter som atm, liter og °C, se SI-verdiene og kopier beregningen.",
+      },
+      pl: {
+        name: "Kalkulator równania gazu doskonałego",
+        description:
+          "Rozwiąż PV = nRT względem ciśnienia, objętości, liczby moli lub temperatury. Łącz jednostki takie jak atm, litry i °C, sprawdź wartości SI i skopiuj obliczenie.",
+      },
+      pt: {
+        name: "Calculadora da lei dos gases ideais",
+        description:
+          "Resolva PV = nRT para pressão, volume, mols ou temperatura. Combine unidades como atm, litros e °C, veja os valores SI e copie o cálculo.",
+      },
+      ru: {
+        name: "Калькулятор уравнения идеального газа",
+        description:
+          "Решите PV = nRT относительно давления, объёма, количества вещества или температуры. Сочетайте единицы, например атм, литры и °C, просматривайте значения СИ и копируйте расчёт.",
+      },
+      sv: {
+        name: "Kalkylator för ideala gaslagen",
+        description:
+          "Lös PV = nRT för tryck, volym, substansmängd eller temperatur. Kombinera enheter som atm, liter och °C, se SI-värden och kopiera beräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณกฎของแก๊สอุดมคติ",
+        description:
+          "แก้ PV = nRT เพื่อหาความดัน ปริมาตร จำนวนโมล หรืออุณหภูมิ ใช้หน่วย atm ลิตร และ °C ร่วมกัน ดูค่า SI และคัดลอกการคำนวณ",
+      },
+      tr: {
+        name: "İdeal Gaz Yasası Hesaplama",
+        description:
+          "PV = nRT denklemiyle basınç, hacim, mol veya sıcaklığı hesaplayın. atm, litre ve °C gibi birimleri birlikte kullanın, SI değerlerini görün ve hesaplamayı kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính phương trình khí lý tưởng",
+        description:
+          "Giải PV = nRT để tìm áp suất, thể tích, số mol hoặc nhiệt độ. Kết hợp đơn vị như atm, lít và °C, xem giá trị SI và sao chép phép tính.",
+      },
+      "zh-CN": {
+        name: "理想气体状态方程计算器",
+        description:
+          "用 PV = nRT 求压强、体积、物质的量或温度。可混用 atm、升和 °C 等单位，查看国际单位制（SI）并复制计算过程。",
+      },
+      "zh-TW": {
+        name: "理想氣體狀態方程計算機",
+        description:
+          "用 PV = nRT 求壓力、體積、物質的量或溫度。可混用 atm、公升和 °C 等單位，查看國際單位制數值並複製計算過程。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "molar-mass-calculator",
+      "density-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "ifc-viewer",
     category: "3d-cad",
     icon: "building-2",
@@ -188251,6 +188391,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
+  },
+  "ideal-gas-law-calculator": {
+    slug: "ideal-gas-law-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "ideal gas law calculator",
+      "PV = nRT",
+      "gas constant",
+      "absolute pressure",
+      "gas volume",
+      "moles of gas",
+      "kelvin",
+      "molar volume",
+      "thermodynamics",
+      "chemistry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قانون الغازات المثالية",
+        description:
+          "احسب الضغط أو الحجم أو عدد المولات أو درجة الحرارة باستخدام PV = nRT. امزج وحدات مثل atm واللتر و°C، وشاهد قيم النظام الدولي وانسخ حسابك.",
+      },
+      de: {
+        name: "Rechner für ideale Gase",
+        description:
+          "Löse PV = nRT nach Druck, Volumen, Stoffmenge oder Temperatur auf. Kombiniere Einheiten wie atm, Liter und °C, zeige SI-Werte an und kopiere die Berechnung.",
+      },
+      en: {
+        name: "Ideal Gas Law Calculator",
+        description:
+          "Solve PV = nRT for pressure, volume, moles or temperature. Mix units such as atm, liters and °C, see the SI values and copy your calculation.",
+      },
+      es: {
+        name: "Calculadora de la ley de los gases ideales",
+        description:
+          "Resuelve PV = nRT para presión, volumen, moles o temperatura. Combina unidades como atm, litros y °C, consulta los valores SI y copia el cálculo.",
+      },
+      fr: {
+        name: "Calculateur de la loi des gaz parfaits",
+        description:
+          "Résolvez PV = nRT pour la pression, le volume, les moles ou la température. Combinez atm, litres et °C, consultez les valeurs SI et copiez le calcul.",
+      },
+      he: {
+        name: "מחשבון חוק הגז האידיאלי",
+        description:
+          "פתרו PV = nRT למציאת לחץ, נפח, מולים או טמפרטורה. שלבו יחידות כגון atm, ליטר ו־°C, הציגו ערכים ביחידות SI והעתיקו את החישוב.",
+      },
+      hi: {
+        name: "आदर्श गैस नियम कैलकुलेटर",
+        description:
+          "PV = nRT से दाब, आयतन, मोल या तापमान निकालें। atm, लीटर और °C जैसी इकाइयाँ मिलाएँ, SI मान देखें और गणना कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Hukum Gas Ideal",
+        description:
+          "Hitung tekanan, volume, mol, atau suhu dengan PV = nRT. Gabungkan satuan seperti atm, liter, dan °C, lihat nilai SI, dan salin perhitungan.",
+      },
+      it: {
+        name: "Calcolatore legge dei gas perfetti",
+        description:
+          "Risolvi PV = nRT per pressione, volume, moli o temperatura. Combina unità come atm, litri e °C, consulta i valori SI e copia il calcolo.",
+      },
+      ja: {
+        name: "理想気体の状態方程式計算機",
+        description:
+          "PV = nRT から圧力、体積、物質量、温度を求めます。atm、リットル、°C などを組み合わせ、SI単位の値を確認して計算をコピーできます。",
+      },
+      ko: {
+        name: "이상기체 법칙 계산기",
+        description:
+          "PV = nRT로 압력, 부피, 몰수 또는 온도를 구합니다. atm, 리터, °C 등의 단위를 섞어 쓰고 SI 단위 값과 계산을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Hukum Gas Unggul",
+        description:
+          "Selesaikan PV = nRT untuk tekanan, isi padu, mol atau suhu. Gabungkan unit seperti atm, liter dan °C, lihat nilai SI dan salin pengiraan.",
+      },
+      nl: {
+        name: "Ideale gaswet calculator",
+        description:
+          "Los PV = nRT op voor druk, volume, mol of temperatuur. Combineer eenheden zoals atm, liter en °C, bekijk de SI-waarden en kopieer je berekening.",
+      },
+      no: {
+        name: "Kalkulator for ideell gasslov",
+        description:
+          "Løs PV = nRT for trykk, volum, stoffmengde eller temperatur. Kombiner enheter som atm, liter og °C, se SI-verdiene og kopier beregningen.",
+      },
+      pl: {
+        name: "Kalkulator równania gazu doskonałego",
+        description:
+          "Rozwiąż PV = nRT względem ciśnienia, objętości, liczby moli lub temperatury. Łącz jednostki takie jak atm, litry i °C, sprawdź wartości SI i skopiuj obliczenie.",
+      },
+      pt: {
+        name: "Calculadora da lei dos gases ideais",
+        description:
+          "Resolva PV = nRT para pressão, volume, mols ou temperatura. Combine unidades como atm, litros e °C, veja os valores SI e copie o cálculo.",
+      },
+      ru: {
+        name: "Калькулятор уравнения идеального газа",
+        description:
+          "Решите PV = nRT относительно давления, объёма, количества вещества или температуры. Сочетайте единицы, например атм, литры и °C, просматривайте значения СИ и копируйте расчёт.",
+      },
+      sv: {
+        name: "Kalkylator för ideala gaslagen",
+        description:
+          "Lös PV = nRT för tryck, volym, substansmängd eller temperatur. Kombinera enheter som atm, liter och °C, se SI-värden och kopiera beräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณกฎของแก๊สอุดมคติ",
+        description:
+          "แก้ PV = nRT เพื่อหาความดัน ปริมาตร จำนวนโมล หรืออุณหภูมิ ใช้หน่วย atm ลิตร และ °C ร่วมกัน ดูค่า SI และคัดลอกการคำนวณ",
+      },
+      tr: {
+        name: "İdeal Gaz Yasası Hesaplama",
+        description:
+          "PV = nRT denklemiyle basınç, hacim, mol veya sıcaklığı hesaplayın. atm, litre ve °C gibi birimleri birlikte kullanın, SI değerlerini görün ve hesaplamayı kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính phương trình khí lý tưởng",
+        description:
+          "Giải PV = nRT để tìm áp suất, thể tích, số mol hoặc nhiệt độ. Kết hợp đơn vị như atm, lít và °C, xem giá trị SI và sao chép phép tính.",
+      },
+      "zh-CN": {
+        name: "理想气体状态方程计算器",
+        description:
+          "用 PV = nRT 求压强、体积、物质的量或温度。可混用 atm、升和 °C 等单位，查看国际单位制（SI）并复制计算过程。",
+      },
+      "zh-TW": {
+        name: "理想氣體狀態方程計算機",
+        description:
+          "用 PV = nRT 求壓力、體積、物質的量或溫度。可混用 atm、公升和 °C 等單位，查看國際單位制數值並複製計算過程。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "molar-mass-calculator",
+      "density-calculator",
+      "unit-converter",
+    ],
   },
   "ifc-viewer": {
     slug: "ifc-viewer",

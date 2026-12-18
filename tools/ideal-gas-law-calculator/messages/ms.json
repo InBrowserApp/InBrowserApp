@@ -1,0 +1,17 @@
+{
+  "solve": "Kira",
+  "pressure": "Tekanan mutlak",
+  "volume": "Isi padu",
+  "amount": "Kuantiti bahan",
+  "temperature": "Suhu",
+  "unit": "Unit untuk {field}",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "empty": "Masukkan tiga nilai yang diketahui.",
+  "invalid": "Gunakan perpuluhan sehingga 20 aksara tanpa pemisah kumpulan digit. Tekanan, isi padu dan kuantiti mesti positif.",
+  "cold": "Suhu mesti melebihi sifar mutlak (0 K, −273.15 °C atau −459.67 °F).",
+  "si": "Nilai dalam unit SI",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}
