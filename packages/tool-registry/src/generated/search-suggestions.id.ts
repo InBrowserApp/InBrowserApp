@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "text",
+    name: "Generator Teks Keren",
+    slug: "fancy-text-generator",
+  },
+  {
     category: "document",
     name: "Penampil Faktur FatturaPA XML",
     slug: "fatturapa-xml-viewer",

@@ -1,0 +1,26 @@
+{
+  "input": "输入文字",
+  "hint": "样式适用于 A–Z、a–z，部分样式也适用于 0–9。其他字符保持不变。",
+  "example": "载入示例",
+  "clear": "清除",
+  "empty": "输入文字以预览样式。",
+  "unchanged": "添加不带重音的拉丁字母或 0 到 9 的数字以查看样式。",
+  "long": "请将文字缩短至 280 个 Unicode 码点以内。某些表情符号占多个码点。",
+  "copy": "复制",
+  "copyStyle": "复制{style}",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "styles": {
+    "bold": "粗体",
+    "script": "花体",
+    "double": "双线体",
+    "circled": "带圈",
+    "italic": "斜体",
+    "fraktur": "哥特体",
+    "boldScript": "粗花体",
+    "sansBold": "无衬线粗体",
+    "mono": "等宽",
+    "wide": "全角"
+  },
+  "unsupported": "文本含有非 ASCII 字符，请更新浏览器后再转换。"
+}

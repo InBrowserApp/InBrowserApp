@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "text",
+    name: "แปลงตัวอักษรสวยๆ",
+    slug: "fancy-text-generator",
+  },
+  {
     category: "document",
     name: "โปรแกรมดูใบแจ้งหนี้ FatturaPA XML",
     slug: "fatturapa-xml-viewer",

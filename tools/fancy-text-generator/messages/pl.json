@@ -1,0 +1,26 @@
+{
+  "input": "Twój tekst",
+  "hint": "Style obejmują A–Z, a–z oraz, jeśli są dostępne, 0–9. Pozostałe znaki pozostają bez zmian.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "empty": "Wpisz tekst, aby zobaczyć style.",
+  "unchanged": "Dodaj łacińską literę bez znaku diakrytycznego lub cyfrę od 0 do 9, aby zobaczyć style.",
+  "long": "Skróć tekst do maksymalnie 280 punktów kodowych Unicode. Niektóre emoji liczą się jako kilka.",
+  "copy": "Kopiuj",
+  "copyStyle": "Kopiuj: {style}",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "styles": {
+    "bold": "Pogrubienie",
+    "script": "Pismo ozdobne",
+    "double": "Podwójna kreska",
+    "circled": "W kółku",
+    "italic": "Kursywa",
+    "fraktur": "Fraktura",
+    "boldScript": "Pogrubione pismo ozdobne",
+    "sansBold": "Pogrubienie bezszeryfowe",
+    "mono": "Stała szerokość",
+    "wide": "Pełna szerokość"
+  },
+  "unsupported": "Zaktualizuj przeglądarkę, aby nadać styl tekstowi ze znakami spoza zestawu ASCII."
+}

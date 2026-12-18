@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "text",
+    name: "Gerador de letras diferentes",
+    slug: "fancy-text-generator",
+  },
+  {
     category: "document",
     name: "Visualizador de faturas FatturaPA XML",
     slug: "fatturapa-xml-viewer",

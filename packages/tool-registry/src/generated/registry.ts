@@ -37722,6 +37722,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-ocr", "pdf-text-extractor", "csv-to-xlsx-converter"],
   },
   {
+    slug: "fancy-text-generator",
+    category: "text",
+    icon: "sparkles",
+    tags: [
+      "fancy text",
+      "font generator",
+      "copy and paste fonts",
+      "stylish text",
+      "Unicode",
+      "bold text",
+      "cursive",
+      "double-struck",
+      "bubble letters",
+      "nickname",
+      "bio",
+      "Instagram",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد النص المزخرف",
+        description:
+          "حوّل الحروف والأرقام إلى أنماط يونيكود عريضة ومزخرفة ومحاطة بدوائر وغيرها. عاين النص وانسخه للأسماء والنبذات والرسائل.",
+      },
+      de: {
+        name: "Generator für schöne Schrift",
+        description:
+          "Verwandle Buchstaben und Zahlen in fette, geschwungene, eingekreiste und andere Unicode-Zeichen. Vorschau und Kopieren für Namen, Profile und Nachrichten.",
+      },
+      en: {
+        name: "Fancy Text Generator",
+        description:
+          "Turn letters and numbers into bold, cursive, circled and other Unicode styles. Preview and copy fancy text for names, bios and messages.",
+      },
+      es: {
+        name: "Generador de letras bonitas",
+        description:
+          "Convierte letras y números en estilos Unicode en negrita, cursiva, con círculos y más. Previsualiza y copia texto para nombres, biografías y mensajes.",
+      },
+      fr: {
+        name: "Générateur de texte stylé",
+        description:
+          "Transformez lettres et chiffres en caractères Unicode gras, cursifs, encerclés et plus encore. Prévisualisez et copiez du texte pour vos noms, bios et messages.",
+      },
+      he: {
+        name: "מחולל טקסט מעוצב",
+        description:
+          "הפכו אותיות ומספרים לסגנונות יוניקוד מודגשים, מסולסלים, מוקפים בעיגול ועוד. הציגו והעתיקו טקסט לשמות, לביוגרפיות ולהודעות.",
+      },
+      hi: {
+        name: "फैंसी टेक्स्ट जनरेटर",
+        description:
+          "अक्षरों और अंकों को बोल्ड, कर्सिव, गोल घेरे वाले और अन्य यूनिकोड रूपों में बदलें। नाम, बायो और संदेश के लिए टेक्स्ट देखें और कॉपी करें।",
+      },
+      id: {
+        name: "Generator Teks Keren",
+        description:
+          "Ubah huruf dan angka menjadi gaya Unicode tebal, kursif, berlingkar, dan lainnya. Pratinjau dan salin teks untuk nama, bio, dan pesan.",
+      },
+      it: {
+        name: "Generatore di scritte particolari",
+        description:
+          "Trasforma lettere e numeri in caratteri Unicode in grassetto, corsivo, cerchiati e altro. Visualizza e copia scritte per nomi, bio e messaggi.",
+      },
+      ja: {
+        name: "おしゃれ文字変換",
+        description:
+          "英数字を太字、筆記体、丸囲みなどのUnicode文字に変換。名前やプロフィール、メッセージ用にプレビューしてコピーできます。",
+      },
+      ko: {
+        name: "특수문자 글씨체 변환기",
+        description:
+          "영문자와 숫자를 굵은 글씨, 필기체, 동그라미 등 Unicode 스타일로 바꿉니다. 이름, 소개글, 메시지에 쓸 글씨를 미리 보고 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Teks Cantik",
+        description:
+          "Tukar huruf dan angka kepada gaya Unicode tebal, kursif, berbulat dan lain-lain. Pratonton dan salin teks untuk nama, bio dan mesej.",
+      },
+      nl: {
+        name: "Mooie letters generator",
+        description:
+          "Zet letters en cijfers om in vette, sierlijke, omcirkelde en andere Unicode-stijlen. Bekijk en kopieer tekst voor namen, profielen en berichten.",
+      },
+      no: {
+        name: "Generator for fin tekst",
+        description:
+          "Gjør bokstaver og tall om til fete, håndskrevne, innringede og andre Unicode-stiler. Forhåndsvis og kopier tekst til navn, profiler og meldinger.",
+      },
+      pl: {
+        name: "Generator ozdobnych liter",
+        description:
+          "Zamieniaj litery i cyfry na pogrubione, ozdobne, zakreślone i inne znaki Unicode. Wyświetl podgląd i skopiuj tekst do nazw, opisów i wiadomości.",
+      },
+      pt: {
+        name: "Gerador de letras diferentes",
+        description:
+          "Transforme letras e números em estilos Unicode em negrito, cursivo, com círculos e outros. Visualize e copie textos para nomes, bios e mensagens.",
+      },
+      ru: {
+        name: "Генератор красивого текста",
+        description:
+          "Преобразуйте буквы и цифры в жирные, рукописные, обведённые и другие символы Unicode. Просматривайте и копируйте текст для имён, профилей и сообщений.",
+      },
+      sv: {
+        name: "Generator för snygg text",
+        description:
+          "Omvandla bokstäver och siffror till feta, skrivstilsliknande, inringade och andra Unicode-stilar. Förhandsvisa och kopiera text till namn, profiler och meddelanden.",
+      },
+      th: {
+        name: "แปลงตัวอักษรสวยๆ",
+        description:
+          "แปลงตัวอักษรและตัวเลขเป็นสไตล์ Unicode เช่น ตัวหนา ตัวเขียน และตัววงกลม ดูตัวอย่างและคัดลอกไปใช้ในชื่อ โปรไฟล์ หรือข้อความ",
+      },
+      tr: {
+        name: "Şekilli Yazı Oluşturucu",
+        description:
+          "Harfleri ve rakamları kalın, el yazısı, daire içine alınmış ve diğer Unicode stillerine dönüştürün. İsimler, biyografiler ve mesajlar için yazıları önizleyip kopyalayın.",
+      },
+      vi: {
+        name: "Tạo chữ kiểu",
+        description:
+          "Chuyển chữ cái và chữ số thành kiểu Unicode in đậm, chữ viết tay, khoanh tròn và nhiều kiểu khác. Xem trước và sao chép chữ kiểu cho tên, tiểu sử và tin nhắn.",
+      },
+      "zh-CN": {
+        name: "花体字生成器",
+        description:
+          "将字母和数字转换为粗体、花体、带圈等 Unicode 样式。预览并复制花体文字，用于昵称、简介和消息。",
+      },
+      "zh-TW": {
+        name: "花體字產生器",
+        description:
+          "將字母和數字轉換為粗體、花體、帶圈等 Unicode 樣式。預覽並複製花體文字，用於暱稱、簡介和訊息。",
+      },
+    },
+    relatedGroups: ["text-art", "unicode-text"],
+    relatedTools: ["ascii-art-generator", "unicode-normalizer", "emoji-picker"],
+  },
+  {
     slug: "fatturapa-xml-viewer",
     category: "document",
     secondaryCategories: ["finance"],
@@ -169301,6 +169439,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-content-extraction", "spreadsheet-data"],
     relatedTools: ["pdf-ocr", "pdf-text-extractor", "csv-to-xlsx-converter"],
+  },
+  "fancy-text-generator": {
+    slug: "fancy-text-generator",
+    category: "text",
+    icon: "sparkles",
+    tags: [
+      "fancy text",
+      "font generator",
+      "copy and paste fonts",
+      "stylish text",
+      "Unicode",
+      "bold text",
+      "cursive",
+      "double-struck",
+      "bubble letters",
+      "nickname",
+      "bio",
+      "Instagram",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد النص المزخرف",
+        description:
+          "حوّل الحروف والأرقام إلى أنماط يونيكود عريضة ومزخرفة ومحاطة بدوائر وغيرها. عاين النص وانسخه للأسماء والنبذات والرسائل.",
+      },
+      de: {
+        name: "Generator für schöne Schrift",
+        description:
+          "Verwandle Buchstaben und Zahlen in fette, geschwungene, eingekreiste und andere Unicode-Zeichen. Vorschau und Kopieren für Namen, Profile und Nachrichten.",
+      },
+      en: {
+        name: "Fancy Text Generator",
+        description:
+          "Turn letters and numbers into bold, cursive, circled and other Unicode styles. Preview and copy fancy text for names, bios and messages.",
+      },
+      es: {
+        name: "Generador de letras bonitas",
+        description:
+          "Convierte letras y números en estilos Unicode en negrita, cursiva, con círculos y más. Previsualiza y copia texto para nombres, biografías y mensajes.",
+      },
+      fr: {
+        name: "Générateur de texte stylé",
+        description:
+          "Transformez lettres et chiffres en caractères Unicode gras, cursifs, encerclés et plus encore. Prévisualisez et copiez du texte pour vos noms, bios et messages.",
+      },
+      he: {
+        name: "מחולל טקסט מעוצב",
+        description:
+          "הפכו אותיות ומספרים לסגנונות יוניקוד מודגשים, מסולסלים, מוקפים בעיגול ועוד. הציגו והעתיקו טקסט לשמות, לביוגרפיות ולהודעות.",
+      },
+      hi: {
+        name: "फैंसी टेक्स्ट जनरेटर",
+        description:
+          "अक्षरों और अंकों को बोल्ड, कर्सिव, गोल घेरे वाले और अन्य यूनिकोड रूपों में बदलें। नाम, बायो और संदेश के लिए टेक्स्ट देखें और कॉपी करें।",
+      },
+      id: {
+        name: "Generator Teks Keren",
+        description:
+          "Ubah huruf dan angka menjadi gaya Unicode tebal, kursif, berlingkar, dan lainnya. Pratinjau dan salin teks untuk nama, bio, dan pesan.",
+      },
+      it: {
+        name: "Generatore di scritte particolari",
+        description:
+          "Trasforma lettere e numeri in caratteri Unicode in grassetto, corsivo, cerchiati e altro. Visualizza e copia scritte per nomi, bio e messaggi.",
+      },
+      ja: {
+        name: "おしゃれ文字変換",
+        description:
+          "英数字を太字、筆記体、丸囲みなどのUnicode文字に変換。名前やプロフィール、メッセージ用にプレビューしてコピーできます。",
+      },
+      ko: {
+        name: "특수문자 글씨체 변환기",
+        description:
+          "영문자와 숫자를 굵은 글씨, 필기체, 동그라미 등 Unicode 스타일로 바꿉니다. 이름, 소개글, 메시지에 쓸 글씨를 미리 보고 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Teks Cantik",
+        description:
+          "Tukar huruf dan angka kepada gaya Unicode tebal, kursif, berbulat dan lain-lain. Pratonton dan salin teks untuk nama, bio dan mesej.",
+      },
+      nl: {
+        name: "Mooie letters generator",
+        description:
+          "Zet letters en cijfers om in vette, sierlijke, omcirkelde en andere Unicode-stijlen. Bekijk en kopieer tekst voor namen, profielen en berichten.",
+      },
+      no: {
+        name: "Generator for fin tekst",
+        description:
+          "Gjør bokstaver og tall om til fete, håndskrevne, innringede og andre Unicode-stiler. Forhåndsvis og kopier tekst til navn, profiler og meldinger.",
+      },
+      pl: {
+        name: "Generator ozdobnych liter",
+        description:
+          "Zamieniaj litery i cyfry na pogrubione, ozdobne, zakreślone i inne znaki Unicode. Wyświetl podgląd i skopiuj tekst do nazw, opisów i wiadomości.",
+      },
+      pt: {
+        name: "Gerador de letras diferentes",
+        description:
+          "Transforme letras e números em estilos Unicode em negrito, cursivo, com círculos e outros. Visualize e copie textos para nomes, bios e mensagens.",
+      },
+      ru: {
+        name: "Генератор красивого текста",
+        description:
+          "Преобразуйте буквы и цифры в жирные, рукописные, обведённые и другие символы Unicode. Просматривайте и копируйте текст для имён, профилей и сообщений.",
+      },
+      sv: {
+        name: "Generator för snygg text",
+        description:
+          "Omvandla bokstäver och siffror till feta, skrivstilsliknande, inringade och andra Unicode-stilar. Förhandsvisa och kopiera text till namn, profiler och meddelanden.",
+      },
+      th: {
+        name: "แปลงตัวอักษรสวยๆ",
+        description:
+          "แปลงตัวอักษรและตัวเลขเป็นสไตล์ Unicode เช่น ตัวหนา ตัวเขียน และตัววงกลม ดูตัวอย่างและคัดลอกไปใช้ในชื่อ โปรไฟล์ หรือข้อความ",
+      },
+      tr: {
+        name: "Şekilli Yazı Oluşturucu",
+        description:
+          "Harfleri ve rakamları kalın, el yazısı, daire içine alınmış ve diğer Unicode stillerine dönüştürün. İsimler, biyografiler ve mesajlar için yazıları önizleyip kopyalayın.",
+      },
+      vi: {
+        name: "Tạo chữ kiểu",
+        description:
+          "Chuyển chữ cái và chữ số thành kiểu Unicode in đậm, chữ viết tay, khoanh tròn và nhiều kiểu khác. Xem trước và sao chép chữ kiểu cho tên, tiểu sử và tin nhắn.",
+      },
+      "zh-CN": {
+        name: "花体字生成器",
+        description:
+          "将字母和数字转换为粗体、花体、带圈等 Unicode 样式。预览并复制花体文字，用于昵称、简介和消息。",
+      },
+      "zh-TW": {
+        name: "花體字產生器",
+        description:
+          "將字母和數字轉換為粗體、花體、帶圈等 Unicode 樣式。預覽並複製花體文字，用於暱稱、簡介和訊息。",
+      },
+    },
+    relatedGroups: ["text-art", "unicode-text"],
+    relatedTools: ["ascii-art-generator", "unicode-normalizer", "emoji-picker"],
   },
   "fatturapa-xml-viewer": {
     slug: "fatturapa-xml-viewer",

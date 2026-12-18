@@ -1,0 +1,26 @@
+{
+  "input": "Din text",
+  "hint": "Stilar gäller A–Z, a–z och där det finns stöd 0–9. Andra tecken ändras inte.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "empty": "Skriv text för att förhandsvisa stilar.",
+  "unchanged": "Lägg till en latinsk bokstav utan accent eller en siffra från 0 till 9 för att se stilar.",
+  "long": "Korta texten till högst 280 Unicode-kodpunkter. Vissa emojier räknas som flera.",
+  "copy": "Kopiera",
+  "copyStyle": "Kopiera {style}",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "styles": {
+    "bold": "Fet",
+    "script": "Skrivstil",
+    "double": "Dubbelstreck",
+    "circled": "Inringad",
+    "italic": "Kursiv",
+    "fraktur": "Fraktur",
+    "boldScript": "Fet skrivstil",
+    "sansBold": "Fet sans-serif",
+    "mono": "Fast bredd",
+    "wide": "Full bredd"
+  },
+  "unsupported": "Uppdatera webbläsaren för att ändra stil på text med tecken utanför ASCII."
+}

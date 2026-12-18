@@ -1,0 +1,26 @@
+{
+  "input": "Tu texto",
+  "hint": "Los estilos se aplican a A–Z, a–z y, cuando están disponibles, 0–9. Los demás caracteres no cambian.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "empty": "Escribe texto para previsualizar los estilos.",
+  "unchanged": "Añade una letra latina sin acento o un dígito del 0 al 9 para ver los estilos.",
+  "long": "Reduce el texto a 280 puntos de código Unicode o menos. Algunos emojis cuentan como varios.",
+  "copy": "Copiar",
+  "copyStyle": "Copiar {style}",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "styles": {
+    "bold": "Negrita",
+    "script": "Manuscrita",
+    "double": "Doble trazo",
+    "circled": "Con círculos",
+    "italic": "Cursiva",
+    "fraktur": "Fraktur",
+    "boldScript": "Manuscrita en negrita",
+    "sansBold": "Palo seco en negrita",
+    "mono": "Monoespaciada",
+    "wide": "Ancho completo"
+  },
+  "unsupported": "Actualiza el navegador para aplicar estilos a textos con caracteres que no sean ASCII."
+}

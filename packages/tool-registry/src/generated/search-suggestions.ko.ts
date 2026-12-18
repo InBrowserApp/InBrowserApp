@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "text",
+    name: "특수문자 글씨체 변환기",
+    slug: "fancy-text-generator",
+  },
+  {
     category: "document",
     name: "FatturaPA XML 뷰어",
     slug: "fatturapa-xml-viewer",

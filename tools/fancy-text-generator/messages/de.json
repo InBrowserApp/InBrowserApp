@@ -1,0 +1,26 @@
+{
+  "input": "Dein Text",
+  "hint": "Stile gelten für A–Z, a–z und, sofern verfügbar, 0–9. Andere Zeichen bleiben unverändert.",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "empty": "Text eingeben, um Stile in der Vorschau zu sehen.",
+  "unchanged": "Füge einen lateinischen Buchstaben ohne Akzent oder eine Ziffer von 0 bis 9 hinzu, um Stile zu sehen.",
+  "long": "Kürze den Text auf höchstens 280 Unicode-Codepunkte. Manche Emojis zählen als mehrere.",
+  "copy": "Kopieren",
+  "copyStyle": "{style} kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "styles": {
+    "bold": "Fett",
+    "script": "Geschwungen",
+    "double": "Doppelstrich",
+    "circled": "Eingekreist",
+    "italic": "Kursiv",
+    "fraktur": "Fraktur",
+    "boldScript": "Fett geschwungen",
+    "sansBold": "Fett serifenlos",
+    "mono": "Nichtproportional",
+    "wide": "Volle Breite"
+  },
+  "unsupported": "Aktualisiere deinen Browser, um Text mit Zeichen außerhalb von ASCII zu gestalten."
+}

@@ -1,0 +1,26 @@
+{
+  "input": "Teks Anda",
+  "hint": "Gaya berlaku untuk A–Z, a–z, dan jika tersedia, 0–9. Karakter lain tidak berubah.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "empty": "Masukkan teks untuk melihat pratinjau gaya.",
+  "unchanged": "Tambahkan huruf Latin tanpa aksen atau angka 0 sampai 9 untuk melihat gaya.",
+  "long": "Persingkat teks menjadi maksimal 280 titik kode Unicode. Beberapa emoji terdiri dari beberapa titik kode.",
+  "copy": "Salin",
+  "copyStyle": "Salin {style}",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "styles": {
+    "bold": "Tebal",
+    "script": "Kursif",
+    "double": "Garis ganda",
+    "circled": "Berlingkar",
+    "italic": "Miring",
+    "fraktur": "Fraktur",
+    "boldScript": "Kursif tebal",
+    "sansBold": "Sans serif tebal",
+    "mono": "Monospace",
+    "wide": "Lebar penuh"
+  },
+  "unsupported": "Perbarui browser untuk memberi gaya pada teks yang berisi karakter non-ASCII."
+}

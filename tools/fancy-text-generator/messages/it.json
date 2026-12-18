@@ -1,0 +1,26 @@
+{
+  "input": "Il tuo testo",
+  "hint": "Gli stili si applicano ad A–Z, a–z e, dove disponibili, a 0–9. Gli altri caratteri restano invariati.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "empty": "Inserisci il testo per vedere gli stili.",
+  "unchanged": "Aggiungi una lettera latina senza accento o una cifra da 0 a 9 per vedere gli stili.",
+  "long": "Riduci il testo a 280 punti di codice Unicode o meno. Alcune emoji ne contano diversi.",
+  "copy": "Copia",
+  "copyStyle": "Copia {style}",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "styles": {
+    "bold": "Grassetto",
+    "script": "Calligrafico",
+    "double": "Doppio tratto",
+    "circled": "Cerchiato",
+    "italic": "Corsivo",
+    "fraktur": "Fraktur",
+    "boldScript": "Calligrafico grassetto",
+    "sansBold": "Senza grazie grassetto",
+    "mono": "Spaziatura fissa",
+    "wide": "Larghezza intera"
+  },
+  "unsupported": "Aggiorna il browser per applicare stili a testi con caratteri non ASCII."
+}

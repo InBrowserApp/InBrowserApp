@@ -1,0 +1,26 @@
+{
+  "input": "Je tekst",
+  "hint": "Stijlen gelden voor A–Z, a–z en waar beschikbaar 0–9. Andere tekens blijven ongewijzigd.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "empty": "Voer tekst in om stijlen te bekijken.",
+  "unchanged": "Voeg een Latijnse letter zonder accent of een cijfer van 0 tot 9 toe om stijlen te zien.",
+  "long": "Kort de tekst in tot maximaal 280 Unicode-codepunten. Sommige emoji tellen als meerdere.",
+  "copy": "Kopiëren",
+  "copyStyle": "{style} kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "styles": {
+    "bold": "Vet",
+    "script": "Sierlijk",
+    "double": "Dubbel gestreept",
+    "circled": "Omcirkeld",
+    "italic": "Cursief",
+    "fraktur": "Fraktuur",
+    "boldScript": "Vet sierlijk",
+    "sansBold": "Vet schreefloos",
+    "mono": "Vaste breedte",
+    "wide": "Volledige breedte"
+  },
+  "unsupported": "Werk je browser bij om tekst met niet-ASCII-tekens op te maken."
+}
