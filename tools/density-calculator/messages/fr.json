@@ -1,0 +1,14 @@
+{
+  "solve": "Calculer",
+  "density": "Masse volumique",
+  "mass": "Masse",
+  "volume": "Volume",
+  "unit": "Unité pour {field}",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "empty": "Saisissez les deux valeurs connues.",
+  "invalid": "Saisissez des nombres décimaux positifs sans séparateur de milliers, de 20 caractères maximum chacun.",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

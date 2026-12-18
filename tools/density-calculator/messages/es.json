@@ -1,0 +1,14 @@
+{
+  "solve": "Calcular",
+  "density": "Densidad",
+  "mass": "Masa",
+  "volume": "Volumen",
+  "unit": "Unidad de {field}",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "empty": "Introduce los dos valores conocidos.",
+  "invalid": "Introduce decimales positivos sin separadores de miles, de hasta 20 caracteres cada uno.",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

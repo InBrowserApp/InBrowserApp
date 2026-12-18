@@ -1,0 +1,14 @@
+{
+  "solve": "Kira",
+  "density": "Ketumpatan",
+  "mass": "Jisim",
+  "volume": "Isi padu",
+  "unit": "Unit untuk {field}",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua-dua nilai yang diketahui.",
+  "invalid": "Masukkan perpuluhan positif tanpa pemisah ribu, sehingga 20 aksara setiap satu.",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

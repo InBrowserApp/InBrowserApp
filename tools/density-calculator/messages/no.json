@@ -1,0 +1,14 @@
+{
+  "solve": "Beregn",
+  "density": "Tetthet",
+  "mass": "Masse",
+  "volume": "Volum",
+  "unit": "Enhet for {field}",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "empty": "Skriv inn begge kjente verdier.",
+  "invalid": "Skriv inn positive desimaltall uten tusenskilletegn, med høyst 20 tegn hver.",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

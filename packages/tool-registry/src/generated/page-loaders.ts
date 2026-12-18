@@ -281,6 +281,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
   "delta-e-2000-calculator": () => import("@tool/delta-e-2000-calculator/page"),
   "dem-elevation-profile": () => import("@tool/dem-elevation-profile/page"),
+  "density-calculator": () => import("@tool/density-calculator/page"),
   "dependency-tree-editor": () => import("@tool/dependency-tree-editor/page"),
   "depth-of-field-simulator": () =>
     import("@tool/depth-of-field-simulator/page"),

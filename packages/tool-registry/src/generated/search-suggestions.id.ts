@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dem-elevation-profile",
   },
   {
+    category: "science",
+    name: "Kalkulator Massa Jenis",
+    slug: "density-calculator",
+  },
+  {
     category: "diagram",
     name: "Editor Pohon Dependensi",
     slug: "dependency-tree-editor",
