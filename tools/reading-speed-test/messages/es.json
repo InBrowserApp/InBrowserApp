@@ -1,0 +1,101 @@
+{
+  "intro": "Lee a tu ritmo habitual. El cronómetro se detiene antes de las tres preguntas de comprensión.",
+  "start": "Empezar a leer",
+  "finish": "Terminé de leer",
+  "cancel": "Cancelar",
+  "next": "Otro texto",
+  "retry": "Intentar de nuevo",
+  "check": "Comprobar respuestas",
+  "quiz": "¿Qué recuerdas?",
+  "quizHint": "El cronómetro se ha detenido. Elige una respuesta para cada pregunta.",
+  "result": "Tus resultados",
+  "score": "Respuestas correctas",
+  "words": "Palabras",
+  "characters": "Caracteres sin espacios",
+  "wpm": "Palabras por minuto",
+  "cpm": "Caracteres por minuto",
+  "time": "Tiempo de lectura",
+  "seconds": "s",
+  "correct": "Correcto",
+  "answer": "Respuesta correcta",
+  "yours": "Tu respuesta",
+  "unsupported": "Esta prueba necesita un navegador compatible con Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "La última parada de la ruta",
+      "paragraphs": [
+        "Cada miércoles, una furgoneta azul llevaba libros de la biblioteca a tres pueblos junto al lago. En la última parada, frente al antiguo cine, el conductor solía encontrar a las mismas seis personas esperando. Sam, responsable de la biblioteca, se preguntaba por qué acudían tan pocos niños. La escuela estaba a pocos minutos a pie.",
+        "Una tarde, una puerta rota retrasó la furgoneta veinte minutos. Cuando Sam abrió las puertas, un grupo de niños cruzó corriendo la plaza, todavía con las mochilas. Un miércoles normal, la furgoneta se habría marchado justo antes de que terminara su última clase.",
+        "Sam no podía pedir al conductor que regresara más tarde. La furgoneta debía volver a la ciudad para una entrega por la tarde. En cambio, preguntó en el primer pueblo si la biblioteca podía visitar las paradas del lago en orden inverso. El primer pueblo celebraba su mercado semanal por la mañana y quería conservar la visita temprana.",
+        "Al final, el conductor mantuvo la primera parada e intercambió las otras dos. Así, la furgoneta llegaba al cine durante el recreo largo del mediodía. En un mes, hizo falta una estantería adicional para los libros que devolvían los niños."
+      ],
+      "questions": [
+        {
+          "prompt": "¿Qué retrasó la furgoneta una tarde?",
+          "options": [
+            "Un mercado concurrido",
+            "Una puerta rota",
+            "Una entrega tardía"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "¿Por qué solían faltar los niños?",
+          "options": [
+            "Todavía estaban en clase.",
+            "Vivían al otro lado del lago.",
+            "Estaban en el mercado."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "¿Qué cambio funcionó finalmente?",
+          "options": [
+            "Añadir una cuarta parada",
+            "Cambiar el mercado de sitio",
+            "Intercambiar la segunda y la tercera parada"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Un lugar más fresco para las plantas jóvenes",
+      "paragraphs": [
+        "El equipo de jardinería de un invernadero del barrio observó que las plantas jóvenes cerca de la pared oeste solían marchitarse a última hora de la tarde. La tierra de las macetas seguía húmeda. Antes de cambiar el riego, decidieron averiguar cuánto calor llegaba a las plantas.",
+        "Colocaron un termómetro en cada una de dos mesas. Ambas estaban a la misma distancia del cristal. Sobre una extendieron una tira de tela clara. La otra quedó descubierta. Durante una semana, una persona voluntaria registró las dos temperaturas al mediodía y de nuevo a las cuatro.",
+        "Al mediodía apenas había diferencia. A las cuatro, la mesa cubierta solía estar varios grados más fresca. Intercambiaron los termómetros y repitieron las mediciones para comprobar si uno daba una lectura baja. Las temperaturas más bajas siguieron apareciendo bajo la tela.",
+        "El equipo instaló una cortina que podía extenderse sobre la pared oeste después de comer. La mantuvieron enrollada por la mañana para que las plantas recibieran mucha luz. También conservaron el horario de riego y observaron las plantas jóvenes durante otra semana."
+      ],
+      "questions": [
+        {
+          "prompt": "¿Qué observaron sobre la tierra?",
+          "options": [
+            "Se había agrietado.",
+            "Estaba inusualmente fría.",
+            "Seguía húmeda."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "¿Por qué intercambiaron los termómetros?",
+          "options": [
+            "Para comprobar los instrumentos",
+            "Para captar el sol de la mañana",
+            "Para dejar sitio a más macetas"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "¿Qué decidieron hacer después de comer?",
+          "options": [
+            "Volver a regar las plantas",
+            "Extender una cortina sobre la pared oeste",
+            "Sacar las mesas al exterior"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

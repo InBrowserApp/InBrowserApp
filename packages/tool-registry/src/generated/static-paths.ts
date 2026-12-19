@@ -71854,6 +71854,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reading-speed-test",
+    language: "ar",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "de",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "en",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "es",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "fr",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "he",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "hi",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "id",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "it",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "ja",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "ko",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "ms",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "nl",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "no",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "pl",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "pt",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "ru",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "sv",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "th",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "tr",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "vi",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "reading-speed-test",
+    language: "zh-TW",
+  },
+  {
     slug: "recipe-scaler",
     language: "ar",
   },

@@ -1,0 +1,93 @@
+{
+  "intro": "Đọc theo tốc độ thường ngày. Đồng hồ dừng trước ba câu hỏi hiểu bài.",
+  "start": "Bắt đầu đọc",
+  "finish": "Đã đọc xong",
+  "cancel": "Hủy",
+  "next": "Đoạn khác",
+  "retry": "Thử lại",
+  "check": "Kiểm tra đáp án",
+  "quiz": "Bạn nhớ gì?",
+  "quizHint": "Đồng hồ đã dừng. Chọn một đáp án cho mỗi câu.",
+  "result": "Kết quả",
+  "score": "Số câu đúng",
+  "words": "Số từ",
+  "characters": "Ký tự không tính khoảng trắng",
+  "wpm": "Từ mỗi phút",
+  "cpm": "Ký tự mỗi phút",
+  "time": "Thời gian đọc",
+  "seconds": "giây",
+  "correct": "Đúng",
+  "answer": "Đáp án đúng",
+  "yours": "Câu trả lời của bạn",
+  "unsupported": "Bài kiểm tra cần trình duyệt hỗ trợ Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Điểm dừng cuối tuyến",
+      "paragraphs": [
+        "Mỗi thứ Tư, một chiếc xe xanh chở sách thư viện đến ba ngôi làng ven hồ. Ở điểm cuối trước rạp chiếu phim cũ, tài xế thường gặp cùng sáu người chờ sẵn. Thủ thư An thắc mắc vì sao ít trẻ em đến, dù trường học chỉ cách đó một quãng đi bộ ngắn.",
+        "Một chiều, cánh cổng hỏng khiến xe trễ hai mươi phút. Khi An mở cửa, một nhóm trẻ vẫn mang cặp chạy băng qua quảng trường. Vào thứ Tư bình thường, xe đã rời đi ngay trước khi tiết học cuối của các em kết thúc.",
+        "An không thể giữ tài xế lại muộn hơn vì xe phải về thị trấn để giao hàng buổi tối. Thay vào đó, An hỏi làng đầu tiên liệu thư viện có thể đi các điểm ven hồ theo thứ tự ngược lại không. Làng đó họp chợ hằng tuần vào buổi sáng và muốn giữ giờ ghé sớm.",
+        "Cuối cùng, tài xế giữ điểm đầu và đổi chỗ hai điểm còn lại. Xe đến rạp trong giờ nghỉ trưa dài. Chưa đầy một tháng, xe cần thêm một kệ cho sách trẻ em trả."
+      ],
+      "questions": [
+        {
+          "prompt": "Điều gì khiến xe trễ một chiều?",
+          "options": ["Chợ đông", "Cổng hỏng", "Giao hàng muộn"],
+          "correct": 1
+        },
+        {
+          "prompt": "Vì sao trẻ em thường vắng mặt?",
+          "options": [
+            "Các em vẫn đang học",
+            "Các em sống bên kia hồ",
+            "Các em đi chợ"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Thay đổi nào cuối cùng có tác dụng?",
+          "options": [
+            "Thêm điểm dừng thứ tư",
+            "Chuyển chợ",
+            "Đổi điểm dừng thứ hai và thứ ba"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Chỗ mát hơn cho cây con",
+      "paragraphs": [
+        "Những người làm vườn tại nhà kính trong khu phố nhận thấy cây non gần tường phía tây thường héo vào cuối chiều. Đất trong chậu vẫn ẩm. Trước khi đổi lịch tưới, họ quyết định tìm hiểu lượng nhiệt đến cây.",
+        "Họ đặt một nhiệt kế trên mỗi trong hai bàn. Hai bàn cách kính bằng nhau. Họ căng một dải vải sáng màu trên một bàn và để bàn kia không che. Trong một tuần, tình nguyện viên ghi nhiệt độ cả hai vào giữa trưa và bốn giờ chiều mỗi ngày.",
+        "Giữa trưa chênh lệch rất ít. Đến bốn giờ, bàn được che thường mát hơn vài độ. Họ đổi chỗ hai nhiệt kế và đo lại để kiểm tra liệu một dụng cụ có chỉ thấp không. Nhiệt độ thấp vẫn ở phía có vải.",
+        "Nhóm lắp một tấm rèm có thể kéo qua tường phía tây sau bữa trưa. Buổi sáng họ cuộn rèm để cây vẫn nhận đủ ánh sáng. Họ giữ lịch tưới cũ và theo dõi cây thêm một tuần."
+      ],
+      "questions": [
+        {
+          "prompt": "Họ nhận thấy đất thế nào?",
+          "options": ["Đã nứt", "Rất lạnh", "Vẫn ẩm"],
+          "correct": 2
+        },
+        {
+          "prompt": "Vì sao họ đổi chỗ nhiệt kế?",
+          "options": [
+            "Để kiểm tra dụng cụ",
+            "Để đón nắng sáng",
+            "Để có chỗ cho chậu"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Họ quyết định làm gì sau bữa trưa?",
+          "options": [
+            "Tưới thêm",
+            "Kéo rèm qua tường phía tây",
+            "Đưa bàn ra ngoài"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "intro": "Läs i din vanliga takt. Tiden stoppas före de tre läsförståelsefrågorna.",
+  "start": "Börja läsa",
+  "finish": "Färdigläst",
+  "cancel": "Avbryt",
+  "next": "Annan text",
+  "retry": "Försök igen",
+  "check": "Kontrollera svar",
+  "quiz": "Vad minns du?",
+  "quizHint": "Tiden har stoppats. Välj ett svar per fråga.",
+  "result": "Dina resultat",
+  "score": "Rätta svar",
+  "words": "Ord",
+  "characters": "Tecken utan mellanslag",
+  "wpm": "Ord per minut",
+  "cpm": "Tecken per minut",
+  "time": "Lästid",
+  "seconds": "s",
+  "correct": "Rätt",
+  "answer": "Rätt svar",
+  "yours": "Ditt svar",
+  "unsupported": "Testet kräver en webbläsare med stöd för Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Sista stoppet på rutten",
+      "paragraphs": [
+        "Varje onsdag kom en blå skåpbil med biblioteksböcker till tre byar längs sjön. Vid sista stoppet utanför den gamla biografen väntade oftast samma sex personer. Bibliotekarien Sam undrade varför så få barn kom. Skolan låg bara en kort promenad bort.",
+        "En eftermiddag försenade en trasig grind bilen med tjugo minuter. När Sam öppnade dörrarna sprang en grupp barn över torget med skolväskorna kvar på ryggen. En vanlig onsdag skulle bilen ha åkt strax innan deras sista lektion slutade.",
+        "Sam kunde inte låta chauffören vara ute längre. Bilen måste tillbaka till staden för en kvällsleverans. I stället frågade Sam den första byn om biblioteket kunde besöka hållplatserna vid sjön i omvänd ordning. Den första byn hade veckomarknad på morgonen och ville behålla det tidiga besöket.",
+        "Till slut behöll chauffören första stoppet och bytte plats på de andra två. Nu nådde bilen biografen under den långa lunchrasten. Inom en månad behövdes en extra hylla för böckerna som barnen lämnade tillbaka."
+      ],
+      "questions": [
+        {
+          "prompt": "Vad försenade bilen en eftermiddag?",
+          "options": [
+            "En välbesökt marknad",
+            "En trasig grind",
+            "En sen leverans"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Varför var barnen oftast borta?",
+          "options": [
+            "De hade fortfarande lektion.",
+            "De bodde på andra sidan sjön.",
+            "De var på marknaden."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Vilken ändring fungerade till slut?",
+          "options": [
+            "Ett fjärde stopp",
+            "Att flytta marknaden",
+            "Att byta plats på andra och tredje stoppet"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "En svalare plats för småplantor",
+      "paragraphs": [
+        "Trädgårdsmästarna i ett växthus i området märkte att unga plantor nära västväggen ofta slokade sent på eftermiddagen. Jorden i krukorna kändes fortfarande fuktig. Innan de ändrade vattningsschemat ville de ta reda på hur mycket värme som nådde plantorna.",
+        "De placerade en termometer på vardera av två bänkar. Båda stod lika långt från glaset. Över den ena spände de en remsa ljust tyg. Den andra lämnades utan täckning. Varje dag i en vecka noterade en volontär båda temperaturerna vid lunchtid och igen klockan fyra.",
+        "Vid lunchtid var skillnaden liten. Vid fyra var den täckta bänken oftast flera grader svalare. Trädgårdsmästarna bytte plats på termometrarna och upprepade mätningarna för att kontrollera om ett instrument visade för lågt. De svalare värdena följde tyget.",
+        "Gruppen satte upp ett skynke som kunde dras för västväggen efter lunch. På morgonen var det upprullat så att plantorna fortfarande fick gott om ljus. De behöll också det gamla vattningsschemat och följde småplantorna ytterligare en vecka."
+      ],
+      "questions": [
+        {
+          "prompt": "Vad märkte trädgårdsmästarna om jorden?",
+          "options": [
+            "Den hade spruckit.",
+            "Den var ovanligt kall.",
+            "Den var fortfarande fuktig."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Varför bytte de plats på termometrarna?",
+          "options": [
+            "För att kontrollera instrumenten",
+            "För att fånga morgonsolen",
+            "För att ge plats åt fler krukor"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Vad bestämde de sig för att göra efter lunch?",
+          "options": [
+            "Vattna småplantorna igen",
+            "Dra ett skynke för västväggen",
+            "Flytta bänkarna utomhus"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

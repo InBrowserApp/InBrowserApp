@@ -1,0 +1,97 @@
+{
+  "intro": "Czytaj w swoim zwykłym tempie. Zegar zatrzyma się przed trzema pytaniami sprawdzającymi rozumienie.",
+  "start": "Zacznij czytać",
+  "finish": "Koniec czytania",
+  "cancel": "Anuluj",
+  "next": "Inny tekst",
+  "retry": "Spróbuj ponownie",
+  "check": "Sprawdź odpowiedzi",
+  "quiz": "Co pamiętasz?",
+  "quizHint": "Zegar został zatrzymany. Wybierz jedną odpowiedź na każde pytanie.",
+  "result": "Twoje wyniki",
+  "score": "Poprawne odpowiedzi",
+  "words": "Słowa",
+  "characters": "Znaki bez spacji",
+  "wpm": "Słowa na minutę",
+  "cpm": "Znaki na minutę",
+  "time": "Czas czytania",
+  "seconds": "s",
+  "correct": "Poprawnie",
+  "answer": "Poprawna odpowiedź",
+  "yours": "Twoja odpowiedź",
+  "unsupported": "Ten test wymaga przeglądarki obsługującej Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Ostatni przystanek na trasie",
+      "paragraphs": [
+        "W każdą środę niebieski samochód dostawczy przywoził książki biblioteczne do trzech wiosek nad jeziorem. Na ostatnim przystanku przed starym kinem zwykle czekało tych samych sześć osób. Bibliotekarz Sam zastanawiał się, dlaczego przychodzi tak mało dzieci. Szkoła była zaledwie kilka minut pieszo stąd.",
+        "Pewnego popołudnia zepsuta brama opóźniła samochód o dwadzieścia minut. Gdy Sam otworzył drzwi, przez plac przebiegła grupa dzieci, wciąż z tornistrami. W zwykłą środę samochód odjechałby tuż przed końcem ich ostatniej lekcji.",
+        "Sam nie mógł zatrzymać kierowcy dłużej w trasie. Samochód musiał wrócić do miasta na wieczorną dostawę. Zamiast tego Sam zapytał w pierwszej wiosce, czy biblioteka mogłaby odwiedzać przystanki nad jeziorem w odwrotnej kolejności. W pierwszej wiosce rano odbywał się cotygodniowy targ i jej mieszkańcy chcieli zachować wczesną wizytę.",
+        "Ostatecznie kierowca zachował pierwszy przystanek i zamienił kolejnością dwa pozostałe. Teraz docierał do kina podczas długiej przerwy obiadowej. W ciągu miesiąca potrzebna była dodatkowa półka na książki zwracane przez dzieci."
+      ],
+      "questions": [
+        {
+          "prompt": "Co opóźniło samochód pewnego popołudnia?",
+          "options": ["Zatłoczony targ", "Zepsuta brama", "Spóźniona dostawa"],
+          "correct": 1
+        },
+        {
+          "prompt": "Dlaczego dzieci zwykle nie przychodziły?",
+          "options": [
+            "Były jeszcze na lekcji.",
+            "Mieszkały po drugiej stronie jeziora.",
+            "Były na targu."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Która zmiana ostatecznie zadziałała?",
+          "options": [
+            "Dodanie czwartego przystanku",
+            "Przeniesienie targu",
+            "Zamiana drugiego i trzeciego przystanku"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Chłodniejsze miejsce dla sadzonek",
+      "paragraphs": [
+        "Ogrodnicy w osiedlowej szklarni zauważyli, że młode rośliny przy zachodniej ścianie często więdły późnym popołudniem. Ziemia w doniczkach nadal była wilgotna. Zanim zmienili plan podlewania, postanowili sprawdzić, ile ciepła dociera do roślin.",
+        "Umieścili termometr na każdym z dwóch stołów. Oba stały w tej samej odległości od szyby. Nad jednym rozpięli pas jasnej tkaniny, drugi pozostawili bez osłony. Przez tydzień wolontariusz codziennie zapisywał obie temperatury w południe i ponownie o czwartej.",
+        "W południe różnica była niewielka. O czwartej na osłoniętym stole było zwykle o kilka stopni chłodniej. Ogrodnicy zamienili termometry i powtórzyli pomiary, aby sprawdzić, czy jeden przyrząd nie pokazuje zbyt niskiej temperatury. Niższe odczyty nadal występowały pod tkaniną.",
+        "Zespół zamontował zasłonę, którą po obiedzie można było zaciągnąć przed zachodnią ścianą. Rano pozostawała zwinięta, aby rośliny nadal otrzymywały dużo światła. Zachowali też dotychczasowy plan podlewania i obserwowali sadzonki przez kolejny tydzień."
+      ],
+      "questions": [
+        {
+          "prompt": "Co ogrodnicy zauważyli w ziemi?",
+          "options": [
+            "Była popękana.",
+            "Była niezwykle zimna.",
+            "Nadal była wilgotna."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Dlaczego zamienili termometry?",
+          "options": [
+            "Aby sprawdzić przyrządy",
+            "Aby uchwycić poranne słońce",
+            "Aby zrobić miejsce na więcej doniczek"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Co postanowili robić po obiedzie?",
+          "options": [
+            "Ponownie podlewać sadzonki",
+            "Zaciągać zasłonę przed zachodnią ścianą",
+            "Wynosić stoły na zewnątrz"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "intro": "Lees in je gebruikelijke tempo. De timer stopt vóór de drie begripsvragen.",
+  "start": "Begin met lezen",
+  "finish": "Klaar met lezen",
+  "cancel": "Annuleren",
+  "next": "Andere tekst",
+  "retry": "Opnieuw proberen",
+  "check": "Antwoorden controleren",
+  "quiz": "Wat herinner je je?",
+  "quizHint": "De timer is gestopt. Kies één antwoord per vraag.",
+  "result": "Je resultaten",
+  "score": "Goede antwoorden",
+  "words": "Woorden",
+  "characters": "Tekens zonder spaties",
+  "wpm": "Woorden per minuut",
+  "cpm": "Tekens per minuut",
+  "time": "Leestijd",
+  "seconds": "s",
+  "correct": "Goed",
+  "answer": "Goed antwoord",
+  "yours": "Jouw antwoord",
+  "unsupported": "Deze test vereist een browser met Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "De laatste halte op de route",
+      "paragraphs": [
+        "Elke woensdag bracht een blauwe bus bibliotheekboeken naar drie dorpen langs het meer. Bij de laatste halte, voor de oude bioscoop, wachtten meestal dezelfde zes mensen. Bibliotheekmedewerker Sam vroeg zich af waarom er zo weinig kinderen kwamen. De school was maar een klein stukje lopen.",
+        "Op een middag vertraagde een kapot hek de bus twintig minuten. Toen Sam de deuren opende, rende een groep kinderen met hun schooltassen het plein over. Op een gewone woensdag zou de bus vlak voor het einde van hun laatste les zijn vertrokken.",
+        "Sam kon de chauffeur niet langer onderweg houden. De bus moest voor een avondbezorging terug zijn in de stad. Daarom vroeg Sam het eerste dorp of de bibliotheek de haltes langs het meer in omgekeerde volgorde kon bezoeken. Het eerste dorp had ’s ochtends weekmarkt en wilde het vroege bezoek behouden.",
+        "Uiteindelijk behield de chauffeur de eerste halte en wisselde de andere twee om. Nu bereikte de bus de bioscoop tijdens de lange lunchpauze. Binnen een maand was een extra plank nodig voor de boeken die de kinderen terugbrachten."
+      ],
+      "questions": [
+        {
+          "prompt": "Waardoor liep de bus op een middag vertraging op?",
+          "options": [
+            "Een drukke markt",
+            "Een kapot hek",
+            "Een late bezorging"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Waarom waren de kinderen er meestal niet?",
+          "options": [
+            "Ze zaten nog in de les.",
+            "Ze woonden aan de overkant van het meer.",
+            "Ze waren op de markt."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Welke verandering werkte uiteindelijk?",
+          "options": [
+            "Een vierde halte toevoegen",
+            "De markt verplaatsen",
+            "De tweede en derde halte omwisselen"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Een koelere plek voor jonge planten",
+      "paragraphs": [
+        "De tuiniers van een buurtkas merkten dat jonge planten bij de westmuur laat in de middag vaak slap hingen. De aarde in hun potten voelde nog vochtig. Voordat ze het waterschema aanpasten, wilden de tuiniers weten hoeveel warmte de planten bereikte.",
+        "Ze plaatsten op elk van twee tafels een thermometer. Beide tafels stonden even ver van het glas. Boven één tafel spanden ze een strook lichte stof. De andere lieten ze onbedekt. Een vrijwilliger noteerde een week lang elke dag beide temperaturen om twaalf uur en opnieuw om vier uur.",
+        "Om twaalf uur was er weinig verschil. Om vier uur was de bedekte tafel meestal enkele graden koeler. De tuiniers wisselden de thermometers om en herhaalden de metingen om te zien of een apparaat te laag aangaf. De lagere metingen bleven bij de stof.",
+        "Het team bevestigde een gordijn dat na de lunch voor de westmuur kon worden getrokken. ’s Ochtends bleef het opgerold zodat de planten veel licht kregen. Ze behielden ook het oude waterschema en volgden de jonge planten nog een week."
+      ],
+      "questions": [
+        {
+          "prompt": "Wat merkten de tuiniers aan de aarde?",
+          "options": [
+            "Ze was gebarsten.",
+            "Ze was ongewoon koud.",
+            "Ze was nog vochtig."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Waarom wisselden ze de thermometers om?",
+          "options": [
+            "Om de apparaten te controleren",
+            "Om de ochtendzon te vangen",
+            "Om ruimte te maken voor meer potten"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Wat besloten ze na de lunch te doen?",
+          "options": [
+            "De jonge planten opnieuw water geven",
+            "Een gordijn voor de westmuur trekken",
+            "De tafels buiten zetten"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "intro": "Lies in deinem gewohnten Tempo. Die Zeitmessung endet vor den drei Verständnisfragen.",
+  "start": "Lesen starten",
+  "finish": "Fertig gelesen",
+  "cancel": "Abbrechen",
+  "next": "Anderer Text",
+  "retry": "Erneut versuchen",
+  "check": "Antworten prüfen",
+  "quiz": "Woran erinnerst du dich?",
+  "quizHint": "Die Zeitmessung ist beendet. Wähle für jede Frage eine Antwort.",
+  "result": "Deine Ergebnisse",
+  "score": "Richtige Antworten",
+  "words": "Wörter",
+  "characters": "Zeichen ohne Leerzeichen",
+  "wpm": "Wörter pro Minute",
+  "cpm": "Zeichen pro Minute",
+  "time": "Lesezeit",
+  "seconds": "s",
+  "correct": "Richtig",
+  "answer": "Richtige Antwort",
+  "yours": "Deine Antwort",
+  "unsupported": "Dieser Test benötigt einen Browser mit Intl.Segmenter-Unterstützung.",
+  "passages": [
+    {
+      "title": "Die letzte Haltestelle der Route",
+      "paragraphs": [
+        "Jeden Mittwoch brachte ein blauer Bücherbus Bibliotheksbücher in drei Dörfer am See. An der letzten Haltestelle vor dem alten Kino warteten gewöhnlich dieselben sechs Menschen. Sam aus der Bibliothek fragte sich, warum so wenige Kinder kamen. Die Schule war nur einen kurzen Fußweg entfernt.",
+        "Eines Nachmittags verspätete sich der Bus wegen eines kaputten Tors um zwanzig Minuten. Als Sam die Türen öffnete, rannten Kinder über den Platz, noch mit ihren Schultaschen. An einem normalen Mittwoch wäre der Bus kurz vor Ende ihrer letzten Stunde abgefahren.",
+        "Sam konnte den Fahrer nicht länger unterwegs lassen. Der Bus musste für eine abendliche Lieferung zurück in der Stadt sein. Stattdessen fragte Sam im ersten Dorf, ob die Bibliothek die Haltestellen am See in umgekehrter Reihenfolge besuchen könne. Das erste Dorf hatte morgens Wochenmarkt und wollte den frühen Besuch behalten.",
+        "Schließlich behielt der Fahrer die erste Haltestelle bei und tauschte die beiden anderen. Nun erreichte der Bus das Kino während der langen Mittagspause. Innerhalb eines Monats brauchte er ein zusätzliches Regal für die von den Kindern zurückgegebenen Bücher."
+      ],
+      "questions": [
+        {
+          "prompt": "Warum verspätete sich der Bus eines Nachmittags?",
+          "options": [
+            "Ein voller Markt",
+            "Ein kaputtes Tor",
+            "Eine verspätete Lieferung"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Warum fehlten die Kinder gewöhnlich?",
+          "options": [
+            "Sie waren noch im Unterricht.",
+            "Sie wohnten auf der anderen Seeseite.",
+            "Sie waren auf dem Markt."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Welche Änderung funktionierte schließlich?",
+          "options": [
+            "Eine vierte Haltestelle",
+            "Die Verlegung des Marktes",
+            "Der Tausch der zweiten und dritten Haltestelle"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Ein kühlerer Platz für Setzlinge",
+      "paragraphs": [
+        "Die Gärtner eines Gewächshauses im Viertel bemerkten, dass junge Pflanzen nahe der Westwand am späten Nachmittag oft welkten. Die Erde in ihren Töpfen fühlte sich noch feucht an. Bevor sie den Gießplan änderten, wollten sie herausfinden, wie viel Wärme die Pflanzen erreichte.",
+        "Sie stellten auf zwei Tische je ein Thermometer. Beide Tische standen gleich weit vom Glas entfernt. Über einen Tisch spannten sie einen hellen Stoffstreifen, den anderen ließen sie unbedeckt. Eine Woche lang notierte eine freiwillige Person täglich beide Temperaturen mittags und um vier.",
+        "Mittags gab es kaum einen Unterschied. Um vier war der bedeckte Tisch gewöhnlich einige Grad kühler. Die Gärtner tauschten die Thermometer und wiederholten die Messungen, um zu prüfen, ob ein Gerät zu niedrige Werte anzeigte. Die kühleren Werte blieben beim Stoff.",
+        "Das Team brachte einen Vorhang an, den man nach dem Mittagessen vor die Westwand ziehen konnte. Morgens blieb er aufgerollt, damit die Pflanzen viel Licht bekamen. Auch der alte Gießplan blieb bestehen, und sie beobachteten die Setzlinge eine weitere Woche."
+      ],
+      "questions": [
+        {
+          "prompt": "Was bemerkten die Gärtner an der Erde?",
+          "options": [
+            "Sie war aufgerissen.",
+            "Sie war ungewöhnlich kalt.",
+            "Sie war noch feucht."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Warum tauschten sie die Thermometer?",
+          "options": [
+            "Um die Geräte zu prüfen",
+            "Um die Morgensonne einzufangen",
+            "Um Platz für weitere Töpfe zu schaffen"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Was beschlossen sie für die Zeit nach dem Mittagessen?",
+          "options": [
+            "Die Setzlinge erneut gießen",
+            "Einen Vorhang vor die Westwand ziehen",
+            "Die Tische nach draußen stellen"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

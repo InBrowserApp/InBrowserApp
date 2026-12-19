@@ -1,0 +1,97 @@
+{
+  "intro": "Read at your usual pace. The timer stops before the three comprehension questions.",
+  "start": "Start reading",
+  "finish": "Finished reading",
+  "cancel": "Cancel",
+  "next": "Other passage",
+  "retry": "Try again",
+  "check": "Check answers",
+  "quiz": "What do you remember?",
+  "quizHint": "The timer has stopped. Choose one answer for each question.",
+  "result": "Your results",
+  "score": "Correct answers",
+  "words": "Words",
+  "characters": "Non-space characters",
+  "wpm": "Words per minute",
+  "cpm": "Characters per minute",
+  "time": "Reading time",
+  "seconds": "s",
+  "correct": "Correct",
+  "answer": "Correct answer",
+  "yours": "Your answer",
+  "unsupported": "This test needs a browser with Intl.Segmenter support.",
+  "passages": [
+    {
+      "title": "The last stop on the route",
+      "paragraphs": [
+        "Every Wednesday, a blue van brought library books to three villages along the lake. At the last stop, outside the old cinema, the driver usually found the same six people waiting. The librarian, Sam, wondered why so few children came. The school was only a short walk away.",
+        "One afternoon a broken gate delayed the van by twenty minutes. When Sam opened the doors, a group of children ran across the square, still carrying their school bags. On an ordinary Wednesday, the van would have left just before their final lesson ended.",
+        "Sam could not keep the driver out any later. The van had to be back in town for an evening delivery. Instead, Sam asked the first village if the library could visit the lakeside stops in reverse order. The first village held its weekly market in the morning and wanted to keep its early visit.",
+        "In the end, the driver kept the first stop and switched the other two. Now the van reached the cinema during the long lunch break. Within a month, it needed an extra shelf for the books the children returned."
+      ],
+      "questions": [
+        {
+          "prompt": "What delayed the van one afternoon?",
+          "options": ["A busy market", "A broken gate", "A late delivery"],
+          "correct": 1
+        },
+        {
+          "prompt": "Why were the children usually absent?",
+          "options": [
+            "They were still in class.",
+            "They lived across the lake.",
+            "They were at the market."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What change finally worked?",
+          "options": [
+            "Adding a fourth stop",
+            "Moving the market",
+            "Exchanging the second and third stops"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "A cooler place for seedlings",
+      "paragraphs": [
+        "The gardeners at a neighborhood greenhouse noticed that young plants near the west wall often wilted by late afternoon. The soil in their pots still felt damp. Before changing the watering schedule, the gardeners decided to find out how much heat reached the plants.",
+        "They placed a thermometer on each of two benches. Both benches were the same distance from the glass. Above one bench they stretched a strip of pale cloth. They left the other bench uncovered. Every day for a week, a volunteer recorded both temperatures at noon and again at four.",
+        "At noon there was little difference. By four, the covered bench was usually several degrees cooler. The gardeners swapped the thermometers and repeated the measurements to check whether one instrument was giving a low reading. The cooler readings stayed with the cloth.",
+        "The team fitted a curtain that could be pulled across the west wall after lunch. They kept it rolled up in the morning so the plants would still get plenty of light. They also kept the old watering schedule and watched the seedlings for another week."
+      ],
+      "questions": [
+        {
+          "prompt": "What did the gardeners notice about the soil?",
+          "options": [
+            "It had cracked.",
+            "It was unusually cold.",
+            "It was still damp."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Why did they swap the thermometers?",
+          "options": [
+            "To check the instruments",
+            "To catch the morning sun",
+            "To make room for more pots"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What did they decide to do after lunch?",
+          "options": [
+            "Water the seedlings again",
+            "Draw a curtain over the west wall",
+            "Move the benches outside"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}
