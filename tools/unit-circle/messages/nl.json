@@ -1,0 +1,14 @@
+{
+  "angle": "Hoek",
+  "radians": "Radialen",
+  "degrees": "Graden",
+  "point": "Punt (x, y)",
+  "diagram": "Eenheidscirkel met straal en horizontale en verticale projecties van het geselecteerde punt.",
+  "hint": "Sleep op de cirkel of beweeg de schuifregelaar in stappen van 1°.",
+  "undefined": "Niet gedefinieerd",
+  "table": "Veelvoorkomende hoeken op de eenheidscirkel",
+  "choose": "Kies een waarde in graden om die op de cirkel te tonen.",
+  "copy": "Waarden kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

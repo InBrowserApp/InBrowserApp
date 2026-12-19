@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מעגל היחידה האינטראקטיבי",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "ממיר יחידות",
     slug: "unit-converter",
   },

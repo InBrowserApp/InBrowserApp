@@ -1,0 +1,14 @@
+{
+  "angle": "Ângulo",
+  "radians": "Radianos",
+  "degrees": "Graus",
+  "point": "Ponto (x, y)",
+  "diagram": "Círculo trigonométrico com o raio e as projeções horizontal e vertical do ponto selecionado.",
+  "hint": "Arraste no círculo ou mova o controle em passos de 1°.",
+  "undefined": "Indefinida",
+  "table": "Ângulos comuns no círculo trigonométrico",
+  "choose": "Selecione um valor em graus para mostrá-lo no círculo.",
+  "copy": "Copiar valores",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

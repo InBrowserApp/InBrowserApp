@@ -122217,6 +122217,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "unit-circle",
+    category: "math",
+    icon: "circle-dot",
+    tags: [
+      "unit circle",
+      "unit circle chart",
+      "trigonometry",
+      "radians",
+      "degrees",
+      "sine",
+      "cosine",
+      "tangent",
+      "special angles",
+      "exact values",
+    ],
+    locales: {
+      ar: {
+        name: "دائرة الوحدة التفاعلية",
+        description:
+          "اسحب نقطة على دائرة الوحدة لاستكشاف الجيب وجيب التمام والظل. شاهد الإحداثيات والدرجات والراديان وقيم الزوايا الشائعة الدقيقة.",
+      },
+      de: {
+        name: "Interaktiver Einheitskreis",
+        description:
+          "Bewege einen Punkt auf dem Einheitskreis und erkunde Sinus, Kosinus und Tangens. Sieh Koordinaten, Grad, Bogenmaß und eine Tabelle exakter Werte häufiger Winkel.",
+      },
+      en: {
+        name: "Interactive Unit Circle",
+        description:
+          "Drag a point around the unit circle to explore sine, cosine and tangent. See coordinates, degrees, radians and a chart of exact values for common angles.",
+      },
+      es: {
+        name: "Circunferencia goniométrica interactiva",
+        description:
+          "Arrastra un punto por la circunferencia goniométrica para explorar el seno, el coseno y la tangente. Consulta coordenadas, grados, radianes y una tabla de valores exactos para ángulos comunes.",
+      },
+      fr: {
+        name: "Cercle trigonométrique interactif",
+        description:
+          "Déplacez un point sur le cercle trigonométrique pour explorer le sinus, le cosinus et la tangente. Consultez les coordonnées, degrés, radians et valeurs exactes des angles usuels.",
+      },
+      he: {
+        name: "מעגל היחידה האינטראקטיבי",
+        description:
+          "גררו נקודה על מעגל היחידה כדי לחקור סינוס, קוסינוס וטנגנס. הציגו קואורדינטות, מעלות, רדיאנים וערכים מדויקים לזוויות נפוצות.",
+      },
+      hi: {
+        name: "इंटरैक्टिव इकाई वृत्त",
+        description:
+          "इकाई वृत्त पर बिंदु खींचकर साइन, कोसाइन और टैनजेंट समझें। निर्देशांक, डिग्री, रेडियन और सामान्य कोणों के सटीक मान देखें।",
+      },
+      id: {
+        name: "Lingkaran Satuan Interaktif",
+        description:
+          "Geser titik pada lingkaran satuan untuk menjelajahi sinus, kosinus, dan tangen. Lihat koordinat, derajat, radian, dan nilai eksak sudut umum.",
+      },
+      it: {
+        name: "Circonferenza goniometrica interattiva",
+        description:
+          "Trascina un punto sulla circonferenza goniometrica per esplorare seno, coseno e tangente. Visualizza coordinate, gradi, radianti e valori esatti degli angoli più comuni.",
+      },
+      ja: {
+        name: "インタラクティブ単位円",
+        description:
+          "単位円上の点を動かしてサイン、コサイン、タンジェントを学習。座標、度、ラジアンと代表角の正確な値を表示します。",
+      },
+      ko: {
+        name: "대화형 단위원",
+        description:
+          "단위원 위의 점을 움직여 사인, 코사인과 탄젠트를 살펴보세요. 좌표, 도, 라디안과 주요 각의 정확한 값을 표시합니다.",
+      },
+      ms: {
+        name: "Bulatan Unit Interaktif",
+        description:
+          "Seret titik pada bulatan unit untuk meneroka sinus, kosinus dan tangen. Lihat koordinat, darjah, radian dan nilai tepat sudut lazim.",
+      },
+      nl: {
+        name: "Interactieve eenheidscirkel",
+        description:
+          "Sleep een punt over de eenheidscirkel en ontdek sinus, cosinus en tangens. Bekijk coördinaten, graden, radialen en exacte waarden van veelvoorkomende hoeken.",
+      },
+      no: {
+        name: "Interaktiv enhetssirkel",
+        description:
+          "Dra et punkt rundt enhetssirkelen og utforsk sinus, cosinus og tangens. Se koordinater, grader, radianer og eksakte verdier for vanlige vinkler.",
+      },
+      pl: {
+        name: "Interaktywny okrąg jednostkowy",
+        description:
+          "Przeciągaj punkt po okręgu jednostkowym i poznawaj sinus, cosinus i tangens. Zobacz współrzędne, stopnie, radiany i dokładne wartości typowych kątów.",
+      },
+      pt: {
+        name: "Círculo trigonométrico interativo",
+        description:
+          "Arraste um ponto pelo círculo trigonométrico para explorar seno, cosseno e tangente. Veja coordenadas, graus, radianos e uma tabela de valores exatos para ângulos comuns.",
+      },
+      ru: {
+        name: "Интерактивная единичная окружность",
+        description:
+          "Перемещайте точку по единичной окружности и изучайте синус, косинус и тангенс. Смотрите координаты, градусы, радианы и точные значения распространённых углов.",
+      },
+      sv: {
+        name: "Interaktiv enhetscirkel",
+        description:
+          "Dra en punkt runt enhetscirkeln och utforska sinus, cosinus och tangens. Se koordinater, grader, radianer och exakta värden för vanliga vinklar.",
+      },
+      th: {
+        name: "วงกลมหนึ่งหน่วยแบบโต้ตอบ",
+        description:
+          "ลากจุดบนวงกลมหนึ่งหน่วยเพื่อสำรวจไซน์ โคไซน์และแทนเจนต์ ดูพิกัด องศา เรเดียนและตารางค่าที่แน่นอนของมุมที่พบบ่อย",
+      },
+      tr: {
+        name: "Etkileşimli Birim Çember",
+        description:
+          "Sinüs, kosinüs ve tanjantı keşfetmek için bir noktayı birim çember üzerinde sürükleyin. Koordinatları, derece ve radyanları ve yaygın açıların kesin değer tablosunu görün.",
+      },
+      vi: {
+        name: "Đường tròn đơn vị tương tác",
+        description:
+          "Kéo một điểm trên đường tròn đơn vị để khám phá sin, cos và tang. Xem tọa độ, độ, radian và bảng giá trị chính xác của các góc thường gặp.",
+      },
+      "zh-CN": {
+        name: "交互式单位圆",
+        description:
+          "拖动单位圆上的点，探索正弦、余弦和正切。查看坐标、角度、弧度以及常见角的精确值表。",
+      },
+      "zh-TW": {
+        name: "互動式單位圓",
+        description:
+          "拖動單位圓上的點，探索正弦、餘弦和正切。查看座標、角度、弧度及常見角的精確值表。",
+      },
+    },
+  },
+  {
     slug: "unit-converter",
     category: "math",
     icon: "ruler",

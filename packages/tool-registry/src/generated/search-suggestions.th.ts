@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "วงกลมหนึ่งหน่วยแบบโต้ตอบ",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "ตัวแปลงหน่วย",
     slug: "unit-converter",
   },

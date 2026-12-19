@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Đường tròn đơn vị tương tác",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Bộ chuyển đổi đơn vị",
     slug: "unit-converter",
   },

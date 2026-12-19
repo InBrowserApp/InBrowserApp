@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Interactive Unit Circle",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Unit Converter",
     slug: "unit-converter",
   },

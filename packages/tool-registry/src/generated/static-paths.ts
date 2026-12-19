@@ -86850,6 +86850,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "unit-circle",
+    language: "ar",
+  },
+  {
+    slug: "unit-circle",
+    language: "de",
+  },
+  {
+    slug: "unit-circle",
+    language: "en",
+  },
+  {
+    slug: "unit-circle",
+    language: "es",
+  },
+  {
+    slug: "unit-circle",
+    language: "fr",
+  },
+  {
+    slug: "unit-circle",
+    language: "he",
+  },
+  {
+    slug: "unit-circle",
+    language: "hi",
+  },
+  {
+    slug: "unit-circle",
+    language: "id",
+  },
+  {
+    slug: "unit-circle",
+    language: "it",
+  },
+  {
+    slug: "unit-circle",
+    language: "ja",
+  },
+  {
+    slug: "unit-circle",
+    language: "ko",
+  },
+  {
+    slug: "unit-circle",
+    language: "ms",
+  },
+  {
+    slug: "unit-circle",
+    language: "nl",
+  },
+  {
+    slug: "unit-circle",
+    language: "no",
+  },
+  {
+    slug: "unit-circle",
+    language: "pl",
+  },
+  {
+    slug: "unit-circle",
+    language: "pt",
+  },
+  {
+    slug: "unit-circle",
+    language: "ru",
+  },
+  {
+    slug: "unit-circle",
+    language: "sv",
+  },
+  {
+    slug: "unit-circle",
+    language: "th",
+  },
+  {
+    slug: "unit-circle",
+    language: "tr",
+  },
+  {
+    slug: "unit-circle",
+    language: "vi",
+  },
+  {
+    slug: "unit-circle",
+    language: "zh-CN",
+  },
+  {
+    slug: "unit-circle",
+    language: "zh-TW",
+  },
+  {
     slug: "unit-converter",
     language: "ar",
   },

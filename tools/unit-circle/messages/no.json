@@ -1,0 +1,14 @@
+{
+  "angle": "Vinkel",
+  "radians": "Radianer",
+  "degrees": "Grader",
+  "point": "Punkt (x, y)",
+  "diagram": "Enhetssirkel med radius og vannrett og loddrett projeksjon av det valgte punktet.",
+  "hint": "Dra på sirkelen eller flytt glidebryteren i trinn på 1°.",
+  "undefined": "Udefinert",
+  "table": "Vanlige vinkler på enhetssirkelen",
+  "choose": "Velg en gradverdi for å vise den på sirkelen.",
+  "copy": "Kopier verdier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

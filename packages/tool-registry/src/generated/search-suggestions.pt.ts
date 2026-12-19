@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Círculo trigonométrico interativo",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Conversor de Unidades",
     slug: "unit-converter",
   },

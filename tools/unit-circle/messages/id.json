@@ -1,0 +1,14 @@
+{
+  "angle": "Sudut",
+  "radians": "Radian",
+  "degrees": "Derajat",
+  "point": "Titik (x, y)",
+  "diagram": "Lingkaran satuan dengan jari-jari serta proyeksi horizontal dan vertikal titik yang dipilih.",
+  "hint": "Geser pada lingkaran atau gerakkan slider dalam langkah 1°.",
+  "undefined": "Tidak terdefinisi",
+  "table": "Sudut umum pada lingkaran satuan",
+  "choose": "Pilih nilai derajat untuk menampilkannya pada lingkaran.",
+  "copy": "Salin nilai",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

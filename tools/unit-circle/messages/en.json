@@ -1,0 +1,14 @@
+{
+  "angle": "Angle",
+  "radians": "Radians",
+  "degrees": "Degrees",
+  "point": "Point (x, y)",
+  "diagram": "Unit circle with the radius and horizontal and vertical projections of the selected point.",
+  "hint": "Drag on the circle or move the slider in 1° steps.",
+  "undefined": "Undefined",
+  "table": "Common angles on the unit circle",
+  "choose": "Select a degree value to show it on the circle.",
+  "copy": "Copy values",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

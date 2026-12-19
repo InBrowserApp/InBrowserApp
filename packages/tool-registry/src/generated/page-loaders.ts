@@ -1176,6 +1176,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "unicode-normalizer": () => import("@tool/unicode-normalizer/page"),
   "unicode-punycode-converter": () =>
     import("@tool/unicode-punycode-converter/page"),
+  "unit-circle": () => import("@tool/unit-circle/page"),
   "unit-converter": () => import("@tool/unit-converter/page"),
   "unit-price-calculator": () => import("@tool/unit-price-calculator/page"),
   "unix-timestamp-converter": () =>

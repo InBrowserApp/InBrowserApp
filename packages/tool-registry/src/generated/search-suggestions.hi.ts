@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "इंटरैक्टिव इकाई वृत्त",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "इकाई कनवर्टर",
     slug: "unit-converter",
   },

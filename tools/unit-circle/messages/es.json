@@ -1,0 +1,14 @@
+{
+  "angle": "Ángulo",
+  "radians": "Radianes",
+  "degrees": "Grados",
+  "point": "Punto (x, y)",
+  "diagram": "Circunferencia goniométrica con el radio y las proyecciones horizontal y vertical del punto seleccionado.",
+  "hint": "Arrastra sobre la circunferencia o mueve el control en pasos de 1°.",
+  "undefined": "No definida",
+  "table": "Ángulos comunes en la circunferencia goniométrica",
+  "choose": "Selecciona un valor en grados para mostrarlo en la circunferencia.",
+  "copy": "Copiar valores",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

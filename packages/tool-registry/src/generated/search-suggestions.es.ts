@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Circunferencia goniométrica interactiva",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Conversor de unidades",
     slug: "unit-converter",
   },
