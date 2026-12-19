@@ -10,6 +10,7 @@ export async function openImage(file?: File) {
       type: "image/jpeg",
     })
   }
+  if (file.size > 64 * 1024 * 1024) throw new Error("File too large")
   const fits = ({ width, height }: { width: number; height: number }) =>
     width * height <= 12_000_000 && Math.max(width, height) <= 8192
   const source = await loadStillPhotoSource(file, undefined, fits)

@@ -6,7 +6,7 @@
   "example": "Probar un ejemplo",
   "sampleName": "Apollo 11",
   "loading": "Leyendo imagen…",
-  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles, sin superar 8192 píxeles por lado.",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles, sin superar 8192 píxeles por lado. El archivo no debe superar los 64 MiB.",
   "amount": "Intensidad de enfoque",
   "original": "Original",
   "sharpened": "Enfocada",

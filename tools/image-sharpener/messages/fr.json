@@ -6,7 +6,7 @@
   "example": "Essayer un exemple",
   "sampleName": "Apollo 11",
   "loading": "Lecture de l’image…",
-  "failed": "Choisissez un PNG, JPEG ou WebP fixe de 12 mégapixels maximum, sans dépasser 8192 pixels par côté.",
+  "failed": "Choisissez un PNG, JPEG ou WebP fixe de 12 mégapixels maximum, sans dépasser 8192 pixels par côté. Le fichier ne doit pas dépasser 64 Mio.",
   "amount": "Intensité de netteté",
   "original": "Original",
   "sharpened": "Accentué",

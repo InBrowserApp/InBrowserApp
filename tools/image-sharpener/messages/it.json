@@ -6,7 +6,7 @@
   "example": "Prova un esempio",
   "sampleName": "Apollo 11",
   "loading": "Lettura immagine…",
-  "failed": "Scegli un PNG, JPEG o WebP statico fino a 12 megapixel, con nessun lato oltre 8192 pixel.",
+  "failed": "Scegli un PNG, JPEG o WebP statico fino a 12 megapixel, con nessun lato oltre 8192 pixel. Il file non può superare 64 MiB.",
   "amount": "Intensità della nitidezza",
   "original": "Originale",
   "sharpened": "Nitida",

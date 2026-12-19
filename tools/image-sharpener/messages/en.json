@@ -6,7 +6,7 @@
   "example": "Try an example",
   "sampleName": "Apollo 11",
   "loading": "Reading image…",
-  "failed": "Choose a still PNG, JPEG or WebP up to 12 megapixels, with neither side longer than 8192 pixels.",
+  "failed": "Choose a still PNG, JPEG or WebP up to 12 megapixels, with neither side longer than 8192 pixels. Files can be up to 64 MiB.",
   "amount": "Sharpening amount",
   "original": "Original",
   "sharpened": "Sharpened",

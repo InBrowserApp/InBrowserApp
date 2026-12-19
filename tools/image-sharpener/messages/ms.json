@@ -6,7 +6,7 @@
   "example": "Cuba contoh",
   "sampleName": "Apollo 11",
   "loading": "Membaca imej…",
-  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 12 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel.",
+  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 12 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel. Saiz fail maksimum ialah 64 MiB.",
   "amount": "Jumlah penajaman",
   "original": "Asal",
   "sharpened": "Ditajamkan",

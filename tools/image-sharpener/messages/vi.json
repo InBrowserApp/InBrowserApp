@@ -6,7 +6,7 @@
   "example": "Thử ví dụ",
   "sampleName": "Apollo 11",
   "loading": "Đang đọc ảnh…",
-  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 12 megapixel, mỗi cạnh không quá 8192 pixel.",
+  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 12 megapixel, mỗi cạnh không quá 8192 pixel. Kích thước tệp tối đa là 64 MiB.",
   "amount": "Mức làm sắc nét",
   "original": "Ảnh gốc",
   "sharpened": "Đã làm sắc nét",

@@ -15,7 +15,7 @@ import {
 } from "@workspace/raster-image/browser-canvas"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Editor from "./client"
-import { sharpenRows } from "./core/ush"
+import { sharpenRows } from "./core/sharpen"
 import { openImage } from "./core/image"
 import m from "./messages/en.json"
 
@@ -108,6 +108,9 @@ test("changes amount from source, compares, zooms and saves sharpened pixels", a
   click(m.example)
   await ready()
   const range = screen.getByRole("slider", { name: m.amount })
+  fireEvent.change(range, { target: { value: "0" } })
+  await ready()
+  expect(put).toHaveBeenLastCalledWith(pixels(), 0, 0)
   fireEvent.change(range, { target: { value: "150" } })
   await ready()
   click(m.actual)
@@ -124,6 +127,10 @@ test("changes amount from source, compares, zooms and saves sharpened pixels", a
   expect(range).toHaveProperty("value", "100")
 })
 test("handles malformed and oversized images", async () => {
+  const large = new File([], "large.png")
+  Object.defineProperty(large, "size", { value: 64 * 1024 ** 2 + 1 })
+  await expect(openImage(large)).rejects.toThrow("File too large")
+  expect(load).not.toHaveBeenCalled()
   load.mockRejectedValueOnce(new Error())
   setup()()
   expect((await screen.findByRole("alert")).textContent).toBe(m.failed)
@@ -145,6 +152,9 @@ test("does not download a stale export after replacement", async () => {
   encode.mockResolvedValueOnce(null)
   click(m.download)
   expect((await screen.findByRole("alert")).textContent).toBe(m.saveError)
+  click(m.download)
+  await waitFor(() => expect(downloadBlob).toHaveBeenCalledTimes(1))
+  expect(screen.queryByRole("alert")).toBeNull()
 })
 test("ignores late file loads", async () => {
   const deferred = Promise.withResolvers<LoadedImageSource>()
@@ -169,4 +179,15 @@ test("checks canvas allocation and uses a fallback for a missing basename", asyn
   expect((await openImage(new File(["png"], ".png"))).filename).toBe("image")
   load.mockResolvedValueOnce({ ...source, width: 4000, height: 4000 })
   await expect(openImage(file)).rejects.toThrow("Image too large")
+})
+test("keeps download disabled when pixel rendering fails", async () => {
+  put.mockImplementationOnce(() => {
+    throw new Error("render failed")
+  })
+  setup()()
+  expect((await screen.findByRole("alert")).textContent).toBe(m.saveError)
+  expect(screen.getByRole("button", { name: m.download })).toHaveProperty(
+    "disabled",
+    true
+  )
 })

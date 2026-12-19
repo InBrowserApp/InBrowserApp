@@ -6,7 +6,7 @@
   "example": "예제 사용",
   "sampleName": "아폴로 11호",
   "loading": "이미지 읽는 중…",
-  "failed": "1200만 화소 이하이고 각 변이 8192픽셀 이하인 정지 PNG, JPEG 또는 WebP를 선택하세요.",
+  "failed": "1200만 화소 이하이고 각 변이 8192픽셀 이하인 정지 PNG, JPEG 또는 WebP를 선택하세요. 파일 크기는 최대 64 MiB입니다.",
   "amount": "선명도 강도",
   "original": "원본",
   "sharpened": "선명하게 처리",

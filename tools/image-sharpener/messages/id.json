@@ -6,7 +6,7 @@
   "example": "Coba contoh",
   "sampleName": "Apollo 11",
   "loading": "Membaca gambar…",
-  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 12 megapiksel, dengan setiap sisi maksimal 8192 piksel.",
+  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 12 megapiksel, dengan setiap sisi maksimal 8192 piksel. Ukuran file maksimal 64 MiB.",
   "amount": "Jumlah penajaman",
   "original": "Asli",
   "sharpened": "Dipertajam",

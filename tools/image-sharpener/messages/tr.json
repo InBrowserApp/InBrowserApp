@@ -6,7 +6,7 @@
   "example": "Bir örnek dene",
   "sampleName": "Apollo 11",
   "loading": "Görüntü okunuyor…",
-  "failed": "En fazla 12 megapiksel ve her kenarı en fazla 8192 piksel olan hareketsiz PNG, JPEG veya WebP seçin.",
+  "failed": "En fazla 12 megapiksel ve her kenarı en fazla 8192 piksel olan hareketsiz PNG, JPEG veya WebP seçin. Dosya boyutu 64 MiB'ı aşmamalıdır.",
   "amount": "Keskinleştirme miktarı",
   "original": "Orijinal",
   "sharpened": "Keskinleştirilmiş",

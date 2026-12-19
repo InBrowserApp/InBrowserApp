@@ -6,7 +6,7 @@
   "example": "Probeer een voorbeeld",
   "sampleName": "Apollo 11",
   "loading": "Afbeelding lezen…",
-  "failed": "Kies een stilstaande PNG, JPEG of WebP van maximaal 12 megapixels en 8192 pixels per zijde.",
+  "failed": "Kies een stilstaande PNG, JPEG of WebP van maximaal 12 megapixels en 8192 pixels per zijde. Het bestand mag maximaal 64 MiB groot zijn.",
   "amount": "Verscherping",
   "original": "Origineel",
   "sharpened": "Verscherpt",

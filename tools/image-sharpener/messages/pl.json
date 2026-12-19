@@ -6,7 +6,7 @@
   "example": "Wypróbuj przykład",
   "sampleName": "Apollo 11",
   "loading": "Odczytywanie obrazu…",
-  "failed": "Wybierz nieruchomy PNG, JPEG lub WebP o rozdzielczości do 12 megapikseli i maksymalnie 8192 pikselach na bok.",
+  "failed": "Wybierz nieruchomy PNG, JPEG lub WebP o rozdzielczości do 12 megapikseli i maksymalnie 8192 pikselach na bok. Plik może mieć do 64 MiB.",
   "amount": "Siła wyostrzania",
   "original": "Oryginał",
   "sharpened": "Wyostrzony",

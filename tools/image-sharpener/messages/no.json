@@ -6,7 +6,7 @@
   "example": "Prøv et eksempel",
   "sampleName": "Apollo 11",
   "loading": "Leser bilde…",
-  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 12 megapiksler og 8192 piksler per side.",
+  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 12 megapiksler og 8192 piksler per side. Filen kan være opptil 64 MiB.",
   "amount": "Oppskarping",
   "original": "Original",
   "sharpened": "Oppskarpet",

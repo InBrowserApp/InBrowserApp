@@ -6,7 +6,7 @@
   "example": "Beispiel ausprobieren",
   "sampleName": "Apollo 11",
   "loading": "Bild wird gelesen…",
-  "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild mit höchstens 12 Megapixeln und 8192 Pixeln pro Seite.",
+  "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild mit höchstens 12 Megapixeln und 8192 Pixeln pro Seite. Die Datei darf bis zu 64 MiB groß sein.",
   "amount": "Schärfestärke",
   "original": "Original",
   "sharpened": "Geschärft",

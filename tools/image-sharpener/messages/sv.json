@@ -6,7 +6,7 @@
   "example": "Prova ett exempel",
   "sampleName": "Apollo 11",
   "loading": "Läser bild…",
-  "failed": "Välj en stillbild i PNG, JPEG eller WebP på högst 12 megapixlar och 8192 pixlar per sida.",
+  "failed": "Välj en stillbild i PNG, JPEG eller WebP på högst 12 megapixlar och 8192 pixlar per sida. Filen får vara högst 64 MiB.",
   "amount": "Skärpa",
   "original": "Original",
   "sharpened": "Skärpt",

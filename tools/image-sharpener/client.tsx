@@ -1,9 +1,15 @@
-import { useRef, useState, useEffect, useLayoutEffect } from "react"
+import {
+  useCallback,
+  useRef,
+  useState,
+  useEffect,
+  useLayoutEffect,
+} from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { sharpenRows } from "./core/ush"
+import { sharpenRows } from "./core/sharpen"
 import { canvasBlob } from "@workspace/raster-image/browser-canvas"
 import { openImage } from "./core/image"
 import type english from "./messages/en.json"
@@ -51,7 +57,7 @@ export default function ImageSharpener({
         labels={m}
         icon={ImageIcon}
         accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp"
-        formats="PNG · JPEG · WebP"
+        formats="PNG · JPEG · WebP · ≤ 64 MiB"
         onFile={open}
         example={{ label: m.example, onClick: () => open() }}
       />
@@ -87,15 +93,21 @@ function Editor({
   const [view, setView] = useState<"original" | "sharpened">("sharpened")
   const [actual, setActual] = useState(false)
   const [state, setState] = useState<
-    "processing" | "saving" | "saveError" | null
+    "processing" | "saving" | "renderError" | "saveError" | null
   >("processing")
   const percentage = new Intl.NumberFormat(lang, { style: "percent" }).format(
     amount / 100
   )
+  const drawOriginal = useCallback(
+    (node: HTMLCanvasElement | null) => {
+      node?.getContext("2d")?.putImageData(pixels, 0, 0)
+    },
+    [pixels]
+  )
   useLayoutEffect(() => {
     const ctx = canvas.current!.getContext("2d")
     if (!ctx) {
-      setState("saveError")
+      setState("renderError")
       return
     }
     setState("processing")
@@ -104,6 +116,11 @@ function Editor({
     let timer: number
     function run() {
       try {
+        if (amount === 0) {
+          ctx!.putImageData(pixels, 0, 0)
+          setState(null)
+          return
+        }
         const strip = ctx!.createImageData(width, Math.min(height - top, rows))
         sharpenRows(pixels, strip, top, amount)
         ctx!.putImageData(strip, 0, top)
@@ -111,7 +128,7 @@ function Editor({
         if (top < height) timer = window.setTimeout(run, 0)
         else setState(null)
       } catch {
-        setState("saveError")
+        setState("renderError")
       }
     }
     timer = window.setTimeout(run, 0)
@@ -134,7 +151,7 @@ function Editor({
   }
   const size = actual
     ? "block max-w-none"
-    : "mx-auto block h-auto max-h-[42svh] max-w-full object-contain md:max-h-[32rem]"
+    : "mx-auto block h-auto max-h-[42svh] min-h-px min-w-px max-w-full object-contain md:max-h-[32rem]"
   return (
     <div className="grid min-w-0 items-start gap-4 md:grid-cols-[minmax(0,1fr)_minmax(17rem,32%)]">
       <div className="grid min-w-0 gap-3">
@@ -183,9 +200,7 @@ function Editor({
               className={size}
               role="img"
               aria-label={m.original}
-              ref={(node) => {
-                node?.getContext("2d")?.putImageData(pixels, 0, 0)
-              }}
+              ref={drawOriginal}
             />
           )}
         </div>
@@ -227,7 +242,7 @@ function Editor({
         </Button>
         <Button
           className={button}
-          disabled={!!state}
+          disabled={state !== null && state !== "saveError"}
           onClick={() => void save()}
         >
           <Download />
@@ -238,7 +253,7 @@ function Editor({
             {m.processing}
           </p>
         )}
-        {state === "saveError" && (
+        {(state === "renderError" || state === "saveError") && (
           <p role="alert" className="text-sm text-destructive">
             {m.saveError}
           </p>

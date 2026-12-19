@@ -6,7 +6,7 @@
   "example": "サンプルを試す",
   "sampleName": "アポロ11号",
   "loading": "画像を読み込み中…",
-  "failed": "1200万画素以下、各辺8192ピクセル以下の静止PNG、JPEG、WebPを選んでください。",
+  "failed": "1200万画素以下、各辺8192ピクセル以下の静止PNG、JPEG、WebPを選んでください。ファイルサイズの上限は64 MiBです。",
   "amount": "シャープ量",
   "original": "元画像",
   "sharpened": "シャープ化後",
