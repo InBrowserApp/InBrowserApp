@@ -939,6 +939,7 @@
     "@tool/touchstone-viewer": "workspace:*",
     "@tool/tournament-bracket-scheduler": "workspace:*",
     "@tool/transparent-image-trimmer": "workspace:*",
+    "@tool/triangle-calculator": "workspace:*",
     "@tool/truth-table-generator": "workspace:*",
     "@tool/tuck-end-box-dieline-generator": "workspace:*",
     "@tool/typing-speed-test": "workspace:*",

@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Segitiga",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "Generator Tabel Kebenaran",
     slug: "truth-table-generator",
   },

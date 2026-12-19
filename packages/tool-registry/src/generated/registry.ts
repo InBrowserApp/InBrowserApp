@@ -123774,6 +123774,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "triangle-calculator",
+    category: "math",
+    icon: "triangle",
+    tags: [
+      "solve triangle",
+      "triangle solver",
+      "law of sines",
+      "law of cosines",
+      "SSS",
+      "SAS",
+      "ASA",
+      "AAS",
+      "SSA",
+      "triangle area",
+      "trigonometry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المثلث",
+        description:
+          "احسب الأضلاع والزوايا والمساحة والمحيط من ثلاثة قياسات. حل حالات SSS وSAS وASA وAAS وSSA واعرض الحلين عند وجودهما.",
+      },
+      de: {
+        name: "Dreiecksrechner",
+        description:
+          "Berechne fehlende Seiten, Winkel, Fläche und Umfang aus drei Angaben. Löse SSS, SAS, ASA, AAS und SSA und sieh beide Lösungen, wenn zwei möglich sind.",
+      },
+      en: {
+        name: "Triangle Calculator",
+        description:
+          "Find missing sides, angles, area and perimeter from three measurements. Solve SSS, SAS, ASA, AAS and SSA triangles and see both solutions when two are possible.",
+      },
+      es: {
+        name: "Calculadora de triángulos",
+        description:
+          "Calcula lados, ángulos, área y perímetro a partir de tres medidas. Resuelve triángulos SSS, SAS, ASA, AAS y SSA y consulta las dos soluciones cuando existan.",
+      },
+      fr: {
+        name: "Calculateur de triangle",
+        description:
+          "Trouvez les côtés, angles, aire et périmètre manquants à partir de trois mesures. Résolvez les triangles SSS, SAS, ASA, AAS et SSA et consultez les deux solutions possibles.",
+      },
+      he: {
+        name: "מחשבון משולש",
+        description:
+          "מצאו צלעות, זוויות, שטח והיקף משלוש מידות. פתרו משולשים לפי SSS, SAS, ASA, AAS ו־SSA והציגו שני פתרונות כשאפשר.",
+      },
+      hi: {
+        name: "त्रिभुज कैलकुलेटर",
+        description:
+          "तीन मापों से अज्ञात भुजाएँ, कोण, क्षेत्रफल और परिमाप निकालें। SSS, SAS, ASA, AAS और SSA हल करें और संभव होने पर दोनों हल देखें।",
+      },
+      id: {
+        name: "Kalkulator Segitiga",
+        description:
+          "Cari sisi, sudut, luas, dan keliling dari tiga ukuran. Selesaikan segitiga SSS, SAS, ASA, AAS, dan SSA serta lihat kedua solusi jika ada.",
+      },
+      it: {
+        name: "Calcolatore di triangoli",
+        description:
+          "Trova lati, angoli, area e perimetro mancanti da tre misure. Risolvi triangoli SSS, SAS, ASA, AAS e SSA e visualizza entrambe le soluzioni quando sono possibili.",
+      },
+      ja: {
+        name: "三角形計算機",
+        description:
+          "3つの測定値から辺、角度、面積、周長を求めます。SSS、SAS、ASA、AAS、SSAに対応し、2解がある場合は両方表示します。",
+      },
+      ko: {
+        name: "삼각형 계산기",
+        description:
+          "세 측정값으로 변, 각도, 넓이와 둘레를 구합니다. SSS, SAS, ASA, AAS, SSA를 풀고 해가 둘이면 모두 표시합니다.",
+      },
+      ms: {
+        name: "Kalkulator Segi Tiga",
+        description:
+          "Cari sisi, sudut, luas dan perimeter daripada tiga ukuran. Selesaikan segi tiga SSS, SAS, ASA, AAS dan SSA serta lihat kedua-dua penyelesaian jika ada.",
+      },
+      nl: {
+        name: "Driehoek berekenen",
+        description:
+          "Bereken ontbrekende zijden, hoeken, oppervlakte en omtrek uit drie gegevens. Los SSS, SAS, ASA, AAS en SSA op en bekijk beide mogelijke oplossingen.",
+      },
+      no: {
+        name: "Trekantkalkulator",
+        description:
+          "Finn ukjente sider, vinkler, areal og omkrets fra tre mål. Løs SSS, SAS, ASA, AAS og SSA og se begge løsningene når to er mulige.",
+      },
+      pl: {
+        name: "Kalkulator trójkąta",
+        description:
+          "Oblicz brakujące boki, kąty, pole i obwód z trzech danych. Rozwiązuj przypadki SSS, SAS, ASA, AAS i SSA oraz zobacz oba rozwiązania, gdy są możliwe.",
+      },
+      pt: {
+        name: "Calculadora de triângulo",
+        description:
+          "Encontre lados, ângulos, área e perímetro a partir de três medidas. Resolva triângulos SSS, SAS, ASA, AAS e SSA e veja as duas soluções quando forem possíveis.",
+      },
+      ru: {
+        name: "Калькулятор треугольника",
+        description:
+          "Найдите неизвестные стороны, углы, площадь и периметр по трём величинам. Решайте случаи SSS, SAS, ASA, AAS и SSA и смотрите оба возможных решения.",
+      },
+      sv: {
+        name: "Triangelkalkylator",
+        description:
+          "Beräkna okända sidor, vinklar, area och omkrets från tre mått. Lös SSS, SAS, ASA, AAS och SSA och se båda lösningarna när två är möjliga.",
+      },
+      th: {
+        name: "เครื่องคำนวณรูปสามเหลี่ยม",
+        description:
+          "หาด้าน มุม พื้นที่และเส้นรอบรูปจากค่าที่ทราบสามค่า รองรับ SSS, SAS, ASA, AAS และ SSA พร้อมแสดงทั้งสองคำตอบเมื่อเป็นไปได้",
+      },
+      tr: {
+        name: "Üçgen Hesaplayıcı",
+        description:
+          "Üç ölçüden eksik kenarları, açıları, alanı ve çevreyi bulun. SSS, SAS, ASA, AAS ve SSA üçgenlerini çözün; iki çözüm mümkünse ikisini de görün.",
+      },
+      vi: {
+        name: "Máy tính tam giác",
+        description:
+          "Tìm cạnh, góc, diện tích và chu vi từ ba số đo. Giải SSS, SAS, ASA, AAS và SSA, hiển thị cả hai nghiệm khi có thể.",
+      },
+      "zh-CN": {
+        name: "三角形计算器",
+        description:
+          "根据三个已知测量值求边长、角度、面积和周长。支持 SSS、SAS、ASA、AAS 和 SSA，存在两个解时均显示。",
+      },
+      "zh-TW": {
+        name: "三角形計算機",
+        description:
+          "根據三個已知測量值求邊長、角度、面積和周長。支援 SSS、SAS、ASA、AAS 和 SSA，存在兩個解時均顯示。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "right-triangle-calculator",
+      "area-calculator",
+      "dynamic-geometry",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "truth-table-generator",
     category: "math",
     secondaryCategories: ["developer"],
@@ -261028,6 +261170,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-cropper",
       "image-background-remover",
       "image-resizer",
+    ],
+  },
+  "triangle-calculator": {
+    slug: "triangle-calculator",
+    category: "math",
+    icon: "triangle",
+    tags: [
+      "solve triangle",
+      "triangle solver",
+      "law of sines",
+      "law of cosines",
+      "SSS",
+      "SAS",
+      "ASA",
+      "AAS",
+      "SSA",
+      "triangle area",
+      "trigonometry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المثلث",
+        description:
+          "احسب الأضلاع والزوايا والمساحة والمحيط من ثلاثة قياسات. حل حالات SSS وSAS وASA وAAS وSSA واعرض الحلين عند وجودهما.",
+      },
+      de: {
+        name: "Dreiecksrechner",
+        description:
+          "Berechne fehlende Seiten, Winkel, Fläche und Umfang aus drei Angaben. Löse SSS, SAS, ASA, AAS und SSA und sieh beide Lösungen, wenn zwei möglich sind.",
+      },
+      en: {
+        name: "Triangle Calculator",
+        description:
+          "Find missing sides, angles, area and perimeter from three measurements. Solve SSS, SAS, ASA, AAS and SSA triangles and see both solutions when two are possible.",
+      },
+      es: {
+        name: "Calculadora de triángulos",
+        description:
+          "Calcula lados, ángulos, área y perímetro a partir de tres medidas. Resuelve triángulos SSS, SAS, ASA, AAS y SSA y consulta las dos soluciones cuando existan.",
+      },
+      fr: {
+        name: "Calculateur de triangle",
+        description:
+          "Trouvez les côtés, angles, aire et périmètre manquants à partir de trois mesures. Résolvez les triangles SSS, SAS, ASA, AAS et SSA et consultez les deux solutions possibles.",
+      },
+      he: {
+        name: "מחשבון משולש",
+        description:
+          "מצאו צלעות, זוויות, שטח והיקף משלוש מידות. פתרו משולשים לפי SSS, SAS, ASA, AAS ו־SSA והציגו שני פתרונות כשאפשר.",
+      },
+      hi: {
+        name: "त्रिभुज कैलकुलेटर",
+        description:
+          "तीन मापों से अज्ञात भुजाएँ, कोण, क्षेत्रफल और परिमाप निकालें। SSS, SAS, ASA, AAS और SSA हल करें और संभव होने पर दोनों हल देखें।",
+      },
+      id: {
+        name: "Kalkulator Segitiga",
+        description:
+          "Cari sisi, sudut, luas, dan keliling dari tiga ukuran. Selesaikan segitiga SSS, SAS, ASA, AAS, dan SSA serta lihat kedua solusi jika ada.",
+      },
+      it: {
+        name: "Calcolatore di triangoli",
+        description:
+          "Trova lati, angoli, area e perimetro mancanti da tre misure. Risolvi triangoli SSS, SAS, ASA, AAS e SSA e visualizza entrambe le soluzioni quando sono possibili.",
+      },
+      ja: {
+        name: "三角形計算機",
+        description:
+          "3つの測定値から辺、角度、面積、周長を求めます。SSS、SAS、ASA、AAS、SSAに対応し、2解がある場合は両方表示します。",
+      },
+      ko: {
+        name: "삼각형 계산기",
+        description:
+          "세 측정값으로 변, 각도, 넓이와 둘레를 구합니다. SSS, SAS, ASA, AAS, SSA를 풀고 해가 둘이면 모두 표시합니다.",
+      },
+      ms: {
+        name: "Kalkulator Segi Tiga",
+        description:
+          "Cari sisi, sudut, luas dan perimeter daripada tiga ukuran. Selesaikan segi tiga SSS, SAS, ASA, AAS dan SSA serta lihat kedua-dua penyelesaian jika ada.",
+      },
+      nl: {
+        name: "Driehoek berekenen",
+        description:
+          "Bereken ontbrekende zijden, hoeken, oppervlakte en omtrek uit drie gegevens. Los SSS, SAS, ASA, AAS en SSA op en bekijk beide mogelijke oplossingen.",
+      },
+      no: {
+        name: "Trekantkalkulator",
+        description:
+          "Finn ukjente sider, vinkler, areal og omkrets fra tre mål. Løs SSS, SAS, ASA, AAS og SSA og se begge løsningene når to er mulige.",
+      },
+      pl: {
+        name: "Kalkulator trójkąta",
+        description:
+          "Oblicz brakujące boki, kąty, pole i obwód z trzech danych. Rozwiązuj przypadki SSS, SAS, ASA, AAS i SSA oraz zobacz oba rozwiązania, gdy są możliwe.",
+      },
+      pt: {
+        name: "Calculadora de triângulo",
+        description:
+          "Encontre lados, ângulos, área e perímetro a partir de três medidas. Resolva triângulos SSS, SAS, ASA, AAS e SSA e veja as duas soluções quando forem possíveis.",
+      },
+      ru: {
+        name: "Калькулятор треугольника",
+        description:
+          "Найдите неизвестные стороны, углы, площадь и периметр по трём величинам. Решайте случаи SSS, SAS, ASA, AAS и SSA и смотрите оба возможных решения.",
+      },
+      sv: {
+        name: "Triangelkalkylator",
+        description:
+          "Beräkna okända sidor, vinklar, area och omkrets från tre mått. Lös SSS, SAS, ASA, AAS och SSA och se båda lösningarna när två är möjliga.",
+      },
+      th: {
+        name: "เครื่องคำนวณรูปสามเหลี่ยม",
+        description:
+          "หาด้าน มุม พื้นที่และเส้นรอบรูปจากค่าที่ทราบสามค่า รองรับ SSS, SAS, ASA, AAS และ SSA พร้อมแสดงทั้งสองคำตอบเมื่อเป็นไปได้",
+      },
+      tr: {
+        name: "Üçgen Hesaplayıcı",
+        description:
+          "Üç ölçüden eksik kenarları, açıları, alanı ve çevreyi bulun. SSS, SAS, ASA, AAS ve SSA üçgenlerini çözün; iki çözüm mümkünse ikisini de görün.",
+      },
+      vi: {
+        name: "Máy tính tam giác",
+        description:
+          "Tìm cạnh, góc, diện tích và chu vi từ ba số đo. Giải SSS, SAS, ASA, AAS và SSA, hiển thị cả hai nghiệm khi có thể.",
+      },
+      "zh-CN": {
+        name: "三角形计算器",
+        description:
+          "根据三个已知测量值求边长、角度、面积和周长。支持 SSS、SAS、ASA、AAS 和 SSA，存在两个解时均显示。",
+      },
+      "zh-TW": {
+        name: "三角形計算機",
+        description:
+          "根據三個已知測量值求邊長、角度、面積和周長。支援 SSS、SAS、ASA、AAS 和 SSA，存在兩個解時均顯示。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "right-triangle-calculator",
+      "area-calculator",
+      "dynamic-geometry",
+      "unit-converter",
     ],
   },
   "truth-table-generator": {

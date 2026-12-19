@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณรูปสามเหลี่ยม",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องมือสร้างตารางค่าความจริง",
     slug: "truth-table-generator",
   },

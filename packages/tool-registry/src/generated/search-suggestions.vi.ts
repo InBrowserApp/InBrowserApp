@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính tam giác",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tạo bảng chân trị",
     slug: "truth-table-generator",
   },

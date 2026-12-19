@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Triangle Calculator",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "Truth Table Generator",
     slug: "truth-table-generator",
   },

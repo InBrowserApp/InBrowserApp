@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Segi Tiga",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "Penjana Jadual Kebenaran",
     slug: "truth-table-generator",
   },

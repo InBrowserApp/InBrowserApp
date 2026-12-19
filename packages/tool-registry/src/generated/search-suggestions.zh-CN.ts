@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "三角形计算器",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "真值表生成器",
     slug: "truth-table-generator",
   },
