@@ -1039,6 +1039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Penghapus Duplikat CSV",
+    slug: "csv-duplicate-remover",
+  },
+  {
+    category: "spreadsheet",
     name: "Editor CSV",
     slug: "csv-editor",
   },

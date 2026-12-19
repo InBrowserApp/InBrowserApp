@@ -1039,6 +1039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Ta bort dubbletter ur CSV",
+    slug: "csv-duplicate-remover",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV-redigerare",
     slug: "csv-editor",
   },

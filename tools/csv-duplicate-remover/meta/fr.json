@@ -1,0 +1,4 @@
+{
+  "name": "Supprimer les doublons CSV",
+  "description": "Supprimez les lignes CSV en double selon toutes les colonnes ou certaines clés. Conservez la première ou la dernière correspondance et téléchargez localement les données nettoyées ou les lignes supprimées."
+}

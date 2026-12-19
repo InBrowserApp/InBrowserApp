@@ -1,0 +1,4 @@
+{
+  "name": "Pembuang Pendua CSV",
+  "description": "Buang baris CSV pendua berdasarkan semua lajur atau kunci pilihan. Kekalkan padanan pertama atau terakhir dan muat turun data bersih atau baris yang dibuang secara setempat."
+}

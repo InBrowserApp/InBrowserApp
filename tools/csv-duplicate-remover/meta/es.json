@@ -1,0 +1,4 @@
+{
+  "name": "Eliminar duplicados de CSV",
+  "description": "Elimina filas CSV duplicadas por todas las columnas o por claves seleccionadas. Conserva la primera o última coincidencia y descarga localmente los datos limpios o las filas eliminadas."
+}

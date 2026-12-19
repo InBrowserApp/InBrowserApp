@@ -1,0 +1,4 @@
+{
+  "name": "Dubbele CSV-rijen verwijderen",
+  "description": "Verwijder dubbele CSV-rijen op basis van alle of geselecteerde kolommen. Behoud de eerste of laatste overeenkomst en download lokaal de opgeschoonde of verwijderde rijen."
+}

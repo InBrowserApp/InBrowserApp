@@ -1,0 +1,4 @@
+{
+  "name": "Fjern duplikater fra CSV",
+  "description": "Fjern dupliserte CSV-rader etter alle eller valgte kolonner. Behold første eller siste treff og last ned rensede data eller fjernede rader lokalt."
+}
