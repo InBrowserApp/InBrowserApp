@@ -830,6 +830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ab-test-significance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "de",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "en",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "es",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "he",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "id",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "it",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "no",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "th",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ab-test-significance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "abc-notation-previewer",
     language: "ar",
   },

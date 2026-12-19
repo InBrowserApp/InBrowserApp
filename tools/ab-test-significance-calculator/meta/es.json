@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de significación de pruebas A/B",
+  "description": "Compara dos tasas de conversión usando el número de visitantes y conversiones. Consulta la diferencia en puntos porcentuales, el cambio relativo y el valor p bilateral."
+}

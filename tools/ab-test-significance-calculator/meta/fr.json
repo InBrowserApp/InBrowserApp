@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de significativité des tests A/B",
+  "description": "Comparez deux taux de conversion à partir des nombres de visiteurs et de conversions. Consultez l’écart en points de pourcentage, la variation relative et la valeur p bilatérale."
+}

@@ -48,6 +48,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "7z-to-zip-converter",
   },
   {
+    category: "math",
+    name: "Calculateur de significativité des tests A/B",
+    slug: "ab-test-significance-calculator",
+  },
+  {
     category: "music",
     name: "Aperçu de la notation ABC",
     slug: "abc-notation-previewer",

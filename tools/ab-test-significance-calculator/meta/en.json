@@ -1,0 +1,4 @@
+{
+  "name": "A/B Test Significance Calculator",
+  "description": "Compare two conversion rates using visitor and conversion counts. See the percentage point difference, relative lift and two-sided p-value."
+}

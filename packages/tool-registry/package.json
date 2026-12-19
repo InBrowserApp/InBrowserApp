@@ -16,6 +16,7 @@
     "@tool/3mf-to-stl-converter": "workspace:*",
     "@tool/3mf-viewer": "workspace:*",
     "@tool/7z-to-zip-converter": "workspace:*",
+    "@tool/ab-test-significance-calculator": "workspace:*",
     "@tool/abc-notation-previewer": "workspace:*",
     "@tool/abc-notation-to-image-converter": "workspace:*",
     "@tool/abc-notation-to-midi-converter": "workspace:*",

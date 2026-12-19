@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di significatività del test A/B",
+  "description": "Confronta due tassi di conversione usando il numero di visitatori e conversioni. Visualizza la differenza in punti percentuali, la variazione relativa e il valore p bilaterale."
+}
