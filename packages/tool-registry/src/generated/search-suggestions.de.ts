@@ -3909,7 +3909,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
-    name: "Lesegeschwindigkeitstest",
+    name: "Lesegeschwindigkeit testen",
     slug: "reading-speed-test",
   },
   {

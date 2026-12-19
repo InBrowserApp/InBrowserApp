@@ -1,4 +1,11 @@
-import { useEffect, useRef, useState, useId, useMemo } from "react"
+import {
+  useLayoutEffect,
+  useEffect,
+  useRef,
+  useState,
+  useId,
+  useMemo,
+} from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Play, RotateCcw, SkipForward } from "@workspace/ui/icons"
 import { counts, speed } from "./core/rsp"
@@ -56,10 +63,16 @@ export default function ReadingSpeedTest({
     )
     return () => clearInterval(timer)
   }, [reading])
-  function enter(next: Phase) {
-    setPhase(next)
+  const focusPanel = useRef(false)
+  useLayoutEffect(() => {
+    if (!focusPanel.current) return
+    focusPanel.current = false
     panel.current?.focus({ preventScroll: true })
     panel.current?.scrollIntoView({ block: "start" })
+  }, [phase, index])
+  function enter(next: Phase) {
+    focusPanel.current = true
+    setPhase(next)
   }
   function reset(other: boolean) {
     if (other) setIndex((index + 1) % m.passages.length)

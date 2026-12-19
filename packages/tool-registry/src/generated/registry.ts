@@ -103736,9 +103736,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "اقرأ نصًا قصيرًا مع توقيت، ثم أجب عن ثلاثة أسئلة للفهم. شاهد الكلمات والأحرف في الدقيقة منفصلة عن نتيجة الأسئلة.",
       },
       de: {
-        name: "Lesegeschwindigkeitstest",
+        name: "Lesegeschwindigkeit testen",
         description:
-          "Lies einen kurzen Text auf Zeit und beantworte drei Verständnisfragen. Sieh Wörter und Zeichen pro Minute getrennt von deinem Frageergebnis.",
+          "Lies einen kurzen Text auf Zeit und beantworte drei Verständnisfragen. Du siehst deine Wörter und Zeichen pro Minute sowie ein separates Quiz-Ergebnis.",
       },
       en: {
         name: "Reading Speed Test",
@@ -241544,9 +241544,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "اقرأ نصًا قصيرًا مع توقيت، ثم أجب عن ثلاثة أسئلة للفهم. شاهد الكلمات والأحرف في الدقيقة منفصلة عن نتيجة الأسئلة.",
       },
       de: {
-        name: "Lesegeschwindigkeitstest",
+        name: "Lesegeschwindigkeit testen",
         description:
-          "Lies einen kurzen Text auf Zeit und beantworte drei Verständnisfragen. Sieh Wörter und Zeichen pro Minute getrennt von deinem Frageergebnis.",
+          "Lies einen kurzen Text auf Zeit und beantworte drei Verständnisfragen. Du siehst deine Wörter und Zeichen pro Minute sowie ein separates Quiz-Ergebnis.",
       },
       en: {
         name: "Reading Speed Test",

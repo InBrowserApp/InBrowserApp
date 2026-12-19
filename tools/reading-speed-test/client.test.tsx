@@ -19,7 +19,7 @@ test("hides the passage until start and freezes speed before checking answers", 
   click(m.start)
   expect(button(m.finish)).toHaveProperty("disabled", true)
   expect(screen.getByText(first.paragraphs[0]!)).toBeTruthy()
-  act(() => vi.advanceTimersByTime(60000))
+  act(() => vi.advanceTimersByTime(60125))
   click(m.finish)
   expect(screen.queryByText(first.paragraphs[0]!)).toBeNull()
   expect(button(m.check)).toHaveProperty("disabled", true)
@@ -33,7 +33,7 @@ test("hides the passage until start and freezes speed before checking answers", 
   )
   click(m.check)
   expect(screen.getByText("2 / 3")).toBeTruthy()
-  expect(screen.getByText("60.0 s")).toBeTruthy()
+  expect(screen.getByText("60.1 s")).toBeTruthy()
   expect(
     screen.getByText(String(counts(first.paragraphs, "en").words))
   ).toBeTruthy()

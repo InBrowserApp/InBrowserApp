@@ -31,7 +31,7 @@
       ],
       "questions": [
         {
-          "prompt": "Was verspätete den Bus eines Nachmittags?",
+          "prompt": "Warum verspätete sich der Bus eines Nachmittags?",
           "options": [
             "Ein voller Markt",
             "Ein kaputtes Tor",

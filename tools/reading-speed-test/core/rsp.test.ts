@@ -8,12 +8,13 @@ test("counts word-like segments, punctuation and combined characters separately"
   expect(counts(["书。"], "zh-CN")).toEqual({ words: 1, characters: 2 })
   expect(speed(180, 45000)).toBe(240)
 })
-test("each passage has a distinct title, four paragraphs and three answerable questions", () => {
-  const all = import.meta.glob<typeof import("../messages/en.json")>(
-    "../messages/*.json",
-    { eager: true, import: "default" }
-  )
-  for (const m of Object.values(all)) {
+test("each passage has a distinct title, four paragraphs and three answerable questions", async () => {
+  const all = import.meta.glob<{
+    default: typeof import("../messages/en.json")
+  }>("../messages/*.json")
+  expect(Object.keys(all).length).toBeGreaterThan(0)
+  for (const load of Object.values(all)) {
+    const { default: m } = await load()
     expect(new Set(m.passages.map((p) => p.title)).size).toBe(2)
     for (const p of m.passages) {
       expect(p.paragraphs).toHaveLength(4)
