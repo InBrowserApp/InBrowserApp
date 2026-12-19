@@ -1,0 +1,10 @@
+diff --git a/dist/esm/lib/rng/seed.mjs b/dist/esm/lib/rng/seed.mjs
+index 572554422b137724a160ae442a6b0e0a91553c1b..7627123947562f861717bff18ccfb3f146c3de54 100644
+--- a/dist/esm/lib/rng/seed.mjs
++++ b/dist/esm/lib/rng/seed.mjs
+@@ -1,4 +1,3 @@
+-import { randomBytes } from 'crypto';
+ export default function seed() {
+-    return randomBytes(4).readUInt32BE(0);
++    return globalThis.crypto.getRandomValues(new Uint32Array(1))[0];
+ }

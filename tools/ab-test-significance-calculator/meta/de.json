@@ -1,0 +1,4 @@
+{
+  "name": "A/B-Test-Signifikanzrechner",
+  "description": "Vergleiche zwei Conversion-Raten anhand von Besucher- und Conversion-Zahlen. Sieh die Differenz in Prozentpunkten, die relative Veränderung und den zweiseitigen p-Wert."
+}

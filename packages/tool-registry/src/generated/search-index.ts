@@ -1176,6 +1176,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ab-test-significance-calculator",
+    category: "math",
+    icon: "split",
+    tags: [
+      "A/B testing",
+      "split test",
+      "statistical significance",
+      "conversion rate",
+      "relative lift",
+      "p-value",
+      "two-proportion z-test",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدلالة الإحصائية لاختبار A/B",
+        description:
+          "قارن معدلي تحويل باستخدام أعداد الزوار والتحويلات، واعرض الفرق بالنقاط المئوية والتغير النسبي وقيمة p ثنائية الطرف.",
+      },
+      de: {
+        name: "A/B-Test-Signifikanzrechner",
+        description:
+          "Vergleiche zwei Conversion-Raten anhand von Besucher- und Conversion-Zahlen. Sieh die Differenz in Prozentpunkten, die relative Veränderung und den zweiseitigen p-Wert.",
+      },
+      en: {
+        name: "A/B Test Significance Calculator",
+        description:
+          "Compare two conversion rates using visitor and conversion counts. See the percentage point difference, relative lift and two-sided p-value.",
+      },
+      es: {
+        name: "Calculadora de significación de pruebas A/B",
+        description:
+          "Compara dos tasas de conversión usando el número de visitantes y conversiones. Consulta la diferencia en puntos porcentuales, el cambio relativo y el valor p bilateral.",
+      },
+      fr: {
+        name: "Calculateur de significativité des tests A/B",
+        description:
+          "Comparez deux taux de conversion à partir des nombres de visiteurs et de conversions. Consultez l’écart en points de pourcentage, la variation relative et la valeur p bilatérale.",
+      },
+      he: {
+        name: "מחשבון מובהקות למבחן A/B",
+        description:
+          "השוו שיעורי המרה לפי מספר המבקרים וההמרות. הציגו הבדל בנקודות אחוז, שינוי יחסי וערך p דו־צדדי.",
+      },
+      hi: {
+        name: "A/B टेस्ट सांख्यिकीय महत्व कैलकुलेटर",
+        description:
+          "विज़िटर और कन्वर्ज़न की संख्या से दो कन्वर्ज़न दरों की तुलना करें। प्रतिशत अंक का अंतर, सापेक्ष बदलाव और दो-तरफ़ा p-वैल्यू देखें।",
+      },
+      id: {
+        name: "Kalkulator Signifikansi Uji A/B",
+        description:
+          "Bandingkan dua tingkat konversi dari jumlah pengunjung dan konversi. Lihat selisih poin persentase, perubahan relatif, dan nilai p dua sisi.",
+      },
+      it: {
+        name: "Calcolatore di significatività del test A/B",
+        description:
+          "Confronta due tassi di conversione usando il numero di visitatori e conversioni. Visualizza la differenza in punti percentuali, la variazione relativa e il valore p bilaterale.",
+      },
+      ja: {
+        name: "A/Bテスト有意差計算",
+        description:
+          "訪問者数とコンバージョン数から2つの率を比較。パーセントポイント差、相対変化、両側p値を表示します。",
+      },
+      ko: {
+        name: "A/B 테스트 유의성 계산기",
+        description:
+          "방문자와 전환 수로 두 전환율을 비교하고 퍼센트포인트 차이, 상대 변화와 양측 p값을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Signifikan Ujian A/B",
+        description:
+          "Bandingkan dua kadar penukaran menggunakan bilangan pelawat dan penukaran. Lihat perbezaan mata peratusan, perubahan relatif dan nilai p dua hala.",
+      },
+      nl: {
+        name: "Significantie van een A/B-test",
+        description:
+          "Vergelijk twee conversiepercentages op basis van aantallen bezoekers en conversies. Bekijk het verschil in procentpunten, de relatieve verandering en de tweezijdige p-waarde.",
+      },
+      no: {
+        name: "Signifikanskalkulator for A/B-test",
+        description:
+          "Sammenlign to konverteringsrater med antall besøkende og konverteringer. Se forskjellen i prosentpoeng, relativ endring og tosidig p-verdi.",
+      },
+      pl: {
+        name: "Kalkulator istotności testu A/B",
+        description:
+          "Porównaj dwa współczynniki konwersji na podstawie liczby odwiedzających i konwersji. Zobacz różnicę w punktach procentowych, zmianę względną i dwustronną wartość p.",
+      },
+      pt: {
+        name: "Calculadora de significância de teste A/B",
+        description:
+          "Compare duas taxas de conversão usando a quantidade de visitantes e conversões. Veja a diferença em pontos percentuais, a variação relativa e o valor p bilateral.",
+      },
+      ru: {
+        name: "Калькулятор значимости A/B-теста",
+        description:
+          "Сравните две конверсии по числу посетителей и конверсий. Узнайте разницу в процентных пунктах, относительное изменение и двустороннее p-значение.",
+      },
+      sv: {
+        name: "Signifikanskalkylator för A/B-test",
+        description:
+          "Jämför två konverteringsgrader med antal besökare och konverteringar. Se skillnad i procentenheter, relativ förändring och tvåsidigt p-värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณนัยสำคัญการทดสอบ A/B",
+        description:
+          "เปรียบเทียบอัตรา Conversion สองกลุ่มจากจำนวนผู้เข้าชมและผู้ที่ทำ Conversion ดูผลต่างจุดเปอร์เซ็นต์ การเปลี่ยนแปลงสัมพัทธ์ และค่า p แบบสองด้าน",
+      },
+      tr: {
+        name: "A/B Testi Anlamlılık Hesaplayıcı",
+        description:
+          "Ziyaretçi ve dönüşüm sayılarını kullanarak iki dönüşüm oranını karşılaştırın. Yüzde puan farkını, göreli değişimi ve çift yönlü p değerini görün.",
+      },
+      vi: {
+        name: "Máy tính ý nghĩa thống kê A/B",
+        description:
+          "So sánh hai tỷ lệ chuyển đổi từ số khách và số người chuyển đổi, xem chênh lệch điểm phần trăm, thay đổi tương đối và giá trị p hai phía.",
+      },
+      "zh-CN": {
+        name: "A/B 测试显著性计算器",
+        description:
+          "使用访客数和转化人数比较两个转化率，查看百分点差异、相对变化和双侧 p 值。",
+      },
+      "zh-TW": {
+        name: "A/B 測試顯著性計算機",
+        description:
+          "使用訪客數和轉換人數比較兩個轉換率，查看百分點差異、相對變化和雙尾 p 值。",
+      },
+    },
+  },
+  {
     slug: "abc-notation-previewer",
     category: "music",
     icon: "list-music",

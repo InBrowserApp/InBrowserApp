@@ -545,6 +545,7 @@ patchedDependencies:
   "@niivue/niivue@0.69.0": patches/@niivue__niivue@0.69.0.patch
   "@kreijstal/webmscore-wasm@4.6.5-build.1": patches/@kreijstal__webmscore-wasm@4.6.5-build.1.patch
   jassub@2.5.38: patches/jassub@2.5.38.patch
+  lib-r-math.js@3.0.3: patches/lib-r-math.js@3.0.3.patch
 
 minimumReleaseAgeExclude:
   - lint-staged@17.6.1
