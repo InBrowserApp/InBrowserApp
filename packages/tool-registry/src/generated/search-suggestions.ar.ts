@@ -3614,7 +3614,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
-    name: "باحث أوتار البيانو",
+    name: "البحث عن كوردات البيانو",
     slug: "piano-chord-finder",
   },
   {

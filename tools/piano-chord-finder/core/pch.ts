@@ -52,8 +52,8 @@ export function chord(root: string, quality: Quality, inversion: number) {
   const tonic =
     natural(letter) + (root[1] === "♯" ? 1 : root[1] === "♭" ? -1 : 0)
   const offsets = steps[quality]
+  const second = quality === "sus2" ? 1 : quality === "sus4" ? 3 : 2
   const notes = offsets.map((step, i) => {
-    const second = quality === "sus2" ? 1 : quality === "sus4" ? 3 : 2
     const index = letter + (i === 1 ? second : 2 * i)
     const pitch = tonic + step
     const delta = pitch - natural(index)

@@ -96,8 +96,7 @@ function Playback({ notes, m }: { notes: { midi: number }[]; m: Messages }) {
     setState("idle")
   }
   async function play(mode: Mode) {
-    stop()
-    if (state === mode) return
+    close(audio)
     let run: AudioContext | undefined
     let timer: number | undefined
     try {
@@ -128,20 +127,23 @@ function Playback({ notes, m }: { notes: { midi: number }[]; m: Messages }) {
         <Button
           key={mode}
           variant={mode === "chord" ? "default" : "outline"}
-          className="h-auto min-h-11 max-w-full whitespace-normal"
-          onClick={() => void play(mode)}
+          className="grid h-auto min-h-11 max-w-full whitespace-normal"
+          onClick={() => (state === mode ? stop() : void play(mode))}
         >
-          {state === mode ? (
-            <>
-              <Square />
-              {m.stop}
-            </>
-          ) : (
-            <>
-              <Play />
-              {m[mode]}
-            </>
-          )}
+          <span
+            className="col-start-1 row-start-1 flex items-center justify-center gap-2"
+            style={{ visibility: state === mode ? "hidden" : "visible" }}
+          >
+            <Play />
+            {m[mode]}
+          </span>
+          <span
+            className="col-start-1 row-start-1 flex items-center justify-center gap-2"
+            style={{ visibility: state === mode ? "visible" : "hidden" }}
+          >
+            <Square />
+            {m.stop}
+          </span>
         </Button>
       ))}
       {state === "error" && (
