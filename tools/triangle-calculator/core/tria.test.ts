@@ -50,3 +50,9 @@ test("retains small positive areas near the input limits", () => {
   }).results![0]!
   expect(t.area.toNumber() / (Math.PI / 36e15)).toBeCloseTo(1, 10)
 })
+test("matches angle C to its opposite side for both solutions", () => {
+  const triangles = solve({ b: "10", c: "7", C: "30" }).results!
+  expect(triangles).toHaveLength(2)
+  expect(triangles[0]!.a.toNumber()).toBeCloseTo(13.5592335, 6)
+  expect(triangles[1]!.a.toNumber()).toBeCloseTo(3.76127455, 6)
+})

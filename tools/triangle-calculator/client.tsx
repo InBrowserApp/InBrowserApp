@@ -25,14 +25,15 @@ function Diagram({ t, label }: { t: Triangle; label: string }) {
     t[sides[j]!].cmp(t[sides[i]!])
   ) as [number, number, number]
   const width = t[sides[base]!]
+  const widthSquared = width.pow(2)
   const x =
     t[sides[right]!]
       .pow(2)
-      .plus(width.pow(2))
+      .plus(widthSquared)
       .minus(t[sides[left]!].pow(2))
-      .div(width.pow(2).mul(2))
+      .div(widthSquared.mul(2))
       .toNumber() * 200
-  const h = t.area.mul(400).div(width.pow(2)).toNumber()
+  const h = t.area.mul(400).div(widthSquared).toNumber()
   const y = 112 + h / 2
   return (
     <svg
@@ -93,7 +94,9 @@ export default function TriangleCalculator({
         (angle && n.eq(180) ? "< " : "") +
         (n.e < -6 || n.e >= 15 ? scientific : normal).format(n.toNumber()) +
         (angle ? "°" : "")
-      return { key: k, label: m[k], value }
+      const given = k === "area" || k === "perimeter" ? "" : input[k].trim()
+      const copied = given ? given + (angle ? "°" : "") : value
+      return { key: k, label: m[k], value, copied }
     })
     return { t, label, lines }
   })
@@ -103,7 +106,7 @@ export default function TriangleCalculator({
       ?.map(({ label, lines }) =>
         [
           ...(two ? [label] : []),
-          ...lines.map((l) => l.label + " — " + l.value),
+          ...lines.map((l) => l.label + " — " + l.copied),
         ].join("\n")
       )
       .join("\n\n") ?? ""
@@ -183,26 +186,29 @@ export default function TriangleCalculator({
           </p>
         )}
       </fieldset>
-      <section
-        hidden={!solutions}
-        className="hidden:hidden grid min-w-0 gap-3 rounded-xl border bg-card p-4"
-      >
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-medium">{m.results}</h2>
-          <ToolCopyButton
-            key={copy}
-            value={copy}
-            copyLabel={m.copy}
-            copiedLabel={m.copied}
-            failedLabel={m.failed}
-            disabled={!ready}
-            className="h-auto min-h-10 max-w-full whitespace-normal"
-          />
-        </div>
-        <p role="status" className="text-sm empty:hidden">
-          {two ? m.two : ""}
-        </p>
-        {solutions && (
+      <p role="status" className="sr-only">
+        {two
+          ? m.two
+          : solutions?.[0]?.lines
+              .filter((l) => l.key === "area" || l.key === "perimeter")
+              .map((l) => l.label + " " + l.value)
+              .join(", ")}
+      </p>
+      {solutions && (
+        <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="font-medium">{m.results}</h2>
+            <ToolCopyButton
+              key={copy}
+              value={copy}
+              copyLabel={m.copy}
+              copiedLabel={m.copied}
+              failedLabel={m.failed}
+              disabled={!ready}
+              className="h-auto min-h-10 max-w-full whitespace-normal"
+            />
+          </div>
+          {two && <p className="text-sm">{m.two}</p>}
           <div
             className={
               two ? "grid min-w-0 gap-4 sm:grid-cols-2" : "grid min-w-0"
@@ -230,9 +236,9 @@ export default function TriangleCalculator({
               </div>
             ))}
           </div>
-        )}
-        <p className="text-sm text-muted-foreground">{m.rounding}</p>
-      </section>
+          <p className="text-sm text-muted-foreground">{m.rounding}</p>
+        </section>
+      )}
     </div>
   )
 }

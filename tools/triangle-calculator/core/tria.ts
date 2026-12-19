@@ -97,13 +97,12 @@ export function calculate(input: Input, lang: string): Answer {
   const angle = known[angles[i]!]!
   const radians = angle.mul(degree)
   const missing = sides.find((k) => !known[k])!
-  const other = lengths.find((k) => k !== sides[i])!
-  const b = known[other]!
-  const a = known[lengths.find((k) => k !== other)!]!
   function complete(length: Decimal) {
     return triangle({ ...known, [missing]: length } as Record<Side, Decimal>)
   }
   if (missing === sides[i]) {
+    const a = known[lengths[0]!]!
+    const b = known[lengths[1]!]!
     // Half-angle form of the cosine rule avoids cancellation for tiny included angles.
     const squared = a
       .minus(b)
@@ -112,6 +111,8 @@ export function calculate(input: Input, lang: string): Answer {
     return { results: [complete(squared.sqrt())] }
   }
   // SSA: intersect the ray with a circle of radius a. At 30° the height is exactly b/2.
+  const a = known[sides[i]!]!
+  const b = known[lengths.find((k) => k !== sides[i])!]!
   if (angle.gte(90) && a.lte(b)) return { error: "impossible" }
   const height = angle.eq(30) ? b.div(2) : b.mul(radians.sin())
   if (a.lt(height)) return { error: "impossible" }
