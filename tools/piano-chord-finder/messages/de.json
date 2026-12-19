@@ -1,0 +1,27 @@
+{
+  "root": "Grundton",
+  "quality": "Akkordtyp",
+  "inversion": "Umkehrung",
+  "major": "Dur",
+  "minor": "Moll",
+  "dim": "Vermindert",
+  "aug": "Übermäßig",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominantseptakkord",
+  "maj7": "Dur-Septakkord",
+  "m7": "Moll-Septakkord",
+  "dim7": "Verminderter Septakkord",
+  "positions": [
+    "Grundstellung",
+    "Erste Umkehrung",
+    "Zweite Umkehrung",
+    "Dritte Umkehrung"
+  ],
+  "notes": "Töne von tief nach hoch",
+  "keyboard": "Markierte Klaviertasten von C4 bis B5",
+  "chord": "Akkord abspielen",
+  "arpeggio": "Töne nacheinander abspielen",
+  "stop": "Stopp",
+  "error": "Audio konnte nicht gestartet werden. Prüfe die Toneinstellungen des Browsers und versuche es erneut."
+}

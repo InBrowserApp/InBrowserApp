@@ -1,0 +1,27 @@
+{
+  "root": "Pryma",
+  "quality": "Typ akordu",
+  "inversion": "Przewrót",
+  "major": "Durowy",
+  "minor": "Molowy",
+  "dim": "Zmniejszony",
+  "aug": "Zwiększony",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominantowy septymowy",
+  "maj7": "Durowy septymowy",
+  "m7": "Molowy septymowy",
+  "dim7": "Zmniejszony septymowy",
+  "positions": [
+    "Postać zasadnicza",
+    "Pierwszy przewrót",
+    "Drugi przewrót",
+    "Trzeci przewrót"
+  ],
+  "notes": "Dźwięki od najniższego",
+  "keyboard": "Zaznaczone klawisze od C4 do B5",
+  "chord": "Odtwórz akord",
+  "arpeggio": "Odtwórz dźwięki po kolei",
+  "stop": "Zatrzymaj",
+  "error": "Nie udało się uruchomić dźwięku. Sprawdź ustawienia dźwięku przeglądarki i spróbuj ponownie."
+}

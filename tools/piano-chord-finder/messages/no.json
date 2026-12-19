@@ -1,0 +1,27 @@
+{
+  "root": "Grunntone",
+  "quality": "Akkordtype",
+  "inversion": "Omvending",
+  "major": "Dur",
+  "minor": "Moll",
+  "dim": "Forminsket",
+  "aug": "Overstigende",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominantseptimakkord",
+  "maj7": "Durseptimakkord",
+  "m7": "Mollseptimakkord",
+  "dim7": "Forminsket septimakkord",
+  "positions": [
+    "Grunnstilling",
+    "Første omvending",
+    "Andre omvending",
+    "Tredje omvending"
+  ],
+  "notes": "Toner fra lav til høy",
+  "keyboard": "Markerte pianotangenter fra C4 til B5",
+  "chord": "Spill akkord",
+  "arpeggio": "Spill toner i rekkefølge",
+  "stop": "Stopp",
+  "error": "Lyden kunne ikke starte. Sjekk nettleserens lydinnstillinger og prøv igjen."
+}

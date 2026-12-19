@@ -1,0 +1,27 @@
+{
+  "root": "Not asas",
+  "quality": "Jenis kord",
+  "inversion": "Penyongsangan",
+  "major": "Major",
+  "minor": "Minor",
+  "dim": "Diminished",
+  "aug": "Augmented",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominan ketujuh",
+  "maj7": "Major ketujuh",
+  "m7": "Minor ketujuh",
+  "dim7": "Diminished ketujuh",
+  "notes": "Not dari rendah ke tinggi",
+  "keyboard": "Kekunci piano diserlahkan dari C4 hingga B5",
+  "chord": "Mainkan kord",
+  "arpeggio": "Mainkan not mengikut urutan",
+  "stop": "Henti",
+  "error": "Audio tidak dapat dimulakan. Semak tetapan bunyi pelayar dan cuba lagi.",
+  "positions": [
+    "Kedudukan asas",
+    "Penyongsangan pertama",
+    "Penyongsangan kedua",
+    "Penyongsangan ketiga"
+  ]
+}

@@ -890,6 +890,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
+  "piano-chord-finder": () => import("@tool/piano-chord-finder/page"),
   "pie-chart-maker": () => import("@tool/pie-chart-maker/page"),
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "place-card-maker": () => import("@tool/place-card-maker/page"),

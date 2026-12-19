@@ -1,0 +1,27 @@
+{
+  "root": "Kök nota",
+  "quality": "Akor türü",
+  "inversion": "Çevrim",
+  "major": "Majör",
+  "minor": "Minör",
+  "dim": "Eksilmiş",
+  "aug": "Artmış",
+  "sus2": "Askıya alınmış ikili",
+  "sus4": "Askıya alınmış dörtlü",
+  "7": "Dominant yedili",
+  "maj7": "Majör yedili",
+  "m7": "Minör yedili",
+  "dim7": "Eksilmiş yedili",
+  "positions": [
+    "Kök konumu",
+    "Birinci çevrim",
+    "İkinci çevrim",
+    "Üçüncü çevrim"
+  ],
+  "notes": "Kalından inceye notalar",
+  "keyboard": "C4 ile B5 arasında vurgulanan piyano tuşları",
+  "chord": "Akoru çal",
+  "arpeggio": "Notaları sırayla çal",
+  "stop": "Durdur",
+  "error": "Ses başlatılamadı. Tarayıcınızın ses ayarlarını kontrol edip tekrar deneyin."
+}

@@ -1,0 +1,27 @@
+{
+  "root": "Grondtoon",
+  "quality": "Akkoordtype",
+  "inversion": "Omkering",
+  "major": "Majeur",
+  "minor": "Mineur",
+  "dim": "Verminderd",
+  "aug": "Overmatig",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominantseptiem",
+  "maj7": "Majeurseptiem",
+  "m7": "Mineurseptiem",
+  "dim7": "Verminderd septiem",
+  "positions": [
+    "Grondligging",
+    "Eerste omkering",
+    "Tweede omkering",
+    "Derde omkering"
+  ],
+  "notes": "Noten van laag naar hoog",
+  "keyboard": "Gemarkeerde pianotoetsen van C4 tot B5",
+  "chord": "Akkoord afspelen",
+  "arpeggio": "Noten op volgorde afspelen",
+  "stop": "Stoppen",
+  "error": "Audio kon niet starten. Controleer de geluidsinstellingen van je browser en probeer opnieuw."
+}

@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "music",
+    name: "Piyano Akor Bulucu",
+    slug: "piano-chord-finder",
+  },
+  {
     category: "diagram",
     name: "Pasta Grafiği Oluşturucu",
     slug: "pie-chart-maker",

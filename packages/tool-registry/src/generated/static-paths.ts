@@ -66426,6 +66426,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "piano-chord-finder",
+    language: "ar",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "de",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "en",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "es",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "fr",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "he",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "hi",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "id",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "it",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "ja",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "ko",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "ms",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "nl",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "no",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "pl",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "pt",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "ru",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "sv",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "th",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "tr",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "vi",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "zh-CN",
+  },
+  {
+    slug: "piano-chord-finder",
+    language: "zh-TW",
+  },
+  {
     slug: "pie-chart-maker",
     language: "ar",
   },

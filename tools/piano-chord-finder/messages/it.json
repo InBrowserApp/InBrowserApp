@@ -1,0 +1,27 @@
+{
+  "root": "Nota fondamentale",
+  "quality": "Tipo di accordo",
+  "inversion": "Rivolto",
+  "major": "Maggiore",
+  "minor": "Minore",
+  "dim": "Diminuito",
+  "aug": "Aumentato",
+  "sus2": "Seconda sospesa",
+  "sus4": "Quarta sospesa",
+  "7": "Settima di dominante",
+  "maj7": "Settima maggiore",
+  "m7": "Settima minore",
+  "dim7": "Settima diminuita",
+  "positions": [
+    "Stato fondamentale",
+    "Primo rivolto",
+    "Secondo rivolto",
+    "Terzo rivolto"
+  ],
+  "notes": "Note dal grave all’acuto",
+  "keyboard": "Tasti del pianoforte evidenziati da C4 a B5",
+  "chord": "Suona accordo",
+  "arpeggio": "Suona le note in ordine",
+  "stop": "Ferma",
+  "error": "Impossibile avviare l’audio. Controlla le impostazioni audio del browser e riprova."
+}

@@ -1,0 +1,27 @@
+{
+  "root": "Fondamentale",
+  "quality": "Type d’accord",
+  "inversion": "Renversement",
+  "major": "Majeur",
+  "minor": "Mineur",
+  "dim": "Diminué",
+  "aug": "Augmenté",
+  "sus2": "Seconde suspendue",
+  "sus4": "Quarte suspendue",
+  "7": "Septième de dominante",
+  "maj7": "Septième majeure",
+  "m7": "Septième mineure",
+  "dim7": "Septième diminuée",
+  "positions": [
+    "Position fondamentale",
+    "Premier renversement",
+    "Deuxième renversement",
+    "Troisième renversement"
+  ],
+  "notes": "Notes du grave à l’aigu",
+  "keyboard": "Touches de piano surlignées de C4 à B5",
+  "chord": "Jouer l’accord",
+  "arpeggio": "Jouer les notes dans l’ordre",
+  "stop": "Arrêter",
+  "error": "Impossible de démarrer l’audio. Vérifiez les paramètres sonores du navigateur et réessayez."
+}

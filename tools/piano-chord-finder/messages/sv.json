@@ -1,0 +1,27 @@
+{
+  "root": "Grundton",
+  "quality": "Ackordtyp",
+  "inversion": "Omvändning",
+  "major": "Dur",
+  "minor": "Moll",
+  "dim": "Förminskat",
+  "aug": "Överstigande",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominantseptimackord",
+  "maj7": "Durseptimackord",
+  "m7": "Mollseptimackord",
+  "dim7": "Förminskat septimackord",
+  "positions": [
+    "Grundläge",
+    "Första omvändningen",
+    "Andra omvändningen",
+    "Tredje omvändningen"
+  ],
+  "notes": "Toner från låg till hög",
+  "keyboard": "Markerade pianotangenter från C4 till B5",
+  "chord": "Spela ackord",
+  "arpeggio": "Spela toner i ordning",
+  "stop": "Stoppa",
+  "error": "Ljudet kunde inte startas. Kontrollera webbläsarens ljudinställningar och försök igen."
+}
