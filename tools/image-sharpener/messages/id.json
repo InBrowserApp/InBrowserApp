@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar diam di sini",
+  "privacy": "Gambar tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "sampleName": "Apollo 11",
+  "loading": "Membaca gambar…",
+  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 12 megapiksel, dengan setiap sisi maksimal 8192 piksel.",
+  "amount": "Jumlah penajaman",
+  "original": "Asli",
+  "sharpened": "Dipertajam",
+  "actual": "Ukuran sebenarnya",
+  "fit": "Sesuaikan tampilan",
+  "reset": "Reset",
+  "processing": "Mempertajam…",
+  "download": "Unduh PNG yang dipertajam",
+  "saving": "Menyiapkan PNG…",
+  "saveError": "Gambar tidak dapat dibuat. Coba file yang lebih kecil.",
+  "hint": "Periksa tepi pada ukuran sebenarnya. Kurangi jumlah jika muncul garis terang atau butiran."
+}

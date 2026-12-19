@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görüntü Keskinleştirme",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "Hedef Boyuta Görsel Sıkıştırma",
     slug: "image-size-compressor",
   },

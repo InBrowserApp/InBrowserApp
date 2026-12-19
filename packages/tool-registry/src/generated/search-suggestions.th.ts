@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ปรับภาพให้คมชัด",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "บีบอัดรูปภาพตามขนาดไฟล์",
     slug: "image-size-compressor",
   },

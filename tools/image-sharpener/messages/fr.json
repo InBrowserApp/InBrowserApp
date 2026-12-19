@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image fixe ici",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "sampleName": "Apollo 11",
+  "loading": "Lecture de l’image…",
+  "failed": "Choisissez un PNG, JPEG ou WebP fixe de 12 mégapixels maximum, sans dépasser 8192 pixels par côté.",
+  "amount": "Intensité de netteté",
+  "original": "Original",
+  "sharpened": "Accentué",
+  "actual": "Taille réelle",
+  "fit": "Ajuster à la vue",
+  "reset": "Réinitialiser",
+  "processing": "Accentuation…",
+  "download": "Télécharger le PNG accentué",
+  "saving": "Préparation du PNG…",
+  "saveError": "Impossible de créer l’image. Essayez un fichier plus petit.",
+  "hint": "Examinez les contours à taille réelle. Réduisez l’intensité si des halos clairs ou du grain apparaissent."
+}

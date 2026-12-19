@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "أداة زيادة حدة الصور",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "ضاغط الصور حسب حجم الملف",
     slug: "image-size-compressor",
   },

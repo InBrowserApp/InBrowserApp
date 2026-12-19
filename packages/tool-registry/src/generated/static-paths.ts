@@ -40574,6 +40574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-sharpener",
+    language: "ar",
+  },
+  {
+    slug: "image-sharpener",
+    language: "de",
+  },
+  {
+    slug: "image-sharpener",
+    language: "en",
+  },
+  {
+    slug: "image-sharpener",
+    language: "es",
+  },
+  {
+    slug: "image-sharpener",
+    language: "fr",
+  },
+  {
+    slug: "image-sharpener",
+    language: "he",
+  },
+  {
+    slug: "image-sharpener",
+    language: "hi",
+  },
+  {
+    slug: "image-sharpener",
+    language: "id",
+  },
+  {
+    slug: "image-sharpener",
+    language: "it",
+  },
+  {
+    slug: "image-sharpener",
+    language: "ja",
+  },
+  {
+    slug: "image-sharpener",
+    language: "ko",
+  },
+  {
+    slug: "image-sharpener",
+    language: "ms",
+  },
+  {
+    slug: "image-sharpener",
+    language: "nl",
+  },
+  {
+    slug: "image-sharpener",
+    language: "no",
+  },
+  {
+    slug: "image-sharpener",
+    language: "pl",
+  },
+  {
+    slug: "image-sharpener",
+    language: "pt",
+  },
+  {
+    slug: "image-sharpener",
+    language: "ru",
+  },
+  {
+    slug: "image-sharpener",
+    language: "sv",
+  },
+  {
+    slug: "image-sharpener",
+    language: "th",
+  },
+  {
+    slug: "image-sharpener",
+    language: "tr",
+  },
+  {
+    slug: "image-sharpener",
+    language: "vi",
+  },
+  {
+    slug: "image-sharpener",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-sharpener",
+    language: "zh-TW",
+  },
+  {
     slug: "image-size-compressor",
     language: "ar",
   },

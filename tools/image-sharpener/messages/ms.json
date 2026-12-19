@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau letakkan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "sampleName": "Apollo 11",
+  "loading": "Membaca imej…",
+  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 12 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel.",
+  "amount": "Jumlah penajaman",
+  "original": "Asal",
+  "sharpened": "Ditajamkan",
+  "actual": "Saiz sebenar",
+  "fit": "Muat dalam paparan",
+  "reset": "Tetapkan semula",
+  "processing": "Menajamkan…",
+  "download": "Muat turun PNG yang ditajamkan",
+  "saving": "Menyediakan PNG…",
+  "saveError": "Imej tidak dapat dihasilkan. Cuba fail yang lebih kecil.",
+  "hint": "Semak tepi pada saiz sebenar. Kurangkan jumlah jika garis cerah atau butiran muncul."
+}

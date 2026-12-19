@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "dropHint": "ou solte uma imagem estática aqui",
+  "privacy": "Sua imagem permanece neste navegador.",
+  "example": "Testar um exemplo",
+  "sampleName": "Apollo 11",
+  "loading": "Lendo imagem…",
+  "failed": "Escolha um PNG, JPEG ou WebP estático de até 12 megapixels, sem ultrapassar 8192 pixels em cada lado.",
+  "amount": "Intensidade de nitidez",
+  "original": "Original",
+  "sharpened": "Com nitidez",
+  "actual": "Tamanho real",
+  "fit": "Ajustar à tela",
+  "reset": "Redefinir",
+  "processing": "Aplicando nitidez…",
+  "download": "Baixar PNG com nitidez",
+  "saving": "Preparando PNG…",
+  "saveError": "Não foi possível criar a imagem. Tente um arquivo menor.",
+  "hint": "Confira as bordas em tamanho real. Reduza a intensidade se aparecerem contornos claros ou granulação."
+}

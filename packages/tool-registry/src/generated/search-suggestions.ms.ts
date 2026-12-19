@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Penajam Imej",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "Mampatkan Imej Mengikut Had Saiz Fail",
     slug: "image-size-compressor",
   },

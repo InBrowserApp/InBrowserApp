@@ -58616,6 +58616,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-cropper", "image-size-compressor"],
   },
   {
+    slug: "image-sharpener",
+    category: "image",
+    icon: "sparkles",
+    tags: [
+      "sharpen image",
+      "photo sharpener",
+      "unsharp mask",
+      "enhance edges",
+      "sharpen text",
+      "image clarity",
+    ],
+    locales: {
+      ar: {
+        name: "أداة زيادة حدة الصور",
+        description:
+          "زد حدة الصور والمستندات الممسوحة في متصفحك. اضبط تباين الحواف وقارن بالحجم الفعلي ونزّل PNG بالدقة الكاملة والشفافية.",
+      },
+      de: {
+        name: "Bild schärfen",
+        description:
+          "Schärfe Fotos und Scans im Browser. Passe den Kantenkontrast an, vergleiche in tatsächlicher Größe und lade ein PNG in voller Auflösung mit Transparenz herunter.",
+      },
+      en: {
+        name: "Image Sharpener",
+        description:
+          "Sharpen photos and scans in your browser. Adjust edge contrast, compare at actual size and download a full-resolution PNG with transparency.",
+      },
+      es: {
+        name: "Mejorar la nitidez de imágenes",
+        description:
+          "Mejora la nitidez de fotos y escaneos en el navegador. Ajusta el contraste de los bordes, compara al tamaño real y descarga un PNG de resolución completa con transparencia.",
+      },
+      fr: {
+        name: "Améliorer la netteté d’une image",
+        description:
+          "Accentuez la netteté des photos et numérisations dans votre navigateur. Réglez le contraste des contours, comparez à taille réelle et téléchargez un PNG en pleine résolution avec transparence.",
+      },
+      he: {
+        name: "חידוד תמונה",
+        description:
+          "חדדו תמונות וסריקות בדפדפן. כוונו ניגודיות קצוות, השוו בגודל אמיתי והורידו PNG ברזולוציה מלאה עם שקיפות.",
+      },
+      hi: {
+        name: "इमेज शार्पनर",
+        description:
+          "ब्राउज़र में फ़ोटो और स्कैन शार्प करें। किनारों का कंट्रास्ट समायोजित करें, वास्तविक आकार पर तुलना करें और पारदर्शिता सहित पूरी रेज़ोल्यूशन का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penajam Gambar",
+        description:
+          "Pertajam foto dan hasil pindai di browser. Atur kontras tepi, bandingkan pada ukuran sebenarnya, lalu unduh PNG resolusi penuh dengan transparansi.",
+      },
+      it: {
+        name: "Migliora la nitidezza delle immagini",
+        description:
+          "Rendi più nitide foto e scansioni nel browser. Regola il contrasto dei bordi, confronta a dimensioni reali e scarica un PNG a piena risoluzione con trasparenza.",
+      },
+      ja: {
+        name: "画像シャープ化",
+        description:
+          "ブラウザで写真やスキャンをシャープに。エッジのコントラストを調整し、等倍で比較して透明度付きのフル解像度PNGを保存できます。",
+      },
+      ko: {
+        name: "이미지 선명하게 하기",
+        description:
+          "브라우저에서 사진과 스캔 이미지를 선명하게 만드세요. 가장자리 대비를 조절하고 실제 크기로 비교한 뒤 투명도가 유지된 전체 해상도 PNG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Penajam Imej",
+        description:
+          "Tajamkan foto dan imbasan dalam pelayar. Laraskan kontras tepi, bandingkan pada saiz sebenar dan muat turun PNG resolusi penuh dengan ketelusan.",
+      },
+      nl: {
+        name: "Afbeelding verscherpen",
+        description:
+          "Verscherp foto’s en scans in je browser. Pas randcontrast aan, vergelijk op ware grootte en download een PNG op volledige resolutie met transparantie.",
+      },
+      no: {
+        name: "Gjør bilder skarpere",
+        description:
+          "Skarp opp bilder og skanninger i nettleseren. Juster kantkontrast, sammenlign i faktisk størrelse og last ned PNG i full oppløsning med gjennomsiktighet.",
+      },
+      pl: {
+        name: "Wyostrzanie obrazu",
+        description:
+          "Wyostrzaj zdjęcia i skany w przeglądarce. Dostosuj kontrast krawędzi, porównaj w rzeczywistym rozmiarze i pobierz PNG w pełnej rozdzielczości z przezroczystością.",
+      },
+      pt: {
+        name: "Melhorar nitidez de imagem",
+        description:
+          "Deixe fotos e digitalizações mais nítidas no navegador. Ajuste o contraste das bordas, compare em tamanho real e baixe um PNG em resolução total com transparência.",
+      },
+      ru: {
+        name: "Повышение резкости изображения",
+        description:
+          "Повышайте резкость фотографий и сканов в браузере. Настраивайте контраст краёв, сравнивайте в фактическом размере и скачивайте PNG с прозрачностью в полном разрешении.",
+      },
+      sv: {
+        name: "Gör bilden skarpare",
+        description:
+          "Skärp foton och skanningar i webbläsaren. Justera kantkontrast, jämför i faktisk storlek och ladda ner en PNG i full upplösning med transparens.",
+      },
+      th: {
+        name: "ปรับภาพให้คมชัด",
+        description:
+          "ปรับภาพถ่ายและภาพสแกนให้คมในเบราว์เซอร์ ปรับความต่างขอบ เปรียบเทียบขนาดจริงและดาวน์โหลด PNG ความละเอียดเต็มพร้อมความโปร่งใส",
+      },
+      tr: {
+        name: "Görüntü Keskinleştirme",
+        description:
+          "Fotoğrafları ve taramaları tarayıcınızda keskinleştirin. Kenar kontrastını ayarlayın, gerçek boyutta karşılaştırın ve saydamlığı koruyan tam çözünürlüklü PNG indirin.",
+      },
+      vi: {
+        name: "Làm sắc nét ảnh",
+        description:
+          "Làm sắc nét ảnh và bản quét trong trình duyệt. Điều chỉnh độ tương phản cạnh, so sánh kích thước thực và tải PNG đầy đủ độ phân giải có độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "图片锐化工具",
+        description:
+          "在浏览器中锐化照片和扫描件，调整边缘对比度、按实际尺寸比较，并下载保留透明度的全分辨率 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片銳利化工具",
+        description:
+          "在瀏覽器中銳利化照片和掃描檔，調整邊緣對比、按實際尺寸比較，並下載保留透明度的完整解析度 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-brightness-contrast",
+      "image-resizer",
+      "image-histogram",
+      "ai-image-upscaler",
+    ],
+  },
+  {
     slug: "image-size-compressor",
     category: "image",
     icon: "image",
@@ -196561,6 +196698,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-cropper", "image-size-compressor"],
+  },
+  "image-sharpener": {
+    slug: "image-sharpener",
+    category: "image",
+    icon: "sparkles",
+    tags: [
+      "sharpen image",
+      "photo sharpener",
+      "unsharp mask",
+      "enhance edges",
+      "sharpen text",
+      "image clarity",
+    ],
+    locales: {
+      ar: {
+        name: "أداة زيادة حدة الصور",
+        description:
+          "زد حدة الصور والمستندات الممسوحة في متصفحك. اضبط تباين الحواف وقارن بالحجم الفعلي ونزّل PNG بالدقة الكاملة والشفافية.",
+      },
+      de: {
+        name: "Bild schärfen",
+        description:
+          "Schärfe Fotos und Scans im Browser. Passe den Kantenkontrast an, vergleiche in tatsächlicher Größe und lade ein PNG in voller Auflösung mit Transparenz herunter.",
+      },
+      en: {
+        name: "Image Sharpener",
+        description:
+          "Sharpen photos and scans in your browser. Adjust edge contrast, compare at actual size and download a full-resolution PNG with transparency.",
+      },
+      es: {
+        name: "Mejorar la nitidez de imágenes",
+        description:
+          "Mejora la nitidez de fotos y escaneos en el navegador. Ajusta el contraste de los bordes, compara al tamaño real y descarga un PNG de resolución completa con transparencia.",
+      },
+      fr: {
+        name: "Améliorer la netteté d’une image",
+        description:
+          "Accentuez la netteté des photos et numérisations dans votre navigateur. Réglez le contraste des contours, comparez à taille réelle et téléchargez un PNG en pleine résolution avec transparence.",
+      },
+      he: {
+        name: "חידוד תמונה",
+        description:
+          "חדדו תמונות וסריקות בדפדפן. כוונו ניגודיות קצוות, השוו בגודל אמיתי והורידו PNG ברזולוציה מלאה עם שקיפות.",
+      },
+      hi: {
+        name: "इमेज शार्पनर",
+        description:
+          "ब्राउज़र में फ़ोटो और स्कैन शार्प करें। किनारों का कंट्रास्ट समायोजित करें, वास्तविक आकार पर तुलना करें और पारदर्शिता सहित पूरी रेज़ोल्यूशन का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penajam Gambar",
+        description:
+          "Pertajam foto dan hasil pindai di browser. Atur kontras tepi, bandingkan pada ukuran sebenarnya, lalu unduh PNG resolusi penuh dengan transparansi.",
+      },
+      it: {
+        name: "Migliora la nitidezza delle immagini",
+        description:
+          "Rendi più nitide foto e scansioni nel browser. Regola il contrasto dei bordi, confronta a dimensioni reali e scarica un PNG a piena risoluzione con trasparenza.",
+      },
+      ja: {
+        name: "画像シャープ化",
+        description:
+          "ブラウザで写真やスキャンをシャープに。エッジのコントラストを調整し、等倍で比較して透明度付きのフル解像度PNGを保存できます。",
+      },
+      ko: {
+        name: "이미지 선명하게 하기",
+        description:
+          "브라우저에서 사진과 스캔 이미지를 선명하게 만드세요. 가장자리 대비를 조절하고 실제 크기로 비교한 뒤 투명도가 유지된 전체 해상도 PNG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Penajam Imej",
+        description:
+          "Tajamkan foto dan imbasan dalam pelayar. Laraskan kontras tepi, bandingkan pada saiz sebenar dan muat turun PNG resolusi penuh dengan ketelusan.",
+      },
+      nl: {
+        name: "Afbeelding verscherpen",
+        description:
+          "Verscherp foto’s en scans in je browser. Pas randcontrast aan, vergelijk op ware grootte en download een PNG op volledige resolutie met transparantie.",
+      },
+      no: {
+        name: "Gjør bilder skarpere",
+        description:
+          "Skarp opp bilder og skanninger i nettleseren. Juster kantkontrast, sammenlign i faktisk størrelse og last ned PNG i full oppløsning med gjennomsiktighet.",
+      },
+      pl: {
+        name: "Wyostrzanie obrazu",
+        description:
+          "Wyostrzaj zdjęcia i skany w przeglądarce. Dostosuj kontrast krawędzi, porównaj w rzeczywistym rozmiarze i pobierz PNG w pełnej rozdzielczości z przezroczystością.",
+      },
+      pt: {
+        name: "Melhorar nitidez de imagem",
+        description:
+          "Deixe fotos e digitalizações mais nítidas no navegador. Ajuste o contraste das bordas, compare em tamanho real e baixe um PNG em resolução total com transparência.",
+      },
+      ru: {
+        name: "Повышение резкости изображения",
+        description:
+          "Повышайте резкость фотографий и сканов в браузере. Настраивайте контраст краёв, сравнивайте в фактическом размере и скачивайте PNG с прозрачностью в полном разрешении.",
+      },
+      sv: {
+        name: "Gör bilden skarpare",
+        description:
+          "Skärp foton och skanningar i webbläsaren. Justera kantkontrast, jämför i faktisk storlek och ladda ner en PNG i full upplösning med transparens.",
+      },
+      th: {
+        name: "ปรับภาพให้คมชัด",
+        description:
+          "ปรับภาพถ่ายและภาพสแกนให้คมในเบราว์เซอร์ ปรับความต่างขอบ เปรียบเทียบขนาดจริงและดาวน์โหลด PNG ความละเอียดเต็มพร้อมความโปร่งใส",
+      },
+      tr: {
+        name: "Görüntü Keskinleştirme",
+        description:
+          "Fotoğrafları ve taramaları tarayıcınızda keskinleştirin. Kenar kontrastını ayarlayın, gerçek boyutta karşılaştırın ve saydamlığı koruyan tam çözünürlüklü PNG indirin.",
+      },
+      vi: {
+        name: "Làm sắc nét ảnh",
+        description:
+          "Làm sắc nét ảnh và bản quét trong trình duyệt. Điều chỉnh độ tương phản cạnh, so sánh kích thước thực và tải PNG đầy đủ độ phân giải có độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "图片锐化工具",
+        description:
+          "在浏览器中锐化照片和扫描件，调整边缘对比度、按实际尺寸比较，并下载保留透明度的全分辨率 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片銳利化工具",
+        description:
+          "在瀏覽器中銳利化照片和掃描檔，調整邊緣對比、按實際尺寸比較，並下載保留透明度的完整解析度 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-brightness-contrast",
+      "image-resizer",
+      "image-histogram",
+      "ai-image-upscaler",
+    ],
   },
   "image-size-compressor": {
     slug: "image-size-compressor",

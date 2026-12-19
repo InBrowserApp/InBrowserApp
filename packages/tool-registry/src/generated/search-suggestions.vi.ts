@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Làm sắc nét ảnh",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "Công cụ nén ảnh theo dung lượng",
     slug: "image-size-compressor",
   },
