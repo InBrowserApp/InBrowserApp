@@ -30,6 +30,14 @@ test("drags the point and ignores the center", () => {
   const svg = screen.getByRole("img")
   const slider = screen.getByRole("slider")
   svg.setPointerCapture = vi.fn()
+  fireEvent.pointerDown(svg, { button: 2, isPrimary: true })
+  fireEvent.pointerDown(svg.querySelector("[data-degree='45']")!, {
+    button: 0,
+    isPrimary: true,
+  })
+  expect(slider).toHaveProperty("value", "45")
+  svg.hasPointerCapture = () => false
+  fireEvent.pointerMove(svg, { clientX: 0, clientY: 0 })
   svg.hasPointerCapture = () => true
   vi.spyOn(svg, "getBoundingClientRect").mockReturnValue({
     left: 0,

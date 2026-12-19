@@ -1,117 +1,11 @@
-import { useState, useEffect, useId, type PointerEvent } from "react"
+import { useState, useEffect, useId } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
-import { position, standard, values, angleAt } from "./core/ucir"
+import { Diagram, blue, orange } from "./Diagram"
+import { standard, values } from "./core/ucir"
 import type english from "./messages/en.json"
 export type Messages = typeof english
-const blue = "text-blue-700 dark:text-blue-400"
-const orange = "text-orange-700 dark:text-orange-400"
-function Diagram({
-  angle,
-  setAngle,
-  label,
-}: {
-  angle: number
-  setAngle: (a: number) => void
-  label: string
-}) {
-  const { x, y } = position(angle)
-  const X = x * 145,
-    Y = -y * 145
-  function move(e: PointerEvent<SVGSVGElement>) {
-    const box = e.currentTarget.getBoundingClientRect()
-    const a = angleAt(
-      ((e.clientX - box.left) * 400) / box.width - 200,
-      200 - ((e.clientY - box.top) * 400) / box.height
-    )
-    if (a !== null) setAngle(a)
-  }
-  return (
-    <svg
-      viewBox="-200 -200 400 400"
-      role="img"
-      aria-label={label}
-      className="mx-auto w-full max-w-[27rem] cursor-crosshair touch-none text-foreground select-none"
-      direction="ltr"
-      onPointerDown={(e) => {
-        if (e.button !== 0 || !e.isPrimary) return
-        e.currentTarget.setPointerCapture(e.pointerId)
-        move(e)
-      }}
-      onPointerMove={(e) => {
-        if (e.currentTarget.hasPointerCapture(e.pointerId)) move(e)
-      }}
-    >
-      <circle r="145" fill="none" stroke="currentColor" strokeWidth="1.5" />
-      <path
-        d="M-153 0H153 M0 -153V153"
-        stroke="currentColor"
-        strokeOpacity=".55"
-      />
-      <g fontSize="16" textAnchor="middle" fill="currentColor">
-        {standard.slice(0, -1).map((a) => {
-          const p = position(a)
-          const active = a === angle % 360
-          return (
-            <g key={a}>
-              <circle cx={145 * p.x} cy={-145 * p.y} r="3" />
-              <text
-                x={175 * p.x}
-                y={-175 * p.y + 5}
-                fontWeight={active ? 700 : 400}
-              >
-                {a === 0 && angle === 360 ? 360 : a}°
-              </text>
-            </g>
-          )
-        })}
-      </g>
-      {angle === 360 ? (
-        <circle
-          r="32"
-          fill="currentColor"
-          fillOpacity=".07"
-          stroke="currentColor"
-        />
-      ) : (
-        angle > 0 && (
-          <path
-            d={`M0 0 H32 A32 32 0 ${angle > 180 ? 1 : 0} 0 ${x * 32} ${-y * 32}Z`}
-            fill="currentColor"
-            fillOpacity=".07"
-            stroke="currentColor"
-          />
-        )
-      )}
-      <path
-        d={`M0 ${Y} H${X}`}
-        stroke="currentColor"
-        strokeDasharray="4 4"
-        opacity=".6"
-      />
-      <line x2={X} y2={Y} stroke="currentColor" strokeWidth="2.5" />
-      <line x2={X} stroke="currentColor" strokeWidth="4" className={blue} />
-      <line
-        x1={X}
-        x2={X}
-        y2={Y}
-        stroke="currentColor"
-        strokeWidth="4"
-        className={orange}
-      />
-      <circle r="4" fill="currentColor" />
-      <circle
-        cx={X}
-        cy={Y}
-        r="8"
-        fill="currentColor"
-        strokeWidth="2"
-        className="stroke-background"
-      />
-    </svg>
-  )
-}
-
+const chart = standard.map((a) => values(a, String))
 export default function UnitCircle({
   messages: m,
   lang,
@@ -149,7 +43,9 @@ export default function UnitCircle({
             htmlFor={id}
           >
             {m.angle}
-            <bdi className="text-2xl tabular-nums">{v.degrees}</bdi>
+            <bdi aria-hidden="true" className="text-2xl tabular-nums">
+              {v.degrees}
+            </bdi>
           </label>
           <input
             type="range"
@@ -211,16 +107,24 @@ export default function UnitCircle({
           >
             <thead className="bg-muted">
               <tr>
-                {[m.degrees, m.radians, "cos θ", "sin θ", "tan θ"].map((s) => (
+                {(
+                  [
+                    [m.degrees, "°"],
+                    [m.radians, "rad"],
+                    ["cos θ"],
+                    ["sin θ"],
+                    ["tan θ"],
+                  ] as const
+                ).map(([s, short]) => (
                   <th
                     key={s}
                     scope="col"
                     className="px-1 py-3 font-medium sm:px-2"
                   >
-                    {s === m.degrees || s === m.radians ? (
+                    {short ? (
                       <>
                         <span className="sm:hidden" aria-hidden="true">
-                          {s === m.degrees ? "°" : "rad"}
+                          {short}
                         </span>
                         <span className="sr-only sm:not-sr-only">{s}</span>
                       </>
@@ -232,8 +136,8 @@ export default function UnitCircle({
               </tr>
             </thead>
             <tbody>
-              {standard.map((a) => {
-                const t = values(a, format)
+              {chart.map((t, i) => {
+                const a = standard[i]!
                 return (
                   <tr
                     key={a}

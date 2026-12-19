@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { angleAt, position, standard, values } from "./ucir"
+import { angleAt, position, values } from "./ucir"
 test("reduces radians and reflects exact values across quadrants", () => {
   expect(values(135, String)).toEqual({
     degrees: "135°",
@@ -16,15 +16,12 @@ test("reduces radians and reflects exact values across quadrants", () => {
   expect(values(270, String).tan).toBeNull()
   expect(values(89, String).tan).toBe(String(Math.tan((89 * Math.PI) / 180)))
 })
-test("maps every degree to a point and lets users select outer labels", () => {
+test("maps every degree to a point and keeps precision beyond the circle", () => {
   for (let a = 0; a < 360; a++) {
     const { x, y } = position(a)
     expect(angleAt(x * 145, y * 145)).toBe(a)
     expect(x * x + y * y).toBeCloseTo(1, 14)
   }
-  for (const a of standard.slice(0, -1)) {
-    const { x, y } = position(a)
-    expect(angleAt(x * 175 + 2, y * 175)).toBe(a)
-  }
+  expect(angleAt(175, 44)).toBe(14)
   expect(angleAt(0, 0)).toBeNull()
 })

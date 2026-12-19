@@ -46,11 +46,5 @@ export function angleAt(x: number, y: number) {
   const distance = Math.hypot(x, y)
   if (distance < 12) return null
   const degrees = (Math.atan2(y, x) * 180) / Math.PI
-  const angle = Math.round(degrees < 0 ? degrees + 360 : degrees)
-  // Labels outside the circumference select the nearest marked angle.
-  if (distance > 158)
-    return standard.reduce((a, b) =>
-      Math.abs(a - angle) < Math.abs(b - angle) ? a : b
-    )
-  return angle
+  return Math.round(degrees < 0 ? degrees + 360 : degrees)
 }
