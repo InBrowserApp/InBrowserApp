@@ -1,0 +1,4 @@
+{
+  "name": "Usuwanie duplikatów CSV",
+  "description": "Usuń zduplikowane wiersze CSV według wszystkich lub wybranych kolumn. Zachowaj pierwsze albo ostatnie wystąpienie i pobierz lokalnie oczyszczone dane lub usunięte wiersze."
+}

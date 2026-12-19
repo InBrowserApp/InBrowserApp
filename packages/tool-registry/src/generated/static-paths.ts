@@ -19046,6 +19046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-duplicate-remover",
+    language: "ar",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "de",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "en",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "es",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "fr",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "he",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "hi",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "id",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "it",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "ja",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "ko",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "ms",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "nl",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "no",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "pl",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "pt",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "ru",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "sv",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "th",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "tr",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "vi",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-duplicate-remover",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-editor",
     language: "ar",
   },

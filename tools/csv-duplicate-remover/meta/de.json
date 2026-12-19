@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Duplikate entfernen",
+  "description": "Entferne doppelte CSV-Zeilen anhand aller oder ausgewählter Spalten. Behalte den ersten oder letzten Treffer und lade bereinigte oder entfernte Zeilen lokal herunter."
+}

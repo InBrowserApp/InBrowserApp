@@ -1,0 +1,4 @@
+{
+  "name": "Ta bort dubbletter ur CSV",
+  "description": "Ta bort dubbla CSV-rader utifrån alla eller valda kolumner. Behåll första eller sista träffen och ladda ner rensade data eller borttagna rader lokalt."
+}

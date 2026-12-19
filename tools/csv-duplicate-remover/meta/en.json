@@ -1,0 +1,4 @@
+{
+  "name": "CSV Duplicate Remover",
+  "description": "Remove duplicate CSV rows by all columns or selected keys. Keep the first or last match and download cleaned data or removed rows locally."
+}

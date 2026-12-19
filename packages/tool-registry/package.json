@@ -214,6 +214,7 @@
     "@tool/css-specificity-calculator": "workspace:*",
     "@tool/css-text-shadow-generator": "workspace:*",
     "@tool/css-transform-generator": "workspace:*",
+    "@tool/csv-duplicate-remover": "workspace:*",
     "@tool/csv-editor": "workspace:*",
     "@tool/csv-excel-coordinate-map": "workspace:*",
     "@tool/csv-excel-to-sqlite": "workspace:*",

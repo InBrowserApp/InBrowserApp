@@ -1,0 +1,4 @@
+{
+  "name": "Penghapus Duplikat CSV",
+  "description": "Hapus baris CSV duplikat berdasarkan semua kolom atau kunci terpilih. Pertahankan kecocokan pertama atau terakhir dan unduh data bersih atau baris yang dihapus secara lokal."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Rimuovi duplicati CSV",
+  "description": "Rimuovi righe CSV duplicate confrontando tutte le colonne o chiavi selezionate. Conserva la prima o l’ultima corrispondenza e scarica localmente i dati puliti o le righe rimosse."
+}
