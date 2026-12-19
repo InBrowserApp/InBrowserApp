@@ -17,7 +17,7 @@
   "higher": "B ma istotnie wyższy współczynnik konwersji niż A na poziomie 5%.",
   "lower": "B ma istotnie niższy współczynnik konwersji niż A na poziomie 5%.",
   "uncertain": "Brak istotnej statystycznie różnicy na poziomie 5%.",
-  "sparse": "Tylko współczynniki. Test z wymaga co najmniej 10 osób z konwersją i 10 bez niej w każdej grupie.",
+  "sparse": "Brak testu z. Każda grupa potrzebuje co najmniej 10 konwersji i 10 przypadków bez konwersji, zarówno zaobserwowanych, jak i oczekiwanych przy równych współczynnikach konwersji.",
   "count": "Wpisz liczbę całkowitą od 0 do 50000000 bez separatorów.",
   "positive": "Wpisz co najmniej jednego odwiedzającego.",
   "excess": "Liczba osób z konwersją nie może przekraczać liczby odwiedzających.",

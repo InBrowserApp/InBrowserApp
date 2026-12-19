@@ -17,7 +17,7 @@
   "higher": "B har en signifikant högre konverteringsgrad än A på 5 %-nivån.",
   "lower": "B har en signifikant lägre konverteringsgrad än A på 5 %-nivån.",
   "uncertain": "Ingen statistiskt signifikant skillnad på 5 %-nivån.",
-  "sparse": "Endast andelar. z-testet kräver minst 10 besökare med och 10 utan konvertering i varje grupp.",
+  "sparse": "Inget z-test. Varje grupp behöver minst 10 konverteringar och 10 utan konvertering, både observerade och förväntade vid lika konverteringsgrader.",
   "count": "Ange ett heltal från 0 till 50000000 utan avgränsare.",
   "positive": "Ange minst en besökare.",
   "excess": "Antalet som konverterade kan inte överstiga antalet besökare.",

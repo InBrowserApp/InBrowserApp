@@ -17,4 +17,4 @@ Wartość p to prawdopodobieństwo, przy tej hipotezie, otrzymania statystyki co
 
 Użyj niezależnych, losowo przydzielonych grup i jednego porównania zaplanowanego z góry. Wielokrotne sprawdzanie i zatrzymanie, gdy p spadnie poniżej 0,05, zwiększa liczbę wyników fałszywie dodatnich. Wiele wariantów lub metryk również wymaga korekt.
 
-Kalkulator pomija przybliżenie normalne, jeśli w którejkolwiek grupie jest mniej niż 10 konwersji lub 10 braku konwersji. Przy małych liczebnościach rozważ dokładny test Fishera. Więcej o prawdopodobieństwach ogonowych znajdziesz w [kalkulatorze rozkładów prawdopodobieństwa](/pl/tools/probability-distribution-calculator/).
+Kalkulator nie wykonuje testu z, jeśli w którejkolwiek grupie występuje mniej niż 10 konwersji lub 10 przypadków bez konwersji, zaobserwowanych albo oczekiwanych przy równych współczynnikach konwersji. Pomnóż liczebność każdej grupy przez łączny współczynnik r oraz przez 1 − r, aby otrzymać oczekiwane liczby. Przy małych liczebnościach rozważ dokładny test Fishera. Więcej o prawdopodobieństwach ogonowych znajdziesz w [kalkulatorze rozkładów prawdopodobieństwa](/pl/tools/probability-distribution-calculator/).

@@ -17,4 +17,4 @@ Der p-Wert ist unter dieser Hypothese die Wahrscheinlichkeit einer mindestens so
 
 Verwende unabhängige, zufällig zugewiesene Gruppen und einen vorab geplanten Vergleich. Wiederholtes Prüfen und Abbrechen, sobald p unter 0,05 fällt, erhöht die Zahl falsch positiver Ergebnisse. Mehrere Varianten oder Kennzahlen erfordern ebenfalls Anpassungen.
 
-Der Rechner verzichtet auf die Normalapproximation, wenn eine Gruppe weniger als 10 Conversions oder 10 Nicht-Conversions hat. Bei kleinen Häufigkeiten kommt Fishers exakter Test infrage. Mehr zu Randwahrscheinlichkeiten bietet der [Wahrscheinlichkeitsverteilungsrechner](/de/tools/probability-distribution-calculator/).
+Der Rechner verzichtet auf den z-Test, wenn in einer Gruppe weniger als 10 Conversions oder 10 Nicht-Conversions beobachtet oder unter gleichen Conversion-Raten erwartet werden. Multipliziere die Größe jeder Gruppe mit der gepoolten Rate r und mit 1 − r, um die erwarteten Anzahlen zu erhalten. Bei kleinen Häufigkeiten kommt Fishers exakter Test infrage. Mehr zu Randwahrscheinlichkeiten bietet der [Wahrscheinlichkeitsverteilungsrechner](/de/tools/probability-distribution-calculator/).

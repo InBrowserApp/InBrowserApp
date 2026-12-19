@@ -17,4 +17,4 @@ El valor p es la probabilidad, bajo esa hipótesis, de un estadístico al menos 
 
 Usa grupos independientes asignados aleatoriamente y una única comparación planificada de antemano. Comprobar repetidamente y detenerse cuando p baja de 0,05 aumenta los falsos positivos. Varias variantes o métricas también requieren ajustes.
 
-Esta calculadora omite la aproximación normal si algún grupo tiene menos de 10 conversiones o 10 no conversiones. Para recuentos escasos considera la prueba exacta de Fisher. Para saber más sobre probabilidades de cola normal, consulta la [calculadora de distribuciones de probabilidad](/es/tools/probability-distribution-calculator/).
+Esta calculadora no realiza la prueba z si algún grupo tiene menos de 10 conversiones o 10 no conversiones, ya sea observadas o esperadas bajo tasas iguales. Para obtener los recuentos esperados, multiplica el tamaño de cada grupo por la tasa combinada r y por 1−r, respectivamente. Para recuentos escasos considera la prueba exacta de Fisher. Para saber más sobre probabilidades de cola normal, consulta la [calculadora de distribuciones de probabilidad](/es/tools/probability-distribution-calculator/).

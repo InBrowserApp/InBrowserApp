@@ -17,4 +17,4 @@ p değeri, bu varsayım altında her iki yönde en az gözlenen kadar uç bir te
 
 Bağımsız, rastgele atanmış gruplar ve önceden planlanmış tek bir karşılaştırma kullanın. Tekrar tekrar kontrol edip p 0,05’in altına iner inmez durmak yanlış pozitifleri artırır. Birden fazla varyant veya metrik de düzeltme gerektirir.
 
-Bu hesaplayıcı, gruplardan birinde 10’dan az dönüşüm veya 10’dan az dönüşüm olmayan ziyaretçi varsa normal yaklaşımı kullanmaz. Düşük sayımlar için Fisher kesin testini değerlendirin. Normal dağılım kuyruk olasılıkları için [olasılık dağılımı hesaplayıcısını](/tr/tools/probability-distribution-calculator/) inceleyin.
+Gruplardan birinde eşit oranlar varsayımı altında gözlenen veya beklenen dönüşüm ya da dönüşüm olmayan ziyaretçi sayısı 10’dan azsa bu hesaplayıcı z testi yapmaz. Beklenen sayıları bulmak için her grubun büyüklüğünü sırasıyla birleşik oran r ve 1−r ile çarpın. Düşük sayımlar için Fisher kesin testini değerlendirin. Normal dağılım kuyruk olasılıkları için [olasılık dağılımı hesaplayıcısını](/tr/tools/probability-distribution-calculator/) inceleyin.

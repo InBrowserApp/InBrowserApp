@@ -20,10 +20,14 @@ export function compare(nA: number, xA: number, nB: number, xB: number) {
   if (Math.min(xA, nA - xA, xB, nB - xB) < 10) return { ...rates, test: null }
   const total = nA + nB
   const successes = xA + xB
+  // The smallest expected cell is in the smaller group for the rarer outcome.
+  const minExpected =
+    (Math.min(nA, nB) * Math.min(successes, total - successes)) / total
+  if (minExpected < 10) return { ...rates, test: null }
   const variance =
     (successes / total) * ((total - successes) / total) * (1 / nA + 1 / nB)
   const z = difference / Math.sqrt(variance)
-  const p = 2 * pnorm(-Math.abs(z), 0, 1, true, false)
+  const p = 2 * pnorm(-Math.abs(z))
   return { ...rates, test: { z, p } }
 }
 

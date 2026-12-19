@@ -17,4 +17,4 @@ Il valore p è la probabilità, sotto tale ipotesi, di una statistica almeno alt
 
 Usa gruppi indipendenti assegnati casualmente e un unico confronto pianificato in anticipo. Controllare ripetutamente e fermarsi appena p scende sotto 0,05 aumenta i falsi positivi. Anche più varianti o metriche richiedono correzioni.
 
-Il calcolatore non usa l’approssimazione normale se un gruppo ha meno di 10 conversioni o 10 mancate conversioni. Per conteggi ridotti considera il test esatto di Fisher. Per approfondire le probabilità nelle code della normale, usa il [calcolatore delle distribuzioni di probabilità](/it/tools/probability-distribution-calculator/).
+Il calcolatore non esegue il test z se un gruppo ha meno di 10 conversioni o 10 mancate conversioni, osservate o attese nell’ipotesi di tassi uguali. Per ottenere i conteggi attesi, moltiplica la dimensione di ogni gruppo rispettivamente per il tasso combinato r e per 1−r. Per conteggi ridotti considera il test esatto di Fisher. Per approfondire le probabilità nelle code della normale, usa il [calcolatore delle distribuzioni di probabilità](/it/tools/probability-distribution-calculator/).

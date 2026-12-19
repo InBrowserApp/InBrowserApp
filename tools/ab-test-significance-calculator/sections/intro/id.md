@@ -17,4 +17,4 @@ Nilai p adalah probabilitas, dengan hipotesis tersebut, memperoleh statistik uji
 
 Gunakan kelompok independen yang ditetapkan secara acak dan satu perbandingan yang direncanakan sebelumnya. Memeriksa berulang kali dan berhenti segera setelah p di bawah 0,05 meningkatkan positif palsu. Beberapa varian atau metrik juga memerlukan penyesuaian.
 
-Kalkulator melewati pendekatan normal jika salah satu kelompok memiliki kurang dari 10 konversi atau 10 nonkonversi. Untuk jumlah kecil, pertimbangkan uji eksak Fisher. Untuk probabilitas ekor normal, jelajahi [kalkulator distribusi probabilitas](/id/tools/probability-distribution-calculator/).
+Kalkulator hanya melakukan uji z jika setiap kelompok memiliki setidaknya 10 konversi dan 10 nonkonversi, baik pada jumlah teramati maupun yang diharapkan dengan asumsi tingkat konversi sama. Untuk menghitung jumlah yang diharapkan, kalikan ukuran setiap kelompok dengan tingkat gabungan r untuk konversi dan dengan 1−r untuk nonkonversi. Untuk jumlah kecil, pertimbangkan uji eksak Fisher. Untuk probabilitas ekor normal, jelajahi [kalkulator distribusi probabilitas](/id/tools/probability-distribution-calculator/).

@@ -17,4 +17,4 @@ p-verdien er under hypotesen sannsynligheten for en minst like ekstrem testobser
 
 Bruk uavhengige, tilfeldig tildelte grupper og én sammenligning planlagt på forhånd. Gjentatt kontroll og stopp straks p faller under 0,05 øker antall falske positive. Flere varianter eller måltall krever også justeringer.
 
-Kalkulatoren hopper over normaltilnærmingen hvis en gruppe har færre enn 10 konverteringer eller 10 uten konvertering. Ved små antall kan Fishers eksakte test vurderes. Les mer om halesannsynligheter i [sannsynlighetsfordelingskalkulatoren](/no/tools/probability-distribution-calculator/).
+Kalkulatoren utfører ikke z-testen hvis en gruppe har færre enn 10 konverteringer eller 10 uten konvertering, enten observert eller forventet ved like konverteringsrater. Gang størrelsen på hver gruppe med den samlede raten r og med 1 − r for å finne forventede antall. Ved små antall kan Fishers eksakte test vurderes. Les mer om halesannsynligheter i [sannsynlighetsfordelingskalkulatoren](/no/tools/probability-distribution-calculator/).

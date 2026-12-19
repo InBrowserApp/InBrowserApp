@@ -17,7 +17,7 @@
   "higher": "Au seuil de 5 %, le taux de conversion de B est significativement supérieur à celui de A.",
   "lower": "Au seuil de 5 %, le taux de conversion de B est significativement inférieur à celui de A.",
   "uncertain": "Aucune différence statistiquement significative au seuil de 5 %.",
-  "sparse": "Taux uniquement. Ce test z exige au moins 10 visiteurs convertis et 10 non convertis dans chaque groupe.",
+  "sparse": "Pas de test z. Chaque groupe doit compter au moins 10 conversions et 10 non-conversions, observées et attendues sous l’hypothèse de taux de conversion égaux.",
   "count": "Saisissez un entier de 0 à 50000000 sans séparateur.",
   "positive": "Saisissez au moins un visiteur.",
   "excess": "Le nombre de visiteurs convertis ne peut pas dépasser le nombre total de visiteurs.",

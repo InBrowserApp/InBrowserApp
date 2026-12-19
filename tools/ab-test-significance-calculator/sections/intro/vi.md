@@ -14,4 +14,4 @@ Giá trị p là xác suất, theo giả thuyết đó, có thống kê kiểm �
 
 Dùng các nhóm độc lập được phân ngẫu nhiên và một phép so sánh dự kiến trước. Liên tục kiểm tra rồi dừng ngay khi p dưới 0,05 làm tăng kết quả dương tính giả. Nhiều biến thể hoặc chỉ số cũng cần điều chỉnh.
 
-Công cụ bỏ qua phép xấp xỉ chuẩn nếu một nhóm có dưới 10 người chuyển đổi hoặc dưới 10 người không chuyển đổi. Khi số liệu thưa, cân nhắc kiểm định chính xác Fisher. Để tìm hiểu xác suất đuôi chuẩn, xem [máy tính phân phối xác suất](/vi/tools/probability-distribution-calculator/).
+Nhân kích thước mỗi nhóm lần lượt với tỷ lệ gộp r và 1−r để tính số chuyển đổi và không chuyển đổi kỳ vọng. Kiểm định z chỉ được thực hiện khi cả số quan sát và số kỳ vọng theo giả thuyết tỷ lệ bằng nhau đều ít nhất là 10 cho mỗi loại trong mỗi nhóm. Khi số liệu thưa, cân nhắc kiểm định chính xác Fisher. Để tìm hiểu xác suất đuôi chuẩn, xem [máy tính phân phối xác suất](/vi/tools/probability-distribution-calculator/).

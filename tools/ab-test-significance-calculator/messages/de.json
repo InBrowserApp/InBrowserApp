@@ -17,7 +17,7 @@
   "higher": "B hat im Vergleich zu A auf dem 5-%-Niveau eine signifikant höhere Conversion-Rate.",
   "lower": "B hat im Vergleich zu A auf dem 5-%-Niveau eine signifikant niedrigere Conversion-Rate.",
   "uncertain": "Kein statistisch signifikanter Unterschied auf dem 5-%-Niveau.",
-  "sparse": "Nur Raten. Der z-Test erfordert in jeder Gruppe mindestens 10 Besucher mit und 10 ohne Conversion.",
+  "sparse": "Kein z-Test. Jede Gruppe benötigt mindestens 10 Conversions und 10 Nicht-Conversions, sowohl beobachtet als auch unter gleichen Conversion-Raten erwartet.",
   "count": "Gib eine ganze Zahl von 0 bis 50000000 ohne Trennzeichen ein.",
   "positive": "Gib mindestens einen Besucher ein.",
   "excess": "Die Zahl der Besucher mit Conversion darf die Gesamtzahl nicht übersteigen.",

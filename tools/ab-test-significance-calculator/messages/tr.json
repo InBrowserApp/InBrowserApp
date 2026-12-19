@@ -17,7 +17,7 @@
   "higher": "B’nin dönüşüm oranı %5 düzeyinde anlamlı olarak daha yüksek.",
   "lower": "B’nin dönüşüm oranı %5 düzeyinde anlamlı olarak daha düşük.",
   "uncertain": "%5 düzeyinde istatistiksel olarak anlamlı fark yok.",
-  "sparse": "Yalnızca oranlar. Bu z testi her grupta en az 10 dönüşüm sağlayan ve 10 sağlamayan ziyaretçi gerektirir.",
+  "sparse": "z testi yok. Eşit dönüşüm oranları varsayımı altında her grupta hem gözlenen hem de beklenen en az 10 dönüşüm ve 10 dönüşüm olmayan ziyaretçi gerekir.",
   "count": "Ayırıcı olmadan 0 ile 50000000 arasında bir tam sayı girin.",
   "positive": "En az bir ziyaretçi girin.",
   "excess": "Dönüşüm sağlayan ziyaretçiler toplam ziyaretçiyi aşamaz.",

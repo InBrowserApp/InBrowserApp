@@ -17,7 +17,7 @@
   "higher": "Tỷ lệ chuyển đổi B cao hơn có ý nghĩa ở mức 5%.",
   "lower": "Tỷ lệ chuyển đổi B thấp hơn có ý nghĩa ở mức 5%.",
   "uncertain": "Không có khác biệt có ý nghĩa thống kê ở mức 5%.",
-  "sparse": "Chỉ hiển thị tỷ lệ. Kiểm định z cần ít nhất 10 người chuyển đổi và 10 người không chuyển đổi ở mỗi nhóm.",
+  "sparse": "Không thực hiện kiểm định z. Mỗi nhóm cần ít nhất 10 người chuyển đổi và 10 người không chuyển đổi, cả số quan sát lẫn số kỳ vọng theo giả thuyết tỷ lệ bằng nhau.",
   "count": "Nhập số nguyên từ 0 đến 50000000 không có dấu phân cách.",
   "positive": "Nhập ít nhất một khách truy cập.",
   "excess": "Số khách chuyển đổi không thể vượt tổng số khách.",

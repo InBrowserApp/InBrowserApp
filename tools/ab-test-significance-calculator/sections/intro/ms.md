@@ -17,4 +17,4 @@ Nilai p ialah kebarangkalian, di bawah hipotesis itu, memperoleh statistik ujian
 
 Gunakan kumpulan bebas yang ditetapkan secara rawak dan satu perbandingan yang dirancang terlebih dahulu. Menyemak berulang kali dan berhenti sebaik p turun di bawah 0.05 meningkatkan positif palsu. Pelbagai varian atau metrik juga memerlukan pelarasan.
 
-Kalkulator melangkau penghampiran normal jika mana-mana kumpulan mempunyai kurang daripada 10 penukaran atau 10 bukan penukaran. Bagi bilangan kecil, pertimbangkan ujian tepat Fisher. Untuk kebarangkalian ekor normal, terokai [kalkulator taburan kebarangkalian](/ms/tools/probability-distribution-calculator/).
+Kalkulator hanya menjalankan ujian z jika setiap kumpulan mempunyai sekurang-kurangnya 10 penukaran dan 10 bukan penukaran, dalam kiraan yang diperhatikan dan dijangka di bawah andaian kadar penukaran sama. Untuk kiraan dijangka, darab saiz setiap kumpulan dengan kadar gabungan r bagi penukaran dan dengan 1−r bagi bukan penukaran. Bagi bilangan kecil, pertimbangkan ujian tepat Fisher. Untuk kebarangkalian ekor normal, terokai [kalkulator taburan kebarangkalian](/ms/tools/probability-distribution-calculator/).

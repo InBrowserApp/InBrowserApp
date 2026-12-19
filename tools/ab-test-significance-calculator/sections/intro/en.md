@@ -17,4 +17,4 @@ The p-value is the probability, under that hypothesis, of a test statistic at le
 
 Use independent, randomly assigned groups and a single comparison planned in advance. Repeatedly checking and stopping as soon as p drops below 0.05 increases false positives. Multiple variants or metrics also require adjustments.
 
-This calculator skips the normal approximation if either group has fewer than 10 conversions or 10 non-conversions. For sparse counts consider Fisher’s exact test. For more about normal tail probabilities, explore the [probability distribution calculator](/tools/probability-distribution-calculator/).
+For each group, multiply its size by r and by (1 − r) to get the expected counts of conversions and non-conversions under equal rates. This calculator skips the z-test if any observed or expected count is below 10. For sparse counts consider Fisher’s exact test. For more about normal tail probabilities, explore the [probability distribution calculator](/tools/probability-distribution-calculator/).

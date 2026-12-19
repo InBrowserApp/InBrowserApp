@@ -17,7 +17,7 @@
   "higher": "B has a significantly higher conversion rate at the 5% level.",
   "lower": "B has a significantly lower conversion rate at the 5% level.",
   "uncertain": "No statistically significant difference at the 5% level.",
-  "sparse": "Rates only. The z-test here requires at least 10 visitors who converted and 10 who did not in each group.",
+  "sparse": "No z-test. Each group needs at least 10 conversions and 10 non-conversions, both observed and expected under equal conversion rates.",
   "count": "Enter a whole number from 0 to 50000000 without separators.",
   "positive": "Enter at least one visitor.",
   "excess": "Converted visitors cannot exceed total visitors.",

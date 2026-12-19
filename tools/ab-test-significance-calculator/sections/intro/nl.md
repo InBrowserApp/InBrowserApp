@@ -17,4 +17,4 @@ De p-waarde is onder die hypothese de kans op een minstens zo extreme toetsingsg
 
 Gebruik onafhankelijke, willekeurig toegewezen groepen en één vooraf geplande vergelijking. Herhaaldelijk kijken en stoppen zodra p onder 0,05 komt verhoogt het aantal fout-positieven. Meerdere varianten of meetwaarden vereisen ook aanpassingen.
 
-Deze calculator slaat de normale benadering over als een groep minder dan 10 conversies of 10 niet-conversies heeft. Overweeg bij kleine aantallen Fishers exacte toets. Voor meer over staartkansen, bekijk de [kansverdelingscalculator](/nl/tools/probability-distribution-calculator/).
+Deze calculator voert geen z-toets uit als een groep minder dan 10 conversies of 10 niet-conversies heeft, waargenomen of verwacht bij gelijke conversiepercentages. Vermenigvuldig de grootte van elke groep met het gepoolde percentage r en met 1 − r voor de verwachte aantallen. Overweeg bij kleine aantallen Fishers exacte toets. Voor meer over staartkansen, bekijk de [kansverdelingscalculator](/nl/tools/probability-distribution-calculator/).

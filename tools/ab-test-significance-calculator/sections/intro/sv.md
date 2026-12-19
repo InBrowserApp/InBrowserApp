@@ -17,4 +17,4 @@ P-värdet är under hypotesen sannolikheten för en minst lika extrem teststatis
 
 Använd oberoende, slumpmässigt tilldelade grupper och en jämförelse som planerats i förväg. Att kontrollera upprepade gånger och stoppa så snart p understiger 0,05 ökar antalet falskt positiva resultat. Flera varianter eller mått kräver också justeringar.
 
-Kalkylatorn hoppar över normalapproximationen om en grupp har färre än 10 konverteringar eller 10 utan konvertering. Vid små antal kan Fishers exakta test övervägas. Läs mer om svanssannolikheter i [kalkylatorn för sannolikhetsfördelning](/sv/tools/probability-distribution-calculator/).
+Kalkylatorn utför inte z-testet om en grupp har färre än 10 konverteringar eller 10 utan konvertering, observerade eller förväntade vid lika konverteringsgrader. Multiplicera varje grupps storlek med den sammanlagda andelen r och med 1 − r för att få förväntade antal. Vid små antal kan Fishers exakta test övervägas. Läs mer om svanssannolikheter i [kalkylatorn för sannolikhetsfördelning](/sv/tools/probability-distribution-calculator/).

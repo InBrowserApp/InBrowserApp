@@ -17,7 +17,7 @@
   "higher": "B har signifikant høyere konverteringsrate enn A på 5 %-nivået.",
   "lower": "B har signifikant lavere konverteringsrate enn A på 5 %-nivået.",
   "uncertain": "Ingen statistisk signifikant forskjell på 5 %-nivået.",
-  "sparse": "Bare rater. z-testen krever minst 10 besøkende med og 10 uten konvertering i hver gruppe.",
+  "sparse": "Ingen z-test. Hver gruppe trenger minst 10 konverteringer og 10 uten konvertering, både observert og forventet ved like konverteringsrater.",
   "count": "Skriv inn et heltall fra 0 til 50000000 uten skilletegn.",
   "positive": "Skriv inn minst én besøkende.",
   "excess": "Antall konverterte kan ikke overstige totalt antall besøkende.",

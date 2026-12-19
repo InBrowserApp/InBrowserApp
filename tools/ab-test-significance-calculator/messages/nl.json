@@ -17,7 +17,7 @@
   "higher": "B heeft een significant hoger conversiepercentage dan A op het 5%-niveau.",
   "lower": "B heeft een significant lager conversiepercentage dan A op het 5%-niveau.",
   "uncertain": "Geen statistisch significant verschil op het 5%-niveau.",
-  "sparse": "Alleen percentages. De z-toets vereist per groep minstens 10 bezoekers met en 10 zonder conversie.",
+  "sparse": "Geen z-toets. Elke groep heeft minstens 10 conversies en 10 niet-conversies nodig, zowel waargenomen als verwacht bij gelijke conversiepercentages.",
   "count": "Vul een geheel getal van 0 tot 50000000 in zonder scheidingstekens.",
   "positive": "Vul minstens één bezoeker in.",
   "excess": "Het aantal bezoekers met conversie mag het totaal niet overschrijden.",

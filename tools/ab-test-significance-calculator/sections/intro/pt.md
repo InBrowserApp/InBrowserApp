@@ -17,4 +17,4 @@ O valor p é a probabilidade, sob essa hipótese, de uma estatística pelo menos
 
 Use grupos independentes distribuídos aleatoriamente e uma única comparação planejada de antemão. Verificar repetidamente e parar assim que p ficar abaixo de 0,05 aumenta os falsos positivos. Várias variantes ou métricas também exigem ajustes.
 
-Esta calculadora não usa a aproximação normal se algum grupo tiver menos de 10 conversões ou 10 não conversões. Para contagens pequenas, considere o teste exato de Fisher. Para saber mais sobre probabilidades nas caudas da normal, use a [calculadora de distribuição de probabilidade](/pt/tools/probability-distribution-calculator/).
+Esta calculadora não realiza o teste z se algum grupo tiver menos de 10 conversões ou 10 não conversões, observadas ou esperadas sob taxas iguais. Para obter as contagens esperadas, multiplique o tamanho de cada grupo pela taxa combinada r e por 1−r, respectivamente. Para contagens pequenas, considere o teste exato de Fisher. Para saber mais sobre probabilidades nas caudas da normal, use a [calculadora de distribuição de probabilidade](/pt/tools/probability-distribution-calculator/).

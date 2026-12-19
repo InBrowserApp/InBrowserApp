@@ -4,15 +4,18 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, example, blank, fields, type Field } from "./core/abt"
+import {
+  calculate,
+  type compare,
+  example,
+  blank,
+  fields,
+  type Field,
+} from "./core/abt"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
-function report(
-  r: NonNullable<ReturnType<typeof calculate>["result"]>,
-  lang: string,
-  m: Messages
-) {
+function report(r: ReturnType<typeof compare>, lang: string, m: Messages) {
   const format = (
     value: number,
     style: "percent" | "decimal" = "decimal",

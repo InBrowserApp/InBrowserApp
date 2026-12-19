@@ -17,7 +17,7 @@
   "higher": "B ha un tasso di conversione significativamente maggiore al livello del 5%.",
   "lower": "B ha un tasso di conversione significativamente minore al livello del 5%.",
   "uncertain": "Nessuna differenza statisticamente significativa al livello del 5%.",
-  "sparse": "Solo tassi. Questo test z richiede almeno 10 visitatori convertiti e 10 non convertiti in ogni gruppo.",
+  "sparse": "Nessun test z. Ogni gruppo deve avere almeno 10 conversioni e 10 mancate conversioni, sia osservate sia attese con tassi di conversione uguali.",
   "count": "Inserisci un numero intero da 0 a 50000000 senza separatori.",
   "positive": "Inserisci almeno un visitatore.",
   "excess": "I visitatori convertiti non possono superare il totale dei visitatori.",

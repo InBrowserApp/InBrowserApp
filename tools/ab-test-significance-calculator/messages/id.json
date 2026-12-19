@@ -17,7 +17,7 @@
   "higher": "Tingkat konversi B lebih tinggi secara signifikan pada taraf 5%.",
   "lower": "Tingkat konversi B lebih rendah secara signifikan pada taraf 5%.",
   "uncertain": "Tidak ada perbedaan signifikan secara statistik pada taraf 5%.",
-  "sparse": "Hanya tingkat. Uji z ini memerlukan setidaknya 10 pengunjung yang berkonversi dan 10 yang tidak pada setiap kelompok.",
+  "sparse": "Uji z tidak dilakukan. Setiap kelompok memerlukan setidaknya 10 konversi dan 10 nonkonversi, baik pada jumlah teramati maupun yang diharapkan dengan asumsi tingkat konversi sama.",
   "count": "Masukkan bilangan bulat dari 0 hingga 50000000 tanpa pemisah.",
   "positive": "Masukkan setidaknya satu pengunjung.",
   "excess": "Pengunjung yang berkonversi tidak boleh melebihi total pengunjung.",

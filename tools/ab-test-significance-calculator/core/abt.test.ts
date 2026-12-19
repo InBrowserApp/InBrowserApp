@@ -17,6 +17,9 @@ test("requires 10 successes and failures per arm", () => {
     expect(compare(100, x, 100, 50).test).toBeNull()
     expect(compare(100, 50, 100, x).test).toBeNull()
   }
+  expect(compare(100, 10, 10000, 549).test).toBeNull()
+  expect(compare(10000, 9451, 100, 90).test).toBeNull()
+  expect(compare(100, 11, 10000, 999).test).not.toBeNull()
   expect(compare(20, 10, 20, 10).test?.p).toBe(1)
   expect(compare(10, 0, 10, 1).lift).toBeNull()
 })

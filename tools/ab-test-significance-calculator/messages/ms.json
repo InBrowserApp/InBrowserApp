@@ -17,7 +17,7 @@
   "higher": "Kadar penukaran B lebih tinggi secara signifikan pada aras 5%.",
   "lower": "Kadar penukaran B lebih rendah secara signifikan pada aras 5%.",
   "uncertain": "Tiada perbezaan signifikan secara statistik pada aras 5%.",
-  "sparse": "Kadar sahaja. Ujian z ini memerlukan sekurang-kurangnya 10 pelawat yang membuat penukaran dan 10 yang tidak dalam setiap kumpulan.",
+  "sparse": "Tiada ujian z. Setiap kumpulan memerlukan sekurang-kurangnya 10 penukaran dan 10 bukan penukaran, dalam kiraan yang diperhatikan dan yang dijangka di bawah andaian kadar penukaran sama.",
   "count": "Masukkan nombor bulat dari 0 hingga 50000000 tanpa pemisah.",
   "positive": "Masukkan sekurang-kurangnya seorang pelawat.",
   "excess": "Pelawat yang membuat penukaran tidak boleh melebihi jumlah pelawat.",
