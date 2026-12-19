@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "دائرة الوحدة التفاعلية",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "محوّل الوحدات",
     slug: "unit-converter",
   },

@@ -1,0 +1,14 @@
+{
+  "angle": "Winkel",
+  "radians": "Bogenmaß",
+  "degrees": "Grad",
+  "point": "Punkt (x, y)",
+  "diagram": "Einheitskreis mit Radius sowie horizontaler und vertikaler Projektion des ausgewählten Punktes.",
+  "hint": "Ziehe auf dem Kreis oder bewege den Regler in 1°-Schritten.",
+  "undefined": "Nicht definiert",
+  "table": "Häufige Winkel am Einheitskreis",
+  "choose": "Wähle einen Gradwert, um ihn auf dem Kreis anzuzeigen.",
+  "copy": "Werte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

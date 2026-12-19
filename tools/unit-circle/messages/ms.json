@@ -1,0 +1,14 @@
+{
+  "angle": "Sudut",
+  "radians": "Radian",
+  "degrees": "Darjah",
+  "point": "Titik (x, y)",
+  "diagram": "Bulatan unit dengan jejari serta unjuran mendatar dan menegak bagi titik terpilih.",
+  "hint": "Seret pada bulatan atau gerakkan peluncur dalam langkah 1°.",
+  "undefined": "Tidak ditakrif",
+  "table": "Sudut lazim pada bulatan unit",
+  "choose": "Pilih nilai darjah untuk memaparkannya pada bulatan.",
+  "copy": "Salin nilai",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

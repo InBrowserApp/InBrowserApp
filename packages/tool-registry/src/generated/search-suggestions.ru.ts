@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Интерактивная единичная окружность",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Конвертер единиц",
     slug: "unit-converter",
   },

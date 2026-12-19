@@ -1,0 +1,14 @@
+{
+  "angle": "Angolo",
+  "radians": "Radianti",
+  "degrees": "Gradi",
+  "point": "Punto (x, y)",
+  "diagram": "Circonferenza goniometrica con il raggio e le proiezioni orizzontale e verticale del punto selezionato.",
+  "hint": "Trascina sulla circonferenza o sposta il cursore a passi di 1°.",
+  "undefined": "Non definita",
+  "table": "Angoli comuni sulla circonferenza goniometrica",
+  "choose": "Seleziona un valore in gradi per mostrarlo sulla circonferenza.",
+  "copy": "Copia valori",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

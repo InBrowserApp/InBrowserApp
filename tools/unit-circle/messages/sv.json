@@ -1,0 +1,14 @@
+{
+  "angle": "Vinkel",
+  "radians": "Radianer",
+  "degrees": "Grader",
+  "point": "Punkt (x, y)",
+  "diagram": "Enhetscirkel med radien och det valda punktens horisontella och vertikala projektioner.",
+  "hint": "Dra på cirkeln eller flytta reglaget i steg om 1°.",
+  "undefined": "Odefinierad",
+  "table": "Vanliga vinklar på enhetscirkeln",
+  "choose": "Välj ett gradvärde för att visa det på cirkeln.",
+  "copy": "Kopiera värden",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

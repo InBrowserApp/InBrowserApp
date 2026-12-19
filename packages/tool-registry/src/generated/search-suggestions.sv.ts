@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Interaktiv enhetscirkel",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Enhetsomvandlare",
     slug: "unit-converter",
   },

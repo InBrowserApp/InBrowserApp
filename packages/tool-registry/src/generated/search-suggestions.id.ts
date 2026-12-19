@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Lingkaran Satuan Interaktif",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Konverter Satuan",
     slug: "unit-converter",
   },

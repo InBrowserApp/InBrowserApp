@@ -951,6 +951,7 @@
     "@tool/unicode-invisible-character-checker": "workspace:*",
     "@tool/unicode-normalizer": "workspace:*",
     "@tool/unicode-punycode-converter": "workspace:*",
+    "@tool/unit-circle": "workspace:*",
     "@tool/unit-converter": "workspace:*",
     "@tool/unit-price-calculator": "workspace:*",
     "@tool/unix-timestamp-converter": "workspace:*",

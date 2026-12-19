@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "互動式單位圓",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "單位換算器",
     slug: "unit-converter",
   },

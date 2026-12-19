@@ -1,0 +1,14 @@
+{
+  "angle": "Angle",
+  "radians": "Radians",
+  "degrees": "Degrés",
+  "point": "Point (x, y)",
+  "diagram": "Cercle trigonométrique avec le rayon et les projections horizontale et verticale du point choisi.",
+  "hint": "Faites glisser sur le cercle ou déplacez le curseur par pas de 1°.",
+  "undefined": "Non définie",
+  "table": "Angles usuels sur le cercle trigonométrique",
+  "choose": "Sélectionnez une valeur en degrés pour l’afficher sur le cercle.",
+  "copy": "Copier les valeurs",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

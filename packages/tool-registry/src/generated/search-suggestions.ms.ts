@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Bulatan Unit Interaktif",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Penukar Unit",
     slug: "unit-converter",
   },

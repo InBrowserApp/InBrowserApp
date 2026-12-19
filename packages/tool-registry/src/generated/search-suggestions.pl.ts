@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Interaktywny okrąg jednostkowy",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Konwerter jednostek",
     slug: "unit-converter",
   },

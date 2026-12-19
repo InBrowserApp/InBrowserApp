@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Etkileşimli Birim Çember",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "Birim Dönüştürücü",
     slug: "unit-converter",
   },

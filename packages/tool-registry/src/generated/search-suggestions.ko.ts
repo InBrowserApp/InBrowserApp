@@ -4724,6 +4724,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "대화형 단위원",
+    slug: "unit-circle",
+  },
+  {
+    category: "math",
     name: "단위 변환기",
     slug: "unit-converter",
   },

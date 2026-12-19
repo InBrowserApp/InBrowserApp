@@ -1,0 +1,14 @@
+{
+  "angle": "Kąt",
+  "radians": "Radiany",
+  "degrees": "Stopnie",
+  "point": "Punkt (x, y)",
+  "diagram": "Okrąg jednostkowy z promieniem oraz poziomym i pionowym rzutem wybranego punktu.",
+  "hint": "Przeciągnij punkt na okręgu lub przesuń suwak co 1°.",
+  "undefined": "Nieokreślony",
+  "table": "Typowe kąty na okręgu jednostkowym",
+  "choose": "Wybierz wartość w stopniach, aby pokazać ją na okręgu.",
+  "copy": "Kopiuj wartości",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

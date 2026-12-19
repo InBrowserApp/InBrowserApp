@@ -1,0 +1,14 @@
+{
+  "angle": "Açı",
+  "radians": "Radyan",
+  "degrees": "Derece",
+  "point": "Nokta (x, y)",
+  "diagram": "Seçili noktanın yarıçapını ve yatay ve dikey izdüşümlerini gösteren birim çember.",
+  "hint": "Çember üzerinde sürükleyin veya kaydırıcıyı 1° adımlarla hareket ettirin.",
+  "undefined": "Tanımsız",
+  "table": "Birim çemberde yaygın açılar",
+  "choose": "Çemberde göstermek için bir derece değeri seçin.",
+  "copy": "Değerleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

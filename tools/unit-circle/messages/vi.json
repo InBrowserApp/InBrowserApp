@@ -1,0 +1,14 @@
+{
+  "angle": "Góc",
+  "radians": "Radian",
+  "degrees": "Độ",
+  "point": "Điểm (x, y)",
+  "diagram": "Đường tròn đơn vị với bán kính và hình chiếu ngang, dọc của điểm đã chọn.",
+  "hint": "Kéo trên đường tròn hoặc di chuyển thanh trượt theo bước 1°.",
+  "undefined": "Không xác định",
+  "table": "Các góc thường gặp trên đường tròn đơn vị",
+  "choose": "Chọn giá trị độ để hiện trên đường tròn.",
+  "copy": "Sao chép giá trị",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
