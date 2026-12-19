@@ -3908,6 +3908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "text",
+    name: "Test de vitesse de lecture",
+    slug: "reading-speed-test",
+  },
+  {
     category: "math",
     name: "Calculateur de quantités pour recettes",
     slug: "recipe-scaler",

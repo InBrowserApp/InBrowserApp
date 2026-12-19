@@ -1,0 +1,97 @@
+{
+  "intro": "Baca dengan kecepatan biasa. Pengatur waktu berhenti sebelum tiga pertanyaan pemahaman.",
+  "start": "Mulai membaca",
+  "finish": "Selesai membaca",
+  "cancel": "Batal",
+  "next": "Bacaan lain",
+  "retry": "Coba lagi",
+  "check": "Periksa jawaban",
+  "quiz": "Apa yang Anda ingat?",
+  "quizHint": "Waktu berhenti. Pilih satu jawaban untuk setiap pertanyaan.",
+  "result": "Hasil Anda",
+  "score": "Jawaban benar",
+  "words": "Kata",
+  "characters": "Karakter tanpa spasi",
+  "wpm": "Kata per menit",
+  "cpm": "Karakter per menit",
+  "time": "Waktu membaca",
+  "seconds": "detik",
+  "correct": "Benar",
+  "answer": "Jawaban benar",
+  "yours": "Jawaban Anda",
+  "unsupported": "Tes ini memerlukan browser yang mendukung Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Pemberhentian terakhir",
+      "paragraphs": [
+        "Setiap Rabu, van biru membawa buku perpustakaan ke tiga desa di tepi danau. Di pemberhentian terakhir, di depan bioskop lama, sopir biasanya melihat enam orang yang sama menunggu. Sam, pustakawan, bertanya-tanya mengapa sedikit anak datang. Sekolah hanya berjarak beberapa menit berjalan kaki.",
+        "Suatu sore gerbang rusak menunda van dua puluh menit. Saat Sam membuka pintu, sekelompok anak berlari melintasi alun-alun sambil membawa tas sekolah. Pada Rabu biasa, van sudah pergi sesaat sebelum pelajaran terakhir mereka selesai.",
+        "Sam tidak dapat menahan sopir lebih lama. Van harus kembali ke kota untuk pengiriman malam. Sebagai gantinya, Sam bertanya kepada desa pertama apakah urutan pemberhentian tepi danau bisa dibalik. Desa pertama mengadakan pasar mingguan pada pagi hari dan ingin tetap dikunjungi lebih awal.",
+        "Akhirnya sopir mempertahankan pemberhentian pertama dan menukar dua lainnya. Kini van tiba di bioskop saat istirahat makan siang yang panjang. Dalam sebulan, van membutuhkan rak tambahan untuk buku yang dikembalikan anak-anak."
+      ],
+      "questions": [
+        {
+          "prompt": "Apa yang menunda van?",
+          "options": ["Pasar ramai", "Gerbang rusak", "Pengiriman terlambat"],
+          "correct": 1
+        },
+        {
+          "prompt": "Mengapa anak-anak biasanya tidak datang?",
+          "options": [
+            "Mereka masih di kelas.",
+            "Mereka tinggal di seberang danau.",
+            "Mereka berada di pasar."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Perubahan apa yang akhirnya berhasil?",
+          "options": [
+            "Menambah pemberhentian keempat",
+            "Memindahkan pasar",
+            "Menukar pemberhentian kedua dan ketiga"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Tempat lebih sejuk bagi bibit",
+      "paragraphs": [
+        "Para pekebun di rumah kaca lingkungan melihat tanaman muda dekat dinding barat sering layu menjelang sore. Tanah dalam pot masih terasa lembap. Sebelum mengubah jadwal penyiraman, mereka memutuskan mengukur panas yang mencapai tanaman.",
+        "Mereka meletakkan termometer pada masing-masing dari dua bangku yang berjarak sama dari kaca. Di atas satu bangku mereka membentangkan kain berwarna pucat; bangku lain dibiarkan terbuka. Setiap hari selama seminggu, relawan mencatat kedua suhu pada tengah hari dan pukul empat.",
+        "Saat tengah hari hampir tidak ada perbedaan. Pada pukul empat, bangku tertutup biasanya beberapa derajat lebih sejuk. Pekebun menukar termometer dan mengulangi pengukuran untuk memeriksa apakah salah satu alat membaca terlalu rendah. Bacaan lebih sejuk tetap berada di bawah kain.",
+        "Tim memasang tirai yang bisa ditarik menutupi dinding barat setelah makan siang. Pada pagi hari tirai tetap tergulung agar tanaman mendapat banyak cahaya. Mereka juga mempertahankan jadwal penyiraman lama dan mengamati bibit selama seminggu lagi."
+      ],
+      "questions": [
+        {
+          "prompt": "Apa yang mereka amati tentang tanah?",
+          "options": [
+            "Tanah retak.",
+            "Tanah sangat dingin.",
+            "Tanah masih lembap."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Mengapa termometer ditukar?",
+          "options": [
+            "Untuk memeriksa alat",
+            "Untuk mendapat sinar pagi",
+            "Untuk menambah ruang pot"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Apa keputusan setelah makan siang?",
+          "options": [
+            "Menyiram bibit lagi",
+            "Menarik tirai di dinding barat",
+            "Memindahkan bangku keluar"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

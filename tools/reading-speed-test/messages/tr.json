@@ -1,0 +1,101 @@
+{
+  "intro": "Her zamanki hızınızda okuyun. Sayaç, üç anlama sorusundan önce durur.",
+  "start": "Okumaya başla",
+  "finish": "Okumayı bitirdim",
+  "cancel": "İptal",
+  "next": "Diğer metin",
+  "retry": "Tekrar dene",
+  "check": "Yanıtları kontrol et",
+  "quiz": "Neler hatırlıyorsunuz?",
+  "quizHint": "Sayaç durdu. Her soru için bir yanıt seçin.",
+  "result": "Sonuçlarınız",
+  "score": "Doğru yanıtlar",
+  "words": "Kelime",
+  "characters": "Boşluksuz karakter",
+  "wpm": "Dakikadaki kelime",
+  "cpm": "Dakikadaki karakter",
+  "time": "Okuma süresi",
+  "seconds": "sn",
+  "correct": "Doğru",
+  "answer": "Doğru yanıt",
+  "yours": "Yanıtınız",
+  "unsupported": "Bu test Intl.Segmenter destekleyen bir tarayıcı gerektirir.",
+  "passages": [
+    {
+      "title": "Güzergâhın son durağı",
+      "paragraphs": [
+        "Her çarşamba mavi bir minibüs, göl kıyısındaki üç köye kütüphane kitapları getirirdi. Son durakta, eski sinemanın önünde, sürücü genellikle aynı altı kişiyi beklerken bulurdu. Kütüphane görevlisi Sam, neden bu kadar az çocuk geldiğini merak ediyordu. Okul kısa bir yürüyüş mesafesindeydi.",
+        "Bir öğleden sonra kırık bir kapı minibüsü yirmi dakika geciktirdi. Sam kapıları açtığında bir grup çocuk, okul çantaları hâlâ üzerlerinde, meydanı koşarak geçti. Normal bir çarşambada minibüs, son dersleri bitmeden hemen önce ayrılmış olurdu.",
+        "Sam sürücüyü daha geç saate kadar tutamazdı. Minibüsün akşam teslimatı için şehre dönmesi gerekiyordu. Bunun yerine ilk köye, kütüphanenin göl kıyısındaki durakları ters sırayla ziyaret edip edemeyeceğini sordu. İlk köyün haftalık pazarı sabah kuruluyordu ve köy erken ziyareti korumak istiyordu.",
+        "Sonunda sürücü ilk durağı koruyup diğer ikisinin sırasını değiştirdi. Böylece minibüs sinemaya uzun öğle arasında ulaştı. Bir ay içinde çocukların iade ettiği kitaplar için ek bir raf gerekti."
+      ],
+      "questions": [
+        {
+          "prompt": "Bir öğleden sonra minibüsü ne geciktirdi?",
+          "options": [
+            "Kalabalık bir pazar",
+            "Kırık bir kapı",
+            "Geciken bir teslimat"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Çocuklar genellikle neden gelmiyordu?",
+          "options": [
+            "Hâlâ dersteydiler.",
+            "Gölün karşısında yaşıyorlardı.",
+            "Pazardaydılar."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Sonunda hangi değişiklik işe yaradı?",
+          "options": [
+            "Dördüncü durak eklemek",
+            "Pazarın yerini değiştirmek",
+            "İkinci ve üçüncü durakların sırasını değiştirmek"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Fideler için daha serin bir yer",
+      "paragraphs": [
+        "Bir mahalle serasındaki bahçıvanlar, batı duvarı yakınındaki genç bitkilerin öğleden sonra geç saatlerde sık sık solduğunu fark etti. Saksılardaki toprak hâlâ nemliydi. Sulama saatlerini değiştirmeden önce bitkilere ne kadar ısı ulaştığını öğrenmeye karar verdiler.",
+        "İki tezgâhın her birine birer termometre koydular. İkisi de cama aynı uzaklıktaydı. Bir tezgâhın üzerine açık renkli bir kumaş şeridi gerdiler. Diğerini açık bıraktılar. Bir gönüllü bir hafta boyunca her gün iki sıcaklığı öğlen ve tekrar saat dörtte kaydetti.",
+        "Öğlen pek fark yoktu. Saat dörtte örtülü tezgâh genellikle birkaç derece daha serindi. Bahçıvanlar, araçlardan birinin düşük ölçüp ölçmediğini kontrol etmek için termometrelerin yerini değiştirip ölçümleri tekrarladı. Daha serin ölçümler kumaşın olduğu yerde kaldı.",
+        "Ekip, öğle yemeğinden sonra batı duvarının önüne çekilebilen bir perde taktı. Bitkilerin bol ışık alması için sabahları perdeyi sarılı tuttular. Eski sulama saatlerini de koruyup fideleri bir hafta daha izlediler."
+      ],
+      "questions": [
+        {
+          "prompt": "Bahçıvanlar toprak hakkında ne fark etti?",
+          "options": [
+            "Çatlamıştı.",
+            "Alışılmadık derecede soğuktu.",
+            "Hâlâ nemliydi."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Termometrelerin yerini neden değiştirdiler?",
+          "options": [
+            "Araçları kontrol etmek için",
+            "Sabah güneşini yakalamak için",
+            "Daha fazla saksıya yer açmak için"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Öğle yemeğinden sonra ne yapmaya karar verdiler?",
+          "options": [
+            "Fideleri yeniden sulamak",
+            "Batı duvarının önüne perde çekmek",
+            "Tezgâhları dışarı taşımak"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

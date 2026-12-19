@@ -103718,6 +103718,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mouse-tester", "keyboard-tester", "refresh-rate-test"],
   },
   {
+    slug: "reading-speed-test",
+    category: "text",
+    icon: "book-open",
+    tags: [
+      "reading speed test",
+      "WPM",
+      "words per minute",
+      "reading comprehension",
+      "reading practice",
+      "characters per minute",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار سرعة القراءة",
+        description:
+          "اقرأ نصًا قصيرًا مع توقيت، ثم أجب عن ثلاثة أسئلة للفهم. شاهد الكلمات والأحرف في الدقيقة منفصلة عن نتيجة الأسئلة.",
+      },
+      de: {
+        name: "Lesegeschwindigkeitstest",
+        description:
+          "Lies einen kurzen Text auf Zeit und beantworte drei Verständnisfragen. Sieh Wörter und Zeichen pro Minute getrennt von deinem Frageergebnis.",
+      },
+      en: {
+        name: "Reading Speed Test",
+        description:
+          "Time your reading with a short passage, then check comprehension with three questions. See your words and characters per minute separately from your quiz score.",
+      },
+      es: {
+        name: "Prueba de velocidad de lectura",
+        description:
+          "Cronometra tu lectura con un texto breve y comprueba tu comprensión con tres preguntas. Consulta las palabras y caracteres por minuto por separado de la puntuación del cuestionario.",
+      },
+      fr: {
+        name: "Test de vitesse de lecture",
+        description:
+          "Chronométrez votre lecture d’un court texte, puis vérifiez votre compréhension avec trois questions. Consultez les mots et caractères par minute séparément du score au questionnaire.",
+      },
+      he: {
+        name: "מבחן מהירות קריאה",
+        description:
+          "מדדו קריאה של קטע קצר ובדקו הבנה בשלוש שאלות. הציגו מילים ותווים לדקה בנפרד מציון השאלון.",
+      },
+      hi: {
+        name: "पढ़ने की गति का परीक्षण",
+        description:
+          "छोटा पाठ पढ़ने में समय लें, फिर तीन सवालों से समझ जाँचें। शब्द और अक्षर प्रति मिनट को क्विज़ स्कोर से अलग देखें।",
+      },
+      id: {
+        name: "Tes Kecepatan Membaca",
+        description:
+          "Ukur waktu membaca bacaan pendek, lalu jawab tiga pertanyaan pemahaman. Lihat kata dan karakter per menit terpisah dari skor kuis.",
+      },
+      it: {
+        name: "Test di velocità di lettura",
+        description:
+          "Cronometra la lettura di un breve brano e verifica la comprensione con tre domande. Visualizza parole e caratteri al minuto separatamente dal punteggio del quiz.",
+      },
+      ja: {
+        name: "読書速度テスト",
+        description:
+          "短い文章を読んで時間を計り、3問で理解度を確認。毎分の単語数と文字数をクイズの得点とは別に表示します。",
+      },
+      ko: {
+        name: "읽기 속도 테스트",
+        description:
+          "짧은 글을 읽는 시간을 재고 세 문제로 이해도를 확인하세요. 분당 단어와 문자 수를 퀴즈 점수와 별도로 표시합니다.",
+      },
+      ms: {
+        name: "Ujian Kelajuan Membaca",
+        description:
+          "Ukur masa membaca petikan pendek, kemudian jawab tiga soalan kefahaman. Lihat perkataan dan aksara seminit berasingan daripada skor kuiz.",
+      },
+      nl: {
+        name: "Leessnelheidstest",
+        description:
+          "Lees een korte tekst op tijd en beantwoord drie begripsvragen. Bekijk woorden en tekens per minuut afzonderlijk van je quizscore.",
+      },
+      no: {
+        name: "Test av lesehastighet",
+        description:
+          "Ta tiden på en kort tekst og svar deretter på tre forståelsesspørsmål. Se ord og tegn per minutt separat fra spørsmålsresultatet.",
+      },
+      pl: {
+        name: "Test szybkości czytania",
+        description:
+          "Przeczytaj krótki tekst na czas, a następnie odpowiedz na trzy pytania. Zobacz liczbę słów i znaków na minutę osobno od wyniku pytań.",
+      },
+      pt: {
+        name: "Teste de velocidade de leitura",
+        description:
+          "Cronometre a leitura de um texto curto e confira a compreensão com três perguntas. Veja palavras e caracteres por minuto separadamente da pontuação do questionário.",
+      },
+      ru: {
+        name: "Тест скорости чтения",
+        description:
+          "Прочитайте короткий текст на время и ответьте на три вопроса. Посмотрите число слов и символов в минуту отдельно от результата вопросов.",
+      },
+      sv: {
+        name: "Test av läshastighet",
+        description:
+          "Läs en kort text på tid och svara sedan på tre läsförståelsefrågor. Se ord och tecken per minut separat från frågeresultatet.",
+      },
+      th: {
+        name: "ทดสอบความเร็วในการอ่าน",
+        description:
+          "จับเวลาอ่านบทความสั้นและตอบคำถามสามข้อ ดูจำนวนคำและตัวอักษรต่อนาทีแยกจากคะแนนความเข้าใจ",
+      },
+      tr: {
+        name: "Okuma Hızı Testi",
+        description:
+          "Kısa bir metinle okuma sürenizi ölçün, ardından üç soruyla anladıklarınızı kontrol edin. Dakikadaki kelime ve karakter sayısını soru puanından ayrı görün.",
+      },
+      vi: {
+        name: "Kiểm tra tốc độ đọc",
+        description:
+          "Đọc một đoạn ngắn có bấm giờ rồi trả lời ba câu hỏi. Xem số từ và ký tự mỗi phút tách biệt với điểm hiểu bài.",
+      },
+      "zh-CN": {
+        name: "阅读速度测试",
+        description:
+          "阅读短文并计时，再用三道题检查理解。分别查看每分钟词数、字符数和答题得分。",
+      },
+      "zh-TW": {
+        name: "閱讀速度測試",
+        description:
+          "閱讀短文並計時，再用三道題檢查理解。分別查看每分鐘詞數、字元數和答題得分。",
+      },
+    },
+    relatedTools: ["text-statistics", "typing-speed-test", "flashcard-maker"],
+  },
+  {
     slug: "recipe-scaler",
     category: "math",
     icon: "scale",
@@ -241393,6 +241524,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester", "keyboard-tester", "refresh-rate-test"],
+  },
+  "reading-speed-test": {
+    slug: "reading-speed-test",
+    category: "text",
+    icon: "book-open",
+    tags: [
+      "reading speed test",
+      "WPM",
+      "words per minute",
+      "reading comprehension",
+      "reading practice",
+      "characters per minute",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار سرعة القراءة",
+        description:
+          "اقرأ نصًا قصيرًا مع توقيت، ثم أجب عن ثلاثة أسئلة للفهم. شاهد الكلمات والأحرف في الدقيقة منفصلة عن نتيجة الأسئلة.",
+      },
+      de: {
+        name: "Lesegeschwindigkeitstest",
+        description:
+          "Lies einen kurzen Text auf Zeit und beantworte drei Verständnisfragen. Sieh Wörter und Zeichen pro Minute getrennt von deinem Frageergebnis.",
+      },
+      en: {
+        name: "Reading Speed Test",
+        description:
+          "Time your reading with a short passage, then check comprehension with three questions. See your words and characters per minute separately from your quiz score.",
+      },
+      es: {
+        name: "Prueba de velocidad de lectura",
+        description:
+          "Cronometra tu lectura con un texto breve y comprueba tu comprensión con tres preguntas. Consulta las palabras y caracteres por minuto por separado de la puntuación del cuestionario.",
+      },
+      fr: {
+        name: "Test de vitesse de lecture",
+        description:
+          "Chronométrez votre lecture d’un court texte, puis vérifiez votre compréhension avec trois questions. Consultez les mots et caractères par minute séparément du score au questionnaire.",
+      },
+      he: {
+        name: "מבחן מהירות קריאה",
+        description:
+          "מדדו קריאה של קטע קצר ובדקו הבנה בשלוש שאלות. הציגו מילים ותווים לדקה בנפרד מציון השאלון.",
+      },
+      hi: {
+        name: "पढ़ने की गति का परीक्षण",
+        description:
+          "छोटा पाठ पढ़ने में समय लें, फिर तीन सवालों से समझ जाँचें। शब्द और अक्षर प्रति मिनट को क्विज़ स्कोर से अलग देखें।",
+      },
+      id: {
+        name: "Tes Kecepatan Membaca",
+        description:
+          "Ukur waktu membaca bacaan pendek, lalu jawab tiga pertanyaan pemahaman. Lihat kata dan karakter per menit terpisah dari skor kuis.",
+      },
+      it: {
+        name: "Test di velocità di lettura",
+        description:
+          "Cronometra la lettura di un breve brano e verifica la comprensione con tre domande. Visualizza parole e caratteri al minuto separatamente dal punteggio del quiz.",
+      },
+      ja: {
+        name: "読書速度テスト",
+        description:
+          "短い文章を読んで時間を計り、3問で理解度を確認。毎分の単語数と文字数をクイズの得点とは別に表示します。",
+      },
+      ko: {
+        name: "읽기 속도 테스트",
+        description:
+          "짧은 글을 읽는 시간을 재고 세 문제로 이해도를 확인하세요. 분당 단어와 문자 수를 퀴즈 점수와 별도로 표시합니다.",
+      },
+      ms: {
+        name: "Ujian Kelajuan Membaca",
+        description:
+          "Ukur masa membaca petikan pendek, kemudian jawab tiga soalan kefahaman. Lihat perkataan dan aksara seminit berasingan daripada skor kuiz.",
+      },
+      nl: {
+        name: "Leessnelheidstest",
+        description:
+          "Lees een korte tekst op tijd en beantwoord drie begripsvragen. Bekijk woorden en tekens per minuut afzonderlijk van je quizscore.",
+      },
+      no: {
+        name: "Test av lesehastighet",
+        description:
+          "Ta tiden på en kort tekst og svar deretter på tre forståelsesspørsmål. Se ord og tegn per minutt separat fra spørsmålsresultatet.",
+      },
+      pl: {
+        name: "Test szybkości czytania",
+        description:
+          "Przeczytaj krótki tekst na czas, a następnie odpowiedz na trzy pytania. Zobacz liczbę słów i znaków na minutę osobno od wyniku pytań.",
+      },
+      pt: {
+        name: "Teste de velocidade de leitura",
+        description:
+          "Cronometre a leitura de um texto curto e confira a compreensão com três perguntas. Veja palavras e caracteres por minuto separadamente da pontuação do questionário.",
+      },
+      ru: {
+        name: "Тест скорости чтения",
+        description:
+          "Прочитайте короткий текст на время и ответьте на три вопроса. Посмотрите число слов и символов в минуту отдельно от результата вопросов.",
+      },
+      sv: {
+        name: "Test av läshastighet",
+        description:
+          "Läs en kort text på tid och svara sedan på tre läsförståelsefrågor. Se ord och tecken per minut separat från frågeresultatet.",
+      },
+      th: {
+        name: "ทดสอบความเร็วในการอ่าน",
+        description:
+          "จับเวลาอ่านบทความสั้นและตอบคำถามสามข้อ ดูจำนวนคำและตัวอักษรต่อนาทีแยกจากคะแนนความเข้าใจ",
+      },
+      tr: {
+        name: "Okuma Hızı Testi",
+        description:
+          "Kısa bir metinle okuma sürenizi ölçün, ardından üç soruyla anladıklarınızı kontrol edin. Dakikadaki kelime ve karakter sayısını soru puanından ayrı görün.",
+      },
+      vi: {
+        name: "Kiểm tra tốc độ đọc",
+        description:
+          "Đọc một đoạn ngắn có bấm giờ rồi trả lời ba câu hỏi. Xem số từ và ký tự mỗi phút tách biệt với điểm hiểu bài.",
+      },
+      "zh-CN": {
+        name: "阅读速度测试",
+        description:
+          "阅读短文并计时，再用三道题检查理解。分别查看每分钟词数、字符数和答题得分。",
+      },
+      "zh-TW": {
+        name: "閱讀速度測試",
+        description:
+          "閱讀短文並計時，再用三道題檢查理解。分別查看每分鐘詞數、字元數和答題得分。",
+      },
+    },
+    relatedTools: ["text-statistics", "typing-speed-test", "flashcard-maker"],
   },
   "recipe-scaler": {
     slug: "recipe-scaler",

@@ -1,0 +1,4 @@
+{
+  "name": "Test di velocità di lettura",
+  "description": "Cronometra la lettura di un breve brano e verifica la comprensione con tre domande. Visualizza parole e caratteri al minuto separatamente dal punteggio del quiz."
+}

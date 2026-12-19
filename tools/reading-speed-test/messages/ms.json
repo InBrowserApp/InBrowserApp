@@ -1,0 +1,97 @@
+{
+  "intro": "Baca pada kelajuan biasa. Pemasa berhenti sebelum tiga soalan kefahaman.",
+  "start": "Mula membaca",
+  "finish": "Selesai membaca",
+  "cancel": "Batal",
+  "next": "Petikan lain",
+  "retry": "Cuba lagi",
+  "check": "Semak jawapan",
+  "quiz": "Apa yang anda ingat?",
+  "quizHint": "Pemasa telah berhenti. Pilih satu jawapan bagi setiap soalan.",
+  "result": "Keputusan anda",
+  "score": "Jawapan betul",
+  "words": "Perkataan",
+  "characters": "Aksara tanpa ruang",
+  "wpm": "Perkataan seminit",
+  "cpm": "Aksara seminit",
+  "time": "Masa membaca",
+  "seconds": "saat",
+  "correct": "Betul",
+  "answer": "Jawapan betul",
+  "yours": "Jawapan anda",
+  "unsupported": "Ujian ini memerlukan pelayar yang menyokong Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Hentian terakhir laluan",
+      "paragraphs": [
+        "Setiap hari Rabu, sebuah van biru membawa buku perpustakaan ke tiga kampung di tepi tasik. Di hentian terakhir di luar pawagam lama, pemandu biasanya menemui enam orang yang sama menunggu. Pustakawan Sam tertanya-tanya mengapa begitu sedikit kanak-kanak datang. Sekolah hanya tidak jauh berjalan kaki.",
+        "Pada suatu petang, pagar rosak menyebabkan van lewat dua puluh minit. Apabila Sam membuka pintu, sekumpulan kanak-kanak berlari melintasi dataran sambil membawa beg sekolah. Pada hari Rabu biasa, van sudah beredar sejurus sebelum kelas terakhir mereka tamat.",
+        "Sam tidak dapat menahan pemandu lebih lama. Van perlu kembali ke bandar untuk penghantaran malam. Sebaliknya, Sam bertanya kepada kampung pertama sama ada hentian tepi tasik boleh dilawati dalam urutan terbalik. Pasar mingguan kampung pertama diadakan pada pagi hari dan mereka mahu mengekalkan lawatan awal.",
+        "Akhirnya pemandu mengekalkan hentian pertama dan menukar dua hentian lain. Kini van sampai ke pawagam semasa rehat makan tengah hari yang panjang. Dalam sebulan, van memerlukan rak tambahan untuk buku yang dipulangkan oleh kanak-kanak."
+      ],
+      "questions": [
+        {
+          "prompt": "Apa yang melambatkan van?",
+          "options": ["Pasar yang sibuk", "Pagar rosak", "Penghantaran lewat"],
+          "correct": 1
+        },
+        {
+          "prompt": "Mengapa kanak-kanak biasanya tiada?",
+          "options": [
+            "Mereka masih di kelas.",
+            "Mereka tinggal di seberang tasik.",
+            "Mereka berada di pasar."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Perubahan apakah yang akhirnya berjaya?",
+          "options": [
+            "Menambah hentian keempat",
+            "Memindahkan pasar",
+            "Menukar hentian kedua dan ketiga"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Tempat lebih sejuk untuk anak pokok",
+      "paragraphs": [
+        "Tukang kebun di rumah hijau kejiranan mendapati pokok muda berhampiran dinding barat sering layu menjelang petang. Tanah dalam pasu masih lembap. Sebelum mengubah jadual penyiraman, mereka memutuskan untuk mengetahui jumlah haba yang sampai kepada pokok.",
+        "Mereka meletakkan termometer pada setiap satu daripada dua bangku yang sama jaraknya dari kaca. Di atas satu bangku mereka membentangkan kain cerah dan membiarkan satu lagi terbuka. Setiap hari selama seminggu, sukarelawan mencatat kedua-dua suhu pada tengah hari dan sekali lagi pada pukul empat.",
+        "Pada tengah hari perbezaannya kecil. Menjelang pukul empat, bangku berbumbung kain biasanya beberapa darjah lebih sejuk. Tukang kebun menukar termometer dan mengulangi ukuran untuk memeriksa sama ada satu alat memberikan bacaan rendah. Bacaan lebih sejuk tetap bersama kain.",
+        "Pasukan memasang tirai yang boleh ditarik merentasi dinding barat selepas makan tengah hari. Pada pagi hari tirai digulung supaya pokok mendapat cahaya yang cukup. Mereka juga mengekalkan jadual penyiraman lama dan memerhatikan anak pokok selama seminggu lagi."
+      ],
+      "questions": [
+        {
+          "prompt": "Apa yang mereka perhatikan tentang tanah?",
+          "options": [
+            "Tanah merekah.",
+            "Tanah sangat sejuk.",
+            "Tanah masih lembap."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Mengapa mereka menukar termometer?",
+          "options": [
+            "Untuk memeriksa alat",
+            "Untuk mendapat cahaya pagi",
+            "Untuk menyediakan ruang pasu"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Apa yang diputuskan selepas makan tengah hari?",
+          "options": [
+            "Menyiram anak pokok lagi",
+            "Menarik tirai pada dinding barat",
+            "Memindahkan bangku ke luar"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

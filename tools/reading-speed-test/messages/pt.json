@@ -1,0 +1,101 @@
+{
+  "intro": "Leia no seu ritmo habitual. O cronômetro para antes das três perguntas de compreensão.",
+  "start": "Começar a ler",
+  "finish": "Terminei de ler",
+  "cancel": "Cancelar",
+  "next": "Outro texto",
+  "retry": "Tentar novamente",
+  "check": "Conferir respostas",
+  "quiz": "O que você lembra?",
+  "quizHint": "O cronômetro parou. Escolha uma resposta para cada pergunta.",
+  "result": "Seus resultados",
+  "score": "Respostas corretas",
+  "words": "Palavras",
+  "characters": "Caracteres sem espaços",
+  "wpm": "Palavras por minuto",
+  "cpm": "Caracteres por minuto",
+  "time": "Tempo de leitura",
+  "seconds": "s",
+  "correct": "Correto",
+  "answer": "Resposta correta",
+  "yours": "Sua resposta",
+  "unsupported": "Este teste precisa de um navegador com suporte a Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "A última parada do percurso",
+      "paragraphs": [
+        "Toda quarta-feira, uma van azul levava livros da biblioteca a três vilarejos à beira do lago. Na última parada, em frente ao antigo cinema, o motorista costumava encontrar as mesmas seis pessoas esperando. Sam, responsável pela biblioteca, se perguntava por que tão poucas crianças apareciam. A escola ficava a uma curta caminhada.",
+        "Certa tarde, um portão quebrado atrasou a van em vinte minutos. Quando Sam abriu as portas, um grupo de crianças atravessou a praça correndo, ainda com as mochilas. Em uma quarta-feira comum, a van teria partido pouco antes do fim da última aula delas.",
+        "Sam não podia manter o motorista fora por mais tempo. A van precisava voltar à cidade para uma entrega à noite. Em vez disso, perguntou ao primeiro vilarejo se a biblioteca poderia visitar as paradas do lago em ordem inversa. O primeiro vilarejo realizava sua feira semanal pela manhã e queria manter a visita cedo.",
+        "No fim, o motorista manteve a primeira parada e trocou as outras duas. Agora a van chegava ao cinema durante o longo intervalo de almoço. Em um mês, foi necessária uma prateleira extra para os livros devolvidos pelas crianças."
+      ],
+      "questions": [
+        {
+          "prompt": "O que atrasou a van certa tarde?",
+          "options": [
+            "Uma feira movimentada",
+            "Um portão quebrado",
+            "Uma entrega atrasada"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Por que as crianças geralmente não apareciam?",
+          "options": [
+            "Ainda estavam na aula.",
+            "Moravam do outro lado do lago.",
+            "Estavam na feira."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Qual mudança finalmente funcionou?",
+          "options": [
+            "Adicionar uma quarta parada",
+            "Mudar a feira de lugar",
+            "Trocar a segunda e a terceira paradas"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Um lugar mais fresco para as mudas",
+      "paragraphs": [
+        "Os jardineiros de uma estufa do bairro perceberam que as plantas jovens perto da parede oeste costumavam murchar no fim da tarde. A terra dos vasos ainda estava úmida. Antes de mudar os horários de rega, decidiram descobrir quanto calor chegava às plantas.",
+        "Colocaram um termômetro em cada uma de duas bancadas, ambas à mesma distância do vidro. Sobre uma delas estenderam uma faixa de tecido claro. A outra ficou descoberta. Todos os dias, durante uma semana, uma pessoa voluntária registrou as duas temperaturas ao meio-dia e novamente às quatro.",
+        "Ao meio-dia havia pouca diferença. Às quatro, a bancada coberta geralmente estava vários graus mais fresca. Os jardineiros trocaram os termômetros de lugar e repetiram as medições para verificar se um instrumento marcava menos. As leituras mais baixas continuaram junto ao tecido.",
+        "A equipe instalou uma cortina que podia ser puxada diante da parede oeste depois do almoço. Pela manhã, ela ficava enrolada para que as plantas ainda recebessem bastante luz. A equipe também manteve os horários de rega e observou as mudas por mais uma semana."
+      ],
+      "questions": [
+        {
+          "prompt": "O que os jardineiros notaram sobre a terra?",
+          "options": [
+            "Estava rachada.",
+            "Estava incomumente fria.",
+            "Ainda estava úmida."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Por que trocaram os termômetros de lugar?",
+          "options": [
+            "Para verificar os instrumentos",
+            "Para aproveitar o sol da manhã",
+            "Para abrir espaço para mais vasos"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "O que decidiram fazer depois do almoço?",
+          "options": [
+            "Regar as mudas novamente",
+            "Puxar uma cortina diante da parede oeste",
+            "Levar as bancadas para fora"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

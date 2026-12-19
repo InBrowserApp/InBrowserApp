@@ -1,0 +1,101 @@
+{
+  "intro": "Leggi al tuo ritmo abituale. Il timer si ferma prima delle tre domande di comprensione.",
+  "start": "Inizia a leggere",
+  "finish": "Lettura terminata",
+  "cancel": "Annulla",
+  "next": "Altro brano",
+  "retry": "Riprova",
+  "check": "Controlla risposte",
+  "quiz": "Cosa ricordi?",
+  "quizHint": "Il timer è fermo. Scegli una risposta per ogni domanda.",
+  "result": "I tuoi risultati",
+  "score": "Risposte corrette",
+  "words": "Parole",
+  "characters": "Caratteri senza spazi",
+  "wpm": "Parole al minuto",
+  "cpm": "Caratteri al minuto",
+  "time": "Tempo di lettura",
+  "seconds": "s",
+  "correct": "Corretto",
+  "answer": "Risposta corretta",
+  "yours": "La tua risposta",
+  "unsupported": "Questo test richiede un browser con supporto Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "L’ultima fermata del percorso",
+      "paragraphs": [
+        "Ogni mercoledì un furgone blu portava libri della biblioteca a tre paesi lungo il lago. All’ultima fermata, davanti al vecchio cinema, l’autista trovava di solito le stesse sei persone in attesa. Sam, responsabile della biblioteca, si chiedeva perché arrivassero così pochi bambini. La scuola era a pochi minuti a piedi.",
+        "Un pomeriggio un cancello rotto ritardò il furgone di venti minuti. Quando Sam aprì le porte, un gruppo di bambini attraversò la piazza di corsa, ancora con gli zaini. In un normale mercoledì il furgone sarebbe partito poco prima della fine della loro ultima lezione.",
+        "Sam non poteva trattenere l’autista più a lungo: il furgone doveva tornare in città per una consegna serale. Chiese invece al primo paese se la biblioteca potesse visitare le fermate sul lago in ordine inverso. Il primo paese teneva il mercato settimanale al mattino e voleva mantenere la visita anticipata.",
+        "Alla fine l’autista mantenne la prima fermata e scambiò le altre due. Così il furgone raggiungeva il cinema durante la lunga pausa pranzo. Nel giro di un mese servì uno scaffale in più per i libri restituiti dai bambini."
+      ],
+      "questions": [
+        {
+          "prompt": "Cosa ritardò il furgone un pomeriggio?",
+          "options": [
+            "Un mercato affollato",
+            "Un cancello rotto",
+            "Una consegna in ritardo"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Perché di solito i bambini erano assenti?",
+          "options": [
+            "Erano ancora in classe.",
+            "Vivevano dall’altra parte del lago.",
+            "Erano al mercato."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Quale cambiamento funzionò alla fine?",
+          "options": [
+            "Aggiungere una quarta fermata",
+            "Spostare il mercato",
+            "Scambiare la seconda e la terza fermata"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Un posto più fresco per le piantine",
+      "paragraphs": [
+        "I giardinieri di una serra di quartiere notarono che le giovani piante vicino alla parete ovest spesso appassivano nel tardo pomeriggio. La terra nei vasi era ancora umida. Prima di cambiare gli orari di irrigazione decisero di capire quanto calore raggiungesse le piante.",
+        "Misero un termometro su ciascuno di due banchi, entrambi alla stessa distanza dal vetro. Sopra uno tesero una striscia di tessuto chiaro; lasciarono l’altro scoperto. Ogni giorno per una settimana una persona volontaria registrò entrambe le temperature a mezzogiorno e di nuovo alle quattro.",
+        "A mezzogiorno c’era poca differenza. Alle quattro il banco coperto era di solito più fresco di diversi gradi. I giardinieri scambiarono i termometri e ripeterono le misurazioni per verificare se uno strumento segnasse troppo poco. Le temperature più basse rimasero associate al tessuto.",
+        "Il gruppo installò una tenda da tirare davanti alla parete ovest dopo pranzo. Al mattino la teneva arrotolata perché le piante ricevessero molta luce. Mantenne anche i vecchi orari di irrigazione e osservò le piantine per un’altra settimana."
+      ],
+      "questions": [
+        {
+          "prompt": "Cosa notarono i giardinieri sulla terra?",
+          "options": [
+            "Si era crepata.",
+            "Era insolitamente fredda.",
+            "Era ancora umida."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Perché scambiarono i termometri?",
+          "options": [
+            "Per controllare gli strumenti",
+            "Per catturare il sole del mattino",
+            "Per fare spazio ad altri vasi"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Cosa decisero di fare dopo pranzo?",
+          "options": [
+            "Annaffiare di nuovo le piantine",
+            "Tirare una tenda davanti alla parete ovest",
+            "Spostare i banchi all’esterno"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

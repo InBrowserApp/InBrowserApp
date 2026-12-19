@@ -1,0 +1,101 @@
+{
+  "intro": "Les i ditt vanlige tempo. Tiden stopper før de tre forståelsesspørsmålene.",
+  "start": "Start lesing",
+  "finish": "Ferdig med å lese",
+  "cancel": "Avbryt",
+  "next": "Annen tekst",
+  "retry": "Prøv igjen",
+  "check": "Sjekk svar",
+  "quiz": "Hva husker du?",
+  "quizHint": "Tiden har stoppet. Velg ett svar på hvert spørsmål.",
+  "result": "Resultatene dine",
+  "score": "Riktige svar",
+  "words": "Ord",
+  "characters": "Tegn uten mellomrom",
+  "wpm": "Ord per minutt",
+  "cpm": "Tegn per minutt",
+  "time": "Lesetid",
+  "seconds": "s",
+  "correct": "Riktig",
+  "answer": "Riktig svar",
+  "yours": "Ditt svar",
+  "unsupported": "Testen krever en nettleser med støtte for Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Siste stopp på ruten",
+      "paragraphs": [
+        "Hver onsdag kom en blå varebil med bibliotekbøker til tre landsbyer langs innsjøen. På siste stopp, utenfor den gamle kinoen, ventet vanligvis de samme seks menneskene. Bibliotekaren Sam lurte på hvorfor så få barn kom. Skolen lå bare en kort spasertur unna.",
+        "En ettermiddag forsinket en ødelagt port bilen med tjue minutter. Da Sam åpnet dørene, løp en gruppe barn over plassen med skolesekkene på. En vanlig onsdag ville bilen ha kjørt rett før siste skoletime var slutt.",
+        "Sam kunne ikke la sjåføren være ute lenger. Bilen måtte tilbake til byen for en kveldslevering. I stedet spurte Sam den første landsbyen om biblioteket kunne besøke stoppene ved innsjøen i omvendt rekkefølge. Den første landsbyen hadde ukemarked om morgenen og ville beholde det tidlige besøket.",
+        "Til slutt beholdt sjåføren første stopp og byttet om de to andre. Nå kom bilen til kinoen i den lange lunsjpausen. Innen en måned trengtes en ekstra hylle til bøkene barna leverte tilbake."
+      ],
+      "questions": [
+        {
+          "prompt": "Hva forsinket bilen en ettermiddag?",
+          "options": [
+            "Et travelt marked",
+            "En ødelagt port",
+            "En sen levering"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Hvorfor var barna vanligvis ikke der?",
+          "options": [
+            "De var fortsatt i timen.",
+            "De bodde på den andre siden av innsjøen.",
+            "De var på markedet."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Hvilken endring fungerte til slutt?",
+          "options": [
+            "Et fjerde stopp",
+            "Å flytte markedet",
+            "Å bytte andre og tredje stopp"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Et kjøligere sted for småplantene",
+      "paragraphs": [
+        "Gartnerne i et drivhus i nabolaget la merke til at unge planter ved vestveggen ofte visnet sent på ettermiddagen. Jorden i pottene kjentes fortsatt fuktig. Før de endret vanningsplanen, ville gartnerne finne ut hvor mye varme som nådde plantene.",
+        "De plasserte et termometer på hver av to benker. Begge benkene sto like langt fra glasset. Over den ene spente de en stripe lyst stoff. Den andre lot de stå uten dekke. Hver dag i en uke noterte en frivillig begge temperaturene ved middagstid og igjen klokken fire.",
+        "Ved middagstid var det liten forskjell. Klokken fire var den tildekkede benken vanligvis flere grader kjøligere. Gartnerne byttet termometrene og gjentok målingene for å sjekke om ett instrument viste for lavt. De kjøligere målingene fulgte stoffet.",
+        "Gruppen monterte et gardin som kunne trekkes foran vestveggen etter lunsj. Om morgenen var det rullet opp, slik at plantene fikk mye lys. De beholdt også den gamle vanningsplanen og fulgte med på småplantene en uke til."
+      ],
+      "questions": [
+        {
+          "prompt": "Hva la gartnerne merke til ved jorden?",
+          "options": [
+            "Den hadde sprukket.",
+            "Den var uvanlig kald.",
+            "Den var fortsatt fuktig."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Hvorfor byttet de termometrene?",
+          "options": [
+            "For å kontrollere instrumentene",
+            "For å fange morgensolen",
+            "For å få plass til flere potter"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Hva bestemte de seg for å gjøre etter lunsj?",
+          "options": [
+            "Vanne småplantene igjen",
+            "Trekke et gardin foran vestveggen",
+            "Flytte benkene ut"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

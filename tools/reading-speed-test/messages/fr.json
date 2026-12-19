@@ -1,0 +1,101 @@
+{
+  "intro": "Lisez à votre rythme habituel. Le chronomètre s’arrête avant les trois questions de compréhension.",
+  "start": "Commencer la lecture",
+  "finish": "Lecture terminée",
+  "cancel": "Annuler",
+  "next": "Autre texte",
+  "retry": "Réessayer",
+  "check": "Vérifier les réponses",
+  "quiz": "Que retenez-vous ?",
+  "quizHint": "Le chronomètre est arrêté. Choisissez une réponse par question.",
+  "result": "Vos résultats",
+  "score": "Bonnes réponses",
+  "words": "Mots",
+  "characters": "Caractères hors espaces",
+  "wpm": "Mots par minute",
+  "cpm": "Caractères par minute",
+  "time": "Temps de lecture",
+  "seconds": "s",
+  "correct": "Correct",
+  "answer": "Bonne réponse",
+  "yours": "Votre réponse",
+  "unsupported": "Ce test nécessite un navigateur compatible avec Intl.Segmenter.",
+  "passages": [
+    {
+      "title": "Le dernier arrêt du trajet",
+      "paragraphs": [
+        "Chaque mercredi, une camionnette bleue apportait des livres de bibliothèque dans trois villages au bord du lac. Au dernier arrêt, devant l’ancien cinéma, le conducteur retrouvait d’ordinaire les six mêmes personnes. Sam, responsable de la bibliothèque, se demandait pourquoi si peu d’enfants venaient. L’école n’était pourtant qu’à quelques minutes à pied.",
+        "Un après-midi, une barrière cassée retarda la camionnette de vingt minutes. Quand Sam ouvrit les portes, un groupe d’enfants traversa la place en courant, cartable au dos. Un mercredi ordinaire, la camionnette serait partie juste avant la fin de leur dernier cours.",
+        "Sam ne pouvait pas demander au conducteur de rentrer plus tard : la camionnette devait revenir en ville pour une livraison du soir. Sam demanda plutôt au premier village si la bibliothèque pouvait visiter les arrêts du lac en ordre inverse. Le marché hebdomadaire du premier village avait lieu le matin et ses habitants souhaitaient garder la visite matinale.",
+        "Finalement, le conducteur conserva le premier arrêt et échangea les deux autres. La camionnette arrivait désormais au cinéma pendant la longue pause de midi. En un mois, il fallut une étagère supplémentaire pour les livres rendus par les enfants."
+      ],
+      "questions": [
+        {
+          "prompt": "Qu’est-ce qui a retardé la camionnette un après-midi ?",
+          "options": [
+            "Un marché animé",
+            "Une barrière cassée",
+            "Une livraison tardive"
+          ],
+          "correct": 1
+        },
+        {
+          "prompt": "Pourquoi les enfants étaient-ils généralement absents ?",
+          "options": [
+            "Ils étaient encore en cours.",
+            "Ils vivaient de l’autre côté du lac.",
+            "Ils étaient au marché."
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Quel changement a finalement fonctionné ?",
+          "options": [
+            "Ajouter un quatrième arrêt",
+            "Déplacer le marché",
+            "Échanger les deuxième et troisième arrêts"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Un endroit plus frais pour les jeunes plants",
+      "paragraphs": [
+        "Les jardiniers d’une serre de quartier remarquèrent que les jeunes plants près du mur ouest se fanaient souvent en fin d’après-midi. La terre de leurs pots était pourtant encore humide. Avant de modifier l’arrosage, ils décidèrent de mesurer la chaleur reçue par les plants.",
+        "Ils placèrent un thermomètre sur chacun de deux bancs, situés à égale distance de la vitre. Au-dessus de l’un, ils tendirent une bande de tissu clair. L’autre resta découvert. Chaque jour pendant une semaine, une personne bénévole releva les deux températures à midi puis à seize heures.",
+        "À midi, la différence était faible. À seize heures, le banc couvert était généralement plusieurs degrés plus frais. Les jardiniers échangèrent les thermomètres et répétèrent les mesures pour vérifier si l’un indiquait une température trop basse. Les mesures les plus fraîches restèrent du côté du tissu.",
+        "L’équipe installa un rideau que l’on pouvait tirer devant le mur ouest après le déjeuner. Le matin, elle le gardait enroulé pour que les plants reçoivent beaucoup de lumière. Elle conserva aussi le même programme d’arrosage et surveilla les jeunes plants une semaine de plus."
+      ],
+      "questions": [
+        {
+          "prompt": "Qu’ont remarqué les jardiniers au sujet de la terre ?",
+          "options": [
+            "Elle était craquelée.",
+            "Elle était anormalement froide.",
+            "Elle était encore humide."
+          ],
+          "correct": 2
+        },
+        {
+          "prompt": "Pourquoi ont-ils échangé les thermomètres ?",
+          "options": [
+            "Pour vérifier les instruments",
+            "Pour capter le soleil du matin",
+            "Pour faire de la place à d’autres pots"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Qu’ont-ils décidé de faire après le déjeuner ?",
+          "options": [
+            "Arroser de nouveau les plants",
+            "Tirer un rideau devant le mur ouest",
+            "Sortir les bancs"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}
