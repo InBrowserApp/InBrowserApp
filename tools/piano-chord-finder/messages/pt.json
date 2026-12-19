@@ -1,0 +1,27 @@
+{
+  "root": "Nota fundamental",
+  "quality": "Tipo de acorde",
+  "inversion": "Inversão",
+  "major": "Maior",
+  "minor": "Menor",
+  "dim": "Diminuto",
+  "aug": "Aumentado",
+  "sus2": "Segunda suspensa",
+  "sus4": "Quarta suspensa",
+  "7": "Sétima dominante",
+  "maj7": "Sétima maior",
+  "m7": "Sétima menor",
+  "dim7": "Sétima diminuta",
+  "positions": [
+    "Posição fundamental",
+    "Primeira inversão",
+    "Segunda inversão",
+    "Terceira inversão"
+  ],
+  "notes": "Notas do grave ao agudo",
+  "keyboard": "Teclas de piano destacadas de C4 a B5",
+  "chord": "Tocar acorde",
+  "arpeggio": "Tocar notas em ordem",
+  "stop": "Parar",
+  "error": "Não foi possível iniciar o áudio. Verifique as configurações de som do navegador e tente novamente."
+}

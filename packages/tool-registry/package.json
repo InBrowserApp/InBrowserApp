@@ -729,6 +729,7 @@
     "@tool/photo-collage-maker": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
+    "@tool/piano-chord-finder": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",
     "@tool/pixel-art-editor": "workspace:*",
     "@tool/place-card-maker": "workspace:*",

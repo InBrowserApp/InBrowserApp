@@ -93477,6 +93477,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "piano-chord-finder",
+    category: "music",
+    icon: "piano",
+    tags: [
+      "piano chords",
+      "piano chord chart",
+      "chord finder",
+      "keyboard chords",
+      "chord inversions",
+      "triads",
+      "seventh chords",
+      "arpeggio",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن كوردات البيانو",
+        description:
+          "اختر النغمة الأساسية ونوع الكورد لرؤية النغمات على لوحة البيانو. قارن الانقلابات واستمع إلى الكورد ونغماته بالترتيب.",
+      },
+      de: {
+        name: "Klavier-Akkordfinder",
+        description:
+          "Wähle Grundton und Akkordtyp, um die Töne auf der Klaviatur zu sehen. Vergleiche Umkehrungen, höre den Akkord und spiele seine Töne nacheinander ab.",
+      },
+      en: {
+        name: "Piano Chord Finder",
+        description:
+          "Choose a root and chord type to see the notes on a piano keyboard. Compare inversions, hear the chord and play its notes in order.",
+      },
+      es: {
+        name: "Buscador de acordes de piano",
+        description:
+          "Elige una fundamental y un tipo de acorde para ver sus notas en un teclado de piano. Compara inversiones, escucha el acorde y reproduce sus notas en orden.",
+      },
+      fr: {
+        name: "Recherche d’accords de piano",
+        description:
+          "Choisissez une fondamentale et un type d’accord pour voir les notes sur un clavier de piano. Comparez les renversements, écoutez l’accord et jouez ses notes dans l’ordre.",
+      },
+      he: {
+        name: "מאתר אקורדים לפסנתר",
+        description:
+          "בחרו צליל יסוד וסוג אקורד כדי לראות את הצלילים על קלידי הפסנתר. השוו היפוכים, האזינו לאקורד ונגנו את צליליו לפי הסדר.",
+      },
+      hi: {
+        name: "पियानो कॉर्ड फाइंडर",
+        description:
+          "मूल स्वर और कॉर्ड का प्रकार चुनकर पियानो कीबोर्ड पर नोट देखें। इन्वर्ज़न की तुलना करें और कॉर्ड या उसके नोट क्रम से सुनें।",
+      },
+      id: {
+        name: "Pencari Akor Piano",
+        description:
+          "Pilih nada dasar dan jenis akor untuk melihat nada pada keyboard piano. Bandingkan inversi, dengarkan akor, dan mainkan nadanya berurutan.",
+      },
+      it: {
+        name: "Trova accordi per pianoforte",
+        description:
+          "Scegli una fondamentale e un tipo di accordo per vedere le note sulla tastiera del pianoforte. Confronta i rivolti, ascolta l’accordo e suona le note in ordine.",
+      },
+      ja: {
+        name: "ピアノコード検索",
+        description:
+          "ルート音とコードの種類を選んで鍵盤上の音を確認。転回形を比較し、和音や分散和音を聴けます。",
+      },
+      ko: {
+        name: "피아노 코드 찾기",
+        description:
+          "근음과 코드 종류를 골라 건반의 음을 확인하세요. 전위형을 비교하고 코드를 함께 또는 차례로 들을 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Kord Piano",
+        description:
+          "Pilih not asas dan jenis kord untuk melihat not pada papan kekunci piano. Bandingkan penyongsangan, dengar kord dan mainkan notnya mengikut urutan.",
+      },
+      nl: {
+        name: "Pianoakkoorden zoeken",
+        description:
+          "Kies een grondtoon en akkoordtype om de noten op een pianoklavier te zien. Vergelijk omkeringen, beluister het akkoord en speel de noten op volgorde.",
+      },
+      no: {
+        name: "Finn pianoakkorder",
+        description:
+          "Velg grunntone og akkordtype for å se tonene på et pianoklaviatur. Sammenlign omvendinger, lytt til akkorden og spill tonene etter tur.",
+      },
+      pl: {
+        name: "Wyszukiwarka akordów fortepianowych",
+        description:
+          "Wybierz prymę i typ akordu, aby zobaczyć dźwięki na klawiaturze. Porównaj przewroty, posłuchaj akordu i odtwórz dźwięki po kolei.",
+      },
+      pt: {
+        name: "Localizador de acordes de piano",
+        description:
+          "Escolha uma fundamental e um tipo de acorde para ver as notas no teclado do piano. Compare inversões, ouça o acorde e toque suas notas em ordem.",
+      },
+      ru: {
+        name: "Поиск аккордов для пианино",
+        description:
+          "Выберите тонику и тип аккорда, чтобы увидеть ноты на клавиатуре. Сравнивайте обращения, слушайте аккорд и проигрывайте ноты по порядку.",
+      },
+      sv: {
+        name: "Hitta pianoackord",
+        description:
+          "Välj grundton och ackordtyp för att se tonerna på ett pianoklaviatur. Jämför omvändningar, lyssna på ackordet och spela tonerna i ordning.",
+      },
+      th: {
+        name: "ค้นหาคอร์ดเปียโน",
+        description:
+          "เลือกรากและชนิดคอร์ดเพื่อดูโน้ตบนคีย์บอร์ด เปรียบเทียบการพลิกกลับ ฟังคอร์ดหรือเล่นโน้ตตามลำดับ",
+      },
+      tr: {
+        name: "Piyano Akor Bulucu",
+        description:
+          "Piyano klavyesindeki notaları görmek için kök ve akor türü seçin. Çevrimleri karşılaştırın, akoru dinleyin ve notalarını sırayla çalın.",
+      },
+      vi: {
+        name: "Tìm hợp âm piano",
+        description:
+          "Chọn nốt gốc và loại hợp âm để xem các nốt trên phím đàn. So sánh các thể đảo, nghe hợp âm và phát từng nốt theo thứ tự.",
+      },
+      "zh-CN": {
+        name: "钢琴和弦查找器",
+        description:
+          "选定根音与和弦类型，即可查看对应的钢琴键位。比较转位，试听和弦或依次播放音符。",
+      },
+      "zh-TW": {
+        name: "鋼琴和弦查找器",
+        description:
+          "選擇根音和和弦類型，在鋼琴鍵盤上查看音符。比較轉位，試聽和弦或依序播放音符。",
+      },
+    },
+  },
+  {
     slug: "pie-chart-maker",
     category: "diagram",
     secondaryCategories: ["math"],

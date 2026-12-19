@@ -1,0 +1,22 @@
+{
+  "root": "Nốt gốc",
+  "quality": "Loại hợp âm",
+  "inversion": "Thể đảo",
+  "major": "Trưởng",
+  "minor": "Thứ",
+  "dim": "Giảm",
+  "aug": "Tăng",
+  "sus2": "Treo bậc hai",
+  "sus4": "Treo bậc bốn",
+  "7": "Bảy át",
+  "maj7": "Bảy trưởng",
+  "m7": "Bảy thứ",
+  "dim7": "Bảy giảm",
+  "notes": "Nốt từ thấp đến cao",
+  "keyboard": "Các phím được đánh dấu từ C4 đến B5",
+  "chord": "Phát hợp âm",
+  "arpeggio": "Phát từng nốt",
+  "stop": "Dừng",
+  "error": "Không thể phát âm thanh. Kiểm tra cài đặt âm thanh của trình duyệt rồi thử lại.",
+  "positions": ["Thể gốc", "Thể đảo một", "Thể đảo hai", "Thể đảo ba"]
+}

@@ -1,0 +1,27 @@
+{
+  "root": "Nada dasar",
+  "quality": "Jenis akor",
+  "inversion": "Inversi",
+  "major": "Mayor",
+  "minor": "Minor",
+  "dim": "Diminished",
+  "aug": "Augmented",
+  "sus2": "Sus2",
+  "sus4": "Sus4",
+  "7": "Dominan ketujuh",
+  "maj7": "Mayor ketujuh",
+  "m7": "Minor ketujuh",
+  "dim7": "Diminished ketujuh",
+  "notes": "Nada dari rendah ke tinggi",
+  "keyboard": "Tuts piano yang disorot dari C4 hingga B5",
+  "chord": "Mainkan akor",
+  "arpeggio": "Mainkan nada berurutan",
+  "stop": "Berhenti",
+  "error": "Audio tidak dapat dimulai. Periksa pengaturan suara browser dan coba lagi.",
+  "positions": [
+    "Posisi dasar",
+    "Inversi pertama",
+    "Inversi kedua",
+    "Inversi ketiga"
+  ]
+}

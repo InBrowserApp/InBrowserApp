@@ -1,0 +1,27 @@
+{
+  "root": "Nota fundamental",
+  "quality": "Tipo de acorde",
+  "inversion": "Inversión",
+  "major": "Mayor",
+  "minor": "Menor",
+  "dim": "Disminuido",
+  "aug": "Aumentado",
+  "sus2": "Segunda suspendida",
+  "sus4": "Cuarta suspendida",
+  "7": "Séptima dominante",
+  "maj7": "Séptima mayor",
+  "m7": "Séptima menor",
+  "dim7": "Séptima disminuida",
+  "positions": [
+    "Estado fundamental",
+    "Primera inversión",
+    "Segunda inversión",
+    "Tercera inversión"
+  ],
+  "notes": "Notas de grave a agudo",
+  "keyboard": "Teclas de piano resaltadas de C4 a B5",
+  "chord": "Reproducir acorde",
+  "arpeggio": "Reproducir notas en orden",
+  "stop": "Detener",
+  "error": "No se pudo iniciar el audio. Comprueba la configuración de sonido del navegador e inténtalo de nuevo."
+}

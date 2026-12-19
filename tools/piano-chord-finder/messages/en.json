@@ -1,0 +1,27 @@
+{
+  "root": "Root note",
+  "quality": "Chord type",
+  "inversion": "Inversion",
+  "major": "Major",
+  "minor": "Minor",
+  "dim": "Diminished",
+  "aug": "Augmented",
+  "sus2": "Suspended second",
+  "sus4": "Suspended fourth",
+  "7": "Dominant seventh",
+  "maj7": "Major seventh",
+  "m7": "Minor seventh",
+  "dim7": "Diminished seventh",
+  "positions": [
+    "Root position",
+    "First inversion",
+    "Second inversion",
+    "Third inversion"
+  ],
+  "notes": "Notes from low to high",
+  "keyboard": "Highlighted piano keys from C4 to B5",
+  "chord": "Play chord",
+  "arpeggio": "Play notes in order",
+  "stop": "Stop",
+  "error": "Audio could not start. Check your browser’s sound settings and try again."
+}

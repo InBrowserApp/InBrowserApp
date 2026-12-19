@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "music",
+    name: "Pencari Kord Piano",
+    slug: "piano-chord-finder",
+  },
+  {
     category: "diagram",
     name: "Penjana Carta Pai",
     slug: "pie-chart-maker",
