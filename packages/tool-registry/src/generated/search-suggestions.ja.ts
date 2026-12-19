@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像シャープ化",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "画像を指定のファイルサイズ以下に圧縮",
     slug: "image-size-compressor",
   },

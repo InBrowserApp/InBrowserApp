@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Gjør bilder skarpere",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "Bildekomprimering",
     slug: "image-size-compressor",
   },

@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "חידוד תמונה",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "דחיסת תמונות לפי גודל קובץ",
     slug: "image-size-compressor",
   },

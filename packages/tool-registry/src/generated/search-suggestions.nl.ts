@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Afbeelding verscherpen",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "Afbeeldingen comprimeren tot een maximale bestandsgrootte",
     slug: "image-size-compressor",
   },

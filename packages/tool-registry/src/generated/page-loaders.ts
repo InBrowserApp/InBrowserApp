@@ -547,6 +547,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/image-perspective-corrector/page"),
   "image-redactor": () => import("@tool/image-redactor/page"),
   "image-resizer": () => import("@tool/image-resizer/page"),
+  "image-sharpener": () => import("@tool/image-sharpener/page"),
   "image-size-compressor": () => import("@tool/image-size-compressor/page"),
   "image-to-ascii-art": () => import("@tool/image-to-ascii-art/page"),
   "image-to-avif-converter": () => import("@tool/image-to-avif-converter/page"),

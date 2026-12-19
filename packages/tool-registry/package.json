@@ -448,6 +448,7 @@
     "@tool/image-perspective-corrector": "workspace:*",
     "@tool/image-redactor": "workspace:*",
     "@tool/image-resizer": "workspace:*",
+    "@tool/image-sharpener": "workspace:*",
     "@tool/image-size-compressor": "workspace:*",
     "@tool/image-to-ascii-art": "workspace:*",
     "@tool/image-to-avif-converter": "workspace:*",

@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片銳利化工具",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "圖片壓縮到指定大小",
     slug: "image-size-compressor",
   },

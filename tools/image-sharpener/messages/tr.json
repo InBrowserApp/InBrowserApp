@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Görüntü seç",
+  "changeFile": "Görüntüyü değiştir",
+  "dropHint": "veya hareketsiz bir görüntüyü buraya bırakın",
+  "privacy": "Görüntünüz bu tarayıcıda kalır.",
+  "example": "Bir örnek dene",
+  "sampleName": "Apollo 11",
+  "loading": "Görüntü okunuyor…",
+  "failed": "En fazla 12 megapiksel ve her kenarı en fazla 8192 piksel olan hareketsiz PNG, JPEG veya WebP seçin. Dosya boyutu 64 MiB'ı aşmamalıdır.",
+  "amount": "Keskinleştirme miktarı",
+  "original": "Orijinal",
+  "sharpened": "Keskinleştirilmiş",
+  "actual": "Gerçek boyut",
+  "fit": "Görünüme sığdır",
+  "reset": "Sıfırla",
+  "processing": "Keskinleştiriliyor…",
+  "download": "Keskinleştirilmiş PNG indir",
+  "saving": "PNG hazırlanıyor…",
+  "saveError": "Görüntü oluşturulamadı. Daha küçük bir dosya deneyin.",
+  "hint": "Kenarları gerçek boyutta kontrol edin. Parlak hatlar veya gren görürseniz miktarı azaltın."
+}

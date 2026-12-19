@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Mejorar la nitidez de imágenes",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "Compresor de imágenes por tamaño",
     slug: "image-size-compressor",
   },

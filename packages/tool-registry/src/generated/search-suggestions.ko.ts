@@ -2209,6 +2209,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 선명하게 하기",
+    slug: "image-sharpener",
+  },
+  {
+    category: "image",
     name: "이미지 용량 줄이기",
     slug: "image-size-compressor",
   },

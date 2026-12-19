@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen estática",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "sampleName": "Apollo 11",
+  "loading": "Leyendo imagen…",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles, sin superar 8192 píxeles por lado. El archivo no debe superar los 64 MiB.",
+  "amount": "Intensidad de enfoque",
+  "original": "Original",
+  "sharpened": "Enfocada",
+  "actual": "Tamaño real",
+  "fit": "Ajustar a la vista",
+  "reset": "Restablecer",
+  "processing": "Enfocando…",
+  "download": "Descargar PNG enfocado",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
+  "hint": "Revisa los bordes a tamaño real. Reduce la intensidad si aparecen contornos brillantes o grano."
+}
