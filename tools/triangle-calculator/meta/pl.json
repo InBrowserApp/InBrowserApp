@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator trójkąta",
+  "description": "Oblicz brakujące boki, kąty, pole i obwód z trzech danych. Rozwiązuj przypadki SSS, SAS, ASA, AAS i SSA oraz zobacz oba rozwiązania, gdy są możliwe."
+}

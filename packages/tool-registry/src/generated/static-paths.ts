@@ -85746,6 +85746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "triangle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "de",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "en",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "es",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "he",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "id",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "it",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "no",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "th",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "triangle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "truth-table-generator",
     language: "ar",
   },

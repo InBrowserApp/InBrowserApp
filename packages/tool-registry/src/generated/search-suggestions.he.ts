@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון משולש",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "מחולל טבלת אמת",
     slug: "truth-table-generator",
   },

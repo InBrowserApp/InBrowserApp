@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "त्रिभुज कैलकुलेटर",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "सत्यता सारणी जनरेटर",
     slug: "truth-table-generator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de triángulos",
+  "description": "Calcula lados, ángulos, área y perímetro a partir de tres medidas. Resuelve triángulos SSS, SAS, ASA, AAS y SSA y consulta las dos soluciones cuando existan."
+}

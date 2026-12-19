@@ -1,0 +1,4 @@
+{
+  "name": "Dreiecksrechner",
+  "description": "Berechne fehlende Seiten, Winkel, Fläche und Umfang aus drei Angaben. Löse SSS, SAS, ASA, AAS und SSA und sieh beide Lösungen, wenn zwei möglich sind."
+}

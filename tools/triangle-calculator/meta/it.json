@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di triangoli",
+  "description": "Trova lati, angoli, area e perimetro mancanti da tre misure. Risolvi triangoli SSS, SAS, ASA, AAS e SSA e visualizza entrambe le soluzioni quando sono possibili."
+}

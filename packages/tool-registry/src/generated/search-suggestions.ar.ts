@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة المثلث",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "مولّد جدول الحقيقة",
     slug: "truth-table-generator",
   },

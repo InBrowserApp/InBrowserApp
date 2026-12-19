@@ -4664,6 +4664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Driehoek berekenen",
+    slug: "triangle-calculator",
+  },
+  {
+    category: "math",
     name: "Waarheidstabel maken",
     slug: "truth-table-generator",
   },
