@@ -5053,6 +5053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Kertas Dinding",
+    slug: "wallpaper-calculator",
+  },
+  {
     category: "document",
     name: "Pemapar WARC",
     slug: "warc-viewer",

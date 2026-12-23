@@ -130857,6 +130857,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wallpaper-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "columns-2",
+    tags: [
+      "wallpaper calculator",
+      "wallpaper rolls",
+      "pattern repeat",
+      "strips",
+      "wall covering",
+      "wallpaper estimator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ورق الحائط",
+        description:
+          "اعرف عدد لفات ورق الحائط اللازمة لجدار أو غرفة. احسب تكرار النقش وزيادة القص وشاهد طول القطع وعدد الشرائط الكاملة في اللفة.",
+      },
+      de: {
+        name: "Tapetenrechner",
+        description:
+          "Berechne die benötigten Tapetenrollen für eine Wand oder einen Raum. Berücksichtige Rapport und Zuschnitt und sieh Schnittlänge und ganze Bahnen pro Rolle.",
+      },
+      en: {
+        name: "Wallpaper Calculator",
+        description:
+          "Find how many rolls of wallpaper you need for a wall or room. Allow for pattern repeats and trimming, then see the cut length and full strips per roll.",
+      },
+      es: {
+        name: "Calculadora de papel pintado",
+        description:
+          "Calcula cuántos rollos de papel pintado necesitas para una pared o habitación. Ten en cuenta la repetición del dibujo y el recorte, y consulta la longitud de corte y las tiras completas por rollo.",
+      },
+      fr: {
+        name: "Calculateur de papier peint",
+        description:
+          "Calculez le nombre de rouleaux de papier peint pour un mur ou une pièce. Tenez compte des raccords et des marges de coupe, puis consultez la longueur de coupe et les lés complets par rouleau.",
+      },
+      he: {
+        name: "מחשבון טפטים",
+        description:
+          "גלו כמה גלילי טפט דרושים לקיר או לחדר. הביאו בחשבון חזרת דוגמה ותוספת לחיתוך וראו את אורך החיתוך ומספר היריעות השלמות בגליל.",
+      },
+      hi: {
+        name: "वॉलपेपर कैलकुलेटर",
+        description:
+          "दीवार या कमरे के लिए वॉलपेपर रोल की संख्या जानें। पैटर्न रिपीट और कटाई की अतिरिक्त लंबाई जोड़कर कट लंबाई और प्रति रोल पूरी पट्टियाँ देखें।",
+      },
+      id: {
+        name: "Kalkulator Wallpaper",
+        description:
+          "Cari jumlah gulungan wallpaper untuk dinding atau ruangan. Perhitungkan pengulangan motif dan kelebihan potongan, lalu lihat panjang potong dan jumlah lembar utuh per gulungan.",
+      },
+      it: {
+        name: "Calcolatore carta da parati",
+        description:
+          "Calcola quanti rotoli di carta da parati servono per una parete o una stanza. Considera il rapporto del motivo e il margine di taglio, poi visualizza la lunghezza di taglio e i teli interi per rotolo.",
+      },
+      ja: {
+        name: "壁紙必要量計算機",
+        description:
+          "壁や部屋に必要な壁紙のロール数を計算。柄リピートと切りしろを考慮し、1枚のカット長と1ロールから取れる枚数を確認できます。",
+      },
+      ko: {
+        name: "벽지 계산기",
+        description:
+          "벽이나 방에 필요한 벽지 롤 수를 계산합니다. 무늬 반복과 재단 여유를 고려해 한 폭의 절단 길이와 롤당 완전한 폭 수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kertas Dinding",
+        description:
+          "Ketahui jumlah gulungan kertas dinding untuk dinding atau bilik. Ambil kira ulangan corak dan lebihan potongan, kemudian lihat panjang potong dan jalur penuh setiap gulungan.",
+      },
+      nl: {
+        name: "Behangcalculator",
+        description:
+          "Bereken hoeveel rollen behang nodig zijn voor een muur of kamer. Houd rekening met patroonherhaling en snijmarge en bekijk snijlengte en hele banen per rol.",
+      },
+      no: {
+        name: "Tapetkalkulator",
+        description:
+          "Finn hvor mange tapetruller du trenger til en vegg eller et rom. Ta hensyn til mønsterrapport og tillegg, og se kuttelengde og hele lengder per rull.",
+      },
+      pl: {
+        name: "Kalkulator tapet",
+        description:
+          "Oblicz liczbę rolek tapety na ścianę lub pokój. Uwzględnij raport wzoru i zapas, a następnie sprawdź długość cięcia i liczbę pełnych brytów z rolki.",
+      },
+      pt: {
+        name: "Calculadora de papel de parede",
+        description:
+          "Calcule quantos rolos de papel de parede são necessários para uma parede ou cômodo. Considere a repetição da estampa e as sobras de corte e veja o comprimento de corte e as faixas inteiras por rolo.",
+      },
+      ru: {
+        name: "Калькулятор обоев",
+        description:
+          "Рассчитайте число рулонов обоев для стены или комнаты. Учтите раппорт и припуски, узнайте длину отреза и число целых полос из рулона.",
+      },
+      sv: {
+        name: "Tapetkalkylator",
+        description:
+          "Beräkna hur många tapetrullar som behövs för en vägg eller ett rum. Ta hänsyn till mönsterrapport och tillägg och se kaplängd och hela våder per rulle.",
+      },
+      th: {
+        name: "เครื่องคำนวณวอลเปเปอร์",
+        description:
+          "คำนวณจำนวนม้วนวอลเปเปอร์สำหรับผนังหรือห้อง เผื่อระยะลายซ้ำและตัดแต่ง พร้อมดูความยาวต่อแผ่นและจำนวนแผ่นเต็มต่อม้วน",
+      },
+      tr: {
+        name: "Duvar Kâğıdı Hesaplayıcı",
+        description:
+          "Bir duvar veya oda için kaç rulo duvar kâğıdı gerektiğini bulun. Desen tekrarını ve kesim payını hesaba katın; şerit kesim uzunluğunu ve rulo başına tam şerit sayısını görün.",
+      },
+      vi: {
+        name: "Máy tính giấy dán tường",
+        description:
+          "Tính số cuộn giấy dán tường cho một bức tường hoặc phòng. Tính đến độ lặp hoa văn và phần cắt thừa, xem chiều dài mỗi dải và số dải nguyên mỗi cuộn.",
+      },
+      "zh-CN": {
+        name: "壁纸用量计算器",
+        description:
+          "计算墙面或房间需要的壁纸卷数。考虑花纹重复和裁切余量，查看每幅裁切长度及每卷可裁出的完整幅数。",
+      },
+      "zh-TW": {
+        name: "壁紙用量計算機",
+        description:
+          "計算牆面或房間需要的壁紙卷數。考慮花紋重複和裁切餘量，查看每幅裁切長度及每卷可裁出的完整幅數。",
+      },
+    },
+  },
+  {
     slug: "warc-viewer",
     category: "document",
     icon: "globe",

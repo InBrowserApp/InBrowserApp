@@ -1250,6 +1250,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "volleyball-rotation-diagram": () =>
     import("@tool/volleyball-rotation-diagram/page"),
   "volume-calculator": () => import("@tool/volume-calculator/page"),
+  "wallpaper-calculator": () => import("@tool/wallpaper-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),
   "webarchive-to-html-converter": () =>
