@@ -1,0 +1,18 @@
+{
+  "temperature": "Suhu udara",
+  "tempUnit": "Satuan suhu",
+  "distance": "Jarak",
+  "distanceUnit": "Satuan jarak",
+  "delay": "Penundaan bunyi",
+  "speed": "Cepat rambat bunyi di udara kering",
+  "travel": "Waktu tempuh bunyi",
+  "hint": "Ubah jarak atau penundaan untuk menghitung yang lain. Gunakan selisih panjang jalur untuk membandingkan dua speaker.",
+  "note": "Mengasumsikan udara kering dan tenang dengan suhu seragam.",
+  "tempError": "Masukkan suhu dari −50 hingga 100 °C (−58 hingga 212 °F).",
+  "numberError": "Masukkan angka tidak negatif tanpa pemisah ribuan.",
+  "empty": "Masukkan suhu udara untuk melihat cepat rambat bunyi.",
+  "reset": "Reset contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}

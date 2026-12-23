@@ -1,0 +1,18 @@
+{
+  "temperature": "Air temperature",
+  "tempUnit": "Temperature unit",
+  "distance": "Distance",
+  "distanceUnit": "Distance unit",
+  "delay": "Sound delay",
+  "speed": "Speed of sound in dry air",
+  "travel": "Sound travel time",
+  "hint": "Edit distance or delay to calculate the other. Use the difference in path lengths to compare two speakers.",
+  "note": "Assumes still, dry air at a uniform temperature.",
+  "tempError": "Enter a temperature from −50 to 100 °C (−58 to 212 °F).",
+  "numberError": "Enter a nonnegative number without thousands separators.",
+  "empty": "Enter an air temperature to see the speed of sound.",
+  "reset": "Reset example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

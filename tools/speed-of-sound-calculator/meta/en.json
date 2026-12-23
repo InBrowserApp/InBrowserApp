@@ -1,0 +1,4 @@
+{
+  "name": "Speed of Sound Calculator",
+  "description": "Calculate the speed of sound in dry air at a given temperature in °C or °F. Convert sound travel distance in meters or feet to delay in milliseconds and back."
+}

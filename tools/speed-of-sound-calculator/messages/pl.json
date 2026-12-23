@@ -1,0 +1,18 @@
+{
+  "temperature": "Temperatura powietrza",
+  "tempUnit": "Jednostka temperatury",
+  "distance": "Odległość",
+  "distanceUnit": "Jednostka odległości",
+  "delay": "Opóźnienie dźwięku",
+  "speed": "Prędkość dźwięku w suchym powietrzu",
+  "travel": "Czas propagacji dźwięku",
+  "hint": "Zmień odległość lub opóźnienie, aby obliczyć drugą wartość. Porównaj dwa głośniki za pomocą różnicy długości dróg.",
+  "note": "Zakłada nieruchome, suche powietrze o jednolitej temperaturze.",
+  "tempError": "Wpisz temperaturę od −50 do 100 °C (−58 do 212 °F).",
+  "numberError": "Wpisz liczbę nieujemną bez separatorów tysięcy.",
+  "empty": "Wpisz temperaturę powietrza, aby zobaczyć prędkość dźwięku.",
+  "reset": "Przywróć przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

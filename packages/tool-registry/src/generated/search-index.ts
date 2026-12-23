@@ -112032,6 +112032,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "speed-of-sound-calculator",
+    category: "science",
+    secondaryCategories: ["audio"],
+    icon: "audio-lines",
+    tags: [
+      "speed of sound in air",
+      "sound velocity",
+      "air temperature",
+      "speaker delay",
+      "time of flight",
+      "sound travel time",
+      "distance to milliseconds",
+      "acoustics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعة الصوت",
+        description:
+          "احسب سرعة الصوت في الهواء الجاف عند درجة حرارة بالسيلسيوس أو الفهرنهايت. حوّل مسافة انتقال الصوت بالأمتار أو الأقدام إلى تأخير بالمللي ثانية والعكس.",
+      },
+      de: {
+        name: "Schallgeschwindigkeit berechnen",
+        description:
+          "Berechne die Schallgeschwindigkeit in trockener Luft bei einer Temperatur in °C oder °F. Wandle Entfernung in Metern oder Fuß in Verzögerung in Millisekunden um und umgekehrt.",
+      },
+      en: {
+        name: "Speed of Sound Calculator",
+        description:
+          "Calculate the speed of sound in dry air at a given temperature in °C or °F. Convert sound travel distance in meters or feet to delay in milliseconds and back.",
+      },
+      es: {
+        name: "Calculadora de velocidad del sonido",
+        description:
+          "Calcula la velocidad del sonido en aire seco a una temperatura en °C o °F. Convierte la distancia recorrida en metros o pies a retardo en milisegundos y viceversa.",
+      },
+      fr: {
+        name: "Calculateur de vitesse du son",
+        description:
+          "Calculez la vitesse du son dans l’air sec à une température en °C ou °F. Convertissez une distance en mètres ou pieds en délai en millisecondes, et inversement.",
+      },
+      he: {
+        name: "מחשבון מהירות הקול",
+        description:
+          "חשבו את מהירות הקול באוויר יבש בטמפרטורה ב־°C או °F. המירו מרחק במטרים או ברגליים להשהיה במילישניות ולהפך.",
+      },
+      hi: {
+        name: "ध्वनि की गति कैलकुलेटर",
+        description:
+          "दिए गए °C या °F तापमान पर शुष्क हवा में ध्वनि की गति निकालें। मीटर या फ़ीट की दूरी को मिलीसेकंड की देरी में और वापस बदलें।",
+      },
+      id: {
+        name: "Kalkulator Cepat Rambat Bunyi",
+        description:
+          "Hitung cepat rambat bunyi di udara kering pada suhu °C atau °F. Konversi jarak dalam meter atau kaki ke penundaan milidetik dan sebaliknya.",
+      },
+      it: {
+        name: "Calcolatore velocità del suono",
+        description:
+          "Calcola la velocità del suono nell’aria secca a una temperatura in °C o °F. Converti la distanza in metri o piedi in ritardo in millisecondi e viceversa.",
+      },
+      ja: {
+        name: "音速計算機",
+        description:
+          "乾燥空気中の音速を気温から計算。メートルまたはフィートの距離とミリ秒の遅延を相互に換算します。",
+      },
+      ko: {
+        name: "음속 계산기",
+        description:
+          "기온에서 건조한 공기 중 음속을 계산합니다. 미터나 피트 거리와 밀리초 단위 음향 지연을 서로 변환하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Bunyi",
+        description:
+          "Kira kelajuan bunyi dalam udara kering pada suhu °C atau °F. Tukar jarak dalam meter atau kaki kepada kelewatan dalam milisaat dan sebaliknya.",
+      },
+      nl: {
+        name: "Geluidssnelheid berekenen",
+        description:
+          "Bereken de geluidssnelheid in droge lucht bij een temperatuur in °C of °F. Zet afstand in meters of voet om naar vertraging in milliseconden en omgekeerd.",
+      },
+      no: {
+        name: "Kalkulator for lydens hastighet",
+        description:
+          "Beregn lydhastigheten i tørr luft ved en temperatur i °C eller °F. Gjør om avstand i meter eller fot til forsinkelse i millisekunder og tilbake.",
+      },
+      pl: {
+        name: "Kalkulator prędkości dźwięku",
+        description:
+          "Oblicz prędkość dźwięku w suchym powietrzu przy temperaturze w °C lub °F. Przelicz odległość w metrach lub stopach na opóźnienie w milisekundach i odwrotnie.",
+      },
+      pt: {
+        name: "Calculadora da velocidade do som",
+        description:
+          "Calcule a velocidade do som no ar seco em uma temperatura em °C ou °F. Converta a distância percorrida em metros ou pés para atraso em milissegundos e vice-versa.",
+      },
+      ru: {
+        name: "Калькулятор скорости звука",
+        description:
+          "Рассчитайте скорость звука в сухом воздухе при заданной температуре в °C или °F. Переводите расстояние в метрах или футах в задержку в миллисекундах и обратно.",
+      },
+      sv: {
+        name: "Kalkylator för ljudets hastighet",
+        description:
+          "Beräkna ljudhastigheten i torr luft vid en temperatur i °C eller °F. Omvandla ljudets avstånd i meter eller fot till fördröjning i millisekunder och tillbaka.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วเสียง",
+        description:
+          "คำนวณความเร็วเสียงในอากาศแห้งตามอุณหภูมิ °C หรือ °F และแปลงระยะทางเมตรหรือฟุตกับเวลาหน่วงเป็นมิลลิวินาที",
+      },
+      tr: {
+        name: "Ses Hızı Hesaplayıcı",
+        description:
+          "Kuru havada ses hızını °C veya °F cinsinden sıcaklıkta hesaplayın. Metre veya fit cinsinden ses yolunu milisaniye cinsinden gecikmeye ve tersine dönüştürün.",
+      },
+      vi: {
+        name: "Máy tính tốc độ âm thanh",
+        description:
+          "Tính tốc độ âm thanh trong không khí khô theo nhiệt độ °C hoặc °F. Quy đổi khoảng cách mét hoặc feet và độ trễ mili giây.",
+      },
+      "zh-CN": {
+        name: "声速计算器",
+        description:
+          "根据摄氏或华氏气温计算干燥空气中的声速，并在米或英尺的传播距离与毫秒延迟之间换算。",
+      },
+      "zh-TW": {
+        name: "聲速計算機",
+        description:
+          "依攝氏或華氏氣溫計算乾燥空氣中的聲速，並在公尺或英尺的傳播距離與毫秒延遲之間換算。",
+      },
+    },
+  },
+  {
     slug: "spf-record-validator",
     category: "network",
     icon: "mail",

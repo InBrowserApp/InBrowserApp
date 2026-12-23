@@ -1,0 +1,18 @@
+{
+  "temperature": "Temperatura dell’aria",
+  "tempUnit": "Unità di temperatura",
+  "distance": "Distanza",
+  "distanceUnit": "Unità di distanza",
+  "delay": "Ritardo del suono",
+  "speed": "Velocità del suono nell’aria secca",
+  "travel": "Tempo di propagazione del suono",
+  "hint": "Modifica distanza o ritardo per calcolare l’altro valore. Usa la differenza dei percorsi per confrontare due diffusori.",
+  "note": "Si assume aria secca e ferma a temperatura uniforme.",
+  "tempError": "Inserisci una temperatura da −50 a 100 °C (da −58 a 212 °F).",
+  "numberError": "Inserisci un numero non negativo senza separatori delle migliaia.",
+  "empty": "Inserisci la temperatura dell’aria per vedere la velocità del suono.",
+  "reset": "Ripristina esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}

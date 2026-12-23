@@ -1,0 +1,18 @@
+{
+  "temperature": "Temperatura del aire",
+  "tempUnit": "Unidad de temperatura",
+  "distance": "Distancia",
+  "distanceUnit": "Unidad de distancia",
+  "delay": "Retardo del sonido",
+  "speed": "Velocidad del sonido en aire seco",
+  "travel": "Tiempo de propagación del sonido",
+  "hint": "Edita la distancia o el retardo para calcular el otro valor. Usa la diferencia de recorridos para comparar dos altavoces.",
+  "note": "Supone aire seco y en reposo a temperatura uniforme.",
+  "tempError": "Introduce una temperatura entre −50 y 100 °C (−58 y 212 °F).",
+  "numberError": "Introduce un número no negativo sin separadores de miles.",
+  "empty": "Introduce la temperatura del aire para ver la velocidad del sonido.",
+  "reset": "Restablecer ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

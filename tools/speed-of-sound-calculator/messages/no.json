@@ -1,0 +1,18 @@
+{
+  "temperature": "Lufttemperatur",
+  "tempUnit": "Temperaturenhet",
+  "distance": "Avstand",
+  "distanceUnit": "Avstandsenhet",
+  "delay": "Lydforsinkelse",
+  "speed": "Lydhastighet i tørr luft",
+  "travel": "Lydens gangtid",
+  "hint": "Endre avstand eller forsinkelse for å beregne den andre. Bruk forskjellen i veilengde for å sammenligne to høyttalere.",
+  "note": "Forutsetter tørr, stillestående luft med jevn temperatur.",
+  "tempError": "Skriv inn en temperatur fra −50 til 100 °C (−58 til 212 °F).",
+  "numberError": "Skriv inn et ikke-negativt tall uten tusenskilletegn.",
+  "empty": "Skriv inn lufttemperatur for å se lydhastigheten.",
+  "reset": "Tilbakestill eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

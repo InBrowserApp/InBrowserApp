@@ -79582,6 +79582,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "speed-of-sound-calculator",
+    language: "ar",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "de",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "en",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "es",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "fr",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "he",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "hi",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "id",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "it",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "ja",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "ko",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "ms",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "nl",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "no",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "pl",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "pt",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "ru",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "sv",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "th",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "tr",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "vi",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "speed-of-sound-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "spf-record-validator",
     language: "ar",
   },

@@ -1,0 +1,18 @@
+{
+  "temperature": "Nhiệt độ không khí",
+  "tempUnit": "Đơn vị nhiệt độ",
+  "distance": "Khoảng cách",
+  "distanceUnit": "Đơn vị khoảng cách",
+  "delay": "Độ trễ âm thanh",
+  "speed": "Tốc độ âm thanh trong không khí khô",
+  "travel": "Thời gian truyền âm",
+  "hint": "Sửa khoảng cách hoặc độ trễ để tính giá trị còn lại. Dùng chênh lệch đường truyền để so sánh hai loa.",
+  "note": "Giả định không khí khô, đứng yên và nhiệt độ đồng đều.",
+  "tempError": "Nhập nhiệt độ từ −50 đến 100 °C (−58 đến 212 °F).",
+  "numberError": "Nhập số không âm không có dấu phân cách hàng nghìn.",
+  "empty": "Nhập nhiệt độ không khí để xem tốc độ âm thanh.",
+  "reset": "Đặt lại ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
