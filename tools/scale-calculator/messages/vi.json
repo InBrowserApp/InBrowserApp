@@ -1,0 +1,22 @@
+{
+  "find": "Tính",
+  "real": "Chiều dài thực tế",
+  "drawing": "Chiều dài bản vẽ",
+  "scale": "Tỷ lệ",
+  "drawingUnit": "Đơn vị chiều dài bản vẽ",
+  "realUnit": "Đơn vị chiều dài thực tế",
+  "left": "Bản vẽ hoặc mô hình",
+  "right": "Kích thước thực",
+  "hint": "Nhập số thập phân hoặc phân số như 1/4. Không dùng dấu phân cách hàng nghìn.",
+  "invalid": "Nhập số dương hoặc phân số không có dấu phân cách hàng nghìn.",
+  "missing": "Nhập hai số đo đã biết để xem kết quả.",
+  "exact": "Giá trị chính xác",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "realFormula": "Chiều dài bản vẽ × vế phải ÷ vế trái",
+  "drawingFormula": "Chiều dài thực tế × vế trái ÷ vế phải",
+  "scaleFormula": "Đổi hai chiều dài về cùng đơn vị rồi rút gọn tỷ số."
+}

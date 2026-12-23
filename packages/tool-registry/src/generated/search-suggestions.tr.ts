@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Ölçek Hesaplayıcı",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "Bilimsel Hesap Makinesi",
     slug: "scientific-calculator",
   },

@@ -1,0 +1,22 @@
+{
+  "find": "計算",
+  "real": "實際長度",
+  "drawing": "圖上長度",
+  "scale": "比例尺",
+  "drawingUnit": "圖上長度單位",
+  "realUnit": "實際長度單位",
+  "left": "圖紙或模型",
+  "right": "實際尺寸",
+  "hint": "輸入小數或 1/4 等分數，不要使用千位分隔符號。",
+  "invalid": "請輸入不含千位分隔符號的正數或分數。",
+  "missing": "輸入兩個已知量以查看結果。",
+  "exact": "精確值",
+  "clear": "清除",
+  "example": "載入範例",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "無法複製",
+  "realFormula": "圖上長度 × 右側 ÷ 左側",
+  "drawingFormula": "實際長度 × 左側 ÷ 右側",
+  "scaleFormula": "將兩個長度轉換為相同單位，再化簡比值。"
+}

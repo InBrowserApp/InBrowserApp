@@ -1,0 +1,22 @@
+{
+  "find": "Berechnen",
+  "real": "Reale Länge",
+  "drawing": "Zeichnungslänge",
+  "scale": "Maßstab",
+  "drawingUnit": "Einheit der Zeichnungslänge",
+  "realUnit": "Einheit der realen Länge",
+  "left": "Zeichnung oder Modell",
+  "right": "Reale Größe",
+  "hint": "Gib Dezimalzahlen oder Brüche wie 1/4 ein. Lass Tausendertrennzeichen weg.",
+  "invalid": "Gib eine positive Zahl oder einen Bruch ohne Tausendertrennzeichen ein.",
+  "missing": "Gib die beiden bekannten Größen ein, um das Ergebnis zu sehen.",
+  "exact": "Exakter Wert",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "realFormula": "Zeichnungslänge × rechte Seite ÷ linke Seite",
+  "drawingFormula": "Reale Länge × linke Seite ÷ rechte Seite",
+  "scaleFormula": "Beide Längen in dieselbe Einheit umrechnen und das Verhältnis kürzen."
+}

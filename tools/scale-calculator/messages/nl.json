@@ -1,0 +1,22 @@
+{
+  "find": "Berekenen",
+  "real": "Werkelijke lengte",
+  "drawing": "Lengte op tekening",
+  "scale": "Schaal",
+  "drawingUnit": "Eenheid tekeninglengte",
+  "realUnit": "Eenheid werkelijke lengte",
+  "left": "Tekening of model",
+  "right": "Werkelijke grootte",
+  "hint": "Voer decimalen of breuken zoals 1/4 in. Laat duizendtalscheiding weg.",
+  "invalid": "Voer een positief getal of een breuk in zonder duizendtalscheiding.",
+  "missing": "Vul de twee bekende maten in voor het resultaat.",
+  "exact": "Exacte waarde",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "realFormula": "Tekeninglengte × rechterzijde ÷ linkerzijde",
+  "drawingFormula": "Werkelijke lengte × linkerzijde ÷ rechterzijde",
+  "scaleFormula": "Zet beide lengtes om naar dezelfde eenheid en vereenvoudig de verhouding."
+}

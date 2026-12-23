@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณมาตราส่วน",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคิดเลขวิทยาศาสตร์ออนไลน์",
     slug: "scientific-calculator",
   },

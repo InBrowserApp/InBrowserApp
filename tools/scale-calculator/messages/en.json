@@ -1,0 +1,22 @@
+{
+  "find": "Calculate",
+  "real": "Real length",
+  "drawing": "Drawing length",
+  "scale": "Scale",
+  "drawingUnit": "Drawing length unit",
+  "realUnit": "Real length unit",
+  "left": "Drawing or model",
+  "right": "Real size",
+  "hint": "Enter decimals or fractions such as 1/4. Omit thousands separators.",
+  "invalid": "Enter a positive number or fraction without thousands separators.",
+  "missing": "Enter the two known measurements to see the result.",
+  "exact": "Exact value",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "realFormula": "Drawing length × right side ÷ left side",
+  "drawingFormula": "Real length × left side ÷ right side",
+  "scaleFormula": "Convert both lengths to the same unit, then simplify the ratio."
+}

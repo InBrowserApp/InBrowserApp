@@ -1,0 +1,22 @@
+{
+  "find": "Calcular",
+  "real": "Comprimento real",
+  "drawing": "Comprimento no desenho",
+  "scale": "Escala",
+  "drawingUnit": "Unidade do comprimento no desenho",
+  "realUnit": "Unidade do comprimento real",
+  "left": "Desenho ou modelo",
+  "right": "Tamanho real",
+  "hint": "Digite decimais ou frações como 1/4. Não use separadores de milhar.",
+  "invalid": "Digite um número positivo ou fração sem separadores de milhar.",
+  "missing": "Digite as duas medidas conhecidas para ver o resultado.",
+  "exact": "Valor exato",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "realFormula": "Comprimento no desenho × lado direito ÷ lado esquerdo",
+  "drawingFormula": "Comprimento real × lado esquerdo ÷ lado direito",
+  "scaleFormula": "Converta os dois comprimentos para a mesma unidade e simplifique a razão."
+}

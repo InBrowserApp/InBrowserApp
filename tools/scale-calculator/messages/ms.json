@@ -1,0 +1,22 @@
+{
+  "find": "Kira",
+  "real": "Panjang sebenar",
+  "drawing": "Panjang lukisan",
+  "scale": "Skala",
+  "drawingUnit": "Unit panjang lukisan",
+  "realUnit": "Unit panjang sebenar",
+  "left": "Lukisan atau model",
+  "right": "Saiz sebenar",
+  "hint": "Masukkan perpuluhan atau pecahan seperti 1/4. Jangan gunakan pemisah ribu.",
+  "invalid": "Masukkan nombor positif atau pecahan tanpa pemisah ribu.",
+  "missing": "Masukkan dua ukuran diketahui untuk melihat hasil.",
+  "exact": "Nilai tepat",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "realFormula": "Panjang lukisan × bahagian kanan ÷ bahagian kiri",
+  "drawingFormula": "Panjang sebenar × bahagian kiri ÷ bahagian kanan",
+  "scaleFormula": "Tukar kedua-dua panjang kepada unit sama, kemudian ringkaskan nisbah."
+}

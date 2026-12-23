@@ -1,0 +1,22 @@
+{
+  "find": "Hitung",
+  "real": "Panjang sebenarnya",
+  "drawing": "Panjang gambar",
+  "scale": "Skala",
+  "drawingUnit": "Satuan panjang gambar",
+  "realUnit": "Satuan panjang sebenarnya",
+  "left": "Gambar atau model",
+  "right": "Ukuran sebenarnya",
+  "hint": "Masukkan desimal atau pecahan seperti 1/4. Jangan gunakan pemisah ribuan.",
+  "invalid": "Masukkan angka positif atau pecahan tanpa pemisah ribuan.",
+  "missing": "Masukkan dua ukuran yang diketahui untuk melihat hasil.",
+  "exact": "Nilai eksak",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin",
+  "realFormula": "Panjang gambar × sisi kanan ÷ sisi kiri",
+  "drawingFormula": "Panjang sebenarnya × sisi kiri ÷ sisi kanan",
+  "scaleFormula": "Ubah kedua panjang ke satuan yang sama, lalu sederhanakan perbandingan."
+}

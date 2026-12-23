@@ -1,0 +1,22 @@
+{
+  "find": "Beregn",
+  "real": "Virkelig lengde",
+  "drawing": "Lengde på tegning",
+  "scale": "Målestokk",
+  "drawingUnit": "Enhet for tegningslengde",
+  "realUnit": "Enhet for virkelig lengde",
+  "left": "Tegning eller modell",
+  "right": "Virkelig størrelse",
+  "hint": "Skriv inn desimaltall eller brøker som 1/4. Utelat tusenskilletegn.",
+  "invalid": "Skriv inn et positivt tall eller en brøk uten tusenskilletegn.",
+  "missing": "Skriv inn de to kjente målene for å se resultatet.",
+  "exact": "Eksakt verdi",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "realFormula": "Tegningslengde × høyre side ÷ venstre side",
+  "drawingFormula": "Virkelig lengde × venstre side ÷ høyre side",
+  "scaleFormula": "Gjør begge lengdene om til samme enhet og forkort forholdet."
+}

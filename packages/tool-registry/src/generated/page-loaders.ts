@@ -1023,6 +1023,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "savings-goal-calculator": () => import("@tool/savings-goal-calculator/page"),
   "sbom-diff": () => import("@tool/sbom-diff/page"),
   "sbom-license-report": () => import("@tool/sbom-license-report/page"),
+  "scale-calculator": () => import("@tool/scale-calculator/page"),
   "scientific-calculator": () => import("@tool/scientific-calculator/page"),
   "scientific-figure-panel-maker": () =>
     import("@tool/scientific-figure-panel-maker/page"),

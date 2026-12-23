@@ -1,0 +1,22 @@
+{
+  "find": "Calcola",
+  "real": "Lunghezza reale",
+  "drawing": "Lunghezza nel disegno",
+  "scale": "Scala",
+  "drawingUnit": "Unità della lunghezza nel disegno",
+  "realUnit": "Unità della lunghezza reale",
+  "left": "Disegno o modello",
+  "right": "Dimensione reale",
+  "hint": "Inserisci decimali o frazioni come 1/4. Non usare separatori delle migliaia.",
+  "invalid": "Inserisci un numero positivo o una frazione senza separatori delle migliaia.",
+  "missing": "Inserisci le due misure note per vedere il risultato.",
+  "exact": "Valore esatto",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "realFormula": "Lunghezza nel disegno × parte destra ÷ parte sinistra",
+  "drawingFormula": "Lunghezza reale × parte sinistra ÷ parte destra",
+  "scaleFormula": "Converti entrambe le lunghezze nella stessa unità, poi semplifica il rapporto."
+}
