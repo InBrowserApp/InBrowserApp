@@ -1,5 +1,5 @@
 import { afterEach, expect, it, vi } from "vitest"
-import { decode, equalize, presets } from "./eq"
+import { decode, equalize, exportWav, presets } from "./eq"
 afterEach(() => vi.unstubAllGlobals())
 it("checks size and duration before decoding and validates the real frame count and channels", async () => {
   const file = new File([], "test.wav")
@@ -44,10 +44,7 @@ it("skips flat bands, chains shelves and peaks and attenuates both channels toge
     frequency: { value: number }
     gain: { value: number }
   }[] = []
-  const channels = [
-    [0, 0.25],
-    [0, -1],
-  ]
+  const channels = [new Float32Array([0, 0.25]), new Float32Array([0, -1])]
   const buffer = {
     numberOfChannels: 2,
     length: 2,
@@ -74,10 +71,12 @@ it("skips flat bands, chains shelves and peaks and attenuates both channels toge
       }
     }
   )
-  expect((await equalize(buffer, presets.flat)).reduction).toBe(0)
+  expect(await equalize(buffer, presets.flat)).toBe(buffer)
+  expect(exportWav(channels).reduction).toBe(0)
   expect(filters).toHaveLength(0)
   channels[1]![1] = -2
-  const { output, reduction } = await equalize(buffer, [6, 0, -3, 0, 4])
+  await equalize(buffer, [6, 0, -3, 0, 4])
+  const { output, reduction } = exportWav(channels)
   expect(filters.map((f) => [f.type, f.frequency.value, f.gain.value])).toEqual(
     [
       ["lowshelf", 80, 6],
@@ -91,7 +90,5 @@ it("skips flat bands, chains shelves and peaks and attenuates both channels toge
   expect(view.getInt16(48, true)).toBe(3651)
   expect(view.getInt16(50, true)).toBe(-29205)
   channels[0]![0] = NaN
-  await expect(equalize(buffer, presets.flat)).rejects.toThrow(
-    "Invalid samples"
-  )
+  expect(() => exportWav(channels)).toThrow("Invalid samples")
 })

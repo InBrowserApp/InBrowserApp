@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <AudioEqualizer client:load messages={messages} />
+  <AudioEqualizer client:load messages={messages} lang={lang} />
   <ToolArticle className="rtl:[&_ol]:mr-6 rtl:[&_ol]:ml-0">
     <Intro />
   </ToolArticle>

@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useState, useEffect, useRef } from "react"
 import { exampleChime } from "@workspace/pcm-audio"
 import { AudioFilePicker } from "@workspace/ui/components/tool/audio-file-picker"
 import { AudioComparison } from "@workspace/ui/components/tool/audio-comparison"
@@ -9,16 +9,19 @@ import {
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { TriangleAlert } from "@workspace/ui/icons"
-import { bands, presets, decode, equalize } from "./core/eq"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+import { type exportWav, bands, presets, decode, equalize } from "./core/eq"
 import type englishMessages from "./messages/en.json"
 
 type Messages = typeof englishMessages
-type Result = Awaited<ReturnType<typeof equalize>>
+type Result = ReturnType<typeof exportWav>
 
 export default function AudioEqualizer({
   messages: m,
+  lang,
 }: {
   messages: Messages
+  lang: string
 }) {
   const [selection, setSelection] = useState<{
     file: File
@@ -56,7 +59,7 @@ export default function AudioEqualizer({
             <AlertDescription>{m[audio]}</AlertDescription>
           </Alert>
         ) : (
-          <Editor audio={audio} file={selection.file} m={m} />
+          <Editor audio={audio} file={selection.file} m={m} lang={lang} />
         ))}
     </div>
   )
@@ -66,21 +69,60 @@ function Editor({
   audio,
   file,
   m,
+  lang,
 }: {
   audio: AudioBuffer
   file: File
   m: Messages
+  lang: string
 }) {
   const [gains, setGains] = useState(presets.flat)
   const [result, setResult] = useState<Result | "processing" | "error">()
   const busy = result === "processing"
+  const { run } = useWorkerTask<Float32Array[], Result>(
+    () =>
+      new Worker(new URL("./workers/encode.ts", import.meta.url), {
+        type: "module",
+      })
+  )
+  const pending = useRef(false)
+  useEffect(
+    () => () => {
+      pending.current = false
+    },
+    []
+  )
+  function matches(values: number[]) {
+    return gains.every((v, i) => v === values[i])
+  }
   function change(values: number[]) {
+    if (matches(values)) return
     setGains(values)
     setResult(undefined)
   }
   async function apply() {
     setResult("processing")
-    setResult(await equalize(audio, gains).catch(() => "error" as const))
+    pending.current = true
+    const fail = () => setResult("error")
+    try {
+      const rendered = await equalize(audio, gains)
+      if (!pending.current) return
+      const channels = Array.from(
+        { length: rendered.numberOfChannels },
+        (_, i) => rendered.getChannelData(i)
+      )
+      // Only the rendered channels are disposable. Flat reuses the original.
+      run(
+        channels,
+        setResult,
+        fail,
+        rendered === audio
+          ? undefined
+          : channels.map((channel) => channel.buffer)
+      )
+    } catch {
+      fail()
+    }
   }
   return (
     <>
@@ -93,7 +135,7 @@ function Editor({
                 variant="outline"
                 className="h-auto min-h-11 whitespace-normal aria-pressed:border-primary aria-pressed:bg-muted"
                 disabled={busy}
-                aria-pressed={gains.every((v, i) => v === presets[key][i])}
+                aria-pressed={matches(presets[key])}
                 onClick={() => change(presets[key])}
               >
                 {m[key]}
@@ -154,7 +196,13 @@ function Editor({
         <>
           {result.reduction > 0 && (
             <p className="text-sm text-muted-foreground">
-              {m.reduction.replace("{db}", result.reduction.toFixed(1))}
+              {m.reduction.replace(
+                "{db}",
+                result.reduction.toLocaleString(lang, {
+                  minimumFractionDigits: 1,
+                  maximumFractionDigits: 1,
+                })
+              )}
             </p>
           )}
           <AudioComparison

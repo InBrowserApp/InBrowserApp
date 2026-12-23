@@ -12,7 +12,8 @@ export function useWorkerTask<Input, Output>(createWorker: () => Worker) {
   function run(
     input: Input,
     onReply: (reply: Output) => void,
-    onError: () => void
+    onError: () => void,
+    transfer?: Transferable[]
   ) {
     cancel()
     try {
@@ -28,7 +29,8 @@ export function useWorkerTask<Input, Output>(createWorker: () => Worker) {
         cancel()
         onError()
       }
-      worker.postMessage(input)
+      if (transfer) worker.postMessage(input, transfer)
+      else worker.postMessage(input)
     } catch {
       cancel()
       onError()

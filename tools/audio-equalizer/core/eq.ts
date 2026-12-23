@@ -33,6 +33,7 @@ export async function decode(file: File) {
 }
 
 export async function equalize(audio: AudioBuffer, gains: number[]) {
+  if (!gains.some(Boolean)) return audio
   const context = new OfflineAudioContext(
     audio.numberOfChannels,
     audio.length,
@@ -53,10 +54,10 @@ export async function equalize(audio: AudioBuffer, gains: number[]) {
   })
   previous.connect(context.destination)
   source.start()
-  const rendered = await context.startRendering()
-  const channels = Array.from({ length: rendered.numberOfChannels }, (_, i) =>
-    rendered.getChannelData(i)
-  )
+  return context.startRendering()
+}
+
+export function exportWav(channels: Float32Array[]) {
   let peak = 0
   for (const channel of channels) {
     for (let i = 0; i < channel.length; i++)
