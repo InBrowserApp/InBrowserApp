@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useState } from "react"
 import type { PDFDocumentProxy } from "pdfjs-dist"
 import { renderEditablePage } from "@workspace/pdf-reader/editing"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
@@ -9,6 +9,7 @@ import {
   Download,
   FileText,
 } from "@workspace/ui/icons"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useScan } from "./use-scan"
 import { pairs } from "./core/plan"
@@ -20,9 +21,11 @@ function Preview({
   pdf,
   index,
   error,
+  rotate,
 }: {
   pdf: PDFDocumentProxy
   index: number
+  rotate: boolean
   error: string
 }) {
   const [src, setSrc] = useState<string>()
@@ -44,6 +47,7 @@ function Preview({
   return src ? (
     <img
       className="max-h-56 max-w-full shadow-sm sm:max-h-72"
+      style={{ rotate: rotate ? "180deg" : undefined }}
       src={src}
       alt=""
     />
@@ -63,42 +67,30 @@ export default function InterleavePdfPages({
   const [rotate, setRotate] = useState(false)
   const [row, setRow] = useState(0)
   const [status, setStatus] = useState<"working" | "failed">()
-  const worker = useRef<Worker | null>(null)
-  useEffect(() => () => worker.current?.terminate(), [])
-  function reset() {
-    worker.current?.terminate()
-    worker.current = null
+  const task = useWorkerTask<Request, Blob | null>(
+    () =>
+      new Worker(new URL("./combine.worker.ts", import.meta.url), {
+        type: "module",
+      })
+  )
+  function cancelExport() {
+    task.cancel()
     setStatus(undefined)
-    setRow(0)
   }
   function download() {
     setStatus("working")
-    function finish(blob?: Blob) {
-      worker.current?.terminate()
-      worker.current = null
+    const source = ({ file, count, reverse }: typeof front) => ({
+      file: file!,
+      count,
+      reverse,
+    })
+    function finish(blob: Blob | null) {
       setStatus(blob ? undefined : "failed")
       if (blob) downloadBlob(blob, "interleaved.pdf")
     }
-    try {
-      const job = new Worker(new URL("./combine.worker.ts", import.meta.url), {
-        type: "module",
-      })
-      worker.current = job
-      job.onmessage = ({ data }) => finish(data)
-      job.onerror = () => finish()
-      const source = ({ file, count, reverse }: typeof front) => ({
-        file: file!,
-        count,
-        reverse,
-      })
-      job.postMessage({
-        front: source(front),
-        back: source(back),
-        rotate,
-      } satisfies Request)
-    } catch {
-      finish()
-    }
+    task.run({ front: source(front), back: source(back), rotate }, finish, () =>
+      finish(null)
+    )
   }
   const n = (value: number) => value.toLocaleString(lang)
   const rows = pairs(front, back)
@@ -127,7 +119,8 @@ export default function InterleavePdfPages({
               formats={m.limits}
               accept=".pdf,application/pdf"
               onFile={(file) => {
-                reset()
+                cancelExport()
+                setRow(0)
                 scan.select(file)
                 if (i) setRotate(false)
               }}
@@ -150,7 +143,7 @@ export default function InterleavePdfPages({
                     className="size-4 shrink-0"
                     checked={scan.reverse}
                     onChange={(e) => {
-                      reset()
+                      cancelExport()
                       scan.setReverse(e.target.checked)
                     }}
                   />
@@ -163,7 +156,7 @@ export default function InterleavePdfPages({
                       className="size-4 shrink-0"
                       checked={rotate}
                       onChange={(e) => {
-                        reset()
+                        cancelExport()
                         setRotate(e.target.checked)
                       }}
                     />
@@ -222,23 +215,19 @@ export default function InterleavePdfPages({
           <div className="grid grid-cols-2 gap-3">
             {rows[row]!.map((sheet, i) => (
               <figure
+                aria-label={i ? m.back : m.front}
                 key={i}
                 className="flex min-w-0 flex-col gap-2 text-center text-xs text-muted-foreground"
               >
                 <div className="flex h-60 items-center justify-center rounded-lg bg-muted p-2 sm:h-76">
                   {sheet ? (
-                    <div
-                      className={
-                        i && rotate ? "min-w-0 [&_img]:rotate-180" : "min-w-0"
-                      }
-                    >
-                      <Preview
-                        key={sheet.index}
-                        pdf={scans[i]!.pdf!}
-                        index={sheet.index}
-                        error={m.noPreview}
-                      />
-                    </div>
+                    <Preview
+                      key={sheet.index}
+                      pdf={scans[i]!.pdf!}
+                      index={sheet.index}
+                      rotate={i === 1 && rotate}
+                      error={m.noPreview}
+                    />
                   ) : (
                     m.missing
                   )}
@@ -260,7 +249,7 @@ export default function InterleavePdfPages({
           <Button
             variant="outline"
             onClick={() => {
-              reset()
+              cancelExport()
               front.select()
               back.select()
               setRotate(false)

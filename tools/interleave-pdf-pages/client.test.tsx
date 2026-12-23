@@ -58,8 +58,14 @@ test("previews source positions, sends settings to the worker and clears both sc
   await screen.findByText(m.noPreview)
   expect(screen.getByText("Source page 2 → output page 2")).toBeTruthy()
   fireEvent.click(screen.getByLabelText(m.next))
+  fireEvent.click(screen.getByText(m.rotate))
+  expect(screen.getByText("Source page 1 → output page 4")).toBeTruthy()
+  fireEvent.click(screen.getByText(m.rotate))
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "2" } })
   expect(screen.getByText(m.missing)).toBeTruthy()
+  expect(screen.getByRole("figure", { name: m.back }).textContent).toContain(
+    m.missing
+  )
   fireEvent.click(screen.getByLabelText(m.previous))
   fireEvent.click(screen.getByText(m.download))
   expect(job.postMessage).toHaveBeenCalledWith(

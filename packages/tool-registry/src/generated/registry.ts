@@ -61272,7 +61272,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "interleave-pdf-pages",
     category: "pdf",
     icon: "merge",
-    tags: ["pdf", "merge", "document", "offline"],
+    tags: [
+      "pdf",
+      "merge",
+      "alternate pages",
+      "duplex scan",
+      "odd and even pages",
+      "offline",
+    ],
     locales: {
       ar: {
         name: "دمج صفحات PDF بالتناوب",
@@ -199898,7 +199905,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "interleave-pdf-pages",
     category: "pdf",
     icon: "merge",
-    tags: ["pdf", "merge", "document", "offline"],
+    tags: [
+      "pdf",
+      "merge",
+      "alternate pages",
+      "duplex scan",
+      "odd and even pages",
+      "offline",
+    ],
     locales: {
       ar: {
         name: "دمج صفحات PDF بالتناوب",
