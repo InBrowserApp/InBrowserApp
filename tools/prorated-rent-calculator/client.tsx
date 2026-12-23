@@ -27,12 +27,12 @@ export default function ProratedRentCalculator({
   const input = useRef<HTMLInputElement>(null)
   const [mode, setMode] = useState<Mode>("in")
   const [rent, setRent] = useState("")
-  const [day, setDay] = useState("")
-  const [through, setThrough] = useState("")
-  useEffect(() => setDay(toLocalISODate(new Date())), [])
+  const [first, setFirst] = useState("")
+  const [last, setLast] = useState("")
+  useEffect(() => setFirst(toLocalISODate(new Date())), [])
   const cents = readRent(rent, lang)
   const invalid = Number.isNaN(cents)
-  const range = period(mode, day, through)
+  const range = period(mode, mode === "out" ? last : first, last)
   const orderError = range === "dates"
   const money = (value: number, digits = 2) =>
     value.toLocaleString(lang, {
@@ -46,7 +46,14 @@ export default function ProratedRentCalculator({
       calendar: "gregory",
     })
   const span = range && !orderError ? range : null
-  const rows = span && cents ? amounts(cents, span.days, span.total) : null
+  const rows =
+    span && cents
+      ? amounts(cents, span.days, span.total).map(({ key, rate, amount }) => ({
+          key,
+          rate: money(rate, 4),
+          amount: money(amount),
+        }))
+      : null
   const full = span && span.total === span.days
   const label = span
     ? m.days
@@ -68,18 +75,17 @@ export default function ProratedRentCalculator({
                   " · " +
                   m.rate +
                   " " +
-                  money(row.rate, 4) +
+                  row.rate +
                   " · " +
                   m.amount +
                   " " +
-                  money(row.amount)
+                  row.amount
               )),
           m.note,
         ].join("\n")
       : ""
-  function field(last: boolean) {
-    const key = last ? "last" : "first"
-    const second = last && mode === "range"
+  function field(isLast: boolean) {
+    const key = isLast ? "last" : "first"
     return (
       <div className="grid min-w-0 gap-2">
         <label htmlFor={id + key} className="text-sm font-medium">
@@ -91,11 +97,11 @@ export default function ProratedRentCalculator({
           min={MIN_ISO_DATE}
           max={MAX_ISO_DATE}
           className="h-11 max-w-full min-w-0 tabular-nums dark:scheme-dark"
-          value={second ? through : day}
-          aria-invalid={last && orderError}
-          aria-describedby={last && orderError ? id + "dates" : undefined}
+          value={isLast ? last : first}
+          aria-invalid={isLast && orderError}
+          aria-describedby={isLast && orderError ? id + "dates" : undefined}
           onChange={(e) =>
-            second ? setThrough(e.target.value) : setDay(e.target.value)
+            isLast ? setLast(e.target.value) : setFirst(e.target.value)
           }
         />
       </div>
@@ -119,8 +125,8 @@ export default function ProratedRentCalculator({
                     ? ""
                     : (1200).toLocaleString(lang, { useGrouping: false })
                 )
-                setDay(clear ? toLocalISODate(new Date()) : "2026-11-10")
-                setThrough("")
+                setFirst(clear ? toLocalISODate(new Date()) : "2026-11-10")
+                setLast("")
                 setMode("in")
                 input.current?.focus()
               }}
@@ -209,7 +215,7 @@ export default function ProratedRentCalculator({
                 <>
                   <p>{m.full}</p>
                   <bdi dir="ltr" className="text-2xl font-semibold">
-                    {money(rows[0]!.amount)}
+                    {rows[0]!.amount}
                   </bdi>
                 </>
               ) : (
@@ -226,11 +232,11 @@ export default function ProratedRentCalculator({
                       <div>
                         <p className="font-medium">{m[row.key]}</p>
                         <p className="text-sm text-muted-foreground">
-                          {m.rate} <bdi dir="ltr">{money(row.rate, 4)}</bdi>
+                          {m.rate} <bdi dir="ltr">{row.rate}</bdi>
                         </p>
                       </div>
                       <bdi dir="ltr" className="text-xl font-semibold">
-                        {money(row.amount)}
+                        {row.amount}
                       </bdi>
                     </div>
                   ))}
