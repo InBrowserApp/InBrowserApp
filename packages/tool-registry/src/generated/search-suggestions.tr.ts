@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "recipe-scaler",
   },
   {
+    category: "finance",
+    name: "Kredi Yeniden Finansman Hesaplayıcı",
+    slug: "refinance-calculator",
+  },
+  {
     category: "device",
     name: "Ekran Yenileme Hızı Testi",
     slug: "refresh-rate-test",

@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "recipe-scaler",
   },
   {
+    category: "finance",
+    name: "Máy tính tái cấp vốn khoản vay",
+    slug: "refinance-calculator",
+  },
+  {
     category: "device",
     name: "Kiểm tra tần số quét màn hình",
     slug: "refresh-rate-test",

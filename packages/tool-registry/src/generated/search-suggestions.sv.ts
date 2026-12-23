@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "recipe-scaler",
   },
   {
+    category: "finance",
+    name: "Räkna på refinansiering",
+    slug: "refinance-calculator",
+  },
+  {
     category: "device",
     name: "Test av skärmens uppdateringsfrekvens",
     slug: "refresh-rate-test",

@@ -102980,6 +102980,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "refinance-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "refinance calculator",
+      "mortgage refinance",
+      "refinancing",
+      "closing costs",
+      "break even",
+      "interest savings",
+      "loan balance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إعادة التمويل",
+        description:
+          "قارن بين الاحتفاظ بقرضك وإعادة تمويله. اعرف متى تغطي وفورات الفائدة تكاليف الإغلاق، وما توفره عند البيع المبكر والرصيد المستحق آنذاك.",
+      },
+      de: {
+        name: "Umschuldung berechnen",
+        description:
+          "Vergleiche die Fortführung deines Kredits mit einer Umschuldung. Sieh, wann Zinsersparnisse die Abschlusskosten decken, was du bei frühem Verkauf sparst und welche Restschuld bleibt.",
+      },
+      en: {
+        name: "Refinance Calculator",
+        description:
+          "Compare keeping your loan with refinancing. See when interest savings cover closing costs, what you save if you sell early and how much you owe at that point.",
+      },
+      es: {
+        name: "Calculadora de refinanciación",
+        description:
+          "Compara mantener tu préstamo con refinanciarlo. Consulta cuándo el ahorro en intereses cubre los gastos, cuánto ahorras si vendes antes y el saldo pendiente en ese momento.",
+      },
+      fr: {
+        name: "Calculateur de refinancement",
+        description:
+          "Comparez le maintien de votre prêt à son refinancement. Voyez quand les économies d’intérêts couvrent les frais, ce que vous économisez en cas de vente anticipée et le solde restant dû.",
+      },
+      he: {
+        name: "מחשבון מחזור הלוואה",
+        description:
+          "השוו בין המשך ההלוואה למחזור. ראו מתי החיסכון בריבית מכסה את עלויות הסגירה, מה נחסך במכירה מוקדמת ומה היתרה באותו מועד.",
+      },
+      hi: {
+        name: "रीफ़ाइनेंस कैलकुलेटर",
+        description:
+          "मौजूदा लोन रखने और रीफ़ाइनेंस की तुलना करें। देखें ब्याज बचत कब लागत कवर करती है, जल्दी बेचने पर बचत और उस समय बकाया कितना है।",
+      },
+      id: {
+        name: "Kalkulator Refinancing",
+        description:
+          "Bandingkan mempertahankan pinjaman dengan refinancing. Lihat kapan penghematan bunga menutup biaya, penghematan saat menjual lebih awal, dan sisa utang saat itu.",
+      },
+      it: {
+        name: "Calcolatore rifinanziamento",
+        description:
+          "Confronta il mantenimento del prestito con il rifinanziamento. Scopri quando il risparmio sugli interessi copre i costi, quanto risparmi vendendo prima e il debito residuo a quel punto.",
+      },
+      ja: {
+        name: "借り換え計算機",
+        description:
+          "現在のローンを続ける場合と借り換えを比較。利息の節約が諸費用を上回る時期、早期売却時の節約額と残高を確認できます。",
+      },
+      ko: {
+        name: "대환대출 계산기",
+        description:
+          "기존 대출 유지와 대환을 비교하세요. 이자 절감액이 비용을 회수하는 시점, 조기 매각 시 절감액과 남은 잔액을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembiayaan Semula",
+        description:
+          "Bandingkan meneruskan pinjaman dengan pembiayaan semula. Lihat bila penjimatan faedah menampung kos penutupan, penjimatan jika menjual awal dan baki pada masa itu.",
+      },
+      nl: {
+        name: "Herfinanciering berekenen",
+        description:
+          "Vergelijk je lening behouden met herfinancieren. Bekijk wanneer rentebesparing afsluitkosten dekt, wat je bij vroege verkoop bespaart en welk saldo dan resteert.",
+      },
+      no: {
+        name: "Beregn refinansiering",
+        description:
+          "Sammenlign å beholde lånet med refinansiering. Se når rentebesparelsen dekker kostnadene, hva du sparer ved tidlig salg og hvor mye du da skylder.",
+      },
+      pl: {
+        name: "Kalkulator refinansowania kredytu",
+        description:
+          "Porównaj pozostawienie kredytu z refinansowaniem. Sprawdź, kiedy oszczędność odsetek pokryje koszty, ile zaoszczędzisz przy wcześniejszej sprzedaży i ile pozostanie długu.",
+      },
+      pt: {
+        name: "Calculadora de refinanciamento",
+        description:
+          "Compare manter seu empréstimo com refinanciá-lo. Veja quando a economia em juros cobre os custos, quanto economiza ao vender antes e o saldo devido nesse momento.",
+      },
+      ru: {
+        name: "Калькулятор рефинансирования",
+        description:
+          "Сравните сохранение кредита с рефинансированием. Узнайте, когда экономия процентов покроет расходы, сколько вы сэкономите при ранней продаже и какой долг останется.",
+      },
+      sv: {
+        name: "Räkna på refinansiering",
+        description:
+          "Jämför att behålla lånet med refinansiering. Se när räntebesparingen täcker kostnaderna, vad du sparar vid tidig försäljning och hur stor skulden då är.",
+      },
+      th: {
+        name: "เครื่องคำนวณรีไฟแนนซ์",
+        description:
+          "เปรียบเทียบการคงสินเชื่อเดิมกับรีไฟแนนซ์ ดูว่าเงินประหยัดดอกเบี้ยครอบคลุมค่าใช้จ่ายเมื่อใด ยอดประหยัดหากขายก่อนและยอดหนี้คงเหลือ",
+      },
+      tr: {
+        name: "Kredi Yeniden Finansman Hesaplayıcı",
+        description:
+          "Mevcut krediyi sürdürmeyi yeniden finansmanla karşılaştırın. Faiz tasarrufunun masrafları ne zaman karşıladığını, erken satışta tasarrufu ve o andaki borcu görün.",
+      },
+      vi: {
+        name: "Máy tính tái cấp vốn khoản vay",
+        description:
+          "So sánh giữ khoản vay với tái cấp vốn. Xem khi nào tiền lãi tiết kiệm bù phí, khoản tiết kiệm nếu bán sớm và dư nợ khi đó.",
+      },
+      "zh-CN": {
+        name: "贷款再融资计算器",
+        description:
+          "比较继续偿还现有贷款与再融资，查看利息节省何时覆盖费用、提前出售时的节省额及当时余额。",
+      },
+      "zh-TW": {
+        name: "貸款轉貸計算機",
+        description:
+          "比較繼續償還現有貸款與轉貸，查看利息節省何時抵銷費用、提前出售時的節省額及當時餘額。",
+      },
+    },
+  },
+  {
     slug: "refresh-rate-test",
     category: "device",
     icon: "activity",

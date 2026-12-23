@@ -981,6 +981,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "reaction-time-test": () => import("@tool/reaction-time-test/page"),
   "reading-speed-test": () => import("@tool/reading-speed-test/page"),
   "recipe-scaler": () => import("@tool/recipe-scaler/page"),
+  "refinance-calculator": () => import("@tool/refinance-calculator/page"),
   "refresh-rate-test": () => import("@tool/refresh-rate-test/page"),
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),

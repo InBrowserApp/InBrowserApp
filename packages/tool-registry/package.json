@@ -802,6 +802,7 @@
     "@tool/reaction-time-test": "workspace:*",
     "@tool/reading-speed-test": "workspace:*",
     "@tool/recipe-scaler": "workspace:*",
+    "@tool/refinance-calculator": "workspace:*",
     "@tool/refresh-rate-test": "workspace:*",
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remove-line-breaks": "workspace:*",
