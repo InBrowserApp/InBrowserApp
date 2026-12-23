@@ -4,8 +4,9 @@ export const units = {
   distance: ["m", "ft"],
   delay: ["ms"],
 } as const
-export type Temperature = "°C" | "°F"
-export type Length = "m" | "ft"
+export type Temperature = (typeof units.temperature)[number]
+export type Length = (typeof units.distance)[number]
+export const metersPerUnit = { m: 1, ft: 0.3048 }
 export type Field = keyof typeof units
 export type Reading<U> = { text: string; unit: U }
 
@@ -37,19 +38,21 @@ export function calculate(
   const celsius = t === null || invalidTemp ? null : f ? ((t - 32) * 5) / 9 : t
   const speed =
     celsius === null ? null : Math.sqrt(1.4 * 287.05 * (celsius + 273.15))
-  function display(n: number | null) {
+  function display(n: number | null, digits = 8) {
     return n === null
       ? ""
       : n.toLocaleString(lang, {
           useGrouping: false,
-          maximumSignificantDigits: 8,
+          maximumSignificantDigits: digits,
         })
   }
   const temperature =
     air.unit === tempUnit || t === null || !Number.isFinite(t)
       ? air.text
-      : display(f ? ((t - 32) * 5) / 9 : (t * 9) / 5 + 32)
-  const fromDelay = path.unit === "ms"
+      : // Do not round an out-of-range reading back onto a valid endpoint.
+        display(f ? ((t - 32) * 5) / 9 : (t * 9) / 5 + 32, invalidTemp ? 17 : 8)
+  const pathUnit = path.unit
+  const fromDelay = pathUnit === "ms"
   const meters =
     value === null || invalidPath
       ? null
@@ -57,13 +60,11 @@ export function calculate(
         ? speed === null
           ? null
           : (value * speed) / 1000
-        : value * (path.unit === "ft" ? 0.3048 : 1)
+        : value * metersPerUnit[pathUnit]
   const distance =
     path.unit === distanceUnit || (!fromDelay && invalidPath)
       ? path.text
-      : display(
-          meters === null ? null : meters / (distanceUnit === "ft" ? 0.3048 : 1)
-        )
+      : display(meters === null ? null : meters / metersPerUnit[distanceUnit])
   const delay = fromDelay
     ? path.text
     : display(

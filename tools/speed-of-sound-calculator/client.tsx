@@ -6,6 +6,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { RotateCcw } from "@workspace/ui/icons"
 import {
   calculate,
+  metersPerUnit,
   units,
   type Field,
   type Length,
@@ -38,7 +39,8 @@ export default function SpeedOfSoundCalculator({
     distance: length,
     delay: "ms",
   } as const
-  function edit(field: Field, text: string) {
+  function edit(field: Field, raw: string) {
+    const text = raw.replace(/\p{Bidi_Control}/gu, "")
     if (field === "temperature") setAir({ text, unit: tempUnit })
     else setPath({ text, unit: selected[field] })
   }
@@ -113,7 +115,7 @@ export default function SpeedOfSoundCalculator({
       ? []
       : [
           fmt(speed, "m/s"),
-          fmt(speed / 0.3048, "ft/s"),
+          fmt(speed / metersPerUnit.ft, "ft/s"),
           fmt(speed * 3.6, "km/h"),
           fmt(speed / 0.44704, "mph"),
         ]
@@ -184,12 +186,10 @@ export default function SpeedOfSoundCalculator({
         <p className="text-sm text-muted-foreground">{m.note}</p>
       </section>
       <div className={panel}>
-        <div className="grid min-w-0 gap-4">
-          <h2 className="font-medium">{m.travel}</h2>
-          {field("distance")}
-          {field("delay")}
-          <p className="text-sm text-muted-foreground">{m.hint}</p>
-        </div>
+        <h2 className="font-medium">{m.travel}</h2>
+        {field("distance")}
+        {field("delay")}
+        <p className="text-sm text-muted-foreground">{m.hint}</p>
         <Button
           variant="outline"
           className={button}

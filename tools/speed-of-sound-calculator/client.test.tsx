@@ -79,7 +79,8 @@ test("editing the delay locks it across temperature and distance unit changes", 
   edit(air!, "°F")
   expect(t!.value).toBe("32")
   expect(ms!.value).toBe("1000")
-  edit(d!, "1")
+  edit(d!, "\u202e1\u202c")
+  expect(d!.value).toBe("1")
   expect(ms!.value).not.toBe("1000")
   fireEvent.click(screen.getByText(m.copy))
   await waitFor(() =>
@@ -95,4 +96,10 @@ test("editing the delay locks it across temperature and distance unit changes", 
   expect(screen.getByText(m.tempError)).toBeTruthy()
   fireEvent.click(screen.getByText(m.reset))
   expect(ms!.value).toBe("29.134814")
+})
+test("out-of-range readings stay outside the displayed endpoints when switching scales", () => {
+  expect(
+    Number(run("212.0000001", "1", "m", "en", "°F").temperature)
+  ).toBeGreaterThan(100)
+  expect(Number(run("-50.00000001", "1").temperature)).toBeLessThan(-58)
 })
