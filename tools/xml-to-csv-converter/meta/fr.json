@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur XML en CSV",
+  "description": "Convertissez des fichiers XML ou du XML collé en CSV ou TSV dans votre navigateur. Choisissez l’élément de chaque ligne, prévisualisez champs imbriqués et attributs, puis copiez ou téléchargez le tableau."
+}

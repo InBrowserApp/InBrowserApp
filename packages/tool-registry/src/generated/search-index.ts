@@ -133714,6 +133714,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "xml-to-csv-converter",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "xml to csv",
+      "XML converter",
+      "flatten XML",
+      "XML to spreadsheet",
+      "attributes",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "محول XML إلى CSV",
+        description:
+          "حوّل ملفات XML أو النص الملصق إلى CSV أو TSV في متصفحك. اختر عنصر كل صف وعاين الحقول المتداخلة والسمات ثم انسخ الجدول أو نزّله.",
+      },
+      de: {
+        name: "XML in CSV umwandeln",
+        description:
+          "Wandle XML-Dateien oder eingefügtes XML im Browser in CSV oder TSV um. Wähle das Zeilenelement, prüfe verschachtelte Felder und Attribute und kopiere oder lade die Tabelle herunter.",
+      },
+      en: {
+        name: "XML to CSV Converter",
+        description:
+          "Convert XML files or pasted XML to CSV or TSV in your browser. Choose the element for each row, preview nested fields and attributes, then copy or download the table.",
+      },
+      es: {
+        name: "Convertidor de XML a CSV",
+        description:
+          "Convierte archivos XML o XML pegado a CSV o TSV en el navegador. Elige el elemento de cada fila, previsualiza campos anidados y atributos, y copia o descarga la tabla.",
+      },
+      fr: {
+        name: "Convertisseur XML en CSV",
+        description:
+          "Convertissez des fichiers XML ou du XML collé en CSV ou TSV dans votre navigateur. Choisissez l’élément de chaque ligne, prévisualisez champs imbriqués et attributs, puis copiez ou téléchargez le tableau.",
+      },
+      he: {
+        name: "ממיר XML ל־CSV",
+        description:
+          "המירו קובצי XML או טקסט שהודבק ל־CSV או TSV בדפדפן. בחרו רכיב לכל שורה, הציגו שדות ומאפיינים מקוננים והעתיקו או הורידו את הטבלה.",
+      },
+      hi: {
+        name: "XML से CSV कन्वर्टर",
+        description:
+          "ब्राउज़र में XML फ़ाइल या पेस्ट किया XML को CSV या TSV में बदलें। हर पंक्ति का एलिमेंट चुनें, नेस्टेड फ़ील्ड और एट्रिब्यूट देखें और टेबल कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter XML ke CSV",
+        description:
+          "Konversi file atau teks XML yang ditempel menjadi CSV atau TSV di browser. Pilih elemen untuk setiap baris, pratinjau bidang bersarang dan atribut, lalu salin atau unduh tabel.",
+      },
+      it: {
+        name: "Convertitore da XML a CSV",
+        description:
+          "Converti file XML o XML incollato in CSV o TSV nel browser. Scegli l’elemento di ogni riga, visualizza campi annidati e attributi, poi copia o scarica la tabella.",
+      },
+      ja: {
+        name: "XMLからCSVへの変換",
+        description:
+          "XMLファイルや貼り付けたXMLをブラウザでCSVまたはTSVに変換。行要素を選び、入れ子のフィールドや属性を確認してコピーまたは保存できます。",
+      },
+      ko: {
+        name: "XML을 CSV로 변환",
+        description:
+          "XML 파일이나 붙여 넣은 XML을 브라우저에서 CSV 또는 TSV로 변환합니다. 행 요소를 고르고 중첩 필드와 속성을 미리 본 뒤 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar XML kepada CSV",
+        description:
+          "Tukar fail XML atau XML yang ditampal kepada CSV atau TSV dalam pelayar. Pilih unsur bagi setiap baris, pratonton medan bersarang dan atribut, kemudian salin atau muat turun jadual.",
+      },
+      nl: {
+        name: "XML naar CSV converteren",
+        description:
+          "Converteer XML-bestanden of geplakte XML naar CSV of TSV in je browser. Kies het rijelement, bekijk geneste velden en attributen en kopieer of download de tabel.",
+      },
+      no: {
+        name: "Konverter XML til CSV",
+        description:
+          "Konverter XML-filer eller innlimt XML til CSV eller TSV i nettleseren. Velg radelement, forhåndsvis nøstede felt og attributter og kopier eller last ned tabellen.",
+      },
+      pl: {
+        name: "Konwerter XML na CSV",
+        description:
+          "Konwertuj pliki XML lub wklejony XML na CSV albo TSV w przeglądarce. Wybierz element wiersza, sprawdź zagnieżdżone pola i atrybuty oraz skopiuj lub pobierz tabelę.",
+      },
+      pt: {
+        name: "Conversor de XML para CSV",
+        description:
+          "Converta arquivos XML ou XML colado em CSV ou TSV no navegador. Escolha o elemento de cada linha, visualize campos aninhados e atributos e copie ou baixe a tabela.",
+      },
+      ru: {
+        name: "Конвертер XML в CSV",
+        description:
+          "Преобразуйте XML-файлы или вставленный XML в CSV или TSV в браузере. Выберите элемент строки, проверьте вложенные поля и атрибуты и скопируйте или скачайте таблицу.",
+      },
+      sv: {
+        name: "Konvertera XML till CSV",
+        description:
+          "Konvertera XML-filer eller inklistrad XML till CSV eller TSV i webbläsaren. Välj radelement, granska nästlade fält och attribut och kopiera eller ladda ner tabellen.",
+      },
+      th: {
+        name: "แปลง XML เป็น CSV",
+        description:
+          "แปลงไฟล์ XML หรือ XML ที่วางเป็น CSV หรือ TSV ในเบราว์เซอร์ เลือกองค์ประกอบแถว ดูช่องข้อมูลซ้อนและแอตทริบิวต์ แล้วคัดลอกหรือดาวน์โหลดตาราง",
+      },
+      tr: {
+        name: "XML’den CSV’ye Dönüştürücü",
+        description:
+          "XML dosyalarını veya yapıştırılmış XML’i tarayıcınızda CSV ya da TSV’ye dönüştürün. Her satırın öğesini seçin, iç içe alanları ve öznitelikleri önizleyin, tabloyu kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Chuyển XML sang CSV",
+        description:
+          "Chuyển tệp XML hoặc XML đã dán sang CSV hay TSV trong trình duyệt. Chọn phần tử hàng, xem trước trường lồng nhau và thuộc tính, rồi sao chép hoặc tải bảng.",
+      },
+      "zh-CN": {
+        name: "XML 转 CSV 转换器",
+        description:
+          "在浏览器中将 XML 文件或粘贴的 XML 转换为 CSV 或 TSV。选择行元素，预览嵌套字段和属性，然后复制或下载表格。",
+      },
+      "zh-TW": {
+        name: "XML 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 XML 檔案或貼上的 XML 轉換為 CSV 或 TSV。選擇列元素，預覽巢狀欄位和屬性，然後複製或下載表格。",
+      },
+    },
+  },
+  {
     slug: "xml-to-json-converter",
     category: "json",
     icon: "file-json-2",

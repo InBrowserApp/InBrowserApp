@@ -1,0 +1,4 @@
+{
+  "name": "Konverter XML til CSV",
+  "description": "Konverter XML-filer eller innlimt XML til CSV eller TSV i nettleseren. Velg radelement, forhåndsvis nøstede felt og attributter og kopier eller last ned tabellen."
+}

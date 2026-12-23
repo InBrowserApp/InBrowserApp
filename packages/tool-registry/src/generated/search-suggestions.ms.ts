@@ -5163,6 +5163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xml-schema-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar XML kepada CSV",
+    slug: "xml-to-csv-converter",
+  },
+  {
     category: "json",
     name: "Penukar XML → JSON",
     slug: "xml-to-json-converter",

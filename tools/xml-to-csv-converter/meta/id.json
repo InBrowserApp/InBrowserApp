@@ -1,0 +1,4 @@
+{
+  "name": "Konverter XML ke CSV",
+  "description": "Konversi file atau teks XML yang ditempel menjadi CSV atau TSV di browser. Pilih elemen untuk setiap baris, pratinjau bidang bersarang dan atribut, lalu salin atau unduh tabel."
+}

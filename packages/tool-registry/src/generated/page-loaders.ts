@@ -1277,6 +1277,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "xlsx-to-ods-converter": () => import("@tool/xlsx-to-ods-converter/page"),
   "xlsx-viewer": () => import("@tool/xlsx-viewer/page"),
   "xml-schema-validator": () => import("@tool/xml-schema-validator/page"),
+  "xml-to-csv-converter": () => import("@tool/xml-to-csv-converter/page"),
   "xml-to-json-converter": () => import("@tool/xml-to-json-converter/page"),
   "xpath-tester": () => import("@tool/xpath-tester/page"),
   "xrd-pattern-annotator": () => import("@tool/xrd-pattern-annotator/page"),

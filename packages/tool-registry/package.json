@@ -1039,6 +1039,7 @@
     "@tool/xlsx-to-ods-converter": "workspace:*",
     "@tool/xlsx-viewer": "workspace:*",
     "@tool/xml-schema-validator": "workspace:*",
+    "@tool/xml-to-csv-converter": "workspace:*",
     "@tool/xml-to-json-converter": "workspace:*",
     "@tool/xpath-tester": "workspace:*",
     "@tool/xrd-pattern-annotator": "workspace:*",
