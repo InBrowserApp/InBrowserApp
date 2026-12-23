@@ -1,0 +1,19 @@
+{
+  "pairs": "Wartości X i Y",
+  "hint": "Jedna para w wierszu. Oddziel X i Y tabulatorem, spacją lub średnikiem.",
+  "target": "Docelowe X",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "invalidRow": "Wpisz dwie liczby w wierszu {line}.",
+  "duplicate": "X w wierszu {line} już występuje w tabeli. Użyj każdej wartości X tylko raz.",
+  "needPairs": "Wpisz co najmniej dwie pary wartości.",
+  "invalidX": "Wpisz liczbę dla X.",
+  "estimate": "Interpolowane Y",
+  "exact": "Y z tabeli",
+  "outside": "Ekstrapolowane Y",
+  "warning": "X jest poza zakresem tabeli. Przedłużenie najbliższego odcinka może dać niewiarygodne oszacowanie.",
+  "segment": "Użyte punkty",
+  "copy": "Kopiuj Y",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

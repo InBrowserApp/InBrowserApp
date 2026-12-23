@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "रैखिक अंतर्वेशन कैलकुलेटर",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "रैखिक प्रतिगमन कैलकुलेटर",
     slug: "linear-regression-calculator",
   },

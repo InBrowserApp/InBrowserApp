@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Doğrusal İnterpolasyon Hesaplayıcı",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "Doğrusal Regresyon Hesaplayıcı",
     slug: "linear-regression-calculator",
   },

@@ -1,0 +1,19 @@
+{
+  "pairs": "X- en Y-waarden",
+  "hint": "Eén paar per regel. Scheid X en Y met een tab, spatie of puntkomma.",
+  "target": "Doel-X",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "invalidRow": "Vul twee getallen in op regel {line}.",
+  "duplicate": "X op regel {line} komt al voor in de tabel. Gebruik elke X slechts eenmaal.",
+  "needPairs": "Vul minstens twee waardenparen in.",
+  "invalidX": "Vul een getal in voor X.",
+  "estimate": "Geïnterpoleerde Y",
+  "exact": "Y uit de tabel",
+  "outside": "Geëxtrapoleerde Y",
+  "warning": "X ligt buiten het tabelbereik. Verlenging van het dichtstbijzijnde segment kan onbetrouwbaar zijn.",
+  "segment": "Gebruikte punten",
+  "copy": "Y kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

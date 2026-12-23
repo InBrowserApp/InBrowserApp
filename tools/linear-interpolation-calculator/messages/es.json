@@ -1,0 +1,19 @@
+{
+  "pairs": "Valores X e Y",
+  "hint": "Un par por línea. Separa X e Y con tabulación, espacio o punto y coma.",
+  "target": "X objetivo",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "invalidRow": "Introduce dos números en la línea {line}.",
+  "duplicate": "La X de la línea {line} ya aparece en la tabla. Usa cada X una sola vez.",
+  "needPairs": "Introduce al menos dos pares de valores.",
+  "invalidX": "Introduce un número para X.",
+  "estimate": "Y interpolada",
+  "exact": "Y de la tabla",
+  "outside": "Y extrapolada",
+  "warning": "X está fuera del intervalo de la tabla. Extender el segmento más cercano puede dar una estimación poco fiable.",
+  "segment": "Puntos utilizados",
+  "copy": "Copiar Y",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

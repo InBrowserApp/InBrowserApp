@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณการประมาณค่าในช่วงเชิงเส้น",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณการถดถอยเชิงเส้น",
     slug: "linear-regression-calculator",
   },

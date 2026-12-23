@@ -1,0 +1,19 @@
+{
+  "pairs": "X and Y values",
+  "hint": "One pair per line. Separate X and Y with a tab, space or semicolon.",
+  "target": "Target X",
+  "example": "Load example",
+  "clear": "Clear",
+  "invalidRow": "Enter two numbers on line {line}.",
+  "duplicate": "X on line {line} already occurs in the table. Use each X only once.",
+  "needPairs": "Enter at least two pairs of values.",
+  "invalidX": "Enter a number for X.",
+  "estimate": "Interpolated Y",
+  "exact": "Y from the table",
+  "outside": "Extrapolated Y",
+  "warning": "X is outside the table range. Extending the nearest segment may give an unreliable estimate.",
+  "segment": "Points used",
+  "copy": "Copy Y",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

@@ -1,0 +1,19 @@
+{
+  "pairs": "X- und Y-Werte",
+  "hint": "Ein Wertepaar pro Zeile. Trenne X und Y mit Tabulator, Leerzeichen oder Semikolon.",
+  "target": "Gesuchtes X",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "invalidRow": "Gib zwei Zahlen in Zeile {line} ein.",
+  "duplicate": "X in Zeile {line} kommt bereits in der Tabelle vor. Verwende jeden X-Wert nur einmal.",
+  "needPairs": "Gib mindestens zwei Wertepaare ein.",
+  "invalidX": "Gib eine Zahl für X ein.",
+  "estimate": "Interpoliertes Y",
+  "exact": "Y aus der Tabelle",
+  "outside": "Extrapoliertes Y",
+  "warning": "X liegt außerhalb des Tabellenbereichs. Die Verlängerung des nächsten Abschnitts kann unzuverlässig sein.",
+  "segment": "Verwendete Punkte",
+  "copy": "Y kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

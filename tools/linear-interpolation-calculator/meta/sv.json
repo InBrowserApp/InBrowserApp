@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för linjär interpolation",
+  "description": "Hitta Y mellan två punkter eller klistra in en tabell med X- och Y-värden. Se punkterna som används, formeln och en graf med varning vid extrapolation."
+}

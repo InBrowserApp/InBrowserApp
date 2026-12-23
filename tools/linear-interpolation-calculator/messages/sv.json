@@ -1,0 +1,19 @@
+{
+  "pairs": "X- och Y-värden",
+  "hint": "Ett par per rad. Separera X och Y med tabb, mellanslag eller semikolon.",
+  "target": "Målvärde X",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "invalidRow": "Ange två tal på rad {line}.",
+  "duplicate": "X på rad {line} finns redan i tabellen. Använd varje X bara en gång.",
+  "needPairs": "Ange minst två värdepar.",
+  "invalidX": "Ange ett tal för X.",
+  "estimate": "Interpolerat Y",
+  "exact": "Y från tabellen",
+  "outside": "Extrapolerat Y",
+  "warning": "X ligger utanför tabellområdet. Att förlänga närmaste segment kan ge en osäker uppskattning.",
+  "segment": "Punkter som används",
+  "copy": "Kopiera Y",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera"
+}

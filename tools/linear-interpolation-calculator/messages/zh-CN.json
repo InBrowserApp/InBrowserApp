@@ -1,0 +1,19 @@
+{
+  "pairs": "X 和 Y 值",
+  "hint": "每行一组，用制表符、空格或分号分隔 X 和 Y。",
+  "target": "目标 X",
+  "example": "载入示例",
+  "clear": "清除",
+  "invalidRow": "请在第 {line} 行输入两个数字。",
+  "duplicate": "第 {line} 行的 X 已在表中出现，每个 X 只能使用一次。",
+  "needPairs": "请输入至少两组数值。",
+  "invalidX": "请输入 X 的数值。",
+  "estimate": "插值 Y",
+  "exact": "表中的 Y",
+  "outside": "外推 Y",
+  "warning": "X 超出表格范围，延长最近区间所得估计可能不可靠。",
+  "segment": "使用的点",
+  "copy": "复制 Y",
+  "copied": "已复制",
+  "copyFailed": "无法复制"
+}

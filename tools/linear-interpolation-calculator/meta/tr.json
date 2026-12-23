@@ -1,0 +1,4 @@
+{
+  "name": "Doğrusal İnterpolasyon Hesaplayıcı",
+  "description": "İki nokta arasında Y değerini bulun veya X ve Y değerleri tablosu yapıştırın. Kullanılan iki noktayı, formülü ve grafiği görün; ekstrapolasyon için uyarı alın."
+}

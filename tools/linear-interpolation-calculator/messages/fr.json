@@ -1,0 +1,19 @@
+{
+  "pairs": "Valeurs X et Y",
+  "hint": "Une paire par ligne. Séparez X et Y par une tabulation, un espace ou un point-virgule.",
+  "target": "X cible",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "invalidRow": "Saisissez deux nombres à la ligne {line}.",
+  "duplicate": "Le X de la ligne {line} existe déjà dans le tableau. Utilisez chaque X une seule fois.",
+  "needPairs": "Saisissez au moins deux paires de valeurs.",
+  "invalidX": "Saisissez un nombre pour X.",
+  "estimate": "Y interpolé",
+  "exact": "Y du tableau",
+  "outside": "Y extrapolé",
+  "warning": "X est hors de la plage du tableau. Prolonger le segment le plus proche peut donner une estimation peu fiable.",
+  "segment": "Points utilisés",
+  "copy": "Copier Y",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible"
+}

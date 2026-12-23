@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für lineare Interpolation",
+  "description": "Berechne Y zwischen zwei Punkten oder füge eine Tabelle mit X- und Y-Werten ein. Sieh verwendete Punkte, Formel und Diagramm mit Warnung bei Extrapolation."
+}

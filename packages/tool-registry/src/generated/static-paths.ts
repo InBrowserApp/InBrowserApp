@@ -49866,6 +49866,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "linear-interpolation-calculator",
+    language: "ar",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "de",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "en",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "es",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "fr",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "he",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "hi",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "id",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "it",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "ja",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "ko",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "ms",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "nl",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "no",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "pl",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "pt",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "ru",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "sv",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "th",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "tr",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "vi",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "linear-interpolation-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-regression-calculator",
     language: "ar",
   },
