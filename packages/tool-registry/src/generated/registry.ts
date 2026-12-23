@@ -33226,6 +33226,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dividend-yield-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "dividend yield",
+      "dividend calculator",
+      "dividend income",
+      "stock dividends",
+      "dividend per share",
+      "quarterly dividend",
+      "withholding tax",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عائد توزيعات الأرباح",
+        description:
+          "احسب عائد التوزيعات السنوي من سعر السهم والتوزيع لكل سهم وتواتر الدفع. قدّر دخل التوزيعات لكل دفعة وسنويًا بعد الاستقطاع.",
+      },
+      de: {
+        name: "Dividendenrendite-Rechner",
+        description:
+          "Berechne die jährliche Dividendenrendite aus Aktienkurs, Dividende je Aktie und Zahlungshäufigkeit. Schätze Dividendenerträge pro Zahlung und Jahr nach Quellensteuer.",
+      },
+      en: {
+        name: "Dividend Yield Calculator",
+        description:
+          "Calculate annual dividend yield from share price, dividend per share and payment frequency. Estimate dividend income per payment and per year after withholding.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad por dividendo",
+        description:
+          "Calcula la rentabilidad anual por dividendo a partir del precio de la acción, el dividendo por acción y la frecuencia de pago. Estima los ingresos por pago y por año después de la retención.",
+      },
+      fr: {
+        name: "Calculateur de rendement du dividende",
+        description:
+          "Calculez le rendement annuel du dividende à partir du cours de l’action, du dividende par action et de la fréquence de versement. Estimez les revenus par versement et par an après retenue.",
+      },
+      he: {
+        name: "מחשבון תשואת דיבידנד",
+        description:
+          "חשבו תשואת דיבידנד שנתית ממחיר מניה, דיבידנד למניה ותדירות התשלום. אמדו הכנסה לכל תשלום ולשנה לאחר ניכוי מס במקור.",
+      },
+      hi: {
+        name: "डिविडेंड यील्ड कैलकुलेटर",
+        description:
+          "शेयर मूल्य, प्रति शेयर लाभांश और भुगतान आवृत्ति से वार्षिक डिविडेंड यील्ड निकालें। स्रोत पर कटौती के बाद प्रति भुगतान और सालाना आय का अनुमान देखें।",
+      },
+      id: {
+        name: "Kalkulator Dividend Yield",
+        description:
+          "Hitung imbal hasil dividen tahunan dari harga saham, dividen per saham, dan frekuensi pembayaran. Perkirakan pendapatan dividen per pembayaran dan per tahun setelah pemotongan.",
+      },
+      it: {
+        name: "Calcolatore rendimento da dividendi",
+        description:
+          "Calcola il rendimento annuo da dividendi dal prezzo dell’azione, dal dividendo per azione e dalla frequenza di pagamento. Stima i redditi per pagamento e annui dopo la ritenuta.",
+      },
+      ja: {
+        name: "配当利回り計算機",
+        description:
+          "株価、1回あたりの1株配当、支払い頻度から年間配当利回りを計算。源泉徴収後の1回あたり・年間配当収入を推定します。",
+      },
+      ko: {
+        name: "배당수익률 계산기",
+        description:
+          "주가, 지급 한 번당 주당 배당금과 지급 주기로 연간 배당수익률을 계산합니다. 원천징수 후 지급당 및 연간 배당 수입을 추정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Dividen",
+        description:
+          "Kira hasil dividen tahunan daripada harga saham, dividen sesaham dan kekerapan pembayaran. Anggarkan pendapatan dividen setiap pembayaran dan setahun selepas cukai pegangan.",
+      },
+      nl: {
+        name: "Dividendrendement berekenen",
+        description:
+          "Bereken jaarlijks dividendrendement uit koers, dividend per aandeel en uitkeringsfrequentie. Schat dividendinkomsten per uitkering en per jaar na inhouding.",
+      },
+      no: {
+        name: "Kalkulator for utbytteavkastning",
+        description:
+          "Beregn årlig direkteavkastning fra aksjekurs, utbytte per aksje og utbetalingshyppighet. Anslå utbytte per utbetaling og per år etter trekk.",
+      },
+      pl: {
+        name: "Kalkulator stopy dywidendy",
+        description:
+          "Oblicz roczną stopę dywidendy z ceny akcji, dywidendy na akcję i częstotliwości wypłat. Oszacuj dochód na wypłatę i rocznie po potrąceniu.",
+      },
+      pt: {
+        name: "Calculadora de dividend yield",
+        description:
+          "Calcule o dividend yield anual pelo preço da ação, dividendo por ação e frequência de pagamento. Estime a renda por pagamento e por ano após a retenção.",
+      },
+      ru: {
+        name: "Калькулятор дивидендной доходности",
+        description:
+          "Рассчитайте годовую дивидендную доходность по цене акции, дивиденду на акцию и частоте выплат. Оцените доход за выплату и за год после удержания.",
+      },
+      sv: {
+        name: "Kalkylator för direktavkastning",
+        description:
+          "Beräkna årlig direktavkastning från aktiekurs, utdelning per aktie och utbetalningsfrekvens. Uppskatta utdelningsinkomst per utbetalning och år efter skatteavdrag.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราผลตอบแทนเงินปันผล",
+        description:
+          "คำนวณอัตราผลตอบแทนเงินปันผลรายปีจากราคาหุ้น เงินปันผลต่อหุ้นต่อครั้งและความถี่ ประมาณรายได้แต่ละครั้งและรายปีหลังหัก ณ ที่จ่าย",
+      },
+      tr: {
+        name: "Temettü Verimi Hesaplayıcı",
+        description:
+          "Hisse fiyatı, hisse başına temettü ve ödeme sıklığından yıllık temettü verimini hesaplayın. Stopaj sonrası ödeme başına ve yıllık temettü gelirini tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất cổ tức",
+        description:
+          "Tính tỷ suất cổ tức hàng năm từ giá cổ phiếu, cổ tức mỗi cổ phiếu mỗi lần trả và tần suất. Ước tính thu nhập sau khấu trừ mỗi kỳ và mỗi năm.",
+      },
+      "zh-CN": {
+        name: "股息率计算器",
+        description:
+          "根据股价、每次派息金额（每股）和派息频率计算年度股息率，并估算预扣税后每次及每年的股息收入。",
+      },
+      "zh-TW": {
+        name: "股息殖利率計算機",
+        description:
+          "根據股價、每次配息金額（每股）和配息頻率計算年度股息殖利率，並估算預扣稅後每次及每年的股息收入。",
+      },
+    },
+    relatedTools: [
+      "stock-profit-calculator",
+      "compound-interest-calculator",
+      "cagr-calculator",
+    ],
+  },
+  {
     slug: "djvu-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],
@@ -174483,6 +174619,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "right-triangle-calculator",
       "coordinate-plane-generator",
       "dynamic-geometry",
+    ],
+  },
+  "dividend-yield-calculator": {
+    slug: "dividend-yield-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "dividend yield",
+      "dividend calculator",
+      "dividend income",
+      "stock dividends",
+      "dividend per share",
+      "quarterly dividend",
+      "withholding tax",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عائد توزيعات الأرباح",
+        description:
+          "احسب عائد التوزيعات السنوي من سعر السهم والتوزيع لكل سهم وتواتر الدفع. قدّر دخل التوزيعات لكل دفعة وسنويًا بعد الاستقطاع.",
+      },
+      de: {
+        name: "Dividendenrendite-Rechner",
+        description:
+          "Berechne die jährliche Dividendenrendite aus Aktienkurs, Dividende je Aktie und Zahlungshäufigkeit. Schätze Dividendenerträge pro Zahlung und Jahr nach Quellensteuer.",
+      },
+      en: {
+        name: "Dividend Yield Calculator",
+        description:
+          "Calculate annual dividend yield from share price, dividend per share and payment frequency. Estimate dividend income per payment and per year after withholding.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad por dividendo",
+        description:
+          "Calcula la rentabilidad anual por dividendo a partir del precio de la acción, el dividendo por acción y la frecuencia de pago. Estima los ingresos por pago y por año después de la retención.",
+      },
+      fr: {
+        name: "Calculateur de rendement du dividende",
+        description:
+          "Calculez le rendement annuel du dividende à partir du cours de l’action, du dividende par action et de la fréquence de versement. Estimez les revenus par versement et par an après retenue.",
+      },
+      he: {
+        name: "מחשבון תשואת דיבידנד",
+        description:
+          "חשבו תשואת דיבידנד שנתית ממחיר מניה, דיבידנד למניה ותדירות התשלום. אמדו הכנסה לכל תשלום ולשנה לאחר ניכוי מס במקור.",
+      },
+      hi: {
+        name: "डिविडेंड यील्ड कैलकुलेटर",
+        description:
+          "शेयर मूल्य, प्रति शेयर लाभांश और भुगतान आवृत्ति से वार्षिक डिविडेंड यील्ड निकालें। स्रोत पर कटौती के बाद प्रति भुगतान और सालाना आय का अनुमान देखें।",
+      },
+      id: {
+        name: "Kalkulator Dividend Yield",
+        description:
+          "Hitung imbal hasil dividen tahunan dari harga saham, dividen per saham, dan frekuensi pembayaran. Perkirakan pendapatan dividen per pembayaran dan per tahun setelah pemotongan.",
+      },
+      it: {
+        name: "Calcolatore rendimento da dividendi",
+        description:
+          "Calcola il rendimento annuo da dividendi dal prezzo dell’azione, dal dividendo per azione e dalla frequenza di pagamento. Stima i redditi per pagamento e annui dopo la ritenuta.",
+      },
+      ja: {
+        name: "配当利回り計算機",
+        description:
+          "株価、1回あたりの1株配当、支払い頻度から年間配当利回りを計算。源泉徴収後の1回あたり・年間配当収入を推定します。",
+      },
+      ko: {
+        name: "배당수익률 계산기",
+        description:
+          "주가, 지급 한 번당 주당 배당금과 지급 주기로 연간 배당수익률을 계산합니다. 원천징수 후 지급당 및 연간 배당 수입을 추정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Dividen",
+        description:
+          "Kira hasil dividen tahunan daripada harga saham, dividen sesaham dan kekerapan pembayaran. Anggarkan pendapatan dividen setiap pembayaran dan setahun selepas cukai pegangan.",
+      },
+      nl: {
+        name: "Dividendrendement berekenen",
+        description:
+          "Bereken jaarlijks dividendrendement uit koers, dividend per aandeel en uitkeringsfrequentie. Schat dividendinkomsten per uitkering en per jaar na inhouding.",
+      },
+      no: {
+        name: "Kalkulator for utbytteavkastning",
+        description:
+          "Beregn årlig direkteavkastning fra aksjekurs, utbytte per aksje og utbetalingshyppighet. Anslå utbytte per utbetaling og per år etter trekk.",
+      },
+      pl: {
+        name: "Kalkulator stopy dywidendy",
+        description:
+          "Oblicz roczną stopę dywidendy z ceny akcji, dywidendy na akcję i częstotliwości wypłat. Oszacuj dochód na wypłatę i rocznie po potrąceniu.",
+      },
+      pt: {
+        name: "Calculadora de dividend yield",
+        description:
+          "Calcule o dividend yield anual pelo preço da ação, dividendo por ação e frequência de pagamento. Estime a renda por pagamento e por ano após a retenção.",
+      },
+      ru: {
+        name: "Калькулятор дивидендной доходности",
+        description:
+          "Рассчитайте годовую дивидендную доходность по цене акции, дивиденду на акцию и частоте выплат. Оцените доход за выплату и за год после удержания.",
+      },
+      sv: {
+        name: "Kalkylator för direktavkastning",
+        description:
+          "Beräkna årlig direktavkastning från aktiekurs, utdelning per aktie och utbetalningsfrekvens. Uppskatta utdelningsinkomst per utbetalning och år efter skatteavdrag.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราผลตอบแทนเงินปันผล",
+        description:
+          "คำนวณอัตราผลตอบแทนเงินปันผลรายปีจากราคาหุ้น เงินปันผลต่อหุ้นต่อครั้งและความถี่ ประมาณรายได้แต่ละครั้งและรายปีหลังหัก ณ ที่จ่าย",
+      },
+      tr: {
+        name: "Temettü Verimi Hesaplayıcı",
+        description:
+          "Hisse fiyatı, hisse başına temettü ve ödeme sıklığından yıllık temettü verimini hesaplayın. Stopaj sonrası ödeme başına ve yıllık temettü gelirini tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất cổ tức",
+        description:
+          "Tính tỷ suất cổ tức hàng năm từ giá cổ phiếu, cổ tức mỗi cổ phiếu mỗi lần trả và tần suất. Ước tính thu nhập sau khấu trừ mỗi kỳ và mỗi năm.",
+      },
+      "zh-CN": {
+        name: "股息率计算器",
+        description:
+          "根据股价、每次派息金额（每股）和派息频率计算年度股息率，并估算预扣税后每次及每年的股息收入。",
+      },
+      "zh-TW": {
+        name: "股息殖利率計算機",
+        description:
+          "根據股價、每次配息金額（每股）和配息頻率計算年度股息殖利率，並估算預扣稅後每次及每年的股息收入。",
+      },
+    },
+    relatedTools: [
+      "stock-profit-calculator",
+      "compound-interest-calculator",
+      "cagr-calculator",
     ],
   },
   "djvu-to-pdf-converter": {

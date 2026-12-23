@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rentabilidad por dividendo",
+  "description": "Calcula la rentabilidad anual por dividendo a partir del precio de la acción, el dividendo por acción y la frecuencia de pago. Estima los ingresos por pago y por año después de la retención."
+}

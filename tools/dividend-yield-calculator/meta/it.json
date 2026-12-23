@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore rendimento da dividendi",
+  "description": "Calcola il rendimento annuo da dividendi dal prezzo dell’azione, dal dividendo per azione e dalla frequenza di pagamento. Stima i redditi per pagamento e annui dopo la ritenuta."
+}

@@ -1248,6 +1248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "distance-and-midpoint-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Hasil Dividen",
+    slug: "dividend-yield-calculator",
+  },
+  {
     category: "ebook",
     name: "Penukar DjVu kepada PDF",
     slug: "djvu-to-pdf-converter",

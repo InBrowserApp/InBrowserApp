@@ -22910,6 +22910,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dividend-yield-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "de",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "en",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "es",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "he",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "id",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "it",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "no",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "th",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dividend-yield-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "djvu-to-pdf-converter",
     language: "ar",
   },
