@@ -24,6 +24,7 @@ export const modes = ["real", "drawing", "scale"] as const
 export type Mode = (typeof modes)[number]
 export type Field = "drawing" | "real" | "left" | "right"
 export type Data = Record<Field, string> & {
+  carried?: Partial<Record<Field, string>>
   mode: Mode
   drawingUnit: Unit
   realUnit: Unit
@@ -39,17 +40,11 @@ export const example: Data = {
 }
 export const blank = { drawing: "", real: "", left: "", right: "" }
 
-function term(text: string, lang: string) {
-  if (text.length > 64) return "invalid"
-  const parsed = parseFraction(text, lang)
-  if (parsed.kind === "empty") return null
-  return parsed.kind === "valid" && parsed.value.numerator > 0n
-    ? parsed.value
-    : "invalid"
-}
 function length(value: Fraction, lang: string, unit: Unit) {
   const exact = formatFraction(value)
   const number = Number(value.numerator) / Number(value.denominator)
+  if (!Number.isFinite(number) || number === 0)
+    return { value: exact + " " + unit, exact: "", raw: exact }
   const decimal = number.toLocaleString(lang, {
     maximumSignificantDigits: 12,
     useGrouping: false,
@@ -69,13 +64,21 @@ function length(value: Fraction, lang: string, unit: Unit) {
 export function calculate(data: Data, lang: string) {
   const { mode, drawingUnit, realUnit } = data
   const errors: Partial<Record<Field, boolean>> = {}
+  const text = { ...blank }
   function read(key: Field) {
-    const value = term(data[key], lang)
-    if (value === "invalid") {
+    const raw = data[key]
+    // Exact results can be longer than the manually entered operands.
+    const parsed =
+      raw.length <= 64 || data.carried?.[key] === raw
+        ? parseFraction(raw, lang)
+        : null
+    if (parsed?.kind === "empty") return null
+    if (parsed?.kind !== "valid" || parsed.value.numerator <= 0n) {
       errors[key] = true
       return null
     }
-    return value
+    text[key] = parsed.text
+    return parsed.value
   }
   const drawing = mode === "drawing" ? null : read("drawing")
   const real = mode === "real" ? null : read("real")
@@ -88,6 +91,7 @@ export function calculate(data: Data, lang: string) {
       b = String(ratio.denominator)
     return {
       errors,
+      text,
       result: {
         value: a + " : " + b,
         exact: "",
@@ -103,7 +107,11 @@ export function calculate(data: Data, lang: string) {
         ? length(divideFractions(real, factor), lang, drawingUnit)
         : null
     if (output)
-      return { errors, result: { ...output, fields: { [mode]: output.raw } } }
+      return {
+        errors,
+        text,
+        result: { ...output, fields: { [mode]: output.raw } },
+      }
   }
-  return { errors, result: null }
+  return { errors, text, result: null }
 }

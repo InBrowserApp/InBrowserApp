@@ -29,15 +29,15 @@ export default function ScaleCalculator({
   const id = useId()
   const [data, set] = useState(example)
   const { mode } = data
-  const { result, errors } = calculate(data, lang)
+  const { result, errors, text } = calculate(data, lang)
   const invalid = Object.keys(errors).length > 0
   const empty = !data.drawing && !data.real && !data.left && !data.right
   const factor = (value: string) =>
     value.includes("/") ? "(" + value + ")" : value
-  const left = factor(data.left)
-  const right = factor(data.right)
+  const left = factor(text.left)
+  const right = factor(text.right)
   const length = (key: "real" | "drawing") =>
-    data[key] + " " + data[key === "real" ? "realUnit" : "drawingUnit"]
+    text[key] + " " + data[key === "real" ? "realUnit" : "drawingUnit"]
   const description =
     mode === "scale"
       ? length("drawing") + " : " + length("real")
@@ -54,7 +54,12 @@ export default function ScaleCalculator({
     const fields =
       result?.fields ??
       (mode === "scale" ? { left: "", right: "" } : { [mode]: "" })
-    set({ ...data, ...fields, mode: next })
+    set({
+      ...data,
+      ...fields,
+      carried: { ...data.carried, ...fields },
+      mode: next,
+    })
   }
   function input(key: Field) {
     return (
@@ -66,7 +71,12 @@ export default function ScaleCalculator({
         value={data[key]}
         aria-invalid={!!errors[key]}
         aria-describedby={errors[key] ? id + "error" : undefined}
-        onChange={(e) => set({ ...data, [key]: e.target.value })}
+        onChange={(e) =>
+          set({
+            ...data,
+            [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+          })
+        }
         autoComplete="off"
       />
     )
@@ -206,17 +216,7 @@ export default function ScaleCalculator({
             <p className="text-sm text-muted-foreground">{m.missing}</p>
           )}
         </div>
-        <p className="text-sm text-muted-foreground">
-          {
-            m[
-              mode === "scale"
-                ? "scaleFormula"
-                : mode === "real"
-                  ? "realFormula"
-                  : "drawingFormula"
-            ]
-          }
-        </p>
+        <p className="text-sm text-muted-foreground">{m[`${mode}Formula`]}</p>
         <div className={actions}>
           <ToolCopyButton
             key={copy}

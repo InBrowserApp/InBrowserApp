@@ -85,7 +85,7 @@ test("uses presets, carries exact values, copies and clears", async () => {
   expect(screen.getByText("175000/3 cm")).toBeTruthy()
   click(m.real)
   expect(screen.getByDisplayValue("175000/3")).toBeTruthy()
-  edit(m.left, "1/2")
+  edit(m.left, "\u202e１／２")
   expect(screen.getByText("175000/3 cm × 3 ÷ (1/2)")).toBeTruthy()
   edit(m.left, "0")
   expect(screen.getByRole("alert")).toBeTruthy()
@@ -96,4 +96,27 @@ test("uses presets, carries exact values, copies and clears", async () => {
   click(m.example)
   expect(screen.getByText("8 cm")).toBeTruthy()
   click(m.clear)
+})
+
+test("keeps generated values beyond the edit limit and displays extreme values exactly", () => {
+  render(<Tool messages={m} lang="en" />)
+  const drawing = "7".repeat(64)
+  edit(m.drawing, drawing)
+  edit(m.left, "3")
+  edit(m.right, "50000")
+  click(m.drawing)
+  expect(screen.getByText(drawing + " cm")).toBeTruthy()
+  click(m.real)
+  expect(screen.getByDisplayValue(drawing)).toBeTruthy()
+  const huge = "1" + "0".repeat(330)
+  for (const input of [huge, "1/" + huge]) {
+    expect(
+      solve({
+        drawing: input,
+        carried: { drawing: input },
+        drawingUnit: "m",
+        right: "1",
+      })?.value
+    ).toBe(input + " m")
+  }
 })
