@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, fields, type Entries } from "./core/pay"
+import { calculate, fields, isTime, type Entries } from "./core/pay"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const rows = [
@@ -82,9 +82,7 @@ export default function OvertimePayCalculator({
                   ref={k === "rate" ? first : undefined}
                   id={id + k}
                   dir="ltr"
-                  inputMode={
-                    k === "hours" || k === "threshold" ? "text" : "decimal"
-                  }
+                  inputMode={isTime(k) ? "text" : "decimal"}
                   autoComplete="off"
                   className="h-11 min-w-20 flex-1 tabular-nums md:text-base"
                   value={input[k]}
@@ -139,30 +137,31 @@ export default function OvertimePayCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite">
+        <div aria-live="polite" aria-atomic="true">
           {result ? (
-            <>
-              <p className="mb-2 rounded-lg bg-muted p-4 text-2xl font-semibold tabular-nums">
-                <bdi dir="ltr">{result.gross}</bdi>
-              </p>
-              <dl className="divide-y">
-                {rows.map((k) => (
-                  <div
-                    key={k}
-                    className="flex flex-wrap items-baseline justify-between gap-x-2 py-2.5"
-                  >
-                    <dt className="text-sm text-muted-foreground">{m[k]}</dt>
-                    <dd dir="ltr" className="font-medium tabular-nums">
-                      {result[k]}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </>
+            <p className="rounded-lg bg-muted p-4 text-2xl font-semibold tabular-nums">
+              <span className="sr-only">{m.gross} </span>
+              <bdi dir="ltr">{result.gross}</bdi>
+            </p>
           ) : (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
+        {result && (
+          <dl className="divide-y">
+            {rows.map((k) => (
+              <div
+                key={k}
+                className="flex flex-wrap items-baseline justify-between gap-x-2 py-2.5"
+              >
+                <dt className="text-sm text-muted-foreground">{m[k]}</dt>
+                <dd dir="ltr" className="font-medium tabular-nums">
+                  {result[k]}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
         <p className="text-sm text-muted-foreground">{m.note}</p>
       </section>
     </div>

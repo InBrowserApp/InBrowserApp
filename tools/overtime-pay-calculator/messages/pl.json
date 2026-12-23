@@ -11,7 +11,7 @@
   "overtimeRate": "Stawka godzinowa za nadgodziny",
   "regularPay": "Zwykła płaca",
   "overtimePay": "Płaca za nadgodziny",
-  "premium": "Dodatkowy dodatek już wliczony",
+  "premium": "Wliczony dodatek za nadgodziny",
   "note": "Jeden próg tygodniowy, przed podatkami i potrąceniami. Sprawdź obowiązujące Cię zasady.",
   "empty": "Wpisz stawkę, godziny, próg i mnożnik.",
   "rateError": "Wpisz stawkę powyżej 0 do 1 000 000 z maksymalnie dwoma miejscami po przecinku.",

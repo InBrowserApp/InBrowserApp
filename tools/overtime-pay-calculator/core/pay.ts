@@ -5,6 +5,8 @@ type Field = (typeof fields)[number]
 export type Entries = Record<Field, string>
 type Issue = "rateError" | "timeError" | "multiplierError"
 
+export const isTime = (key: Field) => key === "hours" || key === "threshold"
+
 // 300 ticks per hour represent both minutes and hundredths of an hour exactly.
 function parse(text: string, lang: string, time: boolean) {
   const decimal = (part: string) =>
@@ -34,7 +36,7 @@ export function calculate(input: Entries, lang: string) {
   function read(key: Field, min: number, max: number, issue: Issue) {
     const text = input[key].trim()
     if (!text) return null
-    const n = text.length > 24 ? null : parse(text, lang, issue === "timeError")
+    const n = text.length > 24 ? null : parse(text, lang, isTime(key))
     if (n === null || n < min || n > max) {
       errors[key] = issue
       return null
