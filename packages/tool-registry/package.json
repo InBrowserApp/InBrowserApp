@@ -1028,6 +1028,7 @@
     "@tool/wgs84-gcj02-converter": "workspace:*",
     "@tool/whatsapp-chat-viewer": "workspace:*",
     "@tool/whirlpool-hash-text-or-file": "workspace:*",
+    "@tool/white-balance": "workspace:*",
     "@tool/white-noise-generator": "workspace:*",
     "@tool/wind-chill-calculator": "workspace:*",
     "@tool/wkt-geojson-converter": "workspace:*",

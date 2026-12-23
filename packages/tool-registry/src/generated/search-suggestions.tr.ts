@@ -5108,6 +5108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whirlpool-hash-text-or-file",
   },
   {
+    category: "image",
+    name: "Beyaz Dengesi Ayarlama",
+    slug: "white-balance",
+  },
+  {
     category: "audio",
     name: "Beyaz Gürültü Üretici",
     slug: "white-noise-generator",
