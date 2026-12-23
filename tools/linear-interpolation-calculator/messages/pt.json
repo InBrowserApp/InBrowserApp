@@ -15,5 +15,6 @@
   "segment": "Pontos usados",
   "copy": "Copiar Y",
   "copied": "Copiado",
-  "copyFailed": "Não foi possível copiar"
+  "copyFailed": "Não foi possível copiar",
+  "limit": "Use até 5.000 linhas, 128 caracteres por número e 1.000.000 de caracteres no total."
 }

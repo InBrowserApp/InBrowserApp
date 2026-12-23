@@ -5,7 +5,7 @@ function lookup(raw: string, x: string, lang = "en") {
   const parsed = table(raw, lang)
   if (parsed.kind !== "valid") throw Error(parsed.kind)
   const r = interpolate(parsed.points, number(x, lang)!)
-  return [r.kind, r.y.toString()]
+  return [r.kind, r.value.toString()]
 }
 
 test("uses only the surrounding entries and returns measured rows exactly", () => {
@@ -37,4 +37,18 @@ test("preserves tiny differences and avoids cancellation and floating point over
   ).toEqual(["estimate", "5"])
   expect(lookup("-1e308 -1e308\n1e308 1e308", "1")).toEqual(["estimate", "1"])
   expect(lookup("0 0\n3 1", "1")).toEqual(["estimate", "0.3333333333333333"])
+})
+test("keeps the plotted and copied midpoint between close readings", () => {
+  const data = table("0 1.0000000000000001\n2 1.0000000000000003", "en")
+  if (data.kind !== "valid") throw Error(data.kind)
+  const r = interpolate(data.points, number("1", "en")!)
+  expect(r.y.toString()).toBe("1.0000000000000002")
+  expect(r.value.eq(r.y)).toBe(true)
+})
+test("rejects large tables and overly long cells without truncating", () => {
+  expect(table("1".repeat(129) + " 2", "en").kind).toBe("limit")
+  expect(table(" ".repeat(1000001), "en").kind).toBe("limit")
+  const rows = Array.from({ length: 5000 }, (_, i) => i + " 10").join("\n")
+  expect(table(rows, "en").kind).toBe("valid")
+  expect(table(rows + "\n5000 11", "en").kind).toBe("limit")
 })

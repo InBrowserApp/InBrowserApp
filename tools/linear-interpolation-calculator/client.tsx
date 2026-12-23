@@ -5,7 +5,13 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { interpolate, number, table, type Point } from "./core/interpolate"
+import {
+  interpolate,
+  maxNumberLength,
+  number,
+  table,
+  type Point,
+} from "./core/interpolate"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -98,14 +104,15 @@ export default function Client({
   const [raw, setRaw] = useState(example)
   const [target, setTarget] = useState("15")
   const data = useMemo(() => table(raw, lang), [raw, lang])
-  const x = number(target, lang)
+  const tooLong = target.trim().length > maxNumberLength
+  const x = tooLong ? null : number(target, lang)
   const result = data.kind === "valid" && x ? interpolate(data.points, x) : null
   const error =
     !raw.trim() || data.kind === "valid"
       ? ""
-      : data.kind === "needPairs"
-        ? m.needPairs
-        : m[data.kind].replace("{line}", data.line.toLocaleString(lang))
+      : data.kind === "invalidRow" || data.kind === "duplicate"
+        ? m[data.kind].replace("{line}", data.line.toLocaleString(lang))
+        : m[data.kind]
   const invalidX = !!target.trim() && !x
   const decimal = new Intl.NumberFormat(lang)
     .formatToParts(1.1)
@@ -183,7 +190,7 @@ export default function Client({
               role="alert"
               className="text-sm text-destructive"
             >
-              {m.invalidX}
+              {tooLong ? m.limit : m.invalidX}
             </p>
           )}
         </div>
@@ -195,9 +202,9 @@ export default function Client({
           </h2>
           {result && (
             <ToolCopyButton
-              key={result.y.toString()}
+              key={result.value.toString()}
               className="h-auto min-h-10 max-w-full whitespace-normal"
-              value={fmt(result.y)}
+              value={fmt(result.value)}
               copyLabel={m.copy}
               copiedLabel={m.copied}
               failedLabel={m.copyFailed}
@@ -208,7 +215,7 @@ export default function Client({
           dir="ltr"
           className="text-start text-3xl font-semibold tabular-nums"
         >
-          {result ? fmt(result.y) : "—"}
+          {result ? fmt(result.value) : "—"}
         </output>
         {result && data.kind === "valid" && (
           <>

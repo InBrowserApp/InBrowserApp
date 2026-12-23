@@ -15,5 +15,6 @@
   "segment": "Points utilisés",
   "copy": "Copier Y",
   "copied": "Copié",
-  "copyFailed": "Copie impossible"
+  "copyFailed": "Copie impossible",
+  "limit": "Utilisez au maximum 5 000 lignes, 128 caractères par nombre et 1 000 000 de caractères au total."
 }

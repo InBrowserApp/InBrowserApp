@@ -15,5 +15,6 @@
   "segment": "Verwendete Punkte",
   "copy": "Y kopieren",
   "copied": "Kopiert",
-  "copyFailed": "Kopieren fehlgeschlagen"
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "limit": "Verwende höchstens 5.000 Zeilen, 128 Zeichen pro Zahl und insgesamt 1.000.000 Zeichen."
 }

@@ -31,6 +31,8 @@ test("shows neighbors, flags extrapolation and copies a localized estimate", asy
 })
 test("drops stale results, clears to the table and restores the example", () => {
   render(<Client lang="en" messages={m} />)
+  fill(m.target, "2".repeat(129))
+  expect(screen.getByText(m.limit)).toBeTruthy()
   fill(m.target, "oops")
   expect(screen.getByRole("alert").textContent).toBe(m.invalidX)
   expect(screen.queryByText(m.copy)).toBeNull()

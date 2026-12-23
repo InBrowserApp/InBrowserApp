@@ -15,5 +15,6 @@
   "segment": "Gebruikte punten",
   "copy": "Y kopiëren",
   "copied": "Gekopieerd",
-  "copyFailed": "Kopiëren mislukt"
+  "copyFailed": "Kopiëren mislukt",
+  "limit": "Gebruik maximaal 5.000 rijen, 128 tekens per getal en 1.000.000 tekens totaal."
 }

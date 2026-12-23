@@ -15,5 +15,6 @@
   "segment": "Użyte punkty",
   "copy": "Kopiuj Y",
   "copied": "Skopiowano",
-  "copyFailed": "Nie udało się skopiować"
+  "copyFailed": "Nie udało się skopiować",
+  "limit": "Użyj maksymalnie 5 000 wierszy, 128 znaków na liczbę i 1 000 000 znaków łącznie."
 }

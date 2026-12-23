@@ -15,5 +15,6 @@
   "segment": "Kullanılan noktalar",
   "copy": "Y’yi kopyala",
   "copied": "Kopyalandı",
-  "copyFailed": "Kopyalanamadı"
+  "copyFailed": "Kopyalanamadı",
+  "limit": "En fazla 5.000 satır, sayı başına 128 karakter ve toplam 1.000.000 karakter kullanın."
 }

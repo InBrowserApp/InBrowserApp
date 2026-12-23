@@ -3,19 +3,25 @@ import { Decimal } from "decimal.js"
 
 export type Point = { x: Decimal; y: Decimal }
 
+export const maxNumberLength = 128
+
 export function number(raw: string, lang: string) {
   const parsed = parseDecimalText(raw.replaceAll("−", "-"), lang)
   return parsed.kind === "valid" ? new Decimal(parsed.value) : null
 }
 
 export function table(raw: string, lang: string) {
+  const limit = { kind: "limit" } as const
+  if (raw.length > 1_000_000) return limit
   const points: Point[] = []
   const seen = new Set<string>()
   for (const [index, row] of raw.split(/\r\n?|\n/).entries()) {
     if (!row.trim()) continue
+    if (points.length === 5000) return limit
     const cells = /[\t;；؛]/u.test(row)
-      ? row.split(/[\t;；؛]/u)
-      : row.trim().split(/[^\S\u00a0\u202f]+/u)
+      ? row.split(/[\t;；؛]/u, 3)
+      : row.trim().split(/[^\S\u00a0\u202f]+/u, 3)
+    if (cells.some((cell) => cell.trim().length > maxNumberLength)) return limit
     const x = number(cells[0]!, lang)
     const y = number(cells[1] ?? "", lang)
     if (cells.length !== 2 || !x || !y)
@@ -36,7 +42,8 @@ export function interpolate(points: Point[], x: Decimal) {
   const a = points[right - 1]!,
     b = points[right]!
   const match = points[index]
-  if (match?.x.eq(x)) return { kind: "exact", a, b, x, y: match.y } as const
+  if (match?.x.eq(x))
+    return { kind: "exact", a, b, x, y: match.y, value: match.y } as const
 
   // Keep both weighted products exact until the division, including near cancellation.
   const values = [a.x, b.x, x, a.y, b.y]
@@ -45,15 +52,15 @@ export function interpolate(points: Point[], x: Decimal) {
   const D = Decimal.clone({ precision: 2 * (high - low + 1) + 32 })
   const left = new D(b.x).minus(x).times(a.y)
   const rightTerm = new D(x).minus(a.x).times(b.y)
-  const y = left
-    .plus(rightTerm)
-    .div(new D(b.x).minus(a.x))
-    .toSignificantDigits(16)
+  const y = left.plus(rightTerm).div(new D(b.x).minus(a.x))
+  // Round only the displayed value, keeping close table readings distinct.
+  const value = y.toSignificantDigits(Math.max(16, a.y.sd() + 6, b.y.sd() + 6))
   return {
     kind: index <= 0 ? "outside" : "estimate",
     a,
     b,
     x,
     y,
+    value,
   } as const
 }

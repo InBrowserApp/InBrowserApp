@@ -15,5 +15,6 @@
   "segment": "Points used",
   "copy": "Copy Y",
   "copied": "Copied",
-  "copyFailed": "Could not copy"
+  "copyFailed": "Could not copy",
+  "limit": "Use up to 5,000 rows, 128 characters per number and 1,000,000 characters in total."
 }

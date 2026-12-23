@@ -15,5 +15,6 @@
   "segment": "Các điểm được dùng",
   "copy": "Sao chép Y",
   "copied": "Đã sao chép",
-  "copyFailed": "Không thể sao chép"
+  "copyFailed": "Không thể sao chép",
+  "limit": "Tối đa 5.000 hàng, 128 ký tự mỗi số và tổng cộng 1.000.000 ký tự."
 }

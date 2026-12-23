@@ -15,5 +15,6 @@
   "segment": "Punti utilizzati",
   "copy": "Copia Y",
   "copied": "Copiato",
-  "copyFailed": "Impossibile copiare"
+  "copyFailed": "Impossibile copiare",
+  "limit": "Usa al massimo 5.000 righe, 128 caratteri per numero e 1.000.000 di caratteri totali."
 }

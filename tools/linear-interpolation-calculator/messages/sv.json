@@ -15,5 +15,6 @@
   "segment": "Punkter som används",
   "copy": "Kopiera Y",
   "copied": "Kopierat",
-  "copyFailed": "Kunde inte kopiera"
+  "copyFailed": "Kunde inte kopiera",
+  "limit": "Använd högst 5 000 rader, 128 tecken per tal och 1 000 000 tecken totalt."
 }

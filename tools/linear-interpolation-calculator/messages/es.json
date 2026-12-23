@@ -15,5 +15,6 @@
   "segment": "Puntos utilizados",
   "copy": "Copiar Y",
   "copied": "Copiado",
-  "copyFailed": "No se pudo copiar"
+  "copyFailed": "No se pudo copiar",
+  "limit": "Usa hasta 5.000 filas, 128 caracteres por número y 1.000.000 de caracteres en total."
 }

@@ -15,5 +15,6 @@
   "segment": "Punkter som brukes",
   "copy": "Kopier Y",
   "copied": "Kopiert",
-  "copyFailed": "Kunne ikke kopiere"
+  "copyFailed": "Kunne ikke kopiere",
+  "limit": "Bruk opptil 5 000 rader, 128 tegn per tall og 1 000 000 tegn totalt."
 }

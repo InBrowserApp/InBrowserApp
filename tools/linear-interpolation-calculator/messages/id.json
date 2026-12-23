@@ -15,5 +15,6 @@
   "segment": "Titik yang digunakan",
   "copy": "Salin Y",
   "copied": "Tersalin",
-  "copyFailed": "Tidak dapat menyalin"
+  "copyFailed": "Tidak dapat menyalin",
+  "limit": "Gunakan hingga 5.000 baris, 128 karakter per angka, dan total 1.000.000 karakter."
 }
