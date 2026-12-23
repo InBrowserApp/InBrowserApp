@@ -18,14 +18,15 @@
   "tab": "Tab (TSV)",
   "preview": "Table preview",
   "empty": "Paste XML or open a file to preview the table.",
-  "reading": "Reading file…",
+  "reading": "Reading file\u2026",
   "wide": "This selection exceeds 100 columns or 100,000 cells. Choose a different row element or reduce the input.",
-  "count": "Rows: {rows} · Columns: {columns}",
+  "count": "Rows: {rows} \u00b7 Columns: {columns}",
   "first": "Showing the first 10 rows. Copy and download include all rows.",
   "protect": "Prefix possible spreadsheet formulas with an apostrophe",
   "risk": "Only open unprotected data in a spreadsheet if you trust the source.",
   "download": "Download {format}",
   "copy": "Copy {format}",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "namespace": "The same field path uses different XML namespaces. Give each namespace its own prefix before converting."
 }

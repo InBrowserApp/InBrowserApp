@@ -27,5 +27,6 @@
   "download": "Muat turun {format}",
   "copy": "Salin {format}",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "namespace": "Laluan medan yang sama menggunakan ruang nama XML berbeza. Berikan setiap ruang nama awalan tersendiri sebelum penukaran."
 }

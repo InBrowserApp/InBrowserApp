@@ -27,5 +27,6 @@
   "download": "Pobierz {format}",
   "copy": "Kopiuj {format}",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "namespace": "Ta sama ścieżka pola używa różnych przestrzeni nazw XML. Przed konwersją nadaj każdej przestrzeni nazw osobny prefiks."
 }

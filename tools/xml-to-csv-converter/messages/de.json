@@ -27,5 +27,6 @@
   "download": "{format} herunterladen",
   "copy": "{format} kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "namespace": "Derselbe Feldpfad verwendet verschiedene XML-Namensräume. Gib jedem Namensraum vor der Umwandlung ein eigenes Präfix."
 }

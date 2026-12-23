@@ -27,5 +27,6 @@
   "download": "{format} indir",
   "copy": "{format} kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "namespace": "Aynı alan yolu farklı XML ad alanları kullanıyor. Dönüştürmeden önce her ad alanına ayrı bir önek verin."
 }

@@ -27,5 +27,6 @@
   "download": "Baixar {format}",
   "copy": "Copiar {format}",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "namespace": "O mesmo caminho de campo usa namespaces XML diferentes. Atribua um prefixo distinto a cada namespace antes de converter."
 }

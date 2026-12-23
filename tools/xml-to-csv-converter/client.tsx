@@ -8,7 +8,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Sparkles, Eraser, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { convert, parse, limit } from "./core/xml"
+import { flatten, convert, parse, limit } from "./core/xml"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -52,10 +52,10 @@ export default function XmlToCsvConverter({
   const data = parsed && "groups" in parsed ? parsed : null
   const selected = data?.groups.has(path) ? path : data?.suggested
   const matches = selected ? data?.groups.get(selected) : undefined
+  const table = useMemo(() => (matches ? flatten(matches) : null), [matches])
   const result = useMemo(
-    () =>
-      matches && !status ? convert(matches, delimiter, protect) : undefined,
-    [matches, delimiter, protect, status]
+    () => convert(table, delimiter, protect),
+    [table, delimiter, protect]
   )
   const n = (value: number) => value.toLocaleString(lang)
   const format = delimiter === "\t" ? "TSV" : "CSV"
@@ -76,13 +76,20 @@ export default function XmlToCsvConverter({
     setProtect(true)
   }
   function open(file: File) {
-    edit("")
+    task.cancel()
     if (file.size > limit) {
       setStatus("large")
       return
     }
     setStatus("reading")
-    void task.read(file, edit, () => setStatus("fileError"))
+    void task.read(
+      file,
+      (text) => {
+        setPath("")
+        edit(text)
+      },
+      () => setStatus("fileError")
+    )
   }
   function download(text: string) {
     const mime = format === "CSV" ? "text/csv" : "text/tab-separated-values"
@@ -109,7 +116,10 @@ export default function XmlToCsvConverter({
             <Button
               size="sm"
               variant="ghost"
-              onClick={() => edit(clear ? "" : sample)}
+              onClick={() => {
+                edit(clear ? "" : sample)
+                document.getElementById(id)?.focus()
+              }}
             >
               {clear ? <Eraser /> : <Sparkles />}
               {clear ? m.clear : m.example}
@@ -121,10 +131,12 @@ export default function XmlToCsvConverter({
           className="field-sizing-fixed h-60 font-mono"
           placeholder={m.placeholder}
           spellCheck={false}
+          autoCapitalize="none"
+          autoCorrect="off"
           dir="ltr"
           value={source}
           onChange={(e) => edit(e.target.value)}
-          aria-invalid={!!error && status !== "reading"}
+          aria-invalid={!!parsed && "error" in parsed}
           aria-describedby={error ? id + "error" : undefined}
         />
         {error && (
@@ -232,11 +244,15 @@ export default function XmlToCsvConverter({
                   </>
                 )}
                 <div className={actions}>
-                  <Button onClick={() => download(result.text)}>
+                  <Button
+                    disabled={status === "reading"}
+                    onClick={() => download(result.text)}
+                  >
                     <Download />
                     {m.download.replace("{format}", format)}
                   </Button>
                   <ToolCopyButton
+                    disabled={status === "reading"}
                     key={result.text}
                     size="default"
                     value={result.text}

@@ -27,5 +27,6 @@
   "download": "下載 {format}",
   "copy": "複製 {format}",
   "copied": "已複製",
-  "failed": "複製失敗"
+  "failed": "複製失敗",
+  "namespace": "相同的欄位路徑使用了不同的 XML 命名空間。轉換前請為每個命名空間指定獨立的前綴。"
 }

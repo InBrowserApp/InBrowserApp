@@ -27,5 +27,6 @@
   "download": "Télécharger {format}",
   "copy": "Copier {format}",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "namespace": "Le même chemin de champ utilise différents espaces de noms XML. Donnez un préfixe distinct à chaque espace de noms avant la conversion."
 }

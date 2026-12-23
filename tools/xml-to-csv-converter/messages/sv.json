@@ -27,5 +27,6 @@
   "download": "Ladda ner {format}",
   "copy": "Kopiera {format}",
   "copied": "Kopierat",
-  "failed": "Kopiering misslyckades"
+  "failed": "Kopiering misslyckades",
+  "namespace": "Samma fältsökväg använder olika XML-namnrymder. Ge varje namnrymd ett eget prefix före konvertering."
 }

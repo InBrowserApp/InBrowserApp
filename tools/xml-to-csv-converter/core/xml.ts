@@ -6,12 +6,14 @@ type Element = {
   name: string
   path: string
   attributes: [string, string][]
+  preserve: boolean
   text: string
   children: Element[]
 }
 type Parsed = { groups: Map<string, Element[]>; suggested: string }
+type Reason = "doctype" | "complex" | "namespace"
 type Failure =
-  | { error: "doctype" | "complex" | "large" }
+  | { error: Reason | "large" }
   | { error: "invalid"; line: number; column: number }
 
 export function parse(source: string): Parsed | Failure | null {
@@ -24,10 +26,16 @@ export function parse(source: string): Parsed | Failure | null {
   let count = 0
   let suggested = ""
   let depth = Infinity
-  let rejected: "complex" | "doctype" | undefined
-  function reject(reason: "complex" | "doctype"): never {
+  let rejected: Reason | undefined
+  function reject(reason: Reason): never {
     rejected = reason
     throw Error(reason)
+  }
+  const namespaces = new Map<string, string>()
+  function checkNamespace(path: string, uri: string) {
+    if (namespaces.has(path) && namespaces.get(path) !== uri)
+      reject("namespace")
+    namespaces.set(path, uri)
   }
   parser.on("doctype", () => reject("doctype"))
   parser.on("opentag", (tag) => {
@@ -35,13 +43,19 @@ export function parse(source: string): Parsed | Failure | null {
     const path = (parent?.path ?? "") + "/" + tag.name
     if (++count > 20000 || stack.length >= 32 || path.length > 512)
       reject("complex")
+    checkNamespace(path, tag.uri)
+    const space = tag.attributes["xml:space"]?.value
     const attributes = Object.values(tag.attributes)
       .filter((attr) => attr.uri !== "http://www.w3.org/2000/xmlns/")
-      .map(({ name, value }): [string, string] => [name, value])
+      .map(({ name, value, uri }): [string, string] => {
+        checkNamespace(path + "/@" + name, uri)
+        return [name, value]
+      })
     const element: Element = {
       name: tag.name,
       path,
       attributes,
+      preserve: space === undefined ? !!parent?.preserve : space === "preserve",
       text: "",
       children: [],
     }
@@ -81,8 +95,9 @@ export function parse(source: string): Parsed | Failure | null {
 function collect(node: Element, key: string, fields: Map<string, string>) {
   for (const [name, value] of node.attributes)
     fields.set(key + "/@" + name, value)
-  if (node.text.trim() || (!node.children.length && !node.attributes.length))
-    fields.set(key, node.text)
+  const leaf = !node.children.length
+  const text = leaf || node.preserve ? node.text : node.text.trim()
+  if (text || (leaf && !node.attributes.length)) fields.set(key, node.text)
   const counts = new Map<string, number>()
   for (const child of node.children) {
     const n = (counts.get(child.name) ?? 0) + 1
@@ -95,11 +110,7 @@ function collect(node: Element, key: string, fields: Map<string, string>) {
   }
 }
 
-export function convert(
-  elements: Element[],
-  delimiter: string,
-  protect: boolean
-) {
+export function flatten(elements: Element[]) {
   const headers = new Set<string>()
   const records: Map<string, string>[] = []
   for (const element of elements) {
@@ -110,7 +121,15 @@ export function convert(
       return null
     records.push(fields)
   }
-  const names = [...headers]
+  return { names: [...headers], records }
+}
+export function convert(
+  table: ReturnType<typeof flatten>,
+  delimiter: string,
+  protect: boolean
+) {
+  if (!table) return null
+  const { names, records } = table
   let risky = false
   const rows = records.map((record) =>
     names.map((name) => {

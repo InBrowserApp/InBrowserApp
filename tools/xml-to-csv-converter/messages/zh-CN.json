@@ -27,5 +27,6 @@
   "download": "下载 {format}",
   "copy": "复制 {format}",
   "copied": "已复制",
-  "failed": "复制失败"
+  "failed": "复制失败",
+  "namespace": "相同的字段路径使用了不同的 XML 命名空间。转换前请为每个命名空间指定独立的前缀。"
 }

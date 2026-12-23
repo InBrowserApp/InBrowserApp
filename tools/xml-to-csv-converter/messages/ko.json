@@ -27,5 +27,6 @@
   "download": "{format} 다운로드",
   "copy": "{format} 복사",
   "copied": "복사됨",
-  "failed": "복사 실패"
+  "failed": "복사 실패",
+  "namespace": "같은 필드 경로에 서로 다른 XML 네임스페이스가 사용됩니다. 변환하기 전에 각 네임스페이스에 고유한 접두사를 지정하세요."
 }

@@ -27,5 +27,6 @@
   "download": "{format} downloaden",
   "copy": "{format} kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "namespace": "Hetzelfde veldpad gebruikt verschillende XML-naamruimten. Geef elke naamruimte een eigen prefix vóór het converteren."
 }

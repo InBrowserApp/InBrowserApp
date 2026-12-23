@@ -27,5 +27,6 @@
   "download": "Tải {format}",
   "copy": "Sao chép {format}",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "namespace": "Cùng một đường dẫn trường sử dụng các không gian tên XML khác nhau. Hãy đặt tiền tố riêng cho mỗi không gian tên trước khi chuyển đổi."
 }

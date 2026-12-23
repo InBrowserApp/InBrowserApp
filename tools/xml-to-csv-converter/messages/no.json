@@ -27,5 +27,6 @@
   "download": "Last ned {format}",
   "copy": "Kopier {format}",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "namespace": "Den samme feltstien bruker ulike XML-navnerom. Gi hvert navnerom sitt eget prefiks før konvertering."
 }

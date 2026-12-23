@@ -27,5 +27,6 @@
   "download": "Unduh {format}",
   "copy": "Salin {format}",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "namespace": "Jalur bidang yang sama menggunakan namespace XML berbeda. Berikan setiap namespace awalan tersendiri sebelum konversi."
 }

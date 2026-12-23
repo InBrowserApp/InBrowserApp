@@ -27,5 +27,6 @@
   "download": "Descargar {format}",
   "copy": "Copiar {format}",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "namespace": "La misma ruta de campo usa distintos espacios de nombres XML. Asigna un prefijo diferente a cada espacio de nombres antes de convertir."
 }
