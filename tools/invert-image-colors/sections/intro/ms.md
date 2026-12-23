@@ -14,4 +14,4 @@ Kelegapan kekal sama. Kawasan lutsinar sepenuhnya kekal tidak kelihatan. Penukar
 
 Menyongsangkan imbasan monokrom menghasilkan imej positif. Filem warna sering mempunyai topeng jingga yang tidak dapat dibetulkan dengan penyongsangan mudah. Untuk imbasan monokrom dengan warna hitam pudar, laraskan [kecerahan dan kontras](/ms/tools/image-brightness-contrast/) selepas penyongsangan.
 
-Gunakan fail sehingga 64 MiB dan 12 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel. Untuk fail lebih besar, [ubah saiz imej](/ms/tools/image-resizer/) dahulu.
+Gunakan fail sehingga 64 MiB dan 16 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel. Untuk fail lebih besar, [ubah saiz imej](/ms/tools/image-resizer/) dahulu.

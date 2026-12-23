@@ -20,7 +20,7 @@ async function example() {
   return { image, width: image.naturalWidth, height: image.naturalHeight }
 }
 function fits({ width, height }: { width: number; height: number }) {
-  return width * height <= 12000000 && Math.max(width, height) <= 8192
+  return width * height <= 16000000 && Math.max(width, height) <= 8192
 }
 export async function processImage(
   file: File | undefined,

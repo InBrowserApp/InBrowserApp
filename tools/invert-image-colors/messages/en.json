@@ -3,7 +3,7 @@
   "changeFile": "Change image",
   "privacy": "Your image stays in this browser.",
   "example": "Try an example",
-  "failed": "Choose a still PNG, JPEG or WebP up to 12 megapixels, with neither side longer than 8192 pixels. Files can be up to 64 MiB.",
+  "failed": "Choose a still PNG, JPEG or WebP up to 16 megapixels, with neither side longer than 8192 pixels. Files can be up to 64 MiB.",
   "original": "Original",
   "saveError": "Could not create the image. Try a smaller file.",
   "dropHint": "or drop or paste a still image here",

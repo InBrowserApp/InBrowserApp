@@ -14,4 +14,4 @@ Với mỗi kênh đỏ, lục và lam, lấy 255 trừ giá trị 8 bit. Đen t
 
 Đảo bản quét đơn sắc tạo ảnh dương bản. Phim màu thường có mặt nạ cam mà đảo màu đơn giản không thể hiệu chỉnh. Với bản quét đơn sắc có màu đen nhạt, hãy chỉnh [độ sáng và tương phản](/vi/tools/image-brightness-contrast/) sau khi đảo.
 
-Dùng tệp tối đa 64 MiB và 12 megapixel, mỗi cạnh không quá 8192 pixel. Với tệp lớn hơn, hãy [đổi kích thước ảnh](/vi/tools/image-resizer/) trước.
+Dùng tệp tối đa 64 MiB và 16 megapixel, mỗi cạnh không quá 8192 pixel. Với tệp lớn hơn, hãy [đổi kích thước ảnh](/vi/tools/image-resizer/) trước.

@@ -3,7 +3,7 @@
   "changeFile": "更換圖片",
   "privacy": "圖片只在本機處理。",
   "example": "試用範例",
-  "failed": "請選擇不超過 64 MiB、1200 萬像素且每邊不超過 8192 像素的靜態 PNG、JPEG 或 WebP。",
+  "failed": "請選擇不超過 64 MiB、1600 萬像素且每邊不超過 8192 像素的靜態 PNG、JPEG 或 WebP。",
   "original": "原圖",
   "saveError": "無法產生圖片，請嘗試較小的檔案。",
   "dropHint": "或在此拖放或貼上靜態圖片",

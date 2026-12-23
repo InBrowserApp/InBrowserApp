@@ -14,4 +14,4 @@ Opaciteten är oförändrad. Helt genomskinliga områden förblir osynliga. Webb
 
 Invertering av en monokrom skanning ger en positiv bild. Färgfilm har ofta en orange mask som enkel invertering inte kan korrigera. För en monokrom skanning med blekt svärta, justera [ljusstyrka och kontrast](/sv/tools/image-brightness-contrast/) efter inverteringen.
 
-Använd filer på högst 64 MiB och 12 megapixlar, med högst 8192 pixlar per sida. För större filer, [ändra bildstorlek](/sv/tools/image-resizer/) först.
+Använd filer på högst 64 MiB och 16 megapixlar, med högst 8192 pixlar per sida. För större filer, [ändra bildstorlek](/sv/tools/image-resizer/) först.

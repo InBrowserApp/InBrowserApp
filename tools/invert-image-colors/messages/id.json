@@ -3,7 +3,7 @@
   "changeFile": "Ganti gambar",
   "privacy": "Gambar tetap berada di browser ini.",
   "example": "Coba contoh",
-  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 12 megapiksel, dengan setiap sisi maksimal 8192 piksel. File dapat berukuran hingga 64 MiB.",
+  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 16 megapiksel, dengan setiap sisi maksimal 8192 piksel. File dapat berukuran hingga 64 MiB.",
   "original": "Asli",
   "saveError": "Gambar tidak dapat dibuat. Coba file yang lebih kecil.",
   "dropHint": "atau letakkan atau tempel gambar diam di sini",

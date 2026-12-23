@@ -14,4 +14,4 @@ L’opacité reste identique. Les zones entièrement transparentes restent invis
 
 L’inversion d’une numérisation monochrome donne une image positive. Les films couleur ont souvent un masque orange qu’une simple inversion ne peut pas corriger. Pour une numérisation monochrome aux noirs délavés, réglez la [luminosité et le contraste](/fr/tools/image-brightness-contrast/) après inversion.
 
-Utilisez des fichiers de 64 Mio et 12 mégapixels maximum, sans dépasser 8192 pixels par côté. Pour les fichiers plus grands, [redimensionnez l’image](/fr/tools/image-resizer/) au préalable.
+Utilisez des fichiers de 64 Mio et 16 mégapixels maximum, sans dépasser 8192 pixels par côté. Pour les fichiers plus grands, [redimensionnez l’image](/fr/tools/image-resizer/) au préalable.

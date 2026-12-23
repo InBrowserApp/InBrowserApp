@@ -109,6 +109,9 @@ test("compares and downloads the processed file, then clears it", async () => {
   expect(downloadBlob).toHaveBeenCalledWith(file, "photo-inverted.png")
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.queryByText(m.download)).toBeNull()
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.chooseFile })
+  )
 })
 test("rejects excessive allocations and stops between strips", async () => {
   const active = () => true
@@ -117,7 +120,7 @@ test("rejects excessive allocations and stops between strips", async () => {
   ).rejects.toThrow("File too large")
   for (const size of [
     { width: 8193, height: 1 },
-    { width: 4000, height: 3001 },
+    { width: 4000, height: 4001 },
   ]) {
     load.mockResolvedValueOnce({ ...source, ...size })
     await expect(processImage(file, active)).rejects.toThrow("Image too large")
@@ -191,4 +194,21 @@ test("discards a cancelled read and gives extension-only files a basename", asyn
   })
   fireEvent.click(await screen.findByText(m.download))
   expect(downloadBlob).toHaveBeenCalledWith(file, "image-inverted.png")
+})
+
+test("leaves the current photo alone when pasting into a text control", async () => {
+  const pick = setup()
+  pick()
+  await screen.findByText(m.inverted)
+  const editor = document.createElement("textarea")
+  document.body.append(editor)
+  try {
+    expect(fireEvent.paste(editor, { clipboardData: { files: [file] } })).toBe(
+      true
+    )
+    expect(load).toHaveBeenCalledTimes(1)
+    expect(screen.getByRole("status").textContent).toContain("2 × 1 px")
+  } finally {
+    editor.remove()
+  }
 })

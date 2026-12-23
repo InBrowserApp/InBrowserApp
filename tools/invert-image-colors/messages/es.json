@@ -3,7 +3,7 @@
   "changeFile": "Cambiar imagen",
   "privacy": "Tu imagen permanece en este navegador.",
   "example": "Probar un ejemplo",
-  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles y 8192 píxeles por lado. Los archivos pueden tener hasta 64 MiB.",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 16 megapíxeles y 8192 píxeles por lado. Los archivos pueden tener hasta 64 MiB.",
   "original": "Original",
   "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
   "dropHint": "o arrastra o pega aquí una imagen estática",

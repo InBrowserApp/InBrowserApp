@@ -14,4 +14,4 @@ Dekkevnen er uendret. Helt gjennomsiktige områder forblir usynlige. Nettleseren
 
 Invertering av en monokrom skanning gir et positivt bilde. Fargefilm har ofte en oransje maske som enkel invertering ikke kan korrigere. For en monokrom skanning med falmet svart, juster [lysstyrke og kontrast](/no/tools/image-brightness-contrast/) etter invertering.
 
-Bruk filer på opptil 64 MiB og 12 megapiksler, med maksimalt 8192 piksler per side. For større filer, [endre bildestørrelsen](/no/tools/image-resizer/) først.
+Bruk filer på opptil 64 MiB og 16 megapiksler, med maksimalt 8192 piksler per side. For større filer, [endre bildestørrelsen](/no/tools/image-resizer/) først.

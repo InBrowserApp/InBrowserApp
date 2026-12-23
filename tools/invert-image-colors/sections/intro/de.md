@@ -14,4 +14,4 @@ Die Deckkraft bleibt erhalten. Vollständig transparente Bereiche bleiben unsich
 
 Das Invertieren eines monochromen Scans ergibt ein Positiv. Farbfilm hat oft eine orange Maske, die einfaches Invertieren nicht korrigiert. Bei einem monochromen Scan mit verblasstem Schwarz passe nach dem Invertieren [Helligkeit und Kontrast](/de/tools/image-brightness-contrast/) an.
 
-Verwende Dateien bis 64 MiB und 12 Megapixel mit höchstens 8192 Pixeln pro Seite. Für größere Dateien [ändere zuerst die Bildgröße](/de/tools/image-resizer/).
+Verwende Dateien bis 64 MiB und 16 Megapixel mit höchstens 8192 Pixeln pro Seite. Für größere Dateien [ändere zuerst die Bildgröße](/de/tools/image-resizer/).

@@ -14,4 +14,4 @@ Opaklık aynı kalır. Tamamen saydam alanlar görünmez kalır. Tarayıcının 
 
 Tek renkli taramayı tersine çevirmek pozitif görüntü verir. Renkli filmlerde genellikle basit tersine çevirmenin düzeltemediği turuncu bir maske vardır. Siyahları solmuş tek renkli tarama için tersine çevirdikten sonra [parlaklık ve kontrastı](/tr/tools/image-brightness-contrast/) ayarlayın.
 
-Kenar başına 8192 pikseli aşmayan, en fazla 64 MiB ve 12 megapiksellik dosyalar kullanın. Daha büyük dosyalar için önce [görüntüyü yeniden boyutlandırın](/tr/tools/image-resizer/).
+Kenar başına 8192 pikseli aşmayan, en fazla 64 MiB ve 16 megapiksellik dosyalar kullanın. Daha büyük dosyalar için önce [görüntüyü yeniden boyutlandırın](/tr/tools/image-resizer/).

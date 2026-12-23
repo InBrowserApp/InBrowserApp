@@ -14,4 +14,4 @@ La opacidad no cambia. Las zonas totalmente transparentes siguen siendo invisibl
 
 Invertir un escaneo monocromo produce una imagen positiva. La película en color suele tener una máscara naranja que la inversión simple no puede corregir. Para un escaneo monocromo con negros desvaídos, ajusta el [brillo y contraste](/es/tools/image-brightness-contrast/) después de invertir.
 
-Usa archivos de hasta 64 MiB y 12 megapíxeles, sin superar 8192 píxeles por lado. Para archivos mayores, [cambia el tamaño de la imagen](/es/tools/image-resizer/) primero.
+Usa archivos de hasta 64 MiB y 16 megapíxeles, sin superar 8192 píxeles por lado. Para archivos mayores, [cambia el tamaño de la imagen](/es/tools/image-resizer/) primero.

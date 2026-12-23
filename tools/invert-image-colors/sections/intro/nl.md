@@ -14,4 +14,4 @@ De dekking blijft gelijk. Volledig transparante delen blijven onzichtbaar. Kleur
 
 Omkeren van een monochrome scan geeft een positief beeld. Kleurenfilm heeft vaak een oranje masker dat eenvoudig omkeren niet kan corrigeren. Pas bij een monochrome scan met verbleekt zwart na het omkeren de [helderheid en het contrast](/nl/tools/image-brightness-contrast/) aan.
 
-Gebruik bestanden tot 64 MiB en 12 megapixels, met maximaal 8192 pixels per zijde. [Wijzig eerst het formaat](/nl/tools/image-resizer/) van grotere bestanden.
+Gebruik bestanden tot 64 MiB en 16 megapixels, met maximaal 8192 pixels per zijde. [Wijzig eerst het formaat](/nl/tools/image-resizer/) van grotere bestanden.

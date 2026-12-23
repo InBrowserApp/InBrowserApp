@@ -14,4 +14,4 @@ A opacidade permanece igual. Áreas totalmente transparentes continuam invisíve
 
 Inverter uma digitalização monocromática gera uma imagem positiva. Filmes coloridos costumam ter uma máscara laranja que a inversão simples não consegue corrigir. Para uma digitalização monocromática com pretos desbotados, ajuste [brilho e contraste](/pt/tools/image-brightness-contrast/) após a inversão.
 
-Use arquivos de até 64 MiB e 12 megapixels, sem ultrapassar 8192 pixels por lado. Para arquivos maiores, [redimensione a imagem](/pt/tools/image-resizer/) primeiro.
+Use arquivos de até 64 MiB e 16 megapixels, sem ultrapassar 8192 pixels por lado. Para arquivos maiores, [redimensione a imagem](/pt/tools/image-resizer/) primeiro.

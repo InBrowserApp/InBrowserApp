@@ -14,4 +14,4 @@ Krycie pozostaje takie samo. Całkowicie przezroczyste obszary pozostają niewid
 
 Odwrócenie monochromatycznego skanu daje pozytyw. Film kolorowy często ma pomarańczową maskę, której proste odwrócenie nie skoryguje. W monochromatycznym skanie z wyblakłą czernią dostosuj [jasność i kontrast](/pl/tools/image-brightness-contrast/) po odwróceniu.
 
-Używaj plików do 64 MiB i 12 megapikseli, o bokach nie dłuższych niż 8192 piksele. Większe pliki najpierw [zmniejsz](/pl/tools/image-resizer/).
+Używaj plików do 64 MiB i 16 megapikseli, o bokach nie dłuższych niż 8192 piksele. Większe pliki najpierw [zmniejsz](/pl/tools/image-resizer/).

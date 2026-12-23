@@ -14,4 +14,4 @@ Opasitas tetap sama. Area transparan sepenuhnya tetap tak terlihat. Konversi war
 
 Membalikkan hasil pindai monokrom menghasilkan gambar positif. Film warna sering memiliki masker oranye yang tidak dapat diperbaiki dengan pembalikan sederhana. Untuk hasil pindai monokrom dengan warna hitam pudar, atur [kecerahan dan kontras](/id/tools/image-brightness-contrast/) setelah pembalikan.
 
-Gunakan file hingga 64 MiB dan 12 megapiksel, dengan setiap sisi maksimal 8192 piksel. Untuk file lebih besar, [ubah ukuran gambar](/id/tools/image-resizer/) terlebih dahulu.
+Gunakan file hingga 64 MiB dan 16 megapiksel, dengan setiap sisi maksimal 8192 piksel. Untuk file lebih besar, [ubah ukuran gambar](/id/tools/image-resizer/) terlebih dahulu.

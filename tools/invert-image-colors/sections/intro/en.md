@@ -14,4 +14,4 @@ Opacity stays the same. Fully transparent areas remain invisible. Browser color 
 
 Inverting a monochrome scan gives a positive image. Color film often has an orange mask that simple inversion cannot correct. For a monochrome scan with faded blacks, adjust the [brightness and contrast](/tools/image-brightness-contrast/) after inversion.
 
-Use files up to 64 MiB and 12 megapixels, with neither side longer than 8192 pixels. For larger files, [resize the image](/tools/image-resizer/) first.
+Use files up to 64 MiB and 16 megapixels, with neither side longer than 8192 pixels. For larger files, [resize the image](/tools/image-resizer/) first.

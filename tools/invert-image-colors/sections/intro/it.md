@@ -14,4 +14,4 @@ L’opacità resta invariata. Le aree completamente trasparenti restano invisibi
 
 Invertire una scansione monocromatica produce un’immagine positiva. La pellicola a colori ha spesso una maschera arancione che la semplice inversione non può correggere. Per una scansione monocromatica con neri sbiaditi, regola [luminosità e contrasto](/it/tools/image-brightness-contrast/) dopo l’inversione.
 
-Usa file fino a 64 MiB e 12 megapixel, senza superare 8192 pixel per lato. Per file più grandi, [ridimensiona prima l’immagine](/it/tools/image-resizer/).
+Usa file fino a 64 MiB e 16 megapixel, senza superare 8192 pixel per lato. Per file più grandi, [ridimensiona prima l’immagine](/it/tools/image-resizer/).

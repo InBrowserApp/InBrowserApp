@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, ImageIcon, Eraser } from "@workspace/ui/icons"
+import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { processImage, sample } from "./core/invert"
 import type english from "./messages/en.json"
@@ -9,20 +10,15 @@ export type Messages = typeof english
 
 type Photo = { file?: File; png: Blob; width: number; height: number }
 function Preview({ blob, title }: { blob?: Blob; title: string }) {
-  const [url, setUrl] = useState("")
-  useEffect(() => {
-    if (!blob) return
-    const src = URL.createObjectURL(blob)
-    setUrl(src)
-    return () => URL.revokeObjectURL(src)
-  }, [blob])
+  const url = useObjectUrl(blob ?? null)
+  const src = blob ? url : sample
   return (
     <figure className="grid min-w-0 content-start gap-2">
       <figcaption className="text-sm font-medium">{title}</figcaption>
       <div className="flex min-h-28 items-center justify-center overflow-hidden rounded-xl border bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px]">
-        {(!blob || url) && (
+        {src && (
           <img
-            src={blob ? url : sample}
+            src={src}
             alt={title}
             className="block h-auto max-h-[32svh] max-w-full object-contain md:max-h-[55svh]"
           />
@@ -41,6 +37,7 @@ export default function InvertImageColors({
   const [status, setStatus] = useState<
     "processing" | "failed" | "saveError" | null
   >(null)
+  const container = useRef<HTMLDivElement>(null)
   const sequence = useRef(0)
   const open = useCallback(async (file?: File) => {
     const id = ++sequence.current
@@ -63,8 +60,15 @@ export default function InvertImageColors({
   }, [])
   useEffect(() => {
     function paste(event: ClipboardEvent) {
+      if (
+        event.defaultPrevented ||
+        (event.target instanceof HTMLElement &&
+          (event.target.isContentEditable ||
+            event.target.closest("input, textarea")))
+      )
+        return
       const file = event.clipboardData?.files[0]
-      if (file?.type.startsWith("image/") && !event.defaultPrevented) {
+      if (file?.type.startsWith("image/")) {
         event.preventDefault()
         void open(file)
       }
@@ -77,24 +81,32 @@ export default function InvertImageColors({
   }, [open])
   const name = photo?.file?.name || m.sampleName
   return (
-    <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
+    <div
+      ref={container}
+      className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
+    >
       <FileDropPicker
         name={photo ? name : ""}
         compactName
         labels={m}
         icon={ImageIcon}
         accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp"
-        formats="PNG · JPEG · WebP · ≤ 64 MiB"
+        formats="PNG · JPEG · WebP · ≤ 64 MiB · ≤ 16 MP · ≤ 8192 × 8192 px"
         onFile={open}
         example={{ label: m.example, onClick: () => open() }}
       />
-      {status && (
-        <p
-          role={status === "processing" ? "status" : "alert"}
-          className={
-            status === "processing" ? "text-sm" : "text-sm text-destructive"
-          }
-        >
+      <div
+        role="status"
+        className={status === "processing" ? "text-sm" : "sr-only"}
+      >
+        {status === "processing"
+          ? m.processing
+          : photo
+            ? `${m.inverted} · ${photo.width} × ${photo.height} px`
+            : ""}
+      </div>
+      {status && status !== "processing" && (
+        <p role="alert" className="text-sm text-destructive">
           {m[status]}
         </p>
       )}
@@ -112,7 +124,10 @@ export default function InvertImageColors({
               <Button
                 variant="outline"
                 className={button}
-                onClick={() => setPhoto(null)}
+                onClick={() => {
+                  setPhoto(null)
+                  container.current!.querySelector("button")!.focus()
+                }}
               >
                 <Eraser />
                 {m.clear}
