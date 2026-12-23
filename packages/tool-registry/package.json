@@ -468,6 +468,7 @@
     "@tool/images-to-cbz-converter": "workspace:*",
     "@tool/imei-validator": "workspace:*",
     "@tool/intel-hex-to-bin": "workspace:*",
+    "@tool/interleave-pdf-pages": "workspace:*",
     "@tool/interval-ear-training": "workspace:*",
     "@tool/interval-timer": "workspace:*",
     "@tool/invoice-receipt-generator": "workspace:*",

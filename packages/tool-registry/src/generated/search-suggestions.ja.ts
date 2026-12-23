@@ -2308,6 +2308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "pdf",
+    name: "PDFページを交互に結合",
+    slug: "interleave-pdf-pages",
+  },
+  {
     category: "music",
     name: "音程の聴音トレーニング",
     slug: "interval-ear-training",
