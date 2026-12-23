@@ -61269,6 +61269,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "interleave-pdf-pages",
+    category: "pdf",
+    icon: "merge",
+    tags: [
+      "pdf",
+      "merge",
+      "alternate pages",
+      "duplex scan",
+      "odd and even pages",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "دمج صفحات PDF بالتناوب",
+        description:
+          "ادمج الصفحات الفردية والزوجية من ملفي مسح PDF. اعكس صفحات الخلف وأدرها 180° وعاين كل زوج قبل تنزيل PDF محليًا.",
+      },
+      de: {
+        name: "PDF-Seiten abwechselnd zusammenfügen",
+        description:
+          "Kombiniere ungerade und gerade Seiten aus zwei PDF-Scans. Kehre die Rückseiten um, drehe sie um 180° und prüfe jedes Paar vor dem lokalen Download.",
+      },
+      en: {
+        name: "Interleave PDF Pages",
+        description:
+          "Combine odd and even pages from two PDF scans. Reverse the back pages, rotate them 180° and preview each pair before downloading one PDF locally.",
+      },
+      es: {
+        name: "Intercalar páginas PDF",
+        description:
+          "Combina páginas impares y pares de dos escaneos PDF. Invierte el orden de los reversos, gíralos 180° y previsualiza cada pareja antes de descargar un PDF localmente.",
+      },
+      fr: {
+        name: "Alterner les pages PDF",
+        description:
+          "Combinez les pages impaires et paires de deux numérisations PDF. Inversez l’ordre des versos, pivotez-les de 180° et prévisualisez chaque paire avant de télécharger un PDF localement.",
+      },
+      he: {
+        name: "שילוב דפי PDF לסירוגין",
+        description:
+          "שלבו דפים אי־זוגיים וזוגיים משתי סריקות PDF. הפכו את סדר הדפים האחוריים, סובבו אותם ב־180° וצפו בכל זוג לפני הורדת PDF במכשיר.",
+      },
+      hi: {
+        name: "PDF पेज बारी-बारी जोड़ें",
+        description:
+          "दो PDF स्कैन के विषम और सम पेज जोड़ें। पिछले पेजों का क्रम उलटें, उन्हें 180° घुमाएँ और एक PDF डाउनलोड करने से पहले हर जोड़ी देखें।",
+      },
+      id: {
+        name: "Selang-seling Halaman PDF",
+        description:
+          "Gabungkan halaman ganjil dan genap dari dua hasil pindai PDF. Balik urutan halaman belakang, putar 180°, dan pratinjau setiap pasangan sebelum mengunduh PDF secara lokal.",
+      },
+      it: {
+        name: "Alterna pagine PDF",
+        description:
+          "Combina le pagine dispari e pari di due scansioni PDF. Inverti l’ordine dei retro, ruotali di 180° e controlla ogni coppia prima di scaricare un PDF localmente.",
+      },
+      ja: {
+        name: "PDFページを交互に結合",
+        description:
+          "2つのPDFスキャンの奇数・偶数ページを結合。裏面を逆順や180°回転にして各組を確認し、ブラウザ内で1つのPDFに保存します。",
+      },
+      ko: {
+        name: "PDF 페이지 교차 결합",
+        description:
+          "두 PDF 스캔의 홀수·짝수 페이지를 결합합니다. 뒷면을 역순으로 놓거나 180° 회전하고 각 쌍을 확인한 뒤 브라우저에서 PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Selang-selikan Halaman PDF",
+        description:
+          "Gabungkan halaman ganjil dan genap daripada dua imbasan PDF. Songsangkan halaman belakang, putar 180° dan pratonton setiap pasangan sebelum memuat turun PDF secara setempat.",
+      },
+      nl: {
+        name: "PDF-pagina’s om en om samenvoegen",
+        description:
+          "Combineer oneven en even pagina’s uit twee PDF-scans. Keer de achterkanten om, draai ze 180° en bekijk elk paar voordat je lokaal één PDF downloadt.",
+      },
+      no: {
+        name: "Flett PDF-sider annenhver gang",
+        description:
+          "Kombiner oddetalls- og partallssider fra to PDF-skanninger. Snu baksidenes rekkefølge, roter dem 180° og forhåndsvis parene før lokal nedlasting.",
+      },
+      pl: {
+        name: "Przeplatanie stron PDF",
+        description:
+          "Połącz nieparzyste i parzyste strony z dwóch skanów PDF. Odwróć kolejność tyłów, obróć je o 180° i sprawdź pary przed lokalnym pobraniem.",
+      },
+      pt: {
+        name: "Intercalar páginas de PDF",
+        description:
+          "Combine páginas ímpares e pares de duas digitalizações em PDF. Inverta a ordem dos versos, gire-os em 180° e confira cada par antes de baixar um PDF localmente.",
+      },
+      ru: {
+        name: "Чередование страниц PDF",
+        description:
+          "Объединяйте нечётные и чётные страницы двух PDF-сканов. Обращайте порядок оборотов, поворачивайте их на 180° и проверяйте пары перед локальным скачиванием.",
+      },
+      sv: {
+        name: "Varva PDF-sidor",
+        description:
+          "Kombinera udda och jämna sidor från två PDF-skanningar. Vänd baksidornas ordning, rotera dem 180° och granska varje par före lokal nedladdning.",
+      },
+      th: {
+        name: "สลับหน้ากระดาษ PDF",
+        description:
+          "รวมหน้าคี่และหน้าคู่จาก PDF สแกนสองไฟล์ กลับลำดับด้านหลัง หมุน 180° และดูตัวอย่างแต่ละคู่ก่อนดาวน์โหลด PDF ในเครื่อง",
+      },
+      tr: {
+        name: "PDF Sayfalarını Sırayla Birleştirme",
+        description:
+          "İki PDF taramasındaki tek ve çift sayfaları birleştirin. Arka yüzlerin sırasını ters çevirin, 180° döndürün ve tek PDF indirmeden önce her çifti yerel olarak önizleyin.",
+      },
+      vi: {
+        name: "Xen kẽ trang PDF",
+        description:
+          "Kết hợp trang lẻ và chẵn từ hai bản quét PDF. Đảo thứ tự mặt sau, xoay 180° và xem từng cặp trước khi tải một PDF trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "交替合并 PDF 页面",
+        description:
+          "将两份 PDF 扫描件的奇偶页交替合并。反转背面顺序、旋转 180° 并预览每对页面，然后在本地下载一个 PDF。",
+      },
+      "zh-TW": {
+        name: "交錯合併 PDF 頁面",
+        description:
+          "將兩份 PDF 掃描檔的奇偶頁交錯合併。反轉背面順序、旋轉 180° 並預覽每對頁面，然後在本機下載一個 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-splitter", "pdf-merger"],
+  },
+  {
     slug: "interval-ear-training",
     category: "music",
     icon: "ear",
@@ -199768,6 +199900,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "binary-file-comparison",
       "file-checksum-verifier",
     ],
+  },
+  "interleave-pdf-pages": {
+    slug: "interleave-pdf-pages",
+    category: "pdf",
+    icon: "merge",
+    tags: [
+      "pdf",
+      "merge",
+      "alternate pages",
+      "duplex scan",
+      "odd and even pages",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "دمج صفحات PDF بالتناوب",
+        description:
+          "ادمج الصفحات الفردية والزوجية من ملفي مسح PDF. اعكس صفحات الخلف وأدرها 180° وعاين كل زوج قبل تنزيل PDF محليًا.",
+      },
+      de: {
+        name: "PDF-Seiten abwechselnd zusammenfügen",
+        description:
+          "Kombiniere ungerade und gerade Seiten aus zwei PDF-Scans. Kehre die Rückseiten um, drehe sie um 180° und prüfe jedes Paar vor dem lokalen Download.",
+      },
+      en: {
+        name: "Interleave PDF Pages",
+        description:
+          "Combine odd and even pages from two PDF scans. Reverse the back pages, rotate them 180° and preview each pair before downloading one PDF locally.",
+      },
+      es: {
+        name: "Intercalar páginas PDF",
+        description:
+          "Combina páginas impares y pares de dos escaneos PDF. Invierte el orden de los reversos, gíralos 180° y previsualiza cada pareja antes de descargar un PDF localmente.",
+      },
+      fr: {
+        name: "Alterner les pages PDF",
+        description:
+          "Combinez les pages impaires et paires de deux numérisations PDF. Inversez l’ordre des versos, pivotez-les de 180° et prévisualisez chaque paire avant de télécharger un PDF localement.",
+      },
+      he: {
+        name: "שילוב דפי PDF לסירוגין",
+        description:
+          "שלבו דפים אי־זוגיים וזוגיים משתי סריקות PDF. הפכו את סדר הדפים האחוריים, סובבו אותם ב־180° וצפו בכל זוג לפני הורדת PDF במכשיר.",
+      },
+      hi: {
+        name: "PDF पेज बारी-बारी जोड़ें",
+        description:
+          "दो PDF स्कैन के विषम और सम पेज जोड़ें। पिछले पेजों का क्रम उलटें, उन्हें 180° घुमाएँ और एक PDF डाउनलोड करने से पहले हर जोड़ी देखें।",
+      },
+      id: {
+        name: "Selang-seling Halaman PDF",
+        description:
+          "Gabungkan halaman ganjil dan genap dari dua hasil pindai PDF. Balik urutan halaman belakang, putar 180°, dan pratinjau setiap pasangan sebelum mengunduh PDF secara lokal.",
+      },
+      it: {
+        name: "Alterna pagine PDF",
+        description:
+          "Combina le pagine dispari e pari di due scansioni PDF. Inverti l’ordine dei retro, ruotali di 180° e controlla ogni coppia prima di scaricare un PDF localmente.",
+      },
+      ja: {
+        name: "PDFページを交互に結合",
+        description:
+          "2つのPDFスキャンの奇数・偶数ページを結合。裏面を逆順や180°回転にして各組を確認し、ブラウザ内で1つのPDFに保存します。",
+      },
+      ko: {
+        name: "PDF 페이지 교차 결합",
+        description:
+          "두 PDF 스캔의 홀수·짝수 페이지를 결합합니다. 뒷면을 역순으로 놓거나 180° 회전하고 각 쌍을 확인한 뒤 브라우저에서 PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Selang-selikan Halaman PDF",
+        description:
+          "Gabungkan halaman ganjil dan genap daripada dua imbasan PDF. Songsangkan halaman belakang, putar 180° dan pratonton setiap pasangan sebelum memuat turun PDF secara setempat.",
+      },
+      nl: {
+        name: "PDF-pagina’s om en om samenvoegen",
+        description:
+          "Combineer oneven en even pagina’s uit twee PDF-scans. Keer de achterkanten om, draai ze 180° en bekijk elk paar voordat je lokaal één PDF downloadt.",
+      },
+      no: {
+        name: "Flett PDF-sider annenhver gang",
+        description:
+          "Kombiner oddetalls- og partallssider fra to PDF-skanninger. Snu baksidenes rekkefølge, roter dem 180° og forhåndsvis parene før lokal nedlasting.",
+      },
+      pl: {
+        name: "Przeplatanie stron PDF",
+        description:
+          "Połącz nieparzyste i parzyste strony z dwóch skanów PDF. Odwróć kolejność tyłów, obróć je o 180° i sprawdź pary przed lokalnym pobraniem.",
+      },
+      pt: {
+        name: "Intercalar páginas de PDF",
+        description:
+          "Combine páginas ímpares e pares de duas digitalizações em PDF. Inverta a ordem dos versos, gire-os em 180° e confira cada par antes de baixar um PDF localmente.",
+      },
+      ru: {
+        name: "Чередование страниц PDF",
+        description:
+          "Объединяйте нечётные и чётные страницы двух PDF-сканов. Обращайте порядок оборотов, поворачивайте их на 180° и проверяйте пары перед локальным скачиванием.",
+      },
+      sv: {
+        name: "Varva PDF-sidor",
+        description:
+          "Kombinera udda och jämna sidor från två PDF-skanningar. Vänd baksidornas ordning, rotera dem 180° och granska varje par före lokal nedladdning.",
+      },
+      th: {
+        name: "สลับหน้ากระดาษ PDF",
+        description:
+          "รวมหน้าคี่และหน้าคู่จาก PDF สแกนสองไฟล์ กลับลำดับด้านหลัง หมุน 180° และดูตัวอย่างแต่ละคู่ก่อนดาวน์โหลด PDF ในเครื่อง",
+      },
+      tr: {
+        name: "PDF Sayfalarını Sırayla Birleştirme",
+        description:
+          "İki PDF taramasındaki tek ve çift sayfaları birleştirin. Arka yüzlerin sırasını ters çevirin, 180° döndürün ve tek PDF indirmeden önce her çifti yerel olarak önizleyin.",
+      },
+      vi: {
+        name: "Xen kẽ trang PDF",
+        description:
+          "Kết hợp trang lẻ và chẵn từ hai bản quét PDF. Đảo thứ tự mặt sau, xoay 180° và xem từng cặp trước khi tải một PDF trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "交替合并 PDF 页面",
+        description:
+          "将两份 PDF 扫描件的奇偶页交替合并。反转背面顺序、旋转 180° 并预览每对页面，然后在本地下载一个 PDF。",
+      },
+      "zh-TW": {
+        name: "交錯合併 PDF 頁面",
+        description:
+          "將兩份 PDF 掃描檔的奇偶頁交錯合併。反轉背面順序、旋轉 180° 並預覽每對頁面，然後在本機下載一個 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-splitter", "pdf-merger"],
   },
   "interval-ear-training": {
     slug: "interval-ear-training",

@@ -42414,6 +42414,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "interleave-pdf-pages",
+    language: "ar",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "de",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "en",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "es",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "fr",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "he",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "hi",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "id",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "it",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "ja",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "ko",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "ms",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "nl",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "no",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "pl",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "pt",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "ru",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "sv",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "th",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "tr",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "vi",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "zh-CN",
+  },
+  {
+    slug: "interleave-pdf-pages",
+    language: "zh-TW",
+  },
+  {
     slug: "interval-ear-training",
     language: "ar",
   },

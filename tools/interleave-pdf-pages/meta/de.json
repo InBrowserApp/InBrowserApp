@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Seiten abwechselnd zusammenfügen",
+  "description": "Kombiniere ungerade und gerade Seiten aus zwei PDF-Scans. Kehre die Rückseiten um, drehe sie um 180° und prüfe jedes Paar vor dem lokalen Download."
+}

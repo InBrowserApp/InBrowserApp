@@ -568,6 +568,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
   "imei-validator": () => import("@tool/imei-validator/page"),
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
+  "interleave-pdf-pages": () => import("@tool/interleave-pdf-pages/page"),
   "interval-ear-training": () => import("@tool/interval-ear-training/page"),
   "interval-timer": () => import("@tool/interval-timer/page"),
   "invoice-receipt-generator": () =>

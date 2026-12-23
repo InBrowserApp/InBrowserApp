@@ -1,0 +1,4 @@
+{
+  "name": "Interleave PDF Pages",
+  "description": "Combine odd and even pages from two PDF scans. Reverse the back pages, rotate them 180° and preview each pair before downloading one PDF locally."
+}
