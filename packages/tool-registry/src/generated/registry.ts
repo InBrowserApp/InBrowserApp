@@ -135723,6 +135723,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
   },
   {
+    slug: "white-balance",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "white balance",
+      "color temperature",
+      "photo color correction",
+      "tint",
+      "warmth",
+      "remove color cast",
+      "gray point",
+    ],
+    locales: {
+      ar: {
+        name: "ضبط توازن اللون الأبيض",
+        description:
+          "صحح المسحة الصفراء أو الزرقاء أو الخضراء في الصورة. اختر منطقة رمادية أو بيضاء محايدة واضبط الحرارة والصبغة ثم نزّل PNG بالحجم الكامل.",
+      },
+      de: {
+        name: "Weißabgleich anpassen",
+        description:
+          "Korrigiere gelbe, blaue oder grüne Farbstiche im Foto. Wähle einen neutralen grauen oder weißen Bereich, passe Temperatur und Tönung an und lade ein PNG in voller Größe herunter.",
+      },
+      en: {
+        name: "White Balance Adjuster",
+        description:
+          "Correct yellow, blue or green casts in a photo. Pick a neutral gray or white area, adjust temperature and tint, then download a full-size PNG.",
+      },
+      es: {
+        name: "Ajustar balance de blancos",
+        description:
+          "Corrige dominantes amarillas, azules o verdes en una foto. Elige una zona gris o blanca neutra, ajusta temperatura y matiz y descarga un PNG a tamaño completo.",
+      },
+      fr: {
+        name: "Réglage de la balance des blancs",
+        description:
+          "Corrigez les dominantes jaunes, bleues ou vertes d’une photo. Choisissez une zone gris ou blanc neutre, réglez température et teinte, puis téléchargez un PNG pleine taille.",
+      },
+      he: {
+        name: "כוונון איזון לבן",
+        description:
+          "תקנו גוון צהוב, כחול או ירוק בתמונה. בחרו אזור אפור או לבן ניטרלי, כוונו טמפרטורה וגוון והורידו PNG בגודל מלא.",
+      },
+      hi: {
+        name: "व्हाइट बैलेंस एडजस्टर",
+        description:
+          "फ़ोटो में पीला, नीला या हरा रंग-झुकाव ठीक करें। न्यूट्रल ग्रे या सफ़ेद क्षेत्र चुनें, तापमान और टिंट समायोजित करें और पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengatur White Balance",
+        description:
+          "Koreksi semburat kuning, biru, atau hijau pada foto. Pilih area abu-abu atau putih netral, atur temperatur dan tint, lalu unduh PNG ukuran penuh.",
+      },
+      it: {
+        name: "Regola bilanciamento del bianco",
+        description:
+          "Correggi dominanti gialle, blu o verdi in una foto. Scegli un’area grigia o bianca neutra, regola temperatura e tinta e scarica un PNG a dimensioni originali.",
+      },
+      ja: {
+        name: "ホワイトバランス調整",
+        description:
+          "写真の黄、青、緑かぶりを補正。中立のグレーや白を選び、色温度と色かぶり補正を調整して原寸PNGを保存できます。",
+      },
+      ko: {
+        name: "화이트 밸런스 조절",
+        description:
+          "사진의 노란색, 파란색 또는 녹색 색조를 보정합니다. 중성 회색이나 흰색을 선택하고 색온도와 색조를 조절한 뒤 원본 크기 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pelarasan Imbangan Putih",
+        description:
+          "Betulkan semburat kuning, biru atau hijau dalam foto. Pilih kawasan kelabu atau putih neutral, laraskan suhu dan tint, kemudian muat turun PNG saiz penuh.",
+      },
+      nl: {
+        name: "Witbalans aanpassen",
+        description:
+          "Corrigeer gele, blauwe of groene kleurzweem in een foto. Kies een neutraal grijs of wit gebied, pas temperatuur en kleurtint aan en download een PNG op volledige grootte.",
+      },
+      no: {
+        name: "Juster hvitbalanse",
+        description:
+          "Korriger gule, blå eller grønne fargestikk i et bilde. Velg et nøytralt grått eller hvitt område, juster temperatur og fargetone og last ned PNG i full størrelse.",
+      },
+      pl: {
+        name: "Regulacja balansu bieli",
+        description:
+          "Popraw żółty, niebieski lub zielony zafarb na zdjęciu. Wybierz neutralny szary lub biały obszar, ustaw temperaturę i odcień, a następnie pobierz PNG w pełnym rozmiarze.",
+      },
+      pt: {
+        name: "Ajustar balanço de branco",
+        description:
+          "Corrija tons amarelados, azulados ou esverdeados em uma foto. Escolha uma área cinza ou branca neutra, ajuste temperatura e matiz e baixe um PNG em tamanho integral.",
+      },
+      ru: {
+        name: "Настройка баланса белого",
+        description:
+          "Исправьте жёлтый, синий или зелёный оттенок на фотографии. Выберите нейтральную серую или белую область, настройте температуру и оттенок и скачайте PNG полного размера.",
+      },
+      sv: {
+        name: "Justera vitbalans",
+        description:
+          "Korrigera gula, blå eller gröna färgstick i ett foto. Välj ett neutralt grått eller vitt område, justera temperatur och färgton och ladda ner PNG i full storlek.",
+      },
+      th: {
+        name: "ปรับสมดุลแสงขาว",
+        description:
+          "แก้สีเหลือง น้ำเงินหรือเขียวติดในภาพ เลือกบริเวณเทาหรือขาวเป็นกลาง ปรับอุณหภูมิสีและโทนสี แล้วดาวน์โหลด PNG ขนาดเต็ม",
+      },
+      tr: {
+        name: "Beyaz Dengesi Ayarlama",
+        description:
+          "Bir fotoğraftaki sarı, mavi veya yeşil renk sapmalarını düzeltin. Nötr gri ya da beyaz bir alan seçin, sıcaklık ve renk tonunu ayarlayın ve tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh cân bằng trắng",
+        description:
+          "Sửa ám vàng, xanh lam hoặc xanh lục trong ảnh. Chọn vùng xám hay trắng trung tính, chỉnh nhiệt độ và sắc thái rồi tải PNG kích thước gốc.",
+      },
+      "zh-CN": {
+        name: "白平衡调整工具",
+        description:
+          "校正照片中的黄色、蓝色或绿色偏色。选取中性灰或白色区域，调整色温和色调，然后下载原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "白平衡調整工具",
+        description:
+          "校正照片中的黃色、藍色或綠色偏色。選取中性灰或白色區域，調整色溫和色調，然後下載原尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-brightness-contrast",
+      "image-histogram",
+      "image-color-replacer",
+      "image-sharpener",
+    ],
+  },
+  {
     slug: "white-noise-generator",
     category: "audio",
     icon: "audio-lines",
@@ -275872,6 +276010,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["whirlpool-hash"],
     relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
+  },
+  "white-balance": {
+    slug: "white-balance",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "white balance",
+      "color temperature",
+      "photo color correction",
+      "tint",
+      "warmth",
+      "remove color cast",
+      "gray point",
+    ],
+    locales: {
+      ar: {
+        name: "ضبط توازن اللون الأبيض",
+        description:
+          "صحح المسحة الصفراء أو الزرقاء أو الخضراء في الصورة. اختر منطقة رمادية أو بيضاء محايدة واضبط الحرارة والصبغة ثم نزّل PNG بالحجم الكامل.",
+      },
+      de: {
+        name: "Weißabgleich anpassen",
+        description:
+          "Korrigiere gelbe, blaue oder grüne Farbstiche im Foto. Wähle einen neutralen grauen oder weißen Bereich, passe Temperatur und Tönung an und lade ein PNG in voller Größe herunter.",
+      },
+      en: {
+        name: "White Balance Adjuster",
+        description:
+          "Correct yellow, blue or green casts in a photo. Pick a neutral gray or white area, adjust temperature and tint, then download a full-size PNG.",
+      },
+      es: {
+        name: "Ajustar balance de blancos",
+        description:
+          "Corrige dominantes amarillas, azules o verdes en una foto. Elige una zona gris o blanca neutra, ajusta temperatura y matiz y descarga un PNG a tamaño completo.",
+      },
+      fr: {
+        name: "Réglage de la balance des blancs",
+        description:
+          "Corrigez les dominantes jaunes, bleues ou vertes d’une photo. Choisissez une zone gris ou blanc neutre, réglez température et teinte, puis téléchargez un PNG pleine taille.",
+      },
+      he: {
+        name: "כוונון איזון לבן",
+        description:
+          "תקנו גוון צהוב, כחול או ירוק בתמונה. בחרו אזור אפור או לבן ניטרלי, כוונו טמפרטורה וגוון והורידו PNG בגודל מלא.",
+      },
+      hi: {
+        name: "व्हाइट बैलेंस एडजस्टर",
+        description:
+          "फ़ोटो में पीला, नीला या हरा रंग-झुकाव ठीक करें। न्यूट्रल ग्रे या सफ़ेद क्षेत्र चुनें, तापमान और टिंट समायोजित करें और पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengatur White Balance",
+        description:
+          "Koreksi semburat kuning, biru, atau hijau pada foto. Pilih area abu-abu atau putih netral, atur temperatur dan tint, lalu unduh PNG ukuran penuh.",
+      },
+      it: {
+        name: "Regola bilanciamento del bianco",
+        description:
+          "Correggi dominanti gialle, blu o verdi in una foto. Scegli un’area grigia o bianca neutra, regola temperatura e tinta e scarica un PNG a dimensioni originali.",
+      },
+      ja: {
+        name: "ホワイトバランス調整",
+        description:
+          "写真の黄、青、緑かぶりを補正。中立のグレーや白を選び、色温度と色かぶり補正を調整して原寸PNGを保存できます。",
+      },
+      ko: {
+        name: "화이트 밸런스 조절",
+        description:
+          "사진의 노란색, 파란색 또는 녹색 색조를 보정합니다. 중성 회색이나 흰색을 선택하고 색온도와 색조를 조절한 뒤 원본 크기 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pelarasan Imbangan Putih",
+        description:
+          "Betulkan semburat kuning, biru atau hijau dalam foto. Pilih kawasan kelabu atau putih neutral, laraskan suhu dan tint, kemudian muat turun PNG saiz penuh.",
+      },
+      nl: {
+        name: "Witbalans aanpassen",
+        description:
+          "Corrigeer gele, blauwe of groene kleurzweem in een foto. Kies een neutraal grijs of wit gebied, pas temperatuur en kleurtint aan en download een PNG op volledige grootte.",
+      },
+      no: {
+        name: "Juster hvitbalanse",
+        description:
+          "Korriger gule, blå eller grønne fargestikk i et bilde. Velg et nøytralt grått eller hvitt område, juster temperatur og fargetone og last ned PNG i full størrelse.",
+      },
+      pl: {
+        name: "Regulacja balansu bieli",
+        description:
+          "Popraw żółty, niebieski lub zielony zafarb na zdjęciu. Wybierz neutralny szary lub biały obszar, ustaw temperaturę i odcień, a następnie pobierz PNG w pełnym rozmiarze.",
+      },
+      pt: {
+        name: "Ajustar balanço de branco",
+        description:
+          "Corrija tons amarelados, azulados ou esverdeados em uma foto. Escolha uma área cinza ou branca neutra, ajuste temperatura e matiz e baixe um PNG em tamanho integral.",
+      },
+      ru: {
+        name: "Настройка баланса белого",
+        description:
+          "Исправьте жёлтый, синий или зелёный оттенок на фотографии. Выберите нейтральную серую или белую область, настройте температуру и оттенок и скачайте PNG полного размера.",
+      },
+      sv: {
+        name: "Justera vitbalans",
+        description:
+          "Korrigera gula, blå eller gröna färgstick i ett foto. Välj ett neutralt grått eller vitt område, justera temperatur och färgton och ladda ner PNG i full storlek.",
+      },
+      th: {
+        name: "ปรับสมดุลแสงขาว",
+        description:
+          "แก้สีเหลือง น้ำเงินหรือเขียวติดในภาพ เลือกบริเวณเทาหรือขาวเป็นกลาง ปรับอุณหภูมิสีและโทนสี แล้วดาวน์โหลด PNG ขนาดเต็ม",
+      },
+      tr: {
+        name: "Beyaz Dengesi Ayarlama",
+        description:
+          "Bir fotoğraftaki sarı, mavi veya yeşil renk sapmalarını düzeltin. Nötr gri ya da beyaz bir alan seçin, sıcaklık ve renk tonunu ayarlayın ve tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh cân bằng trắng",
+        description:
+          "Sửa ám vàng, xanh lam hoặc xanh lục trong ảnh. Chọn vùng xám hay trắng trung tính, chỉnh nhiệt độ và sắc thái rồi tải PNG kích thước gốc.",
+      },
+      "zh-CN": {
+        name: "白平衡调整工具",
+        description:
+          "校正照片中的黄色、蓝色或绿色偏色。选取中性灰或白色区域，调整色温和色调，然后下载原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "白平衡調整工具",
+        description:
+          "校正照片中的黃色、藍色或綠色偏色。選取中性灰或白色區域，調整色溫和色調，然後下載原尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-brightness-contrast",
+      "image-histogram",
+      "image-color-replacer",
+      "image-sharpener",
+    ],
   },
   "white-noise-generator": {
     slug: "white-noise-generator",

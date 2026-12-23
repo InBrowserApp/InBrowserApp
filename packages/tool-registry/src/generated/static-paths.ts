@@ -93934,6 +93934,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "white-balance",
+    language: "ar",
+  },
+  {
+    slug: "white-balance",
+    language: "de",
+  },
+  {
+    slug: "white-balance",
+    language: "en",
+  },
+  {
+    slug: "white-balance",
+    language: "es",
+  },
+  {
+    slug: "white-balance",
+    language: "fr",
+  },
+  {
+    slug: "white-balance",
+    language: "he",
+  },
+  {
+    slug: "white-balance",
+    language: "hi",
+  },
+  {
+    slug: "white-balance",
+    language: "id",
+  },
+  {
+    slug: "white-balance",
+    language: "it",
+  },
+  {
+    slug: "white-balance",
+    language: "ja",
+  },
+  {
+    slug: "white-balance",
+    language: "ko",
+  },
+  {
+    slug: "white-balance",
+    language: "ms",
+  },
+  {
+    slug: "white-balance",
+    language: "nl",
+  },
+  {
+    slug: "white-balance",
+    language: "no",
+  },
+  {
+    slug: "white-balance",
+    language: "pl",
+  },
+  {
+    slug: "white-balance",
+    language: "pt",
+  },
+  {
+    slug: "white-balance",
+    language: "ru",
+  },
+  {
+    slug: "white-balance",
+    language: "sv",
+  },
+  {
+    slug: "white-balance",
+    language: "th",
+  },
+  {
+    slug: "white-balance",
+    language: "tr",
+  },
+  {
+    slug: "white-balance",
+    language: "vi",
+  },
+  {
+    slug: "white-balance",
+    language: "zh-CN",
+  },
+  {
+    slug: "white-balance",
+    language: "zh-TW",
+  },
+  {
     slug: "white-noise-generator",
     language: "ar",
   },

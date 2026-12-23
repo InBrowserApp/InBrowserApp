@@ -5108,6 +5108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whirlpool-hash-text-or-file",
   },
   {
+    category: "image",
+    name: "Настройка баланса белого",
+    slug: "white-balance",
+  },
+  {
     category: "audio",
     name: "Генератор белого шума",
     slug: "white-noise-generator",
