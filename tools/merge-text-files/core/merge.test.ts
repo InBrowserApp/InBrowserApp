@@ -45,6 +45,7 @@ it("keeps existing endings and pads only where needed", async () => {
 it("rejects invalid text, marks every problem and limits batches", async () => {
   expect(await run(["ok", [255], "x\0y", [255, 254, 1]])).toEqual({
     invalid: [1, 2, 3],
+    readFailed: false,
   })
   expect(fits([{ size: 20 * 1024 ** 2 } as File])).toBe(true)
   expect(fits([{ size: 20 * 1024 ** 2 + 1 } as File])).toBe(false)
@@ -56,4 +57,17 @@ it("does not cut a surrogate pair or trim the download", async () => {
   expect(result.partial).toBe(true)
   expect(result.preview).toBe(text)
   expect(await result.output!.text()).toBe(text + "😀\ny")
+})
+it("marks only the file that became unreadable", async () => {
+  const unavailable = new File([], "unavailable.txt")
+  unavailable.arrayBuffer = async () => {
+    throw new Error("File changed")
+  }
+  expect(
+    await merge({
+      files: [new File(["ok"], "valid.txt"), unavailable],
+      separator: "line",
+      headings: false,
+    })
+  ).toEqual({ invalid: [1], readFailed: true })
 })

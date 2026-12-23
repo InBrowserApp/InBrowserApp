@@ -37,6 +37,7 @@ export default function Client({
   lang: string
   messages: Messages
 }) {
+  const picker = useRef<HTMLButtonElement>(null)
   const nextId = useRef(0)
   const [files, setFiles] = useState<Entry[]>([])
   const [settings, setSettings] = useState<Settings>({
@@ -74,6 +75,7 @@ export default function Client({
   const result = reply === "failed" ? undefined : reply
   return (
     <FileMergePanel
+      pickerRef={picker}
       lang={lang}
       accept=".txt,.log,.md,.markdown,text/plain,text/markdown"
       formats="TXT · LOG · MD"
@@ -81,12 +83,7 @@ export default function Client({
       files={files.map(({ file, id }, i) => ({
         id,
         name: file.name,
-        count:
-          result?.invalid.includes(i) || reply === "failed"
-            ? "unreadable"
-            : reply
-              ? file.size
-              : undefined,
+        count: result?.invalid.includes(i) ? "unreadable" : file.size,
       }))}
       onAdd={(batch) =>
         select([
@@ -113,13 +110,16 @@ export default function Client({
               )}
               disabled={!files[index + offset]}
               onClick={(event) => {
-                if (event.detail === 0 && !files[index + 2 * offset]) {
-                  const sibling =
-                    offset < 0
-                      ? event.currentTarget.nextElementSibling
-                      : event.currentTarget.previousElementSibling
-                  if (sibling instanceof HTMLButtonElement)
-                    requestAnimationFrame(() => sibling.focus())
+                if (event.detail === 0) {
+                  const button = event.currentTarget
+                  requestAnimationFrame(() => {
+                    const target = !button.disabled
+                      ? button
+                      : offset < 0
+                        ? button.nextElementSibling
+                        : button.previousElementSibling
+                    if (target instanceof HTMLButtonElement) target.focus()
+                  })
                 }
                 move(index, offset)
               }}
@@ -160,7 +160,10 @@ export default function Client({
             <Button
               variant="ghost"
               className="h-auto min-h-10 whitespace-normal"
-              onClick={() => select([])}
+              onClick={() => {
+                select([])
+                requestAnimationFrame(() => picker.current?.focus())
+              }}
             >
               {m.clear}
             </Button>
@@ -201,7 +204,7 @@ export default function Client({
             </p>
           ) : reply === "failed" || reply.invalid.length ? (
             <p role="alert" className="text-sm text-destructive">
-              {reply === "failed" ? m.failed : m.invalid}
+              {reply === "failed" || reply.readFailed ? m.failed : m.invalid}
             </p>
           ) : files.length === 1 ? (
             <p role="status" className="text-sm">
@@ -224,6 +227,9 @@ export default function Client({
                 </Button>
               </div>
               <pre
+                role="region"
+                // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Let keyboard users scroll long previews.
+                tabIndex={0}
                 aria-label={m.preview}
                 dir="auto"
                 className="max-h-72 overflow-auto rounded-lg border bg-muted/40 p-3 text-sm wrap-anywhere whitespace-pre-wrap"

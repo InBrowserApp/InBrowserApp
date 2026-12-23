@@ -77,7 +77,7 @@ test("blocks invalid, oversized and empty selections", () => {
   pick(Array(101).fill(new File([], "a")))
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
   pick([new File([], "bad"), new File([], "b")])
-  current().reply({ invalid: [0] })
+  current().reply({ invalid: [0], readFailed: false })
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   fireEvent.click(button("Remove bad"))
   current().reply({
@@ -109,4 +109,12 @@ test("keeps keyboard focus on an available move after reaching the list edge", a
   fireEvent.click(button("Move day2.txt down"), { detail: 0 })
   await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
   expect(document.activeElement).toBe(button("Move day2.txt up"))
+})
+test("retains keyboard focus when a row moves into the middle", async () => {
+  fireEvent.click(button(m.example))
+  const down = button("Move day1.txt down")
+  down.focus()
+  fireEvent.click(down, { detail: 0 })
+  await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
+  expect(document.activeElement).toBe(down)
 })

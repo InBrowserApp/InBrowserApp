@@ -36,9 +36,13 @@ function gap(previous: string, { separator, headings }: Settings) {
 }
 export async function merge(request: Request) {
   const invalid: number[] = []
+  let readFailed = false
   const chunks: string[] = []
   for (const [index, file] of request.files.entries()) {
-    const text = await read(file)
+    const text = await read(file).catch(() => {
+      readFailed = true
+      return null
+    })
     if (text === null) {
       invalid.push(index)
       continue
@@ -48,7 +52,7 @@ export async function merge(request: Request) {
     const name = file.name.replace(/[\r\n\u2028\u2029\p{Bidi_Control}]/gu, " ")
     chunks.push(request.headings ? "--- " + name + " ---\n" + text : text)
   }
-  if (invalid.length) return { invalid }
+  if (invalid.length) return { invalid, readFailed }
   const merged = chunks.join("")
   const preview = merged.slice(0, 8000).replace(/[\ud800-\udbff]$/, "")
   return {
