@@ -254,6 +254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ekualiser Audio",
+    slug: "audio-equalizer",
+  },
+  {
+    category: "audio",
     name: "Pemutar File Audio",
     slug: "audio-file-player",
   },

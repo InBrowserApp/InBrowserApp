@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir un fichier audio",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez un fichier audio ici",
+  "privacy": "L’audio reste sur votre appareil.",
+  "example": "Essayer un carillon à trois notes",
+  "limits": "Mono ou stéréo · Jusqu’à 5 minutes · 64 Mio max",
+  "flat": "Neutre",
+  "bass": "Renforcement des graves",
+  "voice": "Voix claire",
+  "treble": "Renforcement des aigus",
+  "apply": "Appliquer l’égalisation",
+  "processing": "Traitement audio…",
+  "ready": "L’audio égalisé est prêt.",
+  "original": "Original",
+  "adjusted": "Égalisé",
+  "download": "Télécharger le WAV",
+  "noPreview": "Votre navigateur ne peut pas lire l’original. Vous pouvez écouter le WAV traité.",
+  "reduction": "Pour éviter l’écrêtage, le niveau de sortie a été réduit de {db} dB.",
+  "error": "Impossible de traiter ce fichier. Essayez un autre enregistrement ou convertissez-le en WAV.",
+  "unsupported": "Choisissez un enregistrement mono ou stéréo de 5 minutes et 64 Mio maximum."
+}

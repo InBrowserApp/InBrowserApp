@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Audio stays on your device.",
+  "example": "Try a three-note chime",
+  "limits": "Mono or stereo · Up to 5 minutes · 64 MiB max",
+  "flat": "Flat",
+  "bass": "Bass boost",
+  "voice": "Clear speech",
+  "treble": "Treble boost",
+  "apply": "Apply EQ",
+  "processing": "Processing audio…",
+  "ready": "Equalized audio is ready.",
+  "original": "Original",
+  "adjusted": "Equalized",
+  "download": "Download WAV",
+  "noPreview": "Your browser cannot play the original. You can still listen to the processed WAV.",
+  "reduction": "To prevent clipping, the output level was reduced by {db} dB.",
+  "error": "Could not process this file. Try a different recording or convert it to WAV.",
+  "unsupported": "Choose a mono or stereo recording up to 5 minutes and 64 MiB."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść tutaj plik audio",
+  "privacy": "Dźwięk pozostaje na urządzeniu.",
+  "example": "Wypróbuj sygnał z trzech dźwięków",
+  "limits": "Mono lub stereo · Do 5 minut · Maks. 64 MiB",
+  "flat": "Płasko",
+  "bass": "Wzmocnienie basów",
+  "voice": "Wyraźna mowa",
+  "treble": "Wzmocnienie wysokich tonów",
+  "apply": "Zastosuj korekcję",
+  "processing": "Przetwarzanie dźwięku…",
+  "ready": "Dźwięk po korekcji jest gotowy.",
+  "original": "Oryginał",
+  "adjusted": "Po korekcji",
+  "download": "Pobierz WAV",
+  "noPreview": "Przeglądarka nie może odtworzyć oryginału. Nadal możesz posłuchać przetworzonego pliku WAV.",
+  "reduction": "Aby uniknąć przesterowania, poziom wyjściowy obniżono o {db} dB.",
+  "error": "Nie udało się przetworzyć pliku. Spróbuj innego nagrania lub przekonwertuj je na WAV.",
+  "unsupported": "Wybierz nagranie mono lub stereo do 5 minut i 64 MiB."
+}

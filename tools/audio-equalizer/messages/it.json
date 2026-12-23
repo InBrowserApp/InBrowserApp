@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli un file audio",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascina qui un file audio",
+  "privacy": "L’audio resta sul dispositivo.",
+  "example": "Prova un suono a tre note",
+  "limits": "Mono o stereo · Fino a 5 minuti · Massimo 64 MiB",
+  "flat": "Piatto",
+  "bass": "Enfasi bassi",
+  "voice": "Voce chiara",
+  "treble": "Enfasi acuti",
+  "apply": "Applica equalizzazione",
+  "processing": "Elaborazione audio…",
+  "ready": "L’audio equalizzato è pronto.",
+  "original": "Originale",
+  "adjusted": "Equalizzato",
+  "download": "Scarica WAV",
+  "noPreview": "Il browser non può riprodurre l’originale. Puoi comunque ascoltare il WAV elaborato.",
+  "reduction": "Per evitare il clipping, il livello di uscita è stato ridotto di {db} dB.",
+  "error": "Impossibile elaborare il file. Prova un’altra registrazione o convertila in WAV.",
+  "unsupported": "Scegli una registrazione mono o stereo fino a 5 minuti e 64 MiB."
+}

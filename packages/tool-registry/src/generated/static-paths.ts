@@ -4602,6 +4602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-equalizer",
+    language: "ar",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "de",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "en",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "es",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "fr",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "he",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "hi",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "id",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "it",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "ja",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "ko",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "ms",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "nl",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "no",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "pl",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "pt",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "ru",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "sv",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "th",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "tr",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "vi",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-equalizer",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-file-player",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder eine Audiodatei hier ablegen",
+  "privacy": "Audio bleibt auf deinem Gerät.",
+  "example": "Dreiton-Klang ausprobieren",
+  "limits": "Mono oder Stereo · Bis zu 5 Minuten · Max. 64 MiB",
+  "flat": "Neutral",
+  "bass": "Bassverstärkung",
+  "voice": "Klare Sprache",
+  "treble": "Höhenverstärkung",
+  "apply": "EQ anwenden",
+  "processing": "Audio wird verarbeitet…",
+  "ready": "Das bearbeitete Audio ist bereit.",
+  "original": "Original",
+  "adjusted": "Mit EQ",
+  "download": "WAV herunterladen",
+  "noPreview": "Dein Browser kann das Original nicht abspielen. Die bearbeitete WAV-Datei kannst du dennoch anhören.",
+  "reduction": "Um Übersteuerung zu vermeiden, wurde der Ausgangspegel um {db} dB gesenkt.",
+  "error": "Datei konnte nicht verarbeitet werden. Versuche eine andere Aufnahme oder wandle sie in WAV um.",
+  "unsupported": "Wähle eine Mono- oder Stereoaufnahme bis 5 Minuten und 64 MiB."
+}

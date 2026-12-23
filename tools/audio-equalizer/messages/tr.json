@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya buraya ses dosyası bırakın",
+  "privacy": "Ses cihazınızda kalır.",
+  "example": "Üç notalı bir ses deneyin",
+  "limits": "Mono veya stereo · En fazla 5 dakika · En fazla 64 MiB",
+  "flat": "Düz",
+  "bass": "Bas güçlendirme",
+  "voice": "Net konuşma",
+  "treble": "Tiz güçlendirme",
+  "apply": "Ekolayzırı uygula",
+  "processing": "Ses işleniyor…",
+  "ready": "Ekolayzır uygulanmış ses hazır.",
+  "original": "Orijinal",
+  "adjusted": "Ekolayzır uygulanmış",
+  "download": "WAV indir",
+  "noPreview": "Tarayıcınız orijinali oynatamıyor. İşlenmiş WAV dosyasını yine de dinleyebilirsiniz.",
+  "reduction": "Kırpılmayı önlemek için çıkış düzeyi {db} dB azaltıldı.",
+  "error": "Dosya işlenemedi. Başka bir kayıt deneyin veya WAV’a dönüştürün.",
+  "unsupported": "En fazla 5 dakika ve 64 MiB boyutunda mono veya stereo kayıt seçin."
+}
