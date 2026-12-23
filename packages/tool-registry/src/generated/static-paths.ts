@@ -42322,6 +42322,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-to-tiff-converter",
+    language: "ar",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "de",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "en",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "es",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "fr",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "he",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "hi",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "id",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "it",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "ja",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "ko",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "ms",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "nl",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "no",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "pl",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "pt",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "ru",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "sv",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "th",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "tr",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "vi",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-to-tiff-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "image-to-webp-converter",
     language: "ar",
   },

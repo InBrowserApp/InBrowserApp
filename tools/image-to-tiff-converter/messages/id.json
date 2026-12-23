@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Tambah gambar",
+  "dropHint": "Atau letakkan satu atau lebih gambar di sini",
+  "privacy": "Gambar tetap di perangkat ini.",
+  "example": "Coba dua halaman",
+  "pages": "Halaman berurutan",
+  "remove": "Hapus {name}",
+  "up": "Pindahkan {name} ke atas",
+  "down": "Pindahkan {name} ke bawah",
+  "clear": "Hapus semua",
+  "dpi": "Resolusi cetak (DPI)",
+  "download": "Unduh TIFF",
+  "reading": "Menyiapkan halaman…",
+  "cancel": "Batal",
+  "limits": "Hingga 30 gambar, 64 MiB, dan 48 megapiksel total",
+  "limit": "Batch tidak ditambahkan. Pilih hingga 30 gambar dengan total maksimal 64 MiB dan 48 megapiksel.",
+  "invalid": "Tidak dapat menggunakan {name}. Pilih JPG, PNG, atau WebP diam hingga 16 megapiksel dan 8192 piksel per sisi.",
+  "failed": "Gambar tidak dapat disiapkan. Coba file lebih sedikit atau lebih kecil.",
+  "note": "Ukuran halaman dalam piksel tetap sama. Area transparan menjadi putih."
+}

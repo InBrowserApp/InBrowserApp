@@ -1,0 +1,4 @@
+{
+  "name": "Bilder in TIFF umwandeln",
+  "description": "Wandle JPG-, PNG- und WebP-Bilder in TIFF um. Ordne Scans zu einem mehrseitigen TIFF, lege die Druckauflösung fest und lade eine verlustfrei komprimierte Datei im Browser herunter."
+}

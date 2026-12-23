@@ -2304,6 +2304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지를 TIFF로 변환",
+    slug: "image-to-tiff-converter",
+  },
+  {
+    category: "image",
     name: "이미지 WebP 변환기",
     slug: "image-to-webp-converter",
   },

@@ -59664,6 +59664,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "image-to-tiff-converter",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "file-image",
+    tags: [
+      "image to TIFF",
+      "jpg to tiff",
+      "png to tiff",
+      "multipage TIFF",
+      "TIF",
+      "scan",
+      "WebP",
+      "DPI",
+    ],
+    locales: {
+      ar: {
+        name: "محول الصور إلى TIFF",
+        description:
+          "حوّل صور JPG وPNG وWebP إلى TIFF. رتب الصور الممسوحة في TIFF متعدد الصفحات، وحدد دقة الطباعة ونزّل ملفًا مضغوطًا دون فقدان في متصفحك.",
+      },
+      de: {
+        name: "Bilder in TIFF umwandeln",
+        description:
+          "Wandle JPG-, PNG- und WebP-Bilder in TIFF um. Ordne Scans zu einem mehrseitigen TIFF, lege die Druckauflösung fest und lade eine verlustfrei komprimierte Datei im Browser herunter.",
+      },
+      en: {
+        name: "Image to TIFF Converter",
+        description:
+          "Convert JPG, PNG and WebP images to TIFF. Arrange scans into one multipage TIFF, set print resolution and download a losslessly compressed file in your browser.",
+      },
+      es: {
+        name: "Convertidor de imagen a TIFF",
+        description:
+          "Convierte imágenes JPG, PNG y WebP a TIFF. Organiza escaneos en un TIFF multipágina, define la resolución de impresión y descarga un archivo comprimido sin pérdida en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur d’image en TIFF",
+        description:
+          "Convertissez des images JPG, PNG et WebP en TIFF. Organisez des numérisations dans un TIFF multipage, définissez la résolution d’impression et téléchargez un fichier compressé sans perte dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר תמונות ל־TIFF",
+        description:
+          "המירו תמונות JPG, PNG ו־WebP ל־TIFF. סדרו סריקות ב־TIFF מרובה עמודים, הגדירו רזולוציית הדפסה והורידו קובץ דחוס ללא אובדן בדפדפן.",
+      },
+      hi: {
+        name: "इमेज से TIFF कन्वर्टर",
+        description:
+          "JPG, PNG और WebP को TIFF में बदलें। स्कैन एक मल्टीपेज TIFF में सजाएँ, प्रिंट रेज़ोल्यूशन सेट करें और ब्राउज़र में लॉसलेस संपीड़ित फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Gambar ke TIFF",
+        description:
+          "Konversi gambar JPG, PNG, dan WebP ke TIFF. Susun hasil pindai menjadi TIFF multihalaman, atur resolusi cetak, dan unduh file terkompresi tanpa kehilangan di browser.",
+      },
+      it: {
+        name: "Convertitore immagini in TIFF",
+        description:
+          "Converti immagini JPG, PNG e WebP in TIFF. Organizza scansioni in un TIFF multipagina, imposta la risoluzione di stampa e scarica nel browser un file compresso senza perdita.",
+      },
+      ja: {
+        name: "画像をTIFFに変換",
+        description:
+          "JPG、PNG、WebPをTIFFに変換。スキャンを複数ページのTIFFに並べ、印刷解像度を設定して可逆圧縮ファイルをブラウザで保存できます。",
+      },
+      ko: {
+        name: "이미지를 TIFF로 변환",
+        description:
+          "JPG, PNG, WebP를 TIFF로 변환합니다. 스캔을 여러 페이지 TIFF로 정렬하고 인쇄 해상도를 설정해 무손실 압축 파일을 브라우저에서 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Imej kepada TIFF",
+        description:
+          "Tukar imej JPG, PNG dan WebP kepada TIFF. Susun imbasan dalam satu TIFF berbilang halaman, tetapkan resolusi cetak dan muat turun fail termampat tanpa kehilangan dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeelding naar TIFF converteren",
+        description:
+          "Converteer JPG-, PNG- en WebP-afbeeldingen naar TIFF. Orden scans in één TIFF met meerdere pagina’s, stel de afdrukresolutie in en download verliesvrij gecomprimeerd in je browser.",
+      },
+      no: {
+        name: "Konverter bilder til TIFF",
+        description:
+          "Konverter JPG-, PNG- og WebP-bilder til TIFF. Ordne skanninger i én flersidig TIFF, angi utskriftsoppløsning og last ned en tapsfritt komprimert fil i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter obrazów na TIFF",
+        description:
+          "Konwertuj obrazy JPG, PNG i WebP na TIFF. Ułóż skany w jednym wielostronicowym pliku TIFF, ustaw rozdzielczość druku i pobierz bezstratnie skompresowany plik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de imagem para TIFF",
+        description:
+          "Converta imagens JPG, PNG e WebP para TIFF. Organize digitalizações em um TIFF de várias páginas, defina a resolução de impressão e baixe um arquivo comprimido sem perdas no navegador.",
+      },
+      ru: {
+        name: "Конвертер изображений в TIFF",
+        description:
+          "Преобразуйте JPG, PNG и WebP в TIFF. Расположите сканы в одном многостраничном TIFF, задайте разрешение печати и скачайте файл со сжатием без потерь в браузере.",
+      },
+      sv: {
+        name: "Konvertera bilder till TIFF",
+        description:
+          "Konvertera JPG-, PNG- och WebP-bilder till TIFF. Ordna skanningar i en flersidig TIFF, ange utskriftsupplösning och ladda ner en förlustfritt komprimerad fil i webbläsaren.",
+      },
+      th: {
+        name: "แปลงภาพเป็น TIFF",
+        description:
+          "แปลงภาพ JPG, PNG และ WebP เป็น TIFF จัดเรียงภาพสแกนเป็น TIFF หลายหน้า ตั้งความละเอียดพิมพ์และดาวน์โหลดไฟล์บีบอัดแบบไม่สูญเสียในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görüntüyü TIFF’e Dönüştürme",
+        description:
+          "JPG, PNG ve WebP görüntülerini TIFF’e dönüştürün. Taramaları çok sayfalı TIFF’te sıralayın, baskı çözünürlüğünü ayarlayın ve kayıpsız sıkıştırılmış dosyayı tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang TIFF",
+        description:
+          "Chuyển ảnh JPG, PNG và WebP sang TIFF. Sắp xếp bản quét thành TIFF nhiều trang, đặt độ phân giải in và tải tệp nén không mất dữ liệu trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片转 TIFF 转换器",
+        description:
+          "将 JPG、PNG 和 WebP 图片转换为 TIFF。将扫描件排列为多页 TIFF，设置打印分辨率，并在浏览器中下载无损压缩文件。",
+      },
+      "zh-TW": {
+        name: "圖片轉 TIFF 轉換器",
+        description:
+          "將 JPG、PNG 和 WebP 圖片轉換為 TIFF。將掃描檔排列為多頁 TIFF，設定列印解析度，並在瀏覽器中下載無損壓縮檔案。",
+      },
+    },
+  },
+  {
     slug: "image-to-webp-converter",
     category: "image",
     icon: "image",

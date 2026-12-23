@@ -2304,6 +2304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Penukar Imej kepada TIFF",
+    slug: "image-to-tiff-converter",
+  },
+  {
+    category: "image",
     name: "Penukar Imej kepada WebP",
     slug: "image-to-webp-converter",
   },

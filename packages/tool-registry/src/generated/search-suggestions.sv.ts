@@ -2304,6 +2304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konvertera bilder till TIFF",
+    slug: "image-to-tiff-converter",
+  },
+  {
+    category: "image",
     name: "Bild till WebP-konverterare",
     slug: "image-to-webp-converter",
   },

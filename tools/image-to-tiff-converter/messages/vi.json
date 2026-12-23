@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Thêm ảnh",
+  "dropHint": "Hoặc thả một hay nhiều ảnh vào đây",
+  "privacy": "Ảnh ở lại trên thiết bị này.",
+  "example": "Thử hai trang",
+  "pages": "Thứ tự trang",
+  "remove": "Xóa {name}",
+  "up": "Chuyển {name} lên",
+  "down": "Chuyển {name} xuống",
+  "clear": "Xóa tất cả",
+  "dpi": "Độ phân giải in (DPI)",
+  "download": "Tải TIFF",
+  "reading": "Đang chuẩn bị trang…",
+  "cancel": "Hủy",
+  "limits": "Tối đa 30 ảnh, tổng 64 MiB và 48 megapixel",
+  "limit": "Chưa thêm lô ảnh. Chọn tối đa 30 ảnh với tổng không quá 64 MiB và 48 megapixel.",
+  "invalid": "Không thể dùng {name}. Chọn JPG, PNG hoặc WebP tĩnh tối đa 16 megapixel và 8192 pixel mỗi cạnh.",
+  "failed": "Không thể chuẩn bị ảnh. Hãy thử ít tệp hơn hoặc tệp nhỏ hơn.",
+  "note": "Kích thước pixel của trang không đổi. Vùng trong suốt thành màu trắng."
+}

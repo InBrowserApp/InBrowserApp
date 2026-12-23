@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "添加图片",
+  "dropHint": "或将一张或多张图片拖到这里",
+  "privacy": "图片保留在此设备上。",
+  "example": "试用两页示例",
+  "pages": "页面顺序",
+  "remove": "删除 {name}",
+  "up": "上移 {name}",
+  "down": "下移 {name}",
+  "clear": "全部清除",
+  "dpi": "打印分辨率（DPI）",
+  "download": "下载 TIFF",
+  "reading": "正在准备页面…",
+  "cancel": "取消",
+  "limits": "最多 30 张图片，总计 64 MiB 和 4800 万像素",
+  "limit": "未添加该批图片。最多选择 30 张，总计不超过 64 MiB 和 4800 万像素。",
+  "invalid": "无法使用 {name}。请选择不超过 1600 万像素且每边不超过 8192 像素的静态 JPG、PNG 或 WebP。",
+  "failed": "无法准备这些图片，请尝试更少或更小的文件。",
+  "note": "页面像素尺寸不变，透明区域变为白色。"
+}

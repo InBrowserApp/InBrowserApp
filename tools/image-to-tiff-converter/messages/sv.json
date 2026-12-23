@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj bilder",
+  "changeFile": "Lägg till bilder",
+  "dropHint": "Eller släpp en eller flera bilder här",
+  "privacy": "Dina bilder stannar på enheten.",
+  "example": "Prova två sidor",
+  "pages": "Sidor i ordning",
+  "remove": "Ta bort {name}",
+  "up": "Flytta {name} uppåt",
+  "down": "Flytta {name} nedåt",
+  "clear": "Rensa allt",
+  "dpi": "Utskriftsupplösning (DPI)",
+  "download": "Ladda ner TIFF",
+  "reading": "Förbereder sidor…",
+  "cancel": "Avbryt",
+  "limits": "Högst 30 bilder, 64 MiB och 48 megapixlar totalt",
+  "limit": "Filerna lades inte till. Välj högst 30 bilder med totalt 64 MiB och 48 megapixlar.",
+  "invalid": "{name} kan inte användas. Välj en stillbild i JPG, PNG eller WebP på högst 16 megapixlar och 8192 pixlar per sida.",
+  "failed": "Bilderna kunde inte förberedas. Prova färre eller mindre filer.",
+  "note": "Sidstorleken i pixlar är oförändrad. Genomskinliga områden blir vita."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "圖片轉 TIFF 轉換器",
+  "description": "將 JPG、PNG 和 WebP 圖片轉換為 TIFF。將掃描檔排列為多頁 TIFF，設定列印解析度，並在瀏覽器中下載無損壓縮檔案。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Image to TIFF Converter",
+  "description": "Convert JPG, PNG and WebP images to TIFF. Arrange scans into one multipage TIFF, set print resolution and download a losslessly compressed file in your browser."
+}
