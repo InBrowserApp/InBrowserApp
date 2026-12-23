@@ -254,6 +254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Ekolayzırı",
+    slug: "audio-equalizer",
+  },
+  {
+    category: "audio",
     name: "Ses Dosyası Çalar",
     slug: "audio-file-player",
   },

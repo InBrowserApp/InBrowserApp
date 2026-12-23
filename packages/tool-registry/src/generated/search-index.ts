@@ -6477,6 +6477,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-equalizer",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio equalizer",
+      "EQ",
+      "bass booster",
+      "treble",
+      "speech clarity",
+      "MP3",
+      "WAV",
+    ],
+    locales: {
+      ar: {
+        name: "موازن الصوت",
+        description:
+          "عزّز الجهير أو أبرز الكلام أو خفف الحدة باستخدام موازن صوتي بخمسة نطاقات. قارن النسختين في متصفحك ونزّل WAV.",
+      },
+      de: {
+        name: "Audio-Equalizer",
+        description:
+          "Verstärke Bässe, hebe Sprache hervor oder milde scharfe Höhen mit einem Fünfband-Equalizer. Vergleiche beide Versionen im Browser und lade eine WAV-Datei herunter.",
+      },
+      en: {
+        name: "Audio Equalizer",
+        description:
+          "Boost bass, bring out speech or soften harsh treble with a five-band audio equalizer. Compare both versions in your browser and download a WAV.",
+      },
+      es: {
+        name: "Ecualizador de audio",
+        description:
+          "Refuerza los graves, destaca la voz o suaviza los agudos estridentes con un ecualizador de audio de cinco bandas. Compara ambas versiones en el navegador y descarga un WAV.",
+      },
+      fr: {
+        name: "Égaliseur audio",
+        description:
+          "Renforcez les graves, faites ressortir la parole ou adoucissez les aigus agressifs avec un égaliseur audio à cinq bandes. Comparez les deux versions dans votre navigateur et téléchargez un WAV.",
+      },
+      he: {
+        name: "אקולייזר שמע",
+        description:
+          "הגבירו בס, הדגישו דיבור או רככו צלילים גבוהים באקולייזר של חמישה תחומים. השוו בין הגרסאות בדפדפן והורידו WAV.",
+      },
+      hi: {
+        name: "ऑडियो इक्वलाइज़र",
+        description:
+          "पाँच-बैंड ऑडियो इक्वलाइज़र से बास बढ़ाएँ, आवाज़ स्पष्ट करें या तीखे ट्रेबल को नरम करें। ब्राउज़र में तुलना करके WAV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekualiser Audio",
+        description:
+          "Perkuat bas, perjelas suara, atau lembutkan trebel tajam dengan ekualiser lima pita. Bandingkan keduanya di browser dan unduh WAV.",
+      },
+      it: {
+        name: "Equalizzatore audio",
+        description:
+          "Rafforza i bassi, metti in risalto la voce o attenua gli acuti aspri con un equalizzatore audio a cinque bande. Confronta le due versioni nel browser e scarica un WAV.",
+      },
+      ja: {
+        name: "オーディオイコライザー",
+        description:
+          "5バンドのイコライザーで低音を強調し、声を明瞭にしたり高音のきつさを抑えたりできます。ブラウザで比較しWAVを保存できます。",
+      },
+      ko: {
+        name: "오디오 이퀄라이저",
+        description:
+          "5밴드 이퀄라이저로 저음을 높이고 음성을 선명하게 하거나 거친 고음을 부드럽게 만드세요. 브라우저에서 비교하고 WAV를 다운로드합니다.",
+      },
+      ms: {
+        name: "Equalizer Audio",
+        description:
+          "Tingkatkan bes, jelaskan pertuturan atau lembutkan trebel tajam dengan equalizer audio lima jalur. Bandingkan kedua-duanya dalam pelayar dan muat turun WAV.",
+      },
+      nl: {
+        name: "Audio-equalizer",
+        description:
+          "Versterk bas, maak spraak duidelijker of verzacht scherpe hoge tonen met een vijfbandsequalizer. Vergelijk beide versies in je browser en download een WAV.",
+      },
+      no: {
+        name: "Lyd-equalizer",
+        description:
+          "Forsterk bass, fremhev tale eller demp skarp diskant med en fembånds equalizer. Sammenlign versjonene i nettleseren og last ned WAV.",
+      },
+      pl: {
+        name: "Korektor dźwięku",
+        description:
+          "Wzmocnij basy, uwydatnij mowę lub złagodź ostre wysokie tony za pomocą pięciopasmowego korektora. Porównaj wersje w przeglądarce i pobierz WAV.",
+      },
+      pt: {
+        name: "Equalizador de áudio",
+        description:
+          "Reforce os graves, destaque a fala ou suavize agudos estridentes com um equalizador de áudio de cinco bandas. Compare as duas versões no navegador e baixe um WAV.",
+      },
+      ru: {
+        name: "Аудиоэквалайзер",
+        description:
+          "Усильте басы, выделите речь или смягчите резкие высокие частоты с помощью пятиполосного эквалайзера. Сравните версии в браузере и скачайте WAV.",
+      },
+      sv: {
+        name: "Ljud-equalizer",
+        description:
+          "Förstärk bas, framhäv tal eller mildra skarp diskant med en fembands-equalizer. Jämför versionerna i webbläsaren och ladda ner WAV.",
+      },
+      th: {
+        name: "อีควอไลเซอร์เสียง",
+        description:
+          "เพิ่มเสียงเบส ทำให้เสียงพูดชัด หรือปรับเสียงแหลมที่บาดหูด้วยอีควอไลเซอร์ห้าแบนด์ เปรียบเทียบในเบราว์เซอร์และดาวน์โหลด WAV",
+      },
+      tr: {
+        name: "Ses Ekolayzırı",
+        description:
+          "Beş bantlı ses ekolayzırıyla basları güçlendirin, konuşmayı öne çıkarın veya sert tizleri yumuşatın. İki sürümü tarayıcınızda karşılaştırın ve WAV indirin.",
+      },
+      vi: {
+        name: "Bộ cân bằng âm thanh",
+        description:
+          "Tăng âm trầm, làm rõ giọng nói hoặc làm dịu âm cao chói bằng bộ cân bằng năm dải. So sánh trong trình duyệt và tải WAV.",
+      },
+      "zh-CN": {
+        name: "音频均衡器",
+        description:
+          "用五段音频均衡器增强低音、突出人声或柔化刺耳高音。在浏览器中比较处理前后并下载 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊等化器",
+        description:
+          "用五頻段音訊等化器增強低音、凸顯人聲或柔化刺耳高音。在瀏覽器中比較處理前後並下載 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-file-player",
     category: "audio",
     icon: "audio-lines",

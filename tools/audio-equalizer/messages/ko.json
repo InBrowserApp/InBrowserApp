@@ -1,0 +1,22 @@
+{
+  "chooseFile": "오디오 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 오디오 파일을 여기에 놓으세요",
+  "privacy": "오디오는 기기에 남습니다.",
+  "example": "세 음 차임 예제 사용",
+  "limits": "모노 또는 스테레오 · 최대 5분 · 64 MiB 이하",
+  "flat": "플랫",
+  "bass": "저음 강화",
+  "voice": "음성 선명하게",
+  "treble": "고음 강화",
+  "apply": "EQ 적용",
+  "processing": "오디오 처리 중…",
+  "ready": "이퀄라이저 처리가 완료되었습니다.",
+  "original": "원본",
+  "adjusted": "EQ 적용",
+  "download": "WAV 다운로드",
+  "noPreview": "브라우저에서 원본을 재생할 수 없습니다. 처리된 WAV는 들을 수 있습니다.",
+  "reduction": "클리핑을 방지하기 위해 출력 레벨을 {db} dB 낮췄습니다.",
+  "error": "파일을 처리할 수 없습니다. 다른 녹음을 사용하거나 WAV로 변환하세요.",
+  "unsupported": "5분, 64 MiB 이하의 모노 또는 스테레오 녹음을 선택하세요."
+}

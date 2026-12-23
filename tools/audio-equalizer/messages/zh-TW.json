@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇音訊檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將音訊檔案拖放至此",
+  "privacy": "音訊保留在裝置上。",
+  "example": "試用三音提示音",
+  "limits": "單聲道或立體聲 · 最長 5 分鐘 · 最大 64 MiB",
+  "flat": "平直",
+  "bass": "低音增強",
+  "voice": "清晰語音",
+  "treble": "高音增強",
+  "apply": "套用等化",
+  "processing": "正在處理音訊…",
+  "ready": "等化後的音訊已備妥。",
+  "original": "原音訊",
+  "adjusted": "等化後",
+  "download": "下載 WAV",
+  "noPreview": "瀏覽器無法播放原音訊，但仍可試聽處理後的 WAV。",
+  "reduction": "為防止削波，輸出電平降低了 {db} dB。",
+  "error": "無法處理此檔案，請嘗試其他錄音或轉換為 WAV。",
+  "unsupported": "請選擇最長 5 分鐘且不超過 64 MiB 的單聲道或立體聲錄音。"
+}

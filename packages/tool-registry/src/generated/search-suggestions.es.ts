@@ -254,6 +254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ecualizador de audio",
+    slug: "audio-equalizer",
+  },
+  {
+    category: "audio",
     name: "Reproductor de archivos de audio",
     slug: "audio-file-player",
   },

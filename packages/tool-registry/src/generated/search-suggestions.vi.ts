@@ -254,6 +254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Bộ cân bằng âm thanh",
+    slug: "audio-equalizer",
+  },
+  {
+    category: "audio",
     name: "Trình phát tệp âm thanh",
     slug: "audio-file-player",
   },

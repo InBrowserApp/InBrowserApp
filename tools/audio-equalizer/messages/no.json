@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en lydfil her",
+  "privacy": "Lyden blir på enheten din.",
+  "example": "Prøv en tone med tre noter",
+  "limits": "Mono eller stereo · Opptil 5 minutter · Maks 64 MiB",
+  "flat": "Flat",
+  "bass": "Bassforsterkning",
+  "voice": "Tydelig tale",
+  "treble": "Diskantforsterkning",
+  "apply": "Bruk EQ",
+  "processing": "Behandler lyd…",
+  "ready": "Den justerte lyden er klar.",
+  "original": "Original",
+  "adjusted": "Med equalizer",
+  "download": "Last ned WAV",
+  "noPreview": "Nettleseren kan ikke spille originalen. Du kan likevel lytte til den behandlede WAV-filen.",
+  "reduction": "For å unngå klipping ble utgangsnivået redusert med {db} dB.",
+  "error": "Kunne ikke behandle filen. Prøv et annet opptak eller konverter til WAV.",
+  "unsupported": "Velg et mono- eller stereoopptak på opptil 5 minutter og 64 MiB."
+}

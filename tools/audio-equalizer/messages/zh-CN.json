@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择音频文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖到这里",
+  "privacy": "音频仅在本机处理。",
+  "example": "试用示例铃声",
+  "limits": "单声道或立体声 · 最长 5 分钟 · 最大 64 MiB",
+  "flat": "重置",
+  "bass": "低音增强",
+  "voice": "人声增强",
+  "treble": "高音增强",
+  "apply": "应用均衡设置",
+  "processing": "正在处理音频…",
+  "ready": "均衡后的音频已就绪。",
+  "original": "原音频",
+  "adjusted": "均衡后",
+  "download": "下载 WAV",
+  "noPreview": "浏览器无法播放原音频，但仍可试听处理后的 WAV。",
+  "reduction": "为防止削波，输出电平降低了 {db} dB。",
+  "error": "无法处理此文件，请尝试其他录音或转换为 WAV。",
+  "unsupported": "请选择最长 5 分钟且不超过 64 MiB 的单声道或立体声录音。"
+}
