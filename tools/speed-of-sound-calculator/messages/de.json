@@ -1,0 +1,18 @@
+{
+  "temperature": "Lufttemperatur",
+  "tempUnit": "Temperatureinheit",
+  "distance": "Entfernung",
+  "distanceUnit": "Entfernungseinheit",
+  "delay": "Schallverzögerung",
+  "speed": "Schallgeschwindigkeit in trockener Luft",
+  "travel": "Schalllaufzeit",
+  "hint": "Ändere Entfernung oder Verzögerung, um den anderen Wert zu berechnen. Vergleiche zwei Lautsprecher anhand der Weglängendifferenz.",
+  "note": "Setzt ruhende, trockene Luft mit gleichmäßiger Temperatur voraus.",
+  "tempError": "Gib eine Temperatur von −50 bis 100 °C (−58 bis 212 °F) ein.",
+  "numberError": "Gib eine nichtnegative Zahl ohne Tausendertrennzeichen ein.",
+  "empty": "Gib eine Lufttemperatur ein, um die Schallgeschwindigkeit zu sehen.",
+  "reset": "Beispiel zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

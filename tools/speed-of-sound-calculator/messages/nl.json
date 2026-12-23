@@ -1,0 +1,18 @@
+{
+  "temperature": "Luchttemperatuur",
+  "tempUnit": "Temperatuureenheid",
+  "distance": "Afstand",
+  "distanceUnit": "Afstandseenheid",
+  "delay": "Geluidsvertraging",
+  "speed": "Geluidssnelheid in droge lucht",
+  "travel": "Looptijd van geluid",
+  "hint": "Wijzig afstand of vertraging om de andere waarde te berekenen. Gebruik het verschil in padlengte om twee luidsprekers te vergelijken.",
+  "note": "Gaat uit van stilstaande, droge lucht met een gelijkmatige temperatuur.",
+  "tempError": "Vul een temperatuur in van −50 tot 100 °C (−58 tot 212 °F).",
+  "numberError": "Vul een niet-negatief getal in zonder duizendtalscheiding.",
+  "empty": "Vul een luchttemperatuur in om de geluidssnelheid te zien.",
+  "reset": "Voorbeeld herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

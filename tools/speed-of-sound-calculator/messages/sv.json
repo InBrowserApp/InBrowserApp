@@ -1,0 +1,18 @@
+{
+  "temperature": "Lufttemperatur",
+  "tempUnit": "Temperaturenhet",
+  "distance": "Avstånd",
+  "distanceUnit": "Avståndsenhet",
+  "delay": "Ljudfördröjning",
+  "speed": "Ljudhastighet i torr luft",
+  "travel": "Ljudets gångtid",
+  "hint": "Ändra avstånd eller fördröjning för att beräkna det andra. Använd skillnaden i väglängd för att jämföra två högtalare.",
+  "note": "Förutsätter stillastående, torr luft med jämn temperatur.",
+  "tempError": "Ange en temperatur från −50 till 100 °C (−58 till 212 °F).",
+  "numberError": "Ange ett icke-negativt tal utan tusentalsavgränsare.",
+  "empty": "Ange lufttemperatur för att se ljudhastigheten.",
+  "reset": "Återställ exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

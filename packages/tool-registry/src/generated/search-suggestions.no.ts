@@ -4328,6 +4328,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "speed-distance-time-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator for lydens hastighet",
+    slug: "speed-of-sound-calculator",
+  },
+  {
     category: "network",
     name: "Syntakskontroll for SPF-poster",
     slug: "spf-record-validator",

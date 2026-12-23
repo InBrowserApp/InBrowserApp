@@ -1,0 +1,18 @@
+{
+  "temperature": "Temperatura do ar",
+  "tempUnit": "Unidade de temperatura",
+  "distance": "Distância",
+  "distanceUnit": "Unidade de distância",
+  "delay": "Atraso do som",
+  "speed": "Velocidade do som no ar seco",
+  "travel": "Tempo de propagação do som",
+  "hint": "Edite a distância ou o atraso para calcular o outro valor. Use a diferença dos percursos para comparar duas caixas de som.",
+  "note": "Considera ar seco e parado em temperatura uniforme.",
+  "tempError": "Digite uma temperatura de −50 a 100 °C (−58 a 212 °F).",
+  "numberError": "Digite um número não negativo sem separadores de milhar.",
+  "empty": "Digite a temperatura do ar para ver a velocidade do som.",
+  "reset": "Redefinir exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

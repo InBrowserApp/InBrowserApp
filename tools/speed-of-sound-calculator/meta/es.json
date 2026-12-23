@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de velocidad del sonido",
+  "description": "Calcula la velocidad del sonido en aire seco a una temperatura en °C o °F. Convierte la distancia recorrida en metros o pies a retardo en milisegundos y viceversa."
+}

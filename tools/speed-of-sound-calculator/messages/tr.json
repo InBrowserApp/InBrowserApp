@@ -1,0 +1,18 @@
+{
+  "temperature": "Hava sıcaklığı",
+  "tempUnit": "Sıcaklık birimi",
+  "distance": "Mesafe",
+  "distanceUnit": "Mesafe birimi",
+  "delay": "Ses gecikmesi",
+  "speed": "Kuru havada ses hızı",
+  "travel": "Sesin yolculuk süresi",
+  "hint": "Diğerini hesaplamak için mesafeyi veya gecikmeyi düzenleyin. İki hoparlörü karşılaştırmak için yol uzunlukları farkını kullanın.",
+  "note": "Sabit sıcaklıkta, durgun ve kuru hava varsayar.",
+  "tempError": "−50 ile 100 °C (−58 ile 212 °F) arasında sıcaklık girin.",
+  "numberError": "Binlik ayırıcı olmadan negatif olmayan bir sayı girin.",
+  "empty": "Ses hızını görmek için hava sıcaklığını girin.",
+  "reset": "Örneği sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

@@ -1,0 +1,18 @@
+{
+  "temperature": "Température de l’air",
+  "tempUnit": "Unité de température",
+  "distance": "Distance",
+  "distanceUnit": "Unité de distance",
+  "delay": "Délai du son",
+  "speed": "Vitesse du son dans l’air sec",
+  "travel": "Temps de propagation du son",
+  "hint": "Modifiez la distance ou le délai pour calculer l’autre valeur. Utilisez la différence de trajet pour comparer deux enceintes.",
+  "note": "Suppose un air sec et immobile à température uniforme.",
+  "tempError": "Saisissez une température de −50 à 100 °C (−58 à 212 °F).",
+  "numberError": "Saisissez un nombre positif ou nul sans séparateur de milliers.",
+  "empty": "Saisissez la température de l’air pour voir la vitesse du son.",
+  "reset": "Réinitialiser l’exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

@@ -1082,6 +1082,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/solution-concentration-calculator/page"),
   "speed-distance-time-calculator": () =>
     import("@tool/speed-distance-time-calculator/page"),
+  "speed-of-sound-calculator": () =>
+    import("@tool/speed-of-sound-calculator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
   "sprite-sheet-tool": () => import("@tool/sprite-sheet-tool/page"),
