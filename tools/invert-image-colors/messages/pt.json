@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "privacy": "Sua imagem permanece neste navegador.",
+  "example": "Testar um exemplo",
+  "failed": "Escolha um PNG, JPEG ou WebP estático de até 16 megapixels e 8192 pixels por lado. Os arquivos podem ter até 64 MiB.",
+  "original": "Original",
+  "saveError": "Não foi possível criar a imagem. Tente um arquivo menor.",
+  "dropHint": "ou solte ou cole uma imagem estática aqui",
+  "sampleName": "Lago nas montanhas",
+  "processing": "Invertendo cores…",
+  "inverted": "Invertida",
+  "download": "Baixar PNG invertido",
+  "clear": "Limpar"
+}

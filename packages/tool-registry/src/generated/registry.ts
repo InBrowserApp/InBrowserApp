@@ -62087,6 +62087,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["timer", "stopwatch", "pomodoro-timer", "metronome"],
   },
   {
+    slug: "invert-image-colors",
+    category: "image",
+    icon: "blend",
+    tags: [
+      "invert colors",
+      "image negative",
+      "invert image",
+      "negative photo",
+      "reverse colors",
+      "invert PNG",
+      "invert black and white",
+    ],
+    locales: {
+      ar: {
+        name: "عكس ألوان الصورة",
+        description:
+          "اعكس ألوان صورة أو لقطة شاشة أو رسم في متصفحك. قارن الأصل بالصورة السالبة ثم نزّل PNG بالحجم الكامل مع الحفاظ على الشفافية.",
+      },
+      de: {
+        name: "Bildfarben invertieren",
+        description:
+          "Invertiere die Farben eines Fotos, Screenshots oder einer Zeichnung im Browser. Vergleiche Original und Negativ und lade ein PNG in Originalgröße mit erhaltener Transparenz herunter.",
+      },
+      en: {
+        name: "Invert Image Colors",
+        description:
+          "Invert the colors of a photo, screenshot or drawing in your browser. Compare the original and negative, then download a full-size PNG with transparency preserved.",
+      },
+      es: {
+        name: "Invertir colores de imagen",
+        description:
+          "Invierte los colores de una foto, captura de pantalla o dibujo en el navegador. Compara el original y el negativo y descarga un PNG a tamaño completo con transparencia.",
+      },
+      fr: {
+        name: "Inverser les couleurs d’une image",
+        description:
+          "Inversez les couleurs d’une photo, capture d’écran ou dessin dans votre navigateur. Comparez l’original et le négatif, puis téléchargez un PNG pleine taille avec transparence.",
+      },
+      he: {
+        name: "היפוך צבעי תמונה",
+        description:
+          "הפכו צבעים בתמונה, צילום מסך או ציור בדפדפן. השוו את המקור לתשליל והורידו PNG בגודל מלא תוך שמירה על שקיפות.",
+      },
+      hi: {
+        name: "इमेज के रंग उलटें",
+        description:
+          "ब्राउज़र में फ़ोटो, स्क्रीनशॉट या चित्र के रंग उलटें। मूल और नेगेटिव की तुलना करें और पारदर्शिता सहित पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Balikkan Warna Gambar",
+        description:
+          "Balikkan warna foto, tangkapan layar, atau gambar di browser. Bandingkan gambar asli dan negatif, lalu unduh PNG ukuran penuh dengan transparansi terjaga.",
+      },
+      it: {
+        name: "Inverti colori immagine",
+        description:
+          "Inverti i colori di una foto, schermata o disegno nel browser. Confronta originale e negativo, poi scarica un PNG a dimensioni originali con trasparenza.",
+      },
+      ja: {
+        name: "画像の色を反転",
+        description:
+          "写真、スクリーンショット、イラストの色をブラウザで反転。元画像とネガを比較し、透明度を保った原寸PNGを保存できます。",
+      },
+      ko: {
+        name: "이미지 색상 반전",
+        description:
+          "브라우저에서 사진, 스크린샷 또는 그림의 색상을 반전하세요. 원본과 네거티브를 비교하고 투명도를 유지한 원본 크기 PNG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Songsangkan Warna Imej",
+        description:
+          "Songsangkan warna foto, tangkap layar atau lukisan dalam pelayar. Bandingkan yang asal dengan negatif, kemudian muat turun PNG saiz penuh dengan ketelusan dikekalkan.",
+      },
+      nl: {
+        name: "Afbeeldingskleuren omkeren",
+        description:
+          "Keer de kleuren van een foto, schermafbeelding of tekening om in je browser. Vergelijk het origineel en negatief en download een PNG op volledige grootte met transparantie.",
+      },
+      no: {
+        name: "Inverter bildefarger",
+        description:
+          "Inverter fargene i et bilde, skjermbilde eller en tegning i nettleseren. Sammenlign originalen og negativet og last ned PNG i full størrelse med gjennomsiktighet.",
+      },
+      pl: {
+        name: "Odwracanie kolorów obrazu",
+        description:
+          "Odwróć kolory zdjęcia, zrzutu ekranu lub rysunku w przeglądarce. Porównaj oryginał z negatywem i pobierz PNG w pełnym rozmiarze z zachowaną przezroczystością.",
+      },
+      pt: {
+        name: "Inverter cores da imagem",
+        description:
+          "Inverta as cores de uma foto, captura de tela ou desenho no navegador. Compare o original e o negativo e baixe um PNG em tamanho integral com transparência preservada.",
+      },
+      ru: {
+        name: "Инверсия цветов изображения",
+        description:
+          "Инвертируйте цвета фотографии, снимка экрана или рисунка в браузере. Сравните оригинал и негатив и скачайте PNG исходного размера с сохранённой прозрачностью.",
+      },
+      sv: {
+        name: "Invertera bildfärger",
+        description:
+          "Invertera färgerna i ett foto, en skärmbild eller en teckning i webbläsaren. Jämför original och negativ och ladda ner en PNG i full storlek med transparens bevarad.",
+      },
+      th: {
+        name: "กลับสีภาพ",
+        description:
+          "กลับสีภาพถ่าย ภาพหน้าจอหรือภาพวาดในเบราว์เซอร์ เปรียบเทียบต้นฉบับกับภาพเนกาทีฟ แล้วดาวน์โหลด PNG ขนาดเดิมพร้อมความโปร่งใส",
+      },
+      tr: {
+        name: "Görüntü Renklerini Tersine Çevirme",
+        description:
+          "Bir fotoğrafın, ekran görüntüsünün veya çizimin renklerini tarayıcınızda tersine çevirin. Orijinali ve negatifi karşılaştırıp saydamlığı koruyan tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Đảo màu ảnh",
+        description:
+          "Đảo màu ảnh, ảnh chụp màn hình hoặc hình vẽ trong trình duyệt. So sánh ảnh gốc và ảnh âm bản rồi tải PNG kích thước gốc giữ độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "反转图片颜色",
+        description:
+          "在浏览器中反转照片、截图或绘画的颜色。比较原图与负片，并下载保留透明度的原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "反轉圖片色彩",
+        description:
+          "在瀏覽器中反轉照片、螢幕截圖或繪圖的色彩。比較原圖與負片，並下載保留透明度的原尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-brightness-contrast",
+      "image-color-replacer",
+      "image-histogram",
+      "css-filter-generator",
+    ],
+  },
+  {
     slug: "invoice-receipt-generator",
     category: "finance",
     secondaryCategories: ["document"],
@@ -201683,6 +201821,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["timers"],
     relatedTools: ["timer", "stopwatch", "pomodoro-timer", "metronome"],
+  },
+  "invert-image-colors": {
+    slug: "invert-image-colors",
+    category: "image",
+    icon: "blend",
+    tags: [
+      "invert colors",
+      "image negative",
+      "invert image",
+      "negative photo",
+      "reverse colors",
+      "invert PNG",
+      "invert black and white",
+    ],
+    locales: {
+      ar: {
+        name: "عكس ألوان الصورة",
+        description:
+          "اعكس ألوان صورة أو لقطة شاشة أو رسم في متصفحك. قارن الأصل بالصورة السالبة ثم نزّل PNG بالحجم الكامل مع الحفاظ على الشفافية.",
+      },
+      de: {
+        name: "Bildfarben invertieren",
+        description:
+          "Invertiere die Farben eines Fotos, Screenshots oder einer Zeichnung im Browser. Vergleiche Original und Negativ und lade ein PNG in Originalgröße mit erhaltener Transparenz herunter.",
+      },
+      en: {
+        name: "Invert Image Colors",
+        description:
+          "Invert the colors of a photo, screenshot or drawing in your browser. Compare the original and negative, then download a full-size PNG with transparency preserved.",
+      },
+      es: {
+        name: "Invertir colores de imagen",
+        description:
+          "Invierte los colores de una foto, captura de pantalla o dibujo en el navegador. Compara el original y el negativo y descarga un PNG a tamaño completo con transparencia.",
+      },
+      fr: {
+        name: "Inverser les couleurs d’une image",
+        description:
+          "Inversez les couleurs d’une photo, capture d’écran ou dessin dans votre navigateur. Comparez l’original et le négatif, puis téléchargez un PNG pleine taille avec transparence.",
+      },
+      he: {
+        name: "היפוך צבעי תמונה",
+        description:
+          "הפכו צבעים בתמונה, צילום מסך או ציור בדפדפן. השוו את המקור לתשליל והורידו PNG בגודל מלא תוך שמירה על שקיפות.",
+      },
+      hi: {
+        name: "इमेज के रंग उलटें",
+        description:
+          "ब्राउज़र में फ़ोटो, स्क्रीनशॉट या चित्र के रंग उलटें। मूल और नेगेटिव की तुलना करें और पारदर्शिता सहित पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Balikkan Warna Gambar",
+        description:
+          "Balikkan warna foto, tangkapan layar, atau gambar di browser. Bandingkan gambar asli dan negatif, lalu unduh PNG ukuran penuh dengan transparansi terjaga.",
+      },
+      it: {
+        name: "Inverti colori immagine",
+        description:
+          "Inverti i colori di una foto, schermata o disegno nel browser. Confronta originale e negativo, poi scarica un PNG a dimensioni originali con trasparenza.",
+      },
+      ja: {
+        name: "画像の色を反転",
+        description:
+          "写真、スクリーンショット、イラストの色をブラウザで反転。元画像とネガを比較し、透明度を保った原寸PNGを保存できます。",
+      },
+      ko: {
+        name: "이미지 색상 반전",
+        description:
+          "브라우저에서 사진, 스크린샷 또는 그림의 색상을 반전하세요. 원본과 네거티브를 비교하고 투명도를 유지한 원본 크기 PNG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Songsangkan Warna Imej",
+        description:
+          "Songsangkan warna foto, tangkap layar atau lukisan dalam pelayar. Bandingkan yang asal dengan negatif, kemudian muat turun PNG saiz penuh dengan ketelusan dikekalkan.",
+      },
+      nl: {
+        name: "Afbeeldingskleuren omkeren",
+        description:
+          "Keer de kleuren van een foto, schermafbeelding of tekening om in je browser. Vergelijk het origineel en negatief en download een PNG op volledige grootte met transparantie.",
+      },
+      no: {
+        name: "Inverter bildefarger",
+        description:
+          "Inverter fargene i et bilde, skjermbilde eller en tegning i nettleseren. Sammenlign originalen og negativet og last ned PNG i full størrelse med gjennomsiktighet.",
+      },
+      pl: {
+        name: "Odwracanie kolorów obrazu",
+        description:
+          "Odwróć kolory zdjęcia, zrzutu ekranu lub rysunku w przeglądarce. Porównaj oryginał z negatywem i pobierz PNG w pełnym rozmiarze z zachowaną przezroczystością.",
+      },
+      pt: {
+        name: "Inverter cores da imagem",
+        description:
+          "Inverta as cores de uma foto, captura de tela ou desenho no navegador. Compare o original e o negativo e baixe um PNG em tamanho integral com transparência preservada.",
+      },
+      ru: {
+        name: "Инверсия цветов изображения",
+        description:
+          "Инвертируйте цвета фотографии, снимка экрана или рисунка в браузере. Сравните оригинал и негатив и скачайте PNG исходного размера с сохранённой прозрачностью.",
+      },
+      sv: {
+        name: "Invertera bildfärger",
+        description:
+          "Invertera färgerna i ett foto, en skärmbild eller en teckning i webbläsaren. Jämför original och negativ och ladda ner en PNG i full storlek med transparens bevarad.",
+      },
+      th: {
+        name: "กลับสีภาพ",
+        description:
+          "กลับสีภาพถ่าย ภาพหน้าจอหรือภาพวาดในเบราว์เซอร์ เปรียบเทียบต้นฉบับกับภาพเนกาทีฟ แล้วดาวน์โหลด PNG ขนาดเดิมพร้อมความโปร่งใส",
+      },
+      tr: {
+        name: "Görüntü Renklerini Tersine Çevirme",
+        description:
+          "Bir fotoğrafın, ekran görüntüsünün veya çizimin renklerini tarayıcınızda tersine çevirin. Orijinali ve negatifi karşılaştırıp saydamlığı koruyan tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Đảo màu ảnh",
+        description:
+          "Đảo màu ảnh, ảnh chụp màn hình hoặc hình vẽ trong trình duyệt. So sánh ảnh gốc và ảnh âm bản rồi tải PNG kích thước gốc giữ độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "反转图片颜色",
+        description:
+          "在浏览器中反转照片、截图或绘画的颜色。比较原图与负片，并下载保留透明度的原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "反轉圖片色彩",
+        description:
+          "在瀏覽器中反轉照片、螢幕截圖或繪圖的色彩。比較原圖與負片，並下載保留透明度的原尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-brightness-contrast",
+      "image-color-replacer",
+      "image-histogram",
+      "css-filter-generator",
+    ],
   },
   "invoice-receipt-generator": {
     slug: "invoice-receipt-generator",

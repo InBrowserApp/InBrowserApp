@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 16 megapiksler og 8192 piksler per side. Filer kan være opptil 64 MiB.",
+  "original": "Original",
+  "saveError": "Kunne ikke opprette bildet. Prøv en mindre fil.",
+  "dropHint": "eller slipp eller lim inn et stillbilde her",
+  "sampleName": "Fjellvann",
+  "processing": "Inverterer farger…",
+  "inverted": "Invertert",
+  "download": "Last ned invertert PNG",
+  "clear": "Tøm"
+}

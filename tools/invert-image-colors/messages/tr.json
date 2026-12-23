@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Görüntü seç",
+  "changeFile": "Görüntüyü değiştir",
+  "privacy": "Görüntünüz bu tarayıcıda kalır.",
+  "example": "Bir örnek dene",
+  "failed": "En fazla 16 megapiksel ve kenar başına 8192 piksel olan hareketsiz PNG, JPEG veya WebP seçin. Dosyalar en fazla 64 MiB olabilir.",
+  "original": "Orijinal",
+  "saveError": "Görüntü oluşturulamadı. Daha küçük bir dosya deneyin.",
+  "dropHint": "veya hareketsiz bir görüntüyü buraya bırakın ya da yapıştırın",
+  "sampleName": "Dağ gölü",
+  "processing": "Renkler tersine çevriliyor…",
+  "inverted": "Tersine çevrilmiş",
+  "download": "Tersine çevrilmiş PNG indir",
+  "clear": "Temizle"
+}

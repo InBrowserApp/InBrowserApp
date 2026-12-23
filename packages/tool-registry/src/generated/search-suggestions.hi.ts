@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "इमेज के रंग उलटें",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "इनवॉइस और रसीद जनरेटर",
     slug: "invoice-receipt-generator",

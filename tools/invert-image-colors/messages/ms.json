@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 16 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel. Fail boleh sehingga 64 MiB.",
+  "original": "Asal",
+  "saveError": "Imej tidak dapat dihasilkan. Cuba fail yang lebih kecil.",
+  "dropHint": "atau letakkan atau tampal imej pegun di sini",
+  "sampleName": "Tasik gunung",
+  "processing": "Menyongsangkan warna…",
+  "inverted": "Warna tersongsang",
+  "download": "Muat turun PNG warna tersongsang",
+  "clear": "Kosongkan"
+}

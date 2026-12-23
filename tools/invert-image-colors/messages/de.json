@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild wechseln",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild mit höchstens 16 Megapixeln und 8192 Pixeln pro Seite. Dateien dürfen bis zu 64 MiB groß sein.",
+  "original": "Original",
+  "saveError": "Bild konnte nicht erstellt werden. Versuche eine kleinere Datei.",
+  "dropHint": "oder ein Einzelbild hier ablegen oder einfügen",
+  "sampleName": "Bergsee",
+  "processing": "Farben werden invertiert…",
+  "inverted": "Invertiert",
+  "download": "Invertiertes PNG herunterladen",
+  "clear": "Leeren"
+}

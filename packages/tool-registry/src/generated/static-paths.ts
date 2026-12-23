@@ -42966,6 +42966,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "invert-image-colors",
+    language: "ar",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "de",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "en",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "es",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "fr",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "he",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "hi",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "id",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "it",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "ja",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "ko",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "ms",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "nl",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "no",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "pl",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "pt",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "ru",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "sv",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "th",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "tr",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "vi",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "zh-CN",
+  },
+  {
+    slug: "invert-image-colors",
+    language: "zh-TW",
+  },
+  {
     slug: "invoice-receipt-generator",
     language: "ar",
   },

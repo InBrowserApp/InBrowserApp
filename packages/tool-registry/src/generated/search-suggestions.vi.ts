@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Đảo màu ảnh",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Tạo yêu cầu thanh toán và biên nhận",
     slug: "invoice-receipt-generator",

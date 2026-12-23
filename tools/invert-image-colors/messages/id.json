@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "privacy": "Gambar tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 16 megapiksel, dengan setiap sisi maksimal 8192 piksel. File dapat berukuran hingga 64 MiB.",
+  "original": "Asli",
+  "saveError": "Gambar tidak dapat dibuat. Coba file yang lebih kecil.",
+  "dropHint": "atau letakkan atau tempel gambar diam di sini",
+  "sampleName": "Danau pegunungan",
+  "processing": "Membalikkan warna…",
+  "inverted": "Warna terbalik",
+  "download": "Unduh PNG warna terbalik",
+  "clear": "Hapus"
+}
