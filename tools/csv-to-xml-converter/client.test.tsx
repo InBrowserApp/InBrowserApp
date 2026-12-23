@@ -7,6 +7,11 @@ import m from "./messages/en.json"
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 afterEach(cleanup)
 test("reads quoted records and distinguishes quoted empty values from blank lines", () => {
+  for (const delimiter of [";", "\t"]) {
+    const input = "1,23" + delimiter + "3,44"
+    expect(read(input, "")?.error).toBe("ambiguous")
+    expect(read(input, delimiter)?.records).toEqual([["1,23", "3,44"]])
+  }
   expect(read("", "")).toBeNull()
   expect(read("\n\n", "")).toBeNull()
   expect(read('sku\n\n""\n001\n', ",")?.records).toEqual([
@@ -101,6 +106,13 @@ test("handles UTF-8, bounds repeated headers and limits the visible preview", as
   await screen.findByText("Rows: 1 · Columns: 1")
   pick(new File([new Uint8Array([255])], "test.csv"))
   await screen.findByText(m.fileError)
+  expect(screen.getByLabelText(m.input).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
+  click(m.close)
+  expect(
+    (screen.getByLabelText(m.output) as HTMLTextAreaElement).value
+  ).toContain("<x>1</x>")
   pick(new File([new Uint8Array(limit + 1)], "test.csv"))
   expect(screen.getByText(m.large)).toBeTruthy()
   edit(m.input, "x".repeat(5000) + "\n" + "a\n".repeat(500))

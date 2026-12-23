@@ -30,5 +30,6 @@
   "name": "Usa de 1 a 64 caracteres. Empieza con una letra o guion bajo y continúa con letras, dígitos, guiones bajos, puntos o guiones. Evita el prefijo XML.",
   "characters": "Elimina los caracteres que XML 1.0 no puede representar, como los caracteres de control.",
   "big": "El XML supera 2 MiB. Acorta los nombres o convierte menos filas.",
-  "preview": "Solo se muestra el principio. Copia o descarga para obtener todo el XML."
+  "preview": "Solo se muestra el principio. Copia o descarga para obtener todo el XML.",
+  "close": "Cerrar"
 }

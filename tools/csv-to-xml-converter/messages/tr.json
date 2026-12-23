@@ -30,5 +30,6 @@
   "name": "1–64 karakter kullanın. Harf veya alt çizgiyle başlayın; ardından harf, rakam, alt çizgi, nokta veya kısa çizgi kullanın. XML önekinden kaçının.",
   "characters": "Kontrol karakterleri gibi XML 1.0’ın temsil edemediği karakterleri kaldırın.",
   "big": "XML 2 MiB sınırını aşıyor. Adları kısaltın veya daha az satır dönüştürün.",
-  "preview": "Yalnızca başlangıç gösterilir. XML’in tamamı için kopyalayın veya indirin."
+  "preview": "Yalnızca başlangıç gösterilir. XML’in tamamı için kopyalayın veya indirin.",
+  "close": "Kapat"
 }

@@ -44,7 +44,6 @@ export function read(source: string, delimiter: string) {
       !delimiter &&
       !format.directive &&
       !source.includes('"') &&
-      records.length > 1 &&
       columns > 1
     ) {
       for (const candidate of [",", ";", "|", "\t"]) {

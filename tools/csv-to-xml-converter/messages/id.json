@@ -30,5 +30,6 @@
   "name": "Gunakan 1–64 karakter. Mulai dengan huruf atau garis bawah, lalu gunakan huruf, angka, garis bawah, titik, atau tanda hubung. Hindari awalan XML.",
   "characters": "Hapus karakter yang tidak dapat diwakili XML 1.0, seperti karakter kontrol.",
   "big": "XML melebihi 2 MiB. Persingkat nama atau konversi lebih sedikit baris.",
-  "preview": "Hanya awal yang ditampilkan. Salin atau unduh XML lengkap."
+  "preview": "Hanya awal yang ditampilkan. Salin atau unduh XML lengkap.",
+  "close": "Tutup"
 }

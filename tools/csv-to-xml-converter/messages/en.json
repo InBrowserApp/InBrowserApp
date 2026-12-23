@@ -30,5 +30,6 @@
   "name": "Use 1–64 characters. Start with a letter or underscore, then use letters, digits, underscores, dots or hyphens. Avoid the XML prefix.",
   "characters": "Remove characters that XML 1.0 cannot represent, such as control characters.",
   "big": "The XML exceeds 2 MiB. Shorten the names or convert fewer rows.",
-  "preview": "Only the beginning is shown. Copy or download for the full XML."
+  "preview": "Only the beginning is shown. Copy or download for the full XML.",
+  "close": "Close"
 }

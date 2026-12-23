@@ -30,5 +30,6 @@
   "name": "Verwende 1–64 Zeichen. Beginne mit Buchstabe oder Unterstrich; danach sind Buchstaben, Ziffern, Unterstriche, Punkte und Bindestriche erlaubt. Vermeide das Präfix XML.",
   "characters": "Entferne Zeichen, die XML 1.0 nicht darstellen kann, etwa Steuerzeichen.",
   "big": "Das XML überschreitet 2 MiB. Kürze die Namen oder konvertiere weniger Zeilen.",
-  "preview": "Nur der Anfang wird angezeigt. Kopiere oder lade das vollständige XML herunter."
+  "preview": "Nur der Anfang wird angezeigt. Kopiere oder lade das vollständige XML herunter.",
+  "close": "Schließen"
 }

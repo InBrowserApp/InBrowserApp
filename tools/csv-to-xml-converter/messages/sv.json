@@ -30,5 +30,6 @@
   "name": "Använd 1–64 tecken. Börja med bokstav eller understreck och använd sedan bokstäver, siffror, understreck, punkter eller bindestreck. Undvik prefixet XML.",
   "characters": "Ta bort tecken som XML 1.0 inte kan representera, exempelvis kontrolltecken.",
   "big": "XML-filen överskrider 2 MiB. Korta namnen eller konvertera färre rader.",
-  "preview": "Bara början visas. Kopiera eller ladda ner för hela XML-filen."
+  "preview": "Bara början visas. Kopiera eller ladda ner för hela XML-filen.",
+  "close": "Stäng"
 }

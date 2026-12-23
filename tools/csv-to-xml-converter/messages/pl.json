@@ -30,5 +30,6 @@
   "name": "Użyj 1–64 znaków. Zacznij od litery lub podkreślenia, potem użyj liter, cyfr, podkreśleń, kropek lub łączników. Unikaj prefiksu XML.",
   "characters": "Usuń znaki, których XML 1.0 nie obsługuje, np. znaki sterujące.",
   "big": "XML przekracza 2 MiB. Skróć nazwy lub przekonwertuj mniej wierszy.",
-  "preview": "Widoczny jest tylko początek. Skopiuj lub pobierz cały XML."
+  "preview": "Widoczny jest tylko początek. Skopiuj lub pobierz cały XML.",
+  "close": "Zamknij"
 }

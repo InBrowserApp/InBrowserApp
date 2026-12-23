@@ -30,5 +30,6 @@
   "name": "Gunakan 1–64 aksara. Mulakan dengan huruf atau garis bawah, kemudian gunakan huruf, digit, garis bawah, titik atau sengkang. Elakkan awalan XML.",
   "characters": "Buang aksara yang tidak dapat diwakili XML 1.0, seperti aksara kawalan.",
   "big": "XML melebihi 2 MiB. Pendekkan nama atau tukar lebih sedikit baris.",
-  "preview": "Hanya permulaan dipaparkan. Salin atau muat turun XML penuh."
+  "preview": "Hanya permulaan dipaparkan. Salin atau muat turun XML penuh.",
+  "close": "Tutup"
 }

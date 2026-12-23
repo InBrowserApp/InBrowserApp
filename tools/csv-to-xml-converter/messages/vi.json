@@ -30,5 +30,6 @@
   "name": "Dùng 1–64 ký tự. Bắt đầu bằng chữ cái hoặc dấu gạch dưới, sau đó dùng chữ, số, gạch dưới, dấu chấm hoặc gạch nối. Tránh tiền tố XML.",
   "characters": "Xóa các ký tự XML 1.0 không biểu diễn được, như ký tự điều khiển.",
   "big": "XML vượt 2 MiB. Hãy rút ngắn tên hoặc chuyển ít hàng hơn.",
-  "preview": "Chỉ hiển thị phần đầu. Sao chép hoặc tải xuống để lấy toàn bộ XML."
+  "preview": "Chỉ hiển thị phần đầu. Sao chép hoặc tải xuống để lấy toàn bộ XML.",
+  "close": "Đóng"
 }

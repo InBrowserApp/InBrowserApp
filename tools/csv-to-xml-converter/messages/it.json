@@ -30,5 +30,6 @@
   "name": "Usa 1–64 caratteri. Inizia con una lettera o un trattino basso, poi usa lettere, cifre, trattini bassi, punti o trattini. Evita il prefisso XML.",
   "characters": "Rimuovi i caratteri che XML 1.0 non può rappresentare, come i caratteri di controllo.",
   "big": "L’XML supera 2 MiB. Accorcia i nomi o converti meno righe.",
-  "preview": "È mostrato solo l’inizio. Copia o scarica per ottenere l’intero XML."
+  "preview": "È mostrato solo l’inizio. Copia o scarica per ottenere l’intero XML.",
+  "close": "Chiudi"
 }

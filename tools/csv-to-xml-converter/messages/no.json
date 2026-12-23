@@ -30,5 +30,6 @@
   "name": "Bruk 1–64 tegn. Start med bokstav eller understrek, og bruk deretter bokstaver, sifre, understrek, punktum eller bindestrek. Unngå XML-prefikset.",
   "characters": "Fjern tegn XML 1.0 ikke kan representere, som kontrolltegn.",
   "big": "XML-en overstiger 2 MiB. Forkort navnene eller konverter færre rader.",
-  "preview": "Bare starten vises. Kopier eller last ned for å få hele XML-en."
+  "preview": "Bare starten vises. Kopier eller last ned for å få hele XML-en.",
+  "close": "Lukk"
 }

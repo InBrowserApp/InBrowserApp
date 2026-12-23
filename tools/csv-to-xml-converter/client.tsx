@@ -45,17 +45,13 @@ export default function CsvToXmlConverter({
   const parsed = useMemo(() => read(source, delimiter), [source, delimiter])
   const records = parsed?.records
   const n = (value: number) => value.toLocaleString(lang)
-  const error = status
-    ? status === "reading"
-      ? ""
-      : m[status]
-    : parsed?.error
-      ? parsed.error === "uneven"
-        ? m.uneven.replace("{n}", n(parsed.row))
-        : m[parsed.error]
-      : header && records?.length === 1
-        ? m.onlyHeader
-        : ""
+  const error = parsed?.error
+    ? parsed.error === "uneven"
+      ? m.uneven.replace("{n}", n(parsed.row))
+      : m[parsed.error]
+    : header && records?.length === 1
+      ? m.onlyHeader
+      : ""
   const invalid = !validName(root) || !validName(row)
   const result = useMemo(
     () =>
@@ -140,6 +136,20 @@ export default function CsvToXmlConverter({
           aria-invalid={!!error}
           aria-describedby={error ? id + "error" : undefined}
         />
+        {status && status !== "reading" && (
+          <div className={actions + " justify-between"}>
+            <p role="alert" className="text-sm text-destructive">
+              {m[status]}
+            </p>
+            <Button
+              size="sm"
+              variant="outline"
+              onClick={() => setStatus(undefined)}
+            >
+              {m.close}
+            </Button>
+          </div>
+        )}
         {error && (
           <p
             role="alert"
@@ -191,7 +201,7 @@ export default function CsvToXmlConverter({
                   spellCheck={false}
                   autoCapitalize="none"
                   aria-invalid={!validName(value)}
-                  aria-describedby={invalid ? id + "name" : undefined}
+                  aria-describedby={!validName(value) ? id + "name" : undefined}
                   onChange={(e) =>
                     (key === "root" ? setRoot : setRow)(e.target.value)
                   }

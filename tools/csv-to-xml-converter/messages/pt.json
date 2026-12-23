@@ -30,5 +30,6 @@
   "name": "Use de 1 a 64 caracteres. Comece com uma letra ou sublinhado e depois use letras, dígitos, sublinhados, pontos ou hífens. Evite o prefixo XML.",
   "characters": "Remova caracteres que XML 1.0 não pode representar, como caracteres de controle.",
   "big": "O XML excede 2 MiB. Encurte os nomes ou converta menos linhas.",
-  "preview": "Apenas o início é mostrado. Copie ou baixe para obter o XML completo."
+  "preview": "Apenas o início é mostrado. Copie ou baixe para obter o XML completo.",
+  "close": "Fechar"
 }

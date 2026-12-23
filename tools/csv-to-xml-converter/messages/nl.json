@@ -30,5 +30,6 @@
   "name": "Gebruik 1–64 tekens. Begin met een letter of underscore; gebruik daarna letters, cijfers, underscores, punten of koppeltekens. Vermijd het prefix XML.",
   "characters": "Verwijder tekens die XML 1.0 niet kan weergeven, zoals besturingstekens.",
   "big": "De XML is groter dan 2 MiB. Verkort namen of converteer minder rijen.",
-  "preview": "Alleen het begin wordt getoond. Kopieer of download voor de volledige XML."
+  "preview": "Alleen het begin wordt getoond. Kopieer of download voor de volledige XML.",
+  "close": "Sluiten"
 }
