@@ -115487,6 +115487,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dmarc-report-viewer", "dns-lookup"],
   },
   {
+    slug: "split-pdf-pages-in-half",
+    category: "pdf",
+    icon: "columns-2",
+    tags: [
+      "pdf",
+      "split in half",
+      "book scan",
+      "two-page spread",
+      "split down the middle",
+      "separate pages",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم صفحات PDF إلى نصفين",
+        description:
+          "حوّل صفحات الكتب الممسوحة المزدوجة إلى صفحات مفردة. اقسم صفحات PDF رأسيًا أو أفقيًا واضبط موضع القطع وترتيب القراءة واحتفظ بالأغلفة كاملة.",
+      },
+      de: {
+        name: "PDF-Seiten halbieren",
+        description:
+          "Verwandle gescannte Buchdoppelseiten in Einzelseiten. Teile PDF-Seiten vertikal oder horizontal, passe den Schnitt und die Lesereihenfolge an und behalte Umschläge ganz.",
+      },
+      en: {
+        name: "Split PDF Pages in Half",
+        description:
+          "Turn scanned book spreads into single pages. Split PDF pages vertically or horizontally, adjust the cut, choose reading order and keep covers intact.",
+      },
+      es: {
+        name: "Dividir páginas PDF por la mitad",
+        description:
+          "Convierte dobles páginas escaneadas de libros en páginas individuales. Divide páginas PDF vertical u horizontalmente, ajusta el corte, elige el orden de lectura y conserva las cubiertas completas.",
+      },
+      fr: {
+        name: "Diviser les pages PDF en deux",
+        description:
+          "Transformez des doubles pages de livres numérisées en pages individuelles. Divisez les pages PDF verticalement ou horizontalement, ajustez la coupe, choisissez l’ordre de lecture et gardez les couvertures entières.",
+      },
+      he: {
+        name: "פיצול דפי PDF לחצאים",
+        description:
+          "הפכו סריקות של כפולות ספר לדפים בודדים. פצלו דפי PDF לאורך או לרוחב, כוונו את החיתוך ובחרו סדר קריאה תוך שמירה על כריכות שלמות.",
+      },
+      hi: {
+        name: "PDF पेज आधे में बाँटें",
+        description:
+          "स्कैन किए हुए खुले किताब के पेजों को अलग पेज बनाएँ। PDF पेज लंबवत या क्षैतिज काटें, कट और पढ़ने का क्रम चुनें तथा कवर पूरा रखें।",
+      },
+      id: {
+        name: "Pisahkan Halaman PDF Menjadi Dua",
+        description:
+          "Ubah hasil pindai halaman buku berdampingan menjadi halaman tunggal. Pisahkan halaman PDF secara vertikal atau horizontal, atur potongan dan urutan baca, serta pertahankan sampul utuh.",
+      },
+      it: {
+        name: "Dividi pagine PDF a metà",
+        description:
+          "Trasforma scansioni di pagine affiancate di libri in pagine singole. Dividi le pagine PDF in verticale o orizzontale, regola il taglio, scegli l’ordine di lettura e mantieni intere le copertine.",
+      },
+      ja: {
+        name: "PDFページを半分に分割",
+        description:
+          "見開きのスキャンを単ページに変換。PDFを縦横に分割し、位置と読書順を選び、表紙はそのまま残せます。",
+      },
+      ko: {
+        name: "PDF 페이지 반으로 나누기",
+        description:
+          "스캔한 책 펼침면을 단일 페이지로 만듭니다. PDF를 세로 또는 가로로 나누고 절단 위치와 읽기 순서를 조절하며 표지는 그대로 유지합니다.",
+      },
+      ms: {
+        name: "Pisahkan Halaman PDF kepada Dua",
+        description:
+          "Tukar imbasan halaman buku berhadapan menjadi halaman tunggal. Pisahkan halaman PDF secara menegak atau mendatar, laraskan potongan dan urutan bacaan serta kekalkan kulit buku.",
+      },
+      nl: {
+        name: "PDF-pagina’s halveren",
+        description:
+          "Maak van gescande boekspreads losse pagina’s. Splits PDF-pagina’s verticaal of horizontaal, pas de snede en leesvolgorde aan en houd omslagen heel.",
+      },
+      no: {
+        name: "Del PDF-sider i to",
+        description:
+          "Gjør skannede bokoppslag om til enkeltsider. Del PDF-sider loddrett eller vannrett, juster kuttet, velg leserekkefølge og behold omslag hele.",
+      },
+      pl: {
+        name: "Podziel strony PDF na pół",
+        description:
+          "Zamień zeskanowane rozkładówki książki na pojedyncze strony. Dziel strony PDF pionowo lub poziomo, dostosuj cięcie i kolejność oraz zachowaj okładki w całości.",
+      },
+      pt: {
+        name: "Dividir páginas PDF ao meio",
+        description:
+          "Transforme páginas duplas digitalizadas de livros em páginas individuais. Divida páginas PDF na vertical ou horizontal, ajuste o corte, escolha a ordem de leitura e mantenha capas inteiras.",
+      },
+      ru: {
+        name: "Разделить страницы PDF пополам",
+        description:
+          "Превратите сканы книжных разворотов в отдельные страницы. Делите страницы PDF вертикально или горизонтально, настраивайте разрез и порядок чтения, сохраняйте обложки целыми.",
+      },
+      sv: {
+        name: "Dela PDF-sidor på mitten",
+        description:
+          "Gör skannade bokuppslag till enskilda sidor. Dela PDF-sidor lodrätt eller vågrätt, justera snittet, välj läsordning och behåll omslag hela.",
+      },
+      th: {
+        name: "แบ่งหน้า PDF ครึ่งหนึ่ง",
+        description:
+          "แยกภาพสแกนหน้าคู่ของหนังสือเป็นหน้าเดี่ยว แบ่งหน้า PDF แนวตั้งหรือแนวนอน ปรับแนวตัด ลำดับการอ่านและเก็บปกไว้ทั้งหน้า",
+      },
+      tr: {
+        name: "PDF Sayfalarını İkiye Bölme",
+        description:
+          "Taranmış kitap çift sayfalarını tek sayfalara dönüştürün. PDF sayfalarını dikey veya yatay bölün, kesimi ayarlayın, okuma sırasını seçin ve kapakları bütün bırakın.",
+      },
+      vi: {
+        name: "Chia đôi trang PDF",
+        description:
+          "Tách trang đôi của sách quét thành trang đơn. Chia trang PDF theo chiều dọc hoặc ngang, chỉnh vị trí cắt, thứ tự đọc và giữ nguyên bìa.",
+      },
+      "zh-CN": {
+        name: "将 PDF 页面一分为二",
+        description:
+          "将扫描的书籍跨页拆成单页。纵向或横向分割 PDF 页面，调整切割位置和阅读顺序，并保留完整封面。",
+      },
+      "zh-TW": {
+        name: "將 PDF 頁面一分為二",
+        description:
+          "將掃描的書籍跨頁拆成單頁。縱向或橫向分割 PDF 頁面，調整切割位置和閱讀順序，並保留完整封面。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: [
+      "crop-pdf",
+      "pdf-splitter",
+      "pdf-page-organizer",
+      "pdf-booklet-pages-per-sheet",
+    ],
+  },
+  {
     slug: "spreadsheet-data-export",
     category: "spreadsheet",
     secondaryCategories: ["json"],
@@ -254256,6 +254394,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["email-authentication"],
     relatedTools: ["dmarc-report-viewer", "dns-lookup"],
+  },
+  "split-pdf-pages-in-half": {
+    slug: "split-pdf-pages-in-half",
+    category: "pdf",
+    icon: "columns-2",
+    tags: [
+      "pdf",
+      "split in half",
+      "book scan",
+      "two-page spread",
+      "split down the middle",
+      "separate pages",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم صفحات PDF إلى نصفين",
+        description:
+          "حوّل صفحات الكتب الممسوحة المزدوجة إلى صفحات مفردة. اقسم صفحات PDF رأسيًا أو أفقيًا واضبط موضع القطع وترتيب القراءة واحتفظ بالأغلفة كاملة.",
+      },
+      de: {
+        name: "PDF-Seiten halbieren",
+        description:
+          "Verwandle gescannte Buchdoppelseiten in Einzelseiten. Teile PDF-Seiten vertikal oder horizontal, passe den Schnitt und die Lesereihenfolge an und behalte Umschläge ganz.",
+      },
+      en: {
+        name: "Split PDF Pages in Half",
+        description:
+          "Turn scanned book spreads into single pages. Split PDF pages vertically or horizontally, adjust the cut, choose reading order and keep covers intact.",
+      },
+      es: {
+        name: "Dividir páginas PDF por la mitad",
+        description:
+          "Convierte dobles páginas escaneadas de libros en páginas individuales. Divide páginas PDF vertical u horizontalmente, ajusta el corte, elige el orden de lectura y conserva las cubiertas completas.",
+      },
+      fr: {
+        name: "Diviser les pages PDF en deux",
+        description:
+          "Transformez des doubles pages de livres numérisées en pages individuelles. Divisez les pages PDF verticalement ou horizontalement, ajustez la coupe, choisissez l’ordre de lecture et gardez les couvertures entières.",
+      },
+      he: {
+        name: "פיצול דפי PDF לחצאים",
+        description:
+          "הפכו סריקות של כפולות ספר לדפים בודדים. פצלו דפי PDF לאורך או לרוחב, כוונו את החיתוך ובחרו סדר קריאה תוך שמירה על כריכות שלמות.",
+      },
+      hi: {
+        name: "PDF पेज आधे में बाँटें",
+        description:
+          "स्कैन किए हुए खुले किताब के पेजों को अलग पेज बनाएँ। PDF पेज लंबवत या क्षैतिज काटें, कट और पढ़ने का क्रम चुनें तथा कवर पूरा रखें।",
+      },
+      id: {
+        name: "Pisahkan Halaman PDF Menjadi Dua",
+        description:
+          "Ubah hasil pindai halaman buku berdampingan menjadi halaman tunggal. Pisahkan halaman PDF secara vertikal atau horizontal, atur potongan dan urutan baca, serta pertahankan sampul utuh.",
+      },
+      it: {
+        name: "Dividi pagine PDF a metà",
+        description:
+          "Trasforma scansioni di pagine affiancate di libri in pagine singole. Dividi le pagine PDF in verticale o orizzontale, regola il taglio, scegli l’ordine di lettura e mantieni intere le copertine.",
+      },
+      ja: {
+        name: "PDFページを半分に分割",
+        description:
+          "見開きのスキャンを単ページに変換。PDFを縦横に分割し、位置と読書順を選び、表紙はそのまま残せます。",
+      },
+      ko: {
+        name: "PDF 페이지 반으로 나누기",
+        description:
+          "스캔한 책 펼침면을 단일 페이지로 만듭니다. PDF를 세로 또는 가로로 나누고 절단 위치와 읽기 순서를 조절하며 표지는 그대로 유지합니다.",
+      },
+      ms: {
+        name: "Pisahkan Halaman PDF kepada Dua",
+        description:
+          "Tukar imbasan halaman buku berhadapan menjadi halaman tunggal. Pisahkan halaman PDF secara menegak atau mendatar, laraskan potongan dan urutan bacaan serta kekalkan kulit buku.",
+      },
+      nl: {
+        name: "PDF-pagina’s halveren",
+        description:
+          "Maak van gescande boekspreads losse pagina’s. Splits PDF-pagina’s verticaal of horizontaal, pas de snede en leesvolgorde aan en houd omslagen heel.",
+      },
+      no: {
+        name: "Del PDF-sider i to",
+        description:
+          "Gjør skannede bokoppslag om til enkeltsider. Del PDF-sider loddrett eller vannrett, juster kuttet, velg leserekkefølge og behold omslag hele.",
+      },
+      pl: {
+        name: "Podziel strony PDF na pół",
+        description:
+          "Zamień zeskanowane rozkładówki książki na pojedyncze strony. Dziel strony PDF pionowo lub poziomo, dostosuj cięcie i kolejność oraz zachowaj okładki w całości.",
+      },
+      pt: {
+        name: "Dividir páginas PDF ao meio",
+        description:
+          "Transforme páginas duplas digitalizadas de livros em páginas individuais. Divida páginas PDF na vertical ou horizontal, ajuste o corte, escolha a ordem de leitura e mantenha capas inteiras.",
+      },
+      ru: {
+        name: "Разделить страницы PDF пополам",
+        description:
+          "Превратите сканы книжных разворотов в отдельные страницы. Делите страницы PDF вертикально или горизонтально, настраивайте разрез и порядок чтения, сохраняйте обложки целыми.",
+      },
+      sv: {
+        name: "Dela PDF-sidor på mitten",
+        description:
+          "Gör skannade bokuppslag till enskilda sidor. Dela PDF-sidor lodrätt eller vågrätt, justera snittet, välj läsordning och behåll omslag hela.",
+      },
+      th: {
+        name: "แบ่งหน้า PDF ครึ่งหนึ่ง",
+        description:
+          "แยกภาพสแกนหน้าคู่ของหนังสือเป็นหน้าเดี่ยว แบ่งหน้า PDF แนวตั้งหรือแนวนอน ปรับแนวตัด ลำดับการอ่านและเก็บปกไว้ทั้งหน้า",
+      },
+      tr: {
+        name: "PDF Sayfalarını İkiye Bölme",
+        description:
+          "Taranmış kitap çift sayfalarını tek sayfalara dönüştürün. PDF sayfalarını dikey veya yatay bölün, kesimi ayarlayın, okuma sırasını seçin ve kapakları bütün bırakın.",
+      },
+      vi: {
+        name: "Chia đôi trang PDF",
+        description:
+          "Tách trang đôi của sách quét thành trang đơn. Chia trang PDF theo chiều dọc hoặc ngang, chỉnh vị trí cắt, thứ tự đọc và giữ nguyên bìa.",
+      },
+      "zh-CN": {
+        name: "将 PDF 页面一分为二",
+        description:
+          "将扫描的书籍跨页拆成单页。纵向或横向分割 PDF 页面，调整切割位置和阅读顺序，并保留完整封面。",
+      },
+      "zh-TW": {
+        name: "將 PDF 頁面一分為二",
+        description:
+          "將掃描的書籍跨頁拆成單頁。縱向或橫向分割 PDF 頁面，調整切割位置和閱讀順序，並保留完整封面。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: [
+      "crop-pdf",
+      "pdf-splitter",
+      "pdf-page-organizer",
+      "pdf-booklet-pages-per-sheet",
+    ],
   },
   "spreadsheet-data-export": {
     slug: "spreadsheet-data-export",
