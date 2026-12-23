@@ -29,9 +29,11 @@ export function calculate(values: (number | null)[], subtract: boolean) {
     return { level: total + 10 * Math.log10(fraction), difference: gap }
   }
   const max = Math.max(...levels)
-  const rest = levels.slice()
-  rest.splice(rest.indexOf(max), 1)
-  const ratio = rest.reduce((sum, value) => sum + 10 ** ((value - max) / 10), 0)
+  levels.splice(levels.indexOf(max), 1)
+  const ratio = levels.reduce(
+    (sum, value) => sum + 10 ** ((value - max) / 10),
+    0
+  )
   const increase = (10 * Math.log1p(ratio)) / Math.LN10
   return { level: max + increase, difference: increase }
 }

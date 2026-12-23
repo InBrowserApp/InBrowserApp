@@ -41,6 +41,7 @@ const edit = (i: number, value: string) =>
 test("adds and removes rows, clears and restores the example", () => {
   render(<Tool messages={m} lang="en" />)
   click(m.more)
+  expect(document.activeElement).toBe(screen.getAllByRole("textbox")[2])
   edit(2, "60")
   expect(screen.getByText("64.77 dB")).toBeTruthy()
   edit(2, "bad")
@@ -58,6 +59,10 @@ test("keeps readings separate and warns on a small gap", () => {
   render(<Tool messages={m} lang="en" />)
   click(m.subtract)
   expect(screen.getByText("63.35 dB")).toBeTruthy()
+  edit(0, "62.999")
+  expect(screen.getByText("< 3.00 dB")).toBeTruthy()
+  edit(0, "63")
+  expect(screen.queryByText(m.close)).toBeNull()
   edit(0, "61")
   expect(screen.getByText(m.close)).toBeTruthy()
   click(m.add)
@@ -68,4 +73,13 @@ test("keeps readings separate and warns on a small gap", () => {
   expect(screen.getByText(m.order)).toBeTruthy()
   click(m.clear)
   expect(screen.getByText(m.both)).toBeTruthy()
+})
+
+test.each(["ar", "he"])("isolates signed dB values in %s", (lang) => {
+  render(<Tool messages={m} lang={lang} />)
+  edit(0, "-5")
+  edit(1, "-90")
+  const reading = screen.getByText(/^-.* dB$/)
+  expect(reading.getAttribute("dir")).toBe("ltr")
+  expect(screen.getByText(/^< .* dB$/)).toBeTruthy()
 })

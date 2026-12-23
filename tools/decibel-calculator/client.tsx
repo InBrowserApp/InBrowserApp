@@ -1,4 +1,5 @@
 import { useId, useState } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -28,6 +29,10 @@ export default function DecibelCalculator({
   const subtract = mode === "subtract"
   const fields = data[mode]
   const setFields = (values: string[]) => setData({ ...data, [mode]: values })
+  function replaceAndFocus(values: string[], index: number) {
+    flushSync(() => setFields(values))
+    document.getElementById(id + index)?.focus()
+  }
   const empty = fields.every((text) => !text.trim())
   const values = fields.map((text) => read(text, lang))
   const result = calculate(values, subtract)
@@ -38,21 +43,28 @@ export default function DecibelCalculator({
   function db(value: number) {
     const display = Math.abs(value) < 0.005 ? 0 : value
     return (
-      display.toLocaleString(lang, {
-        minimumFractionDigits: 2,
-        maximumFractionDigits: 2,
-      }) + " dB"
+      display
+        .toLocaleString(lang, {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2,
+        })
+        .replace(/\p{Bidi_Control}/gu, "") + " dB"
     )
   }
   const level = valid ? db(valid.level) : ""
   const difference =
     valid && valid.difference < 0.005
       ? "< " + db(0.01)
-      : db(valid?.difference ?? 0)
+      : warning && valid.difference >= 2.995
+        ? "< " + db(3)
+        : db(valid?.difference ?? 0)
+  function reading(text: string) {
+    return lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
+  }
   const copy = valid
     ? [
-        title + " " + level,
-        subtitle + " " + difference,
+        title + " " + reading(level),
+        subtitle + " " + reading(difference),
         ...(warning ? [m.close] : []),
       ].join("\n")
     : ""
@@ -75,7 +87,11 @@ export default function DecibelCalculator({
         <div className={panel}>
           {fields.map((text, i) => {
             const number = n(i + 1)
-            const invalid = Number.isNaN(values[i])
+            const error = Number.isNaN(values[i])
+              ? m.invalid
+              : result === "order" && i === 1
+                ? m.order
+                : null
             const label = subtract
               ? i
                 ? m.background
@@ -93,16 +109,10 @@ export default function DecibelCalculator({
                       id={id + i}
                       className="h-11 pe-12 font-mono md:text-base"
                       autoComplete="off"
-                      inputMode="decimal"
+                      inputMode="text"
                       value={text}
-                      aria-invalid={invalid || (result === "order" && i === 1)}
-                      aria-describedby={
-                        invalid
-                          ? id + "error" + i
-                          : result === "order"
-                            ? id + "order"
-                            : undefined
-                      }
+                      aria-invalid={!!error}
+                      aria-describedby={error ? id + "error" + i : undefined}
                       onChange={(event) => {
                         const next = [...fields]
                         next[i] = event.target.value.replace(
@@ -133,13 +143,13 @@ export default function DecibelCalculator({
                     </Button>
                   )}
                 </div>
-                {invalid && (
+                {error && (
                   <p
                     role="alert"
                     className="text-sm text-destructive"
                     id={id + "error" + i}
                   >
-                    {m.invalid}
+                    {error}
                   </p>
                 )}
               </div>
@@ -151,7 +161,7 @@ export default function DecibelCalculator({
                 variant="outline"
                 className={button}
                 disabled={fields.length >= 20}
-                onClick={() => setFields([...fields, ""])}
+                onClick={() => replaceAndFocus([...fields, ""], fields.length)}
               >
                 <Plus />
                 {m.more}
@@ -161,7 +171,7 @@ export default function DecibelCalculator({
               variant="ghost"
               className={button}
               onClick={() =>
-                setFields(empty ? examples[mode].map(n) : ["", ""])
+                replaceAndFocus(empty ? examples[mode].map(n) : ["", ""], 0)
               }
             >
               {empty ? <BookOpen /> : <Eraser />}
@@ -197,13 +207,13 @@ export default function DecibelCalculator({
                   <p className="rounded-lg bg-muted p-3 text-sm">{m.close}</p>
                 )}
               </>
-            ) : result === "order" ? (
-              <p id={id + "order"} className="text-sm text-destructive">
-                {m.order}
-              </p>
             ) : (
               <p className="text-sm text-muted-foreground">
-                {values.some(Number.isNaN) ? "—" : subtract ? m.both : m.empty}
+                {result === "order" || values.some(Number.isNaN)
+                  ? "—"
+                  : subtract
+                    ? m.both
+                    : m.empty}
               </p>
             )}
           </div>
