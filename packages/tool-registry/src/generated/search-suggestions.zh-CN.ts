@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-sql-insert-converter",
   },
   {
+    category: "text",
+    name: "CSV 批量生成文本",
+    slug: "csv-to-text-template",
+  },
+  {
     category: "spreadsheet",
     name: "CSV / TSV 转 XLSX 转换器",
     slug: "csv-to-xlsx-converter",

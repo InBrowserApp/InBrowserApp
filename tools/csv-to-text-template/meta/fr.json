@@ -1,0 +1,4 @@
+{
+  "name": "Générer du texte à partir d’un CSV",
+  "description": "Générez du texte personnalisé à partir de lignes CSV ou de tableur. Insérez les noms de colonnes dans un modèle, prévisualisez chaque message et copiez ou téléchargez le lot en TXT."
+}

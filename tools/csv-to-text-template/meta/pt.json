@@ -1,0 +1,4 @@
+{
+  "name": "Gerar textos a partir de CSV",
+  "description": "Gere texto personalizado a partir de linhas CSV ou de planilha. Insira nomes de colunas em um modelo, visualize cada mensagem e copie ou baixe o lote em TXT."
+}

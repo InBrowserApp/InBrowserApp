@@ -20058,6 +20058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-text-template",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "de",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "en",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "es",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "he",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "id",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "it",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "no",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "th",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-text-template",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-xlsx-converter",
     language: "ar",
   },

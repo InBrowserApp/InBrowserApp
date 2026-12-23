@@ -225,6 +225,7 @@
     "@tool/csv-to-ofx-converter": "workspace:*",
     "@tool/csv-to-parquet-converter": "workspace:*",
     "@tool/csv-to-sql-insert-converter": "workspace:*",
+    "@tool/csv-to-text-template": "workspace:*",
     "@tool/csv-to-xlsx-converter": "workspace:*",
     "@tool/csv-to-xml-converter": "workspace:*",
     "@tool/csv-transposer": "workspace:*",

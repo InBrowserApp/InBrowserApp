@@ -284,6 +284,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/csv-to-parquet-converter/page"),
   "csv-to-sql-insert-converter": () =>
     import("@tool/csv-to-sql-insert-converter/page"),
+  "csv-to-text-template": () => import("@tool/csv-to-text-template/page"),
   "csv-to-xlsx-converter": () => import("@tool/csv-to-xlsx-converter/page"),
   "csv-to-xml-converter": () => import("@tool/csv-to-xml-converter/page"),
   "csv-transposer": () => import("@tool/csv-transposer/page"),
