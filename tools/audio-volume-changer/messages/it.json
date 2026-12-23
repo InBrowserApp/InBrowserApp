@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli un file audio",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascina qui un file audio",
+  "privacy": "L’audio resta sul dispositivo.",
+  "example": "Prova un suono a tre note",
+  "limits": "Mono o stereo · Fino a 5 minuti · Massimo 64 MiB",
+  "apply": "Applica modifica volume",
+  "processing": "Elaborazione audio…",
+  "ready": "L’audio regolato è pronto.",
+  "original": "Originale",
+  "adjusted": "Regolato",
+  "download": "Scarica WAV",
+  "noPreview": "Il browser non può riprodurre l’originale. Puoi comunque ascoltare il WAV elaborato.",
+  "error": "Impossibile elaborare il file. Prova un’altra registrazione o convertila in WAV.",
+  "unsupported": "Scegli una registrazione mono o stereo fino a 5 minuti e 64 MiB.",
+  "gain": "Modifica volume",
+  "actual": "Guadagno applicato",
+  "limited": "Il guadagno è stato ridotto per evitare il clipping dei campioni.",
+  "silent": "Questa registrazione è silenziosa. Aumentare il volume non può ripristinare suoni assenti.",
+  "hint": "I valori positivi alzano il volume. Quelli negativi lo abbassano."
+}

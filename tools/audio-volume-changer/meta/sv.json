@@ -1,0 +1,4 @@
+{
+  "name": "Ändra ljudvolym",
+  "description": "Höj eller sänk volymen i en ljudfil i decibel. Jämför originalet med justerat ljud och ladda ner WAV. Skydd mot samplingstoppar begränsar förstärkningen."
+}

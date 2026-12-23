@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj en ljudfil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp en ljudfil här",
+  "privacy": "Ljudet stannar på din enhet.",
+  "example": "Prova en signal med tre toner",
+  "limits": "Mono eller stereo · Högst 5 minuter · Max 64 MiB",
+  "apply": "Tillämpa volymändring",
+  "processing": "Bearbetar ljud…",
+  "ready": "Justerat ljud är klart.",
+  "original": "Original",
+  "adjusted": "Justerad",
+  "download": "Ladda ner WAV",
+  "noPreview": "Webbläsaren kan inte spela originalet. Du kan ändå lyssna på den bearbetade WAV-filen.",
+  "error": "Filen kunde inte bearbetas. Prova en annan inspelning eller konvertera till WAV.",
+  "unsupported": "Välj en mono- eller stereoinspelning på högst 5 minuter och 64 MiB.",
+  "gain": "Volymändring",
+  "actual": "Tillämpad förstärkning",
+  "limited": "Förstärkningen begränsades för att undvika klippning av samplingar.",
+  "silent": "Inspelningen är tyst. Högre volym kan inte återställa ljud som saknas.",
+  "hint": "Positiva värden höjer volymen. Negativa värden sänker den."
+}

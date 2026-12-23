@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya buraya ses dosyası bırakın",
+  "privacy": "Ses cihazınızda kalır.",
+  "example": "Üç notalı bir ses deneyin",
+  "limits": "Mono veya stereo · En fazla 5 dakika · En fazla 64 MiB",
+  "apply": "Ses değişimini uygula",
+  "processing": "Ses işleniyor…",
+  "ready": "Ayarlanmış ses hazır.",
+  "original": "Orijinal",
+  "adjusted": "Ayarlanmış",
+  "download": "WAV indir",
+  "noPreview": "Tarayıcınız orijinali oynatamıyor. İşlenmiş WAV dosyasını yine de dinleyebilirsiniz.",
+  "error": "Dosya işlenemedi. Başka bir kayıt deneyin veya WAV’a dönüştürün.",
+  "unsupported": "En fazla 5 dakika ve 64 MiB boyutunda mono veya stereo kayıt seçin.",
+  "gain": "Ses seviyesi değişimi",
+  "actual": "Uygulanan kazanç",
+  "limited": "Örneklerde kırpılmayı önlemek için kazanç düşürüldü.",
+  "silent": "Bu kayıt sessiz. Sesi yükseltmek eksik sesi geri getiremez.",
+  "hint": "Pozitif değerler sesi yükseltir. Negatif değerler azaltır."
+}

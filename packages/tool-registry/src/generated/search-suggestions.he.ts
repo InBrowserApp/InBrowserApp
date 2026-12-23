@@ -333,6 +333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-video-sync-test",
   },
   {
+    category: "audio",
+    name: "שינוי עוצמת שמע",
+    slug: "audio-volume-changer",
+  },
+  {
     category: "finance",
     name: "מחשבון הלוואת רכב",
     slug: "auto-loan-calculator",

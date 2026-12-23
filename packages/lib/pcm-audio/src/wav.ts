@@ -73,3 +73,13 @@ export function exampleChime() {
     type: "audio/wav",
   })
 }
+
+export function samplePeak(channels: Float32Array[]) {
+  let peak = 0
+  for (const channel of channels) {
+    for (let i = 0; i < channel.length; i++)
+      peak = Math.max(peak, Math.abs(channel[i]!))
+  }
+  if (!Number.isFinite(peak)) throw new Error("Invalid samples")
+  return peak
+}

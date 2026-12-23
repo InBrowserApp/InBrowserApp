@@ -8828,6 +8828,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
   },
   {
+    slug: "audio-volume-changer",
+    category: "audio",
+    icon: "volume-2",
+    tags: [
+      "audio volume changer",
+      "volume booster",
+      "increase audio volume",
+      "reduce volume",
+      "amplify audio",
+      "gain",
+      "MP3",
+      "WAV",
+      "dB",
+    ],
+    locales: {
+      ar: {
+        name: "مغيّر مستوى الصوت",
+        description:
+          "ارفع أو اخفض مستوى ملف صوتي بالديسيبل. قارن الأصل بالصوت المعدّل ونزّل WAV. تحد حماية ذروة العينات من التعزيز.",
+      },
+      de: {
+        name: "Audio-Lautstärke ändern",
+        description:
+          "Erhöhe oder senke die Lautstärke einer Audiodatei in Dezibel. Vergleiche Original und angepasste Version und lade die WAV-Datei herunter. Die Verstärkung wird begrenzt, damit keine Samples übersteuern.",
+      },
+      en: {
+        name: "Audio Volume Changer",
+        description:
+          "Increase or decrease the volume of an audio file in decibels. Compare the original with the adjusted audio and download a WAV. Sample peak protection limits boosts.",
+      },
+      es: {
+        name: "Cambiar volumen de audio",
+        description:
+          "Aumenta o reduce el volumen de un archivo de audio en decibelios. Compara el original con el audio ajustado y descarga un WAV. La protección de picos de muestra limita los aumentos.",
+      },
+      fr: {
+        name: "Modifier le volume audio",
+        description:
+          "Augmentez ou réduisez le volume d’un fichier audio en décibels. Comparez l’original à l’audio ajusté et téléchargez un WAV. La protection des crêtes d’échantillons limite l’amplification.",
+      },
+      he: {
+        name: "שינוי עוצמת שמע",
+        description:
+          "הגבירו או הנמיכו קובץ שמע בדציבלים. השוו בין המקור לשמע המתוקן והורידו WAV. הגנת שיא דגימות מגבילה הגברה.",
+      },
+      hi: {
+        name: "ऑडियो वॉल्यूम चेंजर",
+        description:
+          "ऑडियो फ़ाइल का वॉल्यूम डेसीबल में बढ़ाएँ या घटाएँ। मूल और बदले ऑडियो की तुलना करें और WAV डाउनलोड करें। सैंपल पीक सुरक्षा बढ़ोतरी सीमित करती है।",
+      },
+      id: {
+        name: "Pengubah Volume Audio",
+        description:
+          "Naikkan atau turunkan volume file audio dalam desibel. Bandingkan audio asli dan yang disesuaikan lalu unduh WAV. Perlindungan puncak sampel membatasi penguatan.",
+      },
+      it: {
+        name: "Modifica volume audio",
+        description:
+          "Aumenta o riduci il volume di un file audio in decibel. Confronta l’originale con l’audio regolato e scarica un WAV. La protezione dei picchi di campione limita gli aumenti.",
+      },
+      ja: {
+        name: "音声音量変更",
+        description:
+          "音声ファイルの音量をデシベル単位で上げ下げ。元の音声と比較しWAVを保存できます。サンプルピーク保護が増幅を制限します。",
+      },
+      ko: {
+        name: "오디오 볼륨 변경",
+        description:
+          "오디오 파일의 볼륨을 데시벨 단위로 높이거나 낮춥니다. 원본과 조정 결과를 비교하고 WAV를 다운로드하세요. 샘플 피크 보호가 증폭을 제한합니다.",
+      },
+      ms: {
+        name: "Pengubah Kelantangan Audio",
+        description:
+          "Naikkan atau turunkan kelantangan fail audio dalam desibel. Bandingkan audio asal dan yang dilaraskan lalu muat turun WAV. Perlindungan puncak sampel mengehadkan peningkatan.",
+      },
+      nl: {
+        name: "Audiovolume aanpassen",
+        description:
+          "Verhoog of verlaag het volume van een audiobestand in decibellen. Vergelijk het origineel met de aangepaste audio en download een WAV. De versterking wordt begrensd om clipping te voorkomen.",
+      },
+      no: {
+        name: "Endre lydvolum",
+        description:
+          "Øk eller senk volumet i en lydfil i desibel. Sammenlign original og justert lyd og last ned WAV. Beskyttelse mot sampletopper begrenser forsterkningen.",
+      },
+      pl: {
+        name: "Zmiana głośności audio",
+        description:
+          "Zwiększ lub zmniejsz głośność pliku audio w decybelach. Porównaj oryginał z poprawionym dźwiękiem i pobierz WAV. Ochrona szczytów próbek ogranicza wzmocnienie.",
+      },
+      pt: {
+        name: "Alterar volume de áudio",
+        description:
+          "Aumente ou diminua o volume de um arquivo de áudio em decibéis. Compare o original com o áudio ajustado e baixe um WAV. A proteção de pico de amostra limita os aumentos.",
+      },
+      ru: {
+        name: "Изменение громкости аудио",
+        description:
+          "Увеличивайте или уменьшайте громкость аудиофайла в децибелах. Сравните оригинал с изменённой версией и скачайте WAV. Защита пиков отсчётов ограничивает усиление.",
+      },
+      sv: {
+        name: "Ändra ljudvolym",
+        description:
+          "Höj eller sänk volymen i en ljudfil i decibel. Jämför originalet med justerat ljud och ladda ner WAV. Skydd mot samplingstoppar begränsar förstärkningen.",
+      },
+      th: {
+        name: "ปรับระดับเสียงไฟล์เสียง",
+        description:
+          "เพิ่มหรือลดระดับเสียงไฟล์เป็นเดซิเบล เปรียบเทียบต้นฉบับกับเสียงที่ปรับแล้วและดาวน์โหลด WAV ระบบป้องกันพีคตัวอย่างจะจำกัดการเพิ่มเสียง",
+      },
+      tr: {
+        name: "Ses Seviyesi Değiştirme",
+        description:
+          "Bir ses dosyasının ses seviyesini desibel cinsinden artırın veya azaltın. Orijinali ayarlanmış sesle karşılaştırın ve WAV indirin. Örnek tepe koruması yükseltmeyi sınırlar.",
+      },
+      vi: {
+        name: "Điều chỉnh âm lượng âm thanh",
+        description:
+          "Tăng hoặc giảm âm lượng tệp âm thanh theo decibel. So sánh bản gốc với bản đã chỉnh và tải WAV. Bảo vệ đỉnh mẫu giới hạn mức tăng.",
+      },
+      "zh-CN": {
+        name: "音频音量调节器",
+        description:
+          "以分贝为单位提高或降低音频文件音量，比较原音频与调整结果并下载 WAV。采样峰值保护会限制增益。",
+      },
+      "zh-TW": {
+        name: "音訊音量調整",
+        description:
+          "以分貝為單位提高或降低音訊檔案音量，比較原音訊與調整結果並下載 WAV。取樣峰值保護會限制增益。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "audio-loudness-normalizer",
+      "audio-equalizer",
+      "audio-trimmer-merger",
+      "audio-converter",
+    ],
+  },
+  {
     slug: "auto-loan-calculator",
     category: "finance",
     icon: "car",
@@ -149394,6 +149534,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
+  },
+  "audio-volume-changer": {
+    slug: "audio-volume-changer",
+    category: "audio",
+    icon: "volume-2",
+    tags: [
+      "audio volume changer",
+      "volume booster",
+      "increase audio volume",
+      "reduce volume",
+      "amplify audio",
+      "gain",
+      "MP3",
+      "WAV",
+      "dB",
+    ],
+    locales: {
+      ar: {
+        name: "مغيّر مستوى الصوت",
+        description:
+          "ارفع أو اخفض مستوى ملف صوتي بالديسيبل. قارن الأصل بالصوت المعدّل ونزّل WAV. تحد حماية ذروة العينات من التعزيز.",
+      },
+      de: {
+        name: "Audio-Lautstärke ändern",
+        description:
+          "Erhöhe oder senke die Lautstärke einer Audiodatei in Dezibel. Vergleiche Original und angepasste Version und lade die WAV-Datei herunter. Die Verstärkung wird begrenzt, damit keine Samples übersteuern.",
+      },
+      en: {
+        name: "Audio Volume Changer",
+        description:
+          "Increase or decrease the volume of an audio file in decibels. Compare the original with the adjusted audio and download a WAV. Sample peak protection limits boosts.",
+      },
+      es: {
+        name: "Cambiar volumen de audio",
+        description:
+          "Aumenta o reduce el volumen de un archivo de audio en decibelios. Compara el original con el audio ajustado y descarga un WAV. La protección de picos de muestra limita los aumentos.",
+      },
+      fr: {
+        name: "Modifier le volume audio",
+        description:
+          "Augmentez ou réduisez le volume d’un fichier audio en décibels. Comparez l’original à l’audio ajusté et téléchargez un WAV. La protection des crêtes d’échantillons limite l’amplification.",
+      },
+      he: {
+        name: "שינוי עוצמת שמע",
+        description:
+          "הגבירו או הנמיכו קובץ שמע בדציבלים. השוו בין המקור לשמע המתוקן והורידו WAV. הגנת שיא דגימות מגבילה הגברה.",
+      },
+      hi: {
+        name: "ऑडियो वॉल्यूम चेंजर",
+        description:
+          "ऑडियो फ़ाइल का वॉल्यूम डेसीबल में बढ़ाएँ या घटाएँ। मूल और बदले ऑडियो की तुलना करें और WAV डाउनलोड करें। सैंपल पीक सुरक्षा बढ़ोतरी सीमित करती है।",
+      },
+      id: {
+        name: "Pengubah Volume Audio",
+        description:
+          "Naikkan atau turunkan volume file audio dalam desibel. Bandingkan audio asli dan yang disesuaikan lalu unduh WAV. Perlindungan puncak sampel membatasi penguatan.",
+      },
+      it: {
+        name: "Modifica volume audio",
+        description:
+          "Aumenta o riduci il volume di un file audio in decibel. Confronta l’originale con l’audio regolato e scarica un WAV. La protezione dei picchi di campione limita gli aumenti.",
+      },
+      ja: {
+        name: "音声音量変更",
+        description:
+          "音声ファイルの音量をデシベル単位で上げ下げ。元の音声と比較しWAVを保存できます。サンプルピーク保護が増幅を制限します。",
+      },
+      ko: {
+        name: "오디오 볼륨 변경",
+        description:
+          "오디오 파일의 볼륨을 데시벨 단위로 높이거나 낮춥니다. 원본과 조정 결과를 비교하고 WAV를 다운로드하세요. 샘플 피크 보호가 증폭을 제한합니다.",
+      },
+      ms: {
+        name: "Pengubah Kelantangan Audio",
+        description:
+          "Naikkan atau turunkan kelantangan fail audio dalam desibel. Bandingkan audio asal dan yang dilaraskan lalu muat turun WAV. Perlindungan puncak sampel mengehadkan peningkatan.",
+      },
+      nl: {
+        name: "Audiovolume aanpassen",
+        description:
+          "Verhoog of verlaag het volume van een audiobestand in decibellen. Vergelijk het origineel met de aangepaste audio en download een WAV. De versterking wordt begrensd om clipping te voorkomen.",
+      },
+      no: {
+        name: "Endre lydvolum",
+        description:
+          "Øk eller senk volumet i en lydfil i desibel. Sammenlign original og justert lyd og last ned WAV. Beskyttelse mot sampletopper begrenser forsterkningen.",
+      },
+      pl: {
+        name: "Zmiana głośności audio",
+        description:
+          "Zwiększ lub zmniejsz głośność pliku audio w decybelach. Porównaj oryginał z poprawionym dźwiękiem i pobierz WAV. Ochrona szczytów próbek ogranicza wzmocnienie.",
+      },
+      pt: {
+        name: "Alterar volume de áudio",
+        description:
+          "Aumente ou diminua o volume de um arquivo de áudio em decibéis. Compare o original com o áudio ajustado e baixe um WAV. A proteção de pico de amostra limita os aumentos.",
+      },
+      ru: {
+        name: "Изменение громкости аудио",
+        description:
+          "Увеличивайте или уменьшайте громкость аудиофайла в децибелах. Сравните оригинал с изменённой версией и скачайте WAV. Защита пиков отсчётов ограничивает усиление.",
+      },
+      sv: {
+        name: "Ändra ljudvolym",
+        description:
+          "Höj eller sänk volymen i en ljudfil i decibel. Jämför originalet med justerat ljud och ladda ner WAV. Skydd mot samplingstoppar begränsar förstärkningen.",
+      },
+      th: {
+        name: "ปรับระดับเสียงไฟล์เสียง",
+        description:
+          "เพิ่มหรือลดระดับเสียงไฟล์เป็นเดซิเบล เปรียบเทียบต้นฉบับกับเสียงที่ปรับแล้วและดาวน์โหลด WAV ระบบป้องกันพีคตัวอย่างจะจำกัดการเพิ่มเสียง",
+      },
+      tr: {
+        name: "Ses Seviyesi Değiştirme",
+        description:
+          "Bir ses dosyasının ses seviyesini desibel cinsinden artırın veya azaltın. Orijinali ayarlanmış sesle karşılaştırın ve WAV indirin. Örnek tepe koruması yükseltmeyi sınırlar.",
+      },
+      vi: {
+        name: "Điều chỉnh âm lượng âm thanh",
+        description:
+          "Tăng hoặc giảm âm lượng tệp âm thanh theo decibel. So sánh bản gốc với bản đã chỉnh và tải WAV. Bảo vệ đỉnh mẫu giới hạn mức tăng.",
+      },
+      "zh-CN": {
+        name: "音频音量调节器",
+        description:
+          "以分贝为单位提高或降低音频文件音量，比较原音频与调整结果并下载 WAV。采样峰值保护会限制增益。",
+      },
+      "zh-TW": {
+        name: "音訊音量調整",
+        description:
+          "以分貝為單位提高或降低音訊檔案音量，比較原音訊與調整結果並下載 WAV。取樣峰值保護會限制增益。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "audio-loudness-normalizer",
+      "audio-equalizer",
+      "audio-trimmer-merger",
+      "audio-converter",
+    ],
   },
   "auto-loan-calculator": {
     slug: "auto-loan-calculator",

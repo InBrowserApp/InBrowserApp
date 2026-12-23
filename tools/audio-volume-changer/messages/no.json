@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en lydfil her",
+  "privacy": "Lyden blir på enheten din.",
+  "example": "Prøv en tone med tre noter",
+  "limits": "Mono eller stereo · Opptil 5 minutter · Maks 64 MiB",
+  "apply": "Bruk volumendring",
+  "processing": "Behandler lyd…",
+  "ready": "Justert lyd er klar.",
+  "original": "Original",
+  "adjusted": "Justert",
+  "download": "Last ned WAV",
+  "noPreview": "Nettleseren kan ikke spille originalen. Du kan likevel lytte til den behandlede WAV-filen.",
+  "error": "Kunne ikke behandle filen. Prøv et annet opptak eller konverter til WAV.",
+  "unsupported": "Velg et mono- eller stereoopptak på opptil 5 minutter og 64 MiB.",
+  "gain": "Volumendring",
+  "actual": "Anvendt forsterkning",
+  "limited": "Forsterkningen ble begrenset for å unngå klipping av samplene.",
+  "silent": "Opptaket er stille. Å øke volumet kan ikke gjenopprette manglende lyd.",
+  "hint": "Positive verdier øker volumet. Negative verdier senker det."
+}

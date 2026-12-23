@@ -1,0 +1,4 @@
+{
+  "name": "Pengubah Kelantangan Audio",
+  "description": "Naikkan atau turunkan kelantangan fail audio dalam desibel. Bandingkan audio asal dan yang dilaraskan lalu muat turun WAV. Perlindungan puncak sampel mengehadkan peningkatan."
+}

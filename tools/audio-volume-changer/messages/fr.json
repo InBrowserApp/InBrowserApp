@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir un fichier audio",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez un fichier audio ici",
+  "privacy": "L’audio reste sur votre appareil.",
+  "example": "Essayer un carillon à trois notes",
+  "limits": "Mono ou stéréo · Jusqu’à 5 minutes · 64 Mio max",
+  "apply": "Appliquer la modification du volume",
+  "processing": "Traitement audio…",
+  "ready": "L’audio ajusté est prêt.",
+  "original": "Original",
+  "adjusted": "Ajusté",
+  "download": "Télécharger le WAV",
+  "noPreview": "Votre navigateur ne peut pas lire l’original. Vous pouvez écouter le WAV traité.",
+  "error": "Impossible de traiter ce fichier. Essayez un autre enregistrement ou convertissez-le en WAV.",
+  "unsupported": "Choisissez un enregistrement mono ou stéréo de 5 minutes et 64 Mio maximum.",
+  "gain": "Modification du volume",
+  "actual": "Gain appliqué",
+  "limited": "Le gain a été réduit pour éviter l’écrêtage des échantillons.",
+  "silent": "Cet enregistrement est silencieux. Augmenter le volume ne peut pas restaurer un son absent.",
+  "hint": "Les valeurs positives augmentent le volume. Les valeurs négatives le réduisent."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Cambiar volumen de audio",
+  "description": "Aumenta o reduce el volumen de un archivo de audio en decibelios. Compara el original con el audio ajustado y descarga un WAV. La protección de picos de muestra limita los aumentos."
+}

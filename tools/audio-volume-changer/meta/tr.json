@@ -1,0 +1,4 @@
+{
+  "name": "Ses Seviyesi Değiştirme",
+  "description": "Bir ses dosyasının ses seviyesini desibel cinsinden artırın veya azaltın. Orijinali ayarlanmış sesle karşılaştırın ve WAV indirin. Örnek tepe koruması yükseltmeyi sınırlar."
+}

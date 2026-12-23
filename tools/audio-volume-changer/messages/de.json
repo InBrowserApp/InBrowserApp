@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder eine Audiodatei hier ablegen",
+  "privacy": "Audio bleibt auf deinem Gerät.",
+  "example": "Dreiton-Klang ausprobieren",
+  "limits": "Mono oder Stereo · Bis zu 5 Minuten · Max. 64 MiB",
+  "apply": "Lautstärkeänderung anwenden",
+  "processing": "Audio wird verarbeitet…",
+  "ready": "Angepasstes Audio ist bereit.",
+  "original": "Original",
+  "adjusted": "Angepasst",
+  "download": "WAV herunterladen",
+  "noPreview": "Dein Browser kann das Original nicht abspielen. Die bearbeitete WAV-Datei kannst du dennoch anhören.",
+  "error": "Datei konnte nicht verarbeitet werden. Versuche eine andere Aufnahme oder wandle sie in WAV um.",
+  "unsupported": "Wähle eine Mono- oder Stereoaufnahme bis 5 Minuten und 64 MiB.",
+  "gain": "Lautstärkeänderung",
+  "actual": "Angewandte Verstärkung",
+  "limited": "Die Verstärkung wurde begrenzt, um Sample-Übersteuerung zu vermeiden.",
+  "silent": "Diese Aufnahme ist stumm. Eine Lautstärkeerhöhung kann fehlenden Ton nicht wiederherstellen.",
+  "hint": "Positive Werte erhöhen die Lautstärke, negative senken sie."
+}

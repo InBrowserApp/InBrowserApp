@@ -1,0 +1,4 @@
+{
+  "name": "Điều chỉnh âm lượng âm thanh",
+  "description": "Tăng hoặc giảm âm lượng tệp âm thanh theo decibel. So sánh bản gốc với bản đã chỉnh và tải WAV. Bảo vệ đỉnh mẫu giới hạn mức tăng."
+}

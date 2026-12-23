@@ -1,0 +1,4 @@
+{
+  "name": "Audio-Lautstärke ändern",
+  "description": "Erhöhe oder senke die Lautstärke einer Audiodatei in Dezibel. Vergleiche Original und angepasste Version und lade die WAV-Datei herunter. Die Verstärkung wird begrenzt, damit keine Samples übersteuern."
+}
