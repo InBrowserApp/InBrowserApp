@@ -1,0 +1,4 @@
+{
+  "name": "XML in CSV umwandeln",
+  "description": "Wandle XML-Dateien oder eingefügtes XML im Browser in CSV oder TSV um. Wähle das Zeilenelement, prüfe verschachtelte Felder und Attribute und kopiere oder lade die Tabelle herunter."
+}

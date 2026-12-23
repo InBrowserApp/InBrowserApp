@@ -94946,6 +94946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xml-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "xml-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "xml-to-json-converter",
     language: "ar",
   },

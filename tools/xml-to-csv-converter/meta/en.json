@@ -1,0 +1,4 @@
+{
+  "name": "XML to CSV Converter",
+  "description": "Convert XML files or pasted XML to CSV or TSV in your browser. Choose the element for each row, preview nested fields and attributes, then copy or download the table."
+}
