@@ -46525,6 +46525,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gif-speed-changer",
+    category: "image",
+    icon: "gauge",
+    tags: [
+      "GIF speed changer",
+      "speed up GIF",
+      "slow down GIF",
+      "GIF frame delay",
+      "animated GIF",
+      "playback speed",
+      "animation timing",
+    ],
+    locales: {
+      ar: {
+        name: "مغيّر سرعة GIF",
+        description:
+          "سرّع أو أبطئ صورة GIF متحركة من 0.25× إلى 4×. عاين التوقيت ونزّل GIF بالإطارات والألوان وإعدادات التكرار الأصلية.",
+      },
+      de: {
+        name: "GIF-Geschwindigkeit ändern",
+        description:
+          "Beschleunige oder verlangsame ein animiertes GIF von 0,25× bis 4×. Prüfe die Zeitsteuerung und lade ein GIF mit ursprünglichen Frames, Farben und Schleifeneinstellungen herunter.",
+      },
+      en: {
+        name: "GIF Speed Changer",
+        description:
+          "Speed up or slow down an animated GIF from 0.25× to 4×. Preview the timing and download a GIF with the original frames, colors and loop settings.",
+      },
+      es: {
+        name: "Cambiar velocidad de GIF",
+        description:
+          "Acelera o ralentiza un GIF animado de 0,25× a 4×. Previsualiza el tiempo y descarga un GIF con los fotogramas, colores y ajustes de repetición originales.",
+      },
+      fr: {
+        name: "Modifier la vitesse d’un GIF",
+        description:
+          "Accélérez ou ralentissez un GIF animé de 0,25× à 4×. Prévisualisez le rythme et téléchargez un GIF conservant les images, couleurs et réglages de boucle d’origine.",
+      },
+      he: {
+        name: "שינוי מהירות GIF",
+        description:
+          "האיצו או האטו GIF מונפש מ־0.25× עד 4×. צפו בתזמון והורידו GIF עם הפריימים, הצבעים והגדרות הלולאה המקוריים.",
+      },
+      hi: {
+        name: "GIF स्पीड चेंजर",
+        description:
+          "एनिमेटेड GIF की गति 0.25× से 4× तक बदलें। समय का प्रीव्यू देखें और मूल फ़्रेम, रंग व लूप सेटिंग वाला GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengubah Kecepatan GIF",
+        description:
+          "Percepat atau perlambat GIF animasi dari 0,25× hingga 4×. Pratinjau waktunya dan unduh GIF dengan frame, warna, dan pengaturan loop asli.",
+      },
+      it: {
+        name: "Modifica velocità GIF",
+        description:
+          "Accelera o rallenta una GIF animata da 0,25× a 4×. Visualizza il ritmo e scarica una GIF con fotogrammi, colori e impostazioni di ripetizione originali.",
+      },
+      ja: {
+        name: "GIF速度変更",
+        description:
+          "アニメーションGIFを0.25倍から4倍に速度変更。タイミングを確認し、元のフレーム、色、ループ設定を保ったGIFを保存できます。",
+      },
+      ko: {
+        name: "GIF 속도 변경",
+        description:
+          "움직이는 GIF의 속도를 0.25배에서 4배까지 조절하세요. 타이밍을 미리 보고 원본 프레임, 색상과 반복 설정을 유지한 GIF를 다운로드합니다.",
+      },
+      ms: {
+        name: "Pengubah Kelajuan GIF",
+        description:
+          "Percepat atau perlahankan GIF animasi daripada 0.25× hingga 4×. Pratonton pemasaan dan muat turun GIF dengan bingkai, warna dan tetapan gelung asal.",
+      },
+      nl: {
+        name: "GIF-snelheid aanpassen",
+        description:
+          "Versnel of vertraag een geanimeerde GIF van 0,25× tot 4×. Bekijk de timing en download een GIF met de oorspronkelijke frames, kleuren en herhaalinstellingen.",
+      },
+      no: {
+        name: "Endre GIF-hastighet",
+        description:
+          "Gjør en animert GIF raskere eller langsommere fra 0,25× til 4×. Forhåndsvis tiden og last ned en GIF med opprinnelige bilderammer, farger og løkkeinnstillinger.",
+      },
+      pl: {
+        name: "Zmiana prędkości GIF-a",
+        description:
+          "Przyspiesz lub zwolnij animowany GIF od 0,25× do 4×. Sprawdź czas i pobierz GIF z oryginalnymi klatkami, kolorami i ustawieniami zapętlenia.",
+      },
+      pt: {
+        name: "Alterar velocidade de GIF",
+        description:
+          "Acelere ou reduza a velocidade de um GIF animado de 0,25× a 4×. Veja a prévia e baixe um GIF com os quadros, cores e configurações de repetição originais.",
+      },
+      ru: {
+        name: "Изменение скорости GIF",
+        description:
+          "Ускоряйте или замедляйте анимированный GIF от 0,25× до 4×. Просмотрите результат и скачайте GIF с исходными кадрами, цветами и настройками повтора.",
+      },
+      sv: {
+        name: "Ändra GIF-hastighet",
+        description:
+          "Gör en animerad GIF snabbare eller långsammare från 0,25× till 4×. Förhandsgranska tiden och ladda ner en GIF med ursprungliga bildrutor, färger och loopinställningar.",
+      },
+      th: {
+        name: "ปรับความเร็ว GIF",
+        description:
+          "เพิ่มหรือลดความเร็ว GIF เคลื่อนไหวตั้งแต่ 0.25× ถึง 4× ดูตัวอย่างเวลาและดาวน์โหลด GIF โดยคงเฟรม สีและการวนซ้ำเดิม",
+      },
+      tr: {
+        name: "GIF Hızı Değiştirme",
+        description:
+          "Hareketli bir GIF’i 0,25× ile 4× arasında hızlandırın veya yavaşlatın. Zamanlamayı önizleyin; özgün kareleri, renkleri ve döngü ayarlarını koruyan bir GIF indirin.",
+      },
+      vi: {
+        name: "Đổi tốc độ GIF",
+        description:
+          "Tăng hoặc giảm tốc độ GIF động từ 0,25× đến 4×. Xem trước thời gian và tải GIF giữ nguyên khung hình, màu sắc và thiết lập lặp.",
+      },
+      "zh-CN": {
+        name: "GIF 调速工具",
+        description:
+          "在线加快或放慢 GIF 动画，支持 0.25 到 4 倍速。预览播放效果后下载，保留原始画面、颜色和循环次数。",
+      },
+      "zh-TW": {
+        name: "GIF 速度調整工具",
+        description:
+          "將動態 GIF 的播放速度調整為 0.25× 至 4×。預覽時間並下載保留原始影格、色彩和循環設定的 GIF。",
+      },
+    },
+  },
+  {
     slug: "gif-to-animated-webp-converter",
     category: "image",
     icon: "image",

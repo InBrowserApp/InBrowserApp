@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choisir un GIF animé",
+  "changeFile": "Changer de GIF",
+  "dropHint": "ou déposez un GIF ici",
+  "privacy": "Votre GIF reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "sample": "Balle rebondissante",
+  "reading": "Lecture du GIF…",
+  "invalid": "Choisissez un GIF animé valide comportant au moins deux images.",
+  "limit": "Utilisez un GIF de 25 Mo et 500 images maximum, avec au plus 4096 pixels par côté et 100 mégapixels pour toutes les images.",
+  "speed": "Vitesse de lecture",
+  "frames": "Images",
+  "before": "Durée d’origine",
+  "after": "Nouvelle durée",
+  "pass": "Les durées correspondent à une lecture de l’animation.",
+  "short": "Les délais absents ou inférieurs à 20 ms comptent pour 100 ms, comme dans de nombreux navigateurs.",
+  "clamped": "Certaines images ont atteint le délai minimal ou maximal. La durée tient compte de cette limite.",
+  "same": "Le rythme est inchangé. Essayez une autre vitesse.",
+  "preview": "Aperçu du GIF",
+  "play": "Lire",
+  "stop": "Arrêter",
+  "download": "Télécharger le GIF"
+}

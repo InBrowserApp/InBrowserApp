@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj en animerad GIF",
+  "changeFile": "Byt GIF",
+  "dropHint": "eller släpp en GIF här",
+  "privacy": "Din GIF stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "sample": "Studsande boll",
+  "reading": "Läser GIF…",
+  "invalid": "Välj en giltig animerad GIF med minst två bildrutor.",
+  "limit": "Använd en GIF på högst 25 MB och 500 bildrutor, med högst 4096 pixlar per sida och 100 megapixlar totalt.",
+  "speed": "Uppspelningshastighet",
+  "frames": "Bildrutor",
+  "before": "Ursprunglig längd",
+  "after": "Ny längd",
+  "pass": "Tiderna gäller en uppspelning av animationen.",
+  "short": "Saknade fördröjningar och fördröjningar under 20 ms räknas som 100 ms, som i många webbläsare.",
+  "clamped": "Vissa bildrutor nådde minsta eller största fördröjning. Längden tar hänsyn till gränsen.",
+  "same": "Tidsinställningen är oförändrad. Prova en annan hastighet.",
+  "preview": "GIF-förhandsvisning",
+  "play": "Spela upp",
+  "stop": "Stoppa",
+  "download": "Ladda ner GIF"
+}

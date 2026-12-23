@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Escolher GIF animado",
+  "changeFile": "Trocar GIF",
+  "dropHint": "ou solte um GIF aqui",
+  "privacy": "Seu GIF permanece neste navegador.",
+  "example": "Testar um exemplo",
+  "sample": "Bola quicando",
+  "reading": "Lendo GIF…",
+  "invalid": "Escolha um GIF animado válido com pelo menos dois quadros.",
+  "limit": "Use um GIF de até 25 MB e 500 quadros, com no máximo 4096 pixels por lado e 100 megapixels no total dos quadros.",
+  "speed": "Velocidade de reprodução",
+  "frames": "Quadros",
+  "before": "Duração original",
+  "after": "Nova duração",
+  "pass": "Os tempos correspondem a uma reprodução da animação.",
+  "short": "Atrasos ausentes ou menores que 20 ms são contados como 100 ms, como em muitos navegadores.",
+  "clamped": "Alguns quadros atingiram o atraso mínimo ou máximo. A duração reflete esse limite.",
+  "same": "O tempo não mudou. Tente outra velocidade.",
+  "preview": "Prévia do GIF",
+  "play": "Reproduzir",
+  "stop": "Parar",
+  "download": "Baixar GIF"
+}

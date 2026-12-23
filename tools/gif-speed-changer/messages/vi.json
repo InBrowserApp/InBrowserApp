@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn GIF động",
+  "changeFile": "Đổi GIF",
+  "dropHint": "hoặc thả GIF vào đây",
+  "privacy": "GIF ở lại trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "sample": "Quả bóng nảy",
+  "reading": "Đang đọc GIF…",
+  "invalid": "Chọn GIF động hợp lệ có ít nhất hai khung hình.",
+  "limit": "Dùng GIF tối đa 25 MB, 500 khung hình, mỗi cạnh tối đa 4096 pixel và tổng tối đa 100 triệu pixel trên mọi khung.",
+  "speed": "Tốc độ phát",
+  "frames": "Khung hình",
+  "before": "Thời lượng gốc",
+  "after": "Thời lượng mới",
+  "pass": "Thời gian tính cho một lần phát ảnh động.",
+  "short": "Độ trễ thiếu hoặc dưới 20 ms được tính là 100 ms như nhiều trình duyệt.",
+  "clamped": "Một số khung đạt độ trễ tối thiểu hoặc tối đa. Thời lượng đã phản ánh giới hạn này.",
+  "same": "Thời gian không đổi. Hãy thử tốc độ khác.",
+  "preview": "Xem trước GIF",
+  "play": "Phát",
+  "stop": "Dừng",
+  "download": "Tải GIF"
+}

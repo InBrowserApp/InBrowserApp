@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Scegli una GIF animata",
+  "changeFile": "Cambia GIF",
+  "dropHint": "oppure trascina qui una GIF",
+  "privacy": "La GIF rimane in questo browser.",
+  "example": "Prova un esempio",
+  "sample": "Palla che rimbalza",
+  "reading": "Lettura GIF…",
+  "invalid": "Scegli una GIF animata valida con almeno due fotogrammi.",
+  "limit": "Usa una GIF fino a 25 MB e 500 fotogrammi, con al massimo 4096 pixel per lato e 100 megapixel complessivi.",
+  "speed": "Velocità di riproduzione",
+  "frames": "Fotogrammi",
+  "before": "Durata originale",
+  "after": "Nuova durata",
+  "pass": "I tempi si riferiscono a una riproduzione dell’animazione.",
+  "short": "I ritardi mancanti e inferiori a 20 ms vengono contati come 100 ms, come in molti browser.",
+  "clamped": "Alcuni fotogrammi hanno raggiunto il ritardo minimo o massimo. La durata riflette questo limite.",
+  "same": "Il ritmo è invariato. Prova un’altra velocità.",
+  "preview": "Anteprima GIF",
+  "play": "Riproduci",
+  "stop": "Ferma",
+  "download": "Scarica GIF"
+}

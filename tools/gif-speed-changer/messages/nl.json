@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Kies een geanimeerde GIF",
+  "changeFile": "Andere GIF",
+  "dropHint": "of sleep hier een GIF naartoe",
+  "privacy": "Je GIF blijft in deze browser.",
+  "example": "Probeer een voorbeeld",
+  "sample": "Stuiterende bal",
+  "reading": "GIF lezen…",
+  "invalid": "Kies een geldige geanimeerde GIF met minstens twee frames.",
+  "limit": "Gebruik een GIF van maximaal 25 MB en 500 frames, met maximaal 4096 pixels per zijde en 100 megapixels over alle frames.",
+  "speed": "Afspeelsnelheid",
+  "frames": "Frames",
+  "before": "Oorspronkelijke duur",
+  "after": "Nieuwe duur",
+  "pass": "De tijden gelden voor één afspeelronde.",
+  "short": "Ontbrekende vertragingen en vertragingen onder 20 ms tellen als 100 ms, zoals in veel browsers.",
+  "clamped": "Sommige frames bereikten de minimale of maximale vertraging. De duur houdt rekening met deze grens.",
+  "same": "De timing is onveranderd. Probeer een andere snelheid.",
+  "preview": "GIF-voorbeeld",
+  "play": "Afspelen",
+  "stop": "Stoppen",
+  "download": "GIF downloaden"
+}

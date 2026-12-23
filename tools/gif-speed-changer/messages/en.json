@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose an animated GIF",
+  "changeFile": "Change GIF",
+  "dropHint": "or drop a GIF here",
+  "privacy": "Your GIF stays in this browser.",
+  "example": "Try an example",
+  "sample": "Bouncing ball",
+  "reading": "Reading GIF…",
+  "invalid": "Choose a valid animated GIF with at least two frames.",
+  "limit": "Use a GIF up to 25 MB and 500 frames, with at most 4096 pixels per side and 100 megapixels across all frames.",
+  "speed": "Playback speed",
+  "frames": "Frames",
+  "before": "Original duration",
+  "after": "New duration",
+  "pass": "Times are for one play of the animation.",
+  "short": "Missing delays and delays under 20 ms are counted as 100 ms, as in many browsers.",
+  "clamped": "Some frames reached the minimum or maximum delay. The duration reflects this limit.",
+  "same": "The timing is unchanged. Try a different speed.",
+  "preview": "GIF preview",
+  "play": "Play",
+  "stop": "Stop",
+  "download": "Download GIF"
+}

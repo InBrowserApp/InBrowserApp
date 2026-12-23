@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih GIF animasi",
+  "changeFile": "Tukar GIF",
+  "dropHint": "atau letakkan GIF di sini",
+  "privacy": "GIF anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "sample": "Bola melantun",
+  "reading": "Membaca GIF…",
+  "invalid": "Pilih GIF animasi sah dengan sekurang-kurangnya dua bingkai.",
+  "limit": "Gunakan GIF sehingga 25 MB dan 500 bingkai, maksimum 4096 piksel setiap sisi dan 100 megapiksel merentas semua bingkai.",
+  "speed": "Kelajuan main balik",
+  "frames": "Bingkai",
+  "before": "Tempoh asal",
+  "after": "Tempoh baharu",
+  "pass": "Masa adalah untuk satu mainan animasi.",
+  "short": "Kelewatan yang tiada dan kurang daripada 20 ms dikira sebagai 100 ms, seperti dalam banyak pelayar.",
+  "clamped": "Sesetengah bingkai mencapai kelewatan minimum atau maksimum. Tempoh mencerminkan had ini.",
+  "same": "Pemasaan tidak berubah. Cuba kelajuan lain.",
+  "preview": "Pratonton GIF",
+  "play": "Main",
+  "stop": "Henti",
+  "download": "Muat turun GIF"
+}

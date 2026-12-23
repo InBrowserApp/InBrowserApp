@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir un GIF animado",
+  "changeFile": "Cambiar GIF",
+  "dropHint": "o arrastra aquí un GIF",
+  "privacy": "Tu GIF permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "sample": "Pelota rebotando",
+  "reading": "Leyendo GIF…",
+  "invalid": "Elige un GIF animado válido con al menos dos fotogramas.",
+  "limit": "Usa un GIF de hasta 25 MB y 500 fotogramas, con un máximo de 4096 píxeles por lado y 100 megapíxeles entre todos los fotogramas.",
+  "speed": "Velocidad de reproducción",
+  "frames": "Fotogramas",
+  "before": "Duración original",
+  "after": "Nueva duración",
+  "pass": "Los tiempos corresponden a una reproducción de la animación.",
+  "short": "Los retardos ausentes y menores de 20 ms se cuentan como 100 ms, como en muchos navegadores.",
+  "clamped": "Algunos fotogramas alcanzaron el retardo mínimo o máximo. La duración refleja este límite.",
+  "same": "El tiempo no ha cambiado. Prueba otra velocidad.",
+  "preview": "Vista previa del GIF",
+  "play": "Reproducir",
+  "stop": "Detener",
+  "download": "Descargar GIF"
+}
