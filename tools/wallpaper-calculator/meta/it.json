@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore carta da parati",
+  "description": "Calcola quanti rotoli di carta da parati servono per una parete o una stanza. Considera il rapporto del motivo e il margine di taglio, poi visualizza la lunghezza di taglio e i teli interi per rotolo."
+}

@@ -92922,6 +92922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wallpaper-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "de",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "en",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "es",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "he",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "id",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "it",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "no",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "th",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wallpaper-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "warc-viewer",
     language: "ar",
   },

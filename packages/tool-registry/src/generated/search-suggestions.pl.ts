@@ -5053,6 +5053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator tapet",
+    slug: "wallpaper-calculator",
+  },
+  {
     category: "document",
     name: "Przeglądarka WARC",
     slug: "warc-viewer",

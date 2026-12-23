@@ -1017,6 +1017,7 @@
     "@tool/vlsm-calculator": "workspace:*",
     "@tool/volleyball-rotation-diagram": "workspace:*",
     "@tool/volume-calculator": "workspace:*",
+    "@tool/wallpaper-calculator": "workspace:*",
     "@tool/warc-viewer": "workspace:*",
     "@tool/wavelength-calculator": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",
