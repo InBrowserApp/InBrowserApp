@@ -30267,6 +30267,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "decibel-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "decibel calculator",
+      "add dB",
+      "sound pressure level",
+      "SPL",
+      "background noise",
+      "noise level",
+      "decibel subtraction",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الديسيبل",
+        description:
+          "اجمع مستويات الصوت بالديسيبل أو اطرح ضوضاء الخلفية من القياس. احسب المستوى المشترك لما يصل إلى 20 مصدرًا مستقلًا واعرف مقدار الزيادة عن أعلى قراءة.",
+      },
+      de: {
+        name: "Dezibel-Rechner",
+        description:
+          "Addiere Schallpegel in dB oder ziehe Hintergrundgeräusche ab. Berechne den Gesamtpegel von bis zu 20 unabhängigen Quellen und den Anstieg gegenüber der lautesten.",
+      },
+      en: {
+        name: "Decibel Calculator",
+        description:
+          "Add sound levels in dB or subtract background noise from a measurement. Combine up to 20 independent sources and compare the result with the loudest source.",
+      },
+      es: {
+        name: "Calculadora de decibelios",
+        description:
+          "Suma niveles sonoros en dB o resta el ruido de fondo de una medición. Combina hasta 20 fuentes independientes y compara el resultado con la fuente más intensa.",
+      },
+      fr: {
+        name: "Calculateur de décibels",
+        description:
+          "Additionnez des niveaux sonores en dB ou soustrayez le bruit de fond d’une mesure. Combinez jusqu’à 20 sources indépendantes et comparez le résultat à la source la plus forte.",
+      },
+      he: {
+        name: "מחשבון דציבלים",
+        description:
+          "חברו רמות קול ב־dB או הפחיתו רעש רקע ממדידה. חשבו רמה משולבת של עד 20 מקורות בלתי תלויים וראו את העלייה מעל הקריאה הגבוהה ביותר.",
+      },
+      hi: {
+        name: "डेसीबल कैलकुलेटर",
+        description:
+          "ध्वनि स्तर dB में जोड़ें या माप से पृष्ठभूमि शोर घटाएँ। अधिकतम 20 स्वतंत्र स्रोतों का संयुक्त स्तर और सबसे ऊँची रीडिंग से वृद्धि देखें।",
+      },
+      id: {
+        name: "Kalkulator Desibel",
+        description:
+          "Jumlahkan tingkat suara dalam dB atau kurangi kebisingan latar dari pengukuran. Hitung tingkat gabungan hingga 20 sumber independen dan kenaikan di atas bacaan tertinggi.",
+      },
+      it: {
+        name: "Calcolatore decibel",
+        description:
+          "Somma livelli sonori in dB o sottrai il rumore di fondo da una misura. Combina fino a 20 sorgenti indipendenti e confronta il risultato con la sorgente più forte.",
+      },
+      ja: {
+        name: "デシベル計算機",
+        description:
+          "音圧レベルの合成や測定値からの暗騒音の差し引きを計算。独立した最大20音源の合成値と最大音源からの増加を確認できます。",
+      },
+      ko: {
+        name: "데시벨 계산기",
+        description:
+          "소음도를 합산하거나 측정값에서 배경 소음을 뺍니다. 독립된 최대 20개 음원의 합성 레벨과 가장 큰 값 대비 증가량을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Desibel",
+        description:
+          "Jumlahkan aras bunyi dalam dB atau tolak hingar latar daripada ukuran. Kira aras gabungan sehingga 20 sumber bebas dan peningkatan berbanding bacaan paling tinggi.",
+      },
+      nl: {
+        name: "Decibelcalculator",
+        description:
+          "Tel geluidsniveaus in dB op of trek achtergrondgeluid af. Bereken het gecombineerde niveau van maximaal 20 onafhankelijke bronnen en de toename boven de luidste bron.",
+      },
+      no: {
+        name: "Desibelkalkulator",
+        description:
+          "Legg sammen lydnivåer i dB eller trekk bakgrunnsstøy fra en måling. Beregn samlet nivå for opptil 20 uavhengige kilder og økningen over den høyeste.",
+      },
+      pl: {
+        name: "Kalkulator decybeli",
+        description:
+          "Dodawaj poziomy dźwięku w dB lub odejmuj hałas tła od pomiaru. Oblicz łączny poziom do 20 niezależnych źródeł i wzrost ponad najgłośniejsze.",
+      },
+      pt: {
+        name: "Calculadora de decibéis",
+        description:
+          "Some níveis sonoros em dB ou subtraia o ruído de fundo de uma medição. Combine até 20 fontes independentes e compare o resultado com a fonte mais intensa.",
+      },
+      ru: {
+        name: "Калькулятор децибел",
+        description:
+          "Складывайте уровни звука в дБ или вычитайте фоновый шум из измерения. Рассчитайте суммарный уровень до 20 независимых источников и превышение над самым громким.",
+      },
+      sv: {
+        name: "Decibelkalkylator",
+        description:
+          "Addera ljudnivåer i dB eller subtrahera bakgrundsljud från en mätning. Beräkna sammanlagd nivå för upp till 20 oberoende källor och ökningen över den starkaste.",
+      },
+      th: {
+        name: "เครื่องคำนวณเดซิเบล",
+        description:
+          "รวมระดับเสียงหรือหักเสียงพื้นหลังจากค่าที่วัด คำนวณระดับรวมของแหล่งกำเนิดอิสระสูงสุด 20 แหล่งและค่าที่เพิ่มจากแหล่งที่ดังที่สุด",
+      },
+      tr: {
+        name: "Desibel Hesaplayıcı",
+        description:
+          "Ses düzeylerini dB cinsinden toplayın veya bir ölçümden arka plan gürültüsünü çıkarın. En fazla 20 bağımsız kaynağı birleştirip sonucu en yüksek kaynakla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính decibel",
+        description:
+          "Cộng mức âm hoặc trừ tiếng ồn nền khỏi phép đo. Tính mức tổng của tối đa 20 nguồn độc lập và mức tăng so với nguồn lớn nhất.",
+      },
+      "zh-CN": {
+        name: "分贝计算器",
+        description:
+          "叠加声级或从测量值中扣除背景噪声。计算最多 20 个独立声源的合成声级及其相对最响声源的增量。",
+      },
+      "zh-TW": {
+        name: "分貝計算機",
+        description:
+          "相加聲級或從測量值中扣除背景噪音。計算最多 20 個獨立聲源的合成聲級及其相對最大聲源的增量。",
+      },
+    },
+  },
+  {
     slug: "delta-e-2000-calculator",
     category: "web",
     icon: "gauge",

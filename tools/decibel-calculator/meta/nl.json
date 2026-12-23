@@ -1,0 +1,4 @@
+{
+  "name": "Decibelcalculator",
+  "description": "Tel geluidsniveaus in dB op of trek achtergrondgeluid af. Bereken het gecombineerde niveau van maximaal 20 onafhankelijke bronnen en de toename boven de luidste bron."
+}

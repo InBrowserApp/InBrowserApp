@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "debt-to-income-ratio-calculator",
   },
   {
+    category: "audio",
+    name: "Máy tính decibel",
+    slug: "decibel-calculator",
+  },
+  {
     category: "web",
     name: "Tính độ lệch màu Delta E 2000 hàng loạt",
     slug: "delta-e-2000-calculator",

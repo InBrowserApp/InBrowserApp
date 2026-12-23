@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore decibel",
+  "description": "Somma livelli sonori in dB o sottrai il rumore di fondo da una misura. Combina fino a 20 sorgenti indipendenti e confronta il risultato con la sorgente più forte."
+}

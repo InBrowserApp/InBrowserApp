@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de decibelios",
+  "description": "Suma niveles sonoros en dB o resta el ruido de fondo de una medición. Combina hasta 20 fuentes independientes y compara el resultado con la fuente más intensa."
+}

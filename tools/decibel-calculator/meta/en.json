@@ -1,0 +1,4 @@
+{
+  "name": "Decibel Calculator",
+  "description": "Add sound levels in dB or subtract background noise from a measurement. Combine up to 20 independent sources and compare the result with the loudest source."
+}
