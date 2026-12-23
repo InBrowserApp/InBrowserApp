@@ -1,0 +1,16 @@
+{
+  "points": "Twee punten",
+  "dimension": "Dimensies",
+  "hint": "Voer gehele getallen, decimalen of breuken zoals -3/4 in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "invalid": "Voer maximaal 40 tekens per coördinaat in. Gebruik getallen of breuken met een noemer ongelijk aan nul.",
+  "empty": "Vul alle coördinaten in voor de resultaten.",
+  "distance": "Afstand",
+  "midpoint": "Middenpunt",
+  "delta": "Verandering van A naar B",
+  "squared": "Afstand in het kwadraat",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

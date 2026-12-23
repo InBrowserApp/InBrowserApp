@@ -1,0 +1,16 @@
+{
+  "points": "Dua titik",
+  "dimension": "Dimensi",
+  "hint": "Masukkan bilangan bulat, desimal, atau pecahan seperti -3/4.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "invalid": "Masukkan hingga 40 karakter per koordinat. Gunakan angka atau pecahan dengan penyebut bukan nol.",
+  "empty": "Isi semua koordinat untuk melihat hasil.",
+  "distance": "Jarak",
+  "midpoint": "Titik tengah",
+  "delta": "Perubahan dari A ke B",
+  "squared": "Kuadrat jarak",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

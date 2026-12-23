@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "discount-calculator",
   },
   {
+    category: "math",
+    name: "İki Nokta Arası Uzaklık ve Orta Nokta Hesaplama",
+    slug: "distance-and-midpoint-calculator",
+  },
+  {
     category: "ebook",
     name: "DjVu’dan PDF’ye Dönüştürücü",
     slug: "djvu-to-pdf-converter",

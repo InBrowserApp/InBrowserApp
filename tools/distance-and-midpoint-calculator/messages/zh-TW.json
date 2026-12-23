@@ -1,0 +1,16 @@
+{
+  "points": "兩個點",
+  "dimension": "維度",
+  "hint": "輸入整數、小數或 -3/4 等分數。",
+  "clear": "清除",
+  "example": "載入範例",
+  "invalid": "每個座標最多 40 個字元。使用數字或分母不為零的分數。",
+  "empty": "填寫所有座標以查看結果。",
+  "distance": "距離",
+  "midpoint": "中點",
+  "delta": "從 A 到 B 的變化",
+  "squared": "距離平方",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

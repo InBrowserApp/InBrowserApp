@@ -1,0 +1,16 @@
+{
+  "points": "Dwa punkty",
+  "dimension": "Wymiary",
+  "hint": "Wpisz liczby całkowite, dziesiętne lub ułamki, np. -3/4.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "invalid": "Wpisz do 40 znaków na współrzędną. Użyj liczb lub ułamków o mianowniku różnym od zera.",
+  "empty": "Uzupełnij wszystkie współrzędne, aby zobaczyć wyniki.",
+  "distance": "Odległość",
+  "midpoint": "Środek odcinka",
+  "delta": "Zmiana od A do B",
+  "squared": "Kwadrat odległości",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

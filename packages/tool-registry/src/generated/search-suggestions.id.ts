@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "discount-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Jarak dan Titik Tengah",
+    slug: "distance-and-midpoint-calculator",
+  },
+  {
     category: "ebook",
     name: "Konverter DjVu ke PDF",
     slug: "djvu-to-pdf-converter",

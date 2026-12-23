@@ -1,0 +1,16 @@
+{
+  "points": "Dos puntos",
+  "dimension": "Dimensiones",
+  "hint": "Introduce enteros, decimales o fracciones como -3/4.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "invalid": "Introduce hasta 40 caracteres por coordenada. Usa números o fracciones con denominador distinto de cero.",
+  "empty": "Completa todas las coordenadas para ver los resultados.",
+  "distance": "Distancia",
+  "midpoint": "Punto medio",
+  "delta": "Cambio de A a B",
+  "squared": "Distancia al cuadrado",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

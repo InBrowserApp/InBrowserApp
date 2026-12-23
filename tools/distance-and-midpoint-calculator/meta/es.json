@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de distancia y punto medio",
+  "description": "Calcula la distancia y el punto medio entre dos puntos en 2D o 3D. Introduce fracciones o decimales para obtener coordenadas exactas, longitud del segmento y un diagrama 2D."
+}

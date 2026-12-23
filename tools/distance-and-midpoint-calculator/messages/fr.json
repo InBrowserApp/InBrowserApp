@@ -1,0 +1,16 @@
+{
+  "points": "Deux points",
+  "dimension": "Dimensions",
+  "hint": "Saisissez des entiers, décimaux ou fractions comme -3/4.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "invalid": "Saisissez au plus 40 caractères par coordonnée. Utilisez des nombres ou fractions avec un dénominateur non nul.",
+  "empty": "Renseignez toutes les coordonnées pour voir les résultats.",
+  "distance": "Distance",
+  "midpoint": "Milieu",
+  "delta": "Variation de A à B",
+  "squared": "Distance au carré",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

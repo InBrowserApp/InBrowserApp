@@ -1,0 +1,16 @@
+{
+  "points": "Zwei Punkte",
+  "dimension": "Dimensionen",
+  "hint": "Gib ganze Zahlen, Dezimalzahlen oder Brüche wie -3/4 ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "invalid": "Gib pro Koordinate höchstens 40 Zeichen ein. Verwende Zahlen oder Brüche mit einem Nenner ungleich null.",
+  "empty": "Fülle alle Koordinaten aus, um die Ergebnisse zu sehen.",
+  "distance": "Abstand",
+  "midpoint": "Mittelpunkt",
+  "delta": "Änderung von A nach B",
+  "squared": "Abstand zum Quadrat",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
