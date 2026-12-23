@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-sql-insert-converter",
   },
   {
+    category: "text",
+    name: "สร้างข้อความจาก CSV",
+    slug: "csv-to-text-template",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง CSV / TSV เป็น XLSX",
     slug: "csv-to-xlsx-converter",

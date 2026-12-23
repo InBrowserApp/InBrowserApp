@@ -1,0 +1,4 @@
+{
+  "name": "Generowanie tekstu z CSV",
+  "description": "Generuj spersonalizowany tekst z wierszy CSV lub arkusza. Wstaw nazwy kolumn do szablonu, sprawdź wiadomości i skopiuj lub pobierz całość jako TXT."
+}

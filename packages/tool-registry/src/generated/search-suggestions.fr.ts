@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-sql-insert-converter",
   },
   {
+    category: "text",
+    name: "Générer du texte à partir d’un CSV",
+    slug: "csv-to-text-template",
+  },
+  {
     category: "spreadsheet",
     name: "Convertisseur CSV / TSV en XLSX",
     slug: "csv-to-xlsx-converter",

@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-sql-insert-converter",
   },
   {
+    category: "text",
+    name: "Lag tekst fra CSV",
+    slug: "csv-to-text-template",
+  },
+  {
     category: "spreadsheet",
     name: "CSV / TSV til XLSX-konverterer",
     slug: "csv-to-xlsx-converter",

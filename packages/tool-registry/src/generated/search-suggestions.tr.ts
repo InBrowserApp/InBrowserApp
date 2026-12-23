@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-sql-insert-converter",
   },
   {
+    category: "text",
+    name: "CSV’den Metin Oluşturma",
+    slug: "csv-to-text-template",
+  },
+  {
     category: "spreadsheet",
     name: "CSV / TSV’den XLSX’e Dönüştürücü",
     slug: "csv-to-xlsx-converter",

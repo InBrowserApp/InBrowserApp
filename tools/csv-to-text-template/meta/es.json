@@ -1,0 +1,4 @@
+{
+  "name": "Generar textos a partir de CSV",
+  "description": "Genera texto personalizado a partir de filas CSV o de una hoja de cálculo. Inserta nombres de columnas en una plantilla, previsualiza cada mensaje y copia o descarga el lote en TXT."
+}

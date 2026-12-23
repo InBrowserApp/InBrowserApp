@@ -28341,6 +28341,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-text-template",
+    category: "text",
+    secondaryCategories: ["spreadsheet"],
+    icon: "file-pen-line",
+    tags: [
+      "CSV to text",
+      "CSV template",
+      "mail merge",
+      "personalized messages",
+      "bulk text generator",
+      "spreadsheet rows",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء نصوص من CSV",
+        description:
+          "أنشئ نصوصًا مخصصة من صفوف CSV أو جدول بيانات. أدرج أسماء الأعمدة في قالب وعاين كل رسالة ثم انسخ الدفعة أو نزّلها كملف TXT.",
+      },
+      de: {
+        name: "Texte aus CSV erstellen",
+        description:
+          "Erzeuge personalisierten Text aus CSV- oder Tabellenzeilen. Füge Spaltennamen in eine Vorlage ein, prüfe die Vorschau und kopiere oder lade die Sammlung als TXT herunter.",
+      },
+      en: {
+        name: "CSV to Text Generator",
+        description:
+          "Generate personalized text from CSV or spreadsheet rows. Insert column names into a template, preview the result and copy or download the batch as a TXT file.",
+      },
+      es: {
+        name: "Generar textos a partir de CSV",
+        description:
+          "Genera texto personalizado a partir de filas CSV o de una hoja de cálculo. Inserta nombres de columnas en una plantilla, previsualiza cada mensaje y copia o descarga el lote en TXT.",
+      },
+      fr: {
+        name: "Générer du texte à partir d’un CSV",
+        description:
+          "Générez du texte personnalisé à partir de lignes CSV ou de tableur. Insérez les noms de colonnes dans un modèle, prévisualisez chaque message et copiez ou téléchargez le lot en TXT.",
+      },
+      he: {
+        name: "יצירת טקסט מקובץ CSV",
+        description:
+          "צרו טקסט מותאם אישית משורות CSV או גיליון. הוסיפו שמות עמודות לתבנית, צפו בכל הודעה והעתיקו או הורידו את האצווה כקובץ TXT.",
+      },
+      hi: {
+        name: "CSV से टेक्स्ट बनाएँ",
+        description:
+          "CSV या स्प्रेडशीट पंक्तियों से व्यक्तिगत टेक्स्ट बनाएँ। टेम्पलेट में कॉलम नाम डालें, हर संदेश देखें और बैच को TXT में कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Buat Teks dari CSV",
+        description:
+          "Buat teks personal dari baris CSV atau spreadsheet. Sisipkan nama kolom ke templat, pratinjau setiap pesan, lalu salin atau unduh kumpulan sebagai TXT.",
+      },
+      it: {
+        name: "Genera testi da CSV",
+        description:
+          "Genera testo personalizzato da righe CSV o di un foglio di calcolo. Inserisci i nomi delle colonne in un modello, visualizza ogni messaggio e copia o scarica il gruppo come file TXT.",
+      },
+      ja: {
+        name: "CSVからテキストを一括生成",
+        description:
+          "CSVや表計算の行から個別のテキストを生成。列名をテンプレートに挿入し、各メッセージを確認してTXTで保存できます。",
+      },
+      ko: {
+        name: "CSV로 텍스트 일괄 생성",
+        description:
+          "CSV나 스프레드시트 행으로 개인화된 텍스트를 생성하세요. 열 이름을 템플릿에 넣고 각 메시지를 미리 본 뒤 TXT로 다운로드합니다.",
+      },
+      ms: {
+        name: "Jana Teks daripada CSV",
+        description:
+          "Hasilkan teks diperibadikan daripada baris CSV atau hamparan. Sisipkan nama lajur ke dalam templat, pratonton setiap mesej dan salin atau muat turun kelompok sebagai TXT.",
+      },
+      nl: {
+        name: "Tekst genereren uit CSV",
+        description:
+          "Maak gepersonaliseerde tekst uit CSV- of spreadsheetrĳen. Voeg kolomnamen in een sjabloon in, bekijk berichten en kopieer of download de reeks als TXT.",
+      },
+      no: {
+        name: "Lag tekst fra CSV",
+        description:
+          "Lag personlig tekst fra CSV- eller regnearkrader. Sett kolonnenavn inn i en mal, forhåndsvis meldingene og kopier eller last ned samlingen som TXT.",
+      },
+      pl: {
+        name: "Generowanie tekstu z CSV",
+        description:
+          "Generuj spersonalizowany tekst z wierszy CSV lub arkusza. Wstaw nazwy kolumn do szablonu, sprawdź wiadomości i skopiuj lub pobierz całość jako TXT.",
+      },
+      pt: {
+        name: "Gerar textos a partir de CSV",
+        description:
+          "Gere texto personalizado a partir de linhas CSV ou de planilha. Insira nomes de colunas em um modelo, visualize cada mensagem e copie ou baixe o lote em TXT.",
+      },
+      ru: {
+        name: "Генератор текста из CSV",
+        description:
+          "Создавайте персональный текст из строк CSV или электронной таблицы. Вставляйте имена столбцов в шаблон, проверяйте сообщения и копируйте или скачивайте их в TXT.",
+      },
+      sv: {
+        name: "Skapa text från CSV",
+        description:
+          "Skapa personlig text från CSV- eller kalkylbladsrader. Infoga kolumnnamn i en mall, förhandsgranska meddelanden och kopiera eller ladda ner samlingen som TXT.",
+      },
+      th: {
+        name: "สร้างข้อความจาก CSV",
+        description:
+          "สร้างข้อความเฉพาะบุคคลจากแถว CSV หรือสเปรดชีต แทรกชื่อคอลัมน์ในเทมเพลต ดูตัวอย่างแต่ละข้อความและคัดลอกหรือดาวน์โหลดเป็น TXT",
+      },
+      tr: {
+        name: "CSV’den Metin Oluşturma",
+        description:
+          "CSV veya elektronik tablo satırlarından kişiselleştirilmiş metin oluşturun. Sütun adlarını şablona ekleyin, her mesajı önizleyin ve grubu TXT olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Tạo văn bản từ CSV",
+        description:
+          "Tạo văn bản cá nhân hóa từ các hàng CSV hoặc bảng tính. Chèn tên cột vào mẫu, xem trước từng thông điệp và sao chép hoặc tải cả lô thành TXT.",
+      },
+      "zh-CN": {
+        name: "CSV 批量生成文本",
+        description:
+          "粘贴表格或导入 CSV 文件，把姓名、订单号等列插入模板，按行批量生成通知、商品描述等文本。可预览、复制或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 批次產生文字",
+        description:
+          "根據 CSV 或試算表列產生個人化文字。將欄名插入範本，預覽每則訊息，並複製或下載為 TXT 檔案。",
+      },
+    },
+  },
+  {
     slug: "csv-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",

@@ -1,0 +1,4 @@
+{
+  "name": "CSV to Text Generator",
+  "description": "Generate personalized text from CSV or spreadsheet rows. Insert column names into a template, preview the result and copy or download the batch as a TXT file."
+}
