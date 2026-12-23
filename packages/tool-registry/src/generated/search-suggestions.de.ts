@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIF-Geschwindigkeit ändern",
+    slug: "gif-speed-changer",
+  },
+  {
+    category: "image",
     name: "GIF-zu-animiertem-WebP-Konverter",
     slug: "gif-to-animated-webp-converter",
   },

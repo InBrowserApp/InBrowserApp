@@ -32938,6 +32938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gif-speed-changer",
+    language: "ar",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "de",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "en",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "es",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "fr",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "he",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "hi",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "id",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "it",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "ja",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "ko",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "ms",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "nl",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "no",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "pl",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "pt",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "ru",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "sv",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "th",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "tr",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "vi",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gif-speed-changer",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-to-animated-webp-converter",
     language: "ar",
   },

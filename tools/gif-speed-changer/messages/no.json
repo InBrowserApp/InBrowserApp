@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg en animert GIF",
+  "changeFile": "Bytt GIF",
+  "dropHint": "eller slipp en GIF her",
+  "privacy": "GIF-en blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "sample": "Sprettende ball",
+  "reading": "Leser GIF…",
+  "invalid": "Velg en gyldig animert GIF med minst to bilderammer.",
+  "limit": "Bruk en GIF på opptil 25 MB og 500 bilderammer, med maksimalt 4096 piksler per side og 100 megapiksler totalt.",
+  "speed": "Avspillingshastighet",
+  "frames": "Bilderammer",
+  "before": "Opprinnelig varighet",
+  "after": "Ny varighet",
+  "pass": "Tidene gjelder én avspilling av animasjonen.",
+  "short": "Manglende forsinkelser og forsinkelser under 20 ms regnes som 100 ms, slik mange nettlesere gjør.",
+  "clamped": "Noen bilderammer nådde minste eller største forsinkelse. Varigheten gjenspeiler grensen.",
+  "same": "Tidsinnstillingen er uendret. Prøv en annen hastighet.",
+  "preview": "GIF-forhåndsvisning",
+  "play": "Spill av",
+  "stop": "Stopp",
+  "download": "Last ned GIF"
+}

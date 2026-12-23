@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih GIF animasi",
+  "changeFile": "Ganti GIF",
+  "dropHint": "atau letakkan GIF di sini",
+  "privacy": "GIF tetap di browser ini.",
+  "example": "Coba contoh",
+  "sample": "Bola memantul",
+  "reading": "Membaca GIF…",
+  "invalid": "Pilih GIF animasi valid dengan setidaknya dua frame.",
+  "limit": "Gunakan GIF hingga 25 MB dan 500 frame, maksimal 4096 piksel per sisi dan 100 megapiksel di seluruh frame.",
+  "speed": "Kecepatan pemutaran",
+  "frames": "Frame",
+  "before": "Durasi asli",
+  "after": "Durasi baru",
+  "pass": "Waktu berlaku untuk satu putaran animasi.",
+  "short": "Penundaan yang hilang atau kurang dari 20 ms dihitung sebagai 100 ms, seperti pada banyak browser.",
+  "clamped": "Beberapa frame mencapai batas penundaan minimum atau maksimum. Durasi mencerminkan batas ini.",
+  "same": "Waktu tidak berubah. Coba kecepatan lain.",
+  "preview": "Pratinjau GIF",
+  "play": "Putar",
+  "stop": "Berhenti",
+  "download": "Unduh GIF"
+}

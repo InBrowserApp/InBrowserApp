@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Hareketli GIF seç",
+  "changeFile": "GIF değiştir",
+  "dropHint": "veya buraya GIF bırakın",
+  "privacy": "GIF’iniz bu tarayıcıda kalır.",
+  "example": "Bir örnek dene",
+  "sample": "Zıplayan top",
+  "reading": "GIF okunuyor…",
+  "invalid": "En az iki kare içeren geçerli bir hareketli GIF seçin.",
+  "limit": "En fazla 25 MB ve 500 kare; kenar başına en fazla 4096 piksel ve tüm karelerde toplam 100 megapiksel olan bir GIF kullanın.",
+  "speed": "Oynatma hızı",
+  "frames": "Kareler",
+  "before": "Özgün süre",
+  "after": "Yeni süre",
+  "pass": "Süreler animasyonun bir kez oynatılması içindir.",
+  "short": "Eksik ve 20 ms altındaki gecikmeler birçok tarayıcıda olduğu gibi 100 ms sayılır.",
+  "clamped": "Bazı kareler en kısa veya en uzun gecikmeye ulaştı. Süre bu sınırı yansıtır.",
+  "same": "Zamanlama değişmedi. Farklı bir hız deneyin.",
+  "preview": "GIF önizlemesi",
+  "play": "Oynat",
+  "stop": "Durdur",
+  "download": "GIF indir"
+}

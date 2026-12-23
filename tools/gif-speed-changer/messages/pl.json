@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz animowany GIF",
+  "changeFile": "Zmień GIF",
+  "dropHint": "lub upuść tutaj GIF",
+  "privacy": "GIF pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "sample": "Odbijająca się piłka",
+  "reading": "Odczytywanie GIF-a…",
+  "invalid": "Wybierz poprawny animowany GIF z co najmniej dwiema klatkami.",
+  "limit": "Użyj GIF-a do 25 MB i 500 klatek, maksymalnie 4096 pikseli na bok i 100 megapikseli łącznie we wszystkich klatkach.",
+  "speed": "Prędkość odtwarzania",
+  "frames": "Klatki",
+  "before": "Pierwotny czas",
+  "after": "Nowy czas",
+  "pass": "Czasy dotyczą jednego odtworzenia animacji.",
+  "short": "Brakujące opóźnienia i opóźnienia poniżej 20 ms są liczone jako 100 ms, jak w wielu przeglądarkach.",
+  "clamped": "Niektóre klatki osiągnęły minimalne lub maksymalne opóźnienie. Czas uwzględnia to ograniczenie.",
+  "same": "Czas się nie zmienił. Wypróbuj inną prędkość.",
+  "preview": "Podgląd GIF-a",
+  "play": "Odtwórz",
+  "stop": "Zatrzymaj",
+  "download": "Pobierz GIF"
+}

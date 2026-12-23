@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇動態 GIF",
+  "changeFile": "更換 GIF",
+  "dropHint": "或將 GIF 拖放至此",
+  "privacy": "GIF 保留在此瀏覽器中。",
+  "example": "試用範例",
+  "sample": "彈跳球",
+  "reading": "正在讀取 GIF…",
+  "invalid": "請選擇至少有兩個影格的有效動態 GIF。",
+  "limit": "GIF 上限為 25 MB、500 個影格、每邊 4096 像素，所有影格合計不超過 1 億像素。",
+  "speed": "播放速度",
+  "frames": "影格數",
+  "before": "原始時長",
+  "after": "新時長",
+  "pass": "時間為動畫播放一次的長度。",
+  "short": "與許多瀏覽器一樣，缺失或低於 20 ms 的延遲按 100 ms 計算。",
+  "clamped": "部分影格達到最小或最大延遲，時長已反映此限制。",
+  "same": "時間未改變，請嘗試其他速度。",
+  "preview": "GIF 預覽",
+  "play": "播放",
+  "stop": "停止",
+  "download": "下載 GIF"
+}

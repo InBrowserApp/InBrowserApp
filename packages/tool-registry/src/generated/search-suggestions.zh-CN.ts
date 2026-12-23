@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIF 速度调整工具",
+    slug: "gif-speed-changer",
+  },
+  {
+    category: "image",
     name: "GIF 转动态 WebP 转换器",
     slug: "gif-to-animated-webp-converter",
   },

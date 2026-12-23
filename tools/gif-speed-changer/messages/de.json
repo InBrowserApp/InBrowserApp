@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Animiertes GIF auswählen",
+  "changeFile": "GIF wechseln",
+  "dropHint": "oder ein GIF hier ablegen",
+  "privacy": "Dein GIF bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "sample": "Hüpfender Ball",
+  "reading": "GIF wird gelesen…",
+  "invalid": "Wähle ein gültiges animiertes GIF mit mindestens zwei Frames.",
+  "limit": "Verwende ein GIF mit höchstens 25 MB und 500 Frames, 4096 Pixeln pro Seite und insgesamt 100 Megapixeln über alle Frames.",
+  "speed": "Wiedergabegeschwindigkeit",
+  "frames": "Frames",
+  "before": "Ursprüngliche Dauer",
+  "after": "Neue Dauer",
+  "pass": "Die Zeiten gelten für einen Animationsdurchlauf.",
+  "short": "Fehlende Verzögerungen und Verzögerungen unter 20 ms werden wie in vielen Browsern als 100 ms gezählt.",
+  "clamped": "Einige Frames haben die minimale oder maximale Verzögerung erreicht. Die Dauer berücksichtigt diese Grenze.",
+  "same": "Die Zeitsteuerung ist unverändert. Versuche eine andere Geschwindigkeit.",
+  "preview": "GIF-Vorschau",
+  "play": "Abspielen",
+  "stop": "Stopp",
+  "download": "GIF herunterladen"
+}
