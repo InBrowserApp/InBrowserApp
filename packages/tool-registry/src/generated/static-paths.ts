@@ -54650,6 +54650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "metal-weight-calculator",
+    language: "ar",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "de",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "en",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "es",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "fr",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "he",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "hi",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "id",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "it",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "ja",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "ko",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "ms",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "nl",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "no",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "pl",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "pt",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "ru",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "sv",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "th",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "tr",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "vi",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "metal-weight-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "metronome",
     language: "ar",
   },

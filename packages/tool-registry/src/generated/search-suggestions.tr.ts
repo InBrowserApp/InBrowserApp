@@ -2973,6 +2973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meta-tag-generator",
   },
   {
+    category: "math",
+    name: "Metal Ağırlığı Hesaplayıcı",
+    slug: "metal-weight-calculator",
+  },
+  {
     category: "music",
     name: "Çevrimiçi Metronom",
     slug: "metronome",
