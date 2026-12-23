@@ -76188,6 +76188,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "merge-text-files",
+    category: "text",
+    secondaryCategories: ["document"],
+    icon: "merge",
+    tags: [
+      "merge text files",
+      "combine TXT",
+      "join text files",
+      "concatenate",
+      "append logs",
+      "Markdown",
+      "UTF-8",
+    ],
+    locales: {
+      ar: {
+        name: "دمج الملفات النصية",
+        description:
+          "ادمج ملفات TXT والسجلات وMarkdown في ملف نصي واحد بترميز UTF-8. أعد ترتيب الملفات واختر فواصل الأسطر وأضف عناوين بأسماء الملفات وعاين النتيجة في متصفحك.",
+      },
+      de: {
+        name: "Textdateien zusammenführen",
+        description:
+          "Kombiniere TXT-Dateien, Protokolle und Markdown in einer UTF-8-Textdatei. Ordne Dateien, wähle Zeilenumbrüche, füge Dateinamen hinzu und prüfe die Vorschau im Browser.",
+      },
+      en: {
+        name: "Merge Text Files",
+        description:
+          "Combine TXT files, logs and Markdown into one UTF-8 text file. Reorder files, choose line breaks, add filename headings and preview the result in your browser.",
+      },
+      es: {
+        name: "Unir archivos de texto",
+        description:
+          "Combina archivos TXT, registros y Markdown en un archivo de texto UTF-8. Reordena archivos, elige saltos de línea, añade encabezados con nombres de archivo y previsualiza el resultado en el navegador.",
+      },
+      fr: {
+        name: "Fusionner des fichiers texte",
+        description:
+          "Combinez des fichiers TXT, journaux et Markdown en un fichier texte UTF-8. Réordonnez les fichiers, choisissez les sauts de ligne, ajoutez des titres de fichiers et prévisualisez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג קובצי טקסט",
+        description:
+          "שלבו קובצי TXT, יומנים ו־Markdown לקובץ טקסט UTF-8 אחד. סדרו קבצים, בחרו מעברי שורה, הוסיפו כותרות שמות קבצים וצפו בתוצאה בדפדפן.",
+      },
+      hi: {
+        name: "टेक्स्ट फ़ाइलें मर्ज करें",
+        description:
+          "TXT, लॉग और Markdown को एक UTF-8 टेक्स्ट फ़ाइल में जोड़ें। फ़ाइल क्रम बदलें, लाइन ब्रेक चुनें, फ़ाइल नाम शीर्षक जोड़ें और ब्राउज़र में प्रीव्यू देखें।",
+      },
+      id: {
+        name: "Gabungkan File Teks",
+        description:
+          "Gabungkan file TXT, log, dan Markdown menjadi satu file teks UTF-8. Atur urutan file, pilih pergantian baris, tambahkan judul nama file, dan pratinjau hasil di browser.",
+      },
+      it: {
+        name: "Unire file di testo",
+        description:
+          "Combina file TXT, registri e Markdown in un file di testo UTF-8. Riordina i file, scegli le interruzioni di riga, aggiungi intestazioni con i nomi e visualizza il risultato nel browser.",
+      },
+      ja: {
+        name: "テキストファイルを結合",
+        description:
+          "TXT、ログ、Markdownを1つのUTF-8テキストに結合。ファイル順、改行、ファイル名見出しを設定し、ブラウザでプレビューできます。",
+      },
+      ko: {
+        name: "텍스트 파일 병합",
+        description:
+          "TXT, 로그와 Markdown을 하나의 UTF-8 텍스트 파일로 결합합니다. 파일 순서와 줄바꿈, 파일명 제목을 설정하고 브라우저에서 미리 보세요.",
+      },
+      ms: {
+        name: "Gabungkan Fail Teks",
+        description:
+          "Gabungkan fail TXT, log dan Markdown menjadi satu fail teks UTF-8. Susun semula fail, pilih pemisah baris, tambah tajuk nama fail dan pratonton hasil dalam pelayar.",
+      },
+      nl: {
+        name: "Tekstbestanden samenvoegen",
+        description:
+          "Combineer TXT-bestanden, logboeken en Markdown in één UTF-8-tekstbestand. Orden bestanden, kies regeleinden, voeg bestandsnamen toe en bekijk het resultaat in je browser.",
+      },
+      no: {
+        name: "Slå sammen tekstfiler",
+        description:
+          "Kombiner TXT-filer, logger og Markdown i én UTF-8-tekstfil. Endre rekkefølge, velg linjeskift, legg til filnavn og forhåndsvis i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie plików tekstowych",
+        description:
+          "Połącz pliki TXT, dzienniki i Markdown w jeden plik tekstowy UTF-8. Zmień kolejność, wybierz podziały wierszy, dodaj nagłówki z nazwami i sprawdź podgląd w przeglądarce.",
+      },
+      pt: {
+        name: "Unir arquivos de texto",
+        description:
+          "Combine arquivos TXT, logs e Markdown em um arquivo de texto UTF-8. Reordene arquivos, escolha quebras de linha, adicione títulos com nomes de arquivos e visualize o resultado no navegador.",
+      },
+      ru: {
+        name: "Объединение текстовых файлов",
+        description:
+          "Объединяйте TXT-файлы, журналы и Markdown в один текстовый файл UTF-8. Меняйте порядок, выбирайте переносы, добавляйте имена файлов и проверяйте результат в браузере.",
+      },
+      sv: {
+        name: "Sammanfoga textfiler",
+        description:
+          "Kombinera TXT-filer, loggar och Markdown i en UTF-8-textfil. Ändra ordning, välj radbrytningar, lägg till filnamn och förhandsgranska i webbläsaren.",
+      },
+      th: {
+        name: "รวมไฟล์ข้อความ",
+        description:
+          "รวมไฟล์ TXT บันทึกและ Markdown เป็นไฟล์ข้อความ UTF-8 ไฟล์เดียว จัดลำดับ เลือกการขึ้นบรรทัด เพิ่มหัวข้อชื่อไฟล์และดูตัวอย่างในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Metin Dosyalarını Birleştirme",
+        description:
+          "TXT dosyalarını, günlükleri ve Markdown dosyalarını tek bir UTF-8 metin dosyasında birleştirin. Dosyaları sıralayın, satır sonlarını seçin, dosya adı başlıkları ekleyin ve sonucu tarayıcıda önizleyin.",
+      },
+      vi: {
+        name: "Gộp tệp văn bản",
+        description:
+          "Kết hợp TXT, nhật ký và Markdown thành một tệp văn bản UTF-8. Sắp xếp tệp, chọn ngắt dòng, thêm tiêu đề tên tệp và xem trước trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "合并文本文件",
+        description:
+          "将 TXT、日志和 Markdown 合并为一个 UTF-8 文本文件。调整文件顺序、选择换行、添加文件名标题并在浏览器中预览。",
+      },
+      "zh-TW": {
+        name: "合併文字檔案",
+        description:
+          "將 TXT、日誌和 Markdown 合併為一個 UTF-8 文字檔。調整檔案順序、選擇換行、加入檔名標題並在瀏覽器中預覽。",
+      },
+    },
+  },
+  {
     slug: "mermaid-previewer",
     category: "diagram",
     secondaryCategories: ["developer"],

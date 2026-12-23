@@ -2948,6 +2948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-csv-files",
   },
   {
+    category: "text",
+    name: "Gabungkan File Teks",
+    slug: "merge-text-files",
+  },
+  {
     category: "diagram",
     name: "Pratinjau Mermaid",
     slug: "mermaid-previewer",

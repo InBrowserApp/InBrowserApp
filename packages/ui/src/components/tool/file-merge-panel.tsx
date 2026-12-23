@@ -35,6 +35,7 @@ export function FileMergePanel({
   sample,
   children,
   fileActions,
+  pickerRef,
 }: {
   lang: string
   accept: string
@@ -46,10 +47,12 @@ export function FileMergePanel({
   onRemove: (id: number) => void
   sample: () => File[]
   children: ReactNode
+  pickerRef?: React.RefObject<HTMLButtonElement | null>
   fileActions?: (id: number, index: number) => ReactNode
 }) {
   const input = useRef<HTMLInputElement>(null)
-  const picker = useRef<HTMLButtonElement>(null)
+  const localPicker = useRef<HTMLButtonElement>(null)
+  const picker = pickerRef ?? localPicker
   const [dragging, setDragging] = useState(false)
   const format = useMemo(() => new Intl.NumberFormat(lang), [lang])
 

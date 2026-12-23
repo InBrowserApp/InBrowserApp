@@ -54190,6 +54190,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "merge-text-files",
+    language: "ar",
+  },
+  {
+    slug: "merge-text-files",
+    language: "de",
+  },
+  {
+    slug: "merge-text-files",
+    language: "en",
+  },
+  {
+    slug: "merge-text-files",
+    language: "es",
+  },
+  {
+    slug: "merge-text-files",
+    language: "fr",
+  },
+  {
+    slug: "merge-text-files",
+    language: "he",
+  },
+  {
+    slug: "merge-text-files",
+    language: "hi",
+  },
+  {
+    slug: "merge-text-files",
+    language: "id",
+  },
+  {
+    slug: "merge-text-files",
+    language: "it",
+  },
+  {
+    slug: "merge-text-files",
+    language: "ja",
+  },
+  {
+    slug: "merge-text-files",
+    language: "ko",
+  },
+  {
+    slug: "merge-text-files",
+    language: "ms",
+  },
+  {
+    slug: "merge-text-files",
+    language: "nl",
+  },
+  {
+    slug: "merge-text-files",
+    language: "no",
+  },
+  {
+    slug: "merge-text-files",
+    language: "pl",
+  },
+  {
+    slug: "merge-text-files",
+    language: "pt",
+  },
+  {
+    slug: "merge-text-files",
+    language: "ru",
+  },
+  {
+    slug: "merge-text-files",
+    language: "sv",
+  },
+  {
+    slug: "merge-text-files",
+    language: "th",
+  },
+  {
+    slug: "merge-text-files",
+    language: "tr",
+  },
+  {
+    slug: "merge-text-files",
+    language: "vi",
+  },
+  {
+    slug: "merge-text-files",
+    language: "zh-CN",
+  },
+  {
+    slug: "merge-text-files",
+    language: "zh-TW",
+  },
+  {
     slug: "mermaid-previewer",
     language: "ar",
   },

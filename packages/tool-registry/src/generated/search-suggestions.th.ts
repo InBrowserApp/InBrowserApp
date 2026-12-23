@@ -2948,6 +2948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-csv-files",
   },
   {
+    category: "text",
+    name: "รวมไฟล์ข้อความ",
+    slug: "merge-text-files",
+  },
+  {
     category: "diagram",
     name: "โปรแกรมดูตัวอย่าง Mermaid",
     slug: "mermaid-previewer",
