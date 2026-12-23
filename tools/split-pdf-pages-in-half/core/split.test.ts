@@ -1,6 +1,7 @@
 import { degrees, PDFDocument } from "pdf-lib"
 import { expect, test } from "vitest"
-import { split, type Order } from "./split"
+import type { Order } from "./order"
+import { split } from "./split"
 
 async function fixture(rotation = 0, offset = 20) {
   const doc = await PDFDocument.create()

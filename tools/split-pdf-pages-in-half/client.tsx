@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useMemo, useId, useState } from "react"
 import type { PDFDocumentProxy } from "pdfjs-dist"
 import { openEditablePdf } from "@workspace/pdf-reader/editing"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
@@ -11,7 +11,8 @@ import {
 } from "@workspace/ui/icons"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import type { Order, Request } from "./core/split"
+import { direction, orders, type Order } from "./core/order"
+import type { Request } from "./core/split"
 import { Preview } from "./preview"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -106,7 +107,19 @@ function Editor({
   )
   const count = pdf.numPages
   const n = (value: number) => value.toLocaleString(lang)
-  const horizontal = order === "top" || order === "bottom"
+  const { horizontal } = direction(order)
+  const pageOptions = useMemo(() => {
+    const label = m.page.replace("{total}", count.toLocaleString(lang))
+    return Array.from({ length: count }, (_, i) => (
+      <option key={i} value={i}>
+        {label.replace("{current}", (i + 1).toLocaleString(lang))}
+      </option>
+    ))
+  }, [count, lang, m.page])
+  const percentLabel = (percent / 100).toLocaleString(lang, {
+    style: "percent",
+    maximumFractionDigits: 1,
+  })
   const busy = status === "working"
   function download() {
     setStatus("working")
@@ -138,13 +151,7 @@ function Editor({
               value={index}
               onChange={(e) => setIndex(Number(e.target.value))}
             >
-              {Array.from({ length: count }, (_, i) => (
-                <option key={i} value={i}>
-                  {m.page
-                    .replace("{current}", n(i + 1))
-                    .replace("{total}", n(count))}
-                </option>
-              ))}
+              {pageOptions}
             </select>
             <Button
               variant="outline"
@@ -198,7 +205,7 @@ function Editor({
             value={order}
             onChange={(e) => setOrder(e.target.value as Order)}
           >
-            {(["left", "right", "top", "bottom"] as const).map((key) => (
+            {orders.map((key) => (
               <option key={key} value={key}>
                 {m[key]}
               </option>
@@ -210,17 +217,13 @@ function Editor({
             <label className="font-medium" htmlFor={id}>
               {horizontal ? m.fromTop : m.fromLeft}
             </label>
-            <bdi className="tabular-nums">
-              {(percent / 100).toLocaleString(lang, {
-                style: "percent",
-                maximumFractionDigits: 1,
-              })}
-            </bdi>
+            <bdi className="tabular-nums">{percentLabel}</bdi>
           </div>
           <div className="flex min-w-0 items-center gap-3">
             <input
               id={id}
               type="range"
+              aria-valuetext={percentLabel}
               dir="ltr"
               min="10"
               max="90"

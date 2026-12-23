@@ -1,6 +1,6 @@
 import { PDFDocument, PDFName, type PDFPage } from "pdf-lib"
 
-export type Order = "left" | "right" | "top" | "bottom"
+import { direction, type Order } from "./order"
 export type Request = {
   file: File
   count: number
@@ -29,7 +29,7 @@ function divide(page: PDFPage, order: Order, percent: number) {
     top = clipped ? y.b : y.hi
   // Screen right follows +x, +y, -x, -y for successive quarter turns.
   // Screen down follows the same sequence starting at -y.
-  const horizontal = order === "top" || order === "bottom"
+  const { horizontal, reverse } = direction(order)
   const turn =
     (((page.getRotation().angle / 90) % 4) + 4 + (horizontal ? 3 : 0)) % 4
   const fraction = turn >= 2 ? 1 - percent / 100 : percent / 100
@@ -47,7 +47,6 @@ function divide(page: PDFPage, order: Order, percent: number) {
           [left, bottom, width, dy],
           [left, bottom + dy, width, height - dy],
         ] as const)
-  const reverse = order === "right" || order === "bottom"
   const inverted = turn >= 2
   return reverse !== inverted ? ([halves[1], halves[0]] as const) : halves
 }

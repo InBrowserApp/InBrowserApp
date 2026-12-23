@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react"
 import { renderEditablePage } from "@workspace/pdf-reader/editing"
 import type { PDFDocumentProxy } from "pdfjs-dist"
-import type { Order } from "./core/split"
+import { direction, type Order } from "./core/order"
 import type { Messages } from "./client"
 
 export function Preview({
@@ -44,8 +44,7 @@ export function Preview({
   }, [pdf, index])
   const start = index * 2 + 1 - whole.filter((i) => i < index).length
   const single = whole.includes(index)
-  const horizontal = order === "top" || order === "bottom"
-  const reverse = order === "right" || order === "bottom"
+  const { horizontal, reverse } = direction(order)
   const first = reverse && !single ? start + 1 : start
   const second = reverse ? start : start + 1
   const badge =
@@ -54,7 +53,11 @@ export function Preview({
     <div className="grid min-h-48 min-w-0 place-items-center rounded-lg bg-muted p-3">
       {canvas ? (
         <div
-          className="relative w-full overflow-hidden shadow-sm"
+          className={
+            horizontal && !single
+              ? "relative my-9 w-full shadow-sm"
+              : "relative mt-9 w-full shadow-sm"
+          }
           dir="ltr"
           style={{ maxWidth: (480 * canvas.width) / canvas.height }}
         >
@@ -65,33 +68,33 @@ export function Preview({
           {!single && (
             <div
               aria-hidden="true"
-              className="absolute bg-sky-500 ring-1 ring-white/80"
+              className={
+                "absolute bg-sky-500 ring-1 ring-white/80 " +
+                (horizontal
+                  ? "inset-x-0 h-0.5 -translate-y-1/2"
+                  : "inset-y-0 w-0.5 -translate-x-1/2")
+              }
               style={
-                horizontal
-                  ? {
-                      top: percent + "%",
-                      left: 0,
-                      right: 0,
-                      height: 2,
-                      transform: "translateY(-50%)",
-                    }
-                  : {
-                      left: percent + "%",
-                      top: 0,
-                      bottom: 0,
-                      width: 2,
-                      transform: "translateX(-50%)",
-                    }
+                horizontal ? { top: percent + "%" } : { left: percent + "%" }
               }
             />
           )}
-          <span className={badge + " top-1 left-1"}>
+          <span
+            className={
+              badge +
+              " bottom-full mb-2 " +
+              (horizontal || single ? "left-1/2 -translate-x-1/2" : "left-0")
+            }
+          >
             {first.toLocaleString(lang)}
           </span>
           {!single && (
             <span
               className={
-                badge + (horizontal ? " bottom-1 left-1" : " top-1 right-1")
+                badge +
+                (horizontal
+                  ? " top-full left-1/2 mt-2 -translate-x-1/2"
+                  : " right-0 bottom-full mb-2")
               }
             >
               {second.toLocaleString(lang)}
