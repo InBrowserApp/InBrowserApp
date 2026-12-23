@@ -38,5 +38,6 @@
   "coffee": "Koffie",
   "copy": "Kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "ambiguous": "Meerdere scheidingstekens passen bij deze tabel. Kies het scheidingsteken om de kolommen te bevestigen."
 }

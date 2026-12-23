@@ -128,3 +128,28 @@ test("handles a headerless file, empty output, preview limit and failed imports"
     expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   )
 })
+test("distinguishes decimal commas from tabs and asks before grouping ambiguous columns", () => {
+  const tsv = "1,23\t3,44\n1,47\t4,45"
+  expect(read(tsv, "")?.format?.delimiter).toBe("\t")
+  const source = tsv.replaceAll("\t", ";")
+  expect(read(source, "")?.error).toBe("ambiguous")
+  expect(read("sep=;\n" + source, "")?.format?.delimiter).toBe(";")
+  const rows = read(source, ";")!.records!
+  expect(partition(rows, [0], false).kept).toEqual([
+    ["1,23", "3,44"],
+    ["1,47", "4,45"],
+  ])
+})
+test("keeps keys across corrections and a failed file replacement, resets for a changed header", async () => {
+  const upload = setup()
+  paste("ID,value\nx,1\nx,2")
+  click(m.selected)
+  fireEvent.click(screen.getAllByRole("checkbox")[1]!)
+  paste("ID,value\nx,1\nx,3")
+  expect(screen.getAllByRole("row")).toHaveLength(2)
+  upload(new File([new Uint8Array([255])], "bad.csv"))
+  await screen.findByText(m.fileError)
+  expect(screen.getAllByRole("row")).toHaveLength(2)
+  paste("Code,value\nx,1\nx,3")
+  expect(screen.getAllByRole("row")).toHaveLength(3)
+})

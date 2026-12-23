@@ -38,5 +38,6 @@
   "coffee": "Kaffee",
   "copy": "Kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "ambiguous": "Mehr als ein Trennzeichen passt zu dieser Tabelle. Wähle das Trennzeichen, um die Spalten zu bestätigen."
 }

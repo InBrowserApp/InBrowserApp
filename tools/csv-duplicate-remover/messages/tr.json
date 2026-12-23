@@ -38,5 +38,6 @@
   "coffee": "Kahve",
   "copy": "Kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "ambiguous": "Bu tabloya birden fazla ayırıcı uyuyor. Sütunları doğrulamak için ayırıcıyı seçin."
 }

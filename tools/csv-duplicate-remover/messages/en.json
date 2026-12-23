@@ -27,6 +27,7 @@
   "empty": "Add a table to see which rows will be kept and removed.",
   "none": "No rows to show.",
   "onlyHeader": "Add a data row or turn off the header option.",
+  "ambiguous": "More than one separator fits this table. Choose the separator to confirm the columns.",
   "invalid": "Check the quotes and separator.",
   "uneven": "Record {n} has a different number of fields. Check the separator and missing values.",
   "large": "Use up to 256 KiB of UTF-8 text, 100 columns and 50,000 cells.",

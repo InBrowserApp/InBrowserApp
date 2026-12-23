@@ -32,7 +32,10 @@ export default function CsvDuplicateRemover({
   const [source, setSource] = useState("")
   const [delimiter, setDelimiter] = useState("")
   const [header, setHeader] = useState(true)
-  const [columns, setColumns] = useState<number[] | null>(null)
+  const [selection, setSelection] = useState<{
+    schema: string
+    indices: number[]
+  } | null>(null)
   const [last, setLast] = useState(false)
   const [fileError, setFileError] = useState("")
   const [reading, setReading] = useState(false)
@@ -43,7 +46,7 @@ export default function CsvDuplicateRemover({
     setSource(value)
     setReading(false)
     setFileError("")
-    setColumns(null)
+    if (!value || name) setSelection(null)
   }
   function open(file: File) {
     task.cancel()
@@ -69,15 +72,21 @@ export default function CsvDuplicateRemover({
   const parsed = useMemo(() => read(source, delimiter), [source, delimiter])
   const data = parsed?.records
   const names = header ? data?.[0] : undefined
-  const error =
-    fileError ||
-    (parsed?.error
-      ? parsed.error === "uneven"
-        ? m.uneven.replace("{n}", parsed.row.toLocaleString(lang))
-        : m[parsed.error]
-      : header && data?.length === 1
-        ? m.onlyHeader
-        : "")
+  const schema = JSON.stringify([
+    parsed?.format?.delimiter,
+    names ?? data?.[0]?.length,
+  ])
+  const columns = selection?.schema === schema ? selection.indices : null
+  function setColumns(indices: number[] | null) {
+    setSelection(indices ? { schema, indices } : null)
+  }
+  const error = parsed?.error
+    ? parsed.error === "uneven"
+      ? m.uneven.replace("{n}", parsed.row.toLocaleString(lang))
+      : m[parsed.error]
+    : header && data?.length === 1
+      ? m.onlyHeader
+      : ""
   const result = useMemo(
     () =>
       data && !reading && !error && columns?.length !== 0
@@ -138,6 +147,11 @@ export default function CsvDuplicateRemover({
             aria-invalid={!!error}
             aria-describedby={error ? id + "error" : undefined}
           />
+        )}
+        {fileError && (
+          <p role="alert" className="text-sm text-destructive">
+            {fileError}
+          </p>
         )}
         {error && (
           <p

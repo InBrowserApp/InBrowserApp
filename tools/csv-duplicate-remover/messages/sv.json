@@ -38,5 +38,6 @@
   "coffee": "Kaffe",
   "copy": "Kopiera",
   "copied": "Kopierat",
-  "failed": "Kopiering misslyckades"
+  "failed": "Kopiering misslyckades",
+  "ambiguous": "Flera avgränsare passar tabellen. Välj avgränsare för att bekräfta kolumnerna."
 }

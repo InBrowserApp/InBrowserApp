@@ -38,5 +38,6 @@
   "coffee": "Kaffe",
   "copy": "Kopier",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "ambiguous": "Flere skilletegn passer til denne tabellen. Velg skilletegnet for å bekrefte kolonnene."
 }

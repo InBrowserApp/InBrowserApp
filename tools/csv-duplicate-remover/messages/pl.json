@@ -38,5 +38,6 @@
   "coffee": "Kawa",
   "copy": "Kopiuj",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "ambiguous": "Do tej tabeli pasuje więcej niż jeden separator. Wybierz separator, aby potwierdzić kolumny."
 }

@@ -38,5 +38,6 @@
   "coffee": "Cà phê",
   "copy": "Sao chép",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "ambiguous": "Có nhiều dấu phân cách phù hợp với bảng này. Hãy chọn dấu phân cách để xác nhận các cột."
 }

@@ -38,5 +38,6 @@
   "coffee": "Kopi",
   "copy": "Salin",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "ambiguous": "Lebih daripada satu pemisah sesuai untuk jadual ini. Pilih pemisah untuk mengesahkan lajur."
 }

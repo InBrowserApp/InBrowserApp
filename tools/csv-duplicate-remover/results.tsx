@@ -55,6 +55,7 @@ export function Results({
       {rows.length ? (
         <>
           <div
+            dir="ltr"
             role="region"
             aria-label={m[view]}
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Enable keyboard scrolling of wide tables.
