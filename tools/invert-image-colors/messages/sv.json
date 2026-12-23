@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "failed": "Välj en stillbild i PNG, JPEG eller WebP på högst 12 megapixlar och 8192 pixlar per sida. Filer kan vara högst 64 MiB.",
+  "original": "Original",
+  "saveError": "Bilden kunde inte skapas. Prova en mindre fil.",
+  "dropHint": "eller släpp eller klistra in en stillbild här",
+  "sampleName": "Fjällsjö",
+  "processing": "Inverterar färger…",
+  "inverted": "Inverterad",
+  "download": "Ladda ner inverterad PNG",
+  "clear": "Rensa"
+}

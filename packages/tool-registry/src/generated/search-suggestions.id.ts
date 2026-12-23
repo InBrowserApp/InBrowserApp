@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Balikkan Warna Gambar",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Pembuat Invoice dan Kuitansi",
     slug: "invoice-receipt-generator",

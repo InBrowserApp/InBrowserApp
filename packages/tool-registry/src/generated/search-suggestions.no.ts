@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Inverter bildefarger",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Lag faktura og kvittering",
     slug: "invoice-receipt-generator",

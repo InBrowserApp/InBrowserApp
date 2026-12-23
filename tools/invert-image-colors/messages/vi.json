@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "privacy": "Ảnh ở lại trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 64 MiB, 12 megapixel và 8192 pixel mỗi cạnh.",
+  "original": "Ảnh gốc",
+  "saveError": "Không thể tạo ảnh. Hãy thử tệp nhỏ hơn.",
+  "dropHint": "hoặc thả hay dán ảnh tĩnh vào đây",
+  "sampleName": "Hồ trên núi",
+  "processing": "Đang đảo màu…",
+  "inverted": "Đã đảo màu",
+  "download": "Tải PNG đảo màu",
+  "clear": "Xóa"
+}

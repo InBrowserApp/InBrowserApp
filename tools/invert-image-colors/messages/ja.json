@@ -1,0 +1,15 @@
+{
+  "chooseFile": "画像を選択",
+  "changeFile": "画像を変更",
+  "privacy": "画像はこのブラウザ内に留まります。",
+  "example": "サンプルを試す",
+  "failed": "64 MiB、1200万画素、各辺8192ピクセル以下の静止PNG、JPEG、WebPを選んでください。",
+  "original": "元画像",
+  "saveError": "画像を作成できませんでした。小さいファイルをお試しください。",
+  "dropHint": "静止画像をドロップまたは貼り付け",
+  "sampleName": "山の湖",
+  "processing": "色を反転中…",
+  "inverted": "反転後",
+  "download": "反転PNGをダウンロード",
+  "clear": "クリア"
+}

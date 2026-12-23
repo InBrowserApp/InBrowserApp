@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Afbeeldingskleuren omkeren",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Factuur en kwitantie maken",
     slug: "invoice-receipt-generator",

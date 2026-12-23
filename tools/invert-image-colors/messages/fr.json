@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "failed": "Choisissez un PNG, JPEG ou WebP fixe de 12 mégapixels et 8192 pixels par côté maximum. Les fichiers peuvent atteindre 64 Mio.",
+  "original": "Original",
+  "saveError": "Impossible de créer l’image. Essayez un fichier plus petit.",
+  "dropHint": "ou déposez ou collez une image fixe ici",
+  "sampleName": "Lac de montagne",
+  "processing": "Inversion des couleurs…",
+  "inverted": "Inversé",
+  "download": "Télécharger le PNG inversé",
+  "clear": "Effacer"
+}

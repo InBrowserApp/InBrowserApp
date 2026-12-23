@@ -1,0 +1,15 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "privacy": "图片仅在本机处理。",
+  "example": "试用示例",
+  "failed": "请选择不超过 64 MiB、1200 万像素且每边不超过 8192 像素的静态 PNG、JPEG 或 WebP。",
+  "original": "原图",
+  "saveError": "无法生成图片，请尝试较小的文件。",
+  "dropHint": "或在此拖放或粘贴静态图片",
+  "sampleName": "山间湖泊",
+  "processing": "正在反转颜色…",
+  "inverted": "反转后",
+  "download": "下载反转 PNG",
+  "clear": "清除"
+}

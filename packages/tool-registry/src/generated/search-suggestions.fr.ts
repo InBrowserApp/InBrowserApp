@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Inverser les couleurs d’une image",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Générateur de factures et de reçus",
     slug: "invoice-receipt-generator",

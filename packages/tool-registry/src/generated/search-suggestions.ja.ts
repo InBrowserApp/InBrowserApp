@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "画像の色を反転",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "請求書・領収書作成ツール",
     slug: "invoice-receipt-generator",

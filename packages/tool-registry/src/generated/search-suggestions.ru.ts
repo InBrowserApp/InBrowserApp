@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Инверсия цветов изображения",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Генератор счетов и квитанций",
     slug: "invoice-receipt-generator",

@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "Görüntü Renklerini Tersine Çevirme",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "Fatura ve Ödeme Makbuzu Oluşturucu",
     slug: "invoice-receipt-generator",

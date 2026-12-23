@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "privacy": "Obraz pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "failed": "Wybierz nieruchomy PNG, JPEG lub WebP do 12 megapikseli i 8192 pikseli na bok. Plik może mieć do 64 MiB.",
+  "original": "Oryginał",
+  "saveError": "Nie udało się utworzyć obrazu. Spróbuj mniejszego pliku.",
+  "dropHint": "lub upuść albo wklej tutaj nieruchomy obraz",
+  "sampleName": "Górskie jezioro",
+  "processing": "Odwracanie kolorów…",
+  "inverted": "Odwrócony",
+  "download": "Pobierz odwrócony PNG",
+  "clear": "Wyczyść"
+}

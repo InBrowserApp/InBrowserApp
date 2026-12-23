@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Andere afbeelding",
+  "privacy": "Je afbeelding blijft in deze browser.",
+  "example": "Probeer een voorbeeld",
+  "failed": "Kies een stilstaande PNG, JPEG of WebP van maximaal 12 megapixels en 8192 pixels per zijde. Bestanden mogen maximaal 64 MiB zijn.",
+  "original": "Origineel",
+  "saveError": "Afbeelding maken mislukt. Probeer een kleiner bestand.",
+  "dropHint": "of sleep of plak hier een stilstaande afbeelding",
+  "sampleName": "Bergmeer",
+  "processing": "Kleuren omkeren…",
+  "inverted": "Omgekeerd",
+  "download": "Omgekeerde PNG downloaden",
+  "clear": "Wissen"
+}

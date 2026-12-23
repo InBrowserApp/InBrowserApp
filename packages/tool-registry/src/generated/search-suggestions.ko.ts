@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "image",
+    name: "이미지 색상 반전",
+    slug: "invert-image-colors",
+  },
+  {
     category: "finance",
     name: "청구서·영수증 만들기",
     slug: "invoice-receipt-generator",
