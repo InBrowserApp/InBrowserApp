@@ -46644,9 +46644,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Tăng hoặc giảm tốc độ GIF động từ 0,25× đến 4×. Xem trước thời gian và tải GIF giữ nguyên khung hình, màu sắc và thiết lập lặp.",
       },
       "zh-CN": {
-        name: "GIF 速度调整工具",
+        name: "GIF 调速工具",
         description:
-          "将动态 GIF 的播放速度调整为 0.25× 至 4×。预览时间并下载保留原始帧、颜色和循环设置的 GIF。",
+          "在线加快或放慢 GIF 动画，支持 0.25 到 4 倍速。预览播放效果后下载，保留原始画面、颜色和循环次数。",
       },
       "zh-TW": {
         name: "GIF 速度調整工具",

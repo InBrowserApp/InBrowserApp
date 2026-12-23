@@ -6,7 +6,7 @@ Dùng 0,5× để người xem có thêm thời gian đọc bản ghi màn hình
 
 ## Vì sao thời lượng có thể khác mục tiêu?
 
-GIF lưu độ trễ theo phần trăm giây. Công cụ chia độ trễ mỗi khung cho tốc độ rồi làm tròn đến 10 ms gần nhất. Ở 2×, khung 120 ms thành 60 ms và khoảng dừng 250 ms thành 130 ms. Nhờ vậy các khoảng dừng dài được giữ mà không ép mọi khung cùng thời lượng.
+GIF lưu độ trễ theo bước 10 ms. Công cụ chia độ trễ từng khung cho tốc độ, áp dụng giới hạn rồi làm tròn tổng tích lũy đến 10 ms gần nhất. Cách này phân bổ việc làm tròn qua các khung. Ở 2×, hai khung 50 ms liên tiếp ở đầu trở thành 30 ms và 20 ms, giữ tổng thời gian 50 ms.
 
 Nhiều trình duyệt phát khung thiếu độ trễ hoặc dưới 20 ms trong khoảng 100 ms. Công cụ dùng cùng ước lượng đó. Độ trễ sau điều chỉnh nằm từ 20 ms đến 655,35 giây. GIF đã có 20 ms mỗi khung không thể phát nhanh hơn ở đây. Phát thực tế có thể khác tùy trình xem.
 

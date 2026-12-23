@@ -6,7 +6,7 @@ Usa 0,5× per lasciare più tempo a leggere una registrazione dello schermo. Un�
 
 ## Perché la durata può differire da quella prevista?
 
-La GIF memorizza i ritardi in centesimi di secondo. Lo strumento divide il ritardo di ogni fotogramma per la velocità e arrotonda ai 10 ms più vicini. A 2×, un fotogramma di 120 ms diventa 60 ms e una pausa di 250 ms diventa 130 ms. Così le pause più lunghe vengono mantenute senza imporre la stessa durata a tutti i fotogrammi.
+La GIF memorizza i ritardi in intervalli di 10 ms. Lo strumento divide il ritardo di ogni fotogramma per la velocità, applica i limiti e arrotonda il totale progressivo ai 10 ms più vicini. Così distribuisce gli arrotondamenti tra i fotogrammi. A 2×, due fotogrammi consecutivi iniziali di 50 ms diventano 30 ms e 20 ms, mantenendo il totale di 50 ms.
 
 Molti browser riproducono per circa 100 ms i fotogrammi senza ritardo o con ritardo inferiore a 20 ms. Lo strumento usa questa stima per tali fotogrammi. I ritardi regolati restano tra 20 ms e 655,35 secondi. Una GIF già a 20 ms per fotogramma non può essere accelerata qui. La riproduzione effettiva può variare a seconda del visualizzatore.
 

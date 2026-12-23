@@ -6,7 +6,7 @@ Use 0,5× para dar mais tempo de ler uma gravação de tela. Uma animação de t
 
 ## Por que a duração pode diferir da prevista?
 
-O GIF armazena atrasos em centésimos de segundo. A ferramenta divide o atraso de cada quadro pela velocidade e arredonda para os 10 ms mais próximos. Em 2×, um quadro de 120 ms passa a 60 ms e uma pausa de 250 ms passa a 130 ms. Isso mantém pausas mais longas sem forçar a mesma duração em todos os quadros.
+O GIF armazena atrasos em intervalos de 10 ms. A ferramenta divide o atraso de cada quadro pela velocidade, aplica os limites e arredonda o total acumulado para os 10 ms mais próximos. Isso distribui o arredondamento entre os quadros. Em 2×, dois quadros consecutivos de 50 ms no início passam a 30 ms e 20 ms, preservando o total de 50 ms.
 
 Muitos navegadores exibem por cerca de 100 ms quadros com atraso ausente ou inferior a 20 ms. Esta ferramenta usa essa estimativa nesses quadros. Os atrasos ajustados ficam entre 20 ms e 655,35 segundos. Um GIF que já esteja em 20 ms por quadro não pode ser acelerado aqui. A reprodução real pode variar conforme o visualizador.
 

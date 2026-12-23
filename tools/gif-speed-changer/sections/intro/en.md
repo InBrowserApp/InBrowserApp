@@ -6,7 +6,7 @@ Use 0.5× to give viewers more time to read a screen recording. A three-second a
 
 ## Why can the duration differ from the target?
 
-GIF stores delays in hundredths of a second. The tool divides each frame delay by the speed, then rounds to the nearest 10 ms. At 2×, a 120 ms frame becomes 60 ms and a 250 ms pause becomes 130 ms. This keeps longer pauses without forcing every frame to the same duration.
+GIF stores delays in 10 ms steps. The tool divides each frame delay by the speed, applies the limits and rounds the running total to the nearest 10 ms. This spreads rounding across frames. At 2×, two consecutive 50 ms frames at the start become 30 ms and 20 ms, preserving the 50 ms total.
 
 Many browsers play frames with missing delays or delays below 20 ms for about 100 ms. This tool uses that estimate for those frames. Adjusted delays stay between 20 ms and 655.35 seconds. A GIF already at 20 ms per frame cannot play faster here. Actual playback can vary by viewer.
 

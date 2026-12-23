@@ -115,6 +115,7 @@ function Editor({ source, messages: m, lang }: Props & { source: Source }) {
   })
   const rate = (n: number) => (n / 100).toLocaleString(lang) + "×"
   function change(n: number) {
+    if (n === percent) return
     setPlaying(null)
     setPercent(n)
   }
@@ -203,7 +204,7 @@ function Editor({ source, messages: m, lang }: Props & { source: Source }) {
           disabled={!result.changed}
           onClick={() =>
             downloadBlob(
-              animation(),
+              playing ?? animation(),
               file.name.replace(/\.gif$/i, "") + "-" + percent + "pct.gif"
             )
           }

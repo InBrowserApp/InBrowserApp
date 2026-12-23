@@ -6,7 +6,7 @@ Bruk 0,5× for å gi seerne mer tid til å lese et skjermopptak. En animasjon p�
 
 ## Hvorfor kan varigheten avvike?
 
-GIF lagrer forsinkelser i hundredels sekunder. Verktøyet deler hver bilderammes forsinkelse på hastigheten og avrunder til nærmeste 10 ms. Ved 2× blir en ramme på 120 ms til 60 ms og en pause på 250 ms til 130 ms. Slik beholdes lengre pauser uten at alle rammer får samme varighet.
+GIF lagrer forsinkelser i trinn på 10 ms. Verktøyet deler hver bilderammes forsinkelse på hastigheten, bruker grensene og avrunder den løpende summen til nærmeste 10 ms. Dermed fordeles avrundingen mellom rammene. Ved 2× blir to påfølgende rammer på 50 ms i starten til 30 ms og 20 ms, slik at summen på 50 ms bevares.
 
 Mange nettlesere viser rammer med manglende forsinkelse eller under 20 ms i omtrent 100 ms. Verktøyet bruker dette anslaget. Justerte forsinkelser ligger mellom 20 ms og 655,35 sekunder. En GIF som allerede har 20 ms per ramme kan ikke spilles raskere her. Faktisk avspilling kan variere mellom visningsprogrammer.
 

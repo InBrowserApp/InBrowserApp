@@ -6,7 +6,7 @@ Mit 0,5× haben Betrachtende mehr Zeit, eine Bildschirmaufnahme zu lesen. Eine A
 
 ## Warum kann die Dauer vom Ziel abweichen?
 
-GIF speichert Verzögerungen in Hundertstelsekunden. Das Tool teilt jede Frame-Verzögerung durch die Geschwindigkeit und rundet auf 10 ms. Bei 2× werden aus 120 ms 60 ms und aus einer Pause von 250 ms 130 ms. Längere Pausen bleiben erhalten, ohne alle Frames gleich lang zu machen.
+GIF speichert Verzögerungen in Schritten von 10 ms. Das Tool teilt jede Frame-Verzögerung durch die Geschwindigkeit, wendet die Grenzen an und rundet die laufende Summe auf die nächsten 10 ms. Dadurch verteilt sich die Rundung auf die Frames. Bei 2× werden zwei aufeinanderfolgende Frames von je 50 ms am Anfang zu 30 ms und 20 ms; die Gesamtdauer von 50 ms bleibt erhalten.
 
 Viele Browser spielen Frames mit fehlender Verzögerung oder weniger als 20 ms etwa 100 ms lang ab. Das Tool verwendet dafür diese Schätzung. Angepasste Verzögerungen liegen zwischen 20 ms und 655,35 Sekunden. Ein GIF mit bereits 20 ms pro Frame kann hier nicht schneller laufen. Die tatsächliche Wiedergabe kann je nach Programm abweichen.
 

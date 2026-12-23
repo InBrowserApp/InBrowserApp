@@ -6,7 +6,7 @@ Gunakan 0,5× agar penonton punya lebih banyak waktu membaca rekaman layar. Anim
 
 ## Mengapa durasi bisa berbeda dari target?
 
-GIF menyimpan penundaan dalam seperseratus detik. Alat membagi penundaan setiap frame dengan kecepatan, lalu membulatkan ke 10 ms terdekat. Pada 2×, frame 120 ms menjadi 60 ms dan jeda 250 ms menjadi 130 ms. Jeda lebih panjang dipertahankan tanpa memaksa semua frame berdurasi sama.
+GIF menyimpan penundaan dalam langkah 10 ms. Alat membagi penundaan setiap frame dengan kecepatan, menerapkan batas, lalu membulatkan total kumulatif ke 10 ms terdekat. Ini menyebarkan pembulatan antarframe. Pada 2×, dua frame berurutan di awal yang masing-masing 50 ms menjadi 30 ms dan 20 ms, sehingga total 50 ms tetap terjaga.
 
 Banyak browser memutar frame dengan penundaan hilang atau di bawah 20 ms selama sekitar 100 ms. Alat memakai perkiraan itu untuk frame tersebut. Penundaan yang disesuaikan tetap antara 20 ms dan 655,35 detik. GIF yang sudah 20 ms per frame tidak dapat dipercepat di sini. Pemutaran sebenarnya dapat berbeda menurut penampil.
 

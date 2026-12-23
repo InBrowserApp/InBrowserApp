@@ -1794,7 +1794,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "GIF 速度调整工具",
+    name: "GIF 调速工具",
     slug: "gif-speed-changer",
   },
   {

@@ -6,7 +6,7 @@ Använd 0,5× för att ge tittare mer tid att läsa en skärminspelning. En anim
 
 ## Varför kan längden avvika?
 
-GIF lagrar fördröjningar i hundradels sekunder. Verktyget delar varje bildrutas fördröjning med hastigheten och avrundar till närmaste 10 ms. Vid 2× blir en ruta på 120 ms till 60 ms och en paus på 250 ms till 130 ms. Längre pauser bevaras utan att alla rutor får samma längd.
+GIF lagrar fördröjningar i steg om 10 ms. Verktyget delar varje bildrutas fördröjning med hastigheten, tillämpar gränserna och avrundar den löpande summan till närmaste 10 ms. Därmed fördelas avrundningen över bildrutorna. Vid 2× blir två på varandra följande rutor på 50 ms i början 30 ms och 20 ms, så att summan 50 ms bevaras.
 
 Många webbläsare visar rutor med saknad fördröjning eller under 20 ms i cirka 100 ms. Verktyget använder den uppskattningen. Justerade fördröjningar ligger mellan 20 ms och 655,35 sekunder. En GIF som redan har 20 ms per ruta kan inte spelas snabbare här. Faktisk uppspelning kan variera mellan visare.
 

@@ -6,7 +6,7 @@ Usa 0,5× para dar más tiempo a leer una grabación de pantalla. Una animación
 
 ## ¿Por qué puede diferir la duración del valor previsto?
 
-GIF almacena los retardos en centésimas de segundo. La herramienta divide el retardo de cada fotograma por la velocidad y redondea a los 10 ms más cercanos. A 2×, un fotograma de 120 ms pasa a 60 ms y una pausa de 250 ms a 130 ms. Así se mantienen las pausas más largas sin forzar la misma duración para todos los fotogramas.
+GIF almacena los retardos en pasos de 10 ms. La herramienta divide el retardo de cada fotograma por la velocidad, aplica los límites y redondea el total acumulado a los 10 ms más cercanos. Así distribuye el redondeo entre los fotogramas. A 2×, dos fotogramas consecutivos de 50 ms al principio pasan a 30 ms y 20 ms, conservando el total de 50 ms.
 
 Muchos navegadores reproducen durante unos 100 ms los fotogramas sin retardo o con uno inferior a 20 ms. Esta herramienta usa esa estimación para dichos fotogramas. Los retardos ajustados permanecen entre 20 ms y 655,35 segundos. Un GIF que ya esté a 20 ms por fotograma no puede reproducirse más rápido aquí. La reproducción real puede variar según el visor.
 

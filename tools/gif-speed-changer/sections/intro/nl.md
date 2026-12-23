@@ -6,7 +6,7 @@ Met 0,5× krijgen kijkers meer tijd om een schermopname te lezen. Een animatie v
 
 ## Waarom kan de duur afwijken?
 
-GIF bewaart vertragingen in honderdsten van een seconde. De tool deelt elke framevertraging door de snelheid en rondt af op 10 ms. Bij 2× wordt een frame van 120 ms 60 ms en een pauze van 250 ms 130 ms. Zo blijven langere pauzes behouden zonder alle frames even lang te maken.
+GIF bewaart vertragingen in stappen van 10 ms. De tool deelt elke framevertraging door de snelheid, past de grenzen toe en rondt het lopende totaal af op de dichtstbijzijnde 10 ms. Zo wordt de afronding over de frames verdeeld. Bij 2× worden twee opeenvolgende frames van 50 ms aan het begin 30 ms en 20 ms, met behoud van het totaal van 50 ms.
 
 Veel browsers tonen frames met ontbrekende vertraging of minder dan 20 ms ongeveer 100 ms. De tool gebruikt die schatting. Aangepaste vertragingen liggen tussen 20 ms en 655,35 seconden. Een GIF die al 20 ms per frame gebruikt kan hier niet sneller. De werkelijke weergave kan per viewer verschillen.
 

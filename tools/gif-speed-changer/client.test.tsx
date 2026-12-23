@@ -138,8 +138,12 @@ test("plays only on request, stops on change and saves the adjusted file", async
   await screen.findByRole("slider")
   click(m.play)
   await screen.findByText(m.stop)
-  click(m.stop)
+  click("2×")
+  expect(screen.getByText(m.stop)).toBeTruthy()
   click("1×")
+  expect(screen.getByText(m.play)).toBeTruthy()
+  click(m.play)
+  click(m.stop)
   expect(screen.getByText(m.download).closest("button")!.disabled).toBe(true)
   fireEvent.change(screen.getByRole("slider"), { target: { value: "50" } })
   click(m.download)
@@ -176,4 +180,23 @@ test("limits before reading and ignores a late load after replacement", async ()
   )
   click(m.example)
   await screen.findByText(m.sample)
+})
+test("distributes rounding without accumulating drift or compensating beyond limits", () => {
+  for (const [delay, percent] of [
+    [5, 200],
+    [3, 120],
+  ] as const) {
+    const result = timing(
+      Array.from({ length: 100 }, () => ({ delay, offset: 0, insert: false })),
+      percent
+    )
+    expect(result.changed).toBe(true)
+    expect(result.after).toBe(250)
+    expect(result.delays).toEqual(Array(50).fill([3, 2]).flat())
+  }
+  const bounded = timing(
+    [2, 5, 2, 5].map((delay) => ({ delay, offset: 0, insert: false })),
+    200
+  )
+  expect(bounded.delays).toEqual([2, 3, 2, 2])
 })

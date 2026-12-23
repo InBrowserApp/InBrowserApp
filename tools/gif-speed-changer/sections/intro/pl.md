@@ -6,7 +6,7 @@ Użyj 0,5×, aby dać widzom więcej czasu na przeczytanie nagrania ekranu. Trzy
 
 ## Dlaczego czas może różnić się od docelowego?
 
-GIF zapisuje opóźnienia w setnych częściach sekundy. Narzędzie dzieli opóźnienie każdej klatki przez prędkość i zaokrągla do 10 ms. Przy 2× klatka 120 ms trwa 60 ms, a pauza 250 ms — 130 ms. Dłuższe pauzy zostają zachowane bez nadawania wszystkim klatkom tego samego czasu.
+GIF zapisuje opóźnienia w krokach co 10 ms. Narzędzie dzieli opóźnienie każdej klatki przez prędkość, stosuje ograniczenia i zaokrągla sumę bieżącą do najbliższych 10 ms. Dzięki temu zaokrąglenie rozkłada się między klatki. Przy 2× dwie kolejne klatki po 50 ms na początku stają się klatkami 30 ms i 20 ms, zachowując łączny czas 50 ms.
 
 Wiele przeglądarek wyświetla klatki z brakującym opóźnieniem lub opóźnieniem poniżej 20 ms przez około 100 ms. Narzędzie używa tego przybliżenia. Zmienione opóźnienia mieszczą się między 20 ms a 655,35 sekundy. GIF mający już 20 ms na klatkę nie może tu odtwarzać się szybciej. Rzeczywiste odtwarzanie może zależeć od programu.
 

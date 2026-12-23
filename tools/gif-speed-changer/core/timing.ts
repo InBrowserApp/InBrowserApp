@@ -57,19 +57,24 @@ export function inspect(bytes: Uint8Array): Animation | "limit" | "invalid" {
 
 const effective = (delay: number) => (delay < 2 ? 10 : delay)
 export function timing(frames: Frame[], percent: number) {
-  let before = 0,
+  let target = 0,
+    before = 0,
     after = 0,
     short = false,
     clamped = false,
     changed = false
   const delays = frames.map(({ delay }) => {
     const original = effective(delay)
-    const rounded = Math.round((original * 100) / percent)
-    const next = Math.max(2, Math.min(65535, rounded))
+    // Keep the cumulative target in integer units until rounding the frame
+    // boundary. Independent rounding would turn every 25 ms delay into 30 ms.
+    const scaled = original * 100
+    const bounded = Math.max(2 * percent, Math.min(65535 * percent, scaled))
+    target += bounded
+    const next = Math.round(target / percent) - after
     before += original
     after += next
     if (original !== delay) short = true
-    if (rounded !== next) clamped = true
+    if (bounded !== scaled) clamped = true
     if (original !== next) changed = true
     return next
   })

@@ -6,7 +6,7 @@ Gunakan 0.5× untuk memberi penonton lebih masa membaca rakaman skrin. Animasi t
 
 ## Mengapa tempoh mungkin berbeza daripada sasaran?
 
-GIF menyimpan kelewatan dalam perseratus saat. Alat membahagikan kelewatan setiap bingkai dengan kelajuan, kemudian membundarkannya kepada 10 ms terdekat. Pada 2×, bingkai 120 ms menjadi 60 ms dan jeda 250 ms menjadi 130 ms. Ini mengekalkan jeda lebih panjang tanpa memaksa semua bingkai mempunyai tempoh sama.
+GIF menyimpan kelewatan dalam langkah 10 ms. Alat membahagikan kelewatan setiap bingkai dengan kelajuan, menggunakan had dan membundarkan jumlah terkumpul kepada 10 ms terdekat. Ini mengagihkan pembundaran antara bingkai. Pada 2×, dua bingkai berturutan pada permulaan yang masing-masing 50 ms menjadi 30 ms dan 20 ms, mengekalkan jumlah 50 ms.
 
 Banyak pelayar memainkan bingkai dengan kelewatan tiada atau kurang daripada 20 ms selama kira-kira 100 ms. Alat menggunakan anggaran itu untuk bingkai tersebut. Kelewatan yang dilaraskan kekal antara 20 ms dan 655.35 saat. GIF yang sudah pada 20 ms setiap bingkai tidak dapat dimainkan lebih pantas di sini. Main balik sebenar mungkin berbeza mengikut pemapar.
 

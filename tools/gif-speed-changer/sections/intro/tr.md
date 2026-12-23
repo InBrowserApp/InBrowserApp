@@ -6,7 +6,7 @@ Ekran kaydını okumak için daha fazla zaman vermek üzere 0,5× kullanın. Ü�
 
 ## Süre neden hedeften farklı olabilir?
 
-GIF gecikmeleri saniyenin yüzde biri cinsinden saklar. Araç her kare gecikmesini hıza böler, ardından en yakın 10 ms’ye yuvarlar. 2× hızda 120 ms’lik kare 60 ms, 250 ms’lik duraklama 130 ms olur. Böylece her kare aynı süreye zorlanmadan uzun duraklamalar korunur.
+GIF gecikmeleri 10 ms aralıklarla saklar. Araç her kare gecikmesini hıza böler, sınırları uygular ve birikimli toplamı en yakın 10 ms’ye yuvarlar. Böylece yuvarlama karelere dağıtılır. 2× hızda başlangıçtaki art arda iki 50 ms’lik kare 30 ms ve 20 ms olur; toplam 50 ms korunur.
 
 Birçok tarayıcı, gecikmesi eksik veya 20 ms’den az olan kareleri yaklaşık 100 ms oynatır. Bu araç söz konusu kareler için bu tahmini kullanır. Ayarlanan gecikmeler 20 ms ile 655,35 saniye arasında kalır. Kare başına zaten 20 ms olan bir GIF burada daha hızlı oynatılamaz. Gerçek oynatma görüntüleyiciye göre değişebilir.
 
