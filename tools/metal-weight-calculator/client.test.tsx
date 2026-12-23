@@ -103,3 +103,20 @@ test("switches profile, units and density and clears stale estimates", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("188.4 kg")).toBeTruthy()
 })
+test("keeps Clear available for invalid quantity or custom density alone", () => {
+  render(<Calculator lang="he" messages={m} />)
+  const clear = () => fireEvent.click(screen.getByText(m.clear))
+  clear()
+  fireEvent.change(screen.getByLabelText(m.count), { target: { value: "0" } })
+  expect(screen.getByRole("alert").textContent).toBe(m.integer)
+  clear()
+  fireEvent.change(screen.getByLabelText(m.material), {
+    target: { value: "custom" },
+  })
+  fireEvent.change(screen.getByLabelText(m.density), {
+    target: { value: "-9" },
+  })
+  expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+  clear()
+  expect(screen.getByText(m.example)).toBeTruthy()
+})

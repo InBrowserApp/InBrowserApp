@@ -9,7 +9,6 @@ import {
   profiles,
   units,
   type Shape,
-  type Dimension,
   type Units,
   type Values,
   type Field,
@@ -72,8 +71,11 @@ export default function MetalWeightCalculator({
   const [material, setMaterial] = useState<Material>("steel")
   const [input, setInput] = useState(example)
   const [selected, setSelected] = useState(defaults)
-  const dimensions: Dimension[] = [...profiles[shape], "length"]
-  const blank = dimensions.every((k) => !input[k].trim())
+  const dimensions = profiles[shape]
+  const blank =
+    dimensions.every((k) => !input[k].trim()) &&
+    input.count.trim() === empty.count &&
+    (material !== "custom" || !input.density.trim())
   const values = {
     ...input,
     density:
@@ -97,13 +99,19 @@ export default function MetalWeightCalculator({
         }),
       }))
     : []
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = result
     ? [
         m[shape],
-        m[material] + " — " + values.density + " kg/m³",
-        ...dimensions.map((k) => m[k] + " — " + input[k] + " " + selected[k]),
+        m[material] + " — " + isolate(values.density + " kg/m³"),
+        ...dimensions.map(
+          (k) => m[k] + " — " + isolate(input[k] + " " + selected[k])
+        ),
         m.count + " — " + input.count,
-        ...output.map((row) => row.label + " — " + row.values.join(" / ")),
+        ...output.map(
+          (row) => row.label + " — " + isolate(row.values.join(" / "))
+        ),
       ].join("\n")
     : ""
   function field(k: Field) {
@@ -145,7 +153,9 @@ export default function MetalWeightCalculator({
               }
             >
               {Object.keys(units).map((u) => (
-                <option key={u}>{u}</option>
+                <option key={u} value={u}>
+                  {u}
+                </option>
               ))}
             </select>
           )}
@@ -212,7 +222,7 @@ export default function MetalWeightCalculator({
         >
           {(Object.keys(materials) as (keyof typeof materials)[]).map((k) => (
             <option key={k} value={k}>
-              {m[k]} · {"\u2066" + materials[k] + " kg/m³\u2069"}
+              {m[k]} · {isolate(materials[k] + " kg/m³")}
             </option>
           ))}
           <option value="custom">{m.custom}</option>
