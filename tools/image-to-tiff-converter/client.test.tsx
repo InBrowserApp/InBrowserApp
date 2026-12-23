@@ -87,3 +87,17 @@ test("rejects oversized batches, cancels safely and handles worker errors", () =
   act(() => current().onerror?.())
   expect(screen.getByRole("alert").textContent).toBe(m.failed)
 })
+
+test("a second drop cannot cancel pages in progress", () => {
+  pick(new File([], "first.jpg"))
+  const worker = current()
+  const zone = document.querySelector("input")!.parentElement!
+  fireEvent.drop(zone, {
+    dataTransfer: { files: [new File([], "second.jpg")] },
+  })
+  expect(current()).toBe(worker)
+  expect(worker.terminate).not.toHaveBeenCalled()
+  worker.reply([{ ...page, name: "first.jpg" }])
+  fireEvent.click(button("Remove first.jpg"))
+  expect(screen.queryByRole("list")).toBeNull()
+})

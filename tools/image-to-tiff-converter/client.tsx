@@ -34,6 +34,7 @@ export default function Client({
   messages: Messages
   lang: string
 }) {
+  const picker = useRef<HTMLFieldSetElement>(null)
   const next = useRef(0)
   const [pages, setPages] = useState<Entry[]>([])
   const [dpi, setDpi] = useState(300)
@@ -43,12 +44,18 @@ export default function Client({
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
+  function focusPicker() {
+    requestAnimationFrame(() =>
+      picker.current?.querySelector("button")?.focus()
+    )
+  }
   function stop() {
     cancel()
+    focusPicker()
     setBusy(false)
   }
   function add(files: File[]) {
-    stop()
+    if (busy) return
     const bytes =
       pages.reduce((sum, p) => sum + p.bytes, 0) +
       files.reduce((sum, file) => sum + file.size, 0)
@@ -80,6 +87,7 @@ export default function Client({
   }
   function clear() {
     setPages([])
+    focusPicker()
     setError("")
   }
   function move(index: number, delta: number) {
@@ -93,18 +101,24 @@ export default function Client({
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
       data-suppress-language-suggestion={pages.length > 0 || busy || undefined}
     >
-      <FileDropPicker
-        name={
-          pages.length
-            ? m.pages + " · " + pages.length.toLocaleString(lang)
-            : ""
-        }
-        labels={m}
-        accept="image/jpeg,image/png,image/webp"
-        formats="JPG · PNG · WebP"
-        example={{ label: m.example, onClick: () => add([]) }}
-        onFiles={add}
-      />
+      <fieldset
+        ref={picker}
+        disabled={busy}
+        className="min-w-0 disabled:opacity-60"
+      >
+        <FileDropPicker
+          name={
+            pages.length
+              ? m.pages + " · " + pages.length.toLocaleString(lang)
+              : ""
+          }
+          labels={m}
+          accept="image/jpeg,image/png,image/webp"
+          formats="JPG · PNG · WebP"
+          example={{ label: m.example, onClick: () => add([]) }}
+          onFiles={add}
+        />
+      </fieldset>
       <p className="text-center text-sm text-muted-foreground">{m.limits}</p>
       {busy && (
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -136,8 +150,12 @@ export default function Client({
                 >
                   <Thumbnail blob={page.preview} />
                   <div className="min-w-0 flex-1 text-sm">
-                    <bdi className="font-medium">{i + 1}. </bdi>
-                    <bdi>{page.name}</bdi>
+                    <div className="flex gap-1">
+                      <bdi dir="ltr" className="shrink-0 font-medium">
+                        {(i + 1).toLocaleString(lang)}.
+                      </bdi>
+                      <bdi className="min-w-0">{page.name}</bdi>
+                    </div>
                     <p dir="ltr" className="mt-1 text-xs text-muted-foreground">
                       {page.width} × {page.height} px
                     </p>
@@ -180,7 +198,15 @@ export default function Client({
                     className="size-10 shrink-0"
                     aria-label={m.remove.replace("{name}", () => page.name)}
                     disabled={busy}
-                    onClick={() => {
+                    data-remove
+                    onClick={(event) => {
+                      if (pages.length === 1) return clear()
+                      const row = event.currentTarget.closest("li")!
+                      const neighbor =
+                        row.nextElementSibling ?? row.previousElementSibling
+                      neighbor
+                        ?.querySelector<HTMLButtonElement>("[data-remove]")
+                        ?.focus()
                       setPages(pages.filter((p) => p !== page))
                       setError("")
                     }}
