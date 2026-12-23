@@ -1,0 +1,20 @@
+{
+  "pairs": "Valores X e Y",
+  "hint": "Um par por linha. Separe X e Y com tabulação, espaço ou ponto e vírgula.",
+  "target": "X desejado",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "invalidRow": "Digite dois números na linha {line}.",
+  "duplicate": "O X da linha {line} já aparece na tabela. Use cada X apenas uma vez.",
+  "needPairs": "Digite pelo menos dois pares de valores.",
+  "invalidX": "Digite um número para X.",
+  "estimate": "Y interpolado",
+  "exact": "Y da tabela",
+  "outside": "Y extrapolado",
+  "warning": "X está fora do intervalo da tabela. Prolongar o segmento mais próximo pode gerar uma estimativa pouco confiável.",
+  "segment": "Pontos usados",
+  "copy": "Copiar Y",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "limit": "Use até 5.000 linhas, 128 caracteres por número e 1.000.000 de caracteres no total."
+}

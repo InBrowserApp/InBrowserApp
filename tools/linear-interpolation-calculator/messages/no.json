@@ -1,0 +1,20 @@
+{
+  "pairs": "X- og Y-verdier",
+  "hint": "Ett par per linje. Skill X og Y med tabulator, mellomrom eller semikolon.",
+  "target": "Målverdi X",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "invalidRow": "Skriv inn to tall på linje {line}.",
+  "duplicate": "X på linje {line} finnes allerede i tabellen. Bruk hver X bare én gang.",
+  "needPairs": "Skriv inn minst to verdipar.",
+  "invalidX": "Skriv inn et tall for X.",
+  "estimate": "Interpolert Y",
+  "exact": "Y fra tabellen",
+  "outside": "Ekstrapolert Y",
+  "warning": "X er utenfor tabellområdet. Forlengelse av nærmeste segment kan gi et upålitelig anslag.",
+  "segment": "Punkter som brukes",
+  "copy": "Kopier Y",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "limit": "Bruk opptil 5 000 rader, 128 tegn per tall og 1 000 000 tegn totalt."
+}

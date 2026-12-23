@@ -1,0 +1,20 @@
+{
+  "pairs": "X ve Y değerleri",
+  "hint": "Her satıra bir çift. X ve Y’yi sekme, boşluk veya noktalı virgülle ayırın.",
+  "target": "Hedef X",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "invalidRow": "{line}. satıra iki sayı girin.",
+  "duplicate": "{line}. satırdaki X tabloda zaten var. Her X’i yalnızca bir kez kullanın.",
+  "needPairs": "En az iki değer çifti girin.",
+  "invalidX": "X için bir sayı girin.",
+  "estimate": "İnterpolasyonla bulunan Y",
+  "exact": "Tablodaki Y",
+  "outside": "Ekstrapolasyonla bulunan Y",
+  "warning": "X tablo aralığının dışında. En yakın doğru parçasını uzatmak güvenilir olmayan bir tahmin verebilir.",
+  "segment": "Kullanılan noktalar",
+  "copy": "Y’yi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "limit": "En fazla 5.000 satır, sayı başına 128 karakter ve toplam 1.000.000 karakter kullanın."
+}

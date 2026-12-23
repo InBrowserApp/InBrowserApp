@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "線形補間計算機",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "線形回帰計算機",
     slug: "linear-regression-calculator",
   },

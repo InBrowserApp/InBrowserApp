@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore interpolazione lineare",
+  "description": "Trova Y tra due punti o incolla una tabella di valori X e Y. Visualizza i due punti usati, la formula e un grafico, con un avviso per l’estrapolazione."
+}

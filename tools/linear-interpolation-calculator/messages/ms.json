@@ -1,0 +1,20 @@
+{
+  "pairs": "Nilai X dan Y",
+  "hint": "Satu pasangan setiap baris. Pisahkan X dan Y dengan tab, ruang atau titik koma.",
+  "target": "X sasaran",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "invalidRow": "Masukkan dua nombor pada baris {line}.",
+  "duplicate": "X pada baris {line} sudah ada dalam jadual. Gunakan setiap X sekali sahaja.",
+  "needPairs": "Masukkan sekurang-kurangnya dua pasangan nilai.",
+  "invalidX": "Masukkan nombor untuk X.",
+  "estimate": "Y hasil interpolasi",
+  "exact": "Y daripada jadual",
+  "outside": "Y hasil ekstrapolasi",
+  "warning": "X di luar julat jadual. Melanjutkan segmen terdekat mungkin menghasilkan anggaran tidak boleh dipercayai.",
+  "segment": "Titik yang digunakan",
+  "copy": "Salin Y",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "limit": "Gunakan sehingga 5,000 baris, 128 aksara setiap nombor dan 1,000,000 aksara keseluruhan."
+}

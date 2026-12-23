@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator interpolacji liniowej",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator regresji liniowej",
     slug: "linear-regression-calculator",
   },

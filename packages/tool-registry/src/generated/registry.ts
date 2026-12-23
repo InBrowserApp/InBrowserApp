@@ -71934,6 +71934,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "linear-interpolation-calculator",
+    category: "math",
+    icon: "chart-line",
+    tags: [
+      "linear interpolation",
+      "interpolate between two points",
+      "linear extrapolation",
+      "lookup table",
+      "piecewise linear",
+      "estimate y",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الاستيفاء الخطي",
+        description:
+          "أوجد Y بين نقطتين أو الصق جدول قيم X وY. شاهد النقطتين المستخدمتين والصيغة والرسم مع تنبيه عند الاستقراء خارج النطاق.",
+      },
+      de: {
+        name: "Rechner für lineare Interpolation",
+        description:
+          "Berechne Y zwischen zwei Punkten oder füge eine Tabelle mit X- und Y-Werten ein. Sieh verwendete Punkte, Formel und Diagramm mit Warnung bei Extrapolation.",
+      },
+      en: {
+        name: "Linear Interpolation Calculator",
+        description:
+          "Find Y between two points or paste a table of X and Y values. See the two points used, the formula and a graph, with a warning for extrapolation.",
+      },
+      es: {
+        name: "Calculadora de interpolación lineal",
+        description:
+          "Calcula Y entre dos puntos o pega una tabla de valores X e Y. Consulta los dos puntos usados, la fórmula y una gráfica, con aviso de extrapolación.",
+      },
+      fr: {
+        name: "Calculateur d’interpolation linéaire",
+        description:
+          "Trouvez Y entre deux points ou collez un tableau de valeurs X et Y. Consultez les deux points utilisés, la formule et un graphique, avec un avertissement en cas d’extrapolation.",
+      },
+      he: {
+        name: "מחשבון אינטרפולציה ליניארית",
+        description:
+          "מצאו Y בין שתי נקודות או הדביקו טבלת ערכי X ו־Y. הציגו את הנקודות, הנוסחה והגרף, עם אזהרה לאקסטרפולציה.",
+      },
+      hi: {
+        name: "रैखिक अंतर्वेशन कैलकुलेटर",
+        description:
+          "दो बिंदुओं के बीच Y खोजें या X और Y की तालिका पेस्ट करें। उपयोग किए बिंदु, सूत्र और ग्राफ़ देखें तथा बहिर्वेशन की चेतावनी पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Interpolasi Linear",
+        description:
+          "Cari Y di antara dua titik atau tempel tabel nilai X dan Y. Lihat titik yang digunakan, rumus, dan grafik, dengan peringatan untuk ekstrapolasi.",
+      },
+      it: {
+        name: "Calcolatore interpolazione lineare",
+        description:
+          "Trova Y tra due punti o incolla una tabella di valori X e Y. Visualizza i due punti usati, la formula e un grafico, con un avviso per l’estrapolazione.",
+      },
+      ja: {
+        name: "線形補間計算機",
+        description:
+          "2点の間のYを求めるか、XとYの表を貼り付けます。使用した2点、式、グラフを表示し、外挿には警告します。",
+      },
+      ko: {
+        name: "선형 보간 계산기",
+        description:
+          "두 점 사이의 Y를 구하거나 X와 Y 표를 붙여 넣으세요. 사용된 두 점, 공식과 그래프를 보여 주고 외삽을 경고합니다.",
+      },
+      ms: {
+        name: "Kalkulator Interpolasi Linear",
+        description:
+          "Cari Y antara dua titik atau tampal jadual nilai X dan Y. Lihat titik yang digunakan, formula dan graf, dengan amaran untuk ekstrapolasi.",
+      },
+      nl: {
+        name: "Lineaire interpolatiecalculator",
+        description:
+          "Bepaal Y tussen twee punten of plak een tabel met X- en Y-waarden. Bekijk gebruikte punten, formule en grafiek met een waarschuwing bij extrapolatie.",
+      },
+      no: {
+        name: "Kalkulator for lineær interpolasjon",
+        description:
+          "Finn Y mellom to punkter eller lim inn en tabell med X- og Y-verdier. Se punktene som brukes, formelen og en graf med varsel ved ekstrapolasjon.",
+      },
+      pl: {
+        name: "Kalkulator interpolacji liniowej",
+        description:
+          "Wyznacz Y między dwoma punktami lub wklej tabelę wartości X i Y. Zobacz użyte punkty, wzór i wykres oraz ostrzeżenie przy ekstrapolacji.",
+      },
+      pt: {
+        name: "Calculadora de interpolação linear",
+        description:
+          "Encontre Y entre dois pontos ou cole uma tabela de valores X e Y. Veja os dois pontos usados, a fórmula e um gráfico, com aviso para extrapolação.",
+      },
+      ru: {
+        name: "Калькулятор линейной интерполяции",
+        description:
+          "Найдите Y между двумя точками или вставьте таблицу значений X и Y. Просмотрите использованные точки, формулу и график с предупреждением об экстраполяции.",
+      },
+      sv: {
+        name: "Kalkylator för linjär interpolation",
+        description:
+          "Hitta Y mellan två punkter eller klistra in en tabell med X- och Y-värden. Se punkterna som används, formeln och en graf med varning vid extrapolation.",
+      },
+      th: {
+        name: "เครื่องคำนวณการประมาณค่าในช่วงเชิงเส้น",
+        description:
+          "หาค่า Y ระหว่างสองจุดหรือวางตารางค่า X และ Y ดูจุดสองจุดที่ใช้ สูตรและกราฟ พร้อมคำเตือนเมื่อประมาณค่านอกช่วง",
+      },
+      tr: {
+        name: "Doğrusal İnterpolasyon Hesaplayıcı",
+        description:
+          "İki nokta arasında Y değerini bulun veya X ve Y değerleri tablosu yapıştırın. Kullanılan iki noktayı, formülü ve grafiği görün; ekstrapolasyon için uyarı alın.",
+      },
+      vi: {
+        name: "Máy tính nội suy tuyến tính",
+        description:
+          "Tìm Y giữa hai điểm hoặc dán bảng giá trị X và Y. Xem hai điểm được dùng, công thức, đồ thị và cảnh báo khi ngoại suy.",
+      },
+      "zh-CN": {
+        name: "线性插值计算器",
+        description:
+          "求两点之间的 Y，或粘贴 X、Y 数值表。查看使用的两点、公式和图表，并在外推时收到警告。",
+      },
+      "zh-TW": {
+        name: "線性插值計算機",
+        description:
+          "求兩點之間的 Y，或貼上 X、Y 數值表。查看使用的兩點、公式和圖表，並在外推時收到警告。",
+      },
+    },
+    relatedGroups: ["numeric-calculations", "data-statistics"],
+    relatedTools: [
+      "slope-calculator",
+      "linear-regression-calculator",
+      "line-graph-maker",
+    ],
+  },
+  {
     slug: "linear-regression-calculator",
     category: "math",
     icon: "activity",
@@ -213055,6 +213191,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pie-chart-maker",
       "error-bar-graph-maker",
       "csv-editor",
+    ],
+  },
+  "linear-interpolation-calculator": {
+    slug: "linear-interpolation-calculator",
+    category: "math",
+    icon: "chart-line",
+    tags: [
+      "linear interpolation",
+      "interpolate between two points",
+      "linear extrapolation",
+      "lookup table",
+      "piecewise linear",
+      "estimate y",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الاستيفاء الخطي",
+        description:
+          "أوجد Y بين نقطتين أو الصق جدول قيم X وY. شاهد النقطتين المستخدمتين والصيغة والرسم مع تنبيه عند الاستقراء خارج النطاق.",
+      },
+      de: {
+        name: "Rechner für lineare Interpolation",
+        description:
+          "Berechne Y zwischen zwei Punkten oder füge eine Tabelle mit X- und Y-Werten ein. Sieh verwendete Punkte, Formel und Diagramm mit Warnung bei Extrapolation.",
+      },
+      en: {
+        name: "Linear Interpolation Calculator",
+        description:
+          "Find Y between two points or paste a table of X and Y values. See the two points used, the formula and a graph, with a warning for extrapolation.",
+      },
+      es: {
+        name: "Calculadora de interpolación lineal",
+        description:
+          "Calcula Y entre dos puntos o pega una tabla de valores X e Y. Consulta los dos puntos usados, la fórmula y una gráfica, con aviso de extrapolación.",
+      },
+      fr: {
+        name: "Calculateur d’interpolation linéaire",
+        description:
+          "Trouvez Y entre deux points ou collez un tableau de valeurs X et Y. Consultez les deux points utilisés, la formule et un graphique, avec un avertissement en cas d’extrapolation.",
+      },
+      he: {
+        name: "מחשבון אינטרפולציה ליניארית",
+        description:
+          "מצאו Y בין שתי נקודות או הדביקו טבלת ערכי X ו־Y. הציגו את הנקודות, הנוסחה והגרף, עם אזהרה לאקסטרפולציה.",
+      },
+      hi: {
+        name: "रैखिक अंतर्वेशन कैलकुलेटर",
+        description:
+          "दो बिंदुओं के बीच Y खोजें या X और Y की तालिका पेस्ट करें। उपयोग किए बिंदु, सूत्र और ग्राफ़ देखें तथा बहिर्वेशन की चेतावनी पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Interpolasi Linear",
+        description:
+          "Cari Y di antara dua titik atau tempel tabel nilai X dan Y. Lihat titik yang digunakan, rumus, dan grafik, dengan peringatan untuk ekstrapolasi.",
+      },
+      it: {
+        name: "Calcolatore interpolazione lineare",
+        description:
+          "Trova Y tra due punti o incolla una tabella di valori X e Y. Visualizza i due punti usati, la formula e un grafico, con un avviso per l’estrapolazione.",
+      },
+      ja: {
+        name: "線形補間計算機",
+        description:
+          "2点の間のYを求めるか、XとYの表を貼り付けます。使用した2点、式、グラフを表示し、外挿には警告します。",
+      },
+      ko: {
+        name: "선형 보간 계산기",
+        description:
+          "두 점 사이의 Y를 구하거나 X와 Y 표를 붙여 넣으세요. 사용된 두 점, 공식과 그래프를 보여 주고 외삽을 경고합니다.",
+      },
+      ms: {
+        name: "Kalkulator Interpolasi Linear",
+        description:
+          "Cari Y antara dua titik atau tampal jadual nilai X dan Y. Lihat titik yang digunakan, formula dan graf, dengan amaran untuk ekstrapolasi.",
+      },
+      nl: {
+        name: "Lineaire interpolatiecalculator",
+        description:
+          "Bepaal Y tussen twee punten of plak een tabel met X- en Y-waarden. Bekijk gebruikte punten, formule en grafiek met een waarschuwing bij extrapolatie.",
+      },
+      no: {
+        name: "Kalkulator for lineær interpolasjon",
+        description:
+          "Finn Y mellom to punkter eller lim inn en tabell med X- og Y-verdier. Se punktene som brukes, formelen og en graf med varsel ved ekstrapolasjon.",
+      },
+      pl: {
+        name: "Kalkulator interpolacji liniowej",
+        description:
+          "Wyznacz Y między dwoma punktami lub wklej tabelę wartości X i Y. Zobacz użyte punkty, wzór i wykres oraz ostrzeżenie przy ekstrapolacji.",
+      },
+      pt: {
+        name: "Calculadora de interpolação linear",
+        description:
+          "Encontre Y entre dois pontos ou cole uma tabela de valores X e Y. Veja os dois pontos usados, a fórmula e um gráfico, com aviso para extrapolação.",
+      },
+      ru: {
+        name: "Калькулятор линейной интерполяции",
+        description:
+          "Найдите Y между двумя точками или вставьте таблицу значений X и Y. Просмотрите использованные точки, формулу и график с предупреждением об экстраполяции.",
+      },
+      sv: {
+        name: "Kalkylator för linjär interpolation",
+        description:
+          "Hitta Y mellan två punkter eller klistra in en tabell med X- och Y-värden. Se punkterna som används, formeln och en graf med varning vid extrapolation.",
+      },
+      th: {
+        name: "เครื่องคำนวณการประมาณค่าในช่วงเชิงเส้น",
+        description:
+          "หาค่า Y ระหว่างสองจุดหรือวางตารางค่า X และ Y ดูจุดสองจุดที่ใช้ สูตรและกราฟ พร้อมคำเตือนเมื่อประมาณค่านอกช่วง",
+      },
+      tr: {
+        name: "Doğrusal İnterpolasyon Hesaplayıcı",
+        description:
+          "İki nokta arasında Y değerini bulun veya X ve Y değerleri tablosu yapıştırın. Kullanılan iki noktayı, formülü ve grafiği görün; ekstrapolasyon için uyarı alın.",
+      },
+      vi: {
+        name: "Máy tính nội suy tuyến tính",
+        description:
+          "Tìm Y giữa hai điểm hoặc dán bảng giá trị X và Y. Xem hai điểm được dùng, công thức, đồ thị và cảnh báo khi ngoại suy.",
+      },
+      "zh-CN": {
+        name: "线性插值计算器",
+        description:
+          "求两点之间的 Y，或粘贴 X、Y 数值表。查看使用的两点、公式和图表，并在外推时收到警告。",
+      },
+      "zh-TW": {
+        name: "線性插值計算機",
+        description:
+          "求兩點之間的 Y，或貼上 X、Y 數值表。查看使用的兩點、公式和圖表，並在外推時收到警告。",
+      },
+    },
+    relatedGroups: ["numeric-calculations", "data-statistics"],
+    relatedTools: [
+      "slope-calculator",
+      "linear-regression-calculator",
+      "line-graph-maker",
     ],
   },
   "linear-regression-calculator": {

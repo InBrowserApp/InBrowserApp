@@ -1,0 +1,20 @@
+{
+  "pairs": "Giá trị X và Y",
+  "hint": "Mỗi dòng một cặp. Phân cách X và Y bằng tab, khoảng trắng hoặc dấu chấm phẩy.",
+  "target": "X mục tiêu",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "invalidRow": "Nhập hai số ở dòng {line}.",
+  "duplicate": "X ở dòng {line} đã có trong bảng. Mỗi X chỉ dùng một lần.",
+  "needPairs": "Nhập ít nhất hai cặp giá trị.",
+  "invalidX": "Nhập một số cho X.",
+  "estimate": "Y nội suy",
+  "exact": "Y từ bảng",
+  "outside": "Y ngoại suy",
+  "warning": "X nằm ngoài phạm vi bảng. Kéo dài đoạn gần nhất có thể cho ước tính không đáng tin cậy.",
+  "segment": "Các điểm được dùng",
+  "copy": "Sao chép Y",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "limit": "Tối đa 5.000 hàng, 128 ký tự mỗi số và tổng cộng 1.000.000 ký tự."
+}

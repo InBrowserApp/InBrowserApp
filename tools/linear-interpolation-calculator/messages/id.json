@@ -1,0 +1,20 @@
+{
+  "pairs": "Nilai X dan Y",
+  "hint": "Satu pasangan per baris. Pisahkan X dan Y dengan tab, spasi, atau titik koma.",
+  "target": "X target",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "invalidRow": "Masukkan dua angka pada baris {line}.",
+  "duplicate": "X pada baris {line} sudah ada di tabel. Gunakan setiap X hanya sekali.",
+  "needPairs": "Masukkan setidaknya dua pasangan nilai.",
+  "invalidX": "Masukkan angka untuk X.",
+  "estimate": "Y hasil interpolasi",
+  "exact": "Y dari tabel",
+  "outside": "Y hasil ekstrapolasi",
+  "warning": "X di luar rentang tabel. Memperpanjang segmen terdekat dapat menghasilkan perkiraan yang tidak andal.",
+  "segment": "Titik yang digunakan",
+  "copy": "Salin Y",
+  "copied": "Tersalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "limit": "Gunakan hingga 5.000 baris, 128 karakter per angka, dan total 1.000.000 karakter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’interpolation linéaire",
+  "description": "Trouvez Y entre deux points ou collez un tableau de valeurs X et Y. Consultez les deux points utilisés, la formule et un graphique, avec un avertissement en cas d’extrapolation."
+}

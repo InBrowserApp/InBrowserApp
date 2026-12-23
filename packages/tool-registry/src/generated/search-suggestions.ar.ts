@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة الاستيفاء الخطي",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة الانحدار الخطي",
     slug: "linear-regression-calculator",
   },

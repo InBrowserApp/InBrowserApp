@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính nội suy tuyến tính",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính hồi quy tuyến tính",
     slug: "linear-regression-calculator",
   },

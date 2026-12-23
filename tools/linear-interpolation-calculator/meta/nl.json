@@ -1,0 +1,4 @@
+{
+  "name": "Lineaire interpolatiecalculator",
+  "description": "Bepaal Y tussen twee punten of plak een tabel met X- en Y-waarden. Bekijk gebruikte punten, formule en grafiek met een waarschuwing bij extrapolatie."
+}

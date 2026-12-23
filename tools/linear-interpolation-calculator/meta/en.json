@@ -1,0 +1,4 @@
+{
+  "name": "Linear Interpolation Calculator",
+  "description": "Find Y between two points or paste a table of X and Y values. See the two points used, the formula and a graph, with a warning for extrapolation."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de interpolación lineal",
+  "description": "Calcula Y entre dos puntos o pega una tabla de valores X e Y. Consulta los dos puntos usados, la fórmula y una gráfica, con aviso de extrapolación."
+}

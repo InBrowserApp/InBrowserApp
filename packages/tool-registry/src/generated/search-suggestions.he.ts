@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון אינטרפולציה ליניארית",
+    slug: "linear-interpolation-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון רגרסיה ליניארית",
     slug: "linear-regression-calculator",
   },

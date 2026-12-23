@@ -1,0 +1,20 @@
+{
+  "pairs": "Valori X e Y",
+  "hint": "Una coppia per riga. Separa X e Y con tabulazione, spazio o punto e virgola.",
+  "target": "X obiettivo",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "invalidRow": "Inserisci due numeri nella riga {line}.",
+  "duplicate": "La X alla riga {line} è già presente nella tabella. Usa ogni X una sola volta.",
+  "needPairs": "Inserisci almeno due coppie di valori.",
+  "invalidX": "Inserisci un numero per X.",
+  "estimate": "Y interpolata",
+  "exact": "Y dalla tabella",
+  "outside": "Y estrapolata",
+  "warning": "X è fuori dall’intervallo della tabella. Prolungare il segmento più vicino può dare una stima poco affidabile.",
+  "segment": "Punti utilizzati",
+  "copy": "Copia Y",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "limit": "Usa al massimo 5.000 righe, 128 caratteri per numero e 1.000.000 di caratteri totali."
+}
