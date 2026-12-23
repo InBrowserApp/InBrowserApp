@@ -67,18 +67,21 @@ export function merge(table: Table, template: string, separator: string) {
   const tail = template.slice(offset)
   if (!parts.length || /[{}]/.test(tail)) return { error: "syntax" } as const
   if (tail) parts.push(tail)
-  // Check size incrementally. A large cell may appear many times in one template.
-  let remaining = 2 * 1024 * 1024 - separator.length * (table.rows.length - 1)
-  const blocks: string[] = []
-  for (const row of table.rows) {
-    let block = ""
-    for (const part of parts) {
-      const value = typeof part === "string" ? part : row[part]!
-      remaining -= value.length
-      if (remaining < 0) return { error: "big" } as const
-      block += value
-    }
-    blocks.push(block)
+  // Count a repeated column once, before allocating any output strings.
+  const totals = table.names.map((_, i) =>
+    table.rows.reduce((sum, row) => sum + row[i]!.length, 0)
+  )
+  let size = separator.length * (table.rows.length - 1)
+  for (const part of parts) {
+    size +=
+      typeof part === "string" ? part.length * table.rows.length : totals[part]!
   }
+  if (size > 2 * 1024 * 1024) return { error: "big" } as const
+  const blocks = table.rows.map((row) => {
+    let block = ""
+    for (const part of parts)
+      block += typeof part === "string" ? part : row[part]!
+    return block
+  })
   return { text: blocks.join(separator) }
 }

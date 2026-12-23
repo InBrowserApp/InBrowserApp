@@ -100,3 +100,24 @@ test("reads tabular files, bounds preview and recovers from failed imports", asy
   pick(new File(["A\n001"], "test.csv"))
   await screen.findByDisplayValue("001")
 })
+test("keeps emoji intact across the preview cutoff and full export", async () => {
+  render(<Tool lang="en" messages={m} />)
+  const prefix = "x".repeat(16383)
+  edit(m.input, "a\n" + prefix + "😀")
+  edit(m.template, "{{a}}")
+  expect((screen.getByLabelText(m.output) as HTMLTextAreaElement).value).toBe(
+    prefix
+  )
+  click(m.download)
+  const [blob] = vi.mocked(downloadBlob).mock.calls.at(-1)!
+  expect(await blob.text()).toBe(prefix + "😀")
+})
+test("budgets repeated columns, literals and separators before expansion", () => {
+  const table = {
+    names: ["a"],
+    rows: Array.from({ length: 49999 }, () => ["x"]),
+    delimiter: ",",
+  }
+  expect(merge(table, "{{a}}".repeat(800), "")?.error).toBe("big")
+  expect(merge(table, "{{a}}" + "!".repeat(40), "\n\n")?.error).toBe("big")
+})

@@ -167,23 +167,21 @@ export default function CsvToTextTemplate({
             {error}
           </p>
         )}
-        <div className="grid gap-3">
-          <label className="grid min-w-0 gap-1 text-sm font-medium">
-            {m.separator}
-            <select
-              className={select}
-              value={delimiter}
-              onChange={(e) => setDelimiter(e.target.value)}
-            >
-              {Object.entries(separators).map(([key, value]) => (
-                <option key={key} value={value}>
-                  {m[key as keyof typeof separators]}
-                  {!value && detected ? " · " + m[detected] : ""}
-                </option>
-              ))}
-            </select>
-          </label>
-        </div>
+        <label className="grid min-w-0 gap-1 text-sm font-medium">
+          {m.separator}
+          <select
+            className={select}
+            value={delimiter}
+            onChange={(e) => setDelimiter(e.target.value)}
+          >
+            {Object.entries(separators).map(([key, value]) => (
+              <option key={key} value={value}>
+                {m[key as keyof typeof separators]}
+                {!value && detected ? " · " + m[detected] : ""}
+              </option>
+            ))}
+          </select>
+        </label>
       </section>
       <section className={panel}>
         <label
@@ -278,7 +276,7 @@ export default function CsvToTextTemplate({
           id={id + "output"}
           className="field-sizing-fixed h-44"
           readOnly
-          value={output.slice(0, previewLimit)}
+          value={output.slice(0, previewLimit).replace(/[\ud800-\udbff]$/, "")}
           placeholder={result?.text === undefined ? m.empty : undefined}
           spellCheck={false}
         />
