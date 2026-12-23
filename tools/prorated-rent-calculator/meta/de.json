@@ -1,0 +1,4 @@
+{
+  "name": "Anteilige Miete berechnen",
+  "description": "Berechne die Miete für einen Teilmonat bei Ein- oder Auszug. Vergleiche Tagessätze und Summen nach tatsächlichen Tagen, 30-Tage-Monat oder 365-Tage-Jahr."
+}

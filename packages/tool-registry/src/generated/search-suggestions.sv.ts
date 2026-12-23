@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna hyra för del av månad",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "Lösenordsskydda PDF",
     slug: "protect-pdf",

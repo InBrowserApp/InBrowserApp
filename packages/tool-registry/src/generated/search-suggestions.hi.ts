@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "आनुपातिक किराया कैलकुलेटर",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF में पासवर्ड लगाएँ",
     slug: "protect-pdf",

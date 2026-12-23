@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna hyra för del av månad",
+  "description": "Beräkna hyra för en del av månaden vid in- eller utflyttning. Jämför dagshyra och belopp med faktiska dagar, 30-dagarsmånad eller 365-dagarsår."
+}

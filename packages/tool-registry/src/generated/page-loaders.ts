@@ -938,6 +938,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printer-test-page-generator/page"),
   "probability-distribution-calculator": () =>
     import("@tool/probability-distribution-calculator/page"),
+  "prorated-rent-calculator": () =>
+    import("@tool/prorated-rent-calculator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),
   "psd-viewer": () => import("@tool/psd-viewer/page"),
   "pst-to-mbox-converter": () => import("@tool/pst-to-mbox-converter/page"),

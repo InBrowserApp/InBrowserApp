@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de loyer au prorata",
+  "description": "Calculez le loyer d’une partie de mois lors d’une entrée ou d’une sortie. Vérifiez les dates facturées et comparez les tarifs journaliers et montants selon les jours réels, un mois de 30 jours ou une année de 365 jours."
+}

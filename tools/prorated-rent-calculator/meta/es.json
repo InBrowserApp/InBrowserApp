@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de alquiler proporcional",
+  "description": "Calcula el alquiler de una parte del mes al entrar o salir de una vivienda. Comprueba las fechas facturables y compara tarifas diarias y totales según los días reales, un mes de 30 días o un año de 365 días."
+}

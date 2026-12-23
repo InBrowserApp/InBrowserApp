@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore affitto proporzionale",
+  "description": "Calcola l’affitto per parte di un mese all’ingresso o all’uscita. Controlla le date addebitabili e confronta tariffe giornaliere e importi usando i giorni effettivi, un mese di 30 giorni o un anno di 365 giorni."
+}
