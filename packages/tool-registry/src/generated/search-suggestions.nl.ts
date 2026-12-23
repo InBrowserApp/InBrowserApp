@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "Huur naar rato berekenen",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF beveiligen met een wachtwoord",
     slug: "protect-pdf",

@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة الإيجار النسبي",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "حماية ملف PDF بكلمة مرور",
     slug: "protect-pdf",

@@ -100848,6 +100848,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "prorated-rent-calculator",
+    category: "finance",
+    icon: "calendar-days",
+    tags: [
+      "prorated rent",
+      "pro rata rent",
+      "partial month",
+      "daily rent",
+      "move in",
+      "move out",
+      "rent calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الإيجار النسبي",
+        description:
+          "احسب إيجار جزء من شهر عند الانتقال إلى المسكن أو مغادرته. تحقق من الأيام المستحقة وقارن المعدلات اليومية والمبالغ حسب أيام الشهر الفعلية أو شهر من 30 يومًا أو سنة من 365 يومًا.",
+      },
+      de: {
+        name: "Anteilige Miete berechnen",
+        description:
+          "Berechne die Miete für einen Teilmonat bei Ein- oder Auszug. Vergleiche Tagessätze und Summen nach tatsächlichen Tagen, 30-Tage-Monat oder 365-Tage-Jahr.",
+      },
+      en: {
+        name: "Prorated Rent Calculator",
+        description:
+          "Calculate rent for part of a month when moving in or out. Check billable dates and compare daily rates and totals using actual days, a 30-day month or a 365-day year.",
+      },
+      es: {
+        name: "Calculadora de alquiler proporcional",
+        description:
+          "Calcula el alquiler de una parte del mes al entrar o salir de una vivienda. Comprueba las fechas facturables y compara tarifas diarias y totales según los días reales, un mes de 30 días o un año de 365 días.",
+      },
+      fr: {
+        name: "Calculateur de loyer au prorata",
+        description:
+          "Calculez le loyer d’une partie de mois lors d’une entrée ou d’une sortie. Vérifiez les dates facturées et comparez les tarifs journaliers et montants selon les jours réels, un mois de 30 jours ou une année de 365 jours.",
+      },
+      he: {
+        name: "מחשבון שכר דירה יחסי",
+        description:
+          "חשבו שכר דירה לחלק מחודש בעת כניסה או יציאה. בדקו ימים לחיוב והשוו תעריפים יומיים וסכומים לפי ימי החודש בפועל, חודש בן 30 יום או שנה בת 365 יום.",
+      },
+      hi: {
+        name: "आनुपातिक किराया कैलकुलेटर",
+        description:
+          "घर में आने या छोड़ने पर महीने के हिस्से का किराया निकालें। देय तारीखें जाँचें और वास्तविक दिनों, 30 दिन के महीने या 365 दिन के साल से दैनिक दर व कुल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Sewa Prorata",
+        description:
+          "Hitung sewa sebagian bulan saat masuk atau keluar. Periksa tanggal yang ditagih dan bandingkan tarif harian serta total berdasarkan hari aktual, bulan 30 hari, atau tahun 365 hari.",
+      },
+      it: {
+        name: "Calcolatore affitto proporzionale",
+        description:
+          "Calcola l’affitto per parte di un mese all’ingresso o all’uscita. Controlla le date addebitabili e confronta tariffe giornaliere e importi usando i giorni effettivi, un mese di 30 giorni o un anno di 365 giorni.",
+      },
+      ja: {
+        name: "家賃日割り計算機",
+        description:
+          "入居・退去時の月の途中の家賃を計算。請求日を確認し、実日数、30日、365日方式の日額と合計を比較できます。",
+      },
+      ko: {
+        name: "일할 임대료 계산기",
+        description:
+          "입주 또는 퇴거하는 달의 일부 임대료를 계산하세요. 청구 날짜를 확인하고 실제 일수, 30일 또는 365일 방식의 일액과 합계를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Sewa Prorata",
+        description:
+          "Kira sewa untuk sebahagian bulan ketika masuk atau keluar. Semak tarikh yang dicaj dan bandingkan kadar harian serta jumlah berdasarkan hari sebenar, bulan 30 hari atau tahun 365 hari.",
+      },
+      nl: {
+        name: "Huur naar rato berekenen",
+        description:
+          "Bereken huur voor een deel van de maand bij intrek of vertrek. Vergelijk dagtarieven en bedragen met werkelijke dagen, een maand van 30 dagen of een jaar van 365 dagen.",
+      },
+      no: {
+        name: "Beregn forholdsmessig husleie",
+        description:
+          "Beregn leie for deler av en måned ved inn- eller utflytting. Sammenlign dagsatser og beløp med faktiske dager, 30-dagers måned eller 365-dagers år.",
+      },
+      pl: {
+        name: "Kalkulator proporcjonalnego czynszu",
+        description:
+          "Oblicz czynsz za część miesiąca przy wprowadzeniu lub wyprowadzce. Porównaj stawki i kwoty według rzeczywistych dni, miesiąca 30-dniowego lub roku 365-dniowego.",
+      },
+      pt: {
+        name: "Calculadora de aluguel proporcional",
+        description:
+          "Calcule o aluguel de parte do mês na entrada ou saída. Confira as datas cobradas e compare valores e diárias usando os dias reais, um mês de 30 dias ou um ano de 365 dias.",
+      },
+      ru: {
+        name: "Калькулятор аренды за неполный месяц",
+        description:
+          "Рассчитайте аренду за часть месяца при въезде или выезде. Сравните дневные ставки и суммы по фактическим дням, месяцу из 30 дней или году из 365 дней.",
+      },
+      sv: {
+        name: "Beräkna hyra för del av månad",
+        description:
+          "Beräkna hyra för en del av månaden vid in- eller utflyttning. Jämför dagshyra och belopp med faktiska dagar, 30-dagarsmånad eller 365-dagarsår.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเช่าตามวัน",
+        description:
+          "คำนวณค่าเช่าบางส่วนของเดือนเมื่อย้ายเข้าหรือออก ตรวจวันคิดเงินและเปรียบเทียบอัตรารายวันกับยอดรวมตามวันจริง เดือน 30 วัน หรือปี 365 วัน",
+      },
+      tr: {
+        name: "Kıst Kira Hesaplama",
+        description:
+          "Taşınırken ayın bir bölümü için kirayı hesaplayın. Ücretlendirilen tarihleri kontrol edin; gerçek gün, 30 günlük ay veya 365 günlük yıla göre günlük tutarları ve toplamları karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tiền thuê theo ngày",
+        description:
+          "Tính tiền thuê cho phần tháng khi chuyển đến hoặc đi. Kiểm tra ngày tính tiền và so sánh đơn giá, tổng tiền theo số ngày thực tế, tháng 30 ngày hoặc năm 365 ngày.",
+      },
+      "zh-CN": {
+        name: "按日分摊租金计算器",
+        description:
+          "计算入住或搬出时不足整月的租金。核对计费日期，比较按当月实际天数、30 天或 365 天计算的日租和总额。",
+      },
+      "zh-TW": {
+        name: "按日分攤租金計算機",
+        description:
+          "計算入住或搬出時不足整月的租金。核對計費日期，比較按當月實際天數、30 天或 365 天計算的日租和總額。",
+      },
+    },
+    relatedTools: [
+      "date-age-calculator",
+      "monthly-budget-calculator",
+      "bill-splitter",
+      "rental-yield-calculator",
+    ],
+  },
+  {
     slug: "protect-pdf",
     category: "pdf",
     icon: "lock",
@@ -239891,6 +240028,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "standard-deviation-percentile-calculator",
       "survey-sample-size-calculator",
+    ],
+  },
+  "prorated-rent-calculator": {
+    slug: "prorated-rent-calculator",
+    category: "finance",
+    icon: "calendar-days",
+    tags: [
+      "prorated rent",
+      "pro rata rent",
+      "partial month",
+      "daily rent",
+      "move in",
+      "move out",
+      "rent calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الإيجار النسبي",
+        description:
+          "احسب إيجار جزء من شهر عند الانتقال إلى المسكن أو مغادرته. تحقق من الأيام المستحقة وقارن المعدلات اليومية والمبالغ حسب أيام الشهر الفعلية أو شهر من 30 يومًا أو سنة من 365 يومًا.",
+      },
+      de: {
+        name: "Anteilige Miete berechnen",
+        description:
+          "Berechne die Miete für einen Teilmonat bei Ein- oder Auszug. Vergleiche Tagessätze und Summen nach tatsächlichen Tagen, 30-Tage-Monat oder 365-Tage-Jahr.",
+      },
+      en: {
+        name: "Prorated Rent Calculator",
+        description:
+          "Calculate rent for part of a month when moving in or out. Check billable dates and compare daily rates and totals using actual days, a 30-day month or a 365-day year.",
+      },
+      es: {
+        name: "Calculadora de alquiler proporcional",
+        description:
+          "Calcula el alquiler de una parte del mes al entrar o salir de una vivienda. Comprueba las fechas facturables y compara tarifas diarias y totales según los días reales, un mes de 30 días o un año de 365 días.",
+      },
+      fr: {
+        name: "Calculateur de loyer au prorata",
+        description:
+          "Calculez le loyer d’une partie de mois lors d’une entrée ou d’une sortie. Vérifiez les dates facturées et comparez les tarifs journaliers et montants selon les jours réels, un mois de 30 jours ou une année de 365 jours.",
+      },
+      he: {
+        name: "מחשבון שכר דירה יחסי",
+        description:
+          "חשבו שכר דירה לחלק מחודש בעת כניסה או יציאה. בדקו ימים לחיוב והשוו תעריפים יומיים וסכומים לפי ימי החודש בפועל, חודש בן 30 יום או שנה בת 365 יום.",
+      },
+      hi: {
+        name: "आनुपातिक किराया कैलकुलेटर",
+        description:
+          "घर में आने या छोड़ने पर महीने के हिस्से का किराया निकालें। देय तारीखें जाँचें और वास्तविक दिनों, 30 दिन के महीने या 365 दिन के साल से दैनिक दर व कुल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Sewa Prorata",
+        description:
+          "Hitung sewa sebagian bulan saat masuk atau keluar. Periksa tanggal yang ditagih dan bandingkan tarif harian serta total berdasarkan hari aktual, bulan 30 hari, atau tahun 365 hari.",
+      },
+      it: {
+        name: "Calcolatore affitto proporzionale",
+        description:
+          "Calcola l’affitto per parte di un mese all’ingresso o all’uscita. Controlla le date addebitabili e confronta tariffe giornaliere e importi usando i giorni effettivi, un mese di 30 giorni o un anno di 365 giorni.",
+      },
+      ja: {
+        name: "家賃日割り計算機",
+        description:
+          "入居・退去時の月の途中の家賃を計算。請求日を確認し、実日数、30日、365日方式の日額と合計を比較できます。",
+      },
+      ko: {
+        name: "일할 임대료 계산기",
+        description:
+          "입주 또는 퇴거하는 달의 일부 임대료를 계산하세요. 청구 날짜를 확인하고 실제 일수, 30일 또는 365일 방식의 일액과 합계를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Sewa Prorata",
+        description:
+          "Kira sewa untuk sebahagian bulan ketika masuk atau keluar. Semak tarikh yang dicaj dan bandingkan kadar harian serta jumlah berdasarkan hari sebenar, bulan 30 hari atau tahun 365 hari.",
+      },
+      nl: {
+        name: "Huur naar rato berekenen",
+        description:
+          "Bereken huur voor een deel van de maand bij intrek of vertrek. Vergelijk dagtarieven en bedragen met werkelijke dagen, een maand van 30 dagen of een jaar van 365 dagen.",
+      },
+      no: {
+        name: "Beregn forholdsmessig husleie",
+        description:
+          "Beregn leie for deler av en måned ved inn- eller utflytting. Sammenlign dagsatser og beløp med faktiske dager, 30-dagers måned eller 365-dagers år.",
+      },
+      pl: {
+        name: "Kalkulator proporcjonalnego czynszu",
+        description:
+          "Oblicz czynsz za część miesiąca przy wprowadzeniu lub wyprowadzce. Porównaj stawki i kwoty według rzeczywistych dni, miesiąca 30-dniowego lub roku 365-dniowego.",
+      },
+      pt: {
+        name: "Calculadora de aluguel proporcional",
+        description:
+          "Calcule o aluguel de parte do mês na entrada ou saída. Confira as datas cobradas e compare valores e diárias usando os dias reais, um mês de 30 dias ou um ano de 365 dias.",
+      },
+      ru: {
+        name: "Калькулятор аренды за неполный месяц",
+        description:
+          "Рассчитайте аренду за часть месяца при въезде или выезде. Сравните дневные ставки и суммы по фактическим дням, месяцу из 30 дней или году из 365 дней.",
+      },
+      sv: {
+        name: "Beräkna hyra för del av månad",
+        description:
+          "Beräkna hyra för en del av månaden vid in- eller utflyttning. Jämför dagshyra och belopp med faktiska dagar, 30-dagarsmånad eller 365-dagarsår.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเช่าตามวัน",
+        description:
+          "คำนวณค่าเช่าบางส่วนของเดือนเมื่อย้ายเข้าหรือออก ตรวจวันคิดเงินและเปรียบเทียบอัตรารายวันกับยอดรวมตามวันจริง เดือน 30 วัน หรือปี 365 วัน",
+      },
+      tr: {
+        name: "Kıst Kira Hesaplama",
+        description:
+          "Taşınırken ayın bir bölümü için kirayı hesaplayın. Ücretlendirilen tarihleri kontrol edin; gerçek gün, 30 günlük ay veya 365 günlük yıla göre günlük tutarları ve toplamları karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tiền thuê theo ngày",
+        description:
+          "Tính tiền thuê cho phần tháng khi chuyển đến hoặc đi. Kiểm tra ngày tính tiền và so sánh đơn giá, tổng tiền theo số ngày thực tế, tháng 30 ngày hoặc năm 365 ngày.",
+      },
+      "zh-CN": {
+        name: "按日分摊租金计算器",
+        description:
+          "计算入住或搬出时不足整月的租金。核对计费日期，比较按当月实际天数、30 天或 365 天计算的日租和总额。",
+      },
+      "zh-TW": {
+        name: "按日分攤租金計算機",
+        description:
+          "計算入住或搬出時不足整月的租金。核對計費日期，比較按當月實際天數、30 天或 365 天計算的日租和總額。",
+      },
+    },
+    relatedTools: [
+      "date-age-calculator",
+      "monthly-budget-calculator",
+      "bill-splitter",
+      "rental-yield-calculator",
     ],
   },
   "protect-pdf": {

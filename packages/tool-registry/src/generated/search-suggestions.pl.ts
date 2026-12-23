@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator proporcjonalnego czynszu",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "Zabezpiecz PDF hasłem",
     slug: "protect-pdf",

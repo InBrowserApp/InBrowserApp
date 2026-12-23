@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính tiền thuê theo ngày",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "Đặt mật khẩu cho PDF",
     slug: "protect-pdf",

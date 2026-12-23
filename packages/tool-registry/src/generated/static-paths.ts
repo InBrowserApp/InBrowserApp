@@ -69830,6 +69830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "prorated-rent-calculator",
+    language: "ar",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "de",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "en",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "es",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "fr",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "he",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "hi",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "id",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "it",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "ja",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "ko",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "ms",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "nl",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "no",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "pl",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "pt",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "ru",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "sv",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "th",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "tr",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "vi",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "prorated-rent-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "protect-pdf",
     language: "ar",
   },

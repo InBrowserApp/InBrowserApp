@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "按日分摊租金计算器",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "为 PDF 添加密码",
     slug: "protect-pdf",

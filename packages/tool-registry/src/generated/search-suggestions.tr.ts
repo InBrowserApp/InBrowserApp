@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "Kıst Kira Hesaplama",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF’yi Parolayla Koru",
     slug: "protect-pdf",

@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "finance",
+    name: "Anteilige Miete berechnen",
+    slug: "prorated-rent-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF mit Passwort schützen",
     slug: "protect-pdf",
