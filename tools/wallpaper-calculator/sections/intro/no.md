@@ -8,7 +8,7 @@ Del bredden på hver vegg på rullbredden og rund opp til hele lengder for den v
 
 En vegg på 400 cm i bredden og 240 cm i høyden trenger **8 lengder** tapet som er 53 cm bred. Beregn 5 cm oppe og 5 cm nede, totalt 10 cm tillegg. Uten mønster å tilpasse er hver lengde 250 cm. En rull på 1 005 cm gir 4 lengder, så du trenger **2 ruller**.
 
-Ved rett mønstertilpasning med 64 cm loddrett rapport rundes 250 cm opp til neste hele rapport, **256 cm**. Nå får bare 3 hele lengder plass på en rull, så du trenger **3 ruller**. Å dele veggareal på rullareal ville oversett denne forskjellen.
+Ved rett mønstertilpasning med 64 cm rapport er faktisk kuttelengde fortsatt 250 cm. Startpunktene for påfølgende lengder ligger **256 cm** fra hverandre, neste multiplum av 64 cm. Etter siste lengde trengs ikke ekstra materiale. Det gir 3 hele lengder per rull, så du trenger **3 ruller**. Å dele veggareal på rullareal ville oversett forskjellen.
 
 ## Før du bestiller
 

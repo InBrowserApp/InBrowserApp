@@ -23,5 +23,6 @@
   "short": "De rol is te kort voor één hele baan. Controleer eenheden en snijlengte.",
   "copy": "Schatting kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "spacing": "Afstand tussen de beginpunten van de banen"
 }

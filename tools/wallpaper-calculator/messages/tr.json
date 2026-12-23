@@ -23,5 +23,6 @@
   "short": "Rulo bir tam şerit için çok kısa. Birimleri ve kesim uzunluğunu kontrol edin.",
   "copy": "Tahmini kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "spacing": "Şerit başlangıçları arası mesafe"
 }

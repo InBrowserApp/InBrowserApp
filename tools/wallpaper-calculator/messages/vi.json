@@ -23,5 +23,6 @@
   "short": "Cuộn quá ngắn để cắt một dải nguyên. Kiểm tra đơn vị và chiều dài cắt.",
   "copy": "Sao chép ước tính",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "spacing": "Khoảng cách giữa đầu các dải"
 }

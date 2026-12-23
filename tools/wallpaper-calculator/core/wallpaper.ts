@@ -63,17 +63,22 @@ export function estimate(
   function show(n?: Decimal) {
     return n && format.format(n.toFixed() as `${number}`)
   }
-  let strips, cut
+  let strips, spacing, perRoll
   if (width && rollWidth) {
     const across = width.div(rollWidth).ceil()
     if (!room) strips = across
     else if (length) strips = across.plus(length.div(rollWidth).ceil()).times(2)
   }
-  if (height && trim && repeat) {
-    const drop = height.plus(trim)
-    cut = repeat.isZero() ? drop : drop.div(repeat).ceil().times(repeat)
+  const cut = height && trim ? height.plus(trim) : undefined
+  if (cut && repeat) {
+    const step = repeat.isZero() ? cut : cut.div(repeat).ceil().times(repeat)
+    if (step.gt(cut)) spacing = step
+    // Only the gaps between strips need pattern alignment.
+    if (rollLength)
+      perRoll = rollLength.lt(cut)
+        ? new D(0)
+        : rollLength.minus(cut).div(step).floor().plus(1)
   }
-  const perRoll = rollLength && cut ? rollLength.div(cut).floor() : undefined
   const rolls =
     strips && perRoll?.gt(0) ? strips.div(perRoll).ceil() : undefined
   return {
@@ -82,6 +87,7 @@ export function estimate(
     rolls: show(rolls),
     strips: show(strips),
     cut: show(cut),
+    spacing: show(spacing),
     perRoll: show(perRoll),
   }
 }

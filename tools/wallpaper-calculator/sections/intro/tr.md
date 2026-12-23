@@ -8,7 +8,7 @@ Her duvarın genişliğini rulo genişliğine bölüp o duvar için tam şerit s
 
 400 cm genişliğinde ve 240 cm yüksekliğinde bir duvar, 53 cm genişliğinde kâğıttan **8 şerit** gerektirir. Üstte 5 cm ve altta 5 cm bırakarak toplam 10 cm kesim payı ayırın. Eşleştirilecek desen yoksa her şerit 250 cm uzunluğundadır. 1.005 cm’lik rulo 4 şerit verir; bu nedenle **2 rulo** gerekir.
 
-Dikey tekrarı 64 cm olan düz eşleştirmede 250 cm’yi sonraki tam tekrara, **256 cm**’ye yuvarlayın. Artık bir ruloya yalnızca 3 tam şerit sığar; bu nedenle **3 rulo** gerekir. Duvar alanını rulo alanına bölmek bu farkı göstermez.
+64 cm tekrarlı düz eşleştirmede her şerit yine 250 cm kesilir, ancak ardışık şeritlerin başlangıçları 64 cm’nin sonraki tam katı olan **256 cm** aralıktadır. Son şeritten sonra ek malzeme gerekmez. Bir rulo 3 tam şerit verir; bu nedenle **3 rulo** gerekir. Duvar alanını rulo alanına bölmek bu farkı göstermez.
 
 ## Siparişten önce
 

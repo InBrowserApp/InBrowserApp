@@ -8,7 +8,7 @@ Podziel szerokość każdej ściany przez szerokość rolki i zaokrąglij w gór
 
 Ściana o szerokości 400 cm i wysokości 240 cm wymaga **8 brytów** tapety szerokiej na 53 cm. Dodaj po 5 cm u góry i na dole, łącznie 10 cm zapasu. Bez dopasowania wzoru każdy bryt ma 250 cm. Rolka o długości 1 005 cm daje 4 bryty, więc potrzeba **2 rolek**.
 
-Przy prostym pasowaniu i pionowym raporcie 64 cm zaokrąglij 250 cm w górę do kolejnego pełnego raportu, **256 cm**. Teraz na rolce mieszczą się tylko 3 pełne bryty, więc potrzeba **3 rolek**. Dzielenie powierzchni ściany przez powierzchnię rolki nie uwzględniłoby tej różnicy.
+Przy prostym pasowaniu i raporcie 64 cm rzeczywista długość cięcia pozostaje równa 250 cm. Początki kolejnych brytów są oddalone o **256 cm**, czyli kolejną wielokrotność 64 cm. Po ostatnim brycie nie potrzeba dodatkowego materiału. Na rolce mieszczą się 3 pełne bryty, więc potrzeba **3 rolek**. Dzielenie powierzchni ściany przez powierzchnię rolki nie uwzględniłoby tej różnicy.
 
 ## Przed zamówieniem
 

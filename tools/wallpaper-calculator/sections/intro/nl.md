@@ -8,7 +8,7 @@ Deel de breedte van elke muur door de rolbreedte en rond voor die muur naar bove
 
 Een muur van 400 cm breed en 240 cm hoog heeft **8 banen** behang van 53 cm breed nodig. Reken boven en onder elk 5 cm extra, samen 10 cm snijmarge. Zonder patroonaanpassing is elke baan 250 cm lang. Een rol van 1.005 cm levert 4 banen, dus zijn **2 rollen** nodig.
 
-Bij rechte aansluiting met een verticale herhaling van 64 cm rond je 250 cm omhoog af naar de volgende hele herhaling: **256 cm**. Nu passen slechts 3 hele banen op een rol en zijn **3 rollen** nodig. Muuroppervlak delen door roloppervlak mist dit verschil.
+Bij rechte aansluiting met een herhaling van 64 cm blijft de werkelijke snijlengte 250 cm. Het begin van opeenvolgende banen ligt **256 cm** uit elkaar, het volgende veelvoud van 64 cm. Na de laatste baan is geen extra materiaal nodig. Er passen 3 hele banen op een rol, dus zijn **3 rollen** nodig. Muuroppervlak delen door roloppervlak mist dit verschil.
 
 ## Voor het bestellen
 

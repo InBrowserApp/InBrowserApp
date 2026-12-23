@@ -8,7 +8,7 @@ Dividi la larghezza di ogni parete per quella del rotolo e arrotonda per eccesso
 
 Una parete larga 400 cm e alta 240 cm richiede **8 teli** di carta larga 53 cm. Lascia 5 cm sopra e 5 cm sotto, per un margine totale di 10 cm. Senza motivo da raccordare, ogni telo è lungo 250 cm. Un rotolo di 1.005 cm produce 4 teli, quindi servono **2 rotoli**.
 
-Per un raccordo diritto con rapporto verticale di 64 cm, arrotonda 250 cm al multiplo intero successivo, **256 cm**. Ora entrano solo 3 teli interi per rotolo, quindi servono **3 rotoli**. Dividere l’area della parete per quella del rotolo non rileverebbe questa differenza.
+Per un raccordo diritto con rapporto di 64 cm, ogni telo resta tagliato a 250 cm, ma gli inizi dei teli successivi distano **256 cm**, il multiplo intero successivo di 64 cm. Dopo l’ultimo telo non serve materiale aggiuntivo. Un rotolo fornisce 3 teli interi, quindi servono **3 rotoli**. Dividere l’area della parete per quella del rotolo non rileverebbe questa differenza.
 
 ## Prima di ordinare
 

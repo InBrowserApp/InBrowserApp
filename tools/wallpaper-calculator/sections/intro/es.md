@@ -8,7 +8,7 @@ Divide el ancho de cada pared por el ancho del rollo y redondea hacia arriba a t
 
 Una pared de 400 cm de ancho y 240 cm de alto necesita **8 tiras** de papel de 53 cm de ancho. Deja 5 cm arriba y 5 cm abajo, con un margen total de 10 cm. Sin dibujo que empalmar, cada tira mide 250 cm. Un rollo de 1.005 cm da 4 tiras, por lo que necesitas **2 rollos**.
 
-Para un empalme recto con repetición vertical de 64 cm, redondea 250 cm al siguiente múltiplo completo, **256 cm**. Ahora solo caben 3 tiras completas por rollo, así que necesitas **3 rollos**. Dividir el área de la pared por el área del rollo no reflejaría esta diferencia.
+Para un empalme recto con repetición vertical de 64 cm, cada tira sigue cortándose a 250 cm, pero los inicios de tiras sucesivas quedan separados **256 cm**, el siguiente múltiplo completo de 64 cm. La última tira no necesita material adicional después. En un rollo caben 3 tiras completas, así que necesitas **3 rollos**. Dividir el área de la pared por la del rollo no reflejaría esta diferencia.
 
 ## Antes de comprar
 

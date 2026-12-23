@@ -20,7 +20,8 @@ export default function WallpaperCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [system, setSystem] = useState<keyof typeof examples>("cm")
-  const [room, setRoom] = useState(false)
+  const [mode, setMode] = useState<"wall" | "room">("wall")
+  const room = mode === "room"
   const [data, setData] = useState(() => ({
     ...examples,
     in: {
@@ -34,6 +35,7 @@ export default function WallpaperCalculator({
     ["rolls", ""],
     ["strips", ""],
     ["cut", " " + system],
+    ...(result.spacing ? ([["spacing", " " + system]] as const) : []),
     ["perRoll", ""],
   ] as const
   const copy = result.rolls
@@ -61,7 +63,10 @@ export default function WallpaperCalculator({
           onChange={(e) =>
             setData({
               ...data,
-              [system]: { ...input, [key]: e.currentTarget.value },
+              [system]: {
+                ...input,
+                [key]: e.currentTarget.value.replace(/\p{Bidi_Control}/gu, ""),
+              },
             })
           }
         />
@@ -108,7 +113,7 @@ export default function WallpaperCalculator({
         <p className="text-sm text-muted-foreground">{m.separate}</p>
         <div className="grid grid-cols-2 gap-2">
           {(["wall", "room"] as const).map((key) => {
-            const selected = room === (key === "room")
+            const selected = mode === key
             return (
               <Button
                 type="button"
@@ -116,7 +121,7 @@ export default function WallpaperCalculator({
                 className="h-auto min-h-11 min-w-0 whitespace-normal"
                 variant={selected ? "default" : "outline"}
                 aria-pressed={selected}
-                onClick={() => setRoom(key === "room")}
+                onClick={() => setMode(key)}
               >
                 {m[key]}
               </Button>

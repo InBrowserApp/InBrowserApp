@@ -8,7 +8,7 @@ Chia chiều rộng mỗi tường cho chiều rộng cuộn và làm tròn lên
 
 Tường rộng 400 cm và cao 240 cm cần 8 dải giấy rộng 53 cm. Chừa 5 cm trên và 5 cm dưới, tổng phần cắt thừa 10 cm. Không cần ghép hoa văn thì mỗi dải dài 250 cm. Cuộn dài 1.005 cm cho 4 dải, cần 2 cuộn.
 
-Với ghép thẳng và độ lặp dọc 64 cm, làm tròn 250 cm lên bội số tiếp theo là 256 cm. Mỗi cuộn chỉ có 3 dải nguyên nên cần 3 cuộn. Chia diện tích tường cho diện tích cuộn sẽ bỏ qua khác biệt này.
+Với ghép thẳng và độ lặp dọc 64 cm, chiều dài cắt thực tế vẫn là 250 cm, còn các điểm đầu dải liên tiếp cách nhau 256 cm. Không cần thêm vật liệu sau dải cuối, nhưng mỗi cuộn vẫn chỉ cho 3 dải nguyên nên cần 3 cuộn. Chia diện tích tường cho diện tích cuộn sẽ bỏ qua khác biệt này.
 
 ## Trước khi đặt hàng
 

@@ -8,7 +8,7 @@ Dela varje väggs bredd med rullbredden och avrunda uppåt till hela våder för
 
 En vägg som är 400 cm bred och 240 cm hög behöver **8 våder** tapet som är 53 cm bred. Lägg till 5 cm upptill och 5 cm nedtill, totalt 10 cm tillägg. Utan mönsterpassning är varje våd 250 cm lång. En rulle på 1 005 cm ger 4 våder, så du behöver **2 rullar**.
 
-Vid rak passning med 64 cm vertikal rapport avrundas 250 cm uppåt till nästa hela rapport, **256 cm**. Nu ryms bara 3 hela våder på en rulle, så du behöver **3 rullar**. Att dela väggarean med rullens area skulle missa skillnaden.
+Vid rak passning med 64 cm rapport är den faktiska kaplängden fortfarande 250 cm. Startpunkterna för följande våder ligger **256 cm** isär, nästa multipel av 64 cm. Efter den sista våden behövs inget extra material. Det ger 3 hela våder per rulle, så du behöver **3 rullar**. Att dela väggarean med rullens area skulle missa skillnaden.
 
 ## Före beställning
 

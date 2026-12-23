@@ -23,5 +23,6 @@
   "short": "Rolka jest za krótka na jeden pełny bryt. Sprawdź jednostki i długość cięcia.",
   "copy": "Kopiuj szacunek",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "spacing": "Odstęp między początkami brytów"
 }

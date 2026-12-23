@@ -8,7 +8,7 @@ Divida a largura de cada parede pela largura do rolo e arredonde para cima para 
 
 Uma parede de 400 cm de largura e 240 cm de altura precisa de **8 faixas** de papel com 53 cm de largura. Deixe 5 cm acima e 5 cm abaixo, totalizando 10 cm de sobra. Sem estampa para encaixar, cada faixa tem 250 cm. Um rolo de 1.005 cm rende 4 faixas, então são necessários **2 rolos**.
 
-Para encaixe reto com repetição vertical de 64 cm, arredonde 250 cm para o próximo múltiplo inteiro, **256 cm**. Agora cabem apenas 3 faixas inteiras por rolo, então são necessários **3 rolos**. Dividir a área da parede pela área do rolo não mostraria essa diferença.
+Para um encaixe reto com repetição de 64 cm, cada faixa continua sendo cortada com 250 cm, mas os inícios de faixas sucessivas ficam a **256 cm** de distância, o próximo múltiplo inteiro de 64 cm. A última faixa não precisa de material extra depois dela. Um rolo rende 3 faixas inteiras, então são necessários **3 rolos**. Dividir a área da parede pela área do rolo não mostraria essa diferença.
 
 ## Antes de comprar
 

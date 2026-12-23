@@ -23,5 +23,6 @@
   "short": "Il rotolo è troppo corto per un telo intero. Controlla unità e lunghezza di taglio.",
   "copy": "Copia stima",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "spacing": "Distanza tra inizi dei teli"
 }

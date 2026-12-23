@@ -18,7 +18,8 @@ test("rounds up per wall, then pools full drops from all rolls", () => {
   expect(calc({ repeat: "64" })).toMatchObject({
     rolls: "3",
     strips: "8",
-    cut: "256",
+    cut: "250",
+    spacing: "256",
     perRoll: "3",
   })
   expect(calc({ width: "54", length: "55" }, true)).toMatchObject({
@@ -52,12 +53,18 @@ test("preserves decimal thresholds with local separators and native digits", () 
       "ar"
     ).perRoll
   ).toBe((3).toLocaleString("ar"))
-  expect(calc({ height: "240.0000001", repeat: "50" }).cut).toBe("300")
+  expect(calc({ height: "240.0000001", repeat: "50" }).spacing).toBe("300")
 })
 test("reports impossible cuts without suggesting any order", () => {
-  expect(calc({ rollLength: "255", repeat: "64" })).toMatchObject({
+  expect(calc({ rollLength: "" })).toMatchObject({
+    cut: "250",
+    perRoll: undefined,
+    rolls: undefined,
+  })
+  expect(calc({ rollLength: "249.99", repeat: "64" })).toMatchObject({
     short: true,
-    cut: "256",
+    cut: "250",
+    spacing: "256",
     perRoll: "0",
     rolls: undefined,
   })
@@ -96,7 +103,8 @@ test("keeps unit inputs separate and drops errors from hidden fields", () => {
     fireEvent.change(screen.getByLabelText(label + " (cm)"), {
       target: { value: text },
     })
-  edit(m.repeat, "64")
+  edit(m.repeat, "6\u202e4")
+  expect(screen.getByDisplayValue("64")).toBeTruthy()
   expect(value()).toBe("3")
   click(m.room)
   expect(value()).toBe("10")
@@ -109,9 +117,26 @@ test("keeps unit inputs separate and drops errors from hidden fields", () => {
   expect(screen.getByText("100 in")).toBeTruthy()
   click("cm")
   expect(value()).toBe("3")
-  edit(m.rollLength, "255")
+  edit(m.rollLength, "249.99")
   expect(screen.getByRole("alert").textContent).toBe(m.short)
   expect(
     screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
   ).toBe(true)
+})
+
+test("allows the last strip to end before the next repeat", () => {
+  for (const [rollLength, perRoll] of [
+    ["250", "1"],
+    ["255", "1"],
+    ["505.99", "1"],
+    ["506", "2"],
+  ] as const) {
+    expect(calc({ rollLength, repeat: "64" }).perRoll).toBe(perRoll)
+  }
+  expect(calc({ height: "226", repeat: "64" })).toMatchObject({
+    rolls: "2",
+    cut: "236",
+    spacing: "256",
+    perRoll: "4",
+  })
 })

@@ -23,5 +23,6 @@
   "short": "El rollo es demasiado corto para una tira completa. Comprueba las unidades y la longitud de corte.",
   "copy": "Copiar estimación",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "spacing": "Distancia entre inicios de tira"
 }

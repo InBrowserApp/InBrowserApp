@@ -23,5 +23,6 @@
   "short": "O rolo é curto demais para uma faixa inteira. Confira as unidades e o comprimento de corte.",
   "copy": "Copiar estimativa",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "spacing": "Distância entre inícios das faixas"
 }

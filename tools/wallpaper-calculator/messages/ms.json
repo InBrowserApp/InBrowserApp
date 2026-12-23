@@ -23,5 +23,6 @@
   "short": "Gulungan terlalu pendek untuk satu jalur penuh. Semak unit dan panjang potong.",
   "copy": "Salin anggaran",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "spacing": "Jarak antara permulaan jalur"
 }

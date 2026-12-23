@@ -23,5 +23,6 @@
   "short": "Rullen är för kort för en hel våd. Kontrollera enheter och kaplängd.",
   "copy": "Kopiera uppskattning",
   "copied": "Kopierat",
-  "failed": "Kopiering misslyckades"
+  "failed": "Kopiering misslyckades",
+  "spacing": "Avstånd mellan vådernas början"
 }

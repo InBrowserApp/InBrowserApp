@@ -23,5 +23,6 @@
   "short": "Die Rolle ist für eine ganze Bahn zu kurz. Prüfe Einheiten und Schnittlänge.",
   "copy": "Schätzung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "spacing": "Abstand zwischen Bahnanfängen"
 }

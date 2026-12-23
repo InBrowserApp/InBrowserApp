@@ -23,5 +23,6 @@
   "short": "Gulungan terlalu pendek untuk satu lembar utuh. Periksa satuan dan panjang potong.",
   "copy": "Salin perkiraan",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "spacing": "Jarak antara titik awal tiap lembar"
 }

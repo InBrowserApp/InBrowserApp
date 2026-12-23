@@ -8,7 +8,7 @@ Divisez la largeur de chaque mur par celle du rouleau et arrondissez au nombre e
 
 Un mur de 400 cm de large et 240 cm de haut nécessite **8 lés** de papier de 53 cm de large. Prévoyez 5 cm en haut et 5 cm en bas, soit 10 cm de marge totale. Sans motif à raccorder, chaque lé mesure 250 cm. Un rouleau de 1 005 cm donne 4 lés : il faut donc **2 rouleaux**.
 
-Pour un raccord droit avec une répétition verticale de 64 cm, arrondissez 250 cm au multiple entier suivant, **256 cm**. Seuls 3 lés complets tiennent alors dans un rouleau : il faut donc **3 rouleaux**. Diviser la surface du mur par celle du rouleau ne montrerait pas cette différence.
+Pour un raccord droit de 64 cm, chaque lé reste coupé à 250 cm, mais les débuts de lés successifs sont espacés de **256 cm**, le multiple entier suivant de 64 cm. Le dernier lé ne nécessite pas de matière supplémentaire après lui. Un rouleau fournit 3 lés complets : il faut donc **3 rouleaux**. Diviser la surface du mur par celle du rouleau ne montrerait pas cette différence.
 
 ## Avant de commander
 

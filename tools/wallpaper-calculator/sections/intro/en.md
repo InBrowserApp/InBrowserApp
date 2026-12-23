@@ -8,7 +8,7 @@ Divide each wall’s width by the roll width and round up to whole strips for th
 
 A wall 400 cm wide and 240 cm high needs **8 strips** of 53 cm wide wallpaper. Allow 5 cm at the top and 5 cm at the bottom, so the total trim is 10 cm. With no pattern to match, each strip is 250 cm long. A 1,005 cm roll yields 4 strips, so you need **2 rolls**.
 
-For a straight match with a 64 cm vertical repeat, round 250 cm up to the next whole repeat, **256 cm**. Now only 3 full strips fit on a roll, so you need **3 rolls**. Dividing wall area by roll area would miss this difference.
+With a straight match and a 64 cm vertical repeat, the strips still measure 250 cm. Start each strip **256 cm** after the previous start to line up the pattern. Allow 6 cm between strips and no extra gap after the last one. Four strips would take 1,018 cm, so each roll yields 3 strips and you need **3 rolls**. Dividing wall area by roll area would miss this difference.
 
 ## Before ordering
 

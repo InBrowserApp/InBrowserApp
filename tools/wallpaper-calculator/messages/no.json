@@ -23,5 +23,6 @@
   "short": "Rullen er for kort til én hel lengde. Sjekk enhetene og kuttelengden.",
   "copy": "Kopier anslag",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "spacing": "Avstand mellom starten på hver lengde"
 }

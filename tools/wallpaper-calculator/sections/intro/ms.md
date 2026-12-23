@@ -8,7 +8,7 @@ Bahagikan lebar setiap dinding dengan lebar gulungan dan bundarkan ke atas kepad
 
 Dinding selebar 400 cm dan setinggi 240 cm memerlukan **8 jalur** kertas dinding selebar 53 cm. Peruntukkan 5 cm di atas dan 5 cm di bawah, jadi jumlah lebihan potongan ialah 10 cm. Tanpa corak untuk dipadankan, setiap jalur panjangnya 250 cm. Gulungan 1,005 cm menghasilkan 4 jalur, jadi **2 gulungan** diperlukan.
 
-Untuk padanan lurus dengan ulangan menegak 64 cm, bundarkan 250 cm ke ulangan penuh seterusnya, **256 cm**. Kini hanya 3 jalur penuh muat dalam satu gulungan, jadi **3 gulungan** diperlukan. Membahagikan luas dinding dengan luas gulungan tidak menunjukkan perbezaan ini.
+Untuk padanan lurus dengan ulangan menegak 64 cm, panjang potong setiap jalur kekal 250 cm, tetapi permulaan jalur berturutan berjarak **256 cm**, iaitu empat ulangan. Jalur terakhir tidak memerlukan bahan tambahan selepasnya. Satu gulungan masih menghasilkan 3 jalur penuh, jadi **3 gulungan** diperlukan. Membahagikan luas dinding dengan luas gulungan tidak menunjukkan perbezaan ini.
 
 ## Sebelum memesan
 

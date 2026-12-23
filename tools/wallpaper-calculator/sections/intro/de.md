@@ -8,7 +8,7 @@ Teile die Breite jeder Wand durch die Rollenbreite und runde für diese Wand auf
 
 Eine 400 cm breite und 240 cm hohe Wand benötigt **8 Bahnen** 53 cm breiter Tapete. Rechne oben und unten je 5 cm hinzu, also insgesamt 10 cm Zugabe. Ohne Musteransatz ist jede Bahn 250 cm lang. Eine Rolle mit 1.005 cm ergibt 4 Bahnen; du brauchst **2 Rollen**.
 
-Bei geradem Ansatz und 64 cm vertikalem Rapport runde 250 cm auf den nächsten ganzen Rapport, **256 cm**, auf. Nun passen nur 3 ganze Bahnen auf eine Rolle, sodass du **3 Rollen** brauchst. Eine Division von Wandfläche durch Rollenfläche würde diesen Unterschied übersehen.
+Bei geradem Ansatz mit 64 cm Rapport bleibt die tatsächliche Schnittlänge 250 cm. Die Anfänge aufeinanderfolgender Bahnen liegen **256 cm** auseinander, dem nächsten Vielfachen von 64 cm. Nach der letzten Bahn ist kein zusätzliches Material nötig. So passen 3 ganze Bahnen auf eine Rolle, und du brauchst **3 Rollen**. Eine Division von Wandfläche durch Rollenfläche würde diesen Unterschied übersehen.
 
 ## Vor der Bestellung
 

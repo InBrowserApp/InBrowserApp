@@ -15,6 +15,7 @@
   "rolls": "Rolls needed",
   "strips": "Strips needed",
   "cut": "Cut length per strip",
+  "spacing": "Distance between strip starts",
   "perRoll": "Full strips per roll",
   "hint": "Includes doors and windows. No spare rolls are added.",
   "invalid": "Enter a number of up to 12 characters without thousands separators.",
