@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść tutaj plik audio",
+  "privacy": "Dźwięk pozostaje na urządzeniu.",
+  "example": "Wypróbuj sygnał z trzech dźwięków",
+  "limits": "Mono lub stereo · Do 5 minut · Maks. 64 MiB",
+  "apply": "Zastosuj zmianę głośności",
+  "processing": "Przetwarzanie dźwięku…",
+  "ready": "Poprawiony dźwięk jest gotowy.",
+  "original": "Oryginał",
+  "adjusted": "Po zmianie",
+  "download": "Pobierz WAV",
+  "noPreview": "Przeglądarka nie może odtworzyć oryginału. Nadal możesz posłuchać przetworzonego pliku WAV.",
+  "error": "Nie udało się przetworzyć pliku. Spróbuj innego nagrania lub przekonwertuj je na WAV.",
+  "unsupported": "Wybierz nagranie mono lub stereo do 5 minut i 64 MiB.",
+  "gain": "Zmiana głośności",
+  "actual": "Zastosowane wzmocnienie",
+  "limited": "Wzmocnienie ograniczono, aby zapobiec obcinaniu próbek.",
+  "silent": "Nagranie jest ciche. Zwiększenie głośności nie przywróci brakującego dźwięku.",
+  "hint": "Wartości dodatnie zwiększają głośność, a ujemne ją zmniejszają."
+}

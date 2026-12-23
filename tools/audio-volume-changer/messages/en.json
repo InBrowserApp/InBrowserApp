@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Audio stays on your device.",
+  "example": "Try a three-note chime",
+  "limits": "Mono or stereo · Up to 5 minutes · 64 MiB max",
+  "apply": "Apply volume change",
+  "processing": "Processing audio…",
+  "ready": "Adjusted audio is ready.",
+  "original": "Original",
+  "adjusted": "Adjusted",
+  "download": "Download WAV",
+  "noPreview": "Your browser cannot play the original. You can still listen to the processed WAV.",
+  "error": "Could not process this file. Try a different recording or convert it to WAV.",
+  "unsupported": "Choose a mono or stereo recording up to 5 minutes and 64 MiB.",
+  "gain": "Volume change",
+  "actual": "Applied gain",
+  "limited": "The boost was limited to prevent sample clipping.",
+  "silent": "This recording is silent. Raising the volume cannot restore missing sound.",
+  "hint": "Positive values raise the volume. Negative values lower it."
+}

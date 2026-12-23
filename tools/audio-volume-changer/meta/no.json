@@ -1,0 +1,4 @@
+{
+  "name": "Endre lydvolum",
+  "description": "Øk eller senk volumet i en lydfil i desibel. Sammenlign original og justert lyd og last ned WAV. Beskyttelse mot sampletopper begrenser forsterkningen."
+}

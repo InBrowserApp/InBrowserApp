@@ -73,6 +73,7 @@
     "@tool/audio-to-text": "workspace:*",
     "@tool/audio-trimmer-merger": "workspace:*",
     "@tool/audio-video-sync-test": "workspace:*",
+    "@tool/audio-volume-changer": "workspace:*",
     "@tool/auto-loan-calculator": "workspace:*",
     "@tool/azw3-to-pdf-converter": "workspace:*",
     "@tool/bar-chart-maker": "workspace:*",

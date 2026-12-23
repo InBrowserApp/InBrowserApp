@@ -1,0 +1,4 @@
+{
+  "name": "Audio Volume Changer",
+  "description": "Increase or decrease the volume of an audio file in decibels. Compare the original with the adjusted audio and download a WAV. Sample peak protection limits boosts."
+}

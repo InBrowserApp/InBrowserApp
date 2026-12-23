@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择音频文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖到这里",
+  "privacy": "音频仅在本机处理。",
+  "example": "试用示例铃声",
+  "limits": "单声道或立体声 · 最长 5 分钟 · 最大 64 MiB",
+  "apply": "应用音量调整",
+  "processing": "正在处理音频…",
+  "ready": "调整后的音频已就绪。",
+  "original": "原音频",
+  "adjusted": "调整后",
+  "download": "下载 WAV",
+  "noPreview": "浏览器无法播放原音频，但仍可试听处理后的 WAV。",
+  "error": "无法处理此文件，请尝试其他录音或转换为 WAV。",
+  "unsupported": "请选择最长 5 分钟且不超过 64 MiB 的单声道或立体声录音。",
+  "gain": "音量变化",
+  "actual": "实际增益",
+  "limited": "为防止采样削波，增益已受限制。",
+  "silent": "这段录音没有声音，调高音量也无法恢复。",
+  "hint": "正值提高音量，负值降低音量。"
+}

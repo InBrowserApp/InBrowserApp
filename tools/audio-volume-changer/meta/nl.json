@@ -1,0 +1,4 @@
+{
+  "name": "Audiovolume aanpassen",
+  "description": "Verhoog of verlaag het volume van een audiobestand in decibellen. Vergelijk het origineel met de aangepaste audio en download een WAV. De versterking wordt begrensd om clipping te voorkomen."
+}

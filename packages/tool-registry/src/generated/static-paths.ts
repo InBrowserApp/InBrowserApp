@@ -6074,6 +6074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-volume-changer",
+    language: "ar",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "de",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "en",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "es",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "fr",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "he",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "hi",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "id",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "it",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "ja",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "ko",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "ms",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "nl",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "no",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "pl",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "pt",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "ru",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "sv",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "th",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "tr",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "vi",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-volume-changer",
+    language: "zh-TW",
+  },
+  {
     slug: "auto-loan-calculator",
     language: "ar",
   },

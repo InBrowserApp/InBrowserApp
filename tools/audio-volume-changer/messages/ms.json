@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih fail audio",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau letakkan fail audio di sini",
+  "privacy": "Audio kekal pada peranti anda.",
+  "example": "Cuba loceng tiga not",
+  "limits": "Mono atau stereo · Sehingga 5 minit · Maksimum 64 MiB",
+  "apply": "Gunakan perubahan kelantangan",
+  "processing": "Memproses audio…",
+  "ready": "Audio yang dilaraskan sedia.",
+  "original": "Asal",
+  "adjusted": "Dilaraskan",
+  "download": "Muat turun WAV",
+  "noPreview": "Pelayar tidak dapat memainkan yang asal. Anda masih boleh mendengar WAV yang diproses.",
+  "error": "Fail tidak dapat diproses. Cuba rakaman lain atau tukar kepada WAV.",
+  "unsupported": "Pilih rakaman mono atau stereo sehingga 5 minit dan 64 MiB.",
+  "gain": "Perubahan kelantangan",
+  "actual": "Gandaan yang digunakan",
+  "limited": "Peningkatan dihadkan untuk mengelakkan pemotongan sampel.",
+  "silent": "Rakaman ini senyap. Menaikkan kelantangan tidak dapat mengembalikan bunyi yang hilang.",
+  "hint": "Nilai positif menaikkan kelantangan. Nilai negatif menurunkannya."
+}

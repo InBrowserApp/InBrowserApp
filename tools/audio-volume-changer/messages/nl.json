@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Kies een audiobestand",
+  "changeFile": "Ander bestand",
+  "dropHint": "Of sleep hier een audiobestand naartoe",
+  "privacy": "Audio blijft op je apparaat.",
+  "example": "Probeer een drietoonklank",
+  "limits": "Mono of stereo · Maximaal 5 minuten · Max. 64 MiB",
+  "apply": "Volumewijziging toepassen",
+  "processing": "Audio verwerken…",
+  "ready": "De aangepaste audio is klaar.",
+  "original": "Origineel",
+  "adjusted": "Aangepast",
+  "download": "WAV downloaden",
+  "noPreview": "Je browser kan het origineel niet afspelen. Je kunt wel naar de verwerkte WAV luisteren.",
+  "error": "Bestand verwerken mislukt. Probeer een andere opname of converteer deze naar WAV.",
+  "unsupported": "Kies een mono- of stereo-opname van maximaal 5 minuten en 64 MiB.",
+  "gain": "Volumewijziging",
+  "actual": "Toegepaste versterking",
+  "limited": "De versterking is beperkt om sampleclipping te voorkomen.",
+  "silent": "Deze opname is stil. Het volume verhogen kan ontbrekend geluid niet herstellen.",
+  "hint": "Positieve waarden verhogen het volume; negatieve waarden verlagen het."
+}

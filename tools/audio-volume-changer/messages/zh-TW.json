@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇音訊檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將音訊檔案拖放至此",
+  "privacy": "音訊保留在裝置上。",
+  "example": "試用三音提示音",
+  "limits": "單聲道或立體聲 · 最長 5 分鐘 · 最大 64 MiB",
+  "apply": "套用音量調整",
+  "processing": "正在處理音訊…",
+  "ready": "調整後的音訊已備妥。",
+  "original": "原音訊",
+  "adjusted": "調整後",
+  "download": "下載 WAV",
+  "noPreview": "瀏覽器無法播放原音訊，但仍可試聽處理後的 WAV。",
+  "error": "無法處理此檔案，請嘗試其他錄音或轉換為 WAV。",
+  "unsupported": "請選擇最長 5 分鐘且不超過 64 MiB 的單聲道或立體聲錄音。",
+  "gain": "音量變化",
+  "actual": "實際套用增益",
+  "limited": "為防止取樣削波，增益已受限制。",
+  "silent": "此錄音為靜音，提高音量無法恢復缺失的聲音。",
+  "hint": "正值提高音量，負值降低音量。"
+}
