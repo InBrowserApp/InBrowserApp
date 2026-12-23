@@ -1,0 +1,16 @@
+{
+  "points": "İki nokta",
+  "dimension": "Boyutlar",
+  "hint": "-3/4 gibi tam sayı, ondalık sayı veya kesir girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "invalid": "Koordinat başına en fazla 40 karakter girin. Sayı veya paydası sıfır olmayan kesir kullanın.",
+  "empty": "Sonuçları görmek için tüm koordinatları doldurun.",
+  "distance": "Uzaklık",
+  "midpoint": "Orta nokta",
+  "delta": "A’dan B’ye değişim",
+  "squared": "Uzaklığın karesi",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,16 @@
+{
+  "points": "Hai điểm",
+  "dimension": "Số chiều",
+  "hint": "Nhập số nguyên, số thập phân hoặc phân số như -3/4.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "invalid": "Nhập tối đa 40 ký tự mỗi tọa độ. Dùng số hoặc phân số có mẫu khác không.",
+  "empty": "Điền mọi tọa độ để xem kết quả.",
+  "distance": "Khoảng cách",
+  "midpoint": "Trung điểm",
+  "delta": "Độ thay đổi từ A đến B",
+  "squared": "Bình phương khoảng cách",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

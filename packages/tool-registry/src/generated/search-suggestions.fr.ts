@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "discount-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de distance et de milieu",
+    slug: "distance-and-midpoint-calculator",
+  },
+  {
     category: "ebook",
     name: "Convertisseur DjVu en PDF",
     slug: "djvu-to-pdf-converter",

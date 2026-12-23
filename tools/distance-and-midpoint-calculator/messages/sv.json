@@ -1,0 +1,16 @@
+{
+  "points": "Två punkter",
+  "dimension": "Dimensioner",
+  "hint": "Ange heltal, decimaltal eller bråk som -3/4.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "invalid": "Ange högst 40 tecken per koordinat. Använd tal eller bråk med en nämnare som inte är noll.",
+  "empty": "Fyll i alla koordinater för att se resultaten.",
+  "distance": "Avstånd",
+  "midpoint": "Mittpunkt",
+  "delta": "Förändring från A till B",
+  "squared": "Avstånd i kvadrat",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

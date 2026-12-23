@@ -316,6 +316,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dew-point-calculator": () => import("@tool/dew-point-calculator/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "discount-calculator": () => import("@tool/discount-calculator/page"),
+  "distance-and-midpoint-calculator": () =>
+    import("@tool/distance-and-midpoint-calculator/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),
   "djvu-viewer": () => import("@tool/djvu-viewer/page"),
   "dmarc-record-generator": () => import("@tool/dmarc-record-generator/page"),

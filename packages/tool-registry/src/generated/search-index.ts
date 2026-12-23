@@ -32103,6 +32103,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "distance-and-midpoint-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "distance formula",
+      "midpoint calculator",
+      "distance between two points",
+      "Euclidean distance",
+      "segment length",
+      "coordinates",
+      "2D",
+      "3D",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافة ونقطة المنتصف",
+        description:
+          "احسب المسافة ونقطة المنتصف بين نقطتين في بعدين أو ثلاثة. أدخل كسورًا أو أعدادًا عشرية للحصول على الإحداثيات الدقيقة وطول القطعة ومخطط ثنائي الأبعاد.",
+      },
+      de: {
+        name: "Abstands- und Mittelpunktrechner",
+        description:
+          "Berechne Abstand und Mittelpunkt zweier Punkte in 2D oder 3D. Gib Brüche oder Dezimalzahlen ein und erhalte exakte Koordinaten, Streckenlänge und ein 2D-Diagramm.",
+      },
+      en: {
+        name: "Distance and Midpoint Calculator",
+        description:
+          "Find the distance and midpoint between two points in 2D or 3D. Enter fractions or decimals to get exact coordinates, segment length and a 2D diagram.",
+      },
+      es: {
+        name: "Calculadora de distancia y punto medio",
+        description:
+          "Calcula la distancia y el punto medio entre dos puntos en 2D o 3D. Introduce fracciones o decimales para obtener coordenadas exactas, longitud del segmento y un diagrama 2D.",
+      },
+      fr: {
+        name: "Calculateur de distance et de milieu",
+        description:
+          "Calculez la distance et le milieu entre deux points en 2D ou 3D. Saisissez des fractions ou décimaux pour obtenir les coordonnées exactes, la longueur du segment et un schéma 2D.",
+      },
+      he: {
+        name: "מחשבון מרחק ואמצע קטע",
+        description:
+          "מצאו מרחק ואמצע בין שתי נקודות בדו־ממד או בתלת־ממד. הזינו שברים או מספרים עשרוניים לקבלת קואורדינטות מדויקות, אורך קטע ותרשים דו־ממדי.",
+      },
+      hi: {
+        name: "दूरी और मध्यबिंदु कैलकुलेटर",
+        description:
+          "2D या 3D में दो बिंदुओं के बीच दूरी और मध्यबिंदु निकालें। सटीक निर्देशांक, रेखाखंड की लंबाई और 2D चित्र के लिए भिन्न या दशमलव डालें।",
+      },
+      id: {
+        name: "Kalkulator Jarak dan Titik Tengah",
+        description:
+          "Cari jarak dan titik tengah antara dua titik dalam 2D atau 3D. Masukkan pecahan atau desimal untuk koordinat eksak, panjang ruas, dan diagram 2D.",
+      },
+      it: {
+        name: "Calcolatore distanza e punto medio",
+        description:
+          "Trova distanza e punto medio tra due punti in 2D o 3D. Inserisci frazioni o decimali per ottenere coordinate esatte, lunghezza del segmento e diagramma 2D.",
+      },
+      ja: {
+        name: "2点間の距離と中点の計算",
+        description:
+          "2次元または3次元の2点間の距離と中点を求めます。分数や小数を入力し、正確な座標、線分の長さ、2次元図を確認できます。",
+      },
+      ko: {
+        name: "거리와 중점 계산기",
+        description:
+          "2차원 또는 3차원 두 점 사이의 거리와 중점을 구합니다. 분수나 소수를 입력해 정확한 좌표, 선분 길이와 2차원 그림을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Jarak dan Titik Tengah",
+        description:
+          "Cari jarak dan titik tengah antara dua titik dalam 2D atau 3D. Masukkan pecahan atau perpuluhan untuk koordinat tepat, panjang segmen dan rajah 2D.",
+      },
+      nl: {
+        name: "Afstand en middenpunt berekenen",
+        description:
+          "Bereken afstand en middenpunt tussen twee punten in 2D of 3D. Voer breuken of decimalen in voor exacte coördinaten, lijnstuklengte en een 2D-diagram.",
+      },
+      no: {
+        name: "Kalkulator for avstand og midtpunkt",
+        description:
+          "Finn avstand og midtpunkt mellom to punkter i 2D eller 3D. Bruk brøker eller desimaltall for eksakte koordinater, linjestykkets lengde og et 2D-diagram.",
+      },
+      pl: {
+        name: "Kalkulator odległości i środka odcinka",
+        description:
+          "Oblicz odległość i środek między dwoma punktami w 2D lub 3D. Wpisz ułamki lub liczby dziesiętne, aby uzyskać dokładne współrzędne, długość odcinka i diagram 2D.",
+      },
+      pt: {
+        name: "Calculadora de distância e ponto médio",
+        description:
+          "Encontre a distância e o ponto médio entre dois pontos em 2D ou 3D. Digite frações ou decimais para obter coordenadas exatas, comprimento do segmento e diagrama 2D.",
+      },
+      ru: {
+        name: "Калькулятор расстояния и середины отрезка",
+        description:
+          "Найдите расстояние и середину между двумя точками в 2D или 3D. Вводите дроби или десятичные числа для точных координат, длины отрезка и диаграммы 2D.",
+      },
+      sv: {
+        name: "Kalkylator för avstånd och mittpunkt",
+        description:
+          "Beräkna avstånd och mittpunkt mellan två punkter i 2D eller 3D. Ange bråk eller decimaltal för exakta koordinater, sträckans längd och ett 2D-diagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะทางและจุดกึ่งกลาง",
+        description:
+          "หาระยะทางและจุดกึ่งกลางระหว่างสองจุดใน 2 มิติหรือ 3 มิติ ป้อนเศษส่วนหรือทศนิยมเพื่อดูพิกัดที่แน่นอน ความยาวส่วนของเส้นตรงและแผนภาพ 2 มิติ",
+      },
+      tr: {
+        name: "İki Nokta Arası Uzaklık ve Orta Nokta Hesaplama",
+        description:
+          "2B veya 3B’de iki nokta arasındaki uzaklığı ve orta noktayı bulun. Kesir veya ondalık sayı girerek kesin koordinatları, doğru parçası uzunluğunu ve 2B şemayı görün.",
+      },
+      vi: {
+        name: "Máy tính khoảng cách và trung điểm",
+        description:
+          "Tìm khoảng cách và trung điểm giữa hai điểm trong 2D hoặc 3D. Nhập phân số hoặc số thập phân để nhận tọa độ chính xác, độ dài đoạn thẳng và sơ đồ 2D.",
+      },
+      "zh-CN": {
+        name: "距离与中点计算器",
+        description:
+          "计算二维或三维两点之间的距离和中点。输入分数或小数，获得精确坐标、线段长度和二维图示。",
+      },
+      "zh-TW": {
+        name: "距離與中點計算機",
+        description:
+          "計算二維或三維兩點之間的距離和中點。輸入分數或小數，取得精確座標、線段長度和二維圖示。",
+      },
+    },
+  },
+  {
     slug: "djvu-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],

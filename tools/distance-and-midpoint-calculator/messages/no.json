@@ -1,0 +1,16 @@
+{
+  "points": "To punkter",
+  "dimension": "Dimensjoner",
+  "hint": "Skriv inn heltall, desimaltall eller brøker som -3/4.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "invalid": "Skriv inn opptil 40 tegn per koordinat. Bruk tall eller brøker med nevner forskjellig fra null.",
+  "empty": "Fyll ut alle koordinatene for å se resultatene.",
+  "distance": "Avstand",
+  "midpoint": "Midtpunkt",
+  "delta": "Endring fra A til B",
+  "squared": "Kvadrert avstand",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

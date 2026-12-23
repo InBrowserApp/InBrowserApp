@@ -22726,6 +22726,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "distance-and-midpoint-calculator",
+    language: "ar",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "de",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "en",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "es",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "fr",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "he",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "hi",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "id",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "it",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "ja",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "ko",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "ms",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "nl",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "no",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "pl",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "pt",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "ru",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "sv",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "th",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "tr",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "vi",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "distance-and-midpoint-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "djvu-to-pdf-converter",
     language: "ar",
   },
