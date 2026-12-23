@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bilder auswählen",
+  "changeFile": "Bilder hinzufügen",
+  "dropHint": "Oder ein oder mehrere Bilder hier ablegen",
+  "privacy": "Deine Bilder bleiben auf diesem Gerät.",
+  "example": "Zwei Seiten ausprobieren",
+  "pages": "Seiten in Reihenfolge",
+  "remove": "{name} entfernen",
+  "up": "{name} nach oben",
+  "down": "{name} nach unten",
+  "clear": "Alles leeren",
+  "dpi": "Druckauflösung (DPI)",
+  "download": "TIFF herunterladen",
+  "reading": "Seiten werden vorbereitet…",
+  "cancel": "Abbrechen",
+  "limits": "Bis zu 30 Bilder, insgesamt 64 MiB und 48 Megapixel",
+  "limit": "Stapel nicht hinzugefügt. Wähle höchstens 30 Bilder mit insgesamt 64 MiB und 48 Megapixeln.",
+  "invalid": "{name} kann nicht verwendet werden. Wähle ein JPG-, PNG- oder WebP-Einzelbild mit höchstens 16 Megapixeln und 8192 Pixeln pro Seite.",
+  "failed": "Bilder konnten nicht vorbereitet werden. Versuche weniger oder kleinere Dateien.",
+  "note": "Die Seitengröße in Pixeln bleibt gleich. Transparente Bereiche werden weiß."
+}

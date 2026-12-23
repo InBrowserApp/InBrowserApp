@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Afbeeldingen kiezen",
+  "changeFile": "Afbeeldingen toevoegen",
+  "dropHint": "Of sleep hier een of meer afbeeldingen naartoe",
+  "privacy": "Je afbeeldingen blijven op dit apparaat.",
+  "example": "Probeer twee pagina’s",
+  "pages": "Pagina’s op volgorde",
+  "remove": "{name} verwijderen",
+  "up": "{name} omhoog",
+  "down": "{name} omlaag",
+  "clear": "Alles wissen",
+  "dpi": "Afdrukresolutie (DPI)",
+  "download": "TIFF downloaden",
+  "reading": "Pagina’s voorbereiden…",
+  "cancel": "Annuleren",
+  "limits": "Maximaal 30 afbeeldingen, 64 MiB en 48 megapixels totaal",
+  "limit": "Batch niet toegevoegd. Kies maximaal 30 afbeeldingen met samen hoogstens 64 MiB en 48 megapixels.",
+  "invalid": "{name} kan niet worden gebruikt. Kies een stilstaande JPG, PNG of WebP van maximaal 16 megapixels en 8192 pixels per zijde.",
+  "failed": "Afbeeldingen voorbereiden mislukt. Probeer minder of kleinere bestanden.",
+  "note": "Het paginaformaat in pixels blijft gelijk. Transparante delen worden wit."
+}

@@ -2304,6 +2304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görüntüyü TIFF’e Dönüştürme",
+    slug: "image-to-tiff-converter",
+  },
+  {
+    category: "image",
     name: "Görselden WebP'ye Dönüştürücü",
     slug: "image-to-webp-converter",
   },

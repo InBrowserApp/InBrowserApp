@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Görüntü seç",
+  "changeFile": "Görüntü ekle",
+  "dropHint": "Veya buraya bir veya daha fazla görüntü bırakın",
+  "privacy": "Görüntüleriniz bu cihazda kalır.",
+  "example": "İki sayfa deneyin",
+  "pages": "Sırasıyla sayfalar",
+  "remove": "{name} kaldır",
+  "up": "{name} yukarı taşı",
+  "down": "{name} aşağı taşı",
+  "clear": "Tümünü temizle",
+  "dpi": "Baskı çözünürlüğü (DPI)",
+  "download": "TIFF indir",
+  "reading": "Sayfalar hazırlanıyor…",
+  "cancel": "İptal",
+  "limits": "En fazla 30 görüntü, toplam 64 MiB ve 48 megapiksel",
+  "limit": "Grup eklenmedi. Toplamda en fazla 64 MiB ve 48 megapiksel olan en çok 30 görüntü seçin.",
+  "invalid": "{name} kullanılamıyor. En fazla 16 megapiksel ve kenar başına 8192 piksel olan hareketsiz JPG, PNG veya WebP seçin.",
+  "failed": "Görüntüler hazırlanamadı. Daha az veya daha küçük dosya deneyin.",
+  "note": "Sayfanın piksel boyutu değişmez. Saydam alanlar beyaz olur."
+}

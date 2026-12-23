@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de imagen a TIFF",
+  "description": "Convierte imágenes JPG, PNG y WebP a TIFF. Organiza escaneos en un TIFF multipágina, define la resolución de impresión y descarga un archivo comprimido sin pérdida en el navegador."
+}

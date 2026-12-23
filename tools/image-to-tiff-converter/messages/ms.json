@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tambah imej",
+  "dropHint": "Atau letakkan satu atau lebih imej di sini",
+  "privacy": "Imej anda kekal pada peranti ini.",
+  "example": "Cuba dua halaman",
+  "pages": "Halaman mengikut urutan",
+  "remove": "Buang {name}",
+  "up": "Alihkan {name} ke atas",
+  "down": "Alihkan {name} ke bawah",
+  "clear": "Kosongkan semua",
+  "dpi": "Resolusi cetak (DPI)",
+  "download": "Muat turun TIFF",
+  "reading": "Menyediakan halaman…",
+  "cancel": "Batal",
+  "limits": "Sehingga 30 imej, 64 MiB dan 48 megapiksel keseluruhan",
+  "limit": "Kelompok tidak ditambah. Pilih sehingga 30 imej berjumlah maksimum 64 MiB dan 48 megapiksel.",
+  "invalid": "Tidak dapat menggunakan {name}. Pilih JPG, PNG atau WebP pegun sehingga 16 megapiksel dan 8192 piksel setiap sisi.",
+  "failed": "Imej tidak dapat disediakan. Cuba fail lebih sedikit atau lebih kecil.",
+  "note": "Saiz halaman dalam piksel kekal sama. Kawasan lutsinar menjadi putih."
+}

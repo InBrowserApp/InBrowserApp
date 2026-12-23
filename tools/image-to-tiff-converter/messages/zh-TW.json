@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "加入圖片",
+  "dropHint": "或將一張或多張圖片拖放至此",
+  "privacy": "圖片保留在此裝置上。",
+  "example": "試用兩頁範例",
+  "pages": "頁面順序",
+  "remove": "移除 {name}",
+  "up": "上移 {name}",
+  "down": "下移 {name}",
+  "clear": "全部清除",
+  "dpi": "列印解析度（DPI）",
+  "download": "下載 TIFF",
+  "reading": "正在準備頁面…",
+  "cancel": "取消",
+  "limits": "最多 30 張圖片，總計 64 MiB 和 4800 萬像素",
+  "limit": "未加入該批圖片。最多選擇 30 張，總計不超過 64 MiB 和 4800 萬像素。",
+  "invalid": "無法使用 {name}。請選擇不超過 1600 萬像素且每邊不超過 8192 像素的靜態 JPG、PNG 或 WebP。",
+  "failed": "無法準備這些圖片，請嘗試較少或較小的檔案。",
+  "note": "頁面像素尺寸不變，透明區域變為白色。"
+}

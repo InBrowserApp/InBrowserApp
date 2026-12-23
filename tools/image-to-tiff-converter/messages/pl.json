@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz obrazy",
+  "changeFile": "Dodaj obrazy",
+  "dropHint": "Lub upuść tutaj jeden lub więcej obrazów",
+  "privacy": "Obrazy pozostają na tym urządzeniu.",
+  "example": "Wypróbuj dwie strony",
+  "pages": "Strony w kolejności",
+  "remove": "Usuń {name}",
+  "up": "Przesuń {name} w górę",
+  "down": "Przesuń {name} w dół",
+  "clear": "Wyczyść wszystko",
+  "dpi": "Rozdzielczość druku (DPI)",
+  "download": "Pobierz TIFF",
+  "reading": "Przygotowywanie stron…",
+  "cancel": "Anuluj",
+  "limits": "Do 30 obrazów, łącznie 64 MiB i 48 megapikseli",
+  "limit": "Nie dodano partii. Wybierz do 30 obrazów o łącznym rozmiarze do 64 MiB i 48 megapikseli.",
+  "invalid": "Nie można użyć {name}. Wybierz nieruchomy JPG, PNG lub WebP do 16 megapikseli i 8192 pikseli na bok.",
+  "failed": "Nie udało się przygotować obrazów. Spróbuj mniejszej liczby lub mniejszych plików.",
+  "note": "Rozmiar strony w pikselach pozostaje taki sam. Przezroczyste obszary stają się białe."
+}

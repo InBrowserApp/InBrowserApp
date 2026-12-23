@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imágenes",
+  "changeFile": "Añadir imágenes",
+  "dropHint": "O arrastra aquí una o más imágenes",
+  "privacy": "Tus imágenes permanecen en este dispositivo.",
+  "example": "Probar dos páginas",
+  "pages": "Páginas en orden",
+  "remove": "Eliminar {name}",
+  "up": "Subir {name}",
+  "down": "Bajar {name}",
+  "clear": "Borrar todo",
+  "dpi": "Resolución de impresión (DPI)",
+  "download": "Descargar TIFF",
+  "reading": "Preparando páginas…",
+  "cancel": "Cancelar",
+  "limits": "Hasta 30 imágenes, 64 MiB y 48 megapíxeles en total",
+  "limit": "Lote no añadido. Elige hasta 30 imágenes con un total máximo de 64 MiB y 48 megapíxeles.",
+  "invalid": "No se puede usar {name}. Elige un JPG, PNG o WebP estático de hasta 16 megapíxeles y 8192 píxeles por lado.",
+  "failed": "No se pudieron preparar las imágenes. Prueba con menos archivos o más pequeños.",
+  "note": "El tamaño de página en píxeles no cambia. Las zonas transparentes se vuelven blancas."
+}
