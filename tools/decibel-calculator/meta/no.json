@@ -1,0 +1,4 @@
+{
+  "name": "Desibelkalkulator",
+  "description": "Legg sammen lydnivåer i dB eller trekk bakgrunnsstøy fra en måling. Beregn samlet nivå for opptil 20 uavhengige kilder og økningen over den høyeste."
+}

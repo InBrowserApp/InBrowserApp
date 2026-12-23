@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de décibels",
+  "description": "Additionnez des niveaux sonores en dB ou soustrayez le bruit de fond d’une mesure. Combinez jusqu’à 20 sources indépendantes et comparez le résultat à la source la plus forte."
+}

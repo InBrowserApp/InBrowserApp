@@ -1,0 +1,4 @@
+{
+  "name": "Decibelkalkylator",
+  "description": "Addera ljudnivåer i dB eller subtrahera bakgrundsljud från en mätning. Beräkna sammanlagd nivå för upp till 20 oberoende källor och ökningen över den starkaste."
+}

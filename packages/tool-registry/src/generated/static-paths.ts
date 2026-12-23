@@ -21438,6 +21438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "decibel-calculator",
+    language: "ar",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "de",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "en",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "es",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "fr",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "he",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "hi",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "id",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "it",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "ja",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "ko",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "ms",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "nl",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "no",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "pl",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "pt",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "ru",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "sv",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "th",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "tr",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "vi",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "decibel-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "delta-e-2000-calculator",
     language: "ar",
   },

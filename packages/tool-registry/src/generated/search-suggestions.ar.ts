@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "debt-to-income-ratio-calculator",
   },
   {
+    category: "audio",
+    name: "حاسبة الديسيبل",
+    slug: "decibel-calculator",
+  },
+  {
     category: "web",
     name: "حاسبة فروق الألوان ΔE00 على دفعات",
     slug: "delta-e-2000-calculator",
