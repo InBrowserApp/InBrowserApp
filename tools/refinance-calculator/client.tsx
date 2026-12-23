@@ -149,7 +149,7 @@ export default function RefinanceCalculator({
               role="group"
               aria-labelledby={id + loan}
               key={loan}
-              className="row-span-3 grid min-w-0 grid-rows-subgrid gap-3"
+              className="row-span-7 grid min-w-0 grid-rows-subgrid gap-1.5 [&>div]:row-span-3 [&>div]:grid-rows-subgrid"
             >
               <h3 id={id + loan} className="font-medium">
                 {m[loan]}
@@ -180,10 +180,13 @@ export default function RefinanceCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite" className="grid min-w-0 gap-4">
+        <div className="grid min-w-0 gap-4">
           {result && comparisons ? (
             <>
-              <dl className="grid min-w-0 gap-3 rounded-lg bg-muted p-4">
+              <dl
+                aria-live="polite"
+                className="grid min-w-0 gap-3 rounded-lg bg-muted p-4"
+              >
                 {highlights.map((k) => (
                   <div key={k}>
                     <dt className="text-sm text-muted-foreground">

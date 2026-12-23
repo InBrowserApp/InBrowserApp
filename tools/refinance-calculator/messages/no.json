@@ -6,7 +6,7 @@
   "rate": "Årlig rente (%)",
   "remaining": "Måneder igjen",
   "term": "Ny løpetid i måneder",
-  "fee": "Refinansieringskostnader betalt ved oppstart",
+  "fee": "Gebyrer ved oppstart",
   "horizon": "Måneder til salg eller innfrielse",
   "hint": "Bruk én valuta og faste nominelle renter. Oppgi gebyrer betalt kontant. Tomt felt betyr null.",
   "comparison": "Sammenligning av refinansiering",

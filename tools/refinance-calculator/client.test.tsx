@@ -108,3 +108,18 @@ test("updates the break-even label and removes stale results on clear", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("3,591.11")).toBeTruthy()
 })
+
+test("links the term error and restores copying after correction", () => {
+  render(<Calculator messages={m} lang="en" />)
+  const term = screen.getByLabelText(m.term)
+  const copy = () =>
+    screen.getByRole<HTMLButtonElement>("button", { name: m.copy })
+  fireEvent.change(term, { target: { value: "601" } })
+  const error = screen.getByRole("alert")
+  expect(error.textContent).toBe(m.termError)
+  expect(term.getAttribute("aria-describedby")).toBe(error.id)
+  expect(copy().disabled).toBe(true)
+  fireEvent.change(term, { target: { value: "240" } })
+  expect(term.hasAttribute("aria-describedby")).toBe(false)
+  expect(copy().disabled).toBe(false)
+})

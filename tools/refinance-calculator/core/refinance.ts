@@ -90,9 +90,12 @@ export function calculate(input: InputValues, lang: string) {
     if (savings.gte(0)) breakEven = i + 1
   }
   const through = (loan: typeof current) => {
-    const interest = loan.payments
-      .slice(0, horizon)
-      .reduce((total, p) => total.plus(p.interest), new Decimal(0))
+    const interest =
+      horizon >= loan.payments.length
+        ? loan.totalInterest
+        : loan.payments
+            .slice(0, horizon)
+            .reduce((total, p) => total.plus(p.interest), new Decimal(0))
     const balance = loan.payments[horizon - 1]?.balance ?? new Decimal(0)
     return {
       interest,

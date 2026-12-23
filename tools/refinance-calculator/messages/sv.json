@@ -6,7 +6,7 @@
   "rate": "Årlig ränta (%)",
   "remaining": "Månader kvar",
   "term": "Ny löptid i månader",
-  "fee": "Refinansieringskostnader vid start",
+  "fee": "Avgifter vid start",
   "horizon": "Månader till försäljning eller slutbetalning",
   "hint": "Använd en valuta och fasta nominella räntor. Ange avgifter som betalas kontant. Tomt betyder noll.",
   "comparison": "Jämförelse av refinansiering",
