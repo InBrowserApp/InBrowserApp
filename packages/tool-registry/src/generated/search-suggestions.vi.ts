@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính tỷ lệ",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính khoa học trực tuyến",
     slug: "scientific-calculator",
   },

@@ -76178,6 +76178,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "scale-calculator",
+    language: "ar",
+  },
+  {
+    slug: "scale-calculator",
+    language: "de",
+  },
+  {
+    slug: "scale-calculator",
+    language: "en",
+  },
+  {
+    slug: "scale-calculator",
+    language: "es",
+  },
+  {
+    slug: "scale-calculator",
+    language: "fr",
+  },
+  {
+    slug: "scale-calculator",
+    language: "he",
+  },
+  {
+    slug: "scale-calculator",
+    language: "hi",
+  },
+  {
+    slug: "scale-calculator",
+    language: "id",
+  },
+  {
+    slug: "scale-calculator",
+    language: "it",
+  },
+  {
+    slug: "scale-calculator",
+    language: "ja",
+  },
+  {
+    slug: "scale-calculator",
+    language: "ko",
+  },
+  {
+    slug: "scale-calculator",
+    language: "ms",
+  },
+  {
+    slug: "scale-calculator",
+    language: "nl",
+  },
+  {
+    slug: "scale-calculator",
+    language: "no",
+  },
+  {
+    slug: "scale-calculator",
+    language: "pl",
+  },
+  {
+    slug: "scale-calculator",
+    language: "pt",
+  },
+  {
+    slug: "scale-calculator",
+    language: "ru",
+  },
+  {
+    slug: "scale-calculator",
+    language: "sv",
+  },
+  {
+    slug: "scale-calculator",
+    language: "th",
+  },
+  {
+    slug: "scale-calculator",
+    language: "tr",
+  },
+  {
+    slug: "scale-calculator",
+    language: "vi",
+  },
+  {
+    slug: "scale-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "scale-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-calculator",
     language: "ar",
   },

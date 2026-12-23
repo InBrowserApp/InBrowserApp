@@ -1,0 +1,22 @@
+{
+  "find": "Beräkna",
+  "real": "Verklig längd",
+  "drawing": "Längd på ritning",
+  "scale": "Skala",
+  "drawingUnit": "Enhet för ritningslängd",
+  "realUnit": "Enhet för verklig längd",
+  "left": "Ritning eller modell",
+  "right": "Verklig storlek",
+  "hint": "Ange decimaltal eller bråk som 1/4. Utelämna tusentalsavgränsare.",
+  "invalid": "Ange ett positivt tal eller bråk utan tusentalsavgränsare.",
+  "missing": "Ange de två kända måtten för att se resultatet.",
+  "exact": "Exakt värde",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "realFormula": "Ritningslängd × höger sida ÷ vänster sida",
+  "drawingFormula": "Verklig längd × vänster sida ÷ höger sida",
+  "scaleFormula": "Omvandla båda längderna till samma enhet och förkorta förhållandet."
+}

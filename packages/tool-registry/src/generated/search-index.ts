@@ -107243,6 +107243,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "scale-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad", "geo"],
+    icon: "ruler",
+    tags: [
+      "scale calculator",
+      "scale conversion",
+      "scale factor",
+      "map scale",
+      "model scale",
+      "floor plan",
+      "drawing scale",
+      "architectural scale",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقياس الرسم",
+        description:
+          "حوّل بين أطوال الرسم والأطوال الحقيقية للخرائط والمخططات والنماذج. استخرج المقياس من قياسين، واخلط الوحدات المترية والإمبراطورية وأدخل الكسور.",
+      },
+      de: {
+        name: "Maßstabsrechner",
+        description:
+          "Rechne zwischen Zeichnungs- und Reallängen für Karten, Grundrisse und Modelle um. Ermittle den Maßstab aus zwei Längen und verwende metrische und imperiale Einheiten sowie Brüche.",
+      },
+      en: {
+        name: "Scale Calculator",
+        description:
+          "Convert between drawing and real lengths for maps, floor plans and models. Find the scale from two measurements, mix metric and imperial units and enter fractions.",
+      },
+      es: {
+        name: "Calculadora de escala",
+        description:
+          "Convierte longitudes entre dibujos y tamaños reales para mapas, planos y maquetas. Calcula la escala con dos medidas, combina unidades métricas e imperiales e introduce fracciones.",
+      },
+      fr: {
+        name: "Calculateur d’échelle",
+        description:
+          "Convertissez les longueurs entre dessin et réalité pour cartes, plans et maquettes. Trouvez l’échelle à partir de deux mesures, mélangez unités métriques et impériales et saisissez des fractions.",
+      },
+      he: {
+        name: "מחשבון קנה מידה",
+        description:
+          "המירו בין אורך בשרטוט לאורך אמיתי במפות, תוכניות ודגמים. מצאו קנה מידה משתי מידות, שלבו יחידות מטריות ואימפריאליות והזינו שברים.",
+      },
+      hi: {
+        name: "स्केल कैलकुलेटर",
+        description:
+          "नक्शे, फ़्लोर प्लान और मॉडल के चित्र व वास्तविक लंबाई बदलें। दो मापों से स्केल खोजें, मीट्रिक और इम्पीरियल इकाइयाँ मिलाएँ और भिन्न डालें।",
+      },
+      id: {
+        name: "Kalkulator Skala",
+        description:
+          "Konversi panjang gambar dan ukuran sebenarnya untuk peta, denah, dan model. Cari skala dari dua ukuran, gabungkan satuan metrik dan imperial, serta masukkan pecahan.",
+      },
+      it: {
+        name: "Calcolatore di scala",
+        description:
+          "Converti lunghezze tra disegno e realtà per mappe, planimetrie e modelli. Trova la scala da due misure, combina unità metriche e imperiali e inserisci frazioni.",
+      },
+      ja: {
+        name: "縮尺計算機",
+        description:
+          "地図、平面図、模型の長さと実際の長さを換算。2つの測定値から縮尺を求め、メートル法とヤード・ポンド法、分数を使用できます。",
+      },
+      ko: {
+        name: "축척 계산기",
+        description:
+          "지도, 평면도와 모형의 길이와 실제 길이를 변환하세요. 두 측정값으로 축척을 구하고 미터법과 야드파운드법 및 분수를 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Skala",
+        description:
+          "Tukar antara panjang lukisan dan sebenar untuk peta, pelan lantai dan model. Cari skala daripada dua ukuran, gabungkan unit metrik dan imperial serta masukkan pecahan.",
+      },
+      nl: {
+        name: "Schaal berekenen",
+        description:
+          "Reken tussen tekeninglengte en werkelijke lengte voor kaarten, plattegronden en modellen. Bepaal de schaal uit twee maten en combineer metrische en imperiale eenheden en breuken.",
+      },
+      no: {
+        name: "Målestokkalkulator",
+        description:
+          "Regn mellom tegningslengde og virkelig lengde for kart, plantegninger og modeller. Finn målestokken fra to mål og bruk metriske og imperiale enheter og brøker.",
+      },
+      pl: {
+        name: "Kalkulator skali",
+        description:
+          "Przeliczaj długości na rysunku i w rzeczywistości dla map, planów i modeli. Wyznacz skalę z dwóch wymiarów, łącz jednostki metryczne i imperialne oraz używaj ułamków.",
+      },
+      pt: {
+        name: "Calculadora de escala",
+        description:
+          "Converta comprimentos entre desenho e realidade para mapas, plantas e modelos. Encontre a escala com duas medidas, combine unidades métricas e imperiais e informe frações.",
+      },
+      ru: {
+        name: "Калькулятор масштаба",
+        description:
+          "Переводите длину на чертеже в реальную и обратно для карт, планов и моделей. Находите масштаб по двум измерениям, используйте метрические и британские единицы и дроби.",
+      },
+      sv: {
+        name: "Skalkalkylator",
+        description:
+          "Omvandla mellan ritningslängd och verklig längd för kartor, planritningar och modeller. Hitta skalan från två mått och använd metriska och brittiska enheter samt bråk.",
+      },
+      th: {
+        name: "เครื่องคำนวณมาตราส่วน",
+        description:
+          "แปลงความยาวบนแบบกับขนาดจริงสำหรับแผนที่ แปลนและโมเดล หามาตราส่วนจากค่าที่วัดสองค่า ใช้หน่วยเมตริกและอังกฤษร่วมกัน รวมถึงเศษส่วนได้",
+      },
+      tr: {
+        name: "Ölçek Hesaplayıcı",
+        description:
+          "Harita, plan ve modellerde çizim ile gerçek uzunluk arasında dönüşüm yapın. İki ölçüden ölçeği bulun, metrik ve İngiliz birimlerini karıştırın ve kesir girin.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ",
+        description:
+          "Quy đổi chiều dài trên bản vẽ và thực tế cho bản đồ, mặt bằng và mô hình. Tìm tỷ lệ từ hai số đo, kết hợp đơn vị mét và Anh, nhập phân số.",
+      },
+      "zh-CN": {
+        name: "比例尺计算器",
+        description:
+          "换算地图、平面图和模型的图上长度与实际长度。根据两个测量值求比例尺，支持混用公制、英制单位和分数。",
+      },
+      "zh-TW": {
+        name: "比例尺計算機",
+        description:
+          "換算地圖、平面圖和模型的圖上長度與實際長度。根據兩個測量值求比例尺，支援混用公制、英制單位和分數。",
+      },
+    },
+  },
+  {
     slug: "scientific-calculator",
     category: "math",
     secondaryCategories: ["science"],

@@ -1,0 +1,22 @@
+{
+  "find": "Hesapla",
+  "real": "Gerçek uzunluk",
+  "drawing": "Çizim uzunluğu",
+  "scale": "Ölçek",
+  "drawingUnit": "Çizim uzunluğu birimi",
+  "realUnit": "Gerçek uzunluk birimi",
+  "left": "Çizim veya model",
+  "right": "Gerçek boyut",
+  "hint": "1/4 gibi ondalık sayı veya kesir girin. Binlik ayırıcı kullanmayın.",
+  "invalid": "Binlik ayırıcı olmadan pozitif sayı veya kesir girin.",
+  "missing": "Sonucu görmek için bilinen iki ölçüyü girin.",
+  "exact": "Tam değer",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "realFormula": "Çizim uzunluğu × sağ taraf ÷ sol taraf",
+  "drawingFormula": "Gerçek uzunluk × sol taraf ÷ sağ taraf",
+  "scaleFormula": "İki uzunluğu aynı birime dönüştürün, ardından oranı sadeleştirin."
+}

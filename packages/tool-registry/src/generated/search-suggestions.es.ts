@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de escala",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora científica",
     slug: "scientific-calculator",
   },

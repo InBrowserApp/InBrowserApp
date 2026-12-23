@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "比例尺計算機",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "線上科學計算機",
     slug: "scientific-calculator",
   },

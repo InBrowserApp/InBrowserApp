@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון קנה מידה",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון מדעי",
     slug: "scientific-calculator",
   },

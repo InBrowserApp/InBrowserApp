@@ -1,0 +1,22 @@
+{
+  "find": "Calcular",
+  "real": "Longitud real",
+  "drawing": "Longitud del dibujo",
+  "scale": "Escala",
+  "drawingUnit": "Unidad de longitud del dibujo",
+  "realUnit": "Unidad de longitud real",
+  "left": "Dibujo o maqueta",
+  "right": "Tamaño real",
+  "hint": "Introduce decimales o fracciones como 1/4. Omite los separadores de miles.",
+  "invalid": "Introduce un número positivo o una fracción sin separadores de miles.",
+  "missing": "Introduce las dos medidas conocidas para ver el resultado.",
+  "exact": "Valor exacto",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "realFormula": "Longitud del dibujo × lado derecho ÷ lado izquierdo",
+  "drawingFormula": "Longitud real × lado izquierdo ÷ lado derecho",
+  "scaleFormula": "Convierte ambas longitudes a la misma unidad y simplifica la razón."
+}

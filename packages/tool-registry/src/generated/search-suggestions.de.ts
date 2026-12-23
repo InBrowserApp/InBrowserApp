@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Maßstabsrechner",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "Wissenschaftlicher Taschenrechner",
     slug: "scientific-calculator",
   },

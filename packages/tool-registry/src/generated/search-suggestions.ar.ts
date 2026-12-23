@@ -4144,6 +4144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مقياس الرسم",
+    slug: "scale-calculator",
+  },
+  {
+    category: "math",
     name: "آلة حاسبة علمية",
     slug: "scientific-calculator",
   },

@@ -1,0 +1,22 @@
+{
+  "find": "Oblicz",
+  "real": "Długość rzeczywista",
+  "drawing": "Długość na rysunku",
+  "scale": "Skala",
+  "drawingUnit": "Jednostka długości na rysunku",
+  "realUnit": "Jednostka długości rzeczywistej",
+  "left": "Rysunek lub model",
+  "right": "Rozmiar rzeczywisty",
+  "hint": "Wpisz liczby dziesiętne lub ułamki, np. 1/4. Pomiń separatory tysięcy.",
+  "invalid": "Wpisz liczbę dodatnią lub ułamek bez separatorów tysięcy.",
+  "missing": "Wpisz dwa znane wymiary, aby zobaczyć wynik.",
+  "exact": "Wartość dokładna",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "realFormula": "Długość na rysunku × prawa strona ÷ lewa strona",
+  "drawingFormula": "Długość rzeczywista × lewa strona ÷ prawa strona",
+  "scaleFormula": "Przelicz obie długości na tę samą jednostkę, a następnie uprość stosunek."
+}

@@ -835,6 +835,7 @@
     "@tool/savings-goal-calculator": "workspace:*",
     "@tool/sbom-diff": "workspace:*",
     "@tool/sbom-license-report": "workspace:*",
+    "@tool/scale-calculator": "workspace:*",
     "@tool/scientific-calculator": "workspace:*",
     "@tool/scientific-figure-panel-maker": "workspace:*",
     "@tool/scientific-notation-converter": "workspace:*",
