@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "pdf",
+    name: "Dividir páginas PDF ao meio",
+    slug: "split-pdf-pages-in-half",
+  },
+  {
     category: "spreadsheet",
     name: "Exportador de dados do Excel e Apple Numbers",
     slug: "spreadsheet-data-export",

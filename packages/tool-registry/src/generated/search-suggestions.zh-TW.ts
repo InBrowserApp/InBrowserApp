@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "pdf",
+    name: "將 PDF 頁面一分為二",
+    slug: "split-pdf-pages-in-half",
+  },
+  {
     category: "spreadsheet",
     name: "Excel 與 Apple Numbers 資料匯出工具",
     slug: "spreadsheet-data-export",

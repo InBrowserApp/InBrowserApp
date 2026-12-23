@@ -79950,6 +79950,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "split-pdf-pages-in-half",
+    language: "ar",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "de",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "en",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "es",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "fr",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "he",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "hi",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "id",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "it",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "ja",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "ko",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "ms",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "nl",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "no",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "pl",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "pt",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "ru",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "sv",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "th",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "tr",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "vi",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "zh-CN",
+  },
+  {
+    slug: "split-pdf-pages-in-half",
+    language: "zh-TW",
+  },
+  {
     slug: "spreadsheet-data-export",
     language: "ar",
   },
