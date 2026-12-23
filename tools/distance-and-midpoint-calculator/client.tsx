@@ -15,7 +15,10 @@ function Plot({ dx, dy }: { dx: number; dy: number }) {
   const scale = Math.min(112 / Math.abs(dx), 64 / Math.abs(dy))
   const x = dx * scale,
     y = -dy * scale
+  // Put the labels on the side opposite the dashed corner (x, -y).
   const steep = Math.abs(y) > Math.abs(x)
+  const labelX = steep ? (x > 0 ? -18 : 18) : 0
+  const labelY = steep ? 5 : y > 0 ? 21 : -12
   return (
     <svg
       viewBox="-160 -96 320 192"
@@ -48,7 +51,7 @@ function Plot({ dx, dy }: { dx: number; dy: number }) {
                   sign === 0 ? "fill-sky-700 dark:fill-sky-400" : undefined
                 }
               />
-              <text x={steep ? 18 : 0} y={steep ? 5 : -12}>
+              <text x={labelX} y={labelY}>
                 {label}
               </text>
             </g>
@@ -72,12 +75,14 @@ export default function DistanceAndMidpointCalculator({
   const first = useRef<HTMLInputElement>(null)
   const hint = useId()
   const indices = dimension === 2 ? [0, 1, 3, 4] : [0, 1, 2, 3, 4, 5]
-  const empty = indices.every((i) => !values[i])
   const points = indices.map((i) => coordinate(values[i]!, lang))
+  const empty = points.every((point) => point === null)
   const invalid = points.includes("invalid")
   const result = solve(points, lang)
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = result
-    ? outputs.map((key) => m[key] + ": " + result[key]).join("\n")
+    ? outputs.map((key) => m[key] + ": " + isolate(result[key])).join("\n")
     : ""
   return (
     <fieldset
@@ -123,7 +128,6 @@ export default function DistanceAndMidpointCalculator({
                 className="h-11 min-w-0 font-mono"
                 autoComplete="off"
                 spellCheck={false}
-                placeholder={empty ? example[i] : undefined}
                 aria-invalid={points[j] === "invalid"}
                 aria-describedby={
                   points[j] === "invalid" ? hint + "-error" : hint
@@ -206,7 +210,7 @@ export default function DistanceAndMidpointCalculator({
           />
         )}
       </div>
-      {result && dimension === 2 && result.squared !== "0" && (
+      {result && dimension === 2 && result.offsets.some((v) => v !== 0) && (
         <div className="md:col-span-2">
           <Plot dx={result.offsets[0]!} dy={result.offsets[1]!} />
         </div>

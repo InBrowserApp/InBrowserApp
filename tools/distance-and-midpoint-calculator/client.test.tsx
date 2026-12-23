@@ -1,5 +1,5 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import Calculator from "./client"
 import { coordinate, solve } from "./core/segment"
 import m from "./messages/en.json"
@@ -67,4 +67,23 @@ test("discards hidden axis errors and handles coincident and vertical points", (
   edit("z₂", "\u202e3")
   expect(screen.getByDisplayValue("3")).toBeTruthy()
   expect(screen.getByText("(2, 4, 3/2)")).toBeTruthy()
+})
+test("keeps negative fractional coordinates together when copying in RTL", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  try {
+    render(<Calculator lang="he" messages={m} />)
+    const edit = (name: string, value: string) =>
+      fireEvent.change(screen.getByLabelText(name), { target: { value } })
+    edit("x₂", "0")
+    edit("y₂", "8")
+    edit("y₂", "1")
+    fireEvent.click(screen.getByText(m.copy))
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("\u2066(-1/2, 3/2)\u2069")
+    )
+    await screen.findByText(m.copied)
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })
