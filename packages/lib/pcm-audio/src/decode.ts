@@ -1,4 +1,4 @@
-const rate = 48000
+export const shortAudioRate = 48000
 
 export async function decodeShortAudio(file: File) {
   if (file.size > 64 * 1024 * 1024) return "unsupported"
@@ -16,9 +16,9 @@ export async function decodeShortAudio(file: File) {
   } finally {
     URL.revokeObjectURL(url)
   }
-  const context = new OfflineAudioContext(1, 1, rate)
+  const context = new OfflineAudioContext(1, 1, shortAudioRate)
   const audio = await context.decodeAudioData(await file.arrayBuffer())
-  if (audio.numberOfChannels > 2 || audio.length > rate * 300)
+  if (audio.numberOfChannels > 2 || audio.length > shortAudioRate * 300)
     return "unsupported"
   return audio
 }

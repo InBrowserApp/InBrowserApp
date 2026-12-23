@@ -27,3 +27,14 @@ it("attenuates, reports silence and rejects invalid samples", async () => {
   expect(run(0)).toBe("silent")
   expect(() => run(NaN)).toThrow("Invalid samples")
 })
+it("reduces an over-range decoded peak even at zero requested gain", async () => {
+  const result = adjust({
+    channels: [new Float32Array([1.25, -0.625])],
+    gain: 0,
+  })
+  if (result === "silent") throw new Error()
+  expect(result.applied).toBeCloseTo(-1.9382, 4)
+  const samples = new DataView(await result.output.arrayBuffer())
+  expect(samples.getInt16(44, true)).toBe(32767)
+  expect(samples.getInt16(46, true)).toBe(-16384)
+})

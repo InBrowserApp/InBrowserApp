@@ -16,7 +16,7 @@
   "unsupported": "Choose a mono or stereo recording up to 5 minutes and 64 MiB.",
   "gain": "Volume change",
   "actual": "Applied gain",
-  "limited": "The boost was limited to prevent sample clipping.",
+  "limited": "Gain was reduced to prevent sample clipping.",
   "silent": "This recording is silent. Raising the volume cannot restore missing sound.",
   "hint": "Positive values raise the volume. Negative values lower it."
 }

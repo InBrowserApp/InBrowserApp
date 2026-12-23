@@ -1,4 +1,5 @@
-import { encodeWav } from "@workspace/pcm-audio"
+import { shortAudioRate as rate } from "@workspace/pcm-audio/decode"
+import { encodeWav, samplePeak } from "@workspace/pcm-audio"
 
 export const bands = [80, 250, 1000, 4000, 10000]
 export const presets = {
@@ -7,7 +8,6 @@ export const presets = {
   voice: [-4, -3, 1, 3, 0],
   treble: [0, 0, 0, 2, 5],
 }
-const rate = 48000
 
 export { decodeShortAudio as decode } from "@workspace/pcm-audio/decode"
 
@@ -37,12 +37,7 @@ export async function equalize(audio: AudioBuffer, gains: number[]) {
 }
 
 export function exportWav(channels: Float32Array[]) {
-  let peak = 0
-  for (const channel of channels) {
-    for (let i = 0; i < channel.length; i++)
-      peak = Math.max(peak, Math.abs(channel[i]!))
-  }
-  if (!Number.isFinite(peak)) throw new Error("Invalid samples")
+  const peak = samplePeak(channels)
   const reduction = peak > 1 ? 1 + 20 * Math.log10(peak) : 0
   const output = new Blob([encodeWav(channels, rate, -reduction)], {
     type: "audio/wav",

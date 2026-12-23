@@ -145,7 +145,7 @@ function Editor({
           <p className="text-sm text-muted-foreground">{m.hint}</p>
           <Button
             className="h-auto min-h-11 whitespace-normal sm:w-fit"
-            disabled={busy}
+            disabled={busy || typeof result === "object"}
             onClick={apply}
           >
             {busy ? m.processing : m.apply}

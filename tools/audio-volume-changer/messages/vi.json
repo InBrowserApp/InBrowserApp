@@ -16,7 +16,7 @@
   "unsupported": "Chọn bản ghi mono hoặc stereo tối đa 5 phút và 64 MiB.",
   "gain": "Thay đổi âm lượng",
   "actual": "Mức gain đã áp dụng",
-  "limited": "Mức tăng đã được giới hạn để tránh cắt đỉnh mẫu.",
+  "limited": "Đã giảm độ lợi để tránh cắt đỉnh mẫu.",
   "silent": "Bản ghi này im lặng. Tăng âm lượng không thể khôi phục âm thanh bị thiếu.",
   "hint": "Giá trị dương tăng âm lượng, giá trị âm giảm âm lượng."
 }

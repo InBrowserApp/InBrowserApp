@@ -42,11 +42,14 @@ it("shows applied gain, preserves the same selection and removes stale downloads
   vi.mocked(decode).mockResolvedValue(audio)
   setup()
   fireEvent.click(screen.getByText(m.example))
-  const apply = await screen.findByText(m.apply)
+  const apply = await screen.findByRole<HTMLButtonElement>("button", {
+    name: m.apply,
+  })
   fireEvent.click(apply)
   expect((await screen.findByRole("link")).getAttribute("download")).toBe(
     "chime-volume.wav"
   )
+  expect(apply.disabled).toBe(true)
   expect(postMessage).toHaveBeenCalledWith({
     channels: [expect.any(Float32Array)],
     gain: 6,
@@ -57,8 +60,10 @@ it("shows applied gain, preserves the same selection and removes stale downloads
   expect(screen.getByRole("link")).toBeTruthy()
   fireEvent.change(screen.getByRole("slider"), { target: { value: "-2.5" } })
   expect(screen.queryByRole("link")).toBeNull()
+  expect(apply.disabled).toBe(false)
   fireEvent.click(apply)
   expect(screen.queryByText(m.limited, { exact: false })).toBeNull()
+  fireEvent.click(screen.getByRole("button", { name: "0 dB" }))
   vi.stubGlobal("Worker", undefined)
   fireEvent.click(apply)
   await screen.findByText(m.error)

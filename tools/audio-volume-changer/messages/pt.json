@@ -16,7 +16,7 @@
   "unsupported": "Escolha uma gravação mono ou estéreo de até 5 minutos e 64 MiB.",
   "gain": "Alteração de volume",
   "actual": "Ganho aplicado",
-  "limited": "O aumento foi limitado para evitar clipping das amostras.",
+  "limited": "O ganho foi reduzido para evitar o clipping das amostras.",
   "silent": "Esta gravação está silenciosa. Aumentar o volume não pode recuperar som ausente.",
   "hint": "Valores positivos aumentam o volume. Valores negativos o reduzem."
 }

@@ -16,7 +16,7 @@
   "unsupported": "Scegli una registrazione mono o stereo fino a 5 minuti e 64 MiB.",
   "gain": "Modifica volume",
   "actual": "Guadagno applicato",
-  "limited": "L’aumento è stato limitato per evitare il clipping dei campioni.",
+  "limited": "Il guadagno è stato ridotto per evitare il clipping dei campioni.",
   "silent": "Questa registrazione è silenziosa. Aumentare il volume non può ripristinare suoni assenti.",
   "hint": "I valori positivi alzano il volume. Quelli negativi lo abbassano."
 }

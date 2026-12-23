@@ -16,7 +16,7 @@
   "unsupported": "Pilih rakaman mono atau stereo sehingga 5 minit dan 64 MiB.",
   "gain": "Perubahan kelantangan",
   "actual": "Gandaan yang digunakan",
-  "limited": "Peningkatan dihadkan untuk mengelakkan pemotongan sampel.",
+  "limited": "Gandaan dikurangkan untuk mengelakkan pemotongan sampel.",
   "silent": "Rakaman ini senyap. Menaikkan kelantangan tidak dapat mengembalikan bunyi yang hilang.",
   "hint": "Nilai positif menaikkan kelantangan. Nilai negatif menurunkannya."
 }

@@ -16,7 +16,7 @@
   "unsupported": "Choisissez un enregistrement mono ou stéréo de 5 minutes et 64 Mio maximum.",
   "gain": "Modification du volume",
   "actual": "Gain appliqué",
-  "limited": "L’amplification a été limitée pour éviter l’écrêtage des échantillons.",
+  "limited": "Le gain a été réduit pour éviter l’écrêtage des échantillons.",
   "silent": "Cet enregistrement est silencieux. Augmenter le volume ne peut pas restaurer un son absent.",
   "hint": "Les valeurs positives augmentent le volume. Les valeurs négatives le réduisent."
 }
