@@ -1,0 +1,4 @@
+{
+  "name": "Überstundenlohn berechnen",
+  "description": "Berechne wöchentlichen Bruttolohn, reguläre Stunden, Überstunden und den enthaltenen Zuschlag. Lege Stundenlohn, Wochengrenze und Faktor fest."
+}

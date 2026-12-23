@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "finance",
+    name: "Kalkulator Upah Lembur",
+    slug: "overtime-pay-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Cat",
     slug: "paint-calculator",

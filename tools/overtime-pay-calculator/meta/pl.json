@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator płacy za nadgodziny",
+  "description": "Oblicz tygodniową płacę brutto, zwykłe godziny, nadgodziny i zawarty w płacy dodatkowy dodatek. Ustaw stawkę godzinową, próg i mnożnik."
+}

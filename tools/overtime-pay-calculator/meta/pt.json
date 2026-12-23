@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de horas extras",
+  "description": "Calcule o salário bruto semanal, as horas normais e extras e o adicional já incluído no pagamento das horas extras. Defina o valor por hora, o limite semanal e o multiplicador."
+}

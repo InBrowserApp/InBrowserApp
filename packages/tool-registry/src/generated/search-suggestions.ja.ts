@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "finance",
+    name: "残業代計算機",
+    slug: "overtime-pay-calculator",
+  },
+  {
     category: "math",
     name: "塗料の必要量計算機",
     slug: "paint-calculator",
