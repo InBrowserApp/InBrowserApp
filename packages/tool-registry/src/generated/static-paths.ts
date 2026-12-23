@@ -73142,6 +73142,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "refinance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "de",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "en",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "es",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "he",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "id",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "it",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "no",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "th",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "refinance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "refresh-rate-test",
     language: "ar",
   },

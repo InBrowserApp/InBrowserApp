@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "recipe-scaler",
   },
   {
+    category: "finance",
+    name: "贷款再融资计算器",
+    slug: "refinance-calculator",
+  },
+  {
     category: "device",
     name: "屏幕刷新率测试",
     slug: "refresh-rate-test",

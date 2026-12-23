@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "recipe-scaler",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pembiayaan Semula",
+    slug: "refinance-calculator",
+  },
+  {
     category: "device",
     name: "Ujian Kadar Segar Semula Skrin",
     slug: "refresh-rate-test",
