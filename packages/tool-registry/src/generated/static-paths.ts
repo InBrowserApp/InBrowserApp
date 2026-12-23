@@ -63666,6 +63666,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "overtime-pay-calculator",
+    language: "ar",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "de",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "en",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "es",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "fr",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "he",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "hi",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "id",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "it",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "ja",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "ko",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "ms",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "nl",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "no",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "pl",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "pt",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "ru",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "sv",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "th",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "tr",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "vi",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "overtime-pay-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "paint-calculator",
     language: "ar",
   },

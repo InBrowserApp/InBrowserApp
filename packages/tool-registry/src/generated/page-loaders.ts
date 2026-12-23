@@ -854,6 +854,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "orbital-diagram-practice": () =>
     import("@tool/orbital-diagram-practice/page"),
   "osm-pbf-preview": () => import("@tool/osm-pbf-preview/page"),
+  "overtime-pay-calculator": () => import("@tool/overtime-pay-calculator/page"),
   "paint-calculator": () => import("@tool/paint-calculator/page"),
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),
   "password-strength-checker": () =>

@@ -91952,6 +91952,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer"],
   },
   {
+    slug: "overtime-pay-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "banknote",
+    tags: [
+      "overtime pay calculator",
+      "overtime hours",
+      "time and a half",
+      "double time",
+      "weekly pay",
+      "hourly wage",
+      "gross pay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أجر العمل الإضافي",
+        description:
+          "احسب الأجر الأسبوعي الإجمالي والساعات العادية والإضافية والعلاوة الإضافية المدرجة في أجر العمل الإضافي. حدد أجر الساعة والحد الأسبوعي والمضاعف.",
+      },
+      de: {
+        name: "Überstundenlohn berechnen",
+        description:
+          "Berechne wöchentlichen Bruttolohn, reguläre Stunden, Überstunden und den enthaltenen Zuschlag. Lege Stundenlohn, Wochengrenze und Faktor fest.",
+      },
+      en: {
+        name: "Overtime Pay Calculator",
+        description:
+          "Calculate weekly gross pay, regular and overtime hours, and the extra premium included in overtime pay. Set your hourly rate, weekly threshold and pay multiplier.",
+      },
+      es: {
+        name: "Calculadora de horas extra",
+        description:
+          "Calcula el salario bruto semanal, las horas ordinarias y extra, y el recargo ya incluido en el pago de horas extra. Define la tarifa por hora, el umbral semanal y el multiplicador.",
+      },
+      fr: {
+        name: "Calculateur d’heures supplémentaires",
+        description:
+          "Calculez le salaire hebdomadaire brut, les heures normales et supplémentaires et la majoration déjà incluse. Définissez le taux horaire, le seuil hebdomadaire et le multiplicateur.",
+      },
+      he: {
+        name: "מחשבון שכר שעות נוספות",
+        description:
+          "חשבו שכר שבועי ברוטו, שעות רגילות ונוספות ואת התוספת הכלולה בשכר השעות הנוספות. הגדירו שכר שעתי, סף שבועי ומכפיל.",
+      },
+      hi: {
+        name: "ओवरटाइम वेतन कैलकुलेटर",
+        description:
+          "साप्ताहिक सकल वेतन, नियमित और ओवरटाइम घंटे तथा ओवरटाइम वेतन में शामिल अतिरिक्त प्रीमियम निकालें। प्रति घंटा दर, साप्ताहिक सीमा और गुणक सेट करें।",
+      },
+      id: {
+        name: "Kalkulator Upah Lembur",
+        description:
+          "Hitung upah bruto mingguan, jam reguler dan lembur, serta premi tambahan yang termasuk dalam upah lembur. Atur tarif per jam, ambang mingguan, dan pengali.",
+      },
+      it: {
+        name: "Calcolatore straordinari",
+        description:
+          "Calcola la paga lorda settimanale, le ore ordinarie e straordinarie e la maggiorazione già inclusa. Imposta tariffa oraria, soglia settimanale e moltiplicatore.",
+      },
+      ja: {
+        name: "残業代計算機",
+        description:
+          "週の総支給額、通常・残業時間、残業代に含まれる割増分を計算。時給、週の基準時間、割増倍率を設定できます。",
+      },
+      ko: {
+        name: "초과근무 수당 계산기",
+        description:
+          "주간 세전 급여, 정규 및 초과근무 시간과 초과근무 수당에 포함된 추가 가산액을 계산합니다. 시급, 주간 기준과 배율을 설정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Kerja Lebih Masa",
+        description:
+          "Kira gaji kasar mingguan, jam biasa dan lebih masa serta premium tambahan yang termasuk dalam bayaran lebih masa. Tetapkan kadar sejam, ambang mingguan dan pengganda.",
+      },
+      nl: {
+        name: "Overwerkloon berekenen",
+        description:
+          "Bereken bruto weekloon, normale uren, overuren en de inbegrepen extra toeslag. Stel uurloon, weekgrens en loonfactor in.",
+      },
+      no: {
+        name: "Beregn overtidslønn",
+        description:
+          "Beregn brutto ukelønn, vanlige timer, overtidstimer og ekstra tillegget som inngår. Angi timelønn, ukegrense og lønnsfaktor.",
+      },
+      pl: {
+        name: "Kalkulator płacy za nadgodziny",
+        description:
+          "Oblicz tygodniową płacę brutto, zwykłe godziny, nadgodziny i zawarty w płacy dodatkowy dodatek. Ustaw stawkę godzinową, próg i mnożnik.",
+      },
+      pt: {
+        name: "Calculadora de horas extras",
+        description:
+          "Calcule o salário bruto semanal, as horas normais e extras e o adicional já incluído no pagamento das horas extras. Defina o valor por hora, o limite semanal e o multiplicador.",
+      },
+      ru: {
+        name: "Калькулятор оплаты сверхурочных",
+        description:
+          "Рассчитайте валовую недельную оплату, обычные и сверхурочные часы и включённую дополнительную надбавку. Укажите почасовую ставку, недельный порог и множитель.",
+      },
+      sv: {
+        name: "Beräkna övertidslön",
+        description:
+          "Beräkna bruttolön per vecka, vanliga timmar, övertid och det extra tillägg som ingår. Ange timlön, veckogräns och lönefaktor.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าล่วงเวลา",
+        description:
+          "คำนวณค่าจ้างรวมรายสัปดาห์ ชั่วโมงปกติและล่วงเวลา รวมถึงส่วนเพิ่มที่รวมอยู่ในค่าล่วงเวลา กำหนดค่าจ้างรายชั่วโมง เกณฑ์รายสัปดาห์และตัวคูณ",
+      },
+      tr: {
+        name: "Fazla Mesai Ücreti Hesaplama",
+        description:
+          "Haftalık brüt ücreti, normal ve fazla mesai saatlerini ve fazla mesai ücretine dahil ek ödemeyi hesaplayın. Saatlik ücreti, haftalık sınırı ve çarpanı belirleyin.",
+      },
+      vi: {
+        name: "Máy tính tiền làm thêm giờ",
+        description:
+          "Tính lương gộp hàng tuần, giờ thường, giờ làm thêm và phần phụ trội đã có trong tiền làm thêm. Đặt lương giờ, ngưỡng tuần và hệ số trả.",
+      },
+      "zh-CN": {
+        name: "加班工资计算器",
+        description:
+          "计算每周税前工资、正常和加班工时，以及已包含在加班工资中的额外加成。可设置时薪、每周门槛和加班倍数。",
+      },
+      "zh-TW": {
+        name: "加班費計算機",
+        description:
+          "計算每週稅前工資、正常和加班工時，以及已包含在加班費中的額外加成。可設定時薪、每週門檻和加班倍數。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "hourly-to-salary-calculator",
+      "time-adder",
+      "percentage-change-calculator",
+    ],
+  },
+  {
     slug: "paint-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
@@ -232658,6 +232796,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["geojson-viewer"],
+  },
+  "overtime-pay-calculator": {
+    slug: "overtime-pay-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "banknote",
+    tags: [
+      "overtime pay calculator",
+      "overtime hours",
+      "time and a half",
+      "double time",
+      "weekly pay",
+      "hourly wage",
+      "gross pay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أجر العمل الإضافي",
+        description:
+          "احسب الأجر الأسبوعي الإجمالي والساعات العادية والإضافية والعلاوة الإضافية المدرجة في أجر العمل الإضافي. حدد أجر الساعة والحد الأسبوعي والمضاعف.",
+      },
+      de: {
+        name: "Überstundenlohn berechnen",
+        description:
+          "Berechne wöchentlichen Bruttolohn, reguläre Stunden, Überstunden und den enthaltenen Zuschlag. Lege Stundenlohn, Wochengrenze und Faktor fest.",
+      },
+      en: {
+        name: "Overtime Pay Calculator",
+        description:
+          "Calculate weekly gross pay, regular and overtime hours, and the extra premium included in overtime pay. Set your hourly rate, weekly threshold and pay multiplier.",
+      },
+      es: {
+        name: "Calculadora de horas extra",
+        description:
+          "Calcula el salario bruto semanal, las horas ordinarias y extra, y el recargo ya incluido en el pago de horas extra. Define la tarifa por hora, el umbral semanal y el multiplicador.",
+      },
+      fr: {
+        name: "Calculateur d’heures supplémentaires",
+        description:
+          "Calculez le salaire hebdomadaire brut, les heures normales et supplémentaires et la majoration déjà incluse. Définissez le taux horaire, le seuil hebdomadaire et le multiplicateur.",
+      },
+      he: {
+        name: "מחשבון שכר שעות נוספות",
+        description:
+          "חשבו שכר שבועי ברוטו, שעות רגילות ונוספות ואת התוספת הכלולה בשכר השעות הנוספות. הגדירו שכר שעתי, סף שבועי ומכפיל.",
+      },
+      hi: {
+        name: "ओवरटाइम वेतन कैलकुलेटर",
+        description:
+          "साप्ताहिक सकल वेतन, नियमित और ओवरटाइम घंटे तथा ओवरटाइम वेतन में शामिल अतिरिक्त प्रीमियम निकालें। प्रति घंटा दर, साप्ताहिक सीमा और गुणक सेट करें।",
+      },
+      id: {
+        name: "Kalkulator Upah Lembur",
+        description:
+          "Hitung upah bruto mingguan, jam reguler dan lembur, serta premi tambahan yang termasuk dalam upah lembur. Atur tarif per jam, ambang mingguan, dan pengali.",
+      },
+      it: {
+        name: "Calcolatore straordinari",
+        description:
+          "Calcola la paga lorda settimanale, le ore ordinarie e straordinarie e la maggiorazione già inclusa. Imposta tariffa oraria, soglia settimanale e moltiplicatore.",
+      },
+      ja: {
+        name: "残業代計算機",
+        description:
+          "週の総支給額、通常・残業時間、残業代に含まれる割増分を計算。時給、週の基準時間、割増倍率を設定できます。",
+      },
+      ko: {
+        name: "초과근무 수당 계산기",
+        description:
+          "주간 세전 급여, 정규 및 초과근무 시간과 초과근무 수당에 포함된 추가 가산액을 계산합니다. 시급, 주간 기준과 배율을 설정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Kerja Lebih Masa",
+        description:
+          "Kira gaji kasar mingguan, jam biasa dan lebih masa serta premium tambahan yang termasuk dalam bayaran lebih masa. Tetapkan kadar sejam, ambang mingguan dan pengganda.",
+      },
+      nl: {
+        name: "Overwerkloon berekenen",
+        description:
+          "Bereken bruto weekloon, normale uren, overuren en de inbegrepen extra toeslag. Stel uurloon, weekgrens en loonfactor in.",
+      },
+      no: {
+        name: "Beregn overtidslønn",
+        description:
+          "Beregn brutto ukelønn, vanlige timer, overtidstimer og ekstra tillegget som inngår. Angi timelønn, ukegrense og lønnsfaktor.",
+      },
+      pl: {
+        name: "Kalkulator płacy za nadgodziny",
+        description:
+          "Oblicz tygodniową płacę brutto, zwykłe godziny, nadgodziny i zawarty w płacy dodatkowy dodatek. Ustaw stawkę godzinową, próg i mnożnik.",
+      },
+      pt: {
+        name: "Calculadora de horas extras",
+        description:
+          "Calcule o salário bruto semanal, as horas normais e extras e o adicional já incluído no pagamento das horas extras. Defina o valor por hora, o limite semanal e o multiplicador.",
+      },
+      ru: {
+        name: "Калькулятор оплаты сверхурочных",
+        description:
+          "Рассчитайте валовую недельную оплату, обычные и сверхурочные часы и включённую дополнительную надбавку. Укажите почасовую ставку, недельный порог и множитель.",
+      },
+      sv: {
+        name: "Beräkna övertidslön",
+        description:
+          "Beräkna bruttolön per vecka, vanliga timmar, övertid och det extra tillägg som ingår. Ange timlön, veckogräns och lönefaktor.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าล่วงเวลา",
+        description:
+          "คำนวณค่าจ้างรวมรายสัปดาห์ ชั่วโมงปกติและล่วงเวลา รวมถึงส่วนเพิ่มที่รวมอยู่ในค่าล่วงเวลา กำหนดค่าจ้างรายชั่วโมง เกณฑ์รายสัปดาห์และตัวคูณ",
+      },
+      tr: {
+        name: "Fazla Mesai Ücreti Hesaplama",
+        description:
+          "Haftalık brüt ücreti, normal ve fazla mesai saatlerini ve fazla mesai ücretine dahil ek ödemeyi hesaplayın. Saatlik ücreti, haftalık sınırı ve çarpanı belirleyin.",
+      },
+      vi: {
+        name: "Máy tính tiền làm thêm giờ",
+        description:
+          "Tính lương gộp hàng tuần, giờ thường, giờ làm thêm và phần phụ trội đã có trong tiền làm thêm. Đặt lương giờ, ngưỡng tuần và hệ số trả.",
+      },
+      "zh-CN": {
+        name: "加班工资计算器",
+        description:
+          "计算每周税前工资、正常和加班工时，以及已包含在加班工资中的额外加成。可设置时薪、每周门槛和加班倍数。",
+      },
+      "zh-TW": {
+        name: "加班費計算機",
+        description:
+          "計算每週稅前工資、正常和加班工時，以及已包含在加班費中的額外加成。可設定時薪、每週門檻和加班倍數。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "hourly-to-salary-calculator",
+      "time-adder",
+      "percentage-change-calculator",
+    ],
   },
   "paint-calculator": {
     slug: "paint-calculator",

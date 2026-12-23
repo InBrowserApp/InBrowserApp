@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "finance",
+    name: "Overwerkloon berekenen",
+    slug: "overtime-pay-calculator",
+  },
+  {
     category: "math",
     name: "Verfcalculator",
     slug: "paint-calculator",

@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "finance",
+    name: "حاسبة أجر العمل الإضافي",
+    slug: "overtime-pay-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة الطلاء",
     slug: "paint-calculator",

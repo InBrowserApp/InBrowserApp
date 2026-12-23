@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de horas extra",
+  "description": "Calcula el salario bruto semanal, las horas ordinarias y extra, y el recargo ya incluido en el pago de horas extra. Define la tarifa por hora, el umbral semanal y el multiplicador."
+}

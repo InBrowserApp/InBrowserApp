@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "finance",
+    name: "초과근무 수당 계산기",
+    slug: "overtime-pay-calculator",
+  },
+  {
     category: "math",
     name: "페인트 계산기",
     slug: "paint-calculator",

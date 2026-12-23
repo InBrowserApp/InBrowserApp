@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "finance",
+    name: "Fazla Mesai Ücreti Hesaplama",
+    slug: "overtime-pay-calculator",
+  },
+  {
     category: "math",
     name: "Boya Hesaplayıcı",
     slug: "paint-calculator",
