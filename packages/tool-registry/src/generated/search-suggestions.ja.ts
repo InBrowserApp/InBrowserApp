@@ -1099,6 +1099,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSVからXMLへの変換",
+    slug: "csv-to-xml-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSVの行と列の入れ替え",
     slug: "csv-transposer",
   },

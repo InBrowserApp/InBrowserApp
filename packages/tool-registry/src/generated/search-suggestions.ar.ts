@@ -1099,6 +1099,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "محول CSV إلى XML",
+    slug: "csv-to-xml-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "تبديل الصفوف والأعمدة في ملفات CSV",
     slug: "csv-transposer",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CSV til XML",
+  "description": "Konverter CSV eller TSV til XML i nettleseren. Angi rot- og radenavn, forhåndsvis XML og last ned med innledende nuller, tomme felt og linjeskift bevart."
+}

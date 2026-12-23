@@ -1,0 +1,4 @@
+{
+  "name": "CSV in XML umwandeln",
+  "description": "Wandle CSV oder TSV im Browser in XML um. Lege Wurzel- und Zeilennamen fest, prüfe die Vorschau und lade XML mit erhaltenen führenden Nullen, leeren Feldern und Zeilenumbrüchen herunter."
+}

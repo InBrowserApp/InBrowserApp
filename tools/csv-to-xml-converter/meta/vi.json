@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển CSV sang XML",
+  "description": "Chuyển CSV hoặc TSV sang XML trong trình duyệt. Đặt tên phần tử gốc và hàng, xem trước và tải XML giữ nguyên số không đầu, trường rỗng và xuống dòng."
+}

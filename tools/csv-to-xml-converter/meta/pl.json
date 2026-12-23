@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter CSV na XML",
+  "description": "Konwertuj CSV lub TSV na XML w przeglądarce. Ustaw nazwy elementów głównego i wiersza, sprawdź podgląd i pobierz XML z zachowaniem zer początkowych, pustych pól i podziałów wierszy."
+}

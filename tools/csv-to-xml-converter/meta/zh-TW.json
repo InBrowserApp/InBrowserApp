@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 XML 轉換器",
+  "description": "在瀏覽器中將 CSV 或 TSV 轉換為 XML。設定根元素和列元素名稱，預覽並下載保留前導零、空欄位和換行的 XML。"
+}

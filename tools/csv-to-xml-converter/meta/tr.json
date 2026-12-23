@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den XML’e Dönüştürücü",
+  "description": "CSV veya TSV’yi tarayıcınızda XML’e dönüştürün. Kök ve satır adlarını belirleyin, XML’i önizleyin ve baştaki sıfırları, boş alanları ve satır sonlarını koruyarak indirin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar CSV kepada XML",
+  "description": "Tukar CSV atau TSV kepada XML dalam pelayar. Tetapkan nama akar dan baris, pratonton XML dan muat turun dengan sifar awal, medan kosong dan pemisah baris dikekalkan."
+}

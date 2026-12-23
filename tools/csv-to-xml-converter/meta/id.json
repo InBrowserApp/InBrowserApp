@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CSV ke XML",
+  "description": "Konversi CSV atau TSV ke XML di browser. Atur nama akar dan baris, pratinjau XML dan unduh dengan nol awal, bidang kosong, dan pergantian baris tetap terjaga."
+}
