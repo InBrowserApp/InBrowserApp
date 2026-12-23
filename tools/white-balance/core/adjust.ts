@@ -16,10 +16,7 @@ function table(gain: number) {
   })
 }
 
-export function adjust(
-  data: Uint8ClampedArray,
-  { temperature, tint }: Settings
-) {
+export function correction({ temperature, tint }: Settings) {
   const warm = 2 ** (temperature / 100)
   const green = 2 ** (-tint / 100)
   // Scale all three gains to preserve the luminance of the neutral reference.
@@ -27,18 +24,19 @@ export function adjust(
   const r = table(warm * scale),
     g = table(green * scale),
     b = table(scale / warm)
-  for (let i = 0; i < data.length; i += 4) {
-    data[i] = r[data[i]!]!
-    data[i + 1] = g[data[i + 1]!]!
-    data[i + 2] = b[data[i + 2]!]!
+  return (data: Uint8ClampedArray) => {
+    for (let i = 0; i < data.length; i += 4) {
+      data[i] = r[data[i]!]!
+      data[i + 1] = g[data[i + 1]!]!
+      data[i + 2] = b[data[i + 2]!]!
+    }
   }
 }
 
 export function pick({ width, height, data }: ImageData, x: number, y: number) {
-  const i =
-    4 *
-    (Math.min(width - 1, Math.floor(x * width)) +
-      width * Math.min(height - 1, Math.floor(y * height)))
+  const column = Math.max(0, Math.min(width - 1, Math.floor(x * width)))
+  const row = Math.max(0, Math.min(height - 1, Math.floor(y * height)))
+  const i = 4 * (row * width + column)
   const red = data[i]!,
     green = data[i + 1]!,
     blue = data[i + 2]!

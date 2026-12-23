@@ -20,5 +20,6 @@
   "reset": "Ripristina",
   "download": "Scarica PNG regolato",
   "saving": "Preparazione PNG…",
-  "saveError": "Impossibile creare il PNG. Prova un’immagine più piccola."
+  "saveError": "Impossibile creare il PNG. Prova un’immagine più piccola.",
+  "keyboard": "Sposta il bersaglio con i tasti freccia. Premi Invio per campionare."
 }

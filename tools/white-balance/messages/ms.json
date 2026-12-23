@@ -20,5 +20,6 @@
   "reset": "Tetapkan semula",
   "download": "Muat turun PNG yang dilaraskan",
   "saving": "Menyediakan PNG…",
-  "saveError": "PNG tidak dapat dihasilkan. Cuba imej lebih kecil."
+  "saveError": "PNG tidak dapat dihasilkan. Cuba imej lebih kecil.",
+  "keyboard": "Gerakkan sasaran dengan kekunci anak panah. Tekan Enter untuk mengambil sampel."
 }

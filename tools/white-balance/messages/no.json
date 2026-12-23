@@ -20,5 +20,6 @@
   "reset": "Nullstill",
   "download": "Last ned justert PNG",
   "saving": "Klargjør PNG…",
-  "saveError": "Kunne ikke opprette PNG. Prøv et mindre bilde."
+  "saveError": "Kunne ikke opprette PNG. Prøv et mindre bilde.",
+  "keyboard": "Flytt målpunktet med piltastene. Trykk Enter for å ta en prøve."
 }

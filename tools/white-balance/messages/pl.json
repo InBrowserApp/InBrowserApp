@@ -20,5 +20,6 @@
   "reset": "Resetuj",
   "download": "Pobierz poprawiony PNG",
   "saving": "Przygotowywanie PNG…",
-  "saveError": "Nie udało się utworzyć PNG. Spróbuj mniejszego obrazu."
+  "saveError": "Nie udało się utworzyć PNG. Spróbuj mniejszego obrazu.",
+  "keyboard": "Przesuń punkt docelowy klawiszami strzałek. Naciśnij Enter, aby pobrać próbkę."
 }

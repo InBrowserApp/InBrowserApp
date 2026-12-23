@@ -20,5 +20,6 @@
   "reset": "Đặt lại",
   "download": "Tải PNG đã điều chỉnh",
   "saving": "Đang chuẩn bị PNG…",
-  "saveError": "Không thể tạo PNG. Hãy thử ảnh nhỏ hơn."
+  "saveError": "Không thể tạo PNG. Hãy thử ảnh nhỏ hơn.",
+  "keyboard": "Dùng phím mũi tên di chuyển mục tiêu. Nhấn Enter để lấy mẫu."
 }

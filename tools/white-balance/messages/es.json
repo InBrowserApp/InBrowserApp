@@ -20,5 +20,6 @@
   "reset": "Restablecer",
   "download": "Descargar PNG ajustado",
   "saving": "Preparando PNG…",
-  "saveError": "No se pudo crear el PNG. Prueba con una imagen más pequeña."
+  "saveError": "No se pudo crear el PNG. Prueba con una imagen más pequeña.",
+  "keyboard": "Mueve el objetivo con las flechas. Pulsa Intro para tomar una muestra."
 }

@@ -20,5 +20,6 @@
   "reset": "Sıfırla",
   "download": "Ayarlanmış PNG indir",
   "saving": "PNG hazırlanıyor…",
-  "saveError": "PNG oluşturulamadı. Daha küçük bir görüntü deneyin."
+  "saveError": "PNG oluşturulamadı. Daha küçük bir görüntü deneyin.",
+  "keyboard": "Hedefi ok tuşlarıyla hareket ettirin. Örnek almak için Enter’a basın."
 }

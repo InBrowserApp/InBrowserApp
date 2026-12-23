@@ -20,5 +20,6 @@
   "reset": "Zurücksetzen",
   "download": "Angepasstes PNG herunterladen",
   "saving": "PNG wird vorbereitet…",
-  "saveError": "PNG konnte nicht erstellt werden. Versuche ein kleineres Bild."
+  "saveError": "PNG konnte nicht erstellt werden. Versuche ein kleineres Bild.",
+  "keyboard": "Bewege den Zielpunkt mit den Pfeiltasten. Drücke Enter, um eine Probe zu nehmen."
 }

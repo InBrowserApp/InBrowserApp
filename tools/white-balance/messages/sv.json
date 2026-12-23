@@ -20,5 +20,6 @@
   "reset": "Återställ",
   "download": "Ladda ner justerad PNG",
   "saving": "Förbereder PNG…",
-  "saveError": "PNG-filen kunde inte skapas. Prova en mindre bild."
+  "saveError": "PNG-filen kunde inte skapas. Prova en mindre bild.",
+  "keyboard": "Flytta målpunkten med piltangenterna. Tryck på Enter för att ta ett prov."
 }

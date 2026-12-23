@@ -20,5 +20,6 @@
   "reset": "重置",
   "download": "下载调整后的 PNG",
   "saving": "正在准备 PNG…",
-  "saveError": "无法生成 PNG，请尝试较小的图片。"
+  "saveError": "无法生成 PNG，请尝试较小的图片。",
+  "keyboard": "使用方向键移动目标，按 Enter 取样。"
 }

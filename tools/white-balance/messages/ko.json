@@ -20,5 +20,6 @@
   "reset": "초기화",
   "download": "조정된 PNG 다운로드",
   "saving": "PNG 준비 중…",
-  "saveError": "PNG를 만들 수 없습니다. 더 작은 이미지를 사용하세요."
+  "saveError": "PNG를 만들 수 없습니다. 더 작은 이미지를 사용하세요.",
+  "keyboard": "화살표 키로 대상을 이동하고 Enter 키를 눌러 샘플링하세요."
 }

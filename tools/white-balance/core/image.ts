@@ -3,7 +3,7 @@ import {
   loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
-import { adjust, isNeutral, type Settings } from "./adjust"
+import { correction, isNeutral, type Settings } from "./adjust"
 
 function surface(source: LoadedImageSource, scale = 1) {
   const canvas = document.createElement("canvas")
@@ -66,11 +66,12 @@ export async function exportPng(
   const { width, height } = source
   try {
     if (!isNeutral(settings)) {
+      const apply = correction(settings)
       const rows = Math.max(1, Math.floor(512000 / width))
       for (let y = 0; y < height; y += rows) {
         if (!isActive()) return null
         const part = ctx.getImageData(0, y, width, Math.min(height - y, rows))
-        adjust(part.data, settings)
+        apply(part.data)
         ctx.putImageData(part, 0, y)
         if (y + rows < height)
           await new Promise((resolve) => setTimeout(resolve, 0))

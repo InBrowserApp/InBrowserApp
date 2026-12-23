@@ -8,6 +8,7 @@
   "loading": "Reading image…",
   "failed": "Could not open this image. Try a smaller still PNG, JPEG or WebP.",
   "pick": "Tap an area that should be gray or white, or adjust the sliders.",
+  "keyboard": "Move the target with the arrow keys. Press Enter to sample.",
   "unsuitable": "Choose a less saturated, evenly lit area away from deep shadows, glare and transparency.",
   "temperature": "Temperature",
   "cool": "Cooler",

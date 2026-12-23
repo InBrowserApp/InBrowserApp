@@ -15,7 +15,7 @@ import {
 } from "@workspace/raster-image/browser-canvas"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Editor from "./client"
-import { adjust, neutral, pick as sample } from "./core/adjust"
+import { correction, neutral, pick as sample } from "./core/adjust"
 import { openImage, exportPng } from "./core/image"
 import m from "./messages/en.json"
 
@@ -72,11 +72,11 @@ afterEach(() => {
 test("balances warm gray in linear light, preserves alpha and rejects unsuitable references", () => {
   const original = pixels()
   const data = original.data
-  adjust(data, neutral)
+  correction(neutral)(data)
   expect(data).toEqual(pixels().data)
   const ref = sample(original as ImageData, 0, 0)!
   expect(ref.temperature).toBeLessThan(0)
-  adjust(data, ref)
+  correction(ref)(data)
   expect(
     Math.max(...data.slice(0, 3)) - Math.min(...data.slice(0, 3))
   ).toBeLessThanOrEqual(1)
@@ -113,7 +113,9 @@ test("previews edits, compares the original, exports adjusted pixels and resets"
   setup()
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText(m.sampleName)
-  const canvas = screen.getByRole("img")
+  const canvas = screen.getByRole("button", {
+    name: m.adjusted + " · " + m.pick,
+  })
   vi.spyOn(canvas, "getBoundingClientRect").mockReturnValue({
     left: 0,
     top: 0,
@@ -123,7 +125,10 @@ test("previews edits, compares the original, exports adjusted pixels and resets"
   const range = screen.getByRole("slider", { name: m.temperature })
   fireEvent.click(canvas, { clientX: 1, clientY: 0 })
   expect(screen.getByRole("alert").textContent).toBe(m.unsuitable)
-  fireEvent.click(canvas, { clientX: 0, clientY: 0 })
+  fireEvent.keyDown(canvas, { key: "Tab" })
+  fireEvent.keyDown(canvas, { key: "ArrowLeft" })
+  fireEvent.click(canvas)
+  fireEvent.click(canvas, { detail: 1, clientX: 0, clientY: 0 })
   expect(
     Number(range.getAttribute("value") ?? (range as HTMLInputElement).value)
   ).toBeLessThan(0)
@@ -221,4 +226,30 @@ test("skips pixel work for neutral export and stops stale edits before encoding"
   expect(await pending).toBeNull()
   expect(put).toHaveBeenCalledOnce()
   expect(encode).not.toHaveBeenCalled()
+})
+
+test("clamps clicks left of the second row to its first pixel", () => {
+  const image = {
+    width: 2,
+    height: 2,
+    data: Uint8ClampedArray.of(
+      0,
+      0,
+      0,
+      0,
+      150,
+      180,
+      200,
+      255,
+      200,
+      180,
+      150,
+      255,
+      0,
+      0,
+      0,
+      0
+    ),
+  } as ImageData
+  expect(sample(image, -0.001, 0.6)!.temperature).toBeLessThan(0)
 })

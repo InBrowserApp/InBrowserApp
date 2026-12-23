@@ -1,9 +1,9 @@
-import { useRef, useState, useEffect } from "react"
+import { useRef, useState, useEffect, useId } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { adjust, isNeutral, neutral, pick } from "./core/adjust"
+import { correction, isNeutral, neutral, pick } from "./core/adjust"
 import { openImage, exportPng } from "./core/image"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -83,6 +83,9 @@ function Editor({
 }) {
   const { pixels, source } = image
   const canvas = useRef<HTMLCanvasElement>(null)
+  const buffer = useRef<ImageData>(null)
+  const [target, setTarget] = useState({ x: 50, y: 50 })
+  const hint = useId()
   const [settings, setSettings] = useState(neutral)
   const [view, setView] = useState<"original" | "adjusted">("adjusted")
   const [state, setState] = useState<
@@ -96,9 +99,12 @@ function Editor({
         ctx.putImageData(pixels, 0, 0)
         return
       }
-      const copy = ctx.createImageData(pixels.width, pixels.height)
+      const copy = (buffer.current ??= ctx.createImageData(
+        pixels.width,
+        pixels.height
+      ))
       copy.data.set(pixels.data)
-      adjust(copy.data, settings)
+      correction(settings)(copy.data)
       ctx.putImageData(copy, 0, 0)
     })
     return () => cancelAnimationFrame(frame)
@@ -125,7 +131,7 @@ function Editor({
   }
   return (
     <div className="grid min-w-0 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(17rem,32%)]">
-      <div className="grid min-w-0 content-start gap-3">
+      <div className="group/preview grid min-w-0 content-start gap-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex max-w-full gap-1 rounded-lg bg-muted p-1">
             {(["original", "adjusted"] as const).map((mode) => (
@@ -145,30 +151,66 @@ function Editor({
           </bdi>
         </div>
         <div className="flex min-h-36 items-center justify-center overflow-hidden rounded-xl border bg-muted/40">
-          <canvas
-            ref={canvas}
-            width={pixels.width}
-            height={pixels.height}
-            role="img"
-            aria-label={m[view]}
+          <button
+            type="button"
+            aria-label={m[view] + " · " + m.pick}
+            aria-describedby={hint}
+            aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter Space"
+            disabled={state === "saving"}
             style={
               { "--ratio": pixels.width / pixels.height } as React.CSSProperties
             }
-            className="block h-auto max-h-[36svh] min-h-2 w-full max-w-[calc(36svh*var(--ratio))] min-w-2 cursor-crosshair md:max-h-[32rem] md:max-w-[calc(32rem*var(--ratio))]"
+            className="group relative w-full max-w-[calc(36svh*var(--ratio))] min-w-2 cursor-crosshair focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring md:max-w-[calc(32rem*var(--ratio))]"
+            onKeyDown={(event) => {
+              const dx =
+                Number(event.key === "ArrowRight") -
+                Number(event.key === "ArrowLeft")
+              const dy =
+                Number(event.key === "ArrowDown") -
+                Number(event.key === "ArrowUp")
+              if (!dx && !dy) return
+              event.preventDefault()
+              setTarget({
+                x: Math.min(100, Math.max(0, target.x + dx * 2)),
+                y: Math.min(100, Math.max(0, target.y + dy * 2)),
+              })
+            }}
             onClick={(event) => {
-              if (state === "saving") return
               const rect = event.currentTarget.getBoundingClientRect()
-              const next = pick(
-                pixels,
-                (event.clientX - rect.left) / rect.width,
-                (event.clientY - rect.top) / rect.height
-              )
+              const next =
+                event.detail === 0
+                  ? pick(pixels, target.x / 100, target.y / 100)
+                  : pick(
+                      pixels,
+                      (event.clientX - rect.left) / rect.width,
+                      (event.clientY - rect.top) / rect.height
+                    )
               if (next) edit(next)
               else setState("unsuitable")
             }}
-          />
+          >
+            <canvas
+              ref={canvas}
+              width={pixels.width}
+              height={pixels.height}
+              className="block h-auto max-h-[36svh] min-h-2 w-full md:max-h-[32rem]"
+            />
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute hidden size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white ring-2 ring-black group-focus-visible:block"
+              style={{ left: target.x + "%", top: target.y + "%" }}
+            />
+          </button>
         </div>
-        <p className="text-sm text-muted-foreground">{m.pick}</p>
+        <p className="text-sm text-muted-foreground">
+          {m.pick}{" "}
+          <span
+            id={hint}
+            className="sr-only group-has-[button[aria-keyshortcuts]:focus-visible]/preview:not-sr-only"
+          >
+            {m.keyboard}
+          </span>
+        </p>
         {state === "unsuitable" && (
           <p role="alert" className="text-sm text-destructive">
             {m.unsuitable}

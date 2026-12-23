@@ -20,5 +20,6 @@
   "reset": "Herstellen",
   "download": "Aangepaste PNG downloaden",
   "saving": "PNG voorbereiden…",
-  "saveError": "PNG maken mislukt. Probeer een kleinere afbeelding."
+  "saveError": "PNG maken mislukt. Probeer een kleinere afbeelding.",
+  "keyboard": "Verplaats het doel met de pijltoetsen. Druk op Enter om een monster te nemen."
 }
