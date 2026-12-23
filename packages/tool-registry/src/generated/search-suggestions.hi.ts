@@ -1099,6 +1099,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV से XML कन्वर्टर",
+    slug: "csv-to-xml-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV में पंक्तियों और कॉलम की अदला-बदली",
     slug: "csv-transposer",
   },

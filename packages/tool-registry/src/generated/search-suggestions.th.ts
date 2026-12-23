@@ -1099,6 +1099,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "แปลง CSV เป็น XML",
+    slug: "csv-to-xml-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "เครื่องมือสลับแถวและคอลัมน์ CSV",
     slug: "csv-transposer",
   },

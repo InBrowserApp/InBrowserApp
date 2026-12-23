@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur CSV en XML",
+  "description": "Convertissez du CSV ou TSV en XML dans votre navigateur. Définissez les noms de racine et de ligne, prévisualisez le XML et téléchargez-le en conservant zéros initiaux, champs vides et sauts de ligne."
+}

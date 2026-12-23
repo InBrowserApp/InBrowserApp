@@ -1,0 +1,4 @@
+{
+  "name": "CSV to XML Converter",
+  "description": "Convert CSV or TSV to XML in your browser. Set root and row names, preview the XML and download it with leading zeros, empty fields and line breaks preserved."
+}

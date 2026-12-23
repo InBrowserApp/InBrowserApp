@@ -28464,6 +28464,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-xml-converter",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "csv to xml",
+      "tsv to xml",
+      "XML converter",
+      "spreadsheet",
+      "XML generator",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى XML",
+        description:
+          "حوّل CSV أو TSV إلى XML في متصفحك. حدد اسمي الجذر والصف وعاين XML ونزّله مع الحفاظ على الأصفار الأولى والحقول الفارغة وفواصل الأسطر.",
+      },
+      de: {
+        name: "CSV in XML umwandeln",
+        description:
+          "Wandle CSV oder TSV im Browser in XML um. Lege Wurzel- und Zeilennamen fest, prüfe die Vorschau und lade XML mit erhaltenen führenden Nullen, leeren Feldern und Zeilenumbrüchen herunter.",
+      },
+      en: {
+        name: "CSV to XML Converter",
+        description:
+          "Convert CSV or TSV to XML in your browser. Set root and row names, preview the XML and download it with leading zeros, empty fields and line breaks preserved.",
+      },
+      es: {
+        name: "Convertidor de CSV a XML",
+        description:
+          "Convierte CSV o TSV a XML en el navegador. Define los nombres de raíz y fila, previsualiza el XML y descárgalo conservando ceros iniciales, campos vacíos y saltos de línea.",
+      },
+      fr: {
+        name: "Convertisseur CSV en XML",
+        description:
+          "Convertissez du CSV ou TSV en XML dans votre navigateur. Définissez les noms de racine et de ligne, prévisualisez le XML et téléchargez-le en conservant zéros initiaux, champs vides et sauts de ligne.",
+      },
+      he: {
+        name: "ממיר CSV ל־XML",
+        description:
+          "המירו CSV או TSV ל־XML בדפדפן. הגדירו שמות שורש ושורה, צפו ב־XML והורידו אותו תוך שמירת אפסים מובילים, שדות ריקים ומעברי שורה.",
+      },
+      hi: {
+        name: "CSV से XML कन्वर्टर",
+        description:
+          "ब्राउज़र में CSV या TSV को XML में बदलें। रूट और पंक्ति नाम सेट करें, XML देखें और शुरुआती शून्य, खाली फ़ील्ड और लाइन ब्रेक सहित डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke XML",
+        description:
+          "Konversi CSV atau TSV ke XML di browser. Atur nama akar dan baris, pratinjau XML dan unduh dengan nol awal, bidang kosong, dan pergantian baris tetap terjaga.",
+      },
+      it: {
+        name: "Convertitore da CSV a XML",
+        description:
+          "Converti CSV o TSV in XML nel browser. Imposta i nomi di radice e riga, visualizza l’anteprima e scarica l’XML conservando zeri iniziali, campi vuoti e interruzioni di riga.",
+      },
+      ja: {
+        name: "CSVからXMLへの変換",
+        description:
+          "CSVまたはTSVをブラウザでXMLに変換。ルート名と行名を設定し、先頭のゼロ、空欄、改行を保持してプレビュー・ダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 XML로 변환",
+        description:
+          "브라우저에서 CSV 또는 TSV를 XML로 변환합니다. 루트와 행 이름을 설정하고 앞자리 0, 빈 필드와 줄바꿈을 유지해 미리 보고 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar CSV kepada XML",
+        description:
+          "Tukar CSV atau TSV kepada XML dalam pelayar. Tetapkan nama akar dan baris, pratonton XML dan muat turun dengan sifar awal, medan kosong dan pemisah baris dikekalkan.",
+      },
+      nl: {
+        name: "CSV naar XML converteren",
+        description:
+          "Converteer CSV of TSV naar XML in je browser. Stel wortel- en rijnamen in, bekijk het voorbeeld en download XML met behoud van voorloopnullen, lege velden en regeleinden.",
+      },
+      no: {
+        name: "Konverter CSV til XML",
+        description:
+          "Konverter CSV eller TSV til XML i nettleseren. Angi rot- og radenavn, forhåndsvis XML og last ned med innledende nuller, tomme felt og linjeskift bevart.",
+      },
+      pl: {
+        name: "Konwerter CSV na XML",
+        description:
+          "Konwertuj CSV lub TSV na XML w przeglądarce. Ustaw nazwy elementów głównego i wiersza, sprawdź podgląd i pobierz XML z zachowaniem zer początkowych, pustych pól i podziałów wierszy.",
+      },
+      pt: {
+        name: "Conversor de CSV para XML",
+        description:
+          "Converta CSV ou TSV em XML no navegador. Defina os nomes da raiz e da linha, visualize o XML e baixe-o preservando zeros à esquerda, campos vazios e quebras de linha.",
+      },
+      ru: {
+        name: "Конвертер CSV в XML",
+        description:
+          "Преобразуйте CSV или TSV в XML в браузере. Задайте имена корневого элемента и строки, проверьте XML и скачайте его с сохранением начальных нулей, пустых полей и переносов строк.",
+      },
+      sv: {
+        name: "Konvertera CSV till XML",
+        description:
+          "Konvertera CSV eller TSV till XML i webbläsaren. Ange rot- och radnamn, förhandsgranska och ladda ner XML med inledande nollor, tomma fält och radbrytningar bevarade.",
+      },
+      th: {
+        name: "แปลง CSV เป็น XML",
+        description:
+          "แปลง CSV หรือ TSV เป็น XML ในเบราว์เซอร์ ตั้งชื่อองค์ประกอบรากและแถว ดูตัวอย่างและดาวน์โหลดโดยคงเลขศูนย์นำหน้า ช่องว่างและการขึ้นบรรทัด",
+      },
+      tr: {
+        name: "CSV’den XML’e Dönüştürücü",
+        description:
+          "CSV veya TSV’yi tarayıcınızda XML’e dönüştürün. Kök ve satır adlarını belirleyin, XML’i önizleyin ve baştaki sıfırları, boş alanları ve satır sonlarını koruyarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang XML",
+        description:
+          "Chuyển CSV hoặc TSV sang XML trong trình duyệt. Đặt tên phần tử gốc và hàng, xem trước và tải XML giữ nguyên số không đầu, trường rỗng và xuống dòng.",
+      },
+      "zh-CN": {
+        name: "CSV 转 XML 转换器",
+        description:
+          "在浏览器中将 CSV 或 TSV 转换为 XML。设置根元素和行元素名称，预览并下载保留前导零、空字段和换行的 XML。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 XML 轉換器",
+        description:
+          "在瀏覽器中將 CSV 或 TSV 轉換為 XML。設定根元素和列元素名稱，預覽並下載保留前導零、空欄位和換行的 XML。",
+      },
+    },
+  },
+  {
     slug: "csv-transposer",
     category: "spreadsheet",
     icon: "table-2",
