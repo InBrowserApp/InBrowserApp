@@ -1039,6 +1039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Dubbele CSV-rijen verwijderen",
+    slug: "csv-duplicate-remover",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV-editor",
     slug: "csv-editor",
   },

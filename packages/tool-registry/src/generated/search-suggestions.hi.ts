@@ -1039,6 +1039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV डुप्लीकेट हटाने वाला टूल",
+    slug: "csv-duplicate-remover",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV संपादक",
     slug: "csv-editor",
   },

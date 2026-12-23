@@ -1,0 +1,4 @@
+{
+  "name": "Xóa trùng lặp CSV",
+  "description": "Xóa các hàng CSV trùng theo toàn bộ cột hoặc khóa đã chọn. Giữ lần khớp đầu hoặc cuối và tải dữ liệu sạch hay các hàng đã xóa trên thiết bị."
+}

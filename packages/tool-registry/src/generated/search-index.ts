@@ -26898,6 +26898,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-duplicate-remover",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "remove duplicates",
+      "CSV deduplication",
+      "unique rows",
+      "duplicate records",
+      "remove duplicate rows",
+      "TSV",
+      "key columns",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إزالة التكرارات من CSV",
+        description:
+          "أزل صفوف CSV المكررة بمقارنة جميع الأعمدة أو مفاتيح محددة. احتفظ بأول تطابق أو آخره ونزّل البيانات المنظفة أو الصفوف المحذوفة محليًا.",
+      },
+      de: {
+        name: "CSV-Duplikate entfernen",
+        description:
+          "Entferne doppelte CSV-Zeilen anhand aller oder ausgewählter Spalten. Behalte den ersten oder letzten Treffer und lade bereinigte oder entfernte Zeilen lokal herunter.",
+      },
+      en: {
+        name: "CSV Duplicate Remover",
+        description:
+          "Remove duplicate CSV rows by all columns or selected keys. Keep the first or last match and download cleaned data or removed rows locally.",
+      },
+      es: {
+        name: "Eliminar duplicados de CSV",
+        description:
+          "Elimina filas CSV duplicadas por todas las columnas o por claves seleccionadas. Conserva la primera o última coincidencia y descarga localmente los datos limpios o las filas eliminadas.",
+      },
+      fr: {
+        name: "Supprimer les doublons CSV",
+        description:
+          "Supprimez les lignes CSV en double selon toutes les colonnes ou certaines clés. Conservez la première ou la dernière correspondance et téléchargez localement les données nettoyées ou les lignes supprimées.",
+      },
+      he: {
+        name: "מסיר כפילויות CSV",
+        description:
+          "הסירו שורות CSV כפולות לפי כל העמודות או מפתחות נבחרים. שמרו את ההתאמה הראשונה או האחרונה והורידו נתונים נקיים או שורות שהוסרו במכשיר.",
+      },
+      hi: {
+        name: "CSV डुप्लीकेट हटाने वाला टूल",
+        description:
+          "सभी कॉलम या चुनी हुई कुंजियों से दोहराई CSV पंक्तियाँ हटाएँ। पहला या आखिरी मिलान रखें और साफ़ डेटा या हटाई पंक्तियाँ स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Penghapus Duplikat CSV",
+        description:
+          "Hapus baris CSV duplikat berdasarkan semua kolom atau kunci terpilih. Pertahankan kecocokan pertama atau terakhir dan unduh data bersih atau baris yang dihapus secara lokal.",
+      },
+      it: {
+        name: "Rimuovi duplicati CSV",
+        description:
+          "Rimuovi righe CSV duplicate confrontando tutte le colonne o chiavi selezionate. Conserva la prima o l’ultima corrispondenza e scarica localmente i dati puliti o le righe rimosse.",
+      },
+      ja: {
+        name: "CSV重複削除",
+        description:
+          "すべての列または選択したキーでCSVの重複行を削除。最初または最後の行を残し、結果や削除行を端末内でダウンロードできます。",
+      },
+      ko: {
+        name: "CSV 중복 제거",
+        description:
+          "전체 열이나 선택한 키로 중복 CSV 행을 제거합니다. 첫 번째 또는 마지막 행을 남기고 결과나 제거된 행을 로컬에서 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuang Pendua CSV",
+        description:
+          "Buang baris CSV pendua berdasarkan semua lajur atau kunci pilihan. Kekalkan padanan pertama atau terakhir dan muat turun data bersih atau baris yang dibuang secara setempat.",
+      },
+      nl: {
+        name: "Dubbele CSV-rijen verwijderen",
+        description:
+          "Verwijder dubbele CSV-rijen op basis van alle of geselecteerde kolommen. Behoud de eerste of laatste overeenkomst en download lokaal de opgeschoonde of verwijderde rijen.",
+      },
+      no: {
+        name: "Fjern duplikater fra CSV",
+        description:
+          "Fjern dupliserte CSV-rader etter alle eller valgte kolonner. Behold første eller siste treff og last ned rensede data eller fjernede rader lokalt.",
+      },
+      pl: {
+        name: "Usuwanie duplikatów CSV",
+        description:
+          "Usuń zduplikowane wiersze CSV według wszystkich lub wybranych kolumn. Zachowaj pierwsze albo ostatnie wystąpienie i pobierz lokalnie oczyszczone dane lub usunięte wiersze.",
+      },
+      pt: {
+        name: "Remover duplicatas de CSV",
+        description:
+          "Remova linhas CSV duplicadas por todas as colunas ou por chaves selecionadas. Mantenha a primeira ou última correspondência e baixe localmente os dados limpos ou as linhas removidas.",
+      },
+      ru: {
+        name: "Удаление дубликатов CSV",
+        description:
+          "Удаляйте повторяющиеся строки CSV по всем или выбранным столбцам. Сохраняйте первое или последнее совпадение и скачивайте очищенные данные или удалённые строки.",
+      },
+      sv: {
+        name: "Ta bort dubbletter ur CSV",
+        description:
+          "Ta bort dubbla CSV-rader utifrån alla eller valda kolumner. Behåll första eller sista träffen och ladda ner rensade data eller borttagna rader lokalt.",
+      },
+      th: {
+        name: "ลบข้อมูลซ้ำใน CSV",
+        description:
+          "ลบแถว CSV ที่ซ้ำโดยเทียบทุกคอลัมน์หรือคีย์ที่เลือก เก็บรายการแรกหรือรายการสุดท้าย แล้วดาวน์โหลดข้อมูลที่สะอาดหรือแถวที่ลบในเครื่อง",
+      },
+      tr: {
+        name: "CSV Yinelenen Satırları Kaldırma",
+        description:
+          "CSV’de yinelenen satırları tüm sütunlara veya seçili anahtarlara göre kaldırın. İlk ya da son eşleşmeyi tutun ve temizlenmiş verileri veya kaldırılan satırları yerel olarak indirin.",
+      },
+      vi: {
+        name: "Xóa trùng lặp CSV",
+        description:
+          "Xóa các hàng CSV trùng theo toàn bộ cột hoặc khóa đã chọn. Giữ lần khớp đầu hoặc cuối và tải dữ liệu sạch hay các hàng đã xóa trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "CSV 去重工具",
+        description:
+          "按整行或指定列删除 CSV 重复数据，选择保留第一条或最后一条记录。可分别预览和下载去重结果与移除的记录，文件仅在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "CSV 重複列移除工具",
+        description:
+          "依所有欄位或選定鍵移除 CSV 重複列，保留首次或末次符合的資料，並在本機下載清理結果或已移除列。",
+      },
+    },
+  },
+  {
     slug: "csv-editor",
     category: "spreadsheet",
     icon: "table-2",

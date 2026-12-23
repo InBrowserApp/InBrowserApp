@@ -1,0 +1,4 @@
+{
+  "name": "CSV Yinelenen Satırları Kaldırma",
+  "description": "CSV’de yinelenen satırları tüm sütunlara veya seçili anahtarlara göre kaldırın. İlk ya da son eşleşmeyi tutun ve temizlenmiş verileri veya kaldırılan satırları yerel olarak indirin."
+}
