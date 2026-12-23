@@ -2973,6 +2973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meta-tag-generator",
   },
   {
+    category: "math",
+    name: "Beregn metallvekt",
+    slug: "metal-weight-calculator",
+  },
+  {
     category: "music",
     name: "Metronom på nett",
     slug: "metronome",

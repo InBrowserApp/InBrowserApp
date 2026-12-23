@@ -76853,6 +76853,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "metal-weight-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad", "science"],
+    icon: "scale",
+    tags: [
+      "metal weight calculator",
+      "steel plate",
+      "round bar",
+      "tube weight",
+      "pipe weight",
+      "aluminum",
+      "rectangular tube",
+      "sheet metal",
+      "kg/m",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وزن المعادن",
+        description:
+          "قدّر وزن ألواح الفولاذ والقضبان والأنابيب من الأبعاد والكثافة. احصل على وزن القطعة والوزن الكلي بالكيلوغرام والرطل والوزن لكل متر أو قدم.",
+      },
+      de: {
+        name: "Metallgewicht berechnen",
+        description:
+          "Schätze das Gewicht von Stahlblechen, Rundstäben und Rohren aus Maßen und Dichte. Erhalte Stückgewicht, Gesamtgewicht in kg und lb sowie Gewicht pro Meter oder Fuß.",
+      },
+      en: {
+        name: "Metal Weight Calculator",
+        description:
+          "Estimate the weight of steel plates, round bars and tubes from dimensions and density. Get weight per piece, total weight in kg and lb, and weight per meter or foot.",
+      },
+      es: {
+        name: "Calculadora de peso de metales",
+        description:
+          "Estima el peso de chapas, barras redondas y tubos de acero a partir de dimensiones y densidad. Obtén peso por pieza, peso total en kg y lb y peso por metro o pie.",
+      },
+      fr: {
+        name: "Calculateur de poids des métaux",
+        description:
+          "Estimez le poids de tôles, barres rondes et tubes en acier à partir des dimensions et de la masse volumique. Obtenez le poids par pièce, le total en kg et lb et le poids par mètre ou pied.",
+      },
+      he: {
+        name: "מחשבון משקל מתכת",
+        description:
+          "אמדו משקל לוחות פלדה, מוטות עגולים וצינורות לפי מידות וצפיפות. קבלו משקל ליחידה, משקל כולל בק״ג ובליברות ומשקל למטר או לרגל.",
+      },
+      hi: {
+        name: "धातु वज़न कैलकुलेटर",
+        description:
+          "आयाम और घनत्व से स्टील प्लेट, गोल छड़ और ट्यूब का वज़न अनुमानित करें। प्रति पीस, कुल kg और lb तथा प्रति मीटर या फ़ुट वज़न पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Berat Logam",
+        description:
+          "Perkirakan berat pelat baja, batang bulat, dan pipa dari dimensi dan massa jenis. Dapatkan berat per potong, total dalam kg dan lb, serta berat per meter atau kaki.",
+      },
+      it: {
+        name: "Calcolatore peso metalli",
+        description:
+          "Stima il peso di lamiere, barre tonde e tubi in acciaio da dimensioni e densità. Ottieni peso per pezzo, peso totale in kg e lb e peso per metro o piede.",
+      },
+      ja: {
+        name: "金属重量計算機",
+        description:
+          "鋼板、丸棒、パイプなどの重量を寸法と密度から推定。1本あたり・合計のkgとlb、メートル・フィートあたりの重量を確認できます。",
+      },
+      ko: {
+        name: "금속 중량 계산기",
+        description:
+          "치수와 밀도로 강판, 원형 봉과 관의 무게를 추정합니다. 개당 및 총 무게를 kg과 lb로, 미터 또는 피트당 무게를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Berat Logam",
+        description:
+          "Anggarkan berat plat keluli, batang bulat dan tiub daripada dimensi dan ketumpatan. Dapatkan berat setiap keping, jumlah dalam kg dan lb serta berat setiap meter atau kaki.",
+      },
+      nl: {
+        name: "Metaalgewicht berekenen",
+        description:
+          "Schat het gewicht van staalplaten, rondstaven en buizen op basis van afmetingen en dichtheid. Bekijk gewicht per stuk, totaal in kg en lb en gewicht per meter of voet.",
+      },
+      no: {
+        name: "Beregn metallvekt",
+        description:
+          "Anslå vekten av stålplater, rundstenger og rør fra mål og tetthet. Se vekt per stykk, total vekt i kg og lb og vekt per meter eller fot.",
+      },
+      pl: {
+        name: "Kalkulator masy metalu",
+        description:
+          "Oszacuj masę blach stalowych, prętów i rur z wymiarów oraz gęstości. Sprawdź masę sztuki, całkowitą w kg i lb oraz masę na metr lub stopę.",
+      },
+      pt: {
+        name: "Calculadora de peso de metais",
+        description:
+          "Estime o peso de chapas, barras redondas e tubos de aço a partir das dimensões e densidade. Veja o peso por peça, o total em kg e lb e o peso por metro ou pé.",
+      },
+      ru: {
+        name: "Калькулятор веса металла",
+        description:
+          "Оцените вес стальных листов, круглых прутков и труб по размерам и плотности. Узнайте вес штуки, общий вес в кг и lb и вес на метр или фут.",
+      },
+      sv: {
+        name: "Beräkna metallvikt",
+        description:
+          "Uppskatta vikten på stålplåt, rundstänger och rör utifrån mått och densitet. Se vikt per styck, totalvikt i kg och lb samt vikt per meter eller fot.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหนักโลหะ",
+        description:
+          "ประมาณน้ำหนักแผ่นเหล็ก เหล็กเส้นกลมและท่อจากขนาดและความหนาแน่น ดูน้ำหนักต่อชิ้น รวมเป็น kg และ lb รวมถึงน้ำหนักต่อเมตรหรือฟุต",
+      },
+      tr: {
+        name: "Metal Ağırlığı Hesaplayıcı",
+        description:
+          "Çelik levha, yuvarlak çubuk ve boruların ağırlığını boyut ve yoğunluktan tahmin edin. Parça başına ağırlığı, kg ve lb cinsinden toplamı ve metre veya fit başına ağırlığı görün.",
+      },
+      vi: {
+        name: "Máy tính khối lượng kim loại",
+        description:
+          "Ước tính khối lượng tấm thép, thanh tròn và ống từ kích thước và khối lượng riêng. Xem khối lượng mỗi chi tiết, tổng kg và lb, cùng khối lượng mỗi mét hoặc foot.",
+      },
+      "zh-CN": {
+        name: "金属重量计算器",
+        description:
+          "根据尺寸和密度估算钢板、圆棒和管材重量，查看单件及总重量（kg 和 lb）以及每米或每英尺重量。",
+      },
+      "zh-TW": {
+        name: "金屬重量計算機",
+        description:
+          "根據尺寸和密度估算鋼板、圓棒和管材重量，查看單件及總重量（kg 和 lb）以及每公尺或每英尺重量。",
+      },
+    },
+  },
+  {
     slug: "metronome",
     category: "music",
     icon: "music",

@@ -738,6 +738,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mesh-inspector": () => import("@tool/mesh-inspector/page"),
   "mesh-simplifier": () => import("@tool/mesh-simplifier/page"),
   "meta-tag-generator": () => import("@tool/meta-tag-generator/page"),
+  "metal-weight-calculator": () => import("@tool/metal-weight-calculator/page"),
   metronome: () => import("@tool/metronome/page"),
   "mhtml-to-html-converter": () => import("@tool/mhtml-to-html-converter/page"),
   "mhtml-to-pdf-converter": () => import("@tool/mhtml-to-pdf-converter/page"),

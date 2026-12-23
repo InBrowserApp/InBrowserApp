@@ -2973,6 +2973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meta-tag-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Berat Logam",
+    slug: "metal-weight-calculator",
+  },
+  {
     category: "music",
     name: "Metronom Dalam Talian",
     slug: "metronome",

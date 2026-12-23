@@ -2973,6 +2973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meta-tag-generator",
   },
   {
+    category: "math",
+    name: "Calculadora de peso de metales",
+    slug: "metal-weight-calculator",
+  },
+  {
     category: "music",
     name: "Metrónomo en línea",
     slug: "metronome",

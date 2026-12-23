@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de peso de metales",
+  "description": "Estima el peso de chapas, barras redondas y tubos de acero a partir de dimensiones y densidad. Obtén peso por pieza, peso total en kg y lb y peso por metro o pie."
+}
