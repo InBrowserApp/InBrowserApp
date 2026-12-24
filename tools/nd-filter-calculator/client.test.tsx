@@ -39,6 +39,16 @@ test("normalizes time after rounding and localizes decimal stops", () => {
   )
   expect(run("١/١٢٥", "density", "٣", "ar").result).toBeDefined()
 })
+test("accepts pasted fractions and locale-grouped factors", () => {
+  for (const slash of ["／", "⁄", "∕"])
+    expect(run("1" + slash + "125", "factor", "1,000").result?.duration).toBe(
+      "8 sec"
+    )
+  expect(run("1", "factor", "1.024", "de").result?.total).toBe("10")
+  expect(run("1", "factor", "1 024", "fr").result?.total).toBe("10")
+  expect(run("1", "factor", "1,000,000,000").result).toBeDefined()
+  expect(run("1", "factor", "1,00").errors[1]).toBe("factorError")
+})
 test("rejects nonpositive times, incomplete or impossible filters", () => {
   expect(calculate(blank, "en").result).toBeUndefined()
   for (const base of ["0", "1/0", "1/1/1", "/2", "-1", "1e2", "1/-2"])

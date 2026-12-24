@@ -18,13 +18,19 @@ const ten = new D(10)
 type Issue = "timeError" | `${Scale}Error`
 export function calculate(input: typeof example, lang: string) {
   const errors: Record<string, Issue> = {}
-  function read(text: string) {
-    const raw = text.trim()
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(10000)
+    .find((p) => p.type === "group")?.value
+  function read(text: string, allowGrouping = false) {
+    const raw =
+      allowGrouping && group && !group.trim()
+        ? text.trim().replace(/[ \u00a0\u202f]/g, group)
+        : text.trim()
     if (raw.length > 20 || /[Ee]/.test(raw)) return
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(raw, lang, { allowGrouping })
     return parsed.kind === "valid" ? new D(parsed.value) : undefined
   }
-  const parts = input.base.trim().split("/")
+  const parts = input.base.trim().split(/[/／⁄∕]/u, 3)
   const numerator = read(parts[0]!)
   const denominator = parts.length === 1 ? new D(1) : read(parts[1]!)
   const validTime = parts.length <= 2 && numerator?.gt(0) && denominator?.gt(0)
@@ -32,7 +38,7 @@ export function calculate(input: typeof example, lang: string) {
   let factor = new D(1)
   for (const { id, scale, value } of input.filters) {
     if (!value.trim()) continue
-    const n = read(value)
+    const n = read(value, scale === "factor")
     const [min, max] = (
       { stops: [0, 30], density: [0, 9], factor: [1, 1e9] } as const
     )[scale]

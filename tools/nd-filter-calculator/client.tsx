@@ -10,6 +10,12 @@ const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
+const filters = [
+  ["ND8", "8", "factor"],
+  ["ND64", "64", "factor"],
+  ["ND1000", "1000", "factor"],
+  ["10 EV", "10", "stops"],
+] as const
 const presets = [
   "1/1000",
   "1/500",
@@ -47,18 +53,18 @@ export default function NDFilterCalculator({
     input.filters.length === 1 &&
     !input.filters[0]!.value.trim()
   const rows = ["seconds", "total", "multiplier", "transmission"] as const
-  function line(label: string, value: string) {
+  function line(label: string, value: string, isolate = "\u2066") {
     return (
       label +
       " · " +
-      (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
+      (lang === "ar" || lang === "he" ? isolate + value + "\u2069" : value)
     )
   }
   const copy = result
     ? [
         line(m.base, input.base),
         ...input.filters.map((f) => line(m[f.scale], f.value)),
-        line(m.result, result.duration),
+        line(m.result, result.duration, "\u2068"),
         ...rows.flatMap((k) => (result[k] ? [line(m[k], result[k])] : [])),
       ].join("\n")
     : ""
@@ -163,15 +169,12 @@ export default function NDFilterCalculator({
                   </Button>
                 )}
               </div>
-              <div className="grid grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-2">
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
                 <select
                   aria-label={label + " · " + m.strength}
                   className="h-11 min-w-0 rounded-md border border-input bg-background px-2"
                   value={f.scale}
-                  onChange={(e) => {
-                    update("", e.target.value as Scale)
-                    focus(key)
-                  }}
+                  onChange={(e) => update("", e.target.value as Scale)}
                 >
                   {scales.map((k) => (
                     <option key={k} value={k}>
@@ -182,25 +185,17 @@ export default function NDFilterCalculator({
                 {field(key, f.value, update)}
               </div>
               <div className="flex flex-wrap gap-2" dir="ltr">
-                {["8", "64", "1000"].map((v) => (
+                {filters.map(([name, value, scale]) => (
                   <Button
-                    key={v}
+                    key={name}
                     variant="outline"
                     size="sm"
                     className="min-h-9"
-                    onClick={() => update(v, "factor")}
+                    onClick={() => update(value, scale)}
                   >
-                    ND{v}
+                    {name}
                   </Button>
                 ))}
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="min-h-9"
-                  onClick={() => update("10", "stops")}
-                >
-                  10 EV
-                </Button>
               </div>
             </div>
           )
