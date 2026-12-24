@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "حاسبة نسبة التروس",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "محرّر الأشكال الهندسية في GeoJSON",
     slug: "geojson-geometry-editor",

@@ -3,6 +3,7 @@ import { chartIcons } from "./chart-icon-map"
 import {
   Activity,
   Atom,
+  Cog,
   AtSign,
   ArrowLeftRight,
   AudioLines,
@@ -152,6 +153,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...imageIcons,
   activity: Activity,
   atom: Atom,
+  cog: Cog,
   "at-sign": AtSign,
   "arrow-left-right": ArrowLeftRight,
   archive: FileArchive,

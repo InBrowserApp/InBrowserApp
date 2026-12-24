@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator przełożenia przekładni",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "Edytor geometrii GeoJSON",
     slug: "geojson-geometry-editor",

@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator Rasio Roda Gigi",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "Editor Geometri GeoJSON",
     slug: "geojson-geometry-editor",

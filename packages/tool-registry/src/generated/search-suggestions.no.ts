@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator for utvekslingsforhold",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "Rediger GeoJSON-geometri",
     slug: "geojson-geometry-editor",

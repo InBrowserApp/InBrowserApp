@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "Calcolatore rapporto di trasmissione",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "Editor di geometrie GeoJSON",
     slug: "geojson-geometry-editor",

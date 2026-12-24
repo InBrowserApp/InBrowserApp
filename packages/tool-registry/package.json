@@ -366,6 +366,7 @@
     "@tool/gcd-lcm-calculator": "workspace:*",
     "@tool/gcode-comparison": "workspace:*",
     "@tool/gcode-viewer": "workspace:*",
+    "@tool/gear-ratio-calculator": "workspace:*",
     "@tool/geojson-geometry-editor": "workspace:*",
     "@tool/geojson-reprojector": "workspace:*",
     "@tool/geojson-simplifier": "workspace:*",

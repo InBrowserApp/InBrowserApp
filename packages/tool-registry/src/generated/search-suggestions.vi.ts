@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "Công cụ tính tỷ số truyền bánh răng",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "Trình chỉnh sửa hình học GeoJSON",
     slug: "geojson-geometry-editor",
