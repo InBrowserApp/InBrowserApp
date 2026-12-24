@@ -1,0 +1,20 @@
+{
+  "flatten": "Spłaszcz",
+  "unflatten": "Odtwórz",
+  "nested": "Zagnieżdżony JSON",
+  "flat": "Płaski JSON",
+  "openFile": "Otwórz plik",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "invalid": "Sprawdź składnię JSON i usuń powtarzające się klucze.",
+  "root": "Wpisz obiekt lub tablicę JSON.",
+  "path": "Sprawdź ścieżki. Użyj kropek dla kluczy oraz [0], [1] dla kolejnych indeksów tablicy. Unikaj sprzecznych ścieżek i zagnieżdżonych wartości.",
+  "large": "Użyj maksymalnie po 1 MiB dla wejścia i wyjścia, 64 poziomów i 50 000 węzłów.",
+  "fileError": "Nie udało się odczytać pliku. Użyj JSON w UTF-8.",
+  "reading": "Odczytywanie pliku…",
+  "reverse": "Użyj wyniku jako wejścia",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "download": "Pobierz JSON"
+}

@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "تسطيح JSON وإعادة تداخله",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "منسق JSON",
     slug: "json-formatter",
   },

@@ -1,0 +1,20 @@
+{
+  "flatten": "扁平化",
+  "unflatten": "还原",
+  "nested": "嵌套 JSON",
+  "flat": "扁平 JSON",
+  "openFile": "打开文件",
+  "example": "加载示例",
+  "clear": "清空",
+  "invalid": "请检查 JSON 语法并删除重复键。",
+  "root": "请输入 JSON 对象或数组。",
+  "path": "请检查路径。键用点分隔，连续数组索引用 [0]、[1]。避免路径冲突和嵌套值。",
+  "large": "输入和输出各限 1 MiB，最多 64 层和 50,000 个节点。",
+  "fileError": "无法读取文件，请使用 UTF-8 JSON。",
+  "reading": "正在读取文件…",
+  "reverse": "将结果用作输入",
+  "copy": "复制",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "下载 JSON"
+}

@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "שיטוח וביטול שיטוח JSON",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "מעצב JSON",
     slug: "json-formatter",
   },

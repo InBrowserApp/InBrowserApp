@@ -1,0 +1,20 @@
+{
+  "flatten": "Appiattisci",
+  "unflatten": "Ricostruisci",
+  "nested": "JSON annidato",
+  "flat": "JSON piatto",
+  "openFile": "Apri file",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "invalid": "Controlla la sintassi JSON e rimuovi le chiavi duplicate.",
+  "root": "Inserisci un oggetto o un array JSON.",
+  "path": "Controlla i percorsi. Usa punti per le chiavi e [0], [1] per indici consecutivi degli array. Evita percorsi in conflitto e valori annidati.",
+  "large": "Usa fino a 1 MiB ciascuno per input e output, 64 livelli e 50.000 nodi.",
+  "fileError": "Impossibile leggere il file. Usa JSON UTF-8.",
+  "reading": "Lettura file…",
+  "reverse": "Usa risultato come input",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica JSON"
+}

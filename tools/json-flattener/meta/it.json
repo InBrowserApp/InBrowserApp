@@ -1,0 +1,4 @@
+{
+  "name": "Appiattire e ricostruire JSON",
+  "description": "Appiattisci JSON annidato in chiavi con punti e indici di array o ricostruisci oggetti e array da percorsi piatti. Conserva localmente numeri grandi e contenitori vuoti."
+}

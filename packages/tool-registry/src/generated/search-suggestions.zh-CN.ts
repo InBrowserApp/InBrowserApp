@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 扁平化与还原工具",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "JSON 格式化器",
     slug: "json-formatter",
   },

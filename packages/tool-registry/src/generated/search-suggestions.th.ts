@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "แปลง JSON แบบซ้อนและแบบแบน",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "ตัวจัดรูปแบบ JSON",
     slug: "json-formatter",
   },

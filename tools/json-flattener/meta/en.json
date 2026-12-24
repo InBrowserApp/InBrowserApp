@@ -1,0 +1,4 @@
+{
+  "name": "JSON Flattener & Unflattener",
+  "description": "Flatten nested JSON into dotted keys and array indexes, or rebuild objects and arrays from flat paths. Preserve large numbers and empty containers locally."
+}

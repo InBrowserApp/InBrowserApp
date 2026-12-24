@@ -1,0 +1,4 @@
+{
+  "name": "JSON abflachen und verschachteln",
+  "description": "Wandle verschachteltes JSON in Schlüsselpfade um oder stelle Objekte und Arrays aus flachen Pfaden wieder her."
+}

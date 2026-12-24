@@ -1,0 +1,20 @@
+{
+  "flatten": "Platta ut",
+  "unflatten": "Återställ",
+  "nested": "Nästlad JSON",
+  "flat": "Platt JSON",
+  "openFile": "Öppna fil",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla nycklar.",
+  "root": "Ange ett JSON-objekt eller en array.",
+  "path": "Kontrollera sökvägarna. Använd punkter för nycklar och [0], [1] för löpande arrayindex. Undvik motstridiga sökvägar och nästlade värden.",
+  "large": "Använd högst 1 MiB vardera för indata och utdata, 64 nivåer och 50 000 noder.",
+  "fileError": "Filen kunde inte läsas. Använd UTF-8 JSON.",
+  "reading": "Läser fil…",
+  "reverse": "Använd resultat som indata",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner JSON"
+}

@@ -1,0 +1,20 @@
+{
+  "flatten": "Afvlakken",
+  "unflatten": "Herstellen",
+  "nested": "Geneste JSON",
+  "flat": "Vlakke JSON",
+  "openFile": "Bestand openen",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "invalid": "Controleer de JSON-syntaxis en verwijder dubbele sleutels.",
+  "root": "Voer een JSON-object of array in.",
+  "path": "Controleer de paden. Gebruik punten voor sleutels en [0], [1] voor opeenvolgende array-indexen. Vermijd conflicterende paden en geneste waarden.",
+  "large": "Gebruik maximaal 1 MiB voor invoer en uitvoer, 64 niveaus en 50.000 knooppunten.",
+  "fileError": "Bestand kon niet worden gelezen. Gebruik UTF-8 JSON.",
+  "reading": "Bestand lezen…",
+  "reverse": "Resultaat als invoer gebruiken",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "JSON downloaden"
+}

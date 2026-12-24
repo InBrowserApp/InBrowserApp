@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Làm phẳng và khôi phục JSON",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "Trình định dạng JSON",
     slug: "json-formatter",
   },

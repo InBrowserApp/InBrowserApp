@@ -1,0 +1,20 @@
+{
+  "flatten": "Flat ut",
+  "unflatten": "Gjenopprett",
+  "nested": "Nestet JSON",
+  "flat": "Flat JSON",
+  "openFile": "Åpne fil",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "invalid": "Kontroller JSON-syntaksen og fjern dupliserte nøkler.",
+  "root": "Skriv inn et JSON-objekt eller en array.",
+  "path": "Kontroller stiene. Bruk punktum for nøkler og [0], [1] for fortløpende arrayindekser. Unngå motstridende stier og nestede verdier.",
+  "large": "Bruk høyst 1 MiB for hver av inn- og utdata, 64 nivåer og 50 000 noder.",
+  "fileError": "Kunne ikke lese filen. Bruk UTF-8 JSON.",
+  "reading": "Leser fil…",
+  "reverse": "Bruk resultatet som inndata",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned JSON"
+}

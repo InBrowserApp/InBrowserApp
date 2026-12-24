@@ -1,0 +1,20 @@
+{
+  "flatten": "Düzleştir",
+  "unflatten": "Yeniden oluştur",
+  "nested": "İç içe JSON",
+  "flat": "Düz JSON",
+  "openFile": "Dosya aç",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "invalid": "JSON sözdizimini kontrol edin ve yinelenen anahtarları kaldırın.",
+  "root": "Bir JSON nesnesi veya dizisi girin.",
+  "path": "Yolları kontrol edin. Anahtarlar için nokta, ardışık dizi indeksleri için [0], [1] kullanın. Çakışan yollardan ve iç içe değerlerden kaçının.",
+  "large": "Girdi ve çıktı için ayrı ayrı en fazla 1 MiB, 64 düzey ve 50.000 düğüm kullanın.",
+  "fileError": "Dosya okunamadı. UTF-8 JSON kullanın.",
+  "reading": "Dosya okunuyor…",
+  "reverse": "Sonucu girdi olarak kullan",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": "JSON indir"
+}

@@ -1,0 +1,20 @@
+{
+  "flatten": "평탄화",
+  "unflatten": "복원",
+  "nested": "중첩 JSON",
+  "flat": "평탄한 JSON",
+  "openFile": "파일 열기",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "invalid": "JSON 구문을 확인하고 중복 키를 제거하세요.",
+  "root": "JSON 객체 또는 배열을 입력하세요.",
+  "path": "경로를 확인하세요. 키는 점으로 구분하고 연속된 배열 인덱스에는 [0], [1]을 사용하세요. 충돌하는 경로와 중첩 값은 피하세요.",
+  "large": "입력과 출력은 각각 최대 1 MiB, 64단계, 50,000개 노드입니다.",
+  "fileError": "파일을 읽을 수 없습니다. UTF-8 JSON을 사용하세요.",
+  "reading": "파일 읽는 중…",
+  "reverse": "결과를 입력으로 사용",
+  "copy": "복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "download": "JSON 다운로드"
+}

@@ -1,0 +1,20 @@
+{
+  "flatten": "Làm phẳng",
+  "unflatten": "Khôi phục",
+  "nested": "JSON lồng nhau",
+  "flat": "JSON phẳng",
+  "openFile": "Mở tệp",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "invalid": "Kiểm tra cú pháp JSON và xóa khóa trùng.",
+  "root": "Nhập đối tượng hoặc mảng JSON.",
+  "path": "Kiểm tra đường dẫn. Dùng dấu chấm giữa các khóa và [0], [1] cho chỉ số mảng liên tiếp. Tránh đường dẫn xung đột và giá trị lồng nhau.",
+  "large": "Đầu vào và đầu ra tối đa 1 MiB mỗi bên, 64 cấp và 50.000 nút.",
+  "fileError": "Không thể đọc tệp. Hãy dùng JSON UTF-8.",
+  "reading": "Đang đọc tệp…",
+  "reverse": "Dùng kết quả làm đầu vào",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải JSON"
+}
