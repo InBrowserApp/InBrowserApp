@@ -1,3 +1,4 @@
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 export type SplitMode = "rows" | "bytes"
 export type SplitError =
   | {
@@ -43,11 +44,10 @@ export function splitJson(
 ): { files: File[]; totalRows: number; zipName: string } | SplitError {
   const lines = /\.(?:jsonl|ndjson)$/i.test(filename)
   const ext = lines ? filename.split(".").pop()!.toLowerCase() : "json"
-  const stem =
-    filename
-      .replace(/\.(?:jsonl?|ndjson)$/i, "")
-      .replace(/[/\\]/g, "_")
-      .trim() || "data"
+  const stem = fitDownloadName(
+    filename.replace(/\.(?:jsonl?|ndjson)$/i, "").trim() || "data",
+    "-part-0001.ndjson".length
+  )
   let start = data[0] === 239 && data[1] === 187 && data[2] === 191 ? 3 : 0
   let end = data.length
   if (!lines) {

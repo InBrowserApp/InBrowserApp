@@ -2,7 +2,7 @@
   "choose": "JSON 파일 선택",
   "replace": "파일 변경",
   "drop": "JSON, JSONL 또는 NDJSON 파일을 여기에 놓으세요",
-  "hint": "UTF-8 배열(.json) 또는 한 줄에 값 하나(.jsonl, .ndjson)를 사용하세요. 최대 100 MiB.",
+  "hint": "UTF-8 배열(.json) 또는 한 줄에 값 하나(.jsonl, .ndjson)를 사용하세요. 최대 100 MiB. ZIP 하나에 최대 2,000개 파일을 담을 수 있습니다.",
   "splitBy": "분할 기준",
   "byRows": "레코드 수",
   "bySize": "파일 크기",

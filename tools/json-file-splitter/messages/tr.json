@@ -2,7 +2,7 @@
   "choose": "JSON dosyası seç",
   "replace": "Dosyayı değiştir",
   "drop": "JSON, JSONL veya NDJSON dosyasını buraya bırakın",
-  "hint": "UTF-8 dizisi (.json) veya satır başına bir değer (.jsonl ya da .ndjson) kullanın. En fazla 100 MiB.",
+  "hint": "UTF-8 dizisi (.json) veya satır başına bir değer (.jsonl ya da .ndjson) kullanın. En fazla 100 MiB. Her ZIP en fazla 2.000 dosya içerebilir.",
   "splitBy": "Bölme ölçütü",
   "byRows": "Kayıt sayısı",
   "bySize": "Dosya boyutu",

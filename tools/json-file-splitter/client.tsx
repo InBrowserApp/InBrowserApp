@@ -154,8 +154,12 @@ export default function Client({
                         : undefined
                   }
                   onChange={(event) => {
-                    if (bySize) setSize(event.currentTarget.value)
-                    else setRows(event.currentTarget.value)
+                    const value = event.currentTarget.value.replace(
+                      /[०-९๐-๙]/g,
+                      (d) => String(d.charCodeAt(0) - (d < "๐" ? 0x966 : 0xe50))
+                    )
+                    if (bySize) setSize(value)
+                    else setRows(value)
                     setStatus(null)
                   }}
                 />

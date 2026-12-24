@@ -2,7 +2,7 @@
   "choose": "Wybierz plik JSON",
   "replace": "Zmień plik",
   "drop": "Upuść tutaj plik JSON, JSONL lub NDJSON",
-  "hint": "Użyj tablicy UTF-8 (.json) lub jednej wartości na wiersz (.jsonl lub .ndjson), do 100 MiB.",
+  "hint": "Użyj tablicy UTF-8 (.json) lub jednej wartości na wiersz (.jsonl lub .ndjson), do 100 MiB. Do 2000 plików w archiwum ZIP.",
   "splitBy": "Podziel według",
   "byRows": "Liczba rekordów",
   "bySize": "Rozmiar pliku",

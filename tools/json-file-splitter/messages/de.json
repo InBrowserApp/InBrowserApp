@@ -2,7 +2,7 @@
   "choose": "JSON-Datei auswählen",
   "replace": "Datei ändern",
   "drop": "JSON-, JSONL- oder NDJSON-Datei hier ablegen",
-  "hint": "UTF-8-Array (.json) oder ein Wert pro Zeile (.jsonl oder .ndjson), bis 100 MiB.",
+  "hint": "UTF-8-Array (.json) oder ein Wert pro Zeile (.jsonl oder .ndjson), bis 100 MiB. Maximal 2.000 Dateien pro ZIP-Archiv.",
   "splitBy": "Aufteilen nach",
   "byRows": "Anzahl der Datensätze",
   "bySize": "Dateigröße",

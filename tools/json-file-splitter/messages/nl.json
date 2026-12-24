@@ -2,7 +2,7 @@
   "choose": "JSON-bestand kiezen",
   "replace": "Bestand wijzigen",
   "drop": "Zet hier een JSON-, JSONL- of NDJSON-bestand neer",
-  "hint": "Gebruik een UTF-8-array (.json) of één waarde per regel (.jsonl of .ndjson), tot 100 MiB.",
+  "hint": "Gebruik een UTF-8-array (.json) of één waarde per regel (.jsonl of .ndjson), tot 100 MiB. Maximaal 2.000 bestanden per zipbestand.",
   "splitBy": "Splitsen op",
   "byRows": "Aantal records",
   "bySize": "Bestandsgrootte",

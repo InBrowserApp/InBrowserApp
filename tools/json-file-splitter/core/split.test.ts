@@ -77,3 +77,17 @@ test("bounds the number of parts", () => {
     kind: "tooMany",
   })
 })
+
+test("reserves space for numbering, extensions and temporary download suffixes", () => {
+  for (const name of ["x".repeat(250) + ".json", "泳".repeat(82) + ".ndjson"]) {
+    const lines = name.endsWith(".ndjson")
+    const parts = run(lines ? "1\n2" : "[1,2]", 1, name)
+    if ("kind" in parts) throw Error(parts.kind)
+    const names = parts.files.map((f) => f.name)
+    expect(names[1]).toMatch(/-part-0002\.(?:json|ndjson)$/)
+    for (const path of [...names, parts.zipName]) {
+      expect(encode(path + ".crdownload").length).toBeLessThanOrEqual(255)
+      expect(path).not.toContain("�")
+    }
+  }
+})

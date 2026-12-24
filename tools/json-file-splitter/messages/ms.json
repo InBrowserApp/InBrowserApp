@@ -2,7 +2,7 @@
   "choose": "Pilih fail JSON",
   "replace": "Tukar fail",
   "drop": "Lepaskan fail JSON, JSONL atau NDJSON di sini",
-  "hint": "Gunakan tatasusunan UTF-8 (.json) atau satu nilai setiap baris (.jsonl atau .ndjson). Sehingga 100 MiB.",
+  "hint": "Gunakan tatasusunan UTF-8 (.json) atau satu nilai setiap baris (.jsonl atau .ndjson). Sehingga 100 MiB. Sehingga 2,000 fail bagi setiap ZIP.",
   "splitBy": "Pisahkan mengikut",
   "byRows": "Bilangan rekod",
   "bySize": "Saiz fail",

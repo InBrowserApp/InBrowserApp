@@ -2,7 +2,7 @@
   "choose": "选择 JSON 文件",
   "replace": "更换文件",
   "drop": "将 JSON、JSONL 或 NDJSON 文件拖到这里",
-  "hint": "请选择 UTF-8 编码的 JSON 数组（.json）或每行一个值的文件（.jsonl、.ndjson），最大 100 MiB。",
+  "hint": "请选择 UTF-8 编码的 JSON 数组（.json）或每行一个值的文件（.jsonl、.ndjson），最大 100 MiB。每个 ZIP 最多包含 2,000 个文件。",
   "splitBy": "拆分依据",
   "byRows": "记录数",
   "bySize": "文件大小",

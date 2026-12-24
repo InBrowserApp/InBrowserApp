@@ -2,7 +2,7 @@
   "choose": "Pilih file JSON",
   "replace": "Ganti file",
   "drop": "Letakkan file JSON, JSONL, atau NDJSON di sini",
-  "hint": "Gunakan array UTF-8 (.json) atau satu nilai per baris (.jsonl atau .ndjson). Maksimal 100 MiB.",
+  "hint": "Gunakan array UTF-8 (.json) atau satu nilai per baris (.jsonl atau .ndjson). Maksimal 100 MiB. Maksimal 2.000 file per ZIP.",
   "splitBy": "Pisahkan berdasarkan",
   "byRows": "Jumlah rekaman",
   "bySize": "Ukuran file",

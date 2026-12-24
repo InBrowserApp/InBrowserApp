@@ -2,7 +2,7 @@
   "choose": "JSONファイルを選択",
   "replace": "ファイルを変更",
   "drop": "JSON、JSONL、NDJSONファイルをドロップ",
-  "hint": "UTF-8の配列（.json）または1行1値（.jsonl、.ndjson）を使用します。最大100 MiB。",
+  "hint": "UTF-8の配列（.json）または1行1値（.jsonl、.ndjson）を使用します。最大100 MiB。ZIP 1 件につき最大 2,000 ファイルです。",
   "splitBy": "分割基準",
   "byRows": "レコード数",
   "bySize": "ファイルサイズ",

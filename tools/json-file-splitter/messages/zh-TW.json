@@ -2,7 +2,7 @@
   "choose": "選擇 JSON 檔案",
   "replace": "更換檔案",
   "drop": "將 JSON、JSONL 或 NDJSON 檔案拖放至此",
-  "hint": "使用 UTF-8 陣列（.json）或每行一個值（.jsonl 或 .ndjson），最大 100 MiB。",
+  "hint": "使用 UTF-8 陣列（.json）或每行一個值（.jsonl 或 .ndjson），最大 100 MiB。每個 ZIP 最多可包含 2,000 個檔案。",
   "splitBy": "分割依據",
   "byRows": "記錄數",
   "bySize": "檔案大小",

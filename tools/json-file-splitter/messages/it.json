@@ -2,7 +2,7 @@
   "choose": "Scegli file JSON",
   "replace": "Cambia file",
   "drop": "Trascina qui un file JSON, JSONL o NDJSON",
-  "hint": "Usa un array UTF-8 (.json) o un valore per riga (.jsonl o .ndjson). Fino a 100 MiB.",
+  "hint": "Usa un array UTF-8 (.json) o un valore per riga (.jsonl o .ndjson). Fino a 100 MiB. Fino a 2.000 file per archivio ZIP.",
   "splitBy": "Dividi per",
   "byRows": "Numero di record",
   "bySize": "Dimensione file",

@@ -2,7 +2,7 @@
   "choose": "Velg JSON-fil",
   "replace": "Bytt fil",
   "drop": "Slipp en JSON-, JSONL- eller NDJSON-fil her",
-  "hint": "Bruk en UTF-8-array (.json) eller én verdi per linje (.jsonl eller .ndjson), opptil 100 MiB.",
+  "hint": "Bruk en UTF-8-array (.json) eller én verdi per linje (.jsonl eller .ndjson), opptil 100 MiB. Opptil 2 000 filer per ZIP-arkiv.",
   "splitBy": "Del etter",
   "byRows": "Antall poster",
   "bySize": "Filstørrelse",

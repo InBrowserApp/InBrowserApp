@@ -2,7 +2,7 @@
   "choose": "Chọn tệp JSON",
   "replace": "Đổi tệp",
   "drop": "Thả tệp JSON, JSONL hoặc NDJSON vào đây",
-  "hint": "Dùng mảng UTF-8 (.json) hoặc một giá trị mỗi dòng (.jsonl hoặc .ndjson). Tối đa 100 MiB.",
+  "hint": "Dùng mảng UTF-8 (.json) hoặc một giá trị mỗi dòng (.jsonl hoặc .ndjson). Tối đa 100 MiB. Tối đa 2.000 tệp trong mỗi tệp ZIP.",
   "splitBy": "Chia theo",
   "byRows": "Số bản ghi",
   "bySize": "Kích thước tệp",
