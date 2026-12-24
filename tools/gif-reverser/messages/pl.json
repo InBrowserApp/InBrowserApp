@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz animowany GIF",
+  "changeFile": "Zmień GIF",
+  "dropHint": "lub upuść GIF tutaj",
+  "privacy": "GIF pozostaje w tej przeglądarce.",
+  "cancel": "Anuluj",
+  "play": "Odtwórz",
+  "stop": "Zatrzymaj",
+  "download": "Pobierz GIF",
+  "invalid": "Wybierz prawidłowy animowany GIF z co najmniej dwiema klatkami.",
+  "frames": "Klatki",
+  "mode": "Odtwarzanie",
+  "reverse": "Wspak",
+  "bounce": "Tam i z powrotem",
+  "hint": "Tryb tam i z powrotem zapętla się bez powtarzania pierwszej i ostatniej klatki w punktach zwrotu.",
+  "preview": "Odwrócony GIF",
+  "loop": "GIF boomerang",
+  "working": "Przetwarzanie GIF-a…",
+  "retry": "Spróbuj ponownie",
+  "limit": "Użyj GIF-a do 25 MB i 500 klatek, maksymalnie 4 096 pikseli na bok i 20 milionów pikseli łącznie.",
+  "failed": "Nie udało się utworzyć GIF-a. Spróbuj mniejszej animacji lub innej przeglądarki."
+}

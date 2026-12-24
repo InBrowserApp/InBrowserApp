@@ -19,6 +19,7 @@
     "./animation-worker": "./src/animation-worker.ts",
     "./png-chunks": "./src/png-chunks.ts",
     "./img2webp-encoder": "./src/img2webp-encoder.ts",
+    "./gif-inspect": "./src/gif-inspect.ts",
     "./gif-encoder": "./src/gif-encoder.ts",
     "./webp-container": "./src/webp-container.ts",
     "./apng-encoder": "./src/apng-encoder.ts",

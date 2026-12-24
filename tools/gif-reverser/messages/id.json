@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih GIF animasi",
+  "changeFile": "Ganti GIF",
+  "dropHint": "atau letakkan GIF di sini",
+  "privacy": "GIF Anda tetap di browser ini.",
+  "cancel": "Batal",
+  "play": "Putar",
+  "stop": "Hentikan",
+  "download": "Unduh GIF",
+  "invalid": "Pilih GIF animasi yang valid dengan setidaknya dua frame.",
+  "frames": "Frame",
+  "mode": "Pemutaran",
+  "reverse": "Balik",
+  "bounce": "Maju dan mundur",
+  "hint": "Maju dan mundur berulang terus tanpa mengulang frame pertama dan terakhir saat berbalik.",
+  "preview": "GIF terbalik",
+  "loop": "GIF boomerang",
+  "working": "Memproses GIF…",
+  "retry": "Coba lagi",
+  "limit": "Gunakan GIF hingga 25 MB dan 500 frame, maksimal 4.096 piksel per sisi dan 20 juta piksel di seluruh frame.",
+  "failed": "GIF tidak dapat dibuat. Coba animasi lebih kecil atau browser lain."
+}

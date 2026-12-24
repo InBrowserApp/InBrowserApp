@@ -463,6 +463,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gif-compressor": () => import("@tool/gif-compressor/page"),
   "gif-maker": () => import("@tool/gif-maker/page"),
   "gif-resizer": () => import("@tool/gif-resizer/page"),
+  "gif-reverser": () => import("@tool/gif-reverser/page"),
   "gif-speed-changer": () => import("@tool/gif-speed-changer/page"),
   "gif-to-animated-webp-converter": () =>
     import("@tool/gif-to-animated-webp-converter/page"),

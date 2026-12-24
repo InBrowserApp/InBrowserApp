@@ -189,3 +189,26 @@ test("GIF keeps stored zero timing separate from the conversion delay", () => {
     vi.unstubAllGlobals()
   }
 })
+
+test("GIF control applies to the next image across multiple comments", () => {
+  const bytes = fixture("animation.gif")
+  const control = bytes.findIndex(
+    (byte, i) => byte === 0x21 && bytes[i + 1] === 0xf9
+  )
+  expect(control).toBeGreaterThan(0)
+  bytes.set([12, 17, 0], control + 3)
+  const comment = [33, 254, 1, 65, 0]
+  const gif = Uint8Array.of(
+    ...bytes.slice(0, control + 8),
+    ...comment,
+    ...comment,
+    ...bytes.slice(control + 8)
+  )
+  vi.stubGlobal("ImageData", vi.fn())
+  try {
+    const [first] = readGif(gif.buffer).frames
+    expect(first).toMatchObject({ storedDelay: 170, dispose: "previous" })
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})

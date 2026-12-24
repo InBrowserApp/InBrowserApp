@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Animiertes GIF auswählen",
+  "changeFile": "GIF wechseln",
+  "dropHint": "oder ein GIF hierher ziehen",
+  "privacy": "Dein GIF bleibt in diesem Browser.",
+  "cancel": "Abbrechen",
+  "play": "Abspielen",
+  "stop": "Stoppen",
+  "download": "GIF herunterladen",
+  "invalid": "Wähle ein gültiges animiertes GIF mit mindestens zwei Einzelbildern aus.",
+  "frames": "Frames",
+  "mode": "Wiedergabe",
+  "reverse": "Rückwärts",
+  "bounce": "Vorwärts und zurück",
+  "hint": "Vorwärts und zurück läuft endlos, ohne Anfangs- und Endframe an den Wendepunkten zu wiederholen.",
+  "preview": "Umgekehrtes GIF",
+  "loop": "Boomerang-GIF",
+  "working": "GIF wird verarbeitet…",
+  "retry": "Erneut versuchen",
+  "limit": "Verwende ein GIF bis 25 MB und 500 Frames, mit höchstens 4.096 Pixeln pro Seite und insgesamt 20 Millionen Pixeln über alle Frames.",
+  "failed": "GIF konnte nicht erstellt werden. Versuche eine kleinere Animation oder einen anderen Browser."
+}

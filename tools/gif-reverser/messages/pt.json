@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Escolher um GIF animado",
+  "changeFile": "Trocar GIF",
+  "dropHint": "ou solte um GIF aqui",
+  "privacy": "Seu GIF permanece neste navegador.",
+  "cancel": "Cancelar",
+  "play": "Reproduzir",
+  "stop": "Parar",
+  "download": "Baixar GIF",
+  "invalid": "Escolha um GIF animado válido com pelo menos dois quadros.",
+  "frames": "Quadros",
+  "mode": "Reprodução",
+  "reverse": "Inverter",
+  "bounce": "Ida e volta",
+  "hint": "Ida e volta repete continuamente sem repetir o primeiro e o último quadro nas mudanças de direção.",
+  "preview": "GIF invertido",
+  "loop": "GIF de ida e volta",
+  "working": "Processando GIF…",
+  "retry": "Tentar novamente",
+  "limit": "Use um GIF de até 25 MB e 500 quadros, com no máximo 4.096 pixels por lado e 20 milhões de pixels no total dos quadros.",
+  "failed": "Não foi possível criar o GIF. Tente uma animação menor ou outro navegador."
+}

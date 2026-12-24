@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Kies een bewegende GIF",
+  "changeFile": "Andere GIF kiezen",
+  "dropHint": "of sleep hier een GIF naartoe",
+  "privacy": "Je GIF blijft in deze browser.",
+  "cancel": "Annuleren",
+  "play": "Afspelen",
+  "stop": "Stoppen",
+  "download": "GIF downloaden",
+  "invalid": "Kies een geldige bewegende GIF met minstens twee frames.",
+  "frames": "Frames",
+  "mode": "Afspelen",
+  "reverse": "Achteruit",
+  "bounce": "Vooruit en terug",
+  "hint": "Vooruit en terug herhaalt continu zonder het eerste en laatste frame bij de keerpunten te herhalen.",
+  "preview": "Omgekeerde GIF",
+  "loop": "Boomerang-GIF",
+  "working": "GIF verwerken…",
+  "retry": "Opnieuw proberen",
+  "limit": "Gebruik een GIF van maximaal 25 MB en 500 frames, met maximaal 4.096 pixels per zijde en 20 miljoen pixels over alle frames.",
+  "failed": "GIF maken mislukt. Probeer een kleinere animatie of een andere browser."
+}

@@ -7,10 +7,9 @@ import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import {
   inspect,
   maxBytes,
-  retime,
-  timing,
   type Animation,
-} from "./core/timing"
+} from "@workspace/raster-image/gif-inspect"
+import { retime, timing } from "./core/timing"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Source = Animation & { file: File; poster: string; name: string }

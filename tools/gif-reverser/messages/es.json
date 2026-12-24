@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Elegir un GIF animado",
+  "changeFile": "Cambiar GIF",
+  "dropHint": "o arrastra un GIF aquí",
+  "privacy": "Tu GIF permanece en este navegador.",
+  "cancel": "Cancelar",
+  "play": "Reproducir",
+  "stop": "Detener",
+  "download": "Descargar GIF",
+  "invalid": "Elige un GIF animado válido con al menos dos fotogramas.",
+  "frames": "Fotogramas",
+  "mode": "Reproducción",
+  "reverse": "Invertir",
+  "bounce": "Ida y vuelta",
+  "hint": "Ida y vuelta se repite continuamente sin repetir el primer y último fotograma en los cambios de dirección.",
+  "preview": "GIF invertido",
+  "loop": "GIF de ida y vuelta",
+  "working": "Procesando GIF…",
+  "retry": "Intentar de nuevo",
+  "limit": "Usa un GIF de hasta 25 MB y 500 fotogramas, con un máximo de 4.096 píxeles por lado y 20 millones de píxeles entre todos los fotogramas.",
+  "failed": "No se pudo crear el GIF. Prueba una animación más pequeña u otro navegador."
+}

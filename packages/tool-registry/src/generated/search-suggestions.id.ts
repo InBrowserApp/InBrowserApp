@@ -1859,6 +1859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Balik GIF",
+    slug: "gif-reverser",
+  },
+  {
+    category: "image",
     name: "Pengubah Kecepatan GIF",
     slug: "gif-speed-changer",
   },

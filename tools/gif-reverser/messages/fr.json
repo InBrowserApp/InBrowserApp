@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir un GIF animé",
+  "changeFile": "Changer de GIF",
+  "dropHint": "ou déposez un GIF ici",
+  "privacy": "Votre GIF reste dans ce navigateur.",
+  "cancel": "Annuler",
+  "play": "Lire",
+  "stop": "Arrêter",
+  "download": "Télécharger le GIF",
+  "invalid": "Choisissez un GIF animé valide contenant au moins deux images.",
+  "frames": "Images",
+  "mode": "Lecture",
+  "reverse": "Inverser",
+  "bounce": "Aller-retour",
+  "hint": "L’aller-retour boucle en continu sans répéter la première et la dernière image aux changements de sens.",
+  "preview": "GIF inversé",
+  "loop": "GIF aller-retour",
+  "working": "Traitement du GIF…",
+  "retry": "Réessayer",
+  "limit": "Utilisez un GIF de 25 Mo et 500 images maximum, avec au plus 4 096 pixels par côté et 20 millions de pixels pour toutes les images.",
+  "failed": "Impossible de créer le GIF. Essayez une animation plus petite ou un autre navigateur."
+}

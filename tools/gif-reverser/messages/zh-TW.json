@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇 GIF 動畫",
+  "changeFile": "更換 GIF",
+  "dropHint": "或將 GIF 拖曳到這裡",
+  "privacy": "GIF 只會在目前的瀏覽器中處理。",
+  "cancel": "取消",
+  "play": "播放",
+  "stop": "停止",
+  "download": "下載 GIF",
+  "invalid": "請選擇至少含兩個影格的有效 GIF 動畫。",
+  "frames": "影格數",
+  "mode": "播放方式",
+  "reverse": "倒放",
+  "bounce": "往返播放",
+  "hint": "往返播放會持續循環，轉向時不重複第一個和最後一個影格。",
+  "preview": "倒放 GIF",
+  "loop": "來回播放的 GIF",
+  "working": "正在處理 GIF…",
+  "retry": "重試",
+  "limit": "GIF 上限為 25 MB、500 個影格、每邊 4,096 像素，所有影格合計不超過 2,000 萬像素。",
+  "failed": "無法產生 GIF，請嘗試較小的動畫或其他瀏覽器。"
+}

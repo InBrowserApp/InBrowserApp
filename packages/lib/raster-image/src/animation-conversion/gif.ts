@@ -5,7 +5,19 @@ export function readGif(buffer: ArrayBuffer): DecodedAnimation {
   const gif = parseGIF(buffer)
   const { signature, version } = gif.header
   const { width, height } = gif.lsd
-  const frames = gif.frames.filter((frame) => "image" in frame)
+  // gifuct-js can split a graphic control extension from its image when
+  // multiple comments intervene. Only the next graphic consumes it.
+  type GifFrame = Parameters<typeof decompressFrame>[0]
+  const frames: GifFrame[] = []
+  let control: GifFrame["gce"] | undefined
+  for (const block of gif.frames) {
+    if ("gce" in block) control = block.gce
+    if ("image" in block) {
+      if (control) block.gce = control
+      frames.push(block)
+    }
+    if ("image" in block || "text" in block) control = undefined
+  }
   if (
     signature !== "GIF" ||
     !["87a", "89a"].includes(version) ||

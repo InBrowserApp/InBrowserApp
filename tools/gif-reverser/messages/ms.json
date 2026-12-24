@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih GIF beranimasi",
+  "changeFile": "Tukar GIF",
+  "dropHint": "atau lepaskan GIF di sini",
+  "privacy": "GIF anda kekal dalam pelayar ini.",
+  "cancel": "Batal",
+  "play": "Main",
+  "stop": "Henti",
+  "download": "Muat turun GIF",
+  "invalid": "Pilih GIF beranimasi yang sah dengan sekurang-kurangnya dua bingkai.",
+  "frames": "Bingkai",
+  "mode": "Main balik",
+  "reverse": "Terbalikkan",
+  "bounce": "Maju dan mundur",
+  "hint": "Maju dan mundur berulang berterusan tanpa mengulang bingkai pertama dan terakhir pada titik pusingan.",
+  "preview": "GIF terbalik",
+  "loop": "GIF bumerang",
+  "working": "Memproses GIF…",
+  "retry": "Cuba lagi",
+  "limit": "Gunakan GIF sehingga 25 MB dan 500 bingkai, maksimum 4,096 piksel setiap sisi dan 20 juta piksel merentas semua bingkai.",
+  "failed": "GIF tidak dapat dihasilkan. Cuba animasi lebih kecil atau pelayar lain."
+}

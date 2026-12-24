@@ -1,0 +1,22 @@
+{
+  "chooseFile": "움직이는 GIF 선택",
+  "changeFile": "GIF 변경",
+  "dropHint": "또는 여기에 GIF를 끌어다 놓으세요",
+  "privacy": "GIF는 이 브라우저에서만 처리됩니다.",
+  "cancel": "취소",
+  "play": "재생",
+  "stop": "정지",
+  "download": "GIF 다운로드",
+  "invalid": "프레임이 2개 이상인 유효한 GIF 애니메이션을 선택하세요.",
+  "frames": "프레임",
+  "mode": "재생 방식",
+  "reverse": "역재생",
+  "bounce": "앞뒤로",
+  "hint": "앞뒤 재생은 방향을 바꾸는 지점에서 처음과 마지막 프레임을 반복하지 않고 계속 반복합니다.",
+  "preview": "역재생 GIF",
+  "loop": "왕복 GIF",
+  "working": "GIF 처리 중…",
+  "retry": "다시 시도",
+  "limit": "25 MB, 500프레임, 각 변 4,096픽셀, 전체 프레임 합계 2,000만 픽셀 이하 GIF를 사용하세요.",
+  "failed": "GIF를 만들 수 없습니다. 더 작은 애니메이션이나 다른 브라우저를 사용하세요."
+}

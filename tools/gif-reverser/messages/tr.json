@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Hareketli GIF seç",
+  "changeFile": "GIF dosyasını değiştir",
+  "dropHint": "veya bir GIF dosyasını buraya bırakın",
+  "privacy": "GIF dosyanız bu tarayıcıda kalır.",
+  "cancel": "İptal",
+  "play": "Oynat",
+  "stop": "Durdur",
+  "download": "GIF indir",
+  "invalid": "En az iki kare içeren geçerli bir hareketli GIF seçin.",
+  "frames": "Kareler",
+  "mode": "Oynatma",
+  "reverse": "Tersine çevir",
+  "bounce": "İleri ve geri",
+  "hint": "İleri ve geri, dönüşlerde ilk ve son kareyi tekrarlamadan sürekli döngü yapar.",
+  "preview": "Tersine çevrilmiş GIF",
+  "loop": "İleri-geri GIF",
+  "working": "GIF işleniyor…",
+  "retry": "Tekrar dene",
+  "limit": "En fazla 25 MB ve 500 kare; kenar başına en fazla 4.096 piksel ve tüm karelerde toplam 20 milyon piksel olan GIF kullanın.",
+  "failed": "GIF oluşturulamadı. Daha küçük bir animasyon veya başka tarayıcı deneyin."
+}

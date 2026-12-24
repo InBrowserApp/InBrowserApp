@@ -1859,6 +1859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIFを逆再生",
+    slug: "gif-reverser",
+  },
+  {
+    category: "image",
     name: "GIF速度変更",
     slug: "gif-speed-changer",
   },
