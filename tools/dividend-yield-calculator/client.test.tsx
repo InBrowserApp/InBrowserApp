@@ -66,9 +66,17 @@ test("keeps precision until presentation and supports zero dividends", () => {
   ).toBe("11,999,999,999,976,000,000,000,012.00")
 })
 test("rejects invalid amounts and withholding without stale figures", () => {
-  for (const price of ["0", "-1", "1e2", "1,000", "1000000000000", "0.0000001"])
+  for (const price of [
+    "0",
+    "-1",
+    "1e2",
+    "1,000",
+    "1000000000000",
+    "1".repeat(25),
+    "0.0000001",
+  ])
     expect(run({ price }).errors.price).toBe("priceError")
-  for (const tax of ["-1", "100.0001", "5.22222"])
+  for (const tax of ["-1", "100.0001", "5.22222", "1.234500"])
     expect(run({ tax }).errors.tax).toBe("taxError")
   expect(run({ shares: "oops", dividend: "-1" }).errors).toEqual({
     shares: "amountError",
@@ -111,3 +119,18 @@ test("formats RTL summaries with isolated amounts", async () => {
     expect(copy).toHaveBeenCalledWith(expect.stringContaining("\u206650\u2069"))
   )
 })
+test.each([
+  [m.shares, "oops", m.amountError],
+  [m.tax, "101", m.taxError],
+])(
+  "does not request valid price and dividend when %s is invalid",
+  (label, value, error) => {
+    render(<Client lang="en" messages={m} />)
+    change(label!, value!)
+    expect(screen.getByRole("alert").textContent).toBe(error)
+    expect(screen.queryByText(m.empty)).toBeNull()
+    expect(
+      screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
+    ).toBe(true)
+  }
+)

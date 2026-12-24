@@ -22,14 +22,17 @@ export function calculate(input: Entries, lang: string) {
   function read(k: Field) {
     const raw = input[k].trim()
     if (!raw) return k === "tax" ? new D(0) : null
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-    if (
-      parsed.kind === "valid" &&
-      /^\+?\d{1,12}(?:\.\d{0,6})?$/.test(parsed.value)
-    ) {
+    const pattern =
+      k === "tax"
+        ? /^\+?\d{1,12}(?:\.\d{0,4})?$/
+        : /^\+?\d{1,12}(?:\.\d{0,6})?$/
+    const parsed =
+      raw.length > 24
+        ? null
+        : parseDecimalText(raw, lang, { allowGrouping: false })
+    if (parsed?.kind === "valid" && pattern.test(parsed.value)) {
       const n = new D(parsed.value)
-      if (k === "tax" ? n.lte(100) && n.dp() <= 4 : k !== "price" || n.gt(0))
-        return n
+      if (k === "tax" ? n.lte(100) : k !== "price" || n.gt(0)) return n
     }
     errors[k] =
       k === "tax" ? "taxError" : k === "price" ? "priceError" : "amountError"

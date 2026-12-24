@@ -48,6 +48,9 @@ export default function DividendYieldCalculator({
     label +
     " — " +
     (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
+  const visibleRows = rows.flatMap((k) =>
+    result?.[k] ? [{ key: k, value: result[k] }] : []
+  )
   const copy = result
     ? [
         ...fields
@@ -56,7 +59,7 @@ export default function DividendYieldCalculator({
             line(m[k], k === "frequency" ? m[input.frequency] : input[k])
           ),
         line(m.yield, result.yield),
-        ...rows.flatMap((k) => (result[k] ? [line(m[k], result[k])] : [])),
+        ...visibleRows.map(({ key, value }) => line(m[key], value)),
       ].join("\n")
     : ""
   return (
@@ -164,25 +167,24 @@ export default function DividendYieldCalculator({
               <bdi dir="ltr">{result.yield}</bdi>
             </p>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {Object.keys(errors).length ? "—" : m.empty}
+            </p>
           )}
         </div>
         {result && (
           <dl className="divide-y">
-            {rows.map(
-              (k) =>
-                result[k] && (
-                  <div
-                    key={k}
-                    className="flex flex-wrap items-baseline justify-between gap-x-2 py-2.5"
-                  >
-                    <dt className="text-sm text-muted-foreground">{m[k]}</dt>
-                    <dd dir="ltr" className="font-medium tabular-nums">
-                      {result[k]}
-                    </dd>
-                  </div>
-                )
-            )}
+            {visibleRows.map(({ key: k, value }) => (
+              <div
+                key={k}
+                className="flex flex-wrap items-baseline justify-between gap-x-2 py-2.5"
+              >
+                <dt className="text-sm text-muted-foreground">{m[k]}</dt>
+                <dd dir="ltr" className="font-medium tabular-nums">
+                  {value}
+                </dd>
+              </div>
+            ))}
           </dl>
         )}
         {result && !result.gross && (
