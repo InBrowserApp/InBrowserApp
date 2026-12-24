@@ -93,6 +93,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-volume-changer": () => import("@tool/audio-volume-changer/page"),
   "auto-loan-calculator": () => import("@tool/auto-loan-calculator/page"),
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
+  "bakers-percentage-calculator": () =>
+    import("@tool/bakers-percentage-calculator/page"),
   "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),
   "barcode-generator": () => import("@tool/barcode-generator/page"),
   "barcode-reader": () => import("@tool/barcode-reader/page"),

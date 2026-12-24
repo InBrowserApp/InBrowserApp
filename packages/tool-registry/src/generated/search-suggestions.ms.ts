@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator Peratusan Pembuat Roti",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Penjana Carta Bar",
     slug: "bar-chart-maker",

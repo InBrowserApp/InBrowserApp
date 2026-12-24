@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "מחשבון אחוזי אופה",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "מחולל תרשימי עמודות אופקיים",
     slug: "bar-chart-maker",

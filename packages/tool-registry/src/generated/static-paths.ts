@@ -6442,6 +6442,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bakers-percentage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "de",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "en",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "es",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "he",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "id",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "it",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "no",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "th",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bakers-percentage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bar-chart-maker",
     language: "ar",
   },

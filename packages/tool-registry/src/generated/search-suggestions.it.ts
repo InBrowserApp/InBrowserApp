@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Calcolatore percentuale del panettiere",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Generatore di grafici a barre",
     slug: "bar-chart-maker",

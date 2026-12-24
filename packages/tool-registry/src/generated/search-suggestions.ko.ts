@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "베이커스 퍼센트 계산기",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "가로 막대 그래프 만들기",
     slug: "bar-chart-maker",
