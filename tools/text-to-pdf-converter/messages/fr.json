@@ -17,5 +17,6 @@
   "hint": "Choisissez Enregistrer au format PDF dans la boîte d’impression. Désactivez les en-têtes et pieds de page pour omettre la date et l’URL.",
   "reading": "Ouverture du fichier…",
   "failed": "Impossible de lire ce fichier. Choisissez un fichier texte UTF-8 ou UTF-16 avec BOM.",
-  "empty": "Ce fichier ne contient aucun texte imprimable."
+  "empty": "Ce fichier ne contient aucun texte imprimable.",
+  "limit": "La limite est de 1 000 000 de caractères. Divisez les textes plus longs en plusieurs parties."
 }

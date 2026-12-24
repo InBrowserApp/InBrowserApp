@@ -17,5 +17,6 @@
   "hint": "Yazdırma penceresinde PDF olarak kaydet seçin. Tarih ve URL’yi çıkarmak için üst ve alt bilgileri kapatın.",
   "reading": "Dosya açılıyor…",
   "failed": "Dosya okunamadı. UTF-8 veya BOM işaretli UTF-16 metin dosyası seçin.",
-  "empty": "Bu dosyada yazdırılabilir metin yok."
+  "empty": "Bu dosyada yazdırılabilir metin yok.",
+  "limit": "En fazla 1.000.000 karakter girin. Daha uzun metinleri parçalara ayırın."
 }

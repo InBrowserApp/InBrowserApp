@@ -17,5 +17,6 @@
   "hint": "Välj Spara som PDF (eller Spara till PDF) i utskriftsdialogen. Stäng av sidhuvud och sidfot för att utelämna datum och sidans webbadress.",
   "reading": "Öppnar fil…",
   "failed": "Kunde inte läsa filen. Välj en textfil i UTF-8 eller UTF-16 med BOM.",
-  "empty": "Filen innehåller ingen utskrivbar text."
+  "empty": "Filen innehåller ingen utskrivbar text.",
+  "limit": "Använd högst 1 000 000 tecken. Dela upp längre texter i mindre delar."
 }

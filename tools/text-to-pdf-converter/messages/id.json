@@ -17,5 +17,6 @@
   "hint": "Pilih Simpan sebagai PDF dalam dialog cetak. Nonaktifkan header dan footer untuk menghilangkan tanggal dan URL halaman.",
   "reading": "Membuka file…",
   "failed": "File tidak dapat dibaca. Pilih file teks UTF-8 atau UTF-16 dengan tanda BOM.",
-  "empty": "File ini tidak berisi teks yang dapat dicetak."
+  "empty": "File ini tidak berisi teks yang dapat dicetak.",
+  "limit": "Gunakan maksimal 1.000.000 karakter. Bagi teks yang lebih panjang menjadi beberapa bagian."
 }

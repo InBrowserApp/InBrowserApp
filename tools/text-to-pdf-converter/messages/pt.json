@@ -17,5 +17,6 @@
   "hint": "Escolha Salvar como PDF na janela de impressão. Desative cabeçalhos e rodapés para omitir data e URL.",
   "reading": "Abrindo arquivo…",
   "failed": "Não foi possível ler o arquivo. Escolha um arquivo de texto UTF-8 ou UTF-16 com BOM.",
-  "empty": "Este arquivo não contém texto imprimível."
+  "empty": "Este arquivo não contém texto imprimível.",
+  "limit": "O limite é de 1.000.000 de caracteres. Divida textos maiores em partes menores."
 }

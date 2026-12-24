@@ -17,5 +17,6 @@
   "hint": "Choose Save as PDF in the print dialog. Turn off headers and footers to omit the date and page URL.",
   "reading": "Opening file…",
   "failed": "Could not read this file. Choose a UTF-8 or BOM-marked UTF-16 text file.",
-  "empty": "This file contains no printable text."
+  "empty": "This file contains no printable text.",
+  "limit": "Use up to 1,000,000 characters. Split longer text into smaller parts."
 }

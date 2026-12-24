@@ -17,5 +17,6 @@
   "hint": "W oknie drukowania wybierz Zapisz jako PDF. Wyłącz nagłówki i stopki, aby pominąć datę i adres strony.",
   "reading": "Otwieranie pliku…",
   "failed": "Nie można odczytać pliku. Wybierz plik tekstowy UTF-8 lub UTF-16 ze znacznikiem BOM.",
-  "empty": "Ten plik nie zawiera tekstu do wydrukowania."
+  "empty": "Ten plik nie zawiera tekstu do wydrukowania.",
+  "limit": "Limit wynosi 1 000 000 znaków. Podziel dłuższy tekst na mniejsze części."
 }

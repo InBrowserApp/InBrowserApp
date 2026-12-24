@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
-import { createPortal } from "react-dom"
+import { createPortal, flushSync } from "react-dom"
 import {
   ToolOpenTextFile,
   useTextFileImport,
@@ -11,6 +11,14 @@ import { decode } from "./core/decode"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english
+// Laying out a million log characters in a mobile-width editor already takes about a second.
+const limit = 1_000_000
+function tooLong(text: string) {
+  if (text.length <= limit) return false
+  let count = 0
+  for (const _ of text) if (++count > limit) return true
+  return false
+}
 const fonts = { sans: "sans-serif", serif: "serif", mono: "monospace" }
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
@@ -25,19 +33,36 @@ export default function TextToPdf({ messages: m }: { messages: Messages }) {
   const [paper, setPaper] = useState("A4")
   const [font, setFont] = useState<keyof typeof fonts>("sans")
   const [size, setSize] = useState("12")
-  const [status, setStatus] = useState<"reading" | "failed" | "empty" | null>(
-    null
-  )
+  const [status, setStatus] = useState<
+    "reading" | "failed" | "empty" | "limit" | null
+  >(null)
   const editor = useRef<HTMLTextAreaElement>(null)
   const id = useId()
   const files = useTextFileImport(decode)
   const style = { fontFamily: fonts[font], fontSize: size + "pt" }
   function edit(value: string) {
     files.cancel()
+    if (tooLong(value)) {
+      setStatus("limit")
+      return
+    }
     setStatus(null)
     setText(value)
   }
+  function replace(value: string) {
+    flushSync(() => edit(value))
+    const area = editor.current!
+    area.focus()
+    area.setSelectionRange(0, 0)
+    area.scrollTop = 0
+  }
   function open(file: File) {
+    // Allow up to four bytes per character (including UTF-16 CRLF) plus the BOM.
+    if (file.size > 4 * limit + 3) {
+      files.cancel()
+      setStatus("limit")
+      return
+    }
     setStatus("reading")
     void files.read(
       file,
@@ -46,8 +71,7 @@ export default function TextToPdf({ messages: m }: { messages: Messages }) {
           setStatus("empty")
           return
         }
-        edit(value)
-        editor.current?.focus()
+        replace(value)
       },
       () => setStatus("failed")
     )
@@ -72,8 +96,7 @@ export default function TextToPdf({ messages: m }: { messages: Messages }) {
             <Button
               variant="outline"
               onClick={() => {
-                edit(text ? "" : m.sample)
-                editor.current?.focus()
+                replace(text ? "" : m.sample)
               }}
             >
               {text ? <Eraser /> : <BookOpen />}
@@ -100,6 +123,23 @@ export default function TextToPdf({ messages: m }: { messages: Messages }) {
           spellCheck={false}
           autoComplete="off"
           value={text}
+          onPaste={(e) => {
+            const area = e.currentTarget
+            const pasted = e.clipboardData
+              .getData("text/plain")
+              .replace(/\r\n?/g, "\n")
+            if (
+              tooLong(
+                text.slice(0, area.selectionStart) +
+                  pasted +
+                  text.slice(area.selectionEnd)
+              )
+            ) {
+              e.preventDefault()
+              files.cancel()
+              setStatus("limit")
+            }
+          }}
           onChange={(e) => edit(e.target.value)}
           style={style}
         />
@@ -158,7 +198,7 @@ export default function TextToPdf({ messages: m }: { messages: Messages }) {
         </Button>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </section>
-      {printable &&
+      {ready &&
         createPortal(
           <div
             className="txt-pdf-print txt-pdf-content"
@@ -166,7 +206,7 @@ export default function TextToPdf({ messages: m }: { messages: Messages }) {
             data-size={paper}
             style={style}
           >
-            {text}
+            {printable ? text : ""}
           </div>,
           document.body
         )}

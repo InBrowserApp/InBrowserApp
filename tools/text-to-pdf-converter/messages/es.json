@@ -17,5 +17,6 @@
   "hint": "Elige Guardar como PDF en el diálogo de impresión. Desactiva encabezados y pies para omitir la fecha y la URL.",
   "reading": "Abriendo archivo…",
   "failed": "No se pudo leer el archivo. Elige un archivo de texto UTF-8 o UTF-16 con BOM.",
-  "empty": "Este archivo no contiene texto imprimible."
+  "empty": "Este archivo no contiene texto imprimible.",
+  "limit": "El límite es de 1.000.000 de caracteres. Divide los textos más largos en partes más pequeñas."
 }

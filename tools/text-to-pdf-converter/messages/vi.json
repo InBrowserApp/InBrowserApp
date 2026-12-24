@@ -17,5 +17,6 @@
   "hint": "Chọn Lưu dưới dạng PDF trong hộp thoại in. Tắt đầu trang và chân trang để bỏ ngày và URL trang.",
   "reading": "Đang mở tệp…",
   "failed": "Không thể đọc tệp này. Hãy chọn tệp văn bản UTF-8 hoặc UTF-16 có BOM.",
-  "empty": "Tệp này không có văn bản có thể in."
+  "empty": "Tệp này không có văn bản có thể in.",
+  "limit": "Giới hạn là 1.000.000 ký tự. Hãy chia văn bản dài hơn thành nhiều phần nhỏ."
 }

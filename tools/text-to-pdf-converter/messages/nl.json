@@ -17,5 +17,6 @@
   "hint": "Kies Opslaan als PDF in het afdrukvenster. Schakel kop- en voetteksten uit om de datum en pagina-URL weg te laten.",
   "reading": "Bestand openen…",
   "failed": "Kan dit bestand niet lezen. Kies een UTF-8-tekstbestand of een UTF-16-tekstbestand met BOM.",
-  "empty": "Dit bestand bevat geen afdrukbare tekst."
+  "empty": "Dit bestand bevat geen afdrukbare tekst.",
+  "limit": "Gebruik maximaal 1.000.000 tekens. Splits langere teksten op in kleinere delen."
 }

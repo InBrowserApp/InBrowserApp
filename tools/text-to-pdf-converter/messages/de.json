@@ -17,5 +17,6 @@
   "hint": "Wähle im Druckdialog „Als PDF speichern“. Deaktiviere Kopf- und Fußzeilen, um Datum und Seiten-URL wegzulassen.",
   "reading": "Datei wird geöffnet…",
   "failed": "Datei konnte nicht gelesen werden. Wähle eine UTF-8- oder eine UTF-16-Textdatei mit BOM.",
-  "empty": "Diese Datei enthält keinen druckbaren Text."
+  "empty": "Diese Datei enthält keinen druckbaren Text.",
+  "limit": "Maximal 1.000.000 Zeichen. Teile längere Texte in kleinere Abschnitte auf."
 }
