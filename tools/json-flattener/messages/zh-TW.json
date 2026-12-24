@@ -1,0 +1,20 @@
+{
+  "flatten": "扁平化",
+  "unflatten": "還原",
+  "nested": "巢狀 JSON",
+  "flat": "扁平 JSON",
+  "openFile": "開啟檔案",
+  "example": "載入範例",
+  "clear": "清除",
+  "invalid": "請檢查 JSON 語法並移除重複鍵。",
+  "root": "請輸入 JSON 物件或陣列。",
+  "path": "請檢查路徑。鍵用點分隔，連續陣列索引用 [0]、[1]。避免路徑衝突和巢狀值。",
+  "large": "輸入和輸出各限 1 MiB，最多 64 層和 50,000 個節點。",
+  "fileError": "無法讀取檔案，請使用 UTF-8 JSON。",
+  "reading": "正在讀取檔案…",
+  "reverse": "將結果用作輸入",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 JSON"
+}

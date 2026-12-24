@@ -47382,6 +47382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-flattener",
+    language: "ar",
+  },
+  {
+    slug: "json-flattener",
+    language: "de",
+  },
+  {
+    slug: "json-flattener",
+    language: "en",
+  },
+  {
+    slug: "json-flattener",
+    language: "es",
+  },
+  {
+    slug: "json-flattener",
+    language: "fr",
+  },
+  {
+    slug: "json-flattener",
+    language: "he",
+  },
+  {
+    slug: "json-flattener",
+    language: "hi",
+  },
+  {
+    slug: "json-flattener",
+    language: "id",
+  },
+  {
+    slug: "json-flattener",
+    language: "it",
+  },
+  {
+    slug: "json-flattener",
+    language: "ja",
+  },
+  {
+    slug: "json-flattener",
+    language: "ko",
+  },
+  {
+    slug: "json-flattener",
+    language: "ms",
+  },
+  {
+    slug: "json-flattener",
+    language: "nl",
+  },
+  {
+    slug: "json-flattener",
+    language: "no",
+  },
+  {
+    slug: "json-flattener",
+    language: "pl",
+  },
+  {
+    slug: "json-flattener",
+    language: "pt",
+  },
+  {
+    slug: "json-flattener",
+    language: "ru",
+  },
+  {
+    slug: "json-flattener",
+    language: "sv",
+  },
+  {
+    slug: "json-flattener",
+    language: "th",
+  },
+  {
+    slug: "json-flattener",
+    language: "tr",
+  },
+  {
+    slug: "json-flattener",
+    language: "vi",
+  },
+  {
+    slug: "json-flattener",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-flattener",
+    language: "zh-TW",
+  },
+  {
     slug: "json-formatter",
     language: "ar",
   },

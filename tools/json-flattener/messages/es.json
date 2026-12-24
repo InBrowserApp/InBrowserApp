@@ -1,0 +1,20 @@
+{
+  "flatten": "Aplanar",
+  "unflatten": "Reconstruir",
+  "nested": "JSON anidado",
+  "flat": "JSON plano",
+  "openFile": "Abrir archivo",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "invalid": "Revisa la sintaxis JSON y elimina las claves duplicadas.",
+  "root": "Introduce un objeto o una matriz JSON.",
+  "path": "Revisa las rutas. Usa puntos para las claves y [0], [1] para índices consecutivos de matriz. Evita rutas en conflicto y valores anidados.",
+  "large": "Usa hasta 1 MiB para entrada y salida por separado, 64 niveles y 50.000 nodos.",
+  "fileError": "No se pudo leer el archivo. Usa JSON UTF-8.",
+  "reading": "Leyendo archivo…",
+  "reverse": "Usar resultado como entrada",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "download": "Descargar JSON"
+}

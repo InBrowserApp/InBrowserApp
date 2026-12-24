@@ -1,0 +1,20 @@
+{
+  "flatten": "Abflachen",
+  "unflatten": "Verschachteln",
+  "nested": "Verschachteltes JSON",
+  "flat": "Flaches JSON",
+  "openFile": "Datei öffnen",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte Schlüssel.",
+  "root": "Gib ein JSON-Objekt oder Array ein.",
+  "path": "Prüfe die Pfade. Verwende Punkte für Schlüssel und [0], [1] für aufeinanderfolgende Array-Indizes. Vermeide widersprüchliche Pfade und verschachtelte Werte.",
+  "large": "Verwende höchstens 1 MiB für Ein- und Ausgabe, 64 Ebenen und 50.000 Knoten.",
+  "fileError": "Datei konnte nicht gelesen werden. Verwende UTF-8-JSON.",
+  "reading": "Datei wird gelesen…",
+  "reverse": "Ergebnis als Eingabe verwenden",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "JSON herunterladen"
+}

@@ -1,0 +1,20 @@
+{
+  "flatten": "Flatten",
+  "unflatten": "Unflatten",
+  "nested": "Nested JSON",
+  "flat": "Flat JSON",
+  "openFile": "Open file",
+  "example": "Load example",
+  "clear": "Clear",
+  "invalid": "Check the JSON syntax and remove duplicate keys.",
+  "root": "Enter a JSON object or array.",
+  "path": "Check the paths. Use dots for keys and [0], [1] for consecutive array indexes. Avoid conflicting paths and nested values.",
+  "large": "Use up to 1 MiB each for input and output, 64 levels and 50,000 nodes.",
+  "fileError": "Could not read the file. Use UTF-8 JSON.",
+  "reading": "Reading file…",
+  "reverse": "Use result as input",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download JSON"
+}

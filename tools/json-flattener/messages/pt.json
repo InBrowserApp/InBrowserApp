@@ -1,0 +1,20 @@
+{
+  "flatten": "Achatar",
+  "unflatten": "Reconstruir",
+  "nested": "JSON aninhado",
+  "flat": "JSON achatado",
+  "openFile": "Abrir arquivo",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "invalid": "Verifique a sintaxe JSON e remova chaves duplicadas.",
+  "root": "Insira um objeto ou array JSON.",
+  "path": "Verifique os caminhos. Use pontos para chaves e [0], [1] para índices consecutivos de array. Evite caminhos conflitantes e valores aninhados.",
+  "large": "Use até 1 MiB para cada entrada e saída, 64 níveis e 50.000 nós.",
+  "fileError": "Não foi possível ler o arquivo. Use JSON UTF-8.",
+  "reading": "Lendo arquivo…",
+  "reverse": "Usar resultado como entrada",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar JSON"
+}

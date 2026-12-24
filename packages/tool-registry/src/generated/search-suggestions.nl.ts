@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON afvlakken en herstellen",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "JSON-formatter",
     slug: "json-formatter",
   },

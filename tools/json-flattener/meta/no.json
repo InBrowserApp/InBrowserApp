@@ -1,0 +1,4 @@
+{
+  "name": "Flat ut og gjenopprett JSON",
+  "description": "Gjør nestet JSON om til nøkkelstier eller bygg objekter og arrayer fra flate stier."
+}

@@ -1,0 +1,20 @@
+{
+  "flatten": "Aplatir",
+  "unflatten": "Reconstruire",
+  "nested": "JSON imbriqué",
+  "flat": "JSON aplati",
+  "openFile": "Ouvrir un fichier",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "invalid": "Vérifiez la syntaxe JSON et supprimez les clés en double.",
+  "root": "Saisissez un objet ou un tableau JSON.",
+  "path": "Vérifiez les chemins. Utilisez des points pour les clés et [0], [1] pour les indices consécutifs de tableau. Évitez les chemins conflictuels et les valeurs imbriquées.",
+  "large": "Utilisez au maximum 1 Mio pour chaque entrée et sortie, 64 niveaux et 50 000 nœuds.",
+  "fileError": "Impossible de lire le fichier. Utilisez du JSON UTF-8.",
+  "reading": "Lecture du fichier…",
+  "reverse": "Utiliser le résultat comme entrée",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger le JSON"
+}

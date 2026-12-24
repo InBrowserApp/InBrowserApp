@@ -66750,6 +66750,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-flattener",
+    category: "json",
+    icon: "file-json-2",
+    tags: [
+      "flatten JSON",
+      "JSON flattener",
+      "unflatten JSON",
+      "nested JSON",
+      "dot notation",
+      "key paths",
+      "JSON arrays",
+      "translation keys",
+    ],
+    locales: {
+      ar: {
+        name: "تسطيح JSON وإعادة تداخله",
+        description:
+          "حوّل JSON المتداخل إلى مسارات مفاتيح وفهارس، أو أعد بناء الكائنات والمصفوفات محليًا مع الحفاظ على الأعداد الكبيرة.",
+      },
+      de: {
+        name: "JSON abflachen und verschachteln",
+        description:
+          "Wandle verschachteltes JSON in Schlüsselpfade um oder stelle Objekte und Arrays aus flachen Pfaden wieder her.",
+      },
+      en: {
+        name: "JSON Flattener & Unflattener",
+        description:
+          "Flatten nested JSON into dotted keys and array indexes, or rebuild objects and arrays from flat paths. Preserve large numbers and empty containers locally.",
+      },
+      es: {
+        name: "Aplanar y reconstruir JSON",
+        description:
+          "Aplana JSON anidado en claves con puntos e índices de matriz, o reconstruye objetos y matrices desde rutas planas. Conserva números grandes y contenedores vacíos localmente.",
+      },
+      fr: {
+        name: "Aplatir et reconstruire du JSON",
+        description:
+          "Aplatissez du JSON imbriqué en clés à points et indices de tableau, ou reconstruisez objets et tableaux à partir de chemins plats. Conservez localement les grands nombres et les conteneurs vides.",
+      },
+      he: {
+        name: "שיטוח וביטול שיטוח JSON",
+        description:
+          "שטחו JSON מקונן לנתיבי מפתחות ואינדקסים או בנו מחדש אובייקטים ומערכים, תוך שמירת מספרים גדולים באופן מקומי.",
+      },
+      hi: {
+        name: "JSON समतल और बहाल करें",
+        description:
+          "नेस्टेड JSON को कुंजी पथ और ऐरे इंडेक्स में समतल करें या ऑब्जेक्ट और ऐरे फिर बनाएँ। बड़ी संख्याएँ स्थानीय रूप से सुरक्षित रखें।",
+      },
+      id: {
+        name: "Ratakan dan Susun Ulang JSON",
+        description:
+          "Ratakan JSON bertingkat menjadi jalur kunci dan indeks array atau susun kembali objek dan array secara lokal tanpa kehilangan angka besar.",
+      },
+      it: {
+        name: "Appiattire e ricostruire JSON",
+        description:
+          "Appiattisci JSON annidato in chiavi con punti e indici di array o ricostruisci oggetti e array da percorsi piatti. Conserva localmente numeri grandi e contenitori vuoti.",
+      },
+      ja: {
+        name: "JSONフラット化・復元ツール",
+        description:
+          "ネストしたJSONをドット区切りのキーと配列インデックスに展開し、フラットなパスからオブジェクトや配列を復元します。大きな数値や空のコンテナーをローカルで保持します。",
+      },
+      ko: {
+        name: "JSON 평탄화 및 복원 도구",
+        description:
+          "중첩 JSON을 점으로 구분된 키와 배열 인덱스로 평탄화하거나 경로에서 객체와 배열을 복원합니다. 큰 숫자와 빈 컨테이너를 로컬에서 보존합니다.",
+      },
+      ms: {
+        name: "Ratakan dan Bina Semula JSON",
+        description:
+          "Ratakan JSON bersarang kepada laluan kunci dan indeks tatasusunan atau bina semula objek dan tatasusunan secara setempat sambil mengekalkan nombor besar.",
+      },
+      nl: {
+        name: "JSON afvlakken en herstellen",
+        description:
+          "Zet geneste JSON om in sleutelpaden of bouw objecten en arrays opnieuw op uit vlakke paden.",
+      },
+      no: {
+        name: "Flat ut og gjenopprett JSON",
+        description:
+          "Gjør nestet JSON om til nøkkelstier eller bygg objekter og arrayer fra flate stier.",
+      },
+      pl: {
+        name: "Spłaszczanie i odtwarzanie JSON",
+        description:
+          "Zamień zagnieżdżony JSON na ścieżki kluczy lub odtwórz obiekty i tablice z płaskich ścieżek.",
+      },
+      pt: {
+        name: "Achatar e reconstruir JSON",
+        description:
+          "Achate JSON aninhado em chaves com pontos e índices de array ou reconstrua objetos e arrays a partir de caminhos planos. Preserve números grandes e contêineres vazios localmente.",
+      },
+      ru: {
+        name: "Плоский и вложенный JSON",
+        description:
+          "Преобразуйте вложенный JSON в плоские пути ключей или восстановите объекты и массивы из путей.",
+      },
+      sv: {
+        name: "Platta ut och återställ JSON",
+        description:
+          "Omvandla nästlad JSON till nyckelsökvägar eller bygg upp objekt och arrayer från platta sökvägar.",
+      },
+      th: {
+        name: "แปลง JSON แบบซ้อนและแบบแบน",
+        description:
+          "แปลง JSON ที่ซ้อนกันเป็นคีย์คั่นด้วยจุดและดัชนีอาร์เรย์ หรือสร้างโครงสร้างเดิมจากคีย์เหล่านี้ในเบราว์เซอร์ โดยคงตัวเลขขนาดใหญ่และอาร์เรย์ว่างไว้",
+      },
+      tr: {
+        name: "JSON Düzleştirici",
+        description:
+          "İç içe JSON’u noktalı anahtarlara ve dizi indekslerine düzleştirin veya düz yollardan nesne ve dizileri yeniden oluşturun. Büyük sayıları ve boş kapsayıcıları yerel olarak koruyun.",
+      },
+      vi: {
+        name: "Làm phẳng và khôi phục JSON",
+        description:
+          "Làm phẳng JSON lồng nhau thành khóa phân cách bằng dấu chấm và chỉ số mảng, hoặc dựng lại đối tượng và mảng từ đường dẫn phẳng. Giữ số lớn và cấu trúc rỗng trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "JSON 扁平化与还原工具",
+        description:
+          "将嵌套 JSON 展开为点分隔键和数组索引，或从扁平路径重建对象和数组。本地保留大数和空容器。",
+      },
+      "zh-TW": {
+        name: "JSON 扁平化與還原工具",
+        description:
+          "將巢狀 JSON 展開為點分隔鍵和陣列索引，或從扁平路徑重建物件和陣列。在本機保留大數和空容器。",
+      },
+    },
+  },
+  {
     slug: "json-formatter",
     category: "json",
     icon: "file-json-2",

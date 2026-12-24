@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON समतल और बहाल करें",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "JSON फॉर्मेटर",
     slug: "json-formatter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Aplatir et reconstruire du JSON",
+  "description": "Aplatissez du JSON imbriqué en clés à points et indices de tableau, ou reconstruisez objets et tableaux à partir de chemins plats. Conservez localement les grands nombres et les conteneurs vides."
+}

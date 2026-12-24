@@ -1,0 +1,20 @@
+{
+  "flatten": "Ratakan",
+  "unflatten": "Pulihkan struktur",
+  "nested": "JSON bersarang",
+  "flat": "JSON rata",
+  "openFile": "Buka fail",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "invalid": "Semak sintaks JSON dan buang kunci pendua.",
+  "root": "Masukkan objek atau tatasusunan JSON.",
+  "path": "Semak laluan. Gunakan titik untuk kunci dan [0], [1] untuk indeks tatasusunan berturutan. Elakkan laluan bercanggah dan nilai bersarang.",
+  "large": "Gunakan sehingga 1 MiB masing-masing untuk input dan output, 64 aras dan 50,000 nod.",
+  "fileError": "Fail tidak dapat dibaca. Gunakan JSON UTF-8.",
+  "reading": "Membaca fail…",
+  "reverse": "Gunakan hasil sebagai input",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun JSON"
+}

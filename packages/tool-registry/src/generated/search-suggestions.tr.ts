@@ -2579,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Düzleştirici",
+    slug: "json-flattener",
+  },
+  {
+    category: "json",
     name: "JSON Biçimlendirici",
     slug: "json-formatter",
   },

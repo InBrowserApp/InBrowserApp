@@ -1,0 +1,4 @@
+{
+  "name": "Aplanar y reconstruir JSON",
+  "description": "Aplana JSON anidado en claves con puntos e índices de matriz, o reconstruye objetos y matrices desde rutas planas. Conserva números grandes y contenedores vacíos localmente."
+}

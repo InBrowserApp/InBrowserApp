@@ -1,0 +1,4 @@
+{
+  "name": "Làm phẳng và khôi phục JSON",
+  "description": "Làm phẳng JSON lồng nhau thành khóa phân cách bằng dấu chấm và chỉ số mảng, hoặc dựng lại đối tượng và mảng từ đường dẫn phẳng. Giữ số lớn và cấu trúc rỗng trên thiết bị."
+}

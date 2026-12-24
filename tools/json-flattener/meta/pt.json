@@ -1,0 +1,4 @@
+{
+  "name": "Achatar e reconstruir JSON",
+  "description": "Achate JSON aninhado em chaves com pontos e índices de array ou reconstrua objetos e arrays a partir de caminhos planos. Preserve números grandes e contêineres vazios localmente."
+}

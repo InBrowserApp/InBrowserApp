@@ -1,0 +1,4 @@
+{
+  "name": "JSON Düzleştirici",
+  "description": "İç içe JSON’u noktalı anahtarlara ve dizi indekslerine düzleştirin veya düz yollardan nesne ve dizileri yeniden oluşturun. Büyük sayıları ve boş kapsayıcıları yerel olarak koruyun."
+}
