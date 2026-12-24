@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useId } from "react"
+import { useEffect, useMemo, useRef, useState, useId } from "react"
 import type { PDFDocumentProxy } from "pdfjs-dist"
 import { parseRange } from "@tool/pdf-to-grayscale/page-range"
 import { PreviewPage } from "@tool/pdf-to-grayscale/preview"
@@ -7,8 +7,8 @@ import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { Download, FileImage } from "@workspace/ui/icons"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { FileImage } from "@workspace/ui/icons"
+import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { convert } from "./convert"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -84,13 +84,18 @@ function Editor({
   const [job, setJob] = useState<number | Blob | "limit" | "failed">()
   const request = useRef<AbortController>(null)
   useEffect(() => () => request.current?.abort(), [])
-  const pages = parseRange(range, pdf.numPages, lang)
+  const selection = useMemo(
+    () =>
+      range.length > 4096 ? null : parseRange(range, pdf.numPages, lang, 100),
+    [range, pdf.numPages, lang]
+  )
+  const pages = selection === "tooMany" ? null : selection
   const count = pages?.length || pdf.numPages
   const total = pdf.numPages.toLocaleString(lang)
   const error =
-    pages === null
+    selection === null
       ? m.rangeError.replace("{total}", total)
-      : count > 100
+      : selection === "tooMany" || count > 100
         ? m.tooMany
         : null
   const busy = typeof job === "number"
@@ -98,17 +103,11 @@ function Editor({
     if (!pages || error || busy) return
     const controller = new AbortController()
     request.current = controller
-    const selection = pages.length
+    const numbers = pages.length
       ? pages
       : Array.from({ length: count }, (_, i) => i + 1)
     try {
-      const result = await convert(
-        pdf,
-        selection,
-        dpi,
-        controller.signal,
-        setJob
-      )
+      const result = await convert(pdf, numbers, dpi, controller.signal, setJob)
       if (!controller.signal.aborted) setJob(result ?? "limit")
     } catch {
       if (!controller.signal.aborted) setJob("failed")
@@ -189,15 +188,14 @@ function Editor({
         ) : job instanceof Blob ? (
           <>
             <p role="status">{m.ready}</p>
-            <Button
-              className="h-auto min-h-11 whitespace-normal"
-              onClick={() =>
-                downloadBlob(job, name.replace(/\.pdf$/i, "") + ".tiff")
-              }
-            >
-              <Download aria-hidden="true" />
-              {m.download}
-            </Button>
+            <div className="grid min-w-0 [&_a]:h-auto [&_a]:min-h-11 [&_a]:whitespace-normal">
+              <DocumentDownload
+                file={job}
+                filename={name.replace(/\.pdf$/i, "") + ".tiff"}
+                label={m.download}
+                focusOnReady
+              />
+            </div>
           </>
         ) : (
           <>

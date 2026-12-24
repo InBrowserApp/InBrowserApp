@@ -2,12 +2,10 @@ import { act, cleanup, render, screen, fireEvent } from "@testing-library/react"
 import { afterEach, vi, expect, it } from "vitest"
 import type { PDFDocumentProxy } from "pdfjs-dist"
 import { openEditablePdf } from "@workspace/pdf-reader/editing"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { convert } from "./convert"
 import Client from "./client"
 import m from "./messages/en.json"
 vi.mock("./convert", () => ({ convert: vi.fn() }))
-vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 vi.mock("@workspace/pdf-reader/editing", () => ({ openEditablePdf: vi.fn() }))
 vi.mock("@tool/pdf-to-grayscale/preview", () => ({
   PreviewPage: ({ label }: { label: string }) => <span>{label}</span>,
@@ -53,8 +51,9 @@ it("previews the first selected page, normalizes ranges and expires downloads", 
     expect.anything(),
     expect.anything()
   )
-  press(m.download)
-  expect(downloadBlob).toHaveBeenCalledWith(blob, "test.tiff")
+  const link = await screen.findByRole("link", { name: m.download })
+  expect(link.getAttribute("download")).toBe("test.tiff")
+  expect(document.activeElement).toBe(link)
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "300" } })
   expect(screen.queryByText(m.ready)).toBeNull()
   range("")
@@ -77,6 +76,12 @@ it("blocks long selections, allows cancellation and ignores late results", async
   const pick = setup(101)
   pick()
   await screen.findByText(m.tooMany)
+  range("1-101")
+  expect(screen.getByText(m.tooMany)).toBeTruthy()
+  range("1,".repeat(2500) + "1")
+  expect(screen.getByRole("alert").textContent).toBe(
+    m.rangeError.replace("{total}", "101")
+  )
   range("2")
   let done!: (blob: Blob) => void
   vi.mocked(convert).mockImplementation(
