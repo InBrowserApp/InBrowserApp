@@ -36,6 +36,18 @@ test("converts pound-force feet, inches and SI", () => {
     ).result
   ).toBe("1")
 })
+test("only draws the lever and force arrow for nonzero lengths and forces", () => {
+  for (const target of fields) {
+    for (const k of target === "torque" ? ["force", "distance"] : ["torque"]) {
+      expect(
+        calculate(target, { ...base, [k]: "0" }, metric, "en")
+      ).toMatchObject({ result: "0", angle: null })
+    }
+  }
+  expect(calculate("torque", { ...base, angle: "0" }, metric, "en").angle).toBe(
+    0
+  )
+})
 test("handles parallel pulls and inverse singularities", () => {
   for (const angle of ["0", "180"]) {
     const v = { ...base, angle }

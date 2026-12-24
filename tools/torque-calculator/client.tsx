@@ -208,7 +208,10 @@ export default function TorqueCalculator({
                 inputMode="decimal"
                 aria-invalid={invalid.includes(k)}
                 aria-describedby={
-                  invalid.includes(k) ? id + "error" : undefined
+                  id +
+                  k +
+                  "unit" +
+                  (invalid.includes(k) ? " " + id + "error" : "")
                 }
                 className="h-11 min-w-0 tabular-nums md:text-base"
                 value={input[k]}
@@ -219,6 +222,9 @@ export default function TorqueCalculator({
                   })
                 }
               />
+              <span className="sr-only" id={id + k + "unit"}>
+                {k === "angle" ? "°" : selected[k]}
+              </span>
               {k === "angle" ? (
                 <span className="self-center px-2">°</span>
               ) : (
@@ -268,17 +274,19 @@ export default function TorqueCalculator({
           <>
             <div className="flex flex-wrap justify-between gap-2 text-sm">
               <span className="text-muted-foreground">
-                <span
-                  aria-hidden="true"
-                  className="me-2 inline-block h-0.5 w-4 bg-amber-600 align-middle dark:bg-amber-400"
-                />
+                {angle !== null && (
+                  <span
+                    aria-hidden="true"
+                    className="me-2 inline-block h-0.5 w-4 bg-amber-600 align-middle dark:bg-amber-400"
+                  />
+                )}
                 {m.arm}
               </span>
               <bdi dir="ltr" className="font-medium">
                 {arm}
               </bdi>
             </div>
-            <Diagram angle={angle} />
+            {angle !== null && <Diagram angle={angle} />}
           </>
         )}
         {!result && !error && (

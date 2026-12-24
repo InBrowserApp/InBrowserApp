@@ -2,6 +2,7 @@ import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
 const D = Decimal.clone({ precision: 40 })
+const toRadians = D.acos(-1).div(180)
 export const fields = ["torque", "force", "distance"] as const
 export type Field = (typeof fields)[number]
 export type Units = Record<Field, string>
@@ -70,14 +71,10 @@ export function calculate(
   if (Object.keys(known).length !== 3) return { invalid }
   const angle = known.angle!
   // Reflect obtuse angles so that a parallel pull gives exactly zero.
-  const sine = D.min(angle, new D(180).minus(angle))
-    .mul(D.acos(-1))
-    .div(180)
-    .sin()
-  let distance = known.distance
+  const sine = D.min(angle, new D(180).minus(angle)).mul(toRadians).sin()
   let value: Decimal
   if (target === "torque") {
-    value = distance!.mul(known.force!).mul(sine)
+    value = known.distance!.mul(known.force!).mul(sine)
   } else {
     const other = target === "force" ? "distance" : "force"
     if (sine.isZero()) invalid.push("angle")
@@ -88,14 +85,17 @@ export function calculate(
         error: known.torque!.isZero() ? "indeterminate" : "impossible",
       } as const
     value = known.torque!.div(known[other]!.mul(sine))
-    if (target === "distance") distance = value
   }
+  known[target] = value
   return {
     invalid,
     result: format(value.div(factor(target)), lang),
-    angle: angle.toNumber(),
+    angle:
+      known.distance!.isZero() || known.force!.isZero()
+        ? null
+        : angle.toNumber(),
     arm:
-      format(distance!.mul(sine).div(factor("distance")), lang) +
+      format(known.distance!.mul(sine).div(factor("distance")), lang) +
       " " +
       selected.distance,
   }
