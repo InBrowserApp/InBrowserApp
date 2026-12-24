@@ -5119,6 +5119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video achteruit afspelen",
+    slug: "video-reverser",
+  },
+  {
+    category: "video",
     name: "Videosnelheid aanpassen",
     slug: "video-speed-changer",
   },

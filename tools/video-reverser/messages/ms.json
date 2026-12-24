@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "sourcePreviewError": "Pelayar anda tidak dapat memainkan pratonton video asal ini. Anda masih boleh mengeksport MP4.",
+  "cancel": "Batal",
+  "failed": "MP4 tidak dapat dieksport. Cuba lagi atau pilih video lain.",
+  "ready": "MP4 sedia dimuat turun",
+  "preview": "Pratonton video yang dieksport",
+  "download": "Muat turun MP4",
+  "sourcePreview": "Video asal",
+  "limits": "Sehingga 15 saat dan 100 MiB. Output MP4 pada 24 fps, sisi panjang sehingga 960 px.",
+  "sound": "Terbalikkan audio juga",
+  "hint": "Biarkan tidak ditanda untuk MP4 senyap.",
+  "reverse": "Terbalikkan video",
+  "working": "Menterbalikkan video…",
+  "tooLong": "Gunakan klip sehingga 15 saat. Potong video lebih panjang dahulu.",
+  "tooLarge": "Pilih video 100 MiB atau kurang."
+}

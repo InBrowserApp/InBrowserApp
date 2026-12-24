@@ -1266,6 +1266,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "video-merger": () => import("@tool/video-merger/page"),
   "video-metadata-cleaner": () => import("@tool/video-metadata-cleaner/page"),
   "video-pixelation": () => import("@tool/video-pixelation/page"),
+  "video-reverser": () => import("@tool/video-reverser/page"),
   "video-speed-changer": () => import("@tool/video-speed-changer/page"),
   "video-subtitle-generator": () =>
     import("@tool/video-subtitle-generator/page"),

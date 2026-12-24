@@ -5119,6 +5119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Spela video baklänges",
+    slug: "video-reverser",
+  },
+  {
+    category: "video",
     name: "Ändra videohastighet",
     slug: "video-speed-changer",
   },

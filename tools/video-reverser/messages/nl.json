@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Video kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een video naartoe",
+  "privacy": "Je video blijft op dit apparaat.",
+  "sourcePreviewError": "Je browser kan dit bronbestand niet afspelen. Je kunt de video wel als MP4 exporteren.",
+  "cancel": "Annuleren",
+  "failed": "Het MP4-bestand kon niet worden geëxporteerd. Probeer het opnieuw of kies een andere video.",
+  "ready": "MP4-bestand is klaar",
+  "preview": "Voorvertoning van de geëxporteerde video",
+  "download": "MP4 downloaden",
+  "sourcePreview": "Originele video",
+  "limits": "Maximaal 15 seconden en 100 MiB. MP4-uitvoer op 24 fps, maximaal 960 px aan de lange zijde.",
+  "sound": "Audio ook omkeren",
+  "hint": "Laat uitgevinkt voor een stille MP4.",
+  "reverse": "Video achteruit afspelen",
+  "working": "Video omkeren…",
+  "tooLong": "Gebruik een fragment van maximaal 15 seconden. Knip langere video’s eerst bij.",
+  "tooLarge": "Kies een video van maximaal 100 MiB."
+}

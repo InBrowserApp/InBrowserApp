@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn video",
+  "changeFile": "Đổi video",
+  "dropHint": "hoặc thả video vào đây",
+  "privacy": "Video luôn ở trên thiết bị của bạn.",
+  "sourcePreviewError": "Trình duyệt không phát được bản xem trước của video gốc. Bạn vẫn có thể xuất MP4.",
+  "cancel": "Hủy",
+  "failed": "Không thể xuất tệp MP4. Hãy thử lại hoặc chọn video khác.",
+  "ready": "Tệp MP4 đã sẵn sàng",
+  "preview": "Xem trước video đã xuất",
+  "download": "Tải MP4",
+  "sourcePreview": "Video gốc",
+  "limits": "Tối đa 15 giây và 100 MiB. MP4 đầu ra 24 fps, cạnh dài tối đa 960 px.",
+  "sound": "Đảo cả âm thanh",
+  "hint": "Không chọn để tạo MP4 im lặng.",
+  "reverse": "Đảo ngược video",
+  "working": "Đang đảo video…",
+  "tooLong": "Dùng clip tối đa 15 giây. Hãy cắt video dài hơn trước.",
+  "tooLarge": "Chọn video không quá 100 MiB."
+}

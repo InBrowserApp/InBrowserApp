@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un video",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video",
+  "privacy": "Il video rimane su questo dispositivo.",
+  "sourcePreviewError": "Il browser non può mostrare l’anteprima di questo file. Puoi comunque esportare un MP4.",
+  "cancel": "Annulla",
+  "failed": "Impossibile esportare il file MP4. Riprova o scegli un altro video.",
+  "ready": "MP4 pronto",
+  "preview": "Anteprima del video esportato",
+  "download": "Scarica MP4",
+  "sourcePreview": "Video originale",
+  "limits": "Fino a 15 secondi e 100 MiB. Output MP4 a 24 fps, fino a 960 px sul lato lungo.",
+  "sound": "Inverti anche l’audio",
+  "hint": "Lascia deselezionato per un MP4 senza audio.",
+  "reverse": "Inverti video",
+  "working": "Inversione video…",
+  "tooLong": "Usa una clip fino a 15 secondi. Taglia prima i video più lunghi.",
+  "tooLarge": "Scegli un video di massimo 100 MiB."
+}

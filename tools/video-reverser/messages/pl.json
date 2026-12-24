@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz film",
+  "changeFile": "Zmień film",
+  "dropHint": "lub przeciągnij tutaj plik wideo",
+  "privacy": "Film pozostaje na Twoim urządzeniu.",
+  "sourcePreviewError": "Przeglądarka nie może odtworzyć pliku źródłowego. Nadal możesz wyeksportować MP4.",
+  "cancel": "Anuluj",
+  "failed": "Nie udało się wyeksportować pliku MP4. Spróbuj ponownie lub wybierz inny film.",
+  "ready": "Plik MP4 jest gotowy",
+  "preview": "Podgląd wyeksportowanego filmu",
+  "download": "Pobierz MP4",
+  "sourcePreview": "Oryginalny film",
+  "limits": "Do 15 sekund i 100 MiB. Wynik MP4 przy 24 kl./s, do 960 px na dłuższym boku.",
+  "sound": "Odwróć także dźwięk",
+  "hint": "Pozostaw niezaznaczone, aby uzyskać niemy MP4.",
+  "reverse": "Odwróć film",
+  "working": "Odwracanie filmu…",
+  "tooLong": "Użyj klipu do 15 sekund. Dłuższe filmy najpierw przytnij.",
+  "tooLarge": "Wybierz film o rozmiarze do 100 MiB."
+}

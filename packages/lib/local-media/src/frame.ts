@@ -3,6 +3,7 @@ import type { openLocalMedia } from "./index"
 export type FrameSize = { width: number; height: number }
 type VideoTrack = FrameSize & {
   index: number
+  duration?: string
   time_base?: string
   disposition?: { default?: number }
   sample_aspect_ratio?: string
@@ -25,20 +26,20 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
     "-select_streams",
     "V",
     "-show_entries",
-    "stream=index,width,height,sample_aspect_ratio,time_base:stream_disposition=default:stream_side_data=rotation",
+    "format=duration:stream=index,width,height,sample_aspect_ratio,time_base,duration:stream_disposition=default:stream_side_data=rotation",
     "-of",
     "json",
     input,
     "-o",
     report,
   ])
-  const { streams } = JSON.parse(
+  const { streams, format } = JSON.parse(
     (await ffmpeg.readFile(report, "utf8")) as string
-  ) as { streams: VideoTrack[] }
+  ) as { streams: VideoTrack[]; format?: { duration?: string } }
   const video =
     streams.find((track) => track.disposition?.default) ?? streams[0]
   if (!video?.width || !video.height) throw new Error("Missing video track")
-  return video
+  return { ...video, duration: video.duration ?? format?.duration }
 }
 
 export async function mapPrimaryAudioToAAC(ffmpeg: Engine, input: string) {
@@ -66,7 +67,7 @@ export async function mapPrimaryAudioToAAC(ffmpeg: Engine, input: string) {
     : []
 }
 
-function displaySize(video: VideoTrack) {
+export function displaySize(video: VideoTrack) {
   const [n = 1, d = 1] = (video.sample_aspect_ratio ?? "1:1")
     .split(":")
     .map(Number)
@@ -82,14 +83,18 @@ function displaySize(video: VideoTrack) {
   )
 }
 
-export async function extractVideoFrame(ffmpeg: Engine, input: string) {
-  const video = await inspectVideoTrack(ffmpeg, input)
-  const size = displaySize(video)
-  const scale = Math.min(1, 1280 / Math.max(size.width, size.height))
-  const frame = evenFrameSize({
+export function scaledDisplaySize(size: FrameSize, maxEdge: number) {
+  const scale = Math.min(1, maxEdge / Math.max(size.width, size.height))
+  return evenFrameSize({
     width: size.width * scale,
     height: size.height * scale,
   })
+}
+
+export async function extractVideoFrame(ffmpeg: Engine, input: string) {
+  const video = await inspectVideoTrack(ffmpeg, input)
+  const size = displaySize(video)
+  const frame = scaledDisplaySize(size, 1280)
   const output = "frame.png"
   const code = await ffmpeg.exec([
     "-abort_on",

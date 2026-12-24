@@ -5119,6 +5119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "היפוך ניגון וידאו",
+    slug: "video-reverser",
+  },
+  {
+    category: "video",
     name: "שינוי מהירות וידאו",
     slug: "video-speed-changer",
   },

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj video",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en video här",
+  "privacy": "Videon stannar på den här enheten.",
+  "sourcePreviewError": "Webbläsaren kan inte förhandsvisa källvideon. Du kan fortfarande exportera en MP4-fil.",
+  "cancel": "Avbryt",
+  "failed": "Det gick inte att exportera MP4-filen. Försök igen eller välj en annan video.",
+  "ready": "MP4-filen är klar",
+  "preview": "Förhandsvisning av exporterad video",
+  "download": "Ladda ned MP4",
+  "sourcePreview": "Originalvideo",
+  "limits": "Högst 15 sekunder och 100 MiB. MP4-utdata vid 24 fps, högst 960 px på längsta sidan.",
+  "sound": "Vänd även ljudet",
+  "hint": "Lämna omarkerat för en ljudlös MP4.",
+  "reverse": "Spela video baklänges",
+  "working": "Vänder video…",
+  "tooLong": "Använd ett klipp på högst 15 sekunder. Klipp längre videor först.",
+  "tooLarge": "Välj en video på högst 100 MiB."
+}

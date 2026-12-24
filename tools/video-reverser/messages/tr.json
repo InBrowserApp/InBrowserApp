@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Video seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "sourcePreviewError": "Tarayıcınız kaynak videonun önizlemesini oynatamıyor. Yine de MP4 olarak dışa aktarabilirsiniz.",
+  "cancel": "İptal",
+  "failed": "MP4 dışa aktarılamadı. Tekrar deneyin veya başka bir video seçin.",
+  "ready": "MP4 hazır",
+  "preview": "Dışa aktarılan videoyu önizle",
+  "download": "MP4 indir",
+  "sourcePreview": "Orijinal video",
+  "limits": "En fazla 15 saniye ve 100 MiB. 24 fps MP4 çıktı, uzun kenarda en fazla 960 px.",
+  "sound": "Sesi de tersine çevir",
+  "hint": "Sessiz MP4 için işaretlemeyin.",
+  "reverse": "Videoyu tersine çevir",
+  "working": "Video tersine çevriliyor…",
+  "tooLong": "En fazla 15 saniyelik klip kullanın. Uzun videoları önce kırpın.",
+  "tooLarge": "En fazla 100 MiB video seçin."
+}

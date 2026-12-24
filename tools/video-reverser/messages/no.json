@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "sourcePreviewError": "Nettleseren kan ikke forhåndsvise kildevideoen. Du kan fortsatt eksportere en MP4-fil.",
+  "cancel": "Avbryt",
+  "failed": "Kunne ikke eksportere MP4-filen. Prøv på nytt eller velg en annen video.",
+  "ready": "MP4-filen er klar",
+  "preview": "Forhåndsvisning av den eksporterte videoen",
+  "download": "Last ned MP4",
+  "sourcePreview": "Originalvideo",
+  "limits": "Opptil 15 sekunder og 100 MiB. MP4-utdata med 24 fps, opptil 960 px på lengste side.",
+  "sound": "Snu lyden også",
+  "hint": "La være umerket for en lydløs MP4.",
+  "reverse": "Spill video baklengs",
+  "working": "Snur video…",
+  "tooLong": "Bruk et klipp på opptil 15 sekunder. Klipp lengre videoer først.",
+  "tooLarge": "Velg en video på høyst 100 MiB."
+}
