@@ -89,3 +89,28 @@ it("checks the total declared size before decompressing a workbook", async () =>
     error: "failed",
   })
 })
+it("keeps 332 distinct number formats and refuses a 333rd instead of losing dates", async () => {
+  function dates(start: number, count: number) {
+    const sheet = utils.aoa_to_sheet(
+      Array.from({ length: count }, () => [45000])
+    )
+    for (let i = 0; i < count; i++)
+      sheet["A" + (i + 1)].z = 'yyyy-mm-dd "' + (start + i) + '"'
+    const book = {
+      SheetNames: ["Dates"],
+      Sheets: { Dates: sheet },
+      SSF: { 0: "General" },
+    }
+    return new File(
+      [write(book, { type: "array", bookType: "xlsx" })],
+      "dates.xlsx"
+    )
+  }
+  const first = dates(1, 166)
+  const second = dates(167, 166)
+  const { book } = await merged(first, second)
+  expect(book.Sheets["Dates (2)"]!.A166.z).toBe('yyyy-mm-dd "332"')
+  expect(await merge([first, second, dates(333, 1)])).toEqual({
+    error: "formats",
+  })
+})

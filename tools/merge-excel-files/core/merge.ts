@@ -7,7 +7,7 @@ type Tab = { index: number; original: string; final: string }
 export type Reply =
   | { tabs: Tab[]; missing: number; output: Blob }
   | { error: "invalid"; index: number }
-  | { error: "dates" | "failed" }
+  | { error: "dates" | "formats" | "failed" }
 
 function tabName(original: string, used: Set<string>) {
   let title = original
@@ -26,6 +26,7 @@ function tabName(original: string, used: Set<string>) {
 export async function merge(files: File[]): Promise<Reply> {
   const used = new Set<string>()
   const tabs: Tab[] = []
+  const formats = new Set<string>()
   const output: WorkBook & { SSF: Record<number, string> } = {
     SheetNames: [],
     Sheets: Object.create(null),
@@ -54,7 +55,14 @@ export async function merge(files: File[]): Promise<Reply> {
         if (sheet.hidden) continue
         const final = tabName(sheet.name, used)
         output.SheetNames.push(final)
-        output.Sheets[final] = book.Sheets[sheet.name]!
+        const data = book.Sheets[sheet.name]!
+        // With a fresh SSF table SheetJS assigns IDs 60–391, then silently drops formats.
+        for (const key in data) {
+          const format = data[key].z
+          if (format && format !== "General") formats.add(format)
+          if (formats.size > 332) return { error: "formats" }
+        }
+        output.Sheets[final] = data
         tabs.push({ index, original: sheet.name, final })
         missing += sheet.missing
       }

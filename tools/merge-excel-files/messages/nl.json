@@ -23,5 +23,6 @@
   "final": "Nieuw tabblad",
   "note": "Elk zichtbaar werkblad wordt een apart tabblad. Verborgen rijen en kolommen worden meegenomen. Alleen opgeslagen waarden en getalnotaties worden gekopieerd. Formules, grafieken, links en visuele opmaak worden verwijderd.",
   "missing": "Formulecellen zonder opgeslagen resultaat blijven leeg ({count}). Bereken en bewaar de originelen opnieuw in Excel om deze waarden mee te nemen.",
-  "download": "Samengevoegde XLSX downloaden"
+  "download": "Samengevoegde XLSX downloaden",
+  "formats": "Deze werkbladen gebruiken meer dan 332 verschillende getalnotaties. Voeg minder bestanden samen of vereenvoudig de opmaak in Excel."
 }

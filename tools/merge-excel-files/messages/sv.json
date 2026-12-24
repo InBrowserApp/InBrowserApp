@@ -23,5 +23,6 @@
   "final": "Ny flik",
   "note": "Varje synligt blad blir en egen flik. Dolda rader och kolumner tas med. Endast sparade värden och talformat kopieras. Formler, diagram, länkar och visuell formatering tas bort.",
   "missing": "Formelceller utan sparade resultat blir tomma ({count}). Beräkna och spara originalen på nytt i Excel för att få med värdena.",
-  "download": "Ladda ner sammanfogad XLSX"
+  "download": "Ladda ner sammanfogad XLSX",
+  "formats": "Dessa kalkylblad använder fler än 332 olika talformat. Sammanfoga färre filer eller förenkla formateringen i Excel."
 }

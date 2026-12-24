@@ -23,5 +23,6 @@
   "final": "Pestaña nueva",
   "note": "Cada hoja visible se convierte en una pestaña separada. Se incluyen filas y columnas ocultas. Solo se copian valores guardados y formatos numéricos. Se eliminan fórmulas, gráficos, enlaces y estilos visuales.",
   "missing": "Las celdas de fórmula sin resultados guardados quedarán vacías ({count}). Recalcula y guarda los originales en Excel para incluir esos valores.",
-  "download": "Descargar XLSX combinado"
+  "download": "Descargar XLSX combinado",
+  "formats": "Estas hojas usan más de 332 formatos numéricos distintos. Combina menos archivos o simplifica los formatos en Excel."
 }

@@ -23,5 +23,6 @@
   "final": "Nouvel onglet",
   "note": "Chaque feuille visible devient un onglet distinct. Les lignes et colonnes masquées sont incluses. Seules les valeurs enregistrées et les formats numériques sont copiés. Les formules, graphiques, liens et styles visuels sont supprimés.",
   "missing": "Les cellules de formule sans résultat enregistré seront vides ({count}). Recalculez et enregistrez les originaux dans Excel pour inclure ces valeurs.",
-  "download": "Télécharger le XLSX fusionné"
+  "download": "Télécharger le XLSX fusionné",
+  "formats": "Ces feuilles utilisent plus de 332 formats numériques distincts. Fusionnez moins de fichiers ou simplifiez les formats dans Excel."
 }

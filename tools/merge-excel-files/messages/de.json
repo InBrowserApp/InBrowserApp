@@ -2,7 +2,7 @@
   "choose": "Excel-Dateien auswählen",
   "drop": "Oder zwei oder mehr XLSX-Dateien hier ablegen",
   "add": "Dateien hinzufügen",
-  "files": "Dateien in Zusammenführungsreihenfolge",
+  "files": "Reihenfolge der Dateien",
   "fileItems": "Bytes",
   "reading": "Arbeitsmappen werden kombiniert…",
   "unreadable": "Diese Datei prüfen",
@@ -23,5 +23,6 @@
   "final": "Neues Blatt",
   "note": "Jedes sichtbare Blatt wird ein eigenes Register. Ausgeblendete Zeilen und Spalten werden eingeschlossen. Nur gespeicherte Werte und Zahlenformate werden kopiert. Formeln, Diagramme, Links und visuelle Formatierung werden entfernt.",
   "missing": "Formelzellen ohne gespeicherte Ergebnisse bleiben leer ({count}). Berechne und speichere die Originale in Excel neu, um diese Werte einzuschließen.",
-  "download": "Zusammengeführtes XLSX herunterladen"
+  "download": "XLSX herunterladen",
+  "formats": "Diese Arbeitsblätter verwenden mehr als 332 unterschiedliche Zahlenformate. Führe weniger Dateien zusammen oder vereinfache die Formatierung in Excel."
 }

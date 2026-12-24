@@ -15,6 +15,7 @@
   "another": "Add another workbook to merge.",
   "invalid": "Remove the marked file or save it as a standard, unencrypted XLSX workbook and try again.",
   "failed": "Could not combine these workbooks. Try fewer or smaller files.",
+  "formats": "These worksheets use more than 332 distinct number formats. Merge fewer files or simplify the formatting in Excel.",
   "dates": "These files use different Excel date systems. Use only 1900 or only 1904 workbooks to keep dates accurate.",
   "limit": "Files were not added. Select up to 30 files totaling at most 30 MiB.",
   "preview": "Worksheets in the merged file",

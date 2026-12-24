@@ -23,5 +23,6 @@
   "final": "Tab baharu",
   "note": "Setiap helaian yang kelihatan menjadi tab berasingan. Baris dan lajur tersembunyi disertakan. Hanya nilai tersimpan dan format nombor disalin. Formula, carta, pautan dan gaya visual dibuang.",
   "missing": "Sel formula tanpa hasil tersimpan akan kosong ({count}). Kira semula dan simpan fail asal dalam Excel untuk menyertakan nilai itu.",
-  "download": "Muat turun XLSX gabungan"
+  "download": "Muat turun XLSX gabungan",
+  "formats": "Lembaran kerja ini menggunakan lebih daripada 332 format nombor berbeza. Gabungkan lebih sedikit fail atau ringkaskan pemformatan dalam Excel."
 }

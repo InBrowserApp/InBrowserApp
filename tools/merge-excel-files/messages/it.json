@@ -23,5 +23,6 @@
   "final": "Nuova scheda",
   "note": "Ogni foglio visibile diventa una scheda separata. Righe e colonne nascoste sono incluse. Si copiano solo valori salvati e formati numerici. Formule, grafici, link e stili visivi sono rimossi.",
   "missing": "Le celle con formule senza risultati salvati saranno vuote ({count}). Ricalcola e salva gli originali in Excel per includere tali valori.",
-  "download": "Scarica XLSX unito"
+  "download": "Scarica XLSX unito",
+  "formats": "Questi fogli usano più di 332 formati numerici distinti. Unisci meno file o semplifica i formati in Excel."
 }

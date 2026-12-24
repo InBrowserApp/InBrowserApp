@@ -23,5 +23,6 @@
   "final": "Tab baru",
   "note": "Setiap lembar terlihat menjadi tab terpisah. Baris dan kolom tersembunyi disertakan. Hanya nilai tersimpan dan format angka yang disalin. Rumus, bagan, tautan, dan gaya visual dihapus.",
   "missing": "Sel rumus tanpa hasil tersimpan akan kosong ({count}). Hitung ulang dan simpan file asli di Excel untuk menyertakan nilai tersebut.",
-  "download": "Unduh XLSX gabungan"
+  "download": "Unduh XLSX gabungan",
+  "formats": "Lembar kerja ini menggunakan lebih dari 332 format angka berbeda. Gabungkan lebih sedikit file atau sederhanakan pemformatan di Excel."
 }

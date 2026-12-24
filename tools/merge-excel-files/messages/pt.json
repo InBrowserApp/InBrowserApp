@@ -23,5 +23,6 @@
   "final": "Nova aba",
   "note": "Cada planilha visível vira uma aba separada. Linhas e colunas ocultas são incluídas. Apenas valores salvos e formatos numéricos são copiados. Fórmulas, gráficos, links e estilos visuais são removidos.",
   "missing": "Células com fórmulas sem resultados salvos ficarão vazias ({count}). Recalcule e salve os originais no Excel para incluir esses valores.",
-  "download": "Baixar XLSX combinado"
+  "download": "Baixar XLSX combinado",
+  "formats": "Essas planilhas usam mais de 332 formatos numéricos distintos. Una menos arquivos ou simplifique a formatação no Excel."
 }

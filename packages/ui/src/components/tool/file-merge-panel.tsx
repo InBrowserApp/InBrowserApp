@@ -1,5 +1,12 @@
 import { type ReactNode, useMemo, useRef, useState } from "react"
-import { FileText, Plus, Upload, X } from "@workspace/ui/icons"
+import {
+  ArrowDown,
+  ArrowUp,
+  FileText,
+  Plus,
+  Upload,
+  X,
+} from "@workspace/ui/icons"
 import { Button } from "@workspace/ui/components/ui/button"
 import { cn } from "@workspace/ui/lib/utils"
 import { ToolPanelCard, ToolPanelCardContent } from "./tool-panel-card"
@@ -220,5 +227,53 @@ export function FileMergeStats({
         </div>
       ))}
     </dl>
+  )
+}
+
+export function FileMoveButtons({
+  name,
+  index,
+  count,
+  messages: m,
+  onMove,
+}: {
+  name: string
+  index: number
+  count: number
+  messages: { up: string; down: string }
+  onMove: (index: number, offset: number) => void
+}) {
+  return (
+    <div className="flex shrink-0 flex-col sm:flex-row">
+      {[
+        { offset: -1, Icon: ArrowUp, label: m.up },
+        { offset: 1, Icon: ArrowDown, label: m.down },
+      ].map(({ offset, Icon, label }) => (
+        <Button
+          key={offset}
+          variant="ghost"
+          size="icon"
+          className="size-9 sm:size-8"
+          aria-label={label.replace("{name}", () => name)}
+          disabled={index + offset < 0 || index + offset >= count}
+          onClick={(event) => {
+            if (event.detail === 0) {
+              const button = event.currentTarget
+              requestAnimationFrame(() => {
+                const target = !button.disabled
+                  ? button
+                  : offset < 0
+                    ? button.nextElementSibling
+                    : button.previousElementSibling
+                if (target instanceof HTMLButtonElement) target.focus()
+              })
+            }
+            onMove(index, offset)
+          }}
+        >
+          <Icon aria-hidden="true" />
+        </Button>
+      ))}
+    </div>
   )
 }

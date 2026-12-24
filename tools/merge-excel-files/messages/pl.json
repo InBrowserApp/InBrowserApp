@@ -23,5 +23,6 @@
   "final": "Nowa karta",
   "note": "Każdy widoczny arkusz staje się osobną kartą. Ukryte wiersze i kolumny są uwzględniane. Kopiowane są tylko zapisane wartości i formaty liczb. Formuły, wykresy, linki i formatowanie wizualne są usuwane.",
   "missing": "Komórki formuł bez zapisanych wyników będą puste ({count}). Przelicz i zapisz oryginały ponownie w Excelu, aby uwzględnić te wartości.",
-  "download": "Pobierz połączony XLSX"
+  "download": "Pobierz połączony XLSX",
+  "formats": "Te arkusze używają ponad 332 różnych formatów liczb. Połącz mniej plików lub uprość formatowanie w Excelu."
 }

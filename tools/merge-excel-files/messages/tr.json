@@ -23,5 +23,6 @@
   "final": "Yeni sekme",
   "note": "Her görünür sayfa ayrı sekme olur. Gizli satırlar ve sütunlar dahildir. Yalnızca kayıtlı değerler ve sayı biçimleri kopyalanır. Formüller, grafikler, bağlantılar ve görsel stiller kaldırılır.",
   "missing": "Kayıtlı sonucu olmayan formül hücreleri boş kalır ({count}). Bu değerleri dahil etmek için orijinalleri Excel’de yeniden hesaplayıp kaydedin.",
-  "download": "Birleştirilmiş XLSX indir"
+  "download": "Birleştirilmiş XLSX indir",
+  "formats": "Bu çalışma sayfaları 332’den fazla farklı sayı biçimi kullanıyor. Daha az dosya birleştirin veya Excel’de biçimlendirmeyi sadeleştirin."
 }

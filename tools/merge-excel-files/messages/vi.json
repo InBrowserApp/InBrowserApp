@@ -23,5 +23,6 @@
   "final": "Trang mới",
   "note": "Mỗi trang tính hiển thị thành một tab riêng. Hàng và cột ẩn được đưa vào. Chỉ sao chép giá trị đã lưu và định dạng số; công thức, biểu đồ, liên kết và kiểu trực quan bị loại bỏ.",
   "missing": "Ô công thức không có kết quả đã lưu sẽ trống ({count}). Tính lại và lưu bản gốc trong Excel để đưa các giá trị đó vào.",
-  "download": "Tải XLSX đã gộp"
+  "download": "Tải XLSX đã gộp",
+  "formats": "Các trang tính này dùng hơn 332 định dạng số khác nhau. Hãy gộp ít tệp hơn hoặc đơn giản hóa định dạng trong Excel."
 }
