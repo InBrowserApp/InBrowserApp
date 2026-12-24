@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Изменение непрозрачности изображения",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Извлечение палитры из изображения",
     slug: "image-palette-extractor",
   },

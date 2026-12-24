@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Pengatur Opasitas Gambar",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Ekstraktor Palet Gambar",
     slug: "image-palette-extractor",
   },

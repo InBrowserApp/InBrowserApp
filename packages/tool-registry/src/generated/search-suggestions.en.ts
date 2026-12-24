@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Image Opacity Adjuster",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Image Palette Extractor",
     slug: "image-palette-extractor",
   },

@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "调整图片不透明度",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "图像调色板提取器",
     slug: "image-palette-extractor",
   },

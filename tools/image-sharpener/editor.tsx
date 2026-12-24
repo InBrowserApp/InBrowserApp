@@ -15,6 +15,7 @@ import type english from "./messages/en.json"
 type Messages = Omit<typeof english, "sharpened"> & { processed: string }
 type Filter = {
   initial: number
+  neutral?: number
   max: number
   step: number
   suffix: string
@@ -137,7 +138,7 @@ function Editor({
     let render: ReturnType<Filter["prepare"]> | undefined
     function run() {
       try {
-        if (amount === 0) {
+        if (amount === (filter.neutral ?? 0)) {
           ctx!.putImageData(pixels, 0, 0)
           setState(null)
           return

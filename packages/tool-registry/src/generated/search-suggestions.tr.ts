@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görüntü Opaklığını Ayarla",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Görsel Paleti Çıkarıcı",
     slug: "image-palette-extractor",
   },

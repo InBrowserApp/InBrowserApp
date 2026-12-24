@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Zmiana krycia obrazu",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Ekstraktor palety kolorów obrazu",
     slug: "image-palette-extractor",
   },

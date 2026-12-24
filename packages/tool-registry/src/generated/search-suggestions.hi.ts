@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "चित्र की अपारदर्शिता बदलें",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "इमेज पैलेट एक्सट्रैक्टर",
     slug: "image-palette-extractor",
   },

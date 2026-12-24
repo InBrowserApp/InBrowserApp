@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Bildtransparenz einstellen",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Bildpaletten-Extraktor",
     slug: "image-palette-extractor",
   },
