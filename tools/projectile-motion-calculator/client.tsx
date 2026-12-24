@@ -38,12 +38,15 @@ export default function ProjectileMotionCalculator({
   const [input, setInput] = useState(example)
   const [units, setUnits] = useState(initial)
   const [point, setPoint] = useState(50)
-  const speedFactor = factors.speed[units.speed],
-    lengthFactor = factors.height[units.height]
+  const factor = {
+    speed: factors.speed[units.speed],
+    angle: 1,
+    height: factors.height[units.height],
+  }
   const values = {
-    speed: read(input.speed, speedFactor, lang),
-    angle: read(input.angle, 1, lang),
-    height: read(input.height, lengthFactor, lang),
+    speed: read(input.speed, factor.speed, lang),
+    angle: read(input.angle, factor.angle, lang),
+    height: read(input.height, factor.height, lang),
   }
   const {
     speed: { value: v },
@@ -59,26 +62,29 @@ export default function ProjectileMotionCalculator({
   const result =
     error || v === null || a === null || h === null ? null : flight(v, a, h)
   function fmt(n: number, unit: string) {
-    const small = n > 0 && n < 0.01
+    const scientific = (n > 0 && n < 0.0001) || n >= 1e9
     return (
       n.toLocaleString(
         lang,
-        small || n >= 1e9
-          ? { notation: "scientific", maximumSignificantDigits: 4 }
+        n < 1 || scientific
+          ? {
+              notation: scientific ? "scientific" : "standard",
+              maximumSignificantDigits: 4,
+            }
           : { maximumFractionDigits: 2 }
       ) +
       " " +
       unit
     )
   }
-  const distance = (n: number) => fmt(n / lengthFactor, units.height)
+  const distance = (n: number) => fmt(n / factor.height, units.height)
   const summary =
     result && result.time > 0
       ? {
           range: distance(result.range),
           peak: distance(result.peak),
           time: fmt(result.time, "s"),
-          landing: fmt(result.landing / speedFactor, units.speed),
+          landing: fmt(result.landing / factor.speed, units.speed),
         }
       : null
   function line(label: string, value: string) {
@@ -124,18 +130,13 @@ export default function ProjectileMotionCalculator({
                 ...input,
                 [k]: {
                   text: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-                  factor:
-                    k === "speed"
-                      ? speedFactor
-                      : k === "height"
-                        ? lengthFactor
-                        : 1,
+                  factor: factor[k],
                 },
               })
             }
           />
           {k === "angle" ? (
-            <span className="grid w-24 place-items-center rounded-lg bg-muted">
+            <span className="grid w-24 shrink-0 place-items-center rounded-lg bg-muted">
               °
             </span>
           ) : (
@@ -147,7 +148,9 @@ export default function ProjectileMotionCalculator({
               onChange={(e) => setUnits({ ...units, [k]: e.target.value })}
             >
               {Object.keys(factors[k]).map((u) => (
-                <option key={u}>{u}</option>
+                <option key={u} value={u}>
+                  {u}
+                </option>
               ))}
             </select>
           )}
@@ -169,7 +172,9 @@ export default function ProjectileMotionCalculator({
       </div>
     )
   }
-  const pos = result && position(result, point / 100)
+  const fraction = point / 100
+  const pos = result && position(result, fraction)
+  const elapsed = pos ? fmt(pos.at, "s") : ""
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <div className={panel}>
@@ -231,11 +236,11 @@ export default function ProjectileMotionCalculator({
         {result && pos && summary && (
           <>
             <h3 className="font-medium">{m.path}</h3>
-            <Graph data={result} fraction={point / 100} y={pos.y} />
+            <Graph data={result} fraction={fraction} y={pos.y} />
             <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
               <span>{m.at}</span>
               <bdi dir="ltr" className="font-medium tabular-nums">
-                {fmt(pos.at, "s")}
+                {elapsed}
               </bdi>
             </div>
             <Slider
@@ -244,7 +249,7 @@ export default function ProjectileMotionCalculator({
               value={[point]}
               onValueChange={([value]) => setPoint(value!)}
               aria-label={m.at}
-              aria-valuetext={fmt(pos.at, "s")}
+              aria-valuetext={elapsed}
             />
             <dl className="flex flex-wrap justify-between gap-2 text-sm">
               {(["x", "y"] as const).map((k) => (

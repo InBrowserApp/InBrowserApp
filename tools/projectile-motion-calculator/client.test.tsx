@@ -106,3 +106,13 @@ test("isolates copied values for RTL and restores original input precision", asy
     )
   )
 })
+test("distinguishes the last moments of a short flight", () => {
+  render(<Tool lang="en" messages={m} />)
+  change(m.speed, "1")
+  expect(screen.getAllByText("0.02548 m")).toHaveLength(2)
+  const slider = screen.getByRole("slider")
+  fireEvent.keyDown(slider, { key: "End" })
+  expect(slider.getAttribute("aria-valuetext")).toBe("0.1442 s")
+  for (let n = 0; n < 5; n++) fireEvent.keyDown(slider, { key: "ArrowLeft" })
+  expect(slider.getAttribute("aria-valuetext")).toBe("0.137 s")
+})
