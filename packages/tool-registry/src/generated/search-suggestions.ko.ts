@@ -3699,6 +3699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF를 긴 이미지로",
+    slug: "pdf-to-long-image",
+  },
+  {
+    category: "pdf",
     name: "PDF Markdown 변환기",
     slug: "pdf-to-markdown-converter",
   },

@@ -910,6 +910,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-to-epub-converter": () => import("@tool/pdf-to-epub-converter/page"),
   "pdf-to-grayscale": () => import("@tool/pdf-to-grayscale/page"),
   "pdf-to-image-converter": () => import("@tool/pdf-to-image-converter/page"),
+  "pdf-to-long-image": () => import("@tool/pdf-to-long-image/page"),
   "pdf-to-markdown-converter": () =>
     import("@tool/pdf-to-markdown-converter/page"),
   "pdf-to-pdfa-converter": () => import("@tool/pdf-to-pdfa-converter/page"),

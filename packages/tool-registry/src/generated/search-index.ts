@@ -95729,6 +95729,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-to-long-image",
+    category: "pdf",
+    secondaryCategories: ["image"],
+    icon: "gallery-vertical",
+    tags: [
+      "PDF to long image",
+      "PDF to single image",
+      "PDF to one JPG",
+      "combine PDF pages into one PNG",
+      "stitch PDF pages",
+      "continuous image",
+      "scrolling screenshot",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PDF إلى صورة طويلة",
+        description:
+          "اجمع صفحات PDF في صورة PNG أو JPG طويلة واحدة. اختر الصفحات والعرض وعاين الصورة المتصلة قبل تنزيلها دون رفع الملف.",
+      },
+      de: {
+        name: "PDF als langes Bild",
+        description:
+          "Füge PDF-Seiten zu einem langen PNG oder JPG zusammen. Wähle Seiten und Breite und prüfe das durchgehende Bild vor dem Download. Kein Upload nötig.",
+      },
+      en: {
+        name: "PDF to Long Image",
+        description:
+          "Combine PDF pages into one long PNG or JPG. Select pages, set the width and preview the continuous image before downloading it. No upload required.",
+      },
+      es: {
+        name: "PDF a imagen larga",
+        description:
+          "Combina páginas PDF en un PNG o JPG largo. Selecciona páginas, define el ancho y previsualiza la imagen continua antes de descargarla. Sin subir archivos.",
+      },
+      fr: {
+        name: "PDF en image longue",
+        description:
+          "Combinez des pages PDF en une longue image PNG ou JPG. Sélectionnez les pages, définissez la largeur et prévisualisez l’image continue avant de la télécharger, sans envoi de fichier.",
+      },
+      he: {
+        name: "PDF לתמונה ארוכה",
+        description:
+          "שלבו עמודי PDF לתמונת PNG או JPG ארוכה אחת. בחרו עמודים ורוחב וצפו בתמונה הרציפה לפני ההורדה, ללא העלאה.",
+      },
+      hi: {
+        name: "PDF से लंबी इमेज",
+        description:
+          "PDF पेज एक लंबी PNG या JPG में जोड़ें। पेज और चौड़ाई चुनें और डाउनलोड से पहले लगातार इमेज देखें। अपलोड की ज़रूरत नहीं।",
+      },
+      id: {
+        name: "PDF ke Gambar Panjang",
+        description:
+          "Gabungkan halaman PDF menjadi satu PNG atau JPG panjang. Pilih halaman, atur lebar, dan pratinjau gambar berkelanjutan sebelum mengunduh tanpa unggahan.",
+      },
+      it: {
+        name: "PDF in immagine lunga",
+        description:
+          "Combina pagine PDF in un’unica immagine PNG o JPG lunga. Seleziona le pagine, imposta la larghezza e visualizza l’immagine continua prima di scaricarla, senza caricare file.",
+      },
+      ja: {
+        name: "PDFを縦長画像に変換",
+        description:
+          "PDFのページを1枚の縦長PNGまたはJPGに結合。ページを選び、幅を設定してプレビューを確認できます。アップロードは不要です。",
+      },
+      ko: {
+        name: "PDF를 긴 이미지로",
+        description:
+          "PDF 페이지를 긴 PNG 또는 JPG 하나로 결합합니다. 페이지를 고르고 너비를 설정해 연속 이미지를 미리 본 뒤 다운로드하세요. 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "PDF kepada Imej Panjang",
+        description:
+          "Gabungkan halaman PDF menjadi satu PNG atau JPG panjang. Pilih halaman, tetapkan lebar dan pratonton imej berterusan sebelum memuat turun tanpa muat naik.",
+      },
+      nl: {
+        name: "PDF naar lange afbeelding",
+        description:
+          "Voeg PDF-pagina’s samen tot één lange PNG of JPG. Selecteer pagina’s, stel de breedte in en bekijk de doorlopende afbeelding vóór het downloaden. Geen upload nodig.",
+      },
+      no: {
+        name: "PDF til langt bilde",
+        description:
+          "Sett sammen PDF-sider til én lang PNG eller JPG. Velg sider, angi bredde og forhåndsvis det sammenhengende bildet før nedlasting. Ingen opplasting kreves.",
+      },
+      pl: {
+        name: "PDF jako długi obraz",
+        description:
+          "Połącz strony PDF w jeden długi PNG lub JPG. Wybierz strony, ustaw szerokość i sprawdź ciągły obraz przed pobraniem. Bez przesyłania pliku.",
+      },
+      pt: {
+        name: "PDF para imagem longa",
+        description:
+          "Combine páginas PDF em um único PNG ou JPG longo. Selecione páginas, defina a largura e visualize a imagem contínua antes de baixar, sem enviar arquivos.",
+      },
+      ru: {
+        name: "PDF в длинное изображение",
+        description:
+          "Объедините страницы PDF в один длинный PNG или JPG. Выберите страницы и ширину, проверьте непрерывное изображение перед скачиванием. Загрузка файла не нужна.",
+      },
+      sv: {
+        name: "PDF till lång bild",
+        description:
+          "Sammanfoga PDF-sidor till en lång PNG eller JPG. Välj sidor, ange bredd och förhandsgranska den sammanhängande bilden före nedladdning. Ingen uppladdning krävs.",
+      },
+      th: {
+        name: "แปลง PDF เป็นภาพยาว",
+        description:
+          "รวมหน้า PDF เป็น PNG หรือ JPG ยาวหนึ่งภาพ เลือกหน้า ตั้งความกว้างและดูตัวอย่างภาพต่อเนื่องก่อนดาวน์โหลดโดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "PDF’yi Uzun Görüntüye Dönüştürme",
+        description:
+          "PDF sayfalarını tek uzun PNG veya JPG’de birleştirin. Sayfaları seçin, genişliği ayarlayın ve indirmeden önce kesintisiz görüntüyü önizleyin. Yükleme gerekmez.",
+      },
+      vi: {
+        name: "PDF thành ảnh dài",
+        description:
+          "Ghép các trang PDF thành một ảnh PNG hoặc JPG dài. Chọn trang, đặt chiều rộng và xem trước ảnh liên tục trước khi tải, không cần tải lên.",
+      },
+      "zh-CN": {
+        name: "PDF 转长图",
+        description:
+          "将 PDF 页面合并为一张长 PNG 或 JPG。选择页面、设置宽度并预览连续图片后下载，无需上传。",
+      },
+      "zh-TW": {
+        name: "PDF 轉長圖",
+        description:
+          "將 PDF 頁面合併為一張長 PNG 或 JPG。選擇頁面、設定寬度並預覽連續圖片後下載，無須上傳。",
+      },
+    },
+  },
+  {
     slug: "pdf-to-markdown-converter",
     category: "pdf",
     secondaryCategories: ["document"],

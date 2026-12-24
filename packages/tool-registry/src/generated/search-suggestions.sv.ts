@@ -3699,6 +3699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF till lång bild",
+    slug: "pdf-to-long-image",
+  },
+  {
+    category: "pdf",
     name: "Konvertera PDF till Markdown",
     slug: "pdf-to-markdown-converter",
   },

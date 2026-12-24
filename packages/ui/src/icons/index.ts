@@ -104,6 +104,7 @@ export {
   FileDiff,
   FileCog,
   FileImage,
+  GalleryVertical,
   FileJson2,
   FileMusic,
   FilePenLine,

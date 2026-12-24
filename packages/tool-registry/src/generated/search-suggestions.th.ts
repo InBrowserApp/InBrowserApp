@@ -3699,6 +3699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "แปลง PDF เป็นภาพยาว",
+    slug: "pdf-to-long-image",
+  },
+  {
+    category: "pdf",
     name: "แปลง PDF เป็น Markdown",
     slug: "pdf-to-markdown-converter",
   },

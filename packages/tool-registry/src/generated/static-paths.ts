@@ -67990,6 +67990,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-to-long-image",
+    language: "ar",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "de",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "en",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "es",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "fr",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "he",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "hi",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "id",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "it",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "ja",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "ko",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "ms",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "nl",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "no",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "pl",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "pt",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "ru",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "sv",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "th",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "tr",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "vi",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-to-long-image",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-to-markdown-converter",
     language: "ar",
   },
