@@ -1,0 +1,22 @@
+{
+  "vectors": "Vecteurs",
+  "dimension": "Dimensions",
+  "hint": "Saisissez des entiers, des décimaux ou des fractions comme -3/4.",
+  "swap": "Permuter A et B",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "invalid": "Utilisez au maximum 40 caractères par composante. Saisissez un nombre ou une fraction dont le dénominateur est non nul.",
+  "empty": "Saisissez toutes les composantes des deux vecteurs.",
+  "results": "Résultats",
+  "dot": "Produit scalaire",
+  "cross": "Produit vectoriel",
+  "det": "Déterminant",
+  "angle": "Angle",
+  "zero": "L’angle n’est pas défini si l’un des vecteurs est nul.",
+  "length": "Norme",
+  "sum": "Somme",
+  "difference": "Différence",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

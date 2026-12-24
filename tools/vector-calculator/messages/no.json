@@ -1,0 +1,22 @@
+{
+  "vectors": "Vektorer",
+  "dimension": "Dimensjoner",
+  "hint": "Skriv inn heltall, desimaltall eller brøker som -3/4.",
+  "swap": "Bytt om A og B",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "invalid": "Bruk høyst 40 tegn per komponent. Skriv inn et tall eller en brøk med nevner forskjellig fra null.",
+  "empty": "Skriv inn alle komponentene til begge vektorene.",
+  "results": "Resultater",
+  "dot": "Skalarprodukt",
+  "cross": "Kryssprodukt",
+  "det": "Determinant",
+  "angle": "Vinkel",
+  "zero": "Vinkelen er ikke definert når en av vektorene er nullvektoren.",
+  "length": "Lengde",
+  "sum": "Sum",
+  "difference": "Differanse",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

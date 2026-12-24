@@ -18,6 +18,7 @@ export {
   AtSign,
   Atom,
   ArrowUp,
+  Axis3D,
   ArrowLeftRight,
   ArrowRight,
   AudioLines,

@@ -1,0 +1,22 @@
+{
+  "vectors": "Vectoren",
+  "dimension": "Dimensies",
+  "hint": "Voer gehele getallen, decimalen of breuken zoals -3/4 in.",
+  "swap": "A en B verwisselen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "invalid": "Gebruik maximaal 40 tekens per component. Voer een getal of een breuk met een noemer ongelijk aan nul in.",
+  "empty": "Voer alle componenten van beide vectoren in.",
+  "results": "Resultaten",
+  "dot": "Inwendig product",
+  "cross": "Uitwendig product",
+  "det": "Determinant",
+  "angle": "Hoek",
+  "zero": "De hoek is niet gedefinieerd als een van de vectoren de nulvector is.",
+  "length": "Lengte",
+  "sum": "Som",
+  "difference": "Verschil",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

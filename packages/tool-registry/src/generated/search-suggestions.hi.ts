@@ -5138,6 +5138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "math",
+    name: "सदिश कैलकुलेटर",
+    slug: "vector-calculator",
+  },
+  {
     category: "diagram",
     name: "वेन आरेख मेकर",
     slug: "venn-diagram-maker",

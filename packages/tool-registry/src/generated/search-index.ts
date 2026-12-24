@@ -133115,6 +133115,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "vector-calculator",
+    category: "math",
+    icon: "axis-3d",
+    tags: [
+      "vector calculator",
+      "dot product",
+      "cross product",
+      "scalar product",
+      "angle between vectors",
+      "vector magnitude",
+      "vector addition",
+      "determinant",
+      "2D",
+      "3D",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المتجهات",
+        description:
+          "احسب الضرب القياسي والضرب الاتجاهي والزاوية ومقداري متجهين في بعدين أو ثلاثة أبعاد. اجمع المتجهات واطرحها بكسور دقيقة وشاهد رسمًا ثنائي الأبعاد.",
+      },
+      de: {
+        name: "Vektorrechner",
+        description:
+          "Berechne Skalarprodukt, Kreuzprodukt, Winkel und Längen zweier Vektoren in 2D oder 3D. Addiere und subtrahiere Vektoren mit exakten Brüchen und sieh dir ein 2D-Diagramm an.",
+      },
+      en: {
+        name: "Vector Calculator",
+        description:
+          "Calculate the dot product, cross product, angle and lengths of two vectors in 2D or 3D. Add and subtract vectors with exact fractions and see a 2D diagram.",
+      },
+      es: {
+        name: "Calculadora de vectores",
+        description:
+          "Calcula el producto escalar, el producto vectorial, el ángulo y los módulos de dos vectores en 2D o 3D. Suma y resta vectores con fracciones exactas y consulta un diagrama 2D.",
+      },
+      fr: {
+        name: "Calculatrice de vecteurs",
+        description:
+          "Calculez le produit scalaire, le produit vectoriel, l’angle et les normes de deux vecteurs en 2D ou 3D. Additionnez et soustrayez des vecteurs avec des fractions exactes et consultez un schéma 2D.",
+      },
+      he: {
+        name: "מחשבון וקטורים",
+        description:
+          "חשבו מכפלה סקלרית, מכפלה וקטורית, זווית ואורכים של שני וקטורים בשני ממדים או בשלושה. חברו וחסרו וקטורים באמצעות שברים מדויקים וצפו בתרשים דו־ממדי.",
+      },
+      hi: {
+        name: "सदिश कैलकुलेटर",
+        description:
+          "दो या तीन विमाओं में दो सदिशों का अदिश गुणनफल, सदिश गुणनफल, कोण और लंबाई निकालें। सटीक भिन्नों से सदिश जोड़ें और घटाएँ तथा द्विविमीय चित्र देखें।",
+      },
+      id: {
+        name: "Kalkulator Vektor",
+        description:
+          "Hitung perkalian titik, perkalian silang, sudut, dan panjang dua vektor dalam 2D atau 3D. Jumlahkan dan kurangi vektor dengan pecahan eksak serta lihat diagram 2D.",
+      },
+      it: {
+        name: "Calcolatrice vettoriale",
+        description:
+          "Calcola il prodotto scalare, il prodotto vettoriale, l’angolo e i moduli di due vettori in 2D o 3D. Somma e sottrai vettori con frazioni esatte e visualizza un diagramma 2D.",
+      },
+      ja: {
+        name: "ベクトル計算機",
+        description:
+          "2次元・3次元の2つのベクトルの内積、外積、なす角と長さを計算します。分数のまま加減算し、2次元の図を表示します。",
+      },
+      ko: {
+        name: "벡터 계산기",
+        description:
+          "2차원 또는 3차원 벡터 두 개의 내적, 외적, 각도와 길이를 계산합니다. 정확한 분수로 벡터를 더하고 빼며 2차원 그림을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Vektor",
+        description:
+          "Kira hasil darab titik, hasil darab silang, sudut dan panjang dua vektor dalam 2D atau 3D. Tambah dan tolak vektor dengan pecahan tepat serta lihat rajah 2D.",
+      },
+      nl: {
+        name: "Vectorcalculator",
+        description:
+          "Bereken het inwendig product, uitwendig product, de hoek en de lengtes van twee vectoren in 2D of 3D. Tel vectoren op en trek ze af met exacte breuken en bekijk een 2D-diagram.",
+      },
+      no: {
+        name: "Vektorkalkulator",
+        description:
+          "Beregn skalarprodukt, kryssprodukt, vinkel og lengder for to vektorer i 2D eller 3D. Adder og subtraher vektorer med eksakte brøker og se et 2D-diagram.",
+      },
+      pl: {
+        name: "Kalkulator wektorów",
+        description:
+          "Oblicz iloczyn skalarny, iloczyn wektorowy, kąt i długości dwóch wektorów w 2D lub 3D. Dodawaj i odejmuj wektory z dokładnymi ułamkami oraz zobacz diagram 2D.",
+      },
+      pt: {
+        name: "Calculadora de vetores",
+        description:
+          "Calcule o produto escalar, o produto vetorial, o ângulo e os módulos de dois vetores em 2D ou 3D. Some e subtraia vetores com frações exatas e veja um diagrama 2D.",
+      },
+      ru: {
+        name: "Калькулятор векторов",
+        description:
+          "Вычисляйте скалярное и векторное произведения, угол и длины двух векторов в 2D или 3D. Складывайте и вычитайте векторы с точными дробями и смотрите диаграмму в 2D.",
+      },
+      sv: {
+        name: "Vektorkalkylator",
+        description:
+          "Beräkna skalärprodukt, kryssprodukt, vinkel och längder för två vektorer i 2D eller 3D. Addera och subtrahera vektorer med exakta bråk och se ett 2D-diagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวกเตอร์",
+        description:
+          "คำนวณผลคูณเชิงจุด ผลคูณเชิงเวกเตอร์ มุม และความยาวของเวกเตอร์สองตัวใน 2 หรือ 3 มิติ บวกและลบเวกเตอร์ด้วยเศษส่วนแบบแม่นตรง พร้อมดูแผนภาพ 2 มิติ",
+      },
+      tr: {
+        name: "Vektör Hesaplayıcı",
+        description:
+          "2D veya 3D iki vektörün skaler çarpımını, vektörel çarpımını, açısını ve uzunluklarını hesaplayın. Vektörleri kesin kesirlerle toplayıp çıkarın ve 2D diyagramı görün.",
+      },
+      vi: {
+        name: "Máy tính vectơ",
+        description:
+          "Tính tích vô hướng, tích có hướng, góc và độ dài của hai vectơ trong 2D hoặc 3D. Cộng trừ vectơ bằng phân số chính xác và xem hình minh họa 2D.",
+      },
+      "zh-CN": {
+        name: "向量计算器",
+        description:
+          "计算二维或三维向量的点积、叉积、夹角和长度。使用精确分数进行向量加减，并查看二维图示。",
+      },
+      "zh-TW": {
+        name: "向量計算機",
+        description:
+          "計算二維或三維向量的內積、外積、夾角和長度。使用精確分數進行向量加減，並查看二維圖示。",
+      },
+    },
+  },
+  {
     slug: "venn-diagram-maker",
     category: "diagram",
     secondaryCategories: ["math", "text"],

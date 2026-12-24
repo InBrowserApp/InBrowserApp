@@ -5138,6 +5138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "math",
+    name: "向量计算器",
+    slug: "vector-calculator",
+  },
+  {
     category: "diagram",
     name: "维恩图生成器",
     slug: "venn-diagram-maker",
