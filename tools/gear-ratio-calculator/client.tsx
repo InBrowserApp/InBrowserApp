@@ -31,10 +31,10 @@ export default function GearRatioCalculator({
   const multi = input.stages.length > 1
   const empty =
     !multi &&
-    !input.stages[0]!.driver &&
-    !input.stages[0]!.driven &&
-    !input.speed &&
-    !input.torque
+    !input.stages[0]!.driver.trim() &&
+    !input.stages[0]!.driven.trim() &&
+    !input.speed.trim() &&
+    !input.torque.trim()
   function focus(k: string) {
     requestAnimationFrame(() => document.getElementById(id + k)?.focus())
   }
@@ -58,7 +58,9 @@ export default function GearRatioCalculator({
           autoComplete="off"
           inputMode={teeth ? "numeric" : "decimal"}
           value={value}
-          onChange={(e) => edit(e.target.value)}
+          onChange={(e) =>
+            edit(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
+          }
           aria-invalid={!!error}
           aria-describedby={error ? id + k + "err" : undefined}
         />
@@ -75,21 +77,23 @@ export default function GearRatioCalculator({
     )
   }
   const stageLabel = (i: number) => m.stage.replace("{n}", String(i + 1))
-  const summary = result
-    ? ([
-        [m.rotation, m[result.direction]],
-        [m.outSpeed, result.outSpeed],
-        [m.outTorque, result.outTorque],
-      ] as const)
-    : []
+  const summary: [string, string][] = []
+  if (result) {
+    summary.push([m.rotation, m[result.direction]])
+    if (result.outSpeed) summary.push([m.outSpeed, result.outSpeed])
+    if (result.outTorque) summary.push([m.outTorque, result.outTorque])
+  }
   const isolate = (v: string) =>
     lang === "ar" || lang === "he" ? "\u2068" + v + "\u2069" : v
   const copy = result
     ? [
-        m.ratio + " · " + isolate(result.ratio) + " · " + m[result.change],
-        ...summary.flatMap(([label, value]) =>
-          value ? [label + " · " + isolate(value)] : []
-        ),
+        m.ratio +
+          " · " +
+          isolate(result.ratio) +
+          (result.factor ? " ≈ " + isolate(result.factor) : "") +
+          " · " +
+          m[result.change],
+        ...summary.map(([label, value]) => label + " · " + isolate(value)),
         ...(multi
           ? result.rows.map((v, i) => stageLabel(i) + " · " + isolate(v))
           : []),
@@ -230,17 +234,14 @@ export default function GearRatioCalculator({
               </p>
             </div>
             <dl className="grid divide-y">
-              {summary.map(
-                ([label, value]) =>
-                  value && (
-                    <div key={label} className={bar + " py-2"}>
-                      <dt className="text-sm">{label}</dt>
-                      <dd className="font-medium tabular-nums">
-                        <bdi>{value}</bdi>
-                      </dd>
-                    </div>
-                  )
-              )}
+              {summary.map(([label, value]) => (
+                <div key={label} className={bar + " py-2"}>
+                  <dt className="text-sm">{label}</dt>
+                  <dd className="font-medium tabular-nums">
+                    <bdi>{value}</bdi>
+                  </dd>
+                </div>
+              ))}
             </dl>
             {multi && (
               <div className="grid gap-2 rounded-lg border p-3 text-sm">

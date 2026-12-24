@@ -23,8 +23,15 @@ function reduce(n: bigint, d: bigint) {
 
 export function calculate(input: typeof example, lang: string) {
   const errors: Record<string, "teethError" | "numberError"> = {}
+  const digits = new Intl.NumberFormat(lang, { maximumSignificantDigits: 9 })
+  const group = digits
+    .formatToParts(10000)
+    .find((p) => p.type === "group")?.value
   function read(key: string, text: string, teeth = false) {
-    const raw = text.trim()
+    const raw =
+      group && !group.trim()
+        ? text.trim().replace(/[ \u00a0\u202f]/g, group)
+        : text.trim()
     if (!raw) return
     const parsed =
       raw.length <= 24 && !/[Ee]/.test(raw)
@@ -44,7 +51,6 @@ export function calculate(input: typeof example, lang: string) {
   const speed = read("speed", input.speed),
     torque = read("torque", input.torque)
   const whole = new Intl.NumberFormat(lang, { useGrouping: false })
-  const digits = new Intl.NumberFormat(lang, { maximumSignificantDigits: 9 })
   const ratio = (n: bigint, d: bigint) =>
     whole.format(n) + ":" + whole.format(d)
   const number = (v: Decimal) => digits.format(v.toFixed() as `${number}`)
@@ -60,8 +66,7 @@ export function calculate(input: typeof example, lang: string) {
     d *= pair.d
     rows.push(ratio(pair.n, pair.d))
   }
-  if (rows.length !== input.stages.length || Object.keys(errors).length)
-    return { errors }
+  if (rows.length !== input.stages.length) return { errors }
   const total = reduce(n, d)
   const factor = new D(n.toString()).div(d.toString())
   const change: "reduction" | "increase" | "equal" =

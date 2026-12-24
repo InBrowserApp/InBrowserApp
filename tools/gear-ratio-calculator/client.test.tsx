@@ -76,6 +76,16 @@ test("localizes fractional values and distinguishes zero from blank", () => {
     outTorque: undefined,
   })
 })
+test("accepts common French grouping spaces but checks group sizes", () => {
+  for (const space of [" ", "\u00a0", "\u202f"]) {
+    expect(
+      run([["12", "36"]], "1" + space + "200", "2", "fr").result?.outSpeed
+    ).toBe("400")
+  }
+  expect(run([["12", "36"]], "12 00", "2", "fr").errors.speed).toBe(
+    "numberError"
+  )
+})
 test("rejects invalid counts and negative optional values", () => {
   expect(calculate(blank, "en").result).toBeUndefined()
   expect(
@@ -122,12 +132,17 @@ test("changes stages and copies the compound result", () => {
   )
   click(m.remove.replace("{n}", "1"))
   expect(document.activeElement).toBe(screen.getByText(m.add))
+  change(m.torque, "-1")
+  expect(screen.getByText(m.numberError)).toBeTruthy()
+  expect(screen.getByText("600")).toBeTruthy()
+  expect(screen.getByText("2:1")).toBeTruthy()
   change(m.torque, "")
   change(m.speed, "")
   expect(screen.queryByText(m.loss)).toBeNull()
   click(m.clear)
   vi.advanceTimersToNextFrame()
   expect(document.activeElement).toBe(screen.getByLabelText(m.driver))
+  change(m.speed, "   ")
   click(m.example)
   expect(screen.getByText("3:1")).toBeTruthy()
 })
@@ -135,10 +150,13 @@ test("isolates RTL ratios and displays the decimal equivalent", () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Tool lang="he" messages={m} />)
-  fireEvent.change(screen.getByLabelText(m.driver), { target: { value: "24" } })
+  fireEvent.change(screen.getByLabelText(m.driver), {
+    target: { value: "\u202e24" },
+  })
+  expect((screen.getByLabelText(m.driver) as HTMLInputElement).value).toBe("24")
   expect(screen.getByText("≈ 1.5:1")).toBeTruthy()
   fireEvent.click(screen.getByText(m.copy))
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("\u20683:2\u2069")
+    expect.stringContaining("\u20683:2\u2069 ≈ \u20681.5:1\u2069")
   )
 })
