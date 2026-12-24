@@ -8,7 +8,7 @@ import {
   blank,
   calculate,
   lengths,
-  rates,
+  litersPerHour,
   shapes,
   type Field,
   type Shape,
@@ -90,7 +90,7 @@ export default function PoolVolumeCalculator({
         value={input[key]}
         onChange={(e) => set({ ...input, [key]: e.target.value })}
       >
-        {Object.keys(key === "unit" ? lengths : rates).map((u) => (
+        {Object.keys(key === "unit" ? lengths : litersPerHour).map((u) => (
           <option key={u}>{u}</option>
         ))}
       </select>
@@ -99,7 +99,13 @@ export default function PoolVolumeCalculator({
   function field(k: Field) {
     const error = errors[k]
     return (
-      <div key={k} className="row-span-3 grid min-w-0 grid-rows-subgrid">
+      <div
+        key={k}
+        className={
+          "row-span-3 grid min-w-0 grid-rows-subgrid" +
+          (k === "diameter" ? " col-span-2" : "")
+        }
+      >
         <label htmlFor={id + k} className="self-end text-sm font-medium">
           {m[k]}{" "}
           <bdi dir="ltr" className={k === "flow" ? "sr-only" : ""}>
@@ -192,7 +198,6 @@ export default function PoolVolumeCalculator({
         </label>
         <div className="grid grid-cols-2 gap-x-3 gap-y-1.5">
           {dimensions.map(field)}
-          {dimensions.length === 1 && <div className="row-span-3" />}
           {field("depth")}
           {field("deep")}
         </div>
@@ -239,9 +244,9 @@ export default function PoolVolumeCalculator({
               )}
             </dl>
           </>
-        ) : (
+        ) : !Object.keys(errors).length ? (
           <p className="text-sm text-muted-foreground">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

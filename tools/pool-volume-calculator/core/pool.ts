@@ -6,11 +6,11 @@ export type Shape = (typeof shapes)[number]
 export const lengths = { m: 1, ft: 0.3048, cm: 0.01, in: 0.0254 }
 const us = 3.785411784,
   imperial = 4.54609
-export const rates = {
-  "L/min": 1,
-  "m³/h": new Decimal(1000).div(60),
-  "US gal/min": us,
-  "imp gal/min": imperial,
+export const litersPerHour = {
+  "L/min": 60,
+  "m³/h": 1000,
+  "US gal/min": new Decimal(us).mul(60),
+  "imp gal/min": new Decimal(imperial).mul(60),
 }
 export const blank = {
   length: "",
@@ -24,7 +24,7 @@ export type Field = keyof typeof blank
 type Input = typeof blank & {
   shape: Shape
   unit: keyof typeof lengths
-  rate: keyof typeof rates
+  rate: keyof typeof litersPerHour
 }
 export const example: Input = {
   shape: "rectangle",
@@ -95,12 +95,10 @@ export function calculate(input: Input, lang: string) {
       ...(unit ? { style: "unit", unit } : {}),
     })
   }
-  const minutes = flow && liters.div(flow).div(rates[input.rate])
+  const hours = flow && liters.div(flow.mul(litersPerHour[input.rate]))
   const time =
-    minutes &&
-    (minutes.lt(60)
-      ? format(minutes, "minute")
-      : format(minutes.div(60), "hour"))
+    hours &&
+    (hours.lt(1) ? format(hours.mul(60), "minute") : format(hours, "hour"))
   return {
     errors,
     dimensions,

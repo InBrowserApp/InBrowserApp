@@ -27,6 +27,10 @@ test("estimates sloped and flat volumes, fill times and surface area", () => {
     "1E-7 m"
   )
 })
+test("shows an exact hour consistently for equivalent flow rates", () => {
+  expect(run({ rate: "m³/h", flow: "48" }).result?.time).toBe("1 hr")
+  expect(run({ rate: "L/min", flow: "800" }).result?.time).toBe("1 hr")
+})
 test("distinguishes curved shapes and ignores hidden inputs", () => {
   expect(
     run({ shape: "round", diameter: "4", length: "-5" }).result?.area
@@ -89,6 +93,7 @@ test("edits, switches shape and units, clears and restores the example", () => {
   click(m.round)
   edit("Diameter (ft)", "0")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+  expect(screen.queryByText(m.empty)).toBeNull()
   click(m.clear)
   expect(document.activeElement).toBe(screen.getByLabelText("Diameter (ft)"))
   screen.getByText(m.empty)
