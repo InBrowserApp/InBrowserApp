@@ -577,6 +577,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-size-compressor": () => import("@tool/image-size-compressor/page"),
   "image-to-ascii-art": () => import("@tool/image-to-ascii-art/page"),
   "image-to-avif-converter": () => import("@tool/image-to-avif-converter/page"),
+  "image-to-bmp-converter": () => import("@tool/image-to-bmp-converter/page"),
   "image-to-excel-converter": () =>
     import("@tool/image-to-excel-converter/page"),
   "image-to-ico": () => import("@tool/image-to-ico/page"),

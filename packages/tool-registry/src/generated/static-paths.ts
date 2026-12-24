@@ -42874,6 +42874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-to-bmp-converter",
+    language: "ar",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "de",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "en",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "es",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "fr",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "he",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "hi",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "id",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "it",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "ja",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "ko",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "ms",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "nl",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "no",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "pl",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "pt",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "ru",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "sv",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "th",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "tr",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "vi",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-to-bmp-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "image-to-excel-converter",
     language: "ar",
   },

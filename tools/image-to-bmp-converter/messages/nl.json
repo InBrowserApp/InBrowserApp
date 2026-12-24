@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Andere afbeelding",
+  "privacy": "Je afbeelding blijft in deze browser.",
+  "dropHint": "of sleep of plak hier een stilstaande afbeelding",
+  "example": "Probeer een voorbeeld",
+  "sampleName": "Zonsondergang",
+  "depth": "BMP-kleurdiepte",
+  "color": "24-bits kleur (RGB)",
+  "gray": "8-bits grijswaarden",
+  "mono": "1-bits zwart-wit",
+  "threshold": "Drempelwaarde",
+  "hint": "Hogere waarden maken meer pixels zwart.",
+  "background": "Transparante delen worden wit gevuld.",
+  "failed": "Kies een stilstaande PNG, JPEG of WebP tot 64 MiB en 16 megapixels, met maximaal 8192 pixels per zijde.",
+  "saveError": "BMP maken mislukt. Probeer een kleinere afbeelding.",
+  "processing": "Converteren naar BMP…",
+  "preview": "BMP-voorbeeld",
+  "clear": "Wissen",
+  "download": "BMP downloaden"
+}

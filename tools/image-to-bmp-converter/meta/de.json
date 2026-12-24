@@ -1,0 +1,4 @@
+{
+  "name": "Bild in BMP umwandeln",
+  "description": "Wandle PNG, JPG oder WebP im Browser in BMP um. Prüfe und lade eine unkomprimierte Bitmap mit 24-Bit-Farbe, 8-Bit-Graustufen oder 1-Bit-Schwarzweiß herunter."
+}

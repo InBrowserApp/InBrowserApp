@@ -473,6 +473,7 @@
     "@tool/image-size-compressor": "workspace:*",
     "@tool/image-to-ascii-art": "workspace:*",
     "@tool/image-to-avif-converter": "workspace:*",
+    "@tool/image-to-bmp-converter": "workspace:*",
     "@tool/image-to-excel-converter": "workspace:*",
     "@tool/image-to-ico": "workspace:*",
     "@tool/image-to-jpg-converter": "workspace:*",

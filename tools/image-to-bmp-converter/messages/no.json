@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "dropHint": "eller slipp eller lim inn et stillbilde her",
+  "example": "Prøv et eksempel",
+  "sampleName": "Solnedgang",
+  "depth": "BMP-fargedybde",
+  "color": "24-bits farge (RGB)",
+  "gray": "8-bits gråtoner",
+  "mono": "1-bits svart-hvitt",
+  "threshold": "Terskel",
+  "hint": "Høyere verdier gjør flere piksler svarte.",
+  "background": "Gjennomsiktige områder fylles med hvitt.",
+  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 64 MiB og 16 megapiksler, med høyst 8192 piksler per side.",
+  "saveError": "Kunne ikke opprette BMP. Prøv et mindre bilde.",
+  "processing": "Konverterer til BMP…",
+  "preview": "BMP-forhåndsvisning",
+  "clear": "Tøm",
+  "download": "Last ned BMP"
+}

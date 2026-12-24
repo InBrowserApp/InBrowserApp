@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "dropHint": "o arrastra o pega aquí una imagen estática",
+  "example": "Probar un ejemplo",
+  "sampleName": "Atardecer",
+  "depth": "Profundidad de color BMP",
+  "color": "Color de 24 bits (RGB)",
+  "gray": "Escala de grises de 8 bits",
+  "mono": "Blanco y negro de 1 bit",
+  "threshold": "Umbral",
+  "hint": "Los valores más altos convierten más píxeles en negro.",
+  "background": "Las zonas transparentes se rellenan de blanco.",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 64 MiB y 16 megapíxeles, sin superar 8192 píxeles por lado.",
+  "saveError": "No se pudo crear el BMP. Prueba una imagen más pequeña.",
+  "processing": "Convirtiendo a BMP…",
+  "preview": "Vista previa de BMP",
+  "clear": "Borrar",
+  "download": "Descargar BMP"
+}

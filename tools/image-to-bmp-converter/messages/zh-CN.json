@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "privacy": "图片只在当前浏览器中处理。",
+  "dropHint": "或将静态图片拖放或粘贴到此处",
+  "example": "加载示例",
+  "sampleName": "日落",
+  "depth": "BMP 色深",
+  "color": "24 位彩色 (RGB)",
+  "gray": "8 位灰度",
+  "mono": "1 位黑白",
+  "threshold": "阈值",
+  "hint": "阈值越高，变成黑色的像素越多。",
+  "background": "透明区域填充为白色。",
+  "failed": "请选择不超过 64 MiB、1600 万像素且任一边不超过 8192 像素的静态 PNG、JPEG 或 WebP。",
+  "saveError": "无法创建 BMP。请尝试较小的图片。",
+  "processing": "正在转换为 BMP…",
+  "preview": "BMP 预览",
+  "clear": "清除",
+  "download": "下载 BMP"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "privacy": "Gambar tetap di browser ini.",
+  "dropHint": "atau letakkan atau tempel gambar diam di sini",
+  "example": "Coba contoh",
+  "sampleName": "Matahari terbenam",
+  "depth": "Kedalaman warna BMP",
+  "color": "Warna 24-bit (RGB)",
+  "gray": "Skala abu-abu 8-bit",
+  "mono": "Hitam putih 1-bit",
+  "threshold": "Ambang",
+  "hint": "Nilai lebih tinggi membuat lebih banyak piksel menjadi hitam.",
+  "background": "Area transparan diisi putih.",
+  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 64 MiB dan 16 megapiksel, dengan setiap sisi maksimal 8192 piksel.",
+  "saveError": "BMP tidak dapat dibuat. Coba gambar lebih kecil.",
+  "processing": "Mengonversi ke BMP…",
+  "preview": "Pratinjau BMP",
+  "clear": "Hapus",
+  "download": "Unduh BMP"
+}

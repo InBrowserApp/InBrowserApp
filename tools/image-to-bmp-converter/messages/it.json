@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli un’immagine",
+  "changeFile": "Cambia immagine",
+  "privacy": "L’immagine resta in questo browser.",
+  "dropHint": "oppure trascina o incolla qui un’immagine statica",
+  "example": "Prova un esempio",
+  "sampleName": "Tramonto",
+  "depth": "Profondità colore BMP",
+  "color": "Colore 24 bit (RGB)",
+  "gray": "Scala di grigi 8 bit",
+  "mono": "Bianco e nero 1 bit",
+  "threshold": "Soglia",
+  "hint": "Valori più alti rendono neri più pixel.",
+  "background": "Le aree trasparenti vengono riempite di bianco.",
+  "failed": "Scegli un PNG, JPEG o WebP statico fino a 64 MiB e 16 megapixel, senza superare 8192 pixel per lato.",
+  "saveError": "Impossibile creare il BMP. Prova un’immagine più piccola.",
+  "processing": "Conversione in BMP…",
+  "preview": "Anteprima BMP",
+  "clear": "Cancella",
+  "download": "Scarica BMP"
+}

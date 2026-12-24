@@ -1,0 +1,4 @@
+{
+  "name": "Konverter bilde til BMP",
+  "description": "Konverter PNG, JPG eller WebP til BMP i nettleseren. Forhåndsvis og last ned en ukomprimert bitmap med 24-bits farge, 8-bits gråtoner eller 1-bits svart-hvitt."
+}

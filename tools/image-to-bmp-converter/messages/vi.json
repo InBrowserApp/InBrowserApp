@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "privacy": "Ảnh của bạn được giữ trong trình duyệt này.",
+  "dropHint": "hoặc kéo thả hay dán ảnh tĩnh vào đây",
+  "example": "Thử ví dụ",
+  "sampleName": "Hoàng hôn",
+  "depth": "Độ sâu màu BMP",
+  "color": "Màu 24 bit (RGB)",
+  "gray": "Thang xám 8 bit",
+  "mono": "Đen trắng 1 bit",
+  "threshold": "Ngưỡng",
+  "hint": "Giá trị cao hơn làm nhiều điểm ảnh chuyển sang đen hơn.",
+  "background": "Vùng trong suốt được tô trắng.",
+  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 64 MiB và 16 megapixel, không cạnh nào dài quá 8192 pixel.",
+  "saveError": "Không thể tạo BMP. Hãy thử ảnh nhỏ hơn.",
+  "processing": "Đang chuyển sang BMP…",
+  "preview": "Xem trước BMP",
+  "clear": "Xóa",
+  "download": "Tải BMP"
+}

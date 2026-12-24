@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konverter Gambar ke BMP",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "Gambar ke Excel",
     slug: "image-to-excel-converter",
   },

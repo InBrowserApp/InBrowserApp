@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "محول الصور إلى BMP",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "تحويل صورة إلى Excel",
     slug: "image-to-excel-converter",
   },

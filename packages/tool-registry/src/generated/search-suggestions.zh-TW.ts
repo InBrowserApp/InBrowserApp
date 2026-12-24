@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片轉 BMP",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "圖片轉 Excel",
     slug: "image-to-excel-converter",
   },

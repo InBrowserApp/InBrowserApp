@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지를 BMP로 변환",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "이미지를 엑셀로 변환",
     slug: "image-to-excel-converter",
   },
