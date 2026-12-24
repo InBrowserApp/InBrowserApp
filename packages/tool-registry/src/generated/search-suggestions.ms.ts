@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Pelarasan Kelegapan Imej",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Pengekstrak Palet Imej",
     slug: "image-palette-extractor",
   },

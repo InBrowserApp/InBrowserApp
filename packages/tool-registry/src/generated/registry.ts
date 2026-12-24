@@ -61127,6 +61127,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["exif-viewer", "image-redactor"],
   },
   {
+    slug: "image-opacity",
+    category: "image",
+    icon: "blend",
+    tags: [
+      "image opacity",
+      "image transparency",
+      "change opacity",
+      "transparent PNG",
+      "semi-transparent image",
+      "fade image",
+      "alpha channel",
+      "photo overlay",
+    ],
+    locales: {
+      ar: {
+        name: "ضبط عتامة الصورة",
+        description:
+          "اضبط عتامة الصورة من 0% إلى 100%، وعاين النتيجة ونزّل PNG شفافًا في متصفحك.",
+      },
+      de: {
+        name: "Bildtransparenz einstellen",
+        description:
+          "Passe die Deckkraft eines Bildes von 0 % bis 100 % an, sieh die Vorschau und lade ein transparentes PNG herunter.",
+      },
+      en: {
+        name: "Image Opacity Adjuster",
+        description:
+          "Make an image semi-transparent by adjusting its opacity from 0% to 100%. Preview the result and download a PNG with transparency in your browser.",
+      },
+      es: {
+        name: "Ajustar opacidad de imagen",
+        description:
+          "Haz una imagen semitransparente ajustando su opacidad entre 0% y 100%. Previsualiza el resultado y descarga un PNG transparente en tu navegador.",
+      },
+      fr: {
+        name: "Ajuster l’opacité d’une image",
+        description:
+          "Rendez une image semi-transparente en réglant son opacité de 0 % à 100 %. Prévisualisez le résultat et téléchargez un PNG transparent dans votre navigateur.",
+      },
+      he: {
+        name: "כוונון אטימות תמונה",
+        description:
+          "כוונו את אטימות התמונה מ־0% עד 100%, צפו בתוצאה והורידו PNG שקוף בדפדפן.",
+      },
+      hi: {
+        name: "चित्र की अपारदर्शिता बदलें",
+        description:
+          "चित्र की अपारदर्शिता 0% से 100% तक बदलें, परिणाम देखें और पारदर्शी PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengatur Opasitas Gambar",
+        description:
+          "Atur opasitas gambar dari 0% hingga 100%, lihat hasilnya, dan unduh PNG transparan di browser.",
+      },
+      it: {
+        name: "Regola opacità immagine",
+        description:
+          "Rendi un’immagine semitrasparente regolando l’opacità da 0% a 100%. Visualizza l’anteprima e scarica un PNG trasparente nel browser.",
+      },
+      ja: {
+        name: "画像の不透明度調整",
+        description:
+          "画像の不透明度を0%から100%まで調整し、プレビューして透明なPNGをブラウザでダウンロードします。",
+      },
+      ko: {
+        name: "이미지 불투명도 조절",
+        description:
+          "이미지 불투명도를 0%부터 100%까지 조절하고 결과를 미리 본 뒤 투명한 PNG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pelarasan Kelegapan Imej",
+        description:
+          "Laraskan kelegapan imej dari 0% hingga 100%, pratonton hasil dan muat turun PNG telus dalam pelayar.",
+      },
+      nl: {
+        name: "Dekking van afbeelding aanpassen",
+        description:
+          "Pas de dekking van een afbeelding aan van 0% tot 100%, bekijk het resultaat en download een transparante PNG.",
+      },
+      no: {
+        name: "Juster bildets dekkevne",
+        description:
+          "Juster et bildes dekkevne fra 0 % til 100 %, se forhåndsvisningen og last ned en gjennomsiktig PNG.",
+      },
+      pl: {
+        name: "Zmiana krycia obrazu",
+        description:
+          "Dostosuj krycie obrazu od 0% do 100%, zobacz podgląd i pobierz przezroczysty plik PNG.",
+      },
+      pt: {
+        name: "Ajustar opacidade da imagem",
+        description:
+          "Deixe uma imagem semitransparente ajustando a opacidade de 0% a 100%. Veja a prévia e baixe um PNG transparente no navegador.",
+      },
+      ru: {
+        name: "Изменение непрозрачности изображения",
+        description:
+          "Настройте непрозрачность изображения от 0% до 100%, просмотрите результат и скачайте прозрачный PNG.",
+      },
+      sv: {
+        name: "Justera bildens opacitet",
+        description:
+          "Justera en bilds opacitet från 0 % till 100 %, förhandsgranska och ladda ner en transparent PNG.",
+      },
+      th: {
+        name: "ปรับความทึบของภาพ",
+        description:
+          "ปรับความทึบของภาพตั้งแต่ 0% ถึง 100% ดูตัวอย่างและดาวน์โหลด PNG แบบโปร่งใสในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görüntü Matlığı Ayarlayıcı",
+        description:
+          "Matlığı %0 ile %100 arasında ayarlayarak görüntüyü yarı saydam yapın. Sonucu önizleyin ve tarayıcınızda saydam PNG indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh độ mờ đục ảnh",
+        description:
+          "Điều chỉnh độ mờ đục từ 0% đến 100%, xem trước và tải PNG trong suốt ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整图片不透明度",
+        description:
+          "在浏览器中调整图片透明度，实时预览半透明效果。支持 PNG、JPEG 和 WebP，下载的 PNG 保留原始尺寸和透明区域。",
+      },
+      "zh-TW": {
+        name: "圖片不透明度調整",
+        description:
+          "將圖片不透明度從 0% 調整到 100%，預覽效果並在瀏覽器下載含透明度的 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-background-remover",
+      "image-watermark",
+      "transparent-image-trimmer",
+      "image-to-png-converter",
+    ],
+  },
+  {
     slug: "image-palette-extractor",
     category: "image",
     icon: "image",
@@ -206947,6 +207086,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-metadata", "image-privacy"],
     relatedTools: ["exif-viewer", "image-redactor"],
+  },
+  "image-opacity": {
+    slug: "image-opacity",
+    category: "image",
+    icon: "blend",
+    tags: [
+      "image opacity",
+      "image transparency",
+      "change opacity",
+      "transparent PNG",
+      "semi-transparent image",
+      "fade image",
+      "alpha channel",
+      "photo overlay",
+    ],
+    locales: {
+      ar: {
+        name: "ضبط عتامة الصورة",
+        description:
+          "اضبط عتامة الصورة من 0% إلى 100%، وعاين النتيجة ونزّل PNG شفافًا في متصفحك.",
+      },
+      de: {
+        name: "Bildtransparenz einstellen",
+        description:
+          "Passe die Deckkraft eines Bildes von 0 % bis 100 % an, sieh die Vorschau und lade ein transparentes PNG herunter.",
+      },
+      en: {
+        name: "Image Opacity Adjuster",
+        description:
+          "Make an image semi-transparent by adjusting its opacity from 0% to 100%. Preview the result and download a PNG with transparency in your browser.",
+      },
+      es: {
+        name: "Ajustar opacidad de imagen",
+        description:
+          "Haz una imagen semitransparente ajustando su opacidad entre 0% y 100%. Previsualiza el resultado y descarga un PNG transparente en tu navegador.",
+      },
+      fr: {
+        name: "Ajuster l’opacité d’une image",
+        description:
+          "Rendez une image semi-transparente en réglant son opacité de 0 % à 100 %. Prévisualisez le résultat et téléchargez un PNG transparent dans votre navigateur.",
+      },
+      he: {
+        name: "כוונון אטימות תמונה",
+        description:
+          "כוונו את אטימות התמונה מ־0% עד 100%, צפו בתוצאה והורידו PNG שקוף בדפדפן.",
+      },
+      hi: {
+        name: "चित्र की अपारदर्शिता बदलें",
+        description:
+          "चित्र की अपारदर्शिता 0% से 100% तक बदलें, परिणाम देखें और पारदर्शी PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengatur Opasitas Gambar",
+        description:
+          "Atur opasitas gambar dari 0% hingga 100%, lihat hasilnya, dan unduh PNG transparan di browser.",
+      },
+      it: {
+        name: "Regola opacità immagine",
+        description:
+          "Rendi un’immagine semitrasparente regolando l’opacità da 0% a 100%. Visualizza l’anteprima e scarica un PNG trasparente nel browser.",
+      },
+      ja: {
+        name: "画像の不透明度調整",
+        description:
+          "画像の不透明度を0%から100%まで調整し、プレビューして透明なPNGをブラウザでダウンロードします。",
+      },
+      ko: {
+        name: "이미지 불투명도 조절",
+        description:
+          "이미지 불투명도를 0%부터 100%까지 조절하고 결과를 미리 본 뒤 투명한 PNG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pelarasan Kelegapan Imej",
+        description:
+          "Laraskan kelegapan imej dari 0% hingga 100%, pratonton hasil dan muat turun PNG telus dalam pelayar.",
+      },
+      nl: {
+        name: "Dekking van afbeelding aanpassen",
+        description:
+          "Pas de dekking van een afbeelding aan van 0% tot 100%, bekijk het resultaat en download een transparante PNG.",
+      },
+      no: {
+        name: "Juster bildets dekkevne",
+        description:
+          "Juster et bildes dekkevne fra 0 % til 100 %, se forhåndsvisningen og last ned en gjennomsiktig PNG.",
+      },
+      pl: {
+        name: "Zmiana krycia obrazu",
+        description:
+          "Dostosuj krycie obrazu od 0% do 100%, zobacz podgląd i pobierz przezroczysty plik PNG.",
+      },
+      pt: {
+        name: "Ajustar opacidade da imagem",
+        description:
+          "Deixe uma imagem semitransparente ajustando a opacidade de 0% a 100%. Veja a prévia e baixe um PNG transparente no navegador.",
+      },
+      ru: {
+        name: "Изменение непрозрачности изображения",
+        description:
+          "Настройте непрозрачность изображения от 0% до 100%, просмотрите результат и скачайте прозрачный PNG.",
+      },
+      sv: {
+        name: "Justera bildens opacitet",
+        description:
+          "Justera en bilds opacitet från 0 % till 100 %, förhandsgranska och ladda ner en transparent PNG.",
+      },
+      th: {
+        name: "ปรับความทึบของภาพ",
+        description:
+          "ปรับความทึบของภาพตั้งแต่ 0% ถึง 100% ดูตัวอย่างและดาวน์โหลด PNG แบบโปร่งใสในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görüntü Matlığı Ayarlayıcı",
+        description:
+          "Matlığı %0 ile %100 arasında ayarlayarak görüntüyü yarı saydam yapın. Sonucu önizleyin ve tarayıcınızda saydam PNG indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh độ mờ đục ảnh",
+        description:
+          "Điều chỉnh độ mờ đục từ 0% đến 100%, xem trước và tải PNG trong suốt ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整图片不透明度",
+        description:
+          "在浏览器中调整图片透明度，实时预览半透明效果。支持 PNG、JPEG 和 WebP，下载的 PNG 保留原始尺寸和透明区域。",
+      },
+      "zh-TW": {
+        name: "圖片不透明度調整",
+        description:
+          "將圖片不透明度從 0% 調整到 100%，預覽效果並在瀏覽器下載含透明度的 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-background-remover",
+      "image-watermark",
+      "transparent-image-trimmer",
+      "image-to-png-converter",
+    ],
   },
   "image-palette-extractor": {
     slug: "image-palette-extractor",

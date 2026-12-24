@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 불투명도 조절",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "이미지 팔레트 추출기",
     slug: "image-palette-extractor",
   },

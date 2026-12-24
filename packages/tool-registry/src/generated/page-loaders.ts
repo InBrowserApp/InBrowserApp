@@ -569,6 +569,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-dpi-changer": () => import("@tool/image-dpi-changer/page"),
   "image-histogram": () => import("@tool/image-histogram/page"),
   "image-metadata-cleaner": () => import("@tool/image-metadata-cleaner/page"),
+  "image-opacity": () => import("@tool/image-opacity/page"),
   "image-palette-extractor": () => import("@tool/image-palette-extractor/page"),
   "image-perspective-corrector": () =>
     import("@tool/image-perspective-corrector/page"),

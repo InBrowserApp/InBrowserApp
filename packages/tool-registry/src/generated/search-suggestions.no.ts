@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Juster bildets dekkevne",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Bildepalett-uttrekker",
     slug: "image-palette-extractor",
   },

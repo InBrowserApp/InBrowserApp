@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ضبط عتامة الصورة",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "مستخرج لوحات ألوان الصور",
     slug: "image-palette-extractor",
   },

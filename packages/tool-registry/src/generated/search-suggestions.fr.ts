@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ajuster l’opacité d’une image",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Extracteur de palette d’images",
     slug: "image-palette-extractor",
   },

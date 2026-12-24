@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild wechseln",
+  "dropHint": "oder ein Einzelbild hier ablegen",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "sampleName": "Apollo 11",
+  "loading": "Bild wird gelesen…",
+  "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild mit höchstens 12 Megapixeln und 8192 Pixeln pro Seite. Dateien dürfen bis zu 64 MiB groß sein.",
+  "amount": "Deckkraft",
+  "original": "Original",
+  "actual": "Tatsächliche Größe",
+  "fit": "An Ansicht anpassen",
+  "reset": "Zurücksetzen",
+  "processing": "Deckkraft wird angepasst…",
+  "download": "PNG herunterladen",
+  "saving": "PNG wird vorbereitet…",
+  "saveError": "Bild konnte nicht erstellt werden. Versuche eine kleinere Datei.",
+  "hint": "100 % erhält das Original. Bei 0 % ist das Bild unsichtbar. Das Schachbrett zeigt Transparenz und wird nicht gespeichert.",
+  "processed": "Vorschau"
+}

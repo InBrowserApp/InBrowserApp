@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "dropHint": "ou solte uma imagem estática aqui",
+  "privacy": "Sua imagem permanece neste navegador.",
+  "example": "Testar um exemplo",
+  "sampleName": "Apollo 11",
+  "loading": "Lendo imagem…",
+  "failed": "Escolha um PNG, JPEG ou WebP estático de até 12 megapixels e 8192 pixels por lado. Os arquivos podem ter até 64 MiB.",
+  "amount": "Opacidade",
+  "original": "Original",
+  "actual": "Tamanho real",
+  "fit": "Ajustar à tela",
+  "reset": "Redefinir",
+  "processing": "Ajustando opacidade…",
+  "download": "Baixar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "Não foi possível criar a imagem. Tente um arquivo menor.",
+  "hint": "100% mantém o original. Em 0% a imagem desaparece. O xadrez mostra a transparência e não é salvo.",
+  "processed": "Prévia"
+}

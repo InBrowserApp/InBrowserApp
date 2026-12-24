@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "dropHint": "or drop a still image here",
+  "privacy": "Your image stays in this browser.",
+  "example": "Try an example",
+  "sampleName": "Apollo 11",
+  "loading": "Reading image…",
+  "failed": "Choose a still PNG, JPEG or WebP up to 12 megapixels, with neither side longer than 8192 pixels. Files can be up to 64 MiB.",
+  "amount": "Opacity",
+  "original": "Original",
+  "actual": "Actual size",
+  "fit": "Fit to view",
+  "reset": "Reset",
+  "processing": "Adjusting opacity…",
+  "download": "Download PNG",
+  "saving": "Preparing PNG…",
+  "saveError": "Could not create the image. Try a smaller file.",
+  "hint": "100% keeps the original. At 0% the image disappears. The checkerboard shows transparency and is not saved.",
+  "processed": "Preview"
+}

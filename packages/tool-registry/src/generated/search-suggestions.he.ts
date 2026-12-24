@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "כוונון אטימות תמונה",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "מחלץ פלטות מתמונות",
     slug: "image-palette-extractor",
   },

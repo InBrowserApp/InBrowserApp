@@ -42230,6 +42230,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-opacity",
+    language: "ar",
+  },
+  {
+    slug: "image-opacity",
+    language: "de",
+  },
+  {
+    slug: "image-opacity",
+    language: "en",
+  },
+  {
+    slug: "image-opacity",
+    language: "es",
+  },
+  {
+    slug: "image-opacity",
+    language: "fr",
+  },
+  {
+    slug: "image-opacity",
+    language: "he",
+  },
+  {
+    slug: "image-opacity",
+    language: "hi",
+  },
+  {
+    slug: "image-opacity",
+    language: "id",
+  },
+  {
+    slug: "image-opacity",
+    language: "it",
+  },
+  {
+    slug: "image-opacity",
+    language: "ja",
+  },
+  {
+    slug: "image-opacity",
+    language: "ko",
+  },
+  {
+    slug: "image-opacity",
+    language: "ms",
+  },
+  {
+    slug: "image-opacity",
+    language: "nl",
+  },
+  {
+    slug: "image-opacity",
+    language: "no",
+  },
+  {
+    slug: "image-opacity",
+    language: "pl",
+  },
+  {
+    slug: "image-opacity",
+    language: "pt",
+  },
+  {
+    slug: "image-opacity",
+    language: "ru",
+  },
+  {
+    slug: "image-opacity",
+    language: "sv",
+  },
+  {
+    slug: "image-opacity",
+    language: "th",
+  },
+  {
+    slug: "image-opacity",
+    language: "tr",
+  },
+  {
+    slug: "image-opacity",
+    language: "vi",
+  },
+  {
+    slug: "image-opacity",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-opacity",
+    language: "zh-TW",
+  },
+  {
     slug: "image-palette-extractor",
     language: "ar",
   },

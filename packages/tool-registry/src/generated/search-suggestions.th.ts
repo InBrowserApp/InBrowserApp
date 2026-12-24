@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ปรับความทึบของภาพ",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "ตัวดึงพาเล็ตสีจากรูปภาพ",
     slug: "image-palette-extractor",
   },

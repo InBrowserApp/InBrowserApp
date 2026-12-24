@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Điều chỉnh độ mờ đục ảnh",
+    slug: "image-opacity",
+  },
+  {
+    category: "image",
     name: "Trình trích xuất bảng màu ảnh",
     slug: "image-palette-extractor",
   },
