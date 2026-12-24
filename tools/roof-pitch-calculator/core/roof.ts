@@ -39,13 +39,7 @@ export function calculate(input: typeof blank, mode: Mode, lang: string) {
   const known = read(mode)
   const run = read("run")
   const plan = read("plan")
-  if (
-    known === undefined ||
-    (mode === "rise" && !run) ||
-    errors.run ||
-    errors.plan
-  )
-    return { errors }
+  if (known === undefined || (mode === "rise" && !run)) return { errors }
   const slope =
     mode === "rise"
       ? known / run!

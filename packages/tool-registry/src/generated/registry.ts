@@ -111146,7 +111146,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       nl: {
         name: "Dakhelling berekenen",
         description:
-          "Reken verticale stijging en horizontale afstand om naar helling per 12, graden en procenten. Bereken spantlengte en hellend dakoppervlak uit de horizontale oppervlakte.",
+          "Reken verticale stijging en horizontale afstand om naar helling per 12, graden en procenten. Bereken keperlengte en hellend dakoppervlak uit de horizontale oppervlakte.",
       },
       no: {
         name: "Kalkulator for takvinkel",
@@ -111171,7 +111171,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       sv: {
         name: "Taklutningskalkylator",
         description:
-          "Omvandla stigning och horisontellt avstånd till stigning per 12, grader och procent. Beräkna takstolslängd och uppskatta lutande takarea från horisontell area.",
+          "Omvandla stigning och horisontellt avstånd till stigning per 12, grader och procent. Beräkna sparrlängd och uppskatta lutande takarea från horisontell area.",
       },
       th: {
         name: "เครื่องคำนวณความลาดชันหลังคา",
@@ -254753,7 +254753,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       nl: {
         name: "Dakhelling berekenen",
         description:
-          "Reken verticale stijging en horizontale afstand om naar helling per 12, graden en procenten. Bereken spantlengte en hellend dakoppervlak uit de horizontale oppervlakte.",
+          "Reken verticale stijging en horizontale afstand om naar helling per 12, graden en procenten. Bereken keperlengte en hellend dakoppervlak uit de horizontale oppervlakte.",
       },
       no: {
         name: "Kalkulator for takvinkel",
@@ -254778,7 +254778,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       sv: {
         name: "Taklutningskalkylator",
         description:
-          "Omvandla stigning och horisontellt avstånd till stigning per 12, grader och procent. Beräkna takstolslängd och uppskatta lutande takarea från horisontell area.",
+          "Omvandla stigning och horisontellt avstånd till stigning per 12, grader och procent. Beräkna sparrlängd och uppskatta lutande takarea från horisontell area.",
       },
       th: {
         name: "เครื่องคำนวณความลาดชันหลังคา",

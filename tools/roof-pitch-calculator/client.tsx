@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -27,9 +27,10 @@ export default function RoofPitchCalculator({
   const [unit, setUnit] = useState("m")
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
+  const first = useRef<HTMLInputElement>(null)
   const id = useId()
   const { errors, result } = calculate(input, mode, lang)
-  const empty = !input[mode] && !input.run && !input.plan
+  const empty = !input[mode].trim() && !input.run.trim() && !input.plan.trim()
   const fmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 6 })
   const small = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 5,
@@ -50,18 +51,24 @@ export default function RoofPitchCalculator({
   function field(k: Field) {
     const error = errors[k]
     return (
-      <div className="grid min-w-0 content-start gap-1.5" key={k}>
+      <div className="grid min-w-0 content-start gap-1.5">
         <label className="text-sm font-medium" htmlFor={id + k}>
           {m[k]}
         </label>
         <div className="flex items-center gap-2" dir="ltr">
           <Input
+            ref={k === mode ? first : undefined}
             id={id + k}
             className="h-11 min-w-0 tabular-nums md:text-base"
             inputMode="decimal"
             autoComplete="off"
             value={input[k]}
-            onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+            onChange={(e) =>
+              setInput({
+                ...input,
+                [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+              })
+            }
             aria-invalid={!!error}
             aria-describedby={
               id + k + "unit" + (error ? " " + id + k + "err" : "")
@@ -131,6 +138,7 @@ export default function RoofPitchCalculator({
             className={button}
             variant="outline"
             onClick={() => {
+              first.current?.focus()
               setInput(empty ? example : blank)
               if (empty) {
                 setMode("rise")
@@ -179,13 +187,13 @@ export default function RoofPitchCalculator({
         </p>
         {field("plan")}
       </fieldset>
-      <section className={panel} aria-live="polite">
+      <section className={panel}>
         <div className={bar}>
           <h2 className="font-medium">{m.results}</h2>
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready || !result}
+            disabled={!ready || !result || !!errors.run || !!errors.plan}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -195,12 +203,13 @@ export default function RoofPitchCalculator({
         {result ? (
           <>
             <div className="grid min-w-0 grid-cols-1 items-center rounded-lg bg-muted/50 px-3 sm:grid-cols-[1fr_1.4fr]">
-              <bdi
+              <output
+                aria-label={m.results}
                 dir="ltr"
                 className="pt-3 text-center text-3xl font-semibold tabular-nums sm:pt-0"
               >
                 {rows[0]![1]}
-              </bdi>
+              </output>
               <Diagram
                 slope={result.slope}
                 rise={format(result.pitch)}
