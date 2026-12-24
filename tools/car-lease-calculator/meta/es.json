@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de leasing de coche",
+  "description": "Estima la cuota mensual de un leasing de coche a partir del valor residual y el factor financiero o tipo anual. Compara depreciación, cargo financiero, impuestos y coste total con entrada."
+}

@@ -648,6 +648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính tiền thuê ô tô hằng tháng",
+    slug: "car-lease-calculator",
+  },
+  {
     category: "text",
     name: "Chuyển đổi kiểu chữ",
     slug: "case-converter",

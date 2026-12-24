@@ -17254,6 +17254,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["guitar-chord-finder", "chromatic-tuner"],
   },
   {
+    slug: "car-lease-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "car lease calculator",
+      "auto lease payment",
+      "money factor",
+      "residual value",
+      "monthly lease cost",
+      "vehicle leasing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تأجير السيارات التمويلي",
+        description:
+          "قدّر دفعة السيارة الشهرية من القيمة المتبقية ومعامل التمويل أو المعدل السنوي. قارن الاستهلاك ورسوم التمويل والضريبة والتكلفة الكاملة مع الدفعة المقدمة.",
+      },
+      de: {
+        name: "Autoleasing-Rechner",
+        description:
+          "Schätze eine monatliche Autoleasingrate anhand von Restwert und Finanzierungsfaktor oder Jahreszins. Vergleiche Wertminderung, Finanzierungsanteil, Steuer und Gesamtkosten einschließlich Anzahlung.",
+      },
+      en: {
+        name: "Car Lease Calculator",
+        description:
+          "Estimate a monthly car lease payment from the residual value and money factor or annual rate. Compare depreciation, rent, tax and total cost including cash down.",
+      },
+      es: {
+        name: "Calculadora de leasing de coche",
+        description:
+          "Estima la cuota mensual de un leasing de coche a partir del valor residual y el factor financiero o tipo anual. Compara depreciación, cargo financiero, impuestos y coste total con entrada.",
+      },
+      fr: {
+        name: "Calculateur de leasing automobile",
+        description:
+          "Estimez une mensualité de leasing automobile à partir de la valeur résiduelle et du facteur financier ou taux annuel. Comparez amortissement, frais financiers, taxe et coût total avec apport.",
+      },
+      he: {
+        name: "מחשבון ליסינג לרכב",
+        description:
+          "אמדו תשלום ליסינג חודשי מערך שארית ומקדם מימון או ריבית שנתית. השוו פחת, חיוב מימון, מס ועלות כוללת עם מקדמה.",
+      },
+      hi: {
+        name: "कार लीज़ कैलकुलेटर",
+        description:
+          "अवशिष्ट मूल्य और मनी फ़ैक्टर या वार्षिक दर से मासिक कार लीज़ भुगतान का अनुमान लगाएँ। मूल्यह्रास, किराया शुल्क, कर और डाउन पेमेंट सहित कुल लागत तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Leasing Mobil",
+        description:
+          "Perkirakan pembayaran leasing mobil bulanan dari nilai residu dan money factor atau suku bunga tahunan. Bandingkan depresiasi, biaya sewa, pajak, dan total termasuk uang muka.",
+      },
+      it: {
+        name: "Calcolatore leasing auto",
+        description:
+          "Stima la rata mensile di un leasing auto dal valore residuo e dal fattore finanziario o tasso annuo. Confronta ammortamento, oneri finanziari, imposta e costo totale con anticipo.",
+      },
+      ja: {
+        name: "カーリース計算機",
+        description:
+          "残価とマネーファクターまたは年利から月額リース料を推定。減価償却、金融料、税金、頭金を含む総費用を比較できます。",
+      },
+      ko: {
+        name: "자동차 리스 계산기",
+        description:
+          "잔존가치와 머니 팩터 또는 연이율로 월 리스료를 추정합니다. 감가상각, 금융료, 세금과 현금 선납금을 포함한 총비용을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pajakan Kereta",
+        description:
+          "Anggarkan bayaran pajakan kereta bulanan daripada nilai baki dan faktor wang atau kadar tahunan. Bandingkan susut nilai, caj sewa, cukai dan jumlah termasuk wang pendahuluan.",
+      },
+      nl: {
+        name: "Autoleasecalculator",
+        description:
+          "Schat een maandelijkse leasebetaling uit restwaarde en moneyfactor of jaarrente. Vergelijk afschrijving, financieringsvergoeding, belasting en totale kosten inclusief aanbetaling.",
+      },
+      no: {
+        name: "Billeasingkalkulator",
+        description:
+          "Anslå månedlig leasingbetaling fra restverdi og money factor eller årlig rente. Sammenlign verdifall, finansieringskostnad, skatt og totalkostnad inkludert innskudd.",
+      },
+      pl: {
+        name: "Kalkulator leasingu samochodu",
+        description:
+          "Oszacuj miesięczną ratę leasingu według wartości rezydualnej i money factor lub stopy rocznej. Porównaj amortyzację, koszt finansowania, podatek i sumę z wpłatą.",
+      },
+      pt: {
+        name: "Calculadora de leasing de carro",
+        description:
+          "Estime a parcela mensal de um leasing de carro pelo valor residual e fator financeiro ou taxa anual. Compare depreciação, encargos, imposto e custo total com entrada.",
+      },
+      ru: {
+        name: "Калькулятор лизинга автомобиля",
+        description:
+          "Оцените ежемесячный платёж по остаточной стоимости и денежному фактору или годовой ставке. Сравните амортизацию, финансовую плату, налог и общую сумму со взносом.",
+      },
+      sv: {
+        name: "Billeasingkalkylator",
+        description:
+          "Uppskatta månadsbetalning för billeasing utifrån restvärde och money factor eller årsränta. Jämför värdeminskning, finansieringskostnad, skatt och total inklusive insats.",
+      },
+      th: {
+        name: "เครื่องคำนวณลีสซิ่งรถยนต์",
+        description:
+          "ประมาณค่างวดลีสซิ่งรถจากมูลค่าคงเหลือและตัวคูณเงินเช่าหรืออัตรารายปี เปรียบเทียบค่าเสื่อม ค่าเช่าทางการเงิน ภาษีและต้นทุนรวมเงินดาวน์",
+      },
+      tr: {
+        name: "Araç Leasing Hesaplayıcı",
+        description:
+          "Kalıntı değer ve finansman faktörü veya yıllık orandan aylık araç leasing ödemesini tahmin edin. Değer kaybı, finansman bedeli, vergi ve peşinat dahil toplam maliyeti karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tiền thuê ô tô hằng tháng",
+        description:
+          "Ước tính khoản thuê xe hàng tháng từ giá trị còn lại và hệ số tiền thuê hoặc lãi suất năm. So sánh khấu hao, phí tài chính, thuế và tổng chi phí gồm tiền trả trước.",
+      },
+      "zh-CN": {
+        name: "汽车租赁月供计算器",
+        description:
+          "根据残值和租赁系数或年利率估算美式汽车租赁月供。比较折旧、融资费用、税金及包含现金首付的总成本。",
+      },
+      "zh-TW": {
+        name: "汽車租賃月付金計算機",
+        description:
+          "根據殘值和租賃係數或年利率估算美式汽車租賃月付金。比較折舊、融資費用、稅金及包含現金頭期款的總成本。",
+      },
+    },
+    relatedTools: [
+      "auto-loan-calculator",
+      "fuel-cost-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "case-converter",
     category: "text",
     icon: "case-sensitive",
@@ -158924,6 +159059,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["guitar-chord-finder", "chromatic-tuner"],
+  },
+  "car-lease-calculator": {
+    slug: "car-lease-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "car lease calculator",
+      "auto lease payment",
+      "money factor",
+      "residual value",
+      "monthly lease cost",
+      "vehicle leasing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تأجير السيارات التمويلي",
+        description:
+          "قدّر دفعة السيارة الشهرية من القيمة المتبقية ومعامل التمويل أو المعدل السنوي. قارن الاستهلاك ورسوم التمويل والضريبة والتكلفة الكاملة مع الدفعة المقدمة.",
+      },
+      de: {
+        name: "Autoleasing-Rechner",
+        description:
+          "Schätze eine monatliche Autoleasingrate anhand von Restwert und Finanzierungsfaktor oder Jahreszins. Vergleiche Wertminderung, Finanzierungsanteil, Steuer und Gesamtkosten einschließlich Anzahlung.",
+      },
+      en: {
+        name: "Car Lease Calculator",
+        description:
+          "Estimate a monthly car lease payment from the residual value and money factor or annual rate. Compare depreciation, rent, tax and total cost including cash down.",
+      },
+      es: {
+        name: "Calculadora de leasing de coche",
+        description:
+          "Estima la cuota mensual de un leasing de coche a partir del valor residual y el factor financiero o tipo anual. Compara depreciación, cargo financiero, impuestos y coste total con entrada.",
+      },
+      fr: {
+        name: "Calculateur de leasing automobile",
+        description:
+          "Estimez une mensualité de leasing automobile à partir de la valeur résiduelle et du facteur financier ou taux annuel. Comparez amortissement, frais financiers, taxe et coût total avec apport.",
+      },
+      he: {
+        name: "מחשבון ליסינג לרכב",
+        description:
+          "אמדו תשלום ליסינג חודשי מערך שארית ומקדם מימון או ריבית שנתית. השוו פחת, חיוב מימון, מס ועלות כוללת עם מקדמה.",
+      },
+      hi: {
+        name: "कार लीज़ कैलकुलेटर",
+        description:
+          "अवशिष्ट मूल्य और मनी फ़ैक्टर या वार्षिक दर से मासिक कार लीज़ भुगतान का अनुमान लगाएँ। मूल्यह्रास, किराया शुल्क, कर और डाउन पेमेंट सहित कुल लागत तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Leasing Mobil",
+        description:
+          "Perkirakan pembayaran leasing mobil bulanan dari nilai residu dan money factor atau suku bunga tahunan. Bandingkan depresiasi, biaya sewa, pajak, dan total termasuk uang muka.",
+      },
+      it: {
+        name: "Calcolatore leasing auto",
+        description:
+          "Stima la rata mensile di un leasing auto dal valore residuo e dal fattore finanziario o tasso annuo. Confronta ammortamento, oneri finanziari, imposta e costo totale con anticipo.",
+      },
+      ja: {
+        name: "カーリース計算機",
+        description:
+          "残価とマネーファクターまたは年利から月額リース料を推定。減価償却、金融料、税金、頭金を含む総費用を比較できます。",
+      },
+      ko: {
+        name: "자동차 리스 계산기",
+        description:
+          "잔존가치와 머니 팩터 또는 연이율로 월 리스료를 추정합니다. 감가상각, 금융료, 세금과 현금 선납금을 포함한 총비용을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pajakan Kereta",
+        description:
+          "Anggarkan bayaran pajakan kereta bulanan daripada nilai baki dan faktor wang atau kadar tahunan. Bandingkan susut nilai, caj sewa, cukai dan jumlah termasuk wang pendahuluan.",
+      },
+      nl: {
+        name: "Autoleasecalculator",
+        description:
+          "Schat een maandelijkse leasebetaling uit restwaarde en moneyfactor of jaarrente. Vergelijk afschrijving, financieringsvergoeding, belasting en totale kosten inclusief aanbetaling.",
+      },
+      no: {
+        name: "Billeasingkalkulator",
+        description:
+          "Anslå månedlig leasingbetaling fra restverdi og money factor eller årlig rente. Sammenlign verdifall, finansieringskostnad, skatt og totalkostnad inkludert innskudd.",
+      },
+      pl: {
+        name: "Kalkulator leasingu samochodu",
+        description:
+          "Oszacuj miesięczną ratę leasingu według wartości rezydualnej i money factor lub stopy rocznej. Porównaj amortyzację, koszt finansowania, podatek i sumę z wpłatą.",
+      },
+      pt: {
+        name: "Calculadora de leasing de carro",
+        description:
+          "Estime a parcela mensal de um leasing de carro pelo valor residual e fator financeiro ou taxa anual. Compare depreciação, encargos, imposto e custo total com entrada.",
+      },
+      ru: {
+        name: "Калькулятор лизинга автомобиля",
+        description:
+          "Оцените ежемесячный платёж по остаточной стоимости и денежному фактору или годовой ставке. Сравните амортизацию, финансовую плату, налог и общую сумму со взносом.",
+      },
+      sv: {
+        name: "Billeasingkalkylator",
+        description:
+          "Uppskatta månadsbetalning för billeasing utifrån restvärde och money factor eller årsränta. Jämför värdeminskning, finansieringskostnad, skatt och total inklusive insats.",
+      },
+      th: {
+        name: "เครื่องคำนวณลีสซิ่งรถยนต์",
+        description:
+          "ประมาณค่างวดลีสซิ่งรถจากมูลค่าคงเหลือและตัวคูณเงินเช่าหรืออัตรารายปี เปรียบเทียบค่าเสื่อม ค่าเช่าทางการเงิน ภาษีและต้นทุนรวมเงินดาวน์",
+      },
+      tr: {
+        name: "Araç Leasing Hesaplayıcı",
+        description:
+          "Kalıntı değer ve finansman faktörü veya yıllık orandan aylık araç leasing ödemesini tahmin edin. Değer kaybı, finansman bedeli, vergi ve peşinat dahil toplam maliyeti karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tiền thuê ô tô hằng tháng",
+        description:
+          "Ước tính khoản thuê xe hàng tháng từ giá trị còn lại và hệ số tiền thuê hoặc lãi suất năm. So sánh khấu hao, phí tài chính, thuế và tổng chi phí gồm tiền trả trước.",
+      },
+      "zh-CN": {
+        name: "汽车租赁月供计算器",
+        description:
+          "根据残值和租赁系数或年利率估算美式汽车租赁月供。比较折旧、融资费用、税金及包含现金首付的总成本。",
+      },
+      "zh-TW": {
+        name: "汽車租賃月付金計算機",
+        description:
+          "根據殘值和租賃係數或年利率估算美式汽車租賃月付金。比較折舊、融資費用、稅金及包含現金頭期款的總成本。",
+      },
+    },
+    relatedTools: [
+      "auto-loan-calculator",
+      "fuel-cost-calculator",
+      "monthly-budget-calculator",
+    ],
   },
   "case-converter": {
     slug: "case-converter",

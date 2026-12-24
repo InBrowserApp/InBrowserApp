@@ -136,6 +136,7 @@
     "@tool/caj-viewer": "workspace:*",
     "@tool/camera": "workspace:*",
     "@tool/capo-chord-transposer": "workspace:*",
+    "@tool/car-lease-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",
     "@tool/cb7-reader": "workspace:*",
     "@tool/cb7-to-pdf-converter": "workspace:*",
