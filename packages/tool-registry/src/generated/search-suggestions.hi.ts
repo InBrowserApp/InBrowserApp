@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "अक्षांश देशांतर दूरी कैलकुलेटर",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "लेगेसी Motorola सिस्टम कुंजी जनरेटर",
     slug: "legacy-motorola-system-key-generator",

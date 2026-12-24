@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "Koordinatlar Arası Mesafe",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "Eski Nesil Motorola Sistem Anahtarı Oluşturucu",
     slug: "legacy-motorola-system-key-generator",

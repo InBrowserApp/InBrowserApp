@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "經緯度距離計算機",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "舊版 Motorola 系統金鑰產生器",
     slug: "legacy-motorola-system-key-generator",

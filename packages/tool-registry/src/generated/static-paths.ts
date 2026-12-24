@@ -51338,6 +51338,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "latitude-longitude-distance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "de",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "en",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "es",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "he",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "id",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "it",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "no",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "th",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "latitude-longitude-distance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "legacy-motorola-system-key-generator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Distance Between GPS Coordinates",
+  "description": "Enter latitude and longitude for two points to calculate distance in kilometers, miles and nautical miles, initial bearing and midpoint on WGS 84."
+}

@@ -1,0 +1,18 @@
+{
+  "from": "Titik awal",
+  "to": "Tujuan",
+  "hint": "Masukkan lintang, bujur dalam derajat desimal. Gunakan tanda minus untuk selatan atau barat.",
+  "invalid": "Masukkan lintang dari −90 hingga 90 dan bujur dari −180 hingga 180. Pisahkan dengan koma atau titik koma.",
+  "swap": "Tukar titik",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "distance": "Jarak permukaan",
+  "bearing": "Arah awal",
+  "midpoint": "Titik tengah",
+  "same": "Koordinat ini menunjukkan titik yang sama. Tidak ada arah perjalanan.",
+  "multiple": "Ada lebih dari satu lintasan terpendek. Arah dan titik tengah menggambarkan salah satunya.",
+  "empty": "Masukkan kedua pasangan koordinat untuk menghitung jarak.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

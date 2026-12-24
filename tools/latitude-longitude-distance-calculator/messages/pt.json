@@ -1,0 +1,18 @@
+{
+  "from": "Ponto de partida",
+  "to": "Destino",
+  "hint": "Insira latitude e longitude em graus decimais. Use sinal de menos para sul ou oeste.",
+  "invalid": "Insira latitude de −90 a 90 e longitude de −180 a 180. Separe-as com vírgula ou ponto e vírgula.",
+  "swap": "Trocar pontos",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "distance": "Distância na superfície",
+  "bearing": "Azimute inicial",
+  "midpoint": "Ponto médio",
+  "same": "Estas coordenadas indicam o mesmo ponto. Não há direção de deslocamento.",
+  "multiple": "Há mais de um caminho mais curto. O azimute e o ponto médio descrevem um deles.",
+  "empty": "Insira os dois pares de coordenadas para calcular a distância.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

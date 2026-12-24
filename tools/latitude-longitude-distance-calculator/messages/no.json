@@ -1,0 +1,18 @@
+{
+  "from": "Startpunkt",
+  "to": "Destinasjon",
+  "hint": "Skriv inn breddegrad og lengdegrad i desimalgrader. Bruk minus for sør eller vest.",
+  "invalid": "Skriv inn breddegrad fra −90 til 90 og lengdegrad fra −180 til 180. Skill dem med komma eller semikolon.",
+  "swap": "Bytt om punkter",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "distance": "Overflateavstand",
+  "bearing": "Startkurs",
+  "midpoint": "Midtpunkt",
+  "same": "Koordinatene viser til samme punkt. Det finnes ingen reiseretning.",
+  "multiple": "Flere korteste ruter finnes. Kurs og midtpunkt beskriver én av dem.",
+  "empty": "Skriv inn begge koordinatparene.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

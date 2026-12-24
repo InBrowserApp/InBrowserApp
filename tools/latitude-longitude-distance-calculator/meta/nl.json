@@ -1,0 +1,4 @@
+{
+  "name": "Afstand tussen GPS-coördinaten",
+  "description": "Bereken de afstand tussen twee GPS-coördinaten in kilometers, mijlen en zeemijlen, met beginpeiling en geografisch middelpunt op WGS 84."
+}

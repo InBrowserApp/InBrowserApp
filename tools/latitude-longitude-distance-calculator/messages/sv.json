@@ -1,0 +1,18 @@
+{
+  "from": "Startpunkt",
+  "to": "Destination",
+  "hint": "Ange latitud och longitud i decimalgrader. Använd minustecken för söder eller väster.",
+  "invalid": "Ange latitud från −90 till 90 och longitud från −180 till 180. Skilj dem med komma eller semikolon.",
+  "swap": "Byt plats på punkter",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "distance": "Avstånd på ytan",
+  "bearing": "Startbäring",
+  "midpoint": "Mittpunkt",
+  "same": "Koordinaterna anger samma punkt. Det finns ingen färdriktning.",
+  "multiple": "Flera kortaste vägar finns. Bäringen och mittpunkten beskriver en av dem.",
+  "empty": "Ange båda koordinatparen.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

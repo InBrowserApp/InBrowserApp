@@ -72264,6 +72264,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "latitude-longitude-distance-calculator",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "latitude longitude distance calculator",
+      "GPS coordinates",
+      "distance between coordinates",
+      "geodesic",
+      "initial bearing",
+      "azimuth",
+      "midpoint",
+      "WGS 84",
+      "nautical miles",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافة بين إحداثيات خطوط العرض والطول",
+        description:
+          "احسب المسافة بين إحداثيي GPS بالكيلومترات والأميال والأميال البحرية، مع الاتجاه الابتدائي ونقطة المنتصف على WGS 84.",
+      },
+      de: {
+        name: "Entfernung zwischen GPS-Koordinaten",
+        description:
+          "Berechne den Abstand zweier GPS-Koordinaten in Kilometern, Meilen und Seemeilen sowie Anfangspeilung und geografischen Mittelpunkt auf WGS 84.",
+      },
+      en: {
+        name: "Distance Between GPS Coordinates",
+        description:
+          "Enter latitude and longitude for two points to calculate distance in kilometers, miles and nautical miles, initial bearing and midpoint on WGS 84.",
+      },
+      es: {
+        name: "Distancia entre coordenadas",
+        description:
+          "Calcula la distancia entre dos coordenadas GPS en kilómetros, millas y millas náuticas. Obtén el rumbo inicial y el punto medio geográfico en WGS 84.",
+      },
+      fr: {
+        name: "Distance entre coordonnées GPS",
+        description:
+          "Calculez la distance entre deux coordonnées GPS en kilomètres, milles et milles marins. Trouvez l’azimut initial et le point médian géographique sur WGS 84.",
+      },
+      he: {
+        name: "מחשבון מרחק לפי קווי רוחב ואורך",
+        description:
+          "חשבו מרחק בין שתי קואורדינטות GPS בקילומטרים, מיילים ומיילים ימיים. מצאו אזימוט התחלתי ונקודת אמצע גאוגרפית על WGS 84.",
+      },
+      hi: {
+        name: "अक्षांश देशांतर दूरी कैलकुलेटर",
+        description:
+          "दो GPS निर्देशांकों के बीच दूरी किलोमीटर, मील और समुद्री मील में निकालें। WGS 84 पर प्रारंभिक दिक्मान और भौगोलिक मध्य बिंदु जानें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Antara Dua Koordinat",
+        description:
+          "Hitung jarak antara dua koordinat GPS dalam kilometer, mil, dan mil laut. Temukan arah awal dan titik tengah geografis pada WGS 84.",
+      },
+      it: {
+        name: "Distanza tra coordinate GPS",
+        description:
+          "Calcola la distanza tra due coordinate GPS in chilometri, miglia e miglia nautiche. Trova l’azimut iniziale e il punto medio geografico su WGS 84.",
+      },
+      ja: {
+        name: "緯度経度の距離計算機",
+        description:
+          "2つのGPS座標間の距離をキロメートル、マイル、海里で計算し、WGS 84に基づく初期方位角と地理的中点を求めます。",
+      },
+      ko: {
+        name: "위도 경도 거리 계산기",
+        description:
+          "두 GPS 좌표 사이의 거리를 킬로미터, 마일, 해리로 계산하고 WGS 84 기준 초기 방위각과 지리적 중간점을 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Jarak antara Dua Koordinat",
+        description:
+          "Kira jarak antara dua koordinat GPS dalam kilometer, batu dan batu nautika. Cari bearing awal dan titik tengah geografi pada WGS 84.",
+      },
+      nl: {
+        name: "Afstand tussen GPS-coördinaten",
+        description:
+          "Bereken de afstand tussen twee GPS-coördinaten in kilometers, mijlen en zeemijlen, met beginpeiling en geografisch middelpunt op WGS 84.",
+      },
+      no: {
+        name: "Avstand mellom GPS-koordinater",
+        description:
+          "Beregn avstand mellom to GPS-koordinater i kilometer, miles og nautiske mil, samt startkurs og geografisk midtpunkt på WGS 84.",
+      },
+      pl: {
+        name: "Odległość między współrzędnymi GPS",
+        description:
+          "Oblicz odległość między współrzędnymi GPS w kilometrach, milach i milach morskich oraz początkowy azymut i geograficzny punkt środkowy na WGS 84.",
+      },
+      pt: {
+        name: "Distância entre coordenadas GPS",
+        description:
+          "Calcule a distância entre duas coordenadas GPS em quilômetros, milhas e milhas náuticas. Encontre o azimute inicial e o ponto médio geográfico no WGS 84.",
+      },
+      ru: {
+        name: "Расстояние между GPS-координатами",
+        description:
+          "Вычислите расстояние между координатами GPS в километрах, милях и морских милях, начальный азимут и географическую середину на WGS 84.",
+      },
+      sv: {
+        name: "Avstånd mellan GPS-koordinater",
+        description:
+          "Beräkna avståndet mellan två GPS-koordinater i kilometer, miles och nautiska mil samt startbäring och geografisk mittpunkt på WGS 84.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะทางจากละติจูดและลองจิจูด",
+        description:
+          "คำนวณระยะระหว่างพิกัด GPS สองจุดเป็นกิโลเมตร ไมล์ และไมล์ทะเล พร้อมมุมทิศเริ่มต้นและจุดกึ่งกลางบน WGS 84",
+      },
+      tr: {
+        name: "Koordinatlar Arası Mesafe",
+        description:
+          "İki GPS koordinatı arasındaki mesafeyi kilometre, mil ve deniz mili cinsinden hesaplayın. WGS 84 üzerinde başlangıç kerterizini ve coğrafi orta noktayı bulun.",
+      },
+      vi: {
+        name: "Máy tính khoảng cách theo vĩ độ và kinh độ",
+        description:
+          "Tính khoảng cách giữa hai tọa độ GPS bằng kilômét, dặm và hải lý. Tìm phương vị ban đầu và trung điểm địa lý trên WGS 84.",
+      },
+      "zh-CN": {
+        name: "经纬度距离计算器",
+        description:
+          "计算两个 GPS 坐标之间的距离，以公里、英里和海里显示，并基于 WGS 84 求初始方位角和地理中点。",
+      },
+      "zh-TW": {
+        name: "經緯度距離計算機",
+        description:
+          "計算兩個 GPS 座標之間的距離，以公里、英里和海浬顯示，並依 WGS 84 求初始方位角和地理中點。",
+      },
+    },
+  },
+  {
     slug: "legacy-motorola-system-key-generator",
     category: "network",
     icon: "lock",

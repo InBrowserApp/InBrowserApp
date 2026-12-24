@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "حاسبة المسافة بين إحداثيات خطوط العرض والطول",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "مولّد مفاتيح أنظمة Motorola القديمة",
     slug: "legacy-motorola-system-key-generator",

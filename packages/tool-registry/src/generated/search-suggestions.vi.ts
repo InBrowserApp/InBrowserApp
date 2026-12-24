@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "Máy tính khoảng cách theo vĩ độ và kinh độ",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "Trình tạo khóa hệ thống Motorola đời cũ",
     slug: "legacy-motorola-system-key-generator",
