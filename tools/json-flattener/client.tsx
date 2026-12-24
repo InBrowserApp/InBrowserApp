@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from "react"
+import { useId, useMemo, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import {
   ToolOpenTextFile,
@@ -31,6 +31,7 @@ async function decode(file: File) {
 
 export default function JsonFlattener({ messages: m }: { messages: Messages }) {
   const id = useId()
+  const input = useRef<HTMLTextAreaElement>(null)
   const [source, setSource] = useState("")
   const [reverse, setReverse] = useState(false)
   const [status, setStatus] = useState<"reading" | "fileError" | "large">()
@@ -89,6 +90,7 @@ export default function JsonFlattener({ messages: m }: { messages: Messages }) {
                 size="sm"
                 onClick={() => {
                   edit(clear ? "" : sample)
+                  input.current?.focus()
                 }}
               >
                 {clear ? <Eraser /> : <Sparkles />}
@@ -98,6 +100,7 @@ export default function JsonFlattener({ messages: m }: { messages: Messages }) {
           </div>
           <Textarea
             id={id}
+            ref={input}
             value={source}
             onChange={(e) => edit(e.currentTarget.value)}
             dir="ltr"
@@ -167,6 +170,7 @@ export default function JsonFlattener({ messages: m }: { messages: Messages }) {
               onClick={() => {
                 edit(output)
                 setReverse(!reverse)
+                input.current?.focus()
               }}
             >
               <ArrowLeftRight />

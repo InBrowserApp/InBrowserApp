@@ -1,6 +1,11 @@
 import { visit } from "jsonc-parser"
 export const limit = 1024 * 1024
+const maxDepth = 64
+const maxNodes = 50000
 const encoder = new TextEncoder()
+function exceedsLimit(text: string) {
+  return text.length > limit || encoder.encode(text).length > limit
+}
 type Issue = "large" | "path" | "invalid" | "root"
 function fail(message: Issue): never {
   throw new Error(message)
@@ -14,7 +19,7 @@ function read(source: string) {
   let root: Tree = ""
   let count = 0
   function add(value: Tree) {
-    if (++count > 50000) fail("large")
+    if (++count > maxNodes) fail("large")
     const parent = stack.at(-1)
     if (!parent) root = value
     else {
@@ -25,7 +30,7 @@ function read(source: string) {
     }
   }
   function begin(array: boolean) {
-    if (stack.length >= 64) fail("large")
+    if (stack.length >= maxDepth) fail("large")
     stack.push({ array, key: "", children: new Map() })
   }
   function end() {
@@ -82,11 +87,11 @@ function flatten(root: Map<Key, Tree>) {
   walk(root, "")
   return flat
 }
-function split(path: string) {
+function split(path: string, depth: number) {
   const parts: Key[] = []
   const token = /\[(0|[1-9]\d*)\]|\[("(?:[^"\\]|\\.)*")\]|(\.?)([^.[\]]+)/y
   while (token.lastIndex < path.length) {
-    if (parts.length >= 64) fail("large")
+    if (parts.length >= depth) fail("large")
     const match = token.exec(path)
     if (!match) fail("path")
     const [, index, quoted, dot, name] = match
@@ -105,7 +110,11 @@ function unflatten(flat: Map<Key, Tree>) {
   let count = 1
   for (const [path, value] of flat) {
     if (typeof path !== "string" || typeof value !== "string") fail("path")
-    const parts = split(path)
+    // An empty container has its own level even though it is stored as a leaf.
+    const parts = split(
+      path,
+      value === "[]" || value === "{}" ? maxDepth - 1 : maxDepth
+    )
     let node = root
     for (const [i, key] of parts.entries()) {
       if (node.size && typeof node.keys().next().value !== typeof key)
@@ -113,7 +122,7 @@ function unflatten(flat: Map<Key, Tree>) {
       const end = i === parts.length - 1
       let next = node.get(key)
       if (next === undefined) {
-        if (++count > 50000) fail("large")
+        if (++count > maxNodes) fail("large")
         next = end ? value : new Map<Key, Tree>()
         node.set(key, next)
       } else if (end || typeof next === "string") fail("path")
@@ -149,8 +158,7 @@ export function convert(
   source: string,
   reverse: boolean
 ): { text?: string; error?: Issue } {
-  if (source.length > limit || encoder.encode(source).length > limit)
-    return { error: "large" }
+  if (exceedsLimit(source)) return { error: "large" }
   if (!source.trim()) return {}
   try {
     const root = read(source)
@@ -159,8 +167,7 @@ export function convert(
       return { error: "root" }
     }
     const text = print(reverse ? unflatten(root) : flatten(root))
-    if (text.length > limit || encoder.encode(text).length > limit)
-      return { error: "large" }
+    if (exceedsLimit(text)) return { error: "large" }
     return { text }
   } catch (error) {
     const message = (error as Error).message

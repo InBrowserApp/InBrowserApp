@@ -86,6 +86,7 @@ test("reverses the result and exports in either direction", () => {
   click(m.download)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "flat.json")
   click(m.reverse)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.flat))
   click(m.download)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "nested.json")
   click(m.clear)
@@ -115,4 +116,19 @@ test("cancels pending imports and prevents stale downloads", async () => {
     target: { value: '{"a":2}' },
   })
   await screen.findByDisplayValue('{"a":2}')
+})
+
+test("counts empty containers as a level in both directions", () => {
+  for (const depth of [63, 64]) {
+    const key = Array(depth).fill("x").join(".")
+    for (const leaf of [[], {}, 0]) {
+      const flat = JSON.stringify({ [key]: leaf })
+      const restored = restore(flat)
+      if (depth === 64 && leaf !== 0) expect(restored.error).toBe("large")
+      else
+        expect(JSON.parse(flatten(restored.text!).text!)).toEqual(
+          JSON.parse(flat)
+        )
+    }
+  }
 })
