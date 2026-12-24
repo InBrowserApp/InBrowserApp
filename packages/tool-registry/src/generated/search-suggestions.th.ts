@@ -4768,6 +4768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tally-counter",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาตรถัง",
+    slug: "tank-volume-calculator",
+  },
+  {
     category: "geo",
     name: "โปรแกรมดู TCX และแปลงเป็น GPX",
     slug: "tcx-viewer",

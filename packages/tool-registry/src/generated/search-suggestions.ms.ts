@@ -4768,6 +4768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tally-counter",
   },
   {
+    category: "math",
+    name: "Kalkulator Isi Padu Tangki",
+    slug: "tank-volume-calculator",
+  },
+  {
     category: "geo",
     name: "Pemapar TCX dan Penukar GPX",
     slug: "tcx-viewer",

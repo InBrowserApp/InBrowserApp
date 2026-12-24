@@ -960,6 +960,7 @@
     "@tool/symbol-picker": "workspace:*",
     "@tool/syntax-tree-generator": "workspace:*",
     "@tool/tally-counter": "workspace:*",
+    "@tool/tank-volume-calculator": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",
     "@tool/test-email-address-generator": "workspace:*",
     "@tool/text-diff": "workspace:*",

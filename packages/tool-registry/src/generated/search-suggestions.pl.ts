@@ -4768,6 +4768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tally-counter",
   },
   {
+    category: "math",
+    name: "Kalkulator objętości zbiornika",
+    slug: "tank-volume-calculator",
+  },
+  {
     category: "geo",
     name: "Przeglądarka TCX i konwerter do GPX",
     slug: "tcx-viewer",

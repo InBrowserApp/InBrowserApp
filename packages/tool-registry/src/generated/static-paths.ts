@@ -87678,6 +87678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tank-volume-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "de",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "en",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "es",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "he",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "id",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "it",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "no",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "th",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tank-volume-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tcx-viewer",
     language: "ar",
   },

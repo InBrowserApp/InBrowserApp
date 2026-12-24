@@ -4768,6 +4768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tally-counter",
   },
   {
+    category: "math",
+    name: "Beregn tankvolum",
+    slug: "tank-volume-calculator",
+  },
+  {
     category: "geo",
     name: "TCX-viser med GPX-eksport",
     slug: "tcx-viewer",
