@@ -44,5 +44,6 @@
   "headers": "Dùng tên duy nhất không rỗng cho mỗi cột và ít nhất một hàng dữ liệu.",
   "number": "Kiểm tra giá trị trong bản ghi {n}. Dùng tối đa 24 ký tự không có dấu phân nhóm hay ký hiệu tiền tệ.",
   "wide": "Chọn ít nhóm hơn. Kết quả tối đa 100 nhóm cột và 5.000 ô gồm tổng.",
-  "spreadsheet": "Nhãn có thể bắt đầu công thức được thêm dấu nháy đơn khi sao chép và tải xuống."
+  "spreadsheet": "Nhãn có thể bắt đầu công thức được thêm dấu nháy đơn khi sao chép và tải xuống.",
+  "back": "Quay lại"
 }

@@ -44,5 +44,6 @@
   "headers": "Använd ett unikt, icke-tomt namn för varje kolumn och minst en datarad.",
   "number": "Kontrollera värdet i post {n}. Använd högst 24 tecken utan siffergruppering eller valutasymboler.",
   "wide": "Välj färre grupper. Resultatet får ha högst 100 kolumngrupper och 5 000 celler inklusive totaler.",
-  "spreadsheet": "Kopierade och nedladdade etiketter som kan starta en formel får en inledande apostrof."
+  "spreadsheet": "Kopierade och nedladdade etiketter som kan starta en formel får en inledande apostrof.",
+  "back": "Tillbaka"
 }

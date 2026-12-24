@@ -1,4 +1,4 @@
-import { actions, panel } from "./style"
+import { actions, panel, select } from "./style"
 import { useState, useMemo, useId } from "react"
 import {
   ToolOpenTextFile,
@@ -8,14 +8,11 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Sparkles, Eraser } from "@workspace/ui/icons"
 import { limit, separators, read } from "@tool/csv-duplicate-remover/read"
-import { headers, pivot, operations, type Options } from "./core/pivot"
+import { headers } from "./core/pivot"
 import { serializeCsvRow } from "@workspace/record-csv/table"
-import { Results } from "./results"
+import { Builder } from "./builder"
 import type english from "./messages/en.json"
 export type Messages = typeof english
-const select =
-  "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
-
 async function decode(file: File) {
   return new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(
     await file.arrayBuffer()
@@ -32,7 +29,16 @@ export default function PivotTableGenerator({
   const [filename, setFilename] = useState("")
   const [source, setSource] = useState("")
   const [delimiter, setDelimiter] = useState("")
-  const [sample, setSample] = useState(false)
+  const example = [
+    [m.region, m.item, m.quantity],
+    [m.north, m.tea, "2"],
+    [m.south, m.coffee, "4"],
+    [m.north, m.coffee, "3"],
+    [m.north, m.tea, "5"],
+  ]
+    .map((r) => serializeCsvRow(r, ","))
+    .join("\n")
+
   const [fileError, setFileError] = useState("")
   const [reading, setReading] = useState(false)
   const task = useTextFileImport(decode)
@@ -42,7 +48,6 @@ export default function PivotTableGenerator({
     setSource(value)
     setReading(false)
     setFileError("")
-    if (!value || name) setSample(false)
   }
   function open(file: File) {
     task.cancel()
@@ -79,7 +84,8 @@ export default function PivotTableGenerator({
   const detected = Object.entries(separators).find(
     ([, v]) => v === parsed?.format?.delimiter
   )?.[0] as keyof typeof separators | undefined
-  const ready = data && names && !reading
+  const paused = reading || !!fileError
+  const ready = data && names && !paused
   return (
     <div
       className={
@@ -103,20 +109,7 @@ export default function PivotTableGenerator({
               variant="ghost"
               size="sm"
               onClick={() => {
-                edit(
-                  clear
-                    ? ""
-                    : [
-                        [m.region, m.item, m.quantity],
-                        [m.north, m.tea, "2"],
-                        [m.south, m.coffee, "4"],
-                        [m.north, m.coffee, "3"],
-                        [m.north, m.tea, "5"],
-                      ]
-                        .map((r) => serializeCsvRow(r, ","))
-                        .join("\n")
-                )
-                setSample(!clear)
+                edit(clear ? "" : example)
                 setDelimiter("")
               }}
             >
@@ -125,7 +118,7 @@ export default function PivotTableGenerator({
             </Button>
           </div>
         </div>
-        {!ready && <p className="text-sm text-muted-foreground">{m.empty}</p>}
+        {!names && <p className="text-sm text-muted-foreground">{m.empty}</p>}
         {filename ? (
           <output id={id} className="rounded-lg bg-muted p-3 text-sm">
             <bdi>{filename}</bdi>
@@ -144,9 +137,20 @@ export default function PivotTableGenerator({
           />
         )}
         {fileError && (
-          <p role="alert" className="text-sm text-destructive">
-            {fileError}
-          </p>
+          <div className={actions}>
+            <p role="alert" className="text-sm text-destructive">
+              {fileError}
+            </p>
+            {names && (
+              <Button
+                size="sm"
+                variant="outline"
+                onClick={() => setFileError("")}
+              >
+                {m.back}
+              </Button>
+            )}
+          </div>
         )}
         {error && (
           <p
@@ -175,124 +179,17 @@ export default function PivotTableGenerator({
           </select>
         </label>
       </div>
-      {ready && (
+      {data && names && (
         <Builder
+          paused={paused}
           key={JSON.stringify(names)}
           names={names}
           records={data}
           m={m}
           lang={lang}
-          sample={sample && names.length === 3}
+          sample={source === example && names.length === 3}
         />
       )}
     </div>
-  )
-}
-
-function Builder({
-  m,
-  lang,
-  names,
-  records,
-  sample,
-}: {
-  m: Messages
-  lang: string
-  names: string[]
-  records: string[][]
-  sample: boolean
-}) {
-  const [settings, set] = useState<Options>({
-    row: 0,
-    column: sample ? 1 : -1,
-    operation: sample ? "sum" : "count",
-    measure: names.length - 1,
-    decimal: ".",
-  })
-  const { row, column, operation, decimal } = settings
-  const result = pivot(records, names, settings, m)
-  function field(key: "row" | "column" | "measure") {
-    return (
-      <label className="grid min-w-0 content-end gap-1 text-sm font-medium">
-        {m[key]}
-        <select
-          className={select}
-          value={settings[key]}
-          onChange={(e) => {
-            const value = Number(e.target.value)
-            set({
-              ...settings,
-              column: key === "row" && value === column ? -1 : column,
-              [key]: value,
-            })
-          }}
-        >
-          {key === "column" && <option value={-1}>{m.none}</option>}
-          {names.map((name, i) => (
-            <option key={i} value={i} disabled={key === "column" && row === i}>
-              {name}
-            </option>
-          ))}
-        </select>
-      </label>
-    )
-  }
-  return (
-    <>
-      <div className={panel}>
-        <h2 className="font-medium">{m.title}</h2>
-        <div className="grid gap-3 sm:grid-cols-2">
-          {field("row")}
-          {field("column")}
-          <label className="grid min-w-0 content-end gap-1 text-sm font-medium">
-            {m.operation}
-            <select
-              className={select}
-              value={operation}
-              onChange={(e) =>
-                set({
-                  ...settings,
-                  operation: e.target.value as Options["operation"],
-                })
-              }
-            >
-              {operations.map((k) => (
-                <option key={k} value={k}>
-                  {m[k]}
-                </option>
-              ))}
-            </select>
-          </label>
-          {operation !== "count" && (
-            <>
-              {field("measure")}
-              <label className="grid min-w-0 gap-1 text-sm font-medium">
-                {m.decimal}
-                <select
-                  className={select}
-                  value={decimal}
-                  onChange={(e) =>
-                    set({ ...settings, decimal: e.target.value })
-                  }
-                >
-                  <option value=".">1.25</option>
-                  <option value=",">1,25</option>
-                </select>
-              </label>
-            </>
-          )}
-        </div>
-        {result.error && (
-          <p role="alert" className="text-sm text-destructive">
-            {result.error === "wide"
-              ? m.wide
-              : m.number.replace("{n}", result.record.toLocaleString(lang))}
-          </p>
-        )}
-      </div>
-      {result.table && (
-        <Results m={m} table={result.table} summary={result.summary} />
-      )}
-    </>
   )
 }

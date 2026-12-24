@@ -125,3 +125,44 @@ test("validates file imports and cancels stale reads when pasting", async () => 
   paste("G,V\nZ,4")
   await waitFor(() => expect(screen.getByText("Z")).toBeTruthy())
 })
+test("preserves significant whitespace in keys while combining blank labels", () => {
+  expect(
+    calc(
+      [
+        [" A", "X", "1"],
+        ["A", " X", "2"],
+        [" ", "", "3"],
+        ["", " ", "4"],
+      ],
+      "sum"
+    )
+  ).toEqual([
+    ["Market / Product", "X", " X", m.blank, m.total],
+    [" A", "1", "", "", "1"],
+    ["A", "", "2", "", "2"],
+    [m.blank, "", "", "7", "7"],
+    [m.total, "1", "2", "7", "10"],
+  ])
+})
+test("suspends export on failed replacement and restores the previous grouping on return", async () => {
+  const upload = setup()
+  paste("G,V\nX,3\nX,4")
+  choose(3, "sum")
+  for (const file of [
+    new File(["a".repeat(limit + 1)], "large.csv"),
+    new File([new Uint8Array([255])], "bad.csv"),
+  ]) {
+    upload(file)
+    await screen.findByText(m.back)
+    expect(screen.queryByText(m.download)).toBeNull()
+    click(m.back)
+    expect(screen.getAllByText("7")).toHaveLength(2)
+  }
+})
+test("starts unrelated pasted data in count mode after trying the sample", () => {
+  setup()
+  click(m.example)
+  paste("A,B,C\nX,Y,Z")
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getAllByText("1")).toHaveLength(2)
+})

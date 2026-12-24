@@ -44,5 +44,6 @@
   "headers": "Użyj unikalnej, niepustej nazwy dla każdej kolumny i co najmniej jednego wiersza danych.",
   "number": "Sprawdź wartość w rekordzie {n}. Użyj do 24 znaków bez separatorów cyfr i symboli walut.",
   "wide": "Wybierz mniej grup. Wynik może mieć do 100 grup kolumn i 5 000 komórek wraz z sumami.",
-  "spreadsheet": "Kopiowane i pobierane etykiety mogące rozpoczynać formułę otrzymują apostrof na początku."
+  "spreadsheet": "Kopiowane i pobierane etykiety mogące rozpoczynać formułę otrzymują apostrof na początku.",
+  "back": "Wstecz"
 }

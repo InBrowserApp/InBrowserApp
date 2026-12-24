@@ -44,5 +44,6 @@
   "headers": "Utilisez un nom unique et non vide pour chaque colonne et incluez au moins une ligne de données.",
   "number": "Vérifiez la valeur de l’enregistrement {n}. Utilisez au plus 24 caractères sans séparateur de milliers ni symbole monétaire.",
   "wide": "Choisissez moins de groupes. Le résultat peut contenir jusqu’à 100 groupes de colonnes et 5 000 cellules, totaux compris.",
-  "spreadsheet": "Les libellés copiés et téléchargés pouvant commencer une formule reçoivent une apostrophe initiale."
+  "spreadsheet": "Les libellés copiés et téléchargés pouvant commencer une formule reçoivent une apostrophe initiale.",
+  "back": "Retour"
 }

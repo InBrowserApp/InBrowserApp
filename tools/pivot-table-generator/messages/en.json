@@ -44,5 +44,6 @@
   "headers": "Use a unique, nonempty name for each column and include at least one data row.",
   "number": "Check the value in record {n}. Use up to 24 characters without digit grouping or currency symbols.",
   "wide": "Choose fewer groups. The result can have up to 100 column groups and 5,000 cells including totals.",
-  "spreadsheet": "Copied and downloaded labels that could start a formula are prefixed with an apostrophe."
+  "spreadsheet": "Copied and downloaded labels that could start a formula are prefixed with an apostrophe.",
+  "back": "Back"
 }

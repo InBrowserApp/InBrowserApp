@@ -44,5 +44,6 @@
   "headers": "Bruk et unikt, ikke-tomt navn for hver kolonne og minst én datarad.",
   "number": "Sjekk verdien i post {n}. Bruk opptil 24 tegn uten siffergruppering eller valutasymboler.",
   "wide": "Velg færre grupper. Resultatet kan ha opptil 100 kolonnegrupper og 5 000 celler inkludert totaler.",
-  "spreadsheet": "Kopierte og nedlastede etiketter som kan starte en formel, får en apostrof foran."
+  "spreadsheet": "Kopierte og nedlastede etiketter som kan starte en formel, får en apostrof foran.",
+  "back": "Tilbake"
 }

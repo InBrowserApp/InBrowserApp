@@ -44,5 +44,6 @@
   "headers": "Her sütun için benzersiz, boş olmayan bir ad kullanın ve en az bir veri satırı ekleyin.",
   "number": "{n} numaralı kayıttaki değeri kontrol edin. Basamak gruplaması veya para simgesi olmadan en fazla 24 karakter kullanın.",
   "wide": "Daha az grup seçin. Sonuç toplamlar dahil en fazla 100 sütun grubu ve 5.000 hücre içerebilir.",
-  "spreadsheet": "Formül başlatabilecek kopyalanan ve indirilen etiketlerin başına kesme işareti eklenir."
+  "spreadsheet": "Formül başlatabilecek kopyalanan ve indirilen etiketlerin başına kesme işareti eklenir.",
+  "back": "Geri"
 }

@@ -44,5 +44,6 @@
   "headers": "Use um nome único e não vazio para cada coluna e inclua pelo menos uma linha de dados.",
   "number": "Confira o valor no registro {n}. Use até 24 caracteres sem separadores de milhar ou símbolos monetários.",
   "wide": "Escolha menos grupos. O resultado pode ter até 100 grupos de colunas e 5.000 células, incluindo totais.",
-  "spreadsheet": "Rótulos copiados e baixados que possam iniciar fórmulas recebem um apóstrofo no início."
+  "spreadsheet": "Rótulos copiados e baixados que possam iniciar fórmulas recebem um apóstrofo no início.",
+  "back": "Voltar"
 }

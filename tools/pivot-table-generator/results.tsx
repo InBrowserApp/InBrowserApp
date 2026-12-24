@@ -19,8 +19,8 @@ export function Results({
   return (
     <section className={panel + " lg:col-span-2"}>
       <div className={actions + " justify-between"}>
-        <h2 className="font-medium" role="status">
-          <bdi>{summary}</bdi>
+        <h2 className="font-medium">
+          <bdi role="status">{summary}</bdi>
         </h2>
         <div className={actions}>
           <ToolCopyButton
@@ -51,8 +51,8 @@ export function Results({
         tabIndex={0}
         className="max-h-96 overflow-auto rounded-lg focus-visible:ring-2 focus-visible:ring-ring"
       >
-        <table className="w-max min-w-full border-collapse text-sm tabular-nums [&_td]:border [&_td]:p-3 [&_td]:text-end [&_th]:max-w-64 [&_th]:border [&_th]:bg-muted [&_th]:p-3 [&_th]:text-end [&_th:first-child]:text-start">
-          <thead className="sticky top-0">
+        <table className="w-max min-w-full border-collapse text-sm tabular-nums [&_td]:border [&_td]:p-3 [&_td]:text-end [&_th]:max-w-64 [&_th]:border [&_th]:bg-muted [&_th]:p-3 [&_th]:text-end [&_th]:whitespace-pre-wrap [&_th:first-child]:sticky [&_th:first-child]:start-0 [&_th:first-child]:max-w-[min(35vw,14rem)] [&_th:first-child]:text-start">
+          <thead className="sticky top-0 z-10">
             <tr>
               {table[0]!.map((s, i) => (
                 <th key={i} scope="col">

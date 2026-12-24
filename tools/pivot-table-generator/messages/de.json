@@ -44,5 +44,6 @@
   "headers": "Verwende für jede Spalte einen eindeutigen, nicht leeren Namen und mindestens eine Datenzeile.",
   "number": "Prüfe den Wert in Datensatz {n}. Verwende höchstens 24 Zeichen ohne Zifferngruppierung oder Währungssymbole.",
   "wide": "Wähle weniger Gruppen. Das Ergebnis darf einschließlich Summen höchstens 100 Spaltengruppen und 5.000 Zellen haben.",
-  "spreadsheet": "Kopierte und heruntergeladene Beschriftungen, die eine Formel beginnen könnten, erhalten einen Apostroph."
+  "spreadsheet": "Kopierte und heruntergeladene Beschriftungen, die eine Formel beginnen könnten, erhalten einen Apostroph.",
+  "back": "Zurück"
 }

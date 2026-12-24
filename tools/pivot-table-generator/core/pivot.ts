@@ -11,6 +11,7 @@ export type Options = {
   decimal: string
 }
 const Exact = Decimal.clone({ precision: 64 })
+const one = new Exact(1)
 type Bucket = { value: Decimal; count: number }
 type Group = Map<string | null, Bucket>
 
@@ -29,6 +30,7 @@ export function pivot(
   { row, column, measure, operation, decimal }: Options,
   m: typeof english
 ) {
+  const label = (s: string) => (s.trim() ? s : "")
   const rows = new Map<string, Group>()
   const columns = new Set<string>()
   const totals: Group = new Map()
@@ -47,8 +49,8 @@ export function pivot(
     decimal === "." ? /^[+-]?(?:\d+\.?\d*|\.\d+)$/ : /^[+-]?(?:\d+,?\d*|,\d+)$/
   for (let i = 1; i < records.length; i++) {
     const cells = records[i]!
-    const key = cells[row]!.trim()
-    const col = column < 0 ? null : cells[column]!.trim()
+    const key = label(cells[row]!)
+    const col = column < 0 ? null : label(cells[column]!)
     let group = rows.get(key)
     if (!group) {
       group = new Map()
@@ -57,11 +59,14 @@ export function pivot(
     if (col !== null) columns.add(col)
     if (columns.size > 100 || (rows.size + 2) * (columns.size + 2) > 5000)
       return { error: "wide" } as const
-    const raw = operation === "count" ? "1" : cells[measure]!.trim()
-    if (!raw) continue
-    if (raw.length > 24 || !numeric.test(raw))
-      return { error: "number", record: i + 1 } as const
-    const n = new Exact(raw.replace(",", "."))
+    let n = one
+    if (operation !== "count") {
+      const raw = cells[measure]!.trim()
+      if (!raw) continue
+      if (raw.length > 24 || !numeric.test(raw))
+        return { error: "number", record: i + 1 } as const
+      n = new Exact(raw.replace(",", "."))
+    }
     if (col !== null) {
       add(group, col, n)
       add(totals, col, n)

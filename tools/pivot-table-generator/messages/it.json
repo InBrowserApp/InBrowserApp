@@ -44,5 +44,6 @@
   "headers": "Usa un nome univoco e non vuoto per ogni colonna e includi almeno una riga di dati.",
   "number": "Controlla il valore nel record {n}. Usa al massimo 24 caratteri senza separatori delle migliaia o simboli di valuta.",
   "wide": "Scegli meno gruppi. Il risultato può avere fino a 100 gruppi di colonne e 5.000 celle, totali inclusi.",
-  "spreadsheet": "Alle etichette copiate e scaricate che potrebbero avviare una formula viene anteposto un apostrofo."
+  "spreadsheet": "Alle etichette copiate e scaricate che potrebbero avviare una formula viene anteposto un apostrofo.",
+  "back": "Indietro"
 }

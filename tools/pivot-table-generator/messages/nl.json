@@ -44,5 +44,6 @@
   "headers": "Gebruik een unieke, niet-lege naam per kolom en minstens één gegevensrij.",
   "number": "Controleer de waarde in record {n}. Gebruik maximaal 24 tekens zonder duizendtalscheiding of valutasymbolen.",
   "wide": "Kies minder groepen. Het resultaat mag maximaal 100 kolomgroepen en 5.000 cellen inclusief totalen hebben.",
-  "spreadsheet": "Gekopieerde en gedownloade labels die een formule kunnen beginnen krijgen een apostrof vooraan."
+  "spreadsheet": "Gekopieerde en gedownloade labels die een formule kunnen beginnen krijgen een apostrof vooraan.",
+  "back": "Terug"
 }

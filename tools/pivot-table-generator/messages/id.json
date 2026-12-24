@@ -44,5 +44,6 @@
   "headers": "Gunakan nama unik yang tidak kosong untuk setiap kolom dan sertakan setidaknya satu baris data.",
   "number": "Periksa nilai pada rekaman {n}. Gunakan hingga 24 karakter tanpa pemisah ribuan atau simbol mata uang.",
   "wide": "Pilih lebih sedikit kelompok. Hasil dapat memiliki hingga 100 kelompok kolom dan 5.000 sel termasuk total.",
-  "spreadsheet": "Label yang disalin dan diunduh yang dapat memulai rumus diawali apostrof."
+  "spreadsheet": "Label yang disalin dan diunduh yang dapat memulai rumus diawali apostrof.",
+  "back": "Kembali"
 }

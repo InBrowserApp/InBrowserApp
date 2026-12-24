@@ -44,5 +44,6 @@
   "headers": "Usa un nombre único y no vacío para cada columna e incluye al menos una fila de datos.",
   "number": "Comprueba el valor del registro {n}. Usa hasta 24 caracteres sin separadores de miles ni símbolos de moneda.",
   "wide": "Elige menos grupos. El resultado admite hasta 100 grupos de columnas y 5.000 celdas incluidos los totales.",
-  "spreadsheet": "Las etiquetas copiadas y descargadas que podrían iniciar una fórmula llevan un apóstrofo delante."
+  "spreadsheet": "Las etiquetas copiadas y descargadas que podrían iniciar una fórmula llevan un apóstrofo delante.",
+  "back": "Volver"
 }
