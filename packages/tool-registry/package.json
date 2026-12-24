@@ -193,6 +193,7 @@
     "@tool/compare-excel-workbooks": "workspace:*",
     "@tool/compare-pdf": "workspace:*",
     "@tool/compare-word-documents": "workspace:*",
+    "@tool/complex-number-calculator": "workspace:*",
     "@tool/compound-interest-calculator": "workspace:*",
     "@tool/concrete-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",

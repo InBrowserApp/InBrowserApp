@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "Kalkulator liczb zespolonych",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator procentu składanego",
     slug: "compound-interest-calculator",

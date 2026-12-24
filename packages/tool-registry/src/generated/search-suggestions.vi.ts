@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "Máy tính số phức",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính lãi kép",
     slug: "compound-interest-calculator",

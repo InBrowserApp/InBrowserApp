@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "حاسبة الأعداد المركبة",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة الفائدة المركبة",
     slug: "compound-interest-calculator",

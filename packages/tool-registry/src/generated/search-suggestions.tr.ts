@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "Karmaşık Sayı Hesaplayıcı",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "Bileşik Faiz Hesaplayıcı",
     slug: "compound-interest-calculator",

@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "Калькулятор комплексных чисел",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор сложного процента",
     slug: "compound-interest-calculator",

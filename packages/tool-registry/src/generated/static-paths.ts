@@ -17114,6 +17114,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "complex-number-calculator",
+    language: "ar",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "de",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "en",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "es",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "fr",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "he",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "hi",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "id",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "it",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "ja",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "ko",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "ms",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "nl",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "no",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "pl",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "pt",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "ru",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "sv",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "th",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "tr",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "vi",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "complex-number-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "compound-interest-calculator",
     language: "ar",
   },
