@@ -14,7 +14,7 @@
   "privacy": "Filerna bearbetas i webbläsaren och stannar på din enhet.",
   "limits": "Högst 100 UTF-8-filer och totalt 2 MiB",
   "another": "Lägg till ytterligare en JSON-fil.",
-  "invalid": "Kontrollera markerade filer för ogiltig UTF-8, felaktig JSON, motstridiga dubblettnycklar eller för djup nästling.",
+  "invalid": "Kontrollera markerade filer för ogiltig UTF-8, felaktig JSON, dubblettnycklar eller för djup nästling.",
   "failed": "Filerna kunde inte läsas. Försök välja dem igen.",
   "limit": "Filerna lades inte till. Välj högst 100 filer på totalt 2 MiB.",
   "sort": "Sortera efter namn",

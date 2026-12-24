@@ -14,7 +14,7 @@
   "privacy": "Bestanden worden in deze browser verwerkt en blijven op je apparaat.",
   "limits": "Maximaal 100 UTF-8-bestanden en samen 2 MiB",
   "another": "Voeg nog een JSON-bestand toe.",
-  "invalid": "Controleer gemarkeerde bestanden op ongeldige UTF-8, ongeldige JSON, conflicterende dubbele sleutels of te diepe nesting.",
+  "invalid": "Controleer gemarkeerde bestanden op ongeldige UTF-8, ongeldige JSON, dubbele sleutels of te diepe nesting.",
   "failed": "Bestanden lezen mislukt. Selecteer ze opnieuw.",
   "limit": "Batch niet toegevoegd. Kies maximaal 100 bestanden van samen 2 MiB.",
   "sort": "Sorteren op naam",

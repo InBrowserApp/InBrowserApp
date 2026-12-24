@@ -14,7 +14,7 @@
   "privacy": "Fail diproses dalam pelayar ini dan kekal pada peranti anda.",
   "limits": "Sehingga 100 fail dengan jumlah 20 MiB",
   "another": "Tambah satu lagi fail JSON untuk digabungkan.",
-  "invalid": "Periksa fail bertanda untuk UTF-8 tidak sah, JSON salah bentuk, kunci pendua bercanggah atau penyarangan berlebihan.",
+  "invalid": "Periksa fail bertanda untuk UTF-8 tidak sah, JSON salah bentuk, kunci pendua atau penyarangan berlebihan.",
   "failed": "Fail tidak dapat dibaca. Cuba pilih semula.",
   "limit": "Kumpulan tidak ditambah. Pilih sehingga 100 fail berjumlah maksimum 2 MiB.",
   "sort": "Susun mengikut nama",

@@ -14,7 +14,7 @@
   "privacy": "Tệp được xử lý trong trình duyệt này và ở lại trên thiết bị của bạn.",
   "limits": "Tối đa 100 tệp UTF-8, tổng cộng 2 MiB",
   "another": "Thêm một tệp JSON để gộp.",
-  "invalid": "Kiểm tra tệp được đánh dấu xem có UTF-8 không hợp lệ, JSON sai cú pháp, khóa trùng xung đột hoặc lồng quá sâu không.",
+  "invalid": "Kiểm tra tệp được đánh dấu xem có UTF-8 không hợp lệ, JSON sai cú pháp, khóa trùng hoặc lồng quá sâu không.",
   "failed": "Không thể đọc các tệp. Hãy chọn lại.",
   "limit": "Chưa thêm các tệp. Chọn tối đa 100 tệp với tổng dung lượng không quá 2 MiB.",
   "sort": "Sắp xếp theo tên",

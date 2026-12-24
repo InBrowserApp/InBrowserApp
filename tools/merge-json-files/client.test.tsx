@@ -55,8 +55,9 @@ test("reorders and sorts, cancels stale work and downloads full JSON", async () 
     target: { value: "collect" },
   })
   expect(current().request.collect).toBe(true)
-  const text = JSON.stringify(["x".repeat(9000), null])
+  const text = JSON.stringify(["x".repeat(7997) + "🌊", null])
   current().reply({ invalid: [], text, overwrites: 0 })
+  expect(screen.getByRole("region").textContent).toBe(text.slice(0, 7999))
   expect(screen.getByText(m.partial)).toBeTruthy()
   fireEvent.click(button(m.download))
   const [blob, name] = vi.mocked(downloadBlob).mock.lastCall!

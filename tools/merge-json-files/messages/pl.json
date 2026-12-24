@@ -14,7 +14,7 @@
   "privacy": "Pliki są przetwarzane w tej przeglądarce i pozostają na Twoim urządzeniu.",
   "limits": "Do 100 plików UTF-8 i łącznie 2 MiB",
   "another": "Dodaj kolejny plik JSON.",
-  "invalid": "Sprawdź oznaczone pliki pod kątem nieprawidłowego UTF-8 lub JSON, sprzecznych powtórzonych kluczy albo zbyt głębokiego zagnieżdżenia.",
+  "invalid": "Sprawdź oznaczone pliki pod kątem nieprawidłowego UTF-8 lub JSON, powtórzonych kluczy albo zbyt głębokiego zagnieżdżenia.",
   "failed": "Nie udało się odczytać plików. Spróbuj wybrać je ponownie.",
   "limit": "Nie dodano plików. Wybierz do 100 plików o łącznym rozmiarze do 2 MiB.",
   "sort": "Sortuj według nazwy",

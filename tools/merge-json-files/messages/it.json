@@ -14,7 +14,7 @@
   "privacy": "I file vengono elaborati in questo browser e restano sul tuo dispositivo.",
   "limits": "Fino a 100 file UTF-8 e 2 MiB totali",
   "another": "Aggiungi un altro file JSON da unire.",
-  "invalid": "Controlla i file segnalati per UTF-8 non valido, JSON malformato, chiavi duplicate in conflitto o annidamento eccessivo.",
+  "invalid": "Controlla i file segnalati per UTF-8 non valido, JSON malformato, chiavi duplicate o annidamento eccessivo.",
   "failed": "Impossibile leggere i file. Prova a selezionarli di nuovo.",
   "limit": "Gruppo non aggiunto. Seleziona fino a 100 file per un totale massimo di 2 MiB.",
   "sort": "Ordina per nome",

@@ -14,7 +14,7 @@
   "privacy": "File diproses di browser ini dan tetap di perangkat Anda.",
   "limits": "Hingga 100 file dengan total 20 MiB",
   "another": "Tambahkan file JSON lain untuk digabungkan.",
-  "invalid": "Periksa file yang ditandai untuk UTF-8 tidak valid, JSON salah format, kunci duplikat yang bertentangan, atau penyarangan berlebihan.",
+  "invalid": "Periksa file yang ditandai untuk UTF-8 tidak valid, JSON salah format, kunci duplikat, atau penyarangan berlebihan.",
   "failed": "File tidak dapat dibaca. Coba pilih lagi.",
   "limit": "Kelompok tidak ditambahkan. Pilih hingga 100 file dengan total maksimal 2 MiB.",
   "sort": "Urutkan berdasarkan nama",

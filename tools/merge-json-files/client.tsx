@@ -149,7 +149,7 @@ export default function Client({
             </p>
           ) : reply === "failed" || reply.invalid.length ? (
             <p role="alert" className="text-sm text-destructive">
-              {reply === "failed" ? m.failed : m.invalid}
+              {reply === "failed" || reply.readFailed ? m.failed : m.invalid}
             </p>
           ) : files.length === 1 ? (
             <p role="status" className="text-sm">
@@ -198,7 +198,7 @@ export default function Client({
                 dir="ltr"
                 className="max-h-72 overflow-auto rounded-lg border bg-muted/40 p-3 text-sm wrap-anywhere whitespace-pre-wrap"
               >
-                {reply.text.slice(0, 8000)}
+                {reply.text.slice(0, 8000).replace(/[\ud800-\udbff]$/, "")}
               </pre>
               {reply.text.length > 8000 && (
                 <p className="text-sm text-muted-foreground">{m.partial}</p>

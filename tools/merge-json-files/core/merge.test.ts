@@ -67,3 +67,25 @@ test("keeps large merges compact", async () => {
   const text = JSON.stringify(["x".repeat(70000)])
   expect((await run(["[]", text])).text).toBe(text)
 })
+test("rejects repeated names even for structurally similar arrays and objects", async () => {
+  const files = [
+    '{"a":{},"a":[]}',
+    '{"a":{"0":1},"a":[1]}',
+    '{"nested":[{"a":1,"\\u0061":1}]}',
+    '{"a":1,"b":{"a":2}}',
+  ]
+  for (const collect of [false, true])
+    expect(await run(files, collect)).toEqual({ invalid: [0, 1, 2] })
+})
+test("identifies a file that became unreadable", async () => {
+  const bad = new File([], "bad.json")
+  bad.arrayBuffer = async () => {
+    throw Error("File inaccessible")
+  }
+  expect(
+    await merge({
+      files: [new File(["[]"], "first.json"), bad],
+      collect: false,
+    })
+  ).toEqual({ invalid: [1], readFailed: true })
+})

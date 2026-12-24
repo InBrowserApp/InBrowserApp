@@ -14,7 +14,7 @@
   "privacy": "Files are processed in this browser and stay on your device.",
   "limits": "Up to 100 UTF-8 files and 2 MiB in total",
   "another": "Add another JSON file to merge.",
-  "invalid": "Check the marked files for invalid UTF-8, malformed JSON, conflicting duplicate keys or excessive nesting.",
+  "invalid": "Check the marked files for invalid UTF-8, malformed JSON, duplicate keys or excessive nesting.",
   "failed": "Could not read these files. Try selecting them again.",
   "limit": "Batch not added. Select up to 100 files totaling at most 2 MiB.",
   "sort": "Sort by name",

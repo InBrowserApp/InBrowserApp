@@ -14,7 +14,7 @@
   "privacy": "Los archivos se procesan en este navegador y permanecen en tu dispositivo.",
   "limits": "Hasta 100 archivos UTF-8 y 2 MiB en total",
   "another": "Añade otro archivo JSON para combinar.",
-  "invalid": "Revisa los archivos marcados: pueden tener UTF-8 no válido, JSON mal formado, claves duplicadas en conflicto o anidamiento excesivo.",
+  "invalid": "Revisa los archivos marcados: pueden tener UTF-8 no válido, JSON mal formado, claves duplicadas o anidamiento excesivo.",
   "failed": "No se pudieron leer los archivos. Prueba a seleccionarlos de nuevo.",
   "limit": "Lote no añadido. Selecciona hasta 100 archivos que sumen como máximo 2 MiB.",
   "sort": "Ordenar por nombre",

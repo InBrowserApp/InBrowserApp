@@ -14,7 +14,7 @@
   "privacy": "Filene behandles i denne nettleseren og blir på enheten din.",
   "limits": "Opptil 100 UTF-8-filer og totalt 2 MiB",
   "another": "Legg til en JSON-fil til.",
-  "invalid": "Kontroller merkede filer for ugyldig UTF-8, ugyldig JSON, motstridende dupliserte nøkler eller for dyp nesting.",
+  "invalid": "Kontroller merkede filer for ugyldig UTF-8, ugyldig JSON, dupliserte nøkler eller for dyp nesting.",
   "failed": "Kunne ikke lese filene. Prøv å velge dem igjen.",
   "limit": "Filene ble ikke lagt til. Velg opptil 100 filer på totalt 2 MiB.",
   "sort": "Sorter etter navn",

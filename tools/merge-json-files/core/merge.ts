@@ -1,3 +1,4 @@
+import { visit } from "jsonc-parser"
 import { parse, stringify, LosslessNumber } from "lossless-json"
 export type Request = { files: File[]; collect: boolean }
 export function fits(files: File[]) {
@@ -17,24 +18,46 @@ function object(value: Value): value is ObjectValue {
     !(value instanceof LosslessNumber)
   )
 }
-function checkDepth(value: Value, depth = 0) {
-  if (depth > 80) throw Error("Too deep")
-  if (Array.isArray(value) || object(value)) {
-    for (const child of Array.isArray(value) ? value : Object.values(value))
-      checkDepth(child, depth + 1)
+// Check decoded names before lossless-json can collapse repeated properties.
+function validate(text: string) {
+  const scopes: Set<string>[] = []
+  function enter() {
+    if (scopes.length >= 80) throw Error("Too deep")
+    scopes.push(new Set())
   }
+  function exit() {
+    scopes.pop()
+  }
+  visit(
+    text,
+    {
+      onObjectBegin: enter,
+      onArrayBegin: enter,
+      onObjectEnd: exit,
+      onArrayEnd: exit,
+      onObjectProperty(key) {
+        const keys = scopes.at(-1)!
+        if (keys.has(key)) throw Error("Duplicate key")
+        keys.add(key)
+      },
+      onError() {
+        throw Error("Invalid JSON")
+      },
+    },
+    { disallowComments: true }
+  )
 }
-
 export async function merge({ files, collect }: Request) {
   const invalid: number[] = []
   const docs: Value[] = []
   const decoder = new TextDecoder("utf-8", { fatal: true })
   for (const [i, file] of files.entries()) {
-    const bytes = await file.arrayBuffer()
+    const bytes = await file.arrayBuffer().catch(() => null)
+    if (!bytes) return { invalid: [i], readFailed: true }
     try {
-      const value = parse(decoder.decode(bytes)) as Value
-      checkDepth(value)
-      docs.push(value)
+      const text = decoder.decode(bytes)
+      validate(text)
+      docs.push(parse(text) as Value)
     } catch {
       invalid.push(i)
     }

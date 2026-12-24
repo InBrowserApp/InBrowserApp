@@ -14,7 +14,7 @@
   "privacy": "Les fichiers sont traités dans ce navigateur et restent sur votre appareil.",
   "limits": "Jusqu’à 100 fichiers UTF-8 et 2 Mio au total",
   "another": "Ajoutez un autre fichier JSON à fusionner.",
-  "invalid": "Vérifiez les fichiers signalés : UTF-8 invalide, JSON mal formé, clés en double contradictoires ou imbrication excessive.",
+  "invalid": "Vérifiez les fichiers signalés : UTF-8 invalide, JSON mal formé, clés en double ou imbrication excessive.",
   "failed": "Impossible de lire ces fichiers. Essayez de les sélectionner à nouveau.",
   "limit": "Lot non ajouté. Sélectionnez au maximum 100 fichiers totalisant 2 Mio.",
   "sort": "Trier par nom",
