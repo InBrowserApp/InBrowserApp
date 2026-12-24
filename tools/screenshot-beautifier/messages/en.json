@@ -26,5 +26,5 @@
   "download": "Download PNG",
   "saving": "Saving…",
   "saveError": "Could not render the image. Try a smaller screenshot.",
-  "limit": "The PNG would exceed 24 megapixels or 8,192 pixels per side. Reduce padding or use a smaller image."
+  "limit": "Files can be up to 64 MiB."
 }

@@ -26,5 +26,5 @@
   "download": "PNG herunterladen",
   "saving": "Wird gespeichert…",
   "saveError": "Bild konnte nicht erstellt werden. Versuche einen kleineren Screenshot.",
-  "limit": "Das PNG würde 24 Megapixel oder 8.192 Pixel pro Seite überschreiten. Verringere den Abstand oder verwende ein kleineres Bild."
+  "limit": "Die Datei darf bis zu 64 MiB groß sein."
 }

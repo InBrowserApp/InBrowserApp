@@ -4,6 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { PasteImageButton } from "@workspace/ui/components/tool/paste-image-button"
 import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   canvasBlob,
@@ -16,7 +17,7 @@ import {
   draw,
   size,
   gradients,
-  type Background,
+  backgrounds,
 } from "./core/render"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -28,7 +29,9 @@ export default function ScreenshotBeautifier({
 }) {
   const sequence = useRef(0)
   const [image, setImage] = useState<Photo | null>(null)
-  const [status, setStatus] = useState<"loading" | "failed" | null>(null)
+  const [status, setStatus] = useState<"loading" | "failed" | "limit" | null>(
+    null
+  )
   useEffect(
     () => () => {
       sequence.current++
@@ -38,6 +41,10 @@ export default function ScreenshotBeautifier({
   useEffect(() => image?.cleanup, [image])
   async function open(file?: File) {
     const id = ++sequence.current
+    if (file && file.size > 64 * 1024 ** 2) {
+      setStatus("limit")
+      return
+    }
     setStatus("loading")
     try {
       let input = file
@@ -55,7 +62,7 @@ export default function ScreenshotBeautifier({
         if (id === sequence.current) setStatus("failed")
         return
       }
-      setImage({ ...photo, id, name: file?.name ?? "example.png" })
+      setImage({ ...photo, id, name: input.name })
       setStatus(null)
     } catch {
       if (id === sequence.current) setStatus("failed")
@@ -76,7 +83,7 @@ export default function ScreenshotBeautifier({
           labels={m}
           icon={ImageIcon}
           accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp"
-          formats="PNG · JPEG · WebP"
+          formats="PNG · JPEG · WebP · ≤ 64 MiB"
           onFile={open}
         />
         <div
@@ -98,9 +105,9 @@ export default function ScreenshotBeautifier({
       </div>
       {status && (
         <p
-          role={status === "failed" ? "alert" : "status"}
+          role={status !== "loading" ? "alert" : "status"}
           className={
-            status === "failed" ? "text-sm text-destructive" : "text-sm"
+            status !== "loading" ? "text-sm text-destructive" : "text-sm"
           }
         >
           {m[status]}
@@ -114,30 +121,20 @@ const actions =
   "flex flex-wrap items-center gap-2 [&_button]:min-h-11 [&_button]:h-auto [&_button]:max-w-full [&_button]:whitespace-normal"
 const grid =
   "bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[16px_16px]"
-const backgrounds: Background[] = [
-  "ocean",
-  "sunset",
-  "mint",
-  "slate",
-  "solid",
-  "transparent",
-]
 function Editor({ photo, m }: { photo: Photo; m: Messages }) {
   const preview = useRef<HTMLCanvasElement>(null)
   const [settings, set] = useState(() => defaults(photo))
   const [failed, setFailed] = useState(false)
   const [state, setState] = useState<"saving" | "saveError">()
   const { width, height } = size(photo, settings.padding)
-  const valid = fits({ width, height })
   useLayoutEffect(() => {
-    if (!valid) return
     try {
       draw(preview.current!, photo, settings, true)
       setFailed(false)
     } catch {
       setFailed(true)
     }
-  }, [photo, settings, valid])
+  }, [photo, settings])
   function edit(change: Partial<typeof settings>) {
     set({ ...settings, ...change })
     setState(undefined)
@@ -160,7 +157,10 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
       if (preview.current)
         downloadBlob(
           blob,
-          (photo.name.replace(/\.[^.]+$/, "") || "screenshot") + "-styled.png"
+          fitDownloadName(
+            photo.name.replace(/\.[^.]+$/, "") || "screenshot",
+            "-styled.png".length
+          ) + "-styled.png"
         )
       setState(undefined)
     } catch {
@@ -169,15 +169,11 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
   }
   const short = Math.min(photo.width, photo.height)
   const max = {
-    padding: Math.max(100, Math.round(short * 0.4)),
+    padding: settings.maxPadding,
     radius: Math.min(200, Math.floor(short / 2)),
     shadow: 100,
   }
-  const error = !valid
-    ? m.limit
-    : failed || state === "saveError"
-      ? m.saveError
-      : null
+  const error = failed || state === "saveError" ? m.saveError : null
   return (
     <div className="grid min-w-0 items-start gap-4 md:grid-cols-[minmax(0,1fr)_minmax(18rem,34%)]">
       <div className="grid min-w-0 gap-3">
@@ -186,7 +182,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
             ref={preview}
             role="img"
             aria-label={m.preview}
-            hidden={failed || !valid}
+            hidden={failed}
             style={{ "--ratio": width / height } as React.CSSProperties}
             className={
               grid +
@@ -199,7 +195,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
             </p>
           )}
         </div>
-        {valid && !failed && (
+        {!failed && (
           <div className="flex flex-wrap justify-between gap-2 text-sm">
             <span>{m.result}</span>
             <bdi dir="ltr" className="tabular-nums">
@@ -276,6 +272,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
               type="range"
               min={0}
               max={max[k]}
+              disabled={!max[k] || (k === "shadow" && !settings.padding)}
               value={settings[k]}
               className="h-7 w-full min-w-0 accent-primary"
               onChange={(e) => edit({ [k]: Number(e.target.value) })}
@@ -283,13 +280,13 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
           </label>
         ))}
         <div className={actions}>
-          <Button disabled={!valid || failed} onClick={save}>
+          <Button disabled={failed} onClick={save}>
             <Download />
             {state === "saving" ? m.saving : m.download}
           </Button>
           <CopyImageButton
             key={JSON.stringify(settings)}
-            image={valid && !failed ? png : null}
+            image={!failed ? png : null}
             messages={m}
           />
         </div>

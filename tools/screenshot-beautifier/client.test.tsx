@@ -85,6 +85,7 @@ test("fits padding around the original pixels without changing their scale", () 
   })
   expect(fits({ width: 8193, height: 1 })).toBe(false)
   expect(defaults({ width: 6000, height: 4000 }).padding).toBe(0)
+  expect(defaults({ width: 8186, height: 400 }).maxPadding).toBe(3)
   expect(defaults({ width: 1360, height: 940 }).padding).toBe(113)
 })
 const click = (name: string) =>
@@ -134,12 +135,9 @@ test("blocks oversized renders and handles an unavailable canvas", async () => {
   } as unknown as CanvasRenderingContext2D)
   setup()()
   await screen.findByText(m.saveError)
-  change(m.padding, "1")
-  screen.getByText(m.limit)
-  expect(
-    screen.getByRole("button", { name: m.download }).hasAttribute("disabled")
-  ).toBe(true)
-  change(m.padding, "0")
+  expect(screen.getByLabelText(m.padding).hasAttribute("disabled")).toBe(true)
+  expect(screen.getByLabelText(m.shadow).hasAttribute("disabled")).toBe(true)
+  click(m.reset)
   expect(screen.getByRole("img")).toBeTruthy()
 })
 test("cleans up old and superseded images without replacing a good preview on failure", async () => {
@@ -178,4 +176,24 @@ test("ignores failed stale imports and suppresses stale downloads", async () => 
   await waitFor(() => expect(source.cleanup).toHaveBeenCalledOnce())
   await act(async () => exporting.resolve(file))
   expect(downloadBlob).not.toHaveBeenCalled()
+})
+
+test("rejects oversized files before decoding and keeps the suffix on long names", async () => {
+  const { container } = render(<Editor messages={m} />)
+  const pick = (item: File) =>
+    fireEvent.change(container.querySelector("input[type=file]")!, {
+      target: { files: [item] },
+    })
+  const large = new File([], "large.png")
+  Object.defineProperty(large, "size", { value: 64 * 1024 ** 2 + 1 })
+  pick(large)
+  screen.getByText(m.limit)
+  expect(load).not.toHaveBeenCalled()
+  pick(new File([], "图".repeat(120) + ".png"))
+  await screen.findByText(m.download)
+  click(m.download)
+  await waitFor(() => expect(downloadBlob).toHaveBeenCalled())
+  const name = vi.mocked(downloadBlob).mock.calls[0]![1]
+  expect(name).toMatch(/^图+-styled\.png$/)
+  expect(new TextEncoder().encode(name).length).toBeLessThanOrEqual(244)
 })

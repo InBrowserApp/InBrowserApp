@@ -26,5 +26,5 @@
   "download": "Scarica PNG",
   "saving": "Salvataggio…",
   "saveError": "Impossibile generare l’immagine. Prova una schermata più piccola.",
-  "limit": "Il PNG supererebbe 24 megapixel o 8.192 pixel per lato. Riduci il margine o usa un’immagine più piccola."
+  "limit": "Il file non può superare 64 MiB."
 }

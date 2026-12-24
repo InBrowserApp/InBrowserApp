@@ -26,5 +26,5 @@
   "download": "Pobierz PNG",
   "saving": "Zapisywanie…",
   "saveError": "Nie udało się utworzyć obrazu. Spróbuj mniejszego zrzutu ekranu.",
-  "limit": "PNG przekroczyłby 24 megapiksele lub 8 192 piksele na bok. Zmniejsz margines lub użyj mniejszego obrazu."
+  "limit": "Plik może mieć do 64 MiB."
 }

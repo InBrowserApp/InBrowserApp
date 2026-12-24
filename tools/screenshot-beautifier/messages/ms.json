@@ -26,5 +26,5 @@
   "download": "Muat turun PNG",
   "saving": "Menyimpan…",
   "saveError": "Imej tidak dapat dihasilkan. Cuba tangkapan skrin lebih kecil.",
-  "limit": "PNG akan melebihi 24 megapiksel atau 8,192 piksel setiap sisi. Kurangkan ruang tepi atau gunakan imej lebih kecil."
+  "limit": "Saiz fail maksimum ialah 64 MiB."
 }

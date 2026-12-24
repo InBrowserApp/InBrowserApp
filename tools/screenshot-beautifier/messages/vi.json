@@ -26,5 +26,5 @@
   "download": "Tải PNG",
   "saving": "Đang lưu…",
   "saveError": "Không thể tạo ảnh. Hãy thử ảnh nhỏ hơn.",
-  "limit": "PNG sẽ vượt 24 megapixel hoặc 8.192 pixel mỗi cạnh. Hãy giảm khoảng đệm hoặc dùng ảnh nhỏ hơn."
+  "limit": "Kích thước tệp tối đa là 64 MiB."
 }

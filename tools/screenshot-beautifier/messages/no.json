@@ -26,5 +26,5 @@
   "download": "Last ned PNG",
   "saving": "Lagrer…",
   "saveError": "Kunne ikke lage bildet. Prøv et mindre skjermbilde.",
-  "limit": "PNG-filen ville overskride 24 megapiksler eller 8 192 piksler per side. Reduser margen eller bruk et mindre bilde."
+  "limit": "Filen kan være opptil 64 MiB."
 }

@@ -6,6 +6,14 @@ export const gradients = {
   slate: ["#637b93", "#34445d", "#151e33"],
 }
 export type Background = keyof typeof gradients | "solid" | "transparent"
+export const backgrounds: Background[] = [
+  "ocean",
+  "sunset",
+  "mint",
+  "slate",
+  "solid",
+  "transparent",
+]
 type Size = { width: number; height: number }
 export function fits({ width, height }: Size) {
   return Math.max(width, height) <= 8192 && width * height <= 24_000_000
@@ -15,10 +23,11 @@ export function size({ width, height }: Size, padding: number) {
 }
 export function defaults(photo: Size) {
   const short = Math.min(photo.width, photo.height)
-  let padding = Math.max(1, Math.round(short * 0.12))
+  let padding = Math.max(100, Math.round(short * 0.4))
   while (padding > 0 && !fits(size(photo, padding))) padding--
   return {
-    padding,
+    maxPadding: padding,
+    padding: Math.min(padding, Math.max(1, Math.round(short * 0.12))),
     radius: Math.round(short * 0.025),
     shadow: 40,
     background: "ocean" as Background,

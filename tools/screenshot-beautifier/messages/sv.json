@@ -26,5 +26,5 @@
   "download": "Ladda ner PNG",
   "saving": "Sparar…",
   "saveError": "Bilden kunde inte skapas. Prova en mindre skärmbild.",
-  "limit": "PNG-filen skulle överskrida 24 megapixlar eller 8 192 pixlar per sida. Minska marginalen eller använd en mindre bild."
+  "limit": "Filen får vara högst 64 MiB."
 }
