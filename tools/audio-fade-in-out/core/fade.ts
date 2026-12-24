@@ -1,7 +1,7 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { shortAudioRate as rate } from "@workspace/pcm-audio/decode"
 
-export type Fades = { fadeIn: number; fadeOut: number }
+type Fades = { fadeIn: number; fadeOut: number }
 export type Request = Fades & { channels: Float32Array[] }
 
 export function frames(raw: string, lang: string) {

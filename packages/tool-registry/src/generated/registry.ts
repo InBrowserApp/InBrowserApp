@@ -6903,9 +6903,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Başlangıç ve bitiş sürelerini ayrı ayarlayarak sese kademeli giriş veya çıkış uygulayın. Orijinal ve işlenmiş kaydı karşılaştırın ve tarayıcınızda WAV kaydedin.",
       },
       vi: {
-        name: "Làm mờ đầu và cuối âm thanh",
+        name: "Tăng và giảm dần âm lượng",
         description:
-          "Đặt riêng thời gian tăng dần đầu và giảm dần cuối âm thanh. So sánh bản gốc với bản đã xử lý và lưu WAV trong trình duyệt.",
+          "Đặt riêng thời gian tăng âm lượng ở đầu và giảm âm lượng ở cuối bản ghi. Nghe thử, so sánh với bản gốc rồi tải tệp WAV ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "音频淡入淡出",
@@ -148575,9 +148575,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Başlangıç ve bitiş sürelerini ayrı ayarlayarak sese kademeli giriş veya çıkış uygulayın. Orijinal ve işlenmiş kaydı karşılaştırın ve tarayıcınızda WAV kaydedin.",
       },
       vi: {
-        name: "Làm mờ đầu và cuối âm thanh",
+        name: "Tăng và giảm dần âm lượng",
         description:
-          "Đặt riêng thời gian tăng dần đầu và giảm dần cuối âm thanh. So sánh bản gốc với bản đã xử lý và lưu WAV trong trình duyệt.",
+          "Đặt riêng thời gian tăng âm lượng ở đầu và giảm âm lượng ở cuối bản ghi. Nghe thử, so sánh với bản gốc rồi tải tệp WAV ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "音频淡入淡出",

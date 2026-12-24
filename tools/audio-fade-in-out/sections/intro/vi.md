@@ -1,12 +1,12 @@
-## Cách tăng dần hoặc giảm dần âm thanh
+## Cách tăng dần hoặc giảm dần âm lượng
 
 Chọn bản ghi và đặt thời gian hiệu ứng theo giây. Dùng 0 cho đầu hoặc cuối cần giữ nguyên. Áp dụng hiệu ứng, so sánh hai trình phát rồi tải WAV. Tệp ở lại trên thiết bị.
 
-Ví dụ với đoạn giọng nói 20 giây, nhập 0,5 cho tăng dần đầu và 2 cho giảm dần cuối. Âm thanh đạt mức gốc sau nửa giây và bắt đầu giảm ở giây thứ 18. Đoạn vẫn dài 20 giây.
+Ví dụ với đoạn giọng nói 20 giây, nhập 0,5 để tăng dần âm lượng ở đầu và 2 để giảm dần âm lượng ở cuối. Âm thanh đạt mức gốc sau nửa giây và bắt đầu giảm ở giây thứ 18. Đoạn vẫn dài 20 giây.
 
 ## Âm lượng thay đổi thế nào?
 
-Tăng dần đầu nâng tín hiệu từ im lặng đến mức gốc; giảm dần cuối hạ tín hiệu về im lặng. Đường biểu diễn gain theo thời gian. Mỗi đoạn thay đổi biên độ tuyến tính, nên ở giữa hiệu ứng tín hiệu có biên độ bằng một nửa ban đầu. Hai kênh stereo theo cùng đường cong.
+Hiệu ứng fade in tăng dần âm lượng từ im lặng đến mức ban đầu. Hiệu ứng fade out giảm dần âm lượng về im lặng. Đồ thị biểu diễn hệ số khuếch đại theo thời gian. Mỗi đoạn thay đổi biên độ tuyến tính, nên ở giữa hiệu ứng tín hiệu có biên độ bằng một nửa ban đầu. Hai kênh stereo theo cùng đường cong.
 
 Hai hiệu ứng có thể chạm nhau nhưng không được chồng lấn. Để hòa trộn hai bản ghi bằng crossfade, dùng [công cụ cắt và ghép âm thanh](../audio-trimmer-merger/).
 

@@ -259,7 +259,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
-    name: "Làm mờ đầu và cuối âm thanh",
+    name: "Tăng và giảm dần âm lượng",
     slug: "audio-fade-in-out",
   },
   {

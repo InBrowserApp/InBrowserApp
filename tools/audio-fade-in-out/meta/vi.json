@@ -1,4 +1,4 @@
 {
-  "name": "Làm mờ đầu và cuối âm thanh",
-  "description": "Đặt riêng thời gian tăng dần đầu và giảm dần cuối âm thanh. So sánh bản gốc với bản đã xử lý và lưu WAV trong trình duyệt."
+  "name": "Tăng và giảm dần âm lượng",
+  "description": "Đặt riêng thời gian tăng âm lượng ở đầu và giảm âm lượng ở cuối bản ghi. Nghe thử, so sánh với bản gốc rồi tải tệp WAV ngay trong trình duyệt."
 }

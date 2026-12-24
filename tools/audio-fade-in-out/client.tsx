@@ -103,8 +103,9 @@ function Editor({
   const start = frames(times.fadeIn, lang),
     end = frames(times.fadeOut, lang)
   const fades = validate(start, end, audio.length)
+  const locked = busy || typeof result === "object"
   function apply() {
-    if (typeof fades === "string") return
+    if (typeof fades === "string" || locked) return
     setResult("processing")
     const channels = Array.from({ length: audio.numberOfChannels }, (_, i) =>
       audio.getChannelData(i)
@@ -114,7 +115,7 @@ function Editor({
   const width = 400
   const path =
     typeof fades === "string"
-      ? null
+      ? undefined
       : `M0 ${start ? 90 : 10} L${(width * fades.fadeIn) / audio.length} 10 H${width * (1 - fades.fadeOut / audio.length)} L400 ${end ? 90 : 10}`
   return (
     <>
@@ -124,34 +125,42 @@ function Editor({
             <span>{m.duration}</span>
             <bdi dir="ltr">{seconds(ms / 1000)} s</bdi>
           </div>
-          <svg
-            viewBox="0 0 400 100"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-            className="h-24 w-full rounded-lg bg-muted/50"
-          >
-            <path
-              d="M0 90H400 M0 10H400"
-              strokeDasharray="4 4"
-              className="stroke-muted-foreground/40"
-            />
-            {path && (
-              <>
-                <path d={path + " V90 H0 Z"} className="fill-sky-500/15" />
-                <path
-                  d={path}
-                  fill="none"
-                  strokeWidth="3"
-                  vectorEffect="non-scaling-stroke"
-                  className="stroke-sky-700 dark:stroke-sky-400"
-                />
-              </>
-            )}
-          </svg>
-          <div className="grid grid-cols-2 gap-3">
+          {typeof fades === "string" ? (
+            <p
+              id={id + "-error"}
+              role="alert"
+              className="grid min-h-24 place-items-center rounded-lg bg-muted/50 px-3 text-center text-sm text-destructive"
+            >
+              {m[fades]}
+            </p>
+          ) : (
+            <svg
+              viewBox="0 0 400 100"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+              className="h-24 w-full rounded-lg bg-muted/50"
+            >
+              <path
+                d="M0 90H400 M0 10H400"
+                strokeDasharray="4 4"
+                className="stroke-muted-foreground/40"
+              />
+
+              <path d={path + " V90 H0 Z"} className="fill-sky-500/15" />
+              <path
+                d={path}
+                fill="none"
+                strokeWidth="3"
+                vectorEffect="non-scaling-stroke"
+                className="stroke-sky-700 dark:stroke-sky-400"
+              />
+            </svg>
+          )}
+          <div dir="ltr" className="grid grid-cols-2 gap-3">
             {(["fadeIn", "fadeOut"] as const).map((k) => (
               <label
                 key={k}
+                dir="auto"
                 className="grid min-w-0 grid-rows-[1fr_auto] gap-2 text-sm font-medium [overflow-wrap:anywhere]"
               >
                 {m[k]}
@@ -167,7 +176,9 @@ function Editor({
                       ? (k === "fadeIn" ? start : end) === null
                       : typeof fades === "string"
                   }
-                  aria-describedby={id}
+                  aria-describedby={
+                    typeof fades === "string" ? id + " " + id + "-error" : id
+                  }
                   onChange={(e) => {
                     setTimes({ ...times, [k]: e.currentTarget.value })
                     setResult(undefined)
@@ -176,20 +187,14 @@ function Editor({
               </label>
             ))}
           </div>
-          <div id={id} className="text-sm">
-            <p className="text-muted-foreground">{m.hint}</p>
-            {typeof fades === "string" && (
-              <p role="alert" className="text-destructive">
-                {m[fades]}
-              </p>
-            )}
-          </div>
+          <p id={id} className="text-sm text-muted-foreground">
+            {m.hint}
+          </p>
           <Button
-            className="h-auto min-h-11 whitespace-normal sm:w-fit"
+            className="h-auto min-h-11 whitespace-normal aria-disabled:opacity-50 sm:w-fit"
             onClick={apply}
-            disabled={
-              typeof fades === "string" || busy || typeof result === "object"
-            }
+            disabled={typeof fades === "string"}
+            aria-disabled={locked || undefined}
           >
             {busy ? m.processing : m.apply}
           </Button>

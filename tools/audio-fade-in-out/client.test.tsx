@@ -52,6 +52,9 @@ it("compares processed audio and drops stale downloads on edits", async () => {
   const end = screen.getByLabelText<HTMLInputElement>(m.fadeOut)
   expect(start.value).toBe("0,25")
   fireEvent.click(apply)
+  expect(apply.getAttribute("aria-disabled")).toBe("true")
+  fireEvent.click(apply)
+  expect(postMessage).toHaveBeenCalledTimes(1)
   expect(postMessage).toHaveBeenCalledWith({
     channels: [expect.any(Float32Array)],
     fadeIn: 12000,
