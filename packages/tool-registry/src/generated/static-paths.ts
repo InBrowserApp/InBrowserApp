@@ -27326,6 +27326,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "emergency-fund-calculator",
+    language: "ar",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "de",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "en",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "es",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "fr",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "he",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "hi",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "id",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "it",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "ja",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "ko",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "ms",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "nl",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "no",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "pl",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "pt",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "ru",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "sv",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "th",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "tr",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "vi",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "emergency-fund-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "eml-to-mbox-converter",
     language: "ar",
   },

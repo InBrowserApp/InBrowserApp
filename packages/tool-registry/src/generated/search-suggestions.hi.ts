@@ -1488,6 +1488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "finance",
+    name: "आपातकालीन निधि कैलकुलेटर",
+    slug: "emergency-fund-calculator",
+  },
+  {
     category: "document",
     name: "EML से MBOX कन्वर्टर",
     slug: "eml-to-mbox-converter",
