@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de eDPI",
+  "description": "Calcule o eDPI a partir do DPI do mouse e da sensibilidade no jogo. Informe um novo DPI para encontrar a sensibilidade equivalente no mesmo jogo, como número ou porcentagem."
+}

@@ -1,0 +1,22 @@
+{
+  "settings": "Configurações do mouse",
+  "dpi": "DPI atual",
+  "sensitivity": "Sensibilidade no jogo",
+  "format": "Formato da sensibilidade",
+  "number": "Multiplicador",
+  "percent": "Porcentagem",
+  "target": "Novo DPI (opcional)",
+  "results": "Resultados",
+  "match": "Sensibilidade no novo DPI",
+  "hint": "Use o mesmo jogo e modo de mira. As escalas de sensibilidade variam entre jogos.",
+  "missing": "Informe o DPI atual e a sensibilidade.",
+  "positive": "Digite um número maior que zero.",
+  "limit": "Digite uma porcentagem maior que 0 e até 100.",
+  "unavailable": "Essa configuração ultrapassaria 100%. Tente um DPI maior.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copyEdpi": "Copiar eDPI",
+  "copyMatch": "Copiar nova sensibilidade",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

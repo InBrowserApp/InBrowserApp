@@ -1,0 +1,22 @@
+{
+  "settings": "滑鼠設定",
+  "dpi": "目前 DPI",
+  "sensitivity": "遊戲內靈敏度",
+  "format": "靈敏度格式",
+  "number": "倍率",
+  "percent": "百分比",
+  "target": "新 DPI（選填）",
+  "results": "結果",
+  "match": "新 DPI 下的靈敏度",
+  "hint": "請使用相同遊戲和瞄準模式。不同遊戲的靈敏度尺度不同。",
+  "missing": "請輸入目前 DPI 和靈敏度。",
+  "positive": "請輸入大於零的數字。",
+  "limit": "請輸入大於 0 且不超過 100 的百分比。",
+  "unavailable": "此設定會超過 100%。請嘗試更高的 DPI。",
+  "clear": "清除",
+  "example": "載入範例",
+  "copyEdpi": "複製 eDPI",
+  "copyMatch": "複製新靈敏度",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

@@ -1,0 +1,22 @@
+{
+  "settings": "Ajustes del ratón",
+  "dpi": "DPI actual",
+  "sensitivity": "Sensibilidad en el juego",
+  "format": "Formato de sensibilidad",
+  "number": "Multiplicador",
+  "percent": "Porcentaje",
+  "target": "DPI nuevo (opcional)",
+  "results": "Resultados",
+  "match": "Sensibilidad con el DPI nuevo",
+  "hint": "Usa el mismo juego y modo de apuntado. Las escalas de sensibilidad varían entre juegos.",
+  "missing": "Introduce el DPI actual y la sensibilidad.",
+  "positive": "Introduce un número mayor que cero.",
+  "limit": "Introduce un porcentaje superior a 0 y hasta 100.",
+  "unavailable": "Este ajuste superaría el 100 %. Prueba un DPI más alto.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copyEdpi": "Copiar eDPI",
+  "copyMatch": "Copiar nueva sensibilidad",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

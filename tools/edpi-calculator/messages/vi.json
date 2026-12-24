@@ -1,0 +1,22 @@
+{
+  "settings": "Cài đặt chuột",
+  "dpi": "DPI hiện tại",
+  "sensitivity": "Độ nhạy trong trò chơi",
+  "format": "Định dạng độ nhạy",
+  "number": "Hệ số",
+  "percent": "Phần trăm",
+  "target": "DPI mới (tùy chọn)",
+  "results": "Kết quả",
+  "match": "Độ nhạy ở DPI mới",
+  "hint": "Dùng cùng trò chơi và chế độ ngắm. Thang độ nhạy khác nhau giữa các trò chơi.",
+  "missing": "Nhập DPI và độ nhạy hiện tại.",
+  "positive": "Nhập số lớn hơn 0.",
+  "limit": "Nhập phần trăm lớn hơn 0 và không quá 100.",
+  "unavailable": "Thiết lập này sẽ vượt quá 100%. Hãy thử DPI cao hơn.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copyEdpi": "Sao chép eDPI",
+  "copyMatch": "Sao chép độ nhạy mới",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

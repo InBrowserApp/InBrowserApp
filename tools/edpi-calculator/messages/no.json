@@ -1,0 +1,22 @@
+{
+  "settings": "Museinnstillinger",
+  "dpi": "Gjeldende DPI",
+  "sensitivity": "Følsomhet i spillet",
+  "format": "Følsomhetsformat",
+  "number": "Multiplikator",
+  "percent": "Prosent",
+  "target": "Ny DPI (valgfritt)",
+  "results": "Resultater",
+  "match": "Følsomhet ved ny DPI",
+  "hint": "Bruk samme spill og siktemodus. Følsomhetsskalaer varierer mellom spill.",
+  "missing": "Skriv inn gjeldende DPI og følsomhet.",
+  "positive": "Skriv inn et tall større enn null.",
+  "limit": "Skriv inn en prosent over 0 og opptil 100.",
+  "unavailable": "Denne innstillingen ville overstige 100 %. Prøv høyere DPI.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copyEdpi": "Kopier eDPI",
+  "copyMatch": "Kopier ny følsomhet",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

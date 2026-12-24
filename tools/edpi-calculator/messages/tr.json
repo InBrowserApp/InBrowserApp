@@ -1,0 +1,22 @@
+{
+  "settings": "Fare ayarları",
+  "dpi": "Mevcut DPI",
+  "sensitivity": "Oyun içi hassasiyet",
+  "format": "Hassasiyet biçimi",
+  "number": "Çarpan",
+  "percent": "Yüzde",
+  "target": "Yeni DPI (isteğe bağlı)",
+  "results": "Sonuçlar",
+  "match": "Yeni DPI’da hassasiyet",
+  "hint": "Aynı oyun ve nişan modunu kullanın. Hassasiyet ölçekleri oyunlar arasında değişir.",
+  "missing": "Mevcut DPI ve hassasiyeti girin.",
+  "positive": "Sıfırdan büyük sayı girin.",
+  "limit": "0’dan büyük, 100’e kadar yüzde girin.",
+  "unavailable": "Bu ayar %100’ü aşar. Daha yüksek DPI deneyin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copyEdpi": "eDPI kopyala",
+  "copyMatch": "Yeni hassasiyeti kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

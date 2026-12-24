@@ -1,0 +1,22 @@
+{
+  "settings": "마우스 설정",
+  "dpi": "현재 DPI",
+  "sensitivity": "게임 내 감도",
+  "format": "감도 형식",
+  "number": "배율",
+  "percent": "백분율",
+  "target": "새 DPI (선택 사항)",
+  "results": "결과",
+  "match": "새 DPI에서의 감도",
+  "hint": "같은 게임과 조준 모드에서 사용하세요. 감도 척도는 게임마다 다릅니다.",
+  "missing": "현재 DPI와 감도를 입력하세요.",
+  "positive": "0보다 큰 숫자를 입력하세요.",
+  "limit": "0보다 크고 100 이하인 백분율을 입력하세요.",
+  "unavailable": "이 설정은 100%를 초과합니다. 더 높은 DPI를 사용해 보세요.",
+  "clear": "지우기",
+  "example": "예시 불러오기",
+  "copyEdpi": "eDPI 복사",
+  "copyMatch": "새 감도 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

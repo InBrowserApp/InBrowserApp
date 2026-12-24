@@ -1,0 +1,22 @@
+{
+  "settings": "Tetapan tetikus",
+  "dpi": "DPI semasa",
+  "sensitivity": "Sensitiviti dalam permainan",
+  "format": "Format sensitiviti",
+  "number": "Pengganda",
+  "percent": "Peratusan",
+  "target": "DPI baharu (pilihan)",
+  "results": "Hasil",
+  "match": "Sensitiviti pada DPI baharu",
+  "hint": "Gunakan permainan dan mod sasaran yang sama. Skala sensitiviti berbeza antara permainan.",
+  "missing": "Masukkan DPI dan sensitiviti semasa.",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "limit": "Masukkan peratus melebihi 0 hingga 100.",
+  "unavailable": "Tetapan ini akan melebihi 100%. Cuba DPI lebih tinggi.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copyEdpi": "Salin eDPI",
+  "copyMatch": "Salin sensitiviti baharu",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
