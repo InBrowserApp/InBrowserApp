@@ -12,7 +12,7 @@ type Frame = {
   canvas: HTMLCanvasElement | null
 }
 
-function PreviewPage({
+export function PreviewPage({
   pdf,
   page,
   label,
@@ -21,7 +21,7 @@ function PreviewPage({
   pdf?: PDFDocumentProxy
   page: number
   label: string
-  m: Messages
+  m: Pick<Messages, "previewError">
 }) {
   const [frame, setFrame] = useState<Frame>()
   const current =

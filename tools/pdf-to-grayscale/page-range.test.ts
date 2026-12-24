@@ -18,3 +18,9 @@ it.each(["0–2", "4–2", "1e3", "1.5", ",1", "1,", "2–8"])(
   "rejects invalid or out-of-range pages in %s",
   (value) => expect(parseRange(value, 7, "en")).toBeNull()
 )
+
+it("bounds work by distinct pages only when a limit is requested", () => {
+  expect(parseRange("1-100,2-100", 1000, "en", 100)).toHaveLength(100)
+  expect(parseRange("1-10000000", 10000000, "en", 100)).toBe("tooMany")
+  expect(parseRange("1-101", 101, "en")).toHaveLength(101)
+})

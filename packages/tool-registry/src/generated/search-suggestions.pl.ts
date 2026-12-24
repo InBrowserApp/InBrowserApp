@@ -3669,6 +3669,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Konwerter PDF na TIFF",
+    slug: "pdf-to-tiff-converter",
+  },
+  {
+    category: "pdf",
     name: "Przeglądarka PDF",
     slug: "pdf-viewer",
   },

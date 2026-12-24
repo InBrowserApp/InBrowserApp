@@ -3669,6 +3669,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFをTIFFに変換",
+    slug: "pdf-to-tiff-converter",
+  },
+  {
+    category: "pdf",
     name: "PDF ビューアー",
     slug: "pdf-viewer",
   },

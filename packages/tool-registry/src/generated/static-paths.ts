@@ -67438,6 +67438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-to-tiff-converter",
+    language: "ar",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "de",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "en",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "es",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "fr",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "he",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "hi",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "id",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "it",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "ja",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "ko",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "ms",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "nl",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "no",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "pl",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "pt",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "ru",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "sv",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "th",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "tr",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "vi",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-to-tiff-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-viewer",
     language: "ar",
   },

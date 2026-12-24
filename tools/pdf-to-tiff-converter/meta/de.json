@@ -1,0 +1,4 @@
+{
+  "name": "PDF in TIFF umwandeln",
+  "description": "Wandle ein PDF im Browser in ein mehrseitiges TIFF um. Wähle Seiten, prüfe die erste und wähle 100 bis 300 DPI für ein verlustfrei komprimiertes Farb-TIFF."
+}

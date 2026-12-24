@@ -5,6 +5,8 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
+    "./page-range": "./page-range.ts",
+    "./preview": "./preview.tsx",
     "./page": "./index.astro"
   },
   "dependencies": {

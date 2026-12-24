@@ -9,7 +9,19 @@ export function parseRange(
   raw: string,
   total: number,
   locale: string
-): number[] | null {
+): number[] | null
+export function parseRange(
+  raw: string,
+  total: number,
+  locale: string,
+  limit: number
+): number[] | null | "tooMany"
+export function parseRange(
+  raw: string,
+  total: number,
+  locale: string,
+  limit = Infinity
+) {
   const input = raw.normalize("NFKC").trim()
   if (!input) return []
 
@@ -32,7 +44,10 @@ export function parseRange(
     ) {
       return null
     }
-    for (let page = start; page <= end; page++) result.add(page)
+    for (let page = start; page <= end; page++) {
+      result.add(page)
+      if (result.size > limit) return "tooMany"
+    }
   }
 
   return [...result].sort((a, b) => a - b)
