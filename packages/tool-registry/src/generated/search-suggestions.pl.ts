@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Upiększ zrzut ekranu",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Zbiorcza anonimizacja zrzutów ekranu",
     slug: "screenshot-redactor",
   },

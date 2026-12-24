@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Làm đẹp ảnh chụp màn hình",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Che thông tin trên ảnh chụp màn hình hàng loạt",
     slug: "screenshot-redactor",
   },

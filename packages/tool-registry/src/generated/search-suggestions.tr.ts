@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ekran Görüntüsü Güzelleştirici",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Ekran Görüntülerinde Toplu Bilgi Gizleme",
     slug: "screenshot-redactor",
   },

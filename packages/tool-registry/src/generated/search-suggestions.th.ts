@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ตกแต่งภาพหน้าจอ",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "ปิดบังข้อมูลในภาพหน้าจอหลายภาพพร้อมกัน",
     slug: "screenshot-redactor",
   },

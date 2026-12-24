@@ -114242,6 +114242,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "screenshot-beautifier",
+    category: "image",
+    icon: "sparkles",
+    tags: [
+      "screenshot beautifier",
+      "screenshot editor",
+      "screenshot background",
+      "gradient background",
+      "rounded corners",
+      "drop shadow",
+      "padding",
+      "screenshot mockup",
+    ],
+    locales: {
+      ar: {
+        name: "تجميل لقطات الشاشة",
+        description:
+          "ألصق لقطة شاشة وأضف خلفية متدرجة أو ثابتة أو شفافة، واضبط المساحة والزوايا والظل، ثم انسخ PNG أو نزّله.",
+      },
+      de: {
+        name: "Screenshot gestalten",
+        description:
+          "Füge einem Screenshot einen Verlauf, einfarbigen oder transparenten Hintergrund hinzu und passe Abstand, Ecken und Schatten an.",
+      },
+      en: {
+        name: "Screenshot Beautifier",
+        description:
+          "Paste a screenshot, add a gradient, solid or transparent background, and adjust padding, rounded corners and shadow. Copy or download a PNG in your browser.",
+      },
+      es: {
+        name: "Mejorar capturas de pantalla",
+        description:
+          "Pega una captura, añade un fondo degradado, uniforme o transparente y ajusta el margen, las esquinas y la sombra. Copia o descarga un PNG en el navegador.",
+      },
+      fr: {
+        name: "Embellir une capture d’écran",
+        description:
+          "Collez une capture, ajoutez un fond dégradé, uni ou transparent et ajustez la marge, les coins arrondis et l’ombre. Copiez ou téléchargez un PNG dans votre navigateur.",
+      },
+      he: {
+        name: "עיצוב צילומי מסך",
+        description:
+          "הדביקו צילום מסך, הוסיפו רקע מדורג, אחיד או שקוף והתאימו ריווח, פינות מעוגלות וצל. העתיקו או הורידו PNG.",
+      },
+      hi: {
+        name: "स्क्रीनशॉट सुंदर बनाएँ",
+        description:
+          "स्क्रीनशॉट चिपकाएँ, ग्रेडिएंट, एक रंग या पारदर्शी पृष्ठभूमि जोड़ें और जगह, गोल कोने व छाया समायोजित करके PNG कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Percantik Tangkapan Layar",
+        description:
+          "Tempel tangkapan layar, tambahkan latar gradien, solid atau transparan, atur ruang tepi, sudut dan bayangan, lalu salin atau unduh PNG.",
+      },
+      it: {
+        name: "Migliora schermate",
+        description:
+          "Incolla una schermata, aggiungi uno sfondo sfumato, uniforme o trasparente e regola margine, angoli arrotondati e ombra. Copia o scarica un PNG nel browser.",
+      },
+      ja: {
+        name: "スクリーンショット美化ツール",
+        description:
+          "スクリーンショットを貼り付け、グラデーション、単色、透明の背景を追加。余白、角丸、影を調整してPNGをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "스크린샷 꾸미기",
+        description:
+          "스크린샷을 붙여 넣고 그라데이션, 단색 또는 투명 배경을 추가하세요. 여백, 둥근 모서리와 그림자를 조절하고 PNG를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Cantikkan Tangkapan Skrin",
+        description:
+          "Tampal tangkapan skrin, tambah latar kecerunan, warna padu atau telus, laraskan ruang tepi, penjuru dan bayang, lalu salin atau muat turun PNG.",
+      },
+      nl: {
+        name: "Screenshot opmaken",
+        description:
+          "Geef een schermafbeelding een verloop, effen of transparante achtergrond en pas ruimte, afgeronde hoeken en schaduw aan.",
+      },
+      no: {
+        name: "Gjør skjermbildet finere",
+        description:
+          "Legg til en gradient, ensfarget eller gjennomsiktig bakgrunn og juster marg, avrundede hjørner og skygge.",
+      },
+      pl: {
+        name: "Upiększ zrzut ekranu",
+        description:
+          "Dodaj gradient, jednolite lub przezroczyste tło oraz dostosuj margines, zaokrąglenie rogów i cień.",
+      },
+      pt: {
+        name: "Melhorar captura de tela",
+        description:
+          "Cole uma captura, adicione fundo em degradê, sólido ou transparente e ajuste margem, cantos arredondados e sombra. Copie ou baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Оформление скриншота",
+        description:
+          "Добавьте градиентный, однотонный или прозрачный фон и настройте отступ, скругление углов и тень.",
+      },
+      sv: {
+        name: "Gör skärmbilden snyggare",
+        description:
+          "Lägg till en tonad, enfärgad eller transparent bakgrund och justera marginal, rundade hörn och skugga.",
+      },
+      th: {
+        name: "ตกแต่งภาพหน้าจอ",
+        description:
+          "วางภาพหน้าจอ เพิ่มพื้นหลังไล่สี สีพื้น หรือโปร่งใส ปรับระยะขอบ มุมโค้ง และเงา แล้วคัดลอกหรือดาวน์โหลด PNG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Ekran Görüntüsü Güzelleştirici",
+        description:
+          "Ekran görüntüsü yapıştırın, geçişli, düz veya saydam arka plan ekleyin; kenar boşluğunu, köşeleri ve gölgeyi ayarlayın. Tarayıcıda PNG kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Làm đẹp ảnh chụp màn hình",
+        description:
+          "Dán ảnh chụp màn hình, thêm nền chuyển màu, đơn sắc hoặc trong suốt, chỉnh khoảng đệm, góc bo và bóng. Sao chép hoặc tải PNG trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "截图美化工具",
+        description:
+          "粘贴截图，添加渐变、纯色或透明背景，调整留白、圆角和阴影，在浏览器中复制或下载 PNG。",
+      },
+      "zh-TW": {
+        name: "截圖美化工具",
+        description:
+          "貼上截圖，加入漸層、純色或透明背景，調整留白、圓角和陰影，在瀏覽器中複製或下載 PNG。",
+      },
+    },
+  },
+  {
     slug: "screenshot-redactor",
     category: "image",
     icon: "scan-text",

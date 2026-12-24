@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "تجميل لقطات الشاشة",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "إخفاء المعلومات في لقطات الشاشة دفعة واحدة",
     slug: "screenshot-redactor",
   },

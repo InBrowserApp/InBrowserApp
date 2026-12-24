@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Embellir une capture d’écran",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Masquage de données dans les captures d’écran par lots",
     slug: "screenshot-redactor",
   },

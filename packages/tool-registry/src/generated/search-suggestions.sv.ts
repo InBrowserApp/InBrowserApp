@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Gör skärmbilden snyggare",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Maskera flera skärmbilder",
     slug: "screenshot-redactor",
   },
