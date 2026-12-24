@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "spreadsheet",
+    name: "Draaitabel maken",
+    slug: "pivot-table-generator",
+  },
+  {
     category: "image",
     name: "Pixelart- en animatie-editor",
     slug: "pixel-art-editor",

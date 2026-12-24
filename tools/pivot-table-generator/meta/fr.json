@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de tableau croisé dynamique",
+  "description": "Créez un tableau croisé dynamique à partir de CSV, TSV ou cellules collées. Regroupez lignes et colonnes, calculez sommes, nombres et moyennes, puis copiez ou téléchargez le résumé."
+}

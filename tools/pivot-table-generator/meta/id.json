@@ -1,0 +1,4 @@
+{
+  "name": "Generator Tabel Pivot",
+  "description": "Buat tabel pivot dari CSV, TSV, atau sel spreadsheet yang ditempel. Kelompokkan baris dan kolom, hitung jumlah, hitungan, dan rata-rata, lalu salin atau unduh ringkasan."
+}

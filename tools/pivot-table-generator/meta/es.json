@@ -1,0 +1,4 @@
+{
+  "name": "Generador de tablas dinámicas",
+  "description": "Crea una tabla dinámica a partir de CSV, TSV o celdas pegadas. Agrupa filas y columnas, calcula sumas, recuentos y medias, y copia o descarga el resumen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Pivot-Tabellen-Generator",
+  "description": "Erstelle eine Pivot-Tabelle aus CSV, TSV oder eingefügten Tabellenzellen. Gruppiere Zeilen und Spalten, berechne Summen, Anzahlen und Mittelwerte und kopiere oder lade die Übersicht herunter."
+}

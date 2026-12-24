@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "spreadsheet",
+    name: "피벗 테이블 생성기",
+    slug: "pivot-table-generator",
+  },
+  {
     category: "image",
     name: "픽셀 아트 및 애니메이션 편집기",
     slug: "pixel-art-editor",

@@ -68910,6 +68910,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pivot-table-generator",
+    language: "ar",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "de",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "en",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "es",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "fr",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "he",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "hi",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "id",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "it",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "ja",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "ko",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "ms",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "nl",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "no",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "pl",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "pt",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "ru",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "sv",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "th",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "tr",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "vi",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pivot-table-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "pixel-art-editor",
     language: "ar",
   },

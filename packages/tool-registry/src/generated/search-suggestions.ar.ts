@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "spreadsheet",
+    name: "مولّد الجداول المحورية",
+    slug: "pivot-table-generator",
+  },
+  {
     category: "image",
     name: "محرّر فن البكسل والرسوم المتحركة",
     slug: "pixel-art-editor",

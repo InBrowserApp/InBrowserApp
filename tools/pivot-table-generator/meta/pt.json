@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de tabela dinâmica",
+  "description": "Crie uma tabela dinâmica a partir de CSV, TSV ou células coladas. Agrupe linhas e colunas, calcule somas, contagens e médias e copie ou baixe o resumo."
+}

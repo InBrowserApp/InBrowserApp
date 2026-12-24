@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "spreadsheet",
+    name: "Penjana Jadual Pangsi",
+    slug: "pivot-table-generator",
+  },
+  {
     category: "image",
     name: "Penyunting Seni Piksel dan Animasi",
     slug: "pixel-art-editor",

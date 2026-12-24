@@ -1,0 +1,4 @@
+{
+  "name": "Pivottabellgenerator",
+  "description": "Lag en pivottabell fra CSV, TSV eller innlimte regnearkceller. Grupper rader og kolonner, beregn summer, antall og gjennomsnitt og kopier eller last ned sammendraget."
+}
