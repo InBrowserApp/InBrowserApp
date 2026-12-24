@@ -16,7 +16,7 @@
   "summary": "שורות: {rows} · עמודות: {columns}",
   "code": "Markdown",
   "copy": "העתקת Markdown",
-  "download": "הורדת .md",
+  "download": "הורדת ⁦.md⁩",
   "empty": "הדביקו JSON או טענו דוגמה להצגת הטבלה.",
   "noColumns": "הוסיפו לפחות שדה אחד לאובייקטים."
 }

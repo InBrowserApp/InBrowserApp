@@ -85,3 +85,23 @@ test("does not leave stale exports on file errors or replace pasted data with a 
   })
   await screen.findByText("Coffee")
 })
+test("renders URLs literally even inside compact JSON", () => {
+  const url = "https://www.example.org/a_b?a=1&b=2"
+  const nested = { site: "www.example.org/a_b?a=1&b=2" }
+  const md = convert(JSON.stringify([{ url, nested }]), false)!.markdown!
+  const page = new DOMParser().parseFromString(
+    marked.parse(md, { async: false }),
+    "text/html"
+  )
+  expect(
+    Array.from(page.querySelectorAll("td"), (cell) => cell.textContent)
+  ).toEqual([url, JSON.stringify(nested)])
+})
+test("keeps boundary spaces in cell text", () => {
+  const md = convert('[{"key":"  A  "}]', true)!.markdown!
+  const page = new DOMParser().parseFromString(
+    marked.parse(md, { async: false }),
+    "text/html"
+  )
+  expect(page.querySelector("td")?.textContent).toBe("  A  ")
+})

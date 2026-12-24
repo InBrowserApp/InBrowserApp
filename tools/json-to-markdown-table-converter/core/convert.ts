@@ -9,6 +9,11 @@ function line(cells: string[]) {
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/[\\`*_[\]~|]/g, "\\$&")
+      // GFM autolinks would include Markdown escapes in the URL itself.
+      .replace(/\b(https?|ftp):(?=\/\/)/gi, "$1&#58;")
+      .replace(/\b(www)\./gi, "$1&#46;")
+      .replace(/^ | $/g, "&#32;")
+      .replace(/\t/g, "&#9;")
       .replace(/\r\n?|\n/g, "<br>")
   )
   return "| " + values.join(" | ") + " |"

@@ -16,7 +16,7 @@
   "summary": "الصفوف: {rows} · الأعمدة: {columns}",
   "code": "Markdown",
   "copy": "نسخ Markdown",
-  "download": "تنزيل .md",
+  "download": "تنزيل ⁦.md⁩",
   "empty": "الصق JSON أو حمّل المثال لرؤية الجدول.",
   "noColumns": "أضف حقلًا واحدًا على الأقل إلى الكائنات."
 }

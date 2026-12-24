@@ -37,41 +37,29 @@ export default function JsonToMarkdownTable({
   const [source, setSource] = useState("")
   const [expand, setExpand] = useState(true)
   const [code, setCode] = useState(false)
-  const [fileError, setFileError] = useState("")
-  const [reading, setReading] = useState(false)
+  const [status, setStatus] = useState<"reading" | "fileError" | "large">()
   const task = useTextFileImport(decode)
   function edit(text: string) {
     task.cancel()
-    setReading(false)
-    setFileError("")
+    setStatus(undefined)
     setSource(text)
   }
   function open(file: File) {
     if (file.size > limit) {
       task.cancel()
-      setReading(false)
-      setFileError(m.large)
+      setStatus("large")
       return
     }
-    setReading(true)
-    setFileError("")
-    void task.read(
-      file,
-      (text) => {
-        setSource(text)
-        setReading(false)
-      },
-      () => {
-        setReading(false)
-        setFileError(m.fileError)
-      }
-    )
+    setStatus("reading")
+    void task.read(file, edit, () => setStatus("fileError"))
   }
   const parsed = useMemo(() => convert(source, expand), [source, expand])
-  const result = !reading && !fileError && parsed?.markdown ? parsed : null
+  const reading = status === "reading"
+  const result = !status && parsed?.markdown ? parsed : null
   const table = result?.markdown ?? ""
-  const error = fileError || (!reading && parsed?.error ? m[parsed.error] : "")
-  const clear = source || fileError || reading
+  const issue = status ?? parsed?.error
+  const error = issue && issue !== "reading" ? m[issue] : ""
+  const clear = source || status
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <div className={panel}>
@@ -166,7 +154,8 @@ export default function JsonToMarkdownTable({
                 aria-label={m.code}
                 value={table}
                 spellCheck={false}
-                className="field-sizing-fixed h-72 font-mono"
+                wrap="off"
+                className="field-sizing-fixed h-72 overflow-x-auto font-mono whitespace-pre"
               />
             ) : (
               <div
