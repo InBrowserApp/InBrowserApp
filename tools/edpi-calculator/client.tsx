@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, example, type Field } from "./core/edpi"
+import { calculate, example, switchFormat, type Field } from "./core/edpi"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const panel =
@@ -18,7 +18,10 @@ export default function EdpiCalculator({
   lang: string
   messages: Messages
 }) {
-  const preset = { ...example, sensitivity: (0.4).toLocaleString(lang) }
+  const preset = {
+    ...example,
+    sensitivity: Number(example.sensitivity).toLocaleString(lang),
+  }
   const [input, set] = useState(preset)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
@@ -121,9 +124,7 @@ export default function EdpiCalculator({
             id={id + "format"}
             className="h-11 w-full min-w-0 rounded-md border border-input bg-background px-2 text-base dark:scheme-dark"
             value={input.percent ? "percent" : "number"}
-            onChange={(e) =>
-              set({ ...input, percent: e.target.value === "percent" })
-            }
+            onChange={() => set(switchFormat(input, lang))}
           >
             <option value="number">{m.number}</option>
             <option value="percent">{m.percent} (%)</option>
@@ -136,9 +137,9 @@ export default function EdpiCalculator({
         <h2 className="font-semibold">{m.results}</h2>
         {edpi ? (
           result("eDPI", edpi, m.copyEdpi)
-        ) : (
+        ) : !errors.dpi && !errors.sensitivity ? (
           <p className="rounded-lg bg-muted p-4 text-sm">{m.missing}</p>
-        )}
+        ) : null}
         {match && result(m.match, match, m.copyMatch, input.percent ? "%" : "")}
         {unavailable && (
           <p role="alert" className="text-sm text-destructive">

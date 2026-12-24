@@ -9,22 +9,41 @@ export const example = {
   target: "1600",
   percent: false,
 }
-const D = Decimal.clone({ precision: 40 })
+const D = Decimal.clone({ precision: 72 })
+
+function parse(raw: string, lang: string, key: Field) {
+  if (raw.length > 32 || /[eE]/.test(raw)) return
+  const options = { allowGrouping: key !== "sensitivity" }
+  let parsed = parseDecimalText(raw, lang, options)
+  // Game settings often use a decimal point even in comma-decimal locales.
+  if (key === "sensitivity" && parsed.kind === "invalid" && raw.includes(".")) {
+    parsed = parseDecimalText(raw, "en", options)
+  }
+  return parsed.kind === "valid" ? new D(parsed.value) : undefined
+}
+
+export function switchFormat(input: typeof example, lang: string) {
+  const percent = !input.percent
+  const n = parse(input.sensitivity.trim(), lang, "sensitivity")
+  const scaled = n?.mul(percent ? 100 : 0.01)
+  return {
+    ...input,
+    percent,
+    sensitivity: scaled
+      ? new Intl.NumberFormat(lang, {
+          useGrouping: false,
+          maximumFractionDigits: 34,
+        }).format(scaled.toFixed() as `${number}`)
+      : input.sensitivity,
+  }
+}
 
 export function calculate(input: typeof example, lang: string) {
   const errors: Partial<Record<Field, "positive" | "limit">> = {}
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
-    const parsed =
-      raw.length <= 16 && !/[eE]/.test(raw)
-        ? parseDecimalText(
-            raw,
-            key === "sensitivity" && raw.includes(".") ? "en" : lang,
-            { allowGrouping: key !== "sensitivity" }
-          )
-        : null
-    const n = parsed?.kind === "valid" ? new D(parsed.value) : null
+    const n = parse(raw, lang, key)
     const percent = input.percent && key === "sensitivity"
     if (n?.gt(0) && (!percent || n.lte(100))) return n
     errors[key] = percent ? "limit" : "positive"

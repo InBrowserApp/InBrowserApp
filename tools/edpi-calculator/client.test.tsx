@@ -1,6 +1,6 @@
 import { cleanup, render, screen, fireEvent } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
-import { calculate, example } from "./core/edpi"
+import { calculate, example, switchFormat } from "./core/edpi"
 import Tool from "./client"
 import m from "./messages/en.json"
 afterEach(() => {
@@ -65,6 +65,8 @@ test("copies individual values, clears and restores the example", () => {
   click(m.copyEdpi)
   expect(writeText).toHaveBeenCalledWith("320")
   change(m.format, "percent")
+  expect(screen.getByText("20%")).toBeTruthy()
+  expect(screen.getByText("320")).toBeTruthy()
   change(m.sensitivity + " (%)", "8")
   expect(screen.getByText("4%")).toBeTruthy()
   click(m.copyMatch)
@@ -78,4 +80,25 @@ test("copies individual values, clears and restores the example", () => {
   expect(document.activeElement).toBe(screen.getByLabelText(m.dpi))
   click(m.example)
   expect(screen.getByText("0.2")).toBeTruthy()
+})
+
+test("preserves sensitivity across format changes, even above 100%", () => {
+  for (const sensitivity of ["", "bad", "1,5", "0,00000000000000125"]) {
+    const start = { ...example, sensitivity }
+    const percent = switchFormat(start, "de")
+    if (sensitivity === "1,5") expect(percent.sensitivity).toBe("150")
+    expect(switchFormat(percent, "de")).toEqual(start)
+  }
+  expect(
+    run({ dpi: "८००", sensitivity: "०.४", target: "१६००" }, "hi")
+  ).toMatchObject({ edpi: "320", match: "0.2" })
+})
+test("distinguishes invalid values from missing input", () => {
+  render(<Tool lang="en" messages={m} />)
+  for (const key of ["dpi", "sensitivity"] as const) {
+    const input = screen.getByLabelText(m[key])
+    fireEvent.change(input, { target: { value: "0" } })
+    expect(screen.queryByText(m.missing)).toBeNull()
+    fireEvent.change(input, { target: { value: example[key] } })
+  }
 })
