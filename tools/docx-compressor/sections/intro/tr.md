@@ -4,7 +4,7 @@ Bir `.docx` dosyası seçin, görüntü kalitesini belirleyin ve sıkıştırmay
 
 ## Hangi görüntü kalitesini kullanmalıyım?
 
-**Dengeli** en uzun kenarı 1920 piksel ile sınırlar. Örneğin 4000 × 3000 fotoğraf 1920 × 1440 olur. **Yüksek kalite** daha fazla ayrıntı için 2560 piksele izin verir. **Daha küçük dosya** daha hafif ekler için en fazla 1280 piksel kullanır. Ön ayarlar JPEG kalitesini de ayarlar. Küçük resimler hiçbir zaman büyütülmez. PNG saydamlığı korunur.
+**Dengeli** en uzun kenarı 1920 piksel ile sınırlar. Örneğin 4000 × 3000 fotoğraf 1920 × 1440 olur. **Yüksek kalite** daha fazla ayrıntı için 2560 piksele izin verir. **Daha küçük dosya** daha hafif ekler için en fazla 1280 piksel kullanır. Ön ayarlar JPEG kalitesini de ayarlar. Küçük resimler hiçbir zaman büyütülmez. PNG saydamlığı korunur. Bu boyutlar yalnızca yeniden boyutlandırılan resimler için geçerlidir. 40 megapikseli veya 64 MiB’ı aşan, EXIF döndürmesi olan ve değiştirilmesi boyutu küçültmeyen resimler değiştirilmez.
 
 Yeniden sıkıştırma ekran görüntülerindeki ve taramalardaki küçük yazıları yumuşatabilir. Orijinali saklayın ve göndermeden önce sonucu [Word görüntüleyicide](../microsoft-word-viewer/) inceleyin.
 

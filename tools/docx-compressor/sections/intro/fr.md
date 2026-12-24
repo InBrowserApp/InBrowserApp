@@ -4,7 +4,7 @@ Choisissez un fichier `.docx`, sélectionnez une qualité d’image et lancez la
 
 ## Quelle qualité d’image choisir ?
 
-**Équilibrée** limite le côté le plus long à 1920 pixels. Par exemple, une photo de 4000 × 3000 devient 1920 × 1440. **Haute qualité** permet jusqu’à 2560 pixels pour plus de détails. **Fichier plus petit** utilise jusqu’à 1280 pixels pour des pièces jointes plus légères. Les préréglages ajustent aussi la qualité JPEG. Les petites images ne sont jamais agrandies. La transparence PNG est conservée.
+**Équilibrée** limite le côté le plus long à 1920 pixels. Par exemple, une photo de 4000 × 3000 devient 1920 × 1440. **Haute qualité** permet jusqu’à 2560 pixels pour plus de détails. **Fichier plus petit** utilise jusqu’à 1280 pixels pour des pièces jointes plus légères. Les préréglages ajustent aussi la qualité JPEG. Les petites images ne sont jamais agrandies. La transparence PNG est conservée. Ces dimensions ne concernent que les images redimensionnées. Les images de plus de 40 mégapixels ou 64 Mio, celles avec une rotation EXIF et celles dont le remplacement ne réduit pas la taille restent inchangées.
 
 La recompression peut adoucir les petits caractères des captures et numérisations. Conservez l’original et vérifiez le résultat dans la [visionneuse Word](../microsoft-word-viewer/) avant l’envoi.
 

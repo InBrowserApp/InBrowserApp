@@ -4,7 +4,7 @@ Scegli un file `.docx`, seleziona una qualità immagine e avvia la compressione.
 
 ## Quale qualità immagine usare?
 
-**Bilanciata** limita il lato più lungo a 1920 pixel. Ad esempio, una foto di 4000 × 3000 diventa 1920 × 1440. **Alta qualità** consente fino a 2560 pixel per più dettagli. **File più piccolo** usa fino a 1280 pixel per allegati più leggeri. I preset regolano anche la qualità JPEG. Le immagini piccole non vengono mai ingrandite. La trasparenza PNG è conservata.
+**Bilanciata** limita il lato più lungo a 1920 pixel. Ad esempio, una foto di 4000 × 3000 diventa 1920 × 1440. **Alta qualità** consente fino a 2560 pixel per più dettagli. **File più piccolo** usa fino a 1280 pixel per allegati più leggeri. I preset regolano anche la qualità JPEG. Le immagini piccole non vengono mai ingrandite. La trasparenza PNG è conservata. Queste dimensioni valgono solo per le immagini ridimensionate. Le immagini oltre 40 megapixel o 64 MiB, con rotazione EXIF o il cui sostituto non riduce le dimensioni restano invariate.
 
 La ricompressione può rendere meno nitidi i caratteri piccoli in schermate e scansioni. Conserva l’originale e controlla il risultato nel [visualizzatore Word](../microsoft-word-viewer/) prima di inviarlo.
 

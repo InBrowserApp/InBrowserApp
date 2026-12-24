@@ -4,7 +4,7 @@ Välj en `.docx`-fil, välj bildkvalitet och starta komprimeringen. Jämför sto
 
 ## Vilken bildkvalitet ska jag välja?
 
-**Balanserad** begränsar längsta sidan till 1920 pixlar. Ett foto på 4000 × 3000 blir exempelvis 1920 × 1440. **Hög kvalitet** tillåter upp till 2560 pixlar för mer detalj. **Mindre fil** använder upp till 1280 pixlar för lättare bilagor. Förinställningarna justerar även JPEG-kvaliteten. Små bilder förstoras aldrig. PNG-transparens bevaras.
+**Balanserad** begränsar längsta sidan till 1920 pixlar. Ett foto på 4000 × 3000 blir exempelvis 1920 × 1440. **Hög kvalitet** tillåter upp till 2560 pixlar för mer detalj. **Mindre fil** använder upp till 1280 pixlar för lättare bilagor. Förinställningarna justerar även JPEG-kvaliteten. Små bilder förstoras aldrig. PNG-transparens bevaras. Storlekarna gäller bara bilder som storleksändras. Bilder över 40 megapixlar eller 64 MiB, bilder med EXIF-rotation och ersättningar som inte minskar storleken lämnas oförändrade.
 
 Omkomprimering kan göra liten text i skärmbilder och skanningar mindre skarp. Behåll originalet och granska resultatet i [Word-visaren](../microsoft-word-viewer/) före skickning.
 

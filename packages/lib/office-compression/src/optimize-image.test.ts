@@ -32,7 +32,8 @@ it("keeps small PNGs, scales larger ones proportionally and releases bitmaps", a
     drawImage = vi.fn()
   const output = new Blob(["png"], { type: "image/png" })
   const bitmap = { width: 2000, height: 1000, close }
-  vi.stubGlobal("createImageBitmap", async () => bitmap)
+  const create = vi.fn(async () => bitmap)
+  vi.stubGlobal("createImageBitmap", create)
   vi.stubGlobal(
     "OffscreenCanvas",
     class {
@@ -47,7 +48,10 @@ it("keeps small PNGs, scales larger ones proportionally and releases bitmaps", a
   vi.mocked(orientation).mockResolvedValue(1)
   const source = png(2000, 1000)
   expect(await optimizeImage(source, "image/png", "high")).toBeNull()
+  expect(create).not.toHaveBeenCalled()
+  expect(orientation).not.toHaveBeenCalled()
   expect(await optimizeImage(source, "image/png", "small")).toBe(output)
   expect(drawImage).toHaveBeenCalledWith(bitmap, 0, 0, 1280, 640)
-  expect(close).toHaveBeenCalledTimes(2)
+  expect(create).toHaveBeenCalledTimes(1)
+  expect(close).toHaveBeenCalledTimes(1)
 })

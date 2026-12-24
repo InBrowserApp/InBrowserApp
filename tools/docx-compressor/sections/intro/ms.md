@@ -4,7 +4,7 @@ Pilih fail `.docx`, pilih kualiti imej dan mulakan pemampatan. Bandingkan saiz d
 
 ## Kualiti imej mana patut digunakan?
 
-**Seimbang** mengehadkan sisi terpanjang kepada 1920 piksel. Contohnya foto 4000 × 3000 menjadi 1920 × 1440. **Kualiti tinggi** membenarkan sehingga 2560 piksel untuk lebih butiran. **Fail lebih kecil** menggunakan sehingga 1280 piksel untuk lampiran lebih ringan. Pratetap juga melaraskan kualiti JPEG. Gambar kecil tidak pernah dibesarkan. Ketelusan PNG dikekalkan.
+**Seimbang** mengehadkan sisi terpanjang kepada 1920 piksel. Contohnya foto 4000 × 3000 menjadi 1920 × 1440. **Kualiti tinggi** membenarkan sehingga 2560 piksel untuk lebih butiran. **Fail lebih kecil** menggunakan sehingga 1280 piksel untuk lampiran lebih ringan. Pratetap juga melaraskan kualiti JPEG. Gambar kecil tidak pernah dibesarkan. Ketelusan PNG dikekalkan. Saiz ini hanya terpakai kepada gambar yang diubah saiznya. Gambar melebihi 40 megapiksel atau 64 MiB, gambar dengan putaran EXIF dan penggantian yang tidak mengurangkan saiz dibiarkan tanpa perubahan.
 
 Pemampatan semula boleh melembutkan tulisan halus dalam tangkap layar dan imbasan. Simpan fail asal dan semak hasil dalam [pemapar Word](../microsoft-word-viewer/) sebelum menghantarnya.
 

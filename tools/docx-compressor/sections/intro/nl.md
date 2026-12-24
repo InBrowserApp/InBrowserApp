@@ -4,7 +4,7 @@ Kies een `.docx`-bestand, selecteer een afbeeldingskwaliteit en start de compres
 
 ## Welke afbeeldingskwaliteit kies ik?
 
-**Evenwichtig** beperkt de langste zijde tot 1920 pixels. Een foto van 4000 × 3000 wordt bijvoorbeeld 1920 × 1440. **Hoge kwaliteit** staat maximaal 2560 pixels toe voor meer detail. **Kleiner bestand** gebruikt maximaal 1280 pixels voor lichtere bijlagen. De instellingen passen ook JPEG-kwaliteit aan. Kleine afbeeldingen worden nooit vergroot. PNG-transparantie blijft behouden.
+**Evenwichtig** beperkt de langste zijde tot 1920 pixels. Een foto van 4000 × 3000 wordt bijvoorbeeld 1920 × 1440. **Hoge kwaliteit** staat maximaal 2560 pixels toe voor meer detail. **Kleiner bestand** gebruikt maximaal 1280 pixels voor lichtere bijlagen. De instellingen passen ook JPEG-kwaliteit aan. Kleine afbeeldingen worden nooit vergroot. PNG-transparantie blijft behouden. Deze afmetingen gelden alleen voor afbeeldingen die worden verkleind. Afbeeldingen boven 40 megapixels of 64 MiB, afbeeldingen met EXIF-rotatie en vervangingen die geen ruimte besparen blijven ongewijzigd.
 
 Opnieuw comprimeren kan kleine tekst in schermafbeeldingen en scans minder scherp maken. Bewaar het origineel en controleer het resultaat vóór verzending in de [Word-viewer](../microsoft-word-viewer/).
 

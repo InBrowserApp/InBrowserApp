@@ -139,11 +139,7 @@ export function OfficeCompressor({
         accept={"." + format}
         formats={"." + format}
         icon={FileText}
-        labels={{
-          chooseFile: m.chooseFile,
-          changeFile: m.changeFile,
-          dropHint: m.dropHint,
-        }}
+        labels={m}
         onFile={select}
       />
       <fieldset className="min-w-0">

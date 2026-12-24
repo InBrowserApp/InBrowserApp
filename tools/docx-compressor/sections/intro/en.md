@@ -6,6 +6,8 @@ Choose a `.docx` file, select an image quality and start compression. Compare th
 
 **Balanced** limits the longest side to 1920 pixels. For example, a 4000 × 3000 photo becomes 1920 × 1440. **High quality** allows up to 2560 pixels for more detail. **Smaller file** uses up to 1280 pixels for lighter attachments. The presets also adjust JPEG quality. Small pictures are never enlarged. PNG transparency is preserved.
 
+These limits apply to resized pictures. Images over 40 megapixels or 64 MiB, pictures with EXIF rotation and images that would save no space stay unchanged.
+
 Recompression can soften fine print in screenshots and scans. Keep your original and review the result in the [Word viewer](../microsoft-word-viewer/) before sending it.
 
 ## Why is my DOCX still large?

@@ -4,7 +4,7 @@ Wybierz plik `.docx`, jakość obrazów i rozpocznij kompresję. Porównaj rozmi
 
 ## Jaką jakość obrazu wybrać?
 
-**Zrównoważona** ogranicza dłuższy bok do 1920 pikseli. Na przykład zdjęcie 4000 × 3000 staje się 1920 × 1440. **Wysoka jakość** dopuszcza do 2560 pikseli dla większej liczby szczegółów. **Mniejszy plik** używa do 1280 pikseli dla lżejszych załączników. Ustawienia zmieniają też jakość JPEG. Małe obrazy nigdy nie są powiększane. Przezroczystość PNG zostaje zachowana.
+**Zrównoważona** ogranicza dłuższy bok do 1920 pikseli. Na przykład zdjęcie 4000 × 3000 staje się 1920 × 1440. **Wysoka jakość** dopuszcza do 2560 pikseli dla większej liczby szczegółów. **Mniejszy plik** używa do 1280 pikseli dla lżejszych załączników. Ustawienia zmieniają też jakość JPEG. Małe obrazy nigdy nie są powiększane. Przezroczystość PNG zostaje zachowana. Rozmiary dotyczą tylko obrazów, których wymiary są zmieniane. Obrazy powyżej 40 megapikseli lub 64 MiB, obrazy z obrotem EXIF oraz zamienniki, które nie zmniejszają rozmiaru, pozostają bez zmian.
 
 Ponowna kompresja może zmniejszyć czytelność drobnego druku na zrzutach i skanach. Zachowaj oryginał i sprawdź wynik w [przeglądarce Word](../microsoft-word-viewer/) przed wysłaniem.
 

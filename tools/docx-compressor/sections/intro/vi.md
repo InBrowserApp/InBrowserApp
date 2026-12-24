@@ -4,7 +4,7 @@ Chọn tệp `.docx`, chọn chất lượng ảnh và bắt đầu nén. So sá
 
 ## Nên dùng chất lượng ảnh nào?
 
-Cân bằng giới hạn cạnh dài nhất ở 1920 pixel. Ví dụ ảnh 4000 × 3000 thành 1920 × 1440. Chất lượng cao cho phép tối đa 2560 pixel để giữ chi tiết; Tệp nhỏ hơn dùng tối đa 1280 pixel để giảm dung lượng đính kèm. Các thiết lập cũng điều chỉnh chất lượng JPEG. Ảnh nhỏ không bị phóng lớn và độ trong suốt PNG được giữ.
+Cân bằng giới hạn cạnh dài nhất ở 1920 pixel. Ví dụ ảnh 4000 × 3000 thành 1920 × 1440. Chất lượng cao cho phép tối đa 2560 pixel để giữ chi tiết; Tệp nhỏ hơn dùng tối đa 1280 pixel để giảm dung lượng đính kèm. Các thiết lập cũng điều chỉnh chất lượng JPEG. Ảnh nhỏ không bị phóng lớn và độ trong suốt PNG được giữ. Các kích thước này chỉ áp dụng cho ảnh được thay đổi kích thước. Ảnh vượt 40 megapixel hoặc 64 MiB, có thông tin xoay EXIF, hoặc có bản thay thế không nhỏ hơn sẽ được giữ nguyên.
 
 Nén lại có thể làm mờ chữ nhỏ trong ảnh chụp màn hình và bản quét. Hãy giữ bản gốc và kiểm tra kết quả trong [trình xem Word](../microsoft-word-viewer/) trước khi gửi.
 

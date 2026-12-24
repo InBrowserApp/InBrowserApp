@@ -4,7 +4,7 @@ Pilih file `.docx`, pilih kualitas gambar, lalu mulai kompresi. Bandingkan ukura
 
 ## Kualitas gambar mana yang digunakan?
 
-**Seimbang** membatasi sisi terpanjang hingga 1920 piksel. Misalnya foto 4000 × 3000 menjadi 1920 × 1440. **Kualitas tinggi** memungkinkan hingga 2560 piksel untuk detail lebih banyak. **File lebih kecil** menggunakan hingga 1280 piksel untuk lampiran lebih ringan. Preset juga mengatur kualitas JPEG. Gambar kecil tidak pernah diperbesar. Transparansi PNG dipertahankan.
+**Seimbang** membatasi sisi terpanjang hingga 1920 piksel. Misalnya foto 4000 × 3000 menjadi 1920 × 1440. **Kualitas tinggi** memungkinkan hingga 2560 piksel untuk detail lebih banyak. **File lebih kecil** menggunakan hingga 1280 piksel untuk lampiran lebih ringan. Preset juga mengatur kualitas JPEG. Gambar kecil tidak pernah diperbesar. Transparansi PNG dipertahankan. Ukuran ini hanya berlaku untuk gambar yang diubah ukurannya. Gambar di atas 40 megapiksel atau 64 MiB, gambar dengan rotasi EXIF, dan pengganti yang tidak mengurangi ukuran dibiarkan tanpa perubahan.
 
 Kompresi ulang dapat melembutkan tulisan kecil pada tangkapan layar dan hasil pindai. Simpan file asli dan periksa hasil di [penampil Word](../microsoft-word-viewer/) sebelum mengirimnya.
 

@@ -105,16 +105,14 @@ export async function compressOffice(
     if (!pictures.length) return { kind: "noPictures" }
     const replacements = new Map<string, Blob>()
     for (const [index, { entry, type }] of pictures.entries()) {
-      if (entry.uncompressedSize > 64 * 1024 ** 2) {
-        progress(index + 1, pictures.length)
-        continue
+      if (entry.uncompressedSize <= 64 * 1024 ** 2) {
+        const original = await entry.getData(new BlobWriter(type), {
+          checkSignature: true,
+        })
+        const output = await optimizeImage(original, type, preset)
+        if (output && output.size < entry.compressedSize)
+          replacements.set(entry.filename, output)
       }
-      const original = await entry.getData(new BlobWriter(type), {
-        checkSignature: true,
-      })
-      const output = await optimizeImage(original, type, preset)
-      if (output && output.size < entry.compressedSize)
-        replacements.set(entry.filename, output)
       progress(index + 1, pictures.length)
     }
     if (!replacements.size) return { kind: "noSavings" }

@@ -4,7 +4,7 @@ Wähle eine `.docx`-Datei, eine Bildqualität und starte die Komprimierung. Verg
 
 ## Welche Bildqualität wählen?
 
-**Ausgewogen** begrenzt die längste Seite auf 1920 Pixel. Ein Foto mit 4000 × 3000 wird beispielsweise zu 1920 × 1440. **Hohe Qualität** erlaubt bis zu 2560 Pixel für mehr Details. **Kleinere Datei** verwendet bis zu 1280 Pixel für leichtere Anhänge. Die Vorgaben passen auch die JPEG-Qualität an. Kleine Bilder werden nie vergrößert. PNG-Transparenz bleibt erhalten.
+**Ausgewogen** begrenzt die längste Seite auf 1920 Pixel. Ein Foto mit 4000 × 3000 wird beispielsweise zu 1920 × 1440. **Hohe Qualität** erlaubt bis zu 2560 Pixel für mehr Details. **Kleinere Datei** verwendet bis zu 1280 Pixel für leichtere Anhänge. Die Vorgaben passen auch die JPEG-Qualität an. Kleine Bilder werden nie vergrößert. PNG-Transparenz bleibt erhalten. Die Größen gelten nur für Bilder, deren Abmessungen geändert werden. Bilder über 40 Megapixel oder 64 MiB, Bilder mit EXIF-Drehung und Ersatzbilder, die keine Größenersparnis bringen, bleiben unverändert.
 
 Erneute Komprimierung kann Kleingedrucktes in Screenshots und Scans unschärfer machen. Bewahre das Original auf und prüfe das Ergebnis vor dem Versand im [Word-Viewer](../microsoft-word-viewer/).
 

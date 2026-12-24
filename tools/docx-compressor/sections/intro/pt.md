@@ -4,7 +4,7 @@ Escolha um arquivo `.docx`, selecione uma qualidade de imagem e inicie a compres
 
 ## Qual qualidade de imagem usar?
 
-**Equilibrada** limita o lado mais longo a 1920 pixels. Por exemplo, uma foto de 4000 × 3000 vira 1920 × 1440. **Alta qualidade** permite até 2560 pixels para mais detalhes. **Arquivo menor** usa até 1280 pixels para anexos mais leves. As predefinições também ajustam a qualidade JPEG. Imagens pequenas nunca são ampliadas. A transparência PNG é preservada.
+**Equilibrada** limita o lado mais longo a 1920 pixels. Por exemplo, uma foto de 4000 × 3000 vira 1920 × 1440. **Alta qualidade** permite até 2560 pixels para mais detalhes. **Arquivo menor** usa até 1280 pixels para anexos mais leves. As predefinições também ajustam a qualidade JPEG. Imagens pequenas nunca são ampliadas. A transparência PNG é preservada. Esses tamanhos se aplicam apenas às imagens redimensionadas. Imagens acima de 40 megapixels ou 64 MiB, com rotação EXIF ou cuja substituição não reduza o tamanho permanecem inalteradas.
 
 A recompressão pode suavizar letras pequenas em capturas e digitalizações. Guarde o original e confira o resultado no [visualizador do Word](../microsoft-word-viewer/) antes de enviar.
 
