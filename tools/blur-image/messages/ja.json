@@ -1,0 +1,21 @@
+{
+  "chooseFile": "画像を選択",
+  "changeFile": "画像を変更",
+  "dropHint": "または静止画像をドロップ",
+  "privacy": "画像はこのブラウザ内に留まります。",
+  "example": "サンプルを試す",
+  "sampleName": "アポロ11号",
+  "loading": "画像を読み込み中…",
+  "failed": "64 MiB、1200万画素、各辺8192ピクセル以下の静止PNG、JPEG、WebPを選んでください。",
+  "amount": "ぼかし半径",
+  "original": "元画像",
+  "actual": "等倍表示",
+  "fit": "画面に合わせる",
+  "reset": "リセット",
+  "processing": "ぼかし中…",
+  "download": "ぼかしたPNGをダウンロード",
+  "saving": "PNGを準備中…",
+  "saveError": "画像を作成できませんでした。小さいファイルをお試しください。",
+  "hint": "ぼかしは画像全体に適用されます。機密情報を隠すには不透明な塗りつぶしを使ってください。",
+  "processed": "ぼかし後"
+}

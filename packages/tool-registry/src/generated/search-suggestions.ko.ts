@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "이미지 흐리게 하기",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "성인 BMI 계산기",
     slug: "bmi-calculator",

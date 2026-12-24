@@ -112,6 +112,7 @@
     "@tool/blake2s-hash-text-or-file": "workspace:*",
     "@tool/blake3-hash-text-or-file": "workspace:*",
     "@tool/bluetooth-le-explorer": "workspace:*",
+    "@tool/blur-image": "workspace:*",
     "@tool/bmi-calculator": "workspace:*",
     "@tool/bmr-calculator": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",

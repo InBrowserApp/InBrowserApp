@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Sfocare un’immagine",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "Calcolatore IMC per adulti",
     slug: "bmi-calculator",

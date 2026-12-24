@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Bild weichzeichnen",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "BMI-Rechner für Erwachsene",
     slug: "bmi-calculator",

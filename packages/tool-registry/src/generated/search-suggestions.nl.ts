@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Afbeelding vervagen",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "BMI-calculator voor volwassenen",
     slug: "bmi-calculator",
