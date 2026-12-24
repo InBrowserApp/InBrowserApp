@@ -38,7 +38,12 @@ export default function EmergencyFundCalculator({
       ] as const)
     : []
   const copy = r
-    ? [[m.target, r.target], ...summary]
+    ? [
+        [m.target, r.target],
+        [m.expenses, r.expenses],
+        [m.deposit, r.deposit],
+        ...summary,
+      ]
         .map(([label, value]) => label + " · " + value)
         .join("\n")
     : ""
@@ -121,8 +126,11 @@ export default function EmergencyFundCalculator({
         {r ? (
           <>
             <div className="grid gap-3">
-              <output className="text-3xl font-semibold tabular-nums" dir="ltr">
-                {r.target}
+              <output
+                className="text-3xl font-semibold tabular-nums"
+                aria-label={m.target}
+              >
+                <bdi dir="ltr">{r.target}</bdi>
               </output>
               <progress
                 value={r.progress}

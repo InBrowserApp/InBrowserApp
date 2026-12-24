@@ -58,6 +58,13 @@ test("handles optional savings, localized decimals and missing deposits", () => 
   expect(run({ months: "٦", expenses: "١٢٣٫٤٥" }, "ar").result).toBeDefined()
   expect(run(blank).errors).toEqual({})
 })
+test("rejects ambiguous thousands separators even with trailing zeros", () => {
+  for (const lang of ["en", "de"]) {
+    for (const expenses of ["2,000", "2.000", "1,230", "1.230"])
+      expect(run({ expenses }, lang).errors.expenses).toBe("invalid")
+  }
+  expect(run({ saved: "٢٫٠٠٠" }, "ar").errors.saved).toBe("invalid")
+})
 test("rejects invalid money and horizons", () => {
   for (const months of ["-1", "0", "61", "1.5", "x"])
     expect(run({ months }).errors.months).toBe("range")
@@ -78,6 +85,13 @@ test("handles live updates, copy and recovery from errors", () => {
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("Months to goal · 19")
+  )
+  expect(screen.getByLabelText(m.target).textContent).toBe("12,000.00")
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Essential monthly expenses · 2,000.00")
+  )
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Monthly contribution · 400.00")
   )
   edit(3, "")
   expect(screen.getByText(m.noDeposit)).toBeTruthy()

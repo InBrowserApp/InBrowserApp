@@ -18,16 +18,20 @@ export function calculate(input: typeof example, lang: string) {
     const raw = input[key].trim()
     if (!raw) return key === "saved" || key === "deposit" ? new D(0) : undefined
     const parsed =
-      raw.length <= 24 && !/[eE]/.test(raw)
+      raw.length <= 24
         ? parseDecimalText(raw, lang, { allowGrouping: false })
         : null
-    const x = parsed?.kind === "valid" ? new D(parsed.value) : null
+    // Check the normalized text before Decimal drops trailing zeros such as 2.000.
+    if (parsed?.kind !== "valid" || /[eE]|\.\d{3}/.test(parsed.value)) {
+      errors[key] = key === "months" ? "range" : "invalid"
+      return
+    }
+    const x = new D(parsed.value)
     if (key === "months") {
-      if (!x || !/^\p{Nd}+$/u.test(raw) || x.lt(1) || x.gt(60))
-        errors[key] = "range"
-    } else if (!x || x.lt(0) || x.dp() > 2) errors[key] = "invalid"
+      if (!/^\p{Nd}+$/u.test(raw) || x.lt(1) || x.gt(60)) errors[key] = "range"
+    } else if (x.lt(0)) errors[key] = "invalid"
     else if (key === "expenses" && x.isZero()) errors[key] = "positive"
-    return errors[key] ? undefined : x!.abs()
+    return errors[key] ? undefined : x.abs()
   }
   const expenses = read("expenses"),
     months = read("months"),
@@ -56,6 +60,8 @@ export function calculate(input: typeof example, lang: string) {
     result: {
       months: number.format(months.toNumber()),
       target: amount(target),
+      expenses: amount(expenses),
+      deposit: amount(deposit),
       saved: amount(saved),
       coverage: number.format(
         saved.div(expenses).toDP(2, D.ROUND_DOWN).toFixed() as `${number}`
