@@ -37,20 +37,21 @@ test("looks across strip boundaries and replicates only the image edge", () => {
     255
   )
   const strip = column(0, 0, 0, 0)
-  for (const [i, expected] of [
+  const write = blurRows(source, 1)
+  for (const expected of [
     [30, 20, 10],
     [30, 20, 10],
     [110, 60, 40],
     [160, 80, 60],
-  ].entries()) {
-    blurRows(source, strip, i, 1)
+  ]) {
+    write(strip)
     expect([...strip.data]).toEqual([...expected, 255])
   }
 })
 test("spreads opacity without exposing the colors of fully transparent pixels", () => {
   const source = column(255, 0, 0, 255, 0, 255, 255, 0)
   const out = column(...source.data)
-  blurRows(source, out, 0, 1)
+  blurRows(source, 1)(out)
   expect([...out.data]).toEqual([255, 0, 0, 170, 255, 0, 0, 85])
 })
 afterEach(() => {

@@ -8,7 +8,9 @@ const sharpen = {
   max: 300,
   step: 5,
   suffix: "-sharpened",
-  render: sharpenRows,
+  prepare:
+    (source: ImageData, amount: number) => (output: ImageData, top: number) =>
+      sharpenRows(source, output, top, amount),
   format: (amount: number, lang: string) =>
     new Intl.NumberFormat(lang, { style: "percent" }).format(amount / 100),
 }

@@ -19,12 +19,10 @@ type Filter = {
   step: number
   suffix: string
   format: (amount: number, lang: string) => string
-  render: (
+  prepare: (
     source: ImageData,
-    output: ImageData,
-    top: number,
     amount: number
-  ) => void
+  ) => (output: ImageData, top: number) => void
 }
 type Photo = Awaited<ReturnType<typeof openImage>> & {
   name: string
@@ -136,6 +134,7 @@ function Editor({
     const rows = Math.max(1, Math.floor(160000 / width))
     let top = 0
     let timer: number
+    let render: ReturnType<Filter["prepare"]> | undefined
     function run() {
       try {
         if (amount === 0) {
@@ -144,7 +143,8 @@ function Editor({
           return
         }
         const strip = ctx!.createImageData(width, Math.min(height - top, rows))
-        filter.render(pixels, strip, top, amount)
+        render ??= filter.prepare(pixels, amount)
+        render(strip, top)
         ctx!.putImageData(strip, 0, top)
         top += strip.height
         if (top < height) timer = window.setTimeout(run, 0)

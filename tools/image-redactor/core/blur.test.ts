@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { blurPixels } from "./blur"
+import { blurPixels, createBoxBlur } from "./blur"
 
 function reference(
   input: Uint8ClampedArray,
@@ -68,4 +68,20 @@ describe("portable alpha-aware blur", () => {
       new Uint8ClampedArray([255, 0, 0, 170, 255, 0, 0, 85])
     )
   })
+})
+
+it("carries vertical sums across uneven strips with a radius wider than the image", () => {
+  const input = Uint8ClampedArray.from(
+    { length: 3 * 7 * 4 },
+    (_, i) => (i * 53) % 256
+  )
+  const output = new Uint8ClampedArray(input.length)
+  const write = createBoxBlur(input, 3, 7, 4)
+  write(output.subarray(0, 24))
+  write(output.subarray(24, 36))
+  write(output.subarray(36))
+  const expected = reference(input, 3, 7, 4)
+  output.forEach((value, i) =>
+    expect(Math.abs(value - expected[i]!)).toBeLessThanOrEqual(1)
+  )
 })

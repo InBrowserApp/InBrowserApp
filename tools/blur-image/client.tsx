@@ -7,7 +7,7 @@ const blur = {
   max: 64,
   step: 1,
   suffix: "-blurred",
-  render: blurRows,
+  prepare: blurRows,
   format: (radius: number, lang: string) =>
     new Intl.NumberFormat(lang).format(radius) + " px",
 }
