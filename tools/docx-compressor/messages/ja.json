@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word文書を選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ。文書はこの端末内に留まります。",
+  "imageQuality": "画像品質",
+  "high": "高品質",
+  "balanced": "バランス",
+  "small": "ファイルを小さく",
+  "compress": "DOCXを圧縮",
+  "working": "画像を圧縮中…",
+  "progress": "画像 {done} / {total} を確認中",
+  "download": "圧縮したDOCXをダウンロード",
+  "originalSize": "元のサイズ",
+  "compressedSize": "圧縮後のサイズ",
+  "sizeSaved": "削減サイズ",
+  "noPictures": "圧縮できるJPEGまたはPNG画像がありません。",
+  "noSavings": "この設定ではDOCXが小さくなりませんでした。",
+  "invalid": "暗号化されていない.docx形式のWord文書を選んでください。",
+  "signed": "この文書には電子署名があります。圧縮前に署名のないコピーを保存してください。",
+  "failed": "圧縮できませんでした。Wordで開いて再保存してからお試しください。"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择 Word 文档",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖到这里。文档保留在此设备上。",
+  "imageQuality": "图片质量",
+  "high": "高质量",
+  "balanced": "均衡",
+  "small": "更小文件",
+  "compress": "压缩 DOCX",
+  "working": "正在压缩图片…",
+  "progress": "正在检查第 {done} 张图片，共 {total} 张",
+  "download": "下载压缩后的 DOCX",
+  "originalSize": "原始大小",
+  "compressedSize": "压缩后大小",
+  "sizeSaved": "节省空间",
+  "noPictures": "文档中没有可压缩的 JPEG 或 PNG 图片。",
+  "noSavings": "此设置未使 DOCX 变小。",
+  "invalid": "请选择未加密的 .docx 格式 Word 文档。",
+  "signed": "此文档含数字签名，请先保存未签名副本再压缩。",
+  "failed": "无法压缩文档，请尝试在 Word 中重新打开并保存。"
+}

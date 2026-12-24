@@ -1,11 +1,12 @@
-import { compressPresentation } from "./compress"
-import type { Preset, Update } from "./types"
+import { compressOffice } from "./compress"
+import type { Format, Preset, Update } from "./types"
 
 self.onmessage = async ({
   data,
-}: MessageEvent<{ file: File; preset: Preset }>) => {
+}: MessageEvent<{ format: Format; file: File; preset: Preset }>) => {
   try {
-    const reply = await compressPresentation(
+    const reply = await compressOffice(
+      data.format,
       data.file,
       data.preset,
       (done, total) =>

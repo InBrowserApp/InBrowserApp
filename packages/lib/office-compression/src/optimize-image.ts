@@ -1,3 +1,4 @@
+import { photoSize } from "@workspace/raster-image/photo-size"
 import { detectImage } from "@workspace/raster-image/detect"
 import { orientation } from "exifr"
 import type { Preset } from "./types"
@@ -23,6 +24,8 @@ export async function optimizeImage(
       image.format !== (type === "image/jpeg" ? "JPEG" : "PNG")
     )
       return null
+    const size = photoSize(bytes.buffer, image.format)
+    if (size.width * size.height > 40_000_000) return null
     const rotation = await orientation(bytes).catch(() => undefined)
     if (rotation && rotation !== 1) return null
 

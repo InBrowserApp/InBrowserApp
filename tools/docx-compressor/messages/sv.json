@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj ett Word-dokument",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp det här. Dokumentet stannar på enheten.",
+  "imageQuality": "Bildkvalitet",
+  "high": "Hög kvalitet",
+  "balanced": "Balanserad",
+  "small": "Mindre fil",
+  "compress": "Komprimera DOCX",
+  "working": "Komprimerar bilder…",
+  "progress": "Kontrollerar bild {done} av {total}",
+  "download": "Ladda ner komprimerad DOCX",
+  "originalSize": "Ursprunglig storlek",
+  "compressedSize": "Komprimerad storlek",
+  "sizeSaved": "Sparat utrymme",
+  "noPictures": "Dokumentet har inga JPEG- eller PNG-bilder att komprimera.",
+  "noSavings": "Inställningen gav ingen mindre DOCX-fil.",
+  "invalid": "Välj ett okrypterat Word-dokument i .docx-format.",
+  "signed": "Dokumentet har en digital signatur. Spara en osignerad kopia före komprimering.",
+  "failed": "Dokumentet kunde inte komprimeras. Försök öppna och spara det igen i Word."
+}

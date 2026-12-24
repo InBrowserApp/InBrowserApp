@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een Word-document",
+  "changeFile": "Ander bestand",
+  "dropHint": "Of sleep het hierheen. Je document blijft op dit apparaat.",
+  "imageQuality": "Afbeeldingskwaliteit",
+  "high": "Hoge kwaliteit",
+  "balanced": "Evenwichtig",
+  "small": "Kleiner bestand",
+  "compress": "DOCX comprimeren",
+  "working": "Afbeeldingen comprimeren…",
+  "progress": "Afbeelding {done} van {total} controleren",
+  "download": "Gecomprimeerde DOCX downloaden",
+  "originalSize": "Oorspronkelijke grootte",
+  "compressedSize": "Gecomprimeerde grootte",
+  "sizeSaved": "Bespaarde grootte",
+  "noPictures": "Dit document bevat geen JPEG- of PNG-afbeeldingen om te comprimeren.",
+  "noSavings": "Deze instelling leverde geen kleinere DOCX op.",
+  "invalid": "Kies een onversleuteld Word-document in .docx-formaat.",
+  "signed": "Dit document heeft een digitale handtekening. Sla vóór compressie een niet-ondertekende kopie op.",
+  "failed": "Document comprimeren mislukt. Open het opnieuw in Word en sla het opnieuw op."
+}

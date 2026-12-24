@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir un document Word",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez-le ici. Votre document reste sur cet appareil.",
+  "imageQuality": "Qualité d’image",
+  "high": "Haute qualité",
+  "balanced": "Équilibrée",
+  "small": "Fichier plus petit",
+  "compress": "Compresser le DOCX",
+  "working": "Compression des images…",
+  "progress": "Vérification de l’image {done} sur {total}",
+  "download": "Télécharger le DOCX compressé",
+  "originalSize": "Taille d’origine",
+  "compressedSize": "Taille compressée",
+  "sizeSaved": "Taille économisée",
+  "noPictures": "Ce document ne contient aucune image JPEG ou PNG à compresser.",
+  "noSavings": "Ce réglage n’a pas produit de DOCX plus petit.",
+  "invalid": "Choisissez un document Word non chiffré au format .docx.",
+  "signed": "Ce document possède une signature numérique. Enregistrez une copie non signée avant de compresser.",
+  "failed": "Impossible de compresser ce document. Essayez de l’ouvrir et de l’enregistrer à nouveau dans Word."
+}

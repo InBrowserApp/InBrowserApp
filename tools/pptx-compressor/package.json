@@ -8,12 +8,8 @@
     "./page": "./index.astro"
   },
   "dependencies": {
-    "@workspace/raster-image": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "@xmldom/xmldom": "catalog:",
-    "@zip.js/zip.js": "catalog:",
-    "exifr": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -21,6 +17,7 @@
     "react-dom": "catalog:"
   },
   "devDependencies": {
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "@workspace/office-compression": "workspace:*"
   }
 }

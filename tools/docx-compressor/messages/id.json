@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih dokumen Word",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau letakkan di sini. Dokumen tetap di perangkat ini.",
+  "imageQuality": "Kualitas gambar",
+  "high": "Kualitas tinggi",
+  "balanced": "Seimbang",
+  "small": "File lebih kecil",
+  "compress": "Kompres DOCX",
+  "working": "Mengompresi gambar…",
+  "progress": "Memeriksa gambar {done} dari {total}",
+  "download": "Unduh DOCX terkompresi",
+  "originalSize": "Ukuran asli",
+  "compressedSize": "Ukuran terkompresi",
+  "sizeSaved": "Ukuran yang dihemat",
+  "noPictures": "Dokumen ini tidak memiliki gambar JPEG atau PNG untuk dikompresi.",
+  "noSavings": "Pengaturan ini tidak menghasilkan DOCX yang lebih kecil.",
+  "invalid": "Pilih dokumen Word .docx tanpa enkripsi.",
+  "signed": "Dokumen ini memiliki tanda tangan digital. Simpan salinan tanpa tanda tangan sebelum mengompresi.",
+  "failed": "Dokumen tidak dapat dikompresi. Coba buka dan simpan kembali di Word."
+}

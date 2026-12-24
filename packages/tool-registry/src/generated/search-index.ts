@@ -34026,6 +34026,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "docx-compressor",
+    category: "document",
+    icon: "minimize-2",
+    tags: [
+      "word",
+      "docx",
+      "compress",
+      "reduce",
+      "file size",
+      "images",
+      "jpeg",
+      "png",
+      "editable document",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط Word ‏(DOCX)",
+        description:
+          "قلّل حجم ملف Word بضغط صور JPEG وPNG المضمنة. قارن الأحجام ونزّل DOCX أصغر قابلًا للتحرير دون رفع المستند.",
+      },
+      de: {
+        name: "Word (DOCX) komprimieren",
+        description:
+          "Verkleinere Word-Dateien durch Komprimieren eingebetteter JPEG- und PNG-Bilder. Vergleiche Größen und lade ein kleineres, bearbeitbares DOCX ohne Upload herunter.",
+      },
+      en: {
+        name: "Compress Word (DOCX)",
+        description:
+          "Reduce Word file size by compressing embedded JPEG and PNG pictures. Compare sizes and download a smaller, editable DOCX without uploading your document.",
+      },
+      es: {
+        name: "Comprimir Word (DOCX)",
+        description:
+          "Reduce el tamaño de archivos Word comprimiendo imágenes JPEG y PNG insertadas. Compara tamaños y descarga un DOCX editable más pequeño sin subir el documento.",
+      },
+      fr: {
+        name: "Compresser Word (DOCX)",
+        description:
+          "Réduisez la taille d’un fichier Word en compressant les images JPEG et PNG intégrées. Comparez les tailles et téléchargez un DOCX modifiable plus petit sans envoyer votre document.",
+      },
+      he: {
+        name: "דחיסת Word ‏(DOCX)",
+        description:
+          "הקטינו קובץ Word בדחיסת תמונות JPEG ו־PNG מוטמעות. השוו גדלים והורידו DOCX קטן וניתן לעריכה בלי להעלות את המסמך.",
+      },
+      hi: {
+        name: "Word (DOCX) कंप्रेस करें",
+        description:
+          "एम्बेड की गई JPEG और PNG तस्वीरें कंप्रेस करके Word फ़ाइल छोटी करें। आकार की तुलना करें और दस्तावेज़ अपलोड किए बिना छोटा संपादन योग्य DOCX डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Word (DOCX)",
+        description:
+          "Kurangi ukuran file Word dengan mengompresi gambar JPEG dan PNG yang disematkan. Bandingkan ukuran dan unduh DOCX lebih kecil yang dapat diedit tanpa mengunggah dokumen.",
+      },
+      it: {
+        name: "Comprimi Word (DOCX)",
+        description:
+          "Riduci la dimensione dei file Word comprimendo immagini JPEG e PNG incorporate. Confronta le dimensioni e scarica un DOCX modificabile più piccolo senza caricare il documento.",
+      },
+      ja: {
+        name: "Word（DOCX）を圧縮",
+        description:
+          "埋め込まれたJPEG・PNG画像を圧縮してWordファイルを軽量化。アップロードせずサイズを比較し、編集可能なDOCXを保存できます。",
+      },
+      ko: {
+        name: "Word (DOCX) 압축",
+        description:
+          "삽입된 JPEG와 PNG 그림을 압축해 Word 파일 크기를 줄입니다. 업로드 없이 크기를 비교하고 편집 가능한 작은 DOCX를 다운로드하세요.",
+      },
+      ms: {
+        name: "Mampatkan Word (DOCX)",
+        description:
+          "Kurangkan saiz fail Word dengan memampatkan gambar JPEG dan PNG terbenam. Bandingkan saiz dan muat turun DOCX lebih kecil yang boleh disunting tanpa memuat naik dokumen.",
+      },
+      nl: {
+        name: "Word (DOCX) comprimeren",
+        description:
+          "Verklein Word-bestanden door ingesloten JPEG- en PNG-afbeeldingen te comprimeren. Vergelijk de grootte en download een kleinere bewerkbare DOCX zonder upload.",
+      },
+      no: {
+        name: "Komprimer Word (DOCX)",
+        description:
+          "Reduser størrelsen på Word-filer ved å komprimere innebygde JPEG- og PNG-bilder. Sammenlign størrelser og last ned en mindre redigerbar DOCX uten opplasting.",
+      },
+      pl: {
+        name: "Kompresuj Word (DOCX)",
+        description:
+          "Zmniejsz plik Word przez kompresję osadzonych obrazów JPEG i PNG. Porównaj rozmiary i pobierz mniejszy edytowalny DOCX bez przesyłania dokumentu.",
+      },
+      pt: {
+        name: "Comprimir Word (DOCX)",
+        description:
+          "Reduza o tamanho de arquivos Word comprimindo imagens JPEG e PNG incorporadas. Compare tamanhos e baixe um DOCX editável menor sem enviar o documento.",
+      },
+      ru: {
+        name: "Сжать Word (DOCX)",
+        description:
+          "Уменьшите размер файла Word, сжав встроенные изображения JPEG и PNG. Сравните размеры и скачайте меньший редактируемый DOCX без загрузки документа.",
+      },
+      sv: {
+        name: "Komprimera Word (DOCX)",
+        description:
+          "Minska Word-filens storlek genom att komprimera inbäddade JPEG- och PNG-bilder. Jämför storlekar och ladda ner en mindre redigerbar DOCX utan uppladdning.",
+      },
+      th: {
+        name: "บีบอัด Word (DOCX)",
+        description:
+          "ลดขนาดไฟล์ Word โดยบีบอัดภาพ JPEG และ PNG ที่ฝัง เปรียบเทียบขนาดและดาวน์โหลด DOCX ที่เล็กลงและแก้ไขได้โดยไม่อัปโหลดเอกสาร",
+      },
+      tr: {
+        name: "Word (DOCX) Sıkıştırma",
+        description:
+          "Gömülü JPEG ve PNG resimlerini sıkıştırarak Word dosyasının boyutunu azaltın. Boyutları karşılaştırın ve belgenizi yüklemeden daha küçük, düzenlenebilir DOCX indirin.",
+      },
+      vi: {
+        name: "Nén Word (DOCX)",
+        description:
+          "Giảm kích thước Word bằng cách nén ảnh JPEG và PNG nhúng. So sánh kích thước và tải DOCX nhỏ hơn có thể chỉnh sửa mà không tải tài liệu lên.",
+      },
+      "zh-CN": {
+        name: "压缩 Word（DOCX）",
+        description:
+          "压缩嵌入的 JPEG 和 PNG 图片以减小 Word 文件。无需上传文档，即可比较大小并下载更小、可编辑的 DOCX。",
+      },
+      "zh-TW": {
+        name: "壓縮 Word（DOCX）",
+        description:
+          "壓縮嵌入的 JPEG 和 PNG 圖片以縮小 Word 檔案。無須上傳文件，即可比較大小並下載更小、可編輯的 DOCX。",
+      },
+    },
+  },
+  {
     slug: "docx-to-epub-converter",
     category: "ebook",
     icon: "book-open",
