@@ -8,7 +8,7 @@
   "hint": "Użyj średniej mocy przed stratami. Szybkie ładowanie często zwalnia powyżej 80%.",
   "price": "Cena za kWh (opcjonalnie)",
   "time": "Szacowany czas ładowania",
-  "stored": "Energia w akumulatorze",
+  "stored": "Energia dodana do akumulatora",
   "drawn": "Energia dostarczona",
   "loss": "Straty ładowania",
   "cost": "Szacowany koszt",

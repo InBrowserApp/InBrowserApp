@@ -8,7 +8,7 @@
   "hint": "Använd genomsnittlig effekt före förluster. Snabbladdning går ofta långsammare över 80 %.",
   "price": "Pris per kWh (valfritt)",
   "time": "Uppskattad laddtid",
-  "stored": "Energi lagrad i batteriet",
+  "stored": "Energi tillförd batteriet",
   "drawn": "Tillförd energi",
   "loss": "Laddförluster",
   "cost": "Uppskattad kostnad",

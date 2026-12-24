@@ -41096,7 +41096,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Estima cuánto tarda en cargarse un coche eléctrico desde el nivel actual hasta el objetivo. Consulta la energía, las pérdidas de carga y el coste de cada sesión.",
       },
       fr: {
-        name: "Calculateur de temps de recharge électrique",
+        name: "Temps de recharge d’une voiture électrique",
         description:
           "Estimez le temps de recharge d’une voiture électrique de son niveau actuel à un objectif. Consultez l’énergie, les pertes de charge et le coût par session.",
       },
@@ -184843,7 +184843,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Estima cuánto tarda en cargarse un coche eléctrico desde el nivel actual hasta el objetivo. Consulta la energía, las pérdidas de carga y el coste de cada sesión.",
       },
       fr: {
-        name: "Calculateur de temps de recharge électrique",
+        name: "Temps de recharge d’une voiture électrique",
         description:
           "Estimez le temps de recharge d’une voiture électrique de son niveau actuel à un objectif. Consultez l’énergie, les pertes de charge et le coût par session.",
       },

@@ -72,17 +72,14 @@ export function calculate(input: typeof blank, lang: string) {
     new Intl.NumberFormat(lang, { style: "unit", unit }).format(
       value.toFixed() as `${number}`
     )
-  const time =
-    minutes.isZero() && !change.isZero()
-      ? "< " + unit(new D(1), "minute")
-      : [
-          hours.isZero() ? "" : unit(hours, "hour"),
-          remainder.isZero() && !hours.isZero()
-            ? ""
-            : unit(remainder, "minute"),
-        ]
-          .filter(Boolean)
-          .join(" ")
+  const parts = []
+  if (!hours.isZero()) parts.push(unit(hours, "hour"))
+  if (!remainder.isZero()) parts.push(unit(remainder, "minute"))
+  const time = minutes.isZero()
+    ? change.isZero()
+      ? unit(minutes, "minute")
+      : "< " + unit(new D(1), "minute")
+    : parts.join(" ")
   const format = (value: Decimal, money = false) => {
     const tiny = value.gt(0) && value.lt(money ? 0.005 : 0.0005)
     const options: Intl.NumberFormatOptions = tiny

@@ -29,7 +29,7 @@ export default function EVChargingTimeCalculator({
   lang: string
   messages: Messages
 }) {
-  const [input, set] = useState(() => example(lang))
+  const [input, setInput] = useState(() => example(lang))
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const first = useRef<HTMLInputElement>(null)
@@ -52,7 +52,7 @@ export default function EVChargingTimeCalculator({
             className="h-11 min-w-0 tabular-nums md:text-base"
             value={input[k]}
             onChange={(e) =>
-              set({
+              setInput({
                 ...input,
                 [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
               })
@@ -87,18 +87,21 @@ export default function EVChargingTimeCalculator({
       rows.push([m[key], result[key] + " kWh"])
     if (result.cost) rows.push([m.cost, result.cost])
   }
-  const range = input.current.trim() + "% → " + input.target.trim() + "%"
+  const rtl = lang === "ar" || lang === "he"
+  function isolate(value: string, direction: "ltr" | "rtl" = "ltr") {
+    if (!rtl) return value
+    return (direction === "rtl" ? "\u2067" : "\u2066") + value + "\u2069"
+  }
+  const range =
+    isolate(input.current.trim() + "%") +
+    " → " +
+    isolate(input.target.trim() + "%")
   const copy = result
-    ? [[m.time, result.time], [m.settings, range], ...rows]
-        .map(
-          ([label, value]) =>
-            label +
-            ": " +
-            (lang === "ar" || lang === "he"
-              ? (label === m.time ? "\u2067" : "\u2066") + value + "\u2069"
-              : value)
-        )
-        .join("\n")
+    ? [
+        m.time + ": " + isolate(result.time, "rtl"),
+        m.settings + ": " + isolate(range),
+        ...rows.map(([label, value]) => label + ": " + isolate(value)),
+      ].join("\n")
     : ""
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
@@ -110,7 +113,7 @@ export default function EVChargingTimeCalculator({
             size="sm"
             className={button}
             onClick={() => {
-              set(empty ? example(lang) : blank)
+              setInput(empty ? example(lang) : blank)
               first.current?.focus()
             }}
           >
@@ -187,9 +190,9 @@ export default function EVChargingTimeCalculator({
               <p className="text-sm text-muted-foreground">{m.currency}</p>
             )}
           </>
-        ) : (
+        ) : Object.keys(errors).length === 0 ? (
           <p className="rounded-lg bg-muted p-4 text-sm">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

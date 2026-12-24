@@ -8,7 +8,7 @@
   "hint": "Verwende die mittlere Leistung vor Verlusten. Schnellladen wird oberhalb von 80 % oft langsamer.",
   "price": "Preis pro kWh (optional)",
   "time": "Geschätzte Ladezeit",
-  "stored": "In der Batterie gespeicherte Energie",
+  "stored": "Energiezuwachs im Akku",
   "drawn": "Zugeführte Energie",
   "loss": "Ladeverluste",
   "cost": "Geschätzte Kosten",

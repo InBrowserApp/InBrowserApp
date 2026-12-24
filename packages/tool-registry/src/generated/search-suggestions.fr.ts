@@ -1544,7 +1544,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
-    name: "Calculateur de temps de recharge électrique",
+    name: "Temps de recharge d’une voiture électrique",
     slug: "ev-charging-time-calculator",
   },
   {

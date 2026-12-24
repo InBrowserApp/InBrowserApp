@@ -8,7 +8,7 @@
   "hint": "Bruk gjennomsnittlig effekt før tap. Hurtiglading går ofte saktere over 80 %.",
   "price": "Pris per kWh (valgfritt)",
   "time": "Anslått ladetid",
-  "stored": "Energi lagret i batteriet",
+  "stored": "Energi tilført batteriet",
   "drawn": "Tilført energi",
   "loss": "Ladetap",
   "cost": "Anslått kostnad",

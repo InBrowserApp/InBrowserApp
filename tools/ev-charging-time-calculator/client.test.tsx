@@ -116,6 +116,7 @@ test("keeps time visible when only the price is wrong and resets the session", (
   change(m.price, "")
   change(m.target, "10")
   expect(screen.getByRole("alert").textContent).toBe(m.order)
+  expect(screen.queryByText(m.empty)).toBeNull()
   change(m.target, "\u202e80")
   expect(screen.getByText("20% → 80%")).toBeTruthy()
   click(m.clear)
@@ -132,4 +133,32 @@ test("isolates copied units in RTL text", () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u206648 kWh\u2069")
   )
+})
+
+test("preserves the visual order of Arabic-Indic percentages on copy", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="ar" messages={m} />)
+  change(m.current, "٢٠")
+  change(m.target, "٨٠")
+  click(m.copy)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u2066٢٠%\u2069 → \u2066٨٠%\u2069")
+  )
+})
+
+test.each([
+  [29, "< 1 min"],
+  [30, "1 min"],
+  [3570, "1 hr"],
+] as const)("rounds %i seconds to the nearest minute", (seconds, expected) => {
+  const input = {
+    ...data,
+    capacity: String(seconds / 100),
+    current: "0",
+    target: "100",
+    efficiency: "100",
+    power: "36",
+  }
+  expect(calculate(input, "en").result?.time).toBe(expected)
 })

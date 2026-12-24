@@ -8,7 +8,7 @@
   "hint": "Gebruik het gemiddelde vermogen vóór verliezen. Snelladen vertraagt vaak boven 80%.",
   "price": "Prijs per kWh (optioneel)",
   "time": "Geschatte laadtijd",
-  "stored": "Energie opgeslagen in accu",
+  "stored": "Extra energie in de accu",
   "drawn": "Toegevoerde energie",
   "loss": "Laadverliezen",
   "cost": "Geschatte kosten",
