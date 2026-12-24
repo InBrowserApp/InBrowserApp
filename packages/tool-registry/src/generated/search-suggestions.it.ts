@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "edit-list-to-csv",
   },
   {
+    category: "device",
+    name: "Calcolatore eDPI",
+    slug: "edpi-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore del costo dell’elettricità",
     slug: "electricity-cost-calculator",

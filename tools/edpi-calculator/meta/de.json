@@ -1,0 +1,4 @@
+{
+  "name": "eDPI-Rechner",
+  "description": "Berechne eDPI aus Maus-DPI und Spielempfindlichkeit. Gib eine neue DPI ein, um die passende Empfindlichkeit im selben Spiel als Zahl oder Prozent zu finden."
+}

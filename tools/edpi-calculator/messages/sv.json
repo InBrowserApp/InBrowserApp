@@ -1,0 +1,22 @@
+{
+  "settings": "Musinställningar",
+  "dpi": "Aktuell DPI",
+  "sensitivity": "Känslighet i spelet",
+  "format": "Känslighetsformat",
+  "number": "Multiplikator",
+  "percent": "Procent",
+  "target": "Ny DPI (valfritt)",
+  "results": "Resultat",
+  "match": "Känslighet vid ny DPI",
+  "hint": "Använd samma spel och siktläge. Känslighetsskalor varierar mellan spel.",
+  "missing": "Ange aktuell DPI och känslighet.",
+  "positive": "Ange ett tal större än noll.",
+  "limit": "Ange en procentsats över 0 och högst 100.",
+  "unavailable": "Inställningen skulle överstiga 100 %. Prova högre DPI.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copyEdpi": "Kopiera eDPI",
+  "copyMatch": "Kopiera ny känslighet",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

@@ -26406,6 +26406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "edpi-calculator",
+    language: "ar",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "de",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "en",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "es",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "fr",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "he",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "hi",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "id",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "it",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "ja",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "ko",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "ms",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "nl",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "no",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "pl",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "pt",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "ru",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "sv",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "th",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "tr",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "vi",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "edpi-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "electricity-cost-calculator",
     language: "ar",
   },

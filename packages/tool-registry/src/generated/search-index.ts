@@ -37312,6 +37312,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "edpi-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "mouse",
+    tags: [
+      "eDPI",
+      "mouse DPI",
+      "effective DPI",
+      "mouse sensitivity",
+      "in-game sensitivity",
+      "DPI converter",
+      "FPS",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة eDPI",
+        description:
+          "احسب eDPI من DPI الماوس وحساسية اللعبة. أدخل DPI جديدًا لإيجاد الحساسية المطابقة في اللعبة نفسها كعدد أو نسبة مئوية.",
+      },
+      de: {
+        name: "eDPI-Rechner",
+        description:
+          "Berechne eDPI aus Maus-DPI und Spielempfindlichkeit. Gib eine neue DPI ein, um die passende Empfindlichkeit im selben Spiel als Zahl oder Prozent zu finden.",
+      },
+      en: {
+        name: "eDPI Calculator",
+        description:
+          "Calculate eDPI from mouse DPI and in-game sensitivity. Enter a new DPI to find the matching sensitivity in the same game, as a number or percentage.",
+      },
+      es: {
+        name: "Calculadora de eDPI",
+        description:
+          "Calcula el eDPI a partir del DPI del ratón y la sensibilidad del juego. Introduce un DPI nuevo para hallar la sensibilidad equivalente en el mismo juego, como número o porcentaje.",
+      },
+      fr: {
+        name: "Calculateur eDPI",
+        description:
+          "Calculez l’eDPI à partir du DPI de la souris et de la sensibilité en jeu. Saisissez un nouveau DPI pour trouver la sensibilité équivalente dans le même jeu, en nombre ou en pourcentage.",
+      },
+      he: {
+        name: "מחשבון eDPI",
+        description:
+          "חשבו eDPI מ־DPI של העכבר ורגישות במשחק. הזינו DPI חדש למציאת רגישות תואמת באותו משחק כמספר או כאחוז.",
+      },
+      hi: {
+        name: "eDPI कैलकुलेटर",
+        description:
+          "माउस DPI और गेम की संवेदनशीलता से eDPI निकालें। उसी गेम में मेल खाती संवेदनशीलता संख्या या प्रतिशत में पाने के लिए नया DPI डालें।",
+      },
+      id: {
+        name: "Kalkulator eDPI",
+        description:
+          "Hitung eDPI dari DPI mouse dan sensitivitas dalam game. Masukkan DPI baru untuk mencari sensitivitas yang sesuai dalam game yang sama sebagai angka atau persentase.",
+      },
+      it: {
+        name: "Calcolatore eDPI",
+        description:
+          "Calcola l’eDPI da DPI del mouse e sensibilità nel gioco. Inserisci un nuovo DPI per trovare la sensibilità equivalente nello stesso gioco, come numero o percentuale.",
+      },
+      ja: {
+        name: "eDPI 計算機",
+        description:
+          "マウスの DPI とゲーム内感度から eDPI を計算します。新しい DPI を入力すると、同じゲームで対応する感度を数値またはパーセントで求められます。",
+      },
+      ko: {
+        name: "eDPI 계산기",
+        description:
+          "마우스 DPI와 게임 내 감도로 eDPI를 계산합니다. 새 DPI를 입력하면 같은 게임에서 해당하는 감도를 숫자 또는 백분율로 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator eDPI",
+        description:
+          "Kira eDPI daripada DPI tetikus dan sensitiviti dalam permainan. Masukkan DPI baharu untuk mencari sensitiviti sepadan dalam permainan sama sebagai nombor atau peratusan.",
+      },
+      nl: {
+        name: "eDPI-calculator",
+        description:
+          "Bereken eDPI uit muis-DPI en gamegevoeligheid. Voer een nieuwe DPI in voor de bijpassende gevoeligheid in dezelfde game, als getal of percentage.",
+      },
+      no: {
+        name: "eDPI-kalkulator",
+        description:
+          "Beregn eDPI fra musens DPI og følsomheten i spillet. Oppgi ny DPI for å finne tilsvarende følsomhet i samme spill som tall eller prosent.",
+      },
+      pl: {
+        name: "Kalkulator eDPI",
+        description:
+          "Oblicz eDPI z DPI myszy i czułości w grze. Wpisz nowe DPI, aby znaleźć odpowiadającą czułość w tej samej grze jako liczbę lub procent.",
+      },
+      pt: {
+        name: "Calculadora de eDPI",
+        description:
+          "Calcule o eDPI a partir do DPI do mouse e da sensibilidade no jogo. Informe um novo DPI para encontrar a sensibilidade equivalente no mesmo jogo, como número ou porcentagem.",
+      },
+      ru: {
+        name: "Калькулятор eDPI",
+        description:
+          "Рассчитайте eDPI по DPI мыши и чувствительности в игре. Введите новый DPI, чтобы найти соответствующую чувствительность в той же игре числом или процентом.",
+      },
+      sv: {
+        name: "eDPI-kalkylator",
+        description:
+          "Beräkna eDPI från musens DPI och känsligheten i spelet. Ange ny DPI för motsvarande känslighet i samma spel som tal eller procent.",
+      },
+      th: {
+        name: "เครื่องคำนวณ eDPI",
+        description:
+          "คำนวณ eDPI จาก DPI ของเมาส์และความไวในเกม ป้อน DPI ใหม่เพื่อหาความไวที่เทียบเท่าในเกมเดียวกันเป็นตัวเลขหรือเปอร์เซ็นต์",
+      },
+      tr: {
+        name: "eDPI Hesaplayıcı",
+        description:
+          "Fare DPI değeri ve oyun içi hassasiyetten eDPI hesaplayın. Aynı oyunda eşleşen hassasiyeti sayı veya yüzde olarak bulmak için yeni DPI girin.",
+      },
+      vi: {
+        name: "Công cụ tính eDPI",
+        description:
+          "Tính eDPI từ DPI chuột và độ nhạy trong trò chơi. Nhập DPI mới để tìm độ nhạy tương ứng trong cùng trò chơi, dưới dạng số hoặc phần trăm.",
+      },
+      "zh-CN": {
+        name: "eDPI 计算器",
+        description:
+          "根据鼠标 DPI 和游戏内灵敏度计算 eDPI。输入新 DPI，求出同一游戏中对应的灵敏度，支持数值或百分比。",
+      },
+      "zh-TW": {
+        name: "eDPI 計算機",
+        description:
+          "根據滑鼠 DPI 和遊戲內靈敏度計算 eDPI。輸入新 DPI，求出同一遊戲中對應的靈敏度，支援數值或百分比。",
+      },
+    },
+  },
+  {
     slug: "electricity-cost-calculator",
     category: "finance",
     icon: "zap",

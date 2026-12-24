@@ -1,0 +1,22 @@
+{
+  "settings": "Ustawienia myszy",
+  "dpi": "Obecne DPI",
+  "sensitivity": "Czułość w grze",
+  "format": "Format czułości",
+  "number": "Mnożnik",
+  "percent": "Procent",
+  "target": "Nowe DPI (opcjonalnie)",
+  "results": "Wyniki",
+  "match": "Czułość przy nowym DPI",
+  "hint": "Używaj tej samej gry i trybu celowania. Skale czułości różnią się między grami.",
+  "missing": "Wpisz obecne DPI i czułość.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "limit": "Wpisz procent większy od 0 i nie większy niż 100.",
+  "unavailable": "To ustawienie przekroczyłoby 100%. Spróbuj wyższego DPI.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copyEdpi": "Kopiuj eDPI",
+  "copyMatch": "Kopiuj nową czułość",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

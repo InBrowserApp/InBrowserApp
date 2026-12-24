@@ -1,0 +1,4 @@
+{
+  "name": "eDPI Calculator",
+  "description": "Calculate eDPI from mouse DPI and in-game sensitivity. Enter a new DPI to find the matching sensitivity in the same game, as a number or percentage."
+}

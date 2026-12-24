@@ -1,0 +1,22 @@
+{
+  "settings": "Pengaturan mouse",
+  "dpi": "DPI saat ini",
+  "sensitivity": "Sensitivitas dalam game",
+  "format": "Format sensitivitas",
+  "number": "Pengali",
+  "percent": "Persentase",
+  "target": "DPI baru (opsional)",
+  "results": "Hasil",
+  "match": "Sensitivitas pada DPI baru",
+  "hint": "Gunakan game dan mode bidik yang sama. Skala sensitivitas berbeda antar-game.",
+  "missing": "Masukkan DPI dan sensitivitas saat ini.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "limit": "Masukkan persentase di atas 0 hingga 100.",
+  "unavailable": "Pengaturan ini akan melebihi 100%. Coba DPI lebih tinggi.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copyEdpi": "Salin eDPI",
+  "copyMatch": "Salin sensitivitas baru",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

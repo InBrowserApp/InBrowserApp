@@ -1,0 +1,22 @@
+{
+  "settings": "鼠标设置",
+  "dpi": "当前 DPI",
+  "sensitivity": "游戏内灵敏度",
+  "format": "灵敏度格式",
+  "number": "倍数",
+  "percent": "百分比",
+  "target": "新 DPI（可选）",
+  "results": "结果",
+  "match": "新 DPI 下的灵敏度",
+  "hint": "不同游戏的灵敏度设置各不相同，请只在同一款游戏、同一种瞄准模式下比较。",
+  "missing": "请输入当前 DPI 和灵敏度。",
+  "positive": "请输入大于零的数字。",
+  "limit": "请输入大于 0 且不超过 100 的百分比。",
+  "unavailable": "此设置会超过 100%。请尝试更高的 DPI。",
+  "clear": "清除",
+  "example": "加载示例",
+  "copyEdpi": "复制 eDPI",
+  "copyMatch": "复制新灵敏度",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

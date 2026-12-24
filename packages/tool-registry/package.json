@@ -294,6 +294,7 @@
     "@tool/e-invoice-viewer": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",
     "@tool/edit-list-to-csv": "workspace:*",
+    "@tool/edpi-calculator": "workspace:*",
     "@tool/electricity-cost-calculator": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",
     "@tool/email-content-export": "workspace:*",

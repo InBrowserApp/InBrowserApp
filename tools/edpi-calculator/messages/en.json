@@ -1,0 +1,22 @@
+{
+  "settings": "Mouse settings",
+  "dpi": "Current DPI",
+  "sensitivity": "In-game sensitivity",
+  "format": "Sensitivity format",
+  "number": "Multiplier",
+  "percent": "Percentage",
+  "target": "New DPI (optional)",
+  "results": "Results",
+  "match": "Sensitivity at the new DPI",
+  "hint": "Use the same game and aim mode. Sensitivity scales vary between games.",
+  "missing": "Enter your current DPI and sensitivity.",
+  "positive": "Enter a number greater than zero.",
+  "limit": "Enter a percentage above 0 and up to 100.",
+  "unavailable": "This setting would exceed 100%. Try a higher DPI.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copyEdpi": "Copy eDPI",
+  "copyMatch": "Copy new sensitivity",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

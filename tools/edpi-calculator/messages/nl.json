@@ -1,0 +1,22 @@
+{
+  "settings": "Muisinstellingen",
+  "dpi": "Huidige DPI",
+  "sensitivity": "Gevoeligheid in de game",
+  "format": "Gevoeligheidsformaat",
+  "number": "Vermenigvuldiger",
+  "percent": "Percentage",
+  "target": "Nieuwe DPI (optioneel)",
+  "results": "Resultaten",
+  "match": "Gevoeligheid bij nieuwe DPI",
+  "hint": "Gebruik dezelfde game en richtmodus. Gevoeligheidsschalen verschillen per game.",
+  "missing": "Vul huidige DPI en gevoeligheid in.",
+  "positive": "Vul een getal groter dan nul in.",
+  "limit": "Vul een percentage boven 0 tot 100 in.",
+  "unavailable": "Deze instelling zou boven 100% uitkomen. Probeer een hogere DPI.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copyEdpi": "eDPI kopiëren",
+  "copyMatch": "Nieuwe gevoeligheid kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

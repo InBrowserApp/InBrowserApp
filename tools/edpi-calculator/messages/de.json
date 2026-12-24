@@ -1,0 +1,22 @@
+{
+  "settings": "Mauseinstellungen",
+  "dpi": "Aktuelle DPI",
+  "sensitivity": "Empfindlichkeit im Spiel",
+  "format": "Empfindlichkeitsformat",
+  "number": "Multiplikator",
+  "percent": "Prozent",
+  "target": "Neue DPI (optional)",
+  "results": "Ergebnisse",
+  "match": "Empfindlichkeit bei neuer DPI",
+  "hint": "Verwende dasselbe Spiel und denselben Zielmodus. Empfindlichkeitsskalen unterscheiden sich zwischen Spielen.",
+  "missing": "Gib aktuelle DPI und Empfindlichkeit ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "limit": "Gib einen Prozentsatz über 0 bis 100 ein.",
+  "unavailable": "Diese Einstellung würde 100 % überschreiten. Versuche eine höhere DPI.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copyEdpi": "eDPI kopieren",
+  "copyMatch": "Neue Empfindlichkeit kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

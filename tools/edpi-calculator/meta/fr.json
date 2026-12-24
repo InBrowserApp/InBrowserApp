@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur eDPI",
+  "description": "Calculez l’eDPI à partir du DPI de la souris et de la sensibilité en jeu. Saisissez un nouveau DPI pour trouver la sensibilité équivalente dans le même jeu, en nombre ou en pourcentage."
+}

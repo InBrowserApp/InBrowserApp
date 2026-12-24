@@ -366,6 +366,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "e-invoice-viewer": () => import("@tool/e-invoice-viewer/page"),
   "ebook-text-html-export": () => import("@tool/ebook-text-html-export/page"),
   "edit-list-to-csv": () => import("@tool/edit-list-to-csv/page"),
+  "edpi-calculator": () => import("@tool/edpi-calculator/page"),
   "electricity-cost-calculator": () =>
     import("@tool/electricity-cost-calculator/page"),
   "email-attachment-extractor": () =>
