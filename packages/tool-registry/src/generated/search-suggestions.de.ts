@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "Entfernung zwischen GPS-Koordinaten",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "Generator für Motorola-Systemschlüssel im Legacy-Format",
     slug: "legacy-motorola-system-key-generator",

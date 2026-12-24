@@ -1,0 +1,4 @@
+{
+  "name": "Avstand mellom GPS-koordinater",
+  "description": "Beregn avstand mellom to GPS-koordinater i kilometer, miles og nautiske mil, samt startkurs og geografisk midtpunkt på WGS 84."
+}

@@ -1,0 +1,18 @@
+{
+  "from": "Başlangıç noktası",
+  "to": "Varış noktası",
+  "hint": "Enlem ve boylamı ondalık derece olarak girin. Güney veya batı için eksi işareti kullanın.",
+  "invalid": "−90 ile 90 arasında enlem ve −180 ile 180 arasında boylam girin. Virgül veya noktalı virgülle ayırın.",
+  "swap": "Noktaları değiştir",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "distance": "Yüzey mesafesi",
+  "bearing": "Başlangıç kerterizi",
+  "midpoint": "Orta nokta",
+  "same": "Bu koordinatlar aynı noktayı gösteriyor. Yolculuk yönü yoktur.",
+  "multiple": "Birden fazla en kısa yol vardır. Kerteriz ve orta nokta bunlardan birini gösterir.",
+  "empty": "Mesafeyi hesaplamak için iki koordinat çiftini girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

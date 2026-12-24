@@ -1,0 +1,4 @@
+{
+  "name": "Odległość między współrzędnymi GPS",
+  "description": "Oblicz odległość między współrzędnymi GPS w kilometrach, milach i milach morskich oraz początkowy azymut i geograficzny punkt środkowy na WGS 84."
+}

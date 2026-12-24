@@ -1,0 +1,18 @@
+{
+  "from": "Điểm xuất phát",
+  "to": "Điểm đến",
+  "hint": "Nhập vĩ độ, kinh độ theo độ thập phân. Dùng dấu trừ cho nam hoặc tây.",
+  "invalid": "Nhập vĩ độ từ −90 đến 90 và kinh độ từ −180 đến 180, phân cách bằng dấu phẩy hoặc chấm phẩy.",
+  "swap": "Đổi chỗ hai điểm",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "distance": "Khoảng cách trên bề mặt",
+  "bearing": "Phương vị ban đầu",
+  "midpoint": "Trung điểm",
+  "same": "Các tọa độ chỉ cùng một điểm nên không có hướng di chuyển.",
+  "multiple": "Có nhiều đường đi ngắn nhất. Phương vị và trung điểm mô tả một trong số đó.",
+  "empty": "Nhập cả hai cặp tọa độ để tính khoảng cách.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

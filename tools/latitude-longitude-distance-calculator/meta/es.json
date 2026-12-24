@@ -1,0 +1,4 @@
+{
+  "name": "Distancia entre coordenadas",
+  "description": "Calcula la distancia entre dos coordenadas GPS en kilómetros, millas y millas náuticas. Obtén el rumbo inicial y el punto medio geográfico en WGS 84."
+}

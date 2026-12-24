@@ -1,0 +1,18 @@
+{
+  "from": "Startpunt",
+  "to": "Bestemming",
+  "hint": "Voer breedtegraad en lengtegraad in decimale graden in. Gebruik een minteken voor zuid of west.",
+  "invalid": "Voer breedtegraad van −90 tot 90 en lengtegraad van −180 tot 180 in. Scheid ze met een komma of puntkomma.",
+  "swap": "Punten wisselen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "distance": "Afstand over oppervlak",
+  "bearing": "Beginpeiling",
+  "midpoint": "Middelpunt",
+  "same": "Deze coördinaten verwijzen naar hetzelfde punt. Er is geen reisrichting.",
+  "multiple": "Er zijn meerdere kortste routes. Peiling en middelpunt beschrijven er één.",
+  "empty": "Voer beide coördinatenparen in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

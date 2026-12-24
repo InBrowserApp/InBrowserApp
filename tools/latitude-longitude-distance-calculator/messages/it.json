@@ -1,0 +1,18 @@
+{
+  "from": "Punto di partenza",
+  "to": "Destinazione",
+  "hint": "Inserisci latitudine e longitudine in gradi decimali. Usa il segno meno per sud o ovest.",
+  "invalid": "Inserisci una latitudine da −90 a 90 e una longitudine da −180 a 180. Separale con una virgola o un punto e virgola.",
+  "swap": "Scambia punti",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "distance": "Distanza sulla superficie",
+  "bearing": "Azimut iniziale",
+  "midpoint": "Punto medio",
+  "same": "Queste coordinate indicano lo stesso punto. Non esiste una direzione di viaggio.",
+  "multiple": "Esistono più percorsi minimi. Azimut e punto medio descrivono uno di essi.",
+  "empty": "Inserisci entrambe le coppie di coordinate per calcolare la distanza.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,18 @@
+{
+  "from": "Titik mula",
+  "to": "Destinasi",
+  "hint": "Masukkan latitud, longitud dalam darjah perpuluhan. Gunakan tanda negatif untuk selatan atau barat.",
+  "invalid": "Masukkan latitud dari −90 hingga 90 dan longitud dari −180 hingga 180. Pisahkan dengan koma atau koma bernoktah.",
+  "swap": "Tukar titik",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "distance": "Jarak permukaan",
+  "bearing": "Bearing awal",
+  "midpoint": "Titik tengah",
+  "same": "Koordinat ini merujuk titik yang sama. Tiada arah perjalanan.",
+  "multiple": "Terdapat lebih daripada satu laluan terpendek. Bearing dan titik tengah menerangkan salah satunya.",
+  "empty": "Masukkan kedua-dua pasangan koordinat untuk mengira jarak.",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

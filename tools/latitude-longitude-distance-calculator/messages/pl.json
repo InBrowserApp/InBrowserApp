@@ -1,0 +1,18 @@
+{
+  "from": "Punkt startowy",
+  "to": "Cel",
+  "hint": "Wpisz szerokość i długość geograficzną w stopniach dziesiętnych. Minus oznacza południe lub zachód.",
+  "invalid": "Wpisz szerokość od −90 do 90 i długość od −180 do 180. Oddziel je przecinkiem lub średnikiem.",
+  "swap": "Zamień punkty",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "distance": "Odległość po powierzchni",
+  "bearing": "Azymut początkowy",
+  "midpoint": "Punkt środkowy",
+  "same": "Współrzędne wskazują ten sam punkt. Nie ma kierunku podróży.",
+  "multiple": "Istnieje więcej niż jedna najkrótsza trasa. Azymut i punkt środkowy opisują jedną z nich.",
+  "empty": "Wpisz obie pary współrzędnych.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

@@ -1,0 +1,18 @@
+{
+  "from": "Punto de partida",
+  "to": "Destino",
+  "hint": "Introduce latitud y longitud en grados decimales. Usa un signo menos para sur u oeste.",
+  "invalid": "Introduce una latitud entre −90 y 90 y una longitud entre −180 y 180. Sepáralas con una coma o punto y coma.",
+  "swap": "Intercambiar puntos",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "distance": "Distancia sobre la superficie",
+  "bearing": "Rumbo inicial",
+  "midpoint": "Punto medio",
+  "same": "Estas coordenadas indican el mismo punto. No hay dirección de viaje.",
+  "multiple": "Existe más de una ruta más corta. El rumbo y el punto medio describen una de ellas.",
+  "empty": "Introduce ambos pares de coordenadas para calcular la distancia.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Distanza tra coordinate GPS",
+  "description": "Calcola la distanza tra due coordinate GPS in chilometri, miglia e miglia nautiche. Trova l’azimut iniziale e il punto medio geografico su WGS 84."
+}

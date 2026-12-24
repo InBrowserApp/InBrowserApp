@@ -1,0 +1,18 @@
+{
+  "from": "Startpunkt",
+  "to": "Zielpunkt",
+  "hint": "Gib Breite und Länge in Dezimalgrad ein. Minus steht für Süd oder West.",
+  "invalid": "Gib Breite von −90 bis 90 und Länge von −180 bis 180 ein. Trenne sie mit Komma oder Semikolon.",
+  "swap": "Punkte tauschen",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "distance": "Oberflächenabstand",
+  "bearing": "Anfangspeilung",
+  "midpoint": "Mittelpunkt",
+  "same": "Diese Koordinaten bezeichnen denselben Punkt. Es gibt keine Reiserichtung.",
+  "multiple": "Es gibt mehrere kürzeste Wege. Peilung und Mittelpunkt beschreiben einen davon.",
+  "empty": "Gib beide Koordinatenpaare ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

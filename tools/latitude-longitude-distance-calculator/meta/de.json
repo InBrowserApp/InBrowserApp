@@ -1,0 +1,4 @@
+{
+  "name": "Entfernung zwischen GPS-Koordinaten",
+  "description": "Berechne den Abstand zweier GPS-Koordinaten in Kilometern, Meilen und Seemeilen sowie Anfangspeilung und geografischen Mittelpunkt auf WGS 84."
+}

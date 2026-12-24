@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-to-mathml-converter",
   },
   {
+    category: "geo",
+    name: "Kalkulator Jarak antara Dua Koordinat",
+    slug: "latitude-longitude-distance-calculator",
+  },
+  {
     category: "network",
     name: "Penjana Kunci Sistem Motorola Legasi",
     slug: "legacy-motorola-system-key-generator",

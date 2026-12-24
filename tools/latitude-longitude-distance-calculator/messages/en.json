@@ -1,0 +1,18 @@
+{
+  "from": "Starting point",
+  "to": "Destination",
+  "hint": "Enter latitude, longitude in decimal degrees. Use a minus sign for south or west.",
+  "invalid": "Enter latitude from −90 to 90 and longitude from −180 to 180. Separate them with a comma or semicolon.",
+  "swap": "Swap points",
+  "clear": "Clear",
+  "example": "Load example",
+  "distance": "Surface distance",
+  "bearing": "Initial bearing",
+  "midpoint": "Midpoint",
+  "same": "These coordinates refer to the same point. There is no direction of travel.",
+  "multiple": "More than one shortest path exists. The bearing and midpoint describe one of them.",
+  "empty": "Enter both coordinate pairs to calculate the distance.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

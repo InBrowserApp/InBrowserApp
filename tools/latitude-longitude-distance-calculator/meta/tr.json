@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatlar Arası Mesafe",
+  "description": "İki GPS koordinatı arasındaki mesafeyi kilometre, mil ve deniz mili cinsinden hesaplayın. WGS 84 üzerinde başlangıç kerterizini ve coğrafi orta noktayı bulun."
+}
