@@ -14,7 +14,7 @@
   "cost": "Costo materiale",
   "empty": "Completa ogni misura per vedere il totale.",
   "invalid": "Inserisci un numero positivo o una frazione con denominatore 2, 4, 8, 16, 32 o 64.",
-  "integer": "Inserisci un intero da 1 a 1.000.000.",
+  "integer": "Inserisci un intero da 1 a 1000000.",
   "positive": "Inserisci un numero positivo.",
   "clear": "Cancella",
   "example": "Carica esempio",

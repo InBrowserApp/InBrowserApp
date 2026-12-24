@@ -14,7 +14,7 @@
   "cost": "Materialkosten",
   "empty": "Vervollständige alle Maße für die Gesamtsumme.",
   "invalid": "Gib eine positive Zahl oder einen Bruch mit Nenner 2, 4, 8, 16, 32 oder 64 ein.",
-  "integer": "Gib eine ganze Zahl von 1 bis 1.000.000 ein.",
+  "integer": "Gib eine ganze Zahl von 1 bis 1000000 ein.",
   "positive": "Gib eine positive Zahl ein.",
   "clear": "Leeren",
   "example": "Beispiel laden",

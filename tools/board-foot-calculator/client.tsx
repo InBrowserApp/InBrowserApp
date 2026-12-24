@@ -27,7 +27,7 @@ export default function BoardFootCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const next = useRef(3)
+  const next = useRef(sample.length + 1)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [boards, setBoards] = useState(sample)
@@ -45,23 +45,22 @@ export default function BoardFootCalculator({
       document.getElementById(id + list[index]!.id + "thickness")?.focus()
     )
   }
+  const ltr = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   const summary = result
     ? [
-        ...boards.map(
-          (b, i) =>
-            [...dimensions.map((k) => b[k] + " " + units[k]), b.count].join(
-              " × "
-            ) +
-            " = " +
-            rows[i]!.bf +
-            " BF"
-        ),
-        m.total + ": " + result.bf + " BF",
-        result.ft + " ft³ · " + result.metric + " m³",
+        ...boards.map((b, i) => {
+          const sizes = dimensions.map((k) => b[k] + " " + units[k])
+          return ltr(
+            [...sizes, b.count].join(" × ") + " = " + rows[i]!.bf + " BF"
+          )
+        }),
+        m.total + ": " + ltr(result.bf + " BF"),
+        ltr(result.ft + " ft³ · " + result.metric + " m³"),
       ]
     : []
   if (result?.cost)
-    summary.push(m.cost + ": " + result.cost + " (" + price + " / BF)")
+    summary.push(m.cost + ": " + ltr(result.cost + " (" + price + " / BF)"))
   const copy = summary.join("\n")
   function field(b: Board, i: number, key: Field) {
     const error = rows[i]!.errors[key]
@@ -144,7 +143,9 @@ export default function BoardFootCalculator({
                   ? ["ft", "in", "m", "cm", "mm"]
                   : ["in", "mm", "cm"]
                 ).map((u) => (
-                  <option key={u}>{u}</option>
+                  <option key={u} value={u}>
+                    {u}
+                  </option>
                 ))}
               </select>
             </label>
@@ -169,6 +170,7 @@ export default function BoardFootCalculator({
                   <Button
                     variant="ghost"
                     size="icon"
+                    className="size-10"
                     aria-label={m.remove + " " + (i + 1).toLocaleString(lang)}
                     onClick={() =>
                       update(

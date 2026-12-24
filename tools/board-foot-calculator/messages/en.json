@@ -14,7 +14,7 @@
   "cost": "Material cost",
   "empty": "Complete every size to see the total.",
   "invalid": "Enter a positive number or a fraction with a denominator of 2, 4, 8, 16, 32 or 64.",
-  "integer": "Enter a whole number from 1 to 1,000,000.",
+  "integer": "Enter a whole number from 1 to 1000000.",
   "positive": "Enter a positive number.",
   "clear": "Clear",
   "example": "Load example",

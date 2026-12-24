@@ -15,7 +15,8 @@ export const sample: Board[] = [
 ]
 export const blank = { thickness: "", width: "", length: "", count: "1" }
 const D = Decimal.clone({ precision: 96 })
-const cubicMmPerBF = 2359737.216
+const cubicMmPerBF = new D(2359737.216)
+const cubicMmPerFoot = cubicMmPerBF.times(12)
 
 function decimal(raw: string, lang: string) {
   if (!raw || raw.length > 12 || /[eE]/.test(raw)) return
@@ -58,7 +59,7 @@ export function calculate(
     let volume = new D(1)
     for (const key of dimensions) {
       const raw = board[key].trim()
-      const value = measure(raw, lang)
+      const value = measure(raw.replace("⁄", "/"), lang)
       if (!value?.gt(0)) {
         if (raw) errors[key] = "invalid"
         volume = new D(0)
@@ -88,7 +89,7 @@ export function calculate(
     priceError,
     result: {
       bf: display(total.div(cubicMmPerBF)),
-      ft: display(total.div(28316846.592)),
+      ft: display(total.div(cubicMmPerFoot)),
       metric: display(total.div(1e9)),
       cost,
     },

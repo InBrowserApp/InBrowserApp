@@ -14,7 +14,7 @@
   "cost": "Coste del material",
   "empty": "Completa todas las medidas para ver el total.",
   "invalid": "Introduce un número positivo o una fracción con denominador 2, 4, 8, 16, 32 o 64.",
-  "integer": "Introduce un entero entre 1 y 1.000.000.",
+  "integer": "Introduce un entero entre 1 y 1000000.",
   "positive": "Introduce un número positivo.",
   "clear": "Borrar",
   "example": "Cargar ejemplo",

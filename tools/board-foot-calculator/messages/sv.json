@@ -14,7 +14,7 @@
   "cost": "Materialkostnad",
   "empty": "Fyll i alla mått för att se totalen.",
   "invalid": "Ange ett positivt tal eller bråk med nämnaren 2, 4, 8, 16, 32 eller 64.",
-  "integer": "Ange ett heltal från 1 till 1 000 000.",
+  "integer": "Ange ett heltal från 1 till 1000000.",
   "positive": "Ange ett positivt tal.",
   "clear": "Rensa",
   "example": "Ladda exempel",

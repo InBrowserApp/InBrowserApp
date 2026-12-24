@@ -14,7 +14,7 @@
   "cost": "Materialkostnad",
   "empty": "Fyll ut alle mål for å se totalen.",
   "invalid": "Skriv inn et positivt tall eller en brøk med nevner 2, 4, 8, 16, 32 eller 64.",
-  "integer": "Skriv inn et heltall fra 1 til 1 000 000.",
+  "integer": "Skriv inn et heltall fra 1 til 1000000.",
   "positive": "Skriv inn et positivt tall.",
   "clear": "Tøm",
   "example": "Last eksempel",

@@ -14,7 +14,7 @@
   "cost": "Malzeme maliyeti",
   "empty": "Toplamı görmek için her ölçüyü tamamlayın.",
   "invalid": "Pozitif sayı veya paydası 2, 4, 8, 16, 32 ya da 64 olan kesir girin.",
-  "integer": "1 ile 1.000.000 arasında tam sayı girin.",
+  "integer": "1 ile 1000000 arasında tam sayı girin.",
   "positive": "Pozitif bir sayı girin.",
   "clear": "Temizle",
   "example": "Örneği yükle",

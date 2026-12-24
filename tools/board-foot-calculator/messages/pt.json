@@ -14,7 +14,7 @@
   "cost": "Custo do material",
   "empty": "Complete todos os tamanhos para ver o total.",
   "invalid": "Digite um número positivo ou fração com denominador 2, 4, 8, 16, 32 ou 64.",
-  "integer": "Digite um inteiro de 1 a 1.000.000.",
+  "integer": "Digite um inteiro de 1 a 1000000.",
   "positive": "Digite um número positivo.",
   "clear": "Limpar",
   "example": "Carregar exemplo",

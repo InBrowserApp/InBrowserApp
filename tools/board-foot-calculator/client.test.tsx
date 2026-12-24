@@ -40,6 +40,7 @@ test("sums lumber by volume and prices unrounded board feet", () => {
     ).result?.cost
   ).toBe("0.01")
   expect(single({ thickness: "1 1/2" }).result?.bf).toBe("6")
+  expect(single({ thickness: "1 1⁄2" }).result?.bf).toBe("6")
   expect(single({ width: "1/64" }).result?.metric).toBe("0.000024581")
 })
 test("uses localized measurements and mixed metric units", () => {
@@ -117,4 +118,13 @@ test("adds, prices, copies and removes rows and resets the list", async () => {
     target: { value: "in" },
   })
   expect(screen.getByText("1.83333 BF")).toBeTruthy()
+})
+test("isolates dimensions and volumes in an RTL paste target", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="he" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  const text = writeText.mock.calls[0]![0]
+  expect(text).toContain("\u20665/4 in × 8 in × 6 ft × 2 = 10 BF\u2069")
+  expect(text).toContain("\u20661.83333 ft³ · 0.05191 m³\u2069")
 })

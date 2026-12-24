@@ -14,7 +14,7 @@
   "cost": "Coût du matériau",
   "empty": "Complétez chaque dimension pour voir le total.",
   "invalid": "Saisissez un nombre positif ou une fraction de dénominateur 2, 4, 8, 16, 32 ou 64.",
-  "integer": "Saisissez un entier de 1 à 1 000 000.",
+  "integer": "Saisissez un entier de 1 à 1000000.",
   "positive": "Saisissez un nombre positif.",
   "clear": "Effacer",
   "example": "Charger l’exemple",

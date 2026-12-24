@@ -14,7 +14,7 @@
   "cost": "Koszt materiału",
   "empty": "Uzupełnij wszystkie wymiary, aby zobaczyć sumę.",
   "invalid": "Wpisz liczbę dodatnią lub ułamek o mianowniku 2, 4, 8, 16, 32 lub 64.",
-  "integer": "Wpisz liczbę całkowitą od 1 do 1 000 000.",
+  "integer": "Wpisz liczbę całkowitą od 1 do 1000000.",
   "positive": "Wpisz liczbę dodatnią.",
   "clear": "Wyczyść",
   "example": "Wczytaj przykład",
