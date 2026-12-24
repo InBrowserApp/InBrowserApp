@@ -1,0 +1,21 @@
+{
+  "chooseFile": "이미지 선택",
+  "changeFile": "이미지 변경",
+  "privacy": "이미지는 이 브라우저에 남습니다.",
+  "dropHint": "또는 정지 이미지를 여기에 놓거나 붙여 넣으세요",
+  "example": "예시 사용",
+  "sampleName": "노을",
+  "depth": "BMP 색상 깊이",
+  "color": "24비트 컬러 (RGB)",
+  "gray": "8비트 회색조",
+  "mono": "1비트 흑백",
+  "threshold": "임계값",
+  "hint": "값이 높을수록 더 많은 픽셀이 검게 변합니다.",
+  "background": "투명 영역은 흰색으로 채워집니다.",
+  "failed": "64 MiB, 1600만 픽셀 이하이며 각 변이 8192픽셀을 넘지 않는 정지 PNG, JPEG 또는 WebP를 선택하세요.",
+  "saveError": "BMP를 만들 수 없습니다. 더 작은 이미지를 사용해 보세요.",
+  "processing": "BMP로 변환 중…",
+  "preview": "BMP 미리보기",
+  "clear": "지우기",
+  "download": "BMP 다운로드"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "privacy": "Sua imagem permanece neste navegador.",
+  "dropHint": "ou solte ou cole uma imagem estática aqui",
+  "example": "Testar um exemplo",
+  "sampleName": "Pôr do sol",
+  "depth": "Profundidade de cor BMP",
+  "color": "Cores de 24 bits (RGB)",
+  "gray": "Escala de cinza de 8 bits",
+  "mono": "Preto e branco de 1 bit",
+  "threshold": "Limiar",
+  "hint": "Valores maiores tornam mais pixels pretos.",
+  "background": "Áreas transparentes são preenchidas de branco.",
+  "failed": "Escolha um PNG, JPEG ou WebP estático de até 64 MiB e 16 megapixels, sem ultrapassar 8192 pixels por lado.",
+  "saveError": "Não foi possível criar o BMP. Tente uma imagem menor.",
+  "processing": "Convertendo para BMP…",
+  "preview": "Prévia do BMP",
+  "clear": "Limpar",
+  "download": "Baixar BMP"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "privacy": "Your image stays in this browser.",
+  "dropHint": "or drop or paste a still image here",
+  "example": "Try an example",
+  "sampleName": "Sunset",
+  "depth": "BMP color depth",
+  "color": "24-bit color (RGB)",
+  "gray": "8-bit grayscale",
+  "mono": "1-bit black and white",
+  "threshold": "Threshold",
+  "hint": "Higher values turn more pixels black.",
+  "background": "Transparent areas are filled with white.",
+  "failed": "Choose a still PNG, JPEG or WebP up to 64 MiB and 16 megapixels, with neither side longer than 8192 pixels.",
+  "saveError": "Could not create the BMP. Try a smaller image.",
+  "processing": "Converting to BMP…",
+  "preview": "BMP preview",
+  "clear": "Clear",
+  "download": "Download BMP"
+}

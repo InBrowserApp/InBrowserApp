@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "dropHint": "eller släpp eller klistra in en stillbild här",
+  "example": "Prova ett exempel",
+  "sampleName": "Solnedgång",
+  "depth": "BMP-färgdjup",
+  "color": "24-bitars färg (RGB)",
+  "gray": "8-bitars gråskala",
+  "mono": "1-bitars svartvitt",
+  "threshold": "Tröskelvärde",
+  "hint": "Högre värden gör fler pixlar svarta.",
+  "background": "Genomskinliga områden fylls med vitt.",
+  "failed": "Välj en stillbild i PNG, JPEG eller WebP på högst 64 MiB och 16 megapixlar, med högst 8192 pixlar per sida.",
+  "saveError": "BMP-filen kunde inte skapas. Prova en mindre bild.",
+  "processing": "Konverterar till BMP…",
+  "preview": "BMP-förhandsvisning",
+  "clear": "Rensa",
+  "download": "Ladda ner BMP"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "更換圖片",
+  "privacy": "圖片保留在此瀏覽器中。",
+  "dropHint": "或將靜態圖片拖放或貼到此處",
+  "example": "試用範例",
+  "sampleName": "日落",
+  "depth": "BMP 色彩深度",
+  "color": "24 位元彩色 (RGB)",
+  "gray": "8 位元灰階",
+  "mono": "1 位元黑白",
+  "threshold": "閾值",
+  "hint": "較高的值會使更多像素變黑。",
+  "background": "透明區域填入白色。",
+  "failed": "請選擇不超過 64 MiB、1600 萬像素且任一邊不超過 8192 像素的靜態 PNG、JPEG 或 WebP。",
+  "saveError": "無法建立 BMP。請試用較小的圖片。",
+  "processing": "正在轉換為 BMP…",
+  "preview": "BMP 預覽",
+  "clear": "清除",
+  "download": "下載 BMP"
+}

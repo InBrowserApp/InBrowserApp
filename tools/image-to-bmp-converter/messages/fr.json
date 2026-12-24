@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "dropHint": "ou déposez ou collez une image fixe ici",
+  "example": "Essayer un exemple",
+  "sampleName": "Coucher de soleil",
+  "depth": "Profondeur de couleur BMP",
+  "color": "Couleur 24 bits (RVB)",
+  "gray": "Niveaux de gris 8 bits",
+  "mono": "Noir et blanc 1 bit",
+  "threshold": "Seuil",
+  "hint": "Des valeurs plus élevées rendent plus de pixels noirs.",
+  "background": "Les zones transparentes sont remplies de blanc.",
+  "failed": "Choisissez un PNG, JPEG ou WebP fixe de 64 Mio et 16 mégapixels maximum, sans dépasser 8192 pixels par côté.",
+  "saveError": "Impossible de créer le BMP. Essayez une image plus petite.",
+  "processing": "Conversion en BMP…",
+  "preview": "Aperçu BMP",
+  "clear": "Effacer",
+  "download": "Télécharger le BMP"
+}

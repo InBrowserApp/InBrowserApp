@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "dropHint": "atau letakkan atau tampal imej pegun di sini",
+  "example": "Cuba contoh",
+  "sampleName": "Matahari terbenam",
+  "depth": "Kedalaman warna BMP",
+  "color": "Warna 24-bit (RGB)",
+  "gray": "Skala kelabu 8-bit",
+  "mono": "Hitam putih 1-bit",
+  "threshold": "Ambang",
+  "hint": "Nilai lebih tinggi menjadikan lebih banyak piksel hitam.",
+  "background": "Kawasan lutsinar diisi dengan putih.",
+  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 64 MiB dan 16 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel.",
+  "saveError": "BMP tidak dapat dihasilkan. Cuba imej lebih kecil.",
+  "processing": "Menukar kepada BMP…",
+  "preview": "Pratonton BMP",
+  "clear": "Kosongkan",
+  "download": "Muat turun BMP"
+}

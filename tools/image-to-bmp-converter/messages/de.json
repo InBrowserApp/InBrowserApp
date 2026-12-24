@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild wechseln",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "dropHint": "oder ein Einzelbild hier ablegen oder einfügen",
+  "example": "Beispiel ausprobieren",
+  "sampleName": "Sonnenuntergang",
+  "depth": "BMP-Farbtiefe",
+  "color": "24-Bit-Farbe (RGB)",
+  "gray": "8-Bit-Graustufen",
+  "mono": "1-Bit-Schwarzweiß",
+  "threshold": "Schwellwert",
+  "hint": "Höhere Werte machen mehr Pixel schwarz.",
+  "background": "Transparente Bereiche werden weiß gefüllt.",
+  "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild bis 64 MiB und 16 Megapixel mit höchstens 8192 Pixeln pro Seite.",
+  "saveError": "BMP konnte nicht erstellt werden. Versuche ein kleineres Bild.",
+  "processing": "Wird in BMP umgewandelt…",
+  "preview": "BMP-Vorschau",
+  "clear": "Leeren",
+  "download": "BMP herunterladen"
+}

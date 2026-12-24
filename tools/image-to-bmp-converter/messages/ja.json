@@ -1,0 +1,21 @@
+{
+  "chooseFile": "画像を選択",
+  "changeFile": "画像を変更",
+  "privacy": "画像はこのブラウザー内にとどまります。",
+  "dropHint": "または静止画像をここにドロップまたは貼り付け",
+  "example": "サンプルを試す",
+  "sampleName": "夕焼け",
+  "depth": "BMP の色深度",
+  "color": "24ビットカラー (RGB)",
+  "gray": "8ビットグレースケール",
+  "mono": "1ビット白黒",
+  "threshold": "しきい値",
+  "hint": "値を上げると黒くなるピクセルが増えます。",
+  "background": "透明な領域は白で塗りつぶされます。",
+  "failed": "64 MiB、1600万画素以内で、各辺が8192ピクセル以下の静止 PNG、JPEG、WebP を選択してください。",
+  "saveError": "BMP を作成できませんでした。小さい画像を試してください。",
+  "processing": "BMP に変換中…",
+  "preview": "BMP プレビュー",
+  "clear": "クリア",
+  "download": "BMP をダウンロード"
+}

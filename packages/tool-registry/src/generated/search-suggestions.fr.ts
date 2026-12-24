@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Convertisseur d’image en BMP",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "Convertir une image en Excel",
     slug: "image-to-excel-converter",
   },

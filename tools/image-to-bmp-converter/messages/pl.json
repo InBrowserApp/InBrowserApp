@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "privacy": "Obraz pozostaje w tej przeglądarce.",
+  "dropHint": "lub upuść albo wklej tutaj nieruchomy obraz",
+  "example": "Wypróbuj przykład",
+  "sampleName": "Zachód słońca",
+  "depth": "Głębia kolorów BMP",
+  "color": "Kolor 24-bitowy (RGB)",
+  "gray": "8-bitowe odcienie szarości",
+  "mono": "1-bitowy czarno-biały",
+  "threshold": "Próg",
+  "hint": "Wyższe wartości zmieniają więcej pikseli na czarne.",
+  "background": "Przezroczyste obszary są wypełniane bielą.",
+  "failed": "Wybierz nieruchomy PNG, JPEG lub WebP do 64 MiB i 16 megapikseli, maksymalnie 8192 piksele na bok.",
+  "saveError": "Nie udało się utworzyć BMP. Spróbuj mniejszego obrazu.",
+  "processing": "Konwertowanie na BMP…",
+  "preview": "Podgląd BMP",
+  "clear": "Wyczyść",
+  "download": "Pobierz BMP"
+}

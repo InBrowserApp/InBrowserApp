@@ -62051,6 +62051,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-to-webp-converter", "batch-image-converter"],
   },
   {
+    slug: "image-to-bmp-converter",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "BMP converter",
+      "Windows bitmap",
+      "PNG to BMP",
+      "JPG to BMP",
+      "WebP to BMP",
+      "monochrome",
+      "1-bit BMP",
+      "8-bit grayscale",
+      "24-bit RGB",
+    ],
+    locales: {
+      ar: {
+        name: "محول الصور إلى BMP",
+        description:
+          "حوّل PNG أو JPG أو WebP إلى BMP في متصفحك. عاين ونزّل صورة نقطية غير مضغوطة ملونة 24 بت أو بتدرج رمادي 8 بت أو أبيض وأسود 1 بت.",
+      },
+      de: {
+        name: "Bild in BMP umwandeln",
+        description:
+          "Wandle PNG, JPG oder WebP im Browser in BMP um. Prüfe und lade eine unkomprimierte Bitmap mit 24-Bit-Farbe, 8-Bit-Graustufen oder 1-Bit-Schwarzweiß herunter.",
+      },
+      en: {
+        name: "Image to BMP Converter",
+        description:
+          "Convert PNG, JPG or WebP to BMP in your browser. Preview and download an uncompressed 24-bit color, 8-bit grayscale or 1-bit black-and-white bitmap.",
+      },
+      es: {
+        name: "Convertidor de imagen a BMP",
+        description:
+          "Convierte PNG, JPG o WebP a BMP en el navegador. Previsualiza y descarga un mapa de bits sin comprimir de 24 bits en color, 8 bits en escala de grises o 1 bit en blanco y negro.",
+      },
+      fr: {
+        name: "Convertisseur d’image en BMP",
+        description:
+          "Convertissez PNG, JPG ou WebP en BMP dans votre navigateur. Prévisualisez et téléchargez une image bitmap non compressée en couleur 24 bits, niveaux de gris 8 bits ou noir et blanc 1 bit.",
+      },
+      he: {
+        name: "ממיר תמונה ל־BMP",
+        description:
+          "המירו PNG, JPG או WebP ל־BMP בדפדפן. צפו והורידו מפת סיביות לא דחוסה בצבע 24 ביט, גווני אפור 8 ביט או שחור־לבן 1 ביט.",
+      },
+      hi: {
+        name: "इमेज से BMP कन्वर्टर",
+        description:
+          "ब्राउज़र में PNG, JPG या WebP को BMP में बदलें। असंपीड़ित 24-बिट रंग, 8-बिट ग्रेस्केल या 1-बिट श्वेत-श्याम बिटमैप देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Gambar ke BMP",
+        description:
+          "Konversi PNG, JPG, atau WebP ke BMP di browser. Pratinjau dan unduh bitmap tanpa kompresi berwarna 24-bit, skala abu-abu 8-bit, atau hitam putih 1-bit.",
+      },
+      it: {
+        name: "Convertitore immagini in BMP",
+        description:
+          "Converti PNG, JPG o WebP in BMP nel browser. Visualizza e scarica una bitmap non compressa a colori 24 bit, scala di grigi 8 bit o bianco e nero 1 bit.",
+      },
+      ja: {
+        name: "画像から BMP への変換",
+        description:
+          "ブラウザーで PNG、JPG、WebP を BMP に変換します。非圧縮の24ビットカラー、8ビットグレースケール、1ビット白黒ビットマップをプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "이미지를 BMP로 변환",
+        description:
+          "브라우저에서 PNG, JPG 또는 WebP를 BMP로 변환하세요. 압축되지 않은 24비트 컬러, 8비트 회색조 또는 1비트 흑백 비트맵을 미리 보고 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar Imej kepada BMP",
+        description:
+          "Tukar PNG, JPG atau WebP kepada BMP dalam pelayar. Pratonton dan muat turun peta bit tanpa pemampatan dalam warna 24-bit, skala kelabu 8-bit atau hitam putih 1-bit.",
+      },
+      nl: {
+        name: "Afbeelding naar BMP converteren",
+        description:
+          "Converteer PNG, JPG of WebP naar BMP in je browser. Bekijk en download een ongecomprimeerde bitmap met 24-bits kleur, 8-bits grijswaarden of 1-bits zwart-wit.",
+      },
+      no: {
+        name: "Konverter bilde til BMP",
+        description:
+          "Konverter PNG, JPG eller WebP til BMP i nettleseren. Forhåndsvis og last ned en ukomprimert bitmap med 24-bits farge, 8-bits gråtoner eller 1-bits svart-hvitt.",
+      },
+      pl: {
+        name: "Konwerter obrazu na BMP",
+        description:
+          "Konwertuj PNG, JPG lub WebP na BMP w przeglądarce. Obejrzyj i pobierz nieskompresowaną bitmapę w kolorze 24-bitowym, 8-bitowych odcieniach szarości lub 1-bitową czarno-białą.",
+      },
+      pt: {
+        name: "Conversor de imagem para BMP",
+        description:
+          "Converta PNG, JPG ou WebP para BMP no navegador. Visualize e baixe um bitmap não comprimido em cores de 24 bits, escala de cinza de 8 bits ou preto e branco de 1 bit.",
+      },
+      ru: {
+        name: "Конвертер изображения в BMP",
+        description:
+          "Преобразуйте PNG, JPG или WebP в BMP в браузере. Просмотрите и скачайте несжатую растровую картинку: 24-битный цвет, 8-битные оттенки серого или 1-битное чёрно-белое изображение.",
+      },
+      sv: {
+        name: "Konvertera bild till BMP",
+        description:
+          "Konvertera PNG, JPG eller WebP till BMP i webbläsaren. Förhandsgranska och ladda ner en okomprimerad bitmapp med 24-bitars färg, 8-bitars gråskala eller 1-bitars svartvitt.",
+      },
+      th: {
+        name: "แปลงภาพเป็น BMP",
+        description:
+          "แปลง PNG, JPG หรือ WebP เป็น BMP ในเบราว์เซอร์ ดูตัวอย่างและดาวน์โหลดบิตแมปแบบไม่บีบอัด สี 24 บิต ระดับเทา 8 บิต หรือขาวดำ 1 บิต",
+      },
+      tr: {
+        name: "Görüntüyü BMP’ye Dönüştürme",
+        description:
+          "PNG, JPG veya WebP’yi tarayıcınızda BMP’ye dönüştürün. Sıkıştırılmamış 24 bit renkli, 8 bit gri tonlamalı veya 1 bit siyah beyaz bitmap’i önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang BMP",
+        description:
+          "Chuyển PNG, JPG hoặc WebP sang BMP trong trình duyệt. Xem trước và tải bitmap không nén màu 24 bit, thang xám 8 bit hoặc đen trắng 1 bit.",
+      },
+      "zh-CN": {
+        name: "图片转 BMP",
+        description:
+          "在浏览器中将 PNG、JPG 或 WebP 转换为 BMP。预览并下载未压缩的 24 位彩色、8 位灰度或 1 位黑白位图。",
+      },
+      "zh-TW": {
+        name: "圖片轉 BMP",
+        description:
+          "在瀏覽器中將 PNG、JPG 或 WebP 轉換為 BMP。預覽並下載未壓縮的 24 位元彩色、8 位元灰階或 1 位元黑白點陣圖。",
+      },
+    },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: [
+      "image-resizer",
+      "image-to-png-converter",
+      "image-to-tiff-converter",
+    ],
+  },
+  {
     slug: "image-to-excel-converter",
     category: "image",
     secondaryCategories: ["spreadsheet"],
@@ -206621,6 +206760,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["still-image-conversion"],
     relatedTools: ["image-to-webp-converter", "batch-image-converter"],
+  },
+  "image-to-bmp-converter": {
+    slug: "image-to-bmp-converter",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "BMP converter",
+      "Windows bitmap",
+      "PNG to BMP",
+      "JPG to BMP",
+      "WebP to BMP",
+      "monochrome",
+      "1-bit BMP",
+      "8-bit grayscale",
+      "24-bit RGB",
+    ],
+    locales: {
+      ar: {
+        name: "محول الصور إلى BMP",
+        description:
+          "حوّل PNG أو JPG أو WebP إلى BMP في متصفحك. عاين ونزّل صورة نقطية غير مضغوطة ملونة 24 بت أو بتدرج رمادي 8 بت أو أبيض وأسود 1 بت.",
+      },
+      de: {
+        name: "Bild in BMP umwandeln",
+        description:
+          "Wandle PNG, JPG oder WebP im Browser in BMP um. Prüfe und lade eine unkomprimierte Bitmap mit 24-Bit-Farbe, 8-Bit-Graustufen oder 1-Bit-Schwarzweiß herunter.",
+      },
+      en: {
+        name: "Image to BMP Converter",
+        description:
+          "Convert PNG, JPG or WebP to BMP in your browser. Preview and download an uncompressed 24-bit color, 8-bit grayscale or 1-bit black-and-white bitmap.",
+      },
+      es: {
+        name: "Convertidor de imagen a BMP",
+        description:
+          "Convierte PNG, JPG o WebP a BMP en el navegador. Previsualiza y descarga un mapa de bits sin comprimir de 24 bits en color, 8 bits en escala de grises o 1 bit en blanco y negro.",
+      },
+      fr: {
+        name: "Convertisseur d’image en BMP",
+        description:
+          "Convertissez PNG, JPG ou WebP en BMP dans votre navigateur. Prévisualisez et téléchargez une image bitmap non compressée en couleur 24 bits, niveaux de gris 8 bits ou noir et blanc 1 bit.",
+      },
+      he: {
+        name: "ממיר תמונה ל־BMP",
+        description:
+          "המירו PNG, JPG או WebP ל־BMP בדפדפן. צפו והורידו מפת סיביות לא דחוסה בצבע 24 ביט, גווני אפור 8 ביט או שחור־לבן 1 ביט.",
+      },
+      hi: {
+        name: "इमेज से BMP कन्वर्टर",
+        description:
+          "ब्राउज़र में PNG, JPG या WebP को BMP में बदलें। असंपीड़ित 24-बिट रंग, 8-बिट ग्रेस्केल या 1-बिट श्वेत-श्याम बिटमैप देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Gambar ke BMP",
+        description:
+          "Konversi PNG, JPG, atau WebP ke BMP di browser. Pratinjau dan unduh bitmap tanpa kompresi berwarna 24-bit, skala abu-abu 8-bit, atau hitam putih 1-bit.",
+      },
+      it: {
+        name: "Convertitore immagini in BMP",
+        description:
+          "Converti PNG, JPG o WebP in BMP nel browser. Visualizza e scarica una bitmap non compressa a colori 24 bit, scala di grigi 8 bit o bianco e nero 1 bit.",
+      },
+      ja: {
+        name: "画像から BMP への変換",
+        description:
+          "ブラウザーで PNG、JPG、WebP を BMP に変換します。非圧縮の24ビットカラー、8ビットグレースケール、1ビット白黒ビットマップをプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "이미지를 BMP로 변환",
+        description:
+          "브라우저에서 PNG, JPG 또는 WebP를 BMP로 변환하세요. 압축되지 않은 24비트 컬러, 8비트 회색조 또는 1비트 흑백 비트맵을 미리 보고 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar Imej kepada BMP",
+        description:
+          "Tukar PNG, JPG atau WebP kepada BMP dalam pelayar. Pratonton dan muat turun peta bit tanpa pemampatan dalam warna 24-bit, skala kelabu 8-bit atau hitam putih 1-bit.",
+      },
+      nl: {
+        name: "Afbeelding naar BMP converteren",
+        description:
+          "Converteer PNG, JPG of WebP naar BMP in je browser. Bekijk en download een ongecomprimeerde bitmap met 24-bits kleur, 8-bits grijswaarden of 1-bits zwart-wit.",
+      },
+      no: {
+        name: "Konverter bilde til BMP",
+        description:
+          "Konverter PNG, JPG eller WebP til BMP i nettleseren. Forhåndsvis og last ned en ukomprimert bitmap med 24-bits farge, 8-bits gråtoner eller 1-bits svart-hvitt.",
+      },
+      pl: {
+        name: "Konwerter obrazu na BMP",
+        description:
+          "Konwertuj PNG, JPG lub WebP na BMP w przeglądarce. Obejrzyj i pobierz nieskompresowaną bitmapę w kolorze 24-bitowym, 8-bitowych odcieniach szarości lub 1-bitową czarno-białą.",
+      },
+      pt: {
+        name: "Conversor de imagem para BMP",
+        description:
+          "Converta PNG, JPG ou WebP para BMP no navegador. Visualize e baixe um bitmap não comprimido em cores de 24 bits, escala de cinza de 8 bits ou preto e branco de 1 bit.",
+      },
+      ru: {
+        name: "Конвертер изображения в BMP",
+        description:
+          "Преобразуйте PNG, JPG или WebP в BMP в браузере. Просмотрите и скачайте несжатую растровую картинку: 24-битный цвет, 8-битные оттенки серого или 1-битное чёрно-белое изображение.",
+      },
+      sv: {
+        name: "Konvertera bild till BMP",
+        description:
+          "Konvertera PNG, JPG eller WebP till BMP i webbläsaren. Förhandsgranska och ladda ner en okomprimerad bitmapp med 24-bitars färg, 8-bitars gråskala eller 1-bitars svartvitt.",
+      },
+      th: {
+        name: "แปลงภาพเป็น BMP",
+        description:
+          "แปลง PNG, JPG หรือ WebP เป็น BMP ในเบราว์เซอร์ ดูตัวอย่างและดาวน์โหลดบิตแมปแบบไม่บีบอัด สี 24 บิต ระดับเทา 8 บิต หรือขาวดำ 1 บิต",
+      },
+      tr: {
+        name: "Görüntüyü BMP’ye Dönüştürme",
+        description:
+          "PNG, JPG veya WebP’yi tarayıcınızda BMP’ye dönüştürün. Sıkıştırılmamış 24 bit renkli, 8 bit gri tonlamalı veya 1 bit siyah beyaz bitmap’i önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang BMP",
+        description:
+          "Chuyển PNG, JPG hoặc WebP sang BMP trong trình duyệt. Xem trước và tải bitmap không nén màu 24 bit, thang xám 8 bit hoặc đen trắng 1 bit.",
+      },
+      "zh-CN": {
+        name: "图片转 BMP",
+        description:
+          "在浏览器中将 PNG、JPG 或 WebP 转换为 BMP。预览并下载未压缩的 24 位彩色、8 位灰度或 1 位黑白位图。",
+      },
+      "zh-TW": {
+        name: "圖片轉 BMP",
+        description:
+          "在瀏覽器中將 PNG、JPG 或 WebP 轉換為 BMP。預覽並下載未壓縮的 24 位元彩色、8 位元灰階或 1 位元黑白點陣圖。",
+      },
+    },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: [
+      "image-resizer",
+      "image-to-png-converter",
+      "image-to-tiff-converter",
+    ],
   },
   "image-to-excel-converter": {
     slug: "image-to-excel-converter",

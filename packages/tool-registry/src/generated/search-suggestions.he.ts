@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ממיר תמונה ל־BMP",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "המרת תמונה ל־Excel",
     slug: "image-to-excel-converter",
   },

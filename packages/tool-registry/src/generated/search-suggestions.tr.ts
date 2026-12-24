@@ -2334,6 +2334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görüntüyü BMP’ye Dönüştürme",
+    slug: "image-to-bmp-converter",
+  },
+  {
+    category: "image",
     name: "Görseli Excel’e dönüştür",
     slug: "image-to-excel-converter",
   },

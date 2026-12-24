@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de imagen a BMP",
+  "description": "Convierte PNG, JPG o WebP a BMP en el navegador. Previsualiza y descarga un mapa de bits sin comprimir de 24 bits en color, 8 bits en escala de grises o 1 bit en blanco y negro."
+}
