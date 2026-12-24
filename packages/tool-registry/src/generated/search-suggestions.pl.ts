@@ -1248,6 +1248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "distance-and-midpoint-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator stopy dywidendy",
+    slug: "dividend-yield-calculator",
+  },
+  {
     category: "ebook",
     name: "Konwerter DjVu na PDF",
     slug: "djvu-to-pdf-converter",
