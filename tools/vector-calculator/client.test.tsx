@@ -65,7 +65,9 @@ test("switches dimensions, swaps vectors and copies a signed product", () => {
   click(m.swap)
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("A × B = (3, 4, -25)")
+    expect.stringMatching(
+      /A = \(-4, 3, 0\), B = \(3, 4, 1\)[\s\S]*A × B = \(3, 4, -25\)/
+    )
   )
   click("2D")
   edit("Bx", "1/0")
@@ -82,7 +84,7 @@ test("keeps results for zero vectors and isolates math in RTL copies", () => {
   render(<Tool lang="he" messages={m} />)
   for (const input of screen.getAllByRole("textbox"))
     fireEvent.change(input, { target: { value: "0" } })
-  expect(screen.getByText(m.zero)).toBeTruthy()
+  expect(screen.getByRole("status").textContent).toBe(m.zero)
   fireEvent.click(screen.getByText(m.copy))
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u2066A · B = 0\u2069")

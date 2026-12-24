@@ -11,8 +11,14 @@ const example = ["3", "4", "0", "-4", "3", "0"]
 const labels = ["Ax", "Ay", "Az", "Bx", "By", "Bz"]
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
 const bar = "flex flex-wrap items-center justify-between gap-2"
-function Plot({ u, v }: { u: number[]; v: number[] }) {
-  const scale = 90 / Math.max(Math.hypot(...u), Math.hypot(...v))
+function Plot({
+  vectors,
+}: {
+  vectors: { components: number[]; length: number }[]
+}) {
+  const max = Math.max(...vectors.map((v) => v.length))
+  if (!max) return null
+  const scale = 90 / max
   return (
     <svg
       viewBox="-155 -106 310 212"
@@ -33,8 +39,8 @@ function Plot({ u, v }: { u: number[]; v: number[] }) {
           y
         </text>
       </g>
-      {[u, v].map((vec, i) => {
-        const size = Math.hypot(...vec) * scale
+      {vectors.map(({ components: vec, length }, i) => {
+        const size = length * scale
         const angle = (Math.atan2(-vec[1]!, vec[0]!) * 180) / Math.PI
         const tip = Math.min(10, size / 2)
         return (
@@ -107,18 +113,22 @@ export default function VectorCalculator({
         [m.difference, "A − B", result.difference],
       ] as const)
     : []
-  const copy = rows
-    .map(([label, formula, value]) =>
-      value ? label + " · " + isolate(formula + " = " + value) : m.zero
-    )
-    .join("\n")
+  const copy = result
+    ? isolate(result.inputs) +
+      "\n" +
+      rows
+        .map(([label, formula, value]) =>
+          value ? label + " · " + isolate(formula + " = " + value) : m.zero
+        )
+        .join("\n")
+    : ""
   return (
     <fieldset
       disabled={!ready}
       className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2"
     >
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
-        <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className={bar}>
           <h2 className="font-medium">{m.vectors}</h2>
           <div
             role="group"
@@ -209,11 +219,7 @@ export default function VectorCalculator({
             {empty ? m.example : m.clear}
           </Button>
         </div>
-        {result &&
-          dimension === 2 &&
-          [...result.u, ...result.v].some((x) => x !== 0) && (
-            <Plot u={result.u} v={result.v} />
-          )}
+        {result && dimension === 2 && <Plot vectors={result.vectors} />}
       </div>
       <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5">
         <div className={bar}>
@@ -228,33 +234,33 @@ export default function VectorCalculator({
             className={button}
           />
         </div>
-        <div aria-live="polite">
-          {result ? (
-            <dl className="grid divide-y">
-              {rows.map(([label, formula, value]) => (
-                <div className={bar + " py-3"} key={formula}>
-                  <dt className="text-sm text-muted-foreground">
-                    {label}{" "}
-                    <bdi dir="ltr" className="font-medium text-foreground">
-                      {formula}
-                    </bdi>
-                  </dt>
-                  {value ? (
-                    <dd dir="ltr" className="font-medium tabular-nums">
-                      {value}
-                    </dd>
-                  ) : (
-                    <dd className="text-sm">{m.zero}</dd>
-                  )}
-                </div>
-              ))}
-            </dl>
-          ) : (
-            !invalid && (
-              <p className="text-sm text-muted-foreground">{m.empty}</p>
-            )
-          )}
-        </div>
+        <span className="sr-only" role="status" aria-atomic="true">
+          {result &&
+            (result.angle ? m.angle + " " + isolate(result.angle) : m.zero)}
+        </span>
+        {result ? (
+          <dl className="grid divide-y">
+            {rows.map(([label, formula, value]) => (
+              <div className={bar + " py-3"} key={formula}>
+                <dt className="text-sm text-muted-foreground">
+                  {label}{" "}
+                  <bdi dir="ltr" className="font-medium text-foreground">
+                    {formula}
+                  </bdi>
+                </dt>
+                {value ? (
+                  <dd dir="ltr" className="font-medium tabular-nums">
+                    {value}
+                  </dd>
+                ) : (
+                  <dd className="text-sm">{m.zero}</dd>
+                )}
+              </div>
+            ))}
+          </dl>
+        ) : (
+          !invalid && <p className="text-sm text-muted-foreground">{m.empty}</p>
+        )}
       </section>
     </fieldset>
   )

@@ -59,7 +59,10 @@ export function solve(values: ReturnType<typeof component>[], lang: string) {
     lengthB: display(lengthB),
     sum: tuple(sum),
     difference: tuple(diff),
-    u,
-    v,
+    inputs: `A = ${tuple(a)}, B = ${tuple(b)}`,
+    vectors: [
+      { components: u, length: lengthA },
+      { components: v, length: lengthB },
+    ],
   }
 }
