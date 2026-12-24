@@ -32,15 +32,22 @@ export default function BatteryRuntimeCalculator({
   const id = useId()
   const { errors, needsVoltage, current, result } = calculate(input, lang)
   const empty =
-    !input.capacity &&
-    !input.load &&
-    !input.share &&
-    !(needsVoltage && input.voltage)
+    !input.capacity.trim() &&
+    !input.load.trim() &&
+    !input.share.trim() &&
+    !(needsVoltage && input.voltage.trim())
   function field(key: Field) {
     const error = errors[key]
     const selector =
       key === "capacity" ? "capacityUnit" : key === "load" ? "loadUnit" : null
-    const unit = selector ? input[selector] : key === "voltage" ? "V" : "%"
+    const unit = selector ? input[selector] : "V"
+    const description = [
+      key !== "share" && id + key + "unit",
+      !selector && id + key + "hint",
+      error && id + key + "err",
+    ]
+      .filter(Boolean)
+      .join(" ")
     return (
       <div className="grid min-w-0 content-start gap-1.5">
         <label htmlFor={id + key} className="text-sm font-medium">
@@ -61,20 +68,16 @@ export default function BatteryRuntimeCalculator({
               })
             }
             aria-invalid={!!error}
-            aria-describedby={
-              id + key + "unit" + (error ? " " + id + key + "err" : "")
-            }
+            aria-describedby={description}
           />
-          <span
-            id={id + key + "unit"}
-            className={
-              selector || key === "share"
-                ? "sr-only"
-                : "text-sm text-muted-foreground"
-            }
-          >
-            {unit}
-          </span>
+          {key !== "share" && (
+            <span
+              id={id + key + "unit"}
+              className={selector ? "sr-only" : "text-sm text-muted-foreground"}
+            >
+              {unit}
+            </span>
+          )}
           {selector && (
             <select
               className="h-11 w-24 shrink-0 rounded-md border border-input bg-background px-2 text-base dark:scheme-dark"
@@ -152,11 +155,16 @@ export default function BatteryRuntimeCalculator({
         {needsVoltage && (
           <>
             {field("voltage")}
-            <p className="text-sm text-muted-foreground">{m.voltageHint}</p>
+            <p
+              id={id + "voltagehint"}
+              className="text-sm text-muted-foreground"
+            >
+              {m.voltageHint}
+            </p>
           </>
         )}
         {field("share")}
-        <p className="text-sm text-muted-foreground">
+        <p id={id + "sharehint"} className="text-sm text-muted-foreground">
           {current ? m.currentHint : m.powerHint}
         </p>
       </fieldset>
@@ -192,9 +200,9 @@ export default function BatteryRuntimeCalculator({
               ))}
             </dl>
           </>
-        ) : (
+        ) : Object.keys(errors).length === 0 ? (
           <p className="rounded-lg bg-muted p-4 text-sm">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

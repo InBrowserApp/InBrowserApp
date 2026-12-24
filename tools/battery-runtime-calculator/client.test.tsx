@@ -65,6 +65,9 @@ test("converts Ah to Wh and Wh to Ah at nominal battery voltage", () => {
   ).toBe("200")
 })
 test("rounds once across boundaries and keeps subsecond results positive", () => {
+  expect(
+    run({ capacity: "15", load: "7200", share: "100" }).result?.runtime
+  ).toBe("8 sec")
   const values = { load: "3600", share: "100" }
   expect(run({ ...values, capacity: "59.5" }).result?.runtime).toBe("1 min")
   expect(run({ ...values, capacity: "0.4" }).result).toMatchObject({
@@ -117,11 +120,13 @@ test("changes units, copies the calculation, clears and restores the example", (
   expect(screen.queryByText(m.ideal)).toBeNull()
   change(m.load, "-1")
   expect(screen.getByRole("alert").textContent).toBe(m.positive)
+  expect(screen.queryByText(m.empty)).toBeNull()
   click(m.clear)
   change(m.capacityUnit, "Wh")
   change(m.voltage, "1")
   click(m.clear)
   expect(screen.getByText(m.empty)).toBeTruthy()
+  change(m.capacity, "  ")
   click(m.example)
   expect(screen.getByText("7 hr 30 min")).toBeTruthy()
 })

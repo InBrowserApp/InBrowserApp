@@ -31,13 +31,13 @@ const scale = {
 }
 const D = Decimal.clone({ precision: 80 })
 
-function duration(hours: Decimal, lang: string) {
+function duration(amount: Decimal, rate: Decimal, lang: string) {
   const unit = (n: Decimal, unit: string) =>
     new Intl.NumberFormat(lang, { style: "unit", unit }).format(
       n.toFixed() as `${number}`
     )
-  // Round once before splitting so a carry never prints as 60 seconds.
-  let seconds = hours.times(3600).round()
+  // Convert before division to preserve exact half-second ties.
+  let seconds = amount.times(3600).div(rate).round()
   if (seconds.isZero()) return "< " + unit(new D(1), "second")
   const parts = []
   for (const [name, size] of [
@@ -81,8 +81,7 @@ export function calculate(input: InputValues, lang: string) {
   const numerator = charge ? rated.mul(voltage) : rated
   const denominator = current ? voltage : new D(1)
   const available = numerator.mul(share).div(100)
-  const hours = available.div(denominator.mul(draw))
-  const ideal = numerator.div(denominator.mul(draw))
+  const rate = denominator.mul(draw)
   function format(n: Decimal) {
     return new Intl.NumberFormat(
       lang,
@@ -94,10 +93,10 @@ export function calculate(input: InputValues, lang: string) {
   return {
     ...state,
     result: {
-      runtime: duration(hours, lang),
-      hours: format(hours),
+      runtime: duration(available, rate, lang),
+      hours: format(available.div(rate)),
       available: format(available.div(denominator)) + (current ? " Ah" : " Wh"),
-      ideal: duration(ideal, lang),
+      ideal: duration(numerator, rate, lang),
     },
   }
 }
