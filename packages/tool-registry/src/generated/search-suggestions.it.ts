@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Dissolvenza audio in entrata e uscita",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Lettore di file audio",
     slug: "audio-file-player",
   },

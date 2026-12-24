@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya buraya ses dosyası bırakın",
+  "privacy": "Ses cihazınızda kalır.",
+  "limits": "Mono veya stereo · En fazla 5 dakika · En fazla 64 MiB",
+  "apply": "Geçişleri uygula",
+  "processing": "Ses işleniyor…",
+  "ready": "Geçişli ses hazır.",
+  "original": "Orijinal",
+  "adjusted": "Geçişli",
+  "download": "WAV indir",
+  "noPreview": "Tarayıcınız orijinali oynatamıyor. İşlenmiş WAV dosyasını yine de dinleyebilirsiniz.",
+  "error": "Dosya işlenemedi. Başka bir kayıt deneyin veya WAV’a dönüştürün.",
+  "unsupported": "En fazla 5 dakika ve 64 MiB boyutunda mono veya stereo kayıt seçin.",
+  "hint": "Bir ucu değiştirmemek için süresini 0 yapın.",
+  "duration": "Süre",
+  "fadeIn": "Kademeli giriş (saniye)",
+  "fadeOut": "Kademeli çıkış (saniye)",
+  "invalid": "Saniye cinsinden, en fazla 3 ondalıklı negatif olmayan süre girin.",
+  "overlap": "İki geçişin toplamı kayıt süresini aşamaz.",
+  "zero": "En az bir geçişi sıfırdan uzun ayarlayın."
+}

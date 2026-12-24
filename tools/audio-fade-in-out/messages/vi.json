@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn tệp âm thanh",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp âm thanh vào đây",
+  "privacy": "Âm thanh ở lại trên thiết bị.",
+  "limits": "Mono hoặc stereo · Tối đa 5 phút · Tối đa 64 MiB",
+  "apply": "Áp dụng hiệu ứng mờ",
+  "processing": "Đang xử lý âm thanh…",
+  "ready": "Âm thanh đã xử lý sẵn sàng.",
+  "original": "Bản gốc",
+  "adjusted": "Đã làm mờ",
+  "download": "Tải WAV",
+  "noPreview": "Trình duyệt không thể phát bản gốc. Bạn vẫn có thể nghe WAV đã xử lý.",
+  "error": "Không thể xử lý tệp. Hãy thử bản ghi khác hoặc chuyển sang WAV.",
+  "unsupported": "Chọn bản ghi mono hoặc stereo tối đa 5 phút và 64 MiB.",
+  "hint": "Đặt thời gian của đầu hoặc cuối bằng 0 để giữ nguyên phần đó.",
+  "duration": "Thời lượng",
+  "fadeIn": "Tăng dần đầu (giây)",
+  "fadeOut": "Giảm dần cuối (giây)",
+  "invalid": "Nhập thời gian không âm tính bằng giây, tối đa 3 chữ số thập phân.",
+  "overlap": "Tổng hai khoảng làm mờ không được vượt độ dài bản ghi.",
+  "zero": "Đặt ít nhất một khoảng làm mờ lớn hơn không."
+}

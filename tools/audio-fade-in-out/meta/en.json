@@ -1,0 +1,4 @@
+{
+  "name": "Audio Fade In and Fade Out",
+  "description": "Fade audio in or out by setting the start and end durations separately. Compare the original and faded recording and save a WAV in your browser."
+}

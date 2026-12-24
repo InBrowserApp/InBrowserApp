@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Escolher arquivo de áudio",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou solte um arquivo de áudio aqui",
+  "privacy": "O áudio permanece no seu dispositivo.",
+  "limits": "Mono ou estéreo · Até 5 minutos · Máximo 64 MiB",
+  "apply": "Aplicar fades",
+  "processing": "Processando áudio…",
+  "ready": "O áudio com fades está pronto.",
+  "original": "Original",
+  "adjusted": "Com fades",
+  "download": "Baixar WAV",
+  "noPreview": "Seu navegador não consegue reproduzir o original. Você ainda pode ouvir o WAV processado.",
+  "error": "Não foi possível processar o arquivo. Tente outra gravação ou converta-a para WAV.",
+  "unsupported": "Escolha uma gravação mono ou estéreo de até 5 minutos e 64 MiB.",
+  "hint": "Defina qualquer duração como 0 para manter essa extremidade inalterada.",
+  "duration": "Duração",
+  "fadeIn": "Fade in (segundos)",
+  "fadeOut": "Fade out (segundos)",
+  "invalid": "Digite um tempo não negativo em segundos com até 3 casas decimais.",
+  "overlap": "Os dois fades juntos não podem exceder a duração da gravação.",
+  "zero": "Defina pelo menos um fade maior que zero."
+}

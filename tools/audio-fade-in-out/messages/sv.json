@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj en ljudfil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp en ljudfil här",
+  "privacy": "Ljudet stannar på din enhet.",
+  "limits": "Mono eller stereo · Högst 5 minuter · Max 64 MiB",
+  "apply": "Tillämpa in- och uttoning",
+  "processing": "Bearbetar ljud…",
+  "ready": "Ljudet med toningar är klart.",
+  "original": "Original",
+  "adjusted": "Med toningar",
+  "download": "Ladda ner WAV",
+  "noPreview": "Webbläsaren kan inte spela originalet. Du kan ändå lyssna på den bearbetade WAV-filen.",
+  "error": "Filen kunde inte bearbetas. Prova en annan inspelning eller konvertera till WAV.",
+  "unsupported": "Välj en mono- eller stereoinspelning på högst 5 minuter och 64 MiB.",
+  "hint": "Sätt en tid till 0 för att lämna den änden oförändrad.",
+  "duration": "Längd",
+  "fadeIn": "Intoning (sekunder)",
+  "fadeOut": "Uttoning (sekunder)",
+  "invalid": "Ange en icke-negativ tid i sekunder med högst 3 decimaler.",
+  "overlap": "Toningarna får tillsammans inte överstiga inspelningens längd.",
+  "zero": "Ange minst en toning som är längre än noll."
+}

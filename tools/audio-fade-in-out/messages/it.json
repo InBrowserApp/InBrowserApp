@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Scegli un file audio",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascina qui un file audio",
+  "privacy": "L’audio resta sul dispositivo.",
+  "limits": "Mono o stereo · Fino a 5 minuti · Massimo 64 MiB",
+  "apply": "Applica dissolvenze",
+  "processing": "Elaborazione audio…",
+  "ready": "L’audio con dissolvenze è pronto.",
+  "original": "Originale",
+  "adjusted": "Con dissolvenze",
+  "download": "Scarica WAV",
+  "noPreview": "Il browser non può riprodurre l’originale. Puoi comunque ascoltare il WAV elaborato.",
+  "error": "Impossibile elaborare il file. Prova un’altra registrazione o convertila in WAV.",
+  "unsupported": "Scegli una registrazione mono o stereo fino a 5 minuti e 64 MiB.",
+  "hint": "Imposta un tempo a 0 per lasciare invariata quell’estremità.",
+  "duration": "Durata",
+  "fadeIn": "Dissolvenza in entrata (secondi)",
+  "fadeOut": "Dissolvenza in uscita (secondi)",
+  "invalid": "Inserisci un tempo non negativo in secondi con massimo 3 decimali.",
+  "overlap": "Le due dissolvenze insieme non possono superare la durata della registrazione.",
+  "zero": "Imposta almeno una dissolvenza maggiore di zero."
+}

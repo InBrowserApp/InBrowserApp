@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Fundido de entrada y salida de audio",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Reproductor de archivos de audio",
     slug: "audio-file-player",
   },

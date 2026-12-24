@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Narastanie i wyciszanie dźwięku",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Odtwarzacz plików audio",
     slug: "audio-file-player",
   },

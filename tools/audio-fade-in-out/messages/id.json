@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih file audio",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau letakkan file audio di sini",
+  "privacy": "Audio tetap di perangkat Anda.",
+  "limits": "Mono atau stereo · Hingga 5 menit · Maks. 64 MiB",
+  "apply": "Terapkan fade",
+  "processing": "Memproses audio…",
+  "ready": "Audio dengan fade siap.",
+  "original": "Asli",
+  "adjusted": "Dengan fade",
+  "download": "Unduh WAV",
+  "noPreview": "Browser tidak dapat memutar versi asli. Anda tetap dapat mendengar WAV hasil pemrosesan.",
+  "error": "File tidak dapat diproses. Coba rekaman lain atau konversi ke WAV.",
+  "unsupported": "Pilih rekaman mono atau stereo hingga 5 menit dan 64 MiB.",
+  "hint": "Atur salah satu waktu ke 0 agar ujung itu tidak berubah.",
+  "duration": "Durasi",
+  "fadeIn": "Fade in (detik)",
+  "fadeOut": "Fade out (detik)",
+  "invalid": "Masukkan waktu tidak negatif dalam detik dengan maksimal 3 desimal.",
+  "overlap": "Kedua fade bersama-sama tidak boleh melebihi panjang rekaman.",
+  "zero": "Atur setidaknya satu fade lebih lama dari nol."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Fade in e fade out de áudio",
+  "description": "Aplique fade in ou fade out ajustando as durações de início e fim separadamente. Compare a gravação original e a processada e salve um WAV no navegador."
+}

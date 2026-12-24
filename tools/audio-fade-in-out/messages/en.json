@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Audio stays on your device.",
+  "limits": "Mono or stereo · Up to 5 minutes · 64 MiB max",
+  "apply": "Apply fades",
+  "processing": "Processing audio…",
+  "ready": "Faded audio is ready.",
+  "original": "Original",
+  "adjusted": "With fades",
+  "download": "Download WAV",
+  "noPreview": "Your browser cannot play the original. You can still listen to the processed WAV.",
+  "error": "Could not process this file. Try a different recording or convert it to WAV.",
+  "unsupported": "Choose a mono or stereo recording up to 5 minutes and 64 MiB.",
+  "hint": "Set either time to 0 to leave that end unchanged.",
+  "duration": "Duration",
+  "fadeIn": "Fade in (seconds)",
+  "fadeOut": "Fade out (seconds)",
+  "invalid": "Enter a nonnegative time in seconds with up to 3 decimal places.",
+  "overlap": "The two fades together cannot exceed the recording length.",
+  "zero": "Set at least one fade longer than zero."
+}

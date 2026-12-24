@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Làm mờ đầu và cuối âm thanh",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Trình phát tệp âm thanh",
     slug: "audio-file-player",
   },
