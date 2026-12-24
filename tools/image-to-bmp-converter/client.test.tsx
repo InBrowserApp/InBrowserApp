@@ -1,11 +1,12 @@
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Client from "./client"
 import m from "./messages/en.json"
 import type { Reply, Request } from "./worker"
 
-vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
+function link() {
+  return screen.getByRole("link", { name: m.download })
+}
 
 const workers: TestWorker[] = []
 function current() {
@@ -68,8 +69,22 @@ test("previews and saves only the latest conversion", () => {
   expect(current().request).toMatchObject({ threshold: 175, depth: 1 })
   current().reply(output)
   expect(screen.getByAltText(m.preview)).toBeTruthy()
-  fireEvent.click(button(m.download))
-  expect(downloadBlob).toHaveBeenCalledWith(output.blob, m.sampleName + ".bmp")
+  expect(link().getAttribute("download")).toBe(m.sampleName + ".bmp")
+  const url = screen.getByAltText(m.preview).getAttribute("src")
+  expect(link().getAttribute("href")).toBe(url)
+  const input = document.createElement("input")
+  document.body.append(input)
+  fireEvent.paste(input, {
+    clipboardData: {
+      files: [new File([], "other.png", { type: "image/png" })],
+    },
+  })
+  input.remove()
+  tick()
+  expect(link().getAttribute("href")).toBe(url)
+  fireEvent.change(screen.getByRole("slider"), { target: { value: "185" } })
+  expect(screen.queryByRole("link")).toBeNull()
+  expect(button(m.download).hasAttribute("disabled")).toBe(true)
   fireEvent.click(button(m.clear))
   expect(screen.queryByRole("img")).toBeNull()
   expect(document.activeElement).toBe(button(m.chooseFile))
@@ -90,6 +105,5 @@ test("handles failed files, clipboard images and worker errors", () => {
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "8" } })
   tick()
   current().reply(output)
-  fireEvent.click(button(m.download))
-  expect(downloadBlob).toHaveBeenCalledWith(output.blob, "logo.v2.bmp")
+  expect(link().getAttribute("download")).toBe("logo.v2.bmp")
 })

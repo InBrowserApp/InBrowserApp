@@ -4,7 +4,6 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Download, Eraser, ImageIcon } from "@workspace/ui/icons"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type { Depth } from "./core/bmp"
 import type { Request, Reply } from "./worker"
 import type english from "./messages/en.json"
@@ -55,6 +54,12 @@ export default function Client({
     setSource(file)
   }
   const paste = useEffectEvent((event: ClipboardEvent) => {
+    if (
+      event.target instanceof HTMLElement &&
+      (event.target.isContentEditable ||
+        event.target.closest("input, textarea"))
+    )
+      return
     const file = event.clipboardData?.files[0]
     if (!event.defaultPrevented && file?.type.startsWith("image/")) {
       event.preventDefault()
@@ -151,21 +156,25 @@ export default function Client({
                   <Eraser />
                   {m.clear}
                 </Button>
-                <Button
-                  className={button}
-                  disabled={!result}
-                  onClick={() => {
-                    if (result)
-                      downloadBlob(
-                        result.blob,
+                {result && url ? (
+                  <Button asChild className={button}>
+                    <a
+                      href={url}
+                      download={
                         ((name ?? "").replace(/\.[^.]+$/, "") || "image") +
-                          ".bmp"
-                      )
-                  }}
-                >
-                  <Download />
-                  {m.download}
-                </Button>
+                        ".bmp"
+                      }
+                    >
+                      <Download />
+                      {m.download}
+                    </a>
+                  </Button>
+                ) : (
+                  <Button className={button} disabled>
+                    <Download />
+                    {m.download}
+                  </Button>
+                )}
               </div>
             </div>
             {typeof reply === "string" ? (
@@ -173,12 +182,12 @@ export default function Client({
                 {m[reply]}
               </p>
             ) : (
-              <div className="flex min-h-40 items-center justify-center overflow-hidden rounded-lg border bg-muted">
+              <div className="flex h-[clamp(10rem,50vw,50svh)] items-center justify-center overflow-hidden rounded-lg border bg-muted">
                 {result && url && (
                   <img
                     src={url}
                     alt={m.preview}
-                    className="block h-auto max-h-[55svh] max-w-full object-contain"
+                    className="block h-auto max-h-full max-w-full object-contain"
                   />
                 )}
               </div>
