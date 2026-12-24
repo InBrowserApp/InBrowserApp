@@ -61090,6 +61090,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nd-filter-calculator",
+    language: "ar",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "de",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "en",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "es",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "fr",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "he",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "hi",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "id",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "it",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "ja",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "ko",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "ms",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "nl",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "no",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "pl",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "pt",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "ru",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "sv",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "th",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "tr",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "vi",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "nd-filter-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "net-worth-calculator",
     language: "ar",
   },

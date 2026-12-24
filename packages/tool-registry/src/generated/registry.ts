@@ -88269,6 +88269,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["morse-code-converter", "ipa-keyboard", "case-converter"],
   },
   {
+    slug: "nd-filter-calculator",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "ND filter calculator",
+      "neutral density",
+      "long exposure",
+      "shutter speed",
+      "ND1000",
+      "ND64",
+      "optical density",
+      "stops",
+      "photography",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مرشح ND",
+        description:
+          "احسب سرعة الغالق للتعريض الطويل باستخدام مرشح ND واحد أو أكثر. أدخل الوقفات أو معامل المرشح أو الكثافة البصرية لمعرفة زمن التعريض ونفاذية الضوء.",
+      },
+      de: {
+        name: "ND-Filter-Rechner",
+        description:
+          "Berechne die Belichtungszeit für Langzeitbelichtungen mit einem oder mehreren ND-Filtern. Gib Blendenstufen, Filterfaktor oder optische Dichte ein, um Belichtungszeit und Lichtdurchlässigkeit zu ermitteln.",
+      },
+      en: {
+        name: "ND Filter Calculator",
+        description:
+          "Calculate shutter speed for long exposures with one or more ND filters. Enter stops, filter factor or optical density to find exposure time and light transmission.",
+      },
+      es: {
+        name: "Calculadora de filtro ND",
+        description:
+          "Calcula la velocidad de obturación para largas exposiciones con uno o más filtros ND. Introduce pasos, factor de filtro o densidad óptica para hallar el tiempo y la transmisión de luz.",
+      },
+      fr: {
+        name: "Calculateur de filtre ND",
+        description:
+          "Calculez la vitesse d’obturation pour les poses longues avec un ou plusieurs filtres ND. Saisissez les stops, le facteur de filtre ou la densité optique pour trouver le temps et la transmission lumineuse.",
+      },
+      he: {
+        name: "מחשבון מסנן ND",
+        description:
+          "חשבו מהירות תריס לחשיפות ארוכות עם מסנן ND אחד או יותר. הזינו סטופים, מקדם מסנן או צפיפות אופטית לקבלת זמן החשיפה והעברת האור.",
+      },
+      hi: {
+        name: "ND फ़िल्टर कैलकुलेटर",
+        description:
+          "एक या अधिक ND फ़िल्टर से लंबे एक्सपोज़र की शटर स्पीड निकालें। एक्सपोज़र समय और प्रकाश संचरण के लिए स्टॉप, फ़िल्टर फ़ैक्टर या ऑप्टिकल डेंसिटी दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Filter ND",
+        description:
+          "Hitung kecepatan rana untuk eksposur panjang dengan satu atau beberapa filter ND. Masukkan stop, faktor filter, atau densitas optik untuk mengetahui waktu eksposur dan transmisi cahaya.",
+      },
+      it: {
+        name: "Calcolatore filtro ND",
+        description:
+          "Calcola il tempo di scatto per lunghe esposizioni con uno o più filtri ND. Inserisci stop, fattore filtro o densità ottica per trovare tempo di esposizione e trasmissione della luce.",
+      },
+      ja: {
+        name: "NDフィルター計算機",
+        description:
+          "NDフィルターを使った長時間露光のシャッタースピードを計算。段数、フィルター係数、光学濃度から露光時間と透過率を求めます。",
+      },
+      ko: {
+        name: "ND 필터 계산기",
+        description:
+          "하나 이상의 ND 필터를 사용할 때 장노출 셔터 속도를 계산합니다. 스톱, 필터 계수 또는 광학 밀도로 노출 시간과 투과율을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Penapis ND",
+        description:
+          "Hitung kelajuan pengatup untuk dedahan panjang dengan satu atau lebih penapis ND. Masukkan stop, faktor penapis atau ketumpatan optik untuk mendapatkan masa dedahan dan transmisi cahaya.",
+      },
+      nl: {
+        name: "ND-filtercalculator",
+        description:
+          "Bereken de sluitertijd voor lange belichtingen met een of meer ND-filters. Voer stops, filterfactor of optische dichtheid in voor de belichtingstijd en lichtdoorlaatbaarheid.",
+      },
+      no: {
+        name: "ND-filterkalkulator",
+        description:
+          "Beregn lukkertid for langtidseksponering med ett eller flere ND-filtre. Oppgi trinn, filterfaktor eller optisk tetthet for å finne eksponeringstid og lysgjennomgang.",
+      },
+      pl: {
+        name: "Kalkulator filtrów ND",
+        description:
+          "Oblicz czas otwarcia migawki dla długich ekspozycji z jednym lub kilkoma filtrami ND. Podaj stopnie, współczynnik filtra lub gęstość optyczną, aby poznać czas ekspozycji i przepuszczalność światła.",
+      },
+      pt: {
+        name: "Calculadora de filtro ND",
+        description:
+          "Calcule a velocidade do obturador para longas exposições com um ou mais filtros ND. Informe stops, fator de filtro ou densidade óptica para encontrar tempo e transmissão de luz.",
+      },
+      ru: {
+        name: "Калькулятор ND-фильтров",
+        description:
+          "Рассчитайте выдержку для длительной экспозиции с одним или несколькими ND-фильтрами. Укажите ступени, кратность фильтра или оптическую плотность, чтобы узнать время экспозиции и светопропускание.",
+      },
+      sv: {
+        name: "ND-filterkalkylator",
+        description:
+          "Beräkna slutartiden för lång exponering med ett eller flera ND-filter. Ange steg, filterfaktor eller optisk densitet för att få exponeringstid och ljusgenomsläpp.",
+      },
+      th: {
+        name: "เครื่องคำนวณฟิลเตอร์ ND",
+        description:
+          "คำนวณความเร็วชัตเตอร์สำหรับการเปิดรับแสงนานด้วยฟิลเตอร์ ND จากจำนวนสต็อป ตัวคูณฟิลเตอร์ หรือความหนาแน่นเชิงแสง",
+      },
+      tr: {
+        name: "ND Filtre Hesaplayıcı",
+        description:
+          "Bir veya daha fazla ND filtreyle uzun pozlama için enstantane süresini hesaplayın. Pozlama süresini ve ışık geçirgenliğini bulmak için stop, filtre faktörü veya optik yoğunluk girin.",
+      },
+      vi: {
+        name: "Máy tính kính lọc ND",
+        description:
+          "Tính tốc độ màn trập khi phơi sáng dài với một hoặc nhiều kính lọc ND bằng số stop, hệ số lọc hoặc mật độ quang học.",
+      },
+      "zh-CN": {
+        name: "ND 减光镜计算器",
+        description:
+          "计算使用一个或多个 ND 滤镜时的长曝光快门速度。输入档数、滤镜倍率或光学密度，求出曝光时间和透光率。",
+      },
+      "zh-TW": {
+        name: "ND 濾鏡計算機",
+        description:
+          "計算使用一片或多片 ND 濾鏡時的長曝光快門速度。輸入級數、濾鏡係數或光學密度，求出曝光時間與透光率。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "exposure-triangle-practice",
+      "time-lapse-calculator",
+      "timer",
+    ],
+  },
+  {
     slug: "net-worth-calculator",
     category: "finance",
     icon: "scale",
@@ -233671,6 +233810,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["morse-code-converter", "ipa-keyboard", "case-converter"],
+  },
+  "nd-filter-calculator": {
+    slug: "nd-filter-calculator",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "ND filter calculator",
+      "neutral density",
+      "long exposure",
+      "shutter speed",
+      "ND1000",
+      "ND64",
+      "optical density",
+      "stops",
+      "photography",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مرشح ND",
+        description:
+          "احسب سرعة الغالق للتعريض الطويل باستخدام مرشح ND واحد أو أكثر. أدخل الوقفات أو معامل المرشح أو الكثافة البصرية لمعرفة زمن التعريض ونفاذية الضوء.",
+      },
+      de: {
+        name: "ND-Filter-Rechner",
+        description:
+          "Berechne die Belichtungszeit für Langzeitbelichtungen mit einem oder mehreren ND-Filtern. Gib Blendenstufen, Filterfaktor oder optische Dichte ein, um Belichtungszeit und Lichtdurchlässigkeit zu ermitteln.",
+      },
+      en: {
+        name: "ND Filter Calculator",
+        description:
+          "Calculate shutter speed for long exposures with one or more ND filters. Enter stops, filter factor or optical density to find exposure time and light transmission.",
+      },
+      es: {
+        name: "Calculadora de filtro ND",
+        description:
+          "Calcula la velocidad de obturación para largas exposiciones con uno o más filtros ND. Introduce pasos, factor de filtro o densidad óptica para hallar el tiempo y la transmisión de luz.",
+      },
+      fr: {
+        name: "Calculateur de filtre ND",
+        description:
+          "Calculez la vitesse d’obturation pour les poses longues avec un ou plusieurs filtres ND. Saisissez les stops, le facteur de filtre ou la densité optique pour trouver le temps et la transmission lumineuse.",
+      },
+      he: {
+        name: "מחשבון מסנן ND",
+        description:
+          "חשבו מהירות תריס לחשיפות ארוכות עם מסנן ND אחד או יותר. הזינו סטופים, מקדם מסנן או צפיפות אופטית לקבלת זמן החשיפה והעברת האור.",
+      },
+      hi: {
+        name: "ND फ़िल्टर कैलकुलेटर",
+        description:
+          "एक या अधिक ND फ़िल्टर से लंबे एक्सपोज़र की शटर स्पीड निकालें। एक्सपोज़र समय और प्रकाश संचरण के लिए स्टॉप, फ़िल्टर फ़ैक्टर या ऑप्टिकल डेंसिटी दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Filter ND",
+        description:
+          "Hitung kecepatan rana untuk eksposur panjang dengan satu atau beberapa filter ND. Masukkan stop, faktor filter, atau densitas optik untuk mengetahui waktu eksposur dan transmisi cahaya.",
+      },
+      it: {
+        name: "Calcolatore filtro ND",
+        description:
+          "Calcola il tempo di scatto per lunghe esposizioni con uno o più filtri ND. Inserisci stop, fattore filtro o densità ottica per trovare tempo di esposizione e trasmissione della luce.",
+      },
+      ja: {
+        name: "NDフィルター計算機",
+        description:
+          "NDフィルターを使った長時間露光のシャッタースピードを計算。段数、フィルター係数、光学濃度から露光時間と透過率を求めます。",
+      },
+      ko: {
+        name: "ND 필터 계산기",
+        description:
+          "하나 이상의 ND 필터를 사용할 때 장노출 셔터 속도를 계산합니다. 스톱, 필터 계수 또는 광학 밀도로 노출 시간과 투과율을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Penapis ND",
+        description:
+          "Hitung kelajuan pengatup untuk dedahan panjang dengan satu atau lebih penapis ND. Masukkan stop, faktor penapis atau ketumpatan optik untuk mendapatkan masa dedahan dan transmisi cahaya.",
+      },
+      nl: {
+        name: "ND-filtercalculator",
+        description:
+          "Bereken de sluitertijd voor lange belichtingen met een of meer ND-filters. Voer stops, filterfactor of optische dichtheid in voor de belichtingstijd en lichtdoorlaatbaarheid.",
+      },
+      no: {
+        name: "ND-filterkalkulator",
+        description:
+          "Beregn lukkertid for langtidseksponering med ett eller flere ND-filtre. Oppgi trinn, filterfaktor eller optisk tetthet for å finne eksponeringstid og lysgjennomgang.",
+      },
+      pl: {
+        name: "Kalkulator filtrów ND",
+        description:
+          "Oblicz czas otwarcia migawki dla długich ekspozycji z jednym lub kilkoma filtrami ND. Podaj stopnie, współczynnik filtra lub gęstość optyczną, aby poznać czas ekspozycji i przepuszczalność światła.",
+      },
+      pt: {
+        name: "Calculadora de filtro ND",
+        description:
+          "Calcule a velocidade do obturador para longas exposições com um ou mais filtros ND. Informe stops, fator de filtro ou densidade óptica para encontrar tempo e transmissão de luz.",
+      },
+      ru: {
+        name: "Калькулятор ND-фильтров",
+        description:
+          "Рассчитайте выдержку для длительной экспозиции с одним или несколькими ND-фильтрами. Укажите ступени, кратность фильтра или оптическую плотность, чтобы узнать время экспозиции и светопропускание.",
+      },
+      sv: {
+        name: "ND-filterkalkylator",
+        description:
+          "Beräkna slutartiden för lång exponering med ett eller flera ND-filter. Ange steg, filterfaktor eller optisk densitet för att få exponeringstid och ljusgenomsläpp.",
+      },
+      th: {
+        name: "เครื่องคำนวณฟิลเตอร์ ND",
+        description:
+          "คำนวณความเร็วชัตเตอร์สำหรับการเปิดรับแสงนานด้วยฟิลเตอร์ ND จากจำนวนสต็อป ตัวคูณฟิลเตอร์ หรือความหนาแน่นเชิงแสง",
+      },
+      tr: {
+        name: "ND Filtre Hesaplayıcı",
+        description:
+          "Bir veya daha fazla ND filtreyle uzun pozlama için enstantane süresini hesaplayın. Pozlama süresini ve ışık geçirgenliğini bulmak için stop, filtre faktörü veya optik yoğunluk girin.",
+      },
+      vi: {
+        name: "Máy tính kính lọc ND",
+        description:
+          "Tính tốc độ màn trập khi phơi sáng dài với một hoặc nhiều kính lọc ND bằng số stop, hệ số lọc hoặc mật độ quang học.",
+      },
+      "zh-CN": {
+        name: "ND 减光镜计算器",
+        description:
+          "计算使用一个或多个 ND 滤镜时的长曝光快门速度。输入档数、滤镜倍率或光学密度，求出曝光时间和透光率。",
+      },
+      "zh-TW": {
+        name: "ND 濾鏡計算機",
+        description:
+          "計算使用一片或多片 ND 濾鏡時的長曝光快門速度。輸入級數、濾鏡係數或光學密度，求出曝光時間與透光率。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "exposure-triangle-practice",
+      "time-lapse-calculator",
+      "timer",
+    ],
   },
   "net-worth-calculator": {
     slug: "net-worth-calculator",

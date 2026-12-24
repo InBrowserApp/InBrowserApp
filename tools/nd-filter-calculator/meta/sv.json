@@ -1,0 +1,4 @@
+{
+  "name": "ND-filterkalkylator",
+  "description": "Beräkna slutartiden för lång exponering med ett eller flera ND-filter. Ange steg, filterfaktor eller optisk densitet för att få exponeringstid och ljusgenomsläpp."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de filtro ND",
+  "description": "Calcula la velocidad de obturación para largas exposiciones con uno o más filtros ND. Introduce pasos, factor de filtro o densidad óptica para hallar el tiempo y la transmisión de luz."
+}

@@ -3323,6 +3323,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "image",
+    name: "ND Filter Calculator",
+    slug: "nd-filter-calculator",
+  },
+  {
     category: "finance",
     name: "Net Worth Calculator",
     slug: "net-worth-calculator",

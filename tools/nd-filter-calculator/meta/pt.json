@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de filtro ND",
+  "description": "Calcule a velocidade do obturador para longas exposições com um ou mais filtros ND. Informe stops, fator de filtro ou densidade óptica para encontrar tempo e transmissão de luz."
+}

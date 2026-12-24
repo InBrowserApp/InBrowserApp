@@ -1,0 +1,4 @@
+{
+  "name": "ND-filterkalkulator",
+  "description": "Beregn lukkertid for langtidseksponering med ett eller flere ND-filtre. Oppgi trinn, filterfaktor eller optisk tetthet for å finne eksponeringstid og lysgjennomgang."
+}

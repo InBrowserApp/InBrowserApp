@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de filtre ND",
+  "description": "Calculez la vitesse d’obturation pour les poses longues avec un ou plusieurs filtres ND. Saisissez les stops, le facteur de filtre ou la densité optique pour trouver le temps et la transmission lumineuse."
+}
