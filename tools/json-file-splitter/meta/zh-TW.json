@@ -1,0 +1,4 @@
+{
+  "name": "JSON 檔案分割器",
+  "description": "依記錄數或檔案大小分割 JSON 陣列或 JSON Lines 檔案，保留大型 ID 的所有位數，並在 ZIP 中下載編號檔案。"
+}

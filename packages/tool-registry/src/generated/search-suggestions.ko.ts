@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 파일 분할기",
+    slug: "json-file-splitter",
+  },
+  {
+    category: "json",
     name: "JSON 포맷터",
     slug: "json-formatter",
   },

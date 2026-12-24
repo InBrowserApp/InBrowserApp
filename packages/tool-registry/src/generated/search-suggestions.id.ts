@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Pemecah File JSON",
+    slug: "json-file-splitter",
+  },
+  {
+    category: "json",
     name: "Pemformat JSON",
     slug: "json-formatter",
   },

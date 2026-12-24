@@ -1,0 +1,4 @@
+{
+  "name": "Dzielenie pliku JSON",
+  "description": "Podziel tablicę JSON lub plik JSON Lines według liczby rekordów albo rozmiaru i pobierz ponumerowane pliki w ZIP."
+}

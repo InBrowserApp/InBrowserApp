@@ -47198,6 +47198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-file-splitter",
+    language: "ar",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "de",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "en",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "es",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "fr",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "he",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "hi",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "id",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "it",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "ja",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "ko",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "ms",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "nl",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "no",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "pl",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "pt",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "ru",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "sv",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "th",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "tr",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "vi",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-file-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "json-formatter",
     language: "ar",
   },

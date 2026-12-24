@@ -632,6 +632,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "jmespath-tester": () => import("@tool/jmespath-tester/page"),
   "join-csv-files": () => import("@tool/join-csv-files/page"),
   "json-diff-path": () => import("@tool/json-diff-path/page"),
+  "json-file-splitter": () => import("@tool/json-file-splitter/page"),
   "json-formatter": () => import("@tool/json-formatter/page"),
   "json-jsonl-converter": () => import("@tool/json-jsonl-converter/page"),
   "json-ld-generator": () => import("@tool/json-ld-generator/page"),

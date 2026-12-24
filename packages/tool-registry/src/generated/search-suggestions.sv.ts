@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Dela JSON-fil",
+    slug: "json-file-splitter",
+  },
+  {
+    category: "json",
     name: "JSON-formaterare",
     slug: "json-formatter",
   },

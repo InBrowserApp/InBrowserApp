@@ -1,0 +1,4 @@
+{
+  "name": "JSON File Splitter",
+  "description": "Split a JSON array or JSON Lines file by record count or file size. Keep large IDs intact and download numbered JSON, JSONL or NDJSON files in a ZIP."
+}

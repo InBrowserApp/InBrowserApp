@@ -1,0 +1,4 @@
+{
+  "name": "Del JSON-fil",
+  "description": "Del en JSON-array eller JSON Lines-fil etter antall poster eller filstørrelse og last ned nummererte filer i en ZIP."
+}
