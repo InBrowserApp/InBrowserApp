@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เฟดเสียงเข้าและออก",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "โปรแกรมเล่นไฟล์เสียง",
     slug: "audio-file-player",
   },

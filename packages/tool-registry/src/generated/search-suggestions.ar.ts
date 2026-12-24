@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "تدرّج الصوت في البداية والنهاية",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "مشغّل ملفات الصوت",
     slug: "audio-file-player",
   },

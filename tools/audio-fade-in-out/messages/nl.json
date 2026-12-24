@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Kies een audiobestand",
+  "changeFile": "Ander bestand",
+  "dropHint": "Of sleep hier een audiobestand naartoe",
+  "privacy": "Audio blijft op je apparaat.",
+  "limits": "Mono of stereo · Maximaal 5 minuten · Max. 64 MiB",
+  "apply": "Fades toepassen",
+  "processing": "Audio verwerken…",
+  "ready": "Audio met fades is klaar.",
+  "original": "Origineel",
+  "adjusted": "Met fades",
+  "download": "WAV downloaden",
+  "noPreview": "Je browser kan het origineel niet afspelen. Je kunt wel naar de verwerkte WAV luisteren.",
+  "error": "Bestand verwerken mislukt. Probeer een andere opname of converteer deze naar WAV.",
+  "unsupported": "Kies een mono- of stereo-opname van maximaal 5 minuten en 64 MiB.",
+  "hint": "Zet een tijd op 0 om dat uiteinde ongewijzigd te laten.",
+  "duration": "Duur",
+  "fadeIn": "Infaden (seconden)",
+  "fadeOut": "Uitfaden (seconden)",
+  "invalid": "Vul een niet-negatieve tijd in seconden in met maximaal 3 decimalen.",
+  "overlap": "De twee fades samen mogen niet langer zijn dan de opname.",
+  "zero": "Stel minstens één fade langer dan nul in."
+}

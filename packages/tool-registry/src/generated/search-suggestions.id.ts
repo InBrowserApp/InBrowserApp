@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Fade In dan Fade Out Audio",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Pemutar File Audio",
     slug: "audio-file-player",
   },

@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Плавное начало и затухание аудио",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Проигрыватель аудиофайлов",
     slug: "audio-file-player",
   },

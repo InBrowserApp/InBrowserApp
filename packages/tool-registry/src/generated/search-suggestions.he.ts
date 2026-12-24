@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "פייד אין ופייד אאוט לשמע",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "נגן קובצי שמע",
     slug: "audio-file-player",
   },

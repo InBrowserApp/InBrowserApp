@@ -6608,6 +6608,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-fade-in-out",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "fade in audio",
+      "fade out audio",
+      "audio fade",
+      "fade MP3",
+      "WAV",
+      "volume envelope",
+      "podcast",
+    ],
+    locales: {
+      ar: {
+        name: "تدرّج الصوت في البداية والنهاية",
+        description:
+          "اجعل الصوت يتصاعد أو يتلاشى بتحديد مدة البداية والنهاية كل على حدة. قارن التسجيل الأصلي والمعدّل واحفظ WAV في متصفحك.",
+      },
+      de: {
+        name: "Audio ein- und ausblenden",
+        description:
+          "Blende Audio ein oder aus, indem du Anfangs- und Enddauer getrennt einstellst. Vergleiche Original und bearbeitete Aufnahme und speichere WAV im Browser.",
+      },
+      en: {
+        name: "Audio Fade In and Fade Out",
+        description:
+          "Fade audio in or out by setting the start and end durations separately. Compare the original and faded recording and save a WAV in your browser.",
+      },
+      es: {
+        name: "Fundido de entrada y salida de audio",
+        description:
+          "Aplica fundidos de entrada o salida ajustando sus duraciones por separado. Compara la grabación original y la procesada y guarda un WAV en el navegador.",
+      },
+      fr: {
+        name: "Fondu d’entrée et de sortie audio",
+        description:
+          "Appliquez un fondu d’entrée ou de sortie en réglant séparément leur durée. Comparez l’enregistrement original et traité, puis enregistrez un WAV dans votre navigateur.",
+      },
+      he: {
+        name: "פייד אין ופייד אאוט לשמע",
+        description:
+          "הגדירו בנפרד משך עלייה ודעיכה של השמע. השוו בין ההקלטה המקורית למעובדת ושמרו WAV בדפדפן.",
+      },
+      hi: {
+        name: "ऑडियो फ़ेड इन और फ़ेड आउट",
+        description:
+          "शुरुआत और अंत की अवधि अलग सेट करके ऑडियो फ़ेड इन या आउट करें। मूल और बदली रिकॉर्डिंग की तुलना करके ब्राउज़र में WAV सहेजें।",
+      },
+      id: {
+        name: "Fade In dan Fade Out Audio",
+        description:
+          "Atur durasi awal dan akhir secara terpisah untuk fade in atau fade out audio. Bandingkan rekaman asli dan hasilnya lalu simpan WAV di browser.",
+      },
+      it: {
+        name: "Dissolvenza audio in entrata e uscita",
+        description:
+          "Applica una dissolvenza in entrata o in uscita impostando separatamente le durate. Confronta la registrazione originale e quella elaborata e salva un WAV nel browser.",
+      },
+      ja: {
+        name: "音声のフェードイン・フェードアウト",
+        description:
+          "開始と終了の時間を別々に設定して音声をフェード。元の録音と比較し、ブラウザでWAVを保存できます。",
+      },
+      ko: {
+        name: "오디오 페이드 인·아웃",
+        description:
+          "시작과 끝의 시간을 따로 설정해 오디오를 페이드 인 또는 아웃합니다. 원본과 비교하고 브라우저에서 WAV로 저장하세요.",
+      },
+      ms: {
+        name: "Fade In dan Fade Out Audio",
+        description:
+          "Tetapkan tempoh mula dan akhir secara berasingan untuk fade in atau fade out audio. Bandingkan rakaman asal dan yang dilaraskan lalu simpan WAV dalam pelayar.",
+      },
+      nl: {
+        name: "Audio in- en uitfaden",
+        description:
+          "Laat audio in- of uitfaden met afzonderlijke tijden voor begin en einde. Vergelijk het origineel met de aangepaste opname en sla WAV op in je browser.",
+      },
+      no: {
+        name: "Ton lyd inn og ut",
+        description:
+          "Ton lyd inn eller ut med separate tider for start og slutt. Sammenlign originalt og tonet opptak og lagre WAV i nettleseren.",
+      },
+      pl: {
+        name: "Narastanie i wyciszanie dźwięku",
+        description:
+          "Ustaw osobno czas narastania i wyciszania dźwięku. Porównaj oryginał z poprawionym nagraniem i zapisz WAV w przeglądarce.",
+      },
+      pt: {
+        name: "Fade in e fade out de áudio",
+        description:
+          "Aplique fade in ou fade out ajustando as durações de início e fim separadamente. Compare a gravação original e a processada e salve um WAV no navegador.",
+      },
+      ru: {
+        name: "Плавное начало и затухание аудио",
+        description:
+          "Настройте длительность нарастания и затухания звука отдельно. Сравните оригинал с обработанной записью и сохраните WAV в браузере.",
+      },
+      sv: {
+        name: "Tona in och ut ljud",
+        description:
+          "Tona in eller ut ljud med separata tider för början och slut. Jämför originalet med den tonade inspelningen och spara WAV i webbläsaren.",
+      },
+      th: {
+        name: "เฟดเสียงเข้าและออก",
+        description:
+          "ตั้งเวลาต้นและท้ายแยกกันเพื่อเฟดเสียงเข้าออก เปรียบเทียบต้นฉบับกับเสียงที่ปรับแล้วและบันทึก WAV ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Sese Kademeli Giriş ve Çıkış",
+        description:
+          "Başlangıç ve bitiş sürelerini ayrı ayarlayarak sese kademeli giriş veya çıkış uygulayın. Orijinal ve işlenmiş kaydı karşılaştırın ve tarayıcınızda WAV kaydedin.",
+      },
+      vi: {
+        name: "Tăng và giảm dần âm lượng",
+        description:
+          "Đặt riêng thời gian tăng âm lượng ở đầu và giảm âm lượng ở cuối bản ghi. Nghe thử, so sánh với bản gốc rồi tải tệp WAV ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "音频淡入淡出",
+        description:
+          "分别设置开头和结尾时长，为音频添加淡入或淡出。比较原录音与处理结果，并在浏览器中保存 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊淡入淡出",
+        description:
+          "分別設定開頭和結尾時間，為音訊加入淡入或淡出。比較原錄音與處理結果，並在瀏覽器中儲存 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-file-player",
     category: "audio",
     icon: "audio-lines",

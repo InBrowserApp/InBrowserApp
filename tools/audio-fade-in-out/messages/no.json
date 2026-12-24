@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en lydfil her",
+  "privacy": "Lyden blir på enheten din.",
+  "limits": "Mono eller stereo · Opptil 5 minutter · Maks 64 MiB",
+  "apply": "Bruk inn- og uttoning",
+  "processing": "Behandler lyd…",
+  "ready": "Lyden med toninger er klar.",
+  "original": "Original",
+  "adjusted": "Med toninger",
+  "download": "Last ned WAV",
+  "noPreview": "Nettleseren kan ikke spille originalen. Du kan likevel lytte til den behandlede WAV-filen.",
+  "error": "Kunne ikke behandle filen. Prøv et annet opptak eller konverter til WAV.",
+  "unsupported": "Velg et mono- eller stereoopptak på opptil 5 minutter og 64 MiB.",
+  "hint": "Sett en tid til 0 for å la den enden være uendret.",
+  "duration": "Varighet",
+  "fadeIn": "Inntoning (sekunder)",
+  "fadeOut": "Uttoning (sekunder)",
+  "invalid": "Skriv inn en ikke-negativ tid i sekunder med opptil 3 desimaler.",
+  "overlap": "De to toningene kan ikke være lengre enn opptaket til sammen.",
+  "zero": "Sett minst én toning til mer enn null."
+}

@@ -4694,6 +4694,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-fade-in-out",
+    language: "ar",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "de",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "en",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "es",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "fr",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "he",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "hi",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "id",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "it",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "ja",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "ko",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "ms",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "nl",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "no",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "pl",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "pt",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "ru",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "sv",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "th",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "tr",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "vi",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-fade-in-out",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-file-player",
     language: "ar",
   },

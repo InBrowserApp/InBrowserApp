@@ -1,0 +1,4 @@
+{
+  "name": "Fundido de entrada y salida de audio",
+  "description": "Aplica fundidos de entrada o salida ajustando sus duraciones por separado. Compara la grabación original y la procesada y guarda un WAV en el navegador."
+}

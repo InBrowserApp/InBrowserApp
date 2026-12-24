@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir archivo de audio",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrastra aquí un archivo de audio",
+  "privacy": "El audio permanece en tu dispositivo.",
+  "limits": "Mono o estéreo · Hasta 5 minutos · Máximo 64 MiB",
+  "apply": "Aplicar fundidos",
+  "processing": "Procesando audio…",
+  "ready": "El audio con fundidos está listo.",
+  "original": "Original",
+  "adjusted": "Con fundidos",
+  "download": "Descargar WAV",
+  "noPreview": "Tu navegador no puede reproducir el original. Puedes escuchar el WAV procesado.",
+  "error": "No se pudo procesar el archivo. Prueba otra grabación o conviértela a WAV.",
+  "unsupported": "Elige una grabación mono o estéreo de hasta 5 minutos y 64 MiB.",
+  "hint": "Pon cualquiera de los tiempos en 0 para dejar ese extremo sin cambios.",
+  "duration": "Duración",
+  "fadeIn": "Fundido de entrada (segundos)",
+  "fadeOut": "Fundido de salida (segundos)",
+  "invalid": "Introduce un tiempo no negativo en segundos con hasta 3 decimales.",
+  "overlap": "Los dos fundidos juntos no pueden superar la duración de la grabación.",
+  "zero": "Define al menos un fundido mayor que cero."
+}

@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Sese Kademeli Giriş ve Çıkış",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Ses Dosyası Çalar",
     slug: "audio-file-player",
   },

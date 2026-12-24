@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść tutaj plik audio",
+  "privacy": "Dźwięk pozostaje na urządzeniu.",
+  "limits": "Mono lub stereo · Do 5 minut · Maks. 64 MiB",
+  "apply": "Zastosuj narastanie i wyciszanie",
+  "processing": "Przetwarzanie dźwięku…",
+  "ready": "Dźwięk z przejściami jest gotowy.",
+  "original": "Oryginał",
+  "adjusted": "Z przejściami",
+  "download": "Pobierz WAV",
+  "noPreview": "Przeglądarka nie może odtworzyć oryginału. Nadal możesz posłuchać przetworzonego pliku WAV.",
+  "error": "Nie udało się przetworzyć pliku. Spróbuj innego nagrania lub przekonwertuj je na WAV.",
+  "unsupported": "Wybierz nagranie mono lub stereo do 5 minut i 64 MiB.",
+  "hint": "Ustaw czas na 0, aby pozostawić dany koniec bez zmian.",
+  "duration": "Czas trwania",
+  "fadeIn": "Narastanie (sekundy)",
+  "fadeOut": "Wyciszanie (sekundy)",
+  "invalid": "Wpisz nieujemny czas w sekundach z maksymalnie 3 miejscami po przecinku.",
+  "overlap": "Łączny czas obu przejść nie może przekraczać długości nagrania.",
+  "zero": "Ustaw co najmniej jedno przejście dłuższe od zera."
+}

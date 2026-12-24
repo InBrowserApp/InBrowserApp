@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder eine Audiodatei hier ablegen",
+  "privacy": "Audio bleibt auf deinem Gerät.",
+  "limits": "Mono oder Stereo · Bis zu 5 Minuten · Max. 64 MiB",
+  "apply": "Ein- und Ausblenden anwenden",
+  "processing": "Audio wird verarbeitet…",
+  "ready": "Audio mit Blenden ist bereit.",
+  "original": "Original",
+  "adjusted": "Mit Blenden",
+  "download": "WAV herunterladen",
+  "noPreview": "Dein Browser kann das Original nicht abspielen. Die bearbeitete WAV-Datei kannst du dennoch anhören.",
+  "error": "Datei konnte nicht verarbeitet werden. Versuche eine andere Aufnahme oder wandle sie in WAV um.",
+  "unsupported": "Wähle eine Mono- oder Stereoaufnahme bis 5 Minuten und 64 MiB.",
+  "hint": "Setze eine Zeit auf 0, um dieses Ende unverändert zu lassen.",
+  "duration": "Dauer",
+  "fadeIn": "Einblenden (Sekunden)",
+  "fadeOut": "Ausblenden (Sekunden)",
+  "invalid": "Gib eine nichtnegative Zeit in Sekunden mit höchstens 3 Nachkommastellen ein.",
+  "overlap": "Beide Blenden zusammen dürfen die Aufnahmelänge nicht überschreiten.",
+  "zero": "Stelle mindestens eine Blende länger als null ein."
+}

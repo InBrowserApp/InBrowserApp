@@ -1,0 +1,4 @@
+{
+  "name": "Dissolvenza audio in entrata e uscita",
+  "description": "Applica una dissolvenza in entrata o in uscita impostando separatamente le durate. Confronta la registrazione originale e quella elaborata e salva un WAV nel browser."
+}

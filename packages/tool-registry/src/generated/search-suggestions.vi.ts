@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Tăng và giảm dần âm lượng",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Trình phát tệp âm thanh",
     slug: "audio-file-player",
   },

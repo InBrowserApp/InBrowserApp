@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音声のフェードイン・フェードアウト",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "オーディオファイルプレーヤー",
     slug: "audio-file-player",
   },

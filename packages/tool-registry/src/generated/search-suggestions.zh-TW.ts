@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音訊淡入淡出",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "音訊檔案播放器",
     slug: "audio-file-player",
   },

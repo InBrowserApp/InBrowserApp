@@ -259,6 +259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio ein- und ausblenden",
+    slug: "audio-fade-in-out",
+  },
+  {
+    category: "audio",
     name: "Audiodatei-Player",
     slug: "audio-file-player",
   },
