@@ -671,6 +671,7 @@
     "@tool/my-ip-address": "workspace:*",
     "@tool/nanoid-generator": "workspace:*",
     "@tool/nato-phonetic-alphabet-translator": "workspace:*",
+    "@tool/nd-filter-calculator": "workspace:*",
     "@tool/net-worth-calculator": "workspace:*",
     "@tool/netcdf-classic-viewer": "workspace:*",
     "@tool/nfo-viewer": "workspace:*",

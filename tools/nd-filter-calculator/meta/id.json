@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Filter ND",
+  "description": "Hitung kecepatan rana untuk eksposur panjang dengan satu atau beberapa filter ND. Masukkan stop, faktor filter, atau densitas optik untuk mengetahui waktu eksposur dan transmisi cahaya."
+}

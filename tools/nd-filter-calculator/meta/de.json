@@ -1,0 +1,4 @@
+{
+  "name": "ND-Filter-Rechner",
+  "description": "Berechne die Belichtungszeit für Langzeitbelichtungen mit einem oder mehreren ND-Filtern. Gib Blendenstufen, Filterfaktor oder optische Dichte ein, um Belichtungszeit und Lichtdurchlässigkeit zu ermitteln."
+}

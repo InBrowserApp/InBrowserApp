@@ -826,6 +826,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "nanoid-generator": () => import("@tool/nanoid-generator/page"),
   "nato-phonetic-alphabet-translator": () =>
     import("@tool/nato-phonetic-alphabet-translator/page"),
+  "nd-filter-calculator": () => import("@tool/nd-filter-calculator/page"),
   "net-worth-calculator": () => import("@tool/net-worth-calculator/page"),
   "netcdf-classic-viewer": () => import("@tool/netcdf-classic-viewer/page"),
   "nfo-viewer": () => import("@tool/nfo-viewer/page"),

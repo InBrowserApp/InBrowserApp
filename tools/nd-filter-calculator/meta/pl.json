@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator filtrów ND",
+  "description": "Oblicz czas otwarcia migawki dla długich ekspozycji z jednym lub kilkoma filtrami ND. Podaj stopnie, współczynnik filtra lub gęstość optyczną, aby poznać czas ekspozycji i przepuszczalność światła."
+}

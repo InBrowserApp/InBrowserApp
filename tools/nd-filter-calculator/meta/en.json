@@ -1,0 +1,4 @@
+{
+  "name": "ND Filter Calculator",
+  "description": "Calculate shutter speed for long exposures with one or more ND filters. Enter stops, filter factor or optical density to find exposure time and light transmission."
+}
