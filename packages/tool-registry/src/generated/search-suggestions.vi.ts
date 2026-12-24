@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Máy tính tỷ lệ phần trăm làm bánh",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Công cụ vẽ biểu đồ thanh ngang",
     slug: "bar-chart-maker",

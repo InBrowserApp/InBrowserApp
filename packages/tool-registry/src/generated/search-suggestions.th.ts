@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณเปอร์เซ็นต์เบเกอร์",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภูมิแท่ง",
     slug: "bar-chart-maker",

@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Calculadora de porcentaje de panadero",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Generador de gráficos de barras",
     slug: "bar-chart-maker",

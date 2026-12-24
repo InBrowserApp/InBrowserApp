@@ -53,6 +53,7 @@ export {
   Circle,
   CircleDot,
   Coffee,
+  Wheat,
   Coins,
   CaseSensitive,
   Check,

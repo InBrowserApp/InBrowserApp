@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Калькулятор пекарских процентов",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Построение линейчатой диаграммы",
     slug: "bar-chart-maker",

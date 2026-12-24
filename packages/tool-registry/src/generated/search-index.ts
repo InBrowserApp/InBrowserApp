@@ -9111,6 +9111,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bakers-percentage-calculator",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "baker's percentage calculator",
+      "baker's math",
+      "bread hydration calculator",
+      "dough hydration",
+      "pizza dough calculator",
+      "flour water ratio",
+      "dough weight",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الخبّاز",
+        description:
+          "احسب ترطيب العجين ونسب الخبّاز من أوزان المكونات. عدّل وصفة عجين الخبز أو البيتزا إلى وزن مستهدف بالغرامات.",
+      },
+      de: {
+        name: "Bäckerprozent-Rechner",
+        description:
+          "Berechne Hydration und Bäckerprozente aus Zutatengewichten. Skaliere ein Brot- oder Pizzateigrezept auf ein gewünschtes Gewicht in Gramm.",
+      },
+      en: {
+        name: "Baker’s Percentage Calculator",
+        description:
+          "Calculate dough hydration and baker’s percentages from ingredient weights. Scale a bread or pizza dough recipe to a target weight in grams.",
+      },
+      es: {
+        name: "Calculadora de porcentaje de panadero",
+        description:
+          "Calcula la hidratación de la masa y los porcentajes de panadero a partir del peso de los ingredientes. Ajusta una receta de pan o pizza a un peso objetivo en gramos.",
+      },
+      fr: {
+        name: "Calculateur de pourcentage du boulanger",
+        description:
+          "Calculez l’hydratation de la pâte et les pourcentages du boulanger à partir du poids des ingrédients. Adaptez une recette de pain ou de pizza à un poids cible en grammes.",
+      },
+      he: {
+        name: "מחשבון אחוזי אופה",
+        description:
+          "חשבו הידרציה ואחוזי אופה ממשקלי המרכיבים. התאימו מתכון לבצק לחם או פיצה למשקל יעד בגרמים.",
+      },
+      hi: {
+        name: "बेकर प्रतिशत कैलकुलेटर",
+        description:
+          "सामग्री के वज़न से आटे का हाइड्रेशन और बेकर प्रतिशत निकालें। ब्रेड या पिज़्ज़ा आटे की रेसिपी को ग्राम में लक्ष्य वज़न तक बदलें।",
+      },
+      id: {
+        name: "Kalkulator Persentase Baker",
+        description:
+          "Hitung hidrasi adonan dan persentase baker dari berat bahan. Sesuaikan resep adonan roti atau pizza ke berat target dalam gram.",
+      },
+      it: {
+        name: "Calcolatore percentuale del panettiere",
+        description:
+          "Calcola l’idratazione dell’impasto e le percentuali del panettiere dai pesi degli ingredienti. Adatta una ricetta per pane o pizza a un peso obiettivo in grammi.",
+      },
+      ja: {
+        name: "ベーカーズパーセント計算機",
+        description:
+          "材料の重量から生地の加水率とベーカーズパーセントを計算。パンやピザ生地を目標重量に合わせてグラム単位で調整します。",
+      },
+      ko: {
+        name: "베이커스 퍼센트 계산기",
+        description:
+          "재료 무게로 반죽 수분율과 베이커스 퍼센트를 계산하고 빵이나 피자 반죽을 목표 무게에 맞게 그램 단위로 조절합니다.",
+      },
+      ms: {
+        name: "Kalkulator Peratusan Pembuat Roti",
+        description:
+          "Kira hidrasi doh dan peratusan pembuat roti daripada berat bahan. Laraskan resipi doh roti atau piza kepada berat sasaran dalam gram.",
+      },
+      nl: {
+        name: "Bakkerspercentage berekenen",
+        description:
+          "Bereken deeghydratatie en bakkerspercentages uit ingrediënten. Schaal een brood- of pizzadeegrecept naar een gewenst gewicht in gram.",
+      },
+      no: {
+        name: "Kalkulator for bakerprosent",
+        description:
+          "Beregn deigens hydrering og bakerprosenter fra ingrediensvekter. Skaler en brød- eller pizzadeigoppskrift til ønsket vekt i gram.",
+      },
+      pl: {
+        name: "Kalkulator procentów piekarskich",
+        description:
+          "Oblicz hydratację ciasta i procenty piekarskie z mas składników. Przelicz przepis na chleb lub pizzę do docelowej masy w gramach.",
+      },
+      pt: {
+        name: "Calculadora de porcentagem do padeiro",
+        description:
+          "Calcule a hidratação da massa e as porcentagens do padeiro pelos pesos dos ingredientes. Ajuste uma receita de pão ou pizza para um peso desejado em gramas.",
+      },
+      ru: {
+        name: "Калькулятор пекарских процентов",
+        description:
+          "Рассчитайте гидратацию теста и пекарские проценты по весу ингредиентов. Пересчитайте рецепт хлеба или пиццы на целевой вес в граммах.",
+      },
+      sv: {
+        name: "Kalkylator för bagarprocent",
+        description:
+          "Beräkna degens hydrering och bagarprocent från ingrediensvikter. Skala ett bröd- eller pizzadegsrecept till önskad vikt i gram.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์เบเกอร์",
+        description:
+          "คำนวณความชุ่มน้ำของโดว์และเปอร์เซ็นต์เบเกอร์จากน้ำหนักส่วนผสม ปรับสูตรขนมปังหรือพิซซ่าให้ได้โดว์ตามน้ำหนักเป้าหมายเป็นกรัม",
+      },
+      tr: {
+        name: "Fırıncı Yüzdesi Hesaplayıcı",
+        description:
+          "Malzeme ağırlıklarından hamur hidrasyonunu ve fırıncı yüzdelerini hesaplayın. Ekmek veya pizza hamuru tarifini gram cinsinden hedef ağırlığa ölçekleyin.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ phần trăm làm bánh",
+        description:
+          "Tính độ ngậm nước và tỷ lệ phần trăm làm bánh từ khối lượng nguyên liệu. Điều chỉnh công thức bột bánh mì hoặc pizza theo khối lượng mục tiêu tính bằng gam.",
+      },
+      "zh-CN": {
+        name: "烘焙百分比计算器",
+        description:
+          "根据原料重量计算面团含水率和烘焙百分比，并将面包或披萨面团配方按克缩放至目标重量。",
+      },
+      "zh-TW": {
+        name: "烘焙百分比計算機",
+        description:
+          "根據原料重量計算麵糰含水率和烘焙百分比，並將麵包或披薩麵糰配方按公克縮放至目標重量。",
+      },
+    },
+  },
+  {
     slug: "bar-chart-maker",
     category: "diagram",
     secondaryCategories: ["math"],

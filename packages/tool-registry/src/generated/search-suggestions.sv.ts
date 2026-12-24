@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Kalkylator för bagarprocent",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Skapa stapeldiagram",
     slug: "bar-chart-maker",

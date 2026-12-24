@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator Persentase Baker",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Batang",
     slug: "bar-chart-maker",

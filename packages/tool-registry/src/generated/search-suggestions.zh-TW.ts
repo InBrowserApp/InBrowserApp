@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "烘焙百分比計算機",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "線上長條圖產生器",
     slug: "bar-chart-maker",

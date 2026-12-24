@@ -353,6 +353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "azw3-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Calculateur de pourcentage du boulanger",
+    slug: "bakers-percentage-calculator",
+  },
+  {
     category: "diagram",
     name: "Créateur de graphiques à barres",
     slug: "bar-chart-maker",
