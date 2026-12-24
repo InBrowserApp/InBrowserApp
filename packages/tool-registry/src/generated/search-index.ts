@@ -113298,6 +113298,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sequence-calculator",
+    category: "math",
+    icon: "list-ordered",
+    tags: [
+      "arithmetic sequence",
+      "geometric sequence",
+      "arithmetic progression",
+      "geometric progression",
+      "nth term",
+      "finite series",
+      "sum of terms",
+      "common ratio",
+      "common difference",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المتتاليات الحسابية والهندسية",
+        description:
+          "احسب الحد النوني ومجموع متتالية حسابية أو هندسية، واعرض الكسور الدقيقة والصيغ والحدود.",
+      },
+      de: {
+        name: "Rechner für arithmetische und geometrische Folgen",
+        description:
+          "Berechne das n-te Glied und die Summe einer arithmetischen oder geometrischen Folge mit exakten Brüchen, Formeln und Folgengliedern.",
+      },
+      en: {
+        name: "Arithmetic and Geometric Sequence Calculator",
+        description:
+          "Find the nth term and sum of an arithmetic or geometric sequence. Enter a first term and a common difference or ratio to see exact fractions, formulas and terms.",
+      },
+      es: {
+        name: "Calculadora de sucesiones aritméticas y geométricas",
+        description:
+          "Calcula el término n-ésimo y la suma de una sucesión aritmética o geométrica. Introduce el primer término y la diferencia o razón para ver fracciones exactas, fórmulas y términos.",
+      },
+      fr: {
+        name: "Calculatrice de suites arithmétiques et géométriques",
+        description:
+          "Calculez le terme de rang n et la somme d’une suite arithmétique ou géométrique. Saisissez le premier terme et la raison pour voir les fractions exactes, les formules et les termes.",
+      },
+      he: {
+        name: "מחשבון סדרות חשבוניות והנדסיות",
+        description:
+          "חשבו איבר כללי וסכום של סדרה חשבונית או הנדסית וצפו בשברים מדויקים, נוסחאות ואיברים.",
+      },
+      hi: {
+        name: "समांतर और गुणोत्तर अनुक्रम कैलकुलेटर",
+        description:
+          "समांतर या गुणोत्तर अनुक्रम का nवाँ पद और योग निकालें और सटीक भिन्न, सूत्र और पद देखें।",
+      },
+      id: {
+        name: "Kalkulator Barisan Aritmetika dan Geometri",
+        description:
+          "Hitung suku ke-n dan jumlah barisan aritmetika atau geometri, serta lihat pecahan eksak, rumus, dan suku.",
+      },
+      it: {
+        name: "Calcolatrice di successioni aritmetiche e geometriche",
+        description:
+          "Calcola il termine n-esimo e la somma di una successione aritmetica o geometrica. Inserisci il primo termine e la differenza o ragione per vedere frazioni esatte, formule e termini.",
+      },
+      ja: {
+        name: "等差・等比数列計算機",
+        description:
+          "等差数列や等比数列の第 n 項と和を求め、正確な分数、公式、各項を表示します。",
+      },
+      ko: {
+        name: "등차·등비수열 계산기",
+        description:
+          "등차수열 또는 등비수열의 제 n항과 합을 구하고 정확한 분수, 공식과 항을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Janjang Aritmetik dan Geometri",
+        description:
+          "Cari sebutan ke-n dan jumlah janjang aritmetik atau geometri serta lihat pecahan tepat, formula dan sebutan.",
+      },
+      nl: {
+        name: "Rekenkundige en meetkundige rij calculator",
+        description:
+          "Bereken de n-de term en som van een rekenkundige of meetkundige rij met exacte breuken, formules en termen.",
+      },
+      no: {
+        name: "Kalkulator for aritmetiske og geometriske følger",
+        description:
+          "Finn det n-te leddet og summen av en aritmetisk eller geometrisk følge med eksakte brøker, formler og ledd.",
+      },
+      pl: {
+        name: "Kalkulator ciągu arytmetycznego i geometrycznego",
+        description:
+          "Oblicz n-ty wyraz i sumę ciągu arytmetycznego lub geometrycznego, korzystając z dokładnych ułamków i wzorów.",
+      },
+      pt: {
+        name: "Calculadora de sequências aritméticas e geométricas",
+        description:
+          "Calcule o enésimo termo e a soma de uma sequência aritmética ou geométrica. Insira o primeiro termo e a diferença ou razão para ver frações exatas, fórmulas e termos.",
+      },
+      ru: {
+        name: "Калькулятор арифметической и геометрической прогрессии",
+        description:
+          "Найдите n-й член и сумму арифметической или геометрической прогрессии с точными дробями и формулами.",
+      },
+      sv: {
+        name: "Kalkylator för aritmetiska och geometriska talföljder",
+        description:
+          "Beräkna den n:te termen och summan av en aritmetisk eller geometrisk talföljd med exakta bråk, formler och termer.",
+      },
+      th: {
+        name: "เครื่องคำนวณลำดับเลขคณิตและเรขาคณิต",
+        description:
+          "หาพจน์ที่ n และผลบวกของลำดับเลขคณิตหรือเรขาคณิต พร้อมเศษส่วนที่แม่นตรง สูตร และพจน์ต่าง ๆ",
+      },
+      tr: {
+        name: "Aritmetik ve Geometrik Dizi Hesaplayıcı",
+        description:
+          "Aritmetik veya geometrik dizinin n. terimini ve toplamını bulun. Kesin kesirleri, formülleri ve terimleri görmek için ilk terimi ve ortak farkı veya oranı girin.",
+      },
+      vi: {
+        name: "Máy tính cấp số cộng và cấp số nhân",
+        description:
+          "Tìm số hạng thứ n và tổng của cấp số cộng hoặc cấp số nhân, xem phân số chính xác, công thức và các số hạng.",
+      },
+      "zh-CN": {
+        name: "等差与等比数列计算器",
+        description:
+          "计算等差或等比数列的第 n 项与前 n 项和，查看精确分数、公式和数列。",
+      },
+      "zh-TW": {
+        name: "等差與等比數列計算機",
+        description:
+          "計算等差或等比數列的第 n 項與前 n 項和，查看精確分數、公式和數列。",
+      },
+    },
+  },
+  {
     slug: "serial-terminal",
     category: "developer",
     icon: "terminal",

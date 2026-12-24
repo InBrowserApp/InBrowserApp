@@ -1,0 +1,23 @@
+{
+  "type": "Dizi türü",
+  "arithmetic": "Aritmetik",
+  "geometric": "Geometrik",
+  "first": "İlk terim",
+  "difference": "Ortak fark",
+  "ratio": "Ortak oran",
+  "count": "Terim sayısı",
+  "hint": "1/3 gibi tam sayılar, ondalık sayılar veya kesirler girin.",
+  "invalid": "En fazla 20 karakterlik bir sayı veya paydası sıfır olmayan bir kesir girin.",
+  "range": "1 ile 1000 arasında bir tam sayı girin.",
+  "large": "Kesin sonuç görüntülenemeyecek kadar uzun. Daha az terim veya daha basit bir oran deneyin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "results": "Sonuçlar",
+  "empty": "Sonuçları görmek için üç alanı da doldurun.",
+  "term": "n. terim",
+  "sum": "İlk n terimin toplamı",
+  "preview": "Dizi",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

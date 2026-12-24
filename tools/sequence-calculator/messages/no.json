@@ -1,0 +1,23 @@
+{
+  "type": "Type følge",
+  "arithmetic": "Aritmetisk",
+  "geometric": "Geometrisk",
+  "first": "Første ledd",
+  "difference": "Differanse",
+  "ratio": "Kvotient",
+  "count": "Antall ledd",
+  "hint": "Skriv inn heltall, desimaltall eller brøker som 1/3.",
+  "invalid": "Skriv inn et tall eller en brøk med nevner forskjellig fra null, høyst 20 tegn.",
+  "range": "Skriv inn et heltall fra 1 til 1000.",
+  "large": "Det eksakte resultatet er for langt. Prøv færre ledd eller en enklere kvotient.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "results": "Resultater",
+  "empty": "Fyll ut alle tre feltene.",
+  "term": "n-te ledd",
+  "sum": "Summen av de første n leddene",
+  "preview": "Følge",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

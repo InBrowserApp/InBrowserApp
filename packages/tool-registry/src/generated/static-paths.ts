@@ -80410,6 +80410,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sequence-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "de",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "en",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "es",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "he",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "id",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "it",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "no",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "th",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sequence-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "serial-terminal",
     language: "ar",
   },

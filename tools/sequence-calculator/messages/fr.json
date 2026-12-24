@@ -1,0 +1,23 @@
+{
+  "type": "Type de suite",
+  "arithmetic": "Arithmétique",
+  "geometric": "Géométrique",
+  "first": "Premier terme",
+  "difference": "Raison",
+  "ratio": "Raison",
+  "count": "Nombre de termes",
+  "hint": "Saisissez des entiers, des décimaux ou des fractions comme 1/3.",
+  "invalid": "Saisissez un nombre ou une fraction de dénominateur non nul, avec 20 caractères maximum.",
+  "range": "Saisissez un entier de 1 à 1000.",
+  "large": "Le résultat exact est trop long. Essayez moins de termes ou une raison plus simple.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "results": "Résultats",
+  "empty": "Remplissez les trois champs pour voir les résultats.",
+  "term": "Terme de rang n",
+  "sum": "Somme des n premiers termes",
+  "preview": "Suite",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

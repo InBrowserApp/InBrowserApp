@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de suites arithmétiques et géométriques",
+  "description": "Calculez le terme de rang n et la somme d’une suite arithmétique ou géométrique. Saisissez le premier terme et la raison pour voir les fractions exactes, les formules et les termes."
+}

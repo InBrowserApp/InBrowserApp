@@ -1,0 +1,23 @@
+{
+  "type": "Tipo di successione",
+  "arithmetic": "Aritmetica",
+  "geometric": "Geometrica",
+  "first": "Primo termine",
+  "difference": "Differenza",
+  "ratio": "Ragione",
+  "count": "Numero di termini",
+  "hint": "Inserisci interi, decimali o frazioni come 1/3.",
+  "invalid": "Inserisci un numero o una frazione con denominatore diverso da zero, fino a 20 caratteri.",
+  "range": "Inserisci un intero da 1 a 1000.",
+  "large": "Il risultato esatto è troppo lungo. Prova meno termini o una ragione più semplice.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "results": "Risultati",
+  "empty": "Compila tutti e tre i campi per vedere i risultati.",
+  "term": "Termine n-esimo",
+  "sum": "Somma dei primi n termini",
+  "preview": "Successione",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

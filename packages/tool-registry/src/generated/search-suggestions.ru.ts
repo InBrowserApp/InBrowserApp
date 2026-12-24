@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Калькулятор арифметической и геометрической прогрессии",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "Терминал последовательного порта",
     slug: "serial-terminal",

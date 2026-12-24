@@ -146,6 +146,7 @@ export {
   LockOpen,
   List,
   ListTree,
+  ListOrdered,
   ListTodo,
   ListMusic,
   Merge,

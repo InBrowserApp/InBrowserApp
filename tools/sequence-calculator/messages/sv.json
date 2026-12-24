@@ -1,0 +1,23 @@
+{
+  "type": "Typ av talföljd",
+  "arithmetic": "Aritmetisk",
+  "geometric": "Geometrisk",
+  "first": "Första termen",
+  "difference": "Differens",
+  "ratio": "Kvot",
+  "count": "Antal termer",
+  "hint": "Ange heltal, decimaltal eller bråk som 1/3.",
+  "invalid": "Ange ett tal eller bråk med nämnare skild från noll, högst 20 tecken.",
+  "range": "Ange ett heltal från 1 till 1000.",
+  "large": "Det exakta resultatet är för långt. Prova färre termer eller en enklare kvot.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "results": "Resultat",
+  "empty": "Fyll i alla tre fälten.",
+  "term": "n:te termen",
+  "sum": "Summan av de första n termerna",
+  "preview": "Talföljd",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

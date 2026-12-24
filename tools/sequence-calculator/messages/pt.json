@@ -1,0 +1,23 @@
+{
+  "type": "Tipo de sequência",
+  "arithmetic": "Aritmética",
+  "geometric": "Geométrica",
+  "first": "Primeiro termo",
+  "difference": "Diferença comum",
+  "ratio": "Razão",
+  "count": "Número de termos",
+  "hint": "Insira inteiros, decimais ou frações como 1/3.",
+  "invalid": "Insira um número ou uma fração com denominador diferente de zero, com até 20 caracteres.",
+  "range": "Insira um número inteiro de 1 a 1000.",
+  "large": "O resultado exato é longo demais. Tente menos termos ou uma razão mais simples.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "results": "Resultados",
+  "empty": "Preencha os três campos para ver os resultados.",
+  "term": "Enésimo termo",
+  "sum": "Soma dos primeiros n termos",
+  "preview": "Sequência",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

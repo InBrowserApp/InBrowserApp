@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณลำดับเลขคณิตและเรขาคณิต",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "เทอร์มินัลอนุกรม",
     slug: "serial-terminal",

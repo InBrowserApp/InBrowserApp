@@ -1,0 +1,23 @@
+{
+  "type": "Folgentyp",
+  "arithmetic": "Arithmetisch",
+  "geometric": "Geometrisch",
+  "first": "Erstes Glied",
+  "difference": "Differenz",
+  "ratio": "Quotient",
+  "count": "Anzahl der Glieder",
+  "hint": "Gib ganze Zahlen, Dezimalzahlen oder Brüche wie 1/3 ein.",
+  "invalid": "Gib eine Zahl oder einen Bruch mit Nenner ungleich null ein, höchstens 20 Zeichen.",
+  "range": "Gib eine ganze Zahl von 1 bis 1000 ein.",
+  "large": "Das exakte Ergebnis ist zu lang. Versuche weniger Glieder oder einen einfacheren Quotienten.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "results": "Ergebnisse",
+  "empty": "Fülle alle drei Felder aus.",
+  "term": "n-tes Glied",
+  "sum": "Summe der ersten n Glieder",
+  "preview": "Folge",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

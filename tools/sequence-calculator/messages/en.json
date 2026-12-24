@@ -1,0 +1,23 @@
+{
+  "type": "Sequence type",
+  "arithmetic": "Arithmetic",
+  "geometric": "Geometric",
+  "first": "First term",
+  "difference": "Common difference",
+  "ratio": "Common ratio",
+  "count": "Number of terms",
+  "hint": "Enter integers, decimals or fractions such as 1/3.",
+  "invalid": "Enter a number or a fraction with a nonzero denominator, up to 20 characters.",
+  "range": "Enter a whole number from 1 to 1000.",
+  "large": "The exact result is too long to display. Try fewer terms or a simpler ratio.",
+  "clear": "Clear",
+  "example": "Load example",
+  "results": "Results",
+  "empty": "Fill in all three fields to see the results.",
+  "term": "Nth term",
+  "sum": "Sum of the first n terms",
+  "preview": "Sequence",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

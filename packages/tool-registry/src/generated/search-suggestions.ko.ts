@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "등차·등비수열 계산기",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "직렬 터미널",
     slug: "serial-terminal",
