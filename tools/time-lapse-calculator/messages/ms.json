@@ -1,0 +1,20 @@
+{
+  "settings": "Pelan penggambaran",
+  "solve": "Kira",
+  "interval": "Sela penggambaran",
+  "clip": "Panjang video",
+  "duration": "Tempoh penggambaran",
+  "fps": "Kadar bingkai main balik",
+  "size": "Saiz foto purata (pilihan)",
+  "photos": "Bilangan foto",
+  "last": "Syot terakhir bermula pada",
+  "storage": "Anggaran storan",
+  "hint": "Syot pertama bermula pada sifar. Peruntukkan masa untuk dedahan dan penyimpanan antara syot.",
+  "empty": "Masukkan pemasaan dan kadar bingkai untuk merancang penggambaran.",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

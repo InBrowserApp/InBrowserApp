@@ -1,0 +1,20 @@
+{
+  "settings": "Plano de captura",
+  "solve": "Calcular",
+  "interval": "Intervalo de captura",
+  "clip": "Duração do vídeo",
+  "duration": "Duração da captura",
+  "fps": "Taxa de quadros de reprodução",
+  "size": "Tamanho médio da foto (opcional)",
+  "photos": "Número de fotos",
+  "last": "Última captura começa em",
+  "storage": "Armazenamento estimado",
+  "hint": "A primeira captura começa em zero. Reserve tempo para exposição e gravação entre fotos.",
+  "empty": "Informe tempos e taxa de quadros para planejar.",
+  "positive": "Digite um número maior que zero.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

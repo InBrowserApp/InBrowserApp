@@ -1,0 +1,20 @@
+{
+  "settings": "Aufnahme planen",
+  "solve": "Berechnen",
+  "interval": "Aufnahmeintervall",
+  "clip": "Videolänge",
+  "duration": "Aufnahmedauer",
+  "fps": "Wiedergabe-Bildrate",
+  "size": "Mittlere Fotogröße (optional)",
+  "photos": "Anzahl der Fotos",
+  "last": "Letzte Aufnahme beginnt bei",
+  "storage": "Geschätzter Speicherbedarf",
+  "hint": "Die erste Aufnahme beginnt bei null. Plane Zeit für Belichtung und Speichern ein.",
+  "empty": "Gib Zeiten und Bildrate ein, um deine Aufnahme zu planen.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "clear": "Zurücksetzen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

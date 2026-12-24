@@ -972,6 +972,7 @@
     "@tool/tile-layout-planner": "workspace:*",
     "@tool/time-adder": "workspace:*",
     "@tool/time-diff-calculator": "workspace:*",
+    "@tool/time-lapse-calculator": "workspace:*",
     "@tool/time-zone-converter": "workspace:*",
     "@tool/timecode-calculator": "workspace:*",
     "@tool/timer": "workspace:*",

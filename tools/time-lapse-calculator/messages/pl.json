@@ -1,0 +1,20 @@
+{
+  "settings": "Plan zdjęć",
+  "solve": "Oblicz",
+  "interval": "Odstęp między zdjęciami",
+  "clip": "Długość filmu",
+  "duration": "Czas fotografowania",
+  "fps": "Liczba klatek odtwarzania na sekundę",
+  "size": "Średni rozmiar zdjęcia (opcjonalnie)",
+  "photos": "Liczba zdjęć",
+  "last": "Ostatnie zdjęcie zaczyna się po",
+  "storage": "Szacowane miejsce",
+  "hint": "Pierwsze zdjęcie zaczyna się w chwili zero. Uwzględnij czas ekspozycji i zapisu.",
+  "empty": "Podaj czasy i liczbę klatek na sekundę, aby zaplanować zdjęcia.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

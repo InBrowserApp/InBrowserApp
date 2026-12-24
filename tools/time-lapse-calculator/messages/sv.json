@@ -1,0 +1,20 @@
+{
+  "settings": "Planera inspelning",
+  "solve": "Beräkna",
+  "interval": "Bildintervall",
+  "clip": "Videolängd",
+  "duration": "Inspelningstid",
+  "fps": "Bildfrekvens vid uppspelning",
+  "size": "Genomsnittlig bildstorlek (valfritt)",
+  "photos": "Antal bilder",
+  "last": "Sista exponeringen börjar vid",
+  "storage": "Beräknat lagringsutrymme",
+  "hint": "Första exponeringen börjar vid noll. Avsätt tid för exponering och sparning.",
+  "empty": "Ange tider och bildfrekvens för att planera inspelningen.",
+  "positive": "Ange ett tal större än noll.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

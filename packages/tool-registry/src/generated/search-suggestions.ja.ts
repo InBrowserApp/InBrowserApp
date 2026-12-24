@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-diff-calculator",
   },
   {
+    category: "video",
+    name: "タイムラプス計算機",
+    slug: "time-lapse-calculator",
+  },
+  {
     category: "time",
     name: "タイムゾーン変換",
     slug: "time-zone-converter",

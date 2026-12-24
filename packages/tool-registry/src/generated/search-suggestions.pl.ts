@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-diff-calculator",
   },
   {
+    category: "video",
+    name: "Kalkulator filmu poklatkowego",
+    slug: "time-lapse-calculator",
+  },
+  {
     category: "time",
     name: "Konwerter stref czasowych",
     slug: "time-zone-converter",

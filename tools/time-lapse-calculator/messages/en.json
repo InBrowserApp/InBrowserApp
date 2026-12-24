@@ -1,0 +1,20 @@
+{
+  "settings": "Shooting plan",
+  "solve": "Calculate",
+  "interval": "Shooting interval",
+  "clip": "Video length",
+  "duration": "Shooting duration",
+  "fps": "Playback frame rate",
+  "size": "Average photo size (optional)",
+  "photos": "Number of photos",
+  "last": "Last shot starts at",
+  "storage": "Estimated storage",
+  "hint": "The first shot starts at zero. Leave time for exposure and saving between shots.",
+  "empty": "Enter the timing and frame rate to plan your shoot.",
+  "positive": "Enter a number greater than zero.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

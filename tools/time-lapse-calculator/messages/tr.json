@@ -1,0 +1,20 @@
+{
+  "settings": "Çekim planı",
+  "solve": "Hesapla",
+  "interval": "Çekim aralığı",
+  "clip": "Video süresi",
+  "duration": "Çekim süresi",
+  "fps": "Oynatma kare hızı",
+  "size": "Ortalama fotoğraf boyutu (isteğe bağlı)",
+  "photos": "Fotoğraf sayısı",
+  "last": "Son çekim başlangıcı",
+  "storage": "Tahmini depolama",
+  "hint": "İlk çekim sıfırda başlar. Çekimler arasında pozlama ve kaydetme için zaman bırakın.",
+  "empty": "Çekimi planlamak için süreleri ve kare hızını girin.",
+  "positive": "Sıfırdan büyük sayı girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

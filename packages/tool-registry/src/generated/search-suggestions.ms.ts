@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-diff-calculator",
   },
   {
+    category: "video",
+    name: "Kalkulator Selang Masa",
+    slug: "time-lapse-calculator",
+  },
+  {
     category: "time",
     name: "Penukar Zon Masa",
     slug: "time-zone-converter",
