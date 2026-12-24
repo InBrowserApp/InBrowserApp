@@ -1,0 +1,21 @@
+{
+  "text": "Văn bản thuần",
+  "placeholder": "Dán hoặc nhập văn bản tại đây, hoặc mở tệp TXT…",
+  "open": "Mở TXT",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "sample": "Ghi chú dự án\n\n# Danh sách kiểm tra ra mắt\n  1. Kiểm tra bố cục trang.\n  2. Xem lại bản in.\n\nTrạng thái: **sẵn sàng**",
+  "layout": "Bố cục PDF",
+  "paper": "Khổ giấy",
+  "letter": "Letter Mỹ",
+  "font": "Phông chữ",
+  "sans": "Không chân",
+  "serif": "Có chân",
+  "mono": "Đơn cách",
+  "size": "Cỡ chữ (pt)",
+  "print": "In / Lưu dưới dạng PDF",
+  "hint": "Chọn Lưu dưới dạng PDF trong hộp thoại in. Tắt đầu trang và chân trang để bỏ ngày và URL trang.",
+  "reading": "Đang mở tệp…",
+  "failed": "Không thể đọc tệp này. Hãy chọn tệp văn bản UTF-8 hoặc UTF-16 có BOM.",
+  "empty": "Tệp này không có văn bản có thể in."
+}

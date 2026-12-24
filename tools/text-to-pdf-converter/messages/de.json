@@ -1,0 +1,21 @@
+{
+  "text": "Reiner Text",
+  "placeholder": "Text hier eingeben oder einfügen oder eine TXT-Datei öffnen…",
+  "open": "TXT öffnen",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "sample": "Projektnotizen\n\n# Checkliste für den Start\n  1. Seitenlayout prüfen.\n  2. Ausdruck überprüfen.\n\nStatus: **bereit**",
+  "layout": "PDF-Layout",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "font": "Schriftart",
+  "sans": "Serifenlos",
+  "serif": "Serifen",
+  "mono": "Nichtproportional",
+  "size": "Schriftgröße (pt)",
+  "print": "Drucken / Als PDF speichern",
+  "hint": "Wähle im Druckdialog „Als PDF speichern“. Deaktiviere Kopf- und Fußzeilen, um Datum und Seiten-URL wegzulassen.",
+  "reading": "Datei wird geöffnet…",
+  "failed": "Datei konnte nicht gelesen werden. Wähle eine UTF-8- oder eine UTF-16-Textdatei mit BOM.",
+  "empty": "Diese Datei enthält keinen druckbaren Text."
+}

@@ -1,0 +1,21 @@
+{
+  "text": "Düz metin",
+  "placeholder": "Buraya metin yapıştırın veya yazın ya da TXT dosyası açın…",
+  "open": "TXT aç",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "sample": "Proje notları\n\n# Başlatma kontrol listesi\n  1. Sayfa düzenini kontrol edin.\n  2. Basılı kopyayı gözden geçirin.\n\nDurum: **hazır**",
+  "layout": "PDF düzeni",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "font": "Yazı tipi",
+  "sans": "Serifsiz",
+  "serif": "Serifli",
+  "mono": "Eş aralıklı",
+  "size": "Yazı tipi boyutu (pt)",
+  "print": "Yazdır / PDF olarak kaydet",
+  "hint": "Yazdırma penceresinde PDF olarak kaydet seçin. Tarih ve URL’yi çıkarmak için üst ve alt bilgileri kapatın.",
+  "reading": "Dosya açılıyor…",
+  "failed": "Dosya okunamadı. UTF-8 veya BOM işaretli UTF-16 metin dosyası seçin.",
+  "empty": "Bu dosyada yazdırılabilir metin yok."
+}

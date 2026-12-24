@@ -1,0 +1,21 @@
+{
+  "text": "Texte brut",
+  "placeholder": "Collez ou saisissez du texte ici, ou ouvrez un fichier TXT…",
+  "open": "Ouvrir un TXT",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "sample": "Notes du projet\n\n# Liste de lancement\n  1. Vérifier la mise en page.\n  2. Relire la copie imprimée.\n\nStatut : **prêt**",
+  "layout": "Mise en page PDF",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "font": "Police",
+  "sans": "Sans empattement",
+  "serif": "Avec empattement",
+  "mono": "Chasse fixe",
+  "size": "Taille de police (pt)",
+  "print": "Imprimer / Enregistrer en PDF",
+  "hint": "Choisissez Enregistrer au format PDF dans la boîte d’impression. Désactivez les en-têtes et pieds de page pour omettre la date et l’URL.",
+  "reading": "Ouverture du fichier…",
+  "failed": "Impossible de lire ce fichier. Choisissez un fichier texte UTF-8 ou UTF-16 avec BOM.",
+  "empty": "Ce fichier ne contient aucun texte imprimable."
+}

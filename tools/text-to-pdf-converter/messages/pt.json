@@ -1,0 +1,21 @@
+{
+  "text": "Texto simples",
+  "placeholder": "Cole ou digite texto aqui, ou abra um arquivo TXT…",
+  "open": "Abrir TXT",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "sample": "Notas do projeto\n\n# Lista de lançamento\n  1. Confira o layout da página.\n  2. Revise a cópia impressa.\n\nStatus: **pronto**",
+  "layout": "Layout do PDF",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "font": "Fonte",
+  "sans": "Sem serifa",
+  "serif": "Com serifa",
+  "mono": "Monoespaçada",
+  "size": "Tamanho da fonte (pt)",
+  "print": "Imprimir / Salvar como PDF",
+  "hint": "Escolha Salvar como PDF na janela de impressão. Desative cabeçalhos e rodapés para omitir data e URL.",
+  "reading": "Abrindo arquivo…",
+  "failed": "Não foi possível ler o arquivo. Escolha um arquivo de texto UTF-8 ou UTF-16 com BOM.",
+  "empty": "Este arquivo não contém texto imprimível."
+}

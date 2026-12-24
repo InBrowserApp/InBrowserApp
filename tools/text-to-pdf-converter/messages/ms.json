@@ -1,0 +1,21 @@
+{
+  "text": "Teks biasa",
+  "placeholder": "Tampal atau taip teks di sini, atau buka fail TXT…",
+  "open": "Buka TXT",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "sample": "Nota projek\n\n# Senarai semak pelancaran\n  1. Semak reka letak halaman.\n  2. Semak salinan bercetak.\n\nStatus: **sedia**",
+  "layout": "Reka letak PDF",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "font": "Fon",
+  "sans": "Sans serif",
+  "serif": "Serif",
+  "mono": "Monospace",
+  "size": "Saiz fon (pt)",
+  "print": "Cetak / Simpan sebagai PDF",
+  "hint": "Pilih Simpan sebagai PDF dalam dialog cetak. Matikan pengepala dan pengaki untuk menggugurkan tarikh dan URL halaman.",
+  "reading": "Membuka fail…",
+  "failed": "Fail tidak dapat dibaca. Pilih fail teks UTF-8 atau UTF-16 yang mempunyai tanda BOM.",
+  "empty": "Fail ini tidak mengandungi teks yang boleh dicetak."
+}

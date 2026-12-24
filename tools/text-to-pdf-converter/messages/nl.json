@@ -1,0 +1,21 @@
+{
+  "text": "Platte tekst",
+  "placeholder": "Plak of typ hier tekst, of open een TXT-bestand…",
+  "open": "TXT openen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "sample": "Projectnotities\n\n# Checklist voor de lancering\n  1. Controleer de pagina-indeling.\n  2. Bekijk de afdruk.\n\nStatus: **gereed**",
+  "layout": "PDF-indeling",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "font": "Lettertype",
+  "sans": "Schreefloos",
+  "serif": "Met schreef",
+  "mono": "Vaste tekenbreedte",
+  "size": "Lettergrootte (pt)",
+  "print": "Afdrukken / Opslaan als PDF",
+  "hint": "Kies Opslaan als PDF in het afdrukvenster. Schakel kop- en voetteksten uit om de datum en pagina-URL weg te laten.",
+  "reading": "Bestand openen…",
+  "failed": "Kan dit bestand niet lezen. Kies een UTF-8-tekstbestand of een UTF-16-tekstbestand met BOM.",
+  "empty": "Dit bestand bevat geen afdrukbare tekst."
+}

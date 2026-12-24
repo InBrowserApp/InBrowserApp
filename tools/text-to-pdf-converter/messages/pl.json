@@ -1,0 +1,21 @@
+{
+  "text": "Zwykły tekst",
+  "placeholder": "Wklej lub wpisz tekst albo otwórz plik TXT…",
+  "open": "Otwórz TXT",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "sample": "Notatki projektowe\n\n# Lista przed uruchomieniem\n  1. Sprawdź układ strony.\n  2. Sprawdź wydruk.\n\nStatus: **gotowe**",
+  "layout": "Układ PDF",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "font": "Czcionka",
+  "sans": "Bezszeryfowa",
+  "serif": "Szeryfowa",
+  "mono": "Stała szerokość",
+  "size": "Rozmiar czcionki (pt)",
+  "print": "Drukuj / Zapisz jako PDF",
+  "hint": "W oknie drukowania wybierz Zapisz jako PDF. Wyłącz nagłówki i stopki, aby pominąć datę i adres strony.",
+  "reading": "Otwieranie pliku…",
+  "failed": "Nie można odczytać pliku. Wybierz plik tekstowy UTF-8 lub UTF-16 ze znacznikiem BOM.",
+  "empty": "Ten plik nie zawiera tekstu do wydrukowania."
+}

@@ -88598,6 +88598,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-to-pdf-converter",
+    language: "ar",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "de",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "en",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "es",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "fr",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "he",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "hi",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "id",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "it",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "ja",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "ko",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "ms",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "nl",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "no",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "pl",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "pt",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "ru",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "sv",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "th",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "tr",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "vi",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-to-pdf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "textgrid-editor",
     language: "ar",
   },
