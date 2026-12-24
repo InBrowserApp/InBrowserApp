@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "बजरी कैलकुलेटर",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
     slug: "gross-margin-markup-calculator",

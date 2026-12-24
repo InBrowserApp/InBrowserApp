@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "حاسبة الحصى",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
     slug: "gross-margin-markup-calculator",

@@ -487,6 +487,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "graph-paper-generator": () => import("@tool/graph-paper-generator/page"),
   "graphql-schema-explorer": () => import("@tool/graphql-schema-explorer/page"),
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
+  "gravel-calculator": () => import("@tool/gravel-calculator/page"),
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
   "group-expense-calculator": () =>

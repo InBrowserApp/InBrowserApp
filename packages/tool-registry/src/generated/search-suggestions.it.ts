@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Calcolatore ghiaia",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore di margine lordo e ricarico",
     slug: "gross-margin-markup-calculator",

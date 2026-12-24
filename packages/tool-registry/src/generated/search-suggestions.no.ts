@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Gruskalkulator",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Beregn bruttomargin og påslag",
     slug: "gross-margin-markup-calculator",

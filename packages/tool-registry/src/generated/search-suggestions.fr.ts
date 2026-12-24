@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Calculateur de gravier",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Calculateur de taux de marque et de taux de marge",
     slug: "gross-margin-markup-calculator",

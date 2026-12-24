@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณกรวด",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "คำนวณอัตรากำไรขั้นต้นและมาร์กอัป",
     slug: "gross-margin-markup-calculator",

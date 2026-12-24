@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Kalkulator żwiru",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator marży brutto i narzutu",
     slug: "gross-margin-markup-calculator",

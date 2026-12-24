@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Kiesrechner",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Rechner für Bruttomarge und Aufschlag",
     slug: "gross-margin-markup-calculator",

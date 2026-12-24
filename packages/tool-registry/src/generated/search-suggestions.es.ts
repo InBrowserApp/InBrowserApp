@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Calculadora de grava",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de margen bruto y recargo sobre coste",
     slug: "gross-margin-markup-calculator",
