@@ -3669,6 +3669,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF’den TIFF’e Dönüştürücü",
+    slug: "pdf-to-tiff-converter",
+  },
+  {
+    category: "pdf",
     name: "PDF Görüntüleyici",
     slug: "pdf-viewer",
   },

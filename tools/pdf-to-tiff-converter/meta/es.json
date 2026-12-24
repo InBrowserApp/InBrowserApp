@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de PDF a TIFF",
+  "description": "Convierte un PDF en un TIFF multipágina en el navegador. Selecciona páginas, previsualiza la primera y elige entre 100 y 300 DPI para un TIFF en color comprimido sin pérdida."
+}

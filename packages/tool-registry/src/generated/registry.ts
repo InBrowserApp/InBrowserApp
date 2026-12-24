@@ -97410,6 +97410,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pdf-to-tiff-converter",
+    category: "pdf",
+    secondaryCategories: ["image"],
+    icon: "file-image",
+    tags: [
+      "pdf to tiff",
+      "pdf to tif",
+      "multi-page TIFF",
+      "multipage TIFF",
+      "PDF rasterizer",
+      "300 DPI",
+      "scan",
+    ],
+    locales: {
+      ar: {
+        name: "محول PDF إلى TIFF",
+        description:
+          "حوّل PDF إلى TIFF واحد متعدد الصفحات في متصفحك. اختر الصفحات وعاين الأولى وحدد دقة من 100 إلى 300 DPI لملف TIFF ملون مضغوط دون فقدان.",
+      },
+      de: {
+        name: "PDF in TIFF umwandeln",
+        description:
+          "Wandle ein PDF im Browser in ein mehrseitiges TIFF um. Wähle Seiten, prüfe die erste und wähle 100 bis 300 DPI für ein verlustfrei komprimiertes Farb-TIFF.",
+      },
+      en: {
+        name: "PDF to TIFF Converter",
+        description:
+          "Convert a PDF to one multipage TIFF in your browser. Select pages, preview the first one and choose 100 to 300 DPI for a losslessly compressed color TIFF.",
+      },
+      es: {
+        name: "Convertidor de PDF a TIFF",
+        description:
+          "Convierte un PDF en un TIFF multipágina en el navegador. Selecciona páginas, previsualiza la primera y elige entre 100 y 300 DPI para un TIFF en color comprimido sin pérdida.",
+      },
+      fr: {
+        name: "Convertisseur PDF en TIFF",
+        description:
+          "Convertissez un PDF en un TIFF multipage dans votre navigateur. Sélectionnez les pages, prévisualisez la première et choisissez 100 à 300 DPI pour un TIFF couleur compressé sans perte.",
+      },
+      he: {
+        name: "ממיר PDF ל־TIFF",
+        description:
+          "המירו PDF ל־TIFF אחד מרובה עמודים בדפדפן. בחרו עמודים, צפו בראשון ובחרו 100 עד 300 DPI ל־TIFF צבעוני בדחיסה ללא אובדן.",
+      },
+      hi: {
+        name: "PDF से TIFF कन्वर्टर",
+        description:
+          "ब्राउज़र में PDF को एक मल्टीपेज TIFF में बदलें। पेज चुनें, पहला देखें और लॉसलेस संपीड़ित रंगीन TIFF के लिए 100 से 300 DPI चुनें।",
+      },
+      id: {
+        name: "Konverter PDF ke TIFF",
+        description:
+          "Konversi PDF menjadi satu TIFF multihalaman di browser. Pilih halaman, pratinjau halaman pertama, dan pilih 100 hingga 300 DPI untuk TIFF berwarna dengan kompresi tanpa kehilangan.",
+      },
+      it: {
+        name: "Convertitore da PDF a TIFF",
+        description:
+          "Converti un PDF in un TIFF multipagina nel browser. Seleziona le pagine, visualizza la prima e scegli da 100 a 300 DPI per un TIFF a colori compresso senza perdita.",
+      },
+      ja: {
+        name: "PDFをTIFFに変換",
+        description:
+          "PDFをブラウザで1つの複数ページTIFFに変換。ページを選び、最初のページを確認し、100〜300 DPIの可逆圧縮カラーTIFFを作成します。",
+      },
+      ko: {
+        name: "PDF를 TIFF로 변환",
+        description:
+          "브라우저에서 PDF를 여러 페이지의 TIFF 하나로 변환합니다. 페이지를 선택하고 첫 페이지를 확인한 뒤 100~300 DPI의 무손실 압축 컬러 TIFF를 만드세요.",
+      },
+      ms: {
+        name: "Penukar PDF kepada TIFF",
+        description:
+          "Tukar PDF kepada satu TIFF berbilang halaman dalam pelayar. Pilih halaman, pratonton yang pertama dan pilih 100 hingga 300 DPI untuk TIFF berwarna dengan pemampatan tanpa kehilangan.",
+      },
+      nl: {
+        name: "PDF naar TIFF converteren",
+        description:
+          "Converteer een PDF in je browser naar één TIFF met meerdere pagina’s. Selecteer pagina’s, bekijk de eerste en kies 100 tot 300 DPI voor verliesvrij gecomprimeerde kleuren-TIFF.",
+      },
+      no: {
+        name: "Konverter PDF til TIFF",
+        description:
+          "Konverter en PDF til én flersidig TIFF i nettleseren. Velg sider, forhåndsvis den første og velg 100 til 300 DPI for tapsfritt komprimert farge-TIFF.",
+      },
+      pl: {
+        name: "Konwerter PDF na TIFF",
+        description:
+          "Konwertuj PDF na jeden wielostronicowy TIFF w przeglądarce. Wybierz strony, sprawdź pierwszą i ustaw 100–300 DPI dla bezstratnie skompresowanego kolorowego TIFF-a.",
+      },
+      pt: {
+        name: "Conversor de PDF para TIFF",
+        description:
+          "Converta um PDF em um TIFF de várias páginas no navegador. Selecione páginas, visualize a primeira e escolha de 100 a 300 DPI para um TIFF colorido comprimido sem perdas.",
+      },
+      ru: {
+        name: "Конвертер PDF в TIFF",
+        description:
+          "Преобразуйте PDF в один многостраничный TIFF в браузере. Выберите страницы, просмотрите первую и задайте 100–300 DPI для цветного TIFF со сжатием без потерь.",
+      },
+      sv: {
+        name: "Konvertera PDF till TIFF",
+        description:
+          "Konvertera en PDF till en flersidig TIFF i webbläsaren. Välj sidor, förhandsgranska den första och välj 100 till 300 DPI för en förlustfritt komprimerad färg-TIFF.",
+      },
+      th: {
+        name: "แปลง PDF เป็น TIFF",
+        description:
+          "แปลง PDF เป็น TIFF หลายหน้าหนึ่งไฟล์ในเบราว์เซอร์ เลือกหน้า ดูตัวอย่างหน้าแรกและเลือก 100 ถึง 300 DPI สำหรับ TIFF สีแบบบีบอัดไม่สูญเสีย",
+      },
+      tr: {
+        name: "PDF’den TIFF’e Dönüştürücü",
+        description:
+          "PDF’yi tarayıcınızda çok sayfalı tek TIFF’e dönüştürün. Sayfaları seçin, ilkini önizleyin ve kayıpsız sıkıştırılmış renkli TIFF için 100–300 DPI seçin.",
+      },
+      vi: {
+        name: "Chuyển PDF sang TIFF",
+        description:
+          "Chuyển PDF thành một TIFF nhiều trang trong trình duyệt. Chọn trang, xem trước trang đầu và chọn 100 đến 300 DPI cho TIFF màu nén không mất dữ liệu.",
+      },
+      "zh-CN": {
+        name: "PDF 转 TIFF 转换器",
+        description:
+          "在浏览器中将 PDF 转为一个多页 TIFF。选择页面、预览第一页，并选择 100 至 300 DPI 生成无损压缩彩色 TIFF。",
+      },
+      "zh-TW": {
+        name: "PDF 轉 TIFF 轉換器",
+        description:
+          "在瀏覽器中將 PDF 轉為一個多頁 TIFF。選擇頁面、預覽第一頁，並選擇 100 至 300 DPI 產生無損壓縮彩色 TIFF。",
+      },
+    },
+    relatedGroups: ["pdf-image-conversion"],
+    relatedTools: [
+      "pdf-to-image-converter",
+      "tiff-merger-splitter",
+      "image-to-pdf-converter",
+      "image-to-tiff-converter",
+    ],
+  },
+  {
     slug: "pdf-viewer",
     category: "pdf",
     icon: "file-text",
@@ -239489,6 +239628,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pptx-viewer",
       "pdf-to-image-converter",
       "pdf-text-extractor",
+    ],
+  },
+  "pdf-to-tiff-converter": {
+    slug: "pdf-to-tiff-converter",
+    category: "pdf",
+    secondaryCategories: ["image"],
+    icon: "file-image",
+    tags: [
+      "pdf to tiff",
+      "pdf to tif",
+      "multi-page TIFF",
+      "multipage TIFF",
+      "PDF rasterizer",
+      "300 DPI",
+      "scan",
+    ],
+    locales: {
+      ar: {
+        name: "محول PDF إلى TIFF",
+        description:
+          "حوّل PDF إلى TIFF واحد متعدد الصفحات في متصفحك. اختر الصفحات وعاين الأولى وحدد دقة من 100 إلى 300 DPI لملف TIFF ملون مضغوط دون فقدان.",
+      },
+      de: {
+        name: "PDF in TIFF umwandeln",
+        description:
+          "Wandle ein PDF im Browser in ein mehrseitiges TIFF um. Wähle Seiten, prüfe die erste und wähle 100 bis 300 DPI für ein verlustfrei komprimiertes Farb-TIFF.",
+      },
+      en: {
+        name: "PDF to TIFF Converter",
+        description:
+          "Convert a PDF to one multipage TIFF in your browser. Select pages, preview the first one and choose 100 to 300 DPI for a losslessly compressed color TIFF.",
+      },
+      es: {
+        name: "Convertidor de PDF a TIFF",
+        description:
+          "Convierte un PDF en un TIFF multipágina en el navegador. Selecciona páginas, previsualiza la primera y elige entre 100 y 300 DPI para un TIFF en color comprimido sin pérdida.",
+      },
+      fr: {
+        name: "Convertisseur PDF en TIFF",
+        description:
+          "Convertissez un PDF en un TIFF multipage dans votre navigateur. Sélectionnez les pages, prévisualisez la première et choisissez 100 à 300 DPI pour un TIFF couleur compressé sans perte.",
+      },
+      he: {
+        name: "ממיר PDF ל־TIFF",
+        description:
+          "המירו PDF ל־TIFF אחד מרובה עמודים בדפדפן. בחרו עמודים, צפו בראשון ובחרו 100 עד 300 DPI ל־TIFF צבעוני בדחיסה ללא אובדן.",
+      },
+      hi: {
+        name: "PDF से TIFF कन्वर्टर",
+        description:
+          "ब्राउज़र में PDF को एक मल्टीपेज TIFF में बदलें। पेज चुनें, पहला देखें और लॉसलेस संपीड़ित रंगीन TIFF के लिए 100 से 300 DPI चुनें।",
+      },
+      id: {
+        name: "Konverter PDF ke TIFF",
+        description:
+          "Konversi PDF menjadi satu TIFF multihalaman di browser. Pilih halaman, pratinjau halaman pertama, dan pilih 100 hingga 300 DPI untuk TIFF berwarna dengan kompresi tanpa kehilangan.",
+      },
+      it: {
+        name: "Convertitore da PDF a TIFF",
+        description:
+          "Converti un PDF in un TIFF multipagina nel browser. Seleziona le pagine, visualizza la prima e scegli da 100 a 300 DPI per un TIFF a colori compresso senza perdita.",
+      },
+      ja: {
+        name: "PDFをTIFFに変換",
+        description:
+          "PDFをブラウザで1つの複数ページTIFFに変換。ページを選び、最初のページを確認し、100〜300 DPIの可逆圧縮カラーTIFFを作成します。",
+      },
+      ko: {
+        name: "PDF를 TIFF로 변환",
+        description:
+          "브라우저에서 PDF를 여러 페이지의 TIFF 하나로 변환합니다. 페이지를 선택하고 첫 페이지를 확인한 뒤 100~300 DPI의 무손실 압축 컬러 TIFF를 만드세요.",
+      },
+      ms: {
+        name: "Penukar PDF kepada TIFF",
+        description:
+          "Tukar PDF kepada satu TIFF berbilang halaman dalam pelayar. Pilih halaman, pratonton yang pertama dan pilih 100 hingga 300 DPI untuk TIFF berwarna dengan pemampatan tanpa kehilangan.",
+      },
+      nl: {
+        name: "PDF naar TIFF converteren",
+        description:
+          "Converteer een PDF in je browser naar één TIFF met meerdere pagina’s. Selecteer pagina’s, bekijk de eerste en kies 100 tot 300 DPI voor verliesvrij gecomprimeerde kleuren-TIFF.",
+      },
+      no: {
+        name: "Konverter PDF til TIFF",
+        description:
+          "Konverter en PDF til én flersidig TIFF i nettleseren. Velg sider, forhåndsvis den første og velg 100 til 300 DPI for tapsfritt komprimert farge-TIFF.",
+      },
+      pl: {
+        name: "Konwerter PDF na TIFF",
+        description:
+          "Konwertuj PDF na jeden wielostronicowy TIFF w przeglądarce. Wybierz strony, sprawdź pierwszą i ustaw 100–300 DPI dla bezstratnie skompresowanego kolorowego TIFF-a.",
+      },
+      pt: {
+        name: "Conversor de PDF para TIFF",
+        description:
+          "Converta um PDF em um TIFF de várias páginas no navegador. Selecione páginas, visualize a primeira e escolha de 100 a 300 DPI para um TIFF colorido comprimido sem perdas.",
+      },
+      ru: {
+        name: "Конвертер PDF в TIFF",
+        description:
+          "Преобразуйте PDF в один многостраничный TIFF в браузере. Выберите страницы, просмотрите первую и задайте 100–300 DPI для цветного TIFF со сжатием без потерь.",
+      },
+      sv: {
+        name: "Konvertera PDF till TIFF",
+        description:
+          "Konvertera en PDF till en flersidig TIFF i webbläsaren. Välj sidor, förhandsgranska den första och välj 100 till 300 DPI för en förlustfritt komprimerad färg-TIFF.",
+      },
+      th: {
+        name: "แปลง PDF เป็น TIFF",
+        description:
+          "แปลง PDF เป็น TIFF หลายหน้าหนึ่งไฟล์ในเบราว์เซอร์ เลือกหน้า ดูตัวอย่างหน้าแรกและเลือก 100 ถึง 300 DPI สำหรับ TIFF สีแบบบีบอัดไม่สูญเสีย",
+      },
+      tr: {
+        name: "PDF’den TIFF’e Dönüştürücü",
+        description:
+          "PDF’yi tarayıcınızda çok sayfalı tek TIFF’e dönüştürün. Sayfaları seçin, ilkini önizleyin ve kayıpsız sıkıştırılmış renkli TIFF için 100–300 DPI seçin.",
+      },
+      vi: {
+        name: "Chuyển PDF sang TIFF",
+        description:
+          "Chuyển PDF thành một TIFF nhiều trang trong trình duyệt. Chọn trang, xem trước trang đầu và chọn 100 đến 300 DPI cho TIFF màu nén không mất dữ liệu.",
+      },
+      "zh-CN": {
+        name: "PDF 转 TIFF 转换器",
+        description:
+          "在浏览器中将 PDF 转为一个多页 TIFF。选择页面、预览第一页，并选择 100 至 300 DPI 生成无损压缩彩色 TIFF。",
+      },
+      "zh-TW": {
+        name: "PDF 轉 TIFF 轉換器",
+        description:
+          "在瀏覽器中將 PDF 轉為一個多頁 TIFF。選擇頁面、預覽第一頁，並選擇 100 至 300 DPI 產生無損壓縮彩色 TIFF。",
+      },
+    },
+    relatedGroups: ["pdf-image-conversion"],
+    relatedTools: [
+      "pdf-to-image-converter",
+      "tiff-merger-splitter",
+      "image-to-pdf-converter",
+      "image-to-tiff-converter",
     ],
   },
   "pdf-viewer": {

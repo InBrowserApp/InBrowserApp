@@ -1,0 +1,4 @@
+{
+  "name": "PDF to TIFF Converter",
+  "description": "Convert a PDF to one multipage TIFF in your browser. Select pages, preview the first one and choose 100 to 300 DPI for a losslessly compressed color TIFF."
+}
