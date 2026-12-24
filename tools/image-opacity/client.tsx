@@ -22,7 +22,7 @@ export default function ImageOpacity({
   messages: Messages
 }) {
   return (
-    <div className="[&_canvas]:bg-[repeating-conic-gradient(#d4d4d8_0%_25%,#f4f4f5_0%_50%)] [&_canvas]:bg-size-[20px_20px] dark:[&_canvas]:bg-[repeating-conic-gradient(#3f3f46_0%_25%,#27272a_0%_50%)]">
+    <div className="[&_canvas]:bg-muted [&_canvas]:bg-[repeating-conic-gradient(color-mix(in_oklab,var(--foreground)_15%,transparent)_0%_25%,transparent_0%_50%)] [&_canvas]:bg-size-[20px_20px]">
       <ImageEditor lang={lang} messages={messages} filter={opacity} />
     </div>
   )

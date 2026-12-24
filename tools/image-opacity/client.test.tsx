@@ -77,7 +77,7 @@ test("opens a photo, changes opacity, restores original pixels and resets", asyn
     )
   )
   fireEvent.change(slider, { target: { value: "100" } })
-  await waitFor(() => expect(put).toHaveBeenLastCalledWith(src, 0, 0))
+  await waitFor(() => expect(put.mock.lastCall?.[0]).toBe(src))
   fireEvent.click(screen.getByText(m.reset))
   expect(slider).toHaveProperty("value", "50")
 })

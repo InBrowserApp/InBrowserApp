@@ -2299,7 +2299,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Görüntü Matlığı Ayarlayıcı",
+    name: "Görüntü Opaklığını Ayarla",
     slug: "image-opacity",
   },
   {

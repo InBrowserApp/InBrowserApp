@@ -61237,9 +61237,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "ปรับความทึบของภาพตั้งแต่ 0% ถึง 100% ดูตัวอย่างและดาวน์โหลด PNG แบบโปร่งใสในเบราว์เซอร์",
       },
       tr: {
-        name: "Görüntü Matlığı Ayarlayıcı",
+        name: "Görüntü Opaklığını Ayarla",
         description:
-          "Matlığı %0 ile %100 arasında ayarlayarak görüntüyü yarı saydam yapın. Sonucu önizleyin ve tarayıcınızda saydam PNG indirin.",
+          "Opaklığı %0 ile %100 arasında ayarlayarak görüntüyü yarı saydam yapın. Sonucu önizleyin ve tarayıcınızda saydam PNG indirin.",
       },
       vi: {
         name: "Điều chỉnh độ mờ đục ảnh",
@@ -207198,9 +207198,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "ปรับความทึบของภาพตั้งแต่ 0% ถึง 100% ดูตัวอย่างและดาวน์โหลด PNG แบบโปร่งใสในเบราว์เซอร์",
       },
       tr: {
-        name: "Görüntü Matlığı Ayarlayıcı",
+        name: "Görüntü Opaklığını Ayarla",
         description:
-          "Matlığı %0 ile %100 arasında ayarlayarak görüntüyü yarı saydam yapın. Sonucu önizleyin ve tarayıcınızda saydam PNG indirin.",
+          "Opaklığı %0 ile %100 arasında ayarlayarak görüntüyü yarı saydam yapın. Sonucu önizleyin ve tarayıcınızda saydam PNG indirin.",
       },
       vi: {
         name: "Điều chỉnh độ mờ đục ảnh",
