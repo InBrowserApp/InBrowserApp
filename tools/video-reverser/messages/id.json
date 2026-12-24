@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Ganti video",
+  "dropHint": "atau seret video ke sini",
+  "privacy": "Video Anda tetap di perangkat ini.",
+  "sourcePreviewError": "Browser Anda tidak dapat memutar pratinjau video sumber ini. Anda tetap bisa mengekspor MP4.",
+  "cancel": "Batal",
+  "failed": "MP4 tidak dapat diekspor. Coba lagi atau pilih video lain.",
+  "ready": "MP4 siap diunduh",
+  "preview": "Pratinjau video hasil ekspor",
+  "download": "Unduh MP4",
+  "sourcePreview": "Video asli",
+  "limits": "Hingga 15 detik dan 100 MiB. Output MP4 24 fps, sisi terpanjang hingga 960 px.",
+  "sound": "Balik audio juga",
+  "hint": "Biarkan tidak dicentang untuk MP4 tanpa suara.",
+  "reverse": "Balik video",
+  "working": "Membalik video…",
+  "tooLong": "Gunakan klip hingga 15 detik. Potong video lebih panjang terlebih dahulu.",
+  "tooLarge": "Pilih video 100 MiB atau kurang.",
+  "previewError": "Unduh MP4 untuk memutarnya di pemutar video yang mendukung kodeknya."
+}

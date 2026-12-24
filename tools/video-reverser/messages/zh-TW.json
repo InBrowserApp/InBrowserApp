@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "sourcePreviewError": "這個瀏覽器無法預覽原影片，你仍可匯出 MP4。",
+  "cancel": "取消",
+  "failed": "無法匯出 MP4。請重試或選擇其他影片。",
+  "ready": "MP4 已準備好",
+  "preview": "預覽匯出的影片",
+  "download": "下載 MP4",
+  "sourcePreview": "原影片",
+  "limits": "最長 15 秒、100 MiB。輸出為 24 fps MP4，長邊最多 960 px。",
+  "sound": "同時倒放音訊",
+  "hint": "不勾選則輸出靜音 MP4。",
+  "reverse": "倒放影片",
+  "working": "正在倒放影片…",
+  "tooLong": "請使用最長 15 秒的片段，較長影片請先裁剪。",
+  "tooLarge": "請選擇不超過 100 MiB 的影片。",
+  "previewError": "請下載 MP4，再用支援該編解碼器的播放器開啟。"
+}

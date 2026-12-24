@@ -132593,6 +132593,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-reverser",
+    category: "video",
+    icon: "rewind",
+    tags: [
+      "reverse video",
+      "video reverser",
+      "play video backwards",
+      "rewind effect",
+      "reverse MP4",
+      "reverse clip",
+      "reverse audio",
+    ],
+    locales: {
+      ar: {
+        name: "عكس تشغيل الفيديو",
+        description:
+          "شغّل فيديو قصيرًا بالعكس واحفظه كـMP4. اعكس مقطعًا حتى 15 ثانية، واكتم الصوت أو اعكسه، وعاين النتيجة على جهازك.",
+      },
+      de: {
+        name: "Video rückwärts abspielen",
+        description:
+          "Spiele ein kurzes Video rückwärts ab und speichere es als MP4. Kehre einen Clip bis 15 Sekunden um, schalte Audio stumm oder um und prüfe das Ergebnis auf deinem Gerät.",
+      },
+      en: {
+        name: "Reverse Video",
+        description:
+          "Play a short video backwards and save it as an MP4. Reverse a clip up to 15 seconds long, mute or reverse the audio, and preview the result on your device.",
+      },
+      es: {
+        name: "Invertir vídeo",
+        description:
+          "Reproduce un vídeo corto hacia atrás y guárdalo como MP4. Invierte un clip de hasta 15 segundos, silencia o invierte el audio y previsualiza el resultado en tu dispositivo.",
+      },
+      fr: {
+        name: "Inverser une vidéo",
+        description:
+          "Lisez une courte vidéo à l’envers et enregistrez-la en MP4. Inversez un extrait de 15 secondes maximum, coupez ou inversez l’audio et prévisualisez le résultat sur votre appareil.",
+      },
+      he: {
+        name: "היפוך ניגון וידאו",
+        description:
+          "נגנו סרטון קצר לאחור ושמרו כ־MP4. הפכו קטע עד 15 שניות, השתיקו או הפכו את השמע וצפו בתוצאה במכשיר.",
+      },
+      hi: {
+        name: "वीडियो उल्टा चलाएँ",
+        description:
+          "छोटा वीडियो उल्टा चलाकर MP4 सहेजें। अधिकतम 15 सेकंड की क्लिप उलटें, ऑडियो म्यूट या उलटा करें और डिवाइस पर प्रीव्यू देखें।",
+      },
+      id: {
+        name: "Putar Video Terbalik",
+        description:
+          "Putar video pendek secara mundur dan simpan sebagai MP4. Balik klip hingga 15 detik, bisukan atau balik audio, dan pratinjau hasil di perangkat.",
+      },
+      it: {
+        name: "Invertire video",
+        description:
+          "Riproduci un breve video al contrario e salvalo come MP4. Inverti una clip fino a 15 secondi, disattiva o inverti l’audio e visualizza il risultato sul dispositivo.",
+      },
+      ja: {
+        name: "動画を逆再生",
+        description:
+          "短い動画を逆再生してMP4で保存。15秒以内のクリップを反転し、音声を消すか逆再生して端末で確認できます。",
+      },
+      ko: {
+        name: "동영상 거꾸로 재생",
+        description:
+          "짧은 동영상을 역재생하고 MP4로 저장합니다. 15초 이하 클립을 뒤집고 오디오를 음소거하거나 역재생해 기기에서 미리 보세요.",
+      },
+      ms: {
+        name: "Terbalikkan Video",
+        description:
+          "Mainkan video pendek secara mundur dan simpan sebagai MP4. Terbalikkan klip sehingga 15 saat, senyapkan atau terbalikkan audio dan pratonton hasil pada peranti.",
+      },
+      nl: {
+        name: "Video achteruit afspelen",
+        description:
+          "Speel een korte video achteruit af en sla deze op als MP4. Keer een fragment van maximaal 15 seconden om, demp of keer de audio om en bekijk het resultaat op je apparaat.",
+      },
+      no: {
+        name: "Spill video baklengs",
+        description:
+          "Spill en kort video baklengs og lagre som MP4. Snu et klipp på opptil 15 sekunder, demp eller snu lyden og se resultatet på enheten.",
+      },
+      pl: {
+        name: "Odwracanie filmu",
+        description:
+          "Odtwórz krótki film wspak i zapisz jako MP4. Odwróć klip do 15 sekund, wycisz lub odwróć dźwięk i sprawdź wynik na urządzeniu.",
+      },
+      pt: {
+        name: "Inverter vídeo",
+        description:
+          "Reproduza um vídeo curto ao contrário e salve como MP4. Inverta um clipe de até 15 segundos, silencie ou inverta o áudio e visualize o resultado no dispositivo.",
+      },
+      ru: {
+        name: "Обратное воспроизведение видео",
+        description:
+          "Воспроизведите короткое видео задом наперёд и сохраните MP4. Выберите ролик до 15 секунд, отключите звук или включите его воспроизведение в обратном порядке.",
+      },
+      sv: {
+        name: "Spela video baklänges",
+        description:
+          "Spela en kort video baklänges och spara som MP4. Vänd ett klipp på högst 15 sekunder, stäng av eller vänd ljudet och förhandsgranska resultatet på enheten.",
+      },
+      th: {
+        name: "ย้อนกลับวิดีโอ",
+        description:
+          "เล่นวิดีโอสั้นย้อนกลับและบันทึกเป็น MP4 ย้อนคลิปไม่เกิน 15 วินาที ปิดเสียงหรือย้อนเสียงและดูตัวอย่างบนอุปกรณ์",
+      },
+      tr: {
+        name: "Videoyu Tersine Çevirme",
+        description:
+          "Kısa bir videoyu geriye doğru oynatıp MP4 olarak kaydedin. En fazla 15 saniyelik klibi tersine çevirin, sesi kapatın veya tersine çevirin ve sonucu cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Đảo ngược video",
+        description:
+          "Phát ngược video ngắn và lưu thành MP4. Đảo clip tối đa 15 giây, tắt tiếng hoặc đảo âm thanh và xem trước trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "视频倒放",
+        description:
+          "在浏览器中倒放最长 15 秒的视频，可选择静音或同时倒放音频。预览后保存为 MP4，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "影片倒放",
+        description:
+          "將短影片倒放並儲存為 MP4。可倒放最長 15 秒的片段，靜音或同時反轉音訊，並在裝置上預覽結果。",
+      },
+    },
+  },
+  {
     slug: "video-speed-changer",
     category: "video",
     icon: "gauge",

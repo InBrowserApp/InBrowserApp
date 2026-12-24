@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择视频",
+  "changeFile": "更换视频",
+  "dropHint": "或将视频拖到这里",
+  "privacy": "视频始终保留在当前设备上。",
+  "sourcePreviewError": "当前浏览器无法预览原视频，你仍可以导出 MP4。",
+  "cancel": "取消",
+  "failed": "无法导出 MP4。请重试或换一个视频。",
+  "ready": "MP4 已就绪",
+  "preview": "预览导出的视频",
+  "download": "下载 MP4",
+  "sourcePreview": "原视频",
+  "limits": "最长 15 秒、100 MiB。输出为 24 fps MP4，长边最多 960 px。",
+  "sound": "同时倒放音频",
+  "hint": "不勾选则输出静音 MP4。",
+  "reverse": "倒放视频",
+  "working": "正在倒放视频…",
+  "tooLong": "请使用最长 15 秒的片段，较长视频请先裁剪。",
+  "tooLarge": "请选择不超过 100 MiB 的视频。",
+  "previewError": "请下载 MP4，再用支持该编解码器的播放器打开。"
+}

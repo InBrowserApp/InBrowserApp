@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Video auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein Video hierher ziehen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "sourcePreviewError": "Dieser Browser kann das Ausgangsvideo nicht abspielen. Du kannst es trotzdem als MP4 exportieren.",
+  "cancel": "Abbrechen",
+  "failed": "Die MP4-Datei konnte nicht exportiert werden. Versuche es erneut oder wähle ein anderes Video.",
+  "ready": "MP4-Datei ist fertig",
+  "preview": "Vorschau des exportierten Videos",
+  "download": "MP4 herunterladen",
+  "sourcePreview": "Originalvideo",
+  "limits": "Bis zu 15 Sekunden und 100 MiB. MP4-Ausgabe mit 24 fps und höchstens 960 px an der längeren Seite.",
+  "sound": "Audio ebenfalls umkehren",
+  "hint": "Für ein stummes MP4 nicht auswählen.",
+  "reverse": "Video rückwärts abspielen",
+  "working": "Video wird umgekehrt…",
+  "tooLong": "Verwende einen Clip bis 15 Sekunden. Schneide längere Videos zuerst zu.",
+  "tooLarge": "Wähle ein Video mit höchstens 100 MiB.",
+  "previewError": "Lade die MP4-Datei herunter und öffne sie in einem Videoplayer, der den Codec unterstützt."
+}

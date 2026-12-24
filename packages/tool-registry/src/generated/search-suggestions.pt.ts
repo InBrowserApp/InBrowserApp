@@ -5119,6 +5119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Inverter vídeo",
+    slug: "video-reverser",
+  },
+  {
+    category: "video",
     name: "Alterar a velocidade de um vídeo",
     slug: "video-speed-changer",
   },

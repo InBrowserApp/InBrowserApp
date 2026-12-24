@@ -94118,6 +94118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-reverser",
+    language: "ar",
+  },
+  {
+    slug: "video-reverser",
+    language: "de",
+  },
+  {
+    slug: "video-reverser",
+    language: "en",
+  },
+  {
+    slug: "video-reverser",
+    language: "es",
+  },
+  {
+    slug: "video-reverser",
+    language: "fr",
+  },
+  {
+    slug: "video-reverser",
+    language: "he",
+  },
+  {
+    slug: "video-reverser",
+    language: "hi",
+  },
+  {
+    slug: "video-reverser",
+    language: "id",
+  },
+  {
+    slug: "video-reverser",
+    language: "it",
+  },
+  {
+    slug: "video-reverser",
+    language: "ja",
+  },
+  {
+    slug: "video-reverser",
+    language: "ko",
+  },
+  {
+    slug: "video-reverser",
+    language: "ms",
+  },
+  {
+    slug: "video-reverser",
+    language: "nl",
+  },
+  {
+    slug: "video-reverser",
+    language: "no",
+  },
+  {
+    slug: "video-reverser",
+    language: "pl",
+  },
+  {
+    slug: "video-reverser",
+    language: "pt",
+  },
+  {
+    slug: "video-reverser",
+    language: "ru",
+  },
+  {
+    slug: "video-reverser",
+    language: "sv",
+  },
+  {
+    slug: "video-reverser",
+    language: "th",
+  },
+  {
+    slug: "video-reverser",
+    language: "tr",
+  },
+  {
+    slug: "video-reverser",
+    language: "vi",
+  },
+  {
+    slug: "video-reverser",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-reverser",
+    language: "zh-TW",
+  },
+  {
     slug: "video-speed-changer",
     language: "ar",
   },

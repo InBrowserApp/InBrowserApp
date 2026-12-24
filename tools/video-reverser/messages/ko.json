@@ -1,0 +1,21 @@
+{
+  "chooseFile": "동영상 선택",
+  "changeFile": "동영상 바꾸기",
+  "dropHint": "또는 동영상을 여기에 놓으세요",
+  "privacy": "동영상은 이 기기에서 처리됩니다.",
+  "sourcePreviewError": "이 브라우저에서 원본을 미리 볼 수 없습니다. MP4로 내보낼 수 있습니다.",
+  "cancel": "취소",
+  "failed": "MP4를 내보낼 수 없습니다. 다시 시도하거나 다른 동영상을 선택하세요.",
+  "ready": "MP4가 준비되었습니다",
+  "preview": "내보낸 동영상 미리보기",
+  "download": "MP4 다운로드",
+  "sourcePreview": "원본 동영상",
+  "limits": "최대 15초, 100 MiB. MP4는 24 fps, 긴 변 최대 960 px로 출력됩니다.",
+  "sound": "오디오도 역재생",
+  "hint": "선택하지 않으면 무음 MP4가 됩니다.",
+  "reverse": "동영상 역재생",
+  "working": "동영상 역재생 중…",
+  "tooLong": "15초 이하 클립을 사용하세요. 긴 동영상은 먼저 자르세요.",
+  "tooLarge": "100 MiB 이하 동영상을 선택하세요.",
+  "previewError": "MP4를 다운로드한 뒤 파일의 코덱을 지원하는 플레이어에서 재생하세요."
+}

@@ -5119,6 +5119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Putar Video Terbalik",
+    slug: "video-reverser",
+  },
+  {
+    category: "video",
     name: "Ubah Kecepatan Video",
     slug: "video-speed-changer",
   },
