@@ -28338,6 +28338,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ev-charging-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ev-charging-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-to-ofx-converter",
     language: "ar",
   },

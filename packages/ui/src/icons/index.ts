@@ -23,6 +23,7 @@ export {
   AudioLines,
   BadgeCheck,
   BadgePercent,
+  BatteryCharging,
   Barcode,
   Binary,
   Blend,

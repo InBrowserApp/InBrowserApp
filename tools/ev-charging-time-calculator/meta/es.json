@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tiempo de carga de coche eléctrico",
+  "description": "Estima cuánto tarda en cargarse un coche eléctrico desde el nivel actual hasta el objetivo. Consulta la energía, las pérdidas de carga y el coste de cada sesión."
+}

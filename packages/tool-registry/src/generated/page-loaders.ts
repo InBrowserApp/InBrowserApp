@@ -388,6 +388,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
   "error-bar-graph-maker": () => import("@tool/error-bar-graph-maker/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
+  "ev-charging-time-calculator": () =>
+    import("@tool/ev-charging-time-calculator/page"),
   "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
