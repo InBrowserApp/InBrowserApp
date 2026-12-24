@@ -58,6 +58,7 @@ export {
   ChevronDown,
   HardDrive,
   Highlighter,
+  House,
   Hash,
   ChevronLeft,
   ChevronRight,

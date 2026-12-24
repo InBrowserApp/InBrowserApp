@@ -111069,6 +111069,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["number-notation"],
   },
   {
+    slug: "roof-pitch-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "roof pitch calculator",
+      "roof slope",
+      "rise over run",
+      "roof angle",
+      "rafter length",
+      "roof area multiplier",
+      "pitch to degrees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ميل السقف",
+        description:
+          "حوّل الارتفاع والمسافة الأفقية إلى ميل السقف بالدرجات والنسبة المئوية. احسب طول العارضة وقدّر مساحة السقف المائل من المساحة الأفقية.",
+      },
+      de: {
+        name: "Dachneigungsrechner",
+        description:
+          "Berechne die Dachneigung in Grad und Prozent aus Höhe und waagerechter Strecke. Ermittle die Sparrenlänge und schätze die Dachfläche anhand der Grundfläche.",
+      },
+      en: {
+        name: "Roof Pitch Calculator",
+        description:
+          "Convert roof rise and run to pitch, degrees and percent slope. Find rafter length and estimate sloped roof area from the horizontal footprint.",
+      },
+      es: {
+        name: "Calculadora de pendiente de tejado",
+        description:
+          "Convierte el desnivel y la distancia horizontal del tejado en pendiente sobre 12, grados y porcentaje. Calcula la longitud del cabio y estima el área inclinada a partir de la superficie horizontal.",
+      },
+      fr: {
+        name: "Calculateur de pente de toit",
+        description:
+          "Convertissez la hauteur et la portée horizontale du toit en pente sur 12, degrés et pourcentage. Calculez la longueur du chevron et estimez la surface inclinée à partir de la projection horizontale.",
+      },
+      he: {
+        name: "מחשבון שיפוע גג",
+        description:
+          "המירו עלייה ומרחק אופקי לשיפוע גג, מעלות ואחוזים. מצאו אורך קורת גג ואמדו שטח משופע מהשטח האופקי.",
+      },
+      hi: {
+        name: "छत की ढलान का कैलकुलेटर",
+        description:
+          "ऊँचाई के अंतर और क्षैतिज दूरी से छत की ढलान, कोण और राफ़्टर की लंबाई निकालें। छत के क्षैतिज प्रक्षेप का क्षेत्रफल डालकर ढलान वाली सतह का क्षेत्रफल जानें।",
+      },
+      id: {
+        name: "Kalkulator Kemiringan Atap",
+        description:
+          "Konversi kenaikan dan jarak mendatar atap ke pitch, derajat, dan persen kemiringan. Cari panjang kasau dan perkiraan luas atap miring dari luas horizontal.",
+      },
+      it: {
+        name: "Calcolatore pendenza tetto",
+        description:
+          "Converti dislivello e distanza orizzontale del tetto in pendenza su 12, gradi e percentuale. Trova la lunghezza del puntone e stima la superficie inclinata dalla proiezione orizzontale.",
+      },
+      ja: {
+        name: "屋根勾配計算機",
+        description:
+          "屋根の高低差と水平距離から勾配を角度やパーセントに換算し、垂木の長さを計算します。水平投影面積から屋根面積も見積もれます。",
+      },
+      ko: {
+        name: "지붕 경사 계산기",
+        description:
+          "높이 차와 수평 거리로 지붕 경사비, 각도, 경사율과 서까래 길이를 계산하세요. 수평 투영 면적을 입력하면 지붕 면적도 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kecondongan Bumbung",
+        description:
+          "Tukar kenaikan dan jarak mendatar bumbung kepada pic, darjah dan peratus cerun. Cari panjang kasau dan anggar luas bumbung condong daripada luas mendatar.",
+      },
+      nl: {
+        name: "Dakhelling berekenen",
+        description:
+          "Reken verticale stijging en horizontale afstand om naar helling per 12, graden en procenten. Bereken spantlengte en hellend dakoppervlak uit de horizontale oppervlakte.",
+      },
+      no: {
+        name: "Kalkulator for takvinkel",
+        description:
+          "Gjør om stigning og horisontal avstand til stigning per 12, grader og prosent. Finn sperrelengde og anslå skrått takareal fra horisontalt areal.",
+      },
+      pl: {
+        name: "Kalkulator nachylenia dachu",
+        description:
+          "Przelicz wzniesienie i odległość poziomą na wzniesienie na 12, stopnie i procenty. Oblicz długość krokwi i oszacuj powierzchnię połaci z powierzchni poziomej.",
+      },
+      pt: {
+        name: "Calculadora de inclinação de telhado",
+        description:
+          "Converta a altura e a distância horizontal do telhado em inclinação por 12, graus e porcentagem. Calcule o comprimento do caibro e estime a área inclinada a partir da projeção horizontal.",
+      },
+      ru: {
+        name: "Калькулятор уклона крыши",
+        description:
+          "Переводите подъём и горизонтальное заложение в подъём на 12, градусы и проценты. Рассчитывайте длину стропила и площадь ската по горизонтальной проекции.",
+      },
+      sv: {
+        name: "Taklutningskalkylator",
+        description:
+          "Omvandla stigning och horisontellt avstånd till stigning per 12, grader och procent. Beräkna takstolslängd och uppskatta lutande takarea från horisontell area.",
+      },
+      th: {
+        name: "เครื่องคำนวณความลาดชันหลังคา",
+        description:
+          "แปลงความสูงที่เพิ่มและระยะราบของหลังคาเป็นอัตราส่วน มุมและเปอร์เซ็นต์ความลาดชัน หาความยาวจันทันและประมาณพื้นที่ลาดเอียงจากพื้นที่แนวราบ",
+      },
+      tr: {
+        name: "Çatı Eğimi Hesaplayıcı",
+        description:
+          "Çatının düşey yükselmesi ve yatay mesafesinden 12’ye göre eğimi, dereceyi ve yüzde eğimi bulun. Mertek uzunluğunu hesaplayın ve yatay izdüşümden eğimli çatı alanını tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính độ dốc mái",
+        description:
+          "Đổi độ nâng và khoảng chạy ngang của mái sang tỷ lệ dốc, góc và phần trăm. Tính chiều dài kèo và ước tính diện tích mái nghiêng từ diện tích chiếu bằng.",
+      },
+      "zh-CN": {
+        name: "屋顶坡度计算器",
+        description:
+          "输入屋脊与檐口的高差和水平距离，计算屋顶坡比、坡度角、坡度百分比和椽长。还可根据水平投影面积估算屋面面积。",
+      },
+      "zh-TW": {
+        name: "屋頂坡度計算機",
+        description:
+          "輸入屋脊與簷口的高低差及水平距離，計算屋頂坡比、角度、坡度百分比和椽長。也可根據水平投影面積估算屋面面積。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "right-triangle-calculator",
+      "area-calculator",
+      "board-foot-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "room-layout-planner",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -254535,6 +254674,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["number-notation"],
+  },
+  "roof-pitch-calculator": {
+    slug: "roof-pitch-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "roof pitch calculator",
+      "roof slope",
+      "rise over run",
+      "roof angle",
+      "rafter length",
+      "roof area multiplier",
+      "pitch to degrees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ميل السقف",
+        description:
+          "حوّل الارتفاع والمسافة الأفقية إلى ميل السقف بالدرجات والنسبة المئوية. احسب طول العارضة وقدّر مساحة السقف المائل من المساحة الأفقية.",
+      },
+      de: {
+        name: "Dachneigungsrechner",
+        description:
+          "Berechne die Dachneigung in Grad und Prozent aus Höhe und waagerechter Strecke. Ermittle die Sparrenlänge und schätze die Dachfläche anhand der Grundfläche.",
+      },
+      en: {
+        name: "Roof Pitch Calculator",
+        description:
+          "Convert roof rise and run to pitch, degrees and percent slope. Find rafter length and estimate sloped roof area from the horizontal footprint.",
+      },
+      es: {
+        name: "Calculadora de pendiente de tejado",
+        description:
+          "Convierte el desnivel y la distancia horizontal del tejado en pendiente sobre 12, grados y porcentaje. Calcula la longitud del cabio y estima el área inclinada a partir de la superficie horizontal.",
+      },
+      fr: {
+        name: "Calculateur de pente de toit",
+        description:
+          "Convertissez la hauteur et la portée horizontale du toit en pente sur 12, degrés et pourcentage. Calculez la longueur du chevron et estimez la surface inclinée à partir de la projection horizontale.",
+      },
+      he: {
+        name: "מחשבון שיפוע גג",
+        description:
+          "המירו עלייה ומרחק אופקי לשיפוע גג, מעלות ואחוזים. מצאו אורך קורת גג ואמדו שטח משופע מהשטח האופקי.",
+      },
+      hi: {
+        name: "छत की ढलान का कैलकुलेटर",
+        description:
+          "ऊँचाई के अंतर और क्षैतिज दूरी से छत की ढलान, कोण और राफ़्टर की लंबाई निकालें। छत के क्षैतिज प्रक्षेप का क्षेत्रफल डालकर ढलान वाली सतह का क्षेत्रफल जानें।",
+      },
+      id: {
+        name: "Kalkulator Kemiringan Atap",
+        description:
+          "Konversi kenaikan dan jarak mendatar atap ke pitch, derajat, dan persen kemiringan. Cari panjang kasau dan perkiraan luas atap miring dari luas horizontal.",
+      },
+      it: {
+        name: "Calcolatore pendenza tetto",
+        description:
+          "Converti dislivello e distanza orizzontale del tetto in pendenza su 12, gradi e percentuale. Trova la lunghezza del puntone e stima la superficie inclinata dalla proiezione orizzontale.",
+      },
+      ja: {
+        name: "屋根勾配計算機",
+        description:
+          "屋根の高低差と水平距離から勾配を角度やパーセントに換算し、垂木の長さを計算します。水平投影面積から屋根面積も見積もれます。",
+      },
+      ko: {
+        name: "지붕 경사 계산기",
+        description:
+          "높이 차와 수평 거리로 지붕 경사비, 각도, 경사율과 서까래 길이를 계산하세요. 수평 투영 면적을 입력하면 지붕 면적도 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kecondongan Bumbung",
+        description:
+          "Tukar kenaikan dan jarak mendatar bumbung kepada pic, darjah dan peratus cerun. Cari panjang kasau dan anggar luas bumbung condong daripada luas mendatar.",
+      },
+      nl: {
+        name: "Dakhelling berekenen",
+        description:
+          "Reken verticale stijging en horizontale afstand om naar helling per 12, graden en procenten. Bereken spantlengte en hellend dakoppervlak uit de horizontale oppervlakte.",
+      },
+      no: {
+        name: "Kalkulator for takvinkel",
+        description:
+          "Gjør om stigning og horisontal avstand til stigning per 12, grader og prosent. Finn sperrelengde og anslå skrått takareal fra horisontalt areal.",
+      },
+      pl: {
+        name: "Kalkulator nachylenia dachu",
+        description:
+          "Przelicz wzniesienie i odległość poziomą na wzniesienie na 12, stopnie i procenty. Oblicz długość krokwi i oszacuj powierzchnię połaci z powierzchni poziomej.",
+      },
+      pt: {
+        name: "Calculadora de inclinação de telhado",
+        description:
+          "Converta a altura e a distância horizontal do telhado em inclinação por 12, graus e porcentagem. Calcule o comprimento do caibro e estime a área inclinada a partir da projeção horizontal.",
+      },
+      ru: {
+        name: "Калькулятор уклона крыши",
+        description:
+          "Переводите подъём и горизонтальное заложение в подъём на 12, градусы и проценты. Рассчитывайте длину стропила и площадь ската по горизонтальной проекции.",
+      },
+      sv: {
+        name: "Taklutningskalkylator",
+        description:
+          "Omvandla stigning och horisontellt avstånd till stigning per 12, grader och procent. Beräkna takstolslängd och uppskatta lutande takarea från horisontell area.",
+      },
+      th: {
+        name: "เครื่องคำนวณความลาดชันหลังคา",
+        description:
+          "แปลงความสูงที่เพิ่มและระยะราบของหลังคาเป็นอัตราส่วน มุมและเปอร์เซ็นต์ความลาดชัน หาความยาวจันทันและประมาณพื้นที่ลาดเอียงจากพื้นที่แนวราบ",
+      },
+      tr: {
+        name: "Çatı Eğimi Hesaplayıcı",
+        description:
+          "Çatının düşey yükselmesi ve yatay mesafesinden 12’ye göre eğimi, dereceyi ve yüzde eğimi bulun. Mertek uzunluğunu hesaplayın ve yatay izdüşümden eğimli çatı alanını tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính độ dốc mái",
+        description:
+          "Đổi độ nâng và khoảng chạy ngang của mái sang tỷ lệ dốc, góc và phần trăm. Tính chiều dài kèo và ước tính diện tích mái nghiêng từ diện tích chiếu bằng.",
+      },
+      "zh-CN": {
+        name: "屋顶坡度计算器",
+        description:
+          "输入屋脊与檐口的高差和水平距离，计算屋顶坡比、坡度角、坡度百分比和椽长。还可根据水平投影面积估算屋面面积。",
+      },
+      "zh-TW": {
+        name: "屋頂坡度計算機",
+        description:
+          "輸入屋脊與簷口的高低差及水平距離，計算屋頂坡比、角度、坡度百分比和椽長。也可根據水平投影面積估算屋面面積。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "right-triangle-calculator",
+      "area-calculator",
+      "board-foot-calculator",
+      "unit-converter",
+    ],
   },
   "room-layout-planner": {
     slug: "room-layout-planner",

@@ -1033,6 +1033,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ripemd320-hash-text-or-file/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
+  "roof-pitch-calculator": () => import("@tool/roof-pitch-calculator/page"),
   "room-layout-planner": () => import("@tool/room-layout-planner/page"),
   "room-mode-calculator": () => import("@tool/room-mode-calculator/page"),
   "rot-cipher": () => import("@tool/rot-cipher/page"),

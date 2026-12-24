@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "छत की ढलान का कैलकुलेटर",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "कमरे का लेआउट प्लानर",
     slug: "room-layout-planner",

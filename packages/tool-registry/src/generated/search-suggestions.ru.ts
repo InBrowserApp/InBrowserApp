@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "Калькулятор уклона крыши",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Планировщик комнаты и расстановки мебели",
     slug: "room-layout-planner",

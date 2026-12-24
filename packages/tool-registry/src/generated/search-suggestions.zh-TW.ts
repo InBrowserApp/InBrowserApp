@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "屋頂坡度計算機",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "房間配置規劃工具",
     slug: "room-layout-planner",

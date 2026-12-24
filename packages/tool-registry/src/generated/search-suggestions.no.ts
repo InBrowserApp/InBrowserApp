@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator for takvinkel",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planlegger for rominnredning",
     slug: "room-layout-planner",

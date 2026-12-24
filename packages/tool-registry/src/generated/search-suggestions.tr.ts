@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "Çatı Eğimi Hesaplayıcı",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Oda Yerleşim Planlayıcısı",
     slug: "room-layout-planner",
