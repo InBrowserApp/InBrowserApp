@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
@@ -6,6 +7,13 @@ const ln2 = new D(2).ln()
 export const fields = ["remaining", "initial", "elapsed", "half"] as const
 export type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
+export type InputValues = Record<
+  Field,
+  string | { text: string; exact: Decimal }
+>
+export function textOf(entry: InputValues[Field]) {
+  return typeof entry === "string" ? entry : entry.text
+}
 export const seconds: Record<string, number> = {
   s: 1,
   min: 60,
@@ -32,15 +40,16 @@ function read(raw: string, lang: string) {
 
 export function calculate(
   target: Field,
-  input: Values,
+  input: InputValues,
   units: Values,
   lang: string
 ) {
   const invalid: Field[] = []
   const values: Partial<Record<Field, Decimal>> = {}
   for (const k of fields) {
-    if (k === target || !input[k].trim()) continue
-    const n = read(input[k], lang)
+    const entry = input[k]
+    if (k === target || !textOf(entry).trim()) continue
+    const n = typeof entry === "string" ? read(entry, lang) : entry.exact
     if (!n || n.lt(0) || (n.isZero() && k !== "elapsed")) invalid.push(k)
     else values[k] = n
   }
@@ -80,16 +89,29 @@ export function calculate(
     value = target === "initial" ? initial : initial.div(factor)
   }
   const number = new Intl.NumberFormat(lang, {
-    maximumSignificantDigits: 10,
+    maximumSignificantDigits: 20,
     useGrouping: false,
   })
-  function format(n: Decimal) {
-    const rounded = n.toSignificantDigits(10)
+  function format(n: Decimal, digits = 10) {
+    const rounded = n.toSignificantDigits(digits)
     if (rounded.e < -5 || rounded.e >= 10) return rounded.toExponential()
-    return number.format(rounded.toNumber())
+    return number.format(rounded.toFixed() as `${number}`)
   }
+  // Keep the solution for inverse calculations. Show extra digits if
+  // rounding would make two distinct amounts look identical.
+  const other =
+    target === "initial"
+      ? values.remaining
+      : target === "remaining"
+        ? initial
+        : undefined
+  const close =
+    other &&
+    !value.eq(other) &&
+    value.toSignificantDigits(10).eq(other.toSignificantDigits(10))
   const result = {
-    value: format(value),
+    exact: value,
+    value: format(value, close ? 20 : 10),
     percent:
       format(
         (target === "remaining" ? value : values.remaining!)

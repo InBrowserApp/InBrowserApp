@@ -11,6 +11,8 @@ import {
   seconds,
   type Field,
   type Values,
+  type InputValues,
+  textOf,
 } from "./core/decay"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -32,19 +34,21 @@ export default function HalfLifeCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("remaining")
-  const [input, setInput] = useState<Values>(example)
+  const [input, setInput] = useState<InputValues>({ ...example, remaining: "" })
   const [selected, setSelected] = useState<Values>(defaults)
   const known = fields.filter((k) => k !== target)
-  const empty = known.every((k) => !input[k].trim())
+  const empty = known.every((k) => !textOf(input[k]).trim())
   const { invalid, error, result } = calculate(target, input, selected, lang)
+  const isolate = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  const line = (k: Field, value: string) =>
+    m[k] + " " + isolate((value + " " + selected[k]).trim())
   const copy = result
     ? [
-        ...known.map((k) =>
-          (m[k] + " " + input[k].trim() + " " + selected[k]).trim()
-        ),
-        formula[target],
-        (m[target] + " " + result.value + " " + selected[target]).trim(),
-        ...metrics.map((k) => m[k] + " " + result[k]),
+        ...known.map((k) => line(k, textOf(input[k]).trim())),
+        isolate(formula[target]),
+        line(target, result.value),
+        ...metrics.map((k) => m[k] + " " + isolate(result[k])),
       ].join("\n")
     : ""
   function unit(k: Field) {
@@ -59,7 +63,9 @@ export default function HalfLifeCalculator({
         onChange={(e) => setSelected({ ...selected, [k]: e.target.value })}
       >
         {Object.keys(seconds).map((u) => (
-          <option key={u}>{u}</option>
+          <option key={u} value={u}>
+            {u}
+          </option>
         ))}
       </select>
     )
@@ -79,7 +85,7 @@ export default function HalfLifeCalculator({
               className="h-auto min-h-9 max-w-full whitespace-normal"
               onClick={() => {
                 if (empty) {
-                  setInput(example)
+                  setInput({ ...example, [target]: "" })
                   setSelected(defaults)
                 } else {
                   setInput({
@@ -101,7 +107,11 @@ export default function HalfLifeCalculator({
             id={id}
             value={target}
             onChange={(e) => {
-              setInput({ ...input, [target]: result?.value ?? "" })
+              if (result)
+                setInput({
+                  ...input,
+                  [target]: { text: result.value, exact: result.exact },
+                })
               setTarget(e.target.value as Field)
             }}
           >
@@ -126,7 +136,7 @@ export default function HalfLifeCalculator({
                   invalid.includes(k) ? id + "error" : undefined
                 }
                 className="h-11 min-w-0 tabular-nums md:text-base"
-                value={input[k]}
+                value={textOf(input[k])}
                 onChange={(e) =>
                   setInput({
                     ...input,
