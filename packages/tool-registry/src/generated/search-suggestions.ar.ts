@@ -3053,6 +3053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-excel-files",
   },
   {
+    category: "json",
+    name: "دمج ملفات JSON",
+    slug: "merge-json-files",
+  },
+  {
     category: "text",
     name: "دمج الملفات النصية",
     slug: "merge-text-files",

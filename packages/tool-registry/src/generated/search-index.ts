@@ -78957,6 +78957,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "merge-json-files",
+    category: "json",
+    icon: "merge",
+    tags: [
+      "merge JSON files",
+      "JSON merger",
+      "combine JSON",
+      "append JSON arrays",
+      "deep merge",
+      "nested objects",
+      "configuration files",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات JSON",
+        description:
+          "ادمج ملفات JSON بالترتيب، أو اجمع المستندات في مصفوفة، وعاين النتيجة أو انسخها أو نزّلها محليًا.",
+      },
+      de: {
+        name: "JSON-Dateien zusammenführen",
+        description:
+          "JSON-Dateien der Reihe nach kombinieren: verschachtelte Objekte zusammenführen, Arrays anhängen oder Dokumente in einem Array sammeln.",
+      },
+      en: {
+        name: "Merge JSON Files",
+        description:
+          "Combine JSON files in order. Merge nested objects, append arrays or collect whole documents into one array. Preview, copy or download JSON locally.",
+      },
+      es: {
+        name: "Combinar archivos JSON",
+        description:
+          "Combina archivos JSON en orden. Fusiona objetos anidados, concatena matrices o reúne documentos en una matriz. Previsualiza, copia o descarga JSON localmente.",
+      },
+      fr: {
+        name: "Fusionner des fichiers JSON",
+        description:
+          "Combinez des fichiers JSON dans l’ordre. Fusionnez des objets imbriqués, concaténez des tableaux ou rassemblez les documents dans un tableau. Prévisualisez, copiez ou téléchargez le JSON localement.",
+      },
+      he: {
+        name: "מיזוג קובצי JSON",
+        description:
+          "שלבו קובצי JSON לפי סדר או אספו מסמכים למערך. צפו בתוצאה, העתיקו או הורידו אותה מקומית.",
+      },
+      hi: {
+        name: "JSON फ़ाइलें मर्ज करें",
+        description:
+          "JSON फ़ाइलें क्रम में मिलाएँ या दस्तावेज़ों को एक ऐरे में रखें। परिणाम स्थानीय रूप से देखें, कॉपी करें या डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan File JSON",
+        description:
+          "Gabungkan file JSON secara berurutan atau kumpulkan dokumen dalam satu array. Pratinjau, salin, atau unduh hasil secara lokal.",
+      },
+      it: {
+        name: "Unire file JSON",
+        description:
+          "Combina file JSON in ordine. Unisci oggetti annidati, concatena array o raccogli i documenti in un array. Visualizza, copia o scarica il JSON localmente.",
+      },
+      ja: {
+        name: "JSONファイルを結合",
+        description:
+          "JSONファイルを順に結合します。入れ子のオブジェクトのマージ、配列の連結、文書全体を配列にまとめる操作に対応。ローカルでプレビュー、コピー、ダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 파일 병합",
+        description:
+          "JSON 파일을 순서대로 결합합니다. 중첩 객체를 병합하거나 배열을 이어 붙이고 문서 전체를 하나의 배열로 모을 수 있습니다. 브라우저에서 미리 보고 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Gabungkan Fail JSON",
+        description:
+          "Gabungkan fail JSON mengikut susunan atau kumpulkan dokumen dalam satu tatasusunan. Pratonton, salin atau muat turun hasil secara setempat.",
+      },
+      nl: {
+        name: "JSON-bestanden samenvoegen",
+        description:
+          "Combineer JSON-bestanden op volgorde: voeg geneste objecten samen, plak arrays achter elkaar of verzamel documenten in één array.",
+      },
+      no: {
+        name: "Slå sammen JSON-filer",
+        description:
+          "Kombiner JSON-filer i rekkefølge. Slå sammen nestede objekter, legg til arrayer eller samle dokumenter i én array.",
+      },
+      pl: {
+        name: "Łączenie plików JSON",
+        description:
+          "Połącz pliki JSON w kolejności: scal zagnieżdżone obiekty, dołącz tablice lub zbierz dokumenty w jednej tablicy.",
+      },
+      pt: {
+        name: "Combinar arquivos JSON",
+        description:
+          "Combine arquivos JSON em ordem. Mescle objetos aninhados, concatene arrays ou reúna documentos em um array. Visualize, copie ou baixe o JSON localmente.",
+      },
+      ru: {
+        name: "Объединение файлов JSON",
+        description:
+          "Объединяйте файлы JSON по порядку: сливайте вложенные объекты, добавляйте массивы или собирайте документы в один массив.",
+      },
+      sv: {
+        name: "Slå ihop JSON-filer",
+        description:
+          "Kombinera JSON-filer i ordning. Slå ihop nästlade objekt, lägg till arrayer eller samla dokument i en array.",
+      },
+      th: {
+        name: "รวมไฟล์ JSON",
+        description:
+          "รวมไฟล์ JSON ตามลำดับ ผสานออบเจ็กต์ซ้อน ต่ออาร์เรย์ หรือรวบรวมเอกสารทั้งไฟล์เป็นอาร์เรย์เดียว ดูตัวอย่าง คัดลอก หรือดาวน์โหลดในเครื่อง",
+      },
+      tr: {
+        name: "JSON Dosyalarını Birleştir",
+        description:
+          "JSON dosyalarını sırayla birleştirin. İç içe nesneleri birleştirin, dizileri ekleyin veya belgeleri tek dizide toplayın. JSON’u yerel olarak önizleyin, kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Gộp tệp JSON",
+        description:
+          "Kết hợp các tệp JSON theo thứ tự. Gộp đối tượng lồng nhau, nối mảng hoặc gom toàn bộ tài liệu vào một mảng. Xem trước, sao chép hoặc tải JSON trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "合并 JSON 文件",
+        description:
+          "按顺序合并 JSON 文件。递归合并对象、追加数组，或将整个文档收集到一个数组中。本地预览、复制或下载 JSON。",
+      },
+      "zh-TW": {
+        name: "合併 JSON 檔案",
+        description:
+          "依序合併 JSON 檔案。遞迴合併物件、串接陣列，或將完整文件收集至一個陣列。本機預覽、複製或下載 JSON。",
+      },
+    },
+  },
+  {
     slug: "merge-text-files",
     category: "text",
     secondaryCategories: ["document"],

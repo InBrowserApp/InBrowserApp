@@ -1,0 +1,4 @@
+{
+  "name": "Combinar archivos JSON",
+  "description": "Combina archivos JSON en orden. Fusiona objetos anidados, concatena matrices o reúne documentos en una matriz. Previsualiza, copia o descarga JSON localmente."
+}

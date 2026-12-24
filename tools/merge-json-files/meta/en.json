@@ -1,0 +1,4 @@
+{
+  "name": "Merge JSON Files",
+  "description": "Combine JSON files in order. Merge nested objects, append arrays or collect whole documents into one array. Preview, copy or download JSON locally."
+}
