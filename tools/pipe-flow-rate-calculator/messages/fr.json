@@ -1,0 +1,17 @@
+{
+  "solve": "Calculer",
+  "flow": "Débit",
+  "diameter": "Diamètre intérieur",
+  "velocity": "Vitesse moyenne",
+  "unit": "Unité de {field}",
+  "area": "Aire de la section",
+  "hint": "Utilisez le diamètre intérieur réel d’un tuyau circulaire rempli.",
+  "empty": "Saisissez les deux valeurs connues pour voir le résultat.",
+  "invalid": "Saisissez des nombres positifs ou nuls de 20 caractères maximum sans séparateur de milliers. Le diamètre doit être positif.",
+  "positive": "Le débit et la vitesse doivent être positifs pour trouver un diamètre unique.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "example": "Charger un exemple"
+}

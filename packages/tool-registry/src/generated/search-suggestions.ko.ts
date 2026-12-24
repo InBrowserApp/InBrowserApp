@@ -3838,6 +3838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "science",
+    name: "배관 유량 계산기",
+    slug: "pipe-flow-rate-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "피벗 테이블 생성기",
     slug: "pivot-table-generator",

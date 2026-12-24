@@ -3838,6 +3838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "science",
+    name: "حاسبة معدل تدفق الأنابيب",
+    slug: "pipe-flow-rate-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "مولّد الجداول المحورية",
     slug: "pivot-table-generator",

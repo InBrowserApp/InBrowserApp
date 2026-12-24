@@ -1,0 +1,17 @@
+{
+  "solve": "Beräkna",
+  "flow": "Volymflöde",
+  "diameter": "Innerdiameter",
+  "velocity": "Medelhastighet",
+  "unit": "Enhet för {field}",
+  "area": "Tvärsnittsarea",
+  "hint": "Använd faktisk innerdiameter för ett helt fyllt cirkulärt rör.",
+  "empty": "Ange båda kända värdena.",
+  "invalid": "Ange icke-negativa tal med högst 20 tecken utan tusentalsavgränsare. Diametern måste vara positiv.",
+  "positive": "Både flöde och hastighet måste vara positiva för att bestämma en entydig diameter.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

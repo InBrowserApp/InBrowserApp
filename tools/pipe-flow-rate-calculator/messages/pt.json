@@ -1,0 +1,17 @@
+{
+  "solve": "Calcular",
+  "flow": "Vazão",
+  "diameter": "Diâmetro interno",
+  "velocity": "Velocidade média",
+  "unit": "Unidade de {field}",
+  "area": "Área da seção transversal",
+  "hint": "Use o diâmetro interno real de um tubo circular cheio.",
+  "empty": "Insira os dois valores conhecidos para ver o resultado.",
+  "invalid": "Insira números não negativos com até 20 caracteres, sem separadores de milhares. O diâmetro deve ser positivo.",
+  "positive": "Vazão e velocidade devem ser positivas para encontrar um diâmetro único.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

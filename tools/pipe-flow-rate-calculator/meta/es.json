@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de caudal de tubería",
+  "description": "Calcula el caudal volumétrico, la velocidad media o el diámetro interior de una tubería circular llena. Compara L/min, m³/h y galones estadounidenses por minuto."
+}

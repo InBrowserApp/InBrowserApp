@@ -1,0 +1,17 @@
+{
+  "solve": "Beregn",
+  "flow": "Volumstrøm",
+  "diameter": "Innvendig diameter",
+  "velocity": "Gjennomsnittshastighet",
+  "unit": "Enhet for {field}",
+  "area": "Tverrsnittsareal",
+  "hint": "Bruk faktisk innvendig diameter for et fullt, sirkulært rør.",
+  "empty": "Skriv inn begge kjente verdier.",
+  "invalid": "Skriv inn ikke-negative tall på opptil 20 tegn uten tusenskilletegn. Diameteren må være positiv.",
+  "positive": "Både volumstrøm og hastighet må være positive for å finne en entydig diameter.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm",
+  "example": "Last inn eksempel"
+}

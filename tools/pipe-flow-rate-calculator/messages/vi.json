@@ -1,0 +1,17 @@
+{
+  "solve": "Tính",
+  "flow": "Lưu lượng",
+  "diameter": "Đường kính trong",
+  "velocity": "Vận tốc trung bình",
+  "unit": "Đơn vị của {field}",
+  "area": "Diện tích tiết diện",
+  "hint": "Dùng đường kính trong thực tế của ống tròn chứa đầy chất lưu.",
+  "empty": "Nhập hai giá trị đã biết để xem kết quả.",
+  "invalid": "Nhập số không âm tối đa 20 ký tự, không dùng dấu phân cách hàng nghìn. Đường kính phải dương.",
+  "positive": "Cả lưu lượng và vận tốc phải dương để xác định đường kính duy nhất.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "clear": "Xóa",
+  "example": "Tải ví dụ"
+}

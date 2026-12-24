@@ -1,0 +1,17 @@
+{
+  "solve": "Calculate",
+  "flow": "Flow rate",
+  "diameter": "Inside diameter",
+  "velocity": "Average velocity",
+  "unit": "Unit for {field}",
+  "area": "Cross-sectional area",
+  "hint": "Use the actual inside diameter of a full circular pipe.",
+  "empty": "Enter both known values to see the result.",
+  "invalid": "Enter nonnegative numbers up to 20 characters without thousands separators. Diameter must be positive.",
+  "positive": "Both flow and velocity must be positive to find a unique diameter.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "example": "Load example"
+}

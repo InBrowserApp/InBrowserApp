@@ -70566,6 +70566,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pipe-flow-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pipe-flow-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pivot-table-generator",
     language: "ar",
   },
