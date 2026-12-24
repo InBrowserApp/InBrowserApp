@@ -76976,6 +76976,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "merge-excel-files",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "merge excel files",
+      "combine xlsx",
+      "excel merger",
+      "workbooks",
+      "worksheets",
+      "sheet tabs",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات Excel",
+        description:
+          "ادمج ملفات XLSX في مصنف Excel واحد بأوراق منفصلة. أعد ترتيب الملفات وتحقق من أسماء الأوراق المكررة ونزّل القيم المحفوظة دون رفع بياناتك.",
+      },
+      de: {
+        name: "Excel-Dateien zusammenführen",
+        description:
+          "Kombiniere XLSX-Dateien in einer Excel-Arbeitsmappe mit getrennten Registern. Ordne Dateien, prüfe doppelte Blattnamen und lade gespeicherte Werte ohne Upload herunter.",
+      },
+      en: {
+        name: "Merge Excel Files",
+        description:
+          "Combine XLSX files into one Excel workbook with separate tabs. Reorder files, check duplicate sheet names and download saved values without uploading your data.",
+      },
+      es: {
+        name: "Unir archivos Excel",
+        description:
+          "Combina archivos XLSX en un libro Excel con pestañas separadas. Reordena archivos, comprueba nombres de hojas duplicados y descarga los valores guardados sin subir tus datos.",
+      },
+      fr: {
+        name: "Fusionner des fichiers Excel",
+        description:
+          "Combinez des fichiers XLSX dans un classeur Excel à onglets séparés. Réordonnez les fichiers, vérifiez les noms de feuilles en double et téléchargez les valeurs enregistrées sans envoyer vos données.",
+      },
+      he: {
+        name: "מיזוג קובצי Excel",
+        description:
+          "שלבו קובצי XLSX לחוברת Excel אחת עם גיליונות נפרדים. סדרו קבצים, בדקו שמות גיליונות כפולים והורידו ערכים שמורים בלי להעלות נתונים.",
+      },
+      hi: {
+        name: "Excel फ़ाइलें मर्ज करें",
+        description:
+          "XLSX फ़ाइलें अलग टैब वाली एक Excel वर्कबुक में जोड़ें। फ़ाइल क्रम बदलें, डुप्लीकेट शीट नाम जाँचें और डेटा अपलोड किए बिना सहेजे मान डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan File Excel",
+        description:
+          "Gabungkan file XLSX menjadi satu buku kerja Excel dengan tab terpisah. Atur urutan file, periksa nama lembar duplikat, dan unduh nilai tersimpan tanpa mengunggah data.",
+      },
+      it: {
+        name: "Unire file Excel",
+        description:
+          "Combina file XLSX in una cartella di lavoro Excel con schede separate. Riordina i file, controlla i nomi duplicati e scarica i valori salvati senza caricare i dati.",
+      },
+      ja: {
+        name: "Excelファイルを結合",
+        description:
+          "XLSXファイルを別々のシートとして1つのExcelブックに結合。ファイル順と重複シート名を確認し、データをアップロードせず保存済みの値をダウンロードできます。",
+      },
+      ko: {
+        name: "Excel 파일 병합",
+        description:
+          "XLSX 파일을 별도 탭으로 하나의 Excel 통합 문서에 결합합니다. 파일 순서와 중복 시트 이름을 확인하고 데이터를 업로드하지 않고 저장된 값을 다운로드하세요.",
+      },
+      ms: {
+        name: "Gabungkan Fail Excel",
+        description:
+          "Gabungkan fail XLSX menjadi satu buku kerja Excel dengan tab berasingan. Susun fail, semak nama helaian pendua dan muat turun nilai tersimpan tanpa memuat naik data.",
+      },
+      nl: {
+        name: "Excel-bestanden samenvoegen",
+        description:
+          "Combineer XLSX-bestanden in één Excel-werkmap met aparte tabbladen. Orden bestanden, controleer dubbele bladnamen en download opgeslagen waarden zonder upload.",
+      },
+      no: {
+        name: "Slå sammen Excel-filer",
+        description:
+          "Kombiner XLSX-filer i én Excel-arbeidsbok med separate faner. Endre filrekkefølge, sjekk like arknavn og last ned lagrede verdier uten opplasting.",
+      },
+      pl: {
+        name: "Łączenie plików Excel",
+        description:
+          "Połącz pliki XLSX w jeden skoroszyt Excel z osobnymi kartami. Zmień kolejność plików, sprawdź powtórzone nazwy arkuszy i pobierz zapisane wartości bez przesyłania danych.",
+      },
+      pt: {
+        name: "Unir arquivos Excel",
+        description:
+          "Combine arquivos XLSX em uma pasta de trabalho Excel com abas separadas. Reordene arquivos, confira nomes de planilhas duplicados e baixe os valores salvos sem enviar seus dados.",
+      },
+      ru: {
+        name: "Объединение файлов Excel",
+        description:
+          "Объединяйте XLSX в одну книгу Excel с отдельными вкладками. Меняйте порядок файлов, проверяйте повторяющиеся имена листов и скачивайте сохранённые значения без загрузки данных.",
+      },
+      sv: {
+        name: "Sammanfoga Excel-filer",
+        description:
+          "Kombinera XLSX-filer i en Excel-arbetsbok med separata flikar. Ändra filordning, kontrollera dubbla bladnamn och ladda ner sparade värden utan uppladdning.",
+      },
+      th: {
+        name: "รวมไฟล์ Excel",
+        description:
+          "รวมไฟล์ XLSX เป็นสมุดงาน Excel เดียวโดยแยกแท็บ จัดลำดับไฟล์ ตรวจชื่อชีตซ้ำและดาวน์โหลดค่าที่บันทึกไว้โดยไม่อัปโหลดข้อมูล",
+      },
+      tr: {
+        name: "Excel Dosyalarını Birleştirme",
+        description:
+          "XLSX dosyalarını ayrı sekmeli tek bir Excel çalışma kitabında birleştirin. Dosyaları sıralayın, yinelenen sayfa adlarını kontrol edin ve verilerinizi yüklemeden kayıtlı değerleri indirin.",
+      },
+      vi: {
+        name: "Gộp tệp Excel",
+        description:
+          "Kết hợp các tệp XLSX thành một sổ làm việc Excel với các trang riêng. Sắp xếp tệp, kiểm tra tên trang trùng và tải các giá trị đã lưu mà không tải dữ liệu lên.",
+      },
+      "zh-CN": {
+        name: "合并 Excel 文件",
+        description:
+          "在浏览器中将多个 XLSX 文件合并为一个 Excel 工作簿，每张表单独保留。可调整文件顺序，预览重名工作表的新名称，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "合併 Excel 檔案",
+        description:
+          "將 XLSX 檔案合併為一個含獨立工作表的 Excel 活頁簿。調整檔案順序、檢查重複工作表名稱，無須上傳資料即可下載已儲存的值。",
+      },
+    },
+  },
+  {
     slug: "merge-text-files",
     category: "text",
     secondaryCategories: ["document"],

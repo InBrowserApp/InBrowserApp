@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Dateien zusammenführen",
+  "description": "Kombiniere XLSX-Dateien in einer Excel-Arbeitsmappe mit getrennten Registern. Ordne Dateien, prüfe doppelte Blattnamen und lade gespeicherte Werte ohne Upload herunter."
+}

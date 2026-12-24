@@ -54742,6 +54742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "merge-excel-files",
+    language: "ar",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "de",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "en",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "es",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "fr",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "he",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "hi",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "id",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "it",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "ja",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "ko",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "ms",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "nl",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "no",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "pl",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "pt",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "ru",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "sv",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "th",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "tr",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "vi",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "zh-CN",
+  },
+  {
+    slug: "merge-excel-files",
+    language: "zh-TW",
+  },
+  {
     slug: "merge-text-files",
     language: "ar",
   },

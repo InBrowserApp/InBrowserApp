@@ -1,0 +1,4 @@
+{
+  "name": "Gộp tệp Excel",
+  "description": "Kết hợp các tệp XLSX thành một sổ làm việc Excel với các trang riêng. Sắp xếp tệp, kiểm tra tên trang trùng và tải các giá trị đã lưu mà không tải dữ liệu lên."
+}

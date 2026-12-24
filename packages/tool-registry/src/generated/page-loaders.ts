@@ -739,6 +739,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "meeting-time-planner": () => import("@tool/meeting-time-planner/page"),
   "meme-generator": () => import("@tool/meme-generator/page"),
   "merge-csv-files": () => import("@tool/merge-csv-files/page"),
+  "merge-excel-files": () => import("@tool/merge-excel-files/page"),
   "merge-text-files": () => import("@tool/merge-text-files/page"),
   "mermaid-previewer": () => import("@tool/mermaid-previewer/page"),
   "mermaid-to-image-converter": () =>

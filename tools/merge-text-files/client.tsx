@@ -1,8 +1,11 @@
 import { useRef, useState } from "react"
-import { FileMergePanel } from "@workspace/ui/components/tool/file-merge-panel"
+import {
+  FileMergePanel,
+  FileMoveButtons,
+} from "@workspace/ui/components/tool/file-merge-panel"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
-import { ArrowDown, ArrowUp, Download } from "@workspace/ui/icons"
+import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import {
@@ -94,40 +97,13 @@ export default function Client({
       onRemove={(id) => select(files.filter((item) => item.id !== id))}
       sample={sample}
       fileActions={(_, index) => (
-        <div className="flex shrink-0 flex-col sm:flex-row">
-          {[
-            { offset: -1, Icon: ArrowUp, label: m.up },
-            { offset: 1, Icon: ArrowDown, label: m.down },
-          ].map(({ offset, Icon, label }) => (
-            <Button
-              key={offset}
-              variant="ghost"
-              size="icon"
-              className="size-9 sm:size-8"
-              aria-label={label.replace(
-                "{name}",
-                () => files[index]!.file.name
-              )}
-              disabled={!files[index + offset]}
-              onClick={(event) => {
-                if (event.detail === 0) {
-                  const button = event.currentTarget
-                  requestAnimationFrame(() => {
-                    const target = !button.disabled
-                      ? button
-                      : offset < 0
-                        ? button.nextElementSibling
-                        : button.previousElementSibling
-                    if (target instanceof HTMLButtonElement) target.focus()
-                  })
-                }
-                move(index, offset)
-              }}
-            >
-              <Icon aria-hidden="true" />
-            </Button>
-          ))}
-        </div>
+        <FileMoveButtons
+          name={files[index]!.file.name}
+          index={index}
+          count={files.length}
+          messages={m}
+          onMove={move}
+        />
       )}
     >
       {limit && (
