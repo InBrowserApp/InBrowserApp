@@ -88,3 +88,22 @@ test("isolates measurements in right-to-left summaries", () => {
     expect.stringContaining("\u206816:9\u2069")
   )
 })
+test("unit switches keep the original measurement until the user edits it", () => {
+  render(<Tool lang="en" messages={m} />)
+  const change = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  change(m.solve, "size")
+  change(m.distance, "3.50")
+  change(m.min, "1.5")
+  change(m.max, "")
+  for (const unit of ["ft", "m"]) {
+    change(m.unit, unit)
+    expect(screen.getByText(/1.313 m/)).toBeTruthy()
+  }
+  expect(screen.getByDisplayValue("3.50")).toBeTruthy()
+  change(m.unit, "ft")
+  change(m.distance, "10")
+  change(m.unit, "m")
+  expect(screen.getByDisplayValue("3.048")).toBeTruthy()
+  expect(screen.getByText(/2.032 m/)).toBeTruthy()
+})

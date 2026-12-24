@@ -35,12 +35,13 @@ export default function ProjectorCalculator({
   const [input, set] = useState(() => example(lang))
   const [mode, setMode] = useState<Mode>("distance")
   const [aspect, setAspect] = useState<(typeof aspects)[number]>("16:9")
+  const [enteredUnit, setEnteredUnit] = useState<Unit>("m")
   const [unit, setUnit] = useState<Unit>("m")
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
-  const { result, errors } = calculate(input, mode, aspect, unit, lang)
+  const { result, errors } = calculate(input, mode, aspect, enteredUnit, lang)
   const empty =
     (mode === "size" || !input.diagonal.trim()) &&
     (mode === "distance" || !input.distance.trim()) &&
@@ -63,13 +64,18 @@ export default function ProjectorCalculator({
             className="h-11 min-w-0 tabular-nums md:text-base"
             autoComplete="off"
             inputMode="decimal"
-            value={input[k]}
-            onChange={(e) =>
+            value={
+              k === "distance" && unit !== enteredUnit
+                ? convert(input.distance, unit, lang)
+                : input[k]
+            }
+            onChange={(e) => {
+              if (k === "distance") setEnteredUnit(unit)
               set({
                 ...input,
                 [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
               })
-            }
+            }}
             aria-invalid={!!error}
             aria-describedby={
               id + k + "unit" + (error ? " " + id + k + "err" : "")
@@ -81,11 +87,7 @@ export default function ProjectorCalculator({
               aria-label={m.unit}
               value={unit}
               className={select + " shrink-0"}
-              onChange={(e) => {
-                const next = e.target.value as Unit
-                set({ ...input, distance: convert(input.distance, next, lang) })
-                setUnit(next)
-              }}
+              onChange={(e) => setUnit(e.target.value as Unit)}
             >
               <option>m</option>
               <option>ft</option>
@@ -121,17 +123,17 @@ export default function ProjectorCalculator({
     return [...new Set(numbers)].join("–") + suffix
   }
   function lengths(values: number[]) {
-    return range(values, " m") + " / " + range(values, " ft", units.ft)
+    return [range(values, " m"), range(values, " ft", units.ft)]
   }
   const main = mode === "size" ? "diagonal" : mode
   const rows = result
     ? {
         distance: lengths(result.distance),
-        diagonal: range(result.diagonal, " in"),
+        diagonal: [range(result.diagonal, " in")],
         width: lengths(result.width),
         height: lengths(result.height),
-        ratio: range(result.ratio, ":1"),
-        aspect,
+        ratio: [range(result.ratio, ":1")],
+        aspect: [aspect],
       }
     : null
   const labels = { ...m, ratio: mode === "ratio" ? m.ratio : m.min }
@@ -150,8 +152,8 @@ export default function ProjectorCalculator({
             labels[key] +
             " · " +
             (lang === "ar" || lang === "he"
-              ? "\u2068" + rows[key] + "\u2069"
-              : rows[key])
+              ? "\u2068" + rows[key].join(" / ") + "\u2069"
+              : rows[key].join(" / "))
         )
         .join("\n")
     : ""
@@ -166,6 +168,7 @@ export default function ProjectorCalculator({
             onClick={() => {
               if (empty) {
                 setUnit("m")
+                setEnteredUnit("m")
                 setAspect("16:9")
               }
               set(empty ? example(lang) : blank)
@@ -234,7 +237,7 @@ export default function ProjectorCalculator({
               aria-label={m[mode]}
               className="grid gap-1 rounded-lg bg-muted p-4 text-center text-2xl font-semibold tabular-nums"
             >
-              {rows[main].split(" / ").map((value) => (
+              {rows[main].map((value) => (
                 <bdi dir="ltr" key={value}>
                   {value}
                 </bdi>
@@ -247,7 +250,7 @@ export default function ProjectorCalculator({
                   <div key={k} className={bar + " py-2"}>
                     <dt className="text-sm">{labels[k]}</dt>
                     <dd className="font-medium tabular-nums">
-                      <bdi dir="ltr">{rows[k]}</bdi>
+                      <bdi dir="ltr">{rows[k].join(" / ")}</bdi>
                     </dd>
                   </div>
                 ))}

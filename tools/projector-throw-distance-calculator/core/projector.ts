@@ -31,9 +31,8 @@ function parse(raw: string, lang: string) {
     /^[0-9]*\.[0-9]+$/.test(raw) ? "en" : lang,
     { allowGrouping: false }
   )
-  if (parsed.kind === "valid" && Number(parsed.value) > 0)
-    return Number(parsed.value)
-  return undefined
+  const value = parsed.kind === "valid" ? Number(parsed.value) : NaN
+  return value > 0 ? value : undefined
 }
 export function convert(raw: string, unit: Unit, lang: string) {
   const value = parse(raw.trim(), lang)
