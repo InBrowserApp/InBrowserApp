@@ -71,8 +71,11 @@ test("carries forward the current result and unit across inverse calculations", 
   screen.getByText("3000")
   fill("Torque T", "0")
   screen.getByRole("alert")
+  fill("Unit for Rotational speed", "rad/s")
   fill(m.solve, "power")
-  screen.getByText(m.empty)
+  screen.getByDisplayValue("3000")
+  screen.getByDisplayValue("rpm")
+  screen.getByText("0")
   fill("Unit for Rotational speed", "rad/s")
   fill("Rotational speed ω", "1")
   click(m.clear)
@@ -92,4 +95,26 @@ test("isolates clipboard units in RTL text", () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u2066105.323629 hp\u2069")
   )
+})
+
+test("keeps the original torque and unit when standstill makes the inverse undefined", () => {
+  render(<Client lang="en" messages={m} />)
+  fill("Rotational speed n", "0")
+  fill(m.solve, "torque")
+  screen.getByRole("alert")
+  fill("Unit for Torque", "lbf·ft")
+  fill(m.solve, "power")
+  screen.getByDisplayValue("250")
+  screen.getByDisplayValue("N·m")
+  screen.getByText("0")
+})
+test("does not carry scientific notation into decimal fields after rounding", () => {
+  const result = calculate(
+    "power",
+    { ...values, torque: "999999999999.9", speed: "1" },
+    { ...defaults, power: "W", speed: "rad/s" },
+    "en"
+  )
+  expect(result.result).toBe("1E12")
+  expect(result.nextInput).toBe("")
 })

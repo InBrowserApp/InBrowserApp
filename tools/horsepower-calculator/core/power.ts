@@ -68,12 +68,14 @@ export function calculate(
     })
   }
   const output = value.div(factor(target))
+  // Only carry a rounded plain decimal into the next pair of inputs.
+  const carry = output.toSignificantDigits(12)
   const inUnit = (unit: string) =>
     format(power.div(units.power[unit]!)) + " " + unit
   return {
     invalid,
     result: format(output),
-    nextInput: output.e >= -5 && output.e < 12 ? format(output, 12) : "",
+    nextInput: carry.e >= -5 && carry.e < 12 ? format(carry, 12) : "",
     mechanical: inUnit("hp"),
     metric: inUnit("PS"),
     kw: inUnit("kW"),

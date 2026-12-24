@@ -31,7 +31,9 @@ export default function HorsepowerCalculator({
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("power")
   const [input, setInput] = useState<Values>(example)
-  const [selected, setSelected] = useState<Values>(defaults)
+  const [chosen, setChosen] = useState<Values>(defaults)
+  const [outputUnit, setOutputUnit] = useState(defaults.power)
+  const selected = { ...chosen, [target]: outputUnit }
   const known = fields.filter((k) => k !== target)
   const empty = known.every((k) => !input[k].trim())
   const { invalid, error, result, nextInput, mechanical, metric, kw } =
@@ -59,7 +61,11 @@ export default function HorsepowerCalculator({
         className={selectClass + " w-28 shrink-0"}
         aria-label={m.unit.replace("{field}", m[k])}
         value={selected[k]}
-        onChange={(e) => setSelected({ ...selected, [k]: e.target.value })}
+        onChange={(e) =>
+          k === target
+            ? setOutputUnit(e.target.value)
+            : setChosen({ ...chosen, [k]: e.target.value })
+        }
       >
         {Object.keys(units[k]).map((u) => (
           <option key={u}>{u}</option>
@@ -87,7 +93,8 @@ export default function HorsepowerCalculator({
                     power: calculate("power", example, defaults, lang)
                       .nextInput!,
                   })
-                  setSelected(defaults)
+                  setChosen(defaults)
+                  setOutputUnit(defaults[target])
                 } else {
                   setInput({ power: "", torque: "", speed: "" })
                 }
@@ -103,8 +110,13 @@ export default function HorsepowerCalculator({
             id={id}
             value={target}
             onChange={(e) => {
-              setInput({ ...input, [target]: nextInput ?? "" })
-              setTarget(e.target.value as Field)
+              const next = e.target.value as Field
+              if (nextInput !== undefined) {
+                setInput({ ...input, [target]: nextInput })
+                setChosen(selected)
+              }
+              setOutputUnit(chosen[next])
+              setTarget(next)
             }}
           >
             {fields.map((k) => (
