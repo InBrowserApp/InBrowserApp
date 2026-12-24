@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Provisjonskalkulator",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "MVA-kalkulator",
     slug: "sales-tax-calculator",
   },

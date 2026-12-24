@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Provisionskalkylator",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Momskalkylator",
     slug: "sales-tax-calculator",
   },

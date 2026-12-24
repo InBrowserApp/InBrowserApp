@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore provvigioni di vendita",
+  "description": "Calcola provvigioni e paga lorda con un eventuale fisso. Confronta un’aliquota unica, scaglioni progressivi e un’aliquota applicata a tutte le vendite al raggiungimento di un obiettivo."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de comisiones de venta",
+  "description": "Calcula la comisión de ventas y el salario bruto con sueldo base opcional. Compara una tasa fija, tramos progresivos y una tasa aplicada a todas las ventas al alcanzar un objetivo."
+}

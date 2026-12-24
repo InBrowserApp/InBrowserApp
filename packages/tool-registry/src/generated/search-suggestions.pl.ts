@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator prowizji od sprzedaży",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator VAT i podatku od sprzedaży",
     slug: "sales-tax-calculator",
   },

@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de comisiones de venta",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de IVA e impuestos sobre ventas",
     slug: "sales-tax-calculator",
   },

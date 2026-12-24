@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Satış Komisyonu Hesaplayıcı",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "KDV ve Satış Vergisi Hesaplayıcı",
     slug: "sales-tax-calculator",
   },

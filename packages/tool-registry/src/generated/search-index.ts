@@ -110937,6 +110937,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sales-commission-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "sales commission",
+      "commission rate",
+      "tiered commission",
+      "commission calculator",
+      "gross pay",
+      "sales compensation",
+      "base salary",
+      "sales bonus",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عمولة المبيعات",
+        description:
+          "احسب عمولة المبيعات والأجر الإجمالي مع راتب أساسي اختياري. قارن المعدل الثابت والشرائح التصاعدية والمعدل المطبق على كل المبيعات عند بلوغ الهدف.",
+      },
+      de: {
+        name: "Provision berechnen",
+        description:
+          "Berechne Verkaufsprovision und Bruttolohn mit Grundgehalt, einheitlichem Satz oder Provisionsstaffeln.",
+      },
+      en: {
+        name: "Sales Commission Calculator",
+        description:
+          "Calculate sales commission and gross pay with an optional base salary. Compare a flat rate, progressive tiers and a rate applied to all sales once a target is met.",
+      },
+      es: {
+        name: "Calculadora de comisiones de venta",
+        description:
+          "Calcula la comisión de ventas y el salario bruto con sueldo base opcional. Compara una tasa fija, tramos progresivos y una tasa aplicada a todas las ventas al alcanzar un objetivo.",
+      },
+      fr: {
+        name: "Calculateur de commission sur ventes",
+        description:
+          "Calculez la commission sur ventes et le salaire brut avec un salaire fixe facultatif. Comparez un taux fixe, des paliers progressifs et un taux appliqué à toutes les ventes lorsqu’un objectif est atteint.",
+      },
+      he: {
+        name: "מחשבון עמלות מכירה",
+        description:
+          "חשבו עמלת מכירות ושכר ברוטו עם שכר בסיס אופציונלי. השוו תעריף אחיד, מדרגות מדורגות ותעריף החל על כל המכירות בהגעה ליעד.",
+      },
+      hi: {
+        name: "बिक्री कमीशन कैलकुलेटर",
+        description:
+          "वैकल्पिक मूल वेतन सहित बिक्री कमीशन और सकल वेतन निकालें। एक समान दर, प्रगतिशील स्लैब और लक्ष्य पर पूरी बिक्री पर लागू दर की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Komisi Penjualan",
+        description:
+          "Hitung komisi penjualan dan gaji bruto dengan gaji pokok opsional. Bandingkan tarif tetap, tingkatan progresif, dan tarif untuk seluruh penjualan setelah target tercapai.",
+      },
+      it: {
+        name: "Calcolatore provvigioni di vendita",
+        description:
+          "Calcola provvigioni e paga lorda con un eventuale fisso. Confronta un’aliquota unica, scaglioni progressivi e un’aliquota applicata a tutte le vendite al raggiungimento di un obiettivo.",
+      },
+      ja: {
+        name: "販売手数料計算機",
+        description:
+          "基本給を含めた販売手数料と控除前の総支給額を計算します。固定率、累進方式、目標達成後に売上全体へ適用する方式を比較できます。",
+      },
+      ko: {
+        name: "판매 수수료 계산기",
+        description:
+          "기본급을 포함해 판매 수수료와 공제 전 총급여를 계산합니다. 고정 요율, 누진 구간, 목표 달성 시 전체 매출에 적용하는 요율을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Komisen Jualan",
+        description:
+          "Kira komisen jualan dan gaji kasar dengan gaji asas pilihan. Bandingkan kadar tetap, peringkat progresif dan kadar yang dikenakan pada semua jualan selepas sasaran dicapai.",
+      },
+      nl: {
+        name: "Commissie berekenen",
+        description:
+          "Bereken verkoopcommissie en brutoloon met basissalaris, een vast tarief of commissiestaffels.",
+      },
+      no: {
+        name: "Provisjonskalkulator",
+        description:
+          "Beregn salgsprovisjon og bruttolønn med grunnlønn, fast sats eller provisjonstrinn.",
+      },
+      pl: {
+        name: "Kalkulator prowizji od sprzedaży",
+        description:
+          "Oblicz prowizję i wynagrodzenie brutto z podstawą, stałą stawką lub progami prowizyjnymi.",
+      },
+      pt: {
+        name: "Calculadora de comissão de vendas",
+        description:
+          "Calcule comissão de vendas e salário bruto com salário-base opcional. Compare taxa fixa, faixas progressivas e taxa aplicada a todas as vendas ao atingir uma meta.",
+      },
+      ru: {
+        name: "Калькулятор комиссии с продаж",
+        description:
+          "Рассчитайте комиссию и доход до вычетов с окладом, единой ставкой или ступенями продаж.",
+      },
+      sv: {
+        name: "Provisionskalkylator",
+        description:
+          "Beräkna säljprovision och bruttolön med grundlön, fast procentsats eller provisionstrappor.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าคอมมิชชันจากยอดขาย",
+        description:
+          "คำนวณค่าคอมมิชชันและรายได้รวมก่อนหัก โดยเพิ่มเงินเดือนพื้นฐานได้ เปรียบเทียบอัตราคงที่ ขั้นบันไดแบบก้าวหน้า และอัตราที่ใช้กับยอดขายทั้งหมดเมื่อถึงเป้า",
+      },
+      tr: {
+        name: "Satış Komisyonu Hesaplayıcı",
+        description:
+          "İsteğe bağlı temel ücretle satış komisyonunu ve brüt ücreti hesaplayın. Sabit oranı, kademeli oranları ve hedefe ulaşınca tüm satışlara uygulanan oranı karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính hoa hồng bán hàng",
+        description:
+          "Tính hoa hồng bán hàng và tổng thu nhập trước khấu trừ, có thể thêm lương cơ bản. So sánh tỷ lệ cố định, bậc lũy tiến và tỷ lệ áp dụng cho toàn bộ doanh số khi đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "销售提成计算器",
+        description:
+          "计算销售佣金和税前总收入，可计入底薪。支持固定比例、分段提成和达标后按全额提成。",
+      },
+      "zh-TW": {
+        name: "銷售佣金計算機",
+        description:
+          "計算銷售佣金和稅前總收入，可計入底薪。比較固定費率、累進級距及達標後適用於全部銷售額的費率。",
+      },
+    },
+  },
+  {
     slug: "sales-tax-calculator",
     category: "finance",
     icon: "calculator",

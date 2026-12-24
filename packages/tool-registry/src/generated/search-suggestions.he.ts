@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון עמלות מכירה",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון מע״מ ומס מכירה",
     slug: "sales-tax-calculator",
   },
