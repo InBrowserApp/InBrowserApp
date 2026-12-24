@@ -1,0 +1,4 @@
+{
+  "name": "JSON-bestanden samenvoegen",
+  "description": "Combineer JSON-bestanden op volgorde: voeg geneste objecten samen, plak arrays achter elkaar of verzamel documenten in één array."
+}

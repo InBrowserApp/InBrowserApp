@@ -1,0 +1,4 @@
+{
+  "name": "Slå sammen JSON-filer",
+  "description": "Kombiner JSON-filer i rekkefølge. Slå sammen nestede objekter, legg til arrayer eller samle dokumenter i én array."
+}

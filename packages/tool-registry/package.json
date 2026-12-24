@@ -617,6 +617,7 @@
     "@tool/meme-generator": "workspace:*",
     "@tool/merge-csv-files": "workspace:*",
     "@tool/merge-excel-files": "workspace:*",
+    "@tool/merge-json-files": "workspace:*",
     "@tool/merge-text-files": "workspace:*",
     "@tool/mermaid-previewer": "workspace:*",
     "@tool/mermaid-to-image-converter": "workspace:*",

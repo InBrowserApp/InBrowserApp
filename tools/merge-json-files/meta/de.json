@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Dateien zusammenführen",
+  "description": "JSON-Dateien der Reihe nach kombinieren: verschachtelte Objekte zusammenführen, Arrays anhängen oder Dokumente in einem Array sammeln."
+}
