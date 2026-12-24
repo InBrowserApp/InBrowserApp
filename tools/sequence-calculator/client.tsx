@@ -37,14 +37,9 @@ export default function SequenceCalculator({
     n !== "invalid"
       ? calculate(first, step, n, geo)
       : undefined
-  const error =
-    first === "invalid" || step === "invalid"
-      ? m.invalid
-      : n === "invalid"
-        ? m.range
-        : result === null
-          ? m.large
-          : null
+  const invalid = first === "invalid" || step === "invalid"
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const fields = [
     [m.first, "a₁", first],
     [geo ? m.ratio : m.difference, geo ? "r" : "d", step],
@@ -52,10 +47,10 @@ export default function SequenceCalculator({
   ] as const
   const copy = result
     ? [
-        `${geo ? m.geometric : m.arithmetic} (n = ${n})`,
-        `a(n) = ${result.term}`,
-        `S(n) = ${result.sum}`,
-        result.preview,
+        `${geo ? m.geometric : m.arithmetic} ${isolate(`(n = ${n})`)}`,
+        isolate(`a(n) = ${result.term}`),
+        isolate(`S(n) = ${result.sum}`),
+        isolate(result.preview),
       ].join("\n")
     : ""
   return (
@@ -67,14 +62,14 @@ export default function SequenceCalculator({
         <div
           role="group"
           aria-label={m.type}
-          className="grid grid-cols-2 gap-1 rounded-lg bg-muted p-1"
+          className="flex flex-wrap gap-1 rounded-lg bg-muted p-1"
         >
           {[false, true].map((g) => (
             <Button
               key={String(g)}
               variant={g === geo ? "default" : "ghost"}
               aria-pressed={geo === g}
-              className={action}
+              className={action + " flex-auto"}
               onClick={() => setGeo(g)}
             >
               {g ? m.geometric : m.arithmetic}
@@ -103,7 +98,13 @@ export default function SequenceCalculator({
               value={values[i]}
               aria-invalid={val === "invalid"}
               aria-describedby={
-                val === "invalid" ? hint + "-error" : i === 2 ? undefined : hint
+                i === 2
+                  ? n === "invalid"
+                    ? hint + "-range"
+                    : undefined
+                  : val === "invalid"
+                    ? hint + "-error"
+                    : hint
               }
               onChange={(e) =>
                 setValues(
@@ -117,13 +118,22 @@ export default function SequenceCalculator({
             />
           </label>
         ))}
-        {error && (
+        {invalid && (
           <p
             role="alert"
             id={hint + "-error"}
             className="text-sm text-destructive"
           >
-            {error}
+            {m.invalid}
+          </p>
+        )}
+        {n === "invalid" && (
+          <p
+            role="alert"
+            id={hint + "-range"}
+            className="text-sm text-destructive"
+          >
+            {m.range}
           </p>
         )}
         <Button
@@ -187,8 +197,15 @@ export default function SequenceCalculator({
               </p>
             </div>
           </>
+        ) : result === null ? (
+          <p role="alert" className="text-sm text-destructive">
+            {m.large}
+          </p>
         ) : (
-          !error && <p className="text-sm text-muted-foreground">{m.empty}</p>
+          !invalid &&
+          n !== "invalid" && (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )
         )}
       </section>
     </fieldset>

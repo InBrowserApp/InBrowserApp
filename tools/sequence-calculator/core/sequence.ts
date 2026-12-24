@@ -54,7 +54,6 @@ export function calculate(
       sumFormula = `${n} × (${a} + ${factor(term)}) / 2`
     } else if (step.numerator === step.denominator || first.numerator === 0n) {
       sum = mul(first, integer(n))
-      termFormula = `a₁ = ${a}`
       sumFormula = `${n} × ${factor(first)}`
     } else {
       const power = BigInt(n - 1)
@@ -79,6 +78,6 @@ export function calculate(
     sum: fmt(sum),
     termFormula,
     sumFormula,
-    preview: terms.join(", ") + (n > 12 ? ", …" : ""),
+    preview: terms.join(", ") + (terms.length < n ? ", …" : ""),
   }
 }

@@ -87,3 +87,37 @@ test("switches modes, copies, recovers from invalid inputs and restores an examp
   click(m.arithmetic)
   expect(screen.getByText("120")).toBeTruthy()
 })
+
+test("isolates signed previews in RTL copies and describes concurrent errors separately", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="ar" messages={m} />)
+  fireEvent.click(screen.getByText(m.geometric))
+  const inputs = screen.getAllByRole("textbox")
+  function edit(i: number, value: string) {
+    fireEvent.change(inputs[i]!, { target: { value } })
+  }
+  edit(0, "1")
+  edit(1, "-1/2")
+  edit(2, "4")
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u20661, -1/2, 1/4, -1/8\u2069")
+  )
+  edit(0, "1/0")
+  edit(2, "0")
+  const description = (i: number) =>
+    document.getElementById(inputs[i]!.getAttribute("aria-describedby")!)
+      ?.textContent
+  expect(description(0)).toBe(m.invalid)
+  expect(description(2)).toBe(m.range)
+})
+test("previews twelve terms while the sum uses the requested count", () => {
+  const twelve = run("1", "1", 12, false)!
+  expect(twelve.preview).toBe("1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12")
+  expect(run("1", "1", 13, false)).toMatchObject({
+    preview: twelve.preview + ", …",
+    term: "13",
+    sum: "91",
+  })
+})
