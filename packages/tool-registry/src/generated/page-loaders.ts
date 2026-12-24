@@ -240,6 +240,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "compare-excel-workbooks": () => import("@tool/compare-excel-workbooks/page"),
   "compare-pdf": () => import("@tool/compare-pdf/page"),
   "compare-word-documents": () => import("@tool/compare-word-documents/page"),
+  "complex-number-calculator": () =>
+    import("@tool/complex-number-calculator/page"),
   "compound-interest-calculator": () =>
     import("@tool/compound-interest-calculator/page"),
   "concrete-calculator": () => import("@tool/concrete-calculator/page"),

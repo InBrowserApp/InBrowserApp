@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "Kalkulator Nombor Kompleks",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator faedah kompaun",
     slug: "compound-interest-calculator",

@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
+    category: "math",
+    name: "복소수 계산기",
+    slug: "complex-number-calculator",
+  },
+  {
     category: "finance",
     name: "복리 계산기",
     slug: "compound-interest-calculator",

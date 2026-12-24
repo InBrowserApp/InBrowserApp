@@ -24207,6 +24207,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "complex-number-calculator",
+    category: "math",
+    icon: "radius",
+    tags: [
+      "complex number calculator",
+      "imaginary numbers",
+      "complex conjugate",
+      "modulus",
+      "argument",
+      "polar form",
+      "rectangular form",
+      "complex plane",
+      "complex division",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأعداد المركبة",
+        description:
+          "اجمع الأعداد المركبة واطرحها واضربها واقسمها بكسور دقيقة. اعرض المرافق والمقياس والعمدة والصيغة القطبية والنتيجة على المستوى المركب.",
+      },
+      de: {
+        name: "Rechner für komplexe Zahlen",
+        description:
+          "Addiere, subtrahiere, multipliziere und dividiere komplexe Zahlen mit exakten Brüchen. Sieh Konjugierte, Betrag, Argument und Polarform sowie die Darstellung in der komplexen Ebene.",
+      },
+      en: {
+        name: "Complex Number Calculator",
+        description:
+          "Add, subtract, multiply and divide complex numbers with exact fractions. See the conjugate, modulus, argument and polar form, and plot the result on the complex plane.",
+      },
+      es: {
+        name: "Calculadora de números complejos",
+        description:
+          "Suma, resta, multiplica y divide números complejos con fracciones exactas. Consulta el conjugado, módulo, argumento y forma polar, y representa el resultado en el plano complejo.",
+      },
+      fr: {
+        name: "Calculatrice de nombres complexes",
+        description:
+          "Additionnez, soustrayez, multipliez et divisez des nombres complexes avec des fractions exactes. Consultez le conjugué, le module, l’argument et la forme polaire, et représentez le résultat dans le plan complexe.",
+      },
+      he: {
+        name: "מחשבון מספרים מרוכבים",
+        description:
+          "חברו, חסרו, כפלו וחלקו מספרים מרוכבים בשברים מדויקים. צפו בצמוד, בערך המוחלט, בארגומנט, בצורה הקוטבית ובמישור המרוכב.",
+      },
+      hi: {
+        name: "सम्मिश्र संख्या कैलकुलेटर",
+        description:
+          "सटीक भिन्नों के साथ सम्मिश्र संख्याएँ जोड़ें, घटाएँ, गुणा और भाग करें। संयुग्मी, मापांक, कोणांक, ध्रुवीय रूप और सम्मिश्र तल पर परिणाम देखें।",
+      },
+      id: {
+        name: "Kalkulator Bilangan Kompleks",
+        description:
+          "Jumlahkan, kurangi, kalikan, dan bagi bilangan kompleks dengan pecahan eksak. Lihat konjugat, modulus, argumen, bentuk polar, dan hasil pada bidang kompleks.",
+      },
+      it: {
+        name: "Calcolatrice di numeri complessi",
+        description:
+          "Somma, sottrai, moltiplica e dividi numeri complessi con frazioni esatte. Visualizza coniugato, modulo, argomento e forma polare e rappresenta il risultato sul piano complesso.",
+      },
+      ja: {
+        name: "複素数計算機",
+        description:
+          "複素数の加減乗除を正確な分数で計算し、共役複素数、絶対値、偏角、極形式と複素平面上の位置を表示します。",
+      },
+      ko: {
+        name: "복소수 계산기",
+        description:
+          "복소수의 사칙연산을 정확한 분수로 계산하고 켤레복소수, 절댓값, 편각, 극형식과 복소평면의 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nombor Kompleks",
+        description:
+          "Tambah, tolak, darab dan bahagi nombor kompleks dengan pecahan tepat. Lihat sekawan, modulus, argumen, bentuk kutub dan hasil pada satah kompleks.",
+      },
+      nl: {
+        name: "Complexe getallen calculator",
+        description:
+          "Tel complexe getallen op, trek ze af, vermenigvuldig en deel met exacte breuken. Bekijk geconjugeerde, modulus, argument, poolvorm en complexe vlak.",
+      },
+      no: {
+        name: "Kalkulator for komplekse tall",
+        description:
+          "Adder, subtraher, multipliser og divider komplekse tall med eksakte brøker. Se konjugert tall, absoluttverdi, argument, polarform og det komplekse planet.",
+      },
+      pl: {
+        name: "Kalkulator liczb zespolonych",
+        description:
+          "Dodawaj, odejmuj, mnóż i dziel liczby zespolone z dokładnymi ułamkami. Zobacz sprzężenie, moduł, argument, postać trygonometryczną i płaszczyznę zespoloną.",
+      },
+      pt: {
+        name: "Calculadora de números complexos",
+        description:
+          "Some, subtraia, multiplique e divida números complexos com frações exatas. Veja o conjugado, módulo, argumento e forma polar e represente o resultado no plano complexo.",
+      },
+      ru: {
+        name: "Калькулятор комплексных чисел",
+        description:
+          "Складывайте, вычитайте, умножайте и делите комплексные числа с точными дробями. Смотрите сопряжённое число, модуль, аргумент, полярную форму и комплексную плоскость.",
+      },
+      sv: {
+        name: "Kalkylator för komplexa tal",
+        description:
+          "Addera, subtrahera, multiplicera och dividera komplexa tal med exakta bråk. Se konjugat, absolutbelopp, argument, polär form och det komplexa talplanet.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนเชิงซ้อน",
+        description:
+          "บวก ลบ คูณ และหารจำนวนเชิงซ้อนด้วยเศษส่วนแม่นตรง ดูสังยุค โมดูลัส อาร์กิวเมนต์ รูปเชิงขั้ว และตำแหน่งบนระนาบเชิงซ้อน",
+      },
+      tr: {
+        name: "Karmaşık Sayı Hesaplayıcı",
+        description:
+          "Karmaşık sayıları kesin kesirlerle toplayın, çıkarın, çarpın ve bölün. Eşlenik, modül, argüman ve kutupsal biçimi görün ve sonucu karmaşık düzlemde gösterin.",
+      },
+      vi: {
+        name: "Máy tính số phức",
+        description:
+          "Cộng, trừ, nhân và chia số phức bằng phân số chính xác. Xem số liên hợp, môđun, argument, dạng cực và biểu diễn kết quả trên mặt phẳng phức.",
+      },
+      "zh-CN": {
+        name: "复数计算器",
+        description:
+          "使用精确分数进行复数加减乘除，查看共轭、模、辐角和极坐标形式，并在复平面上绘制结果。",
+      },
+      "zh-TW": {
+        name: "複數計算機",
+        description:
+          "以精確分數進行複數加減乘除，查看共軛、模、幅角與極座標形式，並在複平面上繪製結果。",
+      },
+    },
+  },
+  {
     slug: "compound-interest-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",
