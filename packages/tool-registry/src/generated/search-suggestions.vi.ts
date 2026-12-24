@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính chuyển động ném xiên",
+    slug: "projectile-motion-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính tiền thuê theo ngày",
     slug: "prorated-rent-calculator",

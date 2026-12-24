@@ -100424,6 +100424,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "projectile-motion-calculator",
+    category: "science",
+    icon: "chart-spline",
+    tags: [
+      "projectile motion calculator",
+      "trajectory",
+      "horizontal range",
+      "time of flight",
+      "maximum height",
+      "launch angle",
+      "kinematics",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حركة المقذوفات",
+        description:
+          "احسب زمن الطيران والمدى الأفقي والارتفاع الأقصى وسرعة الهبوط. استكشف مسار كرة من سرعتها الابتدائية وزاوية قذفها وارتفاعها الابتدائي.",
+      },
+      de: {
+        name: "Wurfparabel-Rechner",
+        description:
+          "Berechne Flugzeit, horizontale Wurfweite, maximale Höhe und Aufprallgeschwindigkeit. Erkunde die Flugbahn eines Balls anhand von Anfangsgeschwindigkeit, Winkel und Starthöhe.",
+      },
+      en: {
+        name: "Projectile Motion Calculator",
+        description:
+          "Calculate time of flight, horizontal range, maximum height and landing speed. Explore a ball’s trajectory from its initial speed, angle and starting height.",
+      },
+      es: {
+        name: "Calculadora de tiro parabólico",
+        description:
+          "Calcula tiempo de vuelo, alcance horizontal, altura máxima y velocidad de aterrizaje. Explora la trayectoria de una pelota a partir de su velocidad inicial, ángulo y altura inicial.",
+      },
+      fr: {
+        name: "Calculateur de trajectoire parabolique",
+        description:
+          "Calculez le temps de vol, la portée horizontale, la hauteur maximale et la vitesse à l’atterrissage. Explorez la trajectoire d’une balle selon sa vitesse initiale, son angle et sa hauteur de départ.",
+      },
+      he: {
+        name: "מחשבון תנועת קליע",
+        description:
+          "חשבו זמן מעוף, טווח אופקי, גובה מרבי ומהירות נחיתה. חקרו מסלול כדור לפי מהירות התחלתית, זווית וגובה התחלתי.",
+      },
+      hi: {
+        name: "प्रक्षेप्य गति कैलकुलेटर",
+        description:
+          "उड़ान समय, क्षैतिज परास, अधिकतम ऊँचाई और उतरने की गति निकालें। प्रारंभिक गति, कोण और ऊँचाई से गेंद का पथ देखें।",
+      },
+      id: {
+        name: "Kalkulator Gerak Parabola",
+        description:
+          "Hitung waktu terbang, jangkauan horizontal, tinggi maksimum, dan kecepatan saat mendarat. Jelajahi lintasan bola dari kecepatan awal, sudut, dan tinggi awal.",
+      },
+      it: {
+        name: "Calcolatore del moto parabolico",
+        description:
+          "Calcola tempo di volo, gittata orizzontale, altezza massima e velocità di atterraggio. Esplora la traiettoria di una palla da velocità iniziale, angolo e altezza di partenza.",
+      },
+      ja: {
+        name: "放物運動計算機",
+        description:
+          "飛行時間、水平到達距離、最高高度、着地速度を計算。初速度、投射角、初期高さからボールの軌道を調べます。",
+      },
+      ko: {
+        name: "포물선 운동 계산기",
+        description:
+          "초기 속도, 발사 각도와 시작 높이로 비행 시간, 수평 도달 거리, 최대 높이와 착지 속도를 계산하고 공의 궤적을 살펴보세요.",
+      },
+      ms: {
+        name: "Kalkulator Gerakan Projektil",
+        description:
+          "Kira masa penerbangan, jarak mendatar, ketinggian maksimum dan kelajuan mendarat. Terokai trajektori bola daripada kelajuan awal, sudut dan ketinggian awal.",
+      },
+      nl: {
+        name: "Calculator voor worpbeweging",
+        description:
+          "Bereken vluchttijd, horizontale afstand, maximale hoogte en landingssnelheid. Onderzoek de baan van een bal vanuit beginsnelheid, hoek en beginhoogte.",
+      },
+      no: {
+        name: "Kalkulator for kastebevegelse",
+        description:
+          "Beregn flytid, horisontal rekkevidde, maksimal høyde og landingshastighet. Utforsk ballens bane ut fra starthastighet, vinkel og starthøyde.",
+      },
+      pl: {
+        name: "Kalkulator ruchu pocisku",
+        description:
+          "Oblicz czas lotu, zasięg poziomy, maksymalną wysokość i prędkość lądowania. Poznaj tor piłki na podstawie prędkości początkowej, kąta i wysokości.",
+      },
+      pt: {
+        name: "Calculadora de lançamento oblíquo",
+        description:
+          "Calcule tempo de voo, alcance horizontal, altura máxima e velocidade de chegada. Explore a trajetória de uma bola pela velocidade inicial, ângulo e altura inicial.",
+      },
+      ru: {
+        name: "Калькулятор движения тела при броске",
+        description:
+          "Рассчитайте время полёта, горизонтальную дальность, максимальную высоту и скорость приземления. Изучите траекторию мяча по начальной скорости, углу и высоте.",
+      },
+      sv: {
+        name: "Kalkylator för kaströrelse",
+        description:
+          "Beräkna flygtid, horisontell räckvidd, maxhöjd och landningshastighet. Utforska bollens bana utifrån begynnelsehastighet, vinkel och starthöjd.",
+      },
+      th: {
+        name: "เครื่องคำนวณการเคลื่อนที่แบบโพรเจกไทล์",
+        description:
+          "คำนวณเวลาลอยตัว ระยะทางแนวนอน ความสูงสูงสุดและความเร็วเมื่อตก สำรวจวิถีลูกบอลจากความเร็วต้น มุมปล่อยและความสูงเริ่มต้น",
+      },
+      tr: {
+        name: "Eğik Atış Hesaplayıcı",
+        description:
+          "Uçuş süresini, yatay menzili, maksimum yüksekliği ve yere çarpma hızını hesaplayın. Bir topun yörüngesini ilk hız, açı ve başlangıç yüksekliğine göre inceleyin.",
+      },
+      vi: {
+        name: "Máy tính chuyển động ném xiên",
+        description:
+          "Tính thời gian bay, tầm xa ngang, độ cao cực đại và tốc độ chạm đất. Khám phá quỹ đạo từ tốc độ đầu, góc ném và độ cao ban đầu.",
+      },
+      "zh-CN": {
+        name: "抛体运动计算器",
+        description:
+          "根据初速度、抛射角和起始高度计算飞行时间、水平射程、最大高度和落地速度，并查看球的轨迹。",
+      },
+      "zh-TW": {
+        name: "拋體運動計算機",
+        description:
+          "根據初速度、拋射角和起始高度計算飛行時間、水平射程、最大高度和落地速度，並查看球的軌跡。",
+      },
+    },
+  },
+  {
     slug: "prorated-rent-calculator",
     category: "finance",
     icon: "calendar-days",

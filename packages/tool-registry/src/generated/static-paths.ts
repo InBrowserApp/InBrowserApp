@@ -71302,6 +71302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "projectile-motion-calculator",
+    language: "ar",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "de",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "en",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "es",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "fr",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "he",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "hi",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "id",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "it",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "ja",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "ko",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "ms",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "nl",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "no",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "pl",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "pt",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "ru",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "sv",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "th",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "tr",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "vi",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "projectile-motion-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "prorated-rent-calculator",
     language: "ar",
   },

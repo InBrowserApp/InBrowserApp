@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de trajectoire parabolique",
+  "description": "Calculez le temps de vol, la portée horizontale, la hauteur maximale et la vitesse à l’atterrissage. Explorez la trajectoire d’une balle selon sa vitesse initiale, son angle et sa hauteur de départ."
+}
