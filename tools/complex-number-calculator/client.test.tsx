@@ -58,6 +58,9 @@ test("shows the principal argument on axes and in each quadrant", () => {
   })
 })
 test("rejects incomplete or invalid inputs", () => {
+  const one = part("1", "en")
+  expect(calculate([], "single", "en")).toBeNull()
+  expect(calculate([one, one], "add", "en")).toBeNull()
   expect(part("1".repeat(21), "en")).toBe("invalid")
   expect(part("1/0", "en")).toBe("invalid")
   expect(calculate([null, "invalid"], "single", "en")).toBeNull()
@@ -92,6 +95,9 @@ test("swaps, hides the unused number, handles zero divisors, clears and copies",
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("3 + 4i")).toBeTruthy()
+  op("divide")
+  expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+  expect(screen.getByDisplayValue("1/0")).toBeTruthy()
 })
 test("isolates exact RTL output and omits polar notation at zero", () => {
   const writeText = vi.fn()

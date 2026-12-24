@@ -64,26 +64,21 @@ export default function ComplexNumberCalculator({
       : null
   const r = solved === "zero" ? null : solved
   const rows = r
-    ? ([
-        [m.conjugate, r.conjugate],
-        [m.magnitude, r.magnitude],
-        [m.angle, r.angle],
-        [m.polar, r.polar],
-      ] as const)
+    ? (
+        [
+          [m.conjugate, r.conjugate],
+          [m.magnitude, r.magnitude],
+          [m.angle, r.angle],
+          [m.polar, r.polar],
+        ] as const
+      ).filter((row): row is readonly [string, string] => row[1] !== null)
     : []
   const isolate = (value: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   const copy = r
-    ? [[m.result, r.answer], ...rows]
-        .map(([label, value]) =>
-          value
-            ? label + " · " + isolate(value)
-            : label === m.angle
-              ? m.undefined
-              : null
-        )
-        .filter(Boolean)
-        .join("\n")
+    ? [[m.result, r.answer] as const, ...rows]
+        .map(([label, value]) => label + " · " + isolate(value))
+        .join("\n") + (r.angle ? "" : "\n" + m.undefined)
     : ""
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
@@ -97,8 +92,7 @@ export default function ComplexNumberCalculator({
           >
             {(Object.keys(operations) as Operation[]).map((k) => (
               <option key={k} value={k}>
-                {m[k]} ·{" "}
-                {isolate(k === "single" ? "z₁" : "z₁ " + operations[k] + " z₂")}
+                {m[k]} · {isolate(operations[k])}
               </option>
             ))}
           </select>
@@ -168,7 +162,11 @@ export default function ComplexNumberCalculator({
             className={button}
             variant="outline"
             onClick={() => {
-              setValues(empty ? example : example.map(() => ""))
+              setValues(
+                values.map((v, i) =>
+                  i >= parts.length ? v : empty ? example[i]! : ""
+                )
+              )
               first.current?.focus()
             }}
           >
@@ -196,16 +194,14 @@ export default function ComplexNumberCalculator({
               <bdi dir="ltr">{r.answer}</bdi>
             </output>
             <dl className="grid gap-3">
-              {rows.map(([label, value]) =>
-                value ? (
-                  <div className={bar} key={label}>
-                    <dt className="text-sm text-muted-foreground">{label}</dt>
-                    <dd className="font-medium tabular-nums" dir="ltr">
-                      {value}
-                    </dd>
-                  </div>
-                ) : null
-              )}
+              {rows.map(([label, value]) => (
+                <div className={bar} key={label}>
+                  <dt className="text-sm text-muted-foreground">{label}</dt>
+                  <dd className="font-medium tabular-nums" dir="ltr">
+                    {value}
+                  </dd>
+                </div>
+              ))}
             </dl>
             {!r.angle && <p className="text-sm">{m.undefined}</p>}
             <Plane real={r.real} imaginary={r.imaginary} />

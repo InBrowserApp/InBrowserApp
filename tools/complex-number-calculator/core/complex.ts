@@ -12,10 +12,10 @@ import {
 
 export const operations = {
   single: "z₁",
-  add: "+",
-  subtract: "−",
-  multiply: "×",
-  divide: "÷",
+  add: "z₁ + z₂",
+  subtract: "z₁ − z₂",
+  multiply: "z₁ × z₂",
+  divide: "z₁ ÷ z₂",
 } as const
 export type Operation = keyof typeof operations
 export function part(text: string, lang: string) {
@@ -48,21 +48,25 @@ export function calculate(
   lang: string
 ) {
   if (!parts.every((v): v is Fraction => !!v && v !== "invalid")) return null
-  const [a, b, c, d] = parts as [Fraction, Fraction, Fraction, Fraction]
+  const [a, b, c, d] = parts
+  if (!a || !b) return null
   let x = a,
     y = b
-  if (op === "add" || op === "subtract") {
-    const combine = op === "add" ? add : sub
-    x = combine(a, c)
-    y = combine(b, d)
-  } else if (op === "multiply") {
-    x = sub(mul(a, c), mul(b, d))
-    y = add(mul(a, d), mul(b, c))
-  } else if (op === "divide") {
-    const norm = add(mul(c, c), mul(d, d))
-    if (!norm.numerator) return "zero"
-    x = div(add(mul(a, c), mul(b, d)), norm)
-    y = div(sub(mul(b, c), mul(a, d)), norm)
+  if (op !== "single") {
+    if (!c || !d) return null
+    if (op === "add" || op === "subtract") {
+      const combine = op === "add" ? add : sub
+      x = combine(a, c)
+      y = combine(b, d)
+    } else if (op === "multiply") {
+      x = sub(mul(a, c), mul(b, d))
+      y = add(mul(a, d), mul(b, c))
+    } else {
+      const norm = add(mul(c, c), mul(d, d))
+      if (!norm.numerator) return "zero"
+      x = div(add(mul(a, c), mul(b, d)), norm)
+      y = div(sub(mul(b, c), mul(a, d)), norm)
+    }
   }
   const real = Number(x.numerator) / Number(x.denominator)
   const imaginary = Number(y.numerator) / Number(y.denominator)
