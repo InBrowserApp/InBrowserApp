@@ -1488,6 +1488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Dana Darurat",
+    slug: "emergency-fund-calculator",
+  },
+  {
     category: "document",
     name: "Konverter EML ke MBOX",
     slug: "eml-to-mbox-converter",

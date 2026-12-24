@@ -39647,6 +39647,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-viewer"],
   },
   {
+    slug: "emergency-fund-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "emergency fund calculator",
+      "emergency savings",
+      "rainy day fund",
+      "essential expenses",
+      "months of expenses",
+      "cash reserve",
+      "savings gap",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صندوق الطوارئ",
+        description:
+          "احسب مدة تغطية مدخرات الطوارئ والمبلغ المتبقي والوقت المتوقع. قارن نفقات 3 و6 و12 شهرًا.",
+      },
+      de: {
+        name: "Notgroschen-Rechner",
+        description:
+          "Berechne, wie viele Monate deine Rücklagen decken, wie viel noch fehlt und wie lange das Sparen dauern kann.",
+      },
+      en: {
+        name: "Emergency Fund Calculator",
+        description:
+          "Find how many months your emergency savings cover, how much more to save and how long it could take. Compare 3, 6 and 12 months of essential expenses.",
+      },
+      es: {
+        name: "Calculadora de fondo de emergencia",
+        description:
+          "Calcula cuántos meses cubren tus ahorros, cuánto falta y cuánto podrías tardar. Compara 3, 6 y 12 meses de gastos esenciales.",
+      },
+      fr: {
+        name: "Calculatrice d’épargne de précaution",
+        description:
+          "Calculez combien de mois votre épargne couvre, combien il reste à épargner et en combien de temps. Comparez 3, 6 et 12 mois de dépenses essentielles.",
+      },
+      he: {
+        name: "מחשבון קרן חירום",
+        description:
+          "חשבו לכמה חודשים מספיק החיסכון לחירום, כמה נותר לחסוך וכמה זמן יידרש. השוו הוצאות ל־3, 6 ו־12 חודשים.",
+      },
+      hi: {
+        name: "आपातकालीन निधि कैलकुलेटर",
+        description:
+          "जानें आपातकालीन बचत कितने महीने चलेगी, कितनी और बचत चाहिए और कितना समय लग सकता है। 3, 6 और 12 महीने के खर्च की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Dana Darurat",
+        description:
+          "Hitung berapa bulan tabungan darurat mencukupi, kekurangan dan perkiraan waktu menabung. Bandingkan pengeluaran pokok 3, 6 dan 12 bulan.",
+      },
+      it: {
+        name: "Calcolatrice del fondo di emergenza",
+        description:
+          "Calcola quanti mesi coprono i risparmi, quanto manca e quanto tempo potrebbe servire. Confronta 3, 6 e 12 mesi di spese essenziali.",
+      },
+      ja: {
+        name: "緊急予備資金計算機",
+        description:
+          "緊急時の貯蓄が何か月分をカバーするか、目標までの不足額と期間を計算し、生活必需費の3・6・12か月分を比較します。",
+      },
+      ko: {
+        name: "비상금 계산기",
+        description:
+          "비상금으로 몇 개월을 버틸 수 있는지, 얼마나 더 모아야 하는지와 예상 기간을 계산하고 필수 지출 3개월, 6개월, 12개월분을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Dana Kecemasan",
+        description:
+          "Ketahui berapa bulan simpanan kecemasan mencukupi, jumlah yang masih diperlukan dan anggaran masa. Bandingkan perbelanjaan asas 3, 6 dan 12 bulan.",
+      },
+      nl: {
+        name: "Noodbuffer calculator",
+        description:
+          "Bereken hoeveel maanden je noodbuffer dekt, hoeveel je nog nodig hebt en hoe lang sparen kan duren.",
+      },
+      no: {
+        name: "Bufferkonto-kalkulator",
+        description:
+          "Finn hvor mange måneder bufferkontoen dekker, hvor mye som mangler og hvor lang tid sparingen kan ta.",
+      },
+      pl: {
+        name: "Kalkulator poduszki finansowej",
+        description:
+          "Sprawdź, na ile miesięcy wystarczą oszczędności awaryjne, ile brakuje i jak długo może potrwać oszczędzanie.",
+      },
+      pt: {
+        name: "Calculadora de reserva de emergência",
+        description:
+          "Calcule quantos meses sua reserva cobre, quanto falta poupar e quanto tempo pode levar. Compare 3, 6 e 12 meses de despesas essenciais.",
+      },
+      ru: {
+        name: "Калькулятор финансовой подушки",
+        description:
+          "Узнайте, на сколько месяцев хватит резервных сбережений, сколько ещё нужно и как долго придётся копить.",
+      },
+      sv: {
+        name: "Buffertkalkylator",
+        description:
+          "Beräkna hur många månader din buffert täcker, hur mycket som saknas och hur lång tid sparandet kan ta.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินสำรองฉุกเฉิน",
+        description:
+          "คำนวณเงินสำรองฉุกเฉินว่าครอบคลุมกี่เดือน ต้องออมเพิ่มเท่าไรและใช้เวลานานเท่าไร พร้อมเปรียบเทียบค่าใช้จ่ายจำเป็น 3, 6 และ 12 เดือน",
+      },
+      tr: {
+        name: "Acil Durum Fonu Hesaplayıcı",
+        description:
+          "Birikiminizin kaç ay yeteceğini, ne kadar daha gerektiğini ve süresini hesaplayın. Temel giderlerin 3, 6 ve 12 aylık tutarlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính quỹ dự phòng khẩn cấp",
+        description:
+          "Tính số tháng khoản dự phòng có thể trang trải, số tiền cần tiết kiệm thêm và thời gian dự kiến; so sánh chi phí thiết yếu trong 3, 6 và 12 tháng.",
+      },
+      "zh-CN": {
+        name: "应急储蓄计算器",
+        description:
+          "计算应急储蓄可覆盖的月数、还需储蓄的金额和所需时间，比较 3、6 和 12 个月的必要支出。",
+      },
+      "zh-TW": {
+        name: "緊急預備金計算機",
+        description:
+          "計算緊急預備金可支應的月數、還需儲蓄的金額和所需時間，比較 3、6 和 12 個月的必要支出。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "savings-goal-calculator",
+      "net-worth-calculator",
+    ],
+  },
+  {
     slug: "eml-to-mbox-converter",
     category: "document",
     icon: "mails",
@@ -185606,6 +185742,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["embroidery"],
     relatedTools: ["image-viewer"],
+  },
+  "emergency-fund-calculator": {
+    slug: "emergency-fund-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "emergency fund calculator",
+      "emergency savings",
+      "rainy day fund",
+      "essential expenses",
+      "months of expenses",
+      "cash reserve",
+      "savings gap",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صندوق الطوارئ",
+        description:
+          "احسب مدة تغطية مدخرات الطوارئ والمبلغ المتبقي والوقت المتوقع. قارن نفقات 3 و6 و12 شهرًا.",
+      },
+      de: {
+        name: "Notgroschen-Rechner",
+        description:
+          "Berechne, wie viele Monate deine Rücklagen decken, wie viel noch fehlt und wie lange das Sparen dauern kann.",
+      },
+      en: {
+        name: "Emergency Fund Calculator",
+        description:
+          "Find how many months your emergency savings cover, how much more to save and how long it could take. Compare 3, 6 and 12 months of essential expenses.",
+      },
+      es: {
+        name: "Calculadora de fondo de emergencia",
+        description:
+          "Calcula cuántos meses cubren tus ahorros, cuánto falta y cuánto podrías tardar. Compara 3, 6 y 12 meses de gastos esenciales.",
+      },
+      fr: {
+        name: "Calculatrice d’épargne de précaution",
+        description:
+          "Calculez combien de mois votre épargne couvre, combien il reste à épargner et en combien de temps. Comparez 3, 6 et 12 mois de dépenses essentielles.",
+      },
+      he: {
+        name: "מחשבון קרן חירום",
+        description:
+          "חשבו לכמה חודשים מספיק החיסכון לחירום, כמה נותר לחסוך וכמה זמן יידרש. השוו הוצאות ל־3, 6 ו־12 חודשים.",
+      },
+      hi: {
+        name: "आपातकालीन निधि कैलकुलेटर",
+        description:
+          "जानें आपातकालीन बचत कितने महीने चलेगी, कितनी और बचत चाहिए और कितना समय लग सकता है। 3, 6 और 12 महीने के खर्च की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Dana Darurat",
+        description:
+          "Hitung berapa bulan tabungan darurat mencukupi, kekurangan dan perkiraan waktu menabung. Bandingkan pengeluaran pokok 3, 6 dan 12 bulan.",
+      },
+      it: {
+        name: "Calcolatrice del fondo di emergenza",
+        description:
+          "Calcola quanti mesi coprono i risparmi, quanto manca e quanto tempo potrebbe servire. Confronta 3, 6 e 12 mesi di spese essenziali.",
+      },
+      ja: {
+        name: "緊急予備資金計算機",
+        description:
+          "緊急時の貯蓄が何か月分をカバーするか、目標までの不足額と期間を計算し、生活必需費の3・6・12か月分を比較します。",
+      },
+      ko: {
+        name: "비상금 계산기",
+        description:
+          "비상금으로 몇 개월을 버틸 수 있는지, 얼마나 더 모아야 하는지와 예상 기간을 계산하고 필수 지출 3개월, 6개월, 12개월분을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Dana Kecemasan",
+        description:
+          "Ketahui berapa bulan simpanan kecemasan mencukupi, jumlah yang masih diperlukan dan anggaran masa. Bandingkan perbelanjaan asas 3, 6 dan 12 bulan.",
+      },
+      nl: {
+        name: "Noodbuffer calculator",
+        description:
+          "Bereken hoeveel maanden je noodbuffer dekt, hoeveel je nog nodig hebt en hoe lang sparen kan duren.",
+      },
+      no: {
+        name: "Bufferkonto-kalkulator",
+        description:
+          "Finn hvor mange måneder bufferkontoen dekker, hvor mye som mangler og hvor lang tid sparingen kan ta.",
+      },
+      pl: {
+        name: "Kalkulator poduszki finansowej",
+        description:
+          "Sprawdź, na ile miesięcy wystarczą oszczędności awaryjne, ile brakuje i jak długo może potrwać oszczędzanie.",
+      },
+      pt: {
+        name: "Calculadora de reserva de emergência",
+        description:
+          "Calcule quantos meses sua reserva cobre, quanto falta poupar e quanto tempo pode levar. Compare 3, 6 e 12 meses de despesas essenciais.",
+      },
+      ru: {
+        name: "Калькулятор финансовой подушки",
+        description:
+          "Узнайте, на сколько месяцев хватит резервных сбережений, сколько ещё нужно и как долго придётся копить.",
+      },
+      sv: {
+        name: "Buffertkalkylator",
+        description:
+          "Beräkna hur många månader din buffert täcker, hur mycket som saknas och hur lång tid sparandet kan ta.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินสำรองฉุกเฉิน",
+        description:
+          "คำนวณเงินสำรองฉุกเฉินว่าครอบคลุมกี่เดือน ต้องออมเพิ่มเท่าไรและใช้เวลานานเท่าไร พร้อมเปรียบเทียบค่าใช้จ่ายจำเป็น 3, 6 และ 12 เดือน",
+      },
+      tr: {
+        name: "Acil Durum Fonu Hesaplayıcı",
+        description:
+          "Birikiminizin kaç ay yeteceğini, ne kadar daha gerektiğini ve süresini hesaplayın. Temel giderlerin 3, 6 ve 12 aylık tutarlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính quỹ dự phòng khẩn cấp",
+        description:
+          "Tính số tháng khoản dự phòng có thể trang trải, số tiền cần tiết kiệm thêm và thời gian dự kiến; so sánh chi phí thiết yếu trong 3, 6 và 12 tháng.",
+      },
+      "zh-CN": {
+        name: "应急储蓄计算器",
+        description:
+          "计算应急储蓄可覆盖的月数、还需储蓄的金额和所需时间，比较 3、6 和 12 个月的必要支出。",
+      },
+      "zh-TW": {
+        name: "緊急預備金計算機",
+        description:
+          "計算緊急預備金可支應的月數、還需儲蓄的金額和所需時間，比較 3、6 和 12 個月的必要支出。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "savings-goal-calculator",
+      "net-worth-calculator",
+    ],
   },
   "eml-to-mbox-converter": {
     slug: "eml-to-mbox-converter",
