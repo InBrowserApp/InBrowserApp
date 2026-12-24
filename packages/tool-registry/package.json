@@ -782,6 +782,7 @@
     "@tool/printable-weekly-schedule": "workspace:*",
     "@tool/printer-test-page-generator": "workspace:*",
     "@tool/probability-distribution-calculator": "workspace:*",
+    "@tool/projectile-motion-calculator": "workspace:*",
     "@tool/prorated-rent-calculator": "workspace:*",
     "@tool/protect-pdf": "workspace:*",
     "@tool/psd-viewer": "workspace:*",

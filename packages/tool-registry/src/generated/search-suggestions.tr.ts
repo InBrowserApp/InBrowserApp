@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "science",
+    name: "Eğik Atış Hesaplayıcı",
+    slug: "projectile-motion-calculator",
+  },
+  {
     category: "finance",
     name: "Kıst Kira Hesaplama",
     slug: "prorated-rent-calculator",

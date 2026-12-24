@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de tiro parabólico",
+    slug: "projectile-motion-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de alquiler proporcional",
     slug: "prorated-rent-calculator",

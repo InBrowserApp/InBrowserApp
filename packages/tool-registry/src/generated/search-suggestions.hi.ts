@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "probability-distribution-calculator",
   },
   {
+    category: "science",
+    name: "प्रक्षेप्य गति कैलकुलेटर",
+    slug: "projectile-motion-calculator",
+  },
+  {
     category: "finance",
     name: "आनुपातिक किराया कैलकुलेटर",
     slug: "prorated-rent-calculator",
