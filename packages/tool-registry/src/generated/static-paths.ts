@@ -77742,6 +77742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "savings-withdrawal-calculator",
+    language: "ar",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "de",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "en",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "es",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "fr",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "he",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "hi",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "id",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "it",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "ja",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "ko",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "ms",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "nl",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "no",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "pl",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "pt",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "ru",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "sv",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "th",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "tr",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "vi",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "savings-withdrawal-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sbom-diff",
     language: "ar",
   },

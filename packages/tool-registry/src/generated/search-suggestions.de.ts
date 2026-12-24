@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "savings-goal-calculator",
   },
   {
+    category: "finance",
+    name: "Entnahmerechner für Ersparnisse",
+    slug: "savings-withdrawal-calculator",
+  },
+  {
     category: "developer",
     name: "SBOM-Vergleich",
     slug: "sbom-diff",

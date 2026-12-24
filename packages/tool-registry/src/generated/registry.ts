@@ -112353,6 +112353,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["compound-interest-calculator", "cagr-calculator"],
   },
   {
+    slug: "savings-withdrawal-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "savings withdrawal calculator",
+      "how long will my savings last",
+      "monthly withdrawals",
+      "drawdown",
+      "retirement income",
+      "emergency fund",
+      "savings depletion",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السحب من المدخرات",
+        description:
+          "اعرف مدة بقاء مدخراتك مع سحوبات شهرية. أدرج الفائدة والزيادات السنوية، ثم شاهد السحب الأخير والأرصدة سنة بسنة.",
+      },
+      de: {
+        name: "Entnahmerechner für Ersparnisse",
+        description:
+          "Berechne, wie lange Ersparnisse bei monatlichen Entnahmen reichen. Berücksichtige Zinsen und jährliche Erhöhungen und sieh letzte Entnahme und Jahresguthaben.",
+      },
+      en: {
+        name: "Savings Withdrawal Calculator",
+        description:
+          "Find out how long your savings will last with monthly withdrawals. Include interest and annual increases, then see the final withdrawal and year-by-year balances.",
+      },
+      es: {
+        name: "Calculadora de retiro de ahorros",
+        description:
+          "Descubre cuánto durarán tus ahorros con retiradas mensuales. Incluye intereses y aumentos anuales y consulta la última retirada y los saldos año a año.",
+      },
+      fr: {
+        name: "Calculateur de retraits d’épargne",
+        description:
+          "Découvrez combien de temps durera votre épargne avec des retraits mensuels. Incluez les intérêts et hausses annuelles, puis consultez le dernier retrait et les soldes année par année.",
+      },
+      he: {
+        name: "מחשבון משיכת חסכונות",
+        description:
+          "גלו כמה זמן החסכונות יספיקו עם משיכות חודשיות. כללו ריבית ועליות שנתיות וצפו במשיכה האחרונה וביתרות לפי שנה.",
+      },
+      hi: {
+        name: "बचत निकासी कैलकुलेटर",
+        description:
+          "मासिक निकासी के साथ बचत कितने समय चलेगी जानें। ब्याज और वार्षिक बढ़ोतरी जोड़कर अंतिम निकासी और साल-दर-साल शेष देखें।",
+      },
+      id: {
+        name: "Kalkulator Penarikan Tabungan",
+        description:
+          "Ketahui berapa lama tabungan bertahan dengan penarikan bulanan. Sertakan bunga dan kenaikan tahunan, lalu lihat penarikan terakhir dan saldo per tahun.",
+      },
+      it: {
+        name: "Calcolatore prelievi dai risparmi",
+        description:
+          "Scopri quanto dureranno i risparmi con prelievi mensili. Includi interessi e aumenti annui, poi consulta l’ultimo prelievo e i saldi anno per anno.",
+      },
+      ja: {
+        name: "貯蓄取り崩し計算機",
+        description:
+          "毎月取り崩した場合に貯蓄が何年続くか計算。利息と年ごとの増額を加え、最後の引き出し額と年別残高を確認できます。",
+      },
+      ko: {
+        name: "저축 인출 계산기",
+        description:
+          "매월 인출할 때 저축이 얼마나 지속되는지 계산합니다. 이자와 연간 인상률을 포함하고 마지막 인출액과 연도별 잔액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengeluaran Simpanan",
+        description:
+          "Ketahui berapa lama simpanan bertahan dengan pengeluaran bulanan. Sertakan faedah dan kenaikan tahunan, kemudian lihat pengeluaran terakhir dan baki tahun demi tahun.",
+      },
+      nl: {
+        name: "Calculator voor opname uit spaargeld",
+        description:
+          "Bereken hoe lang spaargeld meegaat bij maandelijkse opnames. Neem rente en jaarlijkse verhogingen mee en bekijk de laatste opname en jaaroverzichten.",
+      },
+      no: {
+        name: "Kalkulator for uttak fra sparing",
+        description:
+          "Finn hvor lenge sparepengene varer med månedlige uttak. Ta med renter og årlige økninger og se siste uttak og saldo år for år.",
+      },
+      pl: {
+        name: "Kalkulator wypłat z oszczędności",
+        description:
+          "Sprawdź, na jak długo wystarczą oszczędności przy miesięcznych wypłatach. Uwzględnij odsetki i roczne podwyżki oraz zobacz ostatnią wypłatę i roczne salda.",
+      },
+      pt: {
+        name: "Calculadora de retirada de economias",
+        description:
+          "Descubra quanto tempo suas economias durarão com retiradas mensais. Inclua juros e aumentos anuais e veja a última retirada e os saldos ano a ano.",
+      },
+      ru: {
+        name: "Калькулятор снятия сбережений",
+        description:
+          "Узнайте, на сколько хватит сбережений при ежемесячном снятии. Учтите проценты и ежегодный рост снятий и посмотрите последний платёж и балансы по годам.",
+      },
+      sv: {
+        name: "Kalkylator för uttag ur sparande",
+        description:
+          "Beräkna hur länge sparandet räcker med månatliga uttag. Ta med ränta och årliga ökningar och se sista uttaget och saldon år för år.",
+      },
+      th: {
+        name: "เครื่องคำนวณถอนเงินออม",
+        description:
+          "คำนวณว่าเงินออมจะอยู่ได้นานเท่าไรเมื่อถอนรายเดือน รวมดอกเบี้ยและการเพิ่มรายปี พร้อมดูยอดถอนสุดท้ายและยอดคงเหลือรายปี",
+      },
+      tr: {
+        name: "Birikimden Para Çekme Hesaplayıcı",
+        description:
+          "Aylık para çekimlerinde birikiminizin ne kadar süreceğini bulun. Faiz ve yıllık artışları ekleyin, son çekimi ve yıllara göre bakiyeleri görün.",
+      },
+      vi: {
+        name: "Máy tính rút tiền tiết kiệm",
+        description:
+          "Tính khoản tiết kiệm kéo dài bao lâu khi rút hàng tháng. Bao gồm lãi và mức tăng hàng năm, xem lần rút cuối và số dư từng năm.",
+      },
+      "zh-CN": {
+        name: "储蓄提取计算器",
+        description:
+          "每月从存款中取一笔钱，能用多久？输入存款余额、月取款额、年利率和每年增幅，查看能足额取款的月数、最后一次取款额和逐年余额。",
+      },
+      "zh-TW": {
+        name: "存款提領試算",
+        description:
+          "每月從存款提領一筆生活費，能用多久？輸入存款餘額、每月提領金額、年利率與每年調升幅度，查看能足額提領的月數、最後一次提領金額與逐年餘額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "retirement-calculator",
+      "monthly-budget-calculator",
+      "compound-interest-calculator",
+      "savings-goal-calculator",
+    ],
+  },
+  {
     slug: "sbom-diff",
     category: "developer",
     icon: "file-diff",
@@ -254711,6 +254849,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["interest-calculations"],
     relatedTools: ["compound-interest-calculator", "cagr-calculator"],
+  },
+  "savings-withdrawal-calculator": {
+    slug: "savings-withdrawal-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "savings withdrawal calculator",
+      "how long will my savings last",
+      "monthly withdrawals",
+      "drawdown",
+      "retirement income",
+      "emergency fund",
+      "savings depletion",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السحب من المدخرات",
+        description:
+          "اعرف مدة بقاء مدخراتك مع سحوبات شهرية. أدرج الفائدة والزيادات السنوية، ثم شاهد السحب الأخير والأرصدة سنة بسنة.",
+      },
+      de: {
+        name: "Entnahmerechner für Ersparnisse",
+        description:
+          "Berechne, wie lange Ersparnisse bei monatlichen Entnahmen reichen. Berücksichtige Zinsen und jährliche Erhöhungen und sieh letzte Entnahme und Jahresguthaben.",
+      },
+      en: {
+        name: "Savings Withdrawal Calculator",
+        description:
+          "Find out how long your savings will last with monthly withdrawals. Include interest and annual increases, then see the final withdrawal and year-by-year balances.",
+      },
+      es: {
+        name: "Calculadora de retiro de ahorros",
+        description:
+          "Descubre cuánto durarán tus ahorros con retiradas mensuales. Incluye intereses y aumentos anuales y consulta la última retirada y los saldos año a año.",
+      },
+      fr: {
+        name: "Calculateur de retraits d’épargne",
+        description:
+          "Découvrez combien de temps durera votre épargne avec des retraits mensuels. Incluez les intérêts et hausses annuelles, puis consultez le dernier retrait et les soldes année par année.",
+      },
+      he: {
+        name: "מחשבון משיכת חסכונות",
+        description:
+          "גלו כמה זמן החסכונות יספיקו עם משיכות חודשיות. כללו ריבית ועליות שנתיות וצפו במשיכה האחרונה וביתרות לפי שנה.",
+      },
+      hi: {
+        name: "बचत निकासी कैलकुलेटर",
+        description:
+          "मासिक निकासी के साथ बचत कितने समय चलेगी जानें। ब्याज और वार्षिक बढ़ोतरी जोड़कर अंतिम निकासी और साल-दर-साल शेष देखें।",
+      },
+      id: {
+        name: "Kalkulator Penarikan Tabungan",
+        description:
+          "Ketahui berapa lama tabungan bertahan dengan penarikan bulanan. Sertakan bunga dan kenaikan tahunan, lalu lihat penarikan terakhir dan saldo per tahun.",
+      },
+      it: {
+        name: "Calcolatore prelievi dai risparmi",
+        description:
+          "Scopri quanto dureranno i risparmi con prelievi mensili. Includi interessi e aumenti annui, poi consulta l’ultimo prelievo e i saldi anno per anno.",
+      },
+      ja: {
+        name: "貯蓄取り崩し計算機",
+        description:
+          "毎月取り崩した場合に貯蓄が何年続くか計算。利息と年ごとの増額を加え、最後の引き出し額と年別残高を確認できます。",
+      },
+      ko: {
+        name: "저축 인출 계산기",
+        description:
+          "매월 인출할 때 저축이 얼마나 지속되는지 계산합니다. 이자와 연간 인상률을 포함하고 마지막 인출액과 연도별 잔액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengeluaran Simpanan",
+        description:
+          "Ketahui berapa lama simpanan bertahan dengan pengeluaran bulanan. Sertakan faedah dan kenaikan tahunan, kemudian lihat pengeluaran terakhir dan baki tahun demi tahun.",
+      },
+      nl: {
+        name: "Calculator voor opname uit spaargeld",
+        description:
+          "Bereken hoe lang spaargeld meegaat bij maandelijkse opnames. Neem rente en jaarlijkse verhogingen mee en bekijk de laatste opname en jaaroverzichten.",
+      },
+      no: {
+        name: "Kalkulator for uttak fra sparing",
+        description:
+          "Finn hvor lenge sparepengene varer med månedlige uttak. Ta med renter og årlige økninger og se siste uttak og saldo år for år.",
+      },
+      pl: {
+        name: "Kalkulator wypłat z oszczędności",
+        description:
+          "Sprawdź, na jak długo wystarczą oszczędności przy miesięcznych wypłatach. Uwzględnij odsetki i roczne podwyżki oraz zobacz ostatnią wypłatę i roczne salda.",
+      },
+      pt: {
+        name: "Calculadora de retirada de economias",
+        description:
+          "Descubra quanto tempo suas economias durarão com retiradas mensais. Inclua juros e aumentos anuais e veja a última retirada e os saldos ano a ano.",
+      },
+      ru: {
+        name: "Калькулятор снятия сбережений",
+        description:
+          "Узнайте, на сколько хватит сбережений при ежемесячном снятии. Учтите проценты и ежегодный рост снятий и посмотрите последний платёж и балансы по годам.",
+      },
+      sv: {
+        name: "Kalkylator för uttag ur sparande",
+        description:
+          "Beräkna hur länge sparandet räcker med månatliga uttag. Ta med ränta och årliga ökningar och se sista uttaget och saldon år för år.",
+      },
+      th: {
+        name: "เครื่องคำนวณถอนเงินออม",
+        description:
+          "คำนวณว่าเงินออมจะอยู่ได้นานเท่าไรเมื่อถอนรายเดือน รวมดอกเบี้ยและการเพิ่มรายปี พร้อมดูยอดถอนสุดท้ายและยอดคงเหลือรายปี",
+      },
+      tr: {
+        name: "Birikimden Para Çekme Hesaplayıcı",
+        description:
+          "Aylık para çekimlerinde birikiminizin ne kadar süreceğini bulun. Faiz ve yıllık artışları ekleyin, son çekimi ve yıllara göre bakiyeleri görün.",
+      },
+      vi: {
+        name: "Máy tính rút tiền tiết kiệm",
+        description:
+          "Tính khoản tiết kiệm kéo dài bao lâu khi rút hàng tháng. Bao gồm lãi và mức tăng hàng năm, xem lần rút cuối và số dư từng năm.",
+      },
+      "zh-CN": {
+        name: "储蓄提取计算器",
+        description:
+          "每月从存款中取一笔钱，能用多久？输入存款余额、月取款额、年利率和每年增幅，查看能足额取款的月数、最后一次取款额和逐年余额。",
+      },
+      "zh-TW": {
+        name: "存款提領試算",
+        description:
+          "每月從存款提領一筆生活費，能用多久？輸入存款餘額、每月提領金額、年利率與每年調升幅度，查看能足額提領的月數、最後一次提領金額與逐年餘額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "retirement-calculator",
+      "monthly-budget-calculator",
+      "compound-interest-calculator",
+      "savings-goal-calculator",
+    ],
   },
   "sbom-diff": {
     slug: "sbom-diff",
