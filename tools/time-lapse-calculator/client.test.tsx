@@ -108,3 +108,19 @@ test("isolates RTL summary values", () => {
     expect.stringContaining("\u2068720\u2069")
   )
 })
+test("displayed intervals reproduce the target count without extra endpoint shots", () => {
+  for (const [clip, fps, expected] of [
+    ["45", "24", "3.333334"],
+    ["10000001", "1", "0.000359999965"],
+  ] as const) {
+    const result = run("interval", { clip, fps }).result!
+    expect(formatPlan(result, "en").interval).toBe(expected + " sec")
+    const actual = run("clip", { interval: expected, fps }).result!
+    expect(actual.photos.eq(result.photos)).toBe(true)
+    expect(actual.last.eq(result.last)).toBe(true)
+  }
+  expect(
+    formatPlan(run("clip", { interval: "1234.567891234" }).result!, "en")
+      .interval
+  ).toBe("1234.567891234 sec")
+})

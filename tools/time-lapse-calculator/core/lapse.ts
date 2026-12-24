@@ -13,7 +13,7 @@ export const example = {
   size: "4",
 }
 export const blank = { duration: "", clip: "", interval: "", fps: "", size: "" }
-const D = Decimal.clone({ precision: 64 })
+const D = Decimal.clone({ precision: 128 })
 
 export function calculate(input: typeof example, mode: Mode, lang: string) {
   const errors: Partial<Record<Field, true>> = {}
@@ -22,7 +22,7 @@ export function calculate(input: typeof example, mode: Mode, lang: string) {
     const raw = input[key].trim()
     if (!raw) return
     const parsed =
-      raw.length <= 16 && !/[eE]/.test(raw)
+      raw.length <= (key === "interval" ? 100 : 16) && !/[eE]/.test(raw)
         ? parseDecimalText(raw, /^\d*\.\d+$/.test(raw) ? "en" : lang, {
             allowGrouping: false,
           })
@@ -45,7 +45,11 @@ export function calculate(input: typeof example, mode: Mode, lang: string) {
       ? seconds.div(interval).ceil()
       : undefined
   if (!photos) return { errors }
-  const step = interval ?? seconds?.div(photos)
+  // Round suggestions up so re-entering one cannot add a shot. Keep more
+  // significant digits than the frame count so the last shot still fits.
+  const step =
+    interval ??
+    seconds?.div(photos).toSD(Math.max(7, photos.e + 2), D.ROUND_CEIL)
   if (!step) return { errors }
   return {
     errors,
@@ -93,7 +97,8 @@ export function formatPlan(
     interval: number(result.interval, {
       style: "unit",
       unit: "second",
-      maximumSignificantDigits: 7,
+      maximumFractionDigits: 100,
+      useGrouping: false,
     }),
     clip: time(result.clip),
     duration: time(result.duration),
