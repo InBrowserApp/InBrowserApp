@@ -14058,6 +14058,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "board-foot-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "board foot calculator",
+      "board feet",
+      "lumber calculator",
+      "BF",
+      "bd ft",
+      "timber volume",
+      "woodworking",
+      "hardwood cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الأخشاب بالقدم اللوحية",
+        description:
+          "احسب حجم الأخشاب وتكلفتها لمقاسات ألواح متعددة. أدخل الأبعاد بالبوصة أو القدم أو الوحدات المترية، بما فيها الكسور، واحصل على الإجمالي بوحدات BF وft³ وm³.",
+      },
+      de: {
+        name: "Board-Foot-Rechner für Holz",
+        description:
+          "Berechne Board Feet und Holzkosten für mehrere Brettmaße. Gib Zoll, Fuß oder metrische Maße einschließlich Brüchen ein und erhalte Summen in BF, ft³ und m³.",
+      },
+      en: {
+        name: "Board Foot Calculator",
+        description:
+          "Calculate board feet and lumber cost for multiple board sizes. Enter inches, feet or metric dimensions, including fractions, and get totals in BF, ft³ and m³.",
+      },
+      es: {
+        name: "Calculadora de pies tablares",
+        description:
+          "Calcula pies tablares y coste de madera para varias medidas. Introduce dimensiones en pulgadas, pies o unidades métricas, incluidas fracciones, y obtén totales en BF, ft³ y m³.",
+      },
+      fr: {
+        name: "Calculateur de pieds-planche",
+        description:
+          "Calculez les pieds-planche et le coût du bois pour plusieurs dimensions. Saisissez pouces, pieds ou unités métriques, fractions comprises, et obtenez les totaux en BF, ft³ et m³.",
+      },
+      he: {
+        name: "מחשבון נפח עץ ברגלי לוח",
+        description:
+          "חשבו רגלי לוח ועלות עץ למספר מידות לוחות. הזינו מידות באינצ׳ים, רגליים או יחידות מטריות, כולל שברים, וקבלו סכומים ב־BF, ‏ft³ ו־m³.",
+      },
+      hi: {
+        name: "बोर्ड फ़ुट कैलकुलेटर",
+        description:
+          "कई बोर्ड आकारों का बोर्ड फ़ुट और लकड़ी की लागत निकालें। इंच, फ़ुट या मीट्रिक आयाम भिन्न सहित डालें और कुल BF, ft³ और m³ पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Board Foot Kayu",
+        description:
+          "Hitung board foot dan biaya kayu untuk beberapa ukuran papan. Masukkan dimensi inci, kaki, atau metrik termasuk pecahan dan dapatkan total dalam BF, ft³, dan m³.",
+      },
+      it: {
+        name: "Calcolatore volume legname in board foot",
+        description:
+          "Calcola board foot e costo del legname per più dimensioni. Inserisci pollici, piedi o misure metriche, anche frazioni, e ottieni totali in BF, ft³ e m³.",
+      },
+      ja: {
+        name: "木材ボードフィート計算機",
+        description:
+          "複数サイズの木材のボードフィートと費用を計算。インチ、フィート、メートル法の寸法や分数を入力し、BF、ft³、m³の合計を確認できます。",
+      },
+      ko: {
+        name: "목재 보드피트 계산기",
+        description:
+          "여러 크기 목재의 보드피트와 비용을 계산합니다. 인치, 피트 또는 미터법 치수와 분수를 입력하고 BF, ft³, m³ 합계를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Board Foot Kayu",
+        description:
+          "Kira board foot dan kos kayu untuk pelbagai saiz papan. Masukkan dimensi inci, kaki atau metrik termasuk pecahan dan dapatkan jumlah dalam BF, ft³ dan m³.",
+      },
+      nl: {
+        name: "Board-footcalculator voor hout",
+        description:
+          "Bereken board feet en houtkosten voor meerdere plankmaten. Voer inches, voet of metrische maten en breuken in en bekijk totalen in BF, ft³ en m³.",
+      },
+      no: {
+        name: "Board foot-kalkulator for trelast",
+        description:
+          "Beregn board feet og trelastkostnad for flere bordmål. Oppgi tommer, fot eller metriske mål med brøker og få totaler i BF, ft³ og m³.",
+      },
+      pl: {
+        name: "Kalkulator board foot dla drewna",
+        description:
+          "Oblicz board feet i koszt tarcicy dla wielu wymiarów desek. Wpisz cale, stopy lub wymiary metryczne, także ułamki, i uzyskaj sumy w BF, ft³ i m³.",
+      },
+      pt: {
+        name: "Calculadora de volume de madeira em board feet",
+        description:
+          "Calcule board feet e custo de madeira para vários tamanhos de tábuas. Informe polegadas, pés ou dimensões métricas, incluindo frações, e veja totais em BF, ft³ e m³.",
+      },
+      ru: {
+        name: "Калькулятор board foot для древесины",
+        description:
+          "Рассчитайте board feet и стоимость пиломатериалов разных размеров. Вводите дюймы, футы или метрические размеры и дроби, получайте итоги в BF, ft³ и м³.",
+      },
+      sv: {
+        name: "Board foot-kalkylator för virke",
+        description:
+          "Beräkna board feet och virkeskostnad för flera brädmått. Ange tum, fot eller metriska mått inklusive bråk och få totaler i BF, ft³ och m³.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตรไม้บอร์ดฟุต",
+        description:
+          "คำนวณบอร์ดฟุตและต้นทุนไม้หลายขนาด ป้อนขนาดนิ้ว ฟุตหรือเมตริกรวมถึงเศษส่วน แล้วดูยอดรวม BF, ft³ และ m³",
+      },
+      tr: {
+        name: "Kereste Hacmi Hesaplayıcı (Board Foot)",
+        description:
+          "Birden fazla tahta ölçüsü için board foot ve kereste maliyetini hesaplayın. Kesirler dahil inç, fit veya metrik ölçüler girin; BF, ft³ ve m³ toplamlarını görün.",
+      },
+      vi: {
+        name: "Máy tính thể tích gỗ theo board foot",
+        description:
+          "Tính board foot và chi phí cho nhiều kích thước ván. Nhập kích thước inch, foot hoặc hệ mét, kể cả phân số, và xem tổng BF, ft³, m³.",
+      },
+      "zh-CN": {
+        name: "板英尺计算器",
+        description:
+          "计算多种板材尺寸的板英尺和木材成本。输入英寸、英尺或公制尺寸及分数，查看 BF、ft³ 和 m³ 总量。",
+      },
+      "zh-TW": {
+        name: "板英尺計算機",
+        description:
+          "計算多種板材尺寸的板英尺和木材成本。輸入英吋、英尺或公制尺寸及分數，查看 BF、ft³ 和 m³ 總量。",
+      },
+    },
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",

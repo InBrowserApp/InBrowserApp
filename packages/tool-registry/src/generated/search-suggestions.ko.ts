@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmr-calculator",
   },
   {
+    category: "math",
+    name: "목재 보드피트 계산기",
+    slug: "board-foot-calculator",
+  },
+  {
     category: "geo",
     name: "시추주상도 작성기",
     slug: "borehole-log-generator",

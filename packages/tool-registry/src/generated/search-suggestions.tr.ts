@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmr-calculator",
   },
   {
+    category: "math",
+    name: "Kereste Hacmi Hesaplayıcı (Board Foot)",
+    slug: "board-foot-calculator",
+  },
+  {
     category: "geo",
     name: "Sondaj Logu Oluşturma Aracı",
     slug: "borehole-log-generator",
