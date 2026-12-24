@@ -124840,6 +124840,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "text-to-pdf-converter",
+    category: "document",
+    secondaryCategories: ["pdf", "text"],
+    icon: "printer",
+    tags: [
+      "TXT to PDF",
+      "text to PDF",
+      "plain text",
+      "print text",
+      "save as PDF",
+      "log file",
+      "selectable text",
+      "A4",
+      "US Letter",
+    ],
+    locales: {
+      ar: {
+        name: "محول النص إلى PDF",
+        description:
+          "الصق نصًا عاديًا أو افتح ملف TXT، واختر الخط وحجم الورق، ثم احفظ ملف PDF قابلًا للتحديد عبر مربع حوار الطباعة في المتصفح. دون رفع الملف.",
+      },
+      de: {
+        name: "Text-zu-PDF-Konverter",
+        description:
+          "Füge reinen Text ein oder öffne eine TXT-Datei, wähle Schriftart und Papierformat und speichere über den Druckdialog des Browsers ein durchsuchbares PDF. Ohne Upload.",
+      },
+      en: {
+        name: "Text to PDF Converter",
+        description:
+          "Paste plain text or open a TXT file, choose a font and paper size, then use your browser’s print dialog to save a selectable PDF. No upload needed.",
+      },
+      es: {
+        name: "Convertidor de texto a PDF",
+        description:
+          "Pega texto plano o abre un TXT, elige fuente y tamaño de papel y usa el diálogo de impresión del navegador para guardar un PDF seleccionable. Sin subir archivos.",
+      },
+      fr: {
+        name: "Convertisseur de texte en PDF",
+        description:
+          "Collez du texte brut ou ouvrez un fichier TXT, choisissez une police et un format de papier, puis enregistrez un PDF sélectionnable avec la boîte d’impression du navigateur. Aucun envoi nécessaire.",
+      },
+      he: {
+        name: "המרת טקסט ל-PDF",
+        description:
+          "הדביקו טקסט פשוט או פתחו קובץ TXT, בחרו גופן וגודל נייר ושמרו PDF עם טקסט שניתן לבחירה דרך חלון ההדפסה בדפדפן. ללא העלאה.",
+      },
+      hi: {
+        name: "टेक्स्ट से PDF कनवर्टर",
+        description:
+          "सादा टेक्स्ट पेस्ट करें या TXT फ़ाइल खोलें, फ़ॉन्ट और कागज़ का आकार चुनें, फिर ब्राउज़र के प्रिंट डायलॉग से चयन योग्य PDF सेव करें। अपलोड की ज़रूरत नहीं।",
+      },
+      id: {
+        name: "Konverter Teks ke PDF",
+        description:
+          "Tempel teks biasa atau buka file TXT, pilih font dan ukuran kertas, lalu simpan PDF dengan teks yang dapat dipilih melalui dialog cetak browser. Tanpa unggah.",
+      },
+      it: {
+        name: "Convertitore da testo a PDF",
+        description:
+          "Incolla testo semplice o apri un file TXT, scegli carattere e formato carta, poi usa la finestra di stampa del browser per salvare un PDF selezionabile. Nessun caricamento.",
+      },
+      ja: {
+        name: "テキスト PDF 変換",
+        description:
+          "テキストを貼り付けるか TXT ファイルを開き、フォントと用紙サイズを選んで、ブラウザーの印刷画面から文字を選択できる PDF として保存します。アップロードは不要です。",
+      },
+      ko: {
+        name: "텍스트 PDF 변환",
+        description:
+          "일반 텍스트를 붙여넣거나 TXT 파일을 열고 글꼴과 용지 크기를 선택한 다음 브라우저 인쇄 창에서 텍스트를 선택할 수 있는 PDF로 저장하세요. 업로드할 필요가 없습니다.",
+      },
+      ms: {
+        name: "Penukar Teks kepada PDF",
+        description:
+          "Tampal teks biasa atau buka fail TXT, pilih fon dan saiz kertas, kemudian simpan PDF dengan teks yang boleh dipilih melalui dialog cetak pelayar. Tidak perlu memuat naik.",
+      },
+      nl: {
+        name: "Tekst naar PDF converteren",
+        description:
+          "Plak platte tekst of open een TXT-bestand, kies een lettertype en papierformaat en sla via het afdrukvenster van je browser een selecteerbare PDF op. Uploaden is niet nodig.",
+      },
+      no: {
+        name: "Tekst til PDF-konverterer",
+        description:
+          "Lim inn ren tekst eller åpne en TXT-fil, velg skrifttype og papirstørrelse, og lagre en PDF med markerbar tekst via nettleserens utskriftsdialog. Ingen opplasting er nødvendig.",
+      },
+      pl: {
+        name: "Konwerter tekstu na PDF",
+        description:
+          "Wklej zwykły tekst lub otwórz plik TXT, wybierz czcionkę i rozmiar papieru, a następnie zapisz PDF z tekstem, który można zaznaczać, za pomocą okna drukowania przeglądarki. Bez przesyłania plików.",
+      },
+      pt: {
+        name: "Conversor de texto para PDF",
+        description:
+          "Cole texto simples ou abra um TXT, escolha fonte e tamanho de papel e use a janela de impressão do navegador para salvar um PDF selecionável. Sem envio de arquivos.",
+      },
+      ru: {
+        name: "Конвертер текста в PDF",
+        description:
+          "Вставьте обычный текст или откройте файл TXT, выберите шрифт и размер бумаги и сохраните PDF с выделяемым текстом через окно печати браузера. Загрузка на сервер не требуется.",
+      },
+      sv: {
+        name: "Text till PDF-konverterare",
+        description:
+          "Klistra in ren text eller öppna en TXT-fil, välj typsnitt och pappersstorlek och spara en PDF med markerbar text via webbläsarens utskriftsdialog. Ingen uppladdning behövs.",
+      },
+      th: {
+        name: "แปลงข้อความเป็น PDF",
+        description:
+          "วางข้อความธรรมดาหรือเปิดไฟล์ TXT เลือกแบบอักษรและขนาดกระดาษ แล้วบันทึกเป็น PDF ที่เลือกข้อความได้ผ่านหน้าต่างพิมพ์ของเบราว์เซอร์ โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Metinden PDF’ye Dönüştürücü",
+        description:
+          "Düz metin yapıştırın veya TXT dosyası açın, yazı tipi ve kâğıt boyutunu seçin, ardından tarayıcının yazdırma penceresiyle seçilebilir PDF kaydedin. Yükleme gerekmez.",
+      },
+      vi: {
+        name: "Chuyển văn bản sang PDF",
+        description:
+          "Dán văn bản thuần hoặc mở tệp TXT, chọn phông chữ và khổ giấy, rồi dùng hộp thoại in của trình duyệt để lưu PDF có thể chọn chữ. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "文本转 PDF",
+        description:
+          "粘贴纯文本或打开 TXT 文件，选择字体和纸张大小，然后通过浏览器的打印对话框另存为 PDF，文中的文字可选中和复制。无需上传。",
+      },
+      "zh-TW": {
+        name: "文字轉 PDF",
+        description:
+          "貼上純文字或開啟 TXT 檔案，選擇字型和紙張大小，再透過瀏覽器的列印對話方塊儲存可選取文字的 PDF。無須上傳。",
+      },
+    },
+  },
+  {
     slug: "textgrid-editor",
     category: "audio",
     icon: "audio-lines",

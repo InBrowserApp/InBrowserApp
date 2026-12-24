@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de texto a PDF",
+  "description": "Pega texto plano o abre un TXT, elige fuente y tamaño de papel y usa el diálogo de impresión del navegador para guardar un PDF seleccionable. Sin subir archivos."
+}

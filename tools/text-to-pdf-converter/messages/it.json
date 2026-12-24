@@ -1,0 +1,22 @@
+{
+  "text": "Testo semplice",
+  "placeholder": "Incolla o scrivi qui, oppure apri un file TXT…",
+  "open": "Apri TXT",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "sample": "Note del progetto\n\n# Lista di lancio\n  1. Controlla il layout della pagina.\n  2. Rivedi la copia stampata.\n\nStato: **pronto**",
+  "layout": "Layout PDF",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "font": "Carattere",
+  "sans": "Senza grazie",
+  "serif": "Con grazie",
+  "mono": "Monospazio",
+  "size": "Dimensione carattere (pt)",
+  "print": "Stampa / Salva come PDF",
+  "hint": "Scegli Salva come PDF nella finestra di stampa. Disattiva intestazioni e piè di pagina per omettere data e URL.",
+  "reading": "Apertura file…",
+  "failed": "Impossibile leggere il file. Scegli un file di testo UTF-8 o UTF-16 con BOM.",
+  "empty": "Il file non contiene testo stampabile.",
+  "limit": "Il limite è di 1.000.000 di caratteri. Dividi i testi più lunghi in più parti."
+}

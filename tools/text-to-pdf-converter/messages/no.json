@@ -1,0 +1,22 @@
+{
+  "text": "Ren tekst",
+  "placeholder": "Lim inn eller skriv tekst her, eller åpne en TXT-fil…",
+  "open": "Åpne TXT",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "sample": "Prosjektnotater\n\n# Sjekkliste for lansering\n  1. Kontroller sideoppsettet.\n  2. Se gjennom utskriften.\n\nStatus: **klar**",
+  "layout": "PDF-oppsett",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "font": "Skrifttype",
+  "sans": "Uten seriffer",
+  "serif": "Med seriffer",
+  "mono": "Fast tegnbredde",
+  "size": "Skriftstørrelse (pt)",
+  "print": "Skriv ut / Lagre som PDF",
+  "hint": "Velg Lagre som PDF i utskriftsdialogen. Slå av topp- og bunntekst for å utelate dato og sideadresse.",
+  "reading": "Åpner fil…",
+  "failed": "Kunne ikke lese filen. Velg en tekstfil i UTF-8 eller UTF-16 med BOM.",
+  "empty": "Denne filen inneholder ingen utskrivbar tekst.",
+  "limit": "Bruk opptil 1 000 000 tegn. Del lengre tekster i mindre deler."
+}

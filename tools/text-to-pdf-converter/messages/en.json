@@ -1,0 +1,22 @@
+{
+  "text": "Plain text",
+  "placeholder": "Paste or type text here, or open a TXT file…",
+  "open": "Open TXT",
+  "clear": "Clear",
+  "example": "Load example",
+  "sample": "Project notes\n\n# Launch checklist\n  1. Check the page layout.\n  2. Review the printed copy.\n\nStatus: **ready**",
+  "layout": "PDF layout",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "font": "Font",
+  "sans": "Sans serif",
+  "serif": "Serif",
+  "mono": "Monospace",
+  "size": "Font size (pt)",
+  "print": "Print / Save as PDF",
+  "hint": "Choose Save as PDF in the print dialog. Turn off headers and footers to omit the date and page URL.",
+  "reading": "Opening file…",
+  "failed": "Could not read this file. Choose a UTF-8 or BOM-marked UTF-16 text file.",
+  "empty": "This file contains no printable text.",
+  "limit": "Use up to 1,000,000 characters. Split longer text into smaller parts."
+}

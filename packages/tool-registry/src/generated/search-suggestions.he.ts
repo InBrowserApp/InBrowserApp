@@ -4818,6 +4818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-binary-converter",
   },
   {
+    category: "document",
+    name: "המרת טקסט ל-PDF",
+    slug: "text-to-pdf-converter",
+  },
+  {
     category: "audio",
     name: "עורך TextGrid",
     slug: "textgrid-editor",

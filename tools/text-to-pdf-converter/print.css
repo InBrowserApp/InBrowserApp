@@ -1,0 +1,39 @@
+.txt-pdf-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  tab-size: 4;
+  line-height: 1.5;
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+.txt-pdf-print {
+  display: none;
+}
+@media print {
+  @page txt-a4 {
+    size: A4 portrait;
+    margin: 18mm;
+  }
+  @page txt-letter {
+    size: letter portrait;
+    margin: 18mm;
+  }
+  body:has(> .txt-pdf-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .txt-pdf-print) > :not(.txt-pdf-print) {
+    display: none !important;
+  }
+  .txt-pdf-print {
+    display: block;
+    page: txt-a4;
+    color: black;
+    color-scheme: light;
+    background: white;
+  }
+  .txt-pdf-print[data-size="letter"] {
+    page: txt-letter;
+  }
+}

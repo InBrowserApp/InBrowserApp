@@ -1,0 +1,22 @@
+{
+  "text": "Ren text",
+  "placeholder": "Klistra in eller skriv text här, eller öppna en TXT-fil…",
+  "open": "Öppna TXT",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "sample": "Projektanteckningar\n\n# Checklista inför lansering\n  1. Kontrollera sidlayouten.\n  2. Granska utskriften.\n\nStatus: **klar**",
+  "layout": "PDF-layout",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "font": "Typsnitt",
+  "sans": "Utan seriffer",
+  "serif": "Med seriffer",
+  "mono": "Fast teckenbredd",
+  "size": "Textstorlek (pt)",
+  "print": "Skriv ut / Spara som PDF",
+  "hint": "Välj Spara som PDF (eller Spara till PDF) i utskriftsdialogen. Stäng av sidhuvud och sidfot för att utelämna datum och sidans webbadress.",
+  "reading": "Öppnar fil…",
+  "failed": "Kunde inte läsa filen. Välj en textfil i UTF-8 eller UTF-16 med BOM.",
+  "empty": "Filen innehåller ingen utskrivbar text.",
+  "limit": "Använd högst 1 000 000 tecken. Dela upp längre texter i mindre delar."
+}
