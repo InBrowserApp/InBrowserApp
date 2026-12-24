@@ -9,7 +9,7 @@ Bir satış eşiği ve orada başlayan oranı ekleyin. Eşikleri artan sırayla 
 - **Kademeli yöntem** her oranı yalnızca o kademedeki bölüme uygular. İlk 10.000, 500; kalan 5.000, 400 kazandırır ve toplam 900 olur.
 - **Geriye dönük kademeler** ulaşılan en yüksek eşikteki oranı tüm uygun satışlara uygular. Tam 10.000’de %8 oranı tutarın tamamına uygulanır. 15.000’de komisyon 1.200 olur.
 
-Efektif oran, temel ücret hariç komisyonun satışlara bölümüdür. Kademeli örnekte %6’dır. Hesaplayıcı toplamı iki ondalığa yuvarlamadan önce yuvarlanmamış komisyonları toplar; bu yüzden gösterilen satırlar toplamdan bir kuruş farklı olabilir.
+Efektif oran, temel ücret hariç komisyonun satışlara bölümüdür. Kademeli örnekte %6’dır. Hesaplayıcı toplamı iki ondalığa yuvarlamadan önce yuvarlanmamış komisyonları toplar. Bu yüzden gösterilen tutarların toplamı sonuçtan biraz farklı olabilir.
 
 ## Hangi satış tutarını kullanmalısınız?
 

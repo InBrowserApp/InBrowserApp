@@ -9,7 +9,7 @@ Legg til salgsgrenser og tilhørende satser i stigende rekkefølge. Anta 5 % fø
 - Progressivt gjelder hver sats bare delen i trinnet: De første 10 000 gir 500 og de neste 5 000 gir 400, totalt 900.
 - Med tilbakevirkende kraft gjelder satsen ved høyeste nådde grense for alt provisjonsberettiget salg. Ved nøyaktig 10 000 gjelder 8 % hele beløpet; ved 15 000 er provisjonen 1 200.
 
-Effektiv sats er provisjon delt på salg, uten grunnlønn. I det progressive eksemplet er den 6 %. Uavrundede provisjoner summeres før totalen avrundes til to desimaler, så viste rader kan avvike med ett øre.
+Effektiv sats er provisjon delt på salg, uten grunnlønn. I det progressive eksemplet er den 6 %. Uavrundede provisjoner summeres før totalen avrundes til to desimaler, så summen av beløpene som vises kan avvike litt fra totalen.
 
 ## Hvilket salg teller?
 

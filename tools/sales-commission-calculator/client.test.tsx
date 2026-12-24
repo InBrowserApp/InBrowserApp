@@ -27,7 +27,21 @@ test("distinguishes flat, marginal and retroactive plans", () => {
   })
   expect(run({ sales: "10000", retro: true }).result?.commission).toBe("800.00")
   expect(run({ sales: "10000" }).result?.commission).toBe("500.00")
+  expect(run({ sales: "10000" }).result?.rows).toEqual([
+    { sales: "10,000.00", rate: "5%", commission: "500.00" },
+  ])
+  expect(run({ sales: "10000", retro: true }).result?.rows).toEqual([
+    { sales: "10,000.00", rate: "8%", commission: "800.00" },
+  ])
   expect(run({ sales: "9999", retro: true }).result?.commission).toBe("499.95")
+})
+test("preserves precision at effective percentage rounding boundaries", () => {
+  const plan = { sales: "1000000000", rate: "20" }
+  const effective = (from: string) =>
+    run({ ...plan, tiers: [{ id: 1, from, rate: "20.0001" }] }).result
+      ?.effective
+  expect(effective("500000000")).toBe("20.0001%")
+  expect(effective("500000000.01")).toBe("20%")
 })
 test("only rounds the combined amount, including exact half cents", () => {
   expect(run({ sales: "0.10", tiers: [] }).result?.commission).toBe("0.01")
@@ -89,7 +103,14 @@ test("adds and removes tiers, changes method and copies the breakdown", () => {
   fireEvent.click(screen.getByLabelText(m.retro))
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("15,000.00 × 10% = 1,500.00")
+    expect.stringContaining(
+      m.method +
+        " · " +
+        m.retro +
+        "\n" +
+        m.breakdown +
+        "\n15,000.00 × 10% = 1,500.00"
+    )
   )
   click(m.remove + " 3")
   click(m.remove + " 2")

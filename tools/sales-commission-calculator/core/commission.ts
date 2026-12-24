@@ -66,7 +66,12 @@ export function calculate(input: typeof example, lang: string) {
   function amount(value: Decimal) {
     return money.format(value.toFixed(2) as `${number}`)
   }
-  const active = tiers.filter((t) => t.from.lte(sales))
+  function percentage(value: Decimal) {
+    return pct.format(value.toFixed() as `${number}`)
+  }
+  const active = tiers.filter(
+    (t, i) => i === 0 || (input.retro ? t.from.lte(sales) : t.from.lt(sales))
+  )
   const applied = input.retro ? active.slice(-1) : active
   let total = new D(0)
   const rows = applied.map((tier, i) => {
@@ -78,7 +83,7 @@ export function calculate(input: typeof example, lang: string) {
     total = total.plus(commission)
     return {
       sales: amount(portion),
-      rate: pct.format(fraction.toNumber()),
+      rate: percentage(fraction),
       commission: amount(commission),
     }
   })
@@ -89,7 +94,7 @@ export function calculate(input: typeof example, lang: string) {
       base: amount(base),
       commission: amount(total),
       gross: amount(total.plus(base)),
-      effective: sales.isZero() ? "—" : pct.format(total.div(sales).toNumber()),
+      effective: sales.isZero() ? "—" : percentage(total.div(sales)),
       rows,
     },
   }

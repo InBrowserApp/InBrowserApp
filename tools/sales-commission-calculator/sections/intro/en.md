@@ -9,7 +9,7 @@ Add a sales threshold and the rate that starts there. Enter thresholds in increa
 - **Progressive tiers** apply each rate only to the portion in that tier. The first 10,000 earns 500 and the remaining 5,000 earns 400, for a total of 900.
 - **Retroactive tiers** apply the rate at the highest threshold reached to all eligible sales. At exactly 10,000 the 8% rate applies to the whole amount. At 15,000 the commission is 1,200.
 
-The effective rate is commission divided by sales, excluding base pay. In the progressive example it is 6%. The calculator adds unrounded commissions before rounding the total to two decimal places, so displayed rows can differ from the total by a cent.
+The effective rate is commission divided by sales, excluding base pay. In the progressive example it is 6%. The calculator adds unrounded commissions before rounding the total to two decimal places, so the displayed rows may add up to slightly more or less than the total.
 
 ## Which sales amount should you use?
 

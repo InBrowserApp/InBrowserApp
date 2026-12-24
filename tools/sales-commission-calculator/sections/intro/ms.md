@@ -9,7 +9,7 @@ Tambah ambang jualan dan kadar yang bermula di situ. Masukkan ambang mengikut ur
 - **Peringkat progresif marginal** mengenakan setiap kadar hanya pada bahagian dalam peringkat itu. 10,000 pertama menghasilkan 500 dan baki 5,000 menghasilkan 400, jumlah 900.
 - **Peringkat retroaktif** mengenakan kadar pada ambang tertinggi yang dicapai kepada semua jualan layak. Tepat pada 10,000 kadar 8% terpakai kepada seluruh amaun. Pada 15,000 komisennya 1,200.
 
-Kadar efektif ialah komisen dibahagi jualan, tidak termasuk gaji asas. Dalam contoh progresif ia 6%. Kalkulator menjumlahkan komisen sebelum membundarkan jumlah kepada dua tempat perpuluhan, jadi baris dipaparkan mungkin berbeza satu sen daripada jumlah.
+Kadar efektif ialah komisen dibahagi jualan, tidak termasuk gaji asas. Dalam contoh progresif ia 6%. Kalkulator menjumlahkan komisen sebelum membundarkan jumlah kepada dua tempat perpuluhan, jadi hasil tambah amaun yang dipaparkan mungkin berbeza sedikit daripada jumlah keseluruhan.
 
 ## Amaun jualan mana patut digunakan?
 

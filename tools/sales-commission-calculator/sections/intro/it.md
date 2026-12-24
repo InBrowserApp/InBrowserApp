@@ -9,7 +9,7 @@ Aggiungi una soglia di vendita e l’aliquota che vi inizia. Inserisci le soglie
 - Gli **scaglioni progressivi** applicano ogni aliquota solo alla parte nel relativo scaglione. I primi 10.000 producono 500 e i restanti 5.000 producono 400, per un totale di 900.
 - Gli **scaglioni retroattivi** applicano l’aliquota della soglia più alta raggiunta a tutte le vendite valide. Esattamente a 10.000 l’8% si applica all’intero importo. A 15.000 la provvigione è 1.200.
 
-L’aliquota effettiva è la provvigione divisa per le vendite, esclusa la paga base. Nell’esempio progressivo è 6%. Il calcolatore somma le provvigioni non arrotondate prima di arrotondare il totale a due decimali, quindi le righe mostrate possono differire dal totale di un centesimo.
+L’aliquota effettiva è la provvigione divisa per le vendite, esclusa la paga base. Nell’esempio progressivo è 6%. Il calcolatore somma le provvigioni non arrotondate prima di arrotondare il totale a due decimali, quindi la somma degli importi visualizzati può differire leggermente dal totale.
 
 ## Quale importo di vendite usare?
 

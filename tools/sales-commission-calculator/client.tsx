@@ -33,20 +33,20 @@ export default function SalesCommissionCalculator({
     !input.tiers.length
   const summary = ["sales", "base", "gross", "effective"] as const
   const method = input.retro ? m.retro : m.marginal
+  function isolate(value: string) {
+    return lang === "ar" || lang === "he" ? "\u2068" + value + "\u2069" : value
+  }
   function line(label: string, value: string) {
-    return (
-      label +
-      " · " +
-      (lang === "ar" || lang === "he" ? "\u2068" + value + "\u2069" : value)
-    )
+    return label + " · " + isolate(value)
   }
   const copy = result
     ? [
         line(m.commission, result.commission),
         ...summary.map((k) => line(m[k], result[k])),
-        ...(input.tiers.length ? [method] : []),
+        ...(input.tiers.length ? [m.method + " · " + method] : []),
+        m.breakdown,
         ...result.rows.map((r) =>
-          line(m.breakdown, r.sales + " × " + r.rate + " = " + r.commission)
+          isolate(r.sales + " × " + r.rate + " = " + r.commission)
         ),
       ].join("\n")
     : ""
@@ -87,10 +87,8 @@ export default function SalesCommissionCalculator({
       </div>
     )
   }
-  function main(k: "sales" | "base" | "rate") {
-    return field(k, k === "base" ? m.baseInput : m[k], input[k], (value) =>
-      set({ ...input, [k]: value })
-    )
+  function main(k: "sales" | "base" | "rate", label = m[k]) {
+    return field(k, label, input[k], (value) => set({ ...input, [k]: value }))
   }
   function focus(key: string) {
     requestAnimationFrame(() => document.getElementById(id + key)?.focus())
@@ -115,9 +113,9 @@ export default function SalesCommissionCalculator({
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <div className={pair + " grid-cols-2"}>
           {main("sales")}
-          {main("base")}
+          {main("base", m.baseInput)}
         </div>
-        {main("rate")}
+        {main("rate", input.tiers.length ? m.rate + " 1" : m.rate)}
         {input.tiers.map((tier, i) => {
           const n = i + 2
           function edit(patch: Partial<Tier>) {

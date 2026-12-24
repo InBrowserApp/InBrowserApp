@@ -9,7 +9,7 @@ Lägg till försäljningsgränser och tillhörande satser i stigande ordning. An
 - Progressivt gäller varje sats bara delen inom nivån: de första 10 000 ger 500 och resterande 5 000 ger 400, totalt 900.
 - Retroaktivt gäller satsen vid den högsta uppnådda gränsen för all provisionsgrundande försäljning. Vid exakt 10 000 gäller 8 % hela beloppet; vid 15 000 är provisionen 1 200.
 
-Effektiv sats är provision delad med försäljning, utan grundlön. I det progressiva exemplet är den 6 %. Oavrundade provisioner summeras innan totalen avrundas till två decimaler; visade rader kan därför avvika med ett öre.
+Effektiv sats är provision delad med försäljning, utan grundlön. I det progressiva exemplet är den 6 %. Oavrundade provisioner summeras innan totalen avrundas till två decimaler. Summan av de visade beloppen kan därför avvika något från totalsumman.
 
 ## Vilken försäljning räknas?
 

@@ -9,7 +9,7 @@ Tambahkan ambang penjualan dan tarif yang mulai berlaku di sana. Masukkan ambang
 - **Tingkat progresif marginal** menerapkan setiap tarif hanya pada bagian dalam tingkat itu. 10.000 pertama menghasilkan 500 dan 5.000 sisanya 400, total 900.
 - **Tingkat retroaktif** menerapkan tarif pada ambang tertinggi yang tercapai ke seluruh penjualan yang memenuhi syarat. Tepat pada 10.000, tarif 8% berlaku untuk seluruh jumlah. Pada 15.000 komisinya 1.200.
 
-Tarif efektif adalah komisi dibagi penjualan, tanpa gaji pokok. Dalam contoh progresif nilainya 6%. Kalkulator menjumlahkan komisi sebelum pembulatan lalu membulatkan total ke dua desimal, sehingga baris yang ditampilkan dapat berbeda satu sen dari total.
+Tarif efektif adalah komisi dibagi penjualan, tanpa gaji pokok. Dalam contoh progresif nilainya 6%. Kalkulator menjumlahkan komisi sebelum pembulatan lalu membulatkan total ke dua desimal, sehingga jumlah komisi yang ditampilkan per tingkat dapat sedikit berbeda dari total.
 
 ## Jumlah penjualan mana yang digunakan?
 

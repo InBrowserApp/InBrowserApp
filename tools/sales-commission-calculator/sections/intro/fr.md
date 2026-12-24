@@ -9,7 +9,7 @@ Ajoutez un seuil de ventes et le taux qui y commence. Saisissez les seuils par o
 - Les **paliers progressifs** appliquent chaque taux uniquement à la part de son palier. Les premiers 10 000 rapportent 500 et les 5 000 restants 400, soit 900 au total.
 - Les **paliers rétroactifs** appliquent le taux du seuil le plus élevé atteint à toutes les ventes admissibles. À exactement 10 000, le taux de 8 % s’applique à tout le montant. À 15 000, la commission est de 1 200.
 
-Le taux effectif est la commission divisée par les ventes, hors salaire fixe. Dans l’exemple progressif, il est de 6 %. La calculatrice additionne les commissions non arrondies avant d’arrondir le total à deux décimales : les lignes affichées peuvent donc différer du total d’un centime.
+Le taux effectif est la commission divisée par les ventes, hors salaire fixe. Dans l’exemple progressif, il est de 6 %. La calculatrice additionne les commissions non arrondies avant d’arrondir le total à deux décimales. La somme des montants affichés peut donc différer légèrement du total.
 
 ## Quel montant de ventes utiliser ?
 

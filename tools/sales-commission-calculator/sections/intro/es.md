@@ -9,7 +9,7 @@ Añade un umbral de ventas y la tasa que comienza en él. Introduce los umbrales
 - **Tramos progresivos** aplican cada tasa solo a la parte de ese tramo. Los primeros 10.000 generan 500 y los 5.000 restantes generan 400, con un total de 900.
 - **Tramos retroactivos** aplican la tasa del umbral más alto alcanzado a todas las ventas elegibles. Exactamente en 10.000, la tasa del 8 % se aplica a todo el importe. Con 15.000, la comisión es 1.200.
 
-La tasa efectiva es la comisión dividida entre las ventas, sin sueldo base. En el ejemplo progresivo es 6 %. La calculadora suma las comisiones sin redondear antes de redondear el total a dos decimales, por lo que las filas mostradas pueden diferir del total en un céntimo.
+La tasa efectiva es la comisión dividida entre las ventas, sin sueldo base. En el ejemplo progresivo es 6 %. La calculadora suma las comisiones sin redondear antes de redondear el total a dos decimales, por lo que la suma de los importes mostrados puede diferir ligeramente del total.
 
 ## ¿Qué importe de ventas debes usar?
 

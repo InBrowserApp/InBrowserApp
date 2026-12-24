@@ -9,7 +9,7 @@ Dodaj progi sprzedaży i odpowiadające im stawki w kolejności rosnącej. Zał�
 - Progresywnie każda stawka dotyczy tylko części w danym przedziale: pierwsze 10 000 daje 500, a pozostałe 5 000 daje 400, razem 900.
 - Wstecznie stawka najwyższego osiągniętego progu obejmuje całą sprzedaż objętą prowizją. Już przy dokładnie 10 000 stawka 8% dotyczy całej kwoty; przy 15 000 prowizja wynosi 1 200.
 
-Efektywna stawka to prowizja podzielona przez sprzedaż, bez podstawy. W przykładzie progresywnym wynosi 6%. Niezaokrąglone prowizje są sumowane przed zaokrągleniem do dwóch miejsc, więc widoczne wiersze mogą różnić się od sumy o grosz.
+Efektywna stawka to prowizja podzielona przez sprzedaż, bez podstawy. W przykładzie progresywnym wynosi 6%. Niezaokrąglone prowizje są sumowane przed zaokrągleniem do dwóch miejsc, więc suma wyświetlonych kwot może się nieznacznie różnić od wyniku.
 
 ## Jaką sprzedaż uwzględnić?
 

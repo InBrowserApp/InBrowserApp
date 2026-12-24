@@ -9,7 +9,7 @@ Thêm ngưỡng doanh số và tỷ lệ bắt đầu áp dụng tại đó. Nh�
 - **Bậc lũy tiến** chỉ áp dụng mỗi tỷ lệ cho phần doanh số trong bậc đó. 10.000 đầu được 500, 5.000 còn lại được 400, tổng cộng 900.
 - **Bậc hồi tố** áp dụng tỷ lệ tại ngưỡng cao nhất đã đạt cho toàn bộ doanh số đủ điều kiện. Khi đạt đúng 10.000, tỷ lệ 8% áp dụng cho toàn bộ. Ở 15.000, hoa hồng là 1.200.
 
-Tỷ lệ thực tế là hoa hồng chia doanh số, không gồm lương cơ bản. Trong ví dụ lũy tiến là 6%. Công cụ cộng hoa hồng chưa làm tròn rồi mới làm tròn tổng đến hai chữ số thập phân, nên tổng các dòng hiển thị có thể lệch một đơn vị tiền nhỏ nhất.
+Tỷ lệ thực tế là hoa hồng chia doanh số, không gồm lương cơ bản. Trong ví dụ lũy tiến là 6%. Công cụ cộng hoa hồng chưa làm tròn rồi mới làm tròn tổng đến hai chữ số thập phân, nên tổng các dòng hiển thị có thể lệch đôi chút so với tổng hoa hồng.
 
 ## Nên dùng doanh số nào?
 

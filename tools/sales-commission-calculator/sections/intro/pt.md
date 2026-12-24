@@ -9,7 +9,7 @@ Adicione um limite de vendas e a taxa que começa nele. Informe os limites em or
 - **Faixas progressivas** aplicam cada taxa apenas à parcela daquela faixa. Os primeiros 10.000 geram 500 e os 5.000 restantes geram 400, totalizando 900.
 - **Faixas retroativas** aplicam a taxa do maior limite alcançado a todas as vendas elegíveis. Exatamente em 10.000, a taxa de 8% se aplica ao valor inteiro. Em 15.000, a comissão é 1.200.
 
-A taxa efetiva é a comissão dividida pelas vendas, sem salário-base. No exemplo progressivo é 6%. A calculadora soma as comissões sem arredondar antes de arredondar o total para duas casas decimais, então as linhas exibidas podem diferir do total por um centavo.
+A taxa efetiva é a comissão dividida pelas vendas, sem salário-base. No exemplo progressivo é 6%. A calculadora soma as comissões sem arredondar antes de arredondar o total para duas casas decimais, então a soma dos valores exibidos pode diferir ligeiramente do total.
 
 ## Qual valor de vendas usar?
 

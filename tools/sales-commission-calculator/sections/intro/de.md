@@ -9,7 +9,7 @@ Füge Umsatzschwellen und die jeweils geltenden Sätze in aufsteigender Reihenfo
 - Progressiv gilt jeder Satz nur für den Umsatzanteil seiner Stufe: 10.000 ergeben 500 und weitere 5.000 ergeben 400, zusammen 900.
 - Rückwirkend gilt der Satz der höchsten erreichten Schwelle für den gesamten provisionsfähigen Umsatz. Bereits bei genau 10.000 gelten 8 % für den Gesamtbetrag; bei 15.000 beträgt die Provision 1.200.
 
-Der effektive Satz ist Provision geteilt durch Umsatz, ohne Grundgehalt; progressiv sind es hier 6 %. Nicht gerundete Provisionen werden vor der Rundung auf zwei Stellen addiert. Angezeigte Zeilen können daher um einen Cent vom Gesamtbetrag abweichen.
+Der effektive Satz ist Provision geteilt durch Umsatz, ohne Grundgehalt; progressiv sind es hier 6 %. Nicht gerundete Provisionen werden vor der Rundung auf zwei Stellen addiert. Die Summe der angezeigten Beträge kann daher leicht vom Gesamtbetrag abweichen.
 
 ## Welcher Umsatz zählt?
 

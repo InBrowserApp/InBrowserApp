@@ -9,7 +9,7 @@ Voeg omzetdrempels en hun tarieven in oplopende volgorde toe. Stel: eerst 5%, va
 - Progressief geldt elk tarief alleen voor het deel in die staffel: de eerste 10.000 levert 500 op en de resterende 5.000 400, samen 900.
 - Met terugwerkende kracht geldt het tarief van de hoogste bereikte drempel voor alle commissieomzet. Bij precies 10.000 geldt 8% voor het hele bedrag; bij 15.000 is de commissie 1.200.
 
-Het effectieve percentage is commissie gedeeld door omzet, zonder basisloon: in het progressieve voorbeeld 6%. Niet-afgeronde commissies worden opgeteld vóór afronding op twee decimalen; weergegeven regels kunnen daardoor een cent afwijken van het totaal.
+Het effectieve percentage is commissie gedeeld door omzet, zonder basisloon: in het progressieve voorbeeld 6%. Niet-afgeronde commissies worden opgeteld vóór afronding op twee decimalen. De som van de getoonde bedragen kan daardoor iets afwijken van het totaal.
 
 ## Welke omzet telt mee?
 
