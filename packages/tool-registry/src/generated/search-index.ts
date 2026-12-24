@@ -55391,6 +55391,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "horsepower-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "horsepower calculator",
+      "torque to horsepower",
+      "RPM calculator",
+      "shaft power",
+      "engine power",
+      "electric motor",
+      "kW",
+      "hp",
+      "PS",
+      "lb-ft",
+      "Newton meters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القدرة الحصانية",
+        description:
+          "احسب القدرة الحصانية من عزم الدوران والسرعة، أو احسب العزم أو السرعة. قارن hp الميكانيكي وPS المتري وkW.",
+      },
+      de: {
+        name: "PS-Rechner",
+        description:
+          "Berechne Leistung aus Drehmoment und Drehzahl oder bestimme Drehmoment oder Drehzahl. Vergleiche mechanische hp, metrische PS und kW.",
+      },
+      en: {
+        name: "Horsepower Calculator",
+        description:
+          "Calculate horsepower from torque and RPM, or solve for torque or speed. Compare mechanical hp, metric PS and kW for an engine or motor.",
+      },
+      es: {
+        name: "Calculadora de caballos de fuerza",
+        description:
+          "Calcula la potencia a partir del par motor (torque) y las rpm, o despeja el par o el régimen de giro. Compara hp, CV (PS) y kW.",
+      },
+      fr: {
+        name: "Calcul de la puissance moteur",
+        description:
+          "Calculez la puissance à partir du couple et du régime, ou trouvez le couple ou la vitesse. Comparez les chevaux mécaniques (hp), les chevaux-vapeur (ch ou PS) et les kW d’un moteur.",
+      },
+      he: {
+        name: "מחשבון כוח סוס",
+        description:
+          "חשבו כוח סוס ממומנט וסל״ד, או חשבו מומנט או מהירות. השוו hp מכני, PS מטרי ו־kW.",
+      },
+      hi: {
+        name: "अश्वशक्ति कैलकुलेटर",
+        description:
+          "बलाघूर्ण और RPM से अश्वशक्ति या शक्ति से बलाघूर्ण या गति निकालें। यांत्रिक hp, मीट्रिक PS और kW की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Daya Kuda",
+        description:
+          "Hitung daya kuda dari torsi dan RPM, atau cari torsi atau kecepatan. Bandingkan hp mekanis, PS metrik, dan kW.",
+      },
+      it: {
+        name: "Calcolo della potenza del motore",
+        description:
+          "Calcola la potenza da coppia e giri al minuto, oppure trova coppia o velocità. Confronta hp meccanici, CV (PS) e kW di un motore.",
+      },
+      ja: {
+        name: "馬力計算機",
+        description:
+          "トルクと回転数から馬力を計算し、トルクや回転数も求めます。エンジンやモーターの英馬力hp、仏馬力PS、kWを比較できます。",
+      },
+      ko: {
+        name: "마력 계산기",
+        description:
+          "토크와 회전수로 마력을 계산하거나 토크 또는 회전수를 구합니다. 엔진이나 모터의 기계 마력 hp, 미터 마력 PS, kW를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kuasa Kuda",
+        description:
+          "Kira kuasa kuda daripada tork dan RPM, atau cari tork atau kelajuan. Bandingkan hp mekanikal, PS metrik dan kW.",
+      },
+      nl: {
+        name: "Vermogen in pk berekenen",
+        description:
+          "Bereken vermogen uit koppel en toerental of bereken koppel of toerental. Vergelijk mechanische hp, metrische pk (PS) en kW.",
+      },
+      no: {
+        name: "Hestekraftkalkulator",
+        description:
+          "Beregn effekt fra dreiemoment og turtall, eller finn dreiemoment eller turtall. Sammenlign mekanisk hp, metrisk PS og kW.",
+      },
+      pl: {
+        name: "Kalkulator mocy silnika",
+        description:
+          "Oblicz moc z momentu obrotowego i obrotów albo wyznacz moment lub obroty. Porównaj mechaniczne hp, metryczne PS i kW.",
+      },
+      pt: {
+        name: "Calculadora de potência do motor",
+        description:
+          "Calcule a potência a partir do torque e da rotação, ou encontre torque ou velocidade. Compare hp mecânico, cv (PS) e kW de um motor.",
+      },
+      ru: {
+        name: "Калькулятор мощности двигателя",
+        description:
+          "Рассчитайте мощность по крутящему моменту и оборотам либо найдите момент или обороты. Сравните механические hp, метрические PS и кВт.",
+      },
+      sv: {
+        name: "Hästkraftskalkylator",
+        description:
+          "Beräkna effekt från vridmoment och varvtal eller beräkna vridmoment eller varvtal. Jämför mekanisk hp, metrisk PS och kW.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงม้า",
+        description:
+          "คำนวณแรงม้าจากแรงบิดและรอบต่อนาที หรือหาแรงบิดหรือความเร็วรอบ เปรียบเทียบแรงม้าเชิงกล hp แรงม้าเมตริก PS และ kW ของเครื่องยนต์หรือมอเตอร์",
+      },
+      tr: {
+        name: "Beygir Gücü Hesaplayıcı",
+        description:
+          "Tork ve devirden beygir gücünü hesaplayın veya torku ya da hızı bulun. Motor için mekanik hp, metrik PS ve kW değerlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính mã lực",
+        description:
+          "Tính mã lực từ mômen xoắn và vòng tua, hoặc tìm mômen xoắn hay tốc độ quay. So sánh mã lực cơ học hp, mã lực hệ mét PS và kW của động cơ.",
+      },
+      "zh-CN": {
+        name: "马力计算器",
+        description:
+          "根据扭矩和转速计算马力，或求扭矩、转速。比较发动机或电机的机械马力 hp、公制马力 PS 和 kW。",
+      },
+      "zh-TW": {
+        name: "馬力計算機",
+        description:
+          "根據扭矩和轉速計算馬力，或求扭矩、轉速。比較引擎或馬達的機械馬力 hp、公制馬力 PS 和 kW。",
+      },
+    },
+  },
+  {
     slug: "hourly-to-salary-calculator",
     category: "finance",
     icon: "banknote",

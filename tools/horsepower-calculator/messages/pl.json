@@ -1,0 +1,19 @@
+{
+  "solve": "Oblicz",
+  "power": "Moc na wale",
+  "torque": "Moment obrotowy",
+  "speed": "Prędkość obrotowa",
+  "unit": "Jednostka: {field}",
+  "hint": "Użyj wartości zmierzonych na tym samym wale w tym samym punkcie pracy.",
+  "empty": "Wpisz obie znane wartości.",
+  "invalid": "Wpisz liczby nieujemne do 20 znaków bez separatorów tysięcy.",
+  "zero": "Aby obliczyć moment, obroty muszą być większe od zera. Aby obliczyć obroty, moment musi być większy od zera.",
+  "mechanical": "Mechaniczny koń parowy",
+  "metric": "Metryczny koń mechaniczny",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "kilowatts": "Kilowaty"
+}

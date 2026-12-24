@@ -1,0 +1,19 @@
+{
+  "solve": "Kira",
+  "power": "Kuasa aci",
+  "torque": "Tork",
+  "speed": "Kelajuan putaran",
+  "unit": "Unit untuk {field}",
+  "hint": "Gunakan nilai yang diukur pada aci dan titik operasi yang sama.",
+  "empty": "Masukkan kedua-dua nilai yang diketahui untuk melihat hasil.",
+  "invalid": "Masukkan nombor bukan negatif sehingga 20 aksara tanpa pemisah ribu.",
+  "zero": "Untuk mencari tork, kelajuan mesti melebihi sifar. Untuk mencari kelajuan, tork mesti melebihi sifar.",
+  "mechanical": "Kuasa kuda mekanikal",
+  "metric": "Kuasa kuda metrik",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "kilowatts": "Kilowatt"
+}

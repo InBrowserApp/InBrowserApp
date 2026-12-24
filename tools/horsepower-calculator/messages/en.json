@@ -1,0 +1,19 @@
+{
+  "solve": "Calculate",
+  "power": "Shaft power",
+  "torque": "Torque",
+  "speed": "Rotational speed",
+  "unit": "Unit for {field}",
+  "hint": "Use values measured on the same shaft at the same operating point.",
+  "empty": "Enter both known values to see the result.",
+  "invalid": "Enter nonnegative numbers up to 20 characters without thousands separators.",
+  "zero": "To find torque, speed must be above zero. To find speed, torque must be above zero.",
+  "mechanical": "Mechanical horsepower",
+  "metric": "Metric horsepower",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "example": "Load example",
+  "kilowatts": "Kilowatts"
+}

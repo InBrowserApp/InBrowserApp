@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de potência do motor",
+  "description": "Calcule a potência a partir do torque e da rotação, ou encontre torque ou velocidade. Compare hp mecânico, cv (PS) e kW de um motor."
+}

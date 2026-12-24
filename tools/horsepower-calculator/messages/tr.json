@@ -1,0 +1,19 @@
+{
+  "solve": "Hesapla",
+  "power": "Mil gücü",
+  "torque": "Tork",
+  "speed": "Dönme hızı",
+  "unit": "{field} için birim",
+  "hint": "Aynı milde ve aynı çalışma noktasında ölçülen değerleri kullanın.",
+  "empty": "Sonucu görmek için bilinen iki değeri girin.",
+  "invalid": "Binlik ayırıcı olmadan en fazla 20 karakterlik negatif olmayan sayılar girin.",
+  "zero": "Torku bulmak için hız sıfırdan büyük olmalıdır. Hızı bulmak için tork sıfırdan büyük olmalıdır.",
+  "mechanical": "Mekanik beygir gücü",
+  "metric": "Metrik beygir gücü",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "kilowatts": "Kilovat"
+}

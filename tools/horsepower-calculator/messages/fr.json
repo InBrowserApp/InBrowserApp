@@ -1,0 +1,19 @@
+{
+  "solve": "Calculer",
+  "power": "Puissance à l’arbre",
+  "torque": "Couple",
+  "speed": "Vitesse de rotation",
+  "unit": "Unité de {field}",
+  "hint": "Utilisez des valeurs mesurées sur le même arbre au même point de fonctionnement.",
+  "empty": "Saisissez les deux valeurs connues pour voir le résultat.",
+  "invalid": "Saisissez des nombres positifs ou nuls de 20 caractères maximum sans séparateur de milliers.",
+  "zero": "Pour calculer le couple, la vitesse doit être supérieure à zéro. Pour calculer la vitesse, le couple doit être supérieur à zéro.",
+  "mechanical": "Cheval mécanique",
+  "metric": "Cheval métrique",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "kilowatts": "Kilowatts"
+}

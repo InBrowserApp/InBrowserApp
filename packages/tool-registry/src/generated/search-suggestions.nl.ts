@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "science",
+    name: "Vermogen in pk berekenen",
+    slug: "horsepower-calculator",
+  },
+  {
     category: "finance",
     name: "Uurloon naar jaarsalaris berekenen",
     slug: "hourly-to-salary-calculator",

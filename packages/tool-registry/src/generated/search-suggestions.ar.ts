@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "science",
+    name: "حاسبة القدرة الحصانية",
+    slug: "horsepower-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة الأجر بالساعة والراتب",
     slug: "hourly-to-salary-calculator",

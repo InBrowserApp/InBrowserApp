@@ -1,0 +1,19 @@
+{
+  "solve": "Beräkna",
+  "power": "Axeleffekt",
+  "torque": "Vridmoment",
+  "speed": "Varvtal",
+  "unit": "Enhet för {field}",
+  "hint": "Använd värden uppmätta på samma axel vid samma driftpunkt.",
+  "empty": "Ange båda kända värdena.",
+  "invalid": "Ange icke-negativa tal med högst 20 tecken utan tusentalsavgränsare.",
+  "zero": "För att beräkna vridmoment måste varvtalet vara över noll. För varvtal måste vridmomentet vara över noll.",
+  "mechanical": "Mekanisk hästkraft",
+  "metric": "Metrisk hästkraft",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "kilowatts": "Kilowatt"
+}

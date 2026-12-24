@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "science",
+    name: "마력 계산기",
+    slug: "horsepower-calculator",
+  },
+  {
     category: "finance",
     name: "시급 연봉 환산 계산기",
     slug: "hourly-to-salary-calculator",

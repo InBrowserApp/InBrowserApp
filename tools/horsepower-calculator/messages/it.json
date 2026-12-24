@@ -1,0 +1,19 @@
+{
+  "solve": "Calcola",
+  "power": "Potenza all’albero",
+  "torque": "Coppia",
+  "speed": "Velocità di rotazione",
+  "unit": "Unità per {field}",
+  "hint": "Usa valori misurati sullo stesso albero e nello stesso punto di funzionamento.",
+  "empty": "Inserisci i due valori noti per vedere il risultato.",
+  "invalid": "Inserisci numeri non negativi fino a 20 caratteri senza separatori delle migliaia.",
+  "zero": "Per calcolare la coppia, la velocità deve essere maggiore di zero. Per calcolare la velocità, la coppia deve essere maggiore di zero.",
+  "mechanical": "Cavallo meccanico",
+  "metric": "Cavallo vapore metrico",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "kilowatts": "Kilowatt"
+}

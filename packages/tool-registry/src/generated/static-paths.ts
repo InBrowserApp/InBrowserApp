@@ -39194,6 +39194,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "horsepower-calculator",
+    language: "ar",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "de",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "en",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "es",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "fr",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "he",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "hi",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "id",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "it",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "ja",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "ko",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "ms",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "nl",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "no",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "pl",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "pt",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "ru",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "sv",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "th",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "tr",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "vi",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "horsepower-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "hourly-to-salary-calculator",
     language: "ar",
   },

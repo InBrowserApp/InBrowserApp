@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "science",
+    name: "Calculadora de potência do motor",
+    slug: "horsepower-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de salário por hora",
     slug: "hourly-to-salary-calculator",
