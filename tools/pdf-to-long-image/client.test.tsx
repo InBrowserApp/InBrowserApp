@@ -122,3 +122,34 @@ it("ignores stale opens and reports unreadable files", async () => {
   await act(async () => resolve({ numPages: 3 } as PDFDocumentProxy))
   expect(screen.getByText(m.openError)).toBeTruthy()
 })
+
+it("does not report a cancelled renderer as an error", async () => {
+  vi.mocked(convert).mockImplementationOnce(
+    (_pdf, _nums, _width, _format, signal, progress) => {
+      progress(2)
+      return new Promise((_resolve, reject) => {
+        signal.addEventListener("abort", () => reject(signal.reason))
+      })
+    }
+  )
+  setup()()
+  await screen.findByText("Rendering page 2 of 4…")
+  await act(async () => press(m.cancel))
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getByText(m.retry)).toBeTruthy()
+})
+
+it("keeps page totals visible and safe to paste into comma-separated ranges", async () => {
+  vi.mocked(convert).mockResolvedValue(image)
+  setup(1234)()
+  await screen.findByText("All pages · 1234")
+  expect(screen.getByText(m.tooMany)).toBeTruthy()
+  range("1235")
+  expect(
+    screen.getByText("Enter page numbers or ranges from 1 to 1234.")
+  ).toBeTruthy()
+  range("1234")
+  expect(screen.getByText("Selected pages: 1 of 1234")).toBeTruthy()
+  await screen.findByRole("link")
+  expect(vi.mocked(convert).mock.calls[0]![1]).toEqual([1234])
+})

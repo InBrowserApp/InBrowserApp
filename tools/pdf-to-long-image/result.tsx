@@ -119,7 +119,7 @@ export function Result({
                 alt={m.preview}
                 width={job.width}
                 height={job.height}
-                className="h-auto w-full"
+                className="mx-auto h-auto max-w-full"
               />
             </div>
           )}

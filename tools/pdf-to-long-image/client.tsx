@@ -84,16 +84,22 @@ function Editor({
   const [format, setFormat] = useState<Format>("PNG")
   const selection = useMemo(
     () =>
-      range.length > 4096 ? null : parseRange(range, pdf.numPages, lang, 32),
+      range.length > 4096
+        ? null
+        : parseRange(
+            range.trim() || "1-" + pdf.numPages,
+            pdf.numPages,
+            lang,
+            32
+          ),
     [range, pdf.numPages, lang]
   )
   const pages = selection === "tooMany" ? null : selection
-  const count = pages?.length || pdf.numPages
-  const total = pdf.numPages.toLocaleString(lang)
+  const total = pdf.numPages.toLocaleString(lang, { useGrouping: false })
   const error =
     selection === null
       ? m.rangeError.replace("{total}", total)
-      : selection === "tooMany" || count > 32
+      : selection === "tooMany"
         ? m.tooMany
         : null
   return (
@@ -115,14 +121,19 @@ function Editor({
           />
           <div id={id + "-hint"} className="text-sm text-muted-foreground">
             <p>{m.hint}</p>
-            {error ? (
+            {selection === "tooMany" && (
+              <p>
+                {m.all} · {total}
+              </p>
+            )}
+            {!pages ? (
               <p role="alert" className="text-destructive">
                 {error}
               </p>
             ) : (
               <p role="status">
                 {m.selected
-                  .replace("{count}", count.toLocaleString(lang))
+                  .replace("{count}", pages.length.toLocaleString(lang))
                   .replace("{total}", total)}
               </p>
             )}
@@ -161,16 +172,12 @@ function Editor({
         </fieldset>
         <p className="text-sm text-muted-foreground">{m.note}</p>
       </div>
-      {!error && (
+      {pages && (
         <Result
           key={range + "-" + width + format}
           pdf={pdf}
           name={name}
-          numbers={
-            pages?.length
-              ? pages
-              : Array.from({ length: count }, (_, i) => i + 1)
-          }
+          numbers={pages}
           width={width}
           format={format}
           lang={lang}
