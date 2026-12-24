@@ -502,6 +502,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "guitar-scale-finder": () => import("@tool/guitar-scale-finder/page"),
   "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "habit-tracker": () => import("@tool/habit-tracker/page"),
+  "half-life-calculator": () => import("@tool/half-life-calculator/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-compare": () => import("@tool/har-compare/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),

@@ -411,6 +411,7 @@
     "@tool/guitar-scale-finder": "workspace:*",
     "@tool/guitar-tab-editor": "workspace:*",
     "@tool/habit-tracker": "workspace:*",
+    "@tool/half-life-calculator": "workspace:*",
     "@tool/har-analyzer": "workspace:*",
     "@tool/har-compare": "workspace:*",
     "@tool/har-sanitizer": "workspace:*",

@@ -37170,6 +37170,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "half-life-calculator",
+    language: "ar",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "de",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "en",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "es",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "fr",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "he",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "hi",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "id",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "it",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "ja",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "ko",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "ms",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "nl",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "no",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "pl",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "pt",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "ru",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "sv",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "th",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "tr",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "vi",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "half-life-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "har-analyzer",
     language: "ar",
   },
