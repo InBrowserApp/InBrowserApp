@@ -451,6 +451,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gcd-lcm-calculator": () => import("@tool/gcd-lcm-calculator/page"),
   "gcode-comparison": () => import("@tool/gcode-comparison/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
+  "gear-ratio-calculator": () => import("@tool/gear-ratio-calculator/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
   "geojson-reprojector": () => import("@tool/geojson-reprojector/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),

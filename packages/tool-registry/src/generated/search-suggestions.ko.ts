@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "기어비 계산기",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "GeoJSON 도형 편집기",
     slug: "geojson-geometry-editor",

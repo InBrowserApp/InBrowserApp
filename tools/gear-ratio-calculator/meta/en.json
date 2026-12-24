@@ -1,0 +1,4 @@
+{
+  "name": "Gear Ratio Calculator",
+  "description": "Calculate gear ratio, output RPM, ideal torque and rotation direction from tooth counts for a single pair of gears or a compound gear train."
+}

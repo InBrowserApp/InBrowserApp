@@ -46659,6 +46659,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gear-ratio-calculator",
+    category: "science",
+    icon: "cog",
+    tags: [
+      "gear ratio calculator",
+      "gear reduction",
+      "compound gear train",
+      "gear teeth",
+      "output RPM",
+      "torque",
+      "gearbox",
+      "mechanical advantage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة التروس",
+        description:
+          "احسب نسبة التروس وسرعة الخرج وعزم الدوران المثالي واتجاه الدوران من عدد الأسنان لزوج تروس أو مجموعة تروس مركبة.",
+      },
+      de: {
+        name: "Übersetzungsrechner",
+        description:
+          "Berechne Übersetzung, Ausgangsdrehzahl, ideales Drehmoment und Drehrichtung aus den Zahnzahlen eines Zahnradpaars oder mehrstufigen Getriebes.",
+      },
+      en: {
+        name: "Gear Ratio Calculator",
+        description:
+          "Calculate gear ratio, output RPM, ideal torque and rotation direction from tooth counts for a single pair of gears or a compound gear train.",
+      },
+      es: {
+        name: "Calculadora de relación de engranajes",
+        description:
+          "Calcula la relación de transmisión, RPM de salida, par ideal y sentido de giro a partir de los dientes de un par de engranajes o un tren compuesto.",
+      },
+      fr: {
+        name: "Calculateur de rapport d’engrenage",
+        description:
+          "Calculez le rapport d’engrenage, le régime de sortie, le couple idéal et le sens de rotation à partir des nombres de dents d’une paire ou d’un train composé.",
+      },
+      he: {
+        name: "מחשבון יחס העברה",
+        description:
+          "חשבו יחס העברה, סל״ד מוצא, מומנט אידיאלי וכיוון סיבוב ממספרי שיניים לזוג גלגלי שיניים או למערכת מורכבת.",
+      },
+      hi: {
+        name: "गियर अनुपात कैलकुलेटर",
+        description:
+          "एक गियर जोड़ी या संयुक्त गियर ट्रेन के दाँतों से गियर अनुपात, आउटपुट RPM, आदर्श टॉर्क और घूर्णन दिशा निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Roda Gigi",
+        description:
+          "Hitung rasio roda gigi, RPM output, torsi ideal, dan arah putaran dari jumlah gigi untuk satu pasangan atau rangkaian roda gigi majemuk.",
+      },
+      it: {
+        name: "Calcolatore rapporto di trasmissione",
+        description:
+          "Calcola rapporto di trasmissione, giri in uscita, coppia ideale e senso di rotazione dai denti di una coppia di ingranaggi o di un rotismo composto.",
+      },
+      ja: {
+        name: "歯車比計算機",
+        description:
+          "一対の歯車または複合歯車列の歯数から、歯車比、出力回転数、理想トルク、回転方向を計算します。",
+      },
+      ko: {
+        name: "기어비 계산기",
+        description:
+          "한 쌍의 기어나 복합 기어열의 잇수로 기어비, 출력 회전수, 이상 토크와 회전 방향을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Gear",
+        description:
+          "Kira nisbah gear, RPM output, tork ideal dan arah putaran daripada bilangan gigi untuk satu pasangan atau rangkaian gear majmuk.",
+      },
+      nl: {
+        name: "Tandwielverhouding berekenen",
+        description:
+          "Bereken de overbrengingsverhouding, het uitgaande toerental, het ideale koppel en de draairichting uit de tandenaantallen van één tandwielpaar of een samengestelde tandwieltrein.",
+      },
+      no: {
+        name: "Kalkulator for utvekslingsforhold",
+        description:
+          "Beregn utvekslingsforhold, utgående turtall, ideelt dreiemoment og dreieretning fra tanntallene i ett tannhjulpar eller en sammensatt tannhjuloverføring.",
+      },
+      pl: {
+        name: "Kalkulator przełożenia przekładni",
+        description:
+          "Oblicz przełożenie, prędkość obrotową, idealny moment obrotowy i kierunek obrotów na podstawie liczby zębów pary kół lub przekładni wielostopniowej.",
+      },
+      pt: {
+        name: "Calculadora de relação de engrenagens",
+        description:
+          "Calcule relação de transmissão, rotação de saída, torque ideal e sentido de rotação pelos dentes de um par de engrenagens ou trem composto.",
+      },
+      ru: {
+        name: "Калькулятор передаточного отношения",
+        description:
+          "Рассчитайте передаточное отношение, выходную частоту вращения, идеальный крутящий момент и направление вращения по числу зубьев пары колёс или многоступенчатой передачи.",
+      },
+      sv: {
+        name: "Kugghjulsutväxling",
+        description:
+          "Beräkna utväxling, utgående varvtal, idealt vridmoment och rotationsriktning från tandantalet i ett kugghjulspar eller en sammansatt kugghjulsväxel.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราทดเฟือง",
+        description:
+          "คำนวณอัตราทด ความเร็วรอบขาออก แรงบิดอุดมคติ และทิศทางหมุนจากจำนวนฟันสำหรับเฟืองคู่เดียวหรือชุดเฟืองประกอบ",
+      },
+      tr: {
+        name: "Dişli Oranı Hesaplayıcı",
+        description:
+          "Tek dişli çifti veya bileşik dişli takımında diş sayılarından dişli oranını, çıkış devrini, ideal torku ve dönüş yönünü hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ số truyền bánh răng",
+        description:
+          "Tính tỷ số truyền, tốc độ đầu ra, mô-men xoắn lý tưởng và chiều quay từ số răng của một cặp bánh răng hoặc bộ truyền ghép.",
+      },
+      "zh-CN": {
+        name: "齿轮传动比计算器",
+        description:
+          "根据齿数计算单对齿轮或复合轮系的传动比、输出转速、理想扭矩和旋转方向。",
+      },
+      "zh-TW": {
+        name: "齒輪傳動比計算機",
+        description:
+          "根據齒數計算單對齒輪或複合輪系的傳動比、輸出轉速、理想扭矩和旋轉方向。",
+      },
+    },
+  },
+  {
     slug: "geojson-geometry-editor",
     category: "geo",
     secondaryCategories: ["json"],

@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gcode-viewer",
   },
   {
+    category: "science",
+    name: "Calculadora de relação de engrenagens",
+    slug: "gear-ratio-calculator",
+  },
+  {
     category: "geo",
     name: "Editor de geometrias GeoJSON",
     slug: "geojson-geometry-editor",

@@ -52,6 +52,7 @@ export {
   ChartSpline,
   TrendingDown,
   Circle,
+  Cog,
   CircleDot,
   Coffee,
   Wheat,

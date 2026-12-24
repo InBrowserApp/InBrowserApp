@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de relación de engranajes",
+  "description": "Calcula la relación de transmisión, RPM de salida, par ideal y sentido de giro a partir de los dientes de un par de engranajes o un tren compuesto."
+}

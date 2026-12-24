@@ -33030,6 +33030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gear-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gear-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-geometry-editor",
     language: "ar",
   },
