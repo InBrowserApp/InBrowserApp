@@ -648,6 +648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "finance",
+    name: "حاسبة تأجير السيارات التمويلي",
+    slug: "car-lease-calculator",
+  },
+  {
     category: "text",
     name: "محوّل حالة الأحرف",
     slug: "case-converter",

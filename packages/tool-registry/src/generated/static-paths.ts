@@ -11870,6 +11870,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "car-lease-calculator",
+    language: "ar",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "de",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "en",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "es",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "fr",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "he",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "hi",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "id",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "it",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "ja",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "ko",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "ms",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "nl",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "no",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "pl",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "pt",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "ru",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "sv",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "th",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "tr",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "vi",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "car-lease-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "case-converter",
     language: "ar",
   },

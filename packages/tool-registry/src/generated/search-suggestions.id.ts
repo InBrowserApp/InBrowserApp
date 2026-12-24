@@ -648,6 +648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Leasing Mobil",
+    slug: "car-lease-calculator",
+  },
+  {
     category: "text",
     name: "Konverter Huruf Besar-Kecil",
     slug: "case-converter",
