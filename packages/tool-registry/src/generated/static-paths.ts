@@ -36066,6 +36066,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gravel-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "de",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "en",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "es",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "he",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "id",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "it",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "no",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "th",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gravel-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gross-margin-markup-calculator",
     language: "ar",
   },

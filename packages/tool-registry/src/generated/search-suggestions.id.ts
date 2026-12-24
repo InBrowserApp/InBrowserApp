@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Kerikil",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Margin Laba Kotor dan Markup",
     slug: "gross-margin-markup-calculator",

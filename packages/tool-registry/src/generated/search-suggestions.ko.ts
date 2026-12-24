@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "자갈 계산기",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "마진율·마크업 계산기",
     slug: "gross-margin-markup-calculator",

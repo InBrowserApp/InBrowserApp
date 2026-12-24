@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "מחשבון חצץ",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שיעור רווח גולמי ותוספת על העלות",
     slug: "gross-margin-markup-calculator",

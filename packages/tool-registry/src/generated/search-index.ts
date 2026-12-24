@@ -50920,6 +50920,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gravel-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "gravel calculator",
+      "crushed stone",
+      "driveway",
+      "aggregate",
+      "cubic yards to tons",
+      "bulk density",
+      "gravel cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحصى",
+        description:
+          "قدّر كمية الحصى للممر أو المدخل أو حوض الحديقة. احسب الياردات والأمتار المكعبة والأطنان الأمريكية والمترية وتكلفة المادة من المساحة والعمق والكثافة الظاهرية.",
+      },
+      de: {
+        name: "Kiesrechner",
+        description:
+          "Schätze Kies für Einfahrt, Weg oder Gartenbeet. Berechne Kubikyard, Kubikmeter, US-Tonnen, metrische Tonnen und Materialkosten aus Fläche, Dicke und Schüttdichte.",
+      },
+      en: {
+        name: "Gravel Calculator",
+        description:
+          "Estimate gravel for a driveway, path or garden bed. Calculate cubic yards, cubic meters, US tons, metric tonnes and material cost from area, depth and bulk density.",
+      },
+      es: {
+        name: "Calculadora de grava",
+        description:
+          "Estima la grava para una entrada, camino o jardín. Calcula yardas cúbicas, metros cúbicos, toneladas estadounidenses, toneladas métricas y coste a partir del área, profundidad y densidad aparente.",
+      },
+      fr: {
+        name: "Calculateur de gravier",
+        description:
+          "Estimez le gravier pour une allée, un chemin ou un massif. Calculez yards cubes, mètres cubes, tonnes américaines, tonnes métriques et coût selon surface, profondeur et masse volumique apparente.",
+      },
+      he: {
+        name: "מחשבון חצץ",
+        description:
+          "אמדו חצץ לחניה, שביל או ערוגה. חשבו יארדים ומטרים מעוקבים, טונות אמריקאיות ומטריות ועלות חומר לפי שטח, עומק וצפיפות בתפזורת.",
+      },
+      hi: {
+        name: "बजरी कैलकुलेटर",
+        description:
+          "ड्राइववे, रास्ते या बगीचे की क्यारी के लिए बजरी का अनुमान लगाएँ। क्षेत्रफल, गहराई और बल्क घनत्व से घन गज, घन मीटर, अमेरिकी टन, मीट्रिक टन और सामग्री लागत निकालें।",
+      },
+      id: {
+        name: "Kalkulator Kerikil",
+        description:
+          "Perkirakan kerikil untuk jalan masuk, jalur, atau bedeng taman. Hitung yard kubik, meter kubik, ton AS, ton metrik, dan biaya bahan dari luas, kedalaman, serta massa jenis curah.",
+      },
+      it: {
+        name: "Calcolatore ghiaia",
+        description:
+          "Stima la ghiaia per un vialetto, sentiero o aiuola. Calcola iarde cubiche, metri cubi, tonnellate USA, tonnellate metriche e costo da area, profondità e densità apparente.",
+      },
+      ja: {
+        name: "砂利計算機",
+        description:
+          "駐車路、通路、花壇に必要な砂利を推定。面積、厚さ、かさ密度から立方ヤード、立方メートル、米トン、メートルトンと材料費を計算します。",
+      },
+      ko: {
+        name: "자갈 계산기",
+        description:
+          "진입로, 길 또는 정원 화단에 필요한 자갈을 추정합니다. 면적, 깊이와 벌크 밀도로 입방야드, 입방미터, 미국 톤, 미터톤과 재료비를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kerikil",
+        description:
+          "Anggarkan kerikil untuk jalan masuk, laluan atau batas taman. Kira ela padu, meter padu, tan AS, tan metrik dan kos bahan daripada luas, kedalaman dan ketumpatan pukal.",
+      },
+      nl: {
+        name: "Grindcalculator",
+        description:
+          "Schat grind voor een oprit, pad of tuinbed. Bereken kubieke yards, kubieke meters, US tonnen, metrische tonnen en materiaalkosten uit oppervlak, diepte en stortdichtheid.",
+      },
+      no: {
+        name: "Gruskalkulator",
+        description:
+          "Anslå grus til innkjørsel, sti eller hagebed. Beregn kubikkyard, kubikkmeter, amerikanske og metriske tonn samt materialkostnad fra areal, dybde og bulktetthet.",
+      },
+      pl: {
+        name: "Kalkulator żwiru",
+        description:
+          "Oszacuj ilość żwiru na podjazd, ścieżkę lub rabatę. Oblicz jardy sześcienne, metry sześcienne, tony amerykańskie i metryczne oraz koszt z powierzchni, głębokości i gęstości nasypowej.",
+      },
+      pt: {
+        name: "Calculadora de brita",
+        description:
+          "Estime a brita para uma entrada, caminho ou canteiro. Calcule jardas cúbicas, metros cúbicos, toneladas americanas, toneladas métricas e custo a partir de área, profundidade e densidade aparente.",
+      },
+      ru: {
+        name: "Калькулятор гравия",
+        description:
+          "Оцените количество гравия для подъездной дорожки, тропинки или клумбы. Рассчитайте кубические ярды, метры, американские и метрические тонны и стоимость по площади, толщине и насыпной плотности.",
+      },
+      sv: {
+        name: "Gruskalkylator",
+        description:
+          "Uppskatta grus till uppfart, gång eller rabatt. Beräkna kubikyard, kubikmeter, amerikanska och metriska ton samt materialkostnad från area, djup och skrymdensitet.",
+      },
+      th: {
+        name: "เครื่องคำนวณกรวด",
+        description:
+          "ประมาณกรวดสำหรับทางรถ ทางเดินหรือแปลงสวน คำนวณลูกบาศก์หลา ลูกบาศก์เมตร ตันสหรัฐ เมตริกตันและต้นทุนจากพื้นที่ ความหนาและความหนาแน่นรวม",
+      },
+      tr: {
+        name: "Çakıl Hesaplayıcı",
+        description:
+          "Araç yolu, patika veya bahçe alanı için çakıl miktarını tahmin edin. Alan, derinlik ve yığın yoğunluğundan yarda küp, metreküp, ABD tonu, metrik ton ve malzeme maliyetini hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính lượng sỏi",
+        description:
+          "Ước tính sỏi cho lối xe, lối đi hoặc luống vườn. Tính yard khối, mét khối, tấn Mỹ, tấn mét và chi phí từ diện tích, độ sâu và khối lượng riêng xốp.",
+      },
+      "zh-CN": {
+        name: "碎石用量计算器",
+        description:
+          "估算车道、步道或花坛所需碎石。根据面积、厚度和堆积密度计算立方码、立方米、美吨、公吨及材料成本。",
+      },
+      "zh-TW": {
+        name: "碎石用量計算機",
+        description:
+          "估算車道、步道或花圃所需碎石。根據面積、厚度和堆積密度計算立方碼、立方公尺、美噸、公噸及材料成本。",
+      },
+    },
+  },
+  {
     slug: "gross-margin-markup-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",

@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "math",
+    name: "Calculadora de brita",
+    slug: "gravel-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de margem bruta e markup",
     slug: "gross-margin-markup-calculator",
