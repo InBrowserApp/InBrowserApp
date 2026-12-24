@@ -4,6 +4,7 @@ type ToolPageModule = { default: AstroComponentFactory }
 type ToolPageLoader = () => Promise<ToolPageModule>
 
 export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
+  "2-stroke-mix-calculator": () => import("@tool/2-stroke-mix-calculator/page"),
   "2fa-authenticator": () => import("@tool/2fa-authenticator/page"),
   "3d-model-comparison": () => import("@tool/3d-model-comparison/page"),
   "3d-model-turntable-video": () =>

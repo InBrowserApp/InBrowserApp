@@ -1,0 +1,17 @@
+{
+  "known": "Starting volume",
+  "gas": "Gasoline",
+  "total": "Total mixture",
+  "amount": "Volume",
+  "unit": "Volume unit",
+  "ratio": "Gasoline to oil ratio",
+  "oil": "Two-stroke oil",
+  "manual": "Use the ratio and oil specified in your engine manual.",
+  "empty": "Enter a volume and ratio to calculate the mix.",
+  "invalid": "Use positive numbers with up to 12 digits and no thousands separators.",
+  "copy": "Copy mix",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "example": "Load example"
+}

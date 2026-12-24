@@ -2,6 +2,98 @@ import type { ToolStaticPathEntry } from "../types"
 
 export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   {
+    slug: "2-stroke-mix-calculator",
+    language: "ar",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "de",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "en",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "es",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "fr",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "he",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "hi",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "id",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "it",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "ja",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "ko",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "ms",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "nl",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "no",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "pl",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "pt",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "ru",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "sv",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "th",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "tr",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "vi",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "2-stroke-mix-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "2fa-authenticator",
     language: "ar",
   },

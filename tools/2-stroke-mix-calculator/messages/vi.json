@@ -1,0 +1,17 @@
+{
+  "known": "Thể tích ban đầu",
+  "gas": "Xăng",
+  "total": "Tổng hỗn hợp",
+  "amount": "Thể tích",
+  "unit": "Đơn vị thể tích",
+  "ratio": "Tỷ lệ xăng trên nhớt",
+  "oil": "Nhớt 2 thì",
+  "manual": "Dùng tỷ lệ và loại nhớt theo hướng dẫn động cơ.",
+  "empty": "Nhập thể tích và tỷ lệ để tính hỗn hợp.",
+  "invalid": "Nhập số dương tối đa 12 chữ số, không dùng dấu phân cách hàng nghìn.",
+  "copy": "Sao chép hỗn hợp",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "clear": "Xóa",
+  "example": "Tải ví dụ"
+}

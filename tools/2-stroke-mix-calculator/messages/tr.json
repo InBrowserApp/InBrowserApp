@@ -1,0 +1,17 @@
+{
+  "known": "Başlangıç hacmi",
+  "gas": "Benzin",
+  "total": "Toplam karışım",
+  "amount": "Hacim",
+  "unit": "Hacim birimi",
+  "ratio": "Benzin:yağ oranı",
+  "oil": "İki zamanlı motor yağı",
+  "manual": "Motor kılavuzunda belirtilen oranı ve yağı kullanın.",
+  "empty": "Karışımı hesaplamak için hacim ve oran girin.",
+  "invalid": "Binlik ayırıcı olmadan en fazla 12 basamaklı pozitif sayılar kullanın.",
+  "copy": "Karışımı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örneği yükle"
+}

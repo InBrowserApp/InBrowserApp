@@ -1,0 +1,17 @@
+{
+  "known": "Objętość początkowa",
+  "gas": "Benzyna",
+  "total": "Cała mieszanka",
+  "amount": "Objętość",
+  "unit": "Jednostka objętości",
+  "ratio": "Stosunek benzyny do oleju",
+  "oil": "Olej do silników dwusuwowych",
+  "manual": "Użyj proporcji i oleju podanych w instrukcji silnika.",
+  "empty": "Wpisz objętość i proporcję.",
+  "invalid": "Użyj liczb dodatnich do 12 cyfr bez separatorów tysięcy.",
+  "copy": "Kopiuj mieszankę",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}
