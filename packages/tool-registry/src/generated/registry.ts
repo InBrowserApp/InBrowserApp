@@ -126862,6 +126862,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["stopwatch", "timer", "percentage-calculator"],
   },
   {
+    slug: "tank-volume-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "droplets",
+    tags: [
+      "tank volume calculator",
+      "horizontal cylinder",
+      "tank capacity",
+      "liquid level",
+      "partial fill",
+      "storage tank",
+      "water tank",
+      "gallons",
+      "liters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الخزان",
+        description:
+          "احسب حجم السائل والمساحة المتبقية والسعة الكلية من عمق التعبئة لخزان أسطواني أفقي أو رأسي أو مستطيل. قارن اللترات والغالونات.",
+      },
+      de: {
+        name: "Tankvolumen berechnen",
+        description:
+          "Berechnen Sie Flüssigkeitsvolumen, freien Raum und Gesamtvolumen anhand der Füllhöhe eines liegenden oder stehenden Zylinders oder eines rechteckigen Tanks. Vergleichen Sie Liter und Gallonen.",
+      },
+      en: {
+        name: "Tank Volume Calculator",
+        description:
+          "Find liquid volume, remaining space and total capacity from the fill depth of a horizontal cylinder, vertical cylinder or rectangular tank. Compare liters and gallons.",
+      },
+      es: {
+        name: "Calculadora de volumen de depósito",
+        description:
+          "Calcula volumen de líquido, espacio restante y capacidad total a partir de la profundidad en un cilindro horizontal, vertical o depósito rectangular. Compara litros y galones.",
+      },
+      fr: {
+        name: "Calculateur de volume de cuve",
+        description:
+          "Calculez le volume de liquide, l’espace restant et la capacité totale selon la profondeur dans un cylindre horizontal, vertical ou une cuve rectangulaire. Comparez litres et gallons.",
+      },
+      he: {
+        name: "מחשבון נפח מכל",
+        description:
+          "מצאו נפח נוזל, מקום שנותר וקיבולת כוללת מעומק המילוי של גליל אופקי, גליל אנכי או מכל מלבני. השוו ליטרים וגלונים.",
+      },
+      hi: {
+        name: "टैंक आयतन कैलकुलेटर",
+        description:
+          "क्षैतिज सिलिंडर, ऊर्ध्वाधर सिलिंडर या आयताकार टैंक की भराव गहराई से द्रव आयतन, खाली जगह और कुल क्षमता निकालें। लीटर और गैलन तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Volume Tangki",
+        description:
+          "Cari volume cairan, ruang tersisa, dan kapasitas total dari kedalaman isi tangki silinder horizontal, silinder vertikal, atau persegi panjang. Bandingkan liter dan galon.",
+      },
+      it: {
+        name: "Calcolatore volume serbatoio",
+        description:
+          "Trova volume del liquido, spazio rimanente e capacità totale dalla profondità in un cilindro orizzontale, verticale o serbatoio rettangolare. Confronta litri e galloni.",
+      },
+      ja: {
+        name: "タンク容量計算機",
+        description:
+          "横置き円筒、縦置き円筒、直方体タンクの液深から液体量、残り容量、総容量を求めます。リットルとガロンを比較できます。",
+      },
+      ko: {
+        name: "탱크 부피 계산기",
+        description:
+          "수평 원통, 수직 원통 또는 직육면체 탱크의 액체 깊이로 액체 부피, 남은 공간과 전체 용량을 구합니다. 리터와 갤런을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Isi Padu Tangki",
+        description:
+          "Cari isi padu cecair, ruang berbaki dan kapasiti keseluruhan daripada kedalaman isi tangki silinder mendatar, silinder menegak atau segi empat tepat. Bandingkan liter dan gelen.",
+      },
+      nl: {
+        name: "Tankinhoud berekenen",
+        description:
+          "Bereken vloeistofvolume, vrije ruimte en totale inhoud op basis van het vloeistofniveau in een horizontale of verticale cilinder of rechthoekige tank. Vergelijk liters en gallons.",
+      },
+      no: {
+        name: "Beregn tankvolum",
+        description:
+          "Beregn væskevolum, ledig plass og total kapasitet ut fra væskenivået i en liggende eller stående sylinder eller en rektangulær tank. Sammenlign liter og gallon.",
+      },
+      pl: {
+        name: "Kalkulator objętości zbiornika",
+        description:
+          "Oblicz objętość cieczy, wolną przestrzeń i całkowitą pojemność na podstawie poziomu cieczy w poziomym lub pionowym walcu albo zbiorniku prostokątnym. Porównaj litry i galony.",
+      },
+      pt: {
+        name: "Calculadora de volume de tanque",
+        description:
+          "Calcule volume de líquido, espaço restante e capacidade total pela profundidade em um cilindro horizontal, vertical ou tanque retangular. Compare litros e galões.",
+      },
+      ru: {
+        name: "Калькулятор объёма резервуара",
+        description:
+          "Рассчитайте объём жидкости, свободное пространство и полную вместимость по уровню жидкости в горизонтальном или вертикальном цилиндре либо прямоугольном резервуаре. Сравните литры и галлоны.",
+      },
+      sv: {
+        name: "Beräkna tankvolym",
+        description:
+          "Beräkna vätskevolym, ledigt utrymme och total kapacitet utifrån vätskenivån i en liggande eller stående cylinder eller en rektangulär tank. Jämför liter och gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตรถัง",
+        description:
+          "หาปริมาตรของเหลว พื้นที่คงเหลือ และความจุรวมจากระดับของเหลวในถังทรงกระบอกแนวนอน แนวตั้ง หรือถังทรงสี่เหลี่ยม เปรียบเทียบลิตรและแกลลอน",
+      },
+      tr: {
+        name: "Tank Hacmi Hesaplayıcı",
+        description:
+          "Yatay silindir, dikey silindir veya dikdörtgen tankın dolum derinliğinden sıvı hacmini, kalan boşluğu ve toplam kapasiteyi bulun. Litre ve galonları karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính thể tích bồn",
+        description:
+          "Tính thể tích chất lỏng, phần còn trống và dung tích toàn phần từ độ sâu chất lỏng trong bồn hình trụ ngang, trụ đứng hoặc hình hộp chữ nhật. So sánh lít và gallon.",
+      },
+      "zh-CN": {
+        name: "储罐容积计算器",
+        description:
+          "根据液位深度计算卧式圆柱、立式圆柱或长方体储罐的液体体积、剩余空间和总容积。比较升与加仑。",
+      },
+      "zh-TW": {
+        name: "儲槽容積計算機",
+        description:
+          "根據液位深度計算臥式圓柱、立式圓柱或長方體儲槽的液體體積、剩餘空間和總容積。比較公升與加侖。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "unit-converter",
+      "circle-calculator",
+      "density-calculator",
+    ],
+  },
+  {
     slug: "tcx-viewer",
     category: "geo",
     icon: "route",
@@ -271984,6 +272124,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["stopwatch", "timer", "percentage-calculator"],
+  },
+  "tank-volume-calculator": {
+    slug: "tank-volume-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "droplets",
+    tags: [
+      "tank volume calculator",
+      "horizontal cylinder",
+      "tank capacity",
+      "liquid level",
+      "partial fill",
+      "storage tank",
+      "water tank",
+      "gallons",
+      "liters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الخزان",
+        description:
+          "احسب حجم السائل والمساحة المتبقية والسعة الكلية من عمق التعبئة لخزان أسطواني أفقي أو رأسي أو مستطيل. قارن اللترات والغالونات.",
+      },
+      de: {
+        name: "Tankvolumen berechnen",
+        description:
+          "Berechnen Sie Flüssigkeitsvolumen, freien Raum und Gesamtvolumen anhand der Füllhöhe eines liegenden oder stehenden Zylinders oder eines rechteckigen Tanks. Vergleichen Sie Liter und Gallonen.",
+      },
+      en: {
+        name: "Tank Volume Calculator",
+        description:
+          "Find liquid volume, remaining space and total capacity from the fill depth of a horizontal cylinder, vertical cylinder or rectangular tank. Compare liters and gallons.",
+      },
+      es: {
+        name: "Calculadora de volumen de depósito",
+        description:
+          "Calcula volumen de líquido, espacio restante y capacidad total a partir de la profundidad en un cilindro horizontal, vertical o depósito rectangular. Compara litros y galones.",
+      },
+      fr: {
+        name: "Calculateur de volume de cuve",
+        description:
+          "Calculez le volume de liquide, l’espace restant et la capacité totale selon la profondeur dans un cylindre horizontal, vertical ou une cuve rectangulaire. Comparez litres et gallons.",
+      },
+      he: {
+        name: "מחשבון נפח מכל",
+        description:
+          "מצאו נפח נוזל, מקום שנותר וקיבולת כוללת מעומק המילוי של גליל אופקי, גליל אנכי או מכל מלבני. השוו ליטרים וגלונים.",
+      },
+      hi: {
+        name: "टैंक आयतन कैलकुलेटर",
+        description:
+          "क्षैतिज सिलिंडर, ऊर्ध्वाधर सिलिंडर या आयताकार टैंक की भराव गहराई से द्रव आयतन, खाली जगह और कुल क्षमता निकालें। लीटर और गैलन तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Volume Tangki",
+        description:
+          "Cari volume cairan, ruang tersisa, dan kapasitas total dari kedalaman isi tangki silinder horizontal, silinder vertikal, atau persegi panjang. Bandingkan liter dan galon.",
+      },
+      it: {
+        name: "Calcolatore volume serbatoio",
+        description:
+          "Trova volume del liquido, spazio rimanente e capacità totale dalla profondità in un cilindro orizzontale, verticale o serbatoio rettangolare. Confronta litri e galloni.",
+      },
+      ja: {
+        name: "タンク容量計算機",
+        description:
+          "横置き円筒、縦置き円筒、直方体タンクの液深から液体量、残り容量、総容量を求めます。リットルとガロンを比較できます。",
+      },
+      ko: {
+        name: "탱크 부피 계산기",
+        description:
+          "수평 원통, 수직 원통 또는 직육면체 탱크의 액체 깊이로 액체 부피, 남은 공간과 전체 용량을 구합니다. 리터와 갤런을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Isi Padu Tangki",
+        description:
+          "Cari isi padu cecair, ruang berbaki dan kapasiti keseluruhan daripada kedalaman isi tangki silinder mendatar, silinder menegak atau segi empat tepat. Bandingkan liter dan gelen.",
+      },
+      nl: {
+        name: "Tankinhoud berekenen",
+        description:
+          "Bereken vloeistofvolume, vrije ruimte en totale inhoud op basis van het vloeistofniveau in een horizontale of verticale cilinder of rechthoekige tank. Vergelijk liters en gallons.",
+      },
+      no: {
+        name: "Beregn tankvolum",
+        description:
+          "Beregn væskevolum, ledig plass og total kapasitet ut fra væskenivået i en liggende eller stående sylinder eller en rektangulær tank. Sammenlign liter og gallon.",
+      },
+      pl: {
+        name: "Kalkulator objętości zbiornika",
+        description:
+          "Oblicz objętość cieczy, wolną przestrzeń i całkowitą pojemność na podstawie poziomu cieczy w poziomym lub pionowym walcu albo zbiorniku prostokątnym. Porównaj litry i galony.",
+      },
+      pt: {
+        name: "Calculadora de volume de tanque",
+        description:
+          "Calcule volume de líquido, espaço restante e capacidade total pela profundidade em um cilindro horizontal, vertical ou tanque retangular. Compare litros e galões.",
+      },
+      ru: {
+        name: "Калькулятор объёма резервуара",
+        description:
+          "Рассчитайте объём жидкости, свободное пространство и полную вместимость по уровню жидкости в горизонтальном или вертикальном цилиндре либо прямоугольном резервуаре. Сравните литры и галлоны.",
+      },
+      sv: {
+        name: "Beräkna tankvolym",
+        description:
+          "Beräkna vätskevolym, ledigt utrymme och total kapacitet utifrån vätskenivån i en liggande eller stående cylinder eller en rektangulär tank. Jämför liter och gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตรถัง",
+        description:
+          "หาปริมาตรของเหลว พื้นที่คงเหลือ และความจุรวมจากระดับของเหลวในถังทรงกระบอกแนวนอน แนวตั้ง หรือถังทรงสี่เหลี่ยม เปรียบเทียบลิตรและแกลลอน",
+      },
+      tr: {
+        name: "Tank Hacmi Hesaplayıcı",
+        description:
+          "Yatay silindir, dikey silindir veya dikdörtgen tankın dolum derinliğinden sıvı hacmini, kalan boşluğu ve toplam kapasiteyi bulun. Litre ve galonları karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính thể tích bồn",
+        description:
+          "Tính thể tích chất lỏng, phần còn trống và dung tích toàn phần từ độ sâu chất lỏng trong bồn hình trụ ngang, trụ đứng hoặc hình hộp chữ nhật. So sánh lít và gallon.",
+      },
+      "zh-CN": {
+        name: "储罐容积计算器",
+        description:
+          "根据液位深度计算卧式圆柱、立式圆柱或长方体储罐的液体体积、剩余空间和总容积。比较升与加仑。",
+      },
+      "zh-TW": {
+        name: "儲槽容積計算機",
+        description:
+          "根據液位深度計算臥式圓柱、立式圓柱或長方體儲槽的液體體積、剩餘空間和總容積。比較公升與加侖。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "unit-converter",
+      "circle-calculator",
+      "density-calculator",
+    ],
   },
   "tcx-viewer": {
     slug: "tcx-viewer",

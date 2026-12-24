@@ -1190,6 +1190,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "symbol-picker": () => import("@tool/symbol-picker/page"),
   "syntax-tree-generator": () => import("@tool/syntax-tree-generator/page"),
   "tally-counter": () => import("@tool/tally-counter/page"),
+  "tank-volume-calculator": () => import("@tool/tank-volume-calculator/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
   "test-email-address-generator": () =>
     import("@tool/test-email-address-generator/page"),

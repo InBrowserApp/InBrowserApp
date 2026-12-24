@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de volume de cuve",
+  "description": "Calculez le volume de liquide, l’espace restant et la capacité totale selon la profondeur dans un cylindre horizontal, vertical ou une cuve rectangulaire. Comparez litres et gallons."
+}

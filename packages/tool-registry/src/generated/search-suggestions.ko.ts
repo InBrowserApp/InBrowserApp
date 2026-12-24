@@ -4768,6 +4768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tally-counter",
   },
   {
+    category: "math",
+    name: "탱크 부피 계산기",
+    slug: "tank-volume-calculator",
+  },
+  {
     category: "geo",
     name: "TCX 뷰어 및 GPX 변환기",
     slug: "tcx-viewer",

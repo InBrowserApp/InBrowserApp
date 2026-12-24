@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de volumen de depósito",
+  "description": "Calcula volumen de líquido, espacio restante y capacidad total a partir de la profundidad en un cilindro horizontal, vertical o depósito rectangular. Compara litros y galones."
+}
