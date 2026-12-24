@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Ukuran Ban",
+    slug: "tire-size-calculator",
+  },
+  {
     category: "developer",
     name: "Pencarian Perintah tldr",
     slug: "tldr",

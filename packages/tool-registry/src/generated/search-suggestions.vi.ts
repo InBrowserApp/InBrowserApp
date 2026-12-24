@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính kích thước lốp",
+    slug: "tire-size-calculator",
+  },
+  {
     category: "developer",
     name: "Tra cứu lệnh tldr",
     slug: "tldr",

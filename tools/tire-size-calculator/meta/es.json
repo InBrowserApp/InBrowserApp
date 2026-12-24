@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de medidas de neumáticos",
+  "description": "Compara dos medidas de neumáticos con un dibujo a escala. Comprueba diámetro, altura del flanco, circunferencia, cambio de altura libre y error estimado del velocímetro."
+}

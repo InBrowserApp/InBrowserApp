@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Saiz Tayar",
+    slug: "tire-size-calculator",
+  },
+  {
     category: "developer",
     name: "Carian Perintah tldr",
     slug: "tldr",

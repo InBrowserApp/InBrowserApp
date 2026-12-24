@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore misure pneumatici",
+  "description": "Confronta due misure di pneumatici con un disegno in scala. Verifica diametro, altezza della spalla, circonferenza, variazione dell’altezza da terra ed errore stimato del tachimetro."
+}

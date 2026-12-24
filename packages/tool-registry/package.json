@@ -968,6 +968,7 @@
     "@tool/timer": "workspace:*",
     "@tool/timing-diagram-editor": "workspace:*",
     "@tool/tip-calculator": "workspace:*",
+    "@tool/tire-size-calculator": "workspace:*",
     "@tool/tldr": "workspace:*",
     "@tool/toml-to-json-converter": "workspace:*",
     "@tool/toml-to-yaml-converter": "workspace:*",
