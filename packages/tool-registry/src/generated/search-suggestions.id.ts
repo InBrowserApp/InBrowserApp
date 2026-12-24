@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "habit-tracker",
   },
   {
+    category: "science",
+    name: "Kalkulator Waktu Paruh",
+    slug: "half-life-calculator",
+  },
+  {
     category: "network",
     name: "Penganalisis Jaringan HAR",
     slug: "har-analyzer",

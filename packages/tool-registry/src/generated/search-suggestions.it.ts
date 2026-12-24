@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "habit-tracker",
   },
   {
+    category: "science",
+    name: "Calcolatore del tempo di dimezzamento",
+    slug: "half-life-calculator",
+  },
+  {
     category: "network",
     name: "Analizzatore di rete HAR",
     slug: "har-analyzer",

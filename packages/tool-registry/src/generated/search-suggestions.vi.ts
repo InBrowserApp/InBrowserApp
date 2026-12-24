@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "habit-tracker",
   },
   {
+    category: "science",
+    name: "Máy tính chu kỳ bán rã",
+    slug: "half-life-calculator",
+  },
+  {
     category: "network",
     name: "Trình phân tích mạng HAR",
     slug: "har-analyzer",

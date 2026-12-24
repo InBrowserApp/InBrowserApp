@@ -52493,6 +52493,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "half-life-calculator",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "atom",
+    tags: [
+      "half-life calculator",
+      "half life",
+      "exponential decay",
+      "radioactive decay",
+      "decay constant",
+      "mean lifetime",
+      "remaining amount",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عمر النصف",
+        description:
+          "احسب عمر النصف أو الزمن المنقضي أو الكمية الابتدائية أو المتبقية للاضمحلال الأسي. قارن وحدات الزمن وشاهد ثابت الاضمحلال ومتوسط العمر.",
+      },
+      de: {
+        name: "Halbwertszeit-Rechner",
+        description:
+          "Berechne Halbwertszeit, verstrichene Zeit, Anfangs- oder Restmenge bei exponentiellem Zerfall. Vergleiche Zeiteinheiten und sieh Zerfallskonstante und mittlere Lebensdauer.",
+      },
+      en: {
+        name: "Half-Life Calculator",
+        description:
+          "Calculate half-life, elapsed time, initial amount or remaining amount for exponential decay. Compare time units and see the decay constant and mean lifetime.",
+      },
+      es: {
+        name: "Calculadora de semivida",
+        description:
+          "Calcula el periodo de semidesintegración, el tiempo transcurrido o la cantidad inicial o restante. Consulta también la constante de desintegración y la vida media.",
+      },
+      fr: {
+        name: "Calculateur de demi-vie",
+        description:
+          "Calculez la demi-vie, le temps écoulé, la quantité initiale ou restante pour une décroissance exponentielle. Comparez les unités de temps et consultez la constante de décroissance et la durée de vie moyenne.",
+      },
+      he: {
+        name: "מחשבון זמן מחצית חיים",
+        description:
+          "חשבו זמן מחצית חיים, זמן שחלף, כמות התחלתית או נותרת לדעיכה מעריכית. השוו יחידות זמן וצפו בקבוע הדעיכה ובזמן החיים הממוצע.",
+      },
+      hi: {
+        name: "अर्धायु कैलकुलेटर",
+        description:
+          "घातीय क्षय के लिए अर्धायु, बीता समय, प्रारंभिक या शेष मात्रा निकालें। समय इकाइयाँ तुलना करें और क्षय स्थिरांक व औसत जीवनकाल देखें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Paruh",
+        description:
+          "Hitung waktu paruh, waktu berlalu, jumlah awal, atau jumlah tersisa untuk peluruhan eksponensial. Bandingkan satuan waktu dan lihat konstanta peluruhan serta umur rata-rata.",
+      },
+      it: {
+        name: "Calcolatore del tempo di dimezzamento",
+        description:
+          "Calcola il tempo di dimezzamento, il tempo trascorso o la quantità iniziale o residua nel decadimento esponenziale. Trova anche la costante di decadimento e la vita media.",
+      },
+      ja: {
+        name: "半減期計算機",
+        description:
+          "指数減衰の半減期、経過時間、初期量または残存量を計算。時間単位を比較し、崩壊定数と平均寿命を確認できます。",
+      },
+      ko: {
+        name: "반감기 계산기",
+        description:
+          "지수 감소의 반감기, 경과 시간, 초기량 또는 잔여량을 계산합니다. 시간 단위를 비교하고 붕괴 상수와 평균 수명을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Separuh Hayat",
+        description:
+          "Kira separuh hayat, masa berlalu, jumlah awal atau jumlah berbaki bagi pereputan eksponen. Bandingkan unit masa dan lihat pemalar pereputan serta hayat purata.",
+      },
+      nl: {
+        name: "Halveringstijd berekenen",
+        description:
+          "Bereken halveringstijd, verstreken tijd, begin- of resterende hoeveelheid bij exponentieel verval. Vergelijk tijdseenheden en bekijk vervalconstante en gemiddelde levensduur.",
+      },
+      no: {
+        name: "Beregn halveringstid",
+        description:
+          "Beregn halveringstid, medgått tid, startmengde eller gjenstående mengde ved eksponentielt henfall. Sammenlign tidsenheter og se henfallskonstant og midlere levetid.",
+      },
+      pl: {
+        name: "Kalkulator czasu połowicznego rozpadu",
+        description:
+          "Oblicz czas połowicznego rozpadu, czas, ilość początkową lub pozostałą dla rozpadu wykładniczego. Porównaj jednostki czasu i sprawdź stałą rozpadu oraz średni czas życia.",
+      },
+      pt: {
+        name: "Calculadora de meia-vida",
+        description:
+          "Calcule meia-vida, tempo decorrido, quantidade inicial ou restante para decaimento exponencial. Compare unidades de tempo e veja a constante de decaimento e a vida média.",
+      },
+      ru: {
+        name: "Калькулятор периода полураспада",
+        description:
+          "Рассчитайте период полураспада, прошедшее время, начальное или оставшееся количество при экспоненциальном распаде. Сравните единицы времени, постоянную распада и среднее время жизни.",
+      },
+      sv: {
+        name: "Beräkna halveringstid",
+        description:
+          "Beräkna halveringstid, förfluten tid, startmängd eller återstående mängd vid exponentiellt sönderfall. Jämför tidsenheter och se sönderfallskonstant och medellivslängd.",
+      },
+      th: {
+        name: "เครื่องคำนวณครึ่งชีวิต",
+        description:
+          "คำนวณครึ่งชีวิต เวลาที่ผ่านไป ปริมาณเริ่มต้นหรือปริมาณคงเหลือของการสลายตัวแบบเอ็กซ์โพเนนเชียล เปรียบเทียบหน่วยเวลาและดูค่าคงตัวการสลายกับอายุเฉลี่ย",
+      },
+      tr: {
+        name: "Yarı Ömür Hesaplayıcı",
+        description:
+          "Üstel bozunma için yarı ömrü, geçen süreyi, başlangıç veya kalan miktarı hesaplayın. Zaman birimlerini karşılaştırın; bozunma sabitini ve ortalama ömrü görün.",
+      },
+      vi: {
+        name: "Máy tính chu kỳ bán rã",
+        description:
+          "Tính chu kỳ bán rã, thời gian đã qua, lượng ban đầu hoặc còn lại cho suy giảm hàm mũ. So sánh đơn vị thời gian và xem hằng số phân rã, thời gian sống trung bình.",
+      },
+      "zh-CN": {
+        name: "半衰期计算器",
+        description:
+          "计算指数衰减的半衰期、经过时间、初始量或剩余量。比较时间单位，并查看衰变常数和平均寿命。",
+      },
+      "zh-TW": {
+        name: "半衰期計算機",
+        description:
+          "計算指數衰減的半衰期、經過時間、初始量或剩餘量。比較時間單位，並查看衰變常數和平均壽命。",
+      },
+    },
+  },
+  {
     slug: "har-analyzer",
     category: "network",
     icon: "network",
