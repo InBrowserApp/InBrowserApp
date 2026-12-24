@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh tĩnh vào đây",
+  "privacy": "Ảnh ở lại trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "sampleName": "Apollo 11",
+  "loading": "Đang đọc ảnh…",
+  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 64 MiB, 12 megapixel và 8192 pixel mỗi cạnh.",
+  "amount": "Bán kính làm mờ",
+  "original": "Ảnh gốc",
+  "actual": "Kích thước thực",
+  "fit": "Vừa khung xem",
+  "reset": "Đặt lại",
+  "processing": "Đang làm mờ…",
+  "download": "Tải PNG đã làm mờ",
+  "saving": "Đang chuẩn bị PNG…",
+  "saveError": "Không thể tạo ảnh. Hãy thử tệp nhỏ hơn.",
+  "hint": "Hiệu ứng áp dụng cho toàn ảnh. Dùng hình phủ đặc để che thông tin riêng tư.",
+  "processed": "Đã làm mờ"
+}

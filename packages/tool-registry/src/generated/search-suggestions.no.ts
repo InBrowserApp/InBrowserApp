@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Gjør bildet uskarpt",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "KMI-kalkulator for voksne",
     slug: "bmi-calculator",

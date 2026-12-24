@@ -9662,6 +9662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "blur-image",
+    language: "ar",
+  },
+  {
+    slug: "blur-image",
+    language: "de",
+  },
+  {
+    slug: "blur-image",
+    language: "en",
+  },
+  {
+    slug: "blur-image",
+    language: "es",
+  },
+  {
+    slug: "blur-image",
+    language: "fr",
+  },
+  {
+    slug: "blur-image",
+    language: "he",
+  },
+  {
+    slug: "blur-image",
+    language: "hi",
+  },
+  {
+    slug: "blur-image",
+    language: "id",
+  },
+  {
+    slug: "blur-image",
+    language: "it",
+  },
+  {
+    slug: "blur-image",
+    language: "ja",
+  },
+  {
+    slug: "blur-image",
+    language: "ko",
+  },
+  {
+    slug: "blur-image",
+    language: "ms",
+  },
+  {
+    slug: "blur-image",
+    language: "nl",
+  },
+  {
+    slug: "blur-image",
+    language: "no",
+  },
+  {
+    slug: "blur-image",
+    language: "pl",
+  },
+  {
+    slug: "blur-image",
+    language: "pt",
+  },
+  {
+    slug: "blur-image",
+    language: "ru",
+  },
+  {
+    slug: "blur-image",
+    language: "sv",
+  },
+  {
+    slug: "blur-image",
+    language: "th",
+  },
+  {
+    slug: "blur-image",
+    language: "tr",
+  },
+  {
+    slug: "blur-image",
+    language: "vi",
+  },
+  {
+    slug: "blur-image",
+    language: "zh-CN",
+  },
+  {
+    slug: "blur-image",
+    language: "zh-TW",
+  },
+  {
     slug: "bmi-calculator",
     language: "ar",
   },

@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Gör bilden oskarp",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "BMI-kalkylator för vuxna",
     slug: "bmi-calculator",

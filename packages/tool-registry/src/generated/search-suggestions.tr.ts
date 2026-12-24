@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Görüntüyü Bulanıklaştırma",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "Yetişkinler için VKİ Hesaplayıcı",
     slug: "bmi-calculator",

@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "image",
+    name: "Buramkan Gambar",
+    slug: "blur-image",
+  },
+  {
     category: "math",
     name: "Kalkulator IMT Dewasa",
     slug: "bmi-calculator",

@@ -13662,6 +13662,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "blur-image",
+    category: "image",
+    icon: "droplets",
+    tags: [
+      "blur image",
+      "blur photo",
+      "blur picture",
+      "box blur",
+      "soften photo",
+      "blur radius",
+      "blurred background",
+    ],
+    locales: {
+      ar: {
+        name: "تمويه الصورة",
+        description:
+          "موّه صورة كاملة عبر الإنترنت واضبط نصف القطر بالبكسل وقارن بالأصل. احفظ PNG بالحجم الكامل مع الشفافية. تبقى الصورة في متصفحك.",
+      },
+      de: {
+        name: "Bild weichzeichnen",
+        description:
+          "Zeichne ein ganzes Foto online weich, passe den Radius in Pixeln an und vergleiche mit dem Original. Speichere ein PNG in voller Größe mit Transparenz im Browser.",
+      },
+      en: {
+        name: "Blur Image",
+        description:
+          "Blur a whole photo online, adjust the radius in pixels and compare with the original. Save a full-size PNG with transparency. Your image stays in your browser.",
+      },
+      es: {
+        name: "Desenfocar imagen",
+        description:
+          "Desenfoca una foto completa online, ajusta el radio en píxeles y compara con el original. Guarda un PNG a tamaño completo con transparencia. La imagen permanece en el navegador.",
+      },
+      fr: {
+        name: "Flouter une image",
+        description:
+          "Floutez une photo entière en ligne, réglez le rayon en pixels et comparez avec l’original. Enregistrez un PNG pleine taille avec transparence. Votre image reste dans le navigateur.",
+      },
+      he: {
+        name: "טשטוש תמונה",
+        description:
+          "טשטשו תמונה שלמה באופן מקוון, כוונו רדיוס בפיקסלים והשוו למקור. שמרו PNG בגודל מלא עם שקיפות. התמונה נשארת בדפדפן.",
+      },
+      hi: {
+        name: "इमेज ब्लर करें",
+        description:
+          "पूरी फ़ोटो ऑनलाइन ब्लर करें, पिक्सल में रेडियस बदलें और मूल से तुलना करें। पारदर्शिता सहित पूरे आकार का PNG सहेजें। इमेज ब्राउज़र में रहती है।",
+      },
+      id: {
+        name: "Buramkan Gambar",
+        description:
+          "Buramkan seluruh foto secara online, atur radius dalam piksel dan bandingkan dengan aslinya. Simpan PNG ukuran penuh dengan transparansi. Gambar tetap di browser.",
+      },
+      it: {
+        name: "Sfocare un’immagine",
+        description:
+          "Sfoca un’intera foto online, regola il raggio in pixel e confrontala con l’originale. Salva un PNG a dimensioni originali con trasparenza. L’immagine resta nel browser.",
+      },
+      ja: {
+        name: "画像をぼかす",
+        description:
+          "写真全体をオンラインでぼかし、半径をピクセル単位で調整して元画像と比較。透明度付きの原寸PNGを保存できます。",
+      },
+      ko: {
+        name: "이미지 흐리게 하기",
+        description:
+          "사진 전체를 흐리게 하고 반경을 픽셀 단위로 조절해 원본과 비교하세요. 투명도가 유지된 원본 크기 PNG를 저장합니다.",
+      },
+      ms: {
+        name: "Kaburkan Imej",
+        description:
+          "Kaburkan seluruh foto dalam talian, laraskan jejari dalam piksel dan bandingkan dengan asal. Simpan PNG saiz penuh dengan ketelusan. Imej kekal dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeelding vervagen",
+        description:
+          "Vervaag een hele foto online, pas de straal in pixels aan en vergelijk met het origineel. Sla een PNG op volledige grootte met transparantie op in je browser.",
+      },
+      no: {
+        name: "Gjør bildet uskarpt",
+        description:
+          "Slør hele bildet på nett, juster radius i piksler og sammenlign med originalen. Lagre en PNG i full størrelse med gjennomsiktighet i nettleseren.",
+      },
+      pl: {
+        name: "Rozmyj obraz",
+        description:
+          "Rozmyj całe zdjęcie online, ustaw promień w pikselach i porównaj z oryginałem. Zapisz PNG w pełnym rozmiarze z przezroczystością w przeglądarce.",
+      },
+      pt: {
+        name: "Desfocar imagem",
+        description:
+          "Desfoque uma foto inteira online, ajuste o raio em pixels e compare com o original. Salve um PNG em tamanho integral com transparência. Sua imagem permanece no navegador.",
+      },
+      ru: {
+        name: "Размытие изображения",
+        description:
+          "Размойте фотографию целиком онлайн, настройте радиус в пикселях и сравните с оригиналом. Сохраните PNG полного размера с прозрачностью в браузере.",
+      },
+      sv: {
+        name: "Gör bilden oskarp",
+        description:
+          "Gör ett helt foto oskarpt online, justera radien i pixlar och jämför med originalet. Spara en PNG i full storlek med transparens i webbläsaren.",
+      },
+      th: {
+        name: "เบลอภาพ",
+        description:
+          "เบลอภาพทั้งภาพออนไลน์ ปรับรัศมีเป็นพิกเซลและเปรียบเทียบกับต้นฉบับ บันทึก PNG ขนาดเต็มพร้อมความโปร่งใส ภาพอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görüntüyü Bulanıklaştırma",
+        description:
+          "Bir fotoğrafın tamamını çevrimiçi bulanıklaştırın, yarıçapı piksel olarak ayarlayın ve orijinalle karşılaştırın. Saydamlığı koruyan tam boyutlu PNG kaydedin. Görüntünüz tarayıcıda kalır.",
+      },
+      vi: {
+        name: "Làm mờ ảnh",
+        description:
+          "Làm mờ toàn bộ ảnh trực tuyến, điều chỉnh bán kính theo pixel và so sánh với ảnh gốc. Lưu PNG kích thước gốc có độ trong suốt; ảnh ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片模糊工具",
+        description:
+          "在线模糊整张照片，以像素调整半径并与原图比较。保存保留透明度的原尺寸 PNG，图片留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "圖片模糊工具",
+        description:
+          "在線上模糊整張相片，以像素調整半徑並與原圖比較。儲存保留透明度的原尺寸 PNG，圖片留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "bmi-calculator",
     category: "math",
     icon: "scale",
