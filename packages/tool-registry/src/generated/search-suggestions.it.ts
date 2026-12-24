@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Migliora schermate",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Oscuramento di screenshot in blocco",
     slug: "screenshot-redactor",
   },

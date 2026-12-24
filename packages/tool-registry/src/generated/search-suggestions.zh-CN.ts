@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "截图美化工具",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "截图批量脱敏工具",
     slug: "screenshot-redactor",
   },

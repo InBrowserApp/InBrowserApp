@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Mejorar capturas de pantalla",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Oculta datos en capturas de pantalla por lotes",
     slug: "screenshot-redactor",
   },

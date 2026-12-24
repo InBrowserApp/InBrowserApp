@@ -888,6 +888,7 @@
     "@tool/scientific-notation-converter": "workspace:*",
     "@tool/screen-recorder": "workspace:*",
     "@tool/screen-size-ppi-calculator": "workspace:*",
+    "@tool/screenshot-beautifier": "workspace:*",
     "@tool/screenshot-redactor": "workspace:*",
     "@tool/screenshot-stitcher": "workspace:*",
     "@tool/scrypt-key-derivation": "workspace:*",

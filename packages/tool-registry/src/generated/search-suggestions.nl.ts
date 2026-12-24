@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Screenshot opmaken",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Schermafbeeldingen in bulk afschermen",
     slug: "screenshot-redactor",
   },

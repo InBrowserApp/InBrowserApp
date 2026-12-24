@@ -81054,6 +81054,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "screenshot-beautifier",
+    language: "ar",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "de",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "en",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "es",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "fr",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "he",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "hi",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "id",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "it",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "ja",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "ko",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "ms",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "nl",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "no",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "pl",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "pt",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "ru",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "sv",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "th",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "tr",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "vi",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "screenshot-beautifier",
+    language: "zh-TW",
+  },
+  {
     slug: "screenshot-redactor",
     language: "ar",
   },

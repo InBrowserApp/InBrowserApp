@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Percantik Tangkapan Layar",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Tutup Informasi di Banyak Tangkapan Layar",
     slug: "screenshot-redactor",
   },

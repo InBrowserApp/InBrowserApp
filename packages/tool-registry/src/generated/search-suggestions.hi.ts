@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "स्क्रीनशॉट सुंदर बनाएँ",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "कई स्क्रीनशॉट में निजी जानकारी छिपाएँ",
     slug: "screenshot-redactor",
   },

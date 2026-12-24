@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Оформление скриншота",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "Пакетное скрытие данных на скриншотах",
     slug: "screenshot-redactor",
   },

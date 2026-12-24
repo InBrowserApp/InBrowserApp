@@ -4409,6 +4409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "עיצוב צילומי מסך",
+    slug: "screenshot-beautifier",
+  },
+  {
+    category: "image",
     name: "הסתרת מידע בכמה צילומי מסך בבת אחת",
     slug: "screenshot-redactor",
   },
