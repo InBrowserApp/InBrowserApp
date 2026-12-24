@@ -1,3 +1,4 @@
+import { normalizeDigits } from "@workspace/ui/lib/file-size-input"
 import Decimal from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
@@ -8,7 +9,7 @@ export const example = {
   speedUnit: "km/h",
   unit: "mm",
 }
-export const dimensions = [
+const dimensions = [
   "width",
   "sidewall",
   "rim",
@@ -18,11 +19,21 @@ export const dimensions = [
 const D = Decimal.clone({ precision: 48 })
 const pi = D.acos(-1)
 function tire(text: string) {
+  const code = normalizeDigits(text).replace(/[०-९๐-๙]/g, (d) =>
+    String("०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙".indexOf(d) % 10)
+  )
   const match =
-    /^(?:P|LT)?\s*([1-4]\d\d)\s*\/\s*([1-9]\d)\s*Z?R\s*([1-3]\d)(?:\s*\d{2,3}(?:\/\d{2,3})?[A-Z])?$/i.exec(
-      text.trim()
+    /^(?:P|LT)?\s*([1-4]\d\d)\s*\/\s*([1-9]\d)\s*Z?R\s*([1-3]\d)C?(.*)$/i.exec(
+      code
     )
   if (!match) return
+  // Common service descriptions and XL markings do not affect nominal dimensions.
+  const suffix = match[4]!.trim()
+  if (
+    suffix &&
+    !/^(?:\d{2,3}(?:\/\d{2,3})?[A-Z]|\(\d{2,3}Y\))?(?:\s*XL)?$/i.test(suffix)
+  )
+    return
   const width = new D(match[1]!)
   const sidewall = width.times(match[2]!).div(100)
   const rim = new D(match[3]!).times(25.4)

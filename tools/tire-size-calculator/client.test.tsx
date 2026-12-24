@@ -91,3 +91,31 @@ test("isolates clipboard units for right-to-left paragraphs", () => {
     expect.stringContaining("\u2066205/55 R16\u2069")
   )
 })
+test("keeps geometry independent of service markings and local digits", () => {
+  for (const replacement of [
+    "225/45R17 94W XL",
+    "225/45 ZR17 (94Y)",
+    "225/45R17C 109/107T",
+    "٢٢٥/٤٥ R١٧",
+    "２２５／４５Ｒ１７",
+    "२२५/४५ R१७",
+    "๒๒๕/๔๕ R๑๗",
+  ]) {
+    expect(calculate({ ...example, replacement }, "en").result?.change).toBe(
+      "+2.4 mm (+0.38%)"
+    )
+  }
+})
+test("omits a blank speed but copies a stopped vehicle reading", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="en" messages={m} />)
+  for (const value of ["", " 0 "]) {
+    fireEvent.change(screen.getByLabelText(m.speed), { target: { value } })
+    fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  }
+  expect(writeText.mock.calls[0]![0]).not.toContain(m.actual)
+  expect(writeText.mock.calls[1]![0]).toContain(
+    "Speedometer reading: 0 km/h\nEstimated actual speed: 0 km/h"
+  )
+})

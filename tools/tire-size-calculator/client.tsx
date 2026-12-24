@@ -27,33 +27,32 @@ export default function TireSizeCalculator({
   const id = useId()
   const { errors, result } = calculate(input, lang)
   const empty = !input.original && !input.replacement && !input.speed
-  const ltr = (text: string) =>
-    lang === "he" || lang === "ar" ? "\u2066" + text + "\u2069" : text
-  const lines = result
-    ? [
-        ...sizes.map(
-          (key, i) =>
-            m[key] +
-            ": " +
-            ltr(input[key].trim()) +
-            "\n" +
-            result.rows
-              .map((row) => m[row.key] + ": " + ltr(row.values[i]!))
-              .join("\n")
-        ),
-        m.change + ": " + ltr(result.change),
-        m.clearance + ": " + ltr(result.clearance),
-      ]
-    : []
-  if (result?.actual)
+  function line(label: string, value: string) {
+    const rtl = lang === "he" || lang === "ar"
+    return label + ": " + (rtl ? "\u2066" + value + "\u2069" : value)
+  }
+  const lines: string[] = []
+  if (result) {
+    sizes.forEach((key, i) => {
+      lines.push(line(m[key], input[key].trim()))
+      for (const row of result.rows)
+        lines.push(line(m[row.key], row.values[i]!))
+    })
     lines.push(
-      m.speed + ": " + ltr(input.speed + " " + input.speedUnit),
-      m.actual + ": " + ltr(result.actual)
+      line(m.change, result.change),
+      line(m.clearance, result.clearance)
     )
+    if (result.actual)
+      lines.push(
+        line(m.speed, input.speed.trim() + " " + input.speedUnit),
+        line(m.actual, result.actual)
+      )
+  }
   const copy = lines.join("\n")
   function units(k: "unit" | "speedUnit") {
     return (
       <select
+        disabled={!ready}
         dir="ltr"
         aria-label={k === "unit" ? m.units : m.speedUnit}
         className="h-11 shrink-0 rounded-md border border-input bg-background px-2 text-base dark:scheme-dark"
@@ -83,7 +82,7 @@ export default function TireSizeCalculator({
             autoComplete="off"
             spellCheck={false}
             inputMode={speed ? "decimal" : "text"}
-            placeholder={example[k]}
+            placeholder={speed ? undefined : example[k]}
             value={input[k]}
             onChange={(e) =>
               set({
