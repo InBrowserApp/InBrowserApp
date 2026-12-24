@@ -1,3 +1,4 @@
+import { inspect, maxBytes } from "@workspace/raster-image/gif-inspect"
 import {
   createFrameRenderer,
   readAnimation,
@@ -17,19 +18,14 @@ export type Reply =
   | { kind: "invalid" | "limit" | "failed" }
 
 export async function reverseGif({ file, bounce }: Request): Promise<Reply> {
-  if (file.size > 25_000_000) return { kind: "limit" }
+  if (file.size > maxBytes) return { kind: "limit" }
   const buffer = await file.arrayBuffer()
-  const header = String.fromCharCode(...new Uint8Array(buffer).subarray(0, 6))
-  if (header !== "GIF89a" && header !== "GIF87a") return { kind: "invalid" }
+  // The decoder can silently accept incomplete frames in truncated files.
+  const source = inspect(new Uint8Array(buffer), 20_000_000)
+  if (typeof source === "string") return { kind: source }
   const input = await readAnimation(buffer, "gif").catch(() => null)
-  if (!input) return { kind: "invalid" }
-  const { width, height, count, plays } = input
-  if (
-    count > 500 ||
-    Math.max(width, height) > 4096 ||
-    width * height * count > 20_000_000
-  )
-    return { kind: "limit" }
+  if (input?.count !== source.frames.length) return { kind: "invalid" }
+  const { width, height, plays } = input
   // Store full snapshots in source order so frame disposal has already been applied.
   const frames: { rgba: Uint8ClampedArray; delay: number }[] = []
   const renderer = createFrameRenderer(input)

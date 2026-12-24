@@ -72,7 +72,7 @@ test("cancels, retries and ignores stale replies after a mode change", () => {
   expect(screen.getByRole("link").getAttribute("download")).toBe(
     "demo-boomerang.gif"
   )
-  expect(screen.getByText(m.loop)).toBeTruthy()
+  expect(screen.getByRole("status").textContent).toContain(m.loop)
 })
 test("allows choosing a mode first and handles failures without a stale download", () => {
   const pick = setup()

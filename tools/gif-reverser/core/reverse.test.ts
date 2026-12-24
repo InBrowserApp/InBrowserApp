@@ -13,7 +13,38 @@ vi.mock("@workspace/raster-image/animation-frames", () => ({
 vi.mock("@workspace/raster-image/gif-encoder", () => ({
   createGifEncoder: vi.fn(),
 }))
-const file = new File(["GIF89a"], "sample.gif")
+const image = [44, 0, 0, 0, 0, 1, 0, 1, 0, 0, 2, 2, 68, 1, 0]
+function sample(side: number) {
+  const lo = side & 255,
+    hi = side >> 8
+  return new File(
+    [
+      "GIF89a",
+      Uint8Array.of(
+        lo,
+        hi,
+        lo,
+        hi,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        255,
+        255,
+        255,
+        ...image,
+        ...image,
+        ...image,
+        ...image,
+        59
+      ),
+    ],
+    "sample.gif"
+  )
+}
+const file = sample(1)
 const input = {
   width: 12,
   height: 8,
@@ -30,16 +61,15 @@ test("checks file and decoded limits before allocating full frames", async () =>
   const run = (file: File) => reverseGif({ file, bounce: false })
   expect(await run({ size: 25_000_001 } as File)).toEqual({ kind: "limit" })
   expect(await run(new File(["bad"], "a.gif"))).toEqual({ kind: "invalid" })
+  expect(await run(sample(2500))).toEqual({ kind: "limit" })
+  expect(await run(new File([file.slice(0, -6)], "cut.gif"))).toEqual({
+    kind: "invalid",
+  })
+  expect(readAnimation).not.toHaveBeenCalled()
   vi.mocked(readAnimation).mockRejectedValueOnce(new Error())
-  expect(await run(new File(["GIF87a"], "a.gif"))).toEqual({ kind: "invalid" })
-  for (const info of [
-    { width: 4097 },
-    { count: 501 },
-    { width: 1000, height: 1000, count: 21 },
-  ]) {
-    vi.mocked(readAnimation).mockResolvedValueOnce({ ...input, ...info })
-    expect(await run(file)).toEqual({ kind: "limit" })
-  }
+  expect(await run(file)).toEqual({ kind: "invalid" })
+  vi.mocked(readAnimation).mockResolvedValueOnce({ ...input, count: 3 })
+  expect(await run(file)).toEqual({ kind: "invalid" })
   expect(createFrameRenderer).not.toHaveBeenCalled()
 })
 test.each([true, false])(

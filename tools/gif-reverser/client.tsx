@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from "react"
+import { useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Preview } from "@workspace/ui/components/tool/animation-maker/preview"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Film, LoaderCircle, Rewind, ArrowLeftRight } from "@workspace/ui/icons"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import type { Request, Reply } from "./core/reverse"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -19,33 +20,14 @@ export default function GifReverser({
   const [reply, setReply] = useState<
     Reply | { kind: "working" | "cancelled" }
   >()
-  const worker = useRef<Worker | null>(null)
-  function stop() {
-    worker.current?.terminate()
-    worker.current = null
-  }
-  useEffect(() => stop, [])
+  const task = useWorkerTask<Request, Reply>(
+    () =>
+      new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
+  )
   function run(file: File, bounce: boolean) {
-    stop()
     setFile(file)
     setReply({ kind: "working" })
-    try {
-      const job = new Worker(new URL("./worker.ts", import.meta.url), {
-        type: "module",
-      })
-      worker.current = job
-      function finish(value: Reply) {
-        if (worker.current !== job) return
-        stop()
-        setReply(value)
-      }
-      job.onmessage = ({ data }: MessageEvent<Reply>) => finish(data)
-      job.onerror = job.onmessageerror = () => finish({ kind: "failed" })
-      job.postMessage({ file, bounce } satisfies Request)
-    } catch {
-      stop()
-      setReply({ kind: "failed" })
-    }
+    task.run({ file, bounce }, setReply, () => setReply({ kind: "failed" }))
   }
   const status = reply?.kind
   return (
@@ -60,7 +42,11 @@ export default function GifReverser({
         onFile={(f) => run(f, bounce)}
       />
       <div
-        className={file ? "grid min-w-0 items-start gap-4 md:grid-cols-2" : ""}
+        className={
+          status === "done" || status === "working"
+            ? "grid min-w-0 items-start gap-4 md:grid-cols-2"
+            : ""
+        }
       >
         <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4">
           <h2 className="font-medium">{m.mode}</h2>
@@ -86,30 +72,36 @@ export default function GifReverser({
             })}
           </div>
           <p className="text-sm text-muted-foreground">{m.hint}</p>
-          {reply?.kind === "done" && (
-            <p className="flex justify-between gap-2 border-t pt-3 text-sm">
-              {m.frames}
-              <bdi className="font-medium">
-                {reply.count.toLocaleString(lang)}
-              </bdi>
-            </p>
-          )}
-          {status === "working" && (
-            <div className="flex flex-wrap items-center gap-2">
-              <span role="status" className="flex items-center gap-2 text-sm">
+          <div role="status" className="empty:sr-only">
+            {reply?.kind === "done" && (
+              <>
+                <span className="sr-only">{bounce ? m.loop : m.preview}</span>
+                <p className="flex justify-between gap-2 border-t pt-3 text-sm">
+                  {m.frames}
+                  <bdi className="font-medium">
+                    {reply.count.toLocaleString(lang)}
+                  </bdi>
+                </p>
+              </>
+            )}
+            {status === "working" && (
+              <span className="flex items-center gap-2 text-sm">
                 <LoaderCircle className="size-4 motion-safe:animate-spin" />
                 {m.working}
               </span>
-              <Button
-                variant="outline"
-                onClick={() => {
-                  stop()
-                  setReply({ kind: "cancelled" })
-                }}
-              >
-                {m.cancel}
-              </Button>
-            </div>
+            )}
+          </div>
+          {status === "working" && (
+            <Button
+              className="justify-self-start"
+              variant="outline"
+              onClick={() => {
+                task.cancel()
+                setReply({ kind: "cancelled" })
+              }}
+            >
+              {m.cancel}
+            </Button>
           )}
           {(status === "invalid" ||
             status === "limit" ||

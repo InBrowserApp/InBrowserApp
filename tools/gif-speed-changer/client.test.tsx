@@ -8,7 +8,8 @@ import {
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Tool from "./client"
-import { inspect, maxBytes, retime, timing } from "./core/timing"
+import { inspect, maxBytes } from "@workspace/raster-image/gif-inspect"
+import { retime, timing } from "./core/timing"
 import m from "./messages/en.json"
 
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
