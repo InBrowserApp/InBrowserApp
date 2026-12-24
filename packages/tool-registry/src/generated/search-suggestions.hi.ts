@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "batch-image-converter",
   },
   {
+    category: "science",
+    name: "बैटरी रनटाइम कैलकुलेटर",
+    slug: "battery-runtime-calculator",
+  },
+  {
     category: "crypto",
     name: "Bcrypt पासवर्ड हैश जनरेटर",
     slug: "bcrypt-hash-password",

@@ -95,6 +95,7 @@
     "@tool/basketball-tactics-board": "workspace:*",
     "@tool/batch-file-renamer": "workspace:*",
     "@tool/batch-image-converter": "workspace:*",
+    "@tool/battery-runtime-calculator": "workspace:*",
     "@tool/bcrypt-hash-password": "workspace:*",
     "@tool/bcrypt-hash-password-verifier": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",

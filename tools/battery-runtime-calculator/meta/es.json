@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de autonomía de batería",
+  "description": "Estima cuánto durará una batería o estación de energía. Usa Wh, kWh, Ah o mAh con potencia o corriente media y ajusta la capacidad utilizable."
+}

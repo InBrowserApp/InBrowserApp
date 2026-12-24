@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’autonomie de batterie",
+  "description": "Estimez l’autonomie d’une batterie ou station d’énergie. Utilisez Wh, kWh, Ah ou mAh avec la puissance ou le courant moyen et ajustez la capacité utilisable."
+}

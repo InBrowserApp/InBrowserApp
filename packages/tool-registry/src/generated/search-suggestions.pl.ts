@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "batch-image-converter",
   },
   {
+    category: "science",
+    name: "Kalkulator czasu pracy akumulatora",
+    slug: "battery-runtime-calculator",
+  },
+  {
     category: "crypto",
     name: "Generator hashów haseł bcrypt",
     slug: "bcrypt-hash-password",

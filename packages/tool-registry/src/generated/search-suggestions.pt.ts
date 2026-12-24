@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "batch-image-converter",
   },
   {
+    category: "science",
+    name: "Calculadora de autonomia de bateria",
+    slug: "battery-runtime-calculator",
+  },
+  {
     category: "crypto",
     name: "Gerador de Hash bcrypt de Senha",
     slug: "bcrypt-hash-password",

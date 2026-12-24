@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "batch-image-converter",
   },
   {
+    category: "science",
+    name: "배터리 사용 시간 계산기",
+    slug: "battery-runtime-calculator",
+  },
+  {
     category: "crypto",
     name: "Bcrypt 비밀번호 해시 생성기",
     slug: "bcrypt-hash-password",

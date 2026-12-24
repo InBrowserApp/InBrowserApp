@@ -8098,6 +8098,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "battery-runtime-calculator",
+    language: "ar",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "de",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "en",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "es",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "fr",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "he",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "hi",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "id",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "it",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "ja",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "ko",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "ms",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "nl",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "no",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "pl",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "pt",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "ru",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "sv",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "th",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "tr",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "vi",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "battery-runtime-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bcrypt-hash-password",
     language: "ar",
   },

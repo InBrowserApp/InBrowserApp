@@ -1,0 +1,4 @@
+{
+  "name": "Battery Runtime Calculator",
+  "description": "Estimate how long a battery or power station will last. Use Wh, kWh, Ah or mAh with average power or current and adjust for usable capacity."
+}
