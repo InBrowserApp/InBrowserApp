@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator Kecondongan Bumbung",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Perancang Susun Atur Bilik",
     slug: "room-layout-planner",

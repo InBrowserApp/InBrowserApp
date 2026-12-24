@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "math",
+    name: "Calcolatore pendenza tetto",
+    slug: "roof-pitch-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planner per la disposizione dei mobili",
     slug: "room-layout-planner",

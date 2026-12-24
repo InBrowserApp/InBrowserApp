@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore pendenza tetto",
+  "description": "Converti dislivello e distanza orizzontale del tetto in pendenza su 12, gradi e percentuale. Trova la lunghezza del puntone e stima la superficie inclinata dalla proiezione orizzontale."
+}

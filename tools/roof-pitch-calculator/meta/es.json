@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de pendiente de tejado",
+  "description": "Convierte el desnivel y la distancia horizontal del tejado en pendiente sobre 12, grados y porcentaje. Calcula la longitud del cabio y estima el área inclinada a partir de la superficie horizontal."
+}

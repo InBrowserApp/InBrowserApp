@@ -76822,6 +76822,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roof-pitch-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "de",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "en",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "es",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "he",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "id",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "it",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "no",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "th",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roof-pitch-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "room-layout-planner",
     language: "ar",
   },
