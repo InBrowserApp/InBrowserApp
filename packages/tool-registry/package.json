@@ -796,6 +796,7 @@
     "@tool/printer-test-page-generator": "workspace:*",
     "@tool/probability-distribution-calculator": "workspace:*",
     "@tool/projectile-motion-calculator": "workspace:*",
+    "@tool/projector-throw-distance-calculator": "workspace:*",
     "@tool/prorated-rent-calculator": "workspace:*",
     "@tool/protect-pdf": "workspace:*",
     "@tool/psd-viewer": "workspace:*",

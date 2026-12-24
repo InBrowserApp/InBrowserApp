@@ -976,6 +976,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/probability-distribution-calculator/page"),
   "projectile-motion-calculator": () =>
     import("@tool/projectile-motion-calculator/page"),
+  "projector-throw-distance-calculator": () =>
+    import("@tool/projector-throw-distance-calculator/page"),
   "prorated-rent-calculator": () =>
     import("@tool/prorated-rent-calculator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),

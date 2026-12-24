@@ -185,6 +185,7 @@ export {
   Pencil,
   Presentation,
   Printer,
+  Projector,
   Quote,
   RefreshCcw,
   RectangleHorizontal,

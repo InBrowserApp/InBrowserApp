@@ -3948,6 +3948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "projectile-motion-calculator",
   },
   {
+    category: "device",
+    name: "प्रोजेक्टर थ्रो दूरी कैलकुलेटर",
+    slug: "projector-throw-distance-calculator",
+  },
+  {
     category: "finance",
     name: "आनुपातिक किराया कैलकुलेटर",
     slug: "prorated-rent-calculator",

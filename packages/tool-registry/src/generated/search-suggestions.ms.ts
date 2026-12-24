@@ -3948,6 +3948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "projectile-motion-calculator",
   },
   {
+    category: "device",
+    name: "Kalkulator Jarak Tayangan Projektor",
+    slug: "projector-throw-distance-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Sewa Prorata",
     slug: "prorated-rent-calculator",
