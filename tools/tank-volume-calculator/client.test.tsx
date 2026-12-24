@@ -89,6 +89,12 @@ test("changes the level, tank and units and copies a labeled result", () => {
   const selects = screen.getAllByRole("combobox")
   change(screen.getByRole("slider"), "50")
   expect(screen.getByText("50%")).toBeTruthy()
+  const length = screen.getByLabelText("Length (cm)")
+  change(length, "")
+  expect(screen.getByRole("slider").getAttribute("aria-valuetext")).toBe(
+    "100 cm"
+  )
+  change(length, "300")
   change(selects[0]!, "vertical")
   expect(
     screen.getByText("3,141.59265 L", { selector: "output bdi" })
@@ -114,4 +120,26 @@ test("changes the level, tank and units and copies a labeled result", () => {
   vi.advanceTimersToNextFrame()
   expect(document.activeElement).toBe(screen.getByLabelText("Diameter (cm)"))
   expect(screen.getByText("19.55%")).toBeTruthy()
+})
+test("retains small segment precision at the input length limits", () => {
+  const volume = run({
+    diameter: "100000000000000000000000",
+    depth: "0.00000000000000000000000001",
+  }).result!.liquid
+  expect(Number(volume)).toBe(1.26491106e-28)
+})
+test("keeps RTL clipboard measurements and inequalities together", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="he" messages={m} />)
+  fireEvent.change(screen.getByLabelText("Liquid depth (cm)"), {
+    target: { value: "0.000001" },
+  })
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u20660.000001 cm\u2069")
+  )
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u2066< 0.01%\u2069")
+  )
 })

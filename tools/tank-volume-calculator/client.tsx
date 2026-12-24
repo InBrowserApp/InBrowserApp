@@ -79,11 +79,16 @@ export default function TankVolumeCalculator({
   const rows = ["liquid", "space", "capacity", "percent"] as const
   const value = (k: (typeof rows)[number]) =>
     result![k] + (k === "percent" ? "" : " " + unit(input.output))
+  function line(title: string, text: string) {
+    const measurement =
+      lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
+    return title + " · " + measurement
+  }
   const copy = result
     ? [
         m[input.shape],
-        ...fields.map((k) => m[k] + " · " + input[k] + " " + input.unit),
-        ...rows.map((k) => m[k] + " · " + value(k)),
+        ...fields.map((k) => line(m[k], input[k] + " " + input.unit)),
+        ...rows.map((k) => line(m[k], value(k))),
       ].join("\n")
     : ""
   function choice(
@@ -95,6 +100,7 @@ export default function TankVolumeCalculator({
       <label className={label}>
         {title}
         <select
+          disabled={!ready}
           className={select}
           value={input[key]}
           onChange={(e) => set({ ...input, [key]: e.target.value })}
@@ -178,7 +184,11 @@ export default function TankVolumeCalculator({
             max="100"
             step="1"
             value={Math.round(level * 100)}
-            aria-valuetext={result ? input.depth + " " + input.unit : undefined}
+            aria-valuetext={
+              max && input.depth.trim() && !errors.depth
+                ? input.depth + " " + input.unit
+                : m.empty
+            }
             onChange={(e) =>
               set({
                 ...input,
@@ -209,7 +219,7 @@ export default function TankVolumeCalculator({
                 aria-label={m.liquid}
                 className="text-2xl font-semibold tabular-nums"
               >
-                <bdi>{value("liquid")}</bdi>
+                <bdi dir="ltr">{value("liquid")}</bdi>
               </output>
             </div>
             <dl className="grid divide-y">
@@ -217,7 +227,7 @@ export default function TankVolumeCalculator({
                 <div key={k} className={bar + " py-2"}>
                   <dt className="text-sm">{m[k]}</dt>
                   <dd className="font-medium tabular-nums">
-                    <bdi>{value(k)}</bdi>
+                    <bdi dir="ltr">{value(k)}</bdi>
                   </dd>
                 </div>
               ))}
@@ -226,9 +236,7 @@ export default function TankVolumeCalculator({
         ) : !Object.keys(errors).length ? (
           <p className="text-sm">{m.empty}</p>
         ) : null}
-        <fieldset disabled={!ready} className="min-w-0">
-          {choice("output", m.volumeUnit, volumes)}
-        </fieldset>
+        {choice("output", m.volumeUnit, volumes)}
       </section>
     </div>
   )

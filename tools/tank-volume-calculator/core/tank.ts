@@ -10,7 +10,7 @@ export const shapes = {
 export const lengths = { mm: 0.001, cm: 0.01, m: 1, in: 0.0254, ft: 0.3048 }
 export const volumes = { L: 1, "m³": 1000, us: 3.785411784, imperial: 4.54609 }
 export type Shape = keyof typeof shapes
-export type Field = (typeof shapes)[Shape][number]
+type Field = (typeof shapes)[Shape][number]
 type Input = Record<Field, string> & {
   shape: Shape
   unit: keyof typeof lengths
@@ -33,7 +33,8 @@ export const blank = {
   width: "",
   depth: "",
 }
-const D = Decimal.clone({ precision: 80 })
+// Leave guard digits for cancellation between the arc and triangle at very small depths.
+const D = Decimal.clone({ precision: 112 })
 const pi = D.acos(-1)
 
 // Compute the smaller circular segment so a nearly full tank retains its headspace.
@@ -112,8 +113,8 @@ export function calculate(input: Input, lang: string) {
   }
 }
 export function sliderDepth(max: Decimal, percent: number, lang: string) {
-  const decimal = new Intl.NumberFormat(lang)
-    .formatToParts(1.1)
-    .find((p) => p.type === "decimal")!.value
-  return max.mul(percent).div(100).toFixed().replace(".", decimal)
+  return new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumFractionDigits: 28,
+  }).format(max.mul(percent).div(100).toFixed() as `${number}`)
 }
