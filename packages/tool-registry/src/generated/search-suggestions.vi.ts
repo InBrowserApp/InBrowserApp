@@ -1543,6 +1543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eu-vat-number-validator",
   },
   {
+    category: "time",
+    name: "Máy tính thời gian sạc xe điện",
+    slug: "ev-charging-time-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Trình chuyển đổi Excel sang OFX",
     slug: "excel-to-ofx-converter",

@@ -41060,6 +41060,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["invoice-receipt-generator", "sales-tax-calculator"],
   },
   {
+    slug: "ev-charging-time-calculator",
+    category: "time",
+    secondaryCategories: ["finance"],
+    icon: "battery-charging",
+    tags: [
+      "EV charging time calculator",
+      "electric car",
+      "battery charge time",
+      "charging cost",
+      "state of charge",
+      "kWh",
+      "charger power",
+      "charging efficiency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت شحن السيارة الكهربائية",
+        description:
+          "قدّر مدة شحن السيارة الكهربائية من مستوى البطارية الحالي إلى المستهدف. تحقق من الطاقة المستخدمة وفاقد الشحن وتكلفة الجلسة.",
+      },
+      de: {
+        name: "E-Auto-Ladezeitrechner",
+        description:
+          "Schätze die Ladezeit eines Elektroautos vom aktuellen bis zum gewünschten Ladestand. Prüfe Energiebedarf, Ladeverluste und Kosten pro Ladevorgang.",
+      },
+      en: {
+        name: "EV Charging Time Calculator",
+        description:
+          "Estimate how long it takes to charge an electric car from its current battery level to a target. Check energy use, charging losses and the cost per session.",
+      },
+      es: {
+        name: "Calculadora de tiempo de carga de coche eléctrico",
+        description:
+          "Estima cuánto tarda en cargarse un coche eléctrico desde el nivel actual hasta el objetivo. Consulta la energía, las pérdidas de carga y el coste de cada sesión.",
+      },
+      fr: {
+        name: "Calculateur de temps de recharge électrique",
+        description:
+          "Estimez le temps de recharge d’une voiture électrique de son niveau actuel à un objectif. Consultez l’énergie, les pertes de charge et le coût par session.",
+      },
+      he: {
+        name: "מחשבון זמן טעינת רכב חשמלי",
+        description:
+          "אמדו כמה זמן יידרש לטעון רכב חשמלי מרמת הסוללה הנוכחית ליעד. בדקו אנרגיה, הפסדי טעינה ועלות לכל טעינה.",
+      },
+      hi: {
+        name: "EV चार्जिंग समय कैलकुलेटर",
+        description:
+          "इलेक्ट्रिक कार को मौजूदा बैटरी स्तर से लक्ष्य तक चार्ज करने का समय अनुमानित करें। ऊर्जा उपयोग, चार्जिंग हानि और प्रति सत्र लागत देखें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pengisian EV",
+        description:
+          "Perkirakan waktu mengisi mobil listrik dari tingkat baterai saat ini ke target. Periksa energi, kehilangan pengisian, dan biaya per sesi.",
+      },
+      it: {
+        name: "Calcolatore tempo di ricarica auto elettrica",
+        description:
+          "Stima il tempo per ricaricare un’auto elettrica dal livello attuale a quello desiderato. Controlla energia, perdite di ricarica e costo per sessione.",
+      },
+      ja: {
+        name: "EV充電時間計算機",
+        description:
+          "電気自動車の現在のバッテリー残量から目標までの充電時間を推定。使用電力量、充電ロス、1回の費用を確認できます。",
+      },
+      ko: {
+        name: "전기차 충전 시간 계산기",
+        description:
+          "현재 배터리 잔량에서 목표까지 전기차 충전 시간을 추정합니다. 에너지 사용량, 충전 손실과 1회 비용을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pengecasan EV",
+        description:
+          "Anggarkan masa mengecas kereta elektrik daripada aras bateri semasa ke sasaran. Semak penggunaan tenaga, kehilangan pengecasan dan kos setiap sesi.",
+      },
+      nl: {
+        name: "Laadtijd elektrische auto berekenen",
+        description:
+          "Schat hoe lang laden van het huidige accuniveau tot een doel duurt. Bekijk energieverbruik, laadverliezen en kosten per sessie.",
+      },
+      no: {
+        name: "Ladetidskalkulator for elbil",
+        description:
+          "Anslå hvor lang tid det tar å lade en elbil fra nåværende til ønsket batterinivå. Se energibruk, ladetap og kostnad per økt.",
+      },
+      pl: {
+        name: "Kalkulator czasu ładowania auta elektrycznego",
+        description:
+          "Oszacuj czas ładowania samochodu elektrycznego od obecnego poziomu do docelowego. Sprawdź zużycie energii, straty i koszt sesji.",
+      },
+      pt: {
+        name: "Calculadora de tempo de carregamento de carro elétrico",
+        description:
+          "Estime quanto tempo leva para carregar um carro elétrico do nível atual até a meta. Confira energia, perdas de carregamento e custo por sessão.",
+      },
+      ru: {
+        name: "Калькулятор времени зарядки электромобиля",
+        description:
+          "Оцените время зарядки электромобиля от текущего уровня батареи до целевого. Узнайте расход энергии, потери и стоимость сеанса.",
+      },
+      sv: {
+        name: "Laddtidskalkylator för elbil",
+        description:
+          "Uppskatta tiden att ladda en elbil från nuvarande batterinivå till en målnivå. Se energianvändning, laddförluster och kostnad per laddning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาชาร์จรถไฟฟ้า",
+        description:
+          "ประมาณเวลาชาร์จรถไฟฟ้าจากระดับแบตเตอรี่ปัจจุบันถึงเป้าหมาย ดูพลังงานที่ใช้ การสูญเสียและค่าใช้จ่ายต่อครั้ง",
+      },
+      tr: {
+        name: "Elektrikli Araç Şarj Süresi Hesaplayıcı",
+        description:
+          "Elektrikli aracın mevcut pil seviyesinden hedefe şarj süresini tahmin edin. Enerjiyi, şarj kayıplarını ve oturum başına maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính thời gian sạc xe điện",
+        description:
+          "Ước tính thời gian sạc xe điện từ mức pin hiện tại đến mục tiêu. Xem năng lượng sử dụng, hao hụt sạc và chi phí mỗi lần.",
+      },
+      "zh-CN": {
+        name: "电动车充电时间计算器",
+        description:
+          "估算电动车从当前电量充至目标电量所需时间，查看用电量、充电损耗和单次费用。",
+      },
+      "zh-TW": {
+        name: "電動車充電時間計算機",
+        description:
+          "估算電動車從目前電量充至目標電量所需時間，查看用電量、充電損耗和單次費用。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "electricity-cost-calculator",
+      "fuel-cost-calculator",
+      "fuel-economy-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "excel-to-ofx-converter",
     category: "spreadsheet",
     secondaryCategories: ["finance"],
@@ -184665,6 +184805,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["invoice-receipt-generator", "sales-tax-calculator"],
+  },
+  "ev-charging-time-calculator": {
+    slug: "ev-charging-time-calculator",
+    category: "time",
+    secondaryCategories: ["finance"],
+    icon: "battery-charging",
+    tags: [
+      "EV charging time calculator",
+      "electric car",
+      "battery charge time",
+      "charging cost",
+      "state of charge",
+      "kWh",
+      "charger power",
+      "charging efficiency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت شحن السيارة الكهربائية",
+        description:
+          "قدّر مدة شحن السيارة الكهربائية من مستوى البطارية الحالي إلى المستهدف. تحقق من الطاقة المستخدمة وفاقد الشحن وتكلفة الجلسة.",
+      },
+      de: {
+        name: "E-Auto-Ladezeitrechner",
+        description:
+          "Schätze die Ladezeit eines Elektroautos vom aktuellen bis zum gewünschten Ladestand. Prüfe Energiebedarf, Ladeverluste und Kosten pro Ladevorgang.",
+      },
+      en: {
+        name: "EV Charging Time Calculator",
+        description:
+          "Estimate how long it takes to charge an electric car from its current battery level to a target. Check energy use, charging losses and the cost per session.",
+      },
+      es: {
+        name: "Calculadora de tiempo de carga de coche eléctrico",
+        description:
+          "Estima cuánto tarda en cargarse un coche eléctrico desde el nivel actual hasta el objetivo. Consulta la energía, las pérdidas de carga y el coste de cada sesión.",
+      },
+      fr: {
+        name: "Calculateur de temps de recharge électrique",
+        description:
+          "Estimez le temps de recharge d’une voiture électrique de son niveau actuel à un objectif. Consultez l’énergie, les pertes de charge et le coût par session.",
+      },
+      he: {
+        name: "מחשבון זמן טעינת רכב חשמלי",
+        description:
+          "אמדו כמה זמן יידרש לטעון רכב חשמלי מרמת הסוללה הנוכחית ליעד. בדקו אנרגיה, הפסדי טעינה ועלות לכל טעינה.",
+      },
+      hi: {
+        name: "EV चार्जिंग समय कैलकुलेटर",
+        description:
+          "इलेक्ट्रिक कार को मौजूदा बैटरी स्तर से लक्ष्य तक चार्ज करने का समय अनुमानित करें। ऊर्जा उपयोग, चार्जिंग हानि और प्रति सत्र लागत देखें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pengisian EV",
+        description:
+          "Perkirakan waktu mengisi mobil listrik dari tingkat baterai saat ini ke target. Periksa energi, kehilangan pengisian, dan biaya per sesi.",
+      },
+      it: {
+        name: "Calcolatore tempo di ricarica auto elettrica",
+        description:
+          "Stima il tempo per ricaricare un’auto elettrica dal livello attuale a quello desiderato. Controlla energia, perdite di ricarica e costo per sessione.",
+      },
+      ja: {
+        name: "EV充電時間計算機",
+        description:
+          "電気自動車の現在のバッテリー残量から目標までの充電時間を推定。使用電力量、充電ロス、1回の費用を確認できます。",
+      },
+      ko: {
+        name: "전기차 충전 시간 계산기",
+        description:
+          "현재 배터리 잔량에서 목표까지 전기차 충전 시간을 추정합니다. 에너지 사용량, 충전 손실과 1회 비용을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pengecasan EV",
+        description:
+          "Anggarkan masa mengecas kereta elektrik daripada aras bateri semasa ke sasaran. Semak penggunaan tenaga, kehilangan pengecasan dan kos setiap sesi.",
+      },
+      nl: {
+        name: "Laadtijd elektrische auto berekenen",
+        description:
+          "Schat hoe lang laden van het huidige accuniveau tot een doel duurt. Bekijk energieverbruik, laadverliezen en kosten per sessie.",
+      },
+      no: {
+        name: "Ladetidskalkulator for elbil",
+        description:
+          "Anslå hvor lang tid det tar å lade en elbil fra nåværende til ønsket batterinivå. Se energibruk, ladetap og kostnad per økt.",
+      },
+      pl: {
+        name: "Kalkulator czasu ładowania auta elektrycznego",
+        description:
+          "Oszacuj czas ładowania samochodu elektrycznego od obecnego poziomu do docelowego. Sprawdź zużycie energii, straty i koszt sesji.",
+      },
+      pt: {
+        name: "Calculadora de tempo de carregamento de carro elétrico",
+        description:
+          "Estime quanto tempo leva para carregar um carro elétrico do nível atual até a meta. Confira energia, perdas de carregamento e custo por sessão.",
+      },
+      ru: {
+        name: "Калькулятор времени зарядки электромобиля",
+        description:
+          "Оцените время зарядки электромобиля от текущего уровня батареи до целевого. Узнайте расход энергии, потери и стоимость сеанса.",
+      },
+      sv: {
+        name: "Laddtidskalkylator för elbil",
+        description:
+          "Uppskatta tiden att ladda en elbil från nuvarande batterinivå till en målnivå. Se energianvändning, laddförluster och kostnad per laddning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาชาร์จรถไฟฟ้า",
+        description:
+          "ประมาณเวลาชาร์จรถไฟฟ้าจากระดับแบตเตอรี่ปัจจุบันถึงเป้าหมาย ดูพลังงานที่ใช้ การสูญเสียและค่าใช้จ่ายต่อครั้ง",
+      },
+      tr: {
+        name: "Elektrikli Araç Şarj Süresi Hesaplayıcı",
+        description:
+          "Elektrikli aracın mevcut pil seviyesinden hedefe şarj süresini tahmin edin. Enerjiyi, şarj kayıplarını ve oturum başına maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính thời gian sạc xe điện",
+        description:
+          "Ước tính thời gian sạc xe điện từ mức pin hiện tại đến mục tiêu. Xem năng lượng sử dụng, hao hụt sạc và chi phí mỗi lần.",
+      },
+      "zh-CN": {
+        name: "电动车充电时间计算器",
+        description:
+          "估算电动车从当前电量充至目标电量所需时间，查看用电量、充电损耗和单次费用。",
+      },
+      "zh-TW": {
+        name: "電動車充電時間計算機",
+        description:
+          "估算電動車從目前電量充至目標電量所需時間，查看用電量、充電損耗和單次費用。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "electricity-cost-calculator",
+      "fuel-cost-calculator",
+      "fuel-economy-calculator",
+      "unit-converter",
+    ],
   },
   "excel-to-ofx-converter": {
     slug: "excel-to-ofx-converter",

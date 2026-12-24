@@ -1543,6 +1543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eu-vat-number-validator",
   },
   {
+    category: "time",
+    name: "전기차 충전 시간 계산기",
+    slug: "ev-charging-time-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel을 OFX로 변환",
     slug: "excel-to-ofx-converter",

@@ -1543,6 +1543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eu-vat-number-validator",
   },
   {
+    category: "time",
+    name: "Elektrikli Araç Şarj Süresi Hesaplayıcı",
+    slug: "ev-charging-time-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel’den OFX’e Dönüştürücü",
     slug: "excel-to-ofx-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Waktu Pengisian EV",
+  "description": "Perkirakan waktu mengisi mobil listrik dari tingkat baterai saat ini ke target. Periksa energi, kehilangan pengisian, dan biaya per sesi."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "EV Charging Time Calculator",
+  "description": "Estimate how long it takes to charge an electric car from its current battery level to a target. Check energy use, charging losses and the cost per session."
+}

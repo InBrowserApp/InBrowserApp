@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore tempo di ricarica auto elettrica",
+  "description": "Stima il tempo per ricaricare un’auto elettrica dal livello attuale a quello desiderato. Controlla energia, perdite di ricarica e costo per sessione."
+}
