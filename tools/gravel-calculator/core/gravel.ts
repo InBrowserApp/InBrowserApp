@@ -89,34 +89,35 @@ export function calculate(input: Input, lang: string) {
     .times(depth)
     .times(new D(extra ?? 0).plus(100))
     .div(100)
-  const feet = volume.div(cubicFoot)
-  const kg =
-    input.units.density === "kg/m³"
-      ? density?.times(volume)
-      : density?.times(feet).times(pound)
-  const quantities = {
-    "m³": volume,
-    "yd³": feet.div(27),
-    "ft³": feet,
-    t: kg?.div(1000),
-    ton: kg?.div(907.18474),
-    kg,
+  // Apply price before any repeating conversion so exact half cents stay exact.
+  const metric = input.units.density === "kg/m³"
+  const kgDivisor = new D(metric ? 1 : cubicFoot)
+  function quantities(base: Decimal) {
+    const mass = density?.times(base).times(metric ? 1 : pound)
+    return {
+      "m³": base,
+      "yd³": base.div("0.764554857984"),
+      "ft³": base.div(cubicFoot),
+      t: mass?.div(kgDivisor.times(1000)),
+      ton: mass?.div(kgDivisor.times("907.18474")),
+      kg: mass?.div(kgDivisor),
+    }
   }
-  const cost = quantities[input.units.price]?.times(price ?? 0)
+  const cost = price && quantities(volume.times(price))[input.units.price]
   const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
   const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 4 })
   const money = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   })
-  const display = (n: Decimal, f = format) =>
-    (n.lt(0.01) ? small : f).format(n.toFixed() as `${number}`)
-  const rows = Object.entries(quantities).map(([unit, n]) => ({
+  const display = (n: Decimal) =>
+    (n.lt(0.01) ? small : format).format(n.toFixed() as `${number}`)
+  const rows = Object.entries(quantities(volume)).map(([unit, n]) => ({
     unit,
     value: n && display(n),
   }))
   return {
     errors,
-    result: { rows, cost: price && cost ? display(cost, money) : undefined },
+    result: { rows, cost: cost && money.format(cost.toFixed() as `${number}`) },
   }
 }

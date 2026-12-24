@@ -43,10 +43,14 @@ export default function GravelCalculator({
         <Label htmlFor={id + key} className="leading-snug">
           {m[key]}
         </Label>
-        <div className="flex min-w-0 gap-2">
+        <div
+          className={
+            key === "price" ? "flex flex-wrap gap-2" : "flex min-w-0 gap-2"
+          }
+        >
           <TextInput
             id={id + key}
-            className="h-11 min-w-0 md:text-base"
+            className="h-11 min-w-0 flex-1 basis-24 md:text-base"
             dir="ltr"
             autoComplete="off"
             inputMode="decimal"
@@ -62,8 +66,8 @@ export default function GravelCalculator({
           />
           {key !== "extra" && (
             <select
-              className={`h-11 max-w-[54%] shrink-0 rounded-md border border-input bg-background px-2 ${key === "density" || key === "price" ? "w-28" : "w-20"}`}
-              dir="ltr"
+              className={`h-11 max-w-full shrink-0 rounded-md border border-input bg-background px-2 ${key === "price" ? "w-auto" : key === "density" ? "w-28" : "w-20"}`}
+              dir={key === "price" ? "auto" : "ltr"}
               aria-label={m[key] + " · " + m.unit}
               value={input.units[key]}
               onChange={(e) =>
@@ -74,8 +78,8 @@ export default function GravelCalculator({
               }
             >
               {options[key].map((u) => (
-                <option key={u} value={u} aria-label={label(u)}>
-                  {u === "ton" ? "US ton" : u}
+                <option key={u} value={u}>
+                  {label(u)}
                 </option>
               ))}
             </select>
@@ -97,7 +101,7 @@ export default function GravelCalculator({
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset
         disabled={!ready}
-        className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
+        className="@container grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="font-medium">{m.shape}</span>
@@ -160,7 +164,7 @@ export default function GravelCalculator({
         ) : (
           field("area")
         )}
-        <div className="grid grid-cols-[1.5fr_1fr] gap-3 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
+        <div className="grid grid-cols-1 gap-3 @min-[19rem]:grid-cols-[1.5fr_1fr] [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
           {field("depth")}
           {field("extra")}
         </div>
@@ -168,7 +172,7 @@ export default function GravelCalculator({
         <p className="-mt-2 text-sm text-muted-foreground">{m.hint}</p>
         {field("price")}
       </fieldset>
-      <section className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
+      <section className="@container grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
         <h2 className="text-lg font-semibold">{m.order}</h2>
         <div aria-live="polite" className="grid min-w-0 gap-4">
           {result ? (
@@ -205,7 +209,7 @@ export default function GravelCalculator({
               )}
             </>
           ) : (
-            <p className="text-muted-foreground">{m.empty}</p>
+            !errors.extra && <p className="text-muted-foreground">{m.empty}</p>
           )}
         </div>
         <ToolCopyButton

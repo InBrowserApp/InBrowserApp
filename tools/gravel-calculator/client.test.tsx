@@ -101,3 +101,25 @@ test("switches area mode, copies the estimate and restores the example", async (
   click(m.example)
   expect(screen.getByText("1.76")).toBeTruthy()
 })
+test("rounds an exact half cent up even with a repeating yard conversion", () => {
+  expect(
+    calc({
+      length: "1",
+      width: "1",
+      depth: "0.5",
+      extra: "0",
+      price: "1",
+      units: { ...example.units, price: "m³" },
+    }).result?.cost
+  ).toBe("0.01")
+  expect(
+    calc({
+      shape: "known",
+      area: "93",
+      depth: "6",
+      extra: "0",
+      price: "40.05",
+      units: { ...example.units, area: "ft²", depth: "in", price: "yd³" },
+    }).result?.cost
+  ).toBe("68.98")
+})
