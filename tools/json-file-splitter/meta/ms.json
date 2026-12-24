@@ -1,0 +1,4 @@
+{
+  "name": "Pemecah Fail JSON",
+  "description": "Pisahkan tatasusunan JSON atau fail JSON Lines mengikut bilangan rekod atau saiz fail dan muat turun bahagian bernombor dalam ZIP."
+}

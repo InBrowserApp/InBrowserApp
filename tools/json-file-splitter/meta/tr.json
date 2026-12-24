@@ -1,0 +1,4 @@
+{
+  "name": "JSON Dosyası Bölücü",
+  "description": "Bir JSON dizisini veya JSON Lines dosyasını kayıt sayısına ya da dosya boyutuna göre bölün. Büyük kimlikleri koruyun ve numaralı JSON, JSONL veya NDJSON dosyalarını ZIP olarak indirin."
+}

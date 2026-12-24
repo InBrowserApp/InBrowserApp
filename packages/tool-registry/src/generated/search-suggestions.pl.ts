@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Dzielenie pliku JSON",
+    slug: "json-file-splitter",
+  },
+  {
+    category: "json",
     name: "Formatter JSON",
     slug: "json-formatter",
   },

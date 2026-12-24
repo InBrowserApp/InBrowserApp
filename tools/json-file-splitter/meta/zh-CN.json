@@ -1,0 +1,4 @@
+{
+  "name": "JSON 文件拆分器",
+  "description": "按记录数或文件大小拆分 JSON 数组或 JSON Lines 文件，保留大型 ID 的完整数字，并在 ZIP 中下载编号文件。"
+}

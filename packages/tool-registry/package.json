@@ -520,6 +520,7 @@
     "@tool/jmespath-tester": "workspace:*",
     "@tool/join-csv-files": "workspace:*",
     "@tool/json-diff-path": "workspace:*",
+    "@tool/json-file-splitter": "workspace:*",
     "@tool/json-formatter": "workspace:*",
     "@tool/json-jsonl-converter": "workspace:*",
     "@tool/json-ld-generator": "workspace:*",

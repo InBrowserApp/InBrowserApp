@@ -1,0 +1,4 @@
+{
+  "name": "Divisore di file JSON",
+  "description": "Dividi un array JSON o un file JSON Lines per numero di record o dimensione. Conserva gli ID grandi e scarica file JSON, JSONL o NDJSON numerati in uno ZIP."
+}

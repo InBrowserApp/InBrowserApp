@@ -66486,6 +66486,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-file-splitter",
+    category: "json",
+    icon: "split",
+    tags: [
+      "JSON file splitter",
+      "split JSON array",
+      "JSONL",
+      "NDJSON",
+      "chunk JSON",
+      "record count",
+      "file size",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم ملف JSON",
+        description:
+          "قسّم مصفوفة JSON أو ملف JSON Lines حسب عدد السجلات أو حجم الملف، ونزّل الأجزاء المرقمة في ZIP.",
+      },
+      de: {
+        name: "JSON-Datei aufteilen",
+        description:
+          "Teile ein JSON-Array oder eine JSON-Lines-Datei nach Anzahl der Datensätze oder Dateigröße und lade nummerierte Dateien als ZIP herunter.",
+      },
+      en: {
+        name: "JSON File Splitter",
+        description:
+          "Split a JSON array or JSON Lines file by record count or file size. Keep large IDs intact and download numbered JSON, JSONL or NDJSON files in a ZIP.",
+      },
+      es: {
+        name: "Divisor de archivos JSON",
+        description:
+          "Divide una matriz JSON o un archivo JSON Lines por número de registros o tamaño. Conserva los identificadores grandes y descarga archivos numerados JSON, JSONL o NDJSON en un ZIP.",
+      },
+      fr: {
+        name: "Diviseur de fichiers JSON",
+        description:
+          "Divisez un tableau JSON ou un fichier JSON Lines par nombre d’enregistrements ou taille. Conservez les grands identifiants et téléchargez les fichiers JSON, JSONL ou NDJSON numérotés dans un ZIP.",
+      },
+      he: {
+        name: "פיצול קובץ JSON",
+        description:
+          "פצלו מערך JSON או קובץ JSON Lines לפי מספר רשומות או גודל קובץ והורידו חלקים ממוספרים ב־ZIP.",
+      },
+      hi: {
+        name: "JSON फ़ाइल विभाजक",
+        description:
+          "JSON ऐरे या JSON Lines फ़ाइल को रिकॉर्ड संख्या या आकार से बाँटें और क्रमांकित फ़ाइलें ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemecah File JSON",
+        description:
+          "Pisahkan array JSON atau file JSON Lines berdasarkan jumlah rekaman atau ukuran file, lalu unduh bagian bernomor dalam ZIP.",
+      },
+      it: {
+        name: "Divisore di file JSON",
+        description:
+          "Dividi un array JSON o un file JSON Lines per numero di record o dimensione. Conserva gli ID grandi e scarica file JSON, JSONL o NDJSON numerati in uno ZIP.",
+      },
+      ja: {
+        name: "JSONファイル分割",
+        description:
+          "JSON配列やJSON Linesファイルをレコード数またはファイルサイズで分割します。大きなIDを保持し、連番のファイルをZIPでダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 파일 분할기",
+        description:
+          "JSON 배열이나 JSON Lines 파일을 레코드 수 또는 파일 크기로 분할합니다. 큰 ID를 보존하고 번호가 붙은 파일을 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemecah Fail JSON",
+        description:
+          "Pisahkan tatasusunan JSON atau fail JSON Lines mengikut bilangan rekod atau saiz fail dan muat turun bahagian bernombor dalam ZIP.",
+      },
+      nl: {
+        name: "JSON-bestand splitsen",
+        description:
+          "Splits een JSON-array of JSON Lines-bestand op aantal records of bestandsgrootte en download genummerde bestanden in een ZIP.",
+      },
+      no: {
+        name: "Del JSON-fil",
+        description:
+          "Del en JSON-array eller JSON Lines-fil etter antall poster eller filstørrelse og last ned nummererte filer i en ZIP.",
+      },
+      pl: {
+        name: "Dzielenie pliku JSON",
+        description:
+          "Podziel tablicę JSON lub plik JSON Lines według liczby rekordów albo rozmiaru i pobierz ponumerowane pliki w ZIP.",
+      },
+      pt: {
+        name: "Divisor de arquivos JSON",
+        description:
+          "Divida um array JSON ou arquivo JSON Lines por número de registros ou tamanho. Preserve IDs grandes e baixe arquivos JSON, JSONL ou NDJSON numerados em um ZIP.",
+      },
+      ru: {
+        name: "Разделение файла JSON",
+        description:
+          "Разделите массив JSON или файл JSON Lines по числу записей или размеру и скачайте пронумерованные файлы в ZIP.",
+      },
+      sv: {
+        name: "Dela JSON-fil",
+        description:
+          "Dela en JSON-array eller JSON Lines-fil efter antal poster eller filstorlek och ladda ner numrerade filer i en ZIP.",
+      },
+      th: {
+        name: "เครื่องมือแยกไฟล์ JSON",
+        description:
+          "แยกอาร์เรย์ JSON หรือไฟล์ JSON Lines ตามจำนวนระเบียนหรือขนาดไฟล์ รักษา ID ขนาดใหญ่และดาวน์โหลดไฟล์หมายเลขกำกับใน ZIP",
+      },
+      tr: {
+        name: "JSON Dosyası Bölücü",
+        description:
+          "Bir JSON dizisini veya JSON Lines dosyasını kayıt sayısına ya da dosya boyutuna göre bölün. Büyük kimlikleri koruyun ve numaralı JSON, JSONL veya NDJSON dosyalarını ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ chia tệp JSON",
+        description:
+          "Chia mảng JSON hoặc tệp JSON Lines theo số bản ghi hoặc kích thước. Giữ nguyên ID lớn và tải các tệp được đánh số trong ZIP.",
+      },
+      "zh-CN": {
+        name: "JSON 文件拆分器",
+        description:
+          "按记录数或文件大小拆分 JSON 数组或 JSON Lines 文件，保留大型 ID 的完整数字，并在 ZIP 中下载编号文件。",
+      },
+      "zh-TW": {
+        name: "JSON 檔案分割器",
+        description:
+          "依記錄數或檔案大小分割 JSON 陣列或 JSON Lines 檔案，保留大型 ID 的所有位數，並在 ZIP 中下載編號檔案。",
+      },
+    },
+  },
+  {
     slug: "json-formatter",
     category: "json",
     icon: "file-json-2",

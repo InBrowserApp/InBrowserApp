@@ -1,0 +1,4 @@
+{
+  "name": "Diviseur de fichiers JSON",
+  "description": "Divisez un tableau JSON ou un fichier JSON Lines par nombre d’enregistrements ou taille. Conservez les grands identifiants et téléchargez les fichiers JSON, JSONL ou NDJSON numérotés dans un ZIP."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Datei aufteilen",
+  "description": "Teile ein JSON-Array oder eine JSON-Lines-Datei nach Anzahl der Datensätze oder Dateigröße und lade nummerierte Dateien als ZIP herunter."
+}

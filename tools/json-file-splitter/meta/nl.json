@@ -1,0 +1,4 @@
+{
+  "name": "JSON-bestand splitsen",
+  "description": "Splits een JSON-array of JSON Lines-bestand op aantal records of bestandsgrootte en download genummerde bestanden in een ZIP."
+}

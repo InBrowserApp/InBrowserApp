@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Công cụ chia tệp JSON",
+    slug: "json-file-splitter",
+  },
+  {
+    category: "json",
     name: "Trình định dạng JSON",
     slug: "json-formatter",
   },

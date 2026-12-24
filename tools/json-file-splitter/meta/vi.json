@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chia tệp JSON",
+  "description": "Chia mảng JSON hoặc tệp JSON Lines theo số bản ghi hoặc kích thước. Giữ nguyên ID lớn và tải các tệp được đánh số trong ZIP."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Pemecah File JSON",
+  "description": "Pisahkan array JSON atau file JSON Lines berdasarkan jumlah rekaman atau ukuran file, lalu unduh bagian bernomor dalam ZIP."
+}
