@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de commission sur ventes",
+  "description": "Calculez la commission sur ventes et le salaire brut avec un salaire fixe facultatif. Comparez un taux fixe, des paliers progressifs et un taux appliqué à toutes les ventes lorsqu’un objectif est atteint."
+}

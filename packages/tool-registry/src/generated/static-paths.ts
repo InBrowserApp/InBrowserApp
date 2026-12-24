@@ -78754,6 +78754,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sales-commission-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "de",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "en",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "es",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "he",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "id",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "it",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "no",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "th",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sales-commission-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sales-tax-calculator",
     language: "ar",
   },

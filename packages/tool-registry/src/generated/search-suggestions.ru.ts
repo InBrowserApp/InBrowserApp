@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор комиссии с продаж",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор НДС и налога с продаж",
     slug: "sales-tax-calculator",
   },

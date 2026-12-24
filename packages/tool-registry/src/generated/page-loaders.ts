@@ -1060,6 +1060,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "running-pace-calculator": () => import("@tool/running-pace-calculator/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
   "safetensors-viewer": () => import("@tool/safetensors-viewer/page"),
+  "sales-commission-calculator": () =>
+    import("@tool/sales-commission-calculator/page"),
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
   "saml-response-viewer": () => import("@tool/saml-response-viewer/page"),
   "savings-goal-calculator": () => import("@tool/savings-goal-calculator/page"),

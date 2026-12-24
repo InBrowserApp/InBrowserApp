@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "बिक्री कमीशन कैलकुलेटर",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "GST, वैट और बिक्री कर कैलकुलेटर",
     slug: "sales-tax-calculator",
   },

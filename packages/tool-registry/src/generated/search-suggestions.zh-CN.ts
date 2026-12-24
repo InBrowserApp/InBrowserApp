@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "销售提成计算器",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "含税与不含税价格计算器",
     slug: "sales-tax-calculator",
   },

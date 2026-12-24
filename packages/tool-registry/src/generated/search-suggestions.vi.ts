@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính hoa hồng bán hàng",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Tính giá trước thuế và giá đã gồm thuế",
     slug: "sales-tax-calculator",
   },

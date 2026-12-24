@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "판매 수수료 계산기",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "세금 포함·제외 가격 계산기",
     slug: "sales-tax-calculator",
   },

@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة عمولة المبيعات",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة ضريبة المبيعات والقيمة المضافة",
     slug: "sales-tax-calculator",
   },

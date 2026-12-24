@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de commission sur ventes",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de TVA et taxes de vente",
     slug: "sales-tax-calculator",
   },

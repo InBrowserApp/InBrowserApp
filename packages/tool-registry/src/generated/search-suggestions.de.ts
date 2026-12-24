@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Provision berechnen",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Mehrwertsteuer-Rechner",
     slug: "sales-tax-calculator",
   },

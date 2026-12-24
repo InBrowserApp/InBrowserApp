@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore provvigioni di vendita",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore IVA e imposte sulle vendite",
     slug: "sales-tax-calculator",
   },

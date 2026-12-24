@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "販売手数料計算機",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "税込・税抜価格計算ツール",
     slug: "sales-tax-calculator",
   },

@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Komisi Penjualan",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pajak Penjualan dan PPN",
     slug: "sales-tax-calculator",
   },

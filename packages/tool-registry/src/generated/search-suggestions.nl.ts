@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Commissie berekenen",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Btw-calculator",
     slug: "sales-tax-calculator",
   },

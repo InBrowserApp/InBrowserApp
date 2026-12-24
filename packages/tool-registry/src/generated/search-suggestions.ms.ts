@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Komisen Jualan",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Cukai Jualan dan VAT",
     slug: "sales-tax-calculator",
   },

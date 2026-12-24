@@ -4284,6 +4284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณค่าคอมมิชชันจากยอดขาย",
+    slug: "sales-commission-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณราคาก่อนและหลังรวมภาษี",
     slug: "sales-tax-calculator",
   },
