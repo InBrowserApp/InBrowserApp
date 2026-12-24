@@ -1,0 +1,22 @@
+{
+  "vectors": "Vectơ",
+  "dimension": "Số chiều",
+  "hint": "Nhập số nguyên, số thập phân hoặc phân số như -3/4.",
+  "swap": "Đổi chỗ A và B",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "invalid": "Mỗi thành phần tối đa 40 ký tự. Nhập một số hoặc phân số có mẫu khác 0.",
+  "empty": "Nhập tất cả thành phần của cả hai vectơ.",
+  "results": "Kết quả",
+  "dot": "Tích vô hướng",
+  "cross": "Tích có hướng",
+  "det": "Định thức",
+  "angle": "Góc",
+  "zero": "Góc không xác định khi một trong hai vectơ là vectơ không.",
+  "length": "Độ lớn",
+  "sum": "Tổng",
+  "difference": "Hiệu",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,22 @@
+{
+  "vectors": "Vettori",
+  "dimension": "Dimensioni",
+  "hint": "Inserisci numeri interi, decimali o frazioni come -3/4.",
+  "swap": "Scambia A e B",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "invalid": "Usa al massimo 40 caratteri per componente. Inserisci un numero o una frazione con denominatore diverso da zero.",
+  "empty": "Inserisci tutte le componenti di entrambi i vettori.",
+  "results": "Risultati",
+  "dot": "Prodotto scalare",
+  "cross": "Prodotto vettoriale",
+  "det": "Determinante",
+  "angle": "Angolo",
+  "zero": "L’angolo non è definito se uno dei vettori è nullo.",
+  "length": "Modulo",
+  "sum": "Somma",
+  "difference": "Differenza",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

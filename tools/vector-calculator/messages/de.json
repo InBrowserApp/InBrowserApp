@@ -1,0 +1,22 @@
+{
+  "vectors": "Vektoren",
+  "dimension": "Dimensionen",
+  "hint": "Gib ganze Zahlen, Dezimalzahlen oder Brüche wie -3/4 ein.",
+  "swap": "A und B vertauschen",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "invalid": "Verwende höchstens 40 Zeichen pro Komponente. Gib eine Zahl oder einen Bruch mit einem Nenner ungleich null ein.",
+  "empty": "Gib alle Komponenten beider Vektoren ein.",
+  "results": "Ergebnisse",
+  "dot": "Skalarprodukt",
+  "cross": "Kreuzprodukt",
+  "det": "Determinante",
+  "angle": "Winkel",
+  "zero": "Der Winkel ist nicht definiert, wenn einer der Vektoren der Nullvektor ist.",
+  "length": "Länge",
+  "sum": "Summe",
+  "difference": "Differenz",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

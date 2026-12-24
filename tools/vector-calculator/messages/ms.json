@@ -1,0 +1,22 @@
+{
+  "vectors": "Vektor",
+  "dimension": "Dimensi",
+  "hint": "Masukkan integer, perpuluhan atau pecahan seperti -3/4.",
+  "swap": "Tukar A dan B",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "invalid": "Gunakan sehingga 40 aksara bagi setiap komponen. Masukkan nombor atau pecahan dengan penyebut bukan sifar.",
+  "empty": "Masukkan semua komponen bagi kedua-dua vektor.",
+  "results": "Keputusan",
+  "dot": "Hasil darab titik",
+  "cross": "Hasil darab silang",
+  "det": "Penentu",
+  "angle": "Sudut",
+  "zero": "Sudut tidak ditakrifkan apabila salah satu vektor ialah vektor sifar.",
+  "length": "Magnitud",
+  "sum": "Jumlah",
+  "difference": "Beza",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

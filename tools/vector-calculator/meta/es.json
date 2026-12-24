@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de vectores",
+  "description": "Calcula el producto escalar, el producto vectorial, el ángulo y los módulos de dos vectores en 2D o 3D. Suma y resta vectores con fracciones exactas y consulta un diagrama 2D."
+}

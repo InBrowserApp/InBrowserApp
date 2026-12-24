@@ -1,0 +1,22 @@
+{
+  "vectors": "Vektor",
+  "dimension": "Dimensi",
+  "hint": "Masukkan bilangan bulat, desimal, atau pecahan seperti -3/4.",
+  "swap": "Tukar A dan B",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "invalid": "Gunakan maksimal 40 karakter per komponen. Masukkan bilangan atau pecahan dengan penyebut bukan nol.",
+  "empty": "Masukkan semua komponen kedua vektor.",
+  "results": "Hasil",
+  "dot": "Perkalian titik",
+  "cross": "Perkalian silang",
+  "det": "Determinan",
+  "angle": "Sudut",
+  "zero": "Sudut tidak terdefinisi jika salah satu vektor adalah vektor nol.",
+  "length": "Magnitudo",
+  "sum": "Jumlah",
+  "difference": "Selisih",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

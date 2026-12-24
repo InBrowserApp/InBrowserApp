@@ -1,0 +1,22 @@
+{
+  "vectors": "Vectors",
+  "dimension": "Dimensions",
+  "hint": "Enter integers, decimals or fractions such as -3/4.",
+  "swap": "Swap A and B",
+  "clear": "Clear",
+  "example": "Load example",
+  "invalid": "Use up to 40 characters per component. Enter a number or a fraction with a nonzero denominator.",
+  "empty": "Enter all components of both vectors.",
+  "results": "Results",
+  "dot": "Dot product",
+  "cross": "Cross product",
+  "det": "Determinant",
+  "angle": "Angle",
+  "zero": "The angle is undefined when either vector is zero.",
+  "length": "Magnitude",
+  "sum": "Sum",
+  "difference": "Difference",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

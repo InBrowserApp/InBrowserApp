@@ -1,0 +1,22 @@
+{
+  "vectors": "Wektory",
+  "dimension": "Wymiary",
+  "hint": "Wpisz liczby całkowite, dziesiętne lub ułamki, np. -3/4.",
+  "swap": "Zamień A i B",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "invalid": "Użyj maksymalnie 40 znaków na składową. Wpisz liczbę lub ułamek o mianowniku różnym od zera.",
+  "empty": "Wpisz wszystkie składowe obu wektorów.",
+  "results": "Wyniki",
+  "dot": "Iloczyn skalarny",
+  "cross": "Iloczyn wektorowy",
+  "det": "Wyznacznik",
+  "angle": "Kąt",
+  "zero": "Kąt nie jest określony, gdy którykolwiek z wektorów jest zerowy.",
+  "length": "Długość",
+  "sum": "Suma",
+  "difference": "Różnica",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

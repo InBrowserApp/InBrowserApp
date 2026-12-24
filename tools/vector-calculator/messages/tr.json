@@ -1,0 +1,22 @@
+{
+  "vectors": "Vektörler",
+  "dimension": "Boyutlar",
+  "hint": "-3/4 gibi tam sayılar, ondalık sayılar veya kesirler girin.",
+  "swap": "A ile B’yi değiştir",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "invalid": "Her bileşen için en fazla 40 karakter kullanın. Bir sayı veya paydası sıfır olmayan bir kesir girin.",
+  "empty": "Her iki vektörün tüm bileşenlerini girin.",
+  "results": "Sonuçlar",
+  "dot": "Skaler çarpım",
+  "cross": "Vektörel çarpım",
+  "det": "Determinant",
+  "angle": "Açı",
+  "zero": "Vektörlerden biri sıfır olduğunda açı tanımsızdır.",
+  "length": "Büyüklük",
+  "sum": "Toplam",
+  "difference": "Fark",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

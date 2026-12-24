@@ -1,0 +1,22 @@
+{
+  "vectors": "Vektorer",
+  "dimension": "Dimensioner",
+  "hint": "Ange heltal, decimaltal eller bråk som -3/4.",
+  "swap": "Byt plats på A och B",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "invalid": "Använd högst 40 tecken per komponent. Ange ett tal eller ett bråk med en nämnare som inte är noll.",
+  "empty": "Ange alla komponenter för båda vektorerna.",
+  "results": "Resultat",
+  "dot": "Skalärprodukt",
+  "cross": "Kryssprodukt",
+  "det": "Determinant",
+  "angle": "Vinkel",
+  "zero": "Vinkeln är inte definierad när någon av vektorerna är nollvektorn.",
+  "length": "Längd",
+  "sum": "Summa",
+  "difference": "Differens",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

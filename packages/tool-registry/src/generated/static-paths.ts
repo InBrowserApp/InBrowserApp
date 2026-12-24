@@ -94486,6 +94486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vector-calculator",
+    language: "ar",
+  },
+  {
+    slug: "vector-calculator",
+    language: "de",
+  },
+  {
+    slug: "vector-calculator",
+    language: "en",
+  },
+  {
+    slug: "vector-calculator",
+    language: "es",
+  },
+  {
+    slug: "vector-calculator",
+    language: "fr",
+  },
+  {
+    slug: "vector-calculator",
+    language: "he",
+  },
+  {
+    slug: "vector-calculator",
+    language: "hi",
+  },
+  {
+    slug: "vector-calculator",
+    language: "id",
+  },
+  {
+    slug: "vector-calculator",
+    language: "it",
+  },
+  {
+    slug: "vector-calculator",
+    language: "ja",
+  },
+  {
+    slug: "vector-calculator",
+    language: "ko",
+  },
+  {
+    slug: "vector-calculator",
+    language: "ms",
+  },
+  {
+    slug: "vector-calculator",
+    language: "nl",
+  },
+  {
+    slug: "vector-calculator",
+    language: "no",
+  },
+  {
+    slug: "vector-calculator",
+    language: "pl",
+  },
+  {
+    slug: "vector-calculator",
+    language: "pt",
+  },
+  {
+    slug: "vector-calculator",
+    language: "ru",
+  },
+  {
+    slug: "vector-calculator",
+    language: "sv",
+  },
+  {
+    slug: "vector-calculator",
+    language: "th",
+  },
+  {
+    slug: "vector-calculator",
+    language: "tr",
+  },
+  {
+    slug: "vector-calculator",
+    language: "vi",
+  },
+  {
+    slug: "vector-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "vector-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "venn-diagram-maker",
     language: "ar",
   },
