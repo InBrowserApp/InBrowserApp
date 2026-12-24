@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính thể tích gỗ theo board foot",
+  "description": "Tính board foot và chi phí cho nhiều kích thước ván. Nhập kích thước inch, foot hoặc hệ mét, kể cả phân số, và xem tổng BF, ft³, m³."
+}

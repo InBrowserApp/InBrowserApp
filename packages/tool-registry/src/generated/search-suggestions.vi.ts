@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmr-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính thể tích gỗ theo board foot",
+    slug: "board-foot-calculator",
+  },
+  {
     category: "geo",
     name: "Trình tạo biểu đồ địa tầng hố khoan",
     slug: "borehole-log-generator",

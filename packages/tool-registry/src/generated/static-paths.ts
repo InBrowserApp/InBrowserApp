@@ -9938,6 +9938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "board-foot-calculator",
+    language: "ar",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "de",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "en",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "es",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "fr",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "he",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "hi",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "id",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "it",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "ja",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "ko",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "ms",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "nl",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "no",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "pl",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "pt",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "ru",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "sv",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "th",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "tr",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "vi",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "board-foot-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },

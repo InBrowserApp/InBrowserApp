@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bmr-calculator",
   },
   {
+    category: "math",
+    name: "बोर्ड फ़ुट कैलकुलेटर",
+    slug: "board-foot-calculator",
+  },
+  {
     category: "geo",
     name: "बोरहोल लॉग जनरेटर",
     slug: "borehole-log-generator",
