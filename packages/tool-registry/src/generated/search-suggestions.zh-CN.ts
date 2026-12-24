@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "spreadsheet",
+    name: "数据透视表生成器",
+    slug: "pivot-table-generator",
+  },
+  {
     category: "image",
     name: "像素画与逐帧动画编辑器",
     slug: "pixel-art-editor",

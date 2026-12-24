@@ -1,0 +1,4 @@
+{
+  "name": "Pivottabellgenerator",
+  "description": "Skapa en pivottabell från CSV, TSV eller inklistrade kalkylbladsceller. Gruppera rader och kolumner, beräkna summor, antal och medelvärden och kopiera eller ladda ner sammanställningen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Pivot Table Generator",
+  "description": "Build a pivot table from CSV, TSV or pasted spreadsheet cells. Group rows and columns, calculate sums, counts and averages, then copy or download the summary."
+}

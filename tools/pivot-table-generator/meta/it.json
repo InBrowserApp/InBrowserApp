@@ -1,0 +1,4 @@
+{
+  "name": "Generatore tabella pivot",
+  "description": "Crea una tabella pivot da CSV, TSV o celle incollate. Raggruppa righe e colonne, calcola somme, conteggi e medie, poi copia o scarica il riepilogo."
+}

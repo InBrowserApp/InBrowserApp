@@ -97027,6 +97027,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pivot-table-generator",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "pivot table generator",
+      "CSV pivot table",
+      "crosstab",
+      "group by",
+      "summarize data",
+      "frequency table",
+      "Excel",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد الجداول المحورية",
+        description:
+          "أنشئ جدولًا محوريًا من CSV أو TSV أو خلايا جدول ملصقة. جمّع الصفوف والأعمدة واحسب المجموع والعدد والمتوسط ثم انسخ الملخص أو نزّله.",
+      },
+      de: {
+        name: "Pivot-Tabellen-Generator",
+        description:
+          "Erstelle eine Pivot-Tabelle aus CSV, TSV oder eingefügten Tabellenzellen. Gruppiere Zeilen und Spalten, berechne Summen, Anzahlen und Mittelwerte und kopiere oder lade die Übersicht herunter.",
+      },
+      en: {
+        name: "Pivot Table Generator",
+        description:
+          "Build a pivot table from CSV, TSV or pasted spreadsheet cells. Group rows and columns, calculate sums, counts and averages, then copy or download the summary.",
+      },
+      es: {
+        name: "Generador de tablas dinámicas",
+        description:
+          "Crea una tabla dinámica a partir de CSV, TSV o celdas pegadas. Agrupa filas y columnas, calcula sumas, recuentos y medias, y copia o descarga el resumen.",
+      },
+      fr: {
+        name: "Générateur de tableau croisé dynamique",
+        description:
+          "Créez un tableau croisé dynamique à partir de CSV, TSV ou cellules collées. Regroupez lignes et colonnes, calculez sommes, nombres et moyennes, puis copiez ou téléchargez le résumé.",
+      },
+      he: {
+        name: "מחולל טבלת ציר",
+        description:
+          "צרו טבלת ציר מ־CSV, ‏TSV או תאי גיליון שהודבקו. קבצו שורות ועמודות, חשבו סכומים, ספירות וממוצעים והעתיקו או הורידו את הסיכום.",
+      },
+      hi: {
+        name: "पिवट टेबल जनरेटर",
+        description:
+          "CSV, TSV या पेस्ट की गई स्प्रेडशीट सेल से पिवट टेबल बनाएँ। पंक्तियाँ और कॉलम समूहित करें, योग, गिनती और औसत निकालें और सारांश कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Tabel Pivot",
+        description:
+          "Buat tabel pivot dari CSV, TSV, atau sel spreadsheet yang ditempel. Kelompokkan baris dan kolom, hitung jumlah, hitungan, dan rata-rata, lalu salin atau unduh ringkasan.",
+      },
+      it: {
+        name: "Generatore tabella pivot",
+        description:
+          "Crea una tabella pivot da CSV, TSV o celle incollate. Raggruppa righe e colonne, calcola somme, conteggi e medie, poi copia o scarica il riepilogo.",
+      },
+      ja: {
+        name: "ピボットテーブル作成",
+        description:
+          "CSV、TSV、表計算のセルからピボットテーブルを作成。行と列でグループ化し、合計・件数・平均を計算してコピーまたは保存できます。",
+      },
+      ko: {
+        name: "피벗 테이블 생성기",
+        description:
+          "CSV, TSV 또는 붙여 넣은 스프레드시트 셀로 피벗 테이블을 만듭니다. 행과 열을 그룹화하고 합계, 개수와 평균을 계산해 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Jadual Pangsi",
+        description:
+          "Bina jadual pangsi daripada CSV, TSV atau sel hamparan yang ditampal. Kumpulkan baris dan lajur, kira jumlah, bilangan dan purata, kemudian salin atau muat turun ringkasan.",
+      },
+      nl: {
+        name: "Draaitabel maken",
+        description:
+          "Maak een draaitabel uit CSV, TSV of geplakte spreadsheetcellen. Groepeer rijen en kolommen, bereken sommen, aantallen en gemiddelden en kopieer of download het overzicht.",
+      },
+      no: {
+        name: "Pivottabellgenerator",
+        description:
+          "Lag en pivottabell fra CSV, TSV eller innlimte regnearkceller. Grupper rader og kolonner, beregn summer, antall og gjennomsnitt og kopier eller last ned sammendraget.",
+      },
+      pl: {
+        name: "Generator tabel przestawnych",
+        description:
+          "Utwórz tabelę przestawną z CSV, TSV lub wklejonych komórek arkusza. Grupuj wiersze i kolumny, obliczaj sumy, liczby i średnie oraz kopiuj lub pobieraj zestawienie.",
+      },
+      pt: {
+        name: "Gerador de tabela dinâmica",
+        description:
+          "Crie uma tabela dinâmica a partir de CSV, TSV ou células coladas. Agrupe linhas e colunas, calcule somas, contagens e médias e copie ou baixe o resumo.",
+      },
+      ru: {
+        name: "Генератор сводных таблиц",
+        description:
+          "Создайте сводную таблицу из CSV, TSV или вставленных ячеек. Группируйте строки и столбцы, вычисляйте суммы, количества и средние и копируйте или скачивайте сводку.",
+      },
+      sv: {
+        name: "Pivottabellgenerator",
+        description:
+          "Skapa en pivottabell från CSV, TSV eller inklistrade kalkylbladsceller. Gruppera rader och kolumner, beräkna summor, antal och medelvärden och kopiera eller ladda ner sammanställningen.",
+      },
+      th: {
+        name: "สร้างตาราง Pivot",
+        description:
+          "สร้างตาราง Pivot จาก CSV, TSV หรือเซลล์สเปรดชีตที่วาง จัดกลุ่มแถวและคอลัมน์ คำนวณผลรวม จำนวนและค่าเฉลี่ย แล้วคัดลอกหรือดาวน์โหลดสรุป",
+      },
+      tr: {
+        name: "Pivot Tablo Oluşturucu",
+        description:
+          "CSV, TSV veya yapıştırılmış elektronik tablo hücrelerinden pivot tablo oluşturun. Satır ve sütunları gruplayın, toplamları, sayıları ve ortalamaları hesaplayıp özeti kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Tạo PivotTable",
+        description:
+          "Tạo bảng tổng hợp từ CSV, TSV hoặc ô bảng tính đã dán. Nhóm hàng và cột, tính tổng, số lượng và trung bình rồi sao chép hoặc tải bản tóm tắt.",
+      },
+      "zh-CN": {
+        name: "数据透视表生成器",
+        description:
+          "从 CSV、TSV 或粘贴的电子表格单元格创建数据透视表。按行列分组，计算求和、计数和平均值，再复制或下载汇总。",
+      },
+      "zh-TW": {
+        name: "樞紐分析表產生器",
+        description:
+          "從 CSV、TSV 或貼上的試算表儲存格建立樞紐分析表。依列欄分組，計算加總、計數和平均值，再複製或下載摘要。",
+      },
+    },
+  },
+  {
     slug: "pixel-art-editor",
     category: "image",
     icon: "film",
