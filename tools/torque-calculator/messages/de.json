@@ -1,0 +1,18 @@
+{
+  "solve": "Gesucht",
+  "torque": "Drehmoment",
+  "force": "Kraft",
+  "distance": "Abstand zum Drehpunkt",
+  "angle": "Winkel zwischen Radius und Kraft",
+  "unit": "Einheit für {field}",
+  "arm": "Senkrechter Hebelarm",
+  "invalid": "Verwende nichtnegative Zahlen mit höchstens 20 Zeichen und einen Winkel von 0° bis 180°.",
+  "impossible": "Diese Eingaben ergeben immer null Drehmoment. Ändere den Winkel oder den Nullwert.",
+  "indeterminate": "Jeder Wert ergibt null Drehmoment. Ändere den Winkel oder den anderen Nullwert für ein eindeutiges Ergebnis.",
+  "empty": "Gib die bekannten Werte ein.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

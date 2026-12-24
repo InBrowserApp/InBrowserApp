@@ -1,0 +1,18 @@
+{
+  "solve": "Calculer",
+  "torque": "Moment de force",
+  "force": "Force",
+  "distance": "Distance au pivot",
+  "angle": "Angle entre rayon et force",
+  "unit": "Unité de {field}",
+  "arm": "Bras de levier perpendiculaire",
+  "invalid": "Utilisez des nombres positifs ou nuls de 20 caractères maximum et un angle entre 0° et 180°.",
+  "impossible": "Ces valeurs donnent toujours un moment nul. Modifiez l’angle ou la valeur nulle.",
+  "indeterminate": "Toute valeur donne un moment nul. Modifiez l’angle ou l’autre valeur nulle pour obtenir un résultat unique.",
+  "empty": "Saisissez les valeurs connues pour voir le résultat.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

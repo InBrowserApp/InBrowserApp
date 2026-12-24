@@ -1,0 +1,18 @@
+{
+  "solve": "Calcola",
+  "torque": "Momento della forza",
+  "force": "Forza",
+  "distance": "Distanza dal fulcro",
+  "angle": "Angolo tra raggio e forza",
+  "unit": "Unità per {field}",
+  "arm": "Braccio perpendicolare",
+  "invalid": "Usa numeri non negativi fino a 20 caratteri e un angolo tra 0° e 180°.",
+  "impossible": "Questi valori danno sempre momento zero. Cambia l’angolo o il valore nullo.",
+  "indeterminate": "Qualsiasi valore dà momento zero. Cambia l’angolo o l’altro valore nullo per ottenere un risultato unico.",
+  "empty": "Inserisci i valori noti per vedere il risultato.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

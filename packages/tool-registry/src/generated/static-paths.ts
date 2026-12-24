@@ -90714,6 +90714,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "torque-calculator",
+    language: "ar",
+  },
+  {
+    slug: "torque-calculator",
+    language: "de",
+  },
+  {
+    slug: "torque-calculator",
+    language: "en",
+  },
+  {
+    slug: "torque-calculator",
+    language: "es",
+  },
+  {
+    slug: "torque-calculator",
+    language: "fr",
+  },
+  {
+    slug: "torque-calculator",
+    language: "he",
+  },
+  {
+    slug: "torque-calculator",
+    language: "hi",
+  },
+  {
+    slug: "torque-calculator",
+    language: "id",
+  },
+  {
+    slug: "torque-calculator",
+    language: "it",
+  },
+  {
+    slug: "torque-calculator",
+    language: "ja",
+  },
+  {
+    slug: "torque-calculator",
+    language: "ko",
+  },
+  {
+    slug: "torque-calculator",
+    language: "ms",
+  },
+  {
+    slug: "torque-calculator",
+    language: "nl",
+  },
+  {
+    slug: "torque-calculator",
+    language: "no",
+  },
+  {
+    slug: "torque-calculator",
+    language: "pl",
+  },
+  {
+    slug: "torque-calculator",
+    language: "pt",
+  },
+  {
+    slug: "torque-calculator",
+    language: "ru",
+  },
+  {
+    slug: "torque-calculator",
+    language: "sv",
+  },
+  {
+    slug: "torque-calculator",
+    language: "th",
+  },
+  {
+    slug: "torque-calculator",
+    language: "tr",
+  },
+  {
+    slug: "torque-calculator",
+    language: "vi",
+  },
+  {
+    slug: "torque-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "torque-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "torrent-downloader",
     language: "ar",
   },

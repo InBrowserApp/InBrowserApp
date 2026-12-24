@@ -1,0 +1,18 @@
+{
+  "solve": "Calcular",
+  "torque": "Torque",
+  "force": "Força",
+  "distance": "Distância ao pivô",
+  "angle": "Ângulo entre raio e força",
+  "unit": "Unidade de {field}",
+  "arm": "Braço de alavanca perpendicular",
+  "invalid": "Use números não negativos de até 20 caracteres e um ângulo entre 0° e 180°.",
+  "impossible": "Esses valores sempre resultam em torque zero. Altere o ângulo ou o valor zero.",
+  "indeterminate": "Qualquer valor resulta em torque zero. Altere o ângulo ou o outro valor zero para obter um resultado único.",
+  "empty": "Insira os valores conhecidos para ver o resultado.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,18 @@
+{
+  "solve": "Solve for",
+  "torque": "Torque",
+  "force": "Force",
+  "distance": "Distance from pivot",
+  "angle": "Angle between radius and force",
+  "unit": "Unit for {field}",
+  "arm": "Perpendicular moment arm",
+  "invalid": "Use nonnegative numbers up to 20 characters and an angle from 0° to 180°.",
+  "impossible": "These inputs always give zero torque. Change the angle or the zero value.",
+  "indeterminate": "Any value gives zero torque. Change the angle or the other zero input to find a unique result.",
+  "empty": "Enter the known values to see the result.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -4933,6 +4933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "topojson-geojson-converter",
   },
   {
+    category: "science",
+    name: "Kalkulator Torsi",
+    slug: "torque-calculator",
+  },
+  {
     category: "network",
     name: "Pengunduh Torrent",
     slug: "torrent-downloader",

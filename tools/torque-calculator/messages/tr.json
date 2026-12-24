@@ -1,0 +1,18 @@
+{
+  "solve": "Hesaplanacak değer",
+  "torque": "Tork",
+  "force": "Kuvvet",
+  "distance": "Dönme noktasına uzaklık",
+  "angle": "Yarıçap ile kuvvet arasındaki açı",
+  "unit": "{field} için birim",
+  "arm": "Dik kuvvet kolu",
+  "invalid": "En fazla 20 karakterlik negatif olmayan sayılar ve 0° ile 180° arasında bir açı kullanın.",
+  "impossible": "Bu girdiler her zaman sıfır tork verir. Açıyı veya sıfır değerini değiştirin.",
+  "indeterminate": "Her değer sıfır tork verir. Tek bir sonuç bulmak için açıyı veya diğer sıfır girdisini değiştirin.",
+  "empty": "Sonucu görmek için bilinen değerleri girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

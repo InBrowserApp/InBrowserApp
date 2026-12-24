@@ -1,0 +1,18 @@
+{
+  "solve": "Beräkna",
+  "torque": "Vridmoment",
+  "force": "Kraft",
+  "distance": "Avstånd från vridpunkten",
+  "angle": "Vinkel mellan radie och kraft",
+  "unit": "Enhet för {field}",
+  "arm": "Vinkelrät momentarm",
+  "invalid": "Ange icke-negativa tal med högst 20 tecken och en vinkel från 0° till 180°.",
+  "impossible": "Dessa värden ger alltid noll vridmoment. Ändra vinkeln eller nollvärdet.",
+  "indeterminate": "Alla värden ger noll vridmoment. Ändra vinkeln eller det andra nollvärdet för ett entydigt resultat.",
+  "empty": "Ange de kända värdena.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

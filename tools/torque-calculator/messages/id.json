@@ -1,0 +1,18 @@
+{
+  "solve": "Hitung",
+  "torque": "Torsi",
+  "force": "Gaya",
+  "distance": "Jarak dari titik putar",
+  "angle": "Sudut antara radius dan gaya",
+  "unit": "Satuan untuk {field}",
+  "arm": "Lengan momen tegak lurus",
+  "invalid": "Gunakan bilangan nonnegatif hingga 20 karakter dan sudut dari 0° hingga 180°.",
+  "impossible": "Masukan ini selalu menghasilkan torsi nol. Ubah sudut atau nilai nol.",
+  "indeterminate": "Nilai apa pun menghasilkan torsi nol. Ubah sudut atau masukan nol lainnya untuk hasil tunggal.",
+  "empty": "Masukkan nilai yang diketahui untuk melihat hasil.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
