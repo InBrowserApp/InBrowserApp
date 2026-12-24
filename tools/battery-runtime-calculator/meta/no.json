@@ -1,0 +1,4 @@
+{
+  "name": "Batteritidskalkulator",
+  "description": "Anslå hvor lenge et batteri eller en strømstasjon varer. Bruk Wh, kWh, Ah eller mAh med gjennomsnittlig effekt eller strøm og juster brukbar kapasitet."
+}

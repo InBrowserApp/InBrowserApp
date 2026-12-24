@@ -24,6 +24,7 @@ export {
   BadgeCheck,
   BadgePercent,
   BatteryCharging,
+  BatteryMedium,
   Barcode,
   Binary,
   Blend,

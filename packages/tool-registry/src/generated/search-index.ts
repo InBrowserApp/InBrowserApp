@@ -11467,6 +11467,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "battery-runtime-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "battery-medium",
+    tags: [
+      "battery runtime calculator",
+      "battery life calculator",
+      "battery backup time",
+      "portable power station",
+      "power bank",
+      "mAh",
+      "Ah",
+      "Wh",
+      "battery discharge time",
+      "watts",
+      "current draw",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة تشغيل البطارية",
+        description:
+          "قدّر مدة تشغيل البطارية أو محطة الطاقة. استخدم Wh أو kWh أو Ah أو mAh مع متوسط القدرة أو التيار واضبط السعة القابلة للاستخدام.",
+      },
+      de: {
+        name: "Batterielaufzeit-Rechner",
+        description:
+          "Schätze die Laufzeit einer Batterie oder Powerstation. Verwende Wh, kWh, Ah oder mAh mit mittlerer Leistung oder Stromstärke und passe die nutzbare Kapazität an.",
+      },
+      en: {
+        name: "Battery Runtime Calculator",
+        description:
+          "Estimate how long a battery or power station will last. Use Wh, kWh, Ah or mAh with average power or current and adjust for usable capacity.",
+      },
+      es: {
+        name: "Calculadora de autonomía de batería",
+        description:
+          "Estima cuánto durará una batería o estación de energía. Usa Wh, kWh, Ah o mAh con potencia o corriente media y ajusta la capacidad utilizable.",
+      },
+      fr: {
+        name: "Calculateur d’autonomie de batterie",
+        description:
+          "Estimez l’autonomie d’une batterie ou station d’énergie. Utilisez Wh, kWh, Ah ou mAh avec la puissance ou le courant moyen et ajustez la capacité utilisable.",
+      },
+      he: {
+        name: "מחשבון זמן פעולת סוללה",
+        description:
+          "אמדו כמה זמן סוללה או תחנת כוח תחזיק. השתמשו ב־Wh, ‏kWh, ‏Ah או mAh עם הספק או זרם ממוצע והתאימו את הקיבולת השימושית.",
+      },
+      hi: {
+        name: "बैटरी रनटाइम कैलकुलेटर",
+        description:
+          "अनुमान लगाएँ बैटरी या पावर स्टेशन कितनी देर चलेगा। औसत पावर या करंट के साथ Wh, kWh, Ah या mAh लें और उपयोग योग्य क्षमता बदलें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pakai Baterai",
+        description:
+          "Perkirakan berapa lama baterai atau power station bertahan. Gunakan Wh, kWh, Ah, atau mAh dengan daya atau arus rata-rata dan sesuaikan kapasitas yang dapat digunakan.",
+      },
+      it: {
+        name: "Calcolatore autonomia batteria",
+        description:
+          "Stima quanto dura una batteria o una stazione di energia. Usa Wh, kWh, Ah o mAh con potenza o corrente media e regola la capacità utilizzabile.",
+      },
+      ja: {
+        name: "バッテリー稼働時間計算機",
+        description:
+          "バッテリーやポータブル電源の稼働時間を推定。Wh、kWh、Ah、mAhと平均電力・電流を使い、使用可能容量を調整できます。",
+      },
+      ko: {
+        name: "배터리 사용 시간 계산기",
+        description:
+          "배터리나 휴대용 전원 장치의 사용 시간을 추정합니다. Wh, kWh, Ah 또는 mAh와 평균 전력이나 전류를 사용하고 사용 가능 용량을 조절하세요.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Bateri",
+        description:
+          "Anggarkan tempoh bateri atau stesen kuasa bertahan. Gunakan Wh, kWh, Ah atau mAh dengan kuasa atau arus purata dan laraskan kapasiti boleh guna.",
+      },
+      nl: {
+        name: "Accuduurcalculator",
+        description:
+          "Schat hoe lang een accu of powerstation meegaat. Gebruik Wh, kWh, Ah of mAh met gemiddeld vermogen of stroom en pas de bruikbare capaciteit aan.",
+      },
+      no: {
+        name: "Batteritidskalkulator",
+        description:
+          "Anslå hvor lenge et batteri eller en strømstasjon varer. Bruk Wh, kWh, Ah eller mAh med gjennomsnittlig effekt eller strøm og juster brukbar kapasitet.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy akumulatora",
+        description:
+          "Oszacuj czas pracy akumulatora lub stacji zasilania. Użyj Wh, kWh, Ah lub mAh ze średnią mocą albo prądem i dostosuj pojemność użyteczną.",
+      },
+      pt: {
+        name: "Calculadora de autonomia de bateria",
+        description:
+          "Estime quanto tempo dura uma bateria ou estação de energia. Use Wh, kWh, Ah ou mAh com potência ou corrente média e ajuste a capacidade utilizável.",
+      },
+      ru: {
+        name: "Калькулятор времени работы батареи",
+        description:
+          "Оцените время работы батареи или зарядной станции. Используйте Wh, kWh, Ah или mAh со средней мощностью или током и настройте используемую ёмкость.",
+      },
+      sv: {
+        name: "Batteritidskalkylator",
+        description:
+          "Uppskatta hur länge ett batteri eller en kraftstation räcker. Använd Wh, kWh, Ah eller mAh med genomsnittlig effekt eller ström och justera användbar kapacitet.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาการใช้งานแบตเตอรี่",
+        description:
+          "ประมาณเวลาใช้งานแบตเตอรี่หรือสถานีพลังงาน ใช้ Wh, kWh, Ah หรือ mAh กับกำลังไฟหรือกระแสเฉลี่ยและปรับความจุที่ใช้งานได้",
+      },
+      tr: {
+        name: "Pil Çalışma Süresi Hesaplayıcı",
+        description:
+          "Bir pilin veya taşınabilir güç istasyonunun ne kadar dayanacağını tahmin edin. Ortalama güç veya akımla Wh, kWh, Ah veya mAh kullanın ve kullanılabilir kapasiteyi ayarlayın.",
+      },
+      vi: {
+        name: "Máy tính thời gian dùng pin",
+        description:
+          "Ước tính thời gian dùng pin hoặc trạm điện di động. Dùng Wh, kWh, Ah hoặc mAh với công suất hay dòng điện trung bình và điều chỉnh dung lượng sử dụng được.",
+      },
+      "zh-CN": {
+        name: "电池续航时间计算器",
+        description:
+          "估算电池或便携电源可运行多久。使用 Wh、kWh、Ah 或 mAh 及平均功率或电流，并调整可用容量。",
+      },
+      "zh-TW": {
+        name: "電池續航時間計算機",
+        description:
+          "估算電池或攜帶式電源可運行多久。使用 Wh、kWh、Ah 或 mAh 及平均功率或電流，並調整可用容量。",
+      },
+    },
+  },
+  {
     slug: "bcrypt-hash-password",
     category: "crypto",
     icon: "lock",

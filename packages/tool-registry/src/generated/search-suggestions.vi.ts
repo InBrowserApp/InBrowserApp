@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "batch-image-converter",
   },
   {
+    category: "science",
+    name: "Máy tính thời gian dùng pin",
+    slug: "battery-runtime-calculator",
+  },
+  {
     category: "crypto",
     name: "Trình tạo hash mật khẩu bcrypt",
     slug: "bcrypt-hash-password",

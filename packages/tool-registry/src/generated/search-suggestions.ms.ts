@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "batch-image-converter",
   },
   {
+    category: "science",
+    name: "Kalkulator Tempoh Bateri",
+    slug: "battery-runtime-calculator",
+  },
+  {
     category: "crypto",
     name: "Penjana Hash Kata Laluan bcrypt",
     slug: "bcrypt-hash-password",
