@@ -1203,6 +1203,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),
   "time-adder": () => import("@tool/time-adder/page"),
   "time-diff-calculator": () => import("@tool/time-diff-calculator/page"),
+  "time-lapse-calculator": () => import("@tool/time-lapse-calculator/page"),
   "time-zone-converter": () => import("@tool/time-zone-converter/page"),
   "timecode-calculator": () => import("@tool/timecode-calculator/page"),
   timer: () => import("@tool/timer/page"),

@@ -1,0 +1,20 @@
+{
+  "settings": "Opptaksplan",
+  "solve": "Beregn",
+  "interval": "Opptaksintervall",
+  "clip": "Videolengde",
+  "duration": "Opptakstid",
+  "fps": "Bildefrekvens ved avspilling",
+  "size": "Gjennomsnittlig bildestørrelse (valgfritt)",
+  "photos": "Antall bilder",
+  "last": "Siste opptak starter ved",
+  "storage": "Anslått lagringsplass",
+  "hint": "Første opptak starter ved null. Sett av tid til eksponering og lagring.",
+  "empty": "Angi tider og bildefrekvens for å planlegge opptaket.",
+  "positive": "Skriv inn et tall større enn null.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

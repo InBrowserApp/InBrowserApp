@@ -1,0 +1,20 @@
+{
+  "settings": "Rencana pemotretan",
+  "solve": "Hitung",
+  "interval": "Interval pemotretan",
+  "clip": "Durasi video",
+  "duration": "Durasi pemotretan",
+  "fps": "Laju frame pemutaran",
+  "size": "Ukuran foto rata-rata (opsional)",
+  "photos": "Jumlah foto",
+  "last": "Foto terakhir dimulai pada",
+  "storage": "Perkiraan penyimpanan",
+  "hint": "Foto pertama dimulai pada nol. Sisakan waktu untuk eksposur dan penyimpanan di antara foto.",
+  "empty": "Masukkan waktu dan laju frame untuk merencanakan pemotretan.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

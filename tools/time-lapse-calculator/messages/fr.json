@@ -1,0 +1,20 @@
+{
+  "settings": "Plan de prise de vue",
+  "solve": "Calculer",
+  "interval": "Intervalle de prise de vue",
+  "clip": "Durée de la vidéo",
+  "duration": "Durée de prise de vue",
+  "fps": "Fréquence d’images en lecture",
+  "size": "Taille moyenne d’une photo (facultatif)",
+  "photos": "Nombre de photos",
+  "last": "Dernière prise à",
+  "storage": "Stockage estimé",
+  "hint": "La première prise commence à zéro. Prévoyez du temps pour l’exposition et l’enregistrement entre les prises.",
+  "empty": "Saisissez les durées et la fréquence d’images pour planifier.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

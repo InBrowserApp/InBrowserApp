@@ -1,0 +1,20 @@
+{
+  "settings": "Opname plannen",
+  "solve": "Berekenen",
+  "interval": "Opname-interval",
+  "clip": "Videolengte",
+  "duration": "Opnameduur",
+  "fps": "Afspeelframesnelheid",
+  "size": "Gemiddelde fotogrootte (optioneel)",
+  "photos": "Aantal foto’s",
+  "last": "Laatste opname begint op",
+  "storage": "Geschatte opslag",
+  "hint": "De eerste opname begint op nul. Houd tijd vrij voor belichting en opslaan.",
+  "empty": "Vul de tijden en framesnelheid in om je opname te plannen.",
+  "positive": "Vul een getal groter dan nul in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

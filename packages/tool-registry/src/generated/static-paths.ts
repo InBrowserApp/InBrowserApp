@@ -88782,6 +88782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "time-lapse-calculator",
+    language: "ar",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "de",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "en",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "es",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "fr",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "he",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "hi",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "id",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "it",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "ja",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "ko",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "ms",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "nl",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "no",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "pl",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "pt",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "ru",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "sv",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "th",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "tr",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "vi",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "time-lapse-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "time-zone-converter",
     language: "ar",
   },

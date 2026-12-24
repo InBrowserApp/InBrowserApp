@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-diff-calculator",
   },
   {
+    category: "video",
+    name: "حاسبة التصوير المتتابع زمنيًا",
+    slug: "time-lapse-calculator",
+  },
+  {
     category: "time",
     name: "محول المناطق الزمنية",
     slug: "time-zone-converter",

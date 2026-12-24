@@ -125085,6 +125085,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "time-lapse-calculator",
+    category: "video",
+    secondaryCategories: ["time"],
+    icon: "camera",
+    tags: [
+      "timelapse",
+      "time lapse",
+      "intervalometer",
+      "shooting interval",
+      "clip length",
+      "FPS",
+      "photo count",
+      "memory card",
+      "photography",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التصوير المتتابع زمنيًا",
+        description:
+          "خطط لتصوير متتابع زمنيًا. احسب الفترة بين الصور أو مدة الفيديو النهائي أو مدة التصوير، وعدد الصور ومساحة بطاقة الذاكرة.",
+      },
+      de: {
+        name: "Zeitraffer-Rechner",
+        description:
+          "Plane eine Zeitrafferaufnahme: Berechne Aufnahmeintervall, Videolänge oder Aufnahmedauer sowie Fotozahl und Speicherbedarf.",
+      },
+      en: {
+        name: "Time-Lapse Calculator",
+        description:
+          "Plan a time-lapse shoot. Calculate the interval between photos, final video length or shooting duration, plus the number of photos and memory card space.",
+      },
+      es: {
+        name: "Calculadora de time-lapse",
+        description:
+          "Planifica una sesión de time-lapse. Calcula el intervalo entre fotos, la duración del vídeo o de la captura, además del número de fotos y el espacio en la tarjeta.",
+      },
+      fr: {
+        name: "Calculateur de time-lapse",
+        description:
+          "Planifiez une prise de vue en accéléré. Calculez l’intervalle entre photos, la durée finale de la vidéo ou la durée de prise de vue, ainsi que le nombre de photos et l’espace mémoire.",
+      },
+      he: {
+        name: "מחשבון צילום בהילוך זמן",
+        description:
+          "תכננו צילום בהילוך זמן. חשבו את המרווח בין תמונות, אורך הסרטון או משך הצילום, מספר התמונות ומקום בכרטיס הזיכרון.",
+      },
+      hi: {
+        name: "टाइम-लैप्स कैलकुलेटर",
+        description:
+          "टाइम-लैप्स शूट की योजना बनाएँ। तस्वीरों का अंतराल, अंतिम वीडियो लंबाई या शूट अवधि, फ़ोटो संख्या और मेमोरी कार्ड स्थान निकालें।",
+      },
+      id: {
+        name: "Kalkulator Selang Waktu",
+        description:
+          "Rencanakan pemotretan selang waktu. Hitung interval foto, durasi video akhir atau durasi pemotretan, jumlah foto, dan ruang kartu memori.",
+      },
+      it: {
+        name: "Calcolatore time-lapse",
+        description:
+          "Pianifica una ripresa time-lapse. Calcola l’intervallo tra foto, la durata del video finale o della ripresa, oltre al numero di foto e allo spazio sulla scheda.",
+      },
+      ja: {
+        name: "タイムラプス計算機",
+        description:
+          "タイムラプス撮影を計画します。撮影間隔、完成動画の長さ、撮影時間のほか、写真枚数とメモリーカードの容量を計算します。",
+      },
+      ko: {
+        name: "타임랩스 계산기",
+        description:
+          "타임랩스 촬영을 계획하세요. 촬영 간격, 최종 영상 길이 또는 촬영 시간과 사진 수 및 메모리 카드 공간을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Selang Masa",
+        description:
+          "Rancang penggambaran selang masa. Kira sela antara foto, panjang video akhir atau tempoh penggambaran, bilangan foto dan ruang kad memori.",
+      },
+      nl: {
+        name: "Timelapse calculator",
+        description:
+          "Plan een timelapse: bereken het opname-interval, de videolengte of opnameduur, het aantal foto’s en de benodigde opslag.",
+      },
+      no: {
+        name: "Timelapse-kalkulator",
+        description:
+          "Planlegg et timelapseopptak: beregn opptaksintervall, videolengde eller opptakstid samt antall bilder og lagringsplass.",
+      },
+      pl: {
+        name: "Kalkulator filmu poklatkowego",
+        description:
+          "Zaplanuj film poklatkowy: oblicz odstęp między zdjęciami, długość filmu lub czas fotografowania oraz liczbę zdjęć i potrzebną pamięć.",
+      },
+      pt: {
+        name: "Calculadora de time-lapse",
+        description:
+          "Planeje uma captura em time-lapse. Calcule o intervalo entre fotos, a duração do vídeo final ou da captura, além do número de fotos e do espaço no cartão.",
+      },
+      ru: {
+        name: "Калькулятор таймлапса",
+        description:
+          "Спланируйте интервальную съёмку: рассчитайте интервал, длительность видео или съёмки, число кадров и место на карте памяти.",
+      },
+      sv: {
+        name: "Timelapse-kalkylator",
+        description:
+          "Planera en timelapse: beräkna bildintervall, videolängd eller inspelningstid samt antal bilder och lagringsutrymme.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทม์แลปส์",
+        description:
+          "วางแผนถ่ายไทม์แลปส์ คำนวณช่วงห่างระหว่างภาพ ความยาววิดีโอหรือระยะเวลาถ่าย รวมถึงจำนวนภาพและพื้นที่การ์ดหน่วยความจำ",
+      },
+      tr: {
+        name: "Time-Lapse Hesaplayıcı",
+        description:
+          "Time-lapse çekimi planlayın. Fotoğraflar arasındaki aralığı, son video süresini veya çekim süresini, fotoğraf sayısını ve hafıza kartı alanını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tua nhanh thời gian",
+        description:
+          "Lập kế hoạch quay tua nhanh thời gian. Tính khoảng cách giữa các ảnh, độ dài video hoặc thời gian chụp, cùng số ảnh và dung lượng thẻ nhớ.",
+      },
+      "zh-CN": {
+        name: "延时摄影计算器",
+        description:
+          "规划延时摄影。计算拍摄间隔、最终视频时长或拍摄时长，以及照片数量和存储卡空间。",
+      },
+      "zh-TW": {
+        name: "縮時攝影計算機",
+        description:
+          "規劃縮時攝影。計算拍攝間隔、最終影片長度或拍攝時間，以及照片數量和記憶卡空間。",
+      },
+    },
+  },
+  {
     slug: "time-zone-converter",
     category: "time",
     icon: "globe",

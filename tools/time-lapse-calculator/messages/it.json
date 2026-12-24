@@ -1,0 +1,20 @@
+{
+  "settings": "Piano di ripresa",
+  "solve": "Calcola",
+  "interval": "Intervallo di scatto",
+  "clip": "Durata video",
+  "duration": "Durata ripresa",
+  "fps": "Frequenza fotogrammi di riproduzione",
+  "size": "Dimensione media foto (facoltativa)",
+  "photos": "Numero di foto",
+  "last": "Ultimo scatto a",
+  "storage": "Spazio stimato",
+  "hint": "Il primo scatto inizia a zero. Lascia tempo per esposizione e salvataggio tra gli scatti.",
+  "empty": "Inserisci tempi e frequenza fotogrammi per pianificare.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

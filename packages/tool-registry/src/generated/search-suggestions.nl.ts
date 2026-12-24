@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-diff-calculator",
   },
   {
+    category: "video",
+    name: "Timelapse calculator",
+    slug: "time-lapse-calculator",
+  },
+  {
     category: "time",
     name: "Tijdzoneconverter",
     slug: "time-zone-converter",

@@ -1,0 +1,20 @@
+{
+  "settings": "Kế hoạch chụp",
+  "solve": "Tính",
+  "interval": "Khoảng cách chụp",
+  "clip": "Độ dài video",
+  "duration": "Thời gian chụp",
+  "fps": "Tốc độ khung hình phát lại",
+  "size": "Kích thước ảnh trung bình (tùy chọn)",
+  "photos": "Số ảnh",
+  "last": "Ảnh cuối bắt đầu tại",
+  "storage": "Dung lượng ước tính",
+  "hint": "Ảnh đầu tiên bắt đầu tại thời điểm 0. Hãy dành thời gian phơi sáng và lưu ảnh.",
+  "empty": "Nhập thời gian và tốc độ khung hình để lập kế hoạch.",
+  "positive": "Nhập số lớn hơn 0.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
