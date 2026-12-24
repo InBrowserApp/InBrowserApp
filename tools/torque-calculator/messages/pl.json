@@ -1,0 +1,18 @@
+{
+  "solve": "Oblicz",
+  "torque": "Moment siły",
+  "force": "Siła",
+  "distance": "Odległość od punktu obrotu",
+  "angle": "Kąt między promieniem a siłą",
+  "unit": "Jednostka: {field}",
+  "arm": "Prostopadłe ramię siły",
+  "invalid": "Użyj liczb nieujemnych do 20 znaków i kąta od 0° do 180°.",
+  "impossible": "Te dane zawsze dają zerowy moment. Zmień kąt lub wartość zerową.",
+  "indeterminate": "Każda wartość daje zerowy moment. Zmień kąt lub drugą wartość zerową, aby uzyskać jednoznaczny wynik.",
+  "empty": "Wpisz znane wartości.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

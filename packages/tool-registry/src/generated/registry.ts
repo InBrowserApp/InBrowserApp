@@ -131260,6 +131260,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "torque-calculator",
+    category: "science",
+    icon: "wrench",
+    tags: [
+      "torque calculator",
+      "moment of force",
+      "lever arm",
+      "moment arm",
+      "wrench",
+      "newton meters",
+      "foot pounds",
+      "force angle",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عزم الدوران",
+        description:
+          "احسب عزم الدوران أو القوة أو المسافة من المحور لرافعة أو مفتاح ربط. غيّر زاوية القوة وبدّل بين N·m وlbf·ft وlbf·in.",
+      },
+      de: {
+        name: "Drehmomentrechner",
+        description:
+          "Berechne Drehmoment, Kraft oder Abstand zum Drehpunkt für Hebel und Schraubenschlüssel. Passe den Kraftwinkel an und wechsle zwischen N·m, lbf·ft und lbf·in.",
+      },
+      en: {
+        name: "Torque Calculator",
+        description:
+          "Calculate torque, force or distance from a pivot for a lever or wrench. Adjust the force angle and switch between N·m, lbf·ft and lbf·in.",
+      },
+      es: {
+        name: "Calculadora de momento de fuerza",
+        description:
+          "Calcula el momento, la fuerza o la distancia al punto de giro de una palanca o llave. Ajusta el ángulo de la fuerza y cambia entre N·m, lbf·ft y lbf·in.",
+      },
+      fr: {
+        name: "Calculatrice de moment de force",
+        description:
+          "Calculez le moment, la force ou la distance au pivot d’un levier ou d’une clé. Ajustez l’angle de la force et choisissez entre N·m, lbf·ft et lbf·in.",
+      },
+      he: {
+        name: "מחשבון מומנט כוח",
+        description:
+          "חשבו מומנט, כוח או מרחק מהציר למנוף או למפתח. שנו את זווית הכוח ועברו בין N·m, lbf·ft ו־lbf·in.",
+      },
+      hi: {
+        name: "बलाघूर्ण कैलकुलेटर",
+        description:
+          "लीवर या रिंच के लिए बलाघूर्ण, बल या धुरी से दूरी निकालें। बल का कोण बदलें और N·m, lbf·ft तथा lbf·in चुनें।",
+      },
+      id: {
+        name: "Kalkulator Torsi",
+        description:
+          "Hitung torsi, gaya, atau jarak dari titik putar untuk tuas atau kunci. Sesuaikan sudut gaya dan pilih N·m, lbf·ft, atau lbf·in.",
+      },
+      it: {
+        name: "Calcolatrice del momento della forza",
+        description:
+          "Calcola momento, forza o distanza dal fulcro per una leva o una chiave. Regola l’angolo della forza e scegli tra N·m, lbf·ft e lbf·in.",
+      },
+      ja: {
+        name: "トルク計算機",
+        description:
+          "てこやレンチのトルク、力、支点からの距離を計算します。力の角度を調整し、N·m、lbf·ft、lbf·inを切り替えられます。",
+      },
+      ko: {
+        name: "토크 계산기",
+        description:
+          "지레나 렌치의 토크, 힘 또는 회전축까지의 거리를 계산합니다. 힘의 각도를 조절하고 N·m, lbf·ft, lbf·in 단위를 전환하세요.",
+      },
+      ms: {
+        name: "Kalkulator Tork",
+        description:
+          "Kira tork, daya atau jarak dari pangsi bagi tuas atau perengkuh. Laraskan sudut daya dan tukar antara N·m, lbf·ft dan lbf·in.",
+      },
+      nl: {
+        name: "Momentcalculator",
+        description:
+          "Bereken het krachtmoment, de kracht of de afstand tot het draaipunt voor een hefboom of sleutel. Pas de hoek aan en wissel tussen N·m, lbf·ft en lbf·in.",
+      },
+      no: {
+        name: "Beregn dreiemoment",
+        description:
+          "Beregn dreiemoment, kraft eller avstand fra dreiepunktet for en vektstang eller skiftenøkkel. Juster vinkelen og bytt mellom N·m, lbf·ft og lbf·in.",
+      },
+      pl: {
+        name: "Kalkulator momentu siły",
+        description:
+          "Oblicz moment siły, siłę lub odległość od punktu obrotu dla dźwigni lub klucza. Zmień kąt i jednostki N·m, lbf·ft lub lbf·in.",
+      },
+      pt: {
+        name: "Calculadora de torque",
+        description:
+          "Calcule torque, força ou distância ao pivô de uma alavanca ou chave. Ajuste o ângulo da força e alterne entre N·m, lbf·ft e lbf·in.",
+      },
+      ru: {
+        name: "Калькулятор момента силы",
+        description:
+          "Рассчитайте момент силы, силу или расстояние до точки вращения для рычага или ключа. Изменяйте угол и единицы N·m, lbf·ft и lbf·in.",
+      },
+      sv: {
+        name: "Beräkna vridmoment",
+        description:
+          "Beräkna vridmoment, kraft eller avstånd från vridpunkten för en hävstång eller skiftnyckel. Justera vinkeln och växla mellan N·m, lbf·ft och lbf·in.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงบิด",
+        description:
+          "คำนวณแรงบิด แรง หรือระยะจากจุดหมุนสำหรับคานหรือประแจ ปรับมุมของแรงและสลับหน่วย N·m, lbf·ft และ lbf·in",
+      },
+      tr: {
+        name: "Tork Hesaplayıcı",
+        description:
+          "Bir kaldıraç veya anahtar için torku, kuvveti veya dönme noktasına uzaklığı hesaplayın. Kuvvet açısını ayarlayın ve N·m, lbf·ft ve lbf·in arasında geçiş yapın.",
+      },
+      vi: {
+        name: "Máy tính mômen lực",
+        description:
+          "Tính mômen lực, lực hoặc khoảng cách từ trục quay cho đòn bẩy hay cờ lê. Điều chỉnh góc lực và chuyển giữa N·m, lbf·ft và lbf·in.",
+      },
+      "zh-CN": {
+        name: "扭矩计算器",
+        description:
+          "根据施力大小、施力点到支点的距离和夹角计算力矩（扭矩），也可反求力或距离。支持 N·m、lbf·ft 和 lbf·in 等单位。",
+      },
+      "zh-TW": {
+        name: "扭矩計算機",
+        description:
+          "依施力大小、施力點到支點的距離和夾角計算力矩（扭矩），也可反推施力大小或距離。支援 N·m、lbf·ft 和 lbf·in 等單位。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "gear-ratio-calculator",
+      "vector-calculator",
+    ],
+  },
+  {
     slug: "torrent-downloader",
     category: "network",
     icon: "download",
@@ -277632,6 +277769,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "geojson-viewer",
       "geojson-geometry-editor",
       "geopackage-geojson-converter",
+    ],
+  },
+  "torque-calculator": {
+    slug: "torque-calculator",
+    category: "science",
+    icon: "wrench",
+    tags: [
+      "torque calculator",
+      "moment of force",
+      "lever arm",
+      "moment arm",
+      "wrench",
+      "newton meters",
+      "foot pounds",
+      "force angle",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عزم الدوران",
+        description:
+          "احسب عزم الدوران أو القوة أو المسافة من المحور لرافعة أو مفتاح ربط. غيّر زاوية القوة وبدّل بين N·m وlbf·ft وlbf·in.",
+      },
+      de: {
+        name: "Drehmomentrechner",
+        description:
+          "Berechne Drehmoment, Kraft oder Abstand zum Drehpunkt für Hebel und Schraubenschlüssel. Passe den Kraftwinkel an und wechsle zwischen N·m, lbf·ft und lbf·in.",
+      },
+      en: {
+        name: "Torque Calculator",
+        description:
+          "Calculate torque, force or distance from a pivot for a lever or wrench. Adjust the force angle and switch between N·m, lbf·ft and lbf·in.",
+      },
+      es: {
+        name: "Calculadora de momento de fuerza",
+        description:
+          "Calcula el momento, la fuerza o la distancia al punto de giro de una palanca o llave. Ajusta el ángulo de la fuerza y cambia entre N·m, lbf·ft y lbf·in.",
+      },
+      fr: {
+        name: "Calculatrice de moment de force",
+        description:
+          "Calculez le moment, la force ou la distance au pivot d’un levier ou d’une clé. Ajustez l’angle de la force et choisissez entre N·m, lbf·ft et lbf·in.",
+      },
+      he: {
+        name: "מחשבון מומנט כוח",
+        description:
+          "חשבו מומנט, כוח או מרחק מהציר למנוף או למפתח. שנו את זווית הכוח ועברו בין N·m, lbf·ft ו־lbf·in.",
+      },
+      hi: {
+        name: "बलाघूर्ण कैलकुलेटर",
+        description:
+          "लीवर या रिंच के लिए बलाघूर्ण, बल या धुरी से दूरी निकालें। बल का कोण बदलें और N·m, lbf·ft तथा lbf·in चुनें।",
+      },
+      id: {
+        name: "Kalkulator Torsi",
+        description:
+          "Hitung torsi, gaya, atau jarak dari titik putar untuk tuas atau kunci. Sesuaikan sudut gaya dan pilih N·m, lbf·ft, atau lbf·in.",
+      },
+      it: {
+        name: "Calcolatrice del momento della forza",
+        description:
+          "Calcola momento, forza o distanza dal fulcro per una leva o una chiave. Regola l’angolo della forza e scegli tra N·m, lbf·ft e lbf·in.",
+      },
+      ja: {
+        name: "トルク計算機",
+        description:
+          "てこやレンチのトルク、力、支点からの距離を計算します。力の角度を調整し、N·m、lbf·ft、lbf·inを切り替えられます。",
+      },
+      ko: {
+        name: "토크 계산기",
+        description:
+          "지레나 렌치의 토크, 힘 또는 회전축까지의 거리를 계산합니다. 힘의 각도를 조절하고 N·m, lbf·ft, lbf·in 단위를 전환하세요.",
+      },
+      ms: {
+        name: "Kalkulator Tork",
+        description:
+          "Kira tork, daya atau jarak dari pangsi bagi tuas atau perengkuh. Laraskan sudut daya dan tukar antara N·m, lbf·ft dan lbf·in.",
+      },
+      nl: {
+        name: "Momentcalculator",
+        description:
+          "Bereken het krachtmoment, de kracht of de afstand tot het draaipunt voor een hefboom of sleutel. Pas de hoek aan en wissel tussen N·m, lbf·ft en lbf·in.",
+      },
+      no: {
+        name: "Beregn dreiemoment",
+        description:
+          "Beregn dreiemoment, kraft eller avstand fra dreiepunktet for en vektstang eller skiftenøkkel. Juster vinkelen og bytt mellom N·m, lbf·ft og lbf·in.",
+      },
+      pl: {
+        name: "Kalkulator momentu siły",
+        description:
+          "Oblicz moment siły, siłę lub odległość od punktu obrotu dla dźwigni lub klucza. Zmień kąt i jednostki N·m, lbf·ft lub lbf·in.",
+      },
+      pt: {
+        name: "Calculadora de torque",
+        description:
+          "Calcule torque, força ou distância ao pivô de uma alavanca ou chave. Ajuste o ângulo da força e alterne entre N·m, lbf·ft e lbf·in.",
+      },
+      ru: {
+        name: "Калькулятор момента силы",
+        description:
+          "Рассчитайте момент силы, силу или расстояние до точки вращения для рычага или ключа. Изменяйте угол и единицы N·m, lbf·ft и lbf·in.",
+      },
+      sv: {
+        name: "Beräkna vridmoment",
+        description:
+          "Beräkna vridmoment, kraft eller avstånd från vridpunkten för en hävstång eller skiftnyckel. Justera vinkeln och växla mellan N·m, lbf·ft och lbf·in.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงบิด",
+        description:
+          "คำนวณแรงบิด แรง หรือระยะจากจุดหมุนสำหรับคานหรือประแจ ปรับมุมของแรงและสลับหน่วย N·m, lbf·ft และ lbf·in",
+      },
+      tr: {
+        name: "Tork Hesaplayıcı",
+        description:
+          "Bir kaldıraç veya anahtar için torku, kuvveti veya dönme noktasına uzaklığı hesaplayın. Kuvvet açısını ayarlayın ve N·m, lbf·ft ve lbf·in arasında geçiş yapın.",
+      },
+      vi: {
+        name: "Máy tính mômen lực",
+        description:
+          "Tính mômen lực, lực hoặc khoảng cách từ trục quay cho đòn bẩy hay cờ lê. Điều chỉnh góc lực và chuyển giữa N·m, lbf·ft và lbf·in.",
+      },
+      "zh-CN": {
+        name: "扭矩计算器",
+        description:
+          "根据施力大小、施力点到支点的距离和夹角计算力矩（扭矩），也可反求力或距离。支持 N·m、lbf·ft 和 lbf·in 等单位。",
+      },
+      "zh-TW": {
+        name: "扭矩計算機",
+        description:
+          "依施力大小、施力點到支點的距離和夾角計算力矩（扭矩），也可反推施力大小或距離。支援 N·m、lbf·ft 和 lbf·in 等單位。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "gear-ratio-calculator",
+      "vector-calculator",
     ],
   },
   "torrent-downloader": {

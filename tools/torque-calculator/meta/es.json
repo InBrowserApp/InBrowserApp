@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de momento de fuerza",
+  "description": "Calcula el momento, la fuerza o la distancia al punto de giro de una palanca o llave. Ajusta el ángulo de la fuerza y cambia entre N·m, lbf·ft y lbf·in."
+}

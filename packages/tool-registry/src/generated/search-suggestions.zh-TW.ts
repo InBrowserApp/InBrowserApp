@@ -4933,6 +4933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "topojson-geojson-converter",
   },
   {
+    category: "science",
+    name: "扭矩計算機",
+    slug: "torque-calculator",
+  },
+  {
     category: "network",
     name: "Torrent 下載器",
     slug: "torrent-downloader",

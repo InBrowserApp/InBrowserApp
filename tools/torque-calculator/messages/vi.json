@@ -1,0 +1,18 @@
+{
+  "solve": "Tìm",
+  "torque": "Mômen lực",
+  "force": "Lực",
+  "distance": "Khoảng cách từ trục quay",
+  "angle": "Góc giữa bán kính và lực",
+  "unit": "Đơn vị của {field}",
+  "arm": "Cánh tay đòn vuông góc",
+  "invalid": "Nhập số không âm tối đa 20 ký tự và góc từ 0° đến 180°.",
+  "impossible": "Các giá trị này luôn cho mômen lực bằng 0. Hãy đổi góc hoặc giá trị bằng 0.",
+  "indeterminate": "Mọi giá trị đều cho mômen lực bằng 0. Hãy đổi góc hoặc giá trị 0 còn lại để tìm kết quả duy nhất.",
+  "empty": "Nhập các giá trị đã biết để xem kết quả.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

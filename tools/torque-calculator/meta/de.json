@@ -1,0 +1,4 @@
+{
+  "name": "Drehmomentrechner",
+  "description": "Berechne Drehmoment, Kraft oder Abstand zum Drehpunkt für Hebel und Schraubenschlüssel. Passe den Kraftwinkel an und wechsle zwischen N·m, lbf·ft und lbf·in."
+}

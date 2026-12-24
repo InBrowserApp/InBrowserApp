@@ -1,0 +1,18 @@
+{
+  "solve": "Calcular",
+  "torque": "Momento de fuerza",
+  "force": "Fuerza",
+  "distance": "Distancia al punto de giro",
+  "angle": "Ángulo entre radio y fuerza",
+  "unit": "Unidad de {field}",
+  "arm": "Brazo de palanca perpendicular",
+  "invalid": "Usa números no negativos de hasta 20 caracteres y un ángulo entre 0° y 180°.",
+  "impossible": "Estos valores siempre dan momento cero. Cambia el ángulo o el valor cero.",
+  "indeterminate": "Cualquier valor da momento cero. Cambia el ángulo o el otro valor cero para obtener un resultado único.",
+  "empty": "Introduce los valores conocidos para ver el resultado.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

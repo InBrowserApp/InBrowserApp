@@ -1,0 +1,18 @@
+{
+  "solve": "Beregn",
+  "torque": "Dreiemoment",
+  "force": "Kraft",
+  "distance": "Avstand fra dreiepunkt",
+  "angle": "Vinkel mellom radius og kraft",
+  "unit": "Enhet for {field}",
+  "arm": "Vinkelrett momentarm",
+  "invalid": "Bruk ikke-negative tall på opptil 20 tegn og en vinkel fra 0° til 180°.",
+  "impossible": "Disse verdiene gir alltid null dreiemoment. Endre vinkelen eller nullverdien.",
+  "indeterminate": "Alle verdier gir null dreiemoment. Endre vinkelen eller den andre nullverdien for et entydig resultat.",
+  "empty": "Skriv inn de kjente verdiene.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

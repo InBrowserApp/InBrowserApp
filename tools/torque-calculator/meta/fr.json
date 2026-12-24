@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de moment de force",
+  "description": "Calculez le moment, la force ou la distance au pivot d’un levier ou d’une clé. Ajustez l’angle de la force et choisissez entre N·m, lbf·ft et lbf·in."
+}

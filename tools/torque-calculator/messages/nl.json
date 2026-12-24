@@ -1,0 +1,18 @@
+{
+  "solve": "Bereken",
+  "torque": "Krachtmoment",
+  "force": "Kracht",
+  "distance": "Afstand tot draaipunt",
+  "angle": "Hoek tussen straal en kracht",
+  "unit": "Eenheid voor {field}",
+  "arm": "Loodrechte momentarm",
+  "invalid": "Gebruik niet-negatieve getallen van maximaal 20 tekens en een hoek van 0° tot 180°.",
+  "impossible": "Deze invoer geeft altijd een moment van nul. Wijzig de hoek of de nulwaarde.",
+  "indeterminate": "Elke waarde geeft een moment van nul. Wijzig de hoek of de andere nulwaarde voor een unieke uitkomst.",
+  "empty": "Voer de bekende waarden in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

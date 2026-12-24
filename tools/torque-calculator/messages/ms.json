@@ -1,0 +1,18 @@
+{
+  "solve": "Cari",
+  "torque": "Tork",
+  "force": "Daya",
+  "distance": "Jarak dari pangsi",
+  "angle": "Sudut antara jejari dan daya",
+  "unit": "Unit untuk {field}",
+  "arm": "Lengan momen serenjang",
+  "invalid": "Gunakan nombor bukan negatif sehingga 20 aksara dan sudut dari 0° hingga 180°.",
+  "impossible": "Input ini sentiasa menghasilkan tork sifar. Tukar sudut atau nilai sifar.",
+  "indeterminate": "Sebarang nilai menghasilkan tork sifar. Tukar sudut atau input sifar yang lain untuk hasil unik.",
+  "empty": "Masukkan nilai yang diketahui untuk melihat hasil.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
