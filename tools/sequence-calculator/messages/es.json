@@ -1,0 +1,23 @@
+{
+  "type": "Tipo de sucesión",
+  "arithmetic": "Aritmética",
+  "geometric": "Geométrica",
+  "first": "Primer término",
+  "difference": "Diferencia común",
+  "ratio": "Razón común",
+  "count": "Número de términos",
+  "hint": "Introduce enteros, decimales o fracciones como 1/3.",
+  "invalid": "Introduce un número o una fracción con denominador distinto de cero, de hasta 20 caracteres.",
+  "range": "Introduce un entero entre 1 y 1000.",
+  "large": "El resultado exacto es demasiado largo. Prueba con menos términos o una razón más sencilla.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "results": "Resultados",
+  "empty": "Completa los tres campos para ver los resultados.",
+  "term": "Término n-ésimo",
+  "sum": "Suma de los primeros n términos",
+  "preview": "Sucesión",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

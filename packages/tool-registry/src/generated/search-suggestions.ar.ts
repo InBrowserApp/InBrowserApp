@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "حاسبة المتتاليات الحسابية والهندسية",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "طرفية الاتصال التسلسلي",
     slug: "serial-terminal",

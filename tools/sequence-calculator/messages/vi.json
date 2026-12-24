@@ -1,0 +1,23 @@
+{
+  "type": "Loại dãy",
+  "arithmetic": "Cấp số cộng",
+  "geometric": "Cấp số nhân",
+  "first": "Số hạng đầu",
+  "difference": "Công sai",
+  "ratio": "Công bội",
+  "count": "Số số hạng",
+  "hint": "Nhập số nguyên, số thập phân hoặc phân số như 1/3.",
+  "invalid": "Nhập số hoặc phân số có mẫu khác 0, tối đa 20 ký tự.",
+  "range": "Nhập số nguyên từ 1 đến 1000.",
+  "large": "Kết quả chính xác quá dài để hiển thị. Hãy giảm số số hạng hoặc dùng công bội đơn giản hơn.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "results": "Kết quả",
+  "empty": "Điền cả ba ô để xem kết quả.",
+  "term": "Số hạng thứ n",
+  "sum": "Tổng n số hạng đầu",
+  "preview": "Dãy số",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

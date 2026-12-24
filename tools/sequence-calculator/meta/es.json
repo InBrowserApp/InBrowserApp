@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de sucesiones aritméticas y geométricas",
+  "description": "Calcula el término n-ésimo y la suma de una sucesión aritmética o geométrica. Introduce el primer término y la diferencia o razón para ver fracciones exactas, fórmulas y términos."
+}

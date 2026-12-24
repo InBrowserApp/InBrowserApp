@@ -1,0 +1,23 @@
+{
+  "type": "Type rij",
+  "arithmetic": "Rekenkundig",
+  "geometric": "Meetkundig",
+  "first": "Eerste term",
+  "difference": "Verschil",
+  "ratio": "Ratio",
+  "count": "Aantal termen",
+  "hint": "Voer gehele getallen, decimalen of breuken zoals 1/3 in.",
+  "invalid": "Voer een getal of breuk met noemer ongelijk aan nul in, maximaal 20 tekens.",
+  "range": "Voer een geheel getal van 1 tot 1000 in.",
+  "large": "Het exacte resultaat is te lang. Probeer minder termen of een eenvoudigere ratio.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "results": "Resultaten",
+  "empty": "Vul alle drie de velden in.",
+  "term": "n-de term",
+  "sum": "Som van de eerste n termen",
+  "preview": "Rij",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

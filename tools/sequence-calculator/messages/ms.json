@@ -1,0 +1,23 @@
+{
+  "type": "Jenis janjang",
+  "arithmetic": "Aritmetik",
+  "geometric": "Geometri",
+  "first": "Sebutan pertama",
+  "difference": "Beza sepunya",
+  "ratio": "Nisbah sepunya",
+  "count": "Bilangan sebutan",
+  "hint": "Masukkan integer, perpuluhan atau pecahan seperti 1/3.",
+  "invalid": "Masukkan nombor atau pecahan dengan penyebut bukan sifar, sehingga 20 aksara.",
+  "range": "Masukkan nombor bulat dari 1 hingga 1000.",
+  "large": "Hasil tepat terlalu panjang untuk dipaparkan. Cuba kurangkan sebutan atau gunakan nisbah lebih ringkas.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "results": "Keputusan",
+  "empty": "Isi ketiga-tiga medan untuk melihat keputusan.",
+  "term": "Sebutan ke-n",
+  "sum": "Jumlah n sebutan pertama",
+  "preview": "Janjang",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

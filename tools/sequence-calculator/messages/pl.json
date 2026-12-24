@@ -1,0 +1,23 @@
+{
+  "type": "Rodzaj ciągu",
+  "arithmetic": "Arytmetyczny",
+  "geometric": "Geometryczny",
+  "first": "Pierwszy wyraz",
+  "difference": "Różnica",
+  "ratio": "Iloraz",
+  "count": "Liczba wyrazów",
+  "hint": "Wpisz liczby całkowite, dziesiętne lub ułamki, np. 1/3.",
+  "invalid": "Wpisz liczbę lub ułamek o niezerowym mianowniku, maksymalnie 20 znaków.",
+  "range": "Wpisz liczbę całkowitą od 1 do 1000.",
+  "large": "Dokładny wynik jest zbyt długi. Spróbuj mniejszej liczby wyrazów lub prostszego ilorazu.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "results": "Wyniki",
+  "empty": "Wypełnij wszystkie trzy pola.",
+  "term": "n-ty wyraz",
+  "sum": "Suma pierwszych n wyrazów",
+  "preview": "Ciąg",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

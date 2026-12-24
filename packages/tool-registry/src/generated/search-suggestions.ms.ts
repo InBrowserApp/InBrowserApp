@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Kalkulator Janjang Aritmetik dan Geometri",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "Terminal Bersiri",
     slug: "serial-terminal",

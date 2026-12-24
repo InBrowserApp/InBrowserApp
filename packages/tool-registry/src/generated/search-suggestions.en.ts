@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Arithmetic and Geometric Sequence Calculator",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "Serial Terminal",
     slug: "serial-terminal",

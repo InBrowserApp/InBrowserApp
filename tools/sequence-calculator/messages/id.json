@@ -1,0 +1,23 @@
+{
+  "type": "Jenis barisan",
+  "arithmetic": "Aritmetika",
+  "geometric": "Geometri",
+  "first": "Suku pertama",
+  "difference": "Beda",
+  "ratio": "Rasio",
+  "count": "Jumlah suku",
+  "hint": "Masukkan bilangan bulat, desimal, atau pecahan seperti 1/3.",
+  "invalid": "Masukkan bilangan atau pecahan dengan penyebut bukan nol, maksimal 20 karakter.",
+  "range": "Masukkan bilangan bulat dari 1 hingga 1000.",
+  "large": "Hasil eksak terlalu panjang untuk ditampilkan. Coba lebih sedikit suku atau rasio yang lebih sederhana.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "results": "Hasil",
+  "empty": "Isi ketiga kolom untuk melihat hasil.",
+  "term": "Suku ke-n",
+  "sum": "Jumlah n suku pertama",
+  "preview": "Barisan",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

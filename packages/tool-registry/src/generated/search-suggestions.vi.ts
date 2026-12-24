@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Máy tính cấp số cộng và cấp số nhân",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "Terminal nối tiếp",
     slug: "serial-terminal",

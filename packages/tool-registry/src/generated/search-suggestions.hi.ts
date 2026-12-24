@@ -4373,6 +4373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "समांतर और गुणोत्तर अनुक्रम कैलकुलेटर",
+    slug: "sequence-calculator",
+  },
+  {
     category: "developer",
     name: "सीरियल टर्मिनल",
     slug: "serial-terminal",
