@@ -56,6 +56,22 @@ it("uses container duration when needed and fits audio to the clip before revers
     ])
   )
 })
+it("seeks both streams to the video start and removes the offset from container duration", async () => {
+  worker.ffmpeg.readFile.mockResolvedValueOnce(
+    JSON.stringify({
+      streams: [{ index: 0, width: 320, height: 180, start_time: "12" }],
+      format: { start_time: "10", duration: "17" },
+    })
+  )
+  probe([{ index: 1 }])
+  await reverseVideo(file, true, signal)
+  const args = worker.ffmpeg.exec.mock.calls[0]![0]
+  expect(args.slice(2, 8)).toEqual(["-ss", "2", "-t", "15", "-i", worker.input])
+  expect(args).toContainEqual(
+    expect.stringContaining("atrim=end_sample=720000,areverse")
+  )
+})
+
 it("keeps silent clips silent", async () => {
   probe([video])
   probe([])

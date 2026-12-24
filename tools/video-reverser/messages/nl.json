@@ -16,5 +16,6 @@
   "reverse": "Video achteruit afspelen",
   "working": "Video omkeren…",
   "tooLong": "Gebruik een fragment van maximaal 15 seconden. Knip langere video’s eerst bij.",
-  "tooLarge": "Kies een video van maximaal 100 MiB."
+  "tooLarge": "Kies een video van maximaal 100 MiB.",
+  "previewError": "Download het MP4-bestand en speel het af in een videospeler die de codec ondersteunt."
 }

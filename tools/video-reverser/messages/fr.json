@@ -16,5 +16,6 @@
   "reverse": "Inverser la vidéo",
   "working": "Inversion de la vidéo…",
   "tooLong": "Utilisez un extrait de 15 secondes maximum. Découpez d’abord les vidéos plus longues.",
-  "tooLarge": "Choisissez une vidéo de 100 Mio maximum."
+  "tooLarge": "Choisissez une vidéo de 100 Mio maximum.",
+  "previewError": "Téléchargez le MP4 pour l’ouvrir dans un lecteur vidéo compatible avec son codec."
 }

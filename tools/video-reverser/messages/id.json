@@ -16,5 +16,6 @@
   "reverse": "Balik video",
   "working": "Membalik video…",
   "tooLong": "Gunakan klip hingga 15 detik. Potong video lebih panjang terlebih dahulu.",
-  "tooLarge": "Pilih video 100 MiB atau kurang."
+  "tooLarge": "Pilih video 100 MiB atau kurang.",
+  "previewError": "Unduh MP4 untuk memutarnya di pemutar video yang mendukung kodeknya."
 }

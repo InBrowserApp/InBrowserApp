@@ -16,5 +16,6 @@
   "reverse": "Videoyu tersine çevir",
   "working": "Video tersine çevriliyor…",
   "tooLong": "En fazla 15 saniyelik klip kullanın. Uzun videoları önce kırpın.",
-  "tooLarge": "En fazla 100 MiB video seçin."
+  "tooLarge": "En fazla 100 MiB video seçin.",
+  "previewError": "MP4 dosyasını indirip içindeki kodeği destekleyen bir video oynatıcıda açın."
 }

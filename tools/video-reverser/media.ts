@@ -6,6 +6,9 @@ import {
   scaledDisplaySize,
 } from "@workspace/local-media/frame"
 
+const maxSeconds = 15
+const fps = 24
+
 export async function reverseVideo(
   file: File,
   sound: boolean,
@@ -14,17 +17,17 @@ export async function reverseVideo(
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
     const video = await inspectVideoTrack(ffmpeg, input)
-    const duration = Number(video.duration)
+    const { durationSeconds: duration, offset } = video
     if (!Number.isFinite(duration) || duration <= 0)
       throw new Error("Unknown video duration")
-    if (duration > 15) return null
+    if (duration > maxSeconds) return null
     const { width, height } = scaledDisplaySize(displaySize(video), 960)
     const audio = sound ? await mapPrimaryAudioToAAC(ffmpeg, input) : []
     // Reverse buffers its entire input. Limit decoded frames and samples upstream.
     const vf = [
       "setpts=PTS-STARTPTS",
-      "fps=24:eof_action=pass",
-      "trim=end_frame=360",
+      `fps=${fps}:eof_action=pass`,
+      `trim=end_frame=${maxSeconds * fps}`,
       `scale=${width}:${height}`,
       "setsar=1",
       "format=yuv420p",
@@ -41,8 +44,9 @@ export async function reverseVideo(
     const code = await ffmpeg.exec([
       "-abort_on",
       "empty_output_stream",
+      ...(offset > 0 ? ["-ss", String(offset)] : []),
       "-t",
-      "15",
+      String(maxSeconds),
       "-i",
       input,
       "-map",

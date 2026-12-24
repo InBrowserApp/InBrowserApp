@@ -14,7 +14,8 @@
   "sound": "Reverse audio too",
   "hint": "Leave unchecked for a silent MP4.",
   "reverse": "Reverse video",
-  "working": "Reversing video\u2026",
+  "working": "Reversing video…",
   "tooLong": "Use a clip up to 15 seconds long. Trim longer videos first.",
-  "tooLarge": "Choose a video of 100 MiB or less."
+  "tooLarge": "Choose a video of 100 MiB or less.",
+  "previewError": "Download the MP4 to play it in a video player that supports its codec."
 }

@@ -16,5 +16,6 @@
   "reverse": "倒放影片",
   "working": "正在倒放影片…",
   "tooLong": "請使用最長 15 秒的片段，較長影片請先裁剪。",
-  "tooLarge": "請選擇不超過 100 MiB 的影片。"
+  "tooLarge": "請選擇不超過 100 MiB 的影片。",
+  "previewError": "請下載 MP4，再用支援該編解碼器的播放器開啟。"
 }

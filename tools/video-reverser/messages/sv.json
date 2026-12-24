@@ -16,5 +16,6 @@
   "reverse": "Spela video baklänges",
   "working": "Vänder video…",
   "tooLong": "Använd ett klipp på högst 15 sekunder. Klipp längre videor först.",
-  "tooLarge": "Välj en video på högst 100 MiB."
+  "tooLarge": "Välj en video på högst 100 MiB.",
+  "previewError": "Ladda ned MP4-filen och spela upp den i en videospelare som stöder kodeken."
 }

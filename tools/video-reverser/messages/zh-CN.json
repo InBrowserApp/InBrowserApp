@@ -16,5 +16,6 @@
   "reverse": "倒放视频",
   "working": "正在倒放视频…",
   "tooLong": "请使用最长 15 秒的片段，较长视频请先裁剪。",
-  "tooLarge": "请选择不超过 100 MiB 的视频。"
+  "tooLarge": "请选择不超过 100 MiB 的视频。",
+  "previewError": "请下载 MP4，再用支持该编解码器的播放器打开。"
 }

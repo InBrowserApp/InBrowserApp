@@ -16,5 +16,6 @@
   "reverse": "Inverter vídeo",
   "working": "Invertendo vídeo…",
   "tooLong": "Use um clipe de até 15 segundos. Corte vídeos maiores primeiro.",
-  "tooLarge": "Escolha um vídeo de até 100 MiB."
+  "tooLarge": "Escolha um vídeo de até 100 MiB.",
+  "previewError": "Baixe o MP4 para abrir o arquivo em um player de vídeo compatível com o codec usado."
 }

@@ -45,6 +45,7 @@ export default function VideoReverser({ messages: m }: { messages: Messages }) {
 function Editor({ file, m }: { file: File; m: Messages }) {
   const player = useRef<HTMLVideoElement>(null)
   const active = useRef<AbortController>(null)
+  const [failedOutput, setFailedOutput] = useState<string>()
   const [unavailable, setUnavailable] = useState(false)
   const [sound, setSound] = useState(false)
   const [result, setResult] = useState<Result>()
@@ -149,23 +150,28 @@ function Editor({ file, m }: { file: File; m: Messages }) {
             <span role="status" className="text-sm font-medium">
               {output ? m.ready : m.sourcePreview}
             </span>
-            {/* oxlint-disable-next-line jsx-a11y/media-has-caption -- User-provided original and edited video previews. */}
-            <video
-              key={output || "source"}
-              ref={player}
-              src={output || source || undefined}
-              controls
-              playsInline
-              preload="metadata"
-              aria-label={output ? m.preview : m.sourcePreview}
-              className="max-h-[25rem] w-full rounded-lg bg-black"
-              onLoadedMetadata={(e) => {
-                if (!output) void inspect(e.currentTarget)
-              }}
-              onError={() => {
-                if (!output) setUnavailable(true)
-              }}
-            />
+            {output && output === failedOutput ? (
+              <p className="text-sm text-muted-foreground">{m.previewError}</p>
+            ) : (
+              // oxlint-disable-next-line jsx-a11y/media-has-caption -- User-provided original and edited video previews.
+              <video
+                key={output || "source"}
+                ref={player}
+                src={output || source || undefined}
+                controls
+                playsInline
+                preload="metadata"
+                aria-label={output ? m.preview : m.sourcePreview}
+                className="max-h-[25rem] w-full rounded-lg bg-black"
+                onLoadedMetadata={(e) => {
+                  if (!output) void inspect(e.currentTarget)
+                }}
+                onError={() => {
+                  if (output) setFailedOutput(output)
+                  else setUnavailable(true)
+                }}
+              />
+            )}
           </div>
         ) : (
           <p className="text-sm text-muted-foreground">

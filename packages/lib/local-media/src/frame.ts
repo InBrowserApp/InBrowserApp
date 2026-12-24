@@ -3,6 +3,7 @@ import type { openLocalMedia } from "./index"
 export type FrameSize = { width: number; height: number }
 type VideoTrack = FrameSize & {
   index: number
+  start_time?: string
   duration?: string
   time_base?: string
   disposition?: { default?: number }
@@ -26,7 +27,7 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
     "-select_streams",
     "V",
     "-show_entries",
-    "format=duration:stream=index,width,height,sample_aspect_ratio,time_base,duration:stream_disposition=default:stream_side_data=rotation",
+    "format=start_time,duration:stream=start_time,index,width,height,sample_aspect_ratio,time_base,duration:stream_disposition=default:stream_side_data=rotation",
     "-of",
     "json",
     input,
@@ -35,11 +36,23 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
   ])
   const { streams, format } = JSON.parse(
     (await ffmpeg.readFile(report, "utf8")) as string
-  ) as { streams: VideoTrack[]; format?: { duration?: string } }
+  ) as {
+    streams: VideoTrack[]
+    format?: { start_time?: string; duration?: string }
+  }
   const video =
     streams.find((track) => track.disposition?.default) ?? streams[0]
   if (!video?.width || !video.height) throw new Error("Missing video track")
-  return { ...video, duration: video.duration ?? format?.duration }
+  // FFmpeg input seeking is relative to the container start, not absolute PTS.
+  const offset = Math.max(
+    0,
+    Number(video.start_time ?? 0) - Number(format?.start_time ?? 0)
+  )
+  const duration =
+    video.duration === undefined
+      ? Number(format?.duration) - offset
+      : Number(video.duration)
+  return { ...video, offset, durationSeconds: duration }
 }
 
 export async function mapPrimaryAudioToAAC(ffmpeg: Engine, input: string) {

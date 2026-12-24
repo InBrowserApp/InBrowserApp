@@ -34,16 +34,14 @@ function setup() {
     fireEvent.change(picker, { target: { files: [next] } })
 }
 
-function loadSource(duration = 3) {
+function loadSource() {
   const player = screen.getByLabelText(
     messages.sourcePreview
   ) as HTMLVideoElement
   Object.defineProperties(player, {
-    duration: { value: duration },
     videoWidth: { value: 640 },
   })
   fireEvent.loadedMetadata(player)
-  return player
 }
 
 const button = (name: string) => screen.getByRole("button", { name })
@@ -60,6 +58,9 @@ it("exports muted by default and clears the preview when sound changes", async (
   expect(change).toHaveBeenCalledWith(file, false, expect.any(AbortSignal))
   fireEvent.loadedMetadata(screen.getByLabelText(messages.preview))
   fireEvent.error(screen.getByLabelText(messages.preview))
+  expect(screen.getByText(messages.previewError)).toBeTruthy()
+  expect(screen.getByRole("link")).toBe(download)
+  expect(screen.queryByLabelText(messages.preview)).toBeNull()
   fireEvent.click(screen.getByRole("checkbox"))
   expect(screen.queryByRole("link")).toBeNull()
   click(messages.reverse)

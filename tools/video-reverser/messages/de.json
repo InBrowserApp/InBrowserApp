@@ -16,5 +16,6 @@
   "reverse": "Video rückwärts abspielen",
   "working": "Video wird umgekehrt…",
   "tooLong": "Verwende einen Clip bis 15 Sekunden. Schneide längere Videos zuerst zu.",
-  "tooLarge": "Wähle ein Video mit höchstens 100 MiB."
+  "tooLarge": "Wähle ein Video mit höchstens 100 MiB.",
+  "previewError": "Lade die MP4-Datei herunter und öffne sie in einem Videoplayer, der den Codec unterstützt."
 }

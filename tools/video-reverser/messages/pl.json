@@ -16,5 +16,6 @@
   "reverse": "Odwróć film",
   "working": "Odwracanie filmu…",
   "tooLong": "Użyj klipu do 15 sekund. Dłuższe filmy najpierw przytnij.",
-  "tooLarge": "Wybierz film o rozmiarze do 100 MiB."
+  "tooLarge": "Wybierz film o rozmiarze do 100 MiB.",
+  "previewError": "Pobierz MP4 i otwórz go w odtwarzaczu obsługującym kodek użyty w filmie."
 }

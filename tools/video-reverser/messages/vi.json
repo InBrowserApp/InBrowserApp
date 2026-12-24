@@ -16,5 +16,6 @@
   "reverse": "Đảo ngược video",
   "working": "Đang đảo video…",
   "tooLong": "Dùng clip tối đa 15 giây. Hãy cắt video dài hơn trước.",
-  "tooLarge": "Chọn video không quá 100 MiB."
+  "tooLarge": "Chọn video không quá 100 MiB.",
+  "previewError": "Tải tệp MP4 xuống để mở bằng trình phát hỗ trợ bộ mã hóa/giải mã của video."
 }
