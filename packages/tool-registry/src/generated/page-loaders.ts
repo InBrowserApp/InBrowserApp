@@ -960,6 +960,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "polygon-area-perimeter-calculator": () =>
     import("@tool/polygon-area-perimeter-calculator/page"),
   "pomodoro-timer": () => import("@tool/pomodoro-timer/page"),
+  "pool-volume-calculator": () => import("@tool/pool-volume-calculator/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),
   "ppt-to-pdf-converter": () => import("@tool/ppt-to-pdf-converter/page"),
   "ppt-to-pptx-converter": () => import("@tool/ppt-to-pptx-converter/page"),

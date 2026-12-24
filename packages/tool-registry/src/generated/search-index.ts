@@ -100854,6 +100854,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pool-volume-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "pool volume calculator",
+      "swimming pool",
+      "pool gallons",
+      "water capacity",
+      "fill time",
+      "average depth",
+      "oval pool",
+      "round pool",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم المسبح",
+        description:
+          "قدّر حجم ماء المسبح بالغالون واللتر والمتر المكعب من الشكل والعمق، وأدخل معدل التدفق لتقدير وقت الملء.",
+      },
+      de: {
+        name: "Poolvolumen-Rechner",
+        description:
+          "Schätze das Wasservolumen eines Schwimmbeckens in Gallonen, Litern und Kubikmetern und berechne die Füllzeit anhand des Durchflusses.",
+      },
+      en: {
+        name: "Pool Volume Calculator",
+        description:
+          "Estimate swimming pool volume in gallons, liters and cubic meters from the pool shape and water depths. Enter the hose flow rate to estimate filling time.",
+      },
+      es: {
+        name: "Calculadora de volumen de piscina",
+        description:
+          "Estima el volumen de una piscina en galones, litros y metros cúbicos según su forma y profundidad. Introduce el caudal de la manguera para estimar el tiempo de llenado.",
+      },
+      fr: {
+        name: "Calculatrice de volume de piscine",
+        description:
+          "Estimez le volume d’une piscine en gallons, litres et mètres cubes selon sa forme et ses profondeurs. Saisissez le débit du tuyau pour estimer le temps de remplissage.",
+      },
+      he: {
+        name: "מחשבון נפח בריכה",
+        description:
+          "העריכו נפח בריכת שחייה בגלונים, ליטרים ומטרים מעוקבים לפי צורה ועומק. הזינו ספיקה להערכת זמן מילוי.",
+      },
+      hi: {
+        name: "स्विमिंग पूल आयतन कैलकुलेटर",
+        description:
+          "आकार और पानी की गहराई से पूल का आयतन गैलन, लीटर और घन मीटर में निकालें। भरने का समय जानने के लिए प्रवाह दर दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Volume Kolam Renang",
+        description:
+          "Perkirakan volume air kolam dalam galon, liter, dan meter kubik dari bentuk dan kedalaman. Masukkan laju aliran untuk memperkirakan waktu pengisian.",
+      },
+      it: {
+        name: "Calcolatrice del volume della piscina",
+        description:
+          "Stima il volume della piscina in galloni, litri e metri cubi dalla forma e dalla profondità. Inserisci la portata del tubo per stimare il tempo di riempimento.",
+      },
+      ja: {
+        name: "プールの水量計算機",
+        description:
+          "プールの形と水深から水量をガロン、リットル、立方メートルで推定します。ホースの流量を入力すると給水時間も推定できます。",
+      },
+      ko: {
+        name: "수영장 물 부피 계산기",
+        description:
+          "수영장 모양과 수심으로 물의 부피를 갤런, 리터, 세제곱미터로 추정합니다. 호스 유량을 입력하면 채우는 시간도 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Isi Padu Kolam Renang",
+        description:
+          "Anggarkan isi padu air kolam dalam gelen, liter dan meter padu berdasarkan bentuk dan kedalaman. Masukkan kadar aliran untuk menganggarkan masa mengisi.",
+      },
+      nl: {
+        name: "Zwembadvolume calculator",
+        description:
+          "Schat het watervolume van een zwembad in gallons, liters en kubieke meters en bereken de vultijd met het debiet.",
+      },
+      no: {
+        name: "Beregn bassengvolum",
+        description:
+          "Beregn omtrent vannvolum i et svømmebasseng i gallons, liter og kubikkmeter og fyllingstid ut fra vannstrømmen.",
+      },
+      pl: {
+        name: "Kalkulator objętości basenu",
+        description:
+          "Oszacuj objętość wody w basenie w galonach, litrach i metrach sześciennych oraz czas napełniania na podstawie przepływu.",
+      },
+      pt: {
+        name: "Calculadora de volume de piscina",
+        description:
+          "Estime o volume da piscina em galões, litros e metros cúbicos pelo formato e profundidades. Insira a vazão da mangueira para estimar o tempo de enchimento.",
+      },
+      ru: {
+        name: "Калькулятор объёма бассейна",
+        description:
+          "Оцените объём воды в бассейне в галлонах, литрах и кубометрах и время наполнения по расходу воды.",
+      },
+      sv: {
+        name: "Beräkna poolvolym",
+        description:
+          "Uppskatta vattenvolymen i en pool i gallons, liter och kubikmeter och beräkna fylltiden utifrån flödet.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตรสระว่ายน้ำ",
+        description:
+          "ประมาณปริมาตรน้ำในสระเป็นแกลลอน ลิตร และลูกบาศก์เมตรจากรูปทรงและความลึก ป้อนอัตราการไหลของสายยางเพื่อประมาณเวลาเติมน้ำ",
+      },
+      tr: {
+        name: "Havuz Hacmi Hesaplayıcı",
+        description:
+          "Havuz şekli ve su derinliklerinden hacmi galon, litre ve metreküp cinsinden tahmin edin. Dolum süresini tahmin etmek için hortum debisini girin.",
+      },
+      vi: {
+        name: "Máy tính thể tích hồ bơi",
+        description:
+          "Ước tính lượng nước trong hồ bơi theo gallon, lít và mét khối từ hình dạng và độ sâu. Nhập lưu lượng vòi để ước tính thời gian đổ đầy.",
+      },
+      "zh-CN": {
+        name: "泳池容积计算器",
+        description:
+          "根据泳池形状和水深估算水量，显示加仑、升和立方米。输入水管流量可估算注水时间。",
+      },
+      "zh-TW": {
+        name: "泳池容積計算機",
+        description:
+          "根據泳池形狀和水深估算水量，以加侖、公升和立方公尺顯示。輸入水管流量可估算注水時間。",
+      },
+    },
+  },
+  {
     slug: "port-number-lookup",
     category: "network",
     icon: "network",

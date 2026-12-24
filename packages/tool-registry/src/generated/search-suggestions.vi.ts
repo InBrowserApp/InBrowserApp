@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pomodoro-timer",
   },
   {
+    category: "math",
+    name: "Máy tính thể tích hồ bơi",
+    slug: "pool-volume-calculator",
+  },
+  {
     category: "network",
     name: "Tra Cứu Số Cổng",
     slug: "port-number-lookup",

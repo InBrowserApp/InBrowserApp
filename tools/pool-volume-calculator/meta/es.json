@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de volumen de piscina",
+  "description": "Estima el volumen de una piscina en galones, litros y metros cúbicos según su forma y profundidad. Introduce el caudal de la manguera para estimar el tiempo de llenado."
+}
