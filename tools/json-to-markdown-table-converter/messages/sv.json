@@ -1,0 +1,22 @@
+{
+  "input": "JSON-indata",
+  "inputHint": "Klistra in en array med JSON-objekt eller öppna en JSON-fil.",
+  "openFile": "Öppna fil",
+  "example": "Läs in exempel",
+  "clear": "Rensa",
+  "flatten": "Expandera kapslade fält",
+  "flattenHint": "Kapslade objekt blir kolumner som contact.city. Arrayer ligger kvar i en enda cell.",
+  "invalidJson": "Kontrollera JSON-syntaxen och försök igen.",
+  "invalidRecords": "Ange en array med minst ett objekt, till exempel [{\"name\":\"Maya\"}].",
+  "preview": "Förhandsvisning",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "large": "Använd högst 64 KiB UTF-8-data, 2 000 celler och 50 kolumner.",
+  "fileError": "Filen kunde inte läsas som UTF-8. Spara den som UTF-8 och försök igen.",
+  "summary": "Rader: {rows} · Kolumner: {columns}",
+  "code": "Markdown",
+  "copy": "Kopiera Markdown",
+  "download": "Ladda ner .md",
+  "empty": "Klistra in JSON eller ladda exemplet för att se tabellen.",
+  "noColumns": "Ta med minst ett fält i objekten."
+}

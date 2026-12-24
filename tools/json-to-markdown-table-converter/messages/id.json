@@ -1,0 +1,22 @@
+{
+  "input": "Data JSON",
+  "inputHint": "Tempel array berisi objek JSON atau buka file JSON.",
+  "openFile": "Buka file",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "flatten": "Uraikan bidang bersarang",
+  "flattenHint": "Uraikan objek bersarang menjadi kolom seperti contact.city. Array tetap berada dalam satu sel.",
+  "invalidJson": "Periksa sintaks JSON, lalu coba lagi.",
+  "invalidRecords": "Masukkan array objek yang tidak kosong, misalnya [{\"name\":\"Maya\"}].",
+  "preview": "Pratinjau",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "large": "Gunakan maksimal 64 KiB data UTF-8, 2.000 sel, dan 50 kolom.",
+  "fileError": "File tidak dapat dibaca sebagai UTF-8. Simpan sebagai UTF-8 dan coba lagi.",
+  "summary": "Baris: {rows} · Kolom: {columns}",
+  "code": "Markdown",
+  "copy": "Salin Markdown",
+  "download": "Unduh .md",
+  "empty": "Tempel JSON atau muat contoh untuk melihat tabel.",
+  "noColumns": "Sertakan setidaknya satu kolom dalam objek."
+}

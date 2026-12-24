@@ -1,0 +1,22 @@
+{
+  "input": "JSON-inndata",
+  "inputHint": "Lim inn en array med JSON-objekter eller åpne en JSON-fil.",
+  "openFile": "Åpne fil",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "flatten": "Utvid nestede felt",
+  "flattenHint": "Nestede objekter blir til kolonner som contact.city. Arrayer blir liggende i én celle.",
+  "invalidJson": "Kontroller JSON-syntaksen og prøv igjen.",
+  "invalidRecords": "Angi en array med minst ett objekt, for eksempel [{\"name\":\"Maya\"}].",
+  "preview": "Forhåndsvisning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "large": "Bruk høyst 64 KiB UTF-8-data, 2 000 celler og 50 kolonner.",
+  "fileError": "Kunne ikke lese filen som UTF-8. Lagre den som UTF-8 og prøv igjen.",
+  "summary": "Rader: {rows} · Kolonner: {columns}",
+  "code": "Markdown",
+  "copy": "Kopier Markdown",
+  "download": "Last ned .md",
+  "empty": "Lim inn JSON eller last eksemplet for å se tabellen.",
+  "noColumns": "Ta med minst ett felt i objektene."
+}

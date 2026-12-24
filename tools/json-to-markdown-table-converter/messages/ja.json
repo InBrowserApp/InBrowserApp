@@ -1,0 +1,22 @@
+{
+  "input": "JSON 入力",
+  "inputHint": "JSON オブジェクトの配列を貼り付けるか、JSON ファイルを開いてください。",
+  "openFile": "ファイルを開く",
+  "example": "サンプルを読み込む",
+  "clear": "クリア",
+  "flatten": "ネストされたフィールドを展開",
+  "flattenHint": "ネストされたオブジェクトを contact.city のような列に展開します。配列は 1 つのセルに保持されます。",
+  "invalidJson": "JSON の構文を確認して、もう一度お試しください。",
+  "invalidRecords": "[{\"name\":\"Maya\"}] のような、空でないオブジェクトの配列を入力してください。",
+  "preview": "プレビュー",
+  "copied": "コピーしました",
+  "failed": "コピーに失敗しました",
+  "large": "UTF-8データは64 KiB、セルは2,000個、列は50列までです。",
+  "fileError": "ファイルをUTF-8として読み取れませんでした。UTF-8で保存して再試行してください。",
+  "summary": "行数：{rows} · 列数：{columns}",
+  "code": "Markdown",
+  "copy": "Markdownをコピー",
+  "download": ".mdをダウンロード",
+  "empty": "JSONを貼り付けるか例を読み込むと表が表示されます。",
+  "noColumns": "オブジェクトに少なくとも1つのフィールドを含めてください。"
+}

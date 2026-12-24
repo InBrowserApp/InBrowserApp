@@ -2584,6 +2584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "ממיר JSON לטבלת Markdown",
+    slug: "json-to-markdown-table-converter",
+  },
+  {
+    category: "json",
     name: "ממיר JSON → TOML",
     slug: "json-to-toml-converter",
   },

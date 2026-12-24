@@ -1,0 +1,22 @@
+{
+  "input": "JSON 입력",
+  "inputHint": "JSON 객체 배열을 붙여 넣거나 JSON 파일을 여세요.",
+  "openFile": "파일 열기",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "flatten": "중첩 필드 펼치기",
+  "flattenHint": "중첩 객체를 contact.city와 같은 열로 펼칩니다. 배열은 하나의 셀에 유지됩니다.",
+  "invalidJson": "JSON 구문을 확인하고 다시 시도하세요.",
+  "invalidRecords": "[{\"name\":\"Maya\"}]처럼 비어 있지 않은 객체 배열을 입력하세요.",
+  "preview": "미리보기",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "large": "UTF-8 데이터 최대 64 KiB, 셀 2,000개, 열 50개까지 사용하세요.",
+  "fileError": "파일을 UTF-8로 읽을 수 없습니다. UTF-8로 저장한 후 다시 시도하세요.",
+  "summary": "행: {rows} · 열: {columns}",
+  "code": "Markdown",
+  "copy": "Markdown 복사",
+  "download": ".md 다운로드",
+  "empty": "JSON을 붙여 넣거나 예제를 불러와 표를 확인하세요.",
+  "noColumns": "객체에 필드를 하나 이상 포함하세요."
+}

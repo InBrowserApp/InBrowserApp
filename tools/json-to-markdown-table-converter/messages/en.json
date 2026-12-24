@@ -1,0 +1,22 @@
+{
+  "input": "JSON input",
+  "inputHint": "Paste an array of JSON objects or open a JSON file.",
+  "openFile": "Open file",
+  "example": "Load example",
+  "clear": "Clear",
+  "flatten": "Expand nested fields",
+  "flattenHint": "Turn nested objects into columns such as contact.city. Arrays stay in one cell.",
+  "invalidJson": "Check the JSON syntax and try again.",
+  "invalidRecords": "Enter a non-empty array of objects, such as [{\"name\":\"Maya\"}].",
+  "preview": "Preview",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "large": "Use at most 64 KiB of UTF-8 data, 2,000 cells and 50 columns.",
+  "fileError": "Could not read this file as UTF-8. Save it as UTF-8 and try again.",
+  "summary": "Rows: {rows} \u00b7 Columns: {columns}",
+  "code": "Markdown",
+  "copy": "Copy Markdown",
+  "download": "Download .md",
+  "empty": "Paste JSON or load the example to see the table.",
+  "noColumns": "Include at least one field in the objects."
+}

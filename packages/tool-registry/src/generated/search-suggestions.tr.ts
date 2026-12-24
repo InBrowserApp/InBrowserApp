@@ -2584,6 +2584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON’dan Markdown Tablosuna Dönüştürücü",
+    slug: "json-to-markdown-table-converter",
+  },
+  {
+    category: "json",
     name: "JSON → TOML Dönüştürücü",
     slug: "json-to-toml-converter",
   },

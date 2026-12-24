@@ -21,7 +21,7 @@ type Result =
   | { state: "error"; error: TableError }
   | { state: "ready"; table: Spreadsheet }
 
-function isRecord(value: unknown): value is Record<string, unknown> {
+export function isRecord(value: unknown): value is Record<string, unknown> {
   return (
     value !== null &&
     typeof value === "object" &&
@@ -50,11 +50,11 @@ function toCell(value: unknown): Cell {
   return value as string | boolean | null
 }
 
-function* fields(
+export function* fields(
   record: Record<string, unknown>,
   expand: boolean,
   prefix?: string
-): Generator<[string, Cell]> {
+): Generator<[string, unknown]> {
   for (const [key, value] of Object.entries(record)) {
     // Escape literal separators so "a.b" and { a: { b: ... } } keep separate columns.
     const segment = expand ? key.replace(/[.\\]/g, "\\$&") : key
@@ -62,7 +62,7 @@ function* fields(
     if (expand && isRecord(value) && Object.keys(value).length) {
       yield* fields(value, expand, heading)
     } else {
-      yield [heading, toCell(value)]
+      yield [heading, value]
     }
   }
 }
@@ -88,7 +88,8 @@ export function analyzeJson(text: string, expand: boolean): Result {
   const rows: Spreadsheet["rows"] = []
   for (const record of input) {
     const row: Cell[] = []
-    for (const [heading, cell] of fields(record, expand)) {
+    for (const [heading, value] of fields(record, expand)) {
+      const cell = toCell(value)
       if (
         heading.length > MAX_CELL_LENGTH ||
         (typeof cell === "string" && cell.length > MAX_CELL_LENGTH)

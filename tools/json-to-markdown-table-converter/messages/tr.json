@@ -1,0 +1,22 @@
+{
+  "input": "JSON girdisi",
+  "inputHint": "JSON nesnelerinden oluşan bir dizi yapıştırın veya bir JSON dosyası açın.",
+  "openFile": "Dosya aç",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "flatten": "İç içe alanları sütunlara aç",
+  "flattenHint": "İç içe nesneleri contact.city gibi sütunlara dönüştürür. Her dizi tek hücrede kalır.",
+  "invalidJson": "JSON sözdizimini kontrol edip tekrar deneyin.",
+  "invalidRecords": "[{\"name\":\"Maya\"}] gibi boş olmayan bir nesne dizisi girin.",
+  "preview": "Önizleme",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "large": "En fazla 64 KiB UTF-8 veri, 2.000 hücre ve 50 sütun kullanın.",
+  "fileError": "Bu dosya UTF-8 olarak okunamadı. UTF-8 olarak kaydedip yeniden deneyin.",
+  "summary": "Satır: {rows} · Sütun: {columns}",
+  "code": "Markdown",
+  "copy": "Markdown kopyala",
+  "download": ".md indir",
+  "empty": "Tabloyu görmek için JSON yapıştırın veya örneği yükleyin.",
+  "noColumns": "Nesnelerde en az bir alan bulundurun."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Markdown Tablosuna Dönüştürücü",
+  "description": "JSON dizisini GitHub Markdown tablosuna dönüştürün. İç içe nesneleri genişletin, satırları önizleyin ve Markdown kopyalayın veya .md dosyası indirin. Büyük sayısal kimlikler korunur."
+}
