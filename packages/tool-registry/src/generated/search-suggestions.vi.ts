@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "savings-goal-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính rút tiền tiết kiệm",
+    slug: "savings-withdrawal-calculator",
+  },
+  {
     category: "developer",
     name: "So sánh SBOM",
     slug: "sbom-diff",

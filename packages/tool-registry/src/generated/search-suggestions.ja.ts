@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "savings-goal-calculator",
   },
   {
+    category: "finance",
+    name: "貯蓄取り崩し計算機",
+    slug: "savings-withdrawal-calculator",
+  },
+  {
     category: "developer",
     name: "SBOM差分比較",
     slug: "sbom-diff",

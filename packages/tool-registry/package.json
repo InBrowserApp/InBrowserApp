@@ -852,6 +852,7 @@
     "@tool/sales-tax-calculator": "workspace:*",
     "@tool/saml-response-viewer": "workspace:*",
     "@tool/savings-goal-calculator": "workspace:*",
+    "@tool/savings-withdrawal-calculator": "workspace:*",
     "@tool/sbom-diff": "workspace:*",
     "@tool/sbom-license-report": "workspace:*",
     "@tool/scale-calculator": "workspace:*",

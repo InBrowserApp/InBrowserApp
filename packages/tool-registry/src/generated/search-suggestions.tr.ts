@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "savings-goal-calculator",
   },
   {
+    category: "finance",
+    name: "Birikimden Para Çekme Hesaplayıcı",
+    slug: "savings-withdrawal-calculator",
+  },
+  {
     category: "developer",
     name: "SBOM Karşılaştırması",
     slug: "sbom-diff",

@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "savings-goal-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Penarikan Tabungan",
+    slug: "savings-withdrawal-calculator",
+  },
+  {
     category: "developer",
     name: "Bandingkan SBOM",
     slug: "sbom-diff",

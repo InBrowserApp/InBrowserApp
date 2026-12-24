@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "savings-goal-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة السحب من المدخرات",
+    slug: "savings-withdrawal-calculator",
+  },
+  {
     category: "developer",
     name: "مقارنة ملفات SBOM",
     slug: "sbom-diff",
