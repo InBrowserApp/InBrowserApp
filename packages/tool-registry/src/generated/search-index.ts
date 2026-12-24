@@ -66799,6 +66799,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-markdown-table-converter",
+    category: "json",
+    secondaryCategories: ["text"],
+    icon: "table-2",
+    tags: [
+      "JSON to Markdown",
+      "JSON array to table",
+      "GitHub Flavored Markdown",
+      "GFM",
+      "nested JSON",
+      "README",
+      "API documentation",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى جدول Markdown",
+        description:
+          "حوّل مصفوفة JSON إلى جدول GitHub Markdown، ووسّع الحقول المتداخلة وانسخ النتيجة أو نزّل ملف .md مع الحفاظ على المعرّفات الرقمية الكبيرة.",
+      },
+      de: {
+        name: "JSON in Markdown-Tabelle umwandeln",
+        description:
+          "Wandle ein JSON-Array in eine GitHub-Markdown-Tabelle um. Erweitere verschachtelte Objekte, prüfe Zeilen und kopiere Markdown oder lade eine .md-Datei herunter. Große numerische IDs bleiben erhalten.",
+      },
+      en: {
+        name: "JSON to Markdown Table Converter",
+        description:
+          "Turn a JSON array into a GitHub Markdown table. Expand nested objects, preview rows and copy Markdown or download a .md file. Large numeric IDs stay intact.",
+      },
+      es: {
+        name: "Convertidor de JSON a tabla Markdown",
+        description:
+          "Convierte un array JSON en una tabla Markdown de GitHub. Expande objetos anidados, previsualiza filas y copia Markdown o descarga un archivo .md. Los ID numéricos grandes conservan sus dígitos.",
+      },
+      fr: {
+        name: "Convertisseur JSON en tableau Markdown",
+        description:
+          "Transformez un tableau JSON en tableau Markdown GitHub. Développez les objets imbriqués, prévisualisez les lignes et copiez le Markdown ou téléchargez un fichier .md. Les grands identifiants numériques sont conservés.",
+      },
+      he: {
+        name: "ממיר JSON לטבלת Markdown",
+        description:
+          "הפכו מערך JSON לטבלת GitHub Markdown. הרחיבו אובייקטים מקוננים והעתיקו Markdown או הורידו קובץ .md תוך שמירת מזהים מספריים גדולים.",
+      },
+      hi: {
+        name: "JSON से Markdown टेबल कन्वर्टर",
+        description:
+          "JSON ऐरे को GitHub Markdown टेबल में बदलें। नेस्टेड ऑब्जेक्ट फैलाएँ, Markdown कॉपी करें या .md डाउनलोड करें। बड़े संख्यात्मक ID सुरक्षित रहते हैं।",
+      },
+      id: {
+        name: "Konverter JSON ke Tabel Markdown",
+        description:
+          "Ubah array JSON menjadi tabel GitHub Markdown. Perluas objek bersarang, salin Markdown atau unduh .md, dengan ID numerik besar tetap utuh.",
+      },
+      it: {
+        name: "Convertitore da JSON a tabella Markdown",
+        description:
+          "Trasforma un array JSON in una tabella Markdown GitHub. Espandi oggetti annidati, visualizza le righe e copia Markdown o scarica un file .md. Gli ID numerici grandi restano intatti.",
+      },
+      ja: {
+        name: "JSONをMarkdown表に変換",
+        description:
+          "JSON配列をGitHub Markdown表に変換。入れ子のオブジェクトを展開して行を確認し、Markdownのコピーや.md保存ができます。大きな数値IDも保持します。",
+      },
+      ko: {
+        name: "JSON을 Markdown 표로 변환",
+        description:
+          "JSON 배열을 GitHub Markdown 표로 만듭니다. 중첩 객체를 펼쳐 행을 미리 보고 Markdown을 복사하거나 .md 파일을 다운로드하세요. 큰 숫자 ID도 유지됩니다.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Jadual Markdown",
+        description:
+          "Tukar tatasusunan JSON kepada jadual GitHub Markdown. Kembangkan objek bersarang, salin Markdown atau muat turun .md sambil mengekalkan ID angka besar.",
+      },
+      nl: {
+        name: "JSON naar Markdown-tabel converteren",
+        description:
+          "Zet een JSON-array om naar een GitHub Markdown-tabel. Vouw geneste objecten uit, bekijk rijen en kopieer Markdown of download een .md-bestand. Grote numerieke ID’s blijven intact.",
+      },
+      no: {
+        name: "Konverter JSON til Markdown-tabell",
+        description:
+          "Gjør en JSON-array om til en GitHub Markdown-tabell. Utvid nøstede objekter, forhåndsvis rader og kopier Markdown eller last ned en .md-fil. Store numeriske ID-er bevares.",
+      },
+      pl: {
+        name: "Konwerter JSON na tabelę Markdown",
+        description:
+          "Zamień tablicę JSON w tabelę GitHub Markdown. Rozwiń zagnieżdżone obiekty, sprawdź wiersze i skopiuj Markdown lub pobierz plik .md. Duże identyfikatory liczbowe pozostają nienaruszone.",
+      },
+      pt: {
+        name: "Conversor de JSON para tabela Markdown",
+        description:
+          "Transforme um array JSON em tabela Markdown do GitHub. Expanda objetos aninhados, visualize linhas e copie Markdown ou baixe um arquivo .md. IDs numéricos grandes permanecem intactos.",
+      },
+      ru: {
+        name: "Конвертер JSON в таблицу Markdown",
+        description:
+          "Преобразуйте массив JSON в таблицу GitHub Markdown. Разворачивайте вложенные объекты, просматривайте строки и копируйте Markdown или скачивайте .md. Большие числовые ID сохраняются.",
+      },
+      sv: {
+        name: "Konvertera JSON till Markdown-tabell",
+        description:
+          "Gör en JSON-array till en GitHub Markdown-tabell. Expandera nästlade objekt, förhandsgranska rader och kopiera Markdown eller ladda ner en .md-fil. Stora numeriska ID:n bevaras.",
+      },
+      th: {
+        name: "แปลง JSON เป็นตาราง Markdown",
+        description:
+          "เปลี่ยนอาร์เรย์ JSON เป็นตาราง GitHub Markdown ขยายออบเจ็กต์ซ้อน ดูตัวอย่างแถว แล้วคัดลอก Markdown หรือดาวน์โหลดไฟล์ .md โดยคงเลข ID ขนาดใหญ่",
+      },
+      tr: {
+        name: "JSON’dan Markdown Tablosuna Dönüştürücü",
+        description:
+          "JSON dizisini GitHub Markdown tablosuna dönüştürün. İç içe nesneleri genişletin, satırları önizleyin ve Markdown kopyalayın veya .md dosyası indirin. Büyük sayısal kimlikler korunur.",
+      },
+      vi: {
+        name: "Chuyển JSON sang bảng Markdown",
+        description:
+          "Chuyển mảng JSON thành bảng GitHub Markdown. Mở rộng đối tượng lồng nhau, xem trước hàng và sao chép Markdown hoặc tải tệp .md. ID số lớn được giữ nguyên.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Markdown 表格",
+        description:
+          "将 JSON 数组转换为 GitHub Markdown 表格。展开嵌套对象、预览行并复制 Markdown 或下载 .md 文件，保留长数字 ID。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Markdown 表格轉換器",
+        description:
+          "將 JSON 陣列轉換為 GitHub Markdown 表格。展開巢狀物件、預覽資料列並複製 Markdown 或下載 .md 檔案，保留大型數字 ID。",
+      },
+    },
+  },
+  {
     slug: "json-to-toml-converter",
     category: "json",
     icon: "file-json-2",

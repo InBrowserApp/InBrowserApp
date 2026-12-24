@@ -47474,6 +47474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-markdown-table-converter",
+    language: "ar",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "de",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "en",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "es",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "fr",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "he",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "hi",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "id",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "it",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "ja",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "ko",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "ms",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "nl",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "no",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "pl",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "pt",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "ru",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "sv",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "th",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "tr",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "vi",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-markdown-table-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-toml-converter",
     language: "ar",
   },

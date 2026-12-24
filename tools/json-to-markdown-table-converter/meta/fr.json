@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur JSON en tableau Markdown",
+  "description": "Transformez un tableau JSON en tableau Markdown GitHub. Développez les objets imbriqués, prévisualisez les lignes et copiez le Markdown ou téléchargez un fichier .md. Les grands identifiants numériques sont conservés."
+}

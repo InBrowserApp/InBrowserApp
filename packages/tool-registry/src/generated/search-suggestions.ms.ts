@@ -2584,6 +2584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Penukar JSON kepada Jadual Markdown",
+    slug: "json-to-markdown-table-converter",
+  },
+  {
+    category: "json",
     name: "Penukar JSON → TOML",
     slug: "json-to-toml-converter",
   },

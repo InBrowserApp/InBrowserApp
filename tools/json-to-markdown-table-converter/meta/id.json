@@ -1,0 +1,4 @@
+{
+  "name": "Konverter JSON ke Tabel Markdown",
+  "description": "Ubah array JSON menjadi tabel GitHub Markdown. Perluas objek bersarang, salin Markdown atau unduh .md, dengan ID numerik besar tetap utuh."
+}

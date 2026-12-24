@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON sang bảng Markdown",
+  "description": "Chuyển mảng JSON thành bảng GitHub Markdown. Mở rộng đối tượng lồng nhau, xem trước hàng và sao chép Markdown hoặc tải tệp .md. ID số lớn được giữ nguyên."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "JSON-invoer",
+  "inputHint": "Plak een array met JSON-objecten of open een JSON-bestand.",
+  "openFile": "Bestand openen",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "flatten": "Geneste velden uitvouwen",
+  "flattenHint": "Geneste objecten komen in aparte kolommen, zoals contact.city. Arrays blijven in één cel.",
+  "invalidJson": "Controleer de JSON-syntaxis en probeer het opnieuw.",
+  "invalidRecords": "Voer een array met minstens één object in, bijvoorbeeld [{\"name\":\"Maya\"}].",
+  "preview": "Voorbeeld",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "large": "Gebruik maximaal 64 KiB UTF-8-gegevens, 2.000 cellen en 50 kolommen.",
+  "fileError": "Het bestand kon niet als UTF-8 worden gelezen. Sla het op als UTF-8 en probeer opnieuw.",
+  "summary": "Rijen: {rows} · Kolommen: {columns}",
+  "code": "Markdown",
+  "copy": "Markdown kopiëren",
+  "download": ".md downloaden",
+  "empty": "Plak JSON of laad het voorbeeld om de tabel te zien.",
+  "noColumns": "Neem minstens één veld op in de objecten."
+}

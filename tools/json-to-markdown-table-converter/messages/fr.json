@@ -1,0 +1,22 @@
+{
+  "input": "Données JSON",
+  "inputHint": "Collez un tableau d’objets JSON ou ouvrez un fichier JSON.",
+  "openFile": "Ouvrir un fichier",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "flatten": "Développer les champs imbriqués",
+  "flattenHint": "Les objets imbriqués deviennent des colonnes comme contact.city. Chaque tableau reste dans une seule cellule.",
+  "invalidJson": "Vérifiez la syntaxe JSON et réessayez.",
+  "invalidRecords": "Saisissez un tableau non vide d’objets, par exemple [{\"name\":\"Maya\"}].",
+  "preview": "Aperçu",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "large": "Utilisez au maximum 64 Kio de données UTF-8, 2 000 cellules et 50 colonnes.",
+  "fileError": "Impossible de lire ce fichier en UTF-8. Enregistrez-le en UTF-8 et réessayez.",
+  "summary": "Lignes : {rows} · Colonnes : {columns}",
+  "code": "Markdown",
+  "copy": "Copier le Markdown",
+  "download": "Télécharger le .md",
+  "empty": "Collez du JSON ou chargez l’exemple pour voir le tableau.",
+  "noColumns": "Incluez au moins un champ dans les objets."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "JSON 输入",
+  "inputHint": "粘贴 JSON 对象数组，或打开 JSON 文件。",
+  "openFile": "打开文件",
+  "example": "加载示例",
+  "clear": "清空",
+  "flatten": "展开嵌套字段",
+  "flattenHint": "将嵌套对象展开成 contact.city 这样的列。数组保存在单个单元格中。",
+  "invalidJson": "请检查 JSON 语法后重试。",
+  "invalidRecords": "请输入非空的对象数组，例如 [{\"name\":\"Maya\"}]。",
+  "preview": "预览",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "large": "最多使用 64 KiB UTF-8 数据、2,000 个单元格和 50 列。",
+  "fileError": "无法以 UTF-8 读取文件。请将其保存为 UTF-8 后重试。",
+  "summary": "行数：{rows} · 列数：{columns}",
+  "code": "Markdown",
+  "copy": "复制 Markdown",
+  "download": "下载 .md",
+  "empty": "粘贴 JSON 或载入示例以查看表格。",
+  "noColumns": "请在对象中至少包含一个字段。"
+}

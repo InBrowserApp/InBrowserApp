@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Markdown 表格轉換器",
+  "description": "將 JSON 陣列轉換為 GitHub Markdown 表格。展開巢狀物件、預覽資料列並複製 Markdown 或下載 .md 檔案，保留大型數字 ID。"
+}

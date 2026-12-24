@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Markdown 표로 변환",
+  "description": "JSON 배열을 GitHub Markdown 표로 만듭니다. 중첩 객체를 펼쳐 행을 미리 보고 Markdown을 복사하거나 .md 파일을 다운로드하세요. 큰 숫자 ID도 유지됩니다."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Dados JSON",
+  "inputHint": "Cole um array de objetos JSON ou abra um arquivo JSON.",
+  "openFile": "Abrir arquivo",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "flatten": "Expandir campos aninhados",
+  "flattenHint": "Objetos aninhados viram colunas como contact.city. Cada array fica em uma única célula.",
+  "invalidJson": "Verifique a sintaxe do JSON e tente novamente.",
+  "invalidRecords": "Insira um array de objetos que não esteja vazio, como [{\"name\":\"Maya\"}].",
+  "preview": "Prévia",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "large": "Use no máximo 64 KiB de dados UTF-8, 2.000 células e 50 colunas.",
+  "fileError": "Não foi possível ler o arquivo como UTF-8. Salve-o em UTF-8 e tente novamente.",
+  "summary": "Linhas: {rows} · Colunas: {columns}",
+  "code": "Markdown",
+  "copy": "Copiar Markdown",
+  "download": "Baixar .md",
+  "empty": "Cole JSON ou carregue o exemplo para ver a tabela.",
+  "noColumns": "Inclua pelo menos um campo nos objetos."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Dữ liệu JSON",
+  "inputHint": "Dán một mảng đối tượng JSON hoặc mở tệp JSON.",
+  "openFile": "Mở tệp",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "flatten": "Mở rộng trường lồng nhau",
+  "flattenHint": "Chuyển các đối tượng lồng nhau thành các cột như contact.city. Mảng vẫn nằm trong một ô.",
+  "invalidJson": "Kiểm tra cú pháp JSON rồi thử lại.",
+  "invalidRecords": "Nhập một mảng đối tượng không rỗng, chẳng hạn [{\"name\":\"Maya\"}].",
+  "preview": "Xem trước",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "large": "Dùng tối đa 64 KiB dữ liệu UTF-8, 2.000 ô và 50 cột.",
+  "fileError": "Không thể đọc tệp dưới dạng UTF-8. Lưu dưới dạng UTF-8 rồi thử lại.",
+  "summary": "Hàng: {rows} · Cột: {columns}",
+  "code": "Markdown",
+  "copy": "Sao chép Markdown",
+  "download": "Tải .md",
+  "empty": "Dán JSON hoặc tải ví dụ để xem bảng.",
+  "noColumns": "Hãy có ít nhất một trường trong các đối tượng."
+}

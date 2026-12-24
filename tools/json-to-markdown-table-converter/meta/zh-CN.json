@@ -1,0 +1,4 @@
+{
+  "name": "JSON 转 Markdown 表格",
+  "description": "将 JSON 数组转换为 GitHub Markdown 表格。展开嵌套对象、预览行并复制 Markdown 或下载 .md 文件，保留长数字 ID。"
+}

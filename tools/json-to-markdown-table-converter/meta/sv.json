@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera JSON till Markdown-tabell",
+  "description": "Gör en JSON-array till en GitHub Markdown-tabell. Expandera nästlade objekt, förhandsgranska rader och kopiera Markdown eller ladda ner en .md-fil. Stora numeriska ID:n bevaras."
+}

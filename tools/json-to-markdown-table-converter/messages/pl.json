@@ -1,0 +1,22 @@
+{
+  "input": "Dane wejściowe JSON",
+  "inputHint": "Wklej tablicę obiektów JSON lub otwórz plik JSON.",
+  "openFile": "Otwórz plik",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "flatten": "Rozwiń zagnieżdżone pola",
+  "flattenHint": "Zagnieżdżone obiekty trafią do kolumn takich jak contact.city. Każda tablica pozostanie w jednej komórce.",
+  "invalidJson": "Sprawdź składnię JSON i spróbuj ponownie.",
+  "invalidRecords": "Wprowadź niepustą tablicę obiektów, na przykład [{\"name\":\"Maya\"}].",
+  "preview": "Podgląd",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "large": "Użyj maksymalnie 64 KiB danych UTF-8, 2 000 komórek i 50 kolumn.",
+  "fileError": "Nie udało się odczytać pliku jako UTF-8. Zapisz go w UTF-8 i spróbuj ponownie.",
+  "summary": "Wiersze: {rows} · Kolumny: {columns}",
+  "code": "Markdown",
+  "copy": "Kopiuj Markdown",
+  "download": "Pobierz .md",
+  "empty": "Wklej JSON lub wczytaj przykład, aby zobaczyć tabelę.",
+  "noColumns": "Umieść co najmniej jedno pole w obiektach."
+}

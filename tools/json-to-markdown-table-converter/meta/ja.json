@@ -1,0 +1,4 @@
+{
+  "name": "JSONをMarkdown表に変換",
+  "description": "JSON配列をGitHub Markdown表に変換。入れ子のオブジェクトを展開して行を確認し、Markdownのコピーや.md保存ができます。大きな数値IDも保持します。"
+}

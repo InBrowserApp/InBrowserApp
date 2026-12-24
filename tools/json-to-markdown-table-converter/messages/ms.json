@@ -1,0 +1,22 @@
+{
+  "input": "Input JSON",
+  "inputHint": "Tampal tatasusunan objek JSON atau buka fail JSON.",
+  "openFile": "Buka fail",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "flatten": "Pecahkan medan bersarang",
+  "flattenHint": "Pecahkan objek bersarang kepada lajur seperti contact.city. Tatasusunan kekal dalam satu sel.",
+  "invalidJson": "Semak sintaks JSON dan cuba lagi.",
+  "invalidRecords": "Masukkan tatasusunan objek yang tidak kosong, contohnya [{\"name\":\"Maya\"}].",
+  "preview": "Pratonton",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "large": "Gunakan maksimum 64 KiB data UTF-8, 2,000 sel dan 50 lajur.",
+  "fileError": "Fail tidak dapat dibaca sebagai UTF-8. Simpan sebagai UTF-8 dan cuba lagi.",
+  "summary": "Baris: {rows} · Lajur: {columns}",
+  "code": "Markdown",
+  "copy": "Salin Markdown",
+  "download": "Muat turun .md",
+  "empty": "Tampal JSON atau muatkan contoh untuk melihat jadual.",
+  "noColumns": "Sertakan sekurang-kurangnya satu medan dalam objek."
+}
