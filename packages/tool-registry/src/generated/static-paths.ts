@@ -72590,6 +72590,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "projector-throw-distance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "de",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "en",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "es",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "he",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "id",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "it",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "no",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "th",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "projector-throw-distance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "prorated-rent-calculator",
     language: "ar",
   },

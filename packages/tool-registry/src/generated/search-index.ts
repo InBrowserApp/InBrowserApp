@@ -102275,6 +102275,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "projector-throw-distance-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "projector",
+    tags: [
+      "projector",
+      "throw distance",
+      "throw ratio",
+      "projection distance",
+      "screen size",
+      "home theater",
+      "projector placement",
+      "zoom",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مسافة الإسقاط",
+        description:
+          "احسب مسافة جهاز العرض لشاشتك أو حجم الصورة من مسافة ثابتة أو نسبة الإسقاط المطلوبة. تحقق من نطاقات التكبير بالأمتار والأقدام.",
+      },
+      de: {
+        name: "Projektionsabstand-Rechner",
+        description:
+          "Berechne Projektorentfernung für deine Leinwand, Bildgröße bei festem Abstand oder benötigtes Projektionsverhältnis. Prüfe Zoombereiche in Metern und Fuß.",
+      },
+      en: {
+        name: "Projector Throw Distance Calculator",
+        description:
+          "Find the projector distance for your screen, the image size at a fixed distance or the throw ratio you need. Check zoom ranges in meters and feet.",
+      },
+      es: {
+        name: "Calculadora de distancia de proyección",
+        description:
+          "Calcula la distancia del proyector para tu pantalla, el tamaño de imagen a una distancia fija o la relación de proyección necesaria. Consulta rangos de zoom en metros y pies.",
+      },
+      fr: {
+        name: "Calculateur de distance de projection",
+        description:
+          "Trouvez la distance du projecteur pour votre écran, la taille d’image à distance fixe ou le rapport de projection nécessaire. Vérifiez les plages de zoom en mètres et en pieds.",
+      },
+      he: {
+        name: "מחשבון מרחק הקרנה",
+        description:
+          "מצאו מרחק מקרן למסך, גודל תמונה במרחק קבוע או יחס הקרנה דרוש. בדקו טווחי זום במטרים וברגליים.",
+      },
+      hi: {
+        name: "प्रोजेक्टर थ्रो दूरी कैलकुलेटर",
+        description:
+          "स्क्रीन के लिए प्रोजेक्टर दूरी, तय दूरी पर इमेज आकार या आवश्यक थ्रो रेशियो निकालें। मीटर और फ़ीट में ज़ूम रेंज जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Proyeksi Proyektor",
+        description:
+          "Cari jarak proyektor untuk layar, ukuran gambar pada jarak tetap, atau rasio proyeksi yang diperlukan. Periksa rentang zoom dalam meter dan kaki.",
+      },
+      it: {
+        name: "Calcolatore distanza di proiezione",
+        description:
+          "Trova la distanza del proiettore per lo schermo, la dimensione dell’immagine a distanza fissa o il rapporto di proiezione necessario. Controlla gli intervalli di zoom in metri e piedi.",
+      },
+      ja: {
+        name: "プロジェクター投写距離計算機",
+        description:
+          "スクリーンに必要な投写距離、固定距離での画面サイズ、必要な投写比を計算します。ズーム範囲をメートルやフィートで確認できます。",
+      },
+      ko: {
+        name: "프로젝터 투사 거리 계산기",
+        description:
+          "화면에 필요한 투사 거리, 고정 거리에서의 화면 크기 또는 필요한 투사 비율을 계산합니다. 줌 범위를 미터와 피트로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Tayangan Projektor",
+        description:
+          "Cari jarak projektor untuk skrin, saiz imej pada jarak tetap atau nisbah lontaran yang diperlukan. Semak julat zum dalam meter dan kaki.",
+      },
+      nl: {
+        name: "Projectieafstand calculator",
+        description:
+          "Bereken de projectorafstand voor je scherm, de beeldgrootte op vaste afstand of de benodigde projectieverhouding. Controleer zoombereiken in meters en voet.",
+      },
+      no: {
+        name: "Kalkulator for projektoravstand",
+        description:
+          "Finn projektoravstand for lerretet, bildestørrelse ved fast avstand eller nødvendig projeksjonsforhold. Sjekk zoomområder i meter og fot.",
+      },
+      pl: {
+        name: "Kalkulator odległości projektora",
+        description:
+          "Oblicz odległość projektora dla ekranu, rozmiar obrazu przy stałej odległości lub wymagany współczynnik projekcji. Sprawdź zakres zoomu w metrach i stopach.",
+      },
+      pt: {
+        name: "Calculadora de distância de projeção",
+        description:
+          "Encontre a distância do projetor para sua tela, o tamanho da imagem a uma distância fixa ou a relação de projeção necessária. Confira faixas de zoom em metros e pés.",
+      },
+      ru: {
+        name: "Калькулятор проекционного расстояния",
+        description:
+          "Найдите расстояние проектора для экрана, размер изображения при фиксированном расстоянии или требуемое проекционное отношение. Проверьте диапазон зума в метрах и футах.",
+      },
+      sv: {
+        name: "Kalkylator för projektionsavstånd",
+        description:
+          "Hitta projektoravstånd för duken, bildstorlek vid fast avstånd eller nödvändigt projektionsförhållande. Kontrollera zoomintervall i meter och fot.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะฉายโปรเจคเตอร์",
+        description:
+          "หาระยะฉายสำหรับจอ ขนาดภาพที่ระยะคงที่ หรืออัตราส่วนการฉายที่ต้องการ ตรวจสอบช่วงซูมเป็นเมตรและฟุต",
+      },
+      tr: {
+        name: "Projektör Yansıtma Mesafesi Hesaplayıcı",
+        description:
+          "Ekranınız için projektör mesafesini, sabit mesafedeki görüntü boyutunu veya gerekli yansıtma oranını bulun. Yakınlaştırma aralıklarını metre ve fit olarak kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính khoảng cách chiếu",
+        description:
+          "Tìm khoảng cách máy chiếu theo màn hình, kích thước ảnh ở khoảng cách cố định hoặc tỷ lệ phóng cần thiết. Kiểm tra phạm vi zoom theo mét và feet.",
+      },
+      "zh-CN": {
+        name: "投影距离计算器",
+        description:
+          "根据幕布求投影距离、根据固定距离求画面尺寸，或计算所需投射比。以米或英尺查看变焦范围。",
+      },
+      "zh-TW": {
+        name: "投影距離計算機",
+        description:
+          "根據投影幕求投影距離、根據固定距離求畫面尺寸，或計算所需投射比。以公尺或英尺查看變焦範圍。",
+      },
+    },
+  },
+  {
     slug: "prorated-rent-calculator",
     category: "finance",
     icon: "calendar-days",

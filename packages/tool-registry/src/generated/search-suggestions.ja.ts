@@ -3948,6 +3948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "projectile-motion-calculator",
   },
   {
+    category: "device",
+    name: "プロジェクター投写距離計算機",
+    slug: "projector-throw-distance-calculator",
+  },
+  {
     category: "finance",
     name: "家賃日割り計算機",
     slug: "prorated-rent-calculator",
