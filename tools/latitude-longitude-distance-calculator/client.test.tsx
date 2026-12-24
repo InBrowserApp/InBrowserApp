@@ -1,7 +1,7 @@
 import { afterEach, expect, test, vi } from "vitest"
 import { cleanup, render, fireEvent, screen } from "@testing-library/react"
 import Client from "./client"
-import { parsePair, measure } from "./core/distance"
+import { normalizePair, parsePair, measure } from "./core/distance"
 import m from "./messages/en.json"
 afterEach(() => {
   cleanup()
@@ -19,7 +19,7 @@ test("reads decimal pairs in latitude-first order and rejects out-of-range coord
     "-１.５，２",
     "-१.५, ๒",
   ])
-    expect(parsePair(p)).toEqual({ lat: -1.5, lon: 2 })
+    expect(parsePair(normalizePair(p))).toEqual({ lat: -1.5, lon: 2 })
   for (const p of ["91,0", "0,-181", "1,2,3", "1;", "x", "0xA,2"])
     expect(parsePair(p)).toBe("invalid")
   expect(run("1,2", "")).toBeNull()
@@ -85,4 +85,16 @@ test("keeps tiny midpoint coordinates reusable and isolates RTL copy", () => {
   )
   fill(m.to, "0,0.000000001")
   screen.getByText("0, 0")
+})
+
+test("keeps signed Arabic coordinates in latitude-first order in the field and clipboard", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="ar" messages={m} />)
+  fill(m.from, "\u061c-١٫٥، ٢")
+  screen.getByDisplayValue("-1.5, 2")
+  click(m.copy)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u2066-1.5, 2\u2069")
+  )
 })

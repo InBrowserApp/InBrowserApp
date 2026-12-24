@@ -1,8 +1,10 @@
 import geographiclib from "geographiclib-geodesic"
 import { normalizeDigits } from "@workspace/ui/lib/file-size-input"
 
-export function parsePair(raw: string) {
-  const s = normalizeDigits(raw)
+// Keep spaces while typing and prevent RTL digits from reordering the pair.
+export function normalizePair(raw: string) {
+  return raw
+    .replace(/\S+/gu, normalizeDigits)
     .replace(/\p{Bidi_Control}/gu, "")
     .replace(/[−﹣]/g, "-")
     .replaceAll("٫", ".")
@@ -11,10 +13,14 @@ export function parsePair(raw: string) {
     .replace(/[०-९๐-๙]/g, (d) =>
       String(d.charCodeAt(0) - (d < "๐" ? 0x966 : 0xe50))
     )
+}
+
+export function parsePair(raw: string) {
+  const s = raw.trim()
   if (!s) return null
   const parts = s.includes(";")
-    ? s.split(";").map((v) => v.replace(",", "."))
-    : s.split(",")
+    ? s.split(";", 3).map((v) => v.replace(",", "."))
+    : s.split(",", 3)
   if (
     parts.length !== 2 ||
     !parts.every((v) => /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(v.trim()))

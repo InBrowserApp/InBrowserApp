@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ArrowLeftRight, BookOpen, Eraser } from "@workspace/ui/icons"
-import { parsePair, measure } from "./core/distance"
+import { normalizePair, parsePair, measure } from "./core/distance"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const example = ["51.5074, -0.1278", "48.8566, 2.3522"]
@@ -130,9 +130,7 @@ export default function CoordinateDistanceCalculator({
               onChange={(e) =>
                 set(
                   values.map((v, k) =>
-                    k === i
-                      ? e.target.value.replace(/\p{Bidi_Control}/gu, "")
-                      : v
+                    k === i ? normalizePair(e.target.value) : v
                   )
                 )
               }
