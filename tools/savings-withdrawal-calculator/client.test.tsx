@@ -27,6 +27,9 @@ test("shows partial withdrawals, yearly totals, copy and the cap", () => {
   expect(screen.getByText(m.final)).toBeTruthy()
   fill(m.payment, "1")
   expect(screen.getByText(m.horizon)).toBeTruthy()
+  fill(m.increase, "101")
+  expect(screen.queryByText(m.empty)).toBeNull()
+  fill(m.increase, "")
   fill(m.payment, "0")
   expect(screen.getByRole("alert").textContent).toBe(m.amountError)
   expect(
@@ -34,6 +37,8 @@ test("shows partial withdrawals, yearly totals, copy and the cap", () => {
   ).toBe(true)
   click(m.clear)
   expect(document.activeElement).toBe(screen.getByLabelText(m.balance))
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  fill(m.balance, "   ")
   click(m.example)
   fill(m.balance, "1")
   expect(screen.getByText("0 months")).toBeTruthy()

@@ -46,7 +46,7 @@ export default function SavingsWithdrawalCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
-  const empty = fields.every((k) => !input[k])
+  const empty = fields.every((k) => !input[k].trim())
   const { errors, result } = calculate(input, lang)
   const currency = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
@@ -66,7 +66,7 @@ export default function SavingsWithdrawalCalculator({
       ].join("\n")
     : ""
   return (
-    <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-[2fr_3fr]">
+    <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-[2fr_3fr]">
       <fieldset
         disabled={!ready}
         className="grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
@@ -141,76 +141,78 @@ export default function SavingsWithdrawalCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite" className="grid min-w-0 gap-4">
+        <div aria-live="polite" className="min-w-0">
           {result ? (
-            <>
-              <div className="grid min-w-0 gap-1 rounded-lg bg-muted p-4">
-                <span className="text-sm text-muted-foreground">{m.full}</span>
-                <strong className="text-2xl tabular-nums">{time}</strong>
-                {result.remaining > 0n && (
-                  <p className="mt-1 text-sm">{m.horizon}</p>
-                )}
-              </div>
-              <dl className="min-w-0 divide-y">
-                {amounts.map((k) => (
-                  <div
-                    key={k}
-                    className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-3"
-                  >
-                    <dt className="text-muted-foreground">{m[k]}</dt>
-                    <dd className="font-semibold tabular-nums">
-                      <bdi dir="ltr">{money(result[k])}</bdi>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </>
+            <div className="grid min-w-0 gap-1 rounded-lg bg-muted p-4">
+              <span className="text-sm text-muted-foreground">{m.full}</span>
+              <strong className="text-2xl tabular-nums">{time}</strong>
+              {result.remaining > 0n && (
+                <p className="mt-1 text-sm">{m.horizon}</p>
+              )}
+            </div>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            Object.keys(errors).length === 0 && (
+              <p className="text-sm text-muted-foreground">{m.empty}</p>
+            )
           )}
         </div>
         {result && (
-          <details className="min-w-0 border-t">
-            <summary className="cursor-pointer py-3 text-sm font-medium">
-              {m.schedule}
-            </summary>
-            <Table className="text-xs [overflow-wrap:normal] tabular-nums sm:text-sm">
-              <TableCaption className="sr-only">{m.schedule}</TableCaption>
-              <TableHeader>
-                <TableRow>
-                  <TableHead
-                    scope="col"
-                    className="text-start whitespace-nowrap"
-                  >
-                    {m.year}
-                  </TableHead>
-                  {columns.map((k) => (
+          <>
+            <dl className="min-w-0 divide-y">
+              {amounts.map((k) => (
+                <div
+                  key={k}
+                  className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-3"
+                >
+                  <dt className="text-muted-foreground">{m[k]}</dt>
+                  <dd className="font-semibold tabular-nums">
+                    <bdi dir="ltr">{money(result[k])}</bdi>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <details className="min-w-0 border-t">
+              <summary className="cursor-pointer py-3 text-sm font-medium">
+                {m.schedule}
+              </summary>
+              <Table className="text-xs [overflow-wrap:normal] tabular-nums sm:text-sm">
+                <TableCaption className="sr-only">{m.schedule}</TableCaption>
+                <TableHeader>
+                  <TableRow>
                     <TableHead
-                      key={k}
                       scope="col"
-                      className="text-end whitespace-normal"
+                      className="text-start whitespace-nowrap"
                     >
-                      {m[k]}
-                    </TableHead>
-                  ))}
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {result.years.map((row) => (
-                  <TableRow key={row.year}>
-                    <TableHead scope="row" className="text-start">
-                      {integer.format(row.year)}
+                      {m.year}
                     </TableHead>
                     {columns.map((k) => (
-                      <TableCell key={k} className="text-end">
-                        <bdi dir="ltr">{money(row[k])}</bdi>
-                      </TableCell>
+                      <TableHead
+                        key={k}
+                        scope="col"
+                        className="text-end whitespace-normal"
+                      >
+                        {m[k]}
+                      </TableHead>
                     ))}
                   </TableRow>
-                ))}
-              </TableBody>
-            </Table>
-          </details>
+                </TableHeader>
+                <TableBody>
+                  {result.years.map((row) => (
+                    <TableRow key={row.year}>
+                      <TableHead scope="row" className="text-start">
+                        {integer.format(row.year)}
+                      </TableHead>
+                      {columns.map((k) => (
+                        <TableCell key={k} className="text-end">
+                          <bdi dir="ltr">{money(row[k])}</bdi>
+                        </TableCell>
+                      ))}
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </details>
+          </>
         )}
       </section>
     </div>
