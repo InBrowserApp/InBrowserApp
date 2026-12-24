@@ -1,0 +1,4 @@
+{
+  "name": "Unir archivos Excel",
+  "description": "Combina archivos XLSX en un libro Excel con pestañas separadas. Reordena archivos, comprueba nombres de hojas duplicados y descarga los valores guardados sin subir tus datos."
+}

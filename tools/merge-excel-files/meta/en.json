@@ -1,0 +1,4 @@
+{
+  "name": "Merge Excel Files",
+  "description": "Combine XLSX files into one Excel workbook with separate tabs. Reorder files, check duplicate sheet names and download saved values without uploading your data."
+}

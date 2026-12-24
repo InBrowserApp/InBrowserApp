@@ -2978,6 +2978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-csv-files",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-bestanden samenvoegen",
+    slug: "merge-excel-files",
+  },
+  {
     category: "text",
     name: "Tekstbestanden samenvoegen",
     slug: "merge-text-files",

@@ -2978,6 +2978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-csv-files",
   },
   {
+    category: "spreadsheet",
+    name: "Sammanfoga Excel-filer",
+    slug: "merge-excel-files",
+  },
+  {
     category: "text",
     name: "Sammanfoga textfiler",
     slug: "merge-text-files",

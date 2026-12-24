@@ -1,0 +1,4 @@
+{
+  "name": "Unire file Excel",
+  "description": "Combina file XLSX in una cartella di lavoro Excel con schede separate. Riordina i file, controlla i nomi duplicati e scarica i valori salvati senza caricare i dati."
+}

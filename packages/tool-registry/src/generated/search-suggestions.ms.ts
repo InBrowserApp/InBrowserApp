@@ -2978,6 +2978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-csv-files",
   },
   {
+    category: "spreadsheet",
+    name: "Gabungkan Fail Excel",
+    slug: "merge-excel-files",
+  },
+  {
     category: "text",
     name: "Gabungkan Fail Teks",
     slug: "merge-text-files",

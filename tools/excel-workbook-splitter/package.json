@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
+    "./reader": "./core/split.ts",
     "./page": "./index.astro"
   },
   "dependencies": {

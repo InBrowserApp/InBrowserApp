@@ -7,7 +7,7 @@ import { ToolPanelCard, ToolPanelCardContent } from "./tool-panel-card"
 type Labels = {
   choose: string
   drop: string
-  example: string
+  example?: string
   add: string
   files: string
   fileItems: string
@@ -45,7 +45,7 @@ export function FileMergePanel({
   files: readonly FileRow[]
   onAdd: (files: File[]) => void
   onRemove: (id: number) => void
-  sample: () => File[]
+  sample?: () => File[]
   children: ReactNode
   pickerRef?: React.RefObject<HTMLButtonElement | null>
   fileActions?: (id: number, index: number) => ReactNode
@@ -184,13 +184,15 @@ export function FileMergePanel({
                 {formats}
               </bdi>
             </Button>
-            <Button
-              variant="outline"
-              className="h-auto min-h-11 self-center whitespace-normal sm:min-h-8"
-              onClick={() => add(sample())}
-            >
-              {m.example}
-            </Button>
+            {sample && m.example && (
+              <Button
+                variant="outline"
+                className="h-auto min-h-11 self-center whitespace-normal sm:min-h-8"
+                onClick={() => add(sample())}
+              >
+                {m.example}
+              </Button>
+            )}
           </>
         )}
         {children}
