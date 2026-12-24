@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณขนาดยาง",
+    slug: "tire-size-calculator",
+  },
+  {
     category: "developer",
     name: "ค้นหาคำสั่ง tldr",
     slug: "tldr",

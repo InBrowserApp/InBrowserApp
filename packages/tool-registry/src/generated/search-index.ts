@@ -124531,6 +124531,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tire-size-calculator",
+    category: "math",
+    icon: "car",
+    tags: [
+      "tire size calculator",
+      "tyre size comparison",
+      "speedometer error",
+      "tire diameter",
+      "rolling circumference",
+      "wheel size",
+      "sidewall height",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس الإطارات",
+        description:
+          "قارن مقاسي إطارين برسم بمقياس موحد. تحقق من القطر وارتفاع الجدار والمحيط وتغير الخلوص الأرضي وخطأ عداد السرعة التقديري.",
+      },
+      de: {
+        name: "Reifengrößenrechner",
+        description:
+          "Vergleiche zwei Reifengrößen mit einer maßstäblichen Zeichnung. Prüfe Durchmesser, Flankenhöhe, Umfang, Änderung der Bodenfreiheit und geschätzte Tachoabweichung.",
+      },
+      en: {
+        name: "Tire Size Calculator",
+        description:
+          "Compare two tire sizes with a scale drawing. Check diameter, sidewall height, circumference, ground clearance change and estimated speedometer error.",
+      },
+      es: {
+        name: "Calculadora de medidas de neumáticos",
+        description:
+          "Compara dos medidas de neumáticos con un dibujo a escala. Comprueba diámetro, altura del flanco, circunferencia, cambio de altura libre y error estimado del velocímetro.",
+      },
+      fr: {
+        name: "Calculateur de dimensions de pneus",
+        description:
+          "Comparez deux dimensions de pneus avec un dessin à l’échelle. Vérifiez diamètre, hauteur de flanc, circonférence, variation de garde au sol et erreur estimée du compteur.",
+      },
+      he: {
+        name: "מחשבון מידות צמיגים",
+        description:
+          "השוו שתי מידות צמיג בתרשים בקנה מידה. בדקו קוטר, גובה דופן, היקף, שינוי מרווח גחון ושגיאת מד מהירות משוערת.",
+      },
+      hi: {
+        name: "टायर साइज़ कैलकुलेटर",
+        description:
+          "एक ही पैमाने के चित्र से दो टायर साइज़ तुलना करें। व्यास, साइडवॉल ऊँचाई, परिधि, ग्राउंड क्लीयरेंस बदलाव और अनुमानित स्पीडोमीटर त्रुटि देखें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Ban",
+        description:
+          "Bandingkan dua ukuran ban dengan gambar berskala. Periksa diameter, tinggi dinding samping, keliling, perubahan jarak bebas tanah, dan perkiraan kesalahan speedometer.",
+      },
+      it: {
+        name: "Calcolatore misure pneumatici",
+        description:
+          "Confronta due misure di pneumatici con un disegno in scala. Verifica diametro, altezza della spalla, circonferenza, variazione dell’altezza da terra ed errore stimato del tachimetro.",
+      },
+      ja: {
+        name: "タイヤサイズ計算機",
+        description:
+          "2つのタイヤサイズを同じ縮尺の図で比較。外径、サイドウォールの高さ、円周、最低地上高の変化と速度計の推定誤差を確認できます。",
+      },
+      ko: {
+        name: "타이어 크기 계산기",
+        description:
+          "두 타이어 크기를 같은 축척의 그림으로 비교합니다. 직경, 측벽 높이, 둘레, 지상고 변화와 속도계 오차를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Tayar",
+        description:
+          "Bandingkan dua saiz tayar dengan lukisan berskala. Semak diameter, tinggi dinding sisi, lilitan, perubahan kelegaan tanah dan anggaran ralat meter laju.",
+      },
+      nl: {
+        name: "Bandenmaatcalculator",
+        description:
+          "Vergelijk twee bandenmaten met een tekening op schaal. Bekijk diameter, wanghoogte, omtrek, verandering in bodemvrijheid en geschatte afwijking van de snelheidsmeter.",
+      },
+      no: {
+        name: "Dekkalkulator",
+        description:
+          "Sammenlign to dekkdimensjoner med en tegning i målestokk. Sjekk diameter, sideveggshøyde, omkrets, endret bakkeklaring og anslått speedometeravvik.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru opon",
+        description:
+          "Porównaj dwa rozmiary opon na rysunku w skali. Sprawdź średnicę, wysokość boku, obwód, zmianę prześwitu i szacowane odchylenie prędkościomierza.",
+      },
+      pt: {
+        name: "Calculadora de medidas de pneus",
+        description:
+          "Compare duas medidas de pneus com um desenho em escala. Confira diâmetro, altura do flanco, circunferência, mudança da altura livre e erro estimado do velocímetro.",
+      },
+      ru: {
+        name: "Калькулятор размера шин",
+        description:
+          "Сравните два размера шин на чертеже в масштабе. Проверьте диаметр, высоту боковины, окружность, изменение клиренса и расчётную погрешность спидометра.",
+      },
+      sv: {
+        name: "Däckstorlekskalkylator",
+        description:
+          "Jämför två däckstorlekar med en skalenlig ritning. Kontrollera diameter, sidoväggshöjd, omkrets, ändrad markfrigång och uppskattad hastighetsmätaravvikelse.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดยาง",
+        description:
+          "เปรียบเทียบยางสองขนาดด้วยภาพมาตราส่วนเดียว ตรวจเส้นผ่านศูนย์กลาง ความสูงแก้มยาง เส้นรอบวง ระยะใต้ท้องรถที่เปลี่ยนและความคลาดเคลื่อนมาตรวัดความเร็ว",
+      },
+      tr: {
+        name: "Lastik Ölçüsü Hesaplayıcı",
+        description:
+          "İki lastik ölçüsünü ölçekli çizimle karşılaştırın. Çapı, yanak yüksekliğini, çevreyi, yerden yükseklik değişimini ve tahmini hız göstergesi hatasını kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính kích thước lốp",
+        description:
+          "So sánh hai kích thước lốp bằng hình cùng tỷ lệ. Kiểm tra đường kính, chiều cao hông, chu vi, thay đổi khoảng sáng gầm và sai số công tơ mét ước tính.",
+      },
+      "zh-CN": {
+        name: "轮胎尺寸计算器",
+        description:
+          "用等比例图比较两种轮胎尺寸，查看直径、胎侧高度、周长、离地间隙变化及估计车速表误差。",
+      },
+      "zh-TW": {
+        name: "輪胎尺寸計算機",
+        description:
+          "用等比例圖比較兩種輪胎尺寸，查看直徑、胎側高度、周長、離地間隙變化及估計車速表誤差。",
+      },
+    },
+  },
+  {
     slug: "tldr",
     category: "developer",
     icon: "book-open",

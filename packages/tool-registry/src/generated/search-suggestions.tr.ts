@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "math",
+    name: "Lastik Ölçüsü Hesaplayıcı",
+    slug: "tire-size-calculator",
+  },
+  {
     category: "developer",
     name: "tldr Komut Arama",
     slug: "tldr",

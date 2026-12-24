@@ -1195,6 +1195,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   timer: () => import("@tool/timer/page"),
   "timing-diagram-editor": () => import("@tool/timing-diagram-editor/page"),
   "tip-calculator": () => import("@tool/tip-calculator/page"),
+  "tire-size-calculator": () => import("@tool/tire-size-calculator/page"),
   tldr: () => import("@tool/tldr/page"),
   "toml-to-json-converter": () => import("@tool/toml-to-json-converter/page"),
   "toml-to-yaml-converter": () => import("@tool/toml-to-yaml-converter/page"),

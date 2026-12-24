@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de medidas de neumáticos",
+    slug: "tire-size-calculator",
+  },
+  {
     category: "developer",
     name: "Consulta de comandos tldr",
     slug: "tldr",

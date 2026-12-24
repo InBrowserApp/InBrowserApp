@@ -88414,6 +88414,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tire-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tire-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tldr",
     language: "ar",
   },
