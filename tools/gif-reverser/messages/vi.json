@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn ảnh GIF động",
+  "changeFile": "Đổi GIF",
+  "dropHint": "hoặc thả ảnh GIF vào đây",
+  "privacy": "Ảnh GIF chỉ được xử lý trong trình duyệt này.",
+  "cancel": "Hủy",
+  "play": "Phát",
+  "stop": "Dừng",
+  "download": "Tải GIF xuống",
+  "invalid": "Hãy chọn ảnh GIF động hợp lệ có ít nhất 2 khung hình.",
+  "frames": "Khung hình",
+  "mode": "Phát lại",
+  "reverse": "Đảo ngược",
+  "bounce": "Tiến rồi lùi",
+  "hint": "Chế độ tiến rồi lùi lặp liên tục mà không lặp khung đầu và cuối tại điểm đổi chiều.",
+  "preview": "GIF đảo ngược",
+  "loop": "GIF boomerang",
+  "working": "Đang xử lý GIF…",
+  "retry": "Thử lại",
+  "limit": "Dùng GIF tối đa 25 MB, 500 khung, 4.096 pixel mỗi cạnh và 20 triệu pixel trên tất cả khung.",
+  "failed": "Không thể tạo GIF. Hãy thử ảnh động nhỏ hơn hoặc trình duyệt khác."
+}

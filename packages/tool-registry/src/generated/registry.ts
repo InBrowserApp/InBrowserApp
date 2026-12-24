@@ -49507,6 +49507,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gif-reverser",
+    category: "image",
+    icon: "rewind",
+    tags: [
+      "reverse GIF",
+      "GIF reverser",
+      "play GIF backwards",
+      "boomerang GIF",
+      "ping pong loop",
+      "reverse animation",
+      "animated GIF",
+    ],
+    locales: {
+      ar: {
+        name: "عكس GIF",
+        description:
+          "شغّل GIF متحركًا بالعكس أو أنشئ حلقة ذهاب وإياب. احتفظ بتوقيت الإطارات وعاين الحركة ونزّل النتيجة في متصفحك.",
+      },
+      de: {
+        name: "GIF rückwärts abspielen",
+        description:
+          "Spiele ein animiertes GIF rückwärts ab oder erstelle ein endloses Boomerang-GIF. Behalte die Frame-Zeiten, prüfe die Animation und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "Reverse GIF",
+        description:
+          "Play an animated GIF backwards or create a looping boomerang GIF. Keep the frame timing, preview the animation and download the result in your browser.",
+      },
+      es: {
+        name: "Invertir GIF",
+        description:
+          "Reproduce un GIF animado hacia atrás o crea un GIF de ida y vuelta en bucle. Conserva los tiempos de los fotogramas, previsualiza la animación y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Inverser un GIF",
+        description:
+          "Lisez un GIF animé à l’envers ou créez un GIF aller-retour en boucle. Conservez le minutage des images, prévisualisez l’animation et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "היפוך GIF",
+        description:
+          "נגנו GIF מונפש לאחור או צרו לולאת הלוך ושוב. שמרו על תזמון הפריימים, צפו באנימציה והורידו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "GIF उलटें",
+        description:
+          "एनिमेटेड GIF उल्टा चलाएँ या लगातार आगे-पीछे चलने वाला GIF बनाएँ। फ़्रेम समय रखें, एनिमेशन देखें और ब्राउज़र में परिणाम डाउनलोड करें।",
+      },
+      id: {
+        name: "Balik GIF",
+        description:
+          "Putar GIF animasi mundur atau buat GIF boomerang berulang. Pertahankan waktu frame, pratinjau animasi, dan unduh hasil di browser.",
+      },
+      it: {
+        name: "Invertire GIF",
+        description:
+          "Riproduci una GIF animata al contrario o crea una GIF in ciclo avanti e indietro. Conserva i tempi dei fotogrammi, visualizza l’animazione e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "GIFを逆再生",
+        description:
+          "アニメーションGIFを逆再生、または往復ループGIFを作成。フレームの時間を保ち、ブラウザでプレビューして保存できます。",
+      },
+      ko: {
+        name: "GIF 역재생",
+        description:
+          "움직이는 GIF를 거꾸로 재생하거나 왕복 반복 GIF를 만듭니다. 프레임 시간을 유지하고 브라우저에서 미리 본 뒤 다운로드하세요.",
+      },
+      ms: {
+        name: "Terbalikkan GIF",
+        description:
+          "Mainkan GIF animasi secara mundur atau buat GIF bumerang berulang. Kekalkan pemasaan bingkai, pratonton animasi dan muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "GIF omkeren",
+        description:
+          "Speel een geanimeerde GIF achteruit af of maak een herhalende boomerang-GIF. Behoud frametiming, bekijk de animatie en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Spill GIF baklengs",
+        description:
+          "Spill en animert GIF baklengs eller lag en kontinuerlig boomerang-GIF. Behold bildetidene, forhåndsvis animasjonen og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Odwróć GIF",
+        description:
+          "Odtwórz animowany GIF wspak lub utwórz zapętlony GIF boomerang. Zachowaj czasy klatek, sprawdź animację i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Inverter GIF",
+        description:
+          "Reproduza um GIF animado ao contrário ou crie um GIF de ida e volta em loop. Mantenha o tempo dos quadros, visualize a animação e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Обратное воспроизведение GIF",
+        description:
+          "Воспроизведите анимированный GIF задом наперёд или создайте зацикленный GIF-бумеранг. Сохраните длительность каждого кадра, проверьте анимацию и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Vänd GIF",
+        description:
+          "Spela en animerad GIF baklänges eller skapa en kontinuerlig boomerang-GIF. Behåll bildrutornas tider, förhandsgranska och ladda ner resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ย้อน GIF",
+        description:
+          "เล่น GIF เคลื่อนไหวย้อนกลับหรือสร้าง GIF วนไปกลับ คงเวลาแต่ละเฟรม ดูตัวอย่างและดาวน์โหลดผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF’i Tersine Çevirme",
+        description:
+          "Hareketli bir GIF’i geriye oynatın veya döngü halinde ileri-geri GIF oluşturun. Kare zamanlamasını koruyun, animasyonu önizleyin ve sonucu tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Đảo ngược GIF",
+        description:
+          "Phát ngược GIF động hoặc tạo GIF boomerang lặp. Giữ thời gian khung hình, xem trước và tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 倒放",
+        description:
+          "在浏览器中倒放 GIF 动图，或让动画正放后再倒放，形成往返循环。保留每帧的播放时长，可预览并下载，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "GIF 倒放",
+        description:
+          "倒放 GIF 動圖或製作來回播放的循環動畫。保留每個影格的顯示時間，可直接在瀏覽器中預覽及下載。",
+      },
+    },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: [
+      "gif-speed-changer",
+      "gif-compressor",
+      "gif-resizer",
+      "video-reverser",
+    ],
+  },
+  {
     slug: "gif-speed-changer",
     category: "image",
     icon: "gauge",
@@ -193251,6 +193389,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-resizer",
       "gif-maker",
       "animation-frame-extractor",
+    ],
+  },
+  "gif-reverser": {
+    slug: "gif-reverser",
+    category: "image",
+    icon: "rewind",
+    tags: [
+      "reverse GIF",
+      "GIF reverser",
+      "play GIF backwards",
+      "boomerang GIF",
+      "ping pong loop",
+      "reverse animation",
+      "animated GIF",
+    ],
+    locales: {
+      ar: {
+        name: "عكس GIF",
+        description:
+          "شغّل GIF متحركًا بالعكس أو أنشئ حلقة ذهاب وإياب. احتفظ بتوقيت الإطارات وعاين الحركة ونزّل النتيجة في متصفحك.",
+      },
+      de: {
+        name: "GIF rückwärts abspielen",
+        description:
+          "Spiele ein animiertes GIF rückwärts ab oder erstelle ein endloses Boomerang-GIF. Behalte die Frame-Zeiten, prüfe die Animation und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "Reverse GIF",
+        description:
+          "Play an animated GIF backwards or create a looping boomerang GIF. Keep the frame timing, preview the animation and download the result in your browser.",
+      },
+      es: {
+        name: "Invertir GIF",
+        description:
+          "Reproduce un GIF animado hacia atrás o crea un GIF de ida y vuelta en bucle. Conserva los tiempos de los fotogramas, previsualiza la animación y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Inverser un GIF",
+        description:
+          "Lisez un GIF animé à l’envers ou créez un GIF aller-retour en boucle. Conservez le minutage des images, prévisualisez l’animation et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "היפוך GIF",
+        description:
+          "נגנו GIF מונפש לאחור או צרו לולאת הלוך ושוב. שמרו על תזמון הפריימים, צפו באנימציה והורידו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "GIF उलटें",
+        description:
+          "एनिमेटेड GIF उल्टा चलाएँ या लगातार आगे-पीछे चलने वाला GIF बनाएँ। फ़्रेम समय रखें, एनिमेशन देखें और ब्राउज़र में परिणाम डाउनलोड करें।",
+      },
+      id: {
+        name: "Balik GIF",
+        description:
+          "Putar GIF animasi mundur atau buat GIF boomerang berulang. Pertahankan waktu frame, pratinjau animasi, dan unduh hasil di browser.",
+      },
+      it: {
+        name: "Invertire GIF",
+        description:
+          "Riproduci una GIF animata al contrario o crea una GIF in ciclo avanti e indietro. Conserva i tempi dei fotogrammi, visualizza l’animazione e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "GIFを逆再生",
+        description:
+          "アニメーションGIFを逆再生、または往復ループGIFを作成。フレームの時間を保ち、ブラウザでプレビューして保存できます。",
+      },
+      ko: {
+        name: "GIF 역재생",
+        description:
+          "움직이는 GIF를 거꾸로 재생하거나 왕복 반복 GIF를 만듭니다. 프레임 시간을 유지하고 브라우저에서 미리 본 뒤 다운로드하세요.",
+      },
+      ms: {
+        name: "Terbalikkan GIF",
+        description:
+          "Mainkan GIF animasi secara mundur atau buat GIF bumerang berulang. Kekalkan pemasaan bingkai, pratonton animasi dan muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "GIF omkeren",
+        description:
+          "Speel een geanimeerde GIF achteruit af of maak een herhalende boomerang-GIF. Behoud frametiming, bekijk de animatie en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Spill GIF baklengs",
+        description:
+          "Spill en animert GIF baklengs eller lag en kontinuerlig boomerang-GIF. Behold bildetidene, forhåndsvis animasjonen og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Odwróć GIF",
+        description:
+          "Odtwórz animowany GIF wspak lub utwórz zapętlony GIF boomerang. Zachowaj czasy klatek, sprawdź animację i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Inverter GIF",
+        description:
+          "Reproduza um GIF animado ao contrário ou crie um GIF de ida e volta em loop. Mantenha o tempo dos quadros, visualize a animação e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Обратное воспроизведение GIF",
+        description:
+          "Воспроизведите анимированный GIF задом наперёд или создайте зацикленный GIF-бумеранг. Сохраните длительность каждого кадра, проверьте анимацию и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Vänd GIF",
+        description:
+          "Spela en animerad GIF baklänges eller skapa en kontinuerlig boomerang-GIF. Behåll bildrutornas tider, förhandsgranska och ladda ner resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ย้อน GIF",
+        description:
+          "เล่น GIF เคลื่อนไหวย้อนกลับหรือสร้าง GIF วนไปกลับ คงเวลาแต่ละเฟรม ดูตัวอย่างและดาวน์โหลดผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF’i Tersine Çevirme",
+        description:
+          "Hareketli bir GIF’i geriye oynatın veya döngü halinde ileri-geri GIF oluşturun. Kare zamanlamasını koruyun, animasyonu önizleyin ve sonucu tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Đảo ngược GIF",
+        description:
+          "Phát ngược GIF động hoặc tạo GIF boomerang lặp. Giữ thời gian khung hình, xem trước và tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 倒放",
+        description:
+          "在浏览器中倒放 GIF 动图，或让动画正放后再倒放，形成往返循环。保留每帧的播放时长，可预览并下载，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "GIF 倒放",
+        description:
+          "倒放 GIF 動圖或製作來回播放的循環動畫。保留每個影格的顯示時間，可直接在瀏覽器中預覽及下載。",
+      },
+    },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: [
+      "gif-speed-changer",
+      "gif-compressor",
+      "gif-resizer",
+      "video-reverser",
     ],
   },
   "gif-speed-changer": {

@@ -34134,6 +34134,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gif-reverser",
+    language: "ar",
+  },
+  {
+    slug: "gif-reverser",
+    language: "de",
+  },
+  {
+    slug: "gif-reverser",
+    language: "en",
+  },
+  {
+    slug: "gif-reverser",
+    language: "es",
+  },
+  {
+    slug: "gif-reverser",
+    language: "fr",
+  },
+  {
+    slug: "gif-reverser",
+    language: "he",
+  },
+  {
+    slug: "gif-reverser",
+    language: "hi",
+  },
+  {
+    slug: "gif-reverser",
+    language: "id",
+  },
+  {
+    slug: "gif-reverser",
+    language: "it",
+  },
+  {
+    slug: "gif-reverser",
+    language: "ja",
+  },
+  {
+    slug: "gif-reverser",
+    language: "ko",
+  },
+  {
+    slug: "gif-reverser",
+    language: "ms",
+  },
+  {
+    slug: "gif-reverser",
+    language: "nl",
+  },
+  {
+    slug: "gif-reverser",
+    language: "no",
+  },
+  {
+    slug: "gif-reverser",
+    language: "pl",
+  },
+  {
+    slug: "gif-reverser",
+    language: "pt",
+  },
+  {
+    slug: "gif-reverser",
+    language: "ru",
+  },
+  {
+    slug: "gif-reverser",
+    language: "sv",
+  },
+  {
+    slug: "gif-reverser",
+    language: "th",
+  },
+  {
+    slug: "gif-reverser",
+    language: "tr",
+  },
+  {
+    slug: "gif-reverser",
+    language: "vi",
+  },
+  {
+    slug: "gif-reverser",
+    language: "zh-CN",
+  },
+  {
+    slug: "gif-reverser",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-speed-changer",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj en animerad GIF",
+  "changeFile": "Byt GIF-fil",
+  "dropHint": "eller släpp en GIF-fil här",
+  "privacy": "Din GIF stannar i den här webbläsaren.",
+  "cancel": "Avbryt",
+  "play": "Spela upp",
+  "stop": "Stoppa",
+  "download": "Ladda ned GIF",
+  "invalid": "Välj en giltig animerad GIF med minst två bildrutor.",
+  "frames": "Bildrutor",
+  "mode": "Uppspelning",
+  "reverse": "Baklänges",
+  "bounce": "Fram och tillbaka",
+  "hint": "Fram och tillbaka loopar kontinuerligt utan att upprepa första och sista bildrutan vid vändningarna.",
+  "preview": "Omvänd GIF",
+  "loop": "Boomerang-GIF",
+  "working": "Bearbetar GIF…",
+  "retry": "Försök igen",
+  "limit": "Använd en GIF på högst 25 MB och 500 bildrutor, med högst 4 096 pixlar per sida och 20 miljoner pixlar totalt.",
+  "failed": "GIF-filen kunde inte skapas. Prova en mindre animation eller en annan webbläsare."
+}
