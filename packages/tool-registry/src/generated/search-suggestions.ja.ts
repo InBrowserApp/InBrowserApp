@@ -3699,6 +3699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFを縦長画像に変換",
+    slug: "pdf-to-long-image",
+  },
+  {
+    category: "pdf",
     name: "PDFをMarkdownに変換",
     slug: "pdf-to-markdown-converter",
   },

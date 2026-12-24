@@ -3699,6 +3699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF kepada Imej Panjang",
+    slug: "pdf-to-long-image",
+  },
+  {
+    category: "pdf",
     name: "Penukar PDF kepada Markdown",
     slug: "pdf-to-markdown-converter",
   },
