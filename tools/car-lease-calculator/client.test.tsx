@@ -115,6 +115,8 @@ test("clears stale rates, copies the quote and restores defaults", async () => {
 test("isolates RTL amounts and treats blank fees as zero", async () => {
   render(<Client lang="he" messages={m} />)
   change(m.fees, "")
+  change(m.price, "3\u202e6000")
+  expect(screen.getByLabelText<HTMLInputElement>(m.price).value).toBe("36000")
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   fireEvent.click(screen.getByText(m.copy))
   await waitFor(() =>

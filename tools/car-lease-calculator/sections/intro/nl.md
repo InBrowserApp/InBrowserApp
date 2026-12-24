@@ -1,6 +1,6 @@
 ## Een autoleaseofferte controleren
 
-Gebruik de onderhandelde voertuigprijs na kortingen en vul de restwaarde als bedrag in. Noemt de dealer 60% van een catalogusprijs van 40.000, vul dan 24.000 in, ook bij een lagere onderhandelde prijs. Gebruik overal dezelfde valuta.
+Gebruik de onderhandelde voertuigprijs na kortingen en vul de restwaarde als bedrag in. Noemt de dealer 60% van een catalogusprijs van 40.000, vul dan `24000` in, ook bij een lagere onderhandelde prijs. Gebruik overal dezelfde valuta.
 
 Kies de moneyfactor uit de offerte of vul een jaarlijks percentage in. In deze schatting volgens het Amerikaanse leasemodel komt 6% ongeveer overeen met `6 / 2400 = 0.0025`. Dit is een benadering. Wisselen van rentetype wist de waarde.
 

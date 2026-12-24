@@ -1,6 +1,6 @@
 ## Araç leasing teklifi nasıl kontrol edilir?
 
-İndirimlerden sonraki anlaşılan araç fiyatını kullanın ve kalıntı değeri tutar olarak girin. Bayi 40.000 liste fiyatının %60’ını belirtiyorsa daha düşük fiyat üzerinde anlaşsanız bile 24.000 girin. Tek para birimi kullanın.
+İndirimlerden sonraki anlaşılan araç fiyatını kullanın ve kalıntı değeri tutar olarak girin. Bayi 40.000 liste fiyatının %60’ını belirtiyorsa daha düşük fiyat üzerinde anlaşsanız bile `24000` girin. Tek para birimi kullanın.
 
 Teklifinizdeki finansman faktörünü seçin veya yıllık yüzde oranını girin. Bu ABD tipi leasing tahmininde %6, `6 / 2400 = 0.0025` faktörüne karşılık gelir. Dönüşüm yaklaşıktır. Oran türünü değiştirmek yeni değeri girebilmeniz için mevcut oranı temizler.
 

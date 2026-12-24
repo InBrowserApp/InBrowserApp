@@ -1,6 +1,6 @@
 ## How to check a car lease quote
 
-Use the negotiated vehicle price after discounts and enter the residual value as an amount. If the dealer quotes 60% of a 40,000 sticker price, enter 24,000 even if you negotiated a lower price. Use one currency throughout.
+Use the negotiated vehicle price after discounts and enter the residual value as an amount. If the dealer quotes 60% of a 40,000 sticker price, enter `24000` even if you negotiated a lower price. Use one currency throughout.
 
 Choose the money factor from your quote or enter an annual percentage rate. In this US-style lease estimate, 6% corresponds to a money factor of `6 / 2400 = 0.0025`. This conversion is approximate. Switching rate types clears the rate so you can enter the new value.
 

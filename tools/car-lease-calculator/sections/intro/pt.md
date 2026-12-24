@@ -1,6 +1,6 @@
 ## Como conferir uma proposta de leasing de carro
 
-Use o preço negociado após descontos e informe o valor residual como quantia. Se a concessionária indicar 60% de um preço de tabela de 40.000, informe 24.000 mesmo que tenha negociado preço menor. Use uma única moeda.
+Use o preço negociado após descontos e informe o valor residual como quantia. Se a concessionária indicar 60% de um preço de tabela de 40.000, informe `24000` mesmo que tenha negociado preço menor. Use uma única moeda.
 
 Escolha o fator financeiro da proposta ou informe uma taxa percentual anual. Nesta estimativa de leasing no modelo americano, 6% corresponde ao fator `6 / 2400 = 0.0025`. A conversão é aproximada. Mudar o tipo de taxa limpa o valor para você inserir o novo.
 

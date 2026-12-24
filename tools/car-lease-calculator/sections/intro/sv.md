@@ -1,6 +1,6 @@
 ## Kontrollera en billeasingoffert
 
-Använd det förhandlade fordonspriset efter rabatter och ange restvärdet som belopp. Om handlaren anger 60 % av listpriset 40 000, ange 24 000 även om du förhandlat ett lägre pris. Använd en valuta genomgående.
+Använd det förhandlade fordonspriset efter rabatter och ange restvärdet som belopp. Om handlaren anger 60 % av listpriset 40 000, ange `24000` även om du förhandlat ett lägre pris. Använd en valuta genomgående.
 
 Välj money factor från offerten eller ange en årlig procentsats. I denna uppskattning enligt amerikansk leasingmodell motsvarar 6 % ungefär `6 / 2400 = 0.0025`. Omräkningen är ungefärlig. När räntetyp byts rensas värdet.
 

@@ -1,6 +1,6 @@
 ## Jak sprawdzić ofertę leasingu samochodu
 
-Użyj wynegocjowanej ceny pojazdu po rabatach i wpisz wartość rezydualną jako kwotę. Jeśli dealer podaje 60% ceny katalogowej 40 000, wpisz 24 000 nawet przy niższej wynegocjowanej cenie. Używaj jednej waluty.
+Użyj wynegocjowanej ceny pojazdu po rabatach i wpisz wartość rezydualną jako kwotę. Jeśli dealer podaje 60% ceny katalogowej 40 000, wpisz `24000` nawet przy niższej wynegocjowanej cenie. Używaj jednej waluty.
 
 Wybierz money factor z oferty lub wpisz roczną stopę procentową. W tym szacunku według amerykańskiego modelu leasingu 6% odpowiada w przybliżeniu `6 / 2400 = 0.0025`. To przybliżenie. Zmiana rodzaju stopy czyści wartość.
 

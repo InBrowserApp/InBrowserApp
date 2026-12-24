@@ -3,12 +3,14 @@ import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
 export const extras = ["down", "fees", "tax"] as const
-export type Field =
-  | "price"
-  | "residual"
-  | "months"
-  | "rate"
-  | (typeof extras)[number]
+export const fields = [
+  "price",
+  "residual",
+  "months",
+  "rate",
+  ...extras,
+] as const
+export type Field = (typeof fields)[number]
 export type Entries = Record<Field, string> & { rateType: "rate" | "factor" }
 type Issue =
   | "invalid"
@@ -63,11 +65,8 @@ export function calculate(input: Entries, lang: string) {
   const loss = adjusted.minus(residual)
   const rentBase = adjusted.plus(residual).times(rate)
   const base = loss.times(divisor).plus(rentBase.times(months))
-  const denominator = months.times(divisor)
-  const monthly = base
-    .times(tax.plus(100))
-    .div(denominator.times(100))
-    .toDecimalPlaces(2)
+  const denominator = months.times(divisor).times(100)
+  const monthly = base.times(tax.plus(100)).div(denominator).toDecimalPlaces(2)
   const total = monthly.times(months).plus(down)
   const currency = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
@@ -81,7 +80,7 @@ export function calculate(input: Entries, lang: string) {
       adjusted: money(adjusted),
       depreciation: money(loss.div(months)),
       rent: money(rentBase.div(divisor)),
-      monthlyTax: money(base.times(tax).div(denominator.times(100))),
+      monthlyTax: money(base.times(tax).div(denominator)),
       total: money(total),
       effective: money(total.div(months)),
     },

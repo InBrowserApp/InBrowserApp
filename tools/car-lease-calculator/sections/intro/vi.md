@@ -1,6 +1,6 @@
 ## Cách kiểm tra báo giá thuê xe
 
-Dùng giá xe đã thương lượng sau giảm giá và nhập giá trị còn lại bằng số tiền. Nếu đại lý báo 60% giá niêm yết 40.000, hãy nhập 24.000 dù giá thương lượng thấp hơn. Dùng cùng một loại tiền.
+Dùng giá xe đã thương lượng sau giảm giá và nhập giá trị còn lại bằng số tiền. Nếu đại lý báo 60% giá niêm yết 40.000, hãy nhập `24000` dù giá thương lượng thấp hơn. Dùng cùng một loại tiền.
 
 Chọn hệ số tiền thuê trong báo giá hoặc nhập lãi suất phần trăm năm. Trong ước tính kiểu Mỹ này, 6% tương ứng hệ số `6 / 2400 = 0.0025`; đây là quy đổi gần đúng. Đổi loại lãi suất sẽ xóa giá trị để bạn nhập số mới.
 

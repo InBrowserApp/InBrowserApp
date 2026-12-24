@@ -1,6 +1,6 @@
 ## Cara menyemak sebut harga pajakan kereta
 
-Gunakan harga kenderaan yang dirunding selepas diskaun dan masukkan nilai baki sebagai amaun. Jika pengedar menyebut 60% daripada harga senarai 40,000, masukkan 24,000 walaupun anda merunding harga lebih rendah. Gunakan satu mata wang.
+Gunakan harga kenderaan yang dirunding selepas diskaun dan masukkan nilai baki sebagai amaun. Jika pengedar menyebut 60% daripada harga senarai 40,000, masukkan `24000` walaupun anda merunding harga lebih rendah. Gunakan satu mata wang.
 
 Pilih faktor wang daripada sebut harga atau masukkan kadar peratusan tahunan. Dalam anggaran pajakan gaya AS ini, 6% bersamaan kira-kira faktor wang `6 / 2400 = 0.0025`. Menukar jenis kadar mengosongkan nilai supaya anda boleh memasukkan nilai baharu.
 

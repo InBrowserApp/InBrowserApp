@@ -1,6 +1,6 @@
 ## Sjekk et billeasingtilbud
 
-Bruk forhandlet bilpris etter rabatter og oppgi restverdien som beløp. Hvis forhandleren oppgir 60 % av listepris 40 000, skriv 24 000 selv om du forhandlet en lavere pris. Bruk én valuta hele veien.
+Bruk forhandlet bilpris etter rabatter og oppgi restverdien som beløp. Hvis forhandleren oppgir 60 % av listepris 40 000, skriv `24000` selv om du forhandlet en lavere pris. Bruk én valuta hele veien.
 
 Velg money factor fra tilbudet eller oppgi årlig prosentsats. I dette anslaget etter amerikansk leasingmodell tilsvarer 6 % omtrent `6 / 2400 = 0.0025`. Omregningen er omtrentlig. Bytte av rentetype tømmer verdien.
 

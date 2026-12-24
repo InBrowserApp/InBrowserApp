@@ -4,7 +4,13 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, extras, type Field, type Entries } from "./core/lease"
+import {
+  calculate,
+  fields,
+  extras,
+  type Field,
+  type Entries,
+} from "./core/lease"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -49,9 +55,7 @@ export default function CarLeaseCalculator({
     tax: "8",
   }
   const [input, setInput] = useState(example)
-  const empty = Object.entries(input).every(
-    ([k, v]) => k === "rateType" || !v.trim()
-  )
+  const empty = fields.every((k) => !input[k].trim())
   const { errors, result } = calculate(input, lang)
   const line = (label: string, value: string) =>
     label +
@@ -59,9 +63,8 @@ export default function CarLeaseCalculator({
     (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
   const copy = result
     ? [
-        ...(["price", "residual", "months", "rate", ...extras] as const).map(
-          (k) =>
-            line(m[k === "rate" ? input.rateType : k], input[k].trim() || "0")
+        ...fields.map((k) =>
+          line(m[k === "rate" ? input.rateType : k], input[k].trim() || "0")
         ),
         ...(["monthly", ...summary] as const).map((k) => line(m[k], result[k])),
       ].join("\n")
@@ -90,7 +93,12 @@ export default function CarLeaseCalculator({
           value={input[key]}
           aria-invalid={!!error}
           aria-describedby={error ? id + key + "error" : undefined}
-          onChange={(e) => setInput({ ...input, [key]: e.currentTarget.value })}
+          onChange={(e) =>
+            setInput({
+              ...input,
+              [key]: e.currentTarget.value.replace(/\p{Bidi_Control}/gu, ""),
+            })
+          }
         />
         {error && (
           <p
@@ -168,35 +176,36 @@ export default function CarLeaseCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite" className="grid min-w-0 gap-3">
+        <div aria-live="polite" aria-atomic="true" className="min-w-0">
           {result ? (
-            <>
-              <div
-                dir="ltr"
-                className="min-w-0 rounded-lg bg-muted px-3 py-4 text-center text-[min(1.875rem,7.5cqi)] font-semibold tabular-nums"
-              >
-                {result.monthly}
-              </div>
-              <dl className="divide-y">
-                {summary.map((k) => (
-                  <div
-                    key={k}
-                    className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2.5"
-                  >
-                    <dt className="text-sm text-muted-foreground">{m[k]}</dt>
-                    <dd dir="ltr" className="min-w-0 font-medium tabular-nums">
-                      {result[k]}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </>
+            <div
+              dir="ltr"
+              className="min-w-0 rounded-lg bg-muted px-3 py-4 text-center text-[min(1.875rem,7.5cqi)] font-semibold tabular-nums"
+            >
+              <span className="sr-only">{m.monthly} </span>
+              <bdi>{result.monthly}</bdi>
+            </div>
           ) : (
             <p className="text-sm text-muted-foreground">
               {Object.keys(errors).length ? "—" : m.empty}
             </p>
           )}
         </div>
+        {result && (
+          <dl className="divide-y">
+            {summary.map((k) => (
+              <div
+                key={k}
+                className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2.5"
+              >
+                <dt className="text-sm text-muted-foreground">{m[k]}</dt>
+                <dd dir="ltr" className="min-w-0 font-medium tabular-nums">
+                  {result[k]}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </section>
     </div>
   )

@@ -1,6 +1,6 @@
 ## Cómo revisar una oferta de leasing de coche
 
-Usa el precio negociado del vehículo después de descuentos e introduce el valor residual como importe. Si el concesionario cotiza el 60 % de un precio de catálogo de 40.000, introduce 24.000 aunque hayas negociado un precio menor. Usa una sola moneda.
+Usa el precio negociado del vehículo después de descuentos e introduce el valor residual como importe. Si el concesionario cotiza el 60 % de un precio de catálogo de 40.000, introduce `24000` aunque hayas negociado un precio menor. Usa una sola moneda.
 
 Elige el factor financiero de tu oferta o introduce una tasa anual porcentual. En esta estimación de leasing estadounidense, el 6 % corresponde a un factor de `6 / 2400 = 0.0025`. La conversión es aproximada. Al cambiar el tipo de tasa se borra el valor para que introduzcas el nuevo.
 

@@ -1,6 +1,6 @@
 ## Come verificare un preventivo di leasing auto
 
-Usa il prezzo negoziato dopo gli sconti e inserisci il valore residuo come importo. Se il concessionario indica il 60% di un prezzo di listino di 40.000, inserisci 24.000 anche se hai negoziato un prezzo inferiore. Usa una sola valuta.
+Usa il prezzo negoziato dopo gli sconti e inserisci il valore residuo come importo. Se il concessionario indica il 60% di un prezzo di listino di 40.000, inserisci `24000` anche se hai negoziato un prezzo inferiore. Usa una sola valuta.
 
 Scegli il fattore finanziario del preventivo o inserisci un tasso percentuale annuo. In questa stima di leasing statunitense, il 6% corrisponde a un fattore di `6 / 2400 = 0.0025`. La conversione è approssimativa. Cambiare tipo di tasso cancella il valore per inserire quello nuovo.
 

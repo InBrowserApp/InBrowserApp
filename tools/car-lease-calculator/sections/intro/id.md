@@ -1,6 +1,6 @@
 ## Cara memeriksa penawaran leasing mobil
 
-Gunakan harga kendaraan yang dinegosiasikan setelah diskon dan masukkan nilai residu sebagai jumlah. Jika dealer menawarkan 60% dari harga katalog 40.000, masukkan 24.000 meskipun harga negosiasi lebih rendah. Gunakan satu mata uang.
+Gunakan harga kendaraan yang dinegosiasikan setelah diskon dan masukkan nilai residu sebagai jumlah. Jika dealer menawarkan 60% dari harga katalog 40.000, masukkan `24000` meskipun harga negosiasi lebih rendah. Gunakan satu mata uang.
 
 Pilih money factor dari penawaran atau masukkan suku bunga tahunan. Dalam perkiraan leasing bergaya AS ini, 6% setara kira-kira dengan money factor `6 / 2400 = 0.0025`. Mengganti jenis suku bunga mengosongkan nilainya agar Anda memasukkan nilai baru.
 

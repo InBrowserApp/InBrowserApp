@@ -1,6 +1,6 @@
 ## Comment vérifier une offre de leasing automobile
 
-Utilisez le prix négocié après remise et saisissez la valeur résiduelle comme montant. Si le concessionnaire indique 60 % d’un prix catalogue de 40 000, saisissez 24 000 même si vous avez négocié un prix inférieur. Utilisez une seule devise.
+Utilisez le prix négocié après remise et saisissez la valeur résiduelle comme montant. Si le concessionnaire indique 60 % d’un prix catalogue de 40 000, saisissez `24000` même si vous avez négocié un prix inférieur. Utilisez une seule devise.
 
 Choisissez le facteur financier de votre offre ou saisissez un taux annuel en pourcentage. Dans cette estimation de leasing américain, 6 % correspond à un facteur de `6 / 2400 = 0.0025`. Cette conversion est approximative. Changer de type de taux efface la valeur afin de saisir la nouvelle.
 

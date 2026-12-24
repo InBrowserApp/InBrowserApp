@@ -1,6 +1,6 @@
 ## Ein Autoleasing-Angebot prüfen
 
-Verwende den verhandelten Fahrzeugpreis nach Rabatten und gib den Restwert als Betrag ein. Nennt der Händler 60 % eines Listenpreises von 40.000, gib 24.000 ein, auch wenn du einen niedrigeren Preis ausgehandelt hast. Verwende durchgehend eine Währung.
+Verwende den verhandelten Fahrzeugpreis nach Rabatten und gib den Restwert als Betrag ein. Nennt der Händler 60 % eines Listenpreises von 40.000, gib `24000` ein, auch wenn du einen niedrigeren Preis ausgehandelt hast. Verwende durchgehend eine Währung.
 
 Wähle den Finanzierungsfaktor (Money Factor) aus dem Angebot oder gib einen Jahresprozentsatz ein. In dieser Schätzung nach US-Leasingmodell entsprechen 6 % ungefähr `6 / 2400 = 0.0025`. Der in Deutschland übliche Leasingfaktor setzt die Rate ins Verhältnis zum Listenpreis und eignet sich für dieses Feld nicht. Beim Wechsel der Zinsart wird der Wert geleert.
 
