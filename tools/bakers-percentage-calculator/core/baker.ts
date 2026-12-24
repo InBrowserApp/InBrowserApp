@@ -9,8 +9,19 @@ export function calculate(
   extras: Ingredient[],
   lang: string
 ) {
+  const weight = new Intl.NumberFormat(lang, {
+    style: "unit",
+    unit: "gram",
+    maximumFractionDigits: 2,
+  })
+  const group = weight
+    .formatToParts(10000)
+    .find((part) => part.type === "group")?.value
   function grams(text: string, positive = false) {
-    const raw = text.trim()
+    const raw =
+      group && !group.trim()
+        ? text.trim().replace(/[ \u00a0\u202f]/g, group)
+        : text.trim()
     if (!raw) return undefined
     const parsed =
       raw.length <= 15 && !/[eE]/.test(raw) ? parseDecimalText(raw, lang) : null
@@ -29,26 +40,23 @@ export function calculate(
     water: water === null,
     salt: salt === null,
     target: target === null,
-    extras: others.map((value) => value === null),
+    extras: others.map(
+      (value, i) =>
+        value === null || (value === undefined && !!extras[i]!.name.trim())
+    ),
   }
-  if (
-    !flour ||
-    !water ||
-    salt === null ||
-    target === null ||
+  const invalid =
+    errors.flour ||
+    errors.water ||
+    errors.salt ||
+    errors.target ||
     errors.extras.includes(true)
-  )
-    return { errors, result: null }
+  if (!flour || !water || invalid) return { errors, invalid, result: null }
   const ingredients = [flour, water, salt, ...others]
   const total = ingredients.reduce<Decimal>(
     (sum, n) => (n ? sum.plus(n) : sum),
     new Decimal(0)
   )
-  const weight = new Intl.NumberFormat(lang, {
-    style: "unit",
-    unit: "gram",
-    maximumFractionDigits: 2,
-  })
   const percent = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumFractionDigits: 2,
@@ -69,11 +77,12 @@ export function calculate(
   )
   return {
     errors,
+    invalid,
     result: {
       rows,
       total: show(total, weight),
       hydration: rows[1]!.ratio,
-      scaled: target && show(target, weight),
+      scaled: target ? show(target, weight) : undefined,
     },
   }
 }

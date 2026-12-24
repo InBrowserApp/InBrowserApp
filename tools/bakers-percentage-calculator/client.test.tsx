@@ -1,4 +1,10 @@
-import { cleanup, render, screen, fireEvent } from "@testing-library/react"
+import {
+  waitFor,
+  cleanup,
+  render,
+  screen,
+  fireEvent,
+} from "@testing-library/react"
 import { afterEach, test, expect, vi } from "vitest"
 import { calculate, example } from "./core/baker"
 import Tool from "./client"
@@ -92,4 +98,42 @@ test("adds named ingredients, copies results and resets without stale values", (
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("860 g")).toBeTruthy()
+})
+
+test("accepts spaces as thousands separators only for matching locales", () => {
+  const input = { ...example, target: "1 290" }
+  for (const lang of ["fr", "pl", "no", "ru", "sv"]) {
+    expect(calculate(input, [], lang).result).toEqual(
+      calculate({ ...example, target: "1290" }, [], lang).result
+    )
+  }
+  expect(calculate(input, [], "en").result).toBeNull()
+  expect(calculate({ ...example, water: "3 50" }, [], "fr").result).toBeNull()
+})
+
+test("keeps pasted digits consistent with the calculation and isolates mixed-direction output", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="he" messages={m} />)
+  const water = screen.getByLabelText<HTMLInputElement>(m.water)
+  fireEvent.change(water, { target: { value: "\u202e053" } })
+  expect(water.value).toBe("053")
+  const add = screen.getByRole("button", { name: m.add })
+  fireEvent.click(add)
+  const name = screen.getByLabelText(m.name + " 1")
+  await waitFor(() => expect(document.activeElement).toBe(name))
+  fireEvent.change(name, { target: { value: "Oil" } })
+  expect(screen.queryByRole("table")).toBeNull()
+  expect(
+    screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
+  ).toBe(true)
+  fireEvent.change(screen.getByLabelText(m.weight + " 1"), {
+    target: { value: "20" },
+  })
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u2068Oil\u2069 · \u20684%\u2069 · \u206820")
+  )
+  fireEvent.click(screen.getByRole("button", { name: m.remove + " Oil" }))
+  expect(document.activeElement).toBe(add)
 })

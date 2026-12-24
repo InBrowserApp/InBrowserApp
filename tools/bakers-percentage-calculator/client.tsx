@@ -12,47 +12,55 @@ const panel =
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
 const fields = ["flour", "water", "salt"] as const
 
+type Props = { lang: string; messages: Messages }
+const clean = (text: string) => text.replace(/\p{Bidi_Control}/gu, "")
 export default function BakersPercentageCalculator({
   lang,
   messages: m,
-}: {
-  lang: string
-  messages: Messages
-}) {
+}: Props) {
   const [input, set] = useState(example)
   const [extras, update] = useState<Ingredient[]>([])
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const next = useRef(1)
+  const addButton = useRef<HTMLButtonElement>(null)
   const id = useId()
-  const { errors, result } = calculate(input, extras, lang)
-  const labels = [
-    ...fields.map((k) => m[k]),
-    ...extras.map((item, i) => item.name.trim() || m.extra + " " + (i + 1)),
-  ]
+  const { errors, invalid, result } = calculate(input, extras, lang)
+  const extraLabels = extras.map(
+    (item, i) => item.name.trim() || m.extra + " " + (i + 1)
+  )
+  const labels = [...fields.map((k) => m[k]), ...extraLabels]
+  const rows =
+    result?.rows.flatMap((row, i) =>
+      row ? [{ ...row, label: labels[i]! }] : []
+    ) ?? []
   const summary = result
     ? ([
         [m.hydration, result.hydration],
         [m.total, result.total],
       ] as const)
     : []
-  const invalid =
-    errors.flour ||
-    errors.water ||
-    errors.salt ||
-    errors.target ||
-    errors.extras.includes(true)
   const heading = result?.scaled ? m.scaled : m.weight
+  function line(...parts: string[]) {
+    return (
+      lang === "ar" || lang === "he"
+        ? parts.map((part) => "\u2068" + part + "\u2069")
+        : parts
+    ).join(" · ")
+  }
   const copy = result
     ? [
-        ...summary.map((pair) => pair.join(" · ")),
-        [m.extra, "%", heading].join(" · "),
-        ...result.rows.flatMap((row, i) =>
-          row ? [[labels[i], row.ratio, row.weight].join(" · ")] : []
-        ),
-        ...(result.scaled ? [m.target + " · " + result.scaled] : []),
+        ...summary.map(([key, value]) => line(key, value)),
+        line(m.extra, "%", heading),
+        ...rows.map((row) => line(row.label, row.ratio, row.weight)),
+        ...(result.scaled ? [line(m.target, result.scaled)] : []),
       ].join("\n")
     : ""
+  function add() {
+    const rowId = next.current++
+    update([...extras, { id: rowId, name: "", weight: "" }])
+    requestAnimationFrame(() => document.getElementById(id + rowId)?.focus())
+  }
   function reset(values: typeof example) {
     set(values)
     update([])
@@ -80,7 +88,7 @@ export default function BakersPercentageCalculator({
               inputMode="decimal"
               value={value}
               placeholder={optional ? m.optional : undefined}
-              onChange={(e) => change(e.target.value)}
+              onChange={(e) => change(clean(e.target.value))}
               aria-invalid={error}
               aria-describedby={error ? id + key + "err" : undefined}
               className="h-11 min-w-0 pr-7 tabular-nums md:text-base"
@@ -163,9 +171,10 @@ export default function BakersPercentageCalculator({
                 </span>
                 <Input
                   dir="auto"
+                  id={id + item.id}
                   className="h-11 min-w-0 font-normal md:text-base"
                   value={item.name}
-                  onChange={(e) => edit({ name: e.target.value })}
+                  onChange={(e) => edit({ name: clean(e.target.value) })}
                 />
               </label>
 
@@ -179,8 +188,11 @@ export default function BakersPercentageCalculator({
               <Button
                 variant="ghost"
                 className="col-start-3 row-start-2 size-11"
-                aria-label={m.remove + " " + labels[i + 3]}
-                onClick={() => update(extras.filter((row) => row !== item))}
+                aria-label={m.remove + " " + extraLabels[i]}
+                onClick={() => {
+                  update(extras.filter((row) => row !== item))
+                  addButton.current?.focus()
+                }}
               >
                 <Trash2 />
               </Button>
@@ -191,9 +203,8 @@ export default function BakersPercentageCalculator({
           variant="outline"
           disabled={!ready}
           className={button + " justify-self-start"}
-          onClick={() =>
-            update([...extras, { id: next.current++, name: "", weight: "" }])
-          }
+          ref={addButton}
+          onClick={add}
         >
           <Plus />
           {m.add}
@@ -202,10 +213,14 @@ export default function BakersPercentageCalculator({
       </section>
       <section className={panel}>
         <h2 className="font-semibold">{m.result}</h2>
-        <div aria-live="polite" className="grid min-w-0 grid-cols-1 gap-4">
+        <div className="grid min-w-0 grid-cols-1 gap-4">
           {result ? (
             <>
-              <dl className="grid grid-cols-2 gap-3 rounded-lg bg-muted p-3">
+              <dl
+                aria-live="polite"
+                aria-atomic="true"
+                className="grid grid-cols-2 gap-3 rounded-lg bg-muted p-3"
+              >
                 {summary.map(([label, value]) => (
                   <div
                     key={label}
@@ -233,25 +248,19 @@ export default function BakersPercentageCalculator({
                   </tr>
                 </thead>
                 <tbody>
-                  {result.rows.map(
-                    (row, i) =>
-                      row && (
-                        <tr key={i} className="border-t">
-                          <th
-                            scope="row"
-                            className="py-3 text-start font-normal"
-                          >
-                            <bdi>{labels[i]}</bdi>
-                          </th>
-                          <td className="text-end">
-                            <bdi>{row.ratio}</bdi>
-                          </td>
-                          <td className="text-end font-medium">
-                            <bdi>{row.weight}</bdi>
-                          </td>
-                        </tr>
-                      )
-                  )}
+                  {rows.map((row, i) => (
+                    <tr key={i} className="border-t">
+                      <th scope="row" className="py-3 text-start font-normal">
+                        <bdi>{row.label}</bdi>
+                      </th>
+                      <td className="text-end">
+                        <bdi>{row.ratio}</bdi>
+                      </td>
+                      <td className="text-end font-medium">
+                        <bdi>{row.weight}</bdi>
+                      </td>
+                    </tr>
+                  ))}
                 </tbody>
                 {result.scaled && (
                   <tfoot>
