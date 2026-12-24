@@ -1,0 +1,17 @@
+{
+  "known": "Volume awal",
+  "gas": "Bensin",
+  "total": "Total campuran",
+  "amount": "Volume",
+  "unit": "Satuan volume",
+  "ratio": "Rasio bensin terhadap oli",
+  "oil": "Oli dua langkah",
+  "manual": "Gunakan rasio dan oli yang ditentukan dalam buku panduan mesin.",
+  "empty": "Masukkan volume dan rasio untuk menghitung campuran.",
+  "invalid": "Gunakan bilangan positif hingga 12 digit tanpa pemisah ribuan.",
+  "copy": "Salin campuran",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

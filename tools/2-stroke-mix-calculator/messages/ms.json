@@ -1,0 +1,17 @@
+{
+  "known": "Isi padu awal",
+  "gas": "Petrol",
+  "total": "Jumlah campuran",
+  "amount": "Isi padu",
+  "unit": "Unit isi padu",
+  "ratio": "Nisbah petrol kepada minyak",
+  "oil": "Minyak dua lejang",
+  "manual": "Gunakan nisbah dan minyak yang ditetapkan dalam manual enjin.",
+  "empty": "Masukkan isi padu dan nisbah untuk mengira campuran.",
+  "invalid": "Gunakan nombor positif sehingga 12 digit tanpa pemisah ribu.",
+  "copy": "Salin campuran",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Muat contoh"
+}

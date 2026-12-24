@@ -3,6 +3,11 @@ import type { ToolSearchSuggestionEntry } from "../types"
 
 const entries: readonly ToolSearchSuggestionEntry[] = [
   {
+    category: "science",
+    name: "Beregn totaktsblanding",
+    slug: "2-stroke-mix-calculator",
+  },
+  {
     category: "crypto",
     name: "Autentiseringsapp for 2FA (TOTP/HOTP)",
     slug: "2fa-authenticator",

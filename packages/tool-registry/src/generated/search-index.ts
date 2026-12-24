@@ -2,6 +2,138 @@ import type { ToolSearchIndexEntry } from "../types"
 
 export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
+    slug: "2-stroke-mix-calculator",
+    category: "science",
+    icon: "fuel",
+    tags: [
+      "2 stroke mix calculator",
+      "gas oil ratio",
+      "two stroke fuel",
+      "premix",
+      "50 to 1",
+      "40 to 1",
+      "petrol oil mix",
+      "chainsaw",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة خليط محرك ثنائي الأشواط",
+        description:
+          "احسب كمية زيت المحركات ثنائية الأشواط التي تُضاف إلى البنزين بنسبة 50:1 أو 40:1 أو أي نسبة تختارها. أدخل الحجم باللتر أو الغالون واعرض النتيجة بالملليلتر والأونصة السائلة.",
+      },
+      de: {
+        name: "Zweitakt-Gemischrechner",
+        description:
+          "Berechne die benötigte Zweitaktölmenge für Benzin bei 50:1, 40:1 oder einem eigenen Mischungsverhältnis.",
+      },
+      en: {
+        name: "2-Stroke Mix Calculator",
+        description:
+          "Calculate how much two-stroke oil to add to gasoline for a 50:1, 40:1 or custom mix. Start with liters, US gallons or imperial gallons and get mL and fluid ounces.",
+      },
+      es: {
+        name: "Calculadora de mezcla para motores de 2 tiempos",
+        description:
+          "Calcula cuánto aceite de dos tiempos añadir a la gasolina para una mezcla 50:1, 40:1 o personalizada. Usa litros o galones y obtén mL y onzas líquidas.",
+      },
+      fr: {
+        name: "Calculatrice de mélange 2 temps",
+        description:
+          "Calculez la quantité d’huile deux temps à ajouter à l’essence pour un mélange 50:1, 40:1 ou personnalisé. Utilisez des litres ou des gallons et obtenez des mL et onces liquides.",
+      },
+      he: {
+        name: "מחשבון תערובת למנוע דו־פעימתי",
+        description:
+          "חשבו את כמות השמן לבנזין ביחס 50:1, 40:1 או יחס מותאם, בליטרים, גלונים ואונקיות נוזל.",
+      },
+      hi: {
+        name: "टू-स्ट्रोक मिश्रण कैलकुलेटर",
+        description:
+          "पेट्रोल में 50:1, 40:1 या अपनी पसंद के अनुपात में मिलाने के लिए टू-स्ट्रोक तेल की मात्रा निकालें। लीटर या गैलन में मात्रा भरें और नतीजा मिलीलीटर और फ़्लूइड आउंस में देखें।",
+      },
+      id: {
+        name: "Kalkulator Campuran 2-Tak",
+        description:
+          "Hitung kebutuhan oli dua tak untuk bensin dengan rasio 50:1, 40:1 atau rasio pilihan. Masukkan liter atau galon untuk melihat hasil dalam mL dan ons cair.",
+      },
+      it: {
+        name: "Calcolatore miscela 2 tempi",
+        description:
+          "Calcola quanto olio per due tempi aggiungere alla benzina per una miscela 50:1, 40:1 o personalizzata. Parti da litri o galloni e ottieni mL e once fluide.",
+      },
+      ja: {
+        name: "2ストローク混合燃料計算機",
+        description:
+          "50:1、40:1などの混合比でガソリンに加える2ストロークオイルの量を計算します。リットル、米ガロン、英ガロンからmLと液量オンスを求めます。",
+      },
+      ko: {
+        name: "2행정 혼합유 계산기",
+        description:
+          "50:1, 40:1 또는 사용자 지정 비율로 휘발유에 넣을 2행정 오일을 계산합니다. 리터, 미국 갤런 또는 영국 갤런을 입력하면 mL와 액량 온스를 표시합니다.",
+      },
+      ms: {
+        name: "Kalkulator Campuran 2 Lejang",
+        description:
+          "Kira sukatan minyak dua lejang untuk petrol pada nisbah 50:1, 40:1 atau nisbah pilihan. Masukkan liter atau gelen untuk mendapatkan mL dan auns cecair.",
+      },
+      nl: {
+        name: "Mengsmering berekenen",
+        description:
+          "Bereken hoeveel tweetaktolie je aan benzine toevoegt bij 50:1, 40:1 of een eigen verhouding.",
+      },
+      no: {
+        name: "Beregn totaktsblanding",
+        description:
+          "Beregn mengden totaktsolje til bensin ved 50:1, 40:1 eller et egendefinert blandingsforhold.",
+      },
+      pl: {
+        name: "Kalkulator mieszanki 2T",
+        description:
+          "Oblicz ilość oleju do silników dwusuwowych dodawaną do benzyny przy proporcji 50:1, 40:1 lub własnej.",
+      },
+      pt: {
+        name: "Calculadora de mistura 2 tempos",
+        description:
+          "Calcule quanto óleo dois tempos adicionar à gasolina para uma mistura 50:1, 40:1 ou personalizada. Use litros ou galões e obtenha mL e onças fluidas.",
+      },
+      ru: {
+        name: "Калькулятор смеси 2Т",
+        description:
+          "Рассчитайте количество двухтактного масла для бензина при пропорции 50:1, 40:1 или другой.",
+      },
+      sv: {
+        name: "Beräkna tvåtaktsblandning",
+        description:
+          "Beräkna mängden tvåtaktsolja till bensin vid 50:1, 40:1 eller ett eget blandningsförhållande.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำมันผสมเครื่องยนต์ 2 จังหวะ",
+        description:
+          "คำนวณน้ำมันเครื่อง 2 จังหวะที่ต้องเติมในน้ำมันเบนซินตามอัตราส่วน 50:1, 40:1 หรือกำหนดเอง ป้อนลิตร แกลลอนสหรัฐ หรือแกลลอนอิมพีเรียลเพื่อดูผลเป็น mL และออนซ์ของเหลว",
+      },
+      tr: {
+        name: "2 Zamanlı Yakıt Karışımı Hesaplayıcı",
+        description:
+          "50:1, 40:1 veya özel karışım için benzine eklenecek iki zamanlı yağ miktarını hesaplayın. Litre ya da galon girip mL ve sıvı ons sonuçlarını görün.",
+      },
+      vi: {
+        name: "Máy tính pha xăng nhớt 2 thì",
+        description:
+          "Tính lượng nhớt 2 thì cần pha vào xăng theo tỷ lệ 50:1, 40:1 hoặc tùy chọn. Nhập lít, gallon Mỹ hoặc gallon Anh để nhận kết quả bằng mL và ounce chất lỏng.",
+      },
+      "zh-CN": {
+        name: "二冲程汽油机油配比计算器",
+        description:
+          "计算 50:1、40:1 或自定义比例下汽油所需的二冲程机油。输入升、美制或英制加仑，获得毫升和液量盎司结果。",
+      },
+      "zh-TW": {
+        name: "二行程混合油計算機",
+        description:
+          "計算 50:1、40:1 或自訂比例下汽油所需的二行程機油。輸入公升、美制或英制加侖，取得毫升和液量盎司結果。",
+      },
+    },
+  },
+  {
     slug: "2fa-authenticator",
     category: "crypto",
     icon: "lock",

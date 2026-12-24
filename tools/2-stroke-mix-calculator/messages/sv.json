@@ -1,0 +1,17 @@
+{
+  "known": "Startvolym",
+  "gas": "Bensin",
+  "total": "Total blandning",
+  "amount": "Volym",
+  "unit": "Volymenhet",
+  "ratio": "Förhållande bensin till olja",
+  "oil": "Tvåtaktsolja",
+  "manual": "Använd förhållandet och oljan som anges i motorns handbok.",
+  "empty": "Ange volym och förhållande.",
+  "invalid": "Använd positiva tal med högst 12 siffror utan tusentalsavgränsare.",
+  "copy": "Kopiera blandning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

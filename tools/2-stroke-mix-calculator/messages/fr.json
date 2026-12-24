@@ -1,0 +1,17 @@
+{
+  "known": "Volume de départ",
+  "gas": "Essence",
+  "total": "Mélange total",
+  "amount": "Volume",
+  "unit": "Unité de volume",
+  "ratio": "Rapport essence/huile",
+  "oil": "Huile deux temps",
+  "manual": "Utilisez le rapport et l’huile indiqués dans le manuel du moteur.",
+  "empty": "Saisissez un volume et un rapport pour calculer le mélange.",
+  "invalid": "Utilisez des nombres positifs de 12 chiffres maximum, sans séparateur de milliers.",
+  "copy": "Copier le mélange",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "example": "Charger un exemple"
+}

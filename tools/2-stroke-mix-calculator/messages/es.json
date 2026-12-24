@@ -1,0 +1,17 @@
+{
+  "known": "Volumen inicial",
+  "gas": "Gasolina",
+  "total": "Mezcla total",
+  "amount": "Volumen",
+  "unit": "Unidad de volumen",
+  "ratio": "Proporción gasolina:aceite",
+  "oil": "Aceite para dos tiempos",
+  "manual": "Usa la proporción y el aceite indicados en el manual del motor.",
+  "empty": "Introduce un volumen y una proporción para calcular la mezcla.",
+  "invalid": "Usa números positivos de hasta 12 dígitos, sin separadores de miles.",
+  "copy": "Copiar mezcla",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}

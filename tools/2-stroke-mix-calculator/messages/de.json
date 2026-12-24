@@ -1,0 +1,17 @@
+{
+  "known": "Ausgangsvolumen",
+  "gas": "Benzin",
+  "total": "Gesamtgemisch",
+  "amount": "Volumen",
+  "unit": "Volumeneinheit",
+  "ratio": "Verhältnis Benzin zu Öl",
+  "oil": "Zweitaktöl",
+  "manual": "Verwende das Verhältnis und Öl aus der Motoranleitung.",
+  "empty": "Gib Volumen und Verhältnis ein.",
+  "invalid": "Verwende positive Zahlen mit höchstens 12 Ziffern ohne Tausendertrennzeichen.",
+  "copy": "Gemisch kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel laden"
+}

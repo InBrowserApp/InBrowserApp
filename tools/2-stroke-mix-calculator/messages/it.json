@@ -1,0 +1,17 @@
+{
+  "known": "Volume iniziale",
+  "gas": "Benzina",
+  "total": "Miscela totale",
+  "amount": "Volume",
+  "unit": "Unità di volume",
+  "ratio": "Rapporto benzina:olio",
+  "oil": "Olio per due tempi",
+  "manual": "Usa il rapporto e l’olio indicati nel manuale del motore.",
+  "empty": "Inserisci volume e rapporto per calcolare la miscela.",
+  "invalid": "Usa numeri positivi fino a 12 cifre, senza separatori delle migliaia.",
+  "copy": "Copia miscela",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Carica esempio"
+}

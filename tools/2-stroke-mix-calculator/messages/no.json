@@ -1,0 +1,17 @@
+{
+  "known": "Startvolum",
+  "gas": "Bensin",
+  "total": "Totalt blandingsvolum",
+  "amount": "Volum",
+  "unit": "Volumenhet",
+  "ratio": "Forhold bensin til olje",
+  "oil": "Totaktsolje",
+  "manual": "Bruk forholdet og oljen som er angitt i motorhåndboken.",
+  "empty": "Skriv inn volum og forhold.",
+  "invalid": "Bruk positive tall med opptil 12 sifre uten tusenskilletegn.",
+  "copy": "Kopier blanding",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm",
+  "example": "Last inn eksempel"
+}

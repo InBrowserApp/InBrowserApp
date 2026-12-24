@@ -1,0 +1,17 @@
+{
+  "known": "Beginvolume",
+  "gas": "Benzine",
+  "total": "Totaal mengsel",
+  "amount": "Volume",
+  "unit": "Volume-eenheid",
+  "ratio": "Verhouding benzine tot olie",
+  "oil": "Tweetaktolie",
+  "manual": "Gebruik de verhouding en olie uit de motorhandleiding.",
+  "empty": "Voer een volume en verhouding in.",
+  "invalid": "Gebruik positieve getallen met maximaal 12 cijfers zonder duizendtalscheiding.",
+  "copy": "Mengsel kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}
