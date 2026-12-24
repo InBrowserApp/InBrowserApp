@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pomodoro-timer",
   },
   {
+    category: "math",
+    name: "Kalkulator Volume Kolam Renang",
+    slug: "pool-volume-calculator",
+  },
+  {
     category: "network",
     name: "Pencarian Nomor Port",
     slug: "port-number-lookup",

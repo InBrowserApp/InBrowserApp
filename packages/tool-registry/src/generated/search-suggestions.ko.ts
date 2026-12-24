@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pomodoro-timer",
   },
   {
+    category: "math",
+    name: "수영장 물 부피 계산기",
+    slug: "pool-volume-calculator",
+  },
+  {
     category: "network",
     name: "포트 번호 조회",
     slug: "port-number-lookup",

@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pomodoro-timer",
   },
   {
+    category: "math",
+    name: "Calculadora de volume de piscina",
+    slug: "pool-volume-calculator",
+  },
+  {
     category: "network",
     name: "Consulta de Portas",
     slug: "port-number-lookup",

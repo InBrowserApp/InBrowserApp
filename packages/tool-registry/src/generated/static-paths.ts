@@ -71578,6 +71578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pool-volume-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "de",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "en",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "es",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "he",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "id",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "it",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "no",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "th",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pool-volume-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "port-number-lookup",
     language: "ar",
   },

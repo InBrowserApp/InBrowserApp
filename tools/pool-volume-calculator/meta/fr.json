@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de volume de piscine",
+  "description": "Estimez le volume d’une piscine en gallons, litres et mètres cubes selon sa forme et ses profondeurs. Saisissez le débit du tuyau pour estimer le temps de remplissage."
+}
