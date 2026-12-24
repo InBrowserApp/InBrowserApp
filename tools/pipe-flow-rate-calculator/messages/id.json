@@ -1,0 +1,17 @@
+{
+  "solve": "Hitung",
+  "flow": "Laju aliran",
+  "diameter": "Diameter dalam",
+  "velocity": "Kecepatan rata-rata",
+  "unit": "Satuan untuk {field}",
+  "area": "Luas penampang",
+  "hint": "Gunakan diameter dalam sebenarnya dari pipa bundar yang terisi penuh.",
+  "empty": "Masukkan kedua nilai yang diketahui untuk melihat hasil.",
+  "invalid": "Masukkan bilangan nonnegatif hingga 20 karakter tanpa pemisah ribuan. Diameter harus positif.",
+  "positive": "Aliran dan kecepatan harus positif untuk mendapatkan diameter tunggal.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

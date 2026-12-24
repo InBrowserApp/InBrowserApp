@@ -1,0 +1,17 @@
+{
+  "solve": "Calcular",
+  "flow": "Caudal",
+  "diameter": "Diámetro interior",
+  "velocity": "Velocidad media",
+  "unit": "Unidad de {field}",
+  "area": "Área de la sección",
+  "hint": "Usa el diámetro interior real de una tubería circular llena.",
+  "empty": "Introduce los dos valores conocidos para ver el resultado.",
+  "invalid": "Introduce números no negativos de hasta 20 caracteres sin separadores de miles. El diámetro debe ser positivo.",
+  "positive": "El caudal y la velocidad deben ser positivos para obtener un diámetro único.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}

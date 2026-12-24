@@ -1,0 +1,17 @@
+{
+  "solve": "Oblicz",
+  "flow": "Natężenie przepływu",
+  "diameter": "Średnica wewnętrzna",
+  "velocity": "Średnia prędkość",
+  "unit": "Jednostka: {field}",
+  "area": "Pole przekroju",
+  "hint": "Użyj rzeczywistej średnicy wewnętrznej całkowicie wypełnionej rury o przekroju kołowym.",
+  "empty": "Wpisz obie znane wartości.",
+  "invalid": "Wpisz liczby nieujemne do 20 znaków bez separatorów tysięcy. Średnica musi być dodatnia.",
+  "positive": "Przepływ i prędkość muszą być dodatnie, aby wyznaczyć jednoznaczną średnicę.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}

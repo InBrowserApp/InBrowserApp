@@ -3838,6 +3838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pie-chart-maker",
   },
   {
+    category: "science",
+    name: "Boru Debisi Hesaplayıcı",
+    slug: "pipe-flow-rate-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Pivot Tablo Oluşturucu",
     slug: "pivot-table-generator",

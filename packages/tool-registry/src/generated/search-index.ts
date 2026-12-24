@@ -99409,6 +99409,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pipe-flow-rate-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "pipe flow rate calculator",
+      "volumetric flow",
+      "pipe velocity",
+      "inside diameter",
+      "water flow",
+      "GPM",
+      "liters per minute",
+      "discharge",
+      "cross section",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل تدفق الأنابيب",
+        description:
+          "احسب معدل التدفق الحجمي أو السرعة المتوسطة أو القطر الداخلي لأنبوب دائري ممتلئ، وقارن الوحدات واعرض مساحة المقطع.",
+      },
+      de: {
+        name: "Rohrdurchfluss berechnen",
+        description:
+          "Berechne Volumenstrom, mittlere Geschwindigkeit oder Innendurchmesser eines vollständig gefüllten runden Rohrs.",
+      },
+      en: {
+        name: "Pipe Flow Rate Calculator",
+        description:
+          "Calculate volumetric flow rate, average velocity or inside diameter for a full round pipe. Compare L/min, m³/h and US GPM and see the cross-sectional area.",
+      },
+      es: {
+        name: "Calculadora de caudal de tubería",
+        description:
+          "Calcula el caudal volumétrico, la velocidad media o el diámetro interior de una tubería circular llena. Compara L/min, m³/h y galones estadounidenses por minuto.",
+      },
+      fr: {
+        name: "Calculatrice de débit de tuyau",
+        description:
+          "Calculez le débit volumique, la vitesse moyenne ou le diamètre intérieur d’un tuyau circulaire rempli. Comparez L/min, m³/h et gallons américains par minute.",
+      },
+      he: {
+        name: "מחשבון ספיקת צינור",
+        description:
+          "חשבו ספיקה נפחית, מהירות ממוצעת או קוטר פנימי לצינור עגול מלא והשוו יחידות ושטח חתך.",
+      },
+      hi: {
+        name: "पाइप प्रवाह दर कैलकुलेटर",
+        description:
+          "पूरी भरी गोल पाइप के लिए आयतन प्रवाह दर, औसत वेग या भीतरी व्यास निकालें और अनुप्रस्थ काट का क्षेत्रफल देखें।",
+      },
+      id: {
+        name: "Kalkulator Laju Aliran Pipa",
+        description:
+          "Hitung laju aliran volumetrik, kecepatan rata-rata, atau diameter dalam pipa bundar penuh dan lihat luas penampang.",
+      },
+      it: {
+        name: "Calcolatrice portata tubo",
+        description:
+          "Calcola portata volumetrica, velocità media o diametro interno di un tubo circolare pieno. Confronta L/min, m³/h e galloni USA al minuto.",
+      },
+      ja: {
+        name: "配管流量計算機",
+        description:
+          "満管の円形配管について体積流量、平均流速、内径を計算します。L/min、m³/h、米GPMを比較し、断面積も確認できます。",
+      },
+      ko: {
+        name: "배관 유량 계산기",
+        description:
+          "관이 가득 찬 원형 배관의 체적 유량, 평균 유속 또는 내경을 계산합니다. L/min, m³/h, 미국 GPM을 비교하고 단면적을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Aliran Paip",
+        description:
+          "Kira kadar aliran isi padu, halaju purata atau diameter dalam paip bulat penuh dan lihat luas keratan rentas.",
+      },
+      nl: {
+        name: "Debiet in een leiding berekenen",
+        description:
+          "Bereken debiet, gemiddelde snelheid of binnendiameter van een volledig gevulde ronde leiding.",
+      },
+      no: {
+        name: "Beregn volumstrøm i rør",
+        description:
+          "Beregn volumstrøm, gjennomsnittshastighet eller innvendig diameter for et fullt, rundt rør.",
+      },
+      pl: {
+        name: "Kalkulator przepływu w rurze",
+        description:
+          "Oblicz objętościowe natężenie przepływu, średnią prędkość lub średnicę wewnętrzną całkowicie wypełnionej okrągłej rury.",
+      },
+      pt: {
+        name: "Calculadora de vazão de tubo",
+        description:
+          "Calcule vazão volumétrica, velocidade média ou diâmetro interno de um tubo circular cheio. Compare L/min, m³/h e galões americanos por minuto.",
+      },
+      ru: {
+        name: "Калькулятор расхода в трубе",
+        description:
+          "Рассчитайте объёмный расход, среднюю скорость или внутренний диаметр полностью заполненной круглой трубы.",
+      },
+      sv: {
+        name: "Beräkna flöde i rör",
+        description:
+          "Beräkna volymflöde, medelhastighet eller innerdiameter för ett helt fyllt runt rör.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการไหลในท่อ",
+        description:
+          "คำนวณอัตราการไหลเชิงปริมาตร ความเร็วเฉลี่ย หรือเส้นผ่านศูนย์กลางภายในของท่อกลมที่มีของไหลเต็มท่อ เปรียบเทียบ L/min, m³/h และ GPM สหรัฐ พร้อมพื้นที่หน้าตัด",
+      },
+      tr: {
+        name: "Boru Debisi Hesaplayıcı",
+        description:
+          "Tam dolu dairesel boruda hacimsel debiyi, ortalama hızı veya iç çapı hesaplayın. L/dak, m³/sa ve ABD galonu/dak değerlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính lưu lượng ống",
+        description:
+          "Tính lưu lượng thể tích, vận tốc trung bình hoặc đường kính trong của ống tròn chảy đầy. So sánh L/min, m³/h và GPM Mỹ, đồng thời xem diện tích tiết diện.",
+      },
+      "zh-CN": {
+        name: "管道流量计算器",
+        description:
+          "计算满流圆管的体积流量、平均流速或内径，比较 L/min、m³/h 和美制 GPM，并查看横截面积。",
+      },
+      "zh-TW": {
+        name: "管道流量計算機",
+        description:
+          "計算滿流圓管的體積流量、平均流速或內徑，比較 L/min、m³/h 和美制 GPM，並查看橫截面積。",
+      },
+    },
+  },
+  {
     slug: "pivot-table-generator",
     category: "spreadsheet",
     icon: "table-2",

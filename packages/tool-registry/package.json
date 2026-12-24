@@ -774,6 +774,7 @@
     "@tool/photo-gps-map": "workspace:*",
     "@tool/piano-chord-finder": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",
+    "@tool/pipe-flow-rate-calculator": "workspace:*",
     "@tool/pivot-table-generator": "workspace:*",
     "@tool/pixel-art-editor": "workspace:*",
     "@tool/place-card-maker": "workspace:*",

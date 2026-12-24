@@ -1,0 +1,17 @@
+{
+  "solve": "Kira",
+  "flow": "Kadar aliran",
+  "diameter": "Diameter dalam",
+  "velocity": "Halaju purata",
+  "unit": "Unit untuk {field}",
+  "area": "Luas keratan rentas",
+  "hint": "Gunakan diameter dalam sebenar paip bulat yang penuh.",
+  "empty": "Masukkan kedua-dua nilai yang diketahui untuk melihat hasil.",
+  "invalid": "Masukkan nombor bukan negatif sehingga 20 aksara tanpa pemisah ribu. Diameter mesti positif.",
+  "positive": "Aliran dan halaju mesti positif untuk mendapatkan diameter unik.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Muat contoh"
+}

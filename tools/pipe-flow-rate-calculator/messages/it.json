@@ -1,0 +1,17 @@
+{
+  "solve": "Calcola",
+  "flow": "Portata",
+  "diameter": "Diametro interno",
+  "velocity": "Velocità media",
+  "unit": "Unità per {field}",
+  "area": "Area della sezione",
+  "hint": "Usa il diametro interno effettivo di un tubo circolare pieno.",
+  "empty": "Inserisci i due valori noti per vedere il risultato.",
+  "invalid": "Inserisci numeri non negativi fino a 20 caratteri senza separatori delle migliaia. Il diametro deve essere positivo.",
+  "positive": "Portata e velocità devono essere positive per ottenere un diametro univoco.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Carica esempio"
+}

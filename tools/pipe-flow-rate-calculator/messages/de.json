@@ -1,0 +1,17 @@
+{
+  "solve": "Berechnen",
+  "flow": "Volumenstrom",
+  "diameter": "Innendurchmesser",
+  "velocity": "Mittlere Geschwindigkeit",
+  "unit": "Einheit für {field}",
+  "area": "Querschnittsfläche",
+  "hint": "Verwende den tatsächlichen Innendurchmesser eines vollständig gefüllten runden Rohrs.",
+  "empty": "Gib beide bekannten Werte ein.",
+  "invalid": "Gib nichtnegative Zahlen mit höchstens 20 Zeichen ohne Tausendertrennzeichen ein. Der Durchmesser muss positiv sein.",
+  "positive": "Für einen eindeutigen Durchmesser müssen Volumenstrom und Geschwindigkeit positiv sein.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel laden"
+}

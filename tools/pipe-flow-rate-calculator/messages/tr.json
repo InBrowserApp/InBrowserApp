@@ -1,0 +1,17 @@
+{
+  "solve": "Hesapla",
+  "flow": "Debi",
+  "diameter": "İç çap",
+  "velocity": "Ortalama hız",
+  "unit": "{field} için birim",
+  "area": "Kesit alanı",
+  "hint": "Tam dolu dairesel borunun gerçek iç çapını kullanın.",
+  "empty": "Sonucu görmek için bilinen iki değeri girin.",
+  "invalid": "Binlik ayırıcı olmadan en fazla 20 karakterlik negatif olmayan sayılar girin. Çap pozitif olmalıdır.",
+  "positive": "Tek bir çap bulmak için debi ve hız pozitif olmalıdır.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örneği yükle"
+}

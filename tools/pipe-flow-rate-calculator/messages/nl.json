@@ -1,0 +1,17 @@
+{
+  "solve": "Bereken",
+  "flow": "Debiet",
+  "diameter": "Binnendiameter",
+  "velocity": "Gemiddelde snelheid",
+  "unit": "Eenheid voor {field}",
+  "area": "Doorsnede",
+  "hint": "Gebruik de werkelijke binnendiameter van een volledig gevulde ronde leiding.",
+  "empty": "Voer beide bekende waarden in.",
+  "invalid": "Voer niet-negatieve getallen van maximaal 20 tekens in zonder duizendtalscheiding. De diameter moet positief zijn.",
+  "positive": "Debiet en snelheid moeten positief zijn voor een unieke diameter.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}
