@@ -25,7 +25,7 @@ export default function MixCalculator({
   useEffect(() => setReady(true), [])
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
-  const empty = !input.amount && !input.ratio
+  const empty = !input.amount.trim() && !input.ratio.trim()
   const { result, invalid, selected } = calculate(input, lang)
   const error = invalid.amount || invalid.ratio
   const line = (label: string, value: string) =>
@@ -51,7 +51,9 @@ export default function MixCalculator({
         className="h-11 min-w-0 tabular-nums md:text-base"
         value={input[key]}
         aria-invalid={invalid[key]}
-        aria-describedby={invalid[key] ? id + "error" : undefined}
+        aria-describedby={
+          id + key + "Hint" + (invalid[key] ? " " + id + "error" : "")
+        }
         onChange={(e) =>
           set({
             ...input,
@@ -93,6 +95,9 @@ export default function MixCalculator({
           <Label htmlFor={id + "amount"}>{m.amount}</Label>
           <div className="flex gap-2">
             {field("amount")}
+            <span className="sr-only" id={id + "amountHint"}>
+              {m[input.known]} {input.unit}
+            </span>
             <select
               dir="ltr"
               className={select + " shrink-0"}
@@ -110,7 +115,12 @@ export default function MixCalculator({
           <Label htmlFor={id + "ratio"}>{m.ratio}</Label>
           <div dir="ltr" className="flex items-center gap-2">
             {field("ratio")}
-            <span className="shrink-0 pe-2 whitespace-nowrap">: 1</span>
+            <span
+              id={id + "ratioHint"}
+              className="shrink-0 pe-2 whitespace-nowrap"
+            >
+              : 1
+            </span>
           </div>
           <div dir="ltr" className="flex flex-wrap gap-2">
             {["25", "32", "40", "50"].map((r) => (
@@ -143,7 +153,7 @@ export default function MixCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready || !result}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}

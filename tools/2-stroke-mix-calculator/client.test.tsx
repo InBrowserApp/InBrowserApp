@@ -94,3 +94,22 @@ test("copies the amount with its unit and ratio in RTL text", () => {
   )
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("100 mL"))
 })
+
+test("describes the selected volume and ratio suffix and treats whitespace as empty", () => {
+  render(<Client lang="en" messages={m} />)
+  fill(m.known, "total")
+  fill(m.unit, "imp gal")
+  screen.getByRole("textbox", {
+    name: m.amount,
+    description: "Total mixture imp gal",
+  })
+  fill(m.ratio, "0")
+  screen.getByRole("textbox", {
+    name: m.ratio,
+    description: ": 1 " + m.invalid,
+  })
+  fill(m.ratio, " ")
+  fill(m.amount, " ")
+  click(m.example)
+  screen.getByText("5.1 L")
+})

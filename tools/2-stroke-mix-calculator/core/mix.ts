@@ -39,8 +39,9 @@ export function calculate(input: Mix, lang: string) {
   const selected = ratio && ratio !== "invalid" ? ratio.toFixed() : ""
   if (!amount || !ratio || amount === "invalid" || ratio === "invalid")
     return { invalid, selected }
-  const oil = amount.div(input.known === "gas" ? ratio : ratio.plus(1))
-  const gas = input.known === "gas" ? amount : oil.mul(ratio)
+  const fromGas = input.known === "gas"
+  const oil = amount.div(fromGas ? ratio : ratio.plus(1))
+  const gas = fromGas ? amount : oil.mul(ratio)
   const ml = oil.mul(liters[input.unit]).mul(1000)
   function format(n: Decimal, unit: string, digits = 6) {
     return (
@@ -60,11 +61,11 @@ export function calculate(input: Mix, lang: string) {
       oil: format(ml, "mL"),
       us: format(ml.div(29.5735295625), "US fl oz"),
       imperial: format(ml.div(28.4130625), "imp fl oz"),
-      gas: format(gas, input.unit, input.known === "gas" ? 12 : 6),
+      gas: format(gas, input.unit, fromGas ? 12 : 6),
       total: format(
-        gas.plus(oil),
+        fromGas ? amount.plus(oil) : amount,
         input.unit,
-        input.known === "total" ? 12 : 6
+        fromGas ? 6 : 12
       ),
       ratio:
         ratio.toNumber().toLocaleString(lang, {
