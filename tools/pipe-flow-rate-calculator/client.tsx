@@ -16,7 +16,13 @@ import {
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
-const example = { flow: "60", diameter: "25", velocity: "2" }
+function example(lang: string) {
+  return {
+    flow: (58.9048623).toLocaleString(lang, { maximumFractionDigits: 7 }),
+    diameter: "25",
+    velocity: "2",
+  }
+}
 
 const selectClass =
   "h-11 min-w-0 rounded-lg border border-input bg-background px-2 font-normal dark:scheme-dark"
@@ -31,7 +37,7 @@ export default function PipeFlowCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("flow")
-  const [input, setInput] = useState<Values>(example)
+  const [input, setInput] = useState<Values>(() => example(lang))
   const [chosen, setChosen] = useState<Values>(defaults)
   const [outputUnits, setOutputUnits] = useState<Values>(defaults)
   const selected = { ...chosen, [target]: outputUnits[target] }
@@ -92,7 +98,7 @@ export default function PipeFlowCalculator({
               className="h-auto min-h-11 max-w-full whitespace-normal"
               onClick={() => {
                 if (empty) {
-                  setInput(example)
+                  setInput(example(lang))
                   setChosen(defaults)
                   setOutputUnits(defaults)
                 } else {

@@ -2,7 +2,7 @@ import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
 const D = Decimal.clone({ precision: 40 })
-const circle = D.acos(-1).div(4)
+const piOverFour = D.acos(-1).div(4)
 export const fields = ["flow", "diameter", "velocity"] as const
 export type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
@@ -65,13 +65,13 @@ export function calculate(
   const area =
     target === "diameter"
       ? known.flow!.div(known.velocity!)
-      : circle.mul(known.diameter!.pow(2))
+      : piOverFour.mul(known.diameter!.pow(2))
   const flow = known.flow ?? area.mul(known.velocity!)
   const value =
     target === "flow"
       ? flow
       : target === "diameter"
-        ? area.div(circle).sqrt()
+        ? area.div(piOverFour).sqrt()
         : flow.div(area)
   const format = (v: Decimal) => {
     const n = v.toSignificantDigits(9)

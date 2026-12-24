@@ -88,3 +88,14 @@ test("isolates values in a copied RTL calculation", () => {
     expect.stringContaining("\u206658.9048623 L/min\u2069")
   )
 })
+
+test("keeps the same example when switching targets in decimal-comma locales", () => {
+  render(<Client lang="de" messages={m} />)
+  fill(m.solve, "diameter")
+  screen.getByDisplayValue("58,9048623")
+  screen.getByText("25")
+  fill(m.solve, "velocity")
+  screen.getByText("2")
+  fill(m.solve, "flow")
+  screen.getByText("58,9048623")
+})
