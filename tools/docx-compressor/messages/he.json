@@ -1,0 +1,21 @@
+{
+  "chooseFile": "בחירת מסמך Word",
+  "changeFile": "החלפת קובץ",
+  "dropHint": "או גררו אותו לכאן. המסמך נשאר במכשיר הזה.",
+  "imageQuality": "איכות תמונה",
+  "high": "איכות גבוהה",
+  "balanced": "מאוזנת",
+  "small": "קובץ קטן יותר",
+  "compress": "דחיסת DOCX",
+  "working": "דוחס תמונות…",
+  "progress": "בודק תמונה {done} מתוך {total}",
+  "download": "הורדת DOCX דחוס",
+  "originalSize": "גודל מקורי",
+  "compressedSize": "גודל לאחר דחיסה",
+  "sizeSaved": "גודל שנחסך",
+  "noPictures": "במסמך אין תמונות JPEG או PNG לדחיסה.",
+  "noSavings": "הגדרה זו לא יצרה DOCX קטן יותר.",
+  "invalid": "בחרו מסמך Word לא מוצפן בפורמט .docx.",
+  "signed": "למסמך יש חתימה דיגיטלית. שמרו עותק לא חתום לפני הדחיסה.",
+  "failed": "לא ניתן לדחוס את המסמך. נסו לפתוח ולשמור אותו שוב ב־Word."
+}

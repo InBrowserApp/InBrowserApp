@@ -1313,6 +1313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dockerfile-checker",
   },
   {
+    category: "document",
+    name: "压缩 Word（DOCX）",
+    slug: "docx-compressor",
+  },
+  {
     category: "ebook",
     name: "DOCX 转 EPUB 转换器",
     slug: "docx-to-epub-converter",

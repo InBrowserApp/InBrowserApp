@@ -7,7 +7,7 @@ import {
   ZipWriter,
 } from "@zip.js/zip.js"
 import { beforeEach, describe, expect, it, vi } from "vitest"
-import { compressPresentation } from "./compress"
+import { compressOffice } from "./compress"
 import { optimizeImage } from "./optimize-image"
 
 vi.mock("./optimize-image", () => ({ optimizeImage: vi.fn() }))
@@ -67,7 +67,7 @@ describe("compressPresentation", () => {
     vi.mocked(optimizeImage)
       .mockResolvedValueOnce(new Blob(["smaller JPEG"], { type: "image/jpeg" }))
       .mockResolvedValueOnce(null)
-    const result = await compressPresentation(source, "balanced", progress)
+    const result = await compressOffice("pptx", source, "balanced", progress)
     expect(result.kind).toBe("ready")
     if (result.kind !== "ready") return
     expect(result.output.size).toBeLessThan(source.size)
@@ -101,7 +101,7 @@ describe("compressPresentation", () => {
       "ppt/media/clip.mp4": "video",
       "docProps/thumbnail.jpeg": "preview",
     })
-    expect(await compressPresentation(source, "high", vi.fn())).toEqual({
+    expect(await compressOffice("pptx", source, "high", vi.fn())).toEqual({
       kind: "noPictures",
     })
     expect(optimizeImage).not.toHaveBeenCalled()
@@ -112,10 +112,10 @@ describe("compressPresentation", () => {
     vi.mocked(optimizeImage)
       .mockResolvedValueOnce(null)
       .mockResolvedValueOnce(new Blob(["larger image".repeat(300)]))
-    expect(await compressPresentation(source, "high", vi.fn())).toEqual({
+    expect(await compressOffice("pptx", source, "high", vi.fn())).toEqual({
       kind: "noSavings",
     })
-    expect(await compressPresentation(source, "small", vi.fn())).toEqual({
+    expect(await compressOffice("pptx", source, "small", vi.fn())).toEqual({
       kind: "noSavings",
     })
   })
@@ -128,18 +128,19 @@ describe("compressPresentation", () => {
         "wordprocessingml.document"
       )
     )
-    expect(await compressPresentation(mislabeled, "balanced", vi.fn())).toEqual(
-      { kind: "invalid" }
-    )
     expect(
-      await compressPresentation(
+      await compressOffice("pptx", mislabeled, "balanced", vi.fn())
+    ).toEqual({ kind: "invalid" })
+    expect(
+      await compressOffice(
+        "pptx",
         new File(["bad"], "Bad.pptx"),
         "balanced",
         vi.fn()
       )
     ).toEqual({ kind: "invalid" })
     const signed = await deck({ "_xmlsignatures/sig1.xml": "<Signed />" })
-    expect(await compressPresentation(signed, "balanced", vi.fn())).toEqual({
+    expect(await compressOffice("pptx", signed, "balanced", vi.fn())).toEqual({
       kind: "signed",
     })
     const customSignature = await deck(
@@ -150,7 +151,7 @@ describe("compressPresentation", () => {
       )
     )
     expect(
-      await compressPresentation(customSignature, "balanced", vi.fn())
+      await compressOffice("pptx", customSignature, "balanced", vi.fn())
     ).toEqual({ kind: "signed" })
   })
 
@@ -164,12 +165,49 @@ describe("compressPresentation", () => {
       .mockResolvedValueOnce(
         new Blob(["larger in ZIP ".repeat(500)], { type: "image/png" })
       )
-    const result = await compressPresentation(source, "balanced", vi.fn())
+    const result = await compressOffice("pptx", source, "balanced", vi.fn())
     expect(result.kind).toBe("ready")
     if (result.kind !== "ready") return
     expect(await unpack(result.output)).toEqual({
       ...(await unpack(source)),
       "ppt/media/large.jpg": "smaller JPEG",
     })
+  })
+})
+
+it("compresses Word media while preserving other parts and rejecting renamed presentations", async () => {
+  const doc = declaration
+    .replace("ppt/presentation.xml", "word/document.xml")
+    .replace("presentationml.presentation", "wordprocessingml.document")
+  const original = await deck(
+    {
+      "word/document.xml": "<w:document>Editable report</w:document>",
+      "word/header1.xml": "Header and date",
+      "word/media/image1.jpeg": "original data ".repeat(2000),
+      "customXml/image.png": "non-document data",
+    },
+    doc
+  )
+  const file = new File([original], "Report.DOCX")
+  vi.mocked(optimizeImage).mockResolvedValueOnce(new Blob(["small"]))
+  const r = await compressOffice("docx", file, "small", vi.fn())
+  expect(r.kind).toBe("ready")
+  if (r.kind !== "ready") return
+  expect(r.output.type).toMatch(/wordprocessingml\.document$/)
+  expect(await unpack(r.output)).toEqual({
+    ...(await unpack(file)),
+    "word/media/image1.jpeg": "small",
+  })
+  expect(optimizeImage).toHaveBeenCalledTimes(1)
+  expect(
+    await compressOffice(
+      "docx",
+      new File([await deck()], "Fake.docx"),
+      "balanced",
+      vi.fn()
+    )
+  ).toEqual({ kind: "invalid" })
+  expect(await compressOffice("pptx", file, "high", vi.fn())).toEqual({
+    kind: "invalid",
   })
 })

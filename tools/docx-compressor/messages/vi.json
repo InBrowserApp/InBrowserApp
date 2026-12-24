@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn tài liệu Word",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả vào đây. Tài liệu ở lại trên thiết bị này.",
+  "imageQuality": "Chất lượng ảnh",
+  "high": "Chất lượng cao",
+  "balanced": "Cân bằng",
+  "small": "Tệp nhỏ hơn",
+  "compress": "Nén DOCX",
+  "working": "Đang nén ảnh…",
+  "progress": "Đang kiểm tra ảnh {done} trên {total}",
+  "download": "Tải DOCX đã nén",
+  "originalSize": "Kích thước gốc",
+  "compressedSize": "Kích thước sau nén",
+  "sizeSaved": "Dung lượng tiết kiệm",
+  "noPictures": "Tài liệu không có ảnh JPEG hoặc PNG để nén.",
+  "noSavings": "Thiết lập này không tạo DOCX nhỏ hơn.",
+  "invalid": "Chọn tài liệu Word định dạng .docx không mã hóa.",
+  "signed": "Tài liệu có chữ ký số. Hãy lưu bản không ký trước khi nén.",
+  "failed": "Không thể nén tài liệu. Hãy thử mở và lưu lại trong Word."
+}

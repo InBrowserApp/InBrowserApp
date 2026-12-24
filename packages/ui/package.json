@@ -22,6 +22,7 @@
     "@workspace/score-export": "workspace:*",
     "@workspace/midi-audio": "workspace:*",
     "@workspace/ocr-models": "workspace:*",
+    "@workspace/office-compression": "workspace:*",
     "@workspace/comic": "workspace:*",
     "@workspace/ebook": "workspace:*",
     "@workspace/pdf-reader": "workspace:*",

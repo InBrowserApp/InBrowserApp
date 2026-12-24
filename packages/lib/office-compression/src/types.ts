@@ -1,3 +1,4 @@
+export type Format = "pptx" | "docx"
 export type Preset = "high" | "balanced" | "small"
 export type Result =
   | { kind: "ready"; output: Blob }

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word belgesi seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya buraya bırakın. Belgeniz bu cihazda kalır.",
+  "imageQuality": "Görüntü kalitesi",
+  "high": "Yüksek kalite",
+  "balanced": "Dengeli",
+  "small": "Daha küçük dosya",
+  "compress": "DOCX sıkıştır",
+  "working": "Resimler sıkıştırılıyor…",
+  "progress": "Resim {done} / {total} kontrol ediliyor",
+  "download": "Sıkıştırılmış DOCX indir",
+  "originalSize": "Özgün boyut",
+  "compressedSize": "Sıkıştırılmış boyut",
+  "sizeSaved": "Tasarruf edilen boyut",
+  "noPictures": "Bu belgede sıkıştırılacak JPEG veya PNG resim yok.",
+  "noSavings": "Bu ayar daha küçük bir DOCX oluşturmadı.",
+  "invalid": "Şifrelenmemiş .docx biçiminde bir Word belgesi seçin.",
+  "signed": "Bu belgede dijital imza var. Sıkıştırmadan önce imzasız bir kopya kaydedin.",
+  "failed": "Belge sıkıştırılamadı. Word’de açıp yeniden kaydetmeyi deneyin."
+}

@@ -1,3 +1,4 @@
+import { photoSize } from "@workspace/raster-image/photo-size"
 import { detectImage } from "@workspace/raster-image/detect"
 import { orientation } from "exifr"
 import type { Preset } from "./types"
@@ -23,14 +24,17 @@ export async function optimizeImage(
       image.format !== (type === "image/jpeg" ? "JPEG" : "PNG")
     )
       return null
+    const size = photoSize(bytes.buffer, image.format)
+    if (size.width * size.height > 40_000_000) return null
+    const { edge, quality } = presets[preset]
+    if (type === "image/png" && Math.max(size.width, size.height) <= edge)
+      return null
     const rotation = await orientation(bytes).catch(() => undefined)
     if (rotation && rotation !== 1) return null
 
     const bitmap = await createImageBitmap(source)
     try {
-      const { edge, quality } = presets[preset]
       const scale = Math.min(1, edge / Math.max(bitmap.width, bitmap.height))
-      if (type === "image/png" && scale === 1) return null
       const width = Math.max(1, Math.round(bitmap.width * scale))
       const height = Math.max(1, Math.round(bitmap.height * scale))
       const canvas = new OffscreenCanvas(width, height)

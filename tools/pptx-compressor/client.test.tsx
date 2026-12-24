@@ -3,7 +3,7 @@ import { createRoot, type Root } from "react-dom/client"
 import { afterEach, expect, it, vi } from "vitest"
 import Client from "./client"
 import messages from "./messages/en.json"
-import type { Preset, Update } from "./types"
+import type { Preset, Update } from "@workspace/office-compression"
 
 class TestWorker {
   static workers: TestWorker[] = []
@@ -76,6 +76,7 @@ it("keeps focus through progress and provides the size summary and a named downl
   button.focus()
   const worker = compress()
   expect(worker.postMessage).toHaveBeenCalledWith({
+    format: "pptx",
     file: source,
     preset: "balanced",
   })
@@ -106,6 +107,7 @@ it("discards stale worker replies after a preset or file change", () => {
 
   const changed = compress()
   expect(changed.postMessage).toHaveBeenCalledWith({
+    format: "pptx",
     file: initial,
     preset: "small",
   })
@@ -116,6 +118,7 @@ it("discards stale worker replies after a preset or file change", () => {
   expect(container.querySelector('[role="alert"]')).toBeNull()
   const current = compress()
   expect(current.postMessage).toHaveBeenCalledWith({
+    format: "pptx",
     file: replacement,
     preset: "small",
   })

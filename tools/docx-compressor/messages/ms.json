@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih dokumen Word",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau letakkan di sini. Dokumen kekal pada peranti ini.",
+  "imageQuality": "Kualiti imej",
+  "high": "Kualiti tinggi",
+  "balanced": "Seimbang",
+  "small": "Fail lebih kecil",
+  "compress": "Mampatkan DOCX",
+  "working": "Memampatkan gambar…",
+  "progress": "Menyemak gambar {done} daripada {total}",
+  "download": "Muat turun DOCX termampat",
+  "originalSize": "Saiz asal",
+  "compressedSize": "Saiz termampat",
+  "sizeSaved": "Saiz dijimatkan",
+  "noPictures": "Dokumen ini tiada gambar JPEG atau PNG untuk dimampatkan.",
+  "noSavings": "Tetapan ini tidak menghasilkan DOCX yang lebih kecil.",
+  "invalid": "Pilih dokumen Word .docx yang tidak disulitkan.",
+  "signed": "Dokumen ini mempunyai tandatangan digital. Simpan salinan tanpa tandatangan sebelum memampatkan.",
+  "failed": "Dokumen tidak dapat dimampatkan. Cuba buka dan simpan semula dalam Word."
+}

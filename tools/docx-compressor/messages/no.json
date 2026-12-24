@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg et Word-dokument",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp det her. Dokumentet blir på denne enheten.",
+  "imageQuality": "Bildekvalitet",
+  "high": "Høy kvalitet",
+  "balanced": "Balansert",
+  "small": "Mindre fil",
+  "compress": "Komprimer DOCX",
+  "working": "Komprimerer bilder…",
+  "progress": "Kontrollerer bilde {done} av {total}",
+  "download": "Last ned komprimert DOCX",
+  "originalSize": "Opprinnelig størrelse",
+  "compressedSize": "Komprimert størrelse",
+  "sizeSaved": "Spart størrelse",
+  "noPictures": "Dokumentet har ingen JPEG- eller PNG-bilder som kan komprimeres.",
+  "noSavings": "Denne innstillingen ga ingen mindre DOCX.",
+  "invalid": "Velg et ukryptert Word-dokument i .docx-format.",
+  "signed": "Dokumentet har en digital signatur. Lagre en usignert kopi før komprimering.",
+  "failed": "Kunne ikke komprimere dokumentet. Prøv å åpne og lagre det på nytt i Word."
+}

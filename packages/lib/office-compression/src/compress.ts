@@ -8,12 +8,13 @@ import {
   type Entry,
 } from "@zip.js/zip.js"
 import { optimizeImage, type PictureMime } from "./optimize-image"
-import type { Preset, Result } from "./types"
+import type { Format, Preset, Result } from "./types"
 
 const namespace = "http://schemas.openxmlformats.org/package/2006/content-types"
-const pptxMime =
-  "application/vnd.openxmlformats-officedocument.presentationml.presentation"
-const mainType = `${pptxMime}.main+xml`
+const mime = {
+  pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+}
 
 function pictureType(path: string): PictureMime | undefined {
   if (path.startsWith("docProps/")) return undefined
@@ -23,12 +24,18 @@ function pictureType(path: string): PictureMime | undefined {
 }
 
 async function packageKind(
-  entries: Entry[]
-): Promise<"presentation" | "invalid" | "signed"> {
+  entries: Entry[],
+  format: Format
+): Promise<"valid" | "invalid" | "signed"> {
   const manifest = entries.find(
     ({ filename }) => filename === "[Content_Types].xml"
   )
-  if (!manifest || manifest.directory) return "invalid"
+  if (
+    !manifest ||
+    manifest.directory ||
+    manifest.uncompressedSize > 4 * 1024 ** 2
+  )
+    return "invalid"
   const bytes = await manifest.getData(new Uint8ArrayWriter(), {
     checkSignature: true,
   })
@@ -48,7 +55,7 @@ async function packageKind(
   const main = declarations.find(
     (node) =>
       node.localName === "Override" &&
-      node.getAttribute("ContentType") === mainType
+      node.getAttribute("ContentType") === mime[format] + ".main+xml"
   )
   const partName = main?.getAttribute("PartName")?.slice(1)
   if (
@@ -67,44 +74,50 @@ async function packageKind(
           "application/vnd.openxmlformats-package.digital-signature-"
         )
     )
-  return signed ? "signed" : "presentation"
+  return signed ? "signed" : "valid"
 }
 
-export async function compressPresentation(
+export async function compressOffice(
+  format: Format,
   source: File,
   preset: Preset,
   progress: (done: number, total: number) => void
 ): Promise<Result> {
-  if (!/\.pptx$/i.test(source.name)) return { kind: "invalid" }
+  if (!source.name.toLowerCase().endsWith("." + format))
+    return { kind: "invalid" }
   const reader = new ZipReader(new BlobReader(source), { useWebWorkers: false })
   try {
     let entries: Entry[]
     try {
       entries = await reader.getEntries()
       if (entries.some((entry) => entry.encrypted)) return { kind: "invalid" }
-      const kind = await packageKind(entries)
-      if (kind !== "presentation") return { kind }
+      const kind = await packageKind(entries, format)
+      if (kind !== "valid") return { kind }
     } catch {
       return { kind: "invalid" }
     }
     const pictures = entries.flatMap((entry) => {
+      if (format === "docx" && !entry.filename.startsWith("word/media/"))
+        return []
       const type = pictureType(entry.filename)
       return !entry.directory && type ? [{ entry, type }] : []
     })
     if (!pictures.length) return { kind: "noPictures" }
     const replacements = new Map<string, Blob>()
     for (const [index, { entry, type }] of pictures.entries()) {
-      const original = await entry.getData(new BlobWriter(type), {
-        checkSignature: true,
-      })
-      const output = await optimizeImage(original, type, preset)
-      if (output && output.size < entry.compressedSize)
-        replacements.set(entry.filename, output)
+      if (entry.uncompressedSize <= 64 * 1024 ** 2) {
+        const original = await entry.getData(new BlobWriter(type), {
+          checkSignature: true,
+        })
+        const output = await optimizeImage(original, type, preset)
+        if (output && output.size < entry.compressedSize)
+          replacements.set(entry.filename, output)
+      }
       progress(index + 1, pictures.length)
     }
     if (!replacements.size) return { kind: "noSavings" }
 
-    const writer = new ZipWriter(new BlobWriter(pptxMime), {
+    const writer = new ZipWriter(new BlobWriter(mime[format]), {
       useWebWorkers: false,
     })
     for (const entry of entries) {

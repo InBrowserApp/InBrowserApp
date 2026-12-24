@@ -337,6 +337,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "docker-run-to-compose-converter": () =>
     import("@tool/docker-run-to-compose-converter/page"),
   "dockerfile-checker": () => import("@tool/dockerfile-checker/page"),
+  "docx-compressor": () => import("@tool/docx-compressor/page"),
   "docx-to-epub-converter": () => import("@tool/docx-to-epub-converter/page"),
   "docx-to-markdown-converter": () =>
     import("@tool/docx-to-markdown-converter/page"),

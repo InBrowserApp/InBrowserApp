@@ -24106,6 +24106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "docx-compressor",
+    language: "ar",
+  },
+  {
+    slug: "docx-compressor",
+    language: "de",
+  },
+  {
+    slug: "docx-compressor",
+    language: "en",
+  },
+  {
+    slug: "docx-compressor",
+    language: "es",
+  },
+  {
+    slug: "docx-compressor",
+    language: "fr",
+  },
+  {
+    slug: "docx-compressor",
+    language: "he",
+  },
+  {
+    slug: "docx-compressor",
+    language: "hi",
+  },
+  {
+    slug: "docx-compressor",
+    language: "id",
+  },
+  {
+    slug: "docx-compressor",
+    language: "it",
+  },
+  {
+    slug: "docx-compressor",
+    language: "ja",
+  },
+  {
+    slug: "docx-compressor",
+    language: "ko",
+  },
+  {
+    slug: "docx-compressor",
+    language: "ms",
+  },
+  {
+    slug: "docx-compressor",
+    language: "nl",
+  },
+  {
+    slug: "docx-compressor",
+    language: "no",
+  },
+  {
+    slug: "docx-compressor",
+    language: "pl",
+  },
+  {
+    slug: "docx-compressor",
+    language: "pt",
+  },
+  {
+    slug: "docx-compressor",
+    language: "ru",
+  },
+  {
+    slug: "docx-compressor",
+    language: "sv",
+  },
+  {
+    slug: "docx-compressor",
+    language: "th",
+  },
+  {
+    slug: "docx-compressor",
+    language: "tr",
+  },
+  {
+    slug: "docx-compressor",
+    language: "vi",
+  },
+  {
+    slug: "docx-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "docx-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "docx-to-epub-converter",
     language: "ar",
   },
