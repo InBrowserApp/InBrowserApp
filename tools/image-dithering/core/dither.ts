@@ -1,7 +1,7 @@
 // The editor supplies consecutive strips. Carry the diffusion across strip boundaries.
 export function ditherRows(source: ImageData, strength: number) {
   const { width, data } = source
-  const scale = strength / 1600
+  const scale = strength / (100 * 16)
   // A spare cell on each side discards contributions outside the image.
   let current = new Float64Array(width + 2)
   let next = new Float64Array(width + 2)

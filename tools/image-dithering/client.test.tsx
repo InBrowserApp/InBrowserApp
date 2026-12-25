@@ -20,6 +20,10 @@ function image(width: number, height: number, values?: number[]) {
   } as ImageData
 }
 
+function grayValues(output: ImageData) {
+  return [...output.data].filter((_, i) => i % 4 === 0)
+}
+
 test("thresholds luma over white even at zero strength", () => {
   const source = image(
     5,
@@ -38,13 +42,9 @@ test("diffuses midtone error horizontally and into successive strips", () => {
   const write = ditherRows(source, 100)
   const output = image(4, 1)
   write(output, 0)
-  expect([...output.data].filter((_, i) => i % 4 === 0)).toEqual([
-    255, 0, 255, 0,
-  ])
+  expect(grayValues(output)).toEqual([255, 0, 255, 0])
   write(output, 1)
-  expect([...output.data].filter((_, i) => i % 4 === 0)).toEqual([
-    0, 255, 0, 255,
-  ])
+  expect(grayValues(output)).toEqual([0, 255, 0, 255])
   const all = image(4, 2)
   ditherRows(source, 100)(all, 0)
   expect(all.data.slice(16)).toEqual(output.data)
@@ -58,9 +58,9 @@ test("discards off-edge error on one-pixel-wide images", () => {
   )
   const out = image(1, 3)
   ditherRows(source, 100)(out, 0)
-  expect([...out.data].filter((_, i) => i % 4 === 0)).toEqual([0, 255, 0])
+  expect(grayValues(out)).toEqual([0, 255, 0])
   ditherRows(source, 50)(out, 0)
-  expect([...out.data].filter((_, i) => i % 4 === 0)).toEqual([0, 0, 255])
+  expect(grayValues(out)).toEqual([0, 0, 255])
 })
 
 afterEach(() => {
