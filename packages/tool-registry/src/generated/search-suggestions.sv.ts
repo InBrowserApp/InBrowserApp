@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "board-foot-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna kroppsfettprocent",
+    slug: "body-fat-calculator",
+  },
+  {
     category: "geo",
     name: "Generator för borrhålsprofiler",
     slug: "borehole-log-generator",

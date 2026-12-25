@@ -10582,6 +10582,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "body-fat-calculator",
+    language: "ar",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "de",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "en",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "es",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "fr",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "he",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "hi",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "id",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "it",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "ja",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "ko",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "ms",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "nl",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "no",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "pl",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "pt",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "ru",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "sv",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "th",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "tr",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "vi",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "body-fat-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },
