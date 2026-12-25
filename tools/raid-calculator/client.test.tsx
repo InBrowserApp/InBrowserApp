@@ -9,7 +9,11 @@ afterEach(cleanup)
 test("compares four active 8 TB drives including a four-way mirror", () => {
   const result = calculate("4", "8", "TB", "en")
   expect(result.raw).toBe(32000)
-  expect(result.rows?.map((r) => [r.level, r.usable, r.failures])).toEqual([
+  expect(
+    result.rows?.map((r) =>
+      "reason" in r ? r.reason : [r.level, r.usable, r.failures]
+    )
+  ).toEqual([
     [0, 32000, 0],
     [1, 8000, 3],
     [5, 24000, 1],

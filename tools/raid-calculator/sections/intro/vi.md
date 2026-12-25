@@ -1,6 +1,6 @@
 ## NAS của tôi có bao nhiêu dung lượng?
 
-Nhập số ổ đang dùng và dung lượng ghi trên mỗi ổ. Ví dụ, bốn ổ 8 TB có tổng dung lượng thô **32 TB**. RAID 5 cho **24 TB** sử dụng được (khoảng **21.83 TiB**) và chịu được một ổ hỏng. RAID 6 và RAID 10 đều cho **16 TB**, nhưng trong ví dụ này chỉ RAID 6 đảm bảo hoạt động khi hai ổ bất kỳ bị hỏng.
+Nhập số ổ đang dùng và dung lượng ghi trên mỗi ổ. Ví dụ, bốn ổ 8 TB có tổng dung lượng thô **32 TB**. RAID 5 cho **24 TB** sử dụng được (khoảng **21,83 TiB**) và chịu được một ổ hỏng. RAID 6 và RAID 10 đều cho **16 TB**, nhưng trong hai cấu hình này, chỉ RAID 6 đảm bảo hoạt động khi hai ổ bất kỳ bị hỏng.
 
 ## Các cấp RAID sử dụng dung lượng như thế nào?
 

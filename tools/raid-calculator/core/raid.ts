@@ -28,29 +28,23 @@ export function calculate(
       sizeError: badSize && !!size.trim(),
     }
   const raw = n * gb
+  function layout(level: number, usable: number, failures: number) {
+    return { level, usable, failures, efficiency: usable / raw }
+  }
   return {
     raw,
     rows: [
-      { level: 0, usable: raw, failures: 0 },
-      { level: 1, usable: gb, failures: n - 1 },
-      {
-        level: 5,
-        usable: (n - 1) * gb,
-        failures: 1,
-        reason: n < 3 ? "minimum3" : undefined,
-      },
-      {
-        level: 6,
-        usable: (n - 2) * gb,
-        failures: 2,
-        reason: n < 4 ? "minimum4" : undefined,
-      },
-      {
-        level: 10,
-        usable: raw / 2,
-        failures: 1,
-        reason: n < 4 || n % 2 !== 0 ? "pairs" : undefined,
-      },
+      layout(0, raw, 0),
+      layout(1, gb, n - 1),
+      n < 3
+        ? { level: 5, reason: "minimum3" as const }
+        : layout(5, (n - 1) * gb, 1),
+      n < 4
+        ? { level: 6, reason: "minimum4" as const }
+        : layout(6, (n - 2) * gb, 2),
+      n < 4 || n % 2 !== 0
+        ? { level: 10, reason: "pairs" as const }
+        : layout(10, raw / 2, 1),
     ],
-  } as const
+  }
 }

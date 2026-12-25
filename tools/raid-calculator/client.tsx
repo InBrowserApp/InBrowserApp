@@ -121,7 +121,7 @@ export default function RaidCalculator({
                       <th scope="row">
                         <bdi dir="ltr">RAID {row.level}</bdi>
                       </th>
-                      {"reason" in row && row.reason ? (
+                      {"reason" in row ? (
                         <td colSpan={2} className="text-muted-foreground">
                           {m[row.reason]}
                         </td>
@@ -134,12 +134,11 @@ export default function RaidCalculator({
                                 <div
                                   className="h-full rounded-full bg-primary"
                                   style={{
-                                    width:
-                                      (row.usable / result.raw) * 100 + "%",
+                                    width: row.efficiency * 100 + "%",
                                   }}
                                 />
                               </div>
-                              {percent.format(row.usable / result.raw)}
+                              {percent.format(row.efficiency)}
                             </div>
                           </td>
                           <td className="text-base">
