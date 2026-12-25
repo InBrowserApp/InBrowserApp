@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Penukar Nombor Siri Tarikh Excel",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Pengekstrak Formula Excel",
     slug: "excel-formula-extractor",
   },

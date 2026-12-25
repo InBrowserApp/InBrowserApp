@@ -1,0 +1,18 @@
+{
+  "source": "Excel-serienummer eller datum",
+  "hint": "Ett värde per rad. Använd YYYY-MM-DD, med valfritt HH:MM eller HH:MM:SS. Tomma rader behålls.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "system": "Excels datumsystem",
+  "output": "Omvandlade värden",
+  "prompt": "Datum och serienummer visas här",
+  "count": "Omvandlade: {count}",
+  "line": "Rad {line}",
+  "invalid": "Ange ett Excel-serienummer utan tusentalsavgränsare eller ett giltigt datum som 2024-03-15.",
+  "range": "Använd datum från {year} till 9999 eller deras serienummer.",
+  "leap": "Excels seriedag 60 motsvarar 1900-02-29, ett datum som aldrig har funnits.",
+  "large": "Använd högst 10 000 rader och 250 000 tecken.",
+  "copy": "Kopiera kolumn",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

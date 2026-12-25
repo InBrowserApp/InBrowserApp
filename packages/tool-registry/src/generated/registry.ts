@@ -44789,6 +44789,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "excel-date-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["time"],
+    icon: "calendar-clock",
+    tags: [
+      "Excel date converter",
+      "serial number to date",
+      "date to serial number",
+      "Excel timestamp",
+      "1900 date system",
+      "1904 date system",
+      "fractional day",
+    ],
+    locales: {
+      ar: {
+        name: "محول الأرقام التسلسلية لتواريخ Excel",
+        description:
+          "حوّل أرقام Excel التسلسلية إلى تواريخ وأوقات أو العكس. الصق عمودًا واختر نظام التاريخ 1900 أو 1904 ثم انسخ النتائج.",
+      },
+      de: {
+        name: "Excel-Datumswerte umrechnen",
+        description:
+          "Excel-Seriennummern in Datum und Uhrzeit und zurück umrechnen. Spalte einfügen, Datumssystem 1900 oder 1904 wählen und Ergebnisse kopieren.",
+      },
+      en: {
+        name: "Excel Date Serial Number Converter",
+        description:
+          "Convert Excel serial numbers to dates and times or dates back to serial numbers. Paste a column, choose the 1900 or 1904 date system and copy the results.",
+      },
+      es: {
+        name: "Conversor de fechas y números de serie de Excel",
+        description:
+          "Convierte números de serie de Excel en fechas y horas, y viceversa. Pega una columna, elige el sistema de fechas 1900 o 1904 y copia los resultados.",
+      },
+      fr: {
+        name: "Convertisseur de dates Excel et numéros de série",
+        description:
+          "Convertissez les numéros de série Excel en dates et heures, et inversement. Collez une colonne, choisissez le jeu de dates 1900 ou 1904 et copiez le résultat.",
+      },
+      he: {
+        name: "ממיר מספרים סידוריים של תאריכי Excel",
+        description:
+          "המרת מספרים סידוריים של Excel לתאריכים ולשעות ולהפך. מדביקים עמודה, בוחרים מערכת תאריכים 1900 או 1904 ומעתיקים את התוצאות.",
+      },
+      hi: {
+        name: "Excel तारीख सीरियल नंबर कन्वर्टर",
+        description:
+          "Excel सीरियल नंबर और तारीख व समय को एक-दूसरे में बदलें। एक कॉलम पेस्ट करें, 1900 या 1904 तारीख प्रणाली चुनें और नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Nomor Seri Tanggal Excel",
+        description:
+          "Konversi nomor seri Excel menjadi tanggal dan waktu atau tanggal menjadi nomor seri. Tempel satu kolom, pilih sistem tanggal 1900 atau 1904, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Convertitore di date e numeri seriali Excel",
+        description:
+          "Converti numeri seriali Excel in date e ore e viceversa. Incolla una colonna, scegli il sistema data 1900 o 1904 e copia i risultati.",
+      },
+      ja: {
+        name: "Excel 日付シリアル値変換",
+        description:
+          "Excel のシリアル値と日時を相互変換。列を貼り付け、1900 または 1904 日付システムを選んで結果をコピーできます。",
+      },
+      ko: {
+        name: "Excel 날짜 일련 번호 변환기",
+        description:
+          "Excel 일련 번호와 날짜 및 시간을 서로 변환합니다. 열을 붙여 넣고 1900 또는 1904 날짜 체계을 선택한 뒤 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Nombor Siri Tarikh Excel",
+        description:
+          "Tukar nombor siri Excel kepada tarikh dan masa atau tarikh kepada nombor siri. Tampal satu lajur, pilih sistem tarikh 1900 atau 1904 dan salin hasilnya.",
+      },
+      nl: {
+        name: "Excel-datum en serienummer omrekenen",
+        description:
+          "Reken Excel-serienummers om naar datums en tijden en terug. Plak een kolom, kies het datumsysteem 1900 of 1904 en kopieer de resultaten.",
+      },
+      no: {
+        name: "Konverter Excel-datoer og serienumre",
+        description:
+          "Konverter Excel-serienumre til datoer og klokkeslett og tilbake. Lim inn en kolonne, velg datosystemet 1900 eller 1904 og kopier resultatene.",
+      },
+      pl: {
+        name: "Konwerter numerów seryjnych dat Excel",
+        description:
+          "Konwertuj numery seryjne Excel na daty i godziny oraz daty na numery seryjne. Wklej kolumnę, wybierz system dat 1900 lub 1904 i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Conversor de datas e números de série do Excel",
+        description:
+          "Converta números de série do Excel em datas e horas e vice-versa. Cole uma coluna, escolha o sistema de data 1900 ou 1904 e copie os resultados.",
+      },
+      ru: {
+        name: "Конвертер серийных номеров дат Excel",
+        description:
+          "Преобразуйте серийные номера Excel в даты и время и обратно. Вставьте столбец, выберите систему дат 1900 или 1904 и скопируйте результат.",
+      },
+      sv: {
+        name: "Omvandlare för Excel-datum och serienummer",
+        description:
+          "Omvandla Excel-serienummer till datum och tider och tillbaka. Klistra in en kolumn, välj datumsystemet 1900 eller 1904 och kopiera resultaten.",
+      },
+      th: {
+        name: "ตัวแปลงเลขลำดับวันที่ Excel",
+        description:
+          "แปลงเลขลำดับ Excel เป็นวันที่และเวลา หรือแปลงกลับ วางคอลัมน์ เลือกระบบวันที่ 1900 หรือ 1904 แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Excel Tarih Seri Numarası Dönüştürücü",
+        description:
+          "Excel seri numaralarını tarih ve saate veya tarihleri seri numaralarına dönüştürün. Bir sütun yapıştırın, 1900 veya 1904 tarih sistemini seçin ve sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi số sê-ri ngày Excel",
+        description:
+          "Chuyển số sê-ri Excel thành ngày giờ và ngược lại. Dán một cột, chọn hệ thống ngày 1900 hoặc 1904 rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "Excel 日期序列号转换器",
+        description:
+          "转换 Excel 序列号与日期时间。粘贴一列，选择 1900 或 1904 日期系统，然后复制结果。",
+      },
+      "zh-TW": {
+        name: "Excel 日期序號轉換器",
+        description:
+          "轉換 Excel 序號與日期時間。貼上一欄，選擇 1900 或 1904 日期系統，再複製結果。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "xlsx-viewer",
+      "excel-column-converter",
+      "unix-timestamp-converter",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "excel-formula-extractor",
     category: "spreadsheet",
     icon: "table-2",
@@ -201107,6 +201246,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-editor",
       "csv-transposer",
       "spreadsheet-data-export",
+    ],
+  },
+  "excel-date-converter": {
+    slug: "excel-date-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["time"],
+    icon: "calendar-clock",
+    tags: [
+      "Excel date converter",
+      "serial number to date",
+      "date to serial number",
+      "Excel timestamp",
+      "1900 date system",
+      "1904 date system",
+      "fractional day",
+    ],
+    locales: {
+      ar: {
+        name: "محول الأرقام التسلسلية لتواريخ Excel",
+        description:
+          "حوّل أرقام Excel التسلسلية إلى تواريخ وأوقات أو العكس. الصق عمودًا واختر نظام التاريخ 1900 أو 1904 ثم انسخ النتائج.",
+      },
+      de: {
+        name: "Excel-Datumswerte umrechnen",
+        description:
+          "Excel-Seriennummern in Datum und Uhrzeit und zurück umrechnen. Spalte einfügen, Datumssystem 1900 oder 1904 wählen und Ergebnisse kopieren.",
+      },
+      en: {
+        name: "Excel Date Serial Number Converter",
+        description:
+          "Convert Excel serial numbers to dates and times or dates back to serial numbers. Paste a column, choose the 1900 or 1904 date system and copy the results.",
+      },
+      es: {
+        name: "Conversor de fechas y números de serie de Excel",
+        description:
+          "Convierte números de serie de Excel en fechas y horas, y viceversa. Pega una columna, elige el sistema de fechas 1900 o 1904 y copia los resultados.",
+      },
+      fr: {
+        name: "Convertisseur de dates Excel et numéros de série",
+        description:
+          "Convertissez les numéros de série Excel en dates et heures, et inversement. Collez une colonne, choisissez le jeu de dates 1900 ou 1904 et copiez le résultat.",
+      },
+      he: {
+        name: "ממיר מספרים סידוריים של תאריכי Excel",
+        description:
+          "המרת מספרים סידוריים של Excel לתאריכים ולשעות ולהפך. מדביקים עמודה, בוחרים מערכת תאריכים 1900 או 1904 ומעתיקים את התוצאות.",
+      },
+      hi: {
+        name: "Excel तारीख सीरियल नंबर कन्वर्टर",
+        description:
+          "Excel सीरियल नंबर और तारीख व समय को एक-दूसरे में बदलें। एक कॉलम पेस्ट करें, 1900 या 1904 तारीख प्रणाली चुनें और नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Nomor Seri Tanggal Excel",
+        description:
+          "Konversi nomor seri Excel menjadi tanggal dan waktu atau tanggal menjadi nomor seri. Tempel satu kolom, pilih sistem tanggal 1900 atau 1904, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Convertitore di date e numeri seriali Excel",
+        description:
+          "Converti numeri seriali Excel in date e ore e viceversa. Incolla una colonna, scegli il sistema data 1900 o 1904 e copia i risultati.",
+      },
+      ja: {
+        name: "Excel 日付シリアル値変換",
+        description:
+          "Excel のシリアル値と日時を相互変換。列を貼り付け、1900 または 1904 日付システムを選んで結果をコピーできます。",
+      },
+      ko: {
+        name: "Excel 날짜 일련 번호 변환기",
+        description:
+          "Excel 일련 번호와 날짜 및 시간을 서로 변환합니다. 열을 붙여 넣고 1900 또는 1904 날짜 체계을 선택한 뒤 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Nombor Siri Tarikh Excel",
+        description:
+          "Tukar nombor siri Excel kepada tarikh dan masa atau tarikh kepada nombor siri. Tampal satu lajur, pilih sistem tarikh 1900 atau 1904 dan salin hasilnya.",
+      },
+      nl: {
+        name: "Excel-datum en serienummer omrekenen",
+        description:
+          "Reken Excel-serienummers om naar datums en tijden en terug. Plak een kolom, kies het datumsysteem 1900 of 1904 en kopieer de resultaten.",
+      },
+      no: {
+        name: "Konverter Excel-datoer og serienumre",
+        description:
+          "Konverter Excel-serienumre til datoer og klokkeslett og tilbake. Lim inn en kolonne, velg datosystemet 1900 eller 1904 og kopier resultatene.",
+      },
+      pl: {
+        name: "Konwerter numerów seryjnych dat Excel",
+        description:
+          "Konwertuj numery seryjne Excel na daty i godziny oraz daty na numery seryjne. Wklej kolumnę, wybierz system dat 1900 lub 1904 i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Conversor de datas e números de série do Excel",
+        description:
+          "Converta números de série do Excel em datas e horas e vice-versa. Cole uma coluna, escolha o sistema de data 1900 ou 1904 e copie os resultados.",
+      },
+      ru: {
+        name: "Конвертер серийных номеров дат Excel",
+        description:
+          "Преобразуйте серийные номера Excel в даты и время и обратно. Вставьте столбец, выберите систему дат 1900 или 1904 и скопируйте результат.",
+      },
+      sv: {
+        name: "Omvandlare för Excel-datum och serienummer",
+        description:
+          "Omvandla Excel-serienummer till datum och tider och tillbaka. Klistra in en kolumn, välj datumsystemet 1900 eller 1904 och kopiera resultaten.",
+      },
+      th: {
+        name: "ตัวแปลงเลขลำดับวันที่ Excel",
+        description:
+          "แปลงเลขลำดับ Excel เป็นวันที่และเวลา หรือแปลงกลับ วางคอลัมน์ เลือกระบบวันที่ 1900 หรือ 1904 แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Excel Tarih Seri Numarası Dönüştürücü",
+        description:
+          "Excel seri numaralarını tarih ve saate veya tarihleri seri numaralarına dönüştürün. Bir sütun yapıştırın, 1900 veya 1904 tarih sistemini seçin ve sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi số sê-ri ngày Excel",
+        description:
+          "Chuyển số sê-ri Excel thành ngày giờ và ngược lại. Dán một cột, chọn hệ thống ngày 1900 hoặc 1904 rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "Excel 日期序列号转换器",
+        description:
+          "转换 Excel 序列号与日期时间。粘贴一列，选择 1900 或 1904 日期系统，然后复制结果。",
+      },
+      "zh-TW": {
+        name: "Excel 日期序號轉換器",
+        description:
+          "轉換 Excel 序號與日期時間。貼上一欄，選擇 1900 或 1904 日期系統，再複製結果。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "xlsx-viewer",
+      "excel-column-converter",
+      "unix-timestamp-converter",
+      "csv-editor",
     ],
   },
   "excel-formula-extractor": {

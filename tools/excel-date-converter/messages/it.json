@@ -1,0 +1,18 @@
+{
+  "source": "Numeri seriali Excel o date",
+  "hint": "Un valore per riga. Usa YYYY-MM-DD, eventualmente con HH:MM o HH:MM:SS. Le righe vuote vengono mantenute.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "system": "Sistema data di Excel",
+  "output": "Valori convertiti",
+  "prompt": "Date e numeri seriali appariranno qui",
+  "count": "Convertiti: {count}",
+  "line": "Riga {line}",
+  "invalid": "Inserisci un numero seriale Excel senza separatore delle migliaia o una data valida come 2024-03-15.",
+  "range": "Usa date da {year} a 9999 o i rispettivi numeri seriali.",
+  "leap": "Il giorno seriale 60 di Excel rappresenta il 1900-02-29, una data mai esistita.",
+  "large": "Usa al massimo 10.000 righe e 250.000 caratteri.",
+  "copy": "Copia colonna",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

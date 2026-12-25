@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Excel-datoer og serienumre",
+  "description": "Konverter Excel-serienumre til datoer og klokkeslett og tilbake. Lim inn en kolonne, velg datosystemet 1900 eller 1904 og kopier resultatene."
+}

@@ -1,0 +1,18 @@
+{
+  "source": "Excel seri numaraları veya tarihler",
+  "hint": "Her satıra bir değer girin. YYYY-MM-DD kullanın; isteğe bağlı olarak HH:MM veya HH:MM:SS ekleyin. Boş satırlar korunur.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "system": "Excel tarih sistemi",
+  "output": "Dönüştürülen değerler",
+  "prompt": "Tarihler ve seri numaraları burada görünür",
+  "count": "Dönüştürülen: {count}",
+  "line": "Satır {line}",
+  "invalid": "Gruplama ayırıcıları olmadan bir Excel seri numarası veya 2024-03-15 gibi geçerli bir tarih girin.",
+  "range": "{year} ile 9999 arasındaki tarihleri veya seri numaralarını kullanın.",
+  "leap": "Excel seri günü 60, gerçekte var olmayan 1900-02-29 tarihini temsil eder.",
+  "large": "En fazla 10.000 satır ve 250.000 karakter kullanın.",
+  "copy": "Sütunu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

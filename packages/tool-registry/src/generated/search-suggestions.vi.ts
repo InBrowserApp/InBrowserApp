@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ chuyển đổi số sê-ri ngày Excel",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Công cụ trích xuất công thức Excel",
     slug: "excel-formula-extractor",
   },

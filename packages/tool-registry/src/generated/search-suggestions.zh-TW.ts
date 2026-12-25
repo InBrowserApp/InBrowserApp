@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel 日期序號轉換器",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 公式擷取器",
     slug: "excel-formula-extractor",
   },

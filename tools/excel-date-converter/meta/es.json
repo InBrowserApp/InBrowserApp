@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de fechas y números de serie de Excel",
+  "description": "Convierte números de serie de Excel en fechas y horas, y viceversa. Pega una columna, elige el sistema de fechas 1900 o 1904 y copia los resultados."
+}

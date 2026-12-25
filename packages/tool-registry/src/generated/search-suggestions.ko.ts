@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel 날짜 일련 번호 변환기",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 수식 추출기",
     slug: "excel-formula-extractor",
   },

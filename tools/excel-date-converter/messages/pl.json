@@ -1,0 +1,18 @@
+{
+  "source": "Numery seryjne Excel lub daty",
+  "hint": "Jedna wartość w wierszu. Użyj formatu YYYY-MM-DD, opcjonalnie z HH:MM lub HH:MM:SS. Puste wiersze zostaną zachowane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "system": "System dat Excel",
+  "output": "Przekonwertowane wartości",
+  "prompt": "Tutaj pojawią się daty i numery seryjne",
+  "count": "Przekonwertowano: {count}",
+  "line": "Wiersz {line}",
+  "invalid": "Wpisz numer seryjny Excel bez separatorów grupowania lub poprawną datę, np. 2024-03-15.",
+  "range": "Użyj dat od {year} do 9999 roku lub ich numerów seryjnych.",
+  "leap": "Dzień o numerze seryjnym 60 w Excelu oznacza nieistniejącą datę 1900-02-29.",
+  "large": "Możesz użyć maksymalnie 10 000 wierszy i 250 000 znaków.",
+  "copy": "Kopiuj kolumnę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

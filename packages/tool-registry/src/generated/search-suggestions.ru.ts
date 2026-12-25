@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Конвертер серийных номеров дат Excel",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Извлечение формул Excel",
     slug: "excel-formula-extractor",
   },

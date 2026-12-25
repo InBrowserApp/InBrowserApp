@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Convertisseur de dates Excel et numéros de série",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Extraire les formules Excel",
     slug: "excel-formula-extractor",
   },

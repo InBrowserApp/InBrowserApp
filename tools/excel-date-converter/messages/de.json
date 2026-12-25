@@ -1,0 +1,18 @@
+{
+  "source": "Seriennummer oder Datum",
+  "hint": "Ein Wert pro Zeile. YYYY-MM-DD verwenden, optional mit HH:MM oder HH:MM:SS. Leerzeilen bleiben erhalten.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "system": "Excel-Datumssystem",
+  "output": "Ergebnis",
+  "prompt": "Datumswerte und Seriennummern erscheinen hier",
+  "count": "Umgewandelt: {count}",
+  "line": "Zeile {line}",
+  "invalid": "Excel-Seriennummer ohne Tausendertrennzeichen oder gültiges Datum wie 2024-03-15 eingeben.",
+  "range": "Datumswerte von {year} bis 9999 oder deren Seriennummern verwenden.",
+  "leap": "Excel-Serientag 60 steht für den 1900-02-29, den es nie gab.",
+  "large": "Höchstens 10.000 Zeilen und 250.000 Zeichen verwenden.",
+  "copy": "Spalte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

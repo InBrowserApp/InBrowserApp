@@ -1,0 +1,18 @@
+{
+  "source": "Số sê-ri Excel hoặc ngày",
+  "hint": "Mỗi dòng một giá trị. Dùng YYYY-MM-DD, có thể thêm HH:MM hoặc HH:MM:SS. Các dòng trống được giữ lại.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "system": "Hệ thống ngày Excel",
+  "output": "Giá trị đã chuyển đổi",
+  "prompt": "Ngày và số sê-ri sẽ xuất hiện ở đây",
+  "count": "Đã chuyển đổi: {count}",
+  "line": "Dòng {line}",
+  "invalid": "Nhập số sê-ri Excel không có dấu phân cách hàng nghìn hoặc ngày hợp lệ như 2024-03-15.",
+  "range": "Nhập ngày từ năm {year} đến 9999 hoặc số sê-ri tương ứng.",
+  "leap": "Ngày sê-ri 60 của Excel biểu thị 1900-02-29, một ngày không tồn tại.",
+  "large": "Nhập tối đa 10.000 dòng và 250.000 ký tự.",
+  "copy": "Sao chép cột",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

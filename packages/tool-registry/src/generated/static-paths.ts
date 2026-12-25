@@ -30822,6 +30822,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-date-converter",
+    language: "ar",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "de",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "en",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "es",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "fr",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "he",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "hi",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "id",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "it",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "ja",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "ko",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "ms",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "nl",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "no",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "pl",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "pt",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "ru",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "sv",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "th",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "tr",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "vi",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-date-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-formula-extractor",
     language: "ar",
   },

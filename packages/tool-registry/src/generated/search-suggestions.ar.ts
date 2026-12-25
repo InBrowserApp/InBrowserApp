@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "محول الأرقام التسلسلية لتواريخ Excel",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "مستخرج صيغ Excel",
     slug: "excel-formula-extractor",
   },

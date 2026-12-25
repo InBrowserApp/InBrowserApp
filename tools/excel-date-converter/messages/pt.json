@@ -1,0 +1,18 @@
+{
+  "source": "Números de série do Excel ou datas",
+  "hint": "Um valor por linha. Use YYYY-MM-DD, opcionalmente com HH:MM ou HH:MM:SS. As linhas vazias são mantidas.",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "system": "Sistema de data do Excel",
+  "output": "Valores convertidos",
+  "prompt": "As datas e os números de série aparecem aqui",
+  "count": "Convertidos: {count}",
+  "line": "Linha {line}",
+  "invalid": "Introduza um número de série do Excel sem separador de milhares ou uma data válida como 2024-03-15.",
+  "range": "Use datas de {year} a 9999 ou os respetivos números de série.",
+  "leap": "O dia de série 60 do Excel representa 1900-02-29, uma data que nunca existiu.",
+  "large": "Use até 10 000 linhas e 250 000 caracteres.",
+  "copy": "Copiar coluna",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}
