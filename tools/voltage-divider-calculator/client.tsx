@@ -108,17 +108,16 @@ export default function VoltageDividerCalculator({
     ...(loaded ? ["unloaded" as const] : []),
     "current" as const,
   ]
+  const inputUnits = { vin: "V", out: "V", ...scales }
   const copy = result
     ? [
         ...fields
           .filter((key) => key !== "load" || loaded)
           .map((key) => {
             const value =
-              key === "vin"
-                ? values.vin.trim() + " V"
-                : key === "load"
-                  ? values.load.trim() + " " + scales.load
-                  : result[key]
+              key === target
+                ? result[target]
+                : values[key].trim() + " " + inputUnits[key]
             return symbols[key] + " = " + value
           }),
         ...(loaded ? [m.unloaded + ": " + result.unloaded] : []),

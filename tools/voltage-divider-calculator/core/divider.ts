@@ -6,9 +6,9 @@ export type Target = (typeof targets)[number]
 export const fields = ["vin", ...targets, "load"] as const
 type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
-export const units = ["Ω", "kΩ", "MΩ"] as const
-export type Scales = Record<"top" | "bottom" | "load", (typeof units)[number]>
 const scale = { Ω: 1, kΩ: 1000, MΩ: 1e6 }
+export const units = Object.keys(scale)
+export type Scales = Record<"top" | "bottom" | "load", keyof typeof scale>
 const D = Decimal.clone({ precision: 64 })
 
 export function calculate(
@@ -27,12 +27,13 @@ export function calculate(
       text.length > 16 || /e/i.test(text)
         ? null
         : parseDecimalText(text, lang, { allowGrouping: false })
-    if (parsed?.kind !== "valid" || new D(parsed.value).lte(0)) {
+    const value = parsed?.kind === "valid" ? new D(parsed.value) : null
+    if (!value || value.lte(0)) {
       invalid.push(key)
       continue
     }
     const factor = key === "vin" || key === "out" ? 1 : scale[scales[key]]
-    input[key] = new D(parsed.value).times(factor)
+    input[key] = value.times(factor)
   }
   if (invalid.length) return { invalid, error: "invalid" } as const
   const { vin, out, load } = input

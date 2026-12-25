@@ -1,5 +1,5 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import {
   calculate,
   type Values,
@@ -72,4 +72,32 @@ test("switches targets, units and resets the example", () => {
   expect(screen.getByText("10.01 kΩ")).toBeTruthy()
   fireEvent.click(button(m.reset))
   expect(screen.getByText("2.5 V")).toBeTruthy()
+})
+
+test("copies the exact target near the load limit and preserves input units", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  try {
+    render(<Calculator lang="en" messages={m} />)
+    fireEvent.click(screen.getByRole("button", { name: "R2" }))
+    fireEvent.change(screen.getByLabelText(/Output voltage/), {
+      target: { value: "2.4999999" },
+    })
+    fireEvent.change(screen.getByLabelText(/Load resistance/), {
+      target: { value: "10" },
+    })
+    fireEvent.change(screen.getByLabelText("R1 Unit"), {
+      target: { value: "Ω" },
+    })
+    fireEvent.change(screen.getByLabelText(/Upper resistor/), {
+      target: { value: "10000" },
+    })
+    fireEvent.click(screen.getByRole("button", { name: m.copy }))
+    await screen.findByText(m.copied)
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("Vout = 2.4999999 V\nR1 = 10000 Ω")
+    )
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })
