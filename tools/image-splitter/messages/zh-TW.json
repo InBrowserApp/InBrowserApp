@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "更換圖片",
+  "dropHint": "也可以將照片或螢幕截圖拖放到這裡",
+  "paste": "貼上圖片",
+  "fallback": "按 Ctrl+V 或 ⌘V 貼上圖片，或選擇檔案。",
+  "opening": "正在開啟圖片…",
+  "loadError": "請選擇不超過 50 MiB 且不超過 4,000 萬畫素的靜態 PNG、JPEG 或 WebP 圖片。",
+  "rows": "列數",
+  "columns": "欄數",
+  "preview": "分割預覽",
+  "original": "原圖尺寸",
+  "tile": "選取的區塊",
+  "single": "下載 PNG",
+  "all": "全部下載為 ZIP",
+  "gridError": "請至少分成兩張圖。列數不可超過圖片的像素高度，欄數不可超過像素寬度。",
+  "hint": "在預覽或清單中選取區塊。下載的圖片不會包含編號和格線。",
+  "saving": "正在準備下載…",
+  "saveError": "無法匯出圖片。請將圖片分成更小的區塊，或改用較小的圖片。"
+}

@@ -505,6 +505,7 @@
     "@tool/image-resizer": "workspace:*",
     "@tool/image-sharpener": "workspace:*",
     "@tool/image-size-compressor": "workspace:*",
+    "@tool/image-splitter": "workspace:*",
     "@tool/image-to-ascii-art": "workspace:*",
     "@tool/image-to-avif-converter": "workspace:*",
     "@tool/image-to-bmp-converter": "workspace:*",

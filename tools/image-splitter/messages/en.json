@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Replace image",
+  "dropHint": "or drop a photo or screenshot here",
+  "paste": "Paste image",
+  "fallback": "Use Ctrl+V or ⌘V to paste an image, or choose a file.",
+  "opening": "Opening image…",
+  "loadError": "Choose a still PNG, JPEG or WebP image up to 50 MiB and 40 megapixels.",
+  "rows": "Rows",
+  "columns": "Columns",
+  "preview": "Split preview",
+  "original": "Original size",
+  "tile": "Selected tile",
+  "single": "Download PNG",
+  "all": "Download all as ZIP",
+  "gridError": "Choose at least two tiles. Rows and columns cannot exceed the image height and width in pixels.",
+  "hint": "Select a tile in the preview or list. Numbers and grid lines are excluded from the downloads.",
+  "saving": "Preparing download…",
+  "saveError": "Could not export the image. Try smaller tiles or a smaller image."
+}

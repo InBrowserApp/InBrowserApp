@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub przeciągnij tu zdjęcie albo zrzut ekranu",
+  "paste": "Wklej obraz",
+  "fallback": "Wklej obraz za pomocą Ctrl+V lub ⌘V albo wybierz plik.",
+  "opening": "Otwieranie obrazu…",
+  "loadError": "Wybierz plik PNG, JPEG lub WebP bez animacji, o rozmiarze do 50 MiB i rozdzielczości do 40 megapikseli.",
+  "rows": "Wiersze",
+  "columns": "Kolumny",
+  "preview": "Podgląd podziału",
+  "original": "Wymiary oryginału",
+  "tile": "Wybrana część",
+  "single": "Pobierz PNG",
+  "all": "Pobierz wszystko w ZIP",
+  "gridError": "Podziel obraz na co najmniej dwie części. Liczba wierszy nie może przekraczać wysokości obrazu w pikselach, a liczba kolumn jego szerokości.",
+  "hint": "Wybierz część na podglądzie lub z listy. Numery i linie siatki nie pojawią się w pobranych plikach.",
+  "saving": "Przygotowywanie plików…",
+  "saveError": "Nie udało się wyeksportować obrazu. Podziel go na mniejsze części lub wybierz mniejszy obraz."
+}

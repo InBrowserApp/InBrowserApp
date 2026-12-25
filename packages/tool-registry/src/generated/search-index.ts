@@ -64709,6 +64709,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "image-splitter",
+    category: "image",
+    icon: "grid-3x3",
+    tags: [
+      "image splitter",
+      "split photo",
+      "slice image",
+      "image grid",
+      "panorama",
+      "carousel",
+      "tiles",
+      "screenshot",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم الصورة إلى أجزاء",
+        description:
+          "قسّم صورة أو بانوراما أو لقطة شاشة إلى صفوف أو أعمدة أو شبكة. عاين التقسيم ونزّل كل جزء بصيغة PNG أو جميع الأجزاء في ملف ZIP من دون رفع الصورة إلى خادم.",
+      },
+      de: {
+        name: "Bild in Teile schneiden",
+        description:
+          "Teile Fotos oder Screenshots in Zeilen, Spalten oder ein Raster. Prüfe die Vorschau und lade einzelne PNGs oder alle Teile als ZIP herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "Image Splitter",
+        description:
+          "Split a photo, panorama or screenshot into rows, columns or a grid. Preview the cuts and download individual PNG tiles or a ZIP without uploading your image.",
+      },
+      es: {
+        name: "Dividir una imagen en partes",
+        description:
+          "Divide fotos o capturas en filas, columnas o una cuadrícula. Revisa los cortes y descarga cada parte en PNG o todas en ZIP sin subir la imagen.",
+      },
+      fr: {
+        name: "Découper une image en plusieurs parties",
+        description:
+          "Découpez vos photos en lignes, colonnes ou grilles. Vérifiez l’aperçu et téléchargez les PNG ou le ZIP sans envoyer l’image au serveur.",
+      },
+      he: {
+        name: "פיצול תמונה לחלקים",
+        description:
+          "פצלו תמונה, פנורמה או צילום מסך לשורות, לעמודות או לרשת. בדקו את החלוקה והורידו כל חלק כקובץ PNG או את כל החלקים בקובץ ZIP בלי להעלות את התמונה לשרת.",
+      },
+      hi: {
+        name: "इमेज स्प्लिटर",
+        description:
+          "फ़ोटो, पैनोरमा या स्क्रीनशॉट को पंक्तियों, कॉलम या ग्रिड में बाँटें। बिना अपलोड किए प्रीव्यू देखें और हर हिस्से को अलग PNG या सभी को एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemisah Gambar",
+        description:
+          "Bagi foto, panorama, atau tangkapan layar menjadi baris, kolom, atau kisi. Lihat pratinjau dan unduh tiap bagian sebagai PNG atau semuanya dalam ZIP tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Dividi una foto in più immagini",
+        description:
+          "Dividi foto o screenshot in righe, colonne o una griglia. Controlla i tagli e scarica i PNG o lo ZIP senza inviare la foto al server.",
+      },
+      ja: {
+        name: "画像分割ツール",
+        description:
+          "写真やパノラマ画像、スクリーンショットを縦、横、グリッド状に分割。分割位置をプレビューし、1枚ずつPNGで、またはまとめてZIPでダウンロードできます。画像のアップロードは不要です。",
+      },
+      ko: {
+        name: "이미지 분할 도구",
+        description:
+          "사진, 파노라마, 스크린샷을 행과 열로 나눠 여러 장의 이미지로 만드세요. 분할 위치를 미리 보고 PNG 파일을 개별로 또는 ZIP 파일로 한꺼번에 내려받을 수 있습니다. 이미지를 업로드할 필요가 없습니다.",
+      },
+      ms: {
+        name: "Pemisah Imej",
+        description:
+          "Bahagikan foto, panorama atau tangkapan skrin mengikut baris, lajur atau grid. Lihat pratonton dan muat turun setiap bahagian sebagai PNG atau semuanya dalam ZIP tanpa memuat naik imej.",
+      },
+      nl: {
+        name: "Afbeelding in delen splitsen",
+        description:
+          "Splits een foto in rijen, kolommen of een raster. Bekijk het voorbeeld en download losse PNG’s of één ZIP-bestand zonder je foto te uploaden.",
+      },
+      no: {
+        name: "Del opp et bilde i flere deler",
+        description:
+          "Del bilder i rader, kolonner eller et rutenett. Se inndelingen og last ned enkelte PNG-filer eller én ZIP-fil uten å laste opp bildet.",
+      },
+      pl: {
+        name: "Dzielenie zdjęcia na części",
+        description:
+          "Podziel zdjęcie, panoramę lub zrzut ekranu na wiersze, kolumny lub siatkę. Sprawdź podział i pobierz wybrane części w PNG lub wszystkie w ZIP bez wysyłania obrazu na serwer.",
+      },
+      pt: {
+        name: "Dividir imagem em partes",
+        description:
+          "Divida fotos ou capturas de tela em linhas, colunas ou uma grade. Confira os cortes e baixe os PNGs ou o ZIP sem enviar a imagem ao servidor.",
+      },
+      ru: {
+        name: "Разделение изображения на части",
+        description:
+          "Разрежьте фото, панораму или скриншот на полосы или по сетке. Проверьте границы и скачайте отдельные части в PNG или весь ZIP-архив без отправки изображения на сервер.",
+      },
+      sv: {
+        name: "Dela upp en bild i flera delar",
+        description:
+          "Dela upp foton i rader, kolumner eller ett rutnät. Förhandsgranska och hämta enskilda PNG-filer eller en ZIP-fil utan att ladda upp bilden.",
+      },
+      th: {
+        name: "เครื่องมือแบ่งรูปภาพ",
+        description:
+          "แบ่งภาพถ่าย ภาพพาโนรามา หรือภาพหน้าจอเป็นแถว คอลัมน์ หรือตาราง ดูตัวอย่างแล้วดาวน์โหลดแต่ละส่วนเป็น PNG หรือรวมทั้งหมดเป็น ZIP โดยไม่ต้องอัปโหลดภาพ",
+      },
+      tr: {
+        name: "Fotoğrafı Parçalara Bölme",
+        description:
+          "Fotoğraf, panorama veya ekran görüntüsünü satırlara, sütunlara ya da ızgaraya bölün. Görseli sunucuya yüklemeden önizleyin, parçaları tek tek PNG veya topluca ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ chia nhỏ ảnh",
+        description:
+          "Chia ảnh chụp, ảnh toàn cảnh hoặc ảnh màn hình theo hàng, cột hay lưới. Xem trước đường cắt rồi tải từng phần dưới dạng PNG hoặc tải tất cả trong một tệp ZIP mà không cần tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "图片分割器",
+        description:
+          "将全景照片、长截图或普通图片按行列切成多张小图，制作九宫格。实时预览分割效果，单独下载 PNG 或打包下载 ZIP，无需上传图片。",
+      },
+      "zh-TW": {
+        name: "圖片分割工具",
+        description:
+          "將全景照、長截圖或一般照片分成多張小圖，也能製作九宮格。預覽切割位置，單獨下載 PNG 或打包成 ZIP，圖片不用上傳。",
+      },
+    },
+  },
+  {
     slug: "image-to-ascii-art",
     category: "image",
     secondaryCategories: ["text"],

@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "इमेज स्प्लिटर",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "इमेज से ASCII आर्ट परिवर्तक",
     slug: "image-to-ascii-art",
   },

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya buraya fotoğraf ya da ekran görüntüsü sürükleyin",
+  "paste": "Görseli yapıştır",
+  "fallback": "Ctrl+V veya ⌘V ile görseli yapıştırın ya da bir dosya seçin.",
+  "opening": "Görsel açılıyor…",
+  "loadError": "Animasyonsuz bir PNG, JPEG veya WebP görseli seçin. Dosya boyutu en fazla 50 MiB, çözünürlük en fazla 40 megapiksel olabilir.",
+  "rows": "Satır",
+  "columns": "Sütun",
+  "preview": "Bölme önizlemesi",
+  "original": "Özgün boyut",
+  "tile": "Seçili parça",
+  "single": "PNG indir",
+  "all": "Tümünü ZIP olarak indir",
+  "gridError": "En az iki parça seçin. Satır sayısı görselin piksel cinsinden yüksekliğini, sütun sayısı ise genişliğini aşamaz.",
+  "hint": "Önizlemeden veya listeden bir parça seçin. Numaralar ve ızgara çizgileri indirilen dosyalarda görünmez.",
+  "saving": "İndirme hazırlanıyor…",
+  "saveError": "Görsel dışa aktarılamadı. Daha küçük parçalar veya daha küçük bir görsel deneyin."
+}

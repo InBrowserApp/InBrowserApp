@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un’immagine",
+  "changeFile": "Cambia immagine",
+  "dropHint": "oppure trascina qui una foto o uno screenshot",
+  "paste": "Incolla immagine",
+  "fallback": "Premi Ctrl+V o ⌘V per incollare un’immagine oppure scegli un file.",
+  "opening": "Apertura dell’immagine…",
+  "loadError": "Scegli un’immagine statica in PNG, JPEG o WebP di massimo 50 MiB e 40 megapixel.",
+  "rows": "Righe",
+  "columns": "Colonne",
+  "preview": "Anteprima dei tagli",
+  "original": "Dimensioni originali",
+  "tile": "Parte selezionata",
+  "single": "Scarica PNG",
+  "all": "Scarica tutto in ZIP",
+  "gridError": "Scegli almeno due parti. Il numero di righe non può superare l’altezza in pixel e quello di colonne non può superare la larghezza.",
+  "hint": "Seleziona una parte nell’anteprima o nell’elenco. I numeri e le linee della griglia non compaiono nei file scaricati.",
+  "saving": "Preparazione del download…",
+  "saveError": "Impossibile esportare l’immagine. Prova con parti più piccole o con un’immagine di dimensioni inferiori."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher imagem",
+  "changeFile": "Trocar imagem",
+  "dropHint": "ou solte aqui uma foto ou captura de tela",
+  "paste": "Colar imagem",
+  "fallback": "Use Ctrl+V ou ⌘V para colar uma imagem ou escolha um arquivo.",
+  "opening": "Abrindo imagem…",
+  "loadError": "Escolha uma imagem estática em PNG, JPEG ou WebP de até 50 MiB e 40 megapixels.",
+  "rows": "Linhas",
+  "columns": "Colunas",
+  "preview": "Prévia dos cortes",
+  "original": "Tamanho original",
+  "tile": "Parte selecionada",
+  "single": "Baixar PNG",
+  "all": "Baixar tudo em ZIP",
+  "gridError": "Escolha pelo menos duas partes. O número de linhas não pode ultrapassar a altura em pixels, nem o de colunas a largura.",
+  "hint": "Selecione uma parte na prévia ou na lista. Os números e as linhas da grade não aparecem nos arquivos baixados.",
+  "saving": "Preparando download…",
+  "saveError": "Não foi possível exportar a imagem. Tente usar partes menores ou uma imagem menor."
+}

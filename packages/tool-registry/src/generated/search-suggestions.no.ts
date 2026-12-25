@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Del opp et bilde i flere deler",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "Bilde til ASCII-kunst",
     slug: "image-to-ascii-art",
   },

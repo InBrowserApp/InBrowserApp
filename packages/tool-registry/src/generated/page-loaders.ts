@@ -619,6 +619,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-resizer": () => import("@tool/image-resizer/page"),
   "image-sharpener": () => import("@tool/image-sharpener/page"),
   "image-size-compressor": () => import("@tool/image-size-compressor/page"),
+  "image-splitter": () => import("@tool/image-splitter/page"),
   "image-to-ascii-art": () => import("@tool/image-to-ascii-art/page"),
   "image-to-avif-converter": () => import("@tool/image-to-avif-converter/page"),
   "image-to-bmp-converter": () => import("@tool/image-to-bmp-converter/page"),

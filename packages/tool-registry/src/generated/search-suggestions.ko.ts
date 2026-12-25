@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 분할 도구",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "이미지를 ASCII 아트로 변환",
     slug: "image-to-ascii-art",
   },

@@ -45818,6 +45818,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-splitter",
+    language: "ar",
+  },
+  {
+    slug: "image-splitter",
+    language: "de",
+  },
+  {
+    slug: "image-splitter",
+    language: "en",
+  },
+  {
+    slug: "image-splitter",
+    language: "es",
+  },
+  {
+    slug: "image-splitter",
+    language: "fr",
+  },
+  {
+    slug: "image-splitter",
+    language: "he",
+  },
+  {
+    slug: "image-splitter",
+    language: "hi",
+  },
+  {
+    slug: "image-splitter",
+    language: "id",
+  },
+  {
+    slug: "image-splitter",
+    language: "it",
+  },
+  {
+    slug: "image-splitter",
+    language: "ja",
+  },
+  {
+    slug: "image-splitter",
+    language: "ko",
+  },
+  {
+    slug: "image-splitter",
+    language: "ms",
+  },
+  {
+    slug: "image-splitter",
+    language: "nl",
+  },
+  {
+    slug: "image-splitter",
+    language: "no",
+  },
+  {
+    slug: "image-splitter",
+    language: "pl",
+  },
+  {
+    slug: "image-splitter",
+    language: "pt",
+  },
+  {
+    slug: "image-splitter",
+    language: "ru",
+  },
+  {
+    slug: "image-splitter",
+    language: "sv",
+  },
+  {
+    slug: "image-splitter",
+    language: "th",
+  },
+  {
+    slug: "image-splitter",
+    language: "tr",
+  },
+  {
+    slug: "image-splitter",
+    language: "vi",
+  },
+  {
+    slug: "image-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "image-to-ascii-art",
     language: "ar",
   },

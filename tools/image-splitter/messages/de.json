@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild wechseln",
+  "dropHint": "oder ein Foto oder einen Screenshot hierher ziehen",
+  "paste": "Bild einfügen",
+  "fallback": "Füge ein Bild mit Strg+V oder ⌘V ein oder wähle eine Datei aus.",
+  "opening": "Bild wird geöffnet…",
+  "loadError": "Wähle ein nicht animiertes PNG-, JPEG- oder WebP-Bild mit höchstens 50 MiB und 40 Megapixeln.",
+  "rows": "Zeilen",
+  "columns": "Spalten",
+  "preview": "Vorschau der Aufteilung",
+  "original": "Originalgröße",
+  "tile": "Ausgewählter Teil",
+  "single": "PNG herunterladen",
+  "all": "Alle als ZIP laden",
+  "gridError": "Wähle mindestens zwei Teile. Die Zeilenzahl darf die Bildhöhe in Pixeln und die Spaltenzahl die Bildbreite in Pixeln nicht überschreiten.",
+  "hint": "Wähle einen Teil in der Vorschau oder Liste aus. Nummern und Rasterlinien erscheinen nur in der Vorschau.",
+  "saving": "Download wird vorbereitet…",
+  "saveError": "Das Bild konnte nicht exportiert werden. Versuche es mit kleineren Teilen oder einem kleineren Bild."
+}

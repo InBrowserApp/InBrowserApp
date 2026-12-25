@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Dela upp en bild i flera delar",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "Bild till ASCII-konst",
     slug: "image-to-ascii-art",
   },

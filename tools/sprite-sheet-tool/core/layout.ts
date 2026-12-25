@@ -1,6 +1,7 @@
 import potpack from "potpack"
 
-export const ZIP_ENTRY_LIMIT = 0xffff
+import { ZIP_ENTRY_LIMIT } from "@workspace/raster-image/png-tiles"
+export { ZIP_ENTRY_LIMIT }
 export type Size = { width: number; height: number }
 export type Sprite = Size & { name: string }
 export type Frame = Sprite & { x: number; y: number }
