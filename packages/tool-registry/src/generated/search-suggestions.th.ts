@@ -5518,6 +5518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณวงจรแบ่งแรงดัน",
+    slug: "voltage-divider-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณปริมาตร",
     slug: "volume-calculator",

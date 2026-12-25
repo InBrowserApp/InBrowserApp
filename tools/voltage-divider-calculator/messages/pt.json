@@ -1,0 +1,21 @@
+{
+  "solve": "Calcular",
+  "vin": "Tensão de entrada",
+  "out": "Tensão de saída",
+  "top": "Resistor superior",
+  "bottom": "Resistor inferior",
+  "load": "Resistência de carga (opcional)",
+  "open": "Sem carga",
+  "unit": "Unidade",
+  "unloaded": "Tensão em circuito aberto",
+  "current": "Corrente de entrada",
+  "note": "A carga é conectada em paralelo com R2. Deixe em branco para circuito aberto.",
+  "invalid": "Informe números positivos com até 16 caracteres.",
+  "range": "A tensão de saída deve ser menor que a de entrada.",
+  "limit": "A resistência de carga é baixa demais para esta saída. Aumente-a ou reduza R1.",
+  "prompt": "Preencha os valores necessários para calcular o resultado.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "reset": "Restaurar exemplo"
+}

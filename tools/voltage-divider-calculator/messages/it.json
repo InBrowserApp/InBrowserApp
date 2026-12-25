@@ -1,0 +1,21 @@
+{
+  "solve": "Calcola",
+  "vin": "Tensione di ingresso",
+  "out": "Tensione di uscita",
+  "top": "Resistenza superiore",
+  "bottom": "Resistenza inferiore",
+  "load": "Resistenza di carico (facoltativa)",
+  "open": "Senza carico",
+  "unit": "Unità",
+  "unloaded": "Tensione a vuoto",
+  "current": "Corrente di ingresso",
+  "note": "Il carico è collegato in parallelo a R2. Lascia vuoto per il circuito aperto.",
+  "invalid": "Inserisci numeri positivi di massimo 16 caratteri.",
+  "range": "La tensione di uscita deve essere inferiore a quella di ingresso.",
+  "limit": "La resistenza di carico è troppo bassa per questa uscita. Aumentala o riduci R1.",
+  "prompt": "Inserisci i valori richiesti per calcolare il risultato.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "reset": "Ripristina esempio"
+}

@@ -1,0 +1,21 @@
+{
+  "solve": "Calculer",
+  "vin": "Tension d’entrée",
+  "out": "Tension de sortie",
+  "top": "Résistance supérieure",
+  "bottom": "Résistance inférieure",
+  "load": "Résistance de charge (facultative)",
+  "open": "Sans charge",
+  "unit": "Unité",
+  "unloaded": "Tension à vide",
+  "current": "Courant d’entrée",
+  "note": "La charge est branchée en parallèle sur R2. Laissez vide pour un circuit ouvert.",
+  "invalid": "Saisissez des nombres positifs de 16 caractères maximum.",
+  "range": "La tension de sortie doit être inférieure à la tension d’entrée.",
+  "limit": "La résistance de charge est trop faible pour cette sortie. Augmentez-la ou réduisez R1.",
+  "prompt": "Renseignez les valeurs nécessaires pour calculer le résultat.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "reset": "Rétablir l’exemple"
+}

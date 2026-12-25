@@ -1,0 +1,21 @@
+{
+  "solve": "Hesapla",
+  "vin": "Giriş gerilimi",
+  "out": "Çıkış gerilimi",
+  "top": "Üst direnç",
+  "bottom": "Alt direnç",
+  "load": "Yük direnci (isteğe bağlı)",
+  "open": "Yük yok",
+  "unit": "Birim",
+  "unloaded": "Açık devre gerilimi",
+  "current": "Giriş akımı",
+  "note": "Yük, R2’ye paralel bağlanır. Açık devre için boş bırakın.",
+  "invalid": "En fazla 16 karakter uzunluğunda pozitif sayılar kullanın.",
+  "range": "Çıkış gerilimi giriş geriliminden düşük olmalıdır.",
+  "limit": "Bu çıkış için yük direnci çok düşük. Yük direncini artırın veya R1’i azaltın.",
+  "prompt": "Sonucu hesaplamak için gerekli değerleri girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "reset": "Örneği sıfırla"
+}

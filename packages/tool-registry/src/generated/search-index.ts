@@ -143147,6 +143147,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "voltage-divider-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "zap",
+    tags: [
+      "voltage divider calculator",
+      "potential divider",
+      "resistor divider",
+      "loaded voltage divider",
+      "output voltage",
+      "R1",
+      "R2",
+      "electronics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مجزئ الجهد",
+        description:
+          "احسب جهد خرج مجزئ المقاومات أو أوجد R1 أو R2. أضف مقاومة حمل لمقارنة الجهد تحت الحمل بجهد الدائرة المفتوحة.",
+      },
+      de: {
+        name: "Spannungsteiler-Rechner",
+        description:
+          "Berechnen Sie die Ausgangsspannung eines Widerstandsteilers oder bestimmen Sie R1 oder R2. Vergleichen Sie die Spannung mit und ohne Last.",
+      },
+      en: {
+        name: "Voltage Divider Calculator",
+        description:
+          "Calculate the output voltage of a resistor divider or solve for R1 or R2. Add a load resistance to compare the loaded and open-circuit voltages.",
+      },
+      es: {
+        name: "Calculadora de divisor de tensión",
+        description:
+          "Calcula la tensión de salida de un divisor resistivo o despeja R1 o R2. Compara la tensión con y sin carga.",
+      },
+      fr: {
+        name: "Calculateur de diviseur de tension",
+        description:
+          "Calculez la tension de sortie d’un pont diviseur de résistances ou déterminez R1 ou R2. Comparez les tensions avec et sans charge.",
+      },
+      he: {
+        name: "מחשבון מחלק מתח",
+        description:
+          "חשבו את מתח המוצא של מחלק נגדים או מצאו את R1 או R2. הוסיפו התנגדות עומס כדי להשוות בין המתח תחת עומס למתח במעגל פתוח.",
+      },
+      hi: {
+        name: "वोल्टता विभाजक कैलकुलेटर",
+        description:
+          "प्रतिरोधक विभाजक की आउटपुट वोल्टता निकालें या R1 अथवा R2 का मान ज्ञात करें। लोड प्रतिरोध जोड़कर लोड वाली और खुले परिपथ की वोल्टता की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Pembagi Tegangan",
+        description:
+          "Hitung tegangan keluaran pembagi resistor atau cari R1 atau R2. Tambahkan resistansi beban untuk membandingkan tegangan berbeban dan tanpa beban.",
+      },
+      it: {
+        name: "Calcolatore partitore di tensione",
+        description:
+          "Calcola la tensione di uscita di un partitore resistivo oppure determina R1 o R2. Confronta la tensione con e senza carico.",
+      },
+      ja: {
+        name: "分圧計算機",
+        description:
+          "抵抗分圧回路の出力電圧、または R1 や R2 を計算します。負荷抵抗を加えて、負荷接続時と開放時の電圧を比較できます。",
+      },
+      ko: {
+        name: "전압 분배기 계산기",
+        description:
+          "저항 분배기의 출력 전압을 계산하거나 R1 또는 R2를 구합니다. 부하 저항을 추가해 부하 연결 시와 개방 회로의 전압을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagi Voltan",
+        description:
+          "Kira voltan keluaran pembahagi perintang atau cari R1 atau R2. Tambahkan rintangan beban untuk membandingkan voltan berbeban dengan voltan litar terbuka.",
+      },
+      nl: {
+        name: "Spanningsdeler calculator",
+        description:
+          "Bereken de uitgangsspanning van een spanningsdeler of bepaal R1 of R2. Vergelijk de spanning met en zonder belasting.",
+      },
+      no: {
+        name: "Spenningsdelerkalkulator",
+        description:
+          "Beregn utgangsspenningen fra en resistiv spenningsdeler eller finn R1 eller R2. Sammenlign spenningen med og uten last.",
+      },
+      pl: {
+        name: "Kalkulator dzielnika napięcia",
+        description:
+          "Oblicz napięcie wyjściowe dzielnika rezystorowego albo wyznacz R1 lub R2. Dodaj rezystancję obciążenia, aby porównać napięcie pod obciążeniem i bez niego.",
+      },
+      pt: {
+        name: "Calculadora de divisor de tensão",
+        description:
+          "Calcule a tensão de saída de um divisor resistivo ou determine R1 ou R2. Compare as tensões com e sem carga.",
+      },
+      ru: {
+        name: "Калькулятор делителя напряжения",
+        description:
+          "Рассчитайте выходное напряжение резистивного делителя или найдите R1 либо R2. Добавьте сопротивление нагрузки, чтобы сравнить напряжение под нагрузкой и без неё.",
+      },
+      sv: {
+        name: "Spänningsdelare räknare",
+        description:
+          "Beräkna utspänningen från en resistiv spänningsdelare eller bestäm R1 eller R2. Jämför spänningen med och utan belastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงจรแบ่งแรงดัน",
+        description:
+          "คำนวณแรงดันขาออกของวงจรแบ่งแรงดันด้วยตัวต้านทาน หรือหาค่า R1 หรือ R2 เพิ่มความต้านทานโหลดเพื่อเปรียบเทียบแรงดันขณะมีโหลดและวงจรเปิด",
+      },
+      tr: {
+        name: "Gerilim Bölücü Hesaplayıcı",
+        description:
+          "Bir direnç bölücünün çıkış gerilimini hesaplayın veya R1 ya da R2 değerini bulun. Yüklü ve açık devre gerilimlerini karşılaştırmak için yük direnci ekleyin.",
+      },
+      vi: {
+        name: "Máy tính mạch chia điện áp",
+        description:
+          "Tính điện áp đầu ra của mạch chia điện trở hoặc tìm R1 hay R2. Thêm điện trở tải để so sánh điện áp có tải và hở mạch.",
+      },
+      "zh-CN": {
+        name: "电阻分压计算器",
+        description:
+          "根据输入电压和两个电阻值计算输出电压，也可根据目标电压反算 R1 或 R2。输入负载电阻，比较带载和空载时的输出电压。",
+      },
+      "zh-TW": {
+        name: "電阻分壓計算機",
+        description:
+          "計算電阻分壓器的輸出電壓，或求解 R1 或 R2。加入負載電阻，比較有負載與開路時的電壓。",
+      },
+    },
+  },
+  {
     slug: "volume-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],

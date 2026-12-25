@@ -1,0 +1,21 @@
+{
+  "solve": "Calculate",
+  "vin": "Input voltage",
+  "out": "Output voltage",
+  "top": "Upper resistor",
+  "bottom": "Lower resistor",
+  "load": "Load resistance (optional)",
+  "open": "No load",
+  "unit": "Unit",
+  "unloaded": "Open-circuit voltage",
+  "current": "Input current",
+  "note": "The load connects across R2. Leave it blank for an open circuit.",
+  "invalid": "Use positive numbers up to 16 characters long.",
+  "range": "The output voltage must be below the input voltage.",
+  "limit": "The load is too low for this output. Increase the load resistance or reduce R1.",
+  "prompt": "Fill in the required values to calculate the result.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "reset": "Reset example"
+}

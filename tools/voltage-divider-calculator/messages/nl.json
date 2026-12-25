@@ -1,0 +1,21 @@
+{
+  "solve": "Berekenen",
+  "vin": "Ingangsspanning",
+  "out": "Uitgangsspanning",
+  "top": "Bovenste weerstand",
+  "bottom": "Onderste weerstand",
+  "load": "Belastingsweerstand (optioneel)",
+  "open": "Geen belasting",
+  "unit": "Eenheid",
+  "unloaded": "Onbelaste spanning",
+  "current": "Ingangsstroom",
+  "note": "De belasting staat parallel aan R2. Laat leeg voor een open circuit.",
+  "invalid": "Vul positieve getallen van maximaal 16 tekens in.",
+  "range": "De uitgangsspanning moet lager zijn dan de ingangsspanning.",
+  "limit": "De belastingsweerstand is te laag voor deze uitgangsspanning. Verhoog deze of verlaag R1.",
+  "prompt": "Vul de vereiste waarden in om het resultaat te berekenen.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "reset": "Voorbeeld herstellen"
+}

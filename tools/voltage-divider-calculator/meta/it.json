@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore partitore di tensione",
+  "description": "Calcola la tensione di uscita di un partitore resistivo oppure determina R1 o R2. Confronta la tensione con e senza carico."
+}

@@ -1,0 +1,21 @@
+{
+  "solve": "Oblicz",
+  "vin": "Napięcie wejściowe",
+  "out": "Napięcie wyjściowe",
+  "top": "Górny rezystor",
+  "bottom": "Dolny rezystor",
+  "load": "Rezystancja obciążenia (opcjonalnie)",
+  "open": "Bez obciążenia",
+  "unit": "Jednostka",
+  "unloaded": "Napięcie bez obciążenia",
+  "current": "Prąd wejściowy",
+  "note": "Obciążenie jest podłączone równolegle do R2. Pozostaw pole puste dla obwodu otwartego.",
+  "invalid": "Użyj liczb dodatnich o długości do 16 znaków.",
+  "range": "Napięcie wyjściowe musi być niższe od wejściowego.",
+  "limit": "Rezystancja obciążenia jest zbyt mała dla tego napięcia. Zwiększ ją lub zmniejsz R1.",
+  "prompt": "Wprowadź wymagane wartości, aby obliczyć wynik.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "reset": "Przywróć przykład"
+}

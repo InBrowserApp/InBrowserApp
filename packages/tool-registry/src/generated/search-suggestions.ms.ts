@@ -5518,6 +5518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "science",
+    name: "Kalkulator Pembahagi Voltan",
+    slug: "voltage-divider-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Isi Padu",
     slug: "volume-calculator",

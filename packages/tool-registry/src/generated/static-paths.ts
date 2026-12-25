@@ -101478,6 +101478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "voltage-divider-calculator",
+    language: "ar",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "de",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "en",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "es",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "fr",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "he",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "hi",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "id",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "it",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "ja",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "ko",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "ms",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "nl",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "no",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "pl",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "pt",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "ru",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "sv",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "th",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "tr",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "vi",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "voltage-divider-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "volume-calculator",
     language: "ar",
   },

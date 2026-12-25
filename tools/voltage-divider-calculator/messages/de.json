@@ -1,0 +1,21 @@
+{
+  "solve": "Berechnen",
+  "vin": "Eingangsspannung",
+  "out": "Ausgangsspannung",
+  "top": "Oberer Widerstand",
+  "bottom": "Unterer Widerstand",
+  "load": "Lastwiderstand (optional)",
+  "open": "Ohne Last",
+  "unit": "Einheit",
+  "unloaded": "Leerlaufspannung",
+  "current": "Eingangsstrom",
+  "note": "Die Last liegt parallel zu R2. Für Leerlauf leer lassen.",
+  "invalid": "Geben Sie positive Zahlen mit höchstens 16 Zeichen ein.",
+  "range": "Die Ausgangsspannung muss kleiner als die Eingangsspannung sein.",
+  "limit": "Die Last ist für diese Ausgangsspannung zu klein. Erhöhen Sie den Lastwiderstand oder verringern Sie R1.",
+  "prompt": "Geben Sie die erforderlichen Werte ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "reset": "Beispiel zurücksetzen"
+}

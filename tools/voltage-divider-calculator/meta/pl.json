@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator dzielnika napięcia",
+  "description": "Oblicz napięcie wyjściowe dzielnika rezystorowego albo wyznacz R1 lub R2. Dodaj rezystancję obciążenia, aby porównać napięcie pod obciążeniem i bez niego."
+}

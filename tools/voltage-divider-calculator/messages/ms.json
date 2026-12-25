@@ -1,0 +1,21 @@
+{
+  "solve": "Kira",
+  "vin": "Voltan input",
+  "out": "Voltan output",
+  "top": "Perintang atas",
+  "bottom": "Perintang bawah",
+  "load": "Rintangan beban (pilihan)",
+  "open": "Tiada beban",
+  "unit": "Unit",
+  "unloaded": "Voltan litar terbuka",
+  "current": "Arus input",
+  "note": "Beban disambungkan selari dengan R2. Biarkan kosong untuk litar terbuka.",
+  "invalid": "Gunakan nombor positif yang panjangnya tidak melebihi 16 aksara.",
+  "range": "Voltan output mestilah lebih rendah daripada voltan input.",
+  "limit": "Rintangan beban terlalu rendah untuk output ini. Tingkatkan rintangan beban atau kurangkan R1.",
+  "prompt": "Isi nilai yang diperlukan untuk mengira hasil.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Set semula contoh"
+}

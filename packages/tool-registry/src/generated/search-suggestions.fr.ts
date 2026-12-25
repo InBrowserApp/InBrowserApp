@@ -5518,6 +5518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "science",
+    name: "Calculateur de diviseur de tension",
+    slug: "voltage-divider-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de volume",
     slug: "volume-calculator",
