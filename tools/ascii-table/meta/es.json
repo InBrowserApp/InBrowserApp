@@ -1,0 +1,4 @@
+{
+  "name": "Tabla ASCII",
+  "description": "Consulta los 128 códigos ASCII en decimal, hexadecimal, octal y binario. Busca por carácter, número o nombre del carácter de control y copia las filas que coincidan."
+}

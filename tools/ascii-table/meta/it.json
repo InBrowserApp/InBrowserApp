@@ -1,0 +1,4 @@
+{
+  "name": "Tabella ASCII",
+  "description": "Consulta tutti i 128 codici ASCII in decimale, esadecimale, ottale e binario. Cerca per carattere, numero o nome del carattere di controllo e copia le righe trovate."
+}

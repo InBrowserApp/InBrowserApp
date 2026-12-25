@@ -64,6 +64,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/argon2-hash-password-verifier/page"),
   "arrow-ipc-viewer": () => import("@tool/arrow-ipc-viewer/page"),
   "ascii-art-generator": () => import("@tool/ascii-art-generator/page"),
+  "ascii-table": () => import("@tool/ascii-table/page"),
   "asciidoc-to-html-converter": () =>
     import("@tool/asciidoc-to-html-converter/page"),
   "asciidoc-to-pdf-converter": () =>
