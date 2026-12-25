@@ -1,0 +1,22 @@
+{
+  "preview": "Xem trước",
+  "title": "Kính mờ",
+  "choose": "Chọn nền",
+  "sample": "Dùng ảnh mẫu",
+  "loading": "Đang tải…",
+  "error": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP hợp lệ có kích thước nhỏ hơn.",
+  "fallback": "Xem trước nền đặc dự phòng",
+  "settings": "Hiệu ứng kính",
+  "tint": "Màu phủ",
+  "light": "Sáng",
+  "dark": "Tối",
+  "blur": "Độ mờ nền",
+  "opacity": "Độ đục màu phủ",
+  "saturation": "Độ bão hòa nền",
+  "border": "Độ đục viền",
+  "radius": "Bán kính góc",
+  "reset": "Đặt lại",
+  "copy": "Sao chép CSS",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

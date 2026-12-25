@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Генератор эффекта матового стекла CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "Генератор CSS-градиентов",
     slug: "css-gradient-generator",
   },

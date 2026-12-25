@@ -301,6 +301,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/css-cubic-bezier-generator/page"),
   "css-filter-generator": () => import("@tool/css-filter-generator/page"),
   "css-flexbox-generator": () => import("@tool/css-flexbox-generator/page"),
+  "css-glassmorphism-generator": () =>
+    import("@tool/css-glassmorphism-generator/page"),
   "css-gradient-generator": () => import("@tool/css-gradient-generator/page"),
   "css-grid-generator": () => import("@tool/css-grid-generator/page"),
   "css-specificity-calculator": () =>

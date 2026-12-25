@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Glassmorphism CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Gradien CSS",
     slug: "css-gradient-generator",
   },

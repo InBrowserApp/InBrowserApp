@@ -1,0 +1,22 @@
+{
+  "preview": "Preview",
+  "title": "Frosted glass",
+  "choose": "Choose background",
+  "sample": "Use sample",
+  "loading": "Loading…",
+  "error": "Choose a smaller, valid still PNG, JPEG or WebP image.",
+  "fallback": "Preview solid fallback",
+  "settings": "Glass effect",
+  "tint": "Tint",
+  "light": "Light",
+  "dark": "Dark",
+  "blur": "Background blur",
+  "opacity": "Tint opacity",
+  "saturation": "Background saturation",
+  "border": "Border opacity",
+  "radius": "Corner radius",
+  "reset": "Reset",
+  "copy": "Copy CSS",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

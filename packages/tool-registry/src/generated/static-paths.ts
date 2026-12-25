@@ -21254,6 +21254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-glassmorphism-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "de",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "en",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "es",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "he",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "id",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "it",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "no",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "th",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-glassmorphism-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-gradient-generator",
     language: "ar",
   },

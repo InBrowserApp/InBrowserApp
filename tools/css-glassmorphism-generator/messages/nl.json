@@ -1,0 +1,22 @@
+{
+  "preview": "Voorbeeld",
+  "title": "Matglas",
+  "choose": "Achtergrond kiezen",
+  "sample": "Voorbeeld gebruiken",
+  "loading": "Laden…",
+  "error": "Kies een kleinere, geldige stilstaande PNG-, JPEG- of WebP-afbeelding.",
+  "fallback": "Effen alternatief bekijken",
+  "settings": "Glaseffect",
+  "tint": "Tint",
+  "light": "Licht",
+  "dark": "Donker",
+  "blur": "Achtergrondvervaging",
+  "opacity": "Dekking van de tint",
+  "saturation": "Achtergrondverzadiging",
+  "border": "Randdekking",
+  "radius": "Hoekradius",
+  "reset": "Resetten",
+  "copy": "CSS kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

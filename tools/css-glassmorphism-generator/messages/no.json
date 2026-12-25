@@ -1,0 +1,22 @@
+{
+  "preview": "Forhåndsvisning",
+  "title": "Frostet glass",
+  "choose": "Velg bakgrunn",
+  "sample": "Bruk eksempel",
+  "loading": "Laster inn…",
+  "error": "Velg et mindre, gyldig stillbilde i PNG-, JPEG- eller WebP-format.",
+  "fallback": "Vis heldekkende reserve",
+  "settings": "Glasseffekt",
+  "tint": "Fargetone",
+  "light": "Lys",
+  "dark": "Mørk",
+  "blur": "Uskarp bakgrunn",
+  "opacity": "Fargetonens dekkevne",
+  "saturation": "Bakgrunnsmetning",
+  "border": "Kantens dekkevne",
+  "radius": "Hjørneradius",
+  "reset": "Tilbakestill",
+  "copy": "Kopier CSS",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

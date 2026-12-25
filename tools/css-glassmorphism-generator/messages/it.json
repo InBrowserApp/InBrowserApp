@@ -1,0 +1,22 @@
+{
+  "preview": "Anteprima",
+  "title": "Vetro smerigliato",
+  "choose": "Scegli sfondo",
+  "sample": "Usa esempio",
+  "loading": "Caricamento…",
+  "error": "Scegli un’immagine statica PNG, JPEG o WebP valida e più piccola.",
+  "fallback": "Anteprima fondo pieno",
+  "settings": "Effetto vetro",
+  "tint": "Tinta",
+  "light": "Chiara",
+  "dark": "Scura",
+  "blur": "Sfocatura dello sfondo",
+  "opacity": "Opacità della tinta",
+  "saturation": "Saturazione dello sfondo",
+  "border": "Opacità del bordo",
+  "radius": "Raggio degli angoli",
+  "reset": "Ripristina",
+  "copy": "Copia CSS",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

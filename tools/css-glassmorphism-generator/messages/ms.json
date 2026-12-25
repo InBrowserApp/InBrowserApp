@@ -1,0 +1,22 @@
+{
+  "preview": "Pratonton",
+  "title": "Kaca kabur",
+  "choose": "Pilih latar belakang",
+  "sample": "Guna contoh",
+  "loading": "Memuatkan…",
+  "error": "Pilih imej PNG, JPEG atau WebP pegun yang sah dan lebih kecil.",
+  "fallback": "Pratonton warna padu",
+  "settings": "Kesan kaca",
+  "tint": "Warna",
+  "light": "Cerah",
+  "dark": "Gelap",
+  "blur": "Kabur latar belakang",
+  "opacity": "Kelegapan warna",
+  "saturation": "Ketepuan latar belakang",
+  "border": "Kelegapan bingkai",
+  "radius": "Jejari bucu",
+  "reset": "Set semula",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Salinan gagal"
+}

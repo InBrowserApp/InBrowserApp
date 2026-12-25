@@ -1,0 +1,22 @@
+{
+  "preview": "Aperçu",
+  "title": "Verre dépoli",
+  "choose": "Choisir un arrière-plan",
+  "sample": "Utiliser l’exemple",
+  "loading": "Chargement…",
+  "error": "Choisissez une image fixe PNG, JPEG ou WebP valide et plus petite.",
+  "fallback": "Aperçu du fond uni",
+  "settings": "Effet de verre",
+  "tint": "Teinte",
+  "light": "Claire",
+  "dark": "Sombre",
+  "blur": "Flou de l’arrière-plan",
+  "opacity": "Opacité de la teinte",
+  "saturation": "Saturation de l’arrière-plan",
+  "border": "Opacité de la bordure",
+  "radius": "Rayon des angles",
+  "reset": "Réinitialiser",
+  "copy": "Copier le CSS",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

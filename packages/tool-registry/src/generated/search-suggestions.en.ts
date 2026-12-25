@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Glassmorphism Generator",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "CSS Gradient Generator",
     slug: "css-gradient-generator",
   },

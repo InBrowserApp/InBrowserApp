@@ -1,0 +1,4 @@
+{
+  "name": "CSS 毛玻璃效果生成器",
+  "description": "使用 CSS backdrop-filter 创建毛玻璃效果。在自己的图片上调整模糊和透明度，预览纯色回退效果并复制 CSS 类。"
+}

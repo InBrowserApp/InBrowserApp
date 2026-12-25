@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל אפקט זכוכית מטושטשת ב-CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "מחולל גרדיאנטים CSS",
     slug: "css-gradient-generator",
   },

@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องมือสร้างเอฟเฟกต์กระจกฝ้าด้วย CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "ตัวสร้างไล่สี CSS",
     slug: "css-gradient-generator",
   },
