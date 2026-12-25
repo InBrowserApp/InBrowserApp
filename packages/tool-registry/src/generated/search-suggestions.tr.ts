@@ -4889,6 +4889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metin Bölücü",
+    slug: "text-splitter",
+  },
+  {
+    category: "text",
     name: "Metin İstatistikleri",
     slug: "text-statistics",
   },

@@ -4889,6 +4889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Công cụ chia văn bản",
+    slug: "text-splitter",
+  },
+  {
+    category: "text",
     name: "Thống Kê Văn Bản",
     slug: "text-statistics",
   },

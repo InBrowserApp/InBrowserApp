@@ -1,0 +1,4 @@
+{
+  "name": "Divisore di testo",
+  "description": "Dividi testi lunghi in parti per limite di caratteri. Mantieni unite le parole quando possibile, copia ogni parte o scarica file TXT numerati in ZIP."
+}

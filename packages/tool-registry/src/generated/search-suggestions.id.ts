@@ -4889,6 +4889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Pemecah Teks",
+    slug: "text-splitter",
+  },
+  {
+    category: "text",
     name: "Statistik Teks",
     slug: "text-statistics",
   },

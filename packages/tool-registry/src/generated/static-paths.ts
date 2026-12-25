@@ -89886,6 +89886,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-splitter",
+    language: "ar",
+  },
+  {
+    slug: "text-splitter",
+    language: "de",
+  },
+  {
+    slug: "text-splitter",
+    language: "en",
+  },
+  {
+    slug: "text-splitter",
+    language: "es",
+  },
+  {
+    slug: "text-splitter",
+    language: "fr",
+  },
+  {
+    slug: "text-splitter",
+    language: "he",
+  },
+  {
+    slug: "text-splitter",
+    language: "hi",
+  },
+  {
+    slug: "text-splitter",
+    language: "id",
+  },
+  {
+    slug: "text-splitter",
+    language: "it",
+  },
+  {
+    slug: "text-splitter",
+    language: "ja",
+  },
+  {
+    slug: "text-splitter",
+    language: "ko",
+  },
+  {
+    slug: "text-splitter",
+    language: "ms",
+  },
+  {
+    slug: "text-splitter",
+    language: "nl",
+  },
+  {
+    slug: "text-splitter",
+    language: "no",
+  },
+  {
+    slug: "text-splitter",
+    language: "pl",
+  },
+  {
+    slug: "text-splitter",
+    language: "pt",
+  },
+  {
+    slug: "text-splitter",
+    language: "ru",
+  },
+  {
+    slug: "text-splitter",
+    language: "sv",
+  },
+  {
+    slug: "text-splitter",
+    language: "th",
+  },
+  {
+    slug: "text-splitter",
+    language: "tr",
+  },
+  {
+    slug: "text-splitter",
+    language: "vi",
+  },
+  {
+    slug: "text-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "text-statistics",
     language: "ar",
   },
