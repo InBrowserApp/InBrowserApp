@@ -1,0 +1,20 @@
+{
+  "phone": "Número do WhatsApp",
+  "hint": "Comece com + ou 00, seguido do código do país (DDI). Você pode usar espaços, parênteses e hífens.",
+  "invalid": "Confira o código do país e o número. Use o formato internacional completo, como +1 202 555 0123, sem ramal.",
+  "message": "Mensagem pré-preenchida (opcional)",
+  "sample": "Olá! Vocês abrem aos sábados?",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "link": "Link do WhatsApp",
+  "empty": "Informe um número de telefone no formato internacional para gerar o link e o QR Code.",
+  "copy": "Copiar link",
+  "copied": "Link copiado",
+  "failed": "Não foi possível copiar o link",
+  "open": "Abrir o WhatsApp",
+  "qr": "QR Code do WhatsApp",
+  "download": "Baixar QR Code (PNG)",
+  "tooLong": "O link já pode ser copiado. Encurte a mensagem para que o link caiba em um QR Code.",
+  "qrError": "Não foi possível gerar o QR Code. Você ainda pode copiar o link.",
+  "privacy": "Qualquer pessoa com o link ou o QR Code pode ver o número e ler a mensagem. Abrir a conversa não envia a mensagem."
+}

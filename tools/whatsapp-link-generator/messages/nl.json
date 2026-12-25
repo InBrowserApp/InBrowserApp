@@ -1,0 +1,20 @@
+{
+  "phone": "WhatsApp-nummer",
+  "hint": "Begin met + of 00, gevolgd door het landnummer. Je mag spaties, haakjes en koppeltekens gebruiken.",
+  "invalid": "Controleer het landnummer en het telefoonnummer. Gebruik de volledige internationale notatie, bijvoorbeeld +1 202 555 0123, zonder toestelnummer.",
+  "message": "Vooraf ingevuld bericht (optioneel)",
+  "sample": "Hoi! Zijn jullie zaterdag open?",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "link": "WhatsApp-link",
+  "empty": "Vul een internationaal telefoonnummer in om je link en QR-code te maken.",
+  "copy": "Link kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "open": "WhatsApp openen",
+  "qr": "QR-code voor WhatsApp",
+  "download": "QR-code downloaden (PNG)",
+  "tooLong": "Je kunt de link al kopiëren. Kort het bericht in zodat de link in een QR-code past.",
+  "qrError": "Het maken van de QR-code is mislukt. Je kunt de link wel kopiëren.",
+  "privacy": "Iedereen met de link of QR-code kan het nummer en het bericht lezen. Bij het openen van de chat wordt het bericht niet automatisch verstuurd."
+}

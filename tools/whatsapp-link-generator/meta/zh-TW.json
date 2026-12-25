@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp 連結產生器",
+  "description": "輸入 WhatsApp 電話號碼，產生可直接開啟對話的 wa.me 連結與 QR Code。可預填訊息、複製聊天連結，或下載 PNG 圖檔供列印。"
+}

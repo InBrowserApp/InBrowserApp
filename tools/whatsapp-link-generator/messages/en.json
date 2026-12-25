@@ -1,0 +1,20 @@
+{
+  "phone": "WhatsApp number",
+  "hint": "Start with + or 00 and the country calling code. Spaces, parentheses and hyphens are fine.",
+  "invalid": "Check the country code and number. Use the full international format, for example +1 202 555 0123, without an extension.",
+  "message": "Prefilled message (optional)",
+  "sample": "Hi! Are you open on Saturday?",
+  "example": "Try example",
+  "clear": "Clear",
+  "link": "WhatsApp link",
+  "empty": "Enter an international phone number to generate your link and QR code.",
+  "copy": "Copy link",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "open": "Open WhatsApp",
+  "qr": "WhatsApp QR code",
+  "download": "Download QR code (PNG)",
+  "tooLong": "The link is ready to copy. Shorten the message to fit a QR code.",
+  "qrError": "Could not generate the QR code. You can still copy the link.",
+  "privacy": "Anyone with the link or QR code can read the number and message. Opening the chat does not send the message."
+}

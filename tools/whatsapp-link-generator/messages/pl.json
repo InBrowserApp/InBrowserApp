@@ -1,0 +1,20 @@
+{
+  "phone": "Numer telefonu w WhatsAppie",
+  "hint": "Zacznij od + lub 00 i podaj numer kierunkowy kraju. Możesz używać spacji, nawiasów i łączników.",
+  "invalid": "Sprawdź numer kierunkowy kraju i numer telefonu. Podaj pełny numer w formacie międzynarodowym, np. +1 202 555 0123, bez numeru wewnętrznego.",
+  "message": "Gotowa treść wiadomości (opcjonalnie)",
+  "sample": "Dzień dobry! Czy w sobotę macie otwarte?",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "link": "Link do WhatsAppa",
+  "empty": "Wpisz numer telefonu w formacie międzynarodowym, aby wygenerować link i kod QR.",
+  "copy": "Kopiuj link",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować linku",
+  "open": "Otwórz WhatsApp",
+  "qr": "Kod QR do WhatsAppa",
+  "download": "Pobierz kod QR (PNG)",
+  "tooLong": "Link jest gotowy do skopiowania. Skróć wiadomość, aby link zmieścił się w kodzie QR.",
+  "qrError": "Nie udało się wygenerować kodu QR. Nadal możesz skopiować link.",
+  "privacy": "Każdy, kto ma link lub kod QR, może odczytać numer i treść wiadomości. Otwarcie czatu nie powoduje wysłania wiadomości."
+}

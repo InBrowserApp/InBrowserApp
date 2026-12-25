@@ -149828,6 +149828,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["archive-viewer", "email-viewer"],
   },
   {
+    slug: "whatsapp-link-generator",
+    category: "web",
+    icon: "messages-square",
+    tags: [
+      "WhatsApp link generator",
+      "click to chat",
+      "wa.me",
+      "WhatsApp QR code",
+      "prefilled message",
+      "WhatsApp Business",
+      "chat link",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد روابط واتساب",
+        description:
+          "أنشئ رابط wa.me مباشرًا ورمز QR لرقمك على واتساب. أضف رسالة جاهزة إن شئت، ثم انسخ رابط الدردشة أو نزّل رمز QR بصيغة PNG للطباعة.",
+      },
+      de: {
+        name: "WhatsApp-Link-Generator",
+        description:
+          "Erstelle einen direkten wa.me-Link und einen QR-Code für deine WhatsApp-Nummer. Füge bei Bedarf eine vorausgefüllte Nachricht hinzu, kopiere den Chat-Link oder lade den QR-Code als PNG zum Drucken herunter.",
+      },
+      en: {
+        name: "WhatsApp Link Generator",
+        description:
+          "Create a direct wa.me link and QR code for your WhatsApp number. Add an optional prefilled message, copy the chat link or download a PNG for print.",
+      },
+      es: {
+        name: "Generador de enlaces de WhatsApp",
+        description:
+          "Crea un enlace directo de wa.me y un código QR para tu número de WhatsApp. Añade un mensaje predefinido si quieres, copia el enlace del chat o descarga el código QR en PNG para imprimirlo.",
+      },
+      fr: {
+        name: "Générateur de liens WhatsApp",
+        description:
+          "Créez un lien direct wa.me et un code QR pour votre numéro WhatsApp. Ajoutez un message prérempli si vous le souhaitez, puis copiez le lien ou téléchargez le code QR au format PNG pour l’imprimer.",
+      },
+      he: {
+        name: "מחולל קישורים ל־WhatsApp",
+        description:
+          "צרו קישור ישיר מסוג wa.me וקוד QR לפתיחת צ׳אט עם מספר ה־WhatsApp שלכם. אפשר להוסיף הודעה מוכנה מראש, להעתיק את הקישור לצ׳אט או להוריד את הקוד כקובץ PNG להדפסה.",
+      },
+      hi: {
+        name: "WhatsApp लिंक जनरेटर",
+        description:
+          "अपने WhatsApp नंबर पर सीधे चैट शुरू करने के लिए wa.me लिंक और QR कोड बनाएँ। चाहें तो पहले से लिखा मैसेज जोड़ें। चैट लिंक कॉपी करें या प्रिंट के लिए QR कोड की PNG फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Link WhatsApp",
+        description:
+          "Buat link wa.me dan kode QR untuk langsung membuka chat ke nomor WhatsApp Anda. Tambahkan draf pesan jika perlu, lalu salin link atau unduh kode QR dalam format PNG untuk dicetak.",
+      },
+      it: {
+        name: "Generatore di link WhatsApp",
+        description:
+          "Crea un link diretto wa.me e un codice QR per il tuo numero WhatsApp. Puoi aggiungere un messaggio precompilato, copiare il link alla chat o scaricare il codice QR in formato PNG per la stampa.",
+      },
+      ja: {
+        name: "WhatsAppリンク作成ツール",
+        description:
+          "WhatsAppの登録電話番号から、チャットを直接開けるwa.meリンクとQRコードを作成します。メッセージの下書きも設定でき、リンクのコピーや印刷用QRコードのPNG保存ができます。",
+      },
+      ko: {
+        name: "WhatsApp 링크 생성기",
+        description:
+          "내 WhatsApp 번호로 바로 채팅을 시작할 수 있는 wa.me 링크와 QR 코드를 만드세요. 채팅창에 미리 표시할 메시지를 추가하고 링크를 복사하거나 인쇄용 PNG를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pautan WhatsApp",
+        description:
+          "Cipta pautan terus wa.me dan kod QR untuk nombor WhatsApp anda. Tambah draf mesej jika mahu, salin pautan sembang atau muat turun kod QR dalam format PNG untuk dicetak.",
+      },
+      nl: {
+        name: "WhatsApp-link maken",
+        description:
+          "Maak een directe wa.me-link en een QR-code voor je WhatsApp-nummer. Vul eventueel alvast een bericht in, kopieer de chatlink of download de QR-code als PNG voor drukwerk.",
+      },
+      no: {
+        name: "Lag en WhatsApp-lenke",
+        description:
+          "Lag en direkte wa.me-lenke og en QR-kode til WhatsApp-nummeret ditt. Legg til en forhåndsutfylt melding om du vil, kopier chattelenken eller last ned QR-koden som PNG for utskrift.",
+      },
+      pl: {
+        name: "Generator linków do WhatsAppa",
+        description:
+          "Utwórz link wa.me i kod QR, które prowadzą bezpośrednio do czatu z Tobą w WhatsAppie. Dodaj opcjonalną treść wiadomości, skopiuj link lub pobierz kod QR w formacie PNG do druku.",
+      },
+      pt: {
+        name: "Gerador de links do WhatsApp",
+        description:
+          "Crie um link direto wa.me e um QR Code para seu número do WhatsApp. Se quiser, inclua uma mensagem pré-preenchida. Copie o link da conversa ou baixe o QR Code em PNG para imprimir.",
+      },
+      ru: {
+        name: "Генератор ссылок на WhatsApp",
+        description:
+          "Создайте прямую ссылку wa.me и QR-код для чата в WhatsApp по вашему номеру телефона. При желании добавьте текст первого сообщения. Скопируйте ссылку или скачайте QR-код в формате PNG для печати.",
+      },
+      sv: {
+        name: "Skapa en WhatsApp-länk",
+        description:
+          "Skapa en direktlänk via wa.me och en QR-kod till ditt WhatsApp-nummer. Lägg till ett förifyllt meddelande om du vill. Kopiera chattlänken eller ladda ner en PNG-fil för utskrift.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลิงก์ WhatsApp",
+        description:
+          "สร้างลิงก์ wa.me และ QR Code สำหรับคลิกเพื่อแชทกับเบอร์ WhatsApp ของคุณโดยตรง เพิ่มข้อความที่กรอกไว้ล่วงหน้าได้ แล้วคัดลอกลิงก์แชทหรือดาวน์โหลดไฟล์ PNG สำหรับพิมพ์",
+      },
+      tr: {
+        name: "WhatsApp Link Oluşturucu",
+        description:
+          "WhatsApp numaranızla doğrudan sohbet başlatan bir wa.me bağlantısı ve QR kodu oluşturun. İsterseniz hazır mesaj ekleyin. Sohbet bağlantısını kopyalayın veya baskı için QR kodunu PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo liên kết WhatsApp",
+        description:
+          "Tạo liên kết wa.me và mã QR để mở cuộc trò chuyện trực tiếp với số WhatsApp của bạn. Thêm tin nhắn điền sẵn nếu muốn, sao chép liên kết hoặc tải mã QR dạng PNG để in.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 链接生成器",
+        description:
+          "用 WhatsApp 号码生成可直接打开聊天的 wa.me 链接和二维码。可预填消息、复制聊天链接，或下载 PNG 格式的二维码用于打印。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 連結產生器",
+        description:
+          "輸入 WhatsApp 電話號碼，產生可直接開啟對話的 wa.me 連結與 QR Code。可預填訊息、複製聊天連結，或下載 PNG 圖檔供列印。",
+      },
+    },
+    relatedGroups: ["urls", "qr-code"],
+    relatedTools: [
+      "qr-code-generator",
+      "mailto-link-generator",
+      "vcard-generator",
+      "whatsapp-chat-viewer",
+    ],
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -304353,6 +304491,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["chat-transcripts"],
     relatedTools: ["archive-viewer", "email-viewer"],
+  },
+  "whatsapp-link-generator": {
+    slug: "whatsapp-link-generator",
+    category: "web",
+    icon: "messages-square",
+    tags: [
+      "WhatsApp link generator",
+      "click to chat",
+      "wa.me",
+      "WhatsApp QR code",
+      "prefilled message",
+      "WhatsApp Business",
+      "chat link",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد روابط واتساب",
+        description:
+          "أنشئ رابط wa.me مباشرًا ورمز QR لرقمك على واتساب. أضف رسالة جاهزة إن شئت، ثم انسخ رابط الدردشة أو نزّل رمز QR بصيغة PNG للطباعة.",
+      },
+      de: {
+        name: "WhatsApp-Link-Generator",
+        description:
+          "Erstelle einen direkten wa.me-Link und einen QR-Code für deine WhatsApp-Nummer. Füge bei Bedarf eine vorausgefüllte Nachricht hinzu, kopiere den Chat-Link oder lade den QR-Code als PNG zum Drucken herunter.",
+      },
+      en: {
+        name: "WhatsApp Link Generator",
+        description:
+          "Create a direct wa.me link and QR code for your WhatsApp number. Add an optional prefilled message, copy the chat link or download a PNG for print.",
+      },
+      es: {
+        name: "Generador de enlaces de WhatsApp",
+        description:
+          "Crea un enlace directo de wa.me y un código QR para tu número de WhatsApp. Añade un mensaje predefinido si quieres, copia el enlace del chat o descarga el código QR en PNG para imprimirlo.",
+      },
+      fr: {
+        name: "Générateur de liens WhatsApp",
+        description:
+          "Créez un lien direct wa.me et un code QR pour votre numéro WhatsApp. Ajoutez un message prérempli si vous le souhaitez, puis copiez le lien ou téléchargez le code QR au format PNG pour l’imprimer.",
+      },
+      he: {
+        name: "מחולל קישורים ל־WhatsApp",
+        description:
+          "צרו קישור ישיר מסוג wa.me וקוד QR לפתיחת צ׳אט עם מספר ה־WhatsApp שלכם. אפשר להוסיף הודעה מוכנה מראש, להעתיק את הקישור לצ׳אט או להוריד את הקוד כקובץ PNG להדפסה.",
+      },
+      hi: {
+        name: "WhatsApp लिंक जनरेटर",
+        description:
+          "अपने WhatsApp नंबर पर सीधे चैट शुरू करने के लिए wa.me लिंक और QR कोड बनाएँ। चाहें तो पहले से लिखा मैसेज जोड़ें। चैट लिंक कॉपी करें या प्रिंट के लिए QR कोड की PNG फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Link WhatsApp",
+        description:
+          "Buat link wa.me dan kode QR untuk langsung membuka chat ke nomor WhatsApp Anda. Tambahkan draf pesan jika perlu, lalu salin link atau unduh kode QR dalam format PNG untuk dicetak.",
+      },
+      it: {
+        name: "Generatore di link WhatsApp",
+        description:
+          "Crea un link diretto wa.me e un codice QR per il tuo numero WhatsApp. Puoi aggiungere un messaggio precompilato, copiare il link alla chat o scaricare il codice QR in formato PNG per la stampa.",
+      },
+      ja: {
+        name: "WhatsAppリンク作成ツール",
+        description:
+          "WhatsAppの登録電話番号から、チャットを直接開けるwa.meリンクとQRコードを作成します。メッセージの下書きも設定でき、リンクのコピーや印刷用QRコードのPNG保存ができます。",
+      },
+      ko: {
+        name: "WhatsApp 링크 생성기",
+        description:
+          "내 WhatsApp 번호로 바로 채팅을 시작할 수 있는 wa.me 링크와 QR 코드를 만드세요. 채팅창에 미리 표시할 메시지를 추가하고 링크를 복사하거나 인쇄용 PNG를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pautan WhatsApp",
+        description:
+          "Cipta pautan terus wa.me dan kod QR untuk nombor WhatsApp anda. Tambah draf mesej jika mahu, salin pautan sembang atau muat turun kod QR dalam format PNG untuk dicetak.",
+      },
+      nl: {
+        name: "WhatsApp-link maken",
+        description:
+          "Maak een directe wa.me-link en een QR-code voor je WhatsApp-nummer. Vul eventueel alvast een bericht in, kopieer de chatlink of download de QR-code als PNG voor drukwerk.",
+      },
+      no: {
+        name: "Lag en WhatsApp-lenke",
+        description:
+          "Lag en direkte wa.me-lenke og en QR-kode til WhatsApp-nummeret ditt. Legg til en forhåndsutfylt melding om du vil, kopier chattelenken eller last ned QR-koden som PNG for utskrift.",
+      },
+      pl: {
+        name: "Generator linków do WhatsAppa",
+        description:
+          "Utwórz link wa.me i kod QR, które prowadzą bezpośrednio do czatu z Tobą w WhatsAppie. Dodaj opcjonalną treść wiadomości, skopiuj link lub pobierz kod QR w formacie PNG do druku.",
+      },
+      pt: {
+        name: "Gerador de links do WhatsApp",
+        description:
+          "Crie um link direto wa.me e um QR Code para seu número do WhatsApp. Se quiser, inclua uma mensagem pré-preenchida. Copie o link da conversa ou baixe o QR Code em PNG para imprimir.",
+      },
+      ru: {
+        name: "Генератор ссылок на WhatsApp",
+        description:
+          "Создайте прямую ссылку wa.me и QR-код для чата в WhatsApp по вашему номеру телефона. При желании добавьте текст первого сообщения. Скопируйте ссылку или скачайте QR-код в формате PNG для печати.",
+      },
+      sv: {
+        name: "Skapa en WhatsApp-länk",
+        description:
+          "Skapa en direktlänk via wa.me och en QR-kod till ditt WhatsApp-nummer. Lägg till ett förifyllt meddelande om du vill. Kopiera chattlänken eller ladda ner en PNG-fil för utskrift.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลิงก์ WhatsApp",
+        description:
+          "สร้างลิงก์ wa.me และ QR Code สำหรับคลิกเพื่อแชทกับเบอร์ WhatsApp ของคุณโดยตรง เพิ่มข้อความที่กรอกไว้ล่วงหน้าได้ แล้วคัดลอกลิงก์แชทหรือดาวน์โหลดไฟล์ PNG สำหรับพิมพ์",
+      },
+      tr: {
+        name: "WhatsApp Link Oluşturucu",
+        description:
+          "WhatsApp numaranızla doğrudan sohbet başlatan bir wa.me bağlantısı ve QR kodu oluşturun. İsterseniz hazır mesaj ekleyin. Sohbet bağlantısını kopyalayın veya baskı için QR kodunu PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo liên kết WhatsApp",
+        description:
+          "Tạo liên kết wa.me và mã QR để mở cuộc trò chuyện trực tiếp với số WhatsApp của bạn. Thêm tin nhắn điền sẵn nếu muốn, sao chép liên kết hoặc tải mã QR dạng PNG để in.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 链接生成器",
+        description:
+          "用 WhatsApp 号码生成可直接打开聊天的 wa.me 链接和二维码。可预填消息、复制聊天链接，或下载 PNG 格式的二维码用于打印。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 連結產生器",
+        description:
+          "輸入 WhatsApp 電話號碼，產生可直接開啟對話的 wa.me 連結與 QR Code。可預填訊息、複製聊天連結，或下載 PNG 圖檔供列印。",
+      },
+    },
+    relatedGroups: ["urls", "qr-code"],
+    relatedTools: [
+      "qr-code-generator",
+      "mailto-link-generator",
+      "vcard-generator",
+      "whatsapp-chat-viewer",
+    ],
   },
   "whirlpool-hash-text-or-file": {
     slug: "whirlpool-hash-text-or-file",

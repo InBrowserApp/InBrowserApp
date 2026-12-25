@@ -1,0 +1,20 @@
+{
+  "phone": "Numéro WhatsApp",
+  "hint": "Commencez par + ou 00, puis indiquez l’indicatif du pays. Les espaces, les parenthèses et les traits d’union sont acceptés.",
+  "invalid": "Vérifiez l’indicatif du pays et le numéro. Utilisez le format international complet, par exemple +1 202 555 0123, sans numéro de poste.",
+  "message": "Message prérempli (facultatif)",
+  "sample": "Bonjour ! Êtes-vous ouverts le samedi ?",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "link": "Lien WhatsApp",
+  "empty": "Saisissez un numéro de téléphone au format international pour générer votre lien et votre code QR.",
+  "copy": "Copier le lien",
+  "copied": "Lien copié",
+  "failed": "Échec de la copie",
+  "open": "Ouvrir WhatsApp",
+  "qr": "Code QR WhatsApp",
+  "download": "Télécharger le code QR (PNG)",
+  "tooLong": "Le lien est prêt à être copié. Raccourcissez le message pour qu’il tienne dans un code QR.",
+  "qrError": "Impossible de générer le code QR. Vous pouvez toujours copier le lien.",
+  "privacy": "Toute personne disposant du lien ou du code QR peut lire le numéro et le message. L’ouverture de la discussion n’envoie pas le message."
+}

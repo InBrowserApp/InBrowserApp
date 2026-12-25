@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp 链接生成器",
+  "description": "用 WhatsApp 号码生成可直接打开聊天的 wa.me 链接和二维码。可预填消息、复制聊天链接，或下载 PNG 格式的二维码用于打印。"
+}

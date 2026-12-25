@@ -1,0 +1,20 @@
+{
+  "phone": "Nombor WhatsApp",
+  "hint": "Mulakan dengan + atau 00 diikuti kod negara. Anda boleh menggunakan ruang, tanda kurung dan tanda sempang.",
+  "invalid": "Semak kod negara dan nombor telefon. Gunakan format antarabangsa penuh, contohnya +1 202 555 0123, tanpa nombor sambungan.",
+  "message": "Draf mesej (pilihan)",
+  "sample": "Hai! Kedai buka hari Sabtu?",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "link": "Pautan WhatsApp",
+  "empty": "Masukkan nombor telefon dalam format antarabangsa untuk menjana pautan dan kod QR anda.",
+  "copy": "Salin pautan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "open": "Buka WhatsApp",
+  "qr": "Kod QR WhatsApp",
+  "download": "Muat turun kod QR (PNG)",
+  "tooLong": "Pautan sudah boleh disalin. Pendekkan mesej supaya muat dalam kod QR.",
+  "qrError": "Kod QR tidak dapat dijana. Anda masih boleh menyalin pautan.",
+  "privacy": "Sesiapa yang mempunyai pautan atau kod QR boleh membaca nombor dan mesej. Mesej tidak dihantar secara automatik apabila sembang dibuka."
+}
