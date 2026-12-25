@@ -2904,6 +2904,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON till SQL INSERT",
+    slug: "json-to-sql-insert-converter",
+  },
+  {
+    category: "json",
     name: "JSON → TOML-omvandlare",
     slug: "json-to-toml-converter",
   },

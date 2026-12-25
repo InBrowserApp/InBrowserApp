@@ -53362,6 +53362,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-sql-insert-converter",
+    language: "ar",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "de",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "en",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "es",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "fr",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "he",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "hi",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "id",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "it",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "ja",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "ko",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "ms",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "nl",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "no",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "pl",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "pt",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "ru",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "sv",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "th",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "tr",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "vi",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-sql-insert-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-toml-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Convertir JSON a SQL INSERT",
+  "description": "Convierte un objeto o matriz JSON en sentencias SQL INSERT para PostgreSQL o SQLite. Previsualiza, copia o descarga un archivo .sql localmente."
+}

@@ -2904,6 +2904,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 转 SQL INSERT 转换器",
+    slug: "json-to-sql-insert-converter",
+  },
+  {
+    category: "json",
     name: "JSON 转 TOML 转换器",
     slug: "json-to-toml-converter",
   },

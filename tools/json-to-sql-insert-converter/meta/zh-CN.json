@@ -1,0 +1,4 @@
+{
+  "name": "JSON 转 SQL INSERT 转换器",
+  "description": "将 JSON 对象或数组转换为 PostgreSQL 或 SQLite 的 SQL INSERT 语句。在浏览器中本地预览、复制或下载 .sql 文件。"
+}

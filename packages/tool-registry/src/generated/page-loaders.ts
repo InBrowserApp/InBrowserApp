@@ -716,6 +716,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-markdown-table-converter": () =>
     import("@tool/json-to-markdown-table-converter/page"),
   "json-to-pydantic": () => import("@tool/json-to-pydantic/page"),
+  "json-to-sql-insert-converter": () =>
+    import("@tool/json-to-sql-insert-converter/page"),
   "json-to-toml-converter": () => import("@tool/json-to-toml-converter/page"),
   "json-to-typescript-zod": () => import("@tool/json-to-typescript-zod/page"),
   "json-to-xml-converter": () => import("@tool/json-to-xml-converter/page"),

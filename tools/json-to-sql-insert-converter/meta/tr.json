@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan SQL INSERT’e Dönüştürücü",
+  "description": "JSON nesnesini veya dizisini PostgreSQL ya da SQLite için SQL INSERT ifadelerine dönüştürün. .sql dosyasını yerel önizleyin, kopyalayın veya indirin."
+}
