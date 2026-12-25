@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "time",
+    name: "Калькулятор дня года",
+    slug: "day-of-year-calculator",
+  },
+  {
     category: "developer",
     name: "Лаборатория цепей постоянного тока",
     slug: "dc-circuit-lab",

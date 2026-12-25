@@ -1,0 +1,15 @@
+{
+  "date": "Kalenderdatum",
+  "today": "Vandaag",
+  "ordinal": "Ordinale datum",
+  "hint": "Vul een jaar en dagnummer in, bijvoorbeeld 2024-060 of 2024060.",
+  "invalidDate": "Kies een geldige datum in de jaren 0001–9999.",
+  "invalidCode": "Vul een jaartal van vier cijfers (0001–9999) en een dag van 001 tot 365 in, of 366 in een schrikkeljaar.",
+  "common": "Dit jaar heeft 365 dagen. Vul een dag van 001 tot 365 in.",
+  "day": "Dag van het jaar",
+  "left": "Resterende dagen in het jaar",
+  "empty": "Kies een datum of vul een ordinale datum in.",
+  "copy": "Ordinale datum kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

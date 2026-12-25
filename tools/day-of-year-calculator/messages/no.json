@@ -1,0 +1,15 @@
+{
+  "date": "Kalenderdato",
+  "today": "I dag",
+  "ordinal": "Dagnummerdato",
+  "hint": "Skriv inn år og dagnummer, for eksempel 2024-060 eller 2024060.",
+  "invalidDate": "Velg en gyldig dato i årene 0001–9999.",
+  "invalidCode": "Skriv inn et firesifret år (0001–9999) og en dag fra 001 til 365, eller 366 i et skuddår.",
+  "common": "Dette året har 365 dager. Skriv inn en dag fra 001 til 365.",
+  "day": "Dag i året",
+  "left": "Dager igjen av året",
+  "empty": "Velg en dato eller skriv inn en dagnummerdato.",
+  "copy": "Kopier dagnummerdato",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

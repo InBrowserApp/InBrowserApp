@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del giorno dell’anno",
+  "description": "Trova il numero del giorno e i giorni rimasti nell’anno. Converti una data in data ordinale ISO o cerca la data corrispondente a un numero come 2024-060."
+}

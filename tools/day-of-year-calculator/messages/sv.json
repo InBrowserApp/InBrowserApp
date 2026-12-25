@@ -1,0 +1,15 @@
+{
+  "date": "Kalenderdatum",
+  "today": "I dag",
+  "ordinal": "Ordinaldatum",
+  "hint": "Ange ett år och dagnummer, till exempel 2024-060 eller 2024060.",
+  "invalidDate": "Välj ett giltigt datum under åren 0001–9999.",
+  "invalidCode": "Ange ett fyrsiffrigt år (0001–9999) och en dag från 001 till 365, eller 366 under ett skottår.",
+  "common": "Det här året har 365 dagar. Ange en dag från 001 till 365.",
+  "day": "Dag på året",
+  "left": "Dagar kvar av året",
+  "empty": "Välj ett datum eller ange ett ordinaldatum.",
+  "copy": "Kopiera ordinaldatum",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}
