@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "Tính số hộp ván sàn",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "Trình xem ảnh đĩa mềm",
     slug: "floppy-disk-image-viewer",

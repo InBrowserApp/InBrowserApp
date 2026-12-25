@@ -31742,6 +31742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flooring-calculator",
+    language: "ar",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "de",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "en",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "es",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "fr",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "he",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "hi",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "id",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "it",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ja",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ko",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ms",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "nl",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "no",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "pl",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "pt",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ru",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "sv",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "th",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "tr",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "vi",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "floppy-disk-image-viewer",
     language: "ar",
   },

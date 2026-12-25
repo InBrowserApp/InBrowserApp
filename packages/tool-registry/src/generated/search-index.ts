@@ -44829,6 +44829,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "flooring-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "flooring calculator",
+      "laminate",
+      "vinyl plank",
+      "hardwood",
+      "floor area",
+      "boxes",
+      "flooring cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كميات الباركيه والأرضيات",
+        description:
+          "احسب عدد كراتين الباركيه أو ألواح الفينيل أو الخشب التي تحتاجها. اجمع مساحات الغرف وأضف نسبة الهدر عند القص لمعرفة تكلفة شراء كراتين كاملة.",
+      },
+      de: {
+        name: "Bodenbelagsrechner",
+        description:
+          "Berechne, wie viele Pakete Laminat, Vinyl oder Parkett du für deine Räume brauchst. Berücksichtige den Verschnitt und ermittle die Kosten für ganze Pakete.",
+      },
+      en: {
+        name: "Flooring Calculator",
+        description:
+          "Calculate how many boxes of laminate, vinyl plank or wood flooring to buy. Combine room areas, allow for cutting waste and estimate the cost of whole boxes.",
+      },
+      es: {
+        name: "Calculadora de suelo laminado, vinílico y de madera",
+        description:
+          "Calcula cuántas cajas de suelo necesitas para una o varias habitaciones. Añade un margen para los recortes y estima el coste de las cajas completas.",
+      },
+      fr: {
+        name: "Calculateur de parquet, stratifié et vinyle",
+        description:
+          "Calculez le nombre de paquets à acheter pour une ou plusieurs pièces. Prévoyez une marge pour les découpes et estimez le coût des paquets entiers.",
+      },
+      he: {
+        name: "מחשבון כמות פרקט",
+        description:
+          "חשבו כמה חבילות של פרקט למינציה, ויניל או עץ צריך לקנות. חברו את שטחי החדרים, הוסיפו פחת לחיתוכים ובדקו כמה יעלו החבילות השלמות.",
+      },
+      hi: {
+        name: "फ़्लोरिंग कैलकुलेटर",
+        description:
+          "लैमिनेट, विनाइल प्लैंक या लकड़ी का फ़र्श बिछाने के लिए कितने बॉक्स खरीदें? सभी कमरों का क्षेत्रफल जोड़ें, कटाई की बर्बादी का हिसाब लगाएँ और पूरे बॉक्स की कीमत से सामग्री का खर्च जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Lantai",
+        description:
+          "Hitung berapa dus lantai laminasi, vinil, atau parket yang perlu dibeli. Jumlahkan luas ruangan, tambahkan cadangan untuk potongan, lalu perkirakan total biaya bahan untuk pembelian per dus.",
+      },
+      it: {
+        name: "Calcolatore per pavimenti",
+        description:
+          "Calcola quante confezioni di laminato, vinile o parquet acquistare per una o più stanze. Considera lo sfrido di posa e stima il costo delle confezioni intere.",
+      },
+      ja: {
+        name: "フローリングの必要箱数計算",
+        description:
+          "部屋ごとの寸法または床の総面積から、フローリングや塩ビタイルの必要箱数を計算します。1箱で張れる面積とカットロスを指定し、箱単位で購入した場合の材料費も見積もれます。",
+      },
+      ko: {
+        name: "마루 수량 계산기",
+        description:
+          "방마다 가로와 세로를 입력하거나 전체 바닥 면적을 입력하세요. 한 상자로 시공할 수 있는 면적과 재단 손실률을 반영해 마루나 데코타일을 몇 상자 사야 하는지, 자재비는 얼마인지 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Lantai",
+        description:
+          "Kira bilangan kotak lantai lamina, vinil atau kayu yang perlu dibeli. Jumlahkan keluasan bilik, ambil kira lebihan untuk potongan dan anggarkan kos bahan mengikut kotak.",
+      },
+      nl: {
+        name: "Vloercalculator",
+        description:
+          "Bereken hoeveel pakken laminaat, pvc of parket je nodig hebt. Combineer kamers, tel snijverlies mee en bereken de kosten van hele pakken.",
+      },
+      no: {
+        name: "Gulvkalkulator",
+        description:
+          "Regn ut hvor mange pakker laminatgulv, vinylgulv eller parkett du trenger. Legg sammen flere rom, ta høyde for kapp og beregn prisen for hele pakker.",
+      },
+      pl: {
+        name: "Kalkulator paneli podłogowych",
+        description:
+          "Oblicz, ile paczek paneli laminowanych, winylowych lub desek podłogowych kupić. Zsumuj powierzchnie pomieszczeń, dolicz zapas na docinki i sprawdź koszt pełnych paczek.",
+      },
+      pt: {
+        name: "Calculadora de piso laminado, vinílico e de madeira",
+        description:
+          "Calcule quantas caixas de piso comprar para um ou mais ambientes. Inclua uma margem para perdas nos recortes e estime o custo das caixas inteiras.",
+      },
+      ru: {
+        name: "Калькулятор ламината и паркета",
+        description:
+          "Рассчитайте, сколько упаковок ламината, виниловых планок или паркетной доски купить. Сложите площади комнат, учтите запас на подрезку и узнайте стоимость целых упаковок.",
+      },
+      sv: {
+        name: "Golvkalkylator",
+        description:
+          "Räkna ut hur många paket laminatgolv, vinylgolv eller parkett du behöver. Lägg ihop flera rum, räkna med spill och se vad hela paket kostar.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนกล่องวัสดุปูพื้น",
+        description:
+          "คำนวณว่าต้องซื้อพื้นลามิเนต พื้นไวนิล หรือพื้นไม้กี่กล่องจากพื้นที่รวมของแต่ละห้อง เผื่อเศษจากการตัดและประเมินค่าวัสดุตามจำนวนเต็มกล่อง",
+      },
+      tr: {
+        name: "Parke Hesaplama",
+        description:
+          "Laminat, vinil veya ahşap parke için kaç paket gerektiğini hesaplayın. Oda alanlarını toplayın, fire payını ekleyin ve tam paketlerin toplam maliyetini görün.",
+      },
+      vi: {
+        name: "Tính số hộp ván sàn",
+        description:
+          "Tính số hộp sàn gỗ công nghiệp, sàn nhựa hoặc sàn gỗ tự nhiên cần mua. Cộng diện tích các phòng, tính hao hụt khi cắt và ước tính tiền vật liệu theo hộp nguyên.",
+      },
+      "zh-CN": {
+        name: "地板用量计算器",
+        description:
+          "输入各房间的尺寸或总面积，根据每箱铺装面积和裁切损耗，算出强化地板、PVC 地板或实木地板需要买多少箱，并估算整箱购买的材料费。",
+      },
+      "zh-TW": {
+        name: "地板用量計算機",
+        description:
+          "輸入各房間的長寬或總面積，依每箱可鋪面積和裁切耗損率，計算超耐磨木地板、塑膠地板或實木地板的購買箱數與材料費。",
+      },
+    },
+  },
+  {
     slug: "floppy-disk-image-viewer",
     category: "developer",
     icon: "save",

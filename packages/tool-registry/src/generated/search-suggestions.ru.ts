@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "Калькулятор ламината и паркета",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "Просмотр образов дискет",
     slug: "floppy-disk-image-viewer",

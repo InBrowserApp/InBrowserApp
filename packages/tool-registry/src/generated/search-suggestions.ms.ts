@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "Kalkulator Keperluan Lantai",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "Pemapar Imej Cakera Liut",
     slug: "floppy-disk-image-viewer",
