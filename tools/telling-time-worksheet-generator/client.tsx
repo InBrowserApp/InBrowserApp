@@ -31,6 +31,7 @@ export default function TellingTimeWorksheetGenerator({
     setAnswers(false)
     setRevision((n) => n + 1)
   }
+  const times = questions.map(clock)
   function sheet(show: boolean) {
     return (
       <section className="telling-sheet">
@@ -43,8 +44,7 @@ export default function TellingTimeWorksheetGenerator({
           <span>{m.date}</span>
         </div>
         <ol>
-          {questions.map((value, i) => {
-            const time = clock(value)
+          {times.map((time, i) => {
             return (
               <li key={i}>
                 <span>{i + 1}.</span>
@@ -64,7 +64,7 @@ export default function TellingTimeWorksheetGenerator({
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
     >
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
-        <div className="grid min-w-0 items-end gap-3 sm:grid-cols-3">
+        <div className="grid min-w-0 items-end gap-3 md:grid-cols-3">
           <label className="grid min-w-0 gap-1.5 text-sm font-medium">
             {m.mode}
             <select
@@ -158,7 +158,7 @@ export default function TellingTimeWorksheetGenerator({
         </>
       )}
       <div role="status" className="sr-only">
-        {enabled && revision > 0 && <span key={revision}>{m.changed}</span>}
+        {revision > 0 && <span key={revision}>{m.changed}</span>}
       </div>
     </fieldset>
   )
