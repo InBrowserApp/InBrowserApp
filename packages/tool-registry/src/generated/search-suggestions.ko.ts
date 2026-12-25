@@ -3068,6 +3068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mac-to-ipv6-eui-64-converter",
   },
   {
+    category: "math",
+    name: "탄단지 칼로리 계산기",
+    slug: "macros-to-calories-calculator",
+  },
+  {
     category: "network",
     name: "마그넷 링크 뷰어",
     slug: "magnet-link-viewer",

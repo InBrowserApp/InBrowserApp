@@ -1,0 +1,19 @@
+{
+  "input": "Makro besinler",
+  "carbs": "Karbonhidrat",
+  "protein": "Protein",
+  "fat": "Yağ",
+  "servings": "Porsiyon sayısı",
+  "total": "Toplam kalori",
+  "portion": "Porsiyon başına",
+  "breakdown": "Toplam kalorideki pay",
+  "hint": "Gram değerlerini miktarın tamamı için girin. Boş alanlar sıfır sayılır.",
+  "invalid": "Sıfır veya daha büyük bir gram değeri girin.",
+  "countError": "Sıfırdan büyük bir tam sayı olarak porsiyon sayısını girin.",
+  "empty": "En az bir besin miktarı ve porsiyon sayısını girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

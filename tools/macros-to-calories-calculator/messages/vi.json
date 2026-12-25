@@ -1,0 +1,19 @@
+{
+  "input": "Chất đa lượng",
+  "carbs": "Carbohydrate",
+  "protein": "Protein",
+  "fat": "Chất béo",
+  "servings": "Số khẩu phần",
+  "total": "Tổng calo",
+  "portion": "Mỗi khẩu phần",
+  "breakdown": "Tỷ lệ tổng calo",
+  "hint": "Nhập số gam cho toàn bộ mẻ. Ô chất dinh dưỡng để trống được tính là 0.",
+  "invalid": "Nhập số gam lớn hơn hoặc bằng 0.",
+  "countError": "Nhập số khẩu phần là số nguyên lớn hơn 0.",
+  "empty": "Nhập lượng của ít nhất một chất dinh dưỡng và số khẩu phần.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

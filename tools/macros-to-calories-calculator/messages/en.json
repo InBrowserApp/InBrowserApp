@@ -1,0 +1,19 @@
+{
+  "input": "Macronutrients",
+  "carbs": "Carbohydrate",
+  "protein": "Protein",
+  "fat": "Fat",
+  "servings": "Number of servings",
+  "total": "Total calories",
+  "portion": "Per serving",
+  "breakdown": "Share of total calories",
+  "hint": "Use grams for the entire batch. Blank nutrient fields count as zero.",
+  "invalid": "Enter grams as a number of zero or more.",
+  "countError": "Enter a whole number of servings greater than zero.",
+  "empty": "Enter at least one nutrient amount and the number of servings.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

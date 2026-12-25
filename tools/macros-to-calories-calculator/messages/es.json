@@ -1,0 +1,19 @@
+{
+  "input": "Macronutrientes",
+  "carbs": "Carbohidratos",
+  "protein": "Proteínas",
+  "fat": "Grasas",
+  "servings": "Número de porciones",
+  "total": "Calorías totales",
+  "portion": "Por porción",
+  "breakdown": "Porcentaje de calorías totales",
+  "hint": "Usa los gramos de toda la preparación. Los campos vacíos cuentan como cero.",
+  "invalid": "Introduce los gramos como un número igual o mayor que cero.",
+  "countError": "Introduce un número entero de porciones mayor que cero.",
+  "empty": "Introduce al menos una cantidad de nutrientes y el número de porciones.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

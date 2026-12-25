@@ -1,0 +1,19 @@
+{
+  "input": "Macronutriënten",
+  "carbs": "Koolhydraten",
+  "protein": "Eiwitten",
+  "fat": "Vetten",
+  "servings": "Aantal porties",
+  "total": "Totaal aantal calorieën",
+  "portion": "Per portie",
+  "breakdown": "Aandeel van de totale calorieën",
+  "hint": "Gebruik grammen voor de hele bereiding. Lege voedingsstofvelden tellen als nul.",
+  "invalid": "Vul het aantal gram in als een getal van nul of hoger.",
+  "countError": "Vul een geheel aantal porties groter dan nul in.",
+  "empty": "Vul minstens één hoeveelheid voedingsstoffen en het aantal porties in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -3068,6 +3068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mac-to-ipv6-eui-64-converter",
   },
   {
+    category: "math",
+    name: "三大栄養素カロリー計算",
+    slug: "macros-to-calories-calculator",
+  },
+  {
     category: "network",
     name: "マグネットリンクビューアー",
     slug: "magnet-link-viewer",

@@ -1,0 +1,19 @@
+{
+  "input": "Makronæringsstoffer",
+  "carbs": "Karbohydrater",
+  "protein": "Protein",
+  "fat": "Fett",
+  "servings": "Antall porsjoner",
+  "total": "Totalt antall kalorier",
+  "portion": "Per porsjon",
+  "breakdown": "Andel av totale kalorier",
+  "hint": "Bruk gram for hele mengden. Tomme næringsstoffelt teller som null.",
+  "invalid": "Oppgi gram som et tall som er null eller høyere.",
+  "countError": "Oppgi et helt antall porsjoner større enn null.",
+  "empty": "Oppgi minst én næringsstoffmengde og antall porsjoner.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

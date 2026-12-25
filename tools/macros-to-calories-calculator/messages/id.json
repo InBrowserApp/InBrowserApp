@@ -1,0 +1,19 @@
+{
+  "input": "Zat gizi makro",
+  "carbs": "Karbohidrat",
+  "protein": "Protein",
+  "fat": "Lemak",
+  "servings": "Jumlah porsi",
+  "total": "Total kalori",
+  "portion": "Per porsi",
+  "breakdown": "Persentase total kalori",
+  "hint": "Masukkan gram untuk seluruh hasil resep. Kolom zat gizi yang kosong dihitung sebagai nol.",
+  "invalid": "Masukkan jumlah gram nol atau lebih.",
+  "countError": "Masukkan jumlah porsi berupa bilangan bulat lebih dari nol.",
+  "empty": "Masukkan setidaknya satu jumlah zat gizi dan jumlah porsi.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
