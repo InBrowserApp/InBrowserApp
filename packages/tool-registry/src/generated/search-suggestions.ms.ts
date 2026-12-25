@@ -1683,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fbx-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Kaki dan Inci",
+    slug: "feet-and-inches-calculator",
+  },
+  {
     category: "crypto",
     name: "Pengesah Checksum Fail",
     slug: "file-checksum-verifier",

@@ -1683,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fbx-viewer",
   },
   {
+    category: "math",
+    name: "Calcolatrice per piedi e pollici",
+    slug: "feet-and-inches-calculator",
+  },
+  {
     category: "crypto",
     name: "Verifica checksum dei file",
     slug: "file-checksum-verifier",

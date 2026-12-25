@@ -1683,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fbx-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة الأقدام والبوصات",
+    slug: "feet-and-inches-calculator",
+  },
+  {
     category: "crypto",
     name: "التحقق من المجموع الاختباري للملف",
     slug: "file-checksum-verifier",
