@@ -1284,7 +1284,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Volumegewichtcalculator",
+    name: "Volumegewicht berekenen",
     slug: "dimensional-weight-calculator",
   },
   {

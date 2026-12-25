@@ -34269,7 +34269,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Kira berat volumetrik bungkusan dalam kg atau lb daripada dimensi dan pembahaginya. Bandingkan dengan berat sebenar untuk menganggarkan berat yang dicaj.",
       },
       nl: {
-        name: "Volumegewichtcalculator",
+        name: "Volumegewicht berekenen",
         description:
           "Bereken het volumegewicht van een pakket in kg of lb met de afmetingen en DIM-deler. Vergelijk met het werkelijke gewicht om het factureerbare gewicht te schatten.",
       },
@@ -183130,7 +183130,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Kira berat volumetrik bungkusan dalam kg atau lb daripada dimensi dan pembahaginya. Bandingkan dengan berat sebenar untuk menganggarkan berat yang dicaj.",
       },
       nl: {
-        name: "Volumegewichtcalculator",
+        name: "Volumegewicht berekenen",
         description:
           "Bereken het volumegewicht van een pakket in kg of lb met de afmetingen en DIM-deler. Vergelijk met het werkelijke gewicht om het factureerbare gewicht te schatten.",
       },
