@@ -42,28 +42,23 @@ export default function MailtoLinkGenerator({
         <Label htmlFor={id + key} className="block leading-snug">
           {m[key]}
         </Label>
-        {key === "body" ? (
-          <Textarea {...props} className="min-h-28 md:text-base" />
-        ) : (
+        {key === "label" ? (
           <Input
             {...props}
             className="h-11 md:text-base"
+            placeholder={m.defaultLabel}
+          />
+        ) : (
+          <Textarea
+            {...props}
+            rows={key === "body" ? 4 : 1}
             inputMode={address ? "email" : "text"}
             spellCheck={!address}
-            placeholder={key === "label" ? m.defaultLabel : undefined}
-            onPaste={(e) => {
-              if (key === "label") return
-              const text = e.clipboardData.getData("text")
-              if (/[\r\n]/.test(text)) {
-                e.preventDefault()
-                const input = e.currentTarget
-                const next =
-                  draft[key].slice(0, input.selectionStart ?? 0) +
-                  text +
-                  draft[key].slice(input.selectionEnd ?? 0)
-                setDraft({ ...draft, [key]: next })
-              }
-            }}
+            className={
+              key === "body"
+                ? "min-h-28 md:text-base"
+                : "max-h-32 min-h-11 resize-none md:text-base"
+            }
           />
         )}
         {error && (

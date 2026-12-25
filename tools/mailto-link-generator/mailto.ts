@@ -30,9 +30,13 @@ export function build(draft: Draft, defaultLabel: string) {
   const errors: Partial<Record<Header, "addressError" | "headerError">> = {}
   function addresses(key: "to" | "cc" | "bcc") {
     const text = draft[key]
+    if (/\p{Cc}/u.test(text)) {
+      errors[key] = "headerError"
+      return ""
+    }
     if (!text.trim()) return ""
     const parts = text.split(/[,;]/).map((s) => s.trim())
-    if (/\p{Cc}/u.test(text) || parts.some((s) => !validateEmail(s).isValid)) {
+    if (parts.some((s) => !validateEmail(s).isValid)) {
       errors[key] = "addressError"
       return ""
     }

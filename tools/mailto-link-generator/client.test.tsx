@@ -53,7 +53,7 @@ test("blocks invalid addresses and line breaks in headers", () => {
   expect(result.errors).toEqual({
     to: "addressError",
     cc: "addressError",
-    bcc: "addressError",
+    bcc: "headerError",
     subject: "headerError",
   })
   expect(result.link).toBeUndefined()
@@ -71,4 +71,17 @@ test("removes stale links and recovers after editing", () => {
   expect(screen.getByLabelText(m.link).getAttribute("readonly")).not.toBeNull()
   click(m.clear)
   expect(screen.getByText(m.empty)).toBeDefined()
+})
+
+test("a pasted line break remains editable in every header", () => {
+  render(<Generator messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  for (const name of [m.to, m.cc, m.bcc, m.subject]) {
+    const field = screen.getByLabelText(name) as HTMLTextAreaElement
+    fireEvent.change(field, { target: { value: "\n" } })
+    expect(field.value).toBe("\n")
+    expect(screen.getByRole("alert").textContent).toBe(m.headerError)
+    fireEvent.change(field, { target: { value: "" } })
+    expect(screen.getByLabelText(m.link)).toBeDefined()
+  }
 })
