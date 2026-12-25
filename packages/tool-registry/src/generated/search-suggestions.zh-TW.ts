@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 分隔符號轉換器",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV 重複列移除工具",
     slug: "csv-duplicate-remover",
   },

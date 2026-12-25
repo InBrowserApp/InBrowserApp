@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Pemisah CSV",
+  "description": "Tukar pemisah medan CSV kepada koma, koma bernoktah, tab atau garis menegak. Tukar CSV kepada TSV atau TSV kepada CSV tanpa mengubah nilai dalam tanda petikan atau susunan baris."
+}

@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Konwerter separatorów CSV",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Usuwanie duplikatów CSV",
     slug: "csv-duplicate-remover",
   },

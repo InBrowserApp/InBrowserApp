@@ -30910,6 +30910,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-delimiter-converter",
+    category: "spreadsheet",
+    icon: "columns-2",
+    tags: [
+      "CSV delimiter converter",
+      "change CSV separator",
+      "CSV to TSV",
+      "TSV to CSV",
+      "semicolon to comma",
+      "tab delimited",
+      "pipe delimited",
+      "Excel CSV",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل فواصل ملفات CSV",
+        description:
+          "غيّر فاصل الحقول في ملفات CSV بين الفاصلة والفاصلة المنقوطة وعلامة الجدولة والخط العمودي. حوّل CSV إلى TSV أو العكس مع الحفاظ على الصفوف والقيم المحاطة بعلامات اقتباس.",
+      },
+      de: {
+        name: "CSV-Trennzeichen ändern",
+        description:
+          "Wechsle zwischen Komma, Semikolon, Tabulator und senkrechtem Strich als Feldtrennzeichen. Wandle CSV in TSV oder TSV in CSV um. Zeilen und Werte in Anführungszeichen bleiben erhalten.",
+      },
+      en: {
+        name: "CSV Delimiter Converter",
+        description:
+          "Change CSV separators between commas, semicolons, tabs and pipes. Convert CSV to TSV or TSV to CSV while keeping quoted values and rows intact.",
+      },
+      es: {
+        name: "Conversor de separadores CSV",
+        description:
+          "Cambia el separador de un CSV por una coma, un punto y coma, una tabulación o una barra vertical. Convierte CSV a TSV o TSV a CSV sin alterar las filas ni los valores entre comillas.",
+      },
+      fr: {
+        name: "Convertisseur de séparateurs CSV",
+        description:
+          "Changez le séparateur de vos fichiers CSV en choisissant la virgule, le point-virgule, la tabulation ou la barre verticale. Convertissez un CSV en TSV ou inversement en préservant les lignes et les valeurs entre guillemets.",
+      },
+      he: {
+        name: "ממיר מפרידים בקובצי CSV",
+        description:
+          "החליפו את המפריד בין השדות בקובץ CSV בפסיק, בנקודה ופסיק, בטאב או בקו אנכי. המירו CSV ל־TSV או TSV ל־CSV תוך שמירה על הערכים שבמירכאות ועל מבנה השורות.",
+      },
+      hi: {
+        name: "CSV सेपरेटर कनवर्टर",
+        description:
+          "CSV में फ़ील्ड अलग करने के लिए कॉमा, सेमीकोलन, टैब या पाइप चुनें। CSV को TSV में या TSV को CSV में बदलें। पंक्तियाँ और डबल कोट में लिखे मान जस के तस रहते हैं।",
+      },
+      id: {
+        name: "Konverter Pemisah CSV",
+        description:
+          "Ubah pemisah kolom CSV menjadi koma, titik koma, tab, atau garis vertikal. Konversi CSV ke TSV atau TSV ke CSV tanpa mengubah isi sel dalam tanda kutip atau susunan baris.",
+      },
+      it: {
+        name: "Convertitore di separatori CSV",
+        description:
+          "Cambia il separatore dei file CSV scegliendo tra virgola, punto e virgola, tabulazione e barra verticale. Converti da CSV a TSV e viceversa conservando le righe e i valori tra virgolette.",
+      },
+      ja: {
+        name: "CSV区切り文字変換ツール",
+        description:
+          "CSVの区切り文字をカンマ、セミコロン、タブ、縦棒の間で変換します。引用符で囲まれた値や行の構成を保ったまま、CSVとTSVを相互変換できます。",
+      },
+      ko: {
+        name: "CSV 구분 기호 변환기",
+        description:
+          "CSV 구분 기호를 쉼표, 세미콜론, 탭, 세로줄 중 하나로 바꾸세요. 큰따옴표로 묶은 값과 행 구조를 유지하면서 CSV를 TSV로, TSV를 CSV로 변환할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Pemisah CSV",
+        description:
+          "Tukar pemisah medan CSV kepada koma, koma bernoktah, tab atau garis menegak. Tukar CSV kepada TSV atau TSV kepada CSV tanpa mengubah nilai dalam tanda petikan atau susunan baris.",
+      },
+      nl: {
+        name: "CSV-scheidingsteken wijzigen",
+        description:
+          "Wissel tussen komma’s, puntkomma’s, tabs en verticale strepen als scheidingsteken in CSV. Zet CSV om naar TSV of andersom met behoud van rijen en waarden tussen aanhalingstekens.",
+      },
+      no: {
+        name: "Endre skilletegn i CSV-filer",
+        description:
+          "Bytt mellom komma, semikolon, tabulator og loddrett strek som skilletegn i CSV-filer. Konverter CSV til TSV eller TSV til CSV uten å dele opp rader eller verdier i anførselstegn.",
+      },
+      pl: {
+        name: "Konwerter separatorów CSV",
+        description:
+          "Zmień separator pól w pliku CSV na przecinek, średnik, tabulator lub pionową kreskę. Konwertuj CSV na TSV i TSV na CSV z zachowaniem układu wierszy i treści pól w cudzysłowach.",
+      },
+      pt: {
+        name: "Conversor de delimitadores CSV",
+        description:
+          "Altere o separador de campos de um CSV para vírgula, ponto e vírgula, tabulação ou barra vertical. Converta CSV em TSV ou TSV em CSV sem alterar as linhas nem dividir valores entre aspas.",
+      },
+      ru: {
+        name: "Замена разделителя в CSV",
+        description:
+          "Выберите разделитель полей — запятую, точку с запятой, табуляцию или вертикальную черту. Преобразуйте CSV в TSV и обратно с сохранением структуры строк и значений в кавычках.",
+      },
+      sv: {
+        name: "Byt avgränsare i CSV-filer",
+        description:
+          "Byt mellan kommatecken, semikolon, tabbar och lodräta streck som avgränsare i CSV-filer. Konvertera CSV till TSV eller TSV till CSV och behåll rader och värden inom citattecken intakta.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนตัวคั่น CSV",
+        description:
+          "เปลี่ยนตัวคั่นคอลัมน์ใน CSV ระหว่างจุลภาค อัฒภาค แท็บ และขีดแนวตั้ง แปลง CSV เป็น TSV หรือ TSV เป็น CSV โดยคงข้อมูลในเครื่องหมายคำพูดและแถวเดิมไว้ครบถ้วน",
+      },
+      tr: {
+        name: "CSV Ayırıcı Değiştirme",
+        description:
+          "CSV dosyanızın alan ayırıcısını virgül, noktalı virgül, sekme veya dikey çizgi olarak değiştirin. Tırnak içindeki değerleri ve satırları koruyarak CSV’yi TSV’ye veya TSV’yi CSV’ye dönüştürün.",
+      },
+      vi: {
+        name: "Đổi dấu phân cách trong CSV",
+        description:
+          "Đổi dấu phân cách trong CSV sang dấu phẩy, dấu chấm phẩy, tab hoặc dấu gạch đứng. Chuyển CSV sang TSV và ngược lại mà vẫn giữ nguyên các hàng và giá trị trong ngoặc kép.",
+      },
+      "zh-CN": {
+        name: "CSV 分隔符转换器",
+        description:
+          "将 CSV 字段分隔符改为逗号、分号、制表符或竖线。支持 CSV 与 TSV 互转，保留引号内的完整内容和原有行结构。",
+      },
+      "zh-TW": {
+        name: "CSV 分隔符號轉換器",
+        description:
+          "將 CSV 欄位的分隔符號改為逗號、分號、定位字元或垂直線。支援 CSV 與 TSV 雙向轉換，完整保留引號內的內容和原本的列結構。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "csv-transposer",
+      "comma-separated-list-converter",
+    ],
+  },
+  {
     slug: "csv-duplicate-remover",
     category: "spreadsheet",
     icon: "table-2",
@@ -188327,6 +188466,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "css-cubic-bezier-generator",
       "css-clip-path-generator",
       "css-border-radius-generator",
+    ],
+  },
+  "csv-delimiter-converter": {
+    slug: "csv-delimiter-converter",
+    category: "spreadsheet",
+    icon: "columns-2",
+    tags: [
+      "CSV delimiter converter",
+      "change CSV separator",
+      "CSV to TSV",
+      "TSV to CSV",
+      "semicolon to comma",
+      "tab delimited",
+      "pipe delimited",
+      "Excel CSV",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل فواصل ملفات CSV",
+        description:
+          "غيّر فاصل الحقول في ملفات CSV بين الفاصلة والفاصلة المنقوطة وعلامة الجدولة والخط العمودي. حوّل CSV إلى TSV أو العكس مع الحفاظ على الصفوف والقيم المحاطة بعلامات اقتباس.",
+      },
+      de: {
+        name: "CSV-Trennzeichen ändern",
+        description:
+          "Wechsle zwischen Komma, Semikolon, Tabulator und senkrechtem Strich als Feldtrennzeichen. Wandle CSV in TSV oder TSV in CSV um. Zeilen und Werte in Anführungszeichen bleiben erhalten.",
+      },
+      en: {
+        name: "CSV Delimiter Converter",
+        description:
+          "Change CSV separators between commas, semicolons, tabs and pipes. Convert CSV to TSV or TSV to CSV while keeping quoted values and rows intact.",
+      },
+      es: {
+        name: "Conversor de separadores CSV",
+        description:
+          "Cambia el separador de un CSV por una coma, un punto y coma, una tabulación o una barra vertical. Convierte CSV a TSV o TSV a CSV sin alterar las filas ni los valores entre comillas.",
+      },
+      fr: {
+        name: "Convertisseur de séparateurs CSV",
+        description:
+          "Changez le séparateur de vos fichiers CSV en choisissant la virgule, le point-virgule, la tabulation ou la barre verticale. Convertissez un CSV en TSV ou inversement en préservant les lignes et les valeurs entre guillemets.",
+      },
+      he: {
+        name: "ממיר מפרידים בקובצי CSV",
+        description:
+          "החליפו את המפריד בין השדות בקובץ CSV בפסיק, בנקודה ופסיק, בטאב או בקו אנכי. המירו CSV ל־TSV או TSV ל־CSV תוך שמירה על הערכים שבמירכאות ועל מבנה השורות.",
+      },
+      hi: {
+        name: "CSV सेपरेटर कनवर्टर",
+        description:
+          "CSV में फ़ील्ड अलग करने के लिए कॉमा, सेमीकोलन, टैब या पाइप चुनें। CSV को TSV में या TSV को CSV में बदलें। पंक्तियाँ और डबल कोट में लिखे मान जस के तस रहते हैं।",
+      },
+      id: {
+        name: "Konverter Pemisah CSV",
+        description:
+          "Ubah pemisah kolom CSV menjadi koma, titik koma, tab, atau garis vertikal. Konversi CSV ke TSV atau TSV ke CSV tanpa mengubah isi sel dalam tanda kutip atau susunan baris.",
+      },
+      it: {
+        name: "Convertitore di separatori CSV",
+        description:
+          "Cambia il separatore dei file CSV scegliendo tra virgola, punto e virgola, tabulazione e barra verticale. Converti da CSV a TSV e viceversa conservando le righe e i valori tra virgolette.",
+      },
+      ja: {
+        name: "CSV区切り文字変換ツール",
+        description:
+          "CSVの区切り文字をカンマ、セミコロン、タブ、縦棒の間で変換します。引用符で囲まれた値や行の構成を保ったまま、CSVとTSVを相互変換できます。",
+      },
+      ko: {
+        name: "CSV 구분 기호 변환기",
+        description:
+          "CSV 구분 기호를 쉼표, 세미콜론, 탭, 세로줄 중 하나로 바꾸세요. 큰따옴표로 묶은 값과 행 구조를 유지하면서 CSV를 TSV로, TSV를 CSV로 변환할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Pemisah CSV",
+        description:
+          "Tukar pemisah medan CSV kepada koma, koma bernoktah, tab atau garis menegak. Tukar CSV kepada TSV atau TSV kepada CSV tanpa mengubah nilai dalam tanda petikan atau susunan baris.",
+      },
+      nl: {
+        name: "CSV-scheidingsteken wijzigen",
+        description:
+          "Wissel tussen komma’s, puntkomma’s, tabs en verticale strepen als scheidingsteken in CSV. Zet CSV om naar TSV of andersom met behoud van rijen en waarden tussen aanhalingstekens.",
+      },
+      no: {
+        name: "Endre skilletegn i CSV-filer",
+        description:
+          "Bytt mellom komma, semikolon, tabulator og loddrett strek som skilletegn i CSV-filer. Konverter CSV til TSV eller TSV til CSV uten å dele opp rader eller verdier i anførselstegn.",
+      },
+      pl: {
+        name: "Konwerter separatorów CSV",
+        description:
+          "Zmień separator pól w pliku CSV na przecinek, średnik, tabulator lub pionową kreskę. Konwertuj CSV na TSV i TSV na CSV z zachowaniem układu wierszy i treści pól w cudzysłowach.",
+      },
+      pt: {
+        name: "Conversor de delimitadores CSV",
+        description:
+          "Altere o separador de campos de um CSV para vírgula, ponto e vírgula, tabulação ou barra vertical. Converta CSV em TSV ou TSV em CSV sem alterar as linhas nem dividir valores entre aspas.",
+      },
+      ru: {
+        name: "Замена разделителя в CSV",
+        description:
+          "Выберите разделитель полей — запятую, точку с запятой, табуляцию или вертикальную черту. Преобразуйте CSV в TSV и обратно с сохранением структуры строк и значений в кавычках.",
+      },
+      sv: {
+        name: "Byt avgränsare i CSV-filer",
+        description:
+          "Byt mellan kommatecken, semikolon, tabbar och lodräta streck som avgränsare i CSV-filer. Konvertera CSV till TSV eller TSV till CSV och behåll rader och värden inom citattecken intakta.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนตัวคั่น CSV",
+        description:
+          "เปลี่ยนตัวคั่นคอลัมน์ใน CSV ระหว่างจุลภาค อัฒภาค แท็บ และขีดแนวตั้ง แปลง CSV เป็น TSV หรือ TSV เป็น CSV โดยคงข้อมูลในเครื่องหมายคำพูดและแถวเดิมไว้ครบถ้วน",
+      },
+      tr: {
+        name: "CSV Ayırıcı Değiştirme",
+        description:
+          "CSV dosyanızın alan ayırıcısını virgül, noktalı virgül, sekme veya dikey çizgi olarak değiştirin. Tırnak içindeki değerleri ve satırları koruyarak CSV’yi TSV’ye veya TSV’yi CSV’ye dönüştürün.",
+      },
+      vi: {
+        name: "Đổi dấu phân cách trong CSV",
+        description:
+          "Đổi dấu phân cách trong CSV sang dấu phẩy, dấu chấm phẩy, tab hoặc dấu gạch đứng. Chuyển CSV sang TSV và ngược lại mà vẫn giữ nguyên các hàng và giá trị trong ngoặc kép.",
+      },
+      "zh-CN": {
+        name: "CSV 分隔符转换器",
+        description:
+          "将 CSV 字段分隔符改为逗号、分号、制表符或竖线。支持 CSV 与 TSV 互转，保留引号内的完整内容和原有行结构。",
+      },
+      "zh-TW": {
+        name: "CSV 分隔符號轉換器",
+        description:
+          "將 CSV 欄位的分隔符號改為逗號、分號、定位字元或垂直線。支援 CSV 與 TSV 雙向轉換，完整保留引號內的內容和原本的列結構。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "csv-transposer",
+      "comma-separated-list-converter",
     ],
   },
   "csv-duplicate-remover": {

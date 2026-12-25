@@ -21254,6 +21254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-delimiter-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-delimiter-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-duplicate-remover",
     language: "ar",
   },

@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Endre skilletegn i CSV-filer",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Fjern duplikater fra CSV",
     slug: "csv-duplicate-remover",
   },

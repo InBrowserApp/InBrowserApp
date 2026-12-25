@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Đổi dấu phân cách trong CSV",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Xóa trùng lặp CSV",
     slug: "csv-duplicate-remover",
   },

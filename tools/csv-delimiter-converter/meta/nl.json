@@ -1,0 +1,4 @@
+{
+  "name": "CSV-scheidingsteken wijzigen",
+  "description": "Wissel tussen komma’s, puntkomma’s, tabs en verticale strepen als scheidingsteken in CSV. Zet CSV om naar TSV of andersom met behoud van rijen en waarden tussen aanhalingstekens."
+}

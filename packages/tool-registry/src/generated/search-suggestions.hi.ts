@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV सेपरेटर कनवर्टर",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV डुप्लीकेट हटाने वाला टूल",
     slug: "csv-duplicate-remover",
   },

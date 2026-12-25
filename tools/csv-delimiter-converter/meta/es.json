@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de separadores CSV",
+  "description": "Cambia el separador de un CSV por una coma, un punto y coma, una tabulación o una barra vertical. Convierte CSV a TSV o TSV a CSV sin alterar las filas ni los valores entre comillas."
+}

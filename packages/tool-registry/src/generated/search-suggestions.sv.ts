@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Byt avgränsare i CSV-filer",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Ta bort dubbletter ur CSV",
     slug: "csv-duplicate-remover",
   },

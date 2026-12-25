@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di separatori CSV",
+  "description": "Cambia il separatore dei file CSV scegliendo tra virgola, punto e virgola, tabulazione e barra verticale. Converti da CSV a TSV e viceversa conservando le righe e i valori tra virgolette."
+}

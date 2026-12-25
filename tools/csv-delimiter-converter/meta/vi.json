@@ -1,0 +1,4 @@
+{
+  "name": "Đổi dấu phân cách trong CSV",
+  "description": "Đổi dấu phân cách trong CSV sang dấu phẩy, dấu chấm phẩy, tab hoặc dấu gạch đứng. Chuyển CSV sang TSV và ngược lại mà vẫn giữ nguyên các hàng và giá trị trong ngoặc kép."
+}

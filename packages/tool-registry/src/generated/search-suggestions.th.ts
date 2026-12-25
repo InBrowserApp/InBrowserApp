@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือเปลี่ยนตัวคั่น CSV",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "ลบข้อมูลซ้ำใน CSV",
     slug: "csv-duplicate-remover",
   },

@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "محوّل فواصل ملفات CSV",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "أداة إزالة التكرارات من CSV",
     slug: "csv-duplicate-remover",
   },
