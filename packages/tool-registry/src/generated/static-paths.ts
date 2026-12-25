@@ -90990,6 +90990,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sleep-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "de",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "en",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "es",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "he",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "id",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "it",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "no",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "th",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sleep-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "slope-calculator",
     language: "ar",
   },
