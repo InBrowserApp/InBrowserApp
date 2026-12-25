@@ -1,0 +1,22 @@
+{
+  "source": "Original text",
+  "paste": "Paste a list, transcript or code here",
+  "example": "Try example",
+  "sample": "Check the microphone\nRecord the interview\n\nSave a backup",
+  "clear": "Clear",
+  "start": "Start at",
+  "hint": "Use 001 for leading zeros.",
+  "invalid": "Enter a nonnegative whole number with up to 9 digits.",
+  "separator": "Separator",
+  "space": "Space",
+  "tab": "Tab",
+  "blank": "Number blank lines",
+  "output": "Numbered text",
+  "prompt": "Numbered lines will appear here",
+  "count": "Lines numbered: {count}",
+  "large": "Use up to 100,000 lines and 1,000,000 UTF-16 code units. Try a smaller section.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Save TXT"
+}

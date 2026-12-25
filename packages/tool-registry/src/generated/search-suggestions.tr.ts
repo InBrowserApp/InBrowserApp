@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metne Satır Numarası Ekle",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Satırlara Ön Ek ve Son Ek Ekle",
     slug: "add-prefix-suffix",
   },

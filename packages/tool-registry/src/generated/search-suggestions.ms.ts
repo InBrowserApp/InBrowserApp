@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Tambah Nombor Baris pada Teks",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Tambah Awalan dan Akhiran pada Baris",
     slug: "add-prefix-suffix",
   },

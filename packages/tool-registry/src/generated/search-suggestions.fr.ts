@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Ajouter des numéros de ligne à un texte",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Ajouter un préfixe et un suffixe aux lignes",
     slug: "add-prefix-suffix",
   },

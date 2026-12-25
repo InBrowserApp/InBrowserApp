@@ -1,0 +1,22 @@
+{
+  "source": "Originaltekst",
+  "paste": "Lim inn en liste, transkripsjon eller kode her",
+  "example": "Prøv eksempel",
+  "sample": "Sjekk mikrofonen\nTa opp intervjuet\n\nLagre en sikkerhetskopi",
+  "clear": "Tøm",
+  "start": "Start på",
+  "hint": "Bruk 001 for innledende nuller.",
+  "invalid": "Skriv inn 1 til 9 sifre med en verdi på 0 eller høyere.",
+  "separator": "Skilletegn",
+  "space": "Mellomrom",
+  "tab": "Tabulator",
+  "blank": "Nummerer tomme linjer",
+  "output": "Nummerert tekst",
+  "prompt": "Nummererte linjer vises her",
+  "count": "Nummererte linjer: {count}",
+  "large": "Bruk opptil 100 000 linjer og 1 000 000 UTF-16-kodeenheter. Prøv en mindre del.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Lagre TXT"
+}

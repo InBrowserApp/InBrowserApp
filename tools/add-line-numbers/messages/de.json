@@ -1,0 +1,22 @@
+{
+  "source": "Originaltext",
+  "paste": "Liste, Transkript oder Code hier einfügen",
+  "example": "Beispiel ausprobieren",
+  "sample": "Mikrofon prüfen\nInterview aufnehmen\n\nSicherung speichern",
+  "clear": "Leeren",
+  "start": "Beginnen bei",
+  "hint": "Für führende Nullen 001 verwenden.",
+  "invalid": "1 bis 9 Ziffern eingeben, beginnend bei 0 oder höher.",
+  "separator": "Trennzeichen",
+  "space": "Leerzeichen",
+  "tab": "Tabulator",
+  "blank": "Leerzeilen nummerieren",
+  "output": "Nummerierter Text",
+  "prompt": "Hier erscheinen die nummerierten Zeilen",
+  "count": "Nummerierte Zeilen: {count}",
+  "large": "Maximal 100.000 Zeilen und 1.000.000 UTF-16-Codeeinheiten verwenden. Versuche einen kleineren Abschnitt.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT speichern"
+}

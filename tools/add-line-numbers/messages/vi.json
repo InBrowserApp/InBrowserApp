@@ -1,0 +1,22 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán danh sách, bản chép lời hoặc mã vào đây",
+  "example": "Dùng ví dụ",
+  "sample": "Kiểm tra micrô\nGhi âm cuộc phỏng vấn\n\nLưu bản sao dự phòng",
+  "clear": "Xóa",
+  "start": "Bắt đầu từ",
+  "hint": "Dùng 001 để giữ số 0 ở đầu.",
+  "invalid": "Nhập từ 1 đến 9 chữ số, với giá trị từ 0 trở lên.",
+  "separator": "Dấu phân cách",
+  "space": "Dấu cách",
+  "tab": "Tab",
+  "blank": "Đánh số dòng trống",
+  "output": "Văn bản đã đánh số",
+  "prompt": "Các dòng đã đánh số sẽ hiện ở đây",
+  "count": "Số dòng đã đánh số: {count}",
+  "large": "Tối đa 100,000 dòng và 1,000,000 đơn vị mã UTF-16. Hãy thử một phần nhỏ hơn.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "download": "Lưu TXT"
+}

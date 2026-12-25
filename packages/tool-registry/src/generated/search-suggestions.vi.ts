@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Thêm số dòng vào văn bản",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Thêm tiền tố và hậu tố cho từng dòng",
     slug: "add-prefix-suffix",
   },

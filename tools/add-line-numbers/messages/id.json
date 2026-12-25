@@ -1,0 +1,22 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel daftar, transkrip, atau kode di sini",
+  "example": "Coba contoh",
+  "sample": "Periksa mikrofon\nRekam wawancara\n\nSimpan cadangan",
+  "clear": "Hapus",
+  "start": "Mulai dari",
+  "hint": "Gunakan 001 untuk nol di depan.",
+  "invalid": "Masukkan 1 hingga 9 digit, dengan nilai minimal 0.",
+  "separator": "Pemisah",
+  "space": "Spasi",
+  "tab": "Tab",
+  "blank": "Nomori baris kosong",
+  "output": "Teks bernomor",
+  "prompt": "Baris bernomor akan muncul di sini",
+  "count": "Baris yang dinomori: {count}",
+  "large": "Gunakan maksimal 100.000 baris dan 1.000.000 unit kode UTF-16. Coba bagian yang lebih kecil.",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "download": "Simpan TXT"
+}

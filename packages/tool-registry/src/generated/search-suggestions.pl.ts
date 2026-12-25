@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Dodaj numery wierszy do tekstu",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Dodaj prefiks i sufiks do wierszy",
     slug: "add-prefix-suffix",
   },

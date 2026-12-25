@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Lägg till radnummer i text",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Lägg till prefix och suffix på rader",
     slug: "add-prefix-suffix",
   },

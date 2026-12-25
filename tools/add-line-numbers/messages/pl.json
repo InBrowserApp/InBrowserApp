@@ -1,0 +1,22 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej tutaj listę, transkrypcję lub kod",
+  "example": "Wypróbuj przykład",
+  "sample": "Sprawdź mikrofon\nNagraj wywiad\n\nZapisz kopię zapasową",
+  "clear": "Wyczyść",
+  "start": "Zacznij od",
+  "hint": "Użyj 001, aby dodać zera wiodące.",
+  "invalid": "Wpisz liczbę od 0 wzwyż, zawierającą od 1 do 9 cyfr.",
+  "separator": "Separator",
+  "space": "Spacja",
+  "tab": "Tabulator",
+  "blank": "Numeruj puste wiersze",
+  "output": "Ponumerowany tekst",
+  "prompt": "Tutaj pojawią się ponumerowane wiersze",
+  "count": "Ponumerowane wiersze: {count}",
+  "large": "Użyj maksymalnie 100 000 wierszy i 1 000 000 jednostek kodowych UTF-16. Wypróbuj mniejszy fragment.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Zapisz TXT"
+}
