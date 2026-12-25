@@ -1,0 +1,19 @@
+{
+  "total": "Numero di domande",
+  "missed": "Risposte errate o mancanti",
+  "threshold": "Soglia di sufficienza (%)",
+  "optional": "Facoltativa",
+  "correct": "Risposte esatte",
+  "score": "Punteggio",
+  "minimum": "Risposte esatte necessarie",
+  "maximum": "Errori ammessi",
+  "pass": "Sufficiente",
+  "fail": "Sotto la sufficienza",
+  "result": "Esito",
+  "chart": "Griglia di valutazione",
+  "print": "Stampa griglia",
+  "totalError": "Inserisci un numero intero da 1 a 1.000.",
+  "missedError": "Inserisci un numero intero tra 0 e il totale delle domande.",
+  "thresholdError": "Inserisci un numero da 0 a 100 con al massimo due decimali oppure lascia il campo vuoto.",
+  "empty": "Indica il numero di domande e quante risposte sono errate o mancanti."
+}

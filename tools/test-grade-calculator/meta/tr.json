@@ -1,0 +1,4 @@
+{
+  "name": "Test Puanı Hesaplama",
+  "description": "Yanlış ve boş sayısından doğru cevap yüzdesini hesaplayın. Geçme notunu belirleyin, kaç doğru gerektiğini öğrenin ve testin puan tablosunu yazdırın."
+}

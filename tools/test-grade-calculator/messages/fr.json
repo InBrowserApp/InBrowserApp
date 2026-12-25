@@ -1,0 +1,19 @@
+{
+  "total": "Nombre de questions",
+  "missed": "Réponses fausses ou manquantes",
+  "threshold": "Seuil de réussite (%)",
+  "optional": "Facultatif",
+  "correct": "Bonnes réponses",
+  "score": "Note",
+  "minimum": "Bonnes réponses requises",
+  "maximum": "Erreurs permises",
+  "pass": "Seuil atteint",
+  "fail": "Sous le seuil de réussite",
+  "result": "Résultat",
+  "chart": "Barème de correction",
+  "print": "Imprimer le barème",
+  "totalError": "Saisissez un entier de 1 à 1 000.",
+  "missedError": "Saisissez un entier compris entre 0 et le nombre total de questions.",
+  "thresholdError": "Saisissez un nombre de 0 à 100 avec deux décimales maximum ou laissez le champ vide.",
+  "empty": "Indiquez le nombre de questions et le nombre de réponses fausses ou manquantes."
+}

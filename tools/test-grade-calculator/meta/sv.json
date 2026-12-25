@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna provresultat i procent",
+  "description": "Räkna ut andelen rätta svar utifrån antalet fel. Ange gränsen för godkänt, se hur många rätt som krävs och skriv ut en poängtabell för provet."
+}

@@ -1,0 +1,19 @@
+{
+  "total": "Antall spørsmål",
+  "missed": "Feil eller ubesvart",
+  "threshold": "Grense for bestått (%)",
+  "optional": "Valgfritt",
+  "correct": "Antall riktige",
+  "score": "Andel riktige",
+  "minimum": "Krav til riktige svar",
+  "maximum": "Maks antall feil",
+  "pass": "Bestått",
+  "fail": "Under grensen for bestått",
+  "result": "Resultat",
+  "chart": "Poengtabell",
+  "print": "Skriv ut tabellen",
+  "totalError": "Skriv inn et heltall fra 1 til 1 000.",
+  "missedError": "Skriv inn et heltall fra 0 til det totale antallet spørsmål.",
+  "thresholdError": "Skriv inn et tall fra 0 til 100 med opptil to desimaler, eller la feltet stå tomt.",
+  "empty": "Oppgi antall spørsmål og antall feil."
+}

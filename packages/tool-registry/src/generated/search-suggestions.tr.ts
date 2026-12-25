@@ -4918,6 +4918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "test-email-address-generator",
   },
   {
+    category: "math",
+    name: "Test Puanı Hesaplama",
+    slug: "test-grade-calculator",
+  },
+  {
     category: "text",
     name: "Metin Farkı",
     slug: "text-diff",

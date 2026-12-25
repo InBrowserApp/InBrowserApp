@@ -1,0 +1,19 @@
+{
+  "total": "Total de preguntas",
+  "missed": "Incorrectas o en blanco",
+  "threshold": "Mínimo para aprobar (%)",
+  "optional": "Opcional",
+  "correct": "Aciertos",
+  "score": "Nota",
+  "minimum": "Aciertos necesarios",
+  "maximum": "Fallos permitidos",
+  "pass": "Aprobado",
+  "fail": "Por debajo del mínimo",
+  "result": "Resultado",
+  "chart": "Tabla de notas",
+  "print": "Imprimir tabla",
+  "totalError": "Introduce un número entero del 1 al 1000.",
+  "missedError": "Introduce un número entero entre 0 y el total de preguntas.",
+  "thresholdError": "Introduce un valor de 0 a 100 con dos decimales como máximo o deja el campo en blanco.",
+  "empty": "Indica el total de preguntas y cuántas has fallado o dejado en blanco."
+}

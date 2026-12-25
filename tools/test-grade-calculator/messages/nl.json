@@ -1,0 +1,19 @@
+{
+  "total": "Aantal vragen",
+  "missed": "Fout of niet ingevuld",
+  "threshold": "Grens voor een voldoende (%)",
+  "optional": "Optioneel",
+  "correct": "Goed",
+  "score": "Score",
+  "minimum": "Aantal goede antwoorden nodig",
+  "maximum": "Toegestane fouten",
+  "pass": "Voldoende",
+  "fail": "Onvoldoende",
+  "result": "Resultaat",
+  "chart": "Scoretabel",
+  "print": "Tabel afdrukken",
+  "totalError": "Vul een geheel getal van 1 tot en met 1.000 in.",
+  "missedError": "Vul een geheel getal tussen 0 en het totale aantal vragen in.",
+  "thresholdError": "Vul een getal van 0 tot en met 100 met maximaal twee decimalen in of laat het veld leeg.",
+  "empty": "Vul het aantal vragen en het aantal fouten in."
+}

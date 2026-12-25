@@ -1228,6 +1228,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
   "test-email-address-generator": () =>
     import("@tool/test-email-address-generator/page"),
+  "test-grade-calculator": () => import("@tool/test-grade-calculator/page"),
   "text-diff": () => import("@tool/text-diff/page"),
   "text-encoding-converter": () => import("@tool/text-encoding-converter/page"),
   "text-line-filter": () => import("@tool/text-line-filter/page"),

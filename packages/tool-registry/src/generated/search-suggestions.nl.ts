@@ -4918,6 +4918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "test-email-address-generator",
   },
   {
+    category: "math",
+    name: "Toetsscore berekenen",
+    slug: "test-grade-calculator",
+  },
+  {
     category: "text",
     name: "Tekstvergelijker",
     slug: "text-diff",

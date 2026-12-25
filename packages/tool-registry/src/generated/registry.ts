@@ -130998,6 +130998,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["email-validator", "random-name-generator"],
   },
   {
+    slug: "test-grade-calculator",
+    category: "math",
+    icon: "book-open",
+    tags: [
+      "test grade calculator",
+      "easy grader",
+      "quiz score",
+      "grading chart",
+      "questions wrong",
+      "passing score",
+      "exam percentage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة الاختبار",
+        description:
+          "احسب النسبة المئوية للإجابات الصحيحة من عدد الأسئلة التي أخطأت فيها أو تركتها بلا إجابة. حدّد نسبة النجاح لمعرفة عدد الإجابات الصحيحة المطلوبة واطبع جدول الدرجات.",
+      },
+      de: {
+        name: "Testnotenrechner in Prozent",
+        description:
+          "Berechne aus der Fehlerzahl deinen Prozentwert. Lege die Bestehensgrenze fest, prüfe, wie viele richtige Antworten du brauchst, und drucke die Bewertungstabelle aus.",
+      },
+      en: {
+        name: "Test Grade Calculator",
+        description:
+          "Turn the number of questions missed into a percentage. Set a passing score, see how many answers you need right and print a grading chart for the whole test.",
+      },
+      es: {
+        name: "Calculadora de nota de un examen",
+        description:
+          "Calcula tu porcentaje de aciertos a partir de los fallos. Fija el mínimo para aprobar, comprueba cuántos aciertos necesitas e imprime la tabla de notas.",
+      },
+      fr: {
+        name: "Calculateur de note en pourcentage",
+        description:
+          "Calculez votre note à partir du nombre d’erreurs. Fixez un seuil de réussite, vérifiez combien de bonnes réponses il faut et imprimez le barème de correction.",
+      },
+      he: {
+        name: "מחשבון ציון במבחן",
+        description:
+          "חשבו את אחוז התשובות הנכונות לפי מספר הטעויות והשאלות שנותרו ללא מענה. קבעו ציון עובר כדי לבדוק כמה תשובות נכונות נדרשות והדפיסו טבלת ציונים.",
+      },
+      hi: {
+        name: "परीक्षा अंक कैलकुलेटर",
+        description:
+          "गलत और छोड़े गए सवालों की संख्या से अंकों का प्रतिशत निकालें। पास होने का प्रतिशत तय करें, जानें कि कितने सही जवाब चाहिए और पूरी परीक्षा की अंक तालिका प्रिंट करें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Ujian",
+        description:
+          "Hitung persentase nilai dari jumlah soal yang salah atau tidak dijawab. Tetapkan batas kelulusan, lihat jumlah jawaban benar yang diperlukan, dan cetak tabel nilai ujian.",
+      },
+      it: {
+        name: "Calcolatore del voto in percentuale",
+        description:
+          "Calcola il voto di una verifica dal numero di errori. Imposta la soglia di sufficienza, scopri quante risposte esatte servono e stampa la griglia di valutazione.",
+      },
+      ja: {
+        name: "テストの正答率計算機",
+        description:
+          "問題数と不正解・無回答の数から正答率を計算します。合格ラインを設定すると、必要な正解数と何問まで間違えられるかがわかります。採点用の早見表も印刷できます。",
+      },
+      ko: {
+        name: "시험 점수 계산기",
+        description:
+          "전체 문항 수와 틀리거나 답하지 않은 문항 수로 정답률을 계산하세요. 합격 기준을 설정하면 필요한 정답 수와 허용 오답 수를 확인하고 채점용 점수표를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Markah Ujian",
+        description:
+          "Kira peratus markah berdasarkan bilangan soalan yang salah atau tidak dijawab. Tetapkan markah lulus, semak bilangan jawapan betul yang diperlukan dan cetak jadual markah.",
+      },
+      nl: {
+        name: "Toetsscore berekenen",
+        description:
+          "Bereken je percentage goede antwoorden aan de hand van het aantal fouten. Stel de cesuur in, bekijk hoeveel vragen je goed moet hebben en druk de scoretabel af.",
+      },
+      no: {
+        name: "Beregn prøveresultat i prosent",
+        description:
+          "Regn ut prosentandelen riktige svar ut fra antall feil. Sett grensen for bestått, se hvor mange riktige svar du trenger, og skriv ut poengtabellen for prøven.",
+      },
+      pl: {
+        name: "Kalkulator wyniku testu",
+        description:
+          "Oblicz procent poprawnych odpowiedzi na podstawie liczby błędów i pominiętych pytań. Ustaw próg zaliczenia, sprawdź, ile poprawnych odpowiedzi potrzeba, i wydrukuj tabelę wyników.",
+      },
+      pt: {
+        name: "Calculadora de nota de prova",
+        description:
+          "Calcule a porcentagem de acertos pelo número de erros. Defina a nota mínima para passar, veja quantos acertos são necessários e imprima a tabela de notas.",
+      },
+      ru: {
+        name: "Калькулятор результата теста",
+        description:
+          "Рассчитайте процент правильных ответов по числу ошибок и пропусков. Задайте проходной балл, узнайте, сколько верных ответов нужно, и распечатайте таблицу результатов.",
+      },
+      sv: {
+        name: "Beräkna provresultat i procent",
+        description:
+          "Räkna ut andelen rätta svar utifrån antalet fel. Ange gränsen för godkänt, se hur många rätt som krävs och skriv ut en poängtabell för provet.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนนสอบ",
+        description:
+          "คำนวณคะแนนเป็นเปอร์เซ็นต์จากจำนวนข้อที่ตอบผิดหรือเว้นว่าง กำหนดเกณฑ์ผ่านเพื่อดูว่าต้องตอบถูกอย่างน้อยกี่ข้อ แล้วพิมพ์ตารางเทียบคะแนนสำหรับข้อสอบทั้งชุด",
+      },
+      tr: {
+        name: "Test Puanı Hesaplama",
+        description:
+          "Yanlış ve boş sayısından doğru cevap yüzdesini hesaplayın. Geçme notunu belirleyin, kaç doğru gerektiğini öğrenin ve testin puan tablosunu yazdırın.",
+      },
+      vi: {
+        name: "Tính điểm bài kiểm tra",
+        description:
+          "Tính tỷ lệ phần trăm từ số câu sai hoặc bỏ trống. Đặt ngưỡng đạt để biết cần đúng ít nhất bao nhiêu câu và in bảng quy đổi điểm cho cả bài kiểm tra.",
+      },
+      "zh-CN": {
+        name: "考试分数计算器",
+        description:
+          "输入总题数和答错、未答的题数，计算正确率。设置及格线，查看至少要答对几题、最多能错几题，还可打印整份试卷的分数对照表。",
+      },
+      "zh-TW": {
+        name: "考試成績計算機",
+        description:
+          "輸入總題數及答錯、未作答的題數，計算答對率。設定及格標準，查看至少要答對幾題、最多可錯幾題，還能列印整份考卷的分數對照表。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "final-grade-calculator",
+      "weighted-average-calculator",
+      "percentage-calculator",
+      "math-worksheet-generator",
+    ],
+  },
+  {
     slug: "text-diff",
     category: "text",
     icon: "file-text",
@@ -280827,6 +280965,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["email-test-data"],
     relatedTools: ["email-validator", "random-name-generator"],
+  },
+  "test-grade-calculator": {
+    slug: "test-grade-calculator",
+    category: "math",
+    icon: "book-open",
+    tags: [
+      "test grade calculator",
+      "easy grader",
+      "quiz score",
+      "grading chart",
+      "questions wrong",
+      "passing score",
+      "exam percentage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة الاختبار",
+        description:
+          "احسب النسبة المئوية للإجابات الصحيحة من عدد الأسئلة التي أخطأت فيها أو تركتها بلا إجابة. حدّد نسبة النجاح لمعرفة عدد الإجابات الصحيحة المطلوبة واطبع جدول الدرجات.",
+      },
+      de: {
+        name: "Testnotenrechner in Prozent",
+        description:
+          "Berechne aus der Fehlerzahl deinen Prozentwert. Lege die Bestehensgrenze fest, prüfe, wie viele richtige Antworten du brauchst, und drucke die Bewertungstabelle aus.",
+      },
+      en: {
+        name: "Test Grade Calculator",
+        description:
+          "Turn the number of questions missed into a percentage. Set a passing score, see how many answers you need right and print a grading chart for the whole test.",
+      },
+      es: {
+        name: "Calculadora de nota de un examen",
+        description:
+          "Calcula tu porcentaje de aciertos a partir de los fallos. Fija el mínimo para aprobar, comprueba cuántos aciertos necesitas e imprime la tabla de notas.",
+      },
+      fr: {
+        name: "Calculateur de note en pourcentage",
+        description:
+          "Calculez votre note à partir du nombre d’erreurs. Fixez un seuil de réussite, vérifiez combien de bonnes réponses il faut et imprimez le barème de correction.",
+      },
+      he: {
+        name: "מחשבון ציון במבחן",
+        description:
+          "חשבו את אחוז התשובות הנכונות לפי מספר הטעויות והשאלות שנותרו ללא מענה. קבעו ציון עובר כדי לבדוק כמה תשובות נכונות נדרשות והדפיסו טבלת ציונים.",
+      },
+      hi: {
+        name: "परीक्षा अंक कैलकुलेटर",
+        description:
+          "गलत और छोड़े गए सवालों की संख्या से अंकों का प्रतिशत निकालें। पास होने का प्रतिशत तय करें, जानें कि कितने सही जवाब चाहिए और पूरी परीक्षा की अंक तालिका प्रिंट करें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Ujian",
+        description:
+          "Hitung persentase nilai dari jumlah soal yang salah atau tidak dijawab. Tetapkan batas kelulusan, lihat jumlah jawaban benar yang diperlukan, dan cetak tabel nilai ujian.",
+      },
+      it: {
+        name: "Calcolatore del voto in percentuale",
+        description:
+          "Calcola il voto di una verifica dal numero di errori. Imposta la soglia di sufficienza, scopri quante risposte esatte servono e stampa la griglia di valutazione.",
+      },
+      ja: {
+        name: "テストの正答率計算機",
+        description:
+          "問題数と不正解・無回答の数から正答率を計算します。合格ラインを設定すると、必要な正解数と何問まで間違えられるかがわかります。採点用の早見表も印刷できます。",
+      },
+      ko: {
+        name: "시험 점수 계산기",
+        description:
+          "전체 문항 수와 틀리거나 답하지 않은 문항 수로 정답률을 계산하세요. 합격 기준을 설정하면 필요한 정답 수와 허용 오답 수를 확인하고 채점용 점수표를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Markah Ujian",
+        description:
+          "Kira peratus markah berdasarkan bilangan soalan yang salah atau tidak dijawab. Tetapkan markah lulus, semak bilangan jawapan betul yang diperlukan dan cetak jadual markah.",
+      },
+      nl: {
+        name: "Toetsscore berekenen",
+        description:
+          "Bereken je percentage goede antwoorden aan de hand van het aantal fouten. Stel de cesuur in, bekijk hoeveel vragen je goed moet hebben en druk de scoretabel af.",
+      },
+      no: {
+        name: "Beregn prøveresultat i prosent",
+        description:
+          "Regn ut prosentandelen riktige svar ut fra antall feil. Sett grensen for bestått, se hvor mange riktige svar du trenger, og skriv ut poengtabellen for prøven.",
+      },
+      pl: {
+        name: "Kalkulator wyniku testu",
+        description:
+          "Oblicz procent poprawnych odpowiedzi na podstawie liczby błędów i pominiętych pytań. Ustaw próg zaliczenia, sprawdź, ile poprawnych odpowiedzi potrzeba, i wydrukuj tabelę wyników.",
+      },
+      pt: {
+        name: "Calculadora de nota de prova",
+        description:
+          "Calcule a porcentagem de acertos pelo número de erros. Defina a nota mínima para passar, veja quantos acertos são necessários e imprima a tabela de notas.",
+      },
+      ru: {
+        name: "Калькулятор результата теста",
+        description:
+          "Рассчитайте процент правильных ответов по числу ошибок и пропусков. Задайте проходной балл, узнайте, сколько верных ответов нужно, и распечатайте таблицу результатов.",
+      },
+      sv: {
+        name: "Beräkna provresultat i procent",
+        description:
+          "Räkna ut andelen rätta svar utifrån antalet fel. Ange gränsen för godkänt, se hur många rätt som krävs och skriv ut en poängtabell för provet.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนนสอบ",
+        description:
+          "คำนวณคะแนนเป็นเปอร์เซ็นต์จากจำนวนข้อที่ตอบผิดหรือเว้นว่าง กำหนดเกณฑ์ผ่านเพื่อดูว่าต้องตอบถูกอย่างน้อยกี่ข้อ แล้วพิมพ์ตารางเทียบคะแนนสำหรับข้อสอบทั้งชุด",
+      },
+      tr: {
+        name: "Test Puanı Hesaplama",
+        description:
+          "Yanlış ve boş sayısından doğru cevap yüzdesini hesaplayın. Geçme notunu belirleyin, kaç doğru gerektiğini öğrenin ve testin puan tablosunu yazdırın.",
+      },
+      vi: {
+        name: "Tính điểm bài kiểm tra",
+        description:
+          "Tính tỷ lệ phần trăm từ số câu sai hoặc bỏ trống. Đặt ngưỡng đạt để biết cần đúng ít nhất bao nhiêu câu và in bảng quy đổi điểm cho cả bài kiểm tra.",
+      },
+      "zh-CN": {
+        name: "考试分数计算器",
+        description:
+          "输入总题数和答错、未答的题数，计算正确率。设置及格线，查看至少要答对几题、最多能错几题，还可打印整份试卷的分数对照表。",
+      },
+      "zh-TW": {
+        name: "考試成績計算機",
+        description:
+          "輸入總題數及答錯、未作答的題數，計算答對率。設定及格標準，查看至少要答對幾題、最多可錯幾題，還能列印整份考卷的分數對照表。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "final-grade-calculator",
+      "weighted-average-calculator",
+      "percentage-calculator",
+      "math-worksheet-generator",
+    ],
   },
   "text-diff": {
     slug: "text-diff",

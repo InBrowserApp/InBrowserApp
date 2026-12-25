@@ -1,0 +1,4 @@
+{
+  "name": "Tính điểm bài kiểm tra",
+  "description": "Tính tỷ lệ phần trăm từ số câu sai hoặc bỏ trống. Đặt ngưỡng đạt để biết cần đúng ít nhất bao nhiêu câu và in bảng quy đổi điểm cho cả bài kiểm tra."
+}

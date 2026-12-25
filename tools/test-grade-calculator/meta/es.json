@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de nota de un examen",
+  "description": "Calcula tu porcentaje de aciertos a partir de los fallos. Fija el mínimo para aprobar, comprueba cuántos aciertos necesitas e imprime la tabla de notas."
+}

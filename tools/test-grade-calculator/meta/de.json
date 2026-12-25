@@ -1,0 +1,4 @@
+{
+  "name": "Testnotenrechner in Prozent",
+  "description": "Berechne aus der Fehlerzahl deinen Prozentwert. Lege die Bestehensgrenze fest, prüfe, wie viele richtige Antworten du brauchst, und drucke die Bewertungstabelle aus."
+}
