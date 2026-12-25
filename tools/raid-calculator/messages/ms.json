@@ -1,0 +1,17 @@
+{
+  "count": "Pemacu aktif",
+  "size": "Kapasiti setiap pemacu",
+  "unit": "Unit kapasiti",
+  "raw": "Kapasiti mentah",
+  "usable": "Kapasiti boleh guna",
+  "efficiency": "Kecekapan storan",
+  "failures": "Kegagalan pemacu ditoleransi",
+  "minimum3": "Memerlukan sekurang-kurangnya 3 pemacu",
+  "minimum4": "Memerlukan sekurang-kurangnya 4 pemacu",
+  "pairs": "Perlu bilangan pemacu genap, sekurang-kurangnya 4",
+  "countError": "Masukkan nombor bulat dari 2 hingga 1024.",
+  "sizeError": "Masukkan kapasiti dari 1 GB hingga 1000 TB dalam GB bulat.",
+  "empty": "Masukkan bilangan pemacu dan kapasiti setiap pemacu untuk membandingkan aras RAID.",
+  "note": "Kira hanya pemacu sama kapasiti, tidak termasuk pemacu ganti. Ruang ditunjukkan sebelum pemformatan.",
+  "tolerance": "Bilangan kegagalan meliputi sebarang gabungan pemacu. RAID 10 boleh bertahan daripada kegagalan tambahan jika setiap pasangan cermin mempunyai satu pemacu yang berfungsi."
+}

@@ -1,0 +1,17 @@
+{
+  "count": "Unidades activas",
+  "size": "Capacidad por unidad",
+  "unit": "Unidad de capacidad",
+  "raw": "Capacidad bruta",
+  "usable": "Capacidad utilizable",
+  "efficiency": "Eficiencia",
+  "failures": "Fallos tolerados",
+  "minimum3": "Requiere al menos 3 unidades",
+  "minimum4": "Requiere al menos 4 unidades",
+  "pairs": "Requiere un número par de unidades, al menos 4",
+  "countError": "Introduce un número entero entre 2 y 1024.",
+  "sizeError": "Introduce una capacidad de 1 GB a 1000 TB en GB enteros.",
+  "empty": "Introduce el número de unidades y su capacidad para comparar los niveles RAID.",
+  "note": "Cuenta solo las unidades activas de igual capacidad, sin las de repuesto. El espacio se muestra antes del formateo.",
+  "tolerance": "El número de fallos cubre cualquier combinación de unidades. RAID 10 puede soportar más fallos si cada pareja en espejo conserva una unidad operativa."
+}

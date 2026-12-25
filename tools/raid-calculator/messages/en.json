@@ -1,0 +1,17 @@
+{
+  "count": "Active drives",
+  "size": "Capacity per drive",
+  "unit": "Drive capacity unit",
+  "raw": "Raw capacity",
+  "usable": "Usable capacity",
+  "efficiency": "Storage efficiency",
+  "failures": "Drive failures tolerated",
+  "minimum3": "Requires at least 3 drives",
+  "minimum4": "Requires at least 4 drives",
+  "pairs": "Requires an even number of drives, at least 4",
+  "countError": "Enter a whole number from 2 to 1024.",
+  "sizeError": "Enter a capacity from 1 GB to 1000 TB in whole GB.",
+  "empty": "Enter the number of drives and capacity per drive to compare RAID levels.",
+  "note": "Count equal-sized drives only, excluding spares. Space is shown before formatting.",
+  "tolerance": "The failure count covers any combination of drives. RAID 10 can survive additional failures if each mirrored pair keeps one working drive."
+}

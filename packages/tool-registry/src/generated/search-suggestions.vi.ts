@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raffle-ticket-generator",
   },
   {
+    category: "device",
+    name: "Công cụ tính dung lượng RAID",
+    slug: "raid-calculator",
+  },
+  {
     category: "random",
     name: "Trình tạo tọa độ ngẫu nhiên",
     slug: "random-coordinate-generator",

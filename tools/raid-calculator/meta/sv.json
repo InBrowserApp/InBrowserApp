@@ -1,0 +1,4 @@
+{
+  "name": "RAID-kapacitetskalkylator",
+  "description": "Jämför användbart utrymme i TB och TiB, lagringseffektivitet och feltolerans för RAID 0, 1, 5, 6 och 10. Planera en NAS med lika stora diskar."
+}

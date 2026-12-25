@@ -1,0 +1,17 @@
+{
+  "count": "Aktywne dyski",
+  "size": "Pojemność dysku",
+  "unit": "Jednostka pojemności",
+  "raw": "Pojemność surowa",
+  "usable": "Pojemność użytkowa",
+  "efficiency": "Efektywność wykorzystania",
+  "failures": "Tolerowane awarie dysków",
+  "minimum3": "Wymaga co najmniej 3 dysków",
+  "minimum4": "Wymaga co najmniej 4 dysków",
+  "pairs": "Wymaga parzystej liczby dysków, co najmniej 4",
+  "countError": "Podaj liczbę całkowitą od 2 do 1024.",
+  "sizeError": "Podaj pojemność od 1 GB do 1000 TB w pełnych GB.",
+  "empty": "Podaj liczbę dysków i pojemność każdego z nich, aby porównać poziomy RAID.",
+  "note": "Uwzględnij tylko dyski o równej pojemności, bez dysków zapasowych. Wynik nie uwzględnia formatowania.",
+  "tolerance": "Liczba awarii dotyczy dowolnej kombinacji dysków. RAID 10 może przetrwać więcej awarii, jeśli w każdej parze lustrzanej pozostanie sprawny dysk."
+}

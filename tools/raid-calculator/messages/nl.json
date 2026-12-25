@@ -1,0 +1,17 @@
+{
+  "count": "Actieve schijven",
+  "size": "Capaciteit per schijf",
+  "unit": "Eenheid schijfcapaciteit",
+  "raw": "Brutocapaciteit",
+  "usable": "Bruikbare capaciteit",
+  "efficiency": "Opslagefficiëntie",
+  "failures": "Uitval van schijven",
+  "minimum3": "Minimaal 3 schijven nodig",
+  "minimum4": "Minimaal 4 schijven nodig",
+  "pairs": "Even aantal schijven nodig, minimaal 4",
+  "countError": "Voer een geheel getal van 2 tot 1024 in.",
+  "sizeError": "Voer een capaciteit van 1 GB tot 1000 TB in hele GB in.",
+  "empty": "Voer het aantal schijven en de capaciteit per schijf in om RAID-niveaus te vergelijken.",
+  "note": "Tel alleen actieve, even grote schijven mee, zonder reserveschijven. De ruimte wordt vóór formatteren getoond.",
+  "tolerance": "Het aantal geldt voor elke combinatie van uitgevallen schijven. RAID 10 kan extra uitval overleven zolang elk gespiegeld paar één werkende schijf behoudt."
+}

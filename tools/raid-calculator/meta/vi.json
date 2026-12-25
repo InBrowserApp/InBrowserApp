@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính dung lượng RAID",
+  "description": "So sánh dung lượng sử dụng theo TB và TiB, hiệu suất lưu trữ và số ổ có thể hỏng của RAID 0, 1, 5, 6 và 10. Lên kế hoạch NAS với các ổ cùng dung lượng."
+}

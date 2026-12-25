@@ -1,0 +1,17 @@
+{
+  "count": "Số ổ đang dùng",
+  "size": "Dung lượng mỗi ổ",
+  "unit": "Đơn vị dung lượng",
+  "raw": "Tổng dung lượng thô",
+  "usable": "Dung lượng sử dụng",
+  "efficiency": "Hiệu suất lưu trữ",
+  "failures": "Số ổ được phép hỏng",
+  "minimum3": "Cần ít nhất 3 ổ",
+  "minimum4": "Cần ít nhất 4 ổ",
+  "pairs": "Cần số ổ chẵn, ít nhất 4 ổ",
+  "countError": "Nhập số nguyên từ 2 đến 1024.",
+  "sizeError": "Nhập dung lượng từ 1 GB đến 1000 TB theo số GB nguyên.",
+  "empty": "Nhập số ổ và dung lượng mỗi ổ để so sánh các cấp RAID.",
+  "note": "Chỉ tính các ổ đang dùng có cùng dung lượng, không tính ổ dự phòng. Dung lượng hiển thị trước khi định dạng.",
+  "tolerance": "Số ổ hỏng áp dụng cho mọi tổ hợp ổ. RAID 10 có thể chịu thêm ổ hỏng nếu mỗi cặp nhân bản còn một ổ hoạt động."
+}

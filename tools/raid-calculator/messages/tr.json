@@ -1,0 +1,17 @@
+{
+  "count": "Etkin diskler",
+  "size": "Disk başına kapasite",
+  "unit": "Kapasite birimi",
+  "raw": "Ham kapasite",
+  "usable": "Kullanılabilir kapasite",
+  "efficiency": "Depolama verimliliği",
+  "failures": "Tolere edilen disk arızası",
+  "minimum3": "En az 3 disk gerekir",
+  "minimum4": "En az 4 disk gerekir",
+  "pairs": "En az 4 ve çift sayıda disk gerekir",
+  "countError": "2 ile 1024 arasında bir tam sayı girin.",
+  "sizeError": "1 GB ile 1000 TB arasında, tam GB cinsinden kapasite girin.",
+  "empty": "RAID düzeylerini karşılaştırmak için disk sayısını ve disk başına kapasiteyi girin.",
+  "note": "Yedek diskler hariç yalnızca eşit kapasiteli diskleri sayın. Alan biçimlendirme öncesidir.",
+  "tolerance": "Arıza sayısı, disklerin her türlü kombinasyonu için geçerlidir. Her aynalı çiftte bir disk çalışırsa RAID 10 daha fazla arızaya dayanabilir."
+}

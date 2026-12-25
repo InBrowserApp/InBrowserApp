@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator pojemności RAID",
+  "description": "Porównaj pojemność użytkową w TB i TiB, efektywność wykorzystania dysków oraz odporność na awarie dla RAID 0, 1, 5, 6 i 10. Zaplanuj NAS z dyskami o równej pojemności."
+}

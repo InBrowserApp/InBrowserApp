@@ -1,0 +1,4 @@
+{
+  "name": "RAID-capaciteitscalculator",
+  "description": "Vergelijk bruikbare ruimte in TB en TiB, opslagefficiëntie en tolerantie voor schijfuitval voor RAID 0, 1, 5, 6 en 10. Plan een NAS met even grote schijven."
+}
