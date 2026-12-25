@@ -59,14 +59,24 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
   const size = fileSizeFormatter(lang)
   const player = useRef<HTMLVideoElement>(null)
   const active = useRef<AbortController>(null)
-  const [failedOutput, setFailedOutput] = useState(false)
-  const [unavailable, setUnavailable] = useState(false)
+  const [previewFailure, setPreviewFailure] = useState<"source" | "output">()
+  const action = useRef<HTMLButtonElement>(null)
+  const download = useRef<HTMLAnchorElement>(null)
+  const focusDownload = useRef(false)
   const [result, setResult] = useState<Result>()
   const source = useObjectUrl(file)
   const url = useObjectUrl(result instanceof Blob ? result : null)
   const output = result instanceof Blob && url
   const working = result === "working"
   useEffect(() => () => active.current?.abort(), [])
+  useEffect(() => {
+    if (
+      output &&
+      focusDownload.current &&
+      document.activeElement === document.body
+    )
+      download.current?.focus()
+  }, [output])
   async function run() {
     if (active.current) return
     player.current?.pause()
@@ -76,7 +86,10 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
     try {
       const { convertVideo } = await import("./media")
       const blob = await convertVideo(file, controller.signal)
-      if (!controller.signal.aborted) setResult(blob)
+      if (!controller.signal.aborted) {
+        focusDownload.current = document.activeElement === action.current
+        setResult(blob)
+      }
     } catch {
       if (!controller.signal.aborted) setResult("failed")
     } finally {
@@ -96,7 +109,7 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
           hasSingleVideoTrack(file, { requireSingleAudioTrack: true })
         )
         .catch(() => false))
-    if (player.current === video && !valid) setUnavailable(true)
+    if (player.current === video && !valid) setPreviewFailure("source")
   }
   return (
     <ToolPanelCard>
@@ -114,9 +127,16 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
               </div>
             )}
           </dl>
+          {working && (
+            <span role="status" className="flex items-center gap-2 text-sm">
+              <LoaderCircle className="size-4 shrink-0 motion-safe:animate-spin" />
+              {m.working}
+            </span>
+          )}
           {output ? (
             <Button asChild className={button}>
               <a
+                ref={download}
                 href={output}
                 download={fitDownloadName(
                   (file.name.replace(/\.[^.]+$/, "") || "video") + ".mp4"
@@ -128,27 +148,15 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
             </Button>
           ) : (
             <Button
+              ref={action}
               className={button}
-              disabled={working || result instanceof Blob}
-              onClick={() => void run()}
+              variant={working ? "outline" : "default"}
+              disabled={result instanceof Blob}
+              onClick={working ? cancel : () => void run()}
             >
-              {working ? (
-                <LoaderCircle className="motion-safe:animate-spin" />
-              ) : (
-                <ArrowLeftRight />
-              )}
-              {working ? m.working : m.convert}
+              {!working && <ArrowLeftRight />}
+              {working ? m.cancel : m.convert}
             </Button>
-          )}
-          {working && (
-            <>
-              <span role="status" className="sr-only">
-                {m.working}
-              </span>
-              <Button variant="outline" className={button} onClick={cancel}>
-                {m.cancel}
-              </Button>
-            </>
           )}
           {result === "failed" && (
             <p role="alert" className="text-sm text-destructive">
@@ -156,12 +164,12 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
             </p>
           )}
         </div>
-        {output || !unavailable ? (
+        {output || previewFailure !== "source" ? (
           <div className="grid gap-2">
             <span role="status" className="text-sm font-medium">
               {output ? m.ready : m.sourcePreview}
             </span>
-            {output && failedOutput ? (
+            {output && previewFailure === "output" ? (
               <p className="text-sm text-muted-foreground">{m.previewError}</p>
             ) : (
               // oxlint-disable-next-line jsx-a11y/media-has-caption -- User-provided original and edited video previews.
@@ -178,8 +186,7 @@ function Editor({ file, m, lang }: { file: File; m: Messages; lang: string }) {
                   if (!output) void inspect(e.currentTarget)
                 }}
                 onError={() => {
-                  if (output) setFailedOutput(true)
-                  else setUnavailable(true)
+                  setPreviewFailure(output ? "output" : "source")
                 }}
               />
             )}

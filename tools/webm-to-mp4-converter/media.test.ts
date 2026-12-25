@@ -13,10 +13,8 @@ vi.mock("@workspace/local-media", () => ({
 const file = new File([], "clip.webm")
 const signal = new AbortController().signal
 const video = { index: 2, width: 321, height: 181 }
-function probe(streams: object[], duration?: string) {
-  worker.ffmpeg.readFile.mockResolvedValueOnce(
-    JSON.stringify({ streams, format: { duration } })
-  )
+function probe(streams: object[]) {
+  worker.ffmpeg.readFile.mockResolvedValueOnce(JSON.stringify({ streams }))
 }
 beforeEach(() => {
   vi.resetAllMocks()
@@ -34,6 +32,10 @@ it("converts durationless recordings and selects the main tracks", async () => {
       "libx264",
       "aac",
       "vfr",
+      "-enc_time_base",
+      "1:1000",
+      "-abort_on",
+      "empty_output_stream",
       "pad=ceil(iw/2)*2:ceil(ih/2)*2",
     ])
   )
