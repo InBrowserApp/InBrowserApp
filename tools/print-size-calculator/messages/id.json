@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Piksel ke ukuran cetak",
+  "fromSize": "Ukuran cetak ke piksel",
+  "unit": "Satuan masukan",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "swap": "Tukar lebar dan tinggi",
+  "resolution": "Resolusi (PPI)",
+  "presets": "Ukuran umum",
+  "physical": "Ukuran cetak",
+  "minimum": "Piksel minimum",
+  "nearest": "Piksel hasil pembulatan terdekat",
+  "rounding": "Untuk memenuhi resolusi yang diminta, jumlah piksel minimum dihitung dengan membulatkan lebar dan tinggi ke atas.",
+  "empty": "Masukkan lebar, tinggi, dan resolusi.",
+  "positive": "Masukkan angka positif hingga 12 digit.",
+  "integer": "Masukkan bilangan bulat positif hingga 12 digit.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

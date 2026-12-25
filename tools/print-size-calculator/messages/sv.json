@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pixlar till utskriftsstorlek",
+  "fromSize": "Utskriftsstorlek till pixlar",
+  "unit": "Enhet för inmatning",
+  "width": "Bredd",
+  "height": "Höjd",
+  "swap": "Byt plats på bredd och höjd",
+  "resolution": "Upplösning (PPI)",
+  "presets": "Vanliga format",
+  "physical": "Utskriftsstorlek",
+  "minimum": "Minsta antal pixlar",
+  "nearest": "Avrundat till närmaste pixel",
+  "rounding": "För att nå önskad upplösning avrundas båda måtten uppåt när minimiantalet beräknas.",
+  "empty": "Ange båda måtten och upplösningen.",
+  "positive": "Ange ett positivt tal med högst 12 siffror.",
+  "integer": "Ange ett positivt heltal med högst 12 siffror.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Tính kích thước ảnh in",
+  "description": "Đổi pixel sang inch, cm và mm theo PPI hoặc tính số pixel cần có theo kích thước in. Tra cứu khổ A4, Letter và các cỡ ảnh phổ biến ở 300 DPI."
+}

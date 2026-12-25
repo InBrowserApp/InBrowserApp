@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ukuran Cetak",
+  "description": "Konversi piksel ke inci, cm, dan mm berdasarkan PPI atau hitung kebutuhan piksel dari ukuran cetak. Cek ukuran A4, Letter, dan foto standar pada 300 DPI."
+}

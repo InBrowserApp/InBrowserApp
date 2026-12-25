@@ -4038,6 +4038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "image",
+    name: "인쇄 크기 계산기",
+    slug: "print-size-calculator",
+  },
+  {
     category: "time",
     name: "인쇄용 월간 달력",
     slug: "printable-monthly-calendar",

@@ -1,0 +1,20 @@
+{
+  "fromPixels": "像素轉列印尺寸",
+  "fromSize": "列印尺寸轉像素",
+  "unit": "輸入單位",
+  "width": "寬度",
+  "height": "高度",
+  "swap": "互換寬高",
+  "resolution": "解析度 (PPI)",
+  "presets": "常用尺寸",
+  "physical": "列印尺寸",
+  "minimum": "最少所需像素",
+  "nearest": "四捨五入後的像素",
+  "rounding": "為達到指定解析度，計算最少所需像素時，寬高都採無條件進位。",
+  "empty": "請輸入寬度、高度和解析度。",
+  "positive": "請輸入正數，最多 12 位數字。",
+  "integer": "請輸入最多 12 位的正整數。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

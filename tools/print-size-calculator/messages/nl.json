@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pixels naar afdrukformaat",
+  "fromSize": "Afdrukformaat naar pixels",
+  "unit": "Invoereenheid",
+  "width": "Breedte",
+  "height": "Hoogte",
+  "swap": "Breedte en hoogte omwisselen",
+  "resolution": "Resolutie (PPI)",
+  "presets": "Gangbare formaten",
+  "physical": "Afdrukformaat",
+  "minimum": "Minimaal aantal pixels",
+  "nearest": "Afgerond op de dichtstbijzijnde pixel",
+  "rounding": "Voor het minimum worden beide afmetingen naar boven afgerond om de gevraagde resolutie te halen.",
+  "empty": "Vul beide afmetingen en de resolutie in.",
+  "positive": "Vul een positief getal van maximaal 12 cijfers in.",
+  "integer": "Vul een positief geheel getal van maximaal 12 cijfers in.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

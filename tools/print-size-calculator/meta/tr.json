@@ -1,0 +1,4 @@
+{
+  "name": "Baskı Boyutu Hesaplama",
+  "description": "Seçtiğiniz PPI değerinde pikseli inç, cm ve mm cinsine çevirin. Fotoğraf, A4 ve Letter baskıları için 300 DPI’da gereken piksel boyutlarını hesaplayın."
+}

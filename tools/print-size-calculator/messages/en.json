@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pixels to print size",
+  "fromSize": "Print size to pixels",
+  "unit": "Input unit",
+  "width": "Width",
+  "height": "Height",
+  "swap": "Swap width and height",
+  "resolution": "Resolution (PPI)",
+  "presets": "Common sizes",
+  "physical": "Print size",
+  "minimum": "Minimum pixels",
+  "nearest": "Nearest whole pixels",
+  "rounding": "The minimum rounds each dimension up to meet the requested resolution.",
+  "empty": "Enter both dimensions and a resolution.",
+  "positive": "Enter a positive number with up to 12 digits.",
+  "integer": "Enter a positive whole number with up to 12 digits.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
