@@ -4794,6 +4794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Solarmodul-Rechner",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Rechner für Lösungskonzentration und Verdünnung",
     slug: "solution-concentration-calculator",
   },

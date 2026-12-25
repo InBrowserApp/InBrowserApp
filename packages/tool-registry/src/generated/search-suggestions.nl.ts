@@ -4794,6 +4794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Zonnepanelen berekenen",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Calculator voor concentratie en verdunning van oplossingen",
     slug: "solution-concentration-calculator",
   },

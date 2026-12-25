@@ -4794,6 +4794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة الألواح الشمسية",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة تركيز المحاليل والتخفيف",
     slug: "solution-concentration-calculator",
   },

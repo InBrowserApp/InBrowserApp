@@ -124312,6 +124312,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "solar-panel-calculator",
+    category: "science",
+    icon: "sun",
+    tags: [
+      "solar panel calculator",
+      "how many solar panels do I need",
+      "photovoltaic",
+      "PV system size",
+      "peak sun hours",
+      "solar energy",
+      "solar output",
+      "kWh",
+      "kWp",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الألواح الشمسية",
+        description:
+          "قدّر عدد الألواح الشمسية من استهلاك الكهرباء وساعات ذروة الشمس وقدرة اللوح، واعرض حجم النظام والإنتاج السنوي ونسبة التغطية.",
+      },
+      de: {
+        name: "Solarmodul-Rechner",
+        description:
+          "Berechne aus Stromverbrauch, vollen Sonnenstunden und Modulleistung, wie viele Solarmodule du brauchst. Sieh dir den Jahresertrag und die Anlagenleistung an.",
+      },
+      en: {
+        name: "Solar Panel Calculator",
+        description:
+          "Estimate how many solar panels you need from your electricity use, peak sun hours and panel wattage. See system size, annual output and the share of usage covered.",
+      },
+      es: {
+        name: "Calculadora de paneles solares",
+        description:
+          "Estima cuántos paneles solares necesitas según consumo, horas solares pico y potencia. Consulta tamaño del sistema, producción anual y porcentaje cubierto.",
+      },
+      fr: {
+        name: "Calculatrice de panneaux solaires",
+        description:
+          "Estimez le nombre de panneaux selon la consommation, les heures de soleil de pointe et leur puissance. Consultez la taille du système, la production annuelle et la part couverte.",
+      },
+      he: {
+        name: "מחשבון פאנלים סולאריים",
+        description:
+          "העריכו מספר פאנלים סולאריים לפי צריכת חשמל, שעות שמש שיא והספק הפאנל. צפו בגודל המערכת, בתפוקה השנתית ובכיסוי הצריכה.",
+      },
+      hi: {
+        name: "सोलर पैनल कैलकुलेटर",
+        description:
+          "बिजली उपयोग, चरम सौर घंटे और पैनल वाट क्षमता से पैनलों की संख्या, सिस्टम क्षमता, वार्षिक उत्पादन और उपयोग कवरेज का अनुमान लें।",
+      },
+      id: {
+        name: "Kalkulator Panel Surya",
+        description:
+          "Perkirakan jumlah panel surya dari penggunaan listrik, jam matahari puncak dan daya panel. Lihat ukuran sistem, output tahunan dan cakupan penggunaan.",
+      },
+      it: {
+        name: "Calcolatrice pannelli solari",
+        description:
+          "Stima quanti pannelli servono da consumo, ore di sole di picco e potenza. Visualizza dimensioni dell’impianto, produzione annua e quota coperta.",
+      },
+      ja: {
+        name: "太陽光パネル計算機",
+        description:
+          "電力使用量、ピーク日射時間、パネル定格出力から必要枚数を推定し、システム容量、年間発電量、使用量に対する割合を表示します。",
+      },
+      ko: {
+        name: "태양광 패널 계산기",
+        description:
+          "전기 사용량, 피크 일조 시간과 패널 정격 출력으로 필요한 패널 수를 추정합니다. 시스템 용량, 연간 발전량과 사용량 대비 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panel Suria",
+        description:
+          "Anggarkan bilangan panel suria daripada penggunaan elektrik, jam matahari puncak dan kuasa panel. Lihat saiz sistem, output tahunan dan liputan penggunaan.",
+      },
+      nl: {
+        name: "Zonnepanelen berekenen",
+        description:
+          "Schat het aantal zonnepanelen op basis van stroomverbruik, piekzonuren en paneelvermogen.",
+      },
+      no: {
+        name: "Solcellekalkulator",
+        description:
+          "Anslå antall solcellepaneler fra strømforbruk, effektive soltimer og paneleffekt.",
+      },
+      pl: {
+        name: "Kalkulator paneli fotowoltaicznych",
+        description:
+          "Oszacuj liczbę paneli z zużycia energii, szczytowych godzin słonecznych i mocy panelu.",
+      },
+      pt: {
+        name: "Calculadora de painéis solares",
+        description:
+          "Estime quantos painéis solares precisa pelo consumo, horas de sol pleno e potência. Veja a potência do sistema, produção anual e parcela coberta.",
+      },
+      ru: {
+        name: "Калькулятор солнечных панелей",
+        description:
+          "Оцените число солнечных панелей по потреблению, пиковым солнечным часам и мощности панели.",
+      },
+      sv: {
+        name: "Solcellskalkylator",
+        description:
+          "Uppskatta antalet solpaneler från elförbrukning, effektiva soltimmar och paneleffekt.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผงโซลาร์เซลล์",
+        description:
+          "ประมาณจำนวนแผงโซลาร์เซลล์จากการใช้ไฟฟ้า ชั่วโมงแสงแดดสูงสุดและกำลังแผง ดูขนาดระบบ ผลิตไฟฟ้ารายปีและสัดส่วนการใช้ที่ครอบคลุม",
+      },
+      tr: {
+        name: "Güneş Paneli Hesaplayıcı",
+        description:
+          "Elektrik tüketimi, tepe güneşlenme süresi ve panel gücünden gereken panel sayısını tahmin edin. Sistem kapasitesini, yıllık üretimi ve karşılanan payı görün.",
+      },
+      vi: {
+        name: "Máy tính tấm pin mặt trời",
+        description:
+          "Ước tính số tấm pin từ điện năng sử dụng, số giờ nắng đỉnh và công suất tấm pin. Xem công suất hệ thống, sản lượng năm và tỷ lệ sử dụng được bù đắp.",
+      },
+      "zh-CN": {
+        name: "太阳能板计算器",
+        description:
+          "根据用电量、峰值日照时数和太阳能板功率估算所需数量，查看系统容量、年发电量和用电覆盖比例。",
+      },
+      "zh-TW": {
+        name: "太陽能板計算機",
+        description:
+          "根據用電量、尖峰日照時數和太陽能板功率估算所需數量，查看系統容量、年發電量和用電涵蓋比例。",
+      },
+    },
+  },
+  {
     slug: "solution-concentration-calculator",
     category: "science",
     icon: "flask-conical",

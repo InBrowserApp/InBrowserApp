@@ -4794,6 +4794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculatrice de panneaux solaires",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de concentration et de dilution de solutions",
     slug: "solution-concentration-calculator",
   },

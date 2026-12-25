@@ -4794,6 +4794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор солнечных панелей",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор концентрации и разбавления растворов",
     slug: "solution-concentration-calculator",
   },
