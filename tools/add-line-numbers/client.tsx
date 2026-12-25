@@ -52,6 +52,7 @@ export default function AddLineNumbers({
             </Button>
           </div>
           <Textarea
+            data-line-number-editor=""
             ref={source}
             aria-invalid={result.error === "large"}
             aria-describedby={
@@ -136,6 +137,7 @@ export default function AddLineNumbers({
             </span>
           </div>
           <Textarea
+            data-line-number-editor=""
             id={id + "-output"}
             className={editor}
             readOnly
