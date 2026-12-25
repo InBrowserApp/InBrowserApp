@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "math",
+  secondaryCategories: ["games"],
   icon: "dumbbell",
   tags: [
     "one rep max calculator",

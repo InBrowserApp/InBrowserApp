@@ -91236,6 +91236,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "one-rep-max-calculator",
     category: "math",
+    secondaryCategories: ["games"],
     icon: "dumbbell",
     tags: [
       "one rep max calculator",

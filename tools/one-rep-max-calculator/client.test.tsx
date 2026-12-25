@@ -72,3 +72,18 @@ test.each([
   enter(value)
   expect(result()).toContain((75).toLocaleString(lang) + " kg")
 })
+
+test("rounds percentage loads only at display and copy time", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  const { enter, select } = start()
+  enter("20.5")
+  select(m.reps, "8")
+  expect(screen.getByText("75%").nextElementSibling?.textContent).toBe(
+    "19.48 kg"
+  )
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("75% · 19.48 kg")
+  )
+})

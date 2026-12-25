@@ -41,14 +41,17 @@ export default function OneRepMaxCalculator({
     parsed.kind === "valid" && !/e/i.test(raw) && raw.length <= 20
       ? Number(parsed.value)
       : 0
-  const invalid = !!raw && !(weight > 0)
+  const empty = parsed.kind === "empty"
+  const hasResult = weight > 0
+  const invalid = !empty && !hasResult
   const converted =
     input.unit === unit
       ? weight
       : unit === "kg"
         ? weight * 0.45359237
         : weight / 0.45359237
-  const max = reps === 1 ? converted : (converted * (30 + reps)) / 30
+  // Apply the percentage before division to avoid rounding the intermediate max.
+  const numerator = converted * (reps === 1 ? 30 : 30 + reps)
   const format = (n: number) =>
     n.toLocaleString(lang, {
       useGrouping: false,
@@ -56,12 +59,14 @@ export default function OneRepMaxCalculator({
         ? { maximumSignificantDigits: 3 }
         : { maximumFractionDigits: 2 }),
     })
-  const load = (n: number) => format(n) + " " + unit
-  const rows = percentages.map((p) => ({
-    label: (p / 100).toLocaleString(lang, { style: "percent" }),
-    value: load((max * p) / 100),
-  }))
-  const empty = !raw
+  const load = (percent: number) =>
+    format((numerator * percent) / 3000) + " " + unit
+  const rows = hasResult
+    ? percentages.map((p) => ({
+        label: (p / 100).toLocaleString(lang, { style: "percent" }),
+        value: load(p),
+      }))
+    : []
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <fieldset
@@ -98,7 +103,7 @@ export default function OneRepMaxCalculator({
               aria-invalid={invalid}
               aria-describedby={invalid ? id + "-error" : undefined}
               value={
-                input.unit === unit || invalid || empty
+                input.unit === unit || !hasResult
                   ? input.text
                   : format(converted)
               }
@@ -143,24 +148,25 @@ export default function OneRepMaxCalculator({
       </fieldset>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
         <div role="status">
-          {invalid || empty ? (
+          {!hasResult ? (
             <p className="text-muted-foreground">{m.empty}</p>
           ) : (
             <>
               <p className="text-sm text-muted-foreground">{m.max}</p>
               <bdi dir="ltr" className="text-3xl font-semibold tabular-nums">
-                {load(max)}
+                {load(100)}
               </bdi>
             </>
           )}
         </div>
-        {!invalid && !empty && (
+        {hasResult && (
           <>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="font-medium">{m.loads}</h2>
               <ToolCopyButton
+                disabled={!ready}
                 value={[
-                  m.max + ": " + load(max),
+                  m.max + ": " + load(100),
                   ...rows.map((r) => r.label + " · " + r.value),
                 ].join("\n")}
                 copyLabel={m.copy}

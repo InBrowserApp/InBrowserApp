@@ -93665,6 +93665,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "one-rep-max-calculator",
     category: "math",
+    secondaryCategories: ["games"],
     icon: "dumbbell",
     tags: [
       "one rep max calculator",
@@ -241982,6 +241983,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "one-rep-max-calculator": {
     slug: "one-rep-max-calculator",
     category: "math",
+    secondaryCategories: ["games"],
     icon: "dumbbell",
     tags: [
       "one rep max calculator",
