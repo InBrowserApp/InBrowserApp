@@ -5348,6 +5348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "video",
+    name: "แปลง WebM เป็น MP4",
+    slug: "webm-to-mp4-converter",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือจัดผังที่นั่งงานแต่งงาน",
     slug: "wedding-seating-chart-maker",

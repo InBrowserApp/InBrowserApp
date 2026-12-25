@@ -1,0 +1,18 @@
+{
+  "chooseFile": "WebM video seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya bir videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "sourcePreviewError": "Tarayıcınız kaynağı önizleyemiyor. Yine de MP4 dışa aktarabilirsiniz.",
+  "cancel": "İptal",
+  "failed": "Video dönüştürülemedi. VP8 veya VP9 video içeren oynatılabilir bir WebM dosyası deneyin.",
+  "ready": "MP4 hazır",
+  "preview": "Dışa aktarılan videoyu önizle",
+  "download": "MP4 indir",
+  "sourcePreview": "Orijinal video",
+  "limits": "En fazla 100 MiB. Ana video ve ses parçaları H.264 ve AAC biçimine dönüştürülür.",
+  "working": "MP4’e dönüştürülüyor…",
+  "tooLarge": "En fazla 100 MiB boyutunda bir video seçin.",
+  "previewError": "MP4 dosyasını, kodeğini destekleyen bir oynatıcıda oynatmak için indirin.",
+  "convert": "MP4’e dönüştür"
+}

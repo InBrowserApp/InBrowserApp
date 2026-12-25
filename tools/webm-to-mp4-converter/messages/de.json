@@ -1,0 +1,18 @@
+{
+  "chooseFile": "WebM-Video auswählen",
+  "changeFile": "Video ändern",
+  "dropHint": "oder Video hier ablegen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "sourcePreviewError": "Dein Browser kann die Quelle nicht anzeigen. Du kannst trotzdem ein MP4 exportieren.",
+  "cancel": "Abbrechen",
+  "failed": "Video konnte nicht umgewandelt werden. Versuche eine abspielbare WebM-Datei mit VP8- oder VP9-Video.",
+  "ready": "MP4 bereit",
+  "preview": "Exportiertes Video ansehen",
+  "download": "MP4 herunterladen",
+  "sourcePreview": "Originalvideo",
+  "limits": "Bis zu 100 MiB. Die Hauptvideo- und Audiospur werden in H.264 und AAC umgewandelt.",
+  "working": "Wird in MP4 umgewandelt…",
+  "tooLarge": "Wähle ein Video mit höchstens 100 MiB.",
+  "previewError": "Lade das MP4 herunter und spiele es in einem Player ab, der den Codec unterstützt.",
+  "convert": "In MP4 umwandeln"
+}

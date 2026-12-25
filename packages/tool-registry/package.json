@@ -1076,6 +1076,7 @@
     "@tool/wavelength-calculator": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",
     "@tool/webcam-test": "workspace:*",
+    "@tool/webm-to-mp4-converter": "workspace:*",
     "@tool/wedding-seating-chart-maker": "workspace:*",
     "@tool/weighted-average-calculator": "workspace:*",
     "@tool/wgs84-gcj02-converter": "workspace:*",

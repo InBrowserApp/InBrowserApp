@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Escolher vídeo WebM",
+  "changeFile": "Trocar vídeo",
+  "dropHint": "ou solte um vídeo aqui",
+  "privacy": "Seu vídeo permanece neste dispositivo.",
+  "sourcePreviewError": "Seu navegador não consegue pré-visualizar o original. Você ainda pode exportar um MP4.",
+  "cancel": "Cancelar",
+  "failed": "Não foi possível converter o vídeo. Tente um arquivo WebM reproduzível com vídeo VP8 ou VP9.",
+  "ready": "MP4 pronto",
+  "preview": "Prévia do vídeo exportado",
+  "download": "Baixar MP4",
+  "sourcePreview": "Vídeo original",
+  "limits": "Até 100 MiB. As faixas principais de vídeo e áudio são convertidas para H.264 e AAC.",
+  "working": "Convertendo para MP4…",
+  "tooLarge": "Escolha um vídeo de até 100 MiB.",
+  "previewError": "Baixe o MP4 para reproduzi-lo em um player compatível com o codec.",
+  "convert": "Converter para MP4"
+}

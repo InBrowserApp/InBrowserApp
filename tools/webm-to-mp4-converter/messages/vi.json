@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn video WebM",
+  "changeFile": "Đổi video",
+  "dropHint": "hoặc thả video vào đây",
+  "privacy": "Video được giữ trên thiết bị này.",
+  "sourcePreviewError": "Trình duyệt không thể xem trước video gốc, nhưng bạn vẫn có thể xuất MP4.",
+  "cancel": "Hủy",
+  "failed": "Không thể chuyển đổi video. Hãy thử tệp WebM VP8 hoặc VP9 có thể phát.",
+  "ready": "MP4 đã sẵn sàng",
+  "preview": "Xem trước video đã xuất",
+  "download": "Tải MP4",
+  "sourcePreview": "Video gốc",
+  "limits": "Tối đa 100 MiB. Các luồng video và âm thanh chính được chuyển sang H.264 và AAC.",
+  "working": "Đang chuyển sang MP4…",
+  "tooLarge": "Chọn video không quá 100 MiB.",
+  "previewError": "Tải MP4 để phát bằng trình phát hỗ trợ codec của tệp.",
+  "convert": "Chuyển sang MP4"
+}

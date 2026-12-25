@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择 WebM 视频",
+  "changeFile": "更换视频",
+  "dropHint": "或将视频拖到这里",
+  "privacy": "视频保留在此设备上。",
+  "sourcePreviewError": "浏览器无法预览原视频，但仍可导出 MP4。",
+  "cancel": "取消",
+  "failed": "无法转换此视频。请尝试可播放的 VP8 或 VP9 WebM 文件。",
+  "ready": "MP4 已就绪",
+  "preview": "预览导出的视频",
+  "download": "下载 MP4",
+  "sourcePreview": "原视频",
+  "limits": "最大 100 MiB。主要视频和音频轨道将转换为 H.264 和 AAC。",
+  "working": "正在转换为 MP4…",
+  "tooLarge": "请选择不超过 100 MiB 的视频。",
+  "previewError": "请下载 MP4，并在支持其编解码器的视频播放器中播放。",
+  "convert": "转换为 MP4"
+}
