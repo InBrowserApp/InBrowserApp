@@ -3088,6 +3088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailing-label-printer",
   },
   {
+    category: "web",
+    name: "Генератор ссылок mailto",
+    slug: "mailto-link-generator",
+  },
+  {
     category: "ebook",
     name: "Конвертер Markdown и HTML в EPUB",
     slug: "markdown-html-to-epub-converter",

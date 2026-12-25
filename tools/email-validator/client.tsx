@@ -2,7 +2,10 @@ import { useId, useMemo, useState } from "react"
 
 import { EmailInputCard } from "./components/email-input-card"
 import { EmailResultsCard } from "./components/email-results-card"
-import { validateEmail, type EmailValidationResult } from "./core/email"
+import {
+  validateEmail,
+  type EmailValidationResult,
+} from "@workspace/email/address"
 import type { EmailValidatorMessages } from "./client/types"
 
 function getFeedbackMessage(

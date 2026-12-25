@@ -624,6 +624,7 @@
     "@tool/macros-to-calories-calculator": "workspace:*",
     "@tool/magnet-link-viewer": "workspace:*",
     "@tool/mailing-label-printer": "workspace:*",
+    "@tool/mailto-link-generator": "workspace:*",
     "@tool/markdown-html-to-epub-converter": "workspace:*",
     "@tool/markdown-local-link-checker": "workspace:*",
     "@tool/markdown-previewer": "workspace:*",
