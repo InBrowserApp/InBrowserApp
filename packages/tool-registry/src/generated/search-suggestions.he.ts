@@ -4983,6 +4983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון צעדים למיילים ולקילומטרים",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "פיצול ערוצי סטריאו",
     slug: "stereo-channel-splitter",

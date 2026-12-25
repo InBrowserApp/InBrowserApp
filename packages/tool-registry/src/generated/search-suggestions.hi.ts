@@ -4983,6 +4983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "कदमों से किलोमीटर और मील की दूरी का कैलकुलेटर",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "स्टीरियो चैनल अलग करें",
     slug: "stereo-channel-splitter",

@@ -4983,6 +4983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "Công cụ đổi số bước chân sang km và dặm",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "Tách kênh âm thanh stereo",
     slug: "stereo-channel-splitter",

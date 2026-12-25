@@ -4983,6 +4983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณระยะทางจากจำนวนก้าว เป็นกิโลเมตรและไมล์",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "เครื่องมือแยกช่องเสียงสเตอริโอ",
     slug: "stereo-channel-splitter",

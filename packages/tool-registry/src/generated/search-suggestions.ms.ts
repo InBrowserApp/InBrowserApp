@@ -4983,6 +4983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Langkah kepada Kilometer dan Batu",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "Pemisah Saluran Audio Stereo",
     slug: "stereo-channel-splitter",

@@ -4983,6 +4983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "Adımdan Kilometreye ve Mile Hesaplama",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "Stereo Kanal Ayırıcı",
     slug: "stereo-channel-splitter",
