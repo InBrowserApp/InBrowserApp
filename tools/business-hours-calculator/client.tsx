@@ -37,6 +37,13 @@ export default function BusinessHoursCalculator({
   const result = calculate(s)
   const add = s.mode === "add"
   const error = ready ? result.error : undefined
+  const scheduleError =
+    error === "work" || error === "pause" || error === "holiday"
+  const alert = error && (
+    <p id={id + "error"} role="alert" className="text-sm text-destructive">
+      {m[error]}
+    </p>
+  )
   const total = result.total
   const weekday = new Intl.DateTimeFormat(lang, {
     weekday: "short",
@@ -65,14 +72,16 @@ export default function BusinessHoursCalculator({
       })
     : ""
   const main = add ? deadline : duration
+  const isolate = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   const copy = main
     ? [
-        m.start + " · " + s.start.replace("T", " "),
-        ...(add
-          ? [m.deadline + " · " + deadline]
-          : [m.end + " · " + s.end.replace("T", " ")]),
-        m.result + " · " + duration,
-        m.decimal + " · " + decimal,
+        m.start + " · " + isolate(s.start.replace("T", " ")),
+        add
+          ? m.deadline + " · " + deadline
+          : m.end + " · " + isolate(s.end.replace("T", " ")),
+        m.result + " · " + isolate(duration),
+        m.decimal + " · " + isolate(decimal),
       ].join("\n")
     : ""
   function field(
@@ -135,10 +144,8 @@ export default function BusinessHoursCalculator({
               className="h-auto min-h-11 max-w-full whitespace-normal"
             />
           </div>
-          {error ? (
-            <p role="alert" className="text-sm text-destructive">
-              {m[error]}
-            </p>
+          {error && !scheduleError ? (
+            alert
           ) : (
             <output className="grid gap-2">
               <strong className="text-2xl font-semibold text-balance tabular-nums">
@@ -203,6 +210,7 @@ export default function BusinessHoursCalculator({
           {field("open")}
           {field("close")}
         </div>
+        {error === "work" && alert}
         <label className="flex min-h-11 cursor-pointer items-center gap-2 text-sm font-medium">
           <input
             type="checkbox"
@@ -218,20 +226,26 @@ export default function BusinessHoursCalculator({
             {field("to")}
           </div>
         )}
+        {error === "pause" && alert}
         <label className={label}>
           {m.holidays}
           <Textarea
             dir="ltr"
-            aria-describedby={id}
+            aria-invalid={error === "holiday"}
+            aria-describedby={error === "holiday" ? id + "error" : id}
             className="min-h-20 font-normal tabular-nums"
             rows={2}
             value={s.holidays}
             onChange={(e) => set({ ...s, holidays: e.target.value })}
           />
         </label>
-        <p id={id} className="-mt-2 text-sm text-muted-foreground">
-          {m.hint}
-        </p>
+        {error === "holiday" ? (
+          alert
+        ) : (
+          <p id={id} className="-mt-2 text-sm text-muted-foreground">
+            {m.hint}
+          </p>
+        )}
       </fieldset>
     </div>
   )

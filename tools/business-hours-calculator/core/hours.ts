@@ -31,13 +31,16 @@ function stamp(value: string) {
   const minutes = clock(time)
   return date && Number.isFinite(minutes) ? { date, minutes } : null
 }
-function whole(value: string) {
-  const digits = value
+function normalizeDigits(value: string) {
+  return value
     .trim()
     .normalize("NFKC")
     .replace(/[٠-٩۰-۹०-९๐-๙]/g, (d) =>
       String("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙".indexOf(d) % 10)
     )
+}
+function whole(value: string) {
+  const digits = normalizeDigits(value)
   return /^\d+$/.test(digits) ? Number(digits) : NaN
 }
 
@@ -62,16 +65,20 @@ export function calculate(s: Settings) {
   }
   const excluded = new Set<string>()
   for (const row of s.holidays.split("\n")) {
-    if (!row.trim()) continue
-    if (!parseISODateInput(row)) return { error: "holiday" } as const
-    excluded.add(row.trim())
+    const date = normalizeDigits(row)
+    if (!date) continue
+    if (!parseISODateInput(date)) return { error: "holiday" } as const
+    excluded.add(date)
   }
-  const hours = whole(s.hours),
-    minutes = whole(s.minutes)
-  if (!end && !(hours <= 99999 && minutes <= 59))
-    return { error: "duration" } as const
-  const requested = hours * 60 + minutes
-  if (!end && requested === 0) return { total: 0, deadline: s.start }
+  let requested = 0
+  if (!end) {
+    const hours = whole(s.hours),
+      minutes = whole(s.minutes)
+    if (!(hours <= 99999 && minutes <= 59))
+      return { error: "duration" } as const
+    requested = hours * 60 + minutes
+    if (requested === 0) return { total: 0, deadline: s.start }
+  }
   let total = 0
   // Use UTC only as a calendar grid. A local day always has 1440 wall-clock minutes.
   for (let i = 0; i <= maxDays; i++) {
