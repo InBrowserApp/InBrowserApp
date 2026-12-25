@@ -16,6 +16,10 @@ function solve(input: Partial<Values>, mode: Mode = "charge") {
   )
 }
 test("compares charging and discharging at one time constant", () => {
+  expect(
+    solve({ target: "4.999999999999999" }, "discharge").crossing! /
+      Number.EPSILON
+  ).toBeCloseTo(0.8, 14)
   const up = solve({}),
     down = solve({}, "discharge")
   expect(up.tau).toBeCloseTo(1, 14)
@@ -89,4 +93,24 @@ test("updates the curve, units and copied readings then resets", async () => {
   fill(4, "")
   fireEvent.click(button(m.reset))
   expect(screen.getByText("3.160603 V")).toBeTruthy()
+})
+test("keeps precise voltage labels and the marker at five time constants", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  const fields = screen.getAllByRole("textbox")
+  const set = (i: number, value: string) =>
+    fireEvent.change(fields[i]!, { target: { value } })
+  set(3, "5")
+  expect(
+    screen.getByRole("img").querySelector("circle")?.getAttribute("cx")
+  ).toBe("352")
+  set(4, "4.9999999")
+  expect(screen.getByText(/Time to .*4\.9999999 V/)).toBeTruthy()
+  fireEvent.click(button(m.copy))
+  expect(writeText).toHaveBeenCalledWith(expect.stringContaining("4.9999999 V"))
+  set(2, "4.9999999")
+  expect(screen.getByRole("alert").textContent).toContain("4.9999999 V")
+  set(3, "1e-20")
+  expect(screen.getByText(/E-20 V/)).toBeTruthy()
 })

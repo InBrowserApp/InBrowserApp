@@ -53,15 +53,12 @@ export function calculate(
   let crossing = null
   if (tau && full && target && target < full) {
     // Retain small changes near either endpoint.
-    const ratio = target / full
+    const [change, remaining] =
+      mode === "charge" ? [target, full - target] : [full - target, target]
     const delay =
-      mode === "charge"
-        ? ratio < 0.5
-          ? -Math.log1p(-ratio)
-          : -Math.log((full - target) / full)
-        : ratio < 0.5
-          ? -Math.log(ratio)
-          : -Math.log1p((target - full) / full)
+      change < remaining
+        ? -Math.log1p(-change / full)
+        : -Math.log(remaining / full)
     crossing = tau * delay
   }
   return { errors, tau, full, elapsed, target, time, voltage, crossing }

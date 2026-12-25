@@ -18,6 +18,15 @@ const action = "h-auto min-h-10 whitespace-normal max-w-full"
 function plotPoint(mode: Mode, t: number) {
   return [52 + t * 60, 176 - 160 * fraction(mode, t)]
 }
+function curvePoints(mode: Mode) {
+  return Array.from({ length: 101 }, (_, i) =>
+    plotPoint(mode, i / 20).join(",")
+  ).join(" ")
+}
+const curves = {
+  charge: curvePoints("charge"),
+  discharge: curvePoints("discharge"),
+}
 function Curve({
   mode,
   time,
@@ -27,10 +36,10 @@ function Curve({
   time: number | null
   label: string
 }) {
-  const line = Array.from({ length: 101 }, (_, i) =>
-    plotPoint(mode, i / 20).join(",")
-  ).join(" ")
-  const marker = time !== null && time <= 5 ? plotPoint(mode, time) : null
+  const marker =
+    time !== null && time <= 5 + 1e-12
+      ? plotPoint(mode, Math.min(time, 5))
+      : null
   return (
     <svg
       className="w-full [direction:ltr]"
@@ -60,7 +69,7 @@ function Curve({
         fill="none"
         strokeWidth="3"
         className="stroke-sky-700 dark:stroke-sky-400"
-        points={line}
+        points={curves[mode]}
       />
       {marker && (
         <g>
@@ -137,7 +146,10 @@ export default function RcTimeConstantCalculator({
       volts(voltage),
     ],
     [
-      m.threshold.replace("{voltage}", isolate(volts(target))),
+      m.threshold.replace(
+        "{voltage}",
+        isolate(target === null ? "—" : values.target.trim() + " V")
+      ),
       duration(crossing, lang),
     ],
   ] as const
@@ -217,7 +229,10 @@ export default function RcTimeConstantCalculator({
                   role="alert"
                   className="text-sm text-destructive"
                 >
-                  {m[error].replace("{voltage}", isolate(volts(full)))}
+                  {m[error].replace(
+                    "{voltage}",
+                    isolate(values.full.trim() + " V")
+                  )}
                 </p>
               )}
             </div>
