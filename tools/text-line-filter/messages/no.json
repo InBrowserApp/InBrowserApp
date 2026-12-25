@@ -1,0 +1,23 @@
+{
+  "source": "Inndatatekst",
+  "paste": "Lim inn en liste eller logg her",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "action": "Treffende linjer",
+  "keep": "Behold",
+  "remove": "Fjern",
+  "match": "Treffposisjon",
+  "contains": "Inneholder",
+  "starts": "Begynner med",
+  "ends": "Slutter med",
+  "query": "Søketekst",
+  "caseSensitive": "Skill mellom store og små bokstaver",
+  "output": "Filtrert tekst",
+  "prompt": "Legg til tekst og et søkeord for å se de filtrerte linjene.",
+  "none": "Ingen linjer igjen. Endre søketeksten eller filteret.",
+  "count": "Linjer beholdt: {kept} av {total}",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Lagre TXT"
+}

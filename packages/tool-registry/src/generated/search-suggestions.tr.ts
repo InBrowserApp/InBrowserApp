@@ -4919,6 +4919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metin Satırı Filtresi",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "Metin Satırı Sıralayıcı",
     slug: "text-line-sorter",
   },

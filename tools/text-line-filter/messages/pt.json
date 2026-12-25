@@ -1,0 +1,23 @@
+{
+  "source": "Texto de entrada",
+  "paste": "Cole uma lista ou log aqui",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "action": "Linhas correspondentes",
+  "keep": "Manter",
+  "remove": "Remover",
+  "match": "Posição da correspondência",
+  "contains": "Contém",
+  "starts": "Começa com",
+  "ends": "Termina com",
+  "query": "Texto de busca",
+  "caseSensitive": "Diferenciar maiúsculas e minúsculas",
+  "output": "Texto filtrado",
+  "prompt": "Adicione texto e um termo de busca para ver as linhas filtradas.",
+  "none": "Nenhuma linha restante. Altere o texto de busca ou o filtro.",
+  "count": "Linhas mantidas: {kept} de {total}",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Salvar TXT"
+}

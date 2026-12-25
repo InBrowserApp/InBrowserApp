@@ -90438,6 +90438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-line-filter",
+    language: "ar",
+  },
+  {
+    slug: "text-line-filter",
+    language: "de",
+  },
+  {
+    slug: "text-line-filter",
+    language: "en",
+  },
+  {
+    slug: "text-line-filter",
+    language: "es",
+  },
+  {
+    slug: "text-line-filter",
+    language: "fr",
+  },
+  {
+    slug: "text-line-filter",
+    language: "he",
+  },
+  {
+    slug: "text-line-filter",
+    language: "hi",
+  },
+  {
+    slug: "text-line-filter",
+    language: "id",
+  },
+  {
+    slug: "text-line-filter",
+    language: "it",
+  },
+  {
+    slug: "text-line-filter",
+    language: "ja",
+  },
+  {
+    slug: "text-line-filter",
+    language: "ko",
+  },
+  {
+    slug: "text-line-filter",
+    language: "ms",
+  },
+  {
+    slug: "text-line-filter",
+    language: "nl",
+  },
+  {
+    slug: "text-line-filter",
+    language: "no",
+  },
+  {
+    slug: "text-line-filter",
+    language: "pl",
+  },
+  {
+    slug: "text-line-filter",
+    language: "pt",
+  },
+  {
+    slug: "text-line-filter",
+    language: "ru",
+  },
+  {
+    slug: "text-line-filter",
+    language: "sv",
+  },
+  {
+    slug: "text-line-filter",
+    language: "th",
+  },
+  {
+    slug: "text-line-filter",
+    language: "tr",
+  },
+  {
+    slug: "text-line-filter",
+    language: "vi",
+  },
+  {
+    slug: "text-line-filter",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-line-filter",
+    language: "zh-TW",
+  },
+  {
     slug: "text-line-sorter",
     language: "ar",
   },

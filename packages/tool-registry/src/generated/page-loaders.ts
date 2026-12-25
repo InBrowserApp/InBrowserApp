@@ -1228,6 +1228,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/test-email-address-generator/page"),
   "text-diff": () => import("@tool/text-diff/page"),
   "text-encoding-converter": () => import("@tool/text-encoding-converter/page"),
+  "text-line-filter": () => import("@tool/text-line-filter/page"),
   "text-line-sorter": () => import("@tool/text-line-sorter/page"),
   "text-log-viewer": () => import("@tool/text-log-viewer/page"),
   "text-redactor": () => import("@tool/text-redactor/page"),

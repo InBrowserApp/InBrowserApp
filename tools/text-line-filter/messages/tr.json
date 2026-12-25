@@ -1,0 +1,23 @@
+{
+  "source": "Girdi metni",
+  "paste": "Buraya liste veya günlük yapıştırın",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "action": "Eşleşen satırlar",
+  "keep": "Tut",
+  "remove": "Kaldır",
+  "match": "Eşleşme konumu",
+  "contains": "İçerir",
+  "starts": "Şununla başlar",
+  "ends": "Şununla biter",
+  "query": "Aranacak metin",
+  "caseSensitive": "Büyük/küçük harfe duyarlı",
+  "output": "Filtrelenmiş metin",
+  "prompt": "Filtrelenmiş satırları görmek için metin ve arama terimi ekleyin.",
+  "none": "Hiç satır kalmadı. Arama metnini veya filtreyi değiştirin.",
+  "count": "Tutulan satır: {kept} / {total}",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": "TXT kaydet"
+}

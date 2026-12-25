@@ -4919,6 +4919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "टेक्स्ट पंक्ति फ़िल्टर",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "टेक्स्ट पंक्ति क्रमबद्धक",
     slug: "text-line-sorter",
   },

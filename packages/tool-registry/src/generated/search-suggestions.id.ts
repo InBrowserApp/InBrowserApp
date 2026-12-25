@@ -4919,6 +4919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Filter Baris Teks",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "Pengurut Baris Teks",
     slug: "text-line-sorter",
   },

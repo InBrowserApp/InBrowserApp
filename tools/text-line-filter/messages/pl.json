@@ -1,0 +1,23 @@
+{
+  "source": "Tekst wejściowy",
+  "paste": "Wklej tutaj listę lub dziennik",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "action": "Pasujące wiersze",
+  "keep": "Zachowaj",
+  "remove": "Usuń",
+  "match": "Położenie dopasowania",
+  "contains": "Zawiera",
+  "starts": "Zaczyna się od",
+  "ends": "Kończy się na",
+  "query": "Szukany tekst",
+  "caseSensitive": "Uwzględniaj wielkość liter",
+  "output": "Przefiltrowany tekst",
+  "prompt": "Dodaj tekst i frazę, aby zobaczyć przefiltrowane wiersze.",
+  "none": "Nie pozostały żadne wiersze. Zmień szukany tekst lub filtr.",
+  "count": "Zachowane wiersze: {kept} z {total}",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "download": "Zapisz TXT"
+}

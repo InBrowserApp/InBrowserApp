@@ -1,0 +1,23 @@
+{
+  "source": "Teks input",
+  "paste": "Tempel daftar atau log di sini",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "action": "Baris yang cocok",
+  "keep": "Pertahankan",
+  "remove": "Hapus",
+  "match": "Posisi kecocokan",
+  "contains": "Memuat",
+  "starts": "Diawali dengan",
+  "ends": "Diakhiri dengan",
+  "query": "Teks pencarian",
+  "caseSensitive": "Bedakan huruf besar/kecil",
+  "output": "Teks terfilter",
+  "prompt": "Tambahkan teks dan kata pencarian untuk melihat baris yang terfilter.",
+  "none": "Tidak ada baris tersisa. Ubah teks pencarian atau filter.",
+  "count": "Baris dipertahankan: {kept} dari {total}",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Penyalinan gagal",
+  "download": "Simpan TXT"
+}

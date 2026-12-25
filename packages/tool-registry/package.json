@@ -990,6 +990,7 @@
     "@tool/test-email-address-generator": "workspace:*",
     "@tool/text-diff": "workspace:*",
     "@tool/text-encoding-converter": "workspace:*",
+    "@tool/text-line-filter": "workspace:*",
     "@tool/text-line-sorter": "workspace:*",
     "@tool/text-log-viewer": "workspace:*",
     "@tool/text-redactor": "workspace:*",

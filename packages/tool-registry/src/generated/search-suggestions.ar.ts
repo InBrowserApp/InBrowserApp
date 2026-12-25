@@ -4919,6 +4919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "فلتر أسطر النص",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "مرتب أسطر النص",
     slug: "text-line-sorter",
   },

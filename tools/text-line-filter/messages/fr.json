@@ -1,0 +1,23 @@
+{
+  "source": "Texte source",
+  "paste": "Collez ici une liste ou un journal",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "action": "Lignes correspondantes",
+  "keep": "Conserver",
+  "remove": "Supprimer",
+  "match": "Position du texte",
+  "contains": "Contient",
+  "starts": "Commence par",
+  "ends": "Se termine par",
+  "query": "Texte recherché",
+  "caseSensitive": "Respecter la casse",
+  "output": "Texte filtré",
+  "prompt": "Ajoutez du texte et un terme de recherche pour voir les lignes filtrées.",
+  "none": "Aucune ligne restante. Modifiez le texte recherché ou le filtre.",
+  "count": "Lignes conservées : {kept} sur {total}",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Enregistrer en TXT"
+}

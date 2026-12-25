@@ -1,0 +1,4 @@
+{
+  "name": "Filtro de líneas de texto",
+  "description": "Conserva o elimina líneas que contienen, empiezan o terminan con un texto. Filtra registros y listas localmente y copia o descarga el resultado."
+}

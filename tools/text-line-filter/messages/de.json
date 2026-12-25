@@ -1,0 +1,23 @@
+{
+  "source": "Eingabetext",
+  "paste": "Liste oder Protokoll hier einfügen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "action": "Passende Zeilen",
+  "keep": "Behalten",
+  "remove": "Entfernen",
+  "match": "Position des Treffers",
+  "contains": "Enthält",
+  "starts": "Beginnt mit",
+  "ends": "Endet mit",
+  "query": "Suchtext",
+  "caseSensitive": "Groß-/Kleinschreibung beachten",
+  "output": "Gefilterter Text",
+  "prompt": "Fügen Sie Text und einen Suchbegriff hinzu, um die gefilterten Zeilen zu sehen.",
+  "none": "Keine Zeilen übrig. Ändern Sie den Suchtext oder den Filter.",
+  "count": "Zeilen behalten: {kept} von {total}",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT speichern"
+}

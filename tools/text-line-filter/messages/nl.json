@@ -1,0 +1,23 @@
+{
+  "source": "Invoertekst",
+  "paste": "Plak hier een lijst of logboek",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "action": "Overeenkomende regels",
+  "keep": "Behouden",
+  "remove": "Verwijderen",
+  "match": "Positie van overeenkomst",
+  "contains": "Bevat",
+  "starts": "Begint met",
+  "ends": "Eindigt op",
+  "query": "Zoektekst",
+  "caseSensitive": "Hoofdlettergevoelig",
+  "output": "Gefilterde tekst",
+  "prompt": "Voeg tekst en een zoekterm toe om de gefilterde regels te zien.",
+  "none": "Geen regels over. Wijzig de zoektekst of het filter.",
+  "count": "Regels behouden: {kept} van {total}",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT opslaan"
+}

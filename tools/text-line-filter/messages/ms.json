@@ -1,0 +1,23 @@
+{
+  "source": "Teks input",
+  "paste": "Tampal senarai atau log di sini",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "action": "Baris sepadan",
+  "keep": "Kekalkan",
+  "remove": "Buang",
+  "match": "Kedudukan padanan",
+  "contains": "Mengandungi",
+  "starts": "Bermula dengan",
+  "ends": "Berakhir dengan",
+  "query": "Teks carian",
+  "caseSensitive": "Padankan huruf besar dan kecil",
+  "output": "Teks ditapis",
+  "prompt": "Tambahkan teks dan istilah carian untuk melihat baris yang ditapis.",
+  "none": "Tiada baris yang tinggal. Tukar teks carian atau penapis.",
+  "count": "Baris dikekalkan: {kept} daripada {total}",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Salinan gagal",
+  "download": "Simpan TXT"
+}

@@ -1,0 +1,23 @@
+{
+  "source": "Indatatext",
+  "paste": "Klistra in en lista eller logg här",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "action": "Matchande rader",
+  "keep": "Behåll",
+  "remove": "Ta bort",
+  "match": "Matchningsposition",
+  "contains": "Innehåller",
+  "starts": "Börjar med",
+  "ends": "Slutar med",
+  "query": "Söktext",
+  "caseSensitive": "Skiftlägeskänslig",
+  "output": "Filtrerad text",
+  "prompt": "Lägg till text och en sökterm för att se de filtrerade raderna.",
+  "none": "Inga rader kvar. Ändra söktexten eller filtret.",
+  "count": "Behållna rader: {kept} av {total}",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "download": "Spara TXT"
+}

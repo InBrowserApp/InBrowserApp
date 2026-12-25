@@ -1,0 +1,23 @@
+{
+  "source": "입력 텍스트",
+  "paste": "목록이나 로그를 여기에 붙여 넣으세요",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "action": "일치하는 줄",
+  "keep": "유지",
+  "remove": "제거",
+  "match": "일치 위치",
+  "contains": "포함",
+  "starts": "시작",
+  "ends": "끝",
+  "query": "검색어",
+  "caseSensitive": "대소문자 구분",
+  "output": "필터링된 텍스트",
+  "prompt": "텍스트와 검색어를 입력하면 필터링된 줄이 표시됩니다.",
+  "none": "남은 줄이 없습니다. 검색어나 필터를 변경하세요.",
+  "count": "남은 줄: {kept} / {total}",
+  "copy": "복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "download": "TXT 저장"
+}

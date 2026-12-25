@@ -4919,6 +4919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Penapis Baris Teks",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "Pengisih Baris Teks",
     slug: "text-line-sorter",
   },

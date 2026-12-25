@@ -1,0 +1,23 @@
+{
+  "source": "Input text",
+  "paste": "Paste a list or log here",
+  "example": "Try example",
+  "clear": "Clear",
+  "action": "Matching lines",
+  "keep": "Keep",
+  "remove": "Remove",
+  "match": "Match position",
+  "contains": "Contains",
+  "starts": "Starts with",
+  "ends": "Ends with",
+  "query": "Search text",
+  "caseSensitive": "Match case",
+  "output": "Filtered text",
+  "prompt": "Add text and a search term to see the filtered lines.",
+  "none": "No lines left. Change the search text or filter.",
+  "count": "Lines kept: {kept} of {total}",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Save TXT"
+}
