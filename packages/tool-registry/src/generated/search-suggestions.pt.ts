@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de watts para amperes",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de comprimento de onda",
     slug: "wavelength-calculator",
   },

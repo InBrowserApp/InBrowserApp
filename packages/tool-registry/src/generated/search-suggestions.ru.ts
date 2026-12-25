@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор перевода ватт в амперы",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор длины волны",
     slug: "wavelength-calculator",
   },

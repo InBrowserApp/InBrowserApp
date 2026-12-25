@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Omregning fra watt til ampere",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Bølgelengdekalkulator",
     slug: "wavelength-calculator",
   },

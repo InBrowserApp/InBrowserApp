@@ -1,0 +1,4 @@
+{
+  "name": "Watts to Amps Calculator",
+  "description": "Convert watts or kilowatts to amps and amps to watts for DC, single-phase AC or balanced three-phase AC. Enter voltage and power factor to find running current."
+}

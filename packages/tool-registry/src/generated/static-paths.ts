@@ -103962,6 +103962,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "watts-to-amps-calculator",
+    language: "ar",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "de",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "en",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "es",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "fr",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "he",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "hi",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "id",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "it",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "ja",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "ko",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "ms",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "nl",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "no",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "pl",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "pt",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "ru",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "sv",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "th",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "tr",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "vi",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "watts-to-amps-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wavelength-calculator",
     language: "ar",
   },

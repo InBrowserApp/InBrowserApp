@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ đổi watt sang ampe",
+  "description": "Đổi watt hoặc kilowatt sang ampe và ampe sang watt cho nguồn DC, AC một pha hoặc AC ba pha cân bằng. Nhập điện áp và hệ số công suất để tính dòng điện khi hoạt động."
+}

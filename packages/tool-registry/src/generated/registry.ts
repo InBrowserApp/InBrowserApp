@@ -150821,6 +150821,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
   },
   {
+    slug: "watts-to-amps-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "watts to amps",
+      "amps to watts",
+      "kW to A",
+      "power factor",
+      "three phase",
+      "AC",
+      "DC",
+      "apparent power",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل الواط إلى أمبير",
+        description:
+          "حوّل الواط أو الكيلوواط إلى أمبير، والأمبير إلى واط للتيار المستمر أو المتناوب أحادي الطور أو ثلاثي الطور المتزن. أدخل الجهد ومعامل القدرة لحساب تيار التشغيل.",
+      },
+      de: {
+        name: "Watt in Ampere umrechnen",
+        description:
+          "Watt oder Kilowatt in Ampere und Ampere in Watt umrechnen: für Gleichstrom, einphasigen Wechselstrom oder symmetrischen Drehstrom. Spannung und Leistungsfaktor eingeben, um den Betriebsstrom zu ermitteln.",
+      },
+      en: {
+        name: "Watts to Amps Calculator",
+        description:
+          "Convert watts or kilowatts to amps and amps to watts for DC, single-phase AC or balanced three-phase AC. Enter voltage and power factor to find running current.",
+      },
+      es: {
+        name: "Calculadora de vatios a amperios",
+        description:
+          "Convierte vatios o kilovatios a amperios y amperios a vatios en corriente continua, alterna monofásica o trifásica equilibrada. Introduce la tensión y el factor de potencia para calcular la corriente de funcionamiento.",
+      },
+      fr: {
+        name: "Convertisseur watts en ampères",
+        description:
+          "Convertissez les watts ou kilowatts en ampères et les ampères en watts en courant continu, alternatif monophasé ou triphasé équilibré. Saisissez la tension et le facteur de puissance pour calculer le courant en régime établi.",
+      },
+      he: {
+        name: "מחשבון המרה מוואט לאמפר",
+        description:
+          "המרת וואט או קילוואט לאמפר ואמפר לוואט בזרם ישר, בזרם חילופין חד־פאזי או תלת־פאזי מאוזן. הזינו מתח ומקדם הספק לחישוב זרם העבודה.",
+      },
+      hi: {
+        name: "वाट से एम्पीयर कैलकुलेटर",
+        description:
+          "DC, सिंगल-फेज AC या संतुलित थ्री-फेज AC में वाट या किलोवाट को एम्पीयर में और एम्पीयर को वाट में बदलें। चालू अवस्था की धारा जानने के लिए वोल्टेज और पावर फैक्टर दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Watt ke Ampere",
+        description:
+          "Konversi watt atau kilowatt ke ampere dan ampere ke watt untuk arus searah, arus bolak-balik satu fase, atau tiga fase seimbang. Masukkan tegangan dan faktor daya untuk menghitung arus saat beroperasi.",
+      },
+      it: {
+        name: "Calcolatore da watt ad ampere",
+        description:
+          "Converti watt o kilowatt in ampere e ampere in watt per corrente continua, alternata monofase o trifase equilibrata. Inserisci tensione e fattore di potenza per calcolare la corrente a regime.",
+      },
+      ja: {
+        name: "ワット・アンペア変換計算機",
+        description:
+          "直流、単相交流、平衡三相交流のワットまたはキロワットをアンペアに、アンペアをワットに変換します。電圧と力率から運転電流を求めます。",
+      },
+      ko: {
+        name: "와트 암페어 변환 계산기",
+        description:
+          "직류, 단상 교류 또는 평형 삼상 교류의 와트나 킬로와트를 암페어로, 암페어를 와트로 변환합니다. 전압과 역률을 입력해 운전 전류를 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Watt kepada Ampere",
+        description:
+          "Tukar watt atau kilowatt kepada ampere dan ampere kepada watt untuk arus terus, arus ulang-alik satu fasa atau tiga fasa seimbang. Masukkan voltan dan faktor kuasa untuk mengira arus operasi.",
+      },
+      nl: {
+        name: "Watt naar ampère omrekenen",
+        description:
+          "Reken watt of kilowatt om naar ampère en ampère naar watt voor gelijkstroom, eenfasige wisselstroom of symmetrische driefasenwisselstroom. Vul de spanning en arbeidsfactor in om de bedrijfsstroom te berekenen.",
+      },
+      no: {
+        name: "Omregning fra watt til ampere",
+        description:
+          "Regn om watt eller kilowatt til ampere og ampere til watt for likestrøm, enfaset vekselstrøm eller balansert trefaset vekselstrøm. Oppgi spenning og effektfaktor for å finne driftsstrømmen.",
+      },
+      pl: {
+        name: "Kalkulator watów na ampery",
+        description:
+          "Przeliczaj waty lub kilowaty na ampery i ampery na waty dla prądu stałego, jednofazowego lub symetrycznego trójfazowego prądu przemiennego. Podaj napięcie i współczynnik mocy, aby obliczyć prąd pracy.",
+      },
+      pt: {
+        name: "Calculadora de watts para amperes",
+        description:
+          "Converta watts ou quilowatts em amperes e amperes em watts para corrente contínua, alternada monofásica ou trifásica equilibrada. Informe a tensão e o fator de potência para calcular a corrente de funcionamento.",
+      },
+      ru: {
+        name: "Калькулятор перевода ватт в амперы",
+        description:
+          "Переводите ватты или киловатты в амперы и амперы в ватты для постоянного, однофазного или симметричного трёхфазного переменного тока. Укажите напряжение и коэффициент мощности для расчёта рабочего тока.",
+      },
+      sv: {
+        name: "Omvandla watt till ampere",
+        description:
+          "Omvandla watt eller kilowatt till ampere och ampere till watt för likström, enfas växelström eller balanserad trefas växelström. Ange spänning och effektfaktor för att beräkna driftströmmen.",
+      },
+      th: {
+        name: "เครื่องคำนวณวัตต์เป็นแอมป์",
+        description:
+          "แปลงวัตต์หรือกิโลวัตต์เป็นแอมป์ และแอมป์เป็นวัตต์ สำหรับไฟฟ้ากระแสตรง กระแสสลับเฟสเดียว หรือสามเฟสสมดุล ป้อนแรงดันและตัวประกอบกำลังเพื่อหากระแสขณะทำงาน",
+      },
+      tr: {
+        name: "Watt Amper Çevirme Hesaplayıcısı",
+        description:
+          "Doğru akım, tek fazlı alternatif akım veya dengeli üç fazlı alternatif akım için watt ya da kilowattı ampere, amperi watta çevirin. Çalışma akımını bulmak için gerilimi ve güç faktörünü girin.",
+      },
+      vi: {
+        name: "Công cụ đổi watt sang ampe",
+        description:
+          "Đổi watt hoặc kilowatt sang ampe và ampe sang watt cho nguồn DC, AC một pha hoặc AC ba pha cân bằng. Nhập điện áp và hệ số công suất để tính dòng điện khi hoạt động.",
+      },
+      "zh-CN": {
+        name: "瓦特转安培计算器",
+        description:
+          "将直流、单相交流或平衡三相交流的瓦特或千瓦换算为安培，也可将安培换算为瓦特。输入电压和功率因数，计算运行电流。",
+      },
+      "zh-TW": {
+        name: "瓦特轉安培計算機",
+        description:
+          "將直流、單相交流或平衡三相交流的瓦特或千瓦換算成安培，也可將安培換算成瓦特。輸入電壓和功率因數，計算運轉電流。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "electricity-cost-calculator",
+      "voltage-divider-calculator",
+    ],
+  },
+  {
     slug: "wavelength-calculator",
     category: "science",
     secondaryCategories: ["audio"],
@@ -307547,6 +307685,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-archives"],
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
+  },
+  "watts-to-amps-calculator": {
+    slug: "watts-to-amps-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "watts to amps",
+      "amps to watts",
+      "kW to A",
+      "power factor",
+      "three phase",
+      "AC",
+      "DC",
+      "apparent power",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل الواط إلى أمبير",
+        description:
+          "حوّل الواط أو الكيلوواط إلى أمبير، والأمبير إلى واط للتيار المستمر أو المتناوب أحادي الطور أو ثلاثي الطور المتزن. أدخل الجهد ومعامل القدرة لحساب تيار التشغيل.",
+      },
+      de: {
+        name: "Watt in Ampere umrechnen",
+        description:
+          "Watt oder Kilowatt in Ampere und Ampere in Watt umrechnen: für Gleichstrom, einphasigen Wechselstrom oder symmetrischen Drehstrom. Spannung und Leistungsfaktor eingeben, um den Betriebsstrom zu ermitteln.",
+      },
+      en: {
+        name: "Watts to Amps Calculator",
+        description:
+          "Convert watts or kilowatts to amps and amps to watts for DC, single-phase AC or balanced three-phase AC. Enter voltage and power factor to find running current.",
+      },
+      es: {
+        name: "Calculadora de vatios a amperios",
+        description:
+          "Convierte vatios o kilovatios a amperios y amperios a vatios en corriente continua, alterna monofásica o trifásica equilibrada. Introduce la tensión y el factor de potencia para calcular la corriente de funcionamiento.",
+      },
+      fr: {
+        name: "Convertisseur watts en ampères",
+        description:
+          "Convertissez les watts ou kilowatts en ampères et les ampères en watts en courant continu, alternatif monophasé ou triphasé équilibré. Saisissez la tension et le facteur de puissance pour calculer le courant en régime établi.",
+      },
+      he: {
+        name: "מחשבון המרה מוואט לאמפר",
+        description:
+          "המרת וואט או קילוואט לאמפר ואמפר לוואט בזרם ישר, בזרם חילופין חד־פאזי או תלת־פאזי מאוזן. הזינו מתח ומקדם הספק לחישוב זרם העבודה.",
+      },
+      hi: {
+        name: "वाट से एम्पीयर कैलकुलेटर",
+        description:
+          "DC, सिंगल-फेज AC या संतुलित थ्री-फेज AC में वाट या किलोवाट को एम्पीयर में और एम्पीयर को वाट में बदलें। चालू अवस्था की धारा जानने के लिए वोल्टेज और पावर फैक्टर दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Watt ke Ampere",
+        description:
+          "Konversi watt atau kilowatt ke ampere dan ampere ke watt untuk arus searah, arus bolak-balik satu fase, atau tiga fase seimbang. Masukkan tegangan dan faktor daya untuk menghitung arus saat beroperasi.",
+      },
+      it: {
+        name: "Calcolatore da watt ad ampere",
+        description:
+          "Converti watt o kilowatt in ampere e ampere in watt per corrente continua, alternata monofase o trifase equilibrata. Inserisci tensione e fattore di potenza per calcolare la corrente a regime.",
+      },
+      ja: {
+        name: "ワット・アンペア変換計算機",
+        description:
+          "直流、単相交流、平衡三相交流のワットまたはキロワットをアンペアに、アンペアをワットに変換します。電圧と力率から運転電流を求めます。",
+      },
+      ko: {
+        name: "와트 암페어 변환 계산기",
+        description:
+          "직류, 단상 교류 또는 평형 삼상 교류의 와트나 킬로와트를 암페어로, 암페어를 와트로 변환합니다. 전압과 역률을 입력해 운전 전류를 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Watt kepada Ampere",
+        description:
+          "Tukar watt atau kilowatt kepada ampere dan ampere kepada watt untuk arus terus, arus ulang-alik satu fasa atau tiga fasa seimbang. Masukkan voltan dan faktor kuasa untuk mengira arus operasi.",
+      },
+      nl: {
+        name: "Watt naar ampère omrekenen",
+        description:
+          "Reken watt of kilowatt om naar ampère en ampère naar watt voor gelijkstroom, eenfasige wisselstroom of symmetrische driefasenwisselstroom. Vul de spanning en arbeidsfactor in om de bedrijfsstroom te berekenen.",
+      },
+      no: {
+        name: "Omregning fra watt til ampere",
+        description:
+          "Regn om watt eller kilowatt til ampere og ampere til watt for likestrøm, enfaset vekselstrøm eller balansert trefaset vekselstrøm. Oppgi spenning og effektfaktor for å finne driftsstrømmen.",
+      },
+      pl: {
+        name: "Kalkulator watów na ampery",
+        description:
+          "Przeliczaj waty lub kilowaty na ampery i ampery na waty dla prądu stałego, jednofazowego lub symetrycznego trójfazowego prądu przemiennego. Podaj napięcie i współczynnik mocy, aby obliczyć prąd pracy.",
+      },
+      pt: {
+        name: "Calculadora de watts para amperes",
+        description:
+          "Converta watts ou quilowatts em amperes e amperes em watts para corrente contínua, alternada monofásica ou trifásica equilibrada. Informe a tensão e o fator de potência para calcular a corrente de funcionamento.",
+      },
+      ru: {
+        name: "Калькулятор перевода ватт в амперы",
+        description:
+          "Переводите ватты или киловатты в амперы и амперы в ватты для постоянного, однофазного или симметричного трёхфазного переменного тока. Укажите напряжение и коэффициент мощности для расчёта рабочего тока.",
+      },
+      sv: {
+        name: "Omvandla watt till ampere",
+        description:
+          "Omvandla watt eller kilowatt till ampere och ampere till watt för likström, enfas växelström eller balanserad trefas växelström. Ange spänning och effektfaktor för att beräkna driftströmmen.",
+      },
+      th: {
+        name: "เครื่องคำนวณวัตต์เป็นแอมป์",
+        description:
+          "แปลงวัตต์หรือกิโลวัตต์เป็นแอมป์ และแอมป์เป็นวัตต์ สำหรับไฟฟ้ากระแสตรง กระแสสลับเฟสเดียว หรือสามเฟสสมดุล ป้อนแรงดันและตัวประกอบกำลังเพื่อหากระแสขณะทำงาน",
+      },
+      tr: {
+        name: "Watt Amper Çevirme Hesaplayıcısı",
+        description:
+          "Doğru akım, tek fazlı alternatif akım veya dengeli üç fazlı alternatif akım için watt ya da kilowattı ampere, amperi watta çevirin. Çalışma akımını bulmak için gerilimi ve güç faktörünü girin.",
+      },
+      vi: {
+        name: "Công cụ đổi watt sang ampe",
+        description:
+          "Đổi watt hoặc kilowatt sang ampe và ampe sang watt cho nguồn DC, AC một pha hoặc AC ba pha cân bằng. Nhập điện áp và hệ số công suất để tính dòng điện khi hoạt động.",
+      },
+      "zh-CN": {
+        name: "瓦特转安培计算器",
+        description:
+          "将直流、单相交流或平衡三相交流的瓦特或千瓦换算为安培，也可将安培换算为瓦特。输入电压和功率因数，计算运行电流。",
+      },
+      "zh-TW": {
+        name: "瓦特轉安培計算機",
+        description:
+          "將直流、單相交流或平衡三相交流的瓦特或千瓦換算成安培，也可將安培換算成瓦特。輸入電壓和功率因數，計算運轉電流。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "electricity-cost-calculator",
+      "voltage-divider-calculator",
+    ],
   },
   "wavelength-calculator": {
     slug: "wavelength-calculator",

@@ -1402,6 +1402,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/waist-to-height-ratio-calculator/page"),
   "wallpaper-calculator": () => import("@tool/wallpaper-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
+  "watts-to-amps-calculator": () =>
+    import("@tool/watts-to-amps-calculator/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),
   "webarchive-to-html-converter": () =>
     import("@tool/webarchive-to-html-converter/page"),

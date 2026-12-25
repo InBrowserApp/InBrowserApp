@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de vatios a amperios",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de longitud de onda",
     slug: "wavelength-calculator",
   },

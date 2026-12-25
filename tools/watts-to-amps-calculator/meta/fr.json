@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur watts en ampères",
+  "description": "Convertissez les watts ou kilowatts en ampères et les ampères en watts en courant continu, alternatif monophasé ou triphasé équilibré. Saisissez la tension et le facteur de puissance pour calculer le courant en régime établi."
+}

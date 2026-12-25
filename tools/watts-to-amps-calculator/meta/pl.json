@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator watów na ampery",
+  "description": "Przeliczaj waty lub kilowaty na ampery i ampery na waty dla prądu stałego, jednofazowego lub symetrycznego trójfazowego prądu przemiennego. Podaj napięcie i współczynnik mocy, aby obliczyć prąd pracy."
+}

@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Watt Amper Çevirme Hesaplayıcısı",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Dalga Boyu Hesaplama",
     slug: "wavelength-calculator",
   },

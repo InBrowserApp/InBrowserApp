@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "वाट से एम्पीयर कैलकुलेटर",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "तरंगदैर्घ्य कैलकुलेटर",
     slug: "wavelength-calculator",
   },
