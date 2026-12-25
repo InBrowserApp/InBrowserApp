@@ -44,10 +44,6 @@ export default function Client({
   const busy = state?.kind === "busy"
   const result = state?.kind === "ready" ? state : null
   const format = new Intl.NumberFormat(lang).format
-  const normalized = normalizeDigits(input).replace(/[०-९๐-๙]/g, (d) =>
-    String(d.charCodeAt(0) - (d >= "๐" ? 0xe50 : 0x966))
-  )
-  const size = /^\d+$/.test(normalized) ? Number(normalized) : 0
   function reset() {
     task.cancel()
     setState(null)
@@ -60,6 +56,10 @@ export default function Client({
   function submit(e: FormEvent) {
     e.preventDefault()
     if (!file || busy) return
+    const normalized = normalizeDigits(input).replace(/[०-९๐-๙]/g, (d) =>
+      String(d.charCodeAt(0) - (d >= "๐" ? 0xe50 : 0x966))
+    )
+    const size = /^\d+$/.test(normalized) ? Number(normalized) : 0
     if (!Number.isSafeInteger(size) || size < 1) {
       setState({ kind: "invalidSize" })
       return
@@ -164,8 +164,8 @@ export default function Client({
           </div>
           <ul className="divide-y border-t">
             {result.files.slice(0, shown).map((part, i) => {
-              const first = i * size + 1
-              const last = Math.min(first + size - 1, result.total)
+              const first = i * result.size + 1
+              const last = Math.min(first + result.size - 1, result.total)
               const label =
                 first === last
                   ? m.single.replace("{number}", format(first))

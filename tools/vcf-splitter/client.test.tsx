@@ -77,7 +77,7 @@ test("paginates downloads, labels the final single card and clears results on ed
   )
   act(() =>
     instances[0]!.onmessage?.({
-      data: { kind: "ready", total: 41, files, zip: new Blob() },
+      data: { kind: "ready", size: 2, total: 41, files, zip: new Blob() },
     })
   )
   expect(screen.getByText("Contacts 1–2")).toBeTruthy()

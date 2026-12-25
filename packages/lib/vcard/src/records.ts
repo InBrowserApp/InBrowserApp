@@ -1,8 +1,3 @@
-export type Card = {
-  bytes: Blob
-  key: string
-}
-
 const vcardStart = /^BEGIN[ \t]*:[ \t]*VCARD[ \t]*$/i
 const vcardEnd = /^END[ \t]*:[ \t]*VCARD[ \t]*$/i
 const vcardVersion = /^VERSION[ \t]*:[ \t]*(2\.1|3\.0|4\.0)[ \t]*$/i
@@ -11,17 +6,18 @@ const agentField =
 const quotedPrintable =
   /^[\w.-]+(?:;(?:[^:;"]|"[^"]*")*)*;ENCODING=(?:"QUOTED-PRINTABLE"|QUOTED-PRINTABLE)(?:[;:])/i
 
-export async function readCards(
+export async function readRecords<T>(
   file: Blob,
+  project: (bytes: Blob, text: string, version: string) => T,
   maxCards = Infinity
-): Promise<Card[]> {
+): Promise<T[]> {
   const bytes = new Uint8Array(await file.arrayBuffer())
   // The single-byte decoder keeps string offsets aligned with the original bytes,
   // including legacy vCards whose text is not UTF-8.
   const source = new TextDecoder("windows-1252").decode(bytes)
   const bom =
     bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf ? 3 : 0
-  const cards: Card[] = []
+  const cards: T[] = []
   let start = -1
   let version: string | undefined
   let nestedDepth = 0
@@ -59,11 +55,13 @@ export async function readCards(
       const contentEnd = offset + line.length
       const end = offset + match[0].length
       const record = file.slice(start, end)
-      const key = source.slice(start, contentEnd).replace(/\r\n?/g, "\n")
-      cards.push({
-        bytes: end === contentEnd ? new Blob([record, "\r\n"]) : record,
-        key: version === "2.1" ? key : key.replace(/\n[ \t]/g, ""),
-      })
+      cards.push(
+        project(
+          end === contentEnd ? new Blob([record, "\r\n"]) : record,
+          source.slice(start, contentEnd),
+          version
+        )
+      )
       start = -1
     } else if (start !== -1) {
       if (nestedDepth === 0) version ??= vcardVersion.exec(line)?.[1]

@@ -1,8 +1,18 @@
-import type { Card } from "@workspace/vcard/records"
-export { readCards, type Card } from "@workspace/vcard/records"
+import { readRecords } from "@workspace/vcard/records"
+export type Card = {
+  bytes: Blob
+  key: string
+}
 
 export type ReadRequest = { id: number; file: File }[]
 export type ReadReply = { id: number; cards: Card[] | "unreadable" }
+
+export function readCards(file: Blob): Promise<Card[]> {
+  return readRecords(file, (bytes, text, version) => {
+    const key = text.replace(/\r\n?/g, "\n")
+    return { bytes, key: version === "2.1" ? key : key.replace(/\n[ \t]/g, "") }
+  })
+}
 
 export function mergeCards(cards: readonly Card[], deduplicate: boolean) {
   if (!deduplicate) {
