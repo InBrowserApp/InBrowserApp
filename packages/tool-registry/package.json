@@ -796,6 +796,7 @@
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/photo-collage-maker": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
+    "@tool/photo-date-stamp": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
     "@tool/piano-chord-finder": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",

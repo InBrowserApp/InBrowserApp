@@ -105112,6 +105112,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "photo-date-stamp",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "photo date stamp",
+      "add date to photo",
+      "timestamp photos",
+      "EXIF",
+      "date taken",
+      "batch",
+      "camera",
+      "watermark",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة تاريخ إلى الصور",
+        description:
+          "أضف تاريخًا ووقتًا ظاهرين إلى الصور من تاريخ التقاط EXIF أو تاريخ تختاره، وعاين النتيجة ونزّل الصور أو ZIP.",
+      },
+      de: {
+        name: "Fotodatum einfügen",
+        description:
+          "Füge Fotos ein sichtbares Datum und eine Uhrzeit aus den EXIF-Aufnahmedaten oder eigenen Angaben hinzu. Vorschau und Download als Einzelbild oder ZIP.",
+      },
+      en: {
+        name: "Photo Date Stamp",
+        description:
+          "Add a visible date and time to photos using each picture’s EXIF capture date or your own date. Preview the stamp and download individual photos or a ZIP.",
+      },
+      es: {
+        name: "Añadir fecha a fotos",
+        description:
+          "Añade una fecha y hora visibles a fotos usando la fecha EXIF de captura o una propia. Previsualiza y descarga fotos individuales o un ZIP.",
+      },
+      fr: {
+        name: "Ajouter la date aux photos",
+        description:
+          "Ajoutez une date et une heure visibles à vos photos à partir de la date EXIF de prise de vue ou d’une date choisie. Prévisualisez et téléchargez les photos ou un ZIP.",
+      },
+      he: {
+        name: "הוספת תאריך לתמונה",
+        description:
+          "הוסיפו תאריך ושעה גלויים לתמונות לפי תאריך הצילום ב־EXIF או תאריך משלכם, וצפו בתוצאה והורידו תמונות או ZIP.",
+      },
+      hi: {
+        name: "फ़ोटो पर तारीख लगाएँ",
+        description:
+          "फ़ोटो की EXIF कैप्चर तारीख या अपनी तारीख से दिखने वाली तारीख और समय जोड़ें, पूर्वावलोकन देखें और फ़ोटो या ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Cap Tanggal Foto",
+        description:
+          "Tambahkan tanggal dan waktu terlihat dari tanggal pengambilan EXIF atau tanggal sendiri. Pratinjau dan unduh foto satuan atau ZIP.",
+      },
+      it: {
+        name: "Aggiungere data alle foto",
+        description:
+          "Aggiungi data e ora visibili alle foto usando la data di scatto EXIF o una data scelta. Visualizza e scarica le foto singolarmente o in ZIP.",
+      },
+      ja: {
+        name: "写真の日付スタンプ",
+        description:
+          "各写真のEXIF撮影日時または指定した日付を画像上に表示。スタンプを確認し、写真ごとまたはZIPでダウンロードできます。",
+      },
+      ko: {
+        name: "사진 날짜 표시",
+        description:
+          "각 사진의 EXIF 촬영 날짜 또는 직접 입력한 날짜와 시간을 이미지에 표시합니다. 미리 보고 개별 사진이나 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Cap Tarikh Foto",
+        description:
+          "Tambah tarikh dan masa yang kelihatan daripada tarikh tangkapan EXIF atau tarikh sendiri. Pratonton dan muat turun foto atau ZIP.",
+      },
+      nl: {
+        name: "Datum op foto zetten",
+        description:
+          "Voeg een zichtbare datum en tijd toe uit de EXIF-opnamedatum of eigen invoer. Bekijk en download foto’s afzonderlijk of als ZIP.",
+      },
+      no: {
+        name: "Datostempel på bilde",
+        description:
+          "Legg til synlig dato og klokkeslett fra bildets EXIF-opptaksdato eller din egen dato. Forhåndsvis og last ned enkeltbilder eller ZIP.",
+      },
+      pl: {
+        name: "Data na zdjęciu",
+        description:
+          "Dodaj widoczną datę i godzinę ze zdjęcia EXIF lub własne. Zobacz podgląd i pobierz pojedyncze zdjęcia albo ZIP.",
+      },
+      pt: {
+        name: "Adicionar data às fotos",
+        description:
+          "Adicione data e hora visíveis às fotos usando a data EXIF de captura ou uma data própria. Veja a prévia e baixe fotos individuais ou um ZIP.",
+      },
+      ru: {
+        name: "Дата на фотографии",
+        description:
+          "Добавьте видимые дату и время из EXIF или свои значения. Просмотрите и скачайте отдельные фотографии или ZIP.",
+      },
+      sv: {
+        name: "Datumstämpel på foto",
+        description:
+          "Lägg till synligt datum och tid från fotots EXIF-tagningsdatum eller ett eget datum. Förhandsgranska och ladda ner enskilda foton eller ZIP.",
+      },
+      th: {
+        name: "ประทับวันที่บนภาพถ่าย",
+        description:
+          "เพิ่มวันที่และเวลาที่มองเห็นบนภาพถ่ายจากวันถ่าย EXIF ของแต่ละภาพหรือวันที่กำหนดเอง ดูตัวอย่างและดาวน์โหลดรายภาพหรือ ZIP",
+      },
+      tr: {
+        name: "Fotoğrafa Tarih Ekle",
+        description:
+          "Fotoğraflara EXIF çekim tarihini veya kendi tarihinizi kullanarak görünür tarih ve saat ekleyin. Önizleyin ve fotoğrafları tek tek veya ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Đóng dấu ngày lên ảnh",
+        description:
+          "Thêm ngày giờ hiển thị lên ảnh từ ngày chụp EXIF của từng ảnh hoặc ngày tự nhập. Xem trước và tải từng ảnh hoặc ZIP.",
+      },
+      "zh-CN": {
+        name: "照片日期水印",
+        description:
+          "使用每张照片的 EXIF 拍摄日期或自定义日期添加可见日期和时间。预览水印并下载单张照片或 ZIP。",
+      },
+      "zh-TW": {
+        name: "照片日期浮水印",
+        description:
+          "使用每張照片的 EXIF 拍攝日期或自訂日期加入可見日期和時間。預覽浮水印並下載單張照片或 ZIP。",
+      },
+    },
+    relatedTools: [
+      "exif-viewer",
+      "image-watermark",
+      "photo-gps-map",
+      "image-metadata-cleaner",
+    ],
+  },
+  {
     slug: "photo-gps-map",
     category: "geo",
     secondaryCategories: ["image"],
@@ -257426,6 +257564,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "id-photo-maker",
       "image-to-pdf-converter",
       "image-combiner",
+    ],
+  },
+  "photo-date-stamp": {
+    slug: "photo-date-stamp",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "photo date stamp",
+      "add date to photo",
+      "timestamp photos",
+      "EXIF",
+      "date taken",
+      "batch",
+      "camera",
+      "watermark",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة تاريخ إلى الصور",
+        description:
+          "أضف تاريخًا ووقتًا ظاهرين إلى الصور من تاريخ التقاط EXIF أو تاريخ تختاره، وعاين النتيجة ونزّل الصور أو ZIP.",
+      },
+      de: {
+        name: "Fotodatum einfügen",
+        description:
+          "Füge Fotos ein sichtbares Datum und eine Uhrzeit aus den EXIF-Aufnahmedaten oder eigenen Angaben hinzu. Vorschau und Download als Einzelbild oder ZIP.",
+      },
+      en: {
+        name: "Photo Date Stamp",
+        description:
+          "Add a visible date and time to photos using each picture’s EXIF capture date or your own date. Preview the stamp and download individual photos or a ZIP.",
+      },
+      es: {
+        name: "Añadir fecha a fotos",
+        description:
+          "Añade una fecha y hora visibles a fotos usando la fecha EXIF de captura o una propia. Previsualiza y descarga fotos individuales o un ZIP.",
+      },
+      fr: {
+        name: "Ajouter la date aux photos",
+        description:
+          "Ajoutez une date et une heure visibles à vos photos à partir de la date EXIF de prise de vue ou d’une date choisie. Prévisualisez et téléchargez les photos ou un ZIP.",
+      },
+      he: {
+        name: "הוספת תאריך לתמונה",
+        description:
+          "הוסיפו תאריך ושעה גלויים לתמונות לפי תאריך הצילום ב־EXIF או תאריך משלכם, וצפו בתוצאה והורידו תמונות או ZIP.",
+      },
+      hi: {
+        name: "फ़ोटो पर तारीख लगाएँ",
+        description:
+          "फ़ोटो की EXIF कैप्चर तारीख या अपनी तारीख से दिखने वाली तारीख और समय जोड़ें, पूर्वावलोकन देखें और फ़ोटो या ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Cap Tanggal Foto",
+        description:
+          "Tambahkan tanggal dan waktu terlihat dari tanggal pengambilan EXIF atau tanggal sendiri. Pratinjau dan unduh foto satuan atau ZIP.",
+      },
+      it: {
+        name: "Aggiungere data alle foto",
+        description:
+          "Aggiungi data e ora visibili alle foto usando la data di scatto EXIF o una data scelta. Visualizza e scarica le foto singolarmente o in ZIP.",
+      },
+      ja: {
+        name: "写真の日付スタンプ",
+        description:
+          "各写真のEXIF撮影日時または指定した日付を画像上に表示。スタンプを確認し、写真ごとまたはZIPでダウンロードできます。",
+      },
+      ko: {
+        name: "사진 날짜 표시",
+        description:
+          "각 사진의 EXIF 촬영 날짜 또는 직접 입력한 날짜와 시간을 이미지에 표시합니다. 미리 보고 개별 사진이나 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Cap Tarikh Foto",
+        description:
+          "Tambah tarikh dan masa yang kelihatan daripada tarikh tangkapan EXIF atau tarikh sendiri. Pratonton dan muat turun foto atau ZIP.",
+      },
+      nl: {
+        name: "Datum op foto zetten",
+        description:
+          "Voeg een zichtbare datum en tijd toe uit de EXIF-opnamedatum of eigen invoer. Bekijk en download foto’s afzonderlijk of als ZIP.",
+      },
+      no: {
+        name: "Datostempel på bilde",
+        description:
+          "Legg til synlig dato og klokkeslett fra bildets EXIF-opptaksdato eller din egen dato. Forhåndsvis og last ned enkeltbilder eller ZIP.",
+      },
+      pl: {
+        name: "Data na zdjęciu",
+        description:
+          "Dodaj widoczną datę i godzinę ze zdjęcia EXIF lub własne. Zobacz podgląd i pobierz pojedyncze zdjęcia albo ZIP.",
+      },
+      pt: {
+        name: "Adicionar data às fotos",
+        description:
+          "Adicione data e hora visíveis às fotos usando a data EXIF de captura ou uma data própria. Veja a prévia e baixe fotos individuais ou um ZIP.",
+      },
+      ru: {
+        name: "Дата на фотографии",
+        description:
+          "Добавьте видимые дату и время из EXIF или свои значения. Просмотрите и скачайте отдельные фотографии или ZIP.",
+      },
+      sv: {
+        name: "Datumstämpel på foto",
+        description:
+          "Lägg till synligt datum och tid från fotots EXIF-tagningsdatum eller ett eget datum. Förhandsgranska och ladda ner enskilda foton eller ZIP.",
+      },
+      th: {
+        name: "ประทับวันที่บนภาพถ่าย",
+        description:
+          "เพิ่มวันที่และเวลาที่มองเห็นบนภาพถ่ายจากวันถ่าย EXIF ของแต่ละภาพหรือวันที่กำหนดเอง ดูตัวอย่างและดาวน์โหลดรายภาพหรือ ZIP",
+      },
+      tr: {
+        name: "Fotoğrafa Tarih Ekle",
+        description:
+          "Fotoğraflara EXIF çekim tarihini veya kendi tarihinizi kullanarak görünür tarih ve saat ekleyin. Önizleyin ve fotoğrafları tek tek veya ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Đóng dấu ngày lên ảnh",
+        description:
+          "Thêm ngày giờ hiển thị lên ảnh từ ngày chụp EXIF của từng ảnh hoặc ngày tự nhập. Xem trước và tải từng ảnh hoặc ZIP.",
+      },
+      "zh-CN": {
+        name: "照片日期水印",
+        description:
+          "使用每张照片的 EXIF 拍摄日期或自定义日期添加可见日期和时间。预览水印并下载单张照片或 ZIP。",
+      },
+      "zh-TW": {
+        name: "照片日期浮水印",
+        description:
+          "使用每張照片的 EXIF 拍攝日期或自訂日期加入可見日期和時間。預覽浮水印並下載單張照片或 ZIP。",
+      },
+    },
+    relatedTools: [
+      "exif-viewer",
+      "image-watermark",
+      "photo-gps-map",
+      "image-metadata-cleaner",
     ],
   },
   "photo-gps-map": {
