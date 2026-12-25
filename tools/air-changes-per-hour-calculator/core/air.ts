@@ -8,8 +8,8 @@ export const factors = {
   CFM: foot.mul(60),
   "L/s": new D("3.6"),
 }
-export type FlowUnit = keyof typeof factors
-export const dimensions = ["length", "width", "height"] as const
+type FlowUnit = keyof typeof factors
+const dimensions = ["length", "width", "height"] as const
 export type Field = (typeof dimensions)[number] | "volume" | "flow" | "target"
 export type Values = Record<Field, string>
 export type Settings = {
@@ -28,13 +28,14 @@ function read(raw: string, lang: string) {
   return parsed.kind === "valid" ? new D(parsed.value) : null
 }
 
-export function calculate(
-  input: Values,
-  { solve, room, unit, flowUnit }: Settings,
-  lang: string
-) {
-  const size: Field[] = room === "volume" ? ["volume"] : [...dimensions]
-  const known = solve === "ach" ? "flow" : "target"
+export function visibleFields({ room, solve }: Settings) {
+  const size: readonly Field[] = room === "volume" ? ["volume"] : dimensions
+  const known: Field = solve === "ach" ? "flow" : "target"
+  return { size, known }
+}
+export function calculate(input: Values, settings: Settings, lang: string) {
+  const { solve, unit, flowUnit } = settings
+  const { size, known } = visibleFields(settings)
   const invalid: Field[] = []
   function number(k: Field) {
     if (!input[k].trim()) return
@@ -53,23 +54,32 @@ export function calculate(
     else complete = false
   }
   const rate = number(known)
-  if (!complete || !rate) return { invalid }
-  const cubicMeters = unit === "m" ? volume : volume.mul(foot)
-  const hourly =
-    solve === "ach" ? rate.mul(factors[flowUnit]) : rate.mul(cubicMeters)
-  const format = (value: Decimal) => {
-    const n = value.toSignificantDigits(9)
+  const format = (value: Decimal, digits = 9) => {
+    const n = value.toSignificantDigits(digits)
     return n.toNumber().toLocaleString(lang, {
       useGrouping: false,
-      maximumSignificantDigits: 9,
+      maximumSignificantDigits: digits,
       notation: n.e < -5 || n.e >= 12 ? "scientific" : "standard",
     })
   }
+  // Scientific notation is display-only. Keep carried inputs editable.
+  const carry = (value: Decimal) => {
+    const n = value.toSignificantDigits(12)
+    return n.e >= -5 && n.e < 12 ? format(n, 12) : ""
+  }
+  const nextVolume = complete ? carry(volume) : ""
+  if (!complete || !rate) return { invalid, nextVolume, nextRate: "" }
+  const cubicMeters = unit === "m" ? volume : volume.mul(foot)
+  const hourly =
+    solve === "ach" ? rate.mul(factors[flowUnit]) : rate.mul(cubicMeters)
+  const ach = hourly.div(cubicMeters)
   return {
     invalid,
+    nextVolume,
+    nextRate: carry(solve === "ach" ? ach : hourly.div(factors[flowUnit])),
     result: {
       volume: format(volume) + " " + unit + "³",
-      ach: format(hourly.div(cubicMeters)),
+      ach: format(ach),
       flow: format(hourly),
       cfm: format(hourly.div(factors.CFM)),
       liters: format(hourly.div(factors["L/s"])),

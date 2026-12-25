@@ -6,7 +6,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
-  dimensions,
+  visibleFields,
   factors,
   type Field,
   type Settings,
@@ -47,10 +47,13 @@ export default function AirChangesCalculator({
   const [input, setInput] = useState(() => example(lang))
   const [settings, setSettings] = useState(defaults)
   const { solve, room, unit } = settings
-  const size = room === "volume" ? (["volume"] as const) : dimensions
-  const known = solve === "ach" ? "flow" : "target"
-  const empty = [...size, known].every((k) => !input[k as Field].trim())
-  const { invalid, result } = calculate(input, settings, lang)
+  const { size, known } = visibleFields(settings)
+  const empty = [...size, known].every((k) => !input[k].trim())
+  const { invalid, result, nextVolume, nextRate } = calculate(
+    input,
+    settings,
+    lang
+  )
   const title = solve === "ach" ? m.ach : m.required
   const primary =
     result && (solve === "ach" ? result.ach + " ACH" : result.flow + " m³/h")
@@ -69,7 +72,16 @@ export default function AirChangesCalculator({
         .map(([label, value]) => label + " · \u2066" + value + "\u2069")
         .join("\n")
     : ""
-  function select(key: keyof Settings, choices: readonly string[]) {
+  function changeSetting(key: keyof Settings, value: string) {
+    if (key === "solve")
+      setInput({ ...input, [solve === "ach" ? "target" : "flow"]: nextRate })
+    if (key === "room" && value === "volume")
+      setInput({ ...input, volume: nextVolume })
+    if (key === "unit" && room === "volume")
+      setInput({ ...input, length: "", width: "", height: "" })
+    setSettings({ ...settings, [key]: value })
+  }
+  function select(key: keyof Settings, choices: Record<string, string>) {
     const labels = key === "room" || key === "solve"
     return (
       <select
@@ -78,17 +90,11 @@ export default function AirChangesCalculator({
         aria-label={m[key]}
         dir={labels ? undefined : "ltr"}
         value={settings[key]}
-        onChange={(e) => setSettings({ ...settings, [key]: e.target.value })}
+        onChange={(e) => changeSetting(key, e.target.value)}
       >
-        {choices.map((v) => (
-          <option value={v} key={v}>
-            {v === "ach"
-              ? "ACH"
-              : labels
-                ? m[v as Settings["room" | "solve"]]
-                : key === "unit" && room === "volume"
-                  ? v + "³"
-                  : v}
+        {Object.entries(choices).map(([value, label]) => (
+          <option value={value} key={value}>
+            {label}
           </option>
         ))}
       </select>
@@ -114,11 +120,18 @@ export default function AirChangesCalculator({
             onChange={(e) =>
               setInput({
                 ...input,
+                ...(k === "volume"
+                  ? { length: "", width: "", height: "" }
+                  : {}),
                 [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
               })
             }
           />
-          {k === "flow" && select("flowUnit", Object.keys(factors))}
+          {k === "flow" &&
+            select(
+              "flowUnit",
+              Object.fromEntries(Object.keys(factors).map((u) => [u, u]))
+            )}
         </div>
       </div>
     )
@@ -156,13 +169,16 @@ export default function AirChangesCalculator({
               {empty ? m.example : m.clear}
             </Button>
           </div>
-          {select("solve", ["ach", "flow"])}
+          {select("solve", { ach: "ACH", flow: m.flow })}
         </div>
         <div className="grid gap-2">
           <Label htmlFor={id + "room"}>{m.room}</Label>
           <div className="grid grid-cols-[1fr_auto] gap-2">
-            {select("room", ["dimensions", "volume"])}
-            {select("unit", ["m", "ft"])}
+            {select("room", { dimensions: m.dimensions, volume: m.volume })}
+            {select(
+              "unit",
+              room === "volume" ? { m: "m³", ft: "ft³" } : { m: "m", ft: "ft" }
+            )}
           </div>
         </div>
         <div className={room === "dimensions" ? "grid grid-cols-3 gap-3" : ""}>
