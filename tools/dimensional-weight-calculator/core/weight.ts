@@ -31,5 +31,10 @@ export function calculate(input: Inputs, lang: string) {
   const difference = volume.cmp(actual.times(divisor))
   const basis =
     difference === 0 ? "equal" : difference > 0 ? "larger" : "heavier"
-  return { errors, dim, chargeable: Decimal.max(dim, actual), basis } as const
+  return {
+    errors,
+    dim,
+    chargeable: difference > 0 ? dim : actual,
+    basis,
+  } as const
 }

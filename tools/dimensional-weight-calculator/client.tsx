@@ -19,15 +19,17 @@ function format(value: Decimal, lang: string) {
   const rounded = scientific
     ? value.toSignificantDigits(6)
     : value.toDecimalPlaces(4)
-  const formatter = new Intl.NumberFormat(
-    lang,
-    scientific
-      ? { notation: "scientific", maximumSignificantDigits: 6 }
-      : { maximumFractionDigits: 4 }
-  )
+  const prefix = value.eq(rounded) ? "" : "≈ "
+  const number = rounded.toNumber()
+  if (!rounded.eq(number)) return prefix + rounded.toExponential()
   return (
-    (value.eq(rounded) ? "" : "≈ ") +
-    (formatter.format as (n: string | number) => string)(rounded.toString())
+    prefix +
+    number.toLocaleString(
+      lang,
+      scientific
+        ? { notation: "scientific", maximumSignificantDigits: 6 }
+        : { maximumFractionDigits: 4 }
+    )
   )
 }
 
