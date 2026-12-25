@@ -23,12 +23,12 @@ function dimensions(
   return { width: { text: width, unit }, height: { text: height, unit } }
 }
 const paper = [
-  ["A4", "210", "297", "mm"],
-  ["A3", "297", "420", "mm"],
-  ["US Letter", "8.5", "11", "in"],
-  ["4 × 6 in", "4", "6", "in"],
-  ["5 × 7 in", "5", "7", "in"],
-  ["8 × 10 in", "8", "10", "in"],
+  ["A4", 210, 297, "mm"],
+  ["A3", 297, 420, "mm"],
+  ["US Letter", 8.5, 11, "in"],
+  ["4 × 6 in", 4, 6, "in"],
+  ["5 × 7 in", 5, 7, "in"],
+  ["8 × 10 in", 8, 10, "in"],
 ] as const
 const images = [
   ["3000", "2400"],
@@ -58,8 +58,17 @@ export default function PrintSizeCalculator({
   const pixels = mode === "fromPixels"
   const unit = pixels ? "px" : length
   const { errors, sizes, minimum, nearest } = calculate(size, ppi, lang)
+  const primary = sizes?.[0] ?? minimum
+  const { width, height } = size
+  const source =
+    width.text.trim() +
+    (width.unit === height.unit ? "" : " " + width.unit) +
+    " × " +
+    height.text.trim() +
+    " " +
+    height.unit
   const copy = [
-    ppi + " PPI",
+    source + " · " + ppi.trim() + " PPI",
     ...(sizes ?? []),
     minimum && m.minimum + ": " + minimum,
     nearest && m.nearest + ": " + nearest,
@@ -186,7 +195,10 @@ export default function PrintSizeCalculator({
                   dir="ltr"
                   onClick={() => {
                     setLength(u)
-                    update(dimensions(Number(w).toLocaleString(lang), h, u))
+                    const format = new Intl.NumberFormat(lang, {
+                      useGrouping: false,
+                    })
+                    update(dimensions(format.format(w), format.format(h), u))
                   }}
                 >
                   {name}
@@ -214,10 +226,10 @@ export default function PrintSizeCalculator({
       <div className="grid min-w-0 gap-5 rounded-xl border bg-muted/30 p-5">
         <div className="grid min-w-0 gap-4 tabular-nums" aria-live="polite">
           <h2 className="font-medium">{pixels ? m.physical : m.minimum}</h2>
-          {sizes || minimum ? (
+          {primary ? (
             <>
               <strong className="text-2xl sm:text-3xl" dir="ltr">
-                {sizes?.[0] ?? minimum}
+                {primary}
               </strong>
               {sizes?.slice(1).map((value) => (
                 <p
@@ -244,7 +256,7 @@ export default function PrintSizeCalculator({
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
-        {(sizes || minimum) && (
+        {primary && (
           <ToolCopyButton
             className={action + " max-w-full justify-self-start"}
             key={copy}
