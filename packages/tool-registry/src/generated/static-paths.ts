@@ -18494,6 +18494,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "crosswind-calculator",
+    language: "ar",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "de",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "en",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "es",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "fr",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "he",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "hi",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "id",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "it",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "ja",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "ko",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "ms",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "nl",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "no",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "pl",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "pt",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "ru",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "sv",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "th",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "tr",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "vi",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "crosswind-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "crossword-maker",
     language: "ar",
   },

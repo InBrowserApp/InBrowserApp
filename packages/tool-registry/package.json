@@ -208,6 +208,7 @@
     "@tool/cron-expression-parser": "workspace:*",
     "@tool/crop-pdf": "workspace:*",
     "@tool/cross-stitch-pattern-maker": "workspace:*",
+    "@tool/crosswind-calculator": "workspace:*",
     "@tool/crossword-maker": "workspace:*",
     "@tool/crystal-unit-cell-viewer": "workspace:*",
     "@tool/csr-generator": "workspace:*",

@@ -1008,6 +1008,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "science",
+    name: "측풍 계산기",
+    slug: "crosswind-calculator",
+  },
+  {
     category: "games",
     name: "십자말 풀이 만들기",
     slug: "crossword-maker",

@@ -1008,6 +1008,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "science",
+    name: "Kalkulator Angin Lintang",
+    slug: "crosswind-calculator",
+  },
+  {
     category: "games",
     name: "Pembuat Teka Silang Kata",
     slug: "crossword-maker",
