@@ -47,7 +47,9 @@ export function calculate(
   if (!amount || !a || !b || Object.keys(errors).length)
     return { errors, result: null }
 
-  const factor = method === "annual" ? a.div(100).plus(1).pow(b) : b.div(a)
+  // Keep the two indices separate until after multiplication to preserve half cents.
+  const start = method === "annual" ? new D(1) : a
+  const end = method === "annual" ? a.div(100).plus(1).pow(b) : b
   const money = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
@@ -56,7 +58,7 @@ export function calculate(
     if (value.gte("1e15") || value.lt("0.005")) return value.toExponential(5)
     return money.format(value.toFixed(2) as `${number}`)
   }
-  const delta = factor.minus(1)
+  const delta = end.minus(start).div(start)
   const change =
     delta.abs().gte("1e13") || (!delta.isZero() && delta.abs().lt("1e-6"))
       ? delta.times(100).toExponential(5) + "%"
@@ -67,9 +69,9 @@ export function calculate(
   return {
     errors,
     result: {
-      cost: format(amount.times(factor)),
-      power: format(amount.div(factor)),
-      change: factor.lt("0.0000005") ? "≈ " + change : change,
+      cost: format(amount.times(end).div(start)),
+      power: format(amount.times(start).div(end)),
+      change: delta.lte("-0.9999995") ? "≈ " + change : change,
     },
   }
 }

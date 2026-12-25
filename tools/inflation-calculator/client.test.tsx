@@ -95,6 +95,7 @@ test("switches methods without losing edits, copies results and restores example
   fireEvent.click(screen.getByText(m.index))
   fireEvent.click(screen.getByText(m.copy))
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("800.00"))
+  fireEvent.change(screen.getByLabelText(m.end), { target: { value: "150" } })
   fireEvent.click(screen.getByText(m.annual))
   expect(screen.getByRole("alert").textContent).toBe(m.rateError)
   fireEvent.click(screen.getByText(m.clear))
@@ -102,4 +103,19 @@ test("switches methods without losing edits, copies results and restores example
   expect(screen.getByRole("status").textContent).toBe(m.empty)
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("942.60")).toBeTruthy()
+  fireEvent.click(screen.getByText(m.index))
+  expect(screen.getByText("1,500.00")).toBeTruthy()
+})
+
+test("rounds half cents correctly when the CPI ratio repeats", () => {
+  const compare = (start: string, end: string) =>
+    calculate({ ...input, amount: "39", start, end }, "index", "en").result
+  expect(compare("104", "109")?.cost).toBe("40.88")
+  expect(
+    calculate(
+      { ...input, amount: "9", start: "101", end: "120" },
+      "index",
+      "en"
+    ).result?.power
+  ).toBe("7.58")
 })

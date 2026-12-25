@@ -81,7 +81,14 @@ export default function InflationCalculator({
             variant="ghost"
             className="h-auto min-h-10 whitespace-normal"
             onClick={() => {
-              setInput(empty ? example : blank)
+              const values = empty ? example : blank
+              const [left, right] = methods[method]
+              setInput({
+                ...input,
+                amount: values.amount,
+                [left]: values[left],
+                [right]: values[right],
+              })
               first.current?.focus()
             }}
           >
