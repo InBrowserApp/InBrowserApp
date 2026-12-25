@@ -14,7 +14,8 @@
   "copy": "Copiar desglose",
   "copied": "Copiado",
   "failed": "No se pudo copiar",
-  "countError": "Introduce un número entero entre 0 y 999.999.",
+  "countError": "Introduce un número entero entre 0 y {max}.",
   "amountError": "Introduce un importe no negativo sin símbolo de moneda, con hasta 13 dígitos antes del separador decimal y {digits} decimales.",
-  "hint": "Introduce la cantidad de cada billete y moneda. Cada moneda conserva su recuento hasta que recargues la página."
+  "hint": "Introduce la cantidad de cada billete y moneda. Cada moneda conserva su recuento hasta que recargues la página.",
+  "undo": "Deshacer borrado"
 }

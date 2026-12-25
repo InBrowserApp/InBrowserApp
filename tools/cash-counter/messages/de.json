@@ -14,7 +14,8 @@
   "copy": "Aufstellung kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
-  "countError": "Gib eine ganze Zahl zwischen 0 und 999.999 ein.",
+  "countError": "Gib eine ganze Zahl zwischen 0 und {max} ein.",
   "amountError": "Gib einen nicht negativen Betrag ohne Währungssymbol ein, mit höchstens 13 Stellen vor dem Komma und {digits} Nachkommastellen.",
-  "hint": "Gib die Anzahl der jeweiligen Scheine und Münzen ein. Jede Währung behält ihre eigene Zählung bis zum Neuladen."
+  "hint": "Gib die Anzahl der jeweiligen Scheine und Münzen ein. Jede Währung behält ihre eigene Zählung bis zum Neuladen.",
+  "undo": "Rückgängig"
 }

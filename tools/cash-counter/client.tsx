@@ -2,9 +2,10 @@ import { useId, useState, useEffect } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
-import { Eraser } from "@workspace/ui/icons"
+import { Eraser, Undo2 } from "@workspace/ui/icons"
 import {
   calculate,
+  maxQuantity,
   currencies,
   defaults,
   type Currency,
@@ -28,10 +29,15 @@ export default function CashCounter({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [code, setCode] = useState<Currency>(defaults[lang]!)
-  const [counts, setCounts] = useState<Partial<Record<Currency, Count>>>({})
-  const input = counts[code] ?? {}
+  const [counts, setCounts] = useState<
+    Partial<Record<Currency, { input: Count; undo?: Count }>>
+  >({})
+  const { input = {}, undo } = counts[code] ?? {}
+  function save(input: Count, undo?: Count) {
+    setCounts({ ...counts, [code]: { input, undo } })
+  }
   const change = (key: string, value: string) =>
-    setCounts({ ...counts, [code]: { ...input, [key]: value } })
+    save({ ...input, [key]: value })
   const { digits, scale, groups, total, expected, difference } = calculate(
     code,
     input,
@@ -55,7 +61,7 @@ export default function CashCounter({
           money(Math.abs(difference))
   const breakdown = groups.flatMap((g) =>
     g.rows
-      .filter((r) => r.quantity)
+      .filter((r) => r.raw.trim() && r.quantity !== null)
       .map(
         (r) =>
           m[g.kind] +
@@ -145,11 +151,11 @@ export default function CashCounter({
               size="sm"
               variant="ghost"
               className="h-auto min-h-10 max-w-full whitespace-normal"
-              disabled={!Object.values(input).some(Boolean)}
-              onClick={() => setCounts({ ...counts, [code]: {} })}
+              disabled={!undo && !Object.values(input).some(Boolean)}
+              onClick={() => (undo ? save(undo) : save({}, input))}
             >
-              <Eraser />
-              {m.clear}
+              {undo ? <Undo2 /> : <Eraser />}
+              {undo ? m.undo : m.clear}
             </Button>
             <ToolCopyButton
               key={copy}
@@ -212,7 +218,7 @@ export default function CashCounter({
                         role="alert"
                         className="col-span-full mt-1 text-destructive"
                       >
-                        {m.countError}
+                        {m.countError.replace("{max}", face(maxQuantity))}
                       </p>
                     )}
                   </div>

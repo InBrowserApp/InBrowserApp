@@ -14,7 +14,8 @@
   "copy": "Kopiera sammanställning",
   "copied": "Kopierat",
   "failed": "Kopieringen misslyckades",
-  "countError": "Ange ett heltal från 0 till 999 999.",
+  "countError": "Ange ett heltal från 0 till {max}.",
   "amountError": "Ange ett icke-negativt belopp utan valutasymbol, med högst 13 siffror före decimaltecknet och {digits} decimaler.",
-  "hint": "Ange antalet av varje sedel och mynt. Varje valuta behåller sin egen räkning tills du laddar om sidan."
+  "hint": "Ange antalet av varje sedel och mynt. Varje valuta behåller sin egen räkning tills du laddar om sidan.",
+  "undo": "Ångra nollställning"
 }

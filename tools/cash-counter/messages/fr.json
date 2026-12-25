@@ -14,7 +14,8 @@
   "copy": "Copier le détail",
   "copied": "Copié",
   "failed": "Échec de la copie",
-  "countError": "Saisissez un nombre entier de 0 à 999 999.",
+  "countError": "Saisissez un nombre entier de 0 à {max}.",
   "amountError": "Saisissez un montant positif ou nul sans symbole monétaire, avec au plus 13 chiffres avant la virgule et {digits} décimales.",
-  "hint": "Indiquez le nombre de billets et de pièces de chaque valeur. Chaque devise conserve son comptage jusqu’au rechargement de la page."
+  "hint": "Indiquez le nombre de billets et de pièces de chaque valeur. Chaque devise conserve son comptage jusqu’au rechargement de la page.",
+  "undo": "Annuler la remise à zéro"
 }

@@ -14,7 +14,8 @@
   "copy": "Sao chép bảng kê",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại",
-  "countError": "Nhập số nguyên từ 0 đến 999.999.",
+  "countError": "Nhập số nguyên từ 0 đến {max}.",
   "amountError": "Nhập số tiền không âm, không có ký hiệu tiền tệ, tối đa 13 chữ số trước dấu thập phân và {digits} chữ số thập phân.",
-  "hint": "Nhập số lượng từng mệnh giá. Mỗi loại tiền có lượt đếm riêng cho đến khi tải lại trang."
+  "hint": "Nhập số lượng từng mệnh giá. Mỗi loại tiền có lượt đếm riêng cho đến khi tải lại trang.",
+  "undo": "Hoàn tác đặt lại"
 }

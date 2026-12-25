@@ -14,7 +14,8 @@
   "copy": "Kopier oversikt",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes",
-  "countError": "Skriv inn et heltall fra 0 til 999 999.",
+  "countError": "Skriv inn et heltall fra 0 til {max}.",
   "amountError": "Skriv inn et ikke-negativt beløp uten valutasymbol, med opptil 13 sifre før desimalskillet og {digits} desimaler.",
-  "hint": "Skriv inn antallet av hver seddel og mynt. Hver valuta beholder sin egen telling til du laster siden på nytt."
+  "hint": "Skriv inn antallet av hver seddel og mynt. Hver valuta beholder sin egen telling til du laster siden på nytt.",
+  "undo": "Angre nullstilling"
 }

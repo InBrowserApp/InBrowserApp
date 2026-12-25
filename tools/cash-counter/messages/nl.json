@@ -14,7 +14,8 @@
   "copy": "Overzicht kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
-  "countError": "Vul een geheel getal van 0 tot en met 999.999 in.",
+  "countError": "Vul een geheel getal van 0 tot en met {max} in.",
   "amountError": "Vul een niet-negatief bedrag zonder valutasymbool in, met maximaal 13 cijfers voor de komma en {digits} decimalen.",
-  "hint": "Vul het aantal per biljet en munt in. Elke valuta bewaart een aparte telling totdat je de pagina opnieuw laadt."
+  "hint": "Vul het aantal per biljet en munt in. Elke valuta bewaart een aparte telling totdat je de pagina opnieuw laadt.",
+  "undo": "Reset ongedaan maken"
 }

@@ -81,10 +81,20 @@ test("keeps currency counts separate and clears only the current one", () => {
     "disabled",
     true
   )
+  fireEvent.click(screen.getByRole("button", { name: m.undo }))
+  expect(screen.getByText(m.match)).toBeTruthy()
+  fill("Coins 100 Quantity", "0")
+  expect(screen.getByText("Short 500")).toBeTruthy()
+  expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
+    "disabled",
+    false
+  )
   fill(m.currency, "USD")
   expect(screen.getByText("Over 1.50")).toBeTruthy()
   fill("Banknotes 20 Quantity", "2.3")
-  expect(screen.getByRole("alert").textContent).toBe(m.countError)
+  expect(screen.getByRole("alert").textContent).toBe(
+    m.countError.replace("{max}", "999,999")
+  )
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
     "disabled",
     true

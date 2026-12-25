@@ -14,7 +14,8 @@
   "copy": "Dökümü kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız",
-  "countError": "0 ile 999.999 arasında bir tam sayı girin.",
+  "countError": "0 ile {max} arasında bir tam sayı girin.",
   "amountError": "Para birimi simgesi olmadan, ondalık ayırıcıdan önce en fazla 13 basamak ve sonra {digits} basamak içeren negatif olmayan bir tutar girin.",
-  "hint": "Her değerden kaç adet olduğunu girin. Her para biriminin sayımı sayfa yeniden yüklenene kadar ayrı tutulur."
+  "hint": "Her değerden kaç adet olduğunu girin. Her para biriminin sayımı sayfa yeniden yüklenene kadar ayrı tutulur.",
+  "undo": "Sıfırlamayı geri al"
 }

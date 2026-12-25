@@ -152,6 +152,16 @@ export const defaults: Record<string, Currency> = {
 
 export type Count = Record<string, string>
 
+export const maxQuantity = 999999
+function sumAmounts(amounts: (number | null)[]) {
+  let sum = 0
+  for (const amount of amounts) {
+    if (amount === null) return null
+    sum += amount
+  }
+  return sum
+}
+
 export function calculate(code: Currency, input: Count, lang: string) {
   const digits = ["JPY", "KRW", "VND"].includes(code) ? 0 : 2
   const scale = 10 ** digits
@@ -165,21 +175,16 @@ export function calculate(code: Currency, input: Count, lang: string) {
           ? 0
           : parsed.kind === "valid" &&
               /^\d+$/.test(parsed.value) &&
-              Number(parsed.value) <= 999999
+              Number(parsed.value) <= maxQuantity
             ? Number(parsed.value)
             : null
       const amount =
         quantity === null ? null : quantity * Math.round(face * scale)
       return { key, face, raw, quantity, amount }
     })
-    const total = rows.some((r) => r.amount === null)
-      ? null
-      : rows.reduce((s, r) => s + r.amount!, 0)
-    return { kind, rows, total }
+    return { kind, rows, total: sumAmounts(rows.map((r) => r.amount)) }
   })
-  const total = groups.some((g) => g.total === null)
-    ? null
-    : groups.reduce((s, g) => s + g.total!, 0)
+  const total = sumAmounts(groups.map((g) => g.total))
   const parsed = parseDecimalText(input.expected ?? "", lang)
   let expected: number | null | undefined
   if (parsed.kind !== "empty") {

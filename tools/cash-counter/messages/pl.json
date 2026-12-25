@@ -14,7 +14,8 @@
   "copy": "Kopiuj zestawienie",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
-  "countError": "Wpisz liczbę całkowitą od 0 do 999 999.",
+  "countError": "Wpisz liczbę całkowitą od 0 do {max}.",
   "amountError": "Wpisz kwotę nieujemną bez symbolu waluty, używając maksymalnie 13 cyfr przed separatorem dziesiętnym i {digits} miejsc po nim.",
-  "hint": "Wpisz liczbę sztuk każdego nominału. Dla każdej waluty licznik przechowuje osobne dane do czasu odświeżenia strony."
+  "hint": "Wpisz liczbę sztuk każdego nominału. Dla każdej waluty licznik przechowuje osobne dane do czasu odświeżenia strony.",
+  "undo": "Cofnij zerowanie"
 }
