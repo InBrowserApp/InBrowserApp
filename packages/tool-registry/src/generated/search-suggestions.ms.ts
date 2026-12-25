@@ -1568,6 +1568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Penjana Tandatangan E-mel",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "Penukar E-mel kepada PDF",
     slug: "email-to-pdf-converter",

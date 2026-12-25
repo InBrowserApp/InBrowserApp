@@ -7,7 +7,7 @@ import { Check, Copy, TriangleAlert } from "@workspace/ui/icons"
 
 type ToolCopyButtonProps = Readonly<{
   value: string | (() => string)
-  html?: string
+  html?: string | (() => string)
   copyLabel: string
   copiedLabel: string
   failedLabel?: string
@@ -70,7 +70,10 @@ function ToolCopyButton({
         await navigator.clipboard.write([
           new ClipboardItem({
             "text/plain": new Blob([text], { type: "text/plain" }),
-            "text/html": new Blob([html], { type: "text/html" }),
+            "text/html": new Blob(
+              [typeof html === "function" ? html() : html],
+              { type: "text/html" }
+            ),
           }),
         ])
       } else {

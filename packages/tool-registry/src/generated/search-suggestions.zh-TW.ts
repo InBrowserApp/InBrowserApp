@@ -1568,6 +1568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "電子郵件簽名檔產生器",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "電子郵件轉 PDF 轉換器",
     slug: "email-to-pdf-converter",

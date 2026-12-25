@@ -1568,6 +1568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Generador de firmas de correo electrónico",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "Convertidor de correo electrónico a PDF",
     slug: "email-to-pdf-converter",
