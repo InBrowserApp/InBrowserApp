@@ -51,6 +51,9 @@ test("opens only on demand and removes stale QR codes after an edit", async () =
   render(<Generator messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   const qr = await screen.findByRole("img", { name: m.qr })
+  Object.defineProperty(qr, "naturalWidth", { value: 616 })
+  fireEvent.load(qr)
+  expect(qr).toHaveProperty("width", 154)
   expect(qr.getAttribute("src")).toBe("data:image/png;base64,AA==")
   expect(screen.getByRole("link").getAttribute("download")).toBe(
     "whatsapp-qr.png"

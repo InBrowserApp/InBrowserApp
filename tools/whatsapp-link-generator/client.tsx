@@ -147,6 +147,8 @@ export default function WhatsAppLinkGenerator({
   )
 }
 
+const pixelsPerModule = 8
+
 function Code({ link, messages: m }: { link: string; messages: Messages }) {
   const [png, setPng] = useState<string | null>()
   useEffect(() => {
@@ -156,7 +158,7 @@ function Code({ link, messages: m }: { link: string; messages: Messages }) {
         setPng(
           await QRCode.toDataURL(
             [{ mode: "byte", data: new TextEncoder().encode(link) }],
-            { scale: 8, margin: 4, errorCorrectionLevel: "M" }
+            { scale: pixelsPerModule, margin: 4, errorCorrectionLevel: "M" }
           )
         )
       } catch {
@@ -176,7 +178,12 @@ function Code({ link, messages: m }: { link: string; messages: Messages }) {
       {png ? (
         <>
           <img
-            className="aspect-square w-full max-w-52 rounded-md border"
+            className="h-auto max-w-full rounded-md ring-1 ring-border [image-rendering:pixelated]"
+            onLoad={({ currentTarget: image }) => {
+              // Keep each module a whole number of CSS pixels in the preview.
+              const modules = image.naturalWidth / pixelsPerModule
+              image.width = modules * Math.floor(208 / modules)
+            }}
             src={png}
             width={208}
             height={208}
