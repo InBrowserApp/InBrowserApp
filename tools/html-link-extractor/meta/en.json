@@ -1,0 +1,4 @@
+{
+  "name": "HTML Link Extractor",
+  "description": "Extract links and anchor text from HTML source or a local file. Resolve relative URLs, inspect rel attributes and copy URLs or download a CSV without fetching pages."
+}

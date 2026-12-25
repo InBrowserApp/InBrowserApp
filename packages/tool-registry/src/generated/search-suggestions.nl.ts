@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-entity-encoder-decoder",
   },
   {
+    category: "web",
+    name: "HTML-links ophalen",
+    slug: "html-link-extractor",
+  },
+  {
     category: "spreadsheet",
     name: "HTML-tabel naar CSV converteren",
     slug: "html-to-csv-converter",

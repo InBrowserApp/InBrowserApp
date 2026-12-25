@@ -1,0 +1,4 @@
+{
+  "name": "Extrator de links HTML",
+  "description": "Extraia links e textos âncora de código HTML ou arquivo local. Resolva URLs relativas, examine atributos rel e copie URLs ou baixe CSV sem acessar páginas."
+}

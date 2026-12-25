@@ -1,0 +1,4 @@
+{
+  "name": "HTML Bağlantı Çıkarıcı",
+  "description": "HTML kaynağından veya yerel dosyadan bağlantıları ve bağlantı metinlerini çıkarın. Sayfaları getirmeden göreli URL’leri çözün, rel özniteliklerini inceleyin, URL’leri kopyalayın veya CSV indirin."
+}

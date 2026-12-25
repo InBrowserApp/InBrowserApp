@@ -1,0 +1,4 @@
+{
+  "name": "Trình trích xuất liên kết HTML",
+  "description": "Trích xuất liên kết và văn bản neo từ mã nguồn HTML hoặc tệp cục bộ. Phân giải URL tương đối, xem thuộc tính rel và sao chép URL hoặc tải CSV mà không tải trang."
+}

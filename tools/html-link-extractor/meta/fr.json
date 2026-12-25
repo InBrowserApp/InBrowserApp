@@ -1,0 +1,4 @@
+{
+  "name": "Extracteur de liens HTML",
+  "description": "Extrayez les liens et leur texte depuis du code HTML ou un fichier local. Résolvez les URL relatives, examinez les attributs rel et copiez les URL ou téléchargez un CSV sans charger les pages."
+}

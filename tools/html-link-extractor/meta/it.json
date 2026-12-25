@@ -1,0 +1,4 @@
+{
+  "name": "Estrattore di link HTML",
+  "description": "Estrai link e testo di ancoraggio da codice HTML o da un file locale. Risolvi URL relativi, esamina gli attributi rel e copia gli URL o scarica un CSV senza visitare le pagine."
+}
