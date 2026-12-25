@@ -1,0 +1,19 @@
+{
+  "region": "Land eller region för lokala nummer",
+  "international": "Endast internationella (+)",
+  "input": "Källtext",
+  "placeholder": "Klistra in kontaktuppgifter, anteckningar eller e-postsignaturer",
+  "example": "Prova exempel",
+  "sample": "Kontor: +1 202-555-0148\nLondon: +44 20 7946 0958\nKontor: +12025550148",
+  "clear": "Rensa",
+  "unique": "Ta bort dubbletter",
+  "output": "Telefonnummer",
+  "empty": "Ett nummer per rad",
+  "none": "Inga nummer hittades. Ange + landsnummer eller välj land eller region.",
+  "limit": "Använd högst 50 000 tecken åt gången.",
+  "counts": "Hittade: {total} · Visade: {count}",
+  "copy": "Kopiera nummer",
+  "copied": "Kopierat",
+  "copyFailed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT"
+}

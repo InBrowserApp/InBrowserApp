@@ -4118,6 +4118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "text",
+    name: "Hämta telefonnummer",
+    slug: "phone-number-extractor",
+  },
+  {
     category: "image",
     name: "Skapa fotokollage",
     slug: "photo-collage-maker",

@@ -1,0 +1,19 @@
+{
+  "region": "País ou região para números locais",
+  "international": "Somente internacionais (+)",
+  "input": "Texto de origem",
+  "placeholder": "Cole contatos, notas ou assinaturas de e-mail",
+  "example": "Testar exemplo",
+  "sample": "Escritório: +1 202-555-0148\nLondres: +44 20 7946 0958\nEscritório: +12025550148",
+  "clear": "Limpar",
+  "unique": "Remover duplicados",
+  "output": "Números de telefone",
+  "empty": "Um número por linha",
+  "none": "Nenhum número encontrado. Inclua o código com + ou selecione um país ou região.",
+  "limit": "Use até 50.000 caracteres por vez.",
+  "counts": "Encontrados {total} · Listados {count}",
+  "copy": "Copiar números",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "download": "Baixar TXT"
+}

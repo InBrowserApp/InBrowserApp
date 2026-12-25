@@ -75718,6 +75718,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "phone-number-extractor",
+    language: "ar",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "de",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "en",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "es",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "fr",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "he",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "hi",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "id",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "it",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "ja",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "ko",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "ms",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "nl",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "no",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "pl",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "pt",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "ru",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "sv",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "th",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "tr",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "vi",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "phone-number-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "photo-collage-maker",
     language: "ar",
   },

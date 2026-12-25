@@ -37,12 +37,14 @@ export function TextExtractor({
   messages: m,
   extract,
   filename,
+  inputLimit,
   matchKey = (value) => value,
 }: Readonly<{
   lang: string
   messages: Messages
   extract: (input: string) => string[]
   filename: string
+  inputLimit?: { length: number; message: string }
   matchKey?: (value: string) => string
 }>) {
   const id = useId()
@@ -55,7 +57,12 @@ export function TextExtractor({
     // Include text pasted before hydration.
     if (node) setInput(node.value)
   }, [])
-  const matches = useMemo(() => extract(input), [extract, input])
+  const limitMessage =
+    inputLimit && input.length > inputLimit.length ? inputLimit.message : ""
+  const matches = useMemo(
+    () => (limitMessage ? [] : extract(input)),
+    [extract, input, limitMessage]
+  )
   const seen = new Set<string>()
   const items = unique
     ? matches.filter((value) => {
@@ -66,13 +73,15 @@ export function TextExtractor({
       })
     : matches
   const output = items.join("\n")
-  const status = matches.length
-    ? m.counts
-        .replace("{total}", matches.length.toLocaleString(lang))
-        .replace("{count}", items.length.toLocaleString(lang))
-    : input.trim()
-      ? m.none
-      : ""
+  const status =
+    limitMessage ||
+    (matches.length
+      ? m.counts
+          .replace("{total}", matches.length.toLocaleString(lang))
+          .replace("{count}", items.length.toLocaleString(lang))
+      : input.trim()
+        ? m.none
+        : "")
   const Action = input ? Eraser : BookOpen
 
   return (
@@ -99,6 +108,8 @@ export function TextExtractor({
         <Textarea
           ref={readInput}
           id={id}
+          aria-invalid={limitMessage ? true : undefined}
+          aria-describedby={limitMessage ? id + "-status" : undefined}
           dir={input ? "auto" : undefined}
           autoComplete="off"
           autoCapitalize="off"
@@ -126,7 +137,11 @@ export function TextExtractor({
           <Label htmlFor={id + "-output"} className="text-base leading-snug">
             {m.output}
           </Label>
-          <span role="status" className="text-sm text-muted-foreground">
+          <span
+            id={id + "-status"}
+            role="status"
+            className="text-sm text-muted-foreground"
+          >
             {status}
           </span>
         </div>

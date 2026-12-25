@@ -1,0 +1,19 @@
+{
+  "region": "Yerel numaralar için ülke veya bölge",
+  "international": "Yalnızca uluslararası (+)",
+  "input": "Kaynak metin",
+  "placeholder": "Kişi bilgilerini, notları veya e-posta imzalarını yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Ofis: +1 202-555-0148\nLondra: +44 20 7946 0958\nOfis: +12025550148",
+  "clear": "Temizle",
+  "unique": "Yinelenenleri kaldır",
+  "output": "Telefon numaraları",
+  "empty": "Her satıra bir numara",
+  "none": "Numara bulunamadı. + ile ülke kodunu ekleyin veya ülke ya da bölge seçin.",
+  "limit": "Bir seferde en fazla 50.000 karakter kullanın.",
+  "counts": "Bulunan {total} · Listelenen {count}",
+  "copy": "Numaraları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "download": "TXT indir"
+}

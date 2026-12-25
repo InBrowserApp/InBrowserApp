@@ -1,0 +1,19 @@
+{
+  "region": "Negara atau wilayah untuk nomor lokal",
+  "international": "Hanya internasional (+)",
+  "input": "Teks sumber",
+  "placeholder": "Tempel detail kontak, catatan, atau tanda tangan email",
+  "example": "Coba contoh",
+  "sample": "Kantor: +1 202-555-0148\nLondon: +44 20 7946 0958\nKantor: +12025550148",
+  "clear": "Hapus",
+  "unique": "Hapus duplikat",
+  "output": "Nomor telepon",
+  "empty": "Satu nomor per baris",
+  "none": "Tidak ada nomor ditemukan. Sertakan kode panggilan + atau pilih negara atau wilayah.",
+  "limit": "Gunakan hingga 50.000 karakter setiap kali.",
+  "counts": "Ditemukan {total} · Dicantumkan {count}",
+  "copy": "Salin nomor",
+  "copied": "Tersalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

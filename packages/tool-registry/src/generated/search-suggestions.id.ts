@@ -4118,6 +4118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "text",
+    name: "Ekstraktor Nomor Telepon",
+    slug: "phone-number-extractor",
+  },
+  {
     category: "image",
     name: "Pembuat Kolase Foto",
     slug: "photo-collage-maker",

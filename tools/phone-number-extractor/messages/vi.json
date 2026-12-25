@@ -1,0 +1,19 @@
+{
+  "region": "Quốc gia hoặc khu vực của số nội địa",
+  "international": "Chỉ số quốc tế (+)",
+  "input": "Văn bản nguồn",
+  "placeholder": "Dán thông tin liên hệ, ghi chú hoặc chữ ký email",
+  "example": "Thử ví dụ",
+  "sample": "Văn phòng: +1 202-555-0148\nLondon: +44 20 7946 0958\nVăn phòng: +12025550148",
+  "clear": "Xóa",
+  "unique": "Xóa trùng lặp",
+  "output": "Số điện thoại",
+  "empty": "Mỗi dòng một số",
+  "none": "Không tìm thấy số. Hãy thêm mã gọi với + hoặc chọn quốc gia hay khu vực.",
+  "limit": "Tối đa 50.000 ký tự mỗi lần.",
+  "counts": "Tìm thấy {total} · Liệt kê {count}",
+  "copy": "Sao chép số",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép thất bại",
+  "download": "Tải TXT"
+}

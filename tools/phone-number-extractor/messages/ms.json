@@ -1,0 +1,19 @@
+{
+  "region": "Negara atau rantau untuk nombor tempatan",
+  "international": "Antarabangsa sahaja (+)",
+  "input": "Teks sumber",
+  "placeholder": "Tampal butiran kenalan, nota atau tandatangan e-mel",
+  "example": "Cuba contoh",
+  "sample": "Pejabat: +1 202-555-0148\nLondon: +44 20 7946 0958\nPejabat: +12025550148",
+  "clear": "Kosongkan",
+  "unique": "Buang pendua",
+  "output": "Nombor telefon",
+  "empty": "Satu nombor setiap baris",
+  "none": "Tiada nombor ditemui. Sertakan kod panggilan + atau pilih negara atau rantau.",
+  "limit": "Gunakan sehingga 50,000 aksara setiap kali.",
+  "counts": "Ditemui {total} · Disenaraikan {count}",
+  "copy": "Salin nombor",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}
