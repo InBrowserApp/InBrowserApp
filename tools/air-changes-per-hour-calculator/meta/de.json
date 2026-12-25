@@ -1,0 +1,4 @@
+{
+  "name": "Luftwechsel-Rechner",
+  "description": "Berechne Luftwechsel pro Stunde aus Raumgröße und Luftstrom oder den Luftstrom für einen Zielwert. Vergleiche CFM, m³/h und L/s."
+}

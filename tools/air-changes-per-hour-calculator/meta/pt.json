@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de trocas de ar por hora",
+  "description": "Calcule trocas de ar por hora (ACH) pelo volume e vazão ou a vazão necessária para uma meta. Compare CFM, m³/h e L/s."
+}

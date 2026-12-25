@@ -1,0 +1,23 @@
+{
+  "room": "Tamaño de la sala",
+  "dimensions": "Dimensiones",
+  "volume": "Volumen de la sala",
+  "length": "Longitud",
+  "width": "Anchura",
+  "height": "Altura del techo",
+  "unit": "Unidad de la sala",
+  "solve": "Calcular",
+  "ach": "Renovaciones de aire por hora",
+  "flow": "Caudal de aire",
+  "flowUnit": "Unidad de caudal",
+  "target": "ACH objetivo",
+  "required": "Caudal necesario",
+  "clear": "Borrar",
+  "example": "Usar ejemplo",
+  "invalid": "Usa medidas positivas de la sala y cero o más para el caudal o ACH. Introduce hasta 20 caracteres sin separadores de miles.",
+  "empty": "Completa los campos para ver el resultado.",
+  "hint": "Usa el caudal de aire exterior para ventilación o la tasa de suministro de aire limpio (CADR) para ACH equivalente.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

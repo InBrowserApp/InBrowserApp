@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna luftomsättning",
+  "description": "Beräkna luftomsättningar per timme från rumsstorlek och luftflöde eller flödet för ett mål. Jämför CFM, m³/h och L/s."
+}

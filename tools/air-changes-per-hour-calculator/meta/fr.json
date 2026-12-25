@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de renouvellement d’air par heure",
+  "description": "Calculez les renouvellements d’air par heure (ACH) selon le volume et le débit, ou le débit nécessaire pour un objectif. Comparez CFM, m³/h et L/s."
+}

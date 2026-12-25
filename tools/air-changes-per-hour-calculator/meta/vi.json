@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính số lần trao đổi không khí mỗi giờ",
+  "description": "Tính số lần trao đổi không khí mỗi giờ (ACH) từ kích thước phòng và lưu lượng, hoặc tìm lưu lượng cần thiết cho ACH mục tiêu. So sánh CFM, m³/h và L/s."
+}

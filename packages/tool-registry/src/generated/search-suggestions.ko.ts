@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "시간당 환기 횟수 계산기",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "Android App Bundle 뷰어",
     slug: "android-app-bundle-viewer",

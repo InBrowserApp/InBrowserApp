@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de renovaciones de aire por hora",
+  "description": "Calcula las renovaciones de aire por hora (ACH) según el tamaño de la sala y el caudal, o el caudal necesario para un objetivo. Compara CFM, m³/h y L/s."
+}

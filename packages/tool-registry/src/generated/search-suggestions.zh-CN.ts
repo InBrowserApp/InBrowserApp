@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "每小时换气次数计算器",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "Android AAB 查看器",
     slug: "android-app-bundle-viewer",

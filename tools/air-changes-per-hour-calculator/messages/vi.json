@@ -1,0 +1,23 @@
+{
+  "room": "Kích thước phòng",
+  "dimensions": "Kích thước",
+  "volume": "Thể tích phòng",
+  "length": "Chiều dài",
+  "width": "Chiều rộng",
+  "height": "Chiều cao trần",
+  "unit": "Đơn vị phòng",
+  "solve": "Tính",
+  "ach": "Số lần trao đổi không khí mỗi giờ",
+  "flow": "Lưu lượng không khí",
+  "flowUnit": "Đơn vị lưu lượng",
+  "target": "ACH mục tiêu",
+  "required": "Lưu lượng cần thiết",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "invalid": "Nhập kích thước phòng dương và lưu lượng hoặc ACH không âm. Tối đa 20 ký tự, không dùng dấu phân nhóm chữ số.",
+  "empty": "Điền các trường để xem kết quả.",
+  "hint": "Dùng lưu lượng không khí ngoài trời cho thông gió hoặc tốc độ cung cấp không khí sạch (CADR) cho ACH tương đương.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

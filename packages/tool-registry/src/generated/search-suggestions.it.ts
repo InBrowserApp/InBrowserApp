@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "Calcolatrice ricambi d’aria orari",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "Visualizzatore di Android App Bundle",
     slug: "android-app-bundle-viewer",

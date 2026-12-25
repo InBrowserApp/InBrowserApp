@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wymiany powietrza",
+  "description": "Oblicz liczbę wymian powietrza na godzinę z objętości pomieszczenia i przepływu lub wymagany przepływ. Porównaj CFM, m³/h i L/s."
+}

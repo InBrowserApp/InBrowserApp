@@ -1,0 +1,23 @@
+{
+  "room": "Wielkość pomieszczenia",
+  "dimensions": "Wymiary",
+  "volume": "Objętość pomieszczenia",
+  "length": "Długość",
+  "width": "Szerokość",
+  "height": "Wysokość sufitu",
+  "unit": "Jednostka pomieszczenia",
+  "solve": "Oblicz",
+  "ach": "Wymiany powietrza na godzinę",
+  "flow": "Przepływ powietrza",
+  "flowUnit": "Jednostka przepływu",
+  "target": "Docelowe ACH",
+  "required": "Wymagany przepływ",
+  "clear": "Wyczyść",
+  "example": "Użyj przykładu",
+  "invalid": "Użyj dodatnich wymiarów i wartości nieujemnych dla przepływu lub ACH. Wpisz do 20 znaków bez separatorów cyfr.",
+  "empty": "Uzupełnij pola.",
+  "hint": "Dla wentylacji użyj przepływu powietrza zewnętrznego, a dla równoważnego ACH wydajności czystego powietrza (CADR).",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

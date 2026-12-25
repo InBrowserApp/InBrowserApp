@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "מחשבון החלפות אוויר בשעה",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "מציג Android App Bundle",
     slug: "android-app-bundle-viewer",

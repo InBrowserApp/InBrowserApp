@@ -1,0 +1,23 @@
+{
+  "room": "Rumsstorlek",
+  "dimensions": "Mått",
+  "volume": "Rumsvolym",
+  "length": "Längd",
+  "width": "Bredd",
+  "height": "Takhöjd",
+  "unit": "Rumsenhet",
+  "solve": "Beräkna",
+  "ach": "Luftomsättningar per timme",
+  "flow": "Luftflöde",
+  "flowUnit": "Enhet för luftflöde",
+  "target": "Önskad luftomsättning",
+  "required": "Nödvändigt luftflöde",
+  "clear": "Rensa",
+  "example": "Använd exempel",
+  "invalid": "Använd positiva rumsmått och noll eller mer för luftflöde eller luftomsättning. Ange högst 20 tecken utan tusentalsavgränsare.",
+  "empty": "Fyll i fälten.",
+  "hint": "Använd uteluftsflöde för ventilation eller renluftsflöde (CADR) för motsvarande luftomsättning.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

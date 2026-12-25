@@ -1,0 +1,23 @@
+{
+  "room": "Romstørrelse",
+  "dimensions": "Mål",
+  "volume": "Romvolum",
+  "length": "Lengde",
+  "width": "Bredde",
+  "height": "Takhøyde",
+  "unit": "Romenhet",
+  "solve": "Beregn",
+  "ach": "Luftskifter per time",
+  "flow": "Luftmengde",
+  "flowUnit": "Enhet for luftmengde",
+  "target": "Ønsket luftskifte",
+  "required": "Nødvendig luftmengde",
+  "clear": "Tøm",
+  "example": "Bruk eksempel",
+  "invalid": "Bruk positive rommål og null eller mer for luftmengde eller luftskifte. Skriv inn opptil 20 tegn uten tusenskilletegn.",
+  "empty": "Fyll ut feltene.",
+  "hint": "Bruk uteluftmengde for ventilasjon eller renluftmengde (CADR) for tilsvarende luftskifte.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

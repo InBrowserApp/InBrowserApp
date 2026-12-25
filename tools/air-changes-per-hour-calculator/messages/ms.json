@@ -1,0 +1,23 @@
+{
+  "room": "Saiz bilik",
+  "dimensions": "Dimensi",
+  "volume": "Isi padu bilik",
+  "length": "Panjang",
+  "width": "Lebar",
+  "height": "Ketinggian siling",
+  "unit": "Unit bilik",
+  "solve": "Kira",
+  "ach": "Pertukaran udara sejam",
+  "flow": "Aliran udara",
+  "flowUnit": "Unit aliran udara",
+  "target": "Sasaran ACH",
+  "required": "Aliran udara diperlukan",
+  "clear": "Kosongkan",
+  "example": "Gunakan contoh",
+  "invalid": "Gunakan ukuran bilik positif dan aliran udara atau ACH sifar atau lebih. Masukkan sehingga 20 aksara tanpa pemisah digit.",
+  "empty": "Lengkapkan medan untuk melihat hasil.",
+  "hint": "Gunakan aliran udara luar untuk pengudaraan atau kadar penghantaran udara bersih (CADR) untuk ACH setara.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
