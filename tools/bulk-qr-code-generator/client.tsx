@@ -29,7 +29,6 @@ export default function BulkQrCodeGenerator({
 }) {
   const id = useId()
   const input = useRef<HTMLTextAreaElement>(null)
-  const preview = useRef<HTMLCanvasElement>(null)
   const active = useRef<AbortController>(null)
   const [ready, setReady] = useState(false)
   const [source, setSource] = useState("")
@@ -38,19 +37,18 @@ export default function BulkQrCodeGenerator({
   const [done, setDone] = useState<number | null>(null)
   const [failed, setFailed] = useState(false)
   const batch = useMemo(() => parseBatch(source), [source])
+  const number = (n: number) => n.toLocaleString(lang)
+  const validationError = Array.isArray(batch)
+    ? null
+    : m[batch.error].replace("{line}", number(batch.line))
   const entries = Array.isArray(batch) ? batch : []
   const entry = entries[index]
   const busy = done !== null
-  const number = (n: number) => n.toLocaleString(lang)
   const Action = source ? Eraser : FileText
   useEffect(() => {
     setReady(true)
     return () => active.current?.abort()
   }, [])
-  useEffect(() => {
-    if (entry && preview.current)
-      void draw(preview.current, entry.value).catch(() => setFailed(true))
-  }, [entry])
   function edit(text: string) {
     setSource(text)
     setIndex(0)
@@ -106,16 +104,16 @@ export default function BulkQrCodeGenerator({
           className="field-sizing-fixed min-h-36 flex-1 resize-y font-mono md:min-h-56 md:text-base"
           value={source}
           onChange={(e) => edit(e.target.value)}
-          aria-invalid={!Array.isArray(batch)}
-          aria-describedby={Array.isArray(batch) ? id + "-hint" : id + "-error"}
+          aria-invalid={!!validationError}
+          aria-describedby={validationError ? id + "-error" : id + "-hint"}
         />
-        {!Array.isArray(batch) && (
+        {validationError && (
           <p
             role="alert"
             id={id + "-error"}
             className="text-sm text-destructive"
           >
-            {m[batch.error].replace("{line}", number(batch.line))}
+            {validationError}
           </p>
         )}
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -170,7 +168,7 @@ export default function BulkQrCodeGenerator({
       <section className={panel} aria-label={m.preview}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.preview}</h2>
-          {entry && (
+          {entries.length > 1 && (
             <div className="flex items-center gap-2" dir="ltr">
               <Button
                 size="icon"
@@ -198,12 +196,7 @@ export default function BulkQrCodeGenerator({
         </div>
         {entry ? (
           <figure className="grid min-w-0 flex-1 content-center justify-items-center gap-3">
-            <canvas
-              ref={preview}
-              role="img"
-              aria-label={m.preview}
-              className="aspect-square h-auto! w-full! max-w-60 rounded-lg border bg-white"
-            />
+            <Preview key={entry.value} value={entry.value} messages={m} />
             <figcaption
               className="grid max-w-full min-w-0 gap-1 text-center text-sm"
               aria-live="polite"
@@ -219,10 +212,39 @@ export default function BulkQrCodeGenerator({
         ) : (
           <div className="grid min-h-40 flex-1 place-content-center justify-items-center gap-3 rounded-lg border border-dashed bg-muted/30 p-5 text-center text-sm text-muted-foreground">
             <QrCode className="size-10" />
-            {m.empty}
+            {!validationError && m.empty}
           </div>
         )}
       </section>
     </div>
+  )
+}
+
+// Keyed by payload so a failed render cannot leave the previous code visible.
+function Preview({
+  value,
+  messages: m,
+}: {
+  value: string
+  messages: Messages
+}) {
+  const preview = useRef<HTMLCanvasElement>(null)
+  const [failed, setFailed] = useState(false)
+  useEffect(() => {
+    void draw(preview.current!, value).catch(() => setFailed(true))
+  }, [value])
+  if (failed)
+    return (
+      <p role="alert" className="text-sm text-destructive">
+        {m.failed}
+      </p>
+    )
+  return (
+    <canvas
+      ref={preview}
+      role="img"
+      aria-label={m.preview}
+      className="aspect-square h-auto! w-full! max-w-60 rounded-lg border bg-white"
+    />
   )
 }

@@ -8,7 +8,11 @@ function payload(value: string): QRCode.QRCodeSegment[] {
 }
 
 export function draw(canvas: HTMLCanvasElement, value: string) {
-  return QRCode.toCanvas(canvas, payload(value), options)
+  // qrcode floors the scaled width. For version 37, (768 / 173) * 173 is just below 768.
+  return QRCode.toCanvas(canvas, payload(value), {
+    ...options,
+    width: options.width * (1 + Number.EPSILON),
+  })
 }
 
 async function png(canvas: HTMLCanvasElement, value: string) {

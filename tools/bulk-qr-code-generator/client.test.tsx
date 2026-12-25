@@ -10,7 +10,7 @@ import QRCode from "qrcode"
 import { createZip } from "@workspace/archive/write-zip"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { parseBatch } from "./core/batch"
-import { buildArchive } from "./core/render"
+import { buildArchive, draw } from "./core/render"
 import Tool from "./client"
 import m from "./messages/en.json"
 
@@ -98,6 +98,7 @@ test("navigates the preview and creates one PNG per row before download", async 
   expect(input).toHaveProperty("value", "")
   fireEvent.change(input, { target: { value: "name\t" } })
   expect(screen.getByRole("alert").textContent).toContain("1")
+  expect(screen.queryByText(m.empty)).toBeNull()
   expect(screen.getByText(m.download).closest("button")?.disabled).toBe(true)
 })
 test("cancels generation without offering a partial download", async () => {
@@ -124,13 +125,34 @@ test("reports a failed PNG export and retains the source for retry", async () =>
   expect(screen.getByLabelText(m.input)).not.toHaveProperty("value", "")
   expect(downloadBlob).not.toHaveBeenCalled()
 })
-test("reports preview failures and recovers on edit", async () => {
-  vi.spyOn(QRCode, "toCanvas").mockRejectedValueOnce(
-    new Error("Canvas unavailable")
-  )
+test("never shows a stale QR after a failed preview and recovers on navigation", async () => {
+  const renderCode = vi.spyOn(QRCode, "toCanvas").mockResolvedValue(undefined)
   render(<Tool lang="en" messages={m} />)
-  fireEvent.click(screen.getByText(m.example))
+  const input = screen.getByLabelText(m.input)
+  fireEvent.change(input, { target: { value: "A" } })
+  expect(screen.queryByLabelText(m.next)).toBeNull()
+  fireEvent.change(input, { target: { value: "A\nB" } })
+  expect(renderCode).toHaveBeenCalledTimes(1)
+  renderCode.mockRejectedValueOnce(new Error("Canvas unavailable"))
+  fireEvent.click(screen.getByLabelText(m.next))
   expect(await screen.findByText(m.failed)).toBeTruthy()
-  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.queryByRole("img")).toBeNull()
+  fireEvent.click(screen.getByLabelText(m.previous))
+  expect(screen.getByRole("img")).toBeTruthy()
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("keeps version 37 PNGs at 768 pixels despite fractional module sizes", async () => {
+  const canvas = document.createElement("canvas")
+  Object.defineProperty(canvas, "getContext", {
+    value: () => ({
+      createImageData: (w: number, h: number) => ({
+        data: new Uint8ClampedArray(w * h * 4),
+      }),
+      clearRect: vi.fn(),
+      putImageData: vi.fn(),
+    }),
+  })
+  await draw(canvas, "a".repeat(1950))
+  expect([canvas.width, canvas.height]).toEqual([768, 768])
 })
