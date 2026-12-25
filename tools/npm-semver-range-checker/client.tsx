@@ -33,13 +33,12 @@ export default function NpmSemverRangeChecker({
   const [input, setInput] = useState(example)
   const { range, versions } = input
   const empty = !range && !versions
-  const { expanded, error, rows, highest } = check(range, versions)
+  const { expanded, error, rows = [], highest } = check(range, versions)
   const rangeError = error && error !== "tooMany"
-  const matches =
-    rows
-      ?.filter((r) => r.status === "match")
-      .map((r) => r.text)
-      .join("\n") ?? ""
+  const matches = rows
+    .filter((r) => r.status === "match")
+    .map((r) => r.text)
+    .join("\n")
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <fieldset className={panel} disabled={!ready}>
@@ -122,7 +121,7 @@ export default function NpmSemverRangeChecker({
             <bdi dir="ltr" className="font-mono">
               {highest}
             </bdi>
-          ) : rows?.length ? (
+          ) : rows.length ? (
             m.none
           ) : (
             "—"
@@ -132,8 +131,12 @@ export default function NpmSemverRangeChecker({
           <span className="text-muted-foreground">{m.expanded}</span>
           <code dir="ltr">{expanded ?? "—"}</code>
         </div>
-        {!!rows?.length && (
-          <ul className="max-h-80 divide-y overflow-auto border-y text-sm">
+        {!!rows.length && (
+          <ul
+            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Support keyboard scrolling in browsers that skip scroll containers.
+            tabIndex={0}
+            className="max-h-80 divide-y overflow-auto border-y text-sm focus-visible:outline-2 focus-visible:outline-ring"
+          >
             {rows.map(({ text, status }, i) => (
               <li
                 key={i}
