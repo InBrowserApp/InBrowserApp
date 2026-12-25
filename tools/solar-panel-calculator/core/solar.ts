@@ -33,7 +33,10 @@ const rules = {
 export function calculate(input: Inputs, lang: string) {
   const errors: Partial<Record<Field, (typeof rules)[Field]>> = {}
   function read(key: Field) {
-    const raw = input[key].trim()
+    const raw = input[key]
+      .trim()
+      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+      .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
     if (!raw) return
     const parsed =
       raw.length <= 16 && !/[eE]/.test(raw) ? parseDecimalText(raw, lang) : null
@@ -65,13 +68,10 @@ export function calculate(input: Inputs, lang: string) {
   const panels = goal.div(yieldPerKW.mul(rating)).ceil()
   const installed = panels.mul(rating)
   const annual = installed.mul(yieldPerKW)
+  const regular = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 })
+  const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 3 })
   function format(n: Decimal) {
-    return new Intl.NumberFormat(
-      lang,
-      n.lt(0.001)
-        ? { maximumSignificantDigits: 3 }
-        : { maximumFractionDigits: 3 }
-    ).format(n.toFixed() as `${number}`)
+    return (n.lt(0.001) ? small : regular).format(n.toFixed() as `${number}`)
   }
   return {
     errors,

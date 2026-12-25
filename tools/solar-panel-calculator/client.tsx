@@ -207,9 +207,9 @@ export default function SolarPanelCalculator({
             </dl>
             <p className="text-sm text-muted-foreground">{m.note}</p>
           </>
-        ) : (
+        ) : Object.keys(errors).length === 0 ? (
           <p className="rounded-lg bg-muted p-4 text-sm">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

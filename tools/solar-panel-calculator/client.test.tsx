@@ -71,6 +71,7 @@ test("updates live and copies assumptions alongside results, clears and restores
   change(m.loss, "100")
   expect(screen.queryByRole("status")).toBeNull()
   expect(screen.getByRole("alert").textContent).toBe(m.lossRange)
+  expect(screen.queryByText(m.empty)).toBeNull()
   click(m.clear)
   screen.getByText(m.empty)
   click(m.example)
@@ -83,5 +84,14 @@ test("isolates copied assumptions in RTL languages", () => {
   fireEvent.click(screen.getByRole("button", { name: m.copy }))
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u2068600 kWh\u2069")
+  )
+})
+
+test.each([
+  ["th", "๔.๕"],
+  ["ja", "４．５"],
+])("accepts local digits for %s", (lang, sun) => {
+  expect(calculate({ ...example(lang), sun }, lang).result).toEqual(
+    calculate(example(lang), lang).result
   )
 })
