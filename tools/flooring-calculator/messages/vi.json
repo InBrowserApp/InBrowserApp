@@ -1,5 +1,6 @@
 {
   "unit": "Đơn vị",
+  "separate": "Mỗi hệ đơn vị giữ các giá trị nhập riêng.",
   "dimensions": "Dài × rộng",
   "area": "Đã biết diện tích",
   "room": "Phòng",

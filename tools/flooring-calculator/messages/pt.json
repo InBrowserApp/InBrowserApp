@@ -1,5 +1,6 @@
 {
   "unit": "Unidades",
+  "separate": "Cada sistema mantém seus próprios valores.",
   "dimensions": "Comprimento × largura",
   "area": "Área conhecida",
   "room": "Ambiente",

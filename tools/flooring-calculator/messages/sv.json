@@ -1,5 +1,6 @@
 {
   "unit": "Enheter",
+  "separate": "Varje enhetssystem behåller sina egna indata.",
   "dimensions": "Längd × bredd",
   "area": "Känd yta",
   "room": "Rum",

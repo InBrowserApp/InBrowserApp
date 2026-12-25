@@ -1,5 +1,6 @@
 {
   "unit": "Enheter",
+  "separate": "Hvert enhetssystem beholder sine egne inndata.",
   "dimensions": "Lengde × bredde",
   "area": "Kjent areal",
   "room": "Rom",

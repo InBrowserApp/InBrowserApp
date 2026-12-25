@@ -32,7 +32,7 @@ export default function FlooringCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [unit, setUnit] = useState<"m" | "ft">("m")
-  const [dimensions, setDimensions] = useState(true)
+  const [mode, setMode] = useState<"dimensions" | "area">("dimensions")
   const [plans, setPlans] = useState(() => ({
     m: example(lang, true),
     ft: example(lang, false),
@@ -40,9 +40,24 @@ export default function FlooringCalculator({
   const plan = plans[unit]
   const { rooms } = plan
   const area = unit + "²"
-  const { result, errors } = estimate(plan, dimensions, lang)
+  const { result, errors } = estimate(plan, mode === "dimensions", lang)
   function update(change: Partial<Plan>) {
     setPlans({ ...plans, [unit]: { ...plan, ...change } })
+  }
+  function focusLength(room: Room) {
+    requestAnimationFrame(() =>
+      document.getElementById(id + "length" + room.id)?.focus()
+    )
+  }
+  function addRoom() {
+    const room = { id: rooms[rooms.length - 1]!.id + 1, length: "", width: "" }
+    update({ rooms: [...rooms, room] })
+    focusLength(room)
+  }
+  function removeRoom(index: number) {
+    const remaining = rooms.filter((_, i) => i !== index)
+    update({ rooms: remaining })
+    focusLength(remaining[index] ?? remaining[index - 1]!)
   }
   function field(
     key: "length" | "width" | "net" | "coverage" | "waste" | "price",
@@ -96,17 +111,9 @@ export default function FlooringCalculator({
         ["boxes", "cost", "net", "target", "purchased", "surplus"] as const
       ).flatMap((key) => {
         const value = result[key]
-        return value
-          ? [
-              {
-                key,
-                value:
-                  key === "boxes" || key === "cost"
-                    ? value
-                    : value + " " + area,
-              },
-            ]
-          : []
+        if (!value) return []
+        const suffix = key === "boxes" || key === "cost" ? "" : " " + area
+        return [{ key, value: value + suffix }]
       })
     : []
   const copy = rows.map(({ key, value }) => m[key] + ": " + value).join("\n")
@@ -137,23 +144,24 @@ export default function FlooringCalculator({
             ))}
           </div>
         </div>
+        <p className="text-sm text-muted-foreground">{m.separate}</p>
         <div className="grid grid-cols-2 gap-2">
           {(["dimensions", "area"] as const).map((key) => {
-            const active = dimensions === (key === "dimensions")
+            const active = mode === key
             return (
               <Button
                 key={key}
                 variant={active ? "default" : "outline"}
                 className={action + " min-w-0"}
                 aria-pressed={active}
-                onClick={() => setDimensions(key === "dimensions")}
+                onClick={() => setMode(key)}
               >
                 {m[key]}
               </Button>
             )
           })}
         </div>
-        {dimensions ? (
+        {mode === "dimensions" ? (
           <>
             {rooms.map((room, i) => (
               <fieldset
@@ -170,9 +178,7 @@ export default function FlooringCalculator({
                       size="icon"
                       variant="ghost"
                       aria-label={m.remove + " " + (i + 1)}
-                      onClick={() =>
-                        update({ rooms: rooms.filter((r) => r !== room) })
-                      }
+                      onClick={() => removeRoom(i)}
                     >
                       <Trash2 aria-hidden />
                     </Button>
@@ -184,22 +190,7 @@ export default function FlooringCalculator({
                 </div>
               </fieldset>
             ))}
-            <Button
-              variant="outline"
-              className={action}
-              onClick={() =>
-                update({
-                  rooms: [
-                    ...rooms,
-                    {
-                      id: rooms[rooms.length - 1]!.id + 1,
-                      length: "",
-                      width: "",
-                    },
-                  ],
-                })
-              }
-            >
+            <Button variant="outline" className={action} onClick={addRoom}>
               <Plus aria-hidden />
               {m.add}
             </Button>

@@ -1,5 +1,6 @@
 {
   "unit": "Unit",
+  "separate": "Setiap sistem unit menyimpan inputnya sendiri.",
   "dimensions": "Panjang × lebar",
   "area": "Masukkan keluasan",
   "room": "Bilik",

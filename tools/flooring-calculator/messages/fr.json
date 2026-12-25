@@ -1,5 +1,6 @@
 {
   "unit": "Unités",
+  "separate": "Chaque système conserve ses propres valeurs.",
   "dimensions": "Longueur × largeur",
   "area": "Surface connue",
   "room": "Pièce",

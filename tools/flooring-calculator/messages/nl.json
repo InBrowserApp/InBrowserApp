@@ -1,5 +1,6 @@
 {
   "unit": "Eenheden",
+  "separate": "Elk eenhedenstelsel behoudt zijn eigen invoer.",
   "dimensions": "Lengte × breedte",
   "area": "Oppervlakte bekend",
   "room": "Kamer",

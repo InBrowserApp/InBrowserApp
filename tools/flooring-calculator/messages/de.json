@@ -1,5 +1,6 @@
 {
   "unit": "Einheiten",
+  "separate": "Jedes Einheitensystem behält eigene Eingaben.",
   "dimensions": "Länge × Breite",
   "area": "Fläche bekannt",
   "room": "Raum",

@@ -1,5 +1,6 @@
 {
   "unit": "Jednostki",
+  "separate": "Każdy system jednostek zachowuje własne dane.",
   "dimensions": "Długość × szerokość",
   "area": "Podaj powierzchnię",
   "room": "Pomieszczenie",

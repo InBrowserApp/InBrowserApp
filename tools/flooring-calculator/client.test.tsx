@@ -1,4 +1,10 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import Calculator from "./client"
 import { estimate } from "./estimate"
@@ -52,18 +58,34 @@ test("rejects bad fields and keeps a usable quantity when only price is wrong", 
     estimate({ ...plan, price: "1234567890123" }, true, "en").result?.boxes
   ).toBe("10")
 })
-test("hides stale estimates while adding a room and recovers after removal", () => {
+test("hides stale estimates while adding a room and recovers after removal", async () => {
   render(<Calculator lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.add))
   expect(screen.queryByText(m.copy)).toBeNull()
   const fields = screen.getAllByRole("textbox")
+  await waitFor(() => expect(document.activeElement).toBe(fields[2]))
   fireEvent.change(fields[2]!, { target: { value: "2" } })
   fireEvent.change(fields[3]!, { target: { value: "3" } })
   expect(screen.getByText("420")).toBeTruthy()
   fireEvent.click(screen.getByLabelText(m.remove + " 1"))
+  await waitFor(() =>
+    expect(document.activeElement).toBe(screen.getAllByRole("textbox")[0])
+  )
   expect(screen.getByText("105")).toBeTruthy()
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("350")).toBeTruthy()
+})
+
+test("keeps separate plans across units and accepts known area", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.area))
+  const area = screen.getAllByRole("textbox")[0] as HTMLInputElement
+  fireEvent.change(area, { target: { value: "12" } })
+  expect(screen.getByText("210")).toBeTruthy()
+  fireEvent.click(screen.getByText("ft / ft²"))
+  expect(area.value).toBe("180")
+  fireEvent.click(screen.getByText("m / m²"))
+  expect(area.value).toBe("12")
 })

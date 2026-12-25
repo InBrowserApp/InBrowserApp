@@ -1,5 +1,6 @@
 {
   "unit": "Units",
+  "separate": "Each unit system keeps its own inputs.",
   "dimensions": "Length × width",
   "area": "Known area",
   "room": "Room",

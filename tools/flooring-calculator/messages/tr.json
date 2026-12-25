@@ -1,5 +1,6 @@
 {
   "unit": "Ölçü birimleri",
+  "separate": "Her birim sistemi kendi girdilerini korur.",
   "dimensions": "Boy × en",
   "area": "Alanı gir",
   "room": "Oda",

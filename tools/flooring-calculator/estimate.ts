@@ -33,7 +33,7 @@ export function estimate(plan: Plan, dimensions: boolean, lang: string) {
     if (key === "waste") {
       if (value.lt(0) || value.gt(100)) errors[key] = "percent"
     } else if (value.lte(0)) errors[key] = "positive"
-    if (!errors[key]) return value
+    return errors[key] ? undefined : value
   }
   function sumRooms() {
     let total = new D(0)
