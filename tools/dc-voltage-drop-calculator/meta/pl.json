@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator spadku napięcia DC",
+  "description": "Oblicz spadek napięcia w woltach i procentach, napięcie na odbiorniku oraz straty mocy w przewodach miedzianych lub aluminiowych. Podaj długość kabla w jedną stronę i przekrój żyły w mm² lub jej rozmiar w skali AWG."
+}

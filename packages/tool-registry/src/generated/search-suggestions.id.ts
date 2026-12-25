@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "Kalkulator Jatuh Tegangan DC",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "Pemeriksa Paket DCP",
     slug: "dcp-package-checker",

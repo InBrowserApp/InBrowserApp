@@ -1,0 +1,4 @@
+{
+  "name": "Spanningsval berekenen bij gelijkstroom (DC)",
+  "description": "Schat de spanningsval in volt en procenten, de spanning bij de verbruiker en het vermogensverlies in een koperen of aluminium kabel. Vul de lengte van de heenleiding en de aderdoorsnede in mm² of AWG in."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Spannungsabfall bei Gleichstrom berechnen",
+  "description": "Schätze den Spannungsabfall in Volt und Prozent, die Spannung am Verbraucher und die Verlustleistung in Kupfer- oder Aluminiumleitungen. Gib die einfache Leitungslänge und den Leiterquerschnitt in mm² oder AWG an."
+}

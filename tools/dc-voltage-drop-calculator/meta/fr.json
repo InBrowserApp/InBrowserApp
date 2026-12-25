@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de chute de tension en courant continu",
+  "description": "Estimez la chute de tension en volts et en pourcentage, la tension aux bornes de la charge et la puissance perdue dans un câble en cuivre ou en aluminium. Indiquez la longueur aller et la section en mm² ou le calibre AWG."
+}

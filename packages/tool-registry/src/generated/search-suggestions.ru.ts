@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "Калькулятор падения напряжения в цепи постоянного тока",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "Проверка пакета DCP",
     slug: "dcp-package-checker",

@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "حاسبة هبوط الجهد في دوائر التيار المستمر",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "فاحص حزم السينما الرقمية (DCP)",
     slug: "dcp-package-checker",

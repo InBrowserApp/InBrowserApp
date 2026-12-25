@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "Kalkulator Susut Voltan DC",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "Penyemak Pakej DCP",
     slug: "dcp-package-checker",

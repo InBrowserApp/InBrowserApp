@@ -1,0 +1,4 @@
+{
+  "name": "Spenningsfallskalkulator for likestrøm",
+  "description": "Beregn spenningsfall i volt og prosent, spenning ved belastningen og effekttap i kobber- eller aluminiumskabel. Oppgi kabellengden én vei og lederdimensjonen i mm² eller AWG."
+}

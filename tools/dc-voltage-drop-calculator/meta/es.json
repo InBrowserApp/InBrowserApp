@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de caída de tensión en corriente continua",
+  "description": "Estima la caída de tensión en voltios y en porcentaje, la tensión en la carga y la potencia perdida en cables de cobre o aluminio. Introduce la longitud de ida y la sección en mm² o el calibre AWG."
+}

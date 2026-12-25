@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Jatuh Tegangan DC",
+  "description": "Hitung penurunan tegangan dalam volt dan persen, tegangan pada beban, serta rugi daya pada kabel tembaga atau aluminium. Masukkan panjang kabel satu arah dan ukuran penghantar dalam mm² atau AWG."
+}

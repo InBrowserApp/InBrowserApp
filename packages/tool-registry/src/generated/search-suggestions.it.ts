@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "Calcolo della caduta di tensione in corrente continua",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "Controllo pacchetto DCP",
     slug: "dcp-package-checker",

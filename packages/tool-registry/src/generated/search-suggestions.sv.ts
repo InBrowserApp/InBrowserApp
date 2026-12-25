@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "Beräkna spänningsfall vid likström",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "Kontrollera DCP-paket",
     slug: "dcp-package-checker",
