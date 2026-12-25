@@ -1,0 +1,20 @@
+{
+  "flows": "Datoer og kontantstrømmer",
+  "hint": "Oppgi én dato (YYYY-MM-DD) og ett beløp per linje. Skill dem med mellomrom, tabulator, komma eller semikolon. Bruk negative beløp for innskudd og positive beløp for utbetalinger eller sluttverdi.",
+  "lineError": "Sjekk linje {line}. Bruk YYYY-MM-DD og et beløp med opptil 12 sifre før og 2 etter kommaet, uten tusenskilletegn.",
+  "limit": "Bruk opptil 500 linjer og 20 000 tegn.",
+  "missing": "Oppgi et netto innskudd og en netto utbetaling på ulike datoer. Beløp på samme dag summeres.",
+  "multiple": "Etter summering per dag må alle netto innskudd komme før den første netto utbetalingen. Flere fortegnsskifter kan gi flere renter eller ingen løsning.",
+  "clear": "Tøm",
+  "example": "Prøv eksempel",
+  "rate": "Avkastning på årsbasis (XIRR)",
+  "basis": "Beregningen bruker faktiske dager og et år på 365 dager.",
+  "empty": "Oppgi kontantstrømmer med datoer for å se avkastningen på årsbasis.",
+  "paid": "Totalt investert",
+  "received": "Utbetalinger og sluttverdi",
+  "net": "Nettogevinst eller nettotap",
+  "days": "Antall dager",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

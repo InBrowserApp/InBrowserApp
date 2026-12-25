@@ -152363,6 +152363,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "xirr-calculator",
+    category: "finance",
+    icon: "calendar-days",
+    tags: [
+      "XIRR calculator",
+      "irregular cash flows",
+      "money-weighted return",
+      "annualized investment return",
+      "extended internal rate of return",
+      "Excel XIRR",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل العائد الداخلي للتدفقات غير المنتظمة (XIRR)",
+        description:
+          "احسب العائد السنوي لاستثمار بتدفقات نقدية غير منتظمة. الصق التواريخ والمبالغ لمعرفة معدل XIRR وإجمالي الاستثمارات والمقبوضات وصافي الربح في متصفّحك.",
+      },
+      de: {
+        name: "XIRR-Rechner (XINTZINSFUSS)",
+        description:
+          "Berechne die annualisierte Rendite bei unregelmäßigen Zahlungen. Füge Datum und Betrag ein und sieh dir XIRR, Einzahlungen, Rückflüsse und Nettogewinn an.",
+      },
+      en: {
+        name: "XIRR Calculator",
+        description:
+          "Calculate the annualized return on irregular cash flows. Paste investment dates and amounts to see XIRR, total contributions, proceeds and net gain in your browser.",
+      },
+      es: {
+        name: "Calculadora de TIR.NO.PER (XIRR)",
+        description:
+          "Calcula la rentabilidad anualizada de flujos de caja irregulares. Pega las fechas y los importes para ver la TIR.NO.PER, las aportaciones, los cobros y la ganancia neta.",
+      },
+      fr: {
+        name: "Calculateur de TRI.PAIEMENTS (XIRR)",
+        description:
+          "Calculez le rendement annualisé de flux irréguliers. Collez les dates et les montants pour obtenir le TRI, le total investi, les encaissements et le gain net.",
+      },
+      he: {
+        name: "מחשבון XIRR לתזרימי מזומנים לא סדירים",
+        description:
+          "חשבו את התשואה השנתית על השקעה עם הפקדות ומשיכות במועדים לא קבועים. הדביקו תאריכים וסכומים כדי לראות את ה־XIRR, סך ההפקדות, התקבולים והרווח נטו.",
+      },
+      hi: {
+        name: "XIRR कैलकुलेटर",
+        description:
+          "अनियमित नकदी प्रवाह पर सालाना रिटर्न (XIRR) निकालें। निवेश की तारीखें और रकम पेस्ट करके ब्राउज़र में कुल निवेश, वापस मिली रकम और शुद्ध लाभ या हानि देखें।",
+      },
+      id: {
+        name: "Kalkulator XIRR",
+        description:
+          "Hitung imbal hasil tahunan dari arus kas tidak teratur. Tempel tanggal dan nominal untuk melihat XIRR, total investasi, penerimaan, serta laba atau rugi bersih di browser.",
+      },
+      it: {
+        name: "Calcolatore TIR.X (XIRR)",
+        description:
+          "Calcola il rendimento annualizzato di flussi di cassa irregolari. Incolla date e importi per vedere TIR.X, capitale investito, incassi e guadagno netto.",
+      },
+      ja: {
+        name: "XIRR計算機（年率リターン）",
+        description:
+          "不定期な入出金のある投資の年率リターン（XIRR）を計算。日付と金額を貼り付けて、投資総額、回収額、純損益をブラウザーで確認できます。",
+      },
+      ko: {
+        name: "XIRR 계산기",
+        description:
+          "불규칙한 현금흐름의 연환산 수익률(XIRR)을 계산하세요. 투자 날짜와 금액을 붙여넣으면 총투자액, 회수액과 순손익을 브라우저에서 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator XIRR",
+        description:
+          "Kira kadar pulangan tahunan bagi aliran tunai pada selang masa yang tidak tetap. Tampal tarikh dan amaun untuk melihat XIRR, jumlah pelaburan, penerimaan dan untung atau rugi bersih dalam pelayar.",
+      },
+      nl: {
+        name: "XIRR berekenen (IR.SCHEMA)",
+        description:
+          "Bereken je rendement op jaarbasis bij onregelmatige kasstromen. Plak datums en bedragen om je XIRR, totale inleg, opbrengsten en nettowinst te zien.",
+      },
+      no: {
+        name: "XIRR-kalkulator (XIR)",
+        description:
+          "Beregn årlig avkastning ved uregelmessige kontantstrømmer. Lim inn datoer og beløp for å se XIRR, samlede innskudd, utbetalinger og nettogevinst.",
+      },
+      pl: {
+        name: "Kalkulator XIRR",
+        description:
+          "Oblicz roczną stopę zwrotu z inwestycji przy nieregularnych przepływach pieniężnych. Wklej daty i kwoty, aby sprawdzić XIRR, sumę wpłat, wpływy i wynik netto.",
+      },
+      pt: {
+        name: "Calculadora de XTIR (XIRR)",
+        description:
+          "Calcule o retorno anualizado de fluxos de caixa irregulares. Cole datas e valores para conferir a XTIR, os aportes, os recebimentos e o ganho líquido.",
+      },
+      ru: {
+        name: "Калькулятор XIRR (ЧИСТВНДОХ)",
+        description:
+          "Рассчитайте годовую доходность инвестиций с нерегулярными денежными потоками. Вставьте даты и суммы, чтобы узнать XIRR, общую сумму вложений, поступления и чистый результат.",
+      },
+      sv: {
+        name: "XIRR-kalkylator",
+        description:
+          "Beräkna årsavkastningen vid oregelbundna kassaflöden. Klistra in datum och belopp för att se XIRR, insättningar, utbetalningar och nettovinst.",
+      },
+      th: {
+        name: "เครื่องคำนวณ XIRR",
+        description:
+          "คำนวณผลตอบแทนต่อปี (XIRR) สำหรับกระแสเงินสดที่เกิดขึ้นไม่สม่ำเสมอ วางวันที่และจำนวนเงินเพื่อดูยอดลงทุน เงินที่ได้รับ และกำไรหรือขาดทุนสุทธิในเบราว์เซอร์",
+      },
+      tr: {
+        name: "XIRR Hesaplama (AİÇVERİMORANI)",
+        description:
+          "Düzensiz nakit akışları için yıllıklandırılmış getiriyi hesaplayın. Tarih ve tutarları yapıştırarak XIRR değerini, toplam yatırımı, tahsilatları ve net kazancı görün.",
+      },
+      vi: {
+        name: "Máy tính XIRR",
+        description:
+          "Tính tỷ suất sinh lời quy năm cho dòng tiền không đều. Dán ngày và số tiền để xem XIRR, tổng vốn đầu tư, khoản thu và lãi hoặc lỗ ròng ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "XIRR 年化收益率计算器",
+        description:
+          "粘贴投资日期和金额，计算不定期现金流的年化收益率（XIRR）。在浏览器中查看累计投入、收回金额和净盈亏。",
+      },
+      "zh-TW": {
+        name: "XIRR 年化報酬率計算機",
+        description:
+          "貼上投資日期與金額，計算不定期現金流量的年化報酬率（XIRR）。直接在瀏覽器中查看累計投入、回收金額與淨損益。",
+      },
+    },
+  },
+  {
     slug: "xliff-po-translation-checker",
     category: "developer",
     icon: "languages",

@@ -5868,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "finance",
+    name: "Calcolatore TIR.X (XIRR)",
+    slug: "xirr-calculator",
+  },
+  {
     category: "developer",
     name: "Controllo traduzioni XLIFF e PO",
     slug: "xliff-po-translation-checker",

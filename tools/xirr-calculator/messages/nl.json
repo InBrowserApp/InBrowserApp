@@ -1,0 +1,20 @@
+{
+  "flows": "Datums en kasstromen",
+  "hint": "Vul per regel een datum (YYYY-MM-DD) en een bedrag in, gescheiden door een spatie, tab, komma of puntkomma. Gebruik negatieve bedragen voor inleg en positieve bedragen voor ontvangsten of de eindwaarde.",
+  "lineError": "Controleer regel {line}. Gebruik YYYY-MM-DD en een bedrag met maximaal 12 cijfers voor en 2 na de komma, zonder scheidingstekens voor duizendtallen.",
+  "limit": "Gebruik maximaal 500 regels en 20.000 tekens.",
+  "missing": "Vul een netto-inleg en een netto-ontvangst op verschillende datums in. Bedragen op dezelfde dag worden opgeteld.",
+  "multiple": "Na optelling per dag moet alle netto-inleg vóór de eerste netto-ontvangst vallen. Meer tekenwisselingen kunnen meerdere rendementen of geen oplossing opleveren.",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen",
+  "rate": "Rendement op jaarbasis (XIRR)",
+  "basis": "Gebaseerd op het werkelijke aantal dagen en een jaar van 365 dagen.",
+  "empty": "Vul kasstromen met datums in om je rendement op jaarbasis te zien.",
+  "paid": "Totale inleg",
+  "received": "Ontvangsten en eindwaarde",
+  "net": "Nettowinst of nettoverlies",
+  "days": "Verstreken dagen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

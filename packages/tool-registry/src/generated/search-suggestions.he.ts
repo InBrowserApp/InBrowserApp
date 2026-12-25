@@ -5868,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "finance",
+    name: "מחשבון XIRR לתזרימי מזומנים לא סדירים",
+    slug: "xirr-calculator",
+  },
+  {
     category: "developer",
     name: "בודק תרגומים ל־XLIFF ול־PO",
     slug: "xliff-po-translation-checker",

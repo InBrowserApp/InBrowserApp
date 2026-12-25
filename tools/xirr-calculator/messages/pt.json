@@ -1,0 +1,20 @@
+{
+  "flows": "Datas e fluxos de caixa",
+  "hint": "Digite uma data (YYYY-MM-DD) e um valor por linha, separados por espaço, tabulação, vírgula ou ponto e vírgula. Use valores negativos para aportes e positivos para recebimentos ou o valor final.",
+  "lineError": "Confira a linha {line}. Use YYYY-MM-DD e um valor com até 12 dígitos inteiros e 2 casas decimais, sem separadores de milhar.",
+  "limit": "Use até 500 linhas e 20.000 caracteres.",
+  "missing": "Inclua um aporte líquido e um recebimento líquido em datas diferentes. Os valores do mesmo dia são somados.",
+  "multiple": "Após a soma por dia, todos os aportes líquidos devem vir antes do primeiro recebimento líquido. Outras mudanças de sinal podem gerar várias taxas ou nenhuma.",
+  "clear": "Limpar",
+  "example": "Testar exemplo",
+  "rate": "Retorno anualizado (XIRR)",
+  "basis": "O cálculo considera os dias corridos e um ano de 365 dias.",
+  "empty": "Informe os fluxos de caixa com datas para ver o retorno anualizado.",
+  "paid": "Total investido",
+  "received": "Recebimentos e valor final",
+  "net": "Ganho ou perda líquida",
+  "days": "Dias decorridos",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

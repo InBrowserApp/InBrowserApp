@@ -5868,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "finance",
+    name: "XIRR 年化收益率计算器",
+    slug: "xirr-calculator",
+  },
+  {
     category: "developer",
     name: "XLIFF / PO 翻译检查工具",
     slug: "xliff-po-translation-checker",

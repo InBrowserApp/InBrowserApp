@@ -1,0 +1,20 @@
+{
+  "flows": "Datum och kassaflöden",
+  "hint": "Ange ett datum (YYYY-MM-DD) och ett belopp per rad. Skilj dem åt med mellanslag, tabb, kommatecken eller semikolon. Ange insättningar som negativa belopp och utbetalningar eller slutvärde som positiva.",
+  "lineError": "Kontrollera rad {line}. Använd YYYY-MM-DD och ett belopp med högst 12 siffror före och 2 efter kommatecknet, utan tusentalsavgränsare.",
+  "limit": "Ange högst 500 rader och 20 000 tecken.",
+  "missing": "Ange en nettoinsättning och en nettoutbetalning på olika datum. Belopp samma dag summeras.",
+  "multiple": "Efter summering per dag måste alla nettoinsättningar komma före den första nettoutbetalningen. Fler teckenbyten kan ge flera räntesatser eller ingen lösning.",
+  "clear": "Rensa",
+  "example": "Prova exempel",
+  "rate": "Avkastning på årsbasis (XIRR)",
+  "basis": "Beräkningen utgår från faktiska dagar och ett år på 365 dagar.",
+  "empty": "Ange kassaflöden med datum för att se avkastningen på årsbasis.",
+  "paid": "Totalt investerat",
+  "received": "Utbetalningar och slutvärde",
+  "net": "Nettovinst eller nettoförlust",
+  "days": "Förflutna dagar",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

@@ -1,0 +1,20 @@
+{
+  "flows": "Tarihler ve nakit akışları",
+  "hint": "Her satıra bir tarih (YYYY-MM-DD) ve bir tutar girin. Aralarına boşluk, sekme, virgül veya noktalı virgül koyun. Yatırdığınız tutarları negatif, tahsilatları ve son değeri pozitif girin.",
+  "lineError": "{line}. satırı kontrol edin. YYYY-MM-DD biçiminde bir tarih ve binlik ayırıcı olmadan bir tutar girin. Virgülden önce en fazla 12, sonra en fazla 2 basamak kullanın.",
+  "limit": "En fazla 500 satır ve 20.000 karakter girin.",
+  "missing": "Farklı tarihlerde en az bir negatif ve bir pozitif net nakit akışı olmalıdır. Aynı güne ait tutarlar toplanır.",
+  "multiple": "Günlük tutarlar toplandıktan sonra tüm negatif akışlar ilk pozitif akıştan önce gelmelidir. İşaret birden fazla kez değişirse birden çok çözüm çıkabilir veya hiç çözüm bulunamayabilir.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "rate": "Yıllıklandırılmış getiri (XIRR)",
+  "basis": "Gerçek gün sayısı ve 365 günlük yıl esas alınır.",
+  "empty": "Yıllıklandırılmış getiriyi görmek için nakit akışlarını tarihleriyle birlikte girin.",
+  "paid": "Toplam yatırım",
+  "received": "Tahsilatlar ve son değer",
+  "net": "Net kazanç veya kayıp",
+  "days": "Geçen gün sayısı",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

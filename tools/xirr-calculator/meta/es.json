@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de TIR.NO.PER (XIRR)",
+  "description": "Calcula la rentabilidad anualizada de flujos de caja irregulares. Pega las fechas y los importes para ver la TIR.NO.PER, las aportaciones, los cobros y la ganancia neta."
+}

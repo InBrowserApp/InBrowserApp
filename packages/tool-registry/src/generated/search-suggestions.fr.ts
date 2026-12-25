@@ -5868,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "finance",
+    name: "Calculateur de TRI.PAIEMENTS (XIRR)",
+    slug: "xirr-calculator",
+  },
+  {
     category: "developer",
     name: "Contrôle des traductions XLIFF et PO",
     slug: "xliff-po-translation-checker",

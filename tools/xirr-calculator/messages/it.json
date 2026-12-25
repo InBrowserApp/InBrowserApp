@@ -1,0 +1,20 @@
+{
+  "flows": "Date e flussi di cassa",
+  "hint": "Inserisci una data (YYYY-MM-DD) e un importo per riga, separati da spazio, tabulazione, virgola o punto e virgola. Usa importi negativi per i versamenti e positivi per gli incassi o il valore finale.",
+  "lineError": "Controlla la riga {line}. Usa YYYY-MM-DD e un importo con al massimo 12 cifre intere e 2 decimali, senza separatori delle migliaia.",
+  "limit": "Usa al massimo 500 righe e 20.000 caratteri.",
+  "missing": "Includi un versamento netto e un incasso netto in date diverse. I movimenti dello stesso giorno vengono sommati.",
+  "multiple": "Dopo la somma giornaliera, tutti i versamenti netti devono precedere il primo incasso netto. Altri cambi di segno possono dare più tassi o nessuno.",
+  "clear": "Cancella",
+  "example": "Prova esempio",
+  "rate": "Rendimento annualizzato (XIRR)",
+  "basis": "Il calcolo usa i giorni effettivi e un anno di 365 giorni.",
+  "empty": "Inserisci i flussi di cassa con le date per vedere il rendimento annualizzato.",
+  "paid": "Totale investito",
+  "received": "Incassi e valore finale",
+  "net": "Guadagno o perdita netta",
+  "days": "Giorni trascorsi",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

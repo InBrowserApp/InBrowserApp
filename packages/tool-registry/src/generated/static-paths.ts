@@ -107918,6 +107918,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xirr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "de",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "en",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "es",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "he",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "id",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "it",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "no",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "th",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "xirr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "xliff-po-translation-checker",
     language: "ar",
   },

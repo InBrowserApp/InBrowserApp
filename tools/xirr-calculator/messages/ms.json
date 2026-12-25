@@ -1,0 +1,20 @@
+{
+  "flows": "Tarikh dan aliran tunai",
+  "hint": "Masukkan satu tarikh (YYYY-MM-DD) dan amaun sebaris. Pisahkan dengan ruang, tab, koma atau koma bernoktah. Gunakan amaun negatif untuk pelaburan dan amaun positif untuk penerimaan atau nilai akhir.",
+  "lineError": "Semak baris {line}. Masukkan tarikh dalam format YYYY-MM-DD dan satu amaun dengan maksimum 12 digit sebelum titik perpuluhan dan 2 digit selepasnya tanpa pemisah ribu.",
+  "limit": "Masukkan sehingga 500 baris dan jumlah maksimum 20,000 aksara.",
+  "missing": "Urus niaga pada tarikh yang sama digabungkan. Sertakan pelaburan bersih dan penerimaan bersih pada tarikh yang berbeza.",
+  "multiple": "Selepas urus niaga harian digabungkan, semua pelaburan bersih mesti berlaku sebelum penerimaan bersih pertama. Perubahan tanda berulang kali boleh menghasilkan beberapa kadar atau tiada penyelesaian.",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "rate": "Kadar pulangan tahunan (XIRR)",
+  "basis": "Berdasarkan bilangan hari sebenar dengan kiraan 365 hari setahun.",
+  "empty": "Masukkan tarikh dan aliran tunai untuk melihat kadar pulangan tahunan.",
+  "paid": "Jumlah pelaburan",
+  "received": "Jumlah penerimaan dan nilai akhir",
+  "net": "Untung atau rugi bersih",
+  "days": "Bilangan hari berlalu",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

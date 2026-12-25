@@ -1,0 +1,20 @@
+{
+  "flows": "Fechas y flujos de caja",
+  "hint": "Escribe una fecha (YYYY-MM-DD) y un importe por línea, separados por espacio, tabulación, coma o punto y coma. Usa importes negativos para las aportaciones y positivos para los cobros o el valor final.",
+  "lineError": "Revisa la línea {line}. Usa YYYY-MM-DD y un importe con hasta 12 cifras enteras y 2 decimales, sin separadores de miles.",
+  "limit": "Usa hasta 500 filas y 20.000 caracteres.",
+  "missing": "Incluye una aportación neta y un cobro neto en fechas distintas. Los movimientos de cada día se suman.",
+  "multiple": "Tras sumar los movimientos de cada día, todas las aportaciones netas deben preceder al primer cobro neto. Más cambios de signo pueden dar varias tasas o ninguna.",
+  "clear": "Borrar",
+  "example": "Probar ejemplo",
+  "rate": "Rentabilidad anualizada (XIRR)",
+  "basis": "Se cuentan los días reales y se usa un año de 365 días.",
+  "empty": "Introduce los flujos de caja con sus fechas para ver la rentabilidad anualizada.",
+  "paid": "Total invertido",
+  "received": "Cobros y valor final",
+  "net": "Ganancia o pérdida neta",
+  "days": "Días transcurridos",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

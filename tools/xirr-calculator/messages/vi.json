@@ -1,0 +1,20 @@
+{
+  "flows": "Ngày và dòng tiền",
+  "hint": "Nhập mỗi dòng một ngày (YYYY-MM-DD) và một số tiền, cách nhau bằng dấu cách, tab, dấu phẩy hoặc dấu chấm phẩy. Nhập số âm cho khoản đầu tư và số dương cho khoản thu hoặc giá trị cuối kỳ.",
+  "lineError": "Kiểm tra dòng {line}. Nhập ngày theo định dạng YYYY-MM-DD và một số tiền có tối đa 12 chữ số ở phần nguyên và 2 chữ số thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "limit": "Nhập tối đa 500 dòng và tổng cộng 20.000 ký tự.",
+  "missing": "Các giao dịch cùng ngày được gộp lại. Cần có ít nhất một ngày chi ròng để đầu tư và một ngày khác có khoản thu ròng.",
+  "multiple": "Sau khi gộp giao dịch theo ngày, mọi ngày chi ròng phải đứng trước ngày thu ròng đầu tiên. Dòng tiền đổi dấu nhiều lần có thể cho nhiều nghiệm hoặc vô nghiệm.",
+  "clear": "Xóa",
+  "example": "Thử ví dụ",
+  "rate": "Tỷ suất sinh lời quy năm (XIRR)",
+  "basis": "Tính theo số ngày thực tế trên cơ sở một năm có 365 ngày.",
+  "empty": "Nhập dòng tiền kèm ngày giao dịch để xem tỷ suất sinh lời quy năm.",
+  "paid": "Tổng vốn đầu tư",
+  "received": "Tổng khoản thu và giá trị cuối kỳ",
+  "net": "Lãi hoặc lỗ ròng",
+  "days": "Số ngày đã qua",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
