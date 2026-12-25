@@ -1183,6 +1183,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "screenshot-redactor": () => import("@tool/screenshot-redactor/page"),
   "screenshot-stitcher": () => import("@tool/screenshot-stitcher/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
+  "secret-santa-generator": () => import("@tool/secret-santa-generator/page"),
   "sequence-calculator": () => import("@tool/sequence-calculator/page"),
   "serial-terminal": () => import("@tool/serial-terminal/page"),
   "sha1-hash-text-or-file": () => import("@tool/sha1-hash-text-or-file/page"),

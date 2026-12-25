@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "सीक्रेट सांता नाम चुनें",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "समांतर और गुणोत्तर अनुक्रम कैलकुलेटर",
     slug: "sequence-calculator",

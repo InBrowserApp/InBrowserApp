@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "Generator Secret Santa",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator ciągu arytmetycznego i geometrycznego",
     slug: "sequence-calculator",

@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "قرعة سانتا السري",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "حاسبة المتتاليات الحسابية والهندسية",
     slug: "sequence-calculator",

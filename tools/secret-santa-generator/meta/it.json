@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di Secret Santa",
+  "description": "Estrai i nomi del Secret Santa senza email né registrazione. Escludi coppie e passa un dispositivo perché ognuno scopra e nasconda il proprio destinatario."
+}

@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "Generador de amigo invisible",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "Calculadora de sucesiones aritméticas y geométricas",
     slug: "sequence-calculator",

@@ -87402,6 +87402,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "secret-santa-generator",
+    language: "ar",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "de",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "en",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "es",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "fr",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "he",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "hi",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "id",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "it",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "ja",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "ko",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "ms",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "nl",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "no",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "pl",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "pt",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "ru",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "sv",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "th",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "tr",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "vi",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "secret-santa-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "sequence-calculator",
     language: "ar",
   },
