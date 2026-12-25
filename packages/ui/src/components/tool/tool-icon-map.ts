@@ -1,3 +1,4 @@
+import { randomIcons } from "./random-icon-map"
 import { buildingIcons } from "./building-icon-map"
 import { documentIcons } from "./document-icon-map"
 import { fitnessIcons } from "./fitness-icon-map"
@@ -34,7 +35,6 @@ import {
   Coffee,
   Wheat,
   Coins,
-  Dices,
   ChessKnight,
   ChessRook,
   Compass,
@@ -124,7 +124,6 @@ import {
   ScanLine,
   ScanText,
   Search,
-  Shuffle,
   Signature,
   Smile,
   Sparkles,
@@ -151,6 +150,7 @@ import { timeIcons } from "./time-icon-map"
 
 export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...timeIcons,
+  ...randomIcons,
   ...fitnessIcons,
   ...chartIcons,
   ...imageIcons,
@@ -187,7 +187,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   coffee: Coffee,
   wheat: Wheat,
   coins: Coins,
-  dices: Dices,
   "chess-knight": ChessKnight,
   "chess-rook": ChessRook,
   "columns-2": Columns2,
@@ -276,7 +275,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "scan-line": ScanLine,
   "scan-text": ScanText,
   search: Search,
-  shuffle: Shuffle,
   signature: Signature,
   smile: Smile,
   sparkles: Sparkles,

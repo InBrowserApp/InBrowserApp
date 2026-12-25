@@ -126418,6 +126418,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pbkdf2-key-derivation"],
   },
   {
+    slug: "secret-santa-generator",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "gift",
+    tags: [
+      "secret santa generator",
+      "gift exchange",
+      "draw names",
+      "Kris Kringle",
+      "no email",
+      "exclusions",
+      "Christmas",
+    ],
+    locales: {
+      ar: {
+        name: "قرعة سانتا السري",
+        description:
+          "نظّم قرعة سانتا السري دون بريد إلكتروني أو تسجيل. استثنِ أزواجًا من المشاركين ومرّر جهازًا واحدًا ليكشف كل شخص عن صاحب هديته ويخفيه.",
+      },
+      de: {
+        name: "Wichtelgenerator",
+        description:
+          "Lost beim Wichteln ohne Anmeldung oder E-Mail aus. Schließt Paare aus und gebt ein Gerät herum, damit jeder einzeln nachsehen kann, wen er beschenkt.",
+      },
+      en: {
+        name: "Secret Santa Generator",
+        description:
+          "Draw Secret Santa names without email or sign-up. Exclude pairs, then pass one device around so each person can reveal and hide their gift recipient.",
+      },
+      es: {
+        name: "Generador de amigo invisible",
+        description:
+          "Sortea el amigo invisible sin correo ni registro. Excluye parejas y pasa un dispositivo para que cada persona descubra y oculte a quién regalará.",
+      },
+      fr: {
+        name: "Générateur de Secret Santa",
+        description:
+          "Tirez au sort votre Secret Santa sans e-mail ni inscription. Excluez des paires et faites circuler un appareil pour que chacun découvre puis masque son destinataire.",
+      },
+      he: {
+        name: "הגרלת הגמד והענק",
+        description:
+          "הגרילו שמות למשחק הגמד והענק בלי דוא״ל או הרשמה. החריגו זוגות והעבירו מכשיר אחד בין המשתתפים, כך שכל אחד יוכל לחשוף ולהסתיר את שם מקבל המתנה שלו.",
+      },
+      hi: {
+        name: "सीक्रेट सांता नाम चुनें",
+        description:
+          "बिना ईमेल या साइन अप के उपहार पाने वालों के नाम चुनें। जोड़ियों को बाहर रखें और एक ही डिवाइस पर बारी-बारी से परिणाम देखें।",
+      },
+      id: {
+        name: "Pengundi Secret Santa",
+        description:
+          "Undi penerima hadiah tanpa email atau pendaftaran. Kecualikan pasangan, lalu gunakan satu perangkat bergantian untuk melihat hasil masing-masing.",
+      },
+      it: {
+        name: "Generatore di Secret Santa",
+        description:
+          "Estrai i nomi del Secret Santa senza email né registrazione. Escludi coppie e passa un dispositivo perché ognuno scopra e nasconda il proprio destinatario.",
+      },
+      ja: {
+        name: "シークレットサンタ抽選ツール",
+        description:
+          "メールや登録なしでプレゼント交換の相手を抽選。組み合わせを除外し、1台の端末を回して各自が相手を確認できます。",
+      },
+      ko: {
+        name: "시크릿 산타 추첨기",
+        description:
+          "이메일이나 가입 없이 선물 교환 상대를 추첨하세요. 특정 쌍을 제외하고 기기 하나를 돌려 보며 각자 상대를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengundi Secret Santa",
+        description:
+          "Undi penerima hadiah tanpa e-mel atau pendaftaran. Kecualikan pasangan dan gunakan satu peranti secara bergilir untuk melihat keputusan masing-masing.",
+      },
+      nl: {
+        name: "Lootjes trekken voor Secret Santa",
+        description:
+          "Trek lootjes zonder e-mail of registratie. Sluit paren uit en geef één apparaat door zodat iedereen zijn ontvanger kan bekijken en weer verbergen.",
+      },
+      no: {
+        name: "Secret Santa-generator",
+        description:
+          "Trekk navn til Secret Santa uten e-post eller registrering. Utelukk par og send én enhet rundt slik at alle kan vise og skjule hvem de skal gi gave til.",
+      },
+      pl: {
+        name: "Generator Secret Santa",
+        description:
+          "Wylosuj osoby do wymiany prezentów bez e-maila i rejestracji. Wyklucz pary i przekazujcie sobie jedno urządzenie, aby każdy mógł odkryć i ukryć swojego obdarowywanego.",
+      },
+      pt: {
+        name: "Gerador de amigo secreto",
+        description:
+          "Sorteie amigo secreto sem e-mail nem cadastro. Exclua pares e passe um dispositivo para cada pessoa revelar e ocultar quem tirou.",
+      },
+      ru: {
+        name: "Генератор Тайного Санты",
+        description:
+          "Проведите жеребьёвку Тайного Санты без почты и регистрации. Исключите пары и передавайте одно устройство, чтобы каждый мог открыть и скрыть имя получателя подарка.",
+      },
+      sv: {
+        name: "Secret Santa-generator",
+        description:
+          "Lotta namn till Secret Santa utan e-post eller registrering. Undanta par och skicka runt en enhet så att alla kan visa och dölja sin mottagare.",
+      },
+      th: {
+        name: "สุ่มจับฉลาก Secret Santa",
+        description:
+          "จับฉลากผู้รับของขวัญโดยไม่ต้องใช้อีเมลหรือลงทะเบียน กำหนดคู่ที่ห้ามจับได้ แล้วส่งอุปกรณ์เครื่องเดียวให้แต่ละคนดูผล",
+      },
+      tr: {
+        name: "Gizli Noel Baba Çekilişi",
+        description:
+          "E-posta veya kayıt olmadan Gizli Noel Baba çekilişi yapın. Eşleşmesini istemediğiniz çiftleri dışlayın; herkesin hediye alacağı kişiyi görüp gizlemesi için tek cihazı sırayla kullanın.",
+      },
+      vi: {
+        name: "Công cụ bốc thăm Secret Santa",
+        description:
+          "Bốc thăm người nhận quà không cần email hay đăng ký. Loại trừ các cặp và chuyền một thiết bị để mỗi người xem kết quả của mình.",
+      },
+      "zh-CN": {
+        name: "交换礼物抽签工具",
+        description:
+          "用一部手机完成 Secret Santa 交换礼物抽签。可指定不能互抽的人，逐个查看并隐藏送礼对象，无需注册或填写邮箱。",
+      },
+      "zh-TW": {
+        name: "交換禮物抽籤產生器",
+        description:
+          "不需電子郵件或註冊即可抽出交換禮物對象。排除指定組合，再傳遞同一台裝置，讓每人查看並隱藏自己的送禮對象。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "random-name-picker",
+      "random-team-generator",
+      "list-randomizer",
+    ],
+  },
+  {
     slug: "sequence-calculator",
     category: "math",
     icon: "list-ordered",
@@ -284668,6 +284806,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["password-key-derivation"],
     relatedTools: ["pbkdf2-key-derivation"],
+  },
+  "secret-santa-generator": {
+    slug: "secret-santa-generator",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "gift",
+    tags: [
+      "secret santa generator",
+      "gift exchange",
+      "draw names",
+      "Kris Kringle",
+      "no email",
+      "exclusions",
+      "Christmas",
+    ],
+    locales: {
+      ar: {
+        name: "قرعة سانتا السري",
+        description:
+          "نظّم قرعة سانتا السري دون بريد إلكتروني أو تسجيل. استثنِ أزواجًا من المشاركين ومرّر جهازًا واحدًا ليكشف كل شخص عن صاحب هديته ويخفيه.",
+      },
+      de: {
+        name: "Wichtelgenerator",
+        description:
+          "Lost beim Wichteln ohne Anmeldung oder E-Mail aus. Schließt Paare aus und gebt ein Gerät herum, damit jeder einzeln nachsehen kann, wen er beschenkt.",
+      },
+      en: {
+        name: "Secret Santa Generator",
+        description:
+          "Draw Secret Santa names without email or sign-up. Exclude pairs, then pass one device around so each person can reveal and hide their gift recipient.",
+      },
+      es: {
+        name: "Generador de amigo invisible",
+        description:
+          "Sortea el amigo invisible sin correo ni registro. Excluye parejas y pasa un dispositivo para que cada persona descubra y oculte a quién regalará.",
+      },
+      fr: {
+        name: "Générateur de Secret Santa",
+        description:
+          "Tirez au sort votre Secret Santa sans e-mail ni inscription. Excluez des paires et faites circuler un appareil pour que chacun découvre puis masque son destinataire.",
+      },
+      he: {
+        name: "הגרלת הגמד והענק",
+        description:
+          "הגרילו שמות למשחק הגמד והענק בלי דוא״ל או הרשמה. החריגו זוגות והעבירו מכשיר אחד בין המשתתפים, כך שכל אחד יוכל לחשוף ולהסתיר את שם מקבל המתנה שלו.",
+      },
+      hi: {
+        name: "सीक्रेट सांता नाम चुनें",
+        description:
+          "बिना ईमेल या साइन अप के उपहार पाने वालों के नाम चुनें। जोड़ियों को बाहर रखें और एक ही डिवाइस पर बारी-बारी से परिणाम देखें।",
+      },
+      id: {
+        name: "Pengundi Secret Santa",
+        description:
+          "Undi penerima hadiah tanpa email atau pendaftaran. Kecualikan pasangan, lalu gunakan satu perangkat bergantian untuk melihat hasil masing-masing.",
+      },
+      it: {
+        name: "Generatore di Secret Santa",
+        description:
+          "Estrai i nomi del Secret Santa senza email né registrazione. Escludi coppie e passa un dispositivo perché ognuno scopra e nasconda il proprio destinatario.",
+      },
+      ja: {
+        name: "シークレットサンタ抽選ツール",
+        description:
+          "メールや登録なしでプレゼント交換の相手を抽選。組み合わせを除外し、1台の端末を回して各自が相手を確認できます。",
+      },
+      ko: {
+        name: "시크릿 산타 추첨기",
+        description:
+          "이메일이나 가입 없이 선물 교환 상대를 추첨하세요. 특정 쌍을 제외하고 기기 하나를 돌려 보며 각자 상대를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengundi Secret Santa",
+        description:
+          "Undi penerima hadiah tanpa e-mel atau pendaftaran. Kecualikan pasangan dan gunakan satu peranti secara bergilir untuk melihat keputusan masing-masing.",
+      },
+      nl: {
+        name: "Lootjes trekken voor Secret Santa",
+        description:
+          "Trek lootjes zonder e-mail of registratie. Sluit paren uit en geef één apparaat door zodat iedereen zijn ontvanger kan bekijken en weer verbergen.",
+      },
+      no: {
+        name: "Secret Santa-generator",
+        description:
+          "Trekk navn til Secret Santa uten e-post eller registrering. Utelukk par og send én enhet rundt slik at alle kan vise og skjule hvem de skal gi gave til.",
+      },
+      pl: {
+        name: "Generator Secret Santa",
+        description:
+          "Wylosuj osoby do wymiany prezentów bez e-maila i rejestracji. Wyklucz pary i przekazujcie sobie jedno urządzenie, aby każdy mógł odkryć i ukryć swojego obdarowywanego.",
+      },
+      pt: {
+        name: "Gerador de amigo secreto",
+        description:
+          "Sorteie amigo secreto sem e-mail nem cadastro. Exclua pares e passe um dispositivo para cada pessoa revelar e ocultar quem tirou.",
+      },
+      ru: {
+        name: "Генератор Тайного Санты",
+        description:
+          "Проведите жеребьёвку Тайного Санты без почты и регистрации. Исключите пары и передавайте одно устройство, чтобы каждый мог открыть и скрыть имя получателя подарка.",
+      },
+      sv: {
+        name: "Secret Santa-generator",
+        description:
+          "Lotta namn till Secret Santa utan e-post eller registrering. Undanta par och skicka runt en enhet så att alla kan visa och dölja sin mottagare.",
+      },
+      th: {
+        name: "สุ่มจับฉลาก Secret Santa",
+        description:
+          "จับฉลากผู้รับของขวัญโดยไม่ต้องใช้อีเมลหรือลงทะเบียน กำหนดคู่ที่ห้ามจับได้ แล้วส่งอุปกรณ์เครื่องเดียวให้แต่ละคนดูผล",
+      },
+      tr: {
+        name: "Gizli Noel Baba Çekilişi",
+        description:
+          "E-posta veya kayıt olmadan Gizli Noel Baba çekilişi yapın. Eşleşmesini istemediğiniz çiftleri dışlayın; herkesin hediye alacağı kişiyi görüp gizlemesi için tek cihazı sırayla kullanın.",
+      },
+      vi: {
+        name: "Công cụ bốc thăm Secret Santa",
+        description:
+          "Bốc thăm người nhận quà không cần email hay đăng ký. Loại trừ các cặp và chuyền một thiết bị để mỗi người xem kết quả của mình.",
+      },
+      "zh-CN": {
+        name: "交换礼物抽签工具",
+        description:
+          "用一部手机完成 Secret Santa 交换礼物抽签。可指定不能互抽的人，逐个查看并隐藏送礼对象，无需注册或填写邮箱。",
+      },
+      "zh-TW": {
+        name: "交換禮物抽籤產生器",
+        description:
+          "不需電子郵件或註冊即可抽出交換禮物對象。排除指定組合，再傳遞同一台裝置，讓每人查看並隱藏自己的送禮對象。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "random-name-picker",
+      "random-team-generator",
+      "list-randomizer",
+    ],
   },
   "sequence-calculator": {
     slug: "sequence-calculator",

@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "Công cụ bốc thăm Secret Santa",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "Máy tính cấp số cộng và cấp số nhân",
     slug: "sequence-calculator",

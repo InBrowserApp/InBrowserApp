@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "交換禮物抽籤產生器",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "等差與等比數列計算機",
     slug: "sequence-calculator",

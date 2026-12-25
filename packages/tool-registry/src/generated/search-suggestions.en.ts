@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "Secret Santa Generator",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "Arithmetic and Geometric Sequence Calculator",
     slug: "sequence-calculator",

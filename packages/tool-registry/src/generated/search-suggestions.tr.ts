@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "Gizli Noel Baba Çekilişi",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "Aritmetik ve Geometrik Dizi Hesaplayıcı",
     slug: "sequence-calculator",

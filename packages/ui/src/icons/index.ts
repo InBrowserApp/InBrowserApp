@@ -129,6 +129,7 @@ export {
   Fuel,
   FormInput,
   Gamepad2,
+  Gift,
   Gauge,
   Globe,
   Goal,

@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "시크릿 산타 추첨기",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "등차·등비수열 계산기",
     slug: "sequence-calculator",

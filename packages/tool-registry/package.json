@@ -954,6 +954,7 @@
     "@tool/screenshot-redactor": "workspace:*",
     "@tool/screenshot-stitcher": "workspace:*",
     "@tool/scrypt-key-derivation": "workspace:*",
+    "@tool/secret-santa-generator": "workspace:*",
     "@tool/sequence-calculator": "workspace:*",
     "@tool/serial-terminal": "workspace:*",
     "@tool/sha1-hash-text-or-file": "workspace:*",

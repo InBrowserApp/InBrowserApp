@@ -1,0 +1,4 @@
+{
+  "name": "Secret Santa Generator",
+  "description": "Draw Secret Santa names without email or sign-up. Exclude pairs, then pass one device around so each person can reveal and hide their gift recipient."
+}

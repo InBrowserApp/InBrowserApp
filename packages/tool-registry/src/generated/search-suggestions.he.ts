@@ -4738,6 +4738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "random",
+    name: "הגרלת הגמד והענק",
+    slug: "secret-santa-generator",
+  },
+  {
     category: "math",
     name: "מחשבון סדרות חשבוניות והנדסיות",
     slug: "sequence-calculator",
