@@ -50,6 +50,7 @@ export {
   ChartNoAxesColumnIncreasing,
   ChartCandlestick,
   ChartBar,
+  ChartGantt,
   ChartPie,
   Droplets,
   ChartLine,

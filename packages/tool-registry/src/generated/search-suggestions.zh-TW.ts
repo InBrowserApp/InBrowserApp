@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "甘特圖產生器",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "最大公因數與最小公倍數計算機",
     slug: "gcd-lcm-calculator",

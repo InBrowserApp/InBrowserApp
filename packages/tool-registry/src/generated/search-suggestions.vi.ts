@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Tạo biểu đồ Gantt",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Tính ƯCLN và BCNN",
     slug: "gcd-lcm-calculator",

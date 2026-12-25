@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "מחולל תרשימי גנט",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "מחשבון מחלק משותף מרבי וכפולה משותפת מינימלית",
     slug: "gcd-lcm-calculator",

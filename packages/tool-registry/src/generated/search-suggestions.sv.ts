@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Skapa ett Gantt-schema",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Beräkna SGD och MGM",
     slug: "gcd-lcm-calculator",

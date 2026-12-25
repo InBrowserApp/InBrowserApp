@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Gantt Şeması Oluşturucu",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "EBOB ve EKOK Hesaplama",
     slug: "gcd-lcm-calculator",

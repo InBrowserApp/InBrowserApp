@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów Gantta",
+  "description": "Wklej zadania, daty i postęp prac z arkusza, aby utworzyć wykres Gantta. Sprawdź, które zadania nakładają się w czasie, i pobierz harmonogram w formacie PNG lub SVG."
+}

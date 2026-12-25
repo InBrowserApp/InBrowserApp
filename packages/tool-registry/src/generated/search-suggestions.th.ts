@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือสร้างแผนภูมิแกนต์",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณ ห.ร.ม. และ ค.ร.น.",
     slug: "gcd-lcm-calculator",

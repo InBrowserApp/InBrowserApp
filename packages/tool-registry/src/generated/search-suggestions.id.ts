@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Pembuat Bagan Gantt",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator FPB dan KPK",
     slug: "gcd-lcm-calculator",

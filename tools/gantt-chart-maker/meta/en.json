@@ -1,0 +1,4 @@
+{
+  "name": "Gantt Chart Maker",
+  "description": "Paste task names, dates and progress from a spreadsheet to make a Gantt chart. Compare overlapping tasks and export the timeline as a PNG or SVG in your browser."
+}

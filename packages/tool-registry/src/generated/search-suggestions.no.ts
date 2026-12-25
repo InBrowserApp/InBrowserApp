@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Lag et Gantt-diagram",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator for SFD og MFM",
     slug: "gcd-lcm-calculator",

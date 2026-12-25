@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów Gantta",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator NWD i NWW",
     slug: "gcd-lcm-calculator",

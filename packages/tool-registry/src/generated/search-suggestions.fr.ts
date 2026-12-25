@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Créateur de diagrammes de Gantt",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Calcul du PGCD et du PPCM",
     slug: "gcd-lcm-calculator",

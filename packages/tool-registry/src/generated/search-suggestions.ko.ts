@@ -1963,6 +1963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "간트 차트 만들기",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "최대공약수·최소공배수 계산기",
     slug: "gcd-lcm-calculator",
