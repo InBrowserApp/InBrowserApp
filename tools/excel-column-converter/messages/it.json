@@ -1,0 +1,16 @@
+{
+  "source": "Colonne o riferimenti di cella",
+  "hint": "Separa le voci con spazi, virgole, punti e virgola o interruzioni di riga. Le righe e le celle vuote vengono ignorate.",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "letters": "Lettere di colonna",
+  "numbers": "Numeri di colonna",
+  "indexes": "Indici da zero",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "invalid": "Usa da A a XFD, da 1 a 16384 o un riferimento di cella A1 valido.",
+  "position": "Voce non valida",
+  "large": "Usa al massimo 16384 voci e 262144 caratteri.",
+  "count": "Colonne"
+}

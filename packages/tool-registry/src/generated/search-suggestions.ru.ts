@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Конвертер букв и номеров столбцов Excel",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Извлечение формул Excel",
     slug: "excel-formula-extractor",
   },

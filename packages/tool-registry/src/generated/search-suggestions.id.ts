@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Konverter Huruf dan Nomor Kolom Excel",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Ekstraktor Formula Excel",
     slug: "excel-formula-extractor",
   },

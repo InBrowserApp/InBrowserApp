@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de letras y números de columnas de Excel",
+  "description": "Convierte letras de columnas de Excel en números o viceversa. Pega una lista o referencias A1 y copia las letras, los números de columna o los índices desde cero."
+}

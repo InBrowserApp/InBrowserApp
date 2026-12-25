@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel Sütun Harfi ve Numarası Dönüştürücü",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel Formül Çıkarıcı",
     slug: "excel-formula-extractor",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Excel Column Letter and Number Converter",
+  "description": "Convert Excel column letters to numbers or numbers to letters. Paste a list or A1 references, then copy the letters, column numbers or zero-based indexes."
+}

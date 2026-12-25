@@ -1,0 +1,16 @@
+{
+  "source": "Kolumny lub odwołania do komórek",
+  "hint": "Oddziel wartości spacjami, przecinkami, średnikami lub znakami nowej linii. Puste wiersze i komórki są pomijane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "letters": "Litery kolumn",
+  "numbers": "Numery kolumn",
+  "indexes": "Indeksy od zera",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "invalid": "Użyj liter od A do XFD, liczb od 1 do 16384 lub poprawnego odwołania do komórki w stylu A1.",
+  "position": "Nieprawidłowa wartość",
+  "large": "Możesz podać do 16384 wartości i 262144 znaków.",
+  "count": "Kolumny"
+}

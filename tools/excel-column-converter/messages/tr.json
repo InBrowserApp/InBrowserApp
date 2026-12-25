@@ -1,0 +1,16 @@
+{
+  "source": "Sütunlar veya hücre başvuruları",
+  "hint": "Girdileri boşluk, virgül, noktalı virgül veya satır sonuyla ayırın. Boş satırlar ve hücreler atlanır.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "letters": "Sütun harfleri",
+  "numbers": "Sütun numaraları",
+  "indexes": "Sıfır tabanlı indisler",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "invalid": "A ile XFD arasında harfler, 1 ile 16384 arasında sayı veya geçerli bir A1 hücre başvurusu kullanın.",
+  "position": "Geçersiz girdi",
+  "large": "En fazla 16384 girdi ve 262144 karakter kullanın.",
+  "count": "Sütunlar"
+}

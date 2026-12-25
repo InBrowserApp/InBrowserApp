@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ chuyển đổi chữ cái và số cột Excel",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Công cụ trích xuất công thức Excel",
     slug: "excel-formula-extractor",
   },

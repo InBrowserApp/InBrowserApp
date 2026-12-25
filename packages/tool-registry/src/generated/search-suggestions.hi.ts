@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel कॉलम अक्षर और नंबर कनवर्टर",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel फ़ॉर्मूला एक्सट्रैक्टर",
     slug: "excel-formula-extractor",
   },

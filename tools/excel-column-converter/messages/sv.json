@@ -1,0 +1,16 @@
+{
+  "source": "Kolumner eller cellreferenser",
+  "hint": "Separera poster med blanksteg, kommatecken, semikolon eller radbrytningar. Tomma rader och celler hoppas över.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "letters": "Bokstäver",
+  "numbers": "Nummer",
+  "indexes": "Index från 0",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "invalid": "Använd A till XFD, 1 till 16384 eller en giltig A1-cellreferens.",
+  "position": "Ogiltig post",
+  "large": "Använd högst 16384 poster och 262144 tecken.",
+  "count": "Kolumner"
+}

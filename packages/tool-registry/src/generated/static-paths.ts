@@ -30546,6 +30546,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-column-converter",
+    language: "ar",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "de",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "en",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "es",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "fr",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "he",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "hi",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "id",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "it",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "ja",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "ko",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "ms",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "nl",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "no",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "pl",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "pt",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "ru",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "sv",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "th",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "tr",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "vi",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-column-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-formula-extractor",
     language: "ar",
   },
