@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
+    slug: "bond-yield-calculator",
+  },
+  {
     category: "geo",
     name: "เครื่องมือสร้างบันทึกหลุมเจาะ",
     slug: "borehole-log-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rendimento de títulos",
+  "description": "Calcule o rendimento até o vencimento (YTM), o rendimento corrente e os cupons de um título. Compare títulos de taxa fixa e de cupom zero."
+}

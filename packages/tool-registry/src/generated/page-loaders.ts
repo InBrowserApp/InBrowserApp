@@ -153,6 +153,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bmr-calculator": () => import("@tool/bmr-calculator/page"),
   "board-foot-calculator": () => import("@tool/board-foot-calculator/page"),
   "body-fat-calculator": () => import("@tool/body-fat-calculator/page"),
+  "bond-yield-calculator": () => import("@tool/bond-yield-calculator/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "box-plot-maker": () => import("@tool/box-plot-maker/page"),
   "bpm-detector": () => import("@tool/bpm-detector/page"),

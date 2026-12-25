@@ -1,0 +1,4 @@
+{
+  "name": "Tahvil Getirisi Hesaplama",
+  "description": "Tahvilin alış fiyatı, nominal değeri ve kalan vadesiyle vadeye kadar getiriyi (YTM), cari getiriyi ve kupon ödemelerini hesaplayın. Sabit kuponlu ve kuponsuz tahvilleri karşılaştırın."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo del rendimento delle obbligazioni",
+  "description": "Calcola il rendimento a scadenza (YTM), il rendimento immediato e le cedole di un’obbligazione. Confronta titoli a tasso fisso e zero coupon."
+}

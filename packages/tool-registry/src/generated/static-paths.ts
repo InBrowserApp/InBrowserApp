@@ -10766,6 +10766,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bond-yield-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "de",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "en",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "es",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "he",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "id",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "it",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "no",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "th",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bond-yield-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },

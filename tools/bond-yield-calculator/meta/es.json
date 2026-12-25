@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rentabilidad de bonos",
+  "description": "Calcula el rendimiento al vencimiento (YTM), el rendimiento corriente y los cupones de un bono. Compara bonos a tipo fijo y bonos cupón cero."
+}
