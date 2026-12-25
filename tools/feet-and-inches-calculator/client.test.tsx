@@ -66,3 +66,10 @@ test("swaps measurements and hides stale results until corrected", () => {
   click(m.example)
   expect(screen.getByText("8 ft 2 1/4 in")).toBeDefined()
 })
+
+test("reads Thai digits and rejects ambiguous thousands separators", () => {
+  expect(length("๕", "๘.๗๕", "th")).toEqual(length("5", "8¾"))
+  expect(length("", "1.000", "de")).toBeUndefined()
+  expect(length("", "1,000", "de")).toEqual(length("", "1"))
+  expect(length("", "8.75", "de")).toEqual(length("", "8¾"))
+})

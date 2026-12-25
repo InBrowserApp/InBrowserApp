@@ -5,11 +5,11 @@ import {
   subtractFractions,
   fraction,
   formatRecipeQuantity,
-  parseFraction,
+  parseUnsignedQuantity,
   type Fraction,
 } from "@workspace/fraction-math"
 
-export type Length = { feet: string; inches: string }
+type Length = { feet: string; inches: string }
 type ErrorKey = "feetError" | "inchesError" | "long" | "zero"
 export function readLength({ feet, inches }: Length, lang: string) {
   const errors: Partial<Record<keyof Length, ErrorKey>> = {}
@@ -19,20 +19,16 @@ export function readLength({ feet, inches }: Length, lang: string) {
   let part = fraction(0n, 1n)
   if (feet.length > 30) errors.feet = "long"
   else if (feetText) {
-    const parsed = parseFraction(feetText, lang)
+    const parsed = parseUnsignedQuantity(feetText, lang)
     if (!/^[+＋]?\p{Nd}+$/u.test(feetText) || parsed.kind !== "valid")
       errors.feet = "feetError"
     else whole = parsed.value.numerator
   }
   if (inches.length > 30) errors.inches = "long"
   else if (inchText) {
-    const parsed = parseFraction(
-      inchText.replace(/[¼½¾⅐-⅞]$/u, (d) => " " + d.normalize("NFKC")),
-      lang
-    )
+    const parsed = parseUnsignedQuantity(inchText, lang)
     if (parsed.kind === "zeroDenominator") errors.inches = "zero"
-    else if (parsed.kind !== "valid" || /[-−－]/.test(inchText))
-      errors.inches = "inchesError"
+    else if (parsed.kind !== "valid") errors.inches = "inchesError"
     else part = parsed.value
   }
   return {

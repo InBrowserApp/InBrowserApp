@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { ArrowLeftRight } from "@workspace/ui/icons"
-import { calculate, readLength, type Length } from "./length"
+import { calculate, readLength } from "./length"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -34,10 +34,7 @@ export default function FeetAndInchesCalculator({
       ? calculate(first.value, second.value, subtract, lang)
       : null
 
-  function row(
-    key: keyof typeof data,
-    errors: Partial<Record<keyof Length, keyof Messages>>
-  ) {
+  function row(key: keyof typeof data, errors: typeof first.errors) {
     return (
       <fieldset className="min-w-0">
         <legend className="mb-2 font-medium">{m[key]}</legend>
