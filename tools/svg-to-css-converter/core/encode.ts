@@ -2,7 +2,14 @@ const namespace = "http://www.w3.org/2000/svg"
 
 export function svgDataUrl(text: string) {
   const source = text.trim()
-  if (!source || source.includes("<!DOCTYPE")) return ""
+  // Reject DTDs before XML parsing, ignoring declarations quoted in comments or processing instructions.
+  if (
+    !source ||
+    source
+      .replace(/<!--.*?-->|<\?.*?\?>|<!\[CDATA\[.*?\]\]>/gs, "")
+      .includes("<!DOCTYPE")
+  )
+    return ""
   const doc = new DOMParser().parseFromString(source, "application/xml")
   const root = doc.documentElement
   if (root.localName !== "svg" || doc.querySelector("parsererror")) return ""

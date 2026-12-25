@@ -37,6 +37,11 @@ test("keeps existing namespaces and emits the root without encoding declarations
     `<svg xmlns="${ns}"/>`
   )
 })
+test("distinguishes literal DOCTYPE text from an XML declaration", () => {
+  const source =
+    "<!-- <!DOCTYPE svg> --><svg><text><![CDATA[<!DOCTYPE svg>]]></text></svg>"
+  expect(decode(svgDataUrl(source))).toContain("<![CDATA[<!DOCTYPE svg>]]>")
+})
 test.each([
   " ",
   "<svg>",
@@ -45,6 +50,7 @@ test.each([
   '<svg xmlns="urn:other"/>',
   '<svg xmlns=""/>',
   "<!DOCTYPE svg><svg/>",
+  '<?xml version="1.0"?><!-- comment --><!DOCTYPE svg><svg/>',
 ])("rejects %s", (source) => expect(svgDataUrl(source)).toBe(""))
 test("copies declarations, isolates preview markup, clears stale output and restores the example", () => {
   const writeText = vi.fn().mockResolvedValue(undefined)

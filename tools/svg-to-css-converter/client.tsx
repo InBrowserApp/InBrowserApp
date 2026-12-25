@@ -9,8 +9,9 @@ import type english from "./messages/en.json"
 
 export type Messages = typeof english
 const example = `<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-  <rect width="48" height="48" rx="12" fill="#2563eb"/>
-  <path d="M13 25l7 7 15-16" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7 24l11 11L41 12" fill="none"
+    stroke="#2563eb" stroke-width="6"
+    stroke-linecap="round" stroke-linejoin="round"/>
 </svg>`
 const editor = "field-sizing-fixed min-w-0 resize-y font-mono leading-relaxed"
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
