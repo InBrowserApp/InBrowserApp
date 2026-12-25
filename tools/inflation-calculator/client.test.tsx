@@ -119,3 +119,22 @@ test("rounds half cents correctly when the CPI ratio repeats", () => {
     ).result?.power
   ).toBe("7.58")
 })
+
+test.each([
+  ["ja", "２．５"],
+  ["th", "๒.๕"],
+])("reads local rate digits in %s", (lang, rate) => {
+  expect(calculate({ ...input, rate }, "annual", lang).result?.cost).toBe(
+    "1,050.63"
+  )
+})
+
+test("marks a price drop rounded to 100% as approximate", () => {
+  const result = calculate(
+    { ...input, rate: "-99", years: "4" },
+    "annual",
+    "en"
+  ).result
+  expect(result?.change).toBe("≈ -100%")
+  expect(result?.power).toBe("100,000,000,000.00")
+})
