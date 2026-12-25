@@ -68,6 +68,8 @@ it("preserves aliases while protecting Python and Pydantic names", () => {
     "id!": 3,
     model_dump: 1,
     mro: 1,
+    register: 1,
+    register_: 2,
     'a"\n#': 1,
     用户: 2,
   })
@@ -81,6 +83,8 @@ it("preserves aliases while protecting Python and Pydantic names", () => {
     "id_3: int",
     "field_model_dump: int",
     "mro_: int",
+    'register_: int = Field(alias="register")',
+    'register__2: int = Field(alias="register_")',
     'alias=""',
     'alias="a\\"\\n#"',
     'alias="\\u7528\\u6237"',
@@ -145,6 +149,7 @@ it("edits a sample and clears stale downloads on invalid input", async () => {
   )
   fireEvent.change(screen.getByLabelText(m.name), { target: { value: "user" } })
   screen.getByText(m.badName)
+  expect(screen.queryByText(m.empty)).toBeNull()
   expect(screen.queryByRole("link")).toBeNull()
   click(m.clear)
   expect(document.activeElement).toBe(text)

@@ -144,7 +144,7 @@ export default function JsonToPydantic({
           </p>
         )}
       </div>
-      <section className={panel}>
+      <section className={panel} aria-busy={issue === "pending"}>
         <div className={actions}>
           <h2 className="font-medium">{m.output}</h2>
           <ToolCopyButton
@@ -169,7 +169,7 @@ export default function JsonToPydantic({
           </pre>
         ) : (
           <div className="grid h-64 place-items-center rounded-lg border border-dashed p-4 text-center text-sm text-muted-foreground lg:h-80">
-            {m.empty}
+            {error || issue ? "—" : m.empty}
           </div>
         )}
         <div className="flex flex-wrap items-center justify-end gap-2">

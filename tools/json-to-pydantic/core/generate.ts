@@ -73,7 +73,7 @@ const reserved = new Set(
 const keywords = new Set(
   (
     "and as assert async await break class continue def del elif else except finally for from global if import in is lambda nonlocal not or pass raise return try while with yield " +
-    "bool dict float int list str mro construct copy from_orm json parse_file parse_obj parse_raw schema schema_json update_forward_refs validate"
+    "bool dict float int list str mro register construct copy from_orm json parse_file parse_obj parse_raw schema schema_json update_forward_refs validate"
   ).split(" ")
 )
 function fieldName(key: string) {
