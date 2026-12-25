@@ -39,8 +39,12 @@ test("links reports before their manager and preserves peer order", () => {
   expect(chart.scale).toBe(3)
 })
 test("accepts pasted tabs, including commas inside cells", () => {
-  const data = "A, B\t\tDirector\r\n林\tA, B\tDesigner"
+  const data = "A, B\t\tDirector\r\n\t\t\r\n林\tA, B\tDesigner"
   expect(layout(data).people[0]!.children[0]!.name).toBe("林")
+  expect(layout('Alex,,CEO\nSam,Alex,"Finance\tCo"').people[1]!.role).toBe(
+    "Finance\tCo"
+  )
+  expect(analyze(",,").kind).toBe("empty")
   expect(layout("A").people[0]!.role).toBe("")
 })
 test("reports disconnected loops, missing links and malformed data", () => {
@@ -101,7 +105,13 @@ test("restores an editable chart, disables stale exports and cleans up PNG URLs"
   expect(screen.queryByRole("img")).toBeNull()
   edit("A\nB")
   expect(screen.getByRole("alert").textContent).toBe(m.roots)
+  edit("A")
+  click(m.size)
+  click(m.fit)
+  fireEvent.paste(screen.getByLabelText(m.data))
   edit(wide)
+  click(m.fit)
+  click(m.size)
   expect(
     screen.getByRole("button", { name: m.png }).hasAttribute("disabled")
   ).toBe(true)

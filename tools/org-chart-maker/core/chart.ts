@@ -10,6 +10,7 @@ type Person = {
 }
 export type Chart = {
   people: Person[]
+  rootX: number
   width: number
   height: number
   box: number
@@ -40,15 +41,22 @@ export function analyze(text: string): Result {
     return { kind: "invalid" }
   let rows: string[][]
   try {
-    rows = parseCsv(text, "", undefined, text.includes("\t") ? "\t" : ",").rows
+    // Quoted CSV fields may contain tabs. Leave those to the shared reader.
+    const delimiter = text.includes("\t")
+      ? text.includes('"')
+        ? undefined
+        : "\t"
+      : ","
+    rows = parseCsv(text, "", undefined, delimiter).rows
   } catch {
     return { kind: "invalid" }
   }
   const members = new Map<string, Person>()
   let box = 174
   for (const row of rows) {
-    const [name = "", manager = "", role = ""] = row.map((cell) => cell.trim())
-    if (!name && row.length === 1) continue
+    const cells = row.map((cell) => cell.trim())
+    const [name = "", manager = "", role = ""] = cells
+    if (!cells.some(Boolean)) continue
     if (!name || row.length > 3 || row.some((v) => /[\r\n]/.test(v)))
       return { kind: "invalid" }
     if (
@@ -60,6 +68,7 @@ export function analyze(text: string): Result {
     members.set(name, { name, manager, role, children: [], x: 0, y: 0 })
     box = Math.max(box, labelWidth(name), labelWidth(role))
   }
+  if (!members.size) return { kind: "empty" }
   const people = [...members.values()]
   let root: Person | undefined
   for (const person of people) {
@@ -96,5 +105,8 @@ export function analyze(text: string): Result {
         n * Math.max(width, height) <= 8192 &&
         n * n * width * height <= 16000000
     ) ?? 0
-  return { kind: "valid", chart: { people, width, height, box, scale } }
+  return {
+    kind: "valid",
+    chart: { people, rootX: root.x, width, height, box, scale },
+  }
 }

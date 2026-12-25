@@ -6,7 +6,7 @@ import { BookOpen, Eraser, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Diagram } from "./chart"
 import { analyze } from "./core/chart"
-import { exportChart } from "./export"
+import { chartSvg, chartPng } from "@workspace/ui/lib/chart-export"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -21,13 +21,15 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [text, setText] = useState(m.sample)
-  const [actual, setActual] = useState(false)
+  const [sizeOverride, setActual] = useState<boolean>()
   const [status, setStatus] = useState<"busy" | "failed">()
   const result = analyze(text)
   const empty = result.kind === "empty"
   const invalid = !empty && result.kind !== "valid"
   const chart = result.kind === "valid" ? result.chart : null
-  const rootX = chart?.people.find((person) => !person.manager)?.x
+  // Very wide trees shrink to a thin line on mobile.
+  const actual = sizeOverride ?? (chart?.width ?? 0) > 2400
+  const rootX = chart?.rootX
   useLayoutEffect(() => {
     const view = svg.current?.parentElement
     if (view && actual && rootX !== undefined)
@@ -40,7 +42,8 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
   async function save(scale: number) {
     try {
       setStatus("busy")
-      const blob = await exportChart(svg.current!, scale)
+      const source = chartSvg(svg.current!)
+      const blob = scale ? await chartPng(source, scale) : source
       downloadBlob(blob, scale ? "org-chart.png" : "org-chart.svg")
       setStatus(undefined)
     } catch {
@@ -62,7 +65,7 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
             variant="ghost"
             onClick={() => {
               edit(empty ? m.sample : "")
-              setActual(false)
+              setActual(undefined)
               area.current!.focus()
             }}
           >
@@ -79,6 +82,7 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
           value={text}
           placeholder={m.sample}
           className="field-sizing-fixed h-52 resize-y font-mono leading-relaxed [tab-size:4] md:text-base lg:h-72"
+          onPaste={() => setActual(undefined)}
           onChange={(e) => edit(e.target.value)}
           aria-invalid={invalid}
           aria-describedby={invalid ? id + "error" : id + "hint"}
