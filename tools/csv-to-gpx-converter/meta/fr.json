@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur CSV vers GPX",
+  "description": "Convertissez des colonnes de latitude et longitude en points de cheminement, itinéraire ou trace GPX. Ouvrez un CSV ou collez des lignes, vérifiez l’aperçu et téléchargez le GPX localement."
+}

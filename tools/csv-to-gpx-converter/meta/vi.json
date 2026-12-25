@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi CSV sang GPX",
+  "description": "Chuyển các cột vĩ độ và kinh độ thành điểm đánh dấu, tuyến đường hoặc vệt đường GPX. Mở tệp CSV hoặc dán các hàng từ bảng tính, xem trước và tải GPX về máy."
+}

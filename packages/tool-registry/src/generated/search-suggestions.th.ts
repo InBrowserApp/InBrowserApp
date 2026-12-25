@@ -1208,6 +1208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "geo",
+    name: "ตัวแปลง CSV เป็น GPX",
+    slug: "csv-to-gpx-converter",
+  },
+  {
     category: "spreadsheet",
     name: "แปลง CSV เป็นตาราง HTML",
     slug: "csv-to-html-table-converter",

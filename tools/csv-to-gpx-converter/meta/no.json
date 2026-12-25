@@ -1,0 +1,4 @@
+{
+  "name": "Omformer fra CSV til GPX",
+  "description": "Konverter bredde- og lengdegradskolonner til GPX-veipunkter, en rute eller et spor. Åpne en CSV-fil eller lim inn rader, se forhåndsvisningen og last ned GPX lokalt."
+}

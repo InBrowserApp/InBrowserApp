@@ -1,0 +1,4 @@
+{
+  "name": "Converter van CSV naar GPX",
+  "description": "Zet kolommen met breedte- en lengtegraad om naar GPX-waypoints, een route of een track. Open een CSV of plak rijen, bekijk het voorbeeld en download de GPX lokaal."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSV to GPX Converter",
+  "description": "Convert latitude and longitude columns to GPX waypoints, a route or a track. Open a CSV file or paste spreadsheet rows, check the preview and download GPX locally."
+}

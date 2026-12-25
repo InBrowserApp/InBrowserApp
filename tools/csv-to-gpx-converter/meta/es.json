@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de CSV a GPX",
+  "description": "Convierte columnas de latitud y longitud en puntos de paso, una ruta o un trayecto GPX. Abre un CSV o pega filas, revisa la vista previa y descarga el GPX localmente."
+}

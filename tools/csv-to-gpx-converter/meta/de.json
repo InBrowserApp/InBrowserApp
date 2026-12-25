@@ -1,0 +1,4 @@
+{
+  "name": "CSV-zu-GPX-Konverter",
+  "description": "Wandle Breiten- und Längengrade aus CSV in GPX-Wegpunkte, eine Route oder einen Track um. Datei öffnen oder Tabellenzeilen einfügen, Vorschau prüfen und GPX lokal herunterladen."
+}
