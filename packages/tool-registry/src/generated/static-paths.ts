@@ -19506,6 +19506,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cpc-cpa-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "de",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "en",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "es",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "he",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "id",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "it",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "no",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "th",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cpc-cpa-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cpm-calculator",
     language: "ar",
   },

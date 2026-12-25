@@ -1064,6 +1064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "CPC 和 CPA 计算器",
+    slug: "cpc-cpa-calculator",
+  },
+  {
+    category: "finance",
     name: "CPM 计算器",
     slug: "cpm-calculator",
   },

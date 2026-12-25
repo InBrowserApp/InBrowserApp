@@ -1064,6 +1064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة CPC وCPA",
+    slug: "cpc-cpa-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة التكلفة لكل ألف ظهور",
     slug: "cpm-calculator",
   },
