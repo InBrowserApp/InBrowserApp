@@ -2,11 +2,15 @@ import { parsePhoneNumberFromString } from "libphonenumber-js/min"
 
 export function chatLink(raw: string, message: string) {
   const compact = raw
-    .trim()
     .replace(/[０-９٠-٩۰-۹๐-๙]/g, (c) => String(c.charCodeAt(0) % 16))
     .replace(/[०-९]/g, (c) => String(c.charCodeAt(0) - 0x966))
-    .replace(/^＋/, "+")
     .replace(/[\s().\u2010\u2011-]/g, "")
+    // RTL text can wrap copied numbers in direction marks. Keep overrides invalid.
+    .replace(
+      /^[\u061c\u200e\u200f\u202a\u2066]|[\u061c\u200e\u200f\u202c\u2069]$/g,
+      ""
+    )
+    .replace(/^＋/, "+")
     .replace(/^00/, "+")
   if (!/^\+[1-9]\d{1,14}$/.test(compact)) return null
   const destination = parsePhoneNumberFromString(compact, { extract: false })

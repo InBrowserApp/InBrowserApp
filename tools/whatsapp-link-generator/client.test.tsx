@@ -13,6 +13,9 @@ afterEach(() => {
 
 test("recognizes international notation without removing significant zeros", () => {
   for (const phone of [
+    "\u2066+44 7700 900123\u2069",
+    "\u200e+44 7700 900123",
+    "\u202a+44 7700 900123\u202c",
     "+44 (7700) 900-123",
     "0044 7700.900123",
     "＋４４ ７７００ ９００１２３",
@@ -30,6 +33,8 @@ test("rejects ambiguous local numbers, rewritten digits and extensions", () => {
     "4155550123",
     "+1",
     "+1 234",
+    "\u202e+44 7700 900123\u202c",
+    "+44 7700\u200e 900123",
     "+999123456789",
     "+44 (0)7700 900123",
     "+1 202 555 0123#5",

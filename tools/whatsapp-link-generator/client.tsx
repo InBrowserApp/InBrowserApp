@@ -42,7 +42,7 @@ export default function WhatsAppLinkGenerator({
               onClick={() => {
                 setPhone(clear ? "" : example)
                 setMessage(clear ? "" : m.sample)
-                input.current?.focus()
+                if (clear) input.current?.focus()
               }}
             >
               {clear ? <Eraser /> : <FileText />}
