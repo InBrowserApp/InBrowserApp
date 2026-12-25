@@ -42,22 +42,20 @@ export default function PeriodCalculator({
       window.removeEventListener("focus", refresh)
     }
   }, [])
-  const result = estimate(
+  const { invalid, ranges, overflow } = estimate(
     start,
     Number(lengths.cycle),
     Number(lengths.duration),
     today
   )
-  const invalidLength = result === "lengthError" || result === "overflow"
+  const invalidLength = invalid.cycle || invalid.duration
   const dates = new Intl.DateTimeFormat(lang, {
     dateStyle: "long",
     timeZone: "UTC",
     calendar: "gregory",
   })
-  const ranges = Array.isArray(result)
-    ? result.map(({ from, to }) => dates.formatRange(from, to))
-    : []
-  const copy = ranges.join("\n")
+  const labels = ranges.map(({ from, to }) => dates.formatRange(from, to))
+  const copy = labels.join("\n")
 
   return (
     <ToolPanelCard className="min-w-0 [overflow-wrap:anywhere]">
@@ -76,8 +74,8 @@ export default function PeriodCalculator({
               max={today}
               dir="ltr"
               autoComplete="off"
-              aria-invalid={result === "dateError"}
-              aria-describedby={result === "dateError" ? id : undefined}
+              aria-invalid={invalid.start}
+              aria-describedby={invalid.start ? id + "-date" : undefined}
               onChange={(e) => setStart(e.currentTarget.value)}
               onBlur={(e) =>
                 setStart(
@@ -101,8 +99,8 @@ export default function PeriodCalculator({
                 onChange={(e) =>
                   setLengths({ ...lengths, [key]: e.currentTarget.value })
                 }
-                aria-invalid={invalidLength}
-                aria-describedby={invalidLength ? id : id + "-hint"}
+                aria-invalid={invalid[key]}
+                aria-describedby={invalid[key] ? id + "-length" : id + "-hint"}
               />
             </label>
           ))}
@@ -148,21 +146,23 @@ export default function PeriodCalculator({
             aria-atomic="true"
             className="grid min-w-0 gap-3"
           >
-            {typeof result === "string" ? (
-              <p
-                id={id}
-                className={
-                  result === "empty"
-                    ? "text-muted-foreground"
-                    : "text-destructive"
-                }
-              >
-                {m[result]}
+            {invalid.start && (
+              <p className="text-destructive" id={id + "-date"}>
+                {m.dateError}
               </p>
-            ) : (
+            )}
+            {invalidLength && (
+              <p className="text-destructive" id={id + "-length"}>
+                {overflow ? m.overflow : m.lengthError}
+              </p>
+            )}
+            {!invalid.start && !invalidLength && !copy && (
+              <p className="text-muted-foreground">{m.empty}</p>
+            )}
+            {ranges[0] && (
               <>
                 <ol className="grid gap-3">
-                  {ranges.map((range, i) => (
+                  {labels.map((range, i) => (
                     <li
                       key={range}
                       className={
@@ -175,7 +175,7 @@ export default function PeriodCalculator({
                     </li>
                   ))}
                 </ol>
-                {toISODate(result[0]!.from) < today && (
+                {toISODate(ranges[0].from) < today && (
                   <p className="text-sm">{m.past}</p>
                 )}
               </>

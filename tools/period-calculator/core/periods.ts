@@ -6,24 +6,30 @@ export function estimate(
   duration: number,
   today: string
 ) {
-  if (start === null || start > today) return "dateError"
-  const first = parseISODateInput(start)
-  if (start && !first) return "dateError"
-  if (
-    !Number.isInteger(cycle) ||
-    !Number.isInteger(duration) ||
-    duration < 1 ||
-    duration >= cycle
-  )
-    return "lengthError"
-  if (!first) return "empty"
+  const first = parseISODateInput(start ?? "")
+  const invalid = {
+    start: start === null || start > today || (start !== "" && !first),
+    cycle: !Number.isInteger(cycle) || cycle < 2,
+    duration: !Number.isInteger(duration) || duration < 1,
+  }
+  if (!invalid.cycle && !invalid.duration && duration >= cycle) {
+    invalid.cycle = true
+    invalid.duration = true
+  }
+  if (!first || invalid.start || invalid.cycle || invalid.duration)
+    return { invalid, ranges: [] }
 
   const ranges = []
   for (let i = 1; i <= 3; i++) {
     const from = shiftCalendarDays(first, cycle * i)
     const to = shiftCalendarDays(first, cycle * i + duration - 1)
-    if (!from || !to) return "overflow"
+    if (!from || !to)
+      return {
+        invalid: { ...invalid, cycle: true },
+        overflow: true,
+        ranges: [],
+      }
     ranges.push({ from, to })
   }
-  return ranges
+  return { invalid, ranges }
 }
