@@ -2884,6 +2884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON vers classes C#",
+    slug: "json-to-csharp",
+  },
+  {
+    category: "json",
     name: "Convertisseur JSON → CSV",
     slug: "json-to-csv-converter",
   },

@@ -2884,6 +2884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Chuyển JSON thành lớp C#",
+    slug: "json-to-csharp",
+  },
+  {
+    category: "json",
     name: "Trình chuyển JSON → CSV",
     slug: "json-to-csv-converter",
   },

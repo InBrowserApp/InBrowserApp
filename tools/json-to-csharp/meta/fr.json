@@ -1,0 +1,4 @@
+{
+  "name": "JSON vers classes C#",
+  "description": "Convertissez un objet ou tableau JSON en classes C# pour System.Text.Json. Générez modèles imbriqués, propriétés nullables et attributs de nom JSON, puis téléchargez un fichier .cs."
+}

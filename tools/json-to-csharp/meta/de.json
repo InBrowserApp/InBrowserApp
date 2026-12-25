@@ -1,0 +1,4 @@
+{
+  "name": "JSON zu C#-Klassen",
+  "description": "Wandle JSON-Objekte oder Arrays in C#-Klassen für System.Text.Json mit verschachtelten Modellen und JSON-Namensattributen um."
+}

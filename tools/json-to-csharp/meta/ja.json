@@ -1,0 +1,4 @@
+{
+  "name": "JSONからC#クラスを生成",
+  "description": "JSONオブジェクトや配列をSystem.Text.Json用のC#クラスに変換。ネストしたモデル、null許容プロパティ、JSON名属性を生成し、.csファイルをダウンロードできます。"
+}

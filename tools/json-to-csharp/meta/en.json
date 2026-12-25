@@ -1,0 +1,4 @@
+{
+  "name": "JSON to C# Classes",
+  "description": "Convert a JSON object or array to C# classes for System.Text.Json. Generate nested models, nullable properties and JSON name attributes, then download a .cs file."
+}

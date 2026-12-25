@@ -2884,6 +2884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 C# 클래스로 변환",
+    slug: "json-to-csharp",
+  },
+  {
+    category: "json",
     name: "JSON → CSV 변환기",
     slug: "json-to-csv-converter",
   },

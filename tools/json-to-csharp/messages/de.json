@@ -1,0 +1,20 @@
+{
+  "input": "JSON-Eingabe",
+  "paste": "JSON-Objekt oder Array einfügen",
+  "sample": "Beispiel verwenden",
+  "clear": "Löschen",
+  "open": "JSON öffnen",
+  "output": "C#-Code",
+  "name": "Name der Wurzelklasse",
+  "copy": "Code kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": ".cs herunterladen",
+  "empty": "Füge JSON ein oder lade das Beispiel, um C#-Klassen zu erzeugen.",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte Schlüssel.",
+  "root": "Verwende ein JSON-Objekt oder Array.",
+  "badName": "Verwende einen nicht reservierten Namen, der mit A–Z beginnt. Höchstens 64 ASCII-Buchstaben, Ziffern oder Unterstriche.",
+  "limit": "Verwende ein kleineres Beispiel. Die Grenzen sind 1 MiB, 32 Ebenen, 2.000 Felder und 200 Klassen.",
+  "read": "Datei konnte nicht gelesen werden. Versuche eine andere JSON-Datei.",
+  "unknown": "Prüfe mit JsonElement markierte Felder. Das Beispiel legt keinen sicheren konkreten Typ fest."
+}

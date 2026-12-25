@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 C# 類別",
+  "description": "將 JSON 物件或陣列轉換為適用於 System.Text.Json 的 C# 類別。產生巢狀模型、可為 Null 的屬性和 JSON 名稱屬性，並下載 .cs 檔案。"
+}

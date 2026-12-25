@@ -1,0 +1,4 @@
+{
+  "name": "JSON a clases C#",
+  "description": "Convierte un objeto o matriz JSON en clases C# para System.Text.Json. Genera modelos anidados, propiedades anulables y atributos de nombre JSON y descarga un archivo .cs."
+}

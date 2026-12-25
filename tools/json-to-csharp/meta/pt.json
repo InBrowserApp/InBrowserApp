@@ -1,0 +1,4 @@
+{
+  "name": "JSON para classes C#",
+  "description": "Converta um objeto ou array JSON em classes C# para System.Text.Json. Gere modelos aninhados, propriedades anuláveis e atributos de nome JSON e baixe um arquivo .cs."
+}

@@ -76862,6 +76862,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-formatter", "unicode-escape-unescape", "json-repair"],
   },
   {
+    slug: "json-to-csharp",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to C# Classes",
+      "JSON to C#",
+      "System.Text.Json",
+      ".NET",
+      "JsonPropertyName",
+      "C# model generator",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى فئات C#‎",
+        description:
+          "حوّل كائن JSON أو مصفوفة إلى فئات C#‎ لـ System.Text.Json مع نماذج متداخلة وخصائص قابلة للقيمة null.",
+      },
+      de: {
+        name: "JSON zu C#-Klassen",
+        description:
+          "Wandle JSON-Objekte oder Arrays in C#-Klassen für System.Text.Json mit verschachtelten Modellen und JSON-Namensattributen um.",
+      },
+      en: {
+        name: "JSON to C# Classes",
+        description:
+          "Convert a JSON object or array to C# classes for System.Text.Json. Generate nested models, nullable properties and JSON name attributes, then download a .cs file.",
+      },
+      es: {
+        name: "JSON a clases C#",
+        description:
+          "Convierte un objeto o matriz JSON en clases C# para System.Text.Json. Genera modelos anidados, propiedades anulables y atributos de nombre JSON y descarga un archivo .cs.",
+      },
+      fr: {
+        name: "JSON vers classes C#",
+        description:
+          "Convertissez un objet ou tableau JSON en classes C# pour System.Text.Json. Générez modèles imbriqués, propriétés nullables et attributs de nom JSON, puis téléchargez un fichier .cs.",
+      },
+      he: {
+        name: "JSON למחלקות C#‎",
+        description:
+          "המירו אובייקט או מערך JSON למחלקות C#‎ עבור System.Text.Json עם מודלים מקוננים ומאפיינים המאפשרים null.",
+      },
+      hi: {
+        name: "JSON से C# क्लास",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे को System.Text.Json के लिए C# क्लास में बदलें, नेस्टेड मॉडल और nullable प्रॉपर्टी सहित।",
+      },
+      id: {
+        name: "JSON ke Kelas C#",
+        description:
+          "Konversi objek atau array JSON menjadi kelas C# untuk System.Text.Json dengan model bertingkat dan properti nullable.",
+      },
+      it: {
+        name: "JSON in classi C#",
+        description:
+          "Converti un oggetto o array JSON in classi C# per System.Text.Json. Genera modelli annidati, proprietà nullable e attributi di nome JSON e scarica un file .cs.",
+      },
+      ja: {
+        name: "JSONからC#クラスを生成",
+        description:
+          "JSONオブジェクトや配列をSystem.Text.Json用のC#クラスに変換。ネストしたモデル、null許容プロパティ、JSON名属性を生成し、.csファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 C# 클래스로 변환",
+        description:
+          "JSON 객체나 배열을 System.Text.Json용 C# 클래스로 변환합니다. 중첩 모델, nullable 속성, JSON 이름 특성을 생성하고 .cs 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "JSON kepada Kelas C#",
+        description:
+          "Tukar objek atau tatasusunan JSON kepada kelas C# untuk System.Text.Json dengan model bersarang dan sifat nullable.",
+      },
+      nl: {
+        name: "JSON naar C#-klassen",
+        description:
+          "Converteer JSON-objecten of arrays naar C#-klassen voor System.Text.Json met geneste modellen en JSON-naamattributen.",
+      },
+      no: {
+        name: "JSON til C#-klasser",
+        description:
+          "Konverter JSON-objekter eller arrayer til C#-klasser for System.Text.Json med nestede modeller og JSON-navneattributter.",
+      },
+      pl: {
+        name: "JSON na klasy C#",
+        description:
+          "Przekształć obiekt lub tablicę JSON w klasy C# dla System.Text.Json z modelami zagnieżdżonymi i atrybutami nazw JSON.",
+      },
+      pt: {
+        name: "JSON para classes C#",
+        description:
+          "Converta um objeto ou array JSON em classes C# para System.Text.Json. Gere modelos aninhados, propriedades anuláveis e atributos de nome JSON e baixe um arquivo .cs.",
+      },
+      ru: {
+        name: "JSON в классы C#",
+        description:
+          "Преобразуйте объект или массив JSON в классы C# для System.Text.Json с вложенными моделями и атрибутами имён JSON.",
+      },
+      sv: {
+        name: "JSON till C#-klasser",
+        description:
+          "Konvertera JSON-objekt eller arrayer till C#-klasser för System.Text.Json med nästlade modeller och JSON-namnattribut.",
+      },
+      th: {
+        name: "แปลง JSON เป็นคลาส C#",
+        description:
+          "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคลาส C# สำหรับ System.Text.Json สร้างโมเดลซ้อน คุณสมบัติที่เป็น null ได้ และแอตทริบิวต์ชื่อ JSON แล้วดาวน์โหลดไฟล์ .cs",
+      },
+      tr: {
+        name: "JSON’dan C# Sınıflarına",
+        description:
+          "JSON nesnesini veya dizisini System.Text.Json için C# sınıflarına dönüştürün. İç içe modeller, null olabilir özellikler ve JSON ad öznitelikleri oluşturup .cs indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành lớp C#",
+        description:
+          "Chuyển đối tượng hoặc mảng JSON thành các lớp C# cho System.Text.Json. Tạo mô hình lồng nhau, thuộc tính nullable và thuộc tính tên JSON, rồi tải tệp .cs.",
+      },
+      "zh-CN": {
+        name: "JSON 转 C# 类",
+        description:
+          "将 JSON 对象或数组转换为适用于 System.Text.Json 的 C# 类。生成嵌套模型、可空属性和 JSON 名称特性，并下载 .cs 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 C# 類別",
+        description:
+          "將 JSON 物件或陣列轉換為適用於 System.Text.Json 的 C# 類別。產生巢狀模型、可為 Null 的屬性和 JSON 名稱屬性，並下載 .cs 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-schema-generator",
+      "json-to-typescript-zod",
+      "json-to-go-struct",
+      "json-to-pydantic",
+    ],
+  },
+  {
     slug: "json-to-csv-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],
@@ -237871,6 +238008,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-inspection", "web-text-encoding"],
     relatedTools: ["json-formatter", "unicode-escape-unescape", "json-repair"],
+  },
+  "json-to-csharp": {
+    slug: "json-to-csharp",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to C# Classes",
+      "JSON to C#",
+      "System.Text.Json",
+      ".NET",
+      "JsonPropertyName",
+      "C# model generator",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى فئات C#‎",
+        description:
+          "حوّل كائن JSON أو مصفوفة إلى فئات C#‎ لـ System.Text.Json مع نماذج متداخلة وخصائص قابلة للقيمة null.",
+      },
+      de: {
+        name: "JSON zu C#-Klassen",
+        description:
+          "Wandle JSON-Objekte oder Arrays in C#-Klassen für System.Text.Json mit verschachtelten Modellen und JSON-Namensattributen um.",
+      },
+      en: {
+        name: "JSON to C# Classes",
+        description:
+          "Convert a JSON object or array to C# classes for System.Text.Json. Generate nested models, nullable properties and JSON name attributes, then download a .cs file.",
+      },
+      es: {
+        name: "JSON a clases C#",
+        description:
+          "Convierte un objeto o matriz JSON en clases C# para System.Text.Json. Genera modelos anidados, propiedades anulables y atributos de nombre JSON y descarga un archivo .cs.",
+      },
+      fr: {
+        name: "JSON vers classes C#",
+        description:
+          "Convertissez un objet ou tableau JSON en classes C# pour System.Text.Json. Générez modèles imbriqués, propriétés nullables et attributs de nom JSON, puis téléchargez un fichier .cs.",
+      },
+      he: {
+        name: "JSON למחלקות C#‎",
+        description:
+          "המירו אובייקט או מערך JSON למחלקות C#‎ עבור System.Text.Json עם מודלים מקוננים ומאפיינים המאפשרים null.",
+      },
+      hi: {
+        name: "JSON से C# क्लास",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे को System.Text.Json के लिए C# क्लास में बदलें, नेस्टेड मॉडल और nullable प्रॉपर्टी सहित।",
+      },
+      id: {
+        name: "JSON ke Kelas C#",
+        description:
+          "Konversi objek atau array JSON menjadi kelas C# untuk System.Text.Json dengan model bertingkat dan properti nullable.",
+      },
+      it: {
+        name: "JSON in classi C#",
+        description:
+          "Converti un oggetto o array JSON in classi C# per System.Text.Json. Genera modelli annidati, proprietà nullable e attributi di nome JSON e scarica un file .cs.",
+      },
+      ja: {
+        name: "JSONからC#クラスを生成",
+        description:
+          "JSONオブジェクトや配列をSystem.Text.Json用のC#クラスに変換。ネストしたモデル、null許容プロパティ、JSON名属性を生成し、.csファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 C# 클래스로 변환",
+        description:
+          "JSON 객체나 배열을 System.Text.Json용 C# 클래스로 변환합니다. 중첩 모델, nullable 속성, JSON 이름 특성을 생성하고 .cs 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "JSON kepada Kelas C#",
+        description:
+          "Tukar objek atau tatasusunan JSON kepada kelas C# untuk System.Text.Json dengan model bersarang dan sifat nullable.",
+      },
+      nl: {
+        name: "JSON naar C#-klassen",
+        description:
+          "Converteer JSON-objecten of arrays naar C#-klassen voor System.Text.Json met geneste modellen en JSON-naamattributen.",
+      },
+      no: {
+        name: "JSON til C#-klasser",
+        description:
+          "Konverter JSON-objekter eller arrayer til C#-klasser for System.Text.Json med nestede modeller og JSON-navneattributter.",
+      },
+      pl: {
+        name: "JSON na klasy C#",
+        description:
+          "Przekształć obiekt lub tablicę JSON w klasy C# dla System.Text.Json z modelami zagnieżdżonymi i atrybutami nazw JSON.",
+      },
+      pt: {
+        name: "JSON para classes C#",
+        description:
+          "Converta um objeto ou array JSON em classes C# para System.Text.Json. Gere modelos aninhados, propriedades anuláveis e atributos de nome JSON e baixe um arquivo .cs.",
+      },
+      ru: {
+        name: "JSON в классы C#",
+        description:
+          "Преобразуйте объект или массив JSON в классы C# для System.Text.Json с вложенными моделями и атрибутами имён JSON.",
+      },
+      sv: {
+        name: "JSON till C#-klasser",
+        description:
+          "Konvertera JSON-objekt eller arrayer till C#-klasser för System.Text.Json med nästlade modeller och JSON-namnattribut.",
+      },
+      th: {
+        name: "แปลง JSON เป็นคลาส C#",
+        description:
+          "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคลาส C# สำหรับ System.Text.Json สร้างโมเดลซ้อน คุณสมบัติที่เป็น null ได้ และแอตทริบิวต์ชื่อ JSON แล้วดาวน์โหลดไฟล์ .cs",
+      },
+      tr: {
+        name: "JSON’dan C# Sınıflarına",
+        description:
+          "JSON nesnesini veya dizisini System.Text.Json için C# sınıflarına dönüştürün. İç içe modeller, null olabilir özellikler ve JSON ad öznitelikleri oluşturup .cs indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành lớp C#",
+        description:
+          "Chuyển đối tượng hoặc mảng JSON thành các lớp C# cho System.Text.Json. Tạo mô hình lồng nhau, thuộc tính nullable và thuộc tính tên JSON, rồi tải tệp .cs.",
+      },
+      "zh-CN": {
+        name: "JSON 转 C# 类",
+        description:
+          "将 JSON 对象或数组转换为适用于 System.Text.Json 的 C# 类。生成嵌套模型、可空属性和 JSON 名称特性，并下载 .cs 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 C# 類別",
+        description:
+          "將 JSON 物件或陣列轉換為適用於 System.Text.Json 的 C# 類別。產生巢狀模型、可為 Null 的屬性和 JSON 名稱屬性，並下載 .cs 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-schema-generator",
+      "json-to-typescript-zod",
+      "json-to-go-struct",
+      "json-to-pydantic",
+    ],
   },
   "json-to-csv-converter": {
     slug: "json-to-csv-converter",
