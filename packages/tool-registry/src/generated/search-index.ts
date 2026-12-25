@@ -9891,7 +9891,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       vi: {
         name: "Tính bánh tạ cho đòn tạ",
         description:
-          "Nhập tổng khối lượng cần nâng và khối lượng đòn tạ theo kg hoặc lb. Tìm cách lắp ít bánh tạ nhất mỗi bên hoặc xem các mức tạ gần nhất có thể lắp với số loại bánh tạ hiện có.",
+          "Nhập tổng khối lượng cần nâng và khối lượng đòn tạ theo kg hoặc lb. Tìm cách lắp ít bánh tạ nhất mỗi bên hoặc xem các mức tạ gần nhất có thể lắp với các loại bánh tạ hiện có.",
       },
       "zh-CN": {
         name: "杠铃配重计算器",
