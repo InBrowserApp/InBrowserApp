@@ -6,9 +6,12 @@ const D = Decimal.clone({ precision: 80 })
 export type Inputs = Record<"revenue" | "spend" | "margin", string>
 
 export function calculate(inputs: Inputs, lang: string) {
+  const locale = lang === "th" ? "th-u-nu-thai" : lang
   const errors: Partial<Record<keyof Inputs, boolean>> = {}
   function read(key: keyof Inputs) {
-    const parsed = parseDecimalText(inputs[key], lang, { allowGrouping: false })
+    const parsed = parseDecimalText(inputs[key], locale, {
+      allowGrouping: false,
+    })
     if (parsed.kind === "empty") return
     if (parsed.kind === "valid") {
       const value = new D(parsed.value)
@@ -24,7 +27,7 @@ export function calculate(inputs: Inputs, lang: string) {
   }
   const revenue = read("revenue"),
     spend = read("spend"),
-    margin = read("margin")
+    margin = read("margin")?.div(100)
   if (!revenue || !spend) return { errors }
   const ratio = revenue.div(spend)
   const result = {
@@ -32,10 +35,10 @@ export function calculate(inputs: Inputs, lang: string) {
     percent: display(ratio, lang, "percent"),
     details: margin
       ? {
-          threshold: display(new D(100).div(margin), lang, "multiple"),
-          required: display(spend.times(100).div(margin), lang, "amount"),
+          threshold: display(new D(1).div(margin), lang, "multiple"),
+          required: display(spend.div(margin), lang, "amount"),
           remaining: display(
-            revenue.times(margin).div(100).minus(spend),
+            revenue.times(margin).minus(spend),
             lang,
             "amount"
           ),

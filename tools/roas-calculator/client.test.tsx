@@ -64,3 +64,8 @@ test("keeps ROAS visible while a margin is corrected and clears stale outputs", 
   expect(screen.queryByText(m.copy)).toBeNull()
   expect(screen.getByText(m.prompt)).toBeDefined()
 })
+test("accepts both Thai and Western numerals on the Thai page", () => {
+  const thai = run("๔๐๐๐", "๑๐๐๐", "๔๐", "th")
+  expect(thai.result?.details?.remaining).toBe("600")
+  expect(thai).toEqual(run("4000", "1000", "40", "th"))
+})
