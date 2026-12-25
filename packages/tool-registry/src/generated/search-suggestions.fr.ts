@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Calculateur de disques pour barre de musculation",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Générateur de Codes-barres",
     slug: "barcode-generator",

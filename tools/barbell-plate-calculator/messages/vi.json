@@ -1,0 +1,21 @@
+{
+  "unit": "Đơn vị trên dụng cụ",
+  "target": "Mức tạ mục tiêu tính cả đòn",
+  "bar": "Khối lượng đòn tạ",
+  "sizes": "Các loại bánh tạ có sẵn",
+  "hint": "Chọn các mức tạ bạn có. Công cụ giả định mỗi loại đều có đủ số cặp bánh tạ.",
+  "invalid": "Nhập khối lượng lớn hơn 0 và không quá 2000, tối đa hai chữ số thập phân.",
+  "below": "Mức tạ mục tiêu phải bằng hoặc lớn hơn khối lượng đòn tạ.",
+  "none": "Chọn ít nhất một loại bánh tạ.",
+  "empty": "Nhập cả hai khối lượng để xem cách lắp tạ.",
+  "exact": "Mức tạ mục tiêu",
+  "lighter": "Mức nhẹ hơn gần nhất",
+  "heavier": "Mức nặng hơn gần nhất",
+  "nearby": "Các bánh tạ đã chọn không thể lắp đúng mức mục tiêu.",
+  "side": "Mỗi bên",
+  "only": "Chỉ dùng đòn tạ",
+  "copy": "Sao chép cách lắp",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "reset": "Đặt lại"
+}

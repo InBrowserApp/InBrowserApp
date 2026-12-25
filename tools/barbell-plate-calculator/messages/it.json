@@ -1,0 +1,21 @@
+{
+  "unit": "Unità dei pesi",
+  "target": "Peso desiderato, bilanciere incluso",
+  "bar": "Peso del bilanciere",
+  "sizes": "Pesi dei dischi disponibili",
+  "hint": "Seleziona i pesi disponibili. Il calcolo presuppone un numero sufficiente di coppie per ciascun peso.",
+  "invalid": "Inserisci un peso maggiore di 0 e non superiore a 2000, con al massimo due decimali.",
+  "below": "Il peso desiderato deve essere almeno pari a quello del bilanciere.",
+  "none": "Seleziona almeno un peso per i dischi.",
+  "empty": "Inserisci entrambi i pesi per vedere i dischi necessari.",
+  "exact": "Peso desiderato",
+  "lighter": "Carico inferiore più vicino",
+  "heavier": "Carico superiore più vicino",
+  "nearby": "Con questi dischi non puoi raggiungere il peso esatto.",
+  "side": "Per lato",
+  "only": "Solo bilanciere",
+  "copy": "Copia configurazione",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "reset": "Reimposta"
+}

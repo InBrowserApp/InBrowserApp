@@ -1,0 +1,21 @@
+{
+  "unit": "Jednostka na sprzęcie",
+  "target": "Docelowy ciężar z gryfem",
+  "bar": "Waga gryfu",
+  "sizes": "Dostępne wagi talerzy",
+  "hint": "Zaznacz dostępne wagi. Kalkulator zakłada, że masz wystarczająco dużo par talerzy każdej wagi.",
+  "invalid": "Wpisz ciężar większy od 0 i nie większy niż 2000, z maksymalnie dwoma miejscami po przecinku.",
+  "below": "Docelowy ciężar nie może być mniejszy niż waga gryfu.",
+  "none": "Wybierz co najmniej jedną wagę talerzy.",
+  "empty": "Podaj oba ciężary, aby dobrać talerze.",
+  "exact": "Docelowy ciężar",
+  "lighter": "Najbliższy mniejszy ciężar",
+  "heavier": "Najbliższy większy ciężar",
+  "nearby": "Z tych talerzy nie da się uzyskać dokładnie takiego ciężaru.",
+  "side": "Na każdą stronę",
+  "only": "Sam gryf",
+  "copy": "Kopiuj układ talerzy",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "reset": "Resetuj"
+}

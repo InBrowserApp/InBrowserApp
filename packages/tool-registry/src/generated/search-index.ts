@@ -9773,6 +9773,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "barbell-plate-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "barbell plate calculator",
+      "weight plates",
+      "barbell loading",
+      "plates per side",
+      "bench press",
+      "squat",
+      "deadlift",
+      "gym",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أقراص البار",
+        description:
+          "أدخل الوزن الإجمالي ووزن البار بالكيلوغرام أو الرطل. اعرف أقل عدد من الأقراص لكل جانب أو أقرب الأوزان التي يمكنك تجهيزها بالأقراص المتاحة.",
+      },
+      de: {
+        name: "Hantelscheiben-Rechner",
+        description:
+          "Gib Gesamtgewicht und Stangengewicht in kg oder lb ein. Finde die wenigsten Scheiben pro Seite oder die nächstmöglichen Gewichte mit deinen Hantelscheiben.",
+      },
+      en: {
+        name: "Barbell Plate Calculator",
+        description:
+          "Enter the total weight and bar weight in kg or lb. Find the fewest plates per side or see nearby loads you can build with the plate sizes available.",
+      },
+      es: {
+        name: "Calculadora de discos para barra",
+        description:
+          "Introduce el peso total y el de la barra en kg o lb. Calcula el mínimo de discos por lado o consulta las cargas más cercanas con los discos disponibles.",
+      },
+      fr: {
+        name: "Calculateur de disques pour barre de musculation",
+        description:
+          "Indiquez la charge totale et le poids de la barre en kg ou en lb. Trouvez le minimum de disques par côté ou les charges les plus proches avec vos disques.",
+      },
+      he: {
+        name: "מחשבון פלטות למוט",
+        description:
+          "הזינו את המשקל הכולל ואת משקל המוט בק״ג או בליברות. בדקו איך להגיע ליעד עם כמה שפחות פלטות בכל צד, או אילו משקלים קרובים אפשר להרכיב מהפלטות הזמינות.",
+      },
+      hi: {
+        name: "बारबेल प्लेट कैलकुलेटर",
+        description:
+          "कुल वज़न और खाली बार का वज़न kg या lb में दर्ज करें। जानें कि हर तरफ़ कम से कम कौन-कौन सी प्लेटें लगानी हैं। अगर ठीक उतना वज़न नहीं बनता, तो उपलब्ध प्लेटों से बनने वाले सबसे नज़दीकी वज़न देखें।",
+      },
+      id: {
+        name: "Kalkulator Beban Barbel",
+        description:
+          "Masukkan berat total dan berat batang dalam kg atau lb. Cari kombinasi dengan jumlah pelat paling sedikit di tiap sisi atau lihat beban terdekat yang bisa disusun dengan pelat yang tersedia.",
+      },
+      it: {
+        name: "Calcolatore dei dischi per bilanciere",
+        description:
+          "Inserisci il peso totale e quello del bilanciere in kg o lb. Trova il numero minimo di dischi per lato o i carichi più vicini con i dischi disponibili.",
+      },
+      ja: {
+        name: "バーベルのプレート計算機",
+        description:
+          "目標の総重量とバーの重さを kg または lb で入力すると、片側の枚数が最少になるプレートの組み合わせがわかります。ぴったり合わない場合は、手持ちのプレートで組める前後の重量も確認できます。",
+      },
+      ko: {
+        name: "바벨 원판 계산기",
+        description:
+          "목표 중량과 빈 봉 무게를 kg 또는 lb로 입력하세요. 한쪽에 끼울 원판 수가 가장 적은 조합을 찾고, 목표에 딱 맞지 않으면 가능한 중량 중 바로 아래와 위의 조합을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Plat Barbel",
+        description:
+          "Masukkan jumlah berat dan berat batang barbel dalam kg atau lb. Cari kombinasi dengan bilangan plat paling sedikit pada setiap sisi atau semak berat terdekat yang boleh dicapai dengan plat yang ada.",
+      },
+      nl: {
+        name: "Halterschijven berekenen",
+        description:
+          "Vul het totale gewicht en het gewicht van de halterstang in kg of lb in. Bereken het kleinste aantal schijven per kant of bekijk de dichtstbijzijnde gewichten.",
+      },
+      no: {
+        name: "Vektskivekalkulator for vektstang",
+        description:
+          "Oppgi totalvekten og vekten på stangen i kg eller lb. Finn færrest mulig vektskiver per side eller de nærmeste vektene du kan få til med skivene du har.",
+      },
+      pl: {
+        name: "Kalkulator obciążenia sztangi",
+        description:
+          "Podaj łączny ciężar sztangi i wagę gryfu w kg lub lb. Sprawdź, jak założyć jak najmniej talerzy na każdą stronę lub jakie zbliżone ciężary uzyskasz z dostępnych talerzy.",
+      },
+      pt: {
+        name: "Calculadora de anilhas para barra",
+        description:
+          "Informe o peso total e o peso da barra em kg ou lb. Descubra o menor número de anilhas por lado ou as cargas mais próximas com as anilhas disponíveis.",
+      },
+      ru: {
+        name: "Калькулятор блинов для штанги",
+        description:
+          "Укажите общий вес штанги и вес грифа в килограммах или фунтах. Подберите минимум блинов на каждую сторону или узнайте, какой ближайший вес можно собрать.",
+      },
+      sv: {
+        name: "Viktskivekalkylator för skivstång",
+        description:
+          "Ange totalvikten och stångens vikt i kg eller lb. Se minsta antal viktskivor per sida eller vilka vikter du kommer närmast med skivorna du har.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นน้ำหนักบาร์เบล",
+        description:
+          "กรอกน้ำหนักรวมและน้ำหนักบาร์เป็น kg หรือ lb เพื่อหาวิธีใส่แผ่นน้ำหนักให้น้อยแผ่นที่สุดต่อข้าง หรือดูน้ำหนักที่ใกล้เคียงที่สุดจากแผ่นที่มี",
+      },
+      tr: {
+        name: "Halter Plakası Hesaplama",
+        description:
+          "Bar dahil toplam ağırlığı ve boş bar ağırlığını kg veya lb cinsinden girin. Her tarafa en az kaç plaka takmanız gerektiğini veya hedefe en yakın ağırlıkları öğrenin.",
+      },
+      vi: {
+        name: "Tính bánh tạ cho đòn tạ",
+        description:
+          "Nhập tổng khối lượng cần nâng và khối lượng đòn tạ theo kg hoặc lb. Tìm cách lắp ít bánh tạ nhất mỗi bên hoặc xem các mức tạ gần nhất có thể lắp với các loại bánh tạ hiện có.",
+      },
+      "zh-CN": {
+        name: "杠铃配重计算器",
+        description:
+          "用公斤或磅输入目标总重量和空杆重量，算出杠铃每侧最少要装哪些杠铃片。如果现有杠铃片凑不出目标重量，还能查看最接近的较轻和较重方案。",
+      },
+      "zh-TW": {
+        name: "槓鈴配重計算機",
+        description:
+          "以公斤或磅輸入目標總重和空槓重量，算出槓鈴每側最少需要哪些槓片。若現有槓片無法剛好配出目標重量，還能查看最接近的較輕和較重組合。",
+      },
+    },
+  },
+  {
     slug: "barcode-generator",
     category: "image",
     icon: "image",

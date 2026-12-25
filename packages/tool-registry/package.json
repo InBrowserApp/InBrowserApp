@@ -82,6 +82,7 @@
     "@tool/azw3-to-pdf-converter": "workspace:*",
     "@tool/bakers-percentage-calculator": "workspace:*",
     "@tool/bar-chart-maker": "workspace:*",
+    "@tool/barbell-plate-calculator": "workspace:*",
     "@tool/barcode-generator": "workspace:*",
     "@tool/barcode-reader": "workspace:*",
     "@tool/base16-decoder": "workspace:*",

@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "바벨 원판 계산기",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "바코드 생성기",
     slug: "barcode-generator",

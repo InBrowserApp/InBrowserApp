@@ -1,0 +1,21 @@
+{
+  "unit": "Enhet på utstyret",
+  "target": "Målvekt inkludert stang",
+  "bar": "Vekt på stangen",
+  "sizes": "Tilgjengelige skivevekter",
+  "hint": "Velg vektene du har. Beregningen forutsetter at du har nok par av hver vekt.",
+  "invalid": "Oppgi en vekt over 0 og opptil 2000 med høyst to desimaler.",
+  "below": "Målvekten må være minst like høy som vekten på stangen.",
+  "none": "Velg minst én skivevekt.",
+  "empty": "Oppgi begge vektene for å se hvilke skiver du trenger.",
+  "exact": "Målvekt",
+  "lighter": "Nærmeste lavere vekt",
+  "heavier": "Nærmeste høyere vekt",
+  "nearby": "Med disse skivene kan du ikke treffe målvekten nøyaktig.",
+  "side": "På hver side",
+  "only": "Bare stangen",
+  "copy": "Kopier oppsett",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "reset": "Tilbakestill"
+}

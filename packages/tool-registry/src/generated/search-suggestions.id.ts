@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator Beban Barbel",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Generator Kode Batang",
     slug: "barcode-generator",

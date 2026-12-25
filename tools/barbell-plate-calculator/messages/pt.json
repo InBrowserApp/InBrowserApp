@@ -1,0 +1,21 @@
+{
+  "unit": "Unidade do equipamento",
+  "target": "Peso desejado com a barra",
+  "bar": "Peso da barra",
+  "sizes": "Pesos das anilhas disponíveis",
+  "hint": "Selecione os pesos disponíveis. O cálculo considera que há pares suficientes de cada peso.",
+  "invalid": "Informe um peso maior que 0 e de até 2000, com no máximo duas casas decimais.",
+  "below": "O peso desejado deve ser igual ou superior ao peso da barra.",
+  "none": "Selecione pelo menos um peso de anilha.",
+  "empty": "Informe os dois pesos para ver as anilhas necessárias.",
+  "exact": "Peso desejado",
+  "lighter": "Carga inferior mais próxima",
+  "heavier": "Carga superior mais próxima",
+  "nearby": "Com essas anilhas, não é possível atingir o peso exato.",
+  "side": "De cada lado",
+  "only": "Só a barra",
+  "copy": "Copiar montagem",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "reset": "Restaurar padrão"
+}

@@ -1,0 +1,21 @@
+{
+  "unit": "Ekipmanın ağırlık birimi",
+  "target": "Bar dahil hedef ağırlık",
+  "bar": "Boş bar ağırlığı",
+  "sizes": "Mevcut plaka ağırlıkları",
+  "hint": "Elinizdeki plaka ağırlıklarını seçin. Her ağırlıktan yeterli sayıda çift olduğu varsayılır.",
+  "invalid": "0’dan büyük, 2000’i aşmayan ve virgülden sonra en fazla iki basamak içeren bir ağırlık girin.",
+  "below": "Hedef ağırlık boş barın ağırlığından az olamaz.",
+  "none": "En az bir plaka ağırlığı seçin.",
+  "empty": "Plakaları görmek için iki ağırlığı da girin.",
+  "exact": "Hedef ağırlık",
+  "lighter": "En yakın düşük ağırlık",
+  "heavier": "En yakın yüksek ağırlık",
+  "nearby": "Bu plakalarla hedef ağırlığa tam olarak ulaşılamıyor.",
+  "side": "Her bir tarafa",
+  "only": "Yalnızca bar",
+  "copy": "Plaka düzenini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "reset": "Sıfırla"
+}

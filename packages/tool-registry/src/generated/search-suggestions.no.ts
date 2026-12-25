@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Vektskivekalkulator for vektstang",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Strekkodegenerator",
     slug: "barcode-generator",

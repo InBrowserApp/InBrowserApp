@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "حاسبة أقراص البار",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "مولد الباركود",
     slug: "barcode-generator",

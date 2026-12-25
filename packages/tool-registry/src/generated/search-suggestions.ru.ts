@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Калькулятор блинов для штанги",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Генератор штрихкодов",
     slug: "barcode-generator",

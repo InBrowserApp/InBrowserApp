@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Halterschijven berekenen",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Barcodegenerator",
     slug: "barcode-generator",

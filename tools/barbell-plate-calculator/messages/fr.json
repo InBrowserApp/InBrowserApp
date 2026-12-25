@@ -1,0 +1,21 @@
+{
+  "unit": "Unité du matériel",
+  "target": "Charge visée, barre comprise",
+  "bar": "Poids de la barre",
+  "sizes": "Poids des disques disponibles",
+  "hint": "Sélectionnez les poids disponibles. Le calcul suppose que vous avez assez de paires de chaque poids.",
+  "invalid": "Indiquez un poids supérieur à 0 et inférieur ou égal à 2000, avec deux décimales maximum.",
+  "below": "La charge visée doit au moins égaler le poids de la barre.",
+  "none": "Sélectionnez au moins un poids de disque.",
+  "empty": "Indiquez les deux poids pour voir les disques à utiliser.",
+  "exact": "Charge visée",
+  "lighter": "Charge inférieure la plus proche",
+  "heavier": "Charge supérieure la plus proche",
+  "nearby": "Ces disques ne permettent pas d’atteindre la charge exacte.",
+  "side": "De chaque côté",
+  "only": "Barre seule",
+  "copy": "Copier le chargement",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "reset": "Réinitialiser"
+}

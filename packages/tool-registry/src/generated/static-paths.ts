@@ -6902,6 +6902,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "barbell-plate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "de",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "en",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "es",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "he",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "id",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "it",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "no",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "th",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "barbell-plate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "barcode-generator",
     language: "ar",
   },
