@@ -2,8 +2,28 @@ import { cleanup, fireEvent, render, screen, act } from "@testing-library/react"
 import { afterEach, expect, it } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
-import { generate, maxBytes } from "./core/generate"
+import { generate as renderCode, readSample, maxBytes } from "./core/generate"
 afterEach(cleanup)
+const generate = (text: string, name: string) =>
+  renderCode(readSample(text), name)
+it("reuses a sample while disambiguating repeated aliases against the root name", () => {
+  const parsed = readSample(
+    JSON.stringify(
+      Object.fromEntries(
+        Array.from({ length: 1000 }, (_, i) => [
+          String.fromCharCode(0x4e00 + i),
+          i,
+        ])
+      )
+    )
+  )
+  expect(renderCode(parsed, "Field")).toMatchObject({
+    code: expect.stringContaining("long Field_1001 "),
+  })
+  expect(renderCode(parsed, "Response")).toMatchObject({
+    code: expect.stringContaining("long Field "),
+  })
+})
 function model(value: unknown) {
   const r = generate(JSON.stringify(value), "Record")
   if ("error" in r) throw Error(r.error)

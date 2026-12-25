@@ -11,7 +11,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, Eraser, FileJson2 } from "@workspace/ui/icons"
-import { generate, maxBytes } from "./core/generate"
+import { generate, readSample, maxBytes } from "./core/generate"
 import type english from "./messages/en.json"
 import "./highlight.css"
 
@@ -36,7 +36,8 @@ export default function JsonToCSharp({ messages: m }: { messages: Messages }) {
   const [text, setText] = useState("")
   const [name, setName] = useState("Response")
   const [issue, setIssue] = useState<"limit" | "read" | "pending">()
-  const result = useMemo(() => generate(text, name), [text, name])
+  const parsed = useMemo(() => readSample(text), [text])
+  const result = useMemo(() => generate(parsed, name), [parsed, name])
   const output = !issue && "code" in result ? result : undefined
   const error =
     issue === "pending"

@@ -108,10 +108,12 @@ function pascal(key: string) {
       .join("") ?? "Field"
   return /^\d/.test(name) ? "Field" + name : name
 }
-function unique(base: string, used: Set<string>) {
+function unique(base: string, used: Map<string, number>) {
   let name = base
-  for (let i = 2; used.has(name); i++) name = base + "_" + i
-  used.add(name)
+  let next = used.get(base) ?? 2
+  while (used.has(name)) name = base + "_" + next++
+  used.set(name, 2)
+  used.set(base, next)
   return name
 }
 function quote(key: string) {
@@ -120,16 +122,27 @@ function quote(key: string) {
     (c) => "\\u" + c.charCodeAt(0).toString(16).padStart(4, "0")
   )
 }
-export function generate(text: string, name: string): Result {
+type Sample = { error: Failure } | { data: Shape[] | Map<string, Shape> }
+export function readSample(text: string): Sample {
   if (
     text.length > maxBytes ||
     new TextEncoder().encode(text).length > maxBytes
   )
     return { error: "limit" }
   if (!text.trim()) return { error: "empty" }
+  try {
+    const data = parse(text)
+    if (Array.isArray(data) || data instanceof Map) return { data }
+    return { error: "root" }
+  } catch (error) {
+    return { error: error instanceof RangeError ? "limit" : "invalid" }
+  }
+}
+export function generate(sample: Sample, name: string): Result {
+  if ("error" in sample) return sample
   if (!/^[A-Z][a-zA-Z0-9_]{0,63}$/.test(name) || reserved.has(name))
     return { error: "badName" }
-  const models = new Set([...reserved, name])
+  const models = new Map([...reserved, name].map((k) => [k, 2]))
   const definitions: string[] = []
   let fields = 0,
     unknown = false
@@ -156,7 +169,7 @@ export function generate(text: string, name: string): Result {
             grouped.set(key, [v])
           }
         }
-      const used = new Set([model, ...inherited])
+      const used = new Map([model, ...inherited].map((k) => [k, 2]))
       const lines = []
       for (const [key, items] of grouped) {
         const field = unique(pascal(key), used)
@@ -201,19 +214,18 @@ export function generate(text: string, name: string): Result {
     return type + (missing || known.length < values.length ? "?" : "")
   }
   try {
-    const data = parse(text)
+    const { data } = sample
     if (Array.isArray(data))
       definitions.push(
         "public sealed class " + name + " : " + infer([data], name) + " { }"
       )
-    else if (data instanceof Map) infer([data], name, false, true)
-    else return { error: "root" }
+    else infer([data], name, false, true)
     const header =
       "#nullable enable\nusing System.Collections.Generic;\nusing System.Text.Json;\nusing System.Text.Json.Serialization;"
     const code = [header, ...definitions].join("\n\n") + "\n"
     if (code.length > 200000) return { error: "limit" }
     return { code, unknown }
-  } catch (error) {
-    return { error: error instanceof RangeError ? "limit" : "invalid" }
+  } catch {
+    return { error: "limit" }
   }
 }
