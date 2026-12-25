@@ -4253,6 +4253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "Generator losów na loterię fantową",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "Generator losowych współrzędnych",
     slug: "random-coordinate-generator",

@@ -4253,6 +4253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "連番付き抽選券作成ツール",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "ランダム座標生成",
     slug: "random-coordinate-generator",

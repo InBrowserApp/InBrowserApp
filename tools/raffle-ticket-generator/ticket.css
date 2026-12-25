@@ -1,0 +1,104 @@
+.raffle-ticket {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: 64% 36%;
+  width: 100%;
+  aspect-ratio: 180/42;
+  outline: 0.2mm solid #444;
+  background: white;
+  color: #111;
+  font:
+    normal 1rem/1.2 Arial,
+    sans-serif;
+  white-space: pre;
+  print-color-adjust: exact;
+}
+.raffle-main,
+.raffle-stub {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.raffle-main {
+  margin: 1.25cqw;
+  border: 0.35cqw double currentColor;
+  gap: 0.7cqw;
+}
+.raffle-rule {
+  display: flex;
+  align-items: center;
+  gap: 1.2cqw;
+  width: 40%;
+  font-size: 2.6cqw;
+  line-height: 1;
+}
+.raffle-rule::before,
+.raffle-rule::after {
+  content: "";
+  flex: 1;
+  border-top: 0.18cqw solid currentColor;
+}
+.raffle-main bdi:first-of-type {
+  font-weight: 700;
+}
+.raffle-ticket strong {
+  font: bold 3.4cqw/1.1 monospace;
+  letter-spacing: 0.12cqw;
+}
+.raffle-stub {
+  border-inline-start: 0.2mm dashed #444;
+  padding: 1cqw 2.4cqw;
+  justify-content: space-evenly;
+}
+.raffle-stub span {
+  width: 100%;
+  height: 6.4cqw;
+  font-size: 2cqw;
+  border-bottom: 0.15cqw solid #333;
+}
+.raffle-print {
+  display: none;
+}
+@media print {
+  @page raffle-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page raffle-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .raffle-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .raffle-print) > :not(.raffle-print) {
+    display: none !important;
+  }
+  .raffle-print {
+    display: block;
+    page: raffle-a4;
+  }
+  .raffle-print[data-paper="letter"] {
+    page: raffle-letter;
+  }
+  .raffle-sheet {
+    width: 180mm;
+    padding-top: 22.5mm;
+    margin-inline: auto;
+    break-inside: avoid;
+  }
+  .raffle-print[data-paper="letter"] .raffle-sheet {
+    padding-top: 13.7mm;
+  }
+  .raffle-sheet + .raffle-sheet {
+    break-before: page;
+  }
+  .raffle-ticket {
+    height: 42mm;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Tajuk tiket",
+  "defaultTitle": "Cabutan Bertuah",
+  "details": "Butiran acara (pilihan)",
+  "example": "Sabtu · 3 petang · Dewan Komuniti",
+  "start": "Nombor pertama",
+  "count": "Bilangan tiket",
+  "paper": "Saiz kertas",
+  "preview": "Tiket pertama",
+  "name": "Nama",
+  "contact": "Hubungi",
+  "range": "Nombor tiket",
+  "sheets": "Helaian",
+  "print": "Cetak atau simpan sebagai PDF",
+  "hint": "Cetak pada skala 100% tanpa pengepala atau pengaki. Gunting mengikut garis penuh dan pisahkan keratan mengikut garis putus-putus.",
+  "required": "Masukkan tajuk tiket.",
+  "long": "Pendekkan baris ini supaya muat pada tiket.",
+  "startError": "Gunakan 1 hingga 8 digit. Sifar di hadapan dikekalkan.",
+  "countError": "Masukkan nombor bulat dari 1 hingga 300."
+}

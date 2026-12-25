@@ -4253,6 +4253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "Penjana Tiket Cabutan Bertuah",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "Penjana Koordinat Rawak",
     slug: "random-coordinate-generator",

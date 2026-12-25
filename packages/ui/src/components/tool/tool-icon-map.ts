@@ -1,4 +1,5 @@
 import { buildingIcons } from "./building-icon-map"
+import { documentIcons } from "./document-icon-map"
 import { fitnessIcons } from "./fitness-icon-map"
 import { imageIcons } from "./image-icon-map"
 import { chartIcons } from "./chart-icon-map"
@@ -38,7 +39,6 @@ import {
   ChessRook,
   Compass,
   Columns2,
-  ContactRound,
   CreditCard,
   Cpu,
   Database,
@@ -107,7 +107,6 @@ import {
   PiggyBank,
   Piano,
   Presentation,
-  Printer,
   Projector,
   Quote,
   Radius,
@@ -155,6 +154,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...chartIcons,
   ...imageIcons,
   ...buildingIcons,
+  ...documentIcons,
   atom: Atom,
   "axis-3d": Axis3D,
   cog: Cog,
@@ -190,7 +190,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "chess-knight": ChessKnight,
   "chess-rook": ChessRook,
   "columns-2": Columns2,
-  "contact-round": ContactRound,
   "credit-card": CreditCard,
   compass: Compass,
   "drafting-compass": DraftingCompass,
@@ -259,7 +258,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "piggy-bank": PiggyBank,
   piano: Piano,
   presentation: Presentation,
-  printer: Printer,
   projector: Projector,
   quote: Quote,
   radius: Radius,

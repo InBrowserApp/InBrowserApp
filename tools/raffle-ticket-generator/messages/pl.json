@@ -1,0 +1,20 @@
+{
+  "title": "Tytuł na losie",
+  "defaultTitle": "Losowanie nagród",
+  "details": "Szczegóły wydarzenia (opcjonalnie)",
+  "example": "Sobota · 15:00 · Dom kultury",
+  "start": "Numer początkowy",
+  "count": "Liczba losów",
+  "paper": "Format papieru",
+  "preview": "Pierwszy los",
+  "name": "Imię i nazwisko",
+  "contact": "Kontakt",
+  "range": "Numery losów",
+  "sheets": "Liczba arkuszy",
+  "print": "Drukuj lub zapisz jako PDF",
+  "hint": "Drukuj w skali 100% bez nagłówków i stopek. Wytnij losy wzdłuż linii ciągłych. Odcinki odrywaj wzdłuż linii przerywanych.",
+  "required": "Wpisz tytuł losu.",
+  "long": "Skróć tekst, aby zmieścił się na losie.",
+  "startError": "Wpisz od 1 do 8 cyfr. Zera na początku numeru zostaną zachowane.",
+  "countError": "Wpisz liczbę całkowitą od 1 do 300."
+}

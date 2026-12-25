@@ -4253,6 +4253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "Pembuat Kupon Undian",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "Pembuat Koordinat Acak",
     slug: "random-coordinate-generator",

@@ -78202,6 +78202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "raffle-ticket-generator",
+    language: "ar",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "de",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "en",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "es",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "fr",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "he",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "hi",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "id",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "it",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "ja",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "ko",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "ms",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "nl",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "no",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "pl",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "pt",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "ru",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "sv",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "th",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "tr",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "vi",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "raffle-ticket-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "random-coordinate-generator",
     language: "ar",
   },

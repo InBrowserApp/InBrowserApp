@@ -1,0 +1,20 @@
+{
+  "title": "Tiêu đề phiếu",
+  "defaultTitle": "Bốc thăm trúng thưởng",
+  "details": "Thông tin sự kiện (không bắt buộc)",
+  "example": "Thứ Bảy · 15 giờ · Nhà văn hóa",
+  "start": "Số bắt đầu",
+  "count": "Số lượng phiếu",
+  "paper": "Khổ giấy",
+  "preview": "Phiếu đầu tiên",
+  "name": "Họ tên",
+  "contact": "Liên hệ",
+  "range": "Dãy số phiếu",
+  "sheets": "Số tờ",
+  "print": "In hoặc lưu PDF",
+  "hint": "In ở tỷ lệ 100%, bỏ đầu trang và chân trang. Cắt theo nét liền và tách cuống phiếu theo nét đứt.",
+  "required": "Nhập tiêu đề phiếu.",
+  "long": "Rút ngắn dòng này để vừa với phiếu.",
+  "startError": "Nhập từ 1 đến 8 chữ số. Các số 0 ở đầu sẽ được giữ nguyên.",
+  "countError": "Nhập số nguyên từ 1 đến 300."
+}

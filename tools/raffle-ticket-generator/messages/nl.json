@@ -1,0 +1,20 @@
+{
+  "title": "Titel op het lootje",
+  "defaultTitle": "Verloting",
+  "details": "Extra informatie (optioneel)",
+  "example": "Zaterdag · 15.00 uur · Buurthuis",
+  "start": "Beginnummer",
+  "count": "Aantal lootjes",
+  "paper": "Papierformaat",
+  "preview": "Eerste lootje",
+  "name": "Naam",
+  "contact": "Contact",
+  "range": "Lotnummers",
+  "sheets": "Aantal vellen",
+  "print": "Printen of opslaan als pdf",
+  "hint": "Print op 100% zonder kop- of voetteksten. Knip langs de doorgetrokken lijnen en scheur de strookjes af langs de stippellijnen.",
+  "required": "Vul een titel voor het lootje in.",
+  "long": "Kort deze regel in zodat hij op het lootje past.",
+  "startError": "Gebruik 1 tot en met 8 cijfers. Voorloopnullen blijven behouden.",
+  "countError": "Vul een geheel getal van 1 tot en met 300 in."
+}

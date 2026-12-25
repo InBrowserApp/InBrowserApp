@@ -4253,6 +4253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "Tombolalose zum Ausdrucken erstellen",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "Zufallskoordinaten-Generator",
     slug: "random-coordinate-generator",
