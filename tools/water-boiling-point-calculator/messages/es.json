@@ -1,0 +1,22 @@
+{
+  "mode": "Calcular a partir de",
+  "altitude": "Altitud",
+  "pressure": "Presión atmosférica",
+  "height": "Altitud sobre el nivel del mar",
+  "local": "Presión absoluta local",
+  "unit": "Unidad de entrada",
+  "heightHint": "Introduce una altitud negativa para lugares bajo el nivel del mar. El tiempo puede cambiar la presión real.",
+  "pressureHint": "Usa la presión medida en tu ubicación. Las aplicaciones meteorológicas suelen ajustarla al nivel del mar.",
+  "range": "Introduce un valor en este intervalo",
+  "result": "Punto de ebullición del agua",
+  "estimated": "Presión atmosférica estimada",
+  "measured": "Presión atmosférica utilizada",
+  "difference": "Cambio respecto al nivel del mar",
+  "note": "Para agua pura en un recipiente abierto. La presión estándar al nivel del mar es 101,325 kPa.",
+  "empty": "Introduce un valor para ver el punto de ebullición.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

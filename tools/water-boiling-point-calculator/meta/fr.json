@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du point d’ébullition de l’eau",
+  "description": "Calculez la température d’ébullition de l’eau en °C et en °F selon l’altitude ou la pression locale. Comparez-la à celle du niveau de la mer."
+}

@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcolo del punto di ebollizione dell’acqua",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Calcolatore della lunghezza d’onda",
     slug: "wavelength-calculator",
   },

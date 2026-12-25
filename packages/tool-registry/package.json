@@ -1137,6 +1137,7 @@
     "@tool/waist-to-height-ratio-calculator": "workspace:*",
     "@tool/wallpaper-calculator": "workspace:*",
     "@tool/warc-viewer": "workspace:*",
+    "@tool/water-boiling-point-calculator": "workspace:*",
     "@tool/wavelength-calculator": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",
     "@tool/webcam-test": "workspace:*",

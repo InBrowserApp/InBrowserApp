@@ -1,0 +1,22 @@
+{
+  "mode": "Calcola da",
+  "altitude": "Altitudine",
+  "pressure": "Pressione atmosferica",
+  "height": "Altitudine sul livello del mare",
+  "local": "Pressione assoluta locale",
+  "unit": "Unità di input",
+  "heightHint": "Inserisci un’altitudine negativa sotto il livello del mare. Il meteo può modificare la pressione effettiva.",
+  "pressureHint": "Usa la pressione misurata sul posto. Le app meteo spesso la correggono al livello del mare.",
+  "range": "Inserisci un valore in questo intervallo",
+  "result": "Punto di ebollizione dell’acqua",
+  "estimated": "Pressione atmosferica stimata",
+  "measured": "Pressione atmosferica usata",
+  "difference": "Variazione dal livello del mare",
+  "note": "Per acqua pura in un recipiente aperto. La pressione standard al livello del mare è 101,325 kPa.",
+  "empty": "Inserisci un valore per vedere il punto di ebollizione.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

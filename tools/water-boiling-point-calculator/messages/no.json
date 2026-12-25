@@ -1,0 +1,22 @@
+{
+  "mode": "Beregn fra",
+  "altitude": "Høyde",
+  "pressure": "Lufttrykk",
+  "height": "Høyde over havet",
+  "local": "Lokalt absolutt trykk",
+  "unit": "Inndataenhet",
+  "heightHint": "Skriv inn negativ høyde for steder under havnivå. Været kan endre det faktiske trykket.",
+  "pressureHint": "Bruk trykket målt på stedet. Værapper justerer det ofte til havnivå.",
+  "range": "Skriv inn en verdi i dette området",
+  "result": "Vannets kokepunkt",
+  "estimated": "Anslått lufttrykk",
+  "measured": "Lufttrykk brukt",
+  "difference": "Endring fra havnivå",
+  "note": "For rent vann i en åpen beholder. Standardtrykk ved havnivå er 101,325 kPa.",
+  "empty": "Skriv inn en verdi.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

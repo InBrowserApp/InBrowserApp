@@ -1,0 +1,22 @@
+{
+  "mode": "Tính từ",
+  "altitude": "Độ cao",
+  "pressure": "Áp suất không khí",
+  "height": "Độ cao so với mực nước biển",
+  "local": "Áp suất tuyệt đối tại chỗ",
+  "unit": "Đơn vị nhập",
+  "heightHint": "Nhập độ cao âm cho nơi dưới mực nước biển. Thời tiết có thể làm thay đổi áp suất thực tế.",
+  "pressureHint": "Dùng áp suất đo tại vị trí của bạn. Ứng dụng thời tiết thường quy đổi về mực nước biển.",
+  "range": "Nhập giá trị trong khoảng này",
+  "result": "Điểm sôi của nước",
+  "estimated": "Áp suất không khí ước tính",
+  "measured": "Áp suất không khí được dùng",
+  "difference": "Chênh lệch so với mực nước biển",
+  "note": "Áp dụng cho nước tinh khiết trong bình hở. Áp suất tiêu chuẩn ở mực nước biển là 101,325 kPa.",
+  "empty": "Nhập giá trị để xem điểm sôi.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

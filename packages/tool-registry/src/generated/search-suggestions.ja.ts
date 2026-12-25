@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "水の沸点計算機",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "波長計算ツール",
     slug: "wavelength-calculator",
   },

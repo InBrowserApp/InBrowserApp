@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة درجة غليان الماء",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة الطول الموجي",
     slug: "wavelength-calculator",
   },

@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Suyun Kaynama Noktası Hesaplayıcı",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Dalga Boyu Hesaplama",
     slug: "wavelength-calculator",
   },

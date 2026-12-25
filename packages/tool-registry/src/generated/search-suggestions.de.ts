@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Siedepunkt von Wasser berechnen",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Wellenlängenrechner",
     slug: "wavelength-calculator",
   },

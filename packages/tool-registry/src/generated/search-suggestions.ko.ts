@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "물 끓는점 계산기",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "파장 계산기",
     slug: "wavelength-calculator",
   },

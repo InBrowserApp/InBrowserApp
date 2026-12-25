@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Water Boiling Point Calculator",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Wavelength Calculator",
     slug: "wavelength-calculator",
   },

@@ -1,0 +1,22 @@
+{
+  "mode": "Beräkna från",
+  "altitude": "Höjd",
+  "pressure": "Lufttryck",
+  "height": "Höjd över havet",
+  "local": "Lokalt absoluttryck",
+  "unit": "Indataenhet",
+  "heightHint": "Ange negativ höjd för platser under havsnivå. Vädret kan ändra det faktiska trycket.",
+  "pressureHint": "Använd trycket uppmätt på platsen. Väderappar räknar ofta om det till havsnivå.",
+  "range": "Ange ett värde inom detta intervall",
+  "result": "Vattnets kokpunkt",
+  "estimated": "Uppskattat lufttryck",
+  "measured": "Använt lufttryck",
+  "difference": "Skillnad från havsnivå",
+  "note": "För rent vatten i ett öppet kärl. Standardtrycket vid havsnivå är 101,325 kPa.",
+  "empty": "Ange ett värde.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

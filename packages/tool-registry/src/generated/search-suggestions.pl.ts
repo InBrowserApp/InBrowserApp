@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator temperatury wrzenia wody",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator długości fali",
     slug: "wavelength-calculator",
   },

@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kookpunt van water berekenen",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Golflengte berekenen",
     slug: "wavelength-calculator",
   },

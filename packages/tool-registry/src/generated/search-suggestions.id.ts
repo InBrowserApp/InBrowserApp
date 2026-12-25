@@ -5654,6 +5654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Titik Didih Air",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Panjang Gelombang",
     slug: "wavelength-calculator",
   },
