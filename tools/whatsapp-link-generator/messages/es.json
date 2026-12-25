@@ -1,0 +1,20 @@
+{
+  "phone": "Número de WhatsApp",
+  "hint": "Empieza con + o 00 seguido del prefijo del país. Puedes usar espacios, paréntesis y guiones.",
+  "invalid": "Revisa el prefijo del país y el número. Usa el formato internacional completo, por ejemplo +1 202 555 0123, sin extensión.",
+  "message": "Mensaje predefinido (opcional)",
+  "sample": "¡Hola! ¿Abren el sábado?",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "link": "Enlace de WhatsApp",
+  "empty": "Introduce un número de teléfono en formato internacional para generar el enlace y el código QR.",
+  "copy": "Copiar enlace",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar el enlace",
+  "open": "Abrir WhatsApp",
+  "qr": "Código QR de WhatsApp",
+  "download": "Descargar código QR (PNG)",
+  "tooLong": "Ya puedes copiar el enlace. Acorta el mensaje para que quepa en un código QR.",
+  "qrError": "No se pudo generar el código QR. Aún puedes copiar el enlace.",
+  "privacy": "Cualquiera que tenga el enlace o el código QR puede leer el número y el mensaje. Al abrir el chat, el mensaje no se envía automáticamente."
+}

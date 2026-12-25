@@ -5638,6 +5638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whatsapp-chat-viewer",
   },
   {
+    category: "web",
+    name: "WhatsApp 링크 생성기",
+    slug: "whatsapp-link-generator",
+  },
+  {
     category: "crypto",
     name: "Whirlpool 해시 텍스트 또는 파일",
     slug: "whirlpool-hash-text-or-file",

@@ -1,0 +1,20 @@
+{
+  "phone": "WhatsApp numarası",
+  "hint": "Önce + veya 00, ardından ülke kodunu girin. Boşluk, parantez ve kısa çizgi kullanabilirsiniz.",
+  "invalid": "Ülke kodunu ve numarayı kontrol edin. Numarayı +1 202 555 0123 örneğindeki gibi uluslararası biçimde, dahili numara eklemeden girin.",
+  "message": "Hazır mesaj (isteğe bağlı)",
+  "sample": "Merhaba! Cumartesi günü açık mısınız?",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "link": "WhatsApp bağlantısı",
+  "empty": "Bağlantınızı ve QR kodunuzu oluşturmak için telefon numaranızı uluslararası biçimde girin.",
+  "copy": "Bağlantıyı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız oldu",
+  "open": "WhatsApp’ı aç",
+  "qr": "WhatsApp QR kodu",
+  "download": "QR kodunu indir (PNG)",
+  "tooLong": "Bağlantıyı kopyalayabilirsiniz. QR koduna sığması için mesajı kısaltın.",
+  "qrError": "QR kodu oluşturulamadı. Bağlantıyı yine de kopyalayabilirsiniz.",
+  "privacy": "Bağlantıya veya QR koduna erişen herkes numarayı ve mesajı görebilir. Sohbet açıldığında mesaj otomatik olarak gönderilmez."
+}

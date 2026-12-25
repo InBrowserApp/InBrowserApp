@@ -5638,6 +5638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whatsapp-chat-viewer",
   },
   {
+    category: "web",
+    name: "Gerador de links do WhatsApp",
+    slug: "whatsapp-link-generator",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool de Texto ou Arquivo",
     slug: "whirlpool-hash-text-or-file",

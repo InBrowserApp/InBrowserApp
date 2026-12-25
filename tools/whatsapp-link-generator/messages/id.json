@@ -1,0 +1,20 @@
+{
+  "phone": "Nomor WhatsApp",
+  "hint": "Awali dengan + atau 00, lalu masukkan kode negara. Anda boleh menggunakan spasi, tanda kurung, dan tanda hubung.",
+  "invalid": "Periksa kode negara dan nomor telepon. Gunakan format internasional lengkap, misalnya +1 202 555 0123, tanpa nomor ekstensi.",
+  "message": "Draf pesan (opsional)",
+  "sample": "Halo! Apakah hari Sabtu buka?",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "link": "Link WhatsApp",
+  "empty": "Masukkan nomor telepon dalam format internasional untuk membuat link dan kode QR.",
+  "copy": "Salin link",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "open": "Buka WhatsApp",
+  "qr": "Kode QR WhatsApp",
+  "download": "Unduh kode QR (PNG)",
+  "tooLong": "Link sudah bisa disalin. Persingkat pesan agar muat dalam kode QR.",
+  "qrError": "Gagal membuat kode QR. Anda tetap bisa menyalin link.",
+  "privacy": "Siapa pun yang memiliki link atau kode QR dapat melihat nomor dan membaca pesan. Pesan tidak otomatis terkirim saat chat dibuka."
+}

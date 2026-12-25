@@ -103686,6 +103686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "whatsapp-link-generator",
+    language: "ar",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "de",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "en",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "es",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "fr",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "he",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "hi",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "id",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "it",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "ja",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "ko",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "ms",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "nl",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "no",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "pl",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "pt",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "ru",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "sv",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "th",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "tr",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "vi",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "whatsapp-link-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     language: "ar",
   },

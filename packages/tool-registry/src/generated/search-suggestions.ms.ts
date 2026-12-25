@@ -5638,6 +5638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whatsapp-chat-viewer",
   },
   {
+    category: "web",
+    name: "Penjana Pautan WhatsApp",
+    slug: "whatsapp-link-generator",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool Teks atau Fail",
     slug: "whirlpool-hash-text-or-file",

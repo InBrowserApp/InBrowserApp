@@ -1,0 +1,20 @@
+{
+  "phone": "WhatsApp-Nummer",
+  "hint": "Beginne mit + oder 00 und der Ländervorwahl. Leerzeichen, Klammern und Bindestriche sind erlaubt.",
+  "invalid": "Prüfe die Ländervorwahl und die Rufnummer. Gib die vollständige Nummer im internationalen Format ohne Durchwahl ein, zum Beispiel +1 202 555 0123.",
+  "message": "Vorausgefüllte Nachricht (optional)",
+  "sample": "Hallo! Habt ihr am Samstag geöffnet?",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "link": "WhatsApp-Link",
+  "empty": "Gib eine Telefonnummer im internationalen Format ein, um deinen Link und QR-Code zu erstellen.",
+  "copy": "Link kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "open": "WhatsApp öffnen",
+  "qr": "WhatsApp-QR-Code",
+  "download": "QR-Code herunterladen (PNG)",
+  "tooLong": "Du kannst den Link bereits kopieren. Kürze die Nachricht, damit der Link in einen QR-Code passt.",
+  "qrError": "Der QR-Code konnte nicht erstellt werden. Du kannst den Link trotzdem kopieren.",
+  "privacy": "Wer den Link oder QR-Code hat, kann die Nummer und die Nachricht lesen. Beim Öffnen des Chats wird die Nachricht noch nicht gesendet."
+}

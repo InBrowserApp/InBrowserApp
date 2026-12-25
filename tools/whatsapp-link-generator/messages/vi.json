@@ -1,0 +1,20 @@
+{
+  "phone": "Số điện thoại WhatsApp",
+  "hint": "Bắt đầu bằng + hoặc 00, sau đó nhập mã quốc gia. Bạn có thể dùng dấu cách, dấu ngoặc đơn và dấu gạch nối.",
+  "invalid": "Kiểm tra mã quốc gia và số điện thoại. Nhập đầy đủ số theo định dạng quốc tế, ví dụ +1 202 555 0123, không kèm số máy lẻ.",
+  "message": "Tin nhắn điền sẵn (không bắt buộc)",
+  "sample": "Chào bạn! Thứ Bảy cửa hàng có mở cửa không?",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "link": "Liên kết WhatsApp",
+  "empty": "Nhập số điện thoại theo định dạng quốc tế để tạo liên kết và mã QR.",
+  "copy": "Sao chép liên kết",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "open": "Mở WhatsApp",
+  "qr": "Mã QR WhatsApp",
+  "download": "Tải mã QR xuống (PNG)",
+  "tooLong": "Bạn có thể sao chép liên kết ngay. Hãy rút ngắn tin nhắn để tạo được mã QR.",
+  "qrError": "Không thể tạo mã QR. Bạn vẫn có thể sao chép liên kết.",
+  "privacy": "Bất kỳ ai có liên kết hoặc mã QR đều có thể xem số điện thoại và nội dung tin nhắn. Tin nhắn sẽ không tự động gửi khi mở cuộc trò chuyện."
+}

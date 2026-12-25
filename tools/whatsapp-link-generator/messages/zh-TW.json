@@ -1,0 +1,20 @@
+{
+  "phone": "WhatsApp 電話號碼",
+  "hint": "請以 + 或 00 開頭，再輸入國碼和電話號碼。可包含空格、括號和連字號。",
+  "invalid": "請檢查國碼和電話號碼。請使用完整的國際格式，例如 +1 202 555 0123，不要加上分機號碼。",
+  "message": "預填訊息（選填）",
+  "sample": "您好！請問週六有營業嗎？",
+  "example": "試用範例",
+  "clear": "清除",
+  "link": "WhatsApp 連結",
+  "empty": "輸入國際格式的電話號碼，即可產生連結和 QR Code。",
+  "copy": "複製連結",
+  "copied": "已複製",
+  "failed": "無法複製",
+  "open": "開啟 WhatsApp",
+  "qr": "WhatsApp QR Code",
+  "download": "下載 QR Code（PNG）",
+  "tooLong": "連結已可複製。若要產生 QR Code，請縮短訊息。",
+  "qrError": "無法產生 QR Code。你仍可複製連結。",
+  "privacy": "任何取得連結或 QR Code 的人都能看到電話號碼和訊息。開啟對話時不會自動傳送訊息。"
+}

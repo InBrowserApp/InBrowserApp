@@ -1,0 +1,20 @@
+{
+  "phone": "WhatsApp-nummer",
+  "hint": "Start med + eller 00 etterfulgt av landskoden. Du kan bruke mellomrom, parenteser og bindestreker.",
+  "invalid": "Sjekk landskoden og telefonnummeret. Bruk hele nummeret i internasjonalt format, for eksempel +1 202 555 0123, uten internnummer.",
+  "message": "Forhåndsutfylt melding (valgfritt)",
+  "sample": "Hei! Har dere åpent på lørdag?",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "link": "WhatsApp-lenke",
+  "empty": "Skriv inn et telefonnummer i internasjonalt format for å lage lenken og QR-koden.",
+  "copy": "Kopier lenken",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere lenken",
+  "open": "Åpne WhatsApp",
+  "qr": "QR-kode for WhatsApp",
+  "download": "Last ned QR-koden (PNG)",
+  "tooLong": "Lenken er klar til å kopieres. Forkort meldingen slik at den får plass i en QR-kode.",
+  "qrError": "Kunne ikke lage QR-koden. Du kan fortsatt kopiere lenken.",
+  "privacy": "Alle som har lenken eller QR-koden, kan lese nummeret og meldingen. Meldingen sendes ikke når du åpner chatten."
+}

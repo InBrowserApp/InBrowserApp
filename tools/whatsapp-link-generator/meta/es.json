@@ -1,0 +1,4 @@
+{
+  "name": "Generador de enlaces de WhatsApp",
+  "description": "Crea un enlace directo de wa.me y un código QR para tu número de WhatsApp. Añade un mensaje predefinido si quieres, copia el enlace del chat o descarga el código QR en PNG para imprimirlo."
+}
