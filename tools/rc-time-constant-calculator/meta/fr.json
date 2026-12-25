@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de constante de temps RC",
+  "description": "Calculez la constante de temps RC et la durée de charge ou décharge d’un condensateur. Tracez la tension et trouvez le temps pour atteindre un seuil."
+}

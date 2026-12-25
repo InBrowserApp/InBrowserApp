@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de constante de tiempo RC",
+  "description": "Calcula la constante de tiempo RC y el tiempo de carga o descarga del condensador. Grafica el voltaje y encuentra cuándo alcanza un umbral."
+}

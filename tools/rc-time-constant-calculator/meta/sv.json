@@ -1,0 +1,4 @@
+{
+  "name": "RC-tidskonstantkalkylator",
+  "description": "Beräkna RC-tidskonstant och laddnings- eller urladdningstid för en kondensator. Se spänningskurva och tröskeltid."
+}

@@ -911,6 +911,7 @@
     "@tool/ratio-calculator": "workspace:*",
     "@tool/ray-optics-simulator": "workspace:*",
     "@tool/rc-rlc-bode-plot": "workspace:*",
+    "@tool/rc-time-constant-calculator": "workspace:*",
     "@tool/reaction-time-test": "workspace:*",
     "@tool/reading-speed-test": "workspace:*",
     "@tool/recipe-scaler": "workspace:*",

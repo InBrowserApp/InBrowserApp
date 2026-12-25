@@ -83170,6 +83170,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rc-time-constant-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "de",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "en",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "es",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "he",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "id",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "it",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "no",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "th",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rc-time-constant-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "reaction-time-test",
     language: "ar",
   },

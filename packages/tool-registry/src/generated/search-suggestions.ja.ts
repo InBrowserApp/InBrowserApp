@@ -4523,6 +4523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
+    category: "science",
+    name: "RC時定数計算機",
+    slug: "rc-time-constant-calculator",
+  },
+  {
     category: "games",
     name: "反応速度テスト",
     slug: "reaction-time-test",

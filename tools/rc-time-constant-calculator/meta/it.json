@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatrice costante di tempo RC",
+  "description": "Calcola la costante di tempo RC e il tempo di carica o scarica del condensatore. Visualizza la curva di tensione e il tempo per raggiungere una soglia."
+}

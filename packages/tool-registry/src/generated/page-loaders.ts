@@ -1125,6 +1125,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ratio-calculator": () => import("@tool/ratio-calculator/page"),
   "ray-optics-simulator": () => import("@tool/ray-optics-simulator/page"),
   "rc-rlc-bode-plot": () => import("@tool/rc-rlc-bode-plot/page"),
+  "rc-time-constant-calculator": () =>
+    import("@tool/rc-time-constant-calculator/page"),
   "reaction-time-test": () => import("@tool/reaction-time-test/page"),
   "reading-speed-test": () => import("@tool/reading-speed-test/page"),
   "recipe-scaler": () => import("@tool/recipe-scaler/page"),
