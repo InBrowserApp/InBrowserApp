@@ -1,6 +1,6 @@
 {
   "source": "Kolumny lub odwołania do komórek",
-  "hint": "Oddziel wartości spacjami, przecinkami, średnikami lub znakami nowej linii.",
+  "hint": "Oddziel wartości spacjami, przecinkami, średnikami lub znakami nowej linii. Puste wiersze i komórki są pomijane.",
   "example": "Wypróbuj przykład",
   "clear": "Wyczyść",
   "letters": "Litery kolumn",
@@ -12,6 +12,5 @@
   "invalid": "Użyj liter od A do XFD, liczb od 1 do 16384 lub poprawnego odwołania do komórki w stylu A1.",
   "position": "Nieprawidłowa wartość",
   "large": "Możesz podać do 16384 wartości i 262144 znaków.",
-  "empty": "Wklej oznaczenia kolumn powyżej, aby zobaczyć wyniki.",
   "count": "Kolumny"
 }

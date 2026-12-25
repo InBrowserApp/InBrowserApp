@@ -30,11 +30,10 @@ export function convert(source: string) {
     .replace(/[٠-٩۰-۹०-९๐-๙]/g, (digit) =>
       String("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙".indexOf(digit) % 10)
     )
-    .split(/[\s,;،؛、]+/, maxColumn + 2)
-    .filter(Boolean)
-  if (tokens.length > maxColumn) return { error: "large" } as const
+    .matchAll(/[^\s,;،؛、]+/g)
   const numbers: number[] = []
-  for (const token of tokens) {
+  for (const [token] of tokens) {
+    if (numbers.length === maxColumn) return { error: "large" } as const
     const value = numberOf(token)
     if (!value || value > maxColumn)
       return { error: "invalid", position: numbers.length + 1, token } as const

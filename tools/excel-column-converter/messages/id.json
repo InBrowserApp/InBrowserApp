@@ -1,6 +1,6 @@
 {
   "source": "Kolom atau referensi sel",
-  "hint": "Pisahkan entri dengan spasi, koma, titik koma, atau baris baru.",
+  "hint": "Pisahkan entri dengan spasi, koma, titik koma, atau baris baru. Baris dan sel kosong dilewati.",
   "example": "Coba contoh",
   "clear": "Hapus",
   "letters": "Huruf kolom",
@@ -12,6 +12,5 @@
   "invalid": "Gunakan A hingga XFD, 1 hingga 16384, atau referensi sel A1 yang valid.",
   "position": "Entri tidak valid",
   "large": "Gunakan hingga 16384 entri dan 262144 karakter.",
-  "empty": "Tempel kolom di atas untuk melihat hasilnya.",
   "count": "Kolom"
 }

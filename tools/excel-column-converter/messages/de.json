@@ -1,6 +1,6 @@
 {
   "source": "Spalten oder Zellbezüge",
-  "hint": "Einträge durch Leerzeichen, Kommas, Semikolons oder Zeilenumbrüche trennen.",
+  "hint": "Einträge durch Leerzeichen, Kommas, Semikolons oder Zeilenumbrüche trennen. Leere Zeilen und Zellen werden übersprungen.",
   "example": "Beispiel verwenden",
   "clear": "Leeren",
   "letters": "Buchstaben",
@@ -12,6 +12,5 @@
   "invalid": "A bis XFD, 1 bis 16384 oder einen gültigen A1-Zellbezug verwenden.",
   "position": "Ungültiger Eintrag",
   "large": "Bis zu 16384 Einträge und 262144 Zeichen verwenden.",
-  "empty": "Spalten oben einfügen, um die Ergebnisse zu sehen.",
   "count": "Spalten"
 }

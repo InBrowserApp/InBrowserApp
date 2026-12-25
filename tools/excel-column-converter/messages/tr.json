@@ -1,6 +1,6 @@
 {
   "source": "Sütunlar veya hücre başvuruları",
-  "hint": "Girdileri boşluk, virgül, noktalı virgül veya satır sonuyla ayırın.",
+  "hint": "Girdileri boşluk, virgül, noktalı virgül veya satır sonuyla ayırın. Boş satırlar ve hücreler atlanır.",
   "example": "Örneği dene",
   "clear": "Temizle",
   "letters": "Sütun harfleri",
@@ -12,6 +12,5 @@
   "invalid": "A ile XFD arasında harfler, 1 ile 16384 arasında sayı veya geçerli bir A1 hücre başvurusu kullanın.",
   "position": "Geçersiz girdi",
   "large": "En fazla 16384 girdi ve 262144 karakter kullanın.",
-  "empty": "Sonuçları görmek için yukarıya sütunları yapıştırın.",
   "count": "Sütunlar"
 }

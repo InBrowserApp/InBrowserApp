@@ -1,6 +1,6 @@
 {
   "source": "Colunas ou referências de células",
-  "hint": "Separe as entradas com espaços, vírgulas, pontos e vírgulas ou quebras de linha.",
+  "hint": "Separe as entradas com espaços, vírgulas, pontos e vírgulas ou quebras de linha. Linhas e células vazias são ignoradas.",
   "example": "Testar exemplo",
   "clear": "Limpar",
   "letters": "Letras das colunas",
@@ -12,6 +12,5 @@
   "invalid": "Use A a XFD, 1 a 16384 ou uma referência de célula A1 válida.",
   "position": "Entrada inválida",
   "large": "Use até 16384 entradas e 262144 caracteres.",
-  "empty": "Cole colunas acima para ver os resultados.",
   "count": "Colunas"
 }

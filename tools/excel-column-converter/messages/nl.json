@@ -1,6 +1,6 @@
 {
   "source": "Kolommen of celverwijzingen",
-  "hint": "Scheid items met spaties, komma’s, puntkomma’s of regeleinden.",
+  "hint": "Scheid items met spaties, komma’s, puntkomma’s of regeleinden. Lege regels en cellen worden overgeslagen.",
   "example": "Voorbeeld proberen",
   "clear": "Wissen",
   "letters": "Letters",
@@ -12,6 +12,5 @@
   "invalid": "Gebruik A tot en met XFD, 1 tot en met 16384 of een geldige A1-celverwijzing.",
   "position": "Ongeldig item",
   "large": "Gebruik maximaal 16384 items en 262144 tekens.",
-  "empty": "Plak hierboven kolommen om de resultaten te zien.",
   "count": "Kolommen"
 }

@@ -13,6 +13,7 @@ test("maps mixed references without sorting or deduplicating", () => {
   })
   expect(convert("ＢＣ７，٢٧؛۲۷、२७ ๒๗").letters).toBe("BC\nAA\nAA\nAA\nAA")
   expect(convert(" \n,;").count).toBe(0)
+  expect(convert("A\n\nC\t\tD").numbers).toBe("1\n3\n4")
 })
 test("round trips every worksheet column including the Z and ZZ transitions", () => {
   const input = Array.from({ length: 16384 }, (_, i) => i + 1).join("\n")
@@ -54,5 +55,5 @@ test("removes stale outputs on invalid input and restores focus on clear", () =>
   expect(screen.queryByRole("button", { name: copy })).toBeNull()
   fireEvent.click(screen.getByRole("button", { name: m.clear }))
   expect(document.activeElement).toBe(input)
-  expect(screen.getByText(m.empty)).toBeTruthy()
+  expect(input).toHaveProperty("value", "")
 })

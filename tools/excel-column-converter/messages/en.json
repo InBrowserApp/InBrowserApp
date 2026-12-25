@@ -1,6 +1,6 @@
 {
   "source": "Columns or cell references",
-  "hint": "Separate entries with spaces, commas, semicolons or line breaks.",
+  "hint": "Separate entries with spaces, commas, semicolons or line breaks. Empty lines and cells are skipped.",
   "example": "Try example",
   "clear": "Clear",
   "letters": "Column letters",
@@ -12,6 +12,5 @@
   "invalid": "Use A to XFD, 1 to 16384 or a valid A1 cell reference.",
   "position": "Invalid entry",
   "large": "Use up to 16384 entries and 262144 characters.",
-  "empty": "Paste columns above to see the results.",
   "count": "Columns"
 }

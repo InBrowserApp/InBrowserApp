@@ -1,6 +1,6 @@
 {
   "source": "Kolonner eller cellereferanser",
-  "hint": "Skill oppføringene med mellomrom, komma, semikolon eller linjeskift.",
+  "hint": "Skill oppføringene med mellomrom, komma, semikolon eller linjeskift. Tomme linjer og celler hoppes over.",
   "example": "Prøv eksempel",
   "clear": "Tøm",
   "letters": "Bokstaver",
@@ -12,6 +12,5 @@
   "invalid": "Bruk A til XFD, 1 til 16384 eller en gyldig A1-cellereferanse.",
   "position": "Ugyldig oppføring",
   "large": "Bruk opptil 16384 oppføringer og 262144 tegn.",
-  "empty": "Lim inn kolonner ovenfor for å se resultatene.",
   "count": "Kolonner"
 }

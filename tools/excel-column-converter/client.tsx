@@ -118,16 +118,7 @@ export default function ExcelColumnConverter({
             ))}
           </div>
         </div>
-      ) : (
-        !output.error && (
-          <p
-            role="status"
-            className="rounded-xl border border-dashed p-5 text-center text-sm text-muted-foreground"
-          >
-            {m.empty}
-          </p>
-        )
-      )}
+      ) : null}
     </div>
   )
 }
