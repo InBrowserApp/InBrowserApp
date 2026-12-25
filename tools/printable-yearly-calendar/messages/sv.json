@@ -1,0 +1,11 @@
+{
+  "year": "Startår",
+  "month": "Startmånad",
+  "start": "Veckan börjar på",
+  "paper": "Pappersstorlek",
+  "previous": "Föregående år",
+  "next": "Nästa år",
+  "today": "Detta år",
+  "print": "Skriv ut eller spara PDF",
+  "invalid": "Ange ett startår från 1 till 9998."
+}

@@ -4193,6 +4193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "time",
+    name: "Jahreskalender zum Ausdrucken",
+    slug: "printable-yearly-calendar",
+  },
+  {
     category: "pdf",
     name: "Generator für Druckertestseiten",
     slug: "printer-test-page-generator",

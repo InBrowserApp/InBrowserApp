@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./month": "./src/month.ts",
     "./time-zone": "./src/time-zone.ts"
   },
   "devDependencies": {

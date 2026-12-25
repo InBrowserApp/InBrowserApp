@@ -1,0 +1,11 @@
+{
+  "year": "Başlangıç yılı",
+  "month": "Başlangıç ayı",
+  "start": "Hafta başlangıcı",
+  "paper": "Kâğıt boyutu",
+  "previous": "Önceki yıl",
+  "next": "Sonraki yıl",
+  "today": "Bu yıl",
+  "print": "Yazdır veya PDF kaydet",
+  "invalid": "1 ile 9998 arasında bir başlangıç yılı girin."
+}

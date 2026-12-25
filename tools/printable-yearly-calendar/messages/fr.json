@@ -1,0 +1,11 @@
+{
+  "year": "Année de départ",
+  "month": "Mois de départ",
+  "start": "Début de semaine",
+  "paper": "Format du papier",
+  "previous": "Année précédente",
+  "next": "Année suivante",
+  "today": "Cette année",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Saisissez une année de départ de 1 à 9998."
+}

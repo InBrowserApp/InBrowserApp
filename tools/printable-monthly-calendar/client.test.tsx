@@ -2,7 +2,7 @@ import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Calendar from "./client"
-import { calendar, names, parseYear } from "./core/month"
+import { calendar, names, parseYear } from "@workspace/calendar-date/month"
 import m from "./messages/en.json"
 afterEach(() => {
   cleanup()

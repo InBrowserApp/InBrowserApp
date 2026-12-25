@@ -3,7 +3,7 @@ import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ChevronLeft, ChevronRight, Printer } from "@workspace/ui/icons"
-import { calendar, names, parseYear } from "./core/month"
+import { calendar, names, parseYear } from "@workspace/calendar-date/month"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english

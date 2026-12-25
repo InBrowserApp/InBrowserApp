@@ -4193,6 +4193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "time",
+    name: "Lịch năm có thể in",
+    slug: "printable-yearly-calendar",
+  },
+  {
     category: "pdf",
     name: "Tạo trang kiểm tra máy in",
     slug: "printer-test-page-generator",

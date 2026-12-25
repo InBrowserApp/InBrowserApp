@@ -1,0 +1,11 @@
+{
+  "year": "Startjahr",
+  "month": "Startmonat",
+  "start": "Wochenbeginn",
+  "paper": "Papierformat",
+  "previous": "Vorheriges Jahr",
+  "next": "Nächstes Jahr",
+  "today": "Dieses Jahr",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Gib ein Startjahr von 1 bis 9998 ein."
+}
