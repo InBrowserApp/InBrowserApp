@@ -28,7 +28,8 @@ function parse(raw: string, lang: string) {
 }
 export function calculate(text: string, lang: string) {
   if (text.length > 100000) return { kind: "limit" } as const
-  const rows: { line: number; stats: ReturnType<typeof metrics> }[] = []
+  const rows: { line: number; stats: Metrics }[] = []
+  let columns: number | undefined
   let spend = new D(0),
     clicks = new D(0),
     conversions: Decimal | null = null
@@ -37,11 +38,9 @@ export function calculate(text: string, lang: string) {
     if (rows.length === 1000) return { kind: "limit" } as const
     const line = i + 1
     const cells = row.includes("\t") ? row.split("\t") : row.trim().split(/ +/)
+    columns ??= cells.length
     const invalid = { kind: "invalid", line } as const
-    if (
-      (cells.length !== 2 && cells.length !== 3) ||
-      (rows.length > 0 && (cells.length === 3) !== (conversions !== null))
-    )
+    if ((cells.length !== 2 && cells.length !== 3) || cells.length !== columns)
       return invalid
     const cost = parse(cells[0]!, lang),
       count = parse(cells[1]!, lang),

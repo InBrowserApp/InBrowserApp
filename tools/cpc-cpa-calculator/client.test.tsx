@@ -77,6 +77,19 @@ test("copies weighted campaign results and resets the input", async () => {
   fireEvent.click(button(m.copy))
   expect(writeText).toHaveBeenLastCalledWith(expect.stringContaining("—\t—"))
 })
+test("preserves large costs in both the summary and clipboard", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByRole("textbox"), {
+    target: { value: "1234567.89 1 1" },
+  })
+  expect(screen.getAllByText("1,234,567.89")).toHaveLength(3)
+  fireEvent.click(button(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("1,234,567.89\t1,234,567.89\t100%")
+  )
+})
 test("removes stale totals and reports the original line", () => {
   render(<Calculator lang="en" messages={m} />)
   const input = screen.getByRole("textbox")

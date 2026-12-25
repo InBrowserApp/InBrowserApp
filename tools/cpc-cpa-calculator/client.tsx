@@ -50,8 +50,11 @@ export default function CpcCpaCalculator({
     m.rate,
   ]
   function format({ spend, clicks, conversions, cpc, cpa, rate }: Metrics) {
+    // Keep six decimal places for large amounts and eight significant digits for small ones.
     const price = (n: typeof cpc) =>
-      n ? formatMoney(n.toSignificantDigits(8).toFixed()) : "—"
+      n
+        ? formatMoney(n.toSignificantDigits(Math.max(8, n.e + 7)).toFixed())
+        : "—"
     return [
       formatMoney(spend.toFixed()),
       formatCount(clicks.toFixed()),
@@ -67,6 +70,7 @@ export default function CpcCpaCalculator({
       formatCount(line),
       ...format(stats),
     ]) ?? []
+  const missingTotal = totals.includes("—")
   function copy() {
     const rows = [headers, ...breakdown]
     if (breakdown.length > 1) rows.push([m.total, ...totals])
@@ -159,7 +163,7 @@ export default function CpcCpaCalculator({
             )
           )}
         </dl>
-        {breakdown.some((row) => row.includes("—")) && (
+        {result && missingTotal && (
           <p className="text-sm text-muted-foreground">{m.undefined}</p>
         )}
       </div>
@@ -174,6 +178,11 @@ export default function CpcCpaCalculator({
           <table className="w-full text-end text-sm whitespace-nowrap tabular-nums">
             <caption className="p-3 text-start font-medium">
               {m.breakdown}
+              {!missingTotal && breakdown.some((row) => row.includes("—")) && (
+                <span className="block font-normal text-muted-foreground">
+                  {m.undefined}
+                </span>
+              )}
             </caption>
             <thead className="sticky top-0 bg-muted">
               <tr>
