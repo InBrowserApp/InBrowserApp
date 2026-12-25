@@ -32478,6 +32478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fence-post-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "de",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "en",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "es",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "he",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "id",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "it",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "no",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "th",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fence-post-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "file-checksum-verifier",
     language: "ar",
   },

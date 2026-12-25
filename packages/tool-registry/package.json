@@ -360,6 +360,7 @@
     "@tool/fb2-to-pdf-converter": "workspace:*",
     "@tool/fbx-viewer": "workspace:*",
     "@tool/feet-and-inches-calculator": "workspace:*",
+    "@tool/fence-post-calculator": "workspace:*",
     "@tool/file-checksum-verifier": "workspace:*",
     "@tool/file-list-generator": "workspace:*",
     "@tool/file-splitter-joiner": "workspace:*",

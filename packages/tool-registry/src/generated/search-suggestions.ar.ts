@@ -1768,6 +1768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة أعمدة السياج",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "التحقق من المجموع الاختباري للملف",
     slug: "file-checksum-verifier",

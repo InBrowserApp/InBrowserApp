@@ -1,0 +1,4 @@
+{
+  "name": "Zaunpfosten-Rechner",
+  "description": "Berechne die Anzahl der Zaunpfosten und den gleichmäßigen Pfostenabstand für jeden Abschnitt. Erhalte die Positionen auch für Ecken und geschlossene Zäune."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo dei pali per recinzione",
+  "description": "Calcola quanti pali servono per la recinzione e a quale distanza posarli. Trova l’interasse e le posizioni per ogni tratto, anche con angoli e perimetri chiusi."
+}

@@ -1768,6 +1768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna antal stängselstolpar",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "Verifiera filens kontrollsumma",
     slug: "file-checksum-verifier",
