@@ -26833,6 +26833,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["craft-pattern-design"],
   },
   {
+    slug: "crosswind-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "crosswind calculator",
+      "headwind",
+      "tailwind",
+      "wind components",
+      "runway heading",
+      "wind direction",
+      "knots",
+      "aviation",
+      "wind triangle",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرياح الجانبية",
+        description:
+          "احسب مركبات الرياح الجانبية والمعاكسة أو الخلفية من الاتجاه واتجاه الرياح وسرعتها، وقارن الاتجاه المعاكس.",
+      },
+      de: {
+        name: "Seitenwind-Rechner",
+        description:
+          "Berechne Seiten-, Gegen- und Rückenwind aus Kurs, Windrichtung und Geschwindigkeit und vergleiche den Gegenkurs.",
+      },
+      en: {
+        name: "Crosswind Calculator",
+        description:
+          "Calculate crosswind, headwind or tailwind from heading, wind direction and speed. See which side the wind comes from and compare the opposite heading.",
+      },
+      es: {
+        name: "Calculadora de viento cruzado",
+        description:
+          "Calcula viento cruzado, de cara o de cola según rumbo, dirección y velocidad del viento. Consulta el lado de procedencia y compara el rumbo opuesto.",
+      },
+      fr: {
+        name: "Calculatrice de vent de travers",
+        description:
+          "Calculez le vent de travers, de face ou arrière selon le cap, la direction et la vitesse du vent. Consultez son côté d’origine et comparez le cap opposé.",
+      },
+      he: {
+        name: "מחשבון רוח צד",
+        description:
+          "חשבו רכיבי רוח צד, רוח אף או רוח גב מכיוון התנועה, כיוון הרוח ומהירותה והשוו לכיוון הנגדי.",
+      },
+      hi: {
+        name: "क्रॉसविंड कैलकुलेटर",
+        description:
+          "दिशा और हवा की दिशा व गति से पार्श्व, सामने या पीछे की हवा के घटक निकालें और विपरीत दिशा से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Angin Silang",
+        description:
+          "Hitung komponen angin silang, depan, atau belakang dari haluan, arah dan kecepatan angin. Bandingkan haluan berlawanan.",
+      },
+      it: {
+        name: "Calcolatrice vento al traverso",
+        description:
+          "Calcola vento al traverso, frontale o in coda da prora, direzione e velocità del vento. Vedi da quale lato proviene e confronta la prora opposta.",
+      },
+      ja: {
+        name: "横風計算機",
+        description:
+          "機首方位、風向と風速から横風、向かい風、追い風を計算。風が来る側を確認し、反対方位と比較できます。",
+      },
+      ko: {
+        name: "측풍 계산기",
+        description:
+          "기수 방향, 풍향과 풍속으로 측풍, 맞바람 또는 뒷바람을 계산합니다. 바람이 오는 쪽을 확인하고 반대 방향과 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Angin Lintang",
+        description:
+          "Kira komponen angin lintang, hadapan atau belakang daripada haluan, arah dan kelajuan angin. Bandingkan haluan bertentangan.",
+      },
+      nl: {
+        name: "Zijwindcalculator",
+        description:
+          "Bereken zijwind, tegenwind of rugwind uit koers, windrichting en snelheid en vergelijk de tegengestelde koers.",
+      },
+      no: {
+        name: "Sidevindskalkulator",
+        description:
+          "Beregn sidevind, motvind eller medvind fra kurs, vindretning og vindstyrke, og sammenlign motsatt kurs.",
+      },
+      pl: {
+        name: "Kalkulator wiatru bocznego",
+        description:
+          "Oblicz wiatr boczny, czołowy lub tylny z kursu, kierunku i prędkości wiatru oraz porównaj kurs przeciwny.",
+      },
+      pt: {
+        name: "Calculadora de vento cruzado",
+        description:
+          "Calcule vento cruzado, de proa ou de cauda pela proa, direção e velocidade do vento. Veja de qual lado ele vem e compare a proa oposta.",
+      },
+      ru: {
+        name: "Калькулятор бокового ветра",
+        description:
+          "Рассчитайте боковой, встречный или попутный ветер по курсу, направлению и скорости ветра и сравните обратный курс.",
+      },
+      sv: {
+        name: "Sidvindskalkylator",
+        description:
+          "Beräkna sidvind, motvind eller medvind från kurs, vindriktning och vindhastighet och jämför motsatt kurs.",
+      },
+      th: {
+        name: "เครื่องคำนวณลมขวาง",
+        description:
+          "คำนวณลมขวาง ลมปะทะ หรือแรงลมส่งจากทิศหัวเครื่องบิน ทิศทางลมและความเร็วลม ดูว่าลมมาจากด้านใดและเปรียบเทียบทิศตรงข้าม",
+      },
+      tr: {
+        name: "Yan Rüzgâr Hesaplayıcı",
+        description:
+          "Baş, rüzgâr yönü ve hızından yan, karşı veya arka rüzgârı hesaplayın. Rüzgârın geldiği tarafı görün ve ters başla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính gió ngang",
+        description:
+          "Tính thành phần gió ngang, gió ngược hoặc gió xuôi từ hướng bay, hướng gió và tốc độ gió. Xem gió đến từ phía nào và so sánh hướng ngược lại.",
+      },
+      "zh-CN": {
+        name: "侧风计算器",
+        description:
+          "根据航向、风向和风速计算侧风、逆风或顺风，查看风来自哪一侧并比较相反航向。",
+      },
+      "zh-TW": {
+        name: "側風計算機",
+        description:
+          "根據航向、風向和風速計算側風、逆風或順風，查看風來自哪一側並比較相反航向。",
+      },
+    },
+    relatedTools: [
+      "vector-calculator",
+      "unit-converter",
+      "wind-chill-calculator",
+    ],
+  },
+  {
     slug: "crossword-maker",
     category: "games",
     secondaryCategories: ["pdf"],
@@ -175830,6 +175968,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["craft-pattern-design"],
+  },
+  "crosswind-calculator": {
+    slug: "crosswind-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "crosswind calculator",
+      "headwind",
+      "tailwind",
+      "wind components",
+      "runway heading",
+      "wind direction",
+      "knots",
+      "aviation",
+      "wind triangle",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرياح الجانبية",
+        description:
+          "احسب مركبات الرياح الجانبية والمعاكسة أو الخلفية من الاتجاه واتجاه الرياح وسرعتها، وقارن الاتجاه المعاكس.",
+      },
+      de: {
+        name: "Seitenwind-Rechner",
+        description:
+          "Berechne Seiten-, Gegen- und Rückenwind aus Kurs, Windrichtung und Geschwindigkeit und vergleiche den Gegenkurs.",
+      },
+      en: {
+        name: "Crosswind Calculator",
+        description:
+          "Calculate crosswind, headwind or tailwind from heading, wind direction and speed. See which side the wind comes from and compare the opposite heading.",
+      },
+      es: {
+        name: "Calculadora de viento cruzado",
+        description:
+          "Calcula viento cruzado, de cara o de cola según rumbo, dirección y velocidad del viento. Consulta el lado de procedencia y compara el rumbo opuesto.",
+      },
+      fr: {
+        name: "Calculatrice de vent de travers",
+        description:
+          "Calculez le vent de travers, de face ou arrière selon le cap, la direction et la vitesse du vent. Consultez son côté d’origine et comparez le cap opposé.",
+      },
+      he: {
+        name: "מחשבון רוח צד",
+        description:
+          "חשבו רכיבי רוח צד, רוח אף או רוח גב מכיוון התנועה, כיוון הרוח ומהירותה והשוו לכיוון הנגדי.",
+      },
+      hi: {
+        name: "क्रॉसविंड कैलकुलेटर",
+        description:
+          "दिशा और हवा की दिशा व गति से पार्श्व, सामने या पीछे की हवा के घटक निकालें और विपरीत दिशा से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Angin Silang",
+        description:
+          "Hitung komponen angin silang, depan, atau belakang dari haluan, arah dan kecepatan angin. Bandingkan haluan berlawanan.",
+      },
+      it: {
+        name: "Calcolatrice vento al traverso",
+        description:
+          "Calcola vento al traverso, frontale o in coda da prora, direzione e velocità del vento. Vedi da quale lato proviene e confronta la prora opposta.",
+      },
+      ja: {
+        name: "横風計算機",
+        description:
+          "機首方位、風向と風速から横風、向かい風、追い風を計算。風が来る側を確認し、反対方位と比較できます。",
+      },
+      ko: {
+        name: "측풍 계산기",
+        description:
+          "기수 방향, 풍향과 풍속으로 측풍, 맞바람 또는 뒷바람을 계산합니다. 바람이 오는 쪽을 확인하고 반대 방향과 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Angin Lintang",
+        description:
+          "Kira komponen angin lintang, hadapan atau belakang daripada haluan, arah dan kelajuan angin. Bandingkan haluan bertentangan.",
+      },
+      nl: {
+        name: "Zijwindcalculator",
+        description:
+          "Bereken zijwind, tegenwind of rugwind uit koers, windrichting en snelheid en vergelijk de tegengestelde koers.",
+      },
+      no: {
+        name: "Sidevindskalkulator",
+        description:
+          "Beregn sidevind, motvind eller medvind fra kurs, vindretning og vindstyrke, og sammenlign motsatt kurs.",
+      },
+      pl: {
+        name: "Kalkulator wiatru bocznego",
+        description:
+          "Oblicz wiatr boczny, czołowy lub tylny z kursu, kierunku i prędkości wiatru oraz porównaj kurs przeciwny.",
+      },
+      pt: {
+        name: "Calculadora de vento cruzado",
+        description:
+          "Calcule vento cruzado, de proa ou de cauda pela proa, direção e velocidade do vento. Veja de qual lado ele vem e compare a proa oposta.",
+      },
+      ru: {
+        name: "Калькулятор бокового ветра",
+        description:
+          "Рассчитайте боковой, встречный или попутный ветер по курсу, направлению и скорости ветра и сравните обратный курс.",
+      },
+      sv: {
+        name: "Sidvindskalkylator",
+        description:
+          "Beräkna sidvind, motvind eller medvind från kurs, vindriktning och vindhastighet och jämför motsatt kurs.",
+      },
+      th: {
+        name: "เครื่องคำนวณลมขวาง",
+        description:
+          "คำนวณลมขวาง ลมปะทะ หรือแรงลมส่งจากทิศหัวเครื่องบิน ทิศทางลมและความเร็วลม ดูว่าลมมาจากด้านใดและเปรียบเทียบทิศตรงข้าม",
+      },
+      tr: {
+        name: "Yan Rüzgâr Hesaplayıcı",
+        description:
+          "Baş, rüzgâr yönü ve hızından yan, karşı veya arka rüzgârı hesaplayın. Rüzgârın geldiği tarafı görün ve ters başla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính gió ngang",
+        description:
+          "Tính thành phần gió ngang, gió ngược hoặc gió xuôi từ hướng bay, hướng gió và tốc độ gió. Xem gió đến từ phía nào và so sánh hướng ngược lại.",
+      },
+      "zh-CN": {
+        name: "侧风计算器",
+        description:
+          "根据航向、风向和风速计算侧风、逆风或顺风，查看风来自哪一侧并比较相反航向。",
+      },
+      "zh-TW": {
+        name: "側風計算機",
+        description:
+          "根據航向、風向和風速計算側風、逆風或順風，查看風來自哪一側並比較相反航向。",
+      },
+    },
+    relatedTools: [
+      "vector-calculator",
+      "unit-converter",
+      "wind-chill-calculator",
+    ],
   },
   "crossword-maker": {
     slug: "crossword-maker",

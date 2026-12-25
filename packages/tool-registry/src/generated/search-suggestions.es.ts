@@ -1008,6 +1008,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "science",
+    name: "Calculadora de viento cruzado",
+    slug: "crosswind-calculator",
+  },
+  {
     category: "games",
     name: "Creador de crucigramas",
     slug: "crossword-maker",

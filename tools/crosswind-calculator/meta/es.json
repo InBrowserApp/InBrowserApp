@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de viento cruzado",
+  "description": "Calcula viento cruzado, de cara o de cola según rumbo, dirección y velocidad del viento. Consulta el lado de procedencia y compara el rumbo opuesto."
+}
