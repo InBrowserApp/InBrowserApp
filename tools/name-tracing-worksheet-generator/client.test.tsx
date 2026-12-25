@@ -52,6 +52,8 @@ test("navigates sheets, changes tracing rows and prints every page", async () =>
   await screen.findByRole("img", { name: "Maya" })
   fireEvent.click(button(m.next))
   expect(screen.getByRole("img").getAttribute("aria-label")).toBe("Leo")
+  change(m.names, "Maya\nLeo  James")
+  expect(screen.getByRole("img").textContent).toContain("Leo  James")
   fireEvent.click(button(m.previous))
   expect(document.querySelectorAll("fieldset text")).toHaveLength(5)
   change(m.tracing, "0")

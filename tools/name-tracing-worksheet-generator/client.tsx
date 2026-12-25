@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect, useId } from "react"
+import { memo, useState, useMemo, useEffect, useId } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -15,13 +15,12 @@ import "./worksheet.css"
 
 export type Messages = typeof english
 
-function Sheet({
-  page: { name, size },
+const rows = [0, 1, 2, 3, 4, 5, 6, 7]
+const Sheet = memo(function Sheet({
+  name,
+  size,
   tracing,
-}: {
-  page: Page
-  tracing: number
-}) {
+}: Page & { tracing: number }) {
   return (
     <svg
       viewBox="0 0 760 1040"
@@ -30,7 +29,7 @@ function Sheet({
       aria-label={name}
       direction="ltr"
     >
-      {Array.from({ length: 8 }, (_, i) => (
+      {rows.map((i) => (
         <g key={i} transform={`translate(0 ${94 + 130 * i})`}>
           <path
             d={`M10 ${-size * 0.764}H750 M10 0H750`}
@@ -59,7 +58,7 @@ function Sheet({
       ))}
     </svg>
   )
-}
+})
 
 const selectClass =
   "h-11 w-full rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
@@ -74,7 +73,7 @@ export default function NameTracingWorksheetGenerator({
   const [names, setNames] = useState(m.sample)
   const [tracing, setTracing] = useState(4)
   const [paper, setPaper] = useState("a4")
-  const [index, setIndex] = useState(0)
+  const [selected, setIndex] = useState(0)
   const [ready, setReady] = useState(false)
   useEffect(() => {
     // Measure with the same font as the sheet, including device fallback.
@@ -86,14 +85,12 @@ export default function NameTracingWorksheetGenerator({
     [names, ready]
   )
   const pages = result?.pages ?? []
+  const index = Math.min(selected, pages.length - 1)
   const page = pages[index]
   const error =
     result?.error &&
     m[result.error].replace("{line}", result.line?.toLocaleString(lang) ?? "")
-  function edit(value: string) {
-    setNames(value)
-    setIndex(0)
-  }
+  const hasInput = !!names.trim()
   return (
     <fieldset
       disabled={!ready}
@@ -108,17 +105,20 @@ export default function NameTracingWorksheetGenerator({
             variant="ghost"
             size="sm"
             className="h-auto min-h-9 max-w-full whitespace-normal"
-            onClick={() => edit(names.trim() ? "" : m.sample)}
+            onClick={() => {
+              setNames(hasInput ? "" : m.sample)
+              setIndex(0)
+            }}
           >
-            {names.trim() ? <Eraser /> : <BookOpen />}
-            {names.trim() ? m.clear : m.example}
+            {hasInput ? <Eraser /> : <BookOpen />}
+            {hasInput ? m.clear : m.example}
           </Button>
         </div>
         <Textarea
           id={id}
           value={names}
           placeholder={m.sample}
-          onChange={(e) => edit(e.target.value)}
+          onChange={(e) => setNames(e.target.value)}
           dir="auto"
           autoComplete="off"
           spellCheck={false}
@@ -142,7 +142,7 @@ export default function NameTracingWorksheetGenerator({
               className={selectClass}
               onChange={(e) => setTracing(Number(e.target.value))}
             >
-              {[0, 1, 2, 3, 4, 5, 6, 7].map((n) => (
+              {rows.map((n) => (
                 <option key={n} value={n}>
                   {n.toLocaleString(lang)}
                 </option>
@@ -204,7 +204,7 @@ export default function NameTracingWorksheetGenerator({
               )}
             </div>
             <div className="rounded-md border bg-white p-[5%] shadow-sm">
-              <Sheet page={page} tracing={tracing} />
+              <Sheet {...page} tracing={tracing} />
             </div>
             {createPortal(
               <div
@@ -214,7 +214,7 @@ export default function NameTracingWorksheetGenerator({
               >
                 {pages.map((p, i) => (
                   <div key={i} className="trace-sheet">
-                    <Sheet page={p} tracing={tracing} />
+                    <Sheet {...p} tracing={tracing} />
                   </div>
                 ))}
               </div>,

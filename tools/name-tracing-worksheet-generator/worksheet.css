@@ -9,6 +9,9 @@
   height: auto;
   print-color-adjust: exact;
 }
+.trace-page text {
+  white-space: pre;
+}
 .trace-print {
   display: none;
 }
