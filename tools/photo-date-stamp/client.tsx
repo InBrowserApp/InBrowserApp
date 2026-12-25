@@ -48,8 +48,6 @@ export default function Client({ messages: m }: { messages: Messages }) {
   async function choose(files: File[]) {
     cancel()
     setError("")
-    setPhotos([])
-    setIndex(0)
     if (
       files.length > 20 ||
       files.some((f) => f.size > 20 * mib) ||
@@ -67,6 +65,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
         items.push(await openPhoto(file))
         if (job.signal.aborted) return
       }
+      setIndex(0)
       setPhotos(items)
     } catch {
       if (!job.signal.aborted)
@@ -125,7 +124,9 @@ export default function Client({ messages: m }: { messages: Messages }) {
         formats="JPEG · PNG · WebP"
         onFiles={choose}
       />
-      {!photo && <p className="text-sm text-muted-foreground">{m.limits}</p>}
+      {(!photo || error) && (
+        <p className="text-sm text-muted-foreground">{m.limits}</p>
+      )}
       {busy && (
         <div className="flex flex-wrap items-center gap-3">
           <span role="status">{m[busy]}</span>
@@ -155,7 +156,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
               >
                 {photos.map((p, i) => (
                   <option key={i} value={i}>
-                    {i + 1} / {photos.length} · {p.file.name}
+                    {`\u2066${i + 1} / ${photos.length}\u2069 · \u2068${p.file.name}\u2069`}
                   </option>
                 ))}
               </select>

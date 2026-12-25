@@ -35,3 +35,8 @@ test("keeps repeated names distinct and removes path separators from ZIP entries
   expect(filename("../trip.png", false, 0)).toBe("01-_trip-dated.png")
   expect(filename(".webp", false, 1)).toBe("02-photo-dated.png")
 })
+test("reserves room for a suffix and index on long UTF-8 filenames", () => {
+  const output = filename("旅".repeat(82) + ".jpg", true, 19)
+  expect(new TextEncoder().encode(output).length).toBeLessThanOrEqual(244)
+  expect(output).toMatch(/^20-旅+-dated\.jpg$/)
+})

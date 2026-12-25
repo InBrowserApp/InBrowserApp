@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@workspace/archive": "workspace:*",
+    "@workspace/calendar-date": "workspace:*",
     "@workspace/raster-image": "workspace:*",
     "exifr": "catalog:",
     "@workspace/tool-sdk": "workspace:*",

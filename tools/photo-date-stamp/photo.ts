@@ -1,3 +1,4 @@
+import { readChunkType } from "@workspace/raster-image/png-chunks"
 import {
   canvasBlob,
   loadStillPhotoSource,
@@ -34,17 +35,40 @@ async function surface(file: File, preview: boolean) {
     source.cleanup?.()
   }
 }
+// exifr accepts TIFF payloads, but does not parse WebP containers.
+export function webpExif(buffer: ArrayBuffer) {
+  const view = new DataView(buffer)
+  for (let at = 12; at + 8 <= view.byteLength;) {
+    const size = view.getUint32(at + 4, true)
+    const start = at + 8
+    const end = start + size
+    if (end > view.byteLength) return
+    if (readChunkType(view, at) === "EXIF") {
+      const prefix =
+        size >= 6 &&
+        readChunkType(view, start) === "Exif" &&
+        view.getUint16(start + 4) === 0
+      return buffer.slice(start + (prefix ? 6 : 0), end)
+    }
+    at = end + (size % 2)
+  }
+  return undefined
+}
 export async function openPhoto(file: File): Promise<Photo> {
   const preview = await surface(file, true)
   const { parse } = await import("exifr")
   // Keep the wall clock recorded by the camera, even across time zones or DST gaps.
-  const metadata = await parse(file, {
-    pick: ["DateTimeOriginal"],
-    reviveValues: false,
-    translateValues: false,
-  }).catch(() => undefined)
+  const signature = new Uint8Array(await file.slice(0, 1).arrayBuffer())[0]
+  const source = signature === 0x52 ? webpExif(await file.arrayBuffer()) : file
+  const metadata =
+    source &&
+    (await parse(source, {
+      pick: ["DateTimeOriginal"],
+      reviveValues: false,
+      translateValues: false,
+    }).catch(() => undefined))
   const original = capture(metadata?.DateTimeOriginal)
-  const jpeg = new Uint8Array(await file.slice(0, 1).arrayBuffer())[0] === 255
+  const jpeg = signature === 0xff
   return { file, preview, original, clock: original, jpeg }
 }
 export function draw(canvas: HTMLCanvasElement, label: string, style: Style) {

@@ -1,3 +1,5 @@
+import { parseISODateInput } from "@workspace/calendar-date"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 export type Clock = { date: string; time: string }
 export const formats = ["YYYY-MM-DD", "DD/MM/YYYY", "MM/DD/YYYY"] as const
 export const corners = [
@@ -21,13 +23,6 @@ export const defaults: Style = {
   color: "amber",
   showTime: false,
 }
-function validDate(date: string) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date.startsWith("0000")) return false
-  const parsed = new Date(date + "T00:00:00Z")
-  return (
-    !Number.isNaN(parsed.getTime()) && parsed.toISOString().startsWith(date)
-  )
-}
 function validTime(time: string) {
   return /^([01]\d|2[0-3]):[0-5]\d$/.test(time)
 }
@@ -38,12 +33,12 @@ export function capture(raw: unknown): Clock {
   if (match) {
     const date = match[1] + "-" + match[2] + "-" + match[3]
     const time = match[4]!
-    if (validDate(date) && validTime(time)) return { date, time }
+    if (parseISODateInput(date) && validTime(time)) return { date, time }
   }
   return { date: "", time: "" }
 }
 export function caption({ date, time }: Clock, { format, showTime }: Style) {
-  if (!validDate(date) || (showTime && !validTime(time))) return ""
+  if (!parseISODateInput(date) || (showTime && !validTime(time))) return ""
   const [year, month, day] = date.split("-")
   const label =
     format === "YYYY-MM-DD"
@@ -55,16 +50,13 @@ export function caption({ date, time }: Clock, { format, showTime }: Style) {
 }
 export function filename(name: string, jpeg: boolean, index?: number) {
   const stem =
-    Array.from(
-      name
-        .replace(/\.[^.]*$/, "")
-        .replace(/[<>:"/\\|?*\p{Cc}\p{Cf}]/gu, "_")
-        .replace(/^\.+/, "")
-        .trim()
-    )
-      .slice(0, 96)
-      .join("") || "photo"
+    name
+      .replace(/\.[^.]*$/, "")
+      .replace(/[<>:"/\\|?*\p{Cc}\p{Cf}]/gu, "_")
+      .replace(/^\.+/, "")
+      .trim() || "photo"
   const prefix =
     index === undefined ? "" : String(index + 1).padStart(2, "0") + "-"
-  return prefix + stem + "-dated." + (jpeg ? "jpg" : "png")
+  const suffix = jpeg ? "-dated.jpg" : "-dated.png"
+  return fitDownloadName(prefix + stem, suffix.length) + suffix
 }
