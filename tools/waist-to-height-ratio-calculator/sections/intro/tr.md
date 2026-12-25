@@ -10,6 +10,8 @@ Bel-boy oranı (WHtR), karın bölgesinde ne kadar yağ bulunduğuna dair bir fi
 
 [Vücut kitle indeksi](/tr/tools/bmi-calculator/) 35’in altında olan yetişkinler için [NICE NG246 kılavuzu](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity), sağlıklı, artmış ve yüksek karın bölgesi yağlanması aralıklarının alt sınırları olarak sırasıyla 0,4, 0,5 ve 0,6’yı kullanır. Daha yüksek aralıklar tip 2 diyabet ve kalp hastalığı gibi durumların daha yüksek riskiyle ilişkilidir. Hesaplayıcı bu sınırlarla yuvarlanmamış oranı karşılaştırır. NICE, 0,4’ün altı için bir kategori tanımlamaz.
 
+Oran 0,5 veya üzerindeyse NICE, öneri ve ek değerlendirme için bir sağlık uzmanına başvurmanızı tavsiye eder.
+
 ## Ne zaman kişisel görüş alınmalı?
 
 Bu yetişkin rehberi bir hastalığa tanı koyamaz veya [toplam vücut yağ yüzdesini](/tr/tools/body-fat-calculator/) tahmin edemez. Hamilelikte, yeme bozukluğunuz varsa veya olduğundan şüpheleniyorsanız ya da boyunuzu etkileyen bir sağlık durumunuz varsa kullanmayın. Bu aralıkların sizin için geçerli olup olmadığından emin değilseniz ölçümlerinizi bir sağlık uzmanıyla görüşün.

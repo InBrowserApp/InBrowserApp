@@ -1,4 +1,4 @@
-import { readMeasurement } from "@workspace/body-measurements"
+import { readMeasurement, toInches } from "@workspace/body-measurements"
 
 export type Unit = "cm" | "in"
 const fields = ["height", "waist"] as const
@@ -32,11 +32,15 @@ export function calculate(input: Measurements, unit: Unit, lang: string) {
     const value = source && readMeasurement(source.text, lang)
     if (!value) return { key, text: source?.text ?? "", cm: undefined }
     const cm = value.times(source.unit === "in" ? 2.54 : 1)
-    const valid = cm.gte(key === "height" ? 50 : 10) && cm.lte(300)
+    const min = key === "height" ? 50 : 10
+    const valid = cm.gte(min) && cm.lte(300)
     const text =
       source.unit === unit || !cm.isFinite()
         ? source.text
-        : format(display(cm), 6)
+        : format(
+            valid && unit === "in" ? toInches(cm, [min, 300]) : display(cm),
+            6
+          )
     return { key, text, cm: valid ? cm : null }
   })
   const [height, waist] = rows.map((row) => row.cm)

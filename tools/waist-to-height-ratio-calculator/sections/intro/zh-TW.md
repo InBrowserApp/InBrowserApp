@@ -10,6 +10,8 @@
 
 對於 [BMI](/zh-TW/tools/bmi-calculator/) 低於 35 的成人，[NICE 指引 NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) 分別以 0.4、0.5 和 0.6 作為腹部脂肪處於健康範圍、偏多和較多的下限。較高級別與第 2 型糖尿病及心臟病等疾病風險增加有關。計算器使用未四捨五入的比值比較這些界限。NICE 未對低於 0.4 的比值分類。
 
+如果比值達到或超過 0.5，NICE 建議諮詢醫師，進一步評估健康風險。
+
 ## 何時尋求個人建議
 
 這份成人指引不能診斷疾病，也不能估算[全身體脂率](/zh-TW/tools/body-fat-calculator/)。懷孕期間、有飲食障礙或懷疑有飲食障礙，或有影響身高的疾病時，請勿使用。如果不確定這些範圍是否適用於自己，請就測量結果諮詢醫療專業人員。

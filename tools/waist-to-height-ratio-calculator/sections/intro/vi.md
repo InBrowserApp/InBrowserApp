@@ -10,6 +10,8 @@ Tỷ lệ vòng eo trên chiều cao (WHtR) cho biết mức độ tích tụ m�
 
 Với người lớn có [BMI](/vi/tools/bmi-calculator/) dưới 35, [hướng dẫn NICE NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) dùng 0,4, 0,5 và 0,6 làm giới hạn dưới lần lượt cho mức mỡ vùng bụng lành mạnh, tăng và cao. Mức cao hơn liên quan đến nguy cơ lớn hơn mắc các bệnh như đái tháo đường típ 2 và bệnh tim. Công cụ so sánh tỷ lệ chưa làm tròn với các giới hạn này. NICE không phân loại tỷ lệ dưới 0,4.
 
+Nếu tỷ lệ từ 0,5 trở lên, NICE khuyến nghị bạn tham khảo ý kiến nhân viên y tế để được tư vấn và đánh giá thêm.
+
 ## Khi nào nên xin tư vấn riêng
 
 Hướng dẫn dành cho người lớn này không thể chẩn đoán bệnh hoặc ước tính [tỷ lệ mỡ toàn cơ thể](/vi/tools/body-fat-calculator/). Tránh sử dụng khi mang thai, khi mắc hoặc nghi ngờ mắc rối loạn ăn uống, hoặc khi có tình trạng ảnh hưởng đến chiều cao. Nếu không chắc các khoảng này có phù hợp với mình không, hãy hỏi nhân viên y tế về số đo của bạn.

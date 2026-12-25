@@ -10,6 +10,8 @@
 
 [BMI](/ko/tools/bmi-calculator/)가 35 미만인 성인에 대해 [NICE 지침 NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity)은 중심성 지방 축적의 건강한 범위, 증가, 높은 범위의 하한을 각각 0.4, 0.5, 0.6으로 정합니다. 더 높은 구간은 제2형 당뇨병과 심장병 등의 위험 증가와 관련이 있습니다. 계산기는 반올림하지 않은 비율을 기준과 비교합니다. NICE는 0.4 미만을 분류하지 않습니다.
 
+비율이 0.5 이상이면 NICE는 의료진과 상담하고 추가 평가를 받도록 권장합니다.
+
 ## 개별적인 상담이 필요한 경우
 
 이 성인용 기준으로 질병을 진단하거나 [전체 체지방률](/ko/tools/body-fat-calculator/)을 추정할 수는 없습니다. 임신 중이거나 섭식장애가 있거나 의심되는 경우, 또는 키에 영향을 주는 질환이 있으면 사용하지 마세요. 이 범위가 자신에게 적용되는지 확실하지 않다면 측정값에 관해 의료 전문가와 상담하세요.

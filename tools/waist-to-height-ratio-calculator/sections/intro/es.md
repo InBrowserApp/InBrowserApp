@@ -10,6 +10,8 @@ El índice cintura-altura (WHtR) indica la cantidad de grasa alrededor del abdom
 
 Para adultos con un [IMC](/es/tools/bmi-calculator/) inferior a 35, la [guía NICE NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) establece 0,4, 0,5 y 0,6 como límites inferiores de adiposidad central saludable, aumentada y alta. Los intervalos superiores se asocian con mayor riesgo de enfermedades como diabetes tipo 2 y cardiopatías. La calculadora compara el índice sin redondear con esos límites. NICE no asigna una categoría por debajo de 0,4.
 
+Si el índice es de 0,5 o más, el NICE recomienda consultar a un profesional sanitario para recibir orientación y una evaluación más completa.
+
 ## Cuándo pedir asesoramiento individual
 
 Esta guía para adultos no diagnostica enfermedades ni estima el [porcentaje total de grasa corporal](/es/tools/body-fat-calculator/). Evita usarla durante el embarazo, si tienes o sospechas un trastorno alimentario o si una enfermedad afecta a tu altura. Consulta a un profesional sanitario si no sabes si estos intervalos se aplican a ti.

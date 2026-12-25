@@ -10,6 +10,8 @@ Waist-to-height ratio (WHtR) gives an indication of how much fat is carried arou
 
 For adults with a [BMI](/tools/bmi-calculator/) below 35, [NICE guidance NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) uses 0.4, 0.5 and 0.6 as the lower limits for healthy, increased and high central adiposity. Higher bands are associated with greater risks of conditions such as type 2 diabetes and heart disease. The calculator compares the unrounded ratio with these limits. NICE does not assign a category below 0.4.
 
+If your ratio is 0.5 or higher, NICE recommends asking a healthcare professional for advice and further assessment.
+
 ## When to seek individual advice
 
 This adult guide cannot diagnose a condition or estimate [total body fat percentage](/tools/body-fat-calculator/). Avoid using it during pregnancy, if you have or suspect an eating disorder, or if a condition affects your height. Ask a healthcare professional about your measurements if you are unsure whether these ranges apply to you.

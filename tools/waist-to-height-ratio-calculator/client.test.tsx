@@ -36,6 +36,14 @@ test("keeps original precision across mixed units and localized decimals", () =>
     calculate({ height: { text: "", unit: "cm" } }, "in", "en").result
   ).toBeUndefined()
 })
+test("rounds converted limits inward without clamping invalid measurements", () => {
+  const converted = (text: string) =>
+    calculate({ height: { text, unit: "cm" } }, "in", "en").rows[0]!.text
+  expect(converted("50")).toBe("19.68504")
+  expect(ratio(converted("50"), "10", "in")).toBeDefined()
+  expect(ratio("19.685039", "10", "in")).toBeUndefined()
+  expect(converted("25.4")).toBe("10")
+})
 test("does not classify invalid values", () => {
   for (const text of ["1e2", "0", "301", "-1", "bad", "9"])
     expect(ratio("180", text)).toBeUndefined()
@@ -60,7 +68,7 @@ test("switches units, restores entries and clears errors", () => {
   edit(unit, "cm")
   expect(height).toHaveProperty("value", "180")
   edit(waist, "0")
-  expect(screen.getByRole("alert").textContent).toBe(m.waistError)
+  expect(screen.getByText(m.waistError)).toBeTruthy()
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
     "disabled",
     true

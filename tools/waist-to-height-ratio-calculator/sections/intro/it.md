@@ -10,6 +10,8 @@ Il rapporto vita-altezza (WHtR) dà un’indicazione del grasso attorno all’ad
 
 Per gli adulti con [IMC](/it/tools/bmi-calculator/) inferiore a 35, la [linea guida NICE NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) usa 0,4, 0,5 e 0,6 come limiti inferiori di adiposità centrale nella norma, aumentata ed elevata. Le fasce più alte sono associate a maggiori rischi di condizioni come diabete di tipo 2 e malattie cardiache. Il calcolatore confronta il rapporto non arrotondato con questi limiti. NICE non assegna una categoria sotto 0,4.
 
+Se il rapporto è pari o superiore a 0,5, il NICE raccomanda di rivolgersi a un professionista sanitario per un consiglio e ulteriori accertamenti.
+
 ## Quando chiedere un consiglio individuale
 
 Questa guida per adulti non può diagnosticare una malattia né stimare la [percentuale totale di grasso corporeo](/it/tools/body-fat-calculator/). Evita di usarla in gravidanza, se hai o sospetti un disturbo alimentare o se una condizione influisce sulla tua altezza. Rivolgiti a un professionista sanitario se non sai se questi intervalli sono adatti a te.

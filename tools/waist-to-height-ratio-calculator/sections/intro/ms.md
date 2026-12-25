@@ -10,6 +10,8 @@ Nisbah pinggang kepada tinggi (WHtR) memberikan petunjuk jumlah lemak di sekitar
 
 Bagi orang dewasa dengan [BMI](/ms/tools/bmi-calculator/) di bawah 35, [panduan NICE NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) menggunakan 0.4, 0.5 dan 0.6 sebagai had bawah bagi lemak abdomen dalam julat sihat, meningkat dan tinggi. Kategori yang lebih tinggi dikaitkan dengan risiko lebih besar bagi keadaan seperti diabetes jenis 2 dan penyakit jantung. Kalkulator membandingkan nisbah sebelum pembundaran dengan had ini. NICE tidak menetapkan kategori di bawah 0.4.
 
+Jika nisbah anda 0.5 atau lebih, NICE mengesyorkan agar anda mendapatkan nasihat dan pemeriksaan lanjut daripada profesional kesihatan.
+
 ## Bila perlu mendapatkan nasihat individu
 
 Panduan dewasa ini tidak dapat mendiagnosis penyakit atau menganggarkan [peratusan jumlah lemak badan](/ms/tools/body-fat-calculator/). Elakkan penggunaannya semasa hamil, jika anda mengalami atau mengesyaki gangguan pemakanan, atau jika keadaan kesihatan menjejaskan tinggi anda. Tanya profesional kesihatan tentang ukuran anda jika tidak pasti julat ini sesuai untuk anda.

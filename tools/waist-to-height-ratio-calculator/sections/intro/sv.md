@@ -10,6 +10,8 @@ Midja-längdkvoten (WHtR) ger en indikation på mängden fett runt magen. [NHS](
 
 För vuxna med [BMI](/sv/tools/bmi-calculator/) under 35 använder [NICE:s riktlinje NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) 0,4, 0,5 och 0,6 som nedre gränser för hälsosam, ökad och hög central fettansamling. Högre nivåer är förknippade med större risk för bland annat typ 2-diabetes och hjärtsjukdom. Kalkylatorn jämför den oavrundade kvoten med gränserna. NICE anger ingen kategori under 0,4.
 
+Vid en kvot på 0,5 eller högre rekommenderar NICE att du kontaktar vården för råd och vidare bedömning.
+
 ## När bör du söka individuell rådgivning?
 
 Den här vägledningen för vuxna kan inte diagnostisera sjukdom eller uppskatta [total kroppsfettprocent](/sv/tools/body-fat-calculator/). Undvik att använda den under graviditet, vid en befintlig eller misstänkt ätstörning eller om ett tillstånd påverkar din längd. Fråga vårdpersonal om du är osäker på om intervallen gäller dig.

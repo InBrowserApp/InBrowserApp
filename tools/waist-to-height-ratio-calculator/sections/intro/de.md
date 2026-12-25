@@ -10,6 +10,8 @@ Das Taille-zu-Größe-Verhältnis (WHtR) gibt einen Hinweis auf das Fett am Bauc
 
 Für Erwachsene mit einem [BMI](/de/tools/bmi-calculator/) unter 35 nennt die [NICE-Leitlinie NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) 0,4, 0,5 und 0,6 als Untergrenzen für gesunde, erhöhte und hohe zentrale Fettansammlung. Höhere Bereiche sind mit größeren Risiken etwa für Typ-2-Diabetes und Herzkrankheiten verbunden. Der Rechner vergleicht das ungerundete Verhältnis mit diesen Grenzen. Unter 0,4 weist NICE keine Kategorie zu.
 
+Ab einem Verhältnis von 0,5 empfiehlt NICE, sich ärztlich beraten und weiter untersuchen zu lassen.
+
 ## Wann du individuellen Rat einholen solltest
 
 Diese Orientierung für Erwachsene kann weder eine Erkrankung diagnostizieren noch den [gesamten Körperfettanteil](/de/tools/body-fat-calculator/) schätzen. Verwende sie nicht während der Schwangerschaft, bei einer bestehenden oder vermuteten Essstörung oder wenn eine Erkrankung deine Körpergröße beeinflusst. Frage eine medizinische Fachperson, wenn du unsicher bist, ob die Bereiche für dich gelten.

@@ -10,6 +10,8 @@ Midje-høyde-forholdet (WHtR) gir en indikasjon på hvor mye fett som finnes run
 
 For voksne med [KMI](/no/tools/bmi-calculator/) under 35 bruker [NICEs retningslinje NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) 0,4, 0,5 og 0,6 som nedre grenser for sunn, økt og høy sentral fettansamling. Høyere kategorier er forbundet med større risiko for blant annet type 2-diabetes og hjertesykdom. Kalkulatoren sammenligner det uavrundede forholdet med grensene. NICE angir ingen kategori under 0,4.
 
+Hvis forholdet er 0,5 eller høyere, anbefaler NICE å kontakte helsepersonell for råd og videre vurdering.
+
 ## Når bør du be om individuell veiledning?
 
 Denne veiledningen for voksne kan ikke diagnostisere sykdom eller anslå [total kroppsfettprosent](/no/tools/body-fat-calculator/). Unngå å bruke den under graviditet, ved en eksisterende eller mistenkt spiseforstyrrelse, eller hvis en tilstand påvirker høyden din. Spør helsepersonell hvis du er usikker på om områdene gjelder for deg.

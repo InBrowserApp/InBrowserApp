@@ -79,8 +79,13 @@ export default function WaistToHeightRatioCalculator({
         </label>
         {rows.map(({ key, text, cm }) => (
           <div key={key} className="grid gap-1.5">
-            <Label htmlFor={id + key} className="leading-snug">
+            <Label htmlFor={id + key} className="flex-wrap leading-snug">
               {m[key]} <bdi dir="ltr">({unit})</bdi>
+              {cm && input[key]?.unit !== unit && (
+                <bdi dir="ltr" className="font-normal text-muted-foreground">
+                  ≈ {input[key]?.text} {input[key]?.unit}
+                </bdi>
+              )}
             </Label>
             <Input
               id={id + key}
@@ -96,22 +101,17 @@ export default function WaistToHeightRatioCalculator({
                 setInput({ ...input, [key]: { text: e.target.value, unit } })
               }
             />
-            {cm === null ? (
-              <p
-                id={id + key + "-hint"}
-                role="alert"
-                className="text-sm text-destructive"
-              >
-                {m[`${key}Error`]}
-              </p>
-            ) : (
-              <p
-                id={id + key + "-hint"}
-                className="text-sm text-muted-foreground"
-              >
-                {m[`${key}Hint`]}
-              </p>
-            )}
+            <p
+              id={id + key + "-hint"}
+              aria-live="polite"
+              className={
+                cm === null
+                  ? "text-sm text-destructive"
+                  : "text-sm text-muted-foreground"
+              }
+            >
+              {cm === null ? m[`${key}Error`] : m[`${key}Hint`]}
+            </p>
           </div>
         ))}
       </fieldset>
@@ -121,7 +121,6 @@ export default function WaistToHeightRatioCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}

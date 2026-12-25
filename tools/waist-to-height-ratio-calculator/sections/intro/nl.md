@@ -10,6 +10,8 @@ De taille-lengteverhouding (WHtR) geeft een indicatie van de hoeveelheid vet ron
 
 Voor volwassenen met een [BMI](/nl/tools/bmi-calculator/) onder 35 gebruikt [NICE-richtlijn NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) 0,4, 0,5 en 0,6 als ondergrenzen voor een gezonde, verhoogde en hoge centrale vetophoping. Hogere categorieën hangen samen met meer risico op aandoeningen zoals diabetes type 2 en hartziekten. De calculator vergelijkt de niet-afgeronde verhouding met deze grenzen. Onder 0,4 kent NICE geen categorie toe.
 
+Bij een verhouding van 0,5 of hoger adviseert NICE om een zorgverlener te raadplegen voor advies en verder onderzoek.
+
 ## Wanneer vraag je persoonlijk advies?
 
 Deze richtlijn voor volwassenen kan geen aandoening vaststellen of het [totale lichaamsvetpercentage](/nl/tools/body-fat-calculator/) schatten. Gebruik haar niet tijdens de zwangerschap, bij een bestaande of vermoede eetstoornis of als een aandoening je lengte beïnvloedt. Vraag een zorgprofessional om advies als je niet weet of deze bereiken voor jou gelden.

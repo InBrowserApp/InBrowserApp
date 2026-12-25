@@ -47,6 +47,10 @@ function imperial(
     )
 }
 
+export function toInches(cm: Decimal, limits: [number, number]) {
+  return imperial(cm, CM_PER_INCH, limits)
+}
+
 export function measure(input: Measurements, lang: string, limits: Limits) {
   const h = readMeasurement(input.height, lang)
   const w = readMeasurement(input.weight, lang)
@@ -86,7 +90,7 @@ export function measure(input: Measurements, lang: string, limits: Limits) {
       return { height: input.height, inches: input.inches }
     if (unit !== "ft")
       return { height: format(unit === "m" ? cm.div(100) : cm), inches: "" }
-    const total = imperial(cm, CM_PER_INCH, limits.height)
+    const total = toInches(cm, limits.height)
     return {
       height: format(total.div(12).floor()),
       inches: format(total.mod(12)),
