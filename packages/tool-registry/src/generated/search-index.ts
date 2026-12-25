@@ -56003,7 +56003,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Voer de luchttemperatuur en relatieve luchtvochtigheid in om te schatten hoe warm het in de schaduw aanvoelt. Bekijk de hitte-index in °C en °F en vergelijk deze met de luchttemperatuur.",
       },
       no: {
-        name: "Varmeindekskalkulator",
+        name: "Beregn varmeindeks",
         description:
           "Oppgi lufttemperatur og relativ luftfuktighet for å anslå hvor varmt det føles i skyggen. Se varmeindeksen i °C og °F og sammenlign den med lufttemperaturen.",
       },
@@ -56023,7 +56023,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Введите температуру воздуха и относительную влажность, чтобы оценить ощущаемую жару в тени. Посмотрите индекс жары в °C и °F и сравните его с температурой воздуха.",
       },
       sv: {
-        name: "Värmeindexkalkylator",
+        name: "Beräkna värmeindex",
         description:
           "Ange lufttemperatur och relativ luftfuktighet för att uppskatta hur varmt det känns i skuggan. Se värmeindex i °C och °F och jämför det med lufttemperaturen.",
       },

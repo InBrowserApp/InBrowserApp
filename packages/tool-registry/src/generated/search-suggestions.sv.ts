@@ -2154,7 +2154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Värmeindexkalkylator",
+    name: "Beräkna värmeindex",
     slug: "heat-index-calculator",
   },
   {
