@@ -1,0 +1,15 @@
+{
+  "settings": "Ovenstanden",
+  "hint": "Wijzig een stand om de andere drie bij te werken.",
+  "fahrenheit": "Boven- en onderwarmte (°F)",
+  "celsius": "Boven- en onderwarmte (°C)",
+  "fan": "Hetelucht (°C)",
+  "gas": "Britse Gas Mark",
+  "chart": "Tabel met oventemperaturen",
+  "fanShort": "Hetelucht °C",
+  "gasShort": "Gas Mark",
+  "note": "Dit zijn richttemperaturen. Als je oven de temperatuur voor hetelucht automatisch aanpast, voer dan de temperatuur voor boven- en onderwarmte in.",
+  "copy": "Instellingen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

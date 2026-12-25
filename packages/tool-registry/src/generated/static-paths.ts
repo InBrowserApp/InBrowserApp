@@ -67898,6 +67898,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "oven-temperature-converter",
+    language: "ar",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "de",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "en",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "es",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "fr",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "he",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "hi",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "id",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "it",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "ja",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "ko",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "ms",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "nl",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "no",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "pl",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "pt",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "ru",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "sv",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "th",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "tr",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "vi",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "oven-temperature-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "overtime-pay-calculator",
     language: "ar",
   },

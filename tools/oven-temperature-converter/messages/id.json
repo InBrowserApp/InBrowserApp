@@ -1,0 +1,15 @@
+{
+  "settings": "Pengaturan oven",
+  "hint": "Ubah satu pengaturan untuk memperbarui tiga lainnya.",
+  "fahrenheit": "Oven biasa (°F)",
+  "celsius": "Oven biasa (°C)",
+  "fan": "Oven kipas (°C)",
+  "gas": "Gas Mark Inggris",
+  "chart": "Tabel suhu oven",
+  "fanShort": "Kipas °C",
+  "gasShort": "Gas Mark",
+  "note": "Pengaturan ini adalah perkiraan. Jika oven otomatis menyesuaikan suhu konveksi, masukkan suhu oven biasa.",
+  "copy": "Salin pengaturan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

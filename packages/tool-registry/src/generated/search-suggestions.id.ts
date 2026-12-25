@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Konverter Suhu Oven",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator Upah Lembur",
     slug: "overtime-pay-calculator",

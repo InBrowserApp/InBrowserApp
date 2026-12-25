@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Omregning av ovnstemperatur",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Beregn overtidslønn",
     slug: "overtime-pay-calculator",

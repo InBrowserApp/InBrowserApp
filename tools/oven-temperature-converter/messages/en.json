@@ -1,0 +1,15 @@
+{
+  "settings": "Oven settings",
+  "hint": "Change any setting to update the other three.",
+  "fahrenheit": "Conventional oven (°F)",
+  "celsius": "Conventional oven (°C)",
+  "fan": "Fan oven (°C)",
+  "gas": "UK Gas Mark",
+  "chart": "Oven temperature chart",
+  "fanShort": "Fan °C",
+  "gasShort": "Gas Mark",
+  "note": "These are approximate baking settings. If your oven adjusts for convection automatically, enter the conventional temperature.",
+  "copy": "Copy settings",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

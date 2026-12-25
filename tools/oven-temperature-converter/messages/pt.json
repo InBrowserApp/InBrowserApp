@@ -1,0 +1,15 @@
+{
+  "settings": "Ajustes do forno",
+  "hint": "Altere um ajuste para atualizar os outros três.",
+  "fahrenheit": "Forno convencional (°F)",
+  "celsius": "Forno convencional (°C)",
+  "fan": "Forno ventilado (°C)",
+  "gas": "Gas Mark britânico",
+  "chart": "Tabela de temperaturas do forno",
+  "fanShort": "Ventilado °C",
+  "gasShort": "Gas Mark",
+  "note": "Estas são temperaturas aproximadas. Se o forno ajustar automaticamente a temperatura para convecção, introduza a temperatura convencional.",
+  "copy": "Copiar ajustes",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

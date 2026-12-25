@@ -1,0 +1,15 @@
+{
+  "settings": "Cài đặt lò",
+  "hint": "Thay đổi một mức để cập nhật ba mức còn lại.",
+  "fahrenheit": "Lò thường (°F)",
+  "celsius": "Lò thường (°C)",
+  "fan": "Lò có quạt (°C)",
+  "gas": "Gas Mark Anh",
+  "chart": "Bảng nhiệt độ lò",
+  "fanShort": "Quạt °C",
+  "gasShort": "Gas Mark",
+  "note": "Đây là các mức nhiệt nướng gần đúng. Nếu lò tự điều chỉnh nhiệt đối lưu, hãy nhập nhiệt độ lò thường.",
+  "copy": "Sao chép cài đặt",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

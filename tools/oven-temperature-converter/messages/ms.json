@@ -1,0 +1,15 @@
+{
+  "settings": "Tetapan ketuhar",
+  "hint": "Ubah satu tetapan untuk mengemas kini tiga yang lain.",
+  "fahrenheit": "Ketuhar biasa (°F)",
+  "celsius": "Ketuhar biasa (°C)",
+  "fan": "Ketuhar kipas (°C)",
+  "gas": "Gas Mark UK",
+  "chart": "Jadual suhu ketuhar",
+  "fanShort": "Kipas °C",
+  "gasShort": "Gas Mark",
+  "note": "Tetapan membakar ini ialah anggaran. Jika ketuhar melaras suhu perolakan secara automatik, masukkan suhu ketuhar biasa.",
+  "copy": "Salin tetapan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

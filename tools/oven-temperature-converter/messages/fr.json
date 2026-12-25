@@ -1,0 +1,15 @@
+{
+  "settings": "Réglages du four",
+  "hint": "Modifiez un réglage pour actualiser les trois autres.",
+  "fahrenheit": "Four traditionnel (°F)",
+  "celsius": "Four traditionnel (°C)",
+  "fan": "Chaleur tournante (°C)",
+  "gas": "Gas Mark britannique",
+  "chart": "Tableau des températures du four",
+  "fanShort": "Tournante °C",
+  "gasShort": "Gas Mark",
+  "note": "Ces températures de cuisson sont approximatives. Si votre four ajuste automatiquement la température en chaleur tournante, saisissez la température traditionnelle.",
+  "copy": "Copier les réglages",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

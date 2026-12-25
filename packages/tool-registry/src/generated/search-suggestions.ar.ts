@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "محوّل درجات حرارة الفرن",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "حاسبة أجر العمل الإضافي",
     slug: "overtime-pay-calculator",

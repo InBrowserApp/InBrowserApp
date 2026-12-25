@@ -1,0 +1,15 @@
+{
+  "settings": "Ustawienia piekarnika",
+  "hint": "Zmień dowolne ustawienie, aby zaktualizować pozostałe trzy.",
+  "fahrenheit": "Piekarnik tradycyjny (°F)",
+  "celsius": "Piekarnik tradycyjny (°C)",
+  "fan": "Termoobieg (°C)",
+  "gas": "Brytyjska skala gazowa",
+  "chart": "Tabela temperatur piekarnika",
+  "fanShort": "Termoobieg °C",
+  "gasShort": "Stopień gazu",
+  "note": "To przybliżone ustawienia pieczenia. Jeśli piekarnik automatycznie dostosowuje temperaturę do termoobiegu, wpisz temperaturę dla piekarnika tradycyjnego.",
+  "copy": "Kopiuj ustawienia",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

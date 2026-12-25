@@ -98302,6 +98302,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer"],
   },
   {
+    slug: "oven-temperature-converter",
+    category: "math",
+    icon: "cake-slice",
+    tags: [
+      "oven temperature converter",
+      "gas mark",
+      "fan oven",
+      "convection oven",
+      "350 F to C",
+      "baking chart",
+      "Fahrenheit",
+      "Celsius",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل درجات حرارة الفرن",
+        description:
+          "اختر درجة حرارة الوصفة بالفهرنهايت أو المئوية أو الفرن بالمروحة أو تدريج الغاز البريطاني. اطّلع على الإعدادات المقابلة وجدول الخَبز من 225 إلى 475 درجة فهرنهايت.",
+      },
+      de: {
+        name: "Ofentemperatur umrechnen",
+        description:
+          "Wähle eine Rezepttemperatur in °F, °C, Umluft °C oder UK Gas Mark. Sieh passende Ofeneinstellungen und eine Backtabelle von 225 °F bis 475 °F.",
+      },
+      en: {
+        name: "Oven Temperature Converter",
+        description:
+          "Choose a recipe temperature in °F, °C, fan °C or UK Gas Mark. See matching oven settings and a baking conversion chart from 225 °F to 475 °F.",
+      },
+      es: {
+        name: "Conversor de temperatura del horno",
+        description:
+          "Elige una temperatura de receta en °F, °C, °C con ventilador o Gas Mark británico. Consulta los ajustes equivalentes y una tabla de 225 °F a 475 °F.",
+      },
+      fr: {
+        name: "Convertisseur de température du four",
+        description:
+          "Choisissez une température en °F, °C, °C chaleur tournante ou Gas Mark britannique. Consultez les réglages équivalents et le tableau de 225 °F à 475 °F.",
+      },
+      he: {
+        name: "ממיר טמפרטורות תנור",
+        description:
+          "בחרו טמפרטורה במעלות פרנהייט, צלזיוס, טורבו או דרגת גז בריטית. הציגו הגדרות מקבילות וטבלת אפייה מ־225 עד 475 מעלות פרנהייט.",
+      },
+      hi: {
+        name: "ओवन तापमान कन्वर्टर",
+        description:
+          "रेसिपी का तापमान °F, °C, फैन ओवन °C या यूके गैस मार्क में चुनें। उसके बराबर सेटिंग और 225–475 °F का बेकिंग चार्ट देखें।",
+      },
+      id: {
+        name: "Konverter Suhu Oven",
+        description:
+          "Pilih suhu resep dalam °F, °C, °C oven kipas, atau Gas Mark Inggris. Lihat pengaturan yang sesuai dan tabel suhu 225–475 °F.",
+      },
+      it: {
+        name: "Convertitore temperatura forno",
+        description:
+          "Scegli una temperatura in °F, °C, °C ventilato o Gas Mark britannico. Consulta le impostazioni equivalenti e la tabella da 225 °F a 475 °F.",
+      },
+      ja: {
+        name: "オーブン温度換算",
+        description:
+          "レシピの華氏・摂氏・ファン使用時の摂氏・英国ガスマークを選び、対応する設定と 225〜475 °F の温度表を確認できます。",
+      },
+      ko: {
+        name: "오븐 온도 변환기",
+        description:
+          "레시피의 °F, °C, 팬 오븐 °C 또는 영국 가스 마크를 선택해 해당 설정과 225~475 °F 베이킹 온도표를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Suhu Ketuhar",
+        description:
+          "Pilih suhu resipi dalam °F, °C, °C kipas atau Gas Mark UK. Lihat tetapan sepadan dan jadual suhu 225–475 °F.",
+      },
+      nl: {
+        name: "Oventemperatuur omrekenen",
+        description:
+          "Kies een recepttemperatuur in °F, °C, hetelucht °C of Britse Gas Mark. Bekijk de bijbehorende ovenstanden en een baktabel van 225 °F tot 475 °F.",
+      },
+      no: {
+        name: "Omregning av ovnstemperatur",
+        description:
+          "Velg en oppskriftstemperatur i °F, °C, varmluft °C eller britisk Gas Mark. Se tilsvarende ovnsinnstillinger og en steketabell fra 225 °F til 475 °F.",
+      },
+      pl: {
+        name: "Przelicznik temperatury piekarnika",
+        description:
+          "Wybierz temperaturę przepisu w °F, °C, °C z termoobiegiem lub brytyjskiej skali gazowej. Sprawdź odpowiedniki i tabelę od 225 do 475 °F.",
+      },
+      pt: {
+        name: "Conversor de temperatura do forno",
+        description:
+          "Escolha uma temperatura em °F, °C, °C com ventilação ou Gas Mark britânico. Veja os ajustes equivalentes e a tabela de 225 °F a 475 °F.",
+      },
+      ru: {
+        name: "Конвертер температуры духовки",
+        description:
+          "Выберите температуру рецепта в °F, °C, °C с конвекцией или по британской газовой шкале. Смотрите соответствующие настройки и таблицу от 225 до 475 °F.",
+      },
+      sv: {
+        name: "Omvandla ugnstemperatur",
+        description:
+          "Välj en recepttemperatur i °F, °C, varmluft °C eller brittisk Gas Mark. Se motsvarande ugnsinställningar och en baktabell från 225 °F till 475 °F.",
+      },
+      th: {
+        name: "ตัวแปลงอุณหภูมิเตาอบ",
+        description:
+          "เลือกอุณหภูมิในสูตรเป็น °F, °C, °C สำหรับเตาอบพัดลม หรือ Gas Mark ของสหราชอาณาจักร เพื่อดูค่าที่เทียบกันและตาราง 225–475 °F",
+      },
+      tr: {
+        name: "Fırın Sıcaklığı Dönüştürücü",
+        description:
+          "Tarif sıcaklığını °F, °C, fanlı °C veya İngiliz gaz derecesi olarak seçin. Karşılık gelen ayarları ve 225–475 °F pişirme tablosunu görün.",
+      },
+      vi: {
+        name: "Chuyển đổi nhiệt độ lò nướng",
+        description:
+          "Chọn nhiệt độ công thức theo °F, °C, °C lò quạt hoặc Gas Mark Anh. Xem mức cài đặt tương ứng và bảng nhiệt độ 225–475 °F.",
+      },
+      "zh-CN": {
+        name: "烤箱温度换算器",
+        description:
+          "选择食谱中的华氏度、摄氏度、热风摄氏度或英国燃气档位，查看对应设置和 225–475 °F 烘焙温度对照表。",
+      },
+      "zh-TW": {
+        name: "烤箱溫度換算器",
+        description:
+          "選擇食譜中的華氏、攝氏、熱風攝氏溫度或英國瓦斯爐檔位，查看對應設定及 225–475 °F 烘焙溫度對照表。",
+      },
+    },
+    relatedTools: [
+      "unit-converter",
+      "cake-pan-converter",
+      "cups-to-grams-converter",
+      "recipe-scaler",
+    ],
+  },
+  {
     slug: "overtime-pay-calculator",
     category: "finance",
     secondaryCategories: ["time"],
@@ -248961,6 +249099,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["geojson-viewer"],
+  },
+  "oven-temperature-converter": {
+    slug: "oven-temperature-converter",
+    category: "math",
+    icon: "cake-slice",
+    tags: [
+      "oven temperature converter",
+      "gas mark",
+      "fan oven",
+      "convection oven",
+      "350 F to C",
+      "baking chart",
+      "Fahrenheit",
+      "Celsius",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل درجات حرارة الفرن",
+        description:
+          "اختر درجة حرارة الوصفة بالفهرنهايت أو المئوية أو الفرن بالمروحة أو تدريج الغاز البريطاني. اطّلع على الإعدادات المقابلة وجدول الخَبز من 225 إلى 475 درجة فهرنهايت.",
+      },
+      de: {
+        name: "Ofentemperatur umrechnen",
+        description:
+          "Wähle eine Rezepttemperatur in °F, °C, Umluft °C oder UK Gas Mark. Sieh passende Ofeneinstellungen und eine Backtabelle von 225 °F bis 475 °F.",
+      },
+      en: {
+        name: "Oven Temperature Converter",
+        description:
+          "Choose a recipe temperature in °F, °C, fan °C or UK Gas Mark. See matching oven settings and a baking conversion chart from 225 °F to 475 °F.",
+      },
+      es: {
+        name: "Conversor de temperatura del horno",
+        description:
+          "Elige una temperatura de receta en °F, °C, °C con ventilador o Gas Mark británico. Consulta los ajustes equivalentes y una tabla de 225 °F a 475 °F.",
+      },
+      fr: {
+        name: "Convertisseur de température du four",
+        description:
+          "Choisissez une température en °F, °C, °C chaleur tournante ou Gas Mark britannique. Consultez les réglages équivalents et le tableau de 225 °F à 475 °F.",
+      },
+      he: {
+        name: "ממיר טמפרטורות תנור",
+        description:
+          "בחרו טמפרטורה במעלות פרנהייט, צלזיוס, טורבו או דרגת גז בריטית. הציגו הגדרות מקבילות וטבלת אפייה מ־225 עד 475 מעלות פרנהייט.",
+      },
+      hi: {
+        name: "ओवन तापमान कन्वर्टर",
+        description:
+          "रेसिपी का तापमान °F, °C, फैन ओवन °C या यूके गैस मार्क में चुनें। उसके बराबर सेटिंग और 225–475 °F का बेकिंग चार्ट देखें।",
+      },
+      id: {
+        name: "Konverter Suhu Oven",
+        description:
+          "Pilih suhu resep dalam °F, °C, °C oven kipas, atau Gas Mark Inggris. Lihat pengaturan yang sesuai dan tabel suhu 225–475 °F.",
+      },
+      it: {
+        name: "Convertitore temperatura forno",
+        description:
+          "Scegli una temperatura in °F, °C, °C ventilato o Gas Mark britannico. Consulta le impostazioni equivalenti e la tabella da 225 °F a 475 °F.",
+      },
+      ja: {
+        name: "オーブン温度換算",
+        description:
+          "レシピの華氏・摂氏・ファン使用時の摂氏・英国ガスマークを選び、対応する設定と 225〜475 °F の温度表を確認できます。",
+      },
+      ko: {
+        name: "오븐 온도 변환기",
+        description:
+          "레시피의 °F, °C, 팬 오븐 °C 또는 영국 가스 마크를 선택해 해당 설정과 225~475 °F 베이킹 온도표를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Suhu Ketuhar",
+        description:
+          "Pilih suhu resipi dalam °F, °C, °C kipas atau Gas Mark UK. Lihat tetapan sepadan dan jadual suhu 225–475 °F.",
+      },
+      nl: {
+        name: "Oventemperatuur omrekenen",
+        description:
+          "Kies een recepttemperatuur in °F, °C, hetelucht °C of Britse Gas Mark. Bekijk de bijbehorende ovenstanden en een baktabel van 225 °F tot 475 °F.",
+      },
+      no: {
+        name: "Omregning av ovnstemperatur",
+        description:
+          "Velg en oppskriftstemperatur i °F, °C, varmluft °C eller britisk Gas Mark. Se tilsvarende ovnsinnstillinger og en steketabell fra 225 °F til 475 °F.",
+      },
+      pl: {
+        name: "Przelicznik temperatury piekarnika",
+        description:
+          "Wybierz temperaturę przepisu w °F, °C, °C z termoobiegiem lub brytyjskiej skali gazowej. Sprawdź odpowiedniki i tabelę od 225 do 475 °F.",
+      },
+      pt: {
+        name: "Conversor de temperatura do forno",
+        description:
+          "Escolha uma temperatura em °F, °C, °C com ventilação ou Gas Mark britânico. Veja os ajustes equivalentes e a tabela de 225 °F a 475 °F.",
+      },
+      ru: {
+        name: "Конвертер температуры духовки",
+        description:
+          "Выберите температуру рецепта в °F, °C, °C с конвекцией или по британской газовой шкале. Смотрите соответствующие настройки и таблицу от 225 до 475 °F.",
+      },
+      sv: {
+        name: "Omvandla ugnstemperatur",
+        description:
+          "Välj en recepttemperatur i °F, °C, varmluft °C eller brittisk Gas Mark. Se motsvarande ugnsinställningar och en baktabell från 225 °F till 475 °F.",
+      },
+      th: {
+        name: "ตัวแปลงอุณหภูมิเตาอบ",
+        description:
+          "เลือกอุณหภูมิในสูตรเป็น °F, °C, °C สำหรับเตาอบพัดลม หรือ Gas Mark ของสหราชอาณาจักร เพื่อดูค่าที่เทียบกันและตาราง 225–475 °F",
+      },
+      tr: {
+        name: "Fırın Sıcaklığı Dönüştürücü",
+        description:
+          "Tarif sıcaklığını °F, °C, fanlı °C veya İngiliz gaz derecesi olarak seçin. Karşılık gelen ayarları ve 225–475 °F pişirme tablosunu görün.",
+      },
+      vi: {
+        name: "Chuyển đổi nhiệt độ lò nướng",
+        description:
+          "Chọn nhiệt độ công thức theo °F, °C, °C lò quạt hoặc Gas Mark Anh. Xem mức cài đặt tương ứng và bảng nhiệt độ 225–475 °F.",
+      },
+      "zh-CN": {
+        name: "烤箱温度换算器",
+        description:
+          "选择食谱中的华氏度、摄氏度、热风摄氏度或英国燃气档位，查看对应设置和 225–475 °F 烘焙温度对照表。",
+      },
+      "zh-TW": {
+        name: "烤箱溫度換算器",
+        description:
+          "選擇食譜中的華氏、攝氏、熱風攝氏溫度或英國瓦斯爐檔位，查看對應設定及 225–475 °F 烘焙溫度對照表。",
+      },
+    },
+    relatedTools: [
+      "unit-converter",
+      "cake-pan-converter",
+      "cups-to-grams-converter",
+      "recipe-scaler",
+    ],
   },
   "overtime-pay-calculator": {
     slug: "overtime-pay-calculator",

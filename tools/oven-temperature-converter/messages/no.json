@@ -1,0 +1,15 @@
+{
+  "settings": "Ovnsinnstillinger",
+  "hint": "Endre én innstilling for å oppdatere de tre andre.",
+  "fahrenheit": "Over- og undervarme (°F)",
+  "celsius": "Over- og undervarme (°C)",
+  "fan": "Varmluft (°C)",
+  "gas": "Britisk Gas Mark",
+  "chart": "Tabell for ovnstemperatur",
+  "fanShort": "Varmluft °C",
+  "gasShort": "Gas Mark",
+  "note": "Dette er omtrentlige steketemperaturer. Hvis ovnen justerer temperaturen automatisk for varmluft, oppgi temperaturen for over- og undervarme.",
+  "copy": "Kopier innstillinger",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

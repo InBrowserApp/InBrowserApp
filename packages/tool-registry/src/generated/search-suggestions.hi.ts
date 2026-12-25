@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "ओवन तापमान कन्वर्टर",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "ओवरटाइम वेतन कैलकुलेटर",
     slug: "overtime-pay-calculator",

@@ -745,6 +745,7 @@
     "@tool/opml-editor": "workspace:*",
     "@tool/orbital-diagram-practice": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",
+    "@tool/oven-temperature-converter": "workspace:*",
     "@tool/overtime-pay-calculator": "workspace:*",
     "@tool/paint-calculator": "workspace:*",
     "@tool/parquet-viewer": "workspace:*",
