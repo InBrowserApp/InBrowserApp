@@ -98350,6 +98350,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "webm-to-mp4-converter",
+    language: "ar",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "de",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "en",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "es",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "fr",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "he",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "hi",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "id",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "it",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "ja",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "ko",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "ms",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "nl",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "no",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "pl",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "pt",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "ru",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "sv",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "th",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "tr",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "vi",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "webm-to-mp4-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "wedding-seating-chart-maker",
     language: "ar",
   },

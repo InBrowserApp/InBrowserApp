@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choisir une vidéo WebM",
+  "changeFile": "Changer de vidéo",
+  "dropHint": "ou déposez une vidéo ici",
+  "privacy": "Votre vidéo reste sur cet appareil.",
+  "sourcePreviewError": "Votre navigateur ne peut pas prévisualiser la source. Vous pouvez quand même exporter un MP4.",
+  "cancel": "Annuler",
+  "failed": "Impossible de convertir cette vidéo. Essayez un fichier WebM lisible avec une vidéo VP8 ou VP9.",
+  "ready": "MP4 prêt",
+  "preview": "Prévisualiser la vidéo exportée",
+  "download": "Télécharger le MP4",
+  "sourcePreview": "Vidéo d’origine",
+  "limits": "Jusqu’à 100 Mio. Les pistes principales vidéo et audio sont converties en H.264 et AAC.",
+  "working": "Conversion en MP4…",
+  "tooLarge": "Choisissez une vidéo de 100 Mio maximum.",
+  "previewError": "Téléchargez le MP4 pour le lire dans un lecteur compatible avec son codec.",
+  "convert": "Convertir en MP4"
+}

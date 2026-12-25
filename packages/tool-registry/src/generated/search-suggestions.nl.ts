@@ -5348,6 +5348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "video",
+    name: "WebM naar MP4 converteren",
+    slug: "webm-to-mp4-converter",
+  },
+  {
     category: "diagram",
     name: "Tafelindeling voor bruiloften",
     slug: "wedding-seating-chart-maker",

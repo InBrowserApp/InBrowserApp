@@ -1,0 +1,18 @@
+{
+  "chooseFile": "WebM動画を選択",
+  "changeFile": "動画を変更",
+  "dropHint": "または動画をここにドロップ",
+  "privacy": "動画はこのデバイス内に留まります。",
+  "sourcePreviewError": "ブラウザーで元動画をプレビューできませんが、MP4を出力できます。",
+  "cancel": "キャンセル",
+  "failed": "動画を変換できませんでした。再生可能なVP8またはVP9のWebMファイルをお試しください。",
+  "ready": "MP4の準備完了",
+  "preview": "出力動画をプレビュー",
+  "download": "MP4をダウンロード",
+  "sourcePreview": "元動画",
+  "limits": "最大100 MiB。メインの映像・音声トラックをH.264とAACに変換します。",
+  "working": "MP4に変換中…",
+  "tooLarge": "100 MiB以下の動画を選択してください。",
+  "previewError": "MP4をダウンロードし、対応コーデックの動画プレーヤーで再生してください。",
+  "convert": "MP4に変換"
+}

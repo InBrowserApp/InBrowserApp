@@ -1,0 +1,18 @@
+{
+  "chooseFile": "WebM-video kiezen",
+  "changeFile": "Video wijzigen",
+  "dropHint": "of zet hier een video neer",
+  "privacy": "Je video blijft op dit apparaat.",
+  "sourcePreviewError": "Je browser kan deze bron niet afspelen. Je kunt nog steeds een MP4 exporteren.",
+  "cancel": "Annuleren",
+  "failed": "Deze video kon niet worden geconverteerd. Probeer een afspeelbaar WebM-bestand met VP8- of VP9-video.",
+  "ready": "MP4 gereed",
+  "preview": "Geëxporteerde video bekijken",
+  "download": "MP4 downloaden",
+  "sourcePreview": "Originele video",
+  "limits": "Maximaal 100 MiB. De hoofdsporen voor video en audio worden geconverteerd naar H.264 en AAC.",
+  "working": "Converteren naar MP4…",
+  "tooLarge": "Kies een video van maximaal 100 MiB.",
+  "previewError": "Download de MP4 en speel deze af in een videospeler die de codec ondersteunt.",
+  "convert": "Converteren naar MP4"
+}

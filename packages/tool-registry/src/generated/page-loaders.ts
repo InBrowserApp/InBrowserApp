@@ -1325,6 +1325,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webarchive-to-html-converter": () =>
     import("@tool/webarchive-to-html-converter/page"),
   "webcam-test": () => import("@tool/webcam-test/page"),
+  "webm-to-mp4-converter": () => import("@tool/webm-to-mp4-converter/page"),
   "wedding-seating-chart-maker": () =>
     import("@tool/wedding-seating-chart-maker/page"),
   "weighted-average-calculator": () =>

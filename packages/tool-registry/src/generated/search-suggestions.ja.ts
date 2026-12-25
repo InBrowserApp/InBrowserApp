@@ -5348,6 +5348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "video",
+    name: "WebMからMP4への変換",
+    slug: "webm-to-mp4-converter",
+  },
+  {
     category: "diagram",
     name: "結婚式の席次表作成ツール",
     slug: "wedding-seating-chart-maker",

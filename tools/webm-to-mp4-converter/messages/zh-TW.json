@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇 WebM 影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片保留在此裝置上。",
+  "sourcePreviewError": "瀏覽器無法預覽原影片，但仍可匯出 MP4。",
+  "cancel": "取消",
+  "failed": "無法轉換此影片。請嘗試可播放的 VP8 或 VP9 WebM 檔案。",
+  "ready": "MP4 已準備好",
+  "preview": "預覽匯出的影片",
+  "download": "下載 MP4",
+  "sourcePreview": "原影片",
+  "limits": "最大 100 MiB。主要影片和音訊軌將轉換為 H.264 和 AAC。",
+  "working": "正在轉換為 MP4…",
+  "tooLarge": "請選擇不超過 100 MiB 的影片。",
+  "previewError": "請下載 MP4，並在支援其編解碼器的影片播放器中播放。",
+  "convert": "轉換為 MP4"
+}

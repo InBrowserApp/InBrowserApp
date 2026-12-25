@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih video WebM",
+  "changeFile": "Tukar video",
+  "dropHint": "atau lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "sourcePreviewError": "Pelayar tidak dapat mempratonton sumber ini. Anda masih boleh mengeksport MP4.",
+  "cancel": "Batal",
+  "failed": "Video tidak dapat ditukar. Cuba fail WebM yang boleh dimainkan dengan video VP8 atau VP9.",
+  "ready": "MP4 sedia",
+  "preview": "Pratonton video yang dieksport",
+  "download": "Muat turun MP4",
+  "sourcePreview": "Video asal",
+  "limits": "Sehingga 100 MiB. Trek video dan audio utama ditukar kepada H.264 dan AAC.",
+  "working": "Menukar kepada MP4…",
+  "tooLarge": "Pilih video 100 MiB atau kurang.",
+  "previewError": "Muat turun MP4 untuk dimainkan dalam pemain video yang menyokong kodeknya.",
+  "convert": "Tukar kepada MP4"
+}

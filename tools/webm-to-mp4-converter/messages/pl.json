@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz film WebM",
+  "changeFile": "Zmień film",
+  "dropHint": "lub upuść tutaj film",
+  "privacy": "Film pozostaje na tym urządzeniu.",
+  "sourcePreviewError": "Przeglądarka nie może wyświetlić podglądu źródła. Nadal możesz wyeksportować MP4.",
+  "cancel": "Anuluj",
+  "failed": "Nie udało się przekonwertować filmu. Spróbuj odtwarzalnego pliku WebM z obrazem VP8 lub VP9.",
+  "ready": "MP4 gotowe",
+  "preview": "Podgląd wyeksportowanego filmu",
+  "download": "Pobierz MP4",
+  "sourcePreview": "Oryginalny film",
+  "limits": "Do 100 MiB. Główne ścieżki obrazu i dźwięku są konwertowane do H.264 i AAC.",
+  "working": "Konwertowanie do MP4…",
+  "tooLarge": "Wybierz film o rozmiarze do 100 MiB.",
+  "previewError": "Pobierz MP4 i odtwórz go w odtwarzaczu obsługującym jego kodek.",
+  "convert": "Konwertuj do MP4"
+}

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg WebM-video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "sourcePreviewError": "Nettleseren kan ikke forhåndsvise kilden. Du kan likevel eksportere MP4.",
+  "cancel": "Avbryt",
+  "failed": "Kunne ikke konvertere videoen. Prøv en spillbar WebM-fil med VP8- eller VP9-video.",
+  "ready": "MP4 klar",
+  "preview": "Forhåndsvis eksportert video",
+  "download": "Last ned MP4",
+  "sourcePreview": "Original video",
+  "limits": "Opptil 100 MiB. Hovedsporene for video og lyd konverteres til H.264 og AAC.",
+  "working": "Konverterer til MP4…",
+  "tooLarge": "Velg en video på høyst 100 MiB.",
+  "previewError": "Last ned MP4-filen og spill den av i en videospiller som støtter kodeken.",
+  "convert": "Konverter til MP4"
+}

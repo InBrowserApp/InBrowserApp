@@ -142386,6 +142386,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["camera", "microphone-test"],
   },
   {
+    slug: "webm-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "WebM to MP4",
+      "convert WebM",
+      "VP8",
+      "VP9",
+      "H.264",
+      "Opus",
+      "AAC",
+      "screen recording",
+      "video converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول WebM إلى MP4",
+        description:
+          "حوّل فيديو WebM وتسجيلات الشاشة إلى MP4 بفيديو H.264 وصوت AAC، وعاين النتيجة ونزّلها دون رفع الملف.",
+      },
+      de: {
+        name: "WebM in MP4 umwandeln",
+        description:
+          "Wandle WebM-Videos und Bildschirmaufnahmen in MP4 mit H.264-Video und AAC-Audio um. Vorschau und Download ohne Upload.",
+      },
+      en: {
+        name: "WebM to MP4 Converter",
+        description:
+          "Convert WebM videos and screen recordings to MP4 with H.264 video and AAC audio. Preview and download the result without uploading your file.",
+      },
+      es: {
+        name: "Convertir WebM a MP4",
+        description:
+          "Convierte vídeos WebM y grabaciones de pantalla a MP4 con vídeo H.264 y audio AAC. Previsualiza y descarga el resultado sin subir el archivo.",
+      },
+      fr: {
+        name: "Convertir WebM en MP4",
+        description:
+          "Convertissez des vidéos WebM et enregistrements d’écran en MP4 avec vidéo H.264 et audio AAC. Prévisualisez et téléchargez le résultat sans envoyer votre fichier.",
+      },
+      he: {
+        name: "ממיר WebM ל־MP4",
+        description:
+          "המירו סרטוני WebM והקלטות מסך ל־MP4 עם וידאו H.264 ושמע AAC. צפו בתוצאה והורידו אותה ללא העלאת הקובץ.",
+      },
+      hi: {
+        name: "WebM से MP4 कन्वर्टर",
+        description:
+          "WebM वीडियो और स्क्रीन रिकॉर्डिंग को H.264 वीडियो और AAC ऑडियो वाले MP4 में बदलें। फ़ाइल अपलोड किए बिना परिणाम देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter WebM ke MP4",
+        description:
+          "Konversi video WebM dan rekaman layar ke MP4 dengan video H.264 dan audio AAC. Pratinjau dan unduh hasil tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertire WebM in MP4",
+        description:
+          "Converti video WebM e registrazioni dello schermo in MP4 con video H.264 e audio AAC. Visualizza e scarica il risultato senza caricare il file.",
+      },
+      ja: {
+        name: "WebMからMP4への変換",
+        description:
+          "WebM動画や画面収録をH.264動画とAAC音声のMP4に変換します。ファイルをアップロードせずにプレビュー、ダウンロードできます。",
+      },
+      ko: {
+        name: "WebM MP4 변환기",
+        description:
+          "WebM 동영상과 화면 녹화를 H.264 영상과 AAC 오디오가 포함된 MP4로 변환합니다. 파일을 업로드하지 않고 미리 보고 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar WebM kepada MP4",
+        description:
+          "Tukar video WebM dan rakaman skrin kepada MP4 dengan video H.264 dan audio AAC. Pratonton dan muat turun hasil tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "WebM naar MP4 converteren",
+        description:
+          "Converteer WebM-video’s en schermopnames naar MP4 met H.264-video en AAC-audio. Bekijk en download het resultaat zonder upload.",
+      },
+      no: {
+        name: "Konverter WebM til MP4",
+        description:
+          "Konverter WebM-videoer og skjermopptak til MP4 med H.264-video og AAC-lyd. Se og last ned resultatet uten opplasting.",
+      },
+      pl: {
+        name: "Konwerter WebM na MP4",
+        description:
+          "Konwertuj filmy WebM i nagrania ekranu do MP4 z obrazem H.264 i dźwiękiem AAC. Obejrzyj i pobierz wynik bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Converter WebM para MP4",
+        description:
+          "Converta vídeos WebM e gravações de tela para MP4 com vídeo H.264 e áudio AAC. Veja e baixe o resultado sem enviar seu arquivo.",
+      },
+      ru: {
+        name: "Конвертер WebM в MP4",
+        description:
+          "Конвертируйте видео WebM и записи экрана в MP4 с видео H.264 и звуком AAC. Просмотрите и скачайте результат без загрузки файла.",
+      },
+      sv: {
+        name: "Konvertera WebM till MP4",
+        description:
+          "Konvertera WebM-videor och skärminspelningar till MP4 med H.264-video och AAC-ljud. Förhandsgranska och ladda ner utan uppladdning.",
+      },
+      th: {
+        name: "แปลง WebM เป็น MP4",
+        description:
+          "แปลงวิดีโอ WebM และบันทึกหน้าจอเป็น MP4 ที่มีวิดีโอ H.264 และเสียง AAC ดูตัวอย่างและดาวน์โหลดโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "WebM’den MP4’e Dönüştürücü",
+        description:
+          "WebM videolarını ve ekran kayıtlarını H.264 video ve AAC ses içeren MP4’e dönüştürün. Dosyayı yüklemeden sonucu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Chuyển WebM sang MP4",
+        description:
+          "Chuyển video WebM và bản ghi màn hình sang MP4 với video H.264 và âm thanh AAC. Xem trước và tải kết quả mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "WebM 转 MP4",
+        description:
+          "在浏览器中将 WebM 视频和录屏转为 MP4，采用 H.264 视频和 AAC 音频编码。可直接预览和下载，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "WebM 轉 MP4 轉換器",
+        description:
+          "將 WebM 影片和螢幕錄影轉換為 H.264 影片、AAC 音訊的 MP4，無須上傳即可預覽和下載。",
+      },
+    },
+    relatedGroups: ["video-format-conversion"],
+    relatedTools: [
+      "screen-recorder",
+      "video-compressor",
+      "mkv-to-mp4-converter",
+      "mov-to-mp4-converter",
+    ],
+  },
+  {
     slug: "wedding-seating-chart-maker",
     category: "diagram",
     icon: "layout-grid",
@@ -290006,6 +290146,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["camera-capture", "video-recording"],
     relatedTools: ["camera", "microphone-test"],
+  },
+  "webm-to-mp4-converter": {
+    slug: "webm-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "WebM to MP4",
+      "convert WebM",
+      "VP8",
+      "VP9",
+      "H.264",
+      "Opus",
+      "AAC",
+      "screen recording",
+      "video converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول WebM إلى MP4",
+        description:
+          "حوّل فيديو WebM وتسجيلات الشاشة إلى MP4 بفيديو H.264 وصوت AAC، وعاين النتيجة ونزّلها دون رفع الملف.",
+      },
+      de: {
+        name: "WebM in MP4 umwandeln",
+        description:
+          "Wandle WebM-Videos und Bildschirmaufnahmen in MP4 mit H.264-Video und AAC-Audio um. Vorschau und Download ohne Upload.",
+      },
+      en: {
+        name: "WebM to MP4 Converter",
+        description:
+          "Convert WebM videos and screen recordings to MP4 with H.264 video and AAC audio. Preview and download the result without uploading your file.",
+      },
+      es: {
+        name: "Convertir WebM a MP4",
+        description:
+          "Convierte vídeos WebM y grabaciones de pantalla a MP4 con vídeo H.264 y audio AAC. Previsualiza y descarga el resultado sin subir el archivo.",
+      },
+      fr: {
+        name: "Convertir WebM en MP4",
+        description:
+          "Convertissez des vidéos WebM et enregistrements d’écran en MP4 avec vidéo H.264 et audio AAC. Prévisualisez et téléchargez le résultat sans envoyer votre fichier.",
+      },
+      he: {
+        name: "ממיר WebM ל־MP4",
+        description:
+          "המירו סרטוני WebM והקלטות מסך ל־MP4 עם וידאו H.264 ושמע AAC. צפו בתוצאה והורידו אותה ללא העלאת הקובץ.",
+      },
+      hi: {
+        name: "WebM से MP4 कन्वर्टर",
+        description:
+          "WebM वीडियो और स्क्रीन रिकॉर्डिंग को H.264 वीडियो और AAC ऑडियो वाले MP4 में बदलें। फ़ाइल अपलोड किए बिना परिणाम देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter WebM ke MP4",
+        description:
+          "Konversi video WebM dan rekaman layar ke MP4 dengan video H.264 dan audio AAC. Pratinjau dan unduh hasil tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertire WebM in MP4",
+        description:
+          "Converti video WebM e registrazioni dello schermo in MP4 con video H.264 e audio AAC. Visualizza e scarica il risultato senza caricare il file.",
+      },
+      ja: {
+        name: "WebMからMP4への変換",
+        description:
+          "WebM動画や画面収録をH.264動画とAAC音声のMP4に変換します。ファイルをアップロードせずにプレビュー、ダウンロードできます。",
+      },
+      ko: {
+        name: "WebM MP4 변환기",
+        description:
+          "WebM 동영상과 화면 녹화를 H.264 영상과 AAC 오디오가 포함된 MP4로 변환합니다. 파일을 업로드하지 않고 미리 보고 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar WebM kepada MP4",
+        description:
+          "Tukar video WebM dan rakaman skrin kepada MP4 dengan video H.264 dan audio AAC. Pratonton dan muat turun hasil tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "WebM naar MP4 converteren",
+        description:
+          "Converteer WebM-video’s en schermopnames naar MP4 met H.264-video en AAC-audio. Bekijk en download het resultaat zonder upload.",
+      },
+      no: {
+        name: "Konverter WebM til MP4",
+        description:
+          "Konverter WebM-videoer og skjermopptak til MP4 med H.264-video og AAC-lyd. Se og last ned resultatet uten opplasting.",
+      },
+      pl: {
+        name: "Konwerter WebM na MP4",
+        description:
+          "Konwertuj filmy WebM i nagrania ekranu do MP4 z obrazem H.264 i dźwiękiem AAC. Obejrzyj i pobierz wynik bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Converter WebM para MP4",
+        description:
+          "Converta vídeos WebM e gravações de tela para MP4 com vídeo H.264 e áudio AAC. Veja e baixe o resultado sem enviar seu arquivo.",
+      },
+      ru: {
+        name: "Конвертер WebM в MP4",
+        description:
+          "Конвертируйте видео WebM и записи экрана в MP4 с видео H.264 и звуком AAC. Просмотрите и скачайте результат без загрузки файла.",
+      },
+      sv: {
+        name: "Konvertera WebM till MP4",
+        description:
+          "Konvertera WebM-videor och skärminspelningar till MP4 med H.264-video och AAC-ljud. Förhandsgranska och ladda ner utan uppladdning.",
+      },
+      th: {
+        name: "แปลง WebM เป็น MP4",
+        description:
+          "แปลงวิดีโอ WebM และบันทึกหน้าจอเป็น MP4 ที่มีวิดีโอ H.264 และเสียง AAC ดูตัวอย่างและดาวน์โหลดโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "WebM’den MP4’e Dönüştürücü",
+        description:
+          "WebM videolarını ve ekran kayıtlarını H.264 video ve AAC ses içeren MP4’e dönüştürün. Dosyayı yüklemeden sonucu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Chuyển WebM sang MP4",
+        description:
+          "Chuyển video WebM và bản ghi màn hình sang MP4 với video H.264 và âm thanh AAC. Xem trước và tải kết quả mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "WebM 转 MP4",
+        description:
+          "在浏览器中将 WebM 视频和录屏转为 MP4，采用 H.264 视频和 AAC 音频编码。可直接预览和下载，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "WebM 轉 MP4 轉換器",
+        description:
+          "將 WebM 影片和螢幕錄影轉換為 H.264 影片、AAC 音訊的 MP4，無須上傳即可預覽和下載。",
+      },
+    },
+    relatedGroups: ["video-format-conversion"],
+    relatedTools: [
+      "screen-recorder",
+      "video-compressor",
+      "mkv-to-mp4-converter",
+      "mov-to-mp4-converter",
+    ],
   },
   "wedding-seating-chart-maker": {
     slug: "wedding-seating-chart-maker",
