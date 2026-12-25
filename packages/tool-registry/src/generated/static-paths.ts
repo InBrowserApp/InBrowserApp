@@ -82986,6 +82986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "room-lighting-calculator",
+    language: "ar",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "de",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "en",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "es",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "fr",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "he",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "hi",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "id",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "it",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "ja",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "ko",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "ms",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "nl",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "no",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "pl",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "pt",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "ru",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "sv",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "th",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "tr",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "vi",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "room-lighting-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "room-mode-calculator",
     language: "ar",
   },

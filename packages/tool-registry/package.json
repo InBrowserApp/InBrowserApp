@@ -909,6 +909,7 @@
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/roof-pitch-calculator": "workspace:*",
     "@tool/room-layout-planner": "workspace:*",
+    "@tool/room-lighting-calculator": "workspace:*",
     "@tool/room-mode-calculator": "workspace:*",
     "@tool/rot-cipher": "workspace:*",
     "@tool/rotating-shift-schedule-generator": "workspace:*",

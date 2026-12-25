@@ -4513,6 +4513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-layout-planner",
   },
   {
+    category: "science",
+    name: "Kalkulator Pencahayaan Bilik",
+    slug: "room-lighting-calculator",
+  },
+  {
     category: "audio",
     name: "Kalkulator Mod Akustik Bilik",
     slug: "room-mode-calculator",

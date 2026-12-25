@@ -4513,6 +4513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-layout-planner",
   },
   {
+    category: "science",
+    name: "Beregn rombelysning",
+    slug: "room-lighting-calculator",
+  },
+  {
     category: "audio",
     name: "Beregn rommoder",
     slug: "room-mode-calculator",
