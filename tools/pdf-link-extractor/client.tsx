@@ -6,7 +6,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { FileText, Download, LoaderCircle } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
-import { writeCsv } from "@workspace/record-csv"
+import { csvPreview } from "@workspace/record-csv/preview"
 import type { Link, Result } from "./extract"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -95,10 +95,11 @@ function List({
   }, [search, links])
   const numbers = new Intl.NumberFormat(lang, { useGrouping: false })
   function download() {
-    const csv = writeCsv(
+    // Quote alternate delimiters inside URLs for spreadsheet imports.
+    const { csv } = csvPreview([
       ["URL", m.pages],
-      matches.map((link) => [link.url, link.pages.join(", ")])
-    )
+      ...matches.map(({ url, pages }) => [url, pages.join(", ")]),
+    ])
     const filename = fitDownloadName(
       (name.replace(/\.pdf$/i, "") || "pdf") + "-links.csv"
     )

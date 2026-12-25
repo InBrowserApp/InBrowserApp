@@ -163,3 +163,15 @@ it("terminates the pending document on cancel", async () => {
   await act(async () => finish({ numPages: 1 }))
   expect(screen.queryByRole("alert")).toBeNull()
 })
+it("keeps semicolons in the quoted URL field on spreadsheet import", async () => {
+  const choose = setup()
+  const url = "https://example.org/doc;=1+1;test"
+  pages([{ ...link, url }])
+  choose()
+  await screen.findByText(url)
+  click(m.download)
+  const [blob] = vi.mocked(downloadBlob).mock.calls[0]!
+  const text = await blob.text()
+  expect(text).toContain(`"${url}","1"`)
+  expect(readCsvRows(text)[1]).toEqual([url, "1"])
+})
