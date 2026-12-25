@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "圍籬立柱計算機",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "檔案校驗碼驗證器",
     slug: "file-checksum-verifier",

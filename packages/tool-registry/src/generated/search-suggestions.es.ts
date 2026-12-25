@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de postes para vallas",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "Verificador de sumas de comprobación de archivos",
     slug: "file-checksum-verifier",

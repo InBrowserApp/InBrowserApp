@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Tiang Pagar",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "Verifikasi Checksum Berkas",
     slug: "file-checksum-verifier",

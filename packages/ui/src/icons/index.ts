@@ -101,6 +101,7 @@ export {
   Eye,
   EyeOff,
   FastForward,
+  Fence,
   Flag,
   Maximize2,
   Minimize2,

@@ -45525,6 +45525,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fence-post-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "fence",
+    tags: [
+      "fence post calculator",
+      "fence post spacing",
+      "fencing calculator",
+      "fence layout",
+      "post centers",
+      "fence panels",
+      "post count",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أعمدة السياج",
+        description:
+          "احسب عدد أعمدة السياج والمسافة بين مراكزها. حدّد مواضع الأعمدة بتباعد متساوٍ على كل جزء مستقيم من السياج، مع مراعاة الزوايا والأسوار المغلقة.",
+      },
+      de: {
+        name: "Zaunpfosten-Rechner",
+        description:
+          "Berechne die Anzahl der Zaunpfosten und den gleichmäßigen Pfostenabstand für jeden Abschnitt. Erhalte die Positionen auch für Ecken und geschlossene Zäune.",
+      },
+      en: {
+        name: "Fence Post Calculator",
+        description:
+          "Calculate how many fence posts you need and how far apart to set them. Get equal spacing and post positions for straight runs, corners and closed fences.",
+      },
+      es: {
+        name: "Calculadora de postes para vallas",
+        description:
+          "Calcula cuántos postes necesitas para tu valla y a qué distancia colocarlos. Obtén las posiciones por tramo, con esquinas y perímetros cerrados.",
+      },
+      fr: {
+        name: "Calcul du nombre de poteaux de clôture",
+        description:
+          "Calculez le nombre de poteaux et leur entraxe pour chaque tronçon de clôture. Repérez les emplacements, y compris aux angles et sur un périmètre fermé.",
+      },
+      he: {
+        name: "מחשבון עמודים לגדר",
+        description:
+          "חשבו כמה עמודים דרושים לגדר ומה המרחק ביניהם. קבלו את המיקום של כל עמוד במרווחים שווים בכל מקטע ישר, גם בגדר עם פינות או בגדר סגורה.",
+      },
+      hi: {
+        name: "बाड़ के खंभों का कैलकुलेटर",
+        description:
+          "बाड़ के लिए खंभों की संख्या और उनके बीच की बराबर दूरी निकालें। सीधी, कोने वाली या चारों ओर से बंद बाड़ के हर हिस्से में खंभों की जगह जानें।",
+      },
+      id: {
+        name: "Kalkulator Tiang Pagar",
+        description:
+          "Hitung jumlah tiang pagar, jarak yang sama antartiang di setiap ruas, dan posisi tiang dari titik awal untuk pagar lurus, bersudut, atau tertutup.",
+      },
+      it: {
+        name: "Calcolo dei pali per recinzione",
+        description:
+          "Calcola quanti pali servono per la recinzione e a quale distanza posarli. Trova l’interasse e le posizioni per ogni tratto, anche con angoli e perimetri chiusi.",
+      },
+      ja: {
+        name: "フェンス支柱の本数・間隔計算",
+        description:
+          "フェンスの各区間の長さと支柱の最大間隔から、必要な本数、等間隔に並べたときの柱間寸法、始点から各支柱までの距離を計算します。直線、コーナー、外周を一周する配置に対応します。",
+      },
+      ko: {
+        name: "울타리 기둥 계산기",
+        description:
+          "울타리 길이와 최대 기둥 간격을 입력해 필요한 기둥 수를 계산하세요. 직선 구간과 모서리, 한 바퀴 둘러치는 울타리의 구간별 균등 간격과 기둥 위치를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tiang Pagar",
+        description:
+          "Kira bilangan tiang pagar, jarak sekata antara tiang dan kedudukan setiap tiang dari titik mula untuk pagar lurus, bersudut atau yang mengelilingi kawasan.",
+      },
+      nl: {
+        name: "Hekpalen berekenen",
+        description:
+          "Bereken hoeveel palen je nodig hebt en wat de hart-op-hartafstand wordt. Bekijk de paalposities per recht stuk, ook bij hoeken en een gesloten omheining.",
+      },
+      no: {
+        name: "Beregn antall gjerdestolper",
+        description:
+          "Regn ut hvor mange gjerdestolper du trenger og hvor langt det skal være mellom dem. Se plasseringen på hvert strekk, også ved hjørner og rundt en innhegning.",
+      },
+      pl: {
+        name: "Kalkulator słupków ogrodzeniowych",
+        description:
+          "Oblicz liczbę słupków i ich rozstaw. Sprawdź, gdzie wyznaczyć osie słupków na każdym prostym odcinku ogrodzenia, także przy narożnikach i zamkniętym obwodzie.",
+      },
+      pt: {
+        name: "Calculadora de mourões para cerca",
+        description:
+          "Calcule quantos mourões são necessários para a cerca e qual a distância entre eles. Veja onde colocar cada poste em trechos retos, cantos e cercas fechadas.",
+      },
+      ru: {
+        name: "Калькулятор столбов для забора",
+        description:
+          "Рассчитайте количество столбов для забора и расстояние между ними. Получите разметку с равным шагом на каждом прямом участке, с учётом углов и замкнутого периметра.",
+      },
+      sv: {
+        name: "Beräkna antal stängselstolpar",
+        description:
+          "Räkna ut hur många stängselstolpar du behöver och avståndet mellan dem. Se var stolparna ska stå på varje sträcka, även vid hörn och i slutna stängsel.",
+      },
+      th: {
+        name: "เครื่องคำนวณเสารั้ว",
+        description:
+          "คำนวณจำนวนเสารั้วและระยะห่างที่เท่ากันในแต่ละแนว พร้อมตำแหน่งเสาจากจุดเริ่มต้น สำหรับรั้วแนวตรง รั้วหักมุม และรั้วล้อมรอบพื้นที่",
+      },
+      tr: {
+        name: "Çit Direği Hesaplama",
+        description:
+          "Çit için gereken direk sayısını ve direk aralıklarını hesaplayın. Düz hatlarda, köşeli çitlerde ve kapalı çevrelerde her hattın eşit aralıklı direk konumlarını görün.",
+      },
+      vi: {
+        name: "Tính số trụ hàng rào",
+        description:
+          "Tính số trụ hàng rào cần dùng, khoảng cách chia đều giữa các trụ và vị trí từng trụ tính từ đầu đoạn cho hàng rào thẳng, có góc hoặc khép kín.",
+      },
+      "zh-CN": {
+        name: "围栏立柱计算器",
+        description:
+          "根据每段围栏的长度和最大柱间距，计算所需立柱数量、各段均分后的柱间距和每根立柱的位置。适用于直线、带转角和封闭式围栏。",
+      },
+      "zh-TW": {
+        name: "圍籬立柱計算機",
+        description:
+          "依各段圍籬長度與最大柱距，計算所需立柱數量、每段等距排列的柱距及各根立柱的位置。適用於直線、有轉角或封閉式圍籬。",
+      },
+    },
+  },
+  {
     slug: "file-checksum-verifier",
     category: "crypto",
     icon: "file-check",

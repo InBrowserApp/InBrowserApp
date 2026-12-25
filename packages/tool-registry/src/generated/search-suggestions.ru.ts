@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор столбов для забора",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "Проверка контрольной суммы файла",
     slug: "file-checksum-verifier",

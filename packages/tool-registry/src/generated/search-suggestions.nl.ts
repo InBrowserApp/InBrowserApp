@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "feet-and-inches-calculator",
   },
   {
+    category: "math",
+    name: "Hekpalen berekenen",
+    slug: "fence-post-calculator",
+  },
+  {
     category: "crypto",
     name: "Bestandscontrolesom verifiëren",
     slug: "file-checksum-verifier",

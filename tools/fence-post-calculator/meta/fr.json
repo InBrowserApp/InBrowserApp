@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du nombre de poteaux de clôture",
+  "description": "Calculez le nombre de poteaux et leur entraxe pour chaque tronçon de clôture. Repérez les emplacements, y compris aux angles et sur un périmètre fermé."
+}
