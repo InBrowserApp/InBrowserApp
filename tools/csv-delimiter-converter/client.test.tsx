@@ -176,3 +176,25 @@ test("favors pasted spreadsheet tabs over decimal commas and still honors overri
     await convert({ source: 'a,"b\tc"\n1,2', from: "", to: "" })
   ).toMatchObject({ input: "," })
 })
+
+test("pasting and opening a CSV agree when a header tab precedes a quoted multiline cell", async () => {
+  const source = 'id,comment\ttext\n1,"one\ntwo"\n2,OK'
+  const pasted = await convert({ source, from: "", to: "" })
+  expect(pasted).toMatchObject({
+    input: ",",
+    columns: 2,
+    rows: 3,
+    text: 'id\t"comment\ttext"\n1\t"one\ntwo"\n2\tOK',
+  })
+  expect(
+    await convert({ source: new File([source], "a.csv"), from: "", to: "" })
+  ).toEqual(pasted)
+  for (const value of [
+    "a,b\tc\n1,2",
+    "a,b\tc\n1,2\t3\t4",
+    "sep=,\na,b\tc\n1,2\t3",
+  ])
+    expect(await convert({ source: value, from: "", to: "" })).toMatchObject({
+      input: ",",
+    })
+})

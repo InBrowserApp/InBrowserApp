@@ -4,12 +4,12 @@ import { ToolOpenTextFile } from "@workspace/ui/components/tool/tool-open-text-f
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, Eraser, FileText, Sparkles } from "@workspace/ui/icons"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import type { Request, Result } from "./core/convert"
 import type Messages from "./messages/en.json"
 
-const separators = { comma: ",", tab: "\t", semicolon: ";", pipe: "|" }
 const initial: Request = { source: "", from: "", to: "" }
 const example = 'ID;Name;Price\n001;"Lee, Sam";12,50\n002;Rivera;8,75'
 const previewLimit = 16000
@@ -48,11 +48,8 @@ export default function CsvDelimiterConverter({
       process,
       typeof request.source === "string" ? 150 : 0
     )
-    return () => {
-      window.clearTimeout(timer)
-      cancel()
-    }
-  }, [request, cancel])
+    return () => window.clearTimeout(timer)
+  }, [request])
   function update(change: Partial<Request>) {
     cancel()
     setState(undefined)
@@ -62,11 +59,14 @@ export default function CsvDelimiterConverter({
   const tsv = result?.output === "\t"
   const format = tsv ? "TSV" : "CSV"
   const clipped = result && result.text.length > previewLimit
+  const separators: Record<string, string> = {
+    ",": m.comma,
+    "\t": m.tab,
+    ";": m.semicolon,
+    "|": m.pipe,
+  }
   function select(key: "from" | "to") {
     const delimiter = key === "from" ? result?.input : result?.output
-    const detected = Object.entries(separators).find(
-      ([, value]) => value === delimiter
-    )
     return (
       <label className="grid min-w-0 gap-2 text-sm font-medium">
         {m[key]}
@@ -77,13 +77,11 @@ export default function CsvDelimiterConverter({
         >
           <option value="">
             {m.auto}
-            {!request[key] && detected
-              ? " · " + m[detected[0] as keyof typeof separators]
-              : ""}
+            {!request[key] && delimiter ? " · " + separators[delimiter] : ""}
           </option>
-          {Object.entries(separators).map(([name, value]) => (
-            <option value={value} key={name}>
-              {m[name as keyof typeof separators]}
+          {Object.entries(separators).map(([value, name]) => (
+            <option value={value} key={value}>
+              {name}
             </option>
           ))}
         </select>
@@ -208,7 +206,7 @@ export default function CsvDelimiterConverter({
                     ? "text/tab-separated-values;charset=utf-8"
                     : "text/csv;charset=utf-8",
                 }),
-                name + "-converted." + format.toLowerCase()
+                fitDownloadName(name + "-converted." + format.toLowerCase())
               )
             }}
           >

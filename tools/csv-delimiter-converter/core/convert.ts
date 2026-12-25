@@ -12,22 +12,26 @@ export type Result =
     }
   | { kind: "invalid" | "noData" | "error" }
 
+// Prefer pasted spreadsheet tabs over decimal commas only for a consistent,
+// unquoted grid. Let the CSV reader handle quoted cells and Excel hints.
+function pastedDelimiter(text: string) {
+  if (!text.includes("\t") || text.includes('"') || /^\uFEFF?sep=/i.test(text))
+    return
+  let width
+  for (const [line] of text.matchAll(/[^\r\n]+/g)) {
+    const count = line.split("\t").length
+    width ??= count
+    if (count === 1 || count !== width) return
+  }
+  return "\t"
+}
+
 export async function convert({ source, from, to }: Request): Promise<Result> {
   let table
   try {
-    // Spreadsheet columns can contain more decimal commas than tabs.
-    const pastedTabs =
-      typeof source === "string" &&
-      !/^\uFEFF?sep=/i.test(source) &&
-      /^[^"\r\n]*\t/.test(source)
     table =
       typeof source === "string"
-        ? parseCsv(
-            source,
-            "",
-            undefined,
-            from || (pastedTabs ? "\t" : undefined)
-          )
+        ? parseCsv(source, "", undefined, from || pastedDelimiter(source))
         : readCsv(
             new Uint8Array(await source.arrayBuffer()),
             source.name,
