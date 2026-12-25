@@ -1,0 +1,4 @@
+{
+  "name": "Excel Formula Extractor",
+  "description": "List formulas across Excel worksheets with cell addresses and saved results. Search an XLSX or XLSM file locally, copy a formula or download matches as CSV."
+}

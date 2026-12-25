@@ -39,7 +39,41 @@ diff --git a/xlsx.js b/xlsx.js
  		}
  		sitag += "</si>";
  		o[o.length] = (sitag);
-@@ -15973,7 +15976,9 @@
+@@ -13078,2 +13081,32 @@
+-	return shift_formula_str(f, delta);
++	/* Shared formulas shift cell references, never quoted text, sheet names or structured labels. */
++	function shift_refs(text) {
++		/* A:A and 1:1 ranges have no cell address for shift_formula_str to match. */
++		return shift_formula_str(text, delta).replace(/(^|[^._A-Za-z0-9$])(\$?[A-Z]{1,3}:\$?[A-Z]{1,3}|\$?\d{1,7}:\$?\d{1,7})(?![_.!(A-Za-z0-9])/g, function(_, prefix, range) {
++			return prefix + range.replace(/\$?[A-Z]+|\$?\d+/g, function(ref) {
++				if(ref[0] === "$") return ref;
++				if(/^\d/.test(ref)) return String(Number(ref) + delta.r);
++				return encode_col(decode_col(ref) + delta.c);
++			});
++		});
++	}
++	var start = 0, out = "";
++	for(var i = 0; i < f.length; ++i) {
++		var ch = f.charAt(i);
++		if(ch !== '"' && ch !== "'" && ch !== "[") continue;
++		out += shift_refs(f.slice(start, i));
++		start = i;
++		if(ch === "[") {
++			for(var depth = 1; depth && ++i < f.length;) {
++				if(f[i] === "'") ++i;
++				else if(f[i] === "[") ++depth;
++				else if(f[i] === "]") --depth;
++			}
++		} else {
++			/* Doubled quotes are adjacent protected segments. */
++			while(++i < f.length && f[i] !== ch) {}
++		}
++		out += f.slice(start, i + 1);
++		start = i + 1;
++	}
++	return out + shift_refs(f.slice(start));
+ }
+@@ -15973,7 +16006,9 @@
  	var o = ["<cols>"], col;
  	for(var i = 0; i != cols.length; ++i) {
  		if(!(col = cols[i])) continue;
@@ -50,7 +84,7 @@ diff --git a/xlsx.js b/xlsx.js
  	}
  	o[o.length] = "</cols>";
  	return o.join("");
-@@ -16048,7 +16053,9 @@
+@@ -16048,7 +16083,9 @@
  			break;
  		default: vv = cell.v; break;
  	}
@@ -61,11 +95,11 @@ diff --git a/xlsx.js b/xlsx.js
  	/* TODO: cell style */
  	var os = get_cell_style(opts.cellXfs, cell, opts);
  	if(os !== 0) o.s = os;
-@@ -16164,2 +16171,2 @@
+@@ -16164,2 +16201,2 @@
 -			if((cref=str_match_xml_ns(d, "v"))!= null && cref[1] !== '') p.v=unescapexml(cref[1]);
 +			if((cref=str_match_xml_ns(d, "v"))!= null && cref[1] !== '') p.v=tag.t == "str" ? cref[1] : unescapexml(cref[1]);
  			if(opts.cellFormula) {
-@@ -16292,7 +16299,8 @@
+@@ -16292,7 +16329,8 @@
  		r = [];
  		rr = encode_row(R);
  		var data_R = dense ? data[R] : [];
@@ -75,7 +109,7 @@ diff --git a/xlsx.js b/xlsx.js
  			ref = cols[C] + rr;
  			var _cell = dense ? data_R[C] : ws[ref];
  			if(_cell === undefined) continue;
-@@ -24724,6 +24732,7 @@
+@@ -24724,6 +24762,7 @@
      numbers_format_cell(ret, t | v << 8, flags, lut.ofmt[zidx], lut.nfmt[zidx]);
    if (t == 7)
      ret.v /= 86400;
@@ -83,7 +117,7 @@ diff --git a/xlsx.js b/xlsx.js
    return ret;
  }
  function parse_new_storage(buf, lut, opts) {
-@@ -24824,6 +24833,7 @@
+@@ -24824,6 +24863,7 @@
      numbers_format_cell(ret, t | 5 << 8, fields >> 13, lut.ofmt[zidx], lut.nfmt[zidx]);
    if (t == 7)
      ret.v /= 86400;
@@ -91,7 +125,7 @@ diff --git a/xlsx.js b/xlsx.js
    return ret;
  }
  function write_new_storage(cell, lut) {
-@@ -25196,6 +25206,7 @@
+@@ -25196,6 +25236,7 @@
  function parse_TST_TableModelArchive(M, root, ws, opts) {
    var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j, _k, _l, _m, _n;
    var pb = parse_shallow(root.data);
@@ -99,7 +133,7 @@ diff --git a/xlsx.js b/xlsx.js
    var range = { s: { r: 0, c: 0 }, e: { r: 0, c: 0 } };
    range.e.r = (varint_to_i32(pb[6][0].data) >>> 0) - 1;
    if (range.e.r < 0)
-@@ -25228,9 +25239,12 @@
+@@ -25228,9 +25269,12 @@
    var rtt = parse_shallow(store[9][0].data)[1].map(function(p) {
      return parse_shallow(p.data);
    });
@@ -112,7 +146,7 @@ diff --git a/xlsx.js b/xlsx.js
      var t = tile[1][tidx];
      if (!t)
        throw "NUMBERS missing tile " + tidx;
-@@ -25256,12 +25270,13 @@
+@@ -25256,12 +25300,13 @@
      });
      _R += _tile.nrows;
    });
@@ -127,7 +161,7 @@ diff --git a/xlsx.js b/xlsx.js
        var merge = parse_shallow(pi.data);
        var origin = u8_to_dataview(parse_shallow(merge[1][0].data)[1][0].data), size = u8_to_dataview(parse_shallow(merge[2][0].data)[1][0].data);
        return {
-@@ -25349,7 +25364,10 @@
+@@ -25349,7 +25394,10 @@
        if (mtype == 2) {
          var root2 = parse_TN_SheetArchive(M, m, opts);
          root2.sheets.forEach(function(sheet, idx) {
@@ -139,7 +173,7 @@ diff --git a/xlsx.js b/xlsx.js
          });
        }
      });
-@@ -25369,18 +25387,22 @@
+@@ -25369,18 +25417,22 @@
    cfb.FileIndex.forEach(function(s) {
      if (!s.name.match(/\.iwa$/))
        return;
@@ -204,7 +238,41 @@ diff --git a/xlsx.mjs b/xlsx.mjs
  		}
  		sitag += "</si>";
  		o[o.length] = (sitag);
-@@ -16062,7 +16065,9 @@
+@@ -13166,2 +13169,32 @@
+-	return shift_formula_str(f, delta);
++	/* Shared formulas shift cell references, never quoted text, sheet names or structured labels. */
++	function shift_refs(text) {
++		/* A:A and 1:1 ranges have no cell address for shift_formula_str to match. */
++		return shift_formula_str(text, delta).replace(/(^|[^._A-Za-z0-9$])(\$?[A-Z]{1,3}:\$?[A-Z]{1,3}|\$?\d{1,7}:\$?\d{1,7})(?![_.!(A-Za-z0-9])/g, function(_, prefix, range) {
++			return prefix + range.replace(/\$?[A-Z]+|\$?\d+/g, function(ref) {
++				if(ref[0] === "$") return ref;
++				if(/^\d/.test(ref)) return String(Number(ref) + delta.r);
++				return encode_col(decode_col(ref) + delta.c);
++			});
++		});
++	}
++	var start = 0, out = "";
++	for(var i = 0; i < f.length; ++i) {
++		var ch = f.charAt(i);
++		if(ch !== '"' && ch !== "'" && ch !== "[") continue;
++		out += shift_refs(f.slice(start, i));
++		start = i;
++		if(ch === "[") {
++			for(var depth = 1; depth && ++i < f.length;) {
++				if(f[i] === "'") ++i;
++				else if(f[i] === "[") ++depth;
++				else if(f[i] === "]") --depth;
++			}
++		} else {
++			/* Doubled quotes are adjacent protected segments. */
++			while(++i < f.length && f[i] !== ch) {}
++		}
++		out += f.slice(start, i + 1);
++		start = i + 1;
++	}
++	return out + shift_refs(f.slice(start));
+ }
+@@ -16062,7 +16095,9 @@
  	var o = ["<cols>"], col;
  	for(var i = 0; i != cols.length; ++i) {
  		if(!(col = cols[i])) continue;
@@ -215,7 +283,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
  	}
  	o[o.length] = "</cols>";
  	return o.join("");
-@@ -16137,7 +16142,9 @@
+@@ -16137,7 +16172,9 @@
  			break;
  		default: vv = cell.v; break;
  	}
@@ -226,11 +294,11 @@ diff --git a/xlsx.mjs b/xlsx.mjs
  	/* TODO: cell style */
  	var os = get_cell_style(opts.cellXfs, cell, opts);
  	if(os !== 0) o.s = os;
-@@ -16253,2 +16260,2 @@
+@@ -16253,2 +16290,2 @@
 -			if((cref=str_match_xml_ns(d, "v"))!= null && /*::cref != null && */cref[1] !== '') p.v=unescapexml(cref[1]);
 +			if((cref=str_match_xml_ns(d, "v"))!= null && /*::cref != null && */cref[1] !== '') p.v=tag.t == "str" ? cref[1] : unescapexml(cref[1]);
  			if(opts.cellFormula) {
-@@ -16381,7 +16388,8 @@
+@@ -16381,7 +16418,8 @@
  		r = [];
  		rr = encode_row(R);
  		var data_R = dense ? data[R] : [];
@@ -240,7 +308,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
  			ref = cols[C] + rr;
  			var _cell = dense ? data_R[C] : ws[ref];
  			if(_cell === undefined) continue;
-@@ -24829,6 +24837,7 @@
+@@ -24829,6 +24867,7 @@
      numbers_format_cell(ret, t | v << 8, flags, lut.ofmt[zidx], lut.nfmt[zidx]);
    if (t == 7)
      ret.v /= 86400;
@@ -248,7 +316,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
    return ret;
  }
  function parse_new_storage(buf, lut, opts) {
-@@ -24929,6 +24938,7 @@
+@@ -24929,6 +24968,7 @@
      numbers_format_cell(ret, t | 5 << 8, fields >> 13, lut.ofmt[zidx], lut.nfmt[zidx]);
    if (t == 7)
      ret.v /= 86400;
@@ -256,7 +324,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
    return ret;
  }
  function write_new_storage(cell, lut) {
-@@ -25301,6 +25311,7 @@
+@@ -25301,6 +25341,7 @@
  function parse_TST_TableModelArchive(M, root, ws, opts) {
    var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j, _k, _l, _m, _n;
    var pb = parse_shallow(root.data);
@@ -264,7 +332,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
    var range = { s: { r: 0, c: 0 }, e: { r: 0, c: 0 } };
    range.e.r = (varint_to_i32(pb[6][0].data) >>> 0) - 1;
    if (range.e.r < 0)
-@@ -25333,9 +25344,12 @@
+@@ -25333,9 +25374,12 @@
    var rtt = parse_shallow(store[9][0].data)[1].map(function(p) {
      return parse_shallow(p.data);
    });
@@ -277,7 +345,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
      var t = tile[1][tidx];
      if (!t)
        throw "NUMBERS missing tile " + tidx;
-@@ -25361,12 +25375,13 @@
+@@ -25361,12 +25405,13 @@
      });
      _R += _tile.nrows;
    });
@@ -292,7 +360,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
        var merge = parse_shallow(pi.data);
        var origin = u8_to_dataview(parse_shallow(merge[1][0].data)[1][0].data), size = u8_to_dataview(parse_shallow(merge[2][0].data)[1][0].data);
        return {
-@@ -25454,7 +25469,10 @@
+@@ -25454,7 +25499,10 @@
        if (mtype == 2) {
          var root2 = parse_TN_SheetArchive(M, m, opts);
          root2.sheets.forEach(function(sheet, idx) {
@@ -304,7 +372,7 @@ diff --git a/xlsx.mjs b/xlsx.mjs
          });
        }
      });
-@@ -25474,18 +25492,22 @@
+@@ -25474,18 +25522,22 @@
    cfb.FileIndex.forEach(function(s) {
      if (!s.name.match(/\.iwa$/))
        return;

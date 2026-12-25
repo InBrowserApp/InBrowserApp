@@ -1659,6 +1659,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Pengekstrak Formula Excel",
+    slug: "excel-formula-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Penukar Excel ke OFX",
     slug: "excel-to-ofx-converter",
   },
