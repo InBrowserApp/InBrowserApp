@@ -113639,6 +113639,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "roas-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "ROAS",
+      "return on ad spend",
+      "break-even ROAS",
+      "ad revenue",
+      "campaign performance",
+      "advertising",
+      "contribution margin",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عائد الإنفاق الإعلاني (ROAS)",
+        description:
+          "احسب عائد الإنفاق الإعلاني كمضاعف ونسبة مئوية. أدخل نسبة هامش المساهمة لمعرفة العائد والإيرادات اللازمة لتغطية تكاليف الإعلان والتكاليف المتغيرة.",
+      },
+      de: {
+        name: "ROAS-Rechner",
+        description:
+          "Berechne den ROAS als Faktor und Prozentwert. Mit der Deckungsbeitragsquote ermittelst du, ab welchem ROAS und Umsatz sich deine Werbung trägt.",
+      },
+      en: {
+        name: "ROAS Calculator",
+        description:
+          "Calculate return on ad spend as a multiple and percentage. Add your contribution margin to find break-even ROAS and the sales needed to cover ad costs.",
+      },
+      es: {
+        name: "Calculadora de ROAS",
+        description:
+          "Calcula el retorno de la inversión publicitaria como múltiplo y porcentaje. Añade el margen de contribución para conocer el ROAS y las ventas de equilibrio.",
+      },
+      fr: {
+        name: "Calculateur de ROAS",
+        description:
+          "Calculez le retour sur vos dépenses publicitaires en multiple et en pourcentage. Indiquez le taux de marge sur coûts variables pour trouver le ROAS à l’équilibre.",
+      },
+      he: {
+        name: "מחשבון החזר על הוצאות פרסום (ROAS)",
+        description:
+          "חשבו את ההחזר על הוצאות פרסום כמכפיל ובאחוזים. הזינו את שיעור התרומה כדי למצוא את ה־ROAS בנקודת האיזון ואת היקף המכירות הדרוש לכיסוי עלויות הפרסום.",
+      },
+      hi: {
+        name: "ROAS कैलकुलेटर",
+        description:
+          "जानें कि विज्ञापन पर खर्च की गई रकम के मुकाबले कितनी गुना बिक्री हुई और उसका प्रतिशत क्या है। विज्ञापन खर्च से पहले का योगदान मार्जिन दर्ज करके ब्रेक-ईवन ROAS और ज़रूरी बिक्री निकालें।",
+      },
+      id: {
+        name: "Kalkulator ROAS",
+        description:
+          "Hitung ROAS dalam kelipatan dan persentase. Masukkan rasio margin kontribusi sebelum biaya iklan untuk mengetahui ROAS dan omzet yang diperlukan agar iklan mencapai titik impas.",
+      },
+      it: {
+        name: "Calcolatore di ROAS",
+        description:
+          "Calcola il ritorno sulla spesa pubblicitaria come multiplo e percentuale. Inserisci il margine di contribuzione per trovare il ROAS e i ricavi di pareggio.",
+      },
+      ja: {
+        name: "ROAS（広告費用対効果）計算ツール",
+        description:
+          "広告経由の売上高と広告費から ROAS を倍率とパーセントで計算します。広告費を引く前の限界利益率を入力すると、広告費の回収に必要な ROAS と売上高もわかります。",
+      },
+      ko: {
+        name: "ROAS 광고 수익률 계산기",
+        description:
+          "광고로 발생한 매출과 광고비를 입력해 ROAS를 배수와 백분율로 계산하세요. 광고비 차감 전 공헌이익률을 입력하면 손익분기점에 필요한 ROAS와 매출액을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator ROAS",
+        description:
+          "Kira pulangan perbelanjaan iklan dalam gandaan dan peratus. Masukkan nisbah margin sumbangan untuk mengetahui ROAS dan hasil jualan yang diperlukan bagi mencapai titik pulang modal.",
+      },
+      nl: {
+        name: "ROAS-calculator",
+        description:
+          "Bereken het rendement op je advertentie-uitgaven als factor en percentage. Vul je dekkingspercentage in voor de break-even-ROAS en de benodigde omzet.",
+      },
+      no: {
+        name: "ROAS-kalkulator",
+        description:
+          "Beregn avkastningen på annonsekostnadene som faktor og i prosent. Oppgi dekningsgraden for å finne ut hvilken ROAS og omsetning du trenger for å gå i null.",
+      },
+      pl: {
+        name: "Kalkulator ROAS",
+        description:
+          "Oblicz zwrot z wydatków na reklamę jako mnożnik i procent. Podaj marżę pokrycia, aby sprawdzić, jaki ROAS i przychód wystarczą na pokrycie kosztów kampanii.",
+      },
+      pt: {
+        name: "Calculadora de ROAS",
+        description:
+          "Calcule o retorno sobre o investimento em anúncios em múltiplo e porcentagem. Informe a margem de contribuição para descobrir o ROAS e a receita de equilíbrio.",
+      },
+      ru: {
+        name: "Калькулятор ROAS",
+        description:
+          "Рассчитайте окупаемость расходов на рекламу в процентах и в виде коэффициента. Укажите долю маржинального дохода, чтобы узнать пороговый ROAS и выручку для покрытия затрат на рекламу.",
+      },
+      sv: {
+        name: "ROAS-kalkylator",
+        description:
+          "Beräkna avkastningen på dina annonskostnader som faktor och i procent. Ange täckningsgraden för att se vilken ROAS och försäljning som krävs för att gå jämnt upp.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ROAS",
+        description:
+          "คำนวณผลตอบแทนจากค่าโฆษณาเป็นจำนวนเท่าและเปอร์เซ็นต์ ระบุอัตรากำไรส่วนเกินก่อนหักค่าโฆษณาเพื่อดู ROAS และยอดขายที่ต้องทำให้ถึงจุดคุ้มทุน",
+      },
+      tr: {
+        name: "ROAS Hesaplama",
+        description:
+          "Reklam harcamalarının getirisini katsayı ve yüzde olarak hesaplayın. Katkı payı oranını girerek başabaş ROAS değerini ve reklam giderini karşılayacak satış gelirini bulun.",
+      },
+      vi: {
+        name: "Máy tính ROAS",
+        description:
+          "Tính ROAS theo số lần và tỷ lệ phần trăm. Nhập tỷ lệ số dư đảm phí trước chi phí quảng cáo để biết ROAS và doanh thu cần đạt để hòa vốn.",
+      },
+      "zh-CN": {
+        name: "ROAS 广告支出回报率计算器",
+        description:
+          "根据广告带来的销售额和广告费，计算 ROAS 倍数和百分比。输入扣除广告费前的边际贡献率，查看保本 ROAS 和覆盖广告费所需的销售额。",
+      },
+      "zh-TW": {
+        name: "ROAS 廣告投資報酬率計算機",
+        description:
+          "輸入廣告帶來的營收和廣告費，計算 ROAS 倍數與百分比。再填入扣除廣告費前的邊際貢獻率，即可查看損益兩平所需的 ROAS 和營收。",
+      },
+    },
+  },
+  {
     slug: "robots-txt-generator",
     category: "web",
     icon: "globe",

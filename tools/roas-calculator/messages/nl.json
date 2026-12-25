@@ -1,0 +1,22 @@
+{
+  "revenue": "Omzet uit advertenties",
+  "spend": "Advertentie-uitgaven",
+  "margin": "Dekkingspercentage vóór advertentiekosten (%)",
+  "optional": "Optioneel",
+  "hint": "Gebruik voor beide bedragen dezelfde valuta en periode. Laat valutatekens en scheidingstekens voor duizendtallen weg.",
+  "marginHint": "Vul het percentage van de omzet in dat overblijft na variabele kosten zoals inkoop, verzending en betaalkosten, vóór aftrek van advertentiekosten.",
+  "revenueError": "Vul een omzet van nul of meer in.",
+  "spendError": "Vul advertentie-uitgaven boven nul in.",
+  "marginError": "Vul een percentage groter dan 0 en maximaal 100 in.",
+  "roas": "Rendement op advertentie-uitgaven (ROAS)",
+  "threshold": "Break-even-ROAS",
+  "required": "Break-evenomzet",
+  "remaining": "Dekkingsbijdrage na advertentiekosten",
+  "prompt": "Vul je omzet en advertentie-uitgaven in om de ROAS te zien.",
+  "more": "Vul je dekkingspercentage in om het break-evenpunt te zien.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

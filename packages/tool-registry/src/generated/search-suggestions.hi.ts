@@ -4383,6 +4383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "finance",
+    name: "ROAS कैलकुलेटर",
+    slug: "roas-calculator",
+  },
+  {
     category: "web",
     name: "robots.txt जनरेटर",
     slug: "robots-txt-generator",

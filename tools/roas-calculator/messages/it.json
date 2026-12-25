@@ -1,0 +1,22 @@
+{
+  "revenue": "Ricavi attribuiti agli annunci",
+  "spend": "Spesa pubblicitaria",
+  "margin": "Margine di contribuzione prima della pubblicità (%)",
+  "optional": "Facoltativo",
+  "hint": "Usa la stessa valuta e lo stesso periodo per entrambi gli importi. Ometti simboli di valuta e separatori delle migliaia.",
+  "marginHint": "Indica la quota dei ricavi che resta dopo i costi variabili come prodotti, spedizione e commissioni di pagamento, prima di sottrarre la pubblicità.",
+  "revenueError": "Inserisci ricavi pari o superiori a zero.",
+  "spendError": "Inserisci una spesa pubblicitaria maggiore di zero.",
+  "marginError": "Inserisci una percentuale maggiore di 0 e non superiore a 100.",
+  "roas": "Ritorno sulla spesa pubblicitaria (ROAS)",
+  "threshold": "ROAS di pareggio",
+  "required": "Ricavi di pareggio",
+  "remaining": "Margine di contribuzione dopo la pubblicità",
+  "prompt": "Inserisci ricavi e spesa pubblicitaria per vedere il ROAS.",
+  "more": "Aggiungi il margine per vedere il punto di pareggio della campagna.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

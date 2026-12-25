@@ -4383,6 +4383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "finance",
+    name: "מחשבון החזר על הוצאות פרסום (ROAS)",
+    slug: "roas-calculator",
+  },
+  {
     category: "web",
     name: "מחולל robots.txt",
     slug: "robots-txt-generator",

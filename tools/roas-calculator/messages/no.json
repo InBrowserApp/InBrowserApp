@@ -1,0 +1,22 @@
+{
+  "revenue": "Omsetning tilskrevet annonsene",
+  "spend": "Annonsekostnader",
+  "margin": "Dekningsgrad før annonsekostnader (%)",
+  "optional": "Valgfritt",
+  "hint": "Bruk samme valuta og periode for begge beløpene. Utelat valutasymboler og tusenskilletegn.",
+  "marginHint": "Oppgi andelen av omsetningen som står igjen etter variable kostnader som varer, frakt og betalingsgebyrer, før du trekker fra annonsekostnadene.",
+  "revenueError": "Oppgi en omsetning på null eller mer.",
+  "spendError": "Oppgi annonsekostnader over null.",
+  "marginError": "Oppgi en prosentandel over 0 og opptil 100.",
+  "roas": "Avkastning på annonsekostnader (ROAS)",
+  "threshold": "ROAS ved nullpunktet",
+  "required": "Omsetning ved nullpunktet",
+  "remaining": "Dekningsbidrag etter annonsekostnader",
+  "prompt": "Oppgi omsetning og annonsekostnader for å se ROAS.",
+  "more": "Oppgi dekningsgraden for å se når kampanjen går i null.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

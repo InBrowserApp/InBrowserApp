@@ -1,0 +1,22 @@
+{
+  "revenue": "Försäljning som tillskrivs annonserna",
+  "spend": "Annonskostnad",
+  "margin": "Täckningsgrad före annonskostnader (%)",
+  "optional": "Valfritt",
+  "hint": "Använd samma valuta och period för båda beloppen. Utelämna valutasymboler och tusentalsavgränsare.",
+  "marginHint": "Ange den andel av försäljningen som återstår efter rörliga kostnader för exempelvis varor, frakt och betalningar, innan annonskostnaden dras av.",
+  "revenueError": "Ange en försäljning på noll eller mer.",
+  "spendError": "Ange en annonskostnad större än noll.",
+  "marginError": "Ange en procentsats som är större än 0 och högst 100.",
+  "roas": "Avkastning på annonskostnader (ROAS)",
+  "threshold": "ROAS vid nollpunkten",
+  "required": "Försäljning vid nollpunkten",
+  "remaining": "Täckningsbidrag efter annonskostnader",
+  "prompt": "Ange försäljning och annonskostnad för att se ROAS.",
+  "more": "Ange täckningsgraden för att se kampanjens nollpunkt.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

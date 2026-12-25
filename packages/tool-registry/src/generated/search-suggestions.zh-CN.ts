@@ -4383,6 +4383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "finance",
+    name: "ROAS 广告支出回报率计算器",
+    slug: "roas-calculator",
+  },
+  {
     category: "web",
     name: "robots.txt 生成器",
     slug: "robots-txt-generator",

@@ -1,0 +1,22 @@
+{
+  "revenue": "Revenue attributed to ads",
+  "spend": "Ad spend",
+  "margin": "Contribution margin before ads (%)",
+  "optional": "Optional",
+  "hint": "Use the same currency and period for both amounts. Omit currency symbols and group separators.",
+  "marginHint": "Use the share of revenue left after variable costs such as products, shipping and payment fees, before paying for ads.",
+  "revenueError": "Enter zero or a positive revenue amount.",
+  "spendError": "Enter ad spend greater than zero.",
+  "marginError": "Enter a percentage above 0 and up to 100.",
+  "roas": "Return on ad spend (ROAS)",
+  "threshold": "Break-even ROAS",
+  "required": "Break-even revenue",
+  "remaining": "Contribution after ads",
+  "prompt": "Enter revenue and ad spend to see ROAS.",
+  "more": "Add a margin to see your break-even point.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

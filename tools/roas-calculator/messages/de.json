@@ -1,0 +1,22 @@
+{
+  "revenue": "Der Werbung zugerechneter Umsatz",
+  "spend": "Werbeausgaben",
+  "margin": "Deckungsbeitragsquote vor Werbekosten (%)",
+  "optional": "Optional",
+  "hint": "Verwende dieselbe Währung und denselben Zeitraum für beide Beträge. Lass Währungssymbole und Tausendertrennzeichen weg.",
+  "marginHint": "Gib den Umsatzanteil an, der nach variablen Kosten wie Warenwert, Versand und Zahlungsgebühren vor Abzug der Werbekosten bleibt.",
+  "revenueError": "Gib einen Umsatz von null oder mehr ein.",
+  "spendError": "Gib Werbeausgaben größer als null ein.",
+  "marginError": "Gib einen Prozentsatz über 0 und höchstens 100 ein.",
+  "roas": "Return on Ad Spend (ROAS)",
+  "threshold": "Break-even-ROAS",
+  "required": "Break-even-Umsatz",
+  "remaining": "Deckungsbeitrag nach Werbekosten",
+  "prompt": "Gib Umsatz und Werbeausgaben ein, um den ROAS zu sehen.",
+  "more": "Gib die Deckungsbeitragsquote ein, um die Gewinnschwelle der Kampagne zu sehen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

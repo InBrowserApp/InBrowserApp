@@ -1,0 +1,22 @@
+{
+  "revenue": "Doanh thu từ quảng cáo",
+  "spend": "Chi phí quảng cáo",
+  "margin": "Tỷ lệ số dư đảm phí trước chi phí quảng cáo (%)",
+  "optional": "Không bắt buộc",
+  "hint": "Dùng cùng loại tiền và kỳ báo cáo cho cả hai khoản. Không nhập ký hiệu tiền tệ hay dấu phân cách hàng nghìn.",
+  "marginHint": "Lấy doanh thu trừ các biến phí như giá vốn hàng bán, phí giao hàng và phí thanh toán. Nhập tỷ lệ phần trăm doanh thu còn lại trước khi trừ chi phí quảng cáo.",
+  "revenueError": "Nhập doanh thu bằng 0 hoặc lớn hơn.",
+  "spendError": "Nhập chi phí quảng cáo lớn hơn 0.",
+  "marginError": "Nhập tỷ lệ phần trăm lớn hơn 0 và không quá 100.",
+  "roas": "Lợi tức trên chi tiêu quảng cáo (ROAS)",
+  "threshold": "ROAS hòa vốn",
+  "required": "Doanh thu hòa vốn",
+  "remaining": "Số dư đảm phí sau quảng cáo",
+  "prompt": "Nhập doanh thu và chi phí quảng cáo để xem ROAS.",
+  "more": "Nhập tỷ lệ số dư đảm phí để xem điểm hòa vốn.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa hết",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

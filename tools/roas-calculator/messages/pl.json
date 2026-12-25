@@ -1,0 +1,22 @@
+{
+  "revenue": "Przychód przypisany reklamom",
+  "spend": "Wydatki na reklamę",
+  "margin": "Marża pokrycia przed kosztami reklamy (%)",
+  "optional": "Opcjonalnie",
+  "hint": "Podaj obie kwoty za ten sam okres i w tej samej walucie, bez symboli walut i separatorów tysięcy.",
+  "marginHint": "Podaj, jaki procent przychodu zostaje po odjęciu kosztów zmiennych, takich jak koszt towaru, wysyłki i obsługi płatności, ale przed odjęciem kosztu reklamy.",
+  "revenueError": "Wpisz zero lub dodatnią kwotę przychodu.",
+  "spendError": "Podaj wydatki na reklamę większe od zera.",
+  "marginError": "Wpisz wartość procentową większą od 0 i nie większą niż 100.",
+  "roas": "Zwrot z wydatków na reklamę (ROAS)",
+  "threshold": "ROAS na progu rentowności",
+  "required": "Przychód na progu rentowności",
+  "remaining": "Marża pokrycia po odjęciu kosztów reklamy",
+  "prompt": "Podaj przychód i wydatki na reklamę, aby obliczyć ROAS.",
+  "more": "Podaj marżę pokrycia, aby sprawdzić próg rentowności.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

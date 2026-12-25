@@ -4383,6 +4383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "finance",
+    name: "ROAS 광고 수익률 계산기",
+    slug: "roas-calculator",
+  },
+  {
     category: "web",
     name: "robots.txt 생성기",
     slug: "robots-txt-generator",
