@@ -14,6 +14,6 @@ La búsqueda predeterminada conserva las dos últimas líneas porque `error` tam
 
 ## Buscar al principio o al final de una línea
 
-Usa **Empieza por** y `#` para eliminar líneas de comentarios. Un espacio antes de `#` impide la coincidencia. Usa **Termina en** y `.pdf` para conservar rutas PDF. El punto es literal y un espacio después de la extensión importa.
+Elige **Eliminar**, **Empieza por** y `#` para eliminar líneas de comentarios. Un espacio antes de `#` impide la coincidencia. Elige **Conservar**, **Termina en** y `.pdf` para conservar rutas PDF. El punto es literal y un espacio después de la extensión importa.
 
 El filtro conserva el orden, los espacios y los duplicados de las líneas seleccionadas. Las líneas vacías cuentan, pero un salto de línea final no añade otra línea. Para eliminar duplicados u ordenar el resultado, usa [Ordenador de líneas de texto](/es/tools/text-line-sorter/).

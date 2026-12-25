@@ -14,6 +14,6 @@ Tìm kiếm mặc định giữ hai dòng cuối vì `errors` cũng chứa `erro
 
 ## Khớp đầu hoặc cuối dòng
 
-Dùng **Bắt đầu bằng** và `#` để loại bỏ dòng chú thích. Khoảng trắng trước `#` sẽ khiến dòng không khớp. Dùng **Kết thúc bằng** và `.pdf` để giữ đường dẫn PDF. Dấu chấm được hiểu theo nghĩa đen và khoảng trắng sau phần mở rộng cũng ảnh hưởng đến kết quả.
+Chọn **Loại bỏ** và **Bắt đầu bằng**, rồi nhập `#` để loại bỏ dòng chú thích. Khoảng trắng trước `#` sẽ khiến dòng không khớp. Chọn **Giữ** và **Kết thúc bằng**, rồi nhập `.pdf` để giữ đường dẫn PDF. Dấu chấm được hiểu theo nghĩa đen và khoảng trắng sau phần mở rộng cũng ảnh hưởng đến kết quả.
 
 Bộ lọc giữ nguyên thứ tự, khoảng trắng và các dòng trùng của những dòng được chọn. Dòng trống được tính, nhưng ký tự xuống dòng cuối cùng không tạo thêm dòng. Để xóa dòng trùng hoặc sắp xếp, dùng [Trình sắp xếp dòng văn bản](/vi/tools/text-line-sorter/).

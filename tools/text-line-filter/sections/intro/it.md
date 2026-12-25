@@ -14,6 +14,6 @@ La ricerca predefinita mantiene le ultime due righe perché `error` compare anch
 
 ## Cercare all’inizio o alla fine di una riga
 
-Usa **Inizia con** e `#` per rimuovere le righe di commento. Uno spazio prima di `#` impedisce la corrispondenza. Usa **Termina con** e `.pdf` per mantenere i percorsi PDF. Il punto è letterale e uno spazio dopo l’estensione conta.
+Scegli **Rimuovi**, **Inizia con** e `#` per rimuovere le righe di commento. Uno spazio prima di `#` impedisce la corrispondenza. Scegli **Mantieni**, **Termina con** e `.pdf` per mantenere i percorsi PDF. Il punto è letterale e uno spazio dopo l’estensione conta.
 
 Il filtro conserva ordine, spazi e duplicati delle righe selezionate. Le righe vuote contano, ma un’interruzione di riga finale non aggiunge un’altra riga. Per rimuovere i duplicati o ordinare il risultato, usa [Ordinatore di righe di testo](/it/tools/text-line-sorter/).

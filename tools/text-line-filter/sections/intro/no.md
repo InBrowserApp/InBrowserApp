@@ -14,6 +14,6 @@ Standardsøket beholder de to siste linjene fordi `error` også finnes i `errors
 
 ## Søk i starten eller slutten av en linje
 
-Bruk **Begynner med** og `#` for å fjerne kommentarlinjer. Et mellomrom før `#` hindrer treff. Bruk **Slutter med** og `.pdf` for å beholde PDF-stier. Punktumet er bokstavelig, og et mellomrom etter filtypen har betydning.
+Velg **Fjern**, **Begynner med** og `#` for å fjerne kommentarlinjer. Et mellomrom før `#` hindrer treff. Velg **Behold**, **Slutter med** og `.pdf` for å beholde PDF-stier. Punktumet er bokstavelig, og et mellomrom etter filtypen har betydning.
 
 Filteret bevarer rekkefølge, mellomrom og duplikater i de valgte linjene. Tomme linjer telles, men et avsluttende linjeskift legger ikke til en ny linje. For å fjerne duplikater eller sortere resultatet, bruk [Tekstlinjesortering](/no/tools/text-line-sorter/).

@@ -9,6 +9,7 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 afterEach(cleanup)
 
 const options = {
+  lang: "en",
   position: "contains",
   remove: false,
   caseSensitive: false,
@@ -74,4 +75,15 @@ test("keeps the source intact when changing the filter or saving a subset", asyn
   expect(input.value).toBe("")
   expect(output.value).toBe("")
   expect(document.activeElement).toBe(input)
+  fireEvent.change(query, { target: { value: ".pdf" } })
+  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.getByText(m.example)).toBeTruthy()
+})
+
+test("matches dotted and dotless I separately in Turkish", () => {
+  const tr = { ...options, lang: "tr" }
+  expect(filterLines("İstanbul\nISTANBUL", "istanbul", tr)?.text).toBe(
+    "İstanbul"
+  )
+  expect(filterLines("IĞDIR\nİzmir", "ığdır", tr)?.text).toBe("IĞDIR")
 })

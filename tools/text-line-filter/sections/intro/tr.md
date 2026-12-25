@@ -14,6 +14,6 @@ Varsayılan arama son iki satırı tutar; çünkü `error`, `errors` içinde de 
 
 ## Satırın başlangıcını veya sonunu eşleştirme
 
-Yorum satırlarını kaldırmak için **Şununla başlar** ve `#` kullanın. `#` öncesindeki boşluk eşleşmeyi engeller. PDF yollarını tutmak için **Şununla biter** ve `.pdf` kullanın. Nokta gerçek bir noktadır ve uzantıdan sonraki boşluk sonucu etkiler.
+Yorum satırlarını kaldırmak için **Kaldır** ve **Şununla başlar** seçeneklerini seçip `#` girin. `#` öncesindeki boşluk eşleşmeyi engeller. PDF yollarını tutmak için **Tut** ve **Şununla biter** seçeneklerini seçip `.pdf` girin. Nokta gerçek bir noktadır ve uzantıdan sonraki boşluk sonucu etkiler.
 
 Filtre seçilen satırların sırasını, boşluklarını ve tekrarlarını korur. Boş satırlar sayılır; ancak sondaki satır sonu yeni bir satır eklemez. Tekrarları kaldırmak veya sonucu sıralamak için [Metin Satırı Sıralayıcı](/tr/tools/text-line-sorter/) aracını kullanın.

@@ -14,6 +14,6 @@ A busca padrão mantém as duas últimas linhas porque `error` também aparece e
 
 ## Encontrar texto no início ou no fim de uma linha
 
-Use **Começa com** e `#` para remover linhas de comentário. Um espaço antes de `#` impede a correspondência. Use **Termina com** e `.pdf` para manter caminhos de arquivos PDF. O ponto é literal e um espaço após a extensão faz diferença.
+Escolha **Remover**, **Começa com** e `#` para remover linhas de comentário. Um espaço antes de `#` impede a correspondência. Escolha **Manter**, **Termina com** e `.pdf` para manter caminhos de arquivos PDF. O ponto é literal e um espaço após a extensão faz diferença.
 
 O filtro preserva a ordem, os espaços e as duplicatas das linhas selecionadas. Linhas em branco contam, mas uma quebra de linha final não adiciona outra linha. Para remover duplicatas ou ordenar o resultado, use [Ordenador de linhas de texto](/pt/tools/text-line-sorter/).

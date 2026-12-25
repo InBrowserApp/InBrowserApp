@@ -11,7 +11,8 @@ import { filterLines, type Position } from "./core/filter"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const editor = "field-sizing-fixed h-40 resize-y md:h-60"
+const editor =
+  "field-sizing-fixed [unicode-bidi:plaintext] h-40 resize-y md:h-60"
 const sample = "09:00 INFO  start\n09:01 ERROR timeout\n09:02 INFO  no errors"
 
 export default function TextLineFilter({
@@ -26,16 +27,22 @@ export default function TextLineFilter({
   const [input, setInput] = useState("")
   const [query, setQuery] = useState("")
   const [position, setPosition] = useState<Position>("contains")
-  const [remove, setRemove] = useState(false)
+  const [mode, setMode] = useState<"keep" | "remove">("keep")
   const [caseSensitive, setCaseSensitive] = useState(false)
-  const result = filterLines(input, query, { position, remove, caseSensitive })
+  const result = filterLines(input, query, {
+    position,
+    remove: mode === "remove",
+    caseSensitive,
+    lang,
+  })
   const text = result?.text ?? ""
-  const Action = input ? Eraser : FileText
+  const hasContent = Boolean(input || query)
+  const Action = hasContent ? Eraser : FileText
   function exampleOrClear() {
-    setInput(input ? "" : sample)
-    setQuery(input ? "" : "error")
+    setInput(hasContent ? "" : sample)
+    setQuery(hasContent ? "" : "error")
     setPosition("contains")
-    setRemove(false)
+    setMode("keep")
     setCaseSensitive(false)
     source.current?.focus()
   }
@@ -54,14 +61,13 @@ export default function TextLineFilter({
               onClick={exampleOrClear}
             >
               <Action data-icon="inline-start" aria-hidden="true" />
-              {input ? m.clear : m.example}
+              {hasContent ? m.clear : m.example}
             </Button>
           </div>
           <Textarea
             ref={source}
             id={id}
             className={editor}
-            dir="auto"
             spellCheck={false}
             placeholder={m.paste}
             value={input}
@@ -78,11 +84,9 @@ export default function TextLineFilter({
                   key={action}
                   type="button"
                   size="sm"
-                  aria-pressed={remove === (action === "remove")}
-                  variant={
-                    remove === (action === "remove") ? "default" : "ghost"
-                  }
-                  onClick={() => setRemove(action === "remove")}
+                  aria-pressed={mode === action}
+                  variant={mode === action ? "default" : "ghost"}
+                  onClick={() => setMode(action)}
                 >
                   {m[action]}
                 </Button>
@@ -134,7 +138,6 @@ export default function TextLineFilter({
             id={id + "-output"}
             className={editor}
             readOnly
-            dir="auto"
             spellCheck={false}
             value={text}
             placeholder={result ? m.none : m.prompt}

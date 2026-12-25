@@ -14,6 +14,6 @@ Carian lalai mengekalkan dua baris terakhir kerana `error` juga terdapat dalam `
 
 ## Padankan permulaan atau akhir baris
 
-Gunakan **Bermula dengan** dan `#` untuk membuang baris komen. Ruang sebelum `#` menghalang padanan. Gunakan **Berakhir dengan** dan `.pdf` untuk mengekalkan laluan PDF. Titik ditafsir secara literal dan ruang selepas sambungan mempengaruhi padanan.
+Pilih **Buang** dan **Bermula dengan**, kemudian masukkan `#` untuk membuang baris komen. Ruang sebelum `#` menghalang padanan. Pilih **Kekalkan** dan **Berakhir dengan**, kemudian masukkan `.pdf` untuk mengekalkan laluan PDF. Titik ditafsir secara literal dan ruang selepas sambungan mempengaruhi padanan.
 
 Penapis mengekalkan susunan, ruang dan pendua baris yang dipilih. Baris kosong dikira, tetapi pemisah baris terakhir tidak menambah baris lain. Untuk membuang pendua atau mengisih hasil, gunakan [Pengisih Baris Teks](/ms/tools/text-line-sorter/).

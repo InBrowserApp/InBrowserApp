@@ -14,6 +14,6 @@ De standaardzoekopdracht behoudt de laatste twee regels omdat `error` ook in `er
 
 ## Het begin of einde van een regel vergelijken
 
-Gebruik **Begint met** en `#` om commentaarregels te verwijderen. Een spatie vóór `#` verhindert een overeenkomst. Gebruik **Eindigt op** en `.pdf` om PDF-paden te behouden. De punt is letterlijk en een spatie na de extensie telt mee.
+Kies **Verwijderen**, **Begint met** en `#` om commentaarregels te verwijderen. Een spatie vóór `#` verhindert een overeenkomst. Kies **Behouden**, **Eindigt op** en `.pdf` om PDF-paden te behouden. De punt is letterlijk en een spatie na de extensie telt mee.
 
 Het filter behoudt de volgorde, spaties en dubbele exemplaren van geselecteerde regels. Lege regels tellen mee, maar een afsluitende regelafbreking voegt geen regel toe. Gebruik voor ontdubbelen of sorteren [Tekstregels sorteren](/nl/tools/text-line-sorter/).

@@ -14,6 +14,6 @@ La recherche par défaut conserve les deux dernières lignes, car `error` appara
 
 ## Rechercher au début ou à la fin d’une ligne
 
-Utilisez **Commence par** et `#` pour supprimer les lignes de commentaires. Un espace avant `#` empêche la correspondance. Utilisez **Se termine par** et `.pdf` pour conserver les chemins PDF. Le point est littéral et un espace après l’extension compte.
+Choisissez **Supprimer**, **Commence par** et `#` pour supprimer les lignes de commentaires. Un espace avant `#` empêche la correspondance. Choisissez **Conserver**, **Se termine par** et `.pdf` pour conserver les chemins PDF. Le point est littéral et un espace après l’extension compte.
 
 Le filtre conserve l’ordre, les espaces et les doublons des lignes sélectionnées. Les lignes vides comptent, mais un saut de ligne final n’ajoute pas de ligne. Pour supprimer les doublons ou trier le résultat, utilisez [Tri des lignes de texte](/fr/tools/text-line-sorter/).

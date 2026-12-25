@@ -14,6 +14,6 @@ Die Standardsuche behält die letzten beiden Zeilen, da `error` auch in `errors`
 
 ## Zeilenanfang oder -ende abgleichen
 
-Verwenden Sie **Beginnt mit** und `#`, um Kommentarzeilen zu entfernen. Ein Leerzeichen vor `#` verhindert einen Treffer. Verwenden Sie **Endet mit** und `.pdf`, um PDF-Pfade zu behalten. Der Punkt ist wörtlich zu verstehen; ein Leerzeichen nach der Endung ist relevant.
+Wählen Sie **Entfernen**, **Beginnt mit** und `#`, um Kommentarzeilen zu entfernen. Ein Leerzeichen vor `#` verhindert einen Treffer. Wählen Sie **Behalten**, **Endet mit** und `.pdf`, um PDF-Pfade zu behalten. Der Punkt ist wörtlich zu verstehen; ein Leerzeichen nach der Endung ist relevant.
 
 Der Filter erhält Reihenfolge, Abstände und Duplikate der ausgewählten Zeilen. Leerzeilen zählen, ein abschließender Zeilenumbruch fügt aber keine weitere Zeile hinzu. Zum Entfernen von Duplikaten oder Sortieren verwenden Sie [Textzeilen sortieren](/de/tools/text-line-sorter/).

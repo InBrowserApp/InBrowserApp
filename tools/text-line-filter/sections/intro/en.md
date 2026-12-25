@@ -14,6 +14,6 @@ The default search keeps the last two lines because `error` also occurs in `erro
 
 ## Match the beginning or end of a line
 
-Use **Starts with** and `#` to remove comment lines. A space before `#` prevents a match. Use **Ends with** and `.pdf` to keep PDF paths. The dot is literal, and a trailing space after the extension matters.
+Select **Remove** and **Starts with** and `#` to remove comment lines. A space before `#` prevents a match. Select **Keep** and **Ends with** and `.pdf` to keep PDF paths. The dot is literal, and a trailing space after the extension matters.
 
 The filter keeps the order, spacing and duplicates of the selected lines. Blank lines count, but a final line break does not add another line. To remove duplicates or sort the result, use the [Text Line Sorter](/tools/text-line-sorter/).

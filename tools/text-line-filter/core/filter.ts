@@ -1,5 +1,6 @@
 export type Position = "contains" | "starts" | "ends"
 type Options = {
+  lang: string
   position: Position
   remove: boolean
   caseSensitive: boolean
@@ -8,12 +9,13 @@ type Options = {
 export function filterLines(
   input: string,
   query: string,
-  { position, remove, caseSensitive }: Options
+  { position, remove, caseSensitive, lang }: Options
 ) {
   if (!input || !query) return null
   const lines = input.split(/\r\n?|\n/)
   if (lines.at(-1) === "") lines.pop()
-  const key = (text: string) => (caseSensitive ? text : text.toLowerCase())
+  const key = (text: string) =>
+    caseSensitive ? text : text.toLocaleLowerCase(lang)
   const needle = key(query)
   const kept = lines.filter((line) => {
     const value = key(line)

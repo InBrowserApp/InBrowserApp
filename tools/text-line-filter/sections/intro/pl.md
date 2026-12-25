@@ -14,6 +14,6 @@ Domyślne wyszukiwanie zachowuje dwa ostatnie wiersze, ponieważ `error` występ
 
 ## Dopasowanie początku lub końca wiersza
 
-Użyj **Zaczyna się od** i `#`, aby usunąć wiersze komentarzy. Spacja przed `#` uniemożliwia dopasowanie. Użyj **Kończy się na** i `.pdf`, aby zachować ścieżki PDF. Kropka jest traktowana dosłownie, a spacja po rozszerzeniu ma znaczenie.
+Wybierz **Usuń** i **Zaczyna się od**, a następnie wpisz `#`, aby usunąć wiersze komentarzy. Spacja przed `#` uniemożliwia dopasowanie. Wybierz **Zachowaj** i **Kończy się na**, a następnie wpisz `.pdf`, aby zachować ścieżki PDF. Kropka jest traktowana dosłownie, a spacja po rozszerzeniu ma znaczenie.
 
 Filtr zachowuje kolejność, odstępy i duplikaty wybranych wierszy. Puste wiersze są liczone, ale końcowy znak nowego wiersza nie dodaje kolejnego wiersza. Aby usunąć duplikaty lub posortować wynik, użyj narzędzia [Sortowanie wierszy tekstu](/pl/tools/text-line-sorter/).

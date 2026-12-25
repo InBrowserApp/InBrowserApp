@@ -14,6 +14,6 @@ Standardsökningen behåller de två sista raderna eftersom `error` också finns
 
 ## Matcha början eller slutet av en rad
 
-Använd **Börjar med** och `#` för att ta bort kommentarsrader. Ett blanksteg före `#` förhindrar en matchning. Använd **Slutar med** och `.pdf` för att behålla PDF-sökvägar. Punkten är bokstavlig och ett avslutande blanksteg efter filändelsen spelar roll.
+Välj **Ta bort**, **Börjar med** och `#` för att ta bort kommentarsrader. Ett blanksteg före `#` förhindrar en matchning. Välj **Behåll**, **Slutar med** och `.pdf` för att behålla PDF-sökvägar. Punkten är bokstavlig och ett avslutande blanksteg efter filändelsen spelar roll.
 
 Filtret bevarar ordning, blanksteg och dubbletter i de valda raderna. Tomma rader räknas, men en avslutande radbrytning lägger inte till en rad. För att ta bort dubbletter eller sortera resultatet, använd [Textradssorterare](/sv/tools/text-line-sorter/).

@@ -14,6 +14,6 @@ Pencarian bawaan mempertahankan dua baris terakhir karena `error` juga muncul da
 
 ## Cocokkan awal atau akhir baris
 
-Gunakan **Diawali dengan** dan `#` untuk menghapus baris komentar. Spasi sebelum `#` mencegah kecocokan. Gunakan **Diakhiri dengan** dan `.pdf` untuk mempertahankan jalur PDF. Titik diperlakukan secara literal, dan spasi di akhir setelah ekstensi memengaruhi hasil.
+Pilih **Hapus** dan **Diawali dengan**, lalu masukkan `#` untuk menghapus baris komentar. Spasi sebelum `#` mencegah kecocokan. Pilih **Pertahankan** dan **Diakhiri dengan**, lalu masukkan `.pdf` untuk mempertahankan jalur PDF. Titik diperlakukan secara literal, dan spasi di akhir setelah ekstensi memengaruhi hasil.
 
 Filter mempertahankan urutan, spasi, dan duplikat baris yang dipilih. Baris kosong dihitung, tetapi pemisah baris terakhir tidak menambah baris lain. Untuk menghapus duplikat atau mengurutkan hasil, gunakan [Pengurut Baris Teks](/id/tools/text-line-sorter/).
