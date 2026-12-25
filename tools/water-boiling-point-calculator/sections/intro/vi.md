@@ -1,6 +1,6 @@
 ## Nước sôi ở nhiệt độ nào trên cao?
 
-Nước tinh khiết sôi khoảng `100 °C` (`212 °F`) ở áp suất tiêu chuẩn tại mực nước biển. Ở `2.000 m`, áp suất ước tính chỉ `79,5 kPa`, nước sôi khoảng `93,3 °C` (`200,0 °F`). Khi nước đã sôi trong nồi hở, tăng nhiệt chủ yếu tạo thêm hơi nước. Thức ăn có thể mất lâu hơn để chín.
+Nước tinh khiết sôi khoảng `100 °C` (`212 °F`) ở áp suất tiêu chuẩn tại mực nước biển. Ở `2.000 m`, áp suất ước tính chỉ `79,5 kPa`, nước sôi khoảng `93,3 °C` (`200,0 °F`). Khi nước đã sôi trong nồi hở, tăng nhiệt chủ yếu tạo thêm hơi nước. Thức ăn có thể mất lâu hơn để chín.
 
 Chọn **Độ cao** và nhập độ cao bằng mét hoặc foot. Nếu có áp kế, chọn **Áp suất không khí** và nhập áp suất tuyệt đối tại vị trí của bạn. Hãy tìm áp suất trạm. Áp suất dự báo quy về mực nước biển loại bỏ ảnh hưởng độ cao và có thể cho điểm sôi quá cao ở vùng núi.
 

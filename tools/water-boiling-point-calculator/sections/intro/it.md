@@ -1,6 +1,6 @@
 ## A quale temperatura bolle l’acqua in quota?
 
-L’acqua pura bolle a circa `100 °C` (`212 °F`) alla pressione standard sul livello del mare. A `2.000 m`, la pressione atmosferica stimata è solo `79,5 kPa`. L’acqua bolle quindi a circa `93,3 °C` (`200,0 °F`). Quando bolle in una pentola aperta, aumentare il calore produce soprattutto più vapore. La cottura può richiedere più tempo.
+L’acqua pura bolle a circa `100 °C` (`212 °F`) alla pressione standard sul livello del mare. A `2.000 m`, la pressione atmosferica stimata è solo `79,5 kPa`. L’acqua bolle quindi a circa `93,3 °C` (`200,0 °F`). Quando bolle in una pentola aperta, aumentare il calore produce soprattutto più vapore. La cottura può richiedere più tempo.
 
 Scegli **Altitudine** e inserisci la quota in metri o piedi. Se hai un barometro, scegli **Pressione atmosferica** e inserisci la pressione assoluta locale. Cerca la pressione di stazione. Una previsione corretta al livello del mare elimina l’effetto della quota e può dare un punto di ebollizione troppo alto in montagna.
 

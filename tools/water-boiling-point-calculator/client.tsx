@@ -6,10 +6,11 @@ import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { calculate, scale, units, type Mode, type Unit } from "./core/boiling"
 import type english from "./messages/en.json"
 export type Messages = typeof english
-const example: Record<Mode, { value: string; unit: Unit }> = {
-  altitude: { value: "2000", unit: "m" },
-  pressure: { value: "90", unit: "kPa" },
-}
+const example: Record<Mode, { value: string; unit: Unit; displayUnit?: Unit }> =
+  {
+    altitude: { value: "2000", unit: "m" },
+    pressure: { value: "90", unit: "kPa" },
+  }
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const bar = "flex flex-wrap items-center justify-between gap-2"
@@ -23,15 +24,21 @@ export default function WaterBoilingPointCalculator({
 }) {
   const [mode, setMode] = useState<Mode>("altitude")
   const [inputs, setInputs] = useState(example)
-  const { value, unit } = inputs[mode]
+  const source = inputs[mode]
+  const unit = source.displayUnit ?? source.unit
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const first = useRef<HTMLInputElement>(null)
   const id = useId()
   const height = mode === "altitude"
   const label = height ? m.height : m.local
+  const { result, range } = calculate(source.value, source.unit, lang)
+  // A unit switch only changes presentation. Never recalculate from a rounded conversion.
+  const value =
+    result && unit !== source.unit
+      ? number(result.base / scale[unit])
+      : source.value
   const empty = !value.trim()
-  const { result, range } = calculate(value, unit, lang)
   function number(n: number, digits = 6) {
     return n
       .toLocaleString(lang, {
@@ -49,25 +56,17 @@ export default function WaterBoilingPointCalculator({
       })
       .replace(/\p{Bidi_Control}/gu, "")
   }
-  const point =
-    result &&
-    temperature(result.celsius) +
-      " °C / " +
-      temperature(result.fahrenheit) +
-      " °F"
+  function pair(c: number, f: number, delta = false) {
+    return temperature(c, delta) + " °C / " + temperature(f, delta) + " °F"
+  }
+  const point = result && pair(result.celsius, result.fahrenheit)
   const rows = result
     ? [
         [
           height ? m.estimated : m.measured,
           number(result.pressure, 3) + " kPa",
         ],
-        [
-          m.difference,
-          temperature(result.delta, true) +
-            " °C / " +
-            temperature(result.delta * 1.8, true) +
-            " °F",
-        ],
+        [m.difference, pair(result.delta, result.delta * 1.8, true)],
       ]
     : []
   const copy = point
@@ -151,10 +150,9 @@ export default function WaterBoilingPointCalculator({
                 const next = e.target.value as Unit
                 setInputs({
                   ...inputs,
-                  [mode]: {
-                    unit: next,
-                    value: result ? number(result.base / scale[next]) : value,
-                  },
+                  [mode]: result
+                    ? { ...source, displayUnit: next }
+                    : { value, unit: next },
                 })
               }}
             >

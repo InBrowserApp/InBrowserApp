@@ -1,6 +1,6 @@
 ## Vid vilken temperatur kokar vatten på hög höjd?
 
-Rent vatten kokar vid cirka `100 °C` (`212 °F`) vid standardtryck på havsnivå. På `2 000 m` är det uppskattade lufttrycket bara `79,5 kPa`. Vattnet kokar då vid cirka `93,3 °C` (`200,0 °F`). När vatten kokar i en öppen kastrull ger mer värme främst mer ånga. Maten kan ta längre tid att tillaga.
+Rent vatten kokar vid cirka `100 °C` (`212 °F`) vid standardtryck på havsnivå. På `2 000 m` är det uppskattade lufttrycket bara `79,5 kPa`. Vattnet kokar då vid cirka `93,3 °C` (`200,0 °F`). När vatten kokar i en öppen kastrull ger mer värme främst mer ånga. Maten kan ta längre tid att tillaga.
 
 Välj **Höjd** och ange höjden i meter eller fot. Om du har en barometer, välj **Lufttryck** och ange absoluttrycket på platsen. Leta efter stationstryck. En prognos justerad till havsnivå tar bort höjdens effekt och kan ge en för hög kokpunkt i bergen.
 

@@ -1,6 +1,6 @@
 ## A que temperatura a água ferve em altitude?
 
-A água pura ferve a cerca de `100 °C` (`212 °F`), na pressão padrão ao nível do mar. A `2.000 m`, a pressão atmosférica estimada é de apenas `79,5 kPa`. A água ferve então a cerca de `93,3 °C` (`200,0 °F`). Depois que ferve em uma panela aberta, aumentar o fogo produz principalmente mais vapor. Os alimentos podem demorar mais para cozinhar.
+A água pura ferve a cerca de `100 °C` (`212 °F`), na pressão padrão ao nível do mar. A `2.000 m`, a pressão atmosférica estimada é de apenas `79,5 kPa`. A água ferve então a cerca de `93,3 °C` (`200,0 °F`). Depois que ferve em uma panela aberta, aumentar o fogo produz principalmente mais vapor. Os alimentos podem demorar mais para cozinhar.
 
 Escolha **Altitude** e insira a altitude em metros ou pés. Se tiver um barômetro, escolha **Pressão atmosférica** e insira a pressão absoluta no local. Procure a pressão da estação. Uma previsão ajustada ao nível do mar remove o efeito da altitude e pode fornecer um ponto de ebulição alto demais nas montanhas.
 

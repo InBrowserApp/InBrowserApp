@@ -1,6 +1,6 @@
 ## Bij welke temperatuur kookt water op hoogte?
 
-Zuiver water kookt bij standaarddruk op zeeniveau bij ongeveer `100 °C` (`212 °F`). Op `2.000 m` is de geschatte luchtdruk slechts `79,5 kPa`. Water kookt dan bij ongeveer `93,3 °C` (`200,0 °F`). Als water in een open pan kookt, zorgt meer warmte vooral voor meer stoom. Voedsel kan langer nodig hebben.
+Zuiver water kookt bij standaarddruk op zeeniveau bij ongeveer `100 °C` (`212 °F`). Op `2.000 m` is de geschatte luchtdruk slechts `79,5 kPa`. Water kookt dan bij ongeveer `93,3 °C` (`200,0 °F`). Als water in een open pan kookt, zorgt meer warmte vooral voor meer stoom. Voedsel kan langer nodig hebben.
 
 Kies **Hoogte** en voer de hoogte in meters of voet in. Kies met een barometer **Luchtdruk** en voer de absolute druk ter plaatse in. Zoek naar stationsdruk. Een verwachting die naar zeeniveau is herleid verwijdert het hoogte-effect en kan in de bergen een te hoog kookpunt geven.
 

@@ -1,6 +1,6 @@
 ## W jakiej temperaturze woda wrze na wysokości?
 
-Czysta woda wrze przy około `100 °C` (`212 °F`) przy standardowym ciśnieniu na poziomie morza. Na `2 000 m` szacowane ciśnienie wynosi tylko `79,5 kPa`. Woda wrze wtedy przy około `93,3 °C` (`200,0 °F`). Gdy woda wrze w otwartym garnku, zwiększenie grzania wytwarza głównie więcej pary. Gotowanie może trwać dłużej.
+Czysta woda wrze przy około `100 °C` (`212 °F`) przy standardowym ciśnieniu na poziomie morza. Na `2 000 m` szacowane ciśnienie wynosi tylko `79,5 kPa`. Woda wrze wtedy przy około `93,3 °C` (`200,0 °F`). Gdy woda wrze w otwartym garnku, zwiększenie grzania wytwarza głównie więcej pary. Gotowanie może trwać dłużej.
 
 Wybierz **Wysokość** i wpisz ją w metrach lub stopach. Jeśli masz barometr, wybierz **Ciśnienie powietrza** i wpisz lokalne ciśnienie bezwzględne. Szukaj ciśnienia stacyjnego. Prognoza przeliczona na poziom morza usuwa wpływ wysokości i może dać zbyt wysoką temperaturę wrzenia w górach.
 

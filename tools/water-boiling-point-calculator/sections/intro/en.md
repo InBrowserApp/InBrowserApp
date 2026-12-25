@@ -1,6 +1,6 @@
 ## At what temperature does water boil at altitude?
 
-Pure water boils at about `100 °C` (`212 °F`) at standard sea-level pressure. At `2,000 m`, the estimated air pressure is only `79.5 kPa`. Water then boils at about `93.3 °C` (`200.0 °F`). Once water is boiling in an open pot, turning up the heat mainly produces more steam. Food may take longer to cook.
+Pure water boils at about `100 °C` (`212 °F`) at standard sea-level pressure. At `2,000 m`, the estimated air pressure is only `79.5 kPa`. Water then boils at about `93.3 °C` (`200.0 °F`). Once water is boiling in an open pot, turning up the heat mainly produces more steam. Food may take longer to cook.
 
 Choose **Altitude** and enter your elevation in metres or feet. If you have a barometer, choose **Air pressure** and enter the absolute pressure at your location. Look for station pressure. A forecast adjusted to sea level removes the effect of elevation and can give a boiling point that is too high in the mountains.
 

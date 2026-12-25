@@ -1,6 +1,6 @@
 ## Su yüksekte kaç derecede kaynar?
 
-Saf su, standart deniz seviyesi basıncında yaklaşık `100 °C` (`212 °F`) sıcaklıkta kaynar. `2.000 m` yükseklikte tahmini hava basıncı yalnızca `79,5 kPa` olur. Su bu durumda yaklaşık `93,3 °C` (`200,0 °F`) sıcaklıkta kaynar. Su açık bir tencerede kaynadıktan sonra ısıyı artırmak çoğunlukla daha fazla buhar üretir. Yiyeceklerin pişmesi daha uzun sürebilir.
+Saf su, standart deniz seviyesi basıncında yaklaşık `100 °C` (`212 °F`) sıcaklıkta kaynar. `2.000 m` yükseklikte tahmini hava basıncı yalnızca `79,5 kPa` olur. Su bu durumda yaklaşık `93,3 °C` (`200,0 °F`) sıcaklıkta kaynar. Su açık bir tencerede kaynadıktan sonra ısıyı artırmak çoğunlukla daha fazla buhar üretir. Yiyeceklerin pişmesi daha uzun sürebilir.
 
 **Rakım** seçip yüksekliğinizi metre veya fit cinsinden girin. Barometreniz varsa **Hava basıncı** seçip bulunduğunuz yerdeki mutlak basıncı girin. İstasyon basıncını arayın. Deniz seviyesine düzeltilmiş tahmin, yüksekliğin etkisini giderir ve dağlarda kaynama noktasını fazla yüksek gösterebilir.
 

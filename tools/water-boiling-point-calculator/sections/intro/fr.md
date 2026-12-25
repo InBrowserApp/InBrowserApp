@@ -1,6 +1,6 @@
 ## À quelle température l’eau bout-elle en altitude ?
 
-L’eau pure bout vers `100 °C` (`212 °F`) à la pression standard au niveau de la mer. À `2 000 m`, la pression atmosphérique estimée n’est que de `79,5 kPa`. L’eau bout alors vers `93,3 °C` (`200,0 °F`). Une fois l’eau à ébullition dans une casserole ouverte, augmenter le feu produit surtout plus de vapeur. La cuisson peut prendre plus de temps.
+L’eau pure bout vers `100 °C` (`212 °F`) à la pression standard au niveau de la mer. À `2 000 m`, la pression atmosphérique estimée n’est que de `79,5 kPa`. L’eau bout alors vers `93,3 °C` (`200,0 °F`). Une fois l’eau à ébullition dans une casserole ouverte, augmenter le feu produit surtout plus de vapeur. La cuisson peut prendre plus de temps.
 
 Choisissez **Altitude** et saisissez votre altitude en mètres ou en pieds. Avec un baromètre, choisissez **Pression atmosphérique** et saisissez la pression absolue sur place. Cherchez la pression de station. Une prévision corrigée au niveau de la mer supprime l’effet de l’altitude et peut donner une température d’ébullition trop élevée en montagne.
 

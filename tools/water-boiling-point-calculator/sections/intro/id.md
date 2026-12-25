@@ -1,6 +1,6 @@
 ## Pada suhu berapa air mendidih di ketinggian?
 
-Air murni mendidih pada sekitar `100 °C` (`212 °F`) pada tekanan standar permukaan laut. Pada `2.000 m`, perkiraan tekanan udara hanya `79,5 kPa`. Air mendidih pada sekitar `93,3 °C` (`200,0 °F`). Setelah air mendidih dalam panci terbuka, menambah panas terutama menghasilkan lebih banyak uap. Memasak makanan dapat memakan waktu lebih lama.
+Air murni mendidih pada sekitar `100 °C` (`212 °F`) pada tekanan standar permukaan laut. Pada `2.000 m`, perkiraan tekanan udara hanya `79,5 kPa`. Air mendidih pada sekitar `93,3 °C` (`200,0 °F`). Setelah air mendidih dalam panci terbuka, menambah panas terutama menghasilkan lebih banyak uap. Memasak makanan dapat memakan waktu lebih lama.
 
 Pilih **Ketinggian** dan masukkan ketinggian dalam meter atau kaki. Jika memiliki barometer, pilih **Tekanan udara** dan masukkan tekanan absolut di lokasi Anda. Cari tekanan stasiun. Prakiraan yang disesuaikan ke permukaan laut menghilangkan pengaruh ketinggian dan dapat memberikan titik didih terlalu tinggi di pegunungan.
 

@@ -1,6 +1,6 @@
 ## Pada suhu berapa air mendidih di tempat tinggi?
 
-Air tulen mendidih pada kira-kira `100 °C` (`212 °F`) pada tekanan piawai aras laut. Pada `2,000 m`, anggaran tekanan udara hanya `79.5 kPa`. Air kemudian mendidih pada kira-kira `93.3 °C` (`200.0 °F`). Apabila air mendidih dalam periuk terbuka, menambah haba terutamanya menghasilkan lebih banyak wap. Makanan mungkin mengambil masa lebih lama untuk masak.
+Air tulen mendidih pada kira-kira `100 °C` (`212 °F`) pada tekanan piawai aras laut. Pada `2,000 m`, anggaran tekanan udara hanya `79.5 kPa`. Air kemudian mendidih pada kira-kira `93.3 °C` (`200.0 °F`). Apabila air mendidih dalam periuk terbuka, menambah haba terutamanya menghasilkan lebih banyak wap. Makanan mungkin mengambil masa lebih lama untuk masak.
 
 Pilih **Ketinggian** dan masukkan ketinggian dalam meter atau kaki. Jika anda mempunyai barometer, pilih **Tekanan udara** dan masukkan tekanan mutlak di lokasi anda. Cari tekanan stesen. Ramalan yang dilaraskan kepada aras laut menghapuskan kesan ketinggian dan boleh memberikan takat didih terlalu tinggi di gunung.
 

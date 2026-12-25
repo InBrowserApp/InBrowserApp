@@ -1,6 +1,6 @@
 ## Ved hvilken temperatur koker vann i høyden?
 
-Rent vann koker ved omtrent `100 °C` (`212 °F`) ved standardtrykk på havnivå. Ved `2 000 m` er anslått lufttrykk bare `79,5 kPa`. Vannet koker da ved omtrent `93,3 °C` (`200,0 °F`). Når vann koker i en åpen kjele, gir mer varme hovedsakelig mer damp. Mat kan ta lengre tid å koke.
+Rent vann koker ved omtrent `100 °C` (`212 °F`) ved standardtrykk på havnivå. Ved `2 000 m` er anslått lufttrykk bare `79,5 kPa`. Vannet koker da ved omtrent `93,3 °C` (`200,0 °F`). Når vann koker i en åpen kjele, gir mer varme hovedsakelig mer damp. Mat kan ta lengre tid å koke.
 
 Velg **Høyde** og skriv inn høyden i meter eller fot. Har du et barometer, velg **Lufttrykk** og skriv inn absolutt trykk på stedet. Se etter stasjonstrykk. Et varsel justert til havnivå fjerner høydeeffekten og kan gi for høyt kokepunkt i fjellet.
 

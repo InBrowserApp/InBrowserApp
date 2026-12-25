@@ -1,6 +1,6 @@
 ## ¿A qué temperatura hierve el agua en altura?
 
-El agua pura hierve a unos `100 °C` (`212 °F`) a la presión estándar del nivel del mar. A `2.000 m`, la presión atmosférica estimada es de solo `79,5 kPa`. El agua hierve entonces a unos `93,3 °C` (`200,0 °F`). Una vez que hierve en una olla abierta, aumentar el fuego produce principalmente más vapor. Los alimentos pueden tardar más en cocinarse.
+El agua pura hierve a unos `100 °C` (`212 °F`) a la presión estándar del nivel del mar. A `2.000 m`, la presión atmosférica estimada es de solo `79,5 kPa`. El agua hierve entonces a unos `93,3 °C` (`200,0 °F`). Una vez que hierve en una olla abierta, aumentar el fuego produce principalmente más vapor. Los alimentos pueden tardar más en cocinarse.
 
 Elige **Altitud** e introduce la altura en metros o pies. Si tienes un barómetro, elige **Presión atmosférica** e introduce la presión absoluta de tu ubicación. Busca la presión de estación. Un pronóstico ajustado al nivel del mar elimina el efecto de la altitud y puede dar un punto de ebullición demasiado alto en la montaña.
 
