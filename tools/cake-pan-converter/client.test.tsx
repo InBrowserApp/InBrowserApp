@@ -53,6 +53,7 @@ const click = (name: string) =>
 test("swaps and resets both pans, validates only active dimensions", () => {
   render(<Tool lang="en" messages={m} />)
   expect(screen.getByText("× 1.44 (144%)")).toBeTruthy()
+  change(screen.getByLabelText(m.amount), "200")
   expect(screen.getByText("288")).toBeTruthy()
   const [from, unit, to] = screen.getAllByRole("combobox")
   change(from!, "square")
@@ -69,24 +70,39 @@ test("swaps and resets both pans, validates only active dimensions", () => {
     "1.5"
   )
   click(m.reset)
-  expect(screen.getByText("288")).toBeTruthy()
+  expect((screen.getByLabelText(m.amount) as HTMLInputElement).value).toBe("")
+  expect(screen.getByText("× 1.44 (144%)")).toBeTruthy()
 })
 test("copies the factor alone or with a scaled amount", () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Tool lang="en" messages={m} />)
   const field = screen.getByLabelText(m.amount)
+  click(m.copy)
+  expect(writeText).toHaveBeenCalledWith("Recipe multiplier: × 1.44 (144%)")
   change(field, "-5")
   expect(screen.getByRole("alert").textContent).toBe(m.positive)
   expect(
     screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
   ).toBe(true)
-  change(field, "")
-  click(m.copy)
-  expect(writeText).toHaveBeenCalledWith("Recipe multiplier: × 1.44 (144%)")
+
   change(field, "125")
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("New amount: 180")
+    expect.stringContaining("New amount: 125 → 180")
   )
 })
+
+test.each(["en", "de", "fr", "ar"])(
+  "can reuse scaled amounts in %s",
+  (lang) => {
+    render(<Tool lang={lang} messages={m} />)
+    change(screen.getByLabelText(m.amount), "1000")
+    const scaled = screen.getByLabelText(m.scaled).textContent!
+    expect(amount(scaled, lang)).toBe(1440)
+    change(screen.getByLabelText(m.amount), scaled)
+    expect(amount(screen.getByLabelText(m.scaled).textContent!, lang)).toBe(
+      2073.6
+    )
+  }
+)

@@ -32,7 +32,7 @@ export default function CakePanConverter({
 }) {
   const [from, setFrom] = useState(original)
   const [to, setTo] = useState(replacement)
-  const [quantity, setQuantity] = useState("200")
+  const [quantity, setQuantity] = useState("")
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
@@ -41,7 +41,10 @@ export default function CakePanConverter({
   const factor = a.cm2 && b.cm2 ? b.cm2 / a.cm2 : undefined
   const value = amount(quantity, lang)
   const badAmount = !!quantity.trim() && !value
-  const fmt = new Intl.NumberFormat(lang, { maximumSignificantDigits: 6 })
+  const fmt = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumSignificantDigits: 6,
+  })
   const percent = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumSignificantDigits: 6,
@@ -51,7 +54,7 @@ export default function CakePanConverter({
     : "—"
   const scaled = value && factor ? fmt.format(value * factor) : "—"
   const lines = [m.factor + ": " + multiplier]
-  if (value) lines.push(m.amount + ": " + quantity, m.scaled + ": " + scaled)
+  if (value) lines.push(m.scaled + ": " + quantity.trim() + " → " + scaled)
 
   const copy = lines.join("\n")
   function panFields(
@@ -192,7 +195,7 @@ export default function CakePanConverter({
           onClick={() => {
             setFrom(original)
             setTo(replacement)
-            setQuantity("200")
+            setQuantity("")
           }}
         >
           <RotateCcw />
@@ -228,6 +231,7 @@ export default function CakePanConverter({
               inputMode="decimal"
               className="h-11 font-normal md:text-base"
               disabled={!ready}
+              placeholder="200"
               value={quantity}
               onChange={(e) => setQuantity(e.target.value)}
               aria-invalid={badAmount}
