@@ -2884,6 +2884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONからC#クラスを生成",
+    slug: "json-to-csharp",
+  },
+  {
+    category: "json",
     name: "JSON → CSV 変換",
     slug: "json-to-csv-converter",
   },

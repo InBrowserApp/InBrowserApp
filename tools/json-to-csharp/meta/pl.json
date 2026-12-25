@@ -1,0 +1,4 @@
+{
+  "name": "JSON na klasy C#",
+  "description": "Przekształć obiekt lub tablicę JSON w klasy C# dla System.Text.Json z modelami zagnieżdżonymi i atrybutami nazw JSON."
+}

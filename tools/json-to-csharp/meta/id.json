@@ -1,0 +1,4 @@
+{
+  "name": "JSON ke Kelas C#",
+  "description": "Konversi objek atau array JSON menjadi kelas C# untuk System.Text.Json dengan model bertingkat dan properti nullable."
+}

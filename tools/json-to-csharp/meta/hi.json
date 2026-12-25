@@ -1,0 +1,4 @@
+{
+  "name": "JSON से C# क्लास",
+  "description": "JSON ऑब्जेक्ट या ऐरे को System.Text.Json के लिए C# क्लास में बदलें, नेस्टेड मॉडल और nullable प्रॉपर्टी सहित।"
+}

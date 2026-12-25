@@ -1,0 +1,20 @@
+{
+  "input": "JSON 輸入",
+  "paste": "貼上 JSON 物件或陣列",
+  "sample": "使用範例",
+  "clear": "清除",
+  "open": "開啟 JSON",
+  "output": "C# 程式碼",
+  "name": "根類別名稱",
+  "copy": "複製程式碼",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 .cs",
+  "empty": "貼上 JSON 或載入範例以產生 C# 類別。",
+  "invalid": "請檢查 JSON 語法並移除重複鍵。",
+  "root": "請使用 JSON 物件或陣列。",
+  "badName": "使用以 A–Z 開頭的非保留名稱，最多 64 個 ASCII 字母、數字或底線。",
+  "limit": "請使用較小的範例。限制包括 1 MiB、32 層、2,000 個欄位和 200 個類別。",
+  "read": "無法讀取檔案，請嘗試其他 JSON 檔案。",
+  "unknown": "請檢查標記為 JsonElement 的欄位，範例無法確定安全的具體型別。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan C# Sınıflarına",
+  "description": "JSON nesnesini veya dizisini System.Text.Json için C# sınıflarına dönüştürün. İç içe modeller, null olabilir özellikler ve JSON ad öznitelikleri oluşturup .cs indirin."
+}

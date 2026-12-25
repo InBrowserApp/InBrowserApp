@@ -52994,6 +52994,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-csharp",
+    language: "ar",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "de",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "en",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "es",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "fr",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "he",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "hi",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "id",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "it",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "ja",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "ko",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "ms",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "nl",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "no",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "pl",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "pt",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "ru",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "sv",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "th",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "tr",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "vi",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-csharp",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-csv-converter",
     language: "ar",
   },

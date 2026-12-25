@@ -1,0 +1,4 @@
+{
+  "name": "JSON naar C#-klassen",
+  "description": "Converteer JSON-objecten of arrays naar C#-klassen voor System.Text.Json met geneste modellen en JSON-naamattributen."
+}

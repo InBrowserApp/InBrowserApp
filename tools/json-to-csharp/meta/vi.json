@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON thành lớp C#",
+  "description": "Chuyển đối tượng hoặc mảng JSON thành các lớp C# cho System.Text.Json. Tạo mô hình lồng nhau, thuộc tính nullable và thuộc tính tên JSON, rồi tải tệp .cs."
+}
