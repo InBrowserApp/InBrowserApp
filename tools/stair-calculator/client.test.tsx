@@ -1,8 +1,12 @@
 import { cleanup, render, screen, fireEvent } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
-import { calculate, example } from "./core/stairs"
+import { calculate as compute, example } from "./core/stairs"
 import Tool from "./client"
 import m from "./messages/en.json"
+
+function calculate(input: typeof example, lang: string) {
+  return compute(input, lang, "cm", { rise: "cm", run: "cm" })
+}
 
 afterEach(() => {
   cleanup()
@@ -62,4 +66,24 @@ test("converts dimensions, hides stale results and copies the corrected plan", (
   change(unit, "ft")
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("63 cm")).toBeTruthy()
+})
+
+test("preserves the original rise when the run is edited in inches", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="en" messages={m} />)
+  const [rise, run] = screen.getAllByRole("textbox") as HTMLInputElement[]
+  const unit = screen.getByLabelText(m.unit)
+  fireEvent.change(rise!, { target: { value: "275" } })
+  fireEvent.change(unit, { target: { value: "in" } })
+  expect(Number(rise!.value)).toBeCloseTo(108.2677165, 5)
+  fireEvent.change(run!, { target: { value: "150" } })
+  fireEvent.change(unit, { target: { value: "cm" } })
+  expect(rise!.value).toBe("275")
+  expect(run!.value).toBe("381")
+  expect(screen.getByText("17.188 cm")).toBeTruthy()
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Total rise: 275 cm")
+  )
 })

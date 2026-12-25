@@ -1,3 +1,4 @@
+import { buildingIcons } from "./building-icon-map"
 import { imageIcons } from "./image-icon-map"
 import { chartIcons } from "./chart-icon-map"
 import {
@@ -21,7 +22,6 @@ import {
   BookOpen,
   Box,
   Braces,
-  Building2,
   Banknote,
   Calculator,
   Captions,
@@ -71,7 +71,6 @@ import {
   Hand,
   Hash,
   Highlighter,
-  House,
   Keyboard,
   Languages,
   Landmark,
@@ -153,6 +152,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...timeIcons,
   ...chartIcons,
   ...imageIcons,
+  ...buildingIcons,
   activity: Activity,
   atom: Atom,
   "axis-3d": Axis3D,
@@ -176,7 +176,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "book-open": BookOpen,
   box: Box,
   braces: Braces,
-  "building-2": Building2,
   captions: Captions,
   car: Car,
   "case-sensitive": CaseSensitive,
@@ -222,7 +221,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   guitar: Guitar,
   hand: Hand,
   highlighter: Highlighter,
-  house: House,
   hash: Hash,
   keyboard: Keyboard,
   languages: Languages,

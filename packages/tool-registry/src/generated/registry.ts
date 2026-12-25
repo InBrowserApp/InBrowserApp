@@ -124457,7 +124457,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "stair-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
-    icon: "chart-no-axes-column-increasing",
+    icon: "door-stairwell",
     tags: [
       "stair calculator",
       "staircase",
@@ -272774,7 +272774,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "stair-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
-    icon: "chart-no-axes-column-increasing",
+    icon: "door-stairwell",
     tags: [
       "stair calculator",
       "staircase",

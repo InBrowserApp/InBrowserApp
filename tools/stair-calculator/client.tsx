@@ -21,27 +21,30 @@ export default function StairCalculator({
   messages: Messages
 }) {
   const [input, setInput] = useState(example)
+  const [enteredIn, setEnteredIn] = useState<Record<"rise" | "run", Unit>>({
+    rise: "cm",
+    run: "cm",
+  })
   const [unit, setUnit] = useState<Unit>("cm")
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const first = useRef<HTMLInputElement>(null)
   const id = useId()
   const empty = Object.values(input).every((v) => !v.trim())
-  const { rise, run, errors, result } = calculate(input, lang)
-  function changeUnit(next: Unit) {
-    const format = new Intl.NumberFormat(lang, {
-      useGrouping: false,
-      maximumSignificantDigits: 12,
-    })
-    function convert(value: number | undefined, raw: string) {
-      return value ? format.format((value * units[unit]) / units[next]) : raw
-    }
-    setInput({
-      ...input,
-      rise: convert(rise, input.rise),
-      run: convert(run, input.run),
-    })
-    setUnit(next)
+  const { rise, run, errors, result } = calculate(input, lang, unit, enteredIn)
+  const editFormat = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumSignificantDigits: 9,
+  })
+  function display(key: "rise" | "run", value: number | undefined) {
+    return value && enteredIn[key] !== unit
+      ? editFormat.format(value)
+      : input[key]
+  }
+  const shown = {
+    rise: display("rise", rise),
+    run: display("run", run),
+    count: input.count,
   }
   const fmt = new Intl.NumberFormat(lang, { maximumSignificantDigits: 5 })
   const length = (n: number) => fmt.format(n) + " " + unit
@@ -55,8 +58,8 @@ export default function StairCalculator({
       ]
     : []
   const copy = [
-    [m.rise, input.rise + " " + unit],
-    [m.run, input.run + " " + unit],
+    [m.rise, shown.rise + " " + unit],
+    [m.run, shown.run + " " + unit],
     [m.count, input.count],
     ...rows,
   ]
@@ -76,7 +79,10 @@ export default function StairCalculator({
             className="min-h-9"
             onClick={() => {
               setInput(empty ? example : blank)
-              if (empty) setUnit("cm")
+              if (empty) {
+                setUnit("cm")
+                setEnteredIn({ rise: "cm", run: "cm" })
+              }
               first.current?.focus()
             }}
           >
@@ -93,7 +99,7 @@ export default function StairCalculator({
             className="h-10 rounded-md border border-input bg-background px-3 dark:scheme-dark"
             dir="ltr"
             value={unit}
-            onChange={(e) => changeUnit(e.target.value as Unit)}
+            onChange={(e) => setUnit(e.target.value as Unit)}
           >
             {Object.keys(units).map((u) => (
               <option key={u}>{u}</option>
@@ -110,19 +116,21 @@ export default function StairCalculator({
               <Input
                 id={id + key}
                 ref={key === "rise" ? first : undefined}
-                value={input[key]}
+                value={shown[key]}
                 dir="ltr"
                 inputMode={key === "count" ? "numeric" : "decimal"}
                 autoComplete="off"
                 className="h-11 tabular-nums md:text-base"
                 aria-invalid={!!error}
                 aria-describedby={error ? id + key + "error" : undefined}
-                onChange={(e) =>
+                onChange={(e) => {
+                  if (key !== "count")
+                    setEnteredIn({ ...enteredIn, [key]: unit })
                   setInput({
                     ...input,
                     [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
                   })
-                }
+                }}
               />
               {error && (
                 <p

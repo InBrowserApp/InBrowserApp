@@ -3,7 +3,7 @@ import { defineTool } from "@workspace/tool-sdk"
 export const tool = defineTool({
   category: "math",
   secondaryCategories: ["3d-cad"],
-  icon: "chart-no-axes-column-increasing",
+  icon: "door-stairwell",
   relatedGroups: ["numeric-calculations"],
   relatedTools: [
     "right-triangle-calculator",

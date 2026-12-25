@@ -90,6 +90,7 @@ export {
   Disc3,
   Divide,
   Download,
+  DoorStairwell,
   Drum,
   Ear,
   Eraser,

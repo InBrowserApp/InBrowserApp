@@ -121145,7 +121145,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "stair-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
-    icon: "chart-no-axes-column-increasing",
+    icon: "door-stairwell",
     tags: [
       "stair calculator",
       "staircase",

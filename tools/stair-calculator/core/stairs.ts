@@ -4,7 +4,12 @@ export const example = { rise: "280", run: "420", count: "16" }
 export const units = { mm: 1, cm: 10, m: 1000, in: 25.4, ft: 304.8 }
 export type Unit = keyof typeof units
 
-export function calculate(input: typeof example, lang: string) {
+export function calculate(
+  input: typeof example,
+  lang: string,
+  unit: Unit,
+  enteredIn: Record<"rise" | "run", Unit>
+) {
   const errors: Partial<
     Record<keyof typeof example, "invalidCount" | "invalidLength">
   > = {}
@@ -20,9 +25,10 @@ export function calculate(input: typeof example, lang: string) {
       if (Number.isInteger(value) && value >= 2 && value <= 100) return value
       errors.count = "invalidCount"
     } else {
-      if (value > 0) return value
+      if (value > 0) return value * (units[enteredIn[key]] / units[unit])
       errors[key] = "invalidLength"
     }
+    return undefined
   }
   const rise = read("rise")
   const run = read("run")
