@@ -12,5 +12,16 @@
   "tag": "Etiqueta de Discord",
   "copy": "Copiar",
   "copied": "Copiado",
-  "failed": "Error al copiar"
+  "failed": "Error al copiar",
+  "styles": {
+    "F": "Fecha y hora completas",
+    "R": "Tiempo relativo",
+    "f": "Fecha y hora largas",
+    "t": "Hora corta",
+    "T": "Hora con segundos",
+    "d": "Fecha corta",
+    "D": "Fecha larga",
+    "s": "Fecha numérica y hora",
+    "S": "Fecha numérica y hora con segundos"
+  }
 }

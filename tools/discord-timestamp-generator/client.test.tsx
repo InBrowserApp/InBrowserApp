@@ -42,7 +42,13 @@ test("previews relative times in both directions", () => {
   expect(relative(0, 0, "en")).toBe("now")
   expect(relative(0, 1500, "en")).toBe("2 seconds ago")
   expect(relative(7200000, 0, "en")).toBe("in 2 hours")
-  expect(relative(0, 86400000, "en")).toBe("yesterday")
+  expect(relative(0, 86400000, "en")).toBe("1 day ago")
+  expect(relative(Date.UTC(2026, 0, 31), Date.UTC(2026, 0, 1), "en")).toBe(
+    "in 1 month"
+  )
+  expect(
+    relative(Date.UTC(2026, 2, 3, 0, 30), Date.UTC(2026, 2, 1, 23, 30), "en")
+  ).toBe("in 1 day")
 })
 test("copies exact Discord syntax for every style and clears stale tags", () => {
   vi.useFakeTimers()
@@ -50,10 +56,10 @@ test("copies exact Discord syntax for every style and clears stale tags", () => 
   const writeText = vi.fn().mockResolvedValue(undefined)
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Client lang="en" messages={m} cityNames={{}} />)
-  for (const style of "tTdDfFsSR") {
+  for (const [style, label] of Object.entries(m.styles)) {
     const tag = "<t:1767225600:" + style + ">"
     fireEvent.click(
-      screen.getByRole("button", { name: m.copy + " " + m.tag + " " + tag })
+      screen.getByRole("button", { name: m.copy + " " + m.tag + " · " + label })
     )
     expect(writeText).toHaveBeenLastCalledWith(tag)
   }

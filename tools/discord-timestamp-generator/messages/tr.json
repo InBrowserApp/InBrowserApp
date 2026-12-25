@@ -12,5 +12,16 @@
   "tag": "Discord etiketi",
   "copy": "Kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "styles": {
+    "F": "Tam tarih ve saat",
+    "R": "Göreli zaman",
+    "f": "Uzun tarih ve saat",
+    "t": "Kısa saat",
+    "T": "Saniyeli saat",
+    "d": "Kısa tarih",
+    "D": "Uzun tarih",
+    "s": "Sayısal tarih ve saat",
+    "S": "Saniyeli sayısal tarih ve saat"
+  }
 }

@@ -12,5 +12,16 @@
   "tag": "Tag Discord",
   "copy": "Salin",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "styles": {
+    "F": "Tanggal dan waktu lengkap",
+    "R": "Waktu relatif",
+    "f": "Tanggal dan waktu panjang",
+    "t": "Waktu singkat",
+    "T": "Waktu dengan detik",
+    "d": "Tanggal singkat",
+    "D": "Tanggal panjang",
+    "s": "Tanggal dan waktu numerik",
+    "S": "Tanggal dan waktu numerik dengan detik"
+  }
 }

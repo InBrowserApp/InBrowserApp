@@ -94,6 +94,7 @@ export default function Client({
             options={options}
             zone={zone}
             onChange={(z) => {
+              if (z === zone) return
               setZone(z)
               setChosen(undefined)
             }}
@@ -141,6 +142,9 @@ export default function Client({
                   className="grid min-w-0 grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1 px-3 py-2 sm:grid-cols-[1fr_13rem_auto] sm:px-4"
                 >
                   <span className="min-w-0">
+                    <span className="block text-sm text-muted-foreground">
+                      {m.styles[style]}
+                    </span>
                     {format ? (
                       new Date(ms).toLocaleString(lang, {
                         ...format,
@@ -163,7 +167,7 @@ export default function Client({
                     copyLabel={m.copy}
                     copiedLabel={m.copied}
                     failedLabel={m.failed}
-                    ariaLabel={m.copy + " " + m.tag + " " + tag}
+                    ariaLabel={m.copy + " " + m.tag + " · " + m.styles[style]}
                   />
                 </li>
               )

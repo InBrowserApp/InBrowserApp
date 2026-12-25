@@ -12,5 +12,16 @@
   "tag": "Tag do Discord",
   "copy": "Copiar",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "styles": {
+    "F": "Data e hora completas",
+    "R": "Tempo relativo",
+    "f": "Data e hora longas",
+    "t": "Hora curta",
+    "T": "Hora com segundos",
+    "d": "Data curta",
+    "D": "Data longa",
+    "s": "Data numérica e hora",
+    "S": "Data numérica e hora com segundos"
+  }
 }

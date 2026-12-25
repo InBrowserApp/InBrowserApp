@@ -12,5 +12,16 @@
   "tag": "Discord-tag",
   "copy": "Kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "styles": {
+    "F": "Volledige datum en tijd",
+    "R": "Relatieve tijd",
+    "f": "Lange datum en tijd",
+    "t": "Korte tijd",
+    "T": "Tijd met seconden",
+    "d": "Korte datum",
+    "D": "Lange datum",
+    "s": "Numerieke datum en tijd",
+    "S": "Numerieke datum en tijd met seconden"
+  }
 }

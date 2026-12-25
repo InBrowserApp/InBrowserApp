@@ -12,5 +12,16 @@
   "tag": "Znacznik Discorda",
   "copy": "Kopiuj",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "styles": {
+    "F": "Pełna data i godzina",
+    "R": "Czas względny",
+    "f": "Długa data i godzina",
+    "t": "Krótka godzina",
+    "T": "Godzina z sekundami",
+    "d": "Krótka data",
+    "D": "Długa data",
+    "s": "Data i godzina cyframi",
+    "S": "Data i godzina cyframi z sekundami"
+  }
 }

@@ -12,5 +12,16 @@
   "tag": "Tag Discord",
   "copy": "Salin",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "styles": {
+    "F": "Tarikh dan masa penuh",
+    "R": "Masa relatif",
+    "f": "Tarikh dan masa panjang",
+    "t": "Masa pendek",
+    "T": "Masa dengan saat",
+    "d": "Tarikh pendek",
+    "D": "Tarikh panjang",
+    "s": "Tarikh dan masa angka",
+    "S": "Tarikh dan masa angka dengan saat"
+  }
 }

@@ -12,5 +12,16 @@
   "tag": "Discord-Tag",
   "copy": "Kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "styles": {
+    "F": "Vollständiges Datum und Uhrzeit",
+    "R": "Relative Zeit",
+    "f": "Langes Datum und Uhrzeit",
+    "t": "Kurze Uhrzeit",
+    "T": "Uhrzeit mit Sekunden",
+    "d": "Kurzes Datum",
+    "D": "Langes Datum",
+    "s": "Numerisches Datum und Uhrzeit",
+    "S": "Numerisches Datum und Uhrzeit mit Sekunden"
+  }
 }

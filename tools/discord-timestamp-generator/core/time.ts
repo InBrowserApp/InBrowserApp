@@ -21,16 +21,22 @@ export function instants(input: string, zone: string) {
     .sort((a, b) => a - b)
 }
 
+const numericDate = {
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+} as const
+const clock = { hour: "numeric", minute: "2-digit" } as const
 export const formats = {
   F: { dateStyle: "full", timeStyle: "short" },
   R: null,
   f: { dateStyle: "long", timeStyle: "short" },
   t: { timeStyle: "short" },
   T: { timeStyle: "medium" },
-  d: { dateStyle: "short" },
+  d: numericDate,
   D: { dateStyle: "long" },
-  s: { dateStyle: "short", timeStyle: "short" },
-  S: { dateStyle: "short", timeStyle: "medium" },
+  s: { ...numericDate, ...clock },
+  S: { ...numericDate, ...clock, second: "2-digit" },
 } as const
 export const styles = Object.keys(formats) as (keyof typeof formats)[]
 
@@ -47,8 +53,7 @@ export function relative(ms: number, now: number, lang: string) {
     "second",
     1000,
   ]
-  return new Intl.RelativeTimeFormat(lang, { numeric: "auto" }).format(
-    Math.sign(diff) * Math.round(Math.abs(diff) / size),
-    unit
-  )
+  return new Intl.RelativeTimeFormat(lang, {
+    numeric: unit === "second" ? "auto" : "always",
+  }).format(Math.sign(diff) * Math.round(Math.abs(diff) / size), unit)
 }

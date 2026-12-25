@@ -12,5 +12,16 @@
   "tag": "Discord-tagg",
   "copy": "Kopier",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "styles": {
+    "F": "Fullstendig dato og klokkeslett",
+    "R": "Relativ tid",
+    "f": "Lang dato og klokkeslett",
+    "t": "Kort klokkeslett",
+    "T": "Klokkeslett med sekunder",
+    "d": "Kort dato",
+    "D": "Lang dato",
+    "s": "Numerisk dato og klokkeslett",
+    "S": "Numerisk dato og klokkeslett med sekunder"
+  }
 }

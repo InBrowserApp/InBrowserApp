@@ -12,5 +12,16 @@
   "tag": "Balise Discord",
   "copy": "Copier",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "styles": {
+    "F": "Date et heure complètes",
+    "R": "Temps relatif",
+    "f": "Date et heure longues",
+    "t": "Heure courte",
+    "T": "Heure avec secondes",
+    "d": "Date courte",
+    "D": "Date longue",
+    "s": "Date numérique et heure",
+    "S": "Date numérique et heure avec secondes"
+  }
 }

@@ -1329,7 +1329,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
-    name: "Генератор времени Discord",
+    name: "Генератор меток времени Discord",
     slug: "discord-timestamp-generator",
   },
   {

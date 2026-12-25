@@ -34569,7 +34569,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Velg dato, klokkeslett og tidssone. Forhåndsvis alle ni Discord-formater og kopier en tagg til en kunngjøring, frist eller nedtelling.",
       },
       pl: {
-        name: "Generator czasu Discord",
+        name: "Generator znaczników czasu Discord",
         description:
           "Wybierz datę, godzinę i strefę czasową. Sprawdź dziewięć formatów Discorda i skopiuj znacznik do ogłoszenia, terminu lub odliczania.",
       },
@@ -34579,7 +34579,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Escolha uma data, hora e fuso horário. Pré-visualize os nove formatos do Discord e copie uma tag para um anúncio, prazo ou contagem decrescente.",
       },
       ru: {
-        name: "Генератор времени Discord",
+        name: "Генератор меток времени Discord",
         description:
           "Выберите дату, время и часовой пояс. Просмотрите все девять форматов Discord и скопируйте тег для объявления, срока или обратного отсчёта.",
       },
@@ -34589,7 +34589,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Välj datum, tid och tidszon. Förhandsgranska alla nio Discord-format och kopiera en tagg för en annonsering, tidsfrist eller nedräkning.",
       },
       th: {
-        name: "สร้างเวลา Discord",
+        name: "ตัวสร้างการประทับเวลา Discord",
         description:
           "เลือกวันที่ เวลา และเขตเวลา ดูตัวอย่างรูปแบบเวลา Discord ทั้งเก้าแบบ แล้วคัดลอกแท็กสำหรับประกาศกิจกรรม กำหนดส่ง หรือการนับถอยหลัง",
       },

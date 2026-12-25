@@ -12,5 +12,16 @@
   "tag": "Thẻ Discord",
   "copy": "Sao chép",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "styles": {
+    "F": "Ngày giờ đầy đủ",
+    "R": "Thời gian tương đối",
+    "f": "Ngày giờ dạng dài",
+    "t": "Giờ dạng ngắn",
+    "T": "Giờ có giây",
+    "d": "Ngày dạng ngắn",
+    "D": "Ngày dạng dài",
+    "s": "Ngày giờ dạng số",
+    "S": "Ngày giờ dạng số có giây"
+  }
 }
