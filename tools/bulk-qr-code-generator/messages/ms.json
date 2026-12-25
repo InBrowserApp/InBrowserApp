@@ -1,0 +1,20 @@
+{
+  "input": "Pautan atau teks",
+  "hint": "Tampal satu nilai setiap baris atau salin dua lajur daripada hamparan tanpa baris tajuk. Letakkan nama fail dalam lajur pertama dan nilai dalam lajur kedua.",
+  "placeholder": "Tampal sehingga 500 baris",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "format": "Format imej",
+  "preview": "Pratonton kod QR",
+  "empty": "Tambah satu baris untuk melihat pratonton kod QR.",
+  "previous": "Kod sebelumnya",
+  "next": "Kod seterusnya",
+  "download": "Muat turun ZIP",
+  "cancel": "Batal",
+  "working": "Menjana imej",
+  "packing": "Mencipta fail ZIP",
+  "failed": "Imej tidak dapat dijana. Cuba kurangkan bilangan baris.",
+  "columns": "Pada baris {line}, masukkan satu nilai sahaja atau masukkan nama fail diikuti dengan tab dan nilai.",
+  "long": "Pendekkan kandungan baris {line}. Setiap kod QR boleh memuatkan sehingga 2,331 bait UTF-8.",
+  "limit": "Bahagikan senarai kepada beberapa kumpulan dengan maksimum 500 baris setiap kumpulan."
+}

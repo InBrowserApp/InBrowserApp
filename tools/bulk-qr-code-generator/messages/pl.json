@@ -1,0 +1,20 @@
+{
+  "input": "Linki lub tekst",
+  "hint": "Wklej po jednej wartości w każdym wierszu lub skopiuj dwie kolumny z arkusza bez nagłówków. W pierwszej kolumnie umieść nazwę pliku, a w drugiej wartość.",
+  "placeholder": "Wklej do 500 wierszy",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "format": "Format obrazu",
+  "preview": "Podgląd kodu QR",
+  "empty": "Dodaj wiersz, aby zobaczyć podgląd kodu QR.",
+  "previous": "Poprzedni kod",
+  "next": "Następny kod",
+  "download": "Pobierz ZIP",
+  "cancel": "Anuluj",
+  "working": "Generowanie obrazów",
+  "packing": "Tworzenie archiwum ZIP",
+  "failed": "Nie udało się wygenerować obrazów. Spróbuj użyć krótszej listy.",
+  "columns": "W wierszu {line} podaj samą wartość lub nazwę pliku i wartość oddzielone tabulatorem.",
+  "long": "Skróć wiersz {line}. Jeden kod QR może zawierać do 2331 bajtów danych w kodowaniu UTF-8.",
+  "limit": "Podziel listę na części po maksymalnie 500 wierszy."
+}

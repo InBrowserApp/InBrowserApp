@@ -633,6 +633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "image",
+    name: "Bulk QR Code Generator",
+    slug: "bulk-qr-code-generator",
+  },
+  {
     category: "video",
     name: "Burn Subtitles into Video",
     slug: "burn-subtitles-into-video",

@@ -1,0 +1,20 @@
+{
+  "input": "Tautan atau teks",
+  "hint": "Tempel satu nilai per baris atau salin dua kolom spreadsheet tanpa baris judul. Isi kolom pertama dengan nama file dan kolom kedua dengan nilai.",
+  "placeholder": "Tempel hingga 500 baris",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "format": "Format gambar",
+  "preview": "Pratinjau kode QR",
+  "empty": "Tambahkan satu baris untuk melihat pratinjau kode QR.",
+  "previous": "Kode sebelumnya",
+  "next": "Kode berikutnya",
+  "download": "Unduh ZIP",
+  "cancel": "Batal",
+  "working": "Membuat gambar",
+  "packing": "Membuat file ZIP",
+  "failed": "Gagal membuat gambar. Coba lagi dengan lebih sedikit baris.",
+  "columns": "Baris {line} harus berisi satu nilai atau nama file dan nilai yang dipisahkan dengan tab.",
+  "long": "Persingkat isi baris {line}. Setiap kode QR dapat memuat hingga 2.331 byte UTF-8.",
+  "limit": "Bagi daftar menjadi beberapa bagian, masing-masing maksimal 500 baris."
+}

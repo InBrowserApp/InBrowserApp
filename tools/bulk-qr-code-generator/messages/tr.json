@@ -1,0 +1,20 @@
+{
+  "input": "Bağlantılar veya metin",
+  "hint": "Her satıra bir değer yapıştırın veya e-tablodan iki sütunu başlıklar olmadan kopyalayın. İlk sütuna dosya adını, ikinci sütuna değeri yazın.",
+  "placeholder": "En fazla 500 satır yapıştırın",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "format": "Görsel biçimi",
+  "preview": "QR kodu önizlemesi",
+  "empty": "QR kodunu önizlemek için bir satır ekleyin.",
+  "previous": "Önceki kod",
+  "next": "Sonraki kod",
+  "download": "ZIP dosyasını indir",
+  "cancel": "İptal",
+  "working": "Görseller oluşturuluyor",
+  "packing": "ZIP dosyası oluşturuluyor",
+  "failed": "Görseller oluşturulamadı. Daha az satırla tekrar deneyin.",
+  "columns": "{line}. satıra tek bir değer veya aralarında sekme olacak şekilde bir dosya adı ve bir değer girin.",
+  "long": "{line}. satırı kısaltın. Her QR kodu UTF-8 biçiminde en fazla 2.331 bayt veri içerebilir.",
+  "limit": "Listeyi en fazla 500 satırlık gruplara ayırın."
+}

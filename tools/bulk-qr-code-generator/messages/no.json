@@ -1,0 +1,20 @@
+{
+  "input": "Lenker eller tekst",
+  "hint": "Lim inn én verdi per linje eller kopier to kolonner fra et regneark uten overskriftene. Sett filnavnet først og verdien etterpå.",
+  "placeholder": "Lim inn opptil 500 rader",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "format": "Bildeformat",
+  "preview": "Forhåndsvisning av QR-koden",
+  "empty": "Legg til en rad for å forhåndsvise QR-koden.",
+  "previous": "Forrige kode",
+  "next": "Neste kode",
+  "download": "Last ned ZIP-fil",
+  "cancel": "Avbryt",
+  "working": "Lager bilder",
+  "packing": "Lager ZIP-fil",
+  "failed": "Kunne ikke lage bildene. Prøv med færre rader om gangen.",
+  "columns": "Linje {line} må inneholde én verdi eller et filnavn og en verdi med et tabulatortegn imellom.",
+  "long": "Forkort linje {line}. Hver QR-kode kan inneholde opptil 2 331 byte i UTF-8.",
+  "limit": "Del listen i grupper på opptil 500 rader."
+}

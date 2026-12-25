@@ -1,0 +1,4 @@
+{
+  "name": "Skapa flera QR-koder på en gång",
+  "description": "Skapa en QR-kod per rad i en lista med länkar eller text. Klistra in egna filnamn från ett kalkylark om du vill. Förhandsgranska varje kod och ladda ner alla PNG- eller SVG-filer i en ZIP-fil."
+}

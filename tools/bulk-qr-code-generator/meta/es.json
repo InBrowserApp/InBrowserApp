@@ -1,0 +1,4 @@
+{
+  "name": "Generador de códigos QR en lote",
+  "description": "Crea un código QR por cada enlace o texto de una lista. Si quieres, pega también los nombres de archivo desde una hoja de cálculo. Revisa cada código y descarga las imágenes PNG o SVG en un solo ZIP."
+}

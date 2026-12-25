@@ -633,6 +633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "image",
+    name: "Generador de códigos QR en lote",
+    slug: "bulk-qr-code-generator",
+  },
+  {
     category: "video",
     name: "Incrustar subtítulos en un vídeo",
     slug: "burn-subtitles-into-video",

@@ -1,0 +1,20 @@
+{
+  "input": "連結或文字",
+  "hint": "每行貼上一筆內容，或從試算表複製兩欄資料，略過標題列。第一欄放檔名，第二欄放內容。",
+  "placeholder": "最多可貼上 500 列資料",
+  "example": "試用範例",
+  "clear": "清除",
+  "format": "圖片格式",
+  "preview": "QR Code 預覽",
+  "empty": "加入一筆資料即可預覽 QR Code。",
+  "previous": "上一個 QR Code",
+  "next": "下一個 QR Code",
+  "download": "下載 ZIP 檔",
+  "cancel": "取消",
+  "working": "正在產生圖片",
+  "packing": "正在建立 ZIP 檔",
+  "failed": "無法產生圖片。請減少每批的資料筆數後再試一次。",
+  "columns": "第 {line} 行請只填一筆內容，或填入檔名和內容，並以定位字元分隔。",
+  "long": "請縮短第 {line} 行的內容。每個 QR Code 最多可容納 2,331 個 UTF-8 位元組。",
+  "limit": "請將清單分批處理，每批最多 500 列。"
+}

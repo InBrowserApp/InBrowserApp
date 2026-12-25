@@ -11594,6 +11594,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bulk-qr-code-generator",
+    language: "ar",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "de",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "en",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "es",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "fr",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "he",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "hi",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "id",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "it",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "ja",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "ko",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "ms",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "nl",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "no",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "pl",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "pt",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "ru",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "sv",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "th",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "tr",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "vi",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bulk-qr-code-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "burn-subtitles-into-video",
     language: "ar",
   },
