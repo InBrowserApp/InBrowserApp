@@ -16,7 +16,7 @@
   "empty": "Tampal Markdown atau buka fail UTF-8 untuk pratonton jadual.",
   "none": "Jadual Markdown tidak ditemukan. Letakkan baris pemisah seperti | --- | --- | selepas baris pengepala.",
   "large": "Gunakan sehingga 256 KiB Markdown dan 50 jadual.",
-  "grid": "Gunakan sehingga 200 lajur dan 50,000 sel bagi setiap jadual.",
+  "grid": "Gunakan sehingga 200 lajur bagi setiap jadual dan 50,000 sel secara keseluruhan.",
   "protected": "Apostrof ditambah sebelum kemungkinan formula hamparan.",
   "readError": "Fail tidak dapat dibaca. Pilih fail Markdown atau teks berkod UTF-8.",
   "error": "Markdown tidak dapat ditukar. Cuba jadual yang lebih kecil dan ringkas.",

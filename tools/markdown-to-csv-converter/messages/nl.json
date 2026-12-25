@@ -16,7 +16,7 @@
   "empty": "Plak Markdown of open een UTF-8-bestand voor een voorbeeld van de tabel.",
   "none": "Geen Markdown-tabel gevonden. Voeg een koprij toe met daaronder een scheidingsregel zoals | --- | --- |.",
   "large": "Gebruik maximaal 256 KiB Markdown en 50 tabellen.",
-  "grid": "Gebruik maximaal 200 kolommen en 50.000 cellen per tabel.",
+  "grid": "Gebruik maximaal 200 kolommen per tabel en in totaal 50.000 cellen.",
   "protected": "Voor mogelijke spreadsheetformules is een apostrof toegevoegd.",
   "readError": "Het bestand kon niet worden gelezen. Kies een Markdown- of tekstbestand in UTF-8.",
   "error": "Markdown kon niet worden geconverteerd. Probeer een kleinere, eenvoudigere tabel.",

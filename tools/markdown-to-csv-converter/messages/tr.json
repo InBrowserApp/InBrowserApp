@@ -16,7 +16,7 @@
   "empty": "Tabloyu önizlemek için Markdown metni yapıştırın veya UTF-8 kodlu bir dosya açın.",
   "none": "Markdown tablosu bulunamadı. Başlık satırının altına | --- | --- | gibi bir ayırıcı satır ekleyin.",
   "large": "En fazla 256 KiB Markdown ve 50 tablo kullanın.",
-  "grid": "Her tabloda en fazla 200 sütun ve 50.000 hücre olabilir.",
+  "grid": "Tablo başına en fazla 200 sütun ve toplamda en fazla 50.000 hücre kullanın.",
   "protected": "Olası elektronik tablo formüllerinin önüne bir kesme işareti eklendi.",
   "readError": "Dosya okunamadı. UTF-8 kodlu bir Markdown veya metin dosyası seçin.",
   "error": "Markdown dönüştürülemedi. Daha küçük ve basit bir tablo deneyin.",

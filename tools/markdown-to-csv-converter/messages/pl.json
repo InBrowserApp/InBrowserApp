@@ -16,7 +16,7 @@
   "empty": "Wklej tekst Markdown lub otwórz plik w UTF-8, aby zobaczyć podgląd tabeli.",
   "none": "Nie znaleziono tabeli Markdown. Pod wierszem nagłówków dodaj wiersz oddzielający, np. | --- | --- |.",
   "large": "Użyj maksymalnie 256 KiB Markdown i 50 tabel.",
-  "grid": "Jedna tabela może zawierać maksymalnie 200 kolumn i 50 000 komórek.",
+  "grid": "Każda tabela może mieć do 200 kolumn, a cały dokument do 50 000 komórek.",
   "protected": "Przed potencjalnymi formułami arkusza dodano apostrof.",
   "readError": "Nie udało się odczytać pliku. Wybierz plik Markdown lub plik tekstowy w kodowaniu UTF-8.",
   "error": "Nie udało się przekonwertować Markdown. Spróbuj mniejszej, prostszej tabeli.",

@@ -1,4 +1,4 @@
-import { Marked, type Token, type Tokens } from "marked"
+import { lexer, Tokenizer, walkTokens, type Token, type Tokens } from "marked"
 import { decodeHTMLStrict } from "entities"
 import {
   csvPreview,
@@ -9,23 +9,23 @@ import {
 // Marked pads short rows to the header width. Bound that expansion before
 // allocating a rectangular grid for sparse input.
 const oversized = new Error("grid")
-const markdown = new Marked({
-  tokenizer: {
-    table(source) {
-      const match = this.rules.block.table.exec(source)
-      if (match) {
-        const columns = match[2]!
-          .trim()
-          .replace(/^\||\|$/g, "")
-          .split("|").length
-        const rows =
-          1 + (match[3]!.trimEnd() ? match[3]!.trimEnd().split("\n").length : 0)
-        if (columns > 200 || columns * rows > 50000) throw oversized
-      }
-      return false
-    },
-  },
-})
+class TableTokenizer extends Tokenizer {
+  private remaining = 50000
+
+  override table(source: string) {
+    const match = this.rules.block.table.exec(source)
+    if (!match || !this.rules.other.tableDelimiter.test(match[2]!)) return
+    const columns = match[2]!
+      .replace(this.rules.other.tableAlignChars, "")
+      .split("|").length
+    const body = match[3]?.trimEnd()
+    const cells = columns * (1 + (body ? body.split("\n").length : 0))
+    if (columns > 200 || cells > this.remaining) throw oversized
+    const table = super.table(source)
+    if (table) this.remaining -= cells
+    return table
+  }
+}
 
 function plain(tokens: Token[]): string {
   return tokens
@@ -43,8 +43,11 @@ function plain(tokens: Token[]): string {
 export function convert({ source, index }: TableRequest): TableResult {
   const tables: Tokens.Table[] = []
   try {
-    markdown.walkTokens(
-      markdown.lexer(source.replace(/^\uFEFF/, "")),
+    walkTokens(
+      lexer(source.replace(/^\uFEFF/, ""), {
+        gfm: true,
+        tokenizer: new TableTokenizer(),
+      }),
       (token) => {
         if (token.type === "table") tables.push(token as Tokens.Table)
       }

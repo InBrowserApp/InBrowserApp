@@ -16,7 +16,7 @@
   "empty": "Collez du Markdown ou ouvrez un fichier UTF-8 pour afficher un aperçu du tableau.",
   "none": "Aucun tableau Markdown trouvé. Faites suivre la ligne d’en-tête d’un séparateur comme | --- | --- |.",
   "large": "Utilisez au maximum 256 Kio de Markdown et 50 tableaux.",
-  "grid": "Limitez chaque tableau à 200 colonnes et 50 000 cellules.",
+  "grid": "Limitez chaque tableau à 200 colonnes et l’ensemble du document à 50 000 cellules.",
   "protected": "Une apostrophe a été ajoutée devant les éventuelles formules de tableur.",
   "readError": "Lecture du fichier impossible. Choisissez un fichier Markdown ou texte en UTF-8.",
   "error": "Conversion du Markdown impossible. Essayez un tableau plus petit et plus simple.",

@@ -16,7 +16,7 @@
   "empty": "Pega Markdown o abre un archivo UTF-8 para ver una vista previa de la tabla.",
   "none": "No se encontró ninguna tabla Markdown. Añade una fila de encabezados y debajo un separador como | --- | --- |.",
   "large": "Usa hasta 256 KiB de Markdown y 50 tablas.",
-  "grid": "Usa hasta 200 columnas y 50.000 celdas por tabla.",
+  "grid": "Usa hasta 200 columnas por tabla y 50.000 celdas en total.",
   "protected": "Se añadió un apóstrofo delante de posibles fórmulas de hoja de cálculo.",
   "readError": "No se pudo leer el archivo. Elige un archivo Markdown o de texto en UTF-8.",
   "error": "No se pudo convertir el Markdown. Prueba una tabla más pequeña y sencilla.",

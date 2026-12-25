@@ -16,7 +16,7 @@
   "empty": "Klistra in Markdown eller öppna en UTF-8-fil för att förhandsgranska en tabell.",
   "none": "Ingen Markdown-tabell hittades. Lägg till en rubrikrad följd av en avgränsningsrad som | --- | --- |.",
   "large": "Använd högst 256 KiB Markdown och 50 tabeller.",
-  "grid": "Använd högst 200 kolumner och 50 000 celler per tabell.",
+  "grid": "Använd högst 200 kolumner per tabell och totalt 50 000 celler.",
   "protected": "En apostrof lades till före möjliga kalkylbladsformler.",
   "readError": "Det gick inte att läsa filen. Välj en Markdown-fil eller textfil i UTF-8.",
   "error": "Det gick inte att konvertera Markdown-texten. Prova en mindre och enklare tabell.",

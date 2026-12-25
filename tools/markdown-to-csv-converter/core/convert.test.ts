@@ -37,7 +37,8 @@ test("pads missing cells and protects formulas after interpreting markup", () =>
 })
 test("previews only ten rows without truncating CSV exports", () => {
   const source = "| Head |\n| --- |\n"
-  expect(parse(source).data?.rows).toBe(1)
+  expect(parse(source.trimEnd()).data?.rows).toBe(1)
+  expect(parse("Title\n---").error).toBe("none")
   const result = parse(source + "| sample |\n".repeat(25))
   expect(result.data?.preview).toHaveLength(10)
   expect(result.data?.csv.split("\r\n")).toHaveLength(26)
@@ -49,4 +50,16 @@ test("bounds expansion of wide sparse tables", () => {
   expect(parse(wide(201)).error).toBe("grid")
   expect(parse(wide(200) + "| a |\n".repeat(250)).error).toBe("grid")
   expect(parse(wide(200)).data?.columns).toBe(200)
+})
+
+test("limits padded cells across the document and resets the budget for each conversion", () => {
+  const sparse =
+    "|h".repeat(200) +
+    "|\n" +
+    "|---".repeat(200) +
+    "|\n" +
+    "|a|\n".repeat(125) +
+    "\n"
+  expect(parse(sparse.repeat(2)).error).toBe("grid")
+  expect(parse(sparse).data?.rows).toBe(126)
 })

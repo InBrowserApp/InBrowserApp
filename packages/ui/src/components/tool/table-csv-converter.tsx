@@ -84,11 +84,10 @@ export function TableCsvConverter<E extends string = never>({
     setResult(undefined)
   }
   function open(file: File) {
-    task.cancel()
     setResult(undefined)
     setIssue(file.size > limit ? "large" : undefined)
     setReading(file.size <= limit)
-    if (file.size > limit) return
+    if (file.size > limit) return task.cancel()
     void task.read(file, edit, () => {
       setReading(false)
       setIssue("readError")
@@ -174,7 +173,7 @@ export function TableCsvConverter<E extends string = never>({
           <h2 className="font-medium">{m.output}</h2>
           <div className={actions}>
             <ToolCopyButton
-              key={data?.csv}
+              key={data ? "ready" : "empty"}
               value={data?.csv ?? ""}
               copyLabel={m.copy}
               copiedLabel={m.copied}
@@ -244,23 +243,27 @@ export function TableCsvConverter<E extends string = never>({
             >
               <table className="w-max min-w-full border-collapse text-sm">
                 <tbody>
-                  {data.preview.map((row, i) => (
-                    <tr key={i}>
-                      {row.map((v, j) => (
-                        <td
-                          key={j}
-                          dir="auto"
-                          className="max-w-56 border px-3 py-2 align-top [overflow-wrap:anywhere] whitespace-pre-wrap"
-                        >
-                          {v}
-                        </td>
-                      ))}
-                    </tr>
-                  ))}
+                  {data.preview.map((row, i) => {
+                    const Cell = i === 0 && format === "markdown" ? "th" : "td"
+                    return (
+                      <tr key={i}>
+                        {row.map((v, j) => (
+                          <Cell
+                            scope={Cell === "th" ? "col" : undefined}
+                            key={j}
+                            dir="auto"
+                            className="max-w-56 border px-3 py-2 text-start align-top [overflow-wrap:anywhere] whitespace-pre-wrap"
+                          >
+                            {v}
+                          </Cell>
+                        ))}
+                      </tr>
+                    )
+                  })}
                 </tbody>
               </table>
             </div>
-            {data.rows > 10 && (
+            {data.rows > data.preview.length && (
               <p className="text-sm text-muted-foreground">{m.partial}</p>
             )}
             {data.protected && <p className="text-sm">{m.protected}</p>}
