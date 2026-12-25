@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Versnelling berekenen",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Zuur-basetitratie simuleren",
     slug: "acid-base-titration-curve",
   },

@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "加速度計算機",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "酸塩基滴定曲線シミュレーター",
     slug: "acid-base-titration-curve",
   },

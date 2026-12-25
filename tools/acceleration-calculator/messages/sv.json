@@ -1,0 +1,21 @@
+{
+  "solve": "Beräkna",
+  "initial": "Begynnelsehastighet",
+  "final": "Sluthastighet",
+  "time": "Förfluten tid",
+  "acceleration": "Acceleration",
+  "change": "Hastighetsändring",
+  "displacement": "Förflyttning",
+  "assumption": "Förflyttningen antar konstant acceleration längs en rät linje.",
+  "unit": "Enhet för {field}",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "empty": "Ange de tre kända värdena.",
+  "invalid": "Använd tal utan tusentalsavgränsare, högst 20 tecken.",
+  "positive": "Förfluten tid måste vara större än noll.",
+  "zero": "Med lika hastigheter och noll acceleration är varje positiv tid möjlig.",
+  "inconsistent": "För positiv tid måste hastighetsändring och acceleration ha samma tecken och vara skilda från noll.",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

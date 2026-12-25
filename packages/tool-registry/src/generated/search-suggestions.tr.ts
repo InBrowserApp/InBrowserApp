@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "İvme Hesaplayıcı",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
     slug: "acid-base-titration-curve",
   },

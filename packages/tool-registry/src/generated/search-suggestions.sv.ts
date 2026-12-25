@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna acceleration",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Simulator för syra-bastitrering",
     slug: "acid-base-titration-curve",
   },

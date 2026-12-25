@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice d’accélération",
+  "description": "Calculez l’accélération moyenne à partir des vitesses initiale et finale et du temps. Trouvez une vitesse ou la durée et convertissez m/s² en g."
+}

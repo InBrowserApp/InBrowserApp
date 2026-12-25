@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beschleunigung berechnen",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Simulator für Säure-Base-Titrationskurven",
     slug: "acid-base-titration-curve",
   },

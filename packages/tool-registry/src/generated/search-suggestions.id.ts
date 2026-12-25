@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Percepatan",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Simulator Kurva Titrasi Asam-Basa",
     slug: "acid-base-titration-curve",
   },

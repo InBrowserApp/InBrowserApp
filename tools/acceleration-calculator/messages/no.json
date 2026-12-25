@@ -1,0 +1,21 @@
+{
+  "solve": "Beregn",
+  "initial": "Starthastighet",
+  "final": "Slutthastighet",
+  "time": "Forløpt tid",
+  "acceleration": "Akselerasjon",
+  "change": "Hastighetsendring",
+  "displacement": "Forflytning",
+  "assumption": "Forflytningen forutsetter konstant akselerasjon langs en rett linje.",
+  "unit": "Enhet for {field}",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "empty": "Skriv inn de tre kjente verdiene.",
+  "invalid": "Bruk tall uten tusenskilletegn, opptil 20 tegn.",
+  "positive": "Forløpt tid må være større enn null.",
+  "zero": "Med like hastigheter og null akselerasjon er enhver positiv tid mulig.",
+  "inconsistent": "For positiv tid må hastighetsendring og akselerasjon ha samme fortegn og være forskjellige fra null.",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

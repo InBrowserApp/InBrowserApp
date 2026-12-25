@@ -1,0 +1,21 @@
+{
+  "solve": "Berechnen",
+  "initial": "Anfangsgeschwindigkeit",
+  "final": "Endgeschwindigkeit",
+  "time": "Vergangene Zeit",
+  "acceleration": "Beschleunigung",
+  "change": "Geschwindigkeitsänderung",
+  "displacement": "Verschiebung",
+  "assumption": "Die Verschiebung setzt konstante Beschleunigung auf einer Geraden voraus.",
+  "unit": "Einheit für {field}",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "empty": "Gib die drei bekannten Werte ein.",
+  "invalid": "Verwende Zahlen ohne Tausendertrennzeichen mit höchstens 20 Zeichen.",
+  "positive": "Die vergangene Zeit muss größer als null sein.",
+  "zero": "Bei gleichen Geschwindigkeiten und null Beschleunigung ist jede positive Zeit möglich.",
+  "inconsistent": "Für positive Zeit müssen Geschwindigkeitsänderung und Beschleunigung dasselbe Vorzeichen ungleich null haben.",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

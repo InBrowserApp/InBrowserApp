@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính gia tốc",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Mô phỏng đường cong chuẩn độ axit–bazơ",
     slug: "acid-base-titration-curve",
   },

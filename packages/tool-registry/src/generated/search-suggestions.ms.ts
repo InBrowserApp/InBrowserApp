@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Pecutan",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Simulator Lengkung Pentitratan Asid–Bes",
     slug: "acid-base-titration-curve",
   },

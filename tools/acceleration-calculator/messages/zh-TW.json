@@ -1,0 +1,21 @@
+{
+  "solve": "計算",
+  "initial": "初速度",
+  "final": "末速度",
+  "time": "經過時間",
+  "acceleration": "加速度",
+  "change": "速度變化量",
+  "displacement": "位移",
+  "assumption": "位移按等加速度直線運動計算。",
+  "unit": "{field}的單位",
+  "clear": "清除",
+  "example": "載入範例",
+  "empty": "請輸入三個已知值。",
+  "invalid": "請輸入不帶千位分隔符號的數字，最多 20 個字元。",
+  "positive": "經過時間必須大於零。",
+  "zero": "速度相等且加速度為零時，任意正時間皆可。",
+  "inconsistent": "經過時間為正時，速度變化量和加速度必須具有相同的非零符號。",
+  "copy": "複製計算結果",
+  "copied": "已複製",
+  "failed": "無法複製"
+}

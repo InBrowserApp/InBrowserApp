@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة التسارع",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "محاكي منحنى معايرة الأحماض والقواعد",
     slug: "acid-base-titration-curve",
   },

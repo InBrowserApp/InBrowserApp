@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "त्वरण कैलकुलेटर",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "अम्ल–क्षार अनुमापन वक्र सिम्युलेटर",
     slug: "acid-base-titration-curve",
   },

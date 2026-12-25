@@ -1382,6 +1382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "acceleration-calculator",
+    language: "ar",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "de",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "en",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "es",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "fr",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "he",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "hi",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "id",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "it",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "ja",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "ko",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "ms",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "nl",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "no",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "pl",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "pt",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "ru",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "sv",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "th",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "tr",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "vi",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "acceleration-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "acid-base-titration-curve",
     language: "ar",
   },

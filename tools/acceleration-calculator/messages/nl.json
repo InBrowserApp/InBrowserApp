@@ -1,0 +1,21 @@
+{
+  "solve": "Bereken",
+  "initial": "Beginsnelheid",
+  "final": "Eindsnelheid",
+  "time": "Verstreken tijd",
+  "acceleration": "Versnelling",
+  "change": "Snelheidsverandering",
+  "displacement": "Verplaatsing",
+  "assumption": "De verplaatsing veronderstelt constante versnelling langs een rechte lijn.",
+  "unit": "Eenheid voor {field}",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "empty": "Voer de drie bekende waarden in.",
+  "invalid": "Gebruik getallen zonder duizendtalscheiding, maximaal 20 tekens.",
+  "positive": "De verstreken tijd moet groter zijn dan nul.",
+  "zero": "Bij gelijke snelheden en nul versnelling is elke positieve tijd mogelijk.",
+  "inconsistent": "Bij positieve tijd moeten snelheidsverandering en versnelling hetzelfde niet-nul teken hebben.",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
