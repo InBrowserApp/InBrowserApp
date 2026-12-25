@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIF 자르기",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "GIF 만들기",
     slug: "gif-maker",
   },

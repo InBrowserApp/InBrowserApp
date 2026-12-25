@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ritagliare GIF",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "Creatore di GIF",
     slug: "gif-maker",
   },

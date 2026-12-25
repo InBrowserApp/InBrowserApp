@@ -503,6 +503,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gerber-viewer": () => import("@tool/gerber-viewer/page"),
   "gguf-viewer": () => import("@tool/gguf-viewer/page"),
   "gif-compressor": () => import("@tool/gif-compressor/page"),
+  "gif-cropper": () => import("@tool/gif-cropper/page"),
   "gif-maker": () => import("@tool/gif-maker/page"),
   "gif-resizer": () => import("@tool/gif-resizer/page"),
   "gif-reverser": () => import("@tool/gif-reverser/page"),

@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "قص صور GIF المتحركة",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "أداة إنشاء GIF",
     slug: "gif-maker",
   },

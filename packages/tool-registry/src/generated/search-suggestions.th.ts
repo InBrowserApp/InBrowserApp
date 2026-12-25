@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ครอบตัด GIF",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "เครื่องมือสร้าง GIF",
     slug: "gif-maker",
   },

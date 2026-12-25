@@ -1,0 +1,4 @@
+{
+  "name": "Recortar GIF",
+  "description": "Recorta un GIF animado arrastrando el marco o con coordenadas en píxeles. Conserva los tiempos y las repeticiones, revisa el resultado y descárgalo sin subir el archivo."
+}

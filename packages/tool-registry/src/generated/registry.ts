@@ -53517,6 +53517,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gif-cropper",
+    category: "image",
+    icon: "crop",
+    tags: [
+      "gif cropper",
+      "crop animated gif",
+      "crop gif online",
+      "remove GIF borders",
+      "square gif",
+      "crop animation",
+    ],
+    locales: {
+      ar: {
+        name: "قص صور GIF المتحركة",
+        description:
+          "قصّ صورة GIF متحركة بسحب إطار التحديد أو بإدخال إحداثيات دقيقة بالبكسل. عاين النتيجة ونزّلها في متصفّحك مع الحفاظ على مدة عرض كل إطار وعدد التكرارات.",
+      },
+      de: {
+        name: "GIF zuschneiden",
+        description:
+          "Schneide ein animiertes GIF per Ziehen oder mit genauen Pixelangaben zu. Bilddauer und Wiederholungen bleiben erhalten. Prüfe und speichere das GIF im Browser.",
+      },
+      en: {
+        name: "GIF Cropper",
+        description:
+          "Crop an animated GIF by dragging a rectangle or entering exact pixel coordinates. Keep frame timing and loops, preview and download locally in your browser.",
+      },
+      es: {
+        name: "Recortar GIF",
+        description:
+          "Recorta un GIF animado arrastrando el marco o con coordenadas en píxeles. Conserva los tiempos y las repeticiones, revisa el resultado y descárgalo sin subir el archivo.",
+      },
+      fr: {
+        name: "Recadrer un GIF",
+        description:
+          "Recadrez un GIF animé à la main ou au pixel près sans modifier le rythme ni les répétitions. Vérifiez le résultat et téléchargez le GIF depuis votre navigateur.",
+      },
+      he: {
+        name: "חיתוך GIF מונפש",
+        description:
+          "חתכו GIF מונפש בגרירת מסגרת או בהזנת קואורדינטות מדויקות בפיקסלים. הציגו והורידו את התוצאה בדפדפן תוך שמירה על משך התצוגה של כל פריים ועל מספר החזרות.",
+      },
+      hi: {
+        name: "GIF क्रॉप करें",
+        description:
+          "ऐनिमेटेड GIF को क्रॉप करने के लिए बॉक्स खींचें या पिक्सेल में सटीक निर्देशांक दर्ज करें। हर फ़्रेम की अवधि और लूप की संख्या बरकरार रहती है। ब्राउज़र में प्रीव्यू देखें और GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Potong GIF",
+        description:
+          "Potong GIF animasi dengan menyeret kotak atau memasukkan koordinat piksel yang tepat. Durasi tiap frame dan jumlah pengulangan tetap terjaga. Lihat pratinjau dan unduh langsung di browser.",
+      },
+      it: {
+        name: "Ritagliare GIF",
+        description:
+          "Ritaglia una GIF animata trascinando i bordi o inserendo le coordinate in pixel. Mantieni tempi e ripetizioni, controlla l’anteprima e scarica la GIF dal browser.",
+      },
+      ja: {
+        name: "GIFアニメの切り抜き",
+        description:
+          "枠をドラッグするか、ピクセル単位で位置と大きさを指定して GIF アニメを切り抜けます。各フレームの表示時間とループ回数を保ち、ブラウザー内でプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "GIF 자르기",
+        description:
+          "움직이는 GIF에서 원하는 영역을 드래그하거나 픽셀 단위로 좌표를 입력해 자르세요. 각 프레임의 표시 시간과 반복 횟수를 유지하며 브라우저에서 바로 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas GIF",
+        description:
+          "Pangkas GIF beranimasi dengan menyeret kotak atau memasukkan koordinat piksel yang tepat. Tempoh setiap bingkai dan bilangan ulangan dikekalkan. Pratonton dan muat turun terus dalam pelayar.",
+      },
+      nl: {
+        name: "GIF bijsnijden",
+        description:
+          "Snijd een bewegende GIF bij door te slepen of exacte pixelwaarden in te voeren. De timing en herhalingen blijven gelijk. Bekijk en download de GIF in je browser.",
+      },
+      no: {
+        name: "Beskjær GIF",
+        description:
+          "Beskjær en animert GIF ved å dra i rammen eller angi nøyaktige pikselverdier. Behold tempo og antall gjentakelser. Se og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Kadrowanie GIF",
+        description:
+          "Przytnij animowany GIF za pomocą ramki lub podaj dokładne współrzędne w pikselach. Zachowaj czas wyświetlania klatek i liczbę powtórzeń. Sprawdź i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Recortar GIF",
+        description:
+          "Recorte um GIF animado arrastando a seleção ou digitando coordenadas em pixels. Confira e baixe o GIF no navegador com os mesmos tempos e repetições.",
+      },
+      ru: {
+        name: "Кадрирование GIF",
+        description:
+          "Обрежьте анимированный GIF по рамке или точным координатам в пикселях. Проверьте и скачайте результат в браузере с сохранением задержек кадров и числа повторов.",
+      },
+      sv: {
+        name: "Beskär GIF",
+        description:
+          "Beskär en animerad GIF genom att dra i ramen eller ange exakta pixelvärden. Behåll tempo och antal upprepningar. Granska och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัด GIF",
+        description:
+          "ลากกรอบหรือระบุพิกัดเป็นพิกเซลเพื่อครอบตัดภาพ GIF เคลื่อนไหว โดยคงเวลาแสดงผลของแต่ละเฟรมและจำนวนรอบการเล่นไว้ ดูตัวอย่างและดาวน์โหลดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF Kırpma",
+        description:
+          "Hareketli GIF’i çerçeveyi sürükleyerek veya piksel koordinatlarını girerek kırpın. Kare süreleri ve tekrar sayısı korunur. Sonucu tarayıcınızda önizleyip indirin.",
+      },
+      vi: {
+        name: "Cắt ảnh GIF",
+        description:
+          "Kéo khung hoặc nhập tọa độ chính xác theo pixel để cắt ảnh GIF động. Giữ nguyên thời gian hiển thị từng khung hình và số lần lặp. Xem trước và tải ảnh ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 动图裁剪",
+        description:
+          "拖动选框或输入精确的像素坐标，裁剪 GIF 动图并保留每帧的显示时长和循环次数。直接在浏览器中预览和下载，无需上传。",
+      },
+      "zh-TW": {
+        name: "GIF 動畫裁剪器",
+        description:
+          "拖曳選取框或輸入精確的像素座標，裁剪 GIF 動畫並保留各影格的顯示時間與循環播放次數。直接在瀏覽器中預覽、下載，無須上傳。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "gif-resizer",
+      "gif-compressor",
+      "image-cropper",
+      "animation-frame-extractor",
+    ],
+  },
+  {
     slug: "gif-maker",
     category: "image",
     icon: "film",
@@ -209560,6 +209697,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "gif-maker",
       "gif-to-animated-webp-converter",
       "gif-to-apng-converter",
+    ],
+  },
+  "gif-cropper": {
+    slug: "gif-cropper",
+    category: "image",
+    icon: "crop",
+    tags: [
+      "gif cropper",
+      "crop animated gif",
+      "crop gif online",
+      "remove GIF borders",
+      "square gif",
+      "crop animation",
+    ],
+    locales: {
+      ar: {
+        name: "قص صور GIF المتحركة",
+        description:
+          "قصّ صورة GIF متحركة بسحب إطار التحديد أو بإدخال إحداثيات دقيقة بالبكسل. عاين النتيجة ونزّلها في متصفّحك مع الحفاظ على مدة عرض كل إطار وعدد التكرارات.",
+      },
+      de: {
+        name: "GIF zuschneiden",
+        description:
+          "Schneide ein animiertes GIF per Ziehen oder mit genauen Pixelangaben zu. Bilddauer und Wiederholungen bleiben erhalten. Prüfe und speichere das GIF im Browser.",
+      },
+      en: {
+        name: "GIF Cropper",
+        description:
+          "Crop an animated GIF by dragging a rectangle or entering exact pixel coordinates. Keep frame timing and loops, preview and download locally in your browser.",
+      },
+      es: {
+        name: "Recortar GIF",
+        description:
+          "Recorta un GIF animado arrastrando el marco o con coordenadas en píxeles. Conserva los tiempos y las repeticiones, revisa el resultado y descárgalo sin subir el archivo.",
+      },
+      fr: {
+        name: "Recadrer un GIF",
+        description:
+          "Recadrez un GIF animé à la main ou au pixel près sans modifier le rythme ni les répétitions. Vérifiez le résultat et téléchargez le GIF depuis votre navigateur.",
+      },
+      he: {
+        name: "חיתוך GIF מונפש",
+        description:
+          "חתכו GIF מונפש בגרירת מסגרת או בהזנת קואורדינטות מדויקות בפיקסלים. הציגו והורידו את התוצאה בדפדפן תוך שמירה על משך התצוגה של כל פריים ועל מספר החזרות.",
+      },
+      hi: {
+        name: "GIF क्रॉप करें",
+        description:
+          "ऐनिमेटेड GIF को क्रॉप करने के लिए बॉक्स खींचें या पिक्सेल में सटीक निर्देशांक दर्ज करें। हर फ़्रेम की अवधि और लूप की संख्या बरकरार रहती है। ब्राउज़र में प्रीव्यू देखें और GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Potong GIF",
+        description:
+          "Potong GIF animasi dengan menyeret kotak atau memasukkan koordinat piksel yang tepat. Durasi tiap frame dan jumlah pengulangan tetap terjaga. Lihat pratinjau dan unduh langsung di browser.",
+      },
+      it: {
+        name: "Ritagliare GIF",
+        description:
+          "Ritaglia una GIF animata trascinando i bordi o inserendo le coordinate in pixel. Mantieni tempi e ripetizioni, controlla l’anteprima e scarica la GIF dal browser.",
+      },
+      ja: {
+        name: "GIFアニメの切り抜き",
+        description:
+          "枠をドラッグするか、ピクセル単位で位置と大きさを指定して GIF アニメを切り抜けます。各フレームの表示時間とループ回数を保ち、ブラウザー内でプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "GIF 자르기",
+        description:
+          "움직이는 GIF에서 원하는 영역을 드래그하거나 픽셀 단위로 좌표를 입력해 자르세요. 각 프레임의 표시 시간과 반복 횟수를 유지하며 브라우저에서 바로 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas GIF",
+        description:
+          "Pangkas GIF beranimasi dengan menyeret kotak atau memasukkan koordinat piksel yang tepat. Tempoh setiap bingkai dan bilangan ulangan dikekalkan. Pratonton dan muat turun terus dalam pelayar.",
+      },
+      nl: {
+        name: "GIF bijsnijden",
+        description:
+          "Snijd een bewegende GIF bij door te slepen of exacte pixelwaarden in te voeren. De timing en herhalingen blijven gelijk. Bekijk en download de GIF in je browser.",
+      },
+      no: {
+        name: "Beskjær GIF",
+        description:
+          "Beskjær en animert GIF ved å dra i rammen eller angi nøyaktige pikselverdier. Behold tempo og antall gjentakelser. Se og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Kadrowanie GIF",
+        description:
+          "Przytnij animowany GIF za pomocą ramki lub podaj dokładne współrzędne w pikselach. Zachowaj czas wyświetlania klatek i liczbę powtórzeń. Sprawdź i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Recortar GIF",
+        description:
+          "Recorte um GIF animado arrastando a seleção ou digitando coordenadas em pixels. Confira e baixe o GIF no navegador com os mesmos tempos e repetições.",
+      },
+      ru: {
+        name: "Кадрирование GIF",
+        description:
+          "Обрежьте анимированный GIF по рамке или точным координатам в пикселях. Проверьте и скачайте результат в браузере с сохранением задержек кадров и числа повторов.",
+      },
+      sv: {
+        name: "Beskär GIF",
+        description:
+          "Beskär en animerad GIF genom att dra i ramen eller ange exakta pixelvärden. Behåll tempo och antal upprepningar. Granska och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัด GIF",
+        description:
+          "ลากกรอบหรือระบุพิกัดเป็นพิกเซลเพื่อครอบตัดภาพ GIF เคลื่อนไหว โดยคงเวลาแสดงผลของแต่ละเฟรมและจำนวนรอบการเล่นไว้ ดูตัวอย่างและดาวน์โหลดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF Kırpma",
+        description:
+          "Hareketli GIF’i çerçeveyi sürükleyerek veya piksel koordinatlarını girerek kırpın. Kare süreleri ve tekrar sayısı korunur. Sonucu tarayıcınızda önizleyip indirin.",
+      },
+      vi: {
+        name: "Cắt ảnh GIF",
+        description:
+          "Kéo khung hoặc nhập tọa độ chính xác theo pixel để cắt ảnh GIF động. Giữ nguyên thời gian hiển thị từng khung hình và số lần lặp. Xem trước và tải ảnh ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 动图裁剪",
+        description:
+          "拖动选框或输入精确的像素坐标，裁剪 GIF 动图并保留每帧的显示时长和循环次数。直接在浏览器中预览和下载，无需上传。",
+      },
+      "zh-TW": {
+        name: "GIF 動畫裁剪器",
+        description:
+          "拖曳選取框或輸入精確的像素座標，裁剪 GIF 動畫並保留各影格的顯示時間與循環播放次數。直接在瀏覽器中預覽、下載，無須上傳。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "gif-resizer",
+      "gif-compressor",
+      "image-cropper",
+      "animation-frame-extractor",
     ],
   },
   "gif-maker": {

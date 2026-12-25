@@ -1,7 +1,7 @@
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, test, expect, vi } from "vitest"
 import GifResizer from "./client"
-import type { Reply } from "./core/resize"
+import type { Reply } from "@workspace/raster-image/gif-transform"
 import m from "./messages/en.json"
 
 const jobs: Job[] = []
