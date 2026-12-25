@@ -42,7 +42,8 @@ export function calculate(
   air: string,
   humidity: string,
   unit: Unit,
-  lang: string
+  lang: string,
+  display: Unit = unit
 ) {
   const t = read(air, lang)
   const rh = read(humidity, lang)
@@ -52,12 +53,21 @@ export function calculate(
       !(unit === "°C" ? t >= 26 && t <= 44 : t >= 78.8 && t <= 111.2),
     humidity: rh !== null && !(rh >= 0 && rh <= 100),
   }
-  if (t === null || rh === null || invalid.air || invalid.humidity)
-    return { invalid }
+  if (t === null || invalid.air) return { invalid, air }
   const f = unit === "°C" ? t * 1.8 + 32 : t
+  const shown =
+    unit === display
+      ? air
+      : (display === "°F" ? f : (f - 32) / 1.8).toLocaleString(lang, {
+          useGrouping: false,
+          maximumFractionDigits: 6,
+        })
+  if (rh === null || invalid.humidity) return { invalid, air: shown }
   const index = heatIndex(f, rh)
-  if (index >= 130) return { invalid, extreme: true }
+  // Apply the warning at the same precision as the displayed Fahrenheit value.
+  if (Math.round(index * 10) >= 1300)
+    return { invalid, air: shown, extreme: true }
   const c = (index - 32) / 1.8
-  const diff = unit === "°C" ? c - t : index - t
-  return { invalid, result: { "°C": c, "°F": index, diff } }
+  const diff = display === "°C" ? (index - f) / 1.8 : index - f
+  return { invalid, air: shown, result: { "°C": c, "°F": index, diff } }
 }

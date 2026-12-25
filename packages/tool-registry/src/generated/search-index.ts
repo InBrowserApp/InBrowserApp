@@ -55983,7 +55983,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Inserisci temperatura dell’aria e umidità relativa per stimare il caldo percepito all’ombra. Visualizza l’indice di calore in °C e °F e confrontalo con la temperatura dell’aria.",
       },
       ja: {
-        name: "暑さ指数計算機",
+        name: "ヒートインデックス計算機",
         description:
           "気温と相対湿度から、日陰での暑さの感じ方を推定します。ヒートインデックスを °C と °F で表示し、気温と比較します。",
       },

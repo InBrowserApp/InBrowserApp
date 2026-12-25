@@ -2154,7 +2154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "暑さ指数計算機",
+    name: "ヒートインデックス計算機",
     slug: "heat-index-calculator",
   },
   {

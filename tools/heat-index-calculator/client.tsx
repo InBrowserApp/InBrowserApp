@@ -4,12 +4,12 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Button } from "@workspace/ui/components/ui/button"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, read, type Unit } from "./core/heat"
+import { calculate, type Unit } from "./core/heat"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const example = { air: "32", humidity: "70" }
-const blank = { air: "", humidity: "" }
+const example = { source: "°C" as Unit, air: "32", humidity: "70" }
+const blank = { source: "°C" as Unit, air: "", humidity: "" }
 
 export default function HeatIndexCalculator({
   lang,
@@ -25,26 +25,16 @@ export default function HeatIndexCalculator({
   const [values, setValues] = useState(example)
   const [unit, setUnit] = useState<Unit>("°C")
   const empty = !values.air.trim() && !values.humidity.trim()
-  const { invalid, extreme, result } = calculate(
+  const { invalid, air, extreme, result } = calculate(
     values.air,
     values.humidity,
-    unit,
-    lang
+    values.source,
+    lang,
+    unit
   )
   const other = unit === "°C" ? "°F" : "°C"
-  function switchUnit() {
-    const t = read(values.air, lang)
-    if (t !== null && Number.isFinite(t) && !invalid.air) {
-      const next = unit === "°C" ? t * 1.8 + 32 : (t - 32) / 1.8
-      setValues({
-        ...values,
-        air: next.toLocaleString(lang, {
-          useGrouping: false,
-          maximumFractionDigits: 6,
-        }),
-      })
-    }
-    setUnit(other)
+  function reading(text: string) {
+    return lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   }
   function format(n: number, target: Unit, signed = false) {
     return (
@@ -62,10 +52,10 @@ export default function HeatIndexCalculator({
   const difference = result ? format(result.diff, unit, true) : ""
   const copy = result
     ? [
-        m.air + ": " + values.air.trim() + " " + unit,
-        m.humidity + ": " + values.humidity.trim(),
-        m.result + ": " + primary + " / " + secondary,
-        m.difference + ": " + difference,
+        m.air + ": " + reading(air.trim() + " " + unit),
+        m.humidity + ": " + reading(values.humidity.trim()),
+        m.result + ": " + reading(primary + " / " + secondary),
+        m.difference + ": " + reading(difference),
         m.note,
       ].join("\n")
     : ""
@@ -98,14 +88,20 @@ export default function HeatIndexCalculator({
               <Input
                 ref={k === "air" ? first : undefined}
                 id={id + k}
-                value={values[k]}
+                value={k === "air" ? air : values.humidity}
                 autoComplete="off"
                 dir="ltr"
                 inputMode="decimal"
                 className="h-11 min-w-0 tabular-nums md:text-base"
                 aria-invalid={invalid[k]}
                 aria-describedby={invalid[k] ? id + k + "error" : undefined}
-                onChange={(e) => setValues({ ...values, [k]: e.target.value })}
+                onChange={(e) =>
+                  setValues({
+                    ...values,
+                    [k]: e.target.value,
+                    source: k === "air" ? unit : values.source,
+                  })
+                }
               />
               {k === "air" && (
                 <select
@@ -113,7 +109,10 @@ export default function HeatIndexCalculator({
                   className="h-11 w-24 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
                   dir="ltr"
                   value={unit}
-                  onChange={switchUnit}
+                  onChange={() => {
+                    if (invalid.air) setValues({ ...values, source: other })
+                    setUnit(other)
+                  }}
                 >
                   <option>°C</option>
                   <option>°F</option>

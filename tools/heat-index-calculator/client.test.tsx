@@ -29,12 +29,18 @@ test("rejects bad readings and distinguishes an extreme result from missing inpu
     humidity: true,
   })
   expect(calculate("", "70", "°C", "en")).toEqual({
+    air: "",
     invalid: { air: false, humidity: false },
   })
   expect(calculate("32", "", "°C", "en").result).toBeUndefined()
   expect(calculate("44", "100", "°C", "en").extreme).toBe(true)
   expect(calculate("78.8", "0", "°F", "en").result?.diff).toBeLessThan(0)
   expect(calculate("111.2", "10", "°F", "en").result).toBeDefined()
+})
+test("warns when the displayed index rounds up to 130.0 °F", () => {
+  expect(calculate("39.9", "50", "°C", "en").extreme).toBe(true)
+  expect(calculate("110", "36", "°F", "en").extreme).toBe(true)
+  expect(calculate("110", "35", "°F", "en").result).toBeDefined()
 })
 test("parses ungrouped local readings", () => {
   for (const [lang, value] of [
@@ -63,6 +69,14 @@ test("keeps the temperature when changing units, copies and resets", () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("104.7 °F / 40.4 °C")
   )
+  change(m.air, "79.072")
+  change(m.humidity, "90.4")
+  expect(screen.getByText("83.2 °F")).toBeTruthy()
+  change(m.unit, "°C")
+  expect(air.value).toBe("26.151111")
+  expect(screen.getByText("83.2 °F")).toBeTruthy()
+  change(m.unit, "°F")
+  expect(air.value).toBe("79.072")
   change(m.air, "100")
   change(m.humidity, "90")
   expect(screen.getByRole("status").textContent).toBe(m.extreme)
