@@ -87954,6 +87954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "solar-panel-calculator",
+    language: "ar",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "de",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "en",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "es",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "fr",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "he",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "hi",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "id",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "it",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "ja",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "ko",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "ms",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "nl",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "no",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "pl",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "pt",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "ru",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "sv",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "th",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "tr",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "vi",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "solar-panel-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "solution-concentration-calculator",
     language: "ar",
   },

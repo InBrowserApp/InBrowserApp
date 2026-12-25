@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính tấm pin mặt trời",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính nồng độ và pha loãng dung dịch",
     slug: "solution-concentration-calculator",
   },

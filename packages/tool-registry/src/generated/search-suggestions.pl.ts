@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator paneli fotowoltaicznych",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator stężenia i rozcieńczania roztworów",
     slug: "solution-concentration-calculator",
   },

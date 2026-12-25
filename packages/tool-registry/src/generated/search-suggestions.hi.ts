@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "सोलर पैनल कैलकुलेटर",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "विलयन सांद्रता और तनुकरण कैलकुलेटर",
     slug: "solution-concentration-calculator",
   },

@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Güneş Paneli Hesaplayıcı",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Çözelti Derişimi ve Seyreltme Hesaplayıcı",
     slug: "solution-concentration-calculator",
   },

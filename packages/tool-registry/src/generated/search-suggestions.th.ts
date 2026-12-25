@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณแผงโซลาร์เซลล์",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความเข้มข้นและการเจือจางสารละลาย",
     slug: "solution-concentration-calculator",
   },

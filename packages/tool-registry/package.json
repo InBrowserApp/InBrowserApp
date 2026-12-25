@@ -963,6 +963,7 @@
     "@tool/slug-generator": "workspace:*",
     "@tool/sm3-hash-text-or-file": "workspace:*",
     "@tool/sms-character-counter": "workspace:*",
+    "@tool/solar-panel-calculator": "workspace:*",
     "@tool/solution-concentration-calculator": "workspace:*",
     "@tool/speed-distance-time-calculator": "workspace:*",
     "@tool/speed-of-sound-calculator": "workspace:*",

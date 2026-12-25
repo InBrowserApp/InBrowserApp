@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Solcellekalkulator",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator for konsentrasjon og fortynning av løsninger",
     slug: "solution-concentration-calculator",
   },

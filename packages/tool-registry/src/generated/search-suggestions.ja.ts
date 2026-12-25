@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "太陽光パネル計算機",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "溶液の濃度・希釈計算機",
     slug: "solution-concentration-calculator",
   },

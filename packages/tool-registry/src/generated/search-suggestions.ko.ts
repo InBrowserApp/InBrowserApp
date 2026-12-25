@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "태양광 패널 계산기",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "용액 농도 및 희석 계산기",
     slug: "solution-concentration-calculator",
   },

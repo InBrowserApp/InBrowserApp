@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון פאנלים סולאריים",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון ריכוז ודילול תמיסות",
     slug: "solution-concentration-calculator",
   },

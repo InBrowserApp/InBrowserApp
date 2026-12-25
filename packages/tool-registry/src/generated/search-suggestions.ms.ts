@@ -4784,6 +4784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Panel Suria",
+    slug: "solar-panel-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Kepekatan dan Pencairan Larutan",
     slug: "solution-concentration-calculator",
   },
