@@ -1,0 +1,20 @@
+{
+  "known": "¿Qué tipo conoces?",
+  "nominal": "Tipo nominal anual",
+  "yield": "Rendimiento anual efectivo (APY)",
+  "frequency": "Capitalización",
+  "annual": "Anual",
+  "semiannual": "Semestral",
+  "quarterly": "Trimestral",
+  "monthly": "Mensual",
+  "weekly": "Semanal",
+  "daily": "Diaria",
+  "hint": "Introduce 5 para indicar un 5 %. Los intereses permanecen en la cuenta durante un año completo.",
+  "invalid": "Introduce un tipo anual entre el 0 % y el {max} %.",
+  "empty": "Introduce un tipo para comparar las frecuencias de capitalización.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar tabla",
+  "copied": "Copiada",
+  "failed": "No se pudo copiar"
+}

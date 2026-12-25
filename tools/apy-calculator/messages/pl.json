@@ -1,0 +1,20 @@
+{
+  "known": "Którą stopę znasz?",
+  "nominal": "Nominalne oprocentowanie roczne",
+  "yield": "Efektywna roczna stopa zwrotu (APY)",
+  "frequency": "Kapitalizacja",
+  "annual": "Roczna",
+  "semiannual": "Półroczna",
+  "quarterly": "Kwartalna",
+  "monthly": "Miesięczna",
+  "weekly": "Tygodniowa",
+  "daily": "Dzienna",
+  "hint": "Wpisz 5 dla 5%. Odsetki pozostają na koncie przez cały rok.",
+  "invalid": "Wpisz stopę roczną od 0% do {max}%.",
+  "empty": "Wpisz stopę, aby porównać okresy kapitalizacji.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj tabelę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

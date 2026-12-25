@@ -1,0 +1,20 @@
+{
+  "known": "已知哪种利率？",
+  "nominal": "名义年利率",
+  "yield": "年收益率（APY）",
+  "frequency": "复利频率",
+  "annual": "每年",
+  "semiannual": "每半年",
+  "quarterly": "每季度",
+  "monthly": "每月",
+  "weekly": "每周",
+  "daily": "每天",
+  "hint": "输入 5 表示 5%。利息在账户中保留整整一年。",
+  "invalid": "请输入 0% 至 {max}% 的年利率。",
+  "empty": "输入利率以比较不同复利频率。",
+  "clear": "清除",
+  "example": "载入示例",
+  "copy": "复制表格",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

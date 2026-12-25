@@ -203,6 +203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "finance",
+    name: "年收益率计算器",
+    slug: "apy-calculator",
+  },
+  {
     category: "developer",
     name: "压缩包查看器",
     slug: "archive-viewer",

@@ -1,0 +1,20 @@
+{
+  "known": "Kadar yang diketahui",
+  "nominal": "Kadar nominal tahunan",
+  "yield": "Peratusan hasil tahunan (APY)",
+  "frequency": "Kekerapan kompaun",
+  "annual": "Tahunan",
+  "semiannual": "Setengah tahun",
+  "quarterly": "Suku tahunan",
+  "monthly": "Bulanan",
+  "weekly": "Mingguan",
+  "daily": "Harian",
+  "hint": "Masukkan 5 untuk 5%. Faedah kekal dalam akaun selama setahun penuh.",
+  "invalid": "Masukkan kadar tahunan dari 0% hingga {max}%.",
+  "empty": "Masukkan kadar untuk membandingkan kekerapan kompaun.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin jadual",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

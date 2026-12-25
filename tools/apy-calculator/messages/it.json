@@ -1,0 +1,20 @@
+{
+  "known": "Quale tasso conosci?",
+  "nominal": "Tasso annuo nominale",
+  "yield": "Rendimento annuo effettivo (APY)",
+  "frequency": "Capitalizzazione",
+  "annual": "Annuale",
+  "semiannual": "Semestrale",
+  "quarterly": "Trimestrale",
+  "monthly": "Mensile",
+  "weekly": "Settimanale",
+  "daily": "Giornaliera",
+  "hint": "Inserisci 5 per indicare il 5%. Gli interessi restano sul conto per un anno intero.",
+  "invalid": "Inserisci un tasso annuo tra 0% e {max}%.",
+  "empty": "Inserisci un tasso per confrontare le frequenze di capitalizzazione.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia tabella",
+  "copied": "Copiata",
+  "failed": "Copia non riuscita"
+}

@@ -203,6 +203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "finance",
+    name: "APY-Rechner",
+    slug: "apy-calculator",
+  },
+  {
     category: "developer",
     name: "Archivbetrachter",
     slug: "archive-viewer",

@@ -1,0 +1,20 @@
+{
+  "known": "Quel taux connaissez-vous ?",
+  "nominal": "Taux annuel nominal",
+  "yield": "Rendement annuel effectif (APY)",
+  "frequency": "Capitalisation",
+  "annual": "Annuelle",
+  "semiannual": "Semestrielle",
+  "quarterly": "Trimestrielle",
+  "monthly": "Mensuelle",
+  "weekly": "Hebdomadaire",
+  "daily": "Quotidienne",
+  "hint": "Saisissez 5 pour 5 %. Les intérêts restent sur le compte pendant une année entière.",
+  "invalid": "Saisissez un taux annuel compris entre 0 % et {max} %.",
+  "empty": "Saisissez un taux pour comparer les fréquences de capitalisation.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "copy": "Copier le tableau",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

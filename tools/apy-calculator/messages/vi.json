@@ -1,0 +1,20 @@
+{
+  "known": "Bạn biết mức lãi suất nào?",
+  "nominal": "Lãi suất danh nghĩa hằng năm",
+  "yield": "Lợi suất phần trăm hằng năm (APY)",
+  "frequency": "Kỳ ghép lãi",
+  "annual": "Hằng năm",
+  "semiannual": "Nửa năm",
+  "quarterly": "Hằng quý",
+  "monthly": "Hằng tháng",
+  "weekly": "Hằng tuần",
+  "daily": "Hằng ngày",
+  "hint": "Nhập 5 cho 5%. Tiền lãi được giữ trong tài khoản trọn một năm.",
+  "invalid": "Nhập lãi suất hằng năm từ 0% đến {max}%.",
+  "empty": "Nhập lãi suất để so sánh các kỳ ghép lãi.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "copy": "Sao chép bảng",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

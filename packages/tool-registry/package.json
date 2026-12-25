@@ -47,6 +47,7 @@
     "@tool/apng-to-animated-webp-converter": "workspace:*",
     "@tool/apng-to-gif-converter": "workspace:*",
     "@tool/app-icon-generator": "workspace:*",
+    "@tool/apy-calculator": "workspace:*",
     "@tool/archive-viewer": "workspace:*",
     "@tool/area-calculator": "workspace:*",
     "@tool/argon2-hash-password": "workspace:*",

@@ -1,0 +1,20 @@
+{
+  "known": "알고 있는 이율",
+  "nominal": "명목 연이율",
+  "yield": "연간 수익률(APY)",
+  "frequency": "복리 주기",
+  "annual": "매년",
+  "semiannual": "반기",
+  "quarterly": "분기",
+  "monthly": "매월",
+  "weekly": "매주",
+  "daily": "매일",
+  "hint": "5%는 5로 입력하세요. 이자는 1년 내내 계좌에 남습니다.",
+  "invalid": "연이율을 0%에서 {max}% 사이로 입력하세요.",
+  "empty": "이율을 입력하여 복리 주기를 비교하세요.",
+  "clear": "지우기",
+  "example": "예시 불러오기",
+  "copy": "표 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

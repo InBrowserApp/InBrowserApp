@@ -1,0 +1,20 @@
+{
+  "known": "Suku bunga yang diketahui",
+  "nominal": "Suku bunga nominal tahunan",
+  "yield": "Persentase hasil tahunan (APY)",
+  "frequency": "Frekuensi bunga majemuk",
+  "annual": "Tahunan",
+  "semiannual": "Setiap 6 bulan",
+  "quarterly": "Triwulanan",
+  "monthly": "Bulanan",
+  "weekly": "Mingguan",
+  "daily": "Harian",
+  "hint": "Masukkan 5 untuk 5%. Bunga tetap dalam rekening selama setahun penuh.",
+  "invalid": "Masukkan suku bunga tahunan antara 0% dan {max}%.",
+  "empty": "Masukkan suku bunga untuk membandingkan frekuensi bunga majemuk.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin tabel",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

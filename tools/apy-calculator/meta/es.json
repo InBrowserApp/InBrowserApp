@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de APY",
+  "description": "Convierte el tipo de interés nominal anual en rendimiento anual efectivo (APY) y viceversa. Compara la capitalización diaria, mensual y otras frecuencias."
+}

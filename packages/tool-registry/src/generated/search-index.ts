@@ -5195,6 +5195,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "apy-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "APY",
+      "annual percentage yield",
+      "effective annual rate",
+      "EAR",
+      "nominal interest rate",
+      "savings rate",
+      "compounding frequency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد السنوي الفعلي",
+        description:
+          "حوّل معدل الفائدة السنوي الاسمي إلى العائد السنوي الفعلي (APY) أو العكس، وقارن العائد حسب دورية احتساب الفائدة المركبة.",
+      },
+      de: {
+        name: "APY-Rechner",
+        description:
+          "Nominalen Jahreszins in die effektive Jahresrendite (APY) umrechnen und umgekehrt. Vergleichen Sie die Rendite bei täglicher, monatlicher und anderer Verzinsung.",
+      },
+      en: {
+        name: "APY Calculator",
+        description:
+          "Convert a nominal annual interest rate to annual percentage yield (APY) or back. Compare effective rates for daily, monthly and other compounding frequencies.",
+      },
+      es: {
+        name: "Calculadora de APY",
+        description:
+          "Convierte el tipo de interés nominal anual en rendimiento anual efectivo (APY) y viceversa. Compara la capitalización diaria, mensual y otras frecuencias.",
+      },
+      fr: {
+        name: "Calculateur d’APY",
+        description:
+          "Convertissez un taux annuel nominal en rendement annuel effectif (APY) et inversement. Comparez les capitalisations quotidienne, mensuelle et autres.",
+      },
+      he: {
+        name: "מחשבון תשואה שנתית אפקטיבית",
+        description:
+          "המירו ריבית שנתית נומינלית לתשואה שנתית אפקטיבית (APY) ולהפך, והשוו תשואות לפי תדירות צבירת הריבית.",
+      },
+      hi: {
+        name: "APY कैलकुलेटर",
+        description:
+          "नाममात्र वार्षिक ब्याज दर को वार्षिक प्रतिशत प्रतिफल (APY) में या उल्टा बदलें। दैनिक, मासिक और अन्य चक्रवृद्धि आवृत्तियों की प्रभावी दरें तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator APY",
+        description:
+          "Konversi suku bunga nominal tahunan ke persentase hasil tahunan (APY) atau sebaliknya. Bandingkan suku bunga efektif untuk penggandaan harian, bulanan, dan lainnya.",
+      },
+      it: {
+        name: "Calcolatore APY",
+        description:
+          "Converti il tasso annuo nominale in rendimento annuo effettivo (APY) e viceversa. Confronta capitalizzazione giornaliera, mensile e altre frequenze.",
+      },
+      ja: {
+        name: "APY計算機",
+        description:
+          "名目年利率と年利回り（APY）を相互に換算。日複利、月複利などの実効利率を比較できます。",
+      },
+      ko: {
+        name: "APY 계산기",
+        description:
+          "명목 연이율과 연간 수익률(APY)을 서로 변환합니다. 일복리, 월복리 등 복리 주기에 따른 실효 이율을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator APY",
+        description:
+          "Tukar kadar faedah nominal tahunan kepada peratusan hasil tahunan (APY) atau sebaliknya. Bandingkan kadar efektif bagi pengkompaunan harian, bulanan dan lain-lain.",
+      },
+      nl: {
+        name: "APY-calculator",
+        description:
+          "Reken een nominale jaarrente om naar effectief jaarrendement (APY) of andersom. Vergelijk dagelijkse, maandelijkse en andere rentebijschrijvingen.",
+      },
+      no: {
+        name: "APY-kalkulator",
+        description:
+          "Regn om nominell årlig rente til effektiv årlig avkastning (APY) eller omvendt. Sammenlign daglig, månedlig og annen rentekapitalisering.",
+      },
+      pl: {
+        name: "Kalkulator efektywnej rocznej stopy zwrotu",
+        description:
+          "Przelicz nominalne oprocentowanie roczne na efektywną roczną stopę zwrotu (APY) lub odwrotnie. Porównaj wyniki dla różnych okresów kapitalizacji.",
+      },
+      pt: {
+        name: "Calculadora de APY",
+        description:
+          "Converta a taxa de juro nominal anual em rendimento anual efetivo (APY) ou vice-versa. Compare capitalizações diárias, mensais e outras frequências.",
+      },
+      ru: {
+        name: "Калькулятор эффективной годовой доходности",
+        description:
+          "Переведите номинальную годовую ставку в эффективную годовую доходность (APY) и обратно. Сравните доходность при разной частоте капитализации.",
+      },
+      sv: {
+        name: "APY-kalkylator",
+        description:
+          "Omvandla nominell årsränta till effektiv årsavkastning (APY) eller tvärtom. Jämför daglig, månatlig och annan räntekapitalisering.",
+      },
+      th: {
+        name: "เครื่องคำนวณ APY",
+        description:
+          "แปลงอัตราดอกเบี้ยรายปีที่ระบุเป็นอัตราผลตอบแทนร้อยละต่อปี (APY) หรือแปลงกลับ เปรียบเทียบอัตราที่แท้จริงตามความถี่การทบต้นรายวัน รายเดือน และแบบอื่น",
+      },
+      tr: {
+        name: "Yıllık Bileşik Getiri Hesaplayıcı",
+        description:
+          "Nominal yıllık faiz oranını yıllık bileşik getiriye (APY) veya tersine çevirin. Farklı bileşik faiz sıklıklarında efektif getirileri karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính APY",
+        description:
+          "Chuyển đổi lãi suất danh nghĩa hằng năm sang lợi suất phần trăm hằng năm (APY) hoặc ngược lại. So sánh lãi suất hiệu dụng theo kỳ ghép lãi hằng ngày, hằng tháng và các kỳ khác.",
+      },
+      "zh-CN": {
+        name: "年收益率计算器",
+        description:
+          "将名义年利率转换为年收益率（APY），或反向转换。比较每日、每月等不同复利频率下的有效利率。",
+      },
+      "zh-TW": {
+        name: "年收益率計算機",
+        description:
+          "將名目年利率換算為年收益率（APY），或反向換算。比較每日、每月等不同複利頻率的有效利率。",
+      },
+    },
+  },
+  {
     slug: "archive-viewer",
     category: "developer",
     icon: "archive",

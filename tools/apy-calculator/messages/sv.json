@@ -1,0 +1,20 @@
+{
+  "known": "Vilken ränta känner du till?",
+  "nominal": "Nominell årsränta",
+  "yield": "Effektiv årsavkastning (APY)",
+  "frequency": "Räntekapitalisering",
+  "annual": "Årligen",
+  "semiannual": "Halvårsvis",
+  "quarterly": "Kvartalsvis",
+  "monthly": "Månadsvis",
+  "weekly": "Veckovis",
+  "daily": "Dagligen",
+  "hint": "Ange 5 för 5 %. Räntan stannar på kontot under ett helt år.",
+  "invalid": "Ange en årsränta mellan 0 % och {max} %.",
+  "empty": "Ange en ränta för att jämföra kapitaliseringsintervall.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera tabell",
+  "copied": "Kopierad",
+  "failed": "Kopiering misslyckades"
+}
