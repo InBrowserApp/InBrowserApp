@@ -73,3 +73,14 @@ test("copies the visible matches with headers, resets filters and handles no res
   expect(document.activeElement).toBe(query)
   expect(screen.getAllByRole("row")).toHaveLength(129)
 })
+
+test("copies every row with a quoted TSV field for the double quote", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.copy))
+  const lines = writeText.mock.calls[0]![0].split("\n")
+  expect(lines).toHaveLength(129)
+  expect(lines[35]).toBe('""""\t34\t22\t042\t00100010')
+  expect(lines[128]).toBe("DEL\t127\t7F\t177\t01111111")
+})

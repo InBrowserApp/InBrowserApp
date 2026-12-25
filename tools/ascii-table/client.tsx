@@ -30,13 +30,21 @@ export default function AsciiTable({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const rows = lookup(query, group, m.names, lang)
-  const columns = [m.character, m.decimal, m.hex, m.octal, m.binary]
+  const fields = [
+    ["code", m.decimal],
+    ["hex", m.hex],
+    ["octal", m.octal],
+    ["binary", m.binary],
+  ] as const
+  const columns = [m.character, ...fields.map(([, label]) => label)]
   const copy = () =>
     [
       columns.join("\t"),
-      ...rows.map((r) =>
-        [r.character, r.code, r.hex, r.octal, r.binary].join("\t")
-      ),
+      ...rows.map((row) => {
+        // Quote-aware TSV readers treat a bare double quote as an open field.
+        const character = row.character === '"' ? '""""' : row.character
+        return [character, ...fields.map(([field]) => row[field])].join("\t")
+      }),
     ].join("\n")
   const button = "h-auto min-h-10 max-w-full whitespace-normal"
   return (
@@ -59,6 +67,12 @@ export default function AsciiTable({
             onChange={(e) => setQuery(e.target.value)}
           />
         </label>
+        <p
+          id={id}
+          className="text-sm text-muted-foreground sm:col-span-2 sm:row-start-2"
+        >
+          {m.hint}
+        </p>
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.group}
           <select
@@ -75,9 +89,6 @@ export default function AsciiTable({
           </select>
         </label>
       </div>
-      <p id={id} className="text-sm text-muted-foreground">
-        {m.hint}
-      </p>
       <div className="flex flex-wrap items-center gap-2">
         <span className="me-auto text-sm" role="status">
           {m.matches} · {rows.length.toLocaleString(lang)}
@@ -109,7 +120,11 @@ export default function AsciiTable({
       {rows.length ? (
         <div
           key={group + query}
-          className="min-w-0 overflow-hidden rounded-xl border [&>div]:max-h-[min(60vh,36rem)]"
+          role="region"
+          aria-label={m.matches}
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling in browsers that skip scroll containers.
+          tabIndex={0}
+          className="max-h-[min(60vh,36rem)] min-w-0 overflow-auto rounded-xl border focus-visible:outline-2 focus-visible:outline-ring [&>div]:overflow-visible"
         >
           <Table className="tabular-nums max-sm:text-xs max-sm:[&_td]:px-1 max-sm:[&_th]:px-1">
             <TableHeader className="sticky top-0 z-10 bg-muted">
@@ -139,9 +154,9 @@ export default function AsciiTable({
                       )}
                     </div>
                   </TableCell>
-                  {[row.code, row.hex, row.octal, row.binary].map((v, i) => (
-                    <TableCell key={columns[i + 1]} className="font-mono">
-                      <bdi dir="ltr">{v}</bdi>
+                  {fields.map(([field]) => (
+                    <TableCell key={field} className="font-mono">
+                      <bdi dir="ltr">{row[field]}</bdi>
                     </TableCell>
                   ))}
                 </TableRow>
