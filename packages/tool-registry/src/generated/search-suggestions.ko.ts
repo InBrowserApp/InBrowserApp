@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "1RM 계산기 (1회 최대 중량)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "온라인 알람 시계",
     slug: "online-alarm-clock",

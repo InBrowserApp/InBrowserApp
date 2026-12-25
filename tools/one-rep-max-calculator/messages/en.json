@@ -1,0 +1,15 @@
+{
+  "weight": "Weight lifted",
+  "unit": "Weight unit",
+  "reps": "Reps (1–10)",
+  "hint": "Use a set you finished with good form and little or no energy left for another rep.",
+  "invalid": "Enter a weight greater than zero, without thousands separators.",
+  "empty": "Enter the weight lifted to see your estimate.",
+  "max": "Estimated one-rep max",
+  "loads": "Training weights",
+  "copy": "Copy weights",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "example": "Load example"
+}

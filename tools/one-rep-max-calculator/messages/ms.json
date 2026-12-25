@@ -1,0 +1,15 @@
+{
+  "weight": "Beban yang diangkat",
+  "unit": "Unit berat",
+  "reps": "Ulangan (1–10)",
+  "hint": "Gunakan set yang diselesaikan dengan teknik yang baik dan hampir atau langsung tidak meninggalkan tenaga untuk satu ulangan lagi.",
+  "invalid": "Masukkan beban lebih daripada sifar, tanpa pemisah ribuan.",
+  "empty": "Masukkan beban yang diangkat untuk melihat anggaran.",
+  "max": "Anggaran beban maksimum satu ulangan",
+  "loads": "Beban latihan",
+  "copy": "Salin beban",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh"
+}

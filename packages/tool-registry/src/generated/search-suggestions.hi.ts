@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "वन रेप मैक्स कैलकुलेटर (1RM)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "ऑनलाइन अलार्म घड़ी",
     slug: "online-alarm-clock",

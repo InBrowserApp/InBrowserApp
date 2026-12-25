@@ -1,0 +1,15 @@
+{
+  "weight": "Lyft vikt",
+  "unit": "Viktenhet",
+  "reps": "Repetitioner (1–10)",
+  "hint": "Använd ett set som du avslutade med god teknik och lite eller ingen kraft kvar för ytterligare en repetition.",
+  "invalid": "Ange en vikt större än noll, utan tusentalsavgränsare.",
+  "empty": "Ange den lyfta vikten för att se din uppskattning.",
+  "max": "Uppskattat repetitionsmaximum",
+  "loads": "Träningsvikter",
+  "copy": "Kopiera vikter",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

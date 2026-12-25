@@ -1,0 +1,15 @@
+{
+  "weight": "Geheven gewicht",
+  "unit": "Gewichtseenheid",
+  "reps": "Herhalingen (1–10)",
+  "hint": "Gebruik een set die je met goede techniek hebt afgerond, met weinig of geen energie over voor nog een herhaling.",
+  "invalid": "Vul een gewicht groter dan nul in, zonder scheidingstekens voor duizendtallen.",
+  "empty": "Vul het geheven gewicht in om je schatting te zien.",
+  "max": "Geschat maximumgewicht",
+  "loads": "Trainingsgewichten",
+  "copy": "Gewichten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}

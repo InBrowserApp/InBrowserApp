@@ -1,0 +1,15 @@
+{
+  "weight": "Gehobenes Gewicht",
+  "unit": "Gewichtseinheit",
+  "reps": "Wiederholungen (1–10)",
+  "hint": "Nutze einen Satz, den du mit sauberer Technik und wenig oder keiner Kraft für eine weitere Wiederholung beendet hast.",
+  "invalid": "Gib ein Gewicht größer als null ohne Tausendertrennzeichen ein.",
+  "empty": "Gib das gehobene Gewicht ein, um deine Schätzung zu sehen.",
+  "max": "Geschätztes Einermaximum",
+  "loads": "Trainingsgewichte",
+  "copy": "Gewichte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Leeren",
+  "example": "Beispiel laden"
+}

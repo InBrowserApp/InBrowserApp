@@ -94073,6 +94073,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "one-rep-max-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "one rep max calculator",
+      "1RM",
+      "estimated 1RM",
+      "Epley formula",
+      "bench press",
+      "squat",
+      "deadlift",
+      "strength training",
+      "lifting percentages",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أقصى وزن لتكرار واحد (1RM)",
+        description:
+          "قدّر أقصى وزن لتكرار واحد من الوزن وعدد التكرارات في مجموعة واحدة. اعرض أوزان التدريب من 50% إلى 95% من 1RM بالكيلوغرام أو الرطل.",
+      },
+      de: {
+        name: "1RM-Rechner (Maximalkraft)",
+        description:
+          "Schätze dein Einermaximum anhand von Gewicht und Wiederholungen eines Satzes. Sieh Trainingsgewichte von 50 % bis 95 % deines 1RM in kg oder lb.",
+      },
+      en: {
+        name: "One Rep Max Calculator (1RM)",
+        description:
+          "Estimate your one-rep max from the weight and reps of a single set. See training weights from 50% to 95% of your 1RM in kg or lb.",
+      },
+      es: {
+        name: "Calculadora de repetición máxima (1RM)",
+        description:
+          "Estima tu repetición máxima a partir del peso y las repeticiones de una serie. Consulta cargas de entrenamiento del 50 % al 95 % de tu 1RM en kg o lb.",
+      },
+      fr: {
+        name: "Calculateur de charge maximale (1RM)",
+        description:
+          "Estimez votre charge maximale à partir du poids et des répétitions d’une série. Consultez les charges d’entraînement de 50 % à 95 % de votre 1RM en kg ou en lb.",
+      },
+      he: {
+        name: "מחשבון משקל מרבי לחזרה אחת (1RM)",
+        description:
+          "העריכו את המשקל המרבי לחזרה אחת לפי המשקל ומספר החזרות בסט אחד. הציגו משקלי אימון מ־50% עד 95% מה־1RM בק״ג או בליברות.",
+      },
+      hi: {
+        name: "वन रेप मैक्स कैलकुलेटर (1RM)",
+        description:
+          "एक सेट के वजन और रेप्स से अपना एक बार में उठाया जा सकने वाला अधिकतम वजन अनुमानित करें। 1RM के 50% से 95% तक के ट्रेनिंग वजन kg या lb में देखें।",
+      },
+      id: {
+        name: "Kalkulator 1RM",
+        description:
+          "Perkirakan beban maksimal satu repetisi dari beban dan jumlah repetisi satu set. Lihat beban latihan dari 50% hingga 95% dari 1RM dalam kg atau lb.",
+      },
+      it: {
+        name: "Calcolatore del massimale (1RM)",
+        description:
+          "Stima il tuo massimale usando peso e ripetizioni di una serie. Consulta i carichi di allenamento dal 50% al 95% del tuo 1RM in kg o lb.",
+      },
+      ja: {
+        name: "1RM計算機（最大挙上重量）",
+        description:
+          "1セットの重量と回数から1RMを推定。1RMの50%〜95%にあたるトレーニング重量をkgまたはlbで確認できます。",
+      },
+      ko: {
+        name: "1RM 계산기 (1회 최대 중량)",
+        description:
+          "한 세트의 중량과 반복 횟수로 1RM을 추정합니다. 1RM의 50%부터 95%까지 훈련 중량을 kg 또는 lb로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator 1RM",
+        description:
+          "Anggarkan beban maksimum satu ulangan berdasarkan beban dan bilangan ulangan dalam satu set. Lihat beban latihan daripada 50% hingga 95% 1RM dalam kg atau lb.",
+      },
+      nl: {
+        name: "1RM-calculator (maximaal gewicht)",
+        description:
+          "Schat je maximale gewicht op basis van het gewicht en het aantal herhalingen in één set. Bekijk trainingsgewichten van 50% tot 95% van je 1RM in kg of lb.",
+      },
+      no: {
+        name: "1RM-kalkulator",
+        description:
+          "Beregn et estimat av ditt repetisjonsmaksimum ut fra vekten og antall repetisjoner i ett sett. Se treningsvekter fra 50 % til 95 % av 1RM i kg eller lb.",
+      },
+      pl: {
+        name: "Kalkulator ciężaru maksymalnego (1RM)",
+        description:
+          "Oszacuj ciężar maksymalny na jedno powtórzenie na podstawie ciężaru i liczby powtórzeń w jednej serii. Zobacz ciężary treningowe od 50% do 95% 1RM w kg lub lb.",
+      },
+      pt: {
+        name: "Calculadora de repetição máxima (1RM)",
+        description:
+          "Estime sua repetição máxima a partir do peso e das repetições de uma série. Veja cargas de treino de 50% a 95% do seu 1RM em kg ou lb.",
+      },
+      ru: {
+        name: "Калькулятор разового максимума (1ПМ)",
+        description:
+          "Оцените разовый максимум по весу и числу повторений в одном подходе. Посмотрите тренировочные веса от 50% до 95% от 1ПМ в кг или фунтах.",
+      },
+      sv: {
+        name: "1RM-kalkylator",
+        description:
+          "Uppskatta ditt repetitionsmaximum utifrån vikten och antalet repetitioner i ett set. Se träningsvikter från 50 % till 95 % av ditt 1RM i kg eller lb.",
+      },
+      th: {
+        name: "เครื่องคำนวณ 1RM",
+        description:
+          "ประมาณน้ำหนักสูงสุดที่ยกได้หนึ่งครั้งจากน้ำหนักและจำนวนครั้งในหนึ่งเซ็ต ดูน้ำหนักฝึกตั้งแต่ 50% ถึง 95% ของ 1RM ในหน่วย kg หรือ lb",
+      },
+      tr: {
+        name: "Tek Tekrar Maksimum Hesaplayıcı (1RM)",
+        description:
+          "Tek bir sette kaldırdığınız ağırlık ve tekrar sayısıyla tek tekrar maksimumunuzu tahmin edin. 1RM değerinizin %50–%95 aralığındaki antrenman ağırlıklarını kg veya lb cinsinden görün.",
+      },
+      vi: {
+        name: "Công cụ tính 1RM",
+        description:
+          "Ước tính mức tạ tối đa cho một lần nâng từ mức tạ và số lần lặp của một hiệp. Xem mức tạ tập luyện từ 50% đến 95% của 1RM theo kg hoặc lb.",
+      },
+      "zh-CN": {
+        name: "1RM 计算器（单次最大重量）",
+        description:
+          "根据一组训练的重量和次数估算单次最大重量。查看 1RM 的 50% 至 95% 对应的训练重量，支持公斤或磅。",
+      },
+      "zh-TW": {
+        name: "1RM 計算器（單次最大重量）",
+        description:
+          "根據一組訓練的重量和次數估算單次最大重量。查看 1RM 的 50% 至 95% 對應的訓練重量，支援公斤或磅。",
+      },
+    },
+    relatedTools: [
+      "interval-timer",
+      "unit-converter",
+      "heart-rate-zone-calculator",
+    ],
+  },
+  {
     slug: "online-alarm-clock",
     category: "time",
     icon: "calendar-clock",
@@ -242659,6 +242798,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "dc-circuit-lab",
       "electricity-cost-calculator",
       "rc-rlc-bode-plot",
+    ],
+  },
+  "one-rep-max-calculator": {
+    slug: "one-rep-max-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "one rep max calculator",
+      "1RM",
+      "estimated 1RM",
+      "Epley formula",
+      "bench press",
+      "squat",
+      "deadlift",
+      "strength training",
+      "lifting percentages",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أقصى وزن لتكرار واحد (1RM)",
+        description:
+          "قدّر أقصى وزن لتكرار واحد من الوزن وعدد التكرارات في مجموعة واحدة. اعرض أوزان التدريب من 50% إلى 95% من 1RM بالكيلوغرام أو الرطل.",
+      },
+      de: {
+        name: "1RM-Rechner (Maximalkraft)",
+        description:
+          "Schätze dein Einermaximum anhand von Gewicht und Wiederholungen eines Satzes. Sieh Trainingsgewichte von 50 % bis 95 % deines 1RM in kg oder lb.",
+      },
+      en: {
+        name: "One Rep Max Calculator (1RM)",
+        description:
+          "Estimate your one-rep max from the weight and reps of a single set. See training weights from 50% to 95% of your 1RM in kg or lb.",
+      },
+      es: {
+        name: "Calculadora de repetición máxima (1RM)",
+        description:
+          "Estima tu repetición máxima a partir del peso y las repeticiones de una serie. Consulta cargas de entrenamiento del 50 % al 95 % de tu 1RM en kg o lb.",
+      },
+      fr: {
+        name: "Calculateur de charge maximale (1RM)",
+        description:
+          "Estimez votre charge maximale à partir du poids et des répétitions d’une série. Consultez les charges d’entraînement de 50 % à 95 % de votre 1RM en kg ou en lb.",
+      },
+      he: {
+        name: "מחשבון משקל מרבי לחזרה אחת (1RM)",
+        description:
+          "העריכו את המשקל המרבי לחזרה אחת לפי המשקל ומספר החזרות בסט אחד. הציגו משקלי אימון מ־50% עד 95% מה־1RM בק״ג או בליברות.",
+      },
+      hi: {
+        name: "वन रेप मैक्स कैलकुलेटर (1RM)",
+        description:
+          "एक सेट के वजन और रेप्स से अपना एक बार में उठाया जा सकने वाला अधिकतम वजन अनुमानित करें। 1RM के 50% से 95% तक के ट्रेनिंग वजन kg या lb में देखें।",
+      },
+      id: {
+        name: "Kalkulator 1RM",
+        description:
+          "Perkirakan beban maksimal satu repetisi dari beban dan jumlah repetisi satu set. Lihat beban latihan dari 50% hingga 95% dari 1RM dalam kg atau lb.",
+      },
+      it: {
+        name: "Calcolatore del massimale (1RM)",
+        description:
+          "Stima il tuo massimale usando peso e ripetizioni di una serie. Consulta i carichi di allenamento dal 50% al 95% del tuo 1RM in kg o lb.",
+      },
+      ja: {
+        name: "1RM計算機（最大挙上重量）",
+        description:
+          "1セットの重量と回数から1RMを推定。1RMの50%〜95%にあたるトレーニング重量をkgまたはlbで確認できます。",
+      },
+      ko: {
+        name: "1RM 계산기 (1회 최대 중량)",
+        description:
+          "한 세트의 중량과 반복 횟수로 1RM을 추정합니다. 1RM의 50%부터 95%까지 훈련 중량을 kg 또는 lb로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator 1RM",
+        description:
+          "Anggarkan beban maksimum satu ulangan berdasarkan beban dan bilangan ulangan dalam satu set. Lihat beban latihan daripada 50% hingga 95% 1RM dalam kg atau lb.",
+      },
+      nl: {
+        name: "1RM-calculator (maximaal gewicht)",
+        description:
+          "Schat je maximale gewicht op basis van het gewicht en het aantal herhalingen in één set. Bekijk trainingsgewichten van 50% tot 95% van je 1RM in kg of lb.",
+      },
+      no: {
+        name: "1RM-kalkulator",
+        description:
+          "Beregn et estimat av ditt repetisjonsmaksimum ut fra vekten og antall repetisjoner i ett sett. Se treningsvekter fra 50 % til 95 % av 1RM i kg eller lb.",
+      },
+      pl: {
+        name: "Kalkulator ciężaru maksymalnego (1RM)",
+        description:
+          "Oszacuj ciężar maksymalny na jedno powtórzenie na podstawie ciężaru i liczby powtórzeń w jednej serii. Zobacz ciężary treningowe od 50% do 95% 1RM w kg lub lb.",
+      },
+      pt: {
+        name: "Calculadora de repetição máxima (1RM)",
+        description:
+          "Estime sua repetição máxima a partir do peso e das repetições de uma série. Veja cargas de treino de 50% a 95% do seu 1RM em kg ou lb.",
+      },
+      ru: {
+        name: "Калькулятор разового максимума (1ПМ)",
+        description:
+          "Оцените разовый максимум по весу и числу повторений в одном подходе. Посмотрите тренировочные веса от 50% до 95% от 1ПМ в кг или фунтах.",
+      },
+      sv: {
+        name: "1RM-kalkylator",
+        description:
+          "Uppskatta ditt repetitionsmaximum utifrån vikten och antalet repetitioner i ett set. Se träningsvikter från 50 % till 95 % av ditt 1RM i kg eller lb.",
+      },
+      th: {
+        name: "เครื่องคำนวณ 1RM",
+        description:
+          "ประมาณน้ำหนักสูงสุดที่ยกได้หนึ่งครั้งจากน้ำหนักและจำนวนครั้งในหนึ่งเซ็ต ดูน้ำหนักฝึกตั้งแต่ 50% ถึง 95% ของ 1RM ในหน่วย kg หรือ lb",
+      },
+      tr: {
+        name: "Tek Tekrar Maksimum Hesaplayıcı (1RM)",
+        description:
+          "Tek bir sette kaldırdığınız ağırlık ve tekrar sayısıyla tek tekrar maksimumunuzu tahmin edin. 1RM değerinizin %50–%95 aralığındaki antrenman ağırlıklarını kg veya lb cinsinden görün.",
+      },
+      vi: {
+        name: "Công cụ tính 1RM",
+        description:
+          "Ước tính mức tạ tối đa cho một lần nâng từ mức tạ và số lần lặp của một hiệp. Xem mức tạ tập luyện từ 50% đến 95% của 1RM theo kg hoặc lb.",
+      },
+      "zh-CN": {
+        name: "1RM 计算器（单次最大重量）",
+        description:
+          "根据一组训练的重量和次数估算单次最大重量。查看 1RM 的 50% 至 95% 对应的训练重量，支持公斤或磅。",
+      },
+      "zh-TW": {
+        name: "1RM 計算器（單次最大重量）",
+        description:
+          "根據一組訓練的重量和次數估算單次最大重量。查看 1RM 的 50% 至 95% 對應的訓練重量，支援公斤或磅。",
+      },
+    },
+    relatedTools: [
+      "interval-timer",
+      "unit-converter",
+      "heart-rate-zone-calculator",
     ],
   },
   "online-alarm-clock": {

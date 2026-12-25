@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "Tek Tekrar Maksimum Hesaplayıcı (1RM)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "Online Alarm Kur",
     slug: "online-alarm-clock",

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "1RM-Rechner (Maximalkraft)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "Online-Wecker",
     slug: "online-alarm-clock",

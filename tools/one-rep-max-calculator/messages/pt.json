@@ -1,0 +1,15 @@
+{
+  "weight": "Peso levantado",
+  "unit": "Unidade de peso",
+  "reps": "Repetições (1–10)",
+  "hint": "Use uma série concluída com boa técnica e pouca ou nenhuma energia para outra repetição.",
+  "invalid": "Informe um peso maior que zero, sem separadores de milhar.",
+  "empty": "Informe o peso levantado para ver a estimativa.",
+  "max": "Repetição máxima estimada",
+  "loads": "Cargas de treino",
+  "copy": "Copiar cargas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

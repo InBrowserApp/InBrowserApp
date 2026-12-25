@@ -1,0 +1,15 @@
+{
+  "weight": "Peso sollevato",
+  "unit": "Unità di peso",
+  "reps": "Ripetizioni (1–10)",
+  "hint": "Usa una serie conclusa con una buona tecnica e poca o nessuna energia per un’altra ripetizione.",
+  "invalid": "Inserisci un peso maggiore di zero, senza separatori delle migliaia.",
+  "empty": "Inserisci il peso sollevato per vedere la stima.",
+  "max": "Massimale stimato",
+  "loads": "Carichi di allenamento",
+  "copy": "Copia carichi",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Carica esempio"
+}

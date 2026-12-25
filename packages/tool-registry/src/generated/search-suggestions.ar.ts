@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة أقصى وزن لتكرار واحد (1RM)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "منبّه أون لاين",
     slug: "online-alarm-clock",
