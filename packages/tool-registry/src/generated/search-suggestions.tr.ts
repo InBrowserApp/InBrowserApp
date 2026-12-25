@@ -4048,6 +4048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "image",
+    name: "Baskı Boyutu Hesaplama",
+    slug: "print-size-calculator",
+  },
+  {
     category: "time",
     name: "Yazdırılabilir Aylık Takvim",
     slug: "printable-monthly-calendar",

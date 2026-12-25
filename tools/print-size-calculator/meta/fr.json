@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taille d’impression",
+  "description": "Convertissez des pixels en pouces, cm ou mm selon la résolution choisie, ou calculez les pixels nécessaires pour un tirage photo, un A4 ou un format Letter à 300 DPI."
+}

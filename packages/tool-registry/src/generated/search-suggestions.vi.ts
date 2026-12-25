@@ -4048,6 +4048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "image",
+    name: "Tính kích thước ảnh in",
+    slug: "print-size-calculator",
+  },
+  {
     category: "time",
     name: "Lịch tháng có thể in",
     slug: "printable-monthly-calendar",

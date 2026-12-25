@@ -1,0 +1,20 @@
+{
+  "fromPixels": "像素转打印尺寸",
+  "fromSize": "打印尺寸转像素",
+  "unit": "输入单位",
+  "width": "宽度",
+  "height": "高度",
+  "swap": "交换宽高",
+  "resolution": "分辨率 (PPI)",
+  "presets": "常用尺寸",
+  "physical": "打印尺寸",
+  "minimum": "最少所需像素",
+  "nearest": "四舍五入后的像素",
+  "rounding": "为达到指定分辨率，计算最少所需像素时，宽和高都向上取整。",
+  "empty": "请输入宽度、高度和分辨率。",
+  "positive": "请输入正数，最多 12 位数字。",
+  "integer": "请输入不超过 12 位的正整数。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

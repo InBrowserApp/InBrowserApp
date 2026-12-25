@@ -107762,6 +107762,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gcd-lcm-calculator", "fraction-calculator"],
   },
   {
+    slug: "print-size-calculator",
+    category: "image",
+    secondaryCategories: ["math"],
+    icon: "ruler",
+    tags: [
+      "print size calculator",
+      "pixels to inches",
+      "inches to pixels",
+      "pixels to cm",
+      "DPI",
+      "PPI",
+      "photo print",
+      "A4",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس الطباعة",
+        description:
+          "حوّل أبعاد الصورة من البكسل إلى البوصة والسنتيمتر والمليمتر عند أي قيمة PPI، أو احسب عدد البكسلات المطلوبة لطباعة الصور وورق A4 وLetter بدقة 300 DPI.",
+      },
+      de: {
+        name: "Druckgrößenrechner",
+        description:
+          "Rechne Pixel bei beliebiger Auflösung in Zoll, cm oder mm um. Berechne die Pixelmaße für Fotos, DIN A4 und US Letter bei 300 DPI.",
+      },
+      en: {
+        name: "Print Size Calculator",
+        description:
+          "Convert pixels to inches, cm and mm at any PPI, or calculate the pixels needed for a photo or paper size. Check A4, Letter and common prints at 300 DPI.",
+      },
+      es: {
+        name: "Calculadora de tamaño de impresión",
+        description:
+          "Convierte píxeles a pulgadas, cm o mm a la resolución que elijas. Calcula los píxeles necesarios para imprimir fotos o documentos A4 y Carta a 300 DPI.",
+      },
+      fr: {
+        name: "Calculateur de taille d’impression",
+        description:
+          "Convertissez des pixels en pouces, cm ou mm selon la résolution choisie, ou calculez les pixels nécessaires pour un tirage photo, un A4 ou un format Letter à 300 DPI.",
+      },
+      he: {
+        name: "מחשבון גודל הדפסה",
+        description:
+          "המירו פיקסלים לאינצ׳ים, לס״מ ולמ״מ לפי ערך PPI לבחירתכם, או חשבו כמה פיקסלים דרושים להדפסת תמונות ודפי A4 ו־Letter ב־300 DPI.",
+      },
+      hi: {
+        name: "प्रिंट साइज़ कैलकुलेटर",
+        description:
+          "चुने हुए PPI पर पिक्सेल को इंच, सेंटीमीटर और मिलीमीटर में बदलें या प्रिंट के आकार से ज़रूरी पिक्सेल निकालें। 300 DPI पर A4, Letter और आम फ़ोटो साइज़ के लिए पिक्सेल देखें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Cetak",
+        description:
+          "Konversi piksel ke inci, cm, dan mm berdasarkan PPI atau hitung kebutuhan piksel dari ukuran cetak. Cek ukuran A4, Letter, dan foto standar pada 300 DPI.",
+      },
+      it: {
+        name: "Calcolatore delle dimensioni di stampa",
+        description:
+          "Converti i pixel in pollici, cm o mm alla risoluzione scelta o calcola quanti pixel servono per stampare foto e documenti in formato A4 o Letter a 300 DPI.",
+      },
+      ja: {
+        name: "印刷サイズ計算ツール",
+        description:
+          "指定した解像度（PPI）でピクセル数をインチ・cm・mm に換算したり、印刷サイズから必要な画素数を求めたりできます。A4、レター、写真の定番サイズを 300 dpi で印刷する場合も確認できます。",
+      },
+      ko: {
+        name: "인쇄 크기 계산기",
+        description:
+          "원하는 PPI에서 픽셀을 인치, cm, mm로 변환하거나 인쇄 크기에 필요한 픽셀 수를 계산하세요. A4, 레터 용지와 일반 사진 규격을 300 DPI로 인쇄할 때 필요한 해상도도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Cetakan",
+        description:
+          "Tukar piksel kepada inci, cm dan mm mengikut PPI atau kira bilangan piksel yang diperlukan untuk saiz cetakan tertentu. Semak saiz A4, Letter dan foto biasa pada 300 DPI.",
+      },
+      nl: {
+        name: "Afdrukformaat berekenen",
+        description:
+          "Reken pixels om naar inches, cm of mm bij de gewenste resolutie. Bereken hoeveel pixels je nodig hebt voor fotoafdrukken, A4 of Letter bij 300 DPI.",
+      },
+      no: {
+        name: "Beregn utskriftsstørrelse",
+        description:
+          "Regn om piksler til tommer, cm eller mm ved valgfri oppløsning. Finn ut hvor mange piksler du trenger til bilder, A4 eller Letter ved 300 DPI.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru wydruku",
+        description:
+          "Przelicz piksele na cale, cm i mm przy wybranym PPI lub oblicz wymiary w pikselach dla odbitek, A4 i Letter przy 300 DPI.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de impressão",
+        description:
+          "Converta pixels em polegadas, cm ou mm na resolução desejada. Calcule quantos pixels são necessários para imprimir fotos ou documentos em A4 ou Carta a 300 DPI.",
+      },
+      ru: {
+        name: "Калькулятор размера печати",
+        description:
+          "Переведите пиксели в дюймы, см и мм при заданном PPI или рассчитайте, сколько пикселей нужно для печати фото, A4 и Letter при 300 DPI.",
+      },
+      sv: {
+        name: "Beräkna utskriftsstorlek",
+        description:
+          "Omvandla pixlar till tum, cm eller mm vid valfri upplösning. Räkna ut hur många pixlar som behövs för foton, A4 eller Letter vid 300 DPI.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดภาพพิมพ์",
+        description:
+          "แปลงพิกเซลเป็นนิ้ว ซม. และ มม. ตามค่า PPI หรือคำนวณจำนวนพิกเซลที่ต้องใช้จากขนาดพิมพ์ ตรวจสอบขนาด A4, Letter และขนาดรูปถ่ายยอดนิยมที่ 300 DPI",
+      },
+      tr: {
+        name: "Baskı Boyutu Hesaplama",
+        description:
+          "Seçtiğiniz PPI değerinde pikseli inç, cm ve mm cinsine çevirin. Fotoğraf, A4 ve Letter baskıları için 300 DPI’da gereken piksel boyutlarını hesaplayın.",
+      },
+      vi: {
+        name: "Tính kích thước ảnh in",
+        description:
+          "Đổi pixel sang inch, cm và mm theo PPI hoặc tính số pixel cần có theo kích thước in. Tra cứu khổ A4, Letter và các cỡ ảnh phổ biến ở 300 DPI.",
+      },
+      "zh-CN": {
+        name: "照片打印尺寸计算器",
+        description:
+          "按指定 PPI 将像素换算成英寸、厘米和毫米，也可根据打印尺寸反推所需像素。查看 A4、Letter 纸和常见照片尺寸在 300 DPI 下的像素要求。",
+      },
+      "zh-TW": {
+        name: "照片列印尺寸計算機",
+        description:
+          "依指定的 PPI 將像素換算成英吋、公分和毫米，或由列印尺寸反推所需像素。查詢 A4、Letter 紙張和常見照片尺寸在 300 DPI 下所需的像素。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-dpi-changer",
+      "image-resizer",
+      "aspect-ratio-calculator",
+      "image-cropper",
+    ],
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],
@@ -257451,6 +257591,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["numeric-calculations"],
     relatedTools: ["gcd-lcm-calculator", "fraction-calculator"],
+  },
+  "print-size-calculator": {
+    slug: "print-size-calculator",
+    category: "image",
+    secondaryCategories: ["math"],
+    icon: "ruler",
+    tags: [
+      "print size calculator",
+      "pixels to inches",
+      "inches to pixels",
+      "pixels to cm",
+      "DPI",
+      "PPI",
+      "photo print",
+      "A4",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس الطباعة",
+        description:
+          "حوّل أبعاد الصورة من البكسل إلى البوصة والسنتيمتر والمليمتر عند أي قيمة PPI، أو احسب عدد البكسلات المطلوبة لطباعة الصور وورق A4 وLetter بدقة 300 DPI.",
+      },
+      de: {
+        name: "Druckgrößenrechner",
+        description:
+          "Rechne Pixel bei beliebiger Auflösung in Zoll, cm oder mm um. Berechne die Pixelmaße für Fotos, DIN A4 und US Letter bei 300 DPI.",
+      },
+      en: {
+        name: "Print Size Calculator",
+        description:
+          "Convert pixels to inches, cm and mm at any PPI, or calculate the pixels needed for a photo or paper size. Check A4, Letter and common prints at 300 DPI.",
+      },
+      es: {
+        name: "Calculadora de tamaño de impresión",
+        description:
+          "Convierte píxeles a pulgadas, cm o mm a la resolución que elijas. Calcula los píxeles necesarios para imprimir fotos o documentos A4 y Carta a 300 DPI.",
+      },
+      fr: {
+        name: "Calculateur de taille d’impression",
+        description:
+          "Convertissez des pixels en pouces, cm ou mm selon la résolution choisie, ou calculez les pixels nécessaires pour un tirage photo, un A4 ou un format Letter à 300 DPI.",
+      },
+      he: {
+        name: "מחשבון גודל הדפסה",
+        description:
+          "המירו פיקסלים לאינצ׳ים, לס״מ ולמ״מ לפי ערך PPI לבחירתכם, או חשבו כמה פיקסלים דרושים להדפסת תמונות ודפי A4 ו־Letter ב־300 DPI.",
+      },
+      hi: {
+        name: "प्रिंट साइज़ कैलकुलेटर",
+        description:
+          "चुने हुए PPI पर पिक्सेल को इंच, सेंटीमीटर और मिलीमीटर में बदलें या प्रिंट के आकार से ज़रूरी पिक्सेल निकालें। 300 DPI पर A4, Letter और आम फ़ोटो साइज़ के लिए पिक्सेल देखें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Cetak",
+        description:
+          "Konversi piksel ke inci, cm, dan mm berdasarkan PPI atau hitung kebutuhan piksel dari ukuran cetak. Cek ukuran A4, Letter, dan foto standar pada 300 DPI.",
+      },
+      it: {
+        name: "Calcolatore delle dimensioni di stampa",
+        description:
+          "Converti i pixel in pollici, cm o mm alla risoluzione scelta o calcola quanti pixel servono per stampare foto e documenti in formato A4 o Letter a 300 DPI.",
+      },
+      ja: {
+        name: "印刷サイズ計算ツール",
+        description:
+          "指定した解像度（PPI）でピクセル数をインチ・cm・mm に換算したり、印刷サイズから必要な画素数を求めたりできます。A4、レター、写真の定番サイズを 300 dpi で印刷する場合も確認できます。",
+      },
+      ko: {
+        name: "인쇄 크기 계산기",
+        description:
+          "원하는 PPI에서 픽셀을 인치, cm, mm로 변환하거나 인쇄 크기에 필요한 픽셀 수를 계산하세요. A4, 레터 용지와 일반 사진 규격을 300 DPI로 인쇄할 때 필요한 해상도도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Cetakan",
+        description:
+          "Tukar piksel kepada inci, cm dan mm mengikut PPI atau kira bilangan piksel yang diperlukan untuk saiz cetakan tertentu. Semak saiz A4, Letter dan foto biasa pada 300 DPI.",
+      },
+      nl: {
+        name: "Afdrukformaat berekenen",
+        description:
+          "Reken pixels om naar inches, cm of mm bij de gewenste resolutie. Bereken hoeveel pixels je nodig hebt voor fotoafdrukken, A4 of Letter bij 300 DPI.",
+      },
+      no: {
+        name: "Beregn utskriftsstørrelse",
+        description:
+          "Regn om piksler til tommer, cm eller mm ved valgfri oppløsning. Finn ut hvor mange piksler du trenger til bilder, A4 eller Letter ved 300 DPI.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru wydruku",
+        description:
+          "Przelicz piksele na cale, cm i mm przy wybranym PPI lub oblicz wymiary w pikselach dla odbitek, A4 i Letter przy 300 DPI.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de impressão",
+        description:
+          "Converta pixels em polegadas, cm ou mm na resolução desejada. Calcule quantos pixels são necessários para imprimir fotos ou documentos em A4 ou Carta a 300 DPI.",
+      },
+      ru: {
+        name: "Калькулятор размера печати",
+        description:
+          "Переведите пиксели в дюймы, см и мм при заданном PPI или рассчитайте, сколько пикселей нужно для печати фото, A4 и Letter при 300 DPI.",
+      },
+      sv: {
+        name: "Beräkna utskriftsstorlek",
+        description:
+          "Omvandla pixlar till tum, cm eller mm vid valfri upplösning. Räkna ut hur många pixlar som behövs för foton, A4 eller Letter vid 300 DPI.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดภาพพิมพ์",
+        description:
+          "แปลงพิกเซลเป็นนิ้ว ซม. และ มม. ตามค่า PPI หรือคำนวณจำนวนพิกเซลที่ต้องใช้จากขนาดพิมพ์ ตรวจสอบขนาด A4, Letter และขนาดรูปถ่ายยอดนิยมที่ 300 DPI",
+      },
+      tr: {
+        name: "Baskı Boyutu Hesaplama",
+        description:
+          "Seçtiğiniz PPI değerinde pikseli inç, cm ve mm cinsine çevirin. Fotoğraf, A4 ve Letter baskıları için 300 DPI’da gereken piksel boyutlarını hesaplayın.",
+      },
+      vi: {
+        name: "Tính kích thước ảnh in",
+        description:
+          "Đổi pixel sang inch, cm và mm theo PPI hoặc tính số pixel cần có theo kích thước in. Tra cứu khổ A4, Letter và các cỡ ảnh phổ biến ở 300 DPI.",
+      },
+      "zh-CN": {
+        name: "照片打印尺寸计算器",
+        description:
+          "按指定 PPI 将像素换算成英寸、厘米和毫米，也可根据打印尺寸反推所需像素。查看 A4、Letter 纸和常见照片尺寸在 300 DPI 下的像素要求。",
+      },
+      "zh-TW": {
+        name: "照片列印尺寸計算機",
+        description:
+          "依指定的 PPI 將像素換算成英吋、公分和毫米，或由列印尺寸反推所需像素。查詢 A4、Letter 紙張和常見照片尺寸在 300 DPI 下所需的像素。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-dpi-changer",
+      "image-resizer",
+      "aspect-ratio-calculator",
+      "image-cropper",
+    ],
   },
   "printable-monthly-calendar": {
     slug: "printable-monthly-calendar",

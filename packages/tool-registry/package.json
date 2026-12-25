@@ -816,6 +816,7 @@
     "@tool/prc-id-validator": "workspace:*",
     "@tool/prettier-code-formatter": "workspace:*",
     "@tool/prime-factorization-calculator": "workspace:*",
+    "@tool/print-size-calculator": "workspace:*",
     "@tool/printable-monthly-calendar": "workspace:*",
     "@tool/printable-weekly-schedule": "workspace:*",
     "@tool/printer-test-page-generator": "workspace:*",

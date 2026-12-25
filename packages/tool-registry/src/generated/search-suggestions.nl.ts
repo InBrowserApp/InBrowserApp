@@ -4048,6 +4048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "image",
+    name: "Afdrukformaat berekenen",
+    slug: "print-size-calculator",
+  },
+  {
     category: "time",
     name: "Maandkalender om af te drukken",
     slug: "printable-monthly-calendar",

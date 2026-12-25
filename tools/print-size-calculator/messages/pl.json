@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Piksele na rozmiar wydruku",
+  "fromSize": "Rozmiar wydruku na piksele",
+  "unit": "Jednostka wymiarów",
+  "width": "Szerokość",
+  "height": "Wysokość",
+  "swap": "Zamień szerokość z wysokością",
+  "resolution": "Rozdzielczość (PPI)",
+  "presets": "Popularne formaty",
+  "physical": "Rozmiar wydruku",
+  "minimum": "Minimum w pikselach",
+  "nearest": "Do najbliższego piksela",
+  "rounding": "Aby uzyskać co najmniej podaną rozdzielczość, oba minimalne wymiary zaokrąglamy w górę.",
+  "empty": "Podaj oba wymiary i rozdzielczość.",
+  "positive": "Wpisz liczbę dodatnią złożoną z maksymalnie 12 cyfr.",
+  "integer": "Wpisz dodatnią liczbę całkowitą złożoną z maksymalnie 12 cyfr.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

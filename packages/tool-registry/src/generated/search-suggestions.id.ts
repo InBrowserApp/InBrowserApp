@@ -4048,6 +4048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "image",
+    name: "Kalkulator Ukuran Cetak",
+    slug: "print-size-calculator",
+  },
+  {
     category: "time",
     name: "Kalender Bulanan Siap Cetak",
     slug: "printable-monthly-calendar",

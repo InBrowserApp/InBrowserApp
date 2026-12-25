@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Piksler til utskriftsstørrelse",
+  "fromSize": "Utskriftsstørrelse til piksler",
+  "unit": "Måleenhet for inndata",
+  "width": "Bredde",
+  "height": "Høyde",
+  "swap": "Bytt om bredde og høyde",
+  "resolution": "Oppløsning (PPI)",
+  "presets": "Vanlige formater",
+  "physical": "Utskriftsstørrelse",
+  "minimum": "Minste antall piksler",
+  "nearest": "Avrundet til nærmeste piksel",
+  "rounding": "For å nå ønsket oppløsning rundes begge målene opp når minste antall piksler beregnes.",
+  "empty": "Oppgi begge målene og oppløsningen.",
+  "positive": "Skriv inn et positivt tall med opptil 12 sifre.",
+  "integer": "Skriv inn et positivt heltall med opptil 12 sifre.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

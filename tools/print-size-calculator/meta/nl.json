@@ -1,0 +1,4 @@
+{
+  "name": "Afdrukformaat berekenen",
+  "description": "Reken pixels om naar inches, cm of mm bij de gewenste resolutie. Bereken hoeveel pixels je nodig hebt voor fotoafdrukken, A4 of Letter bij 300 DPI."
+}

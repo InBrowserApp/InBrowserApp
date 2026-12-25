@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna utskriftsstorlek",
+  "description": "Omvandla pixlar till tum, cm eller mm vid valfri upplösning. Räkna ut hur många pixlar som behövs för foton, A4 eller Letter vid 300 DPI."
+}

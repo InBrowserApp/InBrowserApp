@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator rozmiaru wydruku",
+  "description": "Przelicz piksele na cale, cm i mm przy wybranym PPI lub oblicz wymiary w pikselach dla odbitek, A4 i Letter przy 300 DPI."
+}

@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pixel in Druckgröße",
+  "fromSize": "Druckgröße in Pixel",
+  "unit": "Eingabeeinheit",
+  "width": "Breite",
+  "height": "Höhe",
+  "swap": "Breite und Höhe tauschen",
+  "resolution": "Auflösung (PPI)",
+  "presets": "Gängige Formate",
+  "physical": "Druckgröße",
+  "minimum": "Mindestmaße in Pixeln",
+  "nearest": "Auf ganze Pixel gerundet",
+  "rounding": "Für die Mindestmaße wird jede Seite aufgerundet, damit die gewünschte Auflösung erreicht wird.",
+  "empty": "Gib beide Maße und die Auflösung ein.",
+  "positive": "Gib eine positive Zahl mit höchstens 12 Ziffern ein.",
+  "integer": "Gib eine positive ganze Zahl mit höchstens 12 Ziffern ein.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

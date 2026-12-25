@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pixels en format d’impression",
+  "fromSize": "Format d’impression en pixels",
+  "unit": "Unité de saisie",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "swap": "Permuter largeur et hauteur",
+  "resolution": "Résolution (PPI)",
+  "presets": "Formats courants",
+  "physical": "Taille d’impression",
+  "minimum": "Pixels requis au minimum",
+  "nearest": "Au pixel le plus proche",
+  "rounding": "Pour atteindre la résolution demandée, le calcul du minimum arrondit chaque dimension à l’entier supérieur.",
+  "empty": "Indiquez les deux dimensions et la résolution.",
+  "positive": "Saisissez un nombre supérieur à zéro de 12 chiffres maximum.",
+  "integer": "Saisissez un entier supérieur à zéro de 12 chiffres maximum.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pixel sang kích thước in",
+  "fromSize": "Kích thước in sang pixel",
+  "unit": "Đơn vị nhập",
+  "width": "Chiều rộng",
+  "height": "Chiều cao",
+  "swap": "Đổi chỗ chiều rộng và chiều cao",
+  "resolution": "Độ phân giải (PPI)",
+  "presets": "Kích thước phổ biến",
+  "physical": "Kích thước in",
+  "minimum": "Số pixel tối thiểu",
+  "nearest": "Số pixel làm tròn gần nhất",
+  "rounding": "Để đạt độ phân giải đã chọn, số pixel tối thiểu được tính bằng cách làm tròn lên cả chiều rộng và chiều cao.",
+  "empty": "Nhập chiều rộng, chiều cao và độ phân giải.",
+  "positive": "Nhập số dương có tối đa 12 chữ số.",
+  "integer": "Nhập số nguyên dương có tối đa 12 chữ số.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

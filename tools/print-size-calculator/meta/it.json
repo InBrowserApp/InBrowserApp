@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore delle dimensioni di stampa",
+  "description": "Converti i pixel in pollici, cm o mm alla risoluzione scelta o calcola quanti pixel servono per stampare foto e documenti in formato A4 o Letter a 300 DPI."
+}

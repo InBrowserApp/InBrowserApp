@@ -1,0 +1,4 @@
+{
+  "name": "Druckgrößenrechner",
+  "description": "Rechne Pixel bei beliebiger Auflösung in Zoll, cm oder mm um. Berechne die Pixelmaße für Fotos, DIN A4 und US Letter bei 300 DPI."
+}

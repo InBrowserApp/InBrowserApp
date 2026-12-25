@@ -1,0 +1,20 @@
+{
+  "fromPixels": "Pikselden baskı boyutuna",
+  "fromSize": "Baskı boyutundan piksele",
+  "unit": "Giriş birimi",
+  "width": "Genişlik",
+  "height": "Yükseklik",
+  "swap": "Genişlik ile yüksekliğin yerini değiştir",
+  "resolution": "Çözünürlük (PPI)",
+  "presets": "Yaygın boyutlar",
+  "physical": "Baskı boyutu",
+  "minimum": "Gereken en az piksel",
+  "nearest": "En yakın tam piksel",
+  "rounding": "İstenen çözünürlüğün altına düşmemek için gereken en düşük değerler her iki boyutta da yukarı yuvarlanır.",
+  "empty": "Her iki boyutu ve çözünürlüğü girin.",
+  "positive": "En fazla 12 rakamdan oluşan pozitif bir sayı girin.",
+  "integer": "En fazla 12 basamaklı pozitif bir tam sayı girin.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

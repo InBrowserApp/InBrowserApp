@@ -74430,6 +74430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "print-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "print-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },
