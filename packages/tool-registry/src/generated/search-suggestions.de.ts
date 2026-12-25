@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel-Datumswerte umrechnen",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel-Formeln auslesen",
     slug: "excel-formula-extractor",
   },

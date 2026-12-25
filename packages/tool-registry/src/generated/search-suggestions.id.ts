@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Konverter Nomor Seri Tanggal Excel",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Ekstraktor Formula Excel",
     slug: "excel-formula-extractor",
   },

@@ -1,0 +1,18 @@
+{
+  "source": "Nomor seri Excel atau tanggal",
+  "hint": "Satu nilai per baris, tanpa pemisah ribuan. Gunakan YYYY-MM-DD dengan HH:MM atau HH:MM:SS jika perlu.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "system": "Sistem tanggal Excel",
+  "output": "Hasil konversi",
+  "prompt": "Tanggal dan nomor seri akan muncul di sini",
+  "count": "Dikonversi: {count}",
+  "line": "Baris {line}",
+  "invalid": "Masukkan nomor seri Excel tanpa pemisah ribuan atau tanggal valid seperti 2024-03-15.",
+  "range": "Gunakan tanggal dari {year} hingga 9999 atau nomor serinya.",
+  "leap": "Hari seri 60 di Excel mewakili 1900-02-29, tanggal yang tidak pernah ada.",
+  "large": "Gunakan maksimal 10.000 baris dan 250.000 karakter.",
+  "copy": "Salin kolom",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ตัวแปลงเลขลำดับวันที่ Excel",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "เครื่องมือดึงสูตร Excel",
     slug: "excel-formula-extractor",
   },

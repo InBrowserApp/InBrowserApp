@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de dates Excel et numéros de série",
+  "description": "Convertissez les numéros de série Excel en dates et heures, et inversement. Collez une colonne, choisissez le jeu de dates 1900 ou 1904 et copiez le résultat."
+}

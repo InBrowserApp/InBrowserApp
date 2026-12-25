@@ -1,0 +1,4 @@
+{
+  "name": "Omvandlare för Excel-datum och serienummer",
+  "description": "Omvandla Excel-serienummer till datum och tider och tillbaka. Klistra in en kolumn, välj datumsystemet 1900 eller 1904 och kopiera resultaten."
+}

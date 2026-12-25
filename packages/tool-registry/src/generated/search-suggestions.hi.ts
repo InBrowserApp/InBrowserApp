@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel तारीख सीरियल नंबर कन्वर्टर",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel फ़ॉर्मूला एक्सट्रैक्टर",
     slug: "excel-formula-extractor",
   },

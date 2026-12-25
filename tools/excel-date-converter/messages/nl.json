@@ -1,0 +1,18 @@
+{
+  "source": "Excel-serienummers of datums",
+  "hint": "Eén waarde per regel, zonder scheidingstekens voor duizendtallen. Gebruik YYYY-MM-DD, eventueel met HH:MM of HH:MM:SS.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "system": "Excel-datumsysteem",
+  "output": "Omgerekende waarden",
+  "prompt": "Datums en serienummers verschijnen hier",
+  "count": "Omgerekend: {count}",
+  "line": "Regel {line}",
+  "invalid": "Voer een Excel-serienummer zonder duizendtalscheiding in of een geldige datum zoals 2024-03-15.",
+  "range": "Gebruik datums van {year} tot en met 9999 of hun serienummers.",
+  "leap": "Excel-seriedag 60 staat voor 1900-02-29, een datum die nooit heeft bestaan.",
+  "large": "Gebruik maximaal 10.000 regels en 250.000 tekens.",
+  "copy": "Kolom kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

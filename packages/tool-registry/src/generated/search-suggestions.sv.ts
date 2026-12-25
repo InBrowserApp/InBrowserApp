@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Omvandlare för Excel-datum och serienummer",
+    slug: "excel-date-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Hämta Excel-formler",
     slug: "excel-formula-extractor",
   },

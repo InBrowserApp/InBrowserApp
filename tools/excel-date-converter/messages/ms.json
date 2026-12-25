@@ -1,0 +1,18 @@
+{
+  "source": "Nombor siri Excel atau tarikh",
+  "hint": "Satu nilai setiap baris, tanpa pemisah ribu. Gunakan YYYY-MM-DD dengan HH:MM atau HH:MM:SS jika perlu.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "system": "Sistem tarikh Excel",
+  "output": "Nilai yang ditukar",
+  "prompt": "Tarikh dan nombor siri akan muncul di sini",
+  "count": "Ditukar: {count}",
+  "line": "Baris {line}",
+  "invalid": "Masukkan nombor siri Excel tanpa pemisah pengelompokan atau tarikh yang sah seperti 2024-03-15.",
+  "range": "Gunakan tarikh dari {year} hingga 9999 atau nombor sirinya.",
+  "leap": "Hari siri 60 Excel mewakili 1900-02-29, tarikh yang tidak pernah wujud.",
+  "large": "Gunakan sehingga 10,000 baris dan 250,000 aksara.",
+  "copy": "Salin lajur",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

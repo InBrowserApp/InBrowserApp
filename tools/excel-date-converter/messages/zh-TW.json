@@ -1,0 +1,18 @@
+{
+  "source": "Excel 序號或日期",
+  "hint": "每行一個值，數字不加千分位符號。日期格式為 YYYY-MM-DD，可加上 HH:MM 或 HH:MM:SS。",
+  "example": "試用範例",
+  "clear": "清除",
+  "system": "Excel 日期系統",
+  "output": "轉換結果",
+  "prompt": "日期與序號會顯示在這裡",
+  "count": "已轉換：{count}",
+  "line": "第 {line} 行",
+  "invalid": "請輸入不含千位分隔符號的 Excel 序號，或有效日期，例如 2024-03-15。",
+  "range": "請輸入 {year} 至 9999 年的日期或對應序號。",
+  "leap": "Excel 序列日 60 代表不存在的日期 1900-02-29。",
+  "large": "最多輸入 10,000 行及 250,000 個字元。",
+  "copy": "複製整欄",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

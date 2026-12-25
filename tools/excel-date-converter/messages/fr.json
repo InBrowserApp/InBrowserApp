@@ -1,0 +1,18 @@
+{
+  "source": "Numéros de série Excel ou dates",
+  "hint": "Une valeur par ligne, sans séparateur de milliers. Format YYYY-MM-DD avec heure facultative (HH:MM ou HH:MM:SS).",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "system": "Jeu de dates Excel",
+  "output": "Valeurs converties",
+  "prompt": "Les dates et numéros de série apparaîtront ici",
+  "count": "Valeurs converties : {count}",
+  "line": "Ligne {line}",
+  "invalid": "Saisissez un numéro de série Excel sans séparateur de milliers ou une date valide comme 2024-03-15.",
+  "range": "Utilisez des dates de {year} à 9999 ou leurs numéros de série.",
+  "leap": "Le jour de série 60 d’Excel représente le 1900-02-29, une date qui n’a jamais existé.",
+  "large": "Utilisez au maximum 10 000 lignes et 250 000 caractères.",
+  "copy": "Copier la colonne",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
