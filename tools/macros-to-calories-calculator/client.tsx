@@ -33,21 +33,18 @@ export default function MacrosToCaloriesCalculator({
   const { invalid, result } = calculate(input, lang)
   const empty =
     nutrients.every((key) => !input[key].trim()) && input.servings === "1"
-  function reading(text: string) {
-    return lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
+  function line(label: string, value: string) {
+    const text =
+      lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+    return label + ": " + text
   }
   const copy = result
     ? [
-        m.total + ": " + reading(result.total),
-        m.servings + ": " + input.servings.trim(),
-        m.portion + ": " + reading(result.portion),
-        ...result.rows.map(
-          ({ key, energy, percent }) =>
-            m[key] +
-            ": " +
-            reading(
-              (input[key].trim() || "0") + " g · " + energy + " · " + percent
-            )
+        line(m.total, result.total),
+        line(m.servings, result.servings),
+        line(m.portion, result.portion),
+        ...result.rows.map(({ key, grams, energy, percent }) =>
+          line(m[key], `${grams} g · ${energy} · ${percent}`)
         ),
       ].join("\n")
     : ""

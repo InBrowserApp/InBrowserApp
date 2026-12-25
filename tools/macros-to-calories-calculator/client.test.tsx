@@ -67,3 +67,28 @@ test("loads, copies, edits and clears a batch", () => {
   expect(screen.getByText(m.empty)).toBeTruthy()
   expect(screen.getByLabelText(m.servings)).toHaveProperty("value", "1")
 })
+test("copies parsed quantities without negative zero or pasted direction overrides", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client messages={m} lang="en" />)
+  fireEvent.change(screen.getByLabelText("Carbohydrate (g)"), {
+    target: { value: "-0" },
+  })
+  fireEvent.change(screen.getByLabelText("Protein (g)"), {
+    target: { value: "1\u202e23" },
+  })
+  fireEvent.change(screen.getByLabelText(m.servings), {
+    target: { value: "0\u202e2" },
+  })
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    [
+      "Total calories: 492 kcal",
+      "Number of servings: 2",
+      "Per serving: 246 kcal",
+      "Carbohydrate: 0 g · 0 kcal · 0%",
+      "Protein: 123 g · 492 kcal · 100%",
+      "Fat: 0 g · 0 kcal · 0%",
+    ].join("\n")
+  )
+})

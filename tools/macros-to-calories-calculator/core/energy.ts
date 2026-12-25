@@ -18,12 +18,27 @@ export function calculate(input: Inputs, lang: string) {
   const amounts = nutrients.map((key) => {
     const grams = read(input[key])
     invalid[key] = grams !== null && !grams.gte(0)
-    return grams?.times(factors[key])
+    return { key, grams }
   })
-  if (!count || Object.values(invalid).some(Boolean) || !amounts.some(Boolean))
+  if (
+    !count ||
+    Object.values(invalid).some(Boolean) ||
+    amounts.every(({ grams }) => !grams)
+  )
     return { invalid }
-  let total = count.times(0)
-  for (const amount of amounts) total = total.plus(amount ?? 0)
+  const zero = count.times(0)
+  const decimal = new Intl.NumberFormat(lang)
+    .formatToParts(1.1)
+    .find((part) => part.type === "decimal")!.value
+  const entries = amounts.map(({ key, grams }) => {
+    const value = grams?.abs() ?? zero
+    return {
+      key,
+      grams: value.toFixed().replace(".", decimal),
+      amount: value.times(factors[key]),
+    }
+  })
+  const total = entries.reduce((sum, { amount }) => sum.plus(amount), zero)
   function kcal(n: number) {
     const format =
       n > 0 && n < 0.1
@@ -31,12 +46,12 @@ export function calculate(input: Inputs, lang: string) {
         : { maximumFractionDigits: 1 }
     return n.toLocaleString(lang, format) + " kcal"
   }
-  const rows = nutrients.map((key, i) => {
-    const amount = amounts[i]
-    const share = total.isZero() ? null : (amount?.div(total).toNumber() ?? 0)
+  const rows = entries.map(({ key, grams, amount }) => {
+    const share = total.isZero() ? null : amount.div(total).toNumber()
     return {
       key,
-      energy: kcal(amount?.toNumber() ?? 0),
+      grams,
+      energy: kcal(amount.toNumber()),
       share,
       percent:
         share === null
@@ -51,6 +66,7 @@ export function calculate(input: Inputs, lang: string) {
     invalid,
     result: {
       total: kcal(total.toNumber()),
+      servings: count.toFixed(),
       portion: kcal(total.div(count).toNumber()),
       rows,
     },
