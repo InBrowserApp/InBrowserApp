@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "이메일 서명 생성기",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "이메일 PDF 변환기",
     slug: "email-to-pdf-converter",

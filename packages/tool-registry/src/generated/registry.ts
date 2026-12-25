@@ -42032,6 +42032,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["email-viewer", "dmarc-report-viewer"],
   },
   {
+    slug: "email-signature-generator",
+    category: "web",
+    icon: "mail",
+    tags: [
+      "email signature generator",
+      "email footer",
+      "HTML signature",
+      "Gmail signature",
+      "Outlook signature",
+      "email signature template",
+      "contact details",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ توقيع البريد الإلكتروني",
+        description:
+          "أنشئ توقيعًا احترافيًا لبريدك الإلكتروني يتضمّن اسمك ومسمّاك الوظيفي وروابط التواصل معك. عاين التوقيع وانسخه إلى Gmail أو Outlook، أو انسخ كود HTML.",
+      },
+      de: {
+        name: "E-Mail-Signatur-Generator",
+        description:
+          "Erstelle eine professionelle E-Mail-Signatur mit Namen, Position und verlinkten Kontaktdaten. Prüfe die Vorschau und kopiere die formatierte Signatur für Gmail oder Outlook. Auch der HTML-Quellcode lässt sich kopieren.",
+      },
+      en: {
+        name: "Email Signature Generator",
+        description:
+          "Create a professional email signature with your name, role and contact links. Preview it, copy it into Gmail or Outlook, or copy the HTML code.",
+      },
+      es: {
+        name: "Generador de firmas de correo electrónico",
+        description:
+          "Crea una firma de correo profesional con tu nombre, cargo y enlaces de contacto. Revisa la vista previa y copia la firma con formato para Gmail u Outlook o el código HTML.",
+      },
+      fr: {
+        name: "Générateur de signature d’e-mail",
+        description:
+          "Créez une signature d’e-mail professionnelle avec votre nom, votre poste et vos coordonnées cliquables. Vérifiez l’aperçu et copiez la signature dans Gmail ou Outlook. Vous pouvez aussi copier le code HTML.",
+      },
+      he: {
+        name: "מחולל חתימות למייל",
+        description:
+          "צרו חתימה מקצועית למייל עם שם, תפקיד וקישורים ליצירת קשר. בדקו את התצוגה המקדימה והעתיקו את החתימה המעוצבת ל־Gmail או ל־Outlook. אפשר גם להעתיק את קוד ה־HTML.",
+      },
+      hi: {
+        name: "ईमेल हस्ताक्षर जनरेटर",
+        description:
+          "अपने नाम, पद और संपर्क लिंक के साथ पेशेवर ईमेल हस्ताक्षर बनाएँ। प्रीव्यू देखें और हस्ताक्षर कॉपी करके Gmail या Outlook में पेस्ट करें। आप HTML कोड भी कॉपी कर सकते हैं।",
+      },
+      id: {
+        name: "Pembuat Tanda Tangan Email",
+        description:
+          "Buat tanda tangan email profesional dengan nama, jabatan, dan tautan kontak. Pratinjau dan salin tanda tangan ke Gmail atau Outlook. Anda juga bisa menyalin kode HTML-nya.",
+      },
+      it: {
+        name: "Generatore di firme email",
+        description:
+          "Crea una firma email professionale con nome, ruolo e link ai tuoi recapiti. Controlla l’anteprima, poi copia la firma in Gmail o Outlook oppure copia il codice HTML.",
+      },
+      ja: {
+        name: "メール署名作成ツール",
+        description:
+          "氏名や役職、連絡先のリンクを入れたビジネスメール用の署名を作成できます。プレビューで確認してから、書式付きの署名をGmailやOutlookに貼り付けたり、HTMLコードをコピーしたりできます。",
+      },
+      ko: {
+        name: "이메일 서명 생성기",
+        description:
+          "이름, 직함, 연락처 링크를 넣어 업무용 이메일 서명을 만드세요. 미리보기에서 확인한 뒤 서식을 유지한 채 복사해 Gmail이나 Outlook에 붙여넣거나 HTML 소스 코드를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Tandatangan E-mel",
+        description:
+          "Cipta tandatangan e-mel profesional dengan nama, jawatan dan pautan untuk menghubungi anda. Lihat pratonton, kemudian salin tandatangan ke Gmail atau Outlook atau salin kod HTML.",
+      },
+      nl: {
+        name: "E-mailhandtekening maken",
+        description:
+          "Maak een professionele e-mailhandtekening met je naam, functie en klikbare contactgegevens. Bekijk het voorbeeld en kopieer de handtekening voor Gmail of Outlook. Je kunt ook de HTML-code kopiëren.",
+      },
+      no: {
+        name: "Lag en e-postsignatur",
+        description:
+          "Lag en profesjonell e-postsignatur med navn, stillingstittel og kontaktlenker. Forhåndsvis signaturen og kopier den til Gmail eller Outlook, eller kopier HTML-koden.",
+      },
+      pl: {
+        name: "Generator podpisu e-mail",
+        description:
+          "Utwórz profesjonalną stopkę e-mail z imieniem, nazwiskiem, stanowiskiem i linkami kontaktowymi. Sprawdź podgląd i skopiuj sformatowany podpis do Gmaila lub Outlooka albo skopiuj jego kod HTML.",
+      },
+      pt: {
+        name: "Gerador de assinatura de e-mail",
+        description:
+          "Crie uma assinatura de e-mail profissional com nome, cargo e links de contato. Confira a prévia e copie a assinatura formatada para o Gmail ou Outlook. Você também pode copiar o código HTML.",
+      },
+      ru: {
+        name: "Генератор подписи для электронной почты",
+        description:
+          "Создайте подпись для деловых писем с именем, должностью и ссылками для связи. Проверьте, как она выглядит, и скопируйте готовую подпись для Gmail или Outlook либо её HTML-код.",
+      },
+      sv: {
+        name: "Skapa en e-postsignatur",
+        description:
+          "Skapa en professionell e-postsignatur med namn, yrkestitel och klickbara kontaktuppgifter. Förhandsgranska signaturen och kopiera den till Gmail eller Outlook. Du kan också kopiera HTML-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลายเซ็นอีเมล",
+        description:
+          "สร้างลายเซ็นอีเมลสำหรับงานพร้อมชื่อ ตำแหน่ง และลิงก์ติดต่อ ดูตัวอย่างแล้วคัดลอกลายเซ็นพร้อมรูปแบบไปวางใน Gmail หรือ Outlook หรือคัดลอกโค้ด HTML",
+      },
+      tr: {
+        name: "E-posta İmzası Oluşturucu",
+        description:
+          "Adınız, unvanınız ve iletişim bağlantılarınızla profesyonel bir e-posta imzası oluşturun. İmzanızı önizleyip Gmail veya Outlook’a yapıştırın ya da HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo chữ ký email",
+        description:
+          "Tạo chữ ký email chuyên nghiệp với tên, chức danh và đường dẫn đến các kênh liên lạc. Xem trước rồi sao chép chữ ký để dán vào Gmail hoặc Outlook. Bạn cũng có thể sao chép mã HTML.",
+      },
+      "zh-CN": {
+        name: "邮件签名生成器",
+        description:
+          "用姓名、职位和联系方式链接制作专业的邮件签名。预览后，可将带格式的签名复制到 Gmail 或 Outlook，也可复制 HTML 源代码。",
+      },
+      "zh-TW": {
+        name: "電子郵件簽名檔產生器",
+        description:
+          "輸入姓名、職稱和聯絡連結，製作專業的電子郵件簽名檔。預覽後可複製帶有格式的簽名檔並貼到 Gmail 或 Outlook，也可複製 HTML 原始碼。",
+      },
+    },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: [
+      "mailto-link-generator",
+      "vcard-generator",
+      "business-card-maker",
+      "online-signature-maker",
+    ],
+  },
+  {
     slug: "email-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -198896,6 +199034,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["email-files"],
     relatedTools: ["email-viewer", "dmarc-report-viewer"],
+  },
+  "email-signature-generator": {
+    slug: "email-signature-generator",
+    category: "web",
+    icon: "mail",
+    tags: [
+      "email signature generator",
+      "email footer",
+      "HTML signature",
+      "Gmail signature",
+      "Outlook signature",
+      "email signature template",
+      "contact details",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ توقيع البريد الإلكتروني",
+        description:
+          "أنشئ توقيعًا احترافيًا لبريدك الإلكتروني يتضمّن اسمك ومسمّاك الوظيفي وروابط التواصل معك. عاين التوقيع وانسخه إلى Gmail أو Outlook، أو انسخ كود HTML.",
+      },
+      de: {
+        name: "E-Mail-Signatur-Generator",
+        description:
+          "Erstelle eine professionelle E-Mail-Signatur mit Namen, Position und verlinkten Kontaktdaten. Prüfe die Vorschau und kopiere die formatierte Signatur für Gmail oder Outlook. Auch der HTML-Quellcode lässt sich kopieren.",
+      },
+      en: {
+        name: "Email Signature Generator",
+        description:
+          "Create a professional email signature with your name, role and contact links. Preview it, copy it into Gmail or Outlook, or copy the HTML code.",
+      },
+      es: {
+        name: "Generador de firmas de correo electrónico",
+        description:
+          "Crea una firma de correo profesional con tu nombre, cargo y enlaces de contacto. Revisa la vista previa y copia la firma con formato para Gmail u Outlook o el código HTML.",
+      },
+      fr: {
+        name: "Générateur de signature d’e-mail",
+        description:
+          "Créez une signature d’e-mail professionnelle avec votre nom, votre poste et vos coordonnées cliquables. Vérifiez l’aperçu et copiez la signature dans Gmail ou Outlook. Vous pouvez aussi copier le code HTML.",
+      },
+      he: {
+        name: "מחולל חתימות למייל",
+        description:
+          "צרו חתימה מקצועית למייל עם שם, תפקיד וקישורים ליצירת קשר. בדקו את התצוגה המקדימה והעתיקו את החתימה המעוצבת ל־Gmail או ל־Outlook. אפשר גם להעתיק את קוד ה־HTML.",
+      },
+      hi: {
+        name: "ईमेल हस्ताक्षर जनरेटर",
+        description:
+          "अपने नाम, पद और संपर्क लिंक के साथ पेशेवर ईमेल हस्ताक्षर बनाएँ। प्रीव्यू देखें और हस्ताक्षर कॉपी करके Gmail या Outlook में पेस्ट करें। आप HTML कोड भी कॉपी कर सकते हैं।",
+      },
+      id: {
+        name: "Pembuat Tanda Tangan Email",
+        description:
+          "Buat tanda tangan email profesional dengan nama, jabatan, dan tautan kontak. Pratinjau dan salin tanda tangan ke Gmail atau Outlook. Anda juga bisa menyalin kode HTML-nya.",
+      },
+      it: {
+        name: "Generatore di firme email",
+        description:
+          "Crea una firma email professionale con nome, ruolo e link ai tuoi recapiti. Controlla l’anteprima, poi copia la firma in Gmail o Outlook oppure copia il codice HTML.",
+      },
+      ja: {
+        name: "メール署名作成ツール",
+        description:
+          "氏名や役職、連絡先のリンクを入れたビジネスメール用の署名を作成できます。プレビューで確認してから、書式付きの署名をGmailやOutlookに貼り付けたり、HTMLコードをコピーしたりできます。",
+      },
+      ko: {
+        name: "이메일 서명 생성기",
+        description:
+          "이름, 직함, 연락처 링크를 넣어 업무용 이메일 서명을 만드세요. 미리보기에서 확인한 뒤 서식을 유지한 채 복사해 Gmail이나 Outlook에 붙여넣거나 HTML 소스 코드를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Tandatangan E-mel",
+        description:
+          "Cipta tandatangan e-mel profesional dengan nama, jawatan dan pautan untuk menghubungi anda. Lihat pratonton, kemudian salin tandatangan ke Gmail atau Outlook atau salin kod HTML.",
+      },
+      nl: {
+        name: "E-mailhandtekening maken",
+        description:
+          "Maak een professionele e-mailhandtekening met je naam, functie en klikbare contactgegevens. Bekijk het voorbeeld en kopieer de handtekening voor Gmail of Outlook. Je kunt ook de HTML-code kopiëren.",
+      },
+      no: {
+        name: "Lag en e-postsignatur",
+        description:
+          "Lag en profesjonell e-postsignatur med navn, stillingstittel og kontaktlenker. Forhåndsvis signaturen og kopier den til Gmail eller Outlook, eller kopier HTML-koden.",
+      },
+      pl: {
+        name: "Generator podpisu e-mail",
+        description:
+          "Utwórz profesjonalną stopkę e-mail z imieniem, nazwiskiem, stanowiskiem i linkami kontaktowymi. Sprawdź podgląd i skopiuj sformatowany podpis do Gmaila lub Outlooka albo skopiuj jego kod HTML.",
+      },
+      pt: {
+        name: "Gerador de assinatura de e-mail",
+        description:
+          "Crie uma assinatura de e-mail profissional com nome, cargo e links de contato. Confira a prévia e copie a assinatura formatada para o Gmail ou Outlook. Você também pode copiar o código HTML.",
+      },
+      ru: {
+        name: "Генератор подписи для электронной почты",
+        description:
+          "Создайте подпись для деловых писем с именем, должностью и ссылками для связи. Проверьте, как она выглядит, и скопируйте готовую подпись для Gmail или Outlook либо её HTML-код.",
+      },
+      sv: {
+        name: "Skapa en e-postsignatur",
+        description:
+          "Skapa en professionell e-postsignatur med namn, yrkestitel och klickbara kontaktuppgifter. Förhandsgranska signaturen och kopiera den till Gmail eller Outlook. Du kan också kopiera HTML-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลายเซ็นอีเมล",
+        description:
+          "สร้างลายเซ็นอีเมลสำหรับงานพร้อมชื่อ ตำแหน่ง และลิงก์ติดต่อ ดูตัวอย่างแล้วคัดลอกลายเซ็นพร้อมรูปแบบไปวางใน Gmail หรือ Outlook หรือคัดลอกโค้ด HTML",
+      },
+      tr: {
+        name: "E-posta İmzası Oluşturucu",
+        description:
+          "Adınız, unvanınız ve iletişim bağlantılarınızla profesyonel bir e-posta imzası oluşturun. İmzanızı önizleyip Gmail veya Outlook’a yapıştırın ya da HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo chữ ký email",
+        description:
+          "Tạo chữ ký email chuyên nghiệp với tên, chức danh và đường dẫn đến các kênh liên lạc. Xem trước rồi sao chép chữ ký để dán vào Gmail hoặc Outlook. Bạn cũng có thể sao chép mã HTML.",
+      },
+      "zh-CN": {
+        name: "邮件签名生成器",
+        description:
+          "用姓名、职位和联系方式链接制作专业的邮件签名。预览后，可将带格式的签名复制到 Gmail 或 Outlook，也可复制 HTML 源代码。",
+      },
+      "zh-TW": {
+        name: "電子郵件簽名檔產生器",
+        description:
+          "輸入姓名、職稱和聯絡連結，製作專業的電子郵件簽名檔。預覽後可複製帶有格式的簽名檔並貼到 Gmail 或 Outlook，也可複製 HTML 原始碼。",
+      },
+    },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: [
+      "mailto-link-generator",
+      "vcard-generator",
+      "business-card-maker",
+      "online-signature-maker",
+    ],
   },
   "email-to-pdf-converter": {
     slug: "email-to-pdf-converter",

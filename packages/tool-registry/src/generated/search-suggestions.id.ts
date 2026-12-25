@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Pembuat Tanda Tangan Email",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "Konverter Email ke PDF",
     slug: "email-to-pdf-converter",

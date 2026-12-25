@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "เครื่องมือสร้างลายเซ็นอีเมล",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลงอีเมลเป็น PDF",
     slug: "email-to-pdf-converter",

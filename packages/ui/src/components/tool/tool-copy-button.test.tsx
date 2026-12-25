@@ -180,3 +180,36 @@ describe("ToolCopyButton", () => {
     expect(screen.getByRole("button", { name: "Copy" })).toBeTruthy()
   })
 })
+
+test.each(["static", "dynamic"])(
+  "copies %s HTML alongside plain text",
+  async (mode) => {
+    const write = vi.fn()
+    const html = vi.fn(() => "<b>Hello</b>")
+    vi.stubGlobal("navigator", { clipboard: { write } })
+    vi.stubGlobal(
+      "ClipboardItem",
+      class {
+        constructor(public data: Record<string, Blob>) {}
+      }
+    )
+    try {
+      render(
+        <ToolCopyButton
+          value="Hello"
+          html={mode === "dynamic" ? html : "<b>Hello</b>"}
+          copyLabel="Copy"
+          copiedLabel="Copied"
+        />
+      )
+      expect(html).not.toHaveBeenCalled()
+      fireEvent.click(screen.getByText("Copy"))
+      await screen.findByText("Copied")
+      const { data } = write.mock.calls[0]![0][0]
+      expect(await data["text/html"].text()).toBe("<b>Hello</b>")
+      expect(await data["text/plain"].text()).toBe("Hello")
+    } finally {
+      vi.unstubAllGlobals()
+    }
+  }
+)
