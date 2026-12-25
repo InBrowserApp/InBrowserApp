@@ -1328,6 +1328,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "time",
+    name: "Discord Zaman Damgası Oluşturucu",
+    slug: "discord-timestamp-generator",
+  },
+  {
     category: "finance",
     name: "İndirim Hesaplayıcı",
     slug: "discount-calculator",

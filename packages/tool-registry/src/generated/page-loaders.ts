@@ -340,6 +340,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "dimensional-weight-calculator": () =>
     import("@tool/dimensional-weight-calculator/page"),
+  "discord-timestamp-generator": () =>
+    import("@tool/discord-timestamp-generator/page"),
   "discount-calculator": () => import("@tool/discount-calculator/page"),
   "distance-and-midpoint-calculator": () =>
     import("@tool/distance-and-midpoint-calculator/page"),

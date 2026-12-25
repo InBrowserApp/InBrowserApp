@@ -1,0 +1,16 @@
+{
+  "when": "Tanggal dan waktu acara",
+  "zone": "Zona waktu acara",
+  "searchZone": "Cari kota atau zona waktu",
+  "noZones": "Zona waktu tidak ditemukan",
+  "addZone": "Tambah zona waktu",
+  "now": "Sekarang",
+  "invalid": "Masukkan tanggal dan waktu lengkap dari tahun 1970 hingga 9999.",
+  "gap": "Waktu ini dilewati saat perubahan jam. Pilih waktu lain.",
+  "repeat": "Waktu ini terjadi dua kali. Pilih offset UTC.",
+  "preview": "Pratinjau di zona waktu Anda",
+  "tag": "Tag Discord",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

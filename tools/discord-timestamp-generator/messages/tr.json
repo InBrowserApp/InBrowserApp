@@ -1,0 +1,16 @@
+{
+  "when": "Etkinlik tarihi ve saati",
+  "zone": "Etkinliğin saat dilimi",
+  "searchZone": "Şehir veya saat dilimi ara",
+  "noZones": "Eşleşen saat dilimi yok",
+  "addZone": "Saat dilimi ekle",
+  "now": "Şimdi",
+  "invalid": "1970 ile 9999 arasında tam bir tarih ve saat girin.",
+  "gap": "Saat değişikliği nedeniyle bu saat atlanıyor. Başka bir saat seçin.",
+  "repeat": "Bu saat iki kez yaşanıyor. UTC farkını seçin.",
+  "preview": "Saat diliminizde önizleme",
+  "tag": "Discord etiketi",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

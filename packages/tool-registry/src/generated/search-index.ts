@@ -34485,6 +34485,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "discord-timestamp-generator",
+    category: "time",
+    icon: "messages-square",
+    tags: [
+      "Discord timestamp generator",
+      "Discord time format",
+      "relative timestamp",
+      "Unix seconds",
+      "event countdown",
+      "Discord markup",
+      "time zones",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد طوابع Discord الزمنية",
+        description:
+          "اختر التاريخ والوقت والمنطقة الزمنية. عاين تنسيقات Discord التسعة وانسخ وسمًا لإعلان حدث أو موعد نهائي أو عد تنازلي.",
+      },
+      de: {
+        name: "Discord-Zeitstempel-Generator",
+        description:
+          "Wähle Datum, Uhrzeit und Zeitzone. Sieh dir alle neun Discord-Zeitformate an und kopiere einen Tag für eine Ankündigung, Frist oder einen Countdown.",
+      },
+      en: {
+        name: "Discord Timestamp Generator",
+        description:
+          "Pick a date, time and time zone. Preview all nine Discord timestamp formats and copy a tag for an event announcement, deadline or live countdown.",
+      },
+      es: {
+        name: "Generador de marcas de tiempo de Discord",
+        description:
+          "Elige una fecha, hora y zona horaria. Previsualiza los nueve formatos de Discord y copia una etiqueta para un anuncio, plazo o cuenta atrás.",
+      },
+      fr: {
+        name: "Générateur de timestamps Discord",
+        description:
+          "Choisissez une date, une heure et un fuseau horaire. Prévisualisez les neuf formats Discord et copiez une balise pour une annonce, une échéance ou un compte à rebours.",
+      },
+      he: {
+        name: "מחולל חותמות זמן ל-Discord",
+        description:
+          "בחרו תאריך, שעה ואזור זמן. צפו בתשע תבניות הזמן של Discord והעתיקו תג להכרזה על אירוע, מועד אחרון או ספירה לאחור.",
+      },
+      hi: {
+        name: "Discord टाइमस्टैम्प जनरेटर",
+        description:
+          "तारीख, समय और समय क्षेत्र चुनें। Discord के नौ टाइमस्टैम्प प्रारूप देखें और इवेंट की घोषणा, अंतिम समय या लाइव उलटी गिनती के लिए टैग कॉपी करें।",
+      },
+      id: {
+        name: "Generator Stempel Waktu Discord",
+        description:
+          "Pilih tanggal, waktu, dan zona waktu. Pratinjau sembilan format stempel waktu Discord dan salin tag untuk pengumuman acara, tenggat, atau hitung mundur langsung.",
+      },
+      it: {
+        name: "Generatore di timestamp Discord",
+        description:
+          "Scegli data, ora e fuso orario. Visualizza in anteprima i nove formati Discord e copia un tag per un annuncio, una scadenza o un conto alla rovescia.",
+      },
+      ja: {
+        name: "Discord タイムスタンプ生成",
+        description:
+          "日付、時刻、タイムゾーンを選び、9 種類の Discord タイムスタンプをプレビュー。イベント告知や締め切り、カウントダウン用のタグをコピーできます。",
+      },
+      ko: {
+        name: "Discord 타임스탬프 생성기",
+        description:
+          "날짜, 시간, 시간대를 선택해 Discord 타임스탬프 형식 9가지를 미리 보고 이벤트 공지, 마감일 또는 실시간 카운트다운에 쓸 태그를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Cap Masa Discord",
+        description:
+          "Pilih tarikh, masa dan zon waktu. Pratonton sembilan format cap masa Discord dan salin tag untuk pengumuman acara, tarikh akhir atau kira detik langsung.",
+      },
+      nl: {
+        name: "Discord-tijdstempelgenerator",
+        description:
+          "Kies een datum, tijd en tijdzone. Bekijk alle negen Discord-formaten en kopieer een tag voor een aankondiging, deadline of aftelling.",
+      },
+      no: {
+        name: "Discord-tidsstempelgenerator",
+        description:
+          "Velg dato, klokkeslett og tidssone. Forhåndsvis alle ni Discord-formater og kopier en tagg til en kunngjøring, frist eller nedtelling.",
+      },
+      pl: {
+        name: "Generator czasu Discord",
+        description:
+          "Wybierz datę, godzinę i strefę czasową. Sprawdź dziewięć formatów Discorda i skopiuj znacznik do ogłoszenia, terminu lub odliczania.",
+      },
+      pt: {
+        name: "Gerador de timestamps do Discord",
+        description:
+          "Escolha uma data, hora e fuso horário. Pré-visualize os nove formatos do Discord e copie uma tag para um anúncio, prazo ou contagem decrescente.",
+      },
+      ru: {
+        name: "Генератор времени Discord",
+        description:
+          "Выберите дату, время и часовой пояс. Просмотрите все девять форматов Discord и скопируйте тег для объявления, срока или обратного отсчёта.",
+      },
+      sv: {
+        name: "Discord-tidsstämpelgenerator",
+        description:
+          "Välj datum, tid och tidszon. Förhandsgranska alla nio Discord-format och kopiera en tagg för en annonsering, tidsfrist eller nedräkning.",
+      },
+      th: {
+        name: "สร้างเวลา Discord",
+        description:
+          "เลือกวันที่ เวลา และเขตเวลา ดูตัวอย่างรูปแบบเวลา Discord ทั้งเก้าแบบ แล้วคัดลอกแท็กสำหรับประกาศกิจกรรม กำหนดส่ง หรือการนับถอยหลัง",
+      },
+      tr: {
+        name: "Discord Zaman Damgası Oluşturucu",
+        description:
+          "Tarih, saat ve saat dilimi seçin. Dokuz Discord biçimini önizleyin ve etkinlik duyurusu, son tarih veya geri sayım için bir etiket kopyalayın.",
+      },
+      vi: {
+        name: "Tạo dấu thời gian Discord",
+        description:
+          "Chọn ngày, giờ và múi giờ. Xem trước chín định dạng dấu thời gian Discord và sao chép thẻ cho thông báo sự kiện, hạn chót hoặc đếm ngược trực tiếp.",
+      },
+      "zh-CN": {
+        name: "Discord 时间戳生成器",
+        description:
+          "选择日期、时间和时区，预览九种 Discord 时间戳格式，并复制标签用于活动公告、截止日期或实时倒计时。",
+      },
+      "zh-TW": {
+        name: "Discord 時間戳產生器",
+        description:
+          "選擇日期、時間和時區，預覽九種 Discord 時間戳格式，複製標籤用於活動公告、截止日期或即時倒數。",
+      },
+    },
+  },
+  {
     slug: "discount-calculator",
     category: "finance",
     secondaryCategories: ["math"],

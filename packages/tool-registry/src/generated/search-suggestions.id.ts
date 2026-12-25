@@ -1328,6 +1328,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "time",
+    name: "Generator Stempel Waktu Discord",
+    slug: "discord-timestamp-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Diskon",
     slug: "discount-calculator",

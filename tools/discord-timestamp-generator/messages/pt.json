@@ -1,0 +1,16 @@
+{
+  "when": "Data e hora do evento",
+  "zone": "Fuso horário do evento",
+  "searchZone": "Pesquisar cidades ou fusos horários",
+  "noZones": "Nenhum fuso horário encontrado",
+  "addZone": "Adicionar fuso horário",
+  "now": "Agora",
+  "invalid": "Introduza uma data e hora completas entre 1970 e 9999.",
+  "gap": "Esta hora é saltada numa mudança de hora. Escolha outra.",
+  "repeat": "Esta hora ocorre duas vezes. Escolha o desvio UTC.",
+  "preview": "Pré-visualização no seu fuso",
+  "tag": "Tag do Discord",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

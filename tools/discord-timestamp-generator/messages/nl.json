@@ -1,0 +1,16 @@
+{
+  "when": "Datum en tijd van het evenement",
+  "zone": "Tijdzone van het evenement",
+  "searchZone": "Zoek steden of tijdzones",
+  "noZones": "Geen tijdzones gevonden",
+  "addZone": "Tijdzone toevoegen",
+  "now": "Nu",
+  "invalid": "Vul een volledige datum en tijd in tussen 1970 en 9999.",
+  "gap": "Deze tijd wordt overgeslagen bij een klokverzetting. Kies een andere tijd.",
+  "repeat": "Deze tijd komt twee keer voor. Kies de UTC-offset.",
+  "preview": "Voorbeeld in je tijdzone",
+  "tag": "Discord-tag",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
