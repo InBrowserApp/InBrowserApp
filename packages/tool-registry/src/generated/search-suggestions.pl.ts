@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator rentowności obligacji",
+    slug: "bond-yield-calculator",
+  },
+  {
     category: "geo",
     name: "Generator profilu otworu wiertniczego",
     slug: "borehole-log-generator",

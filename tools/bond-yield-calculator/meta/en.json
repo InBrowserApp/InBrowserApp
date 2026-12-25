@@ -1,0 +1,4 @@
+{
+  "name": "Bond Yield Calculator",
+  "description": "Calculate yield to maturity (YTM), current yield and coupon payments from a bond’s price, face value and remaining term. Compare fixed-rate and zero-coupon bonds."
+}

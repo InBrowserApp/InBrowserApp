@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolo del rendimento delle obbligazioni",
+    slug: "bond-yield-calculator",
+  },
+  {
     category: "geo",
     name: "Generatore di stratigrafie di sondaggio",
     slug: "borehole-log-generator",

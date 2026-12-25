@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de rentabilidad de bonos",
+    slug: "bond-yield-calculator",
+  },
+  {
     category: "geo",
     name: "Generador de columnas de sondeo",
     slug: "borehole-log-generator",

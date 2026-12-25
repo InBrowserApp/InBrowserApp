@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "finance",
+    name: "債券殖利率計算機",
+    slug: "bond-yield-calculator",
+  },
+  {
     category: "geo",
     name: "鑽孔柱狀圖產生器",
     slug: "borehole-log-generator",

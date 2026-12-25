@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator rentowności obligacji",
+  "description": "Oblicz rentowność do wykupu (YTM), rentowność bieżącą i wysokość kuponu na podstawie ceny, nominału i czasu do wykupu. Porównaj obligacje stałokuponowe i zerokuponowe."
+}

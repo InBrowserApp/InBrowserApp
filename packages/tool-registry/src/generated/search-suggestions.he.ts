@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון תשואת אג״ח",
+    slug: "bond-yield-calculator",
+  },
+  {
     category: "geo",
     name: "מחולל תרשימי קידוח",
     slug: "borehole-log-generator",

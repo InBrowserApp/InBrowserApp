@@ -15253,6 +15253,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bond-yield-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "bond calculator",
+      "yield to maturity",
+      "YTM",
+      "bond yield",
+      "current yield",
+      "coupon rate",
+      "fixed income",
+      "zero coupon",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عائد السندات",
+        description:
+          "احسب العائد حتى الاستحقاق (YTM) والعائد الحالي ودفعات الكوبون من سعر السند وقيمته الاسمية والمدة المتبقية. قارن بين السندات ذات الكوبون الثابت والسندات صفرية الكوبون.",
+      },
+      de: {
+        name: "Anleiherechner für die Rendite bis zur Fälligkeit",
+        description:
+          "Berechnen Sie die Rendite bis zur Fälligkeit (YTM), die laufende Verzinsung und die Kuponzahlungen für Festzinsanleihen und Nullkuponanleihen.",
+      },
+      en: {
+        name: "Bond Yield Calculator",
+        description:
+          "Calculate yield to maturity (YTM), current yield and coupon payments from a bond’s price, face value and remaining term. Compare fixed-rate and zero-coupon bonds.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad de bonos",
+        description:
+          "Calcula el rendimiento al vencimiento (YTM), el rendimiento corriente y los cupones de un bono. Compara bonos a tipo fijo y bonos cupón cero.",
+      },
+      fr: {
+        name: "Calculateur de rendement obligataire",
+        description:
+          "Calculez le rendement à l’échéance (YTM), le rendement courant et les coupons d’une obligation. Comparez les obligations à taux fixe et à coupon zéro.",
+      },
+      he: {
+        name: "מחשבון תשואת אג״ח",
+        description:
+          "חשבו תשואה לפדיון (YTM), תשואה שוטפת ותשלומי קופון לפי מחיר האג״ח, הערך הנקוב והזמן שנותר לפדיון. השוו בין אג״ח בריבית קבועה לאג״ח ללא קופון.",
+      },
+      hi: {
+        name: "बॉन्ड यील्ड कैलकुलेटर",
+        description:
+          "बॉन्ड की खरीद कीमत, अंकित मूल्य, कूपन दर और बची हुई अवधि से यील्ड टू मैच्योरिटी (YTM), करंट यील्ड और हर किस्त का ब्याज निकालें। तय ब्याज दर और ज़ीरो कूपन वाले बॉन्ड की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Yield Obligasi",
+        description:
+          "Hitung yield to maturity (YTM), current yield, dan kupon dari harga beli, nilai nominal, dan sisa tenor. Bandingkan obligasi berbunga tetap dan tanpa kupon.",
+      },
+      it: {
+        name: "Calcolo del rendimento delle obbligazioni",
+        description:
+          "Calcola il rendimento a scadenza (YTM), il rendimento immediato e le cedole di un’obbligazione. Confronta titoli a tasso fisso e zero coupon.",
+      },
+      ja: {
+        name: "債券利回り計算ツール",
+        description:
+          "購入価格、額面金額、表面利率、残存期間から複利最終利回り（YTM）、直接利回り、利子の受取額を計算。固定利付債とゼロクーポン債を比較できます。",
+      },
+      ko: {
+        name: "채권 수익률 계산기",
+        description:
+          "매입 가격, 액면가, 표면금리, 잔존 만기로 만기수익률(YTM), 경상수익률과 회당 이자를 계산하고 고정금리채와 무이표채를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Bon",
+        description:
+          "Kira hasil hingga matang (YTM), hasil semasa dan bayaran kupon daripada harga belian, nilai muka dan baki tempoh. Bandingkan bon kadar tetap dan bon kupon sifar.",
+      },
+      nl: {
+        name: "Obligatierendement berekenen",
+        description:
+          "Bereken het rendement tot de vervaldatum (YTM), het couponrendement en de rentebetalingen van obligaties met een vaste rente of zonder coupon.",
+      },
+      no: {
+        name: "Beregn avkastning på obligasjoner",
+        description:
+          "Beregn avkastning til forfall (YTM), direkteavkastning og kupongutbetalinger. Sammenlign obligasjoner med fast rente og nullkupongobligasjoner.",
+      },
+      pl: {
+        name: "Kalkulator rentowności obligacji",
+        description:
+          "Oblicz rentowność do wykupu (YTM), rentowność bieżącą i wysokość kuponu na podstawie ceny, nominału i czasu do wykupu. Porównaj obligacje stałokuponowe i zerokuponowe.",
+      },
+      pt: {
+        name: "Calculadora de rendimento de títulos",
+        description:
+          "Calcule o rendimento até o vencimento (YTM), o rendimento corrente e os cupons de um título. Compare títulos de taxa fixa e de cupom zero.",
+      },
+      ru: {
+        name: "Калькулятор доходности облигаций",
+        description:
+          "Рассчитайте доходность к погашению (YTM), текущую доходность и купонные выплаты по цене покупки, номиналу и сроку до погашения. Сравните облигации с постоянным купоном и бескупонные облигации.",
+      },
+      sv: {
+        name: "Beräkna avkastning på obligationer",
+        description:
+          "Beräkna avkastning till förfall (YTM), direktavkastning och kupongbetalningar. Jämför obligationer med fast ränta och nollkupongobligationer.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
+        description:
+          "คำนวณอัตราผลตอบแทนเมื่อถือจนครบกำหนด (YTM) ผลตอบแทนปัจจุบัน และดอกเบี้ยต่องวดจากราคาซื้อ มูลค่าที่ตราไว้ และอายุคงเหลือ เปรียบเทียบตราสารดอกเบี้ยคงที่กับตราสารที่ไม่จ่ายดอกเบี้ย",
+      },
+      tr: {
+        name: "Tahvil Getirisi Hesaplama",
+        description:
+          "Tahvilin alış fiyatı, nominal değeri ve kalan vadesiyle vadeye kadar getiriyi (YTM), cari getiriyi ve kupon ödemelerini hesaplayın. Sabit kuponlu ve kuponsuz tahvilleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính lợi suất trái phiếu",
+        description:
+          "Tính lợi suất đáo hạn (YTM), lợi suất hiện hành và tiền lãi mỗi kỳ từ giá mua, mệnh giá và kỳ hạn còn lại. So sánh trái phiếu lãi suất cố định và trái phiếu không trả lãi định kỳ.",
+      },
+      "zh-CN": {
+        name: "债券收益率计算器",
+        description:
+          "根据买入价、面值、票面利率和剩余期限，计算债券到期收益率（YTM）、当期收益率和每期利息，比较固定利率债券与零息债券。",
+      },
+      "zh-TW": {
+        name: "債券殖利率計算機",
+        description:
+          "輸入買入價格、面額、票面利率與剩餘年限，試算債券到期殖利率（YTM）、當期殖利率與每期利息，比較固定利率債券與零息債券。",
+      },
+    },
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",

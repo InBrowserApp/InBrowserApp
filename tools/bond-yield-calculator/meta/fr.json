@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de rendement obligataire",
+  "description": "Calculez le rendement à l’échéance (YTM), le rendement courant et les coupons d’une obligation. Comparez les obligations à taux fixe et à coupon zéro."
+}

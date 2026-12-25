@@ -1,0 +1,4 @@
+{
+  "name": "Beregn avkastning på obligasjoner",
+  "description": "Beregn avkastning til forfall (YTM), direkteavkastning og kupongutbetalinger. Sammenlign obligasjoner med fast rente og nullkupongobligasjoner."
+}

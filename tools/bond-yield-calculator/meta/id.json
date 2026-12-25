@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Yield Obligasi",
+  "description": "Hitung yield to maturity (YTM), current yield, dan kupon dari harga beli, nilai nominal, dan sisa tenor. Bandingkan obligasi berbunga tetap dan tanpa kupon."
+}
