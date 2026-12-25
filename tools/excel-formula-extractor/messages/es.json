@@ -21,5 +21,6 @@
   "copy": "Copiar fórmula",
   "copied": "Copiado",
   "copyFailed": "No se pudo copiar",
-  "download": "Descargar CSV"
+  "download": "Descargar CSV",
+  "limit": "Este libro es demasiado grande. Prueba un archivo más pequeño o divídelo en libros separados."
 }

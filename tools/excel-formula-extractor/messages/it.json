@@ -21,5 +21,6 @@
   "copy": "Copia formula",
   "copied": "Copiato",
   "copyFailed": "Copia non riuscita",
-  "download": "Scarica CSV"
+  "download": "Scarica CSV",
+  "limit": "La cartella è troppo grande. Prova un file più piccolo o dividila in cartelle separate."
 }

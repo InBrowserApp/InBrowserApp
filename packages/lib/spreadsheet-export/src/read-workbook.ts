@@ -35,14 +35,18 @@ function dataRange(sheet: WorkSheet): string {
 
 export async function readWorkbookFile(
   file: File,
-  preserveFormulaText = false
+  preserveFormulaText = false,
+  maxExpandedBytes = Infinity
 ) {
   const data = new Uint8Array(await file.arrayBuffer())
   if (data[0] === 0xd0 && data[1] === 0xcf) throw new Error("protected")
   if (data[0] !== 0x50 || data[1] !== 0x4b) throw new Error("invalid")
   const entries = new Set<string>()
+  let expanded = 0
   unzipSync(data, {
     filter: (entry) => {
+      expanded += entry.originalSize
+      if (expanded > maxExpandedBytes) throw new Error("resource")
       entries.add(entry.name)
       return false
     },

@@ -12,7 +12,7 @@ import type { Formula } from "./read"
 import type { Messages } from "./types"
 
 type Props = { lang: string; messages: Messages }
-type Reply = Formula[] | "failed"
+type Reply = Formula[] | "failed" | "limit"
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
 export default function Client({ lang, messages: m }: Props) {
   const [name, setName] = useState("")
@@ -59,9 +59,9 @@ export default function Client({ lang, messages: m }: Props) {
               {m.cancel}
             </Button>
           </div>
-        ) : reply === "failed" ? (
+        ) : typeof reply === "string" ? (
           <p role="alert" className="text-sm text-destructive">
-            {m.failed}
+            {m[reply]}
           </p>
         ) : reply.length ? (
           <List name={name} rows={reply} lang={lang} messages={m} />
@@ -149,6 +149,7 @@ function List({
         )}
         <Input
           type="search"
+          dir="auto"
           aria-label={m.search}
           placeholder={m.search}
           className="h-11 sm:flex-1"

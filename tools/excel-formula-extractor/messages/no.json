@@ -6,6 +6,7 @@
   "hint": "Inkluderer skjulte regneark. Lagrede resultater kan være utdaterte. Formler kjøres aldri.",
   "busy": "Leser formler…",
   "cancel": "Avbryt",
+  "limit": "Arbeidsboken er for stor. Prøv en mindre fil eller del den i separate arbeidsbøker.",
   "failed": "Kunne ikke lese arbeidsboken. Velg en ukryptert XLSX- eller XLSM-fil.",
   "empty": "Ingen celleformler funnet i arbeidsboken.",
   "search": "Søk i formler eller celleadresser",

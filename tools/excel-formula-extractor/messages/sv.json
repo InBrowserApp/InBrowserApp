@@ -6,6 +6,7 @@
   "hint": "Inkluderar dolda kalkylblad. Sparade resultat kan vara inaktuella. Formler körs aldrig.",
   "busy": "Läser formler…",
   "cancel": "Avbryt",
+  "limit": "Arbetsboken är för stor. Prova en mindre fil eller dela upp den i separata arbetsböcker.",
   "failed": "Arbetsboken kunde inte läsas. Välj en okrypterad XLSX- eller XLSM-fil.",
   "empty": "Inga cellformler hittades i arbetsboken.",
   "search": "Sök formler eller celladresser",

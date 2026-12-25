@@ -53,7 +53,7 @@ test("extracts sparse cell formulas, formatted results and errors without evalua
     },
     { sheet: "Rates", address: "A1", formula: "=A2:A5", result: "#SPILL!" },
   ])
-  expect(readWorkbookFile).toHaveBeenCalledWith(file, true)
+  expect(readWorkbookFile).toHaveBeenCalledWith(file, true, 128 * 1024 ** 2)
 })
 test("reports incomplete workbooks instead of returning a partial list", async () => {
   vi.mocked(readWorkbookFile).mockResolvedValueOnce({
@@ -61,4 +61,12 @@ test("reports incomplete workbooks instead of returning a partial list", async (
     Sheets: {},
   })
   expect(await run()).toBe("failed")
+})
+
+test("declines an oversized report instead of exporting a truncated list", async () => {
+  vi.mocked(readWorkbookFile).mockResolvedValueOnce({
+    SheetNames: ["Large"],
+    Sheets: { Large: { A1: { t: "s", f: "A2", v: "x".repeat(8_000_000) } } },
+  })
+  expect(await run()).toBe("limit")
 })

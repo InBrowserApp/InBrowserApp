@@ -21,5 +21,6 @@
   "copy": "Formülü kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalama başarısız",
-  "download": "CSV indir"
+  "download": "CSV indir",
+  "limit": "Bu çalışma kitabı çok büyük. Daha küçük bir dosya deneyin veya ayrı çalışma kitaplarına bölün."
 }

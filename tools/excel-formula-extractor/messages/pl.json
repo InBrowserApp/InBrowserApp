@@ -6,6 +6,7 @@
   "hint": "Uwzględnia ukryte arkusze. Zapisane wyniki mogą być nieaktualne. Formuły nigdy nie są uruchamiane.",
   "busy": "Odczytywanie formuł…",
   "cancel": "Anuluj",
+  "limit": "Ten skoroszyt jest zbyt duży. Spróbuj mniejszego pliku lub podziel go na osobne skoroszyty.",
   "failed": "Nie udało się odczytać skoroszytu. Wybierz niezaszyfrowany plik XLSX lub XLSM.",
   "empty": "Nie znaleziono formuł komórek w tym skoroszycie.",
   "search": "Szukaj formuł lub adresów komórek",

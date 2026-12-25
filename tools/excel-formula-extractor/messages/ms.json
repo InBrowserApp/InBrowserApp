@@ -21,5 +21,6 @@
   "copy": "Salin formula",
   "copied": "Disalin",
   "copyFailed": "Gagal menyalin",
-  "download": "Muat turun CSV"
+  "download": "Muat turun CSV",
+  "limit": "Buku kerja ini terlalu besar. Cuba fail lebih kecil atau pisahkannya kepada buku kerja berasingan."
 }

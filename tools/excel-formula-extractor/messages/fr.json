@@ -21,5 +21,6 @@
   "copy": "Copier la formule",
   "copied": "Copié",
   "copyFailed": "Échec de la copie",
-  "download": "Télécharger le CSV"
+  "download": "Télécharger le CSV",
+  "limit": "Ce classeur est trop volumineux. Essayez un fichier plus petit ou divisez-le en plusieurs classeurs."
 }

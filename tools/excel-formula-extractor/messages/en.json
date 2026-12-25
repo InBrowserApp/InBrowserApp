@@ -6,6 +6,7 @@
   "hint": "Includes hidden worksheets. Saved results may be out of date. Formulas are never run.",
   "busy": "Reading formulas…",
   "cancel": "Cancel",
+  "limit": "This workbook is too large. Try a smaller file or split it into separate workbooks.",
   "failed": "Could not read this workbook. Choose an unencrypted XLSX or XLSM file.",
   "empty": "No cell formulas found in this workbook.",
   "search": "Search formulas or cell addresses",

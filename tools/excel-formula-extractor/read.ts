@@ -9,7 +9,9 @@ export type Formula = {
 }
 
 export async function extract(file: File) {
-  const book = await readWorkbookFile(file, true)
+  if (file.size > 32 * 1024 ** 2) throw new Error("resource")
+  const book = await readWorkbookFile(file, true, 128 * 1024 ** 2)
+  let characters = 0
   const rows: Formula[] = []
   for (const sheet of book.SheetNames) {
     const cells = book.Sheets[sheet]
@@ -21,11 +23,15 @@ export async function extract(file: File) {
       if (!cell?.f) continue
       const value =
         cell.t === "e" && cell.w ? cell.w : cellValue(cell, "formatted")
+      const result = value === null ? null : String(value)
+      characters += cell.f.length + (result?.length ?? 0)
+      if (rows.length >= 100_000 || characters > 8_000_000)
+        throw new Error("resource")
       rows.push({
         sheet,
         address,
         formula: "=" + cell.f,
-        result: value === null ? null : String(value),
+        result,
       })
     }
   }

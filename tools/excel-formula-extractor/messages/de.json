@@ -6,6 +6,7 @@
   "hint": "Enthält ausgeblendete Arbeitsblätter. Gespeicherte Ergebnisse können veraltet sein. Formeln werden nie ausgeführt.",
   "busy": "Formeln werden gelesen…",
   "cancel": "Abbrechen",
+  "limit": "Diese Arbeitsmappe ist zu groß. Versuche eine kleinere Datei oder teile sie in separate Arbeitsmappen auf.",
   "failed": "Arbeitsmappe konnte nicht gelesen werden. Wähle eine unverschlüsselte XLSX- oder XLSM-Datei.",
   "empty": "Keine Zellformeln in dieser Arbeitsmappe gefunden.",
   "search": "Formeln oder Zelladressen suchen",

@@ -1578,7 +1578,7 @@ patchedDependencies:
   rtf-viewer@1.3.1: 734830adc8d033bcf48cd7b360822e1850f1818ebbd2c2582a7a52637a3d7f3d
   seek-bzip@2.0.0: e149d5e104a14f51c4209522fe195226c18b17f09e022561462929042e04b4e9
   svg-to-pdfkit@0.1.8: fde2592c0a5c95d5aabe64c24348330175141cca29e89ca97e5368967e34000d
-  xlsx@0.20.3: 5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b
+  xlsx@0.20.3: 43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba
 
 importers:
 
@@ -2727,7 +2727,7 @@ importers:
     dependencies:
       xlsx:
         specifier: file:../../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
 
   packages/lib/spreadsheet-export:
     dependencies:
@@ -2739,7 +2739,7 @@ importers:
         version: 0.8.3
       xlsx:
         specifier: file:../../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
@@ -11743,7 +11743,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -12798,7 +12798,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -12835,7 +12835,7 @@ importers:
         version: 1.16.0
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -13135,7 +13135,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -15685,7 +15685,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       vitest:
         specifier: 'catalog:'
@@ -15722,7 +15722,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -15837,7 +15837,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -20354,7 +20354,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -21995,7 +21995,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -24600,7 +24600,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -26639,7 +26639,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -26764,7 +26764,7 @@ importers:
         version: 6.0.0
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -27023,7 +27023,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -27845,7 +27845,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       vitest:
         specifier: 'catalog:'
@@ -28118,7 +28118,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -38476,7 +38476,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -38516,7 +38516,7 @@ importers:
         version: 6.0.0
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -38559,7 +38559,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       xlsx:
         specifier: file:../../vendor/xlsx-0.20.3.tgz
-        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b)
+        version: file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba)
       xml-js:
         specifier: 'catalog:'
         version: 1.6.11
@@ -60749,7 +60749,7 @@ snapshots:
 
   xdg-basedir@5.1.0: {}
 
-  xlsx@file:vendor/xlsx-0.20.3.tgz(patch_hash=5ced84fa050f3cecda6bac60c51a4fa9d0c7ef188c227bd699aed489a7d0ee7b): {}
+  xlsx@file:vendor/xlsx-0.20.3.tgz(patch_hash=43021b3bcda4ead0d6bdda4b99a8992321ed56e991e6f2fb82ca4643f3205aba): {}
 
   xml-element-string@1.0.0:
     dependencies:
