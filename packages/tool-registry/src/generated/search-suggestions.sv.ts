@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-volume-changer",
   },
   {
+    category: "audio",
+    name: "Skapa en bild av ljudets vågform",
+    slug: "audio-waveform-generator",
+  },
+  {
     category: "finance",
     name: "Billånekalkylator",
     slug: "auto-loan-calculator",
