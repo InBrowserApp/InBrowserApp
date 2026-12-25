@@ -1,0 +1,4 @@
+{
+  "name": "İki Örneklem t Testi Hesaplayıcı",
+  "description": "Welch t testiyle iki bağımsız ortalamayı karşılaştırın. İki yönlü p değeri ve %95 güven aralığı için örneklem büyüklüğü, ortalama ve standart sapmayı girin."
+}

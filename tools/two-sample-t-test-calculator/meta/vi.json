@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính kiểm định t hai mẫu",
+  "description": "So sánh trung bình của hai nhóm độc lập bằng kiểm định t Welch. Nhập cỡ mẫu, trung bình và độ lệch chuẩn mẫu để nhận giá trị p hai phía và khoảng tin cậy 95%."
+}

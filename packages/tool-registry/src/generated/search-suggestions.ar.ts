@@ -5423,6 +5423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tuck-end-box-dieline-generator",
   },
   {
+    category: "math",
+    name: "حاسبة اختبار t لعينتين",
+    slug: "two-sample-t-test-calculator",
+  },
+  {
     category: "text",
     name: "اختبار سرعة الكتابة",
     slug: "typing-speed-test",

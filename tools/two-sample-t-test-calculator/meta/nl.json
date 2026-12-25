@@ -1,0 +1,4 @@
+{
+  "name": "T-toets voor twee steekproeven",
+  "description": "Vergelijk twee onafhankelijke gemiddelden met Welch’s t-toets en krijg een tweezijdige p-waarde en een 95%-betrouwbaarheidsinterval."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de teste t para duas amostras",
+  "description": "Compare duas médias independentes com o teste t de Welch. Insira tamanho, média e desvio padrão para obter valor p bilateral e intervalo de confiança de 95%."
+}

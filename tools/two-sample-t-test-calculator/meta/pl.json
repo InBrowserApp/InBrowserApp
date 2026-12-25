@@ -1,0 +1,4 @@
+{
+  "name": "Test t dla dwóch prób",
+  "description": "Porównaj dwie niezależne średnie testem t Welcha i uzyskaj dwustronną wartość p oraz 95% przedział ufności."
+}
