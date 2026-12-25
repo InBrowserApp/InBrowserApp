@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "कॉमा से अलग की गई सूची का कनवर्टर",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "Excel और CSV फ़ाइलों की तुलना",
     slug: "compare-excel-csv",

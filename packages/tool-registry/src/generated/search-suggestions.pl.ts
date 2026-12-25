@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "Konwerter list rozdzielanych przecinkami",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "Porównywanie plików Excel i CSV",
     slug: "compare-excel-csv",

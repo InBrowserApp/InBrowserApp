@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "Konverter kommaseparerte lister",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "Sammenlign Excel- og CSV-filer",
     slug: "compare-excel-csv",

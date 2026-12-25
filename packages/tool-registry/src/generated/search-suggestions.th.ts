@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "เครื่องมือแปลงรายการคั่นด้วยจุลภาค",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "เปรียบเทียบไฟล์ Excel และ CSV",
     slug: "compare-excel-csv",

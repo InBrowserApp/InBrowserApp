@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de listes séparées par des virgules",
+  "description": "Transformez une colonne en liste de valeurs séparées par des virgules ou passez à un élément par ligne. Convertissez aussi les tabulations, les points-virgules et les barres verticales sans scinder les valeurs entre guillemets, puis copiez le résultat."
+}

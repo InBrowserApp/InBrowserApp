@@ -1,0 +1,4 @@
+{
+  "name": "Comma-Separated List Converter",
+  "description": "Turn a column into a comma-separated list or split a list into lines. Convert tabs, semicolons and pipes, keep quoted values together and copy the result."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kommagescheiden lijst omzetten",
+  "description": "Zet een kolom om in een kommagescheiden lijst of splits een lijst op in regels. Wissel tussen komma’s, tabs, puntkomma’s en verticale strepen. Waarden tussen aanhalingstekens blijven bij elkaar. Kopieer daarna de lijst."
+}

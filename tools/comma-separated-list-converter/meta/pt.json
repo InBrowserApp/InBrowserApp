@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de listas separadas por vírgulas",
+  "description": "Transforme uma coluna em uma lista separada por vírgulas ou divida uma lista em linhas. Use também tabulação, ponto e vírgula ou barra vertical. Copie o resultado sem dividir os itens entre aspas."
+}
