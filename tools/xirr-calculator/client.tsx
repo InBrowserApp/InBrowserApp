@@ -28,7 +28,7 @@ export default function XirrCalculator({
         ? null
         : m[state.kind]
   const id = useId()
-  const first = useRef<HTMLTextAreaElement>(null)
+  const textareaRef = useRef<HTMLTextAreaElement>(null)
   const copy = result
     ? (["rate", ...details] as const)
         .map((k) => m[k] + "\t" + result[k])
@@ -47,7 +47,7 @@ export default function XirrCalculator({
             className="h-auto min-h-11 max-w-full whitespace-normal"
             onClick={() => {
               setInput(empty ? example : "")
-              first.current?.focus()
+              textareaRef.current?.focus()
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
@@ -56,12 +56,12 @@ export default function XirrCalculator({
         </div>
         <Textarea
           id={id}
-          ref={first}
+          ref={textareaRef}
           dir="ltr"
           className="field-sizing-fixed h-44 font-mono text-base leading-7"
           spellCheck={false}
           value={input}
-          placeholder="2025-01-01 -1000"
+          placeholder={example.split("\n")[0]}
           onChange={(e) => setInput(e.target.value)}
           aria-invalid={!!error}
           aria-describedby={id + (error ? "error" : "hint")}

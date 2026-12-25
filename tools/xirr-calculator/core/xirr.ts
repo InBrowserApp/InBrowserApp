@@ -2,30 +2,23 @@ import {
   calendarDayDifference,
   parseISODateInput,
 } from "@workspace/calendar-date"
-import { fixed, moneyFormatter, rounded } from "@workspace/cash-flows"
+import { fixed, moneyFormatter } from "@workspace/cash-flows"
 
 type Payment = { date: Date; amount: bigint }
 
 const maxRate = 10000
 function solve(flows: Payment[], days: number, net: bigint) {
-  // For one 365-day interval the rate is simply net / principal.
-  // Round exact cents directly, including half-way cases.
-  if (flows.length === 2 && days === 365) {
-    const principal = -flows[0]!.amount
-    if (net > BigInt(maxRate) * principal) return Infinity
-    return Number(rounded(net * 1000000n, principal)) / 1000000
-  }
+  // Moving the valuation date multiplies the balance by a positive factor.
+  // Choose the endpoint that keeps all weights <= 1 throughout the search.
+  const anchor = net < 0n ? days : 0
   const terms = flows.map(({ date, amount }) => ({
     amount: Number(amount),
-    day: calendarDayDifference(flows[0]!.date, date),
+    exponent: (anchor - calendarDayDifference(flows[0]!.date, date)) / 365,
   }))
-  // Moving the valuation date multiplies the balance by a positive factor.
-  // Use the endpoint that keeps every weight <= 1, even across centuries.
   function balance(rate: number) {
-    const anchor = rate < 0 ? days : 0
     let value = 0
-    for (const { amount, day } of terms)
-      value += amount * (1 + rate) ** ((anchor - day) / 365)
+    for (const { amount, exponent } of terms)
+      value += amount * (1 + rate) ** exponent
     return value
   }
 
@@ -38,7 +31,25 @@ function solve(flows: Payment[], days: number, net: bigint) {
     if (balance(mid) > 0) low = mid
     else high = mid
   }
-  return (low + high) / 2
+  const rate = (low + high) / 2
+  if (!terms.every((t) => Number.isInteger(t.exponent))) return rate
+
+  // For whole 365-day intervals the rounding midpoint has an exact
+  // rational balance. Carry it forward in cents to resolve ties.
+  const floor = Math.floor(rate * 1000000)
+  const base = 2000000n
+  const factor = base + BigInt(2 * floor + 1)
+  let value = 0n,
+    denominator = 1n
+  let previous = flows[0]!.date
+  for (const { date, amount } of flows) {
+    const years = BigInt(calendarDayDifference(previous, date) / 365)
+    denominator *= base ** years
+    value = value * factor ** years + amount * denominator
+    previous = date
+  }
+  const up = value > 0n || (value === 0n && net > 0n)
+  return (up ? floor + 1 : floor) / 1000000
 }
 
 function annualRate(flows: Payment[], days: number, net: bigint, lang: string) {
@@ -59,10 +70,10 @@ function annualRate(flows: Payment[], days: number, net: bigint, lang: string) {
 }
 
 export function calculate(input: string, lang: string) {
+  if (input.length > 20000) return { kind: "limit" } as const
   if (!input.trim()) return { kind: "empty" } as const
   const lines = input.trimEnd().split(/\r\n?|\n/)
-  if (input.length > 20000 || lines.length > 500)
-    return { kind: "limit" } as const
+  if (lines.length > 500) return { kind: "limit" } as const
   const byDay = new Map<number, Payment>()
   let paid = 0n,
     received = 0n
@@ -85,7 +96,7 @@ export function calculate(input: string, lang: string) {
   const firstReceipt = flows.findIndex((f) => f.amount > 0n)
   if (firstReceipt < 0 || !flows.some((f) => f.amount < 0n))
     return { kind: "missing" } as const
-  if (flows.slice(firstReceipt).some((f) => f.amount < 0n))
+  if (flows.some((f, i) => i > firstReceipt && f.amount < 0n))
     return { kind: "multiple" } as const
   const days = calendarDayDifference(flows[0]!.date, flows.at(-1)!.date)
   const money = moneyFormatter(lang)

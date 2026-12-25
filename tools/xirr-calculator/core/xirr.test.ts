@@ -85,3 +85,12 @@ test("rounds exact half units away from zero for a 365-day investment", () => {
   expect(oneYear("19999.99")).toMatchObject({ rate: "-0.0001%" })
   expect(oneYear("200020000.01")).toMatchObject({ rate: "XIRR > 1,000,000%" })
 })
+
+test("resolves a midpoint across multiple annual payments", () => {
+  expect(
+    calculate(
+      "2025-01-01 -20000\n2026-01-01 -17999.97\n2027-01-01 44000.06",
+      "en"
+    )
+  ).toMatchObject({ rate: "10.0002%" })
+})
