@@ -15961,7 +15961,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       id: {
         name: "Kalkulator Bata",
         description:
-          "Perkirakan jumlah bata untuk dinding dengan mengurangi luas bukaan serta menambahkan tebal siar dan cadangan susut.",
+          "Hitung kebutuhan bata untuk dinding. Kurangi luas pintu dan jendela, perhitungkan tebal siar dan tambahkan cadangan untuk potongan dan kerusakan.",
       },
       it: {
         name: "Calcolatore di mattoni",
@@ -15981,7 +15981,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ms: {
         name: "Kalkulator Bata",
         description:
-          "Anggarkan bilangan bata untuk dinding dengan menolak bukaan serta mengambil kira ketebalan sambungan dan lebihan pembaziran.",
+          "Anggarkan bilangan bata untuk dinding. Tolak luas pintu dan tingkap, kira ketebalan sambungan mortar dan tambah lebihan untuk potongan dan kerosakan.",
       },
       nl: {
         name: "Baksteencalculator",

@@ -156,13 +156,13 @@ export default function BrickCalculator({
           variant="default"
           key={copy}
           value={copy}
-          disabled={!ready || !result}
+          disabled={!ready}
           copyLabel={m.copy}
           copiedLabel={m.copied}
           failedLabel={m.failed}
         />
         <p className="text-sm text-muted-foreground">
-          {result ? m.note : m.prompt}
+          {result || Object.keys(errors).length ? m.note : m.prompt}
         </p>
       </div>
     </div>

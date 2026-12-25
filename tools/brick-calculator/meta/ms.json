@@ -1,4 +1,4 @@
 {
   "name": "Kalkulator Bata",
-  "description": "Anggarkan bilangan bata untuk dinding dengan menolak bukaan serta mengambil kira ketebalan sambungan dan lebihan pembaziran."
+  "description": "Anggarkan bilangan bata untuk dinding. Tolak luas pintu dan tingkap, kira ketebalan sambungan mortar dan tambah lebihan untuk potongan dan kerosakan."
 }

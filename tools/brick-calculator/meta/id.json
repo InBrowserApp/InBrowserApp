@@ -1,4 +1,4 @@
 {
   "name": "Kalkulator Bata",
-  "description": "Perkirakan jumlah bata untuk dinding dengan mengurangi luas bukaan serta menambahkan tebal siar dan cadangan susut."
+  "description": "Hitung kebutuhan bata untuk dinding. Kurangi luas pintu dan jendela, perhitungkan tebal siar dan tambahkan cadangan untuk potongan dan kerusakan."
 }

@@ -71,6 +71,7 @@ test("keeps independent worksheets and disables copying stale values", () => {
   const openings = () => screen.getByLabelText(/Total door/)
   fireEvent.change(openings(), { target: { value: "14" } })
   expect(screen.getByText(m.deduct)).toBeTruthy()
+  expect(screen.queryByText(m.prompt)).toBeNull()
   expect(button(m.copy)).toHaveProperty("disabled", true)
   fireEvent.click(button(m.us))
   expect(screen.getByText("1,037")).toBeTruthy()
