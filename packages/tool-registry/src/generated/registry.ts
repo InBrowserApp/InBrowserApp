@@ -34194,6 +34194,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-viewer"],
   },
   {
+    slug: "dimensional-weight-calculator",
+    category: "math",
+    icon: "box",
+    tags: [
+      "dimensional weight",
+      "volumetric weight",
+      "DIM weight",
+      "chargeable weight",
+      "shipping",
+      "parcel",
+      "freight",
+      "dim factor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الوزن الحجمي",
+        description:
+          "احسب الوزن الحجمي للطرد بالكيلوغرام أو الرطل من أبعاده ومعامل القسمة، وقارنه بالوزن الفعلي لتقدير الوزن المحتسب.",
+      },
+      de: {
+        name: "Volumengewicht-Rechner",
+        description:
+          "Berechnen Sie das Volumengewicht eines Pakets in kg oder lb aus Abmessungen und Divisor. Vergleichen Sie es mit dem tatsächlichen Gewicht, um das abrechenbare Gewicht zu schätzen.",
+      },
+      en: {
+        name: "Dimensional Weight Calculator",
+        description:
+          "Calculate a parcel’s volumetric weight in kg or lb from its dimensions and DIM divisor. Compare it with actual weight to estimate chargeable weight.",
+      },
+      es: {
+        name: "Calculadora de peso volumétrico",
+        description:
+          "Calcula el peso volumétrico de un paquete en kg o lb a partir de sus dimensiones y divisor DIM. Compáralo con el peso real para estimar el peso facturable.",
+      },
+      fr: {
+        name: "Calculateur de poids volumétrique",
+        description:
+          "Calculez le poids volumétrique d’un colis en kg ou lb à partir de ses dimensions et du diviseur DIM. Comparez-le au poids réel pour estimer le poids facturable.",
+      },
+      he: {
+        name: "מחשבון משקל נפחי",
+        description:
+          "חישוב המשקל הנפחי של חבילה בק״ג או בליברות לפי מידותיה ומקדם החלוקה, והשוואתו למשקל בפועל לצורך הערכת המשקל לחיוב.",
+      },
+      hi: {
+        name: "आयतन भार कैलकुलेटर",
+        description:
+          "पार्सल के आकार और DIM भाजक से kg या lb में आयतन भार निकालें। प्रभार्य भार का अनुमान लगाने के लिए वास्तविक भार से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Berat Volumetrik",
+        description:
+          "Hitung berat volumetrik paket dalam kg atau lb dari dimensi dan pembaginya. Bandingkan dengan berat aktual untuk memperkirakan berat yang ditagihkan.",
+      },
+      it: {
+        name: "Calcolatore del peso volumetrico",
+        description:
+          "Calcola il peso volumetrico di un pacco in kg o lb dalle dimensioni e dal divisore DIM. Confrontalo con il peso reale per stimare il peso tassabile.",
+      },
+      ja: {
+        name: "容積重量計算ツール",
+        description:
+          "荷物の寸法と容積換算係数から kg または lb の容積重量を計算し、実重量と比較して請求重量を見積もります。",
+      },
+      ko: {
+        name: "부피 중량 계산기",
+        description:
+          "상자 치수와 부피 중량 나눗수로 kg 또는 lb 단위의 부피 중량을 구하고 실제 중량과 비교해 청구 중량을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Berat Volumetrik",
+        description:
+          "Kira berat volumetrik bungkusan dalam kg atau lb daripada dimensi dan pembahaginya. Bandingkan dengan berat sebenar untuk menganggarkan berat yang dicaj.",
+      },
+      nl: {
+        name: "Volumegewicht berekenen",
+        description:
+          "Bereken het volumegewicht van een pakket in kg of lb met de afmetingen en DIM-deler. Vergelijk met het werkelijke gewicht om het factureerbare gewicht te schatten.",
+      },
+      no: {
+        name: "Volumvektkalkulator",
+        description:
+          "Beregn volumvekten til en pakke i kg eller lb ut fra mål og DIM-divisor. Sammenlign med faktisk vekt for å anslå fakturerbar vekt.",
+      },
+      pl: {
+        name: "Kalkulator wagi wolumetrycznej",
+        description:
+          "Oblicz wagę wolumetryczną paczki w kg lub funtach na podstawie wymiarów i dzielnika. Porównaj ją z wagą rzeczywistą, aby oszacować wagę rozliczeniową.",
+      },
+      pt: {
+        name: "Calculadora de peso cubado",
+        description:
+          "Calcule o peso cubado de um pacote em kg ou lb pelas dimensões e pelo divisor DIM. Compare com o peso real para estimar o peso cobrável.",
+      },
+      ru: {
+        name: "Калькулятор объёмного веса",
+        description:
+          "Рассчитайте объёмный вес посылки в кг или фунтах по размерам и делителю и сравните его с фактическим весом для оценки оплачиваемого веса.",
+      },
+      sv: {
+        name: "Volymviktskalkylator",
+        description:
+          "Beräkna ett pakets volymvikt i kg eller lb utifrån mått och DIM-divisor. Jämför med faktisk vikt för att uppskatta debiterbar vikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหนักตามปริมาตร",
+        description:
+          "คำนวณน้ำหนักตามปริมาตรของพัสดุเป็น kg หรือ lb จากขนาดและตัวหาร DIM แล้วเปรียบเทียบกับน้ำหนักจริงเพื่อประมาณน้ำหนักคิดค่าบริการ",
+      },
+      tr: {
+        name: "Hacimsel Ağırlık Hesaplayıcı",
+        description:
+          "Paketin ölçülerinden ve böleninden kg veya lb cinsinden hacimsel ağırlığını hesaplayın; ücretlendirilecek ağırlığı tahmin etmek için gerçek ağırlıkla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính trọng lượng thể tích",
+        description:
+          "Tính trọng lượng thể tích của bưu kiện theo kg hoặc lb từ kích thước và hệ số chia DIM. So sánh với trọng lượng thực để ước tính trọng lượng tính cước.",
+      },
+      "zh-CN": {
+        name: "体积重计算器",
+        description:
+          "根据包裹尺寸和体积除数计算公斤或磅数，并与实际重量比较，估算计费重量。",
+      },
+      "zh-TW": {
+        name: "材積重量計算機",
+        description:
+          "依包裹尺寸和材積除數計算公斤或磅數，並與實際重量比較以估算計費重量。",
+      },
+    },
+    relatedTools: ["volume-calculator", "unit-converter", "density-calculator"],
+  },
+  {
     slug: "discount-calculator",
     category: "finance",
     secondaryCategories: ["math"],
@@ -183058,6 +183191,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["medical-image-inspection"],
     relatedTools: ["image-viewer"],
+  },
+  "dimensional-weight-calculator": {
+    slug: "dimensional-weight-calculator",
+    category: "math",
+    icon: "box",
+    tags: [
+      "dimensional weight",
+      "volumetric weight",
+      "DIM weight",
+      "chargeable weight",
+      "shipping",
+      "parcel",
+      "freight",
+      "dim factor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الوزن الحجمي",
+        description:
+          "احسب الوزن الحجمي للطرد بالكيلوغرام أو الرطل من أبعاده ومعامل القسمة، وقارنه بالوزن الفعلي لتقدير الوزن المحتسب.",
+      },
+      de: {
+        name: "Volumengewicht-Rechner",
+        description:
+          "Berechnen Sie das Volumengewicht eines Pakets in kg oder lb aus Abmessungen und Divisor. Vergleichen Sie es mit dem tatsächlichen Gewicht, um das abrechenbare Gewicht zu schätzen.",
+      },
+      en: {
+        name: "Dimensional Weight Calculator",
+        description:
+          "Calculate a parcel’s volumetric weight in kg or lb from its dimensions and DIM divisor. Compare it with actual weight to estimate chargeable weight.",
+      },
+      es: {
+        name: "Calculadora de peso volumétrico",
+        description:
+          "Calcula el peso volumétrico de un paquete en kg o lb a partir de sus dimensiones y divisor DIM. Compáralo con el peso real para estimar el peso facturable.",
+      },
+      fr: {
+        name: "Calculateur de poids volumétrique",
+        description:
+          "Calculez le poids volumétrique d’un colis en kg ou lb à partir de ses dimensions et du diviseur DIM. Comparez-le au poids réel pour estimer le poids facturable.",
+      },
+      he: {
+        name: "מחשבון משקל נפחי",
+        description:
+          "חישוב המשקל הנפחי של חבילה בק״ג או בליברות לפי מידותיה ומקדם החלוקה, והשוואתו למשקל בפועל לצורך הערכת המשקל לחיוב.",
+      },
+      hi: {
+        name: "आयतन भार कैलकुलेटर",
+        description:
+          "पार्सल के आकार और DIM भाजक से kg या lb में आयतन भार निकालें। प्रभार्य भार का अनुमान लगाने के लिए वास्तविक भार से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Berat Volumetrik",
+        description:
+          "Hitung berat volumetrik paket dalam kg atau lb dari dimensi dan pembaginya. Bandingkan dengan berat aktual untuk memperkirakan berat yang ditagihkan.",
+      },
+      it: {
+        name: "Calcolatore del peso volumetrico",
+        description:
+          "Calcola il peso volumetrico di un pacco in kg o lb dalle dimensioni e dal divisore DIM. Confrontalo con il peso reale per stimare il peso tassabile.",
+      },
+      ja: {
+        name: "容積重量計算ツール",
+        description:
+          "荷物の寸法と容積換算係数から kg または lb の容積重量を計算し、実重量と比較して請求重量を見積もります。",
+      },
+      ko: {
+        name: "부피 중량 계산기",
+        description:
+          "상자 치수와 부피 중량 나눗수로 kg 또는 lb 단위의 부피 중량을 구하고 실제 중량과 비교해 청구 중량을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Berat Volumetrik",
+        description:
+          "Kira berat volumetrik bungkusan dalam kg atau lb daripada dimensi dan pembahaginya. Bandingkan dengan berat sebenar untuk menganggarkan berat yang dicaj.",
+      },
+      nl: {
+        name: "Volumegewicht berekenen",
+        description:
+          "Bereken het volumegewicht van een pakket in kg of lb met de afmetingen en DIM-deler. Vergelijk met het werkelijke gewicht om het factureerbare gewicht te schatten.",
+      },
+      no: {
+        name: "Volumvektkalkulator",
+        description:
+          "Beregn volumvekten til en pakke i kg eller lb ut fra mål og DIM-divisor. Sammenlign med faktisk vekt for å anslå fakturerbar vekt.",
+      },
+      pl: {
+        name: "Kalkulator wagi wolumetrycznej",
+        description:
+          "Oblicz wagę wolumetryczną paczki w kg lub funtach na podstawie wymiarów i dzielnika. Porównaj ją z wagą rzeczywistą, aby oszacować wagę rozliczeniową.",
+      },
+      pt: {
+        name: "Calculadora de peso cubado",
+        description:
+          "Calcule o peso cubado de um pacote em kg ou lb pelas dimensões e pelo divisor DIM. Compare com o peso real para estimar o peso cobrável.",
+      },
+      ru: {
+        name: "Калькулятор объёмного веса",
+        description:
+          "Рассчитайте объёмный вес посылки в кг или фунтах по размерам и делителю и сравните его с фактическим весом для оценки оплачиваемого веса.",
+      },
+      sv: {
+        name: "Volymviktskalkylator",
+        description:
+          "Beräkna ett pakets volymvikt i kg eller lb utifrån mått och DIM-divisor. Jämför med faktisk vikt för att uppskatta debiterbar vikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหนักตามปริมาตร",
+        description:
+          "คำนวณน้ำหนักตามปริมาตรของพัสดุเป็น kg หรือ lb จากขนาดและตัวหาร DIM แล้วเปรียบเทียบกับน้ำหนักจริงเพื่อประมาณน้ำหนักคิดค่าบริการ",
+      },
+      tr: {
+        name: "Hacimsel Ağırlık Hesaplayıcı",
+        description:
+          "Paketin ölçülerinden ve böleninden kg veya lb cinsinden hacimsel ağırlığını hesaplayın; ücretlendirilecek ağırlığı tahmin etmek için gerçek ağırlıkla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính trọng lượng thể tích",
+        description:
+          "Tính trọng lượng thể tích của bưu kiện theo kg hoặc lb từ kích thước và hệ số chia DIM. So sánh với trọng lượng thực để ước tính trọng lượng tính cước.",
+      },
+      "zh-CN": {
+        name: "体积重计算器",
+        description:
+          "根据包裹尺寸和体积除数计算公斤或磅数，并与实际重量比较，估算计费重量。",
+      },
+      "zh-TW": {
+        name: "材積重量計算機",
+        description:
+          "依包裹尺寸和材積除數計算公斤或磅數，並與實際重量比較以估算計費重量。",
+      },
+    },
+    relatedTools: ["volume-calculator", "unit-converter", "density-calculator"],
   },
   "discount-calculator": {
     slug: "discount-calculator",

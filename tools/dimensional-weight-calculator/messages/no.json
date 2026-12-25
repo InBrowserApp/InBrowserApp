@@ -1,0 +1,20 @@
+{
+  "units": "Enheter",
+  "length": "Lengde",
+  "width": "Bredde",
+  "height": "Høyde",
+  "divisor": "DIM-divisor",
+  "actual": "Faktisk vekt (valgfritt)",
+  "hint": "Bruk divisoren fra frakttjenesten. Hvert enhetssystem beholder sine egne verdier.",
+  "invalid": "Skriv inn et tall større enn null.",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "dim": "Volumvekt",
+  "chargeable": "Anslått fakturerbar vekt",
+  "prompt": "Skriv inn de tre ytre målene og en divisor.",
+  "compare": "Legg til målt vekt for å sammenligne.",
+  "larger": "Volumvekten er høyere.",
+  "heavier": "Den faktiske vekten er høyere.",
+  "equal": "Vektene er like.",
+  "rounding": "Før transportørens avrunding og minstebeløp."
+}

@@ -1,0 +1,20 @@
+{
+  "units": "Unit",
+  "length": "Panjang",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "divisor": "Pembahagi berat volumetrik",
+  "actual": "Berat sebenar (pilihan)",
+  "hint": "Gunakan pembahagi perkhidmatan penghantaran anda. Setiap sistem unit menyimpan inputnya sendiri.",
+  "invalid": "Masukkan nombor yang lebih besar daripada sifar.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "dim": "Berat volumetrik",
+  "chargeable": "Anggaran berat yang dicaj",
+  "prompt": "Masukkan tiga dimensi luar dan pembahagi.",
+  "compare": "Tambahkan berat pada penimbang untuk perbandingan.",
+  "larger": "Berat volumetrik lebih tinggi.",
+  "heavier": "Berat sebenar lebih tinggi.",
+  "equal": "Kedua-dua berat adalah sama.",
+  "rounding": "Sebelum pembundaran dan caj minimum pembawa."
+}

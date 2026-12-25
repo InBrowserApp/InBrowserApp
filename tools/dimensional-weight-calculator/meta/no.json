@@ -1,0 +1,4 @@
+{
+  "name": "Volumvektkalkulator",
+  "description": "Beregn volumvekten til en pakke i kg eller lb ut fra mål og DIM-divisor. Sammenlign med faktisk vekt for å anslå fakturerbar vekt."
+}

@@ -1,0 +1,20 @@
+{
+  "units": "Units",
+  "length": "Length",
+  "width": "Width",
+  "height": "Height",
+  "divisor": "DIM divisor",
+  "actual": "Actual weight (optional)",
+  "hint": "Use the divisor from your shipping service. Each unit system keeps its own entries.",
+  "invalid": "Enter a number greater than zero.",
+  "example": "Use example",
+  "clear": "Clear",
+  "dim": "Dimensional weight",
+  "chargeable": "Estimated chargeable weight",
+  "prompt": "Enter the three outer dimensions and a divisor.",
+  "compare": "Add the scale weight to compare.",
+  "larger": "Dimensional weight is higher.",
+  "heavier": "Actual weight is higher.",
+  "equal": "Both weights are equal.",
+  "rounding": "Before carrier rounding and minimum charges."
+}

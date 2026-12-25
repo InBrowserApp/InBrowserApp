@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณน้ำหนักตามปริมาตร",
+    slug: "dimensional-weight-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณส่วนลด",
     slug: "discount-calculator",

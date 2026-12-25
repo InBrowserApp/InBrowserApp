@@ -1,0 +1,20 @@
+{
+  "units": "Đơn vị",
+  "length": "Chiều dài",
+  "width": "Chiều rộng",
+  "height": "Chiều cao",
+  "divisor": "Hệ số chia DIM",
+  "actual": "Trọng lượng thực (không bắt buộc)",
+  "hint": "Dùng hệ số chia của dịch vụ vận chuyển. Mỗi hệ đơn vị lưu dữ liệu nhập riêng.",
+  "invalid": "Nhập số lớn hơn không.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "dim": "Trọng lượng thể tích",
+  "chargeable": "Trọng lượng tính cước ước tính",
+  "prompt": "Nhập ba kích thước bên ngoài và hệ số chia.",
+  "compare": "Thêm trọng lượng cân được để so sánh.",
+  "larger": "Trọng lượng thể tích lớn hơn.",
+  "heavier": "Trọng lượng thực lớn hơn.",
+  "equal": "Hai trọng lượng bằng nhau.",
+  "rounding": "Chưa áp dụng quy tắc làm tròn và mức phí tối thiểu của hãng vận chuyển."
+}

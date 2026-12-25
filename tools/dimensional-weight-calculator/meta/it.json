@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del peso volumetrico",
+  "description": "Calcola il peso volumetrico di un pacco in kg o lb dalle dimensioni e dal divisore DIM. Confrontalo con il peso reale per stimare il peso tassabile."
+}

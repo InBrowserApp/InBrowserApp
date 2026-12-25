@@ -1,0 +1,20 @@
+{
+  "units": "Einheiten",
+  "length": "Länge",
+  "width": "Breite",
+  "height": "Höhe",
+  "divisor": "DIM-Divisor",
+  "actual": "Tatsächliches Gewicht (optional)",
+  "hint": "Verwenden Sie den Divisor Ihres Versanddienstes. Jedes Einheitensystem behält seine eigenen Eingaben.",
+  "invalid": "Geben Sie eine Zahl größer als null ein.",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "dim": "Volumengewicht",
+  "chargeable": "Geschätztes abrechenbares Gewicht",
+  "prompt": "Geben Sie die drei Außenmaße und einen Divisor ein.",
+  "compare": "Fügen Sie das gewogene Gewicht zum Vergleich hinzu.",
+  "larger": "Das Volumengewicht ist höher.",
+  "heavier": "Das tatsächliche Gewicht ist höher.",
+  "equal": "Beide Gewichte sind gleich.",
+  "rounding": "Vor Rundung und Mindestentgelten des Versanddienstes."
+}

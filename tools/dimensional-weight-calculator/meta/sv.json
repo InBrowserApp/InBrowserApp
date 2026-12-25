@@ -1,0 +1,4 @@
+{
+  "name": "Volymviktskalkylator",
+  "description": "Beräkna ett pakets volymvikt i kg eller lb utifrån mått och DIM-divisor. Jämför med faktisk vikt för att uppskatta debiterbar vikt."
+}

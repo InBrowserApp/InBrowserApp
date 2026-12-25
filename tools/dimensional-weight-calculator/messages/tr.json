@@ -1,0 +1,20 @@
+{
+  "units": "Birimler",
+  "length": "Uzunluk",
+  "width": "Genişlik",
+  "height": "Yükseklik",
+  "divisor": "Hacimsel ağırlık böleni",
+  "actual": "Gerçek ağırlık (isteğe bağlı)",
+  "hint": "Kargo hizmetinizin bölenini kullanın. Her birim sistemi kendi girişlerini saklar.",
+  "invalid": "Sıfırdan büyük bir sayı girin.",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "dim": "Hacimsel ağırlık",
+  "chargeable": "Tahmini ücretlendirilen ağırlık",
+  "prompt": "Üç dış ölçüyü ve böleni girin.",
+  "compare": "Karşılaştırmak için tartı ağırlığını ekleyin.",
+  "larger": "Hacimsel ağırlık daha yüksek.",
+  "heavier": "Gerçek ağırlık daha yüksek.",
+  "equal": "İki ağırlık eşit.",
+  "rounding": "Taşıyıcının yuvarlaması ve asgari ücretlerinden önce."
+}

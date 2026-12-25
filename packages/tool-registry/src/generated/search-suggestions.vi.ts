@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "math",
+    name: "Máy tính trọng lượng thể tích",
+    slug: "dimensional-weight-calculator",
+  },
+  {
     category: "finance",
     name: "Tính giá sau khi giảm",
     slug: "discount-calculator",

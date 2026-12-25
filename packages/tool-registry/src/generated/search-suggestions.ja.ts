@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "math",
+    name: "容積重量計算ツール",
+    slug: "dimensional-weight-calculator",
+  },
+  {
     category: "finance",
     name: "割引計算ツール",
     slug: "discount-calculator",

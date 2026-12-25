@@ -1,0 +1,20 @@
+{
+  "units": "Unités",
+  "length": "Longueur",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "divisor": "Diviseur DIM",
+  "actual": "Poids réel (facultatif)",
+  "hint": "Utilisez le diviseur de votre transporteur. Chaque système d’unités conserve ses propres valeurs.",
+  "invalid": "Saisissez un nombre supérieur à zéro.",
+  "example": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "dim": "Poids volumétrique",
+  "chargeable": "Poids facturable estimé",
+  "prompt": "Saisissez les trois dimensions extérieures et un diviseur.",
+  "compare": "Ajoutez le poids mesuré pour comparer.",
+  "larger": "Le poids volumétrique est supérieur.",
+  "heavier": "Le poids réel est supérieur.",
+  "equal": "Les deux poids sont égaux.",
+  "rounding": "Avant arrondi et frais minimums du transporteur."
+}

@@ -1,0 +1,20 @@
+{
+  "units": "Unidades",
+  "length": "Largo",
+  "width": "Ancho",
+  "height": "Alto",
+  "divisor": "Divisor DIM",
+  "actual": "Peso real (opcional)",
+  "hint": "Usa el divisor de tu servicio de envío. Cada sistema de unidades conserva sus propios datos.",
+  "invalid": "Introduce un número mayor que cero.",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "dim": "Peso volumétrico",
+  "chargeable": "Peso facturable estimado",
+  "prompt": "Introduce las tres dimensiones exteriores y un divisor.",
+  "compare": "Añade el peso medido para comparar.",
+  "larger": "El peso volumétrico es mayor.",
+  "heavier": "El peso real es mayor.",
+  "equal": "Ambos pesos son iguales.",
+  "rounding": "Antes del redondeo y los cargos mínimos del transportista."
+}
