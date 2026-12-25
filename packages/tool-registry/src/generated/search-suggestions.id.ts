@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Pemeriksa Rentang SemVer npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Kalkulator NPV (Nilai Sekarang Bersih)",
     slug: "npv-calculator",

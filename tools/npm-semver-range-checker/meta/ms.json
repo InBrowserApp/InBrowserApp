@@ -1,0 +1,4 @@
+{
+  "name": "Penyemak Julat Versi SemVer npm",
+  "description": "Semak versi yang memenuhi syarat julat SemVer npm. Tampal senarai untuk mencari versi sepadan yang tertinggi, melihat setiap syarat perbandingan dan menyemak versi prakeluaran dalam pelayar anda."
+}

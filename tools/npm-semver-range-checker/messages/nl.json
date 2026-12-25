@@ -1,0 +1,20 @@
+{
+  "range": "Versiebereik voor npm",
+  "versions": "Te controleren versies",
+  "hint": "Vul per regel één volledig versienummer in. Lege regels worden overgeslagen.",
+  "expanded": "Uitgeschreven versiebereik",
+  "highest": "Hoogste versie binnen het bereik",
+  "match": "Binnen bereik",
+  "outside": "Buiten bereik",
+  "invalid": "Ongeldig versienummer",
+  "none": "Geen versie binnen het bereik",
+  "badRange": "Controleer de syntaxis van het versiebereik. Probeer ^1.2.3 of >=1.0.0 <2.0.0.",
+  "longRange": "Gebruik maximaal 512 tekens voor het versiebereik.",
+  "tooMany": "Controleer maximaal 1000 versies tegelijk.",
+  "prerelease": "npm sluit prereleases doorgaans uit, tenzij het bereik expliciet een prerelease met dezelfde major-, minor- en patchnummers vermeldt.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Passende versies kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

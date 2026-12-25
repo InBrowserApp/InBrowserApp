@@ -1,0 +1,20 @@
+{
+  "range": "npm-Versionsbereich",
+  "versions": "Zu prüfende Versionen",
+  "hint": "Gib pro Zeile eine vollständige Versionsnummer ein. Leerzeilen werden ignoriert.",
+  "expanded": "Ausgeschriebener Versionsbereich",
+  "highest": "Höchste passende Version",
+  "match": "Passt",
+  "outside": "Passt nicht",
+  "invalid": "Ungültige Version",
+  "none": "Keine passende Version",
+  "badRange": "Prüfe die Syntax des Versionsbereichs. Versuche es mit ^1.2.3 oder >=1.0.0 <2.0.0.",
+  "longRange": "Der Versionsbereich darf höchstens 512 Zeichen lang sein.",
+  "tooMany": "Du kannst bis zu 1.000 Versionen auf einmal prüfen.",
+  "prerelease": "npm schließt Vorabversionen normalerweise aus, es sei denn, der Bereich nennt ausdrücklich eine Vorabversion mit denselben Major-, Minor- und Patch-Nummern.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Passende Versionen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

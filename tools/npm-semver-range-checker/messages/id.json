@@ -1,0 +1,20 @@
+{
+  "range": "Rentang versi npm",
+  "versions": "Versi yang akan diperiksa",
+  "hint": "Masukkan satu nomor versi lengkap per baris. Baris kosong diabaikan.",
+  "expanded": "Uraian rentang",
+  "highest": "Versi tertinggi yang cocok",
+  "match": "Cocok",
+  "outside": "Tidak cocok",
+  "invalid": "Versi tidak valid",
+  "none": "Tidak ada versi yang cocok",
+  "badRange": "Periksa sintaks rentang. Coba ^1.2.3 atau >=1.0.0 <2.0.0.",
+  "longRange": "Gunakan maksimal 512 karakter untuk rentang versi.",
+  "tooMany": "Periksa maksimal 1.000 versi sekaligus.",
+  "prerelease": "npm biasanya mengabaikan versi prarilis kecuali jika rentang secara eksplisit menyebutkan prarilis dengan nomor major, minor, dan patch yang sama.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin versi yang cocok",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

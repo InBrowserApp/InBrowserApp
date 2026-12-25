@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "npm SemVer रेंज चेकर",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "शुद्ध वर्तमान मूल्य (NPV) कैलकुलेटर",
     slug: "npv-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de intervalos SemVer do npm",
+  "description": "Confira quais versões atendem a um intervalo SemVer do npm. Cole uma lista para encontrar a maior versão aceita, ver as comparações do intervalo expandido e verificar pré-lançamentos no navegador."
+}

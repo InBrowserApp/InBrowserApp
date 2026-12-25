@@ -302,6 +302,7 @@ catalog:
   "@types/qrcode": ^1.5.6
   "@types/react": ^19.3.4
   "@types/react-dom": ^19.3.0
+  "@types/semver": 7.8.0
   "@types/turndown": ^5.0.6
   "@vitest/coverage-v8": ^5.1.0
   "@viz-js/viz": 3.31.0
@@ -438,6 +439,7 @@ catalog:
   react: ^19.3.1
   react-dom: ^19.3.1
   react-image-crop: 11.1.2
+  semver: 7.8.6
   shadcn: ^4.23.0
   sm-crypto: ^0.5.9
   smol-toml: ^1.9.1

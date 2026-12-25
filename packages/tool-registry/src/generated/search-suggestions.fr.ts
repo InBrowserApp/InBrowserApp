@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Vérificateur de plages de versions SemVer pour npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Calculateur de valeur actuelle nette (VAN)",
     slug: "npv-calculator",

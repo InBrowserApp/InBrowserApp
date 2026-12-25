@@ -1,0 +1,20 @@
+{
+  "range": "npm sürüm aralığı",
+  "versions": "Kontrol edilecek sürümler",
+  "hint": "Her satıra bir tam sürüm numarası girin. Boş satırlar atlanır.",
+  "expanded": "Sürüm aralığının açılımı",
+  "highest": "Eşleşen en yüksek sürüm",
+  "match": "Eşleşiyor",
+  "outside": "Eşleşmiyor",
+  "invalid": "Geçersiz sürüm",
+  "none": "Eşleşen sürüm yok",
+  "badRange": "Aralığın yazımını kontrol edin. ^1.2.3 veya >=1.0.0 <2.0.0 deneyin.",
+  "longRange": "Sürüm aralığı en fazla 512 karakter olabilir.",
+  "tooMany": "Tek seferde en fazla 1.000 sürümü kontrol edebilirsiniz.",
+  "prerelease": "npm, aralıkta aynı ana sürüm, alt sürüm ve yama numaralarını taşıyan bir ön sürüm açıkça belirtilmedikçe genellikle ön sürümleri dışarıda bırakır.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Eşleşen sürümleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız oldu"
+}

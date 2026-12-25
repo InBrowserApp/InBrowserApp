@@ -1,0 +1,20 @@
+{
+  "range": "Intervalo de versões do npm",
+  "versions": "Versões a verificar",
+  "hint": "Informe uma versão completa por linha. As linhas em branco serão ignoradas.",
+  "expanded": "Intervalo expandido",
+  "highest": "Maior versão aceita",
+  "match": "Dentro do intervalo",
+  "outside": "Fora do intervalo",
+  "invalid": "Versão inválida",
+  "none": "Nenhuma versão atende ao intervalo",
+  "badRange": "Confira a sintaxe do intervalo. Tente ^1.2.3 ou >=1.0.0 <2.0.0.",
+  "longRange": "Use um intervalo de até 512 caracteres.",
+  "tooMany": "Verifique até 1.000 versões por vez.",
+  "prerelease": "Em geral, o npm exclui pré-lançamentos, a menos que o intervalo mencione explicitamente um pré-lançamento com os mesmos números de versão maior, menor e de correção.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar versões aceitas",
+  "copied": "Versões copiadas",
+  "failed": "Falha ao copiar"
+}

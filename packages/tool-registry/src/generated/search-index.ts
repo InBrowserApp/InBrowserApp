@@ -94844,6 +94844,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "npm-semver-range-checker",
+    category: "developer",
+    icon: "badge-check",
+    tags: [
+      "npm",
+      "SemVer",
+      "semantic versioning",
+      "version range",
+      "node-semver",
+      "peer dependencies",
+      "package.json",
+      "caret",
+      "tilde",
+      "prerelease",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق نطاقات إصدارات npm وفق SemVer",
+        description:
+          "تحقّق من الإصدارات التي تطابق نطاق SemVer في npm. الصق قائمة للعثور على أعلى إصدار مطابق، واستعرض شروط المقارنة بعد توسيع النطاق، وافحص الإصدارات الأولية محليًا.",
+      },
+      de: {
+        name: "SemVer-Versionsbereich für npm prüfen",
+        description:
+          "Prüfe, welche Versionen in einen npm-Versionsbereich passen. Füge eine Liste ein, finde die höchste passende Version und prüfe die einzelnen Vergleiche und Vorabversionen direkt im Browser.",
+      },
+      en: {
+        name: "npm SemVer Range Checker",
+        description:
+          "Check which versions satisfy an npm SemVer range. Paste a list to find the highest match, inspect expanded comparisons and check prereleases locally.",
+      },
+      es: {
+        name: "Comprobador de rangos SemVer de npm",
+        description:
+          "Comprueba qué versiones cumplen un rango SemVer de npm. Pega una lista para encontrar la versión más alta que cumple el rango, revisar las comparaciones y comprobar los prelanzamientos en tu navegador.",
+      },
+      fr: {
+        name: "Vérificateur de plages de versions SemVer pour npm",
+        description:
+          "Vérifiez quelles versions respectent une plage SemVer de npm. Collez une liste pour trouver la version la plus élevée qui convient, consulter les comparaisons détaillées et tester les préversions dans votre navigateur.",
+      },
+      he: {
+        name: "בודק טווחי גרסאות SemVer ב־npm",
+        description:
+          "בדקו אילו גרסאות מתאימות לטווח SemVer ב־npm. הדביקו רשימת גרסאות כדי למצוא את הגרסה המתאימה הגבוהה ביותר, לראות את תנאי ההשוואה המלאים ולבדוק גרסאות קדם־הפצה ישירות בדפדפן.",
+      },
+      hi: {
+        name: "npm SemVer रेंज चेकर",
+        description:
+          "जाँचें कि कौन से वर्शन npm की SemVer रेंज में आते हैं। सूची पेस्ट करके रेंज से मेल खाने वाला सबसे बड़ा वर्शन नंबर ढूँढें, तुलना की सभी शर्तें देखें और अपने ब्राउज़र में प्री-रिलीज़ वर्शन जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Rentang SemVer npm",
+        description:
+          "Periksa versi yang memenuhi rentang SemVer npm. Tempel daftar versi untuk menemukan versi tertinggi yang cocok, melihat uraian kondisi perbandingan, dan memeriksa versi prarilis langsung di browser.",
+      },
+      it: {
+        name: "Verifica degli intervalli SemVer di npm",
+        description:
+          "Verifica quali versioni soddisfano un intervallo SemVer di npm. Incolla un elenco per trovare la versione più alta ammessa, esaminare i singoli confronti e controllare le versioni preliminari nel browser.",
+      },
+      ja: {
+        name: "npm SemVer バージョン範囲チェッカー",
+        description:
+          "バージョン一覧を貼り付けて、npmのSemVer範囲を満たすバージョンと、その中で最も優先度の高いバージョンを確認できます。範囲を展開した比較条件の確認やプレリリースの判定もブラウザ内で行えます。",
+      },
+      ko: {
+        name: "npm SemVer 버전 범위 검사기",
+        description:
+          "버전 목록을 붙여넣어 npm SemVer 범위를 만족하는 가장 높은 버전을 찾으세요. 브라우저에서 범위를 풀어 쓴 비교 조건과 정식 배포 전 버전의 포함 여부도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Julat Versi SemVer npm",
+        description:
+          "Semak versi yang memenuhi syarat julat SemVer npm. Tampal senarai untuk mencari versi sepadan yang tertinggi, melihat setiap syarat perbandingan dan menyemak versi prakeluaran dalam pelayar anda.",
+      },
+      nl: {
+        name: "SemVer-bereik voor npm controleren",
+        description:
+          "Controleer welke versies binnen een SemVer-bereik voor npm vallen. Plak een lijst, vind de hoogste passende versie en bekijk de uitgeschreven voorwaarden. Ook prereleases controleer je lokaal.",
+      },
+      no: {
+        name: "Sjekk versjonsintervaller i npm (SemVer)",
+        description:
+          "Finn ut hvilke versjoner som oppfyller et SemVer-krav i npm. Lim inn en liste for å finne den høyeste gyldige versjonen i intervallet, se alle sammenligningsvilkårene og sjekke forhåndsversjoner i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie zakresów wersji SemVer w npm",
+        description:
+          "Sprawdź, które wersje mieszczą się w zakresie SemVer dla npm. Wklej listę, aby znaleźć najwyższą pasującą wersję, zobaczyć poszczególne warunki i sprawdzić wydania przedpremierowe. Wszystko działa lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de intervalos SemVer do npm",
+        description:
+          "Confira quais versões atendem a um intervalo SemVer do npm. Cole uma lista para encontrar a maior versão aceita, ver as comparações do intervalo expandido e verificar pré-lançamentos no navegador.",
+      },
+      ru: {
+        name: "Проверка диапазона версий SemVer в npm",
+        description:
+          "Узнайте, какие версии входят в диапазон SemVer для npm. Вставьте список, чтобы найти старшую подходящую версию, увидеть условия сравнения и проверить предрелизные версии прямо в браузере.",
+      },
+      sv: {
+        name: "Kontrollera SemVer-intervall för npm",
+        description:
+          "Se vilka versioner som matchar ett SemVer-intervall i npm. Klistra in en lista för att hitta den högsta matchande versionen, visa jämförelsevillkoren och kontrollera förhandsversioner direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบช่วงเวอร์ชัน SemVer ของ npm",
+        description:
+          "ตรวจสอบว่าเวอร์ชันใดอยู่ในช่วง SemVer ที่ระบุใน npm วางรายการเพื่อหาเวอร์ชันสูงสุดที่ตรงเงื่อนไข ดูเงื่อนไขเปรียบเทียบแบบเต็ม และตรวจสอบเวอร์ชันก่อนเผยแพร่ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "npm SemVer Sürüm Aralığı Denetleyicisi",
+        description:
+          "Hangi sürümlerin npm SemVer aralığına uyduğunu kontrol edin. Listeyi yapıştırıp eşleşen en yüksek sürümü bulun, aralığın açılımını inceleyin ve ön sürümleri tarayıcınızda denetleyin.",
+      },
+      vi: {
+        name: "Kiểm tra phạm vi phiên bản SemVer của npm",
+        description:
+          "Dán danh sách phiên bản để tìm phiên bản cao nhất thỏa mãn phạm vi SemVer của npm. Xem các phép so sánh sau khi khai triển và kiểm tra cả bản tiền phát hành ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "npm SemVer 版本范围检查器",
+        description:
+          "检查哪些版本符合 npm 语义化版本（SemVer）范围。粘贴版本列表，找出匹配的最高版本，查看展开后的比较条件，并在浏览器本地检查预发布版本。",
+      },
+      "zh-TW": {
+        name: "npm SemVer 版本範圍檢查器",
+        description:
+          "貼上版本清單，在瀏覽器中檢查哪些版本符合 npm SemVer 範圍，找出符合條件的最高版本、查看展開後的比較條件，並確認先行版是否符合。",
+      },
+    },
+  },
+  {
     slug: "npv-calculator",
     category: "finance",
     icon: "landmark",

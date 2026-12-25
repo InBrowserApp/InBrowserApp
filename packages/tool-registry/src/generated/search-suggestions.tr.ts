@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "npm SemVer Sürüm Aralığı Denetleyicisi",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Net Bugünkü Değer (NBD) Hesaplama",
     slug: "npv-calculator",

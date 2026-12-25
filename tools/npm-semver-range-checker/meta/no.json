@@ -1,0 +1,4 @@
+{
+  "name": "Sjekk versjonsintervaller i npm (SemVer)",
+  "description": "Finn ut hvilke versjoner som oppfyller et SemVer-krav i npm. Lim inn en liste for å finne den høyeste gyldige versjonen i intervallet, se alle sammenligningsvilkårene og sjekke forhåndsversjoner i nettleseren."
+}

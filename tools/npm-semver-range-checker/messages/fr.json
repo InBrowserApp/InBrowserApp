@@ -1,0 +1,20 @@
+{
+  "range": "Plage de versions npm",
+  "versions": "Versions à vérifier",
+  "hint": "Saisissez une version complète par ligne. Les lignes vides sont ignorées.",
+  "expanded": "Plage développée",
+  "highest": "Version admise la plus élevée",
+  "match": "Dans la plage",
+  "outside": "Hors plage",
+  "invalid": "Version non valide",
+  "none": "Aucune version dans la plage",
+  "badRange": "Vérifiez la syntaxe de la plage. Essayez ^1.2.3 ou >=1.0.0 <2.0.0.",
+  "longRange": "Limitez la plage à 512 caractères.",
+  "tooMany": "Vous pouvez vérifier jusqu’à 1 000 versions à la fois.",
+  "prerelease": "npm exclut généralement les préversions, sauf si la plage mentionne explicitement une préversion avec les mêmes numéros de version majeure, mineure et de correctif.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "copy": "Copier les versions admises",
+  "copied": "Versions copiées",
+  "failed": "Échec de la copie"
+}

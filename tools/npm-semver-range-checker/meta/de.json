@@ -1,0 +1,4 @@
+{
+  "name": "SemVer-Versionsbereich für npm prüfen",
+  "description": "Prüfe, welche Versionen in einen npm-Versionsbereich passen. Füge eine Liste ein, finde die höchste passende Version und prüfe die einzelnen Vergleiche und Vorabversionen direkt im Browser."
+}

@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Sprawdzanie zakresów wersji SemVer w npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Kalkulator NPV",
     slug: "npv-calculator",

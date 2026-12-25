@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "SemVer-bereik voor npm controleren",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Netto contante waarde berekenen (NCW)",
     slug: "npv-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie zakresów wersji SemVer w npm",
+  "description": "Sprawdź, które wersje mieszczą się w zakresie SemVer dla npm. Wklej listę, aby znaleźć najwyższą pasującą wersję, zobaczyć poszczególne warunki i sprawdzić wydania przedpremierowe. Wszystko działa lokalnie w przeglądarce."
+}

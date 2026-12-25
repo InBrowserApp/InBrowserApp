@@ -1,0 +1,4 @@
+{
+  "name": "npm SemVer Sürüm Aralığı Denetleyicisi",
+  "description": "Hangi sürümlerin npm SemVer aralığına uyduğunu kontrol edin. Listeyi yapıştırıp eşleşen en yüksek sürümü bulun, aralığın açılımını inceleyin ve ön sürümleri tarayıcınızda denetleyin."
+}

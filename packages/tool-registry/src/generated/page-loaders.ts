@@ -912,6 +912,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/note-frequency-calculator/page"),
   "notebook-export": () => import("@tool/notebook-export/page"),
   "notebook-viewer": () => import("@tool/notebook-viewer/page"),
+  "npm-semver-range-checker": () =>
+    import("@tool/npm-semver-range-checker/page"),
   "npv-calculator": () => import("@tool/npv-calculator/page"),
   "number-base-converter": () => import("@tool/number-base-converter/page"),
   "number-line-generator": () => import("@tool/number-line-generator/page"),

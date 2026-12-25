@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Verificador de intervalos SemVer do npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Calculadora de valor presente líquido (VPL)",
     slug: "npv-calculator",

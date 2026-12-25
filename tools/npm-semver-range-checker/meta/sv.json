@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera SemVer-intervall för npm",
+  "description": "Se vilka versioner som matchar ett SemVer-intervall i npm. Klistra in en lista för att hitta den högsta matchande versionen, visa jämförelsevillkoren och kontrollera förhandsversioner direkt i webbläsaren."
+}

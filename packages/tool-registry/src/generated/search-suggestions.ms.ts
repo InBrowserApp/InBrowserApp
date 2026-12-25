@@ -3658,6 +3658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Penyemak Julat Versi SemVer npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Kalkulator Nilai Kini Bersih (NPV)",
     slug: "npv-calculator",
