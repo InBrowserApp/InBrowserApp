@@ -1,9 +1,12 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, expect, it } from "vitest"
+import { afterEach, expect, it, vi } from "vitest"
 import Calculator from "./client"
 import { components, calculate } from "./core/wind"
 import m from "./messages/en.json"
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 it("projects the wind source onto the heading and right side", () => {
   const { cross, along } = components(180, 210, 20)
   expect(cross).toBeCloseTo(10)
@@ -24,7 +27,7 @@ it("reads localized inputs and distinguishes invalid from incomplete", () => {
   expect(
     calculate({ heading: "１９９,５", from: "๑๒๐", speed: "5,25" }, "de")
       .opposite
-  ).toBe("19.5")
+  ).toBe("19,5")
   expect(
     calculate({ heading: "١٨٠", from: "٢١٠", speed: "٢٠" }, "ar").result?.cross
   ).toBeCloseTo(10)
@@ -66,4 +69,30 @@ it("shows invalid, calm, direct and near-zero wind states", () => {
   screen.getByText("< 0.01 kt")
   fill(m.speed, "0")
   screen.getByText(m.calm)
+})
+
+it("rounds both directions consistently and preserves decimal commas", () => {
+  render(<Calculator lang="de" messages={m} />)
+  fill(m.heading, "180,5")
+  fill(m.from, "210,5")
+  fill(m.speed, "20,01")
+  screen.getByText("10,01 kt")
+  screen.getByText(m.right)
+  click(m.opposite)
+  screen.getByDisplayValue("0,5")
+  screen.getByText("10,01 kt")
+  screen.getByText(m.left)
+  click(m.opposite)
+  screen.getByDisplayValue("180,5")
+})
+it("isolates the inequality and speed unit when copying into RTL text", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="he" messages={m} />)
+  fill(m.from, "180.001")
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u2066< 0.01 kt\u2069")
+  )
 })

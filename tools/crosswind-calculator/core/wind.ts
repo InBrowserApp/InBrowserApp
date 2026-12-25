@@ -33,7 +33,10 @@ export function calculate(input: Values, lang: string) {
   const opposite =
     heading == null
       ? undefined
-      : String(Number(((heading + 180) % 360).toFixed(3)))
+      : ((heading + 180) % 360).toLocaleString(lang, {
+          useGrouping: false,
+          maximumFractionDigits: 3,
+        })
   const result =
     heading != null && from != null && speed != null
       ? components(heading, from, speed)

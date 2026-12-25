@@ -72,7 +72,8 @@ export default function CrosswindCalculator({
   const empty = fields.every((k) => !input[k].trim())
   const { invalid, opposite, result } = calculate(input, lang)
   function format(value: number) {
-    const n = Math.abs(value)
+    // Remove trig noise at rounding ties before rounding to two decimals.
+    const n = Number(Math.abs(value).toPrecision(13))
     const text =
       n > 0 && n < 0.005
         ? "< " + (0.01).toLocaleString(lang)
@@ -96,7 +97,13 @@ export default function CrosswindCalculator({
         },
       ]
     : []
-  const copy = rows.map(({ label, value }) => label + " · " + value).join("\n")
+  const rtl = lang === "ar" || lang === "he"
+  const copy = rows
+    .map(
+      ({ label, value }) =>
+        label + " · " + (rtl ? "\u2066" + value + "\u2069" : value)
+    )
+    .join("\n")
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <div className={panel}>
@@ -133,7 +140,11 @@ export default function CrosswindCalculator({
                 onChange={(e) => setInput({ ...input, [k]: e.target.value })}
                 aria-invalid={invalid.includes(k)}
                 aria-describedby={
-                  invalid.includes(k) ? id + "error" : undefined
+                  invalid.includes(k)
+                    ? id + "error"
+                    : k === "speed"
+                      ? id + "unit"
+                      : undefined
                 }
               />
               {k === "heading" && (
@@ -148,17 +159,22 @@ export default function CrosswindCalculator({
                 </Button>
               )}
               {k === "speed" && (
-                <select
-                  dir="ltr"
-                  className="h-11 w-24 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
-                  aria-label={m.unit}
-                  value={unit}
-                  onChange={(e) => setUnit(e.target.value)}
-                >
-                  {["kt", "m/s", "km/h", "mph"].map((u) => (
-                    <option key={u}>{u}</option>
-                  ))}
-                </select>
+                <>
+                  <span className="sr-only" id={id + "unit"}>
+                    {unit}
+                  </span>
+                  <select
+                    dir="ltr"
+                    className="h-11 w-24 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
+                    aria-label={m.unit}
+                    value={unit}
+                    onChange={(e) => setUnit(e.target.value)}
+                  >
+                    {["kt", "m/s", "km/h", "mph"].map((u) => (
+                      <option key={u}>{u}</option>
+                    ))}
+                  </select>
+                </>
               )}
             </div>
           </div>
@@ -205,16 +221,7 @@ export default function CrosswindCalculator({
                   </div>
                 ))}
               </dl>
-              {result.cross || result.along ? (
-                <figure className="grid gap-2">
-                  <Diagram angle={result.angle} />
-                  <figcaption className="text-center text-sm text-muted-foreground">
-                    {m.diagram}
-                  </figcaption>
-                </figure>
-              ) : (
-                <p>{m.calm}</p>
-              )}
+              {!result.cross && !result.along && <p>{m.calm}</p>}
             </>
           ) : (
             !invalid.length && (
@@ -222,6 +229,14 @@ export default function CrosswindCalculator({
             )
           )}
         </div>
+        {result && !!(result.cross || result.along) && (
+          <figure className="grid gap-2">
+            <Diagram angle={result.angle} />
+            <figcaption className="text-center text-sm text-muted-foreground">
+              {m.diagram}
+            </figcaption>
+          </figure>
+        )}
       </section>
     </div>
   )
