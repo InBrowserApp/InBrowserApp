@@ -3874,6 +3874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 链接提取器",
+    slug: "pdf-link-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF 合并器",
     slug: "pdf-merger",
   },

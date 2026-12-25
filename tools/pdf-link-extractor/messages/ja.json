@@ -1,0 +1,23 @@
+{
+  "chooseFile": "PDFを選択",
+  "changeFile": "PDFを変更",
+  "dropHint": "またはPDFをここにドロップ",
+  "privacy": "PDFはこのデバイス内に留まります。",
+  "hint": "最大64 MiB。埋め込みHTTP・HTTPSリンクを訪問せずに読み取ります。",
+  "busy": "リンクを読み込み中…",
+  "cancel": "キャンセル",
+  "limit": "PDFは最大64 MiB、2,000ページ、10,000件のウェブリンク、URLの合計200万文字までです。",
+  "locked": "このPDFにはパスワードが必要です。ロックされていないコピーを開いてください。",
+  "failed": "リンクを読み取れませんでした。別のPDFをお試しください。",
+  "empty": "埋め込みウェブリンクがありません。印刷されたURLはテキストだけの場合があります。",
+  "search": "URLを検索",
+  "count": "重複のないURL",
+  "pages": "PDFページ",
+  "none": "一致するURLはありません。",
+  "more": "さらに表示",
+  "copy": "URL一覧をコピー",
+  "copyOne": "URLをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": "CSVをダウンロード"
+}

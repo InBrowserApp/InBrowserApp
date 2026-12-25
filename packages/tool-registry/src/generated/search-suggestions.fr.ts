@@ -3874,6 +3874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extraire les liens PDF",
+    slug: "pdf-link-extractor",
+  },
+  {
+    category: "pdf",
     name: "Fusionneur de PDF",
     slug: "pdf-merger",
   },

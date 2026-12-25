@@ -1,0 +1,23 @@
+{
+  "chooseFile": "PDF kiezen",
+  "changeFile": "PDF wijzigen",
+  "dropHint": "of zet hier een PDF neer",
+  "privacy": "Je PDF blijft op dit apparaat.",
+  "hint": "Maximaal 64 MiB. Leest ingesloten HTTP- en HTTPS-links zonder ze te bezoeken.",
+  "busy": "Links lezen…",
+  "cancel": "Annuleren",
+  "limit": "Gebruik een PDF tot 64 MiB met maximaal 2.000 pagina’s, 10.000 weblinks en 2 miljoen tekens in hun URL’s.",
+  "locked": "Deze PDF vereist een wachtwoord. Open een ontgrendelde kopie.",
+  "failed": "De links konden niet worden gelezen. Probeer een andere PDF.",
+  "empty": "Geen ingesloten weblinks gevonden. Een gedrukte URL kan gewone tekst zijn.",
+  "search": "URL’s zoeken",
+  "count": "Unieke URL’s",
+  "pages": "PDF-pagina’s",
+  "none": "Geen overeenkomende URL’s.",
+  "more": "Meer tonen",
+  "copy": "URL’s kopiëren",
+  "copyOne": "URL kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "CSV downloaden"
+}

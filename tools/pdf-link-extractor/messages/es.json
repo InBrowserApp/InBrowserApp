@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir PDF",
+  "changeFile": "Cambiar PDF",
+  "dropHint": "o arrastra aquí un PDF",
+  "privacy": "Tu PDF permanece en este dispositivo.",
+  "hint": "Hasta 64 MiB. Lee enlaces HTTP y HTTPS incrustados sin visitarlos.",
+  "busy": "Leyendo enlaces…",
+  "cancel": "Cancelar",
+  "limit": "Usa un PDF de hasta 64 MiB, 2.000 páginas, 10.000 enlaces web y 2 millones de caracteres en sus URL.",
+  "locked": "Este PDF necesita contraseña. Abre una copia desbloqueada.",
+  "failed": "No se pudieron leer los enlaces. Prueba otro PDF.",
+  "empty": "No se encontraron enlaces web incrustados. Una URL impresa puede ser texto sin enlace.",
+  "search": "Buscar URL",
+  "count": "URL únicas",
+  "pages": "Páginas del PDF",
+  "none": "No hay URL coincidentes.",
+  "more": "Mostrar más",
+  "copy": "Copiar URL",
+  "copyOne": "Copiar URL",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "download": "Descargar CSV"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera länkar ur PDF",
+  "description": "Extrahera klickbara webblänkar med sidnummer ur en PDF. Sök, kopiera unika URL:er eller ladda ner CSV utan att öppna länkarna."
+}

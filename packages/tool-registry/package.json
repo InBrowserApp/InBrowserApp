@@ -781,6 +781,7 @@
     "@tool/pdf-form-to-excel": "workspace:*",
     "@tool/pdf-image-extractor": "workspace:*",
     "@tool/pdf-info-viewer": "workspace:*",
+    "@tool/pdf-link-extractor": "workspace:*",
     "@tool/pdf-merger": "workspace:*",
     "@tool/pdf-metadata-remover": "workspace:*",
     "@tool/pdf-ocr": "workspace:*",

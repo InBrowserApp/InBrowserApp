@@ -1,0 +1,4 @@
+{
+  "name": "Extrair links de PDF",
+  "description": "Extraia links clicáveis de um PDF com números de página. Pesquise destinos, copie URLs únicos ou baixe um CSV localmente sem abrir os links."
+}
