@@ -22,8 +22,7 @@ beforeEach(() => {
   worker.ffmpeg.readFile.mockResolvedValue(Uint8Array.of(1))
 })
 it("mirrors the displayed frame before padding and maps optional audio", async () => {
-  probe([video])
-
+  probe([{ ...video, time_base: "1/1000" }])
   expect((await flipVideo(file, "horizontal", signal)).type).toBe("video/mp4")
   expect(worker.ffmpeg.exec).toHaveBeenCalledWith(
     expect.arrayContaining([
@@ -33,7 +32,7 @@ it("mirrors the displayed frame before padding and maps optional audio", async (
       "aac",
       "vfr",
       "-enc_time_base",
-      "1:90000",
+      "1/1000",
       "-abort_on",
       "empty_output_stream",
       "hflip,pad=ceil(iw/2)*2:ceil(ih/2)*2",
@@ -47,6 +46,7 @@ it("uses a vertical filter and closes on encoder failure", async () => {
   await expect(flipVideo(file, "vertical", signal)).rejects.toThrow(
     "Could not flip"
   )
+  expect(worker.ffmpeg.exec.mock.calls[0]![0]).toContain("1:90000")
   expect(worker.ffmpeg.exec.mock.calls[0]![0]).toContain(
     "vflip,pad=ceil(iw/2)*2:ceil(ih/2)*2"
   )

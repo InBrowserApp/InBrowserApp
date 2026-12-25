@@ -8,6 +8,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import {
   Film,
   FlipHorizontal2,
+  FlipVertical2,
   LoaderCircle,
   Download,
 } from "@workspace/ui/icons"
@@ -17,6 +18,11 @@ import type { Direction } from "./media"
 import type english from "./messages/en.json"
 type Messages = typeof english
 type Result = "working" | "failed" | Blob
+// Lucide names the reflection axis, perpendicular to the flip direction.
+const directions = [
+  ["horizontal", FlipVertical2],
+  ["vertical", FlipHorizontal2],
+] as const
 const button = "h-auto min-h-11 w-full whitespace-normal"
 export default function FlipVideo({ messages: m }: { messages: Messages }) {
   const [source, setSource] = useState<{ file: File; id: number }>()
@@ -111,7 +117,7 @@ function Editor({ file, m }: { file: File; m: Messages }) {
         <div className="grid min-w-0 gap-3">
           <fieldset disabled={working} className="grid min-w-0">
             <legend className="mb-1 text-sm font-medium">{m.direction}</legend>
-            {(["horizontal", "vertical"] as const).map((axis) => (
+            {directions.map(([axis, Icon]) => (
               <label
                 key={axis}
                 className="flex min-h-11 cursor-pointer items-center gap-2 text-sm"
@@ -124,16 +130,11 @@ function Editor({ file, m }: { file: File; m: Messages }) {
                   onChange={() => {
                     setDirection(axis)
                     setResult(undefined)
-                    setPreviewFailure(undefined)
+                    if (previewFailure === "output")
+                      setPreviewFailure(undefined)
                   }}
                 />
-                <FlipHorizontal2
-                  className={
-                    axis === "vertical"
-                      ? "size-5 shrink-0 rotate-90"
-                      : "size-5 shrink-0"
-                  }
-                />
+                <Icon className="size-5 shrink-0" />
                 {m[axis]}
               </label>
             ))}

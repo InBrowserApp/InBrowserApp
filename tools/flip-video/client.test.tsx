@@ -91,6 +91,8 @@ it("allows export even when the browser cannot preview a file", async () => {
   single.mockRejectedValueOnce(new Error())
   loadSource()
   await screen.findByText(messages.sourcePreviewError)
+  fireEvent.click(screen.getByLabelText(messages.vertical))
+  screen.getByText(messages.sourcePreviewError)
   pick()
   fireEvent.error(screen.getByLabelText(messages.sourcePreview))
   expect(screen.getByText(messages.sourcePreviewError)).toBeTruthy()
