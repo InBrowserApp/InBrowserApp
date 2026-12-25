@@ -114336,6 +114336,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "radar-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "chart-radar",
+    tags: [
+      "radar chart maker",
+      "spider chart",
+      "radar graph",
+      "spider web diagram",
+      "skill comparison",
+      "plot spreadsheet data",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ المخططات الرادارية",
+        description:
+          "الصق بيانات جدول لإنشاء مخطط راداري (نسيجي أو عنكبوتي)، وقارن حتى ثلاثة ملفات على مقياس 5 أو 10 أو 100، ثم نزّل PNG أو SVG.",
+      },
+      de: {
+        name: "Netzdiagramm erstellen",
+        description:
+          "Tabellendaten einfügen und ein Netzdiagramm erstellen. Bis zu drei Profile auf einer Skala von 5, 10 oder 100 Punkten vergleichen und als PNG oder SVG herunterladen.",
+      },
+      en: {
+        name: "Radar Chart Maker",
+        description:
+          "Paste spreadsheet data to make a radar chart (spider chart). Compare up to three profiles on a 5, 10 or 100-point scale and download a PNG or SVG.",
+      },
+      es: {
+        name: "Crear gráfico de radar",
+        description:
+          "Pega datos de una hoja de cálculo para crear un gráfico de radar. Compara hasta tres perfiles en una escala de 5, 10 o 100 puntos y descarga el resultado en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer un graphique radar",
+        description:
+          "Collez les données d’un tableur pour créer un graphique radar. Comparez jusqu’à trois profils sur une échelle de 5, 10 ou 100 points et téléchargez le résultat en PNG ou SVG.",
+      },
+      he: {
+        name: "יוצר תרשימי רדאר",
+        description:
+          "הדביקו נתוני גיליון ליצירת תרשים רדאר (מכ״ם או עכביש), השוו עד שלושה פרופילים בסולם של 5, 10 או 100 והורידו PNG או SVG.",
+      },
+      hi: {
+        name: "रडार चार्ट बनाएं",
+        description:
+          "स्प्रेडशीट डेटा पेस्ट करके रडार चार्ट बनाएं। 5, 10 या 100 अंक के पैमाने पर तीन प्रोफ़ाइल तक तुलना करें और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Radar",
+        description:
+          "Tempel data spreadsheet untuk membuat diagram radar, membandingkan hingga tiga profil, dan mengunduh PNG atau SVG.",
+      },
+      it: {
+        name: "Creare un grafico radar",
+        description:
+          "Incolla i dati di un foglio di calcolo per creare un grafico radar. Confronta fino a tre profili su una scala da 5, 10 o 100 punti e scarica il risultato in PNG o SVG.",
+      },
+      ja: {
+        name: "レーダーチャート作成",
+        description:
+          "表計算データを貼り付けてレーダーチャートを作成。最大3組を比較し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "레이더 차트 만들기",
+        description:
+          "스프레드시트 데이터를 붙여 넣어 레이더 차트를 만드세요. 최대 세 그룹을 비교하고 PNG나 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Radar",
+        description:
+          "Tampal data hamparan untuk membuat carta radar, membandingkan sehingga tiga profil dan memuat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Radardiagram maken",
+        description:
+          "Plak gegevens uit een spreadsheet om een radardiagram te maken. Vergelijk maximaal drie profielen op een schaal van 5, 10 of 100 punten en download als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et radardiagram",
+        description:
+          "Lim inn regnearkdata for å lage et radardiagram. Sammenlign opptil tre profiler på en skala med 5, 10 eller 100 poeng, og last ned som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów radarowych",
+        description:
+          "Wklej dane z arkusza i utwórz wykres radarowy (pajęczynowy). Porównaj do trzech profili w skali 5, 10 lub 100 i pobierz PNG albo SVG.",
+      },
+      pt: {
+        name: "Criar gráfico de radar",
+        description:
+          "Cole dados de uma planilha para criar um gráfico de radar. Compare até três perfis em uma escala de 5, 10 ou 100 pontos e baixe o resultado em PNG ou SVG.",
+      },
+      ru: {
+        name: "Создание лепестковой диаграммы",
+        description:
+          "Вставьте данные таблицы и создайте лепестковую диаграмму. Сравните до трёх профилей по шкале 5, 10 или 100 и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa radardiagram",
+        description:
+          "Klistra in kalkylbladsdata för att skapa ett radardiagram. Jämför upp till tre profiler på en skala med 5, 10 eller 100 poäng och ladda ner som PNG eller SVG.",
+      },
+      th: {
+        name: "สร้างแผนภูมิเรดาร์",
+        description:
+          "วางข้อมูลจากสเปรดชีตเพื่อสร้างแผนภูมิเรดาร์ เปรียบเทียบได้สูงสุด 3 ชุดในสเกล 5, 10 หรือ 100 คะแนน และดาวน์โหลดเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Radar Grafiği Oluşturucu",
+        description:
+          "Tablo verilerini yapıştırarak radar (örümcek) grafiği oluşturun. 5, 10 veya 100 puanlık ölçekte üç profile kadar karşılaştırın ve PNG ya da SVG indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ radar",
+        description:
+          "Dán dữ liệu bảng tính để tạo biểu đồ radar, so sánh tối đa ba nhóm và tải xuống PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "雷达图制作工具",
+        description:
+          "粘贴电子表格数据制作雷达图，比较最多三组数据并下载 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "雷達圖製作工具",
+        description:
+          "貼上試算表資料製作雷達圖，比較最多三組資料並下載 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: ["bar-chart-maker", "line-graph-maker", "csv-editor"],
+  },
+  {
     slug: "radio-timecode",
     category: "time",
     icon: "clock3",
@@ -269691,6 +269824,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fit-viewer",
       "heart-rate-zone-calculator",
     ],
+  },
+  "radar-chart-maker": {
+    slug: "radar-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "chart-radar",
+    tags: [
+      "radar chart maker",
+      "spider chart",
+      "radar graph",
+      "spider web diagram",
+      "skill comparison",
+      "plot spreadsheet data",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ المخططات الرادارية",
+        description:
+          "الصق بيانات جدول لإنشاء مخطط راداري (نسيجي أو عنكبوتي)، وقارن حتى ثلاثة ملفات على مقياس 5 أو 10 أو 100، ثم نزّل PNG أو SVG.",
+      },
+      de: {
+        name: "Netzdiagramm erstellen",
+        description:
+          "Tabellendaten einfügen und ein Netzdiagramm erstellen. Bis zu drei Profile auf einer Skala von 5, 10 oder 100 Punkten vergleichen und als PNG oder SVG herunterladen.",
+      },
+      en: {
+        name: "Radar Chart Maker",
+        description:
+          "Paste spreadsheet data to make a radar chart (spider chart). Compare up to three profiles on a 5, 10 or 100-point scale and download a PNG or SVG.",
+      },
+      es: {
+        name: "Crear gráfico de radar",
+        description:
+          "Pega datos de una hoja de cálculo para crear un gráfico de radar. Compara hasta tres perfiles en una escala de 5, 10 o 100 puntos y descarga el resultado en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer un graphique radar",
+        description:
+          "Collez les données d’un tableur pour créer un graphique radar. Comparez jusqu’à trois profils sur une échelle de 5, 10 ou 100 points et téléchargez le résultat en PNG ou SVG.",
+      },
+      he: {
+        name: "יוצר תרשימי רדאר",
+        description:
+          "הדביקו נתוני גיליון ליצירת תרשים רדאר (מכ״ם או עכביש), השוו עד שלושה פרופילים בסולם של 5, 10 או 100 והורידו PNG או SVG.",
+      },
+      hi: {
+        name: "रडार चार्ट बनाएं",
+        description:
+          "स्प्रेडशीट डेटा पेस्ट करके रडार चार्ट बनाएं। 5, 10 या 100 अंक के पैमाने पर तीन प्रोफ़ाइल तक तुलना करें और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Radar",
+        description:
+          "Tempel data spreadsheet untuk membuat diagram radar, membandingkan hingga tiga profil, dan mengunduh PNG atau SVG.",
+      },
+      it: {
+        name: "Creare un grafico radar",
+        description:
+          "Incolla i dati di un foglio di calcolo per creare un grafico radar. Confronta fino a tre profili su una scala da 5, 10 o 100 punti e scarica il risultato in PNG o SVG.",
+      },
+      ja: {
+        name: "レーダーチャート作成",
+        description:
+          "表計算データを貼り付けてレーダーチャートを作成。最大3組を比較し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "레이더 차트 만들기",
+        description:
+          "스프레드시트 데이터를 붙여 넣어 레이더 차트를 만드세요. 최대 세 그룹을 비교하고 PNG나 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Radar",
+        description:
+          "Tampal data hamparan untuk membuat carta radar, membandingkan sehingga tiga profil dan memuat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Radardiagram maken",
+        description:
+          "Plak gegevens uit een spreadsheet om een radardiagram te maken. Vergelijk maximaal drie profielen op een schaal van 5, 10 of 100 punten en download als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et radardiagram",
+        description:
+          "Lim inn regnearkdata for å lage et radardiagram. Sammenlign opptil tre profiler på en skala med 5, 10 eller 100 poeng, og last ned som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów radarowych",
+        description:
+          "Wklej dane z arkusza i utwórz wykres radarowy (pajęczynowy). Porównaj do trzech profili w skali 5, 10 lub 100 i pobierz PNG albo SVG.",
+      },
+      pt: {
+        name: "Criar gráfico de radar",
+        description:
+          "Cole dados de uma planilha para criar um gráfico de radar. Compare até três perfis em uma escala de 5, 10 ou 100 pontos e baixe o resultado em PNG ou SVG.",
+      },
+      ru: {
+        name: "Создание лепестковой диаграммы",
+        description:
+          "Вставьте данные таблицы и создайте лепестковую диаграмму. Сравните до трёх профилей по шкале 5, 10 или 100 и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa radardiagram",
+        description:
+          "Klistra in kalkylbladsdata för att skapa ett radardiagram. Jämför upp till tre profiler på en skala med 5, 10 eller 100 poäng och ladda ner som PNG eller SVG.",
+      },
+      th: {
+        name: "สร้างแผนภูมิเรดาร์",
+        description:
+          "วางข้อมูลจากสเปรดชีตเพื่อสร้างแผนภูมิเรดาร์ เปรียบเทียบได้สูงสุด 3 ชุดในสเกล 5, 10 หรือ 100 คะแนน และดาวน์โหลดเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Radar Grafiği Oluşturucu",
+        description:
+          "Tablo verilerini yapıştırarak radar (örümcek) grafiği oluşturun. 5, 10 veya 100 puanlık ölçekte üç profile kadar karşılaştırın ve PNG ya da SVG indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ radar",
+        description:
+          "Dán dữ liệu bảng tính để tạo biểu đồ radar, so sánh tối đa ba nhóm và tải xuống PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "雷达图制作工具",
+        description:
+          "粘贴电子表格数据制作雷达图，比较最多三组数据并下载 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "雷達圖製作工具",
+        description:
+          "貼上試算表資料製作雷達圖，比較最多三組資料並下載 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: ["bar-chart-maker", "line-graph-maker", "csv-editor"],
   },
   "radio-timecode": {
     slug: "radio-timecode",

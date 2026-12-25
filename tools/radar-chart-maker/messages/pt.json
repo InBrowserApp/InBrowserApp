@@ -1,0 +1,19 @@
+{
+  "title": "Título do gráfico (opcional)",
+  "data": "Dados do gráfico",
+  "hint": "Inclua um cabeçalho e de 3 a 10 linhas com um critério e de 1 a 3 notas cada. Separe as células com tabulações, vírgulas ou pontos e vírgulas.",
+  "sampleTitle": "Avaliação de fones",
+  "sample": "Critério,Modelo A,Modelo B\nSom,9,7\nConforto,7,9\nBateria,8,6\nControles,6,8\nCusto-benefício,7,9",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "maximum": "Nota máxima",
+  "chart": "Gráfico de radar",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "empty": "Cole uma tabela com cabeçalho e pelo menos três critérios.",
+  "header": "Nomeie a primeira coluna e cada uma das 1 a 3 séries. Cada série deve ter um nome diferente.",
+  "invalid": "Confira a linha {row}. Insira um critério único e uma nota por série de 0 a {max}, com até quatro casas decimais.",
+  "limit": "Use de 3 a 10 critérios. Rótulos e nomes de colunas podem ter até 20 caracteres e o título até 45.",
+  "format": "Confira os separadores e as aspas da tabela.",
+  "failed": "Não foi possível baixar o gráfico. Tente o outro formato."
+}

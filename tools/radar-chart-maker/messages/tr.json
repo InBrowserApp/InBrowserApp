@@ -1,0 +1,19 @@
+{
+  "title": "Grafik başlığı (isteğe bağlı)",
+  "data": "Grafik verileri",
+  "hint": "Bir başlık ve her birinde bir ölçüt ile 1–3 puan bulunan 3–10 satır ekleyin. Hücreleri sekme, virgül veya noktalı virgülle ayırın.",
+  "sampleTitle": "Kulaklık puanları",
+  "sample": "Ölçüt,Model A,Model B\nSes,9,7\nKonfor,7,9\nPil,8,6\nKontroller,6,8\nFiyat performans,7,9",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "maximum": "En yüksek puan",
+  "chart": "Radar grafiği",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "empty": "Başlık ve en az üç ölçüt içeren bir tablo yapıştırın.",
+  "header": "İlk sütunu ve 1–3 veri serisinin her birini adlandırın. Seri adları farklı olmalıdır.",
+  "invalid": "{row}. satırı kontrol edin. Benzersiz bir ölçüt ve her seri için 0 ile {max} arasında, en fazla dört ondalık basamaklı bir puan girin.",
+  "limit": "3–10 ölçüt kullanın. Etiket ve sütun adları en fazla 20, başlık ise 45 karakter olabilir.",
+  "format": "Tablodaki ayırıcıları ve tırnak işaretlerini kontrol edin.",
+  "failed": "Grafik indirilemedi. Diğer biçimi deneyin."
+}

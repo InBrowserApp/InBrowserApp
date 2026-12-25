@@ -4,6 +4,7 @@ import {
   ChartBar,
   ChartPie,
   ChartLine,
+  ChartRadar,
   ChartSpline,
   TrendingDown,
 } from "@workspace/ui/icons"
@@ -14,6 +15,7 @@ export const chartIcons = {
   "chart-bar": ChartBar,
   "chart-pie": ChartPie,
   "chart-line": ChartLine,
+  "chart-radar": ChartRadar,
   "chart-spline": ChartSpline,
   "trending-down": TrendingDown,
 }

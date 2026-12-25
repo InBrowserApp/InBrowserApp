@@ -864,6 +864,7 @@
     "@tool/quilt-layout-designer": "workspace:*",
     "@tool/quote-image-maker": "workspace:*",
     "@tool/race-time-predictor": "workspace:*",
+    "@tool/radar-chart-maker": "workspace:*",
     "@tool/radio-timecode": "workspace:*",
     "@tool/raffle-ticket-generator": "workspace:*",
     "@tool/random-coordinate-generator": "workspace:*",

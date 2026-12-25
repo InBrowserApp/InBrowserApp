@@ -1,0 +1,19 @@
+{
+  "title": "Tiêu đề biểu đồ (không bắt buộc)",
+  "data": "Dữ liệu biểu đồ",
+  "hint": "Thêm hàng tiêu đề và 3–10 hàng, mỗi hàng gồm một tiêu chí và 1–3 điểm. Ngăn cách ô bằng tab, dấu phẩy hoặc dấu chấm phẩy.",
+  "sampleTitle": "Đánh giá tai nghe",
+  "sample": "Tiêu chí,Mẫu A,Mẫu B\nÂm thanh,9,7\nThoải mái,7,9\nPin,8,6\nĐiều khiển,6,8\nGiá trị,7,9",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "maximum": "Điểm tối đa",
+  "chart": "Biểu đồ radar",
+  "png": "Tải PNG",
+  "svg": "Tải SVG",
+  "empty": "Dán bảng có hàng tiêu đề và ít nhất ba tiêu chí.",
+  "header": "Đặt tên cho cột đầu tiên và từng chuỗi dữ liệu (1–3). Tên các chuỗi phải khác nhau.",
+  "invalid": "Kiểm tra hàng {row}. Nhập tiêu chí không trùng và một điểm từ 0 đến {max} cho mỗi chuỗi, tối đa bốn chữ số thập phân.",
+  "limit": "Dùng 3–10 tiêu chí. Nhãn và tên cột tối đa 20 ký tự, tiêu đề tối đa 45 ký tự.",
+  "format": "Kiểm tra dấu phân cách và dấu ngoặc kép trong bảng.",
+  "failed": "Không thể tải biểu đồ. Hãy thử định dạng khác."
+}

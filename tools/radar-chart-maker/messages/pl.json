@@ -1,0 +1,19 @@
+{
+  "title": "Tytuł wykresu (opcjonalnie)",
+  "data": "Dane wykresu",
+  "hint": "Dodaj nagłówek, a następnie 3–10 wierszy z kryterium i 1–3 ocenami w każdym. Oddzielaj komórki tabulatorami, przecinkami lub średnikami.",
+  "sampleTitle": "Oceny słuchawek",
+  "sample": "Kryterium,Model A,Model B\nDźwięk,9,7\nWygoda,7,9\nBateria,8,6\nSterowanie,6,8\nOpłacalność,7,9",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "maximum": "Maksymalna ocena",
+  "chart": "Wykres radarowy",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "empty": "Wklej tabelę z nagłówkiem i co najmniej trzema kryteriami.",
+  "header": "Nazwij pierwszą kolumnę i każdą z 1–3 serii danych. Nazwy serii muszą być różne.",
+  "invalid": "Sprawdź wiersz {row}. Wpisz niepowtarzające się kryterium i ocenę od 0 do {max} dla każdej serii, z maksymalnie czterema miejscami po przecinku.",
+  "limit": "Użyj 3–10 kryteriów. Etykiety i nazwy kolumn mogą mieć do 20 znaków, a tytuł do 45.",
+  "format": "Sprawdź separatory i cudzysłowy w tabeli.",
+  "failed": "Nie udało się pobrać wykresu. Spróbuj innego formatu."
+}

@@ -52,6 +52,7 @@ export {
   ChartPie,
   Droplets,
   ChartLine,
+  ChartRadar,
   ChartSpline,
   TrendingDown,
   Circle,

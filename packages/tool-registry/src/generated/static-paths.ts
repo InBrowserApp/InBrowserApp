@@ -78846,6 +78846,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "radar-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "radar-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "radio-timecode",
     language: "ar",
   },

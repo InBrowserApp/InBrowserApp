@@ -1,0 +1,4 @@
+{
+  "name": "Skapa radardiagram",
+  "description": "Klistra in kalkylbladsdata för att skapa ett radardiagram. Jämför upp till tre profiler på en skala med 5, 10 eller 100 poäng och ladda ner som PNG eller SVG."
+}

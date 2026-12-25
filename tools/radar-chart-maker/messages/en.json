@@ -1,0 +1,19 @@
+{
+  "title": "Chart title (optional)",
+  "data": "Chart data",
+  "hint": "Include a header, then 3–10 rows with a criterion and 1–3 scores each. Separate cells with tabs, commas or semicolons.",
+  "sampleTitle": "Headphone ratings",
+  "sample": "Criterion,Model A,Model B\nSound,9,7\nComfort,7,9\nBattery,8,6\nControls,6,8\nValue,7,9",
+  "clear": "Clear",
+  "example": "Load example",
+  "maximum": "Maximum score",
+  "chart": "Radar chart",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "empty": "Paste a table with a header and at least three criteria.",
+  "header": "Name the first column and each of the 1–3 data series. Give each series a distinct name.",
+  "invalid": "Check row {row}. Enter a unique criterion and one score per series from 0 to {max}, with up to four decimal places.",
+  "limit": "Use 3–10 criteria. Keep labels and column names within 20 characters and the title within 45.",
+  "format": "Check the separators and quotation marks in your table.",
+  "failed": "Could not download the chart. Try the other format."
+}

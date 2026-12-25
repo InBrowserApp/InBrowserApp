@@ -4288,6 +4288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "race-time-predictor",
   },
   {
+    category: "diagram",
+    name: "Pembuat Diagram Radar",
+    slug: "radar-chart-maker",
+  },
+  {
     category: "time",
     name: "Sinkronisasi kode waktu radio",
     slug: "radio-timecode",

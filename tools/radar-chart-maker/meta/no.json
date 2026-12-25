@@ -1,0 +1,4 @@
+{
+  "name": "Lag et radardiagram",
+  "description": "Lim inn regnearkdata for å lage et radardiagram. Sammenlign opptil tre profiler på en skala med 5, 10 eller 100 poeng, og last ned som PNG eller SVG."
+}

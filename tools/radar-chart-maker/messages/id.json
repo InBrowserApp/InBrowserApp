@@ -1,0 +1,19 @@
+{
+  "title": "Judul diagram (opsional)",
+  "data": "Data diagram",
+  "hint": "Sertakan header dan 3–10 baris berisi kriteria serta 1–3 skor. Pisahkan sel dengan tab, koma, atau titik koma.",
+  "sampleTitle": "Penilaian headphone",
+  "sample": "Kriteria,Model A,Model B\nSuara,9,7\nNyaman,7,9\nBaterai,8,6\nKontrol,6,8\nNilai,7,9",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "maximum": "Skor maksimum",
+  "chart": "Diagram radar",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "empty": "Tempel tabel dengan header dan setidaknya tiga kriteria.",
+  "header": "Beri nama kolom pertama dan setiap seri data (1–3). Nama seri harus berbeda.",
+  "invalid": "Periksa baris {row}. Masukkan kriteria yang unik dan satu skor per seri dari 0 hingga {max}, dengan maksimal empat angka desimal.",
+  "limit": "Gunakan 3–10 kriteria. Label dan nama kolom maksimal 20 karakter, judul maksimal 45 karakter.",
+  "format": "Periksa pemisah dan tanda kutip dalam tabel.",
+  "failed": "Diagram tidak dapat diunduh. Coba format lainnya."
+}

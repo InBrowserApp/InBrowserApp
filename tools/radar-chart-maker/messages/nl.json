@@ -1,0 +1,19 @@
+{
+  "title": "Grafiektitel (optioneel)",
+  "data": "Grafiekgegevens",
+  "hint": "Voeg een kopregel toe en daarna 3–10 rijen met elk een criterium en 1–3 scores. Scheid cellen met tabs, komma’s of puntkomma’s.",
+  "sampleTitle": "Koptelefoonscores",
+  "sample": "Criterium,Model A,Model B\nGeluid,9,7\nComfort,7,9\nBatterij,8,6\nBediening,6,8\nPrijs-kwaliteit,7,9",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "maximum": "Maximumscore",
+  "chart": "Radardiagram",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "empty": "Plak een tabel met een kopregel en minstens drie criteria.",
+  "header": "Geef de eerste kolom en elk van de 1–3 gegevensreeksen een naam. Elke reeks moet een eigen naam hebben.",
+  "invalid": "Controleer rij {row}. Voer een uniek criterium in en per reeks een score van 0 tot {max}, met maximaal vier decimalen.",
+  "limit": "Gebruik 3–10 criteria. Labels en kolomnamen mogen maximaal 20 tekens hebben en de titel 45.",
+  "format": "Controleer de scheidingstekens en aanhalingstekens in de tabel.",
+  "failed": "De grafiek kon niet worden gedownload. Probeer de andere indeling."
+}
