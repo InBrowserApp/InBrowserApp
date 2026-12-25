@@ -1,0 +1,4 @@
+{
+  "name": "Crear gráfico de radar",
+  "description": "Pega datos de una hoja de cálculo para crear un gráfico de radar. Compara hasta tres perfiles en una escala de 5, 10 o 100 puntos y descarga el resultado en PNG o SVG."
+}

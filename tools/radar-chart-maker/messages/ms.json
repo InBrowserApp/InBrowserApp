@@ -1,0 +1,19 @@
+{
+  "title": "Tajuk carta (pilihan)",
+  "data": "Data carta",
+  "hint": "Sertakan pengepala dan 3–10 baris yang mengandungi kriteria serta 1–3 skor. Pisahkan sel dengan tab, koma atau koma bertitik.",
+  "sampleTitle": "Penilaian fon kepala",
+  "sample": "Kriteria,Model A,Model B\nBunyi,9,7\nSelesa,7,9\nBateri,8,6\nKawalan,6,8\nNilai,7,9",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "maximum": "Skor maksimum",
+  "chart": "Carta radar",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "empty": "Tampal jadual dengan pengepala dan sekurang-kurangnya tiga kriteria.",
+  "header": "Namakan lajur pertama dan setiap siri data (1–3). Nama siri mesti berbeza.",
+  "invalid": "Semak baris {row}. Masukkan kriteria yang unik dan satu skor bagi setiap siri dari 0 hingga {max}, dengan sehingga empat tempat perpuluhan.",
+  "limit": "Gunakan 3–10 kriteria. Label dan nama lajur maksimum 20 aksara, tajuk maksimum 45 aksara.",
+  "format": "Semak pemisah dan tanda petikan dalam jadual.",
+  "failed": "Carta tidak dapat dimuat turun. Cuba format lain."
+}

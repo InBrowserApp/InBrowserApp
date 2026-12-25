@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtittel (valgfritt)",
+  "data": "Diagramdata",
+  "hint": "Ta med en overskriftsrad og deretter 3–10 rader med ett kriterium og 1–3 poengsummer i hver. Skill cellene med tabulator, komma eller semikolon.",
+  "sampleTitle": "Vurdering av hodetelefoner",
+  "sample": "Kriterium,Modell A,Modell B\nLyd,9,7\nKomfort,7,9\nBatteri,8,6\nBetjening,6,8\nVerdi,7,9",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "maximum": "Maksimal poengsum",
+  "chart": "Radardiagram",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "empty": "Lim inn en tabell med overskriftsrad og minst tre kriterier.",
+  "header": "Gi navn til den første kolonnen og hver av de 1–3 dataseriene. Hver serie må ha et eget navn.",
+  "invalid": "Kontroller rad {row}. Skriv inn et unikt kriterium og én poengsum per serie fra 0 til {max}, med høyst fire desimaler.",
+  "limit": "Bruk 3–10 kriterier. Etiketter og kolonnenavn kan ha høyst 20 tegn og tittelen høyst 45.",
+  "format": "Kontroller skilletegn og anførselstegn i tabellen.",
+  "failed": "Kunne ikke laste ned diagrammet. Prøv det andre formatet."
+}

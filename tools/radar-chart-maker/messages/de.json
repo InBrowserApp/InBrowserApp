@@ -1,0 +1,19 @@
+{
+  "title": "Diagrammtitel (optional)",
+  "data": "Diagrammdaten",
+  "hint": "Kopfzeile und 3–10 Zeilen mit je einem Kriterium und 1–3 Werten einfügen. Zellen durch Tabulatoren, Kommas oder Semikolons trennen.",
+  "sampleTitle": "Kopfhörerbewertung",
+  "sample": "Kriterium,Modell A,Modell B\nKlang,9,7\nKomfort,7,9\nAkku,8,6\nBedienung,6,8\nPreis-Leistung,7,9",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "maximum": "Höchstwert",
+  "chart": "Netzdiagramm",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "empty": "Eine Tabelle mit Kopfzeile und mindestens drei Kriterien einfügen.",
+  "header": "Erste Spalte und jede der 1–3 Datenreihen benennen. Jede Datenreihe braucht einen eigenen Namen.",
+  "invalid": "Zeile {row} prüfen. Ein eindeutiges Kriterium und pro Datenreihe einen Wert von 0 bis {max} mit höchstens vier Nachkommastellen eingeben.",
+  "limit": "3–10 Kriterien verwenden. Beschriftungen und Spaltennamen dürfen höchstens 20 Zeichen, der Titel höchstens 45 Zeichen haben.",
+  "format": "Trennzeichen und Anführungszeichen in der Tabelle prüfen.",
+  "failed": "Diagramm konnte nicht heruntergeladen werden. Das andere Format versuchen."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Diagramtitel (valfritt)",
+  "data": "Diagramdata",
+  "hint": "Ta med en rubrikrad och sedan 3–10 rader med ett kriterium och 1–3 poäng vardera. Separera cellerna med tabbar, kommatecken eller semikolon.",
+  "sampleTitle": "Betyg på hörlurar",
+  "sample": "Kriterium,Modell A,Modell B\nLjud,9,7\nKomfort,7,9\nBatteri,8,6\nReglage,6,8\nPrisvärdhet,7,9",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "maximum": "Högsta poäng",
+  "chart": "Radardiagram",
+  "png": "Ladda ner PNG",
+  "svg": "Ladda ner SVG",
+  "empty": "Klistra in en tabell med rubrikrad och minst tre kriterier.",
+  "header": "Namnge den första kolumnen och var och en av de 1–3 dataserierna. Varje serie måste ha ett eget namn.",
+  "invalid": "Kontrollera rad {row}. Ange ett unikt kriterium och en poäng per serie från 0 till {max}, med högst fyra decimaler.",
+  "limit": "Använd 3–10 kriterier. Etiketter och kolumnnamn får ha högst 20 tecken och titeln högst 45.",
+  "format": "Kontrollera avgränsare och citattecken i tabellen.",
+  "failed": "Diagrammet kunde inte laddas ner. Prova det andra formatet."
+}

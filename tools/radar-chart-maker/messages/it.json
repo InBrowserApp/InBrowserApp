@@ -1,0 +1,19 @@
+{
+  "title": "Titolo del grafico (facoltativo)",
+  "data": "Dati del grafico",
+  "hint": "Includi un’intestazione e da 3 a 10 righe con un criterio e 1–3 valori ciascuna. Separa le celle con tabulazioni, virgole o punti e virgola.",
+  "sampleTitle": "Valutazioni cuffie",
+  "sample": "Criterio,Modello A,Modello B\nSuono,9,7\nComfort,7,9\nBatteria,8,6\nComandi,6,8\nQualità-prezzo,7,9",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "maximum": "Punteggio massimo",
+  "chart": "Grafico radar",
+  "png": "Scarica PNG",
+  "svg": "Scarica SVG",
+  "empty": "Incolla una tabella con intestazione e almeno tre criteri.",
+  "header": "Assegna un nome alla prima colonna e a ciascuna delle 1–3 serie. Ogni serie deve avere un nome diverso.",
+  "invalid": "Controlla la riga {row}. Inserisci un criterio univoco e un punteggio per serie da 0 a {max}, con al massimo quattro decimali.",
+  "limit": "Usa da 3 a 10 criteri. Etichette e nomi delle colonne possono avere fino a 20 caratteri, il titolo fino a 45.",
+  "format": "Controlla i separatori e le virgolette nella tabella.",
+  "failed": "Impossibile scaricare il grafico. Prova l’altro formato."
+}

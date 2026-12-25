@@ -1,0 +1,19 @@
+{
+  "title": "Título del gráfico (opcional)",
+  "data": "Datos del gráfico",
+  "hint": "Incluye una cabecera y entre 3 y 10 filas con un criterio y de 1 a 3 valores cada una. Separa las celdas con tabulaciones, comas o punto y coma.",
+  "sampleTitle": "Valoración de auriculares",
+  "sample": "Criterio,Modelo A,Modelo B\nSonido,9,7\nComodidad,7,9\nBatería,8,6\nControles,6,8\nCalidad-precio,7,9",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "maximum": "Puntuación máxima",
+  "chart": "Gráfico de radar",
+  "png": "Descargar PNG",
+  "svg": "Descargar SVG",
+  "empty": "Pega una tabla con cabecera y al menos tres criterios.",
+  "header": "Pon nombre a la primera columna y a cada una de las 1–3 series. Cada serie debe tener un nombre distinto.",
+  "invalid": "Revisa la fila {row}. Introduce un criterio único y una puntuación por serie entre 0 y {max}, con hasta cuatro decimales.",
+  "limit": "Usa entre 3 y 10 criterios. Las etiquetas y los nombres de columnas admiten hasta 20 caracteres y el título hasta 45.",
+  "format": "Revisa los separadores y las comillas de la tabla.",
+  "failed": "No se pudo descargar el gráfico. Prueba el otro formato."
+}

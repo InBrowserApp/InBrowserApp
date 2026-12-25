@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "race-time-predictor",
   },
   {
+    category: "diagram",
+    name: "レーダーチャート作成",
+    slug: "radar-chart-maker",
+  },
+  {
     category: "time",
     name: "電波タイムコード同期",
     slug: "radio-timecode",

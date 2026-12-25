@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "race-time-predictor",
   },
   {
+    category: "diagram",
+    name: "Creare un grafico radar",
+    slug: "radar-chart-maker",
+  },
+  {
     category: "time",
     name: "Sincronizzazione del codice orario radio",
     slug: "radio-timecode",

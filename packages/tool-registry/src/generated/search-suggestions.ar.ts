@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "race-time-predictor",
   },
   {
+    category: "diagram",
+    name: "منشئ المخططات الرادارية",
+    slug: "radar-chart-maker",
+  },
+  {
     category: "time",
     name: "مزامنة رموز التوقيت الراديوية",
     slug: "radio-timecode",

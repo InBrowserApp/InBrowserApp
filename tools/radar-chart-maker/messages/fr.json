@@ -1,0 +1,19 @@
+{
+  "title": "Titre du graphique (facultatif)",
+  "data": "Données du graphique",
+  "hint": "Ajoutez un en-tête, puis 3 à 10 lignes avec un critère et 1 à 3 valeurs chacune. Séparez les cellules par des tabulations, virgules ou points-virgules.",
+  "sampleTitle": "Notes des casques",
+  "sample": "Critère,Modèle A,Modèle B\nSon,9,7\nConfort,7,9\nBatterie,8,6\nCommandes,6,8\nRapport qualité-prix,7,9",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "maximum": "Note maximale",
+  "chart": "Graphique radar",
+  "png": "Télécharger en PNG",
+  "svg": "Télécharger en SVG",
+  "empty": "Collez un tableau avec un en-tête et au moins trois critères.",
+  "header": "Nommez la première colonne et chacune des 1 à 3 séries. Chaque série doit avoir un nom distinct.",
+  "invalid": "Vérifiez la ligne {row}. Saisissez un critère unique et une note par série entre 0 et {max}, avec quatre décimales au maximum.",
+  "limit": "Utilisez 3 à 10 critères. Les libellés et les noms de colonnes sont limités à 20 caractères, le titre à 45.",
+  "format": "Vérifiez les séparateurs et les guillemets du tableau.",
+  "failed": "Le graphique n’a pas pu être téléchargé. Essayez l’autre format."
+}
