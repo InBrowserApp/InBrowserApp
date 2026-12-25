@@ -1,0 +1,23 @@
+{
+  "inputs": "Ukuran tangga",
+  "unit": "Satuan panjang",
+  "rise": "Tinggi antarlantai",
+  "run": "Panjang horizontal tangga",
+  "count": "Jumlah anak tangga",
+  "hint": "Lantai atas menjadi pijakan terakhir.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "invalidLength": "Masukkan ukuran lebih dari nol tanpa pemisah ribuan.",
+  "invalidCount": "Masukkan bilangan bulat dari 2 hingga 100.",
+  "results": "Ukuran anak tangga",
+  "height": "Tinggi anak tangga",
+  "going": "Lebar efektif pijakan",
+  "treads": "Jumlah pijakan di bawah bordes",
+  "pitch": "Sudut kemiringan tangga",
+  "stride": "Panjang langkah (2R + G)",
+  "diagram": "Tampak samping tangga lurus",
+  "empty": "Isi ketiga kolom untuk melihat gambar anak tangga.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

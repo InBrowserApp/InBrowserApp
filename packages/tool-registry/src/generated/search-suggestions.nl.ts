@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rechte trap berekenen",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Calculator voor standaardafwijking en percentielen",
     slug: "standard-deviation-percentile-calculator",
   },

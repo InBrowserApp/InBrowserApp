@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "계단 계산기",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "표준편차와 백분위수 계산기",
     slug: "standard-deviation-percentile-calculator",
   },

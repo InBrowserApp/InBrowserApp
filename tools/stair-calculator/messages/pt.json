@@ -1,0 +1,23 @@
+{
+  "inputs": "Dimensões do lance",
+  "unit": "Unidade de comprimento",
+  "rise": "Desnível total",
+  "run": "Comprimento horizontal total",
+  "count": "Número de espelhos",
+  "hint": "O piso do andar superior serve de pisada para o último degrau.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "invalidLength": "Informe uma medida maior que zero, sem separador de milhar.",
+  "invalidCount": "Informe um número inteiro de 2 a 100.",
+  "results": "Dimensões dos degraus",
+  "height": "Altura do espelho",
+  "going": "Profundidade útil da pisada",
+  "treads": "Pisadas abaixo do patamar",
+  "pitch": "Inclinação da escada",
+  "stride": "Comprimento do passo (2R + G)",
+  "diagram": "Vista lateral do lance reto",
+  "empty": "Preencha os três campos para ver os degraus.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

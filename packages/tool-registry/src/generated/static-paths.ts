@@ -85930,6 +85930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stair-calculator",
+    language: "ar",
+  },
+  {
+    slug: "stair-calculator",
+    language: "de",
+  },
+  {
+    slug: "stair-calculator",
+    language: "en",
+  },
+  {
+    slug: "stair-calculator",
+    language: "es",
+  },
+  {
+    slug: "stair-calculator",
+    language: "fr",
+  },
+  {
+    slug: "stair-calculator",
+    language: "he",
+  },
+  {
+    slug: "stair-calculator",
+    language: "hi",
+  },
+  {
+    slug: "stair-calculator",
+    language: "id",
+  },
+  {
+    slug: "stair-calculator",
+    language: "it",
+  },
+  {
+    slug: "stair-calculator",
+    language: "ja",
+  },
+  {
+    slug: "stair-calculator",
+    language: "ko",
+  },
+  {
+    slug: "stair-calculator",
+    language: "ms",
+  },
+  {
+    slug: "stair-calculator",
+    language: "nl",
+  },
+  {
+    slug: "stair-calculator",
+    language: "no",
+  },
+  {
+    slug: "stair-calculator",
+    language: "pl",
+  },
+  {
+    slug: "stair-calculator",
+    language: "pt",
+  },
+  {
+    slug: "stair-calculator",
+    language: "ru",
+  },
+  {
+    slug: "stair-calculator",
+    language: "sv",
+  },
+  {
+    slug: "stair-calculator",
+    language: "th",
+  },
+  {
+    slug: "stair-calculator",
+    language: "tr",
+  },
+  {
+    slug: "stair-calculator",
+    language: "vi",
+  },
+  {
+    slug: "stair-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "stair-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "standard-deviation-percentile-calculator",
     language: "ar",
   },

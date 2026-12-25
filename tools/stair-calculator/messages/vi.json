@@ -1,0 +1,23 @@
+{
+  "inputs": "Kích thước vế thang",
+  "unit": "Đơn vị độ dài",
+  "rise": "Chiều cao giữa hai tầng",
+  "run": "Chiều dài theo phương ngang",
+  "count": "Số cổ bậc",
+  "hint": "Sàn tầng trên được tính là mặt bậc cuối cùng.",
+  "clear": "Xóa",
+  "example": "Dùng số liệu mẫu",
+  "invalidLength": "Nhập độ dài lớn hơn 0 và bỏ dấu phân cách hàng nghìn.",
+  "invalidCount": "Nhập số nguyên từ 2 đến 100.",
+  "results": "Kích thước bậc thang",
+  "height": "Chiều cao cổ bậc",
+  "going": "Chiều rộng mặt bậc (từ mũi đến mũi)",
+  "treads": "Số mặt bậc dưới chiếu tới",
+  "pitch": "Góc nghiêng cầu thang",
+  "stride": "Chiều dài bước chân (2R + G)",
+  "diagram": "Hình chiếu cạnh của vế thang thẳng",
+  "empty": "Nhập đủ ba giá trị để xem sơ đồ bậc thang.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

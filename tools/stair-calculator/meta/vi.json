@@ -1,0 +1,4 @@
+{
+  "name": "Tính kích thước cầu thang thẳng",
+  "description": "Nhập chiều cao giữa hai tầng, chiều dài theo phương ngang và số bậc để tính chiều cao cổ bậc, chiều rộng mặt bậc và góc nghiêng. So sánh các phương án qua hình chiếu cạnh vẽ theo tỷ lệ."
+}

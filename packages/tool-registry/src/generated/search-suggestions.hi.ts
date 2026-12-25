@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "सीढ़ी कैलकुलेटर",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "मानक विचलन और प्रतिशतक कैलकुलेटर",
     slug: "standard-deviation-percentile-calculator",
   },

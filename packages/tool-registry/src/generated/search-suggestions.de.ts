@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Treppenrechner",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Rechner für Standardabweichung und Perzentile",
     slug: "standard-deviation-percentile-calculator",
   },

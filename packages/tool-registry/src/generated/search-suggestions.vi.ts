@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính kích thước cầu thang thẳng",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính độ lệch chuẩn và bách phân vị",
     slug: "standard-deviation-percentile-calculator",
   },

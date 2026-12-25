@@ -121142,6 +121142,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stair-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "stair calculator",
+      "staircase",
+      "stairs rise and run",
+      "riser height",
+      "tread depth",
+      "stair angle",
+      "Blondel formula",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدرج",
+        description:
+          "أدخل الارتفاع الكلي للدرج وامتداده الأفقي وعدد القوائم لحساب ارتفاع كل درجة وعمق النائمة وزاوية الميل. قارن بين تصاميم الدرج المستقيم في منظر جانبي مرسوم بمقياس محدد.",
+      },
+      de: {
+        name: "Treppenrechner",
+        description:
+          "Berechne Stufenhöhe, Auftritt und Steigungswinkel aus Geschosshöhe, Lauflänge und Anzahl der Steigungen. Vergleiche gerade Treppen in der maßstäblichen Seitenansicht.",
+      },
+      en: {
+        name: "Stair Calculator",
+        description:
+          "Enter the total rise, horizontal run and number of risers to calculate step height, tread depth and pitch. Compare straight stair layouts in a scaled side view.",
+      },
+      es: {
+        name: "Calculadora de escaleras",
+        description:
+          "Introduce el desnivel, la longitud horizontal y el número de contrahuellas para calcular la altura y la profundidad de cada peldaño y la inclinación de la escalera. Compara diseños de escaleras rectas en una vista lateral a escala.",
+      },
+      fr: {
+        name: "Calculateur d’escalier droit",
+        description:
+          "Saisissez la hauteur à monter, le reculement et le nombre de contremarches pour calculer la hauteur de marche, le giron et la pente. Comparez les configurations sur une vue de profil à l’échelle.",
+      },
+      he: {
+        name: "מחשבון מדרגות",
+        description:
+          "הזינו את הפרש הגבהים בין הקומות, את האורך האופקי של המהלך ואת מספר הרומים כדי לחשב את גובה המדרגה, עומק השלח וזווית השיפוע. השוו בין אפשרויות תכנון של מדרגות ישרות בעזרת מבט צד בקנה מידה.",
+      },
+      hi: {
+        name: "सीढ़ी कैलकुलेटर",
+        description:
+          "कुल ऊँचाई, क्षैतिज दूरी और राइज़र की संख्या दर्ज करें। हर पायदान की ऊँचाई और गहराई निकालें और सीढ़ी के झुकाव का कोण जानें। सीधी सीढ़ी के अलग-अलग डिज़ाइन की तुलना के लिए बगल से उनका चित्र सही अनुपात में देखें।",
+      },
+      id: {
+        name: "Kalkulator Tangga Lurus",
+        description:
+          "Masukkan tinggi antarlantai, panjang horizontal tangga, dan jumlah anak tangga untuk menghitung tinggi tiap anak tangga, lebar pijakan, dan sudut kemiringan. Bandingkan rancangan tangga lurus lewat gambar tampak samping berskala.",
+      },
+      it: {
+        name: "Calcolo delle scale rettilinee",
+        description:
+          "Inserisci il dislivello, lo sviluppo in pianta e il numero di alzate per calcolare alzata, pedata e inclinazione della scala. Confronta le soluzioni nella vista laterale in scala.",
+      },
+      ja: {
+        name: "階段寸法計算ツール",
+        description:
+          "階高、水平距離、段数を入力すると、階段の蹴上げ、踏面、勾配角度を計算します。寸法に比例して描いた側面図で直階段の設計案を比較できます。",
+      },
+      ko: {
+        name: "계단 계산기",
+        description:
+          "계단의 전체 높이와 수평 길이, 단수를 입력하면 단높이, 단너비, 경사각을 계산합니다. 실제 비율로 그린 측면도에서 직선 계단의 설계안을 비교해 보세요.",
+      },
+      ms: {
+        name: "Kalkulator Tangga",
+        description:
+          "Masukkan ketinggian antara lantai, jarak mendatar dan bilangan penaik untuk mengira tinggi anak tangga, lebar jejak dan sudut cerun. Bandingkan reka bentuk tangga lurus melalui pandangan sisi berskala.",
+      },
+      nl: {
+        name: "Rechte trap berekenen",
+        description:
+          "Vul de verdiepingshoogte, de horizontale lengte en het aantal optredes in om de optrede, aantrede en hellingshoek te berekenen. Vergelijk trapontwerpen in een zijaanzicht op schaal.",
+      },
+      no: {
+        name: "Trappekalkulator",
+        description:
+          "Oppgi etasjehøyde, horisontal lengde og antall opptrinn for å beregne trinnhøyde, inntrinn og stigningsvinkel. Sammenlign ulike løsninger for en rett trapp i en målestokkriktig tegning sett fra siden.",
+      },
+      pl: {
+        name: "Kalkulator schodów prostych",
+        description:
+          "Podaj różnicę poziomów, długość biegu w poziomie i liczbę podstopnic. Oblicz wysokość i głębokość stopni oraz kąt nachylenia schodów. Porównaj warianty na rysunku w skali przedstawiającym schody z boku.",
+      },
+      pt: {
+        name: "Calculadora de escadas",
+        description:
+          "Informe o desnível total, o comprimento horizontal e o número de espelhos para calcular a altura e a profundidade dos degraus e a inclinação da escada. Compare diferentes configurações de escadas retas em uma vista lateral em escala.",
+      },
+      ru: {
+        name: "Калькулятор прямой лестницы",
+        description:
+          "Введите высоту лестницы, её длину в плане и число подъёмов, чтобы рассчитать высоту ступени, ширину проступи и угол наклона. Сравните варианты на схеме в масштабе с видом сбоку.",
+      },
+      sv: {
+        name: "Trappkalkylator",
+        description:
+          "Ange våningshöjd, horisontell längd och antal sättsteg för att beräkna steghöjd, stegdjup och lutning. Jämför raka trappor i en skalenlig sidovy.",
+      },
+      th: {
+        name: "โปรแกรมคำนวณบันได",
+        description:
+          "กรอกความสูงระหว่างชั้น ระยะแนวราบ และจำนวนลูกตั้ง เพื่อคำนวณความสูงลูกตั้ง ความลึกลูกนอน และมุมเอียงของบันได เปรียบเทียบแบบบันไดตรงจากภาพด้านข้างตามมาตราส่วน",
+      },
+      tr: {
+        name: "Merdiven Hesaplama",
+        description:
+          "Kat yüksekliğini, yatay uzunluğu ve rıht sayısını girerek rıht yüksekliğini, basamak genişliğini ve merdiven eğim açısını hesaplayın. Farklı düz merdiven tasarımlarını ölçekli yan görünümde karşılaştırın.",
+      },
+      vi: {
+        name: "Tính kích thước cầu thang thẳng",
+        description:
+          "Nhập chiều cao giữa hai tầng, chiều dài theo phương ngang và số bậc để tính chiều cao cổ bậc, chiều rộng mặt bậc và góc nghiêng. So sánh các phương án qua hình chiếu cạnh vẽ theo tỷ lệ.",
+      },
+      "zh-CN": {
+        name: "楼梯计算器",
+        description:
+          "输入楼梯总高度、水平投影长度和踏步级数，计算踏步高度、踏步宽度和楼梯倾角。通过按比例绘制的侧视图比较不同的直楼梯设计方案。",
+      },
+      "zh-TW": {
+        name: "樓梯計算機",
+        description:
+          "輸入樓層高差、樓梯水平總長和級數，即可算出每階的級高、級深和樓梯傾角，並透過按比例繪製的側視圖比較不同的直線樓梯配置。",
+      },
+    },
+  },
+  {
     slug: "standard-deviation-percentile-calculator",
     category: "math",
     icon: "chart-no-axes-column-increasing",

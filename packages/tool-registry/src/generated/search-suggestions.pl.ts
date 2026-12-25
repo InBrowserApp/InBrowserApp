@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator schodów prostych",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator odchylenia standardowego i percentyli",
     slug: "standard-deviation-percentile-calculator",
   },

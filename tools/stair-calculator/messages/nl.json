@@ -1,0 +1,23 @@
+{
+  "inputs": "Afmetingen van de trap",
+  "unit": "Lengte-eenheid",
+  "rise": "Verdiepingshoogte",
+  "run": "Totale horizontale lengte",
+  "count": "Aantal optredes",
+  "hint": "De vloer van de bovenverdieping vormt de laatste trede.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "invalidLength": "Vul een lengte groter dan nul in zonder scheidingstekens voor duizendtallen.",
+  "invalidCount": "Vul een geheel getal van 2 tot en met 100 in.",
+  "results": "Afmetingen van de treden",
+  "height": "Optrede (tredehoogte)",
+  "going": "Aantrede (van neus tot neus)",
+  "treads": "Treden onder het bordes",
+  "pitch": "Hellingshoek",
+  "stride": "Staplengte (2R + G)",
+  "diagram": "Zijaanzicht van de rechte trap",
+  "empty": "Vul alle drie de waarden in om de treden te zien.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

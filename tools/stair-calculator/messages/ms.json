@@ -1,0 +1,23 @@
+{
+  "inputs": "Ukuran tangga",
+  "unit": "Unit panjang",
+  "rise": "Ketinggian antara lantai",
+  "run": "Jumlah jarak mendatar",
+  "count": "Bilangan penaik",
+  "hint": "Lantai atas berfungsi sebagai jejak terakhir.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "invalidLength": "Masukkan ukuran yang lebih besar daripada sifar tanpa pemisah ribu.",
+  "invalidCount": "Masukkan nombor bulat dari 2 hingga 100.",
+  "results": "Ukuran anak tangga",
+  "height": "Tinggi penaik",
+  "going": "Lebar jejak (jarak mendatar)",
+  "treads": "Bilangan jejak di bawah pelantar",
+  "pitch": "Sudut cerun tangga",
+  "stride": "Panjang langkah (2R + G)",
+  "diagram": "Pandangan sisi tangga lurus",
+  "empty": "Masukkan ketiga-tiga nilai untuk melihat gambar rajah tangga.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

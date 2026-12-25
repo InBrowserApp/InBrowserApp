@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор прямой лестницы",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор стандартного отклонения и процентилей",
     slug: "standard-deviation-percentile-calculator",
   },

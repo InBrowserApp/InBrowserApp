@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Tangga",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Sisihan Piawai dan Persentil",
     slug: "standard-deviation-percentile-calculator",
   },

@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة الدرج",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة الانحراف المعياري والمئينات",
     slug: "standard-deviation-percentile-calculator",
   },

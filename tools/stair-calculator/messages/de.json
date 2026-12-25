@@ -1,0 +1,23 @@
+{
+  "inputs": "Maße des Treppenlaufs",
+  "unit": "Längeneinheit",
+  "rise": "Geschosshöhe",
+  "run": "Lauflänge (waagerecht)",
+  "count": "Anzahl der Steigungen",
+  "hint": "Der obere Fußboden dient als letzte Trittstufe.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "invalidLength": "Gib eine Länge größer als null ohne Tausendertrennzeichen ein.",
+  "invalidCount": "Gib eine ganze Zahl von 2 bis 100 ein.",
+  "results": "Stufenmaße",
+  "height": "Stufenhöhe (R)",
+  "going": "Auftritt (G)",
+  "treads": "Trittstufen unterhalb des Podests",
+  "pitch": "Steigungswinkel",
+  "stride": "Schrittmaß (2R + G)",
+  "diagram": "Seitenansicht des geraden Treppenlaufs",
+  "empty": "Gib alle drei Werte ein, um die Stufen zu sehen.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

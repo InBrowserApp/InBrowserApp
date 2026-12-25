@@ -4674,6 +4674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מדרגות",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון סטיית תקן ואחוזונים",
     slug: "standard-deviation-percentile-calculator",
   },
