@@ -137,7 +137,6 @@ export default function AddLineNumbers({
             </span>
           </div>
           <Textarea
-            data-line-number-editor=""
             id={id + "-output"}
             className={editor}
             readOnly

@@ -36,8 +36,8 @@ const IntroSection = resolveLocale<AstroComponentFactory>(
 
 <style is:global>
   /* Chromium can spend seconds traversing closed disclosures when selecting
-     thousands of lines. Skip their contents only while editing this tool. */
-  body:has([data-line-number-editor]:focus) details:not([open])::details-content {
+     thousands of lines. Skip their contents only on this tool page. */
+  body:has([data-line-number-editor]) details:not([open])::details-content {
     display: none;
   }
 </style>
