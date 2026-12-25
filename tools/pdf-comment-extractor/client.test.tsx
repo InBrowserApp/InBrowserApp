@@ -81,8 +81,8 @@ it("rejects excessive document sizes, pages and comment data without partial exp
   pages([{ ...note, contentsObj: { str: "x".repeat(2000001) } }])
   expect(await read()).toBe("limit")
 })
-function setup() {
-  const { container } = render(<Client messages={m} lang="en" />)
+function setup(lang = "en") {
+  const { container } = render(<Client messages={m} lang={lang} />)
   return (f = file) =>
     fireEvent.change(container.querySelector('input[type="file"]')!, {
       target: { files: [f] },
@@ -162,4 +162,26 @@ it("terminates the pending document on cancel", async () => {
   expect(destroy).toHaveBeenCalledOnce()
   await act(async () => finish({ numPages: 1 }))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+it("uses rich text only for blank plain comments without repeating popups", async () => {
+  const richText = { str: "Please fix." }
+  pages([
+    { ...note, richText },
+    { subtype: "Text", contentsObj: { str: " " }, richText },
+    { subtype: "Popup", richText },
+  ])
+  expect(await read()).toMatchObject([
+    { comment: "Draft" },
+    { comment: "Please fix." },
+  ])
+})
+it("matches PDF type names independently of Turkish casing", async () => {
+  const choose = setup("tr")
+  pages([{ ...note, subtype: "Ink" }, note])
+  choose()
+  const search = await screen.findByRole("searchbox")
+  fireEvent.change(search, { target: { value: "ink" } })
+  expect(screen.getAllByRole("listitem")).toHaveLength(1)
+  screen.getByText("Ink")
 })

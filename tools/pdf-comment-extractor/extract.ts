@@ -11,6 +11,7 @@ type Annotation = {
   subtype: string
   titleObj?: { str: string }
   contentsObj?: { str: string }
+  richText?: { str: string }
   replyType?: string
   inReplyTo?: string
 }
@@ -57,7 +58,8 @@ export async function extract(
       for (const data of annotations) {
         // Group members inherit the primary annotation's text. Popups mirror it too.
         if (!markup.has(data.subtype) || data.replyType === "Group") continue
-        const comment = data.contentsObj?.str
+        const plain = data.contentsObj?.str
+        const comment = plain?.trim() ? plain : data.richText?.str
         if (!comment?.trim()) continue
         const author = data.titleObj?.str ?? ""
         length += comment.length + author.length

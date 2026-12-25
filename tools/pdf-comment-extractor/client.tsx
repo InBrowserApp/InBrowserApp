@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react"
+import { useState, useEffect, useRef, useMemo } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -78,6 +78,7 @@ export default function Client({ lang, messages: m }: Props) {
     </div>
   )
 }
+const batchSize = 50
 function List({
   notes,
   name,
@@ -85,16 +86,20 @@ function List({
   lang,
 }: Props & { notes: Note[]; name: string }) {
   const [search, setSearch] = useState("")
-  const [shown, setShown] = useState(50)
-  const query = search.trim().toLocaleLowerCase(lang)
+  const [shown, setShown] = useState(batchSize)
   const type = (n: Note) => (n.reply ? m.reply + " · " + n.type : n.type)
-  const matches = query
-    ? notes.filter((n) =>
-        [n.author, n.comment, type(n)].some((s) =>
-          s.toLocaleLowerCase(lang).includes(query)
+  const matches = useMemo(() => {
+    const query = search.trim().toLocaleLowerCase(lang)
+    if (!query) return notes
+    const subtype = search.trim().toLowerCase()
+    return notes.filter(
+      (n) =>
+        n.type.toLowerCase().includes(subtype) ||
+        [n.author, n.comment, n.reply ? m.reply : ""].some((value) =>
+          value.toLocaleLowerCase(lang).includes(query)
         )
-      )
-    : notes
+    )
+  }, [search, notes, m.reply, lang])
   const count = (n: number) => n.toLocaleString(lang)
   const page = (n: Note) => m.page + " " + count(n.page)
   function download() {
@@ -157,7 +162,7 @@ function List({
         value={search}
         onChange={(e) => {
           setSearch(e.target.value)
-          setShown(50)
+          setShown(batchSize)
         }}
       />
       {!matches.length ? (
@@ -191,7 +196,7 @@ function List({
         <Button
           className={button}
           variant="outline"
-          onClick={() => setShown(shown + 50)}
+          onClick={() => setShown(shown + batchSize)}
         >
           {m.more}
         </Button>
