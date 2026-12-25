@@ -120,3 +120,20 @@ test("invalid intervals disable copy until corrected", () => {
   click(m.duration)
   expect(screen.getByRole("status").textContent).toContain("25 min")
 })
+
+test("retains localized inputs on a mode change and only flags the invalid field", () => {
+  render(<Tool lang="en" messages={m} />)
+  fill(m.hours, "０８")
+  fill(m.minutes, "०५")
+  click(m.bed)
+  click(m.wake)
+  screen.getByDisplayValue("０８")
+  screen.getByDisplayValue("०५")
+  fill(m.minutes, "60")
+  expect(screen.getByLabelText(m.hours).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
+  expect(screen.getByLabelText(m.minutes).getAttribute("aria-invalid")).toBe(
+    "true"
+  )
+})

@@ -38,8 +38,13 @@ export function schedule(mode: Mode, input: Input) {
     return { error: "clockError", field: "bed" } as const
   if (mode !== "wake" && Number.isNaN(wake))
     return { error: "clockError", field: "wake" } as const
-  if (mode !== "duration" && (!goal || hours > 23 || minutes > 59))
-    return { error: "goalError", field: "goal" } as const
+  if (mode !== "duration") {
+    if (Number.isNaN(hours) || hours > 23)
+      return { error: "goalError", field: "hours" } as const
+    if (Number.isNaN(minutes) || minutes > 59)
+      return { error: "goalError", field: "minutes" } as const
+    if (goal === 0) return { error: "goalError", field: "goal" } as const
+  }
   if (!Number.isFinite(delay) || delay > 180)
     return { error: "delayError", field: "delay" } as const
   // Use the given clock as day zero, keeping signed minutes for day labels.

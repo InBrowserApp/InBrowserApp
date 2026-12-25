@@ -31,14 +31,17 @@ export default function SleepCalculator({
   useEffect(() => setReady(true), [])
   const plan = schedule(mode, input)
   function change(next: Mode) {
-    if (!plan.error)
-      setInput({
-        ...input,
-        bed: time(plan.bed),
-        wake: time(plan.wake),
-        hours: String(Math.floor(plan.duration / 60)),
-        minutes: String(plan.duration % 60),
-      })
+    if (next === mode) return
+    if (!plan.error) {
+      const computed =
+        mode === "duration"
+          ? {
+              hours: String(Math.floor(plan.duration / 60)),
+              minutes: String(plan.duration % 60),
+            }
+          : { [mode]: time(plan[mode]) }
+      setInput({ ...input, ...computed })
+    }
     setMode(next)
   }
   function duration(value: number) {
