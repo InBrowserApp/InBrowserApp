@@ -12,8 +12,15 @@ export default function OvenTemperatureConverter({
 }) {
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [selected, setSelected] = useState(5)
-  const current = settings[selected]!
+  const [current, setCurrent] = useState(() =>
+    settings.find((row) => row.fahrenheit === 350)!
+  )
+  const titles = {
+    fahrenheit: "°F",
+    celsius: "°C",
+    fan: m.fanShort,
+    gas: m.gasShort,
+  }
   const summary = scales.map((k) => m[k] + ": " + current[k]).join("\n")
   return (
     <div className="grid min-w-0 gap-6 [overflow-wrap:anywhere]">
@@ -24,9 +31,8 @@ export default function OvenTemperatureConverter({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-medium">{m.settings}</h2>
           <ToolCopyButton
-            key={selected}
+            key={current.gas}
             value={summary}
-            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -45,7 +51,7 @@ export default function OvenTemperatureConverter({
                 className="h-12 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-xl font-semibold tabular-nums dark:scheme-dark"
                 dir="ltr"
                 value={current[k]}
-                onChange={(e) => setSelected(e.target.selectedIndex)}
+                onChange={(e) => setCurrent(settings[e.target.selectedIndex]!)}
               >
                 {settings.map((row) => (
                   <option key={row.gas} value={row[k]}>
@@ -65,24 +71,24 @@ export default function OvenTemperatureConverter({
         <caption className="pb-3 text-start text-lg font-medium">
           {m.chart}
         </caption>
-        <thead className="bg-muted text-muted-foreground">
+        <thead className="bg-muted text-foreground">
           <tr>
-            {["°F", "°C", m.fanShort, m.gasShort].map((title) => (
+            {scales.map((k) => (
               <th
                 className="px-1 py-2 font-medium max-sm:[&:nth-child(-n+2)]:w-[18%]"
                 scope="col"
-                key={title}
+                key={k}
               >
-                <bdi>{title}</bdi>
+                <bdi>{titles[k]}</bdi>
               </th>
             ))}
           </tr>
         </thead>
         <tbody>
-          {settings.map((row, i) => (
+          {settings.map((row) => (
             <tr
               key={row.gas}
-              aria-current={selected === i}
+              aria-current={current === row}
               className="border-b aria-[current=true]:bg-primary aria-[current=true]:font-semibold aria-[current=true]:text-primary-foreground"
             >
               {scales.map((k) => (
