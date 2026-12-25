@@ -146224,6 +146224,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-to-webp",
+    category: "video",
+    secondaryCategories: ["image"],
+    icon: "film",
+    tags: [
+      "video to WebP",
+      "MP4 to WebP",
+      "animated WebP",
+      "WebM to WebP",
+      "looping animation",
+      "clip",
+      "trim",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الفيديو إلى WebP متحرك",
+        description:
+          "حوّل مقطع فيديو إلى WebP متحرك متكرر. قص MP4 أو WebM واضبط العرض ومعدل الإطارات ثم عاين الحركة ونزّلها.",
+      },
+      de: {
+        name: "Video zu animiertem WebP",
+        description:
+          "Wandle einen Videoclip in ein animiertes WebP mit Endlosschleife um. Schneide MP4 oder WebM zu, wähle Breite und Bildrate und lade die Animation herunter.",
+      },
+      en: {
+        name: "Video to Animated WebP",
+        description:
+          "Turn a video clip into a looping animated WebP. Trim an MP4 or WebM, set the width and frame rate, then preview and download the animation in your browser.",
+      },
+      es: {
+        name: "Vídeo a WebP animado",
+        description:
+          "Convierte un fragmento de vídeo en WebP animado en bucle. Recorta MP4 o WebM, ajusta ancho y fotogramas y descarga la animación en el navegador.",
+      },
+      fr: {
+        name: "Vidéo en WebP animé",
+        description:
+          "Transformez un extrait vidéo en WebP animé en boucle. Découpez un MP4 ou WebM, réglez largeur et fréquence d’images et téléchargez l’animation dans votre navigateur.",
+      },
+      he: {
+        name: "וידאו ל־WebP מונפש",
+        description:
+          "הפכו קטע וידאו ל־WebP מונפש בלולאה. חתכו MP4 או WebM, הגדירו רוחב וקצב פריימים וצפו באנימציה והורידו אותה.",
+      },
+      hi: {
+        name: "वीडियो से एनिमेटेड WebP",
+        description:
+          "वीडियो क्लिप को लूप होने वाले एनिमेटेड WebP में बदलें। MP4 या WebM काटें, चौड़ाई और फ़्रेम दर तय करें और परिणाम डाउनलोड करें।",
+      },
+      id: {
+        name: "Video ke WebP Animasi",
+        description:
+          "Ubah klip video menjadi WebP animasi berulang. Potong MP4 atau WebM, atur lebar dan laju bingkai, lalu pratinjau dan unduh.",
+      },
+      it: {
+        name: "Video in WebP animato",
+        description:
+          "Trasforma una clip video in un WebP animato in loop. Taglia MP4 o WebM, imposta larghezza e frequenza e scarica l’animazione nel browser.",
+      },
+      ja: {
+        name: "動画からアニメーションWebPへ",
+        description:
+          "動画をループするアニメーションWebPに変換。MP4やWebMを切り取り、幅とフレームレートを設定してブラウザーでプレビュー・ダウンロードできます。",
+      },
+      ko: {
+        name: "동영상을 애니메이션 WebP로",
+        description:
+          "동영상 클립을 반복되는 애니메이션 WebP로 만듭니다. MP4 또는 WebM을 자르고 너비와 프레임 속도를 설정해 브라우저에서 미리 보고 다운로드하세요.",
+      },
+      ms: {
+        name: "Video kepada WebP Animasi",
+        description:
+          "Tukar klip video kepada WebP animasi berulang. Pangkas MP4 atau WebM, tetapkan lebar dan kadar bingkai, kemudian pratonton dan muat turun.",
+      },
+      nl: {
+        name: "Video naar geanimeerde WebP",
+        description:
+          "Maak van een videoclip een herhalende geanimeerde WebP. Knip MP4 of WebM, stel breedte en beeldsnelheid in en download de animatie.",
+      },
+      no: {
+        name: "Video til animert WebP",
+        description:
+          "Gjør et videoklipp om til en animert WebP i løkke. Klipp MP4 eller WebM, angi bredde og bildefrekvens og last ned animasjonen.",
+      },
+      pl: {
+        name: "Wideo na animowany WebP",
+        description:
+          "Zamień klip wideo w zapętlony animowany WebP. Przytnij MP4 lub WebM, ustaw szerokość i liczbę klatek oraz pobierz animację.",
+      },
+      pt: {
+        name: "Vídeo para WebP animado",
+        description:
+          "Transforme um trecho de vídeo em WebP animado em loop. Corte MP4 ou WebM, defina largura e taxa de quadros e baixe a animação no navegador.",
+      },
+      ru: {
+        name: "Видео в анимированный WebP",
+        description:
+          "Преобразуйте видеоклип в зацикленный анимированный WebP. Обрежьте MP4 или WebM, задайте ширину и частоту кадров и скачайте анимацию.",
+      },
+      sv: {
+        name: "Video till animerad WebP",
+        description:
+          "Gör ett videoklipp till en animerad WebP i loop. Trimma MP4 eller WebM, ange bredd och bildfrekvens och ladda ner animationen.",
+      },
+      th: {
+        name: "วิดีโอเป็น WebP เคลื่อนไหว",
+        description:
+          "เปลี่ยนคลิปวิดีโอเป็น WebP เคลื่อนไหวแบบวนซ้ำ ตัด MP4 หรือ WebM ตั้งความกว้างและอัตราเฟรม แล้วดูตัวอย่างและดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Videodan Hareketli WebP’ye",
+        description:
+          "Video klibini döngülü hareketli WebP’ye dönüştürün. MP4 veya WebM kırpın, genişliği ve kare hızını ayarlayın ve animasyonu tarayıcıda indirin.",
+      },
+      vi: {
+        name: "Chuyển video thành WebP động",
+        description:
+          "Biến clip thành WebP động lặp lại. Cắt MP4 hoặc WebM, đặt chiều rộng và tốc độ khung hình, rồi xem trước và tải ảnh động trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频转动态 WebP",
+        description:
+          "将视频片段制作成循环动态 WebP。裁剪 MP4 或 WebM，设置宽度和帧率，在浏览器中预览并下载动画。",
+      },
+      "zh-TW": {
+        name: "影片轉動態 WebP",
+        description:
+          "將影片片段製作成循環動態 WebP。裁剪 MP4 或 WebM，設定寬度和影格率，在瀏覽器中預覽並下載動畫。",
+      },
+    },
+  },
+  {
     slug: "video-trimmer",
     category: "video",
     icon: "scissors",

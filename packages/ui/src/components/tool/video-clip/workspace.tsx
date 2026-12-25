@@ -8,23 +8,23 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Film } from "@workspace/ui/icons"
-import { convertVideo } from "./convert"
-import { planGif } from "./core/plan"
-import type { GifPlan, Settings, VideoInfo } from "./core/plan"
-import { GifSettings } from "./settings"
-import type { Messages, PreviewMessages } from "./types"
+import { planClip } from "@workspace/raster-image/video-clip"
+import type {
+  ClipPlan,
+  Settings,
+  VideoInfo,
+} from "@workspace/raster-image/video-clip"
+import { ClipSettings } from "./settings"
+import type { ConverterProps } from "./types"
 
 export function Workspace({
   source,
   messages: m,
   previewMessages,
   language,
-}: {
-  source: { file: File; url: string }
-  messages: Messages
-  previewMessages: PreviewMessages
-  language: string
-}) {
+  format,
+  convertVideo,
+}: ConverterProps & { source: { file: File; url: string } }) {
   const video = useRef<HTMLVideoElement>(null)
   const operation = useRef<AbortController>(null)
   const resultRegion = useRef<HTMLDivElement>(null)
@@ -41,9 +41,12 @@ export function Workspace({
   const [progress, setProgress] = useState<{ done: number; total: number }>()
   const [result, setResult] = useState<{
     animation: AnimationResult
-    plan: GifPlan
+    plan: ClipPlan
   }>()
-  const plan = useMemo(() => info && planGif(settings, info), [info, settings])
+  const plan = useMemo(
+    () => info && planClip(settings, info, format),
+    [info, settings, format]
+  )
   const error = submitted && plan && "error" in plan ? plan.error : undefined
   const number = new Intl.NumberFormat(language, { maximumFractionDigits: 3 })
   const seconds = new Intl.NumberFormat(language, {
@@ -76,7 +79,7 @@ export function Workspace({
     })
   }
 
-  async function makeGif() {
+  async function convert() {
     setSubmitted(true)
     setFailed(false)
     if (!plan || "error" in plan || operation.current) return
@@ -150,14 +153,14 @@ export function Workspace({
                 noValidate
                 onSubmit={(event) => {
                   event.preventDefault()
-                  void makeGif()
+                  void convert()
                 }}
               >
                 <fieldset
                   disabled={Boolean(progress)}
                   className="grid min-w-0 gap-4"
                 >
-                  <GifSettings
+                  <ClipSettings
                     messages={m}
                     settings={settings}
                     info={info}
@@ -177,7 +180,7 @@ export function Workspace({
                 </fieldset>
                 {error && (
                   <p
-                    id="gif-settings-error"
+                    id="clip-settings-error"
                     role="alert"
                     className="text-sm text-destructive"
                   >
@@ -229,7 +232,7 @@ export function Workspace({
                 {progress && (
                   <div className="grid gap-1">
                     <p
-                      id="gif-progress"
+                      id="clip-progress"
                       className="text-sm text-muted-foreground"
                     >
                       {m.progress
@@ -237,7 +240,7 @@ export function Workspace({
                         .replace("{total}", number.format(progress.total))}
                     </p>
                     <progress
-                      aria-labelledby="gif-progress"
+                      aria-labelledby="clip-progress"
                       className="h-2 w-full accent-primary"
                       max={progress.total}
                       value={progress.done}
@@ -256,7 +259,7 @@ export function Workspace({
         <div ref={resultRegion}>
           <Preview
             result={result.animation}
-            downloadName={`${source.file.name.replace(/\.[^.]+$/, "") || "video"}.gif`}
+            downloadName={`${source.file.name.replace(/\.[^.]+$/, "") || "video"}.${format}`}
             width={result.plan.width}
             height={result.plan.height}
             language={language}

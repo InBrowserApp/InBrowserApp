@@ -1133,6 +1133,7 @@
     "@tool/video-speed-changer": "workspace:*",
     "@tool/video-subtitle-generator": "workspace:*",
     "@tool/video-to-gif": "workspace:*",
+    "@tool/video-to-webp": "workspace:*",
     "@tool/video-trimmer": "workspace:*",
     "@tool/video-watermark": "workspace:*",
     "@tool/video-waveform-vectorscope": "workspace:*",

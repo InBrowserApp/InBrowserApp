@@ -5634,6 +5634,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "影片轉動態 WebP",
+    slug: "video-to-webp",
+  },
+  {
+    category: "video",
     name: "影片裁剪",
     slug: "video-trimmer",
   },

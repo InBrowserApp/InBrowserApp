@@ -28,6 +28,7 @@
     "./apng-encoder": "./src/apng-encoder.ts",
     "./apng-preview": "./src/apng-preview.ts",
     "./animation-conversion": "./src/animation-conversion/convert.ts",
+    "./video-clip": "./src/video-clip.ts",
     "./video": "./src/video.ts",
     "./animation-frames": "./src/animation-conversion/frames.ts"
   },

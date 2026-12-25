@@ -5634,6 +5634,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video naar geanimeerde WebP",
+    slug: "video-to-webp",
+  },
+  {
+    category: "video",
     name: "Video inkorten",
     slug: "video-trimmer",
   },

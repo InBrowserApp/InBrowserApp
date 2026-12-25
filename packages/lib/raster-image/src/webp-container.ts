@@ -1,3 +1,4 @@
+import { readChunkType } from "./png-chunks"
 const ascii = new TextEncoder()
 
 function chunkHeader(type: string, size: number) {
@@ -43,15 +44,55 @@ export function webpAnimationBlob(
   }
 
   const image = bytes.subarray(12) // VP8L chunk, including its padding.
+  return assembleWebp(
+    width,
+    height,
+    plays,
+    durations.map((duration) => ({ duration, image }))
+  )
+}
+
+// A canvas may emit a simple VP8/VP8L image or an extended WebP with
+// metadata. ANMF only accepts the optional ALPH and the image bitstream.
+export function webpFrameData(buffer: ArrayBuffer) {
+  const view = new DataView(buffer)
+  let alphaStart: number | undefined
+  for (let offset = 12; offset + 8 <= view.byteLength;) {
+    const kind = readChunkType(view, offset)
+    const size = view.getUint32(offset + 4, true)
+    const end = offset + 8 + size + (size % 2)
+    if (end > view.byteLength) break
+    if (kind === "ALPH") alphaStart = offset
+    if (kind === "VP8 " || kind === "VP8L") {
+      const start = alphaStart ?? offset
+      return new Uint8Array(buffer, start, end - start)
+    }
+    offset = end
+  }
+  throw new Error("Missing WebP frame")
+}
+
+export function assembleWebp(
+  width: number,
+  height: number,
+  plays: number,
+  frames: readonly { duration: number; image: Uint8Array<ArrayBuffer> }[]
+) {
   const canvas = new Uint8Array(10)
-  canvas[0] = 0x02 | ((bytes[24]! & 0x10) === 0 ? 0 : 0x10)
+  const alpha = frames.some(({ image }) => {
+    const kind = String.fromCharCode(...image.subarray(0, 4))
+    return kind === "ALPH" || (kind === "VP8L" && Boolean(image[12]! & 0x10))
+  })
+  canvas[0] = alpha ? 0x12 : 0x02
   setUint24(canvas, 4, width - 1)
   setUint24(canvas, 7, height - 1)
 
   const loop = new Uint8Array(6)
   new DataView(loop.buffer).setUint16(4, plays, true)
-  const frameSize = 16 + image.length
-  const riffSize = 4 + 18 + 14 + durations.length * (8 + frameSize)
+  const riffSize = frames.reduce(
+    (size, { image }) => size + 24 + image.length,
+    4 + 18 + 14
+  )
   if (riffSize > 0xffff_ffff) throw new Error("limit")
   const parts: BlobPart[] = [
     chunkHeader("RIFF", riffSize),
@@ -62,13 +103,13 @@ export function webpAnimationBlob(
     loop,
   ]
 
-  for (const duration of durations) {
+  for (const { duration, image } of frames) {
     const frame = new Uint8Array(16)
     setUint24(frame, 6, width - 1)
     setUint24(frame, 9, height - 1)
     setUint24(frame, 12, duration)
     frame[15] = 0x02 // Replace the underlying frame without blending.
-    parts.push(chunkHeader("ANMF", frameSize), frame, image)
+    parts.push(chunkHeader("ANMF", 16 + image.length), frame, image)
   }
 
   return new Blob(parts, { type: "image/webp" })
