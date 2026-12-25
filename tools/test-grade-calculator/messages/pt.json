@@ -12,7 +12,7 @@
   "result": "Resultado",
   "chart": "Tabela de notas",
   "print": "Imprimir tabela",
-  "totalError": "Informe um número inteiro de 1 a 1.000.",
+  "totalError": "Informe um número inteiro de 1 a 1000.",
   "missedError": "Informe um número inteiro entre 0 e o total de questões.",
   "thresholdError": "Informe um valor de 0 a 100 com até duas casas decimais ou deixe em branco.",
   "empty": "Informe o total de questões e quantas você errou ou deixou em branco."

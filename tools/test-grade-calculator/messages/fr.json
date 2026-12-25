@@ -12,7 +12,7 @@
   "result": "Résultat",
   "chart": "Barème de correction",
   "print": "Imprimer le barème",
-  "totalError": "Saisissez un entier de 1 à 1 000.",
+  "totalError": "Saisissez un entier de 1 à 1000.",
   "missedError": "Saisissez un entier compris entre 0 et le nombre total de questions.",
   "thresholdError": "Saisissez un nombre de 0 à 100 avec deux décimales maximum ou laissez le champ vide.",
   "empty": "Indiquez le nombre de questions et le nombre de réponses fausses ou manquantes."

@@ -1,4 +1,4 @@
-import { useState, useId, useEffect, useRef } from "react"
+import { memo, useCallback, useState, useId, useEffect, useRef } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -24,6 +24,10 @@ export default function TestGradeCalculator({
     threshold: "",
   })
   const id = useId()
+  const select = useCallback(
+    (missed: string) => setValues((previous) => ({ ...previous, missed })),
+    []
+  )
   const container = useRef<HTMLDivElement>(null)
   const { errors, rows, minimum, maximum, selected, threshold } = grade(
     values,
@@ -110,45 +114,21 @@ export default function TestGradeCalculator({
           </tr>
         </thead>
         <tbody className="divide-y">
-          {rows?.map((row) => {
-            const active = row === selected
-            const count = number.format(row.missed)
-            return (
-              <tr
-                key={row.missed}
-                className={
-                  print
-                    ? ""
-                    : active
-                      ? "bg-primary text-primary-foreground"
-                      : "hover:bg-muted/60"
-                }
-              >
-                <th scope="row">
-                  {print ? (
-                    count
-                  ) : (
-                    <label className="flex min-h-11 cursor-pointer items-center justify-center gap-2">
-                      <input
-                        type="radio"
-                        name={id}
-                        className="size-4 cursor-pointer"
-                        checked={active}
-                        aria-label={m.missed + " " + count}
-                        onChange={() => setValues({ ...values, missed: count })}
-                      />
-                      {count}
-                    </label>
-                  )}
-                </th>
-                <td>{number.format(row.correct)}</td>
-                <td className="font-medium">{row.score}</td>
-                {row.passed !== undefined && (
-                  <td className="text-xs sm:text-sm">{outcome(row.passed)}</td>
-                )}
-              </tr>
-            )
-          })}
+          {rows?.map((row) => (
+            <GradeRow
+              key={row.missed}
+              missed={number.format(row.missed)}
+              correct={number.format(row.correct)}
+              score={row.score}
+              result={
+                row.passed === undefined ? undefined : outcome(row.passed)
+              }
+              active={!print && row === selected}
+              name={id}
+              label={m.missed}
+              select={print ? undefined : select}
+            />
+          ))}
         </tbody>
       </table>
     )
@@ -237,3 +217,53 @@ export default function TestGradeCalculator({
     </div>
   )
 }
+
+// A selection change only affects the previous and next rows, even on a long chart.
+const GradeRow = memo(function GradeRow({
+  missed,
+  correct,
+  score,
+  result,
+  active,
+  name,
+  label,
+  select,
+}: {
+  missed: string
+  correct: string
+  score: string
+  result?: string
+  active: boolean
+  name: string
+  label: string
+  select?: (missed: string) => void
+}) {
+  return (
+    <tr
+      className={
+        active ? "bg-primary text-primary-foreground" : "hover:bg-muted/60"
+      }
+    >
+      <th scope="row">
+        {select ? (
+          <label className="flex min-h-11 cursor-pointer items-center justify-center gap-2">
+            <input
+              type="radio"
+              name={name}
+              className="size-4 cursor-pointer"
+              checked={active}
+              aria-label={label + " " + missed}
+              onChange={() => select(missed)}
+            />
+            {missed}
+          </label>
+        ) : (
+          missed
+        )}
+      </th>
+      <td>{correct}</td>
+      <td className="font-medium">{score}</td>
+      {result && <td className="text-xs sm:text-sm">{result}</td>}
+    </tr>
+  )
+})

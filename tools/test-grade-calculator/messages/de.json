@@ -12,7 +12,7 @@
   "result": "Ergebnis",
   "chart": "Bewertungstabelle",
   "print": "Tabelle drucken",
-  "totalError": "Gib eine ganze Zahl von 1 bis 1.000 ein.",
+  "totalError": "Gib eine ganze Zahl von 1 bis 1000 ein.",
   "missedError": "Gib eine ganze Zahl zwischen 0 und der Gesamtzahl der Fragen ein.",
   "thresholdError": "Gib eine Zahl von 0 bis 100 mit höchstens zwei Nachkommastellen ein oder lass das Feld leer.",
   "empty": "Gib die Anzahl der Fragen und der Fehler ein."

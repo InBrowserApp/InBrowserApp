@@ -12,7 +12,7 @@
   "result": "Resultaat",
   "chart": "Scoretabel",
   "print": "Tabel afdrukken",
-  "totalError": "Vul een geheel getal van 1 tot en met 1.000 in.",
+  "totalError": "Vul een geheel getal van 1 tot en met 1000 in.",
   "missedError": "Vul een geheel getal tussen 0 en het totale aantal vragen in.",
   "thresholdError": "Vul een getal van 0 tot en met 100 met maximaal twee decimalen in of laat het veld leeg.",
   "empty": "Vul het aantal vragen en het aantal fouten in."

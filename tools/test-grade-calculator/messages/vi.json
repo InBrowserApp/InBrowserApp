@@ -12,7 +12,7 @@
   "result": "Kết quả",
   "chart": "Bảng quy đổi điểm",
   "print": "In bảng",
-  "totalError": "Nhập số nguyên từ 1 đến 1.000.",
+  "totalError": "Nhập số nguyên từ 1 đến 1000.",
   "missedError": "Nhập số nguyên từ 0 đến tổng số câu.",
   "thresholdError": "Nhập số từ 0 đến 100 với tối đa hai chữ số thập phân hoặc để trống.",
   "empty": "Nhập tổng số câu và số câu sai hoặc bỏ trống."

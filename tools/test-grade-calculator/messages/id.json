@@ -12,7 +12,7 @@
   "result": "Hasil",
   "chart": "Tabel nilai",
   "print": "Cetak tabel",
-  "totalError": "Masukkan bilangan bulat dari 1 hingga 1.000.",
+  "totalError": "Masukkan bilangan bulat dari 1 hingga 1000.",
   "missedError": "Masukkan bilangan bulat dari 0 hingga jumlah soal.",
   "thresholdError": "Masukkan angka dari 0 hingga 100 dengan maksimal dua angka di belakang koma, atau kosongkan.",
   "empty": "Masukkan jumlah soal serta jumlah jawaban salah atau kosong."
