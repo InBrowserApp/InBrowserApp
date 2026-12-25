@@ -130,6 +130,7 @@
     "@tool/bpmn-to-pdf-converter": "workspace:*",
     "@tool/bpmn-viewer": "workspace:*",
     "@tool/break-even-calculator": "workspace:*",
+    "@tool/brick-calculator": "workspace:*",
     "@tool/bridge-hand-editor": "workspace:*",
     "@tool/browser-media-codec-test": "workspace:*",
     "@tool/bulk-barcode-label-generator": "workspace:*",

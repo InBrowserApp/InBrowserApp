@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di mattoni",
+  "description": "Stima quanti mattoni acquistare per un muro. Sottrai porte e finestre e considera i giunti di malta e gli scarti."
+}

@@ -16043,6 +16043,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "brick-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "blocks",
+    tags: [
+      "brick calculator",
+      "brick wall",
+      "bricks per square meter",
+      "bricks per square foot",
+      "masonry",
+      "mortar joint",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الطوب",
+        description:
+          "قدّر عدد الطوب اللازم لجدار بعد خصم الأبواب والنوافذ وإضافة سماكة المونة ونسبة الهدر.",
+      },
+      de: {
+        name: "Ziegelrechner",
+        description:
+          "Berechnen Sie den Ziegelbedarf für eine Wand. Ziehen Sie Türen und Fenster ab und berücksichtigen Sie Mörtelfugen und Verschnitt.",
+      },
+      en: {
+        name: "Brick Calculator",
+        description:
+          "Estimate how many bricks to buy for a wall. Subtract doors and windows, include mortar joints and allow for waste. See bricks per square meter or square foot.",
+      },
+      es: {
+        name: "Calculadora de ladrillos",
+        description:
+          "Calcula cuántos ladrillos comprar para una pared. Descuenta puertas y ventanas e incluye las juntas de mortero y las pérdidas.",
+      },
+      fr: {
+        name: "Calculateur de briques",
+        description:
+          "Estimez le nombre de briques à acheter pour un mur. Déduisez les portes et fenêtres et tenez compte des joints de mortier et des pertes.",
+      },
+      he: {
+        name: "מחשבון לבנים",
+        description:
+          "חשבו כמה לבנים להזמין לקיר, לאחר הפחתת פתחים ותוספת למישקי מלט ולפחת.",
+      },
+      hi: {
+        name: "ईंट कैलकुलेटर",
+        description:
+          "दीवार के लिए खरीदने वाली ईंटों की संख्या का अनुमान लगाएँ। दरवाजों और खिड़कियों का क्षेत्रफल घटाएँ, मसाले के जोड़ और टूट-फूट जोड़ें और प्रति इकाई क्षेत्रफल में ईंटों की संख्या देखें।",
+      },
+      id: {
+        name: "Kalkulator Bata",
+        description:
+          "Hitung kebutuhan bata untuk dinding. Kurangi luas pintu dan jendela, perhitungkan tebal siar dan tambahkan cadangan untuk potongan dan kerusakan.",
+      },
+      it: {
+        name: "Calcolatore di mattoni",
+        description:
+          "Stima quanti mattoni acquistare per un muro. Sottrai porte e finestre e considera i giunti di malta e gli scarti.",
+      },
+      ja: {
+        name: "レンガの必要数計算機",
+        description:
+          "壁に必要なレンガの購入数を見積もります。ドアや窓の面積を差し引き、モルタル目地とロスを考慮して、面積あたりの個数も確認できます。",
+      },
+      ko: {
+        name: "벽돌 계산기",
+        description:
+          "벽을 쌓는 데 필요한 벽돌 구매 수량을 추정합니다. 문과 창문 면적을 빼고 모르타르 줄눈과 손실을 반영하며 단위 면적당 벽돌 수를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Bata",
+        description:
+          "Anggarkan bilangan bata untuk dinding. Tolak luas pintu dan tingkap, kira ketebalan sambungan mortar dan tambah lebihan untuk potongan dan kerosakan.",
+      },
+      nl: {
+        name: "Baksteencalculator",
+        description:
+          "Bereken hoeveel bakstenen je voor een muur nodig hebt. Trek deuren en ramen af en houd rekening met mortelvoegen en verlies.",
+      },
+      no: {
+        name: "Teglkalkulator",
+        description:
+          "Beregn hvor mange teglstein du bør kjøpe til en vegg. Trekk fra dører og vinduer og ta med mørtelfuger og svinn.",
+      },
+      pl: {
+        name: "Kalkulator cegieł",
+        description:
+          "Oblicz liczbę cegieł na ścianę, uwzględniając otwory, grubość spoin i zapas na straty.",
+      },
+      pt: {
+        name: "Calculadora de tijolos",
+        description:
+          "Estime quantos tijolos comprar para uma parede. Desconte portas e janelas e inclua juntas de argamassa e perdas.",
+      },
+      ru: {
+        name: "Калькулятор кирпича",
+        description:
+          "Рассчитайте количество кирпичей для стены с учётом проёмов, толщины швов и запаса на отходы.",
+      },
+      sv: {
+        name: "Tegelräknare",
+        description:
+          "Beräkna hur många tegelstenar du behöver köpa till en vägg. Dra av dörrar och fönster och räkna med fogar och spill.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนอิฐ",
+        description:
+          "ประมาณจำนวนอิฐที่ต้องซื้อสำหรับผนัง โดยหักพื้นที่ประตูและหน้าต่าง รวมรอยต่อปูนและเผื่อความเสียหาย พร้อมดูจำนวนอิฐต่อหน่วยพื้นที่",
+      },
+      tr: {
+        name: "Tuğla Hesaplama",
+        description:
+          "Duvar için gereken tuğla sayısını kapı ve pencereleri düşerek, derz ve fire payını ekleyerek hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính số lượng gạch",
+        description:
+          "Ước tính số gạch cần mua để xây tường. Trừ diện tích cửa, tính cả mạch vữa và hao hụt, đồng thời xem số viên trên mỗi đơn vị diện tích.",
+      },
+      "zh-CN": {
+        name: "砌墙用砖量计算器",
+        description:
+          "根据墙面和砖块尺寸估算购砖数量。扣除门窗面积，计入灰缝和损耗，查看每平方米或每平方英尺的用砖量。",
+      },
+      "zh-TW": {
+        name: "砌牆用磚量計算機",
+        description:
+          "估算砌牆需要購買的磚塊數量。扣除門窗面積，計入砂漿灰縫和耗損，並查看每平方公尺或每平方英尺的磚塊數量。",
+      },
+    },
+  },
+  {
     slug: "bridge-hand-editor",
     category: "games",
     icon: "spade",

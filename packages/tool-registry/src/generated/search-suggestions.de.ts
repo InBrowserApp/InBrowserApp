@@ -618,6 +618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "break-even-calculator",
   },
   {
+    category: "math",
+    name: "Ziegelrechner",
+    slug: "brick-calculator",
+  },
+  {
     category: "games",
     name: "Bridge-Editor für Kartenverteilungen",
     slug: "bridge-hand-editor",
