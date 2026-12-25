@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "Convertidor de tazas a gramos",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "Conversor de cURL",
     slug: "curl-converter",

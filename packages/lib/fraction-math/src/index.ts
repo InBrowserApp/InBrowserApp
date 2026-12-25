@@ -92,6 +92,36 @@ function parseFraction(input: string, lang: string) {
   } as const
 }
 
+const recipeQuantityLimit = 30
+
+function parseRecipeQuantity(text: string, lang: string) {
+  if (text.length > recipeQuantityLimit || /[-−－]/u.test(text)) return null
+  // Separate the whole part before expanding 1½ into 1 1/2.
+  const normalized = text
+    .trim()
+    .replace(/[๐-๙]/g, (d) => String(d.charCodeAt(0) - 0xe50))
+    .replace(/[¼½¾⅐-⅞]$/u, (d) => " " + d.normalize("NFKC"))
+  // A dot may group thousands in a pasted quantity such as German 1.000 g.
+  if (
+    /^\+?[1-9]\d{0,2}\.\d{3}$/.test(normalized.normalize("NFKC")) &&
+    new Intl.NumberFormat(lang)
+      .formatToParts(10000)
+      .some((p) => p.type === "group" && p.value === ".")
+  )
+    return null
+  const parsed = parseFraction(normalized, lang)
+  return parsed.kind === "valid" && parsed.value.numerator > 0n
+    ? parsed.value
+    : null
+}
+
+function formatRecipeQuantity({ numerator: n, denominator: d }: Fraction) {
+  const whole = n / d
+  const left = n % d
+  if (!left) return String(whole)
+  return (whole ? whole + " " : "") + left + "/" + d
+}
+
 function formatFraction(value: Fraction) {
   return value.denominator === 1n
     ? String(value.numerator)
@@ -156,6 +186,9 @@ export {
   gcd,
   multiplyFractions,
   parseFraction,
+  parseRecipeQuantity,
+  formatRecipeQuantity,
+  recipeQuantityLimit,
   reduceFraction,
   subtractFractions,
 }

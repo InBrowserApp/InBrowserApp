@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "カップ・グラム換算",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "cURL 変換",
     slug: "curl-converter",

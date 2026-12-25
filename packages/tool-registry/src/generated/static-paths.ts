@@ -21806,6 +21806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cups-to-grams-converter",
+    language: "ar",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "de",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "en",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "es",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "fr",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "he",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "hi",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "id",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "it",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "ja",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "ko",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "ms",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "nl",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "no",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "pl",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "pt",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "ru",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "sv",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "th",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "tr",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "vi",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "cups-to-grams-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "curl-converter",
     language: "ar",
   },

@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "Bardak-Gram Dönüştürücü",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "cURL Dönüştürücü",
     slug: "curl-converter",

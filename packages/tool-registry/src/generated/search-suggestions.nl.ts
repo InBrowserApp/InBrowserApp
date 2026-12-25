@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "Cups naar gram omrekenen",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "cURL-converter",
     slug: "curl-converter",
