@@ -1,6 +1,6 @@
 {
   "source": "Excel シリアル値または日付",
-  "hint": "1 行に 1 件入力します。YYYY-MM-DD に、必要に応じて HH:MM または HH:MM:SS を付けます。空行は保持されます。",
+  "hint": "1 行に 1 件、桁区切りなしで入力します。日付は YYYY-MM-DD 形式で、HH:MM または HH:MM:SS を追加できます。",
   "example": "サンプルを試す",
   "clear": "クリア",
   "system": "Excel の日付システム",

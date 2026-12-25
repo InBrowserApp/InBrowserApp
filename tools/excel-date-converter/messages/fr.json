@@ -1,6 +1,6 @@
 {
   "source": "Numéros de série Excel ou dates",
-  "hint": "Une valeur par ligne. Utilisez YYYY-MM-DD, éventuellement suivi de HH:MM ou HH:MM:SS. Les lignes vides sont conservées.",
+  "hint": "Une valeur par ligne, sans séparateur de milliers. Format YYYY-MM-DD avec heure facultative (HH:MM ou HH:MM:SS).",
   "example": "Essayer un exemple",
   "clear": "Effacer",
   "system": "Jeu de dates Excel",

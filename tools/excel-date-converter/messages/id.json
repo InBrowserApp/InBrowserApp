@@ -1,6 +1,6 @@
 {
   "source": "Nomor seri Excel atau tanggal",
-  "hint": "Satu nilai per baris. Gunakan YYYY-MM-DD dengan HH:MM atau HH:MM:SS jika perlu. Baris kosong tetap dipertahankan.",
+  "hint": "Satu nilai per baris, tanpa pemisah ribuan. Gunakan YYYY-MM-DD dengan HH:MM atau HH:MM:SS jika perlu.",
   "example": "Coba contoh",
   "clear": "Hapus",
   "system": "Sistem tanggal Excel",

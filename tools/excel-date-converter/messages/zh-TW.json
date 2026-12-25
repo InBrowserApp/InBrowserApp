@@ -1,6 +1,6 @@
 {
   "source": "Excel 序號或日期",
-  "hint": "每行一個值。使用 YYYY-MM-DD，可加上 HH:MM 或 HH:MM:SS。空白列會保留。",
+  "hint": "每行一個值，數字不加千分位符號。日期格式為 YYYY-MM-DD，可加上 HH:MM 或 HH:MM:SS。",
   "example": "試用範例",
   "clear": "清除",
   "system": "Excel 日期系統",

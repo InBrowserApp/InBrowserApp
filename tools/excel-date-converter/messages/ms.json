@@ -1,6 +1,6 @@
 {
   "source": "Nombor siri Excel atau tarikh",
-  "hint": "Satu nilai setiap baris. Gunakan YYYY-MM-DD dengan HH:MM atau HH:MM:SS jika perlu. Baris kosong dikekalkan.",
+  "hint": "Satu nilai setiap baris, tanpa pemisah ribu. Gunakan YYYY-MM-DD dengan HH:MM atau HH:MM:SS jika perlu.",
   "example": "Cuba contoh",
   "clear": "Kosongkan",
   "system": "Sistem tarikh Excel",

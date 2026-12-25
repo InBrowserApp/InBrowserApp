@@ -60,6 +60,17 @@ test("round trips seconds and Gregorian dates without a local timezone", () => {
   expect(convert("25569.00001", 1900, "en").text).toBe("1970-01-01 00:00:01")
 })
 
+test("rounds exact half seconds up without rounding adjacent inputs early", () => {
+  expect(
+    convert(
+      "40729.000156249999999999\n40729.00015625\n40729.03203125",
+      1900,
+      "en"
+    ).text
+  ).toBe("2011-07-05 00:00:13\n2011-07-05 00:00:14\n2011-07-05 00:46:08")
+  expect(convert("-0.5", 1904, "en").error).toBe("range")
+})
+
 test("preserves blank rows within a bounded column", () => {
   expect(convert(" \n", 1900, "en").text).toBe("")
   expect(convert("1\n".repeat(10000), 1900, "en").count).toBe(10000)

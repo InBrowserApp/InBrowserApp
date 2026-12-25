@@ -1,6 +1,6 @@
 {
   "source": "Excel-serienummers of datums",
-  "hint": "Eén waarde per regel. Gebruik YYYY-MM-DD, eventueel met HH:MM of HH:MM:SS. Lege regels blijven behouden.",
+  "hint": "Eén waarde per regel, zonder scheidingstekens voor duizendtallen. Gebruik YYYY-MM-DD, eventueel met HH:MM of HH:MM:SS.",
   "example": "Voorbeeld proberen",
   "clear": "Wissen",
   "system": "Excel-datumsysteem",

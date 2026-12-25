@@ -1,6 +1,6 @@
 {
   "source": "Numeri seriali Excel o date",
-  "hint": "Un valore per riga. Usa YYYY-MM-DD, eventualmente con HH:MM o HH:MM:SS. Le righe vuote vengono mantenute.",
+  "hint": "Un valore per riga, senza separatori delle migliaia. Usa YYYY-MM-DD, eventualmente con HH:MM o HH:MM:SS.",
   "example": "Prova un esempio",
   "clear": "Cancella",
   "system": "Sistema data di Excel",

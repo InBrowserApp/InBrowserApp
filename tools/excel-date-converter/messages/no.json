@@ -1,6 +1,6 @@
 {
   "source": "Excel-serienumre eller datoer",
-  "hint": "Én verdi per linje. Bruk YYYY-MM-DD, eventuelt med HH:MM eller HH:MM:SS. Tomme rader beholdes.",
+  "hint": "Én verdi per linje, uten tusenskilletegn. Bruk YYYY-MM-DD, eventuelt med HH:MM eller HH:MM:SS.",
   "example": "Prøv eksempel",
   "clear": "Tøm",
   "system": "Excels datosystem",

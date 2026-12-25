@@ -1,6 +1,6 @@
 {
   "source": "Số sê-ri Excel hoặc ngày",
-  "hint": "Mỗi dòng một giá trị. Dùng YYYY-MM-DD, có thể thêm HH:MM hoặc HH:MM:SS. Các dòng trống được giữ lại.",
+  "hint": "Mỗi dòng một giá trị, không dùng dấu phân cách hàng nghìn. Dùng YYYY-MM-DD, có thể thêm HH:MM hoặc HH:MM:SS.",
   "example": "Thử ví dụ",
   "clear": "Xóa",
   "system": "Hệ thống ngày Excel",

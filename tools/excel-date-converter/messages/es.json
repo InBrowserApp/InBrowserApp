@@ -1,6 +1,6 @@
 {
   "source": "Números de serie de Excel o fechas",
-  "hint": "Un valor por línea. Usa YYYY-MM-DD, opcionalmente con HH:MM o HH:MM:SS. Se conservan las filas vacías.",
+  "hint": "Un valor por línea, sin separador de miles. Usa YYYY-MM-DD, opcionalmente con HH:MM o HH:MM:SS.",
   "example": "Probar ejemplo",
   "clear": "Borrar",
   "system": "Sistema de fechas de Excel",

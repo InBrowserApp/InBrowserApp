@@ -1,6 +1,6 @@
 {
   "source": "Excel 일련 번호 또는 날짜",
-  "hint": "한 줄에 하나씩 입력하세요. YYYY-MM-DD 뒤에 선택적으로 HH:MM 또는 HH:MM:SS를 붙일 수 있습니다. 빈 행은 유지됩니다.",
+  "hint": "천 단위 구분 기호 없이 한 줄에 하나씩 입력하세요. YYYY-MM-DD 뒤에 HH:MM 또는 HH:MM:SS를 붙일 수 있습니다.",
   "example": "예제 사용",
   "clear": "지우기",
   "system": "Excel 날짜 체계",

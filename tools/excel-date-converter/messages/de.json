@@ -1,6 +1,6 @@
 {
   "source": "Seriennummer oder Datum",
-  "hint": "Ein Wert pro Zeile. YYYY-MM-DD verwenden, optional mit HH:MM oder HH:MM:SS. Leerzeilen bleiben erhalten.",
+  "hint": "Ein Wert pro Zeile, ohne Tausendertrennzeichen. Datum als YYYY-MM-DD, optional mit HH:MM oder HH:MM:SS.",
   "example": "Beispiel laden",
   "clear": "Leeren",
   "system": "Excel-Datumssystem",

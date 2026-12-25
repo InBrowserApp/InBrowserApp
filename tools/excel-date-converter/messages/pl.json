@@ -1,6 +1,6 @@
 {
   "source": "Numery seryjne Excel lub daty",
-  "hint": "Jedna wartość w wierszu. Użyj formatu YYYY-MM-DD, opcjonalnie z HH:MM lub HH:MM:SS. Puste wiersze zostaną zachowane.",
+  "hint": "Jedna wartość w wierszu, bez separatorów tysięcy. Użyj formatu YYYY-MM-DD, opcjonalnie z HH:MM lub HH:MM:SS.",
   "example": "Wypróbuj przykład",
   "clear": "Wyczyść",
   "system": "System dat Excel",

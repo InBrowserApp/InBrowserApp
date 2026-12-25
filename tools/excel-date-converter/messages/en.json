@@ -1,6 +1,6 @@
 {
   "source": "Excel serial numbers or dates",
-  "hint": "One value per line. Use YYYY-MM-DD with optional HH:MM or HH:MM:SS. Blank rows stay in place.",
+  "hint": "One value per line, without thousands separators. Use YYYY-MM-DD with optional HH:MM or HH:MM:SS.",
   "example": "Try example",
   "clear": "Clear",
   "system": "Excel date system",

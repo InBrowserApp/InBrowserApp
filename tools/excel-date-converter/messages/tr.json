@@ -1,6 +1,6 @@
 {
   "source": "Excel seri numaraları veya tarihler",
-  "hint": "Her satıra bir değer girin. YYYY-MM-DD kullanın; isteğe bağlı olarak HH:MM veya HH:MM:SS ekleyin. Boş satırlar korunur.",
+  "hint": "Her satıra bir değer girin. Binlik ayırıcı kullanmayın. YYYY-MM-DD biçimine HH:MM veya HH:MM:SS ekleyebilirsiniz.",
   "example": "Örneği dene",
   "clear": "Temizle",
   "system": "Excel tarih sistemi",
