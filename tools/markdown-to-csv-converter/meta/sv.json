@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Markdown-tabell till CSV",
+  "description": "Klistra in Markdown eller öppna en .md-fil. Granska tabeller från en README-fil, anteckning eller chatt lokalt och kopiera eller ladda ned vald tabell som CSV i UTF-8."
+}

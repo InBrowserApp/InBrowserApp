@@ -1,20 +1,14 @@
 import { parse, type DefaultTreeAdapterTypes } from "parse5"
-import Papa from "papaparse"
+import {
+  csvPreview,
+  type TableResult,
+  type TableRequest,
+} from "@workspace/record-csv/preview"
 
 type Element = DefaultTreeAdapterTypes.Element
 type Parent = DefaultTreeAdapterTypes.ParentNode
-export type Request = { source: string; index: number }
-export type Result = {
-  labels: string[]
-  error?: "large" | "none" | "emptyTable" | "grid" | "overlap"
-  data?: {
-    csv: string
-    preview: string[][]
-    rows: number
-    columns: number
-    protected: boolean
-  }
-}
+export type Request = TableRequest
+export type Result = TableResult<"emptyTable" | "overlap">
 function attr(el: Element, key: string) {
   return el.attrs.find((a) => a.name === key)?.value
 }
@@ -77,7 +71,6 @@ export function convert({ source, index }: Request): Result {
   if (!table) return { labels, error: "none" }
   const rows: string[][] = []
   let columns = 0
-  let escaped = false
   // Row spans are confined to the current row group, including rowspan="0".
   for (const tag of ["thead", "tbody", "tfoot"]) {
     for (const group of children(table, tag)) {
@@ -107,17 +100,7 @@ export function convert({ source, index }: Request): Result {
               rows[y]![x] = ""
             }
           }
-          let value = text(cell)
-          if (
-            /^[\p{Default_Ignorable_Code_Point}\s]*[=+@\-＝＋＠－]/u.test(
-              value
-            ) &&
-            !/^-[0-9]+(?:[.,][0-9]+)?$/.test(value)
-          ) {
-            escaped = true
-            value = "'" + value
-          }
-          rows[r]![c] = value
+          rows[r]![c] = text(cell)
           c += width
         }
       }
@@ -128,14 +111,5 @@ export function convert({ source, index }: Request): Result {
   const records = rows.map((row) =>
     Array.from({ length: columns }, (_, i) => row[i] ?? "")
   )
-  return {
-    labels,
-    data: {
-      csv: Papa.unparse(records, { quotes: true }),
-      preview: records.slice(0, 10),
-      rows: rows.length,
-      columns,
-      protected: escaped,
-    },
-  }
+  return { labels, data: csvPreview(records) }
 }

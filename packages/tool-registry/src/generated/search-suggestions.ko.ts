@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-table-editor",
   },
   {
+    category: "spreadsheet",
+    name: "마크다운 표를 CSV로 변환",
+    slug: "markdown-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "Markdown → HTML 변환기",
     slug: "markdown-to-html-converter",

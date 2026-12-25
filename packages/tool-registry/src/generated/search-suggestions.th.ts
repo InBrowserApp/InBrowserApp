@@ -3133,6 +3133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-table-editor",
   },
   {
+    category: "spreadsheet",
+    name: "แปลงตาราง Markdown เป็น CSV",
+    slug: "markdown-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "ตัวแปลง Markdown → HTML",
     slug: "markdown-to-html-converter",

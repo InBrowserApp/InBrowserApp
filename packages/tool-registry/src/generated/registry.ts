@@ -83350,6 +83350,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["markdown-previewer", "markdown-toc-generator"],
   },
   {
+    slug: "markdown-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "table-2",
+    tags: [
+      "Markdown to CSV",
+      "Markdown table",
+      "GitHub table",
+      "GFM",
+      "Excel",
+      "extract tables",
+      "md to csv",
+    ],
+    locales: {
+      ar: {
+        name: "محول جدول Markdown إلى CSV",
+        description:
+          "الصق نص Markdown أو افتح ملف ⁦.md⁩، ثم اختر جدولًا وانسخه أو نزّله بصيغة CSV بترميز UTF-8. عاين جداول ملفات README والملاحظات وردود المحادثات محليًا.",
+      },
+      de: {
+        name: "Markdown-Tabelle in CSV umwandeln",
+        description:
+          "Füge Markdown ein oder öffne eine .md-Datei. Wähle lokal eine Tabelle aus einem README, einer Notiz oder einer Chatantwort und kopiere oder speichere sie als UTF-8-CSV.",
+      },
+      en: {
+        name: "Markdown Table to CSV Converter",
+        description:
+          "Paste Markdown or open a .md file, pick a table and copy or download it as UTF-8 CSV. Preview rows from README files, notes and chat responses locally.",
+      },
+      es: {
+        name: "Convertidor de tabla Markdown a CSV",
+        description:
+          "Pega Markdown o abre un archivo .md. Revisa en tu dispositivo las tablas de un README, una nota o una respuesta de chat y copia o descarga la elegida en CSV UTF-8.",
+      },
+      fr: {
+        name: "Convertisseur de tableau Markdown en CSV",
+        description:
+          "Collez du Markdown ou ouvrez un fichier .md. Prévisualisez en local les tableaux d’un README, d’une note ou d’un chat, puis copiez ou téléchargez le tableau choisi en CSV UTF-8.",
+      },
+      he: {
+        name: "ממיר טבלת Markdown ל־CSV",
+        description:
+          "הדביקו טקסט Markdown או פתחו קובץ ⁦.md⁩, בחרו טבלה והעתיקו או הורידו אותה כ־CSV בקידוד UTF-8. בדקו בדפדפן טבלאות מקובצי README, מהערות ומתשובות בצ׳אט.",
+      },
+      hi: {
+        name: "Markdown टेबल से CSV कन्वर्टर",
+        description:
+          "Markdown पेस्ट करें या .md फ़ाइल खोलें। टेबल चुनकर उसे UTF-8 CSV में कॉपी या डाउनलोड करें। README, नोट्स और चैट के जवाबों की टेबल अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter Tabel Markdown ke CSV",
+        description:
+          "Tempel Markdown atau buka file .md, pilih tabel, lalu salin atau unduh sebagai CSV UTF-8. Tinjau isi tabel dari README, catatan, dan balasan obrolan di perangkat Anda.",
+      },
+      it: {
+        name: "Convertitore da tabella Markdown a CSV",
+        description:
+          "Incolla il Markdown o apri un file .md. Visualizza in locale le tabelle di README, note o risposte in chat e copia o scarica quella scelta in CSV UTF-8.",
+      },
+      ja: {
+        name: "Markdownの表をCSVに変換",
+        description:
+          "Markdown を貼り付けるか .md ファイルを開き、表を選んで UTF-8 の CSV としてコピーまたはダウンロードできます。README、メモ、チャットの回答に含まれる表を端末上でプレビューできます。",
+      },
+      ko: {
+        name: "마크다운 표를 CSV로 변환",
+        description:
+          "Markdown을 붙여 넣거나 .md 파일을 열고 표를 선택해 UTF-8 CSV로 복사하거나 다운로드하세요. README, 메모, 채팅 답변 속 표를 기기에서 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Jadual Markdown kepada CSV",
+        description:
+          "Tampal Markdown atau buka fail .md, pilih jadual dan salin atau muat turun sebagai CSV UTF-8. Pratonton jadual daripada README, nota dan balasan sembang pada peranti anda.",
+      },
+      nl: {
+        name: "Markdown-tabel naar CSV converteren",
+        description:
+          "Plak Markdown of open een .md-bestand. Bekijk tabellen uit een README, notitie of chatbericht lokaal en kopieer of download de gekozen tabel als CSV in UTF-8.",
+      },
+      no: {
+        name: "Konverter Markdown-tabell til CSV",
+        description:
+          "Lim inn Markdown eller åpne en .md-fil. Se tabeller fra en README-fil, et notat eller en chat lokalt, og kopier eller last ned den valgte tabellen som CSV i UTF-8.",
+      },
+      pl: {
+        name: "Konwerter tabeli Markdown na CSV",
+        description:
+          "Wklej tekst Markdown lub otwórz plik .md, wybierz tabelę i skopiuj ją lub pobierz jako CSV w UTF-8. Sprawdź w przeglądarce dane z pliku README, notatki lub czatu.",
+      },
+      pt: {
+        name: "Conversor de tabela Markdown para CSV",
+        description:
+          "Cole o Markdown ou abra um arquivo .md. Confira as tabelas de um README, nota ou resposta de chat no seu dispositivo e copie ou baixe a escolhida em CSV UTF-8.",
+      },
+      ru: {
+        name: "Конвертер таблицы Markdown в CSV",
+        description:
+          "Вставьте текст Markdown или откройте файл .md, выберите таблицу и скопируйте или скачайте её в формате CSV с кодировкой UTF-8. Обработка идёт в браузере.",
+      },
+      sv: {
+        name: "Konvertera Markdown-tabell till CSV",
+        description:
+          "Klistra in Markdown eller öppna en .md-fil. Granska tabeller från en README-fil, anteckning eller chatt lokalt och kopiera eller ladda ned vald tabell som CSV i UTF-8.",
+      },
+      th: {
+        name: "แปลงตาราง Markdown เป็น CSV",
+        description:
+          "วาง Markdown หรือเปิดไฟล์ .md เลือกตารางแล้วคัดลอกหรือดาวน์โหลดเป็น CSV แบบ UTF-8 ดูตัวอย่างตารางจาก README บันทึก และคำตอบในแชตบนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "Markdown Tablosunu CSV’ye Dönüştürme",
+        description:
+          "Markdown metnini yapıştırın veya .md dosyası açın. Tabloyu seçip UTF-8 kodlu CSV olarak kopyalayın ya da indirin. README, not ve sohbet tablolarını tarayıcıda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển bảng Markdown sang CSV",
+        description:
+          "Dán Markdown hoặc mở tệp .md, chọn bảng rồi sao chép hoặc tải xuống dưới dạng CSV UTF-8. Xem trước bảng trong README, ghi chú và phản hồi trò chuyện ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "Markdown 表格转 CSV",
+        description:
+          "粘贴 Markdown 或打开 .md 文件，选择表格后即可复制或下载 UTF-8 CSV。在本地预览 README、笔记或聊天回复中的表格数据。",
+      },
+      "zh-TW": {
+        name: "Markdown 表格轉 CSV",
+        description:
+          "貼上 Markdown 或開啟 .md 檔案，選取表格後即可複製或下載 UTF-8 CSV。在本機預覽 README、筆記或聊天回覆中的表格資料。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data", "markdown-authoring"],
+    relatedTools: [
+      "markdown-table-editor",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "html-to-csv-converter",
+    ],
+  },
+  {
     slug: "markdown-to-html-converter",
     category: "developer",
     icon: "file-text",
@@ -237458,6 +237597,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["markdown-authoring"],
     relatedTools: ["markdown-previewer", "markdown-toc-generator"],
+  },
+  "markdown-to-csv-converter": {
+    slug: "markdown-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "table-2",
+    tags: [
+      "Markdown to CSV",
+      "Markdown table",
+      "GitHub table",
+      "GFM",
+      "Excel",
+      "extract tables",
+      "md to csv",
+    ],
+    locales: {
+      ar: {
+        name: "محول جدول Markdown إلى CSV",
+        description:
+          "الصق نص Markdown أو افتح ملف ⁦.md⁩، ثم اختر جدولًا وانسخه أو نزّله بصيغة CSV بترميز UTF-8. عاين جداول ملفات README والملاحظات وردود المحادثات محليًا.",
+      },
+      de: {
+        name: "Markdown-Tabelle in CSV umwandeln",
+        description:
+          "Füge Markdown ein oder öffne eine .md-Datei. Wähle lokal eine Tabelle aus einem README, einer Notiz oder einer Chatantwort und kopiere oder speichere sie als UTF-8-CSV.",
+      },
+      en: {
+        name: "Markdown Table to CSV Converter",
+        description:
+          "Paste Markdown or open a .md file, pick a table and copy or download it as UTF-8 CSV. Preview rows from README files, notes and chat responses locally.",
+      },
+      es: {
+        name: "Convertidor de tabla Markdown a CSV",
+        description:
+          "Pega Markdown o abre un archivo .md. Revisa en tu dispositivo las tablas de un README, una nota o una respuesta de chat y copia o descarga la elegida en CSV UTF-8.",
+      },
+      fr: {
+        name: "Convertisseur de tableau Markdown en CSV",
+        description:
+          "Collez du Markdown ou ouvrez un fichier .md. Prévisualisez en local les tableaux d’un README, d’une note ou d’un chat, puis copiez ou téléchargez le tableau choisi en CSV UTF-8.",
+      },
+      he: {
+        name: "ממיר טבלת Markdown ל־CSV",
+        description:
+          "הדביקו טקסט Markdown או פתחו קובץ ⁦.md⁩, בחרו טבלה והעתיקו או הורידו אותה כ־CSV בקידוד UTF-8. בדקו בדפדפן טבלאות מקובצי README, מהערות ומתשובות בצ׳אט.",
+      },
+      hi: {
+        name: "Markdown टेबल से CSV कन्वर्टर",
+        description:
+          "Markdown पेस्ट करें या .md फ़ाइल खोलें। टेबल चुनकर उसे UTF-8 CSV में कॉपी या डाउनलोड करें। README, नोट्स और चैट के जवाबों की टेबल अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter Tabel Markdown ke CSV",
+        description:
+          "Tempel Markdown atau buka file .md, pilih tabel, lalu salin atau unduh sebagai CSV UTF-8. Tinjau isi tabel dari README, catatan, dan balasan obrolan di perangkat Anda.",
+      },
+      it: {
+        name: "Convertitore da tabella Markdown a CSV",
+        description:
+          "Incolla il Markdown o apri un file .md. Visualizza in locale le tabelle di README, note o risposte in chat e copia o scarica quella scelta in CSV UTF-8.",
+      },
+      ja: {
+        name: "Markdownの表をCSVに変換",
+        description:
+          "Markdown を貼り付けるか .md ファイルを開き、表を選んで UTF-8 の CSV としてコピーまたはダウンロードできます。README、メモ、チャットの回答に含まれる表を端末上でプレビューできます。",
+      },
+      ko: {
+        name: "마크다운 표를 CSV로 변환",
+        description:
+          "Markdown을 붙여 넣거나 .md 파일을 열고 표를 선택해 UTF-8 CSV로 복사하거나 다운로드하세요. README, 메모, 채팅 답변 속 표를 기기에서 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Jadual Markdown kepada CSV",
+        description:
+          "Tampal Markdown atau buka fail .md, pilih jadual dan salin atau muat turun sebagai CSV UTF-8. Pratonton jadual daripada README, nota dan balasan sembang pada peranti anda.",
+      },
+      nl: {
+        name: "Markdown-tabel naar CSV converteren",
+        description:
+          "Plak Markdown of open een .md-bestand. Bekijk tabellen uit een README, notitie of chatbericht lokaal en kopieer of download de gekozen tabel als CSV in UTF-8.",
+      },
+      no: {
+        name: "Konverter Markdown-tabell til CSV",
+        description:
+          "Lim inn Markdown eller åpne en .md-fil. Se tabeller fra en README-fil, et notat eller en chat lokalt, og kopier eller last ned den valgte tabellen som CSV i UTF-8.",
+      },
+      pl: {
+        name: "Konwerter tabeli Markdown na CSV",
+        description:
+          "Wklej tekst Markdown lub otwórz plik .md, wybierz tabelę i skopiuj ją lub pobierz jako CSV w UTF-8. Sprawdź w przeglądarce dane z pliku README, notatki lub czatu.",
+      },
+      pt: {
+        name: "Conversor de tabela Markdown para CSV",
+        description:
+          "Cole o Markdown ou abra um arquivo .md. Confira as tabelas de um README, nota ou resposta de chat no seu dispositivo e copie ou baixe a escolhida em CSV UTF-8.",
+      },
+      ru: {
+        name: "Конвертер таблицы Markdown в CSV",
+        description:
+          "Вставьте текст Markdown или откройте файл .md, выберите таблицу и скопируйте или скачайте её в формате CSV с кодировкой UTF-8. Обработка идёт в браузере.",
+      },
+      sv: {
+        name: "Konvertera Markdown-tabell till CSV",
+        description:
+          "Klistra in Markdown eller öppna en .md-fil. Granska tabeller från en README-fil, anteckning eller chatt lokalt och kopiera eller ladda ned vald tabell som CSV i UTF-8.",
+      },
+      th: {
+        name: "แปลงตาราง Markdown เป็น CSV",
+        description:
+          "วาง Markdown หรือเปิดไฟล์ .md เลือกตารางแล้วคัดลอกหรือดาวน์โหลดเป็น CSV แบบ UTF-8 ดูตัวอย่างตารางจาก README บันทึก และคำตอบในแชตบนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "Markdown Tablosunu CSV’ye Dönüştürme",
+        description:
+          "Markdown metnini yapıştırın veya .md dosyası açın. Tabloyu seçip UTF-8 kodlu CSV olarak kopyalayın ya da indirin. README, not ve sohbet tablolarını tarayıcıda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển bảng Markdown sang CSV",
+        description:
+          "Dán Markdown hoặc mở tệp .md, chọn bảng rồi sao chép hoặc tải xuống dưới dạng CSV UTF-8. Xem trước bảng trong README, ghi chú và phản hồi trò chuyện ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "Markdown 表格转 CSV",
+        description:
+          "粘贴 Markdown 或打开 .md 文件，选择表格后即可复制或下载 UTF-8 CSV。在本地预览 README、笔记或聊天回复中的表格数据。",
+      },
+      "zh-TW": {
+        name: "Markdown 表格轉 CSV",
+        description:
+          "貼上 Markdown 或開啟 .md 檔案，選取表格後即可複製或下載 UTF-8 CSV。在本機預覽 README、筆記或聊天回覆中的表格資料。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data", "markdown-authoring"],
+    relatedTools: [
+      "markdown-table-editor",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "html-to-csv-converter",
+    ],
   },
   "markdown-to-html-converter": {
     slug: "markdown-to-html-converter",
