@@ -33,7 +33,7 @@ export default function RaceTimePredictor({
         ...rows.map((row) => [
           m[row.race] + (row.actual ? " (" + m.actual + ")" : ""),
           row.time,
-          row.pace,
+          row.paceTime,
         ]),
       ]
         .map((row) => row.join("\t"))

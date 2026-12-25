@@ -26,12 +26,14 @@ test("uses the original duration and rounds pace separately", () => {
     actual: true,
     time: "0:25:00",
     pace: "5:00",
+    paceTime: "0:05:00",
   })
   expect(rows[2]).toEqual({
     race: "ten",
     actual: false,
     time: "0:52:07",
     pace: "5:13",
+    paceTime: "0:05:13",
   })
   expect(rows[4]?.time).toBe("1:55:00")
   expect(rows[5]?.time).toBe("3:59:47")
@@ -50,4 +52,10 @@ test("identifies the selected race and leaves predictions unchanged when changin
 
 test("rounds an exact half-second pace up on a ten-mile course", () => {
   expect(predict(4145, courses[3][1], true)[3]?.pace).toBe("6:55")
+})
+
+test("preserves the half second for a mile converted to pace per kilometer", () => {
+  const result = predict(12573, courses[0][1], false)[0]!
+  expect(result.pace).toBe("130:13")
+  expect(result.paceTime).toBe("2:10:13")
 })

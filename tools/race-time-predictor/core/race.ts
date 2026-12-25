@@ -1,9 +1,10 @@
-const mile = 1.609344
+const mile = 1_609_344
+const kilometer = 1_000_000
 export const courses = [
-  ["mile", mile],
+  ["mile", mile / kilometer],
   ["five", 5],
   ["ten", 10],
-  ["tenMiles", 10 * mile],
+  ["tenMiles", (10 * mile) / kilometer],
   ["half", 21.0975],
   ["full", 42.195],
 ] as const
@@ -41,13 +42,17 @@ function clock(raw: number, pace = false) {
 }
 
 export function predict(seconds: number, distance: number, perMile: boolean) {
+  // Use integer millimeters to preserve exact half-second pace ties.
+  const unit = perMile ? mile : kilometer
   return courses.map(([race, km]) => {
     const finish = seconds * (km / distance) ** 1.06
+    const pace = (finish * unit) / Math.round(km * kilometer)
     return {
       race,
       actual: km === distance,
       time: clock(finish),
-      pace: clock(finish / (perMile ? km / mile : km), true),
+      pace: clock(pace, true),
+      paceTime: clock(pace),
     }
   })
 }
