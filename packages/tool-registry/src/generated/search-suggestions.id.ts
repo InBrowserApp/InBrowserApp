@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-volume-changer",
   },
   {
+    category: "audio",
+    name: "Pembuat Gambar Gelombang Audio",
+    slug: "audio-waveform-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kredit Mobil",
     slug: "auto-loan-calculator",

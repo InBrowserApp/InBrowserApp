@@ -1,0 +1,4 @@
+{
+  "name": "Generador de formas de onda de audio",
+  "description": "Convierte una grabación en una imagen de su forma de onda. Elige un perfil continuo o barras, ajusta los colores y descarga un PNG o SVG con fondo transparente."
+}

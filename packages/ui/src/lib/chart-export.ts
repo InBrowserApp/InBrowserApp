@@ -14,10 +14,10 @@ export function chartSvg(svg: SVGSVGElement) {
   })
 }
 
-export async function chartPng(svg: Blob) {
+export async function chartPng(svg: Blob, scale = 3) {
   const url = URL.createObjectURL(svg)
   try {
-    return await exportPng(url, 3)
+    return await exportPng(url, scale)
   } finally {
     URL.revokeObjectURL(url)
   }

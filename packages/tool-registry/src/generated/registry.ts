@@ -9796,6 +9796,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "audio-waveform-generator",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio waveform generator",
+      "sound wave image",
+      "waveform PNG",
+      "audio to SVG",
+      "soundwave art",
+      "voice memo",
+      "podcast waveform",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء صورة للموجة الصوتية",
+        description:
+          "حوّل تسجيلك إلى صورة للموجة الصوتية. اختر شكلًا متصلًا أو أعمدة، وحدّد الألوان وشفافية الخلفية، ثم نزّل الصورة بصيغة PNG أو SVG مباشرةً من متصفّحك.",
+      },
+      de: {
+        name: "Audio-Wellenform als Bild",
+        description:
+          "Erstelle aus einer Aufnahme eine Wellenform als Fläche oder Balken. Wähle Farben und einen transparenten Hintergrund und lade das Bild als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Audio Waveform Generator",
+        description:
+          "Turn a recording into a waveform image. Choose solid or bar style, colors and a transparent background, then download a PNG or SVG locally in your browser.",
+      },
+      es: {
+        name: "Generador de formas de onda de audio",
+        description:
+          "Convierte una grabación en una imagen de su forma de onda. Elige un perfil continuo o barras, ajusta los colores y descarga un PNG o SVG con fondo transparente.",
+      },
+      fr: {
+        name: "Générateur de formes d’onde audio",
+        description:
+          "Créez une image de la forme d’onde d’un enregistrement. Choisissez un tracé plein ou des barres, réglez les couleurs et téléchargez un PNG ou SVG sur fond transparent.",
+      },
+      he: {
+        name: "יצירת תמונה של גל קול",
+        description:
+          "הפכו הקלטה לתמונה של גל הקול. בחרו במילוי רציף או בעמודות, התאימו את הצבעים והגדירו רקע שקוף. הורידו קובץ PNG או SVG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "ऑडियो वेवफ़ॉर्म जनरेटर",
+        description:
+          "रिकॉर्डिंग से ऑडियो वेवफ़ॉर्म की इमेज बनाएँ। ठोस आकार या बार चुनें, रंग और पारदर्शी बैकग्राउंड सेट करें और ब्राउज़र में ही PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Gelombang Audio",
+        description:
+          "Ubah rekaman menjadi gambar gelombang audio. Pilih gaya penuh atau batang, atur warna dan latar transparan, lalu unduh PNG atau SVG langsung di browser.",
+      },
+      it: {
+        name: "Generatore di forme d’onda audio",
+        description:
+          "Trasforma una registrazione in un’immagine della forma d’onda. Scegli il profilo continuo o a barre, personalizza i colori e scarica un PNG o SVG con sfondo trasparente.",
+      },
+      ja: {
+        name: "音声波形画像ジェネレーター",
+        description:
+          "録音から音声の波形画像を作成。塗りつぶしとバーの表示を切り替え、色や背景の透過を設定できます。ブラウザー内で処理し、PNG または SVG で保存できます。",
+      },
+      ko: {
+        name: "오디오 파형 생성기",
+        description:
+          "녹음 파일을 파형 이미지로 만드세요. 채우기 또는 막대 스타일을 선택하고 색상과 투명 배경을 설정한 뒤 브라우저에서 바로 PNG나 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Bentuk Gelombang Audio",
+        description:
+          "Tukar rakaman kepada imej bentuk gelombang audio. Pilih gaya padat atau bar, tetapkan warna dan latar belakang lut sinar, kemudian muat turun PNG atau SVG dalam pelayar.",
+      },
+      nl: {
+        name: "Audiogolfvorm als afbeelding",
+        description:
+          "Maak van een opname een afbeelding van de golfvorm. Kies een gevuld vlak of balkjes, stel de kleuren in en download een PNG of SVG met transparante achtergrond.",
+      },
+      no: {
+        name: "Lag et bilde av lydens bølgeform",
+        description:
+          "Gjør bølgeformen i et opptak om til et bilde. Velg en fylt flate eller stolper, juster fargene og last ned en PNG eller SVG med gjennomsiktig bakgrunn.",
+      },
+      pl: {
+        name: "Generator obrazu fali dźwiękowej",
+        description:
+          "Zamień nagranie w obraz fali dźwiękowej. Wybierz wypełnienie lub słupki, ustaw kolory i przezroczyste tło. Pobierz PNG lub SVG bez wysyłania nagrania na serwer.",
+      },
+      pt: {
+        name: "Gerador de forma de onda de áudio",
+        description:
+          "Transforme uma gravação em uma imagem da forma de onda. Escolha o estilo contínuo ou em barras, ajuste as cores e baixe um PNG ou SVG com fundo transparente.",
+      },
+      ru: {
+        name: "Визуализация звуковой волны",
+        description:
+          "Создайте изображение звуковой волны по аудиозаписи. Выберите сплошную заливку или столбики, настройте цвета и прозрачность фона и скачайте PNG или SVG прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa en bild av ljudets vågform",
+        description:
+          "Gör en bild av vågformen i en inspelning. Välj en fylld yta eller staplar, ställ in färgerna och ladda ned en PNG eller SVG med genomskinlig bakgrund.",
+      },
+      th: {
+        name: "เครื่องมือสร้างภาพคลื่นเสียง",
+        description:
+          "สร้างภาพรูปคลื่นจากไฟล์เสียง เลือกแบบทึบหรือแบบแท่ง ปรับสีและตั้งค่าพื้นหลังโปร่งใส แล้วดาวน์โหลดเป็น PNG หรือ SVG ได้ในเบราว์เซอร์โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "Ses Dalgası Görseli Oluşturma",
+        description:
+          "Ses kaydınızı dalga biçimi görseline dönüştürün. Dolgu veya çubuk stilini seçin, renkleri ve arka plan saydamlığını ayarlayın. Tarayıcınızdan PNG veya SVG indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh dạng sóng âm thanh",
+        description:
+          "Biến bản ghi âm thành ảnh dạng sóng liền khối hoặc dạng thanh. Chọn màu và nền trong suốt rồi tải ảnh PNG hoặc SVG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "音频波形图生成器",
+        description:
+          "将录音生成实心或条形波形图，自定义图片尺寸、波形颜色和透明背景。在浏览器本地处理，下载 PNG 图片或 SVG 矢量图。",
+      },
+      "zh-TW": {
+        name: "音訊波形圖產生器",
+        description:
+          "將錄音製成實心或長條波形圖，自訂圖片尺寸、波形顏色與透明背景。直接在瀏覽器中處理，下載 PNG 圖片或 SVG 向量圖。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "audio-trimmer-merger",
+      "audio-recorder",
+      "audio-spectrogram",
+      "audio-converter",
+    ],
+  },
+  {
     slug: "auto-loan-calculator",
     category: "finance",
     icon: "car",
@@ -167629,6 +167767,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "audio-loudness-normalizer",
       "audio-equalizer",
       "audio-trimmer-merger",
+      "audio-converter",
+    ],
+  },
+  "audio-waveform-generator": {
+    slug: "audio-waveform-generator",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio waveform generator",
+      "sound wave image",
+      "waveform PNG",
+      "audio to SVG",
+      "soundwave art",
+      "voice memo",
+      "podcast waveform",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء صورة للموجة الصوتية",
+        description:
+          "حوّل تسجيلك إلى صورة للموجة الصوتية. اختر شكلًا متصلًا أو أعمدة، وحدّد الألوان وشفافية الخلفية، ثم نزّل الصورة بصيغة PNG أو SVG مباشرةً من متصفّحك.",
+      },
+      de: {
+        name: "Audio-Wellenform als Bild",
+        description:
+          "Erstelle aus einer Aufnahme eine Wellenform als Fläche oder Balken. Wähle Farben und einen transparenten Hintergrund und lade das Bild als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Audio Waveform Generator",
+        description:
+          "Turn a recording into a waveform image. Choose solid or bar style, colors and a transparent background, then download a PNG or SVG locally in your browser.",
+      },
+      es: {
+        name: "Generador de formas de onda de audio",
+        description:
+          "Convierte una grabación en una imagen de su forma de onda. Elige un perfil continuo o barras, ajusta los colores y descarga un PNG o SVG con fondo transparente.",
+      },
+      fr: {
+        name: "Générateur de formes d’onde audio",
+        description:
+          "Créez une image de la forme d’onde d’un enregistrement. Choisissez un tracé plein ou des barres, réglez les couleurs et téléchargez un PNG ou SVG sur fond transparent.",
+      },
+      he: {
+        name: "יצירת תמונה של גל קול",
+        description:
+          "הפכו הקלטה לתמונה של גל הקול. בחרו במילוי רציף או בעמודות, התאימו את הצבעים והגדירו רקע שקוף. הורידו קובץ PNG או SVG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "ऑडियो वेवफ़ॉर्म जनरेटर",
+        description:
+          "रिकॉर्डिंग से ऑडियो वेवफ़ॉर्म की इमेज बनाएँ। ठोस आकार या बार चुनें, रंग और पारदर्शी बैकग्राउंड सेट करें और ब्राउज़र में ही PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Gelombang Audio",
+        description:
+          "Ubah rekaman menjadi gambar gelombang audio. Pilih gaya penuh atau batang, atur warna dan latar transparan, lalu unduh PNG atau SVG langsung di browser.",
+      },
+      it: {
+        name: "Generatore di forme d’onda audio",
+        description:
+          "Trasforma una registrazione in un’immagine della forma d’onda. Scegli il profilo continuo o a barre, personalizza i colori e scarica un PNG o SVG con sfondo trasparente.",
+      },
+      ja: {
+        name: "音声波形画像ジェネレーター",
+        description:
+          "録音から音声の波形画像を作成。塗りつぶしとバーの表示を切り替え、色や背景の透過を設定できます。ブラウザー内で処理し、PNG または SVG で保存できます。",
+      },
+      ko: {
+        name: "오디오 파형 생성기",
+        description:
+          "녹음 파일을 파형 이미지로 만드세요. 채우기 또는 막대 스타일을 선택하고 색상과 투명 배경을 설정한 뒤 브라우저에서 바로 PNG나 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Bentuk Gelombang Audio",
+        description:
+          "Tukar rakaman kepada imej bentuk gelombang audio. Pilih gaya padat atau bar, tetapkan warna dan latar belakang lut sinar, kemudian muat turun PNG atau SVG dalam pelayar.",
+      },
+      nl: {
+        name: "Audiogolfvorm als afbeelding",
+        description:
+          "Maak van een opname een afbeelding van de golfvorm. Kies een gevuld vlak of balkjes, stel de kleuren in en download een PNG of SVG met transparante achtergrond.",
+      },
+      no: {
+        name: "Lag et bilde av lydens bølgeform",
+        description:
+          "Gjør bølgeformen i et opptak om til et bilde. Velg en fylt flate eller stolper, juster fargene og last ned en PNG eller SVG med gjennomsiktig bakgrunn.",
+      },
+      pl: {
+        name: "Generator obrazu fali dźwiękowej",
+        description:
+          "Zamień nagranie w obraz fali dźwiękowej. Wybierz wypełnienie lub słupki, ustaw kolory i przezroczyste tło. Pobierz PNG lub SVG bez wysyłania nagrania na serwer.",
+      },
+      pt: {
+        name: "Gerador de forma de onda de áudio",
+        description:
+          "Transforme uma gravação em uma imagem da forma de onda. Escolha o estilo contínuo ou em barras, ajuste as cores e baixe um PNG ou SVG com fundo transparente.",
+      },
+      ru: {
+        name: "Визуализация звуковой волны",
+        description:
+          "Создайте изображение звуковой волны по аудиозаписи. Выберите сплошную заливку или столбики, настройте цвета и прозрачность фона и скачайте PNG или SVG прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa en bild av ljudets vågform",
+        description:
+          "Gör en bild av vågformen i en inspelning. Välj en fylld yta eller staplar, ställ in färgerna och ladda ned en PNG eller SVG med genomskinlig bakgrund.",
+      },
+      th: {
+        name: "เครื่องมือสร้างภาพคลื่นเสียง",
+        description:
+          "สร้างภาพรูปคลื่นจากไฟล์เสียง เลือกแบบทึบหรือแบบแท่ง ปรับสีและตั้งค่าพื้นหลังโปร่งใส แล้วดาวน์โหลดเป็น PNG หรือ SVG ได้ในเบราว์เซอร์โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "Ses Dalgası Görseli Oluşturma",
+        description:
+          "Ses kaydınızı dalga biçimi görseline dönüştürün. Dolgu veya çubuk stilini seçin, renkleri ve arka plan saydamlığını ayarlayın. Tarayıcınızdan PNG veya SVG indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh dạng sóng âm thanh",
+        description:
+          "Biến bản ghi âm thành ảnh dạng sóng liền khối hoặc dạng thanh. Chọn màu và nền trong suốt rồi tải ảnh PNG hoặc SVG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "音频波形图生成器",
+        description:
+          "将录音生成实心或条形波形图，自定义图片尺寸、波形颜色和透明背景。在浏览器本地处理，下载 PNG 图片或 SVG 矢量图。",
+      },
+      "zh-TW": {
+        name: "音訊波形圖產生器",
+        description:
+          "將錄音製成實心或長條波形圖，自訂圖片尺寸、波形顏色與透明背景。直接在瀏覽器中處理，下載 PNG 圖片或 SVG 向量圖。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "audio-trimmer-merger",
+      "audio-recorder",
+      "audio-spectrogram",
       "audio-converter",
     ],
   },

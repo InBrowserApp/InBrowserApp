@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-volume-changer",
   },
   {
+    category: "audio",
+    name: "音声波形画像ジェネレーター",
+    slug: "audio-waveform-generator",
+  },
+  {
     category: "finance",
     name: "自動車ローン計算機",
     slug: "auto-loan-calculator",

@@ -80,6 +80,7 @@
     "@tool/audio-trimmer-merger": "workspace:*",
     "@tool/audio-video-sync-test": "workspace:*",
     "@tool/audio-volume-changer": "workspace:*",
+    "@tool/audio-waveform-generator": "workspace:*",
     "@tool/auto-loan-calculator": "workspace:*",
     "@tool/award-certificate-maker": "workspace:*",
     "@tool/azw3-to-pdf-converter": "workspace:*",

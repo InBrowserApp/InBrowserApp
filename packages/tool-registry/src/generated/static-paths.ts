@@ -6718,6 +6718,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-waveform-generator",
+    language: "ar",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "de",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "en",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "es",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "fr",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "he",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "hi",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "id",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "it",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "ja",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "ko",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "ms",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "nl",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "no",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "pl",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "pt",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "ru",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "sv",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "th",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "tr",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "vi",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-waveform-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "auto-loan-calculator",
     language: "ar",
   },
