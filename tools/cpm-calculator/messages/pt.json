@@ -6,7 +6,7 @@
   "cpmResult": "Custo por 1.000 impressões",
   "costResult": "Gasto estimado com anúncios",
   "impressionsResult": "Impressões estimadas",
-  "hint": "Use a mesma moeda para gasto e CPM. Digite números sem símbolos de moeda ou separadores de milhar.",
+  "hint": "Use a mesma moeda para gasto e CPM. Digite valores monetários sem símbolos de moeda ou separadores de milhar.",
   "example": "Experimentar exemplo",
   "clear": "Limpar",
   "prompt": "Informe os dois valores para ver o resultado.",

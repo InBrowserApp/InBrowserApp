@@ -6,7 +6,7 @@
   "cpmResult": "Cost per 1,000 impressions",
   "costResult": "Estimated ad spend",
   "impressionsResult": "Estimated impressions",
-  "hint": "Use the same currency for spend and CPM. Enter numbers without currency symbols or thousands separators.",
+  "hint": "Use the same currency for spend and CPM. Enter amounts without currency symbols or thousands separators.",
   "example": "Try example",
   "clear": "Clear",
   "prompt": "Enter both values to see the result.",

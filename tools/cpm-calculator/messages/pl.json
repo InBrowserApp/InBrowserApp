@@ -6,7 +6,7 @@
   "cpmResult": "Koszt 1000 wyświetleń",
   "costResult": "Szacowane wydatki na reklamę",
   "impressionsResult": "Szacowana liczba wyświetleń",
-  "hint": "Użyj tej samej waluty dla wydatków i CPM. Wpisuj liczby bez symboli walut i separatorów tysięcy.",
+  "hint": "Użyj tej samej waluty dla wydatków i CPM. Wpisuj kwoty bez symboli walut i separatorów tysięcy.",
   "example": "Wypróbuj przykład",
   "clear": "Wyczyść",
   "prompt": "Wpisz obie wartości, aby zobaczyć wynik.",

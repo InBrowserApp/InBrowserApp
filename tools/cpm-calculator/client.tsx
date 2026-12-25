@@ -35,6 +35,7 @@ export default function CpmCalculator({
     )
   }
   const value = format(false)
+  const hasInput = Object.values(inputs).some(Boolean)
   const thousand = (1000).toLocaleString(lang)
   return (
     <div className="grid items-start gap-5 lg:grid-cols-[1.25fr_1fr]">
@@ -108,22 +109,14 @@ export default function CpmCalculator({
         <p className="text-sm text-muted-foreground" id={id + "-hint"}>
           {m.hint}
         </p>
-        <div className="flex flex-wrap gap-2">
-          <Button
-            type="button"
-            variant="outline"
-            onClick={() => setInputs(example)}
-          >
-            {m.example}
-          </Button>
-          <Button
-            type="button"
-            variant="ghost"
-            onClick={() => setInputs(empty)}
-          >
-            {m.clear}
-          </Button>
-        </div>
+        <Button
+          type="button"
+          className="justify-self-start"
+          variant="outline"
+          onClick={() => setInputs(hasInput ? empty : example)}
+        >
+          {hasInput ? m.clear : m.example}
+        </Button>
       </div>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-muted/40 p-4 sm:p-6">
         <div role="status" className="grid gap-2 wrap-anywhere">

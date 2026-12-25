@@ -6,7 +6,7 @@
   "cpmResult": "Chi phí mỗi 1.000 lượt hiển thị",
   "costResult": "Chi tiêu quảng cáo ước tính",
   "impressionsResult": "Lượt hiển thị ước tính",
-  "hint": "Dùng cùng một loại tiền cho chi tiêu và CPM. Nhập số không có ký hiệu tiền tệ hoặc dấu phân tách hàng nghìn.",
+  "hint": "Dùng cùng một loại tiền cho chi tiêu và CPM. Nhập số tiền không có ký hiệu tiền tệ hoặc dấu phân tách hàng nghìn.",
   "example": "Thử ví dụ",
   "clear": "Xóa",
   "prompt": "Nhập cả hai giá trị để xem kết quả.",

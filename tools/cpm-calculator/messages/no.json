@@ -6,7 +6,7 @@
   "cpmResult": "Kostnad per 1 000 visninger",
   "costResult": "Anslåtte annonseutgifter",
   "impressionsResult": "Anslåtte visninger",
-  "hint": "Bruk samme valuta for utgifter og CPM. Skriv inn tall uten valutasymbol eller tusenskilletegn.",
+  "hint": "Bruk samme valuta for utgifter og CPM. Skriv inn beløp uten valutasymbol eller tusenskilletegn.",
   "example": "Prøv eksempel",
   "clear": "Tøm",
   "prompt": "Skriv inn begge verdiene for å se resultatet.",

@@ -6,7 +6,7 @@
   "cpmResult": "Costo per 1.000 impressioni",
   "costResult": "Spesa pubblicitaria stimata",
   "impressionsResult": "Impressioni stimate",
-  "hint": "Usa la stessa valuta per spesa e CPM. Inserisci numeri senza simboli di valuta o separatori delle migliaia.",
+  "hint": "Usa la stessa valuta per spesa e CPM. Inserisci gli importi senza simboli di valuta o separatori delle migliaia.",
   "example": "Prova esempio",
   "clear": "Cancella",
   "prompt": "Inserisci entrambi i valori per vedere il risultato.",

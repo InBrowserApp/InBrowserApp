@@ -21,7 +21,7 @@ export function calculate(
   > = {}
   function read(field: Target) {
     const parsed = parseDecimalText(inputs[field], lang, {
-      allowGrouping: false,
+      allowGrouping: field === "impressions",
     })
     if (parsed.kind === "empty") return
     const n = parsed.kind === "valid" ? new D(parsed.value) : null

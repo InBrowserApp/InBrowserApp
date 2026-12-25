@@ -6,7 +6,7 @@
   "cpmResult": "Kostnad per 1 000 exponeringar",
   "costResult": "Uppskattade annonsutgifter",
   "impressionsResult": "Uppskattade exponeringar",
-  "hint": "Använd samma valuta för utgifter och CPM. Ange tal utan valutasymbol eller tusentalsavgränsare.",
+  "hint": "Använd samma valuta för utgifter och CPM. Ange belopp utan valutasymbol eller tusentalsavgränsare.",
   "example": "Prova exempel",
   "clear": "Rensa",
   "prompt": "Ange båda värdena för att se resultatet.",

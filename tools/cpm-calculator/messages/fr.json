@@ -6,7 +6,7 @@
   "cpmResult": "Coût pour 1 000 impressions",
   "costResult": "Dépenses publicitaires estimées",
   "impressionsResult": "Impressions estimées",
-  "hint": "Utilisez la même devise pour les dépenses et le CPM. Saisissez les nombres sans symbole monétaire ni séparateur de milliers.",
+  "hint": "Utilisez la même devise pour les dépenses et le CPM. Saisissez les montants sans symbole monétaire ni séparateur de milliers.",
   "example": "Essayer l’exemple",
   "clear": "Effacer",
   "prompt": "Saisissez les deux valeurs pour voir le résultat.",

@@ -71,3 +71,19 @@ test("switches the unknown, recovers from invalid input and clears the result", 
   fireEvent.click(button(m.clear))
   expect(status()).toContain(m.prompt)
 })
+
+test("accepts locally grouped counts pasted from reports", () => {
+  for (const [lang, impressions] of [
+    ["en", "60,000"],
+    ["de", "60.000"],
+    ["fr", "60\u202f000"],
+  ] as const) {
+    expect(
+      calculate("cpm", { ...sample, impressions }, lang).rounded?.toString()
+    ).toBe("5")
+  }
+  expect(
+    calculate("cpm", { ...sample, impressions: "6,00" }, "en").errors
+      .impressions
+  ).toBe("countError")
+})

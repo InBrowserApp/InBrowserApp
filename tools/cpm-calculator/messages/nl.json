@@ -6,7 +6,7 @@
   "cpmResult": "Kosten per 1.000 vertoningen",
   "costResult": "Geschatte advertentie-uitgaven",
   "impressionsResult": "Geschatte vertoningen",
-  "hint": "Gebruik dezelfde valuta voor uitgaven en CPM. Voer getallen in zonder valutateken of duizendtalscheidingsteken.",
+  "hint": "Gebruik dezelfde valuta voor uitgaven en CPM. Voer bedragen in zonder valutateken of duizendtalscheidingsteken.",
   "example": "Voorbeeld proberen",
   "clear": "Wissen",
   "prompt": "Voer beide waarden in om het resultaat te zien.",

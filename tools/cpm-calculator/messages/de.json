@@ -6,7 +6,7 @@
   "cpmResult": "Kosten pro 1.000 Impressionen",
   "costResult": "Geschätzte Werbeausgaben",
   "impressionsResult": "Geschätzte Impressionen",
-  "hint": "Verwende dieselbe Währung für Ausgaben und CPM. Gib Zahlen ohne Währungszeichen oder Tausendertrennzeichen ein.",
+  "hint": "Verwende dieselbe Währung für Ausgaben und CPM. Gib Beträge ohne Währungszeichen oder Tausendertrennzeichen ein.",
   "example": "Beispiel ausprobieren",
   "clear": "Leeren",
   "prompt": "Gib beide Werte ein, um das Ergebnis zu sehen.",

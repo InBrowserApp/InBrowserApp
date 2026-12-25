@@ -6,7 +6,7 @@
   "cpmResult": "1.000 gösterim başına maliyet",
   "costResult": "Tahmini reklam harcaması",
   "impressionsResult": "Tahmini gösterimler",
-  "hint": "Harcama ve CPM için aynı para birimini kullanın. Sayıları para birimi simgesi veya binlik ayırıcı olmadan girin.",
+  "hint": "Harcama ve CPM için aynı para birimini kullanın. Tutarları para birimi simgesi veya binlik ayırıcı olmadan girin.",
   "example": "Örneği dene",
   "clear": "Temizle",
   "prompt": "Sonucu görmek için iki değeri de girin.",
