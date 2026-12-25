@@ -13,10 +13,11 @@ function read(text: string, lang: string) {
   const options = { allowGrouping: false }
   const local = parseDecimalText(text, lang, options)
   if (local.kind === "valid") return Number(local.value)
-  // Do not reinterpret an ambiguous thousands group as a decimal.
-  if (/^\+?[1-9]\d{0,2}\.\d{3}$/.test(text)) return NaN
   const dot = parseDecimalText(text, "en", options)
-  return dot.kind === "valid" ? Number(dot.value) : NaN
+  // Check grouping after the parser strips invisible direction marks.
+  if (dot.kind !== "valid" || /^\+?[1-9]\d{0,2}\.\d{3}$/.test(dot.value))
+    return NaN
+  return Number(dot.value)
 }
 
 export function calculate(
@@ -30,9 +31,13 @@ export function calculate(
   if (ac) fields.push("factor")
   const errors: Partial<Record<keyof Values, "invalid" | "range">> = {}
   const numbers = { power: 0, current: 0, voltage: 0, factor: 1 }
+  let missing = false
   for (const field of fields) {
     const text = values[field].trim()
-    if (!text) continue
+    if (!text) {
+      missing = true
+      continue
+    }
     const n = read(text, lang)
     if (!(n > 0)) errors[field] = "invalid"
     else if (field === "factor" && n > 1) errors.factor = "range"
@@ -53,8 +58,8 @@ export function calculate(
       : ac
         ? "I = P / (" + terms + ")"
         : "I = P / V"
-  if (Object.keys(errors).length || fields.some((k) => !values[k].trim()))
-    return { fields, errors, formula }
+  if (Object.keys(errors).length) return { fields, errors, formula }
+  if (missing) return { fields, errors, formula, incomplete: true }
 
   const volts = numbers.voltage * multiplier
   const apparent =

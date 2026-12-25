@@ -35,7 +35,7 @@ export default function WattsToAmpsCalculator({
   const [settings, setSettings] = useState(defaults)
   const [values, setValues] = useState(example)
   const { target, supply, reference, unit } = settings
-  const { fields, errors, formula, result, apparent } = calculate(
+  const { fields, errors, formula, result, apparent, incomplete } = calculate(
     values,
     settings,
     lang
@@ -145,7 +145,7 @@ export default function WattsToAmpsCalculator({
                 )}
               </div>
               {error ? (
-                <p role="alert" id={note} className="text-sm text-destructive">
+                <p role="status" id={note} className="text-sm text-destructive">
                   {m[error]}
                 </p>
               ) : (
@@ -202,7 +202,7 @@ export default function WattsToAmpsCalculator({
         <code className="text-sm">
           <bdi dir="ltr">{formula}</bdi>
         </code>
-        {!result && !Object.keys(errors).length && (
+        {incomplete && (
           <p className="text-sm text-muted-foreground">{m.prompt}</p>
         )}
         <ToolCopyButton

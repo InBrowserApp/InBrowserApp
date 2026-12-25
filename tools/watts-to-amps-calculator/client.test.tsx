@@ -56,7 +56,13 @@ test("omits incomplete results and rejects invalid values and ambiguous grouping
   expect(run({}, { power: "-3", voltage: "0", factor: "1.01" }).errors).toEqual(
     { power: "invalid", voltage: "invalid", factor: "range" }
   )
-  for (const power of ["1.500", "watts", "1e3", "12345678901234567"])
+  for (const power of [
+    "1.500",
+    "\u200e1.500",
+    "watts",
+    "1e3",
+    "12345678901234567",
+  ])
     expect(run({}, { power }, "de").errors.power).toBe("invalid")
 })
 test("switches direction and supply, clears and restores the example", () => {
@@ -65,7 +71,7 @@ test("switches direction and supply, clears and restores the example", () => {
   const fill = (name: string, value: string) =>
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
   fill(m.factor, "2")
-  expect(screen.getByRole("alert").textContent).toBe(m.range)
+  expect(screen.getByRole("status").textContent).toBe(m.range)
   click(m.dc)
   expect(screen.getByText("12.5 A")).toBeTruthy()
   click("A → W")
