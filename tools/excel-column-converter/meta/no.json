@@ -1,0 +1,4 @@
+{
+  "name": "Konvertering av Excel-kolonnebokstaver og -numre",
+  "description": "Konverter Excel-kolonnebokstaver til numre eller omvendt. Lim inn en liste eller A1-referanser, og kopier bokstaver, kolonnenumre eller nullbaserte indekser."
+}

@@ -44374,6 +44374,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "excel-column-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["developer"],
+    icon: "columns-2",
+    tags: [
+      "Excel column letter to number",
+      "Excel column number to letter",
+      "column index",
+      "A1 reference",
+      "XFD",
+      "spreadsheet columns",
+    ],
+    locales: {
+      ar: {
+        name: "محول حروف وأرقام أعمدة Excel",
+        description:
+          "حوّل حروف أعمدة Excel إلى أرقام أو العكس. الصق قائمة أو مراجع خلايا A1، ثم انسخ الحروف أو أرقام الأعمدة أو الفهارس التي تبدأ من صفر.",
+      },
+      de: {
+        name: "Excel-Spaltenbuchstaben und -nummern umrechnen",
+        description:
+          "Excel-Spaltenbuchstaben in Nummern oder Nummern in Buchstaben umrechnen. Listen oder A1-Bezüge einfügen und Buchstaben, Spaltennummern oder nullbasierte Indizes kopieren.",
+      },
+      en: {
+        name: "Excel Column Letter and Number Converter",
+        description:
+          "Convert Excel column letters to numbers or numbers to letters. Paste a list or A1 references, then copy the letters, column numbers or zero-based indexes.",
+      },
+      es: {
+        name: "Convertidor de letras y números de columnas de Excel",
+        description:
+          "Convierte letras de columnas de Excel en números o viceversa. Pega una lista o referencias A1 y copia las letras, los números de columna o los índices desde cero.",
+      },
+      fr: {
+        name: "Convertisseur de lettres et numéros de colonnes Excel",
+        description:
+          "Convertissez les lettres de colonnes Excel en numéros ou inversement. Collez une liste ou des références A1, puis copiez les lettres, les numéros ou les indices commençant à zéro.",
+      },
+      he: {
+        name: "ממיר אותיות ומספרי עמודות ב-Excel",
+        description:
+          "המרת אותיות עמודות Excel למספרים ולהפך. הדביקו רשימה או הפניות לתאים בסגנון A1 והעתיקו אותיות, מספרי עמודות או אינדקסים המתחילים באפס.",
+      },
+      hi: {
+        name: "Excel कॉलम अक्षर और नंबर कनवर्टर",
+        description:
+          "Excel कॉलम के अक्षरों को नंबर में या नंबर को अक्षरों में बदलें। सूची या A1 संदर्भ पेस्ट करके कॉलम अक्षर, नंबर या शून्य से शुरू होने वाले इंडेक्स कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Huruf dan Nomor Kolom Excel",
+        description:
+          "Ubah huruf kolom Excel menjadi nomor atau sebaliknya. Tempel daftar atau referensi sel A1, lalu salin huruf, nomor kolom, atau indeks berbasis nol.",
+      },
+      it: {
+        name: "Convertitore di lettere e numeri di colonna Excel",
+        description:
+          "Converti le lettere delle colonne Excel in numeri o viceversa. Incolla un elenco o riferimenti A1 e copia lettere, numeri di colonna o indici a partire da zero.",
+      },
+      ja: {
+        name: "Excel 列記号・列番号変換",
+        description:
+          "Excel の列記号と列番号を相互に変換します。リストや A1 参照を貼り付け、列記号、列番号、ゼロ始まりのインデックスをコピーできます。",
+      },
+      ko: {
+        name: "Excel 열 문자·번호 변환기",
+        description:
+          "Excel 열 문자와 번호를 서로 변환합니다. 목록이나 A1 참조를 붙여 넣고 열 문자, 열 번호 또는 0부터 시작하는 인덱스를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Huruf dan Nombor Lajur Excel",
+        description:
+          "Tukar huruf lajur Excel kepada nombor atau sebaliknya. Tampal senarai atau rujukan sel A1, kemudian salin huruf, nombor lajur atau indeks berasaskan sifar.",
+      },
+      nl: {
+        name: "Excel-kolomletters en -nummers omzetten",
+        description:
+          "Zet Excel-kolomletters om naar nummers of andersom. Plak een lijst of A1-verwijzingen en kopieer de letters, kolomnummers of indices vanaf nul.",
+      },
+      no: {
+        name: "Konvertering av Excel-kolonnebokstaver og -numre",
+        description:
+          "Konverter Excel-kolonnebokstaver til numre eller omvendt. Lim inn en liste eller A1-referanser, og kopier bokstaver, kolonnenumre eller nullbaserte indekser.",
+      },
+      pl: {
+        name: "Konwerter liter i numerów kolumn Excel",
+        description:
+          "Zamieniaj litery kolumn Excel na numery i odwrotnie. Wklej listę lub odwołania do komórek A1, a następnie skopiuj litery, numery kolumn lub indeksy liczone od zera.",
+      },
+      pt: {
+        name: "Conversor de letras e números de colunas do Excel",
+        description:
+          "Converta letras de colunas do Excel em números ou vice-versa. Cole uma lista ou referências A1 e copie as letras, os números das colunas ou os índices baseados em zero.",
+      },
+      ru: {
+        name: "Конвертер букв и номеров столбцов Excel",
+        description:
+          "Преобразуйте буквы столбцов Excel в номера и обратно. Вставьте список или ссылки на ячейки в формате A1 и скопируйте буквы, номера столбцов или индексы с нуля.",
+      },
+      sv: {
+        name: "Omvandlare för Excel-kolumnbokstäver och nummer",
+        description:
+          "Omvandla Excel-kolumnbokstäver till nummer eller tvärtom. Klistra in en lista eller A1-referenser och kopiera bokstäver, kolumnnummer eller nollbaserade index.",
+      },
+      th: {
+        name: "ตัวแปลงตัวอักษรและหมายเลขคอลัมน์ Excel",
+        description:
+          "แปลงตัวอักษรคอลัมน์ Excel เป็นหมายเลขหรือแปลงกลับ วางรายการหรือการอ้างอิงแบบ A1 แล้วคัดลอกตัวอักษร หมายเลขคอลัมน์ หรือดัชนีที่เริ่มจากศูนย์",
+      },
+      tr: {
+        name: "Excel Sütun Harfi ve Numarası Dönüştürücü",
+        description:
+          "Excel sütun harflerini numaralara veya numaraları harflere dönüştürün. Bir liste ya da A1 hücre başvuruları yapıştırıp harfleri, sütun numaralarını veya sıfır tabanlı indisleri kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi chữ cái và số cột Excel",
+        description:
+          "Chuyển chữ cái cột Excel thành số hoặc ngược lại. Dán danh sách hoặc tham chiếu A1, rồi sao chép chữ cái, số cột hoặc chỉ số bắt đầu từ 0.",
+      },
+      "zh-CN": {
+        name: "Excel 列字母与列号转换器",
+        description:
+          "将 Excel 列字母转换为列号，或将列号转换为字母。粘贴列表或 A1 引用，然后复制列字母、列号或从零开始的索引。",
+      },
+      "zh-TW": {
+        name: "Excel 欄字母與欄號轉換器",
+        description:
+          "將 Excel 欄字母轉成欄號，或將欄號轉成字母。貼上清單或 A1 參照，再複製欄字母、欄號或從零開始的索引。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "xlsx-viewer",
+      "csv-editor",
+      "csv-transposer",
+      "spreadsheet-data-export",
+    ],
+  },
+  {
     slug: "excel-formula-extractor",
     category: "spreadsheet",
     icon: "table-2",
@@ -198343,6 +198481,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fuel-cost-calculator",
       "fuel-economy-calculator",
       "unit-converter",
+    ],
+  },
+  "excel-column-converter": {
+    slug: "excel-column-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["developer"],
+    icon: "columns-2",
+    tags: [
+      "Excel column letter to number",
+      "Excel column number to letter",
+      "column index",
+      "A1 reference",
+      "XFD",
+      "spreadsheet columns",
+    ],
+    locales: {
+      ar: {
+        name: "محول حروف وأرقام أعمدة Excel",
+        description:
+          "حوّل حروف أعمدة Excel إلى أرقام أو العكس. الصق قائمة أو مراجع خلايا A1، ثم انسخ الحروف أو أرقام الأعمدة أو الفهارس التي تبدأ من صفر.",
+      },
+      de: {
+        name: "Excel-Spaltenbuchstaben und -nummern umrechnen",
+        description:
+          "Excel-Spaltenbuchstaben in Nummern oder Nummern in Buchstaben umrechnen. Listen oder A1-Bezüge einfügen und Buchstaben, Spaltennummern oder nullbasierte Indizes kopieren.",
+      },
+      en: {
+        name: "Excel Column Letter and Number Converter",
+        description:
+          "Convert Excel column letters to numbers or numbers to letters. Paste a list or A1 references, then copy the letters, column numbers or zero-based indexes.",
+      },
+      es: {
+        name: "Convertidor de letras y números de columnas de Excel",
+        description:
+          "Convierte letras de columnas de Excel en números o viceversa. Pega una lista o referencias A1 y copia las letras, los números de columna o los índices desde cero.",
+      },
+      fr: {
+        name: "Convertisseur de lettres et numéros de colonnes Excel",
+        description:
+          "Convertissez les lettres de colonnes Excel en numéros ou inversement. Collez une liste ou des références A1, puis copiez les lettres, les numéros ou les indices commençant à zéro.",
+      },
+      he: {
+        name: "ממיר אותיות ומספרי עמודות ב-Excel",
+        description:
+          "המרת אותיות עמודות Excel למספרים ולהפך. הדביקו רשימה או הפניות לתאים בסגנון A1 והעתיקו אותיות, מספרי עמודות או אינדקסים המתחילים באפס.",
+      },
+      hi: {
+        name: "Excel कॉलम अक्षर और नंबर कनवर्टर",
+        description:
+          "Excel कॉलम के अक्षरों को नंबर में या नंबर को अक्षरों में बदलें। सूची या A1 संदर्भ पेस्ट करके कॉलम अक्षर, नंबर या शून्य से शुरू होने वाले इंडेक्स कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Huruf dan Nomor Kolom Excel",
+        description:
+          "Ubah huruf kolom Excel menjadi nomor atau sebaliknya. Tempel daftar atau referensi sel A1, lalu salin huruf, nomor kolom, atau indeks berbasis nol.",
+      },
+      it: {
+        name: "Convertitore di lettere e numeri di colonna Excel",
+        description:
+          "Converti le lettere delle colonne Excel in numeri o viceversa. Incolla un elenco o riferimenti A1 e copia lettere, numeri di colonna o indici a partire da zero.",
+      },
+      ja: {
+        name: "Excel 列記号・列番号変換",
+        description:
+          "Excel の列記号と列番号を相互に変換します。リストや A1 参照を貼り付け、列記号、列番号、ゼロ始まりのインデックスをコピーできます。",
+      },
+      ko: {
+        name: "Excel 열 문자·번호 변환기",
+        description:
+          "Excel 열 문자와 번호를 서로 변환합니다. 목록이나 A1 참조를 붙여 넣고 열 문자, 열 번호 또는 0부터 시작하는 인덱스를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Huruf dan Nombor Lajur Excel",
+        description:
+          "Tukar huruf lajur Excel kepada nombor atau sebaliknya. Tampal senarai atau rujukan sel A1, kemudian salin huruf, nombor lajur atau indeks berasaskan sifar.",
+      },
+      nl: {
+        name: "Excel-kolomletters en -nummers omzetten",
+        description:
+          "Zet Excel-kolomletters om naar nummers of andersom. Plak een lijst of A1-verwijzingen en kopieer de letters, kolomnummers of indices vanaf nul.",
+      },
+      no: {
+        name: "Konvertering av Excel-kolonnebokstaver og -numre",
+        description:
+          "Konverter Excel-kolonnebokstaver til numre eller omvendt. Lim inn en liste eller A1-referanser, og kopier bokstaver, kolonnenumre eller nullbaserte indekser.",
+      },
+      pl: {
+        name: "Konwerter liter i numerów kolumn Excel",
+        description:
+          "Zamieniaj litery kolumn Excel na numery i odwrotnie. Wklej listę lub odwołania do komórek A1, a następnie skopiuj litery, numery kolumn lub indeksy liczone od zera.",
+      },
+      pt: {
+        name: "Conversor de letras e números de colunas do Excel",
+        description:
+          "Converta letras de colunas do Excel em números ou vice-versa. Cole uma lista ou referências A1 e copie as letras, os números das colunas ou os índices baseados em zero.",
+      },
+      ru: {
+        name: "Конвертер букв и номеров столбцов Excel",
+        description:
+          "Преобразуйте буквы столбцов Excel в номера и обратно. Вставьте список или ссылки на ячейки в формате A1 и скопируйте буквы, номера столбцов или индексы с нуля.",
+      },
+      sv: {
+        name: "Omvandlare för Excel-kolumnbokstäver och nummer",
+        description:
+          "Omvandla Excel-kolumnbokstäver till nummer eller tvärtom. Klistra in en lista eller A1-referenser och kopiera bokstäver, kolumnnummer eller nollbaserade index.",
+      },
+      th: {
+        name: "ตัวแปลงตัวอักษรและหมายเลขคอลัมน์ Excel",
+        description:
+          "แปลงตัวอักษรคอลัมน์ Excel เป็นหมายเลขหรือแปลงกลับ วางรายการหรือการอ้างอิงแบบ A1 แล้วคัดลอกตัวอักษร หมายเลขคอลัมน์ หรือดัชนีที่เริ่มจากศูนย์",
+      },
+      tr: {
+        name: "Excel Sütun Harfi ve Numarası Dönüştürücü",
+        description:
+          "Excel sütun harflerini numaralara veya numaraları harflere dönüştürün. Bir liste ya da A1 hücre başvuruları yapıştırıp harfleri, sütun numaralarını veya sıfır tabanlı indisleri kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi chữ cái và số cột Excel",
+        description:
+          "Chuyển chữ cái cột Excel thành số hoặc ngược lại. Dán danh sách hoặc tham chiếu A1, rồi sao chép chữ cái, số cột hoặc chỉ số bắt đầu từ 0.",
+      },
+      "zh-CN": {
+        name: "Excel 列字母与列号转换器",
+        description:
+          "将 Excel 列字母转换为列号，或将列号转换为字母。粘贴列表或 A1 引用，然后复制列字母、列号或从零开始的索引。",
+      },
+      "zh-TW": {
+        name: "Excel 欄字母與欄號轉換器",
+        description:
+          "將 Excel 欄字母轉成欄號，或將欄號轉成字母。貼上清單或 A1 參照，再複製欄字母、欄號或從零開始的索引。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "xlsx-viewer",
+      "csv-editor",
+      "csv-transposer",
+      "spreadsheet-data-export",
     ],
   },
   "excel-formula-extractor": {

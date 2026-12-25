@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel 列字母与列号转换器",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 公式提取器",
     slug: "excel-formula-extractor",
   },

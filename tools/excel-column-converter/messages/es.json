@@ -1,0 +1,17 @@
+{
+  "source": "Columnas o referencias de celda",
+  "hint": "Separa las entradas con espacios, comas, puntos y coma o saltos de línea.",
+  "example": "Probar ejemplo",
+  "clear": "Limpiar",
+  "letters": "Letras de columna",
+  "numbers": "Números de columna",
+  "indexes": "Índices desde cero",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "invalid": "Usa de A a XFD, de 1 a 16384 o una referencia de celda A1 válida.",
+  "position": "Entrada no válida",
+  "large": "Usa hasta 16384 entradas y 262144 caracteres.",
+  "empty": "Pega columnas arriba para ver los resultados.",
+  "count": "Columnas"
+}

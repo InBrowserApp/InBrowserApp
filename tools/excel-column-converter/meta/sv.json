@@ -1,0 +1,4 @@
+{
+  "name": "Omvandlare för Excel-kolumnbokstäver och nummer",
+  "description": "Omvandla Excel-kolumnbokstäver till nummer eller tvärtom. Klistra in en lista eller A1-referenser och kopiera bokstäver, kolumnnummer eller nollbaserade index."
+}

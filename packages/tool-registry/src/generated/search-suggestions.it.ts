@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Convertitore di lettere e numeri di colonna Excel",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Estrarre formule Excel",
     slug: "excel-formula-extractor",
   },

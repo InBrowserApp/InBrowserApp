@@ -1,0 +1,17 @@
+{
+  "source": "Lajur atau rujukan sel",
+  "hint": "Pisahkan entri dengan ruang, koma, koma bertitik atau baris baharu.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "letters": "Huruf lajur",
+  "numbers": "Nombor lajur",
+  "indexes": "Indeks berasaskan sifar",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Gunakan A hingga XFD, 1 hingga 16384 atau rujukan sel A1 yang sah.",
+  "position": "Entri tidak sah",
+  "large": "Gunakan sehingga 16384 entri dan 262144 aksara.",
+  "empty": "Tampal lajur di atas untuk melihat hasil.",
+  "count": "Lajur"
+}

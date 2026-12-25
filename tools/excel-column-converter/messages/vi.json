@@ -1,0 +1,17 @@
+{
+  "source": "Cột hoặc tham chiếu ô",
+  "hint": "Phân tách các mục bằng dấu cách, dấu phẩy, dấu chấm phẩy hoặc xuống dòng.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "letters": "Chữ cái cột",
+  "numbers": "Số cột",
+  "indexes": "Chỉ số bắt đầu từ 0",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "invalid": "Nhập A đến XFD, 1 đến 16384 hoặc tham chiếu ô A1 hợp lệ.",
+  "position": "Mục không hợp lệ",
+  "large": "Nhập tối đa 16384 mục và 262144 ký tự.",
+  "empty": "Dán các cột ở trên để xem kết quả.",
+  "count": "Cột"
+}

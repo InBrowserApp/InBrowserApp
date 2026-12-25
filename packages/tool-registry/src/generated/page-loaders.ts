@@ -423,6 +423,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "ev-charging-time-calculator": () =>
     import("@tool/ev-charging-time-calculator/page"),
+  "excel-column-converter": () => import("@tool/excel-column-converter/page"),
   "excel-formula-extractor": () => import("@tool/excel-formula-extractor/page"),
   "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),

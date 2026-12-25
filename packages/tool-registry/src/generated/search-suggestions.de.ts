@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel-Spaltenbuchstaben und -nummern umrechnen",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel-Formeln auslesen",
     slug: "excel-formula-extractor",
   },

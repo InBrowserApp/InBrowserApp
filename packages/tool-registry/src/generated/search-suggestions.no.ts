@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Konvertering av Excel-kolonnebokstaver og -numre",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Hent Excel-formler",
     slug: "excel-formula-extractor",
   },

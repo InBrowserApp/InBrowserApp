@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ממיר אותיות ומספרי עמודות ב-Excel",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "חילוץ נוסחאות Excel",
     slug: "excel-formula-extractor",
   },

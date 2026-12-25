@@ -1,0 +1,17 @@
+{
+  "source": "Kolommen of celverwijzingen",
+  "hint": "Scheid items met spaties, komma’s, puntkomma’s of regeleinden.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "letters": "Letters",
+  "numbers": "Nummers",
+  "indexes": "Index vanaf 0",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "invalid": "Gebruik A tot en met XFD, 1 tot en met 16384 of een geldige A1-celverwijzing.",
+  "position": "Ongeldig item",
+  "large": "Gebruik maximaal 16384 items en 262144 tekens.",
+  "empty": "Plak hierboven kolommen om de resultaten te zien.",
+  "count": "Kolommen"
+}

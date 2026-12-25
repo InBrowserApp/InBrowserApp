@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ตัวแปลงตัวอักษรและหมายเลขคอลัมน์ Excel",
+    slug: "excel-column-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "เครื่องมือดึงสูตร Excel",
     slug: "excel-formula-extractor",
   },

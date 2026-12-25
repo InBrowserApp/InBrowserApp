@@ -1,0 +1,17 @@
+{
+  "source": "Colonnes ou références de cellules",
+  "hint": "Séparez les entrées par des espaces, des virgules, des points-virgules ou des sauts de ligne.",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "letters": "Lettres de colonnes",
+  "numbers": "Numéros de colonnes",
+  "indexes": "Indices à partir de zéro",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "invalid": "Utilisez A à XFD, 1 à 16384 ou une référence de cellule A1 valide.",
+  "position": "Entrée invalide",
+  "large": "Utilisez au maximum 16384 entrées et 262144 caractères.",
+  "empty": "Collez des colonnes ci-dessus pour voir les résultats.",
+  "count": "Colonnes"
+}

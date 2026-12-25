@@ -1,0 +1,17 @@
+{
+  "source": "Columns or cell references",
+  "hint": "Separate entries with spaces, commas, semicolons or line breaks.",
+  "example": "Try example",
+  "clear": "Clear",
+  "letters": "Column letters",
+  "numbers": "Column numbers",
+  "indexes": "Zero-based indexes",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "invalid": "Use A to XFD, 1 to 16384 or a valid A1 cell reference.",
+  "position": "Invalid entry",
+  "large": "Use up to 16384 entries and 262144 characters.",
+  "empty": "Paste columns above to see the results.",
+  "count": "Columns"
+}
