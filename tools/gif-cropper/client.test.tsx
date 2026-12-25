@@ -47,6 +47,7 @@ test("crops the original in pixels and clears the old download on edits", () => 
     file,
     size: { x: 140, y: 0, width: 360, height: 360 },
   })
+  fireEvent.click(button(m.square))
   expect(screen.getByRole("link").getAttribute("download")).toBe(
     "demo-cropped.gif"
   )
