@@ -28,6 +28,14 @@ export function estimate(
   waist: number,
   hips?: number
 ) {
+  // Catch inch values entered as cm and misplaced decimals in this adult-only tool.
+  if (
+    height < 100 ||
+    neck < 10 ||
+    waist < 10 ||
+    (hips !== undefined && hips < 10)
+  )
+    return null
   const span = waist + (hips ?? 0) - neck
   if (span <= 0) return null
   const density =
@@ -44,8 +52,8 @@ export function measurement(
   unit: Unit,
   lang: string
 ) {
-  if (!input?.text.trim()) return { text: input?.text ?? "", cm: undefined }
-  const parsed = readMeasurement(input.text, lang)!
+  const parsed = input && readMeasurement(input.text, lang)
+  if (!parsed) return { text: input?.text ?? "", cm: undefined }
   const cm = parsed.times(input.unit === "in" ? 2.54 : 1)
   if (!cm.isFinite()) return { text: input.text, cm: null }
   const text =

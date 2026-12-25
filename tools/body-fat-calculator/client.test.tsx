@@ -12,7 +12,7 @@ test("estimates both worked examples without rounding density", () => {
 test("rejects invalid logarithms and unusable estimates", () => {
   expect(estimate(170, 40, 40)).toBeNull()
   expect(estimate(170, 40, 41)).toBeNull()
-  expect(estimate(90, 15, 190, 210)).toBeNull()
+  expect(estimate(130, 15, 190, 210)).toBeNull()
 })
 test("converts localized decimals without changing the source", () => {
   expect(measurement({ text: "６８，５", unit: "in" }, "cm", "de")).toEqual({
@@ -58,8 +58,23 @@ test("changes units repeatedly, edits one value, and recovers from errors", () =
   expect(screen.getByText(m.check)).toBeTruthy()
   edit(abdomen, "bad")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+  expect(screen.getByText(m.check)).toBeTruthy()
   edit(abdomen, "34")
   edit(unit, "cm")
   expect(abdomen).toHaveProperty("value", "86.36")
   expect(screen.getByText("17.5%")).toBeTruthy()
+})
+
+test("catches common unit and decimal slips before offering to copy", () => {
+  expect(estimate(70, 15, 34)).toBeNull()
+  expect(estimate(178, 38, 8.6)).toBeNull()
+  expect(estimate(165, 33, 72, 9.8)).toBeNull()
+  render(<Calculator messages={m} lang="en" />)
+  fireEvent.click(screen.getByText(m.example))
+  edit(screen.getByLabelText(/Neck/), "3.8")
+  expect(screen.getByText(m.check)).toBeTruthy()
+  expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
+    "disabled",
+    true
+  )
 })

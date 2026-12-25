@@ -164,7 +164,7 @@ export default function BodyFatCalculator({
         >
           {result ? (
             <bdi className="text-4xl font-semibold tabular-nums">{result}</bdi>
-          ) : percent === null ? (
+          ) : percent === null || rows.some((row) => row.cm === null) ? (
             <p className="text-sm text-destructive">{m.check}</p>
           ) : (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
