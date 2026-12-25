@@ -31,28 +31,23 @@ export default function CupsToGramsConverter({
   const [size, setSize] = useState<Size>("us")
   const [input, setInput] = useState<{ source: Unit; text: string }>(example)
   const { source, text } = input
-  const { weight, value, invalid } = convert(
-    text,
-    source,
-    ingredient,
-    size,
-    lang
-  )
+  const {
+    weight,
+    value,
+    invalid: rejected,
+  } = convert(text, source, ingredient, size, lang)
   const cups = source === "cups" ? text : value
   const grams = source === "grams" ? text : value
   const empty = !text.trim()
-  const summary =
-    m[ingredient] +
-    " · " +
-    m[size] +
-    "\n" +
-    m.cups +
-    ": " +
-    cups +
-    " ≈ " +
-    m.grams +
-    ": " +
-    grams
+  const [editing, setEditing] = useState(false)
+  const incomplete =
+    editing && /^\p{Nd}+(?:\s+\p{Nd}*)?[/／⁄∕]?$/u.test(text.trim())
+  const invalid = rejected && !incomplete
+  const isolate = (amount: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + amount + "\u2069" : amount
+  const summary = value
+    ? `${m[ingredient]} · ${m[size]}\n${m.cups}: ${isolate(cups)} ≈ ${m.grams}: ${isolate(grams)}`
+    : ""
   return (
     <fieldset
       disabled={!ready}
@@ -104,7 +99,11 @@ export default function CupsToGramsConverter({
                 aria-invalid={invalid && source === unit}
                 aria-describedby={id + "hint"}
                 autoComplete="off"
-                onFocus={(e) => e.currentTarget.select()}
+                onFocus={(e) => {
+                  setEditing(true)
+                  e.currentTarget.select()
+                }}
+                onBlur={() => setEditing(false)}
                 onChange={(e) =>
                   setInput({ source: unit, text: e.target.value })
                 }
@@ -143,7 +142,7 @@ export default function CupsToGramsConverter({
             {empty ? m.example : m.clear}
           </Button>
           <ToolCopyButton
-            disabled={!ready || !value}
+            key={summary}
             value={summary}
             copyLabel={m.copy}
             copiedLabel={m.copied}

@@ -31,7 +31,7 @@ test("shows common fractions only when exact", () => {
   expect(convert("60", "grams", "flour", "us", "en").value).toBe("0.48")
 })
 test("rejects nonpositive, malformed or oversized quantities", () => {
-  for (const s of ["-1", "0", "1/0", "2 3/2", "a", "9".repeat(25)])
+  for (const s of ["-1", "0", "1/0", "2 3/2", "a", "9".repeat(31)])
     expect(convert(s, "cups", "butter", "us", "en")).toMatchObject({
       value: "",
       invalid: true,
@@ -64,4 +64,20 @@ test("retains the edited quantity on ingredient and cup size changes and copies 
   expect(document.activeElement).toBe(cups)
   fireEvent.click(screen.getByText(m.example))
   expect(cups.value).toBe("1 1/2")
+})
+
+test("rejects ambiguous thousands separators in pasted German weights", () => {
+  expect(convert("1.000", "grams", "sugar", "us", "de").invalid).toBe(true)
+  expect(convert("1000", "grams", "sugar", "us", "de").value).toBe("5")
+  expect(convert("1,5", "cups", "sugar", "us", "de").value).toBe("300")
+  expect(convert("1.5", "cups", "sugar", "us", "de").value).toBe("300")
+})
+test("waits for the denominator before reporting an incomplete fraction", () => {
+  render(<Client lang="en" messages={m} />)
+  const cups = screen.getByLabelText(m.cups)
+  fireEvent.focus(cups)
+  fireEvent.change(cups, { target: { value: "1 1/" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+  fireEvent.blur(cups)
+  expect(screen.getByRole("alert").textContent).toBe(m.invalid)
 })

@@ -2,7 +2,8 @@ import {
   divideFractions,
   fraction,
   multiplyFractions,
-  parseFraction,
+  parseRecipeQuantity,
+  formatRecipeQuantity,
   type Fraction,
 } from "@workspace/fraction-math"
 
@@ -35,8 +36,7 @@ export type Unit = "grams" | "cups"
 function display(value: Fraction, lang: string, unit: Unit) {
   const { numerator: n, denominator: d } = value
   if (unit === "cups" && [2n, 3n, 4n, 8n].includes(d)) {
-    const whole = n / d
-    return (whole ? whole + " " : "") + (n % d) + "/" + d
+    return formatRecipeQuantity(value)
   }
   const number = Number(n) / Number(d)
   return number.toLocaleString(lang, {
@@ -60,19 +60,11 @@ export function convert(
       ? fraction(volumes[size], 10000000n)
       : fraction(BigInt(base) * volumes[size], volumes.us)
   const weight = display(perCup, lang, "grams")
-  const raw = text.trim()
-  const normalized = raw
-    .replace(/[¼½¾⅐-⅞]$/u, (c) => " " + c.normalize("NFKC"))
-    .replace(/[๐-๙]/g, (d) => String(d.charCodeAt(0) - 0xe50))
-  const parsed =
-    raw.length <= 24 && !/[-−－]/.test(raw)
-      ? parseFraction(normalized, lang)
-      : null
-  if (parsed?.kind !== "valid" || parsed.value.numerator <= 0n)
-    return { weight, value: "", invalid: !!raw }
+  const parsed = parseRecipeQuantity(text, lang)
+  if (!parsed) return { weight, value: "", invalid: !!text.trim() }
   const value =
     source === "cups"
-      ? display(multiplyFractions(parsed.value, perCup), lang, "grams")
-      : display(divideFractions(parsed.value, perCup), lang, "cups")
+      ? display(multiplyFractions(parsed, perCup), lang, "grams")
+      : display(divideFractions(parsed, perCup), lang, "cups")
   return { weight, value, invalid: false }
 }
