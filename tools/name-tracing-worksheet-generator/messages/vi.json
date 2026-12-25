@@ -1,0 +1,18 @@
+{
+  "names": "Tên hoặc từ ngắn",
+  "hint": "Mỗi dòng một tên, tối đa 50 trang.",
+  "sample": "An\nMai\nLan",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "tracing": "Số dòng tập tô",
+  "paper": "Khổ giấy",
+  "count": "Trang {index} / {total}",
+  "previous": "Trang trước",
+  "next": "Trang sau",
+  "print": "In hoặc lưu PDF",
+  "instructions": "In tất cả các trang theo chiều dọc. Chọn đúng khổ giấy và tắt đầu trang, chân trang.",
+  "empty": "Nhập tên để xem trước phiếu tập viết.",
+  "invalid": "Kiểm tra dòng {line}. Chỉ dán một cột, mỗi dòng một tên.",
+  "long": "Rút ngắn dòng {line} để chữ đủ lớn cho việc tập tô.",
+  "limit": "Nhập tối đa 50 tên và tổng cộng 5.000 ký tự."
+}

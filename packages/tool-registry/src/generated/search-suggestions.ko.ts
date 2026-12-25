@@ -3578,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "이름 따라 쓰기 학습지 만들기",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "NanoID 생성기",
     slug: "nanoid-generator",

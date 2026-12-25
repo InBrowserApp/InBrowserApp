@@ -1,0 +1,18 @@
+{
+  "names": "Nomi o parole brevi",
+  "hint": "Uno per riga, fino a 50 pagine.",
+  "sample": "Luca\nMia\nSofia",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "tracing": "Righe da ricalcare",
+  "paper": "Formato carta",
+  "count": "Pagina {index} di {total}",
+  "previous": "Pagina precedente",
+  "next": "Pagina successiva",
+  "print": "Stampa o salva PDF",
+  "instructions": "Stampa tutte le pagine in verticale. Seleziona lo stesso formato carta e disattiva intestazioni e piè di pagina.",
+  "empty": "Inserisci un nome per vedere la scheda.",
+  "invalid": "Controlla la riga {line}. Incolla una sola colonna con un nome per riga.",
+  "long": "Accorcia la riga {line} per mantenere le lettere abbastanza grandi da ricalcare.",
+  "limit": "Usa al massimo 50 nomi e 5.000 caratteri in totale."
+}

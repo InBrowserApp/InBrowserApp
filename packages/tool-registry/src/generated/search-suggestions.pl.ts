@@ -3578,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Generator kart do nauki pisania imienia",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "Generator NanoID",
     slug: "nanoid-generator",

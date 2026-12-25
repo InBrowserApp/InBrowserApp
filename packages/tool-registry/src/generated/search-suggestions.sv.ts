@@ -3578,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Skapa skrivblad för att spåra namn",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "NanoID-generator",
     slug: "nanoid-generator",

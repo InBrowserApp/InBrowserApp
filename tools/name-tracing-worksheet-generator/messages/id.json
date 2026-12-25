@@ -1,0 +1,18 @@
+{
+  "names": "Nama atau kata pendek",
+  "hint": "Satu per baris, hingga 50 halaman.",
+  "sample": "Budi\nSari\nDina",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "tracing": "Baris untuk ditebalkan",
+  "paper": "Ukuran kertas",
+  "count": "Halaman {index} dari {total}",
+  "previous": "Halaman sebelumnya",
+  "next": "Halaman berikutnya",
+  "print": "Cetak atau simpan PDF",
+  "instructions": "Cetak semua halaman dalam orientasi potret. Samakan ukuran kertas dan matikan header serta footer.",
+  "empty": "Masukkan nama untuk melihat pratinjau lembar.",
+  "invalid": "Periksa baris {line}. Tempel hanya satu kolom dengan satu nama per baris.",
+  "long": "Persingkat baris {line} agar huruf tetap cukup besar untuk ditebalkan.",
+  "limit": "Gunakan hingga 50 nama dan total 5.000 karakter."
+}

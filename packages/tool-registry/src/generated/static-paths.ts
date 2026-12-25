@@ -65782,6 +65782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "name-tracing-worksheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "de",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "en",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "es",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "he",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "id",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "it",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "no",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "th",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "name-tracing-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "nanoid-generator",
     language: "ar",
   },

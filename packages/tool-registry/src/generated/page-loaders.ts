@@ -890,6 +890,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "musicxml-transposer": () => import("@tool/musicxml-transposer/page"),
   "musicxml-viewer": () => import("@tool/musicxml-viewer/page"),
   "my-ip-address": () => import("@tool/my-ip-address/page"),
+  "name-tracing-worksheet-generator": () =>
+    import("@tool/name-tracing-worksheet-generator/page"),
   "nanoid-generator": () => import("@tool/nanoid-generator/page"),
   "nato-phonetic-alphabet-translator": () =>
     import("@tool/nato-phonetic-alphabet-translator/page"),

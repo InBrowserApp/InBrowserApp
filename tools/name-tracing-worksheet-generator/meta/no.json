@@ -1,0 +1,4 @@
+{
+  "name": "Lag skriveark for å spore navn",
+  "description": "Lag utskrivbare skriveark med et navn som modell, lyse bokstaver å spore og tomme linjer. Lim inn en klasseliste for å skrive ut eller lagre én PDF-side per navn."
+}

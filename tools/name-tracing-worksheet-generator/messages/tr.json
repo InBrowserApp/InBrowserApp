@@ -1,0 +1,18 @@
+{
+  "names": "İsimler veya kısa kelimeler",
+  "hint": "Her satıra bir tane, en fazla 50 sayfa.",
+  "sample": "Ece\nCan\nAda",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "tracing": "Üzerinden geçilecek satırlar",
+  "paper": "Kâğıt boyutu",
+  "count": "Sayfa {index} / {total}",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "print": "Yazdır veya PDF kaydet",
+  "instructions": "Tüm sayfaları dikey yönde yazdırın. Kâğıt boyutunu eşleştirin ve üst ve alt bilgileri kapatın.",
+  "empty": "Çalışma sayfasını önizlemek için bir isim girin.",
+  "invalid": "{line}. satırı kontrol edin. Her satırda bir isim olacak şekilde yalnızca bir sütun yapıştırın.",
+  "long": "Harflerin üzerinden geçilebilecek kadar büyük kalması için {line}. satırı kısaltın.",
+  "limit": "En fazla 50 isim ve toplam 5.000 karakter kullanın."
+}

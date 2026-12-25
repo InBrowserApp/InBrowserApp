@@ -3578,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Gerador de atividades para cobrir o nome",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "Gerador de NanoID",
     slug: "nanoid-generator",
