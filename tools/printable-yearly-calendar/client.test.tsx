@@ -66,3 +66,10 @@ test("removes stale print content on invalid input and guards navigation", () =>
   edit(m.year, "2024")
   expect(button(m.print)).toHaveProperty("disabled", false)
 })
+
+test("uses the new century's leap rule when the school year crosses January", () => {
+  const february = (year: string) =>
+    yearlyCalendar(year, 8, 1, "en")!.months[5]!.weeks.flat()
+  expect(february("1999")).toContain("29")
+  expect(february("2099")).not.toContain("29")
+})

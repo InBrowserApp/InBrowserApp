@@ -30,25 +30,23 @@ export default function PrintableYearlyCalendar({
   const grid = yearlyCalendar(input ?? "", month, first, lang)
   const invalid = input !== null && !grid
   const days = weekdays.slice(first).concat(weekdays.slice(0, first))
+  const header = (
+    <thead>
+      <tr>
+        {days.map((day) => (
+          <th scope="col" key={day.full} aria-label={day.full} title={day.full}>
+            {day.short}
+          </th>
+        ))}
+      </tr>
+    </thead>
+  )
   const sheet = grid && (
     <div className="yearly-sheet">
       {grid.months.map(({ title, weeks }) => (
         <table key={title}>
           <caption>{title}</caption>
-          <thead>
-            <tr>
-              {days.map((day) => (
-                <th
-                  scope="col"
-                  key={day.full}
-                  aria-label={day.full}
-                  title={day.full}
-                >
-                  {day.short}
-                </th>
-              ))}
-            </tr>
-          </thead>
+          {header}
           <tbody>
             {weeks.map((week, i) => (
               <tr key={i}>
