@@ -99,3 +99,26 @@ test("copies live results and swaps only the separators, preserving the source",
   change("a|b|c")
   expect(result).toHaveProperty("value", "a;b;c")
 })
+
+test("trimming changes whitespace only, never item boundaries", () => {
+  const names = 'A, "Lee, Sam"  ,B,\t"Ali, Kai" '
+  expect(convertList(names, "comma", "lines", true, true)).toEqual({
+    text: "A\nLee, Sam\nB\nAli, Kai",
+    count: 4,
+  })
+  expect(convertList(names, "comma", "lines", false, true)).toEqual({
+    text: "A\n Lee, Sam  \nB\n\tAli, Kai ",
+    count: 4,
+  })
+  expect(
+    convertList('A\t"Lee\tSam"\tB', "tab", "lines", false, false).text
+  ).toBe("A\nLee\tSam\nB")
+  for (const bad of [
+    'X"Y',
+    '"X"Y',
+    '5" monitor, "Lee, Sam",B',
+    '"X',
+    '"X" "Y"',
+  ])
+    expect(convertList(bad, "comma", "lines", false, true).error).toBe("quotes")
+})
