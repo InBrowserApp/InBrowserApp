@@ -22,6 +22,7 @@ export default function DayOfYearCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const [editingCode, setEditingCode] = useState(false)
   const [entry, setEntry] = useState<Entry>({ date: "", badInput: false })
   function today() {
     setEntry({ date: toLocalISODate(new Date()), badInput: false })
@@ -31,7 +32,15 @@ export default function DayOfYearCalculator({
   const parsed = byDate ? fromDate(entry.date) : fromCode(entry.code, lang)
   const result = parsed === "common" ? null : parsed
   const invalidDate = byDate && (entry.badInput || (!!entry.date && !result))
-  const invalidCode = !byDate && !!entry.code.trim() && !result
+  const draft = byDate ? "" : entry.code.trim()
+  const partial =
+    editingCode && /^(?:\p{Nd}{1,4}|\p{Nd}{4}[-－]?\p{Nd}{0,2})$/u.test(draft)
+  const codeError =
+    draft && !partial && !result
+      ? parsed === "common"
+        ? m.common
+        : m.invalidCode
+      : null
   const display = result?.date.toLocaleDateString(lang, {
     dateStyle: "full",
     timeZone: "UTC",
@@ -83,24 +92,22 @@ export default function DayOfYearCalculator({
             inputMode="numeric"
             className="h-11 font-mono [unicode-bidi:bidi-override] md:text-base"
             value={byDate ? (result?.code ?? "") : entry.code}
-            aria-invalid={invalidCode}
+            aria-invalid={!!codeError}
+            onFocus={() => setEditingCode(true)}
+            onBlur={() => setEditingCode(false)}
             aria-describedby={id + "hint"}
             onChange={(e) => setEntry({ code: e.target.value })}
           />
           <p
             id={id + "hint"}
             className={
-              invalidCode
+              codeError
                 ? "text-sm text-destructive"
                 : "text-sm text-muted-foreground"
             }
-            role={invalidCode ? "alert" : undefined}
+            role={codeError ? "alert" : undefined}
           >
-            {invalidCode
-              ? parsed === "common"
-                ? m.common
-                : m.invalidCode
-              : m.hint}
+            {codeError ?? m.hint}
           </p>
         </div>
       </div>

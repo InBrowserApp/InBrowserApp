@@ -29,6 +29,8 @@ export function fromDate(text: string) {
 export function fromCode(text: string, lang: string) {
   const input = text
     .trim()
+    // Copying an example in RTL text can include its direction markers.
+    .replace(/^\u2066(.*)\u2069$/u, "$1")
     .replace(/[０-９－]/g, (c) => c.normalize("NFKC"))
     .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
   const parts = /^(\p{Nd}{4})-?(\p{Nd}{3})$/u.exec(input)

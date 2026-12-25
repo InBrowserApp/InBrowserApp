@@ -25,6 +25,8 @@ test.each([
 })
 test("handles localized digits and compact data codes", () => {
   for (const [text, lang] of [
+    ["\u20662024-060\u2069", "ar"],
+    ["\u20662024060\u2069", "he"],
     ["２０２４－０６０", "ja"],
     ["٢٠٢٤-٠٦٠", "ar"],
     ["२०२४०६०", "hi"],
@@ -61,6 +63,13 @@ test("uses local today, updates both ways, copies canonical form and recovers fr
   expect(date.value).toBe("2025-01-01")
   fireEvent.change(date, { target: { value: "2024-02-29" } })
   expect(code.value).toBe("2024-060")
+  fireEvent.focus(code)
+  fireEvent.change(code, { target: { value: "2024-06" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getByText(m.hint)).toBeTruthy()
+  fireEvent.blur(code)
+  expect(screen.getByRole("alert").textContent).toBe(m.invalidCode)
+  fireEvent.focus(code)
   fireEvent.change(code, { target: { value: "2024366" } })
   expect(date.value).toBe("2024-12-31")
   fireEvent.click(screen.getByText(m.copy))
