@@ -1,0 +1,4 @@
+{
+  "name": "Treppenrechner",
+  "description": "Berechne Stufenhöhe, Auftritt und Steigungswinkel aus Geschosshöhe, Lauflänge und Anzahl der Steigungen. Vergleiche gerade Treppen in der maßstäblichen Seitenansicht."
+}

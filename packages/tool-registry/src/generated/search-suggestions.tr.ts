@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Merdiven Hesaplama",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Standart Sapma ve Yüzdelik Hesaplayıcı",
     slug: "standard-deviation-percentile-calculator",
   },

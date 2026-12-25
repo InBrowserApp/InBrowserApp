@@ -1,0 +1,23 @@
+{
+  "inputs": "Mål på trappeløpet",
+  "unit": "Lengdeenhet",
+  "rise": "Etasjehøyde",
+  "run": "Samlet horisontal lengde",
+  "count": "Antall opptrinn",
+  "hint": "Gulvet i etasjen over utgjør det siste inntrinnet.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "invalidLength": "Oppgi en lengde større enn null uten tusenskilletegn.",
+  "invalidCount": "Oppgi et heltall fra 2 til 100.",
+  "results": "Trinnmål",
+  "height": "Høyde på opptrinn",
+  "going": "Dybde på inntrinn",
+  "treads": "Antall inntrinn nedenfor reposet",
+  "pitch": "Stigningsvinkel",
+  "stride": "Skrittlengde (2R + G)",
+  "diagram": "Rett trappeløp sett fra siden",
+  "empty": "Fyll ut alle tre feltene for å se trinnene.",
+  "copy": "Kopier resultatene",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere resultatene"
+}

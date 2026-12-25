@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Trappkalkylator",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för standardavvikelse och percentiler",
     slug: "standard-deviation-percentile-calculator",
   },

@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de escaleras",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de desviación estándar y percentiles",
     slug: "standard-deviation-percentile-calculator",
   },

@@ -1,0 +1,23 @@
+{
+  "inputs": "Flight dimensions",
+  "unit": "Length unit",
+  "rise": "Total rise",
+  "run": "Total horizontal run",
+  "count": "Number of risers",
+  "hint": "The upper floor serves as the last tread.",
+  "clear": "Clear",
+  "example": "Load example",
+  "invalidLength": "Enter a positive length without thousands separators.",
+  "invalidCount": "Enter a whole number from 2 to 100.",
+  "results": "Step dimensions",
+  "height": "Riser height",
+  "going": "Tread depth (going)",
+  "treads": "Treads below the landing",
+  "pitch": "Stair angle",
+  "stride": "Step length (2R + G)",
+  "diagram": "Side view of the straight flight",
+  "empty": "Fill in all three values to see the steps.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

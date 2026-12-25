@@ -945,6 +945,7 @@
     "@tool/ssh-key-generator": "workspace:*",
     "@tool/ssh-public-key-fingerprint": "workspace:*",
     "@tool/staff-paper-generator": "workspace:*",
+    "@tool/stair-calculator": "workspace:*",
     "@tool/standard-deviation-percentile-calculator": "workspace:*",
     "@tool/step-to-glb-converter": "workspace:*",
     "@tool/step-to-obj-converter": "workspace:*",

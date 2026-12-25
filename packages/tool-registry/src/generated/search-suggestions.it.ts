@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolo delle scale rettilinee",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore di deviazione standard e percentili",
     slug: "standard-deviation-percentile-calculator",
   },

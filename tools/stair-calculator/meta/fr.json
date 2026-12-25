@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’escalier droit",
+  "description": "Saisissez la hauteur à monter, le reculement et le nombre de contremarches pour calculer la hauteur de marche, le giron et la pente. Comparez les configurations sur une vue de profil à l’échelle."
+}

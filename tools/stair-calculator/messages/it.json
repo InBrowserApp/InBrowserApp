@@ -1,0 +1,23 @@
+{
+  "inputs": "Dimensioni della rampa",
+  "unit": "Unità di lunghezza",
+  "rise": "Dislivello totale",
+  "run": "Sviluppo in pianta",
+  "count": "Numero di alzate",
+  "hint": "Il piano superiore funge da ultima pedata.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "invalidLength": "Inserisci una lunghezza maggiore di zero senza separatori delle migliaia.",
+  "invalidCount": "Inserisci un numero intero da 2 a 100.",
+  "results": "Dimensioni dei gradini",
+  "height": "Alzata (R)",
+  "going": "Pedata (G)",
+  "treads": "Pedate prima del pianerottolo",
+  "pitch": "Inclinazione della scala",
+  "stride": "Lunghezza del passo (2R + G)",
+  "diagram": "Vista laterale della rampa rettilinea",
+  "empty": "Inserisci tutti e tre i valori per visualizzare i gradini.",
+  "copy": "Copia risultati",
+  "copied": "Risultati copiati",
+  "failed": "Impossibile copiare i risultati"
+}

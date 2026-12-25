@@ -1,0 +1,23 @@
+{
+  "inputs": "Trappans mått",
+  "unit": "Längdenhet",
+  "rise": "Våningshöjd",
+  "run": "Horisontell längd",
+  "count": "Antal sättsteg",
+  "hint": "Golvet på övervåningen fungerar som det sista plansteget.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "invalidLength": "Ange en positiv längd utan tusentalsavgränsare.",
+  "invalidCount": "Ange ett heltal mellan 2 och 100.",
+  "results": "Stegens mått",
+  "height": "Steghöjd",
+  "going": "Stegdjup (från nos till nos)",
+  "treads": "Plansteg under trappavsatsen",
+  "pitch": "Trappans lutningsvinkel",
+  "stride": "Steglängd (2R + G)",
+  "diagram": "Rak trappa sedd från sidan",
+  "empty": "Fyll i alla tre värden för att se trappstegen.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

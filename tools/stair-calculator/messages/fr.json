@@ -1,0 +1,23 @@
+{
+  "inputs": "Dimensions de la volée",
+  "unit": "Unité de longueur",
+  "rise": "Hauteur à monter",
+  "run": "Reculement total",
+  "count": "Nombre de contremarches",
+  "hint": "Le plancher de l’étage sert de dernière marche.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "invalidLength": "Saisissez une longueur supérieure à zéro, sans séparateur de milliers.",
+  "invalidCount": "Saisissez un nombre entier de 2 à 100.",
+  "results": "Dimensions des marches",
+  "height": "Hauteur de marche",
+  "going": "Giron",
+  "treads": "Marches avant le palier",
+  "pitch": "Angle d’inclinaison",
+  "stride": "Pas de foulée (2R + G)",
+  "diagram": "Vue de profil de la volée droite",
+  "empty": "Saisissez les trois valeurs pour afficher les marches.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Copie impossible"
+}

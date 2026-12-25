@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur d’escalier droit",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur d’écart type et de percentiles",
     slug: "standard-deviation-percentile-calculator",
   },

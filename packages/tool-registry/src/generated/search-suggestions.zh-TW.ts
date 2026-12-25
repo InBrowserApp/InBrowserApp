@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "樓梯計算機",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "標準差與百分位數計算機",
     slug: "standard-deviation-percentile-calculator",
   },

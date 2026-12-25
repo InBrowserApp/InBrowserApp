@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Stair Calculator",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Standard Deviation and Percentile Calculator",
     slug: "standard-deviation-percentile-calculator",
   },

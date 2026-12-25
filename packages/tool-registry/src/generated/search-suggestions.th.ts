@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "โปรแกรมคำนวณบันได",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณส่วนเบี่ยงเบนมาตรฐานและเปอร์เซ็นไทล์",
     slug: "standard-deviation-percentile-calculator",
   },

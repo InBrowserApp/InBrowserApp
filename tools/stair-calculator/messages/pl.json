@@ -1,0 +1,23 @@
+{
+  "inputs": "Wymiary biegu",
+  "unit": "Jednostka długości",
+  "rise": "Różnica poziomów",
+  "run": "Długość biegu w poziomie",
+  "count": "Liczba podstopnic",
+  "hint": "Podłoga górnej kondygnacji pełni funkcję ostatniej stopnicy.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "invalidLength": "Podaj długość większą od zera bez separatorów tysięcy.",
+  "invalidCount": "Podaj liczbę całkowitą od 2 do 100.",
+  "results": "Wymiary stopni",
+  "height": "Wysokość stopnia",
+  "going": "Głębokość stopnia (bez noska)",
+  "treads": "Liczba stopnic poniżej spocznika",
+  "pitch": "Kąt nachylenia schodów",
+  "stride": "Długość kroku (2R + G)",
+  "diagram": "Bieg prosty w widoku z boku",
+  "empty": "Wpisz wszystkie trzy wartości, aby zobaczyć rysunek schodów.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować wyników"
+}

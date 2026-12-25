@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Tangga Lurus",
+    slug: "stair-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Simpangan Baku dan Persentil",
     slug: "standard-deviation-percentile-calculator",
   },

@@ -1,0 +1,23 @@
+{
+  "inputs": "Medidas del tramo",
+  "unit": "Unidad de longitud",
+  "rise": "Desnivel total",
+  "run": "Longitud horizontal total",
+  "count": "Número de contrahuellas",
+  "hint": "El suelo de la planta superior sirve de última huella.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "invalidLength": "Introduce una longitud mayor que cero sin separadores de miles.",
+  "invalidCount": "Introduce un número entero entre 2 y 100.",
+  "results": "Medidas del peldaño",
+  "height": "Altura de la contrahuella",
+  "going": "Profundidad de la huella",
+  "treads": "Huellas antes del descansillo",
+  "pitch": "Ángulo de inclinación",
+  "stride": "Longitud del paso (2R + G)",
+  "diagram": "Vista lateral del tramo recto",
+  "empty": "Introduce los tres valores para ver los peldaños.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

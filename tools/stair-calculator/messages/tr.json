@@ -1,0 +1,23 @@
+{
+  "inputs": "Merdiven kolu ölçüleri",
+  "unit": "Uzunluk birimi",
+  "rise": "Kat yüksekliği",
+  "run": "Toplam yatay uzunluk",
+  "count": "Rıht sayısı",
+  "hint": "Üst katın zemini son basamak olarak kullanılır.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "invalidLength": "Binlik ayırıcı kullanmadan sıfırdan büyük bir uzunluk girin.",
+  "invalidCount": "2 ile 100 arasında bir tam sayı girin.",
+  "results": "Basamak ölçüleri",
+  "height": "Rıht yüksekliği",
+  "going": "Basamak genişliği (derinlik)",
+  "treads": "Sahanlığın altındaki basamak sayısı",
+  "pitch": "Merdivenin eğim açısı",
+  "stride": "Adım uzunluğu (2R + G)",
+  "diagram": "Düz merdiven kolunun yandan görünüşü",
+  "empty": "Basamakları görmek için üç değeri de girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız oldu"
+}
