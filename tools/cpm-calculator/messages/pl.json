@@ -1,0 +1,19 @@
+{
+  "calculate": "Oblicz",
+  "cpm": "CPM",
+  "cost": "Wydatki na reklamę",
+  "impressions": "Wyświetlenia",
+  "cpmResult": "Koszt 1000 wyświetleń",
+  "costResult": "Szacowane wydatki na reklamę",
+  "impressionsResult": "Szacowana liczba wyświetleń",
+  "hint": "Użyj tej samej waluty dla wydatków i CPM. Wpisuj liczby bez symboli walut i separatorów tysięcy.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "prompt": "Wpisz obie wartości, aby zobaczyć wynik.",
+  "amountError": "Wpisz zero lub dodatnią kwotę.",
+  "rateError": "Wpisz CPM większy od zera.",
+  "countError": "Wpisz liczbę całkowitą większą od zera.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

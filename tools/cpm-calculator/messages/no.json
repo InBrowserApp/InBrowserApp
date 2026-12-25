@@ -1,0 +1,19 @@
+{
+  "calculate": "Beregn",
+  "cpm": "CPM",
+  "cost": "Annonseutgifter",
+  "impressions": "Visninger",
+  "cpmResult": "Kostnad per 1 000 visninger",
+  "costResult": "Anslåtte annonseutgifter",
+  "impressionsResult": "Anslåtte visninger",
+  "hint": "Bruk samme valuta for utgifter og CPM. Skriv inn tall uten valutasymbol eller tusenskilletegn.",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "prompt": "Skriv inn begge verdiene for å se resultatet.",
+  "amountError": "Skriv inn null eller et positivt beløp.",
+  "rateError": "Skriv inn en CPM større enn null.",
+  "countError": "Skriv inn et heltall større enn null.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

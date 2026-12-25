@@ -1,0 +1,19 @@
+{
+  "calculate": "Hitung",
+  "cpm": "CPM",
+  "cost": "Pengeluaran iklan",
+  "impressions": "Tayangan",
+  "cpmResult": "Biaya per 1.000 tayangan",
+  "costResult": "Perkiraan pengeluaran iklan",
+  "impressionsResult": "Perkiraan tayangan",
+  "hint": "Gunakan mata uang yang sama untuk pengeluaran dan CPM. Masukkan angka tanpa simbol mata uang atau pemisah ribuan.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "prompt": "Masukkan kedua nilai untuk melihat hasil.",
+  "amountError": "Masukkan nol atau jumlah positif.",
+  "rateError": "Masukkan CPM lebih besar dari nol.",
+  "countError": "Masukkan bilangan bulat lebih besar dari nol.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Penyalinan gagal"
+}

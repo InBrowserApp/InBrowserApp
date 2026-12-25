@@ -1,0 +1,19 @@
+{
+  "calculate": "Kira",
+  "cpm": "CPM",
+  "cost": "Perbelanjaan iklan",
+  "impressions": "Teraan",
+  "cpmResult": "Kos setiap 1,000 teraan",
+  "costResult": "Anggaran perbelanjaan iklan",
+  "impressionsResult": "Anggaran teraan",
+  "hint": "Gunakan mata wang yang sama untuk perbelanjaan dan CPM. Masukkan nombor tanpa simbol mata wang atau pemisah ribu.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "prompt": "Masukkan kedua-dua nilai untuk melihat hasil.",
+  "amountError": "Masukkan sifar atau amaun positif.",
+  "rateError": "Masukkan CPM yang lebih besar daripada sifar.",
+  "countError": "Masukkan nombor bulat yang lebih besar daripada sifar.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Salinan gagal"
+}

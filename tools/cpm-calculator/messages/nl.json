@@ -1,0 +1,19 @@
+{
+  "calculate": "Berekenen",
+  "cpm": "CPM",
+  "cost": "Advertentie-uitgaven",
+  "impressions": "Vertoningen",
+  "cpmResult": "Kosten per 1.000 vertoningen",
+  "costResult": "Geschatte advertentie-uitgaven",
+  "impressionsResult": "Geschatte vertoningen",
+  "hint": "Gebruik dezelfde valuta voor uitgaven en CPM. Voer getallen in zonder valutateken of duizendtalscheidingsteken.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "prompt": "Voer beide waarden in om het resultaat te zien.",
+  "amountError": "Voer nul of een positief bedrag in.",
+  "rateError": "Voer een CPM groter dan nul in.",
+  "countError": "Voer een geheel getal groter dan nul in.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

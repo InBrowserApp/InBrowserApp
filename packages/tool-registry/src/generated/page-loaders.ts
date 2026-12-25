@@ -253,6 +253,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "coordinate-plane-generator": () =>
     import("@tool/coordinate-plane-generator/page"),
   "countdown-to-date": () => import("@tool/countdown-to-date/page"),
+  "cpm-calculator": () => import("@tool/cpm-calculator/page"),
   "crc-checksum-calculator": () => import("@tool/crc-checksum-calculator/page"),
   "create-fillable-pdf": () => import("@tool/create-fillable-pdf/page"),
   "credit-card-validator": () => import("@tool/credit-card-validator/page"),

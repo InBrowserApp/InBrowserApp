@@ -1,0 +1,19 @@
+{
+  "calculate": "Calcular",
+  "cpm": "CPM",
+  "cost": "Gasto publicitario",
+  "impressions": "Impresiones",
+  "cpmResult": "Coste por 1.000 impresiones",
+  "costResult": "Gasto publicitario estimado",
+  "impressionsResult": "Impresiones estimadas",
+  "hint": "Usa la misma moneda para el gasto y el CPM. Introduce números sin símbolos monetarios ni separadores de miles.",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "prompt": "Introduce ambos valores para ver el resultado.",
+  "amountError": "Introduce cero o una cantidad positiva.",
+  "rateError": "Introduce un CPM mayor que cero.",
+  "countError": "Introduce un número entero mayor que cero.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

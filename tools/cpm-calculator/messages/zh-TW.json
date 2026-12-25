@@ -1,0 +1,19 @@
+{
+  "calculate": "計算",
+  "cpm": "CPM",
+  "cost": "廣告支出",
+  "impressions": "曝光次數",
+  "cpmResult": "每 1,000 次曝光費用",
+  "costResult": "預估廣告支出",
+  "impressionsResult": "預估曝光次數",
+  "hint": "支出和 CPM 請使用相同幣別。輸入數字時不要使用貨幣符號或千位分隔符號。",
+  "example": "試用範例",
+  "clear": "清除",
+  "prompt": "輸入兩個數值即可查看結果。",
+  "amountError": "請輸入零或正數金額。",
+  "rateError": "請輸入大於零的 CPM。",
+  "countError": "請輸入大於零的整數。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

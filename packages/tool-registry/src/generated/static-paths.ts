@@ -17942,6 +17942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cpm-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "de",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "en",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "es",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "he",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "id",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "it",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "no",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "th",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cpm-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "crc-checksum-calculator",
     language: "ar",
   },
