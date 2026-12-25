@@ -3738,6 +3738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-bookmark-editor",
   },
   {
+    category: "pdf",
+    name: "เครื่องมือดึงความคิดเห็น PDF",
+    slug: "pdf-comment-extractor",
+  },
+  {
     category: "image",
     name: "โปรแกรมดูไฟล์ AI ที่เข้ากันได้กับ PDF",
     slug: "pdf-compatible-ai-viewer",

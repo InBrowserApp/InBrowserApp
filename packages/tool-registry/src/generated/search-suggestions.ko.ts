@@ -3738,6 +3738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-bookmark-editor",
   },
   {
+    category: "pdf",
+    name: "PDF 주석 추출기",
+    slug: "pdf-comment-extractor",
+  },
+  {
     category: "image",
     name: "PDF 호환 AI 뷰어",
     slug: "pdf-compatible-ai-viewer",

@@ -3738,6 +3738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-bookmark-editor",
   },
   {
+    category: "pdf",
+    name: "Pengekstrak Komen PDF",
+    slug: "pdf-comment-extractor",
+  },
+  {
     category: "image",
     name: "Pemapar AI Serasi PDF",
     slug: "pdf-compatible-ai-viewer",

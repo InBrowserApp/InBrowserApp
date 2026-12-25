@@ -3738,6 +3738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-bookmark-editor",
   },
   {
+    category: "pdf",
+    name: "Wyodrębnianie komentarzy PDF",
+    slug: "pdf-comment-extractor",
+  },
+  {
     category: "image",
     name: "Przeglądarka plików AI zgodnych z PDF",
     slug: "pdf-compatible-ai-viewer",

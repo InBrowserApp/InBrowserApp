@@ -99487,6 +99487,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pdf-comment-extractor",
+    category: "pdf",
+    icon: "messages-square",
+    tags: [
+      "extract PDF comments",
+      "PDF annotations",
+      "PDF notes",
+      "export comments",
+      "PDF review",
+      "PDF to CSV",
+      "sticky notes",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج تعليقات PDF",
+        description:
+          "استخرج تعليقات PDF وملاحظاته وردوده المكتوبة مع أرقام الصفحات والمؤلفين، وابحث أو انسخ أو صدّر CSV دون رفع الملف.",
+      },
+      de: {
+        name: "PDF-Kommentare extrahieren",
+        description:
+          "Extrahiere schriftliche PDF-Kommentare, Notizen und Antworten mit Seitenzahlen und Autoren. Suche, kopiere oder exportiere CSV ohne Upload.",
+      },
+      en: {
+        name: "PDF Comment Extractor",
+        description:
+          "Extract written PDF comments, notes and replies with page numbers and authors. Search the list, copy feedback or export a CSV without uploading your PDF.",
+      },
+      es: {
+        name: "Extraer comentarios de PDF",
+        description:
+          "Extrae comentarios, notas y respuestas de PDF con páginas y autores. Busca, copia opiniones o exporta CSV sin subir el archivo.",
+      },
+      fr: {
+        name: "Extraire les commentaires PDF",
+        description:
+          "Extrayez les commentaires, notes et réponses PDF avec pages et auteurs. Recherchez, copiez ou exportez un CSV sans envoyer le PDF.",
+      },
+      he: {
+        name: "חילוץ הערות מ־PDF",
+        description:
+          "חלצו הערות ותגובות כתובות מ־PDF עם מספרי עמודים ומחברים. חפשו, העתיקו או ייצאו CSV ללא העלאת הקובץ.",
+      },
+      hi: {
+        name: "PDF टिप्पणी निकालें",
+        description:
+          "PDF की लिखित टिप्पणियाँ, नोट और जवाब पृष्ठ संख्या और लेखक सहित निकालें। फ़ाइल अपलोड किए बिना खोजें, कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Komentar PDF",
+        description:
+          "Ekstrak komentar, catatan, dan balasan tertulis PDF beserta nomor halaman dan penulis. Cari, salin, atau ekspor CSV tanpa mengunggah PDF.",
+      },
+      it: {
+        name: "Estrarre commenti PDF",
+        description:
+          "Estrai commenti, note e risposte PDF con pagine e autori. Cerca, copia o esporta un CSV senza caricare il PDF.",
+      },
+      ja: {
+        name: "PDFコメント抽出",
+        description:
+          "PDFのコメント、注釈、返信をページ番号と作成者付きで抽出。PDFをアップロードせずに検索、コピー、CSV出力できます。",
+      },
+      ko: {
+        name: "PDF 주석 추출기",
+        description:
+          "PDF의 작성된 주석, 메모와 답글을 페이지 번호 및 작성자와 함께 추출합니다. PDF를 업로드하지 않고 검색, 복사 또는 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Komen PDF",
+        description:
+          "Ekstrak komen, nota dan balasan bertulis PDF bersama nombor halaman dan pengarang. Cari, salin atau eksport CSV tanpa memuat naik PDF.",
+      },
+      nl: {
+        name: "PDF-opmerkingen extraheren",
+        description:
+          "Extraheer geschreven PDF-opmerkingen, notities en antwoorden met paginanummers en auteurs. Zoek, kopieer of exporteer CSV zonder upload.",
+      },
+      no: {
+        name: "Hent kommentarer fra PDF",
+        description:
+          "Hent skriftlige PDF-kommentarer, notater og svar med sidetall og forfattere. Søk, kopier eller eksporter CSV uten opplasting.",
+      },
+      pl: {
+        name: "Wyodrębnianie komentarzy PDF",
+        description:
+          "Wyodrębnij pisemne komentarze, notatki i odpowiedzi z PDF z numerami stron i autorami. Szukaj, kopiuj lub eksportuj CSV bez przesyłania.",
+      },
+      pt: {
+        name: "Extrair comentários de PDF",
+        description:
+          "Extraia comentários, notas e respostas de PDF com páginas e autores. Pesquise, copie ou exporte um CSV sem enviar o PDF.",
+      },
+      ru: {
+        name: "Извлечение комментариев PDF",
+        description:
+          "Извлекайте письменные комментарии, заметки и ответы из PDF с номерами страниц и авторами. Ищите, копируйте или экспортируйте CSV без загрузки.",
+      },
+      sv: {
+        name: "Extrahera PDF-kommentarer",
+        description:
+          "Extrahera skrivna PDF-kommentarer, anteckningar och svar med sidnummer och författare. Sök, kopiera eller exportera CSV utan uppladdning.",
+      },
+      th: {
+        name: "เครื่องมือดึงความคิดเห็น PDF",
+        description:
+          "ดึงความคิดเห็น บันทึก และคำตอบที่เขียนใน PDF พร้อมเลขหน้าและผู้เขียน ค้นหารายการ คัดลอกความคิดเห็น หรือส่งออก CSV โดยไม่ต้องอัปโหลด PDF",
+      },
+      tr: {
+        name: "PDF Yorum Çıkarıcı",
+        description:
+          "PDF yorumlarını, notlarını ve yanıtlarını sayfa ve yazar bilgileriyle çıkarın. PDF’yi yüklemeden arayın, kopyalayın veya CSV dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ trích xuất chú thích PDF",
+        description:
+          "Trích xuất nhận xét, ghi chú và câu trả lời trong PDF kèm số trang và tác giả. Tìm kiếm, sao chép phản hồi hoặc xuất CSV mà không tải PDF lên.",
+      },
+      "zh-CN": {
+        name: "PDF 批注提取器",
+        description:
+          "提取 PDF 中的文字批注、便笺和回复，包含页码与作者。搜索列表、复制反馈或导出 CSV，无需上传 PDF。",
+      },
+      "zh-TW": {
+        name: "PDF 註解擷取器",
+        description:
+          "擷取 PDF 中的文字註解、便條和回覆，包含頁碼與作者。搜尋清單、複製意見或匯出 CSV，無須上傳 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: [
+      "annotate-pdf",
+      "pdf-text-extractor",
+      "pdf-viewer",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "pdf-compatible-ai-viewer",
     category: "image",
     icon: "file-pen-line",
@@ -249728,6 +249866,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-viewer",
       "pdf-page-organizer",
       "pdf-merger",
+    ],
+  },
+  "pdf-comment-extractor": {
+    slug: "pdf-comment-extractor",
+    category: "pdf",
+    icon: "messages-square",
+    tags: [
+      "extract PDF comments",
+      "PDF annotations",
+      "PDF notes",
+      "export comments",
+      "PDF review",
+      "PDF to CSV",
+      "sticky notes",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج تعليقات PDF",
+        description:
+          "استخرج تعليقات PDF وملاحظاته وردوده المكتوبة مع أرقام الصفحات والمؤلفين، وابحث أو انسخ أو صدّر CSV دون رفع الملف.",
+      },
+      de: {
+        name: "PDF-Kommentare extrahieren",
+        description:
+          "Extrahiere schriftliche PDF-Kommentare, Notizen und Antworten mit Seitenzahlen und Autoren. Suche, kopiere oder exportiere CSV ohne Upload.",
+      },
+      en: {
+        name: "PDF Comment Extractor",
+        description:
+          "Extract written PDF comments, notes and replies with page numbers and authors. Search the list, copy feedback or export a CSV without uploading your PDF.",
+      },
+      es: {
+        name: "Extraer comentarios de PDF",
+        description:
+          "Extrae comentarios, notas y respuestas de PDF con páginas y autores. Busca, copia opiniones o exporta CSV sin subir el archivo.",
+      },
+      fr: {
+        name: "Extraire les commentaires PDF",
+        description:
+          "Extrayez les commentaires, notes et réponses PDF avec pages et auteurs. Recherchez, copiez ou exportez un CSV sans envoyer le PDF.",
+      },
+      he: {
+        name: "חילוץ הערות מ־PDF",
+        description:
+          "חלצו הערות ותגובות כתובות מ־PDF עם מספרי עמודים ומחברים. חפשו, העתיקו או ייצאו CSV ללא העלאת הקובץ.",
+      },
+      hi: {
+        name: "PDF टिप्पणी निकालें",
+        description:
+          "PDF की लिखित टिप्पणियाँ, नोट और जवाब पृष्ठ संख्या और लेखक सहित निकालें। फ़ाइल अपलोड किए बिना खोजें, कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Komentar PDF",
+        description:
+          "Ekstrak komentar, catatan, dan balasan tertulis PDF beserta nomor halaman dan penulis. Cari, salin, atau ekspor CSV tanpa mengunggah PDF.",
+      },
+      it: {
+        name: "Estrarre commenti PDF",
+        description:
+          "Estrai commenti, note e risposte PDF con pagine e autori. Cerca, copia o esporta un CSV senza caricare il PDF.",
+      },
+      ja: {
+        name: "PDFコメント抽出",
+        description:
+          "PDFのコメント、注釈、返信をページ番号と作成者付きで抽出。PDFをアップロードせずに検索、コピー、CSV出力できます。",
+      },
+      ko: {
+        name: "PDF 주석 추출기",
+        description:
+          "PDF의 작성된 주석, 메모와 답글을 페이지 번호 및 작성자와 함께 추출합니다. PDF를 업로드하지 않고 검색, 복사 또는 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Komen PDF",
+        description:
+          "Ekstrak komen, nota dan balasan bertulis PDF bersama nombor halaman dan pengarang. Cari, salin atau eksport CSV tanpa memuat naik PDF.",
+      },
+      nl: {
+        name: "PDF-opmerkingen extraheren",
+        description:
+          "Extraheer geschreven PDF-opmerkingen, notities en antwoorden met paginanummers en auteurs. Zoek, kopieer of exporteer CSV zonder upload.",
+      },
+      no: {
+        name: "Hent kommentarer fra PDF",
+        description:
+          "Hent skriftlige PDF-kommentarer, notater og svar med sidetall og forfattere. Søk, kopier eller eksporter CSV uten opplasting.",
+      },
+      pl: {
+        name: "Wyodrębnianie komentarzy PDF",
+        description:
+          "Wyodrębnij pisemne komentarze, notatki i odpowiedzi z PDF z numerami stron i autorami. Szukaj, kopiuj lub eksportuj CSV bez przesyłania.",
+      },
+      pt: {
+        name: "Extrair comentários de PDF",
+        description:
+          "Extraia comentários, notas e respostas de PDF com páginas e autores. Pesquise, copie ou exporte um CSV sem enviar o PDF.",
+      },
+      ru: {
+        name: "Извлечение комментариев PDF",
+        description:
+          "Извлекайте письменные комментарии, заметки и ответы из PDF с номерами страниц и авторами. Ищите, копируйте или экспортируйте CSV без загрузки.",
+      },
+      sv: {
+        name: "Extrahera PDF-kommentarer",
+        description:
+          "Extrahera skrivna PDF-kommentarer, anteckningar och svar med sidnummer och författare. Sök, kopiera eller exportera CSV utan uppladdning.",
+      },
+      th: {
+        name: "เครื่องมือดึงความคิดเห็น PDF",
+        description:
+          "ดึงความคิดเห็น บันทึก และคำตอบที่เขียนใน PDF พร้อมเลขหน้าและผู้เขียน ค้นหารายการ คัดลอกความคิดเห็น หรือส่งออก CSV โดยไม่ต้องอัปโหลด PDF",
+      },
+      tr: {
+        name: "PDF Yorum Çıkarıcı",
+        description:
+          "PDF yorumlarını, notlarını ve yanıtlarını sayfa ve yazar bilgileriyle çıkarın. PDF’yi yüklemeden arayın, kopyalayın veya CSV dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ trích xuất chú thích PDF",
+        description:
+          "Trích xuất nhận xét, ghi chú và câu trả lời trong PDF kèm số trang và tác giả. Tìm kiếm, sao chép phản hồi hoặc xuất CSV mà không tải PDF lên.",
+      },
+      "zh-CN": {
+        name: "PDF 批注提取器",
+        description:
+          "提取 PDF 中的文字批注、便笺和回复，包含页码与作者。搜索列表、复制反馈或导出 CSV，无需上传 PDF。",
+      },
+      "zh-TW": {
+        name: "PDF 註解擷取器",
+        description:
+          "擷取 PDF 中的文字註解、便條和回覆，包含頁碼與作者。搜尋清單、複製意見或匯出 CSV，無須上傳 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: [
+      "annotate-pdf",
+      "pdf-text-extractor",
+      "pdf-viewer",
+      "csv-editor",
     ],
   },
   "pdf-compatible-ai-viewer": {

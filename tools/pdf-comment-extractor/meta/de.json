@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Kommentare extrahieren",
+  "description": "Extrahiere schriftliche PDF-Kommentare, Notizen und Antworten mit Seitenzahlen und Autoren. Suche, kopiere oder exportiere CSV ohne Upload."
+}
