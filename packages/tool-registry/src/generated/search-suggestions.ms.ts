@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prc-id-validator",
   },
   {
+    category: "time",
+    name: "Kalkulator Tarikh Jangkaan Bersalin",
+    slug: "pregnancy-due-date-calculator",
+  },
+  {
     category: "developer",
     name: "Pemformat Kod Prettier",
     slug: "prettier-code-formatter",

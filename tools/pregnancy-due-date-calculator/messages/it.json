@@ -1,0 +1,16 @@
+{
+  "period": "Primo giorno dell’ultima mestruazione",
+  "cycle": "Durata abituale del ciclo (giorni)",
+  "hint": "Conta i giorni dal primo giorno di una mestruazione al primo giorno della successiva.",
+  "due": "Data presunta del parto",
+  "empty": "Seleziona la data di inizio dell’ultima mestruazione per vedere la stima.",
+  "error": "Inserisci una data valida non successiva a oggi.",
+  "age": "Età gestazionale stimata",
+  "weeks": "Settimane compiute",
+  "days": "Giorni aggiuntivi",
+  "copy": "Copia data",
+  "copied": "Data copiata",
+  "failed": "Impossibile copiare la data",
+  "clear": "Cancella",
+  "note": "Il calcolo è indicato solo per cicli regolari. Un’ecografia nelle prime settimane di gravidanza può fornire una stima più precisa."
+}

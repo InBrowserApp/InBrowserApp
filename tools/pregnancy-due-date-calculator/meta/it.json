@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della data presunta del parto",
+  "description": "Stima la data del parto e le settimane di gravidanza a partire dal primo giorno dell’ultima mestruazione. Indica la durata abituale del ciclo per adattare il calcolo. Le date restano nel browser."
+}

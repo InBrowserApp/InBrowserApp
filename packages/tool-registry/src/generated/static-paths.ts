@@ -74982,6 +74982,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pregnancy-due-date-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "de",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "en",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "es",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "he",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "id",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "it",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "no",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "th",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pregnancy-due-date-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "prettier-code-formatter",
     language: "ar",
   },

@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prc-id-validator",
   },
   {
+    category: "time",
+    name: "Beräkna förlossningsdatum",
+    slug: "pregnancy-due-date-calculator",
+  },
+  {
     category: "developer",
     name: "Prettier-kodformaterare",
     slug: "prettier-code-formatter",

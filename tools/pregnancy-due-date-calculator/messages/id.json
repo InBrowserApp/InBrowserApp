@@ -1,0 +1,16 @@
+{
+  "period": "Hari pertama haid terakhir (HPHT)",
+  "cycle": "Panjang siklus haid biasanya (hari)",
+  "hint": "Hitung dari hari pertama haid hingga hari pertama haid berikutnya.",
+  "due": "Hari perkiraan lahir (HPL)",
+  "empty": "Pilih tanggal hari pertama haid terakhir untuk melihat perkiraan.",
+  "error": "Masukkan tanggal yang valid, yaitu hari ini atau sebelumnya.",
+  "age": "Perkiraan usia kehamilan",
+  "weeks": "Minggu penuh",
+  "days": "Sisa hari",
+  "copy": "Salin tanggal",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "note": "Hanya untuk siklus haid teratur. USG pada awal kehamilan dapat memberikan perkiraan yang lebih akurat."
+}

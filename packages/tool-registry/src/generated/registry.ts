@@ -108599,6 +108599,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["random-name-generator"],
   },
   {
+    slug: "pregnancy-due-date-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "pregnancy due date calculator",
+      "estimated due date",
+      "EDD",
+      "last menstrual period",
+      "LMP",
+      "gestational age",
+      "pregnancy weeks",
+      "cycle length",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحمل وموعد الولادة",
+        description:
+          "احسبي موعد الولادة المتوقع وعمر الحمل بالأسابيع من تاريخ أول يوم في آخر دورة شهرية، وعدّلي الحساب حسب طول دورتك المعتاد. تبقى التواريخ في متصفحك.",
+      },
+      de: {
+        name: "Geburtsterminrechner",
+        description:
+          "Berechne deinen voraussichtlichen Geburtstermin und die bisherige Schwangerschaftsdauer anhand des ersten Tages deiner letzten Periode und deiner üblichen Zykluslänge. Deine Angaben bleiben im Browser.",
+      },
+      en: {
+        name: "Pregnancy Due Date Calculator",
+        description:
+          "Estimate your due date and pregnancy weeks from the first day of your last period. Adjust for your usual cycle length. Dates stay in your browser.",
+      },
+      es: {
+        name: "Calculadora de fecha probable de parto",
+        description:
+          "Calcula la fecha probable de parto y las semanas de embarazo a partir del primer día de tu última menstruación. Ajusta el cálculo según la duración habitual de tu ciclo. Las fechas se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Calculateur de date d’accouchement",
+        description:
+          "Estimez votre date prévue d’accouchement et votre nombre de semaines d’aménorrhée à partir du premier jour de vos dernières règles. Ajustez le calcul selon la durée habituelle de votre cycle. Vos dates restent dans votre navigateur.",
+      },
+      he: {
+        name: "מחשבון היריון ותאריך לידה משוער",
+        description:
+          "חשבי את תאריך הלידה המשוער ואת שבוע ההיריון לפי היום הראשון של הווסת האחרונה. התאימי את החישוב לאורך המחזור הרגיל שלך. התאריכים נשארים בדפדפן שלך.",
+      },
+      hi: {
+        name: "प्रेग्नेंसी ड्यू डेट कैलकुलेटर",
+        description:
+          "आखिरी माहवारी के पहले दिन और अपने मासिक चक्र की सामान्य अवधि के आधार पर जानें कि प्रसव की अनुमानित तारीख क्या है और गर्भावस्था के कितने सप्ताह हो चुके हैं। तारीखें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Kalkulator Hari Perkiraan Lahir (HPL)",
+        description:
+          "Hitung hari perkiraan lahir (HPL) dan usia kehamilan dalam minggu berdasarkan hari pertama haid terakhir (HPHT). Sesuaikan dengan panjang siklus haid Anda. Tanggal hanya diproses di browser Anda.",
+      },
+      it: {
+        name: "Calcolo della data presunta del parto",
+        description:
+          "Stima la data del parto e le settimane di gravidanza a partire dal primo giorno dell’ultima mestruazione. Indica la durata abituale del ciclo per adattare il calcolo. Le date restano nel browser.",
+      },
+      ja: {
+        name: "出産予定日・妊娠週数計算ツール",
+        description:
+          "最終月経の開始日と普段の月経周期から、出産予定日と現在の妊娠週数の目安を計算します。日付はブラウザ内でのみ処理されます。",
+      },
+      ko: {
+        name: "출산 예정일 계산기",
+        description:
+          "마지막 생리 시작일과 평소 생리 주기를 바탕으로 출산 예정일과 현재 임신 주수를 계산하세요. 입력한 날짜는 브라우저에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Tarikh Jangkaan Bersalin",
+        description:
+          "Anggarkan tarikh bersalin dan usia kandungan dalam minggu berdasarkan hari pertama haid terakhir anda. Laraskan pengiraan mengikut tempoh kitaran haid biasa anda. Semua tarikh kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Uitgerekende datum berekenen",
+        description:
+          "Schat je uitgerekende datum en hoeveel weken je zwanger bent op basis van de eerste dag van je laatste menstruatie en je gebruikelijke cyclusduur. Je gegevens blijven in je browser.",
+      },
+      no: {
+        name: "Terminkalkulator",
+        description:
+          "Beregn omtrentlig termin og hvor mange uker du er på vei ut fra første dag i siste menstruasjon. Tilpass beregningen til din vanlige sykluslengde. Datoene blir i nettleseren din.",
+      },
+      pl: {
+        name: "Kalkulator ciąży i terminu porodu",
+        description:
+          "Oblicz przewidywany termin porodu i wiek ciąży w tygodniach na podstawie pierwszego dnia ostatniej miesiączki i typowej długości cyklu. Daty pozostają w Twojej przeglądarce.",
+      },
+      pt: {
+        name: "Calculadora da data provável do parto",
+        description:
+          "Estime a data provável do parto e veja de quantas semanas você está a partir do primeiro dia da última menstruação. Ajuste o cálculo à duração habitual do seu ciclo. As datas ficam no seu navegador.",
+      },
+      ru: {
+        name: "Калькулятор даты родов и срока беременности",
+        description:
+          "Рассчитайте предполагаемую дату родов и срок беременности в неделях по первому дню последней менструации с учётом обычной длины цикла. Даты остаются в вашем браузере.",
+      },
+      sv: {
+        name: "Beräkna förlossningsdatum",
+        description:
+          "Räkna ut ungefär när du ska föda och hur många veckor du har varit gravid utifrån senaste mensens första dag. Anpassa beräkningen efter din vanliga menscykel. Datumen stannar i din webbläsare.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันกำหนดคลอดและอายุครรภ์",
+        description:
+          "ประมาณวันกำหนดคลอดและอายุครรภ์เป็นสัปดาห์จากวันแรกของประจำเดือนครั้งล่าสุด ปรับตามความยาวรอบเดือนปกติของคุณได้ ข้อมูลวันที่จะอยู่ในเบราว์เซอร์ของคุณเท่านั้น",
+      },
+      tr: {
+        name: "Gebelik Haftası ve Doğum Tarihi Hesaplama",
+        description:
+          "Son adetinizin ilk gününe göre tahmini doğum tarihinizi ve kaç haftalık hamile olduğunuzu hesaplayın. Adet döngünüzün normalde kaç gün sürdüğünü belirtebilirsiniz. Tarihler tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Công cụ tính ngày dự sinh",
+        description:
+          "Ước tính ngày dự sinh và tuổi thai theo tuần từ ngày đầu tiên của kỳ kinh cuối. Bạn có thể điều chỉnh theo độ dài chu kỳ kinh nguyệt thường lệ. Các ngày bạn nhập chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "预产期计算器",
+        description:
+          "根据末次月经第一天估算预产期和当前孕周，并按平时的月经周期长度调整结果。日期数据仅在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "預產期計算機",
+        description:
+          "輸入上次月經的第一天，依平時的月經週期長度推算預產期和目前的懷孕週數。日期資料只會留在你的瀏覽器中。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "date-age-calculator",
+      "countdown-to-date",
+      "printable-monthly-calendar",
+    ],
+  },
+  {
     slug: "prettier-code-formatter",
     category: "developer",
     icon: "braces",
@@ -259810,6 +259948,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["identity-test-data"],
     relatedTools: ["random-name-generator"],
+  },
+  "pregnancy-due-date-calculator": {
+    slug: "pregnancy-due-date-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "pregnancy due date calculator",
+      "estimated due date",
+      "EDD",
+      "last menstrual period",
+      "LMP",
+      "gestational age",
+      "pregnancy weeks",
+      "cycle length",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحمل وموعد الولادة",
+        description:
+          "احسبي موعد الولادة المتوقع وعمر الحمل بالأسابيع من تاريخ أول يوم في آخر دورة شهرية، وعدّلي الحساب حسب طول دورتك المعتاد. تبقى التواريخ في متصفحك.",
+      },
+      de: {
+        name: "Geburtsterminrechner",
+        description:
+          "Berechne deinen voraussichtlichen Geburtstermin und die bisherige Schwangerschaftsdauer anhand des ersten Tages deiner letzten Periode und deiner üblichen Zykluslänge. Deine Angaben bleiben im Browser.",
+      },
+      en: {
+        name: "Pregnancy Due Date Calculator",
+        description:
+          "Estimate your due date and pregnancy weeks from the first day of your last period. Adjust for your usual cycle length. Dates stay in your browser.",
+      },
+      es: {
+        name: "Calculadora de fecha probable de parto",
+        description:
+          "Calcula la fecha probable de parto y las semanas de embarazo a partir del primer día de tu última menstruación. Ajusta el cálculo según la duración habitual de tu ciclo. Las fechas se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Calculateur de date d’accouchement",
+        description:
+          "Estimez votre date prévue d’accouchement et votre nombre de semaines d’aménorrhée à partir du premier jour de vos dernières règles. Ajustez le calcul selon la durée habituelle de votre cycle. Vos dates restent dans votre navigateur.",
+      },
+      he: {
+        name: "מחשבון היריון ותאריך לידה משוער",
+        description:
+          "חשבי את תאריך הלידה המשוער ואת שבוע ההיריון לפי היום הראשון של הווסת האחרונה. התאימי את החישוב לאורך המחזור הרגיל שלך. התאריכים נשארים בדפדפן שלך.",
+      },
+      hi: {
+        name: "प्रेग्नेंसी ड्यू डेट कैलकुलेटर",
+        description:
+          "आखिरी माहवारी के पहले दिन और अपने मासिक चक्र की सामान्य अवधि के आधार पर जानें कि प्रसव की अनुमानित तारीख क्या है और गर्भावस्था के कितने सप्ताह हो चुके हैं। तारीखें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Kalkulator Hari Perkiraan Lahir (HPL)",
+        description:
+          "Hitung hari perkiraan lahir (HPL) dan usia kehamilan dalam minggu berdasarkan hari pertama haid terakhir (HPHT). Sesuaikan dengan panjang siklus haid Anda. Tanggal hanya diproses di browser Anda.",
+      },
+      it: {
+        name: "Calcolo della data presunta del parto",
+        description:
+          "Stima la data del parto e le settimane di gravidanza a partire dal primo giorno dell’ultima mestruazione. Indica la durata abituale del ciclo per adattare il calcolo. Le date restano nel browser.",
+      },
+      ja: {
+        name: "出産予定日・妊娠週数計算ツール",
+        description:
+          "最終月経の開始日と普段の月経周期から、出産予定日と現在の妊娠週数の目安を計算します。日付はブラウザ内でのみ処理されます。",
+      },
+      ko: {
+        name: "출산 예정일 계산기",
+        description:
+          "마지막 생리 시작일과 평소 생리 주기를 바탕으로 출산 예정일과 현재 임신 주수를 계산하세요. 입력한 날짜는 브라우저에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Tarikh Jangkaan Bersalin",
+        description:
+          "Anggarkan tarikh bersalin dan usia kandungan dalam minggu berdasarkan hari pertama haid terakhir anda. Laraskan pengiraan mengikut tempoh kitaran haid biasa anda. Semua tarikh kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Uitgerekende datum berekenen",
+        description:
+          "Schat je uitgerekende datum en hoeveel weken je zwanger bent op basis van de eerste dag van je laatste menstruatie en je gebruikelijke cyclusduur. Je gegevens blijven in je browser.",
+      },
+      no: {
+        name: "Terminkalkulator",
+        description:
+          "Beregn omtrentlig termin og hvor mange uker du er på vei ut fra første dag i siste menstruasjon. Tilpass beregningen til din vanlige sykluslengde. Datoene blir i nettleseren din.",
+      },
+      pl: {
+        name: "Kalkulator ciąży i terminu porodu",
+        description:
+          "Oblicz przewidywany termin porodu i wiek ciąży w tygodniach na podstawie pierwszego dnia ostatniej miesiączki i typowej długości cyklu. Daty pozostają w Twojej przeglądarce.",
+      },
+      pt: {
+        name: "Calculadora da data provável do parto",
+        description:
+          "Estime a data provável do parto e veja de quantas semanas você está a partir do primeiro dia da última menstruação. Ajuste o cálculo à duração habitual do seu ciclo. As datas ficam no seu navegador.",
+      },
+      ru: {
+        name: "Калькулятор даты родов и срока беременности",
+        description:
+          "Рассчитайте предполагаемую дату родов и срок беременности в неделях по первому дню последней менструации с учётом обычной длины цикла. Даты остаются в вашем браузере.",
+      },
+      sv: {
+        name: "Beräkna förlossningsdatum",
+        description:
+          "Räkna ut ungefär när du ska föda och hur många veckor du har varit gravid utifrån senaste mensens första dag. Anpassa beräkningen efter din vanliga menscykel. Datumen stannar i din webbläsare.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันกำหนดคลอดและอายุครรภ์",
+        description:
+          "ประมาณวันกำหนดคลอดและอายุครรภ์เป็นสัปดาห์จากวันแรกของประจำเดือนครั้งล่าสุด ปรับตามความยาวรอบเดือนปกติของคุณได้ ข้อมูลวันที่จะอยู่ในเบราว์เซอร์ของคุณเท่านั้น",
+      },
+      tr: {
+        name: "Gebelik Haftası ve Doğum Tarihi Hesaplama",
+        description:
+          "Son adetinizin ilk gününe göre tahmini doğum tarihinizi ve kaç haftalık hamile olduğunuzu hesaplayın. Adet döngünüzün normalde kaç gün sürdüğünü belirtebilirsiniz. Tarihler tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Công cụ tính ngày dự sinh",
+        description:
+          "Ước tính ngày dự sinh và tuổi thai theo tuần từ ngày đầu tiên của kỳ kinh cuối. Bạn có thể điều chỉnh theo độ dài chu kỳ kinh nguyệt thường lệ. Các ngày bạn nhập chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "预产期计算器",
+        description:
+          "根据末次月经第一天估算预产期和当前孕周，并按平时的月经周期长度调整结果。日期数据仅在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "預產期計算機",
+        description:
+          "輸入上次月經的第一天，依平時的月經週期長度推算預產期和目前的懷孕週數。日期資料只會留在你的瀏覽器中。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "date-age-calculator",
+      "countdown-to-date",
+      "printable-monthly-calendar",
+    ],
   },
   "prettier-code-formatter": {
     slug: "prettier-code-formatter",

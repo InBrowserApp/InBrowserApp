@@ -1,0 +1,16 @@
+{
+  "period": "Ngày đầu tiên của kỳ kinh cuối",
+  "cycle": "Độ dài chu kỳ thường lệ (ngày)",
+  "hint": "Tính từ ngày đầu tiên của kỳ kinh này đến ngày đầu tiên của kỳ kinh tiếp theo.",
+  "due": "Ngày dự sinh",
+  "empty": "Chọn ngày bắt đầu kỳ kinh cuối để xem ngày dự sinh.",
+  "error": "Nhập ngày hợp lệ, từ hôm nay trở về trước.",
+  "age": "Tuổi thai ước tính",
+  "weeks": "Số tuần tròn",
+  "days": "Số ngày lẻ",
+  "copy": "Sao chép ngày",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "clear": "Xóa",
+  "note": "Chỉ áp dụng khi chu kỳ kinh nguyệt đều. Siêu âm sớm có thể giúp ước tính chính xác hơn."
+}

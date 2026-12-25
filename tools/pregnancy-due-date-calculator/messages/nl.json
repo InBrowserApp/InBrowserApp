@@ -1,0 +1,16 @@
+{
+  "period": "Eerste dag van je laatste menstruatie",
+  "cycle": "Gebruikelijke cyclusduur (dagen)",
+  "hint": "Tel vanaf de eerste dag van de ene menstruatie tot aan de eerste dag van de volgende.",
+  "due": "Verwachte bevallingsdatum",
+  "empty": "Kies de eerste dag van je laatste menstruatie om je uitgerekende datum te zien.",
+  "error": "Vul een geldige datum in die niet later is dan vandaag.",
+  "age": "Geschatte zwangerschapsduur",
+  "weeks": "Volledige weken",
+  "days": "Extra dagen",
+  "copy": "Datum kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "note": "Alleen geschikt bij een regelmatige cyclus. Een vroege echo kan een nauwkeurigere schatting geven."
+}

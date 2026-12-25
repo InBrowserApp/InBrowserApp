@@ -1,0 +1,16 @@
+{
+  "period": "Son adetinizin ilk günü",
+  "cycle": "Adet döngünüzün olağan süresi (gün)",
+  "hint": "Bir adetin ilk gününden bir sonraki adetin ilk gününe kadar geçen günleri sayın.",
+  "due": "Tahmini doğum tarihi",
+  "empty": "Tahmini doğum tarihinizi görmek için son adetinizin ilk gününü seçin.",
+  "error": "Bugünün tarihini veya daha önceki geçerli bir tarihi girin.",
+  "age": "Tahmini gebelik yaşı",
+  "weeks": "Tamamlanan hafta sayısı",
+  "days": "Ek gün sayısı",
+  "copy": "Tarihi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız oldu",
+  "clear": "Temizle",
+  "note": "Bu yöntem yalnızca düzenli adet döngüleri için uygundur. Gebeliğin erken döneminde yapılan ultrason daha doğru bir tahmin sağlayabilir."
+}

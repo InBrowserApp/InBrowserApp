@@ -1,0 +1,16 @@
+{
+  "period": "Premier jour de vos dernières règles",
+  "cycle": "Durée habituelle de votre cycle (en jours)",
+  "hint": "Comptez du premier jour de vos règles au premier jour des règles suivantes.",
+  "due": "Date prévue d’accouchement",
+  "empty": "Sélectionnez la date de début de vos dernières règles pour obtenir une estimation.",
+  "error": "Saisissez une date valide, antérieure ou égale à celle d’aujourd’hui.",
+  "age": "Âge gestationnel estimé",
+  "weeks": "Semaines révolues",
+  "days": "Jours supplémentaires",
+  "copy": "Copier la date",
+  "copied": "Date copiée",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "note": "Ce calcul convient uniquement aux cycles réguliers. Une échographie en début de grossesse peut donner une estimation plus précise."
+}

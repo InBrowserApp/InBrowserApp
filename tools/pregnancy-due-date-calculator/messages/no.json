@@ -1,0 +1,16 @@
+{
+  "period": "Første dag i siste menstruasjon",
+  "cycle": "Vanlig sykluslengde (dager)",
+  "hint": "Tell fra første dag i én menstruasjon til første dag i den neste.",
+  "due": "Beregnet termin",
+  "empty": "Velg datoen da siste menstruasjon startet, for å se beregnet termin.",
+  "error": "Oppgi en gyldig dato som er i dag eller tidligere.",
+  "age": "Beregnet svangerskapslengde",
+  "weeks": "Fullgåtte uker",
+  "days": "Dager i tillegg",
+  "copy": "Kopier dato",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere datoen",
+  "clear": "Tøm",
+  "note": "Gjelder bare ved regelmessig syklus. Tidlig ultralyd kan gi et mer presist anslag."
+}

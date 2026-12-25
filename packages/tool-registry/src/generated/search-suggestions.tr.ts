@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prc-id-validator",
   },
   {
+    category: "time",
+    name: "Gebelik Haftası ve Doğum Tarihi Hesaplama",
+    slug: "pregnancy-due-date-calculator",
+  },
+  {
     category: "developer",
     name: "Prettier Kod Biçimlendirici",
     slug: "prettier-code-formatter",

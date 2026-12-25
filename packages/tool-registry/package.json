@@ -822,6 +822,7 @@
     "@tool/pptx-to-word-handouts": "workspace:*",
     "@tool/pptx-viewer": "workspace:*",
     "@tool/prc-id-validator": "workspace:*",
+    "@tool/pregnancy-due-date-calculator": "workspace:*",
     "@tool/prettier-code-formatter": "workspace:*",
     "@tool/prime-factorization-calculator": "workspace:*",
     "@tool/print-size-calculator": "workspace:*",

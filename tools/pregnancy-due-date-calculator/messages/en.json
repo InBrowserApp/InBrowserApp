@@ -1,0 +1,16 @@
+{
+  "period": "First day of your last period",
+  "cycle": "Usual cycle length (days)",
+  "hint": "Count from the first day of one period to the first day of the next.",
+  "due": "Estimated due date",
+  "empty": "Choose a period start date to see your estimate.",
+  "error": "Enter a valid date on or before today.",
+  "age": "Estimated gestational age",
+  "weeks": "Completed weeks",
+  "days": "Additional days",
+  "copy": "Copy date",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "note": "For regular cycles only. An early ultrasound can give a more accurate estimate."
+}
