@@ -17,4 +17,4 @@ Gọi `r` là lãi suất danh nghĩa hằng năm, `y` là APY và `n` là số 
 
 Phép tính giả định lãi suất cố định, không gửi thêm, rút tiền, trả phí hay thuế. Thời gian ưu đãi, các bậc số dư và quy tắc tính ngày của ngân hàng có thể làm thay đổi tiền lãi. APR của khoản vay có thể bao gồm phí và không nhất thiết là lãi suất danh nghĩa dùng ở đây.
 
-Dùng [công cụ tính lãi kép](/tools/compound-interest-calculator/) để dự tính số dư qua nhiều năm. Nếu nhập APY vào đó, hãy chọn ghép lãi hằng năm để tránh tính lãi kép hai lần. [Công cụ tính mục tiêu tiết kiệm](/tools/savings-goal-calculator/) giúp tính số tiền cần dành ra mỗi tháng.
+Dùng [công cụ tính lãi kép](/vi/tools/compound-interest-calculator/) để dự tính số dư qua nhiều năm. Nếu nhập APY vào đó, hãy chọn ghép lãi hằng năm để tránh tính lãi kép hai lần. [Công cụ tính mục tiêu tiết kiệm](/vi/tools/savings-goal-calculator/) giúp tính số tiền cần dành ra mỗi tháng.

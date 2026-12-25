@@ -17,4 +17,4 @@
 
 計算假設利率固定，期間沒有額外存款或提款，也不計手續費和稅款。優惠期限、餘額級距和銀行計息天數規則都可能改變收益。貸款 APR 可能包含費用，不一定等同於此處的名目利率。
 
-使用[複利計算機](/tools/compound-interest-calculator/)預估多年後的餘額。若在該工具輸入 APY，請選擇按年複利，避免重複計算複利。[儲蓄目標計算機](/tools/savings-goal-calculator/)可協助計算每月需要存多少錢。
+使用[複利計算機](/zh-TW/tools/compound-interest-calculator/)預估多年後的餘額。若在該工具輸入 APY，請選擇按年複利，避免重複計算複利。[儲蓄目標計算機](/zh-TW/tools/savings-goal-calculator/)可協助計算每月需要存多少錢。

@@ -17,4 +17,4 @@ Para um **APY de 5%**, a capitalização mensal exige uma taxa nominal anual de 
 
 O cálculo pressupõe uma taxa fixa, sem depósitos, levantamentos, comissões ou impostos. Períodos promocionais, escalões de saldo e regras do banco para a contagem de dias podem alterar o rendimento. A TAEG de um empréstimo pode incluir encargos e não corresponde necessariamente à taxa nominal usada aqui.
 
-Use a [calculadora de juros compostos](/tools/compound-interest-calculator/) para projetar um saldo ao longo de vários anos. Se introduzir um APY, selecione a capitalização anual para não a contabilizar duas vezes. A [calculadora de objetivos de poupança](/tools/savings-goal-calculator/) ajuda a determinar quanto reservar por mês.
+Use a [calculadora de juros compostos](/pt/tools/compound-interest-calculator/) para projetar um saldo ao longo de vários anos. Se introduzir um APY, selecione a capitalização anual para não a contabilizar duas vezes. A [calculadora de objetivos de poupança](/pt/tools/savings-goal-calculator/) ajuda a determinar quanto reservar por mês.

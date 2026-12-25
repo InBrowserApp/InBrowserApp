@@ -17,4 +17,4 @@
 
 计算假设利率固定，期间没有追加存款或取款，也不计手续费和税款。优惠期限、余额分档和银行计息天数规则都可能改变收益。贷款 APR 可能包含费用，不一定等同于此处的名义利率。
 
-使用[复利计算器](/tools/compound-interest-calculator/)预测多年后的余额。若在该工具中输入 APY，请选择按年复利，避免重复计算复利。[储蓄目标计算器](/tools/savings-goal-calculator/)可帮助计算每月需要存多少钱。
+使用[复利计算器](/zh-CN/tools/compound-interest-calculator/)预测多年后的余额。若在该工具中输入 APY，请选择按年复利，避免重复计算复利。[储蓄目标计算器](/zh-CN/tools/savings-goal-calculator/)可帮助计算每月需要存多少钱。

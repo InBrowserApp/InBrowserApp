@@ -10,7 +10,7 @@
   "weekly": "Semanal",
   "daily": "Diária",
   "hint": "Introduza 5 para 5%. Os juros permanecem na conta durante um ano inteiro.",
-  "invalid": "Introduza uma taxa anual entre 0% e 100%.",
+  "invalid": "Introduza uma taxa anual entre 0% e {max}%.",
   "empty": "Introduza uma taxa para comparar as frequências de capitalização.",
   "clear": "Limpar",
   "example": "Carregar exemplo",

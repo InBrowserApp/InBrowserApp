@@ -10,7 +10,7 @@
   "weekly": "Veckovis",
   "daily": "Dagligen",
   "hint": "Ange 5 för 5 %. Räntan stannar på kontot under ett helt år.",
-  "invalid": "Ange en årsränta mellan 0 % och 100 %.",
+  "invalid": "Ange en årsränta mellan 0 % och {max} %.",
   "empty": "Ange en ränta för att jämföra kapitaliseringsintervall.",
   "clear": "Rensa",
   "example": "Ladda exempel",

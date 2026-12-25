@@ -17,4 +17,4 @@ Ved **5 % APY** krever månedlig kapitalisering en nominell årlig rente på omt
 
 Beregningen forutsetter en fast rente uten innskudd, uttak, gebyrer eller skatt. Kampanjeperioder, saldotrinn og bankens regler for dagtelling kan endre avkastningen. Effektiv rente på lån kan inkludere gebyrer og er ikke nødvendigvis det samme som den nominelle renten her.
 
-Bruk [rentes rentekalkulatoren](/tools/compound-interest-calculator/) til å beregne en saldo over flere år. Hvis du skriver inn APY der, velger du årlig kapitalisering for å unngå å telle rentes rente to ganger. [Sparemålskalkulatoren](/tools/savings-goal-calculator/) hjelper deg å finne ut hvor mye du må sette av hver måned.
+Bruk [rentes rentekalkulatoren](/no/tools/compound-interest-calculator/) til å beregne en saldo over flere år. Hvis du skriver inn APY der, velger du årlig kapitalisering for å unngå å telle rentes rente to ganger. [Sparemålskalkulatoren](/no/tools/savings-goal-calculator/) hjelper deg å finne ut hvor mye du må sette av hver måned.

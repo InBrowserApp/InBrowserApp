@@ -10,7 +10,7 @@
   "weekly": "Mingguan",
   "daily": "Harian",
   "hint": "Masukkan 5 untuk 5%. Bunga tetap dalam rekening selama setahun penuh.",
-  "invalid": "Masukkan suku bunga tahunan antara 0% dan 100%.",
+  "invalid": "Masukkan suku bunga tahunan antara 0% dan {max}%.",
   "empty": "Masukkan suku bunga untuk membandingkan frekuensi bunga majemuk.",
   "clear": "Hapus",
   "example": "Muat contoh",

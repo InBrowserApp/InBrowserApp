@@ -10,7 +10,7 @@
   "weekly": "Tygodniowa",
   "daily": "Dzienna",
   "hint": "Wpisz 5 dla 5%. Odsetki pozostają na koncie przez cały rok.",
-  "invalid": "Wpisz stopę roczną od 0% do 100%.",
+  "invalid": "Wpisz stopę roczną od 0% do {max}%.",
   "empty": "Wpisz stopę, aby porównać okresy kapitalizacji.",
   "clear": "Wyczyść",
   "example": "Wczytaj przykład",

@@ -17,4 +17,4 @@ Pour un **APY de 5 %**, une capitalisation mensuelle nécessite un taux annuel n
 
 Le calcul suppose un taux fixe, sans versement, retrait, frais ni impôt. Les offres promotionnelles, les paliers de solde et les règles de calcul des jours de la banque peuvent modifier le rendement. Le TAEG d’un crédit peut comprendre des frais et ne correspond pas nécessairement au taux nominal utilisé ici.
 
-Utilisez le [calculateur d’intérêts composés](/tools/compound-interest-calculator/) pour projeter un solde sur plusieurs années. Si vous y saisissez un APY, choisissez une capitalisation annuelle pour éviter de compter deux fois la capitalisation. Le [calculateur d’objectif d’épargne](/tools/savings-goal-calculator/) aide à déterminer le montant à mettre de côté chaque mois.
+Utilisez le [calculateur d’intérêts composés](/fr/tools/compound-interest-calculator/) pour projeter un solde sur plusieurs années. Si vous y saisissez un APY, choisissez une capitalisation annuelle pour éviter de compter deux fois la capitalisation. Le [calculateur d’objectif d’épargne](/fr/tools/savings-goal-calculator/) aide à déterminer le montant à mettre de côté chaque mois.

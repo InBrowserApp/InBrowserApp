@@ -10,7 +10,7 @@
   "weekly": "Mingguan",
   "daily": "Harian",
   "hint": "Masukkan 5 untuk 5%. Faedah kekal dalam akaun selama setahun penuh.",
-  "invalid": "Masukkan kadar tahunan dari 0% hingga 100%.",
+  "invalid": "Masukkan kadar tahunan dari 0% hingga {max}%.",
   "empty": "Masukkan kadar untuk membandingkan kekerapan kompaun.",
   "clear": "Kosongkan",
   "example": "Muat contoh",

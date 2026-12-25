@@ -17,4 +17,4 @@ Bagi **APY 5%**, pengkompaunan bulanan memerlukan kadar nominal tahunan kira-kir
 
 Pengiraan menganggap kadar tetap tanpa deposit, pengeluaran, yuran atau cukai. Tempoh promosi, peringkat baki dan peraturan kiraan hari bank boleh mengubah hasil. APR pinjaman boleh merangkumi yuran dan tidak semestinya sama dengan kadar nominal di sini.
 
-Gunakan [kalkulator faedah kompaun](/tools/compound-interest-calculator/) untuk mengunjurkan baki selama beberapa tahun. Jika memasukkan APY di situ, pilih pengkompaunan tahunan supaya kompaun tidak dikira dua kali. [Kalkulator matlamat simpanan](/tools/savings-goal-calculator/) boleh membantu mengira jumlah yang perlu disimpan setiap bulan.
+Gunakan [kalkulator faedah kompaun](/ms/tools/compound-interest-calculator/) untuk mengunjurkan baki selama beberapa tahun. Jika memasukkan APY di situ, pilih pengkompaunan tahunan supaya kompaun tidak dikira dua kali. [Kalkulator matlamat simpanan](/ms/tools/savings-goal-calculator/) boleh membantu mengira jumlah yang perlu disimpan setiap bulan.

@@ -10,7 +10,7 @@
   "weekly": "Weekly",
   "daily": "Daily",
   "hint": "Enter 5 for 5%. Interest stays in the account for a full year.",
-  "invalid": "Enter an annual rate from 0% to 100%.",
+  "invalid": "Enter an annual rate from 0% to {max}%.",
   "empty": "Enter a rate to compare compounding frequencies.",
   "clear": "Clear",
   "example": "Load example",

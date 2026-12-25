@@ -17,4 +17,4 @@ Bij **5% APY** en maandelijkse bijschrijving is de nominale jaarrente ongeveer *
 
 De berekening gaat uit van een vaste rente zonder stortingen, opnames, kosten of belastingen. Actieperiodes, saldoschijven en de dagentelling van de bank kunnen het rendement veranderen. Het jaarlijks kostenpercentage van een lening kan kosten bevatten en is niet noodzakelijk gelijk aan de hier gebruikte nominale rente.
 
-Gebruik de [rente-op-rentecalculator](/tools/compound-interest-calculator/) om een saldo over meerdere jaren te berekenen. Voert u daar een APY in, kies dan jaarlijkse bijschrijving om rente-op-rente niet dubbel te tellen. Met de [spaardoelcalculator](/tools/savings-goal-calculator/) berekent u hoeveel u per maand opzij moet zetten.
+Gebruik de [rente-op-rentecalculator](/nl/tools/compound-interest-calculator/) om een saldo over meerdere jaren te berekenen. Voert u daar een APY in, kies dan jaarlijkse bijschrijving om rente-op-rente niet dubbel te tellen. Met de [spaardoelcalculator](/nl/tools/savings-goal-calculator/) berekent u hoeveel u per maand opzij moet zetten.

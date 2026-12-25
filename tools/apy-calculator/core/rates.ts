@@ -2,6 +2,8 @@ import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
 export type Known = "nominal" | "yield"
+// A 100% nominal rate compounded daily yields just under 172% APY.
+export const maximum = { nominal: 100, yield: 172 }
 const Rate = Decimal.clone({ precision: 48 })
 const periods = [
   ["annual", 1],
@@ -25,7 +27,7 @@ export function compareRates(raw: string, known: Known, lang: string) {
   })
   if (parsed.kind !== "valid") return { invalid: true }
   const input = new Rate(parsed.value)
-  if (input.lt(0) || input.gt(100)) return { invalid: true }
+  if (input.lt(0) || input.gt(maximum[known])) return { invalid: true }
   const rate = input.abs().div(100)
   const format = new Intl.NumberFormat(lang, {
     style: "percent",

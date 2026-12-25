@@ -17,4 +17,4 @@ Per un **APY del 5%**, la capitalizzazione mensile richiede un tasso annuo nomin
 
 Il calcolo presuppone un tasso fisso senza versamenti, prelievi, commissioni o imposte. Periodi promozionali, scaglioni di saldo e regole della banca per il conteggio dei giorni possono modificare il rendimento. Il TAEG di un prestito può includere costi e non coincide necessariamente con il tasso nominale usato qui.
 
-Usa il [calcolatore di interesse composto](/tools/compound-interest-calculator/) per stimare un saldo su più anni. Se inserisci un APY, seleziona la capitalizzazione annuale per evitare di conteggiarla due volte. Il [calcolatore degli obiettivi di risparmio](/tools/savings-goal-calculator/) aiuta a stabilire quanto accantonare ogni mese.
+Usa il [calcolatore di interesse composto](/it/tools/compound-interest-calculator/) per stimare un saldo su più anni. Se inserisci un APY, seleziona la capitalizzazione annuale per evitare di conteggiarla due volte. Il [calcolatore degli obiettivi di risparmio](/it/tools/savings-goal-calculator/) aiuta a stabilire quanto accantonare ogni mese.

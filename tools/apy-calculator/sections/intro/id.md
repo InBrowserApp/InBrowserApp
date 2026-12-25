@@ -17,4 +17,4 @@ Untuk **APY 5%** dengan penggandaan bulanan, suku bunga nominal tahunan yang dip
 
 Perhitungan mengasumsikan suku bunga tetap tanpa setoran, penarikan, biaya, atau pajak. Periode promosi, tingkat saldo, dan aturan penghitungan hari bank dapat mengubah hasil. APR pinjaman dapat mencakup biaya dan belum tentu sama dengan suku bunga nominal di sini.
 
-Gunakan [kalkulator bunga majemuk](/tools/compound-interest-calculator/) untuk memperkirakan saldo selama beberapa tahun. Jika memasukkan APY di sana, pilih penggandaan tahunan agar bunga majemuk tidak dihitung dua kali. [Kalkulator target tabungan](/tools/savings-goal-calculator/) membantu menghitung jumlah yang perlu disisihkan setiap bulan.
+Gunakan [kalkulator bunga majemuk](/id/tools/compound-interest-calculator/) untuk memperkirakan saldo selama beberapa tahun. Jika memasukkan APY di sana, pilih penggandaan tahunan agar bunga majemuk tidak dihitung dua kali. [Kalkulator target tabungan](/id/tools/savings-goal-calculator/) membantu menghitung jumlah yang perlu disisihkan setiap bulan.

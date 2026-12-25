@@ -17,4 +17,4 @@ Bei **5 % APY** und monatlicher Zinsgutschrift beträgt der nominale Jahreszins 
 
 Die Rechnung setzt einen festen Zinssatz ohne Einzahlungen, Abhebungen, Gebühren oder Steuern voraus. Aktionszeiträume, Guthabenstaffeln und die Zinstageberechnung der Bank können den Ertrag verändern. Ein effektiver Jahreszins für Kredite kann Gebühren enthalten und ist nicht unbedingt mit dem hier verwendeten Nominalzins gleichzusetzen.
 
-Mit dem [Zinseszinsrechner](/tools/compound-interest-calculator/) können Sie ein Guthaben über mehrere Jahre berechnen. Geben Sie dort eine APY ein, wählen Sie jährliche Verzinsung, damit der Zinseszins nicht doppelt gezählt wird. Der [Sparzielrechner](/tools/savings-goal-calculator/) hilft Ihnen, den monatlichen Sparbetrag zu ermitteln.
+Mit dem [Zinseszinsrechner](/de/tools/compound-interest-calculator/) können Sie ein Guthaben über mehrere Jahre berechnen. Geben Sie dort eine APY ein, wählen Sie jährliche Verzinsung, damit der Zinseszins nicht doppelt gezählt wird. Der [Sparzielrechner](/de/tools/savings-goal-calculator/) hilft Ihnen, den monatlichen Sparbetrag zu ermitteln.

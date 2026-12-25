@@ -17,4 +17,4 @@ Para un **5 % APY**, la capitalización mensual requiere un tipo nominal anual d
 
 El cálculo supone un tipo fijo sin ingresos, retiradas, comisiones ni impuestos. Las promociones, los tramos de saldo y las reglas de cómputo de días del banco pueden alterar el rendimiento. La TAE de un préstamo puede incluir comisiones y no equivale necesariamente al tipo nominal utilizado aquí.
 
-Usa la [calculadora de interés compuesto](/tools/compound-interest-calculator/) para proyectar un saldo durante varios años. Si introduces allí un APY, selecciona la capitalización anual para no contarla dos veces. La [calculadora de objetivos de ahorro](/tools/savings-goal-calculator/) te ayuda a calcular cuánto reservar cada mes.
+Usa la [calculadora de interés compuesto](/es/tools/compound-interest-calculator/) para proyectar un saldo durante varios años. Si introduces allí un APY, selecciona la capitalización anual para no contarla dos veces. La [calculadora de objetivos de ahorro](/es/tools/savings-goal-calculator/) te ayuda a calcular cuánto reservar cada mes.

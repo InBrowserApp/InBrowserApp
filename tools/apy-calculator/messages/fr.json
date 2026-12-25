@@ -10,7 +10,7 @@
   "weekly": "Hebdomadaire",
   "daily": "Quotidienne",
   "hint": "Saisissez 5 pour 5 %. Les intérêts restent sur le compte pendant une année entière.",
-  "invalid": "Saisissez un taux annuel compris entre 0 % et 100 %.",
+  "invalid": "Saisissez un taux annuel compris entre 0 % et {max} %.",
   "empty": "Saisissez un taux pour comparer les fréquences de capitalisation.",
   "clear": "Effacer",
   "example": "Charger l’exemple",

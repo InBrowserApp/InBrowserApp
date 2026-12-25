@@ -17,4 +17,4 @@ Aylık bileşik faizle **%5 APY** için yaklaşık **%4,8889** nominal yıllık 
 
 Hesaplama, para yatırma veya çekme, ücret ve vergi olmadan sabit bir oran varsayar. Kampanya dönemleri, bakiye dilimleri ve bankanın gün sayma kuralları kazancı değiştirebilir. Kredinin yıllık maliyet oranı (APR) ücretleri içerebilir ve burada kullanılan nominal oranla aynı olmak zorunda değildir.
 
-Birkaç yıl sonraki bakiyeyi tahmin etmek için [bileşik faiz hesaplayıcısını](/tools/compound-interest-calculator/) kullanın. Oraya APY girerseniz bileşik faizi iki kez hesaba katmamak için yıllık faiz işletme seçeneğini seçin. [Birikim hedefi hesaplayıcısı](/tools/savings-goal-calculator/) her ay ne kadar ayırmanız gerektiğini bulmanıza yardımcı olur.
+Birkaç yıl sonraki bakiyeyi tahmin etmek için [bileşik faiz hesaplayıcısını](/tr/tools/compound-interest-calculator/) kullanın. Oraya APY girerseniz bileşik faizi iki kez hesaba katmamak için yıllık faiz işletme seçeneğini seçin. [Birikim hedefi hesaplayıcısı](/tr/tools/savings-goal-calculator/) her ay ne kadar ayırmanız gerektiğini bulmanıza yardımcı olur.

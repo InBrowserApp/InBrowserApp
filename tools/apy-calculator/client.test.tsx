@@ -55,6 +55,7 @@ test("distinguishes missing values from invalid input", () => {
     "-1",
     "100.00000000000000001",
     "%",
+    "%5%",
     "1e2",
     "abc",
     "1.2345678901234567890123456",
@@ -75,11 +76,21 @@ test("switches direction, copies a labelled comparison and recovers from invalid
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("Monthly\t4.8889%")
   )
-  fireEvent.change(screen.getByRole("textbox"), { target: { value: "101" } })
-  expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+  fireEvent.change(screen.getByRole("textbox"), { target: { value: "173" } })
+  expect(screen.getByRole("alert").textContent).toBe(
+    "Enter an annual rate from 0% to 172%."
+  )
   expect(screen.queryByRole("table")).toBeNull()
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("5.1162%")).toBeTruthy()
+})
+
+test("converts the full range of displayed APYs back to nominal rates", () => {
+  const rows = compareRates("100", "nominal", "en").rows!
+  for (const [i, row] of rows.entries()) {
+    const nominal = compareRates(row.value, "yield", "en").rows?.[i]?.value
+    expect(nominal).toBe("100%")
+  }
 })

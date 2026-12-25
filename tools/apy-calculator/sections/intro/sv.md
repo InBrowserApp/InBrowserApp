@@ -17,4 +17,4 @@ Vid **5 % APY** kräver månatlig kapitalisering en nominell årsränta på cirk
 
 Beräkningen antar en fast ränta utan insättningar, uttag, avgifter eller skatt. Kampanjperioder, saldonivåer och bankens regler för dagberäkning kan ändra avkastningen. Effektiv ränta på ett lån kan inkludera avgifter och är inte nödvändigtvis samma sak som den nominella räntan här.
 
-Använd [ränta-på-ränta-kalkylatorn](/tools/compound-interest-calculator/) för att beräkna ett saldo över flera år. Om du anger APY där, välj årlig kapitalisering så att ränta på ränta inte räknas två gånger. [Sparkalkylatorn för sparmål](/tools/savings-goal-calculator/) hjälper dig att räkna ut hur mycket du behöver spara varje månad.
+Använd [ränta-på-ränta-kalkylatorn](/sv/tools/compound-interest-calculator/) för att beräkna ett saldo över flera år. Om du anger APY där, välj årlig kapitalisering så att ränta på ränta inte räknas två gånger. [Sparkalkylatorn för sparmål](/sv/tools/savings-goal-calculator/) hjälper dig att räkna ut hur mycket du behöver spara varje månad.

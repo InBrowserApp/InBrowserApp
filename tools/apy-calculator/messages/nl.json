@@ -10,7 +10,7 @@
   "weekly": "Wekelijks",
   "daily": "Dagelijks",
   "hint": "Vul 5 in voor 5%. De rente blijft een heel jaar op de rekening staan.",
-  "invalid": "Vul een jaarrente tussen 0% en 100% in.",
+  "invalid": "Vul een jaarrente tussen 0% en {max}% in.",
   "empty": "Vul een rente in om de bijschrijffrequenties te vergelijken.",
   "clear": "Wissen",
   "example": "Voorbeeld laden",

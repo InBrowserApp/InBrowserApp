@@ -17,4 +17,4 @@ Przy **APY 5%** i kapitalizacji miesięcznej nominalna stopa roczna wynosi okoł
 
 Obliczenie zakłada stałą stopę, bez wpłat, wypłat, opłat i podatków. Okresy promocyjne, progi salda i zasady banku dotyczące liczenia dni mogą zmienić zysk. Rzeczywista roczna stopa oprocentowania kredytu (RRSO) może obejmować opłaty i nie musi być nominalną stopą używaną w tym obliczeniu.
 
-Użyj [kalkulatora procentu składanego](/tools/compound-interest-calculator/), aby oszacować saldo po kilku latach. Jeśli wpisujesz w nim APY, wybierz kapitalizację roczną, aby nie uwzględnić kapitalizacji dwukrotnie. [Kalkulator celu oszczędnościowego](/tools/savings-goal-calculator/) pomoże ustalić, ile odkładać co miesiąc.
+Użyj [kalkulatora procentu składanego](/pl/tools/compound-interest-calculator/), aby oszacować saldo po kilku latach. Jeśli wpisujesz w nim APY, wybierz kapitalizację roczną, aby nie uwzględnić kapitalizacji dwukrotnie. [Kalkulator celu oszczędnościowego](/pl/tools/savings-goal-calculator/) pomoże ustalić, ile odkładać co miesiąc.

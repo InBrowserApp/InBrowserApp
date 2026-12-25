@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { compareRates, type Known } from "./core/rates"
+import { compareRates, maximum, type Known } from "./core/rates"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const panel =
@@ -104,7 +104,7 @@ export default function ApyCalculator({
               role="alert"
               className="text-sm text-destructive"
             >
-              {m.invalid}
+              {m.invalid.replace("{max}", String(maximum[known]))}
             </p>
           ) : (
             <p id={id + "help"} className="text-sm text-muted-foreground">
