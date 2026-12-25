@@ -85,3 +85,8 @@ test("a pasted line break remains editable in every header", () => {
     expect(screen.getByLabelText(m.link)).toBeDefined()
   }
 })
+test("preserves literal percent escapes in the mailbox name", () => {
+  expect(
+    generate({ to: "a%40b+tag@example.org", cc: " c%40d@example.com " }).link
+  ).toBe("mailto:a%2540b%2Btag@example.org?cc=c%2540d@example.com")
+})

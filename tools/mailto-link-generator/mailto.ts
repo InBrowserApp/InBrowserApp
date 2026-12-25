@@ -35,12 +35,16 @@ export function build(draft: Draft, defaultLabel: string) {
       return ""
     }
     if (!text.trim()) return ""
-    const parts = text.split(/[,;]/).map((s) => s.trim())
-    if (parts.some((s) => !validateEmail(s).isValid)) {
-      errors[key] = "addressError"
-      return ""
+    const parts = []
+    for (const address of text.split(/[,;]/)) {
+      const { isValid, localPart, domain } = validateEmail(address)
+      if (!isValid) {
+        errors[key] = "addressError"
+        return ""
+      }
+      parts.push(encode(localPart) + "@" + domain)
     }
-    return parts.map((s) => encode(s).replace("%40", "@")).join(",")
+    return parts.join(",")
   }
   const to = addresses("to"),
     cc = addresses("cc"),
