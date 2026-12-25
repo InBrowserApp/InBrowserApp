@@ -18,6 +18,7 @@
   "incomplete": "Completa o rimuovi le righe incomplete per vedere il totale.",
   "pasteError": "Incolla nel campo Lunghezza quattro colonne di numeri positivi senza intestazioni. L’ultima colonna deve contenere quantità intere.",
   "limit": "Puoi inserire fino a 100 righe per spedizione.",
+  "tooLong": "Usa al massimo 16 caratteri per numero.",
   "copy": "Copia riepilogo",
   "copied": "Riepilogo copiato",
   "failed": "Impossibile copiare il riepilogo"

@@ -18,6 +18,7 @@
   "incomplete": "Fyll i eller ta bort ofullständiga rader för att se totalsumman.",
   "pasteError": "Klistra in fyra kolumner med positiva tal utan rubrikrad i fältet Längd. Ange antalet som heltal i den sista kolumnen.",
   "limit": "Använd högst 100 rader per sändning.",
+  "tooLong": "Använd högst 16 tecken per tal.",
   "copy": "Kopiera sammanfattning",
   "copied": "Kopierat",
   "failed": "Det gick inte att kopiera"

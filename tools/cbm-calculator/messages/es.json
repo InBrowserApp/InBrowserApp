@@ -18,6 +18,7 @@
   "incomplete": "Completa o elimina las filas incompletas para ver el total.",
   "pasteError": "Pega en el campo Largo cuatro columnas de números positivos, sin encabezados. La última columna debe contener cantidades enteras.",
   "limit": "Puedes usar hasta 100 filas por envío.",
+  "tooLong": "Usa como máximo 16 caracteres por número.",
   "copy": "Copiar resumen",
   "copied": "Copiado",
   "failed": "No se pudo copiar el resumen"

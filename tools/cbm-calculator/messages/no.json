@@ -18,6 +18,7 @@
   "incomplete": "Fyll ut eller fjern ufullstendige rader for å se totalen.",
   "pasteError": "Lim inn fire kolonner med positive tall uten overskrifter i feltet Lengde. Den siste kolonnen må inneholde heltall.",
   "limit": "Bruk opptil 100 rader per sending.",
+  "tooLong": "Bruk høyst 16 tegn per tall.",
   "copy": "Kopier sammendraget",
   "copied": "Kopiert",
   "failed": "Kunne ikke kopiere sammendraget"

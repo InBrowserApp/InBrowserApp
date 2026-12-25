@@ -18,6 +18,7 @@
   "incomplete": "Vervollständige oder entferne angefangene Zeilen, um das Gesamtvolumen zu sehen.",
   "pasteError": "Füge vier Spalten mit positiven Zahlen ohne Kopfzeile in das Feld „Länge“ ein. Die letzte Spalte muss ganze Stückzahlen enthalten.",
   "limit": "Du kannst pro Sendung bis zu 100 Zeilen eingeben.",
+  "tooLong": "Verwende höchstens 16 Zeichen pro Zahl.",
   "copy": "Zusammenfassung kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen"

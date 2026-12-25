@@ -18,6 +18,7 @@
   "incomplete": "Điền đủ hoặc xóa các dòng còn thiếu dữ liệu để xem tổng thể tích.",
   "pasteError": "Dán bốn cột số dương vào ô Chiều dài, không kèm dòng tiêu đề. Số lượng ở cột cuối phải là số nguyên.",
   "limit": "Mỗi lô hàng có tối đa 100 dòng.",
+  "tooLong": "Nhập tối đa 16 ký tự cho mỗi số.",
   "copy": "Sao chép bảng tổng hợp",
   "copied": "Đã sao chép",
   "failed": "Không thể sao chép"

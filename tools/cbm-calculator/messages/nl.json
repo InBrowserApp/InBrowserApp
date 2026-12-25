@@ -18,6 +18,7 @@
   "incomplete": "Vul onvolledige rijen aan of verwijder ze om het totaal te zien.",
   "pasteError": "Plak vier kolommen met positieve getallen zonder koprij in het veld Lengte. De laatste kolom mag alleen gehele aantallen bevatten.",
   "limit": "Gebruik maximaal 100 rijen per zending.",
+  "tooLong": "Gebruik maximaal 16 tekens per getal.",
   "copy": "Overzicht kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt"

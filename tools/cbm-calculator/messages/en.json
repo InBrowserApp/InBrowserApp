@@ -18,6 +18,7 @@
   "incomplete": "Complete or remove unfinished rows to see the total.",
   "pasteError": "Paste four columns of positive numbers into Length, without headers. The last column must contain whole quantities.",
   "limit": "Use up to 100 rows per shipment.",
+  "tooLong": "Use at most 16 characters per number.",
   "copy": "Copy summary",
   "copied": "Copied",
   "failed": "Copy failed"

@@ -18,6 +18,7 @@
   "incomplete": "Toplamı görmek için eksik satırları tamamlayın veya kaldırın.",
   "pasteError": "Uzunluk alanına sıfırdan büyük sayılardan oluşan dört sütunu başlıksız yapıştırın. Son sütundaki adetler tam sayı olmalıdır.",
   "limit": "Her gönderi için en fazla 100 satır kullanabilirsiniz.",
+  "tooLong": "Her sayı için en fazla 16 karakter kullanın.",
   "copy": "Özeti kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız oldu"

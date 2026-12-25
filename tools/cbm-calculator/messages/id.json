@@ -18,6 +18,7 @@
   "incomplete": "Lengkapi atau hapus baris yang belum lengkap untuk melihat totalnya.",
   "pasteError": "Tempel empat kolom angka positif tanpa baris judul ke kolom Panjang. Kolom terakhir harus berisi jumlah dalam bilangan bulat.",
   "limit": "Gunakan maksimal 100 baris per kiriman.",
+  "tooLong": "Gunakan maksimal 16 karakter per bilangan.",
   "copy": "Salin ringkasan",
   "copied": "Disalin",
   "failed": "Gagal menyalin"

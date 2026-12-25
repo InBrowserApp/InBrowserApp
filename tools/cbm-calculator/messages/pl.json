@@ -18,6 +18,7 @@
   "incomplete": "Uzupełnij lub usuń niekompletne wiersze, aby zobaczyć sumę.",
   "pasteError": "Wklej w pole „Długość” cztery kolumny liczb dodatnich bez nagłówków. Ostatnia kolumna musi zawierać wyłącznie liczby całkowite.",
   "limit": "Jedna przesyłka może obejmować do 100 wierszy.",
+  "tooLong": "Użyj maksymalnie 16 znaków na liczbę.",
   "copy": "Kopiuj podsumowanie",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować podsumowania"

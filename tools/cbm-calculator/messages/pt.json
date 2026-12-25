@@ -18,6 +18,7 @@
   "incomplete": "Preencha ou remova as linhas incompletas para ver o total.",
   "pasteError": "Cole quatro colunas de números positivos no campo Comprimento, sem cabeçalhos. A última coluna deve conter quantidades inteiras.",
   "limit": "Use até 100 linhas por remessa.",
+  "tooLong": "Use no máximo 16 caracteres por número.",
   "copy": "Copiar resumo",
   "copied": "Resumo copiado",
   "failed": "Falha ao copiar"

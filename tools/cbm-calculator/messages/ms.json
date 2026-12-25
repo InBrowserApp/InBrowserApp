@@ -18,6 +18,7 @@
   "incomplete": "Lengkapkan atau buang baris yang belum lengkap untuk melihat jumlahnya.",
   "pasteError": "Tampal empat lajur nombor positif tanpa baris tajuk ke dalam medan Panjang. Kuantiti dalam lajur terakhir mestilah nombor bulat.",
   "limit": "Gunakan sehingga 100 baris bagi setiap penghantaran.",
+  "tooLong": "Hadkan setiap nombor kepada 16 aksara.",
   "copy": "Salin ringkasan",
   "copied": "Disalin",
   "failed": "Tidak dapat menyalin"

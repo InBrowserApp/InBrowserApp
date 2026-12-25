@@ -23,11 +23,10 @@ function measure(row: Row, lang: string) {
   for (const key of fields) {
     const raw = row[key].trim()
     if (!raw) continue
+    if (raw.length > 16) return { errors: [key], tooLong: true }
     const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
     const value =
-      parsed.kind === "valid" && raw.length <= 16 && !/e/i.test(raw)
-        ? new D(parsed.value)
-        : null
+      parsed.kind === "valid" && !/e/i.test(raw) ? new D(parsed.value) : null
     if (!value?.gt(0) || (key === "quantity" && !value.isInteger()))
       errors.push(key)
     else numbers[key] = value
@@ -71,7 +70,8 @@ export function paste(text: string, unit: Unit, room: number, lang: string) {
       s.replace(/\p{Bidi_Control}/gu, "").trim()
     ) as [string, string, string, string]
     const row = { length, width, height, quantity, unit }
-    if (!measure(row, lang).volume) return "pasteError"
+    const group = measure(row, lang)
+    if (!group.volume) return group.tooLong ? "tooLong" : "pasteError"
     rows.push(row)
   }
   return rows

@@ -39,28 +39,26 @@ export default function CbmCalculator({
   const [rows, setRows] = useState<Row[]>([blank])
   const [error, setError] = useState<{
     index: number
-    message: "limit" | "pasteError"
+    message: "limit" | "pasteError" | "tooLong"
   }>()
   const { groups, total } = calculate(rows, lang)
   const empty =
     rows.length === 1 && fields.every((k) => rows[0]![k] === blank[k])
+  const subtotals = groups.map(({ volume }) =>
+    volume ? format(volume, lang) + " m³" : "—"
+  )
   const cubic = total ? format(total.volume, lang) + " m³" : "—"
   const feet = total ? format(total.feet, lang) + " ft³" : "—"
   const copy = total
     ? [
         m.count + ": " + total.count,
         m.total + ": " + cubic + " · " + feet,
-        ...rows.map(
-          (r, i) =>
-            r.quantity.trim() +
-            " × (" +
-            [r.length, r.width, r.height].map((v) => v.trim()).join(" × ") +
-            " " +
-            r.unit +
-            ") · " +
-            format(groups[i]!.volume!, lang) +
-            " m³"
-        ),
+        ...rows.map((r, i) => {
+          const dimensions = [r.length, r.width, r.height]
+            .map((v) => v.trim())
+            .join(" × ")
+          return `${r.quantity.trim()} × (${dimensions} ${r.unit}) · ${subtotals[i]}`
+        }),
       ].join("\n")
     : ""
 
@@ -181,9 +179,7 @@ export default function CbmCalculator({
                 <div className="grid min-w-0 gap-2 max-lg:col-span-full max-lg:flex max-lg:flex-wrap max-lg:items-center">
                   <span className="text-sm font-medium">{m.volume}</span>
                   <span className="flex items-center font-medium tabular-nums lg:min-h-11">
-                    <bdi dir="ltr">
-                      {group.volume ? format(group.volume, lang) + " m³" : "—"}
-                    </bdi>
+                    <bdi dir="ltr">{subtotals[i]}</bdi>
                   </span>
                 </div>
                 {rows.length > 1 && (
@@ -216,7 +212,7 @@ export default function CbmCalculator({
                     id={key + "error"}
                     className="col-span-full text-sm text-destructive"
                   >
-                    {m.invalid}
+                    {group.tooLong ? m.tooLong : m.invalid}
                   </p>
                 )}
               </fieldset>

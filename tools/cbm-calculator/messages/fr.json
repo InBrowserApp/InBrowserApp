@@ -18,6 +18,7 @@
   "incomplete": "Complétez ou supprimez les lignes incomplètes pour afficher le total.",
   "pasteError": "Collez quatre colonnes de nombres positifs dans le champ Longueur, sans en-têtes. La dernière colonne doit contenir des quantités entières.",
   "limit": "Vous pouvez saisir jusqu’à 100 lignes par envoi.",
+  "tooLong": "Limitez chaque nombre à 16 caractères.",
   "copy": "Copier le récapitulatif",
   "copied": "Récapitulatif copié",
   "failed": "Échec de la copie"
