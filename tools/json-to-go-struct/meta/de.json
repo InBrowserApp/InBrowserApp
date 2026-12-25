@@ -1,0 +1,4 @@
+{
+  "name": "JSON zu Go-Struct",
+  "description": "Erzeuge Go-Structs mit JSON-Tags aus einer API-Antwort oder Datei und kopiere den Code oder lade eine Go-Datei herunter."
+}

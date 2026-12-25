@@ -1,0 +1,21 @@
+{
+  "input": "JSON-Eingabe",
+  "paste": "JSON-Objekt oder Array einfügen",
+  "sample": "Beispiel verwenden",
+  "clear": "Löschen",
+  "open": "JSON öffnen",
+  "output": "Go-Code",
+  "name": "Typname",
+  "copy": "Code kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": ".go herunterladen",
+  "empty": "Füge JSON ein oder lade das Beispiel, um Go-Code zu erzeugen.",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte Schlüssel.",
+  "root": "Verwende ein JSON-Objekt oder Array.",
+  "badName": "Beginne mit A–Z und verwende höchstens 64 ASCII-Buchstaben, Ziffern oder Unterstriche.",
+  "limit": "Versuche ein kleineres Beispiel. Das Limit beträgt 1 MiB, 32 Ebenen und 2.000 erzeugte Felder.",
+  "read": "Datei konnte nicht gelesen werden. Versuche eine andere JSON-Datei.",
+  "fallback": "Einige Schlüssel können nicht in JSON-Tags verwendet werden. Ihre Objekte nutzen map[string]any.",
+  "import": "Der kopierte Code benötigt den Import encoding/json. Der Download enthält ihn."
+}

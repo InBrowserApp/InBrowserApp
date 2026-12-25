@@ -1,0 +1,4 @@
+{
+  "name": "JSON na strukturę Go",
+  "description": "Generuj struktury Go ze znacznikami JSON z odpowiedzi API lub pliku, a następnie skopiuj kod lub pobierz plik Go."
+}

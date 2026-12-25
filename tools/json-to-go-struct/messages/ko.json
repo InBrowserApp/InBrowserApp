@@ -1,0 +1,21 @@
+{
+  "input": "JSON 입력",
+  "paste": "JSON 객체 또는 배열 붙여넣기",
+  "sample": "샘플 사용",
+  "clear": "지우기",
+  "open": "JSON 열기",
+  "output": "Go 코드",
+  "name": "타입 이름",
+  "copy": "코드 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "download": ".go 다운로드",
+  "empty": "JSON을 붙여 넣거나 샘플을 불러와 Go 코드를 생성하세요.",
+  "invalid": "JSON 구문을 확인하고 중복 키를 제거하세요.",
+  "root": "JSON 객체 또는 배열을 사용하세요.",
+  "badName": "A–Z로 시작하고 ASCII 문자, 숫자 또는 밑줄을 최대 64자 사용하세요.",
+  "limit": "더 작은 샘플을 사용하세요. 제한은 1 MiB, 32단계, 생성 필드 2,000개입니다.",
+  "read": "파일을 읽을 수 없습니다. 다른 JSON 파일을 사용하세요.",
+  "fallback": "일부 키는 JSON 태그에 사용할 수 없어 해당 객체에 map[string]any를 사용합니다.",
+  "import": "복사한 코드에는 encoding/json 가져오기가 필요합니다. 다운로드 파일에는 포함됩니다."
+}

@@ -1,0 +1,21 @@
+{
+  "input": "JSON input",
+  "paste": "Paste a JSON object or array",
+  "sample": "Use sample",
+  "clear": "Clear",
+  "open": "Open JSON",
+  "output": "Go code",
+  "name": "Type name",
+  "copy": "Copy code",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download .go",
+  "empty": "Paste JSON or load the sample to generate Go code.",
+  "invalid": "Check the JSON syntax and remove duplicate keys.",
+  "root": "Use a JSON object or array.",
+  "badName": "Start with A–Z and use up to 64 ASCII letters, digits or underscores.",
+  "limit": "Try a smaller sample. The limit is 1 MiB, 32 levels and 2,000 generated fields.",
+  "read": "Could not read the file. Try another JSON file.",
+  "fallback": "Some keys cannot be used in JSON tags. Their objects use map[string]any.",
+  "import": "The copied code needs the encoding/json import. The download includes it."
+}

@@ -49682,6 +49682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-go-struct",
+    language: "ar",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "de",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "en",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "es",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "fr",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "he",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "hi",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "id",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "it",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "ja",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "ko",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "ms",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "nl",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "no",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "pl",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "pt",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "ru",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "sv",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "th",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "tr",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "vi",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-go-struct",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-markdown-table-converter",
     language: "ar",
   },
