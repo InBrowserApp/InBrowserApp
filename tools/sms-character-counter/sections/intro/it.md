@@ -11,7 +11,7 @@ I limiti sono espressi in unità codificate. Un messaggio più lungo richiede un
 
 ## Perché un’emoji o una virgoletta curva cambia il conteggio
 
-La maggior parte delle lettere inglesi, delle cifre e degli spazi usa un’unità GSM-7. I caratteri di estensione come `€`, `^`, `{` e `}` ne usano due. Dopo 159 lettere, `€` richiede due segmenti.
+La maggior parte delle lettere inglesi, delle cifre e degli spazi usa un’unità GSM-7. I caratteri di estensione come `€`, `^`, `{` e `}` ne usano due. Dopo 159 ripetizioni di `A`, `€` richiede due segmenti.
 
 Un carattere fuori da GSM-7 converte tutta la bozza in Unicode. Per esempio, sostituire l’apostrofo diritto con `’` in un messaggio inglese di 80 caratteri può trasformare un segmento in due. Ogni carattere cinese in `你好` usa un’unità UTF-16. L’emoji 🙂 ne usa due e un’emoji composta può usarne di più.
 

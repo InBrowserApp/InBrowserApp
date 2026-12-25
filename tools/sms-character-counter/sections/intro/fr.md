@@ -11,7 +11,7 @@ Les limites sont exprimées en unités encodées. Un message plus long nécessit
 
 ## Pourquoi un emoji ou une apostrophe typographique change le compte
 
-La plupart des lettres anglaises, chiffres et espaces utilisent une unité GSM-7. Les caractères d’extension comme `€`, `^`, `{` et `}` en utilisent deux. Après 159 lettres, `€` nécessite deux segments.
+La plupart des lettres anglaises, chiffres et espaces utilisent une unité GSM-7. Les caractères d’extension comme `€`, `^`, `{` et `}` en utilisent deux. Après 159 répétitions de `A`, `€` nécessite deux segments.
 
 Un caractère hors GSM-7 fait passer tout le brouillon en Unicode. Par exemple, remplacer l’apostrophe droite par `’` dans un message anglais de 80 caractères peut faire passer de un à deux segments. Chaque caractère chinois de `你好` utilise une unité UTF-16. L’emoji 🙂 en utilise deux, et un emoji composé peut en utiliser davantage.
 

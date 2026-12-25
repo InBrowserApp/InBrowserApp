@@ -11,7 +11,7 @@ De limieten zijn uitgedrukt in gecodeerde eenheden. Een langer bericht heeft in 
 
 ## Waarom een emoji of gekruld aanhalingsteken de telling verandert
 
-De meeste Engelse letters, cijfers en spaties gebruiken één GSM-7-eenheid. Uitbreidingstekens zoals `€`, `^`, `{` en `}` gebruiken er twee. Na 159 letters zorgt `€` voor twee segmenten.
+De meeste Engelse letters, cijfers en spaties gebruiken één GSM-7-eenheid. Uitbreidingstekens zoals `€`, `^`, `{` en `}` gebruiken er twee. Na 159 keer de letter `A` zorgt `€` voor twee segmenten.
 
 Eén teken buiten GSM-7 zet het hele concept om naar Unicode. Een rechte apostrof vervangen door `’` in een Engels bericht van 80 tekens kan één segment in twee veranderen. Elk Chinees teken in `你好` gebruikt één UTF-16-eenheid. De emoji 🙂 gebruikt er twee en een samengestelde emoji kan er meer gebruiken.
 

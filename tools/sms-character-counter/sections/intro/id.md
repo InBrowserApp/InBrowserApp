@@ -11,7 +11,7 @@ Batas dihitung dalam unit terkode. Pesan panjang memerlukan header pada setiap s
 
 ## Mengapa emoji atau tanda kutip lengkung mengubah hitungan?
 
-Sebagian besar huruf Inggris, angka, dan spasi menggunakan satu unit GSM-7. Karakter ekstensi seperti `€`, `^`, `{`, dan `}` menggunakan dua unit. Pesan dengan 159 huruf diikuti `€` membutuhkan dua segmen.
+Sebagian besar huruf Inggris, angka, dan spasi menggunakan satu unit GSM-7. Karakter ekstensi seperti `€`, `^`, `{`, dan `}` menggunakan dua unit. Pesan dengan 159 huruf `A` diikuti `€` membutuhkan dua segmen.
 
 Satu karakter di luar GSM-7 mengubah seluruh draf ke Unicode. Misalnya, mengganti apostrof lurus dengan `’` dalam pesan Inggris sepanjang 80 karakter dapat mengubah satu segmen menjadi dua. Setiap karakter Cina dalam `你好` menggunakan satu unit UTF-16. Emoji 🙂 menggunakan dua unit, dan emoji gabungan dapat menggunakan lebih banyak.
 

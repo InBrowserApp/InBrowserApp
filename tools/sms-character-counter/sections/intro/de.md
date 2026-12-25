@@ -11,7 +11,7 @@ Die Grenzen gelten für kodierte Einheiten. Bei längeren Nachrichten benötigt 
 
 ## Warum Emoji oder typografische Anführungszeichen die Anzahl ändern
 
-Die meisten englischen Buchstaben, Ziffern und Leerzeichen benötigen eine GSM-7-Einheit. Erweiterungszeichen wie `€`, `^`, `{` und `}` benötigen zwei. Nach 159 Buchstaben führt `€` zu zwei Segmenten.
+Die meisten englischen Buchstaben, Ziffern und Leerzeichen benötigen eine GSM-7-Einheit. Erweiterungszeichen wie `€`, `^`, `{` und `}` benötigen zwei. Nach 159 Wiederholungen von `A` führt `€` zu zwei Segmenten.
 
 Ein Zeichen außerhalb von GSM-7 stellt den ganzen Entwurf auf Unicode um. Ersetzt du in einer englischen Nachricht mit 80 Zeichen den geraden Apostroph durch `’`, können zwei Segmente entstehen. Jedes chinesische Zeichen in `你好` benötigt eine UTF-16-Einheit. Das Emoji 🙂 benötigt zwei; ein verbundenes Emoji kann mehr benötigen.
 

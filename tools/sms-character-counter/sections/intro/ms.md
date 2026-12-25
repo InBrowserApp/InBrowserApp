@@ -11,7 +11,7 @@ Had dinyatakan dalam unit terkod. Mesej yang panjang memerlukan pengepala pada s
 
 ## Mengapa emoji atau tanda petikan melengkung mengubah kiraan?
 
-Kebanyakan huruf Inggeris, digit dan ruang menggunakan satu unit GSM-7. Aksara lanjutan seperti `€`, `^`, `{` dan `}` menggunakan dua unit. Mesej dengan 159 huruf diikuti `€` memerlukan dua segmen.
+Kebanyakan huruf Inggeris, digit dan ruang menggunakan satu unit GSM-7. Aksara lanjutan seperti `€`, `^`, `{` dan `}` menggunakan dua unit. Mesej dengan 159 huruf `A` diikuti `€` memerlukan dua segmen.
 
 Satu aksara di luar GSM-7 menukar seluruh draf kepada Unicode. Contohnya, menggantikan apostrof lurus dengan `’` dalam mesej bahasa Inggeris sepanjang 80 aksara boleh menukar satu segmen kepada dua. Setiap aksara Cina dalam `你好` menggunakan satu unit UTF-16. Emoji 🙂 menggunakan dua unit dan emoji gabungan boleh menggunakan lebih banyak.
 

@@ -11,7 +11,7 @@ Giới hạn được tính theo đơn vị mã hóa. Tin nhắn dài cần ph�
 
 ## Vì sao biểu tượng cảm xúc hoặc dấu nháy cong làm thay đổi số lượng
 
-Hầu hết chữ cái tiếng Anh, chữ số và dấu cách dùng một đơn vị GSM-7. Các ký tự mở rộng như `€`, `^`, `{` và `}` dùng hai đơn vị. 159 chữ cái theo sau bởi `€` cần hai đoạn.
+Hầu hết chữ cái tiếng Anh, chữ số và dấu cách dùng một đơn vị GSM-7. Các ký tự mở rộng như `€`, `^`, `{` và `}` dùng hai đơn vị. 159 chữ `A` theo sau bởi `€` cần hai đoạn.
 
 Chỉ một ký tự ngoài GSM-7 sẽ chuyển toàn bộ bản nháp sang Unicode. Ví dụ, thay dấu nháy đơn thẳng bằng `’` trong tin nhắn tiếng Anh 80 ký tự có thể khiến một đoạn thành hai. Mỗi chữ Hán trong `你好` dùng một đơn vị UTF-16. Biểu tượng 🙂 dùng hai đơn vị và biểu tượng ghép có thể dùng nhiều hơn.
 

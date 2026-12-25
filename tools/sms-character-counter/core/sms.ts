@@ -17,8 +17,10 @@ export function countSms(text: string) {
   }
   const unicode = unicodeChars.size > 0
   const length = unicode ? text.length : septets
-  const single = unicode ? 70 : 160
-  const capacity = length <= single ? single : unicode ? 67 : 153
+  const [single, multipart] = unicode
+    ? ([70, 67] as const)
+    : ([160, 153] as const)
+  const capacity = length <= single ? single : multipart
   let segments = text ? 1 : 0
   let remaining = capacity - length
   if (length > single) {

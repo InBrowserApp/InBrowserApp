@@ -7,6 +7,10 @@ import type english from "./messages/en.json"
 
 export type Messages = typeof english
 
+function codePointLabel(char: string) {
+  return "U+" + char.codePointAt(0)!.toString(16).toUpperCase().padStart(4, "0")
+}
+
 export default function SmsCharacterCounter({
   messages: m,
   lang,
@@ -111,12 +115,7 @@ export default function SmsCharacterCounter({
                   <span className="sr-only">{m.select} </span>
                   <bdi>{char}</bdi>
                   <span className="font-mono text-xs text-muted-foreground">
-                    U+
-                    {char
-                      .codePointAt(0)!
-                      .toString(16)
-                      .toUpperCase()
-                      .padStart(4, "0")}
+                    {codePointLabel(char)}
                   </span>
                 </Button>
               ))}

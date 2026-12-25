@@ -11,7 +11,7 @@ Grensene er i kodede enheter. En lengre melding trenger et header i hvert segmen
 
 ## Hvorfor en emoji eller et buet anførselstegn endrer antallet
 
-De fleste engelske bokstaver, sifre og mellomrom bruker én GSM-7-enhet. Utvidelsestegn som `€`, `^`, `{` og `}` bruker to. Etter 159 bokstaver krever `€` to segmenter.
+De fleste engelske bokstaver, sifre og mellomrom bruker én GSM-7-enhet. Utvidelsestegn som `€`, `^`, `{` og `}` bruker to. Etter 159 gjentakelser av `A` krever `€` to segmenter.
 
 Ett tegn utenfor GSM-7 endrer hele utkastet til Unicode. Å bytte ut rett apostrof med `’` i en engelsk melding på 80 tegn kan for eksempel gjøre ett segment til to. Hvert kinesiske tegn i `你好` bruker én UTF-16-enhet. Emojien 🙂 bruker to, og en sammensatt emoji kan bruke flere.
 

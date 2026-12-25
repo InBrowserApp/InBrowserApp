@@ -11,7 +11,7 @@ The limits are in encoded units. A longer message needs a header in every segmen
 
 ## Why an emoji or a curly quote can change the count
 
-Most English letters, digits and spaces use one GSM-7 unit. Extension characters such as `€`, `^`, `{` and `}` use two. A message with 159 letters followed by `€` needs two segments.
+Most English letters, digits and spaces use one GSM-7 unit. Extension characters such as `€`, `^`, `{` and `}` use two. A message with 159 copies of `A` followed by `€` needs two segments.
 
 One character outside GSM-7 switches the entire draft to Unicode. For example, replacing the straight apostrophe in an 80-character English message with `’` can turn one segment into two. Each Chinese character in `你好` uses one UTF-16 unit. The emoji 🙂 uses two, and a joined emoji can use more.
 

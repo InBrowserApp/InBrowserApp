@@ -11,7 +11,7 @@ Los límites se expresan en unidades codificadas. Un mensaje largo necesita una 
 
 ## Por qué un emoji o una comilla curva cambia el recuento
 
-La mayoría de las letras inglesas, los dígitos y los espacios usan una unidad GSM-7. Los caracteres de extensión como `€`, `^`, `{` y `}` usan dos. Tras 159 letras, `€` requiere dos segmentos.
+La mayoría de las letras inglesas, los dígitos y los espacios usan una unidad GSM-7. Los caracteres de extensión como `€`, `^`, `{` y `}` usan dos. Tras 159 repeticiones de `A`, `€` requiere dos segmentos.
 
 Un carácter fuera de GSM-7 cambia todo el borrador a Unicode. Por ejemplo, sustituir el apóstrofo recto por `’` en un mensaje inglés de 80 caracteres puede convertir un segmento en dos. Cada carácter chino de `你好` usa una unidad UTF-16. El emoji 🙂 usa dos y un emoji combinado puede usar más.
 
