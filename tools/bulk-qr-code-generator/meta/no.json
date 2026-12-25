@@ -1,0 +1,4 @@
+{
+  "name": "Lag flere QR-koder samtidig",
+  "description": "Lag én QR-kode per linje fra en liste med lenker eller tekst. Du kan ta med filnavn fra et regneark, forhåndsvise hver kode og laste ned alle PNG- eller SVG-filene i én ZIP-fil."
+}

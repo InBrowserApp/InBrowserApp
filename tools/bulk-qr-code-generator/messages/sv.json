@@ -1,0 +1,20 @@
+{
+  "input": "Länkar eller text",
+  "hint": "Klistra in ett värde per rad eller kopiera två kolumner från ett kalkylark utan rubrikraden. Ange filnamnet i den första kolumnen och värdet i den andra.",
+  "placeholder": "Klistra in upp till 500 rader",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "format": "Bildformat",
+  "preview": "Förhandsgranskning av QR-kod",
+  "empty": "Lägg till en rad för att förhandsgranska QR-koden.",
+  "previous": "Föregående kod",
+  "next": "Nästa kod",
+  "download": "Ladda ner ZIP-fil",
+  "cancel": "Avbryt",
+  "working": "Skapar bilder",
+  "packing": "Skapar ZIP-fil",
+  "failed": "Det gick inte att skapa bilderna. Försök med färre rader åt gången.",
+  "columns": "Rad {line} ska innehålla ett värde eller ett filnamn och ett värde med en tabb emellan.",
+  "long": "Korta ner rad {line}. Varje QR-kod rymmer högst 2 331 byte i UTF-8.",
+  "limit": "Dela upp listan i grupper om högst 500 rader."
+}

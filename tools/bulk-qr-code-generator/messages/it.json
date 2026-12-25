@@ -1,0 +1,20 @@
+{
+  "input": "Link o testo",
+  "hint": "Incolla un valore per riga oppure copia due colonne da un foglio di calcolo senza le intestazioni. Inserisci il nome del file nella prima colonna e il valore nella seconda.",
+  "placeholder": "Incolla fino a 500 righe",
+  "example": "Prova l’esempio",
+  "clear": "Cancella",
+  "format": "Formato immagine",
+  "preview": "Anteprima del codice QR",
+  "empty": "Aggiungi una riga per vedere l’anteprima del codice QR.",
+  "previous": "Codice precedente",
+  "next": "Codice successivo",
+  "download": "Scarica ZIP",
+  "cancel": "Annulla",
+  "working": "Generazione delle immagini",
+  "packing": "Creazione dell’archivio ZIP",
+  "failed": "Impossibile generare le immagini. Riprova con meno righe.",
+  "columns": "Alla riga {line} inserisci un solo valore oppure un nome di file e un valore separati da una tabulazione.",
+  "long": "Accorcia la riga {line}. Ogni codice QR può contenere fino a 2.331 byte in UTF-8.",
+  "limit": "Dividi l’elenco in gruppi di massimo 500 righe."
+}

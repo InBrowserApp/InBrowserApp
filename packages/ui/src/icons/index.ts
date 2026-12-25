@@ -193,6 +193,7 @@ export {
   Presentation,
   Printer,
   Projector,
+  QrCode,
   Quote,
   RefreshCcw,
   RectangleHorizontal,

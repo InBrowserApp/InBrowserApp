@@ -1,0 +1,20 @@
+{
+  "input": "Liens ou texte",
+  "hint": "Collez une valeur par ligne ou copiez deux colonnes d’un tableur sans les en-têtes. Placez le nom du fichier dans la première colonne et la valeur dans la seconde.",
+  "placeholder": "Collez jusqu’à 500 lignes",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "format": "Format d’image",
+  "preview": "Aperçu du code QR",
+  "empty": "Ajoutez une ligne pour afficher un aperçu du code QR correspondant.",
+  "previous": "Code précédent",
+  "next": "Code suivant",
+  "download": "Télécharger le ZIP",
+  "cancel": "Annuler",
+  "working": "Génération des images",
+  "packing": "Création de l’archive ZIP",
+  "failed": "Impossible de générer les images. Essayez avec un lot plus petit.",
+  "columns": "La ligne {line} doit contenir une seule valeur ou un nom de fichier et une valeur séparés par une tabulation.",
+  "long": "Raccourcissez la ligne {line}. Chaque code QR peut contenir jusqu’à 2 331 octets en UTF-8.",
+  "limit": "Divisez la liste en lots de 500 lignes maximum."
+}

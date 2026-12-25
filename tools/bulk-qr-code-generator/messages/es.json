@@ -1,0 +1,20 @@
+{
+  "input": "Enlaces o texto",
+  "hint": "Pega un valor por línea o copia dos columnas de una hoja de cálculo sin incluir los encabezados. Pon el nombre del archivo en la primera columna y el valor en la segunda.",
+  "placeholder": "Pega hasta 500 filas",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "format": "Formato de imagen",
+  "preview": "Vista previa del código QR",
+  "empty": "Añade una fila para ver su código QR.",
+  "previous": "Código anterior",
+  "next": "Código siguiente",
+  "download": "Descargar ZIP",
+  "cancel": "Cancelar",
+  "working": "Generando imágenes",
+  "packing": "Creando el ZIP",
+  "failed": "No se pudieron generar las imágenes. Prueba con un lote más pequeño.",
+  "columns": "La línea {line} debe contener un valor o un nombre de archivo y un valor separados por una tabulación.",
+  "long": "Acorta la línea {line}. Cada código QR admite hasta 2331 bytes en UTF-8.",
+  "limit": "Divide la lista en lotes de hasta 500 filas."
+}

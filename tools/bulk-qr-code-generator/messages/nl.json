@@ -1,0 +1,20 @@
+{
+  "input": "Links of tekst",
+  "hint": "Plak één waarde per regel of kopieer twee kolommen uit een spreadsheet zonder de koprij. Zet de bestandsnaam in de eerste kolom en de waarde in de tweede.",
+  "placeholder": "Plak maximaal 500 rijen",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "format": "Afbeeldingsformaat",
+  "preview": "Voorbeeld van de QR-code",
+  "empty": "Voeg een rij toe om de bijbehorende QR-code te bekijken.",
+  "previous": "Vorige code",
+  "next": "Volgende code",
+  "download": "ZIP-bestand downloaden",
+  "cancel": "Annuleren",
+  "working": "Afbeeldingen maken",
+  "packing": "ZIP-bestand maken",
+  "failed": "Het maken van de afbeeldingen is mislukt. Probeer het met minder rijen.",
+  "columns": "Zet op regel {line} één waarde of een bestandsnaam en een waarde met een tab ertussen.",
+  "long": "Kort regel {line} in. Elke QR-code kan maximaal 2331 UTF-8-bytes bevatten.",
+  "limit": "Verdeel de lijst in groepen van maximaal 500 rijen."
+}

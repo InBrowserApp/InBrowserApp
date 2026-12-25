@@ -17028,6 +17028,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "bulk-qr-code-generator",
+    category: "image",
+    icon: "qr-code",
+    tags: [
+      "bulk QR code generator",
+      "batch QR codes",
+      "multiple QR codes",
+      "QR codes from Excel",
+      "QR code ZIP",
+      "PNG",
+      "SVG",
+      "asset tags",
+      "ticket codes",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء رموز QR دفعة واحدة",
+        description:
+          "حوّل قائمة روابط أو نصوص إلى رموز QR منفصلة. يمكنك لصق أسماء الملفات من جدول بيانات، ومعاينة كل رمز، وتنزيل الصور بصيغة PNG أو SVG في ملف ZIP واحد.",
+      },
+      de: {
+        name: "QR-Codes in Serie erstellen",
+        description:
+          "Erstelle für jeden Link oder Text in deiner Liste einen eigenen QR-Code. Übernimm bei Bedarf Dateinamen aus einer Tabelle, prüfe jeden Code in der Vorschau und lade alle PNG- oder SVG-Dateien als ZIP herunter.",
+      },
+      en: {
+        name: "Bulk QR Code Generator",
+        description:
+          "Turn a list of links or text into separate QR codes. Paste optional filenames from a spreadsheet, preview each code and download PNG or SVG files in one ZIP.",
+      },
+      es: {
+        name: "Generador de códigos QR en lote",
+        description:
+          "Crea un código QR por cada enlace o texto de una lista. Si quieres, pega también los nombres de archivo desde una hoja de cálculo. Revisa cada código y descarga las imágenes PNG o SVG en un solo ZIP.",
+      },
+      fr: {
+        name: "Générateur de codes QR par lot",
+        description:
+          "Créez un code QR par lien ou texte de votre liste. Vous pouvez coller les noms de fichiers depuis un tableur. Prévisualisez chaque code et téléchargez les fichiers PNG ou SVG dans une seule archive ZIP.",
+      },
+      he: {
+        name: "מחולל קודי QR בכמות גדולה",
+        description:
+          "צרו קוד QR נפרד לכל קישור או טקסט ברשימה. אפשר להדביק גם שמות קבצים מגיליון אלקטרוני, לצפות בתצוגה מקדימה של כל קוד ולהוריד את כל תמונות ה־PNG או ה־SVG בקובץ ZIP אחד.",
+      },
+      hi: {
+        name: "बल्क QR कोड जनरेटर",
+        description:
+          "लिंक या टेक्स्ट की सूची से एक साथ कई QR कोड बनाएँ। चाहें तो स्प्रेडशीट से फ़ाइलों के नाम भी पेस्ट करें। हर कोड का प्रीव्यू देखें और सभी PNG या SVG फ़ाइलें एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Kode QR Massal",
+        description:
+          "Buat kode QR terpisah untuk setiap tautan atau teks dalam daftar. Anda juga bisa menempelkan nama file dari spreadsheet. Pratinjau setiap kode, lalu unduh semua file PNG atau SVG dalam satu file ZIP.",
+      },
+      it: {
+        name: "Generatore di codici QR in serie",
+        description:
+          "Crea un codice QR per ogni link o testo di un elenco. Puoi incollare anche i nomi dei file da un foglio di calcolo. Guarda le anteprime e scarica i file PNG o SVG in un unico archivio ZIP.",
+      },
+      ja: {
+        name: "QRコード一括生成ツール",
+        description:
+          "リンクやテキストのリストから1行につき1つのQRコードを生成します。表計算ソフトからファイル名も一緒に貼り付けられます。各コードをプレビューし、PNGまたはSVG画像を1つのZIPファイルにまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "QR 코드 일괄 생성기",
+        description:
+          "링크나 텍스트 목록을 붙여넣어 항목별로 QR 코드를 만드세요. 스프레드시트에서 파일명도 함께 붙여넣을 수 있습니다. 각 코드를 미리 보고 PNG 또는 SVG 이미지를 ZIP 파일 하나로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Kod QR Pukal",
+        description:
+          "Jana kod QR berasingan untuk setiap pautan atau teks dalam senarai. Anda boleh menampal nama fail daripada hamparan, melihat pratonton setiap kod dan memuat turun fail PNG atau SVG dalam satu fail ZIP.",
+      },
+      nl: {
+        name: "QR-codes in bulk maken",
+        description:
+          "Maak voor elke link of tekst in je lijst een aparte QR-code. Plak desgewenst bestandsnamen uit een spreadsheet, bekijk elke code en download alle PNG- of SVG-bestanden in één ZIP-bestand.",
+      },
+      no: {
+        name: "Lag flere QR-koder samtidig",
+        description:
+          "Lag én QR-kode per linje fra en liste med lenker eller tekst. Du kan ta med filnavn fra et regneark, forhåndsvise hver kode og laste ned alle PNG- eller SVG-filene i én ZIP-fil.",
+      },
+      pl: {
+        name: "Generator kodów QR z listy",
+        description:
+          "Twórz wiele kodów QR naraz z listy linków lub tekstów. Możesz też wkleić nazwy plików z arkusza. Sprawdź podgląd każdego kodu i pobierz pliki PNG lub SVG w jednym archiwum ZIP.",
+      },
+      pt: {
+        name: "Gerador de QR Codes em lote",
+        description:
+          "Gere um QR Code para cada link ou texto da sua lista. Se quiser, cole também os nomes dos arquivos de uma planilha. Confira cada código e baixe as imagens PNG ou SVG em um único arquivo ZIP.",
+      },
+      ru: {
+        name: "Массовый генератор QR-кодов",
+        description:
+          "Создайте отдельный QR-код для каждой ссылки или строки текста. При желании добавьте имена файлов из таблицы. Просмотрите коды и скачайте все изображения PNG или SVG в одном ZIP-архиве.",
+      },
+      sv: {
+        name: "Skapa flera QR-koder på en gång",
+        description:
+          "Skapa en QR-kod per rad i en lista med länkar eller text. Klistra in egna filnamn från ett kalkylark om du vill. Förhandsgranska varje kod och ladda ner alla PNG- eller SVG-filer i en ZIP-fil.",
+      },
+      th: {
+        name: "สร้าง QR Code หลายรายการพร้อมกัน",
+        description:
+          "สร้างคิวอาร์โค้ดแยกสำหรับแต่ละลิงก์หรือข้อความในรายการ วางชื่อไฟล์จากสเปรดชีตได้หากต้องการ ดูตัวอย่างทีละโค้ด แล้วดาวน์โหลดรูปภาพ PNG หรือ SVG รวมเป็นไฟล์ ZIP เดียว",
+      },
+      tr: {
+        name: "Toplu QR Kod Oluşturucu",
+        description:
+          "Listenizdeki her bağlantı veya metin için ayrı bir QR kodu oluşturun. İsterseniz dosya adlarını bir e-tablodan yapıştırın. Kodları tek tek önizleyip PNG veya SVG dosyalarını tek bir ZIP arşivinde indirin.",
+      },
+      vi: {
+        name: "Trình tạo mã QR hàng loạt",
+        description:
+          "Tạo mã QR riêng cho từng liên kết hoặc dòng văn bản. Bạn có thể dán kèm tên tệp từ bảng tính, xem trước từng mã và tải tất cả ảnh PNG hoặc SVG trong một tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "批量二维码生成器",
+        description:
+          "粘贴链接或文本列表，每行生成一个二维码。可从电子表格一并粘贴文件名，逐个预览二维码，再将 PNG 或 SVG 图片打包为一个 ZIP 文件下载。",
+      },
+      "zh-TW": {
+        name: "QR Code 批次產生器",
+        description:
+          "將清單中的每筆連結或文字各自轉成 QR Code。可從試算表一併貼上檔名，逐一預覽，再將所有 PNG 或 SVG 圖檔打包成一個 ZIP 檔下載。",
+      },
+    },
+    relatedGroups: ["qr-code"],
+    relatedTools: [
+      "qr-code-generator",
+      "bulk-barcode-label-generator",
+      "bulk-barcode-scanner",
+      "qr-code-reader",
+    ],
+  },
+  {
     slug: "burn-subtitles-into-video",
     category: "video",
     icon: "captions",
@@ -169755,6 +169895,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "barcode-reader",
       "qr-code-reader",
       "bulk-barcode-label-generator",
+    ],
+  },
+  "bulk-qr-code-generator": {
+    slug: "bulk-qr-code-generator",
+    category: "image",
+    icon: "qr-code",
+    tags: [
+      "bulk QR code generator",
+      "batch QR codes",
+      "multiple QR codes",
+      "QR codes from Excel",
+      "QR code ZIP",
+      "PNG",
+      "SVG",
+      "asset tags",
+      "ticket codes",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء رموز QR دفعة واحدة",
+        description:
+          "حوّل قائمة روابط أو نصوص إلى رموز QR منفصلة. يمكنك لصق أسماء الملفات من جدول بيانات، ومعاينة كل رمز، وتنزيل الصور بصيغة PNG أو SVG في ملف ZIP واحد.",
+      },
+      de: {
+        name: "QR-Codes in Serie erstellen",
+        description:
+          "Erstelle für jeden Link oder Text in deiner Liste einen eigenen QR-Code. Übernimm bei Bedarf Dateinamen aus einer Tabelle, prüfe jeden Code in der Vorschau und lade alle PNG- oder SVG-Dateien als ZIP herunter.",
+      },
+      en: {
+        name: "Bulk QR Code Generator",
+        description:
+          "Turn a list of links or text into separate QR codes. Paste optional filenames from a spreadsheet, preview each code and download PNG or SVG files in one ZIP.",
+      },
+      es: {
+        name: "Generador de códigos QR en lote",
+        description:
+          "Crea un código QR por cada enlace o texto de una lista. Si quieres, pega también los nombres de archivo desde una hoja de cálculo. Revisa cada código y descarga las imágenes PNG o SVG en un solo ZIP.",
+      },
+      fr: {
+        name: "Générateur de codes QR par lot",
+        description:
+          "Créez un code QR par lien ou texte de votre liste. Vous pouvez coller les noms de fichiers depuis un tableur. Prévisualisez chaque code et téléchargez les fichiers PNG ou SVG dans une seule archive ZIP.",
+      },
+      he: {
+        name: "מחולל קודי QR בכמות גדולה",
+        description:
+          "צרו קוד QR נפרד לכל קישור או טקסט ברשימה. אפשר להדביק גם שמות קבצים מגיליון אלקטרוני, לצפות בתצוגה מקדימה של כל קוד ולהוריד את כל תמונות ה־PNG או ה־SVG בקובץ ZIP אחד.",
+      },
+      hi: {
+        name: "बल्क QR कोड जनरेटर",
+        description:
+          "लिंक या टेक्स्ट की सूची से एक साथ कई QR कोड बनाएँ। चाहें तो स्प्रेडशीट से फ़ाइलों के नाम भी पेस्ट करें। हर कोड का प्रीव्यू देखें और सभी PNG या SVG फ़ाइलें एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Kode QR Massal",
+        description:
+          "Buat kode QR terpisah untuk setiap tautan atau teks dalam daftar. Anda juga bisa menempelkan nama file dari spreadsheet. Pratinjau setiap kode, lalu unduh semua file PNG atau SVG dalam satu file ZIP.",
+      },
+      it: {
+        name: "Generatore di codici QR in serie",
+        description:
+          "Crea un codice QR per ogni link o testo di un elenco. Puoi incollare anche i nomi dei file da un foglio di calcolo. Guarda le anteprime e scarica i file PNG o SVG in un unico archivio ZIP.",
+      },
+      ja: {
+        name: "QRコード一括生成ツール",
+        description:
+          "リンクやテキストのリストから1行につき1つのQRコードを生成します。表計算ソフトからファイル名も一緒に貼り付けられます。各コードをプレビューし、PNGまたはSVG画像を1つのZIPファイルにまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "QR 코드 일괄 생성기",
+        description:
+          "링크나 텍스트 목록을 붙여넣어 항목별로 QR 코드를 만드세요. 스프레드시트에서 파일명도 함께 붙여넣을 수 있습니다. 각 코드를 미리 보고 PNG 또는 SVG 이미지를 ZIP 파일 하나로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Kod QR Pukal",
+        description:
+          "Jana kod QR berasingan untuk setiap pautan atau teks dalam senarai. Anda boleh menampal nama fail daripada hamparan, melihat pratonton setiap kod dan memuat turun fail PNG atau SVG dalam satu fail ZIP.",
+      },
+      nl: {
+        name: "QR-codes in bulk maken",
+        description:
+          "Maak voor elke link of tekst in je lijst een aparte QR-code. Plak desgewenst bestandsnamen uit een spreadsheet, bekijk elke code en download alle PNG- of SVG-bestanden in één ZIP-bestand.",
+      },
+      no: {
+        name: "Lag flere QR-koder samtidig",
+        description:
+          "Lag én QR-kode per linje fra en liste med lenker eller tekst. Du kan ta med filnavn fra et regneark, forhåndsvise hver kode og laste ned alle PNG- eller SVG-filene i én ZIP-fil.",
+      },
+      pl: {
+        name: "Generator kodów QR z listy",
+        description:
+          "Twórz wiele kodów QR naraz z listy linków lub tekstów. Możesz też wkleić nazwy plików z arkusza. Sprawdź podgląd każdego kodu i pobierz pliki PNG lub SVG w jednym archiwum ZIP.",
+      },
+      pt: {
+        name: "Gerador de QR Codes em lote",
+        description:
+          "Gere um QR Code para cada link ou texto da sua lista. Se quiser, cole também os nomes dos arquivos de uma planilha. Confira cada código e baixe as imagens PNG ou SVG em um único arquivo ZIP.",
+      },
+      ru: {
+        name: "Массовый генератор QR-кодов",
+        description:
+          "Создайте отдельный QR-код для каждой ссылки или строки текста. При желании добавьте имена файлов из таблицы. Просмотрите коды и скачайте все изображения PNG или SVG в одном ZIP-архиве.",
+      },
+      sv: {
+        name: "Skapa flera QR-koder på en gång",
+        description:
+          "Skapa en QR-kod per rad i en lista med länkar eller text. Klistra in egna filnamn från ett kalkylark om du vill. Förhandsgranska varje kod och ladda ner alla PNG- eller SVG-filer i en ZIP-fil.",
+      },
+      th: {
+        name: "สร้าง QR Code หลายรายการพร้อมกัน",
+        description:
+          "สร้างคิวอาร์โค้ดแยกสำหรับแต่ละลิงก์หรือข้อความในรายการ วางชื่อไฟล์จากสเปรดชีตได้หากต้องการ ดูตัวอย่างทีละโค้ด แล้วดาวน์โหลดรูปภาพ PNG หรือ SVG รวมเป็นไฟล์ ZIP เดียว",
+      },
+      tr: {
+        name: "Toplu QR Kod Oluşturucu",
+        description:
+          "Listenizdeki her bağlantı veya metin için ayrı bir QR kodu oluşturun. İsterseniz dosya adlarını bir e-tablodan yapıştırın. Kodları tek tek önizleyip PNG veya SVG dosyalarını tek bir ZIP arşivinde indirin.",
+      },
+      vi: {
+        name: "Trình tạo mã QR hàng loạt",
+        description:
+          "Tạo mã QR riêng cho từng liên kết hoặc dòng văn bản. Bạn có thể dán kèm tên tệp từ bảng tính, xem trước từng mã và tải tất cả ảnh PNG hoặc SVG trong một tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "批量二维码生成器",
+        description:
+          "粘贴链接或文本列表，每行生成一个二维码。可从电子表格一并粘贴文件名，逐个预览二维码，再将 PNG 或 SVG 图片打包为一个 ZIP 文件下载。",
+      },
+      "zh-TW": {
+        name: "QR Code 批次產生器",
+        description:
+          "將清單中的每筆連結或文字各自轉成 QR Code。可從試算表一併貼上檔名，逐一預覽，再將所有 PNG 或 SVG 圖檔打包成一個 ZIP 檔下載。",
+      },
+    },
+    relatedGroups: ["qr-code"],
+    relatedTools: [
+      "qr-code-generator",
+      "bulk-barcode-label-generator",
+      "bulk-barcode-scanner",
+      "qr-code-reader",
     ],
   },
   "burn-subtitles-into-video": {

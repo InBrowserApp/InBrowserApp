@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "image",
+    name: "批量二维码生成器",
+    slug: "bulk-qr-code-generator",
+  },
+  {
     category: "video",
     name: "将字幕烧录到视频",
     slug: "burn-subtitles-into-video",

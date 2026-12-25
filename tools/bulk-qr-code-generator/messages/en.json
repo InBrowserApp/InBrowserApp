@@ -1,0 +1,20 @@
+{
+  "input": "Links or text",
+  "hint": "Paste one value per line, or copy two spreadsheet columns without headers. Put the filename first and the value second.",
+  "placeholder": "Paste up to 500 rows",
+  "example": "Try example",
+  "clear": "Clear",
+  "format": "Image format",
+  "preview": "QR code preview",
+  "empty": "Add a row to preview its QR code.",
+  "previous": "Previous code",
+  "next": "Next code",
+  "download": "Download ZIP",
+  "cancel": "Cancel",
+  "working": "Generating images",
+  "packing": "Creating ZIP",
+  "failed": "Could not generate the images. Try a smaller batch.",
+  "columns": "Line {line} needs one value, or a filename and a value separated by a tab.",
+  "long": "Shorten line {line}. Each QR code can hold up to 2,331 UTF-8 bytes.",
+  "limit": "Split the list into batches of up to 500 rows."
+}

@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "image",
+    name: "QR 코드 일괄 생성기",
+    slug: "bulk-qr-code-generator",
+  },
+  {
     category: "video",
     name: "동영상에 자막 입히기",
     slug: "burn-subtitles-into-video",

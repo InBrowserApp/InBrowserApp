@@ -1,0 +1,20 @@
+{
+  "input": "Links ou textos",
+  "hint": "Cole um valor por linha ou copie duas colunas de uma planilha sem os cabeçalhos. Coloque o nome do arquivo na primeira coluna e o valor na segunda.",
+  "placeholder": "Cole até 500 linhas",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "format": "Formato da imagem",
+  "preview": "Prévia do QR Code",
+  "empty": "Adicione uma linha para ver a prévia do QR Code.",
+  "previous": "Código anterior",
+  "next": "Próximo código",
+  "download": "Baixar ZIP",
+  "cancel": "Cancelar",
+  "working": "Gerando imagens",
+  "packing": "Criando arquivo ZIP",
+  "failed": "Não foi possível gerar as imagens. Tente um lote menor.",
+  "columns": "Na linha {line}, informe apenas um valor ou separe o nome do arquivo e o valor com uma tabulação.",
+  "long": "Encurte o conteúdo da linha {line}. Cada QR Code comporta até 2.331 bytes em UTF-8.",
+  "limit": "Divida a lista em lotes de até 500 linhas."
+}

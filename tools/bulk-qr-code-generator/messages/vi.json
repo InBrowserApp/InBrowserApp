@@ -1,0 +1,20 @@
+{
+  "input": "Liên kết hoặc văn bản",
+  "hint": "Dán mỗi giá trị trên một dòng hoặc sao chép hai cột từ bảng tính, bỏ qua hàng tiêu đề. Đặt tên tệp ở cột đầu và giá trị ở cột thứ hai.",
+  "placeholder": "Dán tối đa 500 dòng",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "format": "Định dạng ảnh",
+  "preview": "Xem trước mã QR",
+  "empty": "Thêm một dòng để xem trước mã QR tương ứng.",
+  "previous": "Mã trước",
+  "next": "Mã tiếp theo",
+  "download": "Tải tệp ZIP xuống",
+  "cancel": "Hủy",
+  "working": "Đang tạo ảnh",
+  "packing": "Đang tạo tệp ZIP",
+  "failed": "Không thể tạo ảnh. Hãy thử giảm số dòng mỗi lần tạo.",
+  "columns": "Dòng {line} cần có một giá trị hoặc một tên tệp và một giá trị cách nhau bằng ký tự tab.",
+  "long": "Hãy rút ngắn dòng {line}. Mỗi mã QR chứa được tối đa 2.331 byte UTF-8.",
+  "limit": "Hãy chia danh sách thành từng nhóm, mỗi nhóm tối đa 500 dòng."
+}

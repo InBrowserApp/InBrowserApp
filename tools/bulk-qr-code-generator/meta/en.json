@@ -1,0 +1,4 @@
+{
+  "name": "Bulk QR Code Generator",
+  "description": "Turn a list of links or text into separate QR codes. Paste optional filenames from a spreadsheet, preview each code and download PNG or SVG files in one ZIP."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Links oder Text",
+  "hint": "Füge einen Wert pro Zeile ein oder kopiere zwei Tabellenspalten ohne Kopfzeile. In der ersten Spalte steht der Dateiname, in der zweiten der Wert.",
+  "placeholder": "Bis zu 500 Zeilen einfügen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "format": "Bildformat",
+  "preview": "QR-Code-Vorschau",
+  "empty": "Füge eine Zeile ein, um den QR-Code in der Vorschau zu sehen.",
+  "previous": "Vorheriger Code",
+  "next": "Nächster Code",
+  "download": "ZIP herunterladen",
+  "cancel": "Abbrechen",
+  "working": "Bilder werden erstellt",
+  "packing": "ZIP-Datei wird erstellt",
+  "failed": "Die Bilder konnten nicht erstellt werden. Versuche es mit weniger Zeilen.",
+  "columns": "Gib in Zeile {line} einen einzelnen Wert ein oder trenne Dateiname und Wert mit einem Tabulator.",
+  "long": "Kürze Zeile {line}. Jeder QR-Code fasst bis zu 2.331 UTF-8-Bytes.",
+  "limit": "Teile die Liste in Abschnitte mit jeweils höchstens 500 Zeilen auf."
+}
