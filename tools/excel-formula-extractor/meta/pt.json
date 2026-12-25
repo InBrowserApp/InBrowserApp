@@ -1,0 +1,4 @@
+{
+  "name": "Extrair fórmulas do Excel",
+  "description": "Liste fórmulas das planilhas Excel com endereços de células e resultados salvos. Pesquise localmente em XLSX ou XLSM, copie uma fórmula ou baixe os resultados em CSV."
+}

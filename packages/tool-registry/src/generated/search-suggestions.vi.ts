@@ -1654,6 +1654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ trích xuất công thức Excel",
+    slug: "excel-formula-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Trình chuyển đổi Excel sang OFX",
     slug: "excel-to-ofx-converter",
   },

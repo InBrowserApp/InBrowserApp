@@ -1654,6 +1654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "مستخرج صيغ Excel",
+    slug: "excel-formula-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "محول Excel إلى OFX",
     slug: "excel-to-ofx-converter",
   },

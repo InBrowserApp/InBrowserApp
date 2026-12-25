@@ -1,0 +1,214 @@
+import { useMemo, useState } from "react"
+import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { Button } from "@workspace/ui/components/ui/button"
+import { Input } from "@workspace/ui/components/ui/input"
+import { Table2, Download, LoaderCircle } from "@workspace/ui/icons"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+import { writeCsv } from "@workspace/record-csv"
+import type { Formula } from "./read"
+import type { Messages } from "./types"
+
+type Props = { lang: string; messages: Messages }
+type Reply = Formula[] | "failed"
+const button = "h-auto min-h-11 max-w-full whitespace-normal"
+export default function Client({ lang, messages: m }: Props) {
+  const [name, setName] = useState("")
+  const [reply, setReply] = useState<Reply>()
+  const task = useWorkerTask<File, Reply>(
+    () =>
+      new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
+  )
+  function open(file: File) {
+    setName(file.name)
+    setReply(undefined)
+    task.run(file, setReply, () => setReply("failed"))
+  }
+  return (
+    <div
+      className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
+      data-suppress-language-suggestion={!!name || undefined}
+    >
+      <FileDropPicker
+        compactName
+        name={name}
+        onFile={open}
+        accept=".xlsx,.xlsm"
+        formats="XLSX · XLSM"
+        labels={m}
+        icon={Table2}
+      />
+      <p className="text-center text-sm text-muted-foreground">{m.hint}</p>
+      {name &&
+        (!reply ? (
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <span role="status" className="flex items-center gap-2 text-sm">
+              <LoaderCircle className="size-4 motion-safe:animate-spin" />
+              {m.busy}
+            </span>
+            <Button
+              variant="outline"
+              className={button}
+              onClick={() => {
+                task.cancel()
+                setName("")
+              }}
+            >
+              {m.cancel}
+            </Button>
+          </div>
+        ) : reply === "failed" ? (
+          <p role="alert" className="text-sm text-destructive">
+            {m.failed}
+          </p>
+        ) : reply.length ? (
+          <List name={name} rows={reply} lang={lang} messages={m} />
+        ) : (
+          <p role="status" className="text-sm">
+            {m.empty}
+          </p>
+        ))}
+    </div>
+  )
+}
+const batchSize = 50
+function List({
+  rows,
+  name,
+  lang,
+  messages: m,
+}: Props & { rows: Formula[]; name: string }) {
+  const [search, setSearch] = useState("")
+  const [sheet, setSheet] = useState("")
+  const [shown, setShown] = useState(batchSize)
+  const sheets = useMemo(() => [...new Set(rows.map((r) => r.sheet))], [rows])
+  const matches = useMemo(() => {
+    const term = search.trim().toLowerCase()
+    if (!term && !sheet) return rows
+    return rows.filter(
+      (r) =>
+        (!sheet || r.sheet === sheet) &&
+        (!term ||
+          r.address.toLowerCase().includes(term) ||
+          r.formula.toLowerCase().includes(term))
+    )
+  }, [sheet, search, rows])
+  function download() {
+    const csv = writeCsv(
+      [m.sheet, m.cell, m.formula, m.result],
+      matches.map((r) => [r.sheet, r.address, r.formula, r.result ?? ""]),
+      /^[\s\p{Cf}]*[=+@\-＝＋＠－]/u
+    )
+    const filename = fitDownloadName(
+      (name.replace(/\.xls[xm]$/i, "") || "excel") + "-formulas.csv"
+    )
+    downloadBlob(
+      new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }),
+      filename
+    )
+  }
+  return (
+    <section className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="font-medium" aria-live="polite">
+          {m.count} ·{" "}
+          <bdi dir="ltr">
+            {matches.length.toLocaleString(lang)} /{" "}
+            {rows.length.toLocaleString(lang)}
+          </bdi>
+        </h2>
+        <Button
+          className={button}
+          disabled={!matches.length}
+          onClick={download}
+        >
+          <Download />
+          {m.download}
+        </Button>
+      </div>
+      <div className="flex flex-col gap-3 sm:flex-row">
+        {sheets.length > 1 && (
+          <select
+            className="min-h-11 max-w-full min-w-0 rounded-md border border-input bg-background px-3 text-sm sm:max-w-2/5"
+            aria-label={m.sheet}
+            value={sheet}
+            onChange={(e) => {
+              setSheet(e.target.value)
+              setShown(batchSize)
+            }}
+          >
+            <option value="">{m.all}</option>
+            {sheets.map((s) => (
+              <option key={s} value={s}>
+                {s}
+              </option>
+            ))}
+          </select>
+        )}
+        <Input
+          type="search"
+          aria-label={m.search}
+          placeholder={m.search}
+          className="h-11 sm:flex-1"
+          value={search}
+          onChange={(e) => {
+            setSearch(e.target.value)
+            setShown(batchSize)
+          }}
+        />
+      </div>
+      {!matches.length ? (
+        <p role="status" className="text-sm text-muted-foreground">
+          {m.none}
+        </p>
+      ) : (
+        <ol className="divide-y">
+          {matches.slice(0, shown).map((r) => (
+            <li
+              key={r.sheet + "!" + r.address}
+              className="grid grid-cols-[1fr_auto] items-center gap-2 py-3 first:pt-0 last:pb-0"
+            >
+              <div className="grid min-w-0 gap-1 text-sm">
+                <div className="flex flex-wrap items-center gap-2 font-medium">
+                  <bdi>{r.sheet}</bdi>
+                  <code dir="ltr" className="rounded bg-muted px-2 py-0.5">
+                    {r.address}
+                  </code>
+                </div>
+                <code dir="ltr" className="whitespace-pre-wrap">
+                  {r.formula}
+                </code>
+                <p className="text-muted-foreground">
+                  {m.result} ·{" "}
+                  <bdi className="whitespace-pre-wrap">
+                    {r.result ?? m.missing}
+                  </bdi>
+                </p>
+              </div>
+              <ToolCopyButton
+                size="icon-sm"
+                className="size-11"
+                value={r.formula}
+                ariaLabel={m.copy + " " + r.sheet + "!" + r.address}
+                copyLabel={m.copy}
+                copiedLabel={m.copied}
+                failedLabel={m.copyFailed}
+              />
+            </li>
+          ))}
+        </ol>
+      )}
+      {shown < matches.length && (
+        <Button
+          variant="outline"
+          className={button}
+          onClick={() => setShown(shown + batchSize)}
+        >
+          {m.more}
+        </Button>
+      )}
+    </section>
+  )
+}

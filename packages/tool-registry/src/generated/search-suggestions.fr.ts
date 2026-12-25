@@ -1654,6 +1654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Extraire les formules Excel",
+    slug: "excel-formula-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Convertisseur Excel en OFX",
     slug: "excel-to-ofx-converter",
   },

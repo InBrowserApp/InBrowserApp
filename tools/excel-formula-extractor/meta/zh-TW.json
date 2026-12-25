@@ -1,0 +1,4 @@
+{
+  "name": "Excel 公式擷取器",
+  "description": "列出 Excel 工作表中的公式、儲存格位址和儲存的結果。在本機搜尋 XLSX 或 XLSM、複製公式或將相符項目下載為 CSV。"
+}

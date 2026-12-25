@@ -30362,6 +30362,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-formula-extractor",
+    language: "ar",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "de",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "en",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "es",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "fr",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "he",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "hi",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "id",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "it",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "ja",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "ko",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "ms",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "nl",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "no",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "pl",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "pt",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "ru",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "sv",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "th",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "tr",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "vi",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-formula-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-to-ofx-converter",
     language: "ar",
   },

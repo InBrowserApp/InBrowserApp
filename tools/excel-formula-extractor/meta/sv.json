@@ -1,0 +1,4 @@
+{
+  "name": "Hämta Excel-formler",
+  "description": "Lista formler i Excel-kalkylblad med celladresser och sparade resultat. Sök lokalt i XLSX eller XLSM och exportera CSV."
+}

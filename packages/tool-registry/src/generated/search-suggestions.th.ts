@@ -1654,6 +1654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือดึงสูตร Excel",
+    slug: "excel-formula-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "โปรแกรมแปลง Excel เป็น OFX",
     slug: "excel-to-ofx-converter",
   },

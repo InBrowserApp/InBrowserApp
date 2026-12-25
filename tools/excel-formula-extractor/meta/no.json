@@ -1,0 +1,4 @@
+{
+  "name": "Hent Excel-formler",
+  "description": "List formler i Excel-regneark med celleadresser og lagrede resultater. Søk lokalt i XLSX eller XLSM og eksporter CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Wyodrębnianie formuł Excel",
+  "description": "Wyświetl formuły w arkuszach Excel z adresami komórek i zapisanymi wynikami. Przeszukuj XLSX lub XLSM lokalnie i eksportuj CSV."
+}

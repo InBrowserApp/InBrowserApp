@@ -1,0 +1,4 @@
+{
+  "name": "Excel 公式提取器",
+  "description": "列出 Excel 工作表中的公式、单元格地址和保存的结果。本地搜索 XLSX 或 XLSM，复制公式或将匹配项下载为 CSV。"
+}

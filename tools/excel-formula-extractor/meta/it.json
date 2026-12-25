@@ -1,0 +1,4 @@
+{
+  "name": "Estrarre formule Excel",
+  "description": "Elenca le formule dei fogli Excel con indirizzi di cella e risultati salvati. Cerca localmente in XLSX o XLSM, copia una formula o scarica le corrispondenze in CSV."
+}

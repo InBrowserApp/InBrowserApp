@@ -44099,6 +44099,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "excel-formula-extractor",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "excel",
+      "extract formulas",
+      "xlsx",
+      "xlsm",
+      "formula audit",
+      "worksheets",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج صيغ Excel",
+        description:
+          "اعرض صيغ أوراق Excel مع عناوين الخلايا والنتائج المحفوظة. ابحث في XLSX أو XLSM محليًا وانسخ صيغة أو نزّل النتائج CSV.",
+      },
+      de: {
+        name: "Excel-Formeln auslesen",
+        description:
+          "Liste Formeln aus Excel-Arbeitsblättern mit Zelladressen und gespeicherten Ergebnissen auf. Durchsuche XLSX oder XLSM lokal und exportiere CSV.",
+      },
+      en: {
+        name: "Excel Formula Extractor",
+        description:
+          "List formulas across Excel worksheets with cell addresses and saved results. Search an XLSX or XLSM file locally, copy a formula or download matches as CSV.",
+      },
+      es: {
+        name: "Extraer fórmulas de Excel",
+        description:
+          "Enumera fórmulas de hojas de Excel con direcciones de celda y resultados guardados. Busca localmente en XLSX o XLSM, copia una fórmula o descarga coincidencias en CSV.",
+      },
+      fr: {
+        name: "Extraire les formules Excel",
+        description:
+          "Listez les formules des feuilles Excel avec adresses et résultats enregistrés. Recherchez localement dans un XLSX ou XLSM, copiez une formule ou téléchargez les résultats en CSV.",
+      },
+      he: {
+        name: "חילוץ נוסחאות Excel",
+        description:
+          "הציגו נוסחאות בגיליונות Excel עם כתובות תאים ותוצאות שמורות. חפשו בקובץ XLSX או XLSM מקומית והעתיקו או הורידו CSV.",
+      },
+      hi: {
+        name: "Excel फ़ॉर्मूला एक्सट्रैक्टर",
+        description:
+          "Excel वर्कशीट के फ़ॉर्मूला सेल पते और सहेजे परिणाम सहित देखें। XLSX या XLSM स्थानीय रूप से खोजें और फ़ॉर्मूला कॉपी या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Formula Excel",
+        description:
+          "Daftarkan formula di lembar kerja Excel beserta alamat sel dan hasil tersimpan. Cari file XLSX atau XLSM secara lokal, salin formula atau unduh CSV.",
+      },
+      it: {
+        name: "Estrarre formule Excel",
+        description:
+          "Elenca le formule dei fogli Excel con indirizzi di cella e risultati salvati. Cerca localmente in XLSX o XLSM, copia una formula o scarica le corrispondenze in CSV.",
+      },
+      ja: {
+        name: "Excel数式抽出ツール",
+        description:
+          "Excelワークシートの数式をセル番地と保存済みの結果付きで一覧表示。XLSXやXLSMをローカルで検索し、数式のコピーやCSV出力ができます。",
+      },
+      ko: {
+        name: "Excel 수식 추출기",
+        description:
+          "Excel 워크시트의 수식을 셀 주소와 저장된 결과와 함께 나열합니다. XLSX 또는 XLSM을 로컬에서 검색하고 수식을 복사하거나 일치 항목을 CSV로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Formula Excel",
+        description:
+          "Senaraikan formula dalam lembaran kerja Excel bersama alamat sel dan hasil tersimpan. Cari fail XLSX atau XLSM secara setempat, salin formula atau muat turun CSV.",
+      },
+      nl: {
+        name: "Excel-formules ophalen",
+        description:
+          "Bekijk formules in Excel-werkbladen met celadressen en opgeslagen resultaten. Doorzoek XLSX of XLSM lokaal en exporteer CSV.",
+      },
+      no: {
+        name: "Hent Excel-formler",
+        description:
+          "List formler i Excel-regneark med celleadresser og lagrede resultater. Søk lokalt i XLSX eller XLSM og eksporter CSV.",
+      },
+      pl: {
+        name: "Wyodrębnianie formuł Excel",
+        description:
+          "Wyświetl formuły w arkuszach Excel z adresami komórek i zapisanymi wynikami. Przeszukuj XLSX lub XLSM lokalnie i eksportuj CSV.",
+      },
+      pt: {
+        name: "Extrair fórmulas do Excel",
+        description:
+          "Liste fórmulas das planilhas Excel com endereços de células e resultados salvos. Pesquise localmente em XLSX ou XLSM, copie uma fórmula ou baixe os resultados em CSV.",
+      },
+      ru: {
+        name: "Извлечение формул Excel",
+        description:
+          "Просматривайте формулы листов Excel с адресами ячеек и сохранёнными результатами. Ищите в XLSX или XLSM локально и экспортируйте CSV.",
+      },
+      sv: {
+        name: "Hämta Excel-formler",
+        description:
+          "Lista formler i Excel-kalkylblad med celladresser och sparade resultat. Sök lokalt i XLSX eller XLSM och exportera CSV.",
+      },
+      th: {
+        name: "เครื่องมือดึงสูตร Excel",
+        description:
+          "แสดงสูตรจากเวิร์กชีต Excel พร้อมที่อยู่เซลล์และผลลัพธ์ที่บันทึก ค้นหาไฟล์ XLSX หรือ XLSM ในเครื่อง คัดลอกสูตรหรือดาวน์โหลดผลที่ตรงกันเป็น CSV",
+      },
+      tr: {
+        name: "Excel Formül Çıkarıcı",
+        description:
+          "Excel çalışma sayfalarındaki formülleri hücre adresleri ve kaydedilmiş sonuçlarla listeleyin. XLSX veya XLSM dosyasında yerel arama yapın, formül kopyalayın veya CSV indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất công thức Excel",
+        description:
+          "Liệt kê công thức trong các trang tính Excel kèm địa chỉ ô và kết quả đã lưu. Tìm trong tệp XLSX hoặc XLSM trên thiết bị, sao chép công thức hoặc tải kết quả thành CSV.",
+      },
+      "zh-CN": {
+        name: "Excel 公式提取器",
+        description:
+          "列出 Excel 工作表中的公式、单元格地址和保存的结果。本地搜索 XLSX 或 XLSM，复制公式或将匹配项下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "Excel 公式擷取器",
+        description:
+          "列出 Excel 工作表中的公式、儲存格位址和儲存的結果。在本機搜尋 XLSX 或 XLSM、複製公式或將相符項目下載為 CSV。",
+      },
+    },
+    relatedTools: [
+      "xlsx-viewer",
+      "compare-excel-workbooks",
+      "spreadsheet-data-export",
+    ],
+  },
+  {
     slug: "excel-to-ofx-converter",
     category: "spreadsheet",
     secondaryCategories: ["finance"],
@@ -197380,6 +197516,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fuel-cost-calculator",
       "fuel-economy-calculator",
       "unit-converter",
+    ],
+  },
+  "excel-formula-extractor": {
+    slug: "excel-formula-extractor",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "excel",
+      "extract formulas",
+      "xlsx",
+      "xlsm",
+      "formula audit",
+      "worksheets",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج صيغ Excel",
+        description:
+          "اعرض صيغ أوراق Excel مع عناوين الخلايا والنتائج المحفوظة. ابحث في XLSX أو XLSM محليًا وانسخ صيغة أو نزّل النتائج CSV.",
+      },
+      de: {
+        name: "Excel-Formeln auslesen",
+        description:
+          "Liste Formeln aus Excel-Arbeitsblättern mit Zelladressen und gespeicherten Ergebnissen auf. Durchsuche XLSX oder XLSM lokal und exportiere CSV.",
+      },
+      en: {
+        name: "Excel Formula Extractor",
+        description:
+          "List formulas across Excel worksheets with cell addresses and saved results. Search an XLSX or XLSM file locally, copy a formula or download matches as CSV.",
+      },
+      es: {
+        name: "Extraer fórmulas de Excel",
+        description:
+          "Enumera fórmulas de hojas de Excel con direcciones de celda y resultados guardados. Busca localmente en XLSX o XLSM, copia una fórmula o descarga coincidencias en CSV.",
+      },
+      fr: {
+        name: "Extraire les formules Excel",
+        description:
+          "Listez les formules des feuilles Excel avec adresses et résultats enregistrés. Recherchez localement dans un XLSX ou XLSM, copiez une formule ou téléchargez les résultats en CSV.",
+      },
+      he: {
+        name: "חילוץ נוסחאות Excel",
+        description:
+          "הציגו נוסחאות בגיליונות Excel עם כתובות תאים ותוצאות שמורות. חפשו בקובץ XLSX או XLSM מקומית והעתיקו או הורידו CSV.",
+      },
+      hi: {
+        name: "Excel फ़ॉर्मूला एक्सट्रैक्टर",
+        description:
+          "Excel वर्कशीट के फ़ॉर्मूला सेल पते और सहेजे परिणाम सहित देखें। XLSX या XLSM स्थानीय रूप से खोजें और फ़ॉर्मूला कॉपी या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Formula Excel",
+        description:
+          "Daftarkan formula di lembar kerja Excel beserta alamat sel dan hasil tersimpan. Cari file XLSX atau XLSM secara lokal, salin formula atau unduh CSV.",
+      },
+      it: {
+        name: "Estrarre formule Excel",
+        description:
+          "Elenca le formule dei fogli Excel con indirizzi di cella e risultati salvati. Cerca localmente in XLSX o XLSM, copia una formula o scarica le corrispondenze in CSV.",
+      },
+      ja: {
+        name: "Excel数式抽出ツール",
+        description:
+          "Excelワークシートの数式をセル番地と保存済みの結果付きで一覧表示。XLSXやXLSMをローカルで検索し、数式のコピーやCSV出力ができます。",
+      },
+      ko: {
+        name: "Excel 수식 추출기",
+        description:
+          "Excel 워크시트의 수식을 셀 주소와 저장된 결과와 함께 나열합니다. XLSX 또는 XLSM을 로컬에서 검색하고 수식을 복사하거나 일치 항목을 CSV로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Formula Excel",
+        description:
+          "Senaraikan formula dalam lembaran kerja Excel bersama alamat sel dan hasil tersimpan. Cari fail XLSX atau XLSM secara setempat, salin formula atau muat turun CSV.",
+      },
+      nl: {
+        name: "Excel-formules ophalen",
+        description:
+          "Bekijk formules in Excel-werkbladen met celadressen en opgeslagen resultaten. Doorzoek XLSX of XLSM lokaal en exporteer CSV.",
+      },
+      no: {
+        name: "Hent Excel-formler",
+        description:
+          "List formler i Excel-regneark med celleadresser og lagrede resultater. Søk lokalt i XLSX eller XLSM og eksporter CSV.",
+      },
+      pl: {
+        name: "Wyodrębnianie formuł Excel",
+        description:
+          "Wyświetl formuły w arkuszach Excel z adresami komórek i zapisanymi wynikami. Przeszukuj XLSX lub XLSM lokalnie i eksportuj CSV.",
+      },
+      pt: {
+        name: "Extrair fórmulas do Excel",
+        description:
+          "Liste fórmulas das planilhas Excel com endereços de células e resultados salvos. Pesquise localmente em XLSX ou XLSM, copie uma fórmula ou baixe os resultados em CSV.",
+      },
+      ru: {
+        name: "Извлечение формул Excel",
+        description:
+          "Просматривайте формулы листов Excel с адресами ячеек и сохранёнными результатами. Ищите в XLSX или XLSM локально и экспортируйте CSV.",
+      },
+      sv: {
+        name: "Hämta Excel-formler",
+        description:
+          "Lista formler i Excel-kalkylblad med celladresser och sparade resultat. Sök lokalt i XLSX eller XLSM och exportera CSV.",
+      },
+      th: {
+        name: "เครื่องมือดึงสูตร Excel",
+        description:
+          "แสดงสูตรจากเวิร์กชีต Excel พร้อมที่อยู่เซลล์และผลลัพธ์ที่บันทึก ค้นหาไฟล์ XLSX หรือ XLSM ในเครื่อง คัดลอกสูตรหรือดาวน์โหลดผลที่ตรงกันเป็น CSV",
+      },
+      tr: {
+        name: "Excel Formül Çıkarıcı",
+        description:
+          "Excel çalışma sayfalarındaki formülleri hücre adresleri ve kaydedilmiş sonuçlarla listeleyin. XLSX veya XLSM dosyasında yerel arama yapın, formül kopyalayın veya CSV indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất công thức Excel",
+        description:
+          "Liệt kê công thức trong các trang tính Excel kèm địa chỉ ô và kết quả đã lưu. Tìm trong tệp XLSX hoặc XLSM trên thiết bị, sao chép công thức hoặc tải kết quả thành CSV.",
+      },
+      "zh-CN": {
+        name: "Excel 公式提取器",
+        description:
+          "列出 Excel 工作表中的公式、单元格地址和保存的结果。本地搜索 XLSX 或 XLSM，复制公式或将匹配项下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "Excel 公式擷取器",
+        description:
+          "列出 Excel 工作表中的公式、儲存格位址和儲存的結果。在本機搜尋 XLSX 或 XLSM、複製公式或將相符項目下載為 CSV。",
+      },
+    },
+    relatedTools: [
+      "xlsx-viewer",
+      "compare-excel-workbooks",
+      "spreadsheet-data-export",
     ],
   },
   "excel-to-ofx-converter": {

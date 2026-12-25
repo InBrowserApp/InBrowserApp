@@ -1,0 +1,4 @@
+{
+  "name": "Pengekstrak Formula Excel",
+  "description": "Senaraikan formula dalam lembaran kerja Excel bersama alamat sel dan hasil tersimpan. Cari fail XLSX atau XLSM secara setempat, salin formula atau muat turun CSV."
+}

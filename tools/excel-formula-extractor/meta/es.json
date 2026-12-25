@@ -1,0 +1,4 @@
+{
+  "name": "Extraer fórmulas de Excel",
+  "description": "Enumera fórmulas de hojas de Excel con direcciones de celda y resultados guardados. Busca localmente en XLSX o XLSM, copia una fórmula o descarga coincidencias en CSV."
+}

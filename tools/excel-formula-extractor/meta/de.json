@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Formeln auslesen",
+  "description": "Liste Formeln aus Excel-Arbeitsblättern mit Zelladressen und gespeicherten Ergebnissen auf. Durchsuche XLSX oder XLSM lokal und exportiere CSV."
+}
