@@ -1278,6 +1278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "random",
+    name: "ऑनलाइन पासा फेंकें",
+    slug: "dice-roller",
+  },
+  {
     category: "image",
     name: "DICOM व्यूअर",
     slug: "dicom-viewer",

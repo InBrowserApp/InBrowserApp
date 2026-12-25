@@ -1,0 +1,15 @@
+{
+  "sides": "Die type",
+  "count": "Number of dice",
+  "modifier": "Modifier",
+  "roll": "Roll dice",
+  "latest": "Last roll",
+  "total": "Total",
+  "history": "Recent rolls",
+  "clear": "Clear history",
+  "copy": "Copy roll",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "invalid": "Enter a whole number from −999 to 999.",
+  "unavailable": "Couldn’t roll the dice. Try again in a browser with Web Crypto support."
+}

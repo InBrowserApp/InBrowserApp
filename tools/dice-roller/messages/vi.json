@@ -1,0 +1,15 @@
+{
+  "sides": "Loại xúc xắc",
+  "count": "Số viên",
+  "modifier": "Điểm điều chỉnh",
+  "roll": "Gieo xúc xắc",
+  "latest": "Lượt vừa gieo",
+  "total": "Tổng điểm",
+  "history": "Các lượt gần đây",
+  "clear": "Xóa lịch sử",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "invalid": "Nhập số nguyên từ −999 đến 999.",
+  "unavailable": "Không gieo được xúc xắc. Hãy thử lại trên trình duyệt hỗ trợ Web Crypto."
+}

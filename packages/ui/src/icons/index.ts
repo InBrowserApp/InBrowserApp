@@ -59,6 +59,7 @@ export {
   Coffee,
   Wheat,
   Coins,
+  Dices,
   CaseSensitive,
   Check,
   ChevronDown,

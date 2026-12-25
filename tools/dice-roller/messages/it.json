@@ -1,0 +1,15 @@
+{
+  "sides": "Tipo di dado",
+  "count": "Numero di dadi",
+  "modifier": "Modificatore",
+  "roll": "Lancia i dadi",
+  "latest": "Ultimo lancio",
+  "total": "Totale",
+  "history": "Lanci recenti",
+  "clear": "Cancella cronologia",
+  "copy": "Copia lancio",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "invalid": "Inserisci un numero intero tra −999 e 999.",
+  "unavailable": "Impossibile lanciare i dadi. Riprova con un browser che supporta Web Crypto."
+}

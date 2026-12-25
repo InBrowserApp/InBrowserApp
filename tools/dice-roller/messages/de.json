@@ -1,0 +1,15 @@
+{
+  "sides": "Würfeltyp",
+  "count": "Anzahl der Würfel",
+  "modifier": "Modifikator",
+  "roll": "Würfeln",
+  "latest": "Letzter Wurf",
+  "total": "Gesamtergebnis",
+  "history": "Letzte Würfe",
+  "clear": "Verlauf löschen",
+  "copy": "Wurf kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "invalid": "Gib eine ganze Zahl von −999 bis 999 ein.",
+  "unavailable": "Würfeln fehlgeschlagen. Versuche es mit einem Browser, der Web Crypto unterstützt."
+}

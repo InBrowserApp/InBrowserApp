@@ -1,0 +1,15 @@
+{
+  "sides": "Rodzaj kości",
+  "count": "Liczba kości",
+  "modifier": "Modyfikator",
+  "roll": "Rzuć kośćmi",
+  "latest": "Ostatni rzut",
+  "total": "Suma",
+  "history": "Ostatnie rzuty",
+  "clear": "Wyczyść historię",
+  "copy": "Kopiuj wynik rzutu",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "invalid": "Wpisz liczbę całkowitą od −999 do 999.",
+  "unavailable": "Nie udało się rzucić kośćmi. Spróbuj ponownie w przeglądarce obsługującej Web Crypto."
+}

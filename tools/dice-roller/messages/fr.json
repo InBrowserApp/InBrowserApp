@@ -1,0 +1,15 @@
+{
+  "sides": "Type de dé",
+  "count": "Nombre de dés",
+  "modifier": "Modificateur",
+  "roll": "Lancer les dés",
+  "latest": "Dernier lancer",
+  "total": "Total",
+  "history": "Derniers lancers",
+  "clear": "Effacer l’historique",
+  "copy": "Copier le lancer",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "invalid": "Saisissez un entier entre −999 et 999.",
+  "unavailable": "Impossible de lancer les dés. Réessayez avec un navigateur compatible avec Web Crypto."
+}

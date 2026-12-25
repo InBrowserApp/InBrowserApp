@@ -1,0 +1,15 @@
+{
+  "sides": "Jenis dadu",
+  "count": "Jumlah dadu",
+  "modifier": "Nilai pengubah",
+  "roll": "Lempar dadu",
+  "latest": "Hasil terakhir",
+  "total": "Total",
+  "history": "Riwayat lemparan",
+  "clear": "Hapus riwayat",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Masukkan bilangan bulat dari −999 hingga 999.",
+  "unavailable": "Dadu tidak dapat dilempar. Coba lagi di peramban yang mendukung Web Crypto."
+}

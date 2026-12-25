@@ -1,0 +1,15 @@
+{
+  "sides": "Tipo de dado",
+  "count": "Quantidade de dados",
+  "modifier": "Modificador",
+  "roll": "Rolar dados",
+  "latest": "Última rolagem",
+  "total": "Total",
+  "history": "Rolagens recentes",
+  "clear": "Limpar histórico",
+  "copy": "Copiar rolagem",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "invalid": "Digite um número inteiro entre −999 e 999.",
+  "unavailable": "Não foi possível rolar os dados. Tente novamente em um navegador compatível com Web Crypto."
+}

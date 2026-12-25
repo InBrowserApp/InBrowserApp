@@ -23462,6 +23462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dice-roller",
+    language: "ar",
+  },
+  {
+    slug: "dice-roller",
+    language: "de",
+  },
+  {
+    slug: "dice-roller",
+    language: "en",
+  },
+  {
+    slug: "dice-roller",
+    language: "es",
+  },
+  {
+    slug: "dice-roller",
+    language: "fr",
+  },
+  {
+    slug: "dice-roller",
+    language: "he",
+  },
+  {
+    slug: "dice-roller",
+    language: "hi",
+  },
+  {
+    slug: "dice-roller",
+    language: "id",
+  },
+  {
+    slug: "dice-roller",
+    language: "it",
+  },
+  {
+    slug: "dice-roller",
+    language: "ja",
+  },
+  {
+    slug: "dice-roller",
+    language: "ko",
+  },
+  {
+    slug: "dice-roller",
+    language: "ms",
+  },
+  {
+    slug: "dice-roller",
+    language: "nl",
+  },
+  {
+    slug: "dice-roller",
+    language: "no",
+  },
+  {
+    slug: "dice-roller",
+    language: "pl",
+  },
+  {
+    slug: "dice-roller",
+    language: "pt",
+  },
+  {
+    slug: "dice-roller",
+    language: "ru",
+  },
+  {
+    slug: "dice-roller",
+    language: "sv",
+  },
+  {
+    slug: "dice-roller",
+    language: "th",
+  },
+  {
+    slug: "dice-roller",
+    language: "tr",
+  },
+  {
+    slug: "dice-roller",
+    language: "vi",
+  },
+  {
+    slug: "dice-roller",
+    language: "zh-CN",
+  },
+  {
+    slug: "dice-roller",
+    language: "zh-TW",
+  },
+  {
     slug: "dicom-viewer",
     language: "ar",
   },

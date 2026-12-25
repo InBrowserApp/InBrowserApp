@@ -1,0 +1,15 @@
+{
+  "sides": "Zar türü",
+  "count": "Zar sayısı",
+  "modifier": "Değiştirici",
+  "roll": "Zar at",
+  "latest": "Son atış",
+  "total": "Toplam",
+  "history": "Son atışlar",
+  "clear": "Geçmişi temizle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "invalid": "−999 ile 999 arasında bir tam sayı girin.",
+  "unavailable": "Zar atılamadı. Web Crypto destekleyen bir tarayıcıda tekrar deneyin."
+}
