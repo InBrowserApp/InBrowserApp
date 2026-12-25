@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "גוונון תמונה בשחור־לבן",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "שינוי DPI של תמונות",
     slug: "image-dpi-changer",
   },

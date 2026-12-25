@@ -1,0 +1,4 @@
+{
+  "name": "Dithering di immagini in bianco e nero",
+  "description": "Trasforma una foto in punti bianchi e neri con la diffusione dell’errore Floyd–Steinberg. Regola l’intensità, esamina i pixel e scarica localmente un PNG alle dimensioni originali."
+}

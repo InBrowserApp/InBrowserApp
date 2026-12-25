@@ -1,0 +1,4 @@
+{
+  "name": "Tramado de imágenes en blanco y negro",
+  "description": "Convierte una foto en puntos blancos y negros con difusión de error Floyd–Steinberg. Ajusta la intensidad, examina los píxeles y descarga un PNG a tamaño original localmente."
+}

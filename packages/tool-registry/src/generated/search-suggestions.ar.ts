@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "تنقيط الصور بالأبيض والأسود",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "تغيير دقة طباعة الصور (DPI)",
     slug: "image-dpi-changer",
   },

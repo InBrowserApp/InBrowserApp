@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść tutaj nieruchomy obraz",
+  "privacy": "Obraz pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "sampleName": "Apollo 11",
+  "loading": "Odczytywanie obrazu…",
+  "failed": "Wybierz nieruchomy PNG, JPEG lub WebP do 12 megapikseli i 8192 pikseli na bok. Plik może mieć do 64 MiB.",
+  "amount": "Siła ditheringu",
+  "original": "Oryginał",
+  "actual": "Rzeczywisty rozmiar",
+  "fit": "Dopasuj do widoku",
+  "reset": "Resetuj",
+  "processing": "Przetwarzanie obrazu…",
+  "download": "Pobierz PNG",
+  "saving": "Przygotowywanie PNG…",
+  "saveError": "Nie udało się utworzyć obrazu. Spróbuj mniejszego pliku.",
+  "hint": "Wybierz 100%, aby zachować subtelne cieniowanie, lub 0%, aby zastosować prosty próg. Przezroczyste obszary staną się białe.",
+  "processed": "Po ditheringu"
+}

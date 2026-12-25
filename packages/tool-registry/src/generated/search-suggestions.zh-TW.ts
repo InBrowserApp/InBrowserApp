@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "黑白圖片抖色",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "圖片 DPI 修改",
     slug: "image-dpi-changer",
   },

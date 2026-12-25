@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "黑白点阵图生成器",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "图片 DPI 修改",
     slug: "image-dpi-changer",
   },

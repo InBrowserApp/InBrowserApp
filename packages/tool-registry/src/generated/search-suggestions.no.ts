@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Dithering av bilder i svart-hvitt",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Endre DPI for bilder",
     slug: "image-dpi-changer",
   },

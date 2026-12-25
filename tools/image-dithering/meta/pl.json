@@ -1,0 +1,4 @@
+{
+  "name": "Czarno-biały dithering obrazu",
+  "description": "Zamień zdjęcie w czarne i białe punkty metodą dyfuzji błędu Floyda–Steinberga. Dostosuj siłę, obejrzyj piksele i pobierz lokalnie PNG w pełnym rozmiarze."
+}

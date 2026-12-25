@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Schwarz-Weiß-Dithering für Bilder",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Bild-DPI ändern",
     slug: "image-dpi-changer",
   },

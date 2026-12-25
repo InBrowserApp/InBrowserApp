@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Dithering Imej Hitam Putih",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Tukar DPI Imej",
     slug: "image-dpi-changer",
   },

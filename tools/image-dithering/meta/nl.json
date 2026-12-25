@@ -1,0 +1,4 @@
+{
+  "name": "Zwart-witdithering voor afbeeldingen",
+  "description": "Zet een foto om in zwarte en witte punten met Floyd–Steinberg-foutdiffusie. Pas de sterkte aan, bekijk afzonderlijke pixels en download lokaal een PNG op originele grootte."
+}

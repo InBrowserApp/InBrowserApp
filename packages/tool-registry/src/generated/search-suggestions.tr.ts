@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Siyah Beyaz Dithering",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Görsel DPI Değiştirme",
     slug: "image-dpi-changer",
   },

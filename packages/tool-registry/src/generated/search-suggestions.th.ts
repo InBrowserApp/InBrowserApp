@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "การทำดิเทอริงภาพขาวดำ",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "เปลี่ยนค่า DPI ของรูปภาพ",
     slug: "image-dpi-changer",
   },

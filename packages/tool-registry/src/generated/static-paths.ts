@@ -44714,6 +44714,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-dithering",
+    language: "ar",
+  },
+  {
+    slug: "image-dithering",
+    language: "de",
+  },
+  {
+    slug: "image-dithering",
+    language: "en",
+  },
+  {
+    slug: "image-dithering",
+    language: "es",
+  },
+  {
+    slug: "image-dithering",
+    language: "fr",
+  },
+  {
+    slug: "image-dithering",
+    language: "he",
+  },
+  {
+    slug: "image-dithering",
+    language: "hi",
+  },
+  {
+    slug: "image-dithering",
+    language: "id",
+  },
+  {
+    slug: "image-dithering",
+    language: "it",
+  },
+  {
+    slug: "image-dithering",
+    language: "ja",
+  },
+  {
+    slug: "image-dithering",
+    language: "ko",
+  },
+  {
+    slug: "image-dithering",
+    language: "ms",
+  },
+  {
+    slug: "image-dithering",
+    language: "nl",
+  },
+  {
+    slug: "image-dithering",
+    language: "no",
+  },
+  {
+    slug: "image-dithering",
+    language: "pl",
+  },
+  {
+    slug: "image-dithering",
+    language: "pt",
+  },
+  {
+    slug: "image-dithering",
+    language: "ru",
+  },
+  {
+    slug: "image-dithering",
+    language: "sv",
+  },
+  {
+    slug: "image-dithering",
+    language: "th",
+  },
+  {
+    slug: "image-dithering",
+    language: "tr",
+  },
+  {
+    slug: "image-dithering",
+    language: "vi",
+  },
+  {
+    slug: "image-dithering",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-dithering",
+    language: "zh-TW",
+  },
+  {
     slug: "image-dpi-changer",
     language: "ar",
   },

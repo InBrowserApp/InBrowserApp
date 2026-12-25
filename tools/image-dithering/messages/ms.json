@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau letakkan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "sampleName": "Apollo 11",
+  "loading": "Membaca imej…",
+  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 12 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel. Fail boleh sehingga 64 MiB.",
+  "amount": "Kekuatan dithering",
+  "original": "Asal",
+  "actual": "Saiz sebenar",
+  "fit": "Muat dalam paparan",
+  "reset": "Tetapkan semula",
+  "processing": "Menerapkan dithering pada imej…",
+  "download": "Muat turun PNG",
+  "saving": "Menyediakan PNG…",
+  "saveError": "Imej tidak dapat dihasilkan. Cuba fail yang lebih kecil.",
+  "hint": "Gunakan 100% untuk lorekan halus atau 0% untuk ambang ringkas. Kawasan lutsinar menjadi putih.",
+  "processed": "Hasil dithering"
+}
