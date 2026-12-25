@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "sourcePreviewError": "Pelayar anda tidak dapat memainkan pratonton video asal ini. Anda masih boleh mengeksport MP4.",
+  "cancel": "Batal",
+  "failed": "MP4 tidak dapat dieksport. Cuba lagi atau pilih video lain.",
+  "ready": "MP4 sedia dimuat turun",
+  "preview": "Pratonton video yang dieksport",
+  "download": "Muat turun MP4",
+  "tooLarge": "Pilih video 100 MiB atau kurang.",
+  "previewError": "Muat turun MP4 untuk memainkannya dalam pemain video yang menyokong kodeknya.",
+  "limits": "Sehingga 100 MiB. MP4 mengekalkan trek audio pertama jika ada.",
+  "direction": "Arah terbalik",
+  "horizontal": "Terbalikkan secara mendatar",
+  "vertical": "Terbalikkan secara menegak",
+  "sourcePreview": "Pratonton pembalikan",
+  "time": "Masa pratonton",
+  "export": "Eksport MP4",
+  "working": "Mengeksport MP4…"
+}

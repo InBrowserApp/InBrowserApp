@@ -352,6 +352,7 @@
     "@tool/fits-viewer": "workspace:*",
     "@tool/flashcard-maker": "workspace:*",
     "@tool/flip-a-coin": "workspace:*",
+    "@tool/flip-video": "workspace:*",
     "@tool/floor-plan-measurement": "workspace:*",
     "@tool/flooring-calculator": "workspace:*",
     "@tool/floppy-disk-image-viewer": "workspace:*",

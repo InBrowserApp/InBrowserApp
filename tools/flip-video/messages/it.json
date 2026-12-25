@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli video",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video",
+  "privacy": "Il video rimane su questo dispositivo.",
+  "sourcePreviewError": "Il browser non può mostrare l’anteprima originale. Puoi comunque esportare un MP4.",
+  "cancel": "Annulla",
+  "failed": "Impossibile esportare l’MP4. Riprova o scegli un altro video.",
+  "ready": "MP4 pronto",
+  "preview": "Anteprima video esportato",
+  "download": "Scarica MP4",
+  "tooLarge": "Scegli un video di massimo 100 MiB.",
+  "previewError": "Scarica l’MP4 per riprodurlo con un lettore compatibile con il codec.",
+  "limits": "Fino a 100 MiB. L’MP4 conserva la prima traccia audio, se presente.",
+  "direction": "Direzione riflessione",
+  "horizontal": "Rifletti orizzontalmente",
+  "vertical": "Rifletti verticalmente",
+  "sourcePreview": "Anteprima riflessione",
+  "time": "Posizione anteprima",
+  "export": "Esporta MP4",
+  "working": "Esportazione MP4…"
+}

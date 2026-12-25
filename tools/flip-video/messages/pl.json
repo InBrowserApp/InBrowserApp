@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz film",
+  "changeFile": "Zmień film",
+  "dropHint": "lub upuść tutaj film",
+  "privacy": "Film pozostaje na tym urządzeniu.",
+  "sourcePreviewError": "Przeglądarka nie może wyświetlić podglądu źródła. Nadal możesz wyeksportować MP4.",
+  "cancel": "Anuluj",
+  "failed": "Nie udało się wyeksportować MP4. Spróbuj ponownie lub wybierz inny film.",
+  "ready": "MP4 gotowe",
+  "preview": "Podgląd wyeksportowanego filmu",
+  "download": "Pobierz MP4",
+  "tooLarge": "Wybierz film o rozmiarze do 100 MiB.",
+  "previewError": "Pobierz MP4 i odtwórz go w odtwarzaczu obsługującym jego kodek.",
+  "limits": "Do 100 MiB. MP4 zachowuje pierwszą ścieżkę dźwiękową, jeśli istnieje.",
+  "direction": "Kierunek odbicia",
+  "horizontal": "Odbicie poziome",
+  "vertical": "Odbicie pionowe",
+  "sourcePreview": "Podgląd odbicia",
+  "time": "Czas podglądu",
+  "export": "Eksportuj MP4",
+  "working": "Eksportowanie MP4…"
+}

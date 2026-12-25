@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片保留在此裝置上。",
+  "sourcePreviewError": "瀏覽器無法預覽原影片，但仍可匯出 MP4。",
+  "cancel": "取消",
+  "failed": "無法匯出 MP4，請重試或選擇其他影片。",
+  "ready": "MP4 已準備好",
+  "preview": "預覽匯出的影片",
+  "download": "下載 MP4",
+  "tooLarge": "請選擇不超過 100 MiB 的影片。",
+  "previewError": "請下載 MP4，並在支援其編解碼器的影片播放器中播放。",
+  "limits": "最大 100 MiB。MP4 保留第一個音軌（如有）。",
+  "direction": "翻轉方向",
+  "horizontal": "水平翻轉",
+  "vertical": "垂直翻轉",
+  "sourcePreview": "翻轉預覽",
+  "time": "預覽時間",
+  "export": "匯出 MP4",
+  "working": "正在匯出 MP4…"
+}

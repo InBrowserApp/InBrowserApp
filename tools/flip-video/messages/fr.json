@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir une vidéo",
+  "changeFile": "Changer de vidéo",
+  "dropHint": "ou déposez une vidéo ici",
+  "privacy": "Votre vidéo reste sur cet appareil.",
+  "sourcePreviewError": "Votre navigateur ne peut pas prévisualiser la source. Vous pouvez quand même exporter un MP4.",
+  "cancel": "Annuler",
+  "failed": "Impossible d’exporter le MP4. Réessayez ou choisissez une autre vidéo.",
+  "ready": "MP4 prêt",
+  "preview": "Prévisualiser la vidéo exportée",
+  "download": "Télécharger le MP4",
+  "tooLarge": "Choisissez une vidéo de 100 Mio maximum.",
+  "previewError": "Téléchargez le MP4 pour le lire dans un lecteur compatible avec son codec.",
+  "limits": "Jusqu’à 100 Mio. Le MP4 conserve la première piste audio, si elle existe.",
+  "direction": "Direction du retournement",
+  "horizontal": "Retournement horizontal",
+  "vertical": "Retournement vertical",
+  "sourcePreview": "Aperçu du retournement",
+  "time": "Position de l’aperçu",
+  "export": "Exporter en MP4",
+  "working": "Exportation du MP4…"
+}

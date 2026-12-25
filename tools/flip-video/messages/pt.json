@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Escolher vídeo",
+  "changeFile": "Trocar vídeo",
+  "dropHint": "ou solte um vídeo aqui",
+  "privacy": "Seu vídeo permanece neste dispositivo.",
+  "sourcePreviewError": "Seu navegador não consegue pré-visualizar o original. Você ainda pode exportar um MP4.",
+  "cancel": "Cancelar",
+  "failed": "Não foi possível exportar o MP4. Tente novamente ou escolha outro vídeo.",
+  "ready": "MP4 pronto",
+  "preview": "Prévia do vídeo exportado",
+  "download": "Baixar MP4",
+  "tooLarge": "Escolha um vídeo de até 100 MiB.",
+  "previewError": "Baixe o MP4 para reproduzi-lo em um player compatível com o codec.",
+  "limits": "Até 100 MiB. O MP4 mantém a primeira faixa de áudio, se houver.",
+  "direction": "Direção da inversão",
+  "horizontal": "Inverter na horizontal",
+  "vertical": "Inverter na vertical",
+  "sourcePreview": "Prévia da inversão",
+  "time": "Posição da prévia",
+  "export": "Exportar MP4",
+  "working": "Exportando MP4…"
+}

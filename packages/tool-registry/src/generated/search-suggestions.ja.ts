@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "動画を反転",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "平面図の尺度計測",
     slug: "floor-plan-measurement",

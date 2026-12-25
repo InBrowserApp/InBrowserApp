@@ -46031,6 +46031,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "flip-video",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "flip video",
+      "mirror video",
+      "horizontal flip",
+      "vertical flip",
+      "video flipper",
+      "mirror MP4",
+      "selfie video",
+    ],
+    locales: {
+      ar: {
+        name: "قلب الفيديو",
+        description:
+          "اعكس الفيديو أفقيًا أو اقلبه عموديًا، وعاين النتيجة ونزّل MP4 مع الصوت في متصفحك.",
+      },
+      de: {
+        name: "Video spiegeln",
+        description:
+          "Spiegle ein Video horizontal oder vertikal. Sieh die Vorschau und lade ein MP4 mit Ton herunter, ohne die Aufnahme hochzuladen.",
+      },
+      en: {
+        name: "Flip Video",
+        description:
+          "Mirror a video horizontally or flip it vertically. Preview the change and download an MP4 with audio, all in your browser without uploading the recording.",
+      },
+      es: {
+        name: "Voltear vídeo",
+        description:
+          "Refleja un vídeo horizontalmente o inviértelo verticalmente. Previsualiza y descarga un MP4 con audio en el navegador sin subir la grabación.",
+      },
+      fr: {
+        name: "Retourner une vidéo",
+        description:
+          "Retournez une vidéo horizontalement ou verticalement. Prévisualisez et téléchargez un MP4 avec audio dans votre navigateur sans envoyer l’enregistrement.",
+      },
+      he: {
+        name: "היפוך וידאו",
+        description:
+          "שקפו סרטון אופקית או הפכו אותו אנכית, צפו בתוצאה והורידו MP4 עם שמע בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो पलटें",
+        description:
+          "वीडियो क्षैतिज या लंबवत पलटें, बदलाव देखें और ब्राउज़र में ऑडियो सहित MP4 डाउनलोड करें।",
+      },
+      id: {
+        name: "Balik Video",
+        description:
+          "Cerminkan video secara horizontal atau balik vertikal. Pratinjau perubahan dan unduh MP4 dengan audio di browser.",
+      },
+      it: {
+        name: "Riflettere video",
+        description:
+          "Rifletti un video orizzontalmente o verticalmente. Visualizza e scarica un MP4 con audio nel browser senza caricare la registrazione.",
+      },
+      ja: {
+        name: "動画を反転",
+        description:
+          "動画を左右反転または上下反転し、プレビューして音声付きMP4をダウンロード。アップロードせずブラウザー内で処理します。",
+      },
+      ko: {
+        name: "동영상 뒤집기",
+        description:
+          "동영상을 좌우 또는 상하로 뒤집고 미리 본 뒤 오디오가 포함된 MP4를 다운로드하세요. 업로드 없이 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Terbalikkan Video",
+        description:
+          "Cerminkan video secara mendatar atau terbalikkan secara menegak. Pratonton perubahan dan muat turun MP4 dengan audio dalam pelayar.",
+      },
+      nl: {
+        name: "Video spiegelen",
+        description:
+          "Spiegel een video horizontaal of verticaal. Bekijk de wijziging en download een MP4 met geluid zonder de opname te uploaden.",
+      },
+      no: {
+        name: "Speil video",
+        description:
+          "Speil en video horisontalt eller vertikalt. Forhåndsvis endringen og last ned en MP4 med lyd uten å laste opp opptaket.",
+      },
+      pl: {
+        name: "Odbicie lustrzane wideo",
+        description:
+          "Odbij film poziomo lub pionowo. Zobacz podgląd i pobierz MP4 z dźwiękiem bez przesyłania nagrania.",
+      },
+      pt: {
+        name: "Inverter vídeo",
+        description:
+          "Espelhe um vídeo horizontalmente ou inverta-o verticalmente. Veja a prévia e baixe um MP4 com áudio no navegador sem enviar a gravação.",
+      },
+      ru: {
+        name: "Отразить видео",
+        description:
+          "Отразите видео по горизонтали или вертикали. Посмотрите результат и скачайте MP4 со звуком без загрузки записи.",
+      },
+      sv: {
+        name: "Spegla video",
+        description:
+          "Spegla en video horisontellt eller vertikalt. Förhandsgranska ändringen och ladda ner MP4 med ljud utan att ladda upp inspelningen.",
+      },
+      th: {
+        name: "พลิกวิดีโอ",
+        description:
+          "พลิกวิดีโอแนวนอนแบบกระจกหรือแนวตั้ง ดูตัวอย่างและดาวน์โหลด MP4 พร้อมเสียงในเบราว์เซอร์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Video Çevir",
+        description:
+          "Videoyu yatay veya dikey çevirin. Kaydı yüklemeden tarayıcınızda önizleyin ve sesli MP4 indirin.",
+      },
+      vi: {
+        name: "Lật video",
+        description:
+          "Lật video theo chiều ngang như gương hoặc theo chiều dọc. Xem trước và tải MP4 có âm thanh ngay trong trình duyệt mà không tải video lên.",
+      },
+      "zh-CN": {
+        name: "视频翻转",
+        description:
+          "水平镜像或垂直翻转视频，预览效果并下载带音频的 MP4。全程在浏览器中进行，无需上传。",
+      },
+      "zh-TW": {
+        name: "影片翻轉",
+        description:
+          "水平鏡像或垂直翻轉影片，預覽效果並下載含音訊的 MP4。全程在瀏覽器中進行，無須上傳。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: [
+      "video-cropper",
+      "video-reverser",
+      "video-trimmer",
+      "video-compressor",
+    ],
+  },
+  {
     slug: "floor-plan-measurement",
     category: "3d-cad",
     secondaryCategories: ["pdf", "diagram"],
@@ -194479,6 +194617,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "random-name-picker",
       "random-team-generator",
       "probability-distribution-calculator",
+    ],
+  },
+  "flip-video": {
+    slug: "flip-video",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "flip video",
+      "mirror video",
+      "horizontal flip",
+      "vertical flip",
+      "video flipper",
+      "mirror MP4",
+      "selfie video",
+    ],
+    locales: {
+      ar: {
+        name: "قلب الفيديو",
+        description:
+          "اعكس الفيديو أفقيًا أو اقلبه عموديًا، وعاين النتيجة ونزّل MP4 مع الصوت في متصفحك.",
+      },
+      de: {
+        name: "Video spiegeln",
+        description:
+          "Spiegle ein Video horizontal oder vertikal. Sieh die Vorschau und lade ein MP4 mit Ton herunter, ohne die Aufnahme hochzuladen.",
+      },
+      en: {
+        name: "Flip Video",
+        description:
+          "Mirror a video horizontally or flip it vertically. Preview the change and download an MP4 with audio, all in your browser without uploading the recording.",
+      },
+      es: {
+        name: "Voltear vídeo",
+        description:
+          "Refleja un vídeo horizontalmente o inviértelo verticalmente. Previsualiza y descarga un MP4 con audio en el navegador sin subir la grabación.",
+      },
+      fr: {
+        name: "Retourner une vidéo",
+        description:
+          "Retournez une vidéo horizontalement ou verticalement. Prévisualisez et téléchargez un MP4 avec audio dans votre navigateur sans envoyer l’enregistrement.",
+      },
+      he: {
+        name: "היפוך וידאו",
+        description:
+          "שקפו סרטון אופקית או הפכו אותו אנכית, צפו בתוצאה והורידו MP4 עם שמע בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो पलटें",
+        description:
+          "वीडियो क्षैतिज या लंबवत पलटें, बदलाव देखें और ब्राउज़र में ऑडियो सहित MP4 डाउनलोड करें।",
+      },
+      id: {
+        name: "Balik Video",
+        description:
+          "Cerminkan video secara horizontal atau balik vertikal. Pratinjau perubahan dan unduh MP4 dengan audio di browser.",
+      },
+      it: {
+        name: "Riflettere video",
+        description:
+          "Rifletti un video orizzontalmente o verticalmente. Visualizza e scarica un MP4 con audio nel browser senza caricare la registrazione.",
+      },
+      ja: {
+        name: "動画を反転",
+        description:
+          "動画を左右反転または上下反転し、プレビューして音声付きMP4をダウンロード。アップロードせずブラウザー内で処理します。",
+      },
+      ko: {
+        name: "동영상 뒤집기",
+        description:
+          "동영상을 좌우 또는 상하로 뒤집고 미리 본 뒤 오디오가 포함된 MP4를 다운로드하세요. 업로드 없이 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Terbalikkan Video",
+        description:
+          "Cerminkan video secara mendatar atau terbalikkan secara menegak. Pratonton perubahan dan muat turun MP4 dengan audio dalam pelayar.",
+      },
+      nl: {
+        name: "Video spiegelen",
+        description:
+          "Spiegel een video horizontaal of verticaal. Bekijk de wijziging en download een MP4 met geluid zonder de opname te uploaden.",
+      },
+      no: {
+        name: "Speil video",
+        description:
+          "Speil en video horisontalt eller vertikalt. Forhåndsvis endringen og last ned en MP4 med lyd uten å laste opp opptaket.",
+      },
+      pl: {
+        name: "Odbicie lustrzane wideo",
+        description:
+          "Odbij film poziomo lub pionowo. Zobacz podgląd i pobierz MP4 z dźwiękiem bez przesyłania nagrania.",
+      },
+      pt: {
+        name: "Inverter vídeo",
+        description:
+          "Espelhe um vídeo horizontalmente ou inverta-o verticalmente. Veja a prévia e baixe um MP4 com áudio no navegador sem enviar a gravação.",
+      },
+      ru: {
+        name: "Отразить видео",
+        description:
+          "Отразите видео по горизонтали или вертикали. Посмотрите результат и скачайте MP4 со звуком без загрузки записи.",
+      },
+      sv: {
+        name: "Spegla video",
+        description:
+          "Spegla en video horisontellt eller vertikalt. Förhandsgranska ändringen och ladda ner MP4 med ljud utan att ladda upp inspelningen.",
+      },
+      th: {
+        name: "พลิกวิดีโอ",
+        description:
+          "พลิกวิดีโอแนวนอนแบบกระจกหรือแนวตั้ง ดูตัวอย่างและดาวน์โหลด MP4 พร้อมเสียงในเบราว์เซอร์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Video Çevir",
+        description:
+          "Videoyu yatay veya dikey çevirin. Kaydı yüklemeden tarayıcınızda önizleyin ve sesli MP4 indirin.",
+      },
+      vi: {
+        name: "Lật video",
+        description:
+          "Lật video theo chiều ngang như gương hoặc theo chiều dọc. Xem trước và tải MP4 có âm thanh ngay trong trình duyệt mà không tải video lên.",
+      },
+      "zh-CN": {
+        name: "视频翻转",
+        description:
+          "水平镜像或垂直翻转视频，预览效果并下载带音频的 MP4。全程在浏览器中进行，无需上传。",
+      },
+      "zh-TW": {
+        name: "影片翻轉",
+        description:
+          "水平鏡像或垂直翻轉影片，預覽效果並下載含音訊的 MP4。全程在瀏覽器中進行，無須上傳。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: [
+      "video-cropper",
+      "video-reverser",
+      "video-trimmer",
+      "video-compressor",
     ],
   },
   "floor-plan-measurement": {

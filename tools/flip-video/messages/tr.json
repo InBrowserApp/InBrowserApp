@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Video seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya bir videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "sourcePreviewError": "Tarayıcınız kaynağı önizleyemiyor. Yine de MP4 dışa aktarabilirsiniz.",
+  "cancel": "İptal",
+  "failed": "MP4 dışa aktarılamadı. Tekrar deneyin veya başka bir video seçin.",
+  "ready": "MP4 hazır",
+  "preview": "Dışa aktarılan videoyu önizle",
+  "download": "MP4 indir",
+  "tooLarge": "En fazla 100 MiB boyutunda bir video seçin.",
+  "previewError": "MP4 dosyasını, kodeğini destekleyen bir oynatıcıda oynatmak için indirin.",
+  "limits": "En fazla 100 MiB. MP4, varsa ilk ses parçasını korur.",
+  "direction": "Çevirme yönü",
+  "horizontal": "Yatay çevir",
+  "vertical": "Dikey çevir",
+  "sourcePreview": "Çevirme önizlemesi",
+  "time": "Önizleme zamanı",
+  "export": "MP4 dışa aktar",
+  "working": "MP4 dışa aktarılıyor…"
+}

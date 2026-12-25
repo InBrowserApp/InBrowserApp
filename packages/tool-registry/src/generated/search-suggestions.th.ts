@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "พลิกวิดีโอ",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "วัดแปลนพื้นตามมาตราส่วน",
     slug: "floor-plan-measurement",
