@@ -1,0 +1,22 @@
+{
+  "chooseFile": "동영상 선택",
+  "changeFile": "동영상 변경",
+  "dropHint": "또는 여기에 동영상을 놓으세요",
+  "privacy": "동영상은 이 기기에 남습니다.",
+  "sourcePreviewError": "브라우저에서 원본을 미리 볼 수 없지만 MP4로 내보낼 수 있습니다.",
+  "cancel": "취소",
+  "failed": "MP4를 내보낼 수 없습니다. 다시 시도하거나 다른 동영상을 선택하세요.",
+  "ready": "MP4 준비 완료",
+  "preview": "내보낸 동영상 미리보기",
+  "download": "MP4 다운로드",
+  "tooLarge": "100 MiB 이하의 동영상을 선택하세요.",
+  "previewError": "MP4를 다운로드하여 해당 코덱을 지원하는 플레이어에서 재생하세요.",
+  "limits": "최대 100 MiB. 오디오가 있으면 첫 번째 트랙을 MP4에 유지합니다.",
+  "direction": "뒤집기 방향",
+  "horizontal": "좌우 뒤집기",
+  "vertical": "상하 뒤집기",
+  "sourcePreview": "뒤집기 미리보기",
+  "time": "미리보기 시간",
+  "export": "MP4 내보내기",
+  "working": "MP4 내보내는 중…"
+}

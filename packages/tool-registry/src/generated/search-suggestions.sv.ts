@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Spegla video",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Mätning på planritning",
     slug: "floor-plan-measurement",

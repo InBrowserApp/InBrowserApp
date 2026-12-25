@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择视频",
+  "changeFile": "更换视频",
+  "dropHint": "或将视频拖到这里",
+  "privacy": "视频保留在此设备上。",
+  "sourcePreviewError": "浏览器无法预览原视频，但仍可导出 MP4。",
+  "cancel": "取消",
+  "failed": "无法导出 MP4，请重试或选择其他视频。",
+  "ready": "MP4 已就绪",
+  "preview": "预览导出的视频",
+  "download": "下载 MP4",
+  "tooLarge": "请选择不超过 100 MiB 的视频。",
+  "previewError": "请下载 MP4，并在支持其编解码器的视频播放器中播放。",
+  "limits": "最大 100 MiB。MP4 保留第一个音轨（如有）。",
+  "direction": "翻转方向",
+  "horizontal": "水平翻转",
+  "vertical": "垂直翻转",
+  "sourcePreview": "翻转预览",
+  "time": "预览时间",
+  "export": "导出 MP4",
+  "working": "正在导出 MP4…"
+}

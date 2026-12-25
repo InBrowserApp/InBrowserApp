@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Odbicie lustrzane wideo",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Pomiary na rzucie kondygnacji",
     slug: "floor-plan-measurement",

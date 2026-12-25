@@ -31650,6 +31650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flip-video",
+    language: "ar",
+  },
+  {
+    slug: "flip-video",
+    language: "de",
+  },
+  {
+    slug: "flip-video",
+    language: "en",
+  },
+  {
+    slug: "flip-video",
+    language: "es",
+  },
+  {
+    slug: "flip-video",
+    language: "fr",
+  },
+  {
+    slug: "flip-video",
+    language: "he",
+  },
+  {
+    slug: "flip-video",
+    language: "hi",
+  },
+  {
+    slug: "flip-video",
+    language: "id",
+  },
+  {
+    slug: "flip-video",
+    language: "it",
+  },
+  {
+    slug: "flip-video",
+    language: "ja",
+  },
+  {
+    slug: "flip-video",
+    language: "ko",
+  },
+  {
+    slug: "flip-video",
+    language: "ms",
+  },
+  {
+    slug: "flip-video",
+    language: "nl",
+  },
+  {
+    slug: "flip-video",
+    language: "no",
+  },
+  {
+    slug: "flip-video",
+    language: "pl",
+  },
+  {
+    slug: "flip-video",
+    language: "pt",
+  },
+  {
+    slug: "flip-video",
+    language: "ru",
+  },
+  {
+    slug: "flip-video",
+    language: "sv",
+  },
+  {
+    slug: "flip-video",
+    language: "th",
+  },
+  {
+    slug: "flip-video",
+    language: "tr",
+  },
+  {
+    slug: "flip-video",
+    language: "vi",
+  },
+  {
+    slug: "flip-video",
+    language: "zh-CN",
+  },
+  {
+    slug: "flip-video",
+    language: "zh-TW",
+  },
+  {
     slug: "floor-plan-measurement",
     language: "ar",
   },
