@@ -1,0 +1,18 @@
+{
+  "readings": "Điều kiện thời tiết",
+  "air": "Nhiệt độ không khí",
+  "unit": "Đơn vị nhiệt độ",
+  "humidity": "Độ ẩm tương đối (%)",
+  "result": "Chỉ số nóng bức",
+  "difference": "Chênh lệch so với nhiệt độ không khí",
+  "note": "Giả định ở trong bóng râm và có gió nhẹ. Ánh nắng trực tiếp có thể khiến bạn cảm thấy nóng hơn.",
+  "empty": "Nhập nhiệt độ không khí và độ ẩm tương đối.",
+  "airError": "Nhập nhiệt độ từ 26 đến 44 °C (78.8 đến 111.2 °F).",
+  "humidityError": "Nhập độ ẩm tương đối từ 0 đến 100%.",
+  "extreme": "Nóng cực độ. Chỉ số nóng bức ước tính đạt hoặc vượt 130 °F (54.4 °C). Hãy kiểm tra cảnh báo nắng nóng tại địa phương.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

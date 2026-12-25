@@ -1,0 +1,18 @@
+{
+  "readings": "Weersomstandigheden",
+  "air": "Luchttemperatuur",
+  "unit": "Temperatuureenheid",
+  "humidity": "Relatieve luchtvochtigheid (%)",
+  "result": "Hitte-index",
+  "difference": "Verschil met luchttemperatuur",
+  "note": "Gaat uit van schaduw en weinig wind. Direct zonlicht kan warmer aanvoelen.",
+  "empty": "Voer de luchttemperatuur en relatieve luchtvochtigheid in.",
+  "airError": "Voer een temperatuur in van 26 tot 44 °C (78,8 tot 111,2 °F).",
+  "humidityError": "Voer een relatieve luchtvochtigheid in van 0 tot 100%.",
+  "extreme": "Extreme hitte. De geschatte hitte-index bereikt of overschrijdt 130 °F (54,4 °C). Raadpleeg lokale hittewaarschuwingen.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

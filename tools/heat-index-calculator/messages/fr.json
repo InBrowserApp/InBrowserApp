@@ -1,0 +1,18 @@
+{
+  "readings": "Conditions météorologiques",
+  "air": "Température de l’air",
+  "unit": "Unité de température",
+  "humidity": "Humidité relative (%)",
+  "result": "Indice de chaleur",
+  "difference": "Écart par rapport à la température de l’air",
+  "note": "Suppose de l’ombre et un vent léger. Le soleil direct peut accentuer la chaleur ressentie.",
+  "empty": "Saisissez la température de l’air et l’humidité relative.",
+  "airError": "Saisissez une température de 26 à 44 °C (78,8 à 111,2 °F).",
+  "humidityError": "Saisissez une humidité relative de 0 à 100 %.",
+  "extreme": "Chaleur extrême. L’indice de chaleur estimé atteint ou dépasse 130 °F (54,4 °C). Consultez les alertes locales.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

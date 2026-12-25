@@ -538,6 +538,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "hdr-image-viewer": () => import("@tool/hdr-image-viewer/page"),
   "heart-rate-zone-calculator": () =>
     import("@tool/heart-rate-zone-calculator/page"),
+  "heat-index-calculator": () => import("@tool/heat-index-calculator/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),
   "highwayhash-hash-text-or-file": () =>

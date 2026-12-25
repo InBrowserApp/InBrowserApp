@@ -1,0 +1,18 @@
+{
+  "readings": "Väderförhållanden",
+  "air": "Lufttemperatur",
+  "unit": "Temperaturenhet",
+  "humidity": "Relativ luftfuktighet (%)",
+  "result": "Värmeindex",
+  "difference": "Skillnad från lufttemperaturen",
+  "note": "Förutsätter skugga och svag vind. Direkt solljus kan kännas varmare.",
+  "empty": "Ange lufttemperatur och relativ luftfuktighet.",
+  "airError": "Ange en temperatur från 26 till 44 °C (78,8 till 111,2 °F).",
+  "humidityError": "Ange relativ luftfuktighet från 0 till 100 %.",
+  "extreme": "Extrem värme. Det uppskattade värmeindexet når eller överstiger 130 °F (54,4 °C). Kontrollera lokala värmevarningar.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

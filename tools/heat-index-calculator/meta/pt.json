@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do índice de calor",
+  "description": "Introduza a temperatura do ar e a humidade relativa para estimar o calor sentido à sombra. Veja o índice de calor em °C e °F e compare-o com a temperatura do ar."
+}

@@ -2163,6 +2163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heart-rate-zone-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Indeks Panas",
+    slug: "heat-index-calculator",
+  },
+  {
     category: "developer",
     name: "Editor Heksadesimal",
     slug: "hex-editor",

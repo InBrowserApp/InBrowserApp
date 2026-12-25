@@ -1,0 +1,4 @@
+{
+  "name": "Hitzeindex-Rechner",
+  "description": "Gib Lufttemperatur und relative Luftfeuchtigkeit ein, um die gefühlte Hitze im Schatten zu schätzen. Vergleiche den Hitzeindex in °C und °F mit der Lufttemperatur."
+}

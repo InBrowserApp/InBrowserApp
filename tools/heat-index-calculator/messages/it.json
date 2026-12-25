@@ -1,0 +1,18 @@
+{
+  "readings": "Condizioni meteorologiche",
+  "air": "Temperatura dell’aria",
+  "unit": "Unità di temperatura",
+  "humidity": "Umidità relativa (%)",
+  "result": "Indice di calore",
+  "difference": "Differenza rispetto alla temperatura dell’aria",
+  "note": "Presuppone ombra e vento leggero. Il sole diretto può aumentare il caldo percepito.",
+  "empty": "Inserisci temperatura dell’aria e umidità relativa.",
+  "airError": "Inserisci una temperatura da 26 a 44 °C (da 78,8 a 111,2 °F).",
+  "humidityError": "Inserisci un’umidità relativa da 0 a 100%.",
+  "extreme": "Caldo estremo. L’indice di calore stimato raggiunge o supera 130 °F (54,4 °C). Controlla le allerte locali.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

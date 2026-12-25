@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’indice de chaleur",
+  "description": "Saisissez la température de l’air et l’humidité relative pour estimer la chaleur ressentie à l’ombre. Consultez l’indice en °C et °F et comparez-le à la température de l’air."
+}

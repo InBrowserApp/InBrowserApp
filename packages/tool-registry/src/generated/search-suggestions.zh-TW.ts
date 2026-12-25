@@ -2163,6 +2163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heart-rate-zone-calculator",
   },
   {
+    category: "science",
+    name: "酷熱指數計算機",
+    slug: "heat-index-calculator",
+  },
+  {
     category: "developer",
     name: "十六進位編輯器",
     slug: "hex-editor",

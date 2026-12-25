@@ -439,6 +439,7 @@
     "@tool/hdf5-viewer": "workspace:*",
     "@tool/hdr-image-viewer": "workspace:*",
     "@tool/heart-rate-zone-calculator": "workspace:*",
+    "@tool/heat-index-calculator": "workspace:*",
     "@tool/hex-editor": "workspace:*",
     "@tool/hid-report-viewer": "workspace:*",
     "@tool/highwayhash-hash-text-or-file": "workspace:*",

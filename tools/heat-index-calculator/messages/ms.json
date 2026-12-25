@@ -1,0 +1,18 @@
+{
+  "readings": "Keadaan cuaca",
+  "air": "Suhu udara",
+  "unit": "Unit suhu",
+  "humidity": "Kelembapan relatif (%)",
+  "result": "Indeks haba",
+  "difference": "Perbezaan daripada suhu udara",
+  "note": "Mengandaikan tempat teduh dan angin perlahan. Cahaya matahari langsung boleh membuatkan keadaan terasa lebih panas.",
+  "empty": "Masukkan suhu udara dan kelembapan relatif.",
+  "airError": "Masukkan suhu dari 26 hingga 44 °C (78.8 hingga 111.2 °F).",
+  "humidityError": "Masukkan kelembapan relatif dari 0 hingga 100%.",
+  "extreme": "Panas melampau. Anggaran indeks haba mencapai atau melebihi 130 °F (54.4 °C). Semak amaran panas tempatan.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

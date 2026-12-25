@@ -1,0 +1,18 @@
+{
+  "readings": "Wetterbedingungen",
+  "air": "Lufttemperatur",
+  "unit": "Temperatureinheit",
+  "humidity": "Relative Luftfeuchtigkeit (%)",
+  "result": "Hitzeindex",
+  "difference": "Differenz zur Lufttemperatur",
+  "note": "Geht von Schatten und leichtem Wind aus. Direkte Sonne kann sich heißer anfühlen.",
+  "empty": "Gib Lufttemperatur und relative Luftfeuchtigkeit ein.",
+  "airError": "Gib eine Temperatur von 26 bis 44 °C (78,8 bis 111,2 °F) ein.",
+  "humidityError": "Gib eine relative Luftfeuchtigkeit von 0 bis 100 % ein.",
+  "extreme": "Extreme Hitze. Der geschätzte Hitzeindex erreicht oder überschreitet 130 °F (54,4 °C). Beachte örtliche Hitzewarnungen.",
+  "clear": "Zurücksetzen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

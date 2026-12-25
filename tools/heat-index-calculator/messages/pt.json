@@ -1,0 +1,18 @@
+{
+  "readings": "Condições meteorológicas",
+  "air": "Temperatura do ar",
+  "unit": "Unidade de temperatura",
+  "humidity": "Humidade relativa (%)",
+  "result": "Índice de calor",
+  "difference": "Diferença em relação à temperatura do ar",
+  "note": "Pressupõe sombra e vento fraco. O sol direto pode aumentar o calor sentido.",
+  "empty": "Introduza a temperatura do ar e a humidade relativa.",
+  "airError": "Introduza uma temperatura entre 26 e 44 °C (78,8 e 111,2 °F).",
+  "humidityError": "Introduza uma humidade relativa entre 0 e 100%.",
+  "extreme": "Calor extremo. O índice de calor estimado atinge ou ultrapassa 130 °F (54,4 °C). Consulte os alertas locais de calor.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

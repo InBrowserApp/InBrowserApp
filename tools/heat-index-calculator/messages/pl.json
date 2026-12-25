@@ -1,0 +1,18 @@
+{
+  "readings": "Warunki pogodowe",
+  "air": "Temperatura powietrza",
+  "unit": "Jednostka temperatury",
+  "humidity": "Wilgotność względna (%)",
+  "result": "Indeks ciepła",
+  "difference": "Różnica względem temperatury powietrza",
+  "note": "Zakłada cień i lekki wiatr. Bezpośrednie słońce może zwiększać odczuwalne ciepło.",
+  "empty": "Podaj temperaturę powietrza i wilgotność względną.",
+  "airError": "Podaj temperaturę od 26 do 44 °C (od 78.8 do 111.2 °F).",
+  "humidityError": "Podaj wilgotność względną od 0 do 100%.",
+  "extreme": "Ekstremalny upał. Szacowany indeks ciepła osiąga lub przekracza 130 °F (54.4 °C). Sprawdź lokalne ostrzeżenia przed upałem.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,18 @@
+{
+  "readings": "Værforhold",
+  "air": "Lufttemperatur",
+  "unit": "Temperaturenhet",
+  "humidity": "Relativ luftfuktighet (%)",
+  "result": "Varmeindeks",
+  "difference": "Forskjell fra lufttemperaturen",
+  "note": "Forutsetter skygge og svak vind. Direkte sol kan føles varmere.",
+  "empty": "Oppgi lufttemperatur og relativ luftfuktighet.",
+  "airError": "Oppgi en temperatur fra 26 til 44 °C (78,8 til 111,2 °F).",
+  "humidityError": "Oppgi relativ luftfuktighet fra 0 til 100 %.",
+  "extreme": "Ekstrem varme. Den beregnede varmeindeksen når eller overstiger 130 °F (54,4 °C). Sjekk lokale varmevarsler.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
