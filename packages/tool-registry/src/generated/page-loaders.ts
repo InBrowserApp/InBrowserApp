@@ -1126,6 +1126,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
   "roof-pitch-calculator": () => import("@tool/roof-pitch-calculator/page"),
   "room-layout-planner": () => import("@tool/room-layout-planner/page"),
+  "room-lighting-calculator": () =>
+    import("@tool/room-lighting-calculator/page"),
   "room-mode-calculator": () => import("@tool/room-mode-calculator/page"),
   "rot-cipher": () => import("@tool/rot-cipher/page"),
   "rotating-shift-schedule-generator": () =>

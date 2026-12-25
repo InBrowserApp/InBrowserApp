@@ -117732,6 +117732,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "room-lighting-calculator",
+    category: "science",
+    icon: "sun",
+    tags: [
+      "room lighting calculator",
+      "lumens per square foot",
+      "lux to lumens",
+      "lumens to lux",
+      "foot-candles",
+      "light fixtures",
+      "illuminance",
+      "LED lighting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إنارة الغرفة",
+        description:
+          "قدّر عدد وحدات الإنارة واللومن المطلوبين لغرفة بمستوى لوكس أو شمعة-قدم مستهدف، أو احسب متوسط الاستضاءة.",
+      },
+      de: {
+        name: "Raumbeleuchtung berechnen",
+        description:
+          "Schätze die Anzahl der Leuchten und Lumen für eine gewünschte Beleuchtungsstärke in Lux oder Foot-Candle.",
+      },
+      en: {
+        name: "Room Lighting Calculator",
+        description:
+          "Estimate how many lights and lumens a room needs for a target lux or foot-candle level. Check average illuminance from a known fixture count and room area.",
+      },
+      es: {
+        name: "Calculadora de iluminación de habitaciones",
+        description:
+          "Estima cuántas luminarias y lúmenes necesitas para una iluminancia objetivo en lux o pies-candela. Comprueba la iluminancia media según área y número de luminarias.",
+      },
+      fr: {
+        name: "Calcul de l’éclairage d’une pièce",
+        description:
+          "Estimez le nombre de luminaires et de lumens pour un éclairement cible en lux ou pieds-bougies. Vérifiez l’éclairement moyen selon la surface et le nombre de luminaires.",
+      },
+      he: {
+        name: "מחשבון תאורת חדר",
+        description:
+          "העריכו כמה גופי תאורה ולומנים נדרשים לחדר ברמת לוקס או פוט־קנדל רצויה, או חשבו הארה ממוצעת.",
+      },
+      hi: {
+        name: "कमरे की रोशनी कैलकुलेटर",
+        description:
+          "लक्षित लक्स या फुट-कैंडल के लिए कमरे में आवश्यक लाइट और लुमेन का अनुमान लगाएँ या औसत प्रदीपन जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Pencahayaan Ruangan",
+        description:
+          "Perkirakan jumlah lampu dan lumen untuk target lux atau foot-candle, atau hitung iluminansi rata-rata dari jumlah armatur dan luas.",
+      },
+      it: {
+        name: "Calcolo illuminazione di una stanza",
+        description:
+          "Stima apparecchi e lumen necessari per un illuminamento in lux o foot-candle. Controlla l’illuminamento medio in base ad area e numero di apparecchi.",
+      },
+      ja: {
+        name: "部屋の照明計算機",
+        description:
+          "目標照度（ルクスまたはフートキャンドル）に必要な照明器具数とルーメンを推定。器具数と面積から平均照度も確認できます。",
+      },
+      ko: {
+        name: "실내 조명 계산기",
+        description:
+          "목표 럭스 또는 풋캔들에 필요한 조명기구 수와 루멘을 추정합니다. 조명기구 수와 면적으로 평균 조도도 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pencahayaan Bilik",
+        description:
+          "Anggarkan bilangan lampu dan lumen bagi sasaran lux atau foot-candle, atau kira pencahayaan purata daripada bilangan kelengkapan dan luas.",
+      },
+      nl: {
+        name: "Kamerverlichting berekenen",
+        description:
+          "Schat hoeveel armaturen en lumen nodig zijn voor een gewenste verlichtingssterkte in lux of foot-candle.",
+      },
+      no: {
+        name: "Beregn rombelysning",
+        description:
+          "Anslå antall armaturer og lumen for ønsket belysningsstyrke i lux eller foot-candle.",
+      },
+      pl: {
+        name: "Kalkulator oświetlenia pokoju",
+        description:
+          "Oszacuj liczbę opraw i lumenów dla docelowego natężenia oświetlenia w luksach lub stopoświecach.",
+      },
+      pt: {
+        name: "Calculadora de iluminação de ambientes",
+        description:
+          "Estime luminárias e lúmens necessários para uma iluminância em lux ou pés-vela. Confira a iluminância média pela área e quantidade de luminárias.",
+      },
+      ru: {
+        name: "Калькулятор освещения комнаты",
+        description:
+          "Оцените число светильников и люменов для заданной освещённости в люксах или фут-канделах.",
+      },
+      sv: {
+        name: "Beräkna rumsbelysning",
+        description:
+          "Uppskatta antal armaturer och lumen för önskad belysningsstyrka i lux eller foot-candle.",
+      },
+      th: {
+        name: "เครื่องคำนวณแสงสว่างห้อง",
+        description:
+          "ประมาณจำนวนโคมและลูเมนที่ห้องต้องใช้ตามค่าเป้าหมายลักซ์หรือฟุตแคนเดิล หรือตรวจความส่องสว่างเฉลี่ยจากจำนวนโคมและพื้นที่",
+      },
+      tr: {
+        name: "Oda Aydınlatma Hesaplayıcı",
+        description:
+          "Hedef lüks veya foot-candle için gereken armatür ve lümenleri tahmin edin. Alan ve armatür sayısından ortalama aydınlanmayı kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính chiếu sáng phòng",
+        description:
+          "Ước tính số đèn và lumen cần cho phòng theo độ rọi lux hoặc foot-candle mục tiêu. Kiểm tra độ rọi trung bình từ số bộ đèn và diện tích đã biết.",
+      },
+      "zh-CN": {
+        name: "房间照明计算器",
+        description:
+          "根据目标勒克斯或英尺烛光估算房间所需灯具数和流明，或根据已知灯具数与面积计算平均照度。",
+      },
+      "zh-TW": {
+        name: "房間照明計算機",
+        description:
+          "根據目標勒克斯或呎燭光估算房間所需燈具數和流明，或根據已知燈具數與面積計算平均照度。",
+      },
+    },
+  },
+  {
     slug: "room-mode-calculator",
     category: "audio",
     secondaryCategories: ["science"],

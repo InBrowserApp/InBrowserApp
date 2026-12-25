@@ -4538,6 +4538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-layout-planner",
   },
   {
+    category: "science",
+    name: "Calcul de l’éclairage d’une pièce",
+    slug: "room-lighting-calculator",
+  },
+  {
     category: "audio",
     name: "Calculateur des modes propres d’une pièce",
     slug: "room-mode-calculator",

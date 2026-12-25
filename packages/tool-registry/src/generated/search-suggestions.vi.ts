@@ -4538,6 +4538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-layout-planner",
   },
   {
+    category: "science",
+    name: "Máy tính chiếu sáng phòng",
+    slug: "room-lighting-calculator",
+  },
+  {
     category: "audio",
     name: "Tính tần số cộng hưởng phòng",
     slug: "room-mode-calculator",

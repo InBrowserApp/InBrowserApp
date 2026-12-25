@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de l’éclairage d’une pièce",
+  "description": "Estimez le nombre de luminaires et de lumens pour un éclairement cible en lux ou pieds-bougies. Vérifiez l’éclairement moyen selon la surface et le nombre de luminaires."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo illuminazione di una stanza",
+  "description": "Stima apparecchi e lumen necessari per un illuminamento in lux o foot-candle. Controlla l’illuminamento medio in base ad area e numero di apparecchi."
+}
