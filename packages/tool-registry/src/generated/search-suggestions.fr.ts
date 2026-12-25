@@ -1064,6 +1064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculatrice CPC et CPA",
+    slug: "cpc-cpa-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur CPM",
     slug: "cpm-calculator",
   },

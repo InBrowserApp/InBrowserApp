@@ -1064,6 +1064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "CPC 및 CPA 계산기",
+    slug: "cpc-cpa-calculator",
+  },
+  {
+    category: "finance",
     name: "CPM 계산기",
     slug: "cpm-calculator",
   },

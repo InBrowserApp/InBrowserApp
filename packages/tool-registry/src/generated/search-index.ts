@@ -27638,6 +27638,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cpc-cpa-calculator",
+    category: "finance",
+    secondaryCategories: ["web"],
+    icon: "goal",
+    tags: [
+      "CPC calculator",
+      "CPA calculator",
+      "cost per click",
+      "cost per action",
+      "cost per acquisition",
+      "conversion rate",
+      "ad spend",
+      "campaign performance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة CPC وCPA",
+        description:
+          "احسب تكلفة النقرة والتكلفة لكل إجراء ومعدل الإحالة من الإنفاق والنقرات والإحالات، وقارن صفوف الحملات.",
+      },
+      de: {
+        name: "CPC- und CPA-Rechner",
+        description:
+          "Berechne Kosten pro Klick, Kosten pro Aktion und Conversion-Rate aus Werbeausgaben, Klicks und Conversions.",
+      },
+      en: {
+        name: "CPC and CPA Calculator",
+        description:
+          "Calculate cost per click, cost per action and conversion rate from ad spend, clicks and conversions. Paste campaign rows to get combined totals and compare costs.",
+      },
+      es: {
+        name: "Calculadora de CPC y CPA",
+        description:
+          "Calcula coste por clic, coste por acción y tasa de conversión a partir de gasto, clics y conversiones. Pega filas de campañas para comparar costes.",
+      },
+      fr: {
+        name: "Calculatrice CPC et CPA",
+        description:
+          "Calculez le coût par clic, le coût par action et le taux de conversion à partir des dépenses, clics et conversions. Collez des lignes de campagne pour comparer les coûts.",
+      },
+      he: {
+        name: "מחשבון CPC ו־CPA",
+        description:
+          "חשבו עלות לקליק, עלות לפעולה ושיעור המרה מהוצאות פרסום, קליקים והמרות והשוו קמפיינים.",
+      },
+      hi: {
+        name: "CPC और CPA कैलकुलेटर",
+        description:
+          "विज्ञापन खर्च, क्लिक और कन्वर्ज़न से प्रति क्लिक लागत, प्रति कार्रवाई लागत और कन्वर्ज़न दर निकालें तथा अभियानों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator CPC dan CPA",
+        description:
+          "Hitung biaya per klik, biaya per tindakan, dan rasio konversi dari belanja iklan, klik, dan konversi. Bandingkan kampanye.",
+      },
+      it: {
+        name: "Calcolatrice CPC e CPA",
+        description:
+          "Calcola costo per clic, costo per azione e tasso di conversione da spesa, clic e conversioni. Incolla righe di campagne per confrontare i costi.",
+      },
+      ja: {
+        name: "CPC・CPA計算機",
+        description:
+          "広告費、クリック数、コンバージョン数からクリック単価、アクション単価、コンバージョン率を計算。キャンペーン行を貼り付けて合計と費用を比較します。",
+      },
+      ko: {
+        name: "CPC 및 CPA 계산기",
+        description:
+          "광고비, 클릭 수, 전환 수로 클릭당 비용, 행동당 비용과 전환율을 계산합니다. 캠페인 행을 붙여 넣어 합계와 비용을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator CPC dan CPA",
+        description:
+          "Kira kos per klik, kos setiap tindakan dan kadar penukaran daripada perbelanjaan iklan, klik dan penukaran serta bandingkan kempen.",
+      },
+      nl: {
+        name: "CPC- en CPA-calculator",
+        description:
+          "Bereken kosten per klik, kosten per actie en conversiepercentage uit advertentie-uitgaven, klikken en conversies.",
+      },
+      no: {
+        name: "CPC- og CPA-kalkulator",
+        description:
+          "Beregn kostnad per klikk, kostnad per handling og konverteringsrate fra annonsekostnad, klikk og konverteringer.",
+      },
+      pl: {
+        name: "Kalkulator CPC i CPA",
+        description:
+          "Oblicz koszt kliknięcia, koszt działania i współczynnik konwersji z wydatków, kliknięć i konwersji.",
+      },
+      pt: {
+        name: "Calculadora de CPC e CPA",
+        description:
+          "Calcule custo por clique, custo por ação e taxa de conversão a partir de gastos, cliques e conversões. Cole linhas de campanhas para comparar custos.",
+      },
+      ru: {
+        name: "Калькулятор CPC и CPA",
+        description:
+          "Рассчитайте цену клика, стоимость действия и коэффициент конверсии по расходам, кликам и конверсиям.",
+      },
+      sv: {
+        name: "CPC- och CPA-kalkylator",
+        description:
+          "Beräkna kostnad per klick, kostnad per åtgärd och konverteringsgrad från annonskostnad, klick och konverteringar.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CPC และ CPA",
+        description:
+          "คำนวณต้นทุนต่อคลิก ต้นทุนต่อการกระทำ และอัตรา Conversion จากค่าโฆษณา จำนวนคลิกและ Conversion วางแถวแคมเปญเพื่อรวมและเปรียบเทียบต้นทุน",
+      },
+      tr: {
+        name: "CPC ve CPA Hesaplayıcı",
+        description:
+          "Reklam harcaması, tıklama ve dönüşümlerden tıklama ve işlem başına maliyeti ve dönüşüm oranını hesaplayın. Kampanya satırlarını yapıştırıp maliyetleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính CPC và CPA",
+        description:
+          "Tính chi phí mỗi lượt nhấp, chi phí mỗi hành động và tỷ lệ chuyển đổi từ chi tiêu quảng cáo, lượt nhấp và lượt chuyển đổi. Dán các dòng chiến dịch để tổng hợp và so sánh.",
+      },
+      "zh-CN": {
+        name: "CPC 和 CPA 计算器",
+        description:
+          "根据广告支出、点击次数和转化次数计算每次点击成本、每次行动成本和转化率。粘贴广告系列数据，汇总并比较成本。",
+      },
+      "zh-TW": {
+        name: "CPC 和 CPA 計算機",
+        description:
+          "根據廣告支出、點擊次數和轉換次數計算每次點擊成本、每次行動成本和轉換率。貼上廣告活動資料，彙總並比較成本。",
+      },
+    },
+  },
+  {
     slug: "cpm-calculator",
     category: "finance",
     icon: "eye",

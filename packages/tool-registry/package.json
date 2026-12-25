@@ -219,6 +219,7 @@
     "@tool/cookie-parser": "workspace:*",
     "@tool/coordinate-plane-generator": "workspace:*",
     "@tool/countdown-to-date": "workspace:*",
+    "@tool/cpc-cpa-calculator": "workspace:*",
     "@tool/cpm-calculator": "workspace:*",
     "@tool/crc-checksum-calculator": "workspace:*",
     "@tool/create-fillable-pdf": "workspace:*",
