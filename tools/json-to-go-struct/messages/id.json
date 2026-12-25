@@ -11,7 +11,7 @@
   "failed": "Gagal menyalin",
   "download": "Unduh .go",
   "empty": "Tempel JSON atau muat contoh untuk membuat kode Go.",
-  "invalid": "JSON tidak valid. Periksa sintaksnya.",
+  "invalid": "Periksa sintaks JSON dan hapus kunci duplikat.",
   "root": "Gunakan objek atau array JSON.",
   "badName": "Mulai dengan A–Z dan gunakan hingga 64 huruf ASCII, digit, atau garis bawah.",
   "limit": "Coba contoh lebih kecil. Batasnya 1 MiB, 32 tingkat, dan 2.000 bidang yang dihasilkan.",

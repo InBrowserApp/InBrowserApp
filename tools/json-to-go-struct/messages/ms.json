@@ -11,7 +11,7 @@
   "failed": "Gagal menyalin",
   "download": "Muat turun .go",
   "empty": "Tampal JSON atau muatkan contoh untuk menjana kod Go.",
-  "invalid": "JSON tidak sah. Semak sintaks.",
+  "invalid": "Semak sintaks JSON dan buang kunci pendua.",
   "root": "Gunakan objek atau tatasusunan JSON.",
   "badName": "Mulakan dengan A–Z dan gunakan sehingga 64 huruf ASCII, digit atau garis bawah.",
   "limit": "Cuba sampel lebih kecil. Hadnya 1 MiB, 32 aras dan 2,000 medan yang dijana.",

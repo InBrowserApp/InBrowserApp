@@ -11,7 +11,7 @@
   "failed": "Kopyalama başarısız",
   "download": ".go indir",
   "empty": "Go kodu oluşturmak için JSON yapıştırın veya örneği yükleyin.",
-  "invalid": "Geçersiz JSON. Sözdizimini kontrol edin.",
+  "invalid": "JSON sözdizimini kontrol edin ve yinelenen anahtarları kaldırın.",
   "root": "Bir JSON nesnesi veya dizisi kullanın.",
   "badName": "A–Z ile başlayın ve en fazla 64 ASCII harfi, rakam veya alt çizgi kullanın.",
   "limit": "Daha küçük örnek deneyin. Sınır 1 MiB, 32 düzey ve 2.000 oluşturulan alandır.",

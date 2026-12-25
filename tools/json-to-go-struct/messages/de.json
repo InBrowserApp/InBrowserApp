@@ -11,7 +11,7 @@
   "failed": "Kopieren fehlgeschlagen",
   "download": ".go herunterladen",
   "empty": "Füge JSON ein oder lade das Beispiel, um Go-Code zu erzeugen.",
-  "invalid": "Ungültiges JSON. Prüfe die Syntax.",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte Schlüssel.",
   "root": "Verwende ein JSON-Objekt oder Array.",
   "badName": "Beginne mit A–Z und verwende höchstens 64 ASCII-Buchstaben, Ziffern oder Unterstriche.",
   "limit": "Versuche ein kleineres Beispiel. Das Limit beträgt 1 MiB, 32 Ebenen und 2.000 erzeugte Felder.",

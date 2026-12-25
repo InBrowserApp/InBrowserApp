@@ -11,7 +11,7 @@
   "failed": "Kopiowanie nie powiodło się",
   "download": "Pobierz .go",
   "empty": "Wklej JSON lub wczytaj przykład, aby wygenerować kod Go.",
-  "invalid": "Nieprawidłowy JSON. Sprawdź składnię.",
+  "invalid": "Sprawdź składnię JSON i usuń powtarzające się klucze.",
   "root": "Użyj obiektu lub tablicy JSON.",
   "badName": "Zacznij od A–Z i użyj maksymalnie 64 liter ASCII, cyfr lub podkreśleń.",
   "limit": "Spróbuj mniejszego przykładu. Limit to 1 MiB, 32 poziomy i 2 000 wygenerowanych pól.",

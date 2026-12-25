@@ -11,7 +11,7 @@
   "failed": "复制失败",
   "download": "下载 .go",
   "empty": "粘贴 JSON 或加载示例以生成 Go 代码。",
-  "invalid": "JSON 无效，请检查语法。",
+  "invalid": "请检查 JSON 语法并删除重复键。",
   "root": "请使用 JSON 对象或数组。",
   "badName": "以 A–Z 开头，最多 64 个 ASCII 字母、数字或下划线。",
   "limit": "请尝试较小的示例。限制为 1 MiB、32 层和 2,000 个生成字段。",

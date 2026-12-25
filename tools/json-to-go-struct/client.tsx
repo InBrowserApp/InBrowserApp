@@ -1,4 +1,8 @@
-import { useRef, useId, useMemo, useState, type ChangeEvent } from "react"
+import { useRef, useId, useMemo, useState } from "react"
+import {
+  ToolOpenTextFile,
+  useTextFileImport,
+} from "@workspace/ui/components/tool/tool-open-text-file"
 import hljs from "highlight.js/lib/core"
 import go from "highlight.js/lib/languages/go"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -6,7 +10,7 @@ import { DocumentDownload } from "@workspace/ui/components/tool/document-downloa
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { Download, Eraser, FileJson2, FileText } from "@workspace/ui/icons"
+import { Download, Eraser, FileJson2 } from "@workspace/ui/icons"
 import { generate, maxBytes } from "./core/generate"
 import type english from "./messages/en.json"
 import "./highlight.css"
@@ -32,17 +36,22 @@ const actions = "flex flex-wrap items-center justify-between gap-2"
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
 export default function JsonToGo({ messages: m }: { messages: Messages }) {
   const id = useId()
-  const picker = useRef<HTMLInputElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
-  const revision = useRef(0)
+  const importer = useTextFileImport(async (file) =>
+    new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
+  )
   const [text, setText] = useState("")
   const [name, setName] = useState("Response")
-  const [issue, setIssue] = useState<"limit" | "read">()
+  const [issue, setIssue] = useState<"limit" | "read" | "pending">()
   const result = useMemo(() => generate(text, name), [text, name])
-  const output = "code" in result ? result : undefined
+  const output = !issue && "code" in result ? result : undefined
   const error =
-    issue ??
-    ("error" in result && result.error !== "empty" ? result.error : undefined)
+    issue === "pending"
+      ? undefined
+      : (issue ??
+        ("error" in result && result.error !== "empty"
+          ? result.error
+          : undefined))
   const code = output?.code ?? ""
   const file = useMemo(
     () =>
@@ -54,25 +63,18 @@ export default function JsonToGo({ messages: m }: { messages: Messages }) {
     [code]
   )
   function change(value: string) {
-    revision.current++
+    importer.cancel()
     setIssue(undefined)
     setText(value)
   }
-  async function open(event: ChangeEvent<HTMLInputElement>) {
-    const file = event.currentTarget.files?.[0]
-    event.currentTarget.value = ""
-    if (!file) return
-    const current = ++revision.current
+  function open(file: File) {
     if (file.size > maxBytes) {
+      importer.cancel()
       setIssue("limit")
       return
     }
-    try {
-      const value = await file.text()
-      if (revision.current === current) change(value)
-    } catch {
-      if (revision.current === current) setIssue("read")
-    }
+    setIssue("pending")
+    void importer.read(file, change, () => setIssue("read"))
   }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
@@ -81,21 +83,11 @@ export default function JsonToGo({ messages: m }: { messages: Messages }) {
           <label htmlFor={id} className="font-medium">
             {m.input}
           </label>
-          <Button
-            variant="outline"
-            size="sm"
-            className={button}
-            onClick={() => picker.current?.click()}
-          >
-            <FileText />
-            {m.open}
-          </Button>
-          <input
-            type="file"
-            hidden
-            ref={picker}
+          <ToolOpenTextFile
             accept=".json,application/json"
-            onChange={(e) => void open(e)}
+            label={m.open}
+            onFile={open}
+            size="sm"
           />
         </div>
         <Textarea
@@ -174,7 +166,7 @@ export default function JsonToGo({ messages: m }: { messages: Messages }) {
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keyboard scrolling for generated source.
             tabIndex={0}
             aria-label={m.output}
-            className="json-go-code h-64 overflow-auto rounded-lg border bg-background p-3 text-left font-mono text-sm whitespace-pre-wrap [tab-size:4] lg:h-80 lg:whitespace-pre"
+            className="json-go-code h-64 overflow-auto rounded-lg border bg-background p-3 text-left font-mono text-xs whitespace-pre [tab-size:2] sm:text-sm sm:[tab-size:4] lg:h-80"
           >
             <code dangerouslySetInnerHTML={{ __html: highlighted }} />
           </pre>

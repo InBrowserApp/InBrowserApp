@@ -35,7 +35,7 @@ it("keeps original tags and uniquely names exported fields", () => {
   for (const fragment of [
     "UserID bool",
     "UserID2 bool",
-    "Field1foo string",
+    "Field1Foo string",
     'Field string `json:"名字"`',
     "Name any",
     "Items []any",
@@ -112,21 +112,48 @@ it("edits a sample and clears stale downloads on invalid input", async () => {
 })
 it("loads files, reports errors and ignores outdated reads", async () => {
   const { file, text } = setup()
+  click(m.sample)
+  screen.getByRole("link")
   click(m.open)
   file({ size: maxBytes + 1 })
   screen.getByText(m.limit)
+  expect(screen.queryByRole("link")).toBeNull()
   file({
     size: 1,
-    text: async () => {
+    arrayBuffer: async () => {
       throw Error()
     },
   })
   await screen.findByText(m.read)
-  file({ size: 5, text: async () => '{"a,b":1}' })
+  file({
+    size: 5,
+    arrayBuffer: async () => new TextEncoder().encode('{"a,b":1}').buffer,
+  })
   await screen.findByText(m.fallback)
   await act(async () => {
-    file({ size: 1, text: async () => "1" })
+    file({ size: 1, arrayBuffer: async () => new ArrayBuffer(1) })
     fireEvent.change(text, { target: { value: "{" } })
   })
   screen.getByText(m.invalid)
+})
+
+it("rejects duplicate decoded names and excessive depth even in unknown shapes", () => {
+  expect(generate('{"id":1,"\\u0069d":"x"}', "Data")).toEqual({
+    error: "invalid",
+  })
+  const nested = "[".repeat(32) + "]".repeat(32)
+  for (const input of ["[0," + nested + "]", '{"a,b":' + nested + "}"]) {
+    expect(generate(input, "Data")).toEqual({ error: "limit" })
+  }
+  const wide = Object.fromEntries(
+    Array.from({ length: 2001 }, (_, i) => [i, i])
+  )
+  expect(generate(JSON.stringify([{ wide }]), "Data")).toEqual({
+    error: "limit",
+  })
+})
+it("avoids suffix collisions with existing names", () => {
+  const { code } = model({ id: 1, ID: 2, ID2: 3, id_: 4 })
+  for (const name of ["ID", "ID2", "ID22", "ID3"])
+    expect(code).toContain("\t" + name + " json.Number")
 })

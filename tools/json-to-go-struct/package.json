@@ -10,6 +10,7 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
+    "jsonc-parser": "catalog:",
     "highlight.js": "catalog:"
   },
   "peerDependencies": {

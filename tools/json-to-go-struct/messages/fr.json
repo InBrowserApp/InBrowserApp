@@ -11,7 +11,7 @@
   "failed": "Échec de la copie",
   "download": "Télécharger .go",
   "empty": "Collez du JSON ou chargez l’exemple pour générer du code Go.",
-  "invalid": "JSON invalide. Vérifiez la syntaxe.",
+  "invalid": "Vérifiez la syntaxe JSON et supprimez les clés en double.",
   "root": "Utilisez un objet ou tableau JSON.",
   "badName": "Commencez par A–Z et utilisez au maximum 64 lettres ASCII, chiffres ou tirets bas.",
   "limit": "Essayez un échantillon plus petit. Limite : 1 Mio, 32 niveaux et 2 000 champs générés.",
