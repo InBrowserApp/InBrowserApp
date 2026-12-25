@@ -45,6 +45,15 @@ test("moves partial words to the next part without trimming whitespace", () => {
     { text: "\t", size: 1 },
   ])
 })
+test("keeps words intact when the following space exceeds the limit", () => {
+  for (const unit of ["visible", "utf16"] as const) {
+    expect(splitText("I saw birds", "5", unit, true)).toEqual([
+      { text: "I ", size: 2 },
+      { text: "saw ", size: 4 },
+      { text: "birds", size: 5 },
+    ])
+  }
+})
 test("validates limits without silently truncating text", () => {
   for (const n of ["0", "1.1", "200001", "1e3", ""])
     expect(splitText("a", n, "visible", true)).toBe("invalid")
@@ -73,7 +82,7 @@ test("navigates and copies just the active part, then resets on edits", async ()
   screen.getByDisplayValue("one t")
   fill(m.unit, "utf16")
   fill(m.limit, "0")
-  screen.getByRole("alert")
+  screen.getByRole("textbox", { name: m.limit, description: m.invalid })
   click(m.clear)
   click(m.example)
   expect(document.activeElement).toBe(screen.getByLabelText(m.source))

@@ -31,9 +31,8 @@ export function splitText(
     if (length > limit) return "tooSmall"
     const space = /^\s/u.test(segment)
     if (size + length > limit) {
-      // Keep whitespace with the preceding word, and carry the unfinished word forward.
-      const rewind =
-        words && gap > start && !space && size - gapSize + length <= limit
+      // Keep whitespace with the preceding word, and carry the last word forward.
+      const rewind = words && gap > start && size - gapSize + length <= limit
       const stop = rewind ? gap : index
       const used = rewind ? gapSize : size
       parts.push({ text: text.slice(start, stop), size: used })

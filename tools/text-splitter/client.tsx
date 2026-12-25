@@ -118,6 +118,7 @@ export default function TextSplitter({
               className="h-11 font-normal md:text-base"
               value={limit}
               aria-invalid={result === "invalid"}
+              aria-describedby={result === "invalid" ? id + "error" : undefined}
               onChange={(e) => {
                 reset()
                 setLimit(e.target.value)
@@ -152,7 +153,11 @@ export default function TextSplitter({
           {m.words}
         </label>
         {typeof result === "string" && (
-          <p role="alert" className="text-sm text-destructive">
+          <p
+            id={id + "error"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
             {m[result]}
           </p>
         )}
