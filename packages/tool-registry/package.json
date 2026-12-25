@@ -134,6 +134,7 @@
     "@tool/burn-subtitles-into-video": "workspace:*",
     "@tool/business-card-maker": "workspace:*",
     "@tool/business-days-calculator": "workspace:*",
+    "@tool/business-hours-calculator": "workspace:*",
     "@tool/bvh-viewer": "workspace:*",
     "@tool/cad-measurement": "workspace:*",
     "@tool/cagr-calculator": "workspace:*",

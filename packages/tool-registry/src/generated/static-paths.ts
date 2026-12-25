@@ -11686,6 +11686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "business-hours-calculator",
+    language: "ar",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "de",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "en",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "es",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "fr",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "he",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "hi",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "id",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "it",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "ja",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "ko",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "ms",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "nl",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "no",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "pl",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "pt",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "ru",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "sv",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "th",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "tr",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "vi",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "business-hours-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bvh-viewer",
     language: "ar",
   },

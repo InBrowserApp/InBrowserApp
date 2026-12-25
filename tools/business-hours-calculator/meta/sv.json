@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna arbetstid mellan datum",
+  "description": "Räkna arbetstimmar mellan två datum eller lägg till arbetstimmar för att hitta en tidsfrist. Ange arbetsdagar, öppettider, rast och helgdagar."
+}

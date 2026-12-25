@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "time",
+    name: "Рабочие часы между датами",
+    slug: "business-hours-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Просмотр BVH",
     slug: "bvh-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de horas laborables",
+  "description": "Cuenta las horas laborables entre dos fechas o añade horas para hallar una fecha límite. Configura días, horario, pausa y festivos."
+}

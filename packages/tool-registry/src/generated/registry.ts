@@ -17020,6 +17020,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["date-age-calculator", "random-date-generator"],
   },
   {
+    slug: "business-hours-calculator",
+    category: "time",
+    icon: "calendar-clock",
+    tags: [
+      "business hours calculator",
+      "working hours between dates",
+      "office hours",
+      "SLA deadline",
+      "add business hours",
+      "working days",
+      "response time",
+      "holidays",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ساعات العمل بين تاريخين",
+        description:
+          "احسب ساعات العمل بين تاريخين أو أضف ساعات لإيجاد موعد نهائي مع تحديد أيام العمل والاستراحة والعطلات.",
+      },
+      de: {
+        name: "Geschäftsstunden-Rechner",
+        description:
+          "Zähle Arbeitsstunden zwischen zwei Terminen oder addiere Geschäftsstunden für eine Frist. Lege Arbeitstage, Öffnungszeiten, Pause und Feiertage fest.",
+      },
+      en: {
+        name: "Business Hours Calculator",
+        description:
+          "Count working hours between two dates or add business hours to find a deadline. Set your workweek, opening hours, lunch break and holidays.",
+      },
+      es: {
+        name: "Calculadora de horas laborables",
+        description:
+          "Cuenta las horas laborables entre dos fechas o añade horas para hallar una fecha límite. Configura días, horario, pausa y festivos.",
+      },
+      fr: {
+        name: "Calculatrice d’heures ouvrées",
+        description:
+          "Comptez les heures ouvrées entre deux dates ou ajoutez-en pour trouver une échéance. Réglez les jours, horaires, pause et jours fériés.",
+      },
+      he: {
+        name: "מחשבון שעות פעילות",
+        description:
+          "חשבו שעות עבודה בין תאריכים או הוסיפו שעות למציאת מועד אחרון, עם ימי עבודה, הפסקה וחגים.",
+      },
+      hi: {
+        name: "दो तारीखों के बीच कार्य घंटों की गणना",
+        description:
+          "दो तारीखों के बीच कार्य घंटे गिनें या समय सीमा के लिए कार्य घंटे जोड़ें। कार्य सप्ताह, अवकाश और छुट्टियाँ तय करें।",
+      },
+      id: {
+        name: "Kalkulator Jam Kerja Antar Tanggal",
+        description:
+          "Hitung jam kerja antara dua tanggal atau tambahkan jam kerja untuk mencari tenggat. Atur hari kerja, istirahat, dan hari libur.",
+      },
+      it: {
+        name: "Calcolatrice ore lavorative",
+        description:
+          "Conta le ore lavorative tra due date o aggiungile per trovare una scadenza. Imposta giorni, orari, pausa e festività.",
+      },
+      ja: {
+        name: "営業時間計算機",
+        description:
+          "2つの日時の間の営業時間を数えるか、営業時間を加えて期限を求めます。営業曜日、営業時間、昼休み、休日を設定できます。",
+      },
+      ko: {
+        name: "영업시간 계산기",
+        description:
+          "두 날짜 사이의 업무 시간을 계산하거나 영업시간을 더해 마감 시각을 구합니다. 근무 요일, 영업시간, 점심시간과 휴일을 설정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Perniagaan",
+        description:
+          "Kira waktu bekerja antara dua tarikh atau tambah waktu bekerja untuk mencari tarikh akhir. Tetapkan jadual, rehat dan cuti.",
+      },
+      nl: {
+        name: "Bereken kantooruren",
+        description:
+          "Tel werkuren tussen twee datums of tel kantooruren op voor een deadline. Stel werkdagen, openingstijden, pauze en feestdagen in.",
+      },
+      no: {
+        name: "Beregn åpningstimer",
+        description:
+          "Tell arbeidstimer mellom to datoer eller legg til arbeidstimer for å finne en frist. Angi arbeidsdager, åpningstider, pause og helligdager.",
+      },
+      pl: {
+        name: "Kalkulator godzin pracy między datami",
+        description:
+          "Policz godziny pracy między datami lub dodaj godziny robocze, aby znaleźć termin. Ustaw dni pracy, godziny otwarcia, przerwę i święta.",
+      },
+      pt: {
+        name: "Calculadora de horas úteis",
+        description:
+          "Conte horas úteis entre duas datas ou adicione horas para encontrar um prazo. Defina dias, horários, pausa e feriados.",
+      },
+      ru: {
+        name: "Рабочие часы между датами",
+        description:
+          "Посчитайте рабочие часы между датами или добавьте их для расчёта срока. Настройте рабочие дни, часы работы, перерыв и праздники.",
+      },
+      sv: {
+        name: "Beräkna arbetstid mellan datum",
+        description:
+          "Räkna arbetstimmar mellan två datum eller lägg till arbetstimmar för att hitta en tidsfrist. Ange arbetsdagar, öppettider, rast och helgdagar.",
+      },
+      th: {
+        name: "เครื่องคำนวณชั่วโมงทำการ",
+        description:
+          "นับชั่วโมงทำงานระหว่างสองวันที่หรือเพิ่มชั่วโมงทำการเพื่อหากำหนดเวลา ตั้งวันทำงาน เวลาเปิดปิด ช่วงพักกลางวัน และวันหยุด",
+      },
+      tr: {
+        name: "İş Saati Hesaplayıcı",
+        description:
+          "İki tarih arasındaki iş saatlerini sayın veya son tarihi bulmak için iş saati ekleyin. Çalışma günlerini, saatleri, molayı ve tatilleri ayarlayın.",
+      },
+      vi: {
+        name: "Tính giờ làm việc giữa hai ngày",
+        description:
+          "Tính số giờ làm việc giữa hai thời điểm hoặc cộng giờ làm việc để tìm hạn chót. Đặt tuần làm việc, giờ mở cửa, giờ nghỉ trưa và ngày nghỉ.",
+      },
+      "zh-CN": {
+        name: "营业时间计算器",
+        description:
+          "计算两个日期之间的工作小时数，或加上工作时间确定截止时间。设置工作周、营业时间、午休和假日。",
+      },
+      "zh-TW": {
+        name: "營業時間計算機",
+        description:
+          "計算兩個日期之間的工作時數，或加上工作時間找出截止時間。設定工作週、營業時間、午休和假日。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "business-days-calculator",
+      "work-hours-calculator",
+      "time-diff-calculator",
+    ],
+  },
+  {
     slug: "bvh-viewer",
     category: "3d-cad",
     icon: "activity",
@@ -164780,6 +164918,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["date-calculations"],
     relatedTools: ["date-age-calculator", "random-date-generator"],
+  },
+  "business-hours-calculator": {
+    slug: "business-hours-calculator",
+    category: "time",
+    icon: "calendar-clock",
+    tags: [
+      "business hours calculator",
+      "working hours between dates",
+      "office hours",
+      "SLA deadline",
+      "add business hours",
+      "working days",
+      "response time",
+      "holidays",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ساعات العمل بين تاريخين",
+        description:
+          "احسب ساعات العمل بين تاريخين أو أضف ساعات لإيجاد موعد نهائي مع تحديد أيام العمل والاستراحة والعطلات.",
+      },
+      de: {
+        name: "Geschäftsstunden-Rechner",
+        description:
+          "Zähle Arbeitsstunden zwischen zwei Terminen oder addiere Geschäftsstunden für eine Frist. Lege Arbeitstage, Öffnungszeiten, Pause und Feiertage fest.",
+      },
+      en: {
+        name: "Business Hours Calculator",
+        description:
+          "Count working hours between two dates or add business hours to find a deadline. Set your workweek, opening hours, lunch break and holidays.",
+      },
+      es: {
+        name: "Calculadora de horas laborables",
+        description:
+          "Cuenta las horas laborables entre dos fechas o añade horas para hallar una fecha límite. Configura días, horario, pausa y festivos.",
+      },
+      fr: {
+        name: "Calculatrice d’heures ouvrées",
+        description:
+          "Comptez les heures ouvrées entre deux dates ou ajoutez-en pour trouver une échéance. Réglez les jours, horaires, pause et jours fériés.",
+      },
+      he: {
+        name: "מחשבון שעות פעילות",
+        description:
+          "חשבו שעות עבודה בין תאריכים או הוסיפו שעות למציאת מועד אחרון, עם ימי עבודה, הפסקה וחגים.",
+      },
+      hi: {
+        name: "दो तारीखों के बीच कार्य घंटों की गणना",
+        description:
+          "दो तारीखों के बीच कार्य घंटे गिनें या समय सीमा के लिए कार्य घंटे जोड़ें। कार्य सप्ताह, अवकाश और छुट्टियाँ तय करें।",
+      },
+      id: {
+        name: "Kalkulator Jam Kerja Antar Tanggal",
+        description:
+          "Hitung jam kerja antara dua tanggal atau tambahkan jam kerja untuk mencari tenggat. Atur hari kerja, istirahat, dan hari libur.",
+      },
+      it: {
+        name: "Calcolatrice ore lavorative",
+        description:
+          "Conta le ore lavorative tra due date o aggiungile per trovare una scadenza. Imposta giorni, orari, pausa e festività.",
+      },
+      ja: {
+        name: "営業時間計算機",
+        description:
+          "2つの日時の間の営業時間を数えるか、営業時間を加えて期限を求めます。営業曜日、営業時間、昼休み、休日を設定できます。",
+      },
+      ko: {
+        name: "영업시간 계산기",
+        description:
+          "두 날짜 사이의 업무 시간을 계산하거나 영업시간을 더해 마감 시각을 구합니다. 근무 요일, 영업시간, 점심시간과 휴일을 설정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Perniagaan",
+        description:
+          "Kira waktu bekerja antara dua tarikh atau tambah waktu bekerja untuk mencari tarikh akhir. Tetapkan jadual, rehat dan cuti.",
+      },
+      nl: {
+        name: "Bereken kantooruren",
+        description:
+          "Tel werkuren tussen twee datums of tel kantooruren op voor een deadline. Stel werkdagen, openingstijden, pauze en feestdagen in.",
+      },
+      no: {
+        name: "Beregn åpningstimer",
+        description:
+          "Tell arbeidstimer mellom to datoer eller legg til arbeidstimer for å finne en frist. Angi arbeidsdager, åpningstider, pause og helligdager.",
+      },
+      pl: {
+        name: "Kalkulator godzin pracy między datami",
+        description:
+          "Policz godziny pracy między datami lub dodaj godziny robocze, aby znaleźć termin. Ustaw dni pracy, godziny otwarcia, przerwę i święta.",
+      },
+      pt: {
+        name: "Calculadora de horas úteis",
+        description:
+          "Conte horas úteis entre duas datas ou adicione horas para encontrar um prazo. Defina dias, horários, pausa e feriados.",
+      },
+      ru: {
+        name: "Рабочие часы между датами",
+        description:
+          "Посчитайте рабочие часы между датами или добавьте их для расчёта срока. Настройте рабочие дни, часы работы, перерыв и праздники.",
+      },
+      sv: {
+        name: "Beräkna arbetstid mellan datum",
+        description:
+          "Räkna arbetstimmar mellan två datum eller lägg till arbetstimmar för att hitta en tidsfrist. Ange arbetsdagar, öppettider, rast och helgdagar.",
+      },
+      th: {
+        name: "เครื่องคำนวณชั่วโมงทำการ",
+        description:
+          "นับชั่วโมงทำงานระหว่างสองวันที่หรือเพิ่มชั่วโมงทำการเพื่อหากำหนดเวลา ตั้งวันทำงาน เวลาเปิดปิด ช่วงพักกลางวัน และวันหยุด",
+      },
+      tr: {
+        name: "İş Saati Hesaplayıcı",
+        description:
+          "İki tarih arasındaki iş saatlerini sayın veya son tarihi bulmak için iş saati ekleyin. Çalışma günlerini, saatleri, molayı ve tatilleri ayarlayın.",
+      },
+      vi: {
+        name: "Tính giờ làm việc giữa hai ngày",
+        description:
+          "Tính số giờ làm việc giữa hai thời điểm hoặc cộng giờ làm việc để tìm hạn chót. Đặt tuần làm việc, giờ mở cửa, giờ nghỉ trưa và ngày nghỉ.",
+      },
+      "zh-CN": {
+        name: "营业时间计算器",
+        description:
+          "计算两个日期之间的工作小时数，或加上工作时间确定截止时间。设置工作周、营业时间、午休和假日。",
+      },
+      "zh-TW": {
+        name: "營業時間計算機",
+        description:
+          "計算兩個日期之間的工作時數，或加上工作時間找出截止時間。設定工作週、營業時間、午休和假日。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "business-days-calculator",
+      "work-hours-calculator",
+      "time-diff-calculator",
+    ],
   },
   "bvh-viewer": {
     slug: "bvh-viewer",
