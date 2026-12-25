@@ -1,0 +1,22 @@
+{
+  "revenue": "Ingresos atribuidos a los anuncios",
+  "spend": "Gasto publicitario",
+  "margin": "Margen de contribución antes de publicidad (%)",
+  "optional": "Opcional",
+  "hint": "Usa la misma moneda y el mismo periodo para ambos importes. Omite los símbolos de moneda y los separadores de miles.",
+  "marginHint": "Indica qué porcentaje de los ingresos queda tras descontar costes variables como productos, envíos y comisiones de pago, antes de pagar la publicidad.",
+  "revenueError": "Introduce un importe de ingresos igual o superior a cero.",
+  "spendError": "Introduce un gasto publicitario mayor que cero.",
+  "marginError": "Introduce un porcentaje mayor que 0 y menor o igual que 100.",
+  "roas": "Retorno de la inversión publicitaria (ROAS)",
+  "threshold": "ROAS de equilibrio",
+  "required": "Ingresos de equilibrio",
+  "remaining": "Contribución tras la publicidad",
+  "prompt": "Introduce los ingresos y el gasto publicitario para ver el ROAS.",
+  "more": "Añade el margen para ver el punto de equilibrio de la campaña.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

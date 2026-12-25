@@ -1,0 +1,22 @@
+{
+  "revenue": "Reklamlara atfedilen gelir",
+  "spend": "Reklam harcaması",
+  "margin": "Reklam gideri öncesi katkı payı oranı (%)",
+  "optional": "İsteğe bağlı",
+  "hint": "İki tutarı da aynı dönem ve para birimi için girin. Para birimi simgesi veya binlik ayırıcı kullanmayın.",
+  "marginHint": "Ürün, kargo ve ödeme komisyonu gibi değişken maliyetleri düştükten sonra, reklam giderini düşmeden önce gelirin yüzde kaçının kaldığını girin.",
+  "revenueError": "Gelir için sıfır veya pozitif bir tutar girin.",
+  "spendError": "Sıfırdan büyük bir reklam harcaması girin.",
+  "marginError": "0’dan büyük, 100’ü aşmayan bir yüzde girin.",
+  "roas": "Reklam harcamalarının getirisi (ROAS)",
+  "threshold": "Başabaş ROAS değeri",
+  "required": "Başabaş için gereken gelir",
+  "remaining": "Reklam gideri sonrası katkı payı",
+  "prompt": "ROAS değerini görmek için geliri ve reklam harcamasını girin.",
+  "more": "Başabaş noktasını görmek için katkı payı oranını girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

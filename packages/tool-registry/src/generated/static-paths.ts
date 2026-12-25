@@ -80686,6 +80686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roas-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roas-calculator",
+    language: "de",
+  },
+  {
+    slug: "roas-calculator",
+    language: "en",
+  },
+  {
+    slug: "roas-calculator",
+    language: "es",
+  },
+  {
+    slug: "roas-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roas-calculator",
+    language: "he",
+  },
+  {
+    slug: "roas-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roas-calculator",
+    language: "id",
+  },
+  {
+    slug: "roas-calculator",
+    language: "it",
+  },
+  {
+    slug: "roas-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roas-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roas-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roas-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roas-calculator",
+    language: "no",
+  },
+  {
+    slug: "roas-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roas-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roas-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roas-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roas-calculator",
+    language: "th",
+  },
+  {
+    slug: "roas-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roas-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roas-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roas-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "robots-txt-generator",
     language: "ar",
   },

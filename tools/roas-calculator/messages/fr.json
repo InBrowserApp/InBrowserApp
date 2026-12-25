@@ -1,0 +1,22 @@
+{
+  "revenue": "Chiffre d’affaires attribué aux annonces",
+  "spend": "Dépenses publicitaires",
+  "margin": "Taux de marge sur coûts variables avant publicité (%)",
+  "optional": "Facultatif",
+  "hint": "Utilisez la même devise et la même période pour les deux montants. Omettez les symboles monétaires et les séparateurs de milliers.",
+  "marginHint": "Indiquez la part du chiffre d’affaires qui reste après les coûts variables (produits, livraison, frais de paiement), avant déduction de la publicité.",
+  "revenueError": "Saisissez un chiffre d’affaires positif ou nul.",
+  "spendError": "Saisissez des dépenses publicitaires supérieures à zéro.",
+  "marginError": "Saisissez un pourcentage supérieur à 0 et inférieur ou égal à 100.",
+  "roas": "Retour sur les dépenses publicitaires (ROAS)",
+  "threshold": "ROAS à l’équilibre",
+  "required": "Chiffre d’affaires à l’équilibre",
+  "remaining": "Marge sur coûts variables après publicité",
+  "prompt": "Saisissez le chiffre d’affaires et les dépenses publicitaires pour voir le ROAS.",
+  "more": "Ajoutez le taux de marge pour voir le seuil de rentabilité de la campagne.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

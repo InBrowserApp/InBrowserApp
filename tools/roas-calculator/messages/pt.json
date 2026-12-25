@@ -1,0 +1,22 @@
+{
+  "revenue": "Receita atribuída aos anúncios",
+  "spend": "Gasto com anúncios",
+  "margin": "Margem de contribuição antes dos anúncios (%)",
+  "optional": "Opcional",
+  "hint": "Use a mesma moeda e o mesmo período para os dois valores. Não inclua símbolos de moeda nem separadores de milhar.",
+  "marginHint": "Informe o percentual da receita que sobra após os custos variáveis, como produtos, frete e taxas de pagamento, antes de descontar os anúncios.",
+  "revenueError": "Informe uma receita igual ou superior a zero.",
+  "spendError": "Informe um gasto com anúncios maior que zero.",
+  "marginError": "Informe um percentual maior que 0 e menor ou igual a 100.",
+  "roas": "Retorno sobre o investimento em anúncios (ROAS)",
+  "threshold": "ROAS de equilíbrio",
+  "required": "Receita de equilíbrio",
+  "remaining": "Contribuição após os anúncios",
+  "prompt": "Informe a receita e o gasto com anúncios para ver o ROAS.",
+  "more": "Inclua a margem para ver o ponto de equilíbrio da campanha.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

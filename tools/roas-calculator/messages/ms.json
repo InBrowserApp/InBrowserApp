@@ -1,0 +1,22 @@
+{
+  "revenue": "Hasil jualan daripada iklan",
+  "spend": "Perbelanjaan iklan",
+  "margin": "Nisbah margin sumbangan sebelum kos iklan (%)",
+  "optional": "Pilihan",
+  "hint": "Gunakan mata wang dan tempoh yang sama bagi kedua-dua amaun. Jangan masukkan simbol mata wang atau pemisah ribu.",
+  "marginHint": "Tolak kos berubah seperti kos produk, penghantaran dan fi pembayaran daripada hasil jualan. Masukkan peratus hasil yang berbaki sebelum kos iklan ditolak.",
+  "revenueError": "Masukkan hasil jualan sifar atau lebih.",
+  "spendError": "Masukkan perbelanjaan iklan yang melebihi sifar.",
+  "marginError": "Masukkan peratusan melebihi 0 dan tidak lebih daripada 100.",
+  "roas": "Pulangan perbelanjaan iklan (ROAS)",
+  "threshold": "ROAS pulang modal",
+  "required": "Hasil jualan pulang modal",
+  "remaining": "Sumbangan selepas kos iklan",
+  "prompt": "Masukkan hasil jualan dan perbelanjaan iklan untuk melihat ROAS.",
+  "more": "Masukkan nisbah margin sumbangan untuk melihat titik pulang modal.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

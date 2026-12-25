@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "finance",
+    name: "حاسبة عائد الإنفاق الإعلاني (ROAS)",
+    slug: "roas-calculator",
+  },
+  {
     category: "web",
     name: "مولد robots.txt",
     slug: "robots-txt-generator",

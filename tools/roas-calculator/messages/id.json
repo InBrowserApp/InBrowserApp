@@ -1,0 +1,22 @@
+{
+  "revenue": "Omzet dari iklan",
+  "spend": "Biaya iklan",
+  "margin": "Rasio margin kontribusi sebelum iklan (%)",
+  "optional": "Opsional",
+  "hint": "Gunakan mata uang dan periode yang sama untuk kedua nilai. Jangan sertakan simbol mata uang atau pemisah ribuan.",
+  "marginHint": "Kurangi omzet dengan biaya variabel seperti biaya produk, ongkir, dan biaya transaksi. Masukkan persentase omzet yang tersisa sebelum biaya iklan dikurangi.",
+  "revenueError": "Masukkan omzet nol atau lebih.",
+  "spendError": "Masukkan biaya iklan lebih dari nol.",
+  "marginError": "Masukkan persentase lebih dari 0 dan maksimal 100.",
+  "roas": "Imbal hasil belanja iklan (ROAS)",
+  "threshold": "ROAS titik impas",
+  "required": "Omzet titik impas",
+  "remaining": "Kontribusi setelah biaya iklan",
+  "prompt": "Masukkan omzet dan biaya iklan untuk melihat ROAS.",
+  "more": "Masukkan rasio margin kontribusi untuk melihat titik impas.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

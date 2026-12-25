@@ -884,6 +884,7 @@
     "@tool/ripemd160-hash-text-or-file": "workspace:*",
     "@tool/ripemd256-hash-text-or-file": "workspace:*",
     "@tool/ripemd320-hash-text-or-file": "workspace:*",
+    "@tool/roas-calculator": "workspace:*",
     "@tool/robots-txt-generator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/roof-pitch-calculator": "workspace:*",
