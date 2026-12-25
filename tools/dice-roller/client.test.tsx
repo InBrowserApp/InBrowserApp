@@ -26,7 +26,7 @@ test.each(types)(
     expect(random).toHaveBeenCalledTimes(257)
   }
 )
-test("applies a negative modifier only once and copies the calculation", () => {
+test("applies a negative modifier once and formats the calculation", () => {
   source()
   expect(roll(3, 20, -7)).toMatchObject({
     values: [1, 2, 3],
@@ -46,7 +46,7 @@ test("keeps recent rolls independent of edited settings and clears them", () => 
   fireEvent.click(screen.getByText("d20"))
   expect(screen.getByRole("status").textContent).toContain("1d6")
   fireEvent.change(screen.getByLabelText(m.count), { target: { value: "2" } })
-  fireEvent.click(screen.getByLabelText("+1"))
+  fireEvent.click(screen.getByLabelText(m.modifier + " +1"))
   fireEvent.click(button)
   expect(screen.getByRole("status").textContent).toContain("2d20 + 1")
   expect(screen.getByRole("status").querySelector("strong")?.textContent).toBe(
@@ -73,4 +73,18 @@ test("blocks invalid modifiers and allows a retry after a failed draw", () => {
   fireEvent.keyDown(input, { key: "Enter" })
   expect(screen.queryByRole("alert")).toBeNull()
   expect(screen.getByRole("status").textContent).toContain("-2")
+})
+
+test("announces identical consecutive rolls even after the history fills", () => {
+  const random = setup()
+  random.mockImplementation((bytes) => bytes.fill(3))
+  const button = screen.getByText(m.roll)
+  for (let i = 1; i <= 12; i++) {
+    fireEvent.click(button)
+    expect(screen.getByRole("status").textContent).toContain("#" + i + " · 1d6")
+  }
+  fireEvent.click(screen.getByText(m.clear))
+  fireEvent.click(button)
+  expect(screen.getByRole("status").textContent).toContain("#1 · 1d6")
+  expect(roll(1, 6, 0).text).toBe("1d6: 4")
 })

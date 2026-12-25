@@ -4,11 +4,11 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Dices, Minus, Plus } from "@workspace/ui/icons"
-import { roll, types, type Sides } from "./dice"
+import { formatModifier, roll, types, type Sides } from "./dice"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-type Roll = ReturnType<typeof roll>
+type Roll = ReturnType<typeof roll> & { number: number }
 
 const pips = [
   [],
@@ -65,7 +65,12 @@ export default function DiceRoller({
     if (invalid) return
     try {
       const next = roll(count, sides, modifier)
-      setHistory((previous) => [next, ...previous].slice(0, 10))
+      setHistory((previous) =>
+        [
+          { ...next, number: (previous[0]?.number ?? 0) + 1 },
+          ...previous,
+        ].slice(0, 10)
+      )
       setFailed(false)
     } catch {
       setFailed(true)
@@ -120,7 +125,7 @@ export default function DiceRoller({
                   size="icon"
                   variant="outline"
                   className="h-11 w-8"
-                  aria-label="−1"
+                  aria-label={m.modifier + " −1"}
                   disabled={invalid || modifier <= -999}
                   onClick={() => setInput(String(modifier - 1))}
                 >
@@ -145,7 +150,7 @@ export default function DiceRoller({
                   size="icon"
                   variant="outline"
                   className="h-11 w-8"
-                  aria-label="+1"
+                  aria-label={m.modifier + " +1"}
                   disabled={invalid || modifier >= 999}
                   onClick={() => setInput(String(modifier + 1))}
                 >
@@ -186,7 +191,9 @@ export default function DiceRoller({
             {last ? (
               <>
                 <p className="text-sm text-muted-foreground">
-                  {m.latest} · <bdi dir="ltr">{last.notation}</bdi>
+                  {m.latest}{" "}
+                  <bdi dir="ltr">#{last.number.toLocaleString(lang)}</bdi> ·{" "}
+                  <bdi dir="ltr">{last.notation}</bdi>
                 </p>
                 <div
                   className="flex flex-wrap justify-center gap-3"
@@ -214,16 +221,14 @@ export default function DiceRoller({
                 />
                 <strong className="text-2xl" dir="ltr">
                   {count}d{sides}
-                  {!invalid && modifier !== 0
-                    ? (modifier > 0 ? " + " : " − ") + Math.abs(modifier)
-                    : ""}
+                  {!invalid && formatModifier(modifier)}
                 </strong>
               </>
             )}
           </div>
           {last && (
             <ToolCopyButton
-              key={last.text}
+              key={last.number}
               value={last.text}
               copyLabel={m.copy}
               copiedLabel={m.copied}
@@ -246,9 +251,9 @@ export default function DiceRoller({
             </Button>
           </div>
           <ol className="divide-y rounded-xl border px-4 tabular-nums">
-            {history.map((r, i) => (
+            {history.map((r) => (
               <li
-                key={i}
+                key={r.number}
                 dir="ltr"
                 className="flex flex-wrap items-baseline gap-x-4 gap-y-1 py-3"
               >

@@ -10,15 +10,15 @@ function face(sides: Sides) {
   } while (byte[0]! >= limit)
   return (byte[0]! % sides) + 1
 }
+export function formatModifier(value: number) {
+  if (!value) return ""
+  return value > 0 ? " + " + value : " − " + Math.abs(value)
+}
+
 export function roll(count: number, sides: Sides, modifier: number) {
   const values = Array.from({ length: count }, () => face(sides))
   const total = values.reduce((sum, value) => sum + value, modifier)
-  const adjustment =
-    modifier === 0
-      ? ""
-      : modifier > 0
-        ? " + " + modifier
-        : " − " + Math.abs(modifier)
+  const adjustment = formatModifier(modifier)
   const notation = count + "d" + sides + adjustment
   const detail = values.join(" + ") + adjustment
   return {
@@ -27,6 +27,9 @@ export function roll(count: number, sides: Sides, modifier: number) {
     total,
     notation,
     detail,
-    text: notation + ": " + detail + " = " + total,
+    text:
+      notation +
+      ": " +
+      (count === 1 && modifier === 0 ? total : detail + " = " + total),
   }
 }
