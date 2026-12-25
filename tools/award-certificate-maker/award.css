@@ -1,0 +1,47 @@
+.award-face {
+  display: block;
+  width: 100%;
+  height: auto;
+  print-color-adjust: exact;
+}
+.award-print {
+  display: none;
+}
+@media print {
+  @page award-a4 {
+    size: A4 landscape;
+    margin: 0;
+  }
+  @page award-letter {
+    size: letter landscape;
+    margin: 0;
+  }
+  body:has(> .award-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .award-print) > :not(.award-print) {
+    display: none !important;
+  }
+  .award-print {
+    display: block;
+    page: award-a4;
+  }
+  .award-print[data-paper="letter"] {
+    page: award-letter;
+  }
+  .award-sheet {
+    width: 270mm;
+    padding-top: 12.75mm;
+    margin-inline: auto;
+    break-inside: avoid;
+  }
+  .award-print[data-paper="letter"] .award-sheet {
+    width: 254mm;
+    padding-top: 21.16mm;
+  }
+  .award-sheet + .award-sheet {
+    break-before: page;
+  }
+}

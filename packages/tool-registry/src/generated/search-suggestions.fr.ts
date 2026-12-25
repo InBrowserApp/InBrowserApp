@@ -373,6 +373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "auto-loan-calculator",
   },
   {
+    category: "document",
+    name: "Créer des certificats",
+    slug: "award-certificate-maker",
+  },
+  {
     category: "ebook",
     name: "Convertisseur AZW3 en PDF",
     slug: "azw3-to-pdf-converter",
