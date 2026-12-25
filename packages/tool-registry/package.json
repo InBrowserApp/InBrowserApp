@@ -358,6 +358,7 @@
     "@tool/excel-to-ofx-converter": "workspace:*",
     "@tool/excel-workbook-splitter": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
+    "@tool/expense-ratio-calculator": "workspace:*",
     "@tool/exposure-triangle-practice": "workspace:*",
     "@tool/extract-pdf-attachments": "workspace:*",
     "@tool/extract-pdf-tables": "workspace:*",

@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "펀드 총보수비율 계산기",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "노출의 3요소 연습",
     slug: "exposure-triangle-practice",

@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "基金總費用率計算機",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "曝光金三角練習",
     slug: "exposure-triangle-practice",

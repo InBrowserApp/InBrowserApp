@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ lệ chi phí quỹ",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Bài tập tam giác phơi sáng",
     slug: "exposure-triangle-practice",

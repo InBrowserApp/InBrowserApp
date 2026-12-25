@@ -32294,6 +32294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "expense-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "expense-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "exposure-triangle-practice",
     language: "ar",
   },

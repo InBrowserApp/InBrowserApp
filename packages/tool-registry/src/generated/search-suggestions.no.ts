@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "Beregn fondskostnader",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Øv på eksponeringstrekanten",
     slug: "exposure-triangle-practice",
