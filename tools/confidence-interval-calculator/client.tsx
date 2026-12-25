@@ -28,24 +28,31 @@ export default function ConfidenceIntervalCalculator({
   const fields = Object.keys(input) as Field[]
   const empty = fields.every((key) => !input[key]?.trim())
   const { result, errors } = calculate(mode, input, level, lang)
-  const title = m.interval + " · " + level + "%"
-  const rows = result
-    ? Object.entries(result).map(
-        ([key, value]) => [m[key as keyof Messages], value] as const
-      )
+  const isolate = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  const title = m.interval + " · " + isolate(level + "%")
+  const limits = result
+    ? [
+        [m.lower, result.lower],
+        [m.upper, result.upper],
+      ]
     : []
+  const details = result
+    ? Object.entries(result)
+        .filter(([key]) => key !== "lower" && key !== "upper")
+        .map(([key, value]) => [m[key as keyof Messages], value])
+    : []
+  const inputs = Object.entries(samples[mode]).map(([key, value]) => [
+    m[key as Field],
+    value.trim(),
+  ])
   const method = mode === "mean" ? m.student : m.wilson
   const copy = result
     ? [
         title,
         method,
-        ...[...rows, ...fields.map((key) => [m[key], input[key]?.trim()])].map(
-          ([label, value]) =>
-            label +
-            " · " +
-            (lang === "ar" || lang === "he"
-              ? "\u2066" + value + "\u2069"
-              : value)
+        ...[...limits, ...details, ...inputs].map(
+          ([label, value]) => label + " · " + isolate(value)
         ),
       ].join("\n")
     : ""
@@ -102,7 +109,11 @@ export default function ConfidenceIntervalCalculator({
                 id={id + key}
                 ref={key === "n" ? first : undefined}
                 inputMode={
-                  key === "n" || key === "successes" ? "numeric" : "decimal"
+                  key === "average"
+                    ? "text"
+                    : key === "sd"
+                      ? "decimal"
+                      : "numeric"
                 }
                 autoComplete="off"
                 className="h-11 tabular-nums md:text-base"
@@ -186,7 +197,7 @@ export default function ConfidenceIntervalCalculator({
               aria-label={title}
               className="flex flex-wrap gap-3 rounded-lg bg-muted p-4"
             >
-              {rows.slice(0, 2).map(([label, value]) => (
+              {limits.map(([label, value]) => (
                 <span
                   key={label}
                   className="basis-max grid max-w-full min-w-[min(100%,9rem)] grow content-between gap-1 text-center"
@@ -202,7 +213,7 @@ export default function ConfidenceIntervalCalculator({
               ))}
             </output>
             <dl className="grid divide-y">
-              {rows.slice(2).map(([label, value]) => (
+              {details.map(([label, value]) => (
                 <div key={label} className={bar + " py-3"}>
                   <dt className="text-sm">{label}</dt>
                   <dd className="font-medium tabular-nums">
@@ -213,9 +224,9 @@ export default function ConfidenceIntervalCalculator({
             </dl>
             <p className="text-sm text-muted-foreground">{method}</p>
           </>
-        ) : (
+        ) : Object.keys(errors).length === 0 ? (
           <p className="rounded-lg bg-muted p-4 text-sm">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

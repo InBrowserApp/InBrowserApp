@@ -31,12 +31,21 @@ test("Wilson bounds remain informative even when all trials agree", () => {
     99,
     "en"
   ).result
+  const tight = calculate(
+    "proportion",
+    { n: "1000000000", successes: "999899025" },
+    90,
+    "en"
+  ).result
+  expect(tight?.lower).toMatch(/^99\.989850/)
+  expect(tight?.observed).toBe("99.9899025%")
   expect(near?.upper).not.toBe("100%")
   expect(near?.lower).not.toBe(near?.upper)
 })
 test("reads localized summaries and reports invalid data at its source", () => {
   const mean = (average: string, sd: string, n = "25") =>
     calculate("mean", { average, sd, n }, 95, "de")
+  expect(mean("−2,5", "5")).toEqual(mean("-2,5", "5"))
   expect(mean("－２,５", "５", "๒๕").result?.upper).toBe("-0,436101")
   expect(mean("0", "0,0000001").result?.upper).toContain("E-")
   expect(mean("5000000", "1").result?.upper).toBe("5.000.000,41278")
@@ -94,6 +103,9 @@ test("isolates copied numeric values in RTL languages", () => {
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Tool lang="ar" messages={m} />)
   fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u206695%\u2069")
+  )
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u206625\u2069")
   )

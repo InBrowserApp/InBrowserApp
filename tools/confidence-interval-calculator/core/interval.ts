@@ -46,6 +46,11 @@ export function wilsonInterval(n: number, successes: number, level: number) {
     criticalZ,
   }
 }
+// Keep at least three useful digits of the interval half-width.
+function limitDigits(estimate: number, halfWidth: number) {
+  return Math.max(6, Math.ceil(Math.log10(Math.abs(estimate) / halfWidth)) + 4)
+}
+
 export function calculate(
   mode: Mode,
   input: Partial<Record<Field, string>>,
@@ -57,6 +62,7 @@ export function calculate(
   function read(key: Field, min: number, max: number, error: ErrorKey) {
     const raw = input[key]
       ?.trim()
+      .replace("−", "-")
       .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
       .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
     if (!raw) return
@@ -91,11 +97,7 @@ export function calculate(
       sd,
       level
     )
-    // Keep at least three useful digits of the margin when the mean is large.
-    const digits = Math.max(
-      6,
-      Math.ceil(Math.log10(Math.abs(average) / margin)) + 4
-    )
+    const digits = limitDigits(average, margin)
     if (digits <= 15)
       return {
         errors,
@@ -117,10 +119,10 @@ export function calculate(
         successes,
         level
       )
-      const percent = (x: number) =>
-        (x * 100).toLocaleString(lang, {
-          maximumSignificantDigits: x > 0.9999 ? 12 : 6,
-        }) + "%"
+      const percent = new Intl.NumberFormat(lang, {
+        style: "percent",
+        maximumSignificantDigits: limitDigits(observed, (upper - lower) / 2),
+      }).format
       return {
         errors,
         result: {
