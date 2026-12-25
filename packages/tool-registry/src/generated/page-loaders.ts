@@ -765,6 +765,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/mac-to-ipv6-eui-64-converter/page"),
   "magnet-link-viewer": () => import("@tool/magnet-link-viewer/page"),
   "mailing-label-printer": () => import("@tool/mailing-label-printer/page"),
+  "mailto-link-generator": () => import("@tool/mailto-link-generator/page"),
   "markdown-html-to-epub-converter": () =>
     import("@tool/markdown-html-to-epub-converter/page"),
   "markdown-local-link-checker": () =>

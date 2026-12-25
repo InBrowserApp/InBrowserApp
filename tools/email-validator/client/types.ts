@@ -1,4 +1,4 @@
-import type { EmailValidationResult } from "../core/email"
+import type { EmailValidationResult } from "@workspace/email/address"
 
 type EmailValidatorMessages = Readonly<{
   meta: {

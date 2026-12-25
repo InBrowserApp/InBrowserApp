@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./address": "./src/address.ts",
     ".": "./src/index.ts",
     "./document": "./src/document.ts",
     "./mime": "./src/mime.ts",

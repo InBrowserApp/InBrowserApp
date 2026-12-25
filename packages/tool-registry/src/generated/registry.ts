@@ -81736,6 +81736,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "mailto-link-generator",
+    category: "web",
+    icon: "mail",
+    tags: [
+      "mailto",
+      "email link",
+      "HTML email link",
+      "contact link",
+      "prefilled email",
+      "cc",
+      "bcc",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ روابط البريد الإلكتروني (mailto)",
+        description:
+          "أنشئ رابط mailto وحدّد المستلمين والنسخة والنسخة المخفية والموضوع ونص الرسالة في عدة أسطر. انسخ الرابط أو كود HTML لموقعك أو لتوقيع بريدك الإلكتروني.",
+      },
+      de: {
+        name: "Mailto-Link-Generator",
+        description:
+          "Erstelle einen Mailto-Link oder HTML-Code mit Empfängern, Cc, Bcc, Betreff und mehrzeiligem Text. Kopiere das passende Format für Website oder E-Mail-Signatur.",
+      },
+      en: {
+        name: "Mailto Link Generator",
+        description:
+          "Create a mailto link and HTML email link with recipients, Cc, Bcc, subject and a multiline message. Copy either format for your website or email signature.",
+      },
+      es: {
+        name: "Generador de enlaces mailto",
+        description:
+          "Crea un enlace mailto con destinatarios, Cc, Cco, asunto y mensaje de varias líneas. Copia el enlace o el código HTML para tu web o tu firma de correo.",
+      },
+      fr: {
+        name: "Générateur de liens mailto",
+        description:
+          "Créez un lien mailto avec destinataires, Cc, Cci, objet et message sur plusieurs lignes. Copiez le lien ou le code HTML pour votre site ou votre signature e-mail.",
+      },
+      he: {
+        name: "מחולל קישורי mailto",
+        description:
+          "צרו קישור mailto עם נמענים, עותק, עותק מוסתר, נושא והודעה בת כמה שורות. העתיקו את הקישור או את קוד ה־HTML לאתר או לחתימת האימייל שלכם.",
+      },
+      hi: {
+        name: "Mailto लिंक जनरेटर",
+        description:
+          "पाने वालों के पते, कॉपी, गुप्त कॉपी, विषय और कई पंक्तियों वाले संदेश के साथ mailto लिंक और HTML कोड बनाएँ। अपनी वेबसाइट या ईमेल हस्ताक्षर के लिए लिंक या कोड कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Tautan Mailto",
+        description:
+          "Buat tautan mailto dan kode HTML dengan penerima, Cc, Bcc, subjek, serta isi email beberapa baris. Salin format yang Anda butuhkan untuk situs atau tanda tangan email.",
+      },
+      it: {
+        name: "Generatore di link mailto",
+        description:
+          "Crea un link mailto con destinatari, Cc, Ccn, oggetto e messaggio su più righe. Copia il link o il codice HTML per il tuo sito o la firma delle email.",
+      },
+      ja: {
+        name: "メールリンク作成ツール（mailto）",
+        description:
+          "宛先、Cc、Bcc、件名、複数行の本文を指定して、mailto リンクと HTML コードを作成します。どちらもコピーしてウェブサイトやメール署名に使えます。",
+      },
+      ko: {
+        name: "메일 링크 생성기(mailto)",
+        description:
+          "받는사람, 참조, 숨은참조, 제목과 여러 줄의 본문을 미리 입력해 mailto 링크와 HTML 코드를 만드세요. 원하는 형식을 복사해 웹사이트나 이메일 서명에 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pautan Mailto",
+        description:
+          "Cipta pautan mailto dan kod HTML dengan penerima, salinan, salinan sulit, subjek dan mesej berbilang baris. Salin format pilihan untuk laman web atau tandatangan e-mel.",
+      },
+      nl: {
+        name: "Mailto-link maken",
+        description:
+          "Maak een mailto-link met ontvangers, Cc, Bcc, onderwerp en een bericht van meerdere regels. Kopieer de link of HTML-code voor je website of e-mailhandtekening.",
+      },
+      no: {
+        name: "Lag en mailto-lenke",
+        description:
+          "Lag en mailto-lenke med mottakere, kopi, blindkopi, emne og en melding over flere linjer. Kopier lenken eller HTML-koden til nettsiden eller e-postsignaturen din.",
+      },
+      pl: {
+        name: "Generator linków mailto",
+        description:
+          "Utwórz link mailto z adresatami, polami DW i UDW, tematem i wielowierszową treścią wiadomości. Skopiuj link lub kod HTML na stronę albo do podpisu w e-mailu.",
+      },
+      pt: {
+        name: "Gerador de links mailto",
+        description:
+          "Crie um link mailto com destinatários, Cc, Cco, assunto e mensagem de várias linhas. Copie o link ou o código HTML para seu site ou assinatura de e-mail.",
+      },
+      ru: {
+        name: "Генератор ссылок mailto",
+        description:
+          "Создайте ссылку mailto и HTML-код для сайта или подписи в письме. Укажите получателей, копию, скрытую копию, тему и текст в несколько строк. Скопируйте нужный формат.",
+      },
+      sv: {
+        name: "Skapa en mailto-länk",
+        description:
+          "Skapa en mailto-länk med mottagare, kopia, hemlig kopia, ämne och flera rader text. Kopiera länken eller HTML-koden till din webbplats eller e-postsignatur.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลิงก์ mailto",
+        description:
+          "สร้างลิงก์ mailto และโค้ด HTML พร้อมระบุผู้รับ สำเนา สำเนาลับ เรื่อง และข้อความหลายบรรทัด คัดลอกลิงก์หรือโค้ดไปใช้ในเว็บไซต์หรือลายเซ็นอีเมล",
+      },
+      tr: {
+        name: "Mailto Bağlantısı Oluşturucu",
+        description:
+          "Alıcıları, Cc ve Bcc adreslerini, konuyu ve çok satırlı ileti metnini içeren bir mailto bağlantısı oluşturun. Siteniz veya e-posta imzanız için bağlantıyı ya da HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo liên kết mailto",
+        description:
+          "Tạo liên kết mailto và mã HTML với người nhận, Cc, Bcc, tiêu đề và nội dung email nhiều dòng. Sao chép liên kết hoặc mã để dùng trên trang web hoặc trong chữ ký email.",
+      },
+      "zh-CN": {
+        name: "Mailto 邮件链接生成器",
+        description:
+          "创建 mailto 链接和 HTML 邮件链接，预填收件人、抄送、密送、主题和多行正文。可复制链接或代码，用于网站或邮件签名。",
+      },
+      "zh-TW": {
+        name: "Mailto 電子郵件連結產生器",
+        description:
+          "建立 mailto 連結與 HTML 電子郵件連結，預填收件者、副本、密件副本、主旨及多行內文。複製連結或程式碼，即可用於網站或電子郵件簽名檔。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "email-validator",
+      "qr-code-generator",
+      "url-component-encoder-decoder",
+    ],
+  },
+  {
     slug: "markdown-html-to-epub-converter",
     category: "ebook",
     secondaryCategories: ["document"],
@@ -234463,6 +234600,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printer-test-page-generator",
       "invoice-receipt-generator",
       "csv-editor",
+    ],
+  },
+  "mailto-link-generator": {
+    slug: "mailto-link-generator",
+    category: "web",
+    icon: "mail",
+    tags: [
+      "mailto",
+      "email link",
+      "HTML email link",
+      "contact link",
+      "prefilled email",
+      "cc",
+      "bcc",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ روابط البريد الإلكتروني (mailto)",
+        description:
+          "أنشئ رابط mailto وحدّد المستلمين والنسخة والنسخة المخفية والموضوع ونص الرسالة في عدة أسطر. انسخ الرابط أو كود HTML لموقعك أو لتوقيع بريدك الإلكتروني.",
+      },
+      de: {
+        name: "Mailto-Link-Generator",
+        description:
+          "Erstelle einen Mailto-Link oder HTML-Code mit Empfängern, Cc, Bcc, Betreff und mehrzeiligem Text. Kopiere das passende Format für Website oder E-Mail-Signatur.",
+      },
+      en: {
+        name: "Mailto Link Generator",
+        description:
+          "Create a mailto link and HTML email link with recipients, Cc, Bcc, subject and a multiline message. Copy either format for your website or email signature.",
+      },
+      es: {
+        name: "Generador de enlaces mailto",
+        description:
+          "Crea un enlace mailto con destinatarios, Cc, Cco, asunto y mensaje de varias líneas. Copia el enlace o el código HTML para tu web o tu firma de correo.",
+      },
+      fr: {
+        name: "Générateur de liens mailto",
+        description:
+          "Créez un lien mailto avec destinataires, Cc, Cci, objet et message sur plusieurs lignes. Copiez le lien ou le code HTML pour votre site ou votre signature e-mail.",
+      },
+      he: {
+        name: "מחולל קישורי mailto",
+        description:
+          "צרו קישור mailto עם נמענים, עותק, עותק מוסתר, נושא והודעה בת כמה שורות. העתיקו את הקישור או את קוד ה־HTML לאתר או לחתימת האימייל שלכם.",
+      },
+      hi: {
+        name: "Mailto लिंक जनरेटर",
+        description:
+          "पाने वालों के पते, कॉपी, गुप्त कॉपी, विषय और कई पंक्तियों वाले संदेश के साथ mailto लिंक और HTML कोड बनाएँ। अपनी वेबसाइट या ईमेल हस्ताक्षर के लिए लिंक या कोड कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Tautan Mailto",
+        description:
+          "Buat tautan mailto dan kode HTML dengan penerima, Cc, Bcc, subjek, serta isi email beberapa baris. Salin format yang Anda butuhkan untuk situs atau tanda tangan email.",
+      },
+      it: {
+        name: "Generatore di link mailto",
+        description:
+          "Crea un link mailto con destinatari, Cc, Ccn, oggetto e messaggio su più righe. Copia il link o il codice HTML per il tuo sito o la firma delle email.",
+      },
+      ja: {
+        name: "メールリンク作成ツール（mailto）",
+        description:
+          "宛先、Cc、Bcc、件名、複数行の本文を指定して、mailto リンクと HTML コードを作成します。どちらもコピーしてウェブサイトやメール署名に使えます。",
+      },
+      ko: {
+        name: "메일 링크 생성기(mailto)",
+        description:
+          "받는사람, 참조, 숨은참조, 제목과 여러 줄의 본문을 미리 입력해 mailto 링크와 HTML 코드를 만드세요. 원하는 형식을 복사해 웹사이트나 이메일 서명에 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pautan Mailto",
+        description:
+          "Cipta pautan mailto dan kod HTML dengan penerima, salinan, salinan sulit, subjek dan mesej berbilang baris. Salin format pilihan untuk laman web atau tandatangan e-mel.",
+      },
+      nl: {
+        name: "Mailto-link maken",
+        description:
+          "Maak een mailto-link met ontvangers, Cc, Bcc, onderwerp en een bericht van meerdere regels. Kopieer de link of HTML-code voor je website of e-mailhandtekening.",
+      },
+      no: {
+        name: "Lag en mailto-lenke",
+        description:
+          "Lag en mailto-lenke med mottakere, kopi, blindkopi, emne og en melding over flere linjer. Kopier lenken eller HTML-koden til nettsiden eller e-postsignaturen din.",
+      },
+      pl: {
+        name: "Generator linków mailto",
+        description:
+          "Utwórz link mailto z adresatami, polami DW i UDW, tematem i wielowierszową treścią wiadomości. Skopiuj link lub kod HTML na stronę albo do podpisu w e-mailu.",
+      },
+      pt: {
+        name: "Gerador de links mailto",
+        description:
+          "Crie um link mailto com destinatários, Cc, Cco, assunto e mensagem de várias linhas. Copie o link ou o código HTML para seu site ou assinatura de e-mail.",
+      },
+      ru: {
+        name: "Генератор ссылок mailto",
+        description:
+          "Создайте ссылку mailto и HTML-код для сайта или подписи в письме. Укажите получателей, копию, скрытую копию, тему и текст в несколько строк. Скопируйте нужный формат.",
+      },
+      sv: {
+        name: "Skapa en mailto-länk",
+        description:
+          "Skapa en mailto-länk med mottagare, kopia, hemlig kopia, ämne och flera rader text. Kopiera länken eller HTML-koden till din webbplats eller e-postsignatur.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลิงก์ mailto",
+        description:
+          "สร้างลิงก์ mailto และโค้ด HTML พร้อมระบุผู้รับ สำเนา สำเนาลับ เรื่อง และข้อความหลายบรรทัด คัดลอกลิงก์หรือโค้ดไปใช้ในเว็บไซต์หรือลายเซ็นอีเมล",
+      },
+      tr: {
+        name: "Mailto Bağlantısı Oluşturucu",
+        description:
+          "Alıcıları, Cc ve Bcc adreslerini, konuyu ve çok satırlı ileti metnini içeren bir mailto bağlantısı oluşturun. Siteniz veya e-posta imzanız için bağlantıyı ya da HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo liên kết mailto",
+        description:
+          "Tạo liên kết mailto và mã HTML với người nhận, Cc, Bcc, tiêu đề và nội dung email nhiều dòng. Sao chép liên kết hoặc mã để dùng trên trang web hoặc trong chữ ký email.",
+      },
+      "zh-CN": {
+        name: "Mailto 邮件链接生成器",
+        description:
+          "创建 mailto 链接和 HTML 邮件链接，预填收件人、抄送、密送、主题和多行正文。可复制链接或代码，用于网站或邮件签名。",
+      },
+      "zh-TW": {
+        name: "Mailto 電子郵件連結產生器",
+        description:
+          "建立 mailto 連結與 HTML 電子郵件連結，預填收件者、副本、密件副本、主旨及多行內文。複製連結或程式碼，即可用於網站或電子郵件簽名檔。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "email-validator",
+      "qr-code-generator",
+      "url-component-encoder-decoder",
     ],
   },
   "markdown-html-to-epub-converter": {

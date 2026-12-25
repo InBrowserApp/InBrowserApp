@@ -56490,6 +56490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mailto-link-generator",
+    language: "ar",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "de",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "en",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "es",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "fr",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "he",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "hi",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "id",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "it",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "ja",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "ko",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "ms",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "nl",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "no",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "pl",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "pt",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "ru",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "sv",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "th",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "tr",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "vi",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mailto-link-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-html-to-epub-converter",
     language: "ar",
   },

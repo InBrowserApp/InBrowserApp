@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest"
 
-import { normalizeEmail, validateEmail } from "./email"
+import { normalizeEmail, validateEmail } from "./address"
 
 describe("normalizeEmail", () => {
   it("trims whitespace and lowercases only the domain", () => {
