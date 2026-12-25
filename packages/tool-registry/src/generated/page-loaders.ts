@@ -165,6 +165,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "business-card-maker": () => import("@tool/business-card-maker/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
+  "business-hours-calculator": () =>
+    import("@tool/business-hours-calculator/page"),
   "bvh-viewer": () => import("@tool/bvh-viewer/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),
   "cagr-calculator": () => import("@tool/cagr-calculator/page"),

@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "time",
+    name: "영업시간 계산기",
+    slug: "business-hours-calculator",
+  },
+  {
     category: "3d-cad",
     name: "BVH 뷰어",
     slug: "bvh-viewer",
