@@ -1,0 +1,11 @@
+{
+  "year": "Năm bắt đầu",
+  "month": "Tháng bắt đầu",
+  "start": "Ngày đầu tuần",
+  "paper": "Khổ giấy",
+  "previous": "Năm trước",
+  "next": "Năm sau",
+  "today": "Năm nay",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Nhập năm bắt đầu từ 1 đến 9998."
+}

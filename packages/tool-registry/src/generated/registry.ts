@@ -111496,6 +111496,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-yearly-calendar",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "calendar-days",
+    tags: [
+      "yearly calendar",
+      "annual calendar",
+      "year at a glance",
+      "one page calendar",
+      "academic calendar",
+      "school year",
+      "fiscal year",
+      "A4",
+      "US Letter",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "تقويم سنوي للطباعة",
+        description:
+          "أنشئ تقويمًا من صفحة واحدة لأي 12 شهرًا متتاليًا. اختر شهر البداية وأول أيام الأسبوع، ثم اطبع على A4 أو US Letter أو احفظ PDF.",
+      },
+      de: {
+        name: "Jahreskalender zum Ausdrucken",
+        description:
+          "Erstelle einen Kalender für zwölf aufeinanderfolgende Monate auf einer Seite. Wähle Startmonat und Wochenbeginn und drucke auf A4 oder US Letter oder speichere als PDF.",
+      },
+      en: {
+        name: "Printable Yearly Calendar",
+        description:
+          "Make a one-page calendar for any 12 consecutive months. Choose a start month and first weekday, then print on A4 or US Letter or save as PDF.",
+      },
+      es: {
+        name: "Calendario anual para imprimir",
+        description:
+          "Crea en una página un calendario de 12 meses consecutivos. Elige el mes inicial y el primer día de la semana, e imprime en A4 o Carta estadounidense o guarda como PDF.",
+      },
+      fr: {
+        name: "Calendrier annuel à imprimer",
+        description:
+          "Créez sur une page un calendrier de 12 mois consécutifs. Choisissez le mois de départ et le premier jour de la semaine, puis imprimez sur A4 ou US Letter ou enregistrez en PDF.",
+      },
+      he: {
+        name: "לוח שנה שנתי להדפסה",
+        description:
+          "צרו לוח שנה בעמוד אחד לכל 12 חודשים רצופים. בחרו חודש התחלה ויום ראשון בשבוע, והדפיסו על A4 או US Letter או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वार्षिक कैलेंडर",
+        description:
+          "लगातार 12 महीनों का कैलेंडर एक पेज पर बनाएँ। शुरुआती महीना और सप्ताह का पहला दिन चुनें, फिर A4 या US Letter पर प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Kalender Tahunan Siap Cetak",
+        description:
+          "Buat kalender 12 bulan berturut-turut dalam satu halaman. Pilih bulan awal dan hari pertama minggu, lalu cetak di A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Calendario annuale da stampare",
+        description:
+          "Crea su una pagina un calendario di 12 mesi consecutivi. Scegli il mese iniziale e il primo giorno della settimana, poi stampa su A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷用年間カレンダー",
+        description:
+          "連続する12か月を1ページにまとめます。開始月と週の開始曜日を選び、A4またはUS Letterに印刷するかPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 연간 달력",
+        description:
+          "연속된 12개월을 한 페이지에 만드세요. 시작 월과 주의 시작 요일을 선택하고 A4 또는 US Letter에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalendar Tahunan untuk Dicetak",
+        description:
+          "Buat kalendar 12 bulan berturut-turut pada satu halaman. Pilih bulan mula dan hari pertama minggu, kemudian cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Jaarkalender om af te drukken",
+        description:
+          "Maak een kalender voor 12 opeenvolgende maanden op één pagina. Kies de startmaand en eerste dag van de week en druk af op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Årskalender til utskrift",
+        description:
+          "Lag en kalender for 12 sammenhengende måneder på én side. Velg startmåned og første ukedag, og skriv ut på A4 eller US Letter eller lagre som PDF.",
+      },
+      pl: {
+        name: "Kalendarz roczny do druku",
+        description:
+          "Utwórz kalendarz na jednej stronie dla dowolnych 12 kolejnych miesięcy. Wybierz miesiąc początkowy i pierwszy dzień tygodnia, a potem drukuj na A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Calendário anual para imprimir",
+        description:
+          "Crie em uma página um calendário de 12 meses consecutivos. Escolha o mês inicial e o primeiro dia da semana e imprima em A4 ou Carta dos EUA ou salve em PDF.",
+      },
+      ru: {
+        name: "Годовой календарь для печати",
+        description:
+          "Создайте календарь на одной странице для любых 12 месяцев подряд. Выберите начальный месяц и первый день недели, распечатайте на A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Årskalender att skriva ut",
+        description:
+          "Skapa en kalender för 12 månader i följd på en sida. Välj startmånad och första veckodag och skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ปฏิทินรายปีสำหรับพิมพ์",
+        description:
+          "สร้างปฏิทิน 12 เดือนต่อเนื่องในหน้าเดียว เลือกเดือนเริ่มต้นและวันแรกของสัปดาห์ แล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Yıllık Takvim",
+        description:
+          "Art arda gelen 12 ay için tek sayfalık takvim oluşturun. Başlangıç ayını ve haftanın ilk gününü seçin; A4 veya US Letter üzerine yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Lịch năm có thể in",
+        description:
+          "Tạo lịch 12 tháng liên tiếp trên một trang. Chọn tháng bắt đầu và ngày đầu tuần, rồi in trên giấy A4 hoặc US Letter hay lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印年历",
+        description:
+          "自选起始月份和每周起始日，将连续 12 个月排在一页上。可制作全年、学年或财年日历，用 A4 或 US Letter 纸打印，或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印年曆",
+        description:
+          "自訂起始月份和每週起始日，將連續 12 個月排在同一頁。可製作全年、學年或會計年度的年曆，用 A4 或 US Letter 紙張列印，或另存為 PDF。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "printable-monthly-calendar",
+      "printable-weekly-schedule",
+      "iso-week-number-calculator",
+    ],
+  },
+  {
     slug: "printer-test-page-generator",
     category: "pdf",
     secondaryCategories: ["device"],
@@ -265465,6 +265606,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printable-monthly-calendar",
       "rotating-shift-schedule-generator",
       "online-to-do-list",
+    ],
+  },
+  "printable-yearly-calendar": {
+    slug: "printable-yearly-calendar",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "calendar-days",
+    tags: [
+      "yearly calendar",
+      "annual calendar",
+      "year at a glance",
+      "one page calendar",
+      "academic calendar",
+      "school year",
+      "fiscal year",
+      "A4",
+      "US Letter",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "تقويم سنوي للطباعة",
+        description:
+          "أنشئ تقويمًا من صفحة واحدة لأي 12 شهرًا متتاليًا. اختر شهر البداية وأول أيام الأسبوع، ثم اطبع على A4 أو US Letter أو احفظ PDF.",
+      },
+      de: {
+        name: "Jahreskalender zum Ausdrucken",
+        description:
+          "Erstelle einen Kalender für zwölf aufeinanderfolgende Monate auf einer Seite. Wähle Startmonat und Wochenbeginn und drucke auf A4 oder US Letter oder speichere als PDF.",
+      },
+      en: {
+        name: "Printable Yearly Calendar",
+        description:
+          "Make a one-page calendar for any 12 consecutive months. Choose a start month and first weekday, then print on A4 or US Letter or save as PDF.",
+      },
+      es: {
+        name: "Calendario anual para imprimir",
+        description:
+          "Crea en una página un calendario de 12 meses consecutivos. Elige el mes inicial y el primer día de la semana, e imprime en A4 o Carta estadounidense o guarda como PDF.",
+      },
+      fr: {
+        name: "Calendrier annuel à imprimer",
+        description:
+          "Créez sur une page un calendrier de 12 mois consécutifs. Choisissez le mois de départ et le premier jour de la semaine, puis imprimez sur A4 ou US Letter ou enregistrez en PDF.",
+      },
+      he: {
+        name: "לוח שנה שנתי להדפסה",
+        description:
+          "צרו לוח שנה בעמוד אחד לכל 12 חודשים רצופים. בחרו חודש התחלה ויום ראשון בשבוע, והדפיסו על A4 או US Letter או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वार्षिक कैलेंडर",
+        description:
+          "लगातार 12 महीनों का कैलेंडर एक पेज पर बनाएँ। शुरुआती महीना और सप्ताह का पहला दिन चुनें, फिर A4 या US Letter पर प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Kalender Tahunan Siap Cetak",
+        description:
+          "Buat kalender 12 bulan berturut-turut dalam satu halaman. Pilih bulan awal dan hari pertama minggu, lalu cetak di A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Calendario annuale da stampare",
+        description:
+          "Crea su una pagina un calendario di 12 mesi consecutivi. Scegli il mese iniziale e il primo giorno della settimana, poi stampa su A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷用年間カレンダー",
+        description:
+          "連続する12か月を1ページにまとめます。開始月と週の開始曜日を選び、A4またはUS Letterに印刷するかPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 연간 달력",
+        description:
+          "연속된 12개월을 한 페이지에 만드세요. 시작 월과 주의 시작 요일을 선택하고 A4 또는 US Letter에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalendar Tahunan untuk Dicetak",
+        description:
+          "Buat kalendar 12 bulan berturut-turut pada satu halaman. Pilih bulan mula dan hari pertama minggu, kemudian cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Jaarkalender om af te drukken",
+        description:
+          "Maak een kalender voor 12 opeenvolgende maanden op één pagina. Kies de startmaand en eerste dag van de week en druk af op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Årskalender til utskrift",
+        description:
+          "Lag en kalender for 12 sammenhengende måneder på én side. Velg startmåned og første ukedag, og skriv ut på A4 eller US Letter eller lagre som PDF.",
+      },
+      pl: {
+        name: "Kalendarz roczny do druku",
+        description:
+          "Utwórz kalendarz na jednej stronie dla dowolnych 12 kolejnych miesięcy. Wybierz miesiąc początkowy i pierwszy dzień tygodnia, a potem drukuj na A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Calendário anual para imprimir",
+        description:
+          "Crie em uma página um calendário de 12 meses consecutivos. Escolha o mês inicial e o primeiro dia da semana e imprima em A4 ou Carta dos EUA ou salve em PDF.",
+      },
+      ru: {
+        name: "Годовой календарь для печати",
+        description:
+          "Создайте календарь на одной странице для любых 12 месяцев подряд. Выберите начальный месяц и первый день недели, распечатайте на A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Årskalender att skriva ut",
+        description:
+          "Skapa en kalender för 12 månader i följd på en sida. Välj startmånad och första veckodag och skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ปฏิทินรายปีสำหรับพิมพ์",
+        description:
+          "สร้างปฏิทิน 12 เดือนต่อเนื่องในหน้าเดียว เลือกเดือนเริ่มต้นและวันแรกของสัปดาห์ แล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Yıllık Takvim",
+        description:
+          "Art arda gelen 12 ay için tek sayfalık takvim oluşturun. Başlangıç ayını ve haftanın ilk gününü seçin; A4 veya US Letter üzerine yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Lịch năm có thể in",
+        description:
+          "Tạo lịch 12 tháng liên tiếp trên một trang. Chọn tháng bắt đầu và ngày đầu tuần, rồi in trên giấy A4 hoặc US Letter hay lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印年历",
+        description:
+          "自选起始月份和每周起始日，将连续 12 个月排在一页上。可制作全年、学年或财年日历，用 A4 或 US Letter 纸打印，或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印年曆",
+        description:
+          "自訂起始月份和每週起始日，將連續 12 個月排在同一頁。可製作全年、學年或會計年度的年曆，用 A4 或 US Letter 紙張列印，或另存為 PDF。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "printable-monthly-calendar",
+      "printable-weekly-schedule",
+      "iso-week-number-calculator",
     ],
   },
   "printer-test-page-generator": {

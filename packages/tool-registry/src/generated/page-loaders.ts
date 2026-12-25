@@ -1035,6 +1035,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-monthly-calendar/page"),
   "printable-weekly-schedule": () =>
     import("@tool/printable-weekly-schedule/page"),
+  "printable-yearly-calendar": () =>
+    import("@tool/printable-yearly-calendar/page"),
   "printer-test-page-generator": () =>
     import("@tool/printer-test-page-generator/page"),
   "probability-distribution-calculator": () =>

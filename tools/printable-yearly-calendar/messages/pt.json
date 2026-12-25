@@ -1,0 +1,11 @@
+{
+  "year": "Ano inicial",
+  "month": "Mês inicial",
+  "start": "Semana começa em",
+  "paper": "Tamanho do papel",
+  "previous": "Ano anterior",
+  "next": "Próximo ano",
+  "today": "Este ano",
+  "print": "Imprimir ou salvar PDF",
+  "invalid": "Digite um ano inicial de 1 a 9998."
+}

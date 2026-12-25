@@ -1,0 +1,11 @@
+{
+  "year": "Startjaar",
+  "month": "Startmaand",
+  "start": "Week begint op",
+  "paper": "Papierformaat",
+  "previous": "Vorig jaar",
+  "next": "Volgend jaar",
+  "today": "Dit jaar",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Voer een startjaar van 1 tot 9998 in."
+}

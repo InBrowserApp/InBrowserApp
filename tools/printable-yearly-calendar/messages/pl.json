@@ -1,0 +1,11 @@
+{
+  "year": "Rok początkowy",
+  "month": "Miesiąc początkowy",
+  "start": "Początek tygodnia",
+  "paper": "Format papieru",
+  "previous": "Poprzedni rok",
+  "next": "Następny rok",
+  "today": "Ten rok",
+  "print": "Drukuj lub zapisz PDF",
+  "invalid": "Wpisz rok początkowy od 1 do 9998."
+}

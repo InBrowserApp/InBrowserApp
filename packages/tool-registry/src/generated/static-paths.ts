@@ -76914,6 +76914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-yearly-calendar",
+    language: "ar",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "de",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "en",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "es",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "fr",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "he",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "hi",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "id",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "it",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "ja",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "ko",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "ms",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "nl",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "no",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "pl",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "pt",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "ru",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "sv",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "th",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "tr",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "vi",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-yearly-calendar",
+    language: "zh-TW",
+  },
+  {
     slug: "printer-test-page-generator",
     language: "ar",
   },

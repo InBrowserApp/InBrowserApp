@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "time",
+    name: "印刷用年間カレンダー",
+    slug: "printable-yearly-calendar",
+  },
+  {
     category: "pdf",
     name: "プリンターのテストページ作成",
     slug: "printer-test-page-generator",

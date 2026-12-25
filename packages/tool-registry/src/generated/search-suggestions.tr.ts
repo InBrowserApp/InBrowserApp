@@ -4183,6 +4183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "time",
+    name: "Yazdırılabilir Yıllık Takvim",
+    slug: "printable-yearly-calendar",
+  },
+  {
     category: "pdf",
     name: "Yazıcı Test Sayfası Oluşturucu",
     slug: "printer-test-page-generator",
