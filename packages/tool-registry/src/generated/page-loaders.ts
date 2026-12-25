@@ -300,6 +300,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "css-text-shadow-generator": () =>
     import("@tool/css-text-shadow-generator/page"),
   "css-transform-generator": () => import("@tool/css-transform-generator/page"),
+  "csv-delimiter-converter": () => import("@tool/csv-delimiter-converter/page"),
   "csv-duplicate-remover": () => import("@tool/csv-duplicate-remover/page"),
   "csv-editor": () => import("@tool/csv-editor/page"),
   "csv-excel-coordinate-map": () =>

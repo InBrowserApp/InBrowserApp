@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Convertisseur de séparateurs CSV",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Supprimer les doublons CSV",
     slug: "csv-duplicate-remover",
   },

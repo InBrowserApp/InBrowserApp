@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV Ayırıcı Değiştirme",
+    slug: "csv-delimiter-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV Yinelenen Satırları Kaldırma",
     slug: "csv-duplicate-remover",
   },

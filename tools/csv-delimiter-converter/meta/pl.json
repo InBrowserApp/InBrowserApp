@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter separatorów CSV",
+  "description": "Zmień separator pól w pliku CSV na przecinek, średnik, tabulator lub pionową kreskę. Konwertuj CSV na TSV i TSV na CSV z zachowaniem układu wierszy i treści pól w cudzysłowach."
+}

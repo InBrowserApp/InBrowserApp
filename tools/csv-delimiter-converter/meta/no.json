@@ -1,0 +1,4 @@
+{
+  "name": "Endre skilletegn i CSV-filer",
+  "description": "Bytt mellom komma, semikolon, tabulator og loddrett strek som skilletegn i CSV-filer. Konverter CSV til TSV eller TSV til CSV uten å dele opp rader eller verdier i anførselstegn."
+}

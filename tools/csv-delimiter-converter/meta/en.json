@@ -1,0 +1,4 @@
+{
+  "name": "CSV Delimiter Converter",
+  "description": "Change CSV separators between commas, semicolons, tabs and pipes. Convert CSV to TSV or TSV to CSV while keeping quoted values and rows intact."
+}

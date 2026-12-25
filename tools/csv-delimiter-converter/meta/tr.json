@@ -1,0 +1,4 @@
+{
+  "name": "CSV Ayırıcı Değiştirme",
+  "description": "CSV dosyanızın alan ayırıcısını virgül, noktalı virgül, sekme veya dikey çizgi olarak değiştirin. Tırnak içindeki değerleri ve satırları koruyarak CSV’yi TSV’ye veya TSV’yi CSV’ye dönüştürün."
+}

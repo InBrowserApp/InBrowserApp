@@ -1,0 +1,4 @@
+{
+  "name": "Byt avgränsare i CSV-filer",
+  "description": "Byt mellan kommatecken, semikolon, tabbar och lodräta streck som avgränsare i CSV-filer. Konvertera CSV till TSV eller TSV till CSV och behåll rader och värden inom citattecken intakta."
+}

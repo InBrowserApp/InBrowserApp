@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de delimitadores CSV",
+  "description": "Altere o separador de campos de um CSV para vírgula, ponto e vírgula, tabulação ou barra vertical. Converta CSV em TSV ou TSV em CSV sem alterar as linhas nem dividir valores entre aspas."
+}

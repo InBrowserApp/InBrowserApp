@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Trennzeichen ändern",
+  "description": "Wechsle zwischen Komma, Semikolon, Tabulator und senkrechtem Strich als Feldtrennzeichen. Wandle CSV in TSV oder TSV in CSV um. Zeilen und Werte in Anführungszeichen bleiben erhalten."
+}

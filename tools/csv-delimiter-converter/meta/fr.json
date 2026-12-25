@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de séparateurs CSV",
+  "description": "Changez le séparateur de vos fichiers CSV en choisissant la virgule, le point-virgule, la tabulation ou la barre verticale. Convertissez un CSV en TSV ou inversement en préservant les lignes et les valeurs entre guillemets."
+}

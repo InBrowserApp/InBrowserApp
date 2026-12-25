@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Pemisah CSV",
+  "description": "Ubah pemisah kolom CSV menjadi koma, titik koma, tab, atau garis vertikal. Konversi CSV ke TSV atau TSV ke CSV tanpa mengubah isi sel dalam tanda kutip atau susunan baris."
+}
