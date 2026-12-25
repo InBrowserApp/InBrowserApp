@@ -1,0 +1,20 @@
+{
+  "currency": "Currency",
+  "total": "Total cash",
+  "expected": "Expected cash (optional)",
+  "over": "Over",
+  "short": "Short",
+  "match": "Cash matches",
+  "notes": "Banknotes",
+  "coins": "Coins",
+  "value": "Value",
+  "quantity": "Quantity",
+  "amount": "Amount",
+  "clear": "Clear count",
+  "copy": "Copy breakdown",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "countError": "Enter a whole number from 0 to 999,999.",
+  "amountError": "Enter a nonnegative amount without a currency symbol, using up to 13 digits before the decimal and {digits} decimal places.",
+  "hint": "Enter how many of each you have. Each currency keeps a separate count until you reload."
+}

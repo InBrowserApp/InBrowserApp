@@ -157,6 +157,7 @@
     "@tool/capo-chord-transposer": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",
+    "@tool/cash-counter": "workspace:*",
     "@tool/cb7-reader": "workspace:*",
     "@tool/cb7-to-pdf-converter": "workspace:*",
     "@tool/cbor-messagepack-converter": "workspace:*",

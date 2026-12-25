@@ -1,0 +1,20 @@
+{
+  "currency": "Valuta",
+  "total": "Kontanter totalt",
+  "expected": "Förväntat belopp i kassan (valfritt)",
+  "over": "Överskott",
+  "short": "Underskott",
+  "match": "Kassan stämmer",
+  "notes": "Sedlar",
+  "coins": "Mynt",
+  "value": "Valör",
+  "quantity": "Antal",
+  "amount": "Belopp",
+  "clear": "Rensa räkning",
+  "copy": "Kopiera sammanställning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "countError": "Ange ett heltal från 0 till 999 999.",
+  "amountError": "Ange ett icke-negativt belopp utan valutasymbol, med högst 13 siffror före decimaltecknet och {digits} decimaler.",
+  "hint": "Ange antalet av varje sedel och mynt. Varje valuta behåller sin egen räkning tills du laddar om sidan."
+}

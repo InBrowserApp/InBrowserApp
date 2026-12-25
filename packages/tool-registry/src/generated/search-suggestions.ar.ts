@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "حاسبة عدّ النقود",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "قارئ القصص المصوّرة CB7",
     slug: "cb7-reader",

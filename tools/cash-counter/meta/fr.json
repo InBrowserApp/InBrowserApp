@@ -1,0 +1,4 @@
+{
+  "name": "Compteur de caisse",
+  "description": "Comptez les billets et pièces par valeur, comparez le total au montant attendu en caisse et copiez le détail."
+}

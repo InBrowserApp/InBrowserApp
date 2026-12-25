@@ -20158,6 +20158,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["text-statistics", "text-line-sorter"],
   },
   {
+    slug: "cash-counter",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "cash counter",
+      "money counter",
+      "cash counting calculator",
+      "cash drawer",
+      "denomination calculator",
+      "banknotes",
+      "coins",
+      "cash register",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عدّ النقود",
+        description:
+          "احسب النقود حسب الفئة. أدخل عدد الأوراق النقدية والعملات المعدنية لمعرفة إجمالي الصندوق ومقارنة المبلغ المتوقع ونسخ التفاصيل.",
+      },
+      de: {
+        name: "Bargeldzähler",
+        description:
+          "Banknoten und Münzen nach Nennwert zählen, den Kassenbestand mit dem Soll vergleichen und die Aufstellung kopieren.",
+      },
+      en: {
+        name: "Cash Counter",
+        description:
+          "Count cash by denomination. Enter banknote and coin quantities to total your cash drawer, check for an overage or shortage and copy the breakdown.",
+      },
+      es: {
+        name: "Contador de efectivo",
+        description:
+          "Cuenta billetes y monedas por denominación, compara el efectivo de caja con el importe esperado y copia el desglose.",
+      },
+      fr: {
+        name: "Compteur de caisse",
+        description:
+          "Comptez les billets et pièces par valeur, comparez le total au montant attendu en caisse et copiez le détail.",
+      },
+      he: {
+        name: "מחשבון ספירת מזומנים",
+        description:
+          "ספירת מזומנים לפי ערך נקוב. הזינו כמויות של שטרות ומטבעות לחישוב הסכום בקופה, בדיקת עודף או חוסר והעתקת הפירוט.",
+      },
+      hi: {
+        name: "नकद गणना कैलकुलेटर",
+        description:
+          "मूल्यवर्ग के अनुसार नोट और सिक्के गिनें, नकद की कमी या अधिकता जाँचें और विवरण कॉपी करें।",
+      },
+      id: {
+        name: "Penghitung Uang Tunai",
+        description:
+          "Hitung uang tunai berdasarkan pecahan, periksa selisih kas dan salin rinciannya.",
+      },
+      it: {
+        name: "Contatore di contanti",
+        description:
+          "Conta banconote e monete per taglio, confronta il totale con il saldo previsto in cassa e copia il dettaglio.",
+      },
+      ja: {
+        name: "現金計算機",
+        description:
+          "紙幣と硬貨を金種別に数え、現金の合計とレジの過不足を確認。内訳もコピーできます。",
+      },
+      ko: {
+        name: "현금 계산기",
+        description:
+          "지폐와 동전의 권종별 수량을 입력해 현금 합계와 시재 차액을 확인하고 내역을 복사합니다.",
+      },
+      ms: {
+        name: "Pengira Wang Tunai",
+        description:
+          "Kira wang tunai mengikut denominasi, semak lebihan atau kekurangan dan salin pecahannya.",
+      },
+      nl: {
+        name: "Geldteller",
+        description:
+          "Tel bankbiljetten en munten per waarde, vergelijk de kasinhoud met het verwachte bedrag en kopieer het overzicht.",
+      },
+      no: {
+        name: "Kontantteller",
+        description:
+          "Tell sedler og mynter etter verdi, sammenlign kassebeholdningen med forventet beløp og kopier oversikten.",
+      },
+      pl: {
+        name: "Licznik gotówki",
+        description:
+          "Policz gotówkę według nominałów. Wpisz liczbę banknotów i monet, sprawdź nadwyżkę lub niedobór w kasie i skopiuj zestawienie.",
+      },
+      pt: {
+        name: "Contador de dinheiro",
+        description:
+          "Conte cédulas e moedas por valor, compare o dinheiro em caixa com o valor esperado e copie o detalhamento.",
+      },
+      ru: {
+        name: "Калькулятор наличных",
+        description:
+          "Посчитайте наличные по номиналам: укажите количество банкнот и монет, сверьте сумму в кассе с ожидаемой и скопируйте расчёт.",
+      },
+      sv: {
+        name: "Kontanträknare",
+        description:
+          "Räkna sedlar och mynt efter valör, jämför kassan med förväntat belopp och kopiera sammanställningen.",
+      },
+      th: {
+        name: "เครื่องนับเงินสด",
+        description:
+          "นับธนบัตรและเหรียญตามมูลค่า ตรวจสอบเงินสดขาดหรือเกิน และคัดลอกรายละเอียดได้",
+      },
+      tr: {
+        name: "Nakit Sayma Hesaplayıcı",
+        description:
+          "Nakit parayı kupürlere göre sayın. Banknot ve madeni para adetlerini girerek kasa toplamını, fazlayı veya açığı görün ve dökümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ đếm tiền mặt",
+        description:
+          "Đếm tiền giấy và tiền xu theo mệnh giá, đối chiếu chênh lệch quỹ và sao chép bảng kê.",
+      },
+      "zh-CN": {
+        name: "现金清点计算器",
+        description:
+          "按面额清点纸币和硬币，计算现金总额、核对收银差额并复制明细。",
+      },
+      "zh-TW": {
+        name: "現金清點計算機",
+        description:
+          "依面額清點紙鈔和硬幣，計算現金總額、核對收銀差額並複製明細。",
+      },
+    },
+    relatedTools: [
+      "tally-counter",
+      "monthly-budget-calculator",
+      "bill-splitter",
+      "invoice-receipt-generator",
+    ],
+  },
+  {
     slug: "cb7-reader",
     category: "ebook",
     icon: "book-open",
@@ -179100,6 +179238,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-cleanup"],
     relatedTools: ["text-statistics", "text-line-sorter"],
+  },
+  "cash-counter": {
+    slug: "cash-counter",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "cash counter",
+      "money counter",
+      "cash counting calculator",
+      "cash drawer",
+      "denomination calculator",
+      "banknotes",
+      "coins",
+      "cash register",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عدّ النقود",
+        description:
+          "احسب النقود حسب الفئة. أدخل عدد الأوراق النقدية والعملات المعدنية لمعرفة إجمالي الصندوق ومقارنة المبلغ المتوقع ونسخ التفاصيل.",
+      },
+      de: {
+        name: "Bargeldzähler",
+        description:
+          "Banknoten und Münzen nach Nennwert zählen, den Kassenbestand mit dem Soll vergleichen und die Aufstellung kopieren.",
+      },
+      en: {
+        name: "Cash Counter",
+        description:
+          "Count cash by denomination. Enter banknote and coin quantities to total your cash drawer, check for an overage or shortage and copy the breakdown.",
+      },
+      es: {
+        name: "Contador de efectivo",
+        description:
+          "Cuenta billetes y monedas por denominación, compara el efectivo de caja con el importe esperado y copia el desglose.",
+      },
+      fr: {
+        name: "Compteur de caisse",
+        description:
+          "Comptez les billets et pièces par valeur, comparez le total au montant attendu en caisse et copiez le détail.",
+      },
+      he: {
+        name: "מחשבון ספירת מזומנים",
+        description:
+          "ספירת מזומנים לפי ערך נקוב. הזינו כמויות של שטרות ומטבעות לחישוב הסכום בקופה, בדיקת עודף או חוסר והעתקת הפירוט.",
+      },
+      hi: {
+        name: "नकद गणना कैलकुलेटर",
+        description:
+          "मूल्यवर्ग के अनुसार नोट और सिक्के गिनें, नकद की कमी या अधिकता जाँचें और विवरण कॉपी करें।",
+      },
+      id: {
+        name: "Penghitung Uang Tunai",
+        description:
+          "Hitung uang tunai berdasarkan pecahan, periksa selisih kas dan salin rinciannya.",
+      },
+      it: {
+        name: "Contatore di contanti",
+        description:
+          "Conta banconote e monete per taglio, confronta il totale con il saldo previsto in cassa e copia il dettaglio.",
+      },
+      ja: {
+        name: "現金計算機",
+        description:
+          "紙幣と硬貨を金種別に数え、現金の合計とレジの過不足を確認。内訳もコピーできます。",
+      },
+      ko: {
+        name: "현금 계산기",
+        description:
+          "지폐와 동전의 권종별 수량을 입력해 현금 합계와 시재 차액을 확인하고 내역을 복사합니다.",
+      },
+      ms: {
+        name: "Pengira Wang Tunai",
+        description:
+          "Kira wang tunai mengikut denominasi, semak lebihan atau kekurangan dan salin pecahannya.",
+      },
+      nl: {
+        name: "Geldteller",
+        description:
+          "Tel bankbiljetten en munten per waarde, vergelijk de kasinhoud met het verwachte bedrag en kopieer het overzicht.",
+      },
+      no: {
+        name: "Kontantteller",
+        description:
+          "Tell sedler og mynter etter verdi, sammenlign kassebeholdningen med forventet beløp og kopier oversikten.",
+      },
+      pl: {
+        name: "Licznik gotówki",
+        description:
+          "Policz gotówkę według nominałów. Wpisz liczbę banknotów i monet, sprawdź nadwyżkę lub niedobór w kasie i skopiuj zestawienie.",
+      },
+      pt: {
+        name: "Contador de dinheiro",
+        description:
+          "Conte cédulas e moedas por valor, compare o dinheiro em caixa com o valor esperado e copie o detalhamento.",
+      },
+      ru: {
+        name: "Калькулятор наличных",
+        description:
+          "Посчитайте наличные по номиналам: укажите количество банкнот и монет, сверьте сумму в кассе с ожидаемой и скопируйте расчёт.",
+      },
+      sv: {
+        name: "Kontanträknare",
+        description:
+          "Räkna sedlar och mynt efter valör, jämför kassan med förväntat belopp och kopiera sammanställningen.",
+      },
+      th: {
+        name: "เครื่องนับเงินสด",
+        description:
+          "นับธนบัตรและเหรียญตามมูลค่า ตรวจสอบเงินสดขาดหรือเกิน และคัดลอกรายละเอียดได้",
+      },
+      tr: {
+        name: "Nakit Sayma Hesaplayıcı",
+        description:
+          "Nakit parayı kupürlere göre sayın. Banknot ve madeni para adetlerini girerek kasa toplamını, fazlayı veya açığı görün ve dökümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ đếm tiền mặt",
+        description:
+          "Đếm tiền giấy và tiền xu theo mệnh giá, đối chiếu chênh lệch quỹ và sao chép bảng kê.",
+      },
+      "zh-CN": {
+        name: "现金清点计算器",
+        description:
+          "按面额清点纸币和硬币，计算现金总额、核对收银差额并复制明细。",
+      },
+      "zh-TW": {
+        name: "現金清點計算機",
+        description:
+          "依面額清點紙鈔和硬幣，計算現金總額、核對收銀差額並複製明細。",
+      },
+    },
+    relatedTools: [
+      "tally-counter",
+      "monthly-budget-calculator",
+      "bill-splitter",
+      "invoice-receipt-generator",
+    ],
   },
   "cb7-reader": {
     slug: "cb7-reader",

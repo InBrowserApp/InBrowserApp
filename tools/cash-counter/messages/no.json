@@ -1,0 +1,20 @@
+{
+  "currency": "Valuta",
+  "total": "Kontanter totalt",
+  "expected": "Forventet kontantbeløp (valgfritt)",
+  "over": "Overskudd",
+  "short": "Underskudd",
+  "match": "Kassen stemmer",
+  "notes": "Sedler",
+  "coins": "Mynter",
+  "value": "Verdi",
+  "quantity": "Antall",
+  "amount": "Beløp",
+  "clear": "Tøm telling",
+  "copy": "Kopier oversikt",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "countError": "Skriv inn et heltall fra 0 til 999 999.",
+  "amountError": "Skriv inn et ikke-negativt beløp uten valutasymbol, med opptil 13 sifre før desimalskillet og {digits} desimaler.",
+  "hint": "Skriv inn antallet av hver seddel og mynt. Hver valuta beholder sin egen telling til du laster siden på nytt."
+}

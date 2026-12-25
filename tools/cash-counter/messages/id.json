@@ -1,0 +1,20 @@
+{
+  "currency": "Mata uang",
+  "total": "Total uang tunai",
+  "expected": "Kas yang diharapkan (opsional)",
+  "over": "Lebih",
+  "short": "Kurang",
+  "match": "Kas sesuai",
+  "notes": "Uang kertas",
+  "coins": "Uang logam",
+  "value": "Pecahan",
+  "quantity": "Jumlah lembar/keping",
+  "amount": "Nilai",
+  "clear": "Hapus hitungan",
+  "copy": "Salin rincian",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "countError": "Masukkan bilangan bulat dari 0 hingga 999.999.",
+  "amountError": "Masukkan nilai tidak negatif tanpa simbol mata uang, maksimal 13 digit sebelum desimal dan {digits} digit desimal.",
+  "hint": "Masukkan jumlah tiap pecahan. Hitungan setiap mata uang disimpan terpisah sampai halaman dimuat ulang."
+}

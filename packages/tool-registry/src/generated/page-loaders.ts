@@ -193,6 +193,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),
   "case-converter": () => import("@tool/case-converter/page"),
+  "cash-counter": () => import("@tool/cash-counter/page"),
   "cb7-reader": () => import("@tool/cb7-reader/page"),
   "cb7-to-pdf-converter": () => import("@tool/cb7-to-pdf-converter/page"),
   "cbor-messagepack-converter": () =>

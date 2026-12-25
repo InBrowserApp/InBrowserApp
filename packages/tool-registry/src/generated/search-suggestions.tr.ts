@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "Nakit Sayma Hesaplayıcı",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "CB7 Çizgi Roman Okuyucu",
     slug: "cb7-reader",

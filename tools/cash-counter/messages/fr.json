@@ -1,0 +1,20 @@
+{
+  "currency": "Devise",
+  "total": "Total en espèces",
+  "expected": "Montant attendu (facultatif)",
+  "over": "Excédent",
+  "short": "Manquant",
+  "match": "La caisse est juste",
+  "notes": "Billets",
+  "coins": "Pièces",
+  "value": "Valeur",
+  "quantity": "Quantité",
+  "amount": "Montant",
+  "clear": "Effacer le comptage",
+  "copy": "Copier le détail",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "countError": "Saisissez un nombre entier de 0 à 999 999.",
+  "amountError": "Saisissez un montant positif ou nul sans symbole monétaire, avec au plus 13 chiffres avant la virgule et {digits} décimales.",
+  "hint": "Indiquez le nombre de billets et de pièces de chaque valeur. Chaque devise conserve son comptage jusqu’au rechargement de la page."
+}

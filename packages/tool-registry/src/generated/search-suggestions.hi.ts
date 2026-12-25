@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "नकद गणना कैलकुलेटर",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "CB7 कॉमिक रीडर",
     slug: "cb7-reader",

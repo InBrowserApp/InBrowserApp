@@ -1,0 +1,20 @@
+{
+  "currency": "Mata wang",
+  "total": "Jumlah tunai",
+  "expected": "Tunai dijangka (pilihan)",
+  "over": "Lebihan",
+  "short": "Kekurangan",
+  "match": "Tunai sepadan",
+  "notes": "Wang kertas",
+  "coins": "Syiling",
+  "value": "Denominasi",
+  "quantity": "Kuantiti",
+  "amount": "Jumlah",
+  "clear": "Kosongkan kiraan",
+  "copy": "Salin pecahan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "countError": "Masukkan nombor bulat dari 0 hingga 999,999.",
+  "amountError": "Masukkan amaun bukan negatif tanpa simbol mata wang, dengan sehingga 13 digit sebelum perpuluhan dan {digits} tempat perpuluhan.",
+  "hint": "Masukkan kuantiti setiap denominasi. Kiraan bagi setiap mata wang disimpan berasingan sehingga halaman dimuat semula."
+}

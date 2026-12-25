@@ -13802,6 +13802,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cash-counter",
+    language: "ar",
+  },
+  {
+    slug: "cash-counter",
+    language: "de",
+  },
+  {
+    slug: "cash-counter",
+    language: "en",
+  },
+  {
+    slug: "cash-counter",
+    language: "es",
+  },
+  {
+    slug: "cash-counter",
+    language: "fr",
+  },
+  {
+    slug: "cash-counter",
+    language: "he",
+  },
+  {
+    slug: "cash-counter",
+    language: "hi",
+  },
+  {
+    slug: "cash-counter",
+    language: "id",
+  },
+  {
+    slug: "cash-counter",
+    language: "it",
+  },
+  {
+    slug: "cash-counter",
+    language: "ja",
+  },
+  {
+    slug: "cash-counter",
+    language: "ko",
+  },
+  {
+    slug: "cash-counter",
+    language: "ms",
+  },
+  {
+    slug: "cash-counter",
+    language: "nl",
+  },
+  {
+    slug: "cash-counter",
+    language: "no",
+  },
+  {
+    slug: "cash-counter",
+    language: "pl",
+  },
+  {
+    slug: "cash-counter",
+    language: "pt",
+  },
+  {
+    slug: "cash-counter",
+    language: "ru",
+  },
+  {
+    slug: "cash-counter",
+    language: "sv",
+  },
+  {
+    slug: "cash-counter",
+    language: "th",
+  },
+  {
+    slug: "cash-counter",
+    language: "tr",
+  },
+  {
+    slug: "cash-counter",
+    language: "vi",
+  },
+  {
+    slug: "cash-counter",
+    language: "zh-CN",
+  },
+  {
+    slug: "cash-counter",
+    language: "zh-TW",
+  },
+  {
     slug: "cb7-reader",
     language: "ar",
   },

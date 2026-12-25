@@ -1,0 +1,4 @@
+{
+  "name": "Contador de efectivo",
+  "description": "Cuenta billetes y monedas por denominación, compara el efectivo de caja con el importe esperado y copia el desglose."
+}

@@ -1,0 +1,20 @@
+{
+  "currency": "Para birimi",
+  "total": "Toplam nakit",
+  "expected": "Beklenen nakit (isteğe bağlı)",
+  "over": "Fazla",
+  "short": "Açık",
+  "match": "Kasa tutarı eşleşiyor",
+  "notes": "Banknotlar",
+  "coins": "Madeni paralar",
+  "value": "Değer",
+  "quantity": "Adet",
+  "amount": "Tutar",
+  "clear": "Sayımı temizle",
+  "copy": "Dökümü kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "countError": "0 ile 999.999 arasında bir tam sayı girin.",
+  "amountError": "Para birimi simgesi olmadan, ondalık ayırıcıdan önce en fazla 13 basamak ve sonra {digits} basamak içeren negatif olmayan bir tutar girin.",
+  "hint": "Her değerden kaç adet olduğunu girin. Her para biriminin sayımı sayfa yeniden yüklenene kadar ayrı tutulur."
+}

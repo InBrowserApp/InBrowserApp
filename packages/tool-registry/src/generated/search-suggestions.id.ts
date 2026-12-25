@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "Penghitung Uang Tunai",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "Pembaca Komik CB7",
     slug: "cb7-reader",

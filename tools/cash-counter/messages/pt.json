@@ -1,0 +1,20 @@
+{
+  "currency": "Moeda",
+  "total": "Total em dinheiro",
+  "expected": "Valor esperado em caixa (opcional)",
+  "over": "Sobra",
+  "short": "Falta",
+  "match": "O caixa confere",
+  "notes": "Cédulas",
+  "coins": "Moedas",
+  "value": "Valor",
+  "quantity": "Quantidade",
+  "amount": "Total",
+  "clear": "Limpar contagem",
+  "copy": "Copiar detalhamento",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "countError": "Digite um número inteiro de 0 a 999.999.",
+  "amountError": "Digite um valor não negativo sem símbolo de moeda, com até 13 dígitos antes da vírgula e {digits} casas decimais.",
+  "hint": "Informe a quantidade de cada cédula e moeda. Cada moeda mantém uma contagem separada até você recarregar a página."
+}

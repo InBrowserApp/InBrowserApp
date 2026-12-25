@@ -1,0 +1,20 @@
+{
+  "currency": "Tiền tệ",
+  "total": "Tổng tiền mặt",
+  "expected": "Tiền mặt dự kiến (không bắt buộc)",
+  "over": "Thừa",
+  "short": "Thiếu",
+  "match": "Tiền khớp",
+  "notes": "Tiền giấy",
+  "coins": "Tiền xu",
+  "value": "Mệnh giá",
+  "quantity": "Số lượng",
+  "amount": "Thành tiền",
+  "clear": "Xóa lượt đếm",
+  "copy": "Sao chép bảng kê",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "countError": "Nhập số nguyên từ 0 đến 999.999.",
+  "amountError": "Nhập số tiền không âm, không có ký hiệu tiền tệ, tối đa 13 chữ số trước dấu thập phân và {digits} chữ số thập phân.",
+  "hint": "Nhập số lượng từng mệnh giá. Mỗi loại tiền có lượt đếm riêng cho đến khi tải lại trang."
+}
