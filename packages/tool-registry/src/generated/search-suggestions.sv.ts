@@ -5354,7 +5354,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
-    name: "Videobithastighetskalkylator",
+    name: "Beräkna bithastighet för video",
     slug: "video-bitrate-calculator",
   },
   {

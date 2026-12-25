@@ -142716,7 +142716,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Рассчитайте средний битрейт видео для заданного размера файла или оцените размер записи по длительности и битрейту с учётом звука.",
       },
       sv: {
-        name: "Videobithastighetskalkylator",
+        name: "Beräkna bithastighet för video",
         description:
           "Beräkna genomsnittlig videobithastighet för en målfilstorlek eller uppskatta inspelningens storlek utifrån längd och bithastighet, inklusive ljud.",
       },
@@ -293929,7 +293929,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Рассчитайте средний битрейт видео для заданного размера файла или оцените размер записи по длительности и битрейту с учётом звука.",
       },
       sv: {
-        name: "Videobithastighetskalkylator",
+        name: "Beräkna bithastighet för video",
         description:
           "Beräkna genomsnittlig videobithastighet för en målfilstorlek eller uppskatta inspelningens storlek utifrån längd och bithastighet, inklusive ljud.",
       },
