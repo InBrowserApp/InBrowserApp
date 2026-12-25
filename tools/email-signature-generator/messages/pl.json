@@ -26,5 +26,5 @@
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
   "hint": "Wklej podpis w ustawieniach poczty. Kod HTML wklejaj tylko w edytorze kodu źródłowego.",
-  "fallback": "Kopiowanie z formatowaniem jest tutaj niedostępne. Skopiuj zwykły tekst lub ręcznie zaznacz podpis w podglądzie."
+  "fallback": "Kopiowanie z formatowaniem jest tutaj niedostępne. Zaznacz podpis w podglądzie i skopiuj go ręcznie."
 }

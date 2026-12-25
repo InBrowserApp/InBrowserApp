@@ -26,5 +26,5 @@
   "copied": "Copied",
   "failed": "Could not copy",
   "hint": "Paste the signature into your email settings. Use HTML only in a source editor.",
-  "fallback": "Formatted copying is unavailable here. Copy plain text or select the preview manually."
+  "fallback": "Formatted copying is unavailable here. Select the signature in the preview and copy it manually."
 }

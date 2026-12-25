@@ -26,5 +26,5 @@
   "copied": "Disalin",
   "failed": "Tidak dapat menyalin",
   "hint": "Tampal tandatangan dalam tetapan e-mel anda. Gunakan HTML hanya dalam penyunting kod sumber.",
-  "fallback": "Tandatangan berformat tidak dapat disalin di sini. Salin teks biasa atau pilih kandungan pratonton secara manual."
+  "fallback": "Tandatangan berformat tidak dapat disalin di sini. Pilih tandatangan dalam pratonton dan salin secara manual."
 }

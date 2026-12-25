@@ -26,5 +26,5 @@
   "copied": "Copié",
   "failed": "Échec de la copie",
   "hint": "Collez la signature dans les paramètres de votre messagerie. Utilisez le code HTML uniquement dans un éditeur de code source.",
-  "fallback": "La copie avec mise en forme est indisponible ici. Copiez la signature en texte brut ou sélectionnez-la directement dans l’aperçu."
+  "fallback": "La copie avec mise en forme est indisponible ici. Sélectionnez la signature dans l’aperçu et copiez-la manuellement."
 }

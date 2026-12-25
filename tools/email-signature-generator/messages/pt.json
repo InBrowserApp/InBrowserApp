@@ -26,5 +26,5 @@
   "copied": "Copiado",
   "failed": "Não foi possível copiar",
   "hint": "Cole a assinatura nas configurações do seu e-mail. Use o HTML apenas em um editor de código-fonte.",
-  "fallback": "Não é possível copiar a assinatura com formatação aqui. Copie o texto sem formatação ou selecione a assinatura manualmente na prévia."
+  "fallback": "Não é possível copiar a assinatura com formatação aqui. Selecione a assinatura na prévia e copie-a manualmente."
 }

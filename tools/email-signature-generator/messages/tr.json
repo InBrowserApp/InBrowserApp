@@ -26,5 +26,5 @@
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız oldu",
   "hint": "İmzayı e-posta ayarlarındaki imza alanına yapıştırın. HTML kodunu yalnızca kaynak kodu düzenleyicisinde kullanın.",
-  "fallback": "Burada biçimlendirmeyi koruyarak kopyalama yapılamıyor. Düz metin olarak kopyalayın veya önizlemedeki imzayı elle seçin."
+  "fallback": "Burada biçimlendirmeyi koruyarak kopyalama yapılamıyor. Önizlemedeki imzayı elle seçip kopyalayın."
 }

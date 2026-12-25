@@ -26,5 +26,5 @@
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
   "hint": "Füge die Signatur in den Einstellungen deines E-Mail-Programms ein. Verwende den HTML-Code nur in einem Quelltexteditor.",
-  "fallback": "Die Formatierung lässt sich hier nicht mitkopieren. Kopiere die Signatur als reinen Text oder markiere sie von Hand in der Vorschau."
+  "fallback": "Die Formatierung lässt sich hier nicht mitkopieren. Markiere die Signatur in der Vorschau und kopiere sie von Hand."
 }

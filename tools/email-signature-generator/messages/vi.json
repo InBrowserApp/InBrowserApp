@@ -26,5 +26,5 @@
   "copied": "Đã sao chép",
   "failed": "Không thể sao chép",
   "hint": "Dán chữ ký vào phần cài đặt email. Chỉ dán mã HTML vào trình soạn thảo mã nguồn.",
-  "fallback": "Bạn không thể sao chép kèm định dạng tại đây. Hãy sao chép văn bản thuần túy hoặc tự chọn nội dung trong bản xem trước."
+  "fallback": "Bạn không thể sao chép kèm định dạng tại đây. Hãy chọn chữ ký trong bản xem trước rồi sao chép thủ công."
 }

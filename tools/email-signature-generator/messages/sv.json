@@ -26,5 +26,5 @@
   "copied": "Kopierat",
   "failed": "Det gick inte att kopiera",
   "hint": "Klistra in signaturen i e-postinställningarna. Använd bara HTML-koden i en källkodsredigerare.",
-  "fallback": "Det går inte att kopiera med formatering här. Kopiera som ren text eller markera signaturen manuellt i förhandsgranskningen."
+  "fallback": "Det går inte att kopiera med formatering här. Markera signaturen i förhandsgranskningen och kopiera den manuellt."
 }

@@ -26,5 +26,5 @@
   "copied": "Copiato",
   "failed": "Impossibile copiare",
   "hint": "Incolla la firma nelle impostazioni della posta elettronica. Usa l’HTML solo in un editor di codice sorgente.",
-  "fallback": "Qui non è possibile copiare la firma con la formattazione. Copiala come testo semplice oppure selezionala manualmente nell’anteprima."
+  "fallback": "Qui non è possibile copiare la firma con la formattazione. Selezionala nell’anteprima e copiala manualmente."
 }

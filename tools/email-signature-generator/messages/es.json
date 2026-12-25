@@ -26,5 +26,5 @@
   "copied": "Copiado",
   "failed": "No se pudo copiar",
   "hint": "Pega la firma en la configuración de tu correo. Usa el HTML solo en un editor de código fuente.",
-  "fallback": "Aquí no se puede copiar con formato. Copia el texto sin formato o selecciona la firma manualmente en la vista previa."
+  "fallback": "Aquí no se puede copiar con formato. Selecciona la firma en la vista previa y cópiala manualmente."
 }

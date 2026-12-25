@@ -26,5 +26,5 @@
   "copied": "Disalin",
   "failed": "Gagal menyalin",
   "hint": "Tempel tanda tangan di setelan email Anda. Gunakan HTML hanya di editor kode sumber.",
-  "fallback": "Tanda tangan beserta formatnya tidak dapat disalin di sini. Salin teks biasa atau pilih tanda tangan secara manual di pratinjau."
+  "fallback": "Tanda tangan beserta formatnya tidak dapat disalin di sini. Pilih tanda tangan di pratinjau dan salin secara manual."
 }
