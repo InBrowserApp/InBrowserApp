@@ -1,0 +1,14 @@
+{
+  "input": "SVG 代码",
+  "placeholder": "在此粘贴 <svg> 元素…",
+  "example": "加载示例",
+  "clear": "清空",
+  "preview": "图像预览",
+  "format": "输出格式",
+  "data": "数据 URL",
+  "copy": "复制",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "invalid": "请粘贴以 <svg> 为根元素且不含 DOCTYPE 的有效 XML。",
+  "previewError": "浏览器无法显示此 SVG。"
+}

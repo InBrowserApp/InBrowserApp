@@ -134273,6 +134273,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["svg-viewer", "svg-to-react-converter", "sprite-sheet-tool"],
   },
   {
+    slug: "svg-to-css-converter",
+    category: "web",
+    secondaryCategories: ["image"],
+    icon: "braces",
+    tags: [
+      "SVG to CSS",
+      "SVG URL encoder",
+      "SVG data URI",
+      "background-image",
+      "mask-image",
+      "percent encoding",
+      "inline SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محول SVG إلى CSS",
+        description:
+          "الصق كود SVG لمعاينة الصورة ونسخ background-image أو mask-image في CSS أو عنوان بيانات SVG مرمّز بالنسبة المئوية، دون رفع ملف.",
+      },
+      de: {
+        name: "SVG-zu-CSS-Konverter",
+        description:
+          "SVG-Code einfügen, das Bild vorab ansehen und ein CSS-background-image, mask-image oder eine prozentkodierte SVG-Daten-URL kopieren. Kein Datei-Upload nötig.",
+      },
+      en: {
+        name: "SVG to CSS Converter",
+        description:
+          "Paste SVG code to preview the image and copy a CSS background-image, mask-image or percent-encoded SVG data URL. No file upload needed.",
+      },
+      es: {
+        name: "Convertidor de SVG a CSS",
+        description:
+          "Pega código SVG para previsualizar la imagen y copiar un background-image, mask-image o URL de datos SVG codificada en porcentaje. Sin subir archivos.",
+      },
+      fr: {
+        name: "Convertisseur SVG en CSS",
+        description:
+          "Collez du code SVG pour prévisualiser l’image et copier un background-image, mask-image ou une URL de données SVG encodée en pourcentage. Aucun fichier à envoyer.",
+      },
+      he: {
+        name: "ממיר SVG ל-CSS",
+        description:
+          "הדבקת קוד SVG לתצוגה מקדימה והעתקת background-image או mask-image ל-CSS, או כתובת נתונים של SVG בקידוד אחוזים, ללא העלאת קובץ.",
+      },
+      hi: {
+        name: "SVG से CSS कन्वर्टर",
+        description:
+          "SVG कोड पेस्ट करके इमेज का प्रीव्यू देखें और CSS background-image, mask-image या प्रतिशत-एन्कोडेड SVG डेटा URL कॉपी करें। फ़ाइल अपलोड की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Konverter SVG ke CSS",
+        description:
+          "Tempel kode SVG untuk melihat pratinjau dan menyalin background-image, mask-image, atau URL data SVG dengan pengodean persen. Tidak perlu mengunggah berkas.",
+      },
+      it: {
+        name: "Convertitore da SVG a CSS",
+        description:
+          "Incolla codice SVG per visualizzare l’immagine e copiare un background-image, mask-image o URL dati SVG con codifica percentuale. Nessun file da caricare.",
+      },
+      ja: {
+        name: "SVG CSS 変換",
+        description:
+          "SVG コードを貼り付けて画像をプレビューし、CSS の background-image、mask-image、またはパーセントエンコードされた SVG データ URL をコピー。ファイルのアップロードは不要です。",
+      },
+      ko: {
+        name: "SVG CSS 변환기",
+        description:
+          "SVG 코드를 붙여 넣어 이미지를 미리 보고 CSS background-image, mask-image 또는 퍼센트 인코딩된 SVG 데이터 URL을 복사하세요. 파일 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Penukar SVG kepada CSS",
+        description:
+          "Tampal kod SVG untuk pratonton imej dan salin background-image, mask-image atau URL data SVG berkod peratus. Tidak perlu memuat naik fail.",
+      },
+      nl: {
+        name: "SVG naar CSS-converter",
+        description:
+          "Plak SVG-code om de afbeelding te bekijken en een CSS-background-image, mask-image of procentgecodeerde SVG-data-URL te kopiëren. Een bestand uploaden is niet nodig.",
+      },
+      no: {
+        name: "SVG til CSS-konverterer",
+        description:
+          "Lim inn SVG-kode for å forhåndsvise bildet og kopiere en CSS-background-image, mask-image eller prosentkodet SVG-data-URL. Ingen filopplasting er nødvendig.",
+      },
+      pl: {
+        name: "Konwerter SVG na CSS",
+        description:
+          "Wklej kod SVG, aby wyświetlić podgląd i skopiować background-image, mask-image lub adres danych SVG z kodowaniem procentowym. Bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Conversor de SVG para CSS",
+        description:
+          "Cole código SVG para pré-visualizar a imagem e copiar um background-image, mask-image ou URL de dados SVG com codificação percentual. Sem envio de arquivos.",
+      },
+      ru: {
+        name: "Конвертер SVG в CSS",
+        description:
+          "Вставьте код SVG, чтобы просмотреть изображение и скопировать background-image, mask-image или data URL SVG с процентным кодированием. Загрузка файла не нужна.",
+      },
+      sv: {
+        name: "SVG till CSS-konverterare",
+        description:
+          "Klistra in SVG-kod för att förhandsgranska bilden och kopiera en CSS-background-image, mask-image eller procentkodad SVG-data-URL. Ingen filuppladdning behövs.",
+      },
+      th: {
+        name: "เครื่องมือแปลง SVG เป็น CSS",
+        description:
+          "วางโค้ด SVG เพื่อดูตัวอย่างภาพและคัดลอก background-image, mask-image หรือ URL ข้อมูล SVG ที่เข้ารหัสเปอร์เซ็นต์ โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "SVG’den CSS’ye Dönüştürücü",
+        description:
+          "Görseli önizlemek ve CSS background-image, mask-image veya yüzde kodlamalı SVG veri URL’sini kopyalamak için SVG kodunu yapıştırın. Dosya yüklemek gerekmez.",
+      },
+      vi: {
+        name: "Công cụ chuyển SVG sang CSS",
+        description:
+          "Dán mã SVG để xem trước hình ảnh và sao chép background-image, mask-image hoặc URL dữ liệu SVG mã hóa phần trăm. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "SVG 转 CSS",
+        description:
+          "粘贴 SVG 代码即可预览图像，生成 CSS 背景或遮罩声明。可直接复制 background-image、mask-image 或经过百分号编码的数据 URL。",
+      },
+      "zh-TW": {
+        name: "SVG 轉 CSS",
+        description:
+          "貼上 SVG 程式碼即可預覽圖片，產生 CSS 背景或遮罩宣告。可直接複製 background-image、mask-image 或經過百分比編碼的資料 URL。",
+      },
+    },
+    relatedGroups: ["svg-processing", "css-effects"],
+    relatedTools: ["svg-optimizer", "svg-viewer", "file-to-data-uri-converter"],
+  },
+  {
     slug: "svg-to-dxf-converter",
     category: "3d-cad",
     secondaryCategories: ["diagram", "image"],
@@ -289494,6 +289628,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["svg-processing"],
     relatedTools: ["svg-viewer", "svg-to-react-converter", "sprite-sheet-tool"],
+  },
+  "svg-to-css-converter": {
+    slug: "svg-to-css-converter",
+    category: "web",
+    secondaryCategories: ["image"],
+    icon: "braces",
+    tags: [
+      "SVG to CSS",
+      "SVG URL encoder",
+      "SVG data URI",
+      "background-image",
+      "mask-image",
+      "percent encoding",
+      "inline SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محول SVG إلى CSS",
+        description:
+          "الصق كود SVG لمعاينة الصورة ونسخ background-image أو mask-image في CSS أو عنوان بيانات SVG مرمّز بالنسبة المئوية، دون رفع ملف.",
+      },
+      de: {
+        name: "SVG-zu-CSS-Konverter",
+        description:
+          "SVG-Code einfügen, das Bild vorab ansehen und ein CSS-background-image, mask-image oder eine prozentkodierte SVG-Daten-URL kopieren. Kein Datei-Upload nötig.",
+      },
+      en: {
+        name: "SVG to CSS Converter",
+        description:
+          "Paste SVG code to preview the image and copy a CSS background-image, mask-image or percent-encoded SVG data URL. No file upload needed.",
+      },
+      es: {
+        name: "Convertidor de SVG a CSS",
+        description:
+          "Pega código SVG para previsualizar la imagen y copiar un background-image, mask-image o URL de datos SVG codificada en porcentaje. Sin subir archivos.",
+      },
+      fr: {
+        name: "Convertisseur SVG en CSS",
+        description:
+          "Collez du code SVG pour prévisualiser l’image et copier un background-image, mask-image ou une URL de données SVG encodée en pourcentage. Aucun fichier à envoyer.",
+      },
+      he: {
+        name: "ממיר SVG ל-CSS",
+        description:
+          "הדבקת קוד SVG לתצוגה מקדימה והעתקת background-image או mask-image ל-CSS, או כתובת נתונים של SVG בקידוד אחוזים, ללא העלאת קובץ.",
+      },
+      hi: {
+        name: "SVG से CSS कन्वर्टर",
+        description:
+          "SVG कोड पेस्ट करके इमेज का प्रीव्यू देखें और CSS background-image, mask-image या प्रतिशत-एन्कोडेड SVG डेटा URL कॉपी करें। फ़ाइल अपलोड की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Konverter SVG ke CSS",
+        description:
+          "Tempel kode SVG untuk melihat pratinjau dan menyalin background-image, mask-image, atau URL data SVG dengan pengodean persen. Tidak perlu mengunggah berkas.",
+      },
+      it: {
+        name: "Convertitore da SVG a CSS",
+        description:
+          "Incolla codice SVG per visualizzare l’immagine e copiare un background-image, mask-image o URL dati SVG con codifica percentuale. Nessun file da caricare.",
+      },
+      ja: {
+        name: "SVG CSS 変換",
+        description:
+          "SVG コードを貼り付けて画像をプレビューし、CSS の background-image、mask-image、またはパーセントエンコードされた SVG データ URL をコピー。ファイルのアップロードは不要です。",
+      },
+      ko: {
+        name: "SVG CSS 변환기",
+        description:
+          "SVG 코드를 붙여 넣어 이미지를 미리 보고 CSS background-image, mask-image 또는 퍼센트 인코딩된 SVG 데이터 URL을 복사하세요. 파일 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Penukar SVG kepada CSS",
+        description:
+          "Tampal kod SVG untuk pratonton imej dan salin background-image, mask-image atau URL data SVG berkod peratus. Tidak perlu memuat naik fail.",
+      },
+      nl: {
+        name: "SVG naar CSS-converter",
+        description:
+          "Plak SVG-code om de afbeelding te bekijken en een CSS-background-image, mask-image of procentgecodeerde SVG-data-URL te kopiëren. Een bestand uploaden is niet nodig.",
+      },
+      no: {
+        name: "SVG til CSS-konverterer",
+        description:
+          "Lim inn SVG-kode for å forhåndsvise bildet og kopiere en CSS-background-image, mask-image eller prosentkodet SVG-data-URL. Ingen filopplasting er nødvendig.",
+      },
+      pl: {
+        name: "Konwerter SVG na CSS",
+        description:
+          "Wklej kod SVG, aby wyświetlić podgląd i skopiować background-image, mask-image lub adres danych SVG z kodowaniem procentowym. Bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Conversor de SVG para CSS",
+        description:
+          "Cole código SVG para pré-visualizar a imagem e copiar um background-image, mask-image ou URL de dados SVG com codificação percentual. Sem envio de arquivos.",
+      },
+      ru: {
+        name: "Конвертер SVG в CSS",
+        description:
+          "Вставьте код SVG, чтобы просмотреть изображение и скопировать background-image, mask-image или data URL SVG с процентным кодированием. Загрузка файла не нужна.",
+      },
+      sv: {
+        name: "SVG till CSS-konverterare",
+        description:
+          "Klistra in SVG-kod för att förhandsgranska bilden och kopiera en CSS-background-image, mask-image eller procentkodad SVG-data-URL. Ingen filuppladdning behövs.",
+      },
+      th: {
+        name: "เครื่องมือแปลง SVG เป็น CSS",
+        description:
+          "วางโค้ด SVG เพื่อดูตัวอย่างภาพและคัดลอก background-image, mask-image หรือ URL ข้อมูล SVG ที่เข้ารหัสเปอร์เซ็นต์ โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "SVG’den CSS’ye Dönüştürücü",
+        description:
+          "Görseli önizlemek ve CSS background-image, mask-image veya yüzde kodlamalı SVG veri URL’sini kopyalamak için SVG kodunu yapıştırın. Dosya yüklemek gerekmez.",
+      },
+      vi: {
+        name: "Công cụ chuyển SVG sang CSS",
+        description:
+          "Dán mã SVG để xem trước hình ảnh và sao chép background-image, mask-image hoặc URL dữ liệu SVG mã hóa phần trăm. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "SVG 转 CSS",
+        description:
+          "粘贴 SVG 代码即可预览图像，生成 CSS 背景或遮罩声明。可直接复制 background-image、mask-image 或经过百分号编码的数据 URL。",
+      },
+      "zh-TW": {
+        name: "SVG 轉 CSS",
+        description:
+          "貼上 SVG 程式碼即可預覽圖片，產生 CSS 背景或遮罩宣告。可直接複製 background-image、mask-image 或經過百分比編碼的資料 URL。",
+      },
+    },
+    relatedGroups: ["svg-processing", "css-effects"],
+    relatedTools: ["svg-optimizer", "svg-viewer", "file-to-data-uri-converter"],
   },
   "svg-to-dxf-converter": {
     slug: "svg-to-dxf-converter",

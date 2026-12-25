@@ -1,0 +1,14 @@
+{
+  "input": "Kod SVG",
+  "placeholder": "Tampal elemen <svg> di sini…",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "preview": "Pratonton imej",
+  "format": "Format output",
+  "data": "URL data",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Tampal XML sah dengan akar <svg> dan tanpa DOCTYPE.",
+  "previewError": "Pelayar ini tidak dapat memaparkan SVG."
+}

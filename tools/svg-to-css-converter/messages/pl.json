@@ -1,0 +1,14 @@
+{
+  "input": "Kod SVG",
+  "placeholder": "Wklej tutaj element <svg>…",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "preview": "Podgląd obrazu",
+  "format": "Format wyniku",
+  "data": "Adres danych",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "invalid": "Wklej poprawny XML z elementem głównym <svg> i bez DOCTYPE.",
+  "previewError": "Przeglądarka nie mogła wyświetlić SVG."
+}

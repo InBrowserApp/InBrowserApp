@@ -1,0 +1,14 @@
+{
+  "input": "Código SVG",
+  "placeholder": "Pega aquí un elemento <svg>…",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "preview": "Vista previa de la imagen",
+  "format": "Formato de salida",
+  "data": "URL de datos",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "invalid": "Pega XML válido con una raíz <svg> y sin DOCTYPE.",
+  "previewError": "El navegador no ha podido mostrar el SVG."
+}

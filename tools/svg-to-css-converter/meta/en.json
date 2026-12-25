@@ -1,0 +1,4 @@
+{
+  "name": "SVG to CSS Converter",
+  "description": "Paste SVG code to preview the image and copy a CSS background-image, mask-image or percent-encoded SVG data URL. No file upload needed."
+}

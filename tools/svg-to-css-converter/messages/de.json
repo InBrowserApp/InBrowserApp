@@ -1,0 +1,14 @@
+{
+  "input": "SVG-Code",
+  "placeholder": "Hier ein <svg>-Element einfügen…",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "preview": "Bildvorschau",
+  "format": "Ausgabeformat",
+  "data": "Daten-URL",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "invalid": "Gültiges XML mit einem <svg>-Wurzelelement und ohne DOCTYPE einfügen.",
+  "previewError": "Dieser Browser konnte das SVG nicht anzeigen."
+}

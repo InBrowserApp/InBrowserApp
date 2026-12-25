@@ -1,0 +1,14 @@
+{
+  "input": "Kode SVG",
+  "placeholder": "Tempel elemen <svg> di sini…",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "preview": "Pratinjau gambar",
+  "format": "Format keluaran",
+  "data": "URL data",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Tempel XML valid dengan root <svg> dan tanpa DOCTYPE.",
+  "previewError": "Browser ini tidak dapat menampilkan SVG."
+}

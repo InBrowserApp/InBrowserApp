@@ -1,0 +1,14 @@
+{
+  "input": "SVG-kod",
+  "placeholder": "Klistra in ett <svg>-element här…",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "preview": "Bildförhandsvisning",
+  "format": "Utdataformat",
+  "data": "Data-URL",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "invalid": "Klistra in giltig XML med ett <svg>-rotelement och utan DOCTYPE.",
+  "previewError": "Webbläsaren kunde inte visa SVG-bilden."
+}

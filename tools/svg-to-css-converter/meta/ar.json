@@ -1,0 +1,4 @@
+{
+  "name": "محول SVG إلى CSS",
+  "description": "الصق كود SVG لمعاينة الصورة ونسخ background-image أو mask-image في CSS أو عنوان بيانات SVG مرمّز بالنسبة المئوية، دون رفع ملف."
+}

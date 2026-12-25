@@ -92554,6 +92554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "svg-to-css-converter",
+    language: "ar",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "de",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "en",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "es",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "fr",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "he",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "hi",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "id",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "it",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "ja",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "ko",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "ms",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "nl",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "no",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "pl",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "pt",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "ru",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "sv",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "th",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "tr",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "vi",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "svg-to-css-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "svg-to-dxf-converter",
     language: "ar",
   },

@@ -1,0 +1,14 @@
+{
+  "input": "SVG コード",
+  "placeholder": "ここに <svg> 要素を貼り付け…",
+  "example": "サンプルを読み込む",
+  "clear": "クリア",
+  "preview": "画像プレビュー",
+  "format": "出力形式",
+  "data": "データ URL",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "failed": "コピーに失敗しました",
+  "invalid": "DOCTYPE を含まず、<svg> をルートとする有効な XML を貼り付けてください。",
+  "previewError": "このブラウザーでは SVG を表示できませんでした。"
+}

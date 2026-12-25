@@ -1,0 +1,4 @@
+{
+  "name": "SVG-zu-CSS-Konverter",
+  "description": "SVG-Code einfügen, das Bild vorab ansehen und ein CSS-background-image, mask-image oder eine prozentkodierte SVG-Daten-URL kopieren. Kein Datei-Upload nötig."
+}

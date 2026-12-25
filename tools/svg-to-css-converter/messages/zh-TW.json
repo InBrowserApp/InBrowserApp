@@ -1,0 +1,14 @@
+{
+  "input": "SVG 程式碼",
+  "placeholder": "在此貼上 <svg> 元素…",
+  "example": "載入範例",
+  "clear": "清除",
+  "preview": "圖片預覽",
+  "format": "輸出格式",
+  "data": "資料 URL",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "invalid": "請貼上以 <svg> 為根元素且不含 DOCTYPE 的有效 XML。",
+  "previewError": "瀏覽器無法顯示此 SVG。"
+}
