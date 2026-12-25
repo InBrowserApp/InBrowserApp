@@ -71302,6 +71302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "payback-period-calculator",
+    language: "ar",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "de",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "en",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "es",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "fr",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "he",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "hi",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "id",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "it",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "ja",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "ko",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "ms",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "nl",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "no",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "pl",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "pt",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "ru",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "sv",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "th",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "tr",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "vi",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "payback-period-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pbkdf2-key-derivation",
     language: "ar",
   },

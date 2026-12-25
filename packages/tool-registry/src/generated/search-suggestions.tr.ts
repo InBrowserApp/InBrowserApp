@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "finance",
+    name: "Yatırım Geri Ödeme Süresi Hesaplama",
+    slug: "payback-period-calculator",
+  },
+  {
     category: "crypto",
     name: "PBKDF2 Anahtar Türetme",
     slug: "pbkdf2-key-derivation",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del plazo de recuperación (payback)",
+  "description": "Calcula cuándo recuperarás la inversión. Compara el plazo simple y el descontado con flujos de caja anuales fijos o variables y consulta el saldo de cada año."
+}

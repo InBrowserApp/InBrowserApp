@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "finance",
+    name: "Kalkulator Tempoh Bayar Balik Modal",
+    slug: "payback-period-calculator",
+  },
+  {
     category: "crypto",
     name: "Derivasi Kunci PBKDF2",
     slug: "pbkdf2-key-derivation",

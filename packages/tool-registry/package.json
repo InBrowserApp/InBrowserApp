@@ -782,6 +782,7 @@
     "@tool/paint-calculator": "workspace:*",
     "@tool/parquet-viewer": "workspace:*",
     "@tool/password-strength-checker": "workspace:*",
+    "@tool/payback-period-calculator": "workspace:*",
     "@tool/pbkdf2-key-derivation": "workspace:*",
     "@tool/pcap-viewer": "workspace:*",
     "@tool/pcb-bom-cpl-checker": "workspace:*",
