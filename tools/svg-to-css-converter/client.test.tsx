@@ -84,3 +84,9 @@ test("copies declarations, isolates preview markup, clears stale output and rest
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByRole("img").getAttribute("src")).toContain("%232563eb")
 })
+test("preserves the root markup after non-ASCII comments and strips trailing processing instructions", () => {
+  const source = `<svg xmlns="${ns}" data-text='&lt;🙂&gt;'><text>é</text></svg>`
+  expect(decode(svgDataUrl(`<!-- 🙂 -->\r\n${source}<?after ignored?>`))).toBe(
+    source
+  )
+})

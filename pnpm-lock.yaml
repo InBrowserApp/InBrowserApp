@@ -34902,6 +34902,9 @@ importers:
       react-dom:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
+      saxes:
+        specifier: 'catalog:'
+        version: 6.0.0
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
