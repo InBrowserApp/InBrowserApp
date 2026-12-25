@@ -1,0 +1,20 @@
+{
+  "input": "Kliknięcia i wyświetlenia",
+  "hint": "Wpisz najpierw kliknięcia, a następnie wyświetlenia, oddzielając je spacją lub tabulatorem. Wklej maksymalnie 1000 wierszy bez nagłówków.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "overall": "Łączny współczynnik klikalności",
+  "clicks": "Kliknięcia",
+  "impressions": "Wyświetlenia",
+  "rate": "CTR",
+  "breakdown": "CTR według wierszy",
+  "line": "Wiersz",
+  "total": "Suma",
+  "invalid": "Sprawdź wiersz {line}. Wpisz dwie nieujemne liczby całkowite, każdą o długości do 15 cyfr. Jeśli liczby zawierają spacje, rozdziel kolumny tabulatorem.",
+  "zero": "Liczba wyświetleń w wierszu {line} musi być większa od zera.",
+  "limit": "Możesz jednorazowo użyć maksymalnie 1000 wierszy.",
+  "warning": "W wierszu {line} liczba kliknięć przekracza liczbę wyświetleń. Sprawdź kolejność kolumn i sposób zliczania kliknięć.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Clic e impressioni",
+  "hint": "Inserisci prima i clic, poi le impressioni, separati da uno spazio o una tabulazione. Incolla fino a 1.000 righe senza intestazioni.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "overall": "Percentuale di clic complessiva",
+  "clicks": "Clic",
+  "impressions": "Impressioni",
+  "rate": "CTR",
+  "breakdown": "CTR per riga",
+  "line": "Riga",
+  "total": "Totale",
+  "invalid": "Controlla la riga {line}. Inserisci due numeri interi non negativi di massimo 15 cifre ciascuno.",
+  "zero": "Le impressioni devono essere maggiori di zero alla riga {line}.",
+  "limit": "Usa al massimo 1.000 righe alla volta.",
+  "warning": "I clic superano le impressioni alla riga {line}. Controlla l’ordine delle colonne e come sono stati conteggiati i clic.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

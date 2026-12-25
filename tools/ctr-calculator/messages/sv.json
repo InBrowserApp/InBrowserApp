@@ -1,0 +1,20 @@
+{
+  "input": "Klick och exponeringar",
+  "hint": "Ange klick först och sedan exponeringar, åtskilda med mellanslag eller tabb. Klistra in högst 1 000 rader utan rubriker.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "overall": "Sammanlagd klickfrekvens",
+  "clicks": "Klick",
+  "impressions": "Exponeringar",
+  "rate": "CTR",
+  "breakdown": "CTR per rad",
+  "line": "Rad",
+  "total": "Totalt",
+  "invalid": "Kontrollera rad {line}. Ange två icke-negativa heltal med högst 15 siffror vardera. Använd tabb mellan kolumnerna om talen innehåller mellanslag.",
+  "zero": "Antalet exponeringar måste vara större än noll på rad {line}.",
+  "limit": "Använd högst 1 000 rader åt gången.",
+  "warning": "Antalet klick överstiger antalet exponeringar på rad {line}. Kontrollera kolumnordningen och hur klicken räknades.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "क्लिक मिलने की दर कैलकुलेटर",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "CUE ऑडियो स्प्लिटर",
     slug: "cue-audio-splitter",

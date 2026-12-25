@@ -1,0 +1,4 @@
+{
+  "name": "CTR-kalkulator",
+  "description": "Beregn klikkfrekvensen (CTR) ut fra klikk og visninger. Lim inn én eller flere rader fra et regneark for å se hver frekvens og samlet CTR."
+}

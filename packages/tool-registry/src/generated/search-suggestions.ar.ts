@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "حاسبة نسبة النقر إلى الظهور",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "تقسيم الصوت بملف CUE",
     slug: "cue-audio-splitter",

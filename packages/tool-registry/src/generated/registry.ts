@@ -32936,6 +32936,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "ctr-calculator",
+    category: "finance",
+    secondaryCategories: ["web"],
+    icon: "mouse-pointer-click",
+    tags: [
+      "CTR calculator",
+      "click-through rate",
+      "clickthrough rate",
+      "clicks",
+      "impressions",
+      "combined CTR",
+      "search performance",
+      "campaign reporting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة النقر إلى الظهور",
+        description:
+          "احسب نسبة النقر إلى الظهور (CTR) من النقرات ومرات الظهور. الصق صفًا واحدًا أو عدة صفوف من جدول بيانات لعرض نسبة كل صف والنسبة الإجمالية.",
+      },
+      de: {
+        name: "CTR-Rechner",
+        description:
+          "Berechnen Sie die Klickrate (CTR) aus Klicks und Impressionen. Fügen Sie eine oder mehrere Tabellenzeilen ein, um einzelne und kombinierte Raten zu sehen.",
+      },
+      en: {
+        name: "CTR Calculator",
+        description:
+          "Calculate click-through rate (CTR) from clicks and impressions. Paste one or more rows from a spreadsheet to see each rate and the combined CTR.",
+      },
+      es: {
+        name: "Calculadora de CTR",
+        description:
+          "Calcula el porcentaje de clics (CTR) a partir de clics e impresiones. Pega una o varias filas de una hoja de cálculo para ver cada porcentaje y el CTR combinado.",
+      },
+      fr: {
+        name: "Calculateur de CTR",
+        description:
+          "Calculez le taux de clics (CTR) à partir des clics et des impressions. Collez une ou plusieurs lignes de tableur pour voir chaque taux et le CTR combiné.",
+      },
+      he: {
+        name: "מחשבון שיעור קליקים",
+        description:
+          "חשבו שיעור קליקים (CTR) ממספר הקליקים והחשיפות. הדביקו שורה אחת או יותר מגיליון אלקטרוני כדי לראות את השיעור לכל שורה ואת השיעור הכולל.",
+      },
+      hi: {
+        name: "क्लिक मिलने की दर कैलकुलेटर",
+        description:
+          "क्लिक और इंप्रेशन से क्लिक मिलने की दर (CTR) निकालें। हर पंक्ति और कुल CTR देखने के लिए स्प्रेडशीट से एक या अधिक पंक्तियाँ चिपकाएँ।",
+      },
+      id: {
+        name: "Kalkulator Rasio Klik-Tayang",
+        description:
+          "Hitung rasio klik-tayang (CTR) dari klik dan tayangan. Tempel satu atau beberapa baris dari spreadsheet untuk melihat CTR tiap baris dan keseluruhan.",
+      },
+      it: {
+        name: "Calcolatore CTR",
+        description:
+          "Calcola la percentuale di clic (CTR) da clic e impressioni. Incolla una o più righe da un foglio di calcolo per vedere ogni percentuale e il CTR complessivo.",
+      },
+      ja: {
+        name: "クリック率計算機",
+        description:
+          "クリック数と表示回数からクリック率（CTR）を計算します。表計算ソフトの1行または複数行を貼り付けて、各行と全体のクリック率を確認できます。",
+      },
+      ko: {
+        name: "클릭률 계산기",
+        description:
+          "클릭수와 노출수로 클릭률(CTR)을 계산합니다. 스프레드시트에서 한 행 또는 여러 행을 붙여 넣어 각 행과 전체 클릭률을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Klikan",
+        description:
+          "Kira kadar klikan (CTR) daripada klik dan tera. Tampal satu atau beberapa baris daripada hamparan untuk melihat CTR setiap baris dan keseluruhan.",
+      },
+      nl: {
+        name: "CTR-calculator",
+        description:
+          "Bereken de klikfrequentie (CTR) op basis van klikken en vertoningen. Plak een of meer rijen uit een spreadsheet om elke frequentie en de gezamenlijke CTR te zien.",
+      },
+      no: {
+        name: "CTR-kalkulator",
+        description:
+          "Beregn klikkfrekvensen (CTR) ut fra klikk og visninger. Lim inn én eller flere rader fra et regneark for å se hver frekvens og samlet CTR.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika klikalności",
+        description:
+          "Oblicz współczynnik klikalności (CTR) na podstawie kliknięć i wyświetleń. Wklej jeden lub kilka wierszy z arkusza, aby zobaczyć wynik dla każdego wiersza i łączny CTR.",
+      },
+      pt: {
+        name: "Calculadora de CTR",
+        description:
+          "Calcule a taxa de cliques (CTR) a partir de cliques e impressões. Cole uma ou mais linhas de uma folha de cálculo para ver cada taxa e a CTR combinada.",
+      },
+      ru: {
+        name: "Калькулятор CTR",
+        description:
+          "Рассчитайте CTR по числу кликов и показов. Вставьте одну или несколько строк из таблицы, чтобы увидеть показатель для каждой строки и общий CTR.",
+      },
+      sv: {
+        name: "CTR-kalkylator",
+        description:
+          "Beräkna klickfrekvensen (CTR) utifrån klick och exponeringar. Klistra in en eller flera rader från ett kalkylark för att se varje frekvens och sammanlagd CTR.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการคลิกผ่าน",
+        description:
+          "คำนวณอัตราการคลิกผ่าน (CTR) จากจำนวนคลิกและการแสดงผล วางข้อมูลหนึ่งแถวหรือหลายแถวจากสเปรดชีตเพื่อดู CTR รายแถวและโดยรวม",
+      },
+      tr: {
+        name: "Tıklama Oranı Hesaplama",
+        description:
+          "Tıklama ve gösterim sayılarından tıklama oranını (CTR) hesaplayın. Her satırın oranını ve toplam CTR’yi görmek için bir e-tablodan bir veya daha fazla satır yapıştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ nhấp",
+        description:
+          "Tính tỷ lệ nhấp (CTR) từ số lượt nhấp và lượt hiển thị. Dán một hoặc nhiều hàng từ bảng tính để xem CTR từng hàng và tổng thể.",
+      },
+      "zh-CN": {
+        name: "点击率计算器",
+        description:
+          "根据点击次数和展示次数计算点击率 (CTR)。粘贴电子表格中的一行或多行，查看各行及整体点击率。",
+      },
+      "zh-TW": {
+        name: "點閱率計算器",
+        description:
+          "根據點擊次數和曝光次數計算點閱率 (CTR)。貼上試算表中的一列或多列，查看各列及整體點閱率。",
+      },
+    },
+    relatedTools: [
+      "cpm-calculator",
+      "roas-calculator",
+      "percentage-change-calculator",
+      "weighted-average-calculator",
+    ],
+  },
+  {
     slug: "cue-audio-splitter",
     category: "audio",
     icon: "list-music",
@@ -189937,6 +190076,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-to-xlsx-converter",
       "spreadsheet-data-export",
       "matrix-calculator",
+    ],
+  },
+  "ctr-calculator": {
+    slug: "ctr-calculator",
+    category: "finance",
+    secondaryCategories: ["web"],
+    icon: "mouse-pointer-click",
+    tags: [
+      "CTR calculator",
+      "click-through rate",
+      "clickthrough rate",
+      "clicks",
+      "impressions",
+      "combined CTR",
+      "search performance",
+      "campaign reporting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة النقر إلى الظهور",
+        description:
+          "احسب نسبة النقر إلى الظهور (CTR) من النقرات ومرات الظهور. الصق صفًا واحدًا أو عدة صفوف من جدول بيانات لعرض نسبة كل صف والنسبة الإجمالية.",
+      },
+      de: {
+        name: "CTR-Rechner",
+        description:
+          "Berechnen Sie die Klickrate (CTR) aus Klicks und Impressionen. Fügen Sie eine oder mehrere Tabellenzeilen ein, um einzelne und kombinierte Raten zu sehen.",
+      },
+      en: {
+        name: "CTR Calculator",
+        description:
+          "Calculate click-through rate (CTR) from clicks and impressions. Paste one or more rows from a spreadsheet to see each rate and the combined CTR.",
+      },
+      es: {
+        name: "Calculadora de CTR",
+        description:
+          "Calcula el porcentaje de clics (CTR) a partir de clics e impresiones. Pega una o varias filas de una hoja de cálculo para ver cada porcentaje y el CTR combinado.",
+      },
+      fr: {
+        name: "Calculateur de CTR",
+        description:
+          "Calculez le taux de clics (CTR) à partir des clics et des impressions. Collez une ou plusieurs lignes de tableur pour voir chaque taux et le CTR combiné.",
+      },
+      he: {
+        name: "מחשבון שיעור קליקים",
+        description:
+          "חשבו שיעור קליקים (CTR) ממספר הקליקים והחשיפות. הדביקו שורה אחת או יותר מגיליון אלקטרוני כדי לראות את השיעור לכל שורה ואת השיעור הכולל.",
+      },
+      hi: {
+        name: "क्लिक मिलने की दर कैलकुलेटर",
+        description:
+          "क्लिक और इंप्रेशन से क्लिक मिलने की दर (CTR) निकालें। हर पंक्ति और कुल CTR देखने के लिए स्प्रेडशीट से एक या अधिक पंक्तियाँ चिपकाएँ।",
+      },
+      id: {
+        name: "Kalkulator Rasio Klik-Tayang",
+        description:
+          "Hitung rasio klik-tayang (CTR) dari klik dan tayangan. Tempel satu atau beberapa baris dari spreadsheet untuk melihat CTR tiap baris dan keseluruhan.",
+      },
+      it: {
+        name: "Calcolatore CTR",
+        description:
+          "Calcola la percentuale di clic (CTR) da clic e impressioni. Incolla una o più righe da un foglio di calcolo per vedere ogni percentuale e il CTR complessivo.",
+      },
+      ja: {
+        name: "クリック率計算機",
+        description:
+          "クリック数と表示回数からクリック率（CTR）を計算します。表計算ソフトの1行または複数行を貼り付けて、各行と全体のクリック率を確認できます。",
+      },
+      ko: {
+        name: "클릭률 계산기",
+        description:
+          "클릭수와 노출수로 클릭률(CTR)을 계산합니다. 스프레드시트에서 한 행 또는 여러 행을 붙여 넣어 각 행과 전체 클릭률을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Klikan",
+        description:
+          "Kira kadar klikan (CTR) daripada klik dan tera. Tampal satu atau beberapa baris daripada hamparan untuk melihat CTR setiap baris dan keseluruhan.",
+      },
+      nl: {
+        name: "CTR-calculator",
+        description:
+          "Bereken de klikfrequentie (CTR) op basis van klikken en vertoningen. Plak een of meer rijen uit een spreadsheet om elke frequentie en de gezamenlijke CTR te zien.",
+      },
+      no: {
+        name: "CTR-kalkulator",
+        description:
+          "Beregn klikkfrekvensen (CTR) ut fra klikk og visninger. Lim inn én eller flere rader fra et regneark for å se hver frekvens og samlet CTR.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika klikalności",
+        description:
+          "Oblicz współczynnik klikalności (CTR) na podstawie kliknięć i wyświetleń. Wklej jeden lub kilka wierszy z arkusza, aby zobaczyć wynik dla każdego wiersza i łączny CTR.",
+      },
+      pt: {
+        name: "Calculadora de CTR",
+        description:
+          "Calcule a taxa de cliques (CTR) a partir de cliques e impressões. Cole uma ou mais linhas de uma folha de cálculo para ver cada taxa e a CTR combinada.",
+      },
+      ru: {
+        name: "Калькулятор CTR",
+        description:
+          "Рассчитайте CTR по числу кликов и показов. Вставьте одну или несколько строк из таблицы, чтобы увидеть показатель для каждой строки и общий CTR.",
+      },
+      sv: {
+        name: "CTR-kalkylator",
+        description:
+          "Beräkna klickfrekvensen (CTR) utifrån klick och exponeringar. Klistra in en eller flera rader från ett kalkylark för att se varje frekvens och sammanlagd CTR.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการคลิกผ่าน",
+        description:
+          "คำนวณอัตราการคลิกผ่าน (CTR) จากจำนวนคลิกและการแสดงผล วางข้อมูลหนึ่งแถวหรือหลายแถวจากสเปรดชีตเพื่อดู CTR รายแถวและโดยรวม",
+      },
+      tr: {
+        name: "Tıklama Oranı Hesaplama",
+        description:
+          "Tıklama ve gösterim sayılarından tıklama oranını (CTR) hesaplayın. Her satırın oranını ve toplam CTR’yi görmek için bir e-tablodan bir veya daha fazla satır yapıştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ nhấp",
+        description:
+          "Tính tỷ lệ nhấp (CTR) từ số lượt nhấp và lượt hiển thị. Dán một hoặc nhiều hàng từ bảng tính để xem CTR từng hàng và tổng thể.",
+      },
+      "zh-CN": {
+        name: "点击率计算器",
+        description:
+          "根据点击次数和展示次数计算点击率 (CTR)。粘贴电子表格中的一行或多行，查看各行及整体点击率。",
+      },
+      "zh-TW": {
+        name: "點閱率計算器",
+        description:
+          "根據點擊次數和曝光次數計算點閱率 (CTR)。貼上試算表中的一列或多列，查看各列及整體點閱率。",
+      },
+    },
+    relatedTools: [
+      "cpm-calculator",
+      "roas-calculator",
+      "percentage-change-calculator",
+      "weighted-average-calculator",
     ],
   },
   "cue-audio-splitter": {

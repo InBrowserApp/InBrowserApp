@@ -1,0 +1,4 @@
+{
+  "name": "CTR-kalkylator",
+  "description": "Beräkna klickfrekvensen (CTR) utifrån klick och exponeringar. Klistra in en eller flera rader från ett kalkylark för att se varje frekvens och sammanlagd CTR."
+}

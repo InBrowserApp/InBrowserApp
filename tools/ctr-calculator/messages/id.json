@@ -1,0 +1,20 @@
+{
+  "input": "Klik dan tayangan",
+  "hint": "Masukkan klik lalu tayangan, dipisahkan spasi atau tab. Tempel hingga 1.000 baris tanpa judul kolom.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "overall": "Rasio klik-tayang keseluruhan",
+  "clicks": "Klik",
+  "impressions": "Tayangan",
+  "rate": "CTR",
+  "breakdown": "CTR per baris",
+  "line": "Baris",
+  "total": "Total",
+  "invalid": "Periksa baris {line}. Masukkan dua bilangan bulat nonnegatif, masing-masing maksimal 15 digit.",
+  "zero": "Tayangan pada baris {line} harus lebih dari nol.",
+  "limit": "Masukkan maksimal 1.000 baris sekaligus.",
+  "warning": "Klik melebihi tayangan pada baris {line}. Periksa urutan kolom dan cara klik dihitung.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

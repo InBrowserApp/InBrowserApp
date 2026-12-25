@@ -1,0 +1,20 @@
+{
+  "input": "Klicks und Impressionen",
+  "hint": "Geben Sie zuerst Klicks und dann Impressionen ein, getrennt durch ein Leerzeichen oder einen Tabulator. Fügen Sie bis zu 1.000 Zeilen ohne Überschriften ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "overall": "Gesamte Klickrate",
+  "clicks": "Klicks",
+  "impressions": "Impressionen",
+  "rate": "CTR",
+  "breakdown": "CTR nach Zeile",
+  "line": "Zeile",
+  "total": "Gesamt",
+  "invalid": "Prüfen Sie Zeile {line}. Geben Sie zwei nichtnegative ganze Zahlen mit jeweils höchstens 15 Ziffern ein.",
+  "zero": "Die Impressionen müssen in Zeile {line} größer als null sein.",
+  "limit": "Verwenden Sie höchstens 1.000 Zeilen gleichzeitig.",
+  "warning": "Die Klicks übersteigen die Impressionen in Zeile {line}. Prüfen Sie die Spaltenreihenfolge und die Zählweise der Klicks.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

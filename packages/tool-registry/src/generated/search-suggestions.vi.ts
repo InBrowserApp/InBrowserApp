@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính tỷ lệ nhấp",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "Tách album FLAC và WAV bằng CUE",
     slug: "cue-audio-splitter",

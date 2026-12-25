@@ -22634,6 +22634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ctr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "de",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "en",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "es",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "he",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "id",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "it",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "no",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "th",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ctr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cue-audio-splitter",
     language: "ar",
   },

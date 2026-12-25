@@ -1,0 +1,20 @@
+{
+  "input": "Clics e impresiones",
+  "hint": "Introduce primero los clics y después las impresiones, separados por un espacio o tabulador. Pega hasta 1.000 filas sin encabezados.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "overall": "Porcentaje de clics total",
+  "clicks": "Clics",
+  "impressions": "Impresiones",
+  "rate": "CTR",
+  "breakdown": "CTR por fila",
+  "line": "Fila",
+  "total": "Total",
+  "invalid": "Revisa la línea {line}. Introduce dos números enteros no negativos de hasta 15 dígitos cada uno.",
+  "zero": "Las impresiones deben ser mayores que cero en la línea {line}.",
+  "limit": "Usa hasta 1.000 filas a la vez.",
+  "warning": "Los clics superan las impresiones en la línea {line}. Comprueba el orden de las columnas y cómo se contaron los clics.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

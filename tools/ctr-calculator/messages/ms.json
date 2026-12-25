@@ -1,0 +1,20 @@
+{
+  "input": "Klik dan tera",
+  "hint": "Masukkan klik dahulu, kemudian tera, dipisahkan oleh ruang atau tab. Tampal sehingga 1,000 baris tanpa pengepala.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "overall": "Kadar klikan keseluruhan",
+  "clicks": "Klik",
+  "impressions": "Tera",
+  "rate": "CTR",
+  "breakdown": "CTR mengikut baris",
+  "line": "Baris",
+  "total": "Jumlah",
+  "invalid": "Semak baris {line}. Masukkan dua nombor bulat bukan negatif, setiap satu sehingga 15 digit.",
+  "zero": "Tera pada baris {line} mesti lebih besar daripada sifar.",
+  "limit": "Masukkan sehingga 1,000 baris pada satu masa.",
+  "warning": "Klik melebihi tera pada baris {line}. Semak susunan lajur dan cara klik dikira.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
