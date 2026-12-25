@@ -132110,6 +132110,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["robots-txt-generator", "xml-to-json-converter"],
   },
   {
+    slug: "sleep-calculator",
+    category: "time",
+    icon: "moon",
+    tags: [
+      "sleep calculator",
+      "bedtime",
+      "wake-up time",
+      "sleep duration",
+      "time in bed",
+      "fall asleep",
+      "nap",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة النوم",
+        description:
+          "اعرف وقت النوم أو الاستيقاظ أو قدّر مدة النوم بين وقتين، مع احتساب وقت الاستغراق في النوم وتجاوز منتصف الليل.",
+      },
+      de: {
+        name: "Schlafrechner",
+        description:
+          "Berechne Schlafenszeit, Aufwachzeit oder Schlafdauer und berücksichtige Einschlafzeit und Mitternacht.",
+      },
+      en: {
+        name: "Sleep Calculator",
+        description:
+          "Find when to go to bed or wake up, or estimate how much sleep fits between two times. Account for the minutes it takes to fall asleep and crossing midnight.",
+      },
+      es: {
+        name: "Calculadora de sueño",
+        description:
+          "Calcula cuándo acostarte o despertar, o estima el sueño entre dos horas. Ten en cuenta el tiempo para dormirte y el cambio de día.",
+      },
+      fr: {
+        name: "Calculatrice de sommeil",
+        description:
+          "Trouvez l’heure du coucher ou du réveil, ou estimez le sommeil entre deux heures. Tenez compte du temps d’endormissement et du passage à minuit.",
+      },
+      he: {
+        name: "מחשבון שינה",
+        description:
+          "מצאו מתי ללכת לישון או להתעורר, או העריכו משך שינה בין שעות, כולל זמן הירדמות ומעבר חצות.",
+      },
+      hi: {
+        name: "नींद कैलकुलेटर",
+        description:
+          "सोने या जागने का समय जानें या दो समयों के बीच नींद का अनुमान लें। नींद आने में समय और आधी रात पार होना शामिल करें।",
+      },
+      id: {
+        name: "Kalkulator Tidur",
+        description:
+          "Cari waktu tidur atau bangun, atau perkirakan durasi tidur antara dua waktu dengan memperhitungkan waktu untuk tertidur dan melewati tengah malam.",
+      },
+      it: {
+        name: "Calcolatrice del sonno",
+        description:
+          "Trova quando andare a letto o svegliarti, oppure stima il sonno tra due orari. Considera il tempo per addormentarti e il passaggio di mezzanotte.",
+      },
+      ja: {
+        name: "睡眠時間計算機",
+        description:
+          "就寝時刻や起床時刻を求めるか、2つの時刻の間に眠れる時間を推定。寝付くまでの時間や日付をまたぐ場合も考慮します。",
+      },
+      ko: {
+        name: "수면 시간 계산기",
+        description:
+          "취침 또는 기상 시각을 구하거나 두 시각 사이에 잘 수 있는 시간을 추정합니다. 잠드는 데 걸리는 시간과 자정을 넘기는 경우를 고려합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tidur",
+        description:
+          "Cari waktu tidur atau bangun, atau anggarkan tempoh tidur antara dua waktu dengan mengambil kira masa untuk terlelap dan selepas tengah malam.",
+      },
+      nl: {
+        name: "Slaapcalculator",
+        description:
+          "Bereken bedtijd, wektijd of slaapduur met inslaaptijd en overgang naar de volgende dag.",
+      },
+      no: {
+        name: "Søvnkalkulator",
+        description:
+          "Finn leggetid, oppvåkningstid eller søvnlengde med innsovningstid og overgang til neste dag.",
+      },
+      pl: {
+        name: "Kalkulator snu",
+        description:
+          "Oblicz porę snu, pobudki lub długość snu z uwzględnieniem czasu zasypiania i zmiany dnia.",
+      },
+      pt: {
+        name: "Calculadora do sono",
+        description:
+          "Descubra quando dormir ou acordar, ou estime o sono entre dois horários. Considere o tempo para adormecer e a passagem da meia-noite.",
+      },
+      ru: {
+        name: "Калькулятор сна",
+        description:
+          "Рассчитайте время отхода ко сну, пробуждения или длительность сна с учётом засыпания и перехода через полночь.",
+      },
+      sv: {
+        name: "Sömnkalkylator",
+        description:
+          "Beräkna läggdags, uppvakningstid eller sömnlängd med insomningstid och övergång till nästa dag.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลานอน",
+        description:
+          "หาเวลาเข้านอนหรือเวลาตื่น หรือประมาณเวลานอนระหว่างสองเวลา โดยคำนึงถึงนาทีที่ใช้กว่าจะหลับและการข้ามเที่ยงคืน",
+      },
+      tr: {
+        name: "Uyku Hesaplayıcı",
+        description:
+          "Ne zaman yatacağınızı veya uyanacağınızı bulun ya da iki saat arasındaki uykuyu tahmin edin. Uykuya dalma süresini ve gece yarısını hesaba katın.",
+      },
+      vi: {
+        name: "Máy tính giờ ngủ",
+        description:
+          "Tìm giờ đi ngủ hoặc thức dậy, hoặc ước tính thời gian ngủ giữa hai thời điểm, có tính thời gian đi vào giấc ngủ và qua nửa đêm.",
+      },
+      "zh-CN": {
+        name: "睡眠计算器",
+        description:
+          "根据起床时间倒推几点上床，或根据就寝时间推算几点起床。自动扣除入睡所需时间，估算跨夜睡眠或午睡时长。",
+      },
+      "zh-TW": {
+        name: "睡眠計算機",
+        description:
+          "計算就寢或起床時間，或估算兩個時間之間可睡多久，考慮入睡所需分鐘數和跨越午夜的情況。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "online-alarm-clock",
+      "duration-calculator",
+      "white-noise-generator",
+    ],
+  },
+  {
     slug: "slope-calculator",
     category: "math",
     icon: "triangle-right",
@@ -292565,6 +292702,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["search-crawler-files"],
     relatedTools: ["robots-txt-generator", "xml-to-json-converter"],
+  },
+  "sleep-calculator": {
+    slug: "sleep-calculator",
+    category: "time",
+    icon: "moon",
+    tags: [
+      "sleep calculator",
+      "bedtime",
+      "wake-up time",
+      "sleep duration",
+      "time in bed",
+      "fall asleep",
+      "nap",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة النوم",
+        description:
+          "اعرف وقت النوم أو الاستيقاظ أو قدّر مدة النوم بين وقتين، مع احتساب وقت الاستغراق في النوم وتجاوز منتصف الليل.",
+      },
+      de: {
+        name: "Schlafrechner",
+        description:
+          "Berechne Schlafenszeit, Aufwachzeit oder Schlafdauer und berücksichtige Einschlafzeit und Mitternacht.",
+      },
+      en: {
+        name: "Sleep Calculator",
+        description:
+          "Find when to go to bed or wake up, or estimate how much sleep fits between two times. Account for the minutes it takes to fall asleep and crossing midnight.",
+      },
+      es: {
+        name: "Calculadora de sueño",
+        description:
+          "Calcula cuándo acostarte o despertar, o estima el sueño entre dos horas. Ten en cuenta el tiempo para dormirte y el cambio de día.",
+      },
+      fr: {
+        name: "Calculatrice de sommeil",
+        description:
+          "Trouvez l’heure du coucher ou du réveil, ou estimez le sommeil entre deux heures. Tenez compte du temps d’endormissement et du passage à minuit.",
+      },
+      he: {
+        name: "מחשבון שינה",
+        description:
+          "מצאו מתי ללכת לישון או להתעורר, או העריכו משך שינה בין שעות, כולל זמן הירדמות ומעבר חצות.",
+      },
+      hi: {
+        name: "नींद कैलकुलेटर",
+        description:
+          "सोने या जागने का समय जानें या दो समयों के बीच नींद का अनुमान लें। नींद आने में समय और आधी रात पार होना शामिल करें।",
+      },
+      id: {
+        name: "Kalkulator Tidur",
+        description:
+          "Cari waktu tidur atau bangun, atau perkirakan durasi tidur antara dua waktu dengan memperhitungkan waktu untuk tertidur dan melewati tengah malam.",
+      },
+      it: {
+        name: "Calcolatrice del sonno",
+        description:
+          "Trova quando andare a letto o svegliarti, oppure stima il sonno tra due orari. Considera il tempo per addormentarti e il passaggio di mezzanotte.",
+      },
+      ja: {
+        name: "睡眠時間計算機",
+        description:
+          "就寝時刻や起床時刻を求めるか、2つの時刻の間に眠れる時間を推定。寝付くまでの時間や日付をまたぐ場合も考慮します。",
+      },
+      ko: {
+        name: "수면 시간 계산기",
+        description:
+          "취침 또는 기상 시각을 구하거나 두 시각 사이에 잘 수 있는 시간을 추정합니다. 잠드는 데 걸리는 시간과 자정을 넘기는 경우를 고려합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tidur",
+        description:
+          "Cari waktu tidur atau bangun, atau anggarkan tempoh tidur antara dua waktu dengan mengambil kira masa untuk terlelap dan selepas tengah malam.",
+      },
+      nl: {
+        name: "Slaapcalculator",
+        description:
+          "Bereken bedtijd, wektijd of slaapduur met inslaaptijd en overgang naar de volgende dag.",
+      },
+      no: {
+        name: "Søvnkalkulator",
+        description:
+          "Finn leggetid, oppvåkningstid eller søvnlengde med innsovningstid og overgang til neste dag.",
+      },
+      pl: {
+        name: "Kalkulator snu",
+        description:
+          "Oblicz porę snu, pobudki lub długość snu z uwzględnieniem czasu zasypiania i zmiany dnia.",
+      },
+      pt: {
+        name: "Calculadora do sono",
+        description:
+          "Descubra quando dormir ou acordar, ou estime o sono entre dois horários. Considere o tempo para adormecer e a passagem da meia-noite.",
+      },
+      ru: {
+        name: "Калькулятор сна",
+        description:
+          "Рассчитайте время отхода ко сну, пробуждения или длительность сна с учётом засыпания и перехода через полночь.",
+      },
+      sv: {
+        name: "Sömnkalkylator",
+        description:
+          "Beräkna läggdags, uppvakningstid eller sömnlängd med insomningstid och övergång till nästa dag.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลานอน",
+        description:
+          "หาเวลาเข้านอนหรือเวลาตื่น หรือประมาณเวลานอนระหว่างสองเวลา โดยคำนึงถึงนาทีที่ใช้กว่าจะหลับและการข้ามเที่ยงคืน",
+      },
+      tr: {
+        name: "Uyku Hesaplayıcı",
+        description:
+          "Ne zaman yatacağınızı veya uyanacağınızı bulun ya da iki saat arasındaki uykuyu tahmin edin. Uykuya dalma süresini ve gece yarısını hesaba katın.",
+      },
+      vi: {
+        name: "Máy tính giờ ngủ",
+        description:
+          "Tìm giờ đi ngủ hoặc thức dậy, hoặc ước tính thời gian ngủ giữa hai thời điểm, có tính thời gian đi vào giấc ngủ và qua nửa đêm.",
+      },
+      "zh-CN": {
+        name: "睡眠计算器",
+        description:
+          "根据起床时间倒推几点上床，或根据就寝时间推算几点起床。自动扣除入睡所需时间，估算跨夜睡眠或午睡时长。",
+      },
+      "zh-TW": {
+        name: "睡眠計算機",
+        description:
+          "計算就寢或起床時間，或估算兩個時間之間可睡多久，考慮入睡所需分鐘數和跨越午夜的情況。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "online-alarm-clock",
+      "duration-calculator",
+      "white-noise-generator",
+    ],
   },
   "slope-calculator": {
     slug: "slope-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Sleep Calculator",
+  "description": "Find when to go to bed or wake up, or estimate how much sleep fits between two times. Account for the minutes it takes to fall asleep and crossing midnight."
+}

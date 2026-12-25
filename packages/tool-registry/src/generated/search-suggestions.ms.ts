@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "time",
+    name: "Kalkulator Tidur",
+    slug: "sleep-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kecerunan",
     slug: "slope-calculator",

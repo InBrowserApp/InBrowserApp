@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "time",
+    name: "睡眠時間計算機",
+    slug: "sleep-calculator",
+  },
+  {
     category: "math",
     name: "傾き計算機",
     slug: "slope-calculator",
