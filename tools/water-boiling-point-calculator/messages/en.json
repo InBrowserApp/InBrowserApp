@@ -1,0 +1,22 @@
+{
+  "mode": "Calculate from",
+  "altitude": "Altitude",
+  "pressure": "Air pressure",
+  "height": "Elevation above sea level",
+  "local": "Local absolute pressure",
+  "unit": "Input unit",
+  "heightHint": "Enter a negative elevation for locations below sea level. Weather can change the actual pressure.",
+  "pressureHint": "Use pressure measured at your location. Weather apps often adjust it to sea level.",
+  "range": "Enter a value in this range",
+  "result": "Boiling point of water",
+  "estimated": "Estimated air pressure",
+  "measured": "Air pressure used",
+  "difference": "Change from sea level",
+  "note": "For pure water in an open container. Standard sea-level pressure is 101.325 kPa.",
+  "empty": "Enter a value to see the boiling point.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

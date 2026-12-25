@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Generator podpisu e-mail",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "Konwerter e-maili na PDF",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Przeglądarka WARC",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "Kalkulator temperatury wrzenia wody",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

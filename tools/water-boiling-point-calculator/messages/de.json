@@ -1,0 +1,22 @@
+{
+  "mode": "Berechnen aus",
+  "altitude": "Höhe",
+  "pressure": "Luftdruck",
+  "height": "Höhe über dem Meeresspiegel",
+  "local": "Örtlicher Absolutdruck",
+  "unit": "Eingabeeinheit",
+  "heightHint": "Für Orte unter dem Meeresspiegel eine negative Höhe eingeben. Das Wetter kann den tatsächlichen Druck verändern.",
+  "pressureHint": "Verwende den am Ort gemessenen Druck. Wetter-Apps rechnen ihn oft auf Meereshöhe um.",
+  "range": "Gib einen Wert in diesem Bereich ein",
+  "result": "Siedepunkt von Wasser",
+  "estimated": "Geschätzter Luftdruck",
+  "measured": "Verwendeter Luftdruck",
+  "difference": "Änderung gegenüber Meereshöhe",
+  "note": "Für reines Wasser in einem offenen Gefäß. Der Standarddruck auf Meereshöhe beträgt 101,325 kPa.",
+  "empty": "Gib einen Wert ein.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

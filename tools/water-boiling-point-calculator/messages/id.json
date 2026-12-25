@@ -1,0 +1,22 @@
+{
+  "mode": "Hitung dari",
+  "altitude": "Ketinggian",
+  "pressure": "Tekanan udara",
+  "height": "Ketinggian di atas permukaan laut",
+  "local": "Tekanan absolut setempat",
+  "unit": "Satuan masukan",
+  "heightHint": "Masukkan ketinggian negatif untuk lokasi di bawah permukaan laut. Cuaca dapat mengubah tekanan sebenarnya.",
+  "pressureHint": "Gunakan tekanan yang diukur di lokasi Anda. Aplikasi cuaca sering menyesuaikannya ke permukaan laut.",
+  "range": "Masukkan nilai dalam rentang ini",
+  "result": "Titik didih air",
+  "estimated": "Perkiraan tekanan udara",
+  "measured": "Tekanan udara yang digunakan",
+  "difference": "Perubahan dari permukaan laut",
+  "note": "Untuk air murni dalam wadah terbuka. Tekanan standar permukaan laut adalah 101,325 kPa.",
+  "empty": "Masukkan nilai untuk melihat titik didih.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

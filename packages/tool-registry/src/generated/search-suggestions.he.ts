@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "מחולל חתימות למייל",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "ממיר דוא״ל ל־PDF",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "מציג WARC",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "מחשבון נקודת רתיחה של מים",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

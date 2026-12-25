@@ -402,6 +402,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "email-content-export": () => import("@tool/email-content-export/page"),
   "email-extractor": () => import("@tool/email-extractor/page"),
   "email-header-analyzer": () => import("@tool/email-header-analyzer/page"),
+  "email-signature-generator": () =>
+    import("@tool/email-signature-generator/page"),
   "email-to-pdf-converter": () => import("@tool/email-to-pdf-converter/page"),
   "email-validator": () => import("@tool/email-validator/page"),
   "email-viewer": () => import("@tool/email-viewer/page"),
@@ -1402,6 +1404,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/waist-to-height-ratio-calculator/page"),
   "wallpaper-calculator": () => import("@tool/wallpaper-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
+  "water-boiling-point-calculator": () =>
+    import("@tool/water-boiling-point-calculator/page"),
   "watts-to-amps-calculator": () =>
     import("@tool/watts-to-amps-calculator/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),

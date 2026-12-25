@@ -1,0 +1,22 @@
+{
+  "mode": "Calculer à partir de",
+  "altitude": "Altitude",
+  "pressure": "Pression atmosphérique",
+  "height": "Altitude au-dessus du niveau de la mer",
+  "local": "Pression absolue locale",
+  "unit": "Unité d’entrée",
+  "heightHint": "Saisissez une altitude négative sous le niveau de la mer. La météo peut modifier la pression réelle.",
+  "pressureHint": "Utilisez la pression mesurée sur place. Les applications météo la corrigent souvent au niveau de la mer.",
+  "range": "Saisissez une valeur dans cet intervalle",
+  "result": "Température d’ébullition de l’eau",
+  "estimated": "Pression atmosphérique estimée",
+  "measured": "Pression atmosphérique utilisée",
+  "difference": "Écart par rapport au niveau de la mer",
+  "note": "Pour de l’eau pure dans un récipient ouvert. La pression standard au niveau de la mer est de 101,325 kPa.",
+  "empty": "Saisissez une valeur pour voir la température d’ébullition.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

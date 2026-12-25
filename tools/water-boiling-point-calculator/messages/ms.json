@@ -1,0 +1,22 @@
+{
+  "mode": "Kira daripada",
+  "altitude": "Ketinggian",
+  "pressure": "Tekanan udara",
+  "height": "Ketinggian di atas aras laut",
+  "local": "Tekanan mutlak setempat",
+  "unit": "Unit input",
+  "heightHint": "Masukkan ketinggian negatif bagi lokasi di bawah aras laut. Cuaca boleh mengubah tekanan sebenar.",
+  "pressureHint": "Gunakan tekanan yang diukur di lokasi anda. Aplikasi cuaca sering melaraskannya kepada aras laut.",
+  "range": "Masukkan nilai dalam julat ini",
+  "result": "Takat didih air",
+  "estimated": "Anggaran tekanan udara",
+  "measured": "Tekanan udara digunakan",
+  "difference": "Perubahan daripada aras laut",
+  "note": "Untuk air tulen dalam bekas terbuka. Tekanan piawai aras laut ialah 101.325 kPa.",
+  "empty": "Masukkan nilai untuk melihat takat didih.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

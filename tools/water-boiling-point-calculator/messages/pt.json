@@ -1,0 +1,22 @@
+{
+  "mode": "Calcular a partir de",
+  "altitude": "Altitude",
+  "pressure": "Pressão atmosférica",
+  "height": "Altitude acima do nível do mar",
+  "local": "Pressão absoluta local",
+  "unit": "Unidade de entrada",
+  "heightHint": "Insira altitude negativa para locais abaixo do nível do mar. O clima pode alterar a pressão real.",
+  "pressureHint": "Use a pressão medida no local. Aplicativos de clima costumam ajustá-la ao nível do mar.",
+  "range": "Insira um valor neste intervalo",
+  "result": "Ponto de ebulição da água",
+  "estimated": "Pressão atmosférica estimada",
+  "measured": "Pressão atmosférica usada",
+  "difference": "Diferença em relação ao nível do mar",
+  "note": "Para água pura em recipiente aberto. A pressão padrão ao nível do mar é 101,325 kPa.",
+  "empty": "Insira um valor para ver o ponto de ebulição.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

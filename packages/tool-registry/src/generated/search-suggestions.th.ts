@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "เครื่องมือสร้างลายเซ็นอีเมล",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลงอีเมลเป็น PDF",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "โปรแกรมดู WARC",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณจุดเดือดของน้ำ",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

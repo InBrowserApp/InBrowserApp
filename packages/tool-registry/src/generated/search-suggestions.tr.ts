@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "E-posta İmzası Oluşturucu",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "E-postadan PDF’ye Dönüştürücü",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "WARC Görüntüleyici",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "Suyun Kaynama Noktası Hesaplayıcı",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

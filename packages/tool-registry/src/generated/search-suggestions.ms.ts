@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Penjana Tandatangan E-mel",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "Penukar E-mel kepada PDF",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Pemapar WARC",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Takat Didih Air",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

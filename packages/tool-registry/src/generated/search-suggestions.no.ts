@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Lag en e-postsignatur",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "E-post til PDF-konverterer",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "WARC-viser",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "Beregn vannets kokepunkt",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

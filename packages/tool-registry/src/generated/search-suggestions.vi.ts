@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "Trình tạo chữ ký email",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi email sang PDF",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Trình xem WARC",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "Máy tính điểm sôi của nước",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",

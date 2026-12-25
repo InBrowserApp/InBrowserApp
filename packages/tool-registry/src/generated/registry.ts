@@ -42032,6 +42032,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["email-viewer", "dmarc-report-viewer"],
   },
   {
+    slug: "email-signature-generator",
+    category: "web",
+    icon: "mail",
+    tags: [
+      "email signature generator",
+      "email footer",
+      "HTML signature",
+      "Gmail signature",
+      "Outlook signature",
+      "email signature template",
+      "contact details",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ توقيع البريد الإلكتروني",
+        description:
+          "أنشئ توقيعًا احترافيًا لبريدك الإلكتروني يتضمّن اسمك ومسمّاك الوظيفي وروابط التواصل معك. عاين التوقيع وانسخه إلى Gmail أو Outlook، أو انسخ كود HTML.",
+      },
+      de: {
+        name: "E-Mail-Signatur-Generator",
+        description:
+          "Erstelle eine professionelle E-Mail-Signatur mit Namen, Position und verlinkten Kontaktdaten. Prüfe die Vorschau und kopiere die formatierte Signatur für Gmail oder Outlook. Auch der HTML-Quellcode lässt sich kopieren.",
+      },
+      en: {
+        name: "Email Signature Generator",
+        description:
+          "Create a professional email signature with your name, role and contact links. Preview it, copy it into Gmail or Outlook, or copy the HTML code.",
+      },
+      es: {
+        name: "Generador de firmas de correo electrónico",
+        description:
+          "Crea una firma de correo profesional con tu nombre, cargo y enlaces de contacto. Revisa la vista previa y copia la firma con formato para Gmail u Outlook o el código HTML.",
+      },
+      fr: {
+        name: "Générateur de signature d’e-mail",
+        description:
+          "Créez une signature d’e-mail professionnelle avec votre nom, votre poste et vos coordonnées cliquables. Vérifiez l’aperçu et copiez la signature dans Gmail ou Outlook. Vous pouvez aussi copier le code HTML.",
+      },
+      he: {
+        name: "מחולל חתימות למייל",
+        description:
+          "צרו חתימה מקצועית למייל עם שם, תפקיד וקישורים ליצירת קשר. בדקו את התצוגה המקדימה והעתיקו את החתימה המעוצבת ל־Gmail או ל־Outlook. אפשר גם להעתיק את קוד ה־HTML.",
+      },
+      hi: {
+        name: "ईमेल हस्ताक्षर जनरेटर",
+        description:
+          "अपने नाम, पद और संपर्क लिंक के साथ पेशेवर ईमेल हस्ताक्षर बनाएँ। प्रीव्यू देखें और हस्ताक्षर कॉपी करके Gmail या Outlook में पेस्ट करें। आप HTML कोड भी कॉपी कर सकते हैं।",
+      },
+      id: {
+        name: "Pembuat Tanda Tangan Email",
+        description:
+          "Buat tanda tangan email profesional dengan nama, jabatan, dan tautan kontak. Pratinjau dan salin tanda tangan ke Gmail atau Outlook. Anda juga bisa menyalin kode HTML-nya.",
+      },
+      it: {
+        name: "Generatore di firme email",
+        description:
+          "Crea una firma email professionale con nome, ruolo e link ai tuoi recapiti. Controlla l’anteprima, poi copia la firma in Gmail o Outlook oppure copia il codice HTML.",
+      },
+      ja: {
+        name: "メール署名作成ツール",
+        description:
+          "氏名や役職、連絡先のリンクを入れたビジネスメール用の署名を作成できます。プレビューで確認してから、書式付きの署名をGmailやOutlookに貼り付けたり、HTMLコードをコピーしたりできます。",
+      },
+      ko: {
+        name: "이메일 서명 생성기",
+        description:
+          "이름, 직함, 연락처 링크를 넣어 업무용 이메일 서명을 만드세요. 미리보기에서 확인한 뒤 서식을 유지한 채 복사해 Gmail이나 Outlook에 붙여넣거나 HTML 소스 코드를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Tandatangan E-mel",
+        description:
+          "Cipta tandatangan e-mel profesional dengan nama, jawatan dan pautan untuk menghubungi anda. Lihat pratonton, kemudian salin tandatangan ke Gmail atau Outlook atau salin kod HTML.",
+      },
+      nl: {
+        name: "E-mailhandtekening maken",
+        description:
+          "Maak een professionele e-mailhandtekening met je naam, functie en klikbare contactgegevens. Bekijk het voorbeeld en kopieer de handtekening voor Gmail of Outlook. Je kunt ook de HTML-code kopiëren.",
+      },
+      no: {
+        name: "Lag en e-postsignatur",
+        description:
+          "Lag en profesjonell e-postsignatur med navn, stillingstittel og kontaktlenker. Forhåndsvis signaturen og kopier den til Gmail eller Outlook, eller kopier HTML-koden.",
+      },
+      pl: {
+        name: "Generator podpisu e-mail",
+        description:
+          "Utwórz profesjonalną stopkę e-mail z imieniem, nazwiskiem, stanowiskiem i linkami kontaktowymi. Sprawdź podgląd i skopiuj sformatowany podpis do Gmaila lub Outlooka albo skopiuj jego kod HTML.",
+      },
+      pt: {
+        name: "Gerador de assinatura de e-mail",
+        description:
+          "Crie uma assinatura de e-mail profissional com nome, cargo e links de contato. Confira a prévia e copie a assinatura formatada para o Gmail ou Outlook. Você também pode copiar o código HTML.",
+      },
+      ru: {
+        name: "Генератор подписи для электронной почты",
+        description:
+          "Создайте подпись для деловых писем с именем, должностью и ссылками для связи. Проверьте, как она выглядит, и скопируйте готовую подпись для Gmail или Outlook либо её HTML-код.",
+      },
+      sv: {
+        name: "Skapa en e-postsignatur",
+        description:
+          "Skapa en professionell e-postsignatur med namn, yrkestitel och klickbara kontaktuppgifter. Förhandsgranska signaturen och kopiera den till Gmail eller Outlook. Du kan också kopiera HTML-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลายเซ็นอีเมล",
+        description:
+          "สร้างลายเซ็นอีเมลสำหรับงานพร้อมชื่อ ตำแหน่ง และลิงก์ติดต่อ ดูตัวอย่างแล้วคัดลอกลายเซ็นพร้อมรูปแบบไปวางใน Gmail หรือ Outlook หรือคัดลอกโค้ด HTML",
+      },
+      tr: {
+        name: "E-posta İmzası Oluşturucu",
+        description:
+          "Adınız, unvanınız ve iletişim bağlantılarınızla profesyonel bir e-posta imzası oluşturun. İmzanızı önizleyip Gmail veya Outlook’a yapıştırın ya da HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo chữ ký email",
+        description:
+          "Tạo chữ ký email chuyên nghiệp với tên, chức danh và đường dẫn đến các kênh liên lạc. Xem trước rồi sao chép chữ ký để dán vào Gmail hoặc Outlook. Bạn cũng có thể sao chép mã HTML.",
+      },
+      "zh-CN": {
+        name: "邮件签名生成器",
+        description:
+          "用姓名、职位和联系方式链接制作专业的邮件签名。预览后，可将带格式的签名复制到 Gmail 或 Outlook，也可复制 HTML 源代码。",
+      },
+      "zh-TW": {
+        name: "電子郵件簽名檔產生器",
+        description:
+          "輸入姓名、職稱和聯絡連結，製作專業的電子郵件簽名檔。預覽後可複製帶有格式的簽名檔並貼到 Gmail 或 Outlook，也可複製 HTML 原始碼。",
+      },
+    },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: [
+      "mailto-link-generator",
+      "vcard-generator",
+      "business-card-maker",
+      "online-signature-maker",
+    ],
+  },
+  {
     slug: "email-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -150821,6 +150959,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
   },
   {
+    slug: "water-boiling-point-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water boiling point calculator",
+      "boiling point at altitude",
+      "elevation",
+      "atmospheric pressure",
+      "high altitude cooking",
+      "saturation temperature",
+      "barometric pressure",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة غليان الماء",
+        description:
+          "احسب درجة غليان الماء بالدرجتين المئوية والفهرنهايتية حسب الارتفاع أو ضغط الهواء المحلي، وقارنها بدرجة الغليان عند سطح البحر.",
+      },
+      de: {
+        name: "Siedepunkt von Wasser berechnen",
+        description:
+          "Bestimme den Siedepunkt von Wasser anhand der Höhe oder des örtlichen Luftdrucks und vergleiche °C und °F.",
+      },
+      en: {
+        name: "Water Boiling Point Calculator",
+        description:
+          "Find the boiling point of water at your altitude or local air pressure. See °C and °F side by side and compare with sea level for high-altitude cooking.",
+      },
+      es: {
+        name: "Calculadora del punto de ebullición del agua",
+        description:
+          "Calcula el punto de ebullición del agua según la altitud o presión local. Compara °C y °F con el nivel del mar para cocinar en altura.",
+      },
+      fr: {
+        name: "Calcul du point d’ébullition de l’eau",
+        description:
+          "Calculez la température d’ébullition de l’eau en °C et en °F selon l’altitude ou la pression locale. Comparez-la à celle du niveau de la mer.",
+      },
+      he: {
+        name: "מחשבון נקודת רתיחה של מים",
+        description:
+          "חשבו את נקודת הרתיחה של מים במעלות צלזיוס ופרנהייט לפי הגובה או לחץ האוויר המקומי והשוו אותה לנקודת הרתיחה בגובה פני הים.",
+      },
+      hi: {
+        name: "पानी का क्वथनांक कैलकुलेटर",
+        description:
+          "ऊँचाई या स्थानीय वायुदाब पर पानी का क्वथनांक जानें। °C और °F की तुलना समुद्र तल से करें।",
+      },
+      id: {
+        name: "Kalkulator Titik Didih Air",
+        description:
+          "Cari titik didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan permukaan laut.",
+      },
+      it: {
+        name: "Calcolo del punto di ebollizione dell’acqua",
+        description:
+          "Calcola a quanti gradi bolle l’acqua in base alla quota o alla pressione locale. Vedi il risultato in °C e °F e la differenza rispetto al livello del mare.",
+      },
+      ja: {
+        name: "水の沸点計算機",
+        description:
+          "標高または現地の気圧から水の沸点を求め、°Cと°Fを並べて表示。海面との差を確認し、高地での調理に役立てます。",
+      },
+      ko: {
+        name: "물 끓는점 계산기",
+        description:
+          "고도 또는 현지 기압에서 물의 끓는점을 구합니다. °C와 °F를 나란히 보고 해수면과 비교해 고지대 요리에 활용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Takat Didih Air",
+        description:
+          "Cari takat didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan aras laut.",
+      },
+      nl: {
+        name: "Kookpunt van water berekenen",
+        description:
+          "Bereken het kookpunt van water uit hoogte of lokale luchtdruk en vergelijk °C en °F.",
+      },
+      no: {
+        name: "Beregn vannets kokepunkt",
+        description:
+          "Finn vannets kokepunkt ut fra høyde eller lokalt lufttrykk og sammenlign °C og °F.",
+      },
+      pl: {
+        name: "Kalkulator temperatury wrzenia wody",
+        description:
+          "Oblicz temperaturę wrzenia wody z wysokości lub lokalnego ciśnienia i porównaj °C z °F.",
+      },
+      pt: {
+        name: "Calculadora do ponto de ebulição da água",
+        description:
+          "Encontre o ponto de ebulição da água pela altitude ou pressão local. Compare °C e °F com o nível do mar para cozinhar em altitude.",
+      },
+      ru: {
+        name: "Калькулятор температуры кипения воды",
+        description:
+          "Рассчитайте температуру кипения воды по высоте или местному давлению и сравните °C и °F.",
+      },
+      sv: {
+        name: "Beräkna vattnets kokpunkt",
+        description:
+          "Beräkna vattnets kokpunkt utifrån höjd eller lokalt lufttryck och jämför °C och °F.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดเดือดของน้ำ",
+        description:
+          "หาจุดเดือดของน้ำตามความสูงหรือความดันอากาศในพื้นที่ ดู °C และ °F พร้อมกันและเปรียบเทียบกับระดับน้ำทะเลสำหรับการปรุงอาหารบนที่สูง",
+      },
+      tr: {
+        name: "Suyun Kaynama Noktası Hesaplayıcı",
+        description:
+          "Rakım veya yerel hava basıncına göre suyun kaynama noktasını bulun. Yüksekte yemek pişirmek için °C ve °F değerlerini deniz seviyesiyle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính điểm sôi của nước",
+        description:
+          "Tìm điểm sôi của nước theo độ cao hoặc áp suất không khí địa phương. Xem °C và °F cạnh nhau và so sánh với mực nước biển khi nấu ở vùng cao.",
+      },
+      "zh-CN": {
+        name: "水的沸点计算器",
+        description:
+          "根据海拔或当地气压计算水的沸点，并排显示 °C 和 °F，与海平面比较，方便高海拔烹饪。",
+      },
+      "zh-TW": {
+        name: "水的沸點計算機",
+        description:
+          "根據海拔或當地氣壓計算水的沸點，並排顯示 °C 和 °F，與海平面比較，方便高海拔烹飪。",
+      },
+    },
+    relatedTools: [
+      "coffee-to-water-ratio-calculator",
+      "unit-converter",
+      "dew-point-calculator",
+    ],
+  },
+  {
     slug: "watts-to-amps-calculator",
     category: "science",
     icon: "zap",
@@ -198896,6 +199172,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["email-files"],
     relatedTools: ["email-viewer", "dmarc-report-viewer"],
+  },
+  "email-signature-generator": {
+    slug: "email-signature-generator",
+    category: "web",
+    icon: "mail",
+    tags: [
+      "email signature generator",
+      "email footer",
+      "HTML signature",
+      "Gmail signature",
+      "Outlook signature",
+      "email signature template",
+      "contact details",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ توقيع البريد الإلكتروني",
+        description:
+          "أنشئ توقيعًا احترافيًا لبريدك الإلكتروني يتضمّن اسمك ومسمّاك الوظيفي وروابط التواصل معك. عاين التوقيع وانسخه إلى Gmail أو Outlook، أو انسخ كود HTML.",
+      },
+      de: {
+        name: "E-Mail-Signatur-Generator",
+        description:
+          "Erstelle eine professionelle E-Mail-Signatur mit Namen, Position und verlinkten Kontaktdaten. Prüfe die Vorschau und kopiere die formatierte Signatur für Gmail oder Outlook. Auch der HTML-Quellcode lässt sich kopieren.",
+      },
+      en: {
+        name: "Email Signature Generator",
+        description:
+          "Create a professional email signature with your name, role and contact links. Preview it, copy it into Gmail or Outlook, or copy the HTML code.",
+      },
+      es: {
+        name: "Generador de firmas de correo electrónico",
+        description:
+          "Crea una firma de correo profesional con tu nombre, cargo y enlaces de contacto. Revisa la vista previa y copia la firma con formato para Gmail u Outlook o el código HTML.",
+      },
+      fr: {
+        name: "Générateur de signature d’e-mail",
+        description:
+          "Créez une signature d’e-mail professionnelle avec votre nom, votre poste et vos coordonnées cliquables. Vérifiez l’aperçu et copiez la signature dans Gmail ou Outlook. Vous pouvez aussi copier le code HTML.",
+      },
+      he: {
+        name: "מחולל חתימות למייל",
+        description:
+          "צרו חתימה מקצועית למייל עם שם, תפקיד וקישורים ליצירת קשר. בדקו את התצוגה המקדימה והעתיקו את החתימה המעוצבת ל־Gmail או ל־Outlook. אפשר גם להעתיק את קוד ה־HTML.",
+      },
+      hi: {
+        name: "ईमेल हस्ताक्षर जनरेटर",
+        description:
+          "अपने नाम, पद और संपर्क लिंक के साथ पेशेवर ईमेल हस्ताक्षर बनाएँ। प्रीव्यू देखें और हस्ताक्षर कॉपी करके Gmail या Outlook में पेस्ट करें। आप HTML कोड भी कॉपी कर सकते हैं।",
+      },
+      id: {
+        name: "Pembuat Tanda Tangan Email",
+        description:
+          "Buat tanda tangan email profesional dengan nama, jabatan, dan tautan kontak. Pratinjau dan salin tanda tangan ke Gmail atau Outlook. Anda juga bisa menyalin kode HTML-nya.",
+      },
+      it: {
+        name: "Generatore di firme email",
+        description:
+          "Crea una firma email professionale con nome, ruolo e link ai tuoi recapiti. Controlla l’anteprima, poi copia la firma in Gmail o Outlook oppure copia il codice HTML.",
+      },
+      ja: {
+        name: "メール署名作成ツール",
+        description:
+          "氏名や役職、連絡先のリンクを入れたビジネスメール用の署名を作成できます。プレビューで確認してから、書式付きの署名をGmailやOutlookに貼り付けたり、HTMLコードをコピーしたりできます。",
+      },
+      ko: {
+        name: "이메일 서명 생성기",
+        description:
+          "이름, 직함, 연락처 링크를 넣어 업무용 이메일 서명을 만드세요. 미리보기에서 확인한 뒤 서식을 유지한 채 복사해 Gmail이나 Outlook에 붙여넣거나 HTML 소스 코드를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Tandatangan E-mel",
+        description:
+          "Cipta tandatangan e-mel profesional dengan nama, jawatan dan pautan untuk menghubungi anda. Lihat pratonton, kemudian salin tandatangan ke Gmail atau Outlook atau salin kod HTML.",
+      },
+      nl: {
+        name: "E-mailhandtekening maken",
+        description:
+          "Maak een professionele e-mailhandtekening met je naam, functie en klikbare contactgegevens. Bekijk het voorbeeld en kopieer de handtekening voor Gmail of Outlook. Je kunt ook de HTML-code kopiëren.",
+      },
+      no: {
+        name: "Lag en e-postsignatur",
+        description:
+          "Lag en profesjonell e-postsignatur med navn, stillingstittel og kontaktlenker. Forhåndsvis signaturen og kopier den til Gmail eller Outlook, eller kopier HTML-koden.",
+      },
+      pl: {
+        name: "Generator podpisu e-mail",
+        description:
+          "Utwórz profesjonalną stopkę e-mail z imieniem, nazwiskiem, stanowiskiem i linkami kontaktowymi. Sprawdź podgląd i skopiuj sformatowany podpis do Gmaila lub Outlooka albo skopiuj jego kod HTML.",
+      },
+      pt: {
+        name: "Gerador de assinatura de e-mail",
+        description:
+          "Crie uma assinatura de e-mail profissional com nome, cargo e links de contato. Confira a prévia e copie a assinatura formatada para o Gmail ou Outlook. Você também pode copiar o código HTML.",
+      },
+      ru: {
+        name: "Генератор подписи для электронной почты",
+        description:
+          "Создайте подпись для деловых писем с именем, должностью и ссылками для связи. Проверьте, как она выглядит, и скопируйте готовую подпись для Gmail или Outlook либо её HTML-код.",
+      },
+      sv: {
+        name: "Skapa en e-postsignatur",
+        description:
+          "Skapa en professionell e-postsignatur med namn, yrkestitel och klickbara kontaktuppgifter. Förhandsgranska signaturen och kopiera den till Gmail eller Outlook. Du kan också kopiera HTML-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลายเซ็นอีเมล",
+        description:
+          "สร้างลายเซ็นอีเมลสำหรับงานพร้อมชื่อ ตำแหน่ง และลิงก์ติดต่อ ดูตัวอย่างแล้วคัดลอกลายเซ็นพร้อมรูปแบบไปวางใน Gmail หรือ Outlook หรือคัดลอกโค้ด HTML",
+      },
+      tr: {
+        name: "E-posta İmzası Oluşturucu",
+        description:
+          "Adınız, unvanınız ve iletişim bağlantılarınızla profesyonel bir e-posta imzası oluşturun. İmzanızı önizleyip Gmail veya Outlook’a yapıştırın ya da HTML kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo chữ ký email",
+        description:
+          "Tạo chữ ký email chuyên nghiệp với tên, chức danh và đường dẫn đến các kênh liên lạc. Xem trước rồi sao chép chữ ký để dán vào Gmail hoặc Outlook. Bạn cũng có thể sao chép mã HTML.",
+      },
+      "zh-CN": {
+        name: "邮件签名生成器",
+        description:
+          "用姓名、职位和联系方式链接制作专业的邮件签名。预览后，可将带格式的签名复制到 Gmail 或 Outlook，也可复制 HTML 源代码。",
+      },
+      "zh-TW": {
+        name: "電子郵件簽名檔產生器",
+        description:
+          "輸入姓名、職稱和聯絡連結，製作專業的電子郵件簽名檔。預覽後可複製帶有格式的簽名檔並貼到 Gmail 或 Outlook，也可複製 HTML 原始碼。",
+      },
+    },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: [
+      "mailto-link-generator",
+      "vcard-generator",
+      "business-card-maker",
+      "online-signature-maker",
+    ],
   },
   "email-to-pdf-converter": {
     slug: "email-to-pdf-converter",
@@ -307685,6 +308099,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-archives"],
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
+  },
+  "water-boiling-point-calculator": {
+    slug: "water-boiling-point-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water boiling point calculator",
+      "boiling point at altitude",
+      "elevation",
+      "atmospheric pressure",
+      "high altitude cooking",
+      "saturation temperature",
+      "barometric pressure",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة غليان الماء",
+        description:
+          "احسب درجة غليان الماء بالدرجتين المئوية والفهرنهايتية حسب الارتفاع أو ضغط الهواء المحلي، وقارنها بدرجة الغليان عند سطح البحر.",
+      },
+      de: {
+        name: "Siedepunkt von Wasser berechnen",
+        description:
+          "Bestimme den Siedepunkt von Wasser anhand der Höhe oder des örtlichen Luftdrucks und vergleiche °C und °F.",
+      },
+      en: {
+        name: "Water Boiling Point Calculator",
+        description:
+          "Find the boiling point of water at your altitude or local air pressure. See °C and °F side by side and compare with sea level for high-altitude cooking.",
+      },
+      es: {
+        name: "Calculadora del punto de ebullición del agua",
+        description:
+          "Calcula el punto de ebullición del agua según la altitud o presión local. Compara °C y °F con el nivel del mar para cocinar en altura.",
+      },
+      fr: {
+        name: "Calcul du point d’ébullition de l’eau",
+        description:
+          "Calculez la température d’ébullition de l’eau en °C et en °F selon l’altitude ou la pression locale. Comparez-la à celle du niveau de la mer.",
+      },
+      he: {
+        name: "מחשבון נקודת רתיחה של מים",
+        description:
+          "חשבו את נקודת הרתיחה של מים במעלות צלזיוס ופרנהייט לפי הגובה או לחץ האוויר המקומי והשוו אותה לנקודת הרתיחה בגובה פני הים.",
+      },
+      hi: {
+        name: "पानी का क्वथनांक कैलकुलेटर",
+        description:
+          "ऊँचाई या स्थानीय वायुदाब पर पानी का क्वथनांक जानें। °C और °F की तुलना समुद्र तल से करें।",
+      },
+      id: {
+        name: "Kalkulator Titik Didih Air",
+        description:
+          "Cari titik didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan permukaan laut.",
+      },
+      it: {
+        name: "Calcolo del punto di ebollizione dell’acqua",
+        description:
+          "Calcola a quanti gradi bolle l’acqua in base alla quota o alla pressione locale. Vedi il risultato in °C e °F e la differenza rispetto al livello del mare.",
+      },
+      ja: {
+        name: "水の沸点計算機",
+        description:
+          "標高または現地の気圧から水の沸点を求め、°Cと°Fを並べて表示。海面との差を確認し、高地での調理に役立てます。",
+      },
+      ko: {
+        name: "물 끓는점 계산기",
+        description:
+          "고도 또는 현지 기압에서 물의 끓는점을 구합니다. °C와 °F를 나란히 보고 해수면과 비교해 고지대 요리에 활용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Takat Didih Air",
+        description:
+          "Cari takat didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan aras laut.",
+      },
+      nl: {
+        name: "Kookpunt van water berekenen",
+        description:
+          "Bereken het kookpunt van water uit hoogte of lokale luchtdruk en vergelijk °C en °F.",
+      },
+      no: {
+        name: "Beregn vannets kokepunkt",
+        description:
+          "Finn vannets kokepunkt ut fra høyde eller lokalt lufttrykk og sammenlign °C og °F.",
+      },
+      pl: {
+        name: "Kalkulator temperatury wrzenia wody",
+        description:
+          "Oblicz temperaturę wrzenia wody z wysokości lub lokalnego ciśnienia i porównaj °C z °F.",
+      },
+      pt: {
+        name: "Calculadora do ponto de ebulição da água",
+        description:
+          "Encontre o ponto de ebulição da água pela altitude ou pressão local. Compare °C e °F com o nível do mar para cozinhar em altitude.",
+      },
+      ru: {
+        name: "Калькулятор температуры кипения воды",
+        description:
+          "Рассчитайте температуру кипения воды по высоте или местному давлению и сравните °C и °F.",
+      },
+      sv: {
+        name: "Beräkna vattnets kokpunkt",
+        description:
+          "Beräkna vattnets kokpunkt utifrån höjd eller lokalt lufttryck och jämför °C och °F.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดเดือดของน้ำ",
+        description:
+          "หาจุดเดือดของน้ำตามความสูงหรือความดันอากาศในพื้นที่ ดู °C และ °F พร้อมกันและเปรียบเทียบกับระดับน้ำทะเลสำหรับการปรุงอาหารบนที่สูง",
+      },
+      tr: {
+        name: "Suyun Kaynama Noktası Hesaplayıcı",
+        description:
+          "Rakım veya yerel hava basıncına göre suyun kaynama noktasını bulun. Yüksekte yemek pişirmek için °C ve °F değerlerini deniz seviyesiyle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính điểm sôi của nước",
+        description:
+          "Tìm điểm sôi của nước theo độ cao hoặc áp suất không khí địa phương. Xem °C và °F cạnh nhau và so sánh với mực nước biển khi nấu ở vùng cao.",
+      },
+      "zh-CN": {
+        name: "水的沸点计算器",
+        description:
+          "根据海拔或当地气压计算水的沸点，并排显示 °C 和 °F，与海平面比较，方便高海拔烹饪。",
+      },
+      "zh-TW": {
+        name: "水的沸點計算機",
+        description:
+          "根據海拔或當地氣壓計算水的沸點，並排顯示 °C 和 °F，與海平面比較，方便高海拔烹飪。",
+      },
+    },
+    relatedTools: [
+      "coffee-to-water-ratio-calculator",
+      "unit-converter",
+      "dew-point-calculator",
+    ],
   },
   "watts-to-amps-calculator": {
     slug: "watts-to-amps-calculator",

@@ -28890,6 +28890,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "email-signature-generator",
+    language: "ar",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "de",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "en",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "es",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "fr",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "he",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "hi",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "id",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "it",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "ja",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "ko",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "ms",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "nl",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "no",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "pl",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "pt",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "ru",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "sv",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "th",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "tr",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "vi",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "email-signature-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "email-to-pdf-converter",
     language: "ar",
   },
@@ -103959,6 +104051,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "warc-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "ar",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "de",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "en",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "es",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "fr",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "he",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "hi",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "id",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "it",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "ja",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "ko",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "ms",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "nl",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "no",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "pl",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "pt",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "ru",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "sv",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "th",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "tr",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "vi",
+  },
+  {
+    slug: "water-boiling-point-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "water-boiling-point-calculator",
     language: "zh-TW",
   },
   {

@@ -1,0 +1,22 @@
+{
+  "mode": "Berekenen op basis van",
+  "altitude": "Hoogte",
+  "pressure": "Luchtdruk",
+  "height": "Hoogte boven zeeniveau",
+  "local": "Lokale absolute druk",
+  "unit": "Invoereenheid",
+  "heightHint": "Voer een negatieve hoogte in voor locaties onder zeeniveau. Het weer kan de werkelijke druk veranderen.",
+  "pressureHint": "Gebruik de ter plaatse gemeten druk. Weerapps rekenen die vaak om naar zeeniveau.",
+  "range": "Voer een waarde binnen dit bereik in",
+  "result": "Kookpunt van water",
+  "estimated": "Geschatte luchtdruk",
+  "measured": "Gebruikte luchtdruk",
+  "difference": "Verschil met zeeniveau",
+  "note": "Voor zuiver water in een open vat. De standaarddruk op zeeniveau is 101,325 kPa.",
+  "empty": "Voer een waarde in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

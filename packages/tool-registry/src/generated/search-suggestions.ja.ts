@@ -1573,6 +1573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-header-analyzer",
   },
   {
+    category: "web",
+    name: "メール署名作成ツール",
+    slug: "email-signature-generator",
+  },
+  {
     category: "document",
     name: "メールから PDF への変換ツール",
     slug: "email-to-pdf-converter",
@@ -5651,6 +5656,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "WARC ビューアー",
     slug: "warc-viewer",
+  },
+  {
+    category: "science",
+    name: "水の沸点計算機",
+    slug: "water-boiling-point-calculator",
   },
   {
     category: "science",
