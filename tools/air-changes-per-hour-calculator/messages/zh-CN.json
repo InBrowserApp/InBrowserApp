@@ -1,0 +1,23 @@
+{
+  "room": "房间尺寸",
+  "dimensions": "尺寸",
+  "volume": "房间体积",
+  "length": "长度",
+  "width": "宽度",
+  "height": "天花板高度",
+  "unit": "房间单位",
+  "solve": "计算",
+  "ach": "每小时换气次数",
+  "flow": "风量",
+  "flowUnit": "风量单位",
+  "target": "目标 ACH",
+  "required": "所需风量",
+  "clear": "清空",
+  "example": "使用示例",
+  "invalid": "房间尺寸须为正数，风量或 ACH 可为零或正数。最多 20 个字符，不使用数字分组符。",
+  "empty": "填写字段以查看结果。",
+  "hint": "通风请使用室外进风量；计算等效 ACH 请使用洁净空气量（CADR）。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

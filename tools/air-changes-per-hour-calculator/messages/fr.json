@@ -1,0 +1,23 @@
+{
+  "room": "Dimensions de la pièce",
+  "dimensions": "Dimensions",
+  "volume": "Volume de la pièce",
+  "length": "Longueur",
+  "width": "Largeur",
+  "height": "Hauteur sous plafond",
+  "unit": "Unité de la pièce",
+  "solve": "Calculer",
+  "ach": "Renouvellements d’air par heure",
+  "flow": "Débit d’air",
+  "flowUnit": "Unité de débit",
+  "target": "ACH cible",
+  "required": "Débit nécessaire",
+  "clear": "Effacer",
+  "example": "Utiliser l’exemple",
+  "invalid": "Utilisez des dimensions positives et un débit ou ACH positif ou nul. Saisissez 20 caractères maximum sans séparateur de milliers.",
+  "empty": "Remplissez les champs pour voir le résultat.",
+  "hint": "Utilisez le débit d’air extérieur pour la ventilation ou le débit d’air pur (CADR) pour l’ACH équivalent.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

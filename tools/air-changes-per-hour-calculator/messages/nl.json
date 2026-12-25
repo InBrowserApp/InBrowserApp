@@ -1,0 +1,23 @@
+{
+  "room": "Ruimte",
+  "dimensions": "Afmetingen",
+  "volume": "Ruimtevolume",
+  "length": "Lengte",
+  "width": "Breedte",
+  "height": "Plafondhoogte",
+  "unit": "Eenheid ruimte",
+  "solve": "Bereken",
+  "ach": "Luchtwisselingen per uur",
+  "flow": "Luchtstroom",
+  "flowUnit": "Eenheid luchtstroom",
+  "target": "Gewenst ventilatievoud",
+  "required": "Benodigde luchtstroom",
+  "clear": "Wissen",
+  "example": "Voorbeeld gebruiken",
+  "invalid": "Gebruik positieve ruimtematen en nul of meer voor luchtstroom of ventilatievoud. Voer maximaal 20 tekens in zonder duizendtalscheiding.",
+  "empty": "Vul de velden in.",
+  "hint": "Gebruik buitenluchttoevoer voor ventilatie of de schone-luchtcapaciteit (CADR) voor equivalente luchtwisselingen.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

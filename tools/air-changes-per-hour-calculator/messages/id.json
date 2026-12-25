@@ -1,0 +1,23 @@
+{
+  "room": "Ukuran ruangan",
+  "dimensions": "Dimensi",
+  "volume": "Volume ruangan",
+  "length": "Panjang",
+  "width": "Lebar",
+  "height": "Tinggi plafon",
+  "unit": "Satuan ruangan",
+  "solve": "Hitung",
+  "ach": "Pergantian udara per jam",
+  "flow": "Aliran udara",
+  "flowUnit": "Satuan aliran udara",
+  "target": "Target ACH",
+  "required": "Aliran udara yang diperlukan",
+  "clear": "Hapus",
+  "example": "Gunakan contoh",
+  "invalid": "Gunakan ukuran ruangan positif dan aliran udara atau ACH nol atau lebih. Masukkan hingga 20 karakter tanpa pemisah digit.",
+  "empty": "Lengkapi kolom untuk melihat hasil.",
+  "hint": "Gunakan aliran udara luar untuk ventilasi atau laju pengiriman udara bersih (CADR) untuk ACH setara.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

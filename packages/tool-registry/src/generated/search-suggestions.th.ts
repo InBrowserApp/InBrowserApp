@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณจำนวนครั้งการเปลี่ยนอากาศต่อชั่วโมง",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดู Android App Bundle",
     slug: "android-app-bundle-viewer",

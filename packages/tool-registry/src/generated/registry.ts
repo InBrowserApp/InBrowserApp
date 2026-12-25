@@ -3086,6 +3086,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "image-comparator"],
   },
   {
+    slug: "air-changes-per-hour-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "air changes per hour calculator",
+      "ACH calculator",
+      "CFM calculator",
+      "room ventilation",
+      "airflow",
+      "HVAC",
+      "clean air delivery rate",
+      "m³/h",
+      "L/s",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تغييرات الهواء في الساعة",
+        description:
+          "احسب معدل تغييرات الهواء في الساعة من حجم الغرفة وتدفق الهواء، أو التدفق اللازم لمعدل مستهدف. قارن CFM وm³/h وL/s.",
+      },
+      de: {
+        name: "Luftwechsel-Rechner",
+        description:
+          "Berechne Luftwechsel pro Stunde aus Raumgröße und Luftstrom oder den Luftstrom für einen Zielwert. Vergleiche CFM, m³/h und L/s.",
+      },
+      en: {
+        name: "Air Changes per Hour Calculator",
+        description:
+          "Calculate air changes per hour (ACH) from room size and airflow, or find the airflow needed for a target ACH. Compare CFM, m³/h and L/s.",
+      },
+      es: {
+        name: "Calculadora de renovaciones de aire por hora",
+        description:
+          "Calcula las renovaciones de aire por hora (ACH) según el tamaño de la sala y el caudal, o el caudal necesario para un objetivo. Compara CFM, m³/h y L/s.",
+      },
+      fr: {
+        name: "Calculatrice de renouvellement d’air par heure",
+        description:
+          "Calculez les renouvellements d’air par heure (ACH) selon le volume et le débit, ou le débit nécessaire pour un objectif. Comparez CFM, m³/h et L/s.",
+      },
+      he: {
+        name: "מחשבון החלפות אוויר בשעה",
+        description:
+          "חשבו החלפות אוויר בשעה לפי נפח חדר וזרימה, או את הזרימה הנדרשת ליעד. השוו CFM, ‏m³/h ו־L/s.",
+      },
+      hi: {
+        name: "प्रति घंटे वायु परिवर्तन कैलकुलेटर",
+        description:
+          "कमरे के आकार और वायु प्रवाह से प्रति घंटे वायु परिवर्तन निकालें या लक्षित ACH के लिए आवश्यक प्रवाह पाएँ। CFM, m³/h और L/s की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Pergantian Udara per Jam",
+        description:
+          "Hitung pergantian udara per jam dari ukuran ruangan dan aliran udara, atau cari aliran untuk target ACH. Bandingkan CFM, m³/h dan L/s.",
+      },
+      it: {
+        name: "Calcolatrice ricambi d’aria orari",
+        description:
+          "Calcola i ricambi d’aria per ora (ACH) da volume e portata, oppure la portata necessaria per un obiettivo. Confronta CFM, m³/h e L/s.",
+      },
+      ja: {
+        name: "換気回数計算機",
+        description:
+          "部屋の寸法と風量から1時間あたりの換気回数（ACH）を計算し、目標ACHに必要な風量を求めます。CFM、m³/h、L/sを比較できます。",
+      },
+      ko: {
+        name: "시간당 환기 횟수 계산기",
+        description:
+          "방 크기와 풍량으로 시간당 환기 횟수(ACH)를 계산하거나 목표 ACH에 필요한 풍량을 구합니다. CFM, m³/h, L/s를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pertukaran Udara Sejam",
+        description:
+          "Kira pertukaran udara sejam daripada saiz bilik dan aliran udara, atau cari aliran untuk sasaran ACH. Bandingkan CFM, m³/h dan L/s.",
+      },
+      nl: {
+        name: "Ventilatievoud calculator",
+        description:
+          "Bereken het ventilatievoud per uur uit ruimte en luchtstroom of de luchtstroom voor een doelwaarde. Vergelijk CFM, m³/h en L/s.",
+      },
+      no: {
+        name: "Luftskiftekalkulator",
+        description:
+          "Beregn luftskifter per time fra romstørrelse og luftmengde, eller finn luftmengden for ønsket luftskifte. Sammenlign CFM, m³/h og L/s.",
+      },
+      pl: {
+        name: "Kalkulator wymiany powietrza",
+        description:
+          "Oblicz liczbę wymian powietrza na godzinę z objętości pomieszczenia i przepływu lub wymagany przepływ. Porównaj CFM, m³/h i L/s.",
+      },
+      pt: {
+        name: "Calculadora de trocas de ar por hora",
+        description:
+          "Calcule trocas de ar por hora (ACH) pelo volume e vazão ou a vazão necessária para uma meta. Compare CFM, m³/h e L/s.",
+      },
+      ru: {
+        name: "Калькулятор воздухообмена",
+        description:
+          "Рассчитайте кратность воздухообмена по размеру помещения и расходу воздуха или расход для заданной кратности. Сравните CFM, м³/ч и л/с.",
+      },
+      sv: {
+        name: "Beräkna luftomsättning",
+        description:
+          "Beräkna luftomsättningar per timme från rumsstorlek och luftflöde eller flödet för ett mål. Jämför CFM, m³/h och L/s.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนครั้งการเปลี่ยนอากาศต่อชั่วโมง",
+        description:
+          "คำนวณจำนวนครั้งการเปลี่ยนอากาศต่อชั่วโมง (ACH) จากขนาดห้องและอัตราการไหล หรือหาอัตราการไหลสำหรับ ACH เป้าหมาย เปรียบเทียบ CFM, m³/h และ L/s",
+      },
+      tr: {
+        name: "Saatlik Hava Değişimi Hesaplayıcı",
+        description:
+          "Oda boyutu ve debiden saatlik hava değişimini (ACH) veya hedef ACH için gerekli debiyi hesaplayın. CFM, m³/sa ve L/sn karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính số lần trao đổi không khí mỗi giờ",
+        description:
+          "Tính số lần trao đổi không khí mỗi giờ (ACH) từ kích thước phòng và lưu lượng, hoặc tìm lưu lượng cần thiết cho ACH mục tiêu. So sánh CFM, m³/h và L/s.",
+      },
+      "zh-CN": {
+        name: "每小时换气次数计算器",
+        description:
+          "根据房间尺寸和风量计算每小时换气次数（ACH），或计算目标 ACH 所需风量。比较 CFM、m³/h 和 L/s。",
+      },
+      "zh-TW": {
+        name: "每小時換氣次數計算機",
+        description:
+          "根據房間尺寸和風量計算每小時換氣次數（ACH），或計算目標 ACH 所需風量。比較 CFM、m³/h 和 L/s。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "pipe-flow-rate-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "android-app-bundle-viewer",
     category: "developer",
     icon: "box",
@@ -153883,6 +154021,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "image-comparator"],
+  },
+  "air-changes-per-hour-calculator": {
+    slug: "air-changes-per-hour-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "air changes per hour calculator",
+      "ACH calculator",
+      "CFM calculator",
+      "room ventilation",
+      "airflow",
+      "HVAC",
+      "clean air delivery rate",
+      "m³/h",
+      "L/s",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تغييرات الهواء في الساعة",
+        description:
+          "احسب معدل تغييرات الهواء في الساعة من حجم الغرفة وتدفق الهواء، أو التدفق اللازم لمعدل مستهدف. قارن CFM وm³/h وL/s.",
+      },
+      de: {
+        name: "Luftwechsel-Rechner",
+        description:
+          "Berechne Luftwechsel pro Stunde aus Raumgröße und Luftstrom oder den Luftstrom für einen Zielwert. Vergleiche CFM, m³/h und L/s.",
+      },
+      en: {
+        name: "Air Changes per Hour Calculator",
+        description:
+          "Calculate air changes per hour (ACH) from room size and airflow, or find the airflow needed for a target ACH. Compare CFM, m³/h and L/s.",
+      },
+      es: {
+        name: "Calculadora de renovaciones de aire por hora",
+        description:
+          "Calcula las renovaciones de aire por hora (ACH) según el tamaño de la sala y el caudal, o el caudal necesario para un objetivo. Compara CFM, m³/h y L/s.",
+      },
+      fr: {
+        name: "Calculatrice de renouvellement d’air par heure",
+        description:
+          "Calculez les renouvellements d’air par heure (ACH) selon le volume et le débit, ou le débit nécessaire pour un objectif. Comparez CFM, m³/h et L/s.",
+      },
+      he: {
+        name: "מחשבון החלפות אוויר בשעה",
+        description:
+          "חשבו החלפות אוויר בשעה לפי נפח חדר וזרימה, או את הזרימה הנדרשת ליעד. השוו CFM, ‏m³/h ו־L/s.",
+      },
+      hi: {
+        name: "प्रति घंटे वायु परिवर्तन कैलकुलेटर",
+        description:
+          "कमरे के आकार और वायु प्रवाह से प्रति घंटे वायु परिवर्तन निकालें या लक्षित ACH के लिए आवश्यक प्रवाह पाएँ। CFM, m³/h और L/s की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Pergantian Udara per Jam",
+        description:
+          "Hitung pergantian udara per jam dari ukuran ruangan dan aliran udara, atau cari aliran untuk target ACH. Bandingkan CFM, m³/h dan L/s.",
+      },
+      it: {
+        name: "Calcolatrice ricambi d’aria orari",
+        description:
+          "Calcola i ricambi d’aria per ora (ACH) da volume e portata, oppure la portata necessaria per un obiettivo. Confronta CFM, m³/h e L/s.",
+      },
+      ja: {
+        name: "換気回数計算機",
+        description:
+          "部屋の寸法と風量から1時間あたりの換気回数（ACH）を計算し、目標ACHに必要な風量を求めます。CFM、m³/h、L/sを比較できます。",
+      },
+      ko: {
+        name: "시간당 환기 횟수 계산기",
+        description:
+          "방 크기와 풍량으로 시간당 환기 횟수(ACH)를 계산하거나 목표 ACH에 필요한 풍량을 구합니다. CFM, m³/h, L/s를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pertukaran Udara Sejam",
+        description:
+          "Kira pertukaran udara sejam daripada saiz bilik dan aliran udara, atau cari aliran untuk sasaran ACH. Bandingkan CFM, m³/h dan L/s.",
+      },
+      nl: {
+        name: "Ventilatievoud calculator",
+        description:
+          "Bereken het ventilatievoud per uur uit ruimte en luchtstroom of de luchtstroom voor een doelwaarde. Vergelijk CFM, m³/h en L/s.",
+      },
+      no: {
+        name: "Luftskiftekalkulator",
+        description:
+          "Beregn luftskifter per time fra romstørrelse og luftmengde, eller finn luftmengden for ønsket luftskifte. Sammenlign CFM, m³/h og L/s.",
+      },
+      pl: {
+        name: "Kalkulator wymiany powietrza",
+        description:
+          "Oblicz liczbę wymian powietrza na godzinę z objętości pomieszczenia i przepływu lub wymagany przepływ. Porównaj CFM, m³/h i L/s.",
+      },
+      pt: {
+        name: "Calculadora de trocas de ar por hora",
+        description:
+          "Calcule trocas de ar por hora (ACH) pelo volume e vazão ou a vazão necessária para uma meta. Compare CFM, m³/h e L/s.",
+      },
+      ru: {
+        name: "Калькулятор воздухообмена",
+        description:
+          "Рассчитайте кратность воздухообмена по размеру помещения и расходу воздуха или расход для заданной кратности. Сравните CFM, м³/ч и л/с.",
+      },
+      sv: {
+        name: "Beräkna luftomsättning",
+        description:
+          "Beräkna luftomsättningar per timme från rumsstorlek och luftflöde eller flödet för ett mål. Jämför CFM, m³/h och L/s.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนครั้งการเปลี่ยนอากาศต่อชั่วโมง",
+        description:
+          "คำนวณจำนวนครั้งการเปลี่ยนอากาศต่อชั่วโมง (ACH) จากขนาดห้องและอัตราการไหล หรือหาอัตราการไหลสำหรับ ACH เป้าหมาย เปรียบเทียบ CFM, m³/h และ L/s",
+      },
+      tr: {
+        name: "Saatlik Hava Değişimi Hesaplayıcı",
+        description:
+          "Oda boyutu ve debiden saatlik hava değişimini (ACH) veya hedef ACH için gerekli debiyi hesaplayın. CFM, m³/sa ve L/sn karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính số lần trao đổi không khí mỗi giờ",
+        description:
+          "Tính số lần trao đổi không khí mỗi giờ (ACH) từ kích thước phòng và lưu lượng, hoặc tìm lưu lượng cần thiết cho ACH mục tiêu. So sánh CFM, m³/h và L/s.",
+      },
+      "zh-CN": {
+        name: "每小时换气次数计算器",
+        description:
+          "根据房间尺寸和风量计算每小时换气次数（ACH），或计算目标 ACH 所需风量。比较 CFM、m³/h 和 L/s。",
+      },
+      "zh-TW": {
+        name: "每小時換氣次數計算機",
+        description:
+          "根據房間尺寸和風量計算每小時換氣次數（ACH），或計算目標 ACH 所需風量。比較 CFM、m³/h 和 L/s。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "pipe-flow-rate-calculator",
+      "unit-converter",
+    ],
   },
   "android-app-bundle-viewer": {
     slug: "android-app-bundle-viewer",

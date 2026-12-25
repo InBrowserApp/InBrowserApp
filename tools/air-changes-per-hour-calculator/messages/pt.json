@@ -1,0 +1,23 @@
+{
+  "room": "Tamanho do ambiente",
+  "dimensions": "Dimensões",
+  "volume": "Volume do ambiente",
+  "length": "Comprimento",
+  "width": "Largura",
+  "height": "Altura do teto",
+  "unit": "Unidade do ambiente",
+  "solve": "Calcular",
+  "ach": "Trocas de ar por hora",
+  "flow": "Vazão de ar",
+  "flowUnit": "Unidade de vazão",
+  "target": "ACH desejado",
+  "required": "Vazão necessária",
+  "clear": "Limpar",
+  "example": "Usar exemplo",
+  "invalid": "Use medidas positivas do ambiente e zero ou mais para vazão ou ACH. Insira até 20 caracteres sem separadores de milhares.",
+  "empty": "Preencha os campos para ver o resultado.",
+  "hint": "Use a vazão de ar externo para ventilação ou a taxa de fornecimento de ar limpo (CADR) para ACH equivalente.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

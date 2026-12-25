@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "Beräkna luftomsättning",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "Android App Bundle-visare",
     slug: "android-app-bundle-viewer",

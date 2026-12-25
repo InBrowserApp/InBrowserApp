@@ -1,0 +1,4 @@
+{
+  "name": "Air Changes per Hour Calculator",
+  "description": "Calculate air changes per hour (ACH) from room size and airflow, or find the airflow needed for a target ACH. Compare CFM, m³/h and L/s."
+}

@@ -1,0 +1,23 @@
+{
+  "room": "Dimensioni della stanza",
+  "dimensions": "Dimensioni",
+  "volume": "Volume della stanza",
+  "length": "Lunghezza",
+  "width": "Larghezza",
+  "height": "Altezza del soffitto",
+  "unit": "Unità della stanza",
+  "solve": "Calcola",
+  "ach": "Ricambi d’aria per ora",
+  "flow": "Portata d’aria",
+  "flowUnit": "Unità di portata",
+  "target": "ACH desiderato",
+  "required": "Portata necessaria",
+  "clear": "Cancella",
+  "example": "Usa esempio",
+  "invalid": "Usa misure positive della stanza e valori pari o superiori a zero per portata o ACH. Inserisci fino a 20 caratteri senza separatori delle migliaia.",
+  "empty": "Completa i campi per vedere il risultato.",
+  "hint": "Usa la portata d’aria esterna per la ventilazione o il tasso di erogazione di aria pulita (CADR) per l’ACH equivalente.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

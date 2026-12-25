@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "science",
+    name: "Kalkulator Pertukaran Udara Sejam",
+    slug: "air-changes-per-hour-calculator",
+  },
+  {
     category: "developer",
     name: "Pemapar Android App Bundle",
     slug: "android-app-bundle-viewer",

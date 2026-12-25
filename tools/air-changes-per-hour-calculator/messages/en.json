@@ -1,0 +1,23 @@
+{
+  "room": "Room size",
+  "dimensions": "Dimensions",
+  "volume": "Room volume",
+  "length": "Length",
+  "width": "Width",
+  "height": "Ceiling height",
+  "unit": "Room unit",
+  "solve": "Calculate",
+  "ach": "Air changes per hour",
+  "flow": "Airflow",
+  "flowUnit": "Airflow unit",
+  "target": "Target ACH",
+  "required": "Required airflow",
+  "clear": "Clear",
+  "example": "Use example",
+  "invalid": "Use positive room measurements and zero or more for airflow or ACH. Enter up to 20 characters without digit grouping.",
+  "empty": "Complete the fields to see the result.",
+  "hint": "Use outdoor airflow for ventilation or clean air delivery rate (CADR) for equivalent ACH.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

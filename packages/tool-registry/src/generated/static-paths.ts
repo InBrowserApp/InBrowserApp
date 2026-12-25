@@ -2118,6 +2118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "air-changes-per-hour-calculator",
+    language: "ar",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "de",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "en",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "es",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "fr",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "he",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "hi",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "id",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "it",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "ja",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "ko",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "ms",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "nl",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "no",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "pl",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "pt",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "ru",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "sv",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "th",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "tr",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "vi",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "air-changes-per-hour-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "android-app-bundle-viewer",
     language: "ar",
   },

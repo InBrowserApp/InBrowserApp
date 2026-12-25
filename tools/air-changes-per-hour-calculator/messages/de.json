@@ -1,0 +1,23 @@
+{
+  "room": "Raumgröße",
+  "dimensions": "Abmessungen",
+  "volume": "Raumvolumen",
+  "length": "Länge",
+  "width": "Breite",
+  "height": "Deckenhöhe",
+  "unit": "Raumeinheit",
+  "solve": "Berechnen",
+  "ach": "Luftwechsel pro Stunde",
+  "flow": "Luftstrom",
+  "flowUnit": "Luftstromeinheit",
+  "target": "Ziel-Luftwechsel",
+  "required": "Benötigter Luftstrom",
+  "clear": "Löschen",
+  "example": "Beispiel verwenden",
+  "invalid": "Verwende positive Raummaße und null oder mehr für Luftstrom oder Luftwechsel. Gib höchstens 20 Zeichen ohne Zifferngruppierung ein.",
+  "empty": "Fülle die Felder aus.",
+  "hint": "Verwende den Außenluftstrom für Lüftung oder die Reinluftleistung (CADR) für den äquivalenten Luftwechsel.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

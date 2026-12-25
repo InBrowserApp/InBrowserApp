@@ -1,0 +1,23 @@
+{
+  "room": "Oda boyutu",
+  "dimensions": "Boyutlar",
+  "volume": "Oda hacmi",
+  "length": "Uzunluk",
+  "width": "Genişlik",
+  "height": "Tavan yüksekliği",
+  "unit": "Oda birimi",
+  "solve": "Hesapla",
+  "ach": "Saatlik hava değişimi",
+  "flow": "Hava debisi",
+  "flowUnit": "Debi birimi",
+  "target": "Hedef ACH",
+  "required": "Gerekli hava debisi",
+  "clear": "Temizle",
+  "example": "Örneği kullan",
+  "invalid": "Pozitif oda ölçüleri ve debi veya ACH için sıfır ya da daha büyük değer kullanın. Binlik ayırıcı olmadan en fazla 20 karakter girin.",
+  "empty": "Sonucu görmek için alanları doldurun.",
+  "hint": "Havalandırma için dış hava debisini, eşdeğer ACH için temiz hava sağlama hızını (CADR) kullanın.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
