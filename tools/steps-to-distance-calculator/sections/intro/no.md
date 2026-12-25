@@ -12,4 +12,4 @@ En full skrittsyklus, fra én fot settes ned til samme fot settes ned igjen, omf
 
 Multipliser antall skritt med lengden i meter for å få distansen i meter. For motsatt beregning velger du **Distanse** og oppgir kilometer eller miles. En kilometer er 1000 m og en mile er nøyaktig 1609,344 m.
 
-Med 75 cm per skritt trengs omtrent **2146 skritt** per mile og **1333 skritt** per kilometer. Kalkulatoren avrunder til nærmeste hele skritt. Bruk [tempokalkulatoren](/tools/running-pace-calculator/) for å anslå hvor lang tid en rute tar i ditt vanlige tempo.
+Med 75 cm per skritt trengs omtrent **2146 skritt** per mile og **1333 skritt** per kilometer. Kalkulatoren avrunder til nærmeste hele skritt. Bruk [tempokalkulatoren](/no/tools/running-pace-calculator/) for å anslå hvor lang tid en rute tar i ditt vanlige tempo.

@@ -12,4 +12,4 @@ Een volledige pascyclus, van het neerzetten van één voet tot het opnieuw neerz
 
 Vermenigvuldig het aantal stappen met de lengte in meters om de afstand in meters te krijgen. Kies voor de omgekeerde berekening **Afstand** en vul kilometers of mijlen in. Een kilometer is 1000 m en een mijl is precies 1609,344 m.
 
-Bij 75 cm per stap zijn er ongeveer **2146 stappen** per mijl en **1333 stappen** per kilometer nodig. De calculator rondt af op de dichtstbijzijnde hele stap. Gebruik de [tempocalculator](/tools/running-pace-calculator/) om te schatten hoe lang een route op je gebruikelijke tempo duurt.
+Bij 75 cm per stap zijn er ongeveer **2146 stappen** per mijl en **1333 stappen** per kilometer nodig. De calculator rondt af op de dichtstbijzijnde hele stap. Gebruik de [tempocalculator](/nl/tools/running-pace-calculator/) om te schatten hoe lang een route op je gebruikelijke tempo duurt.

@@ -12,4 +12,4 @@ Pełny cykl od postawienia jednej stopy do jej kolejnego postawienia obejmuje dw
 
 Pomnóż liczbę kroków przez długość kroku w metrach, aby uzyskać dystans w metrach. Aby wykonać obliczenie odwrotne, wybierz **Dystans** i wpisz kilometry lub mile. Kilometr to 1000 m, a mila to dokładnie 1609,344 m.
 
-Przy długości kroku 75 cm mila wymaga około **2146 kroków**, a kilometr około **1333 kroków**. Kalkulator zaokrągla wynik do pełnego kroku. Aby oszacować czas trasy w zwykłym tempie, użyj [kalkulatora tempa](/tools/running-pace-calculator/).
+Przy długości kroku 75 cm mila wymaga około **2146 kroków**, a kilometr około **1333 kroków**. Kalkulator zaokrągla wynik do pełnego kroku. Aby oszacować czas trasy w zwykłym tempie, użyj [kalkulatora tempa](/pl/tools/running-pace-calculator/).

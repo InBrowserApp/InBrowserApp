@@ -12,4 +12,4 @@ Bir ayağın yere basmasından aynı ayağın tekrar basmasına kadar olan tam d
 
 Metre cinsinden mesafeyi bulmak için adım sayısını metre cinsinden adım uzunluğuyla çarpın. Ters hesaplama için **Mesafe** seçeneğini seçip kilometre veya mil girin. Bir kilometre 1000 m, bir mil ise tam olarak 1609,344 m'dir.
 
-Adım başına 75 cm ile bir mil yaklaşık **2146 adım**, bir kilometre yaklaşık **1333 adım** sürer. Hesaplayıcı en yakın tam adıma yuvarlar. Bir rotanın normal temponuzda ne kadar süreceğini tahmin etmek için [tempo hesaplayıcıyı](/tools/running-pace-calculator/) kullanın.
+Adım başına 75 cm ile bir mil yaklaşık **2146 adım**, bir kilometre yaklaşık **1333 adım** sürer. Hesaplayıcı en yakın tam adıma yuvarlar. Bir rotanın normal temponuzda ne kadar süreceğini tahmin etmek için [tempo hesaplayıcıyı](/tr/tools/running-pace-calculator/) kullanın.

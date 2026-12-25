@@ -12,4 +12,4 @@ Una zancada completa, desde un apoyo hasta el siguiente apoyo del mismo pie, com
 
 Multiplica los pasos por su longitud en metros para obtener la distancia en metros. Para el cálculo inverso, selecciona **Distancia** e introduce kilómetros o millas. Un kilómetro son 1000 m y una milla son exactamente 1609,344 m.
 
-Con 75 cm por paso, una milla requiere unos **2146 pasos** y un kilómetro unos **1333 pasos**. La calculadora redondea al paso entero más cercano. Para estimar cuánto tardarás en recorrer una ruta a tu ritmo habitual, usa la [calculadora de ritmo](/tools/running-pace-calculator/).
+Con 75 cm por paso, una milla requiere unos **2146 pasos** y un kilómetro unos **1333 pasos**. La calculadora redondea al paso entero más cercano. Para estimar cuánto tardarás en recorrer una ruta a tu ritmo habitual, usa la [calculadora de ritmo](/es/tools/running-pace-calculator/).

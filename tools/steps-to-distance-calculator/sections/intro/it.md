@@ -12,4 +12,4 @@ Un ciclo completo, dall’appoggio di un piede al successivo appoggio dello stes
 
 Moltiplica i passi per la loro lunghezza in metri per ottenere la distanza in metri. Per il calcolo inverso, seleziona **Distanza** e inserisci chilometri o miglia. Un chilometro equivale a 1000 m e un miglio a esattamente 1609,344 m.
 
-Con 75 cm per passo, un miglio richiede circa **2146 passi** e un chilometro circa **1333 passi**. Il calcolatore arrotonda al passo intero più vicino. Per stimare la durata di un percorso al tuo ritmo abituale, usa il [calcolatore del ritmo](/tools/running-pace-calculator/).
+Con 75 cm per passo, un miglio richiede circa **2146 passi** e un chilometro circa **1333 passi**. Il calcolatore arrotonda al passo intero più vicino. Per stimare la durata di un percorso al tuo ritmo abituale, usa il [calcolatore del ritmo](/it/tools/running-pace-calculator/).

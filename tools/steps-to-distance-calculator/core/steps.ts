@@ -42,13 +42,23 @@ const errors = {
 } as const
 
 export function calculate(inputs: Inputs, settings: Settings, lang: string) {
-  function format(n: Decimal, digits = 6, grouping = true) {
-    return n.toNumber().toLocaleString(lang, {
-      maximumSignificantDigits: digits,
-      useGrouping: grouping,
-      notation: n.e < -4 || n.e >= 15 ? "scientific" : "standard",
+  function converted(n: Decimal, units: readonly (keyof typeof meters)[]) {
+    return units.map((unit) => {
+      const amount = n.div(meters[unit])
+      return (
+        amount.toNumber().toLocaleString(lang, {
+          maximumSignificantDigits: 6,
+          notation: amount.e < -4 || amount.e >= 15 ? "scientific" : "standard",
+        }) +
+        " " +
+        unit
+      )
     })
   }
+  const editable = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumSignificantDigits: 10,
+  })
   function row(key: Field) {
     const source = inputs[key]
     const text = source?.text ?? ""
@@ -69,7 +79,7 @@ export function calculate(inputs: Inputs, settings: Settings, lang: string) {
     const value = source?.unit ? n.times(meters[source.unit]) : n
     const display =
       unit && unit !== source?.unit
-        ? format(value.div(meters[unit]), 10, false)
+        ? editable.format(value.div(meters[unit]).toNumber())
         : text
     return { key, unit, text: display, value }
   }
@@ -77,15 +87,11 @@ export function calculate(inputs: Inputs, settings: Settings, lang: string) {
   const amount = row(known)
   const size = row(measure ? "walk" : "length")
   const count = measure ? row("count") : undefined
-  const rows = count ? [amount, size, count] : [amount, size]
+  const rows = [amount, size, ...(count ? [count] : [])] as const
   if (!size.value || (count && !count.value)) return { rows }
   const steps = count?.value ?? new D(1)
   const length = size.value.div(steps)
-  const stepSize =
-    format(length.div(meters.cm)) +
-    " cm · " +
-    format(length.div(meters.in)) +
-    " in"
+  const stepSize = converted(length, choices.length).join(" · ")
   if (!amount.value) return { rows, stepSize }
   if (known === "distance") {
     // Divide last to round exact half steps correctly even for repeating step lengths.
@@ -100,8 +106,6 @@ export function calculate(inputs: Inputs, settings: Settings, lang: string) {
   return {
     rows,
     stepSize,
-    result: choices.distance.map(
-      (unit) => format(distance.div(meters[unit])) + " " + unit
-    ),
+    result: converted(distance, choices.distance),
   }
 }

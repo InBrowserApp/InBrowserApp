@@ -96,3 +96,18 @@ test("keeps keyboard focus when toggling calibration and clears all measurements
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("7.5 km")).toBeTruthy()
 })
+
+test("small converted inputs stay editable and preserve original precision", () => {
+  const input = { distance: { text: "0,0001", unit: "km" } } as const
+  const config = { known: "distance", distance: "mi" } as const
+  const converted = run(input, config, "de")
+  expect(converted.rows[0].text).toBe("0,00006213711922")
+  expect(
+    run(
+      { distance: { text: converted.rows[0].text, unit: "mi" } },
+      config,
+      "de"
+    ).result
+  ).toEqual(["0"])
+  expect(run(input, { known: "distance" }, "de").rows[0].text).toBe("0,0001")
+})

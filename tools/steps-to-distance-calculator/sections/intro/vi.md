@@ -12,4 +12,4 @@ Một chu kỳ từ lúc một chân chạm đất đến lúc chính chân đó
 
 Nhân số bước với độ dài mỗi bước tính bằng mét để được quãng đường tính bằng mét. Để tính ngược, chọn **Quãng đường** rồi nhập số kilômét hoặc dặm. Một kilômét bằng 1000 m và một dặm bằng chính xác 1609,344 m.
 
-Với 75 cm mỗi bước, một dặm cần khoảng **2146 bước** và một kilômét khoảng **1333 bước**. Công cụ làm tròn đến số bước nguyên gần nhất. Để ước tính thời gian đi hết tuyến đường ở tốc độ thường ngày, hãy dùng [công cụ tính pace](/tools/running-pace-calculator/).
+Với 75 cm mỗi bước, một dặm cần khoảng **2146 bước** và một kilômét khoảng **1333 bước**. Công cụ làm tròn đến số bước nguyên gần nhất. Để ước tính thời gian đi hết tuyến đường ở tốc độ thường ngày, hãy dùng [công cụ tính pace](/vi/tools/running-pace-calculator/).

@@ -12,4 +12,4 @@ Une foulée complète, entre deux poses successives du même pied, comprend deux
 
 Multipliez le nombre de pas par leur longueur en mètres pour obtenir la distance en mètres. Pour le calcul inverse, choisissez **Distance**, puis saisissez des kilomètres ou des miles. Un kilomètre vaut 1000 m et un mile exactement 1609,344 m.
 
-À 75 cm par pas, un mile représente environ **2146 pas** et un kilomètre environ **1333 pas**. Le calculateur arrondit au pas entier le plus proche. Pour estimer la durée d’un trajet à votre allure habituelle, utilisez le [calculateur d’allure](/tools/running-pace-calculator/).
+À 75 cm par pas, un mile représente environ **2146 pas** et un kilomètre environ **1333 pas**. Le calculateur arrondit au pas entier le plus proche. Pour estimer la durée d’un trajet à votre allure habituelle, utilisez le [calculateur d’allure](/fr/tools/running-pace-calculator/).

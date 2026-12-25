@@ -12,4 +12,4 @@ Ein vollständiger Doppelschritt vom Aufsetzen eines Fußes bis zum nächsten Au
 
 Multipliziere die Schritte mit der Länge in Metern, um die Strecke in Metern zu erhalten. Für die umgekehrte Berechnung wähle **Strecke** und gib Kilometer oder Meilen ein. Ein Kilometer sind 1000 m, eine Meile genau 1609,344 m.
 
-Bei 75 cm pro Schritt sind es etwa **2146 Schritte** pro Meile und **1333 Schritte** pro Kilometer. Der Rechner rundet auf den nächsten ganzen Schritt. Wie lange du für eine Strecke in deinem gewohnten Tempo brauchst, zeigt der [Pace-Rechner](/tools/running-pace-calculator/).
+Bei 75 cm pro Schritt sind es etwa **2146 Schritte** pro Meile und **1333 Schritte** pro Kilometer. Der Rechner rundet auf den nächsten ganzen Schritt. Wie lange du für eine Strecke in deinem gewohnten Tempo brauchst, zeigt der [Pace-Rechner](/de/tools/running-pace-calculator/).

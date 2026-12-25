@@ -12,4 +12,4 @@ Uma passada completa, de um apoio até o próximo apoio do mesmo pé, compreende
 
 Multiplique os passos pelo comprimento em metros para obter a distância em metros. Para o cálculo inverso, selecione **Distância** e informe quilômetros ou milhas. Um quilômetro equivale a 1000 m e uma milha equivale exatamente a 1609,344 m.
 
-Com 75 cm por passo, uma milha corresponde a cerca de **2146 passos** e um quilômetro a cerca de **1333 passos**. A calculadora arredonda para o passo inteiro mais próximo. Para estimar o tempo de um percurso no seu ritmo habitual, use a [calculadora de ritmo](/tools/running-pace-calculator/).
+Com 75 cm por passo, uma milha corresponde a cerca de **2146 passos** e um quilômetro a cerca de **1333 passos**. A calculadora arredonda para o passo inteiro mais próximo. Para estimar o tempo de um percurso no seu ritmo habitual, use a [calculadora de ritmo](/pt/tools/running-pace-calculator/).

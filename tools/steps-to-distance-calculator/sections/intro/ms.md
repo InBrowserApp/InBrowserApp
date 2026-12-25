@@ -12,4 +12,4 @@ Satu kitaran penuh dari pijakan satu kaki hingga kaki yang sama berpijak semula 
 
 Darab bilangan langkah dengan panjang langkah dalam meter untuk mendapatkan jarak dalam meter. Untuk pengiraan sebaliknya, pilih **Jarak**, kemudian masukkan kilometer atau batu. Satu kilometer ialah 1000 m dan satu batu tepat 1609.344 m.
 
-Pada 75 cm setiap langkah, satu batu memerlukan kira-kira **2146 langkah** dan satu kilometer kira-kira **1333 langkah**. Kalkulator membundarkan kepada langkah penuh yang terdekat. Untuk menganggarkan tempoh laluan pada kadar biasa, gunakan [kalkulator pace](/tools/running-pace-calculator/).
+Pada 75 cm setiap langkah, satu batu memerlukan kira-kira **2146 langkah** dan satu kilometer kira-kira **1333 langkah**. Kalkulator membundarkan kepada langkah penuh yang terdekat. Untuk menganggarkan tempoh laluan pada kadar biasa, gunakan [kalkulator pace](/ms/tools/running-pace-calculator/).

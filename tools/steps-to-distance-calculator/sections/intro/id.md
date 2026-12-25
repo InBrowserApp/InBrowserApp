@@ -12,4 +12,4 @@ Satu siklus penuh dari pijakan satu kaki hingga kaki yang sama berpijak lagi men
 
 Kalikan jumlah langkah dengan panjang langkah dalam meter untuk mendapatkan jarak dalam meter. Untuk perhitungan sebaliknya, pilih **Jarak**, lalu masukkan kilometer atau mil. Satu kilometer adalah 1000 m dan satu mil tepat 1609,344 m.
 
-Dengan 75 cm per langkah, satu mil membutuhkan sekitar **2146 langkah** dan satu kilometer sekitar **1333 langkah**. Kalkulator membulatkan ke langkah utuh terdekat. Untuk memperkirakan waktu perjalanan dengan kecepatan biasa, gunakan [kalkulator pace](/tools/running-pace-calculator/).
+Dengan 75 cm per langkah, satu mil membutuhkan sekitar **2146 langkah** dan satu kilometer sekitar **1333 langkah**. Kalkulator membulatkan ke langkah utuh terdekat. Untuk memperkirakan waktu perjalanan dengan kecepatan biasa, gunakan [kalkulator pace](/id/tools/running-pace-calculator/).

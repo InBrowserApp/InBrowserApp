@@ -12,4 +12,4 @@ En fullständig stegcykel, från en fotisättning till nästa isättning av samm
 
 Multiplicera antalet steg med längden i meter för att få sträckan i meter. För den omvända beräkningen väljer du **Sträcka** och anger kilometer eller miles. En kilometer är 1000 m och en mile är exakt 1609,344 m.
 
-Med 75 cm per steg krävs ungefär **2146 steg** per mile och **1333 steg** per kilometer. Kalkylatorn avrundar till närmaste hela steg. Använd [tempokalkylatorn](/tools/running-pace-calculator/) för att uppskatta hur lång tid en rutt tar i din vanliga takt.
+Med 75 cm per steg krävs ungefär **2146 steg** per mile och **1333 steg** per kilometer. Kalkylatorn avrundar till närmaste hela steg. Använd [tempokalkylatorn](/sv/tools/running-pace-calculator/) för att uppskatta hur lång tid en rutt tar i din vanliga takt.

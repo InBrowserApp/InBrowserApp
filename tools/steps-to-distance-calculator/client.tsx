@@ -32,12 +32,10 @@ export default function StepsToDistanceCalculator({
   const { known, measure } = settings
   const reverse = known === "distance"
   const title = reverse ? m.total : m.estimate
+  const [amount] = rows
   const copy = result
     ? [
-        m[known] +
-          ": " +
-          rows[0]!.text +
-          (reverse ? " " + settings.distance : ""),
+        m[known] + ": " + amount.text + (amount.unit ? " " + amount.unit : ""),
         m.length + ": " + stepSize,
         title + ": " + result.join(" · "),
       ].join("\n")
