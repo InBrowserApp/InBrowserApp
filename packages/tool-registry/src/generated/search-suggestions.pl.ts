@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator watów na ampery",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator długości fali",
     slug: "wavelength-calculator",
   },

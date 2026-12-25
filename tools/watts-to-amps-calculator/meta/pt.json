@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de watts para amperes",
+  "description": "Converta watts ou quilowatts em amperes e amperes em watts para corrente contínua, alternada monofásica ou trifásica equilibrada. Informe a tensão e o fator de potência para calcular a corrente de funcionamento."
+}

@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Watt naar ampère omrekenen",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Golflengte berekenen",
     slug: "wavelength-calculator",
   },

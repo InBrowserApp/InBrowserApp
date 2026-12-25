@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ đổi watt sang ampe",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính bước sóng",
     slug: "wavelength-calculator",
   },

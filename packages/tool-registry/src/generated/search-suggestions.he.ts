@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון המרה מוואט לאמפר",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון אורך גל",
     slug: "wavelength-calculator",
   },

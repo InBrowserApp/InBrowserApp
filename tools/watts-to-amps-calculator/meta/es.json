@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de vatios a amperios",
+  "description": "Convierte vatios o kilovatios a amperios y amperios a vatios en corriente continua, alterna monofásica o trifásica equilibrada. Introduce la tensión y el factor de potencia para calcular la corriente de funcionamiento."
+}

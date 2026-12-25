@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة تحويل الواط إلى أمبير",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة الطول الموجي",
     slug: "wavelength-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Omvandla watt till ampere",
+  "description": "Omvandla watt eller kilowatt till ampere och ampere till watt för likström, enfas växelström eller balanserad trefas växelström. Ange spänning och effektfaktor för att beräkna driftströmmen."
+}

@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "와트 암페어 변환 계산기",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "파장 계산기",
     slug: "wavelength-calculator",
   },

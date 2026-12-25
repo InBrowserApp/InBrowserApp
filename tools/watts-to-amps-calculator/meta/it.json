@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore da watt ad ampere",
+  "description": "Converti watt o kilowatt in ampere e ampere in watt per corrente continua, alternata monofase o trifase equilibrata. Inserisci tensione e fattore di potenza per calcolare la corrente a regime."
+}

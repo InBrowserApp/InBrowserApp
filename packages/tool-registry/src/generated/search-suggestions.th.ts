@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณวัตต์เป็นแอมป์",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความยาวคลื่น",
     slug: "wavelength-calculator",
   },

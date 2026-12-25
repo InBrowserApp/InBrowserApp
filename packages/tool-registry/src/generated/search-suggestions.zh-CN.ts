@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "瓦特转安培计算器",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "波长计算器",
     slug: "wavelength-calculator",
   },

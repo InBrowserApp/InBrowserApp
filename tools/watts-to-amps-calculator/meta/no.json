@@ -1,0 +1,4 @@
+{
+  "name": "Omregning fra watt til ampere",
+  "description": "Regn om watt eller kilowatt til ampere og ampere til watt for likestrøm, enfaset vekselstrøm eller balansert trefaset vekselstrøm. Oppgi spenning og effektfaktor for å finne driftsstrømmen."
+}

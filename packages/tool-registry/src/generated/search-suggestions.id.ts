@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Watt ke Ampere",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Panjang Gelombang",
     slug: "wavelength-calculator",
   },

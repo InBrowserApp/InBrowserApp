@@ -5674,6 +5674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Watts to Amps Calculator",
+    slug: "watts-to-amps-calculator",
+  },
+  {
+    category: "science",
     name: "Wavelength Calculator",
     slug: "wavelength-calculator",
   },
