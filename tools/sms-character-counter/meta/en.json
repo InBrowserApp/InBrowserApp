@@ -1,0 +1,4 @@
+{
+  "name": "SMS Character Counter",
+  "description": "Check SMS length, segment count and remaining space as you type. See which characters switch your message from GSM-7 to Unicode or take up two GSM-7 units."
+}

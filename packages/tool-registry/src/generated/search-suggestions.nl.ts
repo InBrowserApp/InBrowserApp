@@ -4688,6 +4688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "SMS-tekenteller",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "Calculator voor concentratie en verdunning van oplossingen",
     slug: "solution-concentration-calculator",

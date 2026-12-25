@@ -1,0 +1,20 @@
+{
+  "message": "Meddelande",
+  "characters": "Tecken",
+  "placeholder": "Skriv eller klistra in ett sms",
+  "example": "Prova exempel",
+  "sample": "Påminnelse: din tid är i morgon kl. 10.30. Svara JA för att bekräfta eller ring oss för att boka om. 🙂",
+  "clear": "Rensa",
+  "copy": "Kopiera meddelande",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "segments": "SMS-segment",
+  "encoding": "Kodning",
+  "length": "Kodade enheter",
+  "remaining": "Enheter kvar i sista segmentet",
+  "capacity": "Enheter per segment",
+  "unicode": "Tecken som kräver Unicode",
+  "extended": "Tecken som använder två GSM-7-enheter",
+  "select": "Markera första förekomsten i meddelandet",
+  "note": "Uppskattningen använder vanliga sms-gränser. Din leverantör kan räkna annorlunda."
+}

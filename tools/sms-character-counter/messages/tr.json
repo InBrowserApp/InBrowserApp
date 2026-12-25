@@ -1,0 +1,20 @@
+{
+  "message": "Mesaj",
+  "characters": "Karakterler",
+  "placeholder": "SMS yazın veya yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Hatırlatma: Randevunuz yarın 10:30. Onaylamak için EVET yazın veya değiştirmek için bizi arayın. 🙂",
+  "clear": "Temizle",
+  "copy": "Mesajı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "segments": "SMS bölümleri",
+  "encoding": "Kodlama",
+  "length": "Kodlanmış birimler",
+  "remaining": "Son bölümde kalan birim",
+  "capacity": "Bölüm başına birim",
+  "unicode": "Unicode gerektiren karakterler",
+  "extended": "İki GSM-7 birimi kullanan karakterler",
+  "select": "Mesajdaki ilk geçişi seç",
+  "note": "Tahminler standart SMS sınırlarını kullanır. Sağlayıcınız farklı sayabilir."
+}

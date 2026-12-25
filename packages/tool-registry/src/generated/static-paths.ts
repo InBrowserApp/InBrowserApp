@@ -86206,6 +86206,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sms-character-counter",
+    language: "ar",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "de",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "en",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "es",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "fr",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "he",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "hi",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "id",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "it",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "ja",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "ko",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "ms",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "nl",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "no",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "pl",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "pt",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "ru",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "sv",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "th",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "tr",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "vi",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "zh-CN",
+  },
+  {
+    slug: "sms-character-counter",
+    language: "zh-TW",
+  },
+  {
     slug: "solution-concentration-calculator",
     language: "ar",
   },

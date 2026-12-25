@@ -1,0 +1,4 @@
+{
+  "name": "SMS Karakter Sayacı",
+  "description": "Yazarken SMS uzunluğunu, bölüm sayısını ve kalan alanı kontrol edin. Unicode gerektiren veya iki GSM-7 birimi kullanan karakterleri görün."
+}

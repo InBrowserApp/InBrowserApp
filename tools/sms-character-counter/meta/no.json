@@ -1,0 +1,4 @@
+{
+  "name": "SMS-tegnteller",
+  "description": "Kontroller SMS-lengde, antall segmenter og gjenværende plass. Se hvilke tegn som krever Unicode eller bruker to GSM-7-enheter."
+}

@@ -4688,6 +4688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "Pengira Aksara SMS",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "Kalkulator Kepekatan dan Pencairan Larutan",
     slug: "solution-concentration-calculator",

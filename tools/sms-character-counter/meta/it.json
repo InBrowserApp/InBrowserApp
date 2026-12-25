@@ -1,0 +1,4 @@
+{
+  "name": "Contatore caratteri SMS",
+  "description": "Controlla lunghezza, segmenti e spazio rimanente di un SMS. Individua i caratteri che richiedono Unicode o usano due unità GSM-7."
+}

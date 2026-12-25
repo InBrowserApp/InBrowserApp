@@ -1,0 +1,4 @@
+{
+  "name": "SMS-tekenteller",
+  "description": "Controleer sms-lengte, aantal segmenten en resterende ruimte. Zie welke tekens Unicode vereisen of twee GSM-7-eenheden gebruiken."
+}

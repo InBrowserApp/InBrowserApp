@@ -1,0 +1,20 @@
+{
+  "message": "Mensaje",
+  "characters": "Caracteres",
+  "placeholder": "Escribe o pega un SMS",
+  "example": "Probar ejemplo",
+  "sample": "Recordatorio: tu cita es mañana a las 10:30. Responde SÍ para confirmar o llámanos para cambiarla. 🙂",
+  "clear": "Borrar",
+  "copy": "Copiar mensaje",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "segments": "Segmentos SMS",
+  "encoding": "Codificación",
+  "length": "Unidades codificadas",
+  "remaining": "Unidades restantes en el último segmento",
+  "capacity": "Unidades por segmento",
+  "unicode": "Caracteres que requieren Unicode",
+  "extended": "Caracteres que usan dos unidades GSM-7",
+  "select": "Seleccionar la primera aparición en el mensaje",
+  "note": "Estimación basada en los límites SMS estándar. Tu proveedor puede contar de otra forma."
+}

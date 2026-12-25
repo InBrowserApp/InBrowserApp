@@ -4688,6 +4688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "SMS वर्ण काउंटर",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "विलयन सांद्रता और तनुकरण कैलकुलेटर",
     slug: "solution-concentration-calculator",
