@@ -1,0 +1,15 @@
+{
+  "date": "Kalenderdatum",
+  "today": "Heute",
+  "ordinal": "Ordinaldatum",
+  "hint": "Geben Sie ein Jahr und eine Tagesnummer ein, zum Beispiel 2024-060 oder 2024060.",
+  "invalidDate": "Wählen Sie ein gültiges Datum in den Jahren 0001–9999.",
+  "invalidCode": "Geben Sie ein vierstelliges Jahr (0001–9999) und einen Tag von 001 bis 365 oder 366 in einem Schaltjahr ein.",
+  "common": "Dieses Jahr hat 365 Tage. Geben Sie einen Tag von 001 bis 365 ein.",
+  "day": "Tag im Jahr",
+  "left": "Verbleibende Tage im Jahr",
+  "empty": "Wählen Sie ein Datum oder geben Sie ein Ordinaldatum ein.",
+  "copy": "Ordinaldatum kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,15 @@
+{
+  "date": "Data",
+  "today": "Dzisiaj",
+  "ordinal": "Data porządkowa",
+  "hint": "Wpisz rok i numer dnia, np. 2024-060 lub 2024060.",
+  "invalidDate": "Wybierz poprawną datę z lat 0001–9999.",
+  "invalidCode": "Wpisz czterocyfrowy rok (0001–9999) i dzień od 001 do 365 lub 366 w roku przestępnym.",
+  "common": "Ten rok ma 365 dni. Wpisz dzień od 001 do 365.",
+  "day": "Dzień roku",
+  "left": "Dni do końca roku",
+  "empty": "Wybierz datę lub wpisz datę porządkową.",
+  "copy": "Kopiuj datę porządkową",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

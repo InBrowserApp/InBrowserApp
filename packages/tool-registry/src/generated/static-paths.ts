@@ -22634,6 +22634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "day-of-year-calculator",
+    language: "ar",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "de",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "en",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "es",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "fr",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "he",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "hi",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "id",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "it",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "ja",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "ko",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "ms",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "nl",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "no",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "pl",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "pt",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "ru",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "sv",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "th",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "tr",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "vi",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "day-of-year-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dc-circuit-lab",
     language: "ar",
   },

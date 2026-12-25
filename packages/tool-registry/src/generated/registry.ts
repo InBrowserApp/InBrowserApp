@@ -32876,6 +32876,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["business-days-calculator", "duration-calculator"],
   },
   {
+    slug: "day-of-year-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "day of year",
+      "day number",
+      "DOY",
+      "ordinal date",
+      "YYYY-DDD",
+      "leap year",
+      "days left in year",
+      "ISO 8601",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة يوم السنة",
+        description:
+          "اعرف رقم يوم اليوم والأيام المتبقية من السنة. حوّل تاريخًا إلى تاريخ ترتيبي وفق ISO أو ابحث عن تاريخ رقم يوم مثل ⁦2024-060⁩.",
+      },
+      de: {
+        name: "Tag-im-Jahr-Rechner",
+        description:
+          "Ermitteln Sie die Tagesnummer und die verbleibenden Tage im Jahr. Wandeln Sie ein Datum in ein ordinales ISO-Datum um oder suchen Sie das Datum zu einer Tagesnummer wie 2024-060.",
+      },
+      en: {
+        name: "Day of Year Calculator",
+        description:
+          "Find today’s day number and days left in the year. Convert a calendar date to an ISO ordinal date or look up the date for a day number such as 2024-060.",
+      },
+      es: {
+        name: "Calculadora del día del año",
+        description:
+          "Consulta el número de día y los días que quedan del año. Convierte una fecha a fecha ordinal ISO o busca la fecha de un número como 2024-060.",
+      },
+      fr: {
+        name: "Calculateur du jour de l’année",
+        description:
+          "Trouvez le numéro du jour et les jours restants dans l’année. Convertissez une date en date ordinale ISO ou retrouvez la date correspondant à un numéro comme 2024-060.",
+      },
+      he: {
+        name: "מחשבון יום בשנה",
+        description:
+          "גלו מה מספר היום בשנה וכמה ימים נותרו. המירו תאריך לתאריך סידורי לפי ISO או מצאו תאריך לפי מספר יום כגון ⁦2024-060⁩.",
+      },
+      hi: {
+        name: "साल का दिन कैलकुलेटर",
+        description:
+          "जानें कि आज साल का कौन-सा दिन है और कितने दिन बाकी हैं। कैलेंडर तारीख को ISO क्रमिक तारीख में बदलें या 2024-060 जैसे दिन क्रमांक से तारीख खोजें।",
+      },
+      id: {
+        name: "Kalkulator Hari dalam Setahun",
+        description:
+          "Ketahui nomor hari hari ini dan sisa hari dalam tahun ini. Ubah tanggal kalender menjadi tanggal ordinal ISO atau cari tanggal dari nomor hari seperti 2024-060.",
+      },
+      it: {
+        name: "Calcolatore del giorno dell’anno",
+        description:
+          "Trova il numero del giorno e i giorni rimasti nell’anno. Converti una data in data ordinale ISO o cerca la data corrispondente a un numero come 2024-060.",
+      },
+      ja: {
+        name: "年間通算日計算機",
+        description:
+          "今日が年の何日目か、年末まで何日あるかを確認。日付を ISO の通算日付に変換したり、2024-060 のような日番号から日付を調べたりできます。",
+      },
+      ko: {
+        name: "연중 일수 계산기",
+        description:
+          "오늘이 올해의 몇 번째 날인지와 남은 일수를 확인하세요. 날짜를 ISO 연중 일자 형식으로 변환하거나 2024-060 같은 일련 번호로 날짜를 찾습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hari dalam Tahun",
+        description:
+          "Ketahui nombor hari hari ini dan baki hari dalam tahun ini. Tukar tarikh kalendar kepada tarikh ordinal ISO atau cari tarikh menggunakan nombor hari seperti 2024-060.",
+      },
+      nl: {
+        name: "Dagnummer berekenen",
+        description:
+          "Bekijk het dagnummer en het aantal resterende dagen in het jaar. Zet een datum om naar een ISO-ordinale datum of zoek de datum bij een dagnummer zoals 2024-060.",
+      },
+      no: {
+        name: "Beregn dagnummer",
+        description:
+          "Finn dagens dagnummer og antall dager igjen av året. Konverter en dato til ISO-dagnummerdato eller finn datoen for et dagnummer som 2024-060.",
+      },
+      pl: {
+        name: "Kalkulator dnia roku",
+        description:
+          "Sprawdź numer dzisiejszego dnia i liczbę dni do końca roku. Zamień datę na datę porządkową ISO lub znajdź datę na podstawie numeru dnia, np. 2024-060.",
+      },
+      pt: {
+        name: "Calculadora do dia do ano",
+        description:
+          "Descubra o número do dia e quantos dias faltam no ano. Converta uma data em data ordinal ISO ou encontre a data de um número como 2024-060.",
+      },
+      ru: {
+        name: "Калькулятор дня года",
+        description:
+          "Узнайте номер сегодняшнего дня и сколько дней осталось до конца года. Переведите дату в порядковый формат ISO или найдите дату по номеру дня, например 2024-060.",
+      },
+      sv: {
+        name: "Beräkna dagnummer",
+        description:
+          "Se dagens dagnummer och hur många dagar som återstår av året. Omvandla ett datum till ISO-ordinaldatum eller hitta datumet för ett dagnummer som 2024-060.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันที่เท่าไรของปี",
+        description:
+          "ดูว่าวันนี้เป็นวันที่เท่าไรของปีและเหลืออีกกี่วัน แปลงวันที่ในปฏิทินเป็นวันที่ลำดับ ISO หรือค้นหาวันที่จากเลขวัน เช่น 2024-060",
+      },
+      tr: {
+        name: "Yılın Kaçıncı Günü Hesaplama",
+        description:
+          "Bugünün yılın kaçıncı günü olduğunu ve yılın bitmesine kaç gün kaldığını öğrenin. Tarihi ISO sıra tarihine dönüştürün veya 2024-060 gibi bir gün numarasının tarihini bulun.",
+      },
+      vi: {
+        name: "Công cụ tính ngày thứ mấy trong năm",
+        description:
+          "Xem hôm nay là ngày thứ mấy và còn bao nhiêu ngày trong năm. Đổi ngày lịch sang ngày thứ tự ISO hoặc tìm ngày từ mã như 2024-060.",
+      },
+      "zh-CN": {
+        name: "年内日序计算器",
+        description:
+          "查询今天是一年中的第几天以及今年还剩多少天。将日历日期转换为 ISO 序数日期，或通过 2024-060 这样的天数编号查找日期。",
+      },
+      "zh-TW": {
+        name: "年內日序計算機",
+        description:
+          "查詢今天是一年中的第幾天，以及今年還剩多少天。將日曆日期轉換為 ISO 序數日期，或透過 2024-060 這類天數編號查詢日期。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "iso-week-number-calculator",
+      "date-age-calculator",
+      "business-days-calculator",
+    ],
+  },
+  {
     slug: "dc-circuit-lab",
     category: "developer",
     secondaryCategories: ["science"],
@@ -184087,6 +184225,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["date-calculations"],
     relatedTools: ["business-days-calculator", "duration-calculator"],
+  },
+  "day-of-year-calculator": {
+    slug: "day-of-year-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "day of year",
+      "day number",
+      "DOY",
+      "ordinal date",
+      "YYYY-DDD",
+      "leap year",
+      "days left in year",
+      "ISO 8601",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة يوم السنة",
+        description:
+          "اعرف رقم يوم اليوم والأيام المتبقية من السنة. حوّل تاريخًا إلى تاريخ ترتيبي وفق ISO أو ابحث عن تاريخ رقم يوم مثل ⁦2024-060⁩.",
+      },
+      de: {
+        name: "Tag-im-Jahr-Rechner",
+        description:
+          "Ermitteln Sie die Tagesnummer und die verbleibenden Tage im Jahr. Wandeln Sie ein Datum in ein ordinales ISO-Datum um oder suchen Sie das Datum zu einer Tagesnummer wie 2024-060.",
+      },
+      en: {
+        name: "Day of Year Calculator",
+        description:
+          "Find today’s day number and days left in the year. Convert a calendar date to an ISO ordinal date or look up the date for a day number such as 2024-060.",
+      },
+      es: {
+        name: "Calculadora del día del año",
+        description:
+          "Consulta el número de día y los días que quedan del año. Convierte una fecha a fecha ordinal ISO o busca la fecha de un número como 2024-060.",
+      },
+      fr: {
+        name: "Calculateur du jour de l’année",
+        description:
+          "Trouvez le numéro du jour et les jours restants dans l’année. Convertissez une date en date ordinale ISO ou retrouvez la date correspondant à un numéro comme 2024-060.",
+      },
+      he: {
+        name: "מחשבון יום בשנה",
+        description:
+          "גלו מה מספר היום בשנה וכמה ימים נותרו. המירו תאריך לתאריך סידורי לפי ISO או מצאו תאריך לפי מספר יום כגון ⁦2024-060⁩.",
+      },
+      hi: {
+        name: "साल का दिन कैलकुलेटर",
+        description:
+          "जानें कि आज साल का कौन-सा दिन है और कितने दिन बाकी हैं। कैलेंडर तारीख को ISO क्रमिक तारीख में बदलें या 2024-060 जैसे दिन क्रमांक से तारीख खोजें।",
+      },
+      id: {
+        name: "Kalkulator Hari dalam Setahun",
+        description:
+          "Ketahui nomor hari hari ini dan sisa hari dalam tahun ini. Ubah tanggal kalender menjadi tanggal ordinal ISO atau cari tanggal dari nomor hari seperti 2024-060.",
+      },
+      it: {
+        name: "Calcolatore del giorno dell’anno",
+        description:
+          "Trova il numero del giorno e i giorni rimasti nell’anno. Converti una data in data ordinale ISO o cerca la data corrispondente a un numero come 2024-060.",
+      },
+      ja: {
+        name: "年間通算日計算機",
+        description:
+          "今日が年の何日目か、年末まで何日あるかを確認。日付を ISO の通算日付に変換したり、2024-060 のような日番号から日付を調べたりできます。",
+      },
+      ko: {
+        name: "연중 일수 계산기",
+        description:
+          "오늘이 올해의 몇 번째 날인지와 남은 일수를 확인하세요. 날짜를 ISO 연중 일자 형식으로 변환하거나 2024-060 같은 일련 번호로 날짜를 찾습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hari dalam Tahun",
+        description:
+          "Ketahui nombor hari hari ini dan baki hari dalam tahun ini. Tukar tarikh kalendar kepada tarikh ordinal ISO atau cari tarikh menggunakan nombor hari seperti 2024-060.",
+      },
+      nl: {
+        name: "Dagnummer berekenen",
+        description:
+          "Bekijk het dagnummer en het aantal resterende dagen in het jaar. Zet een datum om naar een ISO-ordinale datum of zoek de datum bij een dagnummer zoals 2024-060.",
+      },
+      no: {
+        name: "Beregn dagnummer",
+        description:
+          "Finn dagens dagnummer og antall dager igjen av året. Konverter en dato til ISO-dagnummerdato eller finn datoen for et dagnummer som 2024-060.",
+      },
+      pl: {
+        name: "Kalkulator dnia roku",
+        description:
+          "Sprawdź numer dzisiejszego dnia i liczbę dni do końca roku. Zamień datę na datę porządkową ISO lub znajdź datę na podstawie numeru dnia, np. 2024-060.",
+      },
+      pt: {
+        name: "Calculadora do dia do ano",
+        description:
+          "Descubra o número do dia e quantos dias faltam no ano. Converta uma data em data ordinal ISO ou encontre a data de um número como 2024-060.",
+      },
+      ru: {
+        name: "Калькулятор дня года",
+        description:
+          "Узнайте номер сегодняшнего дня и сколько дней осталось до конца года. Переведите дату в порядковый формат ISO или найдите дату по номеру дня, например 2024-060.",
+      },
+      sv: {
+        name: "Beräkna dagnummer",
+        description:
+          "Se dagens dagnummer och hur många dagar som återstår av året. Omvandla ett datum till ISO-ordinaldatum eller hitta datumet för ett dagnummer som 2024-060.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันที่เท่าไรของปี",
+        description:
+          "ดูว่าวันนี้เป็นวันที่เท่าไรของปีและเหลืออีกกี่วัน แปลงวันที่ในปฏิทินเป็นวันที่ลำดับ ISO หรือค้นหาวันที่จากเลขวัน เช่น 2024-060",
+      },
+      tr: {
+        name: "Yılın Kaçıncı Günü Hesaplama",
+        description:
+          "Bugünün yılın kaçıncı günü olduğunu ve yılın bitmesine kaç gün kaldığını öğrenin. Tarihi ISO sıra tarihine dönüştürün veya 2024-060 gibi bir gün numarasının tarihini bulun.",
+      },
+      vi: {
+        name: "Công cụ tính ngày thứ mấy trong năm",
+        description:
+          "Xem hôm nay là ngày thứ mấy và còn bao nhiêu ngày trong năm. Đổi ngày lịch sang ngày thứ tự ISO hoặc tìm ngày từ mã như 2024-060.",
+      },
+      "zh-CN": {
+        name: "年内日序计算器",
+        description:
+          "查询今天是一年中的第几天以及今年还剩多少天。将日历日期转换为 ISO 序数日期，或通过 2024-060 这样的天数编号查找日期。",
+      },
+      "zh-TW": {
+        name: "年內日序計算機",
+        description:
+          "查詢今天是一年中的第幾天，以及今年還剩多少天。將日曆日期轉換為 ISO 序數日期，或透過 2024-060 這類天數編號查詢日期。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "iso-week-number-calculator",
+      "date-age-calculator",
+      "business-days-calculator",
+    ],
   },
   "dc-circuit-lab": {
     slug: "dc-circuit-lab",

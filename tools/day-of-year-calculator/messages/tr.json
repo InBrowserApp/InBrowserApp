@@ -1,0 +1,15 @@
+{
+  "date": "Takvim tarihi",
+  "today": "Bugün",
+  "ordinal": "Sıra tarihi",
+  "hint": "Yıl ve gün numarasını girin; örneğin 2024-060 veya 2024060.",
+  "invalidDate": "0001–9999 yılları arasında geçerli bir tarih seçin.",
+  "invalidCode": "Dört basamaklı bir yıl (0001–9999) ve 001–365 arasında bir gün girin; artık yılda 366 da geçerlidir.",
+  "common": "Bu yıl 365 gün sürer. 001–365 arasında bir gün girin.",
+  "day": "Yılın günü",
+  "left": "Yılın bitmesine kalan gün",
+  "empty": "Bir tarih seçin veya sıra tarihi girin.",
+  "copy": "Sıra tarihini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

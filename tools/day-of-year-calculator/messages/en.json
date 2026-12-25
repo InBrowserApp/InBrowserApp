@@ -1,0 +1,15 @@
+{
+  "date": "Calendar date",
+  "today": "Today",
+  "ordinal": "Ordinal date",
+  "hint": "Enter a year and day number, for example 2024-060 or 2024060.",
+  "invalidDate": "Choose a valid date in years 0001–9999.",
+  "invalidCode": "Enter a four-digit year (0001–9999) and a day from 001 to 365, or 366 in a leap year.",
+  "common": "This year has 365 days. Enter a day from 001 to 365.",
+  "day": "Day of year",
+  "left": "Days left in the year",
+  "empty": "Choose a date or enter an ordinal date.",
+  "copy": "Copy ordinal date",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

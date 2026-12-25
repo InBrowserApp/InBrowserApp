@@ -318,6 +318,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "data-uri-to-file-converter": () =>
     import("@tool/data-uri-to-file-converter/page"),
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
+  "day-of-year-calculator": () => import("@tool/day-of-year-calculator/page"),
   "dc-circuit-lab": () => import("@tool/dc-circuit-lab/page"),
   "dcp-package-checker": () => import("@tool/dcp-package-checker/page"),
   "dds-ktx2-viewer": () => import("@tool/dds-ktx2-viewer/page"),

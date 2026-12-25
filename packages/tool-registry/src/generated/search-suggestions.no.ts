@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "time",
+    name: "Beregn dagnummer",
+    slug: "day-of-year-calculator",
+  },
+  {
     category: "developer",
     name: "Lab for likestrømskretser",
     slug: "dc-circuit-lab",

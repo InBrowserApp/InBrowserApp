@@ -1,0 +1,15 @@
+{
+  "date": "Tarikh kalendar",
+  "today": "Hari ini",
+  "ordinal": "Tarikh ordinal",
+  "hint": "Masukkan tahun dan nombor hari, contohnya 2024-060 atau 2024060.",
+  "invalidDate": "Pilih tarikh yang sah dalam tahun 0001–9999.",
+  "invalidCode": "Masukkan tahun empat digit (0001–9999) dan hari dari 001 hingga 365, atau 366 bagi tahun lompat.",
+  "common": "Tahun ini mempunyai 365 hari. Masukkan hari dari 001 hingga 365.",
+  "day": "Hari ke-",
+  "left": "Baki hari dalam tahun",
+  "empty": "Pilih tarikh atau masukkan tarikh ordinal.",
+  "copy": "Salin tarikh ordinal",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,15 @@
+{
+  "date": "Ngày theo lịch",
+  "today": "Hôm nay",
+  "ordinal": "Ngày thứ tự",
+  "hint": "Nhập năm và số thứ tự ngày, ví dụ 2024-060 hoặc 2024060.",
+  "invalidDate": "Chọn ngày hợp lệ trong các năm 0001–9999.",
+  "invalidCode": "Nhập năm bốn chữ số (0001–9999) và ngày từ 001 đến 365, hoặc 366 trong năm nhuận.",
+  "common": "Năm này có 365 ngày. Nhập ngày từ 001 đến 365.",
+  "day": "Ngày thứ mấy trong năm",
+  "left": "Số ngày còn lại trong năm",
+  "empty": "Chọn ngày hoặc nhập ngày thứ tự.",
+  "copy": "Sao chép ngày thứ tự",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
