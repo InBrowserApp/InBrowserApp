@@ -15408,6 +15408,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "body-fat-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "body fat calculator",
+      "body fat percentage",
+      "US Navy method",
+      "tape measure",
+      "body composition",
+      "waist circumference",
+      "Hodgdon-Beckett",
+      "Siri equation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الدهون في الجسم",
+        description:
+          "قدّر نسبة الدهون في الجسم للبالغين بطريقة البحرية الأمريكية التقليدية باستخدام شريط قياس. أدخل الطول ومحيطات الجسم بالسنتيمتر أو البوصة دون الحاجة إلى ميزان.",
+      },
+      de: {
+        name: "Körperfettrechner",
+        description:
+          "Schätze deinen Körperfettanteil mit der klassischen US-Navy-Methode für Erwachsene. Gib Körpergröße und Umfänge in Zentimetern oder Zoll ein. Du brauchst nur ein Maßband und keine Waage.",
+      },
+      en: {
+        name: "Body Fat Calculator",
+        description:
+          "Estimate adult body fat percentage with the classic U.S. Navy tape method. Enter height and circumferences in centimeters or inches. No scale required.",
+      },
+      es: {
+        name: "Calculadora de grasa corporal",
+        description:
+          "Estima el porcentaje de grasa corporal en adultos con el método clásico de la Marina de EE. UU. Solo necesitas una cinta métrica. Introduce la estatura y los perímetros en centímetros o pulgadas.",
+      },
+      fr: {
+        name: "Calculateur de taux de masse grasse",
+        description:
+          "Estimez votre taux de masse grasse à l’âge adulte avec la méthode classique de l’US Navy. Saisissez votre taille et vos mensurations en centimètres ou en pouces. Un mètre ruban suffit, sans balance.",
+      },
+      he: {
+        name: "מחשבון אחוזי שומן בגוף",
+        description:
+          "העריכו את אחוז השומן בגוף למבוגרים בעזרת סרט מדידה לפי השיטה הקלאסית של הצי האמריקאי. הזינו גובה והיקפים בסנטימטרים או באינצ׳ים. אין צורך להישקל.",
+      },
+      hi: {
+        name: "बॉडी फैट कैलकुलेटर",
+        description:
+          "अमेरिकी नौसेना की पारंपरिक विधि से वयस्कों के शरीर में वसा के प्रतिशत का अनुमान लगाएँ। कद और फ़ीते से मापे गए घेर सेंटीमीटर या इंच में दर्ज करें। वज़न तौलने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Kalkulator Lemak Tubuh",
+        description:
+          "Perkirakan persentase lemak tubuh orang dewasa dengan metode klasik US Navy. Masukkan tinggi badan dan ukuran lingkar tubuh dalam sentimeter atau inci. Cukup gunakan pita ukur tanpa perlu timbangan.",
+      },
+      it: {
+        name: "Calcolatore della massa grassa",
+        description:
+          "Stima la percentuale di massa grassa negli adulti con il metodo classico della Marina statunitense (U.S. Navy). Inserisci altezza e circonferenze in centimetri o pollici. Basta un metro a nastro, senza bilancia.",
+      },
+      ja: {
+        name: "体脂肪率計算機（米海軍方式）",
+        description:
+          "メジャーで測った各部位の周囲の長さと身長から、従来の米海軍方式で成人の体脂肪率を推定します。センチメートルとインチに対応し、体重計は不要です。",
+      },
+      ko: {
+        name: "체지방률 계산기",
+        description:
+          "미 해군의 전통적인 줄자 측정법으로 성인의 체지방률을 추정하세요. 체중계 없이 키와 신체 각 부위의 둘레를 센티미터나 인치로 입력하면 됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Lemak Badan",
+        description:
+          "Anggarkan peratusan lemak badan orang dewasa dengan kaedah pita ukur klasik Tentera Laut AS. Masukkan tinggi dan ukuran lilit dalam sentimeter atau inci. Anda tidak memerlukan penimbang.",
+      },
+      nl: {
+        name: "Vetpercentage berekenen",
+        description:
+          "Schat het vetpercentage van volwassenen met de klassieke meetlintmethode van de Amerikaanse marine. Vul je lengte en omtrekmaten in centimeters of inches in. Je hebt geen weegschaal nodig.",
+      },
+      no: {
+        name: "Fettprosentkalkulator",
+        description:
+          "Beregn et anslag på fettprosenten hos voksne med den klassiske målebåndsmetoden fra den amerikanske marinen (U.S. Navy). Oppgi høyde og omkretsmål i centimeter eller tommer. Du trenger ingen vekt.",
+      },
+      pl: {
+        name: "Kalkulator tkanki tłuszczowej",
+        description:
+          "Oszacuj procentową zawartość tkanki tłuszczowej u dorosłych klasyczną metodą US Navy. Podaj wzrost i obwody ciała w centymetrach lub calach. Wystarczy miarka, nie potrzebujesz wagi.",
+      },
+      pt: {
+        name: "Calculadora de gordura corporal",
+        description:
+          "Estime o percentual de gordura corporal em adultos com o método clássico da Marinha dos EUA. Basta uma fita métrica. Informe a altura e as circunferências em centímetros ou polegadas, sem precisar de balança.",
+      },
+      ru: {
+        name: "Калькулятор процента жира в организме",
+        description:
+          "Оцените процент жира у взрослых по классическому методу ВМС США. Измерьте рост и обхваты тела и введите значения в сантиметрах или дюймах. Весы не нужны.",
+      },
+      sv: {
+        name: "Beräkna kroppsfettprocent",
+        description:
+          "Uppskatta kroppsfettprocenten hos vuxna med den amerikanska flottans klassiska måttbandsmetod. Ange längd och omkretsmått i centimeter eller tum. Du behöver ingen våg.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์ไขมันในร่างกาย",
+        description:
+          "ประเมินเปอร์เซ็นต์ไขมันในร่างกายสำหรับผู้ใหญ่ด้วยสายวัดตามวิธีดั้งเดิมของกองทัพเรือสหรัฐฯ กรอกส่วนสูงและเส้นรอบวงตามจุดต่าง ๆ เป็นเซนติเมตรหรือนิ้ว โดยไม่ต้องชั่งน้ำหนัก",
+      },
+      tr: {
+        name: "Vücut Yağ Oranı Hesaplama",
+        description:
+          "ABD Donanmasının klasik mezura yöntemiyle yetişkinlerde vücut yağ oranını tahmin edin. Boyunuzu ve çevre ölçülerinizi santimetre veya inç cinsinden girin. Tartıya gerek yoktur.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ mỡ cơ thể",
+        description:
+          "Ước tính tỷ lệ mỡ cơ thể ở người lớn bằng thước dây theo phương pháp truyền thống của Hải quân Hoa Kỳ. Nhập chiều cao và số đo các vòng theo cm hoặc inch. Không cần dùng cân.",
+      },
+      "zh-CN": {
+        name: "体脂率计算器",
+        description:
+          "用经典的美国海军围度法估算成人体脂率。以厘米或英寸输入身高和用软尺测得的身体围度，无需称重。",
+      },
+      "zh-TW": {
+        name: "體脂率計算機",
+        description:
+          "用美國海軍傳統皮尺測量法估算成人體脂率。以公分或英吋輸入身高和身體各部位的圍度，不必量體重。",
+      },
+    },
+    relatedTools: [
+      "bmi-calculator",
+      "bmr-calculator",
+      "heart-rate-zone-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",
@@ -168274,6 +168412,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "cut-list-optimizer",
       "volume-calculator",
       "metal-weight-calculator",
+      "unit-converter",
+    ],
+  },
+  "body-fat-calculator": {
+    slug: "body-fat-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "body fat calculator",
+      "body fat percentage",
+      "US Navy method",
+      "tape measure",
+      "body composition",
+      "waist circumference",
+      "Hodgdon-Beckett",
+      "Siri equation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الدهون في الجسم",
+        description:
+          "قدّر نسبة الدهون في الجسم للبالغين بطريقة البحرية الأمريكية التقليدية باستخدام شريط قياس. أدخل الطول ومحيطات الجسم بالسنتيمتر أو البوصة دون الحاجة إلى ميزان.",
+      },
+      de: {
+        name: "Körperfettrechner",
+        description:
+          "Schätze deinen Körperfettanteil mit der klassischen US-Navy-Methode für Erwachsene. Gib Körpergröße und Umfänge in Zentimetern oder Zoll ein. Du brauchst nur ein Maßband und keine Waage.",
+      },
+      en: {
+        name: "Body Fat Calculator",
+        description:
+          "Estimate adult body fat percentage with the classic U.S. Navy tape method. Enter height and circumferences in centimeters or inches. No scale required.",
+      },
+      es: {
+        name: "Calculadora de grasa corporal",
+        description:
+          "Estima el porcentaje de grasa corporal en adultos con el método clásico de la Marina de EE. UU. Solo necesitas una cinta métrica. Introduce la estatura y los perímetros en centímetros o pulgadas.",
+      },
+      fr: {
+        name: "Calculateur de taux de masse grasse",
+        description:
+          "Estimez votre taux de masse grasse à l’âge adulte avec la méthode classique de l’US Navy. Saisissez votre taille et vos mensurations en centimètres ou en pouces. Un mètre ruban suffit, sans balance.",
+      },
+      he: {
+        name: "מחשבון אחוזי שומן בגוף",
+        description:
+          "העריכו את אחוז השומן בגוף למבוגרים בעזרת סרט מדידה לפי השיטה הקלאסית של הצי האמריקאי. הזינו גובה והיקפים בסנטימטרים או באינצ׳ים. אין צורך להישקל.",
+      },
+      hi: {
+        name: "बॉडी फैट कैलकुलेटर",
+        description:
+          "अमेरिकी नौसेना की पारंपरिक विधि से वयस्कों के शरीर में वसा के प्रतिशत का अनुमान लगाएँ। कद और फ़ीते से मापे गए घेर सेंटीमीटर या इंच में दर्ज करें। वज़न तौलने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Kalkulator Lemak Tubuh",
+        description:
+          "Perkirakan persentase lemak tubuh orang dewasa dengan metode klasik US Navy. Masukkan tinggi badan dan ukuran lingkar tubuh dalam sentimeter atau inci. Cukup gunakan pita ukur tanpa perlu timbangan.",
+      },
+      it: {
+        name: "Calcolatore della massa grassa",
+        description:
+          "Stima la percentuale di massa grassa negli adulti con il metodo classico della Marina statunitense (U.S. Navy). Inserisci altezza e circonferenze in centimetri o pollici. Basta un metro a nastro, senza bilancia.",
+      },
+      ja: {
+        name: "体脂肪率計算機（米海軍方式）",
+        description:
+          "メジャーで測った各部位の周囲の長さと身長から、従来の米海軍方式で成人の体脂肪率を推定します。センチメートルとインチに対応し、体重計は不要です。",
+      },
+      ko: {
+        name: "체지방률 계산기",
+        description:
+          "미 해군의 전통적인 줄자 측정법으로 성인의 체지방률을 추정하세요. 체중계 없이 키와 신체 각 부위의 둘레를 센티미터나 인치로 입력하면 됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Lemak Badan",
+        description:
+          "Anggarkan peratusan lemak badan orang dewasa dengan kaedah pita ukur klasik Tentera Laut AS. Masukkan tinggi dan ukuran lilit dalam sentimeter atau inci. Anda tidak memerlukan penimbang.",
+      },
+      nl: {
+        name: "Vetpercentage berekenen",
+        description:
+          "Schat het vetpercentage van volwassenen met de klassieke meetlintmethode van de Amerikaanse marine. Vul je lengte en omtrekmaten in centimeters of inches in. Je hebt geen weegschaal nodig.",
+      },
+      no: {
+        name: "Fettprosentkalkulator",
+        description:
+          "Beregn et anslag på fettprosenten hos voksne med den klassiske målebåndsmetoden fra den amerikanske marinen (U.S. Navy). Oppgi høyde og omkretsmål i centimeter eller tommer. Du trenger ingen vekt.",
+      },
+      pl: {
+        name: "Kalkulator tkanki tłuszczowej",
+        description:
+          "Oszacuj procentową zawartość tkanki tłuszczowej u dorosłych klasyczną metodą US Navy. Podaj wzrost i obwody ciała w centymetrach lub calach. Wystarczy miarka, nie potrzebujesz wagi.",
+      },
+      pt: {
+        name: "Calculadora de gordura corporal",
+        description:
+          "Estime o percentual de gordura corporal em adultos com o método clássico da Marinha dos EUA. Basta uma fita métrica. Informe a altura e as circunferências em centímetros ou polegadas, sem precisar de balança.",
+      },
+      ru: {
+        name: "Калькулятор процента жира в организме",
+        description:
+          "Оцените процент жира у взрослых по классическому методу ВМС США. Измерьте рост и обхваты тела и введите значения в сантиметрах или дюймах. Весы не нужны.",
+      },
+      sv: {
+        name: "Beräkna kroppsfettprocent",
+        description:
+          "Uppskatta kroppsfettprocenten hos vuxna med den amerikanska flottans klassiska måttbandsmetod. Ange längd och omkretsmått i centimeter eller tum. Du behöver ingen våg.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์ไขมันในร่างกาย",
+        description:
+          "ประเมินเปอร์เซ็นต์ไขมันในร่างกายสำหรับผู้ใหญ่ด้วยสายวัดตามวิธีดั้งเดิมของกองทัพเรือสหรัฐฯ กรอกส่วนสูงและเส้นรอบวงตามจุดต่าง ๆ เป็นเซนติเมตรหรือนิ้ว โดยไม่ต้องชั่งน้ำหนัก",
+      },
+      tr: {
+        name: "Vücut Yağ Oranı Hesaplama",
+        description:
+          "ABD Donanmasının klasik mezura yöntemiyle yetişkinlerde vücut yağ oranını tahmin edin. Boyunuzu ve çevre ölçülerinizi santimetre veya inç cinsinden girin. Tartıya gerek yoktur.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ mỡ cơ thể",
+        description:
+          "Ước tính tỷ lệ mỡ cơ thể ở người lớn bằng thước dây theo phương pháp truyền thống của Hải quân Hoa Kỳ. Nhập chiều cao và số đo các vòng theo cm hoặc inch. Không cần dùng cân.",
+      },
+      "zh-CN": {
+        name: "体脂率计算器",
+        description:
+          "用经典的美国海军围度法估算成人体脂率。以厘米或英寸输入身高和用软尺测得的身体围度，无需称重。",
+      },
+      "zh-TW": {
+        name: "體脂率計算機",
+        description:
+          "用美國海軍傳統皮尺測量法估算成人體脂率。以公分或英吋輸入身高和身體各部位的圍度，不必量體重。",
+      },
+    },
+    relatedTools: [
+      "bmi-calculator",
+      "bmr-calculator",
+      "heart-rate-zone-calculator",
       "unit-converter",
     ],
   },

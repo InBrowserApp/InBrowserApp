@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "board-foot-calculator",
   },
   {
+    category: "math",
+    name: "体脂率计算器",
+    slug: "body-fat-calculator",
+  },
+  {
     category: "geo",
     name: "钻孔柱状图生成器",
     slug: "borehole-log-generator",

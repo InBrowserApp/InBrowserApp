@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "board-foot-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore della massa grassa",
+    slug: "body-fat-calculator",
+  },
+  {
     category: "geo",
     name: "Generatore di stratigrafie di sondaggio",
     slug: "borehole-log-generator",

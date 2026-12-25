@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "board-foot-calculator",
   },
   {
+    category: "math",
+    name: "Vücut Yağ Oranı Hesaplama",
+    slug: "body-fat-calculator",
+  },
+  {
     category: "geo",
     name: "Sondaj Logu Oluşturma Aracı",
     slug: "borehole-log-generator",

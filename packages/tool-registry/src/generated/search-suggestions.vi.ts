@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "board-foot-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính tỷ lệ mỡ cơ thể",
+    slug: "body-fat-calculator",
+  },
+  {
     category: "geo",
     name: "Trình tạo biểu đồ địa tầng hố khoan",
     slug: "borehole-log-generator",
