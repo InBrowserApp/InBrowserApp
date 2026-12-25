@@ -64,10 +64,16 @@ test("keeps the previous result on empty selection and resets on replacement", (
   const open = vi.spyOn(files!, "click").mockImplementation(() => {})
   fireEvent.click(screen.getByText(messages.files))
   expect(open).toHaveBeenCalledOnce()
-  fireEvent.change(files!, { target: { files: [new File([], "a\nb")] } })
+  fireEvent.change(files!, {
+    target: { files: [new File([], "a\nb"), new File([], "a\\nb")] },
+  })
   fireEvent.change(folder!, { target: { files: [] } })
   expect(screen.getByRole("alert").textContent).toBe(messages.empty)
-  expect(screen.getByDisplayValue("a\\nb")).toBeTruthy()
+  expect(
+    (screen.getByRole("textbox") as HTMLTextAreaElement).value
+      .split("\n")
+      .sort()
+  ).toEqual(["a\\\\nb", "a\\nb"])
   expect(screen.queryByRole("checkbox")).toBeNull()
   fireEvent.change(folder!, { target: { files: [file("New/dir/new")] } })
   expect(screen.queryByRole("alert")).toBeNull()

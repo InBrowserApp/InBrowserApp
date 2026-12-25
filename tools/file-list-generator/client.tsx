@@ -26,24 +26,24 @@ export default function FileListGenerator({
   const picker = useRef<HTMLButtonElement>(null)
   const folder = useRef<HTMLInputElement>(null)
   const files = useRef<HTMLInputElement>(null)
-  const [selection, setSelection] = useState<File[]>([])
-  const rows = useMemo(
-    () => inventory(selection, language),
-    [selection, language]
-  )
-  const root = selection[0]?.webkitRelativePath?.split("/")[0]
+  const [result, setResult] = useState<{
+    root: string | undefined
+    rows: ReturnType<typeof inventory>
+  }>()
+  const rows = result?.rows
   const [empty, setEmpty] = useState(false)
   const [namesOnly, setNamesOnly] = useState(false)
-  const nested = rows.some((row) => row.path !== row.name)
+  const nested = rows?.some((row) => row.path !== row.name)
   const text = useMemo(
     () =>
       rows
-        .map((row) =>
+        ?.map((row) =>
           (namesOnly ? row.name : row.path)
+            .replaceAll("\\", "\\\\")
             .replaceAll("\r", "\\r")
             .replaceAll("\n", "\\n")
         )
-        .join("\n"),
+        .join("\n") ?? "",
     [rows, namesOnly]
   )
 
@@ -52,12 +52,15 @@ export default function FileListGenerator({
     input.value = ""
     setEmpty(!selection.length)
     if (selection.length) {
-      setSelection(selection)
+      setResult({
+        root: selection[0]?.webkitRelativePath?.split("/")[0],
+        rows: inventory(selection, language),
+      })
       setNamesOnly(false)
     }
   }
 
-  function saveCsv() {
+  function saveCsv(rows: ReturnType<typeof inventory>) {
     const csv = exportCsv(rows, [m.path, m.name, m.bytes, m.modified])
     downloadBlob(
       new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }),
@@ -108,13 +111,13 @@ export default function FileListGenerator({
             {m.empty}
           </p>
         )}
-        {rows.length > 0 && (
+        {rows && (
           <>
             <div className="flex flex-wrap items-center justify-between gap-3 border-t pt-4 text-sm">
               <p role="status" className="font-medium wrap-anywhere">
-                {root && (
+                {result.root && (
                   <>
-                    <bdi>{root}</bdi> ·{" "}
+                    <bdi>{result.root}</bdi> ·{" "}
                   </>
                 )}
                 {m.count.replace(
@@ -127,7 +130,7 @@ export default function FileListGenerator({
                 variant="ghost"
                 className={action}
                 onClick={() => {
-                  setSelection([])
+                  setResult(undefined)
                   setEmpty(false)
                   picker.current?.focus()
                 }}
@@ -154,6 +157,7 @@ export default function FileListGenerator({
             />
             <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
               <ToolCopyButton
+                key={text}
                 value={text}
                 variant="default"
                 size="default"
@@ -175,7 +179,11 @@ export default function FileListGenerator({
                 <Download aria-hidden="true" />
                 {m.text}
               </Button>
-              <Button variant="outline" className={action} onClick={saveCsv}>
+              <Button
+                variant="outline"
+                className={action}
+                onClick={() => saveCsv(rows)}
+              >
                 <Download aria-hidden="true" />
                 {m.csv}
               </Button>
