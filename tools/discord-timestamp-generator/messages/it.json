@@ -1,0 +1,27 @@
+{
+  "when": "Data e ora dell’evento",
+  "zone": "Fuso orario dell’evento",
+  "searchZone": "Cerca città o fusi orari",
+  "noZones": "Nessun fuso orario trovato",
+  "addZone": "Aggiungi fuso orario",
+  "now": "Adesso",
+  "invalid": "Inserisci una data e un’ora complete tra il 1970 e il 9999.",
+  "gap": "Quest’ora viene saltata per un cambio d’ora. Scegline un’altra.",
+  "repeat": "Quest’ora si verifica due volte. Scegli lo scarto UTC.",
+  "preview": "Anteprima nel tuo fuso orario",
+  "tag": "Tag Discord",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "styles": {
+    "F": "Data e ora complete",
+    "R": "Tempo relativo",
+    "f": "Data e ora estese",
+    "t": "Ora breve",
+    "T": "Ora con secondi",
+    "d": "Data breve",
+    "D": "Data estesa",
+    "s": "Data numerica e ora",
+    "S": "Data numerica e ora con secondi"
+  }
+}

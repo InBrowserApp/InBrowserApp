@@ -1,0 +1,27 @@
+{
+  "when": "Date et heure de l’événement",
+  "zone": "Fuseau horaire de l’événement",
+  "searchZone": "Rechercher une ville ou un fuseau",
+  "noZones": "Aucun fuseau correspondant",
+  "addZone": "Ajouter un fuseau",
+  "now": "Maintenant",
+  "invalid": "Saisissez une date et une heure complètes entre 1970 et 9999.",
+  "gap": "Cette heure est sautée lors du changement d’heure. Choisissez-en une autre.",
+  "repeat": "Cette heure existe deux fois. Choisissez le décalage UTC.",
+  "preview": "Aperçu dans votre fuseau",
+  "tag": "Balise Discord",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "styles": {
+    "F": "Date et heure complètes",
+    "R": "Temps relatif",
+    "f": "Date et heure longues",
+    "t": "Heure courte",
+    "T": "Heure avec secondes",
+    "d": "Date courte",
+    "D": "Date longue",
+    "s": "Date numérique et heure",
+    "S": "Date numérique et heure avec secondes"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "when": "Ngày giờ sự kiện",
+  "zone": "Múi giờ sự kiện",
+  "searchZone": "Tìm thành phố hoặc múi giờ",
+  "noZones": "Không tìm thấy múi giờ",
+  "addZone": "Thêm múi giờ",
+  "now": "Hiện tại",
+  "invalid": "Nhập đầy đủ ngày giờ từ năm 1970 đến 9999.",
+  "gap": "Thời điểm này bị bỏ qua khi đổi giờ. Hãy chọn giờ khác.",
+  "repeat": "Thời điểm này xuất hiện hai lần. Hãy chọn độ lệch UTC.",
+  "preview": "Xem trước theo múi giờ của bạn",
+  "tag": "Thẻ Discord",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "styles": {
+    "F": "Ngày giờ đầy đủ",
+    "R": "Thời gian tương đối",
+    "f": "Ngày giờ dạng dài",
+    "t": "Giờ dạng ngắn",
+    "T": "Giờ có giây",
+    "d": "Ngày dạng ngắn",
+    "D": "Ngày dạng dài",
+    "s": "Ngày giờ dạng số",
+    "S": "Ngày giờ dạng số có giây"
+  }
+}

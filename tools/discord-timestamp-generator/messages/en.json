@@ -1,0 +1,27 @@
+{
+  "when": "Event date and time",
+  "zone": "Event time zone",
+  "searchZone": "Search cities or time zones",
+  "noZones": "No matching time zones",
+  "addZone": "Add time zone",
+  "now": "Now",
+  "invalid": "Enter a complete date and time from 1970 to 9999.",
+  "gap": "This time is skipped by a clock change. Choose another time.",
+  "repeat": "This time occurs twice. Choose the UTC offset.",
+  "preview": "Preview in your time zone",
+  "tag": "Discord tag",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "styles": {
+    "F": "Full date and time",
+    "R": "Relative time",
+    "f": "Long date and time",
+    "t": "Short time",
+    "T": "Time with seconds",
+    "d": "Short date",
+    "D": "Long date",
+    "s": "Numeric date and time",
+    "S": "Numeric date and time with seconds"
+  }
+}

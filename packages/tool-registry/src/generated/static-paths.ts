@@ -24474,6 +24474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "discord-timestamp-generator",
+    language: "ar",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "de",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "en",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "es",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "fr",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "he",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "hi",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "id",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "it",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "ja",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "ko",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "ms",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "nl",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "no",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "pl",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "pt",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "ru",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "sv",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "th",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "tr",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "vi",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "discord-timestamp-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "discount-calculator",
     language: "ar",
   },

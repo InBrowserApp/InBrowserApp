@@ -1,0 +1,27 @@
+{
+  "when": "Dato og tid for arrangementet",
+  "zone": "Arrangementets tidssone",
+  "searchZone": "Søk etter byer eller tidssoner",
+  "noZones": "Ingen tidssoner funnet",
+  "addZone": "Legg til tidssone",
+  "now": "Nå",
+  "invalid": "Skriv inn fullstendig dato og klokkeslett fra 1970 til 9999.",
+  "gap": "Dette klokkeslettet hoppes over ved en tidsomstilling. Velg et annet.",
+  "repeat": "Dette klokkeslettet forekommer to ganger. Velg UTC-forskyvning.",
+  "preview": "Forhåndsvisning i din tidssone",
+  "tag": "Discord-tagg",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "styles": {
+    "F": "Fullstendig dato og klokkeslett",
+    "R": "Relativ tid",
+    "f": "Lang dato og klokkeslett",
+    "t": "Kort klokkeslett",
+    "T": "Klokkeslett med sekunder",
+    "d": "Kort dato",
+    "D": "Lang dato",
+    "s": "Numerisk dato og klokkeslett",
+    "S": "Numerisk dato og klokkeslett med sekunder"
+  }
+}

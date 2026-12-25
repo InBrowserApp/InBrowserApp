@@ -1,0 +1,27 @@
+{
+  "when": "Data i godzina wydarzenia",
+  "zone": "Strefa czasowa wydarzenia",
+  "searchZone": "Szukaj miasta lub strefy czasowej",
+  "noZones": "Brak pasujących stref czasowych",
+  "addZone": "Dodaj strefę czasową",
+  "now": "Teraz",
+  "invalid": "Podaj pełną datę i godzinę od 1970 do 9999 roku.",
+  "gap": "Ta godzina jest pomijana przy zmianie czasu. Wybierz inną.",
+  "repeat": "Ta godzina występuje dwukrotnie. Wybierz przesunięcie UTC.",
+  "preview": "Podgląd w Twojej strefie czasowej",
+  "tag": "Znacznik Discorda",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "styles": {
+    "F": "Pełna data i godzina",
+    "R": "Czas względny",
+    "f": "Długa data i godzina",
+    "t": "Krótka godzina",
+    "T": "Godzina z sekundami",
+    "d": "Krótka data",
+    "D": "Długa data",
+    "s": "Data i godzina cyframi",
+    "S": "Data i godzina cyframi z sekundami"
+  }
+}

@@ -273,6 +273,7 @@
     "@tool/dice-roller": "workspace:*",
     "@tool/dicom-viewer": "workspace:*",
     "@tool/dimensional-weight-calculator": "workspace:*",
+    "@tool/discord-timestamp-generator": "workspace:*",
     "@tool/discount-calculator": "workspace:*",
     "@tool/distance-and-midpoint-calculator": "workspace:*",
     "@tool/dividend-yield-calculator": "workspace:*",

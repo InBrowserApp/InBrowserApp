@@ -1,0 +1,27 @@
+{
+  "when": "Datum und Uhrzeit",
+  "zone": "Zeitzone des Ereignisses",
+  "searchZone": "Städte oder Zeitzonen suchen",
+  "noZones": "Keine Zeitzonen gefunden",
+  "addZone": "Zeitzone hinzufügen",
+  "now": "Jetzt",
+  "invalid": "Gib ein vollständiges Datum und eine Uhrzeit von 1970 bis 9999 ein.",
+  "gap": "Diese Uhrzeit wird bei einer Zeitumstellung übersprungen. Wähle eine andere.",
+  "repeat": "Diese Uhrzeit kommt zweimal vor. Wähle den UTC-Versatz.",
+  "preview": "Vorschau in deiner Zeitzone",
+  "tag": "Discord-Tag",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "styles": {
+    "F": "Vollständiges Datum und Uhrzeit",
+    "R": "Relative Zeit",
+    "f": "Langes Datum und Uhrzeit",
+    "t": "Kurze Uhrzeit",
+    "T": "Uhrzeit mit Sekunden",
+    "d": "Kurzes Datum",
+    "D": "Langes Datum",
+    "s": "Numerisches Datum und Uhrzeit",
+    "S": "Numerisches Datum und Uhrzeit mit Sekunden"
+  }
+}

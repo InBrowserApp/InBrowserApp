@@ -1,0 +1,27 @@
+{
+  "when": "Datum och tid för händelsen",
+  "zone": "Händelsens tidszon",
+  "searchZone": "Sök städer eller tidszoner",
+  "noZones": "Inga tidszoner hittades",
+  "addZone": "Lägg till tidszon",
+  "now": "Nu",
+  "invalid": "Ange fullständigt datum och tid från 1970 till 9999.",
+  "gap": "Den här tiden hoppas över vid en tidsomställning. Välj en annan tid.",
+  "repeat": "Den här tiden inträffar två gånger. Välj UTC-förskjutning.",
+  "preview": "Förhandsvisning i din tidszon",
+  "tag": "Discord-tagg",
+  "copy": "Kopiera",
+  "copied": "Kopierad",
+  "failed": "Kopieringen misslyckades",
+  "styles": {
+    "F": "Fullständigt datum och tid",
+    "R": "Relativ tid",
+    "f": "Långt datum och tid",
+    "t": "Kort tid",
+    "T": "Tid med sekunder",
+    "d": "Kort datum",
+    "D": "Långt datum",
+    "s": "Numeriskt datum och tid",
+    "S": "Numeriskt datum och tid med sekunder"
+  }
+}

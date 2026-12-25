@@ -1,0 +1,27 @@
+{
+  "when": "Fecha y hora del evento",
+  "zone": "Zona horaria del evento",
+  "searchZone": "Buscar ciudades o zonas horarias",
+  "noZones": "No hay zonas horarias coincidentes",
+  "addZone": "Añadir zona horaria",
+  "now": "Ahora",
+  "invalid": "Introduce una fecha y hora completas entre 1970 y 9999.",
+  "gap": "Esta hora se omite por un cambio de reloj. Elige otra.",
+  "repeat": "Esta hora ocurre dos veces. Elige el desfase UTC.",
+  "preview": "Vista previa en tu zona horaria",
+  "tag": "Etiqueta de Discord",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "styles": {
+    "F": "Fecha y hora completas",
+    "R": "Tiempo relativo",
+    "f": "Fecha y hora largas",
+    "t": "Hora corta",
+    "T": "Hora con segundos",
+    "d": "Fecha corta",
+    "D": "Fecha larga",
+    "s": "Fecha numérica y hora",
+    "S": "Fecha numérica y hora con segundos"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "when": "Tarikh dan masa acara",
+  "zone": "Zon waktu acara",
+  "searchZone": "Cari bandar atau zon waktu",
+  "noZones": "Tiada zon waktu sepadan",
+  "addZone": "Tambah zon waktu",
+  "now": "Sekarang",
+  "invalid": "Masukkan tarikh dan masa lengkap dari tahun 1970 hingga 9999.",
+  "gap": "Masa ini dilangkau apabila jam berubah. Pilih masa lain.",
+  "repeat": "Masa ini berlaku dua kali. Pilih ofset UTC.",
+  "preview": "Pratonton dalam zon waktu anda",
+  "tag": "Tag Discord",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "styles": {
+    "F": "Tarikh dan masa penuh",
+    "R": "Masa relatif",
+    "f": "Tarikh dan masa panjang",
+    "t": "Masa pendek",
+    "T": "Masa dengan saat",
+    "d": "Tarikh pendek",
+    "D": "Tarikh panjang",
+    "s": "Tarikh dan masa angka",
+    "S": "Tarikh dan masa angka dengan saat"
+  }
+}
