@@ -1,0 +1,14 @@
+{
+  "input": "SVG-kode",
+  "placeholder": "Lim inn et <svg>-element her…",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "preview": "Bildeforhåndsvisning",
+  "format": "Utdataformat",
+  "data": "Data-URL",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "invalid": "Lim inn gyldig XML med et <svg>-rotelement og uten DOCTYPE.",
+  "previewError": "Nettleseren kunne ikke vise SVG-bildet."
+}

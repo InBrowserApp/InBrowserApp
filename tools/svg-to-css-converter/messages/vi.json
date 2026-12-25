@@ -1,0 +1,14 @@
+{
+  "input": "Mã SVG",
+  "placeholder": "Dán phần tử <svg> vào đây…",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "preview": "Xem trước hình ảnh",
+  "format": "Định dạng đầu ra",
+  "data": "URL dữ liệu",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "invalid": "Dán XML hợp lệ có gốc <svg> và không có DOCTYPE.",
+  "previewError": "Trình duyệt này không thể hiển thị SVG."
+}

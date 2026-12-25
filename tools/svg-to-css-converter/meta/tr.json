@@ -1,0 +1,4 @@
+{
+  "name": "SVG’den CSS’ye Dönüştürücü",
+  "description": "Görseli önizlemek ve CSS background-image, mask-image veya yüzde kodlamalı SVG veri URL’sini kopyalamak için SVG kodunu yapıştırın. Dosya yüklemek gerekmez."
+}

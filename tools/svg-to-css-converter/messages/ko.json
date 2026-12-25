@@ -1,0 +1,14 @@
+{
+  "input": "SVG 코드",
+  "placeholder": "여기에 <svg> 요소를 붙여 넣으세요…",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "preview": "이미지 미리보기",
+  "format": "출력 형식",
+  "data": "데이터 URL",
+  "copy": "복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "invalid": "DOCTYPE이 없고 <svg>가 루트인 올바른 XML을 붙여 넣으세요.",
+  "previewError": "이 브라우저에서 SVG를 표시할 수 없습니다."
+}

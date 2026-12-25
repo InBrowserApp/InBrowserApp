@@ -1,0 +1,14 @@
+{
+  "input": "كود SVG",
+  "placeholder": "الصق عنصر <svg> هنا…",
+  "example": "تحميل المثال",
+  "clear": "مسح",
+  "preview": "معاينة الصورة",
+  "format": "صيغة الناتج",
+  "data": "عنوان البيانات",
+  "copy": "نسخ",
+  "copied": "تم النسخ",
+  "failed": "تعذّر النسخ",
+  "invalid": "الصق XML صالحًا بجذر <svg> ومن دون DOCTYPE.",
+  "previewError": "تعذّر على هذا المتصفح عرض SVG."
+}

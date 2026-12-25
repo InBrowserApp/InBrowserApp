@@ -1,0 +1,14 @@
+{
+  "input": "Code SVG",
+  "placeholder": "Collez un élément <svg> ici…",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "preview": "Aperçu de l’image",
+  "format": "Format de sortie",
+  "data": "URL de données",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "invalid": "Collez un XML valide avec une racine <svg> et sans DOCTYPE.",
+  "previewError": "Ce navigateur n’a pas pu afficher le SVG."
+}

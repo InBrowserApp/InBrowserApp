@@ -5018,6 +5018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-sprite-generator",
   },
   {
+    category: "web",
+    name: "ממיר SVG ל-CSS",
+    slug: "svg-to-css-converter",
+  },
+  {
     category: "3d-cad",
     name: "ממיר SVG ל־DXF",
     slug: "svg-to-dxf-converter",

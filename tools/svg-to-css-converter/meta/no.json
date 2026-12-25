@@ -1,0 +1,4 @@
+{
+  "name": "SVG til CSS-konverterer",
+  "description": "Lim inn SVG-kode for å forhåndsvise bildet og kopiere en CSS-background-image, mask-image eller prosentkodet SVG-data-URL. Ingen filopplasting er nødvendig."
+}

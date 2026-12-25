@@ -1,0 +1,14 @@
+{
+  "input": "SVG code",
+  "placeholder": "Paste an <svg> element here…",
+  "example": "Load example",
+  "clear": "Clear",
+  "preview": "Image preview",
+  "format": "Output format",
+  "data": "Data URL",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "invalid": "Paste valid XML with an <svg> root and no DOCTYPE.",
+  "previewError": "This browser could not display the SVG."
+}

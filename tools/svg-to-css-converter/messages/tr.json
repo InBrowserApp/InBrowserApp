@@ -1,0 +1,14 @@
+{
+  "input": "SVG kodu",
+  "placeholder": "Buraya bir <svg> öğesi yapıştırın…",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "preview": "Görsel önizlemesi",
+  "format": "Çıktı biçimi",
+  "data": "Veri URL’si",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "invalid": "Kökünde <svg> bulunan ve DOCTYPE içermeyen geçerli XML yapıştırın.",
+  "previewError": "Bu tarayıcı SVG’yi görüntüleyemedi."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "SVG 轉 CSS",
+  "description": "貼上 SVG 程式碼即可預覽圖片，產生 CSS 背景或遮罩宣告。可直接複製 background-image、mask-image 或經過百分比編碼的資料 URL。"
+}

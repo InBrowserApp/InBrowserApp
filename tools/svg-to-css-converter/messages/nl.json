@@ -1,0 +1,14 @@
+{
+  "input": "SVG-code",
+  "placeholder": "Plak hier een <svg>-element…",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "preview": "Afbeeldingsvoorbeeld",
+  "format": "Uitvoerformaat",
+  "data": "Data-URL",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "invalid": "Plak geldige XML met een <svg>-hoofdelement en zonder DOCTYPE.",
+  "previewError": "Deze browser kon de SVG niet weergeven."
+}

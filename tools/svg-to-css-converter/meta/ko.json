@@ -1,0 +1,4 @@
+{
+  "name": "SVG CSS 변환기",
+  "description": "SVG 코드를 붙여 넣어 이미지를 미리 보고 CSS background-image, mask-image 또는 퍼센트 인코딩된 SVG 데이터 URL을 복사하세요. 파일 업로드가 필요 없습니다."
+}

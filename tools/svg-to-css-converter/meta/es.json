@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de SVG a CSS",
+  "description": "Pega código SVG para previsualizar la imagen y copiar un background-image, mask-image o URL de datos SVG codificada en porcentaje. Sin subir archivos."
+}

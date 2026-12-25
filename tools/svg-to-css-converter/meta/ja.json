@@ -1,0 +1,4 @@
+{
+  "name": "SVG CSS 変換",
+  "description": "SVG コードを貼り付けて画像をプレビューし、CSS の background-image、mask-image、またはパーセントエンコードされた SVG データ URL をコピー。ファイルのアップロードは不要です。"
+}
