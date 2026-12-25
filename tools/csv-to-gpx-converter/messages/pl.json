@@ -31,7 +31,7 @@
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
   "readError": "Wybierz plik CSV lub TSV w UTF-8 o rozmiarze do 2 MiB.",
-  "limit": "Limit to 2 miliony znaków, 20 000 punktów i 100 kolumn.",
+  "limit": "Limit to 2 miliony znaków, 100 000 znaków nowego wiersza, 20 000 punktów i 100 kolumn.",
   "invalid": "Sprawdź separator i cudzysłowy. Użyj co najmniej dwóch kolumn.",
   "empty": "Dodaj wiersze danych lub wyłącz nagłówek.",
   "mapping": "Wybierz osobną kolumnę dla każdego pola, w tym szerokości i długości geograficznej.",

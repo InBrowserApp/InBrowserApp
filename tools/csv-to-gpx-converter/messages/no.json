@@ -31,7 +31,7 @@
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes",
   "readError": "Velg en UTF-8-kodet CSV- eller TSV-fil på opptil 2 MiB.",
-  "limit": "Bruk opptil 2 millioner tegn, 20 000 punkter og 100 kolonner.",
+  "limit": "Bruk opptil 2 millioner tegn, 100 000 linjeskift, 20 000 punkter og 100 kolonner.",
   "invalid": "Kontroller skilletegnet og doble anførselstegn. Bruk minst to kolonner.",
   "empty": "Legg til datarader eller slå av alternativet for overskriftsrad.",
   "mapping": "Velg ulike kolonner for hvert felt, inkludert breddegrad og lengdegrad.",

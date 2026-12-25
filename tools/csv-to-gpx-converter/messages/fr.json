@@ -31,7 +31,7 @@
   "copied": "Copié",
   "failed": "Échec de la copie",
   "readError": "Choisissez un fichier CSV ou TSV UTF-8 de 2 Mio maximum.",
-  "limit": "Utilisez au maximum 2 millions de caractères, 20 000 points et 100 colonnes.",
+  "limit": "Utilisez au maximum 2 millions de caractères, 100 000 sauts de ligne, 20 000 points et 100 colonnes.",
   "invalid": "Vérifiez le séparateur et les guillemets doubles. Utilisez au moins deux colonnes.",
   "empty": "Ajoutez des lignes de données ou désactivez l’option d’en-tête.",
   "mapping": "Sélectionnez une colonne différente pour chaque champ, y compris la latitude et la longitude.",

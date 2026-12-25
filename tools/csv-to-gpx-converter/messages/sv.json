@@ -31,7 +31,7 @@
   "copied": "Kopierat",
   "failed": "Kopieringen misslyckades",
   "readError": "Välj en UTF-8-kodad CSV- eller TSV-fil på högst 2 MiB.",
-  "limit": "Använd högst 2 miljoner tecken, 20 000 punkter och 100 kolumner.",
+  "limit": "Använd högst 2 miljoner tecken, 100 000 radbrytningar, 20 000 punkter och 100 kolumner.",
   "invalid": "Kontrollera avgränsaren och de dubbla citattecknen. Använd minst två kolumner.",
   "empty": "Lägg till datarader eller stäng av alternativet för rubrikrad.",
   "mapping": "Välj olika kolumner för varje fält, inklusive latitud och longitud.",

@@ -31,7 +31,7 @@
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
   "readError": "Wähle eine UTF-8-CSV- oder TSV-Datei bis 2 MiB.",
-  "limit": "Verwende höchstens 2 Millionen Zeichen, 20.000 Punkte und 100 Spalten.",
+  "limit": "Verwende höchstens 2 Millionen Zeichen, 100.000 Zeilenumbrüche, 20.000 Punkte und 100 Spalten.",
   "invalid": "Prüfe Trennzeichen und doppelte Anführungszeichen. Verwende mindestens zwei Spalten.",
   "empty": "Füge Datenzeilen hinzu oder deaktiviere die Kopfzeilenoption.",
   "mapping": "Wähle für jedes Feld eine andere Spalte, einschließlich Breiten- und Längengrad.",

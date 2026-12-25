@@ -31,7 +31,7 @@
   "copied": "Copiado",
   "failed": "Falha ao copiar",
   "readError": "Escolha um arquivo CSV ou TSV em UTF-8 de até 2 MiB.",
-  "limit": "Use até 2 milhões de caracteres, 20.000 pontos e 100 colunas.",
+  "limit": "Use até 2 milhões de caracteres, 100.000 quebras de linha, 20.000 pontos e 100 colunas.",
   "invalid": "Confira o separador e as aspas duplas. Use pelo menos duas colunas.",
   "empty": "Adicione linhas de dados ou desative a opção de cabeçalho.",
   "mapping": "Selecione colunas diferentes para cada campo, incluindo latitude e longitude.",

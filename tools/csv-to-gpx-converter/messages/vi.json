@@ -31,7 +31,7 @@
   "copied": "Đã sao chép",
   "failed": "Không thể sao chép",
   "readError": "Chọn tệp CSV hoặc TSV mã hóa UTF-8 tối đa 2 MiB.",
-  "limit": "Dùng tối đa 2 triệu ký tự, 20.000 điểm và 100 cột.",
+  "limit": "Dùng tối đa 2 triệu ký tự, 100.000 lần xuống dòng, 20.000 điểm và 100 cột.",
   "invalid": "Kiểm tra dấu phân cách và dấu ngoặc kép. Dùng ít nhất hai cột.",
   "empty": "Thêm hàng dữ liệu hoặc tắt tùy chọn tên cột ở hàng đầu.",
   "mapping": "Chọn cột khác nhau cho từng trường, bao gồm vĩ độ và kinh độ.",

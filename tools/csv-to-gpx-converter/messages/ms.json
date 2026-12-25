@@ -31,7 +31,7 @@
   "copied": "Disalin",
   "failed": "Gagal menyalin",
   "readError": "Pilih fail CSV atau TSV UTF-8 sehingga 2 MiB.",
-  "limit": "Gunakan maksimum 2 juta aksara, 20,000 titik dan 100 lajur.",
+  "limit": "Gunakan maksimum 2 juta aksara, 100,000 pemisah baris, 20,000 titik dan 100 lajur.",
   "invalid": "Semak pemisah dan tanda petikan berganda. Gunakan sekurang-kurangnya dua lajur.",
   "empty": "Tambah baris data atau matikan pilihan pengepala.",
   "mapping": "Pilih lajur berbeza untuk setiap medan, termasuk latitud dan longitud.",

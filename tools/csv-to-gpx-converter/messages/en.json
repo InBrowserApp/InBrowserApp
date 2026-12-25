@@ -31,7 +31,7 @@
   "copied": "Copied",
   "failed": "Copy failed",
   "readError": "Choose a UTF-8 CSV or TSV file up to 2 MiB.",
-  "limit": "Use up to 2 million characters, 20,000 points and 100 columns.",
+  "limit": "Use up to 2 million characters, 100,000 line breaks, 20,000 points and 100 columns.",
   "invalid": "Check the separator and double quotes. Use at least two columns.",
   "empty": "Add data rows or turn off the header option.",
   "mapping": "Select different columns for each field, including latitude and longitude.",

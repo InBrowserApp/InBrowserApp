@@ -31,7 +31,7 @@
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
   "readError": "Kies een UTF-8 CSV- of TSV-bestand van maximaal 2 MiB.",
-  "limit": "Gebruik maximaal 2 miljoen tekens, 20.000 punten en 100 kolommen.",
+  "limit": "Gebruik maximaal 2 miljoen tekens, 100.000 regeleinden, 20.000 punten en 100 kolommen.",
   "invalid": "Controleer het scheidingsteken en de dubbele aanhalingstekens. Gebruik minstens twee kolommen.",
   "empty": "Voeg gegevensrijen toe of schakel de kopregeloptie uit.",
   "mapping": "Selecteer voor elk veld een andere kolom, inclusief breedte- en lengtegraad.",

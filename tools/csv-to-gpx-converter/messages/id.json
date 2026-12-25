@@ -31,7 +31,7 @@
   "copied": "Disalin",
   "failed": "Gagal menyalin",
   "readError": "Pilih berkas CSV atau TSV UTF-8 hingga 2 MiB.",
-  "limit": "Gunakan maksimal 2 juta karakter, 20.000 titik, dan 100 kolom.",
+  "limit": "Gunakan maksimal 2 juta karakter, 100.000 pemisah baris, 20.000 titik, dan 100 kolom.",
   "invalid": "Periksa pemisah dan tanda kutip ganda. Gunakan minimal dua kolom.",
   "empty": "Tambahkan baris data atau nonaktifkan opsi header.",
   "mapping": "Pilih kolom yang berbeda untuk setiap bidang, termasuk lintang dan bujur.",
