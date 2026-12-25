@@ -13,8 +13,9 @@
   "tile": "Valgt del",
   "single": "Last ned PNG",
   "all": "Last ned alle som ZIP",
-  "gridError": "Velg minst to deler. Antall rader kan ikke overstige høyden i piksler, og antall kolonner kan ikke overstige bredden.",
+  "gridError": "Velg minst to rader eller to kolonner.",
   "hint": "Velg en del i forhåndsvisningen eller listen. Tallene og rutenettet blir ikke med i filene.",
   "saving": "Forbereder nedlasting…",
-  "saveError": "Kunne ikke eksportere bildet. Prøv med mindre deler eller et mindre bilde."
+  "saveError": "Kunne ikke eksportere bildet. Prøv med mindre deler eller et mindre bilde.",
+  "onePixel": "Én piksel kan ikke deles. Velg et større bilde."
 }

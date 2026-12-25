@@ -13,8 +13,9 @@
   "tile": "Selected tile",
   "single": "Download PNG",
   "all": "Download all as ZIP",
-  "gridError": "Choose at least two tiles. Rows and columns cannot exceed the image height and width in pixels.",
+  "gridError": "Select at least two rows or two columns.",
   "hint": "Select a tile in the preview or list. Numbers and grid lines are excluded from the downloads.",
   "saving": "Preparing download…",
-  "saveError": "Could not export the image. Try smaller tiles or a smaller image."
+  "saveError": "Could not export the image. Try smaller tiles or a smaller image.",
+  "onePixel": "A single pixel cannot be split. Choose a larger image."
 }

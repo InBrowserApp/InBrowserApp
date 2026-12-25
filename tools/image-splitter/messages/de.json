@@ -13,8 +13,9 @@
   "tile": "Ausgewählter Teil",
   "single": "PNG herunterladen",
   "all": "Alle als ZIP laden",
-  "gridError": "Wähle mindestens zwei Teile. Die Zeilenzahl darf die Bildhöhe in Pixeln und die Spaltenzahl die Bildbreite in Pixeln nicht überschreiten.",
+  "gridError": "Wähle mindestens zwei Zeilen oder zwei Spalten.",
   "hint": "Wähle einen Teil in der Vorschau oder Liste aus. Nummern und Rasterlinien erscheinen nur in der Vorschau.",
   "saving": "Download wird vorbereitet…",
-  "saveError": "Das Bild konnte nicht exportiert werden. Versuche es mit kleineren Teilen oder einem kleineren Bild."
+  "saveError": "Das Bild konnte nicht exportiert werden. Versuche es mit kleineren Teilen oder einem kleineren Bild.",
+  "onePixel": "Ein einzelnes Pixel lässt sich nicht teilen. Wähle ein größeres Bild."
 }

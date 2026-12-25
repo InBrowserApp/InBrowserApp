@@ -13,8 +13,9 @@
   "tile": "Parte seleccionada",
   "single": "Descargar PNG",
   "all": "Descargar todo en ZIP",
-  "gridError": "Elige al menos dos partes. Las filas no pueden superar la altura en píxeles ni las columnas el ancho.",
+  "gridError": "Selecciona al menos dos filas o dos columnas.",
   "hint": "Selecciona una parte en la vista previa o en la lista. Los números y las líneas de la cuadrícula no aparecerán en los archivos.",
   "saving": "Preparando descarga…",
-  "saveError": "No se pudo exportar la imagen. Prueba con partes más pequeñas o con una imagen de menor tamaño."
+  "saveError": "No se pudo exportar la imagen. Prueba con partes más pequeñas o con una imagen de menor tamaño.",
+  "onePixel": "No se puede dividir un solo píxel. Elige una imagen más grande."
 }

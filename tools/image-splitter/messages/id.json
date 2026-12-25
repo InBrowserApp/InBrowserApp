@@ -13,8 +13,9 @@
   "tile": "Potongan terpilih",
   "single": "Unduh PNG",
   "all": "Unduh semua dalam ZIP",
-  "gridError": "Bagi gambar menjadi minimal dua bagian. Jumlah baris dan kolom tidak boleh melebihi tinggi dan lebar gambar dalam piksel.",
+  "gridError": "Pilih setidaknya dua baris atau dua kolom.",
   "hint": "Pilih potongan di pratinjau atau daftar. Nomor dan garis kisi tidak ikut diunduh.",
   "saving": "Menyiapkan unduhan…",
-  "saveError": "Gagal mengekspor gambar. Coba bagi menjadi potongan lebih kecil atau gunakan gambar yang lebih kecil."
+  "saveError": "Gagal mengekspor gambar. Coba bagi menjadi potongan lebih kecil atau gunakan gambar yang lebih kecil.",
+  "onePixel": "Satu piksel tidak dapat dibagi. Pilih gambar yang lebih besar."
 }

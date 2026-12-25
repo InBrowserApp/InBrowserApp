@@ -13,8 +13,9 @@
   "tile": "Seçili parça",
   "single": "PNG indir",
   "all": "Tümünü ZIP olarak indir",
-  "gridError": "En az iki parça seçin. Satır sayısı görselin piksel cinsinden yüksekliğini, sütun sayısı ise genişliğini aşamaz.",
+  "gridError": "En az iki satır veya iki sütun seçin.",
   "hint": "Önizlemeden veya listeden bir parça seçin. Numaralar ve ızgara çizgileri indirilen dosyalarda görünmez.",
   "saving": "İndirme hazırlanıyor…",
-  "saveError": "Görsel dışa aktarılamadı. Daha küçük parçalar veya daha küçük bir görsel deneyin."
+  "saveError": "Görsel dışa aktarılamadı. Daha küçük parçalar veya daha küçük bir görsel deneyin.",
+  "onePixel": "Tek bir piksel bölünemez. Daha büyük bir görsel seçin."
 }

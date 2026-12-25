@@ -13,8 +13,9 @@
   "tile": "Bahagian dipilih",
   "single": "Muat turun PNG",
   "all": "Muat turun semua dalam ZIP",
-  "gridError": "Bahagikan imej kepada sekurang-kurangnya dua bahagian. Bilangan baris dan lajur tidak boleh melebihi tinggi dan lebar imej dalam piksel.",
+  "gridError": "Pilih sekurang-kurangnya dua baris atau dua lajur.",
   "hint": "Pilih satu bahagian dalam pratonton atau senarai. Nombor dan garisan grid tidak disertakan dalam fail.",
   "saving": "Menyediakan muat turun…",
-  "saveError": "Imej gagal dieksport. Cuba bahagikan imej kepada bahagian yang lebih kecil atau pilih imej yang lebih kecil."
+  "saveError": "Imej gagal dieksport. Cuba bahagikan imej kepada bahagian yang lebih kecil atau pilih imej yang lebih kecil.",
+  "onePixel": "Satu piksel tidak boleh dibahagikan. Pilih imej yang lebih besar."
 }

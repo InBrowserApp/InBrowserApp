@@ -13,8 +13,9 @@
   "tile": "Vald del",
   "single": "Hämta PNG",
   "all": "Hämta alla som ZIP",
-  "gridError": "Välj minst två delar. Antalet rader får inte överstiga bildens höjd i pixlar och antalet kolumner får inte överstiga bredden.",
+  "gridError": "Välj minst två rader eller två kolumner.",
   "hint": "Välj en del i förhandsvisningen eller listan. Siffrorna och rutnätet följer inte med i filerna.",
   "saving": "Förbereder hämtning…",
-  "saveError": "Det gick inte att exportera bilden. Prova med mindre delar eller en mindre bild."
+  "saveError": "Det gick inte att exportera bilden. Prova med mindre delar eller en mindre bild.",
+  "onePixel": "En enda pixel kan inte delas. Välj en större bild."
 }

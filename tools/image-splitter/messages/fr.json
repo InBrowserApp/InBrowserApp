@@ -13,8 +13,9 @@
   "tile": "Partie sélectionnée",
   "single": "Télécharger le PNG",
   "all": "Tout télécharger en ZIP",
-  "gridError": "Choisissez au moins deux parties. Le nombre de lignes ne doit pas dépasser la hauteur en pixels ni le nombre de colonnes la largeur.",
+  "gridError": "Choisissez au moins deux lignes ou deux colonnes.",
   "hint": "Sélectionnez une partie dans l’aperçu ou la liste. Les numéros et les lignes de la grille ne figurent pas dans les fichiers.",
   "saving": "Préparation du téléchargement…",
-  "saveError": "Impossible d’exporter l’image. Essayez avec des parties plus petites ou une image de taille réduite."
+  "saveError": "Impossible d’exporter l’image. Essayez avec des parties plus petites ou une image de taille réduite.",
+  "onePixel": "Impossible de diviser un seul pixel. Choisissez une image plus grande."
 }

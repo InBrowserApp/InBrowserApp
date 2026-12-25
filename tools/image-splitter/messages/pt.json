@@ -13,8 +13,9 @@
   "tile": "Parte selecionada",
   "single": "Baixar PNG",
   "all": "Baixar tudo em ZIP",
-  "gridError": "Escolha pelo menos duas partes. O número de linhas não pode ultrapassar a altura em pixels, nem o de colunas a largura.",
+  "gridError": "Selecione pelo menos duas linhas ou duas colunas.",
   "hint": "Selecione uma parte na prévia ou na lista. Os números e as linhas da grade não aparecem nos arquivos baixados.",
   "saving": "Preparando download…",
-  "saveError": "Não foi possível exportar a imagem. Tente usar partes menores ou uma imagem menor."
+  "saveError": "Não foi possível exportar a imagem. Tente usar partes menores ou uma imagem menor.",
+  "onePixel": "Não é possível dividir um único pixel. Escolha uma imagem maior."
 }

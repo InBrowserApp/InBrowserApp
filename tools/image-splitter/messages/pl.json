@@ -13,8 +13,9 @@
   "tile": "Wybrana część",
   "single": "Pobierz PNG",
   "all": "Pobierz wszystko w ZIP",
-  "gridError": "Podziel obraz na co najmniej dwie części. Liczba wierszy nie może przekraczać wysokości obrazu w pikselach, a liczba kolumn jego szerokości.",
+  "gridError": "Wybierz co najmniej dwa wiersze lub dwie kolumny.",
   "hint": "Wybierz część na podglądzie lub z listy. Numery i linie siatki nie pojawią się w pobranych plikach.",
   "saving": "Przygotowywanie plików…",
-  "saveError": "Nie udało się wyeksportować obrazu. Podziel go na mniejsze części lub wybierz mniejszy obraz."
+  "saveError": "Nie udało się wyeksportować obrazu. Podziel go na mniejsze części lub wybierz mniejszy obraz.",
+  "onePixel": "Nie można podzielić jednego piksela. Wybierz większy obraz."
 }

@@ -51,7 +51,7 @@ export default function ImageSplitter({ messages: m }: { messages: Messages }) {
     name: string
   }>()
   const [status, setStatus] = useState<
-    "opening" | "saving" | "loadError" | "saveError"
+    "opening" | "saving" | "loadError" | "saveError" | "onePixel"
   >()
   const [grid, setGrid] = useState({ rows: 1, columns: 2 })
   const [index, setIndex] = useState(0)
@@ -79,6 +79,11 @@ export default function ImageSplitter({ messages: m }: { messages: Messages }) {
       )
       if (id !== request.current) {
         next.cleanup?.()
+        return
+      }
+      if (next.width * next.height === 1) {
+        next.cleanup?.()
+        setStatus("onePixel")
         return
       }
       setImage({ source: next, name: file.name })
@@ -196,9 +201,17 @@ export default function ImageSplitter({ messages: m }: { messages: Messages }) {
                       setStatus(undefined)
                     }}
                   >
-                    {Array.from({ length: 10 }, (_, i) => (
-                      <option key={i}>{i + 1}</option>
-                    ))}
+                    {Array.from(
+                      {
+                        length: Math.min(
+                          10,
+                          k === "rows" ? source.height : source.width
+                        ),
+                      },
+                      (_, i) => (
+                        <option key={i}>{i + 1}</option>
+                      )
+                    )}
                   </select>
                 </label>
               ))}

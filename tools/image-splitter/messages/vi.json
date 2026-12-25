@@ -13,8 +13,9 @@
   "tile": "Phần đã chọn",
   "single": "Tải PNG",
   "all": "Tải tất cả dạng ZIP",
-  "gridError": "Chia ảnh thành ít nhất hai phần. Số hàng không được vượt quá chiều cao và số cột không được vượt quá chiều rộng của ảnh tính bằng pixel.",
+  "gridError": "Chọn ít nhất hai hàng hoặc hai cột.",
   "hint": "Chọn một phần trong bản xem trước hoặc danh sách. Tệp tải về không chứa số thứ tự và đường lưới.",
   "saving": "Đang chuẩn bị tải xuống…",
-  "saveError": "Không thể xuất ảnh. Hãy chia thành các phần nhỏ hơn hoặc dùng ảnh nhỏ hơn."
+  "saveError": "Không thể xuất ảnh. Hãy chia thành các phần nhỏ hơn hoặc dùng ảnh nhỏ hơn.",
+  "onePixel": "Không thể chia một điểm ảnh. Hãy chọn ảnh lớn hơn."
 }
