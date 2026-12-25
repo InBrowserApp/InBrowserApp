@@ -1,0 +1,4 @@
+{
+  "name": "Generator listy plików",
+  "description": "Utwórz listę plików w folderze i jego podfolderach. Skopiuj nazwy lub ścieżki względne, zapisz listę tekstową albo wyeksportuj rozmiary i daty modyfikacji do pliku CSV dla programu Excel."
+}

@@ -1,0 +1,19 @@
+{
+  "folder": "Choisir un dossier",
+  "files": "Choisir des fichiers",
+  "hint": "Les dossiers incluent leurs sous-dossiers. Le contenu des fichiers reste sur votre appareil.",
+  "empty": "Aucun fichier trouvé. Choisissez un dossier contenant des fichiers ou sélectionnez des fichiers individuels.",
+  "clear": "Effacer",
+  "count": "Fichiers : {count}",
+  "namesOnly": "Noms de fichiers uniquement",
+  "copy": "Copier la liste",
+  "copied": "Liste copiée",
+  "failed": "Copie impossible. Sélectionnez et copiez la liste manuellement ou téléchargez le fichier TXT.",
+  "text": "Enregistrer en TXT",
+  "csv": "Exporter en CSV",
+  "list": "Liste de fichiers",
+  "path": "Chemin relatif",
+  "name": "Nom du fichier",
+  "bytes": "Taille (octets)",
+  "modified": "Dernière modification (UTC)"
+}

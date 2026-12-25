@@ -1,0 +1,19 @@
+{
+  "folder": "Scegli cartella",
+  "files": "Scegli file",
+  "hint": "Le cartelle includono le sottocartelle. Il contenuto dei file rimane sul dispositivo.",
+  "empty": "Nessun file trovato. Scegli una cartella contenente file o seleziona singoli file.",
+  "clear": "Cancella",
+  "count": "File: {count}",
+  "namesOnly": "Solo nomi dei file",
+  "copy": "Copia elenco",
+  "copied": "Elenco copiato",
+  "failed": "Impossibile copiare. Seleziona e copia l’elenco manualmente oppure scarica il file TXT.",
+  "text": "Salva TXT",
+  "csv": "Esporta CSV",
+  "list": "Elenco dei file",
+  "path": "Percorso relativo",
+  "name": "Nome file",
+  "bytes": "Dimensione (byte)",
+  "modified": "Ultima modifica (UTC)"
+}

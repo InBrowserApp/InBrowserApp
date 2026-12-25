@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Bestandslijst maken",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Bestanden splitsen en samenvoegen",
     slug: "file-splitter-joiner",

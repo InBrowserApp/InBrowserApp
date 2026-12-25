@@ -1,0 +1,19 @@
+{
+  "folder": "Klasör seç",
+  "files": "Dosya seç",
+  "hint": "Klasörler alt klasörleri de içerir. Dosya içerikleri cihazınızda kalır.",
+  "empty": "Dosya bulunamadı. Dosya içeren bir klasör veya tek tek dosyalar seçin.",
+  "clear": "Temizle",
+  "count": "Dosyalar: {count}",
+  "namesOnly": "Yalnızca dosya adları",
+  "copy": "Listeyi kopyala",
+  "copied": "Liste kopyalandı",
+  "failed": "Kopyalanamadı. Listeyi seçip elle kopyalayın veya TXT dosyasını indirin.",
+  "text": "TXT kaydet",
+  "csv": "CSV dışa aktar",
+  "list": "Dosya listesi",
+  "path": "Göreli yol",
+  "name": "Dosya adı",
+  "bytes": "Boyut (bayt)",
+  "modified": "Son değiştirilme (UTC)"
+}

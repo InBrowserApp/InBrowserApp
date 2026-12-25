@@ -1,0 +1,19 @@
+{
+  "folder": "Pilih folder",
+  "files": "Pilih fail",
+  "hint": "Folder merangkumi subfolder. Kandungan fail kekal pada peranti anda.",
+  "empty": "Tiada fail ditemui. Pilih folder yang mengandungi fail atau pilih fail satu per satu.",
+  "clear": "Kosongkan",
+  "count": "Fail: {count}",
+  "namesOnly": "Nama fail sahaja",
+  "copy": "Salin senarai",
+  "copied": "Senarai disalin",
+  "failed": "Tidak dapat menyalin. Pilih senarai dan salin secara manual atau muat turun fail TXT.",
+  "text": "Simpan TXT",
+  "csv": "Eksport CSV",
+  "list": "Senarai fail",
+  "path": "Laluan relatif",
+  "name": "Nama fail",
+  "bytes": "Saiz (bait)",
+  "modified": "Terakhir diubah suai (UTC)"
+}

@@ -1,0 +1,19 @@
+{
+  "folder": "Velg mappe",
+  "files": "Velg filer",
+  "hint": "Mapper inkluderer undermapper. Filinnholdet blir på enheten din.",
+  "empty": "Ingen filer funnet. Velg en mappe med filer eller velg enkeltfiler.",
+  "clear": "Tøm",
+  "count": "Filer: {count}",
+  "namesOnly": "Bare filnavn",
+  "copy": "Kopier liste",
+  "copied": "Listen er kopiert",
+  "failed": "Kunne ikke kopiere. Merk og kopier listen manuelt eller last ned TXT-filen.",
+  "text": "Lagre TXT",
+  "csv": "Eksporter CSV",
+  "list": "Filliste",
+  "path": "Relativ filsti",
+  "name": "Filnavn",
+  "bytes": "Størrelse (byte)",
+  "modified": "Sist endret (UTC)"
+}

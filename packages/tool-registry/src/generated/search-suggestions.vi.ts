@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Trình tạo danh sách tệp",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Chia và ghép tệp",
     slug: "file-splitter-joiner",

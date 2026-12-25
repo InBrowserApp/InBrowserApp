@@ -337,6 +337,7 @@
     "@tool/fb2-to-pdf-converter": "workspace:*",
     "@tool/fbx-viewer": "workspace:*",
     "@tool/file-checksum-verifier": "workspace:*",
+    "@tool/file-list-generator": "workspace:*",
     "@tool/file-splitter-joiner": "workspace:*",
     "@tool/file-to-data-uri-converter": "workspace:*",
     "@tool/file-type-detector": "workspace:*",

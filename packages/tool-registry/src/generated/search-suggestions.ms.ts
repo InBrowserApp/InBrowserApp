@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Penjana Senarai Fail",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Pemecah dan Penggabung Fail",
     slug: "file-splitter-joiner",

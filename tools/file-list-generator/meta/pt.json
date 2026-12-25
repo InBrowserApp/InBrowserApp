@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de lista de arquivos",
+  "description": "Liste os arquivos de uma pasta e suas subpastas. Copie nomes ou caminhos relativos, salve uma lista de texto ou exporte tamanhos e datas de modificação em CSV para o Excel."
+}

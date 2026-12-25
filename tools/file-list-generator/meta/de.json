@@ -1,0 +1,4 @@
+{
+  "name": "Dateilisten-Generator",
+  "description": "Dateien in einem Ordner und seinen Unterordnern auflisten. Dateinamen oder relative Pfade kopieren, eine Textliste speichern oder Größen und Änderungsdaten als CSV für Excel exportieren."
+}

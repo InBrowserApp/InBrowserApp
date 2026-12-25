@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "檔案清單產生器",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "檔案分割與合併",
     slug: "file-splitter-joiner",
