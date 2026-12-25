@@ -408,6 +408,7 @@
     "@tool/gerber-viewer": "workspace:*",
     "@tool/gguf-viewer": "workspace:*",
     "@tool/gif-compressor": "workspace:*",
+    "@tool/gif-cropper": "workspace:*",
     "@tool/gif-maker": "workspace:*",
     "@tool/gif-resizer": "workspace:*",
     "@tool/gif-reverser": "workspace:*",

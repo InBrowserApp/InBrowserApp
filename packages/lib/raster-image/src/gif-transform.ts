@@ -2,11 +2,11 @@ import {
   canvasContext,
   createFrameRenderer,
   readAnimation,
-} from "@workspace/raster-image/animation-frames"
-import { createGifEncoder } from "@workspace/raster-image/gif-encoder"
-import { tooLarge, type Size, type Source } from "./size"
+} from "./animation-conversion/frames"
+import { createGifEncoder } from "./gif-encoder"
+import { tooLarge, type Size, type Rectangle, type Source } from "./gif-size"
 
-export type Request = { file: File; size?: Size }
+export type Request = { file: File; size?: Size | Rectangle }
 export type Reply =
   | { kind: "source"; info: Source; poster: Blob }
   | { kind: "result"; animation: Blob; poster: Blob }
@@ -38,12 +38,15 @@ export async function processGif({ file, size }: Request): Promise<Reply> {
   ctx.imageSmoothingQuality = "high"
   const encoder = createGifEncoder(size.width, size.height, plays)
   await renderer.visitFrames(async (frame, { storedDelay, delay }) => {
-    ctx.clearRect(0, 0, size.width, size.height)
-    ctx.drawImage(frame.canvas, 0, 0, size.width, size.height)
-    encoder.addFrame(
-      ctx.getImageData(0, 0, size.width, size.height).data,
-      storedDelay ?? delay
-    )
+    let pixels: ImageData
+    if ("x" in size) {
+      pixels = frame.getImageData(size.x, size.y, size.width, size.height)
+    } else {
+      ctx.clearRect(0, 0, size.width, size.height)
+      ctx.drawImage(frame.canvas, 0, 0, size.width, size.height)
+      pixels = ctx.getImageData(0, 0, size.width, size.height)
+    }
+    encoder.addFrame(pixels.data, storedDelay ?? delay)
   })
   const animation = encoder.finish()
   const first = await createImageBitmap(animation)

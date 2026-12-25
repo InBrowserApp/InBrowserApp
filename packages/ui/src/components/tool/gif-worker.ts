@@ -1,4 +1,4 @@
-import { processGif, type Request } from "./core/resize"
+import { processGif, type Request } from "@workspace/raster-image/gif-transform"
 self.onmessage = async ({ data }: MessageEvent<Request>) => {
   try {
     self.postMessage(await processGif(data))

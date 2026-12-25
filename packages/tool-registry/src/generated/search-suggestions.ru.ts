@@ -2009,6 +2009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Кадрирование GIF",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "Создание GIF",
     slug: "gif-maker",
   },

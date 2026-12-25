@@ -2009,6 +2009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Beskjær GIF",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "Lag GIF",
     slug: "gif-maker",
   },

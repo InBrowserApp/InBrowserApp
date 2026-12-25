@@ -6,7 +6,7 @@ import {
   readAnimation,
 } from "@workspace/raster-image/animation-frames"
 import { adjust, scaled, target } from "./size"
-import { processGif } from "./resize"
+import { processGif } from "@workspace/raster-image/gif-transform"
 vi.mock("@workspace/raster-image/animation-frames", () => ({
   canvasContext: vi.fn(),
   createFrameRenderer: vi.fn(),
@@ -83,7 +83,9 @@ test("resizes each composited frame and preserves stored zero and nonzero delays
     canvas: new Canvas(),
     clearRect: vi.fn(),
     drawImage: vi.fn(),
-    getImageData: () => ({ data: new Uint8ClampedArray([255, 0, 0, 255]) }),
+    getImageData: vi.fn(() => ({
+      data: new Uint8ClampedArray([255, 0, 0, 255]),
+    })),
   }
   vi.mocked(canvasContext).mockReturnValue(
     ctx as unknown as OffscreenCanvasRenderingContext2D
@@ -122,4 +124,6 @@ test("resizes each composited frame and preserves stored zero and nonzero delays
   expect(delays).toEqual([0, 13])
   expect(close).toHaveBeenCalledOnce()
   expect(ctx.clearRect).toHaveBeenCalledTimes(3)
+  await processGif({ file, size: { x: 23, y: 34, width: 1, height: 1 } })
+  expect(ctx.getImageData).toHaveBeenLastCalledWith(23, 34, 1, 1)
 })

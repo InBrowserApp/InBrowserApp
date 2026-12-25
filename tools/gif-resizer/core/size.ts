@@ -1,6 +1,9 @@
 import { parseDecimalText } from "@workspace/localized-number"
-export type Size = { width: number; height: number }
-export type Source = Size & { count: number }
+import {
+  tooLarge,
+  type Size,
+  type Source,
+} from "@workspace/raster-image/gif-size"
 export type Fields = { width: string; height: string }
 
 export function scaled(source: Size, numerator: number, denominator = 1) {
@@ -29,10 +32,6 @@ export function adjust(
   const n = dimension(value)
   const fields = n ? scaled(source, n, source[key]) : { width: "", height: "" }
   return { ...fields, [key]: value }
-}
-
-export function tooLarge({ width, height }: Size, count: number) {
-  return width > 4096 || height > 4096 || width * height * count > 100_000_000
 }
 
 export function target(source: Source, fields: Fields) {

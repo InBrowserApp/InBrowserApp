@@ -2009,6 +2009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIFアニメの切り抜き",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "GIF 作成ツール",
     slug: "gif-maker",
   },

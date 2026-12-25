@@ -2009,6 +2009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "חיתוך GIF מונפש",
+    slug: "gif-cropper",
+  },
+  {
+    category: "image",
     name: "יוצר GIF",
     slug: "gif-maker",
   },

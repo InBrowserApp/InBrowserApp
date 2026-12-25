@@ -1,18 +1,13 @@
-import { useEffect, useId, useRef, useState } from "react"
-import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
+import { useId, useState } from "react"
+import { useGifTransform } from "@workspace/ui/components/tool/gif-transform"
 import { Preview } from "@workspace/ui/components/tool/animation-maker/preview"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { Film, LoaderCircle } from "@workspace/ui/icons"
-import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { adjust, scaled, target, type Fields } from "./core/size"
-import type { Reply, Request } from "./core/resize"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-type Source = Extract<Reply, { kind: "source" }> & { file: File }
-
 export default function GifResizer({
   messages: m,
   lang,
@@ -21,94 +16,17 @@ export default function GifResizer({
   lang: string
 }) {
   const id = useId()
-  const preview = useRef<HTMLDivElement>(null)
-  const worker = useRef<Worker | null>(null)
-  const [source, setSource] = useState<Source>()
   const [fields, setFields] = useState<Fields>({ width: "", height: "" })
-  const [result, setResult] = useState<Extract<Reply, { kind: "result" }>>()
-  const [status, setStatus] = useState<
-    "reading" | "working" | "invalid" | "failed" | "limit"
-  >()
-  const url = useObjectUrl(source?.poster ?? null)
-  const busy = status === "reading" || status === "working"
+  const { source, result, url, preview, busy, clearResult, run, picker } =
+    useGifTransform(m, (info) => setFields(scaled(info, 0.5)))
   const size = source && target(source.info, fields)
-  function stop() {
-    worker.current?.terminate()
-    worker.current = null
-  }
-  useEffect(() => stop, [])
-  useEffect(() => {
-    if (result) preview.current!.scrollIntoView({ block: "nearest" })
-  }, [result])
-  function run(request: Request) {
-    stop()
-    setStatus(request.size ? "working" : "reading")
-    try {
-      const job = new Worker(new URL("./worker.ts", import.meta.url), {
-        type: "module",
-      })
-      worker.current = job
-      function finish(reply: Reply) {
-        if (worker.current !== job) return
-        stop()
-        if (reply.kind === "source") {
-          setSource({ ...reply, file: request.file })
-          setFields(scaled(reply.info, 0.5))
-          setResult(undefined)
-        } else if (reply.kind === "result") setResult(reply)
-        else {
-          setStatus(reply.kind)
-          return
-        }
-        setStatus(undefined)
-      }
-      job.onmessage = ({ data }: MessageEvent<Reply>) => finish(data)
-      job.onerror = job.onmessageerror = () => finish({ kind: "failed" })
-      job.postMessage(request)
-    } catch {
-      stop()
-      setStatus("failed")
-    }
-  }
   function change(next: Fields) {
     setFields(next)
-    setResult(undefined)
-    setStatus(undefined)
+    clearResult()
   }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal">
-      <FileDropPicker
-        name={source?.file.name ?? ""}
-        compactName
-        labels={m}
-        icon={Film}
-        formats="GIF"
-        accept=".gif,image/gif"
-        onFile={(file) => run({ file })}
-      />
-      {busy ? (
-        <div className="flex flex-wrap items-center gap-2">
-          <span role="status" className="flex items-center gap-2 text-sm">
-            <LoaderCircle className="size-4 animate-spin" />
-            {m[status]}
-          </span>
-          <Button
-            variant="outline"
-            onClick={() => {
-              stop()
-              setStatus(undefined)
-            }}
-          >
-            {m.cancel}
-          </Button>
-        </div>
-      ) : (
-        status && (
-          <p role="alert" className="text-sm text-destructive">
-            {m[status]}
-          </p>
-        )
-      )}
+      {picker}
       {source && (
         <div className="grid min-w-0 gap-4 md:grid-cols-2">
           <section className="grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4">

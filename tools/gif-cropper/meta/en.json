@@ -1,0 +1,4 @@
+{
+  "name": "GIF Cropper",
+  "description": "Crop an animated GIF by dragging a rectangle or entering exact pixel coordinates. Keep frame timing and loops, preview and download locally in your browser."
+}

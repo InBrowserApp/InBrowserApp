@@ -21,6 +21,8 @@
     "./png-chunks": "./src/png-chunks.ts",
     "./img2webp-encoder": "./src/img2webp-encoder.ts",
     "./gif-inspect": "./src/gif-inspect.ts",
+    "./gif-size": "./src/gif-size.ts",
+    "./gif-transform": "./src/gif-transform.ts",
     "./gif-encoder": "./src/gif-encoder.ts",
     "./webp-container": "./src/webp-container.ts",
     "./apng-encoder": "./src/apng-encoder.ts",

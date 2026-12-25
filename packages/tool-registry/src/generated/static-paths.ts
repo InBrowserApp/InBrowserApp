@@ -36894,6 +36894,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gif-cropper",
+    language: "ar",
+  },
+  {
+    slug: "gif-cropper",
+    language: "de",
+  },
+  {
+    slug: "gif-cropper",
+    language: "en",
+  },
+  {
+    slug: "gif-cropper",
+    language: "es",
+  },
+  {
+    slug: "gif-cropper",
+    language: "fr",
+  },
+  {
+    slug: "gif-cropper",
+    language: "he",
+  },
+  {
+    slug: "gif-cropper",
+    language: "hi",
+  },
+  {
+    slug: "gif-cropper",
+    language: "id",
+  },
+  {
+    slug: "gif-cropper",
+    language: "it",
+  },
+  {
+    slug: "gif-cropper",
+    language: "ja",
+  },
+  {
+    slug: "gif-cropper",
+    language: "ko",
+  },
+  {
+    slug: "gif-cropper",
+    language: "ms",
+  },
+  {
+    slug: "gif-cropper",
+    language: "nl",
+  },
+  {
+    slug: "gif-cropper",
+    language: "no",
+  },
+  {
+    slug: "gif-cropper",
+    language: "pl",
+  },
+  {
+    slug: "gif-cropper",
+    language: "pt",
+  },
+  {
+    slug: "gif-cropper",
+    language: "ru",
+  },
+  {
+    slug: "gif-cropper",
+    language: "sv",
+  },
+  {
+    slug: "gif-cropper",
+    language: "th",
+  },
+  {
+    slug: "gif-cropper",
+    language: "tr",
+  },
+  {
+    slug: "gif-cropper",
+    language: "vi",
+  },
+  {
+    slug: "gif-cropper",
+    language: "zh-CN",
+  },
+  {
+    slug: "gif-cropper",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-maker",
     language: "ar",
   },
