@@ -72958,6 +72958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "photo-date-stamp",
+    language: "ar",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "de",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "en",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "es",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "fr",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "he",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "hi",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "id",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "it",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "ja",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "ko",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "ms",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "nl",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "no",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "pl",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "pt",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "ru",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "sv",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "th",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "tr",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "vi",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "zh-CN",
+  },
+  {
+    slug: "photo-date-stamp",
+    language: "zh-TW",
+  },
+  {
     slug: "photo-gps-map",
     language: "ar",
   },

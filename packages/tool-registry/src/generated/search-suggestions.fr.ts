@@ -3968,6 +3968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-contact-sheet-generator",
   },
   {
+    category: "image",
+    name: "Ajouter la date aux photos",
+    slug: "photo-date-stamp",
+  },
+  {
     category: "geo",
     name: "Carte GPS des photos",
     slug: "photo-gps-map",

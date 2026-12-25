@@ -3968,6 +3968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-contact-sheet-generator",
   },
   {
+    category: "image",
+    name: "照片日期浮水印",
+    slug: "photo-date-stamp",
+  },
+  {
     category: "geo",
     name: "照片 GPS 地圖",
     slug: "photo-gps-map",
