@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Pemisah Imej",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "Penukar Imej kepada Seni ASCII",
     slug: "image-to-ascii-art",
   },

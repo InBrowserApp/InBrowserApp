@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et foto eller skjermbilde her",
+  "paste": "Lim inn bilde",
+  "fallback": "Lim inn et bilde med Ctrl+V eller ⌘V, eller velg en fil.",
+  "opening": "Åpner bildet…",
+  "loadError": "Velg et stillbilde i PNG-, JPEG- eller WebP-format på maks 50 MiB og 40 megapiksler.",
+  "rows": "Rader",
+  "columns": "Kolonner",
+  "preview": "Forhåndsvisning",
+  "original": "Opprinnelig størrelse",
+  "tile": "Valgt del",
+  "single": "Last ned PNG",
+  "all": "Last ned alle som ZIP",
+  "gridError": "Velg minst to rader eller to kolonner.",
+  "hint": "Velg en del i forhåndsvisningen eller listen. Tallene og rutenettet blir ikke med i filene.",
+  "saving": "Forbereder nedlasting…",
+  "saveError": "Kunne ikke eksportere bildet. Prøv med mindre deler eller et mindre bilde.",
+  "onePixel": "Én piksel kan ikke deles. Velg et større bilde."
+}

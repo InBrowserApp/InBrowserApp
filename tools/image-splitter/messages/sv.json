@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp ett foto eller en skärmbild här",
+  "paste": "Klistra in bild",
+  "fallback": "Klistra in en bild med Ctrl+V eller ⌘V eller välj en fil.",
+  "opening": "Öppnar bilden…",
+  "loadError": "Välj en stillbild i PNG-, JPEG- eller WebP-format på högst 50 MiB och 40 megapixlar.",
+  "rows": "Rader",
+  "columns": "Kolumner",
+  "preview": "Förhandsvisning",
+  "original": "Originalstorlek",
+  "tile": "Vald del",
+  "single": "Hämta PNG",
+  "all": "Hämta alla som ZIP",
+  "gridError": "Välj minst två rader eller två kolumner.",
+  "hint": "Välj en del i förhandsvisningen eller listan. Siffrorna och rutnätet följer inte med i filerna.",
+  "saving": "Förbereder hämtning…",
+  "saveError": "Det gick inte att exportera bilden. Prova med mindre delar eller en mindre bild.",
+  "onePixel": "En enda pixel kan inte delas. Välj en större bild."
+}

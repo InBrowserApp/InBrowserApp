@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Fotoğrafı Parçalara Bölme",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "Görselden ASCII Sanatına Dönüştürücü",
     slug: "image-to-ascii-art",
   },

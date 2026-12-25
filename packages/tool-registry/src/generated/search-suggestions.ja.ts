@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像分割ツール",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "画像をアスキーアートに変換",
     slug: "image-to-ascii-art",
   },

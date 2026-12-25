@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau seret foto atau tangkapan layar ke sini",
+  "paste": "Tempel gambar",
+  "fallback": "Tekan Ctrl+V atau ⌘V untuk menempelkan gambar, atau pilih berkas.",
+  "opening": "Membuka gambar…",
+  "loadError": "Pilih gambar diam PNG, JPEG, atau WebP berukuran maksimal 50 MiB dan 40 megapiksel.",
+  "rows": "Baris",
+  "columns": "Kolom",
+  "preview": "Pratinjau potongan",
+  "original": "Ukuran asli",
+  "tile": "Potongan terpilih",
+  "single": "Unduh PNG",
+  "all": "Unduh semua dalam ZIP",
+  "gridError": "Pilih setidaknya dua baris atau dua kolom.",
+  "hint": "Pilih potongan di pratinjau atau daftar. Nomor dan garis kisi tidak ikut diunduh.",
+  "saving": "Menyiapkan unduhan…",
+  "saveError": "Gagal mengekspor gambar. Coba bagi menjadi potongan lebih kecil atau gunakan gambar yang lebih kecil.",
+  "onePixel": "Satu piksel tidak dapat dibagi. Pilih gambar yang lebih besar."
+}

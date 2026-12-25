@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc kéo ảnh chụp hay ảnh màn hình vào đây",
+  "paste": "Dán ảnh",
+  "fallback": "Nhấn Ctrl+V hoặc ⌘V để dán ảnh hoặc chọn một tệp.",
+  "opening": "Đang mở ảnh…",
+  "loadError": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP có dung lượng tối đa 50 MiB và độ phân giải không quá 40 megapixel.",
+  "rows": "Số hàng",
+  "columns": "Số cột",
+  "preview": "Xem trước đường cắt",
+  "original": "Kích thước gốc",
+  "tile": "Phần đã chọn",
+  "single": "Tải PNG",
+  "all": "Tải tất cả dạng ZIP",
+  "gridError": "Chọn ít nhất hai hàng hoặc hai cột.",
+  "hint": "Chọn một phần trong bản xem trước hoặc danh sách. Tệp tải về không chứa số thứ tự và đường lưới.",
+  "saving": "Đang chuẩn bị tải xuống…",
+  "saveError": "Không thể xuất ảnh. Hãy chia thành các phần nhỏ hơn hoặc dùng ảnh nhỏ hơn.",
+  "onePixel": "Không thể chia một điểm ảnh. Hãy chọn ảnh lớn hơn."
+}

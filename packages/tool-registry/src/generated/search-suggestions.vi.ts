@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Công cụ chia nhỏ ảnh",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "Chuyển ảnh thành nghệ thuật ASCII",
     slug: "image-to-ascii-art",
   },

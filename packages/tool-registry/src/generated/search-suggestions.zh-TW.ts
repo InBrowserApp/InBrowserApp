@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片分割工具",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "圖片轉 ASCII 字元畫",
     slug: "image-to-ascii-art",
   },

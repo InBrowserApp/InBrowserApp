@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez ici une photo ou une capture d’écran",
+  "paste": "Coller une image",
+  "fallback": "Utilisez Ctrl+V ou ⌘V pour coller une image ou choisissez un fichier.",
+  "opening": "Ouverture de l’image…",
+  "loadError": "Choisissez une image fixe au format PNG, JPEG ou WebP de 50 Mio et 40 mégapixels maximum.",
+  "rows": "Lignes",
+  "columns": "Colonnes",
+  "preview": "Aperçu du découpage",
+  "original": "Taille d’origine",
+  "tile": "Partie sélectionnée",
+  "single": "Télécharger le PNG",
+  "all": "Tout télécharger en ZIP",
+  "gridError": "Choisissez au moins deux lignes ou deux colonnes.",
+  "hint": "Sélectionnez une partie dans l’aperçu ou la liste. Les numéros et les lignes de la grille ne figurent pas dans les fichiers.",
+  "saving": "Préparation du téléchargement…",
+  "saveError": "Impossible d’exporter l’image. Essayez avec des parties plus petites ou une image de taille réduite.",
+  "onePixel": "Impossible de diviser un seul pixel. Choisissez une image plus grande."
+}

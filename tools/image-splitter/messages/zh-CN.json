@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "也可以把照片或截图拖到这里",
+  "paste": "粘贴图片",
+  "fallback": "按 Ctrl+V 或 ⌘V 粘贴图片，或选择文件。",
+  "opening": "正在打开图片…",
+  "loadError": "请选择不超过 50 MiB 和 4,000 万像素的 PNG、JPEG 或 WebP 静态图片。",
+  "rows": "行数",
+  "columns": "列数",
+  "preview": "分割预览",
+  "original": "原图尺寸",
+  "tile": "已选切片",
+  "single": "下载 PNG",
+  "all": "打包下载 ZIP",
+  "gridError": "请将行数或列数设为 2 或以上。",
+  "hint": "在预览或列表中选择切片。下载的图片不含编号和网格线。",
+  "saving": "正在准备下载…",
+  "saveError": "图片导出失败。请把图片分成更小的切片，或换一张小图。",
+  "onePixel": "单个像素无法分割，请选择更大的图片。"
+}

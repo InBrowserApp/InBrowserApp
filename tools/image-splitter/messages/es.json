@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elige una imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una foto o captura de pantalla",
+  "paste": "Pegar imagen",
+  "fallback": "Pulsa Ctrl+V o ⌘V para pegar una imagen o elige un archivo.",
+  "opening": "Abriendo imagen…",
+  "loadError": "Elige una imagen sin animación en PNG, JPEG o WebP de hasta 50 MiB y 40 megapíxeles.",
+  "rows": "Filas",
+  "columns": "Columnas",
+  "preview": "Vista previa de los cortes",
+  "original": "Tamaño original",
+  "tile": "Parte seleccionada",
+  "single": "Descargar PNG",
+  "all": "Descargar todo en ZIP",
+  "gridError": "Selecciona al menos dos filas o dos columnas.",
+  "hint": "Selecciona una parte en la vista previa o en la lista. Los números y las líneas de la cuadrícula no aparecerán en los archivos.",
+  "saving": "Preparando descarga…",
+  "saveError": "No se pudo exportar la imagen. Prueba con partes más pequeñas o con una imagen de menor tamaño.",
+  "onePixel": "No se puede dividir un solo píxel. Elige una imagen más grande."
+}

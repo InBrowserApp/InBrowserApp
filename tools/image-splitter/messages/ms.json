@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau seret foto atau tangkapan skrin ke sini",
+  "paste": "Tampal imej",
+  "fallback": "Tekan Ctrl+V atau ⌘V untuk menampal imej atau pilih fail.",
+  "opening": "Membuka imej…",
+  "loadError": "Pilih imej pegun PNG, JPEG atau WebP bersaiz maksimum 50 MiB dan beresolusi sehingga 40 megapiksel.",
+  "rows": "Baris",
+  "columns": "Lajur",
+  "preview": "Pratonton pembahagian",
+  "original": "Saiz asal",
+  "tile": "Bahagian dipilih",
+  "single": "Muat turun PNG",
+  "all": "Muat turun semua dalam ZIP",
+  "gridError": "Pilih sekurang-kurangnya dua baris atau dua lajur.",
+  "hint": "Pilih satu bahagian dalam pratonton atau senarai. Nombor dan garisan grid tidak disertakan dalam fail.",
+  "saving": "Menyediakan muat turun…",
+  "saveError": "Imej gagal dieksport. Cuba bahagikan imej kepada bahagian yang lebih kecil atau pilih imej yang lebih kecil.",
+  "onePixel": "Satu piksel tidak boleh dibahagikan. Pilih imej yang lebih besar."
+}

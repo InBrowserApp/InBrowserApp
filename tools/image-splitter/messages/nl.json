@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Afbeelding vervangen",
+  "dropHint": "of sleep hier een foto of schermafbeelding naartoe",
+  "paste": "Afbeelding plakken",
+  "fallback": "Plak een afbeelding met Ctrl+V of ⌘V of kies een bestand.",
+  "opening": "Afbeelding openen…",
+  "loadError": "Kies een stilstaande PNG-, JPEG- of WebP-afbeelding van maximaal 50 MiB en 40 megapixels.",
+  "rows": "Rijen",
+  "columns": "Kolommen",
+  "preview": "Voorbeeld van de verdeling",
+  "original": "Origineel formaat",
+  "tile": "Geselecteerd deel",
+  "single": "PNG downloaden",
+  "all": "Alles als ZIP downloaden",
+  "gridError": "Kies minstens twee rijen of twee kolommen.",
+  "hint": "Kies een deel in het voorbeeld of de lijst. De nummers en rasterlijnen komen niet in de bestanden te staan.",
+  "saving": "Download voorbereiden…",
+  "saveError": "Exporteren is mislukt. Probeer kleinere delen of een kleinere afbeelding.",
+  "onePixel": "Eén pixel kun je niet splitsen. Kies een grotere afbeelding."
+}

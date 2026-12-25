@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Dividir imagem em partes",
+    slug: "image-splitter",
+  },
+  {
+    category: "image",
     name: "Conversor de imagem para arte ASCII",
     slug: "image-to-ascii-art",
   },
