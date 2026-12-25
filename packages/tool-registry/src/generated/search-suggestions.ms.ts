@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Kalkulator Kadar Bit Video",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "Mampatkan Video",
     slug: "video-compressor",
   },

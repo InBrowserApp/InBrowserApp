@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Máy tính bitrate video",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "Nén video",
     slug: "video-compressor",
   },

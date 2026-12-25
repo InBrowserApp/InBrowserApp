@@ -1332,6 +1332,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "verify-pdf-signatures": () => import("@tool/verify-pdf-signatures/page"),
   "video-audio-editor": () => import("@tool/video-audio-editor/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
+  "video-bitrate-calculator": () =>
+    import("@tool/video-bitrate-calculator/page"),
   "video-compressor": () => import("@tool/video-compressor/page"),
   "video-contact-sheet": () => import("@tool/video-contact-sheet/page"),
   "video-cropper": () => import("@tool/video-cropper/page"),

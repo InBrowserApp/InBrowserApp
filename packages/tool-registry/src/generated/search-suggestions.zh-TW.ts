@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "影片位元率計算機",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "影片壓縮",
     slug: "video-compressor",
   },

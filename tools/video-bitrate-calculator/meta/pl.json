@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator przepływności wideo",
+  "description": "Oblicz średnią przepływność wideo dla docelowego rozmiaru pliku lub oszacuj rozmiar nagrania na podstawie czasu i przepływności, uwzględniając dźwięk."
+}

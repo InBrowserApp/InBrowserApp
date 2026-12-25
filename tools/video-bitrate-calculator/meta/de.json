@@ -1,0 +1,4 @@
+{
+  "name": "Video-Bitrate berechnen",
+  "description": "Berechne die durchschnittliche Video-Bitrate für eine Zieldateigröße oder schätze die Aufnahmegröße aus Dauer und Bitrate einschließlich Audio."
+}

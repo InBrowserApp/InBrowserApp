@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Calculateur de débit vidéo",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "Compresser une vidéo",
     slug: "video-compressor",
   },

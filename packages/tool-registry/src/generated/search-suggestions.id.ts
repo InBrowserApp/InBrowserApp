@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Kalkulator Bitrate Video",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "Kompres Video",
     slug: "video-compressor",
   },

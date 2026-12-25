@@ -139207,6 +139207,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-bitrate-calculator",
+    category: "video",
+    icon: "film",
+    tags: [
+      "bitrate",
+      "video file size",
+      "bit rate",
+      "kbps",
+      "Mbps",
+      "target size",
+      "recording storage",
+      "encoding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل بت الفيديو",
+        description:
+          "احسب متوسط معدل بت الفيديو لحجم ملف مستهدف أو قدّر حجم التسجيل من المدة ومعدل البت، مع احتساب الصوت.",
+      },
+      de: {
+        name: "Video-Bitrate berechnen",
+        description:
+          "Berechne die durchschnittliche Video-Bitrate für eine Zieldateigröße oder schätze die Aufnahmegröße aus Dauer und Bitrate einschließlich Audio.",
+      },
+      en: {
+        name: "Video Bitrate Calculator",
+        description:
+          "Find the average video bitrate for a target file size or estimate recording size from duration and bitrate. Include audio and compare kbps with Mbps.",
+      },
+      es: {
+        name: "Calculadora de bitrate de video",
+        description:
+          "Calcula el bitrate medio de video para un tamaño objetivo o estima el tamaño de grabación según duración y bitrate, incluido el audio.",
+      },
+      fr: {
+        name: "Calculateur de débit vidéo",
+        description:
+          "Calculez le débit vidéo moyen correspondant à une taille cible ou estimez la taille d’un enregistrement selon sa durée et son débit audio et vidéo.",
+      },
+      he: {
+        name: "מחשבון קצב סיביות לווידאו",
+        description:
+          "חשבו קצב סיביות ממוצע לווידאו לפי גודל קובץ יעד או העריכו גודל הקלטה לפי משך וקצב סיביות, כולל שמע.",
+      },
+      hi: {
+        name: "वीडियो बिटरेट कैलकुलेटर",
+        description:
+          "लक्षित फ़ाइल आकार के लिए औसत वीडियो बिटरेट निकालें या अवधि और बिटरेट से रिकॉर्डिंग का आकार अनुमानित करें। ऑडियो शामिल करें और kbps व Mbps की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Bitrate Video",
+        description:
+          "Hitung bitrate video rata-rata untuk ukuran file target atau perkirakan ukuran rekaman dari durasi dan bitrate, termasuk audio.",
+      },
+      it: {
+        name: "Calcolatore bitrate video",
+        description:
+          "Calcola il bitrate video medio per una dimensione desiderata o stima la dimensione della registrazione da durata e bitrate, audio incluso.",
+      },
+      ja: {
+        name: "動画ビットレート計算ツール",
+        description:
+          "目標ファイルサイズに合う平均動画ビットレートや、長さとビットレートから録画サイズを推定します。音声を含め、kbps と Mbps を比較できます。",
+      },
+      ko: {
+        name: "동영상 비트 전송률 계산기",
+        description:
+          "목표 파일 크기에 맞는 평균 동영상 비트 전송률을 구하거나 길이와 비트 전송률로 녹화 크기를 추정합니다. 오디오를 포함하고 kbps와 Mbps를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Bit Video",
+        description:
+          "Cari kadar bit video purata untuk saiz fail sasaran atau anggarkan saiz rakaman daripada tempoh dan kadar bit, termasuk audio.",
+      },
+      nl: {
+        name: "Videobitrate berekenen",
+        description:
+          "Bereken de gemiddelde videobitrate voor een doelbestandsgrootte of schat de opnamegrootte uit duur en bitrate, inclusief audio.",
+      },
+      no: {
+        name: "Videobitrate-kalkulator",
+        description:
+          "Beregn gjennomsnittlig videobitrate for en ønsket filstørrelse eller anslå opptaksstørrelse fra varighet og bitrate, inkludert lyd.",
+      },
+      pl: {
+        name: "Kalkulator przepływności wideo",
+        description:
+          "Oblicz średnią przepływność wideo dla docelowego rozmiaru pliku lub oszacuj rozmiar nagrania na podstawie czasu i przepływności, uwzględniając dźwięk.",
+      },
+      pt: {
+        name: "Calculadora de bitrate de vídeo",
+        description:
+          "Calcule o bitrate médio de vídeo para um tamanho alvo ou estime o tamanho da gravação pela duração e pelo bitrate, incluindo áudio.",
+      },
+      ru: {
+        name: "Калькулятор битрейта видео",
+        description:
+          "Рассчитайте средний битрейт видео для заданного размера файла или оцените размер записи по длительности и битрейту с учётом звука.",
+      },
+      sv: {
+        name: "Beräkna bithastighet för video",
+        description:
+          "Beräkna genomsnittlig videobithastighet för en målfilstorlek eller uppskatta inspelningens storlek utifrån längd och bithastighet, inklusive ljud.",
+      },
+      th: {
+        name: "เครื่องคำนวณบิตเรตวิดีโอ",
+        description:
+          "หาบิตเรตวิดีโอเฉลี่ยสำหรับขนาดไฟล์เป้าหมาย หรือประมาณขนาดการบันทึกจากระยะเวลาและบิตเรต รวมเสียงและเปรียบเทียบ kbps กับ Mbps",
+      },
+      tr: {
+        name: "Video Bit Hızı Hesaplayıcı",
+        description:
+          "Hedef dosya boyutu için ortalama video bit hızını bulun veya süre ve bit hızından kayıt boyutunu ses dahil tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính bitrate video",
+        description:
+          "Tìm bitrate video trung bình phù hợp với kích thước tệp mục tiêu hoặc ước tính kích thước từ thời lượng và bitrate. Tính cả âm thanh và so sánh kbps với Mbps.",
+      },
+      "zh-CN": {
+        name: "视频码率计算器",
+        description:
+          "根据目标文件大小计算平均视频码率，或根据时长和码率估算录制文件大小。可计入音频并比较 kbps 和 Mbps。",
+      },
+      "zh-TW": {
+        name: "影片位元率計算機",
+        description:
+          "依目標檔案大小計算平均影片位元率，或依長度和位元率估算錄影大小。可計入音訊並比較 kbps 和 Mbps。",
+      },
+    },
+  },
+  {
     slug: "video-compressor",
     category: "video",
     icon: "minimize-2",

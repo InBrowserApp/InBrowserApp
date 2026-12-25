@@ -98718,6 +98718,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-bitrate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "de",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "en",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "es",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "he",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "id",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "it",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "no",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "th",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-bitrate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "video-compressor",
     language: "ar",
   },

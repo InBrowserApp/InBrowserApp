@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Kalkulator przepływności wideo",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "Kompresja wideo",
     slug: "video-compressor",
   },

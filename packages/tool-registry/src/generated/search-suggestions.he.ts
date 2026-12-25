@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "מחשבון קצב סיביות לווידאו",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "דחיסת וידאו",
     slug: "video-compressor",
   },

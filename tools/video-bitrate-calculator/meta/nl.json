@@ -1,0 +1,4 @@
+{
+  "name": "Videobitrate berekenen",
+  "description": "Bereken de gemiddelde videobitrate voor een doelbestandsgrootte of schat de opnamegrootte uit duur en bitrate, inclusief audio."
+}

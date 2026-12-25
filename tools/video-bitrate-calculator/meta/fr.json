@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de débit vidéo",
+  "description": "Calculez le débit vidéo moyen correspondant à une taille cible ou estimez la taille d’un enregistrement selon sa durée et son débit audio et vidéo."
+}

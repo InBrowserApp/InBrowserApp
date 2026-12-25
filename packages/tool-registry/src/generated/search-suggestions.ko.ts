@@ -5369,6 +5369,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 비트 전송률 계산기",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "동영상 압축",
     slug: "video-compressor",
   },

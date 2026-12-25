@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính bitrate video",
+  "description": "Tìm bitrate video trung bình phù hợp với kích thước tệp mục tiêu hoặc ước tính kích thước từ thời lượng và bitrate. Tính cả âm thanh và so sánh kbps với Mbps."
+}
