@@ -3879,6 +3879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Wyodrębnianie linków PDF",
+    slug: "pdf-link-extractor",
+  },
+  {
+    category: "pdf",
     name: "Scalanie PDF",
     slug: "pdf-merger",
   },

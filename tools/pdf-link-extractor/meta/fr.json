@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les liens PDF",
+  "description": "Extrayez les liens web cliquables d’un PDF avec leurs pages. Recherchez les destinations, copiez les URL uniques ou téléchargez un CSV localement sans ouvrir les liens."
+}

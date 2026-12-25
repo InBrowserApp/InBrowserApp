@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 PDF",
+  "changeFile": "更換 PDF",
+  "dropHint": "或將 PDF 拖放至此",
+  "privacy": "PDF 保留在此裝置上。",
+  "hint": "最大 64 MiB。讀取嵌入的 HTTP 和 HTTPS 連結，不造訪它們。",
+  "busy": "正在讀取連結…",
+  "cancel": "取消",
+  "limit": "PDF 最大 64 MiB，最多 2,000 頁、10,000 個網頁連結及其 URL 共 200 萬個字元。",
+  "locked": "此 PDF 需要密碼，請開啟未鎖定的副本。",
+  "failed": "無法讀取連結，請嘗試其他 PDF。",
+  "empty": "找不到嵌入的網頁連結。印在頁面上的 URL 可能只是純文字。",
+  "search": "搜尋 URL",
+  "count": "不重複的 URL",
+  "pages": "PDF 頁碼",
+  "none": "沒有相符的 URL。",
+  "more": "顯示更多",
+  "copy": "複製 URL 清單",
+  "copyOne": "複製 URL",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 CSV"
+}

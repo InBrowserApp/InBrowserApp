@@ -1,0 +1,23 @@
+{
+  "chooseFile": "PDF auswählen",
+  "changeFile": "PDF ändern",
+  "dropHint": "oder PDF hier ablegen",
+  "privacy": "Dein PDF bleibt auf diesem Gerät.",
+  "hint": "Bis zu 64 MiB. Liest eingebettete HTTP- und HTTPS-Links, ohne sie aufzurufen.",
+  "busy": "Links werden gelesen…",
+  "cancel": "Abbrechen",
+  "limit": "Verwende ein PDF bis 64 MiB mit höchstens 2.000 Seiten, 10.000 Weblinks und 2 Millionen Zeichen in deren URLs.",
+  "locked": "Dieses PDF benötigt ein Passwort. Öffne eine entsperrte Kopie.",
+  "failed": "Links konnten nicht gelesen werden. Versuche ein anderes PDF.",
+  "empty": "Keine eingebetteten Weblinks gefunden. Eine gedruckte URL kann reiner Text sein.",
+  "search": "URLs suchen",
+  "count": "Eindeutige URLs",
+  "pages": "PDF-Seiten",
+  "none": "Keine passenden URLs.",
+  "more": "Mehr anzeigen",
+  "copy": "URLs kopieren",
+  "copyOne": "URL kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "CSV herunterladen"
+}

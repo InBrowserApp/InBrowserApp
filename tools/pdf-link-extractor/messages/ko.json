@@ -1,0 +1,23 @@
+{
+  "chooseFile": "PDF 선택",
+  "changeFile": "PDF 변경",
+  "dropHint": "또는 여기에 PDF를 놓으세요",
+  "privacy": "PDF는 이 기기에 남습니다.",
+  "hint": "최대 64 MiB. 내장된 HTTP 및 HTTPS 링크를 방문하지 않고 읽습니다.",
+  "busy": "링크 읽는 중…",
+  "cancel": "취소",
+  "limit": "PDF는 최대 64 MiB, 2,000페이지, 웹 링크 10,000개 및 URL 총 200만 자까지입니다.",
+  "locked": "이 PDF에는 비밀번호가 필요합니다. 잠금이 해제된 사본을 여세요.",
+  "failed": "링크를 읽을 수 없습니다. 다른 PDF를 사용하세요.",
+  "empty": "내장된 웹 링크가 없습니다. 인쇄된 URL은 일반 텍스트일 수 있습니다.",
+  "search": "URL 검색",
+  "count": "고유 URL",
+  "pages": "PDF 페이지",
+  "none": "일치하는 URL이 없습니다.",
+  "more": "더 보기",
+  "copy": "URL 목록 복사",
+  "copyOne": "URL 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "CSV 다운로드"
+}

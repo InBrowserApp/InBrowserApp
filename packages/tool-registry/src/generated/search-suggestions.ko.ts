@@ -3879,6 +3879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 링크 추출기",
+    slug: "pdf-link-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF 병합",
     slug: "pdf-merger",
   },

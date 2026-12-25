@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg PDF",
+  "changeFile": "Bytt PDF",
+  "dropHint": "eller slipp en PDF her",
+  "privacy": "PDF-filen blir på denne enheten.",
+  "hint": "Opptil 64 MiB. Leser innebygde HTTP- og HTTPS-lenker uten å besøke dem.",
+  "busy": "Leser lenker…",
+  "cancel": "Avbryt",
+  "limit": "Bruk en PDF på opptil 64 MiB med høyst 2 000 sider, 10 000 nettlenker og 2 millioner tegn i URL-ene.",
+  "locked": "PDF-filen krever passord. Åpne en ulåst kopi.",
+  "failed": "Kunne ikke lese lenkene. Prøv en annen PDF.",
+  "empty": "Ingen innebygde nettlenker funnet. En trykt URL kan være ren tekst.",
+  "search": "Søk i URL-er",
+  "count": "Unike URL-er",
+  "pages": "PDF-sider",
+  "none": "Ingen samsvarende URL-er.",
+  "more": "Vis mer",
+  "copy": "Kopier URL-er",
+  "copyOne": "Kopier URL",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned CSV"
+}

@@ -71302,6 +71302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-link-extractor",
+    language: "ar",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "de",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "en",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "es",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "fr",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "he",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "hi",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "id",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "it",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "ja",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "ko",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "ms",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "nl",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "no",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "pl",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "pt",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "ru",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "sv",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "th",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "tr",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "vi",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-link-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-merger",
     language: "ar",
   },

@@ -960,6 +960,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-form-to-excel": () => import("@tool/pdf-form-to-excel/page"),
   "pdf-image-extractor": () => import("@tool/pdf-image-extractor/page"),
   "pdf-info-viewer": () => import("@tool/pdf-info-viewer/page"),
+  "pdf-link-extractor": () => import("@tool/pdf-link-extractor/page"),
   "pdf-merger": () => import("@tool/pdf-merger/page"),
   "pdf-metadata-remover": () => import("@tool/pdf-metadata-remover/page"),
   "pdf-ocr": () => import("@tool/pdf-ocr/page"),

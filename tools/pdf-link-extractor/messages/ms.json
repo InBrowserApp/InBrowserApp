@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih PDF",
+  "changeFile": "Tukar PDF",
+  "dropHint": "atau lepaskan PDF di sini",
+  "privacy": "PDF kekal pada peranti ini.",
+  "hint": "Sehingga 64 MiB. Membaca pautan HTTP dan HTTPS terbenam tanpa melawatinya.",
+  "busy": "Membaca pautan…",
+  "cancel": "Batal",
+  "limit": "Gunakan PDF sehingga 64 MiB dengan maksimum 2,000 halaman, 10,000 pautan web dan 2 juta aksara dalam URLnya.",
+  "locked": "PDF ini memerlukan kata laluan. Buka salinan yang tidak dikunci.",
+  "failed": "Pautan tidak dapat dibaca. Cuba PDF lain.",
+  "empty": "Tiada pautan web terbenam ditemui. URL bercetak mungkin teks biasa.",
+  "search": "Cari URL",
+  "count": "URL unik",
+  "pages": "Halaman PDF",
+  "none": "Tiada URL sepadan.",
+  "more": "Tunjuk lagi",
+  "copy": "Salin URL",
+  "copyOne": "Salin URL",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun CSV"
+}

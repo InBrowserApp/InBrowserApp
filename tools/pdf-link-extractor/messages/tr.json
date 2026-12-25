@@ -1,0 +1,23 @@
+{
+  "chooseFile": "PDF seç",
+  "changeFile": "PDF değiştir",
+  "dropHint": "veya buraya PDF bırakın",
+  "privacy": "PDF dosyanız bu cihazda kalır.",
+  "hint": "En fazla 64 MiB. Gömülü HTTP ve HTTPS bağlantılarını ziyaret etmeden okur.",
+  "busy": "Bağlantılar okunuyor…",
+  "cancel": "İptal",
+  "limit": "En fazla 64 MiB, 2.000 sayfa, 10.000 web bağlantısı ve URL’lerinde 2 milyon karakter içeren bir PDF kullanın.",
+  "locked": "Bu PDF parola gerektiriyor. Kilidi açılmış bir kopya açın.",
+  "failed": "Bağlantılar okunamadı. Başka bir PDF deneyin.",
+  "empty": "Gömülü web bağlantısı bulunamadı. Yazılı bir URL düz metin olabilir.",
+  "search": "URL ara",
+  "count": "Benzersiz URL’ler",
+  "pages": "PDF sayfaları",
+  "none": "Eşleşen URL yok.",
+  "more": "Daha fazla göster",
+  "copy": "URL’leri kopyala",
+  "copyOne": "URL’yi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "download": "CSV indir"
+}

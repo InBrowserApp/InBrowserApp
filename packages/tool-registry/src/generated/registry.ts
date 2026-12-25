@@ -103306,6 +103306,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-viewer"],
   },
   {
+    slug: "pdf-link-extractor",
+    category: "pdf",
+    icon: "link-2",
+    tags: [
+      "extract links from PDF",
+      "PDF hyperlinks",
+      "PDF URLs",
+      "external links",
+      "link destinations",
+      "links to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج روابط PDF",
+        description:
+          "استخرج روابط الويب القابلة للنقر من PDF مع أرقام الصفحات. ابحث وانسخ العناوين الفريدة أو نزّل CSV دون فتح الروابط.",
+      },
+      de: {
+        name: "PDF-Links extrahieren",
+        description:
+          "Extrahiere anklickbare Weblinks aus einem PDF mit Seitenzahlen. Suche, kopiere eindeutige URLs oder lade CSV herunter, ohne Links zu öffnen.",
+      },
+      en: {
+        name: "PDF Link Extractor",
+        description:
+          "Extract clickable web links from a PDF with page numbers. Search destinations, copy unique URLs or download a CSV locally without opening the links.",
+      },
+      es: {
+        name: "Extraer enlaces de PDF",
+        description:
+          "Extrae enlaces web pulsables de un PDF con números de página. Busca destinos, copia URL únicas o descarga un CSV localmente sin abrir los enlaces.",
+      },
+      fr: {
+        name: "Extraire les liens PDF",
+        description:
+          "Extrayez les liens web cliquables d’un PDF avec leurs pages. Recherchez les destinations, copiez les URL uniques ou téléchargez un CSV localement sans ouvrir les liens.",
+      },
+      he: {
+        name: "חילוץ קישורים מ־PDF",
+        description:
+          "חלצו קישורי רשת לחיצים מ־PDF עם מספרי עמודים. חפשו, העתיקו כתובות ייחודיות או הורידו CSV בלי לפתוח קישורים.",
+      },
+      hi: {
+        name: "PDF लिंक एक्सट्रैक्टर",
+        description:
+          "PDF से क्लिक करने योग्य वेब लिंक पृष्ठ संख्या सहित निकालें। लिंक खोले बिना खोजें, अद्वितीय URL कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Tautan PDF",
+        description:
+          "Ekstrak tautan web yang dapat diklik dari PDF beserta nomor halaman. Cari tujuan, salin URL unik, atau unduh CSV tanpa membuka tautan.",
+      },
+      it: {
+        name: "Estrarre link PDF",
+        description:
+          "Estrai link web cliccabili da un PDF con i numeri di pagina. Cerca destinazioni, copia URL unici o scarica un CSV localmente senza aprire i link.",
+      },
+      ja: {
+        name: "PDFリンク抽出ツール",
+        description:
+          "PDF内のクリック可能なウェブリンクをページ番号付きで抽出。リンクを開かずに検索し、重複のないURLのコピーやCSV出力ができます。",
+      },
+      ko: {
+        name: "PDF 링크 추출기",
+        description:
+          "PDF에서 클릭 가능한 웹 링크를 페이지 번호와 함께 추출합니다. 링크를 열지 않고 기기에서 검색하거나 중복 없는 URL을 복사하고 CSV로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Pautan PDF",
+        description:
+          "Ekstrak pautan web yang boleh diklik daripada PDF bersama nombor halaman. Cari destinasi, salin URL unik atau muat turun CSV tanpa membuka pautan.",
+      },
+      nl: {
+        name: "PDF-links extraheren",
+        description:
+          "Haal klikbare weblinks met paginanummers uit een PDF. Zoek, kopieer unieke URL’s of download een CSV zonder links te openen.",
+      },
+      no: {
+        name: "Hent lenker fra PDF",
+        description:
+          "Hent klikkbare nettlenker med sidetall fra en PDF. Søk, kopier unike URL-er eller last ned CSV uten å åpne lenkene.",
+      },
+      pl: {
+        name: "Wyodrębnianie linków PDF",
+        description:
+          "Wyodrębnij klikalne linki internetowe z PDF z numerami stron. Szukaj, kopiuj unikalne adresy URL lub pobierz CSV bez otwierania linków.",
+      },
+      pt: {
+        name: "Extrair links de PDF",
+        description:
+          "Extraia links clicáveis de um PDF com números de página. Pesquise destinos, copie URLs únicos ou baixe um CSV localmente sem abrir os links.",
+      },
+      ru: {
+        name: "Извлечение ссылок PDF",
+        description:
+          "Извлекайте кликабельные веб-ссылки из PDF с номерами страниц. Ищите, копируйте уникальные URL или скачивайте CSV, не открывая ссылки.",
+      },
+      sv: {
+        name: "Extrahera länkar ur PDF",
+        description:
+          "Extrahera klickbara webblänkar med sidnummer ur en PDF. Sök, kopiera unika URL:er eller ladda ner CSV utan att öppna länkarna.",
+      },
+      th: {
+        name: "เครื่องมือดึงลิงก์ PDF",
+        description:
+          "ดึงลิงก์เว็บที่คลิกได้จาก PDF พร้อมเลขหน้า ค้นหาปลายทาง คัดลอก URL ที่ไม่ซ้ำ หรือดาวน์โหลด CSV ในเครื่องโดยไม่เปิดลิงก์",
+      },
+      tr: {
+        name: "PDF Bağlantı Çıkarıcı",
+        description:
+          "PDF’deki tıklanabilir web bağlantılarını sayfa numaralarıyla çıkarın. Bağlantıları açmadan hedefleri arayın, benzersiz URL’leri kopyalayın veya yerel CSV indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất liên kết PDF",
+        description:
+          "Trích xuất liên kết web có thể nhấp trong PDF kèm số trang. Tìm đích đến, sao chép URL duy nhất hoặc tải CSV trên thiết bị mà không mở liên kết.",
+      },
+      "zh-CN": {
+        name: "PDF 链接提取器",
+        description:
+          "从 PDF 中提取可点击的网页链接及页码。无需打开链接，即可在本地搜索目标地址、复制不重复的 URL 或下载 CSV。",
+      },
+      "zh-TW": {
+        name: "PDF 連結擷取器",
+        description:
+          "從 PDF 擷取可點選的網頁連結及頁碼。無須開啟連結，即可在本機搜尋目的網址、複製不重複的 URL 或下載 CSV。",
+      },
+    },
+    relatedGroups: ["pdf-content-extraction", "urls"],
+    relatedTools: [
+      "pdf-text-extractor",
+      "url-extractor",
+      "html-link-extractor",
+      "pdf-viewer",
+    ],
+  },
+  {
     slug: "pdf-merger",
     category: "pdf",
     icon: "file-text",
@@ -258252,6 +258389,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-inspection"],
     relatedTools: ["pdf-viewer"],
+  },
+  "pdf-link-extractor": {
+    slug: "pdf-link-extractor",
+    category: "pdf",
+    icon: "link-2",
+    tags: [
+      "extract links from PDF",
+      "PDF hyperlinks",
+      "PDF URLs",
+      "external links",
+      "link destinations",
+      "links to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج روابط PDF",
+        description:
+          "استخرج روابط الويب القابلة للنقر من PDF مع أرقام الصفحات. ابحث وانسخ العناوين الفريدة أو نزّل CSV دون فتح الروابط.",
+      },
+      de: {
+        name: "PDF-Links extrahieren",
+        description:
+          "Extrahiere anklickbare Weblinks aus einem PDF mit Seitenzahlen. Suche, kopiere eindeutige URLs oder lade CSV herunter, ohne Links zu öffnen.",
+      },
+      en: {
+        name: "PDF Link Extractor",
+        description:
+          "Extract clickable web links from a PDF with page numbers. Search destinations, copy unique URLs or download a CSV locally without opening the links.",
+      },
+      es: {
+        name: "Extraer enlaces de PDF",
+        description:
+          "Extrae enlaces web pulsables de un PDF con números de página. Busca destinos, copia URL únicas o descarga un CSV localmente sin abrir los enlaces.",
+      },
+      fr: {
+        name: "Extraire les liens PDF",
+        description:
+          "Extrayez les liens web cliquables d’un PDF avec leurs pages. Recherchez les destinations, copiez les URL uniques ou téléchargez un CSV localement sans ouvrir les liens.",
+      },
+      he: {
+        name: "חילוץ קישורים מ־PDF",
+        description:
+          "חלצו קישורי רשת לחיצים מ־PDF עם מספרי עמודים. חפשו, העתיקו כתובות ייחודיות או הורידו CSV בלי לפתוח קישורים.",
+      },
+      hi: {
+        name: "PDF लिंक एक्सट्रैक्टर",
+        description:
+          "PDF से क्लिक करने योग्य वेब लिंक पृष्ठ संख्या सहित निकालें। लिंक खोले बिना खोजें, अद्वितीय URL कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Tautan PDF",
+        description:
+          "Ekstrak tautan web yang dapat diklik dari PDF beserta nomor halaman. Cari tujuan, salin URL unik, atau unduh CSV tanpa membuka tautan.",
+      },
+      it: {
+        name: "Estrarre link PDF",
+        description:
+          "Estrai link web cliccabili da un PDF con i numeri di pagina. Cerca destinazioni, copia URL unici o scarica un CSV localmente senza aprire i link.",
+      },
+      ja: {
+        name: "PDFリンク抽出ツール",
+        description:
+          "PDF内のクリック可能なウェブリンクをページ番号付きで抽出。リンクを開かずに検索し、重複のないURLのコピーやCSV出力ができます。",
+      },
+      ko: {
+        name: "PDF 링크 추출기",
+        description:
+          "PDF에서 클릭 가능한 웹 링크를 페이지 번호와 함께 추출합니다. 링크를 열지 않고 기기에서 검색하거나 중복 없는 URL을 복사하고 CSV로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Pautan PDF",
+        description:
+          "Ekstrak pautan web yang boleh diklik daripada PDF bersama nombor halaman. Cari destinasi, salin URL unik atau muat turun CSV tanpa membuka pautan.",
+      },
+      nl: {
+        name: "PDF-links extraheren",
+        description:
+          "Haal klikbare weblinks met paginanummers uit een PDF. Zoek, kopieer unieke URL’s of download een CSV zonder links te openen.",
+      },
+      no: {
+        name: "Hent lenker fra PDF",
+        description:
+          "Hent klikkbare nettlenker med sidetall fra en PDF. Søk, kopier unike URL-er eller last ned CSV uten å åpne lenkene.",
+      },
+      pl: {
+        name: "Wyodrębnianie linków PDF",
+        description:
+          "Wyodrębnij klikalne linki internetowe z PDF z numerami stron. Szukaj, kopiuj unikalne adresy URL lub pobierz CSV bez otwierania linków.",
+      },
+      pt: {
+        name: "Extrair links de PDF",
+        description:
+          "Extraia links clicáveis de um PDF com números de página. Pesquise destinos, copie URLs únicos ou baixe um CSV localmente sem abrir os links.",
+      },
+      ru: {
+        name: "Извлечение ссылок PDF",
+        description:
+          "Извлекайте кликабельные веб-ссылки из PDF с номерами страниц. Ищите, копируйте уникальные URL или скачивайте CSV, не открывая ссылки.",
+      },
+      sv: {
+        name: "Extrahera länkar ur PDF",
+        description:
+          "Extrahera klickbara webblänkar med sidnummer ur en PDF. Sök, kopiera unika URL:er eller ladda ner CSV utan att öppna länkarna.",
+      },
+      th: {
+        name: "เครื่องมือดึงลิงก์ PDF",
+        description:
+          "ดึงลิงก์เว็บที่คลิกได้จาก PDF พร้อมเลขหน้า ค้นหาปลายทาง คัดลอก URL ที่ไม่ซ้ำ หรือดาวน์โหลด CSV ในเครื่องโดยไม่เปิดลิงก์",
+      },
+      tr: {
+        name: "PDF Bağlantı Çıkarıcı",
+        description:
+          "PDF’deki tıklanabilir web bağlantılarını sayfa numaralarıyla çıkarın. Bağlantıları açmadan hedefleri arayın, benzersiz URL’leri kopyalayın veya yerel CSV indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất liên kết PDF",
+        description:
+          "Trích xuất liên kết web có thể nhấp trong PDF kèm số trang. Tìm đích đến, sao chép URL duy nhất hoặc tải CSV trên thiết bị mà không mở liên kết.",
+      },
+      "zh-CN": {
+        name: "PDF 链接提取器",
+        description:
+          "从 PDF 中提取可点击的网页链接及页码。无需打开链接，即可在本地搜索目标地址、复制不重复的 URL 或下载 CSV。",
+      },
+      "zh-TW": {
+        name: "PDF 連結擷取器",
+        description:
+          "從 PDF 擷取可點選的網頁連結及頁碼。無須開啟連結，即可在本機搜尋目的網址、複製不重複的 URL 或下載 CSV。",
+      },
+    },
+    relatedGroups: ["pdf-content-extraction", "urls"],
+    relatedTools: [
+      "pdf-text-extractor",
+      "url-extractor",
+      "html-link-extractor",
+      "pdf-viewer",
+    ],
   },
   "pdf-merger": {
     slug: "pdf-merger",

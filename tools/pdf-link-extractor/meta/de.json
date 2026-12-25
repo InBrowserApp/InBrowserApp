@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Links extrahieren",
+  "description": "Extrahiere anklickbare Weblinks aus einem PDF mit Seitenzahlen. Suche, kopiere eindeutige URLs oder lade CSV herunter, ohne Links zu öffnen."
+}
