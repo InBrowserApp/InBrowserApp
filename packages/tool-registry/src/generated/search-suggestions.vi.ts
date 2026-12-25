@@ -2849,6 +2849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Chuyển JSON thành Pydantic",
+    slug: "json-to-pydantic",
+  },
+  {
+    category: "json",
     name: "Trình chuyển JSON → TOML",
     slug: "json-to-toml-converter",
   },

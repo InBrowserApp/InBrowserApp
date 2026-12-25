@@ -2849,6 +2849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONからPydanticモデルを生成",
+    slug: "json-to-pydantic",
+  },
+  {
+    category: "json",
     name: "JSON → TOML 変換",
     slug: "json-to-toml-converter",
   },

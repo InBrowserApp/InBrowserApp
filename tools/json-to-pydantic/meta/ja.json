@@ -1,0 +1,4 @@
+{
+  "name": "JSONからPydanticモデルを生成",
+  "description": "JSONからPythonとFastAPI用のPydantic v2モデルを生成。ネストした型、欠けたフィールド、エイリアスをローカルで推論し、コードをコピーまたはPythonファイルとして保存できます。"
+}

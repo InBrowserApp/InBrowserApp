@@ -1,0 +1,4 @@
+{
+  "name": "JSON til Pydantic",
+  "description": "Generer Pydantic v2-modeller fra JSON for Python og FastAPI. Utled nestede typer, manglende felt og aliaser lokalt."
+}

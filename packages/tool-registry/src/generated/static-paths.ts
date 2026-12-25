@@ -52350,6 +52350,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-pydantic",
+    language: "ar",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "de",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "en",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "es",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "fr",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "he",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "hi",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "id",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "it",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "ja",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "ko",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "ms",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "nl",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "no",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "pl",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "pt",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "ru",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "sv",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "th",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "tr",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "vi",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-pydantic",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-toml-converter",
     language: "ar",
   },

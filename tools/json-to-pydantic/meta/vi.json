@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON thành Pydantic",
+  "description": "Tạo mô hình Pydantic v2 từ JSON cho Python và FastAPI. Suy luận kiểu lồng nhau, trường thiếu và bí danh trên thiết bị, rồi sao chép mã hoặc tải tệp Python."
+}

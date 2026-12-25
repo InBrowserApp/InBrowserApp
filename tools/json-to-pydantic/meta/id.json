@@ -1,0 +1,4 @@
+{
+  "name": "JSON ke Pydantic",
+  "description": "Buat model Pydantic v2 dari JSON untuk Python dan FastAPI. Simpulkan tipe bertingkat, bidang hilang, dan alias secara lokal."
+}

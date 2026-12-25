@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Pydantic’e",
+  "description": "Python ve FastAPI için JSON’dan Pydantic v2 modelleri oluşturun. İç içe türleri, eksik alanları ve takma adları yerel çıkarın. Kodu kopyalayın veya Python dosyası indirin."
+}

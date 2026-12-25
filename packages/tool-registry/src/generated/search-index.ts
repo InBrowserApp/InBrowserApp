@@ -73801,6 +73801,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-pydantic",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Pydantic",
+      "Pydantic model generator",
+      "JSON to Python",
+      "BaseModel",
+      "FastAPI",
+      "Python types",
+      "Pydantic v2",
+      "RootModel",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى Pydantic",
+        description:
+          "أنشئ نماذج Pydantic v2 لـ Python وFastAPI من JSON. استنتج الأنواع والحقول الناقصة والأسماء المستعارة محليًا.",
+      },
+      de: {
+        name: "JSON zu Pydantic",
+        description:
+          "Erzeuge Pydantic-v2-Modelle aus JSON für Python und FastAPI. Leite verschachtelte Typen, fehlende Felder und Aliase lokal ab.",
+      },
+      en: {
+        name: "JSON to Pydantic",
+        description:
+          "Generate Pydantic v2 models from JSON for Python and FastAPI. Infer nested types, missing fields and aliases locally. Copy the code or download a Python file.",
+      },
+      es: {
+        name: "JSON a Pydantic",
+        description:
+          "Genera modelos Pydantic v2 desde JSON para Python y FastAPI. Deduce tipos anidados, campos ausentes y alias localmente. Copia el código o descarga un archivo Python.",
+      },
+      fr: {
+        name: "JSON vers Pydantic",
+        description:
+          "Générez des modèles Pydantic v2 à partir de JSON pour Python et FastAPI. Déduisez localement les types imbriqués, champs manquants et alias. Copiez le code ou téléchargez un fichier Python.",
+      },
+      he: {
+        name: "JSON ל־Pydantic",
+        description:
+          "צרו מודלי Pydantic v2 מ־JSON עבור Python ו־FastAPI. הסיקו טיפוסים מקוננים, שדות חסרים וכינויים מקומית.",
+      },
+      hi: {
+        name: "JSON से Pydantic",
+        description:
+          "Python और FastAPI के लिए JSON से Pydantic v2 मॉडल बनाएँ। नेस्टेड प्रकार, अनुपस्थित फ़ील्ड और उपनाम स्थानीय रूप से अनुमानित करें।",
+      },
+      id: {
+        name: "JSON ke Pydantic",
+        description:
+          "Buat model Pydantic v2 dari JSON untuk Python dan FastAPI. Simpulkan tipe bertingkat, bidang hilang, dan alias secara lokal.",
+      },
+      it: {
+        name: "JSON in Pydantic",
+        description:
+          "Genera modelli Pydantic v2 da JSON per Python e FastAPI. Deduce localmente tipi annidati, campi mancanti e alias. Copia il codice o scarica un file Python.",
+      },
+      ja: {
+        name: "JSONからPydanticモデルを生成",
+        description:
+          "JSONからPythonとFastAPI用のPydantic v2モデルを生成。ネストした型、欠けたフィールド、エイリアスをローカルで推論し、コードをコピーまたはPythonファイルとして保存できます。",
+      },
+      ko: {
+        name: "JSON을 Pydantic으로 변환",
+        description:
+          "JSON에서 Python 및 FastAPI용 Pydantic v2 모델을 생성합니다. 중첩 타입, 누락 필드와 별칭을 로컬에서 추론하고 코드를 복사하거나 Python 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "JSON kepada Pydantic",
+        description:
+          "Jana model Pydantic v2 daripada JSON untuk Python dan FastAPI. Inferens jenis bersarang, medan tiada dan alias secara setempat.",
+      },
+      nl: {
+        name: "JSON naar Pydantic",
+        description:
+          "Genereer Pydantic v2-modellen uit JSON voor Python en FastAPI. Leid geneste typen, ontbrekende velden en aliassen lokaal af.",
+      },
+      no: {
+        name: "JSON til Pydantic",
+        description:
+          "Generer Pydantic v2-modeller fra JSON for Python og FastAPI. Utled nestede typer, manglende felt og aliaser lokalt.",
+      },
+      pl: {
+        name: "JSON na Pydantic",
+        description:
+          "Generuj modele Pydantic v2 z JSON dla Python i FastAPI. Lokalnie wywnioskuj typy zagnieżdżone, brakujące pola i aliasy.",
+      },
+      pt: {
+        name: "JSON para Pydantic",
+        description:
+          "Gere modelos Pydantic v2 de JSON para Python e FastAPI. Infira tipos aninhados, campos ausentes e aliases localmente. Copie o código ou baixe um arquivo Python.",
+      },
+      ru: {
+        name: "JSON в Pydantic",
+        description:
+          "Создавайте модели Pydantic v2 из JSON для Python и FastAPI. Определяйте вложенные типы, отсутствующие поля и псевдонимы локально.",
+      },
+      sv: {
+        name: "JSON till Pydantic",
+        description:
+          "Generera Pydantic v2-modeller från JSON för Python och FastAPI. Härled nästlade typer, saknade fält och alias lokalt.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Pydantic",
+        description:
+          "สร้างโมเดล Pydantic v2 จาก JSON สำหรับ Python และ FastAPI อนุมานชนิดซ้อน ฟิลด์ที่ขาด และชื่อแทนในเครื่อง แล้วคัดลอกโค้ดหรือดาวน์โหลดไฟล์ Python",
+      },
+      tr: {
+        name: "JSON’dan Pydantic’e",
+        description:
+          "Python ve FastAPI için JSON’dan Pydantic v2 modelleri oluşturun. İç içe türleri, eksik alanları ve takma adları yerel çıkarın. Kodu kopyalayın veya Python dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành Pydantic",
+        description:
+          "Tạo mô hình Pydantic v2 từ JSON cho Python và FastAPI. Suy luận kiểu lồng nhau, trường thiếu và bí danh trên thiết bị, rồi sao chép mã hoặc tải tệp Python.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Pydantic",
+        description:
+          "从 JSON 生成用于 Python 和 FastAPI 的 Pydantic v2 模型。本地推断嵌套类型、缺失字段和别名，复制代码或下载 Python 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Pydantic",
+        description:
+          "從 JSON 產生用於 Python 和 FastAPI 的 Pydantic v2 模型。在本機推斷巢狀型別、缺少的欄位和別名，複製程式碼或下載 Python 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-toml-converter",
     category: "json",
     icon: "file-json-2",

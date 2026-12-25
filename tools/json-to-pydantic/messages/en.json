@@ -1,0 +1,20 @@
+{
+  "input": "JSON input",
+  "paste": "Paste a JSON object or array",
+  "sample": "Use sample",
+  "clear": "Clear",
+  "open": "Open JSON",
+  "output": "Python code",
+  "name": "Model name",
+  "copy": "Copy code",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download .py",
+  "empty": "Paste JSON or load the sample to generate Pydantic models.",
+  "invalid": "Check the JSON syntax and remove duplicate keys.",
+  "root": "Use a JSON object or array.",
+  "badName": "Use a non-reserved name starting with A–Z. Enter up to 64 ASCII letters, digits or underscores.",
+  "limit": "Use a smaller sample. Limits include 1 MiB, 32 levels, 2,000 fields and 200 models.",
+  "read": "Could not read the file. Try another JSON file.",
+  "unknown": "Review fields marked Any. The sample does not establish a single type."
+}

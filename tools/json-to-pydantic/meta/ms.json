@@ -1,0 +1,4 @@
+{
+  "name": "JSON kepada Pydantic",
+  "description": "Jana model Pydantic v2 daripada JSON untuk Python dan FastAPI. Inferens jenis bersarang, medan tiada dan alias secara setempat."
+}

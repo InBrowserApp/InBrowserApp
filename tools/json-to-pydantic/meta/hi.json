@@ -1,0 +1,4 @@
+{
+  "name": "JSON से Pydantic",
+  "description": "Python और FastAPI के लिए JSON से Pydantic v2 मॉडल बनाएँ। नेस्टेड प्रकार, अनुपस्थित फ़ील्ड और उपनाम स्थानीय रूप से अनुमानित करें।"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "تحويل JSON إلى Pydantic",
+  "description": "أنشئ نماذج Pydantic v2 لـ Python وFastAPI من JSON. استنتج الأنواع والحقول الناقصة والأسماء المستعارة محليًا."
+}
