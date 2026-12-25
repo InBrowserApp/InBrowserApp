@@ -1,0 +1,4 @@
+{
+  "name": "Word-Kommentare extrahieren",
+  "description": "Extrahiere Kommentare aus Word-DOCX mit Autoren, Datum und markiertem Text. Suche und exportiere Treffer als CSV ohne Upload."
+}

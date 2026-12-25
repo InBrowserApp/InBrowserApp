@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word 註解擷取器",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Word 文件清理",
     slug: "word-document-cleaner",
   },

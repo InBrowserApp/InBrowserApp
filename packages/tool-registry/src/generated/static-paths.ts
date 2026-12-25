@@ -107826,6 +107826,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-comment-extractor",
+    language: "ar",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "de",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "en",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "es",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "fr",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "he",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "hi",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "id",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "it",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "ja",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "ko",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "ms",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "nl",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "no",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "pl",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "pt",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "ru",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "sv",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "th",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "tr",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "vi",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-comment-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "word-document-cleaner",
     language: "ar",
   },

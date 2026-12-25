@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Estrarre commenti Word",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Pulisci documenti Word",
     slug: "word-document-cleaner",
   },

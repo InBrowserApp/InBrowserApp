@@ -1179,6 +1179,7 @@
     "@tool/wind-chill-calculator": "workspace:*",
     "@tool/wkt-geojson-converter": "workspace:*",
     "@tool/word-cloud-generator": "workspace:*",
+    "@tool/word-comment-extractor": "workspace:*",
     "@tool/word-document-cleaner": "workspace:*",
     "@tool/word-scramble-maker": "workspace:*",
     "@tool/word-search-maker": "workspace:*",

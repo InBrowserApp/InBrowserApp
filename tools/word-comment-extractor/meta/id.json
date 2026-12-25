@@ -1,0 +1,4 @@
+{
+  "name": "Ekstraktor Komentar Word",
+  "description": "Ekstrak komentar dari file Word DOCX beserta penulis, tanggal, dan teks terpilih. Cari masukan dan ekspor komentar cocok ke CSV tanpa mengunggah dokumen."
+}

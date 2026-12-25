@@ -156576,6 +156576,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "word-comment-extractor",
+    category: "document",
+    icon: "messages-square",
+    tags: [
+      "Word comments",
+      "DOCX",
+      "extract comments",
+      "export Word comments to Excel",
+      "review",
+      "annotations",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج تعليقات Word",
+        description:
+          "استخرج تعليقات Word DOCX مع المؤلفين والتواريخ والنص المحدد. ابحث وصدّر التعليقات المطابقة إلى CSV دون رفع المستند.",
+      },
+      de: {
+        name: "Word-Kommentare extrahieren",
+        description:
+          "Extrahiere Kommentare aus Word-DOCX mit Autoren, Datum und markiertem Text. Suche und exportiere Treffer als CSV ohne Upload.",
+      },
+      en: {
+        name: "Word Comment Extractor",
+        description:
+          "Extract comments from Word DOCX files with authors, dates and selected text. Search feedback and export matching comments to CSV without uploading your document.",
+      },
+      es: {
+        name: "Extraer comentarios de Word",
+        description:
+          "Extrae comentarios de DOCX con autores, fechas y texto seleccionado. Busca opiniones y exporta coincidencias a CSV sin subir el documento.",
+      },
+      fr: {
+        name: "Extraire les commentaires Word",
+        description:
+          "Extrayez les commentaires DOCX avec auteurs, dates et texte sélectionné. Recherchez les retours et exportez les résultats en CSV sans envoyer le document.",
+      },
+      he: {
+        name: "חילוץ הערות מ־Word",
+        description:
+          "חלצו הערות מקובצי Word DOCX עם מחברים, תאריכים וטקסט נבחר. חפשו וייצאו הערות תואמות ל־CSV ללא העלאת המסמך.",
+      },
+      hi: {
+        name: "Word टिप्पणी एक्सट्रैक्टर",
+        description:
+          "Word DOCX से टिप्पणियाँ लेखक, तारीख और चयनित पाठ सहित निकालें। दस्तावेज़ अपलोड किए बिना खोजें और CSV निर्यात करें।",
+      },
+      id: {
+        name: "Ekstraktor Komentar Word",
+        description:
+          "Ekstrak komentar dari file Word DOCX beserta penulis, tanggal, dan teks terpilih. Cari masukan dan ekspor komentar cocok ke CSV tanpa mengunggah dokumen.",
+      },
+      it: {
+        name: "Estrarre commenti Word",
+        description:
+          "Estrai commenti DOCX con autori, date e testo selezionato. Cerca i commenti ed esporta le corrispondenze in CSV senza caricare il documento.",
+      },
+      ja: {
+        name: "Wordコメント抽出",
+        description:
+          "Word DOCXファイルからコメントを作成者、日時、選択テキスト付きで抽出。文書をアップロードせずに検索し、一致するコメントをCSVで出力できます。",
+      },
+      ko: {
+        name: "Word 댓글 추출기",
+        description:
+          "Word DOCX 파일에서 댓글을 작성자, 날짜, 선택한 텍스트와 함께 추출합니다. 문서를 업로드하지 않고 피드백을 검색해 일치하는 댓글을 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Pengekstrak Komen Word",
+        description:
+          "Ekstrak komen daripada fail Word DOCX bersama pengarang, tarikh dan teks dipilih. Cari maklum balas dan eksport komen sepadan ke CSV tanpa memuat naik dokumen.",
+      },
+      nl: {
+        name: "Word-opmerkingen extraheren",
+        description:
+          "Haal opmerkingen uit Word-DOCX met auteurs, datums en geselecteerde tekst. Zoek en exporteer treffers als CSV zonder upload.",
+      },
+      no: {
+        name: "Hent kommentarer fra Word",
+        description:
+          "Hent kommentarer fra Word-DOCX med forfattere, datoer og markert tekst. Søk og eksporter treff til CSV uten opplasting.",
+      },
+      pl: {
+        name: "Wyodrębnianie komentarzy Word",
+        description:
+          "Wyodrębnij komentarze z plików Word DOCX z autorami, datami i zaznaczonym tekstem. Szukaj i eksportuj wyniki do CSV bez przesyłania.",
+      },
+      pt: {
+        name: "Extrair comentários do Word",
+        description:
+          "Extraia comentários DOCX com autores, datas e texto selecionado. Pesquise e exporte resultados em CSV sem enviar o documento.",
+      },
+      ru: {
+        name: "Извлечение комментариев Word",
+        description:
+          "Извлекайте комментарии из Word DOCX с авторами, датами и выделенным текстом. Ищите и экспортируйте совпадения в CSV без загрузки.",
+      },
+      sv: {
+        name: "Extrahera Word-kommentarer",
+        description:
+          "Extrahera kommentarer från Word-DOCX med författare, datum och markerad text. Sök och exportera träffar till CSV utan uppladdning.",
+      },
+      th: {
+        name: "เครื่องมือดึงความคิดเห็น Word",
+        description:
+          "ดึงความคิดเห็นจากไฟล์ Word DOCX พร้อมผู้เขียน วันที่ และข้อความที่เลือก ค้นหาความคิดเห็นและส่งออกผลที่ตรงกันเป็น CSV โดยไม่ต้องอัปโหลดเอกสาร",
+      },
+      tr: {
+        name: "Word Yorum Çıkarıcı",
+        description:
+          "DOCX yorumlarını yazar, tarih ve seçili metinle çıkarın. Belgeyi yüklemeden geri bildirim arayın ve eşleşmeleri CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ trích xuất nhận xét Word",
+        description:
+          "Trích xuất nhận xét từ tệp Word DOCX cùng tác giả, ngày và văn bản đã chọn. Tìm phản hồi và xuất nhận xét phù hợp thành CSV mà không tải tài liệu lên.",
+      },
+      "zh-CN": {
+        name: "Word 批注提取器",
+        description:
+          "从 Word DOCX 文件中提取批注、作者、日期和选中文本。无需上传文档，即可搜索反馈并将匹配批注导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "Word 註解擷取器",
+        description:
+          "從 Word DOCX 檔案擷取註解、作者、日期和選取文字。無須上傳文件，即可搜尋意見並將相符註解匯出為 CSV。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "word-document-cleaner",
+      "compare-word-documents",
+      "pdf-comment-extractor",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "word-document-cleaner",
     category: "document",
     icon: "file-check",
@@ -317167,6 +317305,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bar-chart-maker",
       "find-and-replace-text",
       "rich-text-cleaner",
+    ],
+  },
+  "word-comment-extractor": {
+    slug: "word-comment-extractor",
+    category: "document",
+    icon: "messages-square",
+    tags: [
+      "Word comments",
+      "DOCX",
+      "extract comments",
+      "export Word comments to Excel",
+      "review",
+      "annotations",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج تعليقات Word",
+        description:
+          "استخرج تعليقات Word DOCX مع المؤلفين والتواريخ والنص المحدد. ابحث وصدّر التعليقات المطابقة إلى CSV دون رفع المستند.",
+      },
+      de: {
+        name: "Word-Kommentare extrahieren",
+        description:
+          "Extrahiere Kommentare aus Word-DOCX mit Autoren, Datum und markiertem Text. Suche und exportiere Treffer als CSV ohne Upload.",
+      },
+      en: {
+        name: "Word Comment Extractor",
+        description:
+          "Extract comments from Word DOCX files with authors, dates and selected text. Search feedback and export matching comments to CSV without uploading your document.",
+      },
+      es: {
+        name: "Extraer comentarios de Word",
+        description:
+          "Extrae comentarios de DOCX con autores, fechas y texto seleccionado. Busca opiniones y exporta coincidencias a CSV sin subir el documento.",
+      },
+      fr: {
+        name: "Extraire les commentaires Word",
+        description:
+          "Extrayez les commentaires DOCX avec auteurs, dates et texte sélectionné. Recherchez les retours et exportez les résultats en CSV sans envoyer le document.",
+      },
+      he: {
+        name: "חילוץ הערות מ־Word",
+        description:
+          "חלצו הערות מקובצי Word DOCX עם מחברים, תאריכים וטקסט נבחר. חפשו וייצאו הערות תואמות ל־CSV ללא העלאת המסמך.",
+      },
+      hi: {
+        name: "Word टिप्पणी एक्सट्रैक्टर",
+        description:
+          "Word DOCX से टिप्पणियाँ लेखक, तारीख और चयनित पाठ सहित निकालें। दस्तावेज़ अपलोड किए बिना खोजें और CSV निर्यात करें।",
+      },
+      id: {
+        name: "Ekstraktor Komentar Word",
+        description:
+          "Ekstrak komentar dari file Word DOCX beserta penulis, tanggal, dan teks terpilih. Cari masukan dan ekspor komentar cocok ke CSV tanpa mengunggah dokumen.",
+      },
+      it: {
+        name: "Estrarre commenti Word",
+        description:
+          "Estrai commenti DOCX con autori, date e testo selezionato. Cerca i commenti ed esporta le corrispondenze in CSV senza caricare il documento.",
+      },
+      ja: {
+        name: "Wordコメント抽出",
+        description:
+          "Word DOCXファイルからコメントを作成者、日時、選択テキスト付きで抽出。文書をアップロードせずに検索し、一致するコメントをCSVで出力できます。",
+      },
+      ko: {
+        name: "Word 댓글 추출기",
+        description:
+          "Word DOCX 파일에서 댓글을 작성자, 날짜, 선택한 텍스트와 함께 추출합니다. 문서를 업로드하지 않고 피드백을 검색해 일치하는 댓글을 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Pengekstrak Komen Word",
+        description:
+          "Ekstrak komen daripada fail Word DOCX bersama pengarang, tarikh dan teks dipilih. Cari maklum balas dan eksport komen sepadan ke CSV tanpa memuat naik dokumen.",
+      },
+      nl: {
+        name: "Word-opmerkingen extraheren",
+        description:
+          "Haal opmerkingen uit Word-DOCX met auteurs, datums en geselecteerde tekst. Zoek en exporteer treffers als CSV zonder upload.",
+      },
+      no: {
+        name: "Hent kommentarer fra Word",
+        description:
+          "Hent kommentarer fra Word-DOCX med forfattere, datoer og markert tekst. Søk og eksporter treff til CSV uten opplasting.",
+      },
+      pl: {
+        name: "Wyodrębnianie komentarzy Word",
+        description:
+          "Wyodrębnij komentarze z plików Word DOCX z autorami, datami i zaznaczonym tekstem. Szukaj i eksportuj wyniki do CSV bez przesyłania.",
+      },
+      pt: {
+        name: "Extrair comentários do Word",
+        description:
+          "Extraia comentários DOCX com autores, datas e texto selecionado. Pesquise e exporte resultados em CSV sem enviar o documento.",
+      },
+      ru: {
+        name: "Извлечение комментариев Word",
+        description:
+          "Извлекайте комментарии из Word DOCX с авторами, датами и выделенным текстом. Ищите и экспортируйте совпадения в CSV без загрузки.",
+      },
+      sv: {
+        name: "Extrahera Word-kommentarer",
+        description:
+          "Extrahera kommentarer från Word-DOCX med författare, datum och markerad text. Sök och exportera träffar till CSV utan uppladdning.",
+      },
+      th: {
+        name: "เครื่องมือดึงความคิดเห็น Word",
+        description:
+          "ดึงความคิดเห็นจากไฟล์ Word DOCX พร้อมผู้เขียน วันที่ และข้อความที่เลือก ค้นหาความคิดเห็นและส่งออกผลที่ตรงกันเป็น CSV โดยไม่ต้องอัปโหลดเอกสาร",
+      },
+      tr: {
+        name: "Word Yorum Çıkarıcı",
+        description:
+          "DOCX yorumlarını yazar, tarih ve seçili metinle çıkarın. Belgeyi yüklemeden geri bildirim arayın ve eşleşmeleri CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ trích xuất nhận xét Word",
+        description:
+          "Trích xuất nhận xét từ tệp Word DOCX cùng tác giả, ngày và văn bản đã chọn. Tìm phản hồi và xuất nhận xét phù hợp thành CSV mà không tải tài liệu lên.",
+      },
+      "zh-CN": {
+        name: "Word 批注提取器",
+        description:
+          "从 Word DOCX 文件中提取批注、作者、日期和选中文本。无需上传文档，即可搜索反馈并将匹配批注导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "Word 註解擷取器",
+        description:
+          "從 Word DOCX 檔案擷取註解、作者、日期和選取文字。無須上傳文件，即可搜尋意見並將相符註解匯出為 CSV。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "word-document-cleaner",
+      "compare-word-documents",
+      "pdf-comment-extractor",
+      "csv-editor",
     ],
   },
   "word-document-cleaner": {

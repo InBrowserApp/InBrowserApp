@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ trích xuất nhận xét Word",
+  "description": "Trích xuất nhận xét từ tệp Word DOCX cùng tác giả, ngày và văn bản đã chọn. Tìm phản hồi và xuất nhận xét phù hợp thành CSV mà không tải tài liệu lên."
+}

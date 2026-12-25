@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word Comment Extractor",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Word Document Cleaner",
     slug: "word-document-cleaner",
   },

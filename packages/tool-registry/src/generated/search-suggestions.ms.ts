@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Pengekstrak Komen Word",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Pembersih Dokumen Word",
     slug: "word-document-cleaner",
   },

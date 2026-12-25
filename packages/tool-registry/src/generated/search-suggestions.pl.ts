@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Wyodrębnianie komentarzy Word",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Czyszczenie dokumentów Word",
     slug: "word-document-cleaner",
   },
