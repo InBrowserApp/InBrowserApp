@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Rentang SemVer npm",
+  "description": "Periksa versi yang memenuhi rentang SemVer npm. Tempel daftar versi untuk menemukan versi tertinggi yang cocok, melihat uraian kondisi perbandingan, dan memeriksa versi prarilis langsung di browser."
+}

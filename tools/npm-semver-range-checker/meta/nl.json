@@ -1,0 +1,4 @@
+{
+  "name": "SemVer-bereik voor npm controleren",
+  "description": "Controleer welke versies binnen een SemVer-bereik voor npm vallen. Plak een lijst, vind de hoogste passende versie en bekijk de uitgeschreven voorwaarden. Ook prereleases controleer je lokaal."
+}

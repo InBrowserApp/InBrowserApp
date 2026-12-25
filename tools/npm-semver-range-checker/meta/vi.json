@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra phạm vi phiên bản SemVer của npm",
+  "description": "Dán danh sách phiên bản để tìm phiên bản cao nhất thỏa mãn phạm vi SemVer của npm. Xem các phép so sánh sau khi khai triển và kiểm tra cả bản tiền phát hành ngay trong trình duyệt."
+}

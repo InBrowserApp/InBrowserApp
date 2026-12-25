@@ -1,0 +1,20 @@
+{
+  "range": "Phạm vi phiên bản npm",
+  "versions": "Các phiên bản cần kiểm tra",
+  "hint": "Nhập mỗi dòng một số phiên bản đầy đủ. Các dòng trống sẽ được bỏ qua.",
+  "expanded": "Phạm vi sau khi khai triển",
+  "highest": "Phiên bản cao nhất thỏa mãn điều kiện",
+  "match": "Thỏa mãn",
+  "outside": "Không thỏa mãn",
+  "invalid": "Phiên bản không hợp lệ",
+  "none": "Không có phiên bản nào thỏa mãn điều kiện",
+  "badRange": "Kiểm tra cú pháp phạm vi phiên bản. Hãy thử ^1.2.3 hoặc >=1.0.0 <2.0.0.",
+  "longRange": "Nhập phạm vi phiên bản dài tối đa 512 ký tự.",
+  "tooMany": "Mỗi lần chỉ có thể kiểm tra tối đa 1.000 phiên bản.",
+  "prerelease": "npm thường bỏ qua các bản tiền phát hành, trừ khi phạm vi nêu rõ một bản tiền phát hành có cùng ba số major, minor và patch.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "copy": "Sao chép các phiên bản thỏa mãn",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

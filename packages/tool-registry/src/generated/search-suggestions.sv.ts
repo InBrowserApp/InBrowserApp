@@ -3663,6 +3663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Kontrollera SemVer-intervall för npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Nuvärdeskalkyl (NPV)",
     slug: "npv-calculator",

@@ -1,0 +1,20 @@
+{
+  "range": "Versjonsintervall i npm",
+  "versions": "Versjoner du vil sjekke",
+  "hint": "Skriv ett fullstendig versjonsnummer per linje. Tomme linjer ignoreres.",
+  "expanded": "Intervall med alle vilkår",
+  "highest": "Høyeste versjon som oppfyller kravet",
+  "match": "Oppfyller kravet",
+  "outside": "Oppfyller ikke kravet",
+  "invalid": "Ugyldig versjon",
+  "none": "Ingen versjoner oppfyller kravet",
+  "badRange": "Sjekk syntaksen for intervallet. Prøv ^1.2.3 eller >=1.0.0 <2.0.0.",
+  "longRange": "Bruk høyst 512 tegn for å angi intervallet.",
+  "tooMany": "Sjekk opptil 1 000 versjoner om gangen.",
+  "prerelease": "npm utelater vanligvis forhåndsversjoner med mindre intervallet uttrykkelig angir en forhåndsversjon med samme tall for major, minor og patch.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier treffene",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere treffene"
+}

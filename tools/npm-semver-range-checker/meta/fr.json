@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de plages de versions SemVer pour npm",
+  "description": "Vérifiez quelles versions respectent une plage SemVer de npm. Collez une liste pour trouver la version la plus élevée qui convient, consulter les comparaisons détaillées et tester les préversions dans votre navigateur."
+}

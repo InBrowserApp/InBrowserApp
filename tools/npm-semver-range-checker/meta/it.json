@@ -1,0 +1,4 @@
+{
+  "name": "Verifica degli intervalli SemVer di npm",
+  "description": "Verifica quali versioni soddisfano un intervallo SemVer di npm. Incolla un elenco per trovare la versione più alta ammessa, esaminare i singoli confronti e controllare le versioni preliminari nel browser."
+}

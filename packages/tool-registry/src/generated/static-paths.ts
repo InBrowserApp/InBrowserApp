@@ -67346,6 +67346,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "npm-semver-range-checker",
+    language: "ar",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "de",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "en",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "es",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "fr",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "he",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "hi",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "id",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "it",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "ja",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "ko",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "ms",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "nl",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "no",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "pl",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "pt",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "ru",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "sv",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "th",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "tr",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "vi",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "npm-semver-range-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "npv-calculator",
     language: "ar",
   },

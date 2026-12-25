@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de rangos SemVer de npm",
+  "description": "Comprueba qué versiones cumplen un rango SemVer de npm. Pega una lista para encontrar la versión más alta que cumple el rango, revisar las comparaciones y comprobar los prelanzamientos en tu navegador."
+}

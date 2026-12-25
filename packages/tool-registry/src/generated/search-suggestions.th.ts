@@ -3663,6 +3663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "เครื่องมือตรวจสอบช่วงเวอร์ชัน SemVer ของ npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณมูลค่าปัจจุบันสุทธิ (NPV)",
     slug: "npv-calculator",

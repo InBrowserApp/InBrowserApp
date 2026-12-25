@@ -739,6 +739,7 @@
     "@tool/note-frequency-calculator": "workspace:*",
     "@tool/notebook-export": "workspace:*",
     "@tool/notebook-viewer": "workspace:*",
+    "@tool/npm-semver-range-checker": "workspace:*",
     "@tool/npv-calculator": "workspace:*",
     "@tool/number-base-converter": "workspace:*",
     "@tool/number-line-generator": "workspace:*",

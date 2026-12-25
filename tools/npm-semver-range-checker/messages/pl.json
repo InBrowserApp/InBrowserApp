@@ -1,0 +1,20 @@
+{
+  "range": "Zakres wersji w npm",
+  "versions": "Wersje do sprawdzenia",
+  "hint": "Wpisz jeden pełny numer wersji w każdym wierszu. Puste wiersze są pomijane.",
+  "expanded": "Rozwinięty zakres",
+  "highest": "Najwyższa pasująca wersja",
+  "match": "Pasuje",
+  "outside": "Nie pasuje",
+  "invalid": "Nieprawidłowa wersja",
+  "none": "Brak pasujących wersji",
+  "badRange": "Sprawdź składnię zakresu. Wypróbuj ^1.2.3 lub >=1.0.0 <2.0.0.",
+  "longRange": "Podaj zakres o długości do 512 znaków.",
+  "tooMany": "Jednocześnie możesz sprawdzić do 1000 wersji.",
+  "prerelease": "npm zwykle pomija wydania przedpremierowe, chyba że zakres jawnie wskazuje wydanie przedpremierowe o tych samych numerach major, minor i patch.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj pasujące wersje",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować wersji"
+}

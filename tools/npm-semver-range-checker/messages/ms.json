@@ -1,0 +1,20 @@
+{
+  "range": "Julat versi npm",
+  "versions": "Versi untuk disemak",
+  "hint": "Masukkan satu nombor versi lengkap pada setiap baris. Baris kosong diabaikan.",
+  "expanded": "Julat yang diperluas",
+  "highest": "Versi sepadan yang tertinggi",
+  "match": "Sepadan",
+  "outside": "Tidak sepadan",
+  "invalid": "Versi tidak sah",
+  "none": "Tiada versi yang sepadan",
+  "badRange": "Semak sintaks julat. Cuba ^1.2.3 atau >=1.0.0 <2.0.0.",
+  "longRange": "Hadkan julat kepada 512 aksara.",
+  "tooMany": "Semak sehingga 1,000 versi sekali gus.",
+  "prerelease": "npm biasanya mengecualikan versi prakeluaran melainkan julat itu menyatakan secara khusus versi prakeluaran dengan nombor utama, minor dan tampalan yang sama.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin versi yang sepadan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

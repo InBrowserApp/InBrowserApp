@@ -1,0 +1,20 @@
+{
+  "range": "Versionsintervall för npm",
+  "versions": "Versioner att kontrollera",
+  "hint": "Ange ett fullständigt versionsnummer per rad. Tomma rader ignoreras.",
+  "expanded": "Intervall med utskrivna villkor",
+  "highest": "Högsta matchande version",
+  "match": "Matchar",
+  "outside": "Matchar inte",
+  "invalid": "Ogiltig version",
+  "none": "Ingen matchande version",
+  "badRange": "Kontrollera intervallets syntax. Prova ^1.2.3 eller >=1.0.0 <2.0.0.",
+  "longRange": "Använd högst 512 tecken för intervallet.",
+  "tooMany": "Kontrollera högst 1 000 versioner åt gången.",
+  "prerelease": "npm utesluter normalt förhandsversioner om intervallet inte uttryckligen anger en förhandsversion med samma major-, minor- och patchnummer.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera matchande versioner",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

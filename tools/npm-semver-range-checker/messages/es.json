@@ -1,0 +1,20 @@
+{
+  "range": "Rango de versiones de npm",
+  "versions": "Versiones que quieres comprobar",
+  "hint": "Introduce una versión completa por línea. Se omiten las líneas en blanco.",
+  "expanded": "Rango expandido",
+  "highest": "Versión más alta que cumple el rango",
+  "match": "Cumple el rango",
+  "outside": "Fuera del rango",
+  "invalid": "Versión no válida",
+  "none": "Ninguna versión cumple el rango",
+  "badRange": "Revisa la sintaxis del rango. Prueba con ^1.2.3 o >=1.0.0 <2.0.0.",
+  "longRange": "Usa un rango de hasta 512 caracteres.",
+  "tooMany": "Puedes comprobar hasta 1000 versiones a la vez.",
+  "prerelease": "npm suele excluir los prelanzamientos, salvo que el rango mencione explícitamente un prelanzamiento con los mismos números de versión mayor, menor y de parche.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar coincidencias",
+  "copied": "Copiado",
+  "failed": "No se pudieron copiar las coincidencias"
+}

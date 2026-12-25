@@ -3663,6 +3663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "npm SemVer 版本范围检查器",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "净现值（NPV）计算器",
     slug: "npv-calculator",

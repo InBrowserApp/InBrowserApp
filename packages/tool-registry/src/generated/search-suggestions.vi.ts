@@ -3663,6 +3663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Kiểm tra phạm vi phiên bản SemVer của npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Công cụ tính giá trị hiện tại ròng (NPV)",
     slug: "npv-calculator",

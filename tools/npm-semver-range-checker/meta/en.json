@@ -1,0 +1,4 @@
+{
+  "name": "npm SemVer Range Checker",
+  "description": "Check which versions satisfy an npm SemVer range. Paste a list to find the highest match, inspect expanded comparisons and check prereleases locally."
+}

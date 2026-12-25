@@ -3663,6 +3663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
+    category: "developer",
+    name: "Verifica degli intervalli SemVer di npm",
+    slug: "npm-semver-range-checker",
+  },
+  {
     category: "finance",
     name: "Calcolatore del valore attuale netto (VAN)",
     slug: "npv-calculator",
