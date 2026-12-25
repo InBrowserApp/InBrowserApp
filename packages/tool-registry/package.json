@@ -194,6 +194,7 @@
     "@tool/color-palette-generator": "workspace:*",
     "@tool/color-picker": "workspace:*",
     "@tool/comic-image-extractor": "workspace:*",
+    "@tool/comma-separated-list-converter": "workspace:*",
     "@tool/compare-excel-csv": "workspace:*",
     "@tool/compare-excel-workbooks": "workspace:*",
     "@tool/compare-pdf": "workspace:*",

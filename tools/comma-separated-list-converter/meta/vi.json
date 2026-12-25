@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển đổi danh sách phân tách bằng dấu phẩy",
+  "description": "Gộp một cột thành danh sách phân tách bằng dấu phẩy hoặc tách danh sách thành từng dòng. Đổi dấu phân cách giữa tab, dấu chấm phẩy và dấu gạch đứng. Giữ nguyên các mục trong ngoặc kép và sao chép kết quả."
+}

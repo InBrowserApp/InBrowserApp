@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "逗号分隔列表转换器",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "对比 Excel 和 CSV 文件",
     slug: "compare-excel-csv",

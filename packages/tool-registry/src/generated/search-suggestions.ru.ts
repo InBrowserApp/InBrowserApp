@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "Столбец в список через запятую и обратно",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "Сравнение файлов Excel и CSV",
     slug: "compare-excel-csv",

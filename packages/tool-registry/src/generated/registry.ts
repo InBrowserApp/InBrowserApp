@@ -25021,6 +25021,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
   },
   {
+    slug: "comma-separated-list-converter",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "comma separator",
+      "column to comma separated list",
+      "comma to newline",
+      "lines to CSV",
+      "delimited list",
+      "split list",
+      "join lines",
+      "semicolon",
+      "tab separated",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل القوائم المفصولة بفواصل",
+        description:
+          "حوّل عمودًا إلى قائمة مفصولة بفواصل أو قسّم قائمة إلى أسطر. بدّل بين الفواصل وعلامات الجدولة والفواصل المنقوطة والخطوط العمودية، وانسخ النتيجة دون تقسيم القيم المحاطة بعلامات اقتباس.",
+      },
+      de: {
+        name: "Kommagetrennte Listen umwandeln",
+        description:
+          "Wandle Spalten in kommagetrennte Listen um oder umgekehrt. Nutze auch Tabulatoren, Semikolons oder senkrechte Striche und kopiere das Ergebnis. Werte in Anführungszeichen bleiben zusammen.",
+      },
+      en: {
+        name: "Comma-Separated List Converter",
+        description:
+          "Turn a column into a comma-separated list or split a list into lines. Convert tabs, semicolons and pipes, keep quoted values together and copy the result.",
+      },
+      es: {
+        name: "Conversor de listas separadas por comas",
+        description:
+          "Convierte una columna en una lista separada por comas o divide una lista en líneas. También puedes usar tabulaciones, puntos y comas o barras verticales. Los valores entre comillas se mantienen unidos al convertir y copiar la lista.",
+      },
+      fr: {
+        name: "Convertisseur de listes séparées par des virgules",
+        description:
+          "Transformez une colonne en liste de valeurs séparées par des virgules ou passez à un élément par ligne. Convertissez aussi les tabulations, les points-virgules et les barres verticales sans scinder les valeurs entre guillemets, puis copiez le résultat.",
+      },
+      he: {
+        name: "ממיר רשימות מופרדות בפסיקים",
+        description:
+          "המירו עמודה לרשימה מופרדת בפסיקים או פצלו רשימה לשורות. החליפו בין פסיקים, טאבים, סימני נקודה ופסיק וקווים אנכיים והעתיקו את התוצאה. ערכים במירכאות נשארים שלמים.",
+      },
+      hi: {
+        name: "कॉमा से अलग की गई सूची का कनवर्टर",
+        description:
+          "कॉलम को कॉमा से अलग की गई सूची में बदलें या सूची के हर आइटम को अलग पंक्ति में लिखें। टैब, सेमीकोलन और पाइप बदलें, डबल कोट में लिखे मान एक साथ रखें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Daftar dengan Pemisah Koma",
+        description:
+          "Ubah satu kolom menjadi daftar yang dipisahkan koma atau pisahkan daftar menjadi beberapa baris. Ganti pemisah tab, titik koma, atau garis vertikal dan salin hasilnya. Nilai dalam tanda kutip tetap utuh.",
+      },
+      it: {
+        name: "Convertitore di elenchi separati da virgole",
+        description:
+          "Trasforma una colonna in un elenco separato da virgole o dividi un elenco in righe. Puoi anche usare tabulazioni, punti e virgola e barre verticali. Copia il risultato mantenendo uniti i valori tra virgolette.",
+      },
+      ja: {
+        name: "カンマ区切りリスト変換ツール",
+        description:
+          "縦1列のデータをカンマ区切りに変換したり、リストを1行1項目に分割したりできます。タブ、セミコロン、縦棒にも対応。引用符で囲んだ値は1項目として扱い、変換結果をコピーできます。",
+      },
+      ko: {
+        name: "쉼표로 구분된 목록 변환기",
+        description:
+          "한 열의 데이터를 쉼표로 구분된 목록으로 바꾸거나 목록을 한 줄에 한 항목씩 나누세요. 탭, 세미콜론, 세로줄도 구분 기호로 사용할 수 있습니다. 큰따옴표로 묶은 값은 한 항목으로 유지되며 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Senarai Dipisahkan Koma",
+        description:
+          "Tukar satu lajur kepada senarai yang dipisahkan dengan koma atau pecahkan senarai kepada beberapa baris. Tukar pemisah tab, koma bernoktah dan garis menegak tanpa memecahkan nilai dalam tanda petikan, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Kommagescheiden lijst omzetten",
+        description:
+          "Zet een kolom om in een kommagescheiden lijst of splits een lijst op in regels. Wissel tussen komma’s, tabs, puntkomma’s en verticale strepen. Waarden tussen aanhalingstekens blijven bij elkaar. Kopieer daarna de lijst.",
+      },
+      no: {
+        name: "Konverter kommaseparerte lister",
+        description:
+          "Gjør en kolonne om til en kommaseparert liste eller del en liste opp i linjer. Bytt mellom komma, tabulator, semikolon og loddrett strek. Behold verdier i anførselstegn samlet og kopier resultatet.",
+      },
+      pl: {
+        name: "Konwerter list rozdzielanych przecinkami",
+        description:
+          "Zamień kolumnę na listę rozdzielaną przecinkami lub podziel listę na wiersze. Zmieniaj separatory, takie jak tabulatory, średniki i pionowe kreski, a następnie skopiuj wynik. Wartości w cudzysłowach pozostają w całości.",
+      },
+      pt: {
+        name: "Conversor de listas separadas por vírgulas",
+        description:
+          "Transforme uma coluna em uma lista separada por vírgulas ou divida uma lista em linhas. Use também tabulação, ponto e vírgula ou barra vertical. Copie o resultado sem dividir os itens entre aspas.",
+      },
+      ru: {
+        name: "Столбец в список через запятую и обратно",
+        description:
+          "Преобразуйте столбец в список через запятую или разбейте список на строки. Можно выбрать табуляцию, точку с запятой или вертикальную черту. Значения в кавычках останутся целыми. Скопируйте готовый список.",
+      },
+      sv: {
+        name: "Konvertera kommaseparerade listor",
+        description:
+          "Gör om en kolumn till en kommaseparerad lista eller dela upp en lista i rader. Byt mellan kommatecken, tabbar, semikolon och lodräta streck. Kopiera resultatet med värden inom citattecken intakta.",
+      },
+      th: {
+        name: "เครื่องมือแปลงรายการคั่นด้วยจุลภาค",
+        description:
+          "แปลงข้อมูลในคอลัมน์เป็นรายการที่คั่นด้วยจุลภาค หรือแยกรายการออกเป็นบรรทัด เปลี่ยนตัวคั่นเป็นแท็บ อัฒภาค หรือขีดแนวตั้งได้ โดยคงข้อความในเครื่องหมายคำพูดไว้ด้วยกัน แล้วคัดลอกผลลัพธ์ได้ทันที",
+      },
+      tr: {
+        name: "Virgülle Ayrılmış Liste Dönüştürücü",
+        description:
+          "Bir sütunu virgülle ayrılmış listeye dönüştürün veya listeyi satırlara ayırın. Sekme, noktalı virgül ve dikey çizgi gibi ayırıcıları değiştirin. Tırnak içindeki değerleri bölmeden sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển đổi danh sách phân tách bằng dấu phẩy",
+        description:
+          "Gộp một cột thành danh sách phân tách bằng dấu phẩy hoặc tách danh sách thành từng dòng. Đổi dấu phân cách giữa tab, dấu chấm phẩy và dấu gạch đứng. Giữ nguyên các mục trong ngoặc kép và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "逗号分隔列表转换器",
+        description:
+          "将一列数据转换为逗号分隔的列表，或将列表拆成多行。支持制表符、分号和竖线等分隔符，可保留引号内的完整内容并复制转换结果。",
+      },
+      "zh-TW": {
+        name: "逗號分隔清單轉換器",
+        description:
+          "將一欄資料轉成逗號分隔的清單，或將清單拆成每行一項。支援定位字元、分號和垂直線等分隔符號，會保留引號內的完整內容，轉換後可直接複製清單。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "add-prefix-suffix",
+      "text-line-sorter",
+      "list-comparer",
+      "csv-transposer",
+    ],
+  },
+  {
     slug: "compare-excel-csv",
     category: "spreadsheet",
     icon: "file-diff",
@@ -177056,6 +177196,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["comic-book"],
     relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
+  },
+  "comma-separated-list-converter": {
+    slug: "comma-separated-list-converter",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "comma separator",
+      "column to comma separated list",
+      "comma to newline",
+      "lines to CSV",
+      "delimited list",
+      "split list",
+      "join lines",
+      "semicolon",
+      "tab separated",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل القوائم المفصولة بفواصل",
+        description:
+          "حوّل عمودًا إلى قائمة مفصولة بفواصل أو قسّم قائمة إلى أسطر. بدّل بين الفواصل وعلامات الجدولة والفواصل المنقوطة والخطوط العمودية، وانسخ النتيجة دون تقسيم القيم المحاطة بعلامات اقتباس.",
+      },
+      de: {
+        name: "Kommagetrennte Listen umwandeln",
+        description:
+          "Wandle Spalten in kommagetrennte Listen um oder umgekehrt. Nutze auch Tabulatoren, Semikolons oder senkrechte Striche und kopiere das Ergebnis. Werte in Anführungszeichen bleiben zusammen.",
+      },
+      en: {
+        name: "Comma-Separated List Converter",
+        description:
+          "Turn a column into a comma-separated list or split a list into lines. Convert tabs, semicolons and pipes, keep quoted values together and copy the result.",
+      },
+      es: {
+        name: "Conversor de listas separadas por comas",
+        description:
+          "Convierte una columna en una lista separada por comas o divide una lista en líneas. También puedes usar tabulaciones, puntos y comas o barras verticales. Los valores entre comillas se mantienen unidos al convertir y copiar la lista.",
+      },
+      fr: {
+        name: "Convertisseur de listes séparées par des virgules",
+        description:
+          "Transformez une colonne en liste de valeurs séparées par des virgules ou passez à un élément par ligne. Convertissez aussi les tabulations, les points-virgules et les barres verticales sans scinder les valeurs entre guillemets, puis copiez le résultat.",
+      },
+      he: {
+        name: "ממיר רשימות מופרדות בפסיקים",
+        description:
+          "המירו עמודה לרשימה מופרדת בפסיקים או פצלו רשימה לשורות. החליפו בין פסיקים, טאבים, סימני נקודה ופסיק וקווים אנכיים והעתיקו את התוצאה. ערכים במירכאות נשארים שלמים.",
+      },
+      hi: {
+        name: "कॉमा से अलग की गई सूची का कनवर्टर",
+        description:
+          "कॉलम को कॉमा से अलग की गई सूची में बदलें या सूची के हर आइटम को अलग पंक्ति में लिखें। टैब, सेमीकोलन और पाइप बदलें, डबल कोट में लिखे मान एक साथ रखें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Daftar dengan Pemisah Koma",
+        description:
+          "Ubah satu kolom menjadi daftar yang dipisahkan koma atau pisahkan daftar menjadi beberapa baris. Ganti pemisah tab, titik koma, atau garis vertikal dan salin hasilnya. Nilai dalam tanda kutip tetap utuh.",
+      },
+      it: {
+        name: "Convertitore di elenchi separati da virgole",
+        description:
+          "Trasforma una colonna in un elenco separato da virgole o dividi un elenco in righe. Puoi anche usare tabulazioni, punti e virgola e barre verticali. Copia il risultato mantenendo uniti i valori tra virgolette.",
+      },
+      ja: {
+        name: "カンマ区切りリスト変換ツール",
+        description:
+          "縦1列のデータをカンマ区切りに変換したり、リストを1行1項目に分割したりできます。タブ、セミコロン、縦棒にも対応。引用符で囲んだ値は1項目として扱い、変換結果をコピーできます。",
+      },
+      ko: {
+        name: "쉼표로 구분된 목록 변환기",
+        description:
+          "한 열의 데이터를 쉼표로 구분된 목록으로 바꾸거나 목록을 한 줄에 한 항목씩 나누세요. 탭, 세미콜론, 세로줄도 구분 기호로 사용할 수 있습니다. 큰따옴표로 묶은 값은 한 항목으로 유지되며 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Senarai Dipisahkan Koma",
+        description:
+          "Tukar satu lajur kepada senarai yang dipisahkan dengan koma atau pecahkan senarai kepada beberapa baris. Tukar pemisah tab, koma bernoktah dan garis menegak tanpa memecahkan nilai dalam tanda petikan, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Kommagescheiden lijst omzetten",
+        description:
+          "Zet een kolom om in een kommagescheiden lijst of splits een lijst op in regels. Wissel tussen komma’s, tabs, puntkomma’s en verticale strepen. Waarden tussen aanhalingstekens blijven bij elkaar. Kopieer daarna de lijst.",
+      },
+      no: {
+        name: "Konverter kommaseparerte lister",
+        description:
+          "Gjør en kolonne om til en kommaseparert liste eller del en liste opp i linjer. Bytt mellom komma, tabulator, semikolon og loddrett strek. Behold verdier i anførselstegn samlet og kopier resultatet.",
+      },
+      pl: {
+        name: "Konwerter list rozdzielanych przecinkami",
+        description:
+          "Zamień kolumnę na listę rozdzielaną przecinkami lub podziel listę na wiersze. Zmieniaj separatory, takie jak tabulatory, średniki i pionowe kreski, a następnie skopiuj wynik. Wartości w cudzysłowach pozostają w całości.",
+      },
+      pt: {
+        name: "Conversor de listas separadas por vírgulas",
+        description:
+          "Transforme uma coluna em uma lista separada por vírgulas ou divida uma lista em linhas. Use também tabulação, ponto e vírgula ou barra vertical. Copie o resultado sem dividir os itens entre aspas.",
+      },
+      ru: {
+        name: "Столбец в список через запятую и обратно",
+        description:
+          "Преобразуйте столбец в список через запятую или разбейте список на строки. Можно выбрать табуляцию, точку с запятой или вертикальную черту. Значения в кавычках останутся целыми. Скопируйте готовый список.",
+      },
+      sv: {
+        name: "Konvertera kommaseparerade listor",
+        description:
+          "Gör om en kolumn till en kommaseparerad lista eller dela upp en lista i rader. Byt mellan kommatecken, tabbar, semikolon och lodräta streck. Kopiera resultatet med värden inom citattecken intakta.",
+      },
+      th: {
+        name: "เครื่องมือแปลงรายการคั่นด้วยจุลภาค",
+        description:
+          "แปลงข้อมูลในคอลัมน์เป็นรายการที่คั่นด้วยจุลภาค หรือแยกรายการออกเป็นบรรทัด เปลี่ยนตัวคั่นเป็นแท็บ อัฒภาค หรือขีดแนวตั้งได้ โดยคงข้อความในเครื่องหมายคำพูดไว้ด้วยกัน แล้วคัดลอกผลลัพธ์ได้ทันที",
+      },
+      tr: {
+        name: "Virgülle Ayrılmış Liste Dönüştürücü",
+        description:
+          "Bir sütunu virgülle ayrılmış listeye dönüştürün veya listeyi satırlara ayırın. Sekme, noktalı virgül ve dikey çizgi gibi ayırıcıları değiştirin. Tırnak içindeki değerleri bölmeden sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển đổi danh sách phân tách bằng dấu phẩy",
+        description:
+          "Gộp một cột thành danh sách phân tách bằng dấu phẩy hoặc tách danh sách thành từng dòng. Đổi dấu phân cách giữa tab, dấu chấm phẩy và dấu gạch đứng. Giữ nguyên các mục trong ngoặc kép và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "逗号分隔列表转换器",
+        description:
+          "将一列数据转换为逗号分隔的列表，或将列表拆成多行。支持制表符、分号和竖线等分隔符，可保留引号内的完整内容并复制转换结果。",
+      },
+      "zh-TW": {
+        name: "逗號分隔清單轉換器",
+        description:
+          "將一欄資料轉成逗號分隔的清單，或將清單拆成每行一項。支援定位字元、分號和垂直線等分隔符號，會保留引號內的完整內容，轉換後可直接複製清單。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "add-prefix-suffix",
+      "text-line-sorter",
+      "list-comparer",
+      "csv-transposer",
+    ],
   },
   "compare-excel-csv": {
     slug: "compare-excel-csv",

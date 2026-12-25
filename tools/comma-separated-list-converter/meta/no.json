@@ -1,0 +1,4 @@
+{
+  "name": "Konverter kommaseparerte lister",
+  "description": "Gjør en kolonne om til en kommaseparert liste eller del en liste opp i linjer. Bytt mellom komma, tabulator, semikolon og loddrett strek. Behold verdier i anførselstegn samlet og kopier resultatet."
+}

@@ -17206,6 +17206,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "comma-separated-list-converter",
+    language: "ar",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "de",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "en",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "es",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "fr",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "he",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "hi",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "id",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "it",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "ja",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "ko",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "ms",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "nl",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "no",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "pl",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "pt",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "ru",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "sv",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "th",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "tr",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "vi",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "comma-separated-list-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "compare-excel-csv",
     language: "ar",
   },

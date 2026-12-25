@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de listas separadas por comas",
+  "description": "Convierte una columna en una lista separada por comas o divide una lista en líneas. También puedes usar tabulaciones, puntos y comas o barras verticales. Los valores entre comillas se mantienen unidos al convertir y copiar la lista."
+}

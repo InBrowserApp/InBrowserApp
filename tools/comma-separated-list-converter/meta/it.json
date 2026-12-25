@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di elenchi separati da virgole",
+  "description": "Trasforma una colonna in un elenco separato da virgole o dividi un elenco in righe. Puoi anche usare tabulazioni, punti e virgola e barre verticali. Copia il risultato mantenendo uniti i valori tra virgolette."
+}

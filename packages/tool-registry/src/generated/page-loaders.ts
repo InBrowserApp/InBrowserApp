@@ -243,6 +243,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "color-palette-generator": () => import("@tool/color-palette-generator/page"),
   "color-picker": () => import("@tool/color-picker/page"),
   "comic-image-extractor": () => import("@tool/comic-image-extractor/page"),
+  "comma-separated-list-converter": () =>
+    import("@tool/comma-separated-list-converter/page"),
   "compare-excel-csv": () => import("@tool/compare-excel-csv/page"),
   "compare-excel-workbooks": () => import("@tool/compare-excel-workbooks/page"),
   "compare-pdf": () => import("@tool/compare-pdf/page"),

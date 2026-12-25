@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera kommaseparerade listor",
+  "description": "Gör om en kolumn till en kommaseparerad lista eller dela upp en lista i rader. Byt mellan kommatecken, tabbar, semikolon och lodräta streck. Kopiera resultatet med värden inom citattecken intakta."
+}

@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "ממיר רשימות מופרדות בפסיקים",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "השוואת קובצי Excel ו־CSV",
     slug: "compare-excel-csv",

@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "Chuyển đổi danh sách phân tách bằng dấu phẩy",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "So sánh tệp Excel và CSV",
     slug: "compare-excel-csv",

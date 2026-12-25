@@ -938,6 +938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "text",
+    name: "Virgülle Ayrılmış Liste Dönüştürücü",
+    slug: "comma-separated-list-converter",
+  },
+  {
     category: "spreadsheet",
     name: "Excel ve CSV Dosyalarını Karşılaştırma",
     slug: "compare-excel-csv",
