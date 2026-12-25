@@ -3053,6 +3053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mac-to-ipv6-eui-64-converter",
   },
   {
+    category: "math",
+    name: "Calculadora de macros a calorías",
+    slug: "macros-to-calories-calculator",
+  },
+  {
     category: "network",
     name: "Visor de enlaces magnet",
     slug: "magnet-link-viewer",

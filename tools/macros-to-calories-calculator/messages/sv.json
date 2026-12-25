@@ -1,0 +1,19 @@
+{
+  "input": "Makronäringsämnen",
+  "carbs": "Kolhydrater",
+  "protein": "Protein",
+  "fat": "Fett",
+  "servings": "Antal portioner",
+  "total": "Totalt antal kalorier",
+  "portion": "Per portion",
+  "breakdown": "Andel av totala kalorier",
+  "hint": "Ange gram för hela satsen. Tomma näringsämnesfält räknas som noll.",
+  "invalid": "Ange gram som ett tal som är noll eller högre.",
+  "countError": "Ange ett helt antal portioner som är större än noll.",
+  "empty": "Ange minst en mängd näringsämnen och antalet portioner.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1,0 +1,19 @@
+{
+  "input": "Makronutrien",
+  "carbs": "Karbohidrat",
+  "protein": "Protein",
+  "fat": "Lemak",
+  "servings": "Bilangan hidangan",
+  "total": "Jumlah kalori",
+  "portion": "Setiap hidangan",
+  "breakdown": "Peratus jumlah kalori",
+  "hint": "Masukkan gram untuk seluruh adunan. Ruangan nutrien yang kosong dikira sebagai sifar.",
+  "invalid": "Masukkan gram sebagai nombor sifar atau lebih.",
+  "countError": "Masukkan bilangan hidangan sebagai nombor bulat yang lebih besar daripada sifar.",
+  "empty": "Masukkan sekurang-kurangnya satu jumlah nutrien dan bilangan hidangan.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

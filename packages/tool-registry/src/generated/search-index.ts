@@ -79057,6 +79057,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "macros-to-calories-calculator",
+    category: "math",
+    icon: "chart-pie",
+    tags: [
+      "macros to calories",
+      "grams to calories",
+      "macronutrient calculator",
+      "carbohydrate",
+      "protein",
+      "fat",
+      "kcal per serving",
+      "macro percentages",
+      "nutrition",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعرات المغذيات",
+        description:
+          "أدخل غرامات الكربوهيدرات والبروتين والدهون لحساب إجمالي السعرات والسعرات لكل حصة ونسبة الطاقة من كل مغذٍ.",
+      },
+      de: {
+        name: "Makros in Kalorien umrechnen",
+        description:
+          "Gib Kohlenhydrate, Eiweiß und Fett in Gramm ein, um die Gesamtkalorien, kcal pro Portion und den Energieanteil der einzelnen Makronährstoffe zu berechnen.",
+      },
+      en: {
+        name: "Macros to Calories Calculator",
+        description:
+          "Enter grams of carbohydrate, protein and fat to calculate total calories, kcal per serving and the percentage of energy from each macronutrient.",
+      },
+      es: {
+        name: "Calculadora de macros a calorías",
+        description:
+          "Introduce los gramos de carbohidratos, proteínas y grasas para calcular las calorías totales, las kcal por porción y el porcentaje de energía de cada macronutriente.",
+      },
+      fr: {
+        name: "Macros en calories",
+        description:
+          "Saisissez les grammes de glucides, protéines et lipides pour calculer les calories totales, les kcal par portion et la part d’énergie de chaque macronutriment.",
+      },
+      he: {
+        name: "מחשבון קלוריות למאקרו",
+        description:
+          "הזינו גרמים של פחמימות, חלבון ושומן לחישוב סך הקלוריות, הקלוריות למנה וחלקו של כל רכיב באנרגיה.",
+      },
+      hi: {
+        name: "मैक्रो से कैलोरी कैलकुलेटर",
+        description:
+          "कार्बोहाइड्रेट, प्रोटीन और वसा के ग्राम डालकर कुल कैलोरी, प्रति सर्विंग kcal और हर मैक्रोन्यूट्रिएंट से मिलने वाली ऊर्जा का प्रतिशत जानें।",
+      },
+      id: {
+        name: "Kalkulator Kalori Makro",
+        description:
+          "Masukkan gram karbohidrat, protein, dan lemak untuk menghitung total kalori, kcal per porsi, serta persentase energi dari setiap zat gizi makro.",
+      },
+      it: {
+        name: "Calcolo calorie dai macro",
+        description:
+          "Inserisci i grammi di carboidrati, proteine e grassi per calcolare le calorie totali, le kcal per porzione e la percentuale di energia di ogni macronutriente.",
+      },
+      ja: {
+        name: "三大栄養素カロリー計算",
+        description:
+          "炭水化物・たんぱく質・脂質のグラム数から、総カロリー、1食あたりの kcal、各栄養素のエネルギー比率を計算します。",
+      },
+      ko: {
+        name: "탄단지 칼로리 계산기",
+        description:
+          "탄수화물, 단백질, 지방의 그램 수를 입력해 총 칼로리, 1회 제공량당 kcal 및 각 영양소의 에너지 비율을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kalori Makro",
+        description:
+          "Masukkan gram karbohidrat, protein dan lemak untuk mengira jumlah kalori, kcal setiap hidangan dan peratus tenaga daripada setiap makronutrien.",
+      },
+      nl: {
+        name: "Macro’s naar calorieën",
+        description:
+          "Vul het aantal gram koolhydraten, eiwitten en vetten in om de totale calorieën, kcal per portie en het energieaandeel van elke macronutriënt te berekenen.",
+      },
+      no: {
+        name: "Makroer til kalorier",
+        description:
+          "Oppgi gram karbohydrater, protein og fett for å beregne totale kalorier, kcal per porsjon og energiandelen fra hvert makronæringsstoff.",
+      },
+      pl: {
+        name: "Kalkulator kalorii z makro",
+        description:
+          "Podaj gramy węglowodanów, białka i tłuszczu, aby obliczyć kalorie ogółem i na porcję oraz udział każdego makroskładnika w energii.",
+      },
+      pt: {
+        name: "Macros em calorias",
+        description:
+          "Introduza os gramas de hidratos de carbono, proteínas e gorduras para calcular as calorias totais, as kcal por porção e a percentagem de energia de cada macronutriente.",
+      },
+      ru: {
+        name: "Калькулятор калорий по БЖУ",
+        description:
+          "Введите количество углеводов, белков и жиров в граммах, чтобы рассчитать общую калорийность, калории на порцию и долю энергии каждого нутриента.",
+      },
+      sv: {
+        name: "Makron till kalorier",
+        description:
+          "Ange gram kolhydrater, protein och fett för att beräkna totala kalorier, kcal per portion och energiandelen från varje makronäringsämne.",
+      },
+      th: {
+        name: "คำนวณแคลอรีจากสารอาหาร",
+        description:
+          "ใส่ปริมาณคาร์โบไฮเดรต โปรตีน และไขมันเป็นกรัม เพื่อคำนวณแคลอรีรวม kcal ต่อหนึ่งหน่วยบริโภค และสัดส่วนพลังงานจากสารอาหารแต่ละชนิด",
+      },
+      tr: {
+        name: "Makro Kalori Hesaplama",
+        description:
+          "Toplam kaloriyi, porsiyon başına kcal değerini ve her makro besinin enerji payını hesaplamak için karbonhidrat, protein ve yağ miktarlarını gram olarak girin.",
+      },
+      vi: {
+        name: "Tính calo từ chất đa lượng",
+        description:
+          "Nhập số gam carbohydrate, protein và chất béo để tính tổng calo, kcal mỗi khẩu phần và tỷ lệ năng lượng từ từng chất.",
+      },
+      "zh-CN": {
+        name: "三大营养素热量计算器",
+        description:
+          "输入碳水化合物、蛋白质和脂肪的克数，计算总热量、每份千卡数及各营养素的能量占比。",
+      },
+      "zh-TW": {
+        name: "三大營養素熱量計算機",
+        description:
+          "輸入碳水化合物、蛋白質和脂肪的克數，計算總熱量、每份大卡數及各營養素的能量占比。",
+      },
+    },
+  },
+  {
     slug: "magnet-link-viewer",
     category: "network",
     icon: "magnet",

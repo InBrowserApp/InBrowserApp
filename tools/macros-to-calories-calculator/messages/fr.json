@@ -1,0 +1,19 @@
+{
+  "input": "Macronutriments",
+  "carbs": "Glucides",
+  "protein": "Protéines",
+  "fat": "Lipides",
+  "servings": "Nombre de portions",
+  "total": "Calories totales",
+  "portion": "Par portion",
+  "breakdown": "Part des calories totales",
+  "hint": "Indiquez les grammes pour toute la préparation. Les champs vides comptent pour zéro.",
+  "invalid": "Saisissez un nombre de grammes supérieur ou égal à zéro.",
+  "countError": "Saisissez un nombre entier de portions supérieur à zéro.",
+  "empty": "Saisissez au moins une quantité de nutriment et le nombre de portions.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

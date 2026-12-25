@@ -56122,6 +56122,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "macros-to-calories-calculator",
+    language: "ar",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "de",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "en",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "es",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "fr",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "he",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "hi",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "id",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "it",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "ja",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "ko",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "ms",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "nl",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "no",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "pl",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "pt",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "ru",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "sv",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "th",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "tr",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "vi",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "macros-to-calories-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "magnet-link-viewer",
     language: "ar",
   },

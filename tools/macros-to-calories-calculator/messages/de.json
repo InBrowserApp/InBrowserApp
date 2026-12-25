@@ -1,0 +1,19 @@
+{
+  "input": "Makronährstoffe",
+  "carbs": "Kohlenhydrate",
+  "protein": "Eiweiß",
+  "fat": "Fett",
+  "servings": "Anzahl der Portionen",
+  "total": "Kalorien gesamt",
+  "portion": "Pro Portion",
+  "breakdown": "Anteil an den Gesamtkalorien",
+  "hint": "Gib die Gramm für die gesamte Menge ein. Leere Nährstofffelder zählen als null.",
+  "invalid": "Gib eine Zahl größer oder gleich null in Gramm ein.",
+  "countError": "Gib eine ganze Zahl größer als null für die Portionen ein.",
+  "empty": "Gib mindestens eine Nährstoffmenge und die Anzahl der Portionen ein.",
+  "clear": "Zurücksetzen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

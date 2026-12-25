@@ -1,0 +1,19 @@
+{
+  "input": "Makroskładniki",
+  "carbs": "Węglowodany",
+  "protein": "Białko",
+  "fat": "Tłuszcz",
+  "servings": "Liczba porcji",
+  "total": "Kalorie ogółem",
+  "portion": "Na porcję",
+  "breakdown": "Udział w kaloriach",
+  "hint": "Podaj gramy dla całej ilości. Puste pola są traktowane jak zero.",
+  "invalid": "Podaj liczbę gramów równą zero lub większą.",
+  "countError": "Podaj liczbę całkowitą porcji większą od zera.",
+  "empty": "Podaj ilość co najmniej jednego składnika i liczbę porcji.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}
