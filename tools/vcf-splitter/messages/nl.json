@@ -1,0 +1,23 @@
+{
+  "choose": "VCF-bestand kiezen",
+  "replace": "Bestand wijzigen",
+  "drop": "Zet hier een .vcf- of .vcard-bestand neer",
+  "hint": "Maximaal 32 MiB en 20.000 contacten. Je contacten blijven op je apparaat.",
+  "example": "Voorbeeld proberen",
+  "size": "Contacten per bestand",
+  "help": "Gebruik 1 voor losse contactkaarten. Elke ZIP kan maximaal 2.000 bestanden bevatten.",
+  "split": "VCF splitsen",
+  "busy": "Splitsen…",
+  "cancel": "Annuleren",
+  "download": "ZIP downloaden",
+  "contacts": "Contacten",
+  "files": "Bestanden",
+  "range": "Contacten {first}–{last}",
+  "single": "Contact {number}",
+  "more": "Meer tonen",
+  "invalid": "Kies een bestand met volledige vCards van versie 2.1, 3.0 of 4.0.",
+  "invalidSize": "Voer een geheel getal groter dan nul in.",
+  "tooLarge": "Kies een bestand met maximaal 20.000 contacten en 32 MiB.",
+  "tooMany": "Gebruik minstens {min} contacten per bestand om maximaal 2.000 bestanden te houden.",
+  "failed": "Bestanden konden niet worden gemaakt. Probeer een kleiner adresboek."
+}

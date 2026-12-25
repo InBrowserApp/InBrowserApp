@@ -1,0 +1,23 @@
+{
+  "choose": "VCF-Datei auswählen",
+  "replace": "Datei ändern",
+  "drop": ".vcf- oder .vcard-Datei hier ablegen",
+  "hint": "Bis zu 32 MiB und 20.000 Kontakte. Deine Kontakte bleiben auf deinem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "size": "Kontakte pro Datei",
+  "help": "Verwende 1 für einzelne Kontaktkarten. Jedes ZIP kann bis zu 2.000 Dateien enthalten.",
+  "split": "VCF aufteilen",
+  "busy": "Wird aufgeteilt…",
+  "cancel": "Abbrechen",
+  "download": "ZIP herunterladen",
+  "contacts": "Kontakte",
+  "files": "Dateien",
+  "range": "Kontakte {first}–{last}",
+  "single": "Kontakt {number}",
+  "more": "Mehr anzeigen",
+  "invalid": "Wähle eine Datei mit vollständigen vCards der Version 2.1, 3.0 oder 4.0.",
+  "invalidSize": "Gib eine ganze Zahl größer als null ein.",
+  "tooLarge": "Wähle eine Datei mit höchstens 20.000 Kontakten und 32 MiB.",
+  "tooMany": "Verwende mindestens {min} Kontakte pro Datei, um höchstens 2.000 Dateien zu erhalten.",
+  "failed": "Dateien konnten nicht erstellt werden. Versuche ein kleineres Adressbuch."
+}

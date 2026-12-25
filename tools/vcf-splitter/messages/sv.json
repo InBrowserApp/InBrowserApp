@@ -1,0 +1,23 @@
+{
+  "choose": "Välj VCF-fil",
+  "replace": "Byt fil",
+  "drop": "Släpp en .vcf- eller .vcard-fil här",
+  "hint": "Högst 32 MiB och 20 000 kontakter. Kontakterna stannar på enheten.",
+  "example": "Prova ett exempel",
+  "size": "Kontakter per fil",
+  "help": "Använd 1 för separata kontaktkort. Varje ZIP kan innehålla högst 2 000 filer.",
+  "split": "Dela VCF",
+  "busy": "Delar…",
+  "cancel": "Avbryt",
+  "download": "Ladda ner ZIP",
+  "contacts": "Kontakter",
+  "files": "Filer",
+  "range": "Kontakter {first}–{last}",
+  "single": "Kontakt {number}",
+  "more": "Visa mer",
+  "invalid": "Välj en fil med fullständiga vCard i version 2.1, 3.0 eller 4.0.",
+  "invalidSize": "Ange ett heltal större än noll.",
+  "tooLarge": "Välj en fil med högst 20 000 kontakter och 32 MiB.",
+  "tooMany": "Använd minst {min} kontakter per fil för att hålla dig inom 2 000 filer.",
+  "failed": "Filerna kunde inte skapas. Prova en mindre adressbok."
+}

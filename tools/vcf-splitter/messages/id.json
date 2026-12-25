@@ -1,0 +1,23 @@
+{
+  "choose": "Pilih file VCF",
+  "replace": "Ganti file",
+  "drop": "Letakkan file .vcf atau .vcard di sini",
+  "hint": "Maksimal 32 MiB dan 20.000 kontak. Kontak tetap di perangkat Anda.",
+  "example": "Coba contoh",
+  "size": "Kontak per file",
+  "help": "Gunakan 1 untuk kartu kontak terpisah. Setiap ZIP dapat berisi hingga 2.000 file.",
+  "split": "Pisahkan VCF",
+  "busy": "Memisahkan…",
+  "cancel": "Batal",
+  "download": "Unduh ZIP",
+  "contacts": "Kontak",
+  "files": "File",
+  "range": "Kontak {first}–{last}",
+  "single": "Kontak {number}",
+  "more": "Tampilkan lebih banyak",
+  "invalid": "Pilih file dengan vCard lengkap versi 2.1, 3.0, atau 4.0.",
+  "invalidSize": "Masukkan bilangan bulat lebih dari nol.",
+  "tooLarge": "Pilih file dengan maksimal 20.000 kontak dan ukuran 32 MiB atau kurang.",
+  "tooMany": "Agar tidak melebihi 2.000 file, gunakan setidaknya {min} kontak per file.",
+  "failed": "File tidak dapat dibuat. Coba buku alamat yang lebih kecil."
+}

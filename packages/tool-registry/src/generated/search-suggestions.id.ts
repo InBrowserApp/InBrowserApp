@@ -5343,6 +5343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "document",
+    name: "Pemecah VCF",
+    slug: "vcf-splitter",
+  },
+  {
     category: "math",
     name: "Kalkulator Vektor",
     slug: "vector-calculator",

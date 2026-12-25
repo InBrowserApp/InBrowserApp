@@ -5343,6 +5343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "document",
+    name: "เครื่องมือแยก VCF",
+    slug: "vcf-splitter",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณเวกเตอร์",
     slug: "vector-calculator",

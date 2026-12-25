@@ -5343,6 +5343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "document",
+    name: "VCF 분할기",
+    slug: "vcf-splitter",
+  },
+  {
     category: "math",
     name: "벡터 계산기",
     slug: "vector-calculator",

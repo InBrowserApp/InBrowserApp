@@ -1,0 +1,23 @@
+{
+  "choose": "Pilih fail VCF",
+  "replace": "Tukar fail",
+  "drop": "Lepaskan fail .vcf atau .vcard di sini",
+  "hint": "Sehingga 32 MiB dan 20,000 kenalan. Kenalan kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "size": "Kenalan setiap fail",
+  "help": "Gunakan 1 untuk kad kenalan berasingan. Setiap ZIP boleh mengandungi sehingga 2,000 fail.",
+  "split": "Pisahkan VCF",
+  "busy": "Memisahkan…",
+  "cancel": "Batal",
+  "download": "Muat turun ZIP",
+  "contacts": "Kenalan",
+  "files": "Fail",
+  "range": "Kenalan {first}–{last}",
+  "single": "Kenalan {number}",
+  "more": "Tunjuk lagi",
+  "invalid": "Pilih fail dengan vCard lengkap versi 2.1, 3.0 atau 4.0.",
+  "invalidSize": "Masukkan nombor bulat lebih daripada sifar.",
+  "tooLarge": "Pilih fail dengan sehingga 20,000 kenalan dan saiz 32 MiB atau kurang.",
+  "tooMany": "Untuk kekal dalam 2,000 fail, gunakan sekurang-kurangnya {min} kenalan setiap fail.",
+  "failed": "Fail tidak dapat dicipta. Cuba buku alamat lebih kecil."
+}
