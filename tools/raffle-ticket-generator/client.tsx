@@ -28,7 +28,7 @@ export default function RaffleTicketGenerator({
   const { title, details, start, count } = values
   const series = sequence(start, count)
   const layout = useMemo(
-    () => (ready ? fit(title.trim(), details.trim()) : undefined),
+    () => (ready ? fit(title, details) : undefined),
     [ready, title, details]
   )
   const numbers = series.numbers
@@ -42,11 +42,13 @@ export default function RaffleTicketGenerator({
           : undefined,
     details: layout?.error === "details" ? m.long : undefined,
     start:
-      series.error === "range"
-        ? m.range + " ≤ 99999999"
-        : series.error === "startError"
-          ? m.startError
-          : undefined,
+      series.error === "range" ? (
+        <>
+          {m.start} <bdi dir="ltr">≤ {series.maxStart}</bdi>
+        </>
+      ) : series.error === "startError" ? (
+        m.startError
+      ) : undefined,
     count: series.error === "countError" ? m.countError : undefined,
   }
   function field(key: keyof typeof values) {

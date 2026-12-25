@@ -13,14 +13,18 @@ export function sequence(start: string, count: string) {
   if (!/^\d{1,3}$/.test(amount) || +amount < 1 || +amount > 300)
     return { error: "countError" } as const
   // Every printed number must also be accepted as the start of a replacement run.
-  if (+first + +amount - 1 > 99999999) return { error: "range" } as const
+  const maxStart = 100_000_000 - Number(amount)
+  if (Number(first) > maxStart) return { error: "range", maxStart } as const
   const numbers = Array.from({ length: +amount }, (_, i) =>
     String(+first + i).padStart(first.length, "0")
   )
   return { numbers } as const
 }
 
-export function fit(title: string, details: string) {
+export function fit(rawTitle: string, rawDetails: string) {
+  // Canvas and preformatted HTML use different tab widths.
+  const title = rawTitle.trim().replaceAll("\t", " ")
+  const details = rawDetails.trim().replaceAll("\t", " ")
   if (!/[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u.test(title))
     return { error: "required" } as const
   const ctx = document.createElement("canvas").getContext("2d")!

@@ -68,7 +68,7 @@ test("prints both halves in order without padding a partially filled page", () =
   fireEvent.click(screen.getByText(m.print))
   expect(window.print).toHaveBeenCalledOnce()
   edit(m.start, "99999999")
-  expect(screen.getByRole("alert").textContent).toContain(m.range)
+  expect(screen.getByRole("alert").textContent).toContain("99999992")
   expect(sheets()).toHaveLength(0)
   edit(m.count, "1")
   expect(sheets()[0]?.children).toHaveLength(1)
@@ -89,4 +89,10 @@ test("removes stale print sheets on error and restores them on correction", () =
     edit(label, "1")
     expect(screen.getByRole("button")).toHaveProperty("disabled", false)
   }
+})
+
+test("measures and renders the same text when pasting spreadsheet cells", () => {
+  const layout = fit(" 3 PM\t4 PM\t5 PM\t6 PM\t7 PM ", " May 2\tMain  Hall ")
+  expect(layout.title).toBe("3 PM 4 PM 5 PM 6 PM 7 PM")
+  expect(layout.details).toBe("May 2 Main  Hall")
 })
