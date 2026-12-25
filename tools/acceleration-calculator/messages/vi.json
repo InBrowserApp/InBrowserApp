@@ -1,0 +1,21 @@
+{
+  "solve": "Tính",
+  "initial": "Vận tốc đầu",
+  "final": "Vận tốc cuối",
+  "time": "Thời gian trôi qua",
+  "acceleration": "Gia tốc",
+  "change": "Độ thay đổi vận tốc",
+  "displacement": "Độ dời",
+  "assumption": "Độ dời giả định gia tốc không đổi trên đường thẳng.",
+  "unit": "Đơn vị của {field}",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "empty": "Nhập ba giá trị đã biết.",
+  "invalid": "Nhập số không có dấu phân cách hàng nghìn, tối đa 20 ký tự.",
+  "positive": "Thời gian trôi qua phải lớn hơn 0.",
+  "zero": "Khi hai vận tốc bằng nhau và gia tốc bằng 0, mọi thời gian dương đều có thể.",
+  "inconsistent": "Với thời gian dương, độ thay đổi vận tốc và gia tốc phải cùng dấu và khác 0.",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

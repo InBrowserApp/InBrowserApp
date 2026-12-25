@@ -1,0 +1,21 @@
+{
+  "solve": "Oblicz",
+  "initial": "Prędkość początkowa",
+  "final": "Prędkość końcowa",
+  "time": "Czas trwania",
+  "acceleration": "Przyspieszenie",
+  "change": "Zmiana prędkości",
+  "displacement": "Przemieszczenie",
+  "assumption": "Przemieszczenie zakłada stałe przyspieszenie wzdłuż linii prostej.",
+  "unit": "Jednostka: {field}",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "empty": "Wpisz trzy znane wartości.",
+  "invalid": "Użyj liczb bez separatorów tysięcy, do 20 znaków.",
+  "positive": "Czas trwania musi być większy od zera.",
+  "zero": "Przy równych prędkościach i zerowym przyspieszeniu możliwy jest dowolny dodatni czas.",
+  "inconsistent": "Dla dodatniego czasu zmiana prędkości i przyspieszenie muszą mieć ten sam niezerowy znak.",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

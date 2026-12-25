@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de aceleração",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Simulador de curvas de titulação ácido-base",
     slug: "acid-base-titration-curve",
   },

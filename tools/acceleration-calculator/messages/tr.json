@@ -1,0 +1,21 @@
+{
+  "solve": "Hesapla",
+  "initial": "İlk hız",
+  "final": "Son hız",
+  "time": "Geçen süre",
+  "acceleration": "İvme",
+  "change": "Hız değişimi",
+  "displacement": "Yer değiştirme",
+  "assumption": "Yer değiştirme, düz bir çizgide sabit ivme varsayar.",
+  "unit": "{field} için birim",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "empty": "Bilinen üç değeri girin.",
+  "invalid": "Binlik ayırıcı olmadan en fazla 20 karakterlik sayılar kullanın.",
+  "positive": "Geçen süre sıfırdan büyük olmalıdır.",
+  "zero": "Hızlar eşit ve ivme sıfırsa herhangi bir pozitif süre mümkündür.",
+  "inconsistent": "Pozitif süre için hız değişimi ve ivme aynı sıfırdan farklı işarete sahip olmalıdır.",
+  "copy": "Hesabı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

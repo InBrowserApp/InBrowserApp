@@ -1,0 +1,21 @@
+{
+  "solve": "计算",
+  "initial": "初速度",
+  "final": "末速度",
+  "time": "经过时间",
+  "acceleration": "加速度",
+  "change": "速度变化量",
+  "displacement": "位移",
+  "assumption": "位移按加速度恒定的直线运动计算。",
+  "unit": "{field}的单位",
+  "clear": "清空",
+  "example": "加载示例",
+  "empty": "请输入三个已知值。",
+  "invalid": "请输入不带千位分隔符的数字，最多 20 个字符。",
+  "positive": "经过时间必须大于零。",
+  "zero": "初速度与末速度相等且加速度为零，无法唯一确定时间。",
+  "inconsistent": "无法得到正的时间。请检查速度变化量与加速度是否同号且均不为零。",
+  "copy": "复制计算结果",
+  "copied": "已复制",
+  "failed": "无法复制"
+}

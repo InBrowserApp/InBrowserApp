@@ -1,0 +1,4 @@
+{
+  "name": "Acceleration Calculator",
+  "description": "Find average acceleration from initial velocity, final velocity and time. Solve for either velocity or elapsed time, mix mph and km/h, and convert m/s² to g."
+}

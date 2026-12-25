@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de aceleración",
+  "description": "Calcula la aceleración media con velocidades inicial y final y tiempo. Calcula también una velocidad o el tiempo y convierte m/s² a g."
+}

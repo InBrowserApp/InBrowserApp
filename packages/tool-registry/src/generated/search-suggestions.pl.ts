@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator przyspieszenia",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Symulator krzywych miareczkowania kwasowo-zasadowego",
     slug: "acid-base-titration-curve",
   },

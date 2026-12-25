@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beregn akselerasjon",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Simulator for syre-base-titrering",
     slug: "acid-base-titration-curve",
   },

@@ -22,6 +22,7 @@
     "@tool/abc-notation-to-image-converter": "workspace:*",
     "@tool/abc-notation-to-midi-converter": "workspace:*",
     "@tool/abc-notation-to-pdf-converter": "workspace:*",
+    "@tool/acceleration-calculator": "workspace:*",
     "@tool/acid-base-titration-curve": "workspace:*",
     "@tool/add-border-to-image": "workspace:*",
     "@tool/add-line-numbers": "workspace:*",

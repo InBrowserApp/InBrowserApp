@@ -1,0 +1,21 @@
+{
+  "solve": "Calculate",
+  "initial": "Initial velocity",
+  "final": "Final velocity",
+  "time": "Elapsed time",
+  "acceleration": "Acceleration",
+  "change": "Change in velocity",
+  "displacement": "Displacement",
+  "assumption": "Displacement assumes constant acceleration along a straight line.",
+  "unit": "Unit for {field}",
+  "clear": "Clear",
+  "example": "Load example",
+  "empty": "Enter the three known values.",
+  "invalid": "Use numbers without thousands separators, up to 20 characters.",
+  "positive": "Elapsed time must be greater than zero.",
+  "zero": "With equal velocities and zero acceleration, any positive time is possible.",
+  "inconsistent": "For positive elapsed time, the velocity change and acceleration must have the same nonzero sign.",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

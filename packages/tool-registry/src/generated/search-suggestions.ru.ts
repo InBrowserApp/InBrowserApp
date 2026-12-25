@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор ускорения",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "Кривые кислотно-основного титрования",
     slug: "acid-base-titration-curve",
   },

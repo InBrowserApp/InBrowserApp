@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณความเร่ง",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "ตัวจำลองกราฟไทเทรตกรด–เบส",
     slug: "acid-base-titration-curve",
   },

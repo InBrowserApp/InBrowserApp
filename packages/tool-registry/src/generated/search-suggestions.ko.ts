@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "가속도 계산기",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "산·염기 적정 곡선 시뮬레이터",
     slug: "acid-base-titration-curve",
   },

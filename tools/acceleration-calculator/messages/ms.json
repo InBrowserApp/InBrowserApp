@@ -1,0 +1,21 @@
+{
+  "solve": "Kira",
+  "initial": "Halaju awal",
+  "final": "Halaju akhir",
+  "time": "Masa berlalu",
+  "acceleration": "Pecutan",
+  "change": "Perubahan halaju",
+  "displacement": "Sesaran",
+  "assumption": "Sesaran mengandaikan pecutan malar sepanjang garis lurus.",
+  "unit": "Unit untuk {field}",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "empty": "Masukkan tiga nilai yang diketahui.",
+  "invalid": "Gunakan nombor tanpa pemisah ribu, sehingga 20 aksara.",
+  "positive": "Masa berlalu mesti lebih daripada sifar.",
+  "zero": "Dengan halaju sama dan pecutan sifar, sebarang masa positif boleh berlaku.",
+  "inconsistent": "Untuk masa positif, perubahan halaju dan pecutan mesti mempunyai tanda bukan sifar yang sama.",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

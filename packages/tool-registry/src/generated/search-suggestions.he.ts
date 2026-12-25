@@ -79,6 +79,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון תאוצה",
+    slug: "acceleration-calculator",
+  },
+  {
+    category: "science",
     name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
     slug: "acid-base-titration-curve",
   },

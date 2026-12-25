@@ -1,0 +1,21 @@
+{
+  "solve": "Calcular",
+  "initial": "Velocidad inicial",
+  "final": "Velocidad final",
+  "time": "Tiempo transcurrido",
+  "acceleration": "Aceleración",
+  "change": "Cambio de velocidad",
+  "displacement": "Desplazamiento",
+  "assumption": "El desplazamiento supone aceleración constante en línea recta.",
+  "unit": "Unidad de {field}",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "empty": "Introduce los tres valores conocidos.",
+  "invalid": "Usa números sin separadores de miles, de hasta 20 caracteres.",
+  "positive": "El tiempo transcurrido debe ser mayor que cero.",
+  "zero": "Con velocidades iguales y aceleración cero, cualquier tiempo positivo es posible.",
+  "inconsistent": "Para un tiempo positivo, el cambio de velocidad y la aceleración deben tener el mismo signo distinto de cero.",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

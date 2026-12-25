@@ -1964,6 +1964,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "acceleration-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "average acceleration",
+      "deceleration",
+      "velocity",
+      "elapsed time",
+      "displacement",
+      "kinematics",
+      "g-force",
+      "braking",
+      "0 to 60",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التسارع",
+        description:
+          "احسب التسارع المتوسط من السرعة الابتدائية والنهائية والزمن، أو احسب إحدى السرعتين أو الزمن وحوّل الوحدات.",
+      },
+      de: {
+        name: "Beschleunigung berechnen",
+        description:
+          "Berechne mittlere Beschleunigung, Anfangs- oder Endgeschwindigkeit oder Zeit und rechne m/s² in g um.",
+      },
+      en: {
+        name: "Acceleration Calculator",
+        description:
+          "Find average acceleration from initial velocity, final velocity and time. Solve for either velocity or elapsed time, mix mph and km/h, and convert m/s² to g.",
+      },
+      es: {
+        name: "Calculadora de aceleración",
+        description:
+          "Calcula la aceleración media con velocidades inicial y final y tiempo. Calcula también una velocidad o el tiempo y convierte m/s² a g.",
+      },
+      fr: {
+        name: "Calculatrice d’accélération",
+        description:
+          "Calculez l’accélération moyenne à partir des vitesses initiale et finale et du temps. Trouvez une vitesse ou la durée et convertissez m/s² en g.",
+      },
+      he: {
+        name: "מחשבון תאוצה",
+        description:
+          "חשבו תאוצה ממוצעת ממהירות התחלתית, מהירות סופית וזמן, או חשבו מהירות או זמן והמירו יחידות.",
+      },
+      hi: {
+        name: "त्वरण कैलकुलेटर",
+        description:
+          "प्रारंभिक वेग, अंतिम वेग और समय से औसत त्वरण निकालें या वेग अथवा समय ज्ञात करें और इकाइयाँ बदलें।",
+      },
+      id: {
+        name: "Kalkulator Percepatan",
+        description:
+          "Hitung percepatan rata-rata dari kecepatan awal, kecepatan akhir, dan waktu, atau cari kecepatan atau waktu dan konversi satuan.",
+      },
+      it: {
+        name: "Calcolatrice accelerazione",
+        description:
+          "Calcola l’accelerazione media da velocità iniziale, finale e tempo. Trova una velocità o il tempo e converti m/s² in g.",
+      },
+      ja: {
+        name: "加速度計算機",
+        description:
+          "初速度、終速度、時間から平均加速度を求めます。各速度や経過時間も計算でき、mphとkm/hの混用やm/s²からgへの換算にも対応します。",
+      },
+      ko: {
+        name: "가속도 계산기",
+        description:
+          "초속도, 최종 속도와 시간으로 평균 가속도를 구합니다. 속도나 경과 시간도 계산하고 mph와 km/h를 혼용하거나 m/s²를 g로 변환하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pecutan",
+        description:
+          "Kira pecutan purata daripada halaju awal, halaju akhir dan masa, atau cari halaju atau masa dan tukar unit.",
+      },
+      nl: {
+        name: "Versnelling berekenen",
+        description:
+          "Bereken gemiddelde versnelling, begin- of eindsnelheid of tijd en reken m/s² om naar g.",
+      },
+      no: {
+        name: "Beregn akselerasjon",
+        description:
+          "Beregn gjennomsnittlig akselerasjon, start- eller slutthastighet eller tid, og regn om m/s² til g.",
+      },
+      pl: {
+        name: "Kalkulator przyspieszenia",
+        description:
+          "Oblicz średnie przyspieszenie, prędkość początkową lub końcową albo czas i przelicz m/s² na g.",
+      },
+      pt: {
+        name: "Calculadora de aceleração",
+        description:
+          "Calcule a aceleração média pelas velocidades inicial e final e pelo tempo. Encontre uma velocidade ou o tempo e converta m/s² em g.",
+      },
+      ru: {
+        name: "Калькулятор ускорения",
+        description:
+          "Рассчитайте среднее ускорение, начальную или конечную скорость либо время и переведите м/с² в g.",
+      },
+      sv: {
+        name: "Beräkna acceleration",
+        description:
+          "Beräkna medelacceleration, start- eller sluthastighet eller tid och omvandla m/s² till g.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร่ง",
+        description:
+          "หาความเร่งเฉลี่ยจากความเร็วต้น ความเร็วปลาย และเวลา หรือหาความเร็วหรือเวลาที่ผ่านไป ใช้ mph และ km/h ร่วมกัน และแปลง m/s² เป็น g",
+      },
+      tr: {
+        name: "İvme Hesaplayıcı",
+        description:
+          "İlk hız, son hız ve süreden ortalama ivmeyi bulun. Bir hızı veya geçen süreyi hesaplayın ve m/s² değerini g’ye dönüştürün.",
+      },
+      vi: {
+        name: "Máy tính gia tốc",
+        description:
+          "Tính gia tốc trung bình từ vận tốc đầu, vận tốc cuối và thời gian. Tìm một vận tốc hoặc thời gian trôi qua, kết hợp mph và km/h, chuyển m/s² sang g.",
+      },
+      "zh-CN": {
+        name: "加速度计算器",
+        description:
+          "根据初速度、末速度和时间计算平均加速度，或求任一速度或经过时间。混合使用 mph 和 km/h，并将 m/s² 换算为 g。",
+      },
+      "zh-TW": {
+        name: "加速度計算機",
+        description:
+          "根據初速度、末速度和時間計算平均加速度，或求任一速度或經過時間。混合使用 mph 和 km/h，並將 m/s² 換算為 g。",
+      },
+    },
+  },
+  {
     slug: "acid-base-titration-curve",
     category: "science",
     icon: "activity",

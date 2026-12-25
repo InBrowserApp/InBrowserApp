@@ -1,0 +1,21 @@
+{
+  "solve": "Hitung",
+  "initial": "Kecepatan awal",
+  "final": "Kecepatan akhir",
+  "time": "Waktu berlalu",
+  "acceleration": "Percepatan",
+  "change": "Perubahan kecepatan",
+  "displacement": "Perpindahan",
+  "assumption": "Perpindahan mengasumsikan percepatan konstan pada garis lurus.",
+  "unit": "Satuan untuk {field}",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "empty": "Masukkan tiga nilai yang diketahui.",
+  "invalid": "Gunakan angka tanpa pemisah ribuan, hingga 20 karakter.",
+  "positive": "Waktu berlalu harus lebih dari nol.",
+  "zero": "Dengan kecepatan sama dan percepatan nol, waktu positif apa pun mungkin.",
+  "inconsistent": "Untuk waktu positif, perubahan kecepatan dan percepatan harus bertanda bukan nol yang sama.",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}
