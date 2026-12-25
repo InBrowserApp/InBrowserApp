@@ -776,6 +776,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/markdown-local-link-checker/page"),
   "markdown-previewer": () => import("@tool/markdown-previewer/page"),
   "markdown-table-editor": () => import("@tool/markdown-table-editor/page"),
+  "markdown-to-csv-converter": () =>
+    import("@tool/markdown-to-csv-converter/page"),
   "markdown-to-html-converter": () =>
     import("@tool/markdown-to-html-converter/page"),
   "markdown-to-pdf-converter": () =>

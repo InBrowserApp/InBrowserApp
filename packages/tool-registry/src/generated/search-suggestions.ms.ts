@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-table-editor",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar Jadual Markdown kepada CSV",
+    slug: "markdown-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "Penukar Markdown → HTML",
     slug: "markdown-to-html-converter",

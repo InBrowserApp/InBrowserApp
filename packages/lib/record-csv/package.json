@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./preview": "./src/preview.ts",
     ".": "./src/index.ts",
     "./record-endings": "./src/record-endings.ts",
     "./table": "./src/table.ts"

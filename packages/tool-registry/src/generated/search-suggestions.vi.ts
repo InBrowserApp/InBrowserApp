@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-table-editor",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển bảng Markdown sang CSV",
+    slug: "markdown-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "Trình chuyển Markdown → HTML",
     slug: "markdown-to-html-converter",

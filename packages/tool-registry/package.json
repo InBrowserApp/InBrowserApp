@@ -629,6 +629,7 @@
     "@tool/markdown-local-link-checker": "workspace:*",
     "@tool/markdown-previewer": "workspace:*",
     "@tool/markdown-table-editor": "workspace:*",
+    "@tool/markdown-to-csv-converter": "workspace:*",
     "@tool/markdown-to-html-converter": "workspace:*",
     "@tool/markdown-to-pdf-converter": "workspace:*",
     "@tool/markdown-to-text-converter": "workspace:*",

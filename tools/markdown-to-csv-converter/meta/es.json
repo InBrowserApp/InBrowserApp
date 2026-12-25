@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de tabla Markdown a CSV",
+  "description": "Pega Markdown o abre un archivo .md. Revisa en tu dispositivo las tablas de un README, una nota o una respuesta de chat y copia o descarga la elegida en CSV UTF-8."
+}

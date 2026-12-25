@@ -10,8 +10,8 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "papaparse": "catalog:",
-    "parse5": "catalog:"
+    "parse5": "catalog:",
+    "@workspace/record-csv": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -20,7 +20,6 @@
   },
   "devDependencies": {
     "@testing-library/react": "catalog:",
-    "@types/papaparse": "catalog:",
     "vitest": "catalog:"
   }
 }

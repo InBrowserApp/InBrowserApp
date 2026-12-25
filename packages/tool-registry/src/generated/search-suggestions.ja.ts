@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-table-editor",
   },
   {
+    category: "spreadsheet",
+    name: "Markdownの表をCSVに変換",
+    slug: "markdown-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "Markdown → HTML 変換",
     slug: "markdown-to-html-converter",

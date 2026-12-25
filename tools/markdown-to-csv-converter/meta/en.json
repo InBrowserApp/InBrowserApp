@@ -1,0 +1,4 @@
+{
+  "name": "Markdown Table to CSV Converter",
+  "description": "Paste Markdown or open a .md file, pick a table and copy or download it as UTF-8 CSV. Preview rows from README files, notes and chat responses locally."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 表格转 CSV",
+  "description": "粘贴 Markdown 或打开 .md 文件，选择表格后即可复制或下载 UTF-8 CSV。在本地预览 README、笔记或聊天回复中的表格数据。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de tableau Markdown en CSV",
+  "description": "Collez du Markdown ou ouvrez un fichier .md. Prévisualisez en local les tableaux d’un README, d’une note ou d’un chat, puis copiez ou téléchargez le tableau choisi en CSV UTF-8."
+}

@@ -57226,6 +57226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-to-html-converter",
     language: "ar",
   },
