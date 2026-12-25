@@ -7540,6 +7540,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-file-size-calculator",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio file size",
+      "recording time",
+      "WAV",
+      "PCM",
+      "MP3",
+      "bitrate",
+      "sample rate",
+      "bit depth",
+      "recording storage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الملف الصوتي ومدة التسجيل",
+        description:
+          "قدّر حجم ملفات WAV أو MP3 ومدة التسجيل حسب المساحة المتاحة. أدخل معدل العينة وعمق البت والقنوات لصوت PCM أو متوسط معدل البت.",
+      },
+      de: {
+        name: "Audiodateigröße und Aufnahmezeit berechnen",
+        description:
+          "Schätze die Größe einer WAV- oder MP3-Datei und die Aufnahmezeit für den verfügbaren Speicherplatz. Nutze Abtastrate, Bittiefe und Kanäle für PCM oder gib eine durchschnittliche Bitrate ein.",
+      },
+      en: {
+        name: "Audio File Size and Recording Time Calculator",
+        description:
+          "Estimate WAV or MP3 file size and how long you can record with the space available. Use sample rate, bit depth and channels for PCM or enter an average bitrate.",
+      },
+      es: {
+        name: "Calculadora de tamaño de archivo de audio y tiempo de grabación",
+        description:
+          "Calcula el tamaño aproximado de un archivo WAV o MP3 y el tiempo de grabación según el espacio disponible. Usa la frecuencia de muestreo, la profundidad de bits y los canales para PCM o introduce una tasa de bits media.",
+      },
+      fr: {
+        name: "Calcul de taille de fichier audio et de durée d’enregistrement",
+        description:
+          "Estimez la taille d’un fichier WAV ou MP3 et la durée d’enregistrement selon l’espace disponible. Utilisez la fréquence d’échantillonnage, la profondeur de bits et les canaux pour le PCM, ou indiquez un débit binaire moyen.",
+      },
+      he: {
+        name: "מחשבון גודל קובץ שמע וזמן הקלטה",
+        description:
+          "חשבו את גודל קובץ WAV או MP3 ואת זמן ההקלטה לפי השטח הפנוי. הזינו קצב דגימה, עומק סיביות וערוצים ל־PCM או קצב סיביות ממוצע.",
+      },
+      hi: {
+        name: "ऑडियो फ़ाइल आकार और रिकॉर्डिंग समय कैलकुलेटर",
+        description:
+          "सैंपल रेट, बिट डेप्थ और चैनल या औसत बिटरेट से WAV या MP3 फ़ाइल का आकार और उपलब्ध जगह में रिकॉर्डिंग का समय अनुमानित करें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran File Audio dan Waktu Perekaman",
+        description:
+          "Perkirakan ukuran file WAV atau MP3 dan waktu perekaman berdasarkan ruang yang tersedia. Masukkan laju sampel, kedalaman bit, dan kanal PCM atau bitrate rata-rata.",
+      },
+      it: {
+        name: "Calcolo dimensione file audio e tempo di registrazione",
+        description:
+          "Stima la dimensione di un file WAV o MP3 e il tempo di registrazione in base allo spazio disponibile. Usa frequenza di campionamento, profondità in bit e canali per il PCM oppure inserisci un bitrate medio.",
+      },
+      ja: {
+        name: "音声ファイルサイズ・録音時間計算機",
+        description:
+          "サンプルレート、ビット深度、チャンネル数または平均ビットレートから、WAV・MP3のファイルサイズと空き容量で録音できる時間を見積もります。",
+      },
+      ko: {
+        name: "오디오 파일 크기 및 녹음 시간 계산기",
+        description:
+          "샘플레이트, 비트 심도와 채널 수 또는 평균 비트레이트로 WAV·MP3 파일 크기와 남은 공간의 녹음 가능 시간을 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Fail Audio dan Masa Rakaman",
+        description:
+          "Anggarkan saiz fail WAV atau MP3 dan masa rakaman berdasarkan ruang yang tersedia. Masukkan kadar sampel, kedalaman bit dan saluran PCM atau kadar bit purata.",
+      },
+      nl: {
+        name: "Audiobestandsgrootte en opnametijd berekenen",
+        description:
+          "Schat de grootte van een WAV- of MP3-bestand en de opnametijd bij de beschikbare ruimte. Gebruik samplefrequentie, bitdiepte en kanalen voor PCM of voer een gemiddelde bitsnelheid in.",
+      },
+      no: {
+        name: "Beregn lydfilstørrelse og opptakstid",
+        description:
+          "Beregn omtrent størrelsen på en WAV- eller MP3-fil og opptakstiden med tilgjengelig lagringsplass. Bruk samplingsfrekvens, bitdybde og kanaler for PCM, eller oppgi en gjennomsnittlig bithastighet.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru pliku audio i czasu nagrywania",
+        description:
+          "Oszacuj rozmiar pliku WAV lub MP3 oraz czas nagrywania na dostępnej przestrzeni. Podaj częstotliwość próbkowania, głębię bitową i kanały PCM lub średni bitrate.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de arquivo de áudio e tempo de gravação",
+        description:
+          "Estime o tamanho de um arquivo WAV ou MP3 e o tempo de gravação para o espaço disponível. Use frequência de amostragem, profundidade de bits e canais para PCM ou informe uma taxa de bits média.",
+      },
+      ru: {
+        name: "Калькулятор размера аудиофайла и времени записи",
+        description:
+          "Рассчитайте размер WAV или MP3 и время записи по свободному месту. Укажите частоту дискретизации, разрядность и число каналов PCM либо средний битрейт.",
+      },
+      sv: {
+        name: "Beräkna ljudfilens storlek och inspelningstid",
+        description:
+          "Uppskatta storleken på en WAV- eller MP3-fil och inspelningstiden utifrån tillgängligt utrymme. Ange samplingsfrekvens, bitdjup och kanaler för PCM eller en genomsnittlig bithastighet.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดไฟล์เสียงและเวลาบันทึก",
+        description:
+          "ประมาณขนาดไฟล์ WAV หรือ MP3 และเวลาบันทึกจากพื้นที่ว่าง โดยใช้ อัตราการสุ่มตัวอย่าง, ความลึกบิต และจำนวนช่องสัญญาณ หรือบิตเรตเฉลี่ย",
+      },
+      tr: {
+        name: "Ses Dosyası Boyutu ve Kayıt Süresi Hesaplama",
+        description:
+          "WAV veya MP3 dosya boyutunu ve kullanılabilir alanla kayıt süresini hesaplayın. PCM için örnekleme hızı, bit derinliği ve kanalları veya ortalama bit hızını girin.",
+      },
+      vi: {
+        name: "Công cụ tính dung lượng tệp âm thanh và thời gian ghi âm",
+        description:
+          "Ước tính dung lượng tệp WAV, MP3 và thời gian ghi âm theo dung lượng trống, tần số lấy mẫu, độ sâu bit, số kênh hoặc bitrate trung bình.",
+      },
+      "zh-CN": {
+        name: "音频文件大小和录音时长计算器",
+        description:
+          "根据采样率、位深和声道数或平均比特率，估算 WAV、MP3 文件大小及可用空间能录制的时长。",
+      },
+      "zh-TW": {
+        name: "音訊檔案大小與錄音時間計算器",
+        description:
+          "依取樣率、位元深度及聲道數或平均位元率，估算 WAV、MP3 檔案大小與可用空間能錄製的時間。",
+      },
+    },
+  },
+  {
     slug: "audio-loudness-normalizer",
     category: "audio",
     icon: "volume-2",

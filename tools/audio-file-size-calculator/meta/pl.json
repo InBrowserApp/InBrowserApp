@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator rozmiaru pliku audio i czasu nagrywania",
+  "description": "Oszacuj rozmiar pliku WAV lub MP3 oraz czas nagrywania na dostępnej przestrzeni. Podaj częstotliwość próbkowania, głębię bitową i kanały PCM lub średni bitrate."
+}

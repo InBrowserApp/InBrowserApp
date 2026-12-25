@@ -5338,6 +5338,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-file-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-file-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-loudness-normalizer",
     language: "ar",
   },

@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator Saiz Fail Audio dan Masa Rakaman",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Penyama Kelantangan Audio",
     slug: "audio-loudness-normalizer",
   },

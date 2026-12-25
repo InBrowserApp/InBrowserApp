@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio File Size and Recording Time Calculator",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Audio Loudness Normalizer",
     slug: "audio-loudness-normalizer",
   },

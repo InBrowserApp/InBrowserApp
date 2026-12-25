@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ukuran File Audio dan Waktu Perekaman",
+  "description": "Perkirakan ukuran file WAV atau MP3 dan waktu perekaman berdasarkan ruang yang tersedia. Masukkan laju sampel, kedalaman bit, dan kanal PCM atau bitrate rata-rata."
+}

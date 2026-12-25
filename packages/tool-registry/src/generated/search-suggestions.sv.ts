@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Beräkna ljudfilens storlek och inspelningstid",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Normalisera ljudnivån (LUFS)",
     slug: "audio-loudness-normalizer",
   },

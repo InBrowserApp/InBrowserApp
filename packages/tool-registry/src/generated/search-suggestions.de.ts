@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audiodateigröße und Aufnahmezeit berechnen",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Audio-Lautheit normalisieren",
     slug: "audio-loudness-normalizer",
   },

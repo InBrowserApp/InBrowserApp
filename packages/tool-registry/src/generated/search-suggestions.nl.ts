@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audiobestandsgrootte en opnametijd berekenen",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Audio normaliseren (LUFS)",
     slug: "audio-loudness-normalizer",
   },

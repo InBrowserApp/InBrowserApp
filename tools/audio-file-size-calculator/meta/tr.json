@@ -1,0 +1,4 @@
+{
+  "name": "Ses Dosyası Boyutu ve Kayıt Süresi Hesaplama",
+  "description": "WAV veya MP3 dosya boyutunu ve kullanılabilir alanla kayıt süresini hesaplayın. PCM için örnekleme hızı, bit derinliği ve kanalları veya ortalama bit hızını girin."
+}

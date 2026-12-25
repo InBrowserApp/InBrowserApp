@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音訊檔案大小與錄音時間計算器",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "音訊響度標準化",
     slug: "audio-loudness-normalizer",
   },

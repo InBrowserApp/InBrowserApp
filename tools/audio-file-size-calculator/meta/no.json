@@ -1,0 +1,4 @@
+{
+  "name": "Beregn lydfilstørrelse og opptakstid",
+  "description": "Beregn omtrent størrelsen på en WAV- eller MP3-fil og opptakstiden med tilgjengelig lagringsplass. Bruk samplingsfrekvens, bitdybde og kanaler for PCM, eller oppgi en gjennomsnittlig bithastighet."
+}

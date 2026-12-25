@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna ljudfilens storlek och inspelningstid",
+  "description": "Uppskatta storleken på en WAV- eller MP3-fil och inspelningstiden utifrån tillgängligt utrymme. Ange samplingsfrekvens, bitdjup och kanaler för PCM eller en genomsnittlig bithastighet."
+}

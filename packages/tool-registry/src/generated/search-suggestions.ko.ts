@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "오디오 파일 크기 및 녹음 시간 계산기",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "오디오 라우드니스 정규화",
     slug: "audio-loudness-normalizer",
   },

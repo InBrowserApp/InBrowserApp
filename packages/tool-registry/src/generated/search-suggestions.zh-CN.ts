@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音频文件大小和录音时长计算器",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "音频响度标准化",
     slug: "audio-loudness-normalizer",
   },

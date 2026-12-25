@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Công cụ tính dung lượng tệp âm thanh và thời gian ghi âm",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Chuẩn hóa âm lượng (LUFS)",
     slug: "audio-loudness-normalizer",
   },
