@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatrice test t per due campioni",
+  "description": "Confronta due medie indipendenti con il test t di Welch. Inserisci dimensione, media e deviazione standard per valore p bilaterale e intervallo di confidenza al 95%."
+}

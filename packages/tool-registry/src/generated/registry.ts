@@ -144772,6 +144772,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "two-sample-t-test-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "two-sample t-test",
+      "Welch’s t-test",
+      "independent samples",
+      "p-value",
+      "mean difference",
+      "confidence interval",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار t لعينتين",
+        description:
+          "قارن متوسطي مجموعتين مستقلتين باختبار t لويلش واحصل على قيمة p ثنائية الطرف وفترة ثقة ⁦95%⁩.",
+      },
+      de: {
+        name: "Zweistichproben-t-Test",
+        description:
+          "Vergleiche zwei unabhängige Mittelwerte mit dem Welch-t-Test und erhalte einen zweiseitigen p-Wert und ein 95%-Konfidenzintervall.",
+      },
+      en: {
+        name: "Two-Sample t-Test Calculator",
+        description:
+          "Compare two independent means with Welch’s t-test. Enter each sample’s size, mean and standard deviation to get a two-sided p-value and a 95% confidence interval.",
+      },
+      es: {
+        name: "Calculadora de prueba t para dos muestras",
+        description:
+          "Compara dos medias independientes con la prueba t de Welch. Introduce tamaño, media y desviación estándar para obtener valor p bilateral e intervalo de confianza del 95%.",
+      },
+      fr: {
+        name: "Calculatrice de test t à deux échantillons",
+        description:
+          "Comparez deux moyennes indépendantes avec le test t de Welch. Saisissez taille, moyenne et écart-type pour obtenir une valeur p bilatérale et un intervalle de confiance à 95 %.",
+      },
+      he: {
+        name: "מחשבון מבחן t לשני מדגמים",
+        description:
+          "השוו שני ממוצעים בלתי תלויים במבחן t של וולש וקבלו ערך p דו־צדדי ורווח סמך של 95%.",
+      },
+      hi: {
+        name: "दो नमूनों का t-परीक्षण कैलकुलेटर",
+        description:
+          "वेल्च t-परीक्षण से दो स्वतंत्र माध्यों की तुलना करें और द्विपक्षीय p-मान तथा 95% विश्वास अंतराल पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji t Dua Sampel",
+        description:
+          "Bandingkan dua rata-rata independen dengan uji t Welch dan dapatkan nilai p dua sisi serta selang kepercayaan 95%.",
+      },
+      it: {
+        name: "Calcolatrice test t per due campioni",
+        description:
+          "Confronta due medie indipendenti con il test t di Welch. Inserisci dimensione, media e deviazione standard per valore p bilaterale e intervallo di confidenza al 95%.",
+      },
+      ja: {
+        name: "2標本t検定計算機",
+        description:
+          "Welchのt検定で独立した2群の平均を比較。各標本の数、平均、標本標準偏差から両側p値と95%信頼区間を求めます。",
+      },
+      ko: {
+        name: "두 표본 t-검정 계산기",
+        description:
+          "웰치 t-검정으로 독립된 두 평균을 비교합니다. 각 표본의 크기, 평균, 표본 표준편차로 양측 p값과 95% 신뢰구간을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian t Dua Sampel",
+        description:
+          "Bandingkan dua min bebas dengan ujian t Welch dan dapatkan nilai p dua hala serta selang keyakinan 95%.",
+      },
+      nl: {
+        name: "T-toets voor twee steekproeven",
+        description:
+          "Vergelijk twee onafhankelijke gemiddelden met Welch’s t-toets en krijg een tweezijdige p-waarde en een 95%-betrouwbaarheidsinterval.",
+      },
+      no: {
+        name: "T-test for to utvalg",
+        description:
+          "Sammenlign to uavhengige gjennomsnitt med Welchs t-test og få en tosidig p-verdi og et 95 % konfidensintervall.",
+      },
+      pl: {
+        name: "Test t dla dwóch prób",
+        description:
+          "Porównaj dwie niezależne średnie testem t Welcha i uzyskaj dwustronną wartość p oraz 95% przedział ufności.",
+      },
+      pt: {
+        name: "Calculadora de teste t para duas amostras",
+        description:
+          "Compare duas médias independentes com o teste t de Welch. Insira tamanho, média e desvio padrão para obter valor p bilateral e intervalo de confiança de 95%.",
+      },
+      ru: {
+        name: "t-тест для двух выборок",
+        description:
+          "Сравните два независимых средних t-тестом Уэлча и получите двустороннее p-значение и 95%-й доверительный интервал.",
+      },
+      sv: {
+        name: "T-test för två stickprov",
+        description:
+          "Jämför två oberoende medelvärden med Welchs t-test och få ett tvåsidigt p-värde och ett 95 % konfidensintervall.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ t สองกลุ่มตัวอย่าง",
+        description:
+          "เปรียบเทียบค่าเฉลี่ยอิสระสองกลุ่มด้วยการทดสอบ t ของ Welch ป้อนขนาด ค่าเฉลี่ย และส่วนเบี่ยงเบนมาตรฐานตัวอย่างเพื่อดูค่า p แบบสองด้านและช่วงความเชื่อมั่น 95%",
+      },
+      tr: {
+        name: "İki Örneklem t Testi Hesaplayıcı",
+        description:
+          "Welch t testiyle iki bağımsız ortalamayı karşılaştırın. İki yönlü p değeri ve %95 güven aralığı için örneklem büyüklüğü, ortalama ve standart sapmayı girin.",
+      },
+      vi: {
+        name: "Máy tính kiểm định t hai mẫu",
+        description:
+          "So sánh trung bình của hai nhóm độc lập bằng kiểm định t Welch. Nhập cỡ mẫu, trung bình và độ lệch chuẩn mẫu để nhận giá trị p hai phía và khoảng tin cậy 95%.",
+      },
+      "zh-CN": {
+        name: "双样本 t 检验计算器",
+        description:
+          "使用 Welch t 检验比较两个独立样本的均值。输入每组样本量、均值和标准差，得到双侧 p 值和 95% 置信区间。",
+      },
+      "zh-TW": {
+        name: "雙樣本 t 檢定計算機",
+        description:
+          "使用 Welch t 檢定比較兩個獨立樣本的平均數。輸入每組樣本數、平均數和標準差，得到雙尾 p 值和 95% 信賴區間。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "confidence-interval-calculator",
+    ],
+  },
+  {
     slug: "typing-speed-test",
     category: "text",
     secondaryCategories: ["device"],
@@ -304951,6 +305087,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-bleed-checker",
       "printer-test-page-generator",
       "pdf-viewer",
+    ],
+  },
+  "two-sample-t-test-calculator": {
+    slug: "two-sample-t-test-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "two-sample t-test",
+      "Welch’s t-test",
+      "independent samples",
+      "p-value",
+      "mean difference",
+      "confidence interval",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار t لعينتين",
+        description:
+          "قارن متوسطي مجموعتين مستقلتين باختبار t لويلش واحصل على قيمة p ثنائية الطرف وفترة ثقة ⁦95%⁩.",
+      },
+      de: {
+        name: "Zweistichproben-t-Test",
+        description:
+          "Vergleiche zwei unabhängige Mittelwerte mit dem Welch-t-Test und erhalte einen zweiseitigen p-Wert und ein 95%-Konfidenzintervall.",
+      },
+      en: {
+        name: "Two-Sample t-Test Calculator",
+        description:
+          "Compare two independent means with Welch’s t-test. Enter each sample’s size, mean and standard deviation to get a two-sided p-value and a 95% confidence interval.",
+      },
+      es: {
+        name: "Calculadora de prueba t para dos muestras",
+        description:
+          "Compara dos medias independientes con la prueba t de Welch. Introduce tamaño, media y desviación estándar para obtener valor p bilateral e intervalo de confianza del 95%.",
+      },
+      fr: {
+        name: "Calculatrice de test t à deux échantillons",
+        description:
+          "Comparez deux moyennes indépendantes avec le test t de Welch. Saisissez taille, moyenne et écart-type pour obtenir une valeur p bilatérale et un intervalle de confiance à 95 %.",
+      },
+      he: {
+        name: "מחשבון מבחן t לשני מדגמים",
+        description:
+          "השוו שני ממוצעים בלתי תלויים במבחן t של וולש וקבלו ערך p דו־צדדי ורווח סמך של 95%.",
+      },
+      hi: {
+        name: "दो नमूनों का t-परीक्षण कैलकुलेटर",
+        description:
+          "वेल्च t-परीक्षण से दो स्वतंत्र माध्यों की तुलना करें और द्विपक्षीय p-मान तथा 95% विश्वास अंतराल पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji t Dua Sampel",
+        description:
+          "Bandingkan dua rata-rata independen dengan uji t Welch dan dapatkan nilai p dua sisi serta selang kepercayaan 95%.",
+      },
+      it: {
+        name: "Calcolatrice test t per due campioni",
+        description:
+          "Confronta due medie indipendenti con il test t di Welch. Inserisci dimensione, media e deviazione standard per valore p bilaterale e intervallo di confidenza al 95%.",
+      },
+      ja: {
+        name: "2標本t検定計算機",
+        description:
+          "Welchのt検定で独立した2群の平均を比較。各標本の数、平均、標本標準偏差から両側p値と95%信頼区間を求めます。",
+      },
+      ko: {
+        name: "두 표본 t-검정 계산기",
+        description:
+          "웰치 t-검정으로 독립된 두 평균을 비교합니다. 각 표본의 크기, 평균, 표본 표준편차로 양측 p값과 95% 신뢰구간을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian t Dua Sampel",
+        description:
+          "Bandingkan dua min bebas dengan ujian t Welch dan dapatkan nilai p dua hala serta selang keyakinan 95%.",
+      },
+      nl: {
+        name: "T-toets voor twee steekproeven",
+        description:
+          "Vergelijk twee onafhankelijke gemiddelden met Welch’s t-toets en krijg een tweezijdige p-waarde en een 95%-betrouwbaarheidsinterval.",
+      },
+      no: {
+        name: "T-test for to utvalg",
+        description:
+          "Sammenlign to uavhengige gjennomsnitt med Welchs t-test og få en tosidig p-verdi og et 95 % konfidensintervall.",
+      },
+      pl: {
+        name: "Test t dla dwóch prób",
+        description:
+          "Porównaj dwie niezależne średnie testem t Welcha i uzyskaj dwustronną wartość p oraz 95% przedział ufności.",
+      },
+      pt: {
+        name: "Calculadora de teste t para duas amostras",
+        description:
+          "Compare duas médias independentes com o teste t de Welch. Insira tamanho, média e desvio padrão para obter valor p bilateral e intervalo de confiança de 95%.",
+      },
+      ru: {
+        name: "t-тест для двух выборок",
+        description:
+          "Сравните два независимых средних t-тестом Уэлча и получите двустороннее p-значение и 95%-й доверительный интервал.",
+      },
+      sv: {
+        name: "T-test för två stickprov",
+        description:
+          "Jämför två oberoende medelvärden med Welchs t-test och få ett tvåsidigt p-värde och ett 95 % konfidensintervall.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ t สองกลุ่มตัวอย่าง",
+        description:
+          "เปรียบเทียบค่าเฉลี่ยอิสระสองกลุ่มด้วยการทดสอบ t ของ Welch ป้อนขนาด ค่าเฉลี่ย และส่วนเบี่ยงเบนมาตรฐานตัวอย่างเพื่อดูค่า p แบบสองด้านและช่วงความเชื่อมั่น 95%",
+      },
+      tr: {
+        name: "İki Örneklem t Testi Hesaplayıcı",
+        description:
+          "Welch t testiyle iki bağımsız ortalamayı karşılaştırın. İki yönlü p değeri ve %95 güven aralığı için örneklem büyüklüğü, ortalama ve standart sapmayı girin.",
+      },
+      vi: {
+        name: "Máy tính kiểm định t hai mẫu",
+        description:
+          "So sánh trung bình của hai nhóm độc lập bằng kiểm định t Welch. Nhập cỡ mẫu, trung bình và độ lệch chuẩn mẫu để nhận giá trị p hai phía và khoảng tin cậy 95%.",
+      },
+      "zh-CN": {
+        name: "双样本 t 检验计算器",
+        description:
+          "使用 Welch t 检验比较两个独立样本的均值。输入每组样本量、均值和标准差，得到双侧 p 值和 95% 置信区间。",
+      },
+      "zh-TW": {
+        name: "雙樣本 t 檢定計算機",
+        description:
+          "使用 Welch t 檢定比較兩個獨立樣本的平均數。輸入每組樣本數、平均數和標準差，得到雙尾 p 值和 95% 信賴區間。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "confidence-interval-calculator",
     ],
   },
   "typing-speed-test": {

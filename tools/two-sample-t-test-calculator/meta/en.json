@@ -1,0 +1,4 @@
+{
+  "name": "Two-Sample t-Test Calculator",
+  "description": "Compare two independent means with Welch’s t-test. Enter each sample’s size, mean and standard deviation to get a two-sided p-value and a 95% confidence interval."
+}

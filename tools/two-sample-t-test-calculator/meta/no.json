@@ -1,0 +1,4 @@
+{
+  "name": "T-test for to utvalg",
+  "description": "Sammenlign to uavhengige gjennomsnitt med Welchs t-test og få en tosidig p-verdi og et 95 % konfidensintervall."
+}

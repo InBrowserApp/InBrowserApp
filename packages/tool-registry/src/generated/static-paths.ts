@@ -99730,6 +99730,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "two-sample-t-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "two-sample-t-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "typing-speed-test",
     language: "ar",
   },

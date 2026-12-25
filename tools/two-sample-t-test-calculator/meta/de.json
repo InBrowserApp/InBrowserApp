@@ -1,0 +1,4 @@
+{
+  "name": "Zweistichproben-t-Test",
+  "description": "Vergleiche zwei unabhängige Mittelwerte mit dem Welch-t-Test und erhalte einen zweiseitigen p-Wert und ein 95%-Konfidenzintervall."
+}

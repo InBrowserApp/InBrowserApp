@@ -1,0 +1,4 @@
+{
+  "name": "T-test för två stickprov",
+  "description": "Jämför två oberoende medelvärden med Welchs t-test och få ett tvåsidigt p-värde och ett 95 % konfidensintervall."
+}

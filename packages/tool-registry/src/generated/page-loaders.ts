@@ -1355,6 +1355,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "truth-table-generator": () => import("@tool/truth-table-generator/page"),
   "tuck-end-box-dieline-generator": () =>
     import("@tool/tuck-end-box-dieline-generator/page"),
+  "two-sample-t-test-calculator": () =>
+    import("@tool/two-sample-t-test-calculator/page"),
   "typing-speed-test": () => import("@tool/typing-speed-test/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de test t à deux échantillons",
+  "description": "Comparez deux moyennes indépendantes avec le test t de Welch. Saisissez taille, moyenne et écart-type pour obtenir une valeur p bilatérale et un intervalle de confiance à 95 %."
+}

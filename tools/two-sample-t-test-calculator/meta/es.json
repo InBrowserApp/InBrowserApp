@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de prueba t para dos muestras",
+  "description": "Compara dos medias independientes con la prueba t de Welch. Introduce tamaño, media y desviación estándar para obtener valor p bilateral e intervalo de confianza del 95%."
+}

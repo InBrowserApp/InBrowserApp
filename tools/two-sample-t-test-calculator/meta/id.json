@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji t Dua Sampel",
+  "description": "Bandingkan dua rata-rata independen dengan uji t Welch dan dapatkan nilai p dua sisi serta selang kepercayaan 95%."
+}
