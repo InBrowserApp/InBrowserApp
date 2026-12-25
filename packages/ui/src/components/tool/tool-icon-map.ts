@@ -1,7 +1,7 @@
+import { fitnessIcons } from "./fitness-icon-map"
 import { imageIcons } from "./image-icon-map"
 import { chartIcons } from "./chart-icon-map"
 import {
-  Activity,
   Atom,
   Axis3D,
   Cog,
@@ -120,7 +120,6 @@ import {
   Triangle,
   TriangleRight,
   Save,
-  Scale,
   ScanLine,
   ScanText,
   Search,
@@ -151,9 +150,9 @@ import { timeIcons } from "./time-icon-map"
 
 export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...timeIcons,
+  ...fitnessIcons,
   ...chartIcons,
   ...imageIcons,
-  activity: Activity,
   atom: Atom,
   "axis-3d": Axis3D,
   cog: Cog,
@@ -272,7 +271,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ruler: Ruler,
   triangle: Triangle,
   "triangle-right": TriangleRight,
-  scale: Scale,
   "scan-line": ScanLine,
   "scan-text": ScanText,
   search: Search,

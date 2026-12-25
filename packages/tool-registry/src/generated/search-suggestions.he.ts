@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון משקל מרבי לחזרה אחת (1RM)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "שעון מעורר אונליין",
     slug: "online-alarm-clock",

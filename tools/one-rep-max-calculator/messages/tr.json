@@ -1,0 +1,15 @@
+{
+  "weight": "Kaldırılan ağırlık",
+  "unit": "Ağırlık birimi",
+  "reps": "Tekrar (1–10)",
+  "hint": "Tekniğinizi koruyarak bitirdiğiniz ve bir tekrar daha yapacak enerjinizin çok az kaldığı veya hiç kalmadığı bir set kullanın.",
+  "invalid": "Binlik ayırıcı kullanmadan sıfırdan büyük bir ağırlık girin.",
+  "empty": "Tahmini görmek için kaldırdığınız ağırlığı girin.",
+  "max": "Tahmini tek tekrar maksimumu",
+  "loads": "Antrenman ağırlıkları",
+  "copy": "Ağırlıkları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örneği yükle"
+}

@@ -1,0 +1,15 @@
+{
+  "weight": "Løftet vekt",
+  "unit": "Vektenhet",
+  "reps": "Repetisjoner (1–10)",
+  "hint": "Bruk et sett du avsluttet med god teknikk og lite eller ingen krefter igjen til en repetisjon til.",
+  "invalid": "Skriv inn en vekt større enn null, uten tusenskilletegn.",
+  "empty": "Skriv inn vekten du løftet for å se estimatet.",
+  "max": "Estimert repetisjonsmaksimum",
+  "loads": "Treningsvekter",
+  "copy": "Kopier vekter",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm",
+  "example": "Last inn eksempel"
+}

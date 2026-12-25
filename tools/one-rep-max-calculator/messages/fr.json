@@ -1,0 +1,15 @@
+{
+  "weight": "Poids soulevé",
+  "unit": "Unité de poids",
+  "reps": "Répétitions (1–10)",
+  "hint": "Utilisez une série terminée avec une bonne technique et peu ou pas d’énergie pour une répétition supplémentaire.",
+  "invalid": "Saisissez un poids supérieur à zéro, sans séparateur de milliers.",
+  "empty": "Saisissez le poids soulevé pour voir votre estimation.",
+  "max": "Charge maximale estimée",
+  "loads": "Charges d’entraînement",
+  "copy": "Copier les charges",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "example": "Charger un exemple"
+}

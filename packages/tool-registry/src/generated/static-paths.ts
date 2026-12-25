@@ -64770,6 +64770,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "one-rep-max-calculator",
+    language: "ar",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "de",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "en",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "es",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "fr",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "he",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "hi",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "id",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "it",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ja",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ko",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ms",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "nl",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "no",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "pl",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "pt",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ru",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "sv",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "th",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "tr",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "vi",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "online-alarm-clock",
     language: "ar",
   },

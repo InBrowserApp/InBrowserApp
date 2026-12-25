@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "1RM計算機（最大挙上重量）",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "オンラインアラーム",
     slug: "online-alarm-clock",

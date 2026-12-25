@@ -1,0 +1,15 @@
+{
+  "weight": "Beban yang diangkat",
+  "unit": "Satuan beban",
+  "reps": "Repetisi (1–10)",
+  "hint": "Gunakan set yang diselesaikan dengan teknik yang baik dan hampir atau sama sekali tidak menyisakan tenaga untuk satu repetisi lagi.",
+  "invalid": "Masukkan beban lebih dari nol, tanpa pemisah ribuan.",
+  "empty": "Masukkan beban yang diangkat untuk melihat perkiraan.",
+  "max": "Perkiraan beban maksimal satu repetisi",
+  "loads": "Beban latihan",
+  "copy": "Salin beban",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

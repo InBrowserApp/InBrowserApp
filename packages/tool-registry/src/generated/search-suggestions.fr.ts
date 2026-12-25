@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de charge maximale (1RM)",
+    slug: "one-rep-max-calculator",
+  },
+  {
     category: "time",
     name: "Réveil en ligne",
     slug: "online-alarm-clock",
