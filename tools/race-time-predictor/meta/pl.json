@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wyników biegowych",
+  "description": "Na podstawie ostatniego startu oszacuj czas na 5 km, 10 km, w półmaratonie i maratonie. Porównaj tempo na kilometr lub milę według wzoru Riegla."
+}

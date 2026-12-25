@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "दौड़ पूरी करने के समय का अनुमान",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "रेडियो टाइमकोड सिंक",
     slug: "radio-timecode",

@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "حاسبة توقّع زمن السباق",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "مزامنة رموز التوقيت الراديوية",
     slug: "radio-timecode",

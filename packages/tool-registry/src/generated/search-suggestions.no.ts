@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "Beregn forventet sluttid på løp",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "Synkronisering av radiotidskode",
     slug: "radio-timecode",

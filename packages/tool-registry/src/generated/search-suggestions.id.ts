@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "Prediksi Waktu Finis Lari",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "Sinkronisasi kode waktu radio",
     slug: "radio-timecode",

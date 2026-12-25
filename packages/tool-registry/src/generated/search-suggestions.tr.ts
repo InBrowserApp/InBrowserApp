@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "Yarış Süresi Tahmini",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "Radyo Zaman Kodu Eşitleme",
     slug: "radio-timecode",

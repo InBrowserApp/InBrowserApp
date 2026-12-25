@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "Anggaran Masa Tamat Larian",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "Penyegerakan kod masa radio",
     slug: "radio-timecode",

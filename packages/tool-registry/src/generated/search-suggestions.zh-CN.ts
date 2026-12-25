@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "跑步比赛成绩预测",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "无线电时间码同步",
     slug: "radio-timecode",

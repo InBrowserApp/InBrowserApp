@@ -78662,6 +78662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "race-time-predictor",
+    language: "ar",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "de",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "en",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "es",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "fr",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "he",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "hi",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "id",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "it",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "ja",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "ko",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "ms",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "nl",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "no",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "pl",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "pt",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "ru",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "sv",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "th",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "tr",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "vi",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "zh-CN",
+  },
+  {
+    slug: "race-time-predictor",
+    language: "zh-TW",
+  },
+  {
     slug: "radio-timecode",
     language: "ar",
   },

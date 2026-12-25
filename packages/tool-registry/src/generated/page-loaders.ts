@@ -1062,6 +1062,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/quadratic-equation-solver/page"),
   "quilt-layout-designer": () => import("@tool/quilt-layout-designer/page"),
   "quote-image-maker": () => import("@tool/quote-image-maker/page"),
+  "race-time-predictor": () => import("@tool/race-time-predictor/page"),
   "radio-timecode": () => import("@tool/radio-timecode/page"),
   "raffle-ticket-generator": () => import("@tool/raffle-ticket-generator/page"),
   "random-coordinate-generator": () =>
