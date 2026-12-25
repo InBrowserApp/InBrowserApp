@@ -29,6 +29,12 @@ type Table = {
   mapping: Mapping
 }
 
+function startsWithPair(cells: string[]) {
+  return (
+    cells.length >= 2 && decimal(cells[0]!.trim()) && decimal(cells[1]!.trim())
+  )
+}
+
 export function parse(
   text: string,
   labels: Record<Field, string>,
@@ -36,10 +42,21 @@ export function parse(
   header?: boolean
 ): { table?: Table; error?: "invalid" | "limit" } {
   if (!text.trim()) return {}
+  // Bound allocations before the CSV reader materializes rows, including blank lines.
   if (text.length > 2_000_000) return { error: "limit" }
+  const endings = /\r\n?|\n/g
+  let breaks = 0
+  while (endings.test(text)) {
+    if (++breaks > 100_000) return { error: "limit" }
+  }
   const rows: Table["rows"] = []
   try {
-    const csv = parseCsv(text, "", "utf-8", delimiter || undefined)
+    // A headerless pair like 48,12;-2,34 otherwise scores as three CSV columns.
+    const firstLine = /^[\r\n]*([^\r\n]+)/.exec(text)![1]!
+    const pairSeparator = ["\t", ";"].find((separator) =>
+      startsWithPair(firstLine.split(separator, 2))
+    )
+    const csv = parseCsv(text, "", "utf-8", delimiter || pairSeparator)
     for (const [i, cells] of csv.rows.entries()) {
       if (!csv.blankRows?.has(i)) rows.push({ cells, row: i + 1 })
     }
@@ -56,7 +73,8 @@ export function parse(
   }
   const latitude = find("latitude"),
     longitude = find("longitude")
-  const hasHeader = header ?? (latitude >= 0 || longitude >= 0)
+  const hasHeader =
+    header ?? ((latitude >= 0 || longitude >= 0) && !startsWithPair(first))
   const mapping = hasHeader
     ? {
         latitude,

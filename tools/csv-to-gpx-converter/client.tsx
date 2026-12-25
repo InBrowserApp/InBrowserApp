@@ -46,26 +46,23 @@ export default function CsvToGpxConverter({
     [source, m, delimiter, header]
   )
   const mapping = table && { ...table.mapping, ...overrides }
-  const result =
-    table && mapping && !failed ? convert(table, mapping, kind) : undefined
+  const result = table && mapping ? convert(table, mapping, kind) : undefined
   const xml = result?.xml ?? ""
-  const issue = failed
-    ? m.readError
-    : error
-      ? m[error]
-      : result?.error
-        ? m[result.error].replace(
-            "{row}",
-            result.row?.toLocaleString(lang) ?? ""
-          )
-        : ""
+  const issue = error
+    ? m[error]
+    : result?.error
+      ? m[result.error].replace("{row}", result.row?.toLocaleString(lang) ?? "")
+      : ""
+  function resetColumns() {
+    setOverrides({})
+    setHeader(undefined)
+    setDelimiter("")
+  }
   function replace(text: string) {
     file.cancel()
     setFailed(false)
     setSource(text)
-    setOverrides({})
-    setHeader(undefined)
-    setDelimiter("")
+    resetColumns()
   }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
@@ -97,6 +94,11 @@ export default function CsvToGpxConverter({
             {m.clear}
           </Button>
         </div>
+        {failed && (
+          <p role="alert" className="text-sm text-destructive">
+            {m.readError}
+          </p>
+        )}
         <Textarea
           id={id}
           data-gpx-editor=""
@@ -107,10 +109,11 @@ export default function CsvToGpxConverter({
           value={source}
           onPaste={(event) => {
             const el = event.currentTarget
-            if (el.selectionEnd - el.selectionStart === el.value.length) {
-              setOverrides({})
-              setHeader(undefined)
-            }
+            if (
+              el.value &&
+              el.selectionEnd - el.selectionStart === el.value.length
+            )
+              resetColumns()
           }}
           onChange={(e) => {
             const text = e.target.value

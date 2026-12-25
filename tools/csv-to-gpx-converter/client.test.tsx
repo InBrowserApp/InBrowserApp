@@ -41,6 +41,16 @@ test("maps headerless pairs, decimal commas and localized column names", () => {
   expect(many.count).toBe(7)
   expect(many.preview?.match(/<wpt /g)).toHaveLength(5)
 })
+test("recognizes decimal-comma pairs without headers and respects explicit choices", () => {
+  for (const separator of [";", "\t"]) {
+    const text = "48,12;-2,34\n49,15;-2,35".replaceAll(";", separator)
+    expect(run(text).xml).toContain('lat="48.12" lon="-2.34"')
+    expect(parse(text, m, ",").table?.columns).toHaveLength(3)
+  }
+  expect(run("\n,2;3,4\n1.2;7,8").xml).toContain('lat="0.2" lon="3.4"')
+  expect(run("1,2,Lat,Long\n3,4,5,6").count).toBe(2)
+  expect(run("lat,x\n1,2").error).toBe("mapping")
+})
 test("rejects partial exports and reports the first bad record", () => {
   for (const [record, error] of [
     ["1,2", "width"],
@@ -73,6 +83,7 @@ test("limits large inputs and rejects invalid quotes", () => {
     expect(parse(s, m, "").error).toBe("invalid")
   for (const s of [
     "x".repeat(2000001),
+    "1,2\n".repeat(500000),
     "1,2\n".repeat(20001),
     "a,".repeat(100),
   ])
