@@ -10,7 +10,7 @@
   "breakdown": "CTR per rad",
   "line": "Rad",
   "total": "Totalt",
-  "invalid": "Kontrollera rad {line}. Ange två icke-negativa heltal med högst 15 siffror vardera.",
+  "invalid": "Kontrollera rad {line}. Ange två icke-negativa heltal med högst 15 siffror vardera. Använd tabb mellan kolumnerna om talen innehåller mellanslag.",
   "zero": "Antalet exponeringar måste vara större än noll på rad {line}.",
   "limit": "Använd högst 1 000 rader åt gången.",
   "warning": "Antalet klick överstiger antalet exponeringar på rad {line}. Kontrollera kolumnordningen och hur klicken räknades.",

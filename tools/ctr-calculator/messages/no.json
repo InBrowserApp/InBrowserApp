@@ -10,7 +10,7 @@
   "breakdown": "CTR per rad",
   "line": "Rad",
   "total": "Totalt",
-  "invalid": "Kontroller linje {line}. Skriv inn to ikke-negative heltall med opptil 15 sifre hver.",
+  "invalid": "Kontroller linje {line}. Skriv inn to ikke-negative heltall med opptil 15 sifre hver. Bruk tabulator mellom kolonnene hvis tallene inneholder mellomrom.",
   "zero": "Antall visninger må være større enn null på linje {line}.",
   "limit": "Bruk opptil 1 000 rader om gangen.",
   "warning": "Klikk overstiger visninger på linje {line}. Kontroller kolonnerekkefølgen og hvordan klikkene er telt.",

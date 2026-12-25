@@ -61,6 +61,11 @@ test("uses total impressions, copies the breakdown and clears it", async () => {
   fireEvent.click(button(m.clear))
   expect(screen.queryByRole("table")).toBeNull()
   expect(screen.getByRole("textbox")).toBe(document.activeElement)
+  fireEvent.change(screen.getByRole("textbox"), { target: { value: "1 4" } })
+  fireEvent.click(button(m.copy))
+  expect(writeText).toHaveBeenLastCalledWith(
+    "Row\tClicks\tImpressions\tCTR\n1\t1\t4\t25%"
+  )
 })
 test("allows zero clicks, warns about repeated clicks and invalidates stale totals", () => {
   render(<Calculator lang="en" messages={m} />)
@@ -75,6 +80,7 @@ test("allows zero clicks, warns about repeated clicks and invalidates stale tota
   expect(screen.getByText(m.zero.replace("{line}", "1"))).toBeTruthy()
   change("2\t3\n4")
   fireEvent.blur(input)
+  expect(screen.getByText(m.hint)).toBeTruthy()
   expect(screen.getByText(m.invalid.replace("{line}", "2"))).toBeTruthy()
   expect(button(m.copy)).toHaveProperty("disabled", true)
 })

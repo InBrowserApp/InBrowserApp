@@ -39,25 +39,18 @@ export default function CtrCalculator({
   const headers = [m.line, m.clicks, m.impressions, m.rate]
   const breakdown =
     result?.rows.map(({ line, clicks, impressions }) => [
-      line.toLocaleString(lang),
+      counts.format(line),
       counts.format(clicks),
       counts.format(impressions),
       rate(clicks, impressions),
     ]) ?? []
-  const copy = result
-    ? [
-        headers,
-        ...breakdown,
-        [
-          m.total,
-          counts.format(result.clicks),
-          counts.format(result.impressions),
-          overall,
-        ],
-      ]
-        .map((row) => row.join("\t"))
-        .join("\n")
-    : ""
+  const clicks = result ? counts.format(result.clicks) : "—"
+  const impressions = result ? counts.format(result.impressions) : "—"
+  function copy() {
+    const rows = [headers, ...breakdown]
+    if (breakdown.length > 1) rows.push([m.total, clicks, impressions, overall])
+    return rows.map((row) => row.join("\t")).join("\n")
+  }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <div className="flex min-w-0 flex-col gap-3 rounded-xl border bg-card p-4 sm:p-5">
@@ -99,21 +92,21 @@ export default function CtrCalculator({
           aria-invalid={!!error || undefined}
           aria-describedby={id + "-hint"}
         />
-        <p
-          id={id + "-hint"}
-          aria-live="polite"
-          className={
-            error ? "text-sm text-destructive" : "text-sm text-muted-foreground"
-          }
-        >
-          {error || m.hint}
-        </p>
+        <div id={id + "-hint"} className="grid gap-1 text-sm">
+          <p className="text-muted-foreground">{m.hint}</p>
+          {error && (
+            <p role="status" className="text-destructive">
+              {error}
+            </p>
+          )}
+        </div>
       </div>
       <div className="grid min-w-0 content-center gap-4 rounded-xl border bg-muted/40 p-4 [overflow-wrap:anywhere] tabular-nums sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="font-medium">{m.overall}</span>
           <ToolCopyButton
-            key={copy}
+            key={input}
+            disabled={!result}
             value={copy}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -127,8 +120,8 @@ export default function CtrCalculator({
         </div>
         <dl className="grid gap-3">
           {[
-            [m.clicks, result ? counts.format(result.clicks) : "—"],
-            [m.impressions, result ? counts.format(result.impressions) : "—"],
+            [m.clicks, clicks],
+            [m.impressions, impressions],
           ].map(([label, value]) => (
             <div
               key={label}

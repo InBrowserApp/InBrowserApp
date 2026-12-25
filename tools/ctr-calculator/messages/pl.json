@@ -10,7 +10,7 @@
   "breakdown": "CTR według wierszy",
   "line": "Wiersz",
   "total": "Suma",
-  "invalid": "Sprawdź wiersz {line}. Wpisz dwie nieujemne liczby całkowite, każdą o długości do 15 cyfr.",
+  "invalid": "Sprawdź wiersz {line}. Wpisz dwie nieujemne liczby całkowite, każdą o długości do 15 cyfr. Jeśli liczby zawierają spacje, rozdziel kolumny tabulatorem.",
   "zero": "Liczba wyświetleń w wierszu {line} musi być większa od zera.",
   "limit": "Możesz jednorazowo użyć maksymalnie 1000 wierszy.",
   "warning": "W wierszu {line} liczba kliknięć przekracza liczbę wyświetleń. Sprawdź kolejność kolumn i sposób zliczania kliknięć.",
