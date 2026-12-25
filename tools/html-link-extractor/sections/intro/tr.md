@@ -12,7 +12,7 @@ Her satırda bir hedef için **URL’leri kopyala** kullanın. Hedefleri, bağla
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Hedef `https://example.org/prices`, bağlantı metni `Pricing` ve ilişki `nofollow` olur. HTML’deki ilk geçerli `<base href>` önceliklidir. Temel adres yoksa göreli bağlantılar göreli kalır.
+Hedef `https://example.org/prices`, bağlantı metni `Pricing` ve ilişki `nofollow` olur. HTML’deki ilk `<base href>` geçerliyse öncelik ona verilir. Temel adres yoksa göreli bağlantılar göreli kalır.
 
 ## Hangi bağlantılar dahil edilir?
 

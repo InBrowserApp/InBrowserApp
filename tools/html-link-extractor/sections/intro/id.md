@@ -12,7 +12,7 @@ Misalnya, tempel link ini dan masukkan `https://example.org/docs/start` sebagai 
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Tujuannya adalah `https://example.org/prices`, teks link adalah `Pricing`, dan relasinya adalah `nofollow`. `<base href>` valid pertama dalam HTML diutamakan. Tanpa alamat dasar, link relatif tetap relatif.
+Tujuannya adalah `https://example.org/prices`, teks link adalah `Pricing`, dan relasinya adalah `nofollow`. Jika `<base href>` pertama dalam HTML valid, nilainya akan digunakan terlebih dahulu. Tanpa alamat dasar, link relatif tetap relatif.
 
 ## Link mana yang disertakan?
 

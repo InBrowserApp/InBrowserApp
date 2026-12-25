@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-गंतव्य `https://example.org/prices`, लिंक टेक्स्ट `Pricing` और संबंध `nofollow` है। HTML में पहला मान्य `<base href>` प्राथमिकता लेता है। आधार पता न होने पर सापेक्ष लिंक वैसे ही रहते हैं।
+गंतव्य `https://example.org/prices`, लिंक टेक्स्ट `Pricing` और संबंध `nofollow` है। अगर HTML में पहला `<base href>` मान्य है, तो उसे प्राथमिकता मिलती है। आधार पता न होने पर सापेक्ष लिंक वैसे ही रहते हैं।
 
 ## कौन-से लिंक शामिल हैं?
 

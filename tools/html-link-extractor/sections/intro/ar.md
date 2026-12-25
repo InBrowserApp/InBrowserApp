@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-الوجهة هي `https://example.org/prices` ونص الرابط هو `Pricing` والعلاقة هي `nofollow`. تكون الأولوية لأول `<base href>` صالح في HTML. دون عنوان أساسي تبقى الروابط النسبية كما هي.
+الوجهة هي `https://example.org/prices` ونص الرابط هو `Pricing` والعلاقة هي `nofollow`. إذا كان أول عنصر `<base href>` في HTML صالحًا، فله الأولوية. دون عنوان أساسي تبقى الروابط النسبية كما هي.
 
 ## ما الروابط المشمولة؟
 

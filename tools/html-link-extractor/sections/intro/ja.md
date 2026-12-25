@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-リンク先は `https://example.org/prices`、リンクテキストは `Pricing`、関係は `nofollow` です。HTML 内で最初の有効な `<base href>` が優先されます。基準アドレスがなければ相対リンクはそのままです。
+リンク先は `https://example.org/prices`、リンクテキストは `Pricing`、関係は `nofollow` です。HTML 内の最初の `<base href>` が有効な場合は、その値が優先されます。基準アドレスがなければ相対リンクはそのままです。
 
 ## 対象となるリンク
 

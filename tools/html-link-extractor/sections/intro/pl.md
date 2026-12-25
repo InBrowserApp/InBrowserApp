@@ -12,7 +12,7 @@ Na przykład wklej ten link i wpisz `https://example.org/docs/start` jako URL or
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Adres docelowy to `https://example.org/prices`, tekst linku to `Pricing`, a relacja to `nofollow`. Pierwszy poprawny `<base href>` w HTML ma pierwszeństwo. Bez adresu bazowego linki względne pozostają względne.
+Adres docelowy to `https://example.org/prices`, tekst linku to `Pricing`, a relacja to `nofollow`. Jeśli pierwszy `<base href>` w kodzie HTML jest poprawny, ma pierwszeństwo. Bez adresu bazowego linki względne pozostają względne.
 
 ## Które linki są uwzględniane?
 

@@ -12,7 +12,7 @@ Füge zum Beispiel diesen Link ein und gib `https://example.org/docs/start` als 
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Das Ziel ist `https://example.org/prices`, der Linktext `Pricing` und die Beziehung `nofollow`. Das erste gültige `<base href>` im HTML hat Vorrang. Ohne Basisadresse bleiben relative Links relativ.
+Das Ziel ist `https://example.org/prices`, der Linktext `Pricing` und die Beziehung `nofollow`. Ist das erste `<base href>` im HTML gültig, hat es Vorrang. Ohne Basisadresse bleiben relative Links relativ.
 
 ## Welche Links werden erfasst?
 

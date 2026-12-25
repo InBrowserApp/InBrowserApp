@@ -12,7 +12,7 @@ For example, paste this link and enter `https://example.org/docs/start` as the o
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-The destination is `https://example.org/prices`, the link text is `Pricing` and the relationship is `nofollow`. A valid first `<base href>` in the HTML takes precedence. Without a base address, relative links stay relative.
+The destination is `https://example.org/prices`, the link text is `Pricing` and the relationship is `nofollow`. If the first `<base href>` in the HTML is valid, it takes precedence. Without a base address, relative links stay relative.
 
 ## Which links are included?
 

@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-目标地址为 `https://example.org/prices`，链接文本为 `Pricing`，关系为 `nofollow`。HTML 中第一个有效的 `<base href>` 优先。没有基地址时，相对链接保持原样。
+目标地址为 `https://example.org/prices`，链接文本为 `Pricing`，关系为 `nofollow`。如果 HTML 中的第一个 `<base href>` 有效，则优先使用它。没有基地址时，相对链接保持原样。
 
 ## 包含哪些链接？
 

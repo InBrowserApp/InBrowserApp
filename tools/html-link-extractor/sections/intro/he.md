@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-היעד הוא `https://example.org/prices`, טקסט הקישור הוא `Pricing` והקשר הוא `nofollow`. רכיב `<base href>` התקין הראשון ב־HTML מקבל קדימות. ללא כתובת בסיס, קישורים יחסיים נשארים יחסיים.
+היעד הוא `https://example.org/prices`, טקסט הקישור הוא `Pricing` והקשר הוא `nofollow`. אם רכיב ה־`<base href>` הראשון ב־HTML תקין, הוא מקבל קדימות. ללא כתובת בסיס, קישורים יחסיים נשארים יחסיים.
 
 ## אילו קישורים נכללים?
 

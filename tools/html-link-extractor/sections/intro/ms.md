@@ -12,7 +12,7 @@ Contohnya, tampal pautan ini dan masukkan `https://example.org/docs/start` sebag
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Destinasinya ialah `https://example.org/prices`, teks pautannya ialah `Pricing` dan hubungannya ialah `nofollow`. `<base href>` sah yang pertama dalam HTML diberi keutamaan. Tanpa alamat asas, pautan relatif kekal relatif.
+Destinasinya ialah `https://example.org/prices`, teks pautannya ialah `Pricing` dan hubungannya ialah `nofollow`. Jika `<base href>` pertama dalam HTML sah, nilai itu diutamakan. Tanpa alamat asas, pautan relatif kekal relatif.
 
 ## Pautan manakah yang disertakan?
 

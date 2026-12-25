@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-目的地為 `https://example.org/prices`，連結文字為 `Pricing`，關係為 `nofollow`。HTML 中第一個有效的 `<base href>` 優先。沒有基底位址時，相對連結保持原樣。
+目的地為 `https://example.org/prices`，連結文字為 `Pricing`，關係為 `nofollow`。如果 HTML 中的第一個 `<base href>` 有效，則優先使用它。沒有基底位址時，相對連結保持原樣。
 
 ## 包含哪些連結？
 

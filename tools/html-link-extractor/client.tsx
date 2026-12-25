@@ -15,6 +15,7 @@ import type { Request, Result } from "./core/links"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const previewLimit = 50
 const limit = 2 * 1024 * 1024
 const sample = `<nav>
   <a href="../prices" rel="nofollow">Pricing</a>
@@ -80,17 +81,14 @@ export default function HtmlLinkExtractor({
   }
   const clear = !!(source || page || fileState)
   const links = result && "links" in result ? result.links : []
-  const status =
-    fileState ??
-    (badPage
-      ? undefined
-      : !hasSource
-        ? "prompt"
-        : !result
-          ? "busy"
-          : "error" in result
-            ? "error"
-            : "none")
+  function outputStatus() {
+    if (fileState) return fileState
+    if (badPage) return
+    if (!hasSource) return "prompt"
+    if (!result) return "busy"
+    return "error" in result ? "error" : "none"
+  }
+  const status = outputStatus()
   const headers = [m.destination, m.label, "rel"]
   function save() {
     const csv = writeCsv(
@@ -212,17 +210,19 @@ export default function HtmlLinkExtractor({
                   </tr>
                 </thead>
                 <tbody>
-                  {links.slice(0, 50).map(({ destination, label, rel }, i) => (
-                    <tr className="border-t" key={i}>
-                      <td dir="ltr">{destination}</td>
-                      <td dir="auto">{label}</td>
-                      <td dir="ltr">{rel}</td>
-                    </tr>
-                  ))}
+                  {links
+                    .slice(0, previewLimit)
+                    .map(({ destination, label, rel }, i) => (
+                      <tr className="border-t" key={i}>
+                        <td dir="ltr">{destination}</td>
+                        <td dir="auto">{label}</td>
+                        <td dir="ltr">{rel}</td>
+                      </tr>
+                    ))}
                 </tbody>
               </table>
             </div>
-            {links.length > 50 && (
+            {links.length > previewLimit && (
               <p className="text-sm text-muted-foreground">{m.limited}</p>
             )}
           </>

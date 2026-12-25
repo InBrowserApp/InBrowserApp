@@ -1,6 +1,7 @@
 import {
   defaultTreeAdapter as tree,
   parse,
+  html,
   type DefaultTreeAdapterTypes as Nodes,
 } from "parse5"
 
@@ -50,20 +51,16 @@ function webBase(value: string, page?: string) {
 }
 export function extract({ source, page }: Request): Result {
   const doc = parse(source)
-  let base = page.trim() || undefined
+  const original = page.trim() || undefined
   const anchors: Nodes.Element[] = []
-  let foundBase = false
+  let baseHref: string | undefined
   for (const node of descendants(doc)) {
-    if (!tree.isElementNode(node)) continue
-    if (node.tagName === "base" && !foundBase) {
-      const href = attr(node, "href")
-      if (href !== undefined) {
-        base = webBase(href, base)
-        foundBase = true
-      }
-    }
+    if (!tree.isElementNode(node) || node.namespaceURI !== html.NS.HTML)
+      continue
+    if (node.tagName === "base") baseHref ??= attr(node, "href")
     if (node.tagName === "a" || node.tagName === "area") anchors.push(node)
   }
+  const base = baseHref === undefined ? original : webBase(baseHref, original)
   const links: Link[] = []
   // A long base URL can expand a small document into a very large export.
   let remaining = 8 * 1024 * 1024

@@ -12,7 +12,7 @@ Ví dụ, dán liên kết sau và nhập `https://example.org/docs/start` làm 
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Đích là `https://example.org/prices`, văn bản liên kết là `Pricing` và quan hệ là `nofollow`. `<base href>` hợp lệ đầu tiên trong HTML được ưu tiên. Nếu không có địa chỉ cơ sở, liên kết tương đối được giữ nguyên.
+Đích là `https://example.org/prices`, văn bản liên kết là `Pricing` và quan hệ là `nofollow`. Nếu `<base href>` đầu tiên trong HTML hợp lệ, giá trị đó sẽ được ưu tiên. Nếu không có địa chỉ cơ sở, liên kết tương đối được giữ nguyên.
 
 ## Những liên kết nào được đưa vào?
 

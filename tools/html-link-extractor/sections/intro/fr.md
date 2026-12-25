@@ -12,7 +12,7 @@ Par exemple, collez ce lien et saisissez `https://example.org/docs/start` comme 
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-La destination est `https://example.org/prices`, le texte du lien est `Pricing` et la relation est `nofollow`. Le premier `<base href>` valide du HTML est prioritaire. Sans adresse de base, les liens relatifs restent relatifs.
+La destination est `https://example.org/prices`, le texte du lien est `Pricing` et la relation est `nofollow`. Si le premier `<base href>` du HTML est valide, il est prioritaire. Sans adresse de base, les liens relatifs restent relatifs.
 
 ## Quels liens sont inclus ?
 

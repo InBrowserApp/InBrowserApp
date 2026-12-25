@@ -12,7 +12,7 @@
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-대상은 `https://example.org/prices`, 링크 텍스트는 `Pricing`, 관계는 `nofollow`입니다. HTML의 첫 번째 유효한 `<base href>`가 우선합니다. 기준 주소가 없으면 상대 링크는 그대로 유지됩니다.
+대상은 `https://example.org/prices`, 링크 텍스트는 `Pricing`, 관계는 `nofollow`입니다. HTML의 첫 번째 `<base href>`가 유효하면 해당 값을 우선 사용합니다. 기준 주소가 없으면 상대 링크는 그대로 유지됩니다.
 
 ## 어떤 링크가 포함되나요?
 

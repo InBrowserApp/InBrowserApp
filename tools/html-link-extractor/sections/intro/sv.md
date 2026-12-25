@@ -12,7 +12,7 @@ Klistra till exempel in den här länken och ange `https://example.org/docs/star
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Målet är `https://example.org/prices`, länktexten är `Pricing` och relationen är `nofollow`. Den första giltiga `<base href>` i HTML-koden har företräde. Utan en basadress förblir relativa länkar relativa.
+Målet är `https://example.org/prices`, länktexten är `Pricing` och relationen är `nofollow`. Om den första `<base href>` i HTML-koden är giltig har den företräde. Utan en basadress förblir relativa länkar relativa.
 
 ## Vilka länkar ingår?
 

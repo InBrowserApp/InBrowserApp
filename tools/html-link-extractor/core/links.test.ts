@@ -29,6 +29,7 @@ test("uses the first base with href and ignores invalid or unsupported bases", (
   const page = "https://example.org/start/"
   const anchor = '<a href="guide">Guide</a>'
   for (const [base, destination] of [
+    ["", "https://example.org/start/guide"],
     ["../docs/", "https://example.org/docs/guide"],
     ["https://other.org/", "https://other.org/guide"],
     ["https://[", "https://example.org/start/guide"],
@@ -55,4 +56,15 @@ test("bounds destination expansion from a repeated long base", () => {
       page: "https://example.org/" + "a".repeat(90000) + "/",
     })
   ).toEqual({ error: "error" })
+})
+
+test("only HTML elements supply links and the base address", () => {
+  const source = `<svg><base href="https://other.example/"></base>
+    <a href="vector">SVG</a>
+    <foreignObject><a href="article">Read</a></foreignObject></svg>`
+  expect(extract({ source, page: "https://example.org/" })).toEqual({
+    links: [
+      { destination: "https://example.org/article", label: "Read", rel: "" },
+    ],
+  })
 })

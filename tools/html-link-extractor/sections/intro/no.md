@@ -12,7 +12,7 @@ Lim for eksempel inn denne lenken og skriv `https://example.org/docs/start` som 
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-Målet er `https://example.org/prices`, lenketeksten er `Pricing` og relasjonen er `nofollow`. Den første gyldige `<base href>` i HTML-koden har forrang. Uten en baseadresse forblir relative lenker relative.
+Målet er `https://example.org/prices`, lenketeksten er `Pricing` og relasjonen er `nofollow`. Hvis den første `<base href>` i HTML-koden er gyldig, har den forrang. Uten en baseadresse forblir relative lenker relative.
 
 ## Hvilke lenker er inkludert?
 

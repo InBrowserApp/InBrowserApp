@@ -12,7 +12,7 @@ Plak bijvoorbeeld deze link en voer `https://example.org/docs/start` in als URL 
 <a href="../prices" rel="nofollow">Pricing</a>
 ```
 
-De bestemming is `https://example.org/prices`, de linktekst is `Pricing` en de relatie is `nofollow`. De eerste geldige `<base href>` in de HTML heeft voorrang. Zonder basisadres blijven relatieve links relatief.
+De bestemming is `https://example.org/prices`, de linktekst is `Pricing` en de relatie is `nofollow`. Als de eerste `<base href>` in de HTML geldig is, heeft die voorrang. Zonder basisadres blijven relatieve links relatief.
 
 ## Welke links worden meegenomen?
 
