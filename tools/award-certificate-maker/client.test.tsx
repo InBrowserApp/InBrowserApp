@@ -84,3 +84,28 @@ test("previews the selected certificate and prints every name without sample con
   expect(button(m.print)).toHaveProperty("disabled", true)
   expect(screen.getByLabelText(m.issuer)).toHaveProperty("value", "Art club")
 })
+
+test("only prints demo details when the example was loaded", () => {
+  render(<Maker lang="en" messages={m} />)
+  const issuer = screen.getByLabelText(m.issuer)
+  expect(issuer).toHaveProperty("value", "")
+  change(m.names, "\u200b")
+  expect(button(m.print)).toHaveProperty("disabled", true)
+  expect(screen.getByRole("img").textContent).toContain(m.sampleIssuer)
+  fireEvent.click(button(m.example))
+  change(m.names, m.sampleNames + "\n")
+  expect(document.querySelector(".award-sheet")?.textContent).toContain(
+    m.sampleIssuer
+  )
+  fireEvent.click(button(m.clear))
+  change(m.names, m.sampleNames)
+  expect(document.querySelector(".award-sheet")?.textContent).not.toContain(
+    m.sampleIssuer
+  )
+  fireEvent.click(button(m.clear))
+  change(m.issuer, "Town Hall")
+  change(m.names, "A")
+  expect(document.querySelector(".award-sheet")?.textContent).toContain(
+    "Town Hall"
+  )
+})

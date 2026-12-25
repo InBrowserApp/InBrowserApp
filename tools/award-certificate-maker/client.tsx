@@ -10,13 +10,15 @@ import {
   BookOpen,
   Eraser,
 } from "@workspace/ui/icons"
-import { fields, prepare, type Details } from "./core/awards"
+import { fields, prepare, visible, type Details } from "./core/awards"
 import { Certificate, colors } from "./certificate"
 import type english from "./messages/en.json"
 import "./award.css"
 
 export type Messages = typeof english
 type Color = keyof typeof colors
+const selectClass =
+  "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 
 export default function AwardCertificateMaker({
@@ -39,13 +41,13 @@ export default function AwardCertificateMaker({
     reason: m.sampleReason,
     issuer: m.sampleIssuer,
   }
-  const sample = !names.trim()
+  const [loaded, setLoaded] = useState(false)
+  const sample = !visible.test(names)
+  const demo = sample || loaded
   const details: Details = {
     title: edits.title ?? m.sampleTitle,
-    reason:
-      edits.reason ?? (sample || names === m.sampleNames ? m.sampleReason : ""),
-    issuer:
-      edits.issuer ?? (sample || names === m.sampleNames ? m.sampleIssuer : ""),
+    reason: edits.reason ?? (demo ? m.sampleReason : ""),
+    issuer: edits.issuer ?? (demo ? m.sampleIssuer : ""),
   }
   const { title, reason, issuer } = details
   const result = useMemo(
@@ -61,7 +63,8 @@ export default function AwardCertificateMaker({
     result?.error &&
     m[result.error].replace("{line}", result.line?.toLocaleString(lang) ?? "")
   const namesError = !result?.field && error
-  function edit(value: string) {
+  function edit(value: string, exampleLoaded: boolean) {
+    setLoaded(exampleLoaded)
     setNames(value)
     setIndex(0)
   }
@@ -79,7 +82,7 @@ export default function AwardCertificateMaker({
             className="h-auto min-h-9 max-w-full whitespace-normal"
             size="sm"
             variant="ghost"
-            onClick={() => edit(sample ? m.sampleNames : "")}
+            onClick={() => edit(sample ? m.sampleNames : "", sample)}
           >
             {sample ? <BookOpen /> : <Eraser />}
             {sample ? m.example : m.clear}
@@ -93,7 +96,12 @@ export default function AwardCertificateMaker({
           placeholder={m.sampleNames}
           className="field-sizing-fixed min-h-28 resize-y [unicode-bidi:plaintext] md:text-base"
           value={names}
-          onChange={(e) => edit(e.target.value)}
+          onChange={(e) =>
+            edit(
+              e.target.value,
+              loaded && e.target.value.trim() === m.sampleNames
+            )
+          }
           aria-invalid={!!namesError}
           aria-describedby={id + "hint"}
         />
@@ -115,7 +123,11 @@ export default function AwardCertificateMaker({
               dir="auto"
               className="h-11"
               placeholder={example[field]}
-              value={details[field]}
+              value={
+                sample && field !== "title"
+                  ? (edits[field] ?? "")
+                  : details[field]
+              }
               onChange={(e) => setEdits({ ...edits, [field]: e.target.value })}
               aria-invalid={result?.field === field}
               aria-describedby={
@@ -133,10 +145,11 @@ export default function AwardCertificateMaker({
             )}
           </div>
         ))}
-        <div className="flex flex-wrap gap-3 [&_label]:flex [&_label]:min-w-0 [&_label]:flex-col [&_label]:justify-between [&_label]:gap-1.5 [&_label]:text-sm [&_label]:font-medium [&_label:first-child]:flex-[2_1_12rem] [&_label:last-child]:flex-[1_1_7rem] [&_select]:h-11 [&_select]:w-full [&_select]:min-w-0 [&_select]:rounded-lg [&_select]:border [&_select]:border-input [&_select]:bg-background [&_select]:px-2 [&_select]:text-base [&_select]:font-normal dark:[&_select]:scheme-dark">
-          <label>
+        <div className="flex flex-wrap gap-3 text-sm font-medium">
+          <label className="flex min-w-0 flex-[2_1_12rem] flex-col justify-between gap-1.5">
             {m.color}
             <select
+              className={selectClass}
               value={color}
               onChange={(e) => setColor(e.target.value as Color)}
             >
@@ -147,9 +160,13 @@ export default function AwardCertificateMaker({
               ))}
             </select>
           </label>
-          <label>
+          <label className="flex min-w-0 flex-[1_1_7rem] flex-col justify-between gap-1.5">
             {m.paper}
-            <select value={paper} onChange={(e) => setPaper(e.target.value)}>
+            <select
+              className={selectClass}
+              value={paper}
+              onChange={(e) => setPaper(e.target.value)}
+            >
               <option value="a4">A4</option>
               <option value="letter">US Letter</option>
             </select>
@@ -190,16 +207,23 @@ export default function AwardCertificateMaker({
             </div>
           )}
         </div>
-        {result?.recipients?.[index] && (
-          <div className="overflow-hidden rounded-md border">
+        <div className="aspect-1200/820 overflow-hidden rounded-md border">
+          {result?.recipients?.[index] ? (
             <Certificate
               details={details}
               sizes={result.sizes}
               recipient={result.recipients[index]!}
               color={colors[color]}
             />
-          </div>
-        )}
+          ) : (
+            <div
+              aria-hidden="true"
+              className="grid h-full place-items-center bg-muted/40 p-4 text-center text-sm text-muted-foreground"
+            >
+              {error}
+            </div>
+          )}
+        </div>
         <Button
           className={action}
           disabled={!recipients.length}

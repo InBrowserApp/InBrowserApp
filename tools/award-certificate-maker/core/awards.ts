@@ -3,7 +3,7 @@ export type Details = Record<(typeof fields)[number], string>
 export const serif = "Georgia, 'Times New Roman', serif"
 export const sans = "Arial, sans-serif"
 
-const visible = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u
+export const visible = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u
 
 export function prepare(names: string, details: Details) {
   if (names.length > 20000) return { error: "limit" } as const
