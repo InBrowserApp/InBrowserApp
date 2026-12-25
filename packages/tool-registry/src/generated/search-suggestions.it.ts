@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "Calcolatrice budget casa",
+    slug: "home-affordability-calculator",
+  },
+  {
     category: "science",
     name: "Calcolo della potenza del motore",
     slug: "horsepower-calculator",

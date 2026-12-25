@@ -55523,6 +55523,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "home-affordability-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "home affordability calculator",
+      "how much house can I afford",
+      "house price",
+      "monthly budget",
+      "mortgage affordability",
+      "down payment",
+      "home buying",
+      "property tax",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القدرة على شراء منزل",
+        description:
+          "قدّر سعر المنزل المناسب لميزانيتك الشهرية ودفعتك المقدمة، مع ضريبة العقار والتأمين والرسوم ومقارنة معدلات الرهن.",
+      },
+      de: {
+        name: "Immobilienbudget-Rechner",
+        description:
+          "Schätze den bezahlbaren Immobilienpreis anhand von Monatsbudget und Eigenkapital. Berücksichtige Grundsteuer, Versicherung und Gebühren.",
+      },
+      en: {
+        name: "Home Affordability Calculator",
+        description:
+          "Estimate how much house you can afford from a monthly budget and down payment. Include property tax, insurance and fees, then compare mortgage rates.",
+      },
+      es: {
+        name: "Calculadora de presupuesto para vivienda",
+        description:
+          "Estima el precio de vivienda asequible según tu presupuesto mensual y entrada. Incluye impuestos, seguros y gastos y compara tasas hipotecarias.",
+      },
+      fr: {
+        name: "Calculatrice de budget immobilier",
+        description:
+          "Estimez le prix d’un logement selon votre budget mensuel et votre apport. Incluez taxe foncière, assurances et frais, puis comparez les taux de prêt.",
+      },
+      he: {
+        name: "מחשבון יכולת רכישת דירה",
+        description:
+          "העריכו מחיר בית לפי תקציב חודשי ומקדמה, כולל מס רכוש, ביטוח ועמלות, והשוו ריביות משכנתה.",
+      },
+      hi: {
+        name: "घर खरीद क्षमता कैलकुलेटर",
+        description:
+          "मासिक बजट और अग्रिम भुगतान से घर की अनुमानित कीमत जानें। संपत्ति कर, बीमा और शुल्क जोड़कर बंधक दरों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kemampuan Membeli Rumah",
+        description:
+          "Perkirakan harga rumah dari anggaran bulanan dan uang muka. Sertakan pajak properti, asuransi dan biaya, lalu bandingkan bunga KPR.",
+      },
+      it: {
+        name: "Calcolatrice budget casa",
+        description:
+          "Stima il prezzo della casa in base al budget mensile e all’anticipo. Includi imposte, assicurazioni e spese e confronta i tassi del mutuo.",
+      },
+      ja: {
+        name: "住宅購入予算計算機",
+        description:
+          "毎月の予算と頭金から購入可能な物件価格を試算。固定資産税、保険、費用を含め、住宅ローン金利を比較します。",
+      },
+      ko: {
+        name: "주택 구매 가능 금액 계산기",
+        description:
+          "월 주거 예산과 계약금으로 구매 가능한 주택 가격을 추정합니다. 재산세, 보험과 수수료를 포함하고 대출 금리를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kemampuan Membeli Rumah",
+        description:
+          "Anggarkan harga rumah daripada bajet bulanan dan bayaran pendahuluan. Sertakan cukai hartanah, insurans dan yuran serta bandingkan kadar gadai janji.",
+      },
+      nl: {
+        name: "Maximale koopprijs berekenen",
+        description:
+          "Schat de betaalbare woningprijs op basis van maandbudget en eigen inbreng, inclusief onroerendgoedbelasting, verzekering en kosten.",
+      },
+      no: {
+        name: "Hvor mye bolig har jeg råd til?",
+        description:
+          "Anslå boligpris ut fra månedsbudsjett og egenkapital, med eiendomsskatt, forsikring og gebyrer.",
+      },
+      pl: {
+        name: "Kalkulator budżetu na dom",
+        description:
+          "Oszacuj cenę domu na podstawie miesięcznego budżetu i wkładu własnego, uwzględniając podatek, ubezpieczenie i opłaty.",
+      },
+      pt: {
+        name: "Calculadora de orçamento para imóvel",
+        description:
+          "Estime o preço do imóvel conforme seu orçamento mensal e entrada. Inclua imposto, seguros e taxas e compare juros de financiamento.",
+      },
+      ru: {
+        name: "Калькулятор бюджета на жильё",
+        description:
+          "Оцените доступную цену жилья по месячному бюджету и первоначальному взносу с учётом налога, страховки и сборов.",
+      },
+      sv: {
+        name: "Hur dyr bostad har jag råd med?",
+        description:
+          "Uppskatta möjlig bostadsprisgräns från månadsbudget och kontantinsats, inklusive fastighetsskatt, försäkring och avgifter.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังซื้อบ้าน",
+        description:
+          "ประมาณราคาบ้านที่ซื้อได้จากงบรายเดือนและเงินดาวน์ รวมภาษีทรัพย์สิน ประกันและค่าธรรมเนียม พร้อมเปรียบเทียบอัตราดอกเบี้ย",
+      },
+      tr: {
+        name: "Konut Bütçesi Hesaplayıcı",
+        description:
+          "Aylık bütçeniz ve peşinatınıza göre konut fiyatını tahmin edin. Emlak vergisi, sigorta ve aidatları ekleyip konut kredisi faizlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính khả năng mua nhà",
+        description:
+          "Ước tính giá nhà phù hợp với ngân sách hàng tháng và tiền trả trước. Bao gồm thuế nhà đất, bảo hiểm, phí và so sánh lãi suất vay.",
+      },
+      "zh-CN": {
+        name: "购房负担能力计算器",
+        description:
+          "根据每月预算和首付款估算可负担的房价，纳入房产税、保险及费用并比较贷款利率。",
+      },
+      "zh-TW": {
+        name: "購屋負擔能力計算機",
+        description:
+          "根據每月預算和頭期款估算可負擔的房價，納入房屋稅、保險及費用並比較貸款利率。",
+      },
+    },
+  },
+  {
     slug: "horsepower-calculator",
     category: "science",
     icon: "gauge",
