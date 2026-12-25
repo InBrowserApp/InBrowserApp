@@ -1,0 +1,4 @@
+{
+  "name": "Konverter JSON ke SQL INSERT",
+  "description": "Konversi objek atau array JSON menjadi pernyataan SQL INSERT untuk PostgreSQL atau SQLite. Pratinjau, salin, atau unduh kode secara lokal."
+}

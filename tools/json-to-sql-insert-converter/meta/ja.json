@@ -1,0 +1,4 @@
+{
+  "name": "JSONからSQL INSERTへの変換",
+  "description": "JSONオブジェクトや配列をPostgreSQLまたはSQLite用のSQL INSERT文に変換。ブラウザー内でプレビュー、コピー、.sqlファイルのダウンロードができます。"
+}

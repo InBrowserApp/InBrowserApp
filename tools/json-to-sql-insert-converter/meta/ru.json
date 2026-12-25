@@ -1,0 +1,4 @@
+{
+  "name": "JSON в SQL INSERT",
+  "description": "Преобразуйте объект или массив JSON в инструкции SQL INSERT для PostgreSQL или SQLite. Просматривайте, копируйте или скачивайте .sql локально."
+}

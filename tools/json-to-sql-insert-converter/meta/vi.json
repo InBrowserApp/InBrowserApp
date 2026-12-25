@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON thành SQL INSERT",
+  "description": "Chuyển đối tượng hoặc mảng JSON thành lệnh SQL INSERT cho PostgreSQL hoặc SQLite. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt."
+}

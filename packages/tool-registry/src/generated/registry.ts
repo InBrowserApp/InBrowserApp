@@ -77396,6 +77396,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "json-to-sql-insert-converter",
+    category: "json",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "JSON to SQL",
+      "JSON array",
+      "SQL INSERT",
+      "database",
+      "SQLite",
+      "PostgreSQL",
+      "seed data",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى SQL INSERT",
+        description:
+          "حوّل كائن JSON أو مصفوفة إلى عبارات SQL INSERT لـ PostgreSQL أو SQLite، وعاين الكود أو انسخه أو نزّله محليًا.",
+      },
+      de: {
+        name: "JSON zu SQL INSERT",
+        description:
+          "Wandle ein JSON-Objekt oder Array in SQL-INSERT-Anweisungen für PostgreSQL oder SQLite um. Vorschau, Kopie oder .sql-Download lokal im Browser.",
+      },
+      en: {
+        name: "JSON to SQL INSERT Converter",
+        description:
+          "Convert a JSON object or array to SQL INSERT statements for PostgreSQL or SQLite. Preview, copy or download a .sql file locally in your browser.",
+      },
+      es: {
+        name: "Convertir JSON a SQL INSERT",
+        description:
+          "Convierte un objeto o matriz JSON en sentencias SQL INSERT para PostgreSQL o SQLite. Previsualiza, copia o descarga un archivo .sql localmente.",
+      },
+      fr: {
+        name: "Convertir JSON en SQL INSERT",
+        description:
+          "Convertissez un objet ou tableau JSON en instructions SQL INSERT pour PostgreSQL ou SQLite. Prévisualisez, copiez ou téléchargez un fichier .sql localement.",
+      },
+      he: {
+        name: "המרת JSON ל־SQL INSERT",
+        description:
+          "המירו אובייקט או מערך JSON לפקודות SQL INSERT עבור PostgreSQL או SQLite. צפו בקוד, העתיקו או הורידו אותו מקומית.",
+      },
+      hi: {
+        name: "JSON से SQL INSERT कन्वर्टर",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे को PostgreSQL या SQLite के SQL INSERT कथनों में बदलें। कोड स्थानीय रूप से देखें, कॉपी करें या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke SQL INSERT",
+        description:
+          "Konversi objek atau array JSON menjadi pernyataan SQL INSERT untuk PostgreSQL atau SQLite. Pratinjau, salin, atau unduh kode secara lokal.",
+      },
+      it: {
+        name: "Convertire JSON in SQL INSERT",
+        description:
+          "Converti un oggetto o array JSON in istruzioni SQL INSERT per PostgreSQL o SQLite. Visualizza, copia o scarica un file .sql localmente.",
+      },
+      ja: {
+        name: "JSONからSQL INSERTへの変換",
+        description:
+          "JSONオブジェクトや配列をPostgreSQLまたはSQLite用のSQL INSERT文に変換。ブラウザー内でプレビュー、コピー、.sqlファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "JSON을 SQL INSERT로 변환",
+        description:
+          "JSON 객체나 배열을 PostgreSQL 또는 SQLite용 SQL INSERT 문으로 변환합니다. 브라우저에서 로컬로 미리 보고 복사하거나 .sql 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada SQL INSERT",
+        description:
+          "Tukar objek atau tatasusunan JSON kepada pernyataan SQL INSERT untuk PostgreSQL atau SQLite. Pratonton, salin atau muat turun kod secara setempat.",
+      },
+      nl: {
+        name: "JSON naar SQL INSERT",
+        description:
+          "Converteer een JSON-object of array naar SQL INSERT-instructies voor PostgreSQL of SQLite. Bekijk, kopieer of download lokaal een .sql-bestand.",
+      },
+      no: {
+        name: "JSON til SQL INSERT",
+        description:
+          "Konverter et JSON-objekt eller en array til SQL INSERT-setninger for PostgreSQL eller SQLite. Forhåndsvis, kopier eller last ned en .sql-fil lokalt.",
+      },
+      pl: {
+        name: "JSON na SQL INSERT",
+        description:
+          "Przekształć obiekt lub tablicę JSON w instrukcje SQL INSERT dla PostgreSQL lub SQLite. Obejrzyj, skopiuj lub pobierz plik .sql lokalnie.",
+      },
+      pt: {
+        name: "Converter JSON para SQL INSERT",
+        description:
+          "Converta um objeto ou array JSON em instruções SQL INSERT para PostgreSQL ou SQLite. Visualize, copie ou baixe um arquivo .sql localmente.",
+      },
+      ru: {
+        name: "JSON в SQL INSERT",
+        description:
+          "Преобразуйте объект или массив JSON в инструкции SQL INSERT для PostgreSQL или SQLite. Просматривайте, копируйте или скачивайте .sql локально.",
+      },
+      sv: {
+        name: "JSON till SQL INSERT",
+        description:
+          "Konvertera ett JSON-objekt eller en array till SQL INSERT-satser för PostgreSQL eller SQLite. Förhandsgranska, kopiera eller ladda ner en .sql-fil lokalt.",
+      },
+      th: {
+        name: "แปลง JSON เป็น SQL INSERT",
+        description:
+          "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคำสั่ง SQL INSERT สำหรับ PostgreSQL หรือ SQLite ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "JSON’dan SQL INSERT’e Dönüştürücü",
+        description:
+          "JSON nesnesini veya dizisini PostgreSQL ya da SQLite için SQL INSERT ifadelerine dönüştürün. .sql dosyasını yerel önizleyin, kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành SQL INSERT",
+        description:
+          "Chuyển đối tượng hoặc mảng JSON thành lệnh SQL INSERT cho PostgreSQL hoặc SQLite. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 SQL INSERT 转换器",
+        description:
+          "将 JSON 对象或数组转换为 PostgreSQL 或 SQLite 的 SQL INSERT 语句。在浏览器中本地预览、复制或下载 .sql 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 SQL INSERT 轉換器",
+        description:
+          "將 JSON 物件或陣列轉換為 PostgreSQL 或 SQLite 的 SQL INSERT 陳述式。在瀏覽器中本機預覽、複製或下載 .sql 檔案。",
+      },
+    },
+    relatedGroups: ["sql-workflow"],
+    relatedTools: [
+      "csv-to-sql-insert-converter",
+      "json-flattener",
+      "sql-formatter-and-linter",
+      "json-formatter",
+    ],
+  },
+  {
     slug: "json-to-toml-converter",
     category: "json",
     icon: "file-json-2",
@@ -237710,6 +237849,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "json-schema-generator",
       "json-to-typescript-zod",
       "json-to-go-struct",
+      "json-formatter",
+    ],
+  },
+  "json-to-sql-insert-converter": {
+    slug: "json-to-sql-insert-converter",
+    category: "json",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "JSON to SQL",
+      "JSON array",
+      "SQL INSERT",
+      "database",
+      "SQLite",
+      "PostgreSQL",
+      "seed data",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى SQL INSERT",
+        description:
+          "حوّل كائن JSON أو مصفوفة إلى عبارات SQL INSERT لـ PostgreSQL أو SQLite، وعاين الكود أو انسخه أو نزّله محليًا.",
+      },
+      de: {
+        name: "JSON zu SQL INSERT",
+        description:
+          "Wandle ein JSON-Objekt oder Array in SQL-INSERT-Anweisungen für PostgreSQL oder SQLite um. Vorschau, Kopie oder .sql-Download lokal im Browser.",
+      },
+      en: {
+        name: "JSON to SQL INSERT Converter",
+        description:
+          "Convert a JSON object or array to SQL INSERT statements for PostgreSQL or SQLite. Preview, copy or download a .sql file locally in your browser.",
+      },
+      es: {
+        name: "Convertir JSON a SQL INSERT",
+        description:
+          "Convierte un objeto o matriz JSON en sentencias SQL INSERT para PostgreSQL o SQLite. Previsualiza, copia o descarga un archivo .sql localmente.",
+      },
+      fr: {
+        name: "Convertir JSON en SQL INSERT",
+        description:
+          "Convertissez un objet ou tableau JSON en instructions SQL INSERT pour PostgreSQL ou SQLite. Prévisualisez, copiez ou téléchargez un fichier .sql localement.",
+      },
+      he: {
+        name: "המרת JSON ל־SQL INSERT",
+        description:
+          "המירו אובייקט או מערך JSON לפקודות SQL INSERT עבור PostgreSQL או SQLite. צפו בקוד, העתיקו או הורידו אותו מקומית.",
+      },
+      hi: {
+        name: "JSON से SQL INSERT कन्वर्टर",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे को PostgreSQL या SQLite के SQL INSERT कथनों में बदलें। कोड स्थानीय रूप से देखें, कॉपी करें या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke SQL INSERT",
+        description:
+          "Konversi objek atau array JSON menjadi pernyataan SQL INSERT untuk PostgreSQL atau SQLite. Pratinjau, salin, atau unduh kode secara lokal.",
+      },
+      it: {
+        name: "Convertire JSON in SQL INSERT",
+        description:
+          "Converti un oggetto o array JSON in istruzioni SQL INSERT per PostgreSQL o SQLite. Visualizza, copia o scarica un file .sql localmente.",
+      },
+      ja: {
+        name: "JSONからSQL INSERTへの変換",
+        description:
+          "JSONオブジェクトや配列をPostgreSQLまたはSQLite用のSQL INSERT文に変換。ブラウザー内でプレビュー、コピー、.sqlファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "JSON을 SQL INSERT로 변환",
+        description:
+          "JSON 객체나 배열을 PostgreSQL 또는 SQLite용 SQL INSERT 문으로 변환합니다. 브라우저에서 로컬로 미리 보고 복사하거나 .sql 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada SQL INSERT",
+        description:
+          "Tukar objek atau tatasusunan JSON kepada pernyataan SQL INSERT untuk PostgreSQL atau SQLite. Pratonton, salin atau muat turun kod secara setempat.",
+      },
+      nl: {
+        name: "JSON naar SQL INSERT",
+        description:
+          "Converteer een JSON-object of array naar SQL INSERT-instructies voor PostgreSQL of SQLite. Bekijk, kopieer of download lokaal een .sql-bestand.",
+      },
+      no: {
+        name: "JSON til SQL INSERT",
+        description:
+          "Konverter et JSON-objekt eller en array til SQL INSERT-setninger for PostgreSQL eller SQLite. Forhåndsvis, kopier eller last ned en .sql-fil lokalt.",
+      },
+      pl: {
+        name: "JSON na SQL INSERT",
+        description:
+          "Przekształć obiekt lub tablicę JSON w instrukcje SQL INSERT dla PostgreSQL lub SQLite. Obejrzyj, skopiuj lub pobierz plik .sql lokalnie.",
+      },
+      pt: {
+        name: "Converter JSON para SQL INSERT",
+        description:
+          "Converta um objeto ou array JSON em instruções SQL INSERT para PostgreSQL ou SQLite. Visualize, copie ou baixe um arquivo .sql localmente.",
+      },
+      ru: {
+        name: "JSON в SQL INSERT",
+        description:
+          "Преобразуйте объект или массив JSON в инструкции SQL INSERT для PostgreSQL или SQLite. Просматривайте, копируйте или скачивайте .sql локально.",
+      },
+      sv: {
+        name: "JSON till SQL INSERT",
+        description:
+          "Konvertera ett JSON-objekt eller en array till SQL INSERT-satser för PostgreSQL eller SQLite. Förhandsgranska, kopiera eller ladda ner en .sql-fil lokalt.",
+      },
+      th: {
+        name: "แปลง JSON เป็น SQL INSERT",
+        description:
+          "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคำสั่ง SQL INSERT สำหรับ PostgreSQL หรือ SQLite ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "JSON’dan SQL INSERT’e Dönüştürücü",
+        description:
+          "JSON nesnesini veya dizisini PostgreSQL ya da SQLite için SQL INSERT ifadelerine dönüştürün. .sql dosyasını yerel önizleyin, kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành SQL INSERT",
+        description:
+          "Chuyển đối tượng hoặc mảng JSON thành lệnh SQL INSERT cho PostgreSQL hoặc SQLite. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 SQL INSERT 转换器",
+        description:
+          "将 JSON 对象或数组转换为 PostgreSQL 或 SQLite 的 SQL INSERT 语句。在浏览器中本地预览、复制或下载 .sql 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 SQL INSERT 轉換器",
+        description:
+          "將 JSON 物件或陣列轉換為 PostgreSQL 或 SQLite 的 SQL INSERT 陳述式。在瀏覽器中本機預覽、複製或下載 .sql 檔案。",
+      },
+    },
+    relatedGroups: ["sql-workflow"],
+    relatedTools: [
+      "csv-to-sql-insert-converter",
+      "json-flattener",
+      "sql-formatter-and-linter",
       "json-formatter",
     ],
   },

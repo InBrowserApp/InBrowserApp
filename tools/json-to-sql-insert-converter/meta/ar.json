@@ -1,0 +1,4 @@
+{
+  "name": "تحويل JSON إلى SQL INSERT",
+  "description": "حوّل كائن JSON أو مصفوفة إلى عبارات SQL INSERT لـ PostgreSQL أو SQLite، وعاين الكود أو انسخه أو نزّله محليًا."
+}

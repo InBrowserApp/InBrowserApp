@@ -1,0 +1,4 @@
+{
+  "name": "JSON to SQL INSERT Converter",
+  "description": "Convert a JSON object or array to SQL INSERT statements for PostgreSQL or SQLite. Preview, copy or download a .sql file locally in your browser."
+}

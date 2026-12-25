@@ -1,0 +1,4 @@
+{
+  "name": "แปลง JSON เป็น SQL INSERT",
+  "description": "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคำสั่ง SQL INSERT สำหรับ PostgreSQL หรือ SQLite ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์"
+}

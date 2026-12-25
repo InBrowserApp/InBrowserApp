@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 SQL INSERT로 변환",
+  "description": "JSON 객체나 배열을 PostgreSQL 또는 SQLite용 SQL INSERT 문으로 변환합니다. 브라우저에서 로컬로 미리 보고 복사하거나 .sql 파일을 다운로드하세요."
+}

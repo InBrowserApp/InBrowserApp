@@ -1,0 +1,4 @@
+{
+  "name": "JSON से SQL INSERT कन्वर्टर",
+  "description": "JSON ऑब्जेक्ट या ऐरे को PostgreSQL या SQLite के SQL INSERT कथनों में बदलें। कोड स्थानीय रूप से देखें, कॉपी करें या डाउनलोड करें।"
+}
