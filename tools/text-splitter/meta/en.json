@@ -1,0 +1,4 @@
+{
+  "name": "Text Splitter",
+  "description": "Split long text into smaller parts by character limit. Keep words together where possible, copy each part or download numbered TXT files as a ZIP."
+}

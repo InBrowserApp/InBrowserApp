@@ -984,6 +984,7 @@
     "@tool/text-line-sorter": "workspace:*",
     "@tool/text-log-viewer": "workspace:*",
     "@tool/text-redactor": "workspace:*",
+    "@tool/text-splitter": "workspace:*",
     "@tool/text-statistics": "workspace:*",
     "@tool/text-to-binary-converter": "workspace:*",
     "@tool/text-to-pdf-converter": "workspace:*",

@@ -1221,6 +1221,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "text-line-sorter": () => import("@tool/text-line-sorter/page"),
   "text-log-viewer": () => import("@tool/text-log-viewer/page"),
   "text-redactor": () => import("@tool/text-redactor/page"),
+  "text-splitter": () => import("@tool/text-splitter/page"),
   "text-statistics": () => import("@tool/text-statistics/page"),
   "text-to-binary-converter": () =>
     import("@tool/text-to-binary-converter/page"),

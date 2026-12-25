@@ -4889,6 +4889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트 분할기",
+    slug: "text-splitter",
+  },
+  {
+    category: "text",
     name: "텍스트 통계",
     slug: "text-statistics",
   },

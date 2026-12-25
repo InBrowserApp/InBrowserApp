@@ -130135,6 +130135,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "text-splitter",
+    category: "text",
+    icon: "split",
+    tags: [
+      "text splitter",
+      "character limit",
+      "split long messages",
+      "split text into chunks",
+      "text divider",
+      "UTF-16",
+      "grapheme clusters",
+      "TXT",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "مقسّم النصوص",
+        description:
+          "قسّم النص الطويل حسب حد الأحرف، مع الحفاظ على الكلمات قدر الإمكان، وانسخ الأجزاء أو نزّل ملفات TXT في ZIP.",
+      },
+      de: {
+        name: "Text aufteilen",
+        description:
+          "Teile langen Text nach Zeichenlimit in kleinere Teile. Halte Wörter möglichst zusammen und kopiere Teile oder lade nummerierte TXT-Dateien als ZIP herunter.",
+      },
+      en: {
+        name: "Text Splitter",
+        description:
+          "Split long text into smaller parts by character limit. Keep words together where possible, copy each part or download numbered TXT files as a ZIP.",
+      },
+      es: {
+        name: "Divisor de texto",
+        description:
+          "Divide textos largos en partes por límite de caracteres. Mantén palabras juntas cuando sea posible, copia cada parte o descarga archivos TXT numerados en ZIP.",
+      },
+      fr: {
+        name: "Diviseur de texte",
+        description:
+          "Divisez un texte long selon une limite de caractères. Gardez les mots ensemble si possible, copiez chaque partie ou téléchargez les fichiers TXT numérotés en ZIP.",
+      },
+      he: {
+        name: "מפצל טקסט",
+        description:
+          "פצלו טקסט ארוך לפי מגבלת תווים, שמרו מילים יחד ככל האפשר והעתיקו חלקים או הורידו קובצי TXT ב־ZIP.",
+      },
+      hi: {
+        name: "टेक्स्ट स्प्लिटर",
+        description:
+          "लंबे पाठ को अक्षर सीमा के अनुसार बाँटें, संभव हो तो शब्द साथ रखें और भाग कॉपी करें या TXT फ़ाइलें ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemecah Teks",
+        description:
+          "Pisahkan teks panjang berdasarkan batas karakter, pertahankan kata jika memungkinkan, lalu salin bagian atau unduh file TXT dalam ZIP.",
+      },
+      it: {
+        name: "Divisore di testo",
+        description:
+          "Dividi testi lunghi in parti per limite di caratteri. Mantieni unite le parole quando possibile, copia ogni parte o scarica file TXT numerati in ZIP.",
+      },
+      ja: {
+        name: "テキスト分割ツール",
+        description:
+          "長文を文字数の上限で分割します。可能な限り単語を保ち、各部分をコピーするか連番のTXTファイルをZIPで保存できます。",
+      },
+      ko: {
+        name: "텍스트 분할기",
+        description:
+          "긴 텍스트를 글자 수 제한에 맞춰 나눕니다. 가능한 한 단어를 유지하고 각 부분을 복사하거나 번호가 붙은 TXT 파일을 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemecah Teks",
+        description:
+          "Pisahkan teks panjang mengikut had aksara, kekalkan perkataan bersama jika boleh dan salin bahagian atau muat turun fail TXT dalam ZIP.",
+      },
+      nl: {
+        name: "Tekst splitsen",
+        description:
+          "Splits lange tekst op tekenlimiet, houd woorden waar mogelijk bij elkaar en kopieer delen of download genummerde TXT-bestanden als ZIP.",
+      },
+      no: {
+        name: "Del opp tekst",
+        description:
+          "Del lang tekst etter tegngrense, hold ord samlet der det er mulig, og kopier deler eller last ned nummererte TXT-filer som ZIP.",
+      },
+      pl: {
+        name: "Dzielenie tekstu",
+        description:
+          "Podziel długi tekst według limitu znaków, zachowaj całe słowa tam, gdzie to możliwe, i kopiuj części lub pobierz pliki TXT w ZIP.",
+      },
+      pt: {
+        name: "Divisor de texto",
+        description:
+          "Divida textos longos por limite de caracteres. Mantenha palavras juntas quando possível, copie cada parte ou baixe arquivos TXT numerados em ZIP.",
+      },
+      ru: {
+        name: "Разделение текста",
+        description:
+          "Разделите длинный текст по лимиту символов, по возможности сохраняя слова целыми. Копируйте части или скачайте файлы TXT в ZIP.",
+      },
+      sv: {
+        name: "Dela upp text",
+        description:
+          "Dela lång text efter teckengräns, håll ihop ord där det går och kopiera delar eller ladda ner numrerade TXT-filer som ZIP.",
+      },
+      th: {
+        name: "เครื่องมือแบ่งข้อความ",
+        description:
+          "แบ่งข้อความยาวตามจำนวนอักขระสูงสุด พยายามรักษาคำไว้ด้วยกัน คัดลอกทีละส่วนหรือดาวน์โหลดไฟล์ TXT หมายเลขกำกับเป็น ZIP",
+      },
+      tr: {
+        name: "Metin Bölücü",
+        description:
+          "Uzun metni karakter sınırına göre parçalara bölün. Mümkün olduğunda kelimeleri birlikte tutun, parçaları kopyalayın veya numaralı TXT dosyalarını ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ chia văn bản",
+        description:
+          "Chia văn bản dài theo giới hạn ký tự, cố gắng giữ nguyên từ. Sao chép từng phần hoặc tải các tệp TXT đánh số dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "文本拆分工具",
+        description:
+          "按字符数上限将长文本拆分成较短部分，尽可能保持单词完整，逐段复制或将编号 TXT 文件下载为 ZIP。",
+      },
+      "zh-TW": {
+        name: "文字分割工具",
+        description:
+          "按字元數上限將長文字分割成較短部分，盡可能保持單字完整，逐段複製或將編號 TXT 檔下載為 ZIP。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "text-statistics",
+      "merge-text-files",
+      "remove-line-breaks",
+      "file-splitter-joiner",
+    ],
+  },
+  {
     slug: "text-statistics",
     category: "text",
     icon: "file-text",
@@ -278171,6 +278311,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-redactor",
       "image-redactor",
       "regex-tester-replacer",
+    ],
+  },
+  "text-splitter": {
+    slug: "text-splitter",
+    category: "text",
+    icon: "split",
+    tags: [
+      "text splitter",
+      "character limit",
+      "split long messages",
+      "split text into chunks",
+      "text divider",
+      "UTF-16",
+      "grapheme clusters",
+      "TXT",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "مقسّم النصوص",
+        description:
+          "قسّم النص الطويل حسب حد الأحرف، مع الحفاظ على الكلمات قدر الإمكان، وانسخ الأجزاء أو نزّل ملفات TXT في ZIP.",
+      },
+      de: {
+        name: "Text aufteilen",
+        description:
+          "Teile langen Text nach Zeichenlimit in kleinere Teile. Halte Wörter möglichst zusammen und kopiere Teile oder lade nummerierte TXT-Dateien als ZIP herunter.",
+      },
+      en: {
+        name: "Text Splitter",
+        description:
+          "Split long text into smaller parts by character limit. Keep words together where possible, copy each part or download numbered TXT files as a ZIP.",
+      },
+      es: {
+        name: "Divisor de texto",
+        description:
+          "Divide textos largos en partes por límite de caracteres. Mantén palabras juntas cuando sea posible, copia cada parte o descarga archivos TXT numerados en ZIP.",
+      },
+      fr: {
+        name: "Diviseur de texte",
+        description:
+          "Divisez un texte long selon une limite de caractères. Gardez les mots ensemble si possible, copiez chaque partie ou téléchargez les fichiers TXT numérotés en ZIP.",
+      },
+      he: {
+        name: "מפצל טקסט",
+        description:
+          "פצלו טקסט ארוך לפי מגבלת תווים, שמרו מילים יחד ככל האפשר והעתיקו חלקים או הורידו קובצי TXT ב־ZIP.",
+      },
+      hi: {
+        name: "टेक्स्ट स्प्लिटर",
+        description:
+          "लंबे पाठ को अक्षर सीमा के अनुसार बाँटें, संभव हो तो शब्द साथ रखें और भाग कॉपी करें या TXT फ़ाइलें ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemecah Teks",
+        description:
+          "Pisahkan teks panjang berdasarkan batas karakter, pertahankan kata jika memungkinkan, lalu salin bagian atau unduh file TXT dalam ZIP.",
+      },
+      it: {
+        name: "Divisore di testo",
+        description:
+          "Dividi testi lunghi in parti per limite di caratteri. Mantieni unite le parole quando possibile, copia ogni parte o scarica file TXT numerati in ZIP.",
+      },
+      ja: {
+        name: "テキスト分割ツール",
+        description:
+          "長文を文字数の上限で分割します。可能な限り単語を保ち、各部分をコピーするか連番のTXTファイルをZIPで保存できます。",
+      },
+      ko: {
+        name: "텍스트 분할기",
+        description:
+          "긴 텍스트를 글자 수 제한에 맞춰 나눕니다. 가능한 한 단어를 유지하고 각 부분을 복사하거나 번호가 붙은 TXT 파일을 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemecah Teks",
+        description:
+          "Pisahkan teks panjang mengikut had aksara, kekalkan perkataan bersama jika boleh dan salin bahagian atau muat turun fail TXT dalam ZIP.",
+      },
+      nl: {
+        name: "Tekst splitsen",
+        description:
+          "Splits lange tekst op tekenlimiet, houd woorden waar mogelijk bij elkaar en kopieer delen of download genummerde TXT-bestanden als ZIP.",
+      },
+      no: {
+        name: "Del opp tekst",
+        description:
+          "Del lang tekst etter tegngrense, hold ord samlet der det er mulig, og kopier deler eller last ned nummererte TXT-filer som ZIP.",
+      },
+      pl: {
+        name: "Dzielenie tekstu",
+        description:
+          "Podziel długi tekst według limitu znaków, zachowaj całe słowa tam, gdzie to możliwe, i kopiuj części lub pobierz pliki TXT w ZIP.",
+      },
+      pt: {
+        name: "Divisor de texto",
+        description:
+          "Divida textos longos por limite de caracteres. Mantenha palavras juntas quando possível, copie cada parte ou baixe arquivos TXT numerados em ZIP.",
+      },
+      ru: {
+        name: "Разделение текста",
+        description:
+          "Разделите длинный текст по лимиту символов, по возможности сохраняя слова целыми. Копируйте части или скачайте файлы TXT в ZIP.",
+      },
+      sv: {
+        name: "Dela upp text",
+        description:
+          "Dela lång text efter teckengräns, håll ihop ord där det går och kopiera delar eller ladda ner numrerade TXT-filer som ZIP.",
+      },
+      th: {
+        name: "เครื่องมือแบ่งข้อความ",
+        description:
+          "แบ่งข้อความยาวตามจำนวนอักขระสูงสุด พยายามรักษาคำไว้ด้วยกัน คัดลอกทีละส่วนหรือดาวน์โหลดไฟล์ TXT หมายเลขกำกับเป็น ZIP",
+      },
+      tr: {
+        name: "Metin Bölücü",
+        description:
+          "Uzun metni karakter sınırına göre parçalara bölün. Mümkün olduğunda kelimeleri birlikte tutun, parçaları kopyalayın veya numaralı TXT dosyalarını ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ chia văn bản",
+        description:
+          "Chia văn bản dài theo giới hạn ký tự, cố gắng giữ nguyên từ. Sao chép từng phần hoặc tải các tệp TXT đánh số dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "文本拆分工具",
+        description:
+          "按字符数上限将长文本拆分成较短部分，尽可能保持单词完整，逐段复制或将编号 TXT 文件下载为 ZIP。",
+      },
+      "zh-TW": {
+        name: "文字分割工具",
+        description:
+          "按字元數上限將長文字分割成較短部分，盡可能保持單字完整，逐段複製或將編號 TXT 檔下載為 ZIP。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "text-statistics",
+      "merge-text-files",
+      "remove-line-breaks",
+      "file-splitter-joiner",
     ],
   },
   "text-statistics": {

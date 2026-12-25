@@ -4889,6 +4889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "מפצל טקסט",
+    slug: "text-splitter",
+  },
+  {
+    category: "text",
     name: "סטטיסטיקת טקסט",
     slug: "text-statistics",
   },

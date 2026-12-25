@@ -1,0 +1,4 @@
+{
+  "name": "Pemecah Teks",
+  "description": "Pisahkan teks panjang berdasarkan batas karakter, pertahankan kata jika memungkinkan, lalu salin bagian atau unduh file TXT dalam ZIP."
+}
