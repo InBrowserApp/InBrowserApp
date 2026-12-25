@@ -2478,6 +2478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "finance",
+    name: "Калькулятор инфляции",
+    slug: "inflation-calculator",
+  },
+  {
     category: "developer",
     name: "Intel HEX и S-record в BIN",
     slug: "intel-hex-to-bin",

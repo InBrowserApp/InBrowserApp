@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de inflación",
+  "description": "Estima los costes futuros y el poder adquisitivo con una tasa de inflación anual, o ajusta un importe entre periodos mediante dos valores del IPC."
+}
