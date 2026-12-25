@@ -57,14 +57,12 @@ export function calculate(values: Values, lang: string) {
       unit
     )
   }
+  const percent = drop.div(voltage).mul(100).toSignificantDigits(6)
+  const share = (percent.eq(100) ? "< " : "") + format(percent, "%")
   return {
     invalid,
     result: {
-      drop:
-        format(drop, "V") +
-        " (" +
-        format(drop.div(voltage).mul(100), "%") +
-        ")",
+      drop: `${format(drop, "V")} (${share})`,
       load: format(voltage.minus(drop), "V"),
       loss: format(current.mul(drop), "W"),
       resistance: format(loop.div(size), "Ω"),

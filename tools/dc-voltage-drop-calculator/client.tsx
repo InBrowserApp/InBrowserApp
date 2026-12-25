@@ -8,7 +8,7 @@ import { calculate, fields, gauges, type Values } from "./core/drop"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const readings = ["load", "loss", "resistance", "area"] as const
+const readings = ["load", "loss", "resistance"] as const
 const panel = "grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const select =
   "h-11 rounded-md border bg-background px-2 text-base dark:scheme-dark"
@@ -37,6 +37,7 @@ export default function DcVoltageDropCalculator({
   useEffect(() => setReady(true), [])
   const { result, invalid, excess } = calculate(input, lang)
   const awg = input.sizeUnit === "AWG"
+  const rows = awg ? ([...readings, "area"] as const) : readings
   const units = {
     voltage: "V",
     current: "A",
@@ -55,7 +56,7 @@ export default function DcVoltageDropCalculator({
             " " +
             units[k]
         ),
-        ...(["drop", ...readings] as const).map((k) => m[k] + ": " + result[k]),
+        ...(["drop", ...rows] as const).map((k) => m[k] + ": " + result[k]),
         m.scope,
       ].join("\n")
     : ""
@@ -77,94 +78,98 @@ export default function DcVoltageDropCalculator({
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <fieldset disabled={!ready} className={panel}>
-        {fields.map((k) => (
-          <div key={k} className="grid min-w-0 gap-2">
-            <div className="flex flex-wrap items-center justify-between gap-1">
-              <Label htmlFor={id + k}>{m[k]}</Label>
-              {k === "voltage" && (
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  className={action}
-                  onClick={() => {
-                    setInput(
-                      empty
-                        ? example
-                        : {
-                            ...example,
-                            voltage: "",
-                            current: "",
-                            length: "",
-                            size: "",
-                          }
-                    )
-                    document.getElementById(id + k)?.focus()
-                  }}
-                >
-                  {empty ? <BookOpen /> : <Eraser />}
-                  {empty ? m.example : m.clear}
-                </Button>
-              )}
-            </div>
-            <div dir="ltr" className="flex min-w-0 items-center gap-2">
-              {k === "size" && awg ? (
-                <select
-                  id={id + k}
-                  className={select + " min-w-0 flex-1"}
-                  value={input.gauge}
-                  onChange={(e) =>
-                    setInput({ ...input, gauge: e.target.value })
+        {fields.map((k) => {
+          const fieldId = id + k
+          const isInvalid = invalid.includes(k)
+          return (
+            <div key={k} className="grid min-w-0 gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-1">
+                <Label htmlFor={fieldId}>{m[k]}</Label>
+                {k === "voltage" && (
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    className={action}
+                    onClick={() => {
+                      setInput(
+                        empty
+                          ? example
+                          : {
+                              ...example,
+                              voltage: "",
+                              current: "",
+                              length: "",
+                              size: "",
+                            }
+                      )
+                      document.getElementById(fieldId)?.focus()
+                    }}
+                  >
+                    {empty ? <BookOpen /> : <Eraser />}
+                    {empty ? m.example : m.clear}
+                  </Button>
+                )}
+              </div>
+              <div dir="ltr" className="flex min-w-0 items-center gap-2">
+                {k === "size" && awg ? (
+                  <select
+                    id={fieldId}
+                    className={select + " min-w-0 flex-1"}
+                    aria-describedby={fieldId + "unit"}
+                    value={input.gauge}
+                    onChange={(e) =>
+                      setInput({ ...input, gauge: e.target.value })
+                    }
+                  >
+                    {gauges.map((g) => (
+                      <option key={g}>{g}</option>
+                    ))}
+                  </select>
+                ) : (
+                  <Input
+                    id={fieldId}
+                    inputMode="decimal"
+                    className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
+                    value={input[k]}
+                    aria-invalid={isInvalid}
+                    aria-describedby={
+                      fieldId +
+                      "unit" +
+                      (isInvalid ? " " + fieldId + "error" : "")
+                    }
+                    onChange={(e) =>
+                      setInput({
+                        ...input,
+                        [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                      })
+                    }
+                  />
+                )}
+                <span
+                  id={fieldId + "unit"}
+                  className={
+                    k === "length" || k === "size"
+                      ? "sr-only"
+                      : "w-8 text-sm text-muted-foreground"
                   }
                 >
-                  {gauges.map((g) => (
-                    <option key={g}>{g}</option>
-                  ))}
-                </select>
-              ) : (
-                <Input
-                  id={id + k}
-                  inputMode="decimal"
-                  className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
-                  value={input[k]}
-                  aria-invalid={invalid.includes(k)}
-                  aria-describedby={
-                    id +
-                    k +
-                    "unit" +
-                    (invalid.includes(k) ? " " + id + k + "error" : "")
-                  }
-                  onChange={(e) =>
-                    setInput({
-                      ...input,
-                      [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-                    })
-                  }
-                />
+                  {units[k]}
+                </span>
+                {k === "length" && choose("lengthUnit", ["m", "ft"])}
+                {k === "size" && choose("sizeUnit", ["mm²", "AWG"])}
+              </div>
+              {isInvalid && (
+                <p
+                  id={fieldId + "error"}
+                  role="alert"
+                  className="text-sm text-destructive"
+                >
+                  {k === "current" ? m.invalidCurrent : m.invalid}
+                </p>
               )}
-              <span
-                id={id + k + "unit"}
-                className={
-                  k === "length" || k === "size"
-                    ? "sr-only"
-                    : "w-8 text-sm text-muted-foreground"
-                }
-              >
-                {units[k]}
-              </span>
-              {k === "length" && choose("lengthUnit", ["m", "ft"])}
-              {k === "size" && choose("sizeUnit", ["mm²", "AWG"])}
             </div>
-            {invalid.includes(k) && (
-              <p
-                id={id + k + "error"}
-                role="alert"
-                className="text-sm text-destructive"
-              >
-                {k === "current" ? m.invalidCurrent : m.invalid}
-              </p>
-            )}
-          </div>
-        ))}
+          )
+        })}
         <fieldset className="flex min-w-0 flex-wrap gap-x-5">
           <legend className="text-sm font-medium">{m.material}</legend>
           {(["copper", "aluminum"] as const).map((material) => (
@@ -211,7 +216,7 @@ export default function DcVoltageDropCalculator({
           </p>
         )}
         <dl className="grid gap-4 border-t pt-4">
-          {readings.map((k) => (
+          {rows.map((k) => (
             <div key={k} className="flex flex-wrap justify-between gap-2">
               <dt className="text-muted-foreground">{m[k]}</dt>
               <dd dir="ltr" className="font-medium tabular-nums">

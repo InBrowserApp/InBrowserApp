@@ -61,10 +61,15 @@ test("distinguishes missing, invalid, localized and very small values", () => {
 test("hides infeasible loads at and beyond the supply voltage", () => {
   for (const voltage of ["0.6896", "0.68"])
     expect(run({ voltage })).toEqual({ invalid: [], excess: true })
+  expect(run({ voltage: "0.68960001" }).result).toMatchObject({
+    drop: "0.6896 V (< 100 %)",
+    load: "1E-8 V",
+  })
   expect(run({ voltage: "0.68961" }).result?.load).toBe("0.00001 V")
 })
 test("edits the circuit, recovers from errors and restores the example", () => {
   render(<Client messages={m} lang="en" />)
+  expect(screen.queryByText(m.area)).toBeNull()
   const change = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   change(m.current, "-1")
@@ -74,6 +79,7 @@ test("edits the circuit, recovers from errors and restores the example", () => {
   change(m.current, "2")
   change(m.lengthUnit, "ft")
   change(m.sizeUnit, "AWG")
+  expect(screen.getByText(m.area)).toBeTruthy()
   change(m.size, "12")
   fireEvent.click(screen.getByLabelText(m.aluminum))
   expect(screen.getByText("0.104131 V (0.867759 %)")).toBeTruthy()
