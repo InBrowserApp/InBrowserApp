@@ -1,0 +1,23 @@
+{
+  "choose": "Scegli file VCF",
+  "replace": "Cambia file",
+  "drop": "Trascina qui un file .vcf o .vcard",
+  "hint": "Fino a 32 MiB e 20.000 contatti. I contatti rimangono sul dispositivo.",
+  "example": "Prova un esempio",
+  "size": "Contatti per file",
+  "help": "Usa 1 per schede contatto separate. Ogni ZIP può contenere fino a 2.000 file.",
+  "split": "Dividi VCF",
+  "busy": "Divisione in corso…",
+  "cancel": "Annulla",
+  "download": "Scarica ZIP",
+  "contacts": "Contatti",
+  "files": "File",
+  "range": "Contatti {first}–{last}",
+  "single": "Contatto {number}",
+  "more": "Mostra altro",
+  "invalid": "Scegli un file con vCard complete di versione 2.1, 3.0 o 4.0.",
+  "invalidSize": "Inserisci un intero maggiore di zero.",
+  "tooLarge": "Scegli un file fino a 20.000 contatti e 32 MiB.",
+  "tooMany": "Per non superare 2.000 file, usa almeno {min} contatti per file.",
+  "failed": "Impossibile creare i file. Prova una rubrica più piccola."
+}

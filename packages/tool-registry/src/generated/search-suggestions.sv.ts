@@ -5328,6 +5328,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "document",
+    name: "Dela VCF-fil",
+    slug: "vcf-splitter",
+  },
+  {
     category: "math",
     name: "Vektorkalkylator",
     slug: "vector-calculator",

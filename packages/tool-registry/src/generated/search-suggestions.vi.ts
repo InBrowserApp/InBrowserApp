@@ -5328,6 +5328,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "document",
+    name: "Công cụ chia VCF",
+    slug: "vcf-splitter",
+  },
+  {
     category: "math",
     name: "Máy tính vectơ",
     slug: "vector-calculator",

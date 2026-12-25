@@ -138141,6 +138141,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "vcf-splitter",
+    category: "document",
+    icon: "split",
+    tags: [
+      "VCF splitter",
+      "split vCard",
+      "contacts",
+      "address book",
+      "separate VCF files",
+      "contact export",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "مقسّم ملفات VCF",
+        description:
+          "قسّم VCF إلى بطاقة vCard لكل جهة اتصال أو مجموعات أصغر، مع الحفاظ على الصور والحقول المخصصة وتنزيل الملفات أو ZIP.",
+      },
+      de: {
+        name: "VCF-Datei aufteilen",
+        description:
+          "Teile eine VCF in einzelne vCards oder kleinere Gruppen. Fotos und eigene Felder bleiben erhalten. Lade Dateien oder ein ZIP herunter.",
+      },
+      en: {
+        name: "VCF Splitter",
+        description:
+          "Split a VCF into one vCard per contact or smaller groups. Keep photos and custom fields, then download individual files or a ZIP in your browser.",
+      },
+      es: {
+        name: "Divisor de archivos VCF",
+        description:
+          "Divide un VCF en una vCard por contacto o grupos pequeños. Conserva fotos y campos personalizados y descarga archivos individuales o un ZIP en el navegador.",
+      },
+      fr: {
+        name: "Diviseur de fichiers VCF",
+        description:
+          "Divisez un VCF en une vCard par contact ou en petits groupes. Conservez photos et champs personnalisés, puis téléchargez les fichiers ou un ZIP dans le navigateur.",
+      },
+      he: {
+        name: "מפצל קובצי VCF",
+        description:
+          "פצלו VCF לכרטיס vCard לכל איש קשר או לקבוצות קטנות. שמרו תמונות ושדות מותאמים והורידו קבצים או ZIP.",
+      },
+      hi: {
+        name: "VCF विभाजक",
+        description:
+          "VCF को हर संपर्क के लिए vCard या छोटे समूहों में बाँटें। फ़ोटो और कस्टम फ़ील्ड रखें और फ़ाइलें या ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemecah VCF",
+        description:
+          "Pisahkan VCF menjadi satu vCard per kontak atau kelompok kecil. Pertahankan foto dan bidang khusus, lalu unduh file atau ZIP.",
+      },
+      it: {
+        name: "Divisore di file VCF",
+        description:
+          "Dividi un VCF in una vCard per contatto o in gruppi più piccoli. Conserva foto e campi personalizzati e scarica file singoli o uno ZIP nel browser.",
+      },
+      ja: {
+        name: "VCF分割ツール",
+        description:
+          "VCFを連絡先ごとのvCardや小さなグループに分割。写真やカスタムフィールドを保持し、個別ファイルまたはZIPをブラウザーでダウンロードできます。",
+      },
+      ko: {
+        name: "VCF 분할기",
+        description:
+          "VCF를 연락처별 vCard 또는 작은 그룹으로 나눕니다. 사진과 사용자 지정 필드를 유지하고 개별 파일이나 ZIP을 브라우저에서 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemecah VCF",
+        description:
+          "Pisahkan VCF kepada satu vCard setiap kenalan atau kumpulan kecil. Kekalkan foto dan medan tersuai, kemudian muat turun fail atau ZIP.",
+      },
+      nl: {
+        name: "VCF splitsen",
+        description:
+          "Splits een VCF in één vCard per contact of kleinere groepen. Behoud foto’s en aangepaste velden en download bestanden of een ZIP.",
+      },
+      no: {
+        name: "Del VCF-fil",
+        description:
+          "Del en VCF i ett vCard per kontakt eller mindre grupper. Behold bilder og egendefinerte felt og last ned filer eller en ZIP.",
+      },
+      pl: {
+        name: "Podział pliku VCF",
+        description:
+          "Podziel VCF na pojedyncze wizytówki vCard lub mniejsze grupy. Zachowaj zdjęcia i pola własne, a następnie pobierz pliki lub ZIP.",
+      },
+      pt: {
+        name: "Divisor de arquivos VCF",
+        description:
+          "Divida um VCF em uma vCard por contato ou grupos menores. Preserve fotos e campos personalizados e baixe arquivos individuais ou um ZIP no navegador.",
+      },
+      ru: {
+        name: "Разделение файла VCF",
+        description:
+          "Разделите VCF на отдельные карточки vCard или небольшие группы. Сохраните фотографии и пользовательские поля и скачайте файлы или ZIP.",
+      },
+      sv: {
+        name: "Dela VCF-fil",
+        description:
+          "Dela en VCF i ett vCard per kontakt eller mindre grupper. Behåll foton och anpassade fält och ladda ner filer eller en ZIP.",
+      },
+      th: {
+        name: "เครื่องมือแยก VCF",
+        description:
+          "แยก VCF เป็น vCard รายผู้ติดต่อหรือกลุ่มเล็กลง รักษารูปภาพและฟิลด์กำหนดเอง แล้วดาวน์โหลดไฟล์รายรายการหรือ ZIP ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "VCF Bölücü",
+        description:
+          "VCF dosyasını kişi başına bir vCard veya daha küçük gruplara bölün. Fotoğrafları ve özel alanları koruyup dosyaları veya ZIP’i tarayıcıda indirin.",
+      },
+      vi: {
+        name: "Công cụ chia VCF",
+        description:
+          "Chia VCF thành một vCard cho mỗi liên hệ hoặc nhóm nhỏ hơn. Giữ ảnh và trường tùy chỉnh, rồi tải từng tệp hoặc ZIP trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "VCF 拆分工具",
+        description:
+          "将 VCF 拆分为每个联系人一张 vCard 或较小的分组，保留照片和自定义字段，在浏览器中下载单个文件或 ZIP。",
+      },
+      "zh-TW": {
+        name: "VCF 分割工具",
+        description:
+          "將 VCF 分割為每位聯絡人一張 vCard 或較小群組，保留照片和自訂欄位，在瀏覽器中下載個別檔案或 ZIP。",
+      },
+    },
+  },
+  {
     slug: "vector-calculator",
     category: "math",
     icon: "axis-3d",

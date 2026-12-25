@@ -1,0 +1,4 @@
+{
+  "name": "VCF Splitter",
+  "description": "Split a VCF into one vCard per contact or smaller groups. Keep photos and custom fields, then download individual files or a ZIP in your browser."
+}

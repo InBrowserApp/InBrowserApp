@@ -1,0 +1,4 @@
+{
+  "name": "Divisor de archivos VCF",
+  "description": "Divide un VCF en una vCard por contacto o grupos pequeños. Conserva fotos y campos personalizados y descarga archivos individuales o un ZIP en el navegador."
+}

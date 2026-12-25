@@ -1,0 +1,23 @@
+{
+  "choose": "VCF dosyası seç",
+  "replace": "Dosyayı değiştir",
+  "drop": "Bir .vcf veya .vcard dosyasını buraya bırakın",
+  "hint": "En fazla 32 MiB ve 20.000 kişi. Kişileriniz cihazınızda kalır.",
+  "example": "Örneği dene",
+  "size": "Dosya başına kişi",
+  "help": "Ayrı kişi kartları için 1 kullanın. Her ZIP en fazla 2.000 dosya içerebilir.",
+  "split": "VCF dosyasını böl",
+  "busy": "Bölünüyor…",
+  "cancel": "İptal",
+  "download": "ZIP indir",
+  "contacts": "Kişiler",
+  "files": "Dosyalar",
+  "range": "Kişiler {first}–{last}",
+  "single": "Kişi {number}",
+  "more": "Daha fazla göster",
+  "invalid": "2.1, 3.0 veya 4.0 sürümünde eksiksiz vCard içeren bir dosya seçin.",
+  "invalidSize": "Sıfırdan büyük bir tam sayı girin.",
+  "tooLarge": "En fazla 20.000 kişi ve 32 MiB içeren bir dosya seçin.",
+  "tooMany": "2.000 dosya sınırında kalmak için dosya başına en az {min} kişi kullanın.",
+  "failed": "Dosyalar oluşturulamadı. Daha küçük bir adres defteri deneyin."
+}

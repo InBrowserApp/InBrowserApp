@@ -1,0 +1,23 @@
+{
+  "choose": "Wybierz plik VCF",
+  "replace": "Zmień plik",
+  "drop": "Upuść tutaj plik .vcf lub .vcard",
+  "hint": "Do 32 MiB i 20 000 kontaktów. Kontakty pozostają na urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "size": "Kontakty na plik",
+  "help": "Użyj 1 dla osobnych wizytówek. Każdy ZIP może zawierać do 2 000 plików.",
+  "split": "Podziel VCF",
+  "busy": "Dzielenie…",
+  "cancel": "Anuluj",
+  "download": "Pobierz ZIP",
+  "contacts": "Kontakty",
+  "files": "Pliki",
+  "range": "Kontakty {first}–{last}",
+  "single": "Kontakt {number}",
+  "more": "Pokaż więcej",
+  "invalid": "Wybierz plik z kompletnymi wizytówkami vCard w wersji 2.1, 3.0 lub 4.0.",
+  "invalidSize": "Wpisz liczbę całkowitą większą od zera.",
+  "tooLarge": "Wybierz plik do 20 000 kontaktów i 32 MiB.",
+  "tooMany": "Użyj co najmniej {min} kontaktów na plik, aby nie przekroczyć 2 000 plików.",
+  "failed": "Nie udało się utworzyć plików. Spróbuj mniejszej książki adresowej."
+}

@@ -1072,6 +1072,7 @@
     "@tool/vcard-csv-converter": "workspace:*",
     "@tool/vcard-generator": "workspace:*",
     "@tool/vcf-merger": "workspace:*",
+    "@tool/vcf-splitter": "workspace:*",
     "@tool/vector-calculator": "workspace:*",
     "@tool/venn-diagram-maker": "workspace:*",
     "@tool/verify-pdf-signatures": "workspace:*",

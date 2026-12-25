@@ -97982,6 +97982,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vcf-splitter",
+    language: "ar",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "de",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "en",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "es",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "fr",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "he",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "hi",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "id",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "it",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "ja",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "ko",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "ms",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "nl",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "no",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "pl",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "pt",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "ru",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "sv",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "th",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "tr",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "vi",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "vcf-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "vector-calculator",
     language: "ar",
   },

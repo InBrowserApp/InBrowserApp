@@ -1,0 +1,23 @@
+{
+  "choose": "Chọn tệp VCF",
+  "replace": "Đổi tệp",
+  "drop": "Thả tệp .vcf hoặc .vcard vào đây",
+  "hint": "Tối đa 32 MiB và 20.000 liên hệ. Liên hệ được giữ trên thiết bị.",
+  "example": "Thử ví dụ",
+  "size": "Số liên hệ mỗi tệp",
+  "help": "Dùng 1 để tách từng thẻ liên hệ. Mỗi ZIP chứa tối đa 2.000 tệp.",
+  "split": "Chia VCF",
+  "busy": "Đang chia…",
+  "cancel": "Hủy",
+  "download": "Tải ZIP",
+  "contacts": "Liên hệ",
+  "files": "Tệp",
+  "range": "Liên hệ {first}–{last}",
+  "single": "Liên hệ {number}",
+  "more": "Hiển thị thêm",
+  "invalid": "Chọn tệp có vCard hoàn chỉnh phiên bản 2.1, 3.0 hoặc 4.0.",
+  "invalidSize": "Nhập số nguyên lớn hơn 0.",
+  "tooLarge": "Chọn tệp tối đa 20.000 liên hệ và 32 MiB.",
+  "tooMany": "Để không vượt 2.000 tệp, hãy dùng ít nhất {min} liên hệ mỗi tệp.",
+  "failed": "Không thể tạo tệp. Hãy thử sổ địa chỉ nhỏ hơn."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "VCF splitsen",
+  "description": "Splits een VCF in één vCard per contact of kleinere groepen. Behoud foto’s en aangepaste velden en download bestanden of een ZIP."
+}

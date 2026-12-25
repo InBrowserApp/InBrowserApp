@@ -1,0 +1,23 @@
+{
+  "choose": "選擇 VCF 檔案",
+  "replace": "更換檔案",
+  "drop": "將 .vcf 或 .vcard 檔案拖放至此",
+  "hint": "最大 32 MiB、20,000 位聯絡人。聯絡人保留在裝置上。",
+  "example": "試用範例",
+  "size": "每個檔案的聯絡人數",
+  "help": "輸入 1 可分割為個別聯絡人卡片。每個 ZIP 最多包含 2,000 個檔案。",
+  "split": "分割 VCF",
+  "busy": "正在分割…",
+  "cancel": "取消",
+  "download": "下載 ZIP",
+  "contacts": "聯絡人",
+  "files": "檔案",
+  "range": "聯絡人 {first}–{last}",
+  "single": "聯絡人 {number}",
+  "more": "顯示更多",
+  "invalid": "請選擇包含完整 2.1、3.0 或 4.0 版 vCard 的檔案。",
+  "invalidSize": "請輸入大於零的整數。",
+  "tooLarge": "請選擇最多 20,000 位聯絡人且不超過 32 MiB 的檔案。",
+  "tooMany": "為不超過 2,000 個檔案，每個檔案至少需要 {min} 位聯絡人。",
+  "failed": "無法建立檔案，請嘗試較小的通訊錄。"
+}

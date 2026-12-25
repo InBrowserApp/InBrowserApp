@@ -83,7 +83,9 @@ test.each([
 })
 
 test("the two sample files produce a three-contact file that reopens", async () => {
-  const inputs = (await Promise.all(sampleFiles().map(readCards))).flat()
+  const inputs = (
+    await Promise.all(sampleFiles().map((file) => readCards(file)))
+  ).flat()
   const result = mergeCards(inputs, true)
   expect(result.duplicates).toBe(1)
   expect(
