@@ -1,0 +1,19 @@
+{
+  "calculate": "計算",
+  "cpm": "CPM",
+  "cost": "広告費",
+  "impressions": "表示回数",
+  "cpmResult": "1,000 回表示あたりの費用",
+  "costResult": "推定広告費",
+  "impressionsResult": "推定表示回数",
+  "hint": "広告費と CPM は同じ通貨で入力してください。金額には通貨記号や桁区切りを付けないでください。",
+  "example": "例を試す",
+  "clear": "クリア",
+  "prompt": "両方の値を入力すると結果が表示されます。",
+  "amountError": "ゼロ以上の金額を入力してください。",
+  "rateError": "ゼロより大きい CPM を入力してください。",
+  "countError": "ゼロより大きい整数を入力してください。",
+  "copy": "結果をコピー",
+  "copied": "コピーしました",
+  "failed": "コピーに失敗しました"
+}

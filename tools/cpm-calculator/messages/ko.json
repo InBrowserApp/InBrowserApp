@@ -1,0 +1,19 @@
+{
+  "calculate": "계산",
+  "cpm": "CPM",
+  "cost": "광고비",
+  "impressions": "노출수",
+  "cpmResult": "1,000회 노출당 비용",
+  "costResult": "예상 광고비",
+  "impressionsResult": "예상 노출수",
+  "hint": "광고비와 CPM에 같은 통화를 사용하세요. 금액은 통화 기호나 천 단위 구분자 없이 입력하세요.",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "prompt": "두 값을 입력하면 결과가 표시됩니다.",
+  "amountError": "0 이상의 금액을 입력하세요.",
+  "rateError": "0보다 큰 CPM을 입력하세요.",
+  "countError": "0보다 큰 정수를 입력하세요.",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

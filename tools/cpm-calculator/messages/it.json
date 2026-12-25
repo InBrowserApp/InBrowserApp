@@ -1,0 +1,19 @@
+{
+  "calculate": "Calcola",
+  "cpm": "CPM",
+  "cost": "Spesa pubblicitaria",
+  "impressions": "Impressioni",
+  "cpmResult": "Costo per 1.000 impressioni",
+  "costResult": "Spesa pubblicitaria stimata",
+  "impressionsResult": "Impressioni stimate",
+  "hint": "Usa la stessa valuta per spesa e CPM. Inserisci gli importi senza simboli di valuta o separatori delle migliaia.",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "prompt": "Inserisci entrambi i valori per vedere il risultato.",
+  "amountError": "Inserisci zero o un importo positivo.",
+  "rateError": "Inserisci un CPM maggiore di zero.",
+  "countError": "Inserisci un numero intero maggiore di zero.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

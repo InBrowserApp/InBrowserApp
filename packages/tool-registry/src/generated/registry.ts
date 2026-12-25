@@ -26079,6 +26079,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "cpm-calculator",
+    category: "finance",
+    icon: "eye",
+    tags: [
+      "CPM",
+      "cost per mille",
+      "cost per thousand impressions",
+      "advertising",
+      "ad spend",
+      "campaign budget",
+      "impressions",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التكلفة لكل ألف ظهور",
+        description:
+          "احسب تكلفة ألف ظهور للإعلان (CPM) من الإنفاق وعدد مرات الظهور، أو قدّر الميزانية وعدد مرات الظهور عند تكلفة محددة.",
+      },
+      de: {
+        name: "CPM-Rechner",
+        description:
+          "Berechne die Kosten pro 1.000 Anzeigenimpressionen aus Werbeausgaben und Impressionen. Schätze Budget oder Impressionen bei einem vorgegebenen CPM.",
+      },
+      en: {
+        name: "CPM Calculator",
+        description:
+          "Calculate cost per thousand ad impressions (CPM) from spend and impressions. Estimate your campaign budget or how many impressions it can buy at a given CPM.",
+      },
+      es: {
+        name: "Calculadora CPM",
+        description:
+          "Calcula el coste por cada mil impresiones publicitarias a partir del gasto y las impresiones. Estima el presupuesto o las impresiones posibles a un CPM dado.",
+      },
+      fr: {
+        name: "Calculateur CPM",
+        description:
+          "Calculez le coût pour mille impressions publicitaires à partir des dépenses et des impressions. Estimez un budget ou le nombre d’impressions pour un CPM donné.",
+      },
+      he: {
+        name: "מחשבון CPM",
+        description:
+          "חישוב עלות לאלף חשיפות של מודעה (CPM) לפי הוצאה וחשיפות, או הערכת תקציב ומספר החשיפות במחיר נתון.",
+      },
+      hi: {
+        name: "CPM कैलकुलेटर",
+        description:
+          "विज्ञापन खर्च और इंप्रेशन से हर हज़ार इंप्रेशन की लागत (CPM) निकालें। तय CPM पर अभियान बजट या मिलने वाले इंप्रेशन का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator CPM",
+        description:
+          "Hitung biaya per seribu tayangan iklan (CPM) dari pengeluaran dan tayangan. Perkirakan anggaran atau jumlah tayangan yang dibeli pada CPM tertentu.",
+      },
+      it: {
+        name: "Calcolatore CPM",
+        description:
+          "Calcola il costo per mille impressioni pubblicitarie dalla spesa e dalle impressioni. Stima il budget o le impressioni acquistabili a un dato CPM.",
+      },
+      ja: {
+        name: "CPM 計算ツール",
+        description:
+          "広告費と表示回数から 1,000 回表示あたりの費用（CPM）を計算。指定した CPM で必要な予算や見込まれる表示回数も推定できます。",
+      },
+      ko: {
+        name: "CPM 계산기",
+        description:
+          "광고비와 노출수로 1,000회 노출당비용(CPM)을 계산합니다. 정해진 CPM에서 캠페인 예산이나 예상 노출수도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator CPM",
+        description:
+          "Kira kos setiap seribu teraan iklan (CPM) daripada perbelanjaan dan teraan. Anggarkan bajet atau bilangan teraan pada CPM tertentu.",
+      },
+      nl: {
+        name: "CPM-calculator",
+        description:
+          "Bereken de kosten per duizend advertentievertoningen uit uitgaven en vertoningen. Schat het budget of het aantal vertoningen bij een opgegeven CPM.",
+      },
+      no: {
+        name: "CPM-kalkulator",
+        description:
+          "Beregn kostnad per tusen annonsevisninger ut fra utgifter og visninger. Anslå budsjett eller antall visninger ved en gitt CPM.",
+      },
+      pl: {
+        name: "Kalkulator CPM",
+        description:
+          "Oblicz koszt tysiąca wyświetleń reklamy (CPM) na podstawie wydatków i wyświetleń. Oszacuj budżet lub liczbę wyświetleń przy danym CPM.",
+      },
+      pt: {
+        name: "Calculadora de CPM",
+        description:
+          "Calcule o custo por mil impressões de anúncios a partir do gasto e das impressões. Estime o orçamento ou quantas impressões ele compra a um CPM informado.",
+      },
+      ru: {
+        name: "Калькулятор CPM",
+        description:
+          "Рассчитайте цену тысячи показов рекламы (CPM) по расходам и показам или оцените бюджет и количество показов при заданной CPM.",
+      },
+      sv: {
+        name: "CPM-kalkylator",
+        description:
+          "Beräkna kostnad per tusen annonsexponeringar från utgifter och exponeringar. Uppskatta budget eller antal exponeringar vid en given CPM.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CPM",
+        description:
+          "คำนวณต้นทุนต่อการแสดงโฆษณาพันครั้ง (CPM) จากค่าโฆษณาและจำนวนการแสดงผล หรือประมาณงบและจำนวนการแสดงผลตาม CPM ที่กำหนด",
+      },
+      tr: {
+        name: "CPM Hesaplayıcı",
+        description:
+          "Reklam harcaması ve gösterimlerden bin gösterim başına maliyeti (CPM) hesaplayın. Belirli CPM ile kampanya bütçesini veya alınabilecek gösterimleri tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính CPM",
+        description:
+          "Tính chi phí mỗi nghìn lượt hiển thị quảng cáo (CPM) từ chi tiêu và lượt hiển thị. Ước tính ngân sách hoặc số lượt hiển thị mua được theo CPM cho trước.",
+      },
+      "zh-CN": {
+        name: "CPM 计算器",
+        description:
+          "根据广告支出和展示次数计算每千次展示费用（CPM），或估算广告预算及给定 CPM 下可购买的展示次数。",
+      },
+      "zh-TW": {
+        name: "CPM 計算機",
+        description:
+          "依廣告支出和曝光次數計算每千次曝光費用（CPM），或估算廣告活動預算及指定 CPM 可購買的曝光次數。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "percentage-change-calculator",
+      "unit-price-calculator",
+      "break-even-calculator",
+    ],
+  },
+  {
     slug: "crc-checksum-calculator",
     category: "crypto",
     icon: "lock",
@@ -176183,6 +176320,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "time-diff-calculator",
       "time-zone-converter",
       "online-clock",
+    ],
+  },
+  "cpm-calculator": {
+    slug: "cpm-calculator",
+    category: "finance",
+    icon: "eye",
+    tags: [
+      "CPM",
+      "cost per mille",
+      "cost per thousand impressions",
+      "advertising",
+      "ad spend",
+      "campaign budget",
+      "impressions",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التكلفة لكل ألف ظهور",
+        description:
+          "احسب تكلفة ألف ظهور للإعلان (CPM) من الإنفاق وعدد مرات الظهور، أو قدّر الميزانية وعدد مرات الظهور عند تكلفة محددة.",
+      },
+      de: {
+        name: "CPM-Rechner",
+        description:
+          "Berechne die Kosten pro 1.000 Anzeigenimpressionen aus Werbeausgaben und Impressionen. Schätze Budget oder Impressionen bei einem vorgegebenen CPM.",
+      },
+      en: {
+        name: "CPM Calculator",
+        description:
+          "Calculate cost per thousand ad impressions (CPM) from spend and impressions. Estimate your campaign budget or how many impressions it can buy at a given CPM.",
+      },
+      es: {
+        name: "Calculadora CPM",
+        description:
+          "Calcula el coste por cada mil impresiones publicitarias a partir del gasto y las impresiones. Estima el presupuesto o las impresiones posibles a un CPM dado.",
+      },
+      fr: {
+        name: "Calculateur CPM",
+        description:
+          "Calculez le coût pour mille impressions publicitaires à partir des dépenses et des impressions. Estimez un budget ou le nombre d’impressions pour un CPM donné.",
+      },
+      he: {
+        name: "מחשבון CPM",
+        description:
+          "חישוב עלות לאלף חשיפות של מודעה (CPM) לפי הוצאה וחשיפות, או הערכת תקציב ומספר החשיפות במחיר נתון.",
+      },
+      hi: {
+        name: "CPM कैलकुलेटर",
+        description:
+          "विज्ञापन खर्च और इंप्रेशन से हर हज़ार इंप्रेशन की लागत (CPM) निकालें। तय CPM पर अभियान बजट या मिलने वाले इंप्रेशन का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator CPM",
+        description:
+          "Hitung biaya per seribu tayangan iklan (CPM) dari pengeluaran dan tayangan. Perkirakan anggaran atau jumlah tayangan yang dibeli pada CPM tertentu.",
+      },
+      it: {
+        name: "Calcolatore CPM",
+        description:
+          "Calcola il costo per mille impressioni pubblicitarie dalla spesa e dalle impressioni. Stima il budget o le impressioni acquistabili a un dato CPM.",
+      },
+      ja: {
+        name: "CPM 計算ツール",
+        description:
+          "広告費と表示回数から 1,000 回表示あたりの費用（CPM）を計算。指定した CPM で必要な予算や見込まれる表示回数も推定できます。",
+      },
+      ko: {
+        name: "CPM 계산기",
+        description:
+          "광고비와 노출수로 1,000회 노출당비용(CPM)을 계산합니다. 정해진 CPM에서 캠페인 예산이나 예상 노출수도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator CPM",
+        description:
+          "Kira kos setiap seribu teraan iklan (CPM) daripada perbelanjaan dan teraan. Anggarkan bajet atau bilangan teraan pada CPM tertentu.",
+      },
+      nl: {
+        name: "CPM-calculator",
+        description:
+          "Bereken de kosten per duizend advertentievertoningen uit uitgaven en vertoningen. Schat het budget of het aantal vertoningen bij een opgegeven CPM.",
+      },
+      no: {
+        name: "CPM-kalkulator",
+        description:
+          "Beregn kostnad per tusen annonsevisninger ut fra utgifter og visninger. Anslå budsjett eller antall visninger ved en gitt CPM.",
+      },
+      pl: {
+        name: "Kalkulator CPM",
+        description:
+          "Oblicz koszt tysiąca wyświetleń reklamy (CPM) na podstawie wydatków i wyświetleń. Oszacuj budżet lub liczbę wyświetleń przy danym CPM.",
+      },
+      pt: {
+        name: "Calculadora de CPM",
+        description:
+          "Calcule o custo por mil impressões de anúncios a partir do gasto e das impressões. Estime o orçamento ou quantas impressões ele compra a um CPM informado.",
+      },
+      ru: {
+        name: "Калькулятор CPM",
+        description:
+          "Рассчитайте цену тысячи показов рекламы (CPM) по расходам и показам или оцените бюджет и количество показов при заданной CPM.",
+      },
+      sv: {
+        name: "CPM-kalkylator",
+        description:
+          "Beräkna kostnad per tusen annonsexponeringar från utgifter och exponeringar. Uppskatta budget eller antal exponeringar vid en given CPM.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CPM",
+        description:
+          "คำนวณต้นทุนต่อการแสดงโฆษณาพันครั้ง (CPM) จากค่าโฆษณาและจำนวนการแสดงผล หรือประมาณงบและจำนวนการแสดงผลตาม CPM ที่กำหนด",
+      },
+      tr: {
+        name: "CPM Hesaplayıcı",
+        description:
+          "Reklam harcaması ve gösterimlerden bin gösterim başına maliyeti (CPM) hesaplayın. Belirli CPM ile kampanya bütçesini veya alınabilecek gösterimleri tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính CPM",
+        description:
+          "Tính chi phí mỗi nghìn lượt hiển thị quảng cáo (CPM) từ chi tiêu và lượt hiển thị. Ước tính ngân sách hoặc số lượt hiển thị mua được theo CPM cho trước.",
+      },
+      "zh-CN": {
+        name: "CPM 计算器",
+        description:
+          "根据广告支出和展示次数计算每千次展示费用（CPM），或估算广告预算及给定 CPM 下可购买的展示次数。",
+      },
+      "zh-TW": {
+        name: "CPM 計算機",
+        description:
+          "依廣告支出和曝光次數計算每千次曝光費用（CPM），或估算廣告活動預算及指定 CPM 可購買的曝光次數。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "percentage-change-calculator",
+      "unit-price-calculator",
+      "break-even-calculator",
     ],
   },
   "crc-checksum-calculator": {

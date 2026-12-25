@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "countdown-to-date",
   },
   {
+    category: "finance",
+    name: "حاسبة التكلفة لكل ألف ظهور",
+    slug: "cpm-calculator",
+  },
+  {
     category: "crypto",
     name: "حاسبة المجموع الاختباري CRC",
     slug: "crc-checksum-calculator",

@@ -1,0 +1,19 @@
+{
+  "calculate": "计算",
+  "cpm": "CPM",
+  "cost": "广告支出",
+  "impressions": "展示次数",
+  "cpmResult": "每 1,000 次展示费用",
+  "costResult": "估算广告支出",
+  "impressionsResult": "估算展示次数",
+  "hint": "支出和 CPM 请使用相同货币。输入金额时不要使用货币符号或千位分隔符。",
+  "example": "试用示例",
+  "clear": "清除",
+  "prompt": "输入两个值以查看结果。",
+  "amountError": "请输入零或正数金额。",
+  "rateError": "请输入大于零的 CPM。",
+  "countError": "请输入大于零的整数。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

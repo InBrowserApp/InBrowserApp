@@ -1,0 +1,19 @@
+{
+  "calculate": "Calculate",
+  "cpm": "CPM",
+  "cost": "Ad spend",
+  "impressions": "Impressions",
+  "cpmResult": "Cost per 1,000 impressions",
+  "costResult": "Estimated ad spend",
+  "impressionsResult": "Estimated impressions",
+  "hint": "Use the same currency for spend and CPM. Enter amounts without currency symbols or thousands separators.",
+  "example": "Try example",
+  "clear": "Clear",
+  "prompt": "Enter both values to see the result.",
+  "amountError": "Enter zero or a positive amount.",
+  "rateError": "Enter a CPM greater than zero.",
+  "countError": "Enter a whole number greater than zero.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

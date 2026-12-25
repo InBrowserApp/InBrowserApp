@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "countdown-to-date",
   },
   {
+    category: "finance",
+    name: "Calculadora de CPM",
+    slug: "cpm-calculator",
+  },
+  {
     category: "crypto",
     name: "Calculadora de Checksum CRC",
     slug: "crc-checksum-calculator",

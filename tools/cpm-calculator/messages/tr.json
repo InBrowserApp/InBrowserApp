@@ -1,0 +1,19 @@
+{
+  "calculate": "Hesapla",
+  "cpm": "CPM",
+  "cost": "Reklam harcaması",
+  "impressions": "Gösterimler",
+  "cpmResult": "1.000 gösterim başına maliyet",
+  "costResult": "Tahmini reklam harcaması",
+  "impressionsResult": "Tahmini gösterimler",
+  "hint": "Harcama ve CPM için aynı para birimini kullanın. Tutarları para birimi simgesi veya binlik ayırıcı olmadan girin.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "prompt": "Sonucu görmek için iki değeri de girin.",
+  "amountError": "Sıfır veya pozitif bir tutar girin.",
+  "rateError": "Sıfırdan büyük bir CPM girin.",
+  "countError": "Sıfırdan büyük bir tam sayı girin.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

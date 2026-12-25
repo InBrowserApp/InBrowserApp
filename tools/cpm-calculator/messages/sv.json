@@ -1,0 +1,19 @@
+{
+  "calculate": "Beräkna",
+  "cpm": "CPM",
+  "cost": "Annonsutgifter",
+  "impressions": "Exponeringar",
+  "cpmResult": "Kostnad per 1 000 exponeringar",
+  "costResult": "Uppskattade annonsutgifter",
+  "impressionsResult": "Uppskattade exponeringar",
+  "hint": "Använd samma valuta för utgifter och CPM. Ange belopp utan valutasymbol eller tusentalsavgränsare.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "prompt": "Ange båda värdena för att se resultatet.",
+  "amountError": "Ange noll eller ett positivt belopp.",
+  "rateError": "Ange en CPM större än noll.",
+  "countError": "Ange ett heltal större än noll.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

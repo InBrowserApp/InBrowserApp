@@ -1,0 +1,19 @@
+{
+  "calculate": "Calculer",
+  "cpm": "CPM",
+  "cost": "Dépenses publicitaires",
+  "impressions": "Impressions",
+  "cpmResult": "Coût pour 1 000 impressions",
+  "costResult": "Dépenses publicitaires estimées",
+  "impressionsResult": "Impressions estimées",
+  "hint": "Utilisez la même devise pour les dépenses et le CPM. Saisissez les montants sans symbole monétaire ni séparateur de milliers.",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "prompt": "Saisissez les deux valeurs pour voir le résultat.",
+  "amountError": "Saisissez zéro ou un montant positif.",
+  "rateError": "Saisissez un CPM supérieur à zéro.",
+  "countError": "Saisissez un entier supérieur à zéro.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
