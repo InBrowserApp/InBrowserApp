@@ -1,0 +1,4 @@
+{
+  "name": "Predicción de tiempos de carrera",
+  "description": "Estima tu marca en 5 km, 10 km, media maratón y maratón a partir de una carrera reciente. Compara ritmos por kilómetro o por milla con la fórmula de Riegel."
+}

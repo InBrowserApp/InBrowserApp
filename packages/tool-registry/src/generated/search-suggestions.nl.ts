@@ -4268,6 +4268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quote-image-maker",
   },
   {
+    category: "games",
+    name: "Hardlooptijden voorspellen",
+    slug: "race-time-predictor",
+  },
+  {
     category: "time",
     name: "Radiotijdcode-synchronisatie",
     slug: "radio-timecode",

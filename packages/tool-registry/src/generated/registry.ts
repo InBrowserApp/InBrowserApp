@@ -113778,6 +113778,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "meme-generator", "word-cloud-generator"],
   },
   {
+    slug: "race-time-predictor",
+    category: "games",
+    secondaryCategories: ["time"],
+    icon: "timer",
+    tags: [
+      "race predictor",
+      "running",
+      "equivalent race times",
+      "Riegel formula",
+      "5K",
+      "10K",
+      "half marathon",
+      "marathon pace",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توقّع زمن السباق",
+        description:
+          "قدّر زمن إنهاء سباقات 5 كم و10 كم ونصف الماراثون والماراثون من نتيجة سباق حديث. قارن وتيرة الجري لكل كيلومتر أو ميل وفق معادلة ريغل.",
+      },
+      de: {
+        name: "Laufzeitprognose für Wettkämpfe",
+        description:
+          "Schätze deine Zielzeit für 5 km, 10 km, Halbmarathon und Marathon mit der Riegel-Formel. Vergleiche die Pace pro Kilometer oder Meile anhand einer aktuellen Laufzeit.",
+      },
+      en: {
+        name: "Race Time Predictor",
+        description:
+          "Estimate your 5K, 10K, half marathon and marathon finish times from a recent race. Compare predicted running paces per kilometer or mile using the Riegel formula.",
+      },
+      es: {
+        name: "Predicción de tiempos de carrera",
+        description:
+          "Estima tu marca en 5 km, 10 km, media maratón y maratón a partir de una carrera reciente. Compara ritmos por kilómetro o por milla con la fórmula de Riegel.",
+      },
+      fr: {
+        name: "Prédiction de temps en course à pied",
+        description:
+          "Estimez vos chronos sur 5 km, 10 km, semi-marathon et marathon à partir d’une course récente. Comparez vos allures au kilomètre ou au mile avec la formule de Riegel.",
+      },
+      he: {
+        name: "מחשבון לחיזוי זמני ריצה",
+        description:
+          "העריכו את זמני הסיום שלכם בריצות 5 ו־10 ק״מ, בחצי מרתון ובמרתון על סמך תוצאה ממרוץ שבו השתתפתם לאחרונה. השוו את הקצב לקילומטר או למייל לפי נוסחת ריגל.",
+      },
+      hi: {
+        name: "दौड़ पूरी करने के समय का अनुमान",
+        description:
+          "हाल की दौड़ के समय से रीगल फ़ॉर्मूले की मदद से 5 किमी, 10 किमी, हाफ मैराथन और मैराथन का समय आँकें। प्रति किमी या प्रति मील पेस की तुलना करें।",
+      },
+      id: {
+        name: "Prediksi Waktu Finis Lari",
+        description:
+          "Perkirakan waktu finis 5K, 10K, half marathon, dan maraton dari catatan lomba terbaru dengan rumus Riegel. Bandingkan pace per km atau per mil.",
+      },
+      it: {
+        name: "Previsione dei tempi di gara",
+        description:
+          "Stima i tuoi tempi sui 5 km, sui 10 km, nella mezza maratona e nella maratona con la formula di Riegel. Confronta il passo al chilometro o al miglio.",
+      },
+      ja: {
+        name: "レースタイム予測ツール",
+        description:
+          "最近のレース記録から、リーゲルの公式で5km、10km、ハーフマラソン、フルマラソンの完走タイムを予測。1kmまたは1マイルあたりのペースを比較できます。",
+      },
+      ko: {
+        name: "러닝 대회 기록 예측기",
+        description:
+          "최근 대회 기록과 리겔 공식으로 5km, 10km, 하프 마라톤, 풀코스 마라톤의 완주 시간을 예측하고 1km 또는 1마일당 페이스를 비교하세요.",
+      },
+      ms: {
+        name: "Anggaran Masa Tamat Larian",
+        description:
+          "Anggarkan masa tamat 5 km, 10 km, separuh maraton dan maraton daripada keputusan larian terkini dengan formula Riegel. Bandingkan pace setiap km atau batu.",
+      },
+      nl: {
+        name: "Hardlooptijden voorspellen",
+        description:
+          "Voorspel je eindtijd op de 5 km, 10 km, halve marathon en marathon met de formule van Riegel. Vergelijk je tempo per kilometer of per mijl op basis van een recente wedstrijd.",
+      },
+      no: {
+        name: "Beregn forventet sluttid på løp",
+        description:
+          "Beregn forventet sluttid på 5 km, 10 km, halvmaraton og maraton ut fra et nylig løp. Sammenlign tempo per kilometer eller engelsk mil med Riegels formel.",
+      },
+      pl: {
+        name: "Kalkulator wyników biegowych",
+        description:
+          "Na podstawie ostatniego startu oszacuj czas na 5 km, 10 km, w półmaratonie i maratonie. Porównaj tempo na kilometr lub milę według wzoru Riegla.",
+      },
+      pt: {
+        name: "Previsão de tempos de corrida",
+        description:
+          "Estime seu tempo nos 5 km, 10 km, na meia maratona e na maratona com base em uma prova recente. Compare o pace por quilômetro ou milha com a fórmula de Riegel.",
+      },
+      ru: {
+        name: "Прогноз результата в беге",
+        description:
+          "Оцените время на 5 км, 10 км, полумарафоне и марафоне по результату недавнего забега. Сравните расчётный темп на километр или милю по формуле Ригеля.",
+      },
+      sv: {
+        name: "Beräkna din förväntade sluttid",
+        description:
+          "Beräkna din sluttid på 5 km, 10 km, halvmaraton och maraton utifrån ett lopp du nyligen sprungit. Jämför tempo per kilometer eller engelsk mil med Riegels formel.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเข้าเส้นชัย",
+        description:
+          "ใช้สูตร Riegel ประเมินเวลาเข้าเส้นชัยระยะ 5 กม. 10 กม. ฮาล์ฟมาราธอน และมาราธอนจากผลแข่งล่าสุด เปรียบเทียบเพซต่อกิโลเมตรหรือต่อไมล์ได้",
+      },
+      tr: {
+        name: "Yarış Süresi Tahmini",
+        description:
+          "Son yarış derecenizden 5 km, 10 km, yarı maraton ve maraton sürelerinizi tahmin edin. Riegel formülüyle hesaplanan kilometre veya mil başına tempoları karşılaştırın.",
+      },
+      vi: {
+        name: "Dự đoán thời gian về đích",
+        description:
+          "Dùng công thức Riegel để dự đoán thời gian chạy 5 km, 10 km, bán marathon và marathon từ thành tích gần đây. So sánh pace theo km hoặc dặm.",
+      },
+      "zh-CN": {
+        name: "跑步比赛成绩预测",
+        description:
+          "输入近期比赛成绩，用 Riegel 公式预测 5 公里、10 公里、半马和全马的完赛时间，对比各个距离的每公里或每英里配速。",
+      },
+      "zh-TW": {
+        name: "路跑完賽時間預估",
+        description:
+          "輸入近期路跑成績，利用 Riegel 公式預估 5 公里、10 公里、半馬與全馬的完賽時間，比較各距離每公里或每英里的配速。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "running-pace-calculator",
+      "stopwatch",
+      "fit-viewer",
+      "heart-rate-zone-calculator",
+    ],
+  },
+  {
     slug: "radio-timecode",
     category: "time",
     icon: "clock3",
@@ -268025,6 +268165,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["image-resizer", "meme-generator", "word-cloud-generator"],
+  },
+  "race-time-predictor": {
+    slug: "race-time-predictor",
+    category: "games",
+    secondaryCategories: ["time"],
+    icon: "timer",
+    tags: [
+      "race predictor",
+      "running",
+      "equivalent race times",
+      "Riegel formula",
+      "5K",
+      "10K",
+      "half marathon",
+      "marathon pace",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توقّع زمن السباق",
+        description:
+          "قدّر زمن إنهاء سباقات 5 كم و10 كم ونصف الماراثون والماراثون من نتيجة سباق حديث. قارن وتيرة الجري لكل كيلومتر أو ميل وفق معادلة ريغل.",
+      },
+      de: {
+        name: "Laufzeitprognose für Wettkämpfe",
+        description:
+          "Schätze deine Zielzeit für 5 km, 10 km, Halbmarathon und Marathon mit der Riegel-Formel. Vergleiche die Pace pro Kilometer oder Meile anhand einer aktuellen Laufzeit.",
+      },
+      en: {
+        name: "Race Time Predictor",
+        description:
+          "Estimate your 5K, 10K, half marathon and marathon finish times from a recent race. Compare predicted running paces per kilometer or mile using the Riegel formula.",
+      },
+      es: {
+        name: "Predicción de tiempos de carrera",
+        description:
+          "Estima tu marca en 5 km, 10 km, media maratón y maratón a partir de una carrera reciente. Compara ritmos por kilómetro o por milla con la fórmula de Riegel.",
+      },
+      fr: {
+        name: "Prédiction de temps en course à pied",
+        description:
+          "Estimez vos chronos sur 5 km, 10 km, semi-marathon et marathon à partir d’une course récente. Comparez vos allures au kilomètre ou au mile avec la formule de Riegel.",
+      },
+      he: {
+        name: "מחשבון לחיזוי זמני ריצה",
+        description:
+          "העריכו את זמני הסיום שלכם בריצות 5 ו־10 ק״מ, בחצי מרתון ובמרתון על סמך תוצאה ממרוץ שבו השתתפתם לאחרונה. השוו את הקצב לקילומטר או למייל לפי נוסחת ריגל.",
+      },
+      hi: {
+        name: "दौड़ पूरी करने के समय का अनुमान",
+        description:
+          "हाल की दौड़ के समय से रीगल फ़ॉर्मूले की मदद से 5 किमी, 10 किमी, हाफ मैराथन और मैराथन का समय आँकें। प्रति किमी या प्रति मील पेस की तुलना करें।",
+      },
+      id: {
+        name: "Prediksi Waktu Finis Lari",
+        description:
+          "Perkirakan waktu finis 5K, 10K, half marathon, dan maraton dari catatan lomba terbaru dengan rumus Riegel. Bandingkan pace per km atau per mil.",
+      },
+      it: {
+        name: "Previsione dei tempi di gara",
+        description:
+          "Stima i tuoi tempi sui 5 km, sui 10 km, nella mezza maratona e nella maratona con la formula di Riegel. Confronta il passo al chilometro o al miglio.",
+      },
+      ja: {
+        name: "レースタイム予測ツール",
+        description:
+          "最近のレース記録から、リーゲルの公式で5km、10km、ハーフマラソン、フルマラソンの完走タイムを予測。1kmまたは1マイルあたりのペースを比較できます。",
+      },
+      ko: {
+        name: "러닝 대회 기록 예측기",
+        description:
+          "최근 대회 기록과 리겔 공식으로 5km, 10km, 하프 마라톤, 풀코스 마라톤의 완주 시간을 예측하고 1km 또는 1마일당 페이스를 비교하세요.",
+      },
+      ms: {
+        name: "Anggaran Masa Tamat Larian",
+        description:
+          "Anggarkan masa tamat 5 km, 10 km, separuh maraton dan maraton daripada keputusan larian terkini dengan formula Riegel. Bandingkan pace setiap km atau batu.",
+      },
+      nl: {
+        name: "Hardlooptijden voorspellen",
+        description:
+          "Voorspel je eindtijd op de 5 km, 10 km, halve marathon en marathon met de formule van Riegel. Vergelijk je tempo per kilometer of per mijl op basis van een recente wedstrijd.",
+      },
+      no: {
+        name: "Beregn forventet sluttid på løp",
+        description:
+          "Beregn forventet sluttid på 5 km, 10 km, halvmaraton og maraton ut fra et nylig løp. Sammenlign tempo per kilometer eller engelsk mil med Riegels formel.",
+      },
+      pl: {
+        name: "Kalkulator wyników biegowych",
+        description:
+          "Na podstawie ostatniego startu oszacuj czas na 5 km, 10 km, w półmaratonie i maratonie. Porównaj tempo na kilometr lub milę według wzoru Riegla.",
+      },
+      pt: {
+        name: "Previsão de tempos de corrida",
+        description:
+          "Estime seu tempo nos 5 km, 10 km, na meia maratona e na maratona com base em uma prova recente. Compare o pace por quilômetro ou milha com a fórmula de Riegel.",
+      },
+      ru: {
+        name: "Прогноз результата в беге",
+        description:
+          "Оцените время на 5 км, 10 км, полумарафоне и марафоне по результату недавнего забега. Сравните расчётный темп на километр или милю по формуле Ригеля.",
+      },
+      sv: {
+        name: "Beräkna din förväntade sluttid",
+        description:
+          "Beräkna din sluttid på 5 km, 10 km, halvmaraton och maraton utifrån ett lopp du nyligen sprungit. Jämför tempo per kilometer eller engelsk mil med Riegels formel.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเข้าเส้นชัย",
+        description:
+          "ใช้สูตร Riegel ประเมินเวลาเข้าเส้นชัยระยะ 5 กม. 10 กม. ฮาล์ฟมาราธอน และมาราธอนจากผลแข่งล่าสุด เปรียบเทียบเพซต่อกิโลเมตรหรือต่อไมล์ได้",
+      },
+      tr: {
+        name: "Yarış Süresi Tahmini",
+        description:
+          "Son yarış derecenizden 5 km, 10 km, yarı maraton ve maraton sürelerinizi tahmin edin. Riegel formülüyle hesaplanan kilometre veya mil başına tempoları karşılaştırın.",
+      },
+      vi: {
+        name: "Dự đoán thời gian về đích",
+        description:
+          "Dùng công thức Riegel để dự đoán thời gian chạy 5 km, 10 km, bán marathon và marathon từ thành tích gần đây. So sánh pace theo km hoặc dặm.",
+      },
+      "zh-CN": {
+        name: "跑步比赛成绩预测",
+        description:
+          "输入近期比赛成绩，用 Riegel 公式预测 5 公里、10 公里、半马和全马的完赛时间，对比各个距离的每公里或每英里配速。",
+      },
+      "zh-TW": {
+        name: "路跑完賽時間預估",
+        description:
+          "輸入近期路跑成績，利用 Riegel 公式預估 5 公里、10 公里、半馬與全馬的完賽時間，比較各距離每公里或每英里的配速。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "running-pace-calculator",
+      "stopwatch",
+      "fit-viewer",
+      "heart-rate-zone-calculator",
+    ],
   },
   "radio-timecode": {
     slug: "radio-timecode",

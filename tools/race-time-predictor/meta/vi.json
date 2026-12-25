@@ -1,0 +1,4 @@
+{
+  "name": "Dự đoán thời gian về đích",
+  "description": "Dùng công thức Riegel để dự đoán thời gian chạy 5 km, 10 km, bán marathon và marathon từ thành tích gần đây. So sánh pace theo km hoặc dặm."
+}
