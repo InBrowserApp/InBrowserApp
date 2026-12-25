@@ -127375,6 +127375,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "text-line-filter",
+    category: "text",
+    icon: "search",
+    tags: [
+      "filter lines",
+      "remove lines containing",
+      "keep matching lines",
+      "grep",
+      "text filter",
+      "log",
+      "starts with",
+      "ends with",
+    ],
+    locales: {
+      ar: {
+        name: "فلتر أسطر النص",
+        description:
+          "احتفظ بالأسطر التي تحتوي على نص معين أو تبدأ به أو تنتهي به، أو أزلها. فلتر السجلات والقوائم محليًا ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Textzeilen filtern",
+        description:
+          "Zeilen behalten oder entfernen, die bestimmten Text enthalten, damit beginnen oder enden. Filtern Sie Protokolle und Listen lokal und kopieren oder speichern Sie das Ergebnis.",
+      },
+      en: {
+        name: "Text Line Filter",
+        description:
+          "Keep or remove lines that contain, start with or end with specific text. Filter logs and lists locally, then copy or download the matching result.",
+      },
+      es: {
+        name: "Filtro de líneas de texto",
+        description:
+          "Conserva o elimina líneas que contienen, empiezan o terminan con un texto. Filtra registros y listas localmente y copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Filtre de lignes de texte",
+        description:
+          "Conservez ou supprimez les lignes qui contiennent un texte précis, commencent ou se terminent par celui-ci. Filtrez localement des journaux et listes, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "מסנן שורות טקסט",
+        description:
+          "שמרו או הסירו שורות שמכילות טקסט מסוים, מתחילות בו או מסתיימות בו. סננו יומנים ורשימות מקומית והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टेक्स्ट पंक्ति फ़िल्टर",
+        description:
+          "निर्दिष्ट टेक्स्ट वाली, उससे शुरू या समाप्त होने वाली पंक्तियाँ रखें या हटाएँ। लॉग और सूचियाँ डिवाइस पर फ़िल्टर करें और परिणाम कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Filter Baris Teks",
+        description:
+          "Pertahankan atau hapus baris yang memuat, diawali, atau diakhiri teks tertentu. Filter log dan daftar secara lokal, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Filtro righe di testo",
+        description:
+          "Mantieni o rimuovi le righe che contengono, iniziano o terminano con un testo specifico. Filtra registri ed elenchi localmente, poi copia o scarica il risultato.",
+      },
+      ja: {
+        name: "テキスト行フィルター",
+        description:
+          "指定した文字を含む行、指定した文字で始まる行や終わる行を残すか削除します。ログやリストを端末内で絞り込み、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트 줄 필터",
+        description:
+          "특정 텍스트를 포함하거나 그 텍스트로 시작 또는 끝나는 줄을 남기거나 제거합니다. 기기에서 로그와 목록을 필터링하고 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penapis Baris Teks",
+        description:
+          "Kekalkan atau buang baris yang mengandungi, bermula atau berakhir dengan teks tertentu. Tapis log dan senarai secara setempat, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tekstregels filteren",
+        description:
+          "Behoud of verwijder regels die bepaalde tekst bevatten, ermee beginnen of eindigen. Filter logboeken en lijsten lokaal en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Filtrer tekstlinjer",
+        description:
+          "Behold eller fjern linjer som inneholder, begynner eller slutter med bestemt tekst. Filtrer logger og lister lokalt, og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Filtr wierszy tekstu",
+        description:
+          "Zachowuj lub usuwaj wiersze zawierające określony tekst, zaczynające się lub kończące się nim. Filtruj dzienniki i listy lokalnie, a następnie kopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Filtro de linhas de texto",
+        description:
+          "Mantenha ou remova linhas que contêm, começam ou terminam com um texto específico. Filtre logs e listas localmente e copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Фильтр строк текста",
+        description:
+          "Оставляйте или удаляйте строки, которые содержат заданный текст, начинаются или заканчиваются им. Фильтруйте журналы и списки локально, затем копируйте или скачивайте результат.",
+      },
+      sv: {
+        name: "Filtrera textrader",
+        description:
+          "Behåll eller ta bort rader som innehåller, börjar eller slutar med viss text. Filtrera loggar och listor lokalt och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "เครื่องมือกรองบรรทัดข้อความ",
+        description:
+          "เก็บหรือลบบรรทัดที่มีข้อความที่กำหนด หรือขึ้นต้นหรือลงท้ายด้วยข้อความนั้น กรองล็อกและรายการในอุปกรณ์ แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Metin Satırı Filtresi",
+        description:
+          "Belirli metni içeren, onunla başlayan veya biten satırları tutun ya da kaldırın. Günlükleri ve listeleri cihazınızda filtreleyip sonucu kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Bộ lọc dòng văn bản",
+        description:
+          "Giữ hoặc xóa các dòng chứa, bắt đầu hoặc kết thúc bằng văn bản cụ thể. Lọc nhật ký và danh sách trên thiết bị, rồi sao chép hoặc tải kết quả xuống.",
+      },
+      "zh-CN": {
+        name: "文本行过滤器",
+        description:
+          "保留或删除包含指定文本、以指定文本开头或结尾的行。在本地过滤日志和列表，再复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "文字行篩選器",
+        description:
+          "保留或移除包含指定文字、以指定文字開頭或結尾的行。在本機篩選日誌和清單，再複製或下載結果。",
+      },
+    },
+  },
+  {
     slug: "text-line-sorter",
     category: "text",
     icon: "text",

@@ -1,0 +1,23 @@
+{
+  "source": "Testo di input",
+  "paste": "Incolla qui un elenco o un registro",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "action": "Righe corrispondenti",
+  "keep": "Mantieni",
+  "remove": "Rimuovi",
+  "match": "Posizione della corrispondenza",
+  "contains": "Contiene",
+  "starts": "Inizia con",
+  "ends": "Termina con",
+  "query": "Testo da cercare",
+  "caseSensitive": "Distingui maiuscole e minuscole",
+  "output": "Testo filtrato",
+  "prompt": "Aggiungi testo e un termine di ricerca per vedere le righe filtrate.",
+  "none": "Nessuna riga rimasta. Modifica il testo cercato o il filtro.",
+  "count": "Righe mantenute: {kept} su {total}",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Salva TXT"
+}

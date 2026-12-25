@@ -1,0 +1,23 @@
+{
+  "source": "Texto de entrada",
+  "paste": "Pega aquí una lista o un registro",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "action": "Líneas coincidentes",
+  "keep": "Conservar",
+  "remove": "Eliminar",
+  "match": "Posición de coincidencia",
+  "contains": "Contiene",
+  "starts": "Empieza por",
+  "ends": "Termina en",
+  "query": "Texto de búsqueda",
+  "caseSensitive": "Distinguir mayúsculas y minúsculas",
+  "output": "Texto filtrado",
+  "prompt": "Añade texto y un término de búsqueda para ver las líneas filtradas.",
+  "none": "No quedan líneas. Cambia el texto de búsqueda o el filtro.",
+  "count": "Líneas conservadas: {kept} de {total}",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Guardar TXT"
+}

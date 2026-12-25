@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "מסנן שורות טקסט",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "ממיין שורות טקסט",
     slug: "text-line-sorter",
   },

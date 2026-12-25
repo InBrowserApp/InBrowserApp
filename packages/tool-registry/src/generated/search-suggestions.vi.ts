@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Bộ lọc dòng văn bản",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "Trình sắp xếp dòng văn bản",
     slug: "text-line-sorter",
   },

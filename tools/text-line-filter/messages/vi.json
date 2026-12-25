@@ -1,0 +1,23 @@
+{
+  "source": "Văn bản đầu vào",
+  "paste": "Dán danh sách hoặc nhật ký tại đây",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "action": "Dòng khớp",
+  "keep": "Giữ",
+  "remove": "Loại bỏ",
+  "match": "Vị trí khớp",
+  "contains": "Chứa",
+  "starts": "Bắt đầu bằng",
+  "ends": "Kết thúc bằng",
+  "query": "Văn bản tìm kiếm",
+  "caseSensitive": "Phân biệt chữ hoa chữ thường",
+  "output": "Văn bản đã lọc",
+  "prompt": "Thêm văn bản và từ khóa để xem các dòng đã lọc.",
+  "none": "Không còn dòng nào. Hãy đổi văn bản tìm kiếm hoặc bộ lọc.",
+  "count": "Dòng được giữ: {kept} / {total}",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Lưu TXT"
+}

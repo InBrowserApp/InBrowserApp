@@ -1,0 +1,23 @@
+{
+  "source": "输入文本",
+  "paste": "在此粘贴列表或日志",
+  "example": "试用示例",
+  "clear": "清除",
+  "action": "匹配的行",
+  "keep": "保留",
+  "remove": "删除",
+  "match": "匹配位置",
+  "contains": "包含",
+  "starts": "开头是",
+  "ends": "结尾是",
+  "query": "搜索文本",
+  "caseSensitive": "区分大小写",
+  "output": "过滤后的文本",
+  "prompt": "添加文本和搜索词以查看过滤后的行。",
+  "none": "没有剩余行。请更改搜索文本或过滤条件。",
+  "count": "保留行数：{kept} / {total}",
+  "copy": "复制",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "保存 TXT"
+}

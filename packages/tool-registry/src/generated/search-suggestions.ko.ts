@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트 줄 필터",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "텍스트 줄 정렬기",
     slug: "text-line-sorter",
   },

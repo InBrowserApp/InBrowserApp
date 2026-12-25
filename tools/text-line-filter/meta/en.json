@@ -1,0 +1,4 @@
+{
+  "name": "Text Line Filter",
+  "description": "Keep or remove lines that contain, start with or end with specific text. Filter logs and lists locally, then copy or download the matching result."
+}

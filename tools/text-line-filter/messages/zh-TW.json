@@ -1,0 +1,23 @@
+{
+  "source": "輸入文字",
+  "paste": "在此貼上清單或日誌",
+  "example": "試用範例",
+  "clear": "清除",
+  "action": "符合的行",
+  "keep": "保留",
+  "remove": "移除",
+  "match": "比對位置",
+  "contains": "包含",
+  "starts": "開頭是",
+  "ends": "結尾是",
+  "query": "搜尋文字",
+  "caseSensitive": "區分大小寫",
+  "output": "篩選後的文字",
+  "prompt": "加入文字和搜尋詞，即可查看篩選結果。",
+  "none": "沒有剩餘行。請變更搜尋文字或篩選條件。",
+  "count": "保留行數：{kept} / {total}",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "儲存 TXT"
+}

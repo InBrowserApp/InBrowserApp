@@ -1,0 +1,4 @@
+{
+  "name": "Filtrera textrader",
+  "description": "Behåll eller ta bort rader som innehåller, börjar eller slutar med viss text. Filtrera loggar och listor lokalt och kopiera eller ladda ner resultatet."
+}

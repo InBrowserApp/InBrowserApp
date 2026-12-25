@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Filtro de linhas de texto",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "Ordenador de linhas de texto",
     slug: "text-line-sorter",
   },

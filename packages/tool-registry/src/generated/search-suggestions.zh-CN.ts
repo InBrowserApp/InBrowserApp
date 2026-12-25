@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "文本行过滤器",
+    slug: "text-line-filter",
+  },
+  {
+    category: "text",
     name: "文本行排序器",
     slug: "text-line-sorter",
   },
