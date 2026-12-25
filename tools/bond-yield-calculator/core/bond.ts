@@ -7,7 +7,8 @@ type Field = Exclude<(typeof fields)[number], "frequency">
 export type Entries = Record<Field, string> & {
   frequency: keyof typeof periods
 }
-const scale = 1_000_000n // 0.0001 percentage points
+const inputScale = 10_000n
+const scale = 100n * inputScale // 0.0001 percentage points
 
 // Search for the annual yield in half-steps. The present value strictly
 // decreases as the discount rate increases, even for a zero-coupon bond.
@@ -60,14 +61,16 @@ export function calculate(input: Entries, lang: string) {
     ) {
       const [whole, fraction = ""] = parsed.value.split(".")
       const n = BigInt(whole + fraction.padEnd(4, "0"))
-      if (
-        key === "rate"
-          ? n <= scale
-          : key === "years"
-            ? n > 0n && n <= scale && (n * frequency) % 10000n === 0n
-            : n > 0n
-      )
-        return n
+      if (key === "rate") {
+        if (n <= scale) return n
+      } else if (key === "years") {
+        if (
+          n > 0n &&
+          n <= 100n * inputScale &&
+          (n * frequency) % inputScale === 0n
+        )
+          return n
+      } else if (n > 0n) return n
     }
     errors[key] =
       key === "years"
@@ -88,7 +91,7 @@ export function calculate(input: Entries, lang: string) {
     face = par * scale * 100n
   const income = par * rate * 100n,
     payment = income / frequency
-  const count = (years * frequency) / 10000n
+  const count = (years * frequency) / inputScale
   const ytm = solve(price, face, payment, count, frequency)
   const current = (income * scale + price / 2n) / price
   const money = new Intl.NumberFormat(lang, {
@@ -103,17 +106,16 @@ export function calculate(input: Entries, lang: string) {
   })
   const pct = (value: bigint) => percent.format(`${value}e-6` as `${number}`)
   const net = face + count * payment - price
+  let annualYield = pct(ytm)
+  if (ytm === -frequency * scale) annualYield = "> " + annualYield
+  if (ytm === 0n && net !== 0n) {
+    const lower = net > 0n ? 0n : -1n
+    annualYield = pct(lower) + " < YTM < " + pct(lower + 1n)
+  }
   return {
     errors,
     result: {
-      yield:
-        ytm === 0n && net !== 0n
-          ? net > 0n
-            ? "< " + pct(1n)
-            : "> " + pct(-1n)
-          : ytm === -frequency * scale
-            ? "> " + pct(ytm)
-            : pct(ytm),
+      yield: annualYield,
       current: current === 0n && income > 0n ? "< " + pct(1n) : pct(current),
       payment: amount(payment),
       income: amount(income),

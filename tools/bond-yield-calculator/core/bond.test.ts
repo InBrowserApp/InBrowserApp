@@ -39,10 +39,10 @@ test("rounds exact ties away from zero and distinguishes small nonzero yields", 
   expect(calc({ ...zero, face: "200.0001" }).result?.yield).toBe("0.0001%")
   expect(calc({ ...zero, face: "199.9999" }).result?.yield).toBe("-0.0001%")
   expect(calc({ ...zero, face: "200.0001", years: "2" }).result?.yield).toBe(
-    "< 0.0001%"
+    "0.00% < YTM < 0.0001%"
   )
   expect(calc({ ...zero, face: "199.9999", years: "2" }).result?.yield).toBe(
-    "> -0.0001%"
+    "-0.0001% < YTM < 0.00%"
   )
   expect(calc({ ...zero, face: "0.0001", price: "1000" }).result?.yield).toBe(
     "> -100.00%"
