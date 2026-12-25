@@ -1,0 +1,4 @@
+{
+  "name": "Dimensional Weight Calculator",
+  "description": "Calculate a parcel’s volumetric weight in kg or lb from its dimensions and DIM divisor. Compare it with actual weight to estimate chargeable weight."
+}

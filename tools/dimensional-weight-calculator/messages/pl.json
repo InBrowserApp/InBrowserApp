@@ -1,0 +1,20 @@
+{
+  "units": "Jednostki",
+  "length": "Długość",
+  "width": "Szerokość",
+  "height": "Wysokość",
+  "divisor": "Dzielnik wagi wolumetrycznej",
+  "actual": "Waga rzeczywista (opcjonalnie)",
+  "hint": "Użyj dzielnika swojej firmy przewozowej. Każdy układ jednostek zachowuje własne dane.",
+  "invalid": "Wpisz liczbę większą od zera.",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "dim": "Waga wolumetryczna",
+  "chargeable": "Szacowana waga rozliczeniowa",
+  "prompt": "Podaj trzy wymiary zewnętrzne i dzielnik.",
+  "compare": "Dodaj wagę z pomiaru, aby porównać.",
+  "larger": "Waga wolumetryczna jest większa.",
+  "heavier": "Waga rzeczywista jest większa.",
+  "equal": "Obie wagi są równe.",
+  "rounding": "Przed zaokrągleniem i opłatami minimalnymi przewoźnika."
+}

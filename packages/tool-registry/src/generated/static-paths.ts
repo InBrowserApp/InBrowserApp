@@ -23554,6 +23554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dimensional-weight-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "de",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "en",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "es",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "he",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "id",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "it",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "no",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "th",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dimensional-weight-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "discount-calculator",
     language: "ar",
   },

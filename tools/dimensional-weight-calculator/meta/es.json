@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de peso volumétrico",
+  "description": "Calcula el peso volumétrico de un paquete en kg o lb a partir de sus dimensiones y divisor DIM. Compáralo con el peso real para estimar el peso facturable."
+}

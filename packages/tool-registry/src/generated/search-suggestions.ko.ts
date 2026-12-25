@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "math",
+    name: "부피 중량 계산기",
+    slug: "dimensional-weight-calculator",
+  },
+  {
     category: "finance",
     name: "할인율 계산기",
     slug: "discount-calculator",

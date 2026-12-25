@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de poids volumétrique",
+  "description": "Calculez le poids volumétrique d’un colis en kg ou lb à partir de ses dimensions et du diviseur DIM. Comparez-le au poids réel pour estimer le poids facturable."
+}

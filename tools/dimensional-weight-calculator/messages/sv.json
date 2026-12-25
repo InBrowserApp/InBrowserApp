@@ -1,0 +1,20 @@
+{
+  "units": "Enheter",
+  "length": "Längd",
+  "width": "Bredd",
+  "height": "Höjd",
+  "divisor": "DIM-divisor",
+  "actual": "Faktisk vikt (valfritt)",
+  "hint": "Använd divisorn från din frakttjänst. Varje enhetssystem behåller sina egna värden.",
+  "invalid": "Ange ett tal större än noll.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "dim": "Volymvikt",
+  "chargeable": "Uppskattad debiterbar vikt",
+  "prompt": "Ange de tre yttermåtten och en divisor.",
+  "compare": "Lägg till vikten från vågen för att jämföra.",
+  "larger": "Volymvikten är högre.",
+  "heavier": "Den faktiska vikten är högre.",
+  "equal": "Vikterna är lika.",
+  "rounding": "Före transportörens avrundning och minimidebitering."
+}

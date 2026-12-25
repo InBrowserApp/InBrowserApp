@@ -1,0 +1,20 @@
+{
+  "units": "Eenheden",
+  "length": "Lengte",
+  "width": "Breedte",
+  "height": "Hoogte",
+  "divisor": "DIM-deler",
+  "actual": "Werkelijk gewicht (optioneel)",
+  "hint": "Gebruik de deler van je verzenddienst. Elk eenhedenstelsel bewaart zijn eigen invoer.",
+  "invalid": "Voer een getal groter dan nul in.",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "dim": "Volumegewicht",
+  "chargeable": "Geschat factureerbaar gewicht",
+  "prompt": "Voer de drie buitenmaten en een deler in.",
+  "compare": "Voeg het gewogen gewicht toe om te vergelijken.",
+  "larger": "Het volumegewicht is hoger.",
+  "heavier": "Het werkelijke gewicht is hoger.",
+  "equal": "Beide gewichten zijn gelijk.",
+  "rounding": "Vóór afronding en minimumkosten van de vervoerder."
+}

@@ -1,0 +1,20 @@
+{
+  "units": "Unidades",
+  "length": "Comprimento",
+  "width": "Largura",
+  "height": "Altura",
+  "divisor": "Divisor DIM",
+  "actual": "Peso real (opcional)",
+  "hint": "Use o divisor do seu serviço de envio. Cada sistema de unidades mantém seus próprios valores.",
+  "invalid": "Informe um número maior que zero.",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "dim": "Peso cubado",
+  "chargeable": "Peso cobrável estimado",
+  "prompt": "Informe as três dimensões externas e um divisor.",
+  "compare": "Adicione o peso da balança para comparar.",
+  "larger": "O peso cubado é maior.",
+  "heavier": "O peso real é maior.",
+  "equal": "Os dois pesos são iguais.",
+  "rounding": "Antes do arredondamento e das cobranças mínimas da transportadora."
+}

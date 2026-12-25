@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "math",
+    name: "Calculadora de peso cubado",
+    slug: "dimensional-weight-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de descontos",
     slug: "discount-calculator",

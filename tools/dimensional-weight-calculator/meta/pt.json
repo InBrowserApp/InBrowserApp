@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de peso cubado",
+  "description": "Calcule o peso cubado de um pacote em kg ou lb pelas dimensões e pelo divisor DIM. Compare com o peso real para estimar o peso cobrável."
+}
