@@ -1,0 +1,4 @@
+{
+  "name": "Video Bitrate Calculator",
+  "description": "Find the average video bitrate for a target file size or estimate recording size from duration and bitrate. Include audio and compare kbps with Mbps."
+}

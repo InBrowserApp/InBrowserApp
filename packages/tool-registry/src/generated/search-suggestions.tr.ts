@@ -5354,6 +5354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Bit Hızı Hesaplayıcı",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "Video Sıkıştırıcı",
     slug: "video-compressor",
   },

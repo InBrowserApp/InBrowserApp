@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore bitrate video",
+  "description": "Calcola il bitrate video medio per una dimensione desiderata o stima la dimensione della registrazione da durata e bitrate, audio incluso."
+}

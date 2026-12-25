@@ -1077,6 +1077,7 @@
     "@tool/verify-pdf-signatures": "workspace:*",
     "@tool/video-audio-editor": "workspace:*",
     "@tool/video-audio-extractor": "workspace:*",
+    "@tool/video-bitrate-calculator": "workspace:*",
     "@tool/video-compressor": "workspace:*",
     "@tool/video-contact-sheet": "workspace:*",
     "@tool/video-cropper": "workspace:*",

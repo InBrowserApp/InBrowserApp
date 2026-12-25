@@ -5354,6 +5354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "حاسبة معدل بت الفيديو",
+    slug: "video-bitrate-calculator",
+  },
+  {
+    category: "video",
     name: "ضغط الفيديو",
     slug: "video-compressor",
   },
