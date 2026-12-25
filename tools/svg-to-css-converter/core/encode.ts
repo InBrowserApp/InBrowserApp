@@ -2,7 +2,8 @@ import { SaxesParser } from "saxes"
 
 const namespace = "http://www.w3.org/2000/svg"
 
-export function svgDataUrl(source: string) {
+export function svgDataUrl(text: string) {
+  const source = text.trim()
   const parser = new SaxesParser({ xmlns: true })
   let start = -1
   let end = 0
@@ -23,12 +24,14 @@ export function svgDataUrl(source: string) {
   })
   try {
     parser.write(source).close()
+    const root = source.slice(start, end)
+    const svg = addNamespace
+      ? root.replace(/^<svg/, `<svg xmlns="${namespace}"`)
+      : root
+    return (
+      "data:image/svg+xml," + encodeURIComponent(svg).replaceAll("'", "%27")
+    )
   } catch {
     return ""
   }
-  const root = source.slice(start, end)
-  const svg = addNamespace
-    ? root.replace(/^<svg/, `<svg xmlns="${namespace}"`)
-    : root
-  return "data:image/svg+xml," + encodeURIComponent(svg).replaceAll("'", "%27")
 }

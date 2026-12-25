@@ -29,7 +29,7 @@ test("keeps existing namespaces and emits the root without encoding declarations
   expect(
     decode(
       svgDataUrl(
-        `<?xml version="1.0" encoding="utf-8"?><s:svg xmlns:s="${ns}"/>`
+        `\n  <?xml version="1.0" encoding="utf-8"?><s:svg xmlns:s="${ns}"/>`
       )
     )
   ).toBe(`<s:svg xmlns:s="${ns}"/>`)
@@ -45,6 +45,7 @@ test("distinguishes literal DOCTYPE text from an XML declaration", () => {
 test.each([
   " ",
   "<svg>",
+  "<svg>\ud800a</svg>",
   "<path/>",
   "<svg/><svg/>",
   '<svg xmlns="urn:other"/>',
