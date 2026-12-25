@@ -6,7 +6,7 @@ import {
 } from "parse5"
 
 export type Request = { source: string; page: string }
-export type Link = { destination: string; label: string; rel: string }
+type Link = { destination: string; label: string; rel: string }
 export type Result = { links: Link[] } | { error: "error" }
 
 function attr(el: Nodes.Element, key: string) {
