@@ -65,6 +65,10 @@ export function Radar({
     const angle = (2 * Math.PI * i) / labels.length
     return { x: radius * Math.sin(angle), y: -radius * Math.cos(angle) }
   })
+  const position = (axis: number, ratio: number) => {
+    const { x, y } = spokes[axis]!
+    return `${x * ratio},${y * ratio}`
+  }
   const legendWidth = 660 / series.length
   return (
     <svg
@@ -113,7 +117,7 @@ export function Radar({
             <polygon
               key={tick}
               points={spokes
-                .map(({ x, y }) => `${(x * (i + 1)) / 5},${(y * (i + 1)) / 5}`)
+                .map((_, j) => position(j, (i + 1) / ticks.length))
                 .join(" ")}
             />
           ))}
@@ -135,40 +139,38 @@ export function Radar({
             />
           )
         })}
-        {series.map(({ name, points }, i) => (
-          <g
-            key={name}
-            stroke={colors[i]}
-            strokeWidth="3.5"
-            strokeLinejoin="round"
-          >
-            <polygon
-              fill={colors[i]}
-              fillOpacity=".12"
-              points={points
-                .map(
-                  ({ ratio }, j) =>
-                    `${spokes[j]!.x * ratio},${spokes[j]!.y * ratio}`
-                )
-                .join(" ")}
-            />
-            {points.map(({ ratio, text }, j) => (
-              <g
-                key={j}
-                fill="white"
-                transform={`translate(${spokes[j]!.x * ratio} ${spokes[j]!.y * ratio})`}
-              >
-                <title>{`${labels[j]} · ${name} · ${text}`}</title>
-                <Marker i={i} />
-              </g>
-            ))}
-          </g>
-        ))}
+        {series.map(({ name, points }, i) => {
+          const positions = points.map(({ ratio }, j) => position(j, ratio))
+          return (
+            <g
+              key={name}
+              stroke={colors[i]}
+              strokeWidth="3.5"
+              strokeLinejoin="round"
+            >
+              <polygon
+                fill={colors[i]}
+                fillOpacity=".12"
+                points={positions.join(" ")}
+              />
+              {points.map(({ text }, j) => (
+                <g
+                  key={j}
+                  fill="white"
+                  transform={`translate(${positions[j]})`}
+                >
+                  <title>{`${labels[j]} · ${name} · ${text}`}</title>
+                  <Marker i={i} />
+                </g>
+              ))}
+            </g>
+          )
+        })}
         {ticks.map((tick, i) => (
           <text
             key={tick}
             x={-12}
-            y={6 - (radius * (i + 1)) / 5}
+            y={6 - (radius * (i + 1)) / ticks.length}
             textAnchor="end"
             fontSize="17"
             paintOrder="stroke"

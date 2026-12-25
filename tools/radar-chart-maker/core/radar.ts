@@ -45,6 +45,11 @@ export function analyze(text: string, lang: string, maximum: number) {
     [xName, ...names].some((s) => Array.from(s).length > 20)
   )
     return { kind: "limit" } as const
+  const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
+  // Spreadsheet scores are ungrouped. Accept either decimal mark after splitting cells.
+  const decimal = format
+    .formatToParts(1.5)
+    .find((part) => part.type === "decimal")!.value
   const labels: string[] = []
   const series = names.map((name) => ({ name, values: [] as number[] }))
   for (const [i, row] of rows.entries()) {
@@ -55,9 +60,13 @@ export function analyze(text: string, lang: string, maximum: number) {
       return invalid
     labels.push(x)
     for (const [j, line] of series.entries()) {
-      const parsed = parseDecimalText(row[j + 1]!, lang, {
-        allowGrouping: false,
-      })
+      const parsed = parseDecimalText(
+        row[j + 1]!.replace(/[.,]/, decimal),
+        lang,
+        {
+          allowGrouping: false,
+        }
+      )
       if (
         parsed.kind !== "valid" ||
         !/^[-+]?\d+(?:\.\d{0,4})?$/.test(parsed.value)
@@ -68,7 +77,6 @@ export function analyze(text: string, lang: string, maximum: number) {
       line.values.push(score)
     }
   }
-  const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
   return {
     kind: "valid",
     xName,

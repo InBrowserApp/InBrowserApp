@@ -27,6 +27,14 @@ test("reads decimal commas, quoted labels and spreadsheet separators", () => {
     series: [{ points: [{ text: "45.1256" }, { ratio: 0.1 }, { ratio: 1 }] }],
   })
 })
+test.each(["en", "zh-CN", "fr", "ar"])(
+  "accepts decimal commas and dots in %s",
+  (lang) => {
+    expect(analyze("Skill;A\na;2,5\nb;2.5\nc;5", lang, 5)).toMatchObject({
+      series: [{ points: [{ ratio: 0.5 }, { ratio: 0.5 }, { ratio: 1 }] }],
+    })
+  }
+)
 test("rejects malformed CSV, duplicate labels and out-of-range or missing scores", () => {
   const parse = (s: string) => analyze(s, "en", 10)
   for (const header of ["a", ",b", "a,,b", "a,b,b", "a,b,c,d,e"])
@@ -72,9 +80,15 @@ test("rescales points, clears and restores the example and exports escaped text"
   )
   expect(screen.queryByRole("img")).toBeNull()
   click(m.clear)
-  expect(screen.getByText(m.empty)).toBeTruthy()
+  expect(screen.getByPlaceholderText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByRole("img").querySelectorAll("title")).toHaveLength(10)
+  change(m.data, "Axis,A\nx,1\ny,2\nz,3")
+  expect(screen.getByRole("img").getAttribute("aria-label")).toBe(m.chart)
+  change(m.title, "Custom")
+  click(m.clear)
+  click(m.example)
+  expect(screen.getByRole("img").getAttribute("aria-label")).toBe("Custom")
   change(m.title, "x".repeat(46))
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
   change(m.title, "<script>&")

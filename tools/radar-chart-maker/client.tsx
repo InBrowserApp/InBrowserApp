@@ -21,7 +21,8 @@ export default function RadarChartMaker({
   const id = useId()
   const [ready, setReady] = useState(false)
   const [text, setText] = useState(m.sample)
-  const [title, setTitle] = useState(m.sampleTitle)
+  const [customTitle, setTitle] = useState<string>()
+  const title = customTitle ?? (text === m.sample ? m.sampleTitle : "")
   const [maximum, setMaximum] = useState(10)
   const [status, setStatus] = useState<"saving" | "failed" | null>(null)
   const area = useRef<HTMLTextAreaElement>(null)
@@ -95,7 +96,6 @@ export default function RadarChartMaker({
             onClick={() => {
               setText(empty ? m.sample : "")
               if (empty) setMaximum(10)
-              setTitle(empty ? m.sampleTitle : "")
               setStatus(null)
               area.current!.focus()
             }}
@@ -109,7 +109,7 @@ export default function RadarChartMaker({
           ref={area}
           dir="auto"
           value={text}
-          placeholder={m.sample}
+          placeholder={m.empty}
           className="max-h-80 min-h-36 leading-relaxed md:text-base"
           spellCheck={false}
           aria-describedby={dataInvalid ? id + "error" : id + "hint"}
@@ -119,11 +119,6 @@ export default function RadarChartMaker({
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
         </p>
-        {empty && (
-          <p role="status" className="text-sm">
-            {m.empty}
-          </p>
-        )}
         {dataInvalid && (
           <p
             id={id + "error"}
