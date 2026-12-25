@@ -1023,6 +1023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון רווח סמך",
+    slug: "confidence-interval-calculator",
+  },
+  {
     category: "web",
     name: "מפרש Cookie",
     slug: "cookie-parser",

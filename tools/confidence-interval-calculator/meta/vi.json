@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính khoảng tin cậy",
+  "description": "Tính khoảng tin cậy 90%, 95% hoặc 99% cho trung bình hay tỷ lệ. Tìm khoảng Student t từ thống kê mẫu hoặc khoảng Wilson từ số lần."
+}

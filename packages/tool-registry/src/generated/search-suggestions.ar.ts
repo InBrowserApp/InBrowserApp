@@ -1023,6 +1023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة فترة الثقة",
+    slug: "confidence-interval-calculator",
+  },
+  {
     category: "web",
     name: "محلل ملفات تعريف الارتباط",
     slug: "cookie-parser",

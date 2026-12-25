@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de intervalos de confianza",
+  "description": "Calcula un intervalo de confianza del 90%, 95% o 99% para una media o proporción. Obtén límites t de Student o de Wilson."
+}

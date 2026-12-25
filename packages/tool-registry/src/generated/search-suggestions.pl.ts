@@ -1023,6 +1023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator przedziału ufności",
+    slug: "confidence-interval-calculator",
+  },
+  {
     category: "web",
     name: "Parser Cookie",
     slug: "cookie-parser",

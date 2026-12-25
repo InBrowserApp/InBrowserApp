@@ -1,0 +1,4 @@
+{
+  "name": "Beregn konfidensintervall",
+  "description": "Beregn 90 %, 95 % eller 99 % konfidensintervall for gjennomsnitt eller andel med Students t- eller Wilson-grenser."
+}

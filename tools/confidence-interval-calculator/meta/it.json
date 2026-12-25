@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatrice intervallo di confidenza",
+  "description": "Calcola un intervallo di confidenza al 90%, 95% o 99% per media o proporzione. Ottieni limiti t di Student o di Wilson."
+}

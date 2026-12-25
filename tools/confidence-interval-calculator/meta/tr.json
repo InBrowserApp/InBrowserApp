@@ -1,0 +1,4 @@
+{
+  "name": "Güven Aralığı Hesaplayıcı",
+  "description": "Ortalama veya oran için %90, %95 ya da %99 güven aralığı hesaplayın. Student t veya Wilson sınırlarını bulun."
+}
