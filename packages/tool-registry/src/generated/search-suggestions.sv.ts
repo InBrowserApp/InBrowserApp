@@ -5519,7 +5519,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Spänningsdelare räknare",
+    name: "Beräkna spänningsdelare",
     slug: "voltage-divider-calculator",
   },
   {

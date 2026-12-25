@@ -1,4 +1,4 @@
 {
-  "name": "Spenningsdelerkalkulator",
+  "name": "Kalkulator for spenningsdeler",
   "description": "Beregn utgangsspenningen fra en resistiv spenningsdeler eller finn R1 eller R2. Sammenlign spenningen med og uten last."
 }

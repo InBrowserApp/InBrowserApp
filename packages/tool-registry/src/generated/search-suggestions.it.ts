@@ -5519,7 +5519,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calcolatore partitore di tensione",
+    name: "Calcolatore del partitore di tensione",
     slug: "voltage-divider-calculator",
   },
   {

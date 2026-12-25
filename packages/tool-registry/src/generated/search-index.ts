@@ -143203,7 +143203,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Hitung tegangan keluaran pembagi resistor atau cari R1 atau R2. Tambahkan resistansi beban untuk membandingkan tegangan berbeban dan tanpa beban.",
       },
       it: {
-        name: "Calcolatore partitore di tensione",
+        name: "Calcolatore del partitore di tensione",
         description:
           "Calcola la tensione di uscita di un partitore resistivo oppure determina R1 o R2. Confronta la tensione con e senza carico.",
       },
@@ -143223,12 +143223,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Kira voltan keluaran pembahagi perintang atau cari R1 atau R2. Tambahkan rintangan beban untuk membandingkan voltan berbeban dengan voltan litar terbuka.",
       },
       nl: {
-        name: "Spanningsdeler calculator",
+        name: "Spanningsdeler berekenen",
         description:
           "Bereken de uitgangsspanning van een spanningsdeler of bepaal R1 of R2. Vergelijk de spanning met en zonder belasting.",
       },
       no: {
-        name: "Spenningsdelerkalkulator",
+        name: "Kalkulator for spenningsdeler",
         description:
           "Beregn utgangsspenningen fra en resistiv spenningsdeler eller finn R1 eller R2. Sammenlign spenningen med og uten last.",
       },
@@ -143248,7 +143248,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Рассчитайте выходное напряжение резистивного делителя или найдите R1 либо R2. Добавьте сопротивление нагрузки, чтобы сравнить напряжение под нагрузкой и без неё.",
       },
       sv: {
-        name: "Spänningsdelare räknare",
+        name: "Beräkna spänningsdelare",
         description:
           "Beräkna utspänningen från en resistiv spänningsdelare eller bestäm R1 eller R2. Jämför spänningen med och utan belastning.",
       },

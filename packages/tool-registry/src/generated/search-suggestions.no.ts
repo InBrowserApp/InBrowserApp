@@ -5519,7 +5519,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Spenningsdelerkalkulator",
+    name: "Kalkulator for spenningsdeler",
     slug: "voltage-divider-calculator",
   },
   {

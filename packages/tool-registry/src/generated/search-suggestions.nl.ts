@@ -5519,7 +5519,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Spanningsdeler calculator",
+    name: "Spanningsdeler berekenen",
     slug: "voltage-divider-calculator",
   },
   {
