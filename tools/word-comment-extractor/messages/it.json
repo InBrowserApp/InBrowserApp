@@ -22,5 +22,6 @@
   "copy": "Copia elenco",
   "copied": "Copiato",
   "copyFailed": "Copia non riuscita",
-  "download": "Scarica CSV"
+  "download": "Scarica CSV",
+  "archiveLimit": "Il DOCX supera 10.000 file interni o 16 MiB di XML decompresso necessario per leggere i commenti."
 }

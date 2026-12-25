@@ -6,6 +6,7 @@
   "hint": "DOCX up to 64 MiB. The export includes selected text where available.",
   "busy": "Reading comments…",
   "cancel": "Cancel",
+  "archiveLimit": "The DOCX exceeds 10,000 internal files or 16 MiB of uncompressed XML needed to read comments.",
   "limit": "Use a smaller DOCX with up to 64 MiB, 10,000 comments and 2 million characters of extracted text.",
   "failed": "Cannot read this document. Choose an unencrypted Word .docx file.",
   "empty": "No written comments found. Tracked changes and highlights alone are not comments.",

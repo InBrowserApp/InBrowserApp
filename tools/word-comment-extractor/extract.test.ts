@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { File as NodeFile } from "node:buffer"
 import { zipSync, strToU8 } from "fflate"
 import { expect, test } from "vitest"
 import { extract } from "./extract"
@@ -37,11 +38,7 @@ function read(files = parts) {
     Object.fromEntries(Object.entries(files).map(([k, v]) => [k, strToU8(v)]))
   )
   return extract(
-    {
-      name: "review.docx",
-      size: bytes.length,
-      arrayBuffer: async () => bytes.buffer,
-    } as File,
+    new NodeFile([bytes], "review.docx") as unknown as File,
     new AbortController().signal
   )
 }
@@ -119,4 +116,35 @@ test("skips duplicate fallback text and keeps nested content in drawing wrappers
     { comment: "First\ttwo\nthree\nFour" },
     { comment: "Done" },
   ])
+})
+
+test("preserves nonbreaking hyphens and ignores tab-stop settings in both fields", async () => {
+  const passage =
+    "<w:t>pre</w:t><w:noBreakHyphen/><w:t>sale</w:t></w:p><w:p><w:pPr><w:tabs><w:tab/></w:tabs></w:pPr><w:t>price</w:t>"
+  const main =
+    "<w:document " +
+    ns +
+    '><w:p><w:commentRangeStart w:id="1"/>' +
+    passage +
+    '<w:commentRangeEnd w:id="1"/></w:p></w:document>'
+  const comments =
+    "<w:comments " +
+    ns +
+    '><x:other/><w:comment w:id="1"><w:p>' +
+    passage +
+    "</w:p></w:comment></w:comments>"
+  expect(
+    await read({ ...parts, "word/main.xml": main, "notes.xml": comments })
+  ).toMatchObject([{ quote: "pre‑sale\nprice", comment: "pre‑sale\nprice" }])
+})
+test("distinguishes oversized expanded XML from damaged packages", async () => {
+  expect(
+    await read({ ...parts, "word/main.xml": " ".repeat(16 * 1024 * 1024) })
+  ).toBe("archiveLimit")
+  expect(
+    await extract(
+      { name: "old.doc", size: 50 } as File,
+      new AbortController().signal
+    )
+  ).toBe("failed")
 })

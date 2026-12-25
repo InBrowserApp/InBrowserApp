@@ -1,4 +1,4 @@
-import { Uint8ArrayReader, ZipReader, type FileEntry } from "@zip.js/zip.js"
+import { BlobReader, ZipReader, type FileEntry } from "@zip.js/zip.js"
 import { readRelationships } from "@tool/word-document-cleaner/relationships"
 
 export type Note = {
@@ -8,7 +8,7 @@ export type Note = {
   quote: string
   reply: boolean
 }
-export type Result = Note[] | "limit" | "failed"
+export type Result = Note[] | "limit" | "archiveLimit" | "failed"
 const word = [
   "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
   "http://purl.oclc.org/ooxml/wordprocessingml/main",
@@ -17,6 +17,7 @@ const w14 = "http://schemas.microsoft.com/office/word/2010/wordml"
 const w15 = "http://schemas.microsoft.com/office/word/2012/wordml"
 const mib = 1024 * 1024
 const limit = Symbol()
+const archiveLimit = Symbol()
 function xml(bytes: Uint8Array) {
   const encoding =
     bytes[0] === 255 && bytes[1] === 254
@@ -48,7 +49,9 @@ function plain(root: Element, ranges?: Ranges) {
           return el.localName === "Fallback"
             ? NodeFilter.FILTER_REJECT
             : NodeFilter.FILTER_SKIP
-        return el.localName === "del" || el.localName === "moveFrom"
+        return el.localName === "pPr" ||
+          el.localName === "del" ||
+          el.localName === "moveFrom"
           ? NodeFilter.FILTER_REJECT
           : NodeFilter.FILTER_ACCEPT
       },
@@ -67,6 +70,9 @@ function plain(root: Element, ranges?: Ranges) {
       case "br":
       case "cr":
         text += "\n"
+        break
+      case "noBreakHyphen":
+        text += "\u2011"
         break
       case "tab":
         text += "\t"
@@ -97,13 +103,14 @@ function collect(main: Element, comments: Element, extra?: Document): Note[] {
         replies.add(attr(meta, "paraId").toUpperCase())
     }
   const ns = comments.namespaceURI
-  const entries = comments.getElementsByTagNameNS(ns, "comment")
+  const entries = comments.children
   if (entries.length > 10000) throw limit
   const ranges: Ranges = new Map()
   const body = plain(main, ranges)
   const notes: Note[] = []
   let remaining = 2000000
   for (const entry of entries) {
+    if (entry.namespaceURI !== ns || entry.localName !== "comment") continue
     const comment = plain(entry).trim()
     if (!comment) continue
     const author = attr(entry, "author"),
@@ -131,29 +138,27 @@ export async function extract(
   signal: AbortSignal
 ): Promise<Result> {
   if (file.size > 64 * mib) return "limit"
-  const reader = new ZipReader(
-    new Uint8ArrayReader(new Uint8Array(await file.arrayBuffer())),
-    { useWebWorkers: false }
-  )
+  if (!/\.docx$/i.test(file.name)) return "failed"
+  const reader = new ZipReader(new BlobReader(file), { useWebWorkers: false })
   try {
     const files = new Map<string, FileEntry>()
     for await (const entry of reader.getEntriesGenerator()) {
       signal.throwIfAborted()
       if (!entry.directory) files.set(entry.filename, entry)
-      if (files.size > 10000) return "limit"
+      if (files.size > 10000) return "archiveLimit"
     }
     let budget = 16 * mib
     async function read(path: string) {
       const entry = files.get(path)
       if (!entry) throw Error()
       budget -= entry.uncompressedSize
-      if (budget < 0) throw limit
+      if (budget < 0) throw archiveLimit
       const data = await entry.arrayBuffer({ checkSignature: true, signal })
       return xml(new Uint8Array(data))
     }
     const root = readRelationships(await read("_rels/.rels"), "")
     const path = root.find((r) => r.name === "officeDocument")?.target
-    if (!path || !/\.docx$/i.test(file.name)) return "failed"
+    if (!path) return "failed"
     const main = (await read(path)).documentElement
     if (main.localName !== "document" || !word.includes(main.namespaceURI!))
       return "failed"
@@ -169,7 +174,11 @@ export async function extract(
       extra ? await read(extra) : undefined
     )
   } catch (error) {
-    return error === limit ? "limit" : "failed"
+    return error === archiveLimit
+      ? "archiveLimit"
+      : error === limit
+        ? "limit"
+        : "failed"
   } finally {
     await reader.close()
   }

@@ -22,5 +22,6 @@
   "copy": "Salin senarai",
   "copied": "Disalin",
   "copyFailed": "Gagal menyalin",
-  "download": "Muat turun CSV"
+  "download": "Muat turun CSV",
+  "archiveLimit": "DOCX melebihi 10,000 fail dalaman atau 16 MiB XML tidak dimampatkan yang diperlukan untuk membaca komen."
 }

@@ -150,17 +150,18 @@ function List({
           </Button>
         </div>
       </div>
-      <Input
-        type="search"
-        aria-label={m.search}
-        placeholder={m.search}
-        className="h-11"
-        value={search}
-        onChange={(e) => {
-          setSearch(e.target.value)
-          setShown(batchSize)
-        }}
-      />
+      <label className="grid min-w-0 gap-1.5 text-sm font-medium">
+        {m.search}
+        <Input
+          type="search"
+          className="h-11"
+          value={search}
+          onChange={(e) => {
+            setSearch(e.target.value)
+            setShown(batchSize)
+          }}
+        />
+      </label>
       {!matches.length ? (
         <p role="status" className="text-sm text-muted-foreground">
           {m.none}

@@ -7,6 +7,7 @@
   "busy": "Kommentare werden gelesen…",
   "cancel": "Abbrechen",
   "limit": "Verwende eine kleinere DOCX-Datei bis 64 MiB, 10.000 Kommentare und 2 Millionen Zeichen extrahierten Text.",
+  "archiveLimit": "Die DOCX-Datei überschreitet 10.000 interne Dateien oder 16 MiB unkomprimiertes XML, das zum Lesen der Kommentare benötigt wird.",
   "failed": "Dokument kann nicht gelesen werden. Wähle eine unverschlüsselte Word-.docx-Datei.",
   "empty": "Keine schriftlichen Kommentare gefunden. Nachverfolgte Änderungen und Hervorhebungen allein sind keine Kommentare.",
   "search": "Kommentare, Autoren oder markierten Text suchen",

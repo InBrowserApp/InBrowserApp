@@ -7,6 +7,7 @@
   "busy": "Odczytywanie komentarzy…",
   "cancel": "Anuluj",
   "limit": "Użyj mniejszego DOCX do 64 MiB, 10 000 komentarzy i 2 milionów znaków wyodrębnionego tekstu.",
+  "archiveLimit": "Plik DOCX przekracza 10 000 plików wewnętrznych lub 16 MiB nieskompresowanego XML potrzebnego do odczytu komentarzy.",
   "failed": "Nie można odczytać dokumentu. Wybierz niezaszyfrowany plik Word .docx.",
   "empty": "Nie znaleziono pisemnych komentarzy. Same śledzone zmiany i wyróżnienia nie są komentarzami.",
   "search": "Szukaj komentarzy, autorów lub zaznaczonego tekstu",

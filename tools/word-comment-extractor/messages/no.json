@@ -7,6 +7,7 @@
   "busy": "Leser kommentarer…",
   "cancel": "Avbryt",
   "limit": "Bruk en mindre DOCX på opptil 64 MiB, 10 000 kommentarer og 2 millioner tegn uttrekt tekst.",
+  "archiveLimit": "DOCX-filen overskrider 10 000 interne filer eller 16 MiB ukomprimert XML som trengs for å lese kommentarer.",
   "failed": "Kan ikke lese dokumentet. Velg en ukryptert Word-.docx-fil.",
   "empty": "Ingen skriftlige kommentarer funnet. Sporede endringer og uthevinger alene er ikke kommentarer.",
   "search": "Søk i kommentarer, forfattere eller markert tekst",

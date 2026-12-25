@@ -22,5 +22,6 @@
   "copy": "نسخ القائمة",
   "copied": "تم النسخ",
   "copyFailed": "فشل النسخ",
-  "download": "تنزيل CSV"
+  "download": "تنزيل CSV",
+  "archiveLimit": "يتجاوز DOCX حد 10,000 ملف داخلي أو 16 MiB من XML غير المضغوط اللازم لقراءة التعليقات."
 }
