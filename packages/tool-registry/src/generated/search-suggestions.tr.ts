@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "math",
+    name: "Saat Okuma Çalışma Kâğıdı Oluşturucu",
+    slug: "telling-time-worksheet-generator",
+  },
+  {
     category: "random",
     name: "Test E-posta Adresi Oluşturucu",
     slug: "test-email-address-generator",

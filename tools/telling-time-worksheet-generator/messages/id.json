@@ -1,0 +1,22 @@
+{
+  "mode": "Jenis latihan",
+  "read": "Baca jam",
+  "draw": "Gambar jarum jam",
+  "step": "Interval waktu",
+  "hour": "Jam tepat",
+  "half": "Setengah jam",
+  "quarter": "Seperempat jam",
+  "five": "5 menit",
+  "minute": "1 menit",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "include": "Cetak kunci jawaban di halaman kedua",
+  "shuffle": "Soal baru",
+  "changed": "Soal baru telah dibuat.",
+  "print": "Cetak atau simpan PDF",
+  "sheet": "Lembar kerja",
+  "key": "Kunci jawaban",
+  "name": "Nama",
+  "date": "Tanggal",
+  "clock": "Jam menunjukkan pukul {time}"
+}

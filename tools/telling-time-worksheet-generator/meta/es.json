@@ -1,0 +1,4 @@
+{
+  "name": "Generador de fichas para aprender las horas",
+  "description": "Crea fichas para leer la hora o dibujar las agujas del reloj. Elige desde horas en punto hasta intervalos de un minuto. Imprime o guarda el PDF con soluciones."
+}

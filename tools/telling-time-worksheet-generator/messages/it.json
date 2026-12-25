@@ -1,0 +1,22 @@
+{
+  "mode": "Attività",
+  "read": "Leggi l’ora",
+  "draw": "Disegna le lancette",
+  "step": "Intervalli di tempo",
+  "hour": "Ore esatte",
+  "half": "Mezz’ore",
+  "quarter": "Quarti d’ora",
+  "five": "5 minuti",
+  "minute": "1 minuto",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "include": "Stampa le soluzioni su una seconda pagina",
+  "shuffle": "Nuovi esercizi",
+  "changed": "Nuovi esercizi generati.",
+  "print": "Stampa o salva PDF",
+  "sheet": "Scheda di esercizi",
+  "key": "Soluzioni",
+  "name": "Nome",
+  "date": "Data",
+  "clock": "Orologio con orario {time}"
+}

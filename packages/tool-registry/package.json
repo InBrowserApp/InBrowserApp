@@ -1050,6 +1050,7 @@
     "@tool/tally-counter": "workspace:*",
     "@tool/tank-volume-calculator": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",
+    "@tool/telling-time-worksheet-generator": "workspace:*",
     "@tool/test-email-address-generator": "workspace:*",
     "@tool/test-grade-calculator": "workspace:*",
     "@tool/text-diff": "workspace:*",

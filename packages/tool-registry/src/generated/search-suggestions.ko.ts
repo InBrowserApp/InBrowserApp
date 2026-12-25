@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "math",
+    name: "시계 보기 학습지 만들기",
+    slug: "telling-time-worksheet-generator",
+  },
+  {
     category: "random",
     name: "테스트 이메일 주소 생성기",
     slug: "test-email-address-generator",

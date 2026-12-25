@@ -1,0 +1,22 @@
+{
+  "mode": "練習の種類",
+  "read": "時計を読もう",
+  "draw": "針をかこう",
+  "step": "時刻の間隔",
+  "hour": "正時のみ",
+  "half": "30分刻み",
+  "quarter": "15分刻み",
+  "five": "5分刻み",
+  "minute": "1分刻み",
+  "paper": "用紙サイズ",
+  "letter": "US Letter",
+  "include": "2ページ目に解答を印刷",
+  "shuffle": "問題を作り直す",
+  "changed": "新しい問題を作成しました。",
+  "print": "印刷・PDF保存",
+  "sheet": "問題",
+  "key": "解答",
+  "name": "名前",
+  "date": "日付",
+  "clock": "{time} を示す時計"
+}

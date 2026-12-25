@@ -1,0 +1,22 @@
+{
+  "mode": "Übung",
+  "read": "Uhrzeiten ablesen",
+  "draw": "Zeiger einzeichnen",
+  "step": "Zeitabstände",
+  "hour": "Ganze Stunden",
+  "half": "Halbe Stunden",
+  "quarter": "Viertelstunden",
+  "five": "5 Minuten",
+  "minute": "1 Minute",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "include": "Lösungsblatt auf zweiter Seite drucken",
+  "shuffle": "Neue Aufgaben",
+  "changed": "Neue Aufgaben erstellt.",
+  "print": "Drucken oder als PDF speichern",
+  "sheet": "Arbeitsblatt",
+  "key": "Lösungsblatt",
+  "name": "Name",
+  "date": "Datum",
+  "clock": "Uhr mit der Zeit {time}"
+}

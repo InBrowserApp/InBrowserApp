@@ -1,0 +1,22 @@
+{
+  "mode": "연습 유형",
+  "read": "시각 쓰기",
+  "draw": "시곗바늘 그리기",
+  "step": "시각 간격",
+  "hour": "정각",
+  "half": "30분",
+  "quarter": "15분",
+  "five": "5분",
+  "minute": "1분",
+  "paper": "용지 크기",
+  "letter": "US Letter",
+  "include": "둘째 페이지에 정답 인쇄",
+  "shuffle": "새 문제",
+  "changed": "새 문제가 생성되었습니다.",
+  "print": "인쇄 또는 PDF 저장",
+  "sheet": "문제지",
+  "key": "정답지",
+  "name": "이름",
+  "date": "날짜",
+  "clock": "시계가 가리키는 시각 {time}"
+}

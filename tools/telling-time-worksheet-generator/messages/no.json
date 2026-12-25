@@ -1,0 +1,22 @@
+{
+  "mode": "Øvelse",
+  "read": "Les av klokkene",
+  "draw": "Tegn viserne",
+  "step": "Tidsintervaller",
+  "hour": "Hele timer",
+  "half": "Halvtimer",
+  "quarter": "Kvarter",
+  "five": "5 minutter",
+  "minute": "1 minutt",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "include": "Skriv ut fasit på en egen side",
+  "shuffle": "Nye oppgaver",
+  "changed": "Nye oppgaver laget.",
+  "print": "Skriv ut eller lagre som PDF",
+  "sheet": "Arbeidsark",
+  "key": "Fasit",
+  "name": "Navn",
+  "date": "Dato",
+  "clock": "Klokka viser {time}"
+}

@@ -1,0 +1,134 @@
+.telling-sheet {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  min-width: 0;
+  padding: clamp(0.85rem, 4vw, 2rem);
+  background: var(--card);
+}
+.telling-sheet h2 {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.telling-info {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.telling-info span {
+  display: flex;
+  align-items: end;
+  gap: 0.5rem;
+}
+.telling-info span::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+}
+.telling-sheet ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.6rem 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.telling-sheet li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+}
+.telling-sheet li span {
+  position: absolute;
+  inset-inline-start: 0;
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+}
+.telling-sheet svg {
+  width: min(100%, 9rem);
+  aspect-ratio: 1;
+}
+.telling-sheet strong {
+  width: 5em;
+  height: 1.6em;
+  text-align: center;
+  font-size: 1.125rem;
+  border-bottom: 1px solid currentColor;
+}
+@media (width < 48rem) {
+  .telling-sheet ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .telling-sheet li span {
+    top: -0.4rem;
+  }
+}
+.telling-print {
+  display: none;
+}
+@media print {
+  @page telling-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page telling-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .telling-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .telling-print) > :not(.telling-print) {
+    display: none !important;
+  }
+  .telling-print {
+    display: block;
+    page: telling-a4;
+    color: #111;
+    background: white;
+  }
+  .telling-print[data-size="Letter"] {
+    page: telling-letter;
+  }
+  .telling-sheet + .telling-sheet {
+    break-before: page;
+  }
+  .telling-sheet h2 {
+    font-size: 16pt;
+    line-height: 1.25;
+    margin-bottom: 4mm;
+  }
+  .telling-sheet {
+    break-inside: avoid;
+    background: white;
+    border: 0;
+    padding: 0;
+  }
+  .telling-info {
+    font-size: 12pt;
+    line-height: 1.4;
+    margin-bottom: 4mm;
+  }
+  .telling-sheet ol {
+    grid-template-columns: repeat(3, 1fr);
+    height: 218mm;
+    gap: 0 5mm;
+    align-items: center;
+  }
+  .telling-sheet li {
+    gap: 1mm;
+  }
+  .telling-sheet svg {
+    width: 42mm;
+  }
+  .telling-sheet strong {
+    font-size: 14pt;
+  }
+  .telling-sheet li span {
+    color: #444;
+    top: 0;
+  }
+}

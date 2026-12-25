@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "math",
+    name: "Генератор заданий на определение времени по часам",
+    slug: "telling-time-worksheet-generator",
+  },
+  {
     category: "random",
     name: "Генератор тестовых адресов электронной почты",
     slug: "test-email-address-generator",
