@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera HTML-länkar",
+  "description": "Extrahera länkar och länktext från HTML-kod eller en lokal fil. Lös upp relativa URL:er, granska rel-attribut och kopiera URL:er eller ladda ner CSV utan att hämta sidor."
+}

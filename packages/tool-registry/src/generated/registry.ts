@@ -59991,6 +59991,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unicode-escape-unescape", "url-component-encoder-decoder"],
   },
   {
+    slug: "html-link-extractor",
+    category: "web",
+    secondaryCategories: ["text"],
+    icon: "link-2",
+    tags: [
+      "HTML link extractor",
+      "anchor text",
+      "href",
+      "relative URL",
+      "extract links from HTML",
+      "links to CSV",
+      "nofollow",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الروابط من HTML",
+        description:
+          "استخرج الروابط ونصوصها من مصدر HTML أو ملف محلي. حوّل عناوين URL النسبية وافحص سمات rel وانسخ العناوين أو نزّل CSV دون جلب الصفحات.",
+      },
+      de: {
+        name: "HTML-Links extrahieren",
+        description:
+          "Extrahiere Links und Linktexte aus HTML-Quelltext oder einer lokalen Datei. Löse relative URLs auf, prüfe rel-Attribute und kopiere URLs oder lade CSV herunter, ohne Seiten abzurufen.",
+      },
+      en: {
+        name: "HTML Link Extractor",
+        description:
+          "Extract links and anchor text from HTML source or a local file. Resolve relative URLs, inspect rel attributes and copy URLs or download a CSV without fetching pages.",
+      },
+      es: {
+        name: "Extractor de enlaces HTML",
+        description:
+          "Extrae enlaces y texto de anclaje de código HTML o un archivo local. Resuelve URL relativas, revisa atributos rel y copia URL o descarga CSV sin cargar páginas.",
+      },
+      fr: {
+        name: "Extracteur de liens HTML",
+        description:
+          "Extrayez les liens et leur texte depuis du code HTML ou un fichier local. Résolvez les URL relatives, examinez les attributs rel et copiez les URL ou téléchargez un CSV sans charger les pages.",
+      },
+      he: {
+        name: "חילוץ קישורים מ־HTML",
+        description:
+          "חלצו קישורים וטקסט עוגן ממקור HTML או מקובץ מקומי. פתרו כתובות יחסיות, בדקו מאפייני rel והעתיקו כתובות או הורידו CSV בלי לגשת לדפים.",
+      },
+      hi: {
+        name: "HTML लिंक एक्सट्रैक्टर",
+        description:
+          "HTML स्रोत या स्थानीय फ़ाइल से लिंक और एंकर टेक्स्ट निकालें। पेज खोले बिना सापेक्ष URL हल करें, rel एट्रिब्यूट देखें और URL कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Link HTML",
+        description:
+          "Ekstrak link dan teks tautan dari sumber HTML atau file lokal. Uraikan URL relatif, periksa atribut rel, lalu salin URL atau unduh CSV tanpa mengambil halaman.",
+      },
+      it: {
+        name: "Estrattore di link HTML",
+        description:
+          "Estrai link e testo di ancoraggio da codice HTML o da un file locale. Risolvi URL relativi, esamina gli attributi rel e copia gli URL o scarica un CSV senza visitare le pagine.",
+      },
+      ja: {
+        name: "HTML リンク抽出",
+        description:
+          "HTML ソースやローカルファイルからリンクとアンカーテキストを抽出。ページを取得せずに相対 URL を解決し、rel 属性を確認して URL のコピーや CSV のダウンロードができます。",
+      },
+      ko: {
+        name: "HTML 링크 추출기",
+        description:
+          "HTML 소스나 로컬 파일에서 링크와 앵커 텍스트를 추출합니다. 페이지를 가져오지 않고 상대 URL을 해석하고 rel 속성을 확인하며 URL 복사나 CSV 다운로드를 할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Pautan HTML",
+        description:
+          "Ekstrak pautan dan teks pautan daripada sumber HTML atau fail setempat. Selesaikan URL relatif, periksa atribut rel dan salin URL atau muat turun CSV tanpa mengambil halaman.",
+      },
+      nl: {
+        name: "HTML-links ophalen",
+        description:
+          "Haal links en linkteksten uit HTML-broncode of een lokaal bestand. Zet relatieve URL’s om, bekijk rel-attributen en kopieer URL’s of download CSV zonder pagina’s op te halen.",
+      },
+      no: {
+        name: "Trekk ut HTML-lenker",
+        description:
+          "Trekk ut lenker og lenketekst fra HTML-kode eller en lokal fil. Løs opp relative URL-er, undersøk rel-attributter og kopier URL-er eller last ned CSV uten å hente sider.",
+      },
+      pl: {
+        name: "Wyodrębnianie linków z HTML",
+        description:
+          "Wyodrębnij linki i ich tekst ze źródła HTML lub pliku lokalnego. Rozwiń względne adresy URL, sprawdź atrybuty rel i skopiuj adresy lub pobierz CSV bez pobierania stron.",
+      },
+      pt: {
+        name: "Extrator de links HTML",
+        description:
+          "Extraia links e textos âncora de código HTML ou arquivo local. Resolva URLs relativas, examine atributos rel e copie URLs ou baixe CSV sem acessar páginas.",
+      },
+      ru: {
+        name: "Извлечение ссылок из HTML",
+        description:
+          "Извлекайте ссылки и их текст из HTML или локального файла. Преобразуйте относительные URL, проверяйте атрибуты rel и копируйте адреса или скачивайте CSV без загрузки страниц.",
+      },
+      sv: {
+        name: "Extrahera HTML-länkar",
+        description:
+          "Extrahera länkar och länktext från HTML-kod eller en lokal fil. Lös upp relativa URL:er, granska rel-attribut och kopiera URL:er eller ladda ner CSV utan att hämta sidor.",
+      },
+      th: {
+        name: "เครื่องมือดึงลิงก์ HTML",
+        description:
+          "ดึงลิงก์และข้อความลิงก์จากซอร์ส HTML หรือไฟล์ในเครื่อง แปลง URL สัมพัทธ์ ตรวจแอตทริบิวต์ rel และคัดลอก URL หรือดาวน์โหลด CSV โดยไม่ดึงหน้าเว็บ",
+      },
+      tr: {
+        name: "HTML Bağlantı Çıkarıcı",
+        description:
+          "HTML kaynağından veya yerel dosyadan bağlantıları ve bağlantı metinlerini çıkarın. Sayfaları getirmeden göreli URL’leri çözün, rel özniteliklerini inceleyin, URL’leri kopyalayın veya CSV indirin.",
+      },
+      vi: {
+        name: "Trình trích xuất liên kết HTML",
+        description:
+          "Trích xuất liên kết và văn bản neo từ mã nguồn HTML hoặc tệp cục bộ. Phân giải URL tương đối, xem thuộc tính rel và sao chép URL hoặc tải CSV mà không tải trang.",
+      },
+      "zh-CN": {
+        name: "HTML 链接提取器",
+        description:
+          "从 HTML 源码或本地文件提取链接和锚文本。解析相对 URL、查看 rel 属性并复制网址或下载 CSV，无需访问页面。",
+      },
+      "zh-TW": {
+        name: "HTML 連結擷取器",
+        description:
+          "從 HTML 原始碼或本機檔案擷取連結與錨點文字。解析相對 URL、檢視 rel 屬性並複製網址或下載 CSV，無須擷取網頁。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "url-extractor",
+      "html-to-text-converter",
+      "url-parser-builder",
+    ],
+  },
+  {
     slug: "html-to-csv-converter",
     category: "spreadsheet",
     secondaryCategories: ["web"],
@@ -212443,6 +212581,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-text-encoding"],
     relatedTools: ["unicode-escape-unescape", "url-component-encoder-decoder"],
+  },
+  "html-link-extractor": {
+    slug: "html-link-extractor",
+    category: "web",
+    secondaryCategories: ["text"],
+    icon: "link-2",
+    tags: [
+      "HTML link extractor",
+      "anchor text",
+      "href",
+      "relative URL",
+      "extract links from HTML",
+      "links to CSV",
+      "nofollow",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الروابط من HTML",
+        description:
+          "استخرج الروابط ونصوصها من مصدر HTML أو ملف محلي. حوّل عناوين URL النسبية وافحص سمات rel وانسخ العناوين أو نزّل CSV دون جلب الصفحات.",
+      },
+      de: {
+        name: "HTML-Links extrahieren",
+        description:
+          "Extrahiere Links und Linktexte aus HTML-Quelltext oder einer lokalen Datei. Löse relative URLs auf, prüfe rel-Attribute und kopiere URLs oder lade CSV herunter, ohne Seiten abzurufen.",
+      },
+      en: {
+        name: "HTML Link Extractor",
+        description:
+          "Extract links and anchor text from HTML source or a local file. Resolve relative URLs, inspect rel attributes and copy URLs or download a CSV without fetching pages.",
+      },
+      es: {
+        name: "Extractor de enlaces HTML",
+        description:
+          "Extrae enlaces y texto de anclaje de código HTML o un archivo local. Resuelve URL relativas, revisa atributos rel y copia URL o descarga CSV sin cargar páginas.",
+      },
+      fr: {
+        name: "Extracteur de liens HTML",
+        description:
+          "Extrayez les liens et leur texte depuis du code HTML ou un fichier local. Résolvez les URL relatives, examinez les attributs rel et copiez les URL ou téléchargez un CSV sans charger les pages.",
+      },
+      he: {
+        name: "חילוץ קישורים מ־HTML",
+        description:
+          "חלצו קישורים וטקסט עוגן ממקור HTML או מקובץ מקומי. פתרו כתובות יחסיות, בדקו מאפייני rel והעתיקו כתובות או הורידו CSV בלי לגשת לדפים.",
+      },
+      hi: {
+        name: "HTML लिंक एक्सट्रैक्टर",
+        description:
+          "HTML स्रोत या स्थानीय फ़ाइल से लिंक और एंकर टेक्स्ट निकालें। पेज खोले बिना सापेक्ष URL हल करें, rel एट्रिब्यूट देखें और URL कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Link HTML",
+        description:
+          "Ekstrak link dan teks tautan dari sumber HTML atau file lokal. Uraikan URL relatif, periksa atribut rel, lalu salin URL atau unduh CSV tanpa mengambil halaman.",
+      },
+      it: {
+        name: "Estrattore di link HTML",
+        description:
+          "Estrai link e testo di ancoraggio da codice HTML o da un file locale. Risolvi URL relativi, esamina gli attributi rel e copia gli URL o scarica un CSV senza visitare le pagine.",
+      },
+      ja: {
+        name: "HTML リンク抽出",
+        description:
+          "HTML ソースやローカルファイルからリンクとアンカーテキストを抽出。ページを取得せずに相対 URL を解決し、rel 属性を確認して URL のコピーや CSV のダウンロードができます。",
+      },
+      ko: {
+        name: "HTML 링크 추출기",
+        description:
+          "HTML 소스나 로컬 파일에서 링크와 앵커 텍스트를 추출합니다. 페이지를 가져오지 않고 상대 URL을 해석하고 rel 속성을 확인하며 URL 복사나 CSV 다운로드를 할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Pautan HTML",
+        description:
+          "Ekstrak pautan dan teks pautan daripada sumber HTML atau fail setempat. Selesaikan URL relatif, periksa atribut rel dan salin URL atau muat turun CSV tanpa mengambil halaman.",
+      },
+      nl: {
+        name: "HTML-links ophalen",
+        description:
+          "Haal links en linkteksten uit HTML-broncode of een lokaal bestand. Zet relatieve URL’s om, bekijk rel-attributen en kopieer URL’s of download CSV zonder pagina’s op te halen.",
+      },
+      no: {
+        name: "Trekk ut HTML-lenker",
+        description:
+          "Trekk ut lenker og lenketekst fra HTML-kode eller en lokal fil. Løs opp relative URL-er, undersøk rel-attributter og kopier URL-er eller last ned CSV uten å hente sider.",
+      },
+      pl: {
+        name: "Wyodrębnianie linków z HTML",
+        description:
+          "Wyodrębnij linki i ich tekst ze źródła HTML lub pliku lokalnego. Rozwiń względne adresy URL, sprawdź atrybuty rel i skopiuj adresy lub pobierz CSV bez pobierania stron.",
+      },
+      pt: {
+        name: "Extrator de links HTML",
+        description:
+          "Extraia links e textos âncora de código HTML ou arquivo local. Resolva URLs relativas, examine atributos rel e copie URLs ou baixe CSV sem acessar páginas.",
+      },
+      ru: {
+        name: "Извлечение ссылок из HTML",
+        description:
+          "Извлекайте ссылки и их текст из HTML или локального файла. Преобразуйте относительные URL, проверяйте атрибуты rel и копируйте адреса или скачивайте CSV без загрузки страниц.",
+      },
+      sv: {
+        name: "Extrahera HTML-länkar",
+        description:
+          "Extrahera länkar och länktext från HTML-kod eller en lokal fil. Lös upp relativa URL:er, granska rel-attribut och kopiera URL:er eller ladda ner CSV utan att hämta sidor.",
+      },
+      th: {
+        name: "เครื่องมือดึงลิงก์ HTML",
+        description:
+          "ดึงลิงก์และข้อความลิงก์จากซอร์ส HTML หรือไฟล์ในเครื่อง แปลง URL สัมพัทธ์ ตรวจแอตทริบิวต์ rel และคัดลอก URL หรือดาวน์โหลด CSV โดยไม่ดึงหน้าเว็บ",
+      },
+      tr: {
+        name: "HTML Bağlantı Çıkarıcı",
+        description:
+          "HTML kaynağından veya yerel dosyadan bağlantıları ve bağlantı metinlerini çıkarın. Sayfaları getirmeden göreli URL’leri çözün, rel özniteliklerini inceleyin, URL’leri kopyalayın veya CSV indirin.",
+      },
+      vi: {
+        name: "Trình trích xuất liên kết HTML",
+        description:
+          "Trích xuất liên kết và văn bản neo từ mã nguồn HTML hoặc tệp cục bộ. Phân giải URL tương đối, xem thuộc tính rel và sao chép URL hoặc tải CSV mà không tải trang.",
+      },
+      "zh-CN": {
+        name: "HTML 链接提取器",
+        description:
+          "从 HTML 源码或本地文件提取链接和锚文本。解析相对 URL、查看 rel 属性并复制网址或下载 CSV，无需访问页面。",
+      },
+      "zh-TW": {
+        name: "HTML 連結擷取器",
+        description:
+          "從 HTML 原始碼或本機檔案擷取連結與錨點文字。解析相對 URL、檢視 rel 屬性並複製網址或下載 CSV，無須擷取網頁。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "url-extractor",
+      "html-to-text-converter",
+      "url-parser-builder",
+    ],
   },
   "html-to-csv-converter": {
     slug: "html-to-csv-converter",

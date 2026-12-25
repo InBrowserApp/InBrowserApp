@@ -1,0 +1,4 @@
+{
+  "name": "Pengekstrak Pautan HTML",
+  "description": "Ekstrak pautan dan teks pautan daripada sumber HTML atau fail setempat. Selesaikan URL relatif, periksa atribut rel dan salin URL atau muat turun CSV tanpa mengambil halaman."
+}

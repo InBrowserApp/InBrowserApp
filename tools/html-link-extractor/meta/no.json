@@ -1,0 +1,4 @@
+{
+  "name": "Trekk ut HTML-lenker",
+  "description": "Trekk ut lenker og lenketekst fra HTML-kode eller en lokal fil. Løs opp relative URL-er, undersøk rel-attributter og kopier URL-er eller last ned CSV uten å hente sider."
+}

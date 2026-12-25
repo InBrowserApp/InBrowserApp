@@ -41310,6 +41310,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "html-link-extractor",
+    language: "ar",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "de",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "en",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "es",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "fr",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "he",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "hi",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "id",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "it",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "ja",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "ko",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "ms",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "nl",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "no",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "pl",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "pt",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "ru",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "sv",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "th",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "tr",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "vi",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "html-link-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "html-to-csv-converter",
     language: "ar",
   },

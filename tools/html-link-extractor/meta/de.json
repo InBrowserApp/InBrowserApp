@@ -1,0 +1,4 @@
+{
+  "name": "HTML-Links extrahieren",
+  "description": "Extrahiere Links und Linktexte aus HTML-Quelltext oder einer lokalen Datei. Löse relative URLs auf, prüfe rel-Attribute und kopiere URLs oder lade CSV herunter, ohne Seiten abzurufen."
+}

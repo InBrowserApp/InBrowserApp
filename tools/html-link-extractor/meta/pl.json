@@ -1,0 +1,4 @@
+{
+  "name": "Wyodrębnianie linków z HTML",
+  "description": "Wyodrębnij linki i ich tekst ze źródła HTML lub pliku lokalnego. Rozwiń względne adresy URL, sprawdź atrybuty rel i skopiuj adresy lub pobierz CSV bez pobierania stron."
+}

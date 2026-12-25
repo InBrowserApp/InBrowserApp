@@ -2248,6 +2248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-entity-encoder-decoder",
   },
   {
+    category: "web",
+    name: "เครื่องมือดึงลิงก์ HTML",
+    slug: "html-link-extractor",
+  },
+  {
     category: "spreadsheet",
     name: "แปลงตาราง HTML เป็น CSV",
     slug: "html-to-csv-converter",
