@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator współczynnika klikalności",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "Podział audio według pliku CUE",
     slug: "cue-audio-splitter",

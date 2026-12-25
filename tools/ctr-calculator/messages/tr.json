@@ -1,0 +1,20 @@
+{
+  "input": "Tıklamalar ve gösterimler",
+  "hint": "Önce tıklamaları, ardından gösterimleri boşluk veya sekmeyle ayırarak girin. Başlıklar olmadan en fazla 1.000 satır yapıştırın.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "overall": "Toplam tıklama oranı",
+  "clicks": "Tıklamalar",
+  "impressions": "Gösterimler",
+  "rate": "CTR",
+  "breakdown": "Satıra göre CTR",
+  "line": "Satır",
+  "total": "Toplam",
+  "invalid": "{line}. satırı kontrol edin. Her biri en fazla 15 basamaklı, negatif olmayan iki tam sayı girin.",
+  "zero": "{line}. satırdaki gösterim sayısı sıfırdan büyük olmalıdır.",
+  "limit": "Bir seferde en fazla 1.000 satır kullanın.",
+  "warning": "{line}. satırda tıklama sayısı gösterim sayısını aşıyor. Sütun sırasını ve tıklamaların nasıl sayıldığını kontrol edin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Lượt nhấp và lượt hiển thị",
+  "hint": "Nhập lượt nhấp trước, lượt hiển thị sau, cách nhau bằng dấu cách hoặc tab. Dán tối đa 1.000 hàng, không gồm tiêu đề.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "overall": "Tỷ lệ nhấp tổng thể",
+  "clicks": "Lượt nhấp",
+  "impressions": "Lượt hiển thị",
+  "rate": "CTR",
+  "breakdown": "CTR theo hàng",
+  "line": "Hàng",
+  "total": "Tổng",
+  "invalid": "Kiểm tra hàng {line}. Nhập hai số nguyên không âm, mỗi số tối đa 15 chữ số.",
+  "zero": "Lượt hiển thị ở hàng {line} phải lớn hơn 0.",
+  "limit": "Mỗi lần nhập tối đa 1.000 hàng.",
+  "warning": "Lượt nhấp vượt lượt hiển thị ở hàng {line}. Kiểm tra thứ tự cột và cách đếm lượt nhấp.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CTR Calculator",
+  "description": "Calculate click-through rate (CTR) from clicks and impressions. Paste one or more rows from a spreadsheet to see each rate and the combined CTR."
+}

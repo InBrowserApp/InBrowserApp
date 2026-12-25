@@ -1,0 +1,20 @@
+{
+  "input": "Klikken en vertoningen",
+  "hint": "Voer eerst klikken en daarna vertoningen in, gescheiden door een spatie of tab. Plak maximaal 1.000 rijen zonder kopteksten.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "overall": "Totale klikfrequentie",
+  "clicks": "Klikken",
+  "impressions": "Vertoningen",
+  "rate": "CTR",
+  "breakdown": "CTR per rij",
+  "line": "Rij",
+  "total": "Totaal",
+  "invalid": "Controleer regel {line}. Voer twee niet-negatieve gehele getallen van elk maximaal 15 cijfers in.",
+  "zero": "Het aantal vertoningen moet groter zijn dan nul op regel {line}.",
+  "limit": "Gebruik maximaal 1.000 rijen tegelijk.",
+  "warning": "Het aantal klikken is groter dan het aantal vertoningen op regel {line}. Controleer de kolomvolgorde en hoe klikken zijn geteld.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

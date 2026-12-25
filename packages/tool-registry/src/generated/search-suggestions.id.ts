@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio Klik-Tayang",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "Pemisah Trek Audio CUE",
     slug: "cue-audio-splitter",

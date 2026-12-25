@@ -1,0 +1,20 @@
+{
+  "input": "Clics et impressions",
+  "hint": "Saisissez les clics puis les impressions, séparés par un espace ou une tabulation. Collez jusqu’à 1 000 lignes sans en-tête.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "overall": "Taux de clics global",
+  "clicks": "Clics",
+  "impressions": "Impressions",
+  "rate": "CTR",
+  "breakdown": "CTR par ligne",
+  "line": "Ligne",
+  "total": "Total",
+  "invalid": "Vérifiez la ligne {line}. Saisissez deux entiers positifs ou nuls de 15 chiffres maximum chacun.",
+  "zero": "Le nombre d’impressions doit être supérieur à zéro à la ligne {line}.",
+  "limit": "Utilisez 1 000 lignes maximum à la fois.",
+  "warning": "Les clics dépassent les impressions à la ligne {line}. Vérifiez l’ordre des colonnes et le mode de comptage des clics.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

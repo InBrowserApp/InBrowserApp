@@ -1,0 +1,20 @@
+{
+  "input": "Clicks and impressions",
+  "hint": "Enter clicks first, then impressions, separated by a space or tab. Paste up to 1,000 rows without headers.",
+  "example": "Load example",
+  "clear": "Clear",
+  "overall": "Overall click-through rate",
+  "clicks": "Clicks",
+  "impressions": "Impressions",
+  "rate": "CTR",
+  "breakdown": "CTR by row",
+  "line": "Row",
+  "total": "Total",
+  "invalid": "Check line {line}. Enter two nonnegative whole numbers of up to 15 digits each.",
+  "zero": "Impressions must be greater than zero on line {line}.",
+  "limit": "Use up to 1,000 rows at a time.",
+  "warning": "Clicks exceed impressions on line {line}. Check the column order and how clicks were counted.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

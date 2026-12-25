@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "Калькулятор CTR",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "Разделение аудио на треки по CUE",
     slug: "cue-audio-splitter",

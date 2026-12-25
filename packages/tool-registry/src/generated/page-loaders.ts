@@ -319,6 +319,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-xlsx-converter": () => import("@tool/csv-to-xlsx-converter/page"),
   "csv-to-xml-converter": () => import("@tool/csv-to-xml-converter/page"),
   "csv-transposer": () => import("@tool/csv-transposer/page"),
+  "ctr-calculator": () => import("@tool/ctr-calculator/page"),
   "cue-audio-splitter": () => import("@tool/cue-audio-splitter/page"),
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
   "cups-to-grams-converter": () => import("@tool/cups-to-grams-converter/page"),

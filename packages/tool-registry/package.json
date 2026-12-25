@@ -253,6 +253,7 @@
     "@tool/csv-to-xlsx-converter": "workspace:*",
     "@tool/csv-to-xml-converter": "workspace:*",
     "@tool/csv-transposer": "workspace:*",
+    "@tool/ctr-calculator": "workspace:*",
     "@tool/cue-audio-splitter": "workspace:*",
     "@tool/cuid2-generator": "workspace:*",
     "@tool/cups-to-grams-converter": "workspace:*",

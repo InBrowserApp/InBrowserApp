@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kadar Klikan",
+    slug: "ctr-calculator",
+  },
+  {
     category: "audio",
     name: "Pemisah Audio Mengikut CUE",
     slug: "cue-audio-splitter",

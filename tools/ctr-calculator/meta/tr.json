@@ -1,0 +1,4 @@
+{
+  "name": "Tıklama Oranı Hesaplama",
+  "description": "Tıklama ve gösterim sayılarından tıklama oranını (CTR) hesaplayın. Her satırın oranını ve toplam CTR’yi görmek için bir e-tablodan bir veya daha fazla satır yapıştırın."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Cliques e impressões",
+  "hint": "Digite primeiro os cliques e depois as impressões, separados por um espaço ou tabulação. Cole até 1.000 linhas sem cabeçalhos.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "overall": "Taxa de cliques total",
+  "clicks": "Cliques",
+  "impressions": "Impressões",
+  "rate": "CTR",
+  "breakdown": "CTR por linha",
+  "line": "Linha",
+  "total": "Total",
+  "invalid": "Verifique a linha {line}. Informe dois números inteiros não negativos com até 15 dígitos cada.",
+  "zero": "As impressões têm de ser superiores a zero na linha {line}.",
+  "limit": "Utilize até 1.000 linhas de cada vez.",
+  "warning": "Os cliques excedem as impressões na linha {line}. Verifique a ordem das colunas e a forma como os cliques foram contados.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}
