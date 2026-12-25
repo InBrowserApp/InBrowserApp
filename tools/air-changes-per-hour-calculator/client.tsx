@@ -72,13 +72,14 @@ export default function AirChangesCalculator({
         .map(([label, value]) => label + " · \u2066" + value + "\u2069")
         .join("\n")
     : ""
+  const clearOtherSize =
+    room === "volume" ? { length: "", width: "", height: "" } : { volume: "" }
   function changeSetting(key: keyof Settings, value: string) {
     if (key === "solve")
       setInput({ ...input, [solve === "ach" ? "target" : "flow"]: nextRate })
-    if (key === "room" && value === "volume")
+    if (key === "room" && value === "volume" && nextVolume)
       setInput({ ...input, volume: nextVolume })
-    if (key === "unit" && room === "volume")
-      setInput({ ...input, length: "", width: "", height: "" })
+    if (key === "unit") setInput({ ...input, ...clearOtherSize })
     setSettings({ ...settings, [key]: value })
   }
   function select(key: keyof Settings, choices: Record<string, string>) {
@@ -120,9 +121,7 @@ export default function AirChangesCalculator({
             onChange={(e) =>
               setInput({
                 ...input,
-                ...(k === "volume"
-                  ? { length: "", width: "", height: "" }
-                  : {}),
+                ...(k === known ? {} : clearOtherSize),
                 [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
               })
             }
