@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปรับสูตรเค้กตามขนาดพิมพ์",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "กล้อง",
     slug: "camera",

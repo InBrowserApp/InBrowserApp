@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "Przelicznik foremek do ciasta",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "Kamera",
     slug: "camera",

@@ -41,6 +41,7 @@ export {
   CalendarDays,
   Banknote,
   Calculator,
+  CakeSlice,
   Camera,
   Car,
   CameraOff,

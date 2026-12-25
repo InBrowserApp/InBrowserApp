@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "Conversor de moldes de repostería",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "Cámara",
     slug: "camera",

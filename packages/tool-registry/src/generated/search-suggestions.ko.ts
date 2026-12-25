@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "케이크 틀 배합 계산기",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "카메라",
     slug: "camera",
