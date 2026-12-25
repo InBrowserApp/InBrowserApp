@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Calculateur de volume de fret (CBM)",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "Convertisseur CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

@@ -159,6 +159,7 @@
     "@tool/case-converter": "workspace:*",
     "@tool/cb7-reader": "workspace:*",
     "@tool/cb7-to-pdf-converter": "workspace:*",
+    "@tool/cbm-calculator": "workspace:*",
     "@tool/cbor-messagepack-converter": "workspace:*",
     "@tool/cbr-reader": "workspace:*",
     "@tool/cbr-to-cbz-converter": "workspace:*",

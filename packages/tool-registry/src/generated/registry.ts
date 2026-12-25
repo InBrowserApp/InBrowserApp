@@ -20409,6 +20409,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cb7-reader", "pdf-viewer", "comic-image-extractor"],
   },
   {
+    slug: "cbm-calculator",
+    category: "math",
+    icon: "box",
+    tags: [
+      "CBM calculator",
+      "shipping volume",
+      "cubic meters",
+      "cubic feet",
+      "carton dimensions",
+      "freight",
+      "packing list",
+      "pallet volume",
+      "CFT",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الشحنات بالمتر المكعب (CBM)",
+        description:
+          "احسب الحجم الإجمالي للشحنة بالمتر المكعب (CBM) والقدم المكعبة لكراتين أو منصات نقالة بمقاسات مختلفة. أدخل الأبعاد والكميات أو الصق قائمة التعبئة.",
+      },
+      de: {
+        name: "CBM-Rechner für Frachtvolumen",
+        description:
+          "Berechne das Gesamtvolumen unterschiedlich großer Kartons und Paletten in Kubikmetern (CBM) und Kubikfuß. Gib Maße und Stückzahlen ein oder füge eine Packliste ein.",
+      },
+      en: {
+        name: "CBM Calculator",
+        description:
+          "Calculate total shipping volume in cubic meters (CBM) and cubic feet for mixed carton or pallet sizes. Enter dimensions and quantities or paste a packing list.",
+      },
+      es: {
+        name: "Calculadora de volumen de carga (CBM)",
+        description:
+          "Calcula el volumen total de un envío en metros cúbicos (CBM) y pies cúbicos para cajas o palés de distintos tamaños. Introduce las medidas y cantidades o pega una lista de empaque.",
+      },
+      fr: {
+        name: "Calculateur de volume de fret (CBM)",
+        description:
+          "Calculez le volume total de vos envois en mètres cubes (CBM) et en pieds cubes, même si les cartons ou les palettes sont de tailles différentes. Saisissez les dimensions et les quantités ou collez une liste de colisage.",
+      },
+      he: {
+        name: "מחשבון נפח משלוח (CBM)",
+        description:
+          "חשבו את נפח המשלוח במטרים מעוקבים (CBM) וברגל מעוקבת (⁦ft³⁩) גם כשיש בו קרטונים ומשטחים בגדלים שונים. הזינו מידות וכמויות או הדביקו רשימת אריזה.",
+      },
+      hi: {
+        name: "CBM कैलकुलेटर",
+        description:
+          "अलग-अलग आकार के कार्टन और पैलेट का कुल आयतन घन मीटर (CBM) और घन फ़ुट में निकालें। हर आकार के पैकेज के माप और उनकी संख्या दर्ज करें या पैकिंग सूची पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator Kubikasi Kargo (CBM)",
+        description:
+          "Hitung total volume kiriman dalam meter kubik (CBM) dan kaki kubik untuk kardus atau palet berbagai ukuran. Masukkan ukuran dan jumlah paket atau tempel daftar kemasan.",
+      },
+      it: {
+        name: "Calcolatore del volume di spedizione (CBM)",
+        description:
+          "Calcola il volume totale di una spedizione in metri cubi (CBM) e piedi cubi, anche per cartoni e pallet di dimensioni diverse. Inserisci misure e quantità o incolla la distinta dei colli.",
+      },
+      ja: {
+        name: "貨物容積（CBM）計算ツール",
+        description:
+          "サイズの異なる段ボール箱やパレット積みの貨物の合計容積を、立方メートル（CBM）と立方フィートで計算します。寸法と個数を入力するか、パッキングリストからデータを貼り付けてください。",
+      },
+      ko: {
+        name: "CBM 계산기",
+        description:
+          "크기가 서로 다른 상자와 팔레트의 치수와 수량을 입력하거나 포장 명세서를 붙여넣으세요. 전체 화물 부피를 세제곱미터(CBM)와 세제곱피트(ft³)로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator CBM Kargo",
+        description:
+          "Kira jumlah isi padu penghantaran dalam meter padu (CBM) dan kaki padu untuk karton atau palet pelbagai saiz. Masukkan ukuran dan kuantiti atau tampal senarai pembungkusan.",
+      },
+      nl: {
+        name: "CBM berekenen voor je zending",
+        description:
+          "Bereken het totale volume van dozen en pallets van verschillende formaten in kubieke meter (CBM) en kubieke voet. Vul de afmetingen en aantallen in of plak een paklijst.",
+      },
+      no: {
+        name: "CBM-kalkulator for frakt",
+        description:
+          "Beregn samlet fraktvolum i kubikkmeter (CBM) og kubikkfot for kartonger og paller i ulike størrelser. Oppgi mål og antall eller lim inn en pakkeliste.",
+      },
+      pl: {
+        name: "Kalkulator CBM – objętość ładunku",
+        description:
+          "Oblicz łączną objętość ładunku w metrach sześciennych (CBM) i stopach sześciennych. Podaj wymiary i liczbę kartonów lub palet różnych rozmiarów albo wklej listę pakunkową.",
+      },
+      pt: {
+        name: "Calculadora de cubagem de carga (CBM)",
+        description:
+          "Calcule o volume total da carga em metros cúbicos (CBM) e pés cúbicos para caixas e paletes de diferentes tamanhos. Informe as dimensões e quantidades ou cole os dados do romaneio de carga.",
+      },
+      ru: {
+        name: "Калькулятор объёма груза (CBM)",
+        description:
+          "Рассчитайте общий объём груза в кубических метрах (CBM) и кубических футах для коробок и палет разных размеров. Введите габариты и количество мест или вставьте данные из упаковочного листа.",
+      },
+      sv: {
+        name: "CBM-kalkylator för frakt",
+        description:
+          "Beräkna den totala fraktvolymen i kubikmeter (CBM) och kubikfot för kartonger och pallar i olika storlekar. Ange mått och antal eller klistra in en packlista.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CBM สำหรับขนส่งสินค้า",
+        description:
+          "คำนวณปริมาตรรวมของกล่องและพาเลทหลายขนาดเป็นลูกบาศก์เมตร (CBM) และลูกบาศก์ฟุต กรอกขนาดและจำนวน หรือวางข้อมูลจากใบรายการบรรจุสินค้า",
+      },
+      tr: {
+        name: "Kargo Hacmi Hesaplama (CBM)",
+        description:
+          "Farklı boyutlardaki koli ve paletlerin toplam hacmini metreküp (CBM) ve kübik fit cinsinden hesaplayın. Ölçüleri ve adetleri girin veya paketleme listesini yapıştırın.",
+      },
+      vi: {
+        name: "Tính số khối hàng hóa (CBM)",
+        description:
+          "Tính tổng thể tích lô hàng theo mét khối (CBM) và foot khối cho các thùng carton và pallet có kích thước khác nhau. Nhập kích thước và số lượng hoặc dán phiếu đóng gói.",
+      },
+      "zh-CN": {
+        name: "货物体积计算器（CBM）",
+        description:
+          "输入各规格纸箱或托盘的长、宽、高和件数，或直接粘贴装箱单，计算整批货物的总方数，同时查看以立方米（CBM）和立方英尺表示的总体积。",
+      },
+      "zh-TW": {
+        name: "貨運材積計算機（CBM）",
+        description:
+          "輸入不同尺寸紙箱或棧板的長、寬、高和數量，或直接貼上裝箱單，即可計算整批貨物的總材積，並以立方公尺（CBM）和立方英尺顯示。",
+      },
+    },
+    relatedTools: [
+      "dimensional-weight-calculator",
+      "volume-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "cbor-messagepack-converter",
     category: "json",
     icon: "binary",
@@ -179491,6 +179629,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["comic-book"],
     relatedTools: ["cb7-reader", "pdf-viewer", "comic-image-extractor"],
+  },
+  "cbm-calculator": {
+    slug: "cbm-calculator",
+    category: "math",
+    icon: "box",
+    tags: [
+      "CBM calculator",
+      "shipping volume",
+      "cubic meters",
+      "cubic feet",
+      "carton dimensions",
+      "freight",
+      "packing list",
+      "pallet volume",
+      "CFT",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الشحنات بالمتر المكعب (CBM)",
+        description:
+          "احسب الحجم الإجمالي للشحنة بالمتر المكعب (CBM) والقدم المكعبة لكراتين أو منصات نقالة بمقاسات مختلفة. أدخل الأبعاد والكميات أو الصق قائمة التعبئة.",
+      },
+      de: {
+        name: "CBM-Rechner für Frachtvolumen",
+        description:
+          "Berechne das Gesamtvolumen unterschiedlich großer Kartons und Paletten in Kubikmetern (CBM) und Kubikfuß. Gib Maße und Stückzahlen ein oder füge eine Packliste ein.",
+      },
+      en: {
+        name: "CBM Calculator",
+        description:
+          "Calculate total shipping volume in cubic meters (CBM) and cubic feet for mixed carton or pallet sizes. Enter dimensions and quantities or paste a packing list.",
+      },
+      es: {
+        name: "Calculadora de volumen de carga (CBM)",
+        description:
+          "Calcula el volumen total de un envío en metros cúbicos (CBM) y pies cúbicos para cajas o palés de distintos tamaños. Introduce las medidas y cantidades o pega una lista de empaque.",
+      },
+      fr: {
+        name: "Calculateur de volume de fret (CBM)",
+        description:
+          "Calculez le volume total de vos envois en mètres cubes (CBM) et en pieds cubes, même si les cartons ou les palettes sont de tailles différentes. Saisissez les dimensions et les quantités ou collez une liste de colisage.",
+      },
+      he: {
+        name: "מחשבון נפח משלוח (CBM)",
+        description:
+          "חשבו את נפח המשלוח במטרים מעוקבים (CBM) וברגל מעוקבת (⁦ft³⁩) גם כשיש בו קרטונים ומשטחים בגדלים שונים. הזינו מידות וכמויות או הדביקו רשימת אריזה.",
+      },
+      hi: {
+        name: "CBM कैलकुलेटर",
+        description:
+          "अलग-अलग आकार के कार्टन और पैलेट का कुल आयतन घन मीटर (CBM) और घन फ़ुट में निकालें। हर आकार के पैकेज के माप और उनकी संख्या दर्ज करें या पैकिंग सूची पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator Kubikasi Kargo (CBM)",
+        description:
+          "Hitung total volume kiriman dalam meter kubik (CBM) dan kaki kubik untuk kardus atau palet berbagai ukuran. Masukkan ukuran dan jumlah paket atau tempel daftar kemasan.",
+      },
+      it: {
+        name: "Calcolatore del volume di spedizione (CBM)",
+        description:
+          "Calcola il volume totale di una spedizione in metri cubi (CBM) e piedi cubi, anche per cartoni e pallet di dimensioni diverse. Inserisci misure e quantità o incolla la distinta dei colli.",
+      },
+      ja: {
+        name: "貨物容積（CBM）計算ツール",
+        description:
+          "サイズの異なる段ボール箱やパレット積みの貨物の合計容積を、立方メートル（CBM）と立方フィートで計算します。寸法と個数を入力するか、パッキングリストからデータを貼り付けてください。",
+      },
+      ko: {
+        name: "CBM 계산기",
+        description:
+          "크기가 서로 다른 상자와 팔레트의 치수와 수량을 입력하거나 포장 명세서를 붙여넣으세요. 전체 화물 부피를 세제곱미터(CBM)와 세제곱피트(ft³)로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator CBM Kargo",
+        description:
+          "Kira jumlah isi padu penghantaran dalam meter padu (CBM) dan kaki padu untuk karton atau palet pelbagai saiz. Masukkan ukuran dan kuantiti atau tampal senarai pembungkusan.",
+      },
+      nl: {
+        name: "CBM berekenen voor je zending",
+        description:
+          "Bereken het totale volume van dozen en pallets van verschillende formaten in kubieke meter (CBM) en kubieke voet. Vul de afmetingen en aantallen in of plak een paklijst.",
+      },
+      no: {
+        name: "CBM-kalkulator for frakt",
+        description:
+          "Beregn samlet fraktvolum i kubikkmeter (CBM) og kubikkfot for kartonger og paller i ulike størrelser. Oppgi mål og antall eller lim inn en pakkeliste.",
+      },
+      pl: {
+        name: "Kalkulator CBM – objętość ładunku",
+        description:
+          "Oblicz łączną objętość ładunku w metrach sześciennych (CBM) i stopach sześciennych. Podaj wymiary i liczbę kartonów lub palet różnych rozmiarów albo wklej listę pakunkową.",
+      },
+      pt: {
+        name: "Calculadora de cubagem de carga (CBM)",
+        description:
+          "Calcule o volume total da carga em metros cúbicos (CBM) e pés cúbicos para caixas e paletes de diferentes tamanhos. Informe as dimensões e quantidades ou cole os dados do romaneio de carga.",
+      },
+      ru: {
+        name: "Калькулятор объёма груза (CBM)",
+        description:
+          "Рассчитайте общий объём груза в кубических метрах (CBM) и кубических футах для коробок и палет разных размеров. Введите габариты и количество мест или вставьте данные из упаковочного листа.",
+      },
+      sv: {
+        name: "CBM-kalkylator för frakt",
+        description:
+          "Beräkna den totala fraktvolymen i kubikmeter (CBM) och kubikfot för kartonger och pallar i olika storlekar. Ange mått och antal eller klistra in en packlista.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CBM สำหรับขนส่งสินค้า",
+        description:
+          "คำนวณปริมาตรรวมของกล่องและพาเลทหลายขนาดเป็นลูกบาศก์เมตร (CBM) และลูกบาศก์ฟุต กรอกขนาดและจำนวน หรือวางข้อมูลจากใบรายการบรรจุสินค้า",
+      },
+      tr: {
+        name: "Kargo Hacmi Hesaplama (CBM)",
+        description:
+          "Farklı boyutlardaki koli ve paletlerin toplam hacmini metreküp (CBM) ve kübik fit cinsinden hesaplayın. Ölçüleri ve adetleri girin veya paketleme listesini yapıştırın.",
+      },
+      vi: {
+        name: "Tính số khối hàng hóa (CBM)",
+        description:
+          "Tính tổng thể tích lô hàng theo mét khối (CBM) và foot khối cho các thùng carton và pallet có kích thước khác nhau. Nhập kích thước và số lượng hoặc dán phiếu đóng gói.",
+      },
+      "zh-CN": {
+        name: "货物体积计算器（CBM）",
+        description:
+          "输入各规格纸箱或托盘的长、宽、高和件数，或直接粘贴装箱单，计算整批货物的总方数，同时查看以立方米（CBM）和立方英尺表示的总体积。",
+      },
+      "zh-TW": {
+        name: "貨運材積計算機（CBM）",
+        description:
+          "輸入不同尺寸紙箱或棧板的長、寬、高和數量，或直接貼上裝箱單，即可計算整批貨物的總材積，並以立方公尺（CBM）和立方英尺顯示。",
+      },
+    },
+    relatedTools: [
+      "dimensional-weight-calculator",
+      "volume-calculator",
+      "unit-converter",
+    ],
   },
   "cbor-messagepack-converter": {
     slug: "cbor-messagepack-converter",

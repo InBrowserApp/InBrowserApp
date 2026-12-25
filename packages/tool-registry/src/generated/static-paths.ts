@@ -13986,6 +13986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cbm-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "de",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "en",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "es",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "he",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "id",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "it",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "no",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "th",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cbm-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cbor-messagepack-converter",
     language: "ar",
   },

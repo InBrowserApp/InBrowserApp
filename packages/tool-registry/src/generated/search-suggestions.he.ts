@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "מחשבון נפח משלוח (CBM)",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "ממיר CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

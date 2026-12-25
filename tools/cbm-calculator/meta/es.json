@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de volumen de carga (CBM)",
+  "description": "Calcula el volumen total de un envío en metros cúbicos (CBM) y pies cúbicos para cajas o palés de distintos tamaños. Introduce las medidas y cantidades o pega una lista de empaque."
+}

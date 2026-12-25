@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator CBM Kargo",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "Penukar CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

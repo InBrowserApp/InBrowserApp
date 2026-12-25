@@ -195,6 +195,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "case-converter": () => import("@tool/case-converter/page"),
   "cb7-reader": () => import("@tool/cb7-reader/page"),
   "cb7-to-pdf-converter": () => import("@tool/cb7-to-pdf-converter/page"),
+  "cbm-calculator": () => import("@tool/cbm-calculator/page"),
   "cbor-messagepack-converter": () =>
     import("@tool/cbor-messagepack-converter/page"),
   "cbr-reader": () => import("@tool/cbr-reader/page"),
