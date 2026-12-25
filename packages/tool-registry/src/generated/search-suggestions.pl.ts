@@ -4063,6 +4063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prc-id-validator",
   },
   {
+    category: "time",
+    name: "Kalkulator ciąży i terminu porodu",
+    slug: "pregnancy-due-date-calculator",
+  },
+  {
     category: "developer",
     name: "Formatowanie kodu Prettier",
     slug: "prettier-code-formatter",

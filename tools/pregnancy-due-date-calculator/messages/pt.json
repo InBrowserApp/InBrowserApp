@@ -1,0 +1,16 @@
+{
+  "period": "Primeiro dia da última menstruação",
+  "cycle": "Duração habitual do ciclo (dias)",
+  "hint": "Conte do primeiro dia de uma menstruação até o primeiro dia da seguinte.",
+  "due": "Data provável do parto",
+  "empty": "Selecione o primeiro dia da última menstruação para ver a estimativa.",
+  "error": "Informe uma data válida, de hoje ou anterior.",
+  "age": "Idade gestacional estimada",
+  "weeks": "Semanas completas",
+  "days": "Dias adicionais",
+  "copy": "Copiar data",
+  "copied": "Data copiada",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "note": "O cálculo vale apenas para ciclos regulares. Uma ultrassonografia no início da gestação pode fornecer uma estimativa mais precisa."
+}

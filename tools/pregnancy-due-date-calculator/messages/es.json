@@ -1,0 +1,16 @@
+{
+  "period": "Primer día de tu última menstruación",
+  "cycle": "Duración habitual del ciclo (días)",
+  "hint": "Cuenta desde el primer día de una menstruación hasta el primer día de la siguiente.",
+  "due": "Fecha probable de parto",
+  "empty": "Selecciona la fecha de inicio de tu última menstruación para ver la estimación.",
+  "error": "Introduce una fecha válida de hoy o de un día anterior.",
+  "age": "Edad gestacional estimada",
+  "weeks": "Semanas completas",
+  "days": "Días adicionales",
+  "copy": "Copiar fecha",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar la fecha",
+  "clear": "Borrar",
+  "note": "Solo para ciclos regulares. Una ecografía al inicio del embarazo puede dar una estimación más precisa."
+}

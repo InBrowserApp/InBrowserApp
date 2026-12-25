@@ -1,0 +1,16 @@
+{
+  "period": "Senaste mensens första dag",
+  "cycle": "Menscykelns vanliga längd (dagar)",
+  "hint": "Räkna från första dagen i en mens till första dagen i nästa mens.",
+  "due": "Beräknat förlossningsdatum",
+  "empty": "Välj datumet då din senaste mens började för att se ditt beräknade förlossningsdatum.",
+  "error": "Ange ett giltigt datum som är i dag eller tidigare.",
+  "age": "Beräknad graviditetslängd",
+  "weeks": "Hela veckor",
+  "days": "Ytterligare dagar",
+  "copy": "Kopiera datum",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "clear": "Rensa",
+  "note": "Beräkningen gäller bara vid regelbunden mens. Ett tidigt ultraljud kan ge en mer exakt uppskattning."
+}

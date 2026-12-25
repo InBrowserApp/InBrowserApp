@@ -4063,6 +4063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prc-id-validator",
   },
   {
+    category: "time",
+    name: "เครื่องคำนวณวันกำหนดคลอดและอายุครรภ์",
+    slug: "pregnancy-due-date-calculator",
+  },
+  {
     category: "developer",
     name: "Prettier ตัวจัดรูปแบบโค้ด",
     slug: "prettier-code-formatter",

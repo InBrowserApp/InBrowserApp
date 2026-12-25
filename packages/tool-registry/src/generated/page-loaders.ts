@@ -1000,6 +1000,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pptx-to-word-handouts": () => import("@tool/pptx-to-word-handouts/page"),
   "pptx-viewer": () => import("@tool/pptx-viewer/page"),
   "prc-id-validator": () => import("@tool/prc-id-validator/page"),
+  "pregnancy-due-date-calculator": () =>
+    import("@tool/pregnancy-due-date-calculator/page"),
   "prettier-code-formatter": () => import("@tool/prettier-code-formatter/page"),
   "prime-factorization-calculator": () =>
     import("@tool/prime-factorization-calculator/page"),

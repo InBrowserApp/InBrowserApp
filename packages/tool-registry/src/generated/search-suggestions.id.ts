@@ -4063,6 +4063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prc-id-validator",
   },
   {
+    category: "time",
+    name: "Kalkulator Hari Perkiraan Lahir (HPL)",
+    slug: "pregnancy-due-date-calculator",
+  },
+  {
     category: "developer",
     name: "Pemformat Kode Prettier",
     slug: "prettier-code-formatter",

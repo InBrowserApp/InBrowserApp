@@ -1,0 +1,16 @@
+{
+  "period": "Pierwszy dzień ostatniej miesiączki",
+  "cycle": "Typowa długość cyklu (w dniach)",
+  "hint": "Licz od pierwszego dnia jednej miesiączki do pierwszego dnia następnej.",
+  "due": "Przewidywany termin porodu",
+  "empty": "Wybierz datę rozpoczęcia ostatniej miesiączki, aby zobaczyć przewidywany termin porodu.",
+  "error": "Podaj prawidłową datę, nie późniejszą niż dzisiaj.",
+  "age": "Szacowany wiek ciąży",
+  "weeks": "Pełne tygodnie",
+  "days": "Dodatkowe dni",
+  "copy": "Kopiuj datę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować daty",
+  "clear": "Wyczyść",
+  "note": "Kalkulator jest przeznaczony tylko dla osób z regularnymi cyklami. Badanie USG we wczesnej ciąży może pomóc dokładniej określić termin porodu."
+}

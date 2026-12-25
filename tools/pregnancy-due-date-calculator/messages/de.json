@@ -1,0 +1,16 @@
+{
+  "period": "Erster Tag deiner letzten Periode",
+  "cycle": "Übliche Zykluslänge (Tage)",
+  "hint": "Zähle vom ersten Tag einer Periode bis zum ersten Tag der nächsten.",
+  "due": "Voraussichtlicher Geburtstermin",
+  "empty": "Wähle den ersten Tag deiner letzten Periode aus, um den voraussichtlichen Geburtstermin zu sehen.",
+  "error": "Gib ein gültiges Datum ein, das heute oder in der Vergangenheit liegt.",
+  "age": "Geschätztes Schwangerschaftsalter",
+  "weeks": "Vollendete Wochen",
+  "days": "Zusätzliche Tage",
+  "copy": "Datum kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Leeren",
+  "note": "Nur für regelmäßige Zyklen geeignet. Eine frühe Ultraschalluntersuchung kann eine genauere Schätzung ermöglichen."
+}

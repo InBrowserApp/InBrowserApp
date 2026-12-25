@@ -1,0 +1,16 @@
+{
+  "period": "Hari pertama haid terakhir anda",
+  "cycle": "Tempoh kitaran haid biasa (hari)",
+  "hint": "Kira dari hari pertama haid hingga hari pertama haid seterusnya.",
+  "due": "Tarikh jangkaan bersalin",
+  "empty": "Pilih tarikh mula haid terakhir untuk melihat anggaran anda.",
+  "error": "Masukkan tarikh yang sah. Pilih hari ini atau tarikh yang lebih awal.",
+  "age": "Anggaran usia kandungan",
+  "weeks": "Minggu penuh",
+  "days": "Hari tambahan",
+  "copy": "Salin tarikh",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "clear": "Kosongkan",
+  "note": "Hanya untuk kitaran haid yang teratur. Imbasan ultrabunyi pada awal kehamilan boleh memberikan anggaran yang lebih tepat."
+}
