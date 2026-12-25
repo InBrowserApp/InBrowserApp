@@ -14,4 +14,4 @@ Untuk konversi ideal, atur cahaya berguna ke 100%. Bagi lumen dengan meter perse
 
 Contoh memakai 60% sebagai ilustrasi. Untuk perkiraan lebih baik, kalikan koefisien utilisasi dengan faktor kehilangan cahaya. Misalnya, utilisasi 75% dan 80% cahaya tersisa setelah kehilangan menghasilkan `0,75 × 0,80 = 0,60`. Gunakan data armatur untuk geometri ruangan, reflektansi permukaan, dan kondisi pemeliharaan.
 
-Periksa [tata letak ruangan](../room-layout-planner/) untuk bayangan dan area kerja. Hasil tidak mencakup cahaya siang dan tidak menjamin tingkat minimum di setiap titik. Untuk tugas penting, gunakan desain pencahayaan atau pengukuran pada permukaan kerja.
+Hasil tidak mencakup cahaya siang dan tidak menjamin tingkat minimum di setiap titik. Untuk tugas penting, gunakan desain pencahayaan atau pengukuran pada permukaan kerja.

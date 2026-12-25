@@ -14,4 +14,4 @@ Pour une conversion idéale, réglez la lumière utile à 100 %. Divisez les lum
 
 L’exemple utilise 60 % à titre indicatif. Pour une meilleure estimation, multipliez le coefficient d’utilisation par le facteur de maintenance lumineuse. Par exemple, 75 % d’utilisation et 80 % de lumière restante après pertes donnent `0,75 × 0,80 = 0,60`. Utilisez les données du luminaire adaptées à la géométrie, aux réflexions et à l’entretien de la pièce.
 
-Vérifiez l’[aménagement de la pièce](../room-layout-planner/) pour les ombres et zones de travail. Le résultat exclut la lumière du jour et ne garantit pas un niveau minimal en chaque point. Pour les tâches critiques, utilisez une étude d’éclairage ou des mesures sur le plan de travail.
+Le résultat exclut la lumière du jour et ne garantit pas un niveau minimal en chaque point. Pour les tâches critiques, utilisez une étude d’éclairage ou des mesures sur le plan de travail.

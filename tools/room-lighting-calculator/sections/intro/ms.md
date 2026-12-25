@@ -14,4 +14,4 @@ Untuk penukaran ideal, tetapkan cahaya berguna kepada 100%. Bahagikan lumen deng
 
 Contoh menggunakan 60% untuk ilustrasi. Untuk anggaran lebih baik, darabkan pekali penggunaan dengan faktor kehilangan cahaya. Contohnya, penggunaan 75% dan 80% cahaya yang tinggal selepas kehilangan memberikan `0.75 × 0.80 = 0.60`. Gunakan data kelengkapan untuk geometri bilik, pantulan permukaan dan keadaan penyelenggaraan.
 
-Semak [susun atur bilik](../room-layout-planner/) untuk bayang dan kawasan kerja. Hasil tidak termasuk cahaya siang dan tidak menjamin tahap minimum pada setiap titik. Untuk tugas kritikal, gunakan reka bentuk pencahayaan atau pengukuran pada permukaan kerja.
+Hasil tidak termasuk cahaya siang dan tidak menjamin tahap minimum pada setiap titik. Untuk tugas kritikal, gunakan reka bentuk pencahayaan atau pengukuran pada permukaan kerja.

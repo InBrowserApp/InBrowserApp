@@ -14,4 +14,4 @@ Para una conversión ideal, fija la luz útil en 100%. Divide lúmenes entre met
 
 El ejemplo usa 60% con fines ilustrativos. Para una mejor estimación, multiplica el coeficiente de utilización por el factor de mantenimiento luminoso. Por ejemplo, 75% de utilización y 80% de luz restante tras pérdidas dan `0,75 × 0,80 = 0,60`. Usa datos de la luminaria adecuados a la geometría, reflectancia y mantenimiento de la sala.
 
-Revisa la [distribución de la habitación](../room-layout-planner/) para sombras y zonas de trabajo. El resultado excluye la luz natural y no garantiza un nivel mínimo en cada punto. Para tareas críticas, usa un diseño de iluminación o mediciones en la superficie de trabajo.
+El resultado excluye la luz natural y no garantiza un nivel mínimo en cada punto. Para tareas críticas, usa un diseño de iluminación o mediciones en la superficie de trabajo.

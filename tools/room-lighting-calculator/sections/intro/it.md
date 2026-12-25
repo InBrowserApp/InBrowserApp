@@ -14,4 +14,4 @@ Per una conversione ideale imposta la luce utile al 100%. Dividi i lumen per i m
 
 L’esempio usa il 60% a scopo illustrativo. Per una stima migliore, moltiplica il coefficiente di utilizzazione per il fattore di mantenimento della luce. Per esempio, 75% di utilizzo e 80% di luce dopo le perdite danno `0,75 × 0,80 = 0,60`. Usa dati dell’apparecchio adatti a geometria, riflettanza e manutenzione della stanza.
 
-Controlla la [disposizione della stanza](../room-layout-planner/) per ombre e zone di lavoro. Il risultato esclude la luce diurna e non garantisce un livello minimo in ogni punto. Per attività critiche usa un progetto illuminotecnico o misurazioni sul piano di lavoro.
+Il risultato esclude la luce diurna e non garantisce un livello minimo in ogni punto. Per attività critiche usa un progetto illuminotecnico o misurazioni sul piano di lavoro.

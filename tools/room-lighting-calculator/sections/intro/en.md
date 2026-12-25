@@ -14,4 +14,4 @@ For an ideal conversion, set useful light to 100%. Divide lumens by square metre
 
 The example uses 60% for illustration. For a better estimate, multiply the coefficient of utilization by the light loss factor. For instance, 75% utilization and 80% light remaining after losses give `0.75 × 0.80 = 0.60`. Use fixture data for the room geometry, surface reflectance and maintenance conditions.
 
-Check the [room layout](../room-layout-planner/) for shadows and work areas. The result excludes daylight and does not guarantee a minimum light level at every point. For critical tasks, use a lighting design or measurements at the work surface.
+The result excludes daylight and does not guarantee a minimum light level at every point. For critical tasks, use a lighting design or measurements at the work surface.

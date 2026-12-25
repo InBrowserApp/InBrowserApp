@@ -14,4 +14,4 @@ For ideell omregning setter du nyttig lys til 100 %. Del lumen på kvadratmeter 
 
 Eksemplet bruker 60 % for å illustrere. For et bedre anslag multipliserer du utnyttelsesfaktoren med lysvedlikeholdsfaktoren. For eksempel gir 75 % utnyttelse og 80 % gjenværende lys `0,75 × 0,80 = 0,60`. Bruk armaturdata for rommets geometri, overflaterefleksjon og vedlikehold.
 
-Kontroller [romplanen](../room-layout-planner/) for skygger og arbeidsområder. Resultatet utelater dagslys og garanterer ikke et minstenivå i hvert punkt. For kritiske oppgaver, bruk lysplanlegging eller målinger på arbeidsflaten.
+Resultatet utelater dagslys og garanterer ikke et minstenivå i hvert punkt. For kritiske oppgaver, bruk lysplanlegging eller målinger på arbeidsflaten.

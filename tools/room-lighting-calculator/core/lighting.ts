@@ -18,7 +18,8 @@ export const example: Inputs = {
   factor: "60",
   count: "7",
 }
-const D = Decimal.clone({ precision: 80 })
+// Two 20-digit inputs divided by two tiny fractions can require 82 count digits.
+const D = Decimal.clone({ precision: 128 })
 const squareFoot = new D("0.09290304")
 export function calculate(input: Inputs, lang: string) {
   const errors: Partial<Record<Field, "positive" | "percent" | "integer">> = {}
@@ -29,7 +30,9 @@ export function calculate(input: Inputs, lang: string) {
       .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
     if (!raw) return
     const parsed =
-      raw.length <= 20 && !/[eE]/.test(raw) ? parseDecimalText(raw, lang) : null
+      raw.length <= (key === "count" ? 96 : 20) && !/[eE]/.test(raw)
+        ? parseDecimalText(raw, lang)
+        : null
     const n = parsed?.kind === "valid" ? new D(parsed.value) : null
     if (
       n &&

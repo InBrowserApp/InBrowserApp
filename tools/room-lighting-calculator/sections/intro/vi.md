@@ -14,4 +14,4 @@ Lumen (lm) đo quang thông phát ra. Lux (lx) và foot-candle (fc) đo ánh sá
 
 Ví dụ dùng 60% chỉ để minh họa. Để ước tính tốt hơn, nhân hệ số sử dụng với hệ số suy giảm ánh sáng. Chẳng hạn hệ số sử dụng 75% và ánh sáng còn 80% sau tổn thất cho `0,75 × 0,80 = 0,60`. Dùng dữ liệu bộ đèn phù hợp với hình học phòng, độ phản xạ bề mặt và điều kiện bảo trì.
 
-Kiểm tra [bố trí phòng](../room-layout-planner/) để xem bóng và khu vực làm việc. Kết quả không bao gồm ánh sáng ban ngày và không đảm bảo độ rọi tối thiểu tại mọi điểm. Với công việc quan trọng, hãy dùng thiết kế chiếu sáng hoặc đo tại mặt làm việc.
+Kết quả không bao gồm ánh sáng ban ngày và không đảm bảo độ rọi tối thiểu tại mọi điểm. Với công việc quan trọng, hãy dùng thiết kế chiếu sáng hoặc đo tại mặt làm việc.

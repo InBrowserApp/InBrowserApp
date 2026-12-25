@@ -14,4 +14,4 @@ Stel bruikbaar licht in op 100% voor een ideale omzetting. Deel lumen door vierk
 
 Het voorbeeld gebruikt 60% ter illustratie. Vermenigvuldig voor een betere schatting de benuttingsfactor met de lichtverliesfactor. Bijvoorbeeld: 75% benutting en 80% resterend licht geeft `0,75 × 0,80 = 0,60`. Gebruik armatuurgegevens voor de geometrie, reflectie en onderhoudsomstandigheden van de ruimte.
 
-Controleer de [kamerindeling](../room-layout-planner/) op schaduw en werkplekken. Het resultaat sluit daglicht uit en garandeert geen minimum op elk punt. Gebruik voor kritieke taken een lichtplan of metingen op het werkvlak.
+Het resultaat sluit daglicht uit en garandeert geen minimum op elk punt. Gebruik voor kritieke taken een lichtplan of metingen op het werkvlak.

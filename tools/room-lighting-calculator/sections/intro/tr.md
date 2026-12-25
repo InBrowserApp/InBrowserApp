@@ -14,4 +14,4 @@ Lümen (lm) yayılan ışık akısını ölçer. Lüks (lx) ve foot-candle (fc) 
 
 Örnekte açıklama için %60 kullanılır. Daha iyi tahmin için kullanım katsayısını ışık kaybı faktörüyle çarpın. Örneğin %75 kullanım ve kayıplardan sonra kalan %80 ışık `0,75 × 0,80 = 0,60` verir. Oda geometrisine, yüzey yansıtmasına ve bakım koşullarına uygun armatür verilerini kullanın.
 
-Gölgeler ve çalışma alanları için [oda yerleşimini](../room-layout-planner/) kontrol edin. Sonuç gün ışığını içermez ve her noktada minimum aydınlanmayı garanti etmez. Kritik işler için aydınlatma tasarımı veya çalışma yüzeyinde ölçüm kullanın.
+Sonuç gün ışığını içermez ve her noktada minimum aydınlanmayı garanti etmez. Kritik işler için aydınlatma tasarımı veya çalışma yüzeyinde ölçüm kullanın.

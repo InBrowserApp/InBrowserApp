@@ -14,4 +14,4 @@ Dla idealnego przeliczenia ustaw światło użyteczne na 100%. Podziel lumeny pr
 
 Przykład używa 60% dla ilustracji. Aby uzyskać lepsze oszacowanie, pomnóż współczynnik wykorzystania przez współczynnik zachowania światła. Na przykład 75% wykorzystania i 80% światła po stratach daje `0,75 × 0,80 = 0,60`. Użyj danych oprawy dla geometrii pomieszczenia, odbicia powierzchni i warunków konserwacji.
 
-Sprawdź [układ pokoju](../room-layout-planner/) pod kątem cieni i miejsc pracy. Wynik nie uwzględnia światła dziennego ani nie gwarantuje minimum w każdym punkcie. Dla krytycznych zadań skorzystaj z projektu oświetlenia lub pomiarów na powierzchni roboczej.
+Wynik nie uwzględnia światła dziennego ani nie gwarantuje minimum w każdym punkcie. Dla krytycznych zadań skorzystaj z projektu oświetlenia lub pomiarów na powierzchni roboczej.

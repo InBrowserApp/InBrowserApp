@@ -14,4 +14,4 @@ För ideal omräkning anger du nyttigt ljus som 100 %. Dela lumen med kvadratmet
 
 Exemplet använder 60 % som illustration. För en bättre uppskattning multiplicerar du utnyttjningsfaktorn med ljusförlustfaktorn. Till exempel ger 75 % utnyttjande och 80 % kvarvarande ljus `0,75 × 0,80 = 0,60`. Använd armaturdata för rummets geometri, ytornas reflektans och underhållsförhållanden.
 
-Kontrollera [rumsplanen](../room-layout-planner/) för skuggor och arbetsytor. Resultatet utesluter dagsljus och garanterar inte en miniminivå i varje punkt. För kritiska uppgifter, använd ljusplanering eller mätningar på arbetsytan.
+Resultatet utesluter dagsljus och garanterar inte en miniminivå i varje punkt. För kritiska uppgifter, använd ljusplanering eller mätningar på arbetsytan.

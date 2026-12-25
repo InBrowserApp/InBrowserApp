@@ -14,4 +14,4 @@ Für eine ideale Umrechnung setze Nutzlicht auf 100 %. Teile Lumen durch Quadrat
 
 Das Beispiel verwendet 60 % zur Veranschaulichung. Für eine bessere Schätzung multipliziere Nutzungsgrad und Lichtverlustfaktor. Beispielsweise ergeben 75 % Nutzungsgrad und 80 % verbleibendes Licht `0,75 × 0,80 = 0,60`. Verwende Leuchtendaten für Raumgeometrie, Reflexionsgrad und Wartungsbedingungen.
 
-Prüfe die [Raumaufteilung](../room-layout-planner/) auf Schatten und Arbeitsbereiche. Das Ergebnis schließt Tageslicht aus und garantiert keinen Mindestwert an jedem Punkt. Für kritische Aufgaben nutze eine Lichtplanung oder Messungen auf der Arbeitsfläche.
+Das Ergebnis schließt Tageslicht aus und garantiert keinen Mindestwert an jedem Punkt. Für kritische Aufgaben nutze eine Lichtplanung oder Messungen auf der Arbeitsfläche.

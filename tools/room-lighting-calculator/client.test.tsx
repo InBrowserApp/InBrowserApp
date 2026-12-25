@@ -48,6 +48,24 @@ test("preserves exact fixture boundaries when mixing area and illuminance units"
     "0.00002 lm"
   )
 })
+test("accepts the full calculated count when checking extreme inputs", () => {
+  const large = "9".repeat(20)
+  const small = "." + "0".repeat(18) + "1"
+  const values = {
+    area: large,
+    target: large,
+    targetUnit: "fc",
+    lumens: small,
+    factor: small,
+  } as const
+  const count = run(values).result?.countInput
+  expect(count).toBe(
+    String((BigInt(large) ** 2n * 10n ** 48n + 9290303n) / 9290304n)
+  )
+  expect(run({ ...values, mode: "check", count }).result?.countInput).toBe(
+    count
+  )
+})
 test("validates only visible fields, including whole counts and usable shares", () => {
   expect(run({ count: "bad" })).toEqual(run())
   expect(
@@ -91,6 +109,13 @@ test("carries the whole count into the illuminance check and copies the assumpti
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("Average foot-candles · 45 fc")
   )
+  click(m.size)
+  click(m.check)
+  screen.getByDisplayValue("3")
+  click(m.size)
+  change(m.target, "60")
+  click(m.check)
+  screen.getByDisplayValue("4")
   change(m.count, "0")
   expect(screen.getByRole("alert").textContent).toBe(m.integer)
   expect(screen.queryByRole("status")).toBeNull()

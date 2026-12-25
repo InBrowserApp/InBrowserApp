@@ -40,6 +40,9 @@ export default function RoomLightingCalculator({
     factor: "%",
   }
   const empty = fields.every((key) => !input[key].trim())
+  function update(key: Field | "areaUnit" | "targetUnit", value: string) {
+    set({ ...input, count: sizing ? "" : input.count, [key]: value })
+  }
   function field(key: Field) {
     const error = errors[key]
     const selector =
@@ -65,10 +68,7 @@ export default function RoomLightingCalculator({
             className="h-11 min-w-0 tabular-nums md:text-base"
             value={input[key]}
             onChange={(e) =>
-              set({
-                ...input,
-                [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-              })
+              update(key, e.target.value.replace(/\p{Bidi_Control}/gu, ""))
             }
             aria-invalid={!!error}
             aria-describedby={description || undefined}
@@ -90,7 +90,7 @@ export default function RoomLightingCalculator({
               aria-label={m[selector]}
               className={select + " w-20 shrink-0"}
               value={input[selector]}
-              onChange={(e) => set({ ...input, [selector]: e.target.value })}
+              onChange={(e) => update(selector, e.target.value)}
             >
               {(key === "area" ? ["m²", "ft²"] : ["lx", "fc"]).map((unit) => (
                 <option key={unit}>{unit}</option>
@@ -190,10 +190,7 @@ export default function RoomLightingCalculator({
                   set({
                     ...input,
                     mode,
-                    count:
-                      mode === "check"
-                        ? (result?.countInput ?? "")
-                        : input.count,
+                    count: input.count || result?.countInput || "",
                   })
               }}
             >
