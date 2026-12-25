@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "מחולל רשימת קבצים",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "פיצול וחיבור קבצים",
     slug: "file-splitter-joiner",

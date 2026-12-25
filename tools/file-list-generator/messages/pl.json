@@ -1,0 +1,19 @@
+{
+  "folder": "Wybierz folder",
+  "files": "Wybierz pliki",
+  "hint": "Foldery obejmują podfoldery. Zawartość plików pozostaje na Twoim urządzeniu.",
+  "empty": "Nie znaleziono plików. Wybierz folder z plikami lub pojedyncze pliki.",
+  "clear": "Wyczyść",
+  "count": "Pliki: {count}",
+  "namesOnly": "Tylko nazwy plików",
+  "copy": "Kopiuj listę",
+  "copied": "Skopiowano listę",
+  "failed": "Nie udało się skopiować. Zaznacz listę i skopiuj ją ręcznie lub pobierz plik TXT.",
+  "text": "Zapisz TXT",
+  "csv": "Eksportuj CSV",
+  "list": "Lista plików",
+  "path": "Ścieżka względna",
+  "name": "Nazwa pliku",
+  "bytes": "Rozmiar (bajty)",
+  "modified": "Ostatnia modyfikacja (UTC)"
+}

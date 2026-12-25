@@ -1,0 +1,19 @@
+{
+  "folder": "Map kiezen",
+  "files": "Bestanden kiezen",
+  "hint": "Mappen bevatten ook submappen. De inhoud van bestanden blijft op je apparaat.",
+  "empty": "Geen bestanden gevonden. Kies een map met bestanden of selecteer afzonderlijke bestanden.",
+  "clear": "Wissen",
+  "count": "Bestanden: {count}",
+  "namesOnly": "Alleen bestandsnamen",
+  "copy": "Lijst kopiëren",
+  "copied": "Lijst gekopieerd",
+  "failed": "Kopiëren mislukt. Selecteer en kopieer de lijst handmatig of download het TXT-bestand.",
+  "text": "TXT opslaan",
+  "csv": "CSV exporteren",
+  "list": "Bestandslijst",
+  "path": "Relatief pad",
+  "name": "Bestandsnaam",
+  "bytes": "Grootte (bytes)",
+  "modified": "Laatst gewijzigd (UTC)"
+}

@@ -1,0 +1,19 @@
+{
+  "folder": "Choose folder",
+  "files": "Choose files",
+  "hint": "Folders include subfolders. File contents stay on your device.",
+  "empty": "No files found. Choose a folder with files or select individual files.",
+  "clear": "Clear",
+  "count": "Files: {count}",
+  "namesOnly": "Filenames only",
+  "copy": "Copy list",
+  "copied": "List copied",
+  "failed": "Couldn’t copy. Select the list and copy it manually or download the TXT file.",
+  "text": "Save TXT",
+  "csv": "Export CSV",
+  "list": "File list",
+  "path": "Relative path",
+  "name": "Filename",
+  "bytes": "Size (bytes)",
+  "modified": "Last modified (UTC)"
+}

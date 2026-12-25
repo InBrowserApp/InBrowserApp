@@ -44042,6 +44042,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "file-list-generator",
+    category: "document",
+    icon: "list-tree",
+    tags: [
+      "folder",
+      "directory",
+      "file list",
+      "filenames",
+      "paths",
+      "inventory",
+      "csv",
+      "excel",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ قائمة الملفات",
+        description:
+          "اعرض ملفات مجلد ومجلداته الفرعية. انسخ أسماء الملفات أو المسارات النسبية، أو احفظ قائمة نصية، أو صدّر الأحجام وتواريخ التعديل إلى CSV لاستخدامها في Excel.",
+      },
+      de: {
+        name: "Dateilisten-Generator",
+        description:
+          "Dateien in einem Ordner und seinen Unterordnern auflisten. Dateinamen oder relative Pfade kopieren, eine Textliste speichern oder Größen und Änderungsdaten als CSV für Excel exportieren.",
+      },
+      en: {
+        name: "File List Generator",
+        description:
+          "List files in a folder and its subfolders. Copy filenames or relative paths, save a text list, or export sizes and modification dates to CSV for Excel.",
+      },
+      es: {
+        name: "Generador de listas de archivos",
+        description:
+          "Lista los archivos de una carpeta y sus subcarpetas. Copia nombres o rutas relativas, guarda una lista de texto o exporta tamaños y fechas de modificación a CSV para Excel.",
+      },
+      fr: {
+        name: "Générateur de liste de fichiers",
+        description:
+          "Listez les fichiers d’un dossier et de ses sous-dossiers. Copiez les noms ou les chemins relatifs, enregistrez une liste texte ou exportez les tailles et dates de modification en CSV pour Excel.",
+      },
+      he: {
+        name: "מחולל רשימת קבצים",
+        description:
+          "יצירת רשימה של קבצים בתיקייה ובתיקיות המשנה שלה. אפשר להעתיק שמות קבצים או נתיבים יחסיים, לשמור רשימת טקסט או לייצא גדלים ותאריכי שינוי ל־CSV עבור Excel.",
+      },
+      hi: {
+        name: "फ़ाइल सूची जनरेटर",
+        description:
+          "किसी फ़ोल्डर और उसके सबफ़ोल्डर की फ़ाइलों की सूची बनाएँ। फ़ाइल नाम या सापेक्ष पाथ कॉपी करें, टेक्स्ट सूची सेव करें या आकार और संशोधन तारीखें Excel के लिए CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Pembuat Daftar File",
+        description:
+          "Buat daftar file dalam folder dan subfoldernya. Salin nama file atau jalur relatif, simpan daftar teks, atau ekspor ukuran dan tanggal perubahan ke CSV untuk Excel.",
+      },
+      it: {
+        name: "Generatore di elenchi di file",
+        description:
+          "Elenca i file in una cartella e nelle sue sottocartelle. Copia nomi o percorsi relativi, salva un elenco di testo oppure esporta dimensioni e date di modifica in CSV per Excel.",
+      },
+      ja: {
+        name: "ファイル一覧生成",
+        description:
+          "フォルダーとそのサブフォルダー内のファイルを一覧にします。ファイル名や相対パスをコピーし、テキストで保存したり、サイズと更新日時を Excel 用の CSV に出力したりできます。",
+      },
+      ko: {
+        name: "파일 목록 생성기",
+        description:
+          "폴더와 하위 폴더의 파일을 나열합니다. 파일 이름이나 상대 경로를 복사하고 텍스트 목록으로 저장하거나, 크기와 수정 날짜를 Excel용 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Penjana Senarai Fail",
+        description:
+          "Senaraikan fail dalam folder dan subfoldernya. Salin nama fail atau laluan relatif, simpan senarai teks, atau eksport saiz dan tarikh pengubahsuaian ke CSV untuk Excel.",
+      },
+      nl: {
+        name: "Bestandslijst maken",
+        description:
+          "Maak een lijst van bestanden in een map en de submappen. Kopieer bestandsnamen of relatieve paden, sla een tekstlijst op of exporteer groottes en wijzigingsdatums als CSV voor Excel.",
+      },
+      no: {
+        name: "Lag filliste",
+        description:
+          "List opp filer i en mappe og undermappene. Kopier filnavn eller relative filstier, lagre en tekstliste eller eksporter størrelser og endringsdatoer til CSV for Excel.",
+      },
+      pl: {
+        name: "Generator listy plików",
+        description:
+          "Utwórz listę plików w folderze i jego podfolderach. Skopiuj nazwy lub ścieżki względne, zapisz listę tekstową albo wyeksportuj rozmiary i daty modyfikacji do pliku CSV dla programu Excel.",
+      },
+      pt: {
+        name: "Gerador de lista de arquivos",
+        description:
+          "Liste os arquivos de uma pasta e suas subpastas. Copie nomes ou caminhos relativos, salve uma lista de texto ou exporte tamanhos e datas de modificação em CSV para o Excel.",
+      },
+      ru: {
+        name: "Генератор списка файлов",
+        description:
+          "Получите список файлов в папке и её подпапках. Скопируйте имена или относительные пути, сохраните текстовый список либо экспортируйте размеры и даты изменения в CSV для Excel.",
+      },
+      sv: {
+        name: "Skapa fillista",
+        description:
+          "Lista filer i en mapp och dess undermappar. Kopiera filnamn eller relativa sökvägar, spara en textlista eller exportera storlekar och ändringsdatum till CSV för Excel.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการไฟล์",
+        description:
+          "แสดงรายการไฟล์ในโฟลเดอร์และโฟลเดอร์ย่อย คัดลอกชื่อไฟล์หรือพาธสัมพัทธ์ บันทึกรายการข้อความ หรือส่งออกขนาดและวันที่แก้ไขเป็น CSV สำหรับ Excel",
+      },
+      tr: {
+        name: "Dosya Listesi Oluşturucu",
+        description:
+          "Bir klasördeki ve alt klasörlerindeki dosyaları listeleyin. Dosya adlarını veya göreli yolları kopyalayın, metin listesi kaydedin ya da boyutları ve değiştirilme tarihlerini Excel için CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình tạo danh sách tệp",
+        description:
+          "Liệt kê tệp trong thư mục và các thư mục con. Sao chép tên tệp hoặc đường dẫn tương đối, lưu danh sách văn bản, hoặc xuất kích thước và ngày sửa đổi sang CSV cho Excel.",
+      },
+      "zh-CN": {
+        name: "文件列表生成器",
+        description:
+          "列出文件夹及其子文件夹中的文件。复制文件名或相对路径、保存文本列表，或导出文件大小和修改日期为 CSV 供 Excel 使用。",
+      },
+      "zh-TW": {
+        name: "檔案清單產生器",
+        description:
+          "列出資料夾及其子資料夾中的檔案。複製檔名或相對路徑、儲存文字清單，或將大小和修改日期匯出為 CSV 供 Excel 使用。",
+      },
+    },
+    relatedTools: ["folder-compare", "batch-file-renamer", "csv-editor"],
+  },
+  {
     slug: "file-splitter-joiner",
     category: "developer",
     icon: "split",
@@ -192358,6 +192491,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "sha512-hash-text-or-file",
       "md5-hash-text-or-file",
     ],
+  },
+  "file-list-generator": {
+    slug: "file-list-generator",
+    category: "document",
+    icon: "list-tree",
+    tags: [
+      "folder",
+      "directory",
+      "file list",
+      "filenames",
+      "paths",
+      "inventory",
+      "csv",
+      "excel",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ قائمة الملفات",
+        description:
+          "اعرض ملفات مجلد ومجلداته الفرعية. انسخ أسماء الملفات أو المسارات النسبية، أو احفظ قائمة نصية، أو صدّر الأحجام وتواريخ التعديل إلى CSV لاستخدامها في Excel.",
+      },
+      de: {
+        name: "Dateilisten-Generator",
+        description:
+          "Dateien in einem Ordner und seinen Unterordnern auflisten. Dateinamen oder relative Pfade kopieren, eine Textliste speichern oder Größen und Änderungsdaten als CSV für Excel exportieren.",
+      },
+      en: {
+        name: "File List Generator",
+        description:
+          "List files in a folder and its subfolders. Copy filenames or relative paths, save a text list, or export sizes and modification dates to CSV for Excel.",
+      },
+      es: {
+        name: "Generador de listas de archivos",
+        description:
+          "Lista los archivos de una carpeta y sus subcarpetas. Copia nombres o rutas relativas, guarda una lista de texto o exporta tamaños y fechas de modificación a CSV para Excel.",
+      },
+      fr: {
+        name: "Générateur de liste de fichiers",
+        description:
+          "Listez les fichiers d’un dossier et de ses sous-dossiers. Copiez les noms ou les chemins relatifs, enregistrez une liste texte ou exportez les tailles et dates de modification en CSV pour Excel.",
+      },
+      he: {
+        name: "מחולל רשימת קבצים",
+        description:
+          "יצירת רשימה של קבצים בתיקייה ובתיקיות המשנה שלה. אפשר להעתיק שמות קבצים או נתיבים יחסיים, לשמור רשימת טקסט או לייצא גדלים ותאריכי שינוי ל־CSV עבור Excel.",
+      },
+      hi: {
+        name: "फ़ाइल सूची जनरेटर",
+        description:
+          "किसी फ़ोल्डर और उसके सबफ़ोल्डर की फ़ाइलों की सूची बनाएँ। फ़ाइल नाम या सापेक्ष पाथ कॉपी करें, टेक्स्ट सूची सेव करें या आकार और संशोधन तारीखें Excel के लिए CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Pembuat Daftar File",
+        description:
+          "Buat daftar file dalam folder dan subfoldernya. Salin nama file atau jalur relatif, simpan daftar teks, atau ekspor ukuran dan tanggal perubahan ke CSV untuk Excel.",
+      },
+      it: {
+        name: "Generatore di elenchi di file",
+        description:
+          "Elenca i file in una cartella e nelle sue sottocartelle. Copia nomi o percorsi relativi, salva un elenco di testo oppure esporta dimensioni e date di modifica in CSV per Excel.",
+      },
+      ja: {
+        name: "ファイル一覧生成",
+        description:
+          "フォルダーとそのサブフォルダー内のファイルを一覧にします。ファイル名や相対パスをコピーし、テキストで保存したり、サイズと更新日時を Excel 用の CSV に出力したりできます。",
+      },
+      ko: {
+        name: "파일 목록 생성기",
+        description:
+          "폴더와 하위 폴더의 파일을 나열합니다. 파일 이름이나 상대 경로를 복사하고 텍스트 목록으로 저장하거나, 크기와 수정 날짜를 Excel용 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Penjana Senarai Fail",
+        description:
+          "Senaraikan fail dalam folder dan subfoldernya. Salin nama fail atau laluan relatif, simpan senarai teks, atau eksport saiz dan tarikh pengubahsuaian ke CSV untuk Excel.",
+      },
+      nl: {
+        name: "Bestandslijst maken",
+        description:
+          "Maak een lijst van bestanden in een map en de submappen. Kopieer bestandsnamen of relatieve paden, sla een tekstlijst op of exporteer groottes en wijzigingsdatums als CSV voor Excel.",
+      },
+      no: {
+        name: "Lag filliste",
+        description:
+          "List opp filer i en mappe og undermappene. Kopier filnavn eller relative filstier, lagre en tekstliste eller eksporter størrelser og endringsdatoer til CSV for Excel.",
+      },
+      pl: {
+        name: "Generator listy plików",
+        description:
+          "Utwórz listę plików w folderze i jego podfolderach. Skopiuj nazwy lub ścieżki względne, zapisz listę tekstową albo wyeksportuj rozmiary i daty modyfikacji do pliku CSV dla programu Excel.",
+      },
+      pt: {
+        name: "Gerador de lista de arquivos",
+        description:
+          "Liste os arquivos de uma pasta e suas subpastas. Copie nomes ou caminhos relativos, salve uma lista de texto ou exporte tamanhos e datas de modificação em CSV para o Excel.",
+      },
+      ru: {
+        name: "Генератор списка файлов",
+        description:
+          "Получите список файлов в папке и её подпапках. Скопируйте имена или относительные пути, сохраните текстовый список либо экспортируйте размеры и даты изменения в CSV для Excel.",
+      },
+      sv: {
+        name: "Skapa fillista",
+        description:
+          "Lista filer i en mapp och dess undermappar. Kopiera filnamn eller relativa sökvägar, spara en textlista eller exportera storlekar och ändringsdatum till CSV för Excel.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการไฟล์",
+        description:
+          "แสดงรายการไฟล์ในโฟลเดอร์และโฟลเดอร์ย่อย คัดลอกชื่อไฟล์หรือพาธสัมพัทธ์ บันทึกรายการข้อความ หรือส่งออกขนาดและวันที่แก้ไขเป็น CSV สำหรับ Excel",
+      },
+      tr: {
+        name: "Dosya Listesi Oluşturucu",
+        description:
+          "Bir klasördeki ve alt klasörlerindeki dosyaları listeleyin. Dosya adlarını veya göreli yolları kopyalayın, metin listesi kaydedin ya da boyutları ve değiştirilme tarihlerini Excel için CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình tạo danh sách tệp",
+        description:
+          "Liệt kê tệp trong thư mục và các thư mục con. Sao chép tên tệp hoặc đường dẫn tương đối, lưu danh sách văn bản, hoặc xuất kích thước và ngày sửa đổi sang CSV cho Excel.",
+      },
+      "zh-CN": {
+        name: "文件列表生成器",
+        description:
+          "列出文件夹及其子文件夹中的文件。复制文件名或相对路径、保存文本列表，或导出文件大小和修改日期为 CSV 供 Excel 使用。",
+      },
+      "zh-TW": {
+        name: "檔案清單產生器",
+        description:
+          "列出資料夾及其子資料夾中的檔案。複製檔名或相對路徑、儲存文字清單，或將大小和修改日期匯出為 CSV 供 Excel 使用。",
+      },
+    },
+    relatedTools: ["folder-compare", "batch-file-renamer", "csv-editor"],
   },
   "file-splitter-joiner": {
     slug: "file-splitter-joiner",

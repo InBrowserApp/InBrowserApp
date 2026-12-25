@@ -30362,6 +30362,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "file-list-generator",
+    language: "ar",
+  },
+  {
+    slug: "file-list-generator",
+    language: "de",
+  },
+  {
+    slug: "file-list-generator",
+    language: "en",
+  },
+  {
+    slug: "file-list-generator",
+    language: "es",
+  },
+  {
+    slug: "file-list-generator",
+    language: "fr",
+  },
+  {
+    slug: "file-list-generator",
+    language: "he",
+  },
+  {
+    slug: "file-list-generator",
+    language: "hi",
+  },
+  {
+    slug: "file-list-generator",
+    language: "id",
+  },
+  {
+    slug: "file-list-generator",
+    language: "it",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ja",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ko",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ms",
+  },
+  {
+    slug: "file-list-generator",
+    language: "nl",
+  },
+  {
+    slug: "file-list-generator",
+    language: "no",
+  },
+  {
+    slug: "file-list-generator",
+    language: "pl",
+  },
+  {
+    slug: "file-list-generator",
+    language: "pt",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ru",
+  },
+  {
+    slug: "file-list-generator",
+    language: "sv",
+  },
+  {
+    slug: "file-list-generator",
+    language: "th",
+  },
+  {
+    slug: "file-list-generator",
+    language: "tr",
+  },
+  {
+    slug: "file-list-generator",
+    language: "vi",
+  },
+  {
+    slug: "file-list-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "file-list-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "file-splitter-joiner",
     language: "ar",
   },

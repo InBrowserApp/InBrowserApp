@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de liste de fichiers",
+  "description": "Listez les fichiers d’un dossier et de ses sous-dossiers. Copiez les noms ou les chemins relatifs, enregistrez une liste texte ou exportez les tailles et dates de modification en CSV pour Excel."
+}

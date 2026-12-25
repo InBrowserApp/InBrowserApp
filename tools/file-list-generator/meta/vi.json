@@ -1,0 +1,4 @@
+{
+  "name": "Trình tạo danh sách tệp",
+  "description": "Liệt kê tệp trong thư mục và các thư mục con. Sao chép tên tệp hoặc đường dẫn tương đối, lưu danh sách văn bản, hoặc xuất kích thước và ngày sửa đổi sang CSV cho Excel."
+}

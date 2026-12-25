@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Lag filliste",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Del og sett sammen filer",
     slug: "file-splitter-joiner",

@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Dosya Listesi Oluşturucu",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Dosya Bölücü ve Birleştirici",
     slug: "file-splitter-joiner",

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di elenchi di file",
+  "description": "Elenca i file in una cartella e nelle sue sottocartelle. Copia nomi o percorsi relativi, salva un elenco di testo oppure esporta dimensioni e date di modifica in CSV per Excel."
+}

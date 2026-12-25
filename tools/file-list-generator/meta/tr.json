@@ -1,0 +1,4 @@
+{
+  "name": "Dosya Listesi Oluşturucu",
+  "description": "Bir klasördeki ve alt klasörlerindeki dosyaları listeleyin. Dosya adlarını veya göreli yolları kopyalayın, metin listesi kaydedin ya da boyutları ve değiştirilme tarihlerini Excel için CSV olarak dışa aktarın."
+}

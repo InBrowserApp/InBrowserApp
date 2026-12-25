@@ -1,0 +1,19 @@
+{
+  "folder": "Välj mapp",
+  "files": "Välj filer",
+  "hint": "Mappar inkluderar undermappar. Filernas innehåll stannar på din enhet.",
+  "empty": "Inga filer hittades. Välj en mapp med filer eller välj enskilda filer.",
+  "clear": "Rensa",
+  "count": "Filer: {count}",
+  "namesOnly": "Endast filnamn",
+  "copy": "Kopiera lista",
+  "copied": "Listan kopierad",
+  "failed": "Det gick inte att kopiera. Markera och kopiera listan manuellt eller ladda ner TXT-filen.",
+  "text": "Spara TXT",
+  "csv": "Exportera CSV",
+  "list": "Fillista",
+  "path": "Relativ sökväg",
+  "name": "Filnamn",
+  "bytes": "Storlek (byte)",
+  "modified": "Senast ändrad (UTC)"
+}
