@@ -1,0 +1,4 @@
+{
+  "name": "DC Gerilim Düşümü Hesaplama",
+  "description": "Bakır veya alüminyum kabloda gerilim düşümünü volt ve yüzde olarak hesaplayın. Yük uçlarındaki gerilimi ve kablodaki güç kaybını görün. Tek yönlü kablo uzunluğunu girin. İletken kesitini mm² veya AWG cinsinden belirtin."
+}

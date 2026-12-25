@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna spänningsfall vid likström",
+  "description": "Beräkna spänningsfallet i volt och procent, spänningen vid lasten och effektförlusten i en koppar- eller aluminiumkabel. Ange kabellängden enkel väg och ledarstorleken i mm² eller AWG."
+}

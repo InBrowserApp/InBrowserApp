@@ -1303,6 +1303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "Kalkulator spadku napięcia DC",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "Sprawdzanie pakietu DCP",
     slug: "dcp-package-checker",

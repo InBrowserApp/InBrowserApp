@@ -1303,6 +1303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณแรงดันตกในวงจรไฟฟ้ากระแสตรง (DC)",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "เครื่องมือตรวจสอบ DCP",
     slug: "dcp-package-checker",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de queda de tensão em corrente contínua",
+  "description": "Estime a queda de tensão em volts e em porcentagem, a tensão na carga e a potência perdida em cabos de cobre ou alumínio. Informe o comprimento de ida e a bitola do condutor em mm² ou AWG."
+}

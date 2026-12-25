@@ -34811,6 +34811,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["rc-rlc-bode-plot"],
   },
   {
+    slug: "dc-voltage-drop-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "DC voltage drop calculator",
+      "cable loss",
+      "wire resistance",
+      "AWG",
+      "copper wire",
+      "aluminum",
+      "12V",
+      "voltage at load",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة هبوط الجهد في دوائر التيار المستمر",
+        description:
+          "قدّر هبوط الجهد بالفولت وبالنسبة المئوية، والجهد عند الحمل، والقدرة المفقودة في أسلاك النحاس أو الألومنيوم. أدخل طول الكابل في اتجاه واحد ومقاس السلك بوحدة ⁦mm²⁩ أو بمقياس ⁦AWG⁩.",
+      },
+      de: {
+        name: "Spannungsabfall bei Gleichstrom berechnen",
+        description:
+          "Schätze den Spannungsabfall in Volt und Prozent, die Spannung am Verbraucher und die Verlustleistung in Kupfer- oder Aluminiumleitungen. Gib die einfache Leitungslänge und den Leiterquerschnitt in mm² oder AWG an.",
+      },
+      en: {
+        name: "DC Voltage Drop Calculator",
+        description:
+          "Estimate voltage drop in volts and percent, voltage at the load and power lost in copper or aluminum wire. Enter one-way length and wire size in mm² or AWG.",
+      },
+      es: {
+        name: "Calculadora de caída de tensión en corriente continua",
+        description:
+          "Estima la caída de tensión en voltios y en porcentaje, la tensión en la carga y la potencia perdida en cables de cobre o aluminio. Introduce la longitud de ida y la sección en mm² o el calibre AWG.",
+      },
+      fr: {
+        name: "Calculateur de chute de tension en courant continu",
+        description:
+          "Estimez la chute de tension en volts et en pourcentage, la tension aux bornes de la charge et la puissance perdue dans un câble en cuivre ou en aluminium. Indiquez la longueur aller et la section en mm² ou le calibre AWG.",
+      },
+      he: {
+        name: "מחשבון מפל מתח בזרם ישר (DC)",
+        description:
+          "חשבו את מפל המתח בוולטים ובאחוזים, את המתח על העומס ואת הפסדי ההספק בכבל נחושת או אלומיניום. הזינו את אורך הכבל בכיוון אחד ואת שטח חתך המוליך ב־⁦mm²⁩ או את מידתו לפי ⁦AWG⁩.",
+      },
+      hi: {
+        name: "DC वोल्टेज ड्रॉप कैलकुलेटर",
+        description:
+          "ताँबे या एल्युमिनियम के तार में वोल्टेज ड्रॉप का अनुमान वोल्ट और प्रतिशत में लगाएँ। लोड पर वोल्टेज और तार में शक्ति की हानि जानें। केबल की एक तरफ़ की लंबाई और तार का आकार mm² या AWG में दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Jatuh Tegangan DC",
+        description:
+          "Hitung penurunan tegangan dalam volt dan persen, tegangan pada beban, serta rugi daya pada kabel tembaga atau aluminium. Masukkan panjang kabel satu arah dan ukuran penghantar dalam mm² atau AWG.",
+      },
+      it: {
+        name: "Calcolo della caduta di tensione in corrente continua",
+        description:
+          "Stima la caduta di tensione in volt e in percentuale, la tensione ai capi del carico e la potenza dissipata nei cavi di rame o alluminio. Inserisci la lunghezza di sola andata e la sezione in mm² o AWG.",
+      },
+      ja: {
+        name: "直流電圧降下計算機",
+        description:
+          "銅線やアルミ線の電圧降下（V）と電圧降下率（%）、負荷端電圧、配線の電力損失を計算します。ケーブルの長さは片道分、導体の太さは断面積（mm²）またはAWGで指定します。",
+      },
+      ko: {
+        name: "직류(DC) 전압 강하 계산기",
+        description:
+          "구리선이나 알루미늄선의 편도 길이와 도체 규격(mm² 또는 AWG)을 입력하세요. 전압 강하(V), 전압 강하율(%), 부하 단자 전압, 전선의 전력 손실을 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Susut Voltan DC",
+        description:
+          "Anggarkan susut voltan dalam volt dan peratus, voltan pada beban serta kehilangan kuasa dalam wayar tembaga atau aluminium. Masukkan panjang kabel sehala dan saiz wayar dalam mm² atau AWG.",
+      },
+      nl: {
+        name: "Spanningsval berekenen bij gelijkstroom (DC)",
+        description:
+          "Schat de spanningsval in volt en procenten, de spanning bij de verbruiker en het vermogensverlies in een koperen of aluminium kabel. Vul de lengte van de heenleiding en de aderdoorsnede in mm² of AWG in.",
+      },
+      no: {
+        name: "Spenningsfallskalkulator for likestrøm",
+        description:
+          "Beregn spenningsfall i volt og prosent, spenning ved belastningen og effekttap i kobber- eller aluminiumskabel. Oppgi kabellengden én vei og lederdimensjonen i mm² eller AWG.",
+      },
+      pl: {
+        name: "Kalkulator spadku napięcia DC",
+        description:
+          "Oblicz spadek napięcia w woltach i procentach, napięcie na odbiorniku oraz straty mocy w przewodach miedzianych lub aluminiowych. Podaj długość kabla w jedną stronę i przekrój żyły w mm² lub jej rozmiar w skali AWG.",
+      },
+      pt: {
+        name: "Calculadora de queda de tensão em corrente contínua",
+        description:
+          "Estime a queda de tensão em volts e em porcentagem, a tensão na carga e a potência perdida em cabos de cobre ou alumínio. Informe o comprimento de ida e a bitola do condutor em mm² ou AWG.",
+      },
+      ru: {
+        name: "Калькулятор падения напряжения в цепи постоянного тока",
+        description:
+          "Рассчитайте падение напряжения в вольтах и процентах, напряжение на нагрузке и потери мощности в медном или алюминиевом кабеле. Укажите длину в одну сторону и сечение жилы в мм² или калибр AWG.",
+      },
+      sv: {
+        name: "Beräkna spänningsfall vid likström",
+        description:
+          "Beräkna spänningsfallet i volt och procent, spänningen vid lasten och effektförlusten i en koppar- eller aluminiumkabel. Ange kabellängden enkel väg och ledarstorleken i mm² eller AWG.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงดันตกในวงจรไฟฟ้ากระแสตรง (DC)",
+        description:
+          "คำนวณแรงดันตกเป็นโวลต์และเปอร์เซ็นต์ แรงดันที่โหลด และกำลังไฟฟ้าที่สูญเสียในสายทองแดงหรืออะลูมิเนียม โดยกรอกความยาวสายขาเดียวและขนาดตัวนำเป็น mm² หรือ AWG",
+      },
+      tr: {
+        name: "DC Gerilim Düşümü Hesaplama",
+        description:
+          "Bakır veya alüminyum kabloda gerilim düşümünü volt ve yüzde olarak hesaplayın. Yük uçlarındaki gerilimi ve kablodaki güç kaybını görün. Tek yönlü kablo uzunluğunu girin. İletken kesitini mm² veya AWG cinsinden belirtin.",
+      },
+      vi: {
+        name: "Máy tính sụt áp DC",
+        description:
+          "Ước tính độ sụt áp theo vôn và phần trăm, điện áp tại tải và công suất hao phí trên dây đồng hoặc nhôm. Nhập chiều dài từ nguồn đến tải và cỡ dây theo mm² hoặc AWG.",
+      },
+      "zh-CN": {
+        name: "直流电压降计算器",
+        description:
+          "估算铜线或铝线的电压降（V）、压降百分比、负载端电压和线路功率损耗。电缆长度只需输入单程距离，导体规格可用截面积（mm²）或美国线规（AWG）表示。",
+      },
+      "zh-TW": {
+        name: "直流電壓降計算機",
+        description:
+          "輸入電纜單程長度，指定導體截面積（mm²）或美國線規（AWG）號數，即可估算銅線或鋁線的電壓降（伏特與百分比）、負載端電壓和線路功率損耗。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "watts-to-amps-calculator",
+      "battery-runtime-calculator",
+    ],
+  },
+  {
     slug: "dcp-package-checker",
     category: "video",
     icon: "file-check",
@@ -193061,6 +193199,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["analog-circuits"],
     relatedTools: ["rc-rlc-bode-plot"],
+  },
+  "dc-voltage-drop-calculator": {
+    slug: "dc-voltage-drop-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "DC voltage drop calculator",
+      "cable loss",
+      "wire resistance",
+      "AWG",
+      "copper wire",
+      "aluminum",
+      "12V",
+      "voltage at load",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة هبوط الجهد في دوائر التيار المستمر",
+        description:
+          "قدّر هبوط الجهد بالفولت وبالنسبة المئوية، والجهد عند الحمل، والقدرة المفقودة في أسلاك النحاس أو الألومنيوم. أدخل طول الكابل في اتجاه واحد ومقاس السلك بوحدة ⁦mm²⁩ أو بمقياس ⁦AWG⁩.",
+      },
+      de: {
+        name: "Spannungsabfall bei Gleichstrom berechnen",
+        description:
+          "Schätze den Spannungsabfall in Volt und Prozent, die Spannung am Verbraucher und die Verlustleistung in Kupfer- oder Aluminiumleitungen. Gib die einfache Leitungslänge und den Leiterquerschnitt in mm² oder AWG an.",
+      },
+      en: {
+        name: "DC Voltage Drop Calculator",
+        description:
+          "Estimate voltage drop in volts and percent, voltage at the load and power lost in copper or aluminum wire. Enter one-way length and wire size in mm² or AWG.",
+      },
+      es: {
+        name: "Calculadora de caída de tensión en corriente continua",
+        description:
+          "Estima la caída de tensión en voltios y en porcentaje, la tensión en la carga y la potencia perdida en cables de cobre o aluminio. Introduce la longitud de ida y la sección en mm² o el calibre AWG.",
+      },
+      fr: {
+        name: "Calculateur de chute de tension en courant continu",
+        description:
+          "Estimez la chute de tension en volts et en pourcentage, la tension aux bornes de la charge et la puissance perdue dans un câble en cuivre ou en aluminium. Indiquez la longueur aller et la section en mm² ou le calibre AWG.",
+      },
+      he: {
+        name: "מחשבון מפל מתח בזרם ישר (DC)",
+        description:
+          "חשבו את מפל המתח בוולטים ובאחוזים, את המתח על העומס ואת הפסדי ההספק בכבל נחושת או אלומיניום. הזינו את אורך הכבל בכיוון אחד ואת שטח חתך המוליך ב־⁦mm²⁩ או את מידתו לפי ⁦AWG⁩.",
+      },
+      hi: {
+        name: "DC वोल्टेज ड्रॉप कैलकुलेटर",
+        description:
+          "ताँबे या एल्युमिनियम के तार में वोल्टेज ड्रॉप का अनुमान वोल्ट और प्रतिशत में लगाएँ। लोड पर वोल्टेज और तार में शक्ति की हानि जानें। केबल की एक तरफ़ की लंबाई और तार का आकार mm² या AWG में दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Jatuh Tegangan DC",
+        description:
+          "Hitung penurunan tegangan dalam volt dan persen, tegangan pada beban, serta rugi daya pada kabel tembaga atau aluminium. Masukkan panjang kabel satu arah dan ukuran penghantar dalam mm² atau AWG.",
+      },
+      it: {
+        name: "Calcolo della caduta di tensione in corrente continua",
+        description:
+          "Stima la caduta di tensione in volt e in percentuale, la tensione ai capi del carico e la potenza dissipata nei cavi di rame o alluminio. Inserisci la lunghezza di sola andata e la sezione in mm² o AWG.",
+      },
+      ja: {
+        name: "直流電圧降下計算機",
+        description:
+          "銅線やアルミ線の電圧降下（V）と電圧降下率（%）、負荷端電圧、配線の電力損失を計算します。ケーブルの長さは片道分、導体の太さは断面積（mm²）またはAWGで指定します。",
+      },
+      ko: {
+        name: "직류(DC) 전압 강하 계산기",
+        description:
+          "구리선이나 알루미늄선의 편도 길이와 도체 규격(mm² 또는 AWG)을 입력하세요. 전압 강하(V), 전압 강하율(%), 부하 단자 전압, 전선의 전력 손실을 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Susut Voltan DC",
+        description:
+          "Anggarkan susut voltan dalam volt dan peratus, voltan pada beban serta kehilangan kuasa dalam wayar tembaga atau aluminium. Masukkan panjang kabel sehala dan saiz wayar dalam mm² atau AWG.",
+      },
+      nl: {
+        name: "Spanningsval berekenen bij gelijkstroom (DC)",
+        description:
+          "Schat de spanningsval in volt en procenten, de spanning bij de verbruiker en het vermogensverlies in een koperen of aluminium kabel. Vul de lengte van de heenleiding en de aderdoorsnede in mm² of AWG in.",
+      },
+      no: {
+        name: "Spenningsfallskalkulator for likestrøm",
+        description:
+          "Beregn spenningsfall i volt og prosent, spenning ved belastningen og effekttap i kobber- eller aluminiumskabel. Oppgi kabellengden én vei og lederdimensjonen i mm² eller AWG.",
+      },
+      pl: {
+        name: "Kalkulator spadku napięcia DC",
+        description:
+          "Oblicz spadek napięcia w woltach i procentach, napięcie na odbiorniku oraz straty mocy w przewodach miedzianych lub aluminiowych. Podaj długość kabla w jedną stronę i przekrój żyły w mm² lub jej rozmiar w skali AWG.",
+      },
+      pt: {
+        name: "Calculadora de queda de tensão em corrente contínua",
+        description:
+          "Estime a queda de tensão em volts e em porcentagem, a tensão na carga e a potência perdida em cabos de cobre ou alumínio. Informe o comprimento de ida e a bitola do condutor em mm² ou AWG.",
+      },
+      ru: {
+        name: "Калькулятор падения напряжения в цепи постоянного тока",
+        description:
+          "Рассчитайте падение напряжения в вольтах и процентах, напряжение на нагрузке и потери мощности в медном или алюминиевом кабеле. Укажите длину в одну сторону и сечение жилы в мм² или калибр AWG.",
+      },
+      sv: {
+        name: "Beräkna spänningsfall vid likström",
+        description:
+          "Beräkna spänningsfallet i volt och procent, spänningen vid lasten och effektförlusten i en koppar- eller aluminiumkabel. Ange kabellängden enkel väg och ledarstorleken i mm² eller AWG.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงดันตกในวงจรไฟฟ้ากระแสตรง (DC)",
+        description:
+          "คำนวณแรงดันตกเป็นโวลต์และเปอร์เซ็นต์ แรงดันที่โหลด และกำลังไฟฟ้าที่สูญเสียในสายทองแดงหรืออะลูมิเนียม โดยกรอกความยาวสายขาเดียวและขนาดตัวนำเป็น mm² หรือ AWG",
+      },
+      tr: {
+        name: "DC Gerilim Düşümü Hesaplama",
+        description:
+          "Bakır veya alüminyum kabloda gerilim düşümünü volt ve yüzde olarak hesaplayın. Yük uçlarındaki gerilimi ve kablodaki güç kaybını görün. Tek yönlü kablo uzunluğunu girin. İletken kesitini mm² veya AWG cinsinden belirtin.",
+      },
+      vi: {
+        name: "Máy tính sụt áp DC",
+        description:
+          "Ước tính độ sụt áp theo vôn và phần trăm, điện áp tại tải và công suất hao phí trên dây đồng hoặc nhôm. Nhập chiều dài từ nguồn đến tải và cỡ dây theo mm² hoặc AWG.",
+      },
+      "zh-CN": {
+        name: "直流电压降计算器",
+        description:
+          "估算铜线或铝线的电压降（V）、压降百分比、负载端电压和线路功率损耗。电缆长度只需输入单程距离，导体规格可用截面积（mm²）或美国线规（AWG）表示。",
+      },
+      "zh-TW": {
+        name: "直流電壓降計算機",
+        description:
+          "輸入電纜單程長度，指定導體截面積（mm²）或美國線規（AWG）號數，即可估算銅線或鋁線的電壓降（伏特與百分比）、負載端電壓和線路功率損耗。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "watts-to-amps-calculator",
+      "battery-runtime-calculator",
+    ],
   },
   "dcp-package-checker": {
     slug: "dcp-package-checker",

@@ -1,0 +1,4 @@
+{
+  "name": "DC Voltage Drop Calculator",
+  "description": "Estimate voltage drop in volts and percent, voltage at the load and power lost in copper or aluminum wire. Enter one-way length and wire size in mm² or AWG."
+}

@@ -1303,6 +1303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "직류(DC) 전압 강하 계산기",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "DCP 검사기",
     slug: "dcp-package-checker",

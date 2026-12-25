@@ -1303,6 +1303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "直流電圧降下計算機",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "DCP チェッカー",
     slug: "dcp-package-checker",

@@ -1303,6 +1303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "DC Gerilim Düşümü Hesaplama",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "DCP Paket Denetleyicisi",
     slug: "dcp-package-checker",

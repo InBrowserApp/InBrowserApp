@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della caduta di tensione in corrente continua",
+  "description": "Stima la caduta di tensione in volt e in percentuale, la tensione ai capi del carico e la potenza dissipata nei cavi di rame o alluminio. Inserisci la lunghezza di sola andata e la sezione in mm² o AWG."
+}

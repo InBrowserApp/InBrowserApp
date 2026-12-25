@@ -267,6 +267,7 @@
     "@tool/date-age-calculator": "workspace:*",
     "@tool/day-of-year-calculator": "workspace:*",
     "@tool/dc-circuit-lab": "workspace:*",
+    "@tool/dc-voltage-drop-calculator": "workspace:*",
     "@tool/dcp-package-checker": "workspace:*",
     "@tool/dds-ktx2-viewer": "workspace:*",
     "@tool/dead-pixel-test": "workspace:*",

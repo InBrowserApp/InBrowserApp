@@ -23922,6 +23922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dc-voltage-drop-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "de",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "en",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "es",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "he",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "id",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "it",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "no",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "th",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dc-voltage-drop-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dcp-package-checker",
     language: "ar",
   },

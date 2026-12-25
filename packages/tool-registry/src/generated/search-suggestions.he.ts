@@ -1303,6 +1303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "science",
+    name: "מחשבון מפל מתח בזרם ישר (DC)",
+    slug: "dc-voltage-drop-calculator",
+  },
+  {
     category: "video",
     name: "בדיקת חבילות DCP",
     slug: "dcp-package-checker",
