@@ -39,9 +39,9 @@ export default function CupsToGramsConverter({
   const cups = source === "cups" ? text : value
   const grams = source === "grams" ? text : value
   const empty = !text.trim()
-  const [editing, setEditing] = useState(false)
+  const [editing, setEditing] = useState<Unit>()
   const incomplete =
-    editing && /^\p{Nd}+(?:\s+\p{Nd}*)?[/／⁄∕]?$/u.test(text.trim())
+    editing === source && /^\p{Nd}+(?:\s+\p{Nd}*)?[/／⁄∕]?$/u.test(text.trim())
   const invalid = rejected && !incomplete
   const isolate = (amount: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + amount + "\u2069" : amount
@@ -100,10 +100,10 @@ export default function CupsToGramsConverter({
                 aria-describedby={id + "hint"}
                 autoComplete="off"
                 onFocus={(e) => {
-                  setEditing(true)
+                  setEditing(unit)
                   e.currentTarget.select()
                 }}
-                onBlur={() => setEditing(false)}
+                onBlur={() => setEditing(undefined)}
                 onChange={(e) =>
                   setInput({ source: unit, text: e.target.value })
                 }

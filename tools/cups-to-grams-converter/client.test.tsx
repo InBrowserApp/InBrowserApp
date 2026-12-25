@@ -79,5 +79,6 @@ test("waits for the denominator before reporting an incomplete fraction", () => 
   fireEvent.change(cups, { target: { value: "1 1/" } })
   expect(screen.queryByRole("alert")).toBeNull()
   fireEvent.blur(cups)
+  fireEvent.focus(screen.getByLabelText(m.grams))
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
 })
