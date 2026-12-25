@@ -203,6 +203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "finance",
+    name: "حاسبة العائد السنوي الفعلي",
+    slug: "apy-calculator",
+  },
+  {
     category: "developer",
     name: "عارض الأرشيفات",
     slug: "archive-viewer",

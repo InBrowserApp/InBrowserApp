@@ -203,6 +203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator efektywnej rocznej stopy zwrotu",
+    slug: "apy-calculator",
+  },
+  {
     category: "developer",
     name: "Przeglądarka archiwów",
     slug: "archive-viewer",

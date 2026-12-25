@@ -1,0 +1,20 @@
+{
+  "known": "Welchen Zinssatz kennen Sie?",
+  "nominal": "Nominaler Jahreszins",
+  "yield": "Effektive Jahresrendite (APY)",
+  "frequency": "Zinsgutschrift",
+  "annual": "Jährlich",
+  "semiannual": "Halbjährlich",
+  "quarterly": "Vierteljährlich",
+  "monthly": "Monatlich",
+  "weekly": "Wöchentlich",
+  "daily": "Täglich",
+  "hint": "Geben Sie für 5 % den Wert 5 ein. Die Zinsen bleiben ein ganzes Jahr auf dem Konto.",
+  "invalid": "Geben Sie einen Jahreszins zwischen 0 % und 100 % ein.",
+  "empty": "Geben Sie einen Zinssatz ein, um die Zinsintervalle zu vergleichen.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Tabelle kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,20 @@
+{
+  "known": "Hvilken rente kjenner du?",
+  "nominal": "Nominell årlig rente",
+  "yield": "Effektiv årlig avkastning (APY)",
+  "frequency": "Rentekapitalisering",
+  "annual": "Årlig",
+  "semiannual": "Halvårlig",
+  "quarterly": "Kvartalsvis",
+  "monthly": "Månedlig",
+  "weekly": "Ukentlig",
+  "daily": "Daglig",
+  "hint": "Skriv inn 5 for 5 %. Rentene blir stående på kontoen i et helt år.",
+  "invalid": "Skriv inn en årlig rente mellom 0 % og 100 %.",
+  "empty": "Skriv inn en rente for å sammenligne kapitaliseringsintervaller.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier tabell",
+  "copied": "Kopiert",
+  "failed": "Kopiering feilet"
+}

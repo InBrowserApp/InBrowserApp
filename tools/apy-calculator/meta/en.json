@@ -1,0 +1,4 @@
+{
+  "name": "APY Calculator",
+  "description": "Convert a nominal annual interest rate to annual percentage yield (APY) or back. Compare effective rates for daily, monthly and other compounding frequencies."
+}

@@ -3682,6 +3682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "apy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "apy-calculator",
+    language: "de",
+  },
+  {
+    slug: "apy-calculator",
+    language: "en",
+  },
+  {
+    slug: "apy-calculator",
+    language: "es",
+  },
+  {
+    slug: "apy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "apy-calculator",
+    language: "he",
+  },
+  {
+    slug: "apy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "apy-calculator",
+    language: "id",
+  },
+  {
+    slug: "apy-calculator",
+    language: "it",
+  },
+  {
+    slug: "apy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "apy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "apy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "apy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "apy-calculator",
+    language: "no",
+  },
+  {
+    slug: "apy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "apy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "apy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "apy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "apy-calculator",
+    language: "th",
+  },
+  {
+    slug: "apy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "apy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "apy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "apy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "archive-viewer",
     language: "ar",
   },

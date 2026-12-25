@@ -1,0 +1,20 @@
+{
+  "known": "Which rate do you know?",
+  "nominal": "Nominal annual rate",
+  "yield": "Annual percentage yield (APY)",
+  "frequency": "Compounding",
+  "annual": "Annually",
+  "semiannual": "Twice a year",
+  "quarterly": "Quarterly",
+  "monthly": "Monthly",
+  "weekly": "Weekly",
+  "daily": "Daily",
+  "hint": "Enter 5 for 5%. Interest stays in the account for a full year.",
+  "invalid": "Enter an annual rate from 0% to 100%.",
+  "empty": "Enter a rate to compare compounding frequencies.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy table",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,20 @@
+{
+  "known": "Hangi oranı biliyorsunuz?",
+  "nominal": "Nominal yıllık faiz oranı",
+  "yield": "Yıllık bileşik getiri (APY)",
+  "frequency": "Faiz işletme sıklığı",
+  "annual": "Yıllık",
+  "semiannual": "Altı ayda bir",
+  "quarterly": "Üç ayda bir",
+  "monthly": "Aylık",
+  "weekly": "Haftalık",
+  "daily": "Günlük",
+  "hint": "%5 için 5 girin. Faiz bir yıl boyunca hesapta kalır.",
+  "invalid": "%0 ile %100 arasında bir yıllık oran girin.",
+  "empty": "Faiz işletme sıklıklarını karşılaştırmak için bir oran girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Tabloyu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}
