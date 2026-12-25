@@ -114,7 +114,11 @@ export default function BarbellPlateCalculator({
                   aria-invalid={!!error}
                   aria-describedby={error ? id + "error" : undefined}
                   value={setup[key]}
-                  onChange={(e) => update({ [key]: e.target.value })}
+                  onChange={(e) =>
+                    update({
+                      [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                    })
+                  }
                 />
               </div>
             )
@@ -149,9 +153,9 @@ export default function BarbellPlateCalculator({
                   aria-pressed={active}
                   onClick={() =>
                     update({
-                      plates: sizes[unit].filter((n) =>
-                        n === size ? !active : setup.plates.includes(n)
-                      ),
+                      plates: active
+                        ? setup.plates.filter((n) => n !== size)
+                        : [...setup.plates, size],
                     })
                   }
                 >

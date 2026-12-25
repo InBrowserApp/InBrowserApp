@@ -62,3 +62,9 @@ test("keeps separate equipment selections and resets only the active set", () =>
   click(m.reset)
   expect(screen.getByText("41.25 kg")).toBeDefined()
 })
+test("clears pasted direction controls from the bar weight", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const input = screen.getByLabelText(/Bar weight/) as HTMLInputElement
+  fireEvent.change(input, { target: { value: "\u202e20" } })
+  expect(input.value).toBe("20")
+})
