@@ -4523,6 +4523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณค่าคงตัวเวลา RC",
+    slug: "rc-time-constant-calculator",
+  },
+  {
     category: "games",
     name: "แบบทดสอบเวลาตอบสนอง",
     slug: "reaction-time-test",

@@ -1,0 +1,4 @@
+{
+  "name": "RC-Zeitkonstante berechnen",
+  "description": "Berechne RC-Zeitkonstante und Lade- oder Entladezeit eines Kondensators. Zeige Spannungskurve und Schwellenzeit."
+}

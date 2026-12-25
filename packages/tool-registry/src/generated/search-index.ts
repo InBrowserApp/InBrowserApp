@@ -117394,6 +117394,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rc-time-constant-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "chart-spline",
+    tags: [
+      "RC time constant",
+      "capacitor charging time",
+      "capacitor discharge",
+      "capacitor voltage",
+      "resistance",
+      "capacitance",
+      "RC circuit",
+      "exponential decay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ثابت الزمن RC",
+        description:
+          "احسب ثابت الزمن RC ووقت شحن المكثف أو تفريغه، واعرض منحنى الجهد والوقت للوصول إلى عتبة.",
+      },
+      de: {
+        name: "RC-Zeitkonstante berechnen",
+        description:
+          "Berechne RC-Zeitkonstante und Lade- oder Entladezeit eines Kondensators. Zeige Spannungskurve und Schwellenzeit.",
+      },
+      en: {
+        name: "RC Time Constant Calculator",
+        description:
+          "Calculate RC time constant and capacitor charging or discharging time. Plot the voltage curve, check voltage at a given time and find when it reaches a threshold.",
+      },
+      es: {
+        name: "Calculadora de constante de tiempo RC",
+        description:
+          "Calcula la constante de tiempo RC y el tiempo de carga o descarga del condensador. Grafica el voltaje y encuentra cuándo alcanza un umbral.",
+      },
+      fr: {
+        name: "Calculatrice de constante de temps RC",
+        description:
+          "Calculez la constante de temps RC et la durée de charge ou décharge d’un condensateur. Tracez la tension et trouvez le temps pour atteindre un seuil.",
+      },
+      he: {
+        name: "מחשבון קבוע זמן RC",
+        description:
+          "חשבו קבוע זמן RC וזמן טעינה או פריקה של קבל. צפו בעקומת המתח ובזמן להגעה לסף.",
+      },
+      hi: {
+        name: "RC समय नियतांक कैलकुलेटर",
+        description:
+          "RC समय नियतांक और संधारित्र आवेशन या निर्वहन समय निकालें। वोल्टेज वक्र और सीमा तक समय देखें।",
+      },
+      id: {
+        name: "Kalkulator Konstanta Waktu RC",
+        description:
+          "Hitung konstanta waktu RC dan waktu pengisian atau pengosongan kapasitor. Lihat kurva tegangan dan waktu menuju ambang.",
+      },
+      it: {
+        name: "Calcolatrice costante di tempo RC",
+        description:
+          "Calcola la costante di tempo RC e il tempo di carica o scarica del condensatore. Visualizza la curva di tensione e il tempo per raggiungere una soglia.",
+      },
+      ja: {
+        name: "RC時定数計算機",
+        description:
+          "RC時定数とコンデンサーの充放電時間を計算。電圧曲線、指定時刻の電圧、しきい値に達する時間を確認できます。",
+      },
+      ko: {
+        name: "RC 시정수 계산기",
+        description:
+          "RC 시정수와 커패시터 충전 또는 방전 시간을 계산합니다. 전압 곡선, 지정 시간의 전압과 임계 전압 도달 시간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pemalar Masa RC",
+        description:
+          "Kira pemalar masa RC dan masa pengecasan atau penyahcasan kapasitor. Lihat lengkung voltan dan masa ke ambang.",
+      },
+      nl: {
+        name: "RC-tijdconstante berekenen",
+        description:
+          "Bereken RC-tijdconstante en laad- of ontlaadtijd van een condensator. Bekijk spanningscurve en drempeltijd.",
+      },
+      no: {
+        name: "RC-tidskonstantkalkulator",
+        description:
+          "Beregn RC-tidskonstant og lade- eller utladningstid for en kondensator. Se spenningskurve og terskeltid.",
+      },
+      pl: {
+        name: "Kalkulator stałej czasowej RC",
+        description:
+          "Oblicz stałą czasową RC oraz czas ładowania lub rozładowania kondensatora. Zobacz krzywą napięcia i czas do progu.",
+      },
+      pt: {
+        name: "Calculadora de constante de tempo RC",
+        description:
+          "Calcule a constante de tempo RC e o tempo de carga ou descarga do capacitor. Veja a curva de tensão e quando ela atinge um limite.",
+      },
+      ru: {
+        name: "Калькулятор постоянной времени RC",
+        description:
+          "Рассчитайте постоянную времени RC и время заряда или разряда конденсатора. Посмотрите кривую напряжения и время до порога.",
+      },
+      sv: {
+        name: "RC-tidskonstantkalkylator",
+        description:
+          "Beräkna RC-tidskonstant och laddnings- eller urladdningstid för en kondensator. Se spänningskurva och tröskeltid.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าคงตัวเวลา RC",
+        description:
+          "คำนวณค่าคงตัวเวลา RC และเวลาชาร์จหรือคายประจุตัวเก็บประจุ ดูกราฟแรงดัน ตรวจแรงดัน ณ เวลาที่กำหนดและเวลาถึงค่าเกณฑ์",
+      },
+      tr: {
+        name: "RC Zaman Sabiti Hesaplayıcı",
+        description:
+          "RC zaman sabitini ve kondansatörün şarj veya deşarj süresini hesaplayın. Gerilim eğrisini ve eşik değerine ulaşma zamanını görün.",
+      },
+      vi: {
+        name: "Máy tính hằng số thời gian RC",
+        description:
+          "Tính hằng số thời gian RC và thời gian nạp hoặc xả tụ điện. Xem đường cong điện áp, điện áp tại thời điểm đã cho và thời gian đạt ngưỡng.",
+      },
+      "zh-CN": {
+        name: "RC 时间常数计算器",
+        description:
+          "计算 RC 时间常数和电容器充放电时间，绘制电压曲线、查看指定时间的电压并求达到阈值的时间。",
+      },
+      "zh-TW": {
+        name: "RC 時間常數計算機",
+        description:
+          "計算 RC 時間常數和電容器充放電時間，繪製電壓曲線、查看指定時間的電壓並求達到閾值的時間。",
+      },
+    },
+  },
+  {
     slug: "reaction-time-test",
     category: "games",
     icon: "zap",

@@ -1,0 +1,4 @@
+{
+  "name": "RC Time Constant Calculator",
+  "description": "Calculate RC time constant and capacitor charging or discharging time. Plot the voltage curve, check voltage at a given time and find when it reaches a threshold."
+}

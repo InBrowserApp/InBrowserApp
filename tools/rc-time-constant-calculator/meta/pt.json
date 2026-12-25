@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de constante de tempo RC",
+  "description": "Calcule a constante de tempo RC e o tempo de carga ou descarga do capacitor. Veja a curva de tensão e quando ela atinge um limite."
+}
