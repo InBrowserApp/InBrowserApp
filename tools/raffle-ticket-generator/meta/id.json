@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Kupon Undian",
+  "description": "Buat kupon undian dengan nomor yang sama pada bagian peserta dan potongan untuk panitia. Atur judul, detail acara, dan nomor awal, lalu cetak enam kupon per lembar A4 atau US Letter atau simpan sebagai PDF."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di biglietti per lotterie",
+  "description": "Crea biglietti per la lotteria con matrice staccabile. Il numero compare su entrambe le parti. Personalizza titolo, dettagli e numero iniziale. Stampa sei biglietti per foglio A4 o US Letter oppure salva in PDF."
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Título do bilhete",
+  "defaultTitle": "Sorteio de prêmios",
+  "details": "Detalhes do evento (opcional)",
+  "example": "Sábado · 15h · Salão comunitário",
+  "start": "Número inicial",
+  "count": "Quantidade de bilhetes",
+  "paper": "Tamanho do papel",
+  "preview": "Primeiro bilhete",
+  "name": "Nome",
+  "contact": "Contato",
+  "range": "Numeração dos bilhetes",
+  "sheets": "Folhas",
+  "print": "Imprimir ou salvar em PDF",
+  "hint": "Imprima em escala de 100%, sem cabeçalhos nem rodapés. Recorte pelas linhas contínuas e destaque os canhotos pelas linhas tracejadas.",
+  "required": "Informe o título do bilhete.",
+  "long": "Encurte o texto desta linha para que caiba no bilhete.",
+  "startError": "Use de 1 a 8 dígitos. Os zeros à esquerda serão mantidos.",
+  "countError": "Informe um número inteiro de 1 a 300."
+}

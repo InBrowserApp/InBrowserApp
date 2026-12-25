@@ -1,0 +1,20 @@
+{
+  "title": "Judul kupon",
+  "defaultTitle": "Undian Berhadiah",
+  "details": "Detail acara (opsional)",
+  "example": "Sabtu · 3 sore · Balai Warga",
+  "start": "Nomor awal",
+  "count": "Jumlah kupon",
+  "paper": "Ukuran kertas",
+  "preview": "Kupon pertama",
+  "name": "Nama",
+  "contact": "Kontak",
+  "range": "Nomor kupon",
+  "sheets": "Jumlah lembar",
+  "print": "Cetak atau simpan PDF",
+  "hint": "Cetak dengan skala 100% tanpa header atau footer. Gunting sepanjang garis utuh dan sobek bagian untuk panitia di sepanjang garis putus-putus.",
+  "required": "Masukkan judul kupon.",
+  "long": "Persingkat baris ini agar muat di kupon.",
+  "startError": "Gunakan 1 hingga 8 digit. Angka nol di awal tetap dipertahankan.",
+  "countError": "Masukkan bilangan bulat dari 1 hingga 300."
+}

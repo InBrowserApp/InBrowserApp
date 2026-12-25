@@ -228,6 +228,7 @@ export {
   SunMoon,
   Text,
   TextWrap,
+  Ticket,
   Timer,
   Trash2,
   TriangleAlert,

@@ -1,0 +1,20 @@
+{
+  "title": "Bilet başlığı",
+  "defaultTitle": "Ödüllü Çekiliş",
+  "details": "Etkinlik bilgileri (isteğe bağlı)",
+  "example": "Cumartesi · 15.00 · Kültür Merkezi",
+  "start": "İlk bilet numarası",
+  "count": "Bilet sayısı",
+  "paper": "Kâğıt boyutu",
+  "preview": "İlk bilet",
+  "name": "Ad soyad",
+  "contact": "İletişim",
+  "range": "Bilet numaraları",
+  "sheets": "Sayfa sayısı",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "hint": "Üst ve alt bilgileri kapatıp %100 ölçekte yazdırın. Düz çizgilerden kesin ve kuponları kesik çizgilerden ayırın.",
+  "required": "Bir bilet başlığı girin.",
+  "long": "Bilete sığması için bu satırı kısaltın.",
+  "startError": "1 ila 8 basamaklı bir sayı girin. Baştaki sıfırlar korunur.",
+  "countError": "1 ile 300 arasında bir tam sayı girin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de boletos para rifas",
+  "description": "Crea boletos de rifa con un talón desprendible que lleva el mismo número. Personaliza el título, los detalles y el número inicial. Imprime seis boletos por hoja A4 o carta, o guárdalos en PDF."
+}

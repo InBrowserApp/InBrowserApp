@@ -1,0 +1,20 @@
+{
+  "title": "Rubrik på lotten",
+  "defaultTitle": "Prisutlottning",
+  "details": "Om evenemanget (valfritt)",
+  "example": "Lördag · kl. 15 · Bygdegården",
+  "start": "Första lottnumret",
+  "count": "Antal lotter",
+  "paper": "Pappersformat",
+  "preview": "Första lotten",
+  "name": "Namn",
+  "contact": "Kontakt",
+  "range": "Lottnummer",
+  "sheets": "Antal ark",
+  "print": "Skriv ut eller spara som PDF",
+  "hint": "Skriv ut i 100 % skala utan sidhuvud och sidfot. Klipp längs de heldragna linjerna och riv av talongerna längs de streckade linjerna.",
+  "required": "Ange en rubrik för lotten.",
+  "long": "Korta ner raden så att den får plats på lotten.",
+  "startError": "Använd 1 till 8 siffror. Inledande nollor behålls.",
+  "countError": "Ange ett heltal mellan 1 och 300."
+}

@@ -4273,6 +4273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "लकी ड्रॉ टिकट जनरेटर",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "रैंडम निर्देशांक जनरेटर",
     slug: "random-coordinate-generator",

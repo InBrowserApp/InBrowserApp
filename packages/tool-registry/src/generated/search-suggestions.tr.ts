@@ -4273,6 +4273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "Çekiliş Bileti Oluşturucu",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "Rastgele Koordinat Oluşturucu",
     slug: "random-coordinate-generator",

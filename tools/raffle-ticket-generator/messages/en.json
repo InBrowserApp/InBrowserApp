@@ -1,0 +1,20 @@
+{
+  "title": "Ticket title",
+  "defaultTitle": "Prize Draw",
+  "details": "Event details (optional)",
+  "example": "Saturday · 3 pm · Community Hall",
+  "start": "First number",
+  "count": "Tickets",
+  "paper": "Paper size",
+  "preview": "First ticket",
+  "name": "Name",
+  "contact": "Contact",
+  "range": "Ticket numbers",
+  "sheets": "Sheets",
+  "print": "Print or save PDF",
+  "hint": "Print at 100% scale without headers or footers. Cut along the solid lines and separate the stubs at the dashed lines.",
+  "required": "Enter a ticket title.",
+  "long": "Shorten this line to fit the ticket.",
+  "startError": "Use 1 to 8 digits. Leading zeros are kept.",
+  "countError": "Enter a whole number from 1 to 300."
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Titel auf dem Los",
+  "defaultTitle": "Tombola",
+  "details": "Angaben zur Veranstaltung (optional)",
+  "example": "Samstag · 15 Uhr · Bürgerhaus",
+  "start": "Erste Losnummer",
+  "count": "Anzahl der Lose",
+  "paper": "Papierformat",
+  "preview": "Erstes Los",
+  "name": "Name",
+  "contact": "Kontakt",
+  "range": "Losnummern",
+  "sheets": "Blätter",
+  "print": "Drucken oder als PDF speichern",
+  "hint": "Drucke bei 100 % ohne Kopf- und Fußzeilen. Schneide die Lose entlang der durchgezogenen Linien aus und trenne die Abschnitte an den gestrichelten Linien ab.",
+  "required": "Gib einen Titel für das Los ein.",
+  "long": "Kürze die Zeile, damit sie auf das Los passt.",
+  "startError": "Gib 1 bis 8 Ziffern ein. Führende Nullen bleiben erhalten.",
+  "countError": "Gib eine ganze Zahl von 1 bis 300 ein."
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Titolo del biglietto",
+  "defaultTitle": "Estrazione a premi",
+  "details": "Dettagli dell’evento (facoltativi)",
+  "example": "Sabato · Ore 15 · Sala civica",
+  "start": "Numero iniziale",
+  "count": "Biglietti",
+  "paper": "Formato carta",
+  "preview": "Primo biglietto",
+  "name": "Nome",
+  "contact": "Recapito",
+  "range": "Numeri dei biglietti",
+  "sheets": "Fogli",
+  "print": "Stampa o salva in PDF",
+  "hint": "Stampa in scala al 100% senza intestazioni né piè di pagina. Ritaglia lungo le linee continue e stacca le matrici lungo quelle tratteggiate.",
+  "required": "Inserisci un titolo per il biglietto.",
+  "long": "Accorcia questa riga per farla entrare nel biglietto.",
+  "startError": "Usa da 1 a 8 cifre. Gli zeri iniziali vengono mantenuti.",
+  "countError": "Inserisci un numero intero da 1 a 300."
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Título del boleto",
+  "defaultTitle": "Gran rifa",
+  "details": "Detalles del evento (opcional)",
+  "example": "Sábado · 3 p. m. · Centro vecinal",
+  "start": "Número inicial",
+  "count": "Boletos",
+  "paper": "Tamaño del papel",
+  "preview": "Primer boleto",
+  "name": "Nombre",
+  "contact": "Contacto",
+  "range": "Números de los boletos",
+  "sheets": "Hojas",
+  "print": "Imprimir o guardar en PDF",
+  "hint": "Imprime al 100 % sin encabezados ni pies de página. Recorta por las líneas continuas y separa los talones por las líneas discontinuas.",
+  "required": "Escribe un título para el boleto.",
+  "long": "Acorta esta línea para que quepa en el boleto.",
+  "startError": "Usa de 1 a 8 dígitos. Se conservan los ceros iniciales.",
+  "countError": "Introduce un número entero entre 1 y 300."
+}

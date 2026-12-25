@@ -1,0 +1,4 @@
+{
+  "name": "Çekiliş Bileti Oluşturucu",
+  "description": "Numaralı çekiliş biletleri hazırlayın. Her biletin aynı numarayı taşıyan koparılabilir bir kuponu vardır. Başlığı, etkinlik bilgilerini ve başlangıç numarasını belirleyin. A4 veya US Letter boyutunda her sayfaya altı bilet yazdırın ya da PDF olarak kaydedin."
+}

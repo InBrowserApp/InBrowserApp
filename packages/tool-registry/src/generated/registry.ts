@@ -113916,6 +113916,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["current-network-time", "time-zone-converter"],
   },
   {
+    slug: "raffle-ticket-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "ticket",
+    tags: [
+      "raffle ticket generator",
+      "printable raffle tickets",
+      "numbered tickets",
+      "ticket stubs",
+      "prize draw",
+      "sequential numbers",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد تذاكر السحب على الجوائز",
+        description:
+          "أنشئ تذاكر سحب مرقّمة مع قسيمة قابلة للفصل تحمل رقم التذكرة نفسه. خصّص العنوان والتفاصيل ورقم البداية، ثم اطبع ست تذاكر لكل ورقة A4 أو US Letter أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Tombolalose zum Ausdrucken erstellen",
+        description:
+          "Erstelle Tombolalose mit Abrissabschnitt. Beide Teile tragen dieselbe Losnummer. Lege Titel, Details und Startnummer fest. Drucke sechs Lose pro Blatt im Format A4 oder US Letter oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Raffle Ticket Generator",
+        description:
+          "Make numbered raffle tickets with matching tear-off stubs. Customize the title, details and starting number, then print six per A4 or US Letter sheet or save as PDF.",
+      },
+      es: {
+        name: "Generador de boletos para rifas",
+        description:
+          "Crea boletos de rifa con un talón desprendible que lleva el mismo número. Personaliza el título, los detalles y el número inicial. Imprime seis boletos por hoja A4 o carta, o guárdalos en PDF.",
+      },
+      fr: {
+        name: "Générateur de tickets de tombola",
+        description:
+          "Créez des tickets de tombola numérotés avec une souche détachable portant le même numéro. Personnalisez le titre, les détails et le premier numéro, puis imprimez six tickets par feuille A4 ou US Letter ou enregistrez-les en PDF.",
+      },
+      he: {
+        name: "מחולל כרטיסי הגרלה להדפסה",
+        description:
+          "צרו כרטיסי הגרלה ממוספרים עם ספח נתלש הנושא את אותו מספר. בחרו כותרת, פרטי אירוע ומספר התחלתי, והדפיסו שישה כרטיסים בכל דף בגודל A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "लकी ड्रॉ टिकट जनरेटर",
+        description:
+          "लकी ड्रॉ के लिए क्रमांक वाले टिकट बनाएँ। हर टिकट के साथ उसी नंबर की अलग करने योग्य पर्ची मिलेगी। शीर्षक, विवरण और पहला नंबर तय करें। A4 या US Letter के हर पन्ने पर छह टिकट प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Pembuat Kupon Undian",
+        description:
+          "Buat kupon undian dengan nomor yang sama pada bagian peserta dan potongan untuk panitia. Atur judul, detail acara, dan nomor awal, lalu cetak enam kupon per lembar A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di biglietti per lotterie",
+        description:
+          "Crea biglietti per la lotteria con matrice staccabile. Il numero compare su entrambe le parti. Personalizza titolo, dettagli e numero iniziale. Stampa sei biglietti per foglio A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "連番付き抽選券作成ツール",
+        description:
+          "本券と切り離せる半券に同じ番号を入れた抽選券を作成できます。タイトル、イベントの詳細、開始番号を指定し、A4または米国レター用紙に6枚ずつ印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "경품 추첨권 만들기",
+        description:
+          "보관용과 응모용에 같은 번호가 찍힌 경품 추첨권을 만드세요. 제목, 행사 정보, 시작 번호를 입력하고 A4 또는 미국 레터 용지 한 장에 6매씩 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Penjana Tiket Cabutan Bertuah",
+        description:
+          "Jana tiket cabutan bertuah bernombor. Setiap tiket mempunyai keratan boleh koyak dengan nombor yang sama. Tetapkan tajuk, butiran dan nombor pertama, kemudian cetak enam tiket pada setiap helaian A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Lootjes maken en printen",
+        description:
+          "Maak lootjes voor een verloting. Elk afscheurstrookje krijgt hetzelfde nummer als het lootje. Pas de titel, extra informatie en het beginnummer aan. Print zes lootjes per vel (A4 of US Letter) of sla ze op als pdf.",
+      },
+      no: {
+        name: "Lag nummererte lodd til utskrift",
+        description:
+          "Lag lodd med avrivbare kuponger som har samme nummer som loddet. Velg tittel, detaljer og startnummer. Skriv ut seks lodd per ark i A4- eller US Letter-format, eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator losów na loterię fantową",
+        description:
+          "Przygotuj numerowane losy z odrywanymi odcinkami o tych samych numerach. Podaj tytuł, szczegóły wydarzenia i numer początkowy. Drukuj po sześć losów na arkuszu A4 lub US Letter albo zapisz je jako PDF.",
+      },
+      pt: {
+        name: "Gerador de rifas numeradas para imprimir",
+        description:
+          "Crie bilhetes de rifa com canhotos destacáveis de mesmo número. Personalize o título, os detalhes e o número inicial. Imprima seis bilhetes por folha A4 ou Carta dos EUA ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор билетов для розыгрыша призов",
+        description:
+          "Создайте пронумерованные билеты с отрывными корешками. На корешке повторяется номер билета. Укажите заголовок, детали мероприятия и первый номер. Печатайте по шесть билетов на листе A4 или US Letter либо сохраните их в PDF.",
+      },
+      sv: {
+        name: "Skapa numrerade lotter att skriva ut",
+        description:
+          "Skapa lotter med en avrivbar talong som har samma nummer som lotten. Välj rubrik, evenemangsuppgifter och startnummer. Skriv ut sex lotter per ark i A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบัตรจับรางวัล",
+        description:
+          "สร้างบัตรจับรางวัลแบบมีต้นขั้วฉีกได้ พร้อมเลขตรงกันทั้งสองส่วน กำหนดชื่อบัตร รายละเอียด และเลขเริ่มต้น แล้วพิมพ์บนกระดาษ A4 หรือ US Letter แผ่นละ 6 ใบ หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Çekiliş Bileti Oluşturucu",
+        description:
+          "Numaralı çekiliş biletleri hazırlayın. Her biletin aynı numarayı taşıyan koparılabilir bir kuponu vardır. Başlığı, etkinlik bilgilerini ve başlangıç numarasını belirleyin. A4 veya US Letter boyutunda her sayfaya altı bilet yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu bốc thăm trúng thưởng",
+        description:
+          "Tạo phiếu bốc thăm đánh số kèm cuống xé cùng số. Tùy chỉnh tiêu đề, thông tin sự kiện và số bắt đầu, rồi in 6 phiếu mỗi tờ A4 hoặc US Letter hay lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "抽奖券生成器",
+        description:
+          "批量制作带编号的抽奖券，每张都附有可撕下的同号存根。自定义标题、活动信息和起始编号，每张 A4 或美式 Letter 纸可打印 6 张抽奖券，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "抽獎券產生器",
+        description:
+          "製作有流水號的摸彩券，抽獎聯可撕下，編號與兌獎聯相同。自訂標題、活動資訊和起始編號，每張 A4 或美式 Letter 紙可列印 6 張抽獎券，也可另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "random-number-generator",
+      "place-card-maker",
+      "business-card-maker",
+      "bulk-barcode-label-generator",
+    ],
+  },
+  {
     slug: "random-coordinate-generator",
     category: "random",
     icon: "map",
@@ -268301,6 +268441,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["clock-synchronization"],
     relatedTools: ["current-network-time", "time-zone-converter"],
+  },
+  "raffle-ticket-generator": {
+    slug: "raffle-ticket-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "ticket",
+    tags: [
+      "raffle ticket generator",
+      "printable raffle tickets",
+      "numbered tickets",
+      "ticket stubs",
+      "prize draw",
+      "sequential numbers",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد تذاكر السحب على الجوائز",
+        description:
+          "أنشئ تذاكر سحب مرقّمة مع قسيمة قابلة للفصل تحمل رقم التذكرة نفسه. خصّص العنوان والتفاصيل ورقم البداية، ثم اطبع ست تذاكر لكل ورقة A4 أو US Letter أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Tombolalose zum Ausdrucken erstellen",
+        description:
+          "Erstelle Tombolalose mit Abrissabschnitt. Beide Teile tragen dieselbe Losnummer. Lege Titel, Details und Startnummer fest. Drucke sechs Lose pro Blatt im Format A4 oder US Letter oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Raffle Ticket Generator",
+        description:
+          "Make numbered raffle tickets with matching tear-off stubs. Customize the title, details and starting number, then print six per A4 or US Letter sheet or save as PDF.",
+      },
+      es: {
+        name: "Generador de boletos para rifas",
+        description:
+          "Crea boletos de rifa con un talón desprendible que lleva el mismo número. Personaliza el título, los detalles y el número inicial. Imprime seis boletos por hoja A4 o carta, o guárdalos en PDF.",
+      },
+      fr: {
+        name: "Générateur de tickets de tombola",
+        description:
+          "Créez des tickets de tombola numérotés avec une souche détachable portant le même numéro. Personnalisez le titre, les détails et le premier numéro, puis imprimez six tickets par feuille A4 ou US Letter ou enregistrez-les en PDF.",
+      },
+      he: {
+        name: "מחולל כרטיסי הגרלה להדפסה",
+        description:
+          "צרו כרטיסי הגרלה ממוספרים עם ספח נתלש הנושא את אותו מספר. בחרו כותרת, פרטי אירוע ומספר התחלתי, והדפיסו שישה כרטיסים בכל דף בגודל A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "लकी ड्रॉ टिकट जनरेटर",
+        description:
+          "लकी ड्रॉ के लिए क्रमांक वाले टिकट बनाएँ। हर टिकट के साथ उसी नंबर की अलग करने योग्य पर्ची मिलेगी। शीर्षक, विवरण और पहला नंबर तय करें। A4 या US Letter के हर पन्ने पर छह टिकट प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Pembuat Kupon Undian",
+        description:
+          "Buat kupon undian dengan nomor yang sama pada bagian peserta dan potongan untuk panitia. Atur judul, detail acara, dan nomor awal, lalu cetak enam kupon per lembar A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di biglietti per lotterie",
+        description:
+          "Crea biglietti per la lotteria con matrice staccabile. Il numero compare su entrambe le parti. Personalizza titolo, dettagli e numero iniziale. Stampa sei biglietti per foglio A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "連番付き抽選券作成ツール",
+        description:
+          "本券と切り離せる半券に同じ番号を入れた抽選券を作成できます。タイトル、イベントの詳細、開始番号を指定し、A4または米国レター用紙に6枚ずつ印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "경품 추첨권 만들기",
+        description:
+          "보관용과 응모용에 같은 번호가 찍힌 경품 추첨권을 만드세요. 제목, 행사 정보, 시작 번호를 입력하고 A4 또는 미국 레터 용지 한 장에 6매씩 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Penjana Tiket Cabutan Bertuah",
+        description:
+          "Jana tiket cabutan bertuah bernombor. Setiap tiket mempunyai keratan boleh koyak dengan nombor yang sama. Tetapkan tajuk, butiran dan nombor pertama, kemudian cetak enam tiket pada setiap helaian A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Lootjes maken en printen",
+        description:
+          "Maak lootjes voor een verloting. Elk afscheurstrookje krijgt hetzelfde nummer als het lootje. Pas de titel, extra informatie en het beginnummer aan. Print zes lootjes per vel (A4 of US Letter) of sla ze op als pdf.",
+      },
+      no: {
+        name: "Lag nummererte lodd til utskrift",
+        description:
+          "Lag lodd med avrivbare kuponger som har samme nummer som loddet. Velg tittel, detaljer og startnummer. Skriv ut seks lodd per ark i A4- eller US Letter-format, eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator losów na loterię fantową",
+        description:
+          "Przygotuj numerowane losy z odrywanymi odcinkami o tych samych numerach. Podaj tytuł, szczegóły wydarzenia i numer początkowy. Drukuj po sześć losów na arkuszu A4 lub US Letter albo zapisz je jako PDF.",
+      },
+      pt: {
+        name: "Gerador de rifas numeradas para imprimir",
+        description:
+          "Crie bilhetes de rifa com canhotos destacáveis de mesmo número. Personalize o título, os detalhes e o número inicial. Imprima seis bilhetes por folha A4 ou Carta dos EUA ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор билетов для розыгрыша призов",
+        description:
+          "Создайте пронумерованные билеты с отрывными корешками. На корешке повторяется номер билета. Укажите заголовок, детали мероприятия и первый номер. Печатайте по шесть билетов на листе A4 или US Letter либо сохраните их в PDF.",
+      },
+      sv: {
+        name: "Skapa numrerade lotter att skriva ut",
+        description:
+          "Skapa lotter med en avrivbar talong som har samma nummer som lotten. Välj rubrik, evenemangsuppgifter och startnummer. Skriv ut sex lotter per ark i A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบัตรจับรางวัล",
+        description:
+          "สร้างบัตรจับรางวัลแบบมีต้นขั้วฉีกได้ พร้อมเลขตรงกันทั้งสองส่วน กำหนดชื่อบัตร รายละเอียด และเลขเริ่มต้น แล้วพิมพ์บนกระดาษ A4 หรือ US Letter แผ่นละ 6 ใบ หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Çekiliş Bileti Oluşturucu",
+        description:
+          "Numaralı çekiliş biletleri hazırlayın. Her biletin aynı numarayı taşıyan koparılabilir bir kuponu vardır. Başlığı, etkinlik bilgilerini ve başlangıç numarasını belirleyin. A4 veya US Letter boyutunda her sayfaya altı bilet yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu bốc thăm trúng thưởng",
+        description:
+          "Tạo phiếu bốc thăm đánh số kèm cuống xé cùng số. Tùy chỉnh tiêu đề, thông tin sự kiện và số bắt đầu, rồi in 6 phiếu mỗi tờ A4 hoặc US Letter hay lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "抽奖券生成器",
+        description:
+          "批量制作带编号的抽奖券，每张都附有可撕下的同号存根。自定义标题、活动信息和起始编号，每张 A4 或美式 Letter 纸可打印 6 张抽奖券，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "抽獎券產生器",
+        description:
+          "製作有流水號的摸彩券，抽獎聯可撕下，編號與兌獎聯相同。自訂標題、活動資訊和起始編號，每張 A4 或美式 Letter 紙可列印 6 張抽獎券，也可另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "random-number-generator",
+      "place-card-maker",
+      "business-card-maker",
+      "bulk-barcode-label-generator",
+    ],
   },
   "random-coordinate-generator": {
     slug: "random-coordinate-generator",

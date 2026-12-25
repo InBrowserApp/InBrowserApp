@@ -1,0 +1,20 @@
+{
+  "title": "Titre du ticket",
+  "defaultTitle": "Tombola",
+  "details": "Détails de l’événement (facultatif)",
+  "example": "Samedi · 15 h · Salle des fêtes",
+  "start": "Premier numéro",
+  "count": "Nombre de tickets",
+  "paper": "Format du papier",
+  "preview": "Premier ticket",
+  "name": "Nom",
+  "contact": "Contact",
+  "range": "Numéros des tickets",
+  "sheets": "Feuilles",
+  "print": "Imprimer ou enregistrer en PDF",
+  "hint": "Imprimez à 100 % sans en-têtes ni pieds de page. Découpez les tickets le long des traits pleins et détachez les souches en suivant les pointillés.",
+  "required": "Saisissez un titre pour le ticket.",
+  "long": "Raccourcissez cette ligne pour qu’elle tienne sur le ticket.",
+  "startError": "Saisissez de 1 à 8 chiffres. Les zéros au début du numéro sont conservés.",
+  "countError": "Saisissez un nombre entier de 1 à 300."
+}

@@ -861,6 +861,7 @@
     "@tool/quilt-layout-designer": "workspace:*",
     "@tool/quote-image-maker": "workspace:*",
     "@tool/radio-timecode": "workspace:*",
+    "@tool/raffle-ticket-generator": "workspace:*",
     "@tool/random-coordinate-generator": "workspace:*",
     "@tool/random-date-generator": "workspace:*",
     "@tool/random-isbn-generator": "workspace:*",

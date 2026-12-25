@@ -1,0 +1,20 @@
+{
+  "title": "Tittel på loddet",
+  "defaultTitle": "Utlodning",
+  "details": "Om arrangementet (valgfritt)",
+  "example": "Lørdag kl. 15 · Grendehuset",
+  "start": "Første loddnummer",
+  "count": "Antall lodd",
+  "paper": "Papirformat",
+  "preview": "Første lodd",
+  "name": "Navn",
+  "contact": "Kontakt",
+  "range": "Loddnumre",
+  "sheets": "Antall ark",
+  "print": "Skriv ut eller lagre som PDF",
+  "hint": "Skriv ut i 100 % størrelse uten topptekst eller bunntekst. Klipp langs de heltrukne linjene og riv av kupongene langs de stiplede linjene.",
+  "required": "Skriv inn en tittel på loddet.",
+  "long": "Forkort denne linjen så den får plass på loddet.",
+  "startError": "Bruk 1 til 8 sifre. Innledende nuller beholdes.",
+  "countError": "Oppgi et heltall fra 1 til 300."
+}

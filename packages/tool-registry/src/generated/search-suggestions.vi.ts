@@ -4273,6 +4273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "radio-timecode",
   },
   {
+    category: "document",
+    name: "Tạo phiếu bốc thăm trúng thưởng",
+    slug: "raffle-ticket-generator",
+  },
+  {
     category: "random",
     name: "Trình tạo tọa độ ngẫu nhiên",
     slug: "random-coordinate-generator",
