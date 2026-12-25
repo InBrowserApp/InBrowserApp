@@ -62,11 +62,12 @@ export function calculate(input: Record<Field, string>, lang: string) {
   })
   const money = (cents: bigint) =>
     currency.format(new D(cents.toString()).div(100).toFixed(2) as `${number}`)
+  const scalePower = scale ** months
   function estimate(rate: bigint) {
     // Keep the annuity factor rational so rounding down never loses a cent at an exact limit.
     const growth = (scale + rate) ** months
     const numerator = rate === 0n ? scale : rate * growth
-    const denominator = rate === 0n ? months : growth - scale ** months
+    const denominator = rate === 0n ? months : growth - scalePower
     const loan = (remaining * denominator) / (numerator + tax * denominator)
     function breakdown(amount: bigint) {
       const price = amount + down
@@ -91,12 +92,14 @@ export function calculate(input: Record<Field, string>, lang: string) {
   }
   const comparison = [rate - 10000n, rate + 10000n]
     .filter((r) => r >= 0n && r <= 1000000n)
-    .map((r) => ({
+    .map((r) => ({ r, scenario: estimate(r) }))
+    .filter(({ scenario }) => scenario.loan > 0n)
+    .map(({ r, scenario }) => ({
       rate: (Number(r) / 1e6).toLocaleString(lang, {
         style: "percent",
         maximumFractionDigits: 4,
       }),
-      price: money(estimate(r).price),
+      price: money(scenario.price),
     }))
   return {
     errors,

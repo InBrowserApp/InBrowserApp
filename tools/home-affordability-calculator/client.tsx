@@ -134,10 +134,11 @@ export default function HomeAffordabilityCalculator({
             className="h-auto min-h-11 max-w-full whitespace-normal"
           />
         </div>
-        <div aria-live="polite" className="grid min-w-0 gap-3">
+        <div className="grid min-w-0 gap-3">
           {result ? (
             <>
               <output
+                aria-label={m.price}
                 dir="ltr"
                 className="min-w-0 rounded-lg bg-muted px-3 py-4 text-center text-[min(1.875rem,7.5cqi)] font-semibold tabular-nums"
               >
@@ -145,20 +146,24 @@ export default function HomeAffordabilityCalculator({
               </output>
               {rows(summary)}
               <div className="border-t-2">{rows(costs)}</div>
-              <h3 className="border-t pt-4 font-medium">{m.comparison}</h3>
-              <dl className="grid gap-2 text-sm">
-                {comparison.map((item) => (
-                  <div
-                    key={item.rate}
-                    className="flex flex-wrap justify-between gap-2 tabular-nums"
-                  >
-                    <dt dir="ltr">{item.rate}</dt>
-                    <dd className="font-medium" dir="ltr">
-                      {item.price}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
+              {comparison.length > 0 && (
+                <>
+                  <h3 className="border-t pt-4 font-medium">{m.comparison}</h3>
+                  <dl className="grid gap-2 text-sm">
+                    {comparison.map((item) => (
+                      <div
+                        key={item.rate}
+                        className="flex flex-wrap justify-between gap-2 tabular-nums"
+                      >
+                        <dt dir="ltr">{item.rate}</dt>
+                        <dd className="font-medium" dir="ltr">
+                          {item.price}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </>
+              )}
             </>
           ) : (
             <p className="text-sm text-muted-foreground">

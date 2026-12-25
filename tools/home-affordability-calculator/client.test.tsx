@@ -117,3 +117,17 @@ test("updates the price immediately and resets after clearing", async () => {
   click(m.example)
   screen.getByText("308,731.14")
 })
+test("hides comparison rates that leave no positive loan", () => {
+  const input = { budget: "1", down: "999.96", rate: "0", fees: "" }
+  expect(solve(input).result?.price).toBe("999.97")
+  expect(solve(input).comparison).toEqual([])
+  expect(solve({ ...input, rate: "1" }).errors.budget).toBe("noRoom")
+  render(<Client lang="en" messages={m} />)
+  for (const [key, value] of Object.entries(input)) {
+    fireEvent.change(screen.getByLabelText(m[key as keyof typeof input]), {
+      target: { value },
+    })
+  }
+  expect(screen.queryByText(m.comparison)).toBeNull()
+  expect(screen.getByLabelText(m.price).textContent).toBe("999.97")
+})
