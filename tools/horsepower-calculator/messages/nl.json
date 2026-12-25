@@ -1,0 +1,19 @@
+{
+  "solve": "Bereken",
+  "power": "Asvermogen",
+  "torque": "Koppel",
+  "speed": "Toerental",
+  "unit": "Eenheid voor {field}",
+  "hint": "Gebruik waarden van dezelfde as bij hetzelfde werkpunt.",
+  "empty": "Voer beide bekende waarden in.",
+  "invalid": "Voer niet-negatieve getallen van maximaal 20 tekens in zonder duizendtalscheiding.",
+  "zero": "Voor koppel moet het toerental groter zijn dan nul. Voor toerental moet het koppel groter zijn dan nul.",
+  "mechanical": "Mechanische paardenkracht",
+  "metric": "Metrische paardenkracht",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "kilowatts": "Kilowatt"
+}

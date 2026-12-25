@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de la puissance moteur",
+  "description": "Calculez la puissance à partir du couple et du régime, ou trouvez le couple ou la vitesse. Comparez les chevaux mécaniques (hp), les chevaux-vapeur (ch ou PS) et les kW d’un moteur."
+}

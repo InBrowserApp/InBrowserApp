@@ -1,0 +1,19 @@
+{
+  "solve": "Berechnen",
+  "power": "Wellenleistung",
+  "torque": "Drehmoment",
+  "speed": "Drehzahl",
+  "unit": "Einheit für {field}",
+  "hint": "Verwende Werte derselben Welle am selben Betriebspunkt.",
+  "empty": "Gib beide bekannten Werte ein.",
+  "invalid": "Gib nichtnegative Zahlen mit höchstens 20 Zeichen ohne Tausendertrennzeichen ein.",
+  "zero": "Für das Drehmoment muss die Drehzahl über null liegen. Für die Drehzahl muss das Drehmoment über null liegen.",
+  "mechanical": "Mechanische Pferdestärke",
+  "metric": "Metrische Pferdestärke",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "kilowatts": "Kilowatt"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de caballos de fuerza",
+  "description": "Calcula la potencia a partir del par motor (torque) y las rpm, o despeja el par o el régimen de giro. Compara hp, CV (PS) y kW."
+}

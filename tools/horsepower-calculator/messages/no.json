@@ -1,0 +1,19 @@
+{
+  "solve": "Beregn",
+  "power": "Akseleffekt",
+  "torque": "Dreiemoment",
+  "speed": "Turtall",
+  "unit": "Enhet for {field}",
+  "hint": "Bruk verdier målt på samme aksel ved samme driftspunkt.",
+  "empty": "Skriv inn begge kjente verdier.",
+  "invalid": "Skriv inn ikke-negative tall på opptil 20 tegn uten tusenskilletegn.",
+  "zero": "For å finne dreiemoment må turtallet være over null. For å finne turtall må dreiemomentet være over null.",
+  "mechanical": "Mekanisk hestekraft",
+  "metric": "Metrisk hestekraft",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "kilowatts": "Kilowatt"
+}

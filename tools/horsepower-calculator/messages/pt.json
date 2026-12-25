@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "power": "Potência no eixo",
+  "torque": "Torque",
+  "speed": "Velocidade de rotação",
+  "unit": "Unidade de {field}",
+  "hint": "Use valores medidos no mesmo eixo e no mesmo ponto de operação.",
+  "empty": "Insira os dois valores conhecidos para ver o resultado.",
+  "invalid": "Insira números não negativos com até 20 caracteres, sem separadores de milhares.",
+  "zero": "Para calcular o torque, a velocidade deve ser maior que zero. Para calcular a velocidade, o torque deve ser maior que zero.",
+  "mechanical": "Cavalo mecânico",
+  "metric": "Cavalo-vapor métrico",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "kilowatts": "Quilowatts"
+}

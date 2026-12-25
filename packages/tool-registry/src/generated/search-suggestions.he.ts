@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "science",
+    name: "מחשבון כוח סוס",
+    slug: "horsepower-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שכר שעתי לשנתי",
     slug: "hourly-to-salary-calculator",

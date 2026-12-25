@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "science",
+    name: "Kalkulator Daya Kuda",
+    slug: "horsepower-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Upah per Jam ke Gaji",
     slug: "hourly-to-salary-calculator",

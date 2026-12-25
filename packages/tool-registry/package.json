@@ -433,6 +433,7 @@
     "@tool/highwayhash-hash-text-or-file": "workspace:*",
     "@tool/histogram-maker": "workspace:*",
     "@tool/hmac-generator": "workspace:*",
+    "@tool/horsepower-calculator": "workspace:*",
     "@tool/hourly-to-salary-calculator": "workspace:*",
     "@tool/hreflang-checker": "workspace:*",
     "@tool/html-color-names": "workspace:*",

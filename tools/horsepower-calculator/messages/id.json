@@ -1,0 +1,19 @@
+{
+  "solve": "Hitung",
+  "power": "Daya poros",
+  "torque": "Torsi",
+  "speed": "Kecepatan putar",
+  "unit": "Satuan untuk {field}",
+  "hint": "Gunakan nilai yang diukur pada poros dan titik operasi yang sama.",
+  "empty": "Masukkan kedua nilai yang diketahui untuk melihat hasil.",
+  "invalid": "Masukkan bilangan nonnegatif hingga 20 karakter tanpa pemisah ribuan.",
+  "zero": "Untuk mencari torsi, kecepatan harus di atas nol. Untuk mencari kecepatan, torsi harus di atas nol.",
+  "mechanical": "Daya kuda mekanis",
+  "metric": "Daya kuda metrik",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "kilowatts": "Kilowatt"
+}

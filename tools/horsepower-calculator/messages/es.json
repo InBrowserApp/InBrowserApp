@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "power": "Potencia del eje",
+  "torque": "Par motor (torque)",
+  "speed": "Velocidad de giro",
+  "unit": "Unidad de {field}",
+  "hint": "Usa valores medidos en el mismo eje y punto de funcionamiento.",
+  "empty": "Introduce los dos valores conocidos para ver el resultado.",
+  "invalid": "Introduce números no negativos de hasta 20 caracteres sin separadores de miles.",
+  "zero": "Para calcular el par motor, la velocidad debe ser mayor que cero. Para calcular la velocidad, el par motor debe ser mayor que cero.",
+  "mechanical": "Caballo de fuerza mecánico",
+  "metric": "Caballo de vapor métrico",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "kilowatts": "Kilovatios"
+}

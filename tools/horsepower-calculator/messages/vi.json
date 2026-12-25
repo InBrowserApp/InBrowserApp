@@ -1,0 +1,19 @@
+{
+  "solve": "Tính",
+  "power": "Công suất trục",
+  "torque": "Mômen xoắn",
+  "speed": "Tốc độ quay",
+  "unit": "Đơn vị của {field}",
+  "hint": "Dùng các giá trị đo trên cùng trục tại cùng điểm vận hành.",
+  "empty": "Nhập hai giá trị đã biết để xem kết quả.",
+  "invalid": "Nhập số không âm tối đa 20 ký tự, không dùng dấu phân cách hàng nghìn.",
+  "zero": "Để tìm mômen xoắn, tốc độ phải lớn hơn 0. Để tìm tốc độ, mômen xoắn phải lớn hơn 0.",
+  "mechanical": "Mã lực cơ học",
+  "metric": "Mã lực hệ mét",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "kilowatts": "Kilôoát"
+}
