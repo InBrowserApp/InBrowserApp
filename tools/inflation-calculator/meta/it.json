@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’inflazione",
+  "description": "Stima i costi futuri e il potere d’acquisto usando un tasso annuo di inflazione, oppure adegua un importo tra periodi tramite due valori dell’indice dei prezzi al consumo."
+}

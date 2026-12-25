@@ -65546,6 +65546,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["device-information"],
   },
   {
+    slug: "inflation-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "inflation calculator",
+      "purchasing power",
+      "CPI",
+      "consumer price index",
+      "cost of living",
+      "future prices",
+      "deflation",
+      "inflation adjustment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التضخم",
+        description:
+          "قدّر التكاليف المستقبلية والقوة الشرائية باستخدام معدل تضخم سنوي، أو أدخل قيمتين لمؤشر أسعار المستهلك لتعديل مبلغ بين فترتين.",
+      },
+      de: {
+        name: "Inflationsrechner",
+        description:
+          "Schätzen Sie zukünftige Kosten und Kaufkraft anhand einer jährlichen Inflationsrate oder passen Sie einen Betrag anhand zweier Verbraucherpreisindexwerte zwischen Zeiträumen an.",
+      },
+      en: {
+        name: "Inflation Calculator",
+        description:
+          "Estimate future costs and purchasing power using an annual inflation rate, or enter two CPI values to adjust an amount between periods.",
+      },
+      es: {
+        name: "Calculadora de inflación",
+        description:
+          "Estima los costes futuros y el poder adquisitivo con una tasa de inflación anual, o ajusta un importe entre periodos mediante dos valores del IPC.",
+      },
+      fr: {
+        name: "Calculateur d’inflation",
+        description:
+          "Estimez les coûts futurs et le pouvoir d’achat à partir d’un taux d’inflation annuel, ou ajustez un montant entre deux périodes à l’aide de deux indices des prix à la consommation.",
+      },
+      he: {
+        name: "מחשבון אינפלציה",
+        description:
+          "העריכו עלויות עתידיות וכוח קנייה לפי שיעור אינפלציה שנתי, או הזינו שני ערכי מדד המחירים לצרכן כדי להתאים סכום בין תקופות.",
+      },
+      hi: {
+        name: "मुद्रास्फीति कैलकुलेटर",
+        description:
+          "वार्षिक मुद्रास्फीति दर से भविष्य की लागत और क्रय शक्ति का अनुमान लगाएं, या दो CPI मान दर्ज करके अलग-अलग अवधियों के बीच राशि समायोजित करें।",
+      },
+      id: {
+        name: "Kalkulator Inflasi",
+        description:
+          "Perkirakan biaya dan daya beli masa depan menggunakan tingkat inflasi tahunan, atau masukkan dua nilai IHK untuk menyesuaikan jumlah antarperiode.",
+      },
+      it: {
+        name: "Calcolatore dell’inflazione",
+        description:
+          "Stima i costi futuri e il potere d’acquisto usando un tasso annuo di inflazione, oppure adegua un importo tra periodi tramite due valori dell’indice dei prezzi al consumo.",
+      },
+      ja: {
+        name: "インフレ計算機",
+        description:
+          "年間インフレ率から将来の費用と購買力を推定。または2つの消費者物価指数（CPI）を入力して、期間の異なる金額を調整します。",
+      },
+      ko: {
+        name: "물가 상승 계산기",
+        description:
+          "연간 물가 상승률로 미래 비용과 구매력을 추정하거나 소비자물가지수(CPI) 두 값을 입력해 기간별 금액을 조정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Inflasi",
+        description:
+          "Anggarkan kos dan kuasa beli masa hadapan menggunakan kadar inflasi tahunan, atau masukkan dua nilai IHP untuk melaraskan amaun antara tempoh.",
+      },
+      nl: {
+        name: "Inflatiecalculator",
+        description:
+          "Schat toekomstige kosten en koopkracht met een jaarlijks inflatiepercentage, of pas een bedrag tussen perioden aan met twee consumentenprijsindexcijfers.",
+      },
+      no: {
+        name: "Inflasjonskalkulator",
+        description:
+          "Beregn fremtidige kostnader og kjøpekraft med en årlig inflasjonsrate, eller juster et beløp mellom perioder med to KPI-verdier.",
+      },
+      pl: {
+        name: "Kalkulator inflacji",
+        description:
+          "Oszacuj przyszłe koszty i siłę nabywczą na podstawie rocznej stopy inflacji lub wpisz dwie wartości CPI, aby przeliczyć kwotę między okresami.",
+      },
+      pt: {
+        name: "Calculadora de inflação",
+        description:
+          "Estime custos futuros e poder de compra com uma taxa de inflação anual ou ajuste um montante entre períodos usando dois valores do índice de preços no consumidor.",
+      },
+      ru: {
+        name: "Калькулятор инфляции",
+        description:
+          "Оцените будущие расходы и покупательную способность по годовому уровню инфляции или введите два значения ИПЦ для пересчёта суммы между периодами.",
+      },
+      sv: {
+        name: "Inflationskalkylator",
+        description:
+          "Uppskatta framtida kostnader och köpkraft med en årlig inflationstakt, eller räkna om ett belopp mellan perioder med två KPI-värden.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเฟ้อ",
+        description:
+          "ประมาณต้นทุนและกำลังซื้อในอนาคตจากอัตราเงินเฟ้อรายปี หรือป้อนค่า CPI สองค่าเพื่อปรับจำนวนเงินระหว่างช่วงเวลา",
+      },
+      tr: {
+        name: "Enflasyon Hesaplama",
+        description:
+          "Yıllık enflasyon oranıyla gelecekteki maliyetleri ve satın alma gücünü tahmin edin veya iki TÜFE değeri girerek bir tutarı dönemler arasında uyarlayın.",
+      },
+      vi: {
+        name: "Công cụ tính lạm phát",
+        description:
+          "Ước tính chi phí và sức mua trong tương lai theo tỷ lệ lạm phát hằng năm, hoặc nhập hai giá trị CPI để điều chỉnh số tiền giữa các kỳ.",
+      },
+      "zh-CN": {
+        name: "通货膨胀计算器",
+        description:
+          "根据年通胀率估算未来成本和购买力，或输入两个消费者价格指数（CPI）值，调整不同时期的金额。",
+      },
+      "zh-TW": {
+        name: "通貨膨脹計算機",
+        description:
+          "根據年通膨率估算未來成本和購買力，或輸入兩個消費者物價指數（CPI）值，調整不同期間的金額。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "retirement-calculator",
+      "compound-interest-calculator",
+      "cagr-calculator",
+    ],
+  },
+  {
     slug: "intel-hex-to-bin",
     category: "developer",
     icon: "cpu",
@@ -214272,6 +214410,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["device-identifiers"],
     relatedTools: ["device-information"],
+  },
+  "inflation-calculator": {
+    slug: "inflation-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "inflation calculator",
+      "purchasing power",
+      "CPI",
+      "consumer price index",
+      "cost of living",
+      "future prices",
+      "deflation",
+      "inflation adjustment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التضخم",
+        description:
+          "قدّر التكاليف المستقبلية والقوة الشرائية باستخدام معدل تضخم سنوي، أو أدخل قيمتين لمؤشر أسعار المستهلك لتعديل مبلغ بين فترتين.",
+      },
+      de: {
+        name: "Inflationsrechner",
+        description:
+          "Schätzen Sie zukünftige Kosten und Kaufkraft anhand einer jährlichen Inflationsrate oder passen Sie einen Betrag anhand zweier Verbraucherpreisindexwerte zwischen Zeiträumen an.",
+      },
+      en: {
+        name: "Inflation Calculator",
+        description:
+          "Estimate future costs and purchasing power using an annual inflation rate, or enter two CPI values to adjust an amount between periods.",
+      },
+      es: {
+        name: "Calculadora de inflación",
+        description:
+          "Estima los costes futuros y el poder adquisitivo con una tasa de inflación anual, o ajusta un importe entre periodos mediante dos valores del IPC.",
+      },
+      fr: {
+        name: "Calculateur d’inflation",
+        description:
+          "Estimez les coûts futurs et le pouvoir d’achat à partir d’un taux d’inflation annuel, ou ajustez un montant entre deux périodes à l’aide de deux indices des prix à la consommation.",
+      },
+      he: {
+        name: "מחשבון אינפלציה",
+        description:
+          "העריכו עלויות עתידיות וכוח קנייה לפי שיעור אינפלציה שנתי, או הזינו שני ערכי מדד המחירים לצרכן כדי להתאים סכום בין תקופות.",
+      },
+      hi: {
+        name: "मुद्रास्फीति कैलकुलेटर",
+        description:
+          "वार्षिक मुद्रास्फीति दर से भविष्य की लागत और क्रय शक्ति का अनुमान लगाएं, या दो CPI मान दर्ज करके अलग-अलग अवधियों के बीच राशि समायोजित करें।",
+      },
+      id: {
+        name: "Kalkulator Inflasi",
+        description:
+          "Perkirakan biaya dan daya beli masa depan menggunakan tingkat inflasi tahunan, atau masukkan dua nilai IHK untuk menyesuaikan jumlah antarperiode.",
+      },
+      it: {
+        name: "Calcolatore dell’inflazione",
+        description:
+          "Stima i costi futuri e il potere d’acquisto usando un tasso annuo di inflazione, oppure adegua un importo tra periodi tramite due valori dell’indice dei prezzi al consumo.",
+      },
+      ja: {
+        name: "インフレ計算機",
+        description:
+          "年間インフレ率から将来の費用と購買力を推定。または2つの消費者物価指数（CPI）を入力して、期間の異なる金額を調整します。",
+      },
+      ko: {
+        name: "물가 상승 계산기",
+        description:
+          "연간 물가 상승률로 미래 비용과 구매력을 추정하거나 소비자물가지수(CPI) 두 값을 입력해 기간별 금액을 조정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Inflasi",
+        description:
+          "Anggarkan kos dan kuasa beli masa hadapan menggunakan kadar inflasi tahunan, atau masukkan dua nilai IHP untuk melaraskan amaun antara tempoh.",
+      },
+      nl: {
+        name: "Inflatiecalculator",
+        description:
+          "Schat toekomstige kosten en koopkracht met een jaarlijks inflatiepercentage, of pas een bedrag tussen perioden aan met twee consumentenprijsindexcijfers.",
+      },
+      no: {
+        name: "Inflasjonskalkulator",
+        description:
+          "Beregn fremtidige kostnader og kjøpekraft med en årlig inflasjonsrate, eller juster et beløp mellom perioder med to KPI-verdier.",
+      },
+      pl: {
+        name: "Kalkulator inflacji",
+        description:
+          "Oszacuj przyszłe koszty i siłę nabywczą na podstawie rocznej stopy inflacji lub wpisz dwie wartości CPI, aby przeliczyć kwotę między okresami.",
+      },
+      pt: {
+        name: "Calculadora de inflação",
+        description:
+          "Estime custos futuros e poder de compra com uma taxa de inflação anual ou ajuste um montante entre períodos usando dois valores do índice de preços no consumidor.",
+      },
+      ru: {
+        name: "Калькулятор инфляции",
+        description:
+          "Оцените будущие расходы и покупательную способность по годовому уровню инфляции или введите два значения ИПЦ для пересчёта суммы между периодами.",
+      },
+      sv: {
+        name: "Inflationskalkylator",
+        description:
+          "Uppskatta framtida kostnader och köpkraft med en årlig inflationstakt, eller räkna om ett belopp mellan perioder med två KPI-värden.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเฟ้อ",
+        description:
+          "ประมาณต้นทุนและกำลังซื้อในอนาคตจากอัตราเงินเฟ้อรายปี หรือป้อนค่า CPI สองค่าเพื่อปรับจำนวนเงินระหว่างช่วงเวลา",
+      },
+      tr: {
+        name: "Enflasyon Hesaplama",
+        description:
+          "Yıllık enflasyon oranıyla gelecekteki maliyetleri ve satın alma gücünü tahmin edin veya iki TÜFE değeri girerek bir tutarı dönemler arasında uyarlayın.",
+      },
+      vi: {
+        name: "Công cụ tính lạm phát",
+        description:
+          "Ước tính chi phí và sức mua trong tương lai theo tỷ lệ lạm phát hằng năm, hoặc nhập hai giá trị CPI để điều chỉnh số tiền giữa các kỳ.",
+      },
+      "zh-CN": {
+        name: "通货膨胀计算器",
+        description:
+          "根据年通胀率估算未来成本和购买力，或输入两个消费者价格指数（CPI）值，调整不同时期的金额。",
+      },
+      "zh-TW": {
+        name: "通貨膨脹計算機",
+        description:
+          "根據年通膨率估算未來成本和購買力，或輸入兩個消費者物價指數（CPI）值，調整不同期間的金額。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "retirement-calculator",
+      "compound-interest-calculator",
+      "cagr-calculator",
+    ],
   },
   "intel-hex-to-bin": {
     slug: "intel-hex-to-bin",

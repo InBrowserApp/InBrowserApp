@@ -45266,6 +45266,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "inflation-calculator",
+    language: "ar",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "de",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "en",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "es",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "fr",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "he",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "hi",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "id",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "it",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "ja",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "ko",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "ms",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "nl",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "no",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "pl",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "pt",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "ru",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "sv",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "th",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "tr",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "vi",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "inflation-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "intel-hex-to-bin",
     language: "ar",
   },

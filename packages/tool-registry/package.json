@@ -499,6 +499,7 @@
     "@tool/image-watermark": "workspace:*",
     "@tool/images-to-cbz-converter": "workspace:*",
     "@tool/imei-validator": "workspace:*",
+    "@tool/inflation-calculator": "workspace:*",
     "@tool/intel-hex-to-bin": "workspace:*",
     "@tool/interleave-pdf-pages": "workspace:*",
     "@tool/interval-ear-training": "workspace:*",
