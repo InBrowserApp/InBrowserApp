@@ -1688,6 +1688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fbx-viewer",
   },
   {
+    category: "math",
+    name: "Calculadora de pés e polegadas",
+    slug: "feet-and-inches-calculator",
+  },
+  {
     category: "crypto",
     name: "Verificador de somas de verificação de ficheiros",
     slug: "file-checksum-verifier",

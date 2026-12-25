@@ -1688,6 +1688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fbx-viewer",
   },
   {
+    category: "math",
+    name: "Máy tính cộng trừ feet và inch",
+    slug: "feet-and-inches-calculator",
+  },
+  {
     category: "crypto",
     name: "Xác minh mã kiểm tra tệp",
     slug: "file-checksum-verifier",

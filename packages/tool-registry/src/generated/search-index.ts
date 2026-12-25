@@ -43812,6 +43812,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "feet-and-inches-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "ruler",
+    tags: [
+      "feet and inches calculator",
+      "add lengths",
+      "subtract measurements",
+      "inch fractions",
+      "decimal feet",
+      "tape measure",
+      "woodworking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأقدام والبوصات",
+        description:
+          "اجمع قياسين أو اطرح أحدهما من الآخر مع احتساب كسور البوصة. احصل على الناتج الدقيق بالأقدام والبوصات، وقيمته بالبوصات وبالأقدام العشرية وبالمليمترات.",
+      },
+      de: {
+        name: "Rechner für Fuß und Zoll",
+        description:
+          "Addiere oder subtrahiere zwei Längen mit Zollbrüchen. Du erhältst das genaue Ergebnis in Fuß und Zoll sowie die Länge in Zoll, Dezimalfuß und Millimetern.",
+      },
+      en: {
+        name: "Feet and Inches Calculator",
+        description:
+          "Add or subtract two tape measurements, including fractional inches. Get an exact result in feet and inches, plus total inches, decimal feet and millimetres.",
+      },
+      es: {
+        name: "Calculadora de pies y pulgadas",
+        description:
+          "Suma o resta dos medidas con fracciones de pulgada. Obtén el resultado exacto en pies y pulgadas y el total en pulgadas, pies decimales y milímetros.",
+      },
+      fr: {
+        name: "Calculatrice de pieds et pouces",
+        description:
+          "Additionnez ou soustrayez deux mesures, fractions de pouce comprises. Obtenez le résultat exact en pieds et pouces, puis en pouces, pieds décimaux et millimètres.",
+      },
+      he: {
+        name: "מחשבון רגליים ואינצ׳ים",
+        description:
+          "חברו שני אורכים או חסרו אחד מהשני, כולל שברי אינץ׳. קבלו תוצאה מדויקת ברגליים ובאינצ׳ים וגם המרה לאינצ׳ים, לרגליים בכתיב עשרוני ולמילימטרים.",
+      },
+      hi: {
+        name: "फ़ुट और इंच कैलकुलेटर",
+        description:
+          "मापने वाले टेप से ली गई दो लंबाइयाँ जोड़ें या घटाएँ। इंच को भिन्न में भी लिख सकते हैं। फ़ुट और इंच में सटीक नतीजे के साथ कुल इंच, दशमलव में फ़ुट और मिलीमीटर भी देखें।",
+      },
+      id: {
+        name: "Kalkulator Kaki dan Inci",
+        description:
+          "Jumlahkan atau kurangi dua ukuran dari meteran, termasuk pecahan inci. Lihat hasil tepat dalam kaki dan inci serta konversinya ke inci, kaki desimal, dan milimeter.",
+      },
+      it: {
+        name: "Calcolatrice per piedi e pollici",
+        description:
+          "Somma o sottrai due misure anche con frazioni di pollice. Ottieni il risultato esatto in piedi e pollici e il totale in pollici, piedi decimali e millimetri.",
+      },
+      ja: {
+        name: "フィート・インチ計算機",
+        description:
+          "巻尺で測った 2 つの長さを足し算・引き算できます。インチは分数や小数で入力でき、フィートとインチで表した正確な結果に加え、インチ換算値、小数のフィート値、ミリメートル換算値も確認できます。",
+      },
+      ko: {
+        name: "피트·인치 계산기",
+        description:
+          "줄자로 잰 두 길이를 더하거나 빼세요. 인치는 분수로도 입력할 수 있습니다. 피트와 인치로 표시한 정확한 결과와 함께 전체 인치, 소수로 나타낸 피트, 밀리미터 환산값을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kaki dan Inci",
+        description:
+          "Tambah atau tolak dua ukuran daripada pita ukur, termasuk pecahan inci. Lihat hasil tepat dalam kaki dan inci serta nilai dalam jumlah inci, kaki perpuluhan dan milimeter.",
+      },
+      nl: {
+        name: "Rekenen met voet en inch",
+        description:
+          "Tel twee lengtes met breuken van een inch op of trek ze van elkaar af. Bekijk de exacte uitkomst in voet en inch en het totaal in inch, decimale voet en millimeter.",
+      },
+      no: {
+        name: "Regn med fot og tommer",
+        description:
+          "Legg sammen eller trekk fra to lengder med tommer i brøkform. Se det nøyaktige svaret i fot og tommer og hele lengden i tommer, fot som desimaltall og millimeter.",
+      },
+      pl: {
+        name: "Kalkulator stóp i cali",
+        description:
+          "Dodaj lub odejmij dwie długości z uwzględnieniem ułamków cala. Sprawdź dokładny wynik w stopach i calach oraz przeliczenie na cale, stopy w zapisie dziesiętnym i milimetry.",
+      },
+      pt: {
+        name: "Calculadora de pés e polegadas",
+        description:
+          "Some ou subtraia duas medidas com frações de polegada. Veja o resultado exato em pés e polegadas e o total em polegadas, pés decimais e milímetros.",
+      },
+      ru: {
+        name: "Калькулятор футов и дюймов",
+        description:
+          "Сложите или вычтите две длины с учётом долей дюйма. Получите точный результат в футах и дюймах, а также пересчёт в дюймы, десятичные доли фута и миллиметры.",
+      },
+      sv: {
+        name: "Räkna med fot och tum",
+        description:
+          "Addera eller subtrahera två längder med tum i bråkform. Se det exakta resultatet i fot och tum samt hela längden i tum, fot i decimalform och millimeter.",
+      },
+      th: {
+        name: "เครื่องคำนวณฟุตและนิ้ว",
+        description:
+          "บวกหรือลบความยาวสองค่าที่วัดด้วยตลับเมตรได้แม้มีเศษส่วนของนิ้ว ดูผลแบบไม่ปัดเศษเป็นฟุตและนิ้ว พร้อมค่าเป็นนิ้วทั้งหมด ฟุตแบบทศนิยม และมิลลิเมตร",
+      },
+      tr: {
+        name: "Fit ve İnç Hesaplama",
+        description:
+          "Kesirli inçler dahil iki uzunluğu toplayın veya birbirinden çıkarın. Tam sonucu fit ve inç olarak görün. Toplam inç, ondalık fit ve milimetre karşılıklarını öğrenin.",
+      },
+      vi: {
+        name: "Máy tính cộng trừ feet và inch",
+        description:
+          "Cộng hoặc trừ hai số đo trên thước dây, kể cả phần inch viết dưới dạng phân số. Xem kết quả chính xác theo feet và inch, tổng số inch, số feet dạng thập phân và số milimét.",
+      },
+      "zh-CN": {
+        name: "英尺英寸加减计算器",
+        description:
+          "输入卷尺量出的两段长度，英寸可用分数或小数表示。计算长度之和或差，查看精确的英尺和英寸数，以及总英寸数、小数形式的英尺数和毫米数。",
+      },
+      "zh-TW": {
+        name: "英呎英吋加減計算機",
+        description:
+          "將捲尺量出的兩段長度相加或相減，英吋可輸入分數或小數。查看精確的英呎與英吋數，並換算成總英吋數、小數英呎及毫米。",
+      },
+    },
+  },
+  {
     slug: "file-checksum-verifier",
     category: "crypto",
     icon: "file-check",

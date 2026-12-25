@@ -31006,6 +31006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "feet-and-inches-calculator",
+    language: "ar",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "de",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "en",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "es",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "fr",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "he",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "hi",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "id",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "it",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "ja",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "ko",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "ms",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "nl",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "no",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "pl",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "pt",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "ru",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "sv",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "th",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "tr",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "vi",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "feet-and-inches-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "file-checksum-verifier",
     language: "ar",
   },

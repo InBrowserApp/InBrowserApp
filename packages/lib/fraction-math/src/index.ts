@@ -94,8 +94,8 @@ function parseFraction(input: string, lang: string) {
 
 const recipeQuantityLimit = 30
 
-function parseRecipeQuantity(text: string, lang: string) {
-  if (text.length > recipeQuantityLimit || /[-−－]/u.test(text)) return null
+function parseUnsignedQuantity(text: string, lang: string) {
+  if (/[-−－]/u.test(text)) return { kind: "invalid" } as const
   // Separate the whole part before expanding 1½ into 1 1/2.
   const normalized = text
     .trim()
@@ -108,8 +108,13 @@ function parseRecipeQuantity(text: string, lang: string) {
       .formatToParts(10000)
       .some((p) => p.type === "group" && p.value === ".")
   )
-    return null
-  const parsed = parseFraction(normalized, lang)
+    return { kind: "invalid" } as const
+  return parseFraction(normalized, lang)
+}
+
+function parseRecipeQuantity(text: string, lang: string) {
+  if (text.length > recipeQuantityLimit) return null
+  const parsed = parseUnsignedQuantity(text, lang)
   return parsed.kind === "valid" && parsed.value.numerator > 0n
     ? parsed.value
     : null
@@ -186,6 +191,7 @@ export {
   gcd,
   multiplyFractions,
   parseFraction,
+  parseUnsignedQuantity,
   parseRecipeQuantity,
   formatRecipeQuantity,
   recipeQuantityLimit,
