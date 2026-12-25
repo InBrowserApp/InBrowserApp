@@ -773,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "货物体积计算器（CBM）",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "CBOR / MessagePack 转换器",
     slug: "cbor-messagepack-converter",

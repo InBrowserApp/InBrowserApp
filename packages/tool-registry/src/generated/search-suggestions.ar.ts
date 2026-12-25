@@ -773,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "حاسبة حجم الشحنات بالمتر المكعب (CBM)",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "محوّل CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

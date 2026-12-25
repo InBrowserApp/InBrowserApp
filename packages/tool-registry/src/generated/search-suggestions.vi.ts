@@ -773,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Tính số khối hàng hóa (CBM)",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "Trình chuyển đổi CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

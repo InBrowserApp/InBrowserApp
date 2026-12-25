@@ -1,0 +1,4 @@
+{
+  "name": "Tính số khối hàng hóa (CBM)",
+  "description": "Tính tổng thể tích lô hàng theo mét khối (CBM) và foot khối cho các thùng carton và pallet có kích thước khác nhau. Nhập kích thước và số lượng hoặc dán phiếu đóng gói."
+}

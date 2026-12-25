@@ -773,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator CBM – objętość ładunku",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "Konwerter CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

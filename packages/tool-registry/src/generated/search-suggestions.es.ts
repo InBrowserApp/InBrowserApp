@@ -773,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "Calculadora de volumen de carga (CBM)",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "Conversor CBOR / MessagePack",
     slug: "cbor-messagepack-converter",

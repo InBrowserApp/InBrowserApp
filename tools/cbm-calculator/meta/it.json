@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del volume di spedizione (CBM)",
+  "description": "Calcola il volume totale di una spedizione in metri cubi (CBM) e piedi cubi, anche per cartoni e pallet di dimensioni diverse. Inserisci misure e quantità o incolla la distinta dei colli."
+}

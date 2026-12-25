@@ -773,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cb7-to-pdf-converter",
   },
   {
+    category: "math",
+    name: "CBM-Rechner für Frachtvolumen",
+    slug: "cbm-calculator",
+  },
+  {
     category: "json",
     name: "CBOR- / MessagePack-Konverter",
     slug: "cbor-messagepack-converter",
