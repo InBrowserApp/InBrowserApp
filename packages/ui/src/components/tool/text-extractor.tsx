@@ -37,12 +37,14 @@ export function TextExtractor({
   messages: m,
   extract,
   filename,
+  inputLimit,
   matchKey = (value) => value,
 }: Readonly<{
   lang: string
   messages: Messages
   extract: (input: string) => string[]
   filename: string
+  inputLimit?: { length: number; message: string }
   matchKey?: (value: string) => string
 }>) {
   const id = useId()
@@ -55,7 +57,12 @@ export function TextExtractor({
     // Include text pasted before hydration.
     if (node) setInput(node.value)
   }, [])
-  const matches = useMemo(() => extract(input), [extract, input])
+  const limitMessage =
+    inputLimit && input.length > inputLimit.length ? inputLimit.message : ""
+  const matches = useMemo(
+    () => (limitMessage ? [] : extract(input)),
+    [extract, input, limitMessage]
+  )
   const seen = new Set<string>()
   const items = unique
     ? matches.filter((value) => {
@@ -70,7 +77,7 @@ export function TextExtractor({
     ? m.counts
         .replace("{total}", matches.length.toLocaleString(lang))
         .replace("{count}", items.length.toLocaleString(lang))
-    : input.trim()
+    : !limitMessage && input.trim()
       ? m.none
       : ""
   const Action = input ? Eraser : BookOpen
@@ -95,10 +102,21 @@ export function TextExtractor({
             <Action data-icon="inline-start" />
             {input ? m.clear : m.example}
           </Button>
+          {limitMessage && (
+            <p
+              id={id + "-limit"}
+              role="alert"
+              className="w-full text-sm text-destructive"
+            >
+              {limitMessage}
+            </p>
+          )}
         </div>
         <Textarea
           ref={readInput}
           id={id}
+          aria-invalid={limitMessage ? true : undefined}
+          aria-describedby={limitMessage ? id + "-limit" : undefined}
           dir={input ? "auto" : undefined}
           autoComplete="off"
           autoCapitalize="off"

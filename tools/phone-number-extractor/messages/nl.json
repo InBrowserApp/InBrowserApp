@@ -1,0 +1,19 @@
+{
+  "region": "Land of regio voor lokale nummers",
+  "international": "Alleen internationaal (+)",
+  "input": "Brontekst",
+  "placeholder": "Plak contactgegevens, notities of e-mailhandtekeningen",
+  "example": "Voorbeeld proberen",
+  "sample": "Kantoor: +1 202-555-0148\nLonden: +44 20 7946 0958\nKantoor: +12025550148",
+  "clear": "Wissen",
+  "unique": "Duplicaten verwijderen",
+  "output": "Telefoonnummers",
+  "empty": "Eén nummer per regel",
+  "none": "Geen nummers gevonden. Voeg de + landcode toe of kies een land of regio.",
+  "limit": "Gebruik maximaal 50.000 tekens tegelijk.",
+  "counts": "Gevonden: {total} · Vermeld: {count}",
+  "copy": "Nummers kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

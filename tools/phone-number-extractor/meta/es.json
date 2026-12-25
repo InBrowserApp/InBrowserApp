@@ -1,0 +1,4 @@
+{
+  "name": "Extractor de números de teléfono",
+  "description": "Extrae números de texto, notas y listas de contactos. Elige una región para números locales, elimina duplicados y copia o descarga una lista internacional."
+}

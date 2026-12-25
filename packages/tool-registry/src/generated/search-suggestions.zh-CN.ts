@@ -4123,6 +4123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "text",
+    name: "电话号码提取器",
+    slug: "phone-number-extractor",
+  },
+  {
     category: "image",
     name: "照片拼贴制作工具",
     slug: "photo-collage-maker",

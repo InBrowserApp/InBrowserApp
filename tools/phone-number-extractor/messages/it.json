@@ -1,0 +1,19 @@
+{
+  "region": "Paese o regione per numeri locali",
+  "international": "Solo internazionali (+)",
+  "input": "Testo di origine",
+  "placeholder": "Incolla contatti, appunti o firme email",
+  "example": "Prova esempio",
+  "sample": "Ufficio: +1 202-555-0148\nLondra: +44 20 7946 0958\nUfficio: +12025550148",
+  "clear": "Cancella",
+  "unique": "Rimuovi duplicati",
+  "output": "Numeri di telefono",
+  "empty": "Un numero per riga",
+  "none": "Nessun numero trovato. Includi il prefisso con + o seleziona un Paese o una regione.",
+  "limit": "Usa fino a 50.000 caratteri alla volta.",
+  "counts": "Trovati {total} · Elencati {count}",
+  "copy": "Copia numeri",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "download": "Scarica TXT"
+}

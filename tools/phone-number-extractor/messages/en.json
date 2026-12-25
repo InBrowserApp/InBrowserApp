@@ -1,0 +1,19 @@
+{
+  "region": "Country or region for local numbers",
+  "international": "International only (+)",
+  "input": "Source text",
+  "placeholder": "Paste contact details, notes or email signatures",
+  "example": "Try example",
+  "sample": "Office: +1 202-555-0148\nLondon: +44 20 7946 0958\nOffice: +12025550148",
+  "clear": "Clear",
+  "unique": "Remove duplicates",
+  "output": "Phone numbers",
+  "empty": "One number per line",
+  "none": "No numbers found. Include the + calling code or select a country or region.",
+  "limit": "Use up to 50,000 characters at a time.",
+  "counts": "Found {total} · Listed {count}",
+  "copy": "Copy numbers",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

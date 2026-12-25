@@ -1,0 +1,19 @@
+{
+  "region": "Land eller region for lokale numre",
+  "international": "Kun internasjonalt (+)",
+  "input": "Kildetekst",
+  "placeholder": "Lim inn kontaktinformasjon, notater eller e-postsignaturer",
+  "example": "Prøv eksempel",
+  "sample": "Kontor: +1 202-555-0148\nLondon: +44 20 7946 0958\nKontor: +12025550148",
+  "clear": "Tøm",
+  "unique": "Fjern duplikater",
+  "output": "Telefonnumre",
+  "empty": "Ett nummer per linje",
+  "none": "Ingen numre funnet. Ta med + landskode eller velg land eller region.",
+  "limit": "Bruk opptil 50 000 tegn om gangen.",
+  "counts": "Funnet: {total} · Vist: {count}",
+  "copy": "Kopier numre",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

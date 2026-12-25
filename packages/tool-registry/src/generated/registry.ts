@@ -109953,6 +109953,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ssh-key-generator"],
   },
   {
+    slug: "phone-number-extractor",
+    category: "text",
+    icon: "phone",
+    tags: [
+      "phone number extractor",
+      "extract phone numbers from text",
+      "telephone numbers",
+      "mobile numbers",
+      "contact list",
+      "remove duplicate numbers",
+      "international calling codes",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج أرقام الهاتف",
+        description:
+          "استخرج أرقام الهاتف من النصوص والملاحظات وقوائم الاتصال. اختر منطقة للأرقام المحلية وأزل التكرارات وانسخ قائمة دولية أو نزّلها.",
+      },
+      de: {
+        name: "Telefonnummern extrahieren",
+        description:
+          "Extrahiere Telefonnummern aus Text und Kontaktlisten, wähle eine Region und kopiere oder lade eine internationale Liste herunter.",
+      },
+      en: {
+        name: "Phone Number Extractor",
+        description:
+          "Extract phone numbers from text, notes and contact lists. Choose a region for local numbers, remove duplicates and copy or download an international list.",
+      },
+      es: {
+        name: "Extractor de números de teléfono",
+        description:
+          "Extrae números de texto, notas y listas de contactos. Elige una región para números locales, elimina duplicados y copia o descarga una lista internacional.",
+      },
+      fr: {
+        name: "Extracteur de numéros de téléphone",
+        description:
+          "Extrayez les numéros de textes, notes et listes de contacts. Choisissez une région pour les numéros locaux, supprimez les doublons et copiez ou téléchargez la liste internationale.",
+      },
+      he: {
+        name: "מחלץ מספרי טלפון",
+        description:
+          "חלצו מספרי טלפון מטקסט, הערות ורשימות אנשי קשר. בחרו אזור למספרים מקומיים, הסירו כפילויות והעתיקו או הורידו רשימה בינלאומית.",
+      },
+      hi: {
+        name: "फ़ोन नंबर एक्सट्रैक्टर",
+        description:
+          "पाठ, नोट और संपर्क सूची से फ़ोन नंबर निकालें। स्थानीय नंबरों के लिए क्षेत्र चुनें, डुप्लिकेट हटाएँ और अंतरराष्ट्रीय सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Nomor Telepon",
+        description:
+          "Ekstrak nomor telepon dari teks, catatan, dan daftar kontak. Pilih wilayah untuk nomor lokal, hapus duplikat, lalu salin atau unduh daftar internasional.",
+      },
+      it: {
+        name: "Estrattore numeri di telefono",
+        description:
+          "Estrai numeri da testo, appunti e contatti. Scegli una regione per i numeri locali, rimuovi duplicati e copia o scarica un elenco internazionale.",
+      },
+      ja: {
+        name: "電話番号抽出ツール",
+        description:
+          "テキスト、メモ、連絡先リストから電話番号を抽出。国内番号の地域を選び、重複を除いて国際番号の一覧をコピー・保存できます。",
+      },
+      ko: {
+        name: "전화번호 추출기",
+        description:
+          "텍스트, 메모, 연락처 목록에서 전화번호를 추출합니다. 국내 번호의 지역을 선택하고 중복을 제거해 국제 번호 목록을 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Nombor Telefon",
+        description:
+          "Ekstrak nombor telefon daripada teks, nota dan senarai kenalan. Pilih rantau untuk nombor tempatan, buang pendua dan salin atau muat turun senarai antarabangsa.",
+      },
+      nl: {
+        name: "Telefoonnummers ophalen",
+        description:
+          "Haal telefoonnummers uit tekst en contactlijsten, kies een regio en kopieer of download een internationale lijst.",
+      },
+      no: {
+        name: "Hent telefonnumre",
+        description:
+          "Hent telefonnumre fra tekst og kontaktlister, velg region og kopier eller last ned en internasjonal liste.",
+      },
+      pl: {
+        name: "Wyodrębnianie numerów telefonów",
+        description:
+          "Wyodrębnij numery telefonów z tekstu i list kontaktów, wybierz region i skopiuj lub pobierz listę międzynarodową.",
+      },
+      pt: {
+        name: "Extrator de números de telefone",
+        description:
+          "Extraia números de textos, notas e contatos. Escolha uma região para números locais, remova duplicados e copie ou baixe uma lista internacional.",
+      },
+      ru: {
+        name: "Извлечение телефонных номеров",
+        description:
+          "Извлекайте телефонные номера из текста и списков контактов, выбирайте регион и копируйте или скачивайте международный список.",
+      },
+      sv: {
+        name: "Hämta telefonnummer",
+        description:
+          "Hämta telefonnummer från text och kontaktlistor, välj region och kopiera eller ladda ner en internationell lista.",
+      },
+      th: {
+        name: "เครื่องมือดึงหมายเลขโทรศัพท์",
+        description:
+          "ดึงหมายเลขโทรศัพท์จากข้อความ บันทึก และรายชื่อผู้ติดต่อ เลือกภูมิภาคสำหรับหมายเลขในประเทศ ลบรายการซ้ำและคัดลอกหรือดาวน์โหลดรายการระหว่างประเทศ",
+      },
+      tr: {
+        name: "Telefon Numarası Çıkarıcı",
+        description:
+          "Metin, not ve kişi listelerinden telefon numaralarını çıkarın. Yerel numaralar için bölge seçin, tekrarları kaldırın ve uluslararası listeyi kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất số điện thoại",
+        description:
+          "Trích xuất số điện thoại từ văn bản, ghi chú và danh sách liên hệ. Chọn khu vực cho số nội địa, xóa trùng và sao chép hoặc tải danh sách quốc tế.",
+      },
+      "zh-CN": {
+        name: "电话号码提取器",
+        description:
+          "从文本、笔记和联系人列表中提取电话号码。为本地号码选择地区、去除重复项并复制或下载国际号码列表。",
+      },
+      "zh-TW": {
+        name: "電話號碼擷取器",
+        description:
+          "從文字、筆記和聯絡人清單中擷取電話號碼。為本地號碼選擇地區、移除重複項目並複製或下載國際號碼清單。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["email-extractor", "text-redactor", "vcard-csv-converter"],
+  },
+  {
     slug: "photo-collage-maker",
     category: "image",
     icon: "layout-grid",
@@ -269862,6 +269995,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["public-key-inspection"],
     relatedTools: ["ssh-key-generator"],
+  },
+  "phone-number-extractor": {
+    slug: "phone-number-extractor",
+    category: "text",
+    icon: "phone",
+    tags: [
+      "phone number extractor",
+      "extract phone numbers from text",
+      "telephone numbers",
+      "mobile numbers",
+      "contact list",
+      "remove duplicate numbers",
+      "international calling codes",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج أرقام الهاتف",
+        description:
+          "استخرج أرقام الهاتف من النصوص والملاحظات وقوائم الاتصال. اختر منطقة للأرقام المحلية وأزل التكرارات وانسخ قائمة دولية أو نزّلها.",
+      },
+      de: {
+        name: "Telefonnummern extrahieren",
+        description:
+          "Extrahiere Telefonnummern aus Text und Kontaktlisten, wähle eine Region und kopiere oder lade eine internationale Liste herunter.",
+      },
+      en: {
+        name: "Phone Number Extractor",
+        description:
+          "Extract phone numbers from text, notes and contact lists. Choose a region for local numbers, remove duplicates and copy or download an international list.",
+      },
+      es: {
+        name: "Extractor de números de teléfono",
+        description:
+          "Extrae números de texto, notas y listas de contactos. Elige una región para números locales, elimina duplicados y copia o descarga una lista internacional.",
+      },
+      fr: {
+        name: "Extracteur de numéros de téléphone",
+        description:
+          "Extrayez les numéros de textes, notes et listes de contacts. Choisissez une région pour les numéros locaux, supprimez les doublons et copiez ou téléchargez la liste internationale.",
+      },
+      he: {
+        name: "מחלץ מספרי טלפון",
+        description:
+          "חלצו מספרי טלפון מטקסט, הערות ורשימות אנשי קשר. בחרו אזור למספרים מקומיים, הסירו כפילויות והעתיקו או הורידו רשימה בינלאומית.",
+      },
+      hi: {
+        name: "फ़ोन नंबर एक्सट्रैक्टर",
+        description:
+          "पाठ, नोट और संपर्क सूची से फ़ोन नंबर निकालें। स्थानीय नंबरों के लिए क्षेत्र चुनें, डुप्लिकेट हटाएँ और अंतरराष्ट्रीय सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Nomor Telepon",
+        description:
+          "Ekstrak nomor telepon dari teks, catatan, dan daftar kontak. Pilih wilayah untuk nomor lokal, hapus duplikat, lalu salin atau unduh daftar internasional.",
+      },
+      it: {
+        name: "Estrattore numeri di telefono",
+        description:
+          "Estrai numeri da testo, appunti e contatti. Scegli una regione per i numeri locali, rimuovi duplicati e copia o scarica un elenco internazionale.",
+      },
+      ja: {
+        name: "電話番号抽出ツール",
+        description:
+          "テキスト、メモ、連絡先リストから電話番号を抽出。国内番号の地域を選び、重複を除いて国際番号の一覧をコピー・保存できます。",
+      },
+      ko: {
+        name: "전화번호 추출기",
+        description:
+          "텍스트, 메모, 연락처 목록에서 전화번호를 추출합니다. 국내 번호의 지역을 선택하고 중복을 제거해 국제 번호 목록을 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Nombor Telefon",
+        description:
+          "Ekstrak nombor telefon daripada teks, nota dan senarai kenalan. Pilih rantau untuk nombor tempatan, buang pendua dan salin atau muat turun senarai antarabangsa.",
+      },
+      nl: {
+        name: "Telefoonnummers ophalen",
+        description:
+          "Haal telefoonnummers uit tekst en contactlijsten, kies een regio en kopieer of download een internationale lijst.",
+      },
+      no: {
+        name: "Hent telefonnumre",
+        description:
+          "Hent telefonnumre fra tekst og kontaktlister, velg region og kopier eller last ned en internasjonal liste.",
+      },
+      pl: {
+        name: "Wyodrębnianie numerów telefonów",
+        description:
+          "Wyodrębnij numery telefonów z tekstu i list kontaktów, wybierz region i skopiuj lub pobierz listę międzynarodową.",
+      },
+      pt: {
+        name: "Extrator de números de telefone",
+        description:
+          "Extraia números de textos, notas e contatos. Escolha uma região para números locais, remova duplicados e copie ou baixe uma lista internacional.",
+      },
+      ru: {
+        name: "Извлечение телефонных номеров",
+        description:
+          "Извлекайте телефонные номера из текста и списков контактов, выбирайте регион и копируйте или скачивайте международный список.",
+      },
+      sv: {
+        name: "Hämta telefonnummer",
+        description:
+          "Hämta telefonnummer från text och kontaktlistor, välj region och kopiera eller ladda ner en internationell lista.",
+      },
+      th: {
+        name: "เครื่องมือดึงหมายเลขโทรศัพท์",
+        description:
+          "ดึงหมายเลขโทรศัพท์จากข้อความ บันทึก และรายชื่อผู้ติดต่อ เลือกภูมิภาคสำหรับหมายเลขในประเทศ ลบรายการซ้ำและคัดลอกหรือดาวน์โหลดรายการระหว่างประเทศ",
+      },
+      tr: {
+        name: "Telefon Numarası Çıkarıcı",
+        description:
+          "Metin, not ve kişi listelerinden telefon numaralarını çıkarın. Yerel numaralar için bölge seçin, tekrarları kaldırın ve uluslararası listeyi kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất số điện thoại",
+        description:
+          "Trích xuất số điện thoại từ văn bản, ghi chú và danh sách liên hệ. Chọn khu vực cho số nội địa, xóa trùng và sao chép hoặc tải danh sách quốc tế.",
+      },
+      "zh-CN": {
+        name: "电话号码提取器",
+        description:
+          "从文本、笔记和联系人列表中提取电话号码。为本地号码选择地区、去除重复项并复制或下载国际号码列表。",
+      },
+      "zh-TW": {
+        name: "電話號碼擷取器",
+        description:
+          "從文字、筆記和聯絡人清單中擷取電話號碼。為本地號碼選擇地區、移除重複項目並複製或下載國際號碼清單。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["email-extractor", "text-redactor", "vcard-csv-converter"],
   },
   "photo-collage-maker": {
     slug: "photo-collage-maker",

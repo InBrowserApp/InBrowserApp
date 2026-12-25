@@ -1,0 +1,19 @@
+{
+  "region": "Land oder Region für lokale Nummern",
+  "international": "Nur international (+)",
+  "input": "Ausgangstext",
+  "placeholder": "Kontaktdaten, Notizen oder E-Mail-Signaturen einfügen",
+  "example": "Beispiel ausprobieren",
+  "sample": "Büro: +1 202-555-0148\nLondon: +44 20 7946 0958\nBüro: +12025550148",
+  "clear": "Löschen",
+  "unique": "Duplikate entfernen",
+  "output": "Telefonnummern",
+  "empty": "Eine Nummer pro Zeile",
+  "none": "Keine Nummern gefunden. Ergänze die + Ländervorwahl oder wähle ein Land oder eine Region.",
+  "limit": "Verwende höchstens 50.000 Zeichen auf einmal.",
+  "counts": "Gefunden: {total} · Aufgelistet: {count}",
+  "copy": "Nummern kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}
