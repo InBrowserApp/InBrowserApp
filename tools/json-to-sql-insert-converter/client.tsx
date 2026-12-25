@@ -9,7 +9,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, Eraser, Sparkles } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { limit, convert, validName, type Dialect } from "./core/convert"
+import { limit, prepare, validName, type Dialect } from "./core/convert"
 import type Messages from "./messages/en.json"
 const example = `[
   {"id":1, "name":"O'Neil", "active":true},
@@ -58,16 +58,13 @@ export default function JsonToSql({
     table: !validName(target.table, dialect),
     schema: !!target.schema && !validName(target.schema, dialect),
   }
-  const parsed = useMemo(
-    () =>
-      invalid.table || invalid.schema
-        ? undefined
-        : convert(source, dialect, target.table, target.schema),
-    [source, dialect, target, invalid.table, invalid.schema]
-  )
+  const parsed = useMemo(() => prepare(source, dialect), [source, dialect])
   const reading = status === "reading"
-  const result = !status && parsed?.sql ? parsed : null
-  const sql = result?.sql ?? ""
+  const result =
+    !status && !invalid.table && !invalid.schema && parsed && !parsed.error
+      ? parsed
+      : null
+  const sql = result?.sql(target.table, target.schema) ?? ""
   const issue = status ?? parsed?.error
   const error = issue && issue !== "reading" ? m[issue] : ""
   const clear = source || status

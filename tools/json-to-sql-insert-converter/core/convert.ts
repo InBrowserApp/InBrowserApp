@@ -14,14 +14,15 @@ function identifier(name: string) {
   return '"' + name.replaceAll('"', '""') + '"'
 }
 function quote(text: string, dialect: Dialect) {
-  // Carriage returns would be normalized to line feeds by a textarea or clipboard.
-  if (dialect === "SQLite" && text.includes("\r")) {
-    const hex = Array.from(encoder.encode(text), (byte) =>
-      byte.toString(16).padStart(2, "0")
-    ).join("")
-    return "CAST(X'" + hex + "' AS TEXT)"
-  }
   const escaped = text.replaceAll("'", "''")
+  // Keep line endings independent of clipboard normalization and SQLite database encoding.
+  if (dialect === "SQLite" && /[\r\n]/.test(text)) {
+    const encoded = escaped
+      .replaceAll("%", "%25")
+      .replaceAll("\r", "%0D")
+      .replaceAll("\n", "%0A")
+    return `replace(replace(replace('${encoded}', '%0D', char(13)), '%0A', char(10)), '%25', '%')`
+  }
   if (dialect === "PostgreSQL" && /[\\\r\n]/.test(text)) {
     return (
       "E'" +
@@ -51,12 +52,7 @@ function inspect(node: Node): "invalidText" | "invalidJson" | undefined {
   }
   return undefined
 }
-export function convert(
-  text: string,
-  dialect: Dialect,
-  table: string,
-  schema: string
-) {
+export function prepare(text: string, dialect: Dialect) {
   if (text.length > limit || encoder.encode(text).length > limit)
     return { error: "large" as const }
   if (!text.trim()) return
@@ -111,14 +107,8 @@ export function convert(
     const raw = text.slice(node.offset, node.offset + node.length)
     return node.type === "number" ? raw : quote(raw, dialect)
   }
-  const target = [schema, table].filter(Boolean).map(identifier).join(".")
-  const prefix =
-    "INSERT INTO " +
-    target +
-    " (" +
-    columns.map(identifier).join(", ") +
-    ") VALUES\n"
-  const statements: string[] = []
+  const header = " (" + columns.map(identifier).join(", ") + ") VALUES\n"
+  const batches: string[] = []
   for (let start = 0; start < rows.length; start += 500) {
     const values = rows
       .slice(start, start + 500)
@@ -126,10 +116,16 @@ export function convert(
         (row) =>
           "  (" + columns.map((k) => literal(row.get(k))).join(", ") + ")"
       )
-    statements.push(prefix + values.join(",\n") + ";")
+    batches.push(header + values.join(",\n") + ";")
   }
   return {
-    sql: statements.join("\n\n") + "\n",
+    sql(table: string, schema: string) {
+      const target = [schema, table].filter(Boolean).map(identifier).join(".")
+      return (
+        batches.map((batch) => "INSERT INTO " + target + batch).join("\n\n") +
+        "\n"
+      )
+    },
     rows: rows.length,
     columns: names.size,
   }

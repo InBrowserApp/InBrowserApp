@@ -2,12 +2,12 @@ import { DatabaseSync } from "node:sqlite"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { convert, limit, validName } from "./core/convert"
+import { prepare, limit, validName } from "./core/convert"
 import Tool from "./client"
 import m from "./messages/en.json"
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 afterEach(cleanup)
-const run = (text: string) => convert(text, "SQLite", "data", "")
+const run = (text: string) => prepare(text, "SQLite")
 test("inserts multiple SQLite batches with literal identifiers, text and missing keys", () => {
   const db = new DatabaseSync(":memory:")
   try {
@@ -24,12 +24,7 @@ test("inserts multiple SQLite batches with literal identifiers, text and missing
             ok: true,
           }
     )
-    const sql = convert(
-      JSON.stringify(rows),
-      "SQLite",
-      'test"data',
-      "main"
-    )!.sql!
+    const sql = run(JSON.stringify(rows))!.sql!('test"data', "main")
     expect(sql.match(/INSERT INTO/g)).toHaveLength(2)
     db.exec(sql)
     expect(
@@ -42,20 +37,35 @@ test("inserts multiple SQLite batches with literal identifiers, text and missing
     db.close()
   }
 })
+test.each(["UTF-8", "UTF-16le", "UTF-16be"])(
+  "preserves line endings and percent sequences in %s SQLite",
+  (encoding) => {
+    const db = new DatabaseSync(":memory:")
+    try {
+      db.exec(`PRAGMA encoding = '${encoding}'; CREATE TABLE data (v TEXT)`)
+      const v = "O'Neil\r\n🦋\n%0A%25%0D\r"
+      const sql = run(JSON.stringify({ v }))!.sql!("data", "")
+      db.exec(sql.replaceAll("\n", "\r\n"))
+      expect(db.prepare("SELECT v FROM data").get()).toEqual({ v })
+    } finally {
+      db.close()
+    }
+  }
+)
 test("preserves PostgreSQL number tokens, case and null distinctions", () => {
-  const r = convert(
+  const sql = prepare(
     '{"x":9007199254740993123,"X":2.400,"a":true,"b":false,"c":null,"d":"","o":{"n":1e20}}',
-    "PostgreSQL",
-    "data",
-    "public"
-  )
-  expect(r?.sql).toContain('INSERT INTO "public"."data" ("x", "X"')
-  expect(r?.sql).toContain(
+    "PostgreSQL"
+  )!.sql!("data", "public")
+  expect(sql).toContain('INSERT INTO "public"."data" ("x", "X"')
+  expect(sql).toContain(
     `(9007199254740993123, 2.400, TRUE, FALSE, NULL, '', '{"n":1e20}')`
   )
   expect(
-    convert(JSON.stringify({ x: "C:\\path\r\n" }), "PostgreSQL", "data", "")
-      ?.sql
+    prepare(JSON.stringify({ x: "C:\\path\r\n" }), "PostgreSQL")!.sql!(
+      "data",
+      ""
+    )
   ).toContain(String.raw`E'C:\\path\r\n'`)
   expect(run('{"x":1,"X":2}')?.error).toBe("invalidColumn")
 })
