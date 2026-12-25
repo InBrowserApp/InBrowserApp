@@ -1,0 +1,4 @@
+{
+  "name": "Wyodrębnianie komentarzy Word",
+  "description": "Wyodrębnij komentarze z plików Word DOCX z autorami, datami i zaznaczonym tekstem. Szukaj i eksportuj wyniki do CSV bez przesyłania."
+}

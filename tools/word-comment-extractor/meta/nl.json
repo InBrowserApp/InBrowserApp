@@ -1,0 +1,4 @@
+{
+  "name": "Word-opmerkingen extraheren",
+  "description": "Haal opmerkingen uit Word-DOCX met auteurs, datums en geselecteerde tekst. Zoek en exporteer treffers als CSV zonder upload."
+}

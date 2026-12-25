@@ -1,0 +1,4 @@
+{
+  "name": "Pengekstrak Komen Word",
+  "description": "Ekstrak komen daripada fail Word DOCX bersama pengarang, tarikh dan teks dipilih. Cari maklum balas dan eksport komen sepadan ke CSV tanpa memuat naik dokumen."
+}

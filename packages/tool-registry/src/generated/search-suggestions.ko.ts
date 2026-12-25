@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word 댓글 추출기",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Word 문서 정리",
     slug: "word-document-cleaner",
   },

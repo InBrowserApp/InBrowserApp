@@ -1,0 +1,4 @@
+{
+  "name": "Extraer comentarios de Word",
+  "description": "Extrae comentarios de DOCX con autores, fechas y texto seleccionado. Busca opiniones y exporta coincidencias a CSV sin subir el documento."
+}

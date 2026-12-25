@@ -1462,6 +1462,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "wind-chill-calculator": () => import("@tool/wind-chill-calculator/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
   "word-cloud-generator": () => import("@tool/word-cloud-generator/page"),
+  "word-comment-extractor": () => import("@tool/word-comment-extractor/page"),
   "word-document-cleaner": () => import("@tool/word-document-cleaner/page"),
   "word-scramble-maker": () => import("@tool/word-scramble-maker/page"),
   "word-search-maker": () => import("@tool/word-search-maker/page"),

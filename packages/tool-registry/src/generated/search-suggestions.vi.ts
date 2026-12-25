@@ -5864,6 +5864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Công cụ trích xuất nhận xét Word",
+    slug: "word-comment-extractor",
+  },
+  {
+    category: "document",
     name: "Công cụ dọn dẹp tài liệu Word",
     slug: "word-document-cleaner",
   },
