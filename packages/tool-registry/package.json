@@ -1007,6 +1007,7 @@
     "@tool/step-to-obj-converter": "workspace:*",
     "@tool/step-to-stl-converter": "workspace:*",
     "@tool/step-viewer": "workspace:*",
+    "@tool/steps-to-distance-calculator": "workspace:*",
     "@tool/stereo-channel-splitter": "workspace:*",
     "@tool/stereo-to-mono": "workspace:*",
     "@tool/stl-cut-and-scale": "workspace:*",

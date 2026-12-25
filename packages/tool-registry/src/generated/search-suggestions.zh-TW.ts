@@ -5003,6 +5003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "步數換算公里與英里計算器",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "左右聲道分離",
     slug: "stereo-channel-splitter",

@@ -133555,6 +133555,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["step-to-stl-converter", "step-to-glb-converter"],
   },
   {
+    slug: "steps-to-distance-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "steps to miles",
+      "steps to km",
+      "kilometers to steps",
+      "miles to steps",
+      "walking distance",
+      "step length",
+      "pedometer",
+      "10000 steps",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل الخطوات إلى أميال وكيلومترات",
+        description:
+          "حوّل الخطوات إلى أميال وكيلومترات أو قدّر عدد الخطوات لمسافة معينة. أدخل متوسط طول خطوتك أو احسبه من مشي مقاس.",
+      },
+      de: {
+        name: "Schritte in Kilometer und Meilen umrechnen",
+        description:
+          "Schritte in Kilometer und Meilen umrechnen oder die Schrittzahl für eine Strecke schätzen. Eigene Schrittlänge eingeben oder anhand einer gemessenen Strecke berechnen.",
+      },
+      en: {
+        name: "Steps to Miles and Kilometers Calculator",
+        description:
+          "Convert steps to miles and kilometers or estimate steps for a distance. Enter your average step length or calculate it from a measured walk.",
+      },
+      es: {
+        name: "Calculadora de pasos a kilómetros y millas",
+        description:
+          "Convierte pasos a kilómetros y millas o estima los pasos de una distancia. Introduce la longitud media de tu paso o calcúlala a partir de un recorrido medido.",
+      },
+      fr: {
+        name: "Convertisseur de pas en kilomètres et en miles",
+        description:
+          "Convertissez vos pas en kilomètres et en miles ou estimez le nombre de pas pour une distance. Saisissez votre longueur de pas moyenne ou calculez-la sur une distance mesurée.",
+      },
+      he: {
+        name: "מחשבון צעדים למיילים ולקילומטרים",
+        description:
+          "המרת צעדים למיילים ולקילומטרים או הערכת מספר הצעדים למרחק. הזינו אורך צעד ממוצע או חשבו אותו מהליכה מדודה.",
+      },
+      hi: {
+        name: "कदमों से किलोमीटर और मील की दूरी का कैलकुलेटर",
+        description:
+          "कदमों को किलोमीटर या मील में बदलें या दूरी से कदमों की संख्या का अनुमान लगाएं। औसत कदम की लंबाई डालें या मापी हुई दूरी से उसे निकालें।",
+      },
+      id: {
+        name: "Kalkulator Langkah ke Kilometer dan Mil",
+        description:
+          "Ubah langkah menjadi kilometer dan mil atau perkirakan jumlah langkah untuk suatu jarak. Masukkan panjang langkah rata-rata atau hitung dari jarak berjalan yang diukur.",
+      },
+      it: {
+        name: "Convertitore di passi in chilometri e miglia",
+        description:
+          "Converti i passi in chilometri e miglia o stima i passi necessari per una distanza. Inserisci la lunghezza media del passo o calcolala da un percorso misurato.",
+      },
+      ja: {
+        name: "歩数から距離を計算｜キロ・マイル換算",
+        description:
+          "歩数をキロメートルやマイルに換算し、距離から歩数も推定できます。平均歩幅を入力するか、実際に歩いた距離から計算します。",
+      },
+      ko: {
+        name: "걸음 수 거리 계산기: 킬로미터와 마일",
+        description:
+          "걸음 수를 킬로미터나 마일로 변환하거나 거리로 걸음 수를 추정합니다. 평균 보폭을 입력하거나 실제 걸은 거리로 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Langkah kepada Kilometer dan Batu",
+        description:
+          "Tukar langkah kepada kilometer dan batu atau anggarkan bilangan langkah untuk sesuatu jarak. Masukkan purata panjang langkah atau hitung daripada jarak berjalan yang diukur.",
+      },
+      nl: {
+        name: "Stappen naar kilometers en mijlen omrekenen",
+        description:
+          "Reken stappen om naar kilometers en mijlen of schat het aantal stappen voor een afstand. Vul je gemiddelde staplengte in of bereken die met een gemeten wandeling.",
+      },
+      no: {
+        name: "Gjør om skritt til kilometer og miles",
+        description:
+          "Gjør om skritt til kilometer og miles eller anslå antall skritt for en distanse. Oppgi gjennomsnittlig skrittlengde eller beregn den fra en oppmålt gåtur.",
+      },
+      pl: {
+        name: "Kalkulator kroków na kilometry i mile",
+        description:
+          "Przelicz kroki na kilometry i mile lub oszacuj liczbę kroków na danym dystansie. Podaj średnią długość kroku albo oblicz ją na podstawie zmierzonego spaceru.",
+      },
+      pt: {
+        name: "Calculadora de passos em quilômetros e milhas",
+        description:
+          "Converta passos em quilômetros e milhas ou estime os passos para uma distância. Informe o comprimento médio do passo ou calcule-o a partir de uma caminhada medida.",
+      },
+      ru: {
+        name: "Калькулятор шагов в километры и мили",
+        description:
+          "Переведите шаги в километры и мили или оцените число шагов для заданного расстояния. Укажите среднюю длину шага или рассчитайте её по измеренной прогулке.",
+      },
+      sv: {
+        name: "Omvandla steg till kilometer och miles",
+        description:
+          "Omvandla steg till kilometer och miles eller uppskatta antal steg för en sträcka. Ange din genomsnittliga steglängd eller beräkna den med en uppmätt promenad.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะทางจากจำนวนก้าว เป็นกิโลเมตรและไมล์",
+        description:
+          "แปลงจำนวนก้าวเป็นกิโลเมตรหรือไมล์ หรือประมาณจำนวนก้าวจากระยะทาง ใส่ความยาวก้าวเฉลี่ยหรือคำนวณจากการเดินในระยะที่วัดไว้",
+      },
+      tr: {
+        name: "Adımdan Kilometreye ve Mile Hesaplama",
+        description:
+          "Adımları kilometreye ve mile çevirin veya bir mesafe için adım sayısını tahmin edin. Ortalama adım uzunluğunuzu girin ya da ölçülmüş bir yürüyüşten hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ đổi số bước chân sang km và dặm",
+        description:
+          "Chuyển số bước chân sang kilômét hoặc dặm, hoặc ước tính số bước từ quãng đường. Nhập độ dài bước chân trung bình hoặc tính từ quãng đường đã đo.",
+      },
+      "zh-CN": {
+        name: "步数转公里和英里计算器",
+        description:
+          "将步数换算为公里或英里，也可根据距离估算步数。输入平均步长，或通过一段实测行程计算步长。",
+      },
+      "zh-TW": {
+        name: "步數換算公里與英里計算器",
+        description:
+          "將步數換算成公里或英里，或依距離估算步數。輸入平均步長，或從實際步行距離計算步長。",
+      },
+    },
+    relatedTools: [
+      "running-pace-calculator",
+      "unit-converter",
+      "speed-distance-time-calculator",
+    ],
+  },
+  {
     slug: "stereo-channel-splitter",
     category: "audio",
     icon: "split",
@@ -291528,6 +291666,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["step-to-stl-converter", "step-to-glb-converter"],
+  },
+  "steps-to-distance-calculator": {
+    slug: "steps-to-distance-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "steps to miles",
+      "steps to km",
+      "kilometers to steps",
+      "miles to steps",
+      "walking distance",
+      "step length",
+      "pedometer",
+      "10000 steps",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل الخطوات إلى أميال وكيلومترات",
+        description:
+          "حوّل الخطوات إلى أميال وكيلومترات أو قدّر عدد الخطوات لمسافة معينة. أدخل متوسط طول خطوتك أو احسبه من مشي مقاس.",
+      },
+      de: {
+        name: "Schritte in Kilometer und Meilen umrechnen",
+        description:
+          "Schritte in Kilometer und Meilen umrechnen oder die Schrittzahl für eine Strecke schätzen. Eigene Schrittlänge eingeben oder anhand einer gemessenen Strecke berechnen.",
+      },
+      en: {
+        name: "Steps to Miles and Kilometers Calculator",
+        description:
+          "Convert steps to miles and kilometers or estimate steps for a distance. Enter your average step length or calculate it from a measured walk.",
+      },
+      es: {
+        name: "Calculadora de pasos a kilómetros y millas",
+        description:
+          "Convierte pasos a kilómetros y millas o estima los pasos de una distancia. Introduce la longitud media de tu paso o calcúlala a partir de un recorrido medido.",
+      },
+      fr: {
+        name: "Convertisseur de pas en kilomètres et en miles",
+        description:
+          "Convertissez vos pas en kilomètres et en miles ou estimez le nombre de pas pour une distance. Saisissez votre longueur de pas moyenne ou calculez-la sur une distance mesurée.",
+      },
+      he: {
+        name: "מחשבון צעדים למיילים ולקילומטרים",
+        description:
+          "המרת צעדים למיילים ולקילומטרים או הערכת מספר הצעדים למרחק. הזינו אורך צעד ממוצע או חשבו אותו מהליכה מדודה.",
+      },
+      hi: {
+        name: "कदमों से किलोमीटर और मील की दूरी का कैलकुलेटर",
+        description:
+          "कदमों को किलोमीटर या मील में बदलें या दूरी से कदमों की संख्या का अनुमान लगाएं। औसत कदम की लंबाई डालें या मापी हुई दूरी से उसे निकालें।",
+      },
+      id: {
+        name: "Kalkulator Langkah ke Kilometer dan Mil",
+        description:
+          "Ubah langkah menjadi kilometer dan mil atau perkirakan jumlah langkah untuk suatu jarak. Masukkan panjang langkah rata-rata atau hitung dari jarak berjalan yang diukur.",
+      },
+      it: {
+        name: "Convertitore di passi in chilometri e miglia",
+        description:
+          "Converti i passi in chilometri e miglia o stima i passi necessari per una distanza. Inserisci la lunghezza media del passo o calcolala da un percorso misurato.",
+      },
+      ja: {
+        name: "歩数から距離を計算｜キロ・マイル換算",
+        description:
+          "歩数をキロメートルやマイルに換算し、距離から歩数も推定できます。平均歩幅を入力するか、実際に歩いた距離から計算します。",
+      },
+      ko: {
+        name: "걸음 수 거리 계산기: 킬로미터와 마일",
+        description:
+          "걸음 수를 킬로미터나 마일로 변환하거나 거리로 걸음 수를 추정합니다. 평균 보폭을 입력하거나 실제 걸은 거리로 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Langkah kepada Kilometer dan Batu",
+        description:
+          "Tukar langkah kepada kilometer dan batu atau anggarkan bilangan langkah untuk sesuatu jarak. Masukkan purata panjang langkah atau hitung daripada jarak berjalan yang diukur.",
+      },
+      nl: {
+        name: "Stappen naar kilometers en mijlen omrekenen",
+        description:
+          "Reken stappen om naar kilometers en mijlen of schat het aantal stappen voor een afstand. Vul je gemiddelde staplengte in of bereken die met een gemeten wandeling.",
+      },
+      no: {
+        name: "Gjør om skritt til kilometer og miles",
+        description:
+          "Gjør om skritt til kilometer og miles eller anslå antall skritt for en distanse. Oppgi gjennomsnittlig skrittlengde eller beregn den fra en oppmålt gåtur.",
+      },
+      pl: {
+        name: "Kalkulator kroków na kilometry i mile",
+        description:
+          "Przelicz kroki na kilometry i mile lub oszacuj liczbę kroków na danym dystansie. Podaj średnią długość kroku albo oblicz ją na podstawie zmierzonego spaceru.",
+      },
+      pt: {
+        name: "Calculadora de passos em quilômetros e milhas",
+        description:
+          "Converta passos em quilômetros e milhas ou estime os passos para uma distância. Informe o comprimento médio do passo ou calcule-o a partir de uma caminhada medida.",
+      },
+      ru: {
+        name: "Калькулятор шагов в километры и мили",
+        description:
+          "Переведите шаги в километры и мили или оцените число шагов для заданного расстояния. Укажите среднюю длину шага или рассчитайте её по измеренной прогулке.",
+      },
+      sv: {
+        name: "Omvandla steg till kilometer och miles",
+        description:
+          "Omvandla steg till kilometer och miles eller uppskatta antal steg för en sträcka. Ange din genomsnittliga steglängd eller beräkna den med en uppmätt promenad.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะทางจากจำนวนก้าว เป็นกิโลเมตรและไมล์",
+        description:
+          "แปลงจำนวนก้าวเป็นกิโลเมตรหรือไมล์ หรือประมาณจำนวนก้าวจากระยะทาง ใส่ความยาวก้าวเฉลี่ยหรือคำนวณจากการเดินในระยะที่วัดไว้",
+      },
+      tr: {
+        name: "Adımdan Kilometreye ve Mile Hesaplama",
+        description:
+          "Adımları kilometreye ve mile çevirin veya bir mesafe için adım sayısını tahmin edin. Ortalama adım uzunluğunuzu girin ya da ölçülmüş bir yürüyüşten hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ đổi số bước chân sang km và dặm",
+        description:
+          "Chuyển số bước chân sang kilômét hoặc dặm, hoặc ước tính số bước từ quãng đường. Nhập độ dài bước chân trung bình hoặc tính từ quãng đường đã đo.",
+      },
+      "zh-CN": {
+        name: "步数转公里和英里计算器",
+        description:
+          "将步数换算为公里或英里，也可根据距离估算步数。输入平均步长，或通过一段实测行程计算步长。",
+      },
+      "zh-TW": {
+        name: "步數換算公里與英里計算器",
+        description:
+          "將步數換算成公里或英里，或依距離估算步數。輸入平均步長，或從實際步行距離計算步長。",
+      },
+    },
+    relatedTools: [
+      "running-pace-calculator",
+      "unit-converter",
+      "speed-distance-time-calculator",
+    ],
   },
   "stereo-channel-splitter": {
     slug: "stereo-channel-splitter",

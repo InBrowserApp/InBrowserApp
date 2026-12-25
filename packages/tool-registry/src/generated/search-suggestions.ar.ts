@@ -5003,6 +5003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة تحويل الخطوات إلى أميال وكيلومترات",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "أداة فصل قنوات الستيريو",
     slug: "stereo-channel-splitter",

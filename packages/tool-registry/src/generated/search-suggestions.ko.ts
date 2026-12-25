@@ -5003,6 +5003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "걸음 수 거리 계산기: 킬로미터와 마일",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "스테레오 좌우 채널 분리",
     slug: "stereo-channel-splitter",

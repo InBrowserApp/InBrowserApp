@@ -5003,6 +5003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "Omvandla steg till kilometer och miles",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "Separera stereokanaler",
     slug: "stereo-channel-splitter",

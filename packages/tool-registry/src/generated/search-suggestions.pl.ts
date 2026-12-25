@@ -5003,6 +5003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator kroków na kilometry i mile",
+    slug: "steps-to-distance-calculator",
+  },
+  {
     category: "audio",
     name: "Rozdzielanie kanałów stereo",
     slug: "stereo-channel-splitter",

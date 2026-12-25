@@ -92002,6 +92002,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "steps-to-distance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "de",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "en",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "es",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "he",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "id",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "it",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "no",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "th",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "steps-to-distance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "stereo-channel-splitter",
     language: "ar",
   },
