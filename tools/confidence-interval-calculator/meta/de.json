@@ -1,0 +1,4 @@
+{
+  "name": "Konfidenzintervall-Rechner",
+  "description": "Berechne 90%-, 95%- oder 99%-Konfidenzintervalle für Mittelwert oder Anteil mit Student-t- oder Wilson-Grenzen."
+}

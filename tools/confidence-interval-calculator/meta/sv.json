@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna konfidensintervall",
+  "description": "Beräkna 90 %, 95 % eller 99 % konfidensintervall för medelvärde eller andel med Students t- eller Wilson-gränser."
+}

@@ -18862,6 +18862,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "confidence-interval-calculator",
+    language: "ar",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "de",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "en",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "es",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "fr",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "he",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "hi",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "id",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "it",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "ja",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "ko",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "ms",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "nl",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "no",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "pl",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "pt",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "ru",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "sv",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "th",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "tr",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "vi",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "confidence-interval-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cookie-parser",
     language: "ar",
   },

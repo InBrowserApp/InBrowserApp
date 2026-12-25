@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator przedziału ufności",
+  "description": "Oblicz 90%, 95% lub 99% przedział ufności dla średniej lub proporcji metodą t-Studenta lub Wilsona."
+}

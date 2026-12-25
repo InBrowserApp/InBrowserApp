@@ -1,0 +1,4 @@
+{
+  "name": "Betrouwbaarheidsinterval berekenen",
+  "description": "Bereken een 90%-, 95%- of 99%-betrouwbaarheidsinterval voor een gemiddelde of proportie met Student-t- of Wilson-grenzen."
+}

@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Selang Keyakinan",
+    slug: "confidence-interval-calculator",
+  },
+  {
     category: "web",
     name: "Penghurai Cookie",
     slug: "cookie-parser",

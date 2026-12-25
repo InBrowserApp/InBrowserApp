@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Selang Kepercayaan",
+  "description": "Hitung selang kepercayaan 90%, 95%, atau 99% untuk rata-rata atau proporsi dengan selang t Student atau skor Wilson."
+}

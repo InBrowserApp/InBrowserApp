@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de intervalos de confianza",
+    slug: "confidence-interval-calculator",
+  },
+  {
     category: "web",
     name: "Analizador de Cookies",
     slug: "cookie-parser",

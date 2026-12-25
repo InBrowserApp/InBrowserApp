@@ -1,0 +1,4 @@
+{
+  "name": "Confidence Interval Calculator",
+  "description": "Calculate a 90%, 95% or 99% confidence interval for a mean or proportion. Get Student’s t limits from sample statistics or Wilson limits from counts."
+}

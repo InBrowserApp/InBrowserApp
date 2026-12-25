@@ -267,6 +267,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "compound-interest-calculator": () =>
     import("@tool/compound-interest-calculator/page"),
   "concrete-calculator": () => import("@tool/concrete-calculator/page"),
+  "confidence-interval-calculator": () =>
+    import("@tool/confidence-interval-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
   "coordinate-plane-generator": () =>
     import("@tool/coordinate-plane-generator/page"),

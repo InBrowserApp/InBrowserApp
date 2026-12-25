@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice d’intervalle de confiance",
+  "description": "Calculez un intervalle de confiance à 90 %, 95 % ou 99 % pour une moyenne ou une proportion. Obtenez les limites t de Student ou de Wilson."
+}

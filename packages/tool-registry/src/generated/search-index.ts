@@ -26716,6 +26716,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "confidence-interval-calculator",
+    category: "math",
+    icon: "chart-candlestick",
+    tags: [
+      "confidence interval",
+      "margin of error",
+      "standard error",
+      "sample mean",
+      "proportion",
+      "Student t",
+      "Wilson score",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة فترة الثقة",
+        description:
+          "احسب فترة ثقة 90% أو 95% أو 99% لمتوسط أو نسبة باستخدام فترة t لستودنت أو فترة ويلسون.",
+      },
+      de: {
+        name: "Konfidenzintervall-Rechner",
+        description:
+          "Berechne 90%-, 95%- oder 99%-Konfidenzintervalle für Mittelwert oder Anteil mit Student-t- oder Wilson-Grenzen.",
+      },
+      en: {
+        name: "Confidence Interval Calculator",
+        description:
+          "Calculate a 90%, 95% or 99% confidence interval for a mean or proportion. Get Student’s t limits from sample statistics or Wilson limits from counts.",
+      },
+      es: {
+        name: "Calculadora de intervalos de confianza",
+        description:
+          "Calcula un intervalo de confianza del 90%, 95% o 99% para una media o proporción. Obtén límites t de Student o de Wilson.",
+      },
+      fr: {
+        name: "Calculatrice d’intervalle de confiance",
+        description:
+          "Calculez un intervalle de confiance à 90 %, 95 % ou 99 % pour une moyenne ou une proportion. Obtenez les limites t de Student ou de Wilson.",
+      },
+      he: {
+        name: "מחשבון רווח סמך",
+        description:
+          "חשבו רווח סמך של 90%, 95% או 99% לממוצע או שיעור באמצעות רווח t של סטודנט או רווח וילסון.",
+      },
+      hi: {
+        name: "विश्वास अंतराल कैलकुलेटर",
+        description:
+          "माध्य या अनुपात का 90%, 95% या 99% विश्वास अंतराल निकालें। नमूना आँकड़ों से स्टूडेंट t या गणना से विल्सन सीमाएँ पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Selang Kepercayaan",
+        description:
+          "Hitung selang kepercayaan 90%, 95%, atau 99% untuk rata-rata atau proporsi dengan selang t Student atau skor Wilson.",
+      },
+      it: {
+        name: "Calcolatrice intervallo di confidenza",
+        description:
+          "Calcola un intervallo di confidenza al 90%, 95% o 99% per media o proporzione. Ottieni limiti t di Student o di Wilson.",
+      },
+      ja: {
+        name: "信頼区間計算機",
+        description:
+          "平均または割合の90%、95%、99%信頼区間を計算。標本統計量からStudentのt区間、度数からWilson区間を求めます。",
+      },
+      ko: {
+        name: "신뢰구간 계산기",
+        description:
+          "평균 또는 비율의 90%, 95%, 99% 신뢰구간을 계산합니다. 표본 통계량으로 스튜던트 t 구간을, 횟수로 윌슨 구간을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Selang Keyakinan",
+        description:
+          "Kira selang keyakinan 90%, 95% atau 99% bagi min atau perkadaran menggunakan selang t Student atau skor Wilson.",
+      },
+      nl: {
+        name: "Betrouwbaarheidsinterval berekenen",
+        description:
+          "Bereken een 90%-, 95%- of 99%-betrouwbaarheidsinterval voor een gemiddelde of proportie met Student-t- of Wilson-grenzen.",
+      },
+      no: {
+        name: "Beregn konfidensintervall",
+        description:
+          "Beregn 90 %, 95 % eller 99 % konfidensintervall for gjennomsnitt eller andel med Students t- eller Wilson-grenser.",
+      },
+      pl: {
+        name: "Kalkulator przedziału ufności",
+        description:
+          "Oblicz 90%, 95% lub 99% przedział ufności dla średniej lub proporcji metodą t-Studenta lub Wilsona.",
+      },
+      pt: {
+        name: "Calculadora de intervalo de confiança",
+        description:
+          "Calcule intervalo de confiança de 90%, 95% ou 99% para média ou proporção. Obtenha limites t de Student ou de Wilson.",
+      },
+      ru: {
+        name: "Калькулятор доверительного интервала",
+        description:
+          "Рассчитайте 90%, 95% или 99% доверительный интервал для среднего или доли методом t Стьюдента или Уилсона.",
+      },
+      sv: {
+        name: "Beräkna konfidensintervall",
+        description:
+          "Beräkna 90 %, 95 % eller 99 % konfidensintervall för medelvärde eller andel med Students t- eller Wilson-gränser.",
+      },
+      th: {
+        name: "เครื่องคำนวณช่วงความเชื่อมั่น",
+        description:
+          "คำนวณช่วงความเชื่อมั่น 90%, 95% หรือ 99% สำหรับค่าเฉลี่ยหรือสัดส่วน หาขอบเขต Student’s t จากสถิติตัวอย่าง หรือ Wilson จากจำนวนครั้ง",
+      },
+      tr: {
+        name: "Güven Aralığı Hesaplayıcı",
+        description:
+          "Ortalama veya oran için %90, %95 ya da %99 güven aralığı hesaplayın. Student t veya Wilson sınırlarını bulun.",
+      },
+      vi: {
+        name: "Máy tính khoảng tin cậy",
+        description:
+          "Tính khoảng tin cậy 90%, 95% hoặc 99% cho trung bình hay tỷ lệ. Tìm khoảng Student t từ thống kê mẫu hoặc khoảng Wilson từ số lần.",
+      },
+      "zh-CN": {
+        name: "置信区间计算器",
+        description:
+          "计算均值或比例的 90%、95% 或 99% 置信区间。根据样本统计量求 Student t 区间，或根据计数求 Wilson 区间。",
+      },
+      "zh-TW": {
+        name: "信賴區間計算機",
+        description:
+          "計算平均數或比例的 90%、95% 或 99% 信賴區間。根據樣本統計量求 Student t 區間，或根據計數求 Wilson 區間。",
+      },
+    },
+  },
+  {
     slug: "cookie-parser",
     category: "web",
     icon: "network",
