@@ -1,0 +1,20 @@
+{
+  "input": "Dane JSON",
+  "paste": "Wklej obiekt lub tablicę JSON",
+  "sample": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "open": "Otwórz JSON",
+  "output": "Kod Python",
+  "name": "Nazwa modelu",
+  "copy": "Kopiuj kod",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "download": "Pobierz .py",
+  "empty": "Wklej JSON lub wczytaj przykład, aby wygenerować modele Pydantic.",
+  "invalid": "Sprawdź składnię JSON i usuń powtarzające się klucze.",
+  "root": "Użyj obiektu lub tablicy JSON.",
+  "badName": "Użyj niezarezerwowanej nazwy zaczynającej się od A–Z. Maksymalnie 64 litery ASCII, cyfry lub podkreślenia.",
+  "limit": "Użyj mniejszego przykładu. Limity to 1 MiB, 32 poziomy, 2 000 pól i 200 modeli.",
+  "read": "Nie udało się odczytać pliku. Spróbuj innego pliku JSON.",
+  "unknown": "Sprawdź pola oznaczone Any. Przykład nie określa jednego typu."
+}

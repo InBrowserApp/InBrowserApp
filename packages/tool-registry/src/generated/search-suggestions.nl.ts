@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON naar Pydantic",
+    slug: "json-to-pydantic",
+  },
+  {
+    category: "json",
     name: "JSON → TOML-converter",
     slug: "json-to-toml-converter",
   },

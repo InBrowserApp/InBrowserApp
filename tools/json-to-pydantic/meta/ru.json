@@ -1,0 +1,4 @@
+{
+  "name": "JSON в Pydantic",
+  "description": "Создавайте модели Pydantic v2 из JSON для Python и FastAPI. Определяйте вложенные типы, отсутствующие поля и псевдонимы локально."
+}

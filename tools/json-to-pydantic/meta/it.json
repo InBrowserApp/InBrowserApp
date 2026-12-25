@@ -1,0 +1,4 @@
+{
+  "name": "JSON in Pydantic",
+  "description": "Genera modelli Pydantic v2 da JSON per Python e FastAPI. Deduce localmente tipi annidati, campi mancanti e alias. Copia il codice o scarica un file Python."
+}

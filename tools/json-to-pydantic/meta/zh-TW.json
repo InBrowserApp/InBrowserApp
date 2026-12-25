@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Pydantic",
+  "description": "從 JSON 產生用於 Python 和 FastAPI 的 Pydantic v2 模型。在本機推斷巢狀型別、缺少的欄位和別名，複製程式碼或下載 Python 檔案。"
+}

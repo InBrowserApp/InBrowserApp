@@ -1,0 +1,4 @@
+{
+  "name": "JSON ל־Pydantic",
+  "description": "צרו מודלי Pydantic v2 מ־JSON עבור Python ו־FastAPI. הסיקו טיפוסים מקוננים, שדות חסרים וכינויים מקומית."
+}

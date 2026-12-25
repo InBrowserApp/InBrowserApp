@@ -1,0 +1,20 @@
+{
+  "input": "JSON girdisi",
+  "paste": "Bir JSON nesnesi veya dizisi yapıştırın",
+  "sample": "Örneği kullan",
+  "clear": "Temizle",
+  "open": "JSON aç",
+  "output": "Python kodu",
+  "name": "Model adı",
+  "copy": "Kodu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": ".py indir",
+  "empty": "Pydantic modelleri oluşturmak için JSON yapıştırın veya örneği yükleyin.",
+  "invalid": "JSON sözdizimini kontrol edin ve yinelenen anahtarları kaldırın.",
+  "root": "Bir JSON nesnesi veya dizisi kullanın.",
+  "badName": "A–Z ile başlayan, ayrılmış olmayan bir ad kullanın. En fazla 64 ASCII harfi, rakam veya alt çizgi girin.",
+  "limit": "Daha küçük örnek kullanın. Sınırlar 1 MiB, 32 düzey, 2.000 alan ve 200 model içerir.",
+  "read": "Dosya okunamadı. Başka bir JSON dosyası deneyin.",
+  "unknown": "Any ile işaretlenen alanları inceleyin. Örnek tek bir tür belirlemiyor."
+}

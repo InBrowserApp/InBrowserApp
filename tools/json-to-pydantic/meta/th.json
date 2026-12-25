@@ -1,0 +1,4 @@
+{
+  "name": "แปลง JSON เป็น Pydantic",
+  "description": "สร้างโมเดล Pydantic v2 จาก JSON สำหรับ Python และ FastAPI อนุมานชนิดซ้อน ฟิลด์ที่ขาด และชื่อแทนในเครื่อง แล้วคัดลอกโค้ดหรือดาวน์โหลดไฟล์ Python"
+}
