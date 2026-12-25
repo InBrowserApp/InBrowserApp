@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "Calculadora de piso laminado, vinílico e de madeira",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "Visualizador de imagens de disquete",
     slug: "floppy-disk-image-viewer",

@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "حاسبة كميات الباركيه والأرضيات",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "عارض صور الأقراص المرنة",
     slug: "floppy-disk-image-viewer",

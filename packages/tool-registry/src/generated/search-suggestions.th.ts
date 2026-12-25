@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณจำนวนกล่องวัสดุปูพื้น",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดูอิมเมจฟลอปปีดิสก์",
     slug: "floppy-disk-image-viewer",

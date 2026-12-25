@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "Calculateur de parquet, stratifié et vinyle",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "Visionneuse d’images de disquettes",
     slug: "floppy-disk-image-viewer",

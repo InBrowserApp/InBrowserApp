@@ -438,6 +438,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "flashcard-maker": () => import("@tool/flashcard-maker/page"),
   "flip-a-coin": () => import("@tool/flip-a-coin/page"),
   "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
+  "flooring-calculator": () => import("@tool/flooring-calculator/page"),
   "floppy-disk-image-viewer": () =>
     import("@tool/floppy-disk-image-viewer/page"),
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),

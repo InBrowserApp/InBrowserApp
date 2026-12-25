@@ -1728,6 +1728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "math",
+    name: "Gulvkalkulator",
+    slug: "flooring-calculator",
+  },
+  {
     category: "developer",
     name: "Viser for diskettavbildninger",
     slug: "floppy-disk-image-viewer",
