@@ -1,0 +1,15 @@
+{
+  "sides": "Type dobbelsteen",
+  "count": "Aantal dobbelstenen",
+  "modifier": "Bonus of aftrek",
+  "roll": "Gooien",
+  "latest": "Laatste worp",
+  "total": "Totaal",
+  "history": "Recente worpen",
+  "clear": "Geschiedenis wissen",
+  "copy": "Worp kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "invalid": "Vul een geheel getal van −999 tot en met 999 in.",
+  "unavailable": "Gooien is niet gelukt. Probeer het opnieuw in een browser die Web Crypto ondersteunt."
+}

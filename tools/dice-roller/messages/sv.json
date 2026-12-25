@@ -1,0 +1,15 @@
+{
+  "sides": "Tärningstyp",
+  "count": "Antal tärningar",
+  "modifier": "Modifikation",
+  "roll": "Slå tärning",
+  "latest": "Senaste slaget",
+  "total": "Summa",
+  "history": "Senaste slagen",
+  "clear": "Rensa historiken",
+  "copy": "Kopiera slaget",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "invalid": "Ange ett heltal från −999 till 999.",
+  "unavailable": "Det gick inte att slå tärning. Försök igen i en webbläsare som stöder Web Crypto."
+}

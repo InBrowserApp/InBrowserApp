@@ -34196,6 +34196,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unit-converter", "scientific-calculator"],
   },
   {
+    slug: "dice-roller",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "dices",
+    tags: [
+      "dice roller",
+      "roll a die",
+      "virtual dice",
+      "d6",
+      "d20",
+      "d100",
+      "tabletop",
+      "board games",
+    ],
+    locales: {
+      ar: {
+        name: "رمي النرد أونلاين",
+        description:
+          "ارمِ حتى 20 حجر نرد من d4 إلى d100. اطّلع على نتيجة كل حجر، وأضف قيمة إلى المجموع أو اطرحها منه، ثم انسخ النتيجة للعبة لوحية أو لعبة تقمّص أدوار أو نشاط صفي.",
+      },
+      de: {
+        name: "Online-Würfel",
+        description:
+          "Wirf bis zu 20 virtuelle Würfel vom d4 bis zum d100. Sieh alle Einzelwürfe, rechne einen Bonus oder Abzug ein und kopiere die Summe für Brettspiele, Rollenspiele oder den Unterricht.",
+      },
+      en: {
+        name: "Dice Roller",
+        description:
+          "Roll up to 20 virtual dice from d4 to d100. See each result, add or subtract a modifier, and copy the total for a board game, tabletop RPG or classroom activity.",
+      },
+      es: {
+        name: "Lanzador de dados online",
+        description:
+          "Tira hasta 20 dados virtuales, del d4 al d100. Consulta cada resultado, suma o resta un modificador y copia el total para juegos de mesa, partidas de rol o actividades en clase.",
+      },
+      fr: {
+        name: "Lancer de dés en ligne",
+        description:
+          "Lancez jusqu’à 20 dés virtuels du d4 au d100. Consultez chaque résultat, appliquez un bonus ou un malus et copiez le total pour un jeu de rôle, un jeu de société ou un cours.",
+      },
+      he: {
+        name: "הטלת קוביות אונליין",
+        description:
+          "הטילו עד 20 קוביות מסוג אחד לבחירתכם, מ־d4 עד d100. בדקו את התוצאה של כל קובייה, הוסיפו או הפחיתו ערך מהסכום והעתיקו את התוצאה למשחק לוח, למשחק תפקידים או לפעילות בכיתה.",
+      },
+      hi: {
+        name: "ऑनलाइन पासा फेंकें",
+        description:
+          "d4 से d100 तक का पासा चुनें और एक साथ अधिकतम 20 पासे फेंकें। हर पासे का अंक देखें, कुल में अंक जोड़ें या घटाएँ और नतीजा कॉपी करें। बोर्ड गेम, टेबलटॉप आरपीजी और कक्षा की गतिविधियों में इस्तेमाल करें।",
+      },
+      id: {
+        name: "Lempar Dadu Online",
+        description:
+          "Lempar hingga 20 dadu virtual sekaligus, dari d4 hingga d100. Lihat hasil tiap dadu, tambahkan atau kurangi nilai pengubah, lalu salin totalnya untuk permainan papan, RPG meja, atau kegiatan kelas.",
+      },
+      it: {
+        name: "Lancio di dadi online",
+        description:
+          "Lancia fino a 20 dadi virtuali dal d4 al d100. Controlla ogni risultato, applica un bonus o una penalità e copia il totale per giochi da tavolo, giochi di ruolo o attività in classe.",
+      },
+      ja: {
+        name: "オンラインサイコロ",
+        description:
+          "d4 から d100 までのサイコロを一度に最大 20 個まで振れます。個々の出目を確認し、補正値を加減した合計をコピーできます。ボードゲームや TRPG、授業の確率実験に。",
+      },
+      ko: {
+        name: "온라인 주사위 굴리기",
+        description:
+          "d4부터 d100까지 주사위 종류를 골라 한 번에 최대 20개를 굴려 보세요. 각 주사위의 눈을 확인하고 보정값을 더하거나 뺀 합계를 복사해 보드게임, TRPG, 수업에 활용할 수 있습니다.",
+      },
+      ms: {
+        name: "Baling Dadu Dalam Talian",
+        description:
+          "Baling sehingga 20 dadu maya serentak, daripada d4 hingga d100. Lihat hasil setiap dadu, tambah atau tolak nilai pelaras dan salin jumlahnya untuk permainan papan, RPG meja atau aktiviti kelas.",
+      },
+      nl: {
+        name: "Online dobbelstenen gooien",
+        description:
+          "Gooi tot 20 virtuele dobbelstenen van d4 tot d100. Bekijk elke uitkomst, tel een bonus op of trek punten af en kopieer het totaal voor een bordspel, rollenspel of les.",
+      },
+      no: {
+        name: "Kast terning på nett",
+        description:
+          "Kast opptil 20 digitale terninger fra d4 til d100. Se hvert resultat, legg til eller trekk fra poeng og kopier summen til brettspill, rollespill eller undervisning.",
+      },
+      pl: {
+        name: "Rzut kostką online",
+        description:
+          "Rzuć nawet 20 kośćmi od d4 do d100. Sprawdź wynik na każdej kości, dodaj premię lub odejmij karę i skopiuj sumę do gry planszowej, sesji RPG lub ćwiczenia na lekcji.",
+      },
+      pt: {
+        name: "Rolador de dados online",
+        description:
+          "Role até 20 dados virtuais, do d4 ao d100. Confira cada resultado, aplique um bônus ou uma penalidade e copie o total para jogos de tabuleiro, RPG de mesa ou atividades em aula.",
+      },
+      ru: {
+        name: "Бросок кубиков онлайн",
+        description:
+          "Бросайте до 20 игральных костей от d4 до d100. Смотрите результат каждой кости, прибавляйте бонус или вычитайте штраф и копируйте итог для настольной игры, ролевой сессии или урока.",
+      },
+      sv: {
+        name: "Kasta tärning online",
+        description:
+          "Slå upp till 20 digitala tärningar från d4 till d100. Se varje resultat, lägg till eller dra av poäng och kopiera summan för brädspel, rollspel eller lektioner.",
+      },
+      th: {
+        name: "ทอยลูกเต๋าออนไลน์",
+        description:
+          "ทอยลูกเต๋าเสมือนพร้อมกันได้สูงสุด 20 ลูก เลือกชนิดตั้งแต่ d4 ถึง d100 ดูแต้มของแต่ละลูก บวกหรือลบแต้มปรับ แล้วคัดลอกผลรวมไปใช้ในบอร์ดเกม เกมสวมบทบาทบนโต๊ะ หรือกิจกรรมในชั้นเรียน",
+      },
+      tr: {
+        name: "Online Zar Atma",
+        description:
+          "d4’ten d100’e kadar bir zar türü seçip aynı anda en fazla 20 zar atın. Her zarı ayrı ayrı görün, bonusa veya cezaya göre toplamı değiştirip oyun ya da ders için kopyalayın.",
+      },
+      vi: {
+        name: "Gieo xúc xắc trực tuyến",
+        description:
+          "Gieo cùng lúc tối đa 20 viên xúc xắc ảo, từ d4 đến d100. Xem điểm từng viên, cộng hoặc trừ điểm điều chỉnh rồi sao chép tổng điểm để chơi board game, nhập vai trên bàn hoặc học xác suất.",
+      },
+      "zh-CN": {
+        name: "在线掷骰子",
+        description:
+          "可选 d4 到 d100 等多种骰子，一次最多掷 20 颗。查看每颗骰子的点数，加减修正值并复制总点数，适合桌游、跑团和课堂活动。",
+      },
+      "zh-TW": {
+        name: "線上擲骰子",
+        description:
+          "從 d4 到 d100，多種骰子任選，一次最多可擲 20 顆。查看每顆骰子的點數，加減修正值並複製總點數，適合桌遊、跑團及課堂活動。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "flip-a-coin",
+      "random-number-generator",
+      "probability-distribution-calculator",
+      "online-scoreboard",
+    ],
+  },
+  {
     slug: "dicom-viewer",
     category: "image",
     icon: "scan-line",
@@ -183331,6 +183471,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["unit-converter", "scientific-calculator"],
+  },
+  "dice-roller": {
+    slug: "dice-roller",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "dices",
+    tags: [
+      "dice roller",
+      "roll a die",
+      "virtual dice",
+      "d6",
+      "d20",
+      "d100",
+      "tabletop",
+      "board games",
+    ],
+    locales: {
+      ar: {
+        name: "رمي النرد أونلاين",
+        description:
+          "ارمِ حتى 20 حجر نرد من d4 إلى d100. اطّلع على نتيجة كل حجر، وأضف قيمة إلى المجموع أو اطرحها منه، ثم انسخ النتيجة للعبة لوحية أو لعبة تقمّص أدوار أو نشاط صفي.",
+      },
+      de: {
+        name: "Online-Würfel",
+        description:
+          "Wirf bis zu 20 virtuelle Würfel vom d4 bis zum d100. Sieh alle Einzelwürfe, rechne einen Bonus oder Abzug ein und kopiere die Summe für Brettspiele, Rollenspiele oder den Unterricht.",
+      },
+      en: {
+        name: "Dice Roller",
+        description:
+          "Roll up to 20 virtual dice from d4 to d100. See each result, add or subtract a modifier, and copy the total for a board game, tabletop RPG or classroom activity.",
+      },
+      es: {
+        name: "Lanzador de dados online",
+        description:
+          "Tira hasta 20 dados virtuales, del d4 al d100. Consulta cada resultado, suma o resta un modificador y copia el total para juegos de mesa, partidas de rol o actividades en clase.",
+      },
+      fr: {
+        name: "Lancer de dés en ligne",
+        description:
+          "Lancez jusqu’à 20 dés virtuels du d4 au d100. Consultez chaque résultat, appliquez un bonus ou un malus et copiez le total pour un jeu de rôle, un jeu de société ou un cours.",
+      },
+      he: {
+        name: "הטלת קוביות אונליין",
+        description:
+          "הטילו עד 20 קוביות מסוג אחד לבחירתכם, מ־d4 עד d100. בדקו את התוצאה של כל קובייה, הוסיפו או הפחיתו ערך מהסכום והעתיקו את התוצאה למשחק לוח, למשחק תפקידים או לפעילות בכיתה.",
+      },
+      hi: {
+        name: "ऑनलाइन पासा फेंकें",
+        description:
+          "d4 से d100 तक का पासा चुनें और एक साथ अधिकतम 20 पासे फेंकें। हर पासे का अंक देखें, कुल में अंक जोड़ें या घटाएँ और नतीजा कॉपी करें। बोर्ड गेम, टेबलटॉप आरपीजी और कक्षा की गतिविधियों में इस्तेमाल करें।",
+      },
+      id: {
+        name: "Lempar Dadu Online",
+        description:
+          "Lempar hingga 20 dadu virtual sekaligus, dari d4 hingga d100. Lihat hasil tiap dadu, tambahkan atau kurangi nilai pengubah, lalu salin totalnya untuk permainan papan, RPG meja, atau kegiatan kelas.",
+      },
+      it: {
+        name: "Lancio di dadi online",
+        description:
+          "Lancia fino a 20 dadi virtuali dal d4 al d100. Controlla ogni risultato, applica un bonus o una penalità e copia il totale per giochi da tavolo, giochi di ruolo o attività in classe.",
+      },
+      ja: {
+        name: "オンラインサイコロ",
+        description:
+          "d4 から d100 までのサイコロを一度に最大 20 個まで振れます。個々の出目を確認し、補正値を加減した合計をコピーできます。ボードゲームや TRPG、授業の確率実験に。",
+      },
+      ko: {
+        name: "온라인 주사위 굴리기",
+        description:
+          "d4부터 d100까지 주사위 종류를 골라 한 번에 최대 20개를 굴려 보세요. 각 주사위의 눈을 확인하고 보정값을 더하거나 뺀 합계를 복사해 보드게임, TRPG, 수업에 활용할 수 있습니다.",
+      },
+      ms: {
+        name: "Baling Dadu Dalam Talian",
+        description:
+          "Baling sehingga 20 dadu maya serentak, daripada d4 hingga d100. Lihat hasil setiap dadu, tambah atau tolak nilai pelaras dan salin jumlahnya untuk permainan papan, RPG meja atau aktiviti kelas.",
+      },
+      nl: {
+        name: "Online dobbelstenen gooien",
+        description:
+          "Gooi tot 20 virtuele dobbelstenen van d4 tot d100. Bekijk elke uitkomst, tel een bonus op of trek punten af en kopieer het totaal voor een bordspel, rollenspel of les.",
+      },
+      no: {
+        name: "Kast terning på nett",
+        description:
+          "Kast opptil 20 digitale terninger fra d4 til d100. Se hvert resultat, legg til eller trekk fra poeng og kopier summen til brettspill, rollespill eller undervisning.",
+      },
+      pl: {
+        name: "Rzut kostką online",
+        description:
+          "Rzuć nawet 20 kośćmi od d4 do d100. Sprawdź wynik na każdej kości, dodaj premię lub odejmij karę i skopiuj sumę do gry planszowej, sesji RPG lub ćwiczenia na lekcji.",
+      },
+      pt: {
+        name: "Rolador de dados online",
+        description:
+          "Role até 20 dados virtuais, do d4 ao d100. Confira cada resultado, aplique um bônus ou uma penalidade e copie o total para jogos de tabuleiro, RPG de mesa ou atividades em aula.",
+      },
+      ru: {
+        name: "Бросок кубиков онлайн",
+        description:
+          "Бросайте до 20 игральных костей от d4 до d100. Смотрите результат каждой кости, прибавляйте бонус или вычитайте штраф и копируйте итог для настольной игры, ролевой сессии или урока.",
+      },
+      sv: {
+        name: "Kasta tärning online",
+        description:
+          "Slå upp till 20 digitala tärningar från d4 till d100. Se varje resultat, lägg till eller dra av poäng och kopiera summan för brädspel, rollspel eller lektioner.",
+      },
+      th: {
+        name: "ทอยลูกเต๋าออนไลน์",
+        description:
+          "ทอยลูกเต๋าเสมือนพร้อมกันได้สูงสุด 20 ลูก เลือกชนิดตั้งแต่ d4 ถึง d100 ดูแต้มของแต่ละลูก บวกหรือลบแต้มปรับ แล้วคัดลอกผลรวมไปใช้ในบอร์ดเกม เกมสวมบทบาทบนโต๊ะ หรือกิจกรรมในชั้นเรียน",
+      },
+      tr: {
+        name: "Online Zar Atma",
+        description:
+          "d4’ten d100’e kadar bir zar türü seçip aynı anda en fazla 20 zar atın. Her zarı ayrı ayrı görün, bonusa veya cezaya göre toplamı değiştirip oyun ya da ders için kopyalayın.",
+      },
+      vi: {
+        name: "Gieo xúc xắc trực tuyến",
+        description:
+          "Gieo cùng lúc tối đa 20 viên xúc xắc ảo, từ d4 đến d100. Xem điểm từng viên, cộng hoặc trừ điểm điều chỉnh rồi sao chép tổng điểm để chơi board game, nhập vai trên bàn hoặc học xác suất.",
+      },
+      "zh-CN": {
+        name: "在线掷骰子",
+        description:
+          "可选 d4 到 d100 等多种骰子，一次最多掷 20 颗。查看每颗骰子的点数，加减修正值并复制总点数，适合桌游、跑团和课堂活动。",
+      },
+      "zh-TW": {
+        name: "線上擲骰子",
+        description:
+          "從 d4 到 d100，多種骰子任選，一次最多可擲 20 顆。查看每顆骰子的點數，加減修正值並複製總點數，適合桌遊、跑團及課堂活動。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "flip-a-coin",
+      "random-number-generator",
+      "probability-distribution-calculator",
+      "online-scoreboard",
+    ],
   },
   "dicom-viewer": {
     slug: "dicom-viewer",

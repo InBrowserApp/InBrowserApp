@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "random",
+    name: "線上擲骰子",
+    slug: "dice-roller",
+  },
+  {
     category: "image",
     name: "DICOM 檢視器",
     slug: "dicom-viewer",

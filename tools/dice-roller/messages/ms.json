@@ -1,0 +1,15 @@
+{
+  "sides": "Jenis dadu",
+  "count": "Bilangan dadu",
+  "modifier": "Nilai pelaras",
+  "roll": "Baling dadu",
+  "latest": "Balingan terakhir",
+  "total": "Jumlah",
+  "history": "Sejarah balingan",
+  "clear": "Padam sejarah",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Masukkan integer antara −999 dengan 999.",
+  "unavailable": "Dadu tidak dapat dibaling. Cuba lagi dengan pelayar yang menyokong Web Crypto."
+}

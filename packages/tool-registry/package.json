@@ -263,6 +263,7 @@
     "@tool/depth-of-field-simulator": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dew-point-calculator": "workspace:*",
+    "@tool/dice-roller": "workspace:*",
     "@tool/dicom-viewer": "workspace:*",
     "@tool/dimensional-weight-calculator": "workspace:*",
     "@tool/discount-calculator": "workspace:*",

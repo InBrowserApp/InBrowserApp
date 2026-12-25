@@ -1,0 +1,15 @@
+{
+  "sides": "骰子種類",
+  "count": "骰子顆數",
+  "modifier": "修正值",
+  "roll": "擲骰子",
+  "latest": "本次結果",
+  "total": "總點數",
+  "history": "最近擲骰紀錄",
+  "clear": "清除紀錄",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "invalid": "請輸入 −999 到 999 之間的整數。",
+  "unavailable": "無法擲骰子。請改用支援 Web Crypto 的瀏覽器再試一次。"
+}

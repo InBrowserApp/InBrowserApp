@@ -1,0 +1,15 @@
+{
+  "sides": "Terningtype",
+  "count": "Antall terninger",
+  "modifier": "Tillegg eller fratrekk",
+  "roll": "Kast terning",
+  "latest": "Siste kast",
+  "total": "Sum",
+  "history": "Kasthistorikk",
+  "clear": "Tøm historikken",
+  "copy": "Kopier kastet",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "invalid": "Skriv inn et heltall fra −999 til 999.",
+  "unavailable": "Kunne ikke kaste terningene. Prøv igjen i en nettleser som støtter Web Crypto."
+}

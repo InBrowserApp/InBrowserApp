@@ -1,0 +1,15 @@
+{
+  "sides": "Tipo de dado",
+  "count": "Número de dados",
+  "modifier": "Modificador",
+  "roll": "Tirar dados",
+  "latest": "Última tirada",
+  "total": "Total",
+  "history": "Tiradas recientes",
+  "clear": "Borrar historial",
+  "copy": "Copiar tirada",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "invalid": "Introduce un número entero entre −999 y 999.",
+  "unavailable": "No se pudieron tirar los dados. Vuelve a intentarlo con un navegador compatible con Web Crypto."
+}

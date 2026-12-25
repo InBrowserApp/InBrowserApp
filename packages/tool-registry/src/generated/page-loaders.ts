@@ -329,6 +329,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/depth-of-field-simulator/page"),
   "device-information": () => import("@tool/device-information/page"),
   "dew-point-calculator": () => import("@tool/dew-point-calculator/page"),
+  "dice-roller": () => import("@tool/dice-roller/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "dimensional-weight-calculator": () =>
     import("@tool/dimensional-weight-calculator/page"),

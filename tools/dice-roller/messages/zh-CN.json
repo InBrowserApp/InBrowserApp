@@ -1,0 +1,15 @@
+{
+  "sides": "骰子类型",
+  "count": "骰子数量",
+  "modifier": "修正值",
+  "roll": "掷骰子",
+  "latest": "本次结果",
+  "total": "总点数",
+  "history": "最近记录",
+  "clear": "清空记录",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "invalid": "请输入 −999 到 999 之间的整数。",
+  "unavailable": "掷骰子失败。请使用支持 Web Crypto 的浏览器重试。"
+}
