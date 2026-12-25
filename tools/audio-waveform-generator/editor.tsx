@@ -3,8 +3,7 @@ import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Download } from "@workspace/ui/icons"
-import { chartSvg } from "@workspace/ui/lib/chart-export"
-import { exportPng } from "@workspace/ui/lib/svg-to-png"
+import { chartSvg, chartPng } from "@workspace/ui/lib/chart-export"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { waveform } from "./core/wave"
 import type { Messages } from "./client"
@@ -42,15 +41,8 @@ export function Editor({
   async function save(format: "png" | "svg") {
     setStatus("saving")
     try {
-      let blob = chartSvg(svg.current!)
-      if (format === "png") {
-        const url = URL.createObjectURL(blob)
-        try {
-          blob = await exportPng(url, 1)
-        } finally {
-          URL.revokeObjectURL(url)
-        }
-      }
+      const source = chartSvg(svg.current!)
+      const blob = format === "png" ? await chartPng(source, 1) : source
       downloadBlob(
         blob,
         file.name.replace(/\.[^.]+$/, "") + "-waveform." + format
@@ -83,30 +75,28 @@ export function Editor({
       onChange={() => setStatus(undefined)}
       className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_19rem] [&_button]:min-h-11"
     >
-      <div className="grid min-w-0 gap-4">
-        <div
-          className="overflow-hidden rounded-xl border bg-white"
-          style={{
-            backgroundImage:
-              "conic-gradient(#e4e4e7 25%, transparent 0 50%, #e4e4e7 0 75%, transparent 0)",
-            backgroundSize: "20px 20px",
-          }}
+      <div
+        className="min-w-0 overflow-hidden rounded-xl border bg-white"
+        style={{
+          backgroundImage:
+            "conic-gradient(#e4e4e7 25%, transparent 0 50%, #e4e4e7 0 75%, transparent 0)",
+          backgroundSize: "20px 20px",
+        }}
+      >
+        <svg
+          ref={svg}
+          className="block h-auto w-full"
+          role="img"
+          aria-label={m.preview}
+          width={width}
+          height={height}
+          viewBox={"0 0 2400 " + viewHeight}
         >
-          <svg
-            ref={svg}
-            className="block h-auto w-full"
-            role="img"
-            aria-label={m.preview}
-            width={width}
-            height={height}
-            viewBox={"0 0 2400 " + viewHeight}
-          >
-            {!transparent && (
-              <rect width="100%" height="100%" fill={background} />
-            )}
-            <path fill={color} d={path} />
-          </svg>
-        </div>
+          {!transparent && (
+            <rect width="100%" height="100%" fill={background} />
+          )}
+          <path fill={color} d={path} />
+        </svg>
       </div>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 lg:row-span-2">
         <div
