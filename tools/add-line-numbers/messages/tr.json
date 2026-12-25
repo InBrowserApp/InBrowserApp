@@ -1,0 +1,22 @@
+{
+  "source": "Orijinal metin",
+  "paste": "Buraya liste, döküm veya kod yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Mikrofonu kontrol et\nRöportajı kaydet\n\nYedek kopya kaydet",
+  "clear": "Temizle",
+  "start": "Başlangıç numarası",
+  "hint": "Baştaki sıfırlar için 001 kullanın.",
+  "invalid": "0 veya daha büyük, 1 ila 9 basamaklı bir sayı girin.",
+  "separator": "Ayırıcı",
+  "space": "Boşluk",
+  "tab": "Sekme",
+  "blank": "Boş satırları numaralandır",
+  "output": "Numaralı metin",
+  "prompt": "Numaralı satırlar burada görünecek",
+  "count": "Numaralandırılan satır: {count}",
+  "large": "En fazla 100.000 satır ve 1.000.000 UTF-16 kod birimi kullanın. Daha küçük bir bölüm deneyin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT olarak kaydet"
+}

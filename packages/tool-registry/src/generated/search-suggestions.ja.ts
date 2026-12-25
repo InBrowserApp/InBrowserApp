@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "テキストに行番号を付ける",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "各行に接頭辞・接尾辞を追加",
     slug: "add-prefix-suffix",
   },

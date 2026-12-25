@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "إضافة أرقام الأسطر إلى النص",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "إضافة نص إلى بداية الأسطر ونهايتها",
     slug: "add-prefix-suffix",
   },

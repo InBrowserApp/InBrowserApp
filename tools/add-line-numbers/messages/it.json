@@ -1,0 +1,22 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla qui un elenco, una trascrizione o del codice",
+  "example": "Prova un esempio",
+  "sample": "Controlla il microfono\nRegistra l’intervista\n\nSalva una copia di backup",
+  "clear": "Cancella",
+  "start": "Inizia da",
+  "hint": "Usa 001 per gli zeri iniziali.",
+  "invalid": "Inserisci da 1 a 9 cifre, con un valore pari o superiore a 0.",
+  "separator": "Separatore",
+  "space": "Spazio",
+  "tab": "Tabulazione",
+  "blank": "Numera le righe vuote",
+  "output": "Testo numerato",
+  "prompt": "Le righe numerate appariranno qui",
+  "count": "Righe numerate: {count}",
+  "large": "Usa al massimo 100.000 righe e 1.000.000 di unità di codice UTF-16. Prova una sezione più piccola.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Salva TXT"
+}

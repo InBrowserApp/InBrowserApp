@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "टेक्स्ट में पंक्ति नंबर जोड़ें",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "पंक्तियों में प्रीफ़िक्स और सफ़िक्स जोड़ें",
     slug: "add-prefix-suffix",
   },

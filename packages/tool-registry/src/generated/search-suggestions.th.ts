@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "ใส่หมายเลขบรรทัดให้ข้อความ",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "เพิ่มข้อความต้นและท้ายแต่ละบรรทัด",
     slug: "add-prefix-suffix",
   },

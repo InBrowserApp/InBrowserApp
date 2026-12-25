@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Legg til linjenumre i tekst",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "Legg til prefiks og suffiks på linjer",
     slug: "add-prefix-suffix",
   },

@@ -1,0 +1,22 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak hier een lijst, transcript of code",
+  "example": "Voorbeeld proberen",
+  "sample": "Controleer de microfoon\nNeem het interview op\n\nSla een reservekopie op",
+  "clear": "Wissen",
+  "start": "Begin bij",
+  "hint": "Gebruik 001 voor voorloopnullen.",
+  "invalid": "Voer 1 tot 9 cijfers in, met een waarde van 0 of hoger.",
+  "separator": "Scheidingsteken",
+  "space": "Spatie",
+  "tab": "Tab",
+  "blank": "Lege regels nummeren",
+  "output": "Genummerde tekst",
+  "prompt": "De genummerde regels verschijnen hier",
+  "count": "Genummerde regels: {count}",
+  "large": "Gebruik maximaal 100.000 regels en 1.000.000 UTF-16-code-eenheden. Probeer een kleiner gedeelte.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT opslaan"
+}

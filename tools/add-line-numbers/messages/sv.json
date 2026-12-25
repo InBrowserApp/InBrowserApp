@@ -1,0 +1,22 @@
+{
+  "source": "Originaltext",
+  "paste": "Klistra in en lista, transkription eller kod här",
+  "example": "Prova exempel",
+  "sample": "Kontrollera mikrofonen\nSpela in intervjun\n\nSpara en säkerhetskopia",
+  "clear": "Rensa",
+  "start": "Börja på",
+  "hint": "Använd 001 för inledande nollor.",
+  "invalid": "Ange 1 till 9 siffror med ett värde på minst 0.",
+  "separator": "Avgränsare",
+  "space": "Blanksteg",
+  "tab": "Tabb",
+  "blank": "Numrera tomma rader",
+  "output": "Numrerad text",
+  "prompt": "Numrerade rader visas här",
+  "count": "Numrerade rader: {count}",
+  "large": "Använd högst 100 000 rader och 1 000 000 UTF-16-kodenheter. Prova ett mindre avsnitt.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Spara TXT"
+}

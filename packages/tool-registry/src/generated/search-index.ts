@@ -2225,6 +2225,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "add-line-numbers",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "add line numbers",
+      "number lines",
+      "numbered list",
+      "line numbering",
+      "prepend numbers",
+      "sequential numbers",
+      "zero padding",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة أرقام الأسطر إلى النص",
+        description:
+          "رقّم أسطر قائمة أو تفريغ نصي أو مقطع شيفرة. حدّد رقم البداية، واحتفظ بالأصفار البادئة، وتخطَّ الأسطر الفارغة، ثم انسخ النص أو نزّله.",
+      },
+      de: {
+        name: "Zeilennummern zu Text hinzufügen",
+        description:
+          "Nummeriere jede Zeile einer Liste, eines Transkripts oder Codeausschnitts. Lege die Startnummer fest, behalte führende Nullen, überspringe Leerzeilen und kopiere oder lade den Text herunter.",
+      },
+      en: {
+        name: "Add Line Numbers to Text",
+        description:
+          "Number each line of a list, transcript or code snippet. Set the starting number, keep leading zeros, skip blank lines and copy or download the numbered text.",
+      },
+      es: {
+        name: "Añadir números de línea al texto",
+        description:
+          "Numera cada línea de una lista, transcripción o fragmento de código. Elige el número inicial, conserva los ceros iniciales, omite líneas vacías y copia o descarga el texto.",
+      },
+      fr: {
+        name: "Ajouter des numéros de ligne à un texte",
+        description:
+          "Numérotez chaque ligne d’une liste, d’une transcription ou d’un extrait de code. Choisissez le numéro de départ, conservez les zéros initiaux, ignorez les lignes vides et copiez ou téléchargez le texte.",
+      },
+      he: {
+        name: "הוספת מספרי שורות לטקסט",
+        description:
+          "מספרו כל שורה ברשימה, בתמליל או בקטע קוד. בחרו מספר התחלתי, שמרו אפסים מובילים, דלגו על שורות ריקות והעתיקו או הורידו את הטקסט.",
+      },
+      hi: {
+        name: "टेक्स्ट में पंक्ति नंबर जोड़ें",
+        description:
+          "सूची, बातचीत के लिखित रूप या कोड की हर पंक्ति को नंबर दें। शुरुआती नंबर तय करें, शुरू के शून्य रखें, खाली पंक्तियाँ छोड़ें और परिणाम कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Tambahkan Nomor Baris ke Teks",
+        description:
+          "Nomori setiap baris daftar, transkrip, atau cuplikan kode. Atur nomor awal, pertahankan nol di depan, lewati baris kosong, lalu salin atau unduh teks.",
+      },
+      it: {
+        name: "Aggiungere numeri di riga al testo",
+        description:
+          "Numera ogni riga di un elenco, una trascrizione o un frammento di codice. Imposta il numero iniziale, mantieni gli zeri iniziali, salta le righe vuote e copia o scarica il testo.",
+      },
+      ja: {
+        name: "テキストに行番号を付ける",
+        description:
+          "リスト、書き起こし、コードの各行に番号を付けます。開始番号の設定、先頭のゼロの保持、空行のスキップができ、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트에 줄 번호 매기기",
+        description:
+          "목록, 녹취록 또는 코드의 각 줄에 번호를 매깁니다. 시작 번호와 앞자리 0을 설정하고 빈 줄을 건너뛴 다음 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Tambah Nombor Baris pada Teks",
+        description:
+          "Nomborkan setiap baris senarai, transkrip atau petikan kod. Tetapkan nombor mula, kekalkan sifar di hadapan, langkau baris kosong dan salin atau muat turun teks.",
+      },
+      nl: {
+        name: "Regelnummers toevoegen aan tekst",
+        description:
+          "Nummer elke regel van een lijst, transcript of codefragment. Kies het startnummer, behoud voorloopnullen, sla lege regels over en kopieer of download de tekst.",
+      },
+      no: {
+        name: "Legg til linjenumre i tekst",
+        description:
+          "Nummerer hver linje i en liste, transkripsjon eller kodebit. Velg startnummer, behold innledende nuller, hopp over tomme linjer og kopier eller last ned teksten.",
+      },
+      pl: {
+        name: "Dodaj numery wierszy do tekstu",
+        description:
+          "Ponumeruj wiersze listy, transkrypcji lub fragmentu kodu. Ustaw numer początkowy, zachowaj zera wiodące, pomiń puste wiersze i skopiuj lub pobierz tekst.",
+      },
+      pt: {
+        name: "Adicionar números de linha ao texto",
+        description:
+          "Numere cada linha de uma lista, transcrição ou trecho de código. Defina o número inicial, mantenha zeros à esquerda, ignore linhas em branco e copie ou baixe o texto.",
+      },
+      ru: {
+        name: "Добавить номера строк к тексту",
+        description:
+          "Пронумеруйте строки списка, расшифровки или фрагмента кода. Задайте начальный номер, сохраните ведущие нули, пропустите пустые строки и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Lägg till radnummer i text",
+        description:
+          "Numrera varje rad i en lista, transkription eller kodsnutt. Välj startnummer, behåll inledande nollor, hoppa över tomma rader och kopiera eller ladda ner texten.",
+      },
+      th: {
+        name: "ใส่หมายเลขบรรทัดให้ข้อความ",
+        description:
+          "ใส่หมายเลขแต่ละบรรทัดในรายการ บทถอดเสียง หรือโค้ด กำหนดเลขเริ่มต้น เก็บศูนย์นำหน้า ข้ามบรรทัดว่าง แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Metne Satır Numarası Ekle",
+        description:
+          "Liste, döküm veya kod parçacığındaki satırları numaralandırın. Başlangıç numarasını belirleyin, baştaki sıfırları koruyun, boş satırları atlayın ve metni kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Thêm số dòng vào văn bản",
+        description:
+          "Đánh số từng dòng trong danh sách, bản chép lời hoặc đoạn mã. Đặt số bắt đầu, giữ số 0 ở đầu, bỏ qua dòng trống và sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "为文本添加行号",
+        description:
+          "为列表、文字记录或代码片段的每一行添加编号。设置起始编号、保留前导零、跳过空行，并复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "為文字加入行號",
+        description:
+          "為清單、逐字稿或程式碼片段的每一行編號。設定起始編號、保留前導零、略過空白行，並複製或下載結果。",
+      },
+    },
+  },
+  {
     slug: "add-prefix-suffix",
     category: "text",
     icon: "braces",

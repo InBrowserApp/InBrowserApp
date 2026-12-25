@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트에 줄 번호 매기기",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "각 줄에 접두사와 접미사 추가",
     slug: "add-prefix-suffix",
   },

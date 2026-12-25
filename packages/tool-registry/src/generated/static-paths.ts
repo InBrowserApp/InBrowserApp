@@ -1566,6 +1566,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "add-line-numbers",
+    language: "ar",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "de",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "en",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "es",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "fr",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "he",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "hi",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "id",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "it",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "ja",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "ko",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "ms",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "nl",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "no",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "pl",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "pt",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "ru",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "sv",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "th",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "tr",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "vi",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "zh-CN",
+  },
+  {
+    slug: "add-line-numbers",
+    language: "zh-TW",
+  },
+  {
     slug: "add-prefix-suffix",
     language: "ar",
   },

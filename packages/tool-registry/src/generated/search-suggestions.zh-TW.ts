@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "為文字加入行號",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "為每行加入前綴和後綴",
     slug: "add-prefix-suffix",
   },

@@ -89,6 +89,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "הוספת מספרי שורות לטקסט",
+    slug: "add-line-numbers",
+  },
+  {
+    category: "text",
     name: "הוספת קידומת וסיומת לשורות",
     slug: "add-prefix-suffix",
   },

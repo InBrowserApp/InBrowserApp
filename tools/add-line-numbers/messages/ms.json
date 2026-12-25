@@ -1,0 +1,22 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampalkan senarai, transkrip atau kod di sini",
+  "example": "Cuba contoh",
+  "sample": "Periksa mikrofon\nRakam temu bual\n\nSimpan sandaran",
+  "clear": "Kosongkan",
+  "start": "Mula pada",
+  "hint": "Gunakan 001 untuk sifar di hadapan.",
+  "invalid": "Masukkan 1 hingga 9 digit dengan nilai sekurang-kurangnya 0.",
+  "separator": "Pemisah",
+  "space": "Ruang",
+  "tab": "Tab",
+  "blank": "Nomborkan baris kosong",
+  "output": "Teks bernombor",
+  "prompt": "Baris bernombor akan muncul di sini",
+  "count": "Baris yang dinomborkan: {count}",
+  "large": "Gunakan sehingga 100,000 baris dan 1,000,000 unit kod UTF-16. Cuba bahagian yang lebih kecil.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Simpan TXT"
+}

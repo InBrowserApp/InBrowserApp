@@ -1,0 +1,22 @@
+{
+  "source": "Texto original",
+  "paste": "Cole aqui uma lista, transcrição ou código",
+  "example": "Experimentar exemplo",
+  "sample": "Verificar o microfone\nGravar a entrevista\n\nSalvar uma cópia de segurança",
+  "clear": "Limpar",
+  "start": "Começar em",
+  "hint": "Use 001 para zeros à esquerda.",
+  "invalid": "Digite de 1 a 9 dígitos, com valor igual ou maior que 0.",
+  "separator": "Separador",
+  "space": "Espaço",
+  "tab": "Tabulação",
+  "blank": "Numerar linhas em branco",
+  "output": "Texto numerado",
+  "prompt": "As linhas numeradas aparecerão aqui",
+  "count": "Linhas numeradas: {count}",
+  "large": "Use até 100.000 linhas e 1.000.000 de unidades de código UTF-16. Tente uma seção menor.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Salvar TXT"
+}
