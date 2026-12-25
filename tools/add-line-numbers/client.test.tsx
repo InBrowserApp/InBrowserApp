@@ -48,6 +48,11 @@ test("exports the live result and retains settings after clearing", async () => 
   expect(save.disabled).toBe(true)
   fireEvent.click(screen.getByText(m.example))
   expect(input.value).toBe(m.sample)
+  fireEvent.change(input, { target: { value: "\n".repeat(100001) } })
+  expect(input.getAttribute("aria-describedby")).toBe(
+    screen.getByRole("alert").id
+  )
+  expect(save.disabled).toBe(true)
   fireEvent.change(input, { target: { value: "x\n\ny" } })
   fireEvent.change(screen.getByLabelText(m.start), { target: { value: "-3" } })
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)

@@ -53,6 +53,10 @@ export default function AddLineNumbers({
           </div>
           <Textarea
             ref={source}
+            aria-invalid={result.error === "large"}
+            aria-describedby={
+              result.error === "large" ? id + "-limit" : undefined
+            }
             id={id}
             className={editor}
             spellCheck={false}
@@ -111,7 +115,11 @@ export default function AddLineNumbers({
             {m.blank}
           </label>
           {result.error === "large" && (
-            <p role="alert" className="text-sm text-destructive">
+            <p
+              id={id + "-limit"}
+              role="alert"
+              className="text-sm text-destructive"
+            >
               {m.large}
             </p>
           )}
