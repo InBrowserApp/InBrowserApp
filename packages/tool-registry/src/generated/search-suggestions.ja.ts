@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "ウエスト身長比計算機",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "壁紙必要量計算機",
     slug: "wallpaper-calculator",
   },

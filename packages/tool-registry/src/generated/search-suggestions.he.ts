@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון יחס היקף מותניים לגובה",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון טפטים",
     slug: "wallpaper-calculator",
   },

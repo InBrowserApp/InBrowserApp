@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcul du rapport du tour de taille à la taille",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de papier peint",
     slug: "wallpaper-calculator",
   },

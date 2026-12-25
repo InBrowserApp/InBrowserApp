@@ -149593,6 +149593,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "waist-to-height-ratio-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "waist to height ratio",
+      "WHtR",
+      "waist circumference",
+      "half your height",
+      "central adiposity",
+      "waist height calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة محيط الخصر إلى الطول",
+        description:
+          "احسب نسبة محيط الخصر إلى الطول بالسنتيمتر أو البوصة، وقارن محيط خصرك بنصف طولك واطّلع على النطاقات المرجعية للبالغين وفق NICE.",
+      },
+      de: {
+        name: "Taille-zu-Größe-Verhältnis berechnen",
+        description:
+          "Berechne dein Taille-zu-Größe-Verhältnis (WHtR) in Zentimetern oder Zoll und vergleiche es mit den NICE-Referenzbereichen für Erwachsene.",
+      },
+      en: {
+        name: "Waist-to-Height Ratio Calculator",
+        description:
+          "Calculate your waist-to-height ratio (WHtR) in centimeters or inches. Compare your waist with half your height and see the NICE adult reference ranges.",
+      },
+      es: {
+        name: "Calculadora de índice cintura-altura",
+        description:
+          "Calcula tu índice cintura-altura (WHtR) en centímetros o pulgadas y compáralo con los intervalos de referencia del NICE para adultos.",
+      },
+      fr: {
+        name: "Calcul du rapport du tour de taille à la taille",
+        description:
+          "Calculez votre rapport du tour de taille à la taille (WHtR) en centimètres ou en pouces et comparez-le aux valeurs de référence du NICE pour les adultes.",
+      },
+      he: {
+        name: "מחשבון יחס היקף מותניים לגובה",
+        description:
+          "חשבו את יחס היקף המותניים לגובה בסנטימטרים או באינצ׳ים, השוו את ההיקף למחצית הגובה ובדקו את טווחי הייחוס למבוגרים של NICE.",
+      },
+      hi: {
+        name: "कमर और लंबाई के अनुपात का कैलकुलेटर",
+        description:
+          "सेंटीमीटर या इंच में कमर और लंबाई का अनुपात (WHtR) निकालें और वयस्कों के लिए NICE की संदर्भ सीमाएँ देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Lingkar Pinggang terhadap Tinggi Badan",
+        description:
+          "Hitung rasio lingkar pinggang terhadap tinggi badan (WHtR) dalam sentimeter atau inci dan lihat rentang acuan NICE untuk orang dewasa.",
+      },
+      it: {
+        name: "Calcolo del rapporto vita-altezza",
+        description:
+          "Calcola il rapporto vita-altezza (WHtR) in centimetri o pollici e confrontalo con gli intervalli di riferimento NICE per adulti.",
+      },
+      ja: {
+        name: "ウエスト身長比計算機",
+        description:
+          "ウエスト身長比（WHtR）をセンチまたはインチで計算。ウエストと身長の半分を比較し、NICEの成人向け基準を確認できます。",
+      },
+      ko: {
+        name: "키 대비 허리둘레 비율 계산기",
+        description:
+          "센티미터 또는 인치로 키 대비 허리둘레 비율(WHtR)을 계산하고, 허리둘레를 키의 절반 및 NICE 성인 기준 범위와 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Pinggang kepada Tinggi",
+        description:
+          "Kira nisbah pinggang kepada tinggi (WHtR) dalam sentimeter atau inci dan lihat julat rujukan NICE untuk orang dewasa.",
+      },
+      nl: {
+        name: "Taille-lengteverhouding berekenen",
+        description:
+          "Bereken je taille-lengteverhouding (WHtR) in centimeters of inches en vergelijk die met de NICE-referentiewaarden voor volwassenen.",
+      },
+      no: {
+        name: "Beregn midje-høyde-forhold",
+        description:
+          "Beregn midje-høyde-forholdet (WHtR) i centimeter eller tommer og sammenlign med NICEs referanseområder for voksne.",
+      },
+      pl: {
+        name: "Kalkulator stosunku obwodu talii do wzrostu",
+        description:
+          "Oblicz stosunek obwodu talii do wzrostu w centymetrach lub calach. Porównaj talię z połową wzrostu i sprawdź zakresy referencyjne NICE dla dorosłych.",
+      },
+      pt: {
+        name: "Calculadora da relação cintura-altura",
+        description:
+          "Calcule a relação cintura-altura (WHtR) em centímetros ou polegadas e compare com os intervalos de referência do NICE para adultos.",
+      },
+      ru: {
+        name: "Калькулятор отношения талии к росту",
+        description:
+          "Рассчитайте отношение окружности талии к росту в сантиметрах или дюймах, сравните талию с половиной роста и узнайте референсные диапазоны NICE для взрослых.",
+      },
+      sv: {
+        name: "Beräkna midja-längdkvot",
+        description:
+          "Beräkna din midja-längdkvot (WHtR) i centimeter eller tum och jämför med NICE:s referensintervall för vuxna.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนรอบเอวต่อส่วนสูง",
+        description:
+          "คำนวณอัตราส่วนรอบเอวต่อส่วนสูง (WHtR) เป็นเซนติเมตรหรือนิ้ว และดูช่วงอ้างอิงสำหรับผู้ใหญ่ของ NICE",
+      },
+      tr: {
+        name: "Bel-Boy Oranı Hesaplama",
+        description:
+          "Bel-boy oranınızı santimetre veya inç cinsinden hesaplayın. Bel çevrenizi boyunuzun yarısıyla karşılaştırın ve NICE yetişkin referans aralıklarını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ vòng eo trên chiều cao",
+        description:
+          "Tính tỷ lệ vòng eo trên chiều cao (WHtR) bằng centimet hoặc inch và xem các khoảng tham chiếu NICE cho người lớn.",
+      },
+      "zh-CN": {
+        name: "腰高比计算器",
+        description:
+          "以厘米或英寸计算腰高比（腰围身高比，WHtR），比较腰围与身高的一半，并查看 NICE 成人参考范围。",
+      },
+      "zh-TW": {
+        name: "腰高比計算器",
+        description:
+          "以公分或英吋計算腰高比（腰圍身高比，WHtR），比較腰圍與身高的一半，並查看 NICE 成人參考範圍。",
+      },
+    },
+    relatedTools: ["bmi-calculator", "body-fat-calculator", "unit-converter"],
+  },
+  {
     slug: "wallpaper-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
@@ -305361,6 +305492,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "circle-calculator",
       "concrete-calculator",
     ],
+  },
+  "waist-to-height-ratio-calculator": {
+    slug: "waist-to-height-ratio-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "waist to height ratio",
+      "WHtR",
+      "waist circumference",
+      "half your height",
+      "central adiposity",
+      "waist height calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة محيط الخصر إلى الطول",
+        description:
+          "احسب نسبة محيط الخصر إلى الطول بالسنتيمتر أو البوصة، وقارن محيط خصرك بنصف طولك واطّلع على النطاقات المرجعية للبالغين وفق NICE.",
+      },
+      de: {
+        name: "Taille-zu-Größe-Verhältnis berechnen",
+        description:
+          "Berechne dein Taille-zu-Größe-Verhältnis (WHtR) in Zentimetern oder Zoll und vergleiche es mit den NICE-Referenzbereichen für Erwachsene.",
+      },
+      en: {
+        name: "Waist-to-Height Ratio Calculator",
+        description:
+          "Calculate your waist-to-height ratio (WHtR) in centimeters or inches. Compare your waist with half your height and see the NICE adult reference ranges.",
+      },
+      es: {
+        name: "Calculadora de índice cintura-altura",
+        description:
+          "Calcula tu índice cintura-altura (WHtR) en centímetros o pulgadas y compáralo con los intervalos de referencia del NICE para adultos.",
+      },
+      fr: {
+        name: "Calcul du rapport du tour de taille à la taille",
+        description:
+          "Calculez votre rapport du tour de taille à la taille (WHtR) en centimètres ou en pouces et comparez-le aux valeurs de référence du NICE pour les adultes.",
+      },
+      he: {
+        name: "מחשבון יחס היקף מותניים לגובה",
+        description:
+          "חשבו את יחס היקף המותניים לגובה בסנטימטרים או באינצ׳ים, השוו את ההיקף למחצית הגובה ובדקו את טווחי הייחוס למבוגרים של NICE.",
+      },
+      hi: {
+        name: "कमर और लंबाई के अनुपात का कैलकुलेटर",
+        description:
+          "सेंटीमीटर या इंच में कमर और लंबाई का अनुपात (WHtR) निकालें और वयस्कों के लिए NICE की संदर्भ सीमाएँ देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Lingkar Pinggang terhadap Tinggi Badan",
+        description:
+          "Hitung rasio lingkar pinggang terhadap tinggi badan (WHtR) dalam sentimeter atau inci dan lihat rentang acuan NICE untuk orang dewasa.",
+      },
+      it: {
+        name: "Calcolo del rapporto vita-altezza",
+        description:
+          "Calcola il rapporto vita-altezza (WHtR) in centimetri o pollici e confrontalo con gli intervalli di riferimento NICE per adulti.",
+      },
+      ja: {
+        name: "ウエスト身長比計算機",
+        description:
+          "ウエスト身長比（WHtR）をセンチまたはインチで計算。ウエストと身長の半分を比較し、NICEの成人向け基準を確認できます。",
+      },
+      ko: {
+        name: "키 대비 허리둘레 비율 계산기",
+        description:
+          "센티미터 또는 인치로 키 대비 허리둘레 비율(WHtR)을 계산하고, 허리둘레를 키의 절반 및 NICE 성인 기준 범위와 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Pinggang kepada Tinggi",
+        description:
+          "Kira nisbah pinggang kepada tinggi (WHtR) dalam sentimeter atau inci dan lihat julat rujukan NICE untuk orang dewasa.",
+      },
+      nl: {
+        name: "Taille-lengteverhouding berekenen",
+        description:
+          "Bereken je taille-lengteverhouding (WHtR) in centimeters of inches en vergelijk die met de NICE-referentiewaarden voor volwassenen.",
+      },
+      no: {
+        name: "Beregn midje-høyde-forhold",
+        description:
+          "Beregn midje-høyde-forholdet (WHtR) i centimeter eller tommer og sammenlign med NICEs referanseområder for voksne.",
+      },
+      pl: {
+        name: "Kalkulator stosunku obwodu talii do wzrostu",
+        description:
+          "Oblicz stosunek obwodu talii do wzrostu w centymetrach lub calach. Porównaj talię z połową wzrostu i sprawdź zakresy referencyjne NICE dla dorosłych.",
+      },
+      pt: {
+        name: "Calculadora da relação cintura-altura",
+        description:
+          "Calcule a relação cintura-altura (WHtR) em centímetros ou polegadas e compare com os intervalos de referência do NICE para adultos.",
+      },
+      ru: {
+        name: "Калькулятор отношения талии к росту",
+        description:
+          "Рассчитайте отношение окружности талии к росту в сантиметрах или дюймах, сравните талию с половиной роста и узнайте референсные диапазоны NICE для взрослых.",
+      },
+      sv: {
+        name: "Beräkna midja-längdkvot",
+        description:
+          "Beräkna din midja-längdkvot (WHtR) i centimeter eller tum och jämför med NICE:s referensintervall för vuxna.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนรอบเอวต่อส่วนสูง",
+        description:
+          "คำนวณอัตราส่วนรอบเอวต่อส่วนสูง (WHtR) เป็นเซนติเมตรหรือนิ้ว และดูช่วงอ้างอิงสำหรับผู้ใหญ่ของ NICE",
+      },
+      tr: {
+        name: "Bel-Boy Oranı Hesaplama",
+        description:
+          "Bel-boy oranınızı santimetre veya inç cinsinden hesaplayın. Bel çevrenizi boyunuzun yarısıyla karşılaştırın ve NICE yetişkin referans aralıklarını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ vòng eo trên chiều cao",
+        description:
+          "Tính tỷ lệ vòng eo trên chiều cao (WHtR) bằng centimet hoặc inch và xem các khoảng tham chiếu NICE cho người lớn.",
+      },
+      "zh-CN": {
+        name: "腰高比计算器",
+        description:
+          "以厘米或英寸计算腰高比（腰围身高比，WHtR），比较腰围与身高的一半，并查看 NICE 成人参考范围。",
+      },
+      "zh-TW": {
+        name: "腰高比計算器",
+        description:
+          "以公分或英吋計算腰高比（腰圍身高比，WHtR），比較腰圍與身高的一半，並查看 NICE 成人參考範圍。",
+      },
+    },
+    relatedTools: ["bmi-calculator", "body-fat-calculator", "unit-converter"],
   },
   "wallpaper-calculator": {
     slug: "wallpaper-calculator",

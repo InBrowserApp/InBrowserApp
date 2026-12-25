@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn midje-høyde-forhold",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Tapetkalkulator",
     slug: "wallpaper-calculator",
   },

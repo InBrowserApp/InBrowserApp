@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Rasio Lingkar Pinggang terhadap Tinggi Badan",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Wallpaper",
     slug: "wallpaper-calculator",
   },

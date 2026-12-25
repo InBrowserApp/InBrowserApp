@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính tỷ lệ vòng eo trên chiều cao",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính giấy dán tường",
     slug: "wallpaper-calculator",
   },

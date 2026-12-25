@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "키 대비 허리둘레 비율 계산기",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "벽지 계산기",
     slug: "wallpaper-calculator",
   },

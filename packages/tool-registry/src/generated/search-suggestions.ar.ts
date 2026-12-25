@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة نسبة محيط الخصر إلى الطول",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة ورق الحائط",
     slug: "wallpaper-calculator",
   },

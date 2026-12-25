@@ -5609,6 +5609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Bel-Boy Oranı Hesaplama",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Duvar Kâğıdı Hesaplayıcı",
     slug: "wallpaper-calculator",
   },
