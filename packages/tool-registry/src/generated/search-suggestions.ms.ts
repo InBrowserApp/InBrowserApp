@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heart-rate-zone-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Indeks Haba",
+    slug: "heat-index-calculator",
+  },
+  {
     category: "developer",
     name: "Penyunting Heksadesimal",
     slug: "hex-editor",

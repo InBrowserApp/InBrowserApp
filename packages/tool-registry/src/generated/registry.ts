@@ -57420,6 +57420,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["running-pace-calculator", "interval-timer", "fit-viewer"],
   },
   {
+    slug: "heat-index-calculator",
+    category: "science",
+    icon: "sun",
+    tags: [
+      "heat index calculator",
+      "apparent temperature",
+      "feels like temperature",
+      "relative humidity",
+      "hot weather",
+      "Rothfusz",
+      "NWS",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مؤشر الحرارة",
+        description:
+          "أدخل درجة حرارة الهواء والرطوبة النسبية لتقدير مدى الإحساس بالحرارة في الظل. اطّلع على مؤشر الحرارة بالدرجتين المئوية والفهرنهايت وقارنه بدرجة حرارة الهواء.",
+      },
+      de: {
+        name: "Hitzeindex-Rechner",
+        description:
+          "Gib Lufttemperatur und relative Luftfeuchtigkeit ein, um die gefühlte Hitze im Schatten zu schätzen. Vergleiche den Hitzeindex in °C und °F mit der Lufttemperatur.",
+      },
+      en: {
+        name: "Heat Index Calculator",
+        description:
+          "Enter air temperature and relative humidity to estimate how hot it feels in the shade. See the heat index in °C and °F and compare it with the air temperature.",
+      },
+      es: {
+        name: "Calculadora del índice de calor",
+        description:
+          "Introduce la temperatura del aire y la humedad relativa para estimar el calor que se siente a la sombra. Consulta el índice de calor en °C y °F y compáralo con la temperatura del aire.",
+      },
+      fr: {
+        name: "Calculateur d’indice de chaleur",
+        description:
+          "Saisissez la température de l’air et l’humidité relative pour estimer la chaleur ressentie à l’ombre. Consultez l’indice en °C et °F et comparez-le à la température de l’air.",
+      },
+      he: {
+        name: "מחשבון מדד חום",
+        description:
+          "הזינו טמפרטורת אוויר ולחות יחסית כדי להעריך את עומס החום המורגש בצל. הציגו את מדד החום ב־°C וב־°F והשוו אותו לטמפרטורת האוויר.",
+      },
+      hi: {
+        name: "हीट इंडेक्स कैलकुलेटर",
+        description:
+          "छाया में कितनी गर्मी महसूस होती है, इसका अनुमान लगाने के लिए हवा का तापमान और सापेक्ष आर्द्रता दर्ज करें। हीट इंडेक्स °C और °F में देखें और हवा के तापमान से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Indeks Panas",
+        description:
+          "Masukkan suhu udara dan kelembapan relatif untuk memperkirakan rasa panas di tempat teduh. Lihat indeks panas dalam °C dan °F dan bandingkan dengan suhu udara.",
+      },
+      it: {
+        name: "Calcolatore dell’indice di calore",
+        description:
+          "Inserisci temperatura dell’aria e umidità relativa per stimare il caldo percepito all’ombra. Visualizza l’indice di calore in °C e °F e confrontalo con la temperatura dell’aria.",
+      },
+      ja: {
+        name: "暑さ指数計算機",
+        description:
+          "気温と相対湿度から、日陰での暑さの感じ方を推定します。ヒートインデックスを °C と °F で表示し、気温と比較します。",
+      },
+      ko: {
+        name: "열지수 계산기",
+        description:
+          "기온과 상대습도를 입력해 그늘에서 체감되는 더위를 추정합니다. 열지수를 °C와 °F로 확인하고 기온과 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Indeks Haba",
+        description:
+          "Masukkan suhu udara dan kelembapan relatif untuk menganggarkan rasa panas di tempat teduh. Lihat indeks haba dalam °C dan °F serta bandingkannya dengan suhu udara.",
+      },
+      nl: {
+        name: "Hitte-indexcalculator",
+        description:
+          "Voer de luchttemperatuur en relatieve luchtvochtigheid in om te schatten hoe warm het in de schaduw aanvoelt. Bekijk de hitte-index in °C en °F en vergelijk deze met de luchttemperatuur.",
+      },
+      no: {
+        name: "Varmeindekskalkulator",
+        description:
+          "Oppgi lufttemperatur og relativ luftfuktighet for å anslå hvor varmt det føles i skyggen. Se varmeindeksen i °C og °F og sammenlign den med lufttemperaturen.",
+      },
+      pl: {
+        name: "Kalkulator indeksu ciepła",
+        description:
+          "Podaj temperaturę powietrza i wilgotność względną, aby oszacować temperaturę odczuwalną w cieniu. Sprawdź indeks ciepła w °C i °F oraz porównaj go z temperaturą powietrza.",
+      },
+      pt: {
+        name: "Calculadora do índice de calor",
+        description:
+          "Introduza a temperatura do ar e a humidade relativa para estimar o calor sentido à sombra. Veja o índice de calor em °C e °F e compare-o com a temperatura do ar.",
+      },
+      ru: {
+        name: "Калькулятор индекса жары",
+        description:
+          "Введите температуру воздуха и относительную влажность, чтобы оценить ощущаемую жару в тени. Посмотрите индекс жары в °C и °F и сравните его с температурой воздуха.",
+      },
+      sv: {
+        name: "Värmeindexkalkylator",
+        description:
+          "Ange lufttemperatur och relativ luftfuktighet för att uppskatta hur varmt det känns i skuggan. Se värmeindex i °C och °F och jämför det med lufttemperaturen.",
+      },
+      th: {
+        name: "เครื่องคำนวณดัชนีความร้อน",
+        description:
+          "ป้อนอุณหภูมิอากาศและความชื้นสัมพัทธ์เพื่อประมาณความร้อนที่รู้สึกในที่ร่ม ดูดัชนีความร้อนเป็น °C และ °F และเปรียบเทียบกับอุณหภูมิอากาศ",
+      },
+      tr: {
+        name: "Isı İndeksi Hesaplayıcı",
+        description:
+          "Gölgede hissedilen sıcaklığı tahmin etmek için hava sıcaklığını ve bağıl nemi girin. Isı indeksini °C ve °F cinsinden görün ve hava sıcaklığıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính chỉ số nóng bức",
+        description:
+          "Nhập nhiệt độ không khí và độ ẩm tương đối để ước tính cảm giác nóng trong bóng râm. Xem chỉ số nóng bức theo °C và °F và so sánh với nhiệt độ không khí.",
+      },
+      "zh-CN": {
+        name: "酷热指数计算器",
+        description:
+          "输入气温和相对湿度，估算阴凉处的体感热度。查看以 °C 和 °F 表示的酷热指数，并与气温比较。",
+      },
+      "zh-TW": {
+        name: "酷熱指數計算機",
+        description:
+          "輸入氣溫和相對濕度，估算陰涼處的體感熱度。查看以 °C 和 °F 表示的酷熱指數，並與氣溫比較。",
+      },
+    },
+    relatedTools: [
+      "dew-point-calculator",
+      "wind-chill-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "hex-editor",
     category: "developer",
     icon: "binary",
@@ -207525,6 +207663,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["running-pace-calculator", "interval-timer", "fit-viewer"],
+  },
+  "heat-index-calculator": {
+    slug: "heat-index-calculator",
+    category: "science",
+    icon: "sun",
+    tags: [
+      "heat index calculator",
+      "apparent temperature",
+      "feels like temperature",
+      "relative humidity",
+      "hot weather",
+      "Rothfusz",
+      "NWS",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مؤشر الحرارة",
+        description:
+          "أدخل درجة حرارة الهواء والرطوبة النسبية لتقدير مدى الإحساس بالحرارة في الظل. اطّلع على مؤشر الحرارة بالدرجتين المئوية والفهرنهايت وقارنه بدرجة حرارة الهواء.",
+      },
+      de: {
+        name: "Hitzeindex-Rechner",
+        description:
+          "Gib Lufttemperatur und relative Luftfeuchtigkeit ein, um die gefühlte Hitze im Schatten zu schätzen. Vergleiche den Hitzeindex in °C und °F mit der Lufttemperatur.",
+      },
+      en: {
+        name: "Heat Index Calculator",
+        description:
+          "Enter air temperature and relative humidity to estimate how hot it feels in the shade. See the heat index in °C and °F and compare it with the air temperature.",
+      },
+      es: {
+        name: "Calculadora del índice de calor",
+        description:
+          "Introduce la temperatura del aire y la humedad relativa para estimar el calor que se siente a la sombra. Consulta el índice de calor en °C y °F y compáralo con la temperatura del aire.",
+      },
+      fr: {
+        name: "Calculateur d’indice de chaleur",
+        description:
+          "Saisissez la température de l’air et l’humidité relative pour estimer la chaleur ressentie à l’ombre. Consultez l’indice en °C et °F et comparez-le à la température de l’air.",
+      },
+      he: {
+        name: "מחשבון מדד חום",
+        description:
+          "הזינו טמפרטורת אוויר ולחות יחסית כדי להעריך את עומס החום המורגש בצל. הציגו את מדד החום ב־°C וב־°F והשוו אותו לטמפרטורת האוויר.",
+      },
+      hi: {
+        name: "हीट इंडेक्स कैलकुलेटर",
+        description:
+          "छाया में कितनी गर्मी महसूस होती है, इसका अनुमान लगाने के लिए हवा का तापमान और सापेक्ष आर्द्रता दर्ज करें। हीट इंडेक्स °C और °F में देखें और हवा के तापमान से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Indeks Panas",
+        description:
+          "Masukkan suhu udara dan kelembapan relatif untuk memperkirakan rasa panas di tempat teduh. Lihat indeks panas dalam °C dan °F dan bandingkan dengan suhu udara.",
+      },
+      it: {
+        name: "Calcolatore dell’indice di calore",
+        description:
+          "Inserisci temperatura dell’aria e umidità relativa per stimare il caldo percepito all’ombra. Visualizza l’indice di calore in °C e °F e confrontalo con la temperatura dell’aria.",
+      },
+      ja: {
+        name: "暑さ指数計算機",
+        description:
+          "気温と相対湿度から、日陰での暑さの感じ方を推定します。ヒートインデックスを °C と °F で表示し、気温と比較します。",
+      },
+      ko: {
+        name: "열지수 계산기",
+        description:
+          "기온과 상대습도를 입력해 그늘에서 체감되는 더위를 추정합니다. 열지수를 °C와 °F로 확인하고 기온과 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Indeks Haba",
+        description:
+          "Masukkan suhu udara dan kelembapan relatif untuk menganggarkan rasa panas di tempat teduh. Lihat indeks haba dalam °C dan °F serta bandingkannya dengan suhu udara.",
+      },
+      nl: {
+        name: "Hitte-indexcalculator",
+        description:
+          "Voer de luchttemperatuur en relatieve luchtvochtigheid in om te schatten hoe warm het in de schaduw aanvoelt. Bekijk de hitte-index in °C en °F en vergelijk deze met de luchttemperatuur.",
+      },
+      no: {
+        name: "Varmeindekskalkulator",
+        description:
+          "Oppgi lufttemperatur og relativ luftfuktighet for å anslå hvor varmt det føles i skyggen. Se varmeindeksen i °C og °F og sammenlign den med lufttemperaturen.",
+      },
+      pl: {
+        name: "Kalkulator indeksu ciepła",
+        description:
+          "Podaj temperaturę powietrza i wilgotność względną, aby oszacować temperaturę odczuwalną w cieniu. Sprawdź indeks ciepła w °C i °F oraz porównaj go z temperaturą powietrza.",
+      },
+      pt: {
+        name: "Calculadora do índice de calor",
+        description:
+          "Introduza a temperatura do ar e a humidade relativa para estimar o calor sentido à sombra. Veja o índice de calor em °C e °F e compare-o com a temperatura do ar.",
+      },
+      ru: {
+        name: "Калькулятор индекса жары",
+        description:
+          "Введите температуру воздуха и относительную влажность, чтобы оценить ощущаемую жару в тени. Посмотрите индекс жары в °C и °F и сравните его с температурой воздуха.",
+      },
+      sv: {
+        name: "Värmeindexkalkylator",
+        description:
+          "Ange lufttemperatur och relativ luftfuktighet för att uppskatta hur varmt det känns i skuggan. Se värmeindex i °C och °F och jämför det med lufttemperaturen.",
+      },
+      th: {
+        name: "เครื่องคำนวณดัชนีความร้อน",
+        description:
+          "ป้อนอุณหภูมิอากาศและความชื้นสัมพัทธ์เพื่อประมาณความร้อนที่รู้สึกในที่ร่ม ดูดัชนีความร้อนเป็น °C และ °F และเปรียบเทียบกับอุณหภูมิอากาศ",
+      },
+      tr: {
+        name: "Isı İndeksi Hesaplayıcı",
+        description:
+          "Gölgede hissedilen sıcaklığı tahmin etmek için hava sıcaklığını ve bağıl nemi girin. Isı indeksini °C ve °F cinsinden görün ve hava sıcaklığıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính chỉ số nóng bức",
+        description:
+          "Nhập nhiệt độ không khí và độ ẩm tương đối để ước tính cảm giác nóng trong bóng râm. Xem chỉ số nóng bức theo °C và °F và so sánh với nhiệt độ không khí.",
+      },
+      "zh-CN": {
+        name: "酷热指数计算器",
+        description:
+          "输入气温和相对湿度，估算阴凉处的体感热度。查看以 °C 和 °F 表示的酷热指数，并与气温比较。",
+      },
+      "zh-TW": {
+        name: "酷熱指數計算機",
+        description:
+          "輸入氣溫和相對濕度，估算陰涼處的體感熱度。查看以 °C 和 °F 表示的酷熱指數，並與氣溫比較。",
+      },
+    },
+    relatedTools: [
+      "dew-point-calculator",
+      "wind-chill-calculator",
+      "unit-converter",
+    ],
   },
   "hex-editor": {
     slug: "hex-editor",

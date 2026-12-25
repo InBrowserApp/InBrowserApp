@@ -1,0 +1,18 @@
+{
+  "readings": "Weather conditions",
+  "air": "Air temperature",
+  "unit": "Temperature unit",
+  "humidity": "Relative humidity (%)",
+  "result": "Heat index",
+  "difference": "Difference from air temperature",
+  "note": "Assumes shade and light wind. Direct sunlight can make it feel hotter.",
+  "empty": "Enter the air temperature and relative humidity.",
+  "airError": "Enter a temperature from 26 to 44 °C (78.8 to 111.2 °F).",
+  "humidityError": "Enter relative humidity from 0 to 100%.",
+  "extreme": "Extreme heat. The estimated heat index reaches or exceeds 130 °F (54.4 °C). Check local heat alerts.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

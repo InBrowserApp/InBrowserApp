@@ -1,0 +1,4 @@
+{
+  "name": "Heat Index Calculator",
+  "description": "Enter air temperature and relative humidity to estimate how hot it feels in the shade. See the heat index in °C and °F and compare it with the air temperature."
+}

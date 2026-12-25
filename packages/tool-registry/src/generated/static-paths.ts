@@ -39562,6 +39562,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "heat-index-calculator",
+    language: "ar",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "de",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "en",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "es",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "fr",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "he",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "hi",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "id",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "it",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "ja",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "ko",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "ms",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "nl",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "no",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "pl",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "pt",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "ru",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "sv",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "th",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "tr",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "vi",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "heat-index-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "hex-editor",
     language: "ar",
   },

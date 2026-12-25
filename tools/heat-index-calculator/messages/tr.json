@@ -1,0 +1,18 @@
+{
+  "readings": "Hava koşulları",
+  "air": "Hava sıcaklığı",
+  "unit": "Sıcaklık birimi",
+  "humidity": "Bağıl nem (%)",
+  "result": "Isı indeksi",
+  "difference": "Hava sıcaklığından farkı",
+  "note": "Gölge ve hafif rüzgâr varsayılır. Doğrudan güneş ışığı daha sıcak hissettirebilir.",
+  "empty": "Hava sıcaklığını ve bağıl nemi girin.",
+  "airError": "26 ile 44 °C (78.8 ile 111.2 °F) arasında bir sıcaklık girin.",
+  "humidityError": "0 ile 100% arasında bir bağıl nem girin.",
+  "extreme": "Aşırı sıcak. Tahmini ısı indeksi 130 °F (54.4 °C) veya üzerine ulaşıyor. Yerel sıcaklık uyarılarını kontrol edin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

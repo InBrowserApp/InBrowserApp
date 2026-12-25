@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’indice di calore",
+  "description": "Inserisci temperatura dell’aria e umidità relativa per stimare il caldo percepito all’ombra. Visualizza l’indice di calore in °C e °F e confrontalo con la temperatura dell’aria."
+}

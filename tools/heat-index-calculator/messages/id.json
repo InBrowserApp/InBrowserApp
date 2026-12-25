@@ -1,0 +1,18 @@
+{
+  "readings": "Kondisi cuaca",
+  "air": "Suhu udara",
+  "unit": "Satuan suhu",
+  "humidity": "Kelembapan relatif (%)",
+  "result": "Indeks panas",
+  "difference": "Selisih dari suhu udara",
+  "note": "Mengasumsikan tempat teduh dan angin sepoi-sepoi. Sinar matahari langsung dapat membuat udara terasa lebih panas.",
+  "empty": "Masukkan suhu udara dan kelembapan relatif.",
+  "airError": "Masukkan suhu dari 26 hingga 44 °C (78.8 hingga 111.2 °F).",
+  "humidityError": "Masukkan kelembapan relatif dari 0 hingga 100%.",
+  "extreme": "Panas ekstrem. Perkiraan indeks panas mencapai atau melebihi 130 °F (54.4 °C). Periksa peringatan panas setempat.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
