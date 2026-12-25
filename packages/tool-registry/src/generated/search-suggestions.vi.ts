@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "break-even-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính số lượng gạch",
+    slug: "brick-calculator",
+  },
+  {
     category: "games",
     name: "Trình chỉnh sửa ván bài Bridge",
     slug: "bridge-hand-editor",

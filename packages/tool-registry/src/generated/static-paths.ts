@@ -11226,6 +11226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "brick-calculator",
+    language: "ar",
+  },
+  {
+    slug: "brick-calculator",
+    language: "de",
+  },
+  {
+    slug: "brick-calculator",
+    language: "en",
+  },
+  {
+    slug: "brick-calculator",
+    language: "es",
+  },
+  {
+    slug: "brick-calculator",
+    language: "fr",
+  },
+  {
+    slug: "brick-calculator",
+    language: "he",
+  },
+  {
+    slug: "brick-calculator",
+    language: "hi",
+  },
+  {
+    slug: "brick-calculator",
+    language: "id",
+  },
+  {
+    slug: "brick-calculator",
+    language: "it",
+  },
+  {
+    slug: "brick-calculator",
+    language: "ja",
+  },
+  {
+    slug: "brick-calculator",
+    language: "ko",
+  },
+  {
+    slug: "brick-calculator",
+    language: "ms",
+  },
+  {
+    slug: "brick-calculator",
+    language: "nl",
+  },
+  {
+    slug: "brick-calculator",
+    language: "no",
+  },
+  {
+    slug: "brick-calculator",
+    language: "pl",
+  },
+  {
+    slug: "brick-calculator",
+    language: "pt",
+  },
+  {
+    slug: "brick-calculator",
+    language: "ru",
+  },
+  {
+    slug: "brick-calculator",
+    language: "sv",
+  },
+  {
+    slug: "brick-calculator",
+    language: "th",
+  },
+  {
+    slug: "brick-calculator",
+    language: "tr",
+  },
+  {
+    slug: "brick-calculator",
+    language: "vi",
+  },
+  {
+    slug: "brick-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "brick-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bridge-hand-editor",
     language: "ar",
   },

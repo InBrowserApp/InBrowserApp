@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "break-even-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة الطوب",
+    slug: "brick-calculator",
+  },
+  {
     category: "games",
     name: "محرّر توزيعات البريدج",
     slug: "bridge-hand-editor",
