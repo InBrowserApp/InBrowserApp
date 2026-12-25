@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON thành Go Struct",
+  "description": "Tạo Go struct có thẻ JSON từ phản hồi API hoặc tệp. Suy luận trường lồng nhau, mảng và con trỏ trên thiết bị, rồi sao chép mã hoặc tải tệp Go."
+}

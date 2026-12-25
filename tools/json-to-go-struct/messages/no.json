@@ -1,0 +1,21 @@
+{
+  "input": "JSON-inndata",
+  "paste": "Lim inn et JSON-objekt eller en array",
+  "sample": "Bruk eksempel",
+  "clear": "Tøm",
+  "open": "Åpne JSON",
+  "output": "Go-kode",
+  "name": "Typenavn",
+  "copy": "Kopier kode",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned .go",
+  "empty": "Lim inn JSON eller last eksemplet for å generere Go-kode.",
+  "invalid": "Ugyldig JSON. Kontroller syntaksen.",
+  "root": "Bruk et JSON-objekt eller en array.",
+  "badName": "Start med A–Z og bruk høyst 64 ASCII-bokstaver, sifre eller understreker.",
+  "limit": "Prøv et mindre eksempel. Grensen er 1 MiB, 32 nivåer og 2 000 genererte felt.",
+  "read": "Kunne ikke lese filen. Prøv en annen JSON-fil.",
+  "fallback": "Noen nøkler kan ikke brukes i JSON-tagger. Objektene bruker map[string]any.",
+  "import": "Den kopierte koden trenger importen encoding/json. Nedlastingen inkluderer den."
+}

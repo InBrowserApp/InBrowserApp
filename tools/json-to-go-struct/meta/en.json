@@ -1,0 +1,4 @@
+{
+  "name": "JSON to Go Struct",
+  "description": "Generate Go structs with JSON tags from an API response or file. Infer nested fields, arrays and pointers locally, then copy the code or download a Go file."
+}

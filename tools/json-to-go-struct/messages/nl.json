@@ -1,0 +1,21 @@
+{
+  "input": "JSON-invoer",
+  "paste": "Plak een JSON-object of array",
+  "sample": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "open": "JSON openen",
+  "output": "Go-code",
+  "name": "Typenaam",
+  "copy": "Code kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": ".go downloaden",
+  "empty": "Plak JSON of laad het voorbeeld om Go-code te genereren.",
+  "invalid": "Ongeldige JSON. Controleer de syntaxis.",
+  "root": "Gebruik een JSON-object of array.",
+  "badName": "Begin met A–Z en gebruik maximaal 64 ASCII-letters, cijfers of underscores.",
+  "limit": "Probeer een kleiner voorbeeld. De limiet is 1 MiB, 32 niveaus en 2.000 gegenereerde velden.",
+  "read": "Bestand kon niet worden gelezen. Probeer een ander JSON-bestand.",
+  "fallback": "Sommige sleutels kunnen niet in JSON-tags worden gebruikt. Hun objecten gebruiken map[string]any.",
+  "import": "De gekopieerde code vereist de import encoding/json. De download bevat deze."
+}

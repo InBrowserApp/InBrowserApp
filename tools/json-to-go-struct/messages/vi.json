@@ -1,0 +1,21 @@
+{
+  "input": "Đầu vào JSON",
+  "paste": "Dán đối tượng hoặc mảng JSON",
+  "sample": "Dùng mẫu",
+  "clear": "Xóa",
+  "open": "Mở JSON",
+  "output": "Mã Go",
+  "name": "Tên kiểu",
+  "copy": "Sao chép mã",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải .go",
+  "empty": "Dán JSON hoặc tải mẫu để tạo mã Go.",
+  "invalid": "JSON không hợp lệ. Kiểm tra cú pháp.",
+  "root": "Dùng đối tượng hoặc mảng JSON.",
+  "badName": "Bắt đầu bằng A–Z và dùng tối đa 64 chữ cái ASCII, chữ số hoặc dấu gạch dưới.",
+  "limit": "Hãy thử mẫu nhỏ hơn. Giới hạn là 1 MiB, 32 cấp và 2.000 trường được tạo.",
+  "read": "Không thể đọc tệp. Hãy thử tệp JSON khác.",
+  "fallback": "Một số khóa không dùng được trong thẻ JSON; đối tượng của chúng dùng map[string]any.",
+  "import": "Mã được sao chép cần import encoding/json. Tệp tải xuống đã bao gồm."
+}

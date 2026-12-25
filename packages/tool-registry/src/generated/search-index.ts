@@ -69711,6 +69711,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-go-struct",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Go",
+      "JSON to Golang",
+      "Go struct generator",
+      "JSON tags",
+      "encoding/json",
+      "Go types",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى بنية Go",
+        description:
+          "أنشئ بنى Go مع وسوم JSON من استجابة API أو ملف، واستنتج الحقول المتداخلة والمصفوفات والمؤشرات محليًا.",
+      },
+      de: {
+        name: "JSON zu Go-Struct",
+        description:
+          "Erzeuge Go-Structs mit JSON-Tags aus einer API-Antwort oder Datei und kopiere den Code oder lade eine Go-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Go Struct",
+        description:
+          "Generate Go structs with JSON tags from an API response or file. Infer nested fields, arrays and pointers locally, then copy the code or download a Go file.",
+      },
+      es: {
+        name: "JSON a struct de Go",
+        description:
+          "Genera structs de Go con etiquetas JSON desde una respuesta de API o un archivo. Deduce campos anidados, matrices y punteros localmente y copia o descarga el código.",
+      },
+      fr: {
+        name: "JSON vers struct Go",
+        description:
+          "Générez des structs Go avec des tags JSON depuis une réponse d’API ou un fichier. Déduisez localement les champs imbriqués, tableaux et pointeurs, puis copiez ou téléchargez le code.",
+      },
+      he: {
+        name: "JSON למבנה Go",
+        description:
+          "צרו מבני Go עם תגי JSON מתשובת API או קובץ. הסיקו שדות מקוננים, מערכים ומצביעים באופן מקומי.",
+      },
+      hi: {
+        name: "JSON से Go Struct",
+        description:
+          "API प्रतिक्रिया या फ़ाइल से JSON टैग वाले Go struct बनाएँ। नेस्टेड फ़ील्ड, ऐरे और पॉइंटर स्थानीय रूप से अनुमानित करें।",
+      },
+      id: {
+        name: "JSON ke Go Struct",
+        description:
+          "Buat struct Go dengan tag JSON dari respons API atau file. Simpulkan bidang bertingkat, array, dan pointer secara lokal.",
+      },
+      it: {
+        name: "JSON in struct Go",
+        description:
+          "Genera struct Go con tag JSON da una risposta API o un file. Deduce localmente campi annidati, array e puntatori, poi copia o scarica il codice.",
+      },
+      ja: {
+        name: "JSONからGo構造体を生成",
+        description:
+          "APIレスポンスやファイルからJSONタグ付きGo構造体を生成。ネストしたフィールド、配列、ポインターをローカルで推論し、コードのコピーやGoファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "JSON을 Go 구조체로 변환",
+        description:
+          "API 응답이나 파일에서 JSON 태그가 있는 Go 구조체를 생성합니다. 중첩 필드, 배열과 포인터를 로컬에서 추론하고 코드를 복사하거나 Go 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "JSON kepada Go Struct",
+        description:
+          "Jana struct Go dengan tag JSON daripada respons API atau fail. Inferens medan bersarang, tatasusunan dan penuding secara setempat.",
+      },
+      nl: {
+        name: "JSON naar Go-struct",
+        description:
+          "Genereer Go-structs met JSON-tags uit een API-respons of bestand en kopieer de code of download een Go-bestand.",
+      },
+      no: {
+        name: "JSON til Go-struct",
+        description:
+          "Generer Go-structer med JSON-tagger fra et API-svar eller en fil, og kopier koden eller last ned en Go-fil.",
+      },
+      pl: {
+        name: "JSON na strukturę Go",
+        description:
+          "Generuj struktury Go ze znacznikami JSON z odpowiedzi API lub pliku, a następnie skopiuj kod lub pobierz plik Go.",
+      },
+      pt: {
+        name: "JSON para struct Go",
+        description:
+          "Gere structs Go com tags JSON a partir de resposta de API ou arquivo. Infira campos aninhados, arrays e ponteiros localmente e copie ou baixe o código.",
+      },
+      ru: {
+        name: "JSON в структуру Go",
+        description:
+          "Создавайте структуры Go с тегами JSON из ответа API или файла, копируйте код или скачивайте файл Go.",
+      },
+      sv: {
+        name: "JSON till Go-struct",
+        description:
+          "Generera Go-structar med JSON-taggar från ett API-svar eller en fil och kopiera koden eller ladda ner en Go-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Go Struct",
+        description:
+          "สร้าง Go struct พร้อมแท็ก JSON จากคำตอบ API หรือไฟล์ อนุมานฟิลด์ซ้อน อาร์เรย์ และพอยน์เตอร์ในเครื่อง แล้วคัดลอกโค้ดหรือดาวน์โหลดไฟล์ Go",
+      },
+      tr: {
+        name: "JSON’dan Go Struct Oluşturucu",
+        description:
+          "API yanıtından veya dosyadan JSON etiketli Go struct’ları oluşturun. İç içe alanları, dizileri ve işaretçileri yerel olarak çıkarıp kodu kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành Go Struct",
+        description:
+          "Tạo Go struct có thẻ JSON từ phản hồi API hoặc tệp. Suy luận trường lồng nhau, mảng và con trỏ trên thiết bị, rồi sao chép mã hoặc tải tệp Go.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Go 结构体",
+        description:
+          "根据 API 响应或文件生成带 JSON 标签的 Go 结构体。本地推断嵌套字段、数组和指针，复制代码或下载 Go 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Go 結構體",
+        description:
+          "根據 API 回應或檔案產生含 JSON 標籤的 Go 結構體。在本機推斷巢狀欄位、陣列和指標，複製程式碼或下載 Go 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-markdown-table-converter",
     category: "json",
     secondaryCategories: ["text"],

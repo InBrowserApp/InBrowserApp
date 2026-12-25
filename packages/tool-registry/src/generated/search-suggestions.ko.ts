@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 Go 구조체로 변환",
+    slug: "json-to-go-struct",
+  },
+  {
+    category: "json",
     name: "JSON을 Markdown 표로 변환",
     slug: "json-to-markdown-table-converter",
   },

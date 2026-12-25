@@ -1,0 +1,21 @@
+{
+  "input": "Entrée JSON",
+  "paste": "Collez un objet ou tableau JSON",
+  "sample": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "open": "Ouvrir un JSON",
+  "output": "Code Go",
+  "name": "Nom du type",
+  "copy": "Copier le code",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger .go",
+  "empty": "Collez du JSON ou chargez l’exemple pour générer du code Go.",
+  "invalid": "JSON invalide. Vérifiez la syntaxe.",
+  "root": "Utilisez un objet ou tableau JSON.",
+  "badName": "Commencez par A–Z et utilisez au maximum 64 lettres ASCII, chiffres ou tirets bas.",
+  "limit": "Essayez un échantillon plus petit. Limite : 1 Mio, 32 niveaux et 2 000 champs générés.",
+  "read": "Impossible de lire le fichier. Essayez un autre fichier JSON.",
+  "fallback": "Certaines clés ne peuvent pas être utilisées dans les tags JSON. Leurs objets utilisent map[string]any.",
+  "import": "Le code copié nécessite l’import encoding/json. Le téléchargement l’inclut."
+}

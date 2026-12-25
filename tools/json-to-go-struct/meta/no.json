@@ -1,0 +1,4 @@
+{
+  "name": "JSON til Go-struct",
+  "description": "Generer Go-structer med JSON-tagger fra et API-svar eller en fil, og kopier koden eller last ned en Go-fil."
+}

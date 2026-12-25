@@ -1,0 +1,4 @@
+{
+  "name": "JSON ke Go Struct",
+  "description": "Buat struct Go dengan tag JSON dari respons API atau file. Simpulkan bidang bertingkat, array, dan pointer secara lokal."
+}

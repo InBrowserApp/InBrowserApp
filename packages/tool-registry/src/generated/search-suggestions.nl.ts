@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON naar Go-struct",
+    slug: "json-to-go-struct",
+  },
+  {
+    category: "json",
     name: "JSON naar Markdown-tabel converteren",
     slug: "json-to-markdown-table-converter",
   },

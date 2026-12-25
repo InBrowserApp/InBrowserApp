@@ -1,0 +1,4 @@
+{
+  "name": "JSON kepada Go Struct",
+  "description": "Jana struct Go dengan tag JSON daripada respons API atau fail. Inferens medan bersarang, tatasusunan dan penuding secara setempat."
+}

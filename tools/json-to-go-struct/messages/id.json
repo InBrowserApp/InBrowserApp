@@ -1,0 +1,21 @@
+{
+  "input": "Input JSON",
+  "paste": "Tempel objek atau array JSON",
+  "sample": "Gunakan contoh",
+  "clear": "Hapus",
+  "open": "Buka JSON",
+  "output": "Kode Go",
+  "name": "Nama tipe",
+  "copy": "Salin kode",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh .go",
+  "empty": "Tempel JSON atau muat contoh untuk membuat kode Go.",
+  "invalid": "JSON tidak valid. Periksa sintaksnya.",
+  "root": "Gunakan objek atau array JSON.",
+  "badName": "Mulai dengan A–Z dan gunakan hingga 64 huruf ASCII, digit, atau garis bawah.",
+  "limit": "Coba contoh lebih kecil. Batasnya 1 MiB, 32 tingkat, dan 2.000 bidang yang dihasilkan.",
+  "read": "File tidak dapat dibaca. Coba file JSON lain.",
+  "fallback": "Beberapa kunci tidak dapat digunakan dalam tag JSON. Objeknya menggunakan map[string]any.",
+  "import": "Kode yang disalin memerlukan impor encoding/json. File unduhan menyertakannya."
+}

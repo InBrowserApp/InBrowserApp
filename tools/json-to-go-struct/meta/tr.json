@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Go Struct Oluşturucu",
+  "description": "API yanıtından veya dosyadan JSON etiketli Go struct’ları oluşturun. İç içe alanları, dizileri ve işaretçileri yerel olarak çıkarıp kodu kopyalayın veya indirin."
+}

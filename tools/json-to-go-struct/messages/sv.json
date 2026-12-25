@@ -1,0 +1,21 @@
+{
+  "input": "JSON-indata",
+  "paste": "Klistra in ett JSON-objekt eller en array",
+  "sample": "Använd exempel",
+  "clear": "Rensa",
+  "open": "Öppna JSON",
+  "output": "Go-kod",
+  "name": "Typnamn",
+  "copy": "Kopiera kod",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner .go",
+  "empty": "Klistra in JSON eller ladda exemplet för att generera Go-kod.",
+  "invalid": "Ogiltig JSON. Kontrollera syntaxen.",
+  "root": "Använd ett JSON-objekt eller en array.",
+  "badName": "Börja med A–Z och använd högst 64 ASCII-bokstäver, siffror eller understreck.",
+  "limit": "Prova ett mindre exempel. Gränsen är 1 MiB, 32 nivåer och 2 000 genererade fält.",
+  "read": "Filen kunde inte läsas. Prova en annan JSON-fil.",
+  "fallback": "Vissa nycklar kan inte användas i JSON-taggar. Deras objekt använder map[string]any.",
+  "import": "Den kopierade koden behöver importen encoding/json. Nedladdningen innehåller den."
+}

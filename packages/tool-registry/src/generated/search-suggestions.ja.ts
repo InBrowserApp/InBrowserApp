@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONからGo構造体を生成",
+    slug: "json-to-go-struct",
+  },
+  {
+    category: "json",
     name: "JSONをMarkdown表に変換",
     slug: "json-to-markdown-table-converter",
   },

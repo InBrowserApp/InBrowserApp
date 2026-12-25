@@ -1,0 +1,4 @@
+{
+  "name": "JSON para struct Go",
+  "description": "Gere structs Go com tags JSON a partir de resposta de API ou arquivo. Infira campos aninhados, arrays e ponteiros localmente e copie ou baixe o código."
+}
