@@ -1402,6 +1402,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "video-subtitle-generator": () =>
     import("@tool/video-subtitle-generator/page"),
   "video-to-gif": () => import("@tool/video-to-gif/page"),
+  "video-to-webp": () => import("@tool/video-to-webp/page"),
   "video-trimmer": () => import("@tool/video-trimmer/page"),
   "video-watermark": () => import("@tool/video-watermark/page"),
   "video-waveform-vectorscope": () =>

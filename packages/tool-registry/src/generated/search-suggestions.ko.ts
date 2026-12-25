@@ -5649,6 +5649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상을 애니메이션 WebP로",
+    slug: "video-to-webp",
+  },
+  {
+    category: "video",
     name: "동영상 자르기",
     slug: "video-trimmer",
   },

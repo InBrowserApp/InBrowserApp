@@ -5649,6 +5649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Videodan Hareketli WebP’ye",
+    slug: "video-to-webp",
+  },
+  {
+    category: "video",
     name: "Video Kırpıcı",
     slug: "video-trimmer",
   },

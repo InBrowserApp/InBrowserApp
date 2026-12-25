@@ -1,5 +1,9 @@
 import { expect, test } from "vitest"
-import { webpAnimationBlob } from "./webp-container"
+import {
+  assembleWebp,
+  webpFrameData,
+  webpAnimationBlob,
+} from "./webp-container"
 
 // libwebp's lossless still output for two identical red pixels.
 const stillWebp = new Uint8Array([
@@ -57,4 +61,34 @@ test("leaves a non-animated extended WebP without an ANIM chunk intact", async (
   image.set(new TextEncoder().encode("VP8X"), 12)
   const blob = webpAnimationBlob(image, 2, 1, [120, 200], 3)
   expect(new Uint8Array(await blob.arrayBuffer())).toEqual(image)
+})
+
+test("uses only frame payloads from canvas WebP, including padded alpha and lossy chunks", async () => {
+  const chunks = new Uint8Array(12 + 18 + 10 + 12)
+  function chunk(start: number, tag: string, size: number) {
+    chunks.set(new TextEncoder().encode(tag), start)
+    new DataView(chunks.buffer).setUint32(start + 4, size, true)
+  }
+  chunk(12, "VP8X", 10)
+  chunk(30, "ALPH", 1)
+  chunk(40, "VP8 ", 4)
+  const image = webpFrameData(chunks.buffer)
+  expect(image).toEqual(chunks.slice(30))
+  const second = webpFrameData(stillWebp.buffer)
+  expect(second).toEqual(stillWebp.slice(12))
+  const anim = assembleWebp(2, 1, 0, [
+    { image, duration: 83 },
+    { image: second, duration: 84 },
+  ])
+  const buffer = await anim.arrayBuffer()
+  const view = new DataView(buffer)
+  expect(view.getUint32(4, true)).toBe(buffer.byteLength - 8)
+  expect(view.getUint8(20)).toBe(0x12)
+  expect(view.getUint16(42, true)).toBe(0)
+  expect(view.getUint16(64, true)).toBe(83)
+  expect(view.getUint16(110, true)).toBe(84)
+  expect(new Uint8Array(buffer, 68, image.length)).toEqual(image)
+  expect(() => webpFrameData(chunks.buffer.slice(0, -1))).toThrow(
+    "Missing WebP frame"
+  )
 })

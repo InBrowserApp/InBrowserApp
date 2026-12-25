@@ -1,6 +1,8 @@
-import { seekVideo, waitForVideo } from "@workspace/raster-image/video"
 import type { AnimationResult } from "@workspace/raster-image/animation-worker"
-import type { GifPlan } from "./core/plan"
+import {
+  renderVideoClip,
+  type ClipPlan,
+} from "@workspace/raster-image/video-clip"
 import type { EncodeCommand } from "./types"
 
 async function request<T>(
@@ -28,61 +30,33 @@ async function request<T>(
   }
 }
 
-function makePoster(canvas: HTMLCanvasElement) {
-  return new Promise<Blob>((resolve, reject) => {
-    canvas.toBlob((blob) =>
-      blob ? resolve(blob) : reject(new Error("Unable to encode GIF poster"))
-    )
-  })
-}
-
 export async function convertVideo(
   url: string,
-  { width, height, frames }: GifPlan,
+  plan: ClipPlan,
   signal: AbortSignal,
   onProgress: (done: number) => void
 ): Promise<AnimationResult> {
-  const video = document.createElement("video")
-  video.preload = "auto"
-  video.muted = true
-  const canvas = document.createElement("canvas")
-  canvas.width = width
-  canvas.height = height
-  const context = canvas.getContext("2d", { willReadFrequently: true })
-  if (!context) throw new Error("Canvas context unavailable")
-  let worker: Worker | undefined
-
+  const { width, height } = plan
+  const worker = new Worker(new URL("./encode.worker.ts", import.meta.url), {
+    type: "module",
+  })
   try {
-    const metadata = waitForVideo(video, "loadedmetadata", signal)
-    video.src = url
-    await metadata
-    worker = new Worker(new URL("./encode.worker.ts", import.meta.url), {
-      type: "module",
-    })
     await request(worker, { type: "start", width, height }, signal)
-
-    let poster: Blob | undefined
-    for (const [index, frame] of frames.entries()) {
-      await seekVideo(video, frame.time, signal)
-      context.drawImage(video, 0, 0, width, height)
-      poster ??= await makePoster(canvas)
-      const { data: pixels } = context.getImageData(0, 0, width, height)
-      // Transfer one frame at a time so long clips do not buffer raw pixels.
-      await request(
-        worker,
-        { type: "frame", pixels, delay: frame.delay },
-        signal,
-        [pixels.buffer]
-      )
-      onProgress(index + 1)
-    }
-
+    const poster = await renderVideoClip(
+      url,
+      plan,
+      signal,
+      onProgress,
+      async (context, delay) => {
+        const { data: pixels } = context.getImageData(0, 0, width, height)
+        await request(worker, { type: "frame", pixels, delay }, signal, [
+          pixels.buffer,
+        ])
+      }
+    )
     const animation = await request<Blob>(worker, { type: "finish" }, signal)
-    return { animation, poster: poster! }
+    return { animation, poster }
   } finally {
-    worker?.terminate()
-    video.removeAttribute("src")
-    video.load()
-    canvas.width = canvas.height = 0
+    worker.terminate()
   }
 }

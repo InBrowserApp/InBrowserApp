@@ -1,14 +1,15 @@
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Slider } from "@workspace/ui/components/ui/slider"
-import { milliseconds } from "./core/plan"
-import type { Settings, VideoInfo } from "./core/plan"
+import { milliseconds } from "@workspace/raster-image/video-clip"
+import type { Settings, VideoInfo } from "@workspace/raster-image/video-clip"
 import type { Messages } from "./types"
 
 const FRAME_RATES = [5, 8, 10, 12, 15, 20]
 
-export function GifSettings({
+export function ClipSettings({
   messages: m,
+  disabled,
   settings,
   info,
   error,
@@ -16,6 +17,7 @@ export function GifSettings({
   scrubTo,
 }: {
   messages: Messages
+  disabled: boolean
   settings: Settings
   info: VideoInfo
   error?: "rangeError" | "widthError" | "workLimit"
@@ -35,10 +37,11 @@ export function GifSettings({
     <>
       <div className="grid gap-1">
         <h2 className="font-semibold">{m.clip}</h2>
-        <p id="gif-clip-hint" className="text-sm text-muted-foreground">
+        <p id="clip-clip-hint" className="text-sm text-muted-foreground">
           {m.clipRange}
         </p>
         <Slider
+          disabled={disabled}
           dir="ltr"
           className="my-1 min-h-8 [&_[data-slot=slider-thumb]]:size-4"
           value={[start / 1000, end / 1000]}
@@ -46,7 +49,7 @@ export function GifSettings({
           step={Math.min(0.01, info.duration / 1000)}
           minStepsBetweenThumbs={1}
           thumbLabels={[m.start, m.end]}
-          aria-describedby="gif-clip-hint"
+          aria-describedby="clip-clip-hint"
           onValueChange={([nextStart = start / 1000, nextEnd = end / 1000]) => {
             onChange({ start: String(nextStart), end: String(nextEnd) })
             scrubTo(nextStart !== start / 1000 ? nextStart : nextEnd)
@@ -54,10 +57,13 @@ export function GifSettings({
         />
         <div className="grid grid-cols-2 gap-3">
           {(["start", "end"] as const).map((field) => (
-            <div className="grid content-start gap-2" key={field}>
-              <Label htmlFor={`gif-${field}`}>{m[field]}</Label>
+            <div
+              className="row-span-2 grid min-w-0 grid-rows-subgrid items-end gap-2"
+              key={field}
+            >
+              <Label htmlFor={`clip-${field}`}>{m[field]}</Label>
               <Input
-                id={`gif-${field}`}
+                id={`clip-${field}`}
                 type="number"
                 inputMode="decimal"
                 min={0}
@@ -68,7 +74,7 @@ export function GifSettings({
                 value={settings[field]}
                 aria-invalid={error === "rangeError"}
                 aria-describedby={
-                  error === "rangeError" ? "gif-settings-error" : undefined
+                  error === "rangeError" ? "clip-settings-error" : undefined
                 }
                 onChange={(event) =>
                   onChange({ [field]: event.currentTarget.value })
@@ -79,10 +85,10 @@ export function GifSettings({
         </div>
       </div>
       <div className="grid grid-cols-2 gap-3">
-        <div className="grid content-start gap-2">
-          <Label htmlFor="gif-fps">{m.frameRate}</Label>
+        <div className="row-span-2 grid min-w-0 grid-rows-subgrid items-end gap-2">
+          <Label htmlFor="clip-fps">{m.frameRate}</Label>
           <select
-            id="gif-fps"
+            id="clip-fps"
             value={settings.fps}
             className="h-11 w-full rounded-md border border-input bg-background px-2.5 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none sm:h-9"
             onChange={(event) =>
@@ -96,10 +102,10 @@ export function GifSettings({
             ))}
           </select>
         </div>
-        <div className="grid content-start gap-2">
-          <Label htmlFor="gif-width">{m.width}</Label>
+        <div className="row-span-2 grid min-w-0 grid-rows-subgrid items-end gap-2">
+          <Label htmlFor="clip-width">{m.width}</Label>
           <Input
-            id="gif-width"
+            id="clip-width"
             type="number"
             inputMode="numeric"
             min={1}
@@ -109,7 +115,7 @@ export function GifSettings({
             value={settings.width}
             aria-invalid={error === "widthError"}
             aria-describedby={
-              error === "widthError" ? "gif-settings-error" : undefined
+              error === "widthError" ? "clip-settings-error" : undefined
             }
             onChange={(event) => onChange({ width: event.currentTarget.value })}
           />

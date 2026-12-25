@@ -1,5 +1,7 @@
 import { expect, test } from "vitest"
-import { planGif } from "./plan"
+import { planClip, type Settings, type VideoInfo } from "./video-clip"
+const planGif = (settings: Settings, info: VideoInfo) =>
+  planClip(settings, info, "gif")
 
 const video = { width: 1920, height: 1080, duration: 60000, maxWidth: 1280 }
 const settings = { start: "1.25", end: "4.25", fps: 12, width: "480" }
@@ -55,4 +57,29 @@ test("keeps a narrow or portrait input at its aspect ratio", () => {
   expect(
     planGif({ ...settings, width: "1" }, { ...video, width: 1920, height: 1 })
   ).toMatchObject({ width: 1, height: 1 })
+})
+
+test("WebP preserves clip milliseconds without an unplayable tail", () => {
+  const plan = planClip({ ...settings, end: "4.257" }, video, "webp")
+  if ("error" in plan) throw new Error(plan.error)
+  expect(plan.frames).toHaveLength(36)
+  expect(plan.frames[0]).toEqual({ time: 1.25, delay: 83 })
+  expect(plan.frames.at(-1)?.delay).toBe(90)
+  expect(plan.frames.reduce((sum, f) => sum + f.delay, 0)).toBe(3007)
+  expect(planClip({ ...settings, end: "1.251" }, video, "webp")).toMatchObject({
+    frames: [{ time: 1.25, delay: 1 }],
+  })
+})
+
+test("uses the rounded frame boundary for WebP's minimum delay", () => {
+  const plan = planClip(
+    { ...settings, start: "0", end: "0.177" },
+    video,
+    "webp"
+  )
+  if ("error" in plan) throw new Error(plan.error)
+  expect(plan.frames.map((frame) => frame.delay)).toEqual([83, 94])
+  expect(
+    planClip({ ...settings, start: "0", end: "0.077", fps: 15 }, video, "webp")
+  ).toMatchObject({ frames: [{ time: 0, delay: 77 }] })
 })

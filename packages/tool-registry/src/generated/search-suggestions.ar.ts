@@ -5649,6 +5649,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "تحويل الفيديو إلى WebP متحرك",
+    slug: "video-to-webp",
+  },
+  {
+    category: "video",
     name: "أداة قص الفيديو",
     slug: "video-trimmer",
   },

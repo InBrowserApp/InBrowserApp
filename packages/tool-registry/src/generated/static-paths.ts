@@ -103870,6 +103870,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-to-webp",
+    language: "ar",
+  },
+  {
+    slug: "video-to-webp",
+    language: "de",
+  },
+  {
+    slug: "video-to-webp",
+    language: "en",
+  },
+  {
+    slug: "video-to-webp",
+    language: "es",
+  },
+  {
+    slug: "video-to-webp",
+    language: "fr",
+  },
+  {
+    slug: "video-to-webp",
+    language: "he",
+  },
+  {
+    slug: "video-to-webp",
+    language: "hi",
+  },
+  {
+    slug: "video-to-webp",
+    language: "id",
+  },
+  {
+    slug: "video-to-webp",
+    language: "it",
+  },
+  {
+    slug: "video-to-webp",
+    language: "ja",
+  },
+  {
+    slug: "video-to-webp",
+    language: "ko",
+  },
+  {
+    slug: "video-to-webp",
+    language: "ms",
+  },
+  {
+    slug: "video-to-webp",
+    language: "nl",
+  },
+  {
+    slug: "video-to-webp",
+    language: "no",
+  },
+  {
+    slug: "video-to-webp",
+    language: "pl",
+  },
+  {
+    slug: "video-to-webp",
+    language: "pt",
+  },
+  {
+    slug: "video-to-webp",
+    language: "ru",
+  },
+  {
+    slug: "video-to-webp",
+    language: "sv",
+  },
+  {
+    slug: "video-to-webp",
+    language: "th",
+  },
+  {
+    slug: "video-to-webp",
+    language: "tr",
+  },
+  {
+    slug: "video-to-webp",
+    language: "vi",
+  },
+  {
+    slug: "video-to-webp",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-to-webp",
+    language: "zh-TW",
+  },
+  {
     slug: "video-trimmer",
     language: "ar",
   },
