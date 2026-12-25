@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Pembagi Tegangan",
+  "description": "Hitung tegangan keluaran pembagi resistor atau cari R1 atau R2. Tambahkan resistansi beban untuk membandingkan tegangan berbeban dan tanpa beban."
+}

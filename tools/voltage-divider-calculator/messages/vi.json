@@ -1,0 +1,21 @@
+{
+  "solve": "Tính",
+  "vin": "Điện áp đầu vào",
+  "out": "Điện áp đầu ra",
+  "top": "Điện trở phía trên",
+  "bottom": "Điện trở phía dưới",
+  "load": "Điện trở tải (tùy chọn)",
+  "open": "Không có tải",
+  "unit": "Đơn vị",
+  "unloaded": "Điện áp hở mạch",
+  "current": "Dòng điện đầu vào",
+  "note": "Tải mắc song song với R2. Để trống nếu mạch hở.",
+  "invalid": "Nhập số dương dài tối đa 16 ký tự.",
+  "range": "Điện áp đầu ra phải nhỏ hơn điện áp đầu vào.",
+  "limit": "Điện trở tải quá nhỏ để đạt điện áp này. Hãy tăng điện trở tải hoặc giảm R1.",
+  "prompt": "Điền các giá trị cần thiết để tính kết quả.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "reset": "Đặt lại ví dụ"
+}

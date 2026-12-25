@@ -1,0 +1,21 @@
+{
+  "solve": "Hitung",
+  "vin": "Tegangan masukan",
+  "out": "Tegangan keluaran",
+  "top": "Resistor atas",
+  "bottom": "Resistor bawah",
+  "load": "Resistansi beban (opsional)",
+  "open": "Tanpa beban",
+  "unit": "Satuan",
+  "unloaded": "Tegangan rangkaian terbuka",
+  "current": "Arus masukan",
+  "note": "Beban terhubung paralel dengan R2. Kosongkan untuk rangkaian terbuka.",
+  "invalid": "Gunakan angka positif dengan panjang maksimal 16 karakter.",
+  "range": "Tegangan keluaran harus lebih rendah dari tegangan masukan.",
+  "limit": "Resistansi beban terlalu rendah untuk keluaran ini. Naikkan resistansi beban atau kurangi R1.",
+  "prompt": "Isi nilai yang diperlukan untuk menghitung hasil.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "reset": "Atur ulang contoh"
+}

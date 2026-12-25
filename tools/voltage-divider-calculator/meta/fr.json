@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de diviseur de tension",
+  "description": "Calculez la tension de sortie d’un pont diviseur de résistances ou déterminez R1 ou R2. Comparez les tensions avec et sans charge."
+}

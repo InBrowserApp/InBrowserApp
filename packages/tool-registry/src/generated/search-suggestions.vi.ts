@@ -5528,6 +5528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "science",
+    name: "Máy tính mạch chia điện áp",
+    slug: "voltage-divider-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính thể tích",
     slug: "volume-calculator",

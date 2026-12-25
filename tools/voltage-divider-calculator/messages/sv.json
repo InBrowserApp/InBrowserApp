@@ -1,0 +1,21 @@
+{
+  "solve": "Beräkna",
+  "vin": "Inspänning",
+  "out": "Utspänning",
+  "top": "Övre motstånd",
+  "bottom": "Nedre motstånd",
+  "load": "Lastresistans (valfritt)",
+  "open": "Ingen belastning",
+  "unit": "Enhet",
+  "unloaded": "Tomgångsspänning",
+  "current": "Inström",
+  "note": "Lasten kopplas parallellt med R2. Lämna tomt för öppen krets.",
+  "invalid": "Ange positiva tal med högst 16 tecken.",
+  "range": "Utspänningen måste vara lägre än inspänningen.",
+  "limit": "Lastresistansen är för låg för denna utspänning. Öka den eller minska R1.",
+  "prompt": "Fyll i de värden som krävs för att beräkna resultatet.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "reset": "Återställ exemplet"
+}

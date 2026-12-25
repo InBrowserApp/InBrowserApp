@@ -5528,6 +5528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "science",
+    name: "वोल्टता विभाजक कैलकुलेटर",
+    slug: "voltage-divider-calculator",
+  },
+  {
     category: "math",
     name: "आयतन कैलकुलेटर",
     slug: "volume-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Voltage Divider Calculator",
+  "description": "Calculate the output voltage of a resistor divider or solve for R1 or R2. Add a load resistance to compare the loaded and open-circuit voltages."
+}

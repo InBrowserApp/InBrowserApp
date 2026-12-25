@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de divisor de tensão",
+  "description": "Calcule a tensão de saída de um divisor resistivo ou determine R1 ou R2. Compare as tensões com e sem carga."
+}

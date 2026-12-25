@@ -1,0 +1,21 @@
+{
+  "solve": "Beregn",
+  "vin": "Inngangsspenning",
+  "out": "Utgangsspenning",
+  "top": "Øvre motstand",
+  "bottom": "Nedre motstand",
+  "load": "Lastmotstand (valgfritt)",
+  "open": "Ingen last",
+  "unit": "Enhet",
+  "unloaded": "Tomgangsspenning",
+  "current": "Inngangsstrøm",
+  "note": "Lasten kobles parallelt med R2. La feltet stå tomt for åpen krets.",
+  "invalid": "Skriv inn positive tall med høyst 16 tegn.",
+  "range": "Utgangsspenningen må være lavere enn inngangsspenningen.",
+  "limit": "Lastmotstanden er for lav for denne utgangen. Øk lastmotstanden eller reduser R1.",
+  "prompt": "Fyll inn nødvendige verdier for å beregne resultatet.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "reset": "Tilbakestill eksempelet"
+}
