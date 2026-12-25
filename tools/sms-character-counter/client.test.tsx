@@ -54,3 +54,12 @@ test("selects the first complete character and resets without persisting text", 
     (screen.getByText(m.copy).closest("button") as HTMLButtonElement).disabled
   ).toBe(true)
 })
+
+test("caps distinct examples without truncating the Unicode draft", () => {
+  expect(countSms("一一二三四五六七🙂")).toMatchObject({
+    special: ["一", "二", "三", "四", "五", "六"],
+    characters: 9,
+    length: 10,
+    remaining: 60,
+  })
+})
