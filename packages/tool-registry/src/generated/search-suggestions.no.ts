@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Beregn lydfilstørrelse og opptakstid",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Normaliser lydnivå (LUFS)",
     slug: "audio-loudness-normalizer",
   },

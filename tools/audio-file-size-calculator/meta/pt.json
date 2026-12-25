@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tamanho de arquivo de áudio e tempo de gravação",
+  "description": "Estime o tamanho de um arquivo WAV ou MP3 e o tempo de gravação para o espaço disponível. Use frequência de amostragem, profundidade de bits e canais para PCM ou informe uma taxa de bits média."
+}

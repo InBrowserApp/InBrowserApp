@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Saiz Fail Audio dan Masa Rakaman",
+  "description": "Anggarkan saiz fail WAV atau MP3 dan masa rakaman berdasarkan ruang yang tersedia. Masukkan kadar sampel, kedalaman bit dan saluran PCM atau kadar bit purata."
+}

@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator Ukuran File Audio dan Waktu Perekaman",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Normalisasi Kenyaringan Audio",
     slug: "audio-loudness-normalizer",
   },

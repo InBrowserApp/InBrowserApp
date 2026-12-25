@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "מחשבון גודל קובץ שמע וזמן הקלטה",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "נרמול עוצמת שמע",
     slug: "audio-loudness-normalizer",
   },

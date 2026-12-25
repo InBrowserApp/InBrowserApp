@@ -1,0 +1,4 @@
+{
+  "name": "Audiodateigröße und Aufnahmezeit berechnen",
+  "description": "Schätze die Größe einer WAV- oder MP3-Datei und die Aufnahmezeit für den verfügbaren Speicherplatz. Nutze Abtastrate, Bittiefe und Kanäle für PCM oder gib eine durchschnittliche Bitrate ein."
+}

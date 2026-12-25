@@ -80,6 +80,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-equalizer": () => import("@tool/audio-equalizer/page"),
   "audio-fade-in-out": () => import("@tool/audio-fade-in-out/page"),
   "audio-file-player": () => import("@tool/audio-file-player/page"),
+  "audio-file-size-calculator": () =>
+    import("@tool/audio-file-size-calculator/page"),
   "audio-loudness-normalizer": () =>
     import("@tool/audio-loudness-normalizer/page"),
   "audio-noise-reduction": () => import("@tool/audio-noise-reduction/page"),

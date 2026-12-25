@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Dosyası Boyutu ve Kayıt Süresi Hesaplama",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Ses Yüksekliğini Normalleştirme",
     slug: "audio-loudness-normalizer",
   },

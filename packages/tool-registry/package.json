@@ -65,6 +65,7 @@
     "@tool/audio-equalizer": "workspace:*",
     "@tool/audio-fade-in-out": "workspace:*",
     "@tool/audio-file-player": "workspace:*",
+    "@tool/audio-file-size-calculator": "workspace:*",
     "@tool/audio-loudness-normalizer": "workspace:*",
     "@tool/audio-noise-reduction": "workspace:*",
     "@tool/audio-pitch-analyzer": "workspace:*",

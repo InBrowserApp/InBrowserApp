@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo dimensione file audio e tempo di registrazione",
+  "description": "Stima la dimensione di un file WAV o MP3 e il tempo di registrazione in base allo spazio disponibile. Usa frequenza di campionamento, profondità in bit e canali per il PCM oppure inserisci un bitrate medio."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de taille de fichier audio et de durée d’enregistrement",
+  "description": "Estimez la taille d’un fichier WAV ou MP3 et la durée d’enregistrement selon l’espace disponible. Utilisez la fréquence d’échantillonnage, la profondeur de bits et les canaux pour le PCM, ou indiquez un débit binaire moyen."
+}

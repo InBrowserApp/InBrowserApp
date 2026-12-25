@@ -1,0 +1,4 @@
+{
+  "name": "Audiobestandsgrootte en opnametijd berekenen",
+  "description": "Schat de grootte van een WAV- of MP3-bestand en de opnametijd bij de beschikbare ruimte. Gebruik samplefrequentie, bitdiepte en kanalen voor PCM of voer een gemiddelde bitsnelheid in."
+}

@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calculadora de tamanho de arquivo de áudio e tempo de gravação",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "Normalizador de áudio (LUFS)",
     slug: "audio-loudness-normalizer",
   },

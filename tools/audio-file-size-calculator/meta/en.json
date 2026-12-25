@@ -1,0 +1,4 @@
+{
+  "name": "Audio File Size and Recording Time Calculator",
+  "description": "Estimate WAV or MP3 file size and how long you can record with the space available. Use sample rate, bit depth and channels for PCM or enter an average bitrate."
+}

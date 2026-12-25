@@ -294,6 +294,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "حاسبة حجم الملف الصوتي ومدة التسجيل",
+    slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
     name: "توحيد جهارة الصوت",
     slug: "audio-loudness-normalizer",
   },
