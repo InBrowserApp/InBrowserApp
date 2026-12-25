@@ -1396,6 +1396,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "voltage-divider-calculator": () =>
     import("@tool/voltage-divider-calculator/page"),
   "volume-calculator": () => import("@tool/volume-calculator/page"),
+  "waist-to-height-ratio-calculator": () =>
+    import("@tool/waist-to-height-ratio-calculator/page"),
   "wallpaper-calculator": () => import("@tool/wallpaper-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),

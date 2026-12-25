@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณอัตราส่วนรอบเอวต่อส่วนสูง",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณวอลเปเปอร์",
     slug: "wallpaper-calculator",
   },

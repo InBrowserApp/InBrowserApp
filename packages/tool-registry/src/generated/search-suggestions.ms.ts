@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Nisbah Pinggang kepada Tinggi",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Kertas Dinding",
     slug: "wallpaper-calculator",
   },

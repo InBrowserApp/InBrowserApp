@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Taille-lengteverhouding berekenen",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Behangcalculator",
     slug: "wallpaper-calculator",
   },

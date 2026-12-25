@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Waist-to-Height Ratio Calculator",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Wallpaper Calculator",
     slug: "wallpaper-calculator",
   },

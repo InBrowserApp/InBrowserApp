@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna midja-längdkvot",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Tapetkalkylator",
     slug: "wallpaper-calculator",
   },

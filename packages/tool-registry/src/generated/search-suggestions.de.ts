@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Taille-zu-Größe-Verhältnis berechnen",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "Tapetenrechner",
     slug: "wallpaper-calculator",
   },

@@ -5629,6 +5629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "कमर और लंबाई के अनुपात का कैलकुलेटर",
+    slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
     name: "वॉलपेपर कैलकुलेटर",
     slug: "wallpaper-calculator",
   },

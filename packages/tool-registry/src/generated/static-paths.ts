@@ -103502,6 +103502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "waist-to-height-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "waist-to-height-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wallpaper-calculator",
     language: "ar",
   },
