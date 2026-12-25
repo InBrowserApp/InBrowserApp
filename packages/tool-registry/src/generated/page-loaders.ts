@@ -1463,6 +1463,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "x509-certificate-chain-analyzer": () =>
     import("@tool/x509-certificate-chain-analyzer/page"),
   "xiangqi-board-editor": () => import("@tool/xiangqi-board-editor/page"),
+  "xirr-calculator": () => import("@tool/xirr-calculator/page"),
   "xliff-po-translation-checker": () =>
     import("@tool/xliff-po-translation-checker/page"),
   "xls-to-xlsx-converter": () => import("@tool/xls-to-xlsx-converter/page"),

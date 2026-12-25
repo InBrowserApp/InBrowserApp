@@ -1,0 +1,20 @@
+{
+  "flows": "Datum und Zahlungsströme",
+  "hint": "Gib pro Zeile ein Datum (YYYY-MM-DD) und einen Betrag ein. Trenne sie mit Leerzeichen, Tabulator, Komma oder Semikolon. Gib Einzahlungen negativ und Rückflüsse oder den Endwert positiv ein.",
+  "lineError": "Prüfe Zeile {line}. Verwende YYYY-MM-DD und einen Betrag mit höchstens 12 Vor- und 2 Nachkommastellen ohne Tausendertrennzeichen.",
+  "limit": "Verwende höchstens 500 Zeilen und 20.000 Zeichen.",
+  "missing": "Gib eine Nettoeinzahlung und einen Nettorückfluss an verschiedenen Tagen an. Zahlungen am selben Tag werden addiert.",
+  "multiple": "Nach der Summierung pro Tag müssen alle Nettoeinzahlungen vor dem ersten Nettorückfluss liegen. Weitere Vorzeichenwechsel können zu mehreren Zinssätzen oder keiner Lösung führen.",
+  "clear": "Löschen",
+  "example": "Beispiel ausprobieren",
+  "rate": "Annualisierte Rendite (XIRR)",
+  "basis": "Grundlage sind die tatsächlichen Tage und ein Jahr mit 365 Tagen.",
+  "empty": "Gib Zahlungen mit Datum ein, um die annualisierte Rendite zu sehen.",
+  "paid": "Insgesamt investiert",
+  "received": "Rückflüsse und Endwert",
+  "net": "Nettogewinn oder -verlust",
+  "days": "Vergangene Tage",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

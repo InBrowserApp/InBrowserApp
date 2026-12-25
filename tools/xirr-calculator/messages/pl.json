@@ -1,0 +1,20 @@
+{
+  "flows": "Daty i przepływy pieniężne",
+  "hint": "W każdym wierszu wpisz datę (YYYY-MM-DD) i kwotę. Oddziel je spacją, tabulatorem, przecinkiem lub średnikiem. Wpłaty na inwestycję wpisuj jako kwoty ujemne, a wpływy i wartość końcową jako dodatnie.",
+  "lineError": "Sprawdź wiersz {line}. Podaj datę w formacie YYYY-MM-DD i jedną kwotę bez separatorów tysięcy, z maksymalnie 12 cyframi przed przecinkiem i 2 po nim.",
+  "limit": "Możesz wpisać do 500 wierszy i 20 000 znaków.",
+  "missing": "Potrzebny jest ujemny i dodatni przepływ netto w różnych dniach. Kwoty z tego samego dnia są sumowane.",
+  "multiple": "Po zsumowaniu kwot dla każdego dnia wszystkie ujemne przepływy muszą poprzedzać pierwszy dodatni. Przy kilku zmianach znaku może istnieć kilka rozwiązań lub żadnego.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "rate": "Roczna stopa zwrotu (XIRR)",
+  "basis": "Obliczenia uwzględniają rzeczywistą liczbę dni i rok liczący 365 dni.",
+  "empty": "Podaj daty i kwoty przepływów pieniężnych, aby obliczyć roczną stopę zwrotu.",
+  "paid": "Suma wpłat",
+  "received": "Wpływy i wartość końcowa",
+  "net": "Zysk lub strata netto",
+  "days": "Liczba dni",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

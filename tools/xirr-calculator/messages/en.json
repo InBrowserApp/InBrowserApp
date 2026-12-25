@@ -1,0 +1,20 @@
+{
+  "flows": "Dates and cash flows",
+  "hint": "Enter one date (YYYY-MM-DD) and amount per line, separated by a space, tab, comma or semicolon. Use negative amounts for investments and positive amounts for receipts or the final value.",
+  "lineError": "Check line {line}. Use YYYY-MM-DD and one amount with up to 12 whole digits and 2 decimal places. Omit thousands separators.",
+  "limit": "Use up to 500 rows and 20,000 characters.",
+  "missing": "Include a net investment and a net receipt on different dates. Payments on the same date are combined.",
+  "multiple": "After combining each day’s payments, all net investments must come before the first net receipt. More sign changes can give multiple rates or none.",
+  "clear": "Clear",
+  "example": "Load example",
+  "rate": "Annualized return (XIRR)",
+  "basis": "Based on actual days and a 365-day year.",
+  "empty": "Enter dated cash flows to see your annualized return.",
+  "paid": "Total invested",
+  "received": "Proceeds and ending value",
+  "net": "Net gain or loss",
+  "days": "Elapsed days",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

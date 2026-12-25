@@ -1,0 +1,20 @@
+{
+  "flows": "Tanggal dan arus kas",
+  "hint": "Masukkan satu tanggal (YYYY-MM-DD) dan nominal per baris. Pisahkan dengan spasi, tab, koma, atau titik koma. Gunakan angka negatif untuk investasi dan angka positif untuk penerimaan atau nilai akhir.",
+  "lineError": "Periksa baris {line}. Masukkan tanggal dalam format YYYY-MM-DD dan satu nominal dengan maksimal 12 digit sebelum koma dan 2 digit setelahnya, tanpa pemisah ribuan.",
+  "limit": "Masukkan hingga 500 baris dan total 20.000 karakter.",
+  "missing": "Transaksi pada tanggal yang sama digabungkan. Sertakan investasi bersih dan penerimaan bersih pada dua tanggal berbeda.",
+  "multiple": "Setelah transaksi harian digabungkan, semua investasi bersih harus mendahului penerimaan bersih pertama. Perubahan tanda berulang bisa menghasilkan beberapa tingkat imbal hasil atau tidak ada solusi.",
+  "clear": "Hapus",
+  "example": "Coba contoh",
+  "rate": "Imbal hasil tahunan (XIRR)",
+  "basis": "Berdasarkan jumlah hari sebenarnya dengan asumsi 365 hari setahun.",
+  "empty": "Masukkan tanggal dan arus kas untuk melihat imbal hasil tahunan.",
+  "paid": "Total investasi",
+  "received": "Total penerimaan dan nilai akhir",
+  "net": "Laba atau rugi bersih",
+  "days": "Hari berlalu",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

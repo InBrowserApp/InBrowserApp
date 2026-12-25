@@ -5878,6 +5878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "finance",
+    name: "حاسبة معدل العائد الداخلي للتدفقات غير المنتظمة (XIRR)",
+    slug: "xirr-calculator",
+  },
+  {
     category: "developer",
     name: "مدقق ترجمات XLIFF وPO",
     slug: "xliff-po-translation-checker",

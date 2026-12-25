@@ -1,0 +1,20 @@
+{
+  "flows": "Dates et flux de trésorerie",
+  "hint": "Indiquez une date (YYYY-MM-DD) et un montant par ligne. Séparez-les par une espace, une tabulation, une virgule ou un point-virgule. Saisissez les apports en négatif et les encaissements ou la valeur finale en positif.",
+  "lineError": "Vérifiez la ligne {line}. Utilisez YYYY-MM-DD et un montant avec au plus 12 chiffres avant la virgule et 2 après, sans séparateur de milliers.",
+  "limit": "Limitez la saisie à 500 lignes et 20 000 caractères.",
+  "missing": "Indiquez un apport net et un encaissement net à des dates différentes. Les mouvements du même jour sont additionnés.",
+  "multiple": "Après regroupement par jour, tous les apports nets doivent précéder le premier encaissement net. D’autres changements de signe peuvent donner plusieurs taux ou aucun.",
+  "clear": "Effacer",
+  "example": "Essayer l’exemple",
+  "rate": "Rendement annualisé (XIRR)",
+  "basis": "Le calcul utilise les jours réels et une année de 365 jours.",
+  "empty": "Saisissez les flux et leurs dates pour obtenir le rendement annualisé.",
+  "paid": "Total investi",
+  "received": "Encaissements et valeur finale",
+  "net": "Gain net ou perte nette",
+  "days": "Jours écoulés",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
