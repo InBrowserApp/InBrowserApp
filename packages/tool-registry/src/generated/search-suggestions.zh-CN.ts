@@ -3728,6 +3728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-bookmark-editor",
   },
   {
+    category: "pdf",
+    name: "PDF 批注提取器",
+    slug: "pdf-comment-extractor",
+  },
+  {
     category: "image",
     name: "PDF 兼容 AI 查看器",
     slug: "pdf-compatible-ai-viewer",

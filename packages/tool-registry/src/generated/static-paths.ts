@@ -68542,6 +68542,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-comment-extractor",
+    language: "ar",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "de",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "en",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "es",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "fr",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "he",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "hi",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "id",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "it",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "ja",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "ko",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "ms",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "nl",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "no",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "pl",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "pt",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "ru",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "sv",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "th",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "tr",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "vi",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-comment-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-compatible-ai-viewer",
     language: "ar",
   },

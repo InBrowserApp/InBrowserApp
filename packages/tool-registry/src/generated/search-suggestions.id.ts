@@ -3728,6 +3728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-bookmark-editor",
   },
   {
+    category: "pdf",
+    name: "Ekstraktor Komentar PDF",
+    slug: "pdf-comment-extractor",
+  },
+  {
     category: "image",
     name: "Penampil AI yang Kompatibel dengan PDF",
     slug: "pdf-compatible-ai-viewer",
