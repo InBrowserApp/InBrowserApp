@@ -228,6 +228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ascii-art-generator",
   },
   {
+    category: "text",
+    name: "ASCII 코드표",
+    slug: "ascii-table",
+  },
+  {
     category: "document",
     name: "AsciiDoc HTML 변환기",
     slug: "asciidoc-to-html-converter",

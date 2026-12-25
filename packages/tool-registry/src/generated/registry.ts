@@ -5995,6 +5995,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["case-converter"],
   },
   {
+    slug: "ascii-table",
+    category: "text",
+    icon: "table-2",
+    tags: [
+      "ASCII table",
+      "ASCII chart",
+      "ASCII codes",
+      "ASCII character lookup",
+      "decimal",
+      "hex",
+      "octal",
+      "binary",
+      "control characters",
+      "CR LF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول ASCII",
+        description:
+          "استعرض قيم رموز ASCII البالغ عددها 128 بالأنظمة العشري والست عشري والثماني والثنائي. ابحث بحرف أو رقم أو اسم رمز تحكّم وانسخ الصفوف المطابقة.",
+      },
+      de: {
+        name: "ASCII-Tabelle",
+        description:
+          "Schlage alle 128 ASCII-Codes in Dezimal-, Hexadezimal-, Oktal- und Binärdarstellung nach. Suche nach Zeichen, Zahlen oder Namen von Steuerzeichen und kopiere die passenden Zeilen.",
+      },
+      en: {
+        name: "ASCII Table",
+        description:
+          "Look up all 128 ASCII codes in decimal, hexadecimal, octal and binary. Search by character, number or control name and copy the matching rows.",
+      },
+      es: {
+        name: "Tabla ASCII",
+        description:
+          "Consulta los 128 códigos ASCII en decimal, hexadecimal, octal y binario. Busca por carácter, número o nombre del carácter de control y copia las filas que coincidan.",
+      },
+      fr: {
+        name: "Table ASCII",
+        description:
+          "Consultez les 128 codes ASCII en décimal, hexadécimal, octal et binaire. Recherchez un caractère, un nombre ou le nom d’un caractère de contrôle et copiez les lignes correspondantes.",
+      },
+      he: {
+        name: "טבלת ASCII",
+        description:
+          "עיינו בכל 128 קודי ASCII בייצוג עשרוני, הקסדצימלי, אוקטלי ובינארי. חפשו לפי תו, מספר או שם של תו בקרה והעתיקו את השורות המתאימות.",
+      },
+      hi: {
+        name: "ASCII कोड तालिका",
+        description:
+          "सभी 128 ASCII कोड दशमलव, हेक्साडेसिमल, ऑक्टल और बाइनरी में देखें। कैरेक्टर, संख्या या कंट्रोल कैरेक्टर के नाम से खोजें और मेल खाने वाली पंक्तियाँ कॉपी करें।",
+      },
+      id: {
+        name: "Tabel ASCII",
+        description:
+          "Lihat 128 kode ASCII dalam bentuk desimal, heksadesimal, oktal, dan biner. Cari berdasarkan karakter, angka, atau nama kode kontrol, lalu salin baris yang cocok.",
+      },
+      it: {
+        name: "Tabella ASCII",
+        description:
+          "Consulta tutti i 128 codici ASCII in decimale, esadecimale, ottale e binario. Cerca per carattere, numero o nome del carattere di controllo e copia le righe trovate.",
+      },
+      ja: {
+        name: "ASCIIコード表",
+        description:
+          "全128種類のASCIIコードを10進数・16進数・8進数・2進数で一覧表示します。文字、数値、制御文字の名前で検索し、一致した行をコピーできます。",
+      },
+      ko: {
+        name: "ASCII 코드표",
+        description:
+          "아스키(ASCII) 코드 128개를 10진수, 16진수, 8진수, 2진수로 확인하세요. 문자, 숫자, 제어 문자 이름이나 약어로 검색하고 일치하는 행을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual ASCII",
+        description:
+          "Rujuk kesemua 128 kod ASCII dalam bentuk perpuluhan, heksadesimal, perlapanan dan perduaan. Cari mengikut aksara, nombor atau nama kod kawalan dan salin baris yang sepadan.",
+      },
+      nl: {
+        name: "ASCII-tabel",
+        description:
+          "Bekijk alle 128 ASCII-codes in decimale, hexadecimale, octale en binaire notatie. Zoek op teken, getal of naam van een besturingscode en kopieer de gevonden rijen.",
+      },
+      no: {
+        name: "ASCII-tabell",
+        description:
+          "Slå opp alle 128 ASCII-kodene som desimale, heksadesimale, oktale og binære tall. Søk etter tegn, tall eller navn på kontrolltegn, og kopier radene du finner.",
+      },
+      pl: {
+        name: "Tabela ASCII",
+        description:
+          "Sprawdź wszystkie 128 kodów ASCII w zapisie dziesiętnym, szesnastkowym, ósemkowym i binarnym. Wyszukaj znak, liczbę lub nazwę znaku sterującego i skopiuj pasujące wiersze.",
+      },
+      pt: {
+        name: "Tabela ASCII",
+        description:
+          "Consulte os 128 códigos ASCII em decimal, hexadecimal, octal e binário. Pesquise por caractere, número ou nome do código de controle e copie as linhas encontradas.",
+      },
+      ru: {
+        name: "Таблица кодов ASCII",
+        description:
+          "Все 128 кодов ASCII в десятичной, шестнадцатеричной, восьмеричной и двоичной системах счисления. Найдите нужные строки по символу, коду или названию управляющего символа и скопируйте их.",
+      },
+      sv: {
+        name: "ASCII-tabell",
+        description:
+          "Slå upp alla 128 ASCII-koder i decimal, hexadecimal, oktal och binär form. Sök på tecken, tal eller namn på styrtecken och kopiera träffarna.",
+      },
+      th: {
+        name: "ตารางรหัส ASCII",
+        description:
+          "ดูรหัส ASCII (แอสกี) ทั้ง 128 ค่าในรูปเลขฐานสิบ ฐานสิบหก ฐานแปด และฐานสอง ค้นหาด้วยอักขระ ตัวเลข หรือชื่ออักขระควบคุม แล้วคัดลอกแถวที่ตรงกับคำค้น",
+      },
+      tr: {
+        name: "ASCII Tablosu",
+        description:
+          "128 ASCII kodunun tamamını onluk, onaltılık, sekizlik ve ikilik sayı sistemlerinde inceleyin. Karaktere, sayıya veya denetim karakterinin adına göre arama yapın ve eşleşen satırları kopyalayın.",
+      },
+      vi: {
+        name: "Bảng mã ASCII",
+        description:
+          "Tra cứu đủ 128 mã ASCII ở hệ thập phân, thập lục phân, bát phân và nhị phân. Tìm theo ký tự, giá trị số hoặc tên ký tự điều khiển rồi sao chép các hàng phù hợp.",
+      },
+      "zh-CN": {
+        name: "ASCII 码表",
+        description:
+          "查看全部 128 个 ASCII 码的十进制、十六进制、八进制和二进制表示。按字符、数值或控制字符名称搜索，复制匹配的表格行。",
+      },
+      "zh-TW": {
+        name: "ASCII 碼對照表",
+        description:
+          "查詢全部 128 個 ASCII 碼的十進位、十六進位、八進位和二進位表示法。可依字元、數值或控制字元名稱搜尋，並複製符合條件的資料列。",
+      },
+    },
+    relatedGroups: ["text-encoding"],
+    relatedTools: [
+      "text-to-binary-converter",
+      "number-base-converter",
+      "unicode-escape-unescape",
+      "unicode-invisible-character-checker",
+    ],
+  },
+  {
     slug: "asciidoc-to-html-converter",
     category: "document",
     icon: "file-text",
@@ -156375,6 +156516,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-art"],
     relatedTools: ["case-converter"],
+  },
+  "ascii-table": {
+    slug: "ascii-table",
+    category: "text",
+    icon: "table-2",
+    tags: [
+      "ASCII table",
+      "ASCII chart",
+      "ASCII codes",
+      "ASCII character lookup",
+      "decimal",
+      "hex",
+      "octal",
+      "binary",
+      "control characters",
+      "CR LF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول ASCII",
+        description:
+          "استعرض قيم رموز ASCII البالغ عددها 128 بالأنظمة العشري والست عشري والثماني والثنائي. ابحث بحرف أو رقم أو اسم رمز تحكّم وانسخ الصفوف المطابقة.",
+      },
+      de: {
+        name: "ASCII-Tabelle",
+        description:
+          "Schlage alle 128 ASCII-Codes in Dezimal-, Hexadezimal-, Oktal- und Binärdarstellung nach. Suche nach Zeichen, Zahlen oder Namen von Steuerzeichen und kopiere die passenden Zeilen.",
+      },
+      en: {
+        name: "ASCII Table",
+        description:
+          "Look up all 128 ASCII codes in decimal, hexadecimal, octal and binary. Search by character, number or control name and copy the matching rows.",
+      },
+      es: {
+        name: "Tabla ASCII",
+        description:
+          "Consulta los 128 códigos ASCII en decimal, hexadecimal, octal y binario. Busca por carácter, número o nombre del carácter de control y copia las filas que coincidan.",
+      },
+      fr: {
+        name: "Table ASCII",
+        description:
+          "Consultez les 128 codes ASCII en décimal, hexadécimal, octal et binaire. Recherchez un caractère, un nombre ou le nom d’un caractère de contrôle et copiez les lignes correspondantes.",
+      },
+      he: {
+        name: "טבלת ASCII",
+        description:
+          "עיינו בכל 128 קודי ASCII בייצוג עשרוני, הקסדצימלי, אוקטלי ובינארי. חפשו לפי תו, מספר או שם של תו בקרה והעתיקו את השורות המתאימות.",
+      },
+      hi: {
+        name: "ASCII कोड तालिका",
+        description:
+          "सभी 128 ASCII कोड दशमलव, हेक्साडेसिमल, ऑक्टल और बाइनरी में देखें। कैरेक्टर, संख्या या कंट्रोल कैरेक्टर के नाम से खोजें और मेल खाने वाली पंक्तियाँ कॉपी करें।",
+      },
+      id: {
+        name: "Tabel ASCII",
+        description:
+          "Lihat 128 kode ASCII dalam bentuk desimal, heksadesimal, oktal, dan biner. Cari berdasarkan karakter, angka, atau nama kode kontrol, lalu salin baris yang cocok.",
+      },
+      it: {
+        name: "Tabella ASCII",
+        description:
+          "Consulta tutti i 128 codici ASCII in decimale, esadecimale, ottale e binario. Cerca per carattere, numero o nome del carattere di controllo e copia le righe trovate.",
+      },
+      ja: {
+        name: "ASCIIコード表",
+        description:
+          "全128種類のASCIIコードを10進数・16進数・8進数・2進数で一覧表示します。文字、数値、制御文字の名前で検索し、一致した行をコピーできます。",
+      },
+      ko: {
+        name: "ASCII 코드표",
+        description:
+          "아스키(ASCII) 코드 128개를 10진수, 16진수, 8진수, 2진수로 확인하세요. 문자, 숫자, 제어 문자 이름이나 약어로 검색하고 일치하는 행을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual ASCII",
+        description:
+          "Rujuk kesemua 128 kod ASCII dalam bentuk perpuluhan, heksadesimal, perlapanan dan perduaan. Cari mengikut aksara, nombor atau nama kod kawalan dan salin baris yang sepadan.",
+      },
+      nl: {
+        name: "ASCII-tabel",
+        description:
+          "Bekijk alle 128 ASCII-codes in decimale, hexadecimale, octale en binaire notatie. Zoek op teken, getal of naam van een besturingscode en kopieer de gevonden rijen.",
+      },
+      no: {
+        name: "ASCII-tabell",
+        description:
+          "Slå opp alle 128 ASCII-kodene som desimale, heksadesimale, oktale og binære tall. Søk etter tegn, tall eller navn på kontrolltegn, og kopier radene du finner.",
+      },
+      pl: {
+        name: "Tabela ASCII",
+        description:
+          "Sprawdź wszystkie 128 kodów ASCII w zapisie dziesiętnym, szesnastkowym, ósemkowym i binarnym. Wyszukaj znak, liczbę lub nazwę znaku sterującego i skopiuj pasujące wiersze.",
+      },
+      pt: {
+        name: "Tabela ASCII",
+        description:
+          "Consulte os 128 códigos ASCII em decimal, hexadecimal, octal e binário. Pesquise por caractere, número ou nome do código de controle e copie as linhas encontradas.",
+      },
+      ru: {
+        name: "Таблица кодов ASCII",
+        description:
+          "Все 128 кодов ASCII в десятичной, шестнадцатеричной, восьмеричной и двоичной системах счисления. Найдите нужные строки по символу, коду или названию управляющего символа и скопируйте их.",
+      },
+      sv: {
+        name: "ASCII-tabell",
+        description:
+          "Slå upp alla 128 ASCII-koder i decimal, hexadecimal, oktal och binär form. Sök på tecken, tal eller namn på styrtecken och kopiera träffarna.",
+      },
+      th: {
+        name: "ตารางรหัส ASCII",
+        description:
+          "ดูรหัส ASCII (แอสกี) ทั้ง 128 ค่าในรูปเลขฐานสิบ ฐานสิบหก ฐานแปด และฐานสอง ค้นหาด้วยอักขระ ตัวเลข หรือชื่ออักขระควบคุม แล้วคัดลอกแถวที่ตรงกับคำค้น",
+      },
+      tr: {
+        name: "ASCII Tablosu",
+        description:
+          "128 ASCII kodunun tamamını onluk, onaltılık, sekizlik ve ikilik sayı sistemlerinde inceleyin. Karaktere, sayıya veya denetim karakterinin adına göre arama yapın ve eşleşen satırları kopyalayın.",
+      },
+      vi: {
+        name: "Bảng mã ASCII",
+        description:
+          "Tra cứu đủ 128 mã ASCII ở hệ thập phân, thập lục phân, bát phân và nhị phân. Tìm theo ký tự, giá trị số hoặc tên ký tự điều khiển rồi sao chép các hàng phù hợp.",
+      },
+      "zh-CN": {
+        name: "ASCII 码表",
+        description:
+          "查看全部 128 个 ASCII 码的十进制、十六进制、八进制和二进制表示。按字符、数值或控制字符名称搜索，复制匹配的表格行。",
+      },
+      "zh-TW": {
+        name: "ASCII 碼對照表",
+        description:
+          "查詢全部 128 個 ASCII 碼的十進位、十六進位、八進位和二進位表示法。可依字元、數值或控制字元名稱搜尋，並複製符合條件的資料列。",
+      },
+    },
+    relatedGroups: ["text-encoding"],
+    relatedTools: [
+      "text-to-binary-converter",
+      "number-base-converter",
+      "unicode-escape-unescape",
+      "unicode-invisible-character-checker",
+    ],
   },
   "asciidoc-to-html-converter": {
     slug: "asciidoc-to-html-converter",

@@ -4142,6 +4142,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ascii-table",
+    language: "ar",
+  },
+  {
+    slug: "ascii-table",
+    language: "de",
+  },
+  {
+    slug: "ascii-table",
+    language: "en",
+  },
+  {
+    slug: "ascii-table",
+    language: "es",
+  },
+  {
+    slug: "ascii-table",
+    language: "fr",
+  },
+  {
+    slug: "ascii-table",
+    language: "he",
+  },
+  {
+    slug: "ascii-table",
+    language: "hi",
+  },
+  {
+    slug: "ascii-table",
+    language: "id",
+  },
+  {
+    slug: "ascii-table",
+    language: "it",
+  },
+  {
+    slug: "ascii-table",
+    language: "ja",
+  },
+  {
+    slug: "ascii-table",
+    language: "ko",
+  },
+  {
+    slug: "ascii-table",
+    language: "ms",
+  },
+  {
+    slug: "ascii-table",
+    language: "nl",
+  },
+  {
+    slug: "ascii-table",
+    language: "no",
+  },
+  {
+    slug: "ascii-table",
+    language: "pl",
+  },
+  {
+    slug: "ascii-table",
+    language: "pt",
+  },
+  {
+    slug: "ascii-table",
+    language: "ru",
+  },
+  {
+    slug: "ascii-table",
+    language: "sv",
+  },
+  {
+    slug: "ascii-table",
+    language: "th",
+  },
+  {
+    slug: "ascii-table",
+    language: "tr",
+  },
+  {
+    slug: "ascii-table",
+    language: "vi",
+  },
+  {
+    slug: "ascii-table",
+    language: "zh-CN",
+  },
+  {
+    slug: "ascii-table",
+    language: "zh-TW",
+  },
+  {
     slug: "asciidoc-to-html-converter",
     language: "ar",
   },

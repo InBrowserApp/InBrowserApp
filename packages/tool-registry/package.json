@@ -52,6 +52,7 @@
     "@tool/argon2-hash-password-verifier": "workspace:*",
     "@tool/arrow-ipc-viewer": "workspace:*",
     "@tool/ascii-art-generator": "workspace:*",
+    "@tool/ascii-table": "workspace:*",
     "@tool/asciidoc-to-html-converter": "workspace:*",
     "@tool/asciidoc-to-pdf-converter": "workspace:*",
     "@tool/asciidoc-viewer": "workspace:*",
