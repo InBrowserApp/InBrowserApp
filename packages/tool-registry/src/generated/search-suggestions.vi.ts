@@ -3998,6 +3998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Công cụ tính chu kỳ kinh nguyệt",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Bảng tuần hoàn tương tác",
     slug: "periodic-table",

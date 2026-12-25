@@ -1,0 +1,17 @@
+{
+  "start": "Første dag i siste menstruasjon",
+  "cycle": "Sykluslengde (dager)",
+  "duration": "Antall blødningsdager",
+  "hint": "Syklusen regnes fra første dag i én menstruasjon til første dag i den neste. For selve blødningen teller du bare dagene du blør.",
+  "clear": "Tilbakestill",
+  "title": "Beregnet start og slutt på mensen",
+  "empty": "Velg første dag i siste menstruasjon for å se de tre anslagene.",
+  "dateError": "Oppgi en fullstendig startdato som er i dag eller tidligere.",
+  "lengthError": "Oppgi antall dager som positive heltall. Blødningen må vare kortere enn syklusen.",
+  "overflow": "De beregnede datoene går forbi år 9999. Sjekk sykluslengden.",
+  "past": "Den første beregnede startdatoen er passert. Har du fått mensen igjen, kan du oppdatere datoene ved å oppgi den nye startdatoen.",
+  "note": "De faktiske datoene kan variere, særlig hvis syklusen er uregelmessig. Ikke bruk disse anslagene som prevensjon.",
+  "copy": "Kopier datoene",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere datoene"
+}

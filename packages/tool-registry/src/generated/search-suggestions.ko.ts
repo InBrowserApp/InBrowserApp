@@ -3998,6 +3998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "생리 주기 계산기",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "대화형 원소 주기율표",
     slug: "periodic-table",

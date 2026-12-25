@@ -1,0 +1,17 @@
+{
+  "start": "Eerste dag van je laatste menstruatie",
+  "cycle": "Cyclusduur (dagen)",
+  "duration": "Menstruatieduur (dagen)",
+  "hint": "Tel voor je cyclus van de eerste dag van je menstruatie tot aan de eerste dag van de volgende. Voor je menstruatieduur tel je alleen de dagen met bloedverlies.",
+  "clear": "Opnieuw instellen",
+  "title": "Verwachte menstruatiedata",
+  "empty": "Kies de eerste dag van je laatste menstruatie om de drie schattingen te zien.",
+  "dateError": "Vul een volledige begindatum in die niet later is dan vandaag.",
+  "lengthError": "Vul voor beide velden een geheel aantal dagen groter dan nul in. Je menstruatie moet korter duren dan je cyclus.",
+  "overflow": "De berekende datums vallen na het jaar 9999. Controleer de cyclusduur.",
+  "past": "De eerste verwachte begindatum is voorbij. Ben je inmiddels weer ongesteld geworden? Vul dan de eerste dag van die menstruatie in om de datums bij te werken.",
+  "note": "De werkelijke datums kunnen afwijken, vooral bij een onregelmatige cyclus. Gebruik deze schattingen niet als anticonceptie.",
+  "copy": "Datums kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -1,0 +1,17 @@
+{
+  "start": "Pierwszy dzień ostatniej miesiączki",
+  "cycle": "Długość cyklu (w dniach)",
+  "duration": "Czas trwania miesiączki (w dniach)",
+  "hint": "Cykl licz od pierwszego dnia jednej miesiączki do pierwszego dnia następnej. Czas trwania miesiączki to liczba dni krwawienia.",
+  "clear": "Resetuj",
+  "title": "Przewidywane terminy miesiączek",
+  "empty": "Wybierz pierwszy dzień ostatniej miesiączki, aby zobaczyć trzy przewidywane terminy.",
+  "dateError": "Podaj pełną datę rozpoczęcia miesiączki, nie późniejszą niż dzisiaj.",
+  "lengthError": "Podaj liczbę dni jako dodatnią liczbę całkowitą. Miesiączka musi trwać krócej niż cykl.",
+  "overflow": "Obliczone daty wykraczają poza rok 9999. Sprawdź długość cyklu.",
+  "past": "Pierwsza przewidywana data rozpoczęcia miesiączki już minęła. Jeśli zaczęła się kolejna miesiączka, wpisz jej pierwszy dzień, aby zaktualizować terminy.",
+  "note": "Rzeczywiste terminy mogą się różnić od przewidywanych, zwłaszcza przy nieregularnych cyklach. Nie stosuj tych prognoz jako metody antykoncepcji.",
+  "copy": "Kopiuj daty",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować dat"
+}

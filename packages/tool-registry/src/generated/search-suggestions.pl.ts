@@ -3998,6 +3998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Kalkulator miesiączki",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Interaktywny układ okresowy pierwiastków",
     slug: "periodic-table",

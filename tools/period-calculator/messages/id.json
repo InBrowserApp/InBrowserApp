@@ -1,0 +1,17 @@
+{
+  "start": "Hari pertama haid terakhir",
+  "cycle": "Panjang siklus haid (hari)",
+  "duration": "Lama haid (hari)",
+  "hint": "Hitung panjang siklus dari hari pertama haid hingga hari pertama haid berikutnya. Lama haid hanya mencakup hari saat darah haid keluar.",
+  "clear": "Atur ulang",
+  "title": "Perkiraan tanggal haid",
+  "empty": "Pilih hari pertama haid terakhir untuk melihat perkiraan tiga siklus berikutnya.",
+  "dateError": "Masukkan tanggal mulai haid secara lengkap. Pilih hari ini atau tanggal sebelumnya.",
+  "lengthError": "Masukkan jumlah hari dalam bilangan bulat positif. Lama haid harus lebih pendek dari panjang siklus.",
+  "overflow": "Hasil perhitungan melewati tahun 9999. Periksa panjang siklus haid.",
+  "past": "Perkiraan tanggal mulai haid yang pertama sudah lewat. Jika Anda sudah haid lagi, masukkan tanggal hari pertamanya untuk memperbarui perkiraan.",
+  "note": "Tanggal sebenarnya bisa berbeda, terutama jika siklus Anda tidak teratur. Jangan gunakan perkiraan ini untuk mencegah kehamilan.",
+  "copy": "Salin tanggal",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

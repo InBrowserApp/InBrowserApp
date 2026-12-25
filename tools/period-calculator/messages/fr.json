@@ -1,0 +1,17 @@
+{
+  "start": "Premier jour de vos dernières règles",
+  "cycle": "Durée du cycle (en jours)",
+  "duration": "Durée des règles (en jours)",
+  "hint": "Comptez les jours du début de vos règles au début des suivantes pour connaître la durée du cycle. La durée des règles correspond au nombre de jours de saignement.",
+  "clear": "Réinitialiser",
+  "title": "Dates estimées des règles",
+  "empty": "Sélectionnez le premier jour de vos dernières règles pour afficher les trois estimations.",
+  "dateError": "Saisissez une date de début complète, antérieure ou égale à celle d’aujourd’hui.",
+  "lengthError": "Saisissez des nombres entiers de jours supérieurs à zéro. Les règles doivent durer moins longtemps que le cycle.",
+  "overflow": "Ces dates dépassent l’année 9999. Vérifiez la durée du cycle.",
+  "past": "La première date de début estimée est passée. Si vous avez eu vos règles depuis, saisissez leur premier jour pour actualiser les dates.",
+  "note": "Les dates réelles peuvent varier, surtout si vos cycles sont irréguliers. N’utilisez pas ces estimations comme méthode de contraception.",
+  "copy": "Copier les dates",
+  "copied": "Dates copiées",
+  "failed": "Échec de la copie"
+}

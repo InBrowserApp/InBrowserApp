@@ -1,0 +1,17 @@
+{
+  "start": "Senaste mensens första dag",
+  "cycle": "Menscykelns längd (dagar)",
+  "duration": "Antal blödningsdagar",
+  "hint": "Räkna menscykeln från första dagen i en mens till första dagen i nästa. Som blödningsdagar räknas bara de dagar du blöder.",
+  "clear": "Återställ",
+  "title": "Beräknade mensdatum",
+  "empty": "Välj när din senaste mens började för att se beräknade datum för de tre kommande cyklerna.",
+  "dateError": "Ange ett fullständigt startdatum som är i dag eller tidigare.",
+  "lengthError": "Ange ett positivt heltal i båda fälten. Antalet blödningsdagar måste vara mindre än antalet dagar i menscykeln.",
+  "overflow": "De beräknade datumen ligger efter år 9999. Kontrollera menscykelns längd.",
+  "past": "Det första beräknade startdatumet har passerat. Om du har fått mens igen anger du den senaste mensens första dag för att uppdatera datumen.",
+  "note": "Datumen kan variera, särskilt om du har oregelbunden mens. Använd inte beräkningarna som skydd mot graviditet.",
+  "copy": "Kopiera datum",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

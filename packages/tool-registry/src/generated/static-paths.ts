@@ -73510,6 +73510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "period-calculator",
+    language: "ar",
+  },
+  {
+    slug: "period-calculator",
+    language: "de",
+  },
+  {
+    slug: "period-calculator",
+    language: "en",
+  },
+  {
+    slug: "period-calculator",
+    language: "es",
+  },
+  {
+    slug: "period-calculator",
+    language: "fr",
+  },
+  {
+    slug: "period-calculator",
+    language: "he",
+  },
+  {
+    slug: "period-calculator",
+    language: "hi",
+  },
+  {
+    slug: "period-calculator",
+    language: "id",
+  },
+  {
+    slug: "period-calculator",
+    language: "it",
+  },
+  {
+    slug: "period-calculator",
+    language: "ja",
+  },
+  {
+    slug: "period-calculator",
+    language: "ko",
+  },
+  {
+    slug: "period-calculator",
+    language: "ms",
+  },
+  {
+    slug: "period-calculator",
+    language: "nl",
+  },
+  {
+    slug: "period-calculator",
+    language: "no",
+  },
+  {
+    slug: "period-calculator",
+    language: "pl",
+  },
+  {
+    slug: "period-calculator",
+    language: "pt",
+  },
+  {
+    slug: "period-calculator",
+    language: "ru",
+  },
+  {
+    slug: "period-calculator",
+    language: "sv",
+  },
+  {
+    slug: "period-calculator",
+    language: "th",
+  },
+  {
+    slug: "period-calculator",
+    language: "tr",
+  },
+  {
+    slug: "period-calculator",
+    language: "vi",
+  },
+  {
+    slug: "period-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "period-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "periodic-table",
     language: "ar",
   },

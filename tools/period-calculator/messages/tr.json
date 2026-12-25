@@ -1,0 +1,17 @@
+{
+  "start": "Son adetinizin ilk günü",
+  "cycle": "Adet döngüsü süresi (gün)",
+  "duration": "Kanama süresi (gün)",
+  "hint": "Döngü süresi, bir adetin ilk gününden sonraki adetin ilk gününe kadar geçen süredir. Kanama süresi ise yalnızca kanamanın olduğu günleri kapsar.",
+  "clear": "Sıfırla",
+  "title": "Tahmini adet tarihleri",
+  "empty": "Sonraki üç adet döneminizin tahmini tarihlerini görmek için son adetinizin ilk gününü seçin.",
+  "dateError": "Başlangıç tarihini eksiksiz girin. Bugünü veya daha önceki bir tarihi seçin.",
+  "lengthError": "Gün sayılarını sıfırdan büyük tam sayılar olarak girin. Kanama süresi döngü süresinden kısa olmalıdır.",
+  "overflow": "Hesaplanan tarihler 9999 yılını aşıyor. Döngü süresini kontrol edin.",
+  "past": "Tahmini ilk başlangıç tarihi geçti. Yeni bir adet döneminiz başladıysa tarihleri güncellemek için bu dönemin ilk gününü girin.",
+  "note": "Özellikle adet döngünüz düzensizse gerçek tarihler değişebilir. Bu tahminleri gebelikten korunmak için kullanmayın.",
+  "copy": "Tarihleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız oldu"
+}

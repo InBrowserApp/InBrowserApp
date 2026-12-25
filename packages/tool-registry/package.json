@@ -806,6 +806,7 @@
     "@tool/pdf-watermark": "workspace:*",
     "@tool/percentage-calculator": "workspace:*",
     "@tool/percentage-change-calculator": "workspace:*",
+    "@tool/period-calculator": "workspace:*",
     "@tool/periodic-table": "workspace:*",
     "@tool/permutation-combination-calculator": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",

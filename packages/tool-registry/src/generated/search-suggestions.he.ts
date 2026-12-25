@@ -3998,6 +3998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "מחשבון מחזור חודשי",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "הטבלה המחזורית האינטראקטיבית",
     slug: "periodic-table",

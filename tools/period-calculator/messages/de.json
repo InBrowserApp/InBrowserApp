@@ -1,0 +1,17 @@
+{
+  "start": "Erster Tag deiner letzten Periode",
+  "cycle": "Zykluslänge (Tage)",
+  "duration": "Blutungsdauer (Tage)",
+  "hint": "Zähle für die Zykluslänge die Tage vom Beginn einer Periode bis zum Beginn der nächsten. Für die Blutungsdauer zählst du nur die Tage, an denen du blutest.",
+  "clear": "Zurücksetzen",
+  "title": "Deine nächsten Perioden (geschätzt)",
+  "empty": "Wähle den ersten Tag deiner letzten Periode aus, um die Schätzungen für die nächsten drei Perioden zu sehen.",
+  "dateError": "Gib das vollständige Startdatum ein. Es darf nicht in der Zukunft liegen.",
+  "lengthError": "Gib für beide Werte ganze Zahlen größer als null ein. Die Blutungsdauer muss kürzer sein als der Zyklus.",
+  "overflow": "Die berechneten Daten liegen nach dem Jahr 9999. Prüfe die Zykluslänge.",
+  "past": "Der erste geschätzte Beginn liegt bereits in der Vergangenheit. Hat inzwischen eine weitere Periode begonnen, gib ihren ersten Tag ein, um die Schätzungen zu aktualisieren.",
+  "note": "Die tatsächlichen Termine können abweichen, besonders bei unregelmäßigen Zyklen. Verwende diese Schätzungen nicht zur Verhütung.",
+  "copy": "Daten kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

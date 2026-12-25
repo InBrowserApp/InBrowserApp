@@ -1,0 +1,17 @@
+{
+  "start": "First day of your last period",
+  "cycle": "Cycle length (days)",
+  "duration": "Period length (days)",
+  "hint": "Count your cycle from one start date to the next. Period length is the number of days you bleed.",
+  "clear": "Reset",
+  "title": "Estimated period dates",
+  "empty": "Choose the first day of your last period to see three estimates.",
+  "dateError": "Enter a complete start date on or before today.",
+  "lengthError": "Use positive whole days. Your period must be shorter than your cycle.",
+  "overflow": "These dates go beyond year 9999. Check the cycle length.",
+  "past": "The first estimated start date has passed. If another period has started, enter its first day to update the dates.",
+  "note": "Actual dates can vary, especially with irregular cycles. Do not use these estimates for birth control.",
+  "copy": "Copy dates",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

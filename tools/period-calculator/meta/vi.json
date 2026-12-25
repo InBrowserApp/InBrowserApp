@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính chu kỳ kinh nguyệt",
+  "description": "Ước tính ngày bắt đầu và kết thúc của 3 kỳ kinh tiếp theo dựa trên ngày bắt đầu kỳ kinh gần nhất, độ dài chu kỳ trung bình và số ngày hành kinh thường lệ. Các ngày này chỉ được xử lý trong trình duyệt."
+}

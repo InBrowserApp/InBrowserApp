@@ -1,0 +1,17 @@
+{
+  "start": "Primeiro dia da última menstruação",
+  "cycle": "Duração do ciclo (dias)",
+  "duration": "Duração da menstruação (dias)",
+  "hint": "Conte o ciclo do primeiro dia de uma menstruação até o primeiro dia da seguinte. Para a duração da menstruação, conte apenas os dias de sangramento.",
+  "clear": "Redefinir",
+  "title": "Datas estimadas das menstruações",
+  "empty": "Selecione o primeiro dia da última menstruação para ver as três estimativas.",
+  "dateError": "Informe a data completa de início da menstruação. Use a data de hoje ou uma data anterior.",
+  "lengthError": "Informe o número de dias em valores inteiros maiores que zero. A menstruação deve durar menos que o ciclo.",
+  "overflow": "As datas ultrapassam o ano 9999. Confira a duração do ciclo.",
+  "past": "A primeira data estimada de início já passou. Se outra menstruação já começou, informe o primeiro dia dela para atualizar as datas.",
+  "note": "As datas reais podem variar, especialmente se os ciclos forem irregulares. Não use estas estimativas como método contraceptivo.",
+  "copy": "Copiar datas",
+  "copied": "Datas copiadas",
+  "failed": "Não foi possível copiar as datas"
+}
