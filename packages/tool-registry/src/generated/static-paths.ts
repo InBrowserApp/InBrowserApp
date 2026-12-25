@@ -12238,6 +12238,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cake-pan-converter",
+    language: "ar",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "de",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "en",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "es",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "fr",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "he",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "hi",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "id",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "it",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "ja",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "ko",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "ms",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "nl",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "no",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "pl",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "pt",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "ru",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "sv",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "th",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "tr",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "vi",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "cake-pan-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "camera",
     language: "ar",
   },

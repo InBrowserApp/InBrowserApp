@@ -17365,6 +17365,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cake-pan-converter",
+    category: "math",
+    icon: "cake-slice",
+    tags: [
+      "cake pan converter",
+      "cake tin conversion",
+      "baking pan sizes",
+      "round to square pan",
+      "cake recipe calculator",
+      "cake pan substitution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل مقاسات قوالب الكيك",
+        description:
+          "عدّل مقادير الوصفة حسب مقاس قوالب الكيك وشكلها وعددها. قارن بين القوالب الدائرية والمربعة والمستطيلة بالبوصة أو السنتيمتر مع الحفاظ على ارتفاع الخليط نفسه.",
+      },
+      de: {
+        name: "Backformen umrechnen",
+        description:
+          "Passe die Zutatenmengen an Größe, Form und Anzahl deiner Backformen an. Vergleiche runde, quadratische und rechteckige Formen in Zentimetern oder Zoll bei gleicher Teighöhe.",
+      },
+      en: {
+        name: "Cake Pan Converter",
+        description:
+          "Scale a recipe for a different cake pan size, shape or number of pans. Compare round, square and rectangular pans in inches or centimeters at the same batter depth.",
+      },
+      es: {
+        name: "Conversor de moldes de repostería",
+        description:
+          "Ajusta las cantidades de una receta al cambiar el tamaño, la forma o el número de moldes. Compara moldes redondos, cuadrados y rectangulares en pulgadas o centímetros sin cambiar la altura de la masa.",
+      },
+      fr: {
+        name: "Convertisseur de moules à gâteaux",
+        description:
+          "Adaptez les quantités d’une recette à la taille, à la forme et au nombre de vos moules. Comparez des moules ronds, carrés ou rectangulaires en pouces ou en centimètres pour garder la même épaisseur de pâte.",
+      },
+      he: {
+        name: "מחשבון המרת תבניות אפייה",
+        description:
+          "התאימו את כמויות המצרכים לגודל התבניות, לצורתן ולמספרן תוך שמירה על גובה הבלילה המקורי. השוו בין תבניות עגולות, ריבועיות ומלבניות לפי מידות בסנטימטרים או באינצ׳ים.",
+      },
+      hi: {
+        name: "केक पैन साइज़ कनवर्टर",
+        description:
+          "केक पैन के साइज़, आकार या संख्या के हिसाब से रेसिपी की सामग्री की मात्रा बदलें। बैटर की परत उतनी ही मोटी रखने के लिए गोल, चौकोर और आयताकार पैन की तुलना इंच या सेंटीमीटर में करें।",
+      },
+      id: {
+        name: "Konverter Ukuran Loyang Kue",
+        description:
+          "Sesuaikan takaran resep dengan ukuran, bentuk, dan jumlah loyang. Bandingkan loyang bulat, persegi, dan persegi panjang dalam inci atau sentimeter agar ketebalan adonan tetap sama.",
+      },
+      it: {
+        name: "Convertitore di dosi per teglie",
+        description:
+          "Adatta le dosi della ricetta alla forma, alle dimensioni e al numero di teglie. Confronta teglie rotonde, quadrate e rettangolari in centimetri o pollici mantenendo lo stesso spessore dell’impasto.",
+      },
+      ja: {
+        name: "ケーキ型のサイズ別分量計算ツール",
+        description:
+          "ケーキ型の大きさや形、個数を変えても生地の厚さが同じになるように、材料の分量を計算します。丸型と角型（正方形・長方形）に対応し、型ごとにセンチまたはインチで寸法を入力できます。",
+      },
+      ko: {
+        name: "케이크 틀 배합 계산기",
+        description:
+          "케이크 틀의 크기나 모양, 개수를 바꿔도 반죽 높이가 같도록 재료 분량을 계산하세요. 원형, 정사각형, 직사각형 틀의 크기를 인치나 센티미터로 입력해 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Loyang Kek",
+        description:
+          "Laraskan sukatan resipi mengikut saiz, bentuk atau bilangan loyang kek. Bandingkan loyang bulat, segi empat sama dan segi empat tepat dalam inci atau sentimeter sambil mengekalkan ketebalan adunan.",
+      },
+      nl: {
+        name: "Bakvormen omrekenen",
+        description:
+          "Reken een recept om voor een andere bakvorm of een ander aantal vormen. Vergelijk ronde, vierkante en rechthoekige bakvormen in centimeters of inches en houd de laag beslag even dik.",
+      },
+      no: {
+        name: "Kakeformkalkulator",
+        description:
+          "Tilpass oppskriften til kakeformer av en annen størrelse eller fasong, eller til flere eller færre former. Sammenlign runde, kvadratiske og rektangulære former i tommer eller centimeter slik at røren står like høyt.",
+      },
+      pl: {
+        name: "Przelicznik foremek do ciasta",
+        description:
+          "Przelicz ilości składników na inny rozmiar, kształt lub liczbę foremek, zachowując tę samą grubość warstwy ciasta. Porównaj formy okrągłe, kwadratowe i prostokątne. Podaj wymiary w centymetrach lub calach.",
+      },
+      pt: {
+        name: "Conversor de formas de bolo",
+        description:
+          "Ajuste as quantidades da receita ao tamanho, ao formato e ao número de formas de bolo. Compare formas redondas, quadradas e retangulares em centímetros ou polegadas para manter a mesma altura da massa.",
+      },
+      ru: {
+        name: "Пересчёт рецепта на другую форму для выпечки",
+        description:
+          "Пересчитайте ингредиенты для одной или нескольких круглых, квадратных или прямоугольных форм. Укажите размеры в сантиметрах или дюймах, чтобы сохранить толщину слоя теста.",
+      },
+      sv: {
+        name: "Räkna om recept för olika bakformar",
+        description:
+          "Anpassa receptet efter bakformarnas storlek, form och antal. Jämför runda, kvadratiska och rektangulära bakformar i tum eller centimeter och behåll samma höjd på smeten.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรับสูตรเค้กตามขนาดพิมพ์",
+        description:
+          "ปรับปริมาณส่วนผสมเมื่อเปลี่ยนขนาด รูปทรง หรือจำนวนพิมพ์เค้ก เปรียบเทียบพิมพ์กลม สี่เหลี่ยมจัตุรัส และสี่เหลี่ยมผืนผ้าได้ทั้งหน่วยนิ้วและเซนติเมตร โดยให้ส่วนผสมในพิมพ์สูงเท่าเดิม",
+      },
+      tr: {
+        name: "Kek Kalıbına Göre Tarif Ölçüsü Hesaplama",
+        description:
+          "Malzeme miktarlarını kek kalıplarınızın boyutuna, şekline ve sayısına göre ayarlayın. Hamur yüksekliğini sabit tutarak yuvarlak, kare ve dikdörtgen kalıpları santimetre veya inç cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Quy đổi công thức theo khuôn bánh",
+        description:
+          "Điều chỉnh lượng nguyên liệu khi thay đổi kích thước, hình dạng hoặc số lượng khuôn bánh. So sánh khuôn tròn, vuông và chữ nhật theo inch hoặc cm để giữ nguyên độ dày lớp bột.",
+      },
+      "zh-CN": {
+        name: "蛋糕模具尺寸换算器",
+        description:
+          "更换蛋糕模具的尺寸、形状或数量时，按比例换算配方用量，保持面糊厚度不变。可用英寸或厘米输入尺寸，比较圆形、正方形和长方形模具。",
+      },
+      "zh-TW": {
+        name: "蛋糕模尺寸換算器",
+        description:
+          "更換蛋糕模的尺寸、形狀或數量時，按比例換算食材用量，讓麵糊維持相同厚度。可用英吋或公分比較圓形、正方形和長方形蛋糕模。",
+      },
+    },
+  },
+  {
     slug: "camera",
     category: "image",
     secondaryCategories: ["video"],

@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "Convertitore di dosi per teglie",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "Fotocamera",
     slug: "camera",

@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "Quy đổi công thức theo khuôn bánh",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "Máy ảnh",
     slug: "camera",

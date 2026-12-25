@@ -172,6 +172,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cagr-calculator": () => import("@tool/cagr-calculator/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
+  "cake-pan-converter": () => import("@tool/cake-pan-converter/page"),
   camera: () => import("@tool/camera/page"),
   "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),

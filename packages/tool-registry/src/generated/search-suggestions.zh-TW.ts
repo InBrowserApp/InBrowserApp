@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "蛋糕模尺寸換算器",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "相機",
     slug: "camera",

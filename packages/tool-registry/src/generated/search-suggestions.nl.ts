@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
+    category: "math",
+    name: "Bakvormen omrekenen",
+    slug: "cake-pan-converter",
+  },
+  {
     category: "image",
     name: "Camera",
     slug: "camera",

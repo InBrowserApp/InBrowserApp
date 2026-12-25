@@ -140,6 +140,7 @@
     "@tool/cagr-calculator": "workspace:*",
     "@tool/caj-to-pdf-converter": "workspace:*",
     "@tool/caj-viewer": "workspace:*",
+    "@tool/cake-pan-converter": "workspace:*",
     "@tool/camera": "workspace:*",
     "@tool/capo-chord-transposer": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
