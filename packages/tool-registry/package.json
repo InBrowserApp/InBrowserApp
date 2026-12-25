@@ -783,6 +783,7 @@
     "@tool/openpgp-signature-verifier": "workspace:*",
     "@tool/opml-editor": "workspace:*",
     "@tool/orbital-diagram-practice": "workspace:*",
+    "@tool/org-chart-maker": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",
     "@tool/oven-temperature-converter": "workspace:*",
     "@tool/overtime-pay-calculator": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Organigramm erstellen",
+  "description": "Erstelle ein Organigramm aus Tabellendaten oder CSV. Füge Namen, Vorgesetzte und auf Wunsch auch Positionen ein. Lade das Organigramm direkt im Browser als PNG oder SVG herunter."
+}

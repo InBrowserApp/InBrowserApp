@@ -1,0 +1,20 @@
+{
+  "data": "Teammitglieder",
+  "hint": "Verwende eine Zeile pro Person und lass die Kopfzeile weg. Gib zuerst den Namen an, dann die Führungskraft und auf Wunsch die Position. Lass das Feld für die Führungskraft bei genau einer Person leer.",
+  "sample": "Alex,,Geschäftsführung\nSam,Alex,Vertriebsleitung\nRae,Alex,Produktleitung\nKim,Sam,Kundenbetreuung\nLuis,Rae,Design\nJo,Rae,Entwicklung",
+  "chart": "Organigramm",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "size": "Originalgröße",
+  "fit": "An Breite anpassen",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "failed": "Das Organigramm konnte nicht exportiert werden. Versuche es erneut oder wähle SVG.",
+  "invalid": "Verwende bis zu drei Spalten, getrennt durch Kommas oder Tabulatoren. Gib für jede Person einen Namen an und prüfe die Anführungszeichen.",
+  "duplicate": "Der Name „{name}“ kommt zweimal vor. Gib jeder Person einen eindeutigen Namen.",
+  "unknown": "Für die Führungskraft „{name}“ fehlt eine eigene Zeile. Füge sie hinzu oder korrigiere den Namen.",
+  "roots": "Lass das Feld für die Führungskraft nur bei der Person an der Spitze leer.",
+  "cycle": "Die Hierarchie enthält eine Schleife. Prüfe, ob jemand direkt oder indirekt sich selbst unterstellt ist.",
+  "limit": "Gib höchstens 100 Personen und bis zu 60 Zeichen pro Feld ein.",
+  "large": "Dieses Organigramm ist zu groß für ein gut lesbares PNG. Lade es als SVG herunter oder reduziere die Zahl der Personen."
+}

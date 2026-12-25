@@ -1,0 +1,20 @@
+{
+  "data": "Teamleden",
+  "hint": "Gebruik één rij per persoon, zonder koprij. Vul achtereenvolgens de naam, de leidinggevende en eventueel de functie in. Laat bij één persoon het veld voor de leidinggevende leeg.",
+  "sample": "Alex,,Directeur\nSam,Alex,Hoofd verkoop\nRae,Alex,Productmanager\nKim,Sam,Accountmanager\nLuis,Rae,Ontwerper\nJo,Rae,Ingenieur",
+  "chart": "Organogram",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "size": "Werkelijke grootte",
+  "fit": "Aanpassen aan breedte",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "failed": "Het exporteren van het organogram is mislukt. Probeer het opnieuw of kies SVG.",
+  "invalid": "Gebruik maximaal drie kolommen, gescheiden door komma’s of tabs. Vul voor iedereen een naam in en controleer de aanhalingstekens.",
+  "duplicate": "De naam “{name}” komt twee keer voor. Geef iedereen een unieke naam.",
+  "unknown": "Er ontbreekt een rij voor leidinggevende “{name}”. Voeg een rij toe of verbeter de naam.",
+  "roots": "Laat het veld voor de leidinggevende alleen leeg bij de persoon bovenaan het organogram.",
+  "cycle": "De hiërarchie bevat een lus. Controleer of niemand direct of indirect aan zichzelf rapporteert.",
+  "limit": "Gebruik maximaal 100 personen en 60 tekens per veld.",
+  "large": "Dit organogram is te groot voor een leesbare PNG. Download de SVG of verklein het team."
+}

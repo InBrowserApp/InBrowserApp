@@ -1,0 +1,20 @@
+{
+  "data": "Membres de l’équipe",
+  "hint": "Saisissez une personne par ligne, sans en-têtes. Indiquez son nom, celui de son responsable, puis son poste (facultatif). Laissez le champ du responsable vide pour une seule personne.",
+  "sample": "Alex,,Directeur\nSam,Alex,Responsable des ventes\nRae,Alex,Responsable produit\nKim,Sam,Chargé de clientèle\nLuis,Rae,Designer\nJo,Rae,Ingénieur",
+  "chart": "Organigramme",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "size": "Taille réelle",
+  "fit": "Ajuster à la largeur",
+  "png": "Télécharger le PNG",
+  "svg": "Télécharger le SVG",
+  "failed": "Impossible d’exporter l’organigramme. Réessayez ou utilisez le format SVG.",
+  "invalid": "Utilisez au maximum trois colonnes séparées par des virgules ou des tabulations. Indiquez un nom pour chaque personne et vérifiez les guillemets.",
+  "duplicate": "Le nom « {name} » apparaît deux fois. Attribuez un nom unique à chaque personne.",
+  "unknown": "Aucune ligne ne correspond au responsable « {name} ». Ajoutez une ligne ou corrigez le nom.",
+  "roots": "Laissez le champ du responsable vide uniquement pour la personne au sommet de l’organigramme.",
+  "cycle": "Les liens hiérarchiques forment une boucle. Vérifiez que personne ne dépend de soi-même, directement ou indirectement.",
+  "limit": "Limitez l’organigramme à 100 personnes et chaque champ à 60 caractères.",
+  "large": "Cet organigramme est trop grand pour rester lisible au format PNG. Téléchargez le SVG ou réduisez le nombre de personnes."
+}

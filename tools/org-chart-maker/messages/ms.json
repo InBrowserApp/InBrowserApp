@@ -1,0 +1,20 @@
+{
+  "data": "Ahli pasukan",
+  "hint": "Masukkan seorang bagi setiap baris tanpa tajuk lajur. Susun lajur mengikut urutan nama, nama pengurus dan jawatan (pilihan). Kosongkan medan pengurus untuk seorang sahaja.",
+  "sample": "Alex,,Pengarah\nSam,Alex,Ketua Jualan\nRae,Alex,Ketua Produk\nKim,Sam,Pengurus Akaun\nLuis,Rae,Pereka\nJo,Rae,Jurutera",
+  "chart": "Carta organisasi",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "size": "Saiz sebenar",
+  "fit": "Muatkan mengikut lebar",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "failed": "Carta tidak dapat dieksport. Cuba lagi atau gunakan SVG.",
+  "invalid": "Gunakan sehingga tiga lajur yang dipisahkan dengan koma atau tab. Masukkan nama setiap orang dan semak tanda petikan.",
+  "duplicate": "Nama “{name}” muncul dua kali. Gunakan nama yang berbeza untuk setiap orang.",
+  "unknown": "Tiada baris untuk pengurus “{name}”. Tambah baris untuk pengurus itu atau betulkan namanya.",
+  "roots": "Kosongkan medan pengurus hanya untuk orang di kedudukan teratas.",
+  "cycle": "Hierarki pelaporan membentuk gelung. Pastikan tiada sesiapa yang melapor kepada diri sendiri secara langsung atau tidak langsung.",
+  "limit": "Hadkan carta kepada 100 orang dan setiap medan kepada 60 aksara.",
+  "large": "Carta ini terlalu besar untuk dibaca dengan jelas dalam format PNG. Muat turun SVG atau kurangkan bilangan ahli pasukan."
+}

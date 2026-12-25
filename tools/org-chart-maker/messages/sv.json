@@ -1,0 +1,20 @@
+{
+  "data": "Medarbetare",
+  "hint": "Ange en person per rad utan rubrikrad. Skriv namn, chef och eventuell befattning i den ordningen. Lämna fältet för chef tomt för en person.",
+  "sample": "Alex,,Direktör\nSam,Alex,Försäljningschef\nRae,Alex,Produktchef\nKim,Sam,Kundansvarig\nLuis,Rae,Designer\nJo,Rae,Ingenjör",
+  "chart": "Organisationsschema",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "size": "Verklig storlek",
+  "fit": "Anpassa till bredden",
+  "png": "Ladda ner PNG",
+  "svg": "Ladda ner SVG",
+  "failed": "Det gick inte att exportera schemat. Försök igen eller välj SVG.",
+  "invalid": "Använd högst tre kolumner åtskilda med kommatecken eller tabbar. Ange ett namn för varje person och kontrollera citattecknen.",
+  "duplicate": "Namnet ”{name}” förekommer två gånger. Ge varje person ett unikt namn.",
+  "unknown": "Chefen ”{name}” saknar en egen rad. Lägg till en rad eller rätta namnet.",
+  "roots": "Lämna fältet för chef tomt endast för personen högst upp i schemat.",
+  "cycle": "Rapporteringsvägarna bildar en slinga. Kontrollera att ingen rapporterar till sig själv, direkt eller indirekt.",
+  "limit": "Ange högst 100 personer och högst 60 tecken per fält.",
+  "large": "Schemat är för stort för att bli läsbart som PNG. Ladda ner det som SVG eller minska antalet personer."
+}

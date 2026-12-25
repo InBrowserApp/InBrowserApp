@@ -3883,6 +3883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "orbital-diagram-practice",
   },
   {
+    category: "diagram",
+    name: "組織図作成ツール",
+    slug: "org-chart-maker",
+  },
+  {
     category: "geo",
     name: "OSM PBF プレビュー",
     slug: "osm-pbf-preview",

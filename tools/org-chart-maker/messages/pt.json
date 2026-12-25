@@ -1,0 +1,20 @@
+{
+  "data": "Integrantes da equipe",
+  "hint": "Use uma linha por pessoa, sem cabeçalho. Informe, nesta ordem, o nome da pessoa, o nome do gestor e o cargo (opcional). Deixe o gestor em branco para apenas uma pessoa.",
+  "sample": "Alex,,Diretor\nSam,Alex,Líder de vendas\nRae,Alex,Líder de produto\nKim,Sam,Gerente de contas\nLuis,Rae,Designer\nJo,Rae,Engenheira",
+  "chart": "Organograma",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "size": "Tamanho real",
+  "fit": "Ajustar à largura",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "failed": "Não foi possível exportar o organograma. Tente novamente ou use SVG.",
+  "invalid": "Use até três colunas separadas por vírgulas ou tabulações. Informe o nome de cada pessoa e confira as aspas.",
+  "duplicate": "O nome “{name}” aparece duas vezes. Use um nome diferente para cada pessoa.",
+  "unknown": "Falta uma linha para o gestor “{name}”. Adicione a linha ou corrija o nome.",
+  "roots": "Deixe o campo de gestor em branco apenas na linha da pessoa que fica no topo.",
+  "cycle": "Há um ciclo na hierarquia. Confira se alguém responde a si mesmo, direta ou indiretamente.",
+  "limit": "Use até 100 pessoas e 60 caracteres por campo.",
+  "large": "O organograma é grande demais para ficar legível em PNG. Baixe o SVG ou reduza o número de pessoas."
+}

@@ -1,0 +1,20 @@
+{
+  "data": "Teammedlemmer",
+  "hint": "Skriv én person per rad uten kolonneoverskrifter. Oppgi navn, nærmeste leder og eventuelt stillingstittel i den rekkefølgen. La feltet for leder stå tomt for én person.",
+  "sample": "Alex,,Direktør\nSam,Alex,Salgsleder\nRae,Alex,Produktleder\nKim,Sam,Kundeansvarlig\nLuis,Rae,Designer\nJo,Rae,Ingeniør",
+  "chart": "Organisasjonskart",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "size": "Faktisk størrelse",
+  "fit": "Tilpass til bredden",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "failed": "Kunne ikke eksportere kartet. Prøv på nytt eller bruk SVG.",
+  "invalid": "Bruk opptil tre kolonner med komma eller tabulator som skilletegn. Oppgi navn på alle og sjekk anførselstegnene.",
+  "duplicate": "Navnet «{name}» forekommer to ganger. Gi hver person et unikt navn.",
+  "unknown": "Lederen «{name}» mangler en egen rad. Legg til en rad eller rett navnet.",
+  "roots": "La feltet for leder stå tomt bare for den ene personen øverst i kartet.",
+  "cycle": "Rapporteringslinjene danner en sirkel. Sjekk at ingen rapporterer til seg selv, direkte eller indirekte.",
+  "limit": "Bruk opptil 100 personer og 60 tegn per felt.",
+  "large": "Kartet er for stort til å bli leselig som PNG. Last ned SVG-filen eller reduser antall personer."
+}

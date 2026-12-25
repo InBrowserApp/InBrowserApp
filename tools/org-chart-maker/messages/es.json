@@ -1,0 +1,20 @@
+{
+  "data": "Miembros del equipo",
+  "hint": "Usa una fila por persona, sin encabezados. Escribe el nombre, el nombre del superior directo y el cargo opcional, en ese orden. Deja el campo del superior en blanco para una sola persona.",
+  "sample": "Alex,,Director\nSam,Alex,Jefe de ventas\nRae,Alex,Jefa de producto\nKim,Sam,Gestora de cuentas\nLuis,Rae,Diseñador\nJo,Rae,Ingeniera",
+  "chart": "Organigrama",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "size": "Tamaño real",
+  "fit": "Ajustar al ancho",
+  "png": "Descargar PNG",
+  "svg": "Descargar SVG",
+  "failed": "No se pudo exportar el organigrama. Inténtalo de nuevo o usa SVG.",
+  "invalid": "Usa hasta tres columnas separadas por comas o tabulaciones. Escribe un nombre para cada persona y revisa las comillas.",
+  "duplicate": "El nombre «{name}» aparece dos veces. Usa un nombre distinto para cada persona.",
+  "unknown": "«{name}» figura como superior, pero no tiene una fila propia. Añade una fila o corrige el nombre.",
+  "roots": "Deja en blanco el campo del superior solo en la fila de quien encabeza el organigrama.",
+  "cycle": "La jerarquía contiene un ciclo. Comprueba que nadie dependa de sí mismo, ni directa ni indirectamente.",
+  "limit": "Incluye como máximo 100 personas y 60 caracteres por campo.",
+  "large": "El organigrama es demasiado grande para que se lea bien en PNG. Descarga el SVG o reduce el número de personas."
+}
