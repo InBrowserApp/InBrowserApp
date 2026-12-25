@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "Maximale koopprijs berekenen",
+    slug: "home-affordability-calculator",
+  },
+  {
     category: "science",
     name: "Vermogen in pk berekenen",
     slug: "horsepower-calculator",

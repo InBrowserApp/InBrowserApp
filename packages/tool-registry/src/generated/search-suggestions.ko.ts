@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "주택 구매 가능 금액 계산기",
+    slug: "home-affordability-calculator",
+  },
+  {
     category: "science",
     name: "마력 계산기",
     slug: "horsepower-calculator",

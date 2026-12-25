@@ -39286,6 +39286,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "home-affordability-calculator",
+    language: "ar",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "de",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "en",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "es",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "fr",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "he",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "hi",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "id",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "it",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "ja",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "ko",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "ms",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "nl",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "no",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "pl",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "pt",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "ru",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "sv",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "th",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "tr",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "vi",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "home-affordability-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "horsepower-calculator",
     language: "ar",
   },

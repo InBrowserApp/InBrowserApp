@@ -533,6 +533,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/highwayhash-hash-text-or-file/page"),
   "histogram-maker": () => import("@tool/histogram-maker/page"),
   "hmac-generator": () => import("@tool/hmac-generator/page"),
+  "home-affordability-calculator": () =>
+    import("@tool/home-affordability-calculator/page"),
   "horsepower-calculator": () => import("@tool/horsepower-calculator/page"),
   "hourly-to-salary-calculator": () =>
     import("@tool/hourly-to-salary-calculator/page"),
