@@ -1,0 +1,20 @@
+{
+  "message": "Message",
+  "characters": "Caractères",
+  "placeholder": "Saisissez ou collez un SMS",
+  "example": "Essayer l’exemple",
+  "sample": "Rappel : votre rendez-vous est demain à 10 h 30. Répondez OUI pour confirmer ou appelez-nous pour le déplacer. 🙂",
+  "clear": "Effacer",
+  "copy": "Copier le message",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "segments": "Segments SMS",
+  "encoding": "Encodage",
+  "length": "Unités encodées",
+  "remaining": "Unités restantes dans le dernier segment",
+  "capacity": "Unités par segment",
+  "unicode": "Caractères nécessitant Unicode",
+  "extended": "Caractères utilisant deux unités GSM-7",
+  "select": "Sélectionner la première occurrence dans le message",
+  "note": "Estimation fondée sur les limites SMS standard. Votre fournisseur peut compter autrement."
+}

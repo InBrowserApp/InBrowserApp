@@ -1,0 +1,20 @@
+{
+  "message": "Pesan",
+  "characters": "Karakter",
+  "placeholder": "Ketik atau tempel SMS",
+  "example": "Coba contoh",
+  "sample": "Pengingat: Janji Anda besok pukul 10:30. Balas YA untuk konfirmasi atau hubungi kami untuk menjadwalkan ulang. 🙂",
+  "clear": "Hapus",
+  "copy": "Salin pesan",
+  "copied": "Disalin",
+  "failed": "Penyalinan gagal",
+  "segments": "Segmen SMS",
+  "encoding": "Pengodean",
+  "length": "Unit terkode",
+  "remaining": "Unit tersisa di segmen terakhir",
+  "capacity": "Unit per segmen",
+  "unicode": "Karakter yang memerlukan Unicode",
+  "extended": "Karakter yang memakai dua unit GSM-7",
+  "select": "Pilih kemunculan pertama dalam pesan",
+  "note": "Perkiraan menggunakan batas SMS standar. Penyedia Anda mungkin menghitung secara berbeda."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Licznik znaków SMS",
+  "description": "Sprawdzaj długość SMS-a, liczbę segmentów i pozostałe miejsce. Zobacz znaki wymagające Unicode lub dwóch jednostek GSM-7."
+}

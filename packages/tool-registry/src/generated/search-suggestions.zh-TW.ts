@@ -4668,6 +4668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "簡訊字元計數器",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "溶液濃度與稀釋計算機",
     slug: "solution-concentration-calculator",

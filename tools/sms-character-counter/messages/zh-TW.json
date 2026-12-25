@@ -1,0 +1,20 @@
+{
+  "message": "簡訊",
+  "characters": "字元數",
+  "placeholder": "輸入或貼上簡訊",
+  "example": "試用範例",
+  "sample": "提醒：您的預約在明天 10:30。請回覆確認，或致電我們更改時間。🙂",
+  "clear": "清除",
+  "copy": "複製簡訊",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "segments": "簡訊分段數",
+  "encoding": "編碼",
+  "length": "編碼單位數",
+  "remaining": "最後一段剩餘單位",
+  "capacity": "每段單位數",
+  "unicode": "需要 Unicode 的字元",
+  "extended": "占用兩個 GSM-7 單位的字元",
+  "select": "選取簡訊中首次出現的位置",
+  "note": "估算採用標準簡訊限制，服務商的計算方式可能不同。"
+}

@@ -1,0 +1,20 @@
+{
+  "message": "Tin nhắn",
+  "characters": "Số ký tự",
+  "placeholder": "Nhập hoặc dán SMS",
+  "example": "Thử ví dụ",
+  "sample": "Nhắc nhở: Bạn có lịch hẹn vào 10:30 ngày mai. Vui lòng trả lời để xác nhận hoặc gọi để đổi lịch. 🙂",
+  "clear": "Xóa",
+  "copy": "Sao chép tin nhắn",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "segments": "Số đoạn SMS",
+  "encoding": "Mã hóa",
+  "length": "Số đơn vị mã hóa",
+  "remaining": "Số đơn vị còn lại trong đoạn cuối",
+  "capacity": "Số đơn vị mỗi đoạn",
+  "unicode": "Ký tự yêu cầu Unicode",
+  "extended": "Ký tự dùng hai đơn vị GSM-7",
+  "select": "Chọn vị trí xuất hiện đầu tiên trong tin nhắn",
+  "note": "Ước tính dùng giới hạn SMS tiêu chuẩn. Nhà cung cấp có thể tính khác."
+}

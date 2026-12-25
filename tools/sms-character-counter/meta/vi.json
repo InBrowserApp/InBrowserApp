@@ -1,0 +1,4 @@
+{
+  "name": "Bộ đếm ký tự SMS",
+  "description": "Kiểm tra độ dài SMS, số đoạn và chỗ còn lại khi nhập. Xem ký tự nào chuyển tin nhắn sang Unicode hoặc dùng hai đơn vị GSM-7."
+}

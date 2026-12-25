@@ -121010,6 +121010,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sms-character-counter",
+    category: "text",
+    icon: "messages-square",
+    tags: [
+      "SMS",
+      "character counter",
+      "SMS length",
+      "SMS segments",
+      "GSM-7",
+      "UCS-2",
+      "Unicode",
+      "text message",
+    ],
+    locales: {
+      ar: {
+        name: "عداد أحرف SMS",
+        description:
+          "احسب طول رسالة SMS وعدد أجزائها والمساحة المتبقية، وحدد الأحرف التي تتطلب Unicode أو وحدتين في GSM-7.",
+      },
+      de: {
+        name: "SMS-Zeichenzähler",
+        description:
+          "Prüfe SMS-Länge, Segmentzahl und verbleibenden Platz. Sieh, welche Zeichen Unicode erfordern oder zwei GSM-7-Einheiten belegen.",
+      },
+      en: {
+        name: "SMS Character Counter",
+        description:
+          "Check SMS length, segment count and remaining space as you type. See which characters switch your message from GSM-7 to Unicode or take up two GSM-7 units.",
+      },
+      es: {
+        name: "Contador de caracteres SMS",
+        description:
+          "Comprueba la longitud, los segmentos y el espacio restante de un SMS. Identifica los caracteres que requieren Unicode o usan dos unidades GSM-7.",
+      },
+      fr: {
+        name: "Compteur de caractères SMS",
+        description:
+          "Vérifiez la longueur, le nombre de segments et la place restante d’un SMS. Repérez les caractères qui exigent Unicode ou utilisent deux unités GSM-7.",
+      },
+      he: {
+        name: "מונה תווי SMS",
+        description:
+          "בדקו את אורך הודעת ה־SMS, מספר המקטעים והמקום שנותר. ראו אילו תווים דורשים Unicode או שתי יחידות GSM-7.",
+      },
+      hi: {
+        name: "SMS वर्ण काउंटर",
+        description:
+          "टाइप करते समय SMS की लंबाई, खंडों और बची जगह की जाँच करें। देखें कौन-से वर्ण Unicode पर स्विच करते हैं या दो GSM-7 इकाइयाँ लेते हैं।",
+      },
+      id: {
+        name: "Penghitung Karakter SMS",
+        description:
+          "Periksa panjang SMS, jumlah segmen, dan ruang tersisa saat mengetik. Lihat karakter yang memerlukan Unicode atau dua unit GSM-7.",
+      },
+      it: {
+        name: "Contatore caratteri SMS",
+        description:
+          "Controlla lunghezza, segmenti e spazio rimanente di un SMS. Individua i caratteri che richiedono Unicode o usano due unità GSM-7.",
+      },
+      ja: {
+        name: "SMS 文字数カウンター",
+        description:
+          "入力中の SMS の長さ、分割数、残りを確認。Unicode への切り替えや GSM-7 の 2 単位を必要とする文字が分かります。",
+      },
+      ko: {
+        name: "SMS 글자 수 세기",
+        description:
+          "입력하면서 SMS 길이, 분할 수와 남은 공간을 확인하세요. Unicode로 전환하거나 GSM-7 단위 두 개를 쓰는 문자를 표시합니다.",
+      },
+      ms: {
+        name: "Pengira Aksara SMS",
+        description:
+          "Semak panjang SMS, bilangan segmen dan ruang yang tinggal semasa menaip. Lihat aksara yang memerlukan Unicode atau dua unit GSM-7.",
+      },
+      nl: {
+        name: "SMS-tekenteller",
+        description:
+          "Controleer sms-lengte, aantal segmenten en resterende ruimte. Zie welke tekens Unicode vereisen of twee GSM-7-eenheden gebruiken.",
+      },
+      no: {
+        name: "SMS-tegnteller",
+        description:
+          "Kontroller SMS-lengde, antall segmenter og gjenværende plass. Se hvilke tegn som krever Unicode eller bruker to GSM-7-enheter.",
+      },
+      pl: {
+        name: "Licznik znaków SMS",
+        description:
+          "Sprawdzaj długość SMS-a, liczbę segmentów i pozostałe miejsce. Zobacz znaki wymagające Unicode lub dwóch jednostek GSM-7.",
+      },
+      pt: {
+        name: "Contador de caracteres SMS",
+        description:
+          "Confira o tamanho, os segmentos e o espaço restante de um SMS. Veja quais caracteres exigem Unicode ou usam duas unidades GSM-7.",
+      },
+      ru: {
+        name: "Счётчик символов SMS",
+        description:
+          "Проверяйте длину SMS, число сегментов и оставшееся место. Узнайте, какие символы требуют Unicode или двух единиц GSM-7.",
+      },
+      sv: {
+        name: "SMS-teckenräknare",
+        description:
+          "Kontrollera sms-längd, antal segment och återstående utrymme. Se vilka tecken som kräver Unicode eller använder två GSM-7-enheter.",
+      },
+      th: {
+        name: "ตัวนับอักขระ SMS",
+        description:
+          "ตรวจสอบความยาว จำนวนส่วน และพื้นที่คงเหลือของ SMS ขณะพิมพ์ ดูอักขระที่ทำให้เปลี่ยนเป็น Unicode หรือใช้สองหน่วย GSM-7",
+      },
+      tr: {
+        name: "SMS Karakter Sayacı",
+        description:
+          "Yazarken SMS uzunluğunu, bölüm sayısını ve kalan alanı kontrol edin. Unicode gerektiren veya iki GSM-7 birimi kullanan karakterleri görün.",
+      },
+      vi: {
+        name: "Bộ đếm ký tự SMS",
+        description:
+          "Kiểm tra độ dài SMS, số đoạn và chỗ còn lại khi nhập. Xem ký tự nào chuyển tin nhắn sang Unicode hoặc dùng hai đơn vị GSM-7.",
+      },
+      "zh-CN": {
+        name: "短信字符计数器",
+        description:
+          "输入时检查短信长度、分段数和剩余空间，查看哪些字符会切换到 Unicode 或占用两个 GSM-7 单位。",
+      },
+      "zh-TW": {
+        name: "簡訊字元計數器",
+        description:
+          "輸入時檢查簡訊長度、分段數和剩餘空間，查看哪些字元會切換至 Unicode 或占用兩個 GSM-7 單位。",
+      },
+    },
+  },
+  {
     slug: "solution-concentration-calculator",
     category: "science",
     icon: "flask-conical",

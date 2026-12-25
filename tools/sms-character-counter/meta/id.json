@@ -1,0 +1,4 @@
+{
+  "name": "Penghitung Karakter SMS",
+  "description": "Periksa panjang SMS, jumlah segmen, dan ruang tersisa saat mengetik. Lihat karakter yang memerlukan Unicode atau dua unit GSM-7."
+}

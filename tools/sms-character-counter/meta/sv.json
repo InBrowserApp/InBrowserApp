@@ -1,0 +1,4 @@
+{
+  "name": "SMS-teckenräknare",
+  "description": "Kontrollera sms-längd, antal segment och återstående utrymme. Se vilka tecken som kräver Unicode eller använder två GSM-7-enheter."
+}

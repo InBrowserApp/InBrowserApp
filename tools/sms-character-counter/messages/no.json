@@ -1,0 +1,20 @@
+{
+  "message": "Melding",
+  "characters": "Tegn",
+  "placeholder": "Skriv eller lim inn en SMS",
+  "example": "Prøv eksempel",
+  "sample": "Påminnelse: Timen din er i morgen kl. 10.30. Svar JA for å bekrefte eller ring oss for å endre tiden. 🙂",
+  "clear": "Tøm",
+  "copy": "Kopier melding",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "segments": "SMS-segmenter",
+  "encoding": "Koding",
+  "length": "Kodede enheter",
+  "remaining": "Enheter igjen i siste segment",
+  "capacity": "Enheter per segment",
+  "unicode": "Tegn som krever Unicode",
+  "extended": "Tegn som bruker to GSM-7-enheter",
+  "select": "Velg første forekomst i meldingen",
+  "note": "Anslaget bruker standard SMS-grenser. Leverandøren kan telle annerledes."
+}

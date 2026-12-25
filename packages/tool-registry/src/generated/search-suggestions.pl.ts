@@ -4668,6 +4668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "Licznik znaków SMS",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "Kalkulator stężenia i rozcieńczania roztworów",
     slug: "solution-concentration-calculator",

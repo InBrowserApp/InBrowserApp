@@ -4668,6 +4668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "SMS 글자 수 세기",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "용액 농도 및 희석 계산기",
     slug: "solution-concentration-calculator",

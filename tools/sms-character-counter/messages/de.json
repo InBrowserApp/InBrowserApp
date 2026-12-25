@@ -1,0 +1,20 @@
+{
+  "message": "Nachricht",
+  "characters": "Zeichen",
+  "placeholder": "SMS eingeben oder einfügen",
+  "example": "Beispiel ausprobieren",
+  "sample": "Erinnerung: Dein Termin ist morgen um 10:30 Uhr. Antworte mit JA zur Bestätigung oder ruf uns an, um einen neuen Termin zu vereinbaren. 🙂",
+  "clear": "Leeren",
+  "copy": "Nachricht kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "segments": "SMS-Segmente",
+  "encoding": "Kodierung",
+  "length": "Kodierte Einheiten",
+  "remaining": "Freie Einheiten im letzten Segment",
+  "capacity": "Einheiten pro Segment",
+  "unicode": "Zeichen, die Unicode erfordern",
+  "extended": "Zeichen mit zwei GSM-7-Einheiten",
+  "select": "Erstes Vorkommen in der Nachricht auswählen",
+  "note": "Schätzung anhand der üblichen SMS-Grenzen. Dein Anbieter kann anders zählen."
+}

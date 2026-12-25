@@ -4668,6 +4668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "text",
+    name: "ตัวนับอักขระ SMS",
+    slug: "sms-character-counter",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณความเข้มข้นและการเจือจางสารละลาย",
     slug: "solution-concentration-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "SMS-Zeichenzähler",
+  "description": "Prüfe SMS-Länge, Segmentzahl und verbleibenden Platz. Sieh, welche Zeichen Unicode erfordern oder zwei GSM-7-Einheiten belegen."
+}

@@ -1,0 +1,20 @@
+{
+  "message": "Bericht",
+  "characters": "Tekens",
+  "placeholder": "Typ of plak een sms",
+  "example": "Voorbeeld proberen",
+  "sample": "Herinnering: je afspraak is morgen om 10:30. Antwoord JA om te bevestigen of bel ons om te verzetten. 🙂",
+  "clear": "Wissen",
+  "copy": "Bericht kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "segments": "Sms-segmenten",
+  "encoding": "Codering",
+  "length": "Gecodeerde eenheden",
+  "remaining": "Eenheden over in laatste segment",
+  "capacity": "Eenheden per segment",
+  "unicode": "Tekens die Unicode vereisen",
+  "extended": "Tekens die twee GSM-7-eenheden gebruiken",
+  "select": "Selecteer de eerste keer dat dit teken voorkomt",
+  "note": "Schatting op basis van standaard sms-limieten. Je provider kan anders tellen."
+}

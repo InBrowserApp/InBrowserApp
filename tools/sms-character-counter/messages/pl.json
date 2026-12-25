@@ -1,0 +1,20 @@
+{
+  "message": "Wiadomość",
+  "characters": "Znaki",
+  "placeholder": "Wpisz lub wklej SMS",
+  "example": "Wypróbuj przykład",
+  "sample": "Przypomnienie: Twoja wizyta jest jutro o 10:30. Odpowiedz TAK, aby potwierdzić, lub zadzwoń, aby zmienić termin. 🙂",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wiadomość",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "segments": "Segmenty SMS",
+  "encoding": "Kodowanie",
+  "length": "Jednostki kodowania",
+  "remaining": "Jednostki pozostałe w ostatnim segmencie",
+  "capacity": "Jednostki na segment",
+  "unicode": "Znaki wymagające Unicode",
+  "extended": "Znaki zajmujące dwie jednostki GSM-7",
+  "select": "Wybierz pierwsze wystąpienie w wiadomości",
+  "note": "Szacunki opierają się na standardowych limitach SMS. Operator może liczyć inaczej."
+}

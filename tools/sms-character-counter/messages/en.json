@@ -1,0 +1,20 @@
+{
+  "message": "Message",
+  "characters": "Characters",
+  "placeholder": "Type or paste an SMS",
+  "example": "Try example",
+  "sample": "Reminder: Your appointment is tomorrow at 10:30. Reply YES to confirm or call us to reschedule. 🙂",
+  "clear": "Clear",
+  "copy": "Copy message",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "segments": "SMS segments",
+  "encoding": "Encoding",
+  "length": "Encoded units",
+  "remaining": "Units left in last segment",
+  "capacity": "Units per segment",
+  "unicode": "Characters requiring Unicode",
+  "extended": "Characters using two GSM-7 units",
+  "select": "Select the first occurrence in the message",
+  "note": "Estimates use standard SMS limits. Your provider may count differently."
+}

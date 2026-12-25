@@ -1167,6 +1167,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "slope-calculator": () => import("@tool/slope-calculator/page"),
   "slug-generator": () => import("@tool/slug-generator/page"),
   "sm3-hash-text-or-file": () => import("@tool/sm3-hash-text-or-file/page"),
+  "sms-character-counter": () => import("@tool/sms-character-counter/page"),
   "solution-concentration-calculator": () =>
     import("@tool/solution-concentration-calculator/page"),
   "speed-distance-time-calculator": () =>

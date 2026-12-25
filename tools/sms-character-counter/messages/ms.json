@@ -1,0 +1,20 @@
+{
+  "message": "Mesej",
+  "characters": "Aksara",
+  "placeholder": "Taip atau tampal SMS",
+  "example": "Cuba contoh",
+  "sample": "Peringatan: Janji temu anda esok pada 10:30. Balas YA untuk mengesahkan atau hubungi kami untuk menjadualkan semula. 🙂",
+  "clear": "Kosongkan",
+  "copy": "Salin mesej",
+  "copied": "Disalin",
+  "failed": "Salinan gagal",
+  "segments": "Segmen SMS",
+  "encoding": "Pengekodan",
+  "length": "Unit terkod",
+  "remaining": "Unit tinggal dalam segmen terakhir",
+  "capacity": "Unit setiap segmen",
+  "unicode": "Aksara yang memerlukan Unicode",
+  "extended": "Aksara yang menggunakan dua unit GSM-7",
+  "select": "Pilih kemunculan pertama dalam mesej",
+  "note": "Anggaran menggunakan had SMS standard. Penyedia anda mungkin mengira secara berbeza."
+}

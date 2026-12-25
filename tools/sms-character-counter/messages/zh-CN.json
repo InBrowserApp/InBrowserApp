@@ -1,0 +1,20 @@
+{
+  "message": "短信",
+  "characters": "字符数",
+  "placeholder": "输入或粘贴短信",
+  "example": "试用示例",
+  "sample": "提醒：您的预约在明天 10:30。请回复确认，或致电我们更改时间。🙂",
+  "clear": "清除",
+  "copy": "复制短信",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "segments": "短信分段数",
+  "encoding": "编码",
+  "length": "编码单位数",
+  "remaining": "最后一段剩余单位",
+  "capacity": "每段单位数",
+  "unicode": "需要 Unicode 的字符",
+  "extended": "占用两个 GSM-7 单位的字符",
+  "select": "选择短信中首次出现的位置",
+  "note": "估算采用标准短信限制，服务商的计数方式可能不同。"
+}

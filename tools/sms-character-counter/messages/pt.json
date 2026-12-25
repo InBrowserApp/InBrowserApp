@@ -1,0 +1,20 @@
+{
+  "message": "Mensagem",
+  "characters": "Caracteres",
+  "placeholder": "Digite ou cole um SMS",
+  "example": "Experimentar exemplo",
+  "sample": "Lembrete: sua consulta é amanhã às 10h30. Responda SIM para confirmar ou ligue para remarcar. 🙂",
+  "clear": "Limpar",
+  "copy": "Copiar mensagem",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "segments": "Segmentos SMS",
+  "encoding": "Codificação",
+  "length": "Unidades codificadas",
+  "remaining": "Unidades restantes no último segmento",
+  "capacity": "Unidades por segmento",
+  "unicode": "Caracteres que exigem Unicode",
+  "extended": "Caracteres que usam duas unidades GSM-7",
+  "select": "Selecionar a primeira ocorrência na mensagem",
+  "note": "Estimativa baseada nos limites padrão de SMS. Seu provedor pode contar de outra forma."
+}
