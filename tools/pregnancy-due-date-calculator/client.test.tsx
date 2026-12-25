@@ -72,3 +72,15 @@ test("starts blank, recovers from a future date, copies only the ISO date and cl
   expect(cycle).toHaveProperty("value", "28")
   expect(screen.queryByText(m.age)).toBeNull()
 })
+
+test("distinguishes invalid keyboard entry from an empty native date", () => {
+  render(<Tool lang="en" messages={m} />)
+  const input = screen.getByLabelText(m.period)
+  const validity = { badInput: true }
+  Object.defineProperty(input, "validity", { value: validity })
+  fireEvent.blur(input)
+  expect(screen.getByText(m.error)).toBeTruthy()
+  validity.badInput = false
+  fireEvent.blur(input)
+  expect(screen.getByText(m.empty)).toBeTruthy()
+})

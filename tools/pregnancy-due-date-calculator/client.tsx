@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 import {
   MIN_ISO_DATE,
   parseISODateInput,
@@ -26,7 +26,9 @@ export default function PregnancyDueDateCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const [period, setPeriod] = useState("")
+  const dateInput = useRef<HTMLInputElement>(null)
+  // A partial native date has the same empty value as a cleared field.
+  const [period, setPeriod] = useState<string | null>("")
   const [cycle, setCycle] = useState(28)
   const [today, setToday] = useState("")
   useEffect(() => {
@@ -40,9 +42,10 @@ export default function PregnancyDueDateCalculator({
     }
   }, [])
   const localDay = parseISODateInput(today)
-  const result = localDay && estimate(period, cycle, localDay)
+  const result = localDay && estimate(period ?? "", cycle, localDay)
   const age = result?.age
-  const invalid = Boolean(period && !result)
+  const invalid = period !== "" && !result
+  const dueISO = result ? toISODate(result.due) : ""
   const dates = new Intl.DateTimeFormat(lang, {
     dateStyle: "long",
     timeZone: "UTC",
@@ -60,7 +63,11 @@ export default function PregnancyDueDateCalculator({
               className="h-11 min-w-0 font-normal scheme-light md:text-base dark:scheme-dark"
               min={MIN_ISO_DATE}
               max={today}
-              value={period}
+              ref={dateInput}
+              onBlur={(event) => {
+                const field = event.currentTarget
+                setPeriod(field.validity.badInput ? null : field.value)
+              }}
               disabled={!localDay}
               autoComplete="off"
               aria-invalid={invalid}
@@ -96,8 +103,9 @@ export default function PregnancyDueDateCalculator({
             variant="ghost"
             className="ms-auto min-h-10"
             size="sm"
-            disabled={!period && cycle === 28}
+            disabled={!localDay}
             onClick={() => {
+              dateInput.current!.value = ""
               setPeriod("")
               setCycle(28)
             }}
@@ -114,7 +122,7 @@ export default function PregnancyDueDateCalculator({
               </p>
               {result ? (
                 <time
-                  dateTime={toISODate(result.due)}
+                  dateTime={dueISO}
                   className="mt-1 block text-2xl font-semibold"
                 >
                   {dates.format(result.due)}
@@ -130,8 +138,8 @@ export default function PregnancyDueDateCalculator({
             </div>
             {result && (
               <ToolCopyButton
-                key={toISODate(result.due)}
-                value={toISODate(result.due)}
+                key={dueISO}
+                value={dueISO}
                 copyLabel={m.copy}
                 copiedLabel={m.copied}
                 failedLabel={m.failed}
