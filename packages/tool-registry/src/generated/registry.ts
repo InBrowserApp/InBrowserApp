@@ -31547,6 +31547,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["nanoid-generator", "ulid-generator", "uuid-v4-generator"],
   },
   {
+    slug: "cups-to-grams-converter",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "cups to grams",
+      "grams to cups",
+      "ingredient converter",
+      "baking measurements",
+      "flour",
+      "sugar",
+      "butter",
+      "US cup",
+      "metric cup",
+      "cooking conversion",
+    ],
+    locales: {
+      ar: {
+        name: "محول الأكواب إلى غرامات",
+        description:
+          "حوّل الأكواب إلى غرامات أو الغرامات إلى أكواب للدقيق والسكر والزبدة ومكونات أخرى. أدخل الكسور واختر كوبًا أمريكيًا أو متريًا أو بسعة 200 مل.",
+      },
+      de: {
+        name: "Tassen in Gramm umrechnen",
+        description:
+          "Rechne Tassen für Mehl, Zucker, Butter und andere Zutaten in Gramm oder Gramm in Tassen um. Gib Brüche ein und wähle eine US-, metrische oder 200-ml-Tasse.",
+      },
+      en: {
+        name: "Cups to Grams Converter",
+        description:
+          "Convert cups to grams or grams to cups for flour, sugar, butter and other ingredients. Enter fractions and choose a US, metric or 200 mL cup.",
+      },
+      es: {
+        name: "Convertidor de tazas a gramos",
+        description:
+          "Convierte tazas a gramos o gramos a tazas para harina, azúcar, mantequilla y otros ingredientes. Introduce fracciones y elige una taza estadounidense, métrica o de 200 ml.",
+      },
+      fr: {
+        name: "Convertisseur de tasses en grammes",
+        description:
+          "Convertissez les tasses en grammes ou les grammes en tasses pour la farine, le sucre, le beurre et autres ingrédients. Saisissez des fractions et choisissez une tasse américaine, métrique ou de 200 ml.",
+      },
+      he: {
+        name: "ממיר כוסות לגרמים",
+        description:
+          "המרת כוסות לגרמים או גרמים לכוסות עבור קמח, סוכר, חמאה ומרכיבים נוספים. אפשר להזין שברים ולבחור כוס אמריקאית, מטרית או בנפח 200 מ״ל.",
+      },
+      hi: {
+        name: "कप से ग्राम परिवर्तक",
+        description:
+          "आटा, चीनी, मक्खन और अन्य सामग्री को कप से ग्राम या ग्राम से कप में बदलें। भिन्न दर्ज करें और अमेरिकी, मीट्रिक या 200 mL कप चुनें।",
+      },
+      id: {
+        name: "Konverter Cangkir ke Gram",
+        description:
+          "Konversi cangkir ke gram atau sebaliknya untuk tepung, gula, mentega, dan bahan lain. Masukkan pecahan dan pilih cangkir AS, metrik, atau 200 mL.",
+      },
+      it: {
+        name: "Convertitore da tazze a grammi",
+        description:
+          "Converti tazze in grammi o grammi in tazze per farina, zucchero, burro e altri ingredienti. Inserisci frazioni e scegli una tazza statunitense, metrica o da 200 ml.",
+      },
+      ja: {
+        name: "カップ・グラム換算",
+        description:
+          "小麦粉、砂糖、バターなどのカップ数とグラム数を相互に換算します。分数を入力でき、米国式、メートル法、200 mLのカップを選べます。",
+      },
+      ko: {
+        name: "컵과 그램 변환기",
+        description:
+          "밀가루, 설탕, 버터 등 재료의 컵과 그램을 서로 변환합니다. 분수를 입력하고 미국식, 미터법 또는 200mL 컵을 선택하세요.",
+      },
+      ms: {
+        name: "Penukar Cawan kepada Gram",
+        description:
+          "Tukar cawan kepada gram atau gram kepada cawan untuk tepung, gula, mentega dan bahan lain. Masukkan pecahan dan pilih cawan AS, metrik atau 200 mL.",
+      },
+      nl: {
+        name: "Cups naar gram omrekenen",
+        description:
+          "Reken cups om naar gram of gram naar cups voor bloem, suiker, boter en andere ingrediënten. Voer breuken in en kies een Amerikaanse, metrische of 200 ml-cup.",
+      },
+      no: {
+        name: "Omregner fra cups til gram",
+        description:
+          "Regn om cups til gram eller gram til cups for mel, sukker, smør og andre ingredienser. Skriv inn brøker og velg en amerikansk, metrisk eller 200 ml-cup.",
+      },
+      pl: {
+        name: "Przelicznik szklanek na gramy",
+        description:
+          "Przelicz szklanki na gramy lub gramy na szklanki dla mąki, cukru, masła i innych składników. Wpisz ułamek i wybierz szklankę amerykańską, metryczną lub o pojemności 200 ml.",
+      },
+      pt: {
+        name: "Conversor de chávenas para gramas",
+        description:
+          "Converta chávenas em gramas ou gramas em chávenas para farinha, açúcar, manteiga e outros ingredientes. Introduza frações e escolha uma chávena americana, métrica ou de 200 ml.",
+      },
+      ru: {
+        name: "Конвертер чашек в граммы",
+        description:
+          "Переводите чашки в граммы и граммы в чашки для муки, сахара, масла и других ингредиентов. Вводите дроби и выбирайте американскую, метрическую чашку или чашку объёмом 200 мл.",
+      },
+      sv: {
+        name: "Omvandla cups till gram",
+        description:
+          "Omvandla cups till gram eller gram till cups för mjöl, socker, smör och andra ingredienser. Ange bråk och välj en amerikansk, metrisk eller 200 ml-cup.",
+      },
+      th: {
+        name: "เครื่องแปลงถ้วยเป็นกรัม",
+        description:
+          "แปลงถ้วยเป็นกรัมหรือกรัมเป็นถ้วยสำหรับแป้ง น้ำตาล เนย และส่วนผสมอื่น ๆ ใส่เศษส่วนและเลือกถ้วยสหรัฐ เมตริก หรือ 200 mL",
+      },
+      tr: {
+        name: "Bardak-Gram Dönüştürücü",
+        description:
+          "Un, şeker, tereyağı ve diğer malzemeler için bardakları grama veya gramları bardağa dönüştürün. Kesir girin ve ABD, metrik veya 200 ml bardak seçin.",
+      },
+      vi: {
+        name: "Công cụ đổi cốc sang gam",
+        description:
+          "Đổi cốc sang gam hoặc gam sang cốc cho bột mì, đường, bơ và các nguyên liệu khác. Nhập phân số và chọn cốc Mỹ, cốc hệ mét hoặc cốc 200 mL.",
+      },
+      "zh-CN": {
+        name: "杯与克换算器",
+        description:
+          "将面粉、糖、黄油等食材的杯数换算为克数，或反向换算。支持输入分数，并可选择美制、公制或 200 毫升量杯。",
+      },
+      "zh-TW": {
+        name: "杯數與公克換算器",
+        description:
+          "將麵粉、糖、奶油等食材的杯數換算成公克，或反向換算。支援分數，並可選擇美制、公制或 200 毫升量杯。",
+      },
+    },
+    relatedTools: [
+      "recipe-scaler",
+      "bakers-percentage-calculator",
+      "unit-converter",
+      "fraction-calculator",
+    ],
+  },
+  {
     slug: "curl-converter",
     category: "developer",
     icon: "braces",
@@ -180960,6 +181100,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["unique-identifiers"],
     relatedTools: ["nanoid-generator", "ulid-generator", "uuid-v4-generator"],
+  },
+  "cups-to-grams-converter": {
+    slug: "cups-to-grams-converter",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "cups to grams",
+      "grams to cups",
+      "ingredient converter",
+      "baking measurements",
+      "flour",
+      "sugar",
+      "butter",
+      "US cup",
+      "metric cup",
+      "cooking conversion",
+    ],
+    locales: {
+      ar: {
+        name: "محول الأكواب إلى غرامات",
+        description:
+          "حوّل الأكواب إلى غرامات أو الغرامات إلى أكواب للدقيق والسكر والزبدة ومكونات أخرى. أدخل الكسور واختر كوبًا أمريكيًا أو متريًا أو بسعة 200 مل.",
+      },
+      de: {
+        name: "Tassen in Gramm umrechnen",
+        description:
+          "Rechne Tassen für Mehl, Zucker, Butter und andere Zutaten in Gramm oder Gramm in Tassen um. Gib Brüche ein und wähle eine US-, metrische oder 200-ml-Tasse.",
+      },
+      en: {
+        name: "Cups to Grams Converter",
+        description:
+          "Convert cups to grams or grams to cups for flour, sugar, butter and other ingredients. Enter fractions and choose a US, metric or 200 mL cup.",
+      },
+      es: {
+        name: "Convertidor de tazas a gramos",
+        description:
+          "Convierte tazas a gramos o gramos a tazas para harina, azúcar, mantequilla y otros ingredientes. Introduce fracciones y elige una taza estadounidense, métrica o de 200 ml.",
+      },
+      fr: {
+        name: "Convertisseur de tasses en grammes",
+        description:
+          "Convertissez les tasses en grammes ou les grammes en tasses pour la farine, le sucre, le beurre et autres ingrédients. Saisissez des fractions et choisissez une tasse américaine, métrique ou de 200 ml.",
+      },
+      he: {
+        name: "ממיר כוסות לגרמים",
+        description:
+          "המרת כוסות לגרמים או גרמים לכוסות עבור קמח, סוכר, חמאה ומרכיבים נוספים. אפשר להזין שברים ולבחור כוס אמריקאית, מטרית או בנפח 200 מ״ל.",
+      },
+      hi: {
+        name: "कप से ग्राम परिवर्तक",
+        description:
+          "आटा, चीनी, मक्खन और अन्य सामग्री को कप से ग्राम या ग्राम से कप में बदलें। भिन्न दर्ज करें और अमेरिकी, मीट्रिक या 200 mL कप चुनें।",
+      },
+      id: {
+        name: "Konverter Cangkir ke Gram",
+        description:
+          "Konversi cangkir ke gram atau sebaliknya untuk tepung, gula, mentega, dan bahan lain. Masukkan pecahan dan pilih cangkir AS, metrik, atau 200 mL.",
+      },
+      it: {
+        name: "Convertitore da tazze a grammi",
+        description:
+          "Converti tazze in grammi o grammi in tazze per farina, zucchero, burro e altri ingredienti. Inserisci frazioni e scegli una tazza statunitense, metrica o da 200 ml.",
+      },
+      ja: {
+        name: "カップ・グラム換算",
+        description:
+          "小麦粉、砂糖、バターなどのカップ数とグラム数を相互に換算します。分数を入力でき、米国式、メートル法、200 mLのカップを選べます。",
+      },
+      ko: {
+        name: "컵과 그램 변환기",
+        description:
+          "밀가루, 설탕, 버터 등 재료의 컵과 그램을 서로 변환합니다. 분수를 입력하고 미국식, 미터법 또는 200mL 컵을 선택하세요.",
+      },
+      ms: {
+        name: "Penukar Cawan kepada Gram",
+        description:
+          "Tukar cawan kepada gram atau gram kepada cawan untuk tepung, gula, mentega dan bahan lain. Masukkan pecahan dan pilih cawan AS, metrik atau 200 mL.",
+      },
+      nl: {
+        name: "Cups naar gram omrekenen",
+        description:
+          "Reken cups om naar gram of gram naar cups voor bloem, suiker, boter en andere ingrediënten. Voer breuken in en kies een Amerikaanse, metrische of 200 ml-cup.",
+      },
+      no: {
+        name: "Omregner fra cups til gram",
+        description:
+          "Regn om cups til gram eller gram til cups for mel, sukker, smør og andre ingredienser. Skriv inn brøker og velg en amerikansk, metrisk eller 200 ml-cup.",
+      },
+      pl: {
+        name: "Przelicznik szklanek na gramy",
+        description:
+          "Przelicz szklanki na gramy lub gramy na szklanki dla mąki, cukru, masła i innych składników. Wpisz ułamek i wybierz szklankę amerykańską, metryczną lub o pojemności 200 ml.",
+      },
+      pt: {
+        name: "Conversor de chávenas para gramas",
+        description:
+          "Converta chávenas em gramas ou gramas em chávenas para farinha, açúcar, manteiga e outros ingredientes. Introduza frações e escolha uma chávena americana, métrica ou de 200 ml.",
+      },
+      ru: {
+        name: "Конвертер чашек в граммы",
+        description:
+          "Переводите чашки в граммы и граммы в чашки для муки, сахара, масла и других ингредиентов. Вводите дроби и выбирайте американскую, метрическую чашку или чашку объёмом 200 мл.",
+      },
+      sv: {
+        name: "Omvandla cups till gram",
+        description:
+          "Omvandla cups till gram eller gram till cups för mjöl, socker, smör och andra ingredienser. Ange bråk och välj en amerikansk, metrisk eller 200 ml-cup.",
+      },
+      th: {
+        name: "เครื่องแปลงถ้วยเป็นกรัม",
+        description:
+          "แปลงถ้วยเป็นกรัมหรือกรัมเป็นถ้วยสำหรับแป้ง น้ำตาล เนย และส่วนผสมอื่น ๆ ใส่เศษส่วนและเลือกถ้วยสหรัฐ เมตริก หรือ 200 mL",
+      },
+      tr: {
+        name: "Bardak-Gram Dönüştürücü",
+        description:
+          "Un, şeker, tereyağı ve diğer malzemeler için bardakları grama veya gramları bardağa dönüştürün. Kesir girin ve ABD, metrik veya 200 ml bardak seçin.",
+      },
+      vi: {
+        name: "Công cụ đổi cốc sang gam",
+        description:
+          "Đổi cốc sang gam hoặc gam sang cốc cho bột mì, đường, bơ và các nguyên liệu khác. Nhập phân số và chọn cốc Mỹ, cốc hệ mét hoặc cốc 200 mL.",
+      },
+      "zh-CN": {
+        name: "杯与克换算器",
+        description:
+          "将面粉、糖、黄油等食材的杯数换算为克数，或反向换算。支持输入分数，并可选择美制、公制或 200 毫升量杯。",
+      },
+      "zh-TW": {
+        name: "杯數與公克換算器",
+        description:
+          "將麵粉、糖、奶油等食材的杯數換算成公克，或反向換算。支援分數，並可選擇美制、公制或 200 毫升量杯。",
+      },
+    },
+    relatedTools: [
+      "recipe-scaler",
+      "bakers-percentage-calculator",
+      "unit-converter",
+      "fraction-calculator",
+    ],
   },
   "curl-converter": {
     slug: "curl-converter",

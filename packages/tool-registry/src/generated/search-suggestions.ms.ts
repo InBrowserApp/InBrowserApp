@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "Penukar Cawan kepada Gram",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "Penukar cURL",
     slug: "curl-converter",

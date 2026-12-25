@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "Konverter Cangkir ke Gram",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "Pengonversi cURL",
     slug: "curl-converter",

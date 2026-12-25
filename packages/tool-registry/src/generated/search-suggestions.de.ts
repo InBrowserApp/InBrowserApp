@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "Tassen in Gramm umrechnen",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "cURL-Konverter",
     slug: "curl-converter",

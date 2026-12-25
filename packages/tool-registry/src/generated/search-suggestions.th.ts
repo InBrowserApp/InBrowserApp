@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "เครื่องแปลงถ้วยเป็นกรัม",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "ตัวแปลง cURL",
     slug: "curl-converter",

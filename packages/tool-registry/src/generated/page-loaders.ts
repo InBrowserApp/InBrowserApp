@@ -306,6 +306,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-transposer": () => import("@tool/csv-transposer/page"),
   "cue-audio-splitter": () => import("@tool/cue-audio-splitter/page"),
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
+  "cups-to-grams-converter": () => import("@tool/cups-to-grams-converter/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),

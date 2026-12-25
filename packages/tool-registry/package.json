@@ -243,6 +243,7 @@
     "@tool/csv-transposer": "workspace:*",
     "@tool/cue-audio-splitter": "workspace:*",
     "@tool/cuid2-generator": "workspace:*",
+    "@tool/cups-to-grams-converter": "workspace:*",
     "@tool/curl-converter": "workspace:*",
     "@tool/current-network-time": "workspace:*",
     "@tool/cut-list-optimizer": "workspace:*",

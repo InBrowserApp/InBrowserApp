@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cuid2-generator",
   },
   {
+    category: "math",
+    name: "ממיר כוסות לגרמים",
+    slug: "cups-to-grams-converter",
+  },
+  {
     category: "developer",
     name: "ממיר cURL",
     slug: "curl-converter",
