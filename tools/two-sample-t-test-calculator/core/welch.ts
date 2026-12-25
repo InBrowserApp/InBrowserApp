@@ -6,6 +6,7 @@ export const example = {
   a: { n: "30", mean: "85", sd: "10" },
   b: { n: "25", mean: "79", sd: "12" },
 }
+const issues = { n: "sizeError", mean: "meanError", sd: "sdError" } as const
 type Group = keyof typeof example
 type Field = keyof typeof example.a
 type Sample = { n: number; mean: string; sd: number }
@@ -23,7 +24,7 @@ export function welch(a: Sample, b: Sample) {
 }
 
 export function calculate(input: typeof example, lang: string) {
-  type Errors = Partial<Record<Field, "sizeError" | "meanError" | "sdError">>
+  type Errors = Partial<Record<Field, (typeof issues)[Field]>>
   const errors: Record<Group, Errors> = { a: {}, b: {} }
   function sample(group: Group) {
     function read(key: Field) {
@@ -49,8 +50,7 @@ export function calculate(input: typeof example, lang: string) {
         )
           return value
       }
-      errors[group][key] =
-        key === "n" ? "sizeError" : key === "sd" ? "sdError" : "meanError"
+      errors[group][key] = issues[key]
       return undefined
     }
     const n = read("n"),
@@ -69,17 +69,19 @@ export function calculate(input: typeof example, lang: string) {
   )
   if (digits > 15) return { errors, precision: true }
   const fmt = (value: number, maximumSignificantDigits = 6) =>
-    value.toLocaleString(lang, {
+    (value === 0 ? 0 : value).toLocaleString(lang, {
       maximumSignificantDigits,
       notation:
         Math.abs(value) >= 1e12 || (value !== 0 && Math.abs(value) < 1e-5)
           ? "scientific"
           : "standard",
     })
+  // Avoid rounding opposite sides of the 95% interval’s threshold to the same p-value.
+  const pDigits = Number(p.toPrecision(6)) === 0.05 ? 15 : 6
   return {
     errors,
     result: {
-      p: p < 1e-6 ? "< " + fmt(1e-6) : fmt(p),
+      p: p < 1e-6 ? "< " + fmt(1e-6) : fmt(p, pDigits),
       difference: fmt(difference, digits),
       interval:
         "[" +

@@ -40,7 +40,10 @@ test("checks each summary in the active locale", () => {
     mean: "meanError",
     sd: "sdError",
   })
-  expect(check("2,5", "1,5¹", "1").errors.a.n).toBe("sizeError")
+  expect(check("2,5", "1,5¹", "1").errors.a).toEqual({
+    n: "sizeError",
+    mean: "meanError",
+  })
   expect(check("1000000001", "1234567890123456", "-1").errors.a.mean).toBe(
     "meanError"
   )
@@ -61,6 +64,7 @@ test("recalculates, clears and restores the summaries with accessible input name
   )
   fireEvent.change(field, { target: { value: "invalid" } })
   screen.getByText(m.meanError)
+  expect(screen.queryByText(m.empty)).toBeNull()
   expect(screen.queryByRole("status")).toBeNull()
   fireEvent.change(field, { target: { value: "1000000000000000" } })
   screen.getByText(m.precision)
@@ -77,4 +81,13 @@ test("isolates copied numbers in RTL text", () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u20660.0524798\u2069")
   )
+})
+
+test("preserves the side of the 5% threshold and suppresses negative zero", () => {
+  const run = (mean: string, b = "79") =>
+    calculate({ a: { ...example.a, mean }, b: { ...example.b, mean: b } }, "en")
+      .result
+  expect(Number(run("85.066999")?.p)).toBeGreaterThan(0.05)
+  expect(Number(run("85.067")?.p)).toBeLessThan(0.05)
+  expect(run("-0", "0")).toMatchObject({ t: "0", difference: "0", p: "1" })
 })

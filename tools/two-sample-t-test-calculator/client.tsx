@@ -127,7 +127,7 @@ export default function TwoSampleTTestCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready || !result}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -157,9 +157,9 @@ export default function TwoSampleTTestCalculator({
           <p role="alert" className="text-sm text-destructive">
             {m.precision}
           </p>
-        ) : (
+        ) : groups.every((g) => Object.keys(errors[g]).length === 0) ? (
           <p className="rounded-lg bg-muted p-4 text-sm">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

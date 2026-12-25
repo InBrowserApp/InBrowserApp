@@ -144788,7 +144788,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "حاسبة اختبار t لعينتين",
         description:
-          "قارن متوسطي مجموعتين مستقلتين باختبار t لويلش واحصل على قيمة p ثنائية الطرف وفترة ثقة 95%.",
+          "قارن متوسطي مجموعتين مستقلتين باختبار t لويلش واحصل على قيمة p ثنائية الطرف وفترة ثقة ⁦95%⁩.",
       },
       de: {
         name: "Zweistichproben-t-Test",
@@ -144898,7 +144898,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-TW": {
         name: "雙樣本 t 檢定計算機",
         description:
-          "使用 Welch t 檢定比較兩個獨立平均數。輸入每組樣本數、平均數和標準差，得到雙尾 p 值和 95% 信賴區間。",
+          "使用 Welch t 檢定比較兩個獨立樣本的平均數。輸入每組樣本數、平均數和標準差，得到雙尾 p 值和 95% 信賴區間。",
       },
     },
     relatedGroups: ["data-statistics"],
@@ -305106,7 +305106,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "حاسبة اختبار t لعينتين",
         description:
-          "قارن متوسطي مجموعتين مستقلتين باختبار t لويلش واحصل على قيمة p ثنائية الطرف وفترة ثقة 95%.",
+          "قارن متوسطي مجموعتين مستقلتين باختبار t لويلش واحصل على قيمة p ثنائية الطرف وفترة ثقة ⁦95%⁩.",
       },
       de: {
         name: "Zweistichproben-t-Test",
@@ -305216,7 +305216,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-TW": {
         name: "雙樣本 t 檢定計算機",
         description:
-          "使用 Welch t 檢定比較兩個獨立平均數。輸入每組樣本數、平均數和標準差，得到雙尾 p 值和 95% 信賴區間。",
+          "使用 Welch t 檢定比較兩個獨立樣本的平均數。輸入每組樣本數、平均數和標準差，得到雙尾 p 值和 95% 信賴區間。",
       },
     },
     relatedGroups: ["data-statistics"],
