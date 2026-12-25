@@ -1,0 +1,4 @@
+{
+  "name": "Beregn motstand for LED",
+  "description": "Beregn seriemotstand for én LED eller en rekke. Finn neste E24-verdi, anslått LED-strøm og effekttap ved lav likespenning."
+}

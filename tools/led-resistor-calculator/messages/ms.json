@@ -1,0 +1,21 @@
+{
+  "supply": "Voltan bekalan DC",
+  "forward": "Voltan hadapan setiap LED",
+  "current": "Arus sasaran",
+  "count": "LED bersiri",
+  "standard": "Perintang E24",
+  "ideal": "Rintangan dikira",
+  "drop": "Voltan merentasi perintang",
+  "actual": "Anggaran arus LED",
+  "power": "Lesapan kuasa perintang",
+  "scope": "Untuk LED penunjuk sehingga 24 V DC dan 30 mA. Gunakan voltan hadapan daripada helaian data LED.",
+  "note": "Anggaran nominal sahaja. Semak toleransi komponen dan pilih kadar kuasa melebihi lesapan kes terburuk.",
+  "invalid": "Masukkan nombor positif sehingga 20 aksara. Gunakan maksimum 24 V DC dan 30 mA serta bilangan LED bulat.",
+  "low": "Voltan bekalan mesti melebihi jumlah voltan hadapan LED.",
+  "empty": "Isi keempat-empat nilai untuk mengira perintang.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Gunakan contoh"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de resistor para LED",
+  "description": "Calcule um resistor em série para um ou mais LEDs. Encontre o próximo valor E24, a corrente estimada e a potência para alimentação CC de baixa tensão."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna motstånd för LED",
+  "description": "Beräkna seriemotstånd för en LED eller en kedja. Se nästa E24-värde, uppskattad LED-ström och effektförlust vid låg likspänning."
+}

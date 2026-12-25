@@ -2908,6 +2908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latitude-longitude-distance-calculator",
   },
   {
+    category: "science",
+    name: "LED 限流電阻計算機",
+    slug: "led-resistor-calculator",
+  },
+  {
     category: "network",
     name: "舊版 Motorola 系統金鑰產生器",
     slug: "legacy-motorola-system-key-generator",

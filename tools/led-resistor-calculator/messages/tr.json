@@ -1,0 +1,21 @@
+{
+  "supply": "DC besleme gerilimi",
+  "forward": "LED başına ileri gerilim",
+  "current": "Hedef akım",
+  "count": "Seri LED sayısı",
+  "standard": "E24 direnç",
+  "ideal": "Hesaplanan direnç",
+  "drop": "Direnç üzerindeki gerilim",
+  "actual": "Tahmini LED akımı",
+  "power": "Dirençte harcanan güç",
+  "scope": "24 V DC ve 30 mA değerine kadar gösterge LED’leri içindir. LED veri sayfasındaki ileri gerilimi kullanın.",
+  "note": "Yalnızca nominal tahminlerdir. Bileşen toleranslarını kontrol edin ve en kötü durumdaki güç kaybının üzerinde güç değerine sahip direnç seçin.",
+  "invalid": "En fazla 20 karakterlik pozitif sayılar girin. En fazla 24 V DC ve 30 mA ve tam sayıda LED kullanın.",
+  "low": "Besleme gerilimi LED’lerin toplam ileri geriliminden büyük olmalıdır.",
+  "empty": "Direnci hesaplamak için dört değeri de doldurun.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örneği kullan"
+}

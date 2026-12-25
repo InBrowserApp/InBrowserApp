@@ -1,0 +1,4 @@
+{
+  "name": "LED Direnci Hesaplayıcı",
+  "description": "Bir LED veya seri LED dizisi için direnç hesaplayın. Düşük gerilimli DC beslemede sonraki E24 değerini, tahmini akımı ve direnç gücünü bulun."
+}

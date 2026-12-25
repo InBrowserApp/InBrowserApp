@@ -1,0 +1,21 @@
+{
+  "supply": "Tensão de alimentação CC",
+  "forward": "Tensão direta por LED",
+  "current": "Corrente desejada",
+  "count": "LEDs em série",
+  "standard": "Resistor E24",
+  "ideal": "Resistência calculada",
+  "drop": "Tensão no resistor",
+  "actual": "Corrente estimada do LED",
+  "power": "Potência dissipada no resistor",
+  "scope": "Para LEDs indicadores de até 24 V CC e 30 mA. Use a tensão direta da ficha técnica.",
+  "note": "Apenas estimativas nominais. Confira tolerâncias e escolha potência nominal acima da dissipação no pior caso.",
+  "invalid": "Insira números positivos de até 20 caracteres. Use no máximo 24 V CC e 30 mA e um número inteiro de LEDs.",
+  "low": "A tensão de alimentação deve superar a tensão direta combinada dos LEDs.",
+  "empty": "Preencha os quatro valores para calcular o resistor.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "example": "Usar exemplo"
+}

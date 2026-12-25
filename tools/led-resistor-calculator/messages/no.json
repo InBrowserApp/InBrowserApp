@@ -1,0 +1,21 @@
+{
+  "supply": "Likespenning fra strømforsyning",
+  "forward": "Fremspenning per LED",
+  "current": "Ønsket strøm",
+  "count": "LED-er i serie",
+  "standard": "E24-motstand",
+  "ideal": "Beregnet motstand",
+  "drop": "Spenning over motstanden",
+  "actual": "Anslått LED-strøm",
+  "power": "Effekttap i motstanden",
+  "scope": "For indikator-LED-er opptil 24 V DC og 30 mA. Bruk fremspenningen fra LED-ens datablad.",
+  "note": "Kun nominelle anslag. Kontroller komponenttoleranser og velg en effekttålighet over tapet i verste tilfelle.",
+  "invalid": "Skriv inn positive tall på opptil 20 tegn. Bruk høyst 24 V DC og 30 mA og et helt antall LED-er.",
+  "low": "Forsyningsspenningen må overstige LED-enes samlede fremspenning.",
+  "empty": "Fyll inn alle fire verdiene.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm",
+  "example": "Bruk eksempel"
+}

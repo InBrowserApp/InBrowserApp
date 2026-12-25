@@ -53454,6 +53454,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "led-resistor-calculator",
+    language: "ar",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "de",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "en",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "es",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "fr",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "he",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "hi",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "id",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "it",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "ja",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "ko",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "ms",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "nl",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "no",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "pl",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "pt",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "ru",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "sv",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "th",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "tr",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "vi",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "led-resistor-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "legacy-motorola-system-key-generator",
     language: "ar",
   },

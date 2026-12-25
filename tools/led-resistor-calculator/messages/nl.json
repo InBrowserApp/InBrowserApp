@@ -1,0 +1,21 @@
+{
+  "supply": "Gelijkspanning voeding",
+  "forward": "Doorlaatspanning per LED",
+  "current": "Gewenste stroom",
+  "count": "LED’s in serie",
+  "standard": "E24-weerstand",
+  "ideal": "Berekende weerstand",
+  "drop": "Spanning over weerstand",
+  "actual": "Geschatte LED-stroom",
+  "power": "Vermogensdissipatie weerstand",
+  "scope": "Voor indicatie-LED’s tot 24 V DC en 30 mA. Gebruik de doorlaatspanning uit het LED-datablad.",
+  "note": "Alleen nominale schattingen. Controleer toleranties en kies een vermogen boven de dissipatie in het ongunstigste geval.",
+  "invalid": "Voer positieve getallen van maximaal 20 tekens in. Gebruik maximaal 24 V DC en 30 mA en een geheel aantal LED’s.",
+  "low": "De voedingsspanning moet hoger zijn dan de totale doorlaatspanning van de LED’s.",
+  "empty": "Vul alle vier waarden in.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld gebruiken"
+}

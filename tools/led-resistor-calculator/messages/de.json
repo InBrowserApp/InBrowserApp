@@ -1,0 +1,21 @@
+{
+  "supply": "Gleichspannung der Versorgung",
+  "forward": "Durchlassspannung pro LED",
+  "current": "Gewünschter Strom",
+  "count": "LEDs in Reihe",
+  "standard": "E24-Widerstand",
+  "ideal": "Berechneter Widerstand",
+  "drop": "Spannung am Widerstand",
+  "actual": "Geschätzter LED-Strom",
+  "power": "Verlustleistung des Widerstands",
+  "scope": "Für Anzeige-LEDs bis 24 V DC und 30 mA. Verwende die Durchlassspannung aus dem LED-Datenblatt.",
+  "note": "Nur nominale Schätzwerte. Prüfe Bauteiltoleranzen und wähle eine Leistung über der Verlustleistung im ungünstigsten Fall.",
+  "invalid": "Gib positive Zahlen mit höchstens 20 Zeichen ein. Verwende höchstens 24 V DC und 30 mA sowie eine ganze LED-Anzahl.",
+  "low": "Die Versorgungsspannung muss die gesamte Durchlassspannung der LEDs übersteigen.",
+  "empty": "Fülle alle vier Werte aus.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel verwenden"
+}

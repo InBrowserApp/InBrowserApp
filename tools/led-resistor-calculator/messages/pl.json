@@ -1,0 +1,21 @@
+{
+  "supply": "Napięcie zasilania DC",
+  "forward": "Napięcie przewodzenia jednej LED",
+  "current": "Prąd docelowy",
+  "count": "Diody LED szeregowo",
+  "standard": "Rezystor E24",
+  "ideal": "Obliczona rezystancja",
+  "drop": "Napięcie na rezystorze",
+  "actual": "Szacowany prąd LED",
+  "power": "Moc tracona w rezystorze",
+  "scope": "Dla diod sygnalizacyjnych do 24 V DC i 30 mA. Użyj napięcia przewodzenia z karty katalogowej LED.",
+  "note": "Tylko szacunki nominalne. Sprawdź tolerancje elementów i wybierz moc większą niż strata w najgorszym przypadku.",
+  "invalid": "Wpisz liczby dodatnie do 20 znaków. Użyj maksymalnie 24 V DC i 30 mA oraz całkowitej liczby LED.",
+  "low": "Napięcie zasilania musi przekraczać łączne napięcie przewodzenia diod.",
+  "empty": "Wpisz wszystkie cztery wartości.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "clear": "Wyczyść",
+  "example": "Użyj przykładu"
+}

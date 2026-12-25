@@ -1,0 +1,4 @@
+{
+  "name": "LED Resistor Calculator",
+  "description": "Calculate a series resistor for one LED or a string of LEDs. Find the next E24 resistance, estimated LED current and resistor power for a low-voltage DC supply."
+}

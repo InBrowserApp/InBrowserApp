@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator rezystora LED",
+  "description": "Oblicz rezystor szeregowy dla jednej diody LED lub szeregu. Sprawdź wartość E24, szacowany prąd i moc rezystora przy niskim napięciu DC."
+}

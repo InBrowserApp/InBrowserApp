@@ -1,0 +1,21 @@
+{
+  "supply": "Điện áp nguồn DC",
+  "forward": "Điện áp thuận mỗi LED",
+  "current": "Dòng mục tiêu",
+  "count": "Số LED nối tiếp",
+  "standard": "Điện trở E24",
+  "ideal": "Điện trở tính toán",
+  "drop": "Điện áp hai đầu điện trở",
+  "actual": "Dòng LED ước tính",
+  "power": "Công suất tiêu tán của điện trở",
+  "scope": "Dành cho LED báo không quá 24 V DC và 30 mA. Dùng điện áp thuận trong bảng dữ liệu LED.",
+  "note": "Chỉ là ước tính danh định. Kiểm tra sai số linh kiện và chọn công suất định mức cao hơn mức tiêu tán trong trường hợp xấu nhất.",
+  "invalid": "Nhập số dương tối đa 20 ký tự. Dùng tối đa 24 V DC và 30 mA; số LED phải là số nguyên.",
+  "low": "Điện áp nguồn phải lớn hơn tổng điện áp thuận của các LED.",
+  "empty": "Điền cả bốn giá trị để tính điện trở.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ"
+}
