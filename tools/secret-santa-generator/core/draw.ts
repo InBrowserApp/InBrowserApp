@@ -1,6 +1,15 @@
 export type Pair = [string, string]
 
-export function roster(text: string) {
+function nameKey(name: string) {
+  return name
+    .replace(/[\p{Default_Ignorable_Code_Point}\p{Cc}]/gu, "")
+    .trim()
+    .replace(/\s+/gu, " ")
+    .normalize()
+    .toLowerCase()
+}
+
+export function roster(text: string, excluded: Pair[] = []) {
   const names = text
     .split(/\r\n?|\n/)
     .map((row) => row.trim().normalize())
@@ -9,9 +18,15 @@ export function roster(text: string) {
     return { error: "limit" } as const
   if (text.includes("\t") || names.some((name) => name.startsWith('"')))
     return { error: "invalid" } as const
-  if (new Set(names.map((name) => name.toLowerCase())).size !== names.length)
-    return { error: "duplicate" } as const
-  return { names }
+  const display = new Map(names.map((name) => [nameKey(name), name]))
+  if (display.size !== names.length) return { error: "duplicate" } as const
+  const pairs: Pair[] = []
+  for (const [left, right] of excluded) {
+    const a = display.get(nameKey(left))
+    const b = display.get(nameKey(right))
+    if (a && b) pairs.push([a, b])
+  }
+  return { names, pairs }
 }
 
 function shuffle<T>(items: T[]) {

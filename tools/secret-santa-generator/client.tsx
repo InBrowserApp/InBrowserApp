@@ -32,55 +32,65 @@ function Exclusions({
     (n) => n !== first && !pairs.some((p) => p.includes(first) && p.includes(n))
   )
   const [other, setOther] = useState("")
-  const second = options.includes(other) ? other : options[0]
+  const second = options.includes(other) ? other : ""
   return (
     <div className="grid min-w-0 gap-3">
-      <div>
-        <h2 className="text-sm font-medium">{m.exclusions}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">{m.explain}</p>
-      </div>
-      <div className="grid grid-cols-2 gap-2">
-        <label className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-medium">
-          {m.first}
-          <select
-            className={selectClass}
-            value={first}
-            dir="auto"
-            onChange={(e) => setChosen(e.target.value)}
-          >
-            {names.map((n) => (
-              <option key={n} value={n} dir="auto">
-                {n}
-              </option>
+      <details>
+        <summary className="cursor-pointer py-2 text-sm font-medium">
+          {m.exclusions}
+        </summary>
+        <div className="grid min-w-0 gap-3">
+          <p className="mt-1 text-sm text-muted-foreground">{m.explain}</p>
+          <div className="grid grid-cols-2 gap-2">
+            {[
+              { label: m.first, value: first, list: names, update: setChosen },
+              {
+                label: m.second,
+                value: second,
+                list: options,
+                update: setOther,
+              },
+            ].map(({ label, value, list, update }) => (
+              <label
+                key={label}
+                className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-medium"
+              >
+                {label}
+                <select
+                  className={selectClass}
+                  value={value}
+                  dir="auto"
+                  disabled={!list.length}
+                  onChange={(e) => update(e.target.value)}
+                >
+                  {!value && (
+                    <option disabled value="">
+                      —
+                    </option>
+                  )}
+                  {list.map((n) => (
+                    <option key={n} value={n} dir="auto">
+                      {n}
+                    </option>
+                  ))}
+                </select>
+              </label>
             ))}
-          </select>
-        </label>
-        <label className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-medium">
-          {m.second}
-          <select
-            className={selectClass}
-            value={second ?? ""}
-            dir="auto"
+          </div>
+          <Button
+            variant="outline"
             disabled={!second}
-            onChange={(e) => setOther(e.target.value)}
+            className="h-auto min-h-10 whitespace-normal"
+            onClick={() => {
+              change([...pairs, [first, second]])
+              setOther("")
+            }}
           >
-            {options.map((n) => (
-              <option key={n} value={n} dir="auto">
-                {n}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
-      <Button
-        variant="outline"
-        disabled={!second}
-        className="h-auto min-h-10 whitespace-normal"
-        onClick={() => change([...pairs, [first, second!]])}
-      >
-        <Plus />
-        {m.add}
-      </Button>
+            <Plus />
+            {m.add}
+          </Button>
+        </div>
+      </details>
       {pairs.map(([a, b], i) => (
         <div
           key={i}
@@ -114,11 +124,8 @@ export default function SecretSantaGenerator({
   const [text, setText] = useState("")
   const [excluded, setPairs] = useState<Pair[]>([])
   const [result, setResult] = useState<Map<string, string> | null>()
-  const { names = [], error } = roster(text)
+  const { names = [], pairs = [], error } = roster(text, excluded)
   const valid = names.length >= 3
-  const pairs = excluded.filter(
-    ([a, b]) => names.includes(a) && names.includes(b)
-  )
   function change(next: Pair[]) {
     setPairs(next)
     setResult(undefined)

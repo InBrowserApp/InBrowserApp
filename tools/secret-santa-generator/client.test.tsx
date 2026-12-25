@@ -9,7 +9,16 @@ afterEach(cleanup)
 test("recognizes distinct names, blank lines, and spreadsheet input", () => {
   expect(roster("Ana María\r\n\u200b\n Kim, Dan \nO'Neil")).toEqual({
     names: ["Ana María", "Kim, Dan", "O'Neil"],
+    pairs: [],
   })
+  for (const names of ["Sam Lee\nSam  Lee", "Sam\nSam\u200b"])
+    expect(roster(names).error).toBe("duplicate")
+  expect(
+    roster("Sam\nJo\nLee", [
+      ["Pat", "Lee"],
+      ["Sam", "Kim"],
+    ]).pairs
+  ).toEqual([])
   expect(roster("José\nJOSE\u0301").error).toBe("duplicate")
   for (const s of ["A\tB", '"A\nB"']) expect(roster(s).error).toBe("invalid")
   for (const s of ["A\n".repeat(101), "🙂".repeat(81)])
@@ -56,7 +65,16 @@ test("recovers from an impossible draw and hides each assignment before handoff"
   click(m.example)
   click(m.clear)
   fill("Alex\nSam\nPat")
+  fireEvent.click(screen.getByText(m.exclusions))
+  fireEvent.change(screen.getByLabelText(m.second), {
+    target: { value: "Sam" },
+  })
   click(m.add)
+  expect(screen.getByRole("button", { name: m.add })).toHaveProperty(
+    "disabled",
+    true
+  )
+  fill("ALEX\nSam\nPat")
   click(m.draw)
   expect(screen.getByRole("alert").textContent).toBe(m.impossible)
   fill("Alex\nSam\nPat\nJo")
