@@ -1,0 +1,21 @@
+{
+  "currency": "Waluta",
+  "total": "Suma gotówki",
+  "expected": "Oczekiwana kwota (opcjonalnie)",
+  "over": "Nadwyżka",
+  "short": "Niedobór",
+  "match": "Kwota się zgadza",
+  "notes": "Banknoty",
+  "coins": "Monety",
+  "value": "Nominał",
+  "quantity": "Liczba",
+  "amount": "Kwota",
+  "clear": "Wyczyść liczenie",
+  "copy": "Kopiuj zestawienie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "countError": "Wpisz liczbę całkowitą od 0 do {max}.",
+  "amountError": "Wpisz kwotę nieujemną bez symbolu waluty, używając maksymalnie 13 cyfr przed separatorem dziesiętnym i {digits} miejsc po nim.",
+  "hint": "Wpisz liczbę sztuk każdego nominału. Dla każdej waluty licznik przechowuje osobne dane do czasu odświeżenia strony.",
+  "undo": "Cofnij zerowanie"
+}

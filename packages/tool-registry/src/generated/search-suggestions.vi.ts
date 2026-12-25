@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "Công cụ đếm tiền mặt",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "Trình đọc truyện tranh CB7",
     slug: "cb7-reader",

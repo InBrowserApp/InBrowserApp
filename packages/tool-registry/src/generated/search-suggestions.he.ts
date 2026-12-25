@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "מחשבון ספירת מזומנים",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "קורא קומיקס CB7",
     slug: "cb7-reader",

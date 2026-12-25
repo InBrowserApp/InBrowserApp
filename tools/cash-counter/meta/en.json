@@ -1,0 +1,4 @@
+{
+  "name": "Cash Counter",
+  "description": "Count cash by denomination. Enter banknote and coin quantities to total your cash drawer, check for an overage or shortage and copy the breakdown."
+}

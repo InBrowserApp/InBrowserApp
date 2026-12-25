@@ -1,0 +1,21 @@
+{
+  "currency": "Valuta",
+  "total": "Totale contanti",
+  "expected": "Contanti previsti (facoltativo)",
+  "over": "Eccedenza",
+  "short": "Ammanco",
+  "match": "La cassa quadra",
+  "notes": "Banconote",
+  "coins": "Monete",
+  "value": "Valore",
+  "quantity": "Quantità",
+  "amount": "Importo",
+  "clear": "Cancella conteggio",
+  "copy": "Copia dettaglio",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "countError": "Inserisci un numero intero da 0 a {max}.",
+  "amountError": "Inserisci un importo non negativo senza simbolo di valuta, con al massimo 13 cifre prima della virgola e {digits} decimali.",
+  "hint": "Inserisci il numero di banconote e monete per ogni valore. Ogni valuta mantiene un conteggio separato fino al ricaricamento della pagina.",
+  "undo": "Annulla azzeramento"
+}

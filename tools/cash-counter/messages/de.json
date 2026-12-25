@@ -1,0 +1,21 @@
+{
+  "currency": "Währung",
+  "total": "Bargeld gesamt",
+  "expected": "Sollbestand (optional)",
+  "over": "Überschuss",
+  "short": "Fehlbetrag",
+  "match": "Kassenbestand stimmt",
+  "notes": "Banknoten",
+  "coins": "Münzen",
+  "value": "Wert",
+  "quantity": "Anzahl",
+  "amount": "Betrag",
+  "clear": "Zählung löschen",
+  "copy": "Aufstellung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "countError": "Gib eine ganze Zahl zwischen 0 und {max} ein.",
+  "amountError": "Gib einen nicht negativen Betrag ohne Währungssymbol ein, mit höchstens 13 Stellen vor dem Komma und {digits} Nachkommastellen.",
+  "hint": "Gib die Anzahl der jeweiligen Scheine und Münzen ein. Jede Währung behält ihre eigene Zählung bis zum Neuladen.",
+  "undo": "Rückgängig"
+}

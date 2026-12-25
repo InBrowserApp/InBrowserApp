@@ -1,0 +1,21 @@
+{
+  "currency": "貨幣",
+  "total": "現金總額",
+  "expected": "應有現金（選填）",
+  "over": "多出",
+  "short": "短缺",
+  "match": "現金相符",
+  "notes": "紙鈔",
+  "coins": "硬幣",
+  "value": "面額",
+  "quantity": "數量",
+  "amount": "金額",
+  "clear": "清除本幣別",
+  "copy": "複製明細",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "countError": "請輸入 0 到 {max} 之間的整數。",
+  "amountError": "請輸入不含貨幣符號的非負金額，小數點前最多 13 位，小數點後最多 {digits} 位。",
+  "hint": "輸入各面額的張數或枚數。各貨幣分開保留清點結果，重新載入頁面後清除。",
+  "undo": "復原清除"
+}

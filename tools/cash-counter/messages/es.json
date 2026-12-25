@@ -1,0 +1,21 @@
+{
+  "currency": "Moneda",
+  "total": "Efectivo total",
+  "expected": "Efectivo esperado (opcional)",
+  "over": "Sobrante",
+  "short": "Faltante",
+  "match": "La caja cuadra",
+  "notes": "Billetes",
+  "coins": "Monedas",
+  "value": "Valor",
+  "quantity": "Cantidad",
+  "amount": "Importe",
+  "clear": "Borrar recuento",
+  "copy": "Copiar desglose",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "countError": "Introduce un número entero entre 0 y {max}.",
+  "amountError": "Introduce un importe no negativo sin símbolo de moneda, con hasta 13 dígitos antes del separador decimal y {digits} decimales.",
+  "hint": "Introduce la cantidad de cada billete y moneda. Cada moneda conserva su recuento hasta que recargues la página.",
+  "undo": "Deshacer borrado"
+}

@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "case-converter",
   },
   {
+    category: "finance",
+    name: "現金計算機",
+    slug: "cash-counter",
+  },
+  {
     category: "ebook",
     name: "CB7 コミックリーダー",
     slug: "cb7-reader",
