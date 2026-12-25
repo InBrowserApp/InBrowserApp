@@ -1,0 +1,4 @@
+{
+  "name": "Créateur de diagrammes de Gantt",
+  "description": "Collez les tâches, les dates et leur avancement depuis un tableur. Repérez les chevauchements dans un diagramme de Gantt et exportez le planning en PNG ou SVG."
+}

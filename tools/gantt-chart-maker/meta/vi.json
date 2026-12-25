@@ -1,0 +1,4 @@
+{
+  "name": "Tạo biểu đồ Gantt",
+  "description": "Dán tên công việc, ngày bắt đầu, ngày kết thúc và tiến độ từ bảng tính để tạo biểu đồ Gantt. Xem các công việc trùng lịch và xuất biểu đồ dưới dạng PNG hoặc SVG ngay trong trình duyệt."
+}

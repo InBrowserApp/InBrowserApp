@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Crea un diagramma di Gantt",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Calcolo di MCD e mcm",
     slug: "gcd-lcm-calculator",

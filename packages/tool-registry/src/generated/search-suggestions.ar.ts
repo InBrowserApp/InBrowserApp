@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "إنشاء مخطط جانت",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "حاسبة القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
     slug: "gcd-lcm-calculator",

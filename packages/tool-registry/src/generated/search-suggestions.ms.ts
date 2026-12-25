@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Pembuat Carta Gantt",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator FSTB dan GSTK",
     slug: "gcd-lcm-calculator",

@@ -36158,6 +36158,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gantt-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "gantt-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "gcd-lcm-calculator",
     language: "ar",
   },

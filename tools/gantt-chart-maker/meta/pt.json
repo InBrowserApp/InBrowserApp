@@ -1,0 +1,4 @@
+{
+  "name": "Criador de gráfico de Gantt",
+  "description": "Cole tarefas, datas e progresso de uma planilha para criar um gráfico de Gantt. Veja quais tarefas se sobrepõem e exporte o cronograma em PNG ou SVG."
+}

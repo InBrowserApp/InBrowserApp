@@ -1,0 +1,4 @@
+{
+  "name": "Creador de diagramas de Gantt",
+  "description": "Pega tareas, fechas y avances de una hoja de cálculo para crear un diagrama de Gantt. Identifica tareas simultáneas y exporta el cronograma a PNG o SVG."
+}

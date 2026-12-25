@@ -51143,6 +51143,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gantt-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "chart-gantt",
+    tags: [
+      "Gantt chart maker",
+      "project timeline",
+      "project schedule",
+      "spreadsheet to Gantt",
+      "timeline chart",
+      "task progress",
+      "Gantt diagram",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط جانت",
+        description:
+          "الصق المهام والتواريخ ونسب الإنجاز من جدول بيانات لإنشاء مخطط جانت. راجع المهام المتداخلة زمنيًا ونزّل الجدول الزمني بصيغة PNG أو SVG من متصفّحك.",
+      },
+      de: {
+        name: "Gantt-Diagramm erstellen",
+        description:
+          "Füge Aufgaben, Termine und Fortschritt aus einer Tabelle ein. Erkenne Überschneidungen im Gantt-Diagramm und speichere den Zeitplan als PNG oder SVG.",
+      },
+      en: {
+        name: "Gantt Chart Maker",
+        description:
+          "Paste task names, dates and progress from a spreadsheet to make a Gantt chart. Compare overlapping tasks and export the timeline as a PNG or SVG in your browser.",
+      },
+      es: {
+        name: "Creador de diagramas de Gantt",
+        description:
+          "Pega tareas, fechas y avances de una hoja de cálculo para crear un diagrama de Gantt. Identifica tareas simultáneas y exporta el cronograma a PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de diagrammes de Gantt",
+        description:
+          "Collez les tâches, les dates et leur avancement depuis un tableur. Repérez les chevauchements dans un diagramme de Gantt et exportez le planning en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל תרשימי גנט",
+        description:
+          "הדביקו שמות משימות, תאריכים ואחוזי התקדמות מגיליון אלקטרוני כדי ליצור תרשים גנט. בדקו אילו משימות חופפות והורידו את לוח הזמנים כקובץ PNG או SVG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "गैंट चार्ट मेकर",
+        description:
+          "स्प्रेडशीट से काम के नाम, तारीखें और प्रगति पेस्ट करके गैंट चार्ट बनाएँ। देखें कि कौन से काम एक साथ चलेंगे और ब्राउज़र से टाइमलाइन को PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Bagan Gantt",
+        description:
+          "Tempel nama tugas, tanggal, dan progres dari spreadsheet untuk membuat bagan Gantt. Lihat jadwal yang tumpang tindih dan unduh linimasa sebagai PNG atau SVG di browser.",
+      },
+      it: {
+        name: "Crea un diagramma di Gantt",
+        description:
+          "Incolla attività, date e percentuali di avanzamento da un foglio di calcolo. Crea un diagramma di Gantt, verifica le sovrapposizioni ed esporta in PNG o SVG.",
+      },
+      ja: {
+        name: "ガントチャート作成ツール",
+        description:
+          "表計算ソフトからタスク名、開始日、終了日、進捗率を貼り付けてガントチャートを作成。作業が重なる期間を確認し、ブラウザーで PNG や SVG に書き出せます。",
+      },
+      ko: {
+        name: "간트 차트 만들기",
+        description:
+          "스프레드시트에서 작업명, 시작일, 종료일과 진행률을 붙여넣어 간트 차트를 만드세요. 작업이 겹치는 기간을 확인하고 브라우저에서 일정표를 PNG나 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Gantt",
+        description:
+          "Tampal nama tugas, tarikh dan kemajuan daripada hamparan untuk membuat carta Gantt. Lihat tugas yang bertindih dan eksport garis masa sebagai PNG atau SVG dalam pelayar.",
+      },
+      nl: {
+        name: "Gantt-diagram maken",
+        description:
+          "Plak taken, datums en voortgang uit een spreadsheet om een Gantt-diagram te maken. Bekijk welke taken overlappen en download de tijdlijn als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et Gantt-diagram",
+        description:
+          "Lim inn oppgaver, datoer og fremdrift fra et regneark. Se hvilke oppgaver som overlapper i Gantt-diagrammet, og last ned tidslinjen som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów Gantta",
+        description:
+          "Wklej zadania, daty i postęp prac z arkusza, aby utworzyć wykres Gantta. Sprawdź, które zadania nakładają się w czasie, i pobierz harmonogram w formacie PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de gráfico de Gantt",
+        description:
+          "Cole tarefas, datas e progresso de uma planilha para criar um gráfico de Gantt. Veja quais tarefas se sobrepõem e exporte o cronograma em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение диаграммы Ганта",
+        description:
+          "Вставьте из таблицы задачи, даты и процент выполнения. Постройте диаграмму Ганта, проверьте, какие задачи идут одновременно, и скачайте график в PNG или SVG прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa ett Gantt-schema",
+        description:
+          "Klistra in uppgifter, datum och förlopp från ett kalkylblad. Se vilka uppgifter som överlappar i ditt Gantt-schema och spara tidslinjen som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิแกนต์",
+        description:
+          "วางชื่องาน วันที่ และความคืบหน้าจากสเปรดชีตเพื่อสร้างแผนภูมิแกนต์ ดูช่วงเวลาที่งานซ้อนกันและดาวน์โหลดไทม์ไลน์เป็น PNG หรือ SVG ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Gantt Şeması Oluşturucu",
+        description:
+          "Görevleri, tarihleri ve ilerleme yüzdelerini elektronik tablodan yapıştırarak Gantt şeması oluşturun. Çakışan görevleri inceleyin, zaman çizelgesini PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ Gantt",
+        description:
+          "Dán tên công việc, ngày bắt đầu, ngày kết thúc và tiến độ từ bảng tính để tạo biểu đồ Gantt. Xem các công việc trùng lịch và xuất biểu đồ dưới dạng PNG hoặc SVG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "甘特图生成器",
+        description:
+          "粘贴电子表格中的任务名称、起止日期和进度，在浏览器中生成甘特图。查看任务重叠时间，将项目时间线导出为 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "甘特圖產生器",
+        description:
+          "貼上試算表中的任務名稱、起訖日期與進度，在瀏覽器中製作甘特圖。查看各項任務的重疊時段，將專案時程匯出為 PNG 或 SVG。",
+      },
+    },
+  },
+  {
     slug: "gcd-lcm-calculator",
     category: "math",
     icon: "divide",

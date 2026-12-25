@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Gantt-diagram maken",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "GGD en KGV berekenen",
     slug: "gcd-lcm-calculator",

@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "diagram",
+    name: "Построение диаграммы Ганта",
+    slug: "gantt-chart-maker",
+  },
+  {
     category: "math",
     name: "Калькулятор НОД и НОК",
     slug: "gcd-lcm-calculator",

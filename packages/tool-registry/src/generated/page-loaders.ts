@@ -498,6 +498,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fuel-economy-calculator": () => import("@tool/fuel-economy-calculator/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
+  "gantt-chart-maker": () => import("@tool/gantt-chart-maker/page"),
   "gcd-lcm-calculator": () => import("@tool/gcd-lcm-calculator/page"),
   "gcode-comparison": () => import("@tool/gcode-comparison/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
