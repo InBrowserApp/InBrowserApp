@@ -1,0 +1,21 @@
+{
+  "unit": "Einheit der Gewichte",
+  "target": "Zielgewicht inklusive Stange",
+  "bar": "Stangengewicht",
+  "sizes": "Verfügbare Scheibengewichte",
+  "hint": "Wähle die verfügbaren Gewichte aus. Der Rechner setzt genügend Paare pro Gewicht voraus.",
+  "invalid": "Gib ein Gewicht über 0 bis einschließlich 2000 mit höchstens zwei Nachkommastellen ein.",
+  "below": "Das Zielgewicht muss mindestens dem Stangengewicht entsprechen.",
+  "none": "Wähle mindestens ein Scheibengewicht aus.",
+  "empty": "Gib beide Gewichte ein, um die benötigten Scheiben zu sehen.",
+  "exact": "Zielgewicht",
+  "lighter": "Nächstniedrigeres Gewicht",
+  "heavier": "Nächsthöheres Gewicht",
+  "nearby": "Mit diesen Scheiben ist das Zielgewicht nicht genau erreichbar.",
+  "side": "Je Seite",
+  "only": "Nur die Stange",
+  "copy": "Bestückung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "reset": "Zurücksetzen"
+}

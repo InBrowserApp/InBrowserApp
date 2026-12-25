@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de discos para barra",
+  "description": "Introduce el peso total y el de la barra en kg o lb. Calcula el mínimo de discos por lado o consulta las cargas más cercanas con los discos disponibles."
+}

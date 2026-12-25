@@ -1,0 +1,21 @@
+{
+  "unit": "Eenheid op het materiaal",
+  "target": "Doelgewicht inclusief stang",
+  "bar": "Gewicht van de stang",
+  "sizes": "Beschikbare schijfgewichten",
+  "hint": "Selecteer de beschikbare gewichten. De berekening gaat uit van voldoende paren per gewicht.",
+  "invalid": "Vul een gewicht boven 0 tot en met 2000 in met maximaal twee decimalen.",
+  "below": "Het doelgewicht moet minstens gelijk zijn aan het gewicht van de stang.",
+  "none": "Selecteer minstens één schijfgewicht.",
+  "empty": "Vul beide gewichten in om te zien welke schijven je nodig hebt.",
+  "exact": "Doelgewicht",
+  "lighter": "Eerstvolgend lager gewicht",
+  "heavier": "Eerstvolgend hoger gewicht",
+  "nearby": "Met deze schijven is het exacte gewicht niet mogelijk.",
+  "side": "Per kant",
+  "only": "Alleen de stang",
+  "copy": "Indeling kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "reset": "Herstellen"
+}

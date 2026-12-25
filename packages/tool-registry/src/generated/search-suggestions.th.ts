@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณแผ่นน้ำหนักบาร์เบล",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "ตัวสร้างบาร์โค้ด",
     slug: "barcode-generator",

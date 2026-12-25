@@ -1,0 +1,21 @@
+{
+  "unit": "Equipment units",
+  "target": "Target weight including bar",
+  "bar": "Bar weight",
+  "sizes": "Available plate sizes",
+  "hint": "Select the sizes you have. The calculator assumes enough pairs of each.",
+  "invalid": "Enter a weight above 0 and up to 2000 with at most two decimal places.",
+  "below": "The target must be at least the bar weight.",
+  "none": "Select at least one plate size.",
+  "empty": "Enter both weights to see the plates.",
+  "exact": "Target weight",
+  "lighter": "Next lighter load",
+  "heavier": "Next heavier load",
+  "nearby": "These plates cannot make the exact weight.",
+  "side": "On each side",
+  "only": "Bar only",
+  "copy": "Copy setup",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "reset": "Reset"
+}

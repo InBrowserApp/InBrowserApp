@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator obciążenia sztangi",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Generator kodów kreskowych",
     slug: "barcode-generator",

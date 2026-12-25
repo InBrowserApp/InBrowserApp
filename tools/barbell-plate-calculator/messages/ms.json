@@ -1,0 +1,21 @@
+{
+  "unit": "Unit pada peralatan",
+  "target": "Berat sasaran termasuk batang",
+  "bar": "Berat batang barbel",
+  "sizes": "Saiz plat yang tersedia",
+  "hint": "Pilih saiz plat yang ada. Pengiraan mengandaikan setiap saiz mempunyai pasangan plat yang mencukupi.",
+  "invalid": "Masukkan berat melebihi 0 hingga 2000 dengan maksimum dua tempat perpuluhan.",
+  "below": "Berat sasaran mesti sekurang-kurangnya sama dengan berat batang.",
+  "none": "Pilih sekurang-kurangnya satu saiz plat.",
+  "empty": "Masukkan kedua-dua berat untuk melihat susunan plat.",
+  "exact": "Berat sasaran",
+  "lighter": "Berat terdekat yang lebih ringan",
+  "heavier": "Berat terdekat yang lebih berat",
+  "nearby": "Plat yang dipilih tidak dapat menghasilkan berat sasaran yang tepat.",
+  "side": "Pada setiap sisi",
+  "only": "Batang sahaja",
+  "copy": "Salin susunan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Tetapkan semula"
+}

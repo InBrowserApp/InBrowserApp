@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "槓鈴配重計算機",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "條碼產生器",
     slug: "barcode-generator",

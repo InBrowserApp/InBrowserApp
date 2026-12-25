@@ -1,0 +1,21 @@
+{
+  "unit": "Satuan pada alat",
+  "target": "Target berat termasuk batang",
+  "bar": "Berat batang",
+  "sizes": "Berat pelat yang tersedia",
+  "hint": "Pilih berat pelat yang tersedia. Kalkulator menganggap setiap ukuran tersedia dalam jumlah pasangan yang cukup.",
+  "invalid": "Masukkan berat lebih dari 0 hingga 2000 dengan maksimal dua angka di belakang koma.",
+  "below": "Target berat tidak boleh kurang dari berat batang.",
+  "none": "Pilih setidaknya satu ukuran pelat.",
+  "empty": "Masukkan kedua berat untuk melihat susunan pelat.",
+  "exact": "Target berat",
+  "lighter": "Beban terdekat yang lebih ringan",
+  "heavier": "Beban terdekat yang lebih berat",
+  "nearby": "Pelat yang dipilih tidak bisa disusun tepat sesuai target.",
+  "side": "Di tiap sisi",
+  "only": "Batang saja",
+  "copy": "Salin susunan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Atur ulang"
+}

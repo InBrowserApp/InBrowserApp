@@ -1,0 +1,21 @@
+{
+  "unit": "Unidad del equipo",
+  "target": "Peso objetivo con barra",
+  "bar": "Peso de la barra",
+  "sizes": "Pesos de los discos disponibles",
+  "hint": "Selecciona los pesos disponibles. El cálculo supone que tienes suficientes pares de cada peso.",
+  "invalid": "Introduce un peso mayor que 0 y de hasta 2000 con un máximo de dos decimales.",
+  "below": "El peso objetivo debe ser igual o superior al de la barra.",
+  "none": "Selecciona al menos un peso de disco.",
+  "empty": "Introduce ambos pesos para ver los discos necesarios.",
+  "exact": "Peso objetivo",
+  "lighter": "Carga inferior más cercana",
+  "heavier": "Carga superior más cercana",
+  "nearby": "Estos discos no permiten alcanzar el peso exacto.",
+  "side": "Por lado",
+  "only": "Solo la barra",
+  "copy": "Copiar distribución",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "reset": "Restablecer"
+}

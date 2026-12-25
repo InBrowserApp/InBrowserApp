@@ -1,0 +1,21 @@
+{
+  "unit": "Enhet på utrustningen",
+  "target": "Målvikt inklusive stång",
+  "bar": "Stångens vikt",
+  "sizes": "Tillgängliga skivvikter",
+  "hint": "Välj de vikter du har. Beräkningen förutsätter att du har tillräckligt många par av varje vikt.",
+  "invalid": "Ange en vikt över 0 och högst 2000 med högst två decimaler.",
+  "below": "Målvikten måste vara minst lika stor som stångens vikt.",
+  "none": "Välj minst en skivvikt.",
+  "empty": "Ange båda vikterna för att se vilka skivor du behöver.",
+  "exact": "Målvikt",
+  "lighter": "Närmast lägre vikt",
+  "heavier": "Närmast högre vikt",
+  "nearby": "Med de här skivorna kan du inte få exakt rätt vikt.",
+  "side": "På varje sida",
+  "only": "Enbart stången",
+  "copy": "Kopiera fördelningen",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "reset": "Återställ"
+}

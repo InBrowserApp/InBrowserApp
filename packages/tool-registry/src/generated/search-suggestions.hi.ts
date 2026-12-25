@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "बारबेल प्लेट कैलकुलेटर",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "बारकोड जनरेटर",
     slug: "barcode-generator",

@@ -378,6 +378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bar-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator Plat Barbel",
+    slug: "barbell-plate-calculator",
+  },
+  {
     category: "image",
     name: "Penjana Kod Bar",
     slug: "barcode-generator",

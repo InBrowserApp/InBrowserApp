@@ -100,6 +100,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
   "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),
+  "barbell-plate-calculator": () =>
+    import("@tool/barbell-plate-calculator/page"),
   "barcode-generator": () => import("@tool/barcode-generator/page"),
   "barcode-reader": () => import("@tool/barcode-reader/page"),
   "base16-decoder": () => import("@tool/base16-decoder/page"),
