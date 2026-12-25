@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Adet Günü Hesaplama",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Etkileşimli Periyodik Tablo",
     slug: "periodic-table",

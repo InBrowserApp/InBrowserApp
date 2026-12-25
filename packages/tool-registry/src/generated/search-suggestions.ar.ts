@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "حاسبة الدورة الشهرية",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "الجدول الدوري التفاعلي",
     slug: "periodic-table",

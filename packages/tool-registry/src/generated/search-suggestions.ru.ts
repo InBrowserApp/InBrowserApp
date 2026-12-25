@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Калькулятор месячных",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Интерактивная таблица Менделеева",
     slug: "periodic-table",

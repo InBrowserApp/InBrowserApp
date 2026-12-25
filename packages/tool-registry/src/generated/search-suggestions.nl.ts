@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Volgende menstruatie berekenen",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Interactief periodiek systeem",
     slug: "periodic-table",

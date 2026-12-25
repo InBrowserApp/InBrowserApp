@@ -1,0 +1,17 @@
+{
+  "start": "Primer día de tu última menstruación",
+  "cycle": "Duración del ciclo (días)",
+  "duration": "Duración del sangrado (días)",
+  "hint": "Cuenta el ciclo desde el primer día de una menstruación hasta el primer día de la siguiente. Para el sangrado, cuenta solo los días que sangras.",
+  "clear": "Restablecer",
+  "title": "Fechas estimadas de menstruación",
+  "empty": "Selecciona el primer día de tu última menstruación para ver las tres estimaciones.",
+  "dateError": "Introduce la fecha de inicio completa. Debe ser la de hoy o una anterior.",
+  "lengthError": "Introduce un número entero de días mayor que cero en cada campo. El sangrado debe durar menos que el ciclo.",
+  "overflow": "Las fechas superan el año 9999. Revisa la duración del ciclo.",
+  "past": "La primera fecha estimada de inicio ya pasó. Si ya empezó otra menstruación, introduce su primer día para actualizar las fechas.",
+  "note": "Las fechas reales pueden variar, sobre todo si tus ciclos son irregulares. No uses estas estimaciones como método anticonceptivo.",
+  "copy": "Copiar fechas",
+  "copied": "Copiado",
+  "failed": "No se pudieron copiar las fechas"
+}

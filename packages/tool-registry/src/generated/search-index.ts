@@ -103504,6 +103504,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "period-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "period calculator",
+      "menstrual cycle calculator",
+      "next period",
+      "period calendar",
+      "period predictor",
+      "cycle length",
+      "menstruation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدورة الشهرية",
+        description:
+          "قدّري موعد بداية الحيض ونهايته في الدورات الثلاث المقبلة بناءً على تاريخ بداية آخر حيض ومتوسط طول دورتك الشهرية ومدة الحيض المعتادة. تبقى التواريخ في متصفحك.",
+      },
+      de: {
+        name: "Periodenrechner",
+        description:
+          "Schätze, wann deine nächsten drei Perioden beginnen und enden. Gib den ersten Tag deiner letzten Periode, deine durchschnittliche Zykluslänge und deine übliche Blutungsdauer ein. Deine Angaben bleiben im Browser.",
+      },
+      en: {
+        name: "Period Calculator",
+        description:
+          "Estimate when your next three periods may start and end using your last start date, average cycle length and usual period length. Dates stay in your browser.",
+      },
+      es: {
+        name: "Calculadora menstrual",
+        description:
+          "Estima cuándo empezarán y terminarán tus próximas tres menstruaciones según la fecha de inicio de la última, la duración media del ciclo y los días habituales de sangrado. Las fechas se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Calculateur de règles",
+        description:
+          "Estimez les dates de début et de fin de vos trois prochaines règles à partir du premier jour de vos dernières règles, de la durée moyenne de votre cycle et de la durée habituelle de vos règles. Vos dates restent dans votre navigateur.",
+      },
+      he: {
+        name: "מחשבון מחזור חודשי",
+        description:
+          "הערכה של מועדי ההתחלה והסיום של שלוש הווסתות הבאות לפי תאריך תחילת הווסת האחרונה, אורך המחזור הממוצע ומשך הדימום הרגיל. התאריכים נשארים בדפדפן שלך.",
+      },
+      hi: {
+        name: "पीरियड कैलकुलेटर",
+        description:
+          "पिछली माहवारी का पहला दिन और मासिक चक्र की औसत अवधि दर्ज करें। बताएँ कि आम तौर पर कितने दिन रक्तस्राव होता है। जानें कि अगली तीन माहवारियाँ कब शुरू और खत्म हो सकती हैं। तारीखें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Kalkulator Haid",
+        description:
+          "Perkirakan tanggal mulai dan berakhirnya haid untuk tiga siklus ke depan berdasarkan hari pertama haid terakhir, rata-rata panjang siklus menstruasi, dan lama haid Anda. Tanggal hanya diproses di browser Anda.",
+      },
+      it: {
+        name: "Calcolo del ciclo mestruale",
+        description:
+          "Stima le date di inizio e fine delle prossime tre mestruazioni. Inserisci il primo giorno delle ultime mestruazioni, la durata media del ciclo e la durata abituale del flusso. Le date restano nel browser.",
+      },
+      ja: {
+        name: "生理予定日計算ツール",
+        description:
+          "前回の生理開始日、平均の生理周期、普段の出血日数から、今後3回の生理の開始日と終了日を予測します。日付はブラウザ内でのみ処理されます。",
+      },
+      ko: {
+        name: "생리 주기 계산기",
+        description:
+          "마지막 생리 시작일과 평균 생리 주기, 평소 생리 기간을 바탕으로 앞으로 세 번의 생리 시작일과 종료일을 예상해 보세요. 날짜는 브라우저에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Haid",
+        description:
+          "Anggarkan tarikh mula dan tamat haid untuk tiga kitaran seterusnya berdasarkan hari pertama haid terakhir, purata tempoh kitaran dan tempoh haid biasa anda. Semua tarikh kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Volgende menstruatie berekenen",
+        description:
+          "Schat wanneer je volgende drie menstruaties beginnen en eindigen. Vul de eerste dag van je laatste menstruatie, je gemiddelde cyclusduur en je gebruikelijke menstruatieduur in. Je gegevens blijven in je browser.",
+      },
+      no: {
+        name: "Menskalkulator",
+        description:
+          "Få et anslag på når de tre neste menstruasjonene kan starte og slutte. Oppgi første dag i siste menstruasjon, gjennomsnittlig sykluslengde og hvor mange dager du vanligvis blør. Datoene blir i nettleseren din.",
+      },
+      pl: {
+        name: "Kalkulator miesiączki",
+        description:
+          "Sprawdź, kiedy mogą się zacząć i zakończyć trzy kolejne miesiączki. Podaj datę rozpoczęcia ostatniej miesiączki, średnią długość cyklu i typowy czas trwania krwawienia. Daty pozostają w Twojej przeglądarce.",
+      },
+      pt: {
+        name: "Calculadora menstrual",
+        description:
+          "Estime o início e o fim das próximas três menstruações. Informe o primeiro dia da última menstruação, a duração média do ciclo e quantos dias costuma durar o sangramento. As datas ficam no seu navegador.",
+      },
+      ru: {
+        name: "Калькулятор месячных",
+        description:
+          "Рассчитайте примерные даты начала и окончания трёх следующих менструаций. Укажите первый день последних месячных, среднюю длину цикла и обычную длительность менструации. Даты остаются в вашем браузере.",
+      },
+      sv: {
+        name: "Menskalkylator",
+        description:
+          "Räkna ut när dina tre kommande menstruationer kan börja och sluta. Ange senaste mensens första dag, menscykelns genomsnittliga längd och hur många dagar du brukar blöda. Datumen stannar i din webbläsare.",
+      },
+      th: {
+        name: "เครื่องคำนวณรอบเดือน",
+        description:
+          "คาดการณ์วันเริ่มและวันสุดท้ายของประจำเดือน 3 รอบถัดไป จากวันแรกของประจำเดือนครั้งล่าสุด ความยาวรอบเดือนเฉลี่ย และจำนวนวันที่มีประจำเดือนตามปกติ ข้อมูลวันที่จะอยู่ในเบราว์เซอร์ของคุณเท่านั้น",
+      },
+      tr: {
+        name: "Adet Günü Hesaplama",
+        description:
+          "Son adetinizin ilk gününü, ortalama döngü sürenizi ve kanamanızın genellikle kaç gün sürdüğünü girin. Sonraki üç adet döneminizin tahmini başlangıç ve bitiş tarihlerini görün. Tarihler tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Công cụ tính chu kỳ kinh nguyệt",
+        description:
+          "Ước tính ngày bắt đầu và kết thúc của 3 kỳ kinh tiếp theo dựa trên ngày bắt đầu kỳ kinh gần nhất, độ dài chu kỳ trung bình và số ngày hành kinh thường lệ. Các ngày này chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "月经周期计算器",
+        description:
+          "根据上次月经的第一天、平均月经周期和通常的经期天数，推算接下来三次月经的开始和结束日期。日期数据仅在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "月經週期計算機",
+        description:
+          "輸入上次月經的第一天、平均月經週期和通常的經期天數，推算接下來 3 次月經的開始與結束日期。日期資料只會留在你的瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "periodic-table",
     category: "science",
     icon: "table-2",

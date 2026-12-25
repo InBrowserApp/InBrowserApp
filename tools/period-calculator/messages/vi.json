@@ -1,0 +1,17 @@
+{
+  "start": "Ngày đầu tiên của kỳ kinh gần nhất",
+  "cycle": "Độ dài chu kỳ (ngày)",
+  "duration": "Số ngày hành kinh",
+  "hint": "Tính chu kỳ từ ngày đầu tiên của kỳ kinh này đến ngày đầu tiên của kỳ kinh tiếp theo. Số ngày hành kinh chỉ tính những ngày ra máu kinh.",
+  "clear": "Đặt lại",
+  "title": "Các kỳ kinh dự kiến",
+  "empty": "Chọn ngày đầu tiên của kỳ kinh gần nhất để xem 3 kỳ kinh dự kiến.",
+  "dateError": "Nhập đầy đủ ngày, tháng và năm bắt đầu kỳ kinh. Ngày này không được sau hôm nay.",
+  "lengthError": "Nhập số ngày là số nguyên dương. Số ngày hành kinh phải ít hơn số ngày của chu kỳ.",
+  "overflow": "Các ngày dự kiến vượt quá năm 9999. Hãy kiểm tra lại độ dài chu kỳ.",
+  "past": "Ngày bắt đầu dự kiến của kỳ kinh đầu tiên đã qua. Nếu bạn đã có kỳ kinh mới, hãy nhập ngày đầu tiên của kỳ đó để cập nhật kết quả.",
+  "note": "Ngày thực tế có thể khác với dự kiến, nhất là khi chu kỳ không đều. Không dùng các ngày dự kiến này để tránh thai.",
+  "copy": "Sao chép các ngày",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Calculadora menstrual",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Tabela periódica interativa",
     slug: "periodic-table",

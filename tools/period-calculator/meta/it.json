@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo del ciclo mestruale",
+  "description": "Stima le date di inizio e fine delle prossime tre mestruazioni. Inserisci il primo giorno delle ultime mestruazioni, la durata media del ciclo e la durata abituale del flusso. Le date restano nel browser."
+}

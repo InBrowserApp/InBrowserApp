@@ -1,0 +1,17 @@
+{
+  "start": "Primo giorno delle ultime mestruazioni",
+  "cycle": "Durata del ciclo (giorni)",
+  "duration": "Durata delle mestruazioni (giorni)",
+  "hint": "Conta i giorni dal primo giorno di una mestruazione al primo giorno della successiva. Per la durata delle mestruazioni conta solo i giorni di flusso.",
+  "clear": "Reimposta",
+  "title": "Date stimate delle mestruazioni",
+  "empty": "Seleziona il primo giorno delle ultime mestruazioni per vedere le tre stime.",
+  "dateError": "Inserisci una data di inizio completa, non successiva a oggi.",
+  "lengthError": "Inserisci i giorni come numeri interi positivi. Le mestruazioni devono durare meno dell’intero ciclo.",
+  "overflow": "Le date superano l’anno 9999. Controlla la durata del ciclo.",
+  "past": "La prima data di inizio stimata è già trascorsa. Se nel frattempo sono iniziate altre mestruazioni, inserisci il primo giorno per aggiornare le date.",
+  "note": "Le date effettive possono variare, soprattutto in caso di cicli irregolari. Non usare queste stime a scopo contraccettivo.",
+  "copy": "Copia date",
+  "copied": "Date copiate",
+  "failed": "Impossibile copiare le date"
+}

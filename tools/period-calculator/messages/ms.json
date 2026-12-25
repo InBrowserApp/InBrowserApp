@@ -1,0 +1,17 @@
+{
+  "start": "Hari pertama haid terakhir anda",
+  "cycle": "Tempoh kitaran haid (hari)",
+  "duration": "Tempoh haid (hari)",
+  "hint": "Kira tempoh kitaran dari hari pertama haid hingga hari pertama haid seterusnya. Tempoh haid ialah bilangan hari anda mengalami pendarahan haid.",
+  "clear": "Tetapkan semula",
+  "title": "Anggaran tarikh haid",
+  "empty": "Pilih hari pertama haid terakhir anda untuk melihat tiga anggaran.",
+  "dateError": "Masukkan tarikh mula yang lengkap. Pilih hari ini atau tarikh yang lebih awal.",
+  "lengthError": "Masukkan bilangan hari dalam nombor bulat yang lebih besar daripada sifar. Tempoh haid mesti lebih pendek daripada tempoh kitaran.",
+  "overflow": "Tarikh ini melebihi tahun 9999. Semak tempoh kitaran.",
+  "past": "Tarikh mula yang pertama dalam anggaran sudah berlalu. Jika haid seterusnya sudah bermula, masukkan hari pertamanya untuk mengemas kini tarikh.",
+  "note": "Tarikh sebenar mungkin berbeza, terutamanya jika kitaran haid anda tidak teratur. Jangan gunakan anggaran ini untuk mencegah kehamilan.",
+  "copy": "Salin tarikh",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

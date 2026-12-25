@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "Kalkulator Haid",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "Jadual Berkala Unsur Interaktif",
     slug: "periodic-table",

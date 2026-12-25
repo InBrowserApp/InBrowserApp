@@ -3993,6 +3993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "time",
+    name: "生理予定日計算ツール",
+    slug: "period-calculator",
+  },
+  {
     category: "science",
     name: "インタラクティブ元素周期表",
     slug: "periodic-table",
