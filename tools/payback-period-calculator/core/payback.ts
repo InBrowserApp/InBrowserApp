@@ -14,25 +14,25 @@ export function calculate(input: Plan, mode: Mode, lang: string) {
   const {
     cost,
     rate,
-    flows,
+    flows: schedule,
     errors: issues,
   } = parseInvestment(
-    { ...input, flows: mode === "fixed" ? input.annual : input.flows },
+    { ...input, flows: mode === "fixed" ? "" : input.flows },
     lang,
     { periods: 100, characters: 4000 }
   )
   const errors: { annual?: true; years?: true } & typeof issues = issues
+  let flows = schedule
   if (cost === 0n) errors.cost = true
   if (mode === "fixed") {
     const years = fixed(input.years, lang, 0)
     if (input.years.trim() && (years === null || years < 1n || years > 100n))
       errors.years = true
-    if (errors.flows || flows.some((value) => value <= 0n)) errors.annual = true
-    delete errors.flows
-    if (!years || errors.years || !flows.length) return { errors, result: null }
-    const amount = flows[0]!
-    flows.length = Number(years)
-    flows.fill(amount)
+    const annual = fixed(input.annual, lang, 2)
+    if (input.annual.trim() && (annual === null || annual <= 0n))
+      errors.annual = true
+    if (!annual || !years || errors.years) return { errors, result: null }
+    flows = Array<bigint>(Number(years)).fill(annual)
   }
   if (!cost || rate === null || !flows.length || Object.keys(errors).length)
     return { errors, result: null }
@@ -47,7 +47,10 @@ export function calculate(input: Plan, mode: Mode, lang: string) {
   function crossing(end: bigint, flow: bigint) {
     const year = rows.length - 1
     const part = rounded((flow - end) * 100n, flow)
-    if (part === 0n) return "> " + format.format(year)
+    if (part === 0n)
+      return year === 0
+        ? "< " + format.format(0.01)
+        : "> " + format.format(year)
     if (part === 100n && end > 0n) return "< " + format.format(year + 1)
     return format.format(year + Number(part) / 100)
   }

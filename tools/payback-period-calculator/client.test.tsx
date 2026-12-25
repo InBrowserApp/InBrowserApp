@@ -49,7 +49,9 @@ test("does not imply exact recovery at rounded boundaries", () => {
   expect(series("0.01", "0.01", "1").result?.rows[1]?.discountBalance).toBe(
     "< 0.00"
   )
-  expect(series("100000").result?.simple).toBe("> 0")
+  expect(series("100000").result?.simple).toBe("< 0.01")
+  expect(series("1000", "1", "0", "de").result?.simple).toBe("< 0,01")
+  expect(series("99\n1000").result?.simple).toBe("> 1")
   expect(series("100.01").result?.simple).toBe("< 1")
   expect(series("100", "100", "0.0001").result?.discounted).toBeUndefined()
 })
