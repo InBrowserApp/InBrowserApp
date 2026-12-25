@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Trình tạo danh sách tệp",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Chia và ghép tệp",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Lật video",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Đo mặt bằng theo tỷ lệ",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Tính số hộp ván sàn",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Máy tính định luật Ohm",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "Công cụ tính 1RM",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

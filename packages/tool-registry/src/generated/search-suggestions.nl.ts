@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Bestandslijst maken",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Bestanden splitsen en samenvoegen",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Video spiegelen",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Plattegrond op schaal meten",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Vloercalculator",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Wet van Ohm calculator",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "1RM-calculator (maximaal gewicht)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

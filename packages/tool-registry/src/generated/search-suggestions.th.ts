@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "เครื่องมือสร้างรายการไฟล์",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "แบ่งและรวมไฟล์",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "พลิกวิดีโอ",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "วัดแปลนพื้นตามมาตราส่วน",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณจำนวนกล่องวัสดุปูพื้น",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "เครื่องคำนวณกฎของโอห์ม",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณ 1RM",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

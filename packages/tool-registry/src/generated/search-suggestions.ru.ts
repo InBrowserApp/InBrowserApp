@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Генератор списка файлов",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Разделение и объединение файлов",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Отразить видео",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Измерения по масштабу плана помещения",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Калькулятор ламината и паркета",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Калькулятор закона Ома",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "Калькулятор разового максимума (1ПМ)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

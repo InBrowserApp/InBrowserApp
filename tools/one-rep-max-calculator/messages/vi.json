@@ -1,0 +1,15 @@
+{
+  "weight": "Mức tạ đã nâng",
+  "unit": "Đơn vị khối lượng",
+  "reps": "Số lần lặp (1–10)",
+  "hint": "Chọn hiệp bạn hoàn thành đúng kỹ thuật và gần như hoặc không còn sức thực hiện thêm một lần.",
+  "invalid": "Nhập mức tạ lớn hơn 0, không dùng dấu phân cách hàng nghìn.",
+  "empty": "Nhập mức tạ đã nâng để xem kết quả ước tính.",
+  "max": "Mức tạ tối đa một lần ước tính",
+  "loads": "Mức tạ tập luyện",
+  "copy": "Sao chép mức tạ",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "clear": "Xóa",
+  "example": "Tải ví dụ"
+}

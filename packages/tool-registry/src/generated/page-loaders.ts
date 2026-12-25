@@ -418,6 +418,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fb2-to-pdf-converter": () => import("@tool/fb2-to-pdf-converter/page"),
   "fbx-viewer": () => import("@tool/fbx-viewer/page"),
   "file-checksum-verifier": () => import("@tool/file-checksum-verifier/page"),
+  "file-list-generator": () => import("@tool/file-list-generator/page"),
   "file-splitter-joiner": () => import("@tool/file-splitter-joiner/page"),
   "file-to-data-uri-converter": () =>
     import("@tool/file-to-data-uri-converter/page"),
@@ -437,7 +438,9 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fits-viewer": () => import("@tool/fits-viewer/page"),
   "flashcard-maker": () => import("@tool/flashcard-maker/page"),
   "flip-a-coin": () => import("@tool/flip-a-coin/page"),
+  "flip-video": () => import("@tool/flip-video/page"),
   "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
+  "flooring-calculator": () => import("@tool/flooring-calculator/page"),
   "floppy-disk-image-viewer": () =>
     import("@tool/floppy-disk-image-viewer/page"),
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),
@@ -874,6 +877,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "office-media-extractor": () => import("@tool/office-media-extractor/page"),
   "ofx-to-excel": () => import("@tool/ofx-to-excel/page"),
   "ohms-law-calculator": () => import("@tool/ohms-law-calculator/page"),
+  "one-rep-max-calculator": () => import("@tool/one-rep-max-calculator/page"),
   "online-alarm-clock": () => import("@tool/online-alarm-clock/page"),
   "online-chess-clock": () => import("@tool/online-chess-clock/page"),
   "online-clock": () => import("@tool/online-clock/page"),

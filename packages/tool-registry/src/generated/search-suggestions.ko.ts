@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "파일 목록 생성기",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "파일 분할 및 결합",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "동영상 뒤집기",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "평면도 축척 측정",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "마루 수량 계산기",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "옴의 법칙 계산기",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "1RM 계산기 (1회 최대 중량)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

@@ -30362,6 +30362,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "file-list-generator",
+    language: "ar",
+  },
+  {
+    slug: "file-list-generator",
+    language: "de",
+  },
+  {
+    slug: "file-list-generator",
+    language: "en",
+  },
+  {
+    slug: "file-list-generator",
+    language: "es",
+  },
+  {
+    slug: "file-list-generator",
+    language: "fr",
+  },
+  {
+    slug: "file-list-generator",
+    language: "he",
+  },
+  {
+    slug: "file-list-generator",
+    language: "hi",
+  },
+  {
+    slug: "file-list-generator",
+    language: "id",
+  },
+  {
+    slug: "file-list-generator",
+    language: "it",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ja",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ko",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ms",
+  },
+  {
+    slug: "file-list-generator",
+    language: "nl",
+  },
+  {
+    slug: "file-list-generator",
+    language: "no",
+  },
+  {
+    slug: "file-list-generator",
+    language: "pl",
+  },
+  {
+    slug: "file-list-generator",
+    language: "pt",
+  },
+  {
+    slug: "file-list-generator",
+    language: "ru",
+  },
+  {
+    slug: "file-list-generator",
+    language: "sv",
+  },
+  {
+    slug: "file-list-generator",
+    language: "th",
+  },
+  {
+    slug: "file-list-generator",
+    language: "tr",
+  },
+  {
+    slug: "file-list-generator",
+    language: "vi",
+  },
+  {
+    slug: "file-list-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "file-list-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "file-splitter-joiner",
     language: "ar",
   },
@@ -31650,6 +31742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flip-video",
+    language: "ar",
+  },
+  {
+    slug: "flip-video",
+    language: "de",
+  },
+  {
+    slug: "flip-video",
+    language: "en",
+  },
+  {
+    slug: "flip-video",
+    language: "es",
+  },
+  {
+    slug: "flip-video",
+    language: "fr",
+  },
+  {
+    slug: "flip-video",
+    language: "he",
+  },
+  {
+    slug: "flip-video",
+    language: "hi",
+  },
+  {
+    slug: "flip-video",
+    language: "id",
+  },
+  {
+    slug: "flip-video",
+    language: "it",
+  },
+  {
+    slug: "flip-video",
+    language: "ja",
+  },
+  {
+    slug: "flip-video",
+    language: "ko",
+  },
+  {
+    slug: "flip-video",
+    language: "ms",
+  },
+  {
+    slug: "flip-video",
+    language: "nl",
+  },
+  {
+    slug: "flip-video",
+    language: "no",
+  },
+  {
+    slug: "flip-video",
+    language: "pl",
+  },
+  {
+    slug: "flip-video",
+    language: "pt",
+  },
+  {
+    slug: "flip-video",
+    language: "ru",
+  },
+  {
+    slug: "flip-video",
+    language: "sv",
+  },
+  {
+    slug: "flip-video",
+    language: "th",
+  },
+  {
+    slug: "flip-video",
+    language: "tr",
+  },
+  {
+    slug: "flip-video",
+    language: "vi",
+  },
+  {
+    slug: "flip-video",
+    language: "zh-CN",
+  },
+  {
+    slug: "flip-video",
+    language: "zh-TW",
+  },
+  {
     slug: "floor-plan-measurement",
     language: "ar",
   },
@@ -31739,6 +31923,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "floor-plan-measurement",
+    language: "zh-TW",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ar",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "de",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "en",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "es",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "fr",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "he",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "hi",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "id",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "it",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ja",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ko",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ms",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "nl",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "no",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "pl",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "pt",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "ru",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "sv",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "th",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "tr",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "vi",
+  },
+  {
+    slug: "flooring-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "flooring-calculator",
     language: "zh-TW",
   },
   {
@@ -64767,6 +65043,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "ohms-law-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ar",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "de",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "en",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "es",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "fr",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "he",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "hi",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "id",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "it",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ja",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ko",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ms",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "nl",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "no",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "pl",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "pt",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "ru",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "sv",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "th",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "tr",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "vi",
+  },
+  {
+    slug: "one-rep-max-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "one-rep-max-calculator",
     language: "zh-TW",
   },
   {

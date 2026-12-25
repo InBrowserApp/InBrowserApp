@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "फ़ाइल सूची जनरेटर",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "फ़ाइल विभाजक और जोड़क",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "वीडियो पलटें",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "फ़्लोर प्लान का माप",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "फ़्लोरिंग कैलकुलेटर",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "ओम का नियम कैलकुलेटर",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "वन रेप मैक्स कैलकुलेटर (1RM)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

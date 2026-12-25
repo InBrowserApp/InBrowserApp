@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Générateur de liste de fichiers",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Fractionner et réunir des fichiers",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Retourner une vidéo",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Mesure à l’échelle sur plan d’étage",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Calculateur de parquet, stratifié et vinyle",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Calculateur de la loi d’Ohm",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "Calculateur de charge maximale (1RM)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

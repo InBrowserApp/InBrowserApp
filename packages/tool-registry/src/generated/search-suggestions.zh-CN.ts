@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "文件列表生成器",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "文件分片与合并",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "视频翻转",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "平面图比例测量",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "地板用量计算器",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "欧姆定律计算器",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "1RM 计算器（单次最大重量）",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

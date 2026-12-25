@@ -44042,6 +44042,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "file-list-generator",
+    category: "document",
+    icon: "list-tree",
+    tags: [
+      "folder",
+      "directory",
+      "file list",
+      "filenames",
+      "paths",
+      "inventory",
+      "csv",
+      "excel",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ قائمة الملفات",
+        description:
+          "اعرض ملفات مجلد ومجلداته الفرعية. انسخ أسماء الملفات أو المسارات النسبية، أو احفظ قائمة نصية، أو صدّر الأحجام وتواريخ التعديل إلى CSV لاستخدامها في Excel.",
+      },
+      de: {
+        name: "Dateilisten-Generator",
+        description:
+          "Dateien in einem Ordner und seinen Unterordnern auflisten. Dateinamen oder relative Pfade kopieren, eine Textliste speichern oder Größen und Änderungsdaten als CSV für Excel exportieren.",
+      },
+      en: {
+        name: "File List Generator",
+        description:
+          "List files in a folder and its subfolders. Copy filenames or relative paths, save a text list, or export sizes and modification dates to CSV for Excel.",
+      },
+      es: {
+        name: "Generador de listas de archivos",
+        description:
+          "Lista los archivos de una carpeta y sus subcarpetas. Copia nombres o rutas relativas, guarda una lista de texto o exporta tamaños y fechas de modificación a CSV para Excel.",
+      },
+      fr: {
+        name: "Générateur de liste de fichiers",
+        description:
+          "Listez les fichiers d’un dossier et de ses sous-dossiers. Copiez les noms ou les chemins relatifs, enregistrez une liste texte ou exportez les tailles et dates de modification en CSV pour Excel.",
+      },
+      he: {
+        name: "מחולל רשימת קבצים",
+        description:
+          "יצירת רשימה של קבצים בתיקייה ובתיקיות המשנה שלה. אפשר להעתיק שמות קבצים או נתיבים יחסיים, לשמור רשימת טקסט או לייצא גדלים ותאריכי שינוי ל־CSV עבור Excel.",
+      },
+      hi: {
+        name: "फ़ाइल सूची जनरेटर",
+        description:
+          "किसी फ़ोल्डर और उसके सबफ़ोल्डर की फ़ाइलों की सूची बनाएँ। फ़ाइल नाम या सापेक्ष पाथ कॉपी करें, टेक्स्ट सूची सेव करें या आकार और संशोधन तारीखें Excel के लिए CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Pembuat Daftar File",
+        description:
+          "Buat daftar file dalam folder dan subfoldernya. Salin nama file atau jalur relatif, simpan daftar teks, atau ekspor ukuran dan tanggal perubahan ke CSV untuk Excel.",
+      },
+      it: {
+        name: "Generatore di elenchi di file",
+        description:
+          "Elenca i file in una cartella e nelle sue sottocartelle. Copia nomi o percorsi relativi, salva un elenco di testo oppure esporta dimensioni e date di modifica in CSV per Excel.",
+      },
+      ja: {
+        name: "ファイル一覧生成",
+        description:
+          "フォルダーとそのサブフォルダー内のファイルを一覧にします。ファイル名や相対パスをコピーし、テキストで保存したり、サイズと更新日時を Excel 用の CSV に出力したりできます。",
+      },
+      ko: {
+        name: "파일 목록 생성기",
+        description:
+          "폴더와 하위 폴더의 파일을 나열합니다. 파일 이름이나 상대 경로를 복사하고 텍스트 목록으로 저장하거나, 크기와 수정 날짜를 Excel용 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Penjana Senarai Fail",
+        description:
+          "Senaraikan fail dalam folder dan subfoldernya. Salin nama fail atau laluan relatif, simpan senarai teks, atau eksport saiz dan tarikh pengubahsuaian ke CSV untuk Excel.",
+      },
+      nl: {
+        name: "Bestandslijst maken",
+        description:
+          "Maak een lijst van bestanden in een map en de submappen. Kopieer bestandsnamen of relatieve paden, sla een tekstlijst op of exporteer groottes en wijzigingsdatums als CSV voor Excel.",
+      },
+      no: {
+        name: "Lag filliste",
+        description:
+          "List opp filer i en mappe og undermappene. Kopier filnavn eller relative filstier, lagre en tekstliste eller eksporter størrelser og endringsdatoer til CSV for Excel.",
+      },
+      pl: {
+        name: "Generator listy plików",
+        description:
+          "Utwórz listę plików w folderze i jego podfolderach. Skopiuj nazwy lub ścieżki względne, zapisz listę tekstową albo wyeksportuj rozmiary i daty modyfikacji do pliku CSV dla programu Excel.",
+      },
+      pt: {
+        name: "Gerador de lista de arquivos",
+        description:
+          "Liste os arquivos de uma pasta e suas subpastas. Copie nomes ou caminhos relativos, salve uma lista de texto ou exporte tamanhos e datas de modificação em CSV para o Excel.",
+      },
+      ru: {
+        name: "Генератор списка файлов",
+        description:
+          "Получите список файлов в папке и её подпапках. Скопируйте имена или относительные пути, сохраните текстовый список либо экспортируйте размеры и даты изменения в CSV для Excel.",
+      },
+      sv: {
+        name: "Skapa fillista",
+        description:
+          "Lista filer i en mapp och dess undermappar. Kopiera filnamn eller relativa sökvägar, spara en textlista eller exportera storlekar och ändringsdatum till CSV för Excel.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการไฟล์",
+        description:
+          "แสดงรายการไฟล์ในโฟลเดอร์และโฟลเดอร์ย่อย คัดลอกชื่อไฟล์หรือพาธสัมพัทธ์ บันทึกรายการข้อความ หรือส่งออกขนาดและวันที่แก้ไขเป็น CSV สำหรับ Excel",
+      },
+      tr: {
+        name: "Dosya Listesi Oluşturucu",
+        description:
+          "Bir klasördeki ve alt klasörlerindeki dosyaları listeleyin. Dosya adlarını veya göreli yolları kopyalayın, metin listesi kaydedin ya da boyutları ve değiştirilme tarihlerini Excel için CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình tạo danh sách tệp",
+        description:
+          "Liệt kê tệp trong thư mục và các thư mục con. Sao chép tên tệp hoặc đường dẫn tương đối, lưu danh sách văn bản, hoặc xuất kích thước và ngày sửa đổi sang CSV cho Excel.",
+      },
+      "zh-CN": {
+        name: "文件列表生成器",
+        description:
+          "列出文件夹及其子文件夹中的文件。复制文件名或相对路径、保存文本列表，或导出文件大小和修改日期为 CSV 供 Excel 使用。",
+      },
+      "zh-TW": {
+        name: "檔案清單產生器",
+        description:
+          "列出資料夾及其子資料夾中的檔案。複製檔名或相對路徑、儲存文字清單，或將大小和修改日期匯出為 CSV 供 Excel 使用。",
+      },
+    },
+    relatedTools: ["folder-compare", "batch-file-renamer", "csv-editor"],
+  },
+  {
     slug: "file-splitter-joiner",
     category: "developer",
     icon: "split",
@@ -45898,6 +46031,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "flip-video",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "flip video",
+      "mirror video",
+      "horizontal flip",
+      "vertical flip",
+      "video flipper",
+      "mirror MP4",
+      "selfie video",
+    ],
+    locales: {
+      ar: {
+        name: "قلب الفيديو",
+        description:
+          "اعكس الفيديو أفقيًا أو اقلبه عموديًا، وعاين النتيجة ونزّل MP4 مع الصوت في متصفحك.",
+      },
+      de: {
+        name: "Video spiegeln",
+        description:
+          "Spiegle ein Video horizontal oder vertikal. Sieh die Vorschau und lade ein MP4 mit Ton herunter, ohne die Aufnahme hochzuladen.",
+      },
+      en: {
+        name: "Flip Video",
+        description:
+          "Mirror a video horizontally or flip it vertically. Preview the change and download an MP4 with audio, all in your browser without uploading the recording.",
+      },
+      es: {
+        name: "Voltear vídeo",
+        description:
+          "Refleja un vídeo horizontalmente o inviértelo verticalmente. Previsualiza y descarga un MP4 con audio en el navegador sin subir la grabación.",
+      },
+      fr: {
+        name: "Retourner une vidéo",
+        description:
+          "Retournez une vidéo horizontalement ou verticalement. Prévisualisez et téléchargez un MP4 avec audio dans votre navigateur sans envoyer l’enregistrement.",
+      },
+      he: {
+        name: "היפוך וידאו",
+        description:
+          "שקפו סרטון אופקית או הפכו אותו אנכית, צפו בתוצאה והורידו MP4 עם שמע בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो पलटें",
+        description:
+          "वीडियो क्षैतिज या लंबवत पलटें, बदलाव देखें और ब्राउज़र में ऑडियो सहित MP4 डाउनलोड करें।",
+      },
+      id: {
+        name: "Balik Video",
+        description:
+          "Cerminkan video secara horizontal atau balik vertikal. Pratinjau perubahan dan unduh MP4 dengan audio di browser.",
+      },
+      it: {
+        name: "Riflettere video",
+        description:
+          "Rifletti un video orizzontalmente o verticalmente. Visualizza e scarica un MP4 con audio nel browser senza caricare la registrazione.",
+      },
+      ja: {
+        name: "動画を反転",
+        description:
+          "動画を左右反転または上下反転し、プレビューして音声付きMP4をダウンロード。アップロードせずブラウザー内で処理します。",
+      },
+      ko: {
+        name: "동영상 뒤집기",
+        description:
+          "동영상을 좌우 또는 상하로 뒤집고 미리 본 뒤 오디오가 포함된 MP4를 다운로드하세요. 업로드 없이 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Terbalikkan Video",
+        description:
+          "Cerminkan video secara mendatar atau terbalikkan secara menegak. Pratonton perubahan dan muat turun MP4 dengan audio dalam pelayar.",
+      },
+      nl: {
+        name: "Video spiegelen",
+        description:
+          "Spiegel een video horizontaal of verticaal. Bekijk de wijziging en download een MP4 met geluid zonder de opname te uploaden.",
+      },
+      no: {
+        name: "Speil video",
+        description:
+          "Speil en video horisontalt eller vertikalt. Forhåndsvis endringen og last ned en MP4 med lyd uten å laste opp opptaket.",
+      },
+      pl: {
+        name: "Odbicie lustrzane wideo",
+        description:
+          "Odbij film poziomo lub pionowo. Zobacz podgląd i pobierz MP4 z dźwiękiem bez przesyłania nagrania.",
+      },
+      pt: {
+        name: "Inverter vídeo",
+        description:
+          "Espelhe um vídeo horizontalmente ou inverta-o verticalmente. Veja a prévia e baixe um MP4 com áudio no navegador sem enviar a gravação.",
+      },
+      ru: {
+        name: "Отразить видео",
+        description:
+          "Отразите видео по горизонтали или вертикали. Посмотрите результат и скачайте MP4 со звуком без загрузки записи.",
+      },
+      sv: {
+        name: "Spegla video",
+        description:
+          "Spegla en video horisontellt eller vertikalt. Förhandsgranska ändringen och ladda ner MP4 med ljud utan att ladda upp inspelningen.",
+      },
+      th: {
+        name: "พลิกวิดีโอ",
+        description:
+          "พลิกวิดีโอแนวนอนแบบกระจกหรือแนวตั้ง ดูตัวอย่างและดาวน์โหลด MP4 พร้อมเสียงในเบราว์เซอร์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Video Çevir",
+        description:
+          "Videoyu yatay veya dikey çevirin. Kaydı yüklemeden tarayıcınızda önizleyin ve sesli MP4 indirin.",
+      },
+      vi: {
+        name: "Lật video",
+        description:
+          "Lật video theo chiều ngang như gương hoặc theo chiều dọc. Xem trước và tải MP4 có âm thanh ngay trong trình duyệt mà không tải video lên.",
+      },
+      "zh-CN": {
+        name: "视频翻转",
+        description:
+          "水平镜像或垂直翻转视频，预览效果并下载带音频的 MP4。全程在浏览器中进行，无需上传。",
+      },
+      "zh-TW": {
+        name: "影片翻轉",
+        description:
+          "水平鏡像或垂直翻轉影片，預覽效果並下載含音訊的 MP4。全程在瀏覽器中進行，無須上傳。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: [
+      "video-cropper",
+      "video-reverser",
+      "video-trimmer",
+      "video-compressor",
+    ],
+  },
+  {
     slug: "floor-plan-measurement",
     category: "3d-cad",
     secondaryCategories: ["pdf", "diagram"],
@@ -46030,6 +46301,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["cad-measurement", "dxf-viewer", "dwg-to-pdf-converter"],
+  },
+  {
+    slug: "flooring-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "flooring calculator",
+      "laminate",
+      "vinyl plank",
+      "hardwood",
+      "floor area",
+      "boxes",
+      "flooring cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كميات الباركيه والأرضيات",
+        description:
+          "احسب عدد كراتين الباركيه أو ألواح الفينيل أو الخشب التي تحتاجها. اجمع مساحات الغرف وأضف نسبة الهدر عند القص لمعرفة تكلفة شراء كراتين كاملة.",
+      },
+      de: {
+        name: "Bodenbelagsrechner",
+        description:
+          "Berechne, wie viele Pakete Laminat, Vinyl oder Parkett du für deine Räume brauchst. Berücksichtige den Verschnitt und ermittle die Kosten für ganze Pakete.",
+      },
+      en: {
+        name: "Flooring Calculator",
+        description:
+          "Calculate how many boxes of laminate, vinyl plank or wood flooring to buy. Combine room areas, allow for cutting waste and estimate the cost of whole boxes.",
+      },
+      es: {
+        name: "Calculadora de suelo laminado, vinílico y de madera",
+        description:
+          "Calcula cuántas cajas de suelo necesitas para una o varias habitaciones. Añade un margen para los recortes y estima el coste de las cajas completas.",
+      },
+      fr: {
+        name: "Calculateur de parquet, stratifié et vinyle",
+        description:
+          "Calculez le nombre de paquets à acheter pour une ou plusieurs pièces. Prévoyez une marge pour les découpes et estimez le coût des paquets entiers.",
+      },
+      he: {
+        name: "מחשבון כמות פרקט",
+        description:
+          "חשבו כמה חבילות של פרקט למינציה, ויניל או עץ צריך לקנות. חברו את שטחי החדרים, הוסיפו פחת לחיתוכים ובדקו כמה יעלו החבילות השלמות.",
+      },
+      hi: {
+        name: "फ़्लोरिंग कैलकुलेटर",
+        description:
+          "लैमिनेट, विनाइल प्लैंक या लकड़ी का फ़र्श बिछाने के लिए कितने बॉक्स खरीदें? सभी कमरों का क्षेत्रफल जोड़ें, कटाई की बर्बादी का हिसाब लगाएँ और पूरे बॉक्स की कीमत से सामग्री का खर्च जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Lantai",
+        description:
+          "Hitung berapa dus lantai laminasi, vinil, atau parket yang perlu dibeli. Jumlahkan luas ruangan, tambahkan cadangan untuk potongan, lalu perkirakan total biaya bahan untuk pembelian per dus.",
+      },
+      it: {
+        name: "Calcolatore per pavimenti",
+        description:
+          "Calcola quante confezioni di laminato, vinile o parquet acquistare per una o più stanze. Considera lo sfrido di posa e stima il costo delle confezioni intere.",
+      },
+      ja: {
+        name: "フローリングの必要箱数計算",
+        description:
+          "部屋ごとの寸法または床の総面積から、フローリングや塩ビタイルの必要箱数を計算します。1箱で張れる面積とカットロスを指定し、箱単位で購入した場合の材料費も見積もれます。",
+      },
+      ko: {
+        name: "마루 수량 계산기",
+        description:
+          "방마다 가로와 세로를 입력하거나 전체 바닥 면적을 입력하세요. 한 상자로 시공할 수 있는 면적과 재단 손실률을 반영해 마루나 데코타일을 몇 상자 사야 하는지, 자재비는 얼마인지 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Lantai",
+        description:
+          "Kira bilangan kotak lantai lamina, vinil atau kayu yang perlu dibeli. Jumlahkan keluasan bilik, ambil kira lebihan untuk potongan dan anggarkan kos bahan mengikut kotak.",
+      },
+      nl: {
+        name: "Vloercalculator",
+        description:
+          "Bereken hoeveel pakken laminaat, pvc of parket je nodig hebt. Combineer kamers, tel snijverlies mee en bereken de kosten van hele pakken.",
+      },
+      no: {
+        name: "Gulvkalkulator",
+        description:
+          "Regn ut hvor mange pakker laminatgulv, vinylgulv eller parkett du trenger. Legg sammen flere rom, ta høyde for kapp og beregn prisen for hele pakker.",
+      },
+      pl: {
+        name: "Kalkulator paneli podłogowych",
+        description:
+          "Oblicz, ile paczek paneli laminowanych, winylowych lub desek podłogowych kupić. Zsumuj powierzchnie pomieszczeń, dolicz zapas na docinki i sprawdź koszt pełnych paczek.",
+      },
+      pt: {
+        name: "Calculadora de piso laminado, vinílico e de madeira",
+        description:
+          "Calcule quantas caixas de piso comprar para um ou mais ambientes. Inclua uma margem para perdas nos recortes e estime o custo das caixas inteiras.",
+      },
+      ru: {
+        name: "Калькулятор ламината и паркета",
+        description:
+          "Рассчитайте, сколько упаковок ламината, виниловых планок или паркетной доски купить. Сложите площади комнат, учтите запас на подрезку и узнайте стоимость целых упаковок.",
+      },
+      sv: {
+        name: "Golvkalkylator",
+        description:
+          "Räkna ut hur många paket laminatgolv, vinylgolv eller parkett du behöver. Lägg ihop flera rum, räkna med spill och se vad hela paket kostar.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนกล่องวัสดุปูพื้น",
+        description:
+          "คำนวณว่าต้องซื้อพื้นลามิเนต พื้นไวนิล หรือพื้นไม้กี่กล่องจากพื้นที่รวมของแต่ละห้อง เผื่อเศษจากการตัดและประเมินค่าวัสดุตามจำนวนเต็มกล่อง",
+      },
+      tr: {
+        name: "Parke Hesaplama",
+        description:
+          "Laminat, vinil veya ahşap parke için kaç paket gerektiğini hesaplayın. Oda alanlarını toplayın, fire payını ekleyin ve tam paketlerin toplam maliyetini görün.",
+      },
+      vi: {
+        name: "Tính số hộp ván sàn",
+        description:
+          "Tính số hộp sàn gỗ công nghiệp, sàn nhựa hoặc sàn gỗ tự nhiên cần mua. Cộng diện tích các phòng, tính hao hụt khi cắt và ước tính tiền vật liệu theo hộp nguyên.",
+      },
+      "zh-CN": {
+        name: "地板用量计算器",
+        description:
+          "输入各房间的尺寸或总面积，根据每箱铺装面积和裁切损耗，算出强化地板、PVC 地板或实木地板需要买多少箱，并估算整箱购买的材料费。",
+      },
+      "zh-TW": {
+        name: "地板用量計算機",
+        description:
+          "輸入各房間的長寬或總面積，依每箱可鋪面積和裁切耗損率，計算超耐磨木地板、塑膠地板或實木地板的購買箱數與材料費。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "floor-plan-measurement",
+      "area-calculator",
+      "tile-layout-planner",
+      "paint-calculator",
+    ],
   },
   {
     slug: "floppy-disk-image-viewer",
@@ -93660,6 +94070,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "dc-circuit-lab",
       "electricity-cost-calculator",
       "rc-rlc-bode-plot",
+    ],
+  },
+  {
+    slug: "one-rep-max-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "one rep max calculator",
+      "1RM",
+      "estimated 1RM",
+      "Epley formula",
+      "bench press",
+      "squat",
+      "deadlift",
+      "strength training",
+      "lifting percentages",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أقصى وزن لتكرار واحد (1RM)",
+        description:
+          "قدّر أقصى وزن لتكرار واحد من الوزن وعدد التكرارات في مجموعة واحدة. اعرض أوزان التدريب من 50% إلى 95% من 1RM بالكيلوغرام أو الرطل.",
+      },
+      de: {
+        name: "1RM-Rechner (Maximalkraft)",
+        description:
+          "Schätze dein Einermaximum anhand von Gewicht und Wiederholungen eines Satzes. Sieh Trainingsgewichte von 50 % bis 95 % deines 1RM in kg oder lb.",
+      },
+      en: {
+        name: "One Rep Max Calculator (1RM)",
+        description:
+          "Estimate your one-rep max from the weight and reps of a single set. See training weights from 50% to 95% of your 1RM in kg or lb.",
+      },
+      es: {
+        name: "Calculadora de repetición máxima (1RM)",
+        description:
+          "Estima tu repetición máxima a partir del peso y las repeticiones de una serie. Consulta cargas de entrenamiento del 50 % al 95 % de tu 1RM en kg o lb.",
+      },
+      fr: {
+        name: "Calculateur de charge maximale (1RM)",
+        description:
+          "Estimez votre charge maximale à partir du poids et des répétitions d’une série. Consultez les charges d’entraînement de 50 % à 95 % de votre 1RM en kg ou en lb.",
+      },
+      he: {
+        name: "מחשבון משקל מרבי לחזרה אחת (1RM)",
+        description:
+          "העריכו את המשקל המרבי לחזרה אחת לפי המשקל ומספר החזרות בסט אחד. הציגו משקלי אימון מ־50% עד 95% מה־1RM בק״ג או בליברות.",
+      },
+      hi: {
+        name: "वन रेप मैक्स कैलकुलेटर (1RM)",
+        description:
+          "एक सेट के वजन और रेप्स से अपना एक बार में उठाया जा सकने वाला अधिकतम वजन अनुमानित करें। 1RM के 50% से 95% तक के ट्रेनिंग वजन kg या lb में देखें।",
+      },
+      id: {
+        name: "Kalkulator 1RM",
+        description:
+          "Perkirakan beban maksimal satu repetisi dari beban dan jumlah repetisi satu set. Lihat beban latihan dari 50% hingga 95% dari 1RM dalam kg atau lb.",
+      },
+      it: {
+        name: "Calcolatore del massimale (1RM)",
+        description:
+          "Stima il tuo massimale usando peso e ripetizioni di una serie. Consulta i carichi di allenamento dal 50% al 95% del tuo 1RM in kg o lb.",
+      },
+      ja: {
+        name: "1RM計算機（最大挙上重量）",
+        description:
+          "1セットの重量と回数から1RMを推定。1RMの50%〜95%にあたるトレーニング重量をkgまたはlbで確認できます。",
+      },
+      ko: {
+        name: "1RM 계산기 (1회 최대 중량)",
+        description:
+          "한 세트의 중량과 반복 횟수로 1RM을 추정합니다. 1RM의 50%부터 95%까지 훈련 중량을 kg 또는 lb로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator 1RM",
+        description:
+          "Anggarkan beban maksimum satu ulangan berdasarkan beban dan bilangan ulangan dalam satu set. Lihat beban latihan daripada 50% hingga 95% 1RM dalam kg atau lb.",
+      },
+      nl: {
+        name: "1RM-calculator (maximaal gewicht)",
+        description:
+          "Schat je maximale gewicht op basis van het gewicht en het aantal herhalingen in één set. Bekijk trainingsgewichten van 50% tot 95% van je 1RM in kg of lb.",
+      },
+      no: {
+        name: "1RM-kalkulator",
+        description:
+          "Beregn et estimat av ditt repetisjonsmaksimum ut fra vekten og antall repetisjoner i ett sett. Se treningsvekter fra 50 % til 95 % av 1RM i kg eller lb.",
+      },
+      pl: {
+        name: "Kalkulator ciężaru maksymalnego (1RM)",
+        description:
+          "Oszacuj ciężar maksymalny na jedno powtórzenie na podstawie ciężaru i liczby powtórzeń w jednej serii. Zobacz ciężary treningowe od 50% do 95% 1RM w kg lub lb.",
+      },
+      pt: {
+        name: "Calculadora de repetição máxima (1RM)",
+        description:
+          "Estime sua repetição máxima a partir do peso e das repetições de uma série. Veja cargas de treino de 50% a 95% do seu 1RM em kg ou lb.",
+      },
+      ru: {
+        name: "Калькулятор разового максимума (1ПМ)",
+        description:
+          "Оцените разовый максимум по весу и числу повторений в одном подходе. Посмотрите тренировочные веса от 50% до 95% от 1ПМ в кг или фунтах.",
+      },
+      sv: {
+        name: "1RM-kalkylator",
+        description:
+          "Uppskatta ditt repetitionsmaximum utifrån vikten och antalet repetitioner i ett set. Se träningsvikter från 50 % till 95 % av ditt 1RM i kg eller lb.",
+      },
+      th: {
+        name: "เครื่องคำนวณ 1RM",
+        description:
+          "ประมาณน้ำหนักสูงสุดที่ยกได้หนึ่งครั้งจากน้ำหนักและจำนวนครั้งในหนึ่งเซ็ต ดูน้ำหนักฝึกตั้งแต่ 50% ถึง 95% ของ 1RM ในหน่วย kg หรือ lb",
+      },
+      tr: {
+        name: "Tek Tekrar Maksimum Hesaplayıcı (1RM)",
+        description:
+          "Tek bir sette kaldırdığınız ağırlık ve tekrar sayısıyla tek tekrar maksimumunuzu tahmin edin. 1RM değerinizin %50–%95 aralığındaki antrenman ağırlıklarını kg veya lb cinsinden görün.",
+      },
+      vi: {
+        name: "Công cụ tính 1RM",
+        description:
+          "Ước tính mức tạ tối đa cho một lần nâng từ mức tạ và số lần lặp của một hiệp. Xem mức tạ tập luyện từ 50% đến 95% của 1RM theo kg hoặc lb.",
+      },
+      "zh-CN": {
+        name: "1RM 计算器（单次最大重量）",
+        description:
+          "根据一组训练的重量和次数估算单次最大重量。查看 1RM 的 50% 至 95% 对应的训练重量，支持公斤或磅。",
+      },
+      "zh-TW": {
+        name: "1RM 計算器（單次最大重量）",
+        description:
+          "根據一組訓練的重量和次數估算單次最大重量。查看 1RM 的 50% 至 95% 對應的訓練重量，支援公斤或磅。",
+      },
+    },
+    relatedTools: [
+      "interval-timer",
+      "unit-converter",
+      "heart-rate-zone-calculator",
     ],
   },
   {
@@ -192358,6 +192907,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "md5-hash-text-or-file",
     ],
   },
+  "file-list-generator": {
+    slug: "file-list-generator",
+    category: "document",
+    icon: "list-tree",
+    tags: [
+      "folder",
+      "directory",
+      "file list",
+      "filenames",
+      "paths",
+      "inventory",
+      "csv",
+      "excel",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ قائمة الملفات",
+        description:
+          "اعرض ملفات مجلد ومجلداته الفرعية. انسخ أسماء الملفات أو المسارات النسبية، أو احفظ قائمة نصية، أو صدّر الأحجام وتواريخ التعديل إلى CSV لاستخدامها في Excel.",
+      },
+      de: {
+        name: "Dateilisten-Generator",
+        description:
+          "Dateien in einem Ordner und seinen Unterordnern auflisten. Dateinamen oder relative Pfade kopieren, eine Textliste speichern oder Größen und Änderungsdaten als CSV für Excel exportieren.",
+      },
+      en: {
+        name: "File List Generator",
+        description:
+          "List files in a folder and its subfolders. Copy filenames or relative paths, save a text list, or export sizes and modification dates to CSV for Excel.",
+      },
+      es: {
+        name: "Generador de listas de archivos",
+        description:
+          "Lista los archivos de una carpeta y sus subcarpetas. Copia nombres o rutas relativas, guarda una lista de texto o exporta tamaños y fechas de modificación a CSV para Excel.",
+      },
+      fr: {
+        name: "Générateur de liste de fichiers",
+        description:
+          "Listez les fichiers d’un dossier et de ses sous-dossiers. Copiez les noms ou les chemins relatifs, enregistrez une liste texte ou exportez les tailles et dates de modification en CSV pour Excel.",
+      },
+      he: {
+        name: "מחולל רשימת קבצים",
+        description:
+          "יצירת רשימה של קבצים בתיקייה ובתיקיות המשנה שלה. אפשר להעתיק שמות קבצים או נתיבים יחסיים, לשמור רשימת טקסט או לייצא גדלים ותאריכי שינוי ל־CSV עבור Excel.",
+      },
+      hi: {
+        name: "फ़ाइल सूची जनरेटर",
+        description:
+          "किसी फ़ोल्डर और उसके सबफ़ोल्डर की फ़ाइलों की सूची बनाएँ। फ़ाइल नाम या सापेक्ष पाथ कॉपी करें, टेक्स्ट सूची सेव करें या आकार और संशोधन तारीखें Excel के लिए CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Pembuat Daftar File",
+        description:
+          "Buat daftar file dalam folder dan subfoldernya. Salin nama file atau jalur relatif, simpan daftar teks, atau ekspor ukuran dan tanggal perubahan ke CSV untuk Excel.",
+      },
+      it: {
+        name: "Generatore di elenchi di file",
+        description:
+          "Elenca i file in una cartella e nelle sue sottocartelle. Copia nomi o percorsi relativi, salva un elenco di testo oppure esporta dimensioni e date di modifica in CSV per Excel.",
+      },
+      ja: {
+        name: "ファイル一覧生成",
+        description:
+          "フォルダーとそのサブフォルダー内のファイルを一覧にします。ファイル名や相対パスをコピーし、テキストで保存したり、サイズと更新日時を Excel 用の CSV に出力したりできます。",
+      },
+      ko: {
+        name: "파일 목록 생성기",
+        description:
+          "폴더와 하위 폴더의 파일을 나열합니다. 파일 이름이나 상대 경로를 복사하고 텍스트 목록으로 저장하거나, 크기와 수정 날짜를 Excel용 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Penjana Senarai Fail",
+        description:
+          "Senaraikan fail dalam folder dan subfoldernya. Salin nama fail atau laluan relatif, simpan senarai teks, atau eksport saiz dan tarikh pengubahsuaian ke CSV untuk Excel.",
+      },
+      nl: {
+        name: "Bestandslijst maken",
+        description:
+          "Maak een lijst van bestanden in een map en de submappen. Kopieer bestandsnamen of relatieve paden, sla een tekstlijst op of exporteer groottes en wijzigingsdatums als CSV voor Excel.",
+      },
+      no: {
+        name: "Lag filliste",
+        description:
+          "List opp filer i en mappe og undermappene. Kopier filnavn eller relative filstier, lagre en tekstliste eller eksporter størrelser og endringsdatoer til CSV for Excel.",
+      },
+      pl: {
+        name: "Generator listy plików",
+        description:
+          "Utwórz listę plików w folderze i jego podfolderach. Skopiuj nazwy lub ścieżki względne, zapisz listę tekstową albo wyeksportuj rozmiary i daty modyfikacji do pliku CSV dla programu Excel.",
+      },
+      pt: {
+        name: "Gerador de lista de arquivos",
+        description:
+          "Liste os arquivos de uma pasta e suas subpastas. Copie nomes ou caminhos relativos, salve uma lista de texto ou exporte tamanhos e datas de modificação em CSV para o Excel.",
+      },
+      ru: {
+        name: "Генератор списка файлов",
+        description:
+          "Получите список файлов в папке и её подпапках. Скопируйте имена или относительные пути, сохраните текстовый список либо экспортируйте размеры и даты изменения в CSV для Excel.",
+      },
+      sv: {
+        name: "Skapa fillista",
+        description:
+          "Lista filer i en mapp och dess undermappar. Kopiera filnamn eller relativa sökvägar, spara en textlista eller exportera storlekar och ändringsdatum till CSV för Excel.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการไฟล์",
+        description:
+          "แสดงรายการไฟล์ในโฟลเดอร์และโฟลเดอร์ย่อย คัดลอกชื่อไฟล์หรือพาธสัมพัทธ์ บันทึกรายการข้อความ หรือส่งออกขนาดและวันที่แก้ไขเป็น CSV สำหรับ Excel",
+      },
+      tr: {
+        name: "Dosya Listesi Oluşturucu",
+        description:
+          "Bir klasördeki ve alt klasörlerindeki dosyaları listeleyin. Dosya adlarını veya göreli yolları kopyalayın, metin listesi kaydedin ya da boyutları ve değiştirilme tarihlerini Excel için CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình tạo danh sách tệp",
+        description:
+          "Liệt kê tệp trong thư mục và các thư mục con. Sao chép tên tệp hoặc đường dẫn tương đối, lưu danh sách văn bản, hoặc xuất kích thước và ngày sửa đổi sang CSV cho Excel.",
+      },
+      "zh-CN": {
+        name: "文件列表生成器",
+        description:
+          "列出文件夹及其子文件夹中的文件。复制文件名或相对路径、保存文本列表，或导出文件大小和修改日期为 CSV 供 Excel 使用。",
+      },
+      "zh-TW": {
+        name: "檔案清單產生器",
+        description:
+          "列出資料夾及其子資料夾中的檔案。複製檔名或相對路徑、儲存文字清單，或將大小和修改日期匯出為 CSV 供 Excel 使用。",
+      },
+    },
+    relatedTools: ["folder-compare", "batch-file-renamer", "csv-editor"],
+  },
   "file-splitter-joiner": {
     slug: "file-splitter-joiner",
     category: "developer",
@@ -194214,6 +194896,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "probability-distribution-calculator",
     ],
   },
+  "flip-video": {
+    slug: "flip-video",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "flip video",
+      "mirror video",
+      "horizontal flip",
+      "vertical flip",
+      "video flipper",
+      "mirror MP4",
+      "selfie video",
+    ],
+    locales: {
+      ar: {
+        name: "قلب الفيديو",
+        description:
+          "اعكس الفيديو أفقيًا أو اقلبه عموديًا، وعاين النتيجة ونزّل MP4 مع الصوت في متصفحك.",
+      },
+      de: {
+        name: "Video spiegeln",
+        description:
+          "Spiegle ein Video horizontal oder vertikal. Sieh die Vorschau und lade ein MP4 mit Ton herunter, ohne die Aufnahme hochzuladen.",
+      },
+      en: {
+        name: "Flip Video",
+        description:
+          "Mirror a video horizontally or flip it vertically. Preview the change and download an MP4 with audio, all in your browser without uploading the recording.",
+      },
+      es: {
+        name: "Voltear vídeo",
+        description:
+          "Refleja un vídeo horizontalmente o inviértelo verticalmente. Previsualiza y descarga un MP4 con audio en el navegador sin subir la grabación.",
+      },
+      fr: {
+        name: "Retourner une vidéo",
+        description:
+          "Retournez une vidéo horizontalement ou verticalement. Prévisualisez et téléchargez un MP4 avec audio dans votre navigateur sans envoyer l’enregistrement.",
+      },
+      he: {
+        name: "היפוך וידאו",
+        description:
+          "שקפו סרטון אופקית או הפכו אותו אנכית, צפו בתוצאה והורידו MP4 עם שמע בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो पलटें",
+        description:
+          "वीडियो क्षैतिज या लंबवत पलटें, बदलाव देखें और ब्राउज़र में ऑडियो सहित MP4 डाउनलोड करें।",
+      },
+      id: {
+        name: "Balik Video",
+        description:
+          "Cerminkan video secara horizontal atau balik vertikal. Pratinjau perubahan dan unduh MP4 dengan audio di browser.",
+      },
+      it: {
+        name: "Riflettere video",
+        description:
+          "Rifletti un video orizzontalmente o verticalmente. Visualizza e scarica un MP4 con audio nel browser senza caricare la registrazione.",
+      },
+      ja: {
+        name: "動画を反転",
+        description:
+          "動画を左右反転または上下反転し、プレビューして音声付きMP4をダウンロード。アップロードせずブラウザー内で処理します。",
+      },
+      ko: {
+        name: "동영상 뒤집기",
+        description:
+          "동영상을 좌우 또는 상하로 뒤집고 미리 본 뒤 오디오가 포함된 MP4를 다운로드하세요. 업로드 없이 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Terbalikkan Video",
+        description:
+          "Cerminkan video secara mendatar atau terbalikkan secara menegak. Pratonton perubahan dan muat turun MP4 dengan audio dalam pelayar.",
+      },
+      nl: {
+        name: "Video spiegelen",
+        description:
+          "Spiegel een video horizontaal of verticaal. Bekijk de wijziging en download een MP4 met geluid zonder de opname te uploaden.",
+      },
+      no: {
+        name: "Speil video",
+        description:
+          "Speil en video horisontalt eller vertikalt. Forhåndsvis endringen og last ned en MP4 med lyd uten å laste opp opptaket.",
+      },
+      pl: {
+        name: "Odbicie lustrzane wideo",
+        description:
+          "Odbij film poziomo lub pionowo. Zobacz podgląd i pobierz MP4 z dźwiękiem bez przesyłania nagrania.",
+      },
+      pt: {
+        name: "Inverter vídeo",
+        description:
+          "Espelhe um vídeo horizontalmente ou inverta-o verticalmente. Veja a prévia e baixe um MP4 com áudio no navegador sem enviar a gravação.",
+      },
+      ru: {
+        name: "Отразить видео",
+        description:
+          "Отразите видео по горизонтали или вертикали. Посмотрите результат и скачайте MP4 со звуком без загрузки записи.",
+      },
+      sv: {
+        name: "Spegla video",
+        description:
+          "Spegla en video horisontellt eller vertikalt. Förhandsgranska ändringen och ladda ner MP4 med ljud utan att ladda upp inspelningen.",
+      },
+      th: {
+        name: "พลิกวิดีโอ",
+        description:
+          "พลิกวิดีโอแนวนอนแบบกระจกหรือแนวตั้ง ดูตัวอย่างและดาวน์โหลด MP4 พร้อมเสียงในเบราว์เซอร์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Video Çevir",
+        description:
+          "Videoyu yatay veya dikey çevirin. Kaydı yüklemeden tarayıcınızda önizleyin ve sesli MP4 indirin.",
+      },
+      vi: {
+        name: "Lật video",
+        description:
+          "Lật video theo chiều ngang như gương hoặc theo chiều dọc. Xem trước và tải MP4 có âm thanh ngay trong trình duyệt mà không tải video lên.",
+      },
+      "zh-CN": {
+        name: "视频翻转",
+        description:
+          "水平镜像或垂直翻转视频，预览效果并下载带音频的 MP4。全程在浏览器中进行，无需上传。",
+      },
+      "zh-TW": {
+        name: "影片翻轉",
+        description:
+          "水平鏡像或垂直翻轉影片，預覽效果並下載含音訊的 MP4。全程在瀏覽器中進行，無須上傳。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: [
+      "video-cropper",
+      "video-reverser",
+      "video-trimmer",
+      "video-compressor",
+    ],
+  },
   "floor-plan-measurement": {
     slug: "floor-plan-measurement",
     category: "3d-cad",
@@ -194347,6 +195167,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["cad-measurement", "dxf-viewer", "dwg-to-pdf-converter"],
+  },
+  "flooring-calculator": {
+    slug: "flooring-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "flooring calculator",
+      "laminate",
+      "vinyl plank",
+      "hardwood",
+      "floor area",
+      "boxes",
+      "flooring cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كميات الباركيه والأرضيات",
+        description:
+          "احسب عدد كراتين الباركيه أو ألواح الفينيل أو الخشب التي تحتاجها. اجمع مساحات الغرف وأضف نسبة الهدر عند القص لمعرفة تكلفة شراء كراتين كاملة.",
+      },
+      de: {
+        name: "Bodenbelagsrechner",
+        description:
+          "Berechne, wie viele Pakete Laminat, Vinyl oder Parkett du für deine Räume brauchst. Berücksichtige den Verschnitt und ermittle die Kosten für ganze Pakete.",
+      },
+      en: {
+        name: "Flooring Calculator",
+        description:
+          "Calculate how many boxes of laminate, vinyl plank or wood flooring to buy. Combine room areas, allow for cutting waste and estimate the cost of whole boxes.",
+      },
+      es: {
+        name: "Calculadora de suelo laminado, vinílico y de madera",
+        description:
+          "Calcula cuántas cajas de suelo necesitas para una o varias habitaciones. Añade un margen para los recortes y estima el coste de las cajas completas.",
+      },
+      fr: {
+        name: "Calculateur de parquet, stratifié et vinyle",
+        description:
+          "Calculez le nombre de paquets à acheter pour une ou plusieurs pièces. Prévoyez une marge pour les découpes et estimez le coût des paquets entiers.",
+      },
+      he: {
+        name: "מחשבון כמות פרקט",
+        description:
+          "חשבו כמה חבילות של פרקט למינציה, ויניל או עץ צריך לקנות. חברו את שטחי החדרים, הוסיפו פחת לחיתוכים ובדקו כמה יעלו החבילות השלמות.",
+      },
+      hi: {
+        name: "फ़्लोरिंग कैलकुलेटर",
+        description:
+          "लैमिनेट, विनाइल प्लैंक या लकड़ी का फ़र्श बिछाने के लिए कितने बॉक्स खरीदें? सभी कमरों का क्षेत्रफल जोड़ें, कटाई की बर्बादी का हिसाब लगाएँ और पूरे बॉक्स की कीमत से सामग्री का खर्च जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Lantai",
+        description:
+          "Hitung berapa dus lantai laminasi, vinil, atau parket yang perlu dibeli. Jumlahkan luas ruangan, tambahkan cadangan untuk potongan, lalu perkirakan total biaya bahan untuk pembelian per dus.",
+      },
+      it: {
+        name: "Calcolatore per pavimenti",
+        description:
+          "Calcola quante confezioni di laminato, vinile o parquet acquistare per una o più stanze. Considera lo sfrido di posa e stima il costo delle confezioni intere.",
+      },
+      ja: {
+        name: "フローリングの必要箱数計算",
+        description:
+          "部屋ごとの寸法または床の総面積から、フローリングや塩ビタイルの必要箱数を計算します。1箱で張れる面積とカットロスを指定し、箱単位で購入した場合の材料費も見積もれます。",
+      },
+      ko: {
+        name: "마루 수량 계산기",
+        description:
+          "방마다 가로와 세로를 입력하거나 전체 바닥 면적을 입력하세요. 한 상자로 시공할 수 있는 면적과 재단 손실률을 반영해 마루나 데코타일을 몇 상자 사야 하는지, 자재비는 얼마인지 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Lantai",
+        description:
+          "Kira bilangan kotak lantai lamina, vinil atau kayu yang perlu dibeli. Jumlahkan keluasan bilik, ambil kira lebihan untuk potongan dan anggarkan kos bahan mengikut kotak.",
+      },
+      nl: {
+        name: "Vloercalculator",
+        description:
+          "Bereken hoeveel pakken laminaat, pvc of parket je nodig hebt. Combineer kamers, tel snijverlies mee en bereken de kosten van hele pakken.",
+      },
+      no: {
+        name: "Gulvkalkulator",
+        description:
+          "Regn ut hvor mange pakker laminatgulv, vinylgulv eller parkett du trenger. Legg sammen flere rom, ta høyde for kapp og beregn prisen for hele pakker.",
+      },
+      pl: {
+        name: "Kalkulator paneli podłogowych",
+        description:
+          "Oblicz, ile paczek paneli laminowanych, winylowych lub desek podłogowych kupić. Zsumuj powierzchnie pomieszczeń, dolicz zapas na docinki i sprawdź koszt pełnych paczek.",
+      },
+      pt: {
+        name: "Calculadora de piso laminado, vinílico e de madeira",
+        description:
+          "Calcule quantas caixas de piso comprar para um ou mais ambientes. Inclua uma margem para perdas nos recortes e estime o custo das caixas inteiras.",
+      },
+      ru: {
+        name: "Калькулятор ламината и паркета",
+        description:
+          "Рассчитайте, сколько упаковок ламината, виниловых планок или паркетной доски купить. Сложите площади комнат, учтите запас на подрезку и узнайте стоимость целых упаковок.",
+      },
+      sv: {
+        name: "Golvkalkylator",
+        description:
+          "Räkna ut hur många paket laminatgolv, vinylgolv eller parkett du behöver. Lägg ihop flera rum, räkna med spill och se vad hela paket kostar.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนกล่องวัสดุปูพื้น",
+        description:
+          "คำนวณว่าต้องซื้อพื้นลามิเนต พื้นไวนิล หรือพื้นไม้กี่กล่องจากพื้นที่รวมของแต่ละห้อง เผื่อเศษจากการตัดและประเมินค่าวัสดุตามจำนวนเต็มกล่อง",
+      },
+      tr: {
+        name: "Parke Hesaplama",
+        description:
+          "Laminat, vinil veya ahşap parke için kaç paket gerektiğini hesaplayın. Oda alanlarını toplayın, fire payını ekleyin ve tam paketlerin toplam maliyetini görün.",
+      },
+      vi: {
+        name: "Tính số hộp ván sàn",
+        description:
+          "Tính số hộp sàn gỗ công nghiệp, sàn nhựa hoặc sàn gỗ tự nhiên cần mua. Cộng diện tích các phòng, tính hao hụt khi cắt và ước tính tiền vật liệu theo hộp nguyên.",
+      },
+      "zh-CN": {
+        name: "地板用量计算器",
+        description:
+          "输入各房间的尺寸或总面积，根据每箱铺装面积和裁切损耗，算出强化地板、PVC 地板或实木地板需要买多少箱，并估算整箱购买的材料费。",
+      },
+      "zh-TW": {
+        name: "地板用量計算機",
+        description:
+          "輸入各房間的長寬或總面積，依每箱可鋪面積和裁切耗損率，計算超耐磨木地板、塑膠地板或實木地板的購買箱數與材料費。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "floor-plan-measurement",
+      "area-calculator",
+      "tile-layout-planner",
+      "paint-calculator",
+    ],
   },
   "floppy-disk-image-viewer": {
     slug: "floppy-disk-image-viewer",
@@ -241977,6 +242936,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "dc-circuit-lab",
       "electricity-cost-calculator",
       "rc-rlc-bode-plot",
+    ],
+  },
+  "one-rep-max-calculator": {
+    slug: "one-rep-max-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "one rep max calculator",
+      "1RM",
+      "estimated 1RM",
+      "Epley formula",
+      "bench press",
+      "squat",
+      "deadlift",
+      "strength training",
+      "lifting percentages",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أقصى وزن لتكرار واحد (1RM)",
+        description:
+          "قدّر أقصى وزن لتكرار واحد من الوزن وعدد التكرارات في مجموعة واحدة. اعرض أوزان التدريب من 50% إلى 95% من 1RM بالكيلوغرام أو الرطل.",
+      },
+      de: {
+        name: "1RM-Rechner (Maximalkraft)",
+        description:
+          "Schätze dein Einermaximum anhand von Gewicht und Wiederholungen eines Satzes. Sieh Trainingsgewichte von 50 % bis 95 % deines 1RM in kg oder lb.",
+      },
+      en: {
+        name: "One Rep Max Calculator (1RM)",
+        description:
+          "Estimate your one-rep max from the weight and reps of a single set. See training weights from 50% to 95% of your 1RM in kg or lb.",
+      },
+      es: {
+        name: "Calculadora de repetición máxima (1RM)",
+        description:
+          "Estima tu repetición máxima a partir del peso y las repeticiones de una serie. Consulta cargas de entrenamiento del 50 % al 95 % de tu 1RM en kg o lb.",
+      },
+      fr: {
+        name: "Calculateur de charge maximale (1RM)",
+        description:
+          "Estimez votre charge maximale à partir du poids et des répétitions d’une série. Consultez les charges d’entraînement de 50 % à 95 % de votre 1RM en kg ou en lb.",
+      },
+      he: {
+        name: "מחשבון משקל מרבי לחזרה אחת (1RM)",
+        description:
+          "העריכו את המשקל המרבי לחזרה אחת לפי המשקל ומספר החזרות בסט אחד. הציגו משקלי אימון מ־50% עד 95% מה־1RM בק״ג או בליברות.",
+      },
+      hi: {
+        name: "वन रेप मैक्स कैलकुलेटर (1RM)",
+        description:
+          "एक सेट के वजन और रेप्स से अपना एक बार में उठाया जा सकने वाला अधिकतम वजन अनुमानित करें। 1RM के 50% से 95% तक के ट्रेनिंग वजन kg या lb में देखें।",
+      },
+      id: {
+        name: "Kalkulator 1RM",
+        description:
+          "Perkirakan beban maksimal satu repetisi dari beban dan jumlah repetisi satu set. Lihat beban latihan dari 50% hingga 95% dari 1RM dalam kg atau lb.",
+      },
+      it: {
+        name: "Calcolatore del massimale (1RM)",
+        description:
+          "Stima il tuo massimale usando peso e ripetizioni di una serie. Consulta i carichi di allenamento dal 50% al 95% del tuo 1RM in kg o lb.",
+      },
+      ja: {
+        name: "1RM計算機（最大挙上重量）",
+        description:
+          "1セットの重量と回数から1RMを推定。1RMの50%〜95%にあたるトレーニング重量をkgまたはlbで確認できます。",
+      },
+      ko: {
+        name: "1RM 계산기 (1회 최대 중량)",
+        description:
+          "한 세트의 중량과 반복 횟수로 1RM을 추정합니다. 1RM의 50%부터 95%까지 훈련 중량을 kg 또는 lb로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator 1RM",
+        description:
+          "Anggarkan beban maksimum satu ulangan berdasarkan beban dan bilangan ulangan dalam satu set. Lihat beban latihan daripada 50% hingga 95% 1RM dalam kg atau lb.",
+      },
+      nl: {
+        name: "1RM-calculator (maximaal gewicht)",
+        description:
+          "Schat je maximale gewicht op basis van het gewicht en het aantal herhalingen in één set. Bekijk trainingsgewichten van 50% tot 95% van je 1RM in kg of lb.",
+      },
+      no: {
+        name: "1RM-kalkulator",
+        description:
+          "Beregn et estimat av ditt repetisjonsmaksimum ut fra vekten og antall repetisjoner i ett sett. Se treningsvekter fra 50 % til 95 % av 1RM i kg eller lb.",
+      },
+      pl: {
+        name: "Kalkulator ciężaru maksymalnego (1RM)",
+        description:
+          "Oszacuj ciężar maksymalny na jedno powtórzenie na podstawie ciężaru i liczby powtórzeń w jednej serii. Zobacz ciężary treningowe od 50% do 95% 1RM w kg lub lb.",
+      },
+      pt: {
+        name: "Calculadora de repetição máxima (1RM)",
+        description:
+          "Estime sua repetição máxima a partir do peso e das repetições de uma série. Veja cargas de treino de 50% a 95% do seu 1RM em kg ou lb.",
+      },
+      ru: {
+        name: "Калькулятор разового максимума (1ПМ)",
+        description:
+          "Оцените разовый максимум по весу и числу повторений в одном подходе. Посмотрите тренировочные веса от 50% до 95% от 1ПМ в кг или фунтах.",
+      },
+      sv: {
+        name: "1RM-kalkylator",
+        description:
+          "Uppskatta ditt repetitionsmaximum utifrån vikten och antalet repetitioner i ett set. Se träningsvikter från 50 % till 95 % av ditt 1RM i kg eller lb.",
+      },
+      th: {
+        name: "เครื่องคำนวณ 1RM",
+        description:
+          "ประมาณน้ำหนักสูงสุดที่ยกได้หนึ่งครั้งจากน้ำหนักและจำนวนครั้งในหนึ่งเซ็ต ดูน้ำหนักฝึกตั้งแต่ 50% ถึง 95% ของ 1RM ในหน่วย kg หรือ lb",
+      },
+      tr: {
+        name: "Tek Tekrar Maksimum Hesaplayıcı (1RM)",
+        description:
+          "Tek bir sette kaldırdığınız ağırlık ve tekrar sayısıyla tek tekrar maksimumunuzu tahmin edin. 1RM değerinizin %50–%95 aralığındaki antrenman ağırlıklarını kg veya lb cinsinden görün.",
+      },
+      vi: {
+        name: "Công cụ tính 1RM",
+        description:
+          "Ước tính mức tạ tối đa cho một lần nâng từ mức tạ và số lần lặp của một hiệp. Xem mức tạ tập luyện từ 50% đến 95% của 1RM theo kg hoặc lb.",
+      },
+      "zh-CN": {
+        name: "1RM 计算器（单次最大重量）",
+        description:
+          "根据一组训练的重量和次数估算单次最大重量。查看 1RM 的 50% 至 95% 对应的训练重量，支持公斤或磅。",
+      },
+      "zh-TW": {
+        name: "1RM 計算器（單次最大重量）",
+        description:
+          "根據一組訓練的重量和次數估算單次最大重量。查看 1RM 的 50% 至 95% 對應的訓練重量，支援公斤或磅。",
+      },
+    },
+    relatedTools: [
+      "interval-timer",
+      "unit-converter",
+      "heart-rate-zone-calculator",
     ],
   },
   "online-alarm-clock": {

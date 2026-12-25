@@ -1,0 +1,19 @@
+{
+  "folder": "Escolher pasta",
+  "files": "Escolher arquivos",
+  "hint": "As pastas incluem subpastas. O conteúdo dos arquivos permanece no seu dispositivo.",
+  "empty": "Nenhum arquivo encontrado. Escolha uma pasta com arquivos ou selecione arquivos individuais.",
+  "clear": "Limpar",
+  "count": "Arquivos: {count}",
+  "namesOnly": "Somente nomes dos arquivos",
+  "copy": "Copiar lista",
+  "copied": "Lista copiada",
+  "failed": "Não foi possível copiar. Selecione e copie a lista manualmente ou baixe o arquivo TXT.",
+  "text": "Salvar TXT",
+  "csv": "Exportar CSV",
+  "list": "Lista de arquivos",
+  "path": "Caminho relativo",
+  "name": "Nome do arquivo",
+  "bytes": "Tamanho (bytes)",
+  "modified": "Última modificação (UTC)"
+}

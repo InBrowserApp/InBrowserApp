@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "منشئ قائمة الملفات",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "تقسيم الملفات وضمها",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "قلب الفيديو",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "قياس مخطط الطابق",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "حاسبة كميات الباركيه والأرضيات",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "حاسبة قانون أوم",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "حاسبة أقصى وزن لتكرار واحد (1RM)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

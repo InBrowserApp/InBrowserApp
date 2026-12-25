@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Video kiezen",
+  "changeFile": "Video wijzigen",
+  "dropHint": "of zet hier een video neer",
+  "privacy": "Je video blijft op dit apparaat.",
+  "sourcePreviewError": "Je browser kan deze bron niet afspelen. Je kunt nog steeds een MP4 exporteren.",
+  "cancel": "Annuleren",
+  "failed": "De MP4 kon niet worden geëxporteerd. Probeer opnieuw of kies een andere video.",
+  "ready": "MP4 gereed",
+  "preview": "Geëxporteerde video bekijken",
+  "download": "MP4 downloaden",
+  "tooLarge": "Kies een video van maximaal 100 MiB.",
+  "previewError": "Download de MP4 en speel deze af in een videospeler die de codec ondersteunt.",
+  "limits": "Maximaal 100 MiB. De MP4 behoudt het eerste audiospoor, indien aanwezig.",
+  "direction": "Spiegelrichting",
+  "horizontal": "Horizontaal spiegelen",
+  "vertical": "Verticaal spiegelen",
+  "sourcePreview": "Spiegelvoorbeeld",
+  "time": "Voorbeeldtijd",
+  "export": "MP4 exporteren",
+  "working": "MP4 exporteren…"
+}

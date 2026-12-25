@@ -1,0 +1,19 @@
+{
+  "folder": "Chọn thư mục",
+  "files": "Chọn tệp",
+  "hint": "Bao gồm cả thư mục con. Nội dung tệp vẫn ở trên thiết bị của bạn.",
+  "empty": "Không tìm thấy tệp. Hãy chọn thư mục có tệp hoặc chọn từng tệp.",
+  "clear": "Xóa",
+  "count": "Số tệp: {count}",
+  "namesOnly": "Chỉ tên tệp",
+  "copy": "Sao chép danh sách",
+  "copied": "Đã sao chép danh sách",
+  "failed": "Không thể sao chép. Hãy chọn danh sách và sao chép thủ công hoặc tải tệp TXT xuống.",
+  "text": "Lưu TXT",
+  "csv": "Xuất CSV",
+  "list": "Danh sách tệp",
+  "path": "Đường dẫn tương đối",
+  "name": "Tên tệp",
+  "bytes": "Kích thước (byte)",
+  "modified": "Sửa đổi lần cuối (UTC)"
+}

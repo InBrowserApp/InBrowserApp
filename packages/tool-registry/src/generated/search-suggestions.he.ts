@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "מחולל רשימת קבצים",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "פיצול וחיבור קבצים",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "היפוך וידאו",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "מדידה בתוכנית קומה",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "מחשבון כמות פרקט",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "מחשבון חוק אוהם",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "מחשבון משקל מרבי לחזרה אחת (1RM)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

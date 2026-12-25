@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "檔案清單產生器",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "檔案分割與合併",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "影片翻轉",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "平面圖比例測量",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "地板用量計算機",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "歐姆定律計算機",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "1RM 計算器（單次最大重量）",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

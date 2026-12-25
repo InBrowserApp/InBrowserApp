@@ -1,0 +1,4 @@
+{
+  "name": "File List Generator",
+  "description": "List files in a folder and its subfolders. Copy filenames or relative paths, save a text list, or export sizes and modification dates to CSV for Excel."
+}

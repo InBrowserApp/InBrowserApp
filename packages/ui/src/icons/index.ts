@@ -1,5 +1,6 @@
 export {
   Activity,
+  Dumbbell,
   Telescope,
   Crop,
   FlipHorizontal2,

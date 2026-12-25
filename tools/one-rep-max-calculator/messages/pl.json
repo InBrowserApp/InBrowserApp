@@ -1,0 +1,15 @@
+{
+  "weight": "Podniesiony ciężar",
+  "unit": "Jednostka ciężaru",
+  "reps": "Powtórzenia (1–10)",
+  "hint": "Wybierz serię zakończoną z poprawną techniką, po której nie było już sił na kolejne powtórzenie lub zostało ich bardzo niewiele.",
+  "invalid": "Wpisz ciężar większy od zera, bez separatorów tysięcy.",
+  "empty": "Wpisz podniesiony ciężar, aby zobaczyć oszacowanie.",
+  "max": "Szacowany ciężar maksymalny",
+  "loads": "Ciężary treningowe",
+  "copy": "Kopiuj ciężary",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}

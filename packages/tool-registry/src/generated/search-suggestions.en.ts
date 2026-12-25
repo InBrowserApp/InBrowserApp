@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "File List Generator",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "File Splitter and Joiner",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Flip Video",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Floor Plan Scale Measurement",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Flooring Calculator",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Ohm’s Law Calculator",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "One Rep Max Calculator (1RM)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

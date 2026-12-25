@@ -1,0 +1,19 @@
+{
+  "folder": "Pilih folder",
+  "files": "Pilih file",
+  "hint": "Folder mencakup subfolder. Isi file tetap berada di perangkat Anda.",
+  "empty": "Tidak ada file ditemukan. Pilih folder yang berisi file atau pilih file satu per satu.",
+  "clear": "Hapus",
+  "count": "File: {count}",
+  "namesOnly": "Hanya nama file",
+  "copy": "Salin daftar",
+  "copied": "Daftar disalin",
+  "failed": "Tidak dapat menyalin. Pilih daftar dan salin secara manual atau unduh file TXT.",
+  "text": "Simpan TXT",
+  "csv": "Ekspor CSV",
+  "list": "Daftar file",
+  "path": "Jalur relatif",
+  "name": "Nama file",
+  "bytes": "Ukuran (byte)",
+  "modified": "Terakhir diubah (UTC)"
+}

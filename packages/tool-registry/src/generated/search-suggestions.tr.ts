@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Dosya Listesi Oluşturucu",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Dosya Bölücü ve Birleştirici",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Video Çevir",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Kat Planı Ölçümü",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Parke Hesaplama",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Ohm Kanunu Hesaplayıcı",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "Tek Tekrar Maksimum Hesaplayıcı (1RM)",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

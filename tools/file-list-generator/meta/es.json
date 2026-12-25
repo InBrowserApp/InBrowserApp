@@ -1,0 +1,4 @@
+{
+  "name": "Generador de listas de archivos",
+  "description": "Lista los archivos de una carpeta y sus subcarpetas. Copia nombres o rutas relativas, guarda una lista de texto o exporta tamaños y fechas de modificación a CSV para Excel."
+}

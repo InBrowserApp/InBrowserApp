@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "sourcePreviewError": "Nettleseren kan ikke forhåndsvise kilden. Du kan likevel eksportere MP4.",
+  "cancel": "Avbryt",
+  "failed": "Kunne ikke eksportere MP4. Prøv igjen eller velg en annen video.",
+  "ready": "MP4 klar",
+  "preview": "Forhåndsvis eksportert video",
+  "download": "Last ned MP4",
+  "tooLarge": "Velg en video på høyst 100 MiB.",
+  "previewError": "Last ned MP4-filen og spill den av i en videospiller som støtter kodeken.",
+  "limits": "Opptil 100 MiB. MP4-filen beholder det første lydsporet hvis det finnes.",
+  "direction": "Venderetning",
+  "horizontal": "Vend horisontalt",
+  "vertical": "Vend vertikalt",
+  "sourcePreview": "Forhåndsvis vending",
+  "time": "Forhåndsvisningstid",
+  "export": "Eksporter MP4",
+  "working": "Eksporterer MP4…"
+}

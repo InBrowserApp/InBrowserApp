@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "document",
+    name: "Penjana Senarai Fail",
+    slug: "file-list-generator",
+  },
+  {
     category: "developer",
     name: "Pemecah dan Penggabung Fail",
     slug: "file-splitter-joiner",
@@ -1723,9 +1728,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "flip-a-coin",
   },
   {
+    category: "video",
+    name: "Terbalikkan Video",
+    slug: "flip-video",
+  },
+  {
     category: "3d-cad",
     name: "Pengukuran Pelan Lantai Mengikut Skala",
     slug: "floor-plan-measurement",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Keperluan Lantai",
+    slug: "flooring-calculator",
   },
   {
     category: "developer",
@@ -3521,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator Hukum Ohm",
     slug: "ohms-law-calculator",
+  },
+  {
+    category: "math",
+    name: "Kalkulator 1RM",
+    slug: "one-rep-max-calculator",
   },
   {
     category: "time",

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose video",
+  "changeFile": "Change video",
+  "dropHint": "or drop a video here",
+  "privacy": "Your video stays on this device.",
+  "sourcePreviewError": "Your browser cannot preview this source. You can still export an MP4.",
+  "cancel": "Cancel",
+  "failed": "Could not export the MP4. Try again or choose another video.",
+  "ready": "MP4 ready",
+  "preview": "Preview exported video",
+  "download": "Download MP4",
+  "tooLarge": "Choose a video of 100 MiB or less.",
+  "previewError": "Download the MP4 to play it in a video player that supports its codec.",
+  "limits": "Up to 100 MiB. The MP4 keeps the first audio track, if present.",
+  "direction": "Flip direction",
+  "horizontal": "Flip horizontally",
+  "vertical": "Flip vertically",
+  "sourcePreview": "Flip preview",
+  "time": "Preview time",
+  "export": "Export MP4",
+  "working": "Exporting MP4…"
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Video auswählen",
+  "changeFile": "Video ändern",
+  "dropHint": "oder Video hier ablegen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "sourcePreviewError": "Dein Browser kann die Quelle nicht anzeigen. Du kannst trotzdem ein MP4 exportieren.",
+  "cancel": "Abbrechen",
+  "failed": "MP4 konnte nicht exportiert werden. Versuche es erneut oder wähle ein anderes Video.",
+  "ready": "MP4 bereit",
+  "preview": "Exportiertes Video ansehen",
+  "download": "MP4 herunterladen",
+  "tooLarge": "Wähle ein Video mit höchstens 100 MiB.",
+  "previewError": "Lade das MP4 herunter und spiele es in einem Player ab, der den Codec unterstützt.",
+  "limits": "Bis zu 100 MiB. Das MP4 behält die erste Audiospur, sofern vorhanden.",
+  "direction": "Spiegelrichtung",
+  "horizontal": "Horizontal spiegeln",
+  "vertical": "Vertikal spiegeln",
+  "sourcePreview": "Spiegelvorschau",
+  "time": "Vorschauzeit",
+  "export": "MP4 exportieren",
+  "working": "MP4 wird exportiert…"
+}
