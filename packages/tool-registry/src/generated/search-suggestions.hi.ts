@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "व्यय अनुपात कैलकुलेटर",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "एक्सपोज़र त्रिकोण का अभ्यास",
     slug: "exposure-triangle-practice",

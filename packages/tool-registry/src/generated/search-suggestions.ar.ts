@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "حاسبة نسبة مصروفات الصندوق",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "تمارين مثلث التعريض",
     slug: "exposure-triangle-practice",

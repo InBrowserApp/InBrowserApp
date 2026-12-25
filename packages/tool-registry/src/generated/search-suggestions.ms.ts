@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Nisbah Perbelanjaan",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Latihan Segi Tiga Pendedahan",
     slug: "exposure-triangle-practice",

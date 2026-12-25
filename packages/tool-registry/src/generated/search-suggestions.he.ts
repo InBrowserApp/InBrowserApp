@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "מחשבון שיעור הוצאות קרן",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "תרגול משולש החשיפה",
     slug: "exposure-triangle-practice",

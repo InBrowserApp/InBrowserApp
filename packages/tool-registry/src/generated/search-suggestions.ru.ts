@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "Калькулятор расходов фонда",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Тренажёр треугольника экспозиции",
     slug: "exposure-triangle-practice",

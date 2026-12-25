@@ -46988,6 +46988,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-metadata-cleaner", "image-viewer"],
   },
   {
+    slug: "expense-ratio-calculator",
+    category: "finance",
+    icon: "chart-pie",
+    tags: [
+      "expense ratio calculator",
+      "ETF fees",
+      "fund fees",
+      "mutual funds",
+      "investment costs",
+      "total expense ratio",
+      "TER",
+      "index funds",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة مصروفات الصندوق",
+        description:
+          "قارن رسوم صناديق ETF أو الصناديق المشتركة عبر الزمن وتأثير نسب المصروفات والاستثمارات الشهرية والتركيب على الرصيد النهائي.",
+      },
+      de: {
+        name: "Fondskosten-Rechner",
+        description:
+          "Vergleiche ETF- oder Fondsgebühren über die Zeit und den Einfluss zweier Gesamtkostenquoten auf das Endguthaben.",
+      },
+      en: {
+        name: "Expense Ratio Calculator",
+        description:
+          "Compare ETF or mutual fund fees over time. See how two expense ratios affect your ending balance, including monthly investments and the impact of compounding.",
+      },
+      es: {
+        name: "Calculadora de gastos de fondos",
+        description:
+          "Compara los gastos de ETF o fondos de inversión a lo largo del tiempo y su efecto en el saldo final, con aportaciones mensuales y capitalización.",
+      },
+      fr: {
+        name: "Calculatrice de frais de fonds",
+        description:
+          "Comparez les frais d’ETF ou de fonds dans le temps et leur effet sur le solde final, avec versements mensuels et capitalisation.",
+      },
+      he: {
+        name: "מחשבון שיעור הוצאות קרן",
+        description:
+          "השוו עלויות קרנות סל או נאמנות לאורך זמן וראו את השפעת שיעורי ההוצאות, ההפקדות החודשיות והריבית המצטברת.",
+      },
+      hi: {
+        name: "व्यय अनुपात कैलकुलेटर",
+        description:
+          "समय के साथ ETF या म्यूचुअल फंड शुल्क और मासिक निवेश तथा चक्रवृद्धि सहित अंतिम शेष पर व्यय अनुपात का असर तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Biaya",
+        description:
+          "Bandingkan biaya ETF atau reksa dana dari waktu ke waktu dan dampak rasio biaya, setoran bulanan, serta pertumbuhan majemuk.",
+      },
+      it: {
+        name: "Calcolatrice costi dei fondi",
+        description:
+          "Confronta i costi di ETF o fondi nel tempo e il loro effetto sul saldo finale, con versamenti mensili e capitalizzazione.",
+      },
+      ja: {
+        name: "投資信託の経費率計算機",
+        description:
+          "ETFや投資信託の費用を長期で比較。毎月の積立と複利を含め、2つの経費率が最終残高に与える影響を確認します。",
+      },
+      ko: {
+        name: "펀드 총보수비율 계산기",
+        description:
+          "ETF 또는 뮤추얼 펀드의 장기 비용을 비교합니다. 월 투자와 복리 효과를 포함해 두 총보수비율이 최종 잔액에 미치는 영향을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Perbelanjaan",
+        description:
+          "Bandingkan yuran ETF atau dana bersama dari masa ke masa dan kesan nisbah perbelanjaan, caruman bulanan serta pengkompaunan.",
+      },
+      nl: {
+        name: "Fondskosten calculator",
+        description:
+          "Vergelijk ETF- of beleggingsfondskosten over tijd en het effect van twee kostenratio’s op het eindsaldo.",
+      },
+      no: {
+        name: "Beregn fondskostnader",
+        description:
+          "Sammenlign ETF- eller fondskostnader over tid og hvordan to årlige kostnadssatser påvirker sluttsaldoen.",
+      },
+      pl: {
+        name: "Kalkulator kosztów funduszu",
+        description:
+          "Porównaj koszty ETF lub funduszy w czasie oraz wpływ dwóch wskaźników kosztów na saldo końcowe.",
+      },
+      pt: {
+        name: "Calculadora de despesas de fundos",
+        description:
+          "Compare taxas de ETFs ou fundos ao longo do tempo e o efeito no saldo final, incluindo aportes mensais e capitalização.",
+      },
+      ru: {
+        name: "Калькулятор расходов фонда",
+        description:
+          "Сравните расходы ETF или паевых фондов и влияние двух коэффициентов расходов на итоговый баланс.",
+      },
+      sv: {
+        name: "Beräkna fondavgifter",
+        description:
+          "Jämför ETF- eller fondkostnader över tid och hur två årliga avgifter påverkar slutsaldot.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนค่าใช้จ่ายกองทุน",
+        description:
+          "เปรียบเทียบค่าธรรมเนียม ETF หรือกองทุนรวมตามเวลา ดูผลของอัตราค่าใช้จ่ายสองอัตราต่อยอดสุดท้าย รวมเงินลงทุนรายเดือนและผลทบต้น",
+      },
+      tr: {
+        name: "Fon Gider Oranı Hesaplayıcı",
+        description:
+          "ETF veya yatırım fonu giderlerini zaman içinde karşılaştırın. Aylık katkı ve bileşik getiriyle son bakiyeye etkisini görün.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ chi phí quỹ",
+        description:
+          "So sánh phí ETF hoặc quỹ tương hỗ theo thời gian. Xem hai tỷ lệ chi phí ảnh hưởng số dư cuối kỳ, bao gồm đầu tư hàng tháng và lãi kép.",
+      },
+      "zh-CN": {
+        name: "基金费用率计算器",
+        description:
+          "输入初始金额、每月定投金额和费前年收益率，比较两只 ETF 或其他基金的累计费用和期末余额，了解费用对复利的影响。",
+      },
+      "zh-TW": {
+        name: "基金總費用率計算機",
+        description:
+          "比較 ETF 或共同基金的長期費用，查看兩種總費用率如何影響期末餘額，包括每月投資和複利影響。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "compound-interest-calculator",
+      "retirement-calculator",
+      "inflation-calculator",
+    ],
+  },
+  {
     slug: "exposure-triangle-practice",
     category: "image",
     icon: "camera",
@@ -207030,6 +207168,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-metadata"],
     relatedTools: ["image-metadata-cleaner", "image-viewer"],
+  },
+  "expense-ratio-calculator": {
+    slug: "expense-ratio-calculator",
+    category: "finance",
+    icon: "chart-pie",
+    tags: [
+      "expense ratio calculator",
+      "ETF fees",
+      "fund fees",
+      "mutual funds",
+      "investment costs",
+      "total expense ratio",
+      "TER",
+      "index funds",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة مصروفات الصندوق",
+        description:
+          "قارن رسوم صناديق ETF أو الصناديق المشتركة عبر الزمن وتأثير نسب المصروفات والاستثمارات الشهرية والتركيب على الرصيد النهائي.",
+      },
+      de: {
+        name: "Fondskosten-Rechner",
+        description:
+          "Vergleiche ETF- oder Fondsgebühren über die Zeit und den Einfluss zweier Gesamtkostenquoten auf das Endguthaben.",
+      },
+      en: {
+        name: "Expense Ratio Calculator",
+        description:
+          "Compare ETF or mutual fund fees over time. See how two expense ratios affect your ending balance, including monthly investments and the impact of compounding.",
+      },
+      es: {
+        name: "Calculadora de gastos de fondos",
+        description:
+          "Compara los gastos de ETF o fondos de inversión a lo largo del tiempo y su efecto en el saldo final, con aportaciones mensuales y capitalización.",
+      },
+      fr: {
+        name: "Calculatrice de frais de fonds",
+        description:
+          "Comparez les frais d’ETF ou de fonds dans le temps et leur effet sur le solde final, avec versements mensuels et capitalisation.",
+      },
+      he: {
+        name: "מחשבון שיעור הוצאות קרן",
+        description:
+          "השוו עלויות קרנות סל או נאמנות לאורך זמן וראו את השפעת שיעורי ההוצאות, ההפקדות החודשיות והריבית המצטברת.",
+      },
+      hi: {
+        name: "व्यय अनुपात कैलकुलेटर",
+        description:
+          "समय के साथ ETF या म्यूचुअल फंड शुल्क और मासिक निवेश तथा चक्रवृद्धि सहित अंतिम शेष पर व्यय अनुपात का असर तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Biaya",
+        description:
+          "Bandingkan biaya ETF atau reksa dana dari waktu ke waktu dan dampak rasio biaya, setoran bulanan, serta pertumbuhan majemuk.",
+      },
+      it: {
+        name: "Calcolatrice costi dei fondi",
+        description:
+          "Confronta i costi di ETF o fondi nel tempo e il loro effetto sul saldo finale, con versamenti mensili e capitalizzazione.",
+      },
+      ja: {
+        name: "投資信託の経費率計算機",
+        description:
+          "ETFや投資信託の費用を長期で比較。毎月の積立と複利を含め、2つの経費率が最終残高に与える影響を確認します。",
+      },
+      ko: {
+        name: "펀드 총보수비율 계산기",
+        description:
+          "ETF 또는 뮤추얼 펀드의 장기 비용을 비교합니다. 월 투자와 복리 효과를 포함해 두 총보수비율이 최종 잔액에 미치는 영향을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Perbelanjaan",
+        description:
+          "Bandingkan yuran ETF atau dana bersama dari masa ke masa dan kesan nisbah perbelanjaan, caruman bulanan serta pengkompaunan.",
+      },
+      nl: {
+        name: "Fondskosten calculator",
+        description:
+          "Vergelijk ETF- of beleggingsfondskosten over tijd en het effect van twee kostenratio’s op het eindsaldo.",
+      },
+      no: {
+        name: "Beregn fondskostnader",
+        description:
+          "Sammenlign ETF- eller fondskostnader over tid og hvordan to årlige kostnadssatser påvirker sluttsaldoen.",
+      },
+      pl: {
+        name: "Kalkulator kosztów funduszu",
+        description:
+          "Porównaj koszty ETF lub funduszy w czasie oraz wpływ dwóch wskaźników kosztów na saldo końcowe.",
+      },
+      pt: {
+        name: "Calculadora de despesas de fundos",
+        description:
+          "Compare taxas de ETFs ou fundos ao longo do tempo e o efeito no saldo final, incluindo aportes mensais e capitalização.",
+      },
+      ru: {
+        name: "Калькулятор расходов фонда",
+        description:
+          "Сравните расходы ETF или паевых фондов и влияние двух коэффициентов расходов на итоговый баланс.",
+      },
+      sv: {
+        name: "Beräkna fondavgifter",
+        description:
+          "Jämför ETF- eller fondkostnader över tid och hur två årliga avgifter påverkar slutsaldot.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนค่าใช้จ่ายกองทุน",
+        description:
+          "เปรียบเทียบค่าธรรมเนียม ETF หรือกองทุนรวมตามเวลา ดูผลของอัตราค่าใช้จ่ายสองอัตราต่อยอดสุดท้าย รวมเงินลงทุนรายเดือนและผลทบต้น",
+      },
+      tr: {
+        name: "Fon Gider Oranı Hesaplayıcı",
+        description:
+          "ETF veya yatırım fonu giderlerini zaman içinde karşılaştırın. Aylık katkı ve bileşik getiriyle son bakiyeye etkisini görün.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ chi phí quỹ",
+        description:
+          "So sánh phí ETF hoặc quỹ tương hỗ theo thời gian. Xem hai tỷ lệ chi phí ảnh hưởng số dư cuối kỳ, bao gồm đầu tư hàng tháng và lãi kép.",
+      },
+      "zh-CN": {
+        name: "基金费用率计算器",
+        description:
+          "输入初始金额、每月定投金额和费前年收益率，比较两只 ETF 或其他基金的累计费用和期末余额，了解费用对复利的影响。",
+      },
+      "zh-TW": {
+        name: "基金總費用率計算機",
+        description:
+          "比較 ETF 或共同基金的長期費用，查看兩種總費用率如何影響期末餘額，包括每月投資和複利影響。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "compound-interest-calculator",
+      "retirement-calculator",
+      "inflation-calculator",
+    ],
   },
   "exposure-triangle-practice": {
     slug: "exposure-triangle-practice",

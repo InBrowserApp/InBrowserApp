@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "Fon Gider Oranı Hesaplayıcı",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Pozlama Üçgeni Alıştırmaları",
     slug: "exposure-triangle-practice",

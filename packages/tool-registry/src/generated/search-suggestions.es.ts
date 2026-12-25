@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de gastos de fondos",
+    slug: "expense-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Práctica del triángulo de exposición",
     slug: "exposure-triangle-practice",
