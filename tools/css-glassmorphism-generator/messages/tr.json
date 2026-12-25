@@ -4,7 +4,7 @@
   "choose": "Arka plan seç",
   "sample": "Örneği kullan",
   "loading": "Yükleniyor…",
-  "error": "Daha küçük, geçerli ve hareketsiz bir PNG, JPEG veya WebP görseli seçin.",
+  "error": "En fazla 50 megapiksel boyutunda, geçerli ve hareketsiz bir PNG, JPEG veya WebP görseli seçin.",
   "fallback": "Düz renkli yedeği önizle",
   "settings": "Cam efekti",
   "tint": "Renk tonu",
@@ -18,5 +18,6 @@
   "reset": "Sıfırla",
   "copy": "CSS kodunu kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "automatic": "Tarayıcı veya sistem ayarlarınız düz renkli önizleme gerektiriyor."
 }

@@ -1,3 +1,19 @@
 .glass-scene {
   background-image: url("./scene.svg");
 }
+
+.glass-compare {
+  display: none;
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  @media not all and (prefers-reduced-transparency: reduce) {
+    .glass-automatic {
+      display: none;
+    }
+
+    .glass-compare {
+      display: flex;
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "choose": "Wybierz tło",
   "sample": "Użyj przykładu",
   "loading": "Ładowanie…",
-  "error": "Wybierz mniejszy, prawidłowy obraz statyczny PNG, JPEG lub WebP.",
+  "error": "Wybierz prawidłowy obraz statyczny PNG, JPEG lub WebP o rozdzielczości do 50 megapikseli.",
   "fallback": "Podgląd jednolitego tła",
   "settings": "Efekt szkła",
   "tint": "Odcień",
@@ -18,5 +18,6 @@
   "reset": "Resetuj",
   "copy": "Kopiuj CSS",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "automatic": "Ustawienia przeglądarki lub systemu wymagają jednolitego tła w podglądzie."
 }

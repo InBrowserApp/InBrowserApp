@@ -9,6 +9,8 @@ import "./preview.css"
 
 export type Messages = typeof english
 
+const buttonClass = "h-auto min-h-10 max-w-full whitespace-normal"
+
 export default function CssGlassmorphismGenerator({
   messages: m,
 }: {
@@ -76,7 +78,7 @@ export default function CssGlassmorphismGenerator({
             <Button
               variant="outline"
               size="sm"
-              className="h-auto min-h-10 max-w-full whitespace-normal"
+              className={buttonClass}
               disabled={status === "loading"}
               onClick={() => picker.current?.click()}
             >
@@ -87,7 +89,7 @@ export default function CssGlassmorphismGenerator({
               <Button
                 variant="ghost"
                 size="sm"
-                className="h-auto min-h-10 max-w-full whitespace-normal"
+                className={buttonClass}
                 disabled={status === "loading"}
                 onClick={() => {
                   showPhoto(false)
@@ -125,7 +127,10 @@ export default function CssGlassmorphismGenerator({
               </span>
             </div>
           </div>
-          <label className="flex min-h-10 items-center gap-2 text-sm">
+          <p className="glass-automatic min-h-10 content-center text-sm">
+            {m.automatic}
+          </p>
+          <label className="glass-compare min-h-10 items-center gap-2 text-sm">
             <input
               className="size-4 shrink-0 accent-primary"
               type="checkbox"
@@ -142,7 +147,7 @@ export default function CssGlassmorphismGenerator({
           <Button
             variant="ghost"
             size="sm"
-            className="h-auto min-h-10 max-w-full whitespace-normal"
+            className={buttonClass}
             onClick={() => update(initial)}
           >
             <RotateCcw />
@@ -163,7 +168,7 @@ export default function CssGlassmorphismGenerator({
                 <Button
                   key={key}
                   size="sm"
-                  className="h-auto min-h-10 max-w-full whitespace-normal"
+                  className={buttonClass}
                   variant={active ? "default" : "outline"}
                   aria-pressed={active}
                   onClick={() => update({ ...settings, dark })}
@@ -218,7 +223,7 @@ export default function CssGlassmorphismGenerator({
             copiedLabel={m.copied}
             failedLabel={m.failed}
             variant="default"
-            className="h-auto min-h-10 max-w-full whitespace-normal"
+            className={buttonClass}
           />
         </div>
         <code
