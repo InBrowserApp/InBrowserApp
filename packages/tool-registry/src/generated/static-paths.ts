@@ -6810,6 +6810,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "award-certificate-maker",
+    language: "ar",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "de",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "en",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "es",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "fr",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "he",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "hi",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "id",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "it",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "ja",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "ko",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "ms",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "nl",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "no",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "pl",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "pt",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "ru",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "sv",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "th",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "tr",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "vi",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "award-certificate-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "azw3-to-pdf-converter",
     language: "ar",
   },

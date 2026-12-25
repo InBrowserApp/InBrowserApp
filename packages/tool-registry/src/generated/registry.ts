@@ -9934,6 +9934,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "award-certificate-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "award",
+    tags: [
+      "certificate maker",
+      "award certificate",
+      "certificate of appreciation",
+      "certificate of participation",
+      "certificate of completion",
+      "bulk certificates",
+      "printable awards",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء شهادات التقدير",
+        description:
+          "أنشئ شهادات تقدير أو مشاركة أو إتمام قابلة للطباعة. الصق قائمة أسماء وعاين كل شهادة ثم اطبعها أو احفظ صفحة PDF لكل شخص.",
+      },
+      de: {
+        name: "Urkunden erstellen",
+        description:
+          "Erstellen Sie druckbare Urkunden für Anerkennung, Teilnahme oder Abschluss. Fügen Sie eine Namensliste ein, prüfen Sie jede Urkunde und drucken oder speichern Sie pro Person eine PDF-Seite.",
+      },
+      en: {
+        name: "Award Certificate Maker",
+        description:
+          "Make printable certificates of appreciation, participation or completion. Paste a list of names, preview each award and print or save one PDF page per person.",
+      },
+      es: {
+        name: "Crear certificados",
+        description:
+          "Crea certificados imprimibles de agradecimiento, participación o finalización. Pega una lista de nombres, revisa cada certificado e imprime o guarda una página PDF por persona.",
+      },
+      fr: {
+        name: "Créer des certificats",
+        description:
+          "Créez des certificats imprimables de remerciement, de participation ou de réussite. Collez une liste de noms, vérifiez chaque certificat et imprimez ou enregistrez une page PDF par personne.",
+      },
+      he: {
+        name: "יצירת תעודות הוקרה",
+        description:
+          "יצירת תעודות הוקרה, השתתפות או סיום להדפסה. הדביקו רשימת שמות, הציגו כל תעודה והדפיסו או שמרו עמוד PDF לכל אדם.",
+      },
+      hi: {
+        name: "प्रशस्ति पत्र बनाने का टूल",
+        description:
+          "प्रिंट करने योग्य प्रशंसा, भागीदारी या पूर्णता प्रमाणपत्र बनाएं। नामों की सूची चिपकाएं, हर प्रमाणपत्र देखें और प्रति व्यक्ति एक पेज वाला PDF प्रिंट या सेव करें।",
+      },
+      id: {
+        name: "Pembuat Sertifikat Penghargaan",
+        description:
+          "Buat sertifikat terima kasih, partisipasi, atau kelulusan yang siap dicetak. Tempel daftar nama, tinjau setiap sertifikat, lalu cetak atau simpan PDF satu halaman per orang.",
+      },
+      it: {
+        name: "Crea attestati",
+        description:
+          "Crea attestati stampabili di riconoscimento, partecipazione o completamento. Incolla un elenco di nomi, controlla ogni attestato e stampa o salva una pagina PDF per persona.",
+      },
+      ja: {
+        name: "表彰状作成ツール",
+        description:
+          "感謝状や参加証、修了証を印刷用に作成。名前を貼り付けて一人ずつ確認し、印刷または一人一ページの PDF に保存できます。",
+      },
+      ko: {
+        name: "상장 만들기",
+        description:
+          "감사장, 참가증 또는 수료증을 인쇄용으로 만드세요. 이름 목록을 붙여 넣고 한 장씩 미리 본 뒤 인쇄하거나 사람마다 한 페이지로 PDF에 저장합니다.",
+      },
+      ms: {
+        name: "Pembuat Sijil Penghargaan",
+        description:
+          "Buat sijil penghargaan, penyertaan atau tamat kursus untuk dicetak. Tampal senarai nama, pratonton setiap sijil dan cetak atau simpan PDF satu halaman bagi setiap orang.",
+      },
+      nl: {
+        name: "Certificaten maken",
+        description:
+          "Maak afdrukbare certificaten voor waardering, deelname of voltooiing. Plak een namenlijst, bekijk elk certificaat en print of bewaar één PDF-pagina per persoon.",
+      },
+      no: {
+        name: "Lag diplomer",
+        description:
+          "Lag utskrivbare diplomer for påskjønnelse, deltakelse eller fullføring. Lim inn en navneliste, se gjennom hvert diplom og skriv ut eller lagre én PDF-side per person.",
+      },
+      pl: {
+        name: "Kreator dyplomów i podziękowań",
+        description:
+          "Twórz dyplomy uznania, uczestnictwa lub ukończenia do druku. Wklej listę nazwisk, obejrzyj każdy dyplom i wydrukuj go lub zapisz po jednej stronie PDF na osobę.",
+      },
+      pt: {
+        name: "Criar certificados",
+        description:
+          "Crie certificados imprimíveis de agradecimento, participação ou conclusão. Cole uma lista de nomes, confira cada certificado e imprima ou salve uma página PDF por pessoa.",
+      },
+      ru: {
+        name: "Создание наградных сертификатов",
+        description:
+          "Создавайте сертификаты благодарности, участия или окончания для печати. Вставьте список имён, просмотрите каждый сертификат и распечатайте или сохраните по странице PDF на человека.",
+      },
+      sv: {
+        name: "Skapa diplom",
+        description:
+          "Skapa utskrivbara diplom för uppskattning, deltagande eller avslutade kurser. Klistra in en namnlista, granska varje diplom och skriv ut eller spara en PDF-sida per person.",
+      },
+      th: {
+        name: "เครื่องมือทำเกียรติบัตร",
+        description:
+          "สร้างใบประกาศขอบคุณ การเข้าร่วม หรือการจบหลักสูตรสำหรับพิมพ์ วางรายชื่อ ดูตัวอย่างแต่ละใบ แล้วพิมพ์หรือบันทึก PDF หนึ่งหน้าต่อคน",
+      },
+      tr: {
+        name: "Takdir Belgesi Oluşturucu",
+        description:
+          "Yazdırılabilir takdir, katılım veya tamamlama belgeleri oluşturun. İsim listesini yapıştırın, her belgeyi önizleyin ve kişi başına bir PDF sayfası yazdırın veya kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo giấy khen",
+        description:
+          "Tạo giấy khen, chứng nhận tham gia hoặc hoàn thành để in. Dán danh sách tên, xem từng giấy và in hoặc lưu PDF với một trang cho mỗi người.",
+      },
+      "zh-CN": {
+        name: "奖状制作工具",
+        description:
+          "粘贴名单，批量制作感谢证书、参与证书或结业证书。支持逐张预览、打印，或保存为每人一页的 PDF。",
+      },
+      "zh-TW": {
+        name: "獎狀製作工具",
+        description:
+          "製作可列印的感謝、參與或結業證書。貼上姓名清單，逐張預覽，列印或為每人儲存一頁 PDF。",
+      },
+    },
+    relatedTools: [
+      "word-template-filler",
+      "place-card-maker",
+      "pdf-splitter",
+      "raffle-ticket-generator",
+    ],
+  },
+  {
     slug: "azw3-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],
@@ -167629,6 +167768,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "loan-payoff-calculator",
       "fuel-cost-calculator",
       "monthly-budget-calculator",
+    ],
+  },
+  "award-certificate-maker": {
+    slug: "award-certificate-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "award",
+    tags: [
+      "certificate maker",
+      "award certificate",
+      "certificate of appreciation",
+      "certificate of participation",
+      "certificate of completion",
+      "bulk certificates",
+      "printable awards",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء شهادات التقدير",
+        description:
+          "أنشئ شهادات تقدير أو مشاركة أو إتمام قابلة للطباعة. الصق قائمة أسماء وعاين كل شهادة ثم اطبعها أو احفظ صفحة PDF لكل شخص.",
+      },
+      de: {
+        name: "Urkunden erstellen",
+        description:
+          "Erstellen Sie druckbare Urkunden für Anerkennung, Teilnahme oder Abschluss. Fügen Sie eine Namensliste ein, prüfen Sie jede Urkunde und drucken oder speichern Sie pro Person eine PDF-Seite.",
+      },
+      en: {
+        name: "Award Certificate Maker",
+        description:
+          "Make printable certificates of appreciation, participation or completion. Paste a list of names, preview each award and print or save one PDF page per person.",
+      },
+      es: {
+        name: "Crear certificados",
+        description:
+          "Crea certificados imprimibles de agradecimiento, participación o finalización. Pega una lista de nombres, revisa cada certificado e imprime o guarda una página PDF por persona.",
+      },
+      fr: {
+        name: "Créer des certificats",
+        description:
+          "Créez des certificats imprimables de remerciement, de participation ou de réussite. Collez une liste de noms, vérifiez chaque certificat et imprimez ou enregistrez une page PDF par personne.",
+      },
+      he: {
+        name: "יצירת תעודות הוקרה",
+        description:
+          "יצירת תעודות הוקרה, השתתפות או סיום להדפסה. הדביקו רשימת שמות, הציגו כל תעודה והדפיסו או שמרו עמוד PDF לכל אדם.",
+      },
+      hi: {
+        name: "प्रशस्ति पत्र बनाने का टूल",
+        description:
+          "प्रिंट करने योग्य प्रशंसा, भागीदारी या पूर्णता प्रमाणपत्र बनाएं। नामों की सूची चिपकाएं, हर प्रमाणपत्र देखें और प्रति व्यक्ति एक पेज वाला PDF प्रिंट या सेव करें।",
+      },
+      id: {
+        name: "Pembuat Sertifikat Penghargaan",
+        description:
+          "Buat sertifikat terima kasih, partisipasi, atau kelulusan yang siap dicetak. Tempel daftar nama, tinjau setiap sertifikat, lalu cetak atau simpan PDF satu halaman per orang.",
+      },
+      it: {
+        name: "Crea attestati",
+        description:
+          "Crea attestati stampabili di riconoscimento, partecipazione o completamento. Incolla un elenco di nomi, controlla ogni attestato e stampa o salva una pagina PDF per persona.",
+      },
+      ja: {
+        name: "表彰状作成ツール",
+        description:
+          "感謝状や参加証、修了証を印刷用に作成。名前を貼り付けて一人ずつ確認し、印刷または一人一ページの PDF に保存できます。",
+      },
+      ko: {
+        name: "상장 만들기",
+        description:
+          "감사장, 참가증 또는 수료증을 인쇄용으로 만드세요. 이름 목록을 붙여 넣고 한 장씩 미리 본 뒤 인쇄하거나 사람마다 한 페이지로 PDF에 저장합니다.",
+      },
+      ms: {
+        name: "Pembuat Sijil Penghargaan",
+        description:
+          "Buat sijil penghargaan, penyertaan atau tamat kursus untuk dicetak. Tampal senarai nama, pratonton setiap sijil dan cetak atau simpan PDF satu halaman bagi setiap orang.",
+      },
+      nl: {
+        name: "Certificaten maken",
+        description:
+          "Maak afdrukbare certificaten voor waardering, deelname of voltooiing. Plak een namenlijst, bekijk elk certificaat en print of bewaar één PDF-pagina per persoon.",
+      },
+      no: {
+        name: "Lag diplomer",
+        description:
+          "Lag utskrivbare diplomer for påskjønnelse, deltakelse eller fullføring. Lim inn en navneliste, se gjennom hvert diplom og skriv ut eller lagre én PDF-side per person.",
+      },
+      pl: {
+        name: "Kreator dyplomów i podziękowań",
+        description:
+          "Twórz dyplomy uznania, uczestnictwa lub ukończenia do druku. Wklej listę nazwisk, obejrzyj każdy dyplom i wydrukuj go lub zapisz po jednej stronie PDF na osobę.",
+      },
+      pt: {
+        name: "Criar certificados",
+        description:
+          "Crie certificados imprimíveis de agradecimento, participação ou conclusão. Cole uma lista de nomes, confira cada certificado e imprima ou salve uma página PDF por pessoa.",
+      },
+      ru: {
+        name: "Создание наградных сертификатов",
+        description:
+          "Создавайте сертификаты благодарности, участия или окончания для печати. Вставьте список имён, просмотрите каждый сертификат и распечатайте или сохраните по странице PDF на человека.",
+      },
+      sv: {
+        name: "Skapa diplom",
+        description:
+          "Skapa utskrivbara diplom för uppskattning, deltagande eller avslutade kurser. Klistra in en namnlista, granska varje diplom och skriv ut eller spara en PDF-sida per person.",
+      },
+      th: {
+        name: "เครื่องมือทำเกียรติบัตร",
+        description:
+          "สร้างใบประกาศขอบคุณ การเข้าร่วม หรือการจบหลักสูตรสำหรับพิมพ์ วางรายชื่อ ดูตัวอย่างแต่ละใบ แล้วพิมพ์หรือบันทึก PDF หนึ่งหน้าต่อคน",
+      },
+      tr: {
+        name: "Takdir Belgesi Oluşturucu",
+        description:
+          "Yazdırılabilir takdir, katılım veya tamamlama belgeleri oluşturun. İsim listesini yapıştırın, her belgeyi önizleyin ve kişi başına bir PDF sayfası yazdırın veya kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo giấy khen",
+        description:
+          "Tạo giấy khen, chứng nhận tham gia hoặc hoàn thành để in. Dán danh sách tên, xem từng giấy và in hoặc lưu PDF với một trang cho mỗi người.",
+      },
+      "zh-CN": {
+        name: "奖状制作工具",
+        description:
+          "粘贴名单，批量制作感谢证书、参与证书或结业证书。支持逐张预览、打印，或保存为每人一页的 PDF。",
+      },
+      "zh-TW": {
+        name: "獎狀製作工具",
+        description:
+          "製作可列印的感謝、參與或結業證書。貼上姓名清單，逐張預覽，列印或為每人儲存一頁 PDF。",
+      },
+    },
+    relatedTools: [
+      "word-template-filler",
+      "place-card-maker",
+      "pdf-splitter",
+      "raffle-ticket-generator",
     ],
   },
   "azw3-to-pdf-converter": {

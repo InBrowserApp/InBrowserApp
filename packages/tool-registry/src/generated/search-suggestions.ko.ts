@@ -373,6 +373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "auto-loan-calculator",
   },
   {
+    category: "document",
+    name: "상장 만들기",
+    slug: "award-certificate-maker",
+  },
+  {
     category: "ebook",
     name: "AZW3 PDF 변환기",
     slug: "azw3-to-pdf-converter",

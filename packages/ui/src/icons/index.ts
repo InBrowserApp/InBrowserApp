@@ -23,6 +23,7 @@ export {
   ArrowLeftRight,
   ArrowRight,
   AudioLines,
+  Award,
   BadgeCheck,
   BadgePercent,
   BatteryCharging,

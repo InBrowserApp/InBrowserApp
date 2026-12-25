@@ -98,6 +98,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-video-sync-test": () => import("@tool/audio-video-sync-test/page"),
   "audio-volume-changer": () => import("@tool/audio-volume-changer/page"),
   "auto-loan-calculator": () => import("@tool/auto-loan-calculator/page"),
+  "award-certificate-maker": () => import("@tool/award-certificate-maker/page"),
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),

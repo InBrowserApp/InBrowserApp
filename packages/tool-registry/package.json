@@ -81,6 +81,7 @@
     "@tool/audio-video-sync-test": "workspace:*",
     "@tool/audio-volume-changer": "workspace:*",
     "@tool/auto-loan-calculator": "workspace:*",
+    "@tool/award-certificate-maker": "workspace:*",
     "@tool/azw3-to-pdf-converter": "workspace:*",
     "@tool/bakers-percentage-calculator": "workspace:*",
     "@tool/bar-chart-maker": "workspace:*",
