@@ -1,4 +1,5 @@
-import { expect, test } from "vitest"
+import { expect, test, vi } from "vitest"
+import { Tokenizer } from "marked"
 import { convert } from "./convert"
 const parse = (source: string, index = 0) => convert({ source, index })
 test("exports plain labels and quoted UTF-8 text, excluding alignment", () => {
@@ -62,4 +63,24 @@ test("limits padded cells across the document and resets the budget for each con
     "\n"
   expect(parse(sparse.repeat(2)).error).toBe("grid")
   expect(parse(sparse).data?.rows).toBe(126)
+})
+
+test("ignores mismatched separators and strips inline tags while preserving literal text", () => {
+  expect(parse("A | B\n--- | --- | ---").error).toBe("none")
+  expect(
+    parse("A | B\n--- | ---\n<i>Tea</i> \\* | `&amp;`").data?.preview[1]
+  ).toEqual(["Tea *", "&amp;"])
+})
+
+test("does not report unexpected parsing failures as grid limits", () => {
+  const table = vi
+    .spyOn(Tokenizer.prototype, "table")
+    .mockImplementationOnce(() => {
+      throw new Error("parse failed")
+    })
+  try {
+    expect(() => parse("A | B\n--- | ---")).toThrow("parse failed")
+  } finally {
+    table.mockRestore()
+  }
 })

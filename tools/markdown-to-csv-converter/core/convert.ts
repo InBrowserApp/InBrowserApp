@@ -32,10 +32,10 @@ function plain(tokens: Token[]): string {
     .map((token) => {
       if (token.type === "html")
         return /^<br\s*\/?>$/i.test(token.raw) ? "\n" : ""
-      if (token.type === "br") return "\n"
       if ("tokens" in token && token.tokens) return plain(token.tokens)
-      if (token.type === "text") return decodeHTMLStrict(token.text)
-      return "text" in token ? token.text : ""
+      if (token.type === "codespan" || token.type === "escape")
+        return token.text
+      return decodeHTMLStrict(token.raw)
     })
     .join("")
 }
