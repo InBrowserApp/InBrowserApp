@@ -1,0 +1,4 @@
+{
+  "name": "RAID Capacity Calculator",
+  "description": "Compare usable space in TB and TiB, storage efficiency and drive failure tolerance for RAID 0, 1, 5, 6 and 10. Plan a NAS with equal-sized drives."
+}

@@ -78846,6 +78846,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "raid-calculator",
+    language: "ar",
+  },
+  {
+    slug: "raid-calculator",
+    language: "de",
+  },
+  {
+    slug: "raid-calculator",
+    language: "en",
+  },
+  {
+    slug: "raid-calculator",
+    language: "es",
+  },
+  {
+    slug: "raid-calculator",
+    language: "fr",
+  },
+  {
+    slug: "raid-calculator",
+    language: "he",
+  },
+  {
+    slug: "raid-calculator",
+    language: "hi",
+  },
+  {
+    slug: "raid-calculator",
+    language: "id",
+  },
+  {
+    slug: "raid-calculator",
+    language: "it",
+  },
+  {
+    slug: "raid-calculator",
+    language: "ja",
+  },
+  {
+    slug: "raid-calculator",
+    language: "ko",
+  },
+  {
+    slug: "raid-calculator",
+    language: "ms",
+  },
+  {
+    slug: "raid-calculator",
+    language: "nl",
+  },
+  {
+    slug: "raid-calculator",
+    language: "no",
+  },
+  {
+    slug: "raid-calculator",
+    language: "pl",
+  },
+  {
+    slug: "raid-calculator",
+    language: "pt",
+  },
+  {
+    slug: "raid-calculator",
+    language: "ru",
+  },
+  {
+    slug: "raid-calculator",
+    language: "sv",
+  },
+  {
+    slug: "raid-calculator",
+    language: "th",
+  },
+  {
+    slug: "raid-calculator",
+    language: "tr",
+  },
+  {
+    slug: "raid-calculator",
+    language: "vi",
+  },
+  {
+    slug: "raid-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "raid-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "random-coordinate-generator",
     language: "ar",
   },

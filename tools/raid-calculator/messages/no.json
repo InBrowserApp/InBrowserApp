@@ -1,0 +1,17 @@
+{
+  "count": "Aktive disker",
+  "size": "Kapasitet per disk",
+  "unit": "Enhet for diskkapasitet",
+  "raw": "Råkapasitet",
+  "usable": "Brukbar kapasitet",
+  "efficiency": "Effektivitet",
+  "failures": "Tolererte diskfeil",
+  "minimum3": "Krever minst 3 disker",
+  "minimum4": "Krever minst 4 disker",
+  "pairs": "Krever et partall disker, minst 4",
+  "countError": "Skriv inn et heltall fra 2 til 1024.",
+  "sizeError": "Skriv inn en kapasitet fra 1 GB til 1000 TB i hele GB.",
+  "empty": "Skriv inn antall disker og kapasitet per disk for å sammenligne RAID-nivåer.",
+  "note": "Tell bare aktive disker av samme størrelse, uten reservedisker. Plassen vises før formatering.",
+  "tolerance": "Antallet feil gjelder enhver kombinasjon av disker. RAID 10 kan tåle flere feil hvis hvert speilpar har én fungerende disk igjen."
+}

@@ -114337,6 +114337,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "raid-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "hard-drive",
+    tags: [
+      "RAID calculator",
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "RAID 6",
+      "RAID 10",
+      "NAS",
+      "disk array",
+      "usable storage",
+      "fault tolerance",
+      "TB to TiB",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعة RAID",
+        description:
+          "قارن المساحة المتاحة بوحدتي TB وTiB وكفاءة التخزين وتحمل أعطال الأقراص في RAID 0 و1 و5 و6 و10. خطط لجهاز NAS بأقراص متساوية السعة.",
+      },
+      de: {
+        name: "RAID-Kapazitätsrechner",
+        description:
+          "Vergleichen Sie nutzbaren Speicher in TB und TiB, Speichereffizienz und Ausfallsicherheit für RAID 0, 1, 5, 6 und 10. Planen Sie ein NAS mit gleich großen Laufwerken.",
+      },
+      en: {
+        name: "RAID Capacity Calculator",
+        description:
+          "Compare usable space in TB and TiB, storage efficiency and drive failure tolerance for RAID 0, 1, 5, 6 and 10. Plan a NAS with equal-sized drives.",
+      },
+      es: {
+        name: "Calculadora de capacidad RAID",
+        description:
+          "Compara el espacio utilizable en TB y TiB, la eficiencia de almacenamiento y la tolerancia a fallos de RAID 0, 1, 5, 6 y 10. Planifica un NAS con unidades de igual capacidad.",
+      },
+      fr: {
+        name: "Calculateur de capacité RAID",
+        description:
+          "Comparez l’espace utilisable en TB et TiB, l’efficacité du stockage et la tolérance aux pannes pour RAID 0, 1, 5, 6 et 10. Planifiez un NAS avec des disques de même capacité.",
+      },
+      he: {
+        name: "מחשבון נפח RAID",
+        description:
+          "השוו נפח זמין ב־TB וב־TiB, יעילות אחסון ועמידות לתקלות כוננים ב־RAID 0, 1, 5, 6 ו־10. תכננו NAS עם כוננים בנפח זהה.",
+      },
+      hi: {
+        name: "RAID क्षमता कैलकुलेटर",
+        description:
+          "RAID 0, 1, 5, 6 और 10 की उपयोगी जगह TB और TiB में, स्टोरेज दक्षता और ड्राइव विफलता सहनशीलता की तुलना करें। समान क्षमता वाली ड्राइव से NAS की योजना बनाएँ।",
+      },
+      id: {
+        name: "Kalkulator Kapasitas RAID",
+        description:
+          "Bandingkan ruang yang dapat digunakan dalam TB dan TiB, efisiensi penyimpanan, dan toleransi kegagalan drive untuk RAID 0, 1, 5, 6, dan 10. Rencanakan NAS dengan drive berkapasitas sama.",
+      },
+      it: {
+        name: "Calcolatore capacità RAID",
+        description:
+          "Confronta spazio utilizzabile in TB e TiB, efficienza di archiviazione e tolleranza ai guasti per RAID 0, 1, 5, 6 e 10. Pianifica un NAS con dischi di uguale capacità.",
+      },
+      ja: {
+        name: "RAID 容量計算機",
+        description:
+          "RAID 0、1、5、6、10 の使用可能容量を TB と TiB で比較し、容量効率と耐障害性を確認。同容量ドライブを使う NAS を計画できます。",
+      },
+      ko: {
+        name: "RAID 용량 계산기",
+        description:
+          "RAID 0, 1, 5, 6, 10의 사용 가능 용량을 TB와 TiB로 비교하고 저장 효율과 드라이브 장애 허용 수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kapasiti RAID",
+        description:
+          "Bandingkan ruang boleh guna dalam TB dan TiB, kecekapan storan dan toleransi kegagalan pemacu bagi RAID 0, 1, 5, 6 dan 10. Rancang NAS dengan pemacu sama kapasiti.",
+      },
+      nl: {
+        name: "RAID-capaciteitscalculator",
+        description:
+          "Vergelijk bruikbare ruimte in TB en TiB, opslagefficiëntie en tolerantie voor schijfuitval voor RAID 0, 1, 5, 6 en 10. Plan een NAS met even grote schijven.",
+      },
+      no: {
+        name: "RAID-kapasitetskalkulator",
+        description:
+          "Sammenlign brukbar plass i TB og TiB, lagringseffektivitet og toleranse for diskfeil for RAID 0, 1, 5, 6 og 10. Planlegg en NAS med like store disker.",
+      },
+      pl: {
+        name: "Kalkulator pojemności RAID",
+        description:
+          "Porównaj pojemność użytkową w TB i TiB, efektywność wykorzystania dysków oraz odporność na awarie dla RAID 0, 1, 5, 6 i 10. Zaplanuj NAS z dyskami o równej pojemności.",
+      },
+      pt: {
+        name: "Calculadora de capacidade RAID",
+        description:
+          "Compare o espaço utilizável em TB e TiB, a eficiência de armazenamento e a tolerância a falhas de RAID 0, 1, 5, 6 e 10. Planeje um NAS com discos de mesma capacidade.",
+      },
+      ru: {
+        name: "Калькулятор ёмкости RAID",
+        description:
+          "Сравните полезную ёмкость в ТБ и ТиБ, эффективность использования дисков и отказоустойчивость RAID 0, 1, 5, 6 и 10. Спланируйте NAS с дисками одинакового размера.",
+      },
+      sv: {
+        name: "RAID-kapacitetskalkylator",
+        description:
+          "Jämför användbart utrymme i TB och TiB, lagringseffektivitet och feltolerans för RAID 0, 1, 5, 6 och 10. Planera en NAS med lika stora diskar.",
+      },
+      th: {
+        name: "เครื่องคำนวณความจุ RAID",
+        description:
+          "เปรียบเทียบพื้นที่ใช้งานเป็น TB และ TiB ประสิทธิภาพพื้นที่จัดเก็บ และจำนวนไดรฟ์ที่เสียได้สำหรับ RAID 0, 1, 5, 6 และ 10 เพื่อวางแผน NAS ที่ใช้ไดรฟ์ขนาดเท่ากัน",
+      },
+      tr: {
+        name: "RAID Kapasite Hesaplayıcı",
+        description:
+          "RAID 0, 1, 5, 6 ve 10 için TB ve TiB cinsinden kullanılabilir alanı, depolama verimliliğini ve disk arızası toleransını karşılaştırın. Eşit kapasiteli disklerle NAS planlayın.",
+      },
+      vi: {
+        name: "Công cụ tính dung lượng RAID",
+        description:
+          "So sánh dung lượng sử dụng theo TB và TiB, hiệu suất lưu trữ và số ổ có thể hỏng của RAID 0, 1, 5, 6 và 10. Lên kế hoạch NAS với các ổ cùng dung lượng.",
+      },
+      "zh-CN": {
+        name: "RAID 容量计算器",
+        description:
+          "比较 RAID 0、1、5、6 和 10 的可用容量、存储效率及硬盘故障容忍数，为同容量硬盘的 NAS 规划存储。",
+      },
+      "zh-TW": {
+        name: "RAID 容量計算機",
+        description:
+          "比較 RAID 0、1、5、6 和 10 的可用容量、儲存效率及硬碟故障容忍數，規劃使用相同容量硬碟的 NAS。",
+      },
+    },
+    relatedTools: [
+      "download-time-calculator",
+      "unit-converter",
+      "file-checksum-verifier",
+    ],
+  },
+  {
     slug: "random-coordinate-generator",
     category: "random",
     icon: "map",
@@ -269142,6 +269283,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "place-card-maker",
       "business-card-maker",
       "bulk-barcode-label-generator",
+    ],
+  },
+  "raid-calculator": {
+    slug: "raid-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "hard-drive",
+    tags: [
+      "RAID calculator",
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "RAID 6",
+      "RAID 10",
+      "NAS",
+      "disk array",
+      "usable storage",
+      "fault tolerance",
+      "TB to TiB",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعة RAID",
+        description:
+          "قارن المساحة المتاحة بوحدتي TB وTiB وكفاءة التخزين وتحمل أعطال الأقراص في RAID 0 و1 و5 و6 و10. خطط لجهاز NAS بأقراص متساوية السعة.",
+      },
+      de: {
+        name: "RAID-Kapazitätsrechner",
+        description:
+          "Vergleichen Sie nutzbaren Speicher in TB und TiB, Speichereffizienz und Ausfallsicherheit für RAID 0, 1, 5, 6 und 10. Planen Sie ein NAS mit gleich großen Laufwerken.",
+      },
+      en: {
+        name: "RAID Capacity Calculator",
+        description:
+          "Compare usable space in TB and TiB, storage efficiency and drive failure tolerance for RAID 0, 1, 5, 6 and 10. Plan a NAS with equal-sized drives.",
+      },
+      es: {
+        name: "Calculadora de capacidad RAID",
+        description:
+          "Compara el espacio utilizable en TB y TiB, la eficiencia de almacenamiento y la tolerancia a fallos de RAID 0, 1, 5, 6 y 10. Planifica un NAS con unidades de igual capacidad.",
+      },
+      fr: {
+        name: "Calculateur de capacité RAID",
+        description:
+          "Comparez l’espace utilisable en TB et TiB, l’efficacité du stockage et la tolérance aux pannes pour RAID 0, 1, 5, 6 et 10. Planifiez un NAS avec des disques de même capacité.",
+      },
+      he: {
+        name: "מחשבון נפח RAID",
+        description:
+          "השוו נפח זמין ב־TB וב־TiB, יעילות אחסון ועמידות לתקלות כוננים ב־RAID 0, 1, 5, 6 ו־10. תכננו NAS עם כוננים בנפח זהה.",
+      },
+      hi: {
+        name: "RAID क्षमता कैलकुलेटर",
+        description:
+          "RAID 0, 1, 5, 6 और 10 की उपयोगी जगह TB और TiB में, स्टोरेज दक्षता और ड्राइव विफलता सहनशीलता की तुलना करें। समान क्षमता वाली ड्राइव से NAS की योजना बनाएँ।",
+      },
+      id: {
+        name: "Kalkulator Kapasitas RAID",
+        description:
+          "Bandingkan ruang yang dapat digunakan dalam TB dan TiB, efisiensi penyimpanan, dan toleransi kegagalan drive untuk RAID 0, 1, 5, 6, dan 10. Rencanakan NAS dengan drive berkapasitas sama.",
+      },
+      it: {
+        name: "Calcolatore capacità RAID",
+        description:
+          "Confronta spazio utilizzabile in TB e TiB, efficienza di archiviazione e tolleranza ai guasti per RAID 0, 1, 5, 6 e 10. Pianifica un NAS con dischi di uguale capacità.",
+      },
+      ja: {
+        name: "RAID 容量計算機",
+        description:
+          "RAID 0、1、5、6、10 の使用可能容量を TB と TiB で比較し、容量効率と耐障害性を確認。同容量ドライブを使う NAS を計画できます。",
+      },
+      ko: {
+        name: "RAID 용량 계산기",
+        description:
+          "RAID 0, 1, 5, 6, 10의 사용 가능 용량을 TB와 TiB로 비교하고 저장 효율과 드라이브 장애 허용 수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kapasiti RAID",
+        description:
+          "Bandingkan ruang boleh guna dalam TB dan TiB, kecekapan storan dan toleransi kegagalan pemacu bagi RAID 0, 1, 5, 6 dan 10. Rancang NAS dengan pemacu sama kapasiti.",
+      },
+      nl: {
+        name: "RAID-capaciteitscalculator",
+        description:
+          "Vergelijk bruikbare ruimte in TB en TiB, opslagefficiëntie en tolerantie voor schijfuitval voor RAID 0, 1, 5, 6 en 10. Plan een NAS met even grote schijven.",
+      },
+      no: {
+        name: "RAID-kapasitetskalkulator",
+        description:
+          "Sammenlign brukbar plass i TB og TiB, lagringseffektivitet og toleranse for diskfeil for RAID 0, 1, 5, 6 og 10. Planlegg en NAS med like store disker.",
+      },
+      pl: {
+        name: "Kalkulator pojemności RAID",
+        description:
+          "Porównaj pojemność użytkową w TB i TiB, efektywność wykorzystania dysków oraz odporność na awarie dla RAID 0, 1, 5, 6 i 10. Zaplanuj NAS z dyskami o równej pojemności.",
+      },
+      pt: {
+        name: "Calculadora de capacidade RAID",
+        description:
+          "Compare o espaço utilizável em TB e TiB, a eficiência de armazenamento e a tolerância a falhas de RAID 0, 1, 5, 6 e 10. Planeje um NAS com discos de mesma capacidade.",
+      },
+      ru: {
+        name: "Калькулятор ёмкости RAID",
+        description:
+          "Сравните полезную ёмкость в ТБ и ТиБ, эффективность использования дисков и отказоустойчивость RAID 0, 1, 5, 6 и 10. Спланируйте NAS с дисками одинакового размера.",
+      },
+      sv: {
+        name: "RAID-kapacitetskalkylator",
+        description:
+          "Jämför användbart utrymme i TB och TiB, lagringseffektivitet och feltolerans för RAID 0, 1, 5, 6 och 10. Planera en NAS med lika stora diskar.",
+      },
+      th: {
+        name: "เครื่องคำนวณความจุ RAID",
+        description:
+          "เปรียบเทียบพื้นที่ใช้งานเป็น TB และ TiB ประสิทธิภาพพื้นที่จัดเก็บ และจำนวนไดรฟ์ที่เสียได้สำหรับ RAID 0, 1, 5, 6 และ 10 เพื่อวางแผน NAS ที่ใช้ไดรฟ์ขนาดเท่ากัน",
+      },
+      tr: {
+        name: "RAID Kapasite Hesaplayıcı",
+        description:
+          "RAID 0, 1, 5, 6 ve 10 için TB ve TiB cinsinden kullanılabilir alanı, depolama verimliliğini ve disk arızası toleransını karşılaştırın. Eşit kapasiteli disklerle NAS planlayın.",
+      },
+      vi: {
+        name: "Công cụ tính dung lượng RAID",
+        description:
+          "So sánh dung lượng sử dụng theo TB và TiB, hiệu suất lưu trữ và số ổ có thể hỏng của RAID 0, 1, 5, 6 và 10. Lên kế hoạch NAS với các ổ cùng dung lượng.",
+      },
+      "zh-CN": {
+        name: "RAID 容量计算器",
+        description:
+          "比较 RAID 0、1、5、6 和 10 的可用容量、存储效率及硬盘故障容忍数，为同容量硬盘的 NAS 规划存储。",
+      },
+      "zh-TW": {
+        name: "RAID 容量計算機",
+        description:
+          "比較 RAID 0、1、5、6 和 10 的可用容量、儲存效率及硬碟故障容忍數，規劃使用相同容量硬碟的 NAS。",
+      },
+    },
+    relatedTools: [
+      "download-time-calculator",
+      "unit-converter",
+      "file-checksum-verifier",
     ],
   },
   "random-coordinate-generator": {

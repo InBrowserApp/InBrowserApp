@@ -1,0 +1,17 @@
+{
+  "count": "Discos ativos",
+  "size": "Capacidade por disco",
+  "unit": "Unidade de capacidade",
+  "raw": "Capacidade bruta",
+  "usable": "Capacidade utilizável",
+  "efficiency": "Eficiência de armazenamento",
+  "failures": "Falhas de disco toleradas",
+  "minimum3": "Exige pelo menos 3 discos",
+  "minimum4": "Exige pelo menos 4 discos",
+  "pairs": "Exige número par de discos, no mínimo 4",
+  "countError": "Digite um número inteiro de 2 a 1024.",
+  "sizeError": "Digite uma capacidade de 1 GB a 1000 TB em GB inteiros.",
+  "empty": "Informe o número de discos e a capacidade de cada um para comparar os níveis RAID.",
+  "note": "Conte apenas discos ativos de mesma capacidade, sem discos sobressalentes. O espaço é mostrado antes da formatação.",
+  "tolerance": "O número de falhas abrange qualquer combinação de discos. O RAID 10 pode suportar falhas adicionais se cada par espelhado mantiver um disco funcionando."
+}

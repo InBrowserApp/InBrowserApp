@@ -4288,6 +4288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raffle-ticket-generator",
   },
   {
+    category: "device",
+    name: "Kalkulator Kapasiti RAID",
+    slug: "raid-calculator",
+  },
+  {
     category: "random",
     name: "Penjana Koordinat Rawak",
     slug: "random-coordinate-generator",

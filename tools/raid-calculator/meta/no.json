@@ -1,0 +1,4 @@
+{
+  "name": "RAID-kapasitetskalkulator",
+  "description": "Sammenlign brukbar plass i TB og TiB, lagringseffektivitet og toleranse for diskfeil for RAID 0, 1, 5, 6 og 10. Planlegg en NAS med like store disker."
+}

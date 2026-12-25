@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kapasitas RAID",
+  "description": "Bandingkan ruang yang dapat digunakan dalam TB dan TiB, efisiensi penyimpanan, dan toleransi kegagalan drive untuk RAID 0, 1, 5, 6, dan 10. Rencanakan NAS dengan drive berkapasitas sama."
+}

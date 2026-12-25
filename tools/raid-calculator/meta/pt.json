@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de capacidade RAID",
+  "description": "Compare o espaço utilizável em TB e TiB, a eficiência de armazenamento e a tolerância a falhas de RAID 0, 1, 5, 6 e 10. Planeje um NAS com discos de mesma capacidade."
+}

@@ -1,0 +1,17 @@
+{
+  "count": "Disques actifs",
+  "size": "Capacité par disque",
+  "unit": "Unité de capacité",
+  "raw": "Capacité brute",
+  "usable": "Capacité utilisable",
+  "efficiency": "Efficacité du stockage",
+  "failures": "Pannes de disques tolérées",
+  "minimum3": "Au moins 3 disques requis",
+  "minimum4": "Au moins 4 disques requis",
+  "pairs": "Nombre pair de disques requis, au moins 4",
+  "countError": "Saisissez un entier de 2 à 1024.",
+  "sizeError": "Saisissez une capacité de 1 GB à 1000 TB, en GB entiers.",
+  "empty": "Saisissez le nombre de disques et leur capacité pour comparer les niveaux RAID.",
+  "note": "Comptez uniquement les disques actifs de même capacité, sans les disques de secours. L’espace indiqué est celui avant formatage.",
+  "tolerance": "Le nombre de pannes concerne toute combinaison de disques. RAID 10 peut supporter d’autres pannes si chaque paire en miroir conserve un disque fonctionnel."
+}

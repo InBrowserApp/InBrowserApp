@@ -4288,6 +4288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raffle-ticket-generator",
   },
   {
+    category: "device",
+    name: "RAID क्षमता कैलकुलेटर",
+    slug: "raid-calculator",
+  },
+  {
     category: "random",
     name: "रैंडम निर्देशांक जनरेटर",
     slug: "random-coordinate-generator",

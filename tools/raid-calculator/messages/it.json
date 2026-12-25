@@ -1,0 +1,17 @@
+{
+  "count": "Dischi attivi",
+  "size": "Capacità per disco",
+  "unit": "Unità di capacità",
+  "raw": "Capacità grezza",
+  "usable": "Capacità utilizzabile",
+  "efficiency": "Efficienza di archiviazione",
+  "failures": "Guasti ai dischi tollerati",
+  "minimum3": "Servono almeno 3 dischi",
+  "minimum4": "Servono almeno 4 dischi",
+  "pairs": "Serve un numero pari di dischi, almeno 4",
+  "countError": "Inserisci un numero intero da 2 a 1024.",
+  "sizeError": "Inserisci una capacità da 1 GB a 1000 TB in GB interi.",
+  "empty": "Inserisci il numero di dischi e la capacità di ciascuno per confrontare i livelli RAID.",
+  "note": "Conta solo i dischi attivi di uguale capacità, esclusi quelli di riserva. Lo spazio è indicato prima della formattazione.",
+  "tolerance": "Il numero di guasti copre qualsiasi combinazione di dischi. RAID 10 può sopportare altri guasti se ogni coppia speculare mantiene un disco funzionante."
+}

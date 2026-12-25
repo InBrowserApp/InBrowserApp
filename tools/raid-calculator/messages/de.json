@@ -1,0 +1,17 @@
+{
+  "count": "Aktive Laufwerke",
+  "size": "Kapazität pro Laufwerk",
+  "unit": "Einheit der Laufwerkskapazität",
+  "raw": "Rohkapazität",
+  "usable": "Nutzbare Kapazität",
+  "efficiency": "Speichereffizienz",
+  "failures": "Tolerierte Ausfälle",
+  "minimum3": "Mindestens 3 Laufwerke erforderlich",
+  "minimum4": "Mindestens 4 Laufwerke erforderlich",
+  "pairs": "Gerade Anzahl, mindestens 4 Laufwerke erforderlich",
+  "countError": "Geben Sie eine ganze Zahl von 2 bis 1024 ein.",
+  "sizeError": "Geben Sie eine Kapazität von 1 GB bis 1000 TB in ganzen GB ein.",
+  "empty": "Geben Sie die Anzahl und Kapazität der Laufwerke ein, um RAID-Level zu vergleichen.",
+  "note": "Nur gleich große aktive Laufwerke zählen, keine Reservelaufwerke. Der Speicherplatz wird vor der Formatierung angezeigt.",
+  "tolerance": "Die Anzahl gilt für beliebige Kombinationen ausgefallener Laufwerke. RAID 10 kann weitere Ausfälle überstehen, solange in jedem gespiegelten Paar ein Laufwerk funktioniert."
+}

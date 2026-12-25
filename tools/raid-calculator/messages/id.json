@@ -1,0 +1,17 @@
+{
+  "count": "Drive aktif",
+  "size": "Kapasitas per drive",
+  "unit": "Satuan kapasitas",
+  "raw": "Kapasitas mentah",
+  "usable": "Kapasitas tersedia",
+  "efficiency": "Efisiensi penyimpanan",
+  "failures": "Toleransi kegagalan",
+  "minimum3": "Perlu setidaknya 3 drive",
+  "minimum4": "Perlu setidaknya 4 drive",
+  "pairs": "Perlu jumlah drive genap, minimal 4",
+  "countError": "Masukkan bilangan bulat dari 2 hingga 1024.",
+  "sizeError": "Masukkan kapasitas dari 1 GB hingga 1000 TB dalam GB utuh.",
+  "empty": "Masukkan jumlah dan kapasitas per drive untuk membandingkan tingkat RAID.",
+  "note": "Hitung hanya drive berkapasitas sama, tanpa drive cadangan. Ruang ditampilkan sebelum pemformatan.",
+  "tolerance": "Jumlah kegagalan berlaku untuk kombinasi drive apa pun. RAID 10 dapat bertahan dari kegagalan tambahan jika setiap pasangan cermin memiliki satu drive yang berfungsi."
+}

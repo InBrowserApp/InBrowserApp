@@ -1,0 +1,17 @@
+{
+  "count": "Aktiva diskar",
+  "size": "Kapacitet per disk",
+  "unit": "Enhet för diskkapacitet",
+  "raw": "Råkapacitet",
+  "usable": "Användbar kapacitet",
+  "efficiency": "Effektivitet",
+  "failures": "Tolererade diskfel",
+  "minimum3": "Kräver minst 3 diskar",
+  "minimum4": "Kräver minst 4 diskar",
+  "pairs": "Kräver ett jämnt antal diskar, minst 4",
+  "countError": "Ange ett heltal från 2 till 1024.",
+  "sizeError": "Ange en kapacitet från 1 GB till 1000 TB i hela GB.",
+  "empty": "Ange antal diskar och kapacitet per disk för att jämföra RAID-nivåer.",
+  "note": "Räkna bara aktiva diskar av samma storlek, utan reservdiskar. Utrymmet visas före formatering.",
+  "tolerance": "Antalet fel gäller valfri kombination av diskar. RAID 10 kan klara fler fel om varje speglat par har en fungerande disk kvar."
+}
