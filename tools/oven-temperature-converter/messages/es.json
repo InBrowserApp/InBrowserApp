@@ -1,0 +1,15 @@
+{
+  "settings": "Ajustes del horno",
+  "hint": "Cambia un ajuste para actualizar los otros tres.",
+  "fahrenheit": "Horno convencional (°F)",
+  "celsius": "Horno convencional (°C)",
+  "fan": "Horno con ventilador (°C)",
+  "gas": "Gas Mark británico",
+  "chart": "Tabla de temperatura del horno",
+  "fanShort": "Ventilador °C",
+  "gasShort": "Gas Mark",
+  "note": "Son temperaturas aproximadas. Si tu horno ajusta automáticamente la temperatura para convección, introduce la temperatura convencional.",
+  "copy": "Copiar ajustes",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

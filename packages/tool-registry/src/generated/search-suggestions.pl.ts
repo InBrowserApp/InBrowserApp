@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Przelicznik temperatury piekarnika",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator płacy za nadgodziny",
     slug: "overtime-pay-calculator",

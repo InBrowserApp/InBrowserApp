@@ -1,0 +1,15 @@
+{
+  "settings": "Ofeneinstellungen",
+  "hint": "Ändere einen Wert, um die anderen drei zu aktualisieren.",
+  "fahrenheit": "Ober-/Unterhitze (°F)",
+  "celsius": "Ober-/Unterhitze (°C)",
+  "fan": "Umluft (°C)",
+  "gas": "UK Gas Mark",
+  "chart": "Ofentemperatur-Tabelle",
+  "fanShort": "Umluft °C",
+  "gasShort": "Gas Mark",
+  "note": "Dies sind ungefähre Backtemperaturen. Wenn dein Ofen die Umlufttemperatur automatisch anpasst, gib die Temperatur für Ober-/Unterhitze ein.",
+  "copy": "Einstellungen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

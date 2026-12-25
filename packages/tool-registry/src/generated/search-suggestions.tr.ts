@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Fırın Sıcaklığı Dönüştürücü",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Fazla Mesai Ücreti Hesaplama",
     slug: "overtime-pay-calculator",

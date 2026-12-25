@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Oventemperatuur omrekenen",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Overwerkloon berekenen",
     slug: "overtime-pay-calculator",

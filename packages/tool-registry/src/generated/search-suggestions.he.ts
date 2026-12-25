@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "ממיר טמפרטורות תנור",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "מחשבון שכר שעות נוספות",
     slug: "overtime-pay-calculator",

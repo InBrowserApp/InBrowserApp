@@ -1,0 +1,15 @@
+{
+  "settings": "Fırın ayarları",
+  "hint": "Diğer üçünü güncellemek için herhangi bir ayarı değiştirin.",
+  "fahrenheit": "Fansız fırın (°F)",
+  "celsius": "Fansız fırın (°C)",
+  "fan": "Fanlı fırın (°C)",
+  "gas": "İngiliz gaz derecesi",
+  "chart": "Fırın sıcaklığı tablosu",
+  "fanShort": "Fanlı °C",
+  "gasShort": "Gaz derecesi",
+  "note": "Bunlar yaklaşık pişirme ayarlarıdır. Fırınınız fanlı pişirme için sıcaklığı otomatik ayarlıyorsa fansız sıcaklığı girin.",
+  "copy": "Ayarları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

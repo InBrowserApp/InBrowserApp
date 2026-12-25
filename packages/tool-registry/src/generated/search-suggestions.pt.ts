@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Conversor de temperatura do forno",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Calculadora de horas extras",
     slug: "overtime-pay-calculator",

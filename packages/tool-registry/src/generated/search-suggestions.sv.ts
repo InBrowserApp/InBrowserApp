@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Omvandla ugnstemperatur",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Beräkna övertidslön",
     slug: "overtime-pay-calculator",

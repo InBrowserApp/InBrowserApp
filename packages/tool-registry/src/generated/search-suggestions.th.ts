@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "ตัวแปลงอุณหภูมิเตาอบ",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณค่าล่วงเวลา",
     slug: "overtime-pay-calculator",

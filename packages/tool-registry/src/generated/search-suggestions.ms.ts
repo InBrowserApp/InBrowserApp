@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Penukar Suhu Ketuhar",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator Bayaran Kerja Lebih Masa",
     slug: "overtime-pay-calculator",

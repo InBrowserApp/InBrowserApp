@@ -3698,6 +3698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "osm-pbf-preview",
   },
   {
+    category: "math",
+    name: "Chuyển đổi nhiệt độ lò nướng",
+    slug: "oven-temperature-converter",
+  },
+  {
     category: "finance",
     name: "Máy tính tiền làm thêm giờ",
     slug: "overtime-pay-calculator",

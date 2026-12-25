@@ -1,0 +1,15 @@
+{
+  "settings": "Ugnsinställningar",
+  "hint": "Ändra en inställning för att uppdatera de andra tre.",
+  "fahrenheit": "Över- och undervärme (°F)",
+  "celsius": "Över- och undervärme (°C)",
+  "fan": "Varmluft (°C)",
+  "gas": "Brittisk Gas Mark",
+  "chart": "Tabell för ugnstemperatur",
+  "fanShort": "Varmluft °C",
+  "gasShort": "Gas Mark",
+  "note": "Detta är ungefärliga baktemperaturer. Om ugnen automatiskt justerar temperaturen för varmluft, ange temperaturen för över- och undervärme.",
+  "copy": "Kopiera inställningar",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

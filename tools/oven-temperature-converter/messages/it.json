@@ -1,0 +1,15 @@
+{
+  "settings": "Impostazioni del forno",
+  "hint": "Modifica un valore per aggiornare gli altri tre.",
+  "fahrenheit": "Forno statico (°F)",
+  "celsius": "Forno statico (°C)",
+  "fan": "Forno ventilato (°C)",
+  "gas": "Gas Mark britannico",
+  "chart": "Tabella temperature del forno",
+  "fanShort": "Ventilato °C",
+  "gasShort": "Gas Mark",
+  "note": "Queste temperature di cottura sono approssimative. Se il forno regola automaticamente la temperatura per la convezione, inserisci la temperatura statica.",
+  "copy": "Copia impostazioni",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
