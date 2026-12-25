@@ -92,6 +92,11 @@ test("rejects out-of-range values and supports localized digits", () => {
   expect(run({ years: "๒๐", rate: "७", monthly: "２００" }).result).toEqual(
     run().result
   )
+  expect(run({ years: "۲۰", initial: "١٠٠٠٠" }).result).toEqual(run().result)
+  expect(run({ initial: "10²" }).errors.initial).toBe("invalid")
+  expect(run({ a: "-0" }).result?.a.ratio).toBe("0%")
+  expect(run({ a: "0.5¹" }).errors.a).toBe("invalid")
+  expect(run({ a: "0,5", b: "1" }, "vi").result?.a.ratio).toContain("0,5")
   for (const key of Object.keys(example))
     expect(run({ [key]: "" }).result).toBeNull()
 })

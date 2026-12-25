@@ -7,7 +7,7 @@
   "a": "Quỹ A",
   "b": "Quỹ B",
   "fees": "Tỷ lệ chi phí hàng năm (%)",
-  "hint": "Dùng cùng một loại tiền. Nhập 0.5 cho phí 0,5%.",
+  "hint": "Dùng cùng một loại tiền. Nhập 0,5 cho phí 0,5%.",
   "results": "So sánh phí",
   "gap": "Chênh lệch số dư cuối kỳ",
   "higher": "{fund} cao hơn {value}",

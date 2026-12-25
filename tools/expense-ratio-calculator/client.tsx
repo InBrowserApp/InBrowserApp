@@ -87,7 +87,14 @@ export default function ExpenseRatioCalculator({
           }
           className="h-11 tabular-nums md:text-base"
           aria-invalid={!!error}
-          aria-describedby={error ? id + key + "error" : undefined}
+          aria-describedby={
+            [
+              (key === "a" || key === "b") && id + "hint",
+              error && id + key + "error",
+            ]
+              .filter(Boolean)
+              .join(" ") || undefined
+          }
           value={input[key]}
           onChange={(e) =>
             setInput({
@@ -136,7 +143,9 @@ export default function ExpenseRatioCalculator({
           <legend className="pe-2 text-sm font-medium">{m.fees}</legend>
           <div className="grid grid-cols-2 gap-3">{funds.map(field)}</div>
         </fieldset>
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
+        <p id={id + "hint"} className="text-sm text-muted-foreground">
+          {m.hint}
+        </p>
       </fieldset>
       <section className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">

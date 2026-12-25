@@ -1,6 +1,5 @@
 /// <reference lib="es2023.intl" />
 import { parseDecimalText } from "@workspace/localized-number"
-import { normalizeDigits } from "@workspace/ui/lib/file-size-input"
 import Decimal from "decimal.js"
 
 const D = Decimal.clone({ precision: 60 })
@@ -19,8 +18,11 @@ type Issue =
 export function calculate(input: InputValues, lang: string) {
   const errors: Partial<Record<Field, Issue>> = {}
   function read(key: Field) {
-    const text = normalizeDigits(input[key])
+    const text = input[key]
+      .trim()
+      .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
       .replaceAll("−", "-")
+      .replace(/[٠-٩۰-۹]/g, (d) => String(d.charCodeAt(0) & 15))
       .replace(/[०-९๐-๙]/g, (d) =>
         String("०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙".indexOf(d) % 10)
       )
@@ -77,10 +79,10 @@ export function calculate(input: InputValues, lang: string) {
   const money = (n: Decimal) => formatter.format(n.toFixed(2) as `${number}`)
   function summarize(fund: ReturnType<typeof project>, fee: Decimal) {
     return {
-      ratio: fee
-        .div(100)
-        .toNumber()
-        .toLocaleString(lang, { style: "percent", maximumFractionDigits: 4 }),
+      ratio: (fee.div(100).toNumber() || 0).toLocaleString(lang, {
+        style: "percent",
+        maximumFractionDigits: 4,
+      }),
       ending: money(fund.ending),
       paid: money(fund.paid),
       impact: money(baseline.minus(fund.ending)),
