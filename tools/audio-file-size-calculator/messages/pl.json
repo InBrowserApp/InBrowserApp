@@ -22,7 +22,7 @@
   "clock": "Godziny : minuty : sekundy, zaokrąglone w dół",
   "minute": "Miejsce na minutę",
   "note": "Zostaw miejsce na nagłówki i metadane. Rzeczywisty bitrate może się różnić.",
-  "timeError": "Podaj dodatni czas trwania. Godziny i minuty muszą być całkowite, a sekundy nieujemne.",
+  "timeError": "Podaj dodatni czas trwania. Godziny i minuty muszą być nieujemnymi liczbami całkowitymi, a sekundy nieujemne.",
   "positive": "Podaj liczbę większą od zera.",
   "integer": "Podaj liczbę całkowitą większą od zera.",
   "prompt": "Uzupełnij pola, aby zobaczyć wynik.",

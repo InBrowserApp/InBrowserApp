@@ -22,7 +22,7 @@
   "clock": "Jam : menit : detik, dibulatkan ke bawah",
   "minute": "Ruang per menit",
   "note": "Sisakan ruang untuk header dan metadata. Bitrate aktual dapat bervariasi.",
-  "timeError": "Masukkan durasi positif. Gunakan bilangan bulat untuk jam dan menit serta detik yang tidak negatif.",
+  "timeError": "Masukkan durasi positif. Gunakan bilangan bulat nonnegatif untuk jam dan menit serta detik yang tidak negatif.",
   "positive": "Masukkan angka lebih besar dari nol.",
   "integer": "Masukkan bilangan bulat lebih besar dari nol.",
   "prompt": "Lengkapi kolom untuk melihat perkiraan.",

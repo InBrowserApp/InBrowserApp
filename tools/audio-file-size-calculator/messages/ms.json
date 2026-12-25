@@ -22,7 +22,7 @@
   "clock": "Jam : minit : saat, dibundarkan ke bawah",
   "minute": "Ruang per minit",
   "note": "Sediakan ruang tambahan untuk pengepala dan metadata. Kadar bit sebenar mungkin berbeza.",
-  "timeError": "Masukkan tempoh positif. Gunakan nombor bulat untuk jam dan minit serta saat yang tidak negatif.",
+  "timeError": "Masukkan tempoh positif. Gunakan nombor bulat bukan negatif untuk jam dan minit serta saat yang tidak negatif.",
   "positive": "Masukkan nombor lebih besar daripada sifar.",
   "integer": "Masukkan nombor bulat lebih besar daripada sifar.",
   "prompt": "Lengkapkan medan untuk melihat anggaran.",

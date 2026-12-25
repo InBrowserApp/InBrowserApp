@@ -22,7 +22,7 @@
   "clock": "Giờ : phút : giây, làm tròn xuống",
   "minute": "Dung lượng mỗi phút",
   "note": "Dành thêm chỗ cho phần đầu tệp và siêu dữ liệu. Bitrate thực tế có thể thay đổi.",
-  "timeError": "Nhập thời lượng lớn hơn 0. Giờ và phút phải là số nguyên, giây không được âm.",
+  "timeError": "Nhập thời lượng lớn hơn 0. Giờ và phút phải là số nguyên không âm, giây không được âm.",
   "positive": "Nhập số lớn hơn 0.",
   "integer": "Nhập số nguyên lớn hơn 0.",
   "prompt": "Điền các trường để xem kết quả ước tính.",

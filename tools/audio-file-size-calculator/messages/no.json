@@ -22,7 +22,7 @@
   "clock": "Timer : minutter : sekunder, avrundet nedover",
   "minute": "Plass per minutt",
   "note": "Sett av ekstra plass til filhoder og metadata. Den faktiske bithastigheten kan variere.",
-  "timeError": "Oppgi en positiv varighet. Timer og minutter må være heltall, og sekunder kan ikke være negative.",
+  "timeError": "Oppgi en positiv varighet. Timer og minutter må være heltall fra null og oppover, og sekunder kan ikke være negative.",
   "positive": "Oppgi et tall større enn null.",
   "integer": "Oppgi et heltall større enn null.",
   "prompt": "Fyll ut feltene for å se anslaget.",

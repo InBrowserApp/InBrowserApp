@@ -22,7 +22,7 @@
   "clock": "Hours : minutes : seconds, rounded down",
   "minute": "Space per minute",
   "note": "Allow extra space for headers and metadata. Actual bitrate may vary.",
-  "timeError": "Enter a positive duration. Use whole hours and minutes and nonnegative seconds.",
+  "timeError": "Enter a positive duration. Use zero or more for each field and whole numbers for hours and minutes.",
   "positive": "Enter a number greater than zero.",
   "integer": "Enter a whole number greater than zero.",
   "prompt": "Complete the fields to see the estimate.",

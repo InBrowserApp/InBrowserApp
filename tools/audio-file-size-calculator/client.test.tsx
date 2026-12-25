@@ -63,13 +63,36 @@ test("changes modes and format, preserves entries, clears and resets", () => {
   click(m.encoded)
   click(m.time)
   expect(screen.getByText("17:21:40")).toBeTruthy()
-  fireEvent.change(screen.getByLabelText(m.bitrate), {
-    target: { value: "64" },
-  })
+  fireEvent.change(
+    screen.getByRole("textbox", { name: m.bitrate + " (kbps)" }),
+    {
+      target: { value: "64" },
+    }
+  )
   click(m.size)
   expect(screen.getByText("28.8 MB")).toBeTruthy()
   click(m.clear)
   expect(screen.getByText(m.prompt)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("1.0368 GB")).toBeTruthy()
+})
+
+test("flags only invalid duration fields and handles zero as a group", () => {
+  expect(run({ hours: "", minutes: "-1" }).errors).toEqual({
+    minutes: "timeError",
+  })
+  expect(run({ hours: "0", seconds: "0" }).errors).toEqual({
+    hours: "timeError",
+    seconds: "timeError",
+  })
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.minutes), {
+    target: { value: "-1" },
+  })
+  expect(screen.getByLabelText(m.hours).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
+  expect(screen.getByLabelText(m.minutes).getAttribute("aria-invalid")).toBe(
+    "true"
+  )
 })

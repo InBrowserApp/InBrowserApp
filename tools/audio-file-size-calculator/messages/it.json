@@ -22,7 +22,7 @@
   "clock": "Ore : minuti : secondi, arrotondato per difetto",
   "minute": "Spazio al minuto",
   "note": "Prevedi spazio aggiuntivo per intestazioni e metadati. Il bitrate effettivo può variare.",
-  "timeError": "Inserisci una durata positiva. Ore e minuti devono essere interi e i secondi non negativi.",
+  "timeError": "Inserisci una durata positiva. Ore e minuti devono essere interi non negativi e i secondi non negativi.",
   "positive": "Inserisci un numero maggiore di zero.",
   "integer": "Inserisci un numero intero maggiore di zero.",
   "prompt": "Compila i campi per vedere la stima.",

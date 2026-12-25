@@ -22,7 +22,7 @@
   "clock": "Heures : minutes : secondes, arrondi à l’inférieur",
   "minute": "Espace par minute",
   "note": "Prévoyez de l’espace pour les en-têtes et les métadonnées. Le débit réel peut varier.",
-  "timeError": "Indiquez une durée positive. Les heures et les minutes doivent être entières et les secondes positives ou nulles.",
+  "timeError": "Indiquez une durée positive. Aucune valeur ne peut être négative. Utilisez des nombres entiers pour les heures et les minutes.",
   "positive": "Indiquez un nombre supérieur à zéro.",
   "integer": "Indiquez un nombre entier supérieur à zéro.",
   "prompt": "Remplissez les champs pour afficher l’estimation.",

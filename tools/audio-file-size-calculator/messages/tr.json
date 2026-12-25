@@ -22,7 +22,7 @@
   "clock": "Saat : dakika : saniye, aşağı yuvarlanır",
   "minute": "Dakika başına alan",
   "note": "Başlıklar ve üst veriler için ek alan bırakın. Gerçek bit hızı değişebilir.",
-  "timeError": "Pozitif bir süre girin. Saat ve dakika için tam sayı, saniye için negatif olmayan değer kullanın.",
+  "timeError": "Pozitif bir süre girin. Saat ve dakika için negatif olmayan tam sayı, saniye için negatif olmayan değer kullanın.",
   "positive": "Sıfırdan büyük bir sayı girin.",
   "integer": "Sıfırdan büyük bir tam sayı girin.",
   "prompt": "Tahmini görmek için alanları doldurun.",

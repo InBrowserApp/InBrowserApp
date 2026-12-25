@@ -22,7 +22,7 @@
   "clock": "Uren : minuten : seconden, naar beneden afgerond",
   "minute": "Ruimte per minuut",
   "note": "Houd extra ruimte vrij voor headers en metadata. De werkelijke bitsnelheid kan variëren.",
-  "timeError": "Voer een positieve duur in. Gebruik hele uren en minuten en niet-negatieve seconden.",
+  "timeError": "Voer een positieve duur in. Gebruik geen negatieve waarden en vul hele uren en minuten in.",
   "positive": "Voer een getal groter dan nul in.",
   "integer": "Voer een geheel getal groter dan nul in.",
   "prompt": "Vul de velden in om de schatting te zien.",

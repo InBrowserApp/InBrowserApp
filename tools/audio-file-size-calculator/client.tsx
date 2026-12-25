@@ -16,6 +16,7 @@ import {
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const detailKeys = ["bitrate", "minute"] as const
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const select =
@@ -41,8 +42,7 @@ export default function AudioFileSizeCalculator({
           ": " +
           result.main +
           (result.binary ? " · " + result.binary : ""),
-        m.bitrate + ": " + result.bitrate,
-        m.minute + ": " + result.minute,
+        ...detailKeys.map((key) => m[key] + ": " + result[key]),
       ].join("\n")
     : ""
   function amount(key: "capacity" | "channels" | "bitrate") {
@@ -52,7 +52,7 @@ export default function AudioFileSizeCalculator({
     return (
       <div className="grid min-w-0 gap-2" key={key}>
         <Label htmlFor={id + key} className="leading-snug">
-          {m[key]}
+          {m[key]} {key === "bitrate" && <bdi dir="ltr">(kbps)</bdi>}
         </Label>
         <div className="flex items-center gap-2">
           <Input
@@ -83,11 +83,6 @@ export default function AudioFileSizeCalculator({
                 <option key={u}>{u}</option>
               ))}
             </select>
-          )}
-          {key === "bitrate" && (
-            <span className="shrink-0 whitespace-nowrap" dir="ltr">
-              kbps
-            </span>
           )}
         </div>
         {(hint || error) && (
@@ -153,8 +148,8 @@ export default function AudioFileSizeCalculator({
                   onChange={(e) =>
                     setInput({ ...input, [key]: e.target.value })
                   }
-                  aria-invalid={timeError}
-                  aria-describedby={timeError ? id + "error" : undefined}
+                  aria-invalid={!!errors[key]}
+                  aria-describedby={errors[key] ? id + "error" : undefined}
                 />
               </div>
             ))}
@@ -265,7 +260,7 @@ export default function AudioFileSizeCalculator({
                 )}
               </div>
               <dl className="grid gap-3 border-t pt-4 text-sm">
-                {(["bitrate", "minute"] as const).map((key) => (
+                {detailKeys.map((key) => (
                   <div
                     key={key}
                     className="flex flex-wrap justify-between gap-2"

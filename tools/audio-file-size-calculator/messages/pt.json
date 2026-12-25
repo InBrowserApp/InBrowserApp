@@ -22,7 +22,7 @@
   "clock": "Horas : minutos : segundos, arredondado para baixo",
   "minute": "Espaço por minuto",
   "note": "Reserve espaço para cabeçalhos e metadados. A taxa de bits real pode variar.",
-  "timeError": "Informe uma duração positiva. Horas e minutos devem ser inteiros e segundos não negativos.",
+  "timeError": "Informe uma duração positiva. Horas e minutos devem ser inteiros não negativos e segundos não negativos.",
   "positive": "Informe um número maior que zero.",
   "integer": "Informe um número inteiro maior que zero.",
   "prompt": "Preencha os campos para ver a estimativa.",

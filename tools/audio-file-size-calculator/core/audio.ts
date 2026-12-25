@@ -29,7 +29,7 @@ export const sample = {
   unit: "GB" as keyof typeof units,
   pcm: true,
 }
-type Field = (typeof times)[number] | "capacity" | "bitrate" | "channels"
+type Field = keyof typeof emptyFields
 
 export function calculate(input: typeof sample, mode: Mode, lang: string) {
   const errors: Partial<Record<Field, "positive" | "integer" | "timeError">> =
@@ -53,13 +53,16 @@ export function calculate(input: typeof sample, mode: Mode, lang: string) {
     return undefined
   }
   function duration() {
-    if (!times.some((k) => input[k].trim())) return
+    const filled = times.filter((k) => input[k].trim())
+    if (!filled.length) return
     const seconds = new D(read("hours") ?? 0)
       .times(60)
       .plus(read("minutes") ?? 0)
       .times(60)
       .plus(read("seconds") ?? 0)
-    if (seconds.isZero()) errors.seconds = "timeError"
+    if (seconds.isZero() && !times.some((k) => errors[k])) {
+      for (const key of filled) errors[key] = "timeError"
+    }
     return seconds
   }
   const amount = mode === "size" ? duration() : read("capacity")

@@ -22,7 +22,7 @@
   "clock": "Stunden : Minuten : Sekunden, abgerundet",
   "minute": "Speicherplatz pro Minute",
   "note": "Plane zusätzlichen Platz für Header und Metadaten ein. Die tatsächliche Bitrate kann variieren.",
-  "timeError": "Gib eine positive Dauer ein. Stunden und Minuten müssen ganzzahlig, Sekunden dürfen nicht negativ sein.",
+  "timeError": "Gib eine positive Dauer ein. Stunden und Minuten müssen ganze Zahlen ab null sein. Sekunden dürfen nicht negativ sein.",
   "positive": "Gib eine Zahl größer als null ein.",
   "integer": "Gib eine ganze Zahl größer als null ein.",
   "prompt": "Fülle die Felder aus, um die Schätzung zu sehen.",

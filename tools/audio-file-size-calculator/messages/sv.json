@@ -22,7 +22,7 @@
   "clock": "Timmar : minuter : sekunder, avrundat nedåt",
   "minute": "Utrymme per minut",
   "note": "Lämna extra utrymme för filhuvuden och metadata. Den faktiska bithastigheten kan variera.",
-  "timeError": "Ange en positiv längd. Timmar och minuter ska vara heltal och sekunder får inte vara negativa.",
+  "timeError": "Ange en positiv längd. Timmar och minuter ska vara heltal från noll och uppåt, och sekunder får inte vara negativa.",
   "positive": "Ange ett tal större än noll.",
   "integer": "Ange ett heltal större än noll.",
   "prompt": "Fyll i fälten för att se uppskattningen.",
