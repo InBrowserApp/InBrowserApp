@@ -3868,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "finance",
+    name: "Terugverdientijd berekenen",
+    slug: "payback-period-calculator",
+  },
+  {
     category: "crypto",
     name: "PBKDF2-sleutelafleiding",
     slug: "pbkdf2-key-derivation",

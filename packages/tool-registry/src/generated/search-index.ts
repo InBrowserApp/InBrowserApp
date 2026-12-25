@@ -100334,6 +100334,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "payback-period-calculator",
+    category: "finance",
+    icon: "calendar-clock",
+    tags: [
+      "payback period calculator",
+      "discounted payback",
+      "investment recovery",
+      "capital budgeting",
+      "cash flow",
+      "payback time",
+      "equipment savings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة فترة استرداد الاستثمار",
+        description:
+          "قدّر متى تستردّ استثمارك. قارن بين فترة الاسترداد البسيطة والمخصومة لتدفقات نقدية سنوية ثابتة أو متغيّرة، وراجع الرصيد في نهاية كل سنة.",
+      },
+      de: {
+        name: "Amortisationsrechner",
+        description:
+          "Wann rechnet sich deine Investition? Vergleiche statische und dynamische Amortisationszeit für konstante oder wechselnde Cashflows und prüfe die Jahressalden.",
+      },
+      en: {
+        name: "Payback Period Calculator",
+        description:
+          "Estimate when an investment pays for itself. Compare simple and discounted payback periods with fixed or uneven annual cash flows and see yearly balances.",
+      },
+      es: {
+        name: "Calculadora del plazo de recuperación (payback)",
+        description:
+          "Calcula cuándo recuperarás la inversión. Compara el plazo simple y el descontado con flujos de caja anuales fijos o variables y consulta el saldo de cada año.",
+      },
+      fr: {
+        name: "Calculateur du délai de récupération",
+        description:
+          "Estimez le délai de récupération de votre investissement avec ou sans actualisation. Comparez les soldes annuels pour des flux de trésorerie fixes ou variables.",
+      },
+      he: {
+        name: "מחשבון תקופת החזר השקעה",
+        description:
+          "בדקו מתי ההשקעה תחזיר את עצמה. השוו בין תקופת החזר פשוטה ומהוונת לפי תזרימי מזומנים שנתיים קבועים או משתנים, ובדקו את היתרה בסוף כל שנה.",
+      },
+      hi: {
+        name: "पेबैक अवधि कैलकुलेटर",
+        description:
+          "जानें कि निवेश की रकम कितने साल में वापस मिलेगी। हर साल एक समान या अलग-अलग नकदी प्रवाह के आधार पर साधारण और डिस्काउंटेड पेबैक अवधि की तुलना करें और सालाना शेष देखें।",
+      },
+      id: {
+        name: "Kalkulator Payback Period",
+        description:
+          "Hitung berapa lama modal kembali. Bandingkan periode pengembalian sederhana dan terdiskonto untuk arus kas tahunan tetap atau berubah, lalu lihat saldo tiap tahun.",
+      },
+      it: {
+        name: "Calcolatore del tempo di recupero dell’investimento",
+        description:
+          "Stima quando recupererai il capitale investito. Confronta il payback semplice e attualizzato con flussi di cassa annui costanti o variabili e verifica i saldi.",
+      },
+      ja: {
+        name: "投資回収期間計算ツール",
+        description:
+          "初期投資を何年で回収できるか試算します。毎年一定または年ごとに異なるキャッシュフローを入力し、単純回収期間と割引回収期間、各年の累積残高を比較できます。",
+      },
+      ko: {
+        name: "투자 회수기간 계산기",
+        description:
+          "초기 투자금을 회수하는 데 걸리는 기간을 계산하세요. 매년 일정하거나 달라지는 현금흐름으로 단순 회수기간과 할인 회수기간을 비교하고 연도별 잔액을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Bayar Balik Modal",
+        description:
+          "Anggarkan bila modal pelaburan dapat diperoleh semula. Bandingkan tempoh bayar balik biasa dan terdiskaun bagi aliran tunai tahunan tetap atau berubah serta semak baki setiap tahun.",
+      },
+      nl: {
+        name: "Terugverdientijd berekenen",
+        description:
+          "Bereken wanneer je een investering terugverdient. Vergelijk de gewone en de verdisconteerde terugverdientijd bij vaste of wisselende kasstromen per jaar.",
+      },
+      no: {
+        name: "Beregn tilbakebetalingstid",
+        description:
+          "Se når en investering har betalt seg. Sammenlign enkel og diskontert tilbakebetalingstid med faste eller varierende kontantstrømmer og følg saldoen år for år.",
+      },
+      pl: {
+        name: "Kalkulator okresu zwrotu inwestycji",
+        description:
+          "Sprawdź, kiedy inwestycja się zwróci. Porównaj prosty i zdyskontowany okres zwrotu przy stałych lub zmiennych przepływach pieniężnych i zobacz saldo po każdym roku.",
+      },
+      pt: {
+        name: "Calculadora de payback simples e descontado",
+        description:
+          "Calcule em quanto tempo o investimento se paga. Compare o payback simples e o descontado com fluxos de caixa fixos ou variáveis e confira os saldos anuais.",
+      },
+      ru: {
+        name: "Калькулятор срока окупаемости инвестиций",
+        description:
+          "Узнайте, когда окупятся вложения. Сравните простой и дисконтированный сроки окупаемости при постоянных или переменных денежных потоках и проверьте сальдо по годам.",
+      },
+      sv: {
+        name: "Beräkna återbetalningstid",
+        description:
+          "Se när en investering har betalat sig. Jämför enkel och diskonterad återbetalningstid med fasta eller varierande kassaflöden och följ saldot år för år.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะเวลาคืนทุน",
+        description:
+          "คำนวณว่าต้องใช้เวลากี่ปีจึงจะคืนทุน เปรียบเทียบระยะเวลาคืนทุนแบบปกติและแบบคิดลดจากกระแสเงินสดที่คงที่หรือเปลี่ยนไปในแต่ละปี พร้อมดูยอดสะสมรายปี",
+      },
+      tr: {
+        name: "Yatırım Geri Ödeme Süresi Hesaplama",
+        description:
+          "Yatırımın kendini ne zaman amorti edeceğini hesaplayın. Sabit veya değişken yıllık nakit akışlarıyla basit ve iskontolu geri ödeme sürelerini ve yıl sonu bakiyelerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính thời gian hoàn vốn",
+        description:
+          "Ước tính bao lâu thì thu hồi vốn đầu tư. So sánh thời gian hoàn vốn giản đơn và có chiết khấu với dòng tiền cố định hoặc thay đổi từng năm, kèm số dư lũy kế.",
+      },
+      "zh-CN": {
+        name: "投资回收期计算器",
+        description:
+          "输入初始投资额、年折现率和固定或逐年变化的净现金流量，比较静态与动态投资回收期，查看每年累计余额，估算多久能回本。",
+      },
+      "zh-TW": {
+        name: "投資回收期計算機",
+        description:
+          "輸入初始投資、年折現率與固定或逐年變動的淨現金流量，比較簡單回收期和折現回收期，查看各年累計餘額，估算多久能回本。",
+      },
+    },
+  },
+  {
     slug: "pbkdf2-key-derivation",
     category: "crypto",
     icon: "lock",

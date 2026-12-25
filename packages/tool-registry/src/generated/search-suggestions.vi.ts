@@ -3868,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "finance",
+    name: "Máy tính thời gian hoàn vốn",
+    slug: "payback-period-calculator",
+  },
+  {
     category: "crypto",
     name: "Suy xuất khóa PBKDF2",
     slug: "pbkdf2-key-derivation",

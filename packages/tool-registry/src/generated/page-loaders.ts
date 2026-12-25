@@ -958,6 +958,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),
   "password-strength-checker": () =>
     import("@tool/password-strength-checker/page"),
+  "payback-period-calculator": () =>
+    import("@tool/payback-period-calculator/page"),
   "pbkdf2-key-derivation": () => import("@tool/pbkdf2-key-derivation/page"),
   "pcap-viewer": () => import("@tool/pcap-viewer/page"),
   "pcb-bom-cpl-checker": () => import("@tool/pcb-bom-cpl-checker/page"),
