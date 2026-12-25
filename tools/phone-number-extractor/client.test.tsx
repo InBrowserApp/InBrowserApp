@@ -29,6 +29,22 @@ test("separates spreadsheet cells while retaining explicit extensions", () => {
     "+12025550148 ext. 25",
   ])
 })
+test("preserves explicit extensions after punctuation and normalizes local digits", () => {
+  expect(extractPhones("+12025550148, anexo ٠١")).toEqual([
+    "+12025550148 ext. 01",
+  ])
+  expect(
+    extractPhones(
+      "+12025550148, ext. ٢٣\n+12025550148, x۲۴\ntel:+12025550148;ext=２５\n+१ २०२ ५५५ ०१४८; ext. ๒๖\n+๑ ๒๐๒ ๕๕๕ ๐๑๔๘"
+    )
+  ).toEqual([
+    "+12025550148 ext. 23",
+    "+12025550148 ext. 24",
+    "+12025550148 ext. 25",
+    "+12025550148 ext. 26",
+    "+12025550148",
+  ])
+})
 const field = (name: string) =>
   screen.getByRole<HTMLTextAreaElement>("textbox", { name })
 const click = (name: string) =>
@@ -66,7 +82,7 @@ test("copies and downloads the displayed list and clears stale output on overflo
   const input = field(m.input)
   fireEvent.change(input, { target: { value: m.sample.padEnd(50001) } })
   expect(output.value).toBe("")
-  screen.getByText(m.limit)
+  expect(screen.getByRole("alert").textContent).toBe(m.limit)
   expect(input.getAttribute("aria-invalid")).toBe("true")
   click(m.clear)
   expect(input.value).toBe("")

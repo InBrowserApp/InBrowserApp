@@ -73,15 +73,13 @@ export function TextExtractor({
       })
     : matches
   const output = items.join("\n")
-  const status =
-    limitMessage ||
-    (matches.length
-      ? m.counts
-          .replace("{total}", matches.length.toLocaleString(lang))
-          .replace("{count}", items.length.toLocaleString(lang))
-      : input.trim()
-        ? m.none
-        : "")
+  const status = matches.length
+    ? m.counts
+        .replace("{total}", matches.length.toLocaleString(lang))
+        .replace("{count}", items.length.toLocaleString(lang))
+    : !limitMessage && input.trim()
+      ? m.none
+      : ""
   const Action = input ? Eraser : BookOpen
 
   return (
@@ -104,12 +102,21 @@ export function TextExtractor({
             <Action data-icon="inline-start" />
             {input ? m.clear : m.example}
           </Button>
+          {limitMessage && (
+            <p
+              id={id + "-limit"}
+              role="alert"
+              className="w-full text-sm text-destructive"
+            >
+              {limitMessage}
+            </p>
+          )}
         </div>
         <Textarea
           ref={readInput}
           id={id}
           aria-invalid={limitMessage ? true : undefined}
-          aria-describedby={limitMessage ? id + "-status" : undefined}
+          aria-describedby={limitMessage ? id + "-limit" : undefined}
           dir={input ? "auto" : undefined}
           autoComplete="off"
           autoCapitalize="off"
@@ -137,11 +144,7 @@ export function TextExtractor({
           <Label htmlFor={id + "-output"} className="text-base leading-snug">
             {m.output}
           </Label>
-          <span
-            id={id + "-status"}
-            role="status"
-            className="text-sm text-muted-foreground"
-          >
+          <span role="status" className="text-sm text-muted-foreground">
             {status}
           </span>
         </div>
