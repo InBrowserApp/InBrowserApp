@@ -8,13 +8,13 @@ export function Results({
   num,
   ready,
   result,
-  loopError,
 }: {
   messages: Messages
   unit: string
   num: (value: number) => string
   ready: boolean
-} & ReturnType<typeof layout>) {
+  result: ReturnType<typeof layout>["result"]
+}) {
   function distance(n: number) {
     return num(n) + " " + unit
   }
@@ -64,15 +64,7 @@ export function Results({
             ))}
           </dl>
         ) : (
-          <p
-            className={
-              loopError
-                ? "text-sm text-destructive"
-                : "text-sm text-muted-foreground"
-            }
-          >
-            {loopError ? m.loop : m.empty}
-          </p>
+          <p className="text-sm text-muted-foreground">{m.empty}</p>
         )}
       </div>
       {rows?.map((row) => (

@@ -39,7 +39,7 @@ export default function FencePostCalculator({
   const plan = plans[unit]
   const { runs } = plan
   const estimate = layout(plan, lang)
-  const { invalid } = estimate
+  const { invalid, loopError, result } = estimate
   function update(change: Partial<Plan>) {
     setPlans({ ...plans, [unit]: { ...plan, ...change } })
   }
@@ -54,6 +54,7 @@ export default function FencePostCalculator({
   function field(run?: Run, index = 0) {
     const key = run ? String(run.id) : "max"
     const name = id + key
+    const hasError = invalid.has(key)
     return (
       <div className="grid min-w-0 flex-1 gap-2">
         <Label className="block leading-snug" htmlFor={name}>
@@ -67,8 +68,8 @@ export default function FencePostCalculator({
           autoComplete="off"
           inputMode="decimal"
           value={run ? run.length : plan.max}
-          aria-invalid={invalid.has(key)}
-          aria-describedby={invalid.has(key) ? name + "-error" : undefined}
+          aria-invalid={hasError}
+          aria-describedby={hasError ? name + "-error" : undefined}
           onChange={(e) => {
             const value = e.target.value.replace(/\p{Bidi_Control}/gu, "")
             if (run)
@@ -80,7 +81,7 @@ export default function FencePostCalculator({
             else update({ max: value })
           }}
         />
-        {invalid.has(key) && (
+        {hasError && (
           <p
             role="alert"
             id={name + "-error"}
@@ -157,13 +158,25 @@ export default function FencePostCalculator({
         <Label className="min-h-8 cursor-pointer leading-snug">
           <input
             type="checkbox"
+            aria-describedby={id + "-loop"}
+            aria-invalid={!!loopError}
             className="size-4 shrink-0 accent-primary"
             checked={plan.closed}
             onChange={(e) => update({ closed: e.target.checked })}
           />
           {m.closed}
         </Label>
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
+        <p
+          id={id + "-loop"}
+          aria-live="polite"
+          className={
+            loopError
+              ? "text-sm text-destructive"
+              : "text-sm text-muted-foreground"
+          }
+        >
+          {loopError ? m.loop : m.hint}
+        </p>
         <div className="flex flex-wrap gap-2 border-t pt-4">
           <Button
             className={action}
@@ -183,7 +196,15 @@ export default function FencePostCalculator({
           </Button>
         </div>
       </fieldset>
-      <Results messages={m} num={num} unit={unit} ready={ready} {...estimate} />
+      {!loopError && (
+        <Results
+          messages={m}
+          num={num}
+          unit={unit}
+          ready={ready}
+          result={result}
+        />
+      )}
     </div>
   )
 }
