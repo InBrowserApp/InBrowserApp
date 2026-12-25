@@ -2,7 +2,7 @@ import {
   calendarDayDifference,
   parseISODateInput,
 } from "@workspace/calendar-date"
-import { parseDecimalText } from "@workspace/localized-number"
+import { parseNumber } from "@workspace/localized-number"
 import { parseCsv } from "@workspace/record-csv/table"
 
 export function label(text: string) {
@@ -14,10 +14,10 @@ export function label(text: string) {
 
 function percent(raw: string, lang: string) {
   if (!raw) return null
-  const digits = raw.replace(/[%٪％]$/u, "").trim()
-  const value = parseDecimalText(digits, lang, { allowGrouping: false })
-  if (!/^\p{Nd}+$/u.test(digits) || value.kind !== "valid") return NaN
-  return Number(value.value)
+  const digits = raw.replace(/^[%٪％]|[%٪％]$/u, "").trim()
+  if (!/^\p{Nd}+$/u.test(digits)) return undefined
+  const value = parseNumber(digits, lang)
+  return value.kind === "valid" && value.value <= 100 ? value.value : undefined
 }
 
 export function analyze(text: string, lang: string) {
@@ -25,12 +25,11 @@ export function analyze(text: string, lang: string) {
   if (!text.trim()) return { kind: "empty" } as const
   let rows: string[][]
   try {
-    rows = parseCsv(
-      text.trimEnd(),
-      "",
-      "utf-8",
-      text.includes("\t") ? "\t" : undefined
-    ).rows
+    // Optional progress makes column counts unreliable when names include punctuation.
+    const separator = text.match(
+      /([,;\t]) *"?\d{4}-\d{2}-\d{2}"? *\1 *"?\d{4}-/u
+    )?.[1]
+    rows = parseCsv(text.trimEnd(), "", "utf-8", separator).rows
   } catch {
     return { kind: "format" } as const
   }
@@ -47,7 +46,7 @@ export function analyze(text: string, lang: string) {
       Array.from(name).length > 40 ||
       !start ||
       !end ||
-      (progress !== null && !(progress <= 100))
+      progress === undefined
     )
       return { kind: "invalid", row: i + 1 } as const
     if (end < start) return { kind: "reversed", row: i + 1 } as const
@@ -66,7 +65,6 @@ export function analyze(text: string, lang: string) {
   return {
     kind: "valid",
     start,
-    end,
     days,
     tasks: tasks.map((task) => ({
       ...task,

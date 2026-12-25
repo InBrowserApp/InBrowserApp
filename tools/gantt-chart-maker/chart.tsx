@@ -67,7 +67,8 @@ export function Timeline({
     day: "numeric",
   })
   const percent = new Intl.NumberFormat(lang, { style: "percent" })
-  const count = Math.min(6, days)
+  // Rounding six ticks to whole days can put adjacent labels too close together.
+  const count = days <= 6 ? days : days <= 10 ? 4 : 6
   const ticks = Array.from({ length: count }, (_, i) =>
     Math.round((i * (days - 1)) / Math.max(count - 1, 1))
   )
@@ -132,6 +133,7 @@ export function Timeline({
       {rows.map((r, i) => {
         const x = 280 + r.offset * step
         const width = r.duration * step
+        const completed = (width * (r.progress ?? 0)) / 100
         return (
           <g key={i} transform={"translate(0 " + (top + i * 58) + ")"}>
             <path d="M12 58H988" stroke="#e4eaf2" />
@@ -149,13 +151,13 @@ export function Timeline({
               rx={Math.min(5, width / 2)}
               fill={r.progress === null ? "#5487ce" : "#abc9f8"}
             />
-            {r.progress !== null && r.progress > 0 && (
+            {completed > 0 && (
               <rect
                 x={x}
                 y={17}
-                width={(width * r.progress) / 100}
+                width={completed}
                 height={24}
-                rx={Math.min(5, (width * r.progress) / 200)}
+                rx={Math.min(5, completed / 2)}
                 fill="#2255af"
               />
             )}

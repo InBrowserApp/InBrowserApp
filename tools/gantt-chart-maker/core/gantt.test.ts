@@ -36,6 +36,8 @@ test("reports invalid records and limits, including malformed input", () => {
     "A,2024-03-01,2024-02-31",
     one + ",1,2",
     one + ",101",
+    one + ",%50%",
+    one + ",५०",
     one + ",1.5",
     one + ",-9",
     "x".repeat(41) + one,
@@ -56,4 +58,19 @@ test("reports invalid records and limits, including malformed input", () => {
     (one + "\n").repeat(51),
   ])
     expect(analyze(text, "en").kind).toBe("limit")
+})
+test("distinguishes punctuation in task names from date separators", () => {
+  expect(
+    analyze('"Event;2026-01-01;Italy",2026-01-01,2026-01-02', "en").kind
+  ).toBe("valid")
+  for (const [mark, sep] of [
+    [",", ";"],
+    [";", ","],
+  ] as const) {
+    const task = ["A" + mark + " B", "2026-09-01", "2026-09-03"].join(sep)
+    expect(analyze(task + "\n" + task + sep + "%50", "tr")).toMatchObject({
+      kind: "valid",
+      tasks: [{ progress: null }, { progress: 50 }],
+    })
+  }
 })
