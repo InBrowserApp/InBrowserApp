@@ -12,7 +12,7 @@ Kalkylatorn avrundar tillgänglig videobithastighet nedåt till hela kbps. En by
 
 Välj **Filstorlek** och ange genomsnittlig bithastighet för video och ljud. En timme med 8 Mbps video och 128 kbps ljud ger en uppskattad storlek på **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Använd genomsnittliga värden för video med variabel bithastighet. Enbart topphastighet eller upplösning kan inte förutsäga slutstorleken. Containermetadata, undertexter och variationer i kodaren kan göra filen större än gränsen. Lämna marginal och kontrollera den färdiga filen.
 

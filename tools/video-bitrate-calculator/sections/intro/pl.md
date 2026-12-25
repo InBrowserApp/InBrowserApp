@@ -10,9 +10,9 @@ Kalkulator zaokrągla dostępną przepływność wideo w dół do pełnych kbps.
 
 ## Oszacuj rozmiar pliku przed nagraniem
 
-Wybierz **Rozmiar pliku** i wpisz średnie przepływności wideo i audio. Dla godziny wideo 8 Mbps i audio 128 kbps szacowany rozmiar to **3657.6 MB**.
+Wybierz **Rozmiar pliku** i wpisz średnie przepływności wideo i audio. Dla godziny wideo 8 Mbps i audio 128 kbps szacowany rozmiar to **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Dla wideo o zmiennej przepływności użyj średnich wartości. Sama wartość szczytowa lub rozdzielczość nie przewidzi rozmiaru. Metadane kontenera, napisy i różnice kodowania mogą spowodować przekroczenie limitu. Zostaw zapas i sprawdź końcowy plik.
 

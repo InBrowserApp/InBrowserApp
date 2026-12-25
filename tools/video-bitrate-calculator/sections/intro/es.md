@@ -12,7 +12,7 @@ La calculadora redondea el bitrate disponible hacia abajo a kbps enteros. Un byt
 
 Elige **Tamaño del archivo** e introduce los bitrates medios de video y audio. Para una hora con 8 Mbps de video y 128 kbps de audio, el tamaño estimado es **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Usa valores medios para video de bitrate variable. El bitrate máximo o la resolución por sí solos no predicen el tamaño final. Los metadatos del contenedor, los subtítulos y las variaciones del codificador pueden superar el límite. Deja margen y comprueba el archivo final.
 

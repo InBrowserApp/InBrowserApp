@@ -12,7 +12,7 @@ Le calculateur arrondit le débit vidéo disponible à l’entier inférieur en 
 
 Choisissez **Taille du fichier** et saisissez les débits moyens vidéo et audio. Pour une heure à 8 Mbps de vidéo et 128 kbps d’audio, la taille estimée est **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Pour une vidéo à débit variable, utilisez les débits moyens. Le débit maximal ou la résolution ne suffit pas à prédire la taille finale. Les métadonnées du conteneur, les sous-titres et les variations de l’encodeur peuvent dépasser la limite. Gardez une marge et vérifiez le fichier final.
 

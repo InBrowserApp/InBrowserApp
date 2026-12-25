@@ -12,7 +12,7 @@ De calculator rondt de beschikbare videobitrate naar beneden af op hele kbps. Ee
 
 Kies **Bestandsgrootte** en voer de gemiddelde video- en audiobitrate in. Voor één uur met 8 Mbps video en 128 kbps audio is de geschatte grootte **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Gebruik gemiddelde bitrates voor video met variabele bitrate. Alleen een piekbitrate of resolutie voorspelt de uiteindelijke grootte niet. Containermetadata, ondertitels en variatie in de encoder kunnen de limiet overschrijden. Houd marge aan en controleer het uiteindelijke bestand.
 

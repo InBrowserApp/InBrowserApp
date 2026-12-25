@@ -12,7 +12,7 @@ Kalkulatoren avrunder tilgjengelig videobitrate ned til hele kbps. En byte inneh
 
 Velg **Filstørrelse** og skriv inn gjennomsnittlig video- og lydbitrate. For én time med 8 Mbps video og 128 kbps lyd er anslått størrelse **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Bruk gjennomsnittsverdier for video med variabel bitrate. Topprate eller oppløsning alene kan ikke forutsi endelig størrelse. Containermetadata, undertekster og variasjon i koderen kan føre til at grensen overskrides. La det være margin og kontroller den ferdige filen.
 

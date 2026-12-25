@@ -10,9 +10,9 @@ Hesaplayıcı kullanılabilir video bit hızını aşağıya, tam kbps değerine
 
 ## Kayıttan önce dosya boyutunu tahmin edin
 
-**Dosya boyutu** seçin ve ortalama video ve ses bit hızlarını girin. Bir saatlik, 8 Mbps video ve 128 kbps ses için tahmini boyut **3657.6 MB** olur.
+**Dosya boyutu** seçin ve ortalama video ve ses bit hızlarını girin. Bir saatlik, 8 Mbps video ve 128 kbps ses için tahmini boyut **3657,6 MB** olur.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Değişken bit hızlı videoda ortalama hızları kullanın. Tek başına tepe hızı veya çözünürlük son boyutu öngöremez. Kapsayıcı meta verileri, altyazılar ve kodlayıcı farkları dışa aktarılan dosyayı sınırın üzerine çıkarabilir. Pay bırakın ve son dosyayı kontrol edin.
 

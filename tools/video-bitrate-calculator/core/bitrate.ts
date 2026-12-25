@@ -42,8 +42,9 @@ export function calculate(mode: Mode, input: typeof example, lang: string) {
   }
   const [hours, minutes, seconds] = times.map(read)
   const duration = new D(hours ?? 0)
-    .mul(3600)
-    .plus((minutes ?? new D(0)).mul(60))
+    .mul(60)
+    .plus(minutes ?? 0)
+    .mul(60)
     .plus(seconds ?? 0)
   const timeError =
     invalid.size > 0 ||

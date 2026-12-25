@@ -12,7 +12,7 @@ Der Rechner rundet die verfügbare Video-Bitrate auf ganze kbps ab. Ein Byte ent
 
 Wähle **Dateigröße** und gib die durchschnittlichen Video- und Audio-Bitraten ein. Eine Stunde mit 8 Mbps Video und 128 kbps Audio ergibt geschätzt **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Verwende bei variabler Bitrate Durchschnittswerte. Spitzenbitrate oder Auflösung allein sagen die endgültige Größe nicht voraus. Container-Metadaten, Untertitel und Encoder-Abweichungen können die Grenze überschreiten. Lass etwas Spielraum und prüfe die fertige Datei.
 

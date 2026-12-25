@@ -85,3 +85,37 @@ test("clears stale results when the size cannot fit audio and recovers after edi
   fireEvent.click(button(m.example))
   expect(status()).toContain("150 MB")
 })
+
+test("carries the computed rate to an empty field and preserves manual values and units", () => {
+  render(<VideoBitrateCalculator messages={m} lang="en" />)
+  const change = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  const mode = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  change(m.target, "75")
+  mode(m.size)
+  expect((screen.getByLabelText(m.video) as HTMLInputElement).value).toBe("872")
+  expect(screen.getByRole("status").textContent).toContain("75 MB")
+  mode(m.video)
+  change(m.target, "90")
+  mode(m.size)
+  expect((screen.getByLabelText(m.video) as HTMLInputElement).value).toBe(
+    "1072"
+  )
+  change(m.rateUnit, "Mbps")
+  change(m.video, "8")
+  mode(m.video)
+  expect((screen.getByLabelText(m.target) as HTMLInputElement).value).toBe("90")
+  mode(m.size)
+  expect((screen.getByLabelText(m.video) as HTMLInputElement).value).toBe("8")
+  expect((screen.getByLabelText(m.rateUnit) as HTMLSelectElement).value).toBe(
+    "Mbps"
+  )
+  mode(m.clear)
+  mode(m.example)
+  change(m.video, "2000")
+  mode(m.video)
+  expect((screen.getByLabelText(m.target) as HTMLInputElement).value).toBe(
+    "159.6"
+  )
+})

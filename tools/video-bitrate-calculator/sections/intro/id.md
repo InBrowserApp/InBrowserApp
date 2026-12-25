@@ -10,9 +10,9 @@ Kalkulator membulatkan bitrate video yang tersedia ke bawah hingga kbps bulat. S
 
 ## Perkirakan ukuran file sebelum merekam
 
-Pilih **Ukuran file** dan masukkan bitrate rata-rata video dan audio. Untuk satu jam video 8 Mbps dan audio 128 kbps, perkiraan ukurannya **3657.6 MB**.
+Pilih **Ukuran file** dan masukkan bitrate rata-rata video dan audio. Untuk satu jam video 8 Mbps dan audio 128 kbps, perkiraan ukurannya **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Gunakan bitrate rata-rata untuk video dengan bitrate variabel. Bitrate puncak atau resolusi saja tidak dapat memprediksi ukuran akhir. Metadata kontainer, subtitle, dan variasi encoder dapat membuat hasil ekspor melampaui batas. Sisakan ruang dan periksa file akhir.
 

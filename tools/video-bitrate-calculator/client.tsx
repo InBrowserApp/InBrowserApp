@@ -18,6 +18,10 @@ function format(n: Decimal, lang: string, grouped = true) {
   return (fmt.format as (value: number | string) => string)(n.toFixed())
 }
 
+function sample(mode: Mode) {
+  return { ...example, [mode]: "" }
+}
+
 export default function VideoBitrateCalculator({
   lang,
   messages: m,
@@ -27,7 +31,8 @@ export default function VideoBitrateCalculator({
 }) {
   const id = useId()
   const [mode, setMode] = useState<Mode>("video")
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState(() => sample("video"))
+  const [derived, setDerived] = useState<Mode>()
   const field = mode === "video" ? "size" : "video"
   const unit = mode === "video" ? "sizeUnit" : "rateUnit"
   const { invalid, timeError, budget, result } = calculate(mode, input, lang)
@@ -35,7 +40,18 @@ export default function VideoBitrateCalculator({
     !input[field] && !input.audio && times.every((key) => !input[key])
   const copy = result ? format(result[mode], lang, false) : ""
   function update(key: keyof typeof example, value: string) {
+    if (field === derived && (key === field || key === unit))
+      setDerived(undefined)
     setInput({ ...input, [key]: value })
+  }
+  function switchMode(next: Mode) {
+    if (next === mode) return
+    if (!input[mode] || mode === derived) {
+      setDerived(mode)
+      const units = mode === "video" ? { rateUnit: "kbps" } : { sizeUnit: "MB" }
+      setInput({ ...input, [mode]: copy, ...units })
+    }
+    setMode(next)
   }
   function amount(key: "audio" | Mode) {
     const sound = key === "audio"
@@ -102,7 +118,7 @@ export default function VideoBitrateCalculator({
                 key={k}
                 type="button"
                 aria-pressed={mode === k}
-                onClick={() => setMode(k)}
+                onClick={() => switchMode(k)}
                 variant={mode === k ? "default" : "ghost"}
               >
                 {m[k]}
@@ -156,7 +172,10 @@ export default function VideoBitrateCalculator({
           className="justify-self-start"
           variant="outline"
           type="button"
-          onClick={() => setInput(isEmpty ? example : blank)}
+          onClick={() => {
+            setDerived(undefined)
+            setInput(isEmpty ? sample(mode) : blank)
+          }}
         >
           {isEmpty ? m.example : m.clear}
         </Button>

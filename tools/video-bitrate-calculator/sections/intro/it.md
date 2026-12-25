@@ -12,7 +12,7 @@ Il calcolatore arrotonda il bitrate video disponibile per difetto a kbps interi.
 
 Scegli **Dimensione file** e inserisci i bitrate medi video e audio. Per un’ora a 8 Mbps video e 128 kbps audio, la dimensione stimata è **3657,6 MB**.
 
-`(8000 + 128) × 3600 ÷ 8000 = 3657.6 MB`
+`(8000 + 128) × 3600 ÷ 8000 = 3657,6 MB`
 
 Per video a bitrate variabile usa valori medi. Il bitrate massimo o la sola risoluzione non prevedono la dimensione finale. Metadati del contenitore, sottotitoli e variazioni del codificatore possono superare il limite. Lascia margine e controlla il file finale.
 
