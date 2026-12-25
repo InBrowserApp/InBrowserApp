@@ -1,5 +1,8 @@
 import { useEffect, useId, useRef, useState } from "react"
-import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import {
+  canCopyHtml,
+  ToolCopyButton,
+} from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Check, Eraser, FileText } from "@workspace/ui/icons"
@@ -17,7 +20,11 @@ const colors = {
 const panel =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
-const modes = { email: "email", phone: "tel", web: "url" } as const
+const modes: Partial<Record<keyof Details, "email" | "tel" | "url">> = {
+  email: "email",
+  phone: "tel",
+  web: "url",
+}
 
 export default function EmailSignatureGenerator({
   messages: m,
@@ -26,18 +33,16 @@ export default function EmailSignatureGenerator({
 }) {
   const [details, setDetails] = useState(empty)
   const [accent, setAccent] = useState(colors.blue)
-  const [copyMode, setCopyMode] = useState<"rich" | "plain">()
+  const [clipboard, setClipboard] = useState<{ rich: boolean; text: boolean }>()
   const [editing, setEditing] = useState("")
   const id = useId()
   const preview = useRef<HTMLDivElement>(null)
   useEffect(
     () =>
-      setCopyMode(
-        typeof ClipboardItem === "function" &&
-          typeof navigator.clipboard?.write === "function"
-          ? "rich"
-          : "plain"
-      ),
+      setClipboard({
+        rich: canCopyHtml(),
+        text: typeof navigator.clipboard?.writeText === "function",
+      }),
     []
   )
   const example = {
@@ -54,23 +59,20 @@ export default function EmailSignatureGenerator({
   const data = sample ? example : values
   const { title, contacts, errors, text } = signature(data)
   const disabled = sample || !values.name || errors.email || errors.web
+  const warnings: Partial<Record<keyof Details, string>> = {}
+  if (errors.email && editing !== "email") warnings.email = m.emailError
+  if (errors.web && editing !== "web") warnings.web = m.webError
+  const problem = warnings.email || warnings.web
   const html = () => preview.current!.innerHTML
   return (
     <fieldset
-      disabled={!copyMode}
+      disabled={!clipboard}
       className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2"
     >
       <div className={panel}>
         {fields.map((key) => {
-          const mode =
-            key === "email" || key === "phone" || key === "web"
-              ? modes[key]
-              : undefined
-          const error =
-            key !== editing &&
-            (key === "email" || key === "web") &&
-            errors[key] &&
-            m[`${key}Error`]
+          const mode = modes[key]
+          const error = warnings[key]
           return (
             <div key={key} className="grid min-w-0 gap-1.5">
               <div className="flex flex-wrap items-center justify-between gap-1">
@@ -213,30 +215,36 @@ export default function EmailSignatureGenerator({
         <div key={accent + text} className="flex flex-wrap gap-2">
           <ToolCopyButton
             className={action}
-            disabled={disabled}
+            disabled={disabled || !(clipboard?.rich || clipboard?.text)}
             value={text}
             html={html}
             variant="default"
-            copyLabel={copyMode === "plain" ? m.copyText : m.copy}
+            copyLabel={clipboard?.rich === false ? m.copyText : m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
           />
           <ToolCopyButton
             className={action}
-            disabled={disabled}
+            disabled={disabled || !clipboard?.text}
             value={html}
             copyLabel={m.html}
             copiedLabel={m.copied}
             failedLabel={m.failed}
           />
         </div>
-        <p className="text-sm text-muted-foreground">
-          {!values.name
-            ? m.missing
-            : copyMode === "plain"
-              ? m.fallback
-              : m.hint}
-        </p>
+        {problem ? (
+          <p className="text-sm text-destructive md:hidden" aria-hidden="true">
+            {problem}
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            {!values.name
+              ? m.missing
+              : clipboard?.rich === false
+                ? m.fallback
+                : m.hint}
+          </p>
+        )}
       </section>
     </fieldset>
   )

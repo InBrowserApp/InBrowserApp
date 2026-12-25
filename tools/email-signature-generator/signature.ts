@@ -16,11 +16,23 @@ function website(value: string) {
     const url = new URL(
       /^https?:\/\//i.test(value) ? value : "https://" + value
     )
+    const host = url.hostname
     if (
-      !url.hostname.includes(".") ||
-      url.hostname.split(".").includes("") ||
       url.username ||
-      url.password
+      url.password ||
+      !host.includes(".") ||
+      host.length > 253
+    )
+      return
+    // URL converts short or decimal numbers into unrelated dotted IPv4 addresses.
+    if (/^[\d.]+$/.test(host)) {
+      const entered = value.replace(/^https?:\/\//i, "").split(/[:/?#]/, 1)[0]
+      if (entered !== host) return
+    }
+    if (
+      host
+        .split(".")
+        .some((label) => !/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(label))
     )
       return
     return url.href
@@ -37,7 +49,10 @@ export function signature(details: Details) {
     : undefined
   const site = website(web)
   const digits = phone.replace(/[\s().-]/g, "")
-  const tel = /^\+?\d+$/.test(digits) ? "tel:" + digits : undefined
+  const tel =
+    !/\(\s*0\s*\)/.test(phone) && /^\+?\d+$/.test(digits)
+      ? "tel:" + digits
+      : undefined
   const title = [role, company].filter(Boolean).join(" · ")
   const contacts = [
     { text: email, href: mail },

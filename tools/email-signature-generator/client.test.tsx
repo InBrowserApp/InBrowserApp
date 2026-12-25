@@ -46,6 +46,10 @@ test("rejects credentials, non-web links and malformed addresses", () => {
     "/example.com",
     "http://localhost",
     "https://..",
+    "12345",
+    "example.com,",
+    "https://-example.org",
+    "127.1",
   ])
     expect(signature({ ...empty, web }).errors.web).toBe(true)
   expect(
@@ -55,6 +59,7 @@ test("rejects credentials, non-web links and malformed addresses", () => {
 })
 
 test("clears the sample and flags invalid links after editing", () => {
+  vi.stubGlobal("navigator", { clipboard: { writeText: vi.fn() } })
   vi.stubGlobal("ClipboardItem", undefined)
   render(<Generator messages={m} />)
   const copy = screen.getByText(m.copyText).closest("button")!
@@ -67,7 +72,7 @@ test("clears the sample and flags invalid links after editing", () => {
   fireEvent.change(email, { target: { value: "sam@" } })
   expect(screen.queryByText(m.emailError)).toBeNull()
   fireEvent.blur(email)
-  expect(screen.getByText(m.emailError)).toBeTruthy()
+  expect(screen.getByRole("alert").textContent).toBe(m.emailError)
   expect(screen.getByText(m.html).closest("button")!.disabled).toBe(true)
   fireEvent.click(screen.getByText(m.clear))
   expect(email).toHaveProperty("value", "")
@@ -101,4 +106,31 @@ test("copies the current escaped signature in rich, plain and source formats", a
   expect(html).toMatch(/#08675e|rgb\(8, 103, 94\)/i)
   fireEvent.click(screen.getByText(m.html))
   expect(writeText).toHaveBeenCalledWith(html)
+})
+
+test("keeps ambiguous phone numbers as text and preserves international website domains", () => {
+  const result = signature({
+    ...empty,
+    phone: "+44 (0)20 7946 0958",
+    web: "bücher.example",
+  })
+  expect(result.contacts[0]?.href).toBeUndefined()
+  expect(result.contacts[1]?.href).toBe("https://xn--bcher-kva.example/")
+  expect(
+    signature({ ...empty, web: "https://192.0.2.1:8000" }).contacts[0]?.href
+  ).toBe("https://192.0.2.1:8000/")
+})
+
+test("leaves the preview available for manual selection without a clipboard", () => {
+  vi.stubGlobal("navigator", {})
+  render(<Generator messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByText(m.copyText).closest("button")!.disabled).toBe(true)
+  expect(screen.getByText(m.html).closest("button")!.disabled).toBe(true)
+  expect(screen.getByText(m.fallback)).toBeTruthy()
+  const web = screen.getByLabelText(m.web)
+  fireEvent.focus(web)
+  fireEvent.change(web, { target: { value: "12345" } })
+  fireEvent.blur(web)
+  expect(screen.getByRole("alert").textContent).toBe(m.webError)
 })

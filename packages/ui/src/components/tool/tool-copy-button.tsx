@@ -18,6 +18,13 @@ type ToolCopyButtonProps = Readonly<{
   variant?: "default" | "outline" | "secondary" | "ghost"
 }>
 
+export function canCopyHtml() {
+  return (
+    typeof ClipboardItem === "function" &&
+    typeof navigator.clipboard?.write === "function"
+  )
+}
+
 function ToolCopyButton({
   ariaLabel,
   className,
@@ -62,11 +69,7 @@ function ToolCopyButton({
     try {
       const text = typeof value === "function" ? value() : value
       if (!text) return
-      if (
-        html &&
-        typeof ClipboardItem === "function" &&
-        navigator.clipboard.write
-      ) {
+      if (html && canCopyHtml()) {
         await navigator.clipboard.write([
           new ClipboardItem({
             "text/plain": new Blob([text], { type: "text/plain" }),
