@@ -1,3 +1,4 @@
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { useEffect, useMemo, useRef, useState } from "react"
 import { animationSize } from "@workspace/raster-image/animation-size"
 import type { AnimationResult } from "@workspace/raster-image/animation-worker"
@@ -84,6 +85,7 @@ export function Workspace({
     setFailed(false)
     if (!plan || "error" in plan || operation.current) return
 
+    video.current?.pause()
     const controller = new AbortController()
     operation.current = controller
     const { signal } = controller
@@ -111,7 +113,7 @@ export function Workspace({
               <h2 className="font-semibold">{m.sourceVideo}</h2>
               {info && !videoError && (
                 <p className="text-sm text-muted-foreground tabular-nums">
-                  <bdi>
+                  <bdi dir="ltr">
                     {number.format(info.width)} × {number.format(info.height)}
                   </bdi>
                   {" · "}
@@ -161,6 +163,7 @@ export function Workspace({
                   className="grid min-w-0 gap-4"
                 >
                   <ClipSettings
+                    disabled={Boolean(progress)}
                     messages={m}
                     settings={settings}
                     info={info}
@@ -219,7 +222,7 @@ export function Workspace({
                     plan &&
                     "frames" in plan && (
                       <p className="text-sm text-muted-foreground tabular-nums">
-                        <bdi>
+                        <bdi dir="ltr">
                           {number.format(plan.width)} ×{" "}
                           {number.format(plan.height)}
                         </bdi>
@@ -259,7 +262,9 @@ export function Workspace({
         <div ref={resultRegion}>
           <Preview
             result={result.animation}
-            downloadName={`${source.file.name.replace(/\.[^.]+$/, "") || "video"}.${format}`}
+            downloadName={fitDownloadName(
+              `${source.file.name.replace(/\.[^.]+$/, "") || "video"}.${format}`
+            )}
             width={result.plan.width}
             height={result.plan.height}
             language={language}

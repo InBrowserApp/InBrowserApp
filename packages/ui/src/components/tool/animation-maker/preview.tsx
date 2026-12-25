@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react"
+import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
+import { useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -12,20 +13,6 @@ import { Download, Play, Square } from "@workspace/ui/icons"
 
 import type { AnimationResult } from "@workspace/raster-image/animation-worker"
 import type { Messages } from "./types"
-
-function useObjectUrl(blob: Blob | null) {
-  const [url, setUrl] = useState("")
-  useEffect(() => {
-    if (!blob) {
-      setUrl("")
-      return
-    }
-    const nextUrl = URL.createObjectURL(blob)
-    setUrl(nextUrl)
-    return () => URL.revokeObjectURL(nextUrl)
-  }, [blob])
-  return url
-}
 
 type PreviewProps = {
   result: AnimationResult
@@ -64,7 +51,7 @@ export function Preview({
           <h2>{messages.preview}</h2>
         </CardTitle>
         <CardDescription className="tabular-nums">
-          <bdi>
+          <bdi dir="ltr">
             {dimensions.format(width)} × {dimensions.format(height)}
           </bdi>
           {" · "}

@@ -70,3 +70,16 @@ test("WebP preserves clip milliseconds without an unplayable tail", () => {
     frames: [{ time: 1.25, delay: 1 }],
   })
 })
+
+test("uses the rounded frame boundary for WebP's minimum delay", () => {
+  const plan = planClip(
+    { ...settings, start: "0", end: "0.177" },
+    video,
+    "webp"
+  )
+  if ("error" in plan) throw new Error(plan.error)
+  expect(plan.frames.map((frame) => frame.delay)).toEqual([83, 94])
+  expect(
+    planClip({ ...settings, start: "0", end: "0.077", fps: 15 }, video, "webp")
+  ).toMatchObject({ frames: [{ time: 0, delay: 77 }] })
+})

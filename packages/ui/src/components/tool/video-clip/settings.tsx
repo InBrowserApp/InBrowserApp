@@ -9,6 +9,7 @@ const FRAME_RATES = [5, 8, 10, 12, 15, 20]
 
 export function ClipSettings({
   messages: m,
+  disabled,
   settings,
   info,
   error,
@@ -16,6 +17,7 @@ export function ClipSettings({
   scrubTo,
 }: {
   messages: Messages
+  disabled: boolean
   settings: Settings
   info: VideoInfo
   error?: "rangeError" | "widthError" | "workLimit"
@@ -39,6 +41,7 @@ export function ClipSettings({
           {m.clipRange}
         </p>
         <Slider
+          disabled={disabled}
           dir="ltr"
           className="my-1 min-h-8 [&_[data-slot=slider-thumb]]:size-4"
           value={[start / 1000, end / 1000]}

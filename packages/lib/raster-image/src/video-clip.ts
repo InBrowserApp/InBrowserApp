@@ -51,10 +51,13 @@ export function planClip(
   const interval = 1000 / settings.fps
   // Browsers may stretch delays of 10 ms or less. Fold a short WebP tail
   // into the preceding frame rather than slowing down the loop.
-  const count = Math.max(
-    1,
-    Math.ceil(((duration - (format === "webp" ? 10 : 0)) * settings.fps) / 1000)
+  let count = Math.ceil((duration * settings.fps) / 1000)
+  if (
+    format === "webp" &&
+    count > 1 &&
+    duration - Math.round((count - 1) * interval) <= 10
   )
+    count--
   if (count > MAX_FRAMES || count * width * height > MAX_TOTAL_PIXELS) {
     return { error: "workLimit" }
   }
