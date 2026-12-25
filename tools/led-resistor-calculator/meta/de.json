@@ -1,0 +1,4 @@
+{
+  "name": "LED-Vorwiderstand berechnen",
+  "description": "Berechne den Vorwiderstand für eine LED oder Reihenschaltung. Ermittle E24-Wert, LED-Strom und Verlustleistung bei Niedervolt-Gleichspannung."
+}

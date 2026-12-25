@@ -1,0 +1,4 @@
+{
+  "name": "Calculatrice de résistance LED",
+  "description": "Calculez une résistance en série pour une ou plusieurs LED. Trouvez la valeur E24 supérieure, le courant estimé et la puissance pour une alimentation CC basse tension."
+}

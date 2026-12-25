@@ -1,0 +1,21 @@
+{
+  "supply": "Likspänning från matning",
+  "forward": "Framspänning per LED",
+  "current": "Önskad ström",
+  "count": "LED i serie",
+  "standard": "E24-motstånd",
+  "ideal": "Beräknad resistans",
+  "drop": "Spänning över motståndet",
+  "actual": "Uppskattad LED-ström",
+  "power": "Effektförlust i motståndet",
+  "scope": "För indikator-LED upp till 24 V DC och 30 mA. Använd framspänningen från LED-databladet.",
+  "note": "Endast nominella uppskattningar. Kontrollera komponenttoleranser och välj en effekttålighet över förlusten i värsta fall.",
+  "invalid": "Ange positiva tal med högst 20 tecken. Använd högst 24 V DC och 30 mA samt ett helt antal LED.",
+  "low": "Matningsspänningen måste överstiga LED:ernas sammanlagda framspänning.",
+  "empty": "Fyll i alla fyra värdena.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "clear": "Rensa",
+  "example": "Använd exempel"
+}

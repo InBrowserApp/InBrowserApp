@@ -75043,6 +75043,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "led-resistor-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "zap",
+    tags: [
+      "LED resistor calculator",
+      "series resistor",
+      "current limiting resistor",
+      "forward voltage",
+      "E24",
+      "LED current",
+      "resistor power",
+      "indicator LED",
+      "electronics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاومة LED",
+        description:
+          "احسب مقاومة التوالي لمصباح LED أو سلسلة، وقيمة E24 التالية وتيار LED والقدرة المقدرين لتغذية مستمرة منخفضة الجهد.",
+      },
+      de: {
+        name: "LED-Vorwiderstand berechnen",
+        description:
+          "Berechne den Vorwiderstand für eine LED oder Reihenschaltung. Ermittle E24-Wert, LED-Strom und Verlustleistung bei Niedervolt-Gleichspannung.",
+      },
+      en: {
+        name: "LED Resistor Calculator",
+        description:
+          "Calculate a series resistor for one LED or a string of LEDs. Find the next E24 resistance, estimated LED current and resistor power for a low-voltage DC supply.",
+      },
+      es: {
+        name: "Calculadora de resistencia para LED",
+        description:
+          "Calcula una resistencia en serie para uno o varios LED. Obtén el siguiente valor E24, la corriente estimada y la potencia para alimentación CC de baja tensión.",
+      },
+      fr: {
+        name: "Calculatrice de résistance LED",
+        description:
+          "Calculez une résistance en série pour une ou plusieurs LED. Trouvez la valeur E24 supérieure, le courant estimé et la puissance pour une alimentation CC basse tension.",
+      },
+      he: {
+        name: "מחשבון נגד ל־LED",
+        description:
+          "חשבו נגד טורי לנורית LED או לשרשרת, ערך E24 הבא, זרם משוער והספק הנגד לאספקת מתח ישר נמוך.",
+      },
+      hi: {
+        name: "LED प्रतिरोधक कैलकुलेटर",
+        description:
+          "एक LED या श्रृंखला के लिए श्रेणी प्रतिरोधक, अगला E24 मान, अनुमानित धारा और प्रतिरोधक शक्ति निकालें।",
+      },
+      id: {
+        name: "Kalkulator Resistor LED",
+        description:
+          "Hitung resistor seri untuk satu LED atau rangkaian LED, nilai E24 berikutnya, perkiraan arus dan daya resistor pada suplai DC rendah.",
+      },
+      it: {
+        name: "Calcolatrice resistenza LED",
+        description:
+          "Calcola una resistenza in serie per uno o più LED. Trova il valore E24 successivo, la corrente stimata e la potenza per alimentazione CC a bassa tensione.",
+      },
+      ja: {
+        name: "LEDの電流制限抵抗計算ツール",
+        description:
+          "単一または直列LEDの抵抗を計算。低電圧DC電源での切り上げたE24抵抗値、推定電流、抵抗の消費電力を求めます。",
+      },
+      ko: {
+        name: "LED 저항 계산기",
+        description:
+          "LED 하나 또는 직렬 LED에 필요한 저항을 계산합니다. 저전압 DC 전원에서 올림한 E24 저항, 예상 전류와 저항 전력을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Perintang LED",
+        description:
+          "Kira perintang siri untuk satu LED atau rangkaian LED, nilai E24 berikutnya, anggaran arus dan kuasa perintang bagi bekalan DC rendah.",
+      },
+      nl: {
+        name: "LED-weerstand berekenen",
+        description:
+          "Bereken een serieweerstand voor één LED of een reeks. Vind de volgende E24-weerstand, geschatte LED-stroom en dissipatie bij lage gelijkspanning.",
+      },
+      no: {
+        name: "Beregn motstand for LED",
+        description:
+          "Beregn seriemotstand for én LED eller en rekke. Finn neste E24-verdi, anslått LED-strøm og effekttap ved lav likespenning.",
+      },
+      pl: {
+        name: "Kalkulator rezystora LED",
+        description:
+          "Oblicz rezystor szeregowy dla jednej diody LED lub szeregu. Sprawdź wartość E24, szacowany prąd i moc rezystora przy niskim napięciu DC.",
+      },
+      pt: {
+        name: "Calculadora de resistor para LED",
+        description:
+          "Calcule um resistor em série para um ou mais LEDs. Encontre o próximo valor E24, a corrente estimada e a potência para alimentação CC de baixa tensão.",
+      },
+      ru: {
+        name: "Калькулятор резистора для LED",
+        description:
+          "Рассчитайте последовательный резистор для светодиода или цепочки. Узнайте номинал E24, ток LED и мощность резистора при низком напряжении DC.",
+      },
+      sv: {
+        name: "Beräkna motstånd för LED",
+        description:
+          "Beräkna seriemotstånd för en LED eller en kedja. Se nästa E24-värde, uppskattad LED-ström och effektförlust vid låg likspänning.",
+      },
+      th: {
+        name: "เครื่องคำนวณตัวต้านทาน LED",
+        description:
+          "คำนวณตัวต้านทานอนุกรมสำหรับ LED หนึ่งดวงหรือหลายดวง หาแรงต้าน E24 ที่ปัดขึ้น กระแส LED โดยประมาณ และกำลังสูญเสียสำหรับแหล่งจ่าย DC แรงดันต่ำ",
+      },
+      tr: {
+        name: "LED Direnci Hesaplayıcı",
+        description:
+          "Bir LED veya seri LED dizisi için direnç hesaplayın. Düşük gerilimli DC beslemede sonraki E24 değerini, tahmini akımı ve direnç gücünü bulun.",
+      },
+      vi: {
+        name: "Máy tính điện trở LED",
+        description:
+          "Tính điện trở nối tiếp cho một LED hoặc chuỗi LED. Tìm điện trở E24 làm tròn lên, dòng LED ước tính và công suất điện trở cho nguồn DC điện áp thấp.",
+      },
+      "zh-CN": {
+        name: "LED 限流电阻计算器",
+        description:
+          "根据电源电压、LED 正向压降、目标电流和串联数量计算限流电阻，查找不低于理论值的 E24 标准阻值，并估算 LED 电流和电阻功耗。",
+      },
+      "zh-TW": {
+        name: "LED 限流電阻計算機",
+        description:
+          "輸入電源電壓、LED 順向電壓、目標電流及串聯數量，找出不低於理論值的 E24 標準電阻值，並估算 LED 電流和電阻消耗的功率。",
+      },
+    },
+  },
+  {
     slug: "legacy-motorola-system-key-generator",
     category: "network",
     icon: "lock",

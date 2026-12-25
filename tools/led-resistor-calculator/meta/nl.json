@@ -1,0 +1,4 @@
+{
+  "name": "LED-weerstand berekenen",
+  "description": "Bereken een serieweerstand voor één LED of een reeks. Vind de volgende E24-weerstand, geschatte LED-stroom en dissipatie bij lage gelijkspanning."
+}

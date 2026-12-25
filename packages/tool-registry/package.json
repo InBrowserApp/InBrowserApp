@@ -586,6 +586,7 @@
     "@tool/latex-previewer": "workspace:*",
     "@tool/latex-to-mathml-converter": "workspace:*",
     "@tool/latitude-longitude-distance-calculator": "workspace:*",
+    "@tool/led-resistor-calculator": "workspace:*",
     "@tool/legacy-motorola-system-key-generator": "workspace:*",
     "@tool/lighting-diagram-editor": "workspace:*",
     "@tool/line-animated-sticker-checker": "workspace:*",

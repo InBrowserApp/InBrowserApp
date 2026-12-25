@@ -714,6 +714,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/latex-to-mathml-converter/page"),
   "latitude-longitude-distance-calculator": () =>
     import("@tool/latitude-longitude-distance-calculator/page"),
+  "led-resistor-calculator": () => import("@tool/led-resistor-calculator/page"),
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
   "lighting-diagram-editor": () => import("@tool/lighting-diagram-editor/page"),

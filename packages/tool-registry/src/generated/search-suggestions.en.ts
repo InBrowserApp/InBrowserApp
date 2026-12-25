@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latitude-longitude-distance-calculator",
   },
   {
+    category: "science",
+    name: "LED Resistor Calculator",
+    slug: "led-resistor-calculator",
+  },
+  {
     category: "network",
     name: "Legacy Motorola System Key Generator",
     slug: "legacy-motorola-system-key-generator",

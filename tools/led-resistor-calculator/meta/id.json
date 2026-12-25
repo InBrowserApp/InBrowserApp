@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Resistor LED",
+  "description": "Hitung resistor seri untuk satu LED atau rangkaian LED, nilai E24 berikutnya, perkiraan arus dan daya resistor pada suplai DC rendah."
+}

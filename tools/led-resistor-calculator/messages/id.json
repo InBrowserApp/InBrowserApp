@@ -1,0 +1,21 @@
+{
+  "supply": "Tegangan suplai DC",
+  "forward": "Tegangan maju per LED",
+  "current": "Arus target",
+  "count": "LED seri",
+  "standard": "Resistor E24",
+  "ideal": "Hambatan terhitung",
+  "drop": "Tegangan pada resistor",
+  "actual": "Perkiraan arus LED",
+  "power": "Daya yang dilepas resistor",
+  "scope": "Untuk LED indikator hingga 24 V DC dan 30 mA. Gunakan tegangan maju dari lembar data LED.",
+  "note": "Hanya perkiraan nominal. Periksa toleransi komponen dan pilih rating daya di atas disipasi terburuk.",
+  "invalid": "Masukkan bilangan positif hingga 20 karakter. Gunakan maksimal 24 V DC dan 30 mA serta jumlah LED bulat.",
+  "low": "Tegangan suplai harus melebihi total tegangan maju LED.",
+  "empty": "Isi keempat nilai untuk menghitung resistor.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Gunakan contoh"
+}

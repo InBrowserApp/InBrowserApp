@@ -1,0 +1,21 @@
+{
+  "supply": "Tensione di alimentazione CC",
+  "forward": "Tensione diretta per LED",
+  "current": "Corrente desiderata",
+  "count": "LED in serie",
+  "standard": "Resistenza E24",
+  "ideal": "Resistenza calcolata",
+  "drop": "Tensione sulla resistenza",
+  "actual": "Corrente LED stimata",
+  "power": "Potenza dissipata dalla resistenza",
+  "scope": "Per LED indicatori fino a 24 V CC e 30 mA. Usa la tensione diretta della scheda tecnica.",
+  "note": "Solo stime nominali. Verifica le tolleranze e scegli una potenza nominale superiore alla dissipazione nel caso peggiore.",
+  "invalid": "Inserisci numeri positivi fino a 20 caratteri. Usa al massimo 24 V CC e 30 mA e un numero intero di LED.",
+  "low": "La tensione di alimentazione deve superare la tensione diretta totale dei LED.",
+  "empty": "Compila tutti e quattro i valori per calcolare la resistenza.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Usa esempio"
+}

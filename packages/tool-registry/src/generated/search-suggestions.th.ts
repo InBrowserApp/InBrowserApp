@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latitude-longitude-distance-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณตัวต้านทาน LED",
+    slug: "led-resistor-calculator",
+  },
+  {
     category: "network",
     name: "เครื่องมือสร้างคีย์ระบบ Motorola รุ่นเก่า",
     slug: "legacy-motorola-system-key-generator",

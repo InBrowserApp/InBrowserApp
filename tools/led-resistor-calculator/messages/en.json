@@ -1,0 +1,21 @@
+{
+  "supply": "DC supply voltage",
+  "forward": "Forward voltage per LED",
+  "current": "Target current",
+  "count": "LEDs in series",
+  "standard": "E24 resistor",
+  "ideal": "Calculated resistance",
+  "drop": "Voltage across resistor",
+  "actual": "Estimated LED current",
+  "power": "Resistor power dissipation",
+  "scope": "For indicator LEDs up to 24 V DC and 30 mA. Use the forward voltage from the LED datasheet.",
+  "note": "Nominal estimates only. Check component tolerances and choose a power rating above the worst-case dissipation.",
+  "invalid": "Enter positive numbers up to 20 characters. Use at most 24 V DC and 30 mA, and a whole number of LEDs.",
+  "low": "The supply voltage must exceed the combined forward voltage of the LEDs.",
+  "empty": "Fill in all four values to calculate the resistor.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "example": "Use example"
+}

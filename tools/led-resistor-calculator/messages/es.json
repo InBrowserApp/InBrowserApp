@@ -1,0 +1,21 @@
+{
+  "supply": "Voltaje de alimentación CC",
+  "forward": "Voltaje directo por LED",
+  "current": "Corriente objetivo",
+  "count": "LED en serie",
+  "standard": "Resistencia E24",
+  "ideal": "Resistencia calculada",
+  "drop": "Caída de voltaje en la resistencia",
+  "actual": "Corriente estimada del LED",
+  "power": "Potencia disipada en la resistencia",
+  "scope": "Para LED indicadores de hasta 24 V CC y 30 mA. Usa el voltaje directo de la ficha técnica.",
+  "note": "Solo estimaciones nominales. Comprueba las tolerancias y elige una potencia nominal superior a la disipación en el peor caso.",
+  "invalid": "Introduce números positivos de hasta 20 caracteres. Usa como máximo 24 V CC y 30 mA, y un número entero de LED.",
+  "low": "El voltaje de alimentación debe superar el voltaje directo combinado de los LED.",
+  "empty": "Completa los cuatro valores para calcular la resistencia.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "clear": "Borrar",
+  "example": "Usar ejemplo"
+}
