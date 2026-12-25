@@ -90990,6 +90990,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "test-grade-calculator",
+    language: "ar",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "de",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "en",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "es",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "fr",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "he",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "hi",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "id",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "it",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "ja",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "ko",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "ms",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "nl",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "no",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "pl",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "pt",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "ru",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "sv",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "th",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "tr",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "vi",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "test-grade-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "text-diff",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de note en pourcentage",
+  "description": "Calculez votre note à partir du nombre d’erreurs. Fixez un seuil de réussite, vérifiez combien de bonnes réponses il faut et imprimez le barème de correction."
+}

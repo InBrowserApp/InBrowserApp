@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "test-email-address-generator",
   },
   {
+    category: "math",
+    name: "テストの正答率計算機",
+    slug: "test-grade-calculator",
+  },
+  {
     category: "text",
     name: "テキスト差分ツール",
     slug: "text-diff",

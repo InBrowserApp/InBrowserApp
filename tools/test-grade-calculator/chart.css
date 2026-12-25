@@ -1,0 +1,41 @@
+.grade-scroll thead th {
+  padding: 0.75rem 0.25rem;
+}
+.grade-scroll td {
+  padding: 0.25rem;
+}
+.test-grade-sheet {
+  display: none;
+}
+@media print {
+  body:has(> .test-grade-sheet) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .test-grade-sheet) > :not(.test-grade-sheet) {
+    display: none !important;
+  }
+  .test-grade-sheet {
+    display: block;
+    color: #111;
+    background: white;
+  }
+  .test-grade-sheet table {
+    border-collapse: collapse;
+    font-size: 10pt;
+    line-height: 1.3;
+  }
+  .test-grade-sheet :is(td, th) {
+    border: 1px solid #888;
+    padding: 2pt;
+    font-size: inherit;
+  }
+  .test-grade-sheet tr {
+    break-inside: avoid;
+  }
+  .test-grade-sheet thead th {
+    font-weight: bold;
+    border-bottom: 2px solid #111;
+  }
+}

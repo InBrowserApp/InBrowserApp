@@ -1,0 +1,19 @@
+{
+  "total": "总题数",
+  "missed": "答错或未答题数",
+  "threshold": "及格线 (%)",
+  "optional": "选填",
+  "correct": "答对题数",
+  "score": "得分率",
+  "minimum": "至少要答对",
+  "maximum": "最多可错",
+  "pass": "及格",
+  "fail": "未达及格线",
+  "result": "结果",
+  "chart": "分数对照表",
+  "print": "打印对照表",
+  "totalError": "请输入 1 到 1000 之间的整数。",
+  "missedError": "请输入 0 到总题数之间的整数。",
+  "thresholdError": "请输入 0 到 100 之间的数，最多保留两位小数，也可留空。",
+  "empty": "请输入总题数以及答错或未答的题数。"
+}

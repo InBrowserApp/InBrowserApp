@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wyniku testu",
+  "description": "Oblicz procent poprawnych odpowiedzi na podstawie liczby błędów i pominiętych pytań. Ustaw próg zaliczenia, sprawdź, ile poprawnych odpowiedzi potrzeba, i wydrukuj tabelę wyników."
+}

@@ -1,0 +1,19 @@
+{
+  "total": "Toplam soru sayısı",
+  "missed": "Yanlış ve boş sayısı",
+  "threshold": "Geçme notu (%)",
+  "optional": "İsteğe bağlı",
+  "correct": "Doğru sayısı",
+  "score": "Puan",
+  "minimum": "Gereken doğru sayısı",
+  "maximum": "En fazla yanlış ve boş",
+  "pass": "Geçti",
+  "fail": "Geçme notunun altında",
+  "result": "Sonuç",
+  "chart": "Puan tablosu",
+  "print": "Tabloyu yazdır",
+  "totalError": "1 ile 1000 arasında bir tam sayı girin.",
+  "missedError": "0 ile toplam soru sayısı arasında bir tam sayı girin.",
+  "thresholdError": "0 ile 100 arasında, virgülden sonra en fazla iki basamaklı bir sayı girin veya alanı boş bırakın.",
+  "empty": "Toplam soru sayısını ve yanlışlarla boşların toplamını girin."
+}

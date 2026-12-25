@@ -1,0 +1,19 @@
+{
+  "total": "Jumlah soalan",
+  "missed": "Salah atau tidak dijawab",
+  "threshold": "Markah lulus (%)",
+  "optional": "Pilihan",
+  "correct": "Betul",
+  "score": "Markah",
+  "minimum": "Minimum jawapan betul",
+  "maximum": "Maksimum jawapan salah",
+  "pass": "Lulus",
+  "fail": "Di bawah markah lulus",
+  "result": "Keputusan",
+  "chart": "Jadual markah",
+  "print": "Cetak jadual",
+  "totalError": "Masukkan nombor bulat dari 1 hingga 1000.",
+  "missedError": "Masukkan nombor bulat dari 0 hingga jumlah soalan.",
+  "thresholdError": "Masukkan nilai dari 0 hingga 100 dengan maksimum dua tempat perpuluhan atau biarkan kosong.",
+  "empty": "Masukkan jumlah soalan dan bilangan soalan yang salah atau tidak dijawab."
+}

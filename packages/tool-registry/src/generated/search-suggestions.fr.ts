@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "test-email-address-generator",
   },
   {
+    category: "math",
+    name: "Calculateur de note en pourcentage",
+    slug: "test-grade-calculator",
+  },
+  {
     category: "text",
     name: "Comparateur de textes",
     slug: "text-diff",

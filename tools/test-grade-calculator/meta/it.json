@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del voto in percentuale",
+  "description": "Calcola il voto di una verifica dal numero di errori. Imposta la soglia di sufficienza, scopri quante risposte esatte servono e stampa la griglia di valutazione."
+}

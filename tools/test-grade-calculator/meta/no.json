@@ -1,0 +1,4 @@
+{
+  "name": "Beregn prøveresultat i prosent",
+  "description": "Regn ut prosentandelen riktige svar ut fra antall feil. Sett grensen for bestått, se hvor mange riktige svar du trenger, og skriv ut poengtabellen for prøven."
+}

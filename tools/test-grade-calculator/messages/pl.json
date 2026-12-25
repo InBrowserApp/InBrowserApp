@@ -1,0 +1,19 @@
+{
+  "total": "Liczba pytań",
+  "missed": "Błędne lub puste",
+  "threshold": "Próg zaliczenia (%)",
+  "optional": "Opcjonalnie",
+  "correct": "Poprawne",
+  "score": "Wynik",
+  "minimum": "Wymagane poprawne odpowiedzi",
+  "maximum": "Dopuszczalne błędy",
+  "pass": "Zaliczono",
+  "fail": "Poniżej progu",
+  "result": "Status",
+  "chart": "Tabela wyników",
+  "print": "Drukuj tabelę",
+  "totalError": "Wpisz liczbę całkowitą od 1 do 1000.",
+  "missedError": "Wpisz liczbę całkowitą od 0 do łącznej liczby pytań.",
+  "thresholdError": "Wpisz liczbę od 0 do 100 z maksymalnie dwoma miejscami po przecinku lub zostaw pole puste.",
+  "empty": "Podaj liczbę pytań oraz łączną liczbę błędów i pominiętych pytań."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de nota de prova",
+  "description": "Calcule a porcentagem de acertos pelo número de erros. Defina a nota mínima para passar, veja quantos acertos são necessários e imprima a tabela de notas."
+}

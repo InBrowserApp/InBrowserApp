@@ -1,0 +1,4 @@
+{
+  "name": "Test Grade Calculator",
+  "description": "Turn the number of questions missed into a percentage. Set a passing score, see how many answers you need right and print a grading chart for the whole test."
+}

@@ -1,0 +1,19 @@
+{
+  "total": "Antal frågor",
+  "missed": "Fel eller obesvarade",
+  "threshold": "Gräns för godkänt (%)",
+  "optional": "Valfritt",
+  "correct": "Antal rätt",
+  "score": "Andel rätt",
+  "minimum": "Antal rätt som krävs",
+  "maximum": "Högsta antal fel",
+  "pass": "Godkänt",
+  "fail": "Ej godkänt",
+  "result": "Resultat",
+  "chart": "Poängtabell",
+  "print": "Skriv ut tabellen",
+  "totalError": "Ange ett heltal från 1 till 1000.",
+  "missedError": "Ange ett heltal från 0 till det totala antalet frågor.",
+  "thresholdError": "Ange ett tal från 0 till 100 med högst två decimaler eller lämna fältet tomt.",
+  "empty": "Ange antalet frågor och antalet fel."
+}

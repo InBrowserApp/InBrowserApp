@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Nilai Ujian",
+  "description": "Hitung persentase nilai dari jumlah soal yang salah atau tidak dijawab. Tetapkan batas kelulusan, lihat jumlah jawaban benar yang diperlukan, dan cetak tabel nilai ujian."
+}

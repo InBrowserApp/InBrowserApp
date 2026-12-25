@@ -996,6 +996,7 @@
     "@tool/tank-volume-calculator": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",
     "@tool/test-email-address-generator": "workspace:*",
+    "@tool/test-grade-calculator": "workspace:*",
     "@tool/text-diff": "workspace:*",
     "@tool/text-encoding-converter": "workspace:*",
     "@tool/text-line-filter": "workspace:*",
