@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Generador de fichas para repasar nombres",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "Generador de NanoID",
     slug: "nanoid-generator",

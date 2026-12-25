@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Générateur de fiches pour tracer son prénom",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "Générateur de NanoID",
     slug: "nanoid-generator",

@@ -1,0 +1,18 @@
+{
+  "names": "Nama atau perkataan pendek",
+  "hint": "Satu setiap baris, sehingga 50 halaman.",
+  "sample": "Ali\nSiti\nAmin",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "tracing": "Baris untuk disurih",
+  "paper": "Saiz kertas",
+  "count": "Halaman {index} daripada {total}",
+  "previous": "Halaman sebelumnya",
+  "next": "Halaman seterusnya",
+  "print": "Cetak atau simpan PDF",
+  "instructions": "Cetak semua halaman secara potret. Samakan saiz kertas dan matikan pengepala serta pengaki.",
+  "empty": "Masukkan nama untuk melihat pratonton lembaran.",
+  "invalid": "Semak baris {line}. Tampal satu lajur sahaja dengan satu nama setiap baris.",
+  "long": "Pendekkan baris {line} supaya huruf cukup besar untuk disurih.",
+  "limit": "Gunakan sehingga 50 nama dan sejumlah 5,000 aksara."
+}

@@ -1,0 +1,18 @@
+{
+  "names": "Namen of korte woorden",
+  "hint": "Eén per regel, maximaal 50 pagina’s.",
+  "sample": "Emma\nDaan\nNoor",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "tracing": "Regels om over te trekken",
+  "paper": "Papierformaat",
+  "count": "Pagina {index} van {total}",
+  "previous": "Vorige pagina",
+  "next": "Volgende pagina",
+  "print": "Afdrukken of opslaan als pdf",
+  "instructions": "Druk alle pagina’s staand af. Kies hetzelfde papierformaat en schakel kop- en voetteksten uit.",
+  "empty": "Vul een naam in om het werkblad te bekijken.",
+  "invalid": "Controleer regel {line}. Plak één kolom met één naam per regel.",
+  "long": "Maak regel {line} korter zodat de letters groot genoeg blijven om over te trekken.",
+  "limit": "Gebruik maximaal 50 namen en in totaal 5.000 tekens."
+}

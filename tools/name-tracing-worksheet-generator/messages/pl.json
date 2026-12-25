@@ -1,0 +1,18 @@
+{
+  "names": "Imiona lub krótkie słowa",
+  "hint": "Jedno w wierszu, maksymalnie 50 stron.",
+  "sample": "Ola\nJan\nZosia",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "tracing": "Wiersze do pisania po śladzie",
+  "paper": "Rozmiar papieru",
+  "count": "Strona {index} z {total}",
+  "previous": "Poprzednia strona",
+  "next": "Następna strona",
+  "print": "Drukuj lub zapisz PDF",
+  "instructions": "Drukuj wszystkie strony w orientacji pionowej. Dopasuj rozmiar papieru i wyłącz nagłówki oraz stopki.",
+  "empty": "Wpisz imię, aby zobaczyć podgląd karty.",
+  "invalid": "Sprawdź wiersz {line}. Wklej tylko jedną kolumnę, z jednym imieniem w każdym wierszu.",
+  "long": "Skróć wiersz {line}, aby litery pozostały wystarczająco duże do pisania po śladzie.",
+  "limit": "Możesz wpisać maksymalnie 50 imion i łącznie 5000 znaków."
+}

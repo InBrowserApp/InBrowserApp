@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Lag skriveark for å spore navn",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "NanoID-generator",
     slug: "nanoid-generator",

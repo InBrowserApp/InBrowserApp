@@ -723,6 +723,7 @@
     "@tool/musicxml-transposer": "workspace:*",
     "@tool/musicxml-viewer": "workspace:*",
     "@tool/my-ip-address": "workspace:*",
+    "@tool/name-tracing-worksheet-generator": "workspace:*",
     "@tool/nanoid-generator": "workspace:*",
     "@tool/nato-phonetic-alphabet-translator": "workspace:*",
     "@tool/nd-filter-calculator": "workspace:*",

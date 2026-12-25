@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Tracing Playpen";
+  src: url("./assets/PlaypenSans.woff2") format("woff2");
+  font-display: swap;
+}
+.trace-page {
+  display: block;
+  width: 100%;
+  height: auto;
+  print-color-adjust: exact;
+}
+.trace-page text {
+  white-space: pre;
+}
+.trace-print {
+  display: none;
+}
+@media print {
+  @page trace-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page trace-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .trace-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .trace-print) > :not(.trace-print) {
+    display: none !important;
+  }
+  .trace-print {
+    display: block;
+    page: trace-a4;
+  }
+  .trace-print[data-paper="letter"] {
+    page: trace-letter;
+  }
+  .trace-sheet {
+    width: 184mm;
+    padding-top: 22mm;
+    margin-inline: auto;
+    break-inside: avoid;
+  }
+  .trace-print[data-paper="letter"] .trace-sheet {
+    padding-top: 13mm;
+  }
+  .trace-sheet + .trace-sheet {
+    break-before: page;
+  }
+}

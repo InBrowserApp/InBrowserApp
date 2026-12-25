@@ -1,0 +1,18 @@
+{
+  "names": "Nombres o palabras cortas",
+  "hint": "Uno por línea, hasta 50 páginas.",
+  "sample": "Lucía\nLeo\nAna",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "tracing": "Líneas para repasar",
+  "paper": "Tamaño del papel",
+  "count": "Página {index} de {total}",
+  "previous": "Página anterior",
+  "next": "Página siguiente",
+  "print": "Imprimir o guardar PDF",
+  "instructions": "Imprime todas las páginas en vertical. Selecciona el mismo tamaño de papel y desactiva encabezados y pies de página.",
+  "empty": "Introduce un nombre para ver la ficha.",
+  "invalid": "Revisa la línea {line}. Pega una sola columna con un nombre por línea.",
+  "long": "Acorta la línea {line} para que las letras sean lo bastante grandes para repasarlas.",
+  "limit": "Usa hasta 50 nombres y 5.000 caracteres en total."
+}

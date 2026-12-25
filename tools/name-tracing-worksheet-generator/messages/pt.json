@@ -1,0 +1,18 @@
+{
+  "names": "Nomes ou palavras curtas",
+  "hint": "Um por linha, até 50 páginas.",
+  "sample": "Ana\nDavi\nLia",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "tracing": "Linhas para cobrir",
+  "paper": "Tamanho do papel",
+  "count": "Página {index} de {total}",
+  "previous": "Página anterior",
+  "next": "Próxima página",
+  "print": "Imprimir ou salvar PDF",
+  "instructions": "Imprima todas as páginas na orientação retrato. Use o mesmo tamanho de papel e desative cabeçalhos e rodapés.",
+  "empty": "Digite um nome para visualizar a atividade.",
+  "invalid": "Confira a linha {line}. Cole apenas uma coluna com um nome por linha.",
+  "long": "Encurte a linha {line} para que as letras fiquem grandes o suficiente para cobrir.",
+  "limit": "Use até 50 nomes e 5.000 caracteres no total."
+}

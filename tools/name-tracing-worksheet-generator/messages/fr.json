@@ -1,0 +1,18 @@
+{
+  "names": "Prénoms ou mots courts",
+  "hint": "Un par ligne, jusqu’à 50 pages.",
+  "sample": "Léa\nHugo\nEmma",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "tracing": "Lignes à repasser",
+  "paper": "Format du papier",
+  "count": "Page {index} sur {total}",
+  "previous": "Page précédente",
+  "next": "Page suivante",
+  "print": "Imprimer ou enregistrer en PDF",
+  "instructions": "Imprimez toutes les pages en portrait. Utilisez le même format de papier et désactivez les en-têtes et pieds de page.",
+  "empty": "Saisissez un prénom pour afficher la fiche.",
+  "invalid": "Vérifiez la ligne {line}. Collez une seule colonne avec un prénom par ligne.",
+  "long": "Raccourcissez la ligne {line} pour que les lettres restent assez grandes à repasser.",
+  "limit": "Utilisez au maximum 50 prénoms et 5 000 caractères au total."
+}

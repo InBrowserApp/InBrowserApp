@@ -1,0 +1,18 @@
+{
+  "names": "Namen oder kurze Wörter",
+  "hint": "Ein Eintrag pro Zeile, bis zu 50 Seiten.",
+  "sample": "Mia\nBen\nLena",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "tracing": "Zeilen zum Nachspuren",
+  "paper": "Papierformat",
+  "count": "Seite {index} von {total}",
+  "previous": "Vorherige Seite",
+  "next": "Nächste Seite",
+  "print": "Drucken oder als PDF speichern",
+  "instructions": "Alle Seiten im Hochformat drucken. Papierformat abgleichen und Kopf- und Fußzeilen ausschalten.",
+  "empty": "Gib einen Namen ein, um das Schreibblatt anzusehen.",
+  "invalid": "Prüfe Zeile {line}. Füge nur eine Spalte mit einem Namen pro Zeile ein.",
+  "long": "Kürze Zeile {line}, damit die Buchstaben groß genug zum Nachspuren bleiben.",
+  "limit": "Verwende höchstens 50 Namen und insgesamt 5.000 Zeichen."
+}

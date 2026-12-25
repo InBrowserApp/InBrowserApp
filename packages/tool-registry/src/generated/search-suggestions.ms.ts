@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "my-ip-address",
   },
   {
+    category: "document",
+    name: "Penjana Lembaran Latihan Surih Nama",
+    slug: "name-tracing-worksheet-generator",
+  },
+  {
     category: "developer",
     name: "Penjana NanoID",
     slug: "nanoid-generator",

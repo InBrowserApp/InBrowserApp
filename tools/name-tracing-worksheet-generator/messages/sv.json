@@ -1,0 +1,18 @@
+{
+  "names": "Namn eller korta ord",
+  "hint": "Ett per rad, högst 50 sidor.",
+  "sample": "Ella\nLeo\nAlma",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "tracing": "Rader att spåra",
+  "paper": "Pappersstorlek",
+  "count": "Sida {index} av {total}",
+  "previous": "Föregående sida",
+  "next": "Nästa sida",
+  "print": "Skriv ut eller spara PDF",
+  "instructions": "Skriv ut alla sidor stående. Välj samma pappersstorlek och stäng av sidhuvud och sidfot.",
+  "empty": "Ange ett namn för att förhandsgranska skrivbladet.",
+  "invalid": "Kontrollera rad {line}. Klistra in en kolumn med ett namn per rad.",
+  "long": "Korta rad {line} så att bokstäverna är stora nog att spåra.",
+  "limit": "Använd högst 50 namn och totalt 5 000 tecken."
+}

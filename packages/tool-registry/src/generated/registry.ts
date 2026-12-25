@@ -95465,6 +95465,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ip-info-lookup", "reverse-ip-lookup"],
   },
   {
+    slug: "name-tracing-worksheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "file-pen-line",
+    tags: [
+      "name tracing worksheet generator",
+      "handwriting practice",
+      "name writing",
+      "tracing letters",
+      "preschool",
+      "kindergarten",
+      "printable worksheets",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ أوراق تتبّع الاسم",
+        description:
+          "أنشئ أوراق تدريب على الكتابة للطباعة، تضم نموذج الاسم وحروفًا باهتة للتتبّع وأسطرًا فارغة. الصق قائمة الصف لطباعة صفحة لكل اسم أو حفظها في ملف PDF.",
+      },
+      de: {
+        name: "Namensschreibblätter erstellen",
+        description:
+          "Erstelle druckbare Schreibübungen mit einem vorgedruckten Namen, hellen Buchstaben zum Nachspuren und Leerzeilen. Füge eine Klassenliste ein und drucke oder speichere pro Name eine PDF-Seite.",
+      },
+      en: {
+        name: "Name Tracing Worksheet Generator",
+        description:
+          "Make printable handwriting worksheets with a model name, light tracing letters and blank lines. Paste a class list to print or save one PDF page per name.",
+      },
+      es: {
+        name: "Generador de fichas para repasar nombres",
+        description:
+          "Crea fichas imprimibles con un nombre de ejemplo, letras claras para repasar y líneas en blanco. Pega una lista de clase para imprimir o guardar una página PDF por nombre.",
+      },
+      fr: {
+        name: "Générateur de fiches pour tracer son prénom",
+        description:
+          "Créez des fiches d’écriture imprimables avec un prénom modèle, des lettres claires à repasser et des lignes vides. Collez une liste de classe pour imprimer ou enregistrer une page PDF par prénom.",
+      },
+      he: {
+        name: "מחולל דפי תרגול לכתיבת השם",
+        description:
+          "יצירת דפי כתיבה להדפסה עם שם לדוגמה, אותיות בהירות למעבר עליהן ושורות ריקות. אפשר להדביק רשימת כיתה ולהדפיס או לשמור עמוד לכל שם בקובץ PDF.",
+      },
+      hi: {
+        name: "नाम ट्रेसिंग वर्कशीट जनरेटर",
+        description:
+          "नमूने, हल्के ट्रेसिंग अक्षरों और खाली पंक्तियों वाली प्रिंट करने योग्य नाम लिखने की वर्कशीट बनाएँ। कक्षा की सूची पेस्ट करके हर नाम का पेज प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Menebalkan Nama",
+        description:
+          "Buat lembar latihan menulis nama dengan contoh, huruf samar, dan baris kosong. Tempel daftar kelas untuk mencetak atau menyimpan satu halaman PDF per nama.",
+      },
+      it: {
+        name: "Generatore di schede per ricalcare il nome",
+        description:
+          "Crea schede di scrittura stampabili con un nome modello, lettere chiare da ricalcare e righe vuote. Incolla un elenco di classe per stampare o salvare una pagina PDF per ogni nome.",
+      },
+      ja: {
+        name: "名前のなぞり書きプリント作成",
+        description:
+          "お手本、薄いなぞり書き文字、空欄を備えた名前の練習プリントを作成。名簿を貼り付け、名前ごとに印刷または PDF に保存できます。",
+      },
+      ko: {
+        name: "이름 따라 쓰기 학습지 만들기",
+        description:
+          "본보기, 연한 따라 쓰기 글자, 빈 줄이 있는 이름 쓰기 학습지를 만드세요. 명단을 붙여 넣어 이름마다 한 페이지씩 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Latihan Surih Nama",
+        description:
+          "Hasilkan lembaran menulis nama dengan contoh, huruf samar dan baris kosong. Tampal senarai kelas untuk mencetak atau menyimpan satu halaman PDF bagi setiap nama.",
+      },
+      nl: {
+        name: "Werkblad maken om namen over te trekken",
+        description:
+          "Maak printbare schrijfoefeningen met een voorbeeldnaam, lichte letters om over te trekken en lege regels. Plak een klassenlijst om per naam één pdf-pagina af te drukken of op te slaan.",
+      },
+      no: {
+        name: "Lag skriveark for å spore navn",
+        description:
+          "Lag utskrivbare skriveark med et navn som modell, lyse bokstaver å spore og tomme linjer. Lim inn en klasseliste for å skrive ut eller lagre én PDF-side per navn.",
+      },
+      pl: {
+        name: "Generator kart do nauki pisania imienia",
+        description:
+          "Twórz karty do druku ze wzorem imienia, jasnymi literami do pisania po śladzie i pustymi liniami. Wklej listę klasy, by wydrukować lub zapisać w PDF osobną stronę dla każdego imienia.",
+      },
+      pt: {
+        name: "Gerador de atividades para cobrir o nome",
+        description:
+          "Crie atividades de escrita para imprimir com um nome de modelo, letras claras para cobrir e linhas em branco. Cole uma lista da turma para imprimir ou salvar uma página PDF por nome.",
+      },
+      ru: {
+        name: "Генератор прописей с именем",
+        description:
+          "Создайте прописи для печати с образцом имени, бледными буквами для обводки и пустыми строками. Вставьте список класса, чтобы напечатать или сохранить в PDF страницу для каждого имени.",
+      },
+      sv: {
+        name: "Skapa skrivblad för att spåra namn",
+        description:
+          "Skapa utskrivbara skrivblad med ett namn som förlaga, ljusa bokstäver att spåra och tomma rader. Klistra in en klasslista för att skriva ut eller spara en PDF-sida per namn.",
+      },
+      th: {
+        name: "สร้างใบงานคัดชื่อ",
+        description:
+          "สร้างใบงานฝึกเขียนชื่อพร้อมตัวอย่าง ตัวอักษรสีจางสำหรับลากตาม และบรรทัดว่าง วางรายชื่อทั้งชั้นเพื่อพิมพ์หรือบันทึก PDF ชื่อละหนึ่งหน้า",
+      },
+      tr: {
+        name: "İsim Yazma Çalışma Sayfası Oluşturucu",
+        description:
+          "İsim örneği, üzerinden geçmek için silik harfler ve boş satırlar içeren yazdırılabilir çalışma sayfaları hazırlayın. Her isim için bir sayfa yazdırmak veya PDF olarak kaydetmek üzere sınıf listesini yapıştırın.",
+      },
+      vi: {
+        name: "Tạo phiếu tập tô tên",
+        description:
+          "Tạo phiếu tập viết tên có chữ mẫu, chữ mờ để tô và dòng trống. Dán danh sách lớp để in hoặc lưu PDF, mỗi tên một trang.",
+      },
+      "zh-CN": {
+        name: "姓名描红练习纸生成器",
+        description:
+          "制作可打印的姓名书写练习纸，包含范字、浅色描红字和空白行。粘贴班级名单，为每个名字打印一页或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "姓名描寫練習紙產生器",
+        description:
+          "製作可列印的姓名書寫練習紙，包含範字、淺色描寫字和空白行。貼上班級名單，為每個名字列印一頁或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "lined-paper-generator",
+      "chinese-handwriting-worksheet-generator",
+      "flashcard-maker",
+      "math-worksheet-generator",
+    ],
+  },
+  {
     slug: "nanoid-generator",
     category: "developer",
     icon: "lock",
@@ -253576,6 +253715,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ip-address-lookup"],
     relatedTools: ["ip-info-lookup", "reverse-ip-lookup"],
+  },
+  "name-tracing-worksheet-generator": {
+    slug: "name-tracing-worksheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "file-pen-line",
+    tags: [
+      "name tracing worksheet generator",
+      "handwriting practice",
+      "name writing",
+      "tracing letters",
+      "preschool",
+      "kindergarten",
+      "printable worksheets",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ أوراق تتبّع الاسم",
+        description:
+          "أنشئ أوراق تدريب على الكتابة للطباعة، تضم نموذج الاسم وحروفًا باهتة للتتبّع وأسطرًا فارغة. الصق قائمة الصف لطباعة صفحة لكل اسم أو حفظها في ملف PDF.",
+      },
+      de: {
+        name: "Namensschreibblätter erstellen",
+        description:
+          "Erstelle druckbare Schreibübungen mit einem vorgedruckten Namen, hellen Buchstaben zum Nachspuren und Leerzeilen. Füge eine Klassenliste ein und drucke oder speichere pro Name eine PDF-Seite.",
+      },
+      en: {
+        name: "Name Tracing Worksheet Generator",
+        description:
+          "Make printable handwriting worksheets with a model name, light tracing letters and blank lines. Paste a class list to print or save one PDF page per name.",
+      },
+      es: {
+        name: "Generador de fichas para repasar nombres",
+        description:
+          "Crea fichas imprimibles con un nombre de ejemplo, letras claras para repasar y líneas en blanco. Pega una lista de clase para imprimir o guardar una página PDF por nombre.",
+      },
+      fr: {
+        name: "Générateur de fiches pour tracer son prénom",
+        description:
+          "Créez des fiches d’écriture imprimables avec un prénom modèle, des lettres claires à repasser et des lignes vides. Collez une liste de classe pour imprimer ou enregistrer une page PDF par prénom.",
+      },
+      he: {
+        name: "מחולל דפי תרגול לכתיבת השם",
+        description:
+          "יצירת דפי כתיבה להדפסה עם שם לדוגמה, אותיות בהירות למעבר עליהן ושורות ריקות. אפשר להדביק רשימת כיתה ולהדפיס או לשמור עמוד לכל שם בקובץ PDF.",
+      },
+      hi: {
+        name: "नाम ट्रेसिंग वर्कशीट जनरेटर",
+        description:
+          "नमूने, हल्के ट्रेसिंग अक्षरों और खाली पंक्तियों वाली प्रिंट करने योग्य नाम लिखने की वर्कशीट बनाएँ। कक्षा की सूची पेस्ट करके हर नाम का पेज प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Menebalkan Nama",
+        description:
+          "Buat lembar latihan menulis nama dengan contoh, huruf samar, dan baris kosong. Tempel daftar kelas untuk mencetak atau menyimpan satu halaman PDF per nama.",
+      },
+      it: {
+        name: "Generatore di schede per ricalcare il nome",
+        description:
+          "Crea schede di scrittura stampabili con un nome modello, lettere chiare da ricalcare e righe vuote. Incolla un elenco di classe per stampare o salvare una pagina PDF per ogni nome.",
+      },
+      ja: {
+        name: "名前のなぞり書きプリント作成",
+        description:
+          "お手本、薄いなぞり書き文字、空欄を備えた名前の練習プリントを作成。名簿を貼り付け、名前ごとに印刷または PDF に保存できます。",
+      },
+      ko: {
+        name: "이름 따라 쓰기 학습지 만들기",
+        description:
+          "본보기, 연한 따라 쓰기 글자, 빈 줄이 있는 이름 쓰기 학습지를 만드세요. 명단을 붙여 넣어 이름마다 한 페이지씩 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Latihan Surih Nama",
+        description:
+          "Hasilkan lembaran menulis nama dengan contoh, huruf samar dan baris kosong. Tampal senarai kelas untuk mencetak atau menyimpan satu halaman PDF bagi setiap nama.",
+      },
+      nl: {
+        name: "Werkblad maken om namen over te trekken",
+        description:
+          "Maak printbare schrijfoefeningen met een voorbeeldnaam, lichte letters om over te trekken en lege regels. Plak een klassenlijst om per naam één pdf-pagina af te drukken of op te slaan.",
+      },
+      no: {
+        name: "Lag skriveark for å spore navn",
+        description:
+          "Lag utskrivbare skriveark med et navn som modell, lyse bokstaver å spore og tomme linjer. Lim inn en klasseliste for å skrive ut eller lagre én PDF-side per navn.",
+      },
+      pl: {
+        name: "Generator kart do nauki pisania imienia",
+        description:
+          "Twórz karty do druku ze wzorem imienia, jasnymi literami do pisania po śladzie i pustymi liniami. Wklej listę klasy, by wydrukować lub zapisać w PDF osobną stronę dla każdego imienia.",
+      },
+      pt: {
+        name: "Gerador de atividades para cobrir o nome",
+        description:
+          "Crie atividades de escrita para imprimir com um nome de modelo, letras claras para cobrir e linhas em branco. Cole uma lista da turma para imprimir ou salvar uma página PDF por nome.",
+      },
+      ru: {
+        name: "Генератор прописей с именем",
+        description:
+          "Создайте прописи для печати с образцом имени, бледными буквами для обводки и пустыми строками. Вставьте список класса, чтобы напечатать или сохранить в PDF страницу для каждого имени.",
+      },
+      sv: {
+        name: "Skapa skrivblad för att spåra namn",
+        description:
+          "Skapa utskrivbara skrivblad med ett namn som förlaga, ljusa bokstäver att spåra och tomma rader. Klistra in en klasslista för att skriva ut eller spara en PDF-sida per namn.",
+      },
+      th: {
+        name: "สร้างใบงานคัดชื่อ",
+        description:
+          "สร้างใบงานฝึกเขียนชื่อพร้อมตัวอย่าง ตัวอักษรสีจางสำหรับลากตาม และบรรทัดว่าง วางรายชื่อทั้งชั้นเพื่อพิมพ์หรือบันทึก PDF ชื่อละหนึ่งหน้า",
+      },
+      tr: {
+        name: "İsim Yazma Çalışma Sayfası Oluşturucu",
+        description:
+          "İsim örneği, üzerinden geçmek için silik harfler ve boş satırlar içeren yazdırılabilir çalışma sayfaları hazırlayın. Her isim için bir sayfa yazdırmak veya PDF olarak kaydetmek üzere sınıf listesini yapıştırın.",
+      },
+      vi: {
+        name: "Tạo phiếu tập tô tên",
+        description:
+          "Tạo phiếu tập viết tên có chữ mẫu, chữ mờ để tô và dòng trống. Dán danh sách lớp để in hoặc lưu PDF, mỗi tên một trang.",
+      },
+      "zh-CN": {
+        name: "姓名描红练习纸生成器",
+        description:
+          "制作可打印的姓名书写练习纸，包含范字、浅色描红字和空白行。粘贴班级名单，为每个名字打印一页或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "姓名描寫練習紙產生器",
+        description:
+          "製作可列印的姓名書寫練習紙，包含範字、淺色描寫字和空白行。貼上班級名單，為每個名字列印一頁或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "lined-paper-generator",
+      "chinese-handwriting-worksheet-generator",
+      "flashcard-maker",
+      "math-worksheet-generator",
+    ],
   },
   "nanoid-generator": {
     slug: "nanoid-generator",

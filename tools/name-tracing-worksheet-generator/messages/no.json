@@ -1,0 +1,18 @@
+{
+  "names": "Navn eller korte ord",
+  "hint": "Ett per linje, opptil 50 sider.",
+  "sample": "Ola\nIda\nEmil",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "tracing": "Linjer å spore",
+  "paper": "Papirstørrelse",
+  "count": "Side {index} av {total}",
+  "previous": "Forrige side",
+  "next": "Neste side",
+  "print": "Skriv ut eller lagre PDF",
+  "instructions": "Skriv ut alle sidene stående. Velg samme papirstørrelse og slå av topptekst og bunntekst.",
+  "empty": "Skriv inn et navn for å forhåndsvise arket.",
+  "invalid": "Kontroller linje {line}. Lim inn én kolonne med ett navn per linje.",
+  "long": "Forkort linje {line} slik at bokstavene er store nok til å spores.",
+  "limit": "Bruk høyst 50 navn og 5 000 tegn totalt."
+}

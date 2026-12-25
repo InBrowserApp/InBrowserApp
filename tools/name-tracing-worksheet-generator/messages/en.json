@@ -1,0 +1,18 @@
+{
+  "names": "Names or short words",
+  "hint": "One per line, up to 50 pages.",
+  "sample": "Maya\nLeo\nSofia",
+  "example": "Load example",
+  "clear": "Clear",
+  "tracing": "Rows to trace",
+  "paper": "Paper size",
+  "count": "Page {index} of {total}",
+  "previous": "Previous page",
+  "next": "Next page",
+  "print": "Print or save PDF",
+  "instructions": "Print all pages in portrait. Match the paper size and turn off headers and footers.",
+  "empty": "Enter a name to preview the worksheet.",
+  "invalid": "Check line {line}. Paste just one column with one name per line.",
+  "long": "Shorten line {line} so the letters stay large enough to trace.",
+  "limit": "Use up to 50 names and 5,000 characters in total."
+}
