@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính điểm sôi của nước",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính bước sóng",
     slug: "wavelength-calculator",
   },

@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora do ponto de ebulição da água",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de comprimento de onda",
     slug: "wavelength-calculator",
   },

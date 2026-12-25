@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "पानी का क्वथनांक कैलकुलेटर",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "तरंगदैर्घ्य कैलकुलेटर",
     slug: "wavelength-calculator",
   },

@@ -150414,6 +150414,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
   },
   {
+    slug: "water-boiling-point-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water boiling point calculator",
+      "boiling point at altitude",
+      "elevation",
+      "atmospheric pressure",
+      "high altitude cooking",
+      "saturation temperature",
+      "barometric pressure",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة غليان الماء",
+        description:
+          "احسب درجة غليان الماء حسب الارتفاع أو ضغط الهواء المحلي، وقارن بين °C و°F ومستوى سطح البحر.",
+      },
+      de: {
+        name: "Siedepunkt von Wasser berechnen",
+        description:
+          "Bestimme den Siedepunkt von Wasser anhand der Höhe oder des örtlichen Luftdrucks und vergleiche °C und °F.",
+      },
+      en: {
+        name: "Water Boiling Point Calculator",
+        description:
+          "Find the boiling point of water at your altitude or local air pressure. See °C and °F side by side and compare with sea level for high-altitude cooking.",
+      },
+      es: {
+        name: "Calculadora del punto de ebullición del agua",
+        description:
+          "Calcula el punto de ebullición del agua según la altitud o presión local. Compara °C y °F con el nivel del mar para cocinar en altura.",
+      },
+      fr: {
+        name: "Calcul du point d’ébullition de l’eau",
+        description:
+          "Calculez la température d’ébullition de l’eau en °C et en °F selon l’altitude ou la pression locale. Comparez-la à celle du niveau de la mer.",
+      },
+      he: {
+        name: "מחשבון נקודת רתיחה של מים",
+        description:
+          "מצאו את נקודת הרתיחה של מים לפי גובה או לחץ אוויר מקומי והשוו °C ו־°F לפני הים.",
+      },
+      hi: {
+        name: "पानी का क्वथनांक कैलकुलेटर",
+        description:
+          "ऊँचाई या स्थानीय वायुदाब पर पानी का क्वथनांक जानें। °C और °F की तुलना समुद्र तल से करें।",
+      },
+      id: {
+        name: "Kalkulator Titik Didih Air",
+        description:
+          "Cari titik didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan permukaan laut.",
+      },
+      it: {
+        name: "Calcolo del punto di ebollizione dell’acqua",
+        description:
+          "Calcola a quanti gradi bolle l’acqua in base alla quota o alla pressione locale. Vedi il risultato in °C e °F e la differenza rispetto al livello del mare.",
+      },
+      ja: {
+        name: "水の沸点計算機",
+        description:
+          "標高または現地の気圧から水の沸点を求め、°Cと°Fを並べて表示。海面との差を確認し、高地での調理に役立てます。",
+      },
+      ko: {
+        name: "물 끓는점 계산기",
+        description:
+          "고도 또는 현지 기압에서 물의 끓는점을 구합니다. °C와 °F를 나란히 보고 해수면과 비교해 고지대 요리에 활용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Takat Didih Air",
+        description:
+          "Cari takat didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan aras laut.",
+      },
+      nl: {
+        name: "Kookpunt van water berekenen",
+        description:
+          "Bereken het kookpunt van water uit hoogte of lokale luchtdruk en vergelijk °C en °F.",
+      },
+      no: {
+        name: "Beregn vannets kokepunkt",
+        description:
+          "Finn vannets kokepunkt ut fra høyde eller lokalt lufttrykk og sammenlign °C og °F.",
+      },
+      pl: {
+        name: "Kalkulator temperatury wrzenia wody",
+        description:
+          "Oblicz temperaturę wrzenia wody z wysokości lub lokalnego ciśnienia i porównaj °C z °F.",
+      },
+      pt: {
+        name: "Calculadora do ponto de ebulição da água",
+        description:
+          "Encontre o ponto de ebulição da água pela altitude ou pressão local. Compare °C e °F com o nível do mar para cozinhar em altitude.",
+      },
+      ru: {
+        name: "Калькулятор температуры кипения воды",
+        description:
+          "Рассчитайте температуру кипения воды по высоте или местному давлению и сравните °C и °F.",
+      },
+      sv: {
+        name: "Beräkna vattnets kokpunkt",
+        description:
+          "Beräkna vattnets kokpunkt utifrån höjd eller lokalt lufttryck och jämför °C och °F.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดเดือดของน้ำ",
+        description:
+          "หาจุดเดือดของน้ำตามความสูงหรือความดันอากาศในพื้นที่ ดู °C และ °F พร้อมกันและเปรียบเทียบกับระดับน้ำทะเลสำหรับการปรุงอาหารบนที่สูง",
+      },
+      tr: {
+        name: "Suyun Kaynama Noktası Hesaplayıcı",
+        description:
+          "Rakım veya yerel hava basıncına göre suyun kaynama noktasını bulun. Yüksekte yemek pişirmek için °C ve °F değerlerini deniz seviyesiyle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính điểm sôi của nước",
+        description:
+          "Tìm điểm sôi của nước theo độ cao hoặc áp suất không khí địa phương. Xem °C và °F cạnh nhau và so sánh với mực nước biển khi nấu ở vùng cao.",
+      },
+      "zh-CN": {
+        name: "水的沸点计算器",
+        description:
+          "根据海拔或当地气压计算水的沸点，并排显示 °C 和 °F，与海平面比较，方便高海拔烹饪。",
+      },
+      "zh-TW": {
+        name: "水的沸點計算機",
+        description:
+          "根據海拔或當地氣壓計算水的沸點，並排顯示 °C 和 °F，與海平面比較，方便高海拔烹飪。",
+      },
+    },
+    relatedTools: [
+      "coffee-to-water-ratio-calculator",
+      "unit-converter",
+      "dew-point-calculator",
+    ],
+  },
+  {
     slug: "wavelength-calculator",
     category: "science",
     secondaryCategories: ["audio"],
@@ -306733,6 +306871,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-archives"],
     relatedTools: ["webarchive-to-html-converter", "html-viewer"],
+  },
+  "water-boiling-point-calculator": {
+    slug: "water-boiling-point-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water boiling point calculator",
+      "boiling point at altitude",
+      "elevation",
+      "atmospheric pressure",
+      "high altitude cooking",
+      "saturation temperature",
+      "barometric pressure",
+      "Celsius",
+      "Fahrenheit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة غليان الماء",
+        description:
+          "احسب درجة غليان الماء حسب الارتفاع أو ضغط الهواء المحلي، وقارن بين °C و°F ومستوى سطح البحر.",
+      },
+      de: {
+        name: "Siedepunkt von Wasser berechnen",
+        description:
+          "Bestimme den Siedepunkt von Wasser anhand der Höhe oder des örtlichen Luftdrucks und vergleiche °C und °F.",
+      },
+      en: {
+        name: "Water Boiling Point Calculator",
+        description:
+          "Find the boiling point of water at your altitude or local air pressure. See °C and °F side by side and compare with sea level for high-altitude cooking.",
+      },
+      es: {
+        name: "Calculadora del punto de ebullición del agua",
+        description:
+          "Calcula el punto de ebullición del agua según la altitud o presión local. Compara °C y °F con el nivel del mar para cocinar en altura.",
+      },
+      fr: {
+        name: "Calcul du point d’ébullition de l’eau",
+        description:
+          "Calculez la température d’ébullition de l’eau en °C et en °F selon l’altitude ou la pression locale. Comparez-la à celle du niveau de la mer.",
+      },
+      he: {
+        name: "מחשבון נקודת רתיחה של מים",
+        description:
+          "מצאו את נקודת הרתיחה של מים לפי גובה או לחץ אוויר מקומי והשוו °C ו־°F לפני הים.",
+      },
+      hi: {
+        name: "पानी का क्वथनांक कैलकुलेटर",
+        description:
+          "ऊँचाई या स्थानीय वायुदाब पर पानी का क्वथनांक जानें। °C और °F की तुलना समुद्र तल से करें।",
+      },
+      id: {
+        name: "Kalkulator Titik Didih Air",
+        description:
+          "Cari titik didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan permukaan laut.",
+      },
+      it: {
+        name: "Calcolo del punto di ebollizione dell’acqua",
+        description:
+          "Calcola a quanti gradi bolle l’acqua in base alla quota o alla pressione locale. Vedi il risultato in °C e °F e la differenza rispetto al livello del mare.",
+      },
+      ja: {
+        name: "水の沸点計算機",
+        description:
+          "標高または現地の気圧から水の沸点を求め、°Cと°Fを並べて表示。海面との差を確認し、高地での調理に役立てます。",
+      },
+      ko: {
+        name: "물 끓는점 계산기",
+        description:
+          "고도 또는 현지 기압에서 물의 끓는점을 구합니다. °C와 °F를 나란히 보고 해수면과 비교해 고지대 요리에 활용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Takat Didih Air",
+        description:
+          "Cari takat didih air berdasarkan ketinggian atau tekanan udara setempat. Bandingkan °C dan °F dengan aras laut.",
+      },
+      nl: {
+        name: "Kookpunt van water berekenen",
+        description:
+          "Bereken het kookpunt van water uit hoogte of lokale luchtdruk en vergelijk °C en °F.",
+      },
+      no: {
+        name: "Beregn vannets kokepunkt",
+        description:
+          "Finn vannets kokepunkt ut fra høyde eller lokalt lufttrykk og sammenlign °C og °F.",
+      },
+      pl: {
+        name: "Kalkulator temperatury wrzenia wody",
+        description:
+          "Oblicz temperaturę wrzenia wody z wysokości lub lokalnego ciśnienia i porównaj °C z °F.",
+      },
+      pt: {
+        name: "Calculadora do ponto de ebulição da água",
+        description:
+          "Encontre o ponto de ebulição da água pela altitude ou pressão local. Compare °C e °F com o nível do mar para cozinhar em altitude.",
+      },
+      ru: {
+        name: "Калькулятор температуры кипения воды",
+        description:
+          "Рассчитайте температуру кипения воды по высоте или местному давлению и сравните °C и °F.",
+      },
+      sv: {
+        name: "Beräkna vattnets kokpunkt",
+        description:
+          "Beräkna vattnets kokpunkt utifrån höjd eller lokalt lufttryck och jämför °C och °F.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดเดือดของน้ำ",
+        description:
+          "หาจุดเดือดของน้ำตามความสูงหรือความดันอากาศในพื้นที่ ดู °C และ °F พร้อมกันและเปรียบเทียบกับระดับน้ำทะเลสำหรับการปรุงอาหารบนที่สูง",
+      },
+      tr: {
+        name: "Suyun Kaynama Noktası Hesaplayıcı",
+        description:
+          "Rakım veya yerel hava basıncına göre suyun kaynama noktasını bulun. Yüksekte yemek pişirmek için °C ve °F değerlerini deniz seviyesiyle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính điểm sôi của nước",
+        description:
+          "Tìm điểm sôi của nước theo độ cao hoặc áp suất không khí địa phương. Xem °C và °F cạnh nhau và so sánh với mực nước biển khi nấu ở vùng cao.",
+      },
+      "zh-CN": {
+        name: "水的沸点计算器",
+        description:
+          "根据海拔或当地气压计算水的沸点，并排显示 °C 和 °F，与海平面比较，方便高海拔烹饪。",
+      },
+      "zh-TW": {
+        name: "水的沸點計算機",
+        description:
+          "根據海拔或當地氣壓計算水的沸點，並排顯示 °C 和 °F，與海平面比較，方便高海拔烹飪。",
+      },
+    },
+    relatedTools: [
+      "coffee-to-water-ratio-calculator",
+      "unit-converter",
+      "dew-point-calculator",
+    ],
   },
   "wavelength-calculator": {
     slug: "wavelength-calculator",

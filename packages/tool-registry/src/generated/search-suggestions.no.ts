@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beregn vannets kokepunkt",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Bølgelengdekalkulator",
     slug: "wavelength-calculator",
   },

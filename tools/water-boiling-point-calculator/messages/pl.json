@@ -1,0 +1,22 @@
+{
+  "mode": "Oblicz na podstawie",
+  "altitude": "Wysokość",
+  "pressure": "Ciśnienie powietrza",
+  "height": "Wysokość nad poziomem morza",
+  "local": "Lokalne ciśnienie bezwzględne",
+  "unit": "Jednostka wejściowa",
+  "heightHint": "Wpisz ujemną wysokość dla miejsc poniżej poziomu morza. Pogoda może zmienić rzeczywiste ciśnienie.",
+  "pressureHint": "Użyj ciśnienia zmierzonego na miejscu. Aplikacje pogodowe często przeliczają je na poziom morza.",
+  "range": "Wpisz wartość w tym zakresie",
+  "result": "Temperatura wrzenia wody",
+  "estimated": "Szacowane ciśnienie powietrza",
+  "measured": "Użyte ciśnienie powietrza",
+  "difference": "Zmiana względem poziomu morza",
+  "note": "Dla czystej wody w otwartym naczyniu. Standardowe ciśnienie na poziomie morza wynosi 101,325 kPa.",
+  "empty": "Wpisz wartość.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

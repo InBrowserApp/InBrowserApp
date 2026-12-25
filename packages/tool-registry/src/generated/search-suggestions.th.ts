@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณจุดเดือดของน้ำ",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความยาวคลื่น",
     slug: "wavelength-calculator",
   },

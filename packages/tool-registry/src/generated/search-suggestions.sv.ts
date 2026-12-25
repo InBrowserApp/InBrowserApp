@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna vattnets kokpunkt",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Våglängdskalkylator",
     slug: "wavelength-calculator",
   },

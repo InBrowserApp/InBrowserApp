@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del punto de ebullición del agua",
+  "description": "Calcula el punto de ebullición del agua según la altitud o presión local. Compara °C y °F con el nivel del mar para cocinar en altura."
+}

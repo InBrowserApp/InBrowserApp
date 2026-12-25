@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор температуры кипения воды",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор длины волны",
     slug: "wavelength-calculator",
   },

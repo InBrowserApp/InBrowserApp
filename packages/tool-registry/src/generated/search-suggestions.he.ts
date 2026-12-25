@@ -5639,6 +5639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון נקודת רתיחה של מים",
+    slug: "water-boiling-point-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון אורך גל",
     slug: "wavelength-calculator",
   },

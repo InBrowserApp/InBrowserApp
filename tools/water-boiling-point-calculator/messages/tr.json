@@ -1,0 +1,22 @@
+{
+  "mode": "Hesaplama kaynağı",
+  "altitude": "Rakım",
+  "pressure": "Hava basıncı",
+  "height": "Deniz seviyesinden yükseklik",
+  "local": "Yerel mutlak basınç",
+  "unit": "Girdi birimi",
+  "heightHint": "Deniz seviyesinin altındaki yerler için negatif yükseklik girin. Hava durumu gerçek basıncı değiştirebilir.",
+  "pressureHint": "Bulunduğunuz yerde ölçülen basıncı kullanın. Hava durumu uygulamaları basıncı genellikle deniz seviyesine göre düzeltir.",
+  "range": "Bu aralıkta bir değer girin",
+  "result": "Suyun kaynama noktası",
+  "estimated": "Tahmini hava basıncı",
+  "measured": "Kullanılan hava basıncı",
+  "difference": "Deniz seviyesine göre değişim",
+  "note": "Açık kapta saf su içindir. Standart deniz seviyesi basıncı 101,325 kPa’dır.",
+  "empty": "Kaynama noktasını görmek için bir değer girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
