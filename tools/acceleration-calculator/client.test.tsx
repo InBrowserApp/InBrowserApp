@@ -63,7 +63,7 @@ test("localizes decimals and validates known fields", () => {
     expect(
       calculate("initial", { ...braking, time }, defaults, "en").error
     ).toBe("positive")
-  for (const initial of ["abc", "1e2", "3".repeat(21), "1,000"]) {
+  for (const initial of ["abc", "1e81", "1e-81", "3".repeat(21), "1,000"]) {
     expect(
       calculate("final", { ...braking, initial }, defaults, "en").invalid
     ).toEqual(["initial"])
@@ -84,6 +84,15 @@ test("localizes decimals and validates known fields", () => {
       "en"
     ).result
   ).toBe("3.6E-8")
+})
+test("reuses localized scientific results in a different calculation", () => {
+  for (const lang of ["sv", "en", "de", "ar"]) {
+    const input = { ...braking, initial: "0", acceleration: "-1e-8", time: "1" }
+    const final = calculate("final", input, defaults, lang).result!
+    expect(calculate("time", { ...input, final }, defaults, lang).result).toBe(
+      (1).toLocaleString(lang)
+    )
+  }
 })
 test("keeps input and answer units separate, copies, clears and restores", () => {
   const writeText = vi.fn()

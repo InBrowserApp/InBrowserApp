@@ -1,7 +1,8 @@
 import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
-const D = Decimal.clone({ precision: 80 })
+// Retain small velocity changes when adding a × t across the allowed exponents.
+const D = Decimal.clone({ precision: 280 })
 export const fields = ["acceleration", "initial", "final", "time"] as const
 export type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
@@ -43,10 +44,14 @@ function read(raw: string, lang: string) {
     .trim()
     .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
     .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
-    .replace(/^−/, "-")
-  if (text.length > 20 || /e/i.test(text)) return null
+    .replaceAll("−", "-")
+    .replace("×10^", "E")
+  if (text.length > 20) return null
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
-  return parsed.kind === "valid" ? new D(parsed.value) : null
+  if (parsed.kind !== "valid") return null
+  const value = new D(parsed.value)
+  // Leave room for displacement (velocity × time) when converting to Intl numbers.
+  return Math.abs(value.e) <= 80 ? value : null
 }
 function format(value: Decimal, lang: string) {
   const rounded = value.toSignificantDigits(10)

@@ -141,7 +141,10 @@ export default function AccelerationCalculator({
                 inputMode={k === "time" ? "decimal" : "text"}
                 aria-invalid={invalid.includes(k)}
                 aria-describedby={
-                  invalid.includes(k) ? id + "error" : undefined
+                  id +
+                  k +
+                  "unit" +
+                  (invalid.includes(k) ? " " + id + "error" : "")
                 }
                 className="h-11 min-w-0 tabular-nums md:text-base"
                 value={input[k]}
@@ -152,6 +155,9 @@ export default function AccelerationCalculator({
                   })
                 }
               />
+              <span id={id + k + "unit"} className="sr-only">
+                {selected[k]}
+              </span>
               {unit(k)}
             </div>
           </div>
