@@ -6,7 +6,7 @@ const e24 = [
   62, 68, 75, 82, 91, 100,
 ]
 export const fields = ["supply", "forward", "current", "count"] as const
-export type Field = (typeof fields)[number]
+type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
 function read(raw: string, lang: string) {
   const text = raw
@@ -43,11 +43,15 @@ export function calculate(values: Values, lang: string) {
       invalid: ["supply", "forward", "count"] as Field[],
       error: "low",
     } as const
-  const ideal = drop.mul(1000).div(current)
+  const millivolts = drop.mul(1000)
+  const ideal = millivolts.div(current)
   // Include 100 to round the gap after 91 up to the next decade.
   const scale = new D(10).pow(ideal.e - 1)
   const standard = scale.mul(e24.find((n) => scale.mul(n).gte(ideal))!)
-  const actual = drop.mul(1000).div(standard)
+  // A value just above an E24 boundary can round back to it on screen.
+  const rounded = ideal.toSignificantDigits(6)
+  const above = ideal.gt(rounded) && e24.includes(rounded.div(scale).toNumber())
+  const actual = millivolts.div(standard)
   const power = drop.mul(actual)
   function format(n: Decimal, unit: string) {
     return (
@@ -70,7 +74,7 @@ export function calculate(values: Values, lang: string) {
     invalid,
     result: {
       standard: ohms(standard),
-      ideal: ohms(ideal),
+      ideal: (above ? "> " : "") + ohms(rounded),
       drop: format(drop, "V"),
       actual: format(actual, "mA"),
       power: format(power, "mW"),

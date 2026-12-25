@@ -22,9 +22,9 @@ test("uses the selected resistor for current and dissipation", () => {
 })
 test("keeps exact E24 values and rounds only up, including across decades", () => {
   expect(run({ supply: "11.1", current: "10" }).result?.standard).toBe("910 Ω")
-  expect(
-    run({ supply: "11.10000000001", current: "10" }).result?.standard
-  ).toBe("1 kΩ")
+  expect(run({ supply: "11.10000000001", current: "10" }).result).toMatchObject(
+    { standard: "1 kΩ", ideal: "> 910 Ω" }
+  )
   expect(run({ current: "0.001" }).result?.standard).toBe("3 MΩ")
   expect(run({ forward: "4.999999999" }).result?.standard).toBe("9.1E-8 Ω")
 })
