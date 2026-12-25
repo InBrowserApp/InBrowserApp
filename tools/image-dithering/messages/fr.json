@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image fixe ici",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "sampleName": "Apollo 11",
+  "loading": "Lecture de l’image…",
+  "failed": "Choisissez un PNG, JPEG ou WebP fixe de 12 mégapixels et 8192 pixels par côté maximum. Les fichiers peuvent atteindre 64 Mio.",
+  "amount": "Intensité du tramage",
+  "original": "Original",
+  "actual": "Taille réelle",
+  "fit": "Ajuster à la vue",
+  "reset": "Réinitialiser",
+  "processing": "Tramage de l’image…",
+  "download": "Télécharger le PNG",
+  "saving": "Préparation du PNG…",
+  "saveError": "Impossible de créer l’image. Essayez un fichier plus petit.",
+  "hint": "Utilisez 100 % pour des nuances fines ou 0 % pour un seuil simple. Les zones transparentes deviennent blanches.",
+  "processed": "Image tramée"
+}

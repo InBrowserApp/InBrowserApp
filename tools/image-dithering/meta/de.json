@@ -1,0 +1,4 @@
+{
+  "name": "Schwarz-Weiß-Dithering für Bilder",
+  "description": "Wandle ein Foto mit Floyd–Steinberg-Fehlerdiffusion in schwarze und weiße Punkte um. Passe die Stärke an, prüfe einzelne Pixel und lade ein PNG in Originalgröße lokal herunter."
+}

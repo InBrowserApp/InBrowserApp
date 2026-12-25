@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "흑백 이미지 디더링",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "이미지 DPI 변경",
     slug: "image-dpi-changer",
   },

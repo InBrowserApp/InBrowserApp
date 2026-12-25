@@ -1,0 +1,4 @@
+{
+  "name": "Reticulação de imagens em preto e branco",
+  "description": "Transforme uma foto em pontos pretos e brancos com difusão de erro Floyd–Steinberg. Ajuste a intensidade, examine os pixels e baixe um PNG no tamanho original."
+}

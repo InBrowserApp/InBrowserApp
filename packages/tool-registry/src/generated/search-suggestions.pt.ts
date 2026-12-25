@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Reticulação de imagens em preto e branco",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Alterar DPI de imagens",
     slug: "image-dpi-changer",
   },

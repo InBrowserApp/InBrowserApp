@@ -1,0 +1,4 @@
+{
+  "name": "Tramage d’image en noir et blanc",
+  "description": "Transformez une photo en points noirs et blancs par diffusion d’erreur Floyd–Steinberg. Réglez l’intensité, examinez les pixels et téléchargez un PNG à la taille d’origine localement."
+}

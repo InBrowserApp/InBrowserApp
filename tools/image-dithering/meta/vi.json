@@ -1,0 +1,4 @@
+{
+  "name": "Tạo ảnh đen trắng bằng dithering",
+  "description": "Chuyển ảnh thành các chấm đen trắng bằng khuếch tán sai số Floyd–Steinberg. Điều chỉnh cường độ, xem từng pixel và tải PNG kích thước gốc về máy."
+}

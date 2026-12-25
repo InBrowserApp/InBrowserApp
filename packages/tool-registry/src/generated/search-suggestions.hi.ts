@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "श्वेत-श्याम इमेज डिथरिंग",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "इमेज DPI चेंजर",
     slug: "image-dpi-changer",
   },

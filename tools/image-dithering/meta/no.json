@@ -1,0 +1,4 @@
+{
+  "name": "Dithering av bilder i svart-hvitt",
+  "description": "Gjør et bilde om til svarte og hvite punkter med Floyd–Steinbergs feildiffusjon. Juster styrken, undersøk enkeltpiksler og last ned en PNG i original størrelse lokalt."
+}

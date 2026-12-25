@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Чёрно-белый дизеринг изображения",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Изменение DPI изображений",
     slug: "image-dpi-changer",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Dithering av bilder i svartvitt",
+  "description": "Gör om ett foto till svarta och vita punkter med Floyd–Steinbergs feldiffusion. Justera styrkan, granska enskilda pixlar och ladda ner en PNG i originalstorlek lokalt."
+}

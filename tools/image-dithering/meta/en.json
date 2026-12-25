@@ -1,0 +1,4 @@
+{
+  "name": "Black and White Image Dithering",
+  "description": "Dither a photo into black and white dots with Floyd–Steinberg error diffusion. Adjust the strength, inspect individual pixels and download a full-size PNG locally."
+}

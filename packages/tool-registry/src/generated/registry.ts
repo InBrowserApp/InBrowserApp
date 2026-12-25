@@ -64863,6 +64863,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "image-combiner"],
   },
   {
+    slug: "image-dithering",
+    category: "image",
+    icon: "grid-3x3",
+    tags: [
+      "image dithering",
+      "dither image",
+      "Floyd-Steinberg",
+      "black and white",
+      "monochrome",
+      "error diffusion",
+      "e-paper",
+      "thermal printer",
+      "1-bit art",
+    ],
+    locales: {
+      ar: {
+        name: "تنقيط الصور بالأبيض والأسود",
+        description:
+          "حوّل صورة إلى نقاط سوداء وبيضاء باستخدام نشر الخطأ بفلويد–شتاينبرغ. اضبط الشدة وافحص البكسلات ونزّل PNG بالحجم الأصلي محليًا.",
+      },
+      de: {
+        name: "Schwarz-Weiß-Dithering für Bilder",
+        description:
+          "Wandle ein Foto mit Floyd–Steinberg-Fehlerdiffusion in schwarze und weiße Punkte um. Passe die Stärke an, prüfe einzelne Pixel und lade ein PNG in Originalgröße lokal herunter.",
+      },
+      en: {
+        name: "Black and White Image Dithering",
+        description:
+          "Dither a photo into black and white dots with Floyd–Steinberg error diffusion. Adjust the strength, inspect individual pixels and download a full-size PNG locally.",
+      },
+      es: {
+        name: "Tramado de imágenes en blanco y negro",
+        description:
+          "Convierte una foto en puntos blancos y negros con difusión de error Floyd–Steinberg. Ajusta la intensidad, examina los píxeles y descarga un PNG a tamaño original localmente.",
+      },
+      fr: {
+        name: "Tramage d’image en noir et blanc",
+        description:
+          "Transformez une photo en points noirs et blancs par diffusion d’erreur Floyd–Steinberg. Réglez l’intensité, examinez les pixels et téléchargez un PNG à la taille d’origine localement.",
+      },
+      he: {
+        name: "גוונון תמונה בשחור־לבן",
+        description:
+          "הפכו תמונה לנקודות שחורות ולבנות באמצעות פיזור השגיאה של פלויד–שטיינברג. כווננו את העוצמה, בדקו פיקסלים והורידו PNG בגודל מלא במכשיר.",
+      },
+      hi: {
+        name: "श्वेत-श्याम इमेज डिथरिंग",
+        description:
+          "Floyd–Steinberg एरर डिफ्यूज़न से फ़ोटो को काले और सफ़ेद बिंदुओं में बदलें। तीव्रता समायोजित करें, पिक्सल जाँचें और पूरे आकार की PNG स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Dithering Gambar Hitam Putih",
+        description:
+          "Ubah foto menjadi titik hitam putih dengan penyebaran galat Floyd–Steinberg. Atur kekuatan, periksa piksel, dan unduh PNG ukuran penuh secara lokal.",
+      },
+      it: {
+        name: "Dithering di immagini in bianco e nero",
+        description:
+          "Trasforma una foto in punti bianchi e neri con la diffusione dell’errore Floyd–Steinberg. Regola l’intensità, esamina i pixel e scarica localmente un PNG alle dimensioni originali.",
+      },
+      ja: {
+        name: "白黒画像のディザリング",
+        description:
+          "Floyd–Steinberg誤差拡散法で写真を白黒の点に変換。強さを調整し、ピクセルを確認して、元のサイズのPNGをローカルにダウンロードできます。",
+      },
+      ko: {
+        name: "흑백 이미지 디더링",
+        description:
+          "Floyd–Steinberg 오차 확산으로 사진을 흑백 점으로 변환합니다. 강도를 조절하고 개별 픽셀을 확인한 뒤 원본 크기 PNG를 로컬에 다운로드하세요.",
+      },
+      ms: {
+        name: "Dithering Imej Hitam Putih",
+        description:
+          "Tukar foto kepada titik hitam putih dengan penyebaran ralat Floyd–Steinberg. Laraskan kekuatan, periksa piksel dan muat turun PNG saiz penuh secara setempat.",
+      },
+      nl: {
+        name: "Zwart-witdithering voor afbeeldingen",
+        description:
+          "Zet een foto om in zwarte en witte punten met Floyd–Steinberg-foutdiffusie. Pas de sterkte aan, bekijk afzonderlijke pixels en download lokaal een PNG op originele grootte.",
+      },
+      no: {
+        name: "Dithering av bilder i svart-hvitt",
+        description:
+          "Gjør et bilde om til svarte og hvite punkter med Floyd–Steinbergs feildiffusjon. Juster styrken, undersøk enkeltpiksler og last ned en PNG i original størrelse lokalt.",
+      },
+      pl: {
+        name: "Czarno-biały dithering obrazu",
+        description:
+          "Zamień zdjęcie w czarne i białe punkty metodą dyfuzji błędu Floyda–Steinberga. Dostosuj siłę, obejrzyj piksele i pobierz lokalnie PNG w pełnym rozmiarze.",
+      },
+      pt: {
+        name: "Reticulação de imagens em preto e branco",
+        description:
+          "Transforme uma foto em pontos pretos e brancos com difusão de erro Floyd–Steinberg. Ajuste a intensidade, examine os pixels e baixe um PNG no tamanho original.",
+      },
+      ru: {
+        name: "Чёрно-белый дизеринг изображения",
+        description:
+          "Преобразуйте фотографию в чёрно-белые точки методом распространения ошибки Флойда — Стейнберга. Настройте силу, рассмотрите пиксели и скачайте PNG в исходном размере локально.",
+      },
+      sv: {
+        name: "Dithering av bilder i svartvitt",
+        description:
+          "Gör om ett foto till svarta och vita punkter med Floyd–Steinbergs feldiffusion. Justera styrkan, granska enskilda pixlar och ladda ner en PNG i originalstorlek lokalt.",
+      },
+      th: {
+        name: "การทำดิเทอริงภาพขาวดำ",
+        description:
+          "เปลี่ยนภาพถ่ายเป็นจุดขาวดำด้วยการกระจายค่าคลาดเคลื่อน Floyd–Steinberg ปรับความเข้ม ตรวจดูแต่ละพิกเซล และดาวน์โหลด PNG ขนาดต้นฉบับในเครื่อง",
+      },
+      tr: {
+        name: "Siyah Beyaz Dithering",
+        description:
+          "Floyd–Steinberg hata yayılımıyla fotoğrafı siyah beyaz noktalara dönüştürün. Gücü ayarlayın, pikselleri inceleyin ve tam boyutlu PNG dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh đen trắng bằng dithering",
+        description:
+          "Chuyển ảnh thành các chấm đen trắng bằng khuếch tán sai số Floyd–Steinberg. Điều chỉnh cường độ, xem từng pixel và tải PNG kích thước gốc về máy.",
+      },
+      "zh-CN": {
+        name: "黑白点阵图生成器",
+        description:
+          "使用 Floyd–Steinberg 误差扩散抖动算法将照片转换为黑白点阵。调整强度、查看单个像素，并在本地下载原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "黑白圖片抖色",
+        description:
+          "使用 Floyd–Steinberg 誤差擴散，將照片轉成黑白點陣。調整強度、檢視個別像素，並在本機下載原尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-resizer",
+      "image-to-bmp-converter",
+      "image-brightness-contrast",
+      "invert-image-colors",
+    ],
+  },
+  {
     slug: "image-dpi-changer",
     category: "image",
     icon: "printer",
@@ -218971,6 +219111,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "image-combiner"],
+  },
+  "image-dithering": {
+    slug: "image-dithering",
+    category: "image",
+    icon: "grid-3x3",
+    tags: [
+      "image dithering",
+      "dither image",
+      "Floyd-Steinberg",
+      "black and white",
+      "monochrome",
+      "error diffusion",
+      "e-paper",
+      "thermal printer",
+      "1-bit art",
+    ],
+    locales: {
+      ar: {
+        name: "تنقيط الصور بالأبيض والأسود",
+        description:
+          "حوّل صورة إلى نقاط سوداء وبيضاء باستخدام نشر الخطأ بفلويد–شتاينبرغ. اضبط الشدة وافحص البكسلات ونزّل PNG بالحجم الأصلي محليًا.",
+      },
+      de: {
+        name: "Schwarz-Weiß-Dithering für Bilder",
+        description:
+          "Wandle ein Foto mit Floyd–Steinberg-Fehlerdiffusion in schwarze und weiße Punkte um. Passe die Stärke an, prüfe einzelne Pixel und lade ein PNG in Originalgröße lokal herunter.",
+      },
+      en: {
+        name: "Black and White Image Dithering",
+        description:
+          "Dither a photo into black and white dots with Floyd–Steinberg error diffusion. Adjust the strength, inspect individual pixels and download a full-size PNG locally.",
+      },
+      es: {
+        name: "Tramado de imágenes en blanco y negro",
+        description:
+          "Convierte una foto en puntos blancos y negros con difusión de error Floyd–Steinberg. Ajusta la intensidad, examina los píxeles y descarga un PNG a tamaño original localmente.",
+      },
+      fr: {
+        name: "Tramage d’image en noir et blanc",
+        description:
+          "Transformez une photo en points noirs et blancs par diffusion d’erreur Floyd–Steinberg. Réglez l’intensité, examinez les pixels et téléchargez un PNG à la taille d’origine localement.",
+      },
+      he: {
+        name: "גוונון תמונה בשחור־לבן",
+        description:
+          "הפכו תמונה לנקודות שחורות ולבנות באמצעות פיזור השגיאה של פלויד–שטיינברג. כווננו את העוצמה, בדקו פיקסלים והורידו PNG בגודל מלא במכשיר.",
+      },
+      hi: {
+        name: "श्वेत-श्याम इमेज डिथरिंग",
+        description:
+          "Floyd–Steinberg एरर डिफ्यूज़न से फ़ोटो को काले और सफ़ेद बिंदुओं में बदलें। तीव्रता समायोजित करें, पिक्सल जाँचें और पूरे आकार की PNG स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Dithering Gambar Hitam Putih",
+        description:
+          "Ubah foto menjadi titik hitam putih dengan penyebaran galat Floyd–Steinberg. Atur kekuatan, periksa piksel, dan unduh PNG ukuran penuh secara lokal.",
+      },
+      it: {
+        name: "Dithering di immagini in bianco e nero",
+        description:
+          "Trasforma una foto in punti bianchi e neri con la diffusione dell’errore Floyd–Steinberg. Regola l’intensità, esamina i pixel e scarica localmente un PNG alle dimensioni originali.",
+      },
+      ja: {
+        name: "白黒画像のディザリング",
+        description:
+          "Floyd–Steinberg誤差拡散法で写真を白黒の点に変換。強さを調整し、ピクセルを確認して、元のサイズのPNGをローカルにダウンロードできます。",
+      },
+      ko: {
+        name: "흑백 이미지 디더링",
+        description:
+          "Floyd–Steinberg 오차 확산으로 사진을 흑백 점으로 변환합니다. 강도를 조절하고 개별 픽셀을 확인한 뒤 원본 크기 PNG를 로컬에 다운로드하세요.",
+      },
+      ms: {
+        name: "Dithering Imej Hitam Putih",
+        description:
+          "Tukar foto kepada titik hitam putih dengan penyebaran ralat Floyd–Steinberg. Laraskan kekuatan, periksa piksel dan muat turun PNG saiz penuh secara setempat.",
+      },
+      nl: {
+        name: "Zwart-witdithering voor afbeeldingen",
+        description:
+          "Zet een foto om in zwarte en witte punten met Floyd–Steinberg-foutdiffusie. Pas de sterkte aan, bekijk afzonderlijke pixels en download lokaal een PNG op originele grootte.",
+      },
+      no: {
+        name: "Dithering av bilder i svart-hvitt",
+        description:
+          "Gjør et bilde om til svarte og hvite punkter med Floyd–Steinbergs feildiffusjon. Juster styrken, undersøk enkeltpiksler og last ned en PNG i original størrelse lokalt.",
+      },
+      pl: {
+        name: "Czarno-biały dithering obrazu",
+        description:
+          "Zamień zdjęcie w czarne i białe punkty metodą dyfuzji błędu Floyda–Steinberga. Dostosuj siłę, obejrzyj piksele i pobierz lokalnie PNG w pełnym rozmiarze.",
+      },
+      pt: {
+        name: "Reticulação de imagens em preto e branco",
+        description:
+          "Transforme uma foto em pontos pretos e brancos com difusão de erro Floyd–Steinberg. Ajuste a intensidade, examine os pixels e baixe um PNG no tamanho original.",
+      },
+      ru: {
+        name: "Чёрно-белый дизеринг изображения",
+        description:
+          "Преобразуйте фотографию в чёрно-белые точки методом распространения ошибки Флойда — Стейнберга. Настройте силу, рассмотрите пиксели и скачайте PNG в исходном размере локально.",
+      },
+      sv: {
+        name: "Dithering av bilder i svartvitt",
+        description:
+          "Gör om ett foto till svarta och vita punkter med Floyd–Steinbergs feldiffusion. Justera styrkan, granska enskilda pixlar och ladda ner en PNG i originalstorlek lokalt.",
+      },
+      th: {
+        name: "การทำดิเทอริงภาพขาวดำ",
+        description:
+          "เปลี่ยนภาพถ่ายเป็นจุดขาวดำด้วยการกระจายค่าคลาดเคลื่อน Floyd–Steinberg ปรับความเข้ม ตรวจดูแต่ละพิกเซล และดาวน์โหลด PNG ขนาดต้นฉบับในเครื่อง",
+      },
+      tr: {
+        name: "Siyah Beyaz Dithering",
+        description:
+          "Floyd–Steinberg hata yayılımıyla fotoğrafı siyah beyaz noktalara dönüştürün. Gücü ayarlayın, pikselleri inceleyin ve tam boyutlu PNG dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh đen trắng bằng dithering",
+        description:
+          "Chuyển ảnh thành các chấm đen trắng bằng khuếch tán sai số Floyd–Steinberg. Điều chỉnh cường độ, xem từng pixel và tải PNG kích thước gốc về máy.",
+      },
+      "zh-CN": {
+        name: "黑白点阵图生成器",
+        description:
+          "使用 Floyd–Steinberg 误差扩散抖动算法将照片转换为黑白点阵。调整强度、查看单个像素，并在本地下载原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "黑白圖片抖色",
+        description:
+          "使用 Floyd–Steinberg 誤差擴散，將照片轉成黑白點陣。調整強度、檢視個別像素，並在本機下載原尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-resizer",
+      "image-to-bmp-converter",
+      "image-brightness-contrast",
+      "invert-image-colors",
+    ],
   },
   "image-dpi-changer": {
     slug: "image-dpi-changer",

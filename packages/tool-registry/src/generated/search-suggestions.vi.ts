@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Tạo ảnh đen trắng bằng dithering",
+    slug: "image-dithering",
+  },
+  {
+    category: "image",
     name: "Thay đổi DPI ảnh",
     slug: "image-dpi-changer",
   },
