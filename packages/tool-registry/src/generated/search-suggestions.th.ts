@@ -4678,6 +4678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณแป้งพิซซ่า",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "เครื่องทำการ์ดชื่อที่นั่งสำหรับพิมพ์",
     slug: "place-card-maker",

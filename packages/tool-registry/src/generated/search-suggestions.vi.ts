@@ -4678,6 +4678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "Tính lượng bột làm pizza",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "Tạo thẻ tên bàn tiệc để in",
     slug: "place-card-maker",

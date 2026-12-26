@@ -942,6 +942,7 @@
     "@tool/pipe-flow-rate-calculator": "workspace:*",
     "@tool/pivot-table-generator": "workspace:*",
     "@tool/pixel-art-editor": "workspace:*",
+    "@tool/pizza-dough-calculator": "workspace:*",
     "@tool/place-card-maker": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",
     "@tool/plant-spacing-calculator": "workspace:*",

@@ -4678,6 +4678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "Pizzadeeg berekenen",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "Tafelkaartjes maken en printen",
     slug: "place-card-maker",

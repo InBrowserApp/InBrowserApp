@@ -4678,6 +4678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "Calculateur de pâte à pizza",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "Créateur de marque-places à imprimer",
     slug: "place-card-maker",

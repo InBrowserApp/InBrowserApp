@@ -4678,6 +4678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "피자 도우 계산기",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "인쇄용 네임카드 만들기",
     slug: "place-card-maker",
