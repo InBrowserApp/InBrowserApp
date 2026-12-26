@@ -6679,6 +6679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון ניצבים לקיר",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון טפטים",
     slug: "wallpaper-calculator",
   },

@@ -6679,6 +6679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính thanh đứng khung tường",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính giấy dán tường",
     slug: "wallpaper-calculator",
   },

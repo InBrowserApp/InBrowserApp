@@ -6679,6 +6679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة قوائم الجدار",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة ورق الحائط",
     slug: "wallpaper-calculator",
   },

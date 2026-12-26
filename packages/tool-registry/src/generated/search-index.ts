@@ -173828,6 +173828,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wall-stud-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "columns-2",
+    tags: [
+      "wall stud calculator",
+      "framing calculator",
+      "stud count",
+      "on center spacing",
+      "wall framing",
+      "timber studs",
+      "2x4",
+      "2x6",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوائم الجدار",
+        description:
+          "قدّر عدد قوائم التأطير اللازمة لجدار واحد أو أكثر حسب الأطوال والمسافة بين المراكز، مع قوائم إضافية عند كل طرف وهدر وتكلفة.",
+      },
+      de: {
+        name: "Ständerwerk-Rechner",
+        description:
+          "Berechne die Anzahl der Ständer für eine oder mehrere Wände aus Wandlänge und Achsabstand. Berücksichtige zusätzliche Endständer, Verschnitt und Kosten.",
+      },
+      en: {
+        name: "Wall Stud Calculator",
+        description:
+          "Estimate how many studs to buy for one or more walls. Enter wall lengths and on-center spacing, add extra studs at each end and include waste and cost.",
+      },
+      es: {
+        name: "Calculadora de montantes de pared",
+        description:
+          "Estima cuántos montantes comprar para una o varias paredes. Introduce longitudes y separación entre centros, añade montantes extra en cada extremo e incluye desperdicio y coste.",
+      },
+      fr: {
+        name: "Calculateur de montants de cloison",
+        description:
+          "Estimez le nombre de montants à acheter selon la longueur des cloisons et l’entraxe. Ajoutez les renforts aux extrémités, les pertes et le prix unitaire.",
+      },
+      he: {
+        name: "מחשבון ניצבים לקיר",
+        description:
+          "הערכת מספר הניצבים לקיר אחד או יותר לפי אורכי הקירות והמרחק בין המרכזים, עם ניצבים נוספים בכל קצה, פחת ועלות.",
+      },
+      hi: {
+        name: "दीवार स्टड कैलकुलेटर",
+        description:
+          "एक या अधिक दीवारों के लिए स्टड की संख्या का अनुमान लगाएँ। दीवार की लंबाई और केंद्र से केंद्र की दूरी दर्ज करें, हर सिरे पर अतिरिक्त स्टड, बर्बादी और लागत जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Stud Dinding",
+        description:
+          "Perkirakan jumlah stud dinding berdasarkan panjang dan jarak antar pusat, dengan tambahan stud di setiap ujung, cadangan dan biaya.",
+      },
+      it: {
+        name: "Calcolatore montanti per pareti",
+        description:
+          "Stima quanti montanti acquistare per una o più pareti. Inserisci lunghezze e interasse, aggiungi montanti extra a ogni estremità e includi scarto e costo.",
+      },
+      ja: {
+        name: "壁の間柱本数計算機",
+        description:
+          "壁の長さと芯々間隔から間柱の購入本数を概算。各端の追加本数、予備率、単価も含められます。",
+      },
+      ko: {
+        name: "벽 스터드 수량 계산기",
+        description:
+          "벽 길이와 중심 간격으로 스터드 구매 수량을 추정하고 각 끝의 추가 스터드, 여유분과 비용을 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Stud Dinding",
+        description:
+          "Anggarkan bilangan stud berdasarkan panjang dinding dan jarak pusat ke pusat, termasuk tambahan setiap hujung, lebihan dan kos.",
+      },
+      nl: {
+        name: "Wandstijlen berekenen",
+        description:
+          "Schat hoeveel stijlen je nodig hebt voor één of meer wanden. Vul wandlengtes en hart-op-hartafstand in en voeg extra stijlen per uiteinde, verlies en prijs toe.",
+      },
+      no: {
+        name: "Stenderkalkulator for vegg",
+        description:
+          "Beregn hvor mange stendere du trenger til én eller flere vegger. Oppgi vegglengder og senteravstand, legg til ekstra stendere per ende samt svinn og pris.",
+      },
+      pl: {
+        name: "Kalkulator słupków ściany",
+        description:
+          "Oszacuj liczbę słupków dla jednej lub kilku ścian według długości i rozstawu osiowego. Dodaj słupki na każdym końcu, zapas i cenę.",
+      },
+      pt: {
+        name: "Calculadora de montantes de parede",
+        description:
+          "Estime quantos montantes comprar para uma ou mais paredes. Informe comprimentos e espaçamento entre centros, acrescente montantes extras em cada extremidade e inclua perda e custo.",
+      },
+      ru: {
+        name: "Калькулятор стоек каркасной стены",
+        description:
+          "Рассчитайте количество стоек для одной или нескольких стен по их длине и шагу между осями. Добавьте стойки на каждом конце, запас и цену.",
+      },
+      sv: {
+        name: "Regelkalkylator för vägg",
+        description:
+          "Uppskatta hur många reglar som behövs för en eller flera väggar. Ange vägglängder och centrumavstånd, lägg till extra reglar per ände samt spill och pris.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนเสาโครงผนัง",
+        description:
+          "ประมาณจำนวนเสาโครงที่ต้องซื้อจากความยาวผนังและระยะศูนย์ถึงศูนย์ เพิ่มเสาที่ปลายแต่ละด้าน เผื่อสูญเสียและคำนวณราคา",
+      },
+      tr: {
+        name: "Duvar Dikmesi Hesaplayıcı",
+        description:
+          "Bir veya daha fazla duvar için dikme sayısını tahmin edin. Duvar uzunluklarını ve aks aralığını girin, her uca ek dikme, fire ve maliyet ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính thanh đứng khung tường",
+        description:
+          "Ước tính số thanh đứng cần mua theo chiều dài tường và khoảng cách tim, cộng thanh bổ sung ở mỗi đầu, hao hụt và chi phí.",
+      },
+      "zh-CN": {
+        name: "墙体立柱用量计算器",
+        description:
+          "按墙长和立柱中心距逐面估算墙体立柱用量。计入每端加柱、损耗和单价，查看各面墙所需根数、采购总数和费用。",
+      },
+      "zh-TW": {
+        name: "牆體立柱數量計算機",
+        description:
+          "依牆長與立柱中心間距估算採購數量，並加入每端額外立柱、耗損及費用。",
+      },
+    },
+  },
+  {
     slug: "wallpaper-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],

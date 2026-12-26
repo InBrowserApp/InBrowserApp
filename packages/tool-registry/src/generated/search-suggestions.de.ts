@@ -6679,6 +6679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Ständerwerk-Rechner",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Tapetenrechner",
     slug: "wallpaper-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de montantes de pared",
+  "description": "Estima cuántos montantes comprar para una o varias paredes. Introduce longitudes y separación entre centros, añade montantes extra en cada extremo e incluye desperdicio y coste."
+}

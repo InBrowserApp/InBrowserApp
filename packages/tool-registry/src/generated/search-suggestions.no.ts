@@ -6679,6 +6679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Stenderkalkulator for vegg",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Tapetkalkulator",
     slug: "wallpaper-calculator",
   },

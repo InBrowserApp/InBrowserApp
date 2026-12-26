@@ -6679,6 +6679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณจำนวนเสาโครงผนัง",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณวอลเปเปอร์",
     slug: "wallpaper-calculator",
   },
