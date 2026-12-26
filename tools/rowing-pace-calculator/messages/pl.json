@@ -1,0 +1,17 @@
+{
+  "distance": "Dystans (m)",
+  "time": "Czas na dystansie",
+  "split": "Tempo na 500 m",
+  "power": "Moc (W)",
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "hint": "Zmień czas, tempo lub moc. Po zmianie dystansu ostatnio edytowana wartość pozostanie bez zmian.",
+  "distanceError": "Wpisz całkowitą liczbę metrów od 1 do 100 000.",
+  "timeError": "Czas musi być dłuższy od zera. Podaj pełne minuty i sekundy od 0 do 59,9 z dokładnością do dziesiątej części sekundy.",
+  "powerError": "Podaj moc w watach większą od zera, z najwyżej jedną cyfrą po przecinku.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj cele treningowe",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

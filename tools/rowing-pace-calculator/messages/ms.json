@@ -1,0 +1,17 @@
+{
+  "distance": "Jarak (m)",
+  "time": "Masa tamat",
+  "split": "Pace setiap 500 m",
+  "power": "Kuasa (W)",
+  "minutes": "Minit",
+  "seconds": "Saat",
+  "hint": "Ubah masa tamat, pace atau kuasa. Apabila jarak ditukar, nilai terakhir yang anda ubah kekal sama.",
+  "distanceError": "Masukkan jarak dalam meter sebagai nombor bulat dari 1 hingga 100000.",
+  "timeError": "Jumlah masa mesti melebihi 0. Masukkan minit sebagai nombor bulat dan saat dari 0 hingga 59.9 dengan maksimum satu tempat perpuluhan.",
+  "powerError": "Masukkan kuasa melebihi 0 watt dengan maksimum satu tempat perpuluhan.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin sasaran",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,17 @@
+{
+  "distance": "Cự ly (m)",
+  "time": "Thời gian về đích",
+  "split": "Pace mỗi 500 m",
+  "power": "Công suất (W)",
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "hint": "Chỉnh thời gian về đích, pace hoặc công suất. Khi bạn đổi cự ly, giá trị vừa chỉnh sẽ được giữ nguyên.",
+  "distanceError": "Nhập cự ly theo mét bằng số nguyên từ 1 đến 100000.",
+  "timeError": "Tổng thời gian phải lớn hơn 0. Nhập số phút nguyên và số giây từ 0 đến 59,9 với tối đa một chữ số thập phân.",
+  "powerError": "Nhập công suất lớn hơn 0 W với tối đa một chữ số thập phân.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép mục tiêu",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}

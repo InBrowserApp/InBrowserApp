@@ -90622,6 +90622,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rowing-pace-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "de",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "en",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "es",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "he",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "id",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "it",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "no",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "th",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rowing-pace-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rrule-tester",
     language: "ar",
   },

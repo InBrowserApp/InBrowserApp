@@ -1,0 +1,17 @@
+{
+  "distance": "Distanz (m)",
+  "time": "Zielzeit",
+  "split": "Pace pro 500 m",
+  "power": "Leistung (W)",
+  "minutes": "Minuten",
+  "seconds": "Sekunden",
+  "hint": "Ändere Zielzeit, Pace oder Leistung. Bei einer neuen Distanz bleibt der zuletzt geänderte Wert erhalten.",
+  "distanceError": "Gib die Meterzahl als ganze Zahl zwischen 1 und 100000 ein.",
+  "timeError": "Die Zeit muss größer als 0 sein. Gib ganze Minuten und 0 bis 59,9 Sekunden mit höchstens einer Nachkommastelle ein.",
+  "powerError": "Gib eine Leistung über 0 Watt mit höchstens einer Nachkommastelle ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Zielwerte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

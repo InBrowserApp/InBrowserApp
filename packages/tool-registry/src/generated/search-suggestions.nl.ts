@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Roeitempo berekenen",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE-tester",
     slug: "rrule-tester",
   },

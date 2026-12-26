@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "เครื่องคำนวณเพซสำหรับเครื่องกรรเชียงบก",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "เครื่องมือทดสอบ RRULE",
     slug: "rrule-tester",
   },

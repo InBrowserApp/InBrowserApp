@@ -1,0 +1,17 @@
+{
+  "distance": "Distans (m)",
+  "time": "Sluttid",
+  "split": "Tempo per 500 m",
+  "power": "Effekt (W)",
+  "minutes": "Minuter",
+  "seconds": "Sekunder",
+  "hint": "Ändra sluttid, tempo eller effekt. När du byter distans behålls det värde du ändrade senast.",
+  "distanceError": "Ange ett helt antal meter från 1 till 100000.",
+  "timeError": "Tiden måste vara större än 0. Ange hela minuter och 0 till 59,9 sekunder med högst en decimal.",
+  "powerError": "Ange en effekt över 0 watt med högst en decimal.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera målvärden",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1,0 +1,17 @@
+{
+  "distance": "Mesafe (m)",
+  "time": "Bitiriş süresi",
+  "split": "500 m temposu",
+  "power": "Güç (W)",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "hint": "Süreyi, tempoyu veya gücü değiştirin. Mesafeyi değiştirdiğinizde son düzenlediğiniz değer sabit kalır.",
+  "distanceError": "Mesafeyi metre cinsinden 1 ile 100.000 arasında bir tam sayı olarak girin.",
+  "timeError": "Süre sıfırdan büyük olmalıdır. Dakikayı tam sayı olarak, saniyeyi 0 ile 59,9 arasında en fazla bir ondalık basamakla girin.",
+  "powerError": "Gücü watt cinsinden sıfırdan büyük ve en fazla bir ondalık basamakla girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Hedefleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

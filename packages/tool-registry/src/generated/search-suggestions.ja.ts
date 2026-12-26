@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "ローイングペース計算機",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE テスター",
     slug: "rrule-tester",
   },

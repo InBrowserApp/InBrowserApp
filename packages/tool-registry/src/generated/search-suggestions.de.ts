@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Pace-Rechner fürs Rudern",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE-Tester",
     slug: "rrule-tester",
   },

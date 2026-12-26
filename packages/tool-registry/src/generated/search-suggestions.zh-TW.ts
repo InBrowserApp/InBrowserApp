@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "划船機配速計算機",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE 測試器",
     slug: "rrule-tester",
   },

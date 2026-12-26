@@ -1,0 +1,17 @@
+{
+  "distance": "Jarak (m)",
+  "time": "Waktu finis",
+  "split": "Pace per 500 m",
+  "power": "Daya (W)",
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "hint": "Ubah waktu finis, pace, atau daya. Saat jarak berubah, nilai terakhir yang Anda ubah tetap sama.",
+  "distanceError": "Masukkan jarak dalam meter berupa bilangan bulat dari 1 hingga 100000.",
+  "timeError": "Total waktu harus lebih dari 0. Isi menit dengan bilangan bulat dan detik dari 0 hingga 59,9 dengan maksimal satu angka desimal.",
+  "powerError": "Masukkan daya di atas 0 watt dengan maksimal satu angka desimal.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin target",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

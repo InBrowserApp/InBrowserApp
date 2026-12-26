@@ -131766,6 +131766,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rowing-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "gauge",
+    tags: [
+      "rowing pace",
+      "indoor rowing",
+      "rowing machine",
+      "500m split",
+      "2k erg",
+      "Concept2",
+      "watts",
+      "ergometer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة التجديف",
+        description:
+          "أدخل زمن إكمال المسافة على جهاز التجديف أو زمن قطع 500 متر أو القدرة بالواط لحساب القيمتين الأخريين. حدّد هدفك لمسافة 2000 متر أو أي مسافة أخرى وانسخ أهداف التمرين.",
+      },
+      de: {
+        name: "Pace-Rechner fürs Rudern",
+        description:
+          "Berechne Zielzeit, 500-m-Pace und Watt auf dem Ruderergometer aus einem dieser Werte. Wähle 2.000 m oder eine eigene Distanz und kopiere deine Trainingsziele.",
+      },
+      en: {
+        name: "Rowing Pace Calculator",
+        description:
+          "Convert a rowing machine finish time, 500 m split or watts into the other two. Set a 2k goal or enter your own distance and copy the targets for your workout.",
+      },
+      es: {
+        name: "Calculadora de ritmo de remo indoor",
+        description:
+          "Calcula el tiempo final, el ritmo por 500 m y la potencia en vatios a partir de uno de esos valores. Elige 2000 m u otra distancia y copia tus objetivos.",
+      },
+      fr: {
+        name: "Calculateur d’allure au rameur",
+        description:
+          "Calculez le temps final, l’allure aux 500 m et la puissance en watts à partir d’une seule valeur. Choisissez 2 000 m ou la distance voulue et copiez vos objectifs.",
+      },
+      he: {
+        name: "מחשבון קצב חתירה",
+        description:
+          "הזינו זמן סיום במכשיר חתירה, קצב ל־500 מטר או הספק בוואט כדי לחשב את שני הנתונים האחרים. קבעו יעד ל־2,000 מטר או למרחק אחר והעתיקו את יעדי האימון.",
+      },
+      hi: {
+        name: "रोइंग पेस कैलकुलेटर",
+        description:
+          "रोइंग मशीन पर कुल समय, 500 मीटर का पेस या पावर (वाट) दर्ज करके बाकी दो मान निकालें। 2,000 मीटर या अपनी पसंद की दूरी के लिए लक्ष्य तय करें और कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pace Dayung",
+        description:
+          "Masukkan waktu finis, pace per 500 m, atau daya dalam watt pada mesin dayung untuk menghitung dua nilai lainnya. Pilih 2.000 m atau jarak lain dan salin target latihan.",
+      },
+      it: {
+        name: "Calcolatore del passo al remoergometro",
+        description:
+          "Converti tempo finale, passo sui 500 m e potenza in watt. Scegli 2.000 m o un’altra distanza e copia gli obiettivi di allenamento.",
+      },
+      ja: {
+        name: "ローイングペース計算機",
+        description:
+          "ローイングエルゴのタイム、500 m ペース、出力（ワット）のうち 1 つを入力して残りの 2 つを計算。2,000 m や任意の距離で目標を設定し、練習用にコピーできます。",
+      },
+      ko: {
+        name: "로잉머신 페이스 계산기",
+        description:
+          "로잉머신 완주 시간, 500m 페이스, 파워(W) 중 하나를 입력해 나머지 두 값을 계산하세요. 2,000m 또는 원하는 거리에 맞춰 훈련 목표를 설정하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Mendayung",
+        description:
+          "Masukkan masa tamat, pace bagi setiap 500 m atau kuasa dalam watt pada mesin mendayung untuk mengira dua nilai lain. Pilih 2,000 m atau jarak sendiri dan salin sasaran latihan.",
+      },
+      nl: {
+        name: "Roeitempo berekenen",
+        description:
+          "Vul je eindtijd, tijd per 500 m of vermogen in watt in om de andere twee te berekenen. Kies 2.000 m of een eigen afstand en kopieer je trainingsdoelen.",
+      },
+      no: {
+        name: "Tempokalkulator for romaskin",
+        description:
+          "Oppgi sluttid, tempo per 500 m eller effekt i watt for å beregne de to andre verdiene. Velg 2 000 m eller din egen distanse og kopier målene for økta.",
+      },
+      pl: {
+        name: "Kalkulator tempa na ergometrze wioślarskim",
+        description:
+          "Podaj czas na wybranym dystansie, tempo na 500 m lub moc w watach, aby obliczyć pozostałe dwie wartości. Ustal cel na 2000 m lub inny dystans i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Calculadora de ritmo de remo indoor",
+        description:
+          "Calcule o tempo final, o ritmo a cada 500 m e a potência em watts a partir de um desses valores. Escolha 2.000 m ou outra distância e copie as metas do treino.",
+      },
+      ru: {
+        name: "Калькулятор темпа на гребном тренажёре",
+        description:
+          "Введите время, темп на 500 м или мощность в ваттах и узнайте два других показателя. Скопируйте цели для тренировки на 2000 м или другую дистанцию.",
+      },
+      sv: {
+        name: "Tempokalkylator för roddmaskin",
+        description:
+          "Ange sluttid, tempo per 500 m eller effekt i watt för att beräkna de andra två värdena. Välj 2 000 m eller en egen distans och kopiera målen för passet.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซสำหรับเครื่องกรรเชียงบก",
+        description:
+          "กรอกเวลารวม เพซต่อ 500 เมตร หรือกำลังวัตต์ เพื่อคำนวณอีกสองค่า ตั้งเป้าพาย 2,000 เมตรหรือกำหนดระยะเอง แล้วคัดลอกเป้าหมายไปใช้ฝึกซ้อม",
+      },
+      tr: {
+        name: "Kürek Temposu Hesaplama",
+        description:
+          "Kürek ergometresinde süre, 500 m temposu veya watt değerinden diğer ikisini hesaplayın. 2.000 m veya farklı bir mesafe için hedefleri kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính pace chèo thuyền",
+        description:
+          "Nhập thời gian về đích, pace mỗi 500 m hoặc công suất trên máy chèo thuyền để tính hai giá trị còn lại. Chọn 2.000 m hoặc nhập cự ly khác rồi sao chép mục tiêu tập luyện.",
+      },
+      "zh-CN": {
+        name: "划船机配速计算器",
+        description:
+          "输入划船机完赛时间、每 500 米配速或功率（瓦）中的一项，换算另外两项。设定 2000 米目标或自定义距离，复制训练目标。",
+      },
+      "zh-TW": {
+        name: "划船機配速計算機",
+        description:
+          "輸入划船機完賽時間、每 500 公尺配速或功率（瓦特），即可換算其餘兩項。設定 2,000 公尺目標或自訂距離，並複製訓練目標。",
+      },
+    },
+    relatedTools: [
+      "interval-timer",
+      "stopwatch",
+      "fit-viewer",
+      "running-pace-calculator",
+    ],
+  },
+  {
     slug: "rrule-tester",
     category: "time",
     icon: "calendar-days",
@@ -301060,6 +301199,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "work-hours-calculator",
       "ical-event-generator",
       "iso-week-number-calculator",
+    ],
+  },
+  "rowing-pace-calculator": {
+    slug: "rowing-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "gauge",
+    tags: [
+      "rowing pace",
+      "indoor rowing",
+      "rowing machine",
+      "500m split",
+      "2k erg",
+      "Concept2",
+      "watts",
+      "ergometer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة التجديف",
+        description:
+          "أدخل زمن إكمال المسافة على جهاز التجديف أو زمن قطع 500 متر أو القدرة بالواط لحساب القيمتين الأخريين. حدّد هدفك لمسافة 2000 متر أو أي مسافة أخرى وانسخ أهداف التمرين.",
+      },
+      de: {
+        name: "Pace-Rechner fürs Rudern",
+        description:
+          "Berechne Zielzeit, 500-m-Pace und Watt auf dem Ruderergometer aus einem dieser Werte. Wähle 2.000 m oder eine eigene Distanz und kopiere deine Trainingsziele.",
+      },
+      en: {
+        name: "Rowing Pace Calculator",
+        description:
+          "Convert a rowing machine finish time, 500 m split or watts into the other two. Set a 2k goal or enter your own distance and copy the targets for your workout.",
+      },
+      es: {
+        name: "Calculadora de ritmo de remo indoor",
+        description:
+          "Calcula el tiempo final, el ritmo por 500 m y la potencia en vatios a partir de uno de esos valores. Elige 2000 m u otra distancia y copia tus objetivos.",
+      },
+      fr: {
+        name: "Calculateur d’allure au rameur",
+        description:
+          "Calculez le temps final, l’allure aux 500 m et la puissance en watts à partir d’une seule valeur. Choisissez 2 000 m ou la distance voulue et copiez vos objectifs.",
+      },
+      he: {
+        name: "מחשבון קצב חתירה",
+        description:
+          "הזינו זמן סיום במכשיר חתירה, קצב ל־500 מטר או הספק בוואט כדי לחשב את שני הנתונים האחרים. קבעו יעד ל־2,000 מטר או למרחק אחר והעתיקו את יעדי האימון.",
+      },
+      hi: {
+        name: "रोइंग पेस कैलकुलेटर",
+        description:
+          "रोइंग मशीन पर कुल समय, 500 मीटर का पेस या पावर (वाट) दर्ज करके बाकी दो मान निकालें। 2,000 मीटर या अपनी पसंद की दूरी के लिए लक्ष्य तय करें और कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pace Dayung",
+        description:
+          "Masukkan waktu finis, pace per 500 m, atau daya dalam watt pada mesin dayung untuk menghitung dua nilai lainnya. Pilih 2.000 m atau jarak lain dan salin target latihan.",
+      },
+      it: {
+        name: "Calcolatore del passo al remoergometro",
+        description:
+          "Converti tempo finale, passo sui 500 m e potenza in watt. Scegli 2.000 m o un’altra distanza e copia gli obiettivi di allenamento.",
+      },
+      ja: {
+        name: "ローイングペース計算機",
+        description:
+          "ローイングエルゴのタイム、500 m ペース、出力（ワット）のうち 1 つを入力して残りの 2 つを計算。2,000 m や任意の距離で目標を設定し、練習用にコピーできます。",
+      },
+      ko: {
+        name: "로잉머신 페이스 계산기",
+        description:
+          "로잉머신 완주 시간, 500m 페이스, 파워(W) 중 하나를 입력해 나머지 두 값을 계산하세요. 2,000m 또는 원하는 거리에 맞춰 훈련 목표를 설정하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Mendayung",
+        description:
+          "Masukkan masa tamat, pace bagi setiap 500 m atau kuasa dalam watt pada mesin mendayung untuk mengira dua nilai lain. Pilih 2,000 m atau jarak sendiri dan salin sasaran latihan.",
+      },
+      nl: {
+        name: "Roeitempo berekenen",
+        description:
+          "Vul je eindtijd, tijd per 500 m of vermogen in watt in om de andere twee te berekenen. Kies 2.000 m of een eigen afstand en kopieer je trainingsdoelen.",
+      },
+      no: {
+        name: "Tempokalkulator for romaskin",
+        description:
+          "Oppgi sluttid, tempo per 500 m eller effekt i watt for å beregne de to andre verdiene. Velg 2 000 m eller din egen distanse og kopier målene for økta.",
+      },
+      pl: {
+        name: "Kalkulator tempa na ergometrze wioślarskim",
+        description:
+          "Podaj czas na wybranym dystansie, tempo na 500 m lub moc w watach, aby obliczyć pozostałe dwie wartości. Ustal cel na 2000 m lub inny dystans i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Calculadora de ritmo de remo indoor",
+        description:
+          "Calcule o tempo final, o ritmo a cada 500 m e a potência em watts a partir de um desses valores. Escolha 2.000 m ou outra distância e copie as metas do treino.",
+      },
+      ru: {
+        name: "Калькулятор темпа на гребном тренажёре",
+        description:
+          "Введите время, темп на 500 м или мощность в ваттах и узнайте два других показателя. Скопируйте цели для тренировки на 2000 м или другую дистанцию.",
+      },
+      sv: {
+        name: "Tempokalkylator för roddmaskin",
+        description:
+          "Ange sluttid, tempo per 500 m eller effekt i watt för att beräkna de andra två värdena. Välj 2 000 m eller en egen distans och kopiera målen för passet.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซสำหรับเครื่องกรรเชียงบก",
+        description:
+          "กรอกเวลารวม เพซต่อ 500 เมตร หรือกำลังวัตต์ เพื่อคำนวณอีกสองค่า ตั้งเป้าพาย 2,000 เมตรหรือกำหนดระยะเอง แล้วคัดลอกเป้าหมายไปใช้ฝึกซ้อม",
+      },
+      tr: {
+        name: "Kürek Temposu Hesaplama",
+        description:
+          "Kürek ergometresinde süre, 500 m temposu veya watt değerinden diğer ikisini hesaplayın. 2.000 m veya farklı bir mesafe için hedefleri kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính pace chèo thuyền",
+        description:
+          "Nhập thời gian về đích, pace mỗi 500 m hoặc công suất trên máy chèo thuyền để tính hai giá trị còn lại. Chọn 2.000 m hoặc nhập cự ly khác rồi sao chép mục tiêu tập luyện.",
+      },
+      "zh-CN": {
+        name: "划船机配速计算器",
+        description:
+          "输入划船机完赛时间、每 500 米配速或功率（瓦）中的一项，换算另外两项。设定 2000 米目标或自定义距离，复制训练目标。",
+      },
+      "zh-TW": {
+        name: "划船機配速計算機",
+        description:
+          "輸入划船機完賽時間、每 500 公尺配速或功率（瓦特），即可換算其餘兩項。設定 2,000 公尺目標或自訂距離，並複製訓練目標。",
+      },
+    },
+    relatedTools: [
+      "interval-timer",
+      "stopwatch",
+      "fit-viewer",
+      "running-pace-calculator",
     ],
   },
   "rrule-tester": {

@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator tempa na ergometrze wioślarskim",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Tester RRULE",
     slug: "rrule-tester",
   },

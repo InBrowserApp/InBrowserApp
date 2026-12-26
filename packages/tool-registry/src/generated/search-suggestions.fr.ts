@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calculateur d’allure au rameur",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Testeur de RRULE",
     slug: "rrule-tester",
   },

@@ -4929,6 +4929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "حاسبة وتيرة التجديف",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "اختبار RRULE",
     slug: "rrule-tester",
   },
