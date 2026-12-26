@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de comisiones por procesamiento de pagos",
+  "description": "Calcula las comisiones y el importe neto de un pago con tarjeta o en línea. Introduce un porcentaje y una comisión fija, o parte del importe neto deseado para calcular el cobro mínimo."
+}

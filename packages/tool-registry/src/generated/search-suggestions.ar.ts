@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة رسوم معالجة المدفوعات",
+    slug: "payment-processing-fee-calculator",
+  },
+  {
     category: "crypto",
     name: "اشتقاق مفاتيح PBKDF2",
     slug: "pbkdf2-key-derivation",

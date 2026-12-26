@@ -107733,6 +107733,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "payment-processing-fee-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "payment processing",
+      "transaction fee",
+      "card payment",
+      "fixed fee",
+      "net payout",
+      "reverse fee",
+      "PayPal",
+      "Stripe",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رسوم معالجة المدفوعات",
+        description:
+          "احسب الرسوم وصافي المبلغ من دفعة ببطاقة أو عبر الإنترنت. أدخل نسبة مئوية ورسمًا ثابتًا، أو احسب الحد الأدنى للتحصيل للحصول على مبلغ صافٍ محدد.",
+      },
+      de: {
+        name: "Rechner für Zahlungsgebühren",
+        description:
+          "Berechnen Sie Gebühren und Nettoerlös für Karten- oder Onlinezahlungen. Geben Sie einen Prozentsatz und eine feste Gebühr ein oder ermitteln Sie den Mindestbetrag für einen gewünschten Nettoerlös.",
+      },
+      en: {
+        name: "Payment Processing Fee Calculator",
+        description:
+          "Calculate fees and net proceeds on a card or online payment. Enter a percentage and fixed fee, or work backward from a target payout to find the minimum charge.",
+      },
+      es: {
+        name: "Calculadora de comisiones por procesamiento de pagos",
+        description:
+          "Calcula las comisiones y el importe neto de un pago con tarjeta o en línea. Introduce un porcentaje y una comisión fija, o parte del importe neto deseado para calcular el cobro mínimo.",
+      },
+      fr: {
+        name: "Calculateur de frais de traitement des paiements",
+        description:
+          "Calculez les frais et le montant net d’un paiement par carte ou en ligne. Saisissez un pourcentage et des frais fixes, ou partez du montant net souhaité pour trouver le montant minimal à facturer.",
+      },
+      he: {
+        name: "מחשבון עמלות סליקת תשלומים",
+        description:
+          "חשבו את העמלה ואת הסכום שיתקבל מתשלום בכרטיס או באינטרנט. הזינו עמלה באחוזים ועמלה קבועה, או חשבו את סכום הגבייה המינימלי לסכום נטו רצוי.",
+      },
+      hi: {
+        name: "भुगतान प्रोसेसिंग शुल्क कैलकुलेटर",
+        description:
+          "कार्ड या ऑनलाइन भुगतान पर शुल्क और शुद्ध प्राप्त राशि की गणना करें। प्रतिशत और निश्चित शुल्क दर्ज करें या लक्षित शुद्ध राशि के लिए न्यूनतम वसूली राशि निकालें।",
+      },
+      id: {
+        name: "Kalkulator Biaya Pemrosesan Pembayaran",
+        description:
+          "Hitung biaya dan jumlah bersih dari pembayaran kartu atau online. Masukkan persentase dan biaya tetap, atau hitung mundur tagihan minimum dari target penerimaan.",
+      },
+      it: {
+        name: "Calcolatore delle commissioni sui pagamenti",
+        description:
+          "Calcola le commissioni e l’importo netto di un pagamento con carta o online. Inserisci una percentuale e una commissione fissa oppure parti dall’importo netto desiderato per trovare il minimo da addebitare.",
+      },
+      ja: {
+        name: "決済手数料計算機",
+        description:
+          "カード決済やオンライン決済の手数料と受取額を計算。手数料率と固定手数料を入力するか、目標受取額から最低請求額を逆算します。",
+      },
+      ko: {
+        name: "결제 수수료 계산기",
+        description:
+          "카드 또는 온라인 결제의 수수료와 실수령액을 계산합니다. 비율 및 고정 수수료를 입력하거나 목표 실수령액에서 최소 청구액을 역산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Yuran Pemprosesan Pembayaran",
+        description:
+          "Kira yuran dan jumlah bersih bagi pembayaran kad atau dalam talian. Masukkan kadar peratusan dan yuran tetap, atau kira caj minimum daripada sasaran penerimaan.",
+      },
+      nl: {
+        name: "Calculator voor kosten van betalingsverwerking",
+        description:
+          "Bereken de kosten en netto-opbrengst van een kaartbetaling of online betaling. Vul een percentage en vaste kosten in, of bereken vanuit de gewenste netto-opbrengst het minimaal te rekenen bedrag.",
+      },
+      no: {
+        name: "Kalkulator for betalingsgebyrer",
+        description:
+          "Beregn gebyrer og nettobeløp for kortbetalinger eller nettbetalinger. Oppgi en prosentsats og et fast gebyr, eller ta utgangspunkt i ønsket nettobeløp for å finne minste beløp du må kreve.",
+      },
+      pl: {
+        name: "Kalkulator prowizji za płatności",
+        description:
+          "Oblicz prowizję i kwotę netto z płatności kartą lub online. Wpisz stawkę procentową i stałą opłatę albo oblicz minimalną kwotę potrzebną do uzyskania określonej wypłaty.",
+      },
+      pt: {
+        name: "Calculadora de tarifas de processamento de pagamentos",
+        description:
+          "Calcule as tarifas e o valor líquido de um pagamento por cartão ou online. Informe uma porcentagem e uma tarifa fixa ou parta do valor líquido desejado para descobrir a cobrança mínima.",
+      },
+      ru: {
+        name: "Калькулятор комиссии за приём платежей",
+        description:
+          "Рассчитайте комиссию и сумму после удержаний при оплате картой или онлайн. Укажите процент и фиксированную комиссию либо найдите минимальную сумму платежа для желаемой выплаты.",
+      },
+      sv: {
+        name: "Kalkylator för betalningsavgifter",
+        description:
+          "Beräkna avgifter och nettobelopp för en kortbetalning eller onlinebetalning. Ange en procentsats och en fast avgift, eller utgå från önskat nettobelopp för att hitta det lägsta beloppet att ta betalt.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าธรรมเนียมการรับชำระเงิน",
+        description:
+          "คำนวณค่าธรรมเนียมและยอดรับสุทธิจากการชำระด้วยบัตรหรือออนไลน์ ใส่อัตราร้อยละและค่าธรรมเนียมคงที่ หรือคำนวณยอดเรียกเก็บขั้นต่ำจากยอดรับที่ต้องการ",
+      },
+      tr: {
+        name: "Ödeme İşlem Ücreti Hesaplama",
+        description:
+          "Kartla veya çevrimiçi ödemede işlem ücretini ve net tutarı hesaplayın. Yüzde ve sabit ücret girin veya hedef net tutar için en düşük tahsilat tutarını bulun.",
+      },
+      vi: {
+        name: "Công cụ tính phí xử lý thanh toán",
+        description:
+          "Tính phí và số tiền thực nhận từ thanh toán bằng thẻ hoặc trực tuyến. Nhập tỷ lệ phí và phí cố định, hoặc tính ngược số tiền thu tối thiểu từ số tiền muốn nhận.",
+      },
+      "zh-CN": {
+        name: "支付手续费计算器",
+        description:
+          "计算银行卡或在线支付的手续费和实收金额。输入百分比费率和固定手续费，或根据目标实收金额反推最低收款金额。",
+      },
+      "zh-TW": {
+        name: "支付手續費計算機",
+        description:
+          "計算信用卡或線上付款的手續費和實收金額。輸入百分比費率及固定手續費，或依目標實收金額反推最低收款金額。",
+      },
+    },
+  },
+  {
     slug: "pbkdf2-key-derivation",
     category: "crypto",
     icon: "lock",

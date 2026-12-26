@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de frais de traitement des paiements",
+  "description": "Calculez les frais et le montant net d’un paiement par carte ou en ligne. Saisissez un pourcentage et des frais fixes, ou partez du montant net souhaité pour trouver le montant minimal à facturer."
+}

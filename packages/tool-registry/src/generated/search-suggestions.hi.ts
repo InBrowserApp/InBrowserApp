@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "finance",
+    name: "भुगतान प्रोसेसिंग शुल्क कैलकुलेटर",
+    slug: "payment-processing-fee-calculator",
+  },
+  {
     category: "crypto",
     name: "PBKDF2 कुंजी व्युत्पत्ति",
     slug: "pbkdf2-key-derivation",

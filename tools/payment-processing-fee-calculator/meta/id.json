@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Biaya Pemrosesan Pembayaran",
+  "description": "Hitung biaya dan jumlah bersih dari pembayaran kartu atau online. Masukkan persentase dan biaya tetap, atau hitung mundur tagihan minimum dari target penerimaan."
+}

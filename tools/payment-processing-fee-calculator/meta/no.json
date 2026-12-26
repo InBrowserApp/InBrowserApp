@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for betalingsgebyrer",
+  "description": "Beregn gebyrer og nettobeløp for kortbetalinger eller nettbetalinger. Oppgi en prosentsats og et fast gebyr, eller ta utgangspunkt i ønsket nettobeløp for å finne minste beløp du må kreve."
+}

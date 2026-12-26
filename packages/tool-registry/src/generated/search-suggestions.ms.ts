@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Yuran Pemprosesan Pembayaran",
+    slug: "payment-processing-fee-calculator",
+  },
+  {
     category: "crypto",
     name: "Derivasi Kunci PBKDF2",
     slug: "pbkdf2-key-derivation",
