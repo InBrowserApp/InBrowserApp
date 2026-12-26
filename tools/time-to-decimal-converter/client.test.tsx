@@ -27,6 +27,8 @@ test("adjusts precision and clears stale results on invalid input", () => {
   expect(field(m.input).value).toBe(initial)
   expect(field(m.decimal).value).toBe("")
   screen.getByText(m.limit)
+  fireEvent.paste(field(m.input), { clipboardData: { getData: () => initial } })
+  expect(screen.queryByRole("alert")).toBeNull()
   change("1:30")
   expect(field(m.decimal).value).toBe("1.5")
 })

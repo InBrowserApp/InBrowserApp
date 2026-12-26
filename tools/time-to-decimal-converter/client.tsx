@@ -9,9 +9,16 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 
 const area =
-  "h-40 resize-y font-mono leading-6 [field-sizing:fixed] lg:h-56 md:text-base"
+  "h-40 resize-none font-mono leading-6 [field-sizing:fixed] lg:h-56 md:text-base"
 const bar = "flex min-h-10 flex-wrap items-center justify-between gap-2"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
+
+function syncRows(container: HTMLElement, active: HTMLTextAreaElement) {
+  for (const field of container.querySelectorAll("textarea")) {
+    if (field !== active) field.scrollTop = active.scrollTop
+  }
+}
+
 export default function TimeToDecimalConverter({
   lang,
   messages: m,
@@ -20,6 +27,7 @@ export default function TimeToDecimalConverter({
   messages: Messages
 }) {
   const id = useId()
+  const columns = useRef<HTMLDivElement>(null)
   const source = useRef<HTMLTextAreaElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
@@ -39,6 +47,10 @@ export default function TimeToDecimalConverter({
       : result.error
         ? m.limit
         : null
+  useEffect(() => {
+    if (!error && columns.current && source.current)
+      syncRows(columns.current, source.current)
+  }, [error, input, places])
   const empty = !input.trim()
   return (
     <fieldset
@@ -62,8 +74,15 @@ export default function TimeToDecimalConverter({
           </select>
         </label>
       </div>
-      <div className="grid min-w-0 items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="grid min-w-0 gap-2 sm:col-span-2 lg:col-span-1">
+      <div
+        ref={columns}
+        className="grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+        onScrollCapture={(e) => {
+          if (!error && e.target instanceof HTMLTextAreaElement)
+            syncRows(e.currentTarget, e.target)
+        }}
+      >
+        <div className="row-span-2 grid min-w-0 grid-rows-subgrid gap-2 sm:col-span-2 lg:col-span-1">
           <div className={bar}>
             <Label htmlFor={id}>{m.input}</Label>
             <Button
@@ -79,54 +98,56 @@ export default function TimeToDecimalConverter({
               {empty ? m.example : m.clear}
             </Button>
           </div>
-          <Textarea
-            id={id}
-            ref={source}
-            onFocus={(e) => {
-              if (input === example) e.currentTarget.select()
-            }}
-            dir="ltr"
-            className={area}
-            spellCheck={false}
-            wrap="off"
-            value={input}
-            placeholder={example}
-            onPaste={(e) => {
-              // Avoid rendering oversized columns in the browser's native text editor.
-              const { selectionStart, selectionEnd } = e.currentTarget
-              const pasted = e.clipboardData.getData("text/plain")
-              if (
-                exceedsLimit(
+          <div className="grid min-w-0 gap-2">
+            <Textarea
+              id={id}
+              ref={source}
+              onFocus={(e) => {
+                if (input === example) e.currentTarget.select()
+              }}
+              dir="ltr"
+              className={area}
+              spellCheck={false}
+              wrap="off"
+              value={input}
+              placeholder={example}
+              onPaste={(e) => {
+                // Avoid rendering oversized columns in the browser's native text editor.
+                const { selectionStart, selectionEnd } = e.currentTarget
+                const pasted = e.clipboardData.getData("text/plain")
+                const rejected = exceedsLimit(
                   input.slice(0, selectionStart) +
                     pasted +
                     input.slice(selectionEnd)
                 )
-              ) {
-                e.preventDefault()
-                setPasteRejected(true)
-              }
-            }}
-            onChange={(e) => {
-              setPasteRejected(false)
-              setInput(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
-            }}
-            aria-invalid={!!error}
-            aria-describedby={error ? id + "err" : undefined}
-          />
-          {error && (
-            <p
-              className="text-sm text-destructive"
-              role="alert"
-              id={id + "err"}
-            >
-              {error}
-            </p>
-          )}
+                setPasteRejected(rejected)
+                if (rejected) e.preventDefault()
+              }}
+              onChange={(e) => {
+                setPasteRejected(false)
+                setInput(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
+              }}
+              aria-invalid={!!error}
+              aria-describedby={error ? id + "err" : undefined}
+            />
+            {error && (
+              <p
+                className="text-sm text-destructive"
+                role="alert"
+                id={id + "err"}
+              >
+                {error}
+              </p>
+            )}
+          </div>
         </div>
         {(["decimal", "time"] as const).map((key) => {
           const value = result[key] ?? ""
           return (
-            <div className="grid min-w-0 gap-2" key={key}>
+            <div
+              className="row-span-2 grid min-w-0 grid-rows-subgrid gap-2"
+              key={key}
+            >
               <div className={bar}>
                 <Label htmlFor={id + key} className="leading-snug">
                   {m[key]}
