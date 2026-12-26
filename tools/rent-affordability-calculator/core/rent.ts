@@ -22,6 +22,8 @@ export const example = {
 export type Field = Exclude<keyof typeof blank, "period">
 type Issue = "invalid" | "rateError" | "needNet"
 type Row =
+  | "net"
+  | "other"
   | "grossCap"
   | "netCap"
   | "budget"
@@ -90,6 +92,10 @@ export function calculate(input: typeof blank, lang: string) {
     rows.push({ key, value: money(n) })
   }
   if (grossCap) add("grossCap", grossCap)
+  if (net && !grossCap) {
+    add("net", net)
+    add("other", other ?? new Decimal(0))
+  }
   if (netCap) add("netCap", netCap)
   if (grossCap && netCap) add("budget", budget)
   add("extras", extras)

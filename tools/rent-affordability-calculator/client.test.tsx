@@ -135,6 +135,8 @@ test("allows a take-home budget without imposing the default gross share", () =>
   const { result } = solve({ ...example, gross: "", share: "" })
   expect(result?.limit).toBe("1,200.00")
   expect(result?.rows.map((r) => r.key)).toEqual([
+    "net",
+    "other",
     "netCap",
     "extras",
     "total",
@@ -142,4 +144,20 @@ test("allows a take-home budget without imposing the default gross share", () =>
   ])
   expect(solve({ gross: "-0" }).result?.rows[0]?.value).toBe("0.00")
   expect(solve({ share: "" }).errors.share).toBe("rateError")
+})
+
+test("shows zero spending explicitly when budgeting with take-home pay alone", () => {
+  const { result } = solve({ gross: "", net: "3800" })
+  expect(result?.rows.slice(0, 2)).toEqual([
+    { key: "net", value: "3,800.00" },
+    { key: "other", value: "0.00" },
+  ])
+  render(<Client lang="en" messages={m} />)
+  const share = screen.getByLabelText<HTMLInputElement>(m.share)
+  fireEvent.change(screen.getByLabelText(m.net), { target: { value: "3800" } })
+  expect(share.value).toBe("")
+  fireEvent.change(screen.getByLabelText(m.gross), {
+    target: { value: "5000" },
+  })
+  expect(share.value).toBe("30")
 })

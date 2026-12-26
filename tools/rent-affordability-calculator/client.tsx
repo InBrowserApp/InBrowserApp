@@ -20,6 +20,7 @@ export default function RentAffordabilityCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(blank)
+  const netOnly = !input.gross.trim() && !!input.net.trim()
   const empty = Object.entries(blank).every(
     ([key, value]) => input[key as keyof typeof blank] === value
   )
@@ -49,7 +50,7 @@ export default function RentAffordabilityCalculator({
           autoComplete="off"
           dir="ltr"
           className="h-11 tabular-nums md:text-base"
-          value={input[key]}
+          value={key === "share" && netOnly ? "" : input[key]}
           aria-invalid={!!error}
           aria-describedby={error ? id + key + "error" : undefined}
           onChange={(e) => setInput({ ...input, [key]: e.currentTarget.value })}
@@ -98,7 +99,7 @@ export default function RentAffordabilityCalculator({
             </Label>
             <select
               id={id + "period"}
-              disabled={!input.gross.trim() && !!input.net.trim()}
+              disabled={netOnly}
               value={input.period}
               className="h-11 min-w-0 rounded-md border border-input bg-background px-2 text-sm"
               onChange={(e) =>
