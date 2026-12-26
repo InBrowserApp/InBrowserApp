@@ -90,3 +90,17 @@ test("copies results, preserves original sizes and resets", () => {
   expect(screen.queryByLabelText(m.unit)).toBeNull()
   expect(screen.getByText("2,494.8 g")).toBeTruthy()
 })
+test("starts custom sizing from the last preset and retains later edits", () => {
+  render(<Client lang="de" messages={m} />)
+  expect(screen.getByText("A0 · 841 × 1189 mm")).toBeTruthy()
+  const change = (value: string) =>
+    fireEvent.change(screen.getByLabelText(m.size), { target: { value } })
+  change("US Letter")
+  change("custom")
+  const width = screen.getByDisplayValue("8,5")
+  fireEvent.change(width, { target: { value: "7,5" } })
+  change("A3")
+  change("custom")
+  expect(screen.getByDisplayValue("7,5")).toBeTruthy()
+  expect(screen.getByDisplayValue("11")).toBeTruthy()
+})

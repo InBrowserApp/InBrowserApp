@@ -30,12 +30,28 @@ export default function PaperWeightCalculator({
   messages: Messages
 }) {
   const [input, setInput] = useState(example)
-  const [unit, setUnit] = useState<Unit>("mm")
+  const [customUnit, setUnit] = useState<Unit>()
+  const unit = customUnit ?? "mm"
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const id = useId()
   const { invalid, result } = calculate(input, lang)
   const custom = input.size === "custom"
+  function dimension(value: number) {
+    return value.toLocaleString(lang, { useGrouping: false })
+  }
+  function selectSize(size: Inputs["size"]) {
+    if (size === "custom" && !customUnit && input.size !== "custom") {
+      const [w, h, u] = sizes[input.size]
+      setUnit(u)
+      setInput({
+        ...input,
+        size,
+        width: { text: dimension(w), unit: u },
+        height: { text: dimension(h), unit: u },
+      })
+    } else setInput({ ...input, size })
+  }
   function amount(n: Decimal, suffix: string, maximumSignificantDigits = 7) {
     const notation = n.e < -5 || n.e >= 12 ? "scientific" : "standard"
     return (
@@ -119,14 +135,11 @@ export default function PaperWeightCalculator({
               className={select + " flex-1"}
               dir={custom ? "auto" : "ltr"}
               value={input.size}
-              onChange={(e) =>
-                setInput({ ...input, size: e.target.value as Inputs["size"] })
-              }
+              onChange={(e) => selectSize(e.target.value as Inputs["size"])}
             >
               {Object.entries(sizes).map(([name, [width, height, u]]) => (
                 <option key={name} value={name} dir="ltr">
-                  {name} · {width.toLocaleString(lang)} ×{" "}
-                  {height.toLocaleString(lang)} {u}
+                  {name} · {dimension(width)} × {dimension(height)} {u}
                 </option>
               ))}
               <option value="custom" dir="auto">
@@ -164,7 +177,7 @@ export default function PaperWeightCalculator({
           variant="outline"
           onClick={() => {
             setInput(example)
-            setUnit("mm")
+            setUnit(undefined)
           }}
         >
           <RotateCcw />
