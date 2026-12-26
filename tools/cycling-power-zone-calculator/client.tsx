@@ -44,7 +44,7 @@ export default function CyclingPowerZoneCalculator({
       const range = result.ranges[i]
       const previous = result.ranges[i - 1]
       const band = range
-        ? (previous ? number(previous.percent) + "–" : "≤") +
+        ? (previous ? ">" + number(previous.percent) + "–" : "≤") +
           number(range.percent) +
           "%"
         : previous
@@ -54,16 +54,25 @@ export default function CyclingPowerZoneCalculator({
         ? (range.low === range.high ? "" : number(range.low) + "–") +
           watts(range.high)
         : previous
-          ? "≥" + watts(result.above)
+          ? "≥" + watts(previous.high + 1)
           : m.maximal
       return { name, power, band, zone: "Z" + (i + 1) }
     })
+  const isolate = (text: string) =>
+    (lang === "ar" || lang === "he") && text ? "\u2066" + text + "\u2069" : text
   const copy =
     result && rows
       ? [
-          (test ? m.estimate : "FTP") + " · " + watts(result.ftp),
+          (test ? m.estimate : "FTP") + " · " + isolate(watts(result.ftp)),
           ...rows.map((r) =>
-            [r.zone, m[r.name], r.band, r.power].filter(Boolean).join(" · ")
+            [
+              r.zone,
+              m[r.name],
+              isolate(r.band),
+              r.band ? isolate(r.power) : r.power,
+            ]
+              .filter(Boolean)
+              .join(" · ")
           ),
         ].join("\n")
       : ""

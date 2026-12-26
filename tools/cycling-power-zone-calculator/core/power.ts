@@ -17,5 +17,5 @@ export function calculate(raw: string, source: Source, lang: string) {
     high,
     percent: limits[i]!,
   }))
-  return { ftp, ranges, above: cuts[4]! + 1 }
+  return { ftp, ranges }
 }

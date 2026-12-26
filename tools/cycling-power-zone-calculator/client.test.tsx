@@ -8,7 +8,6 @@ test("uses the whole-watt FTP estimate before calculating each upper limit", () 
   const sample = calculate("260", "test", "en")!
   expect(sample.ftp).toBe(247)
   expect(sample.ranges.map((r) => r.high)).toEqual([135, 185, 222, 259, 296])
-  expect(sample.above).toBe(297)
   expect(calculate("250", "test", "en")?.ftp).toBe(238)
 })
 test("recognizes native digits and rejects invalid inputs", () => {
@@ -38,6 +37,7 @@ test("shows seven zones, preserves edits separately and clears stale values", ()
   const edit = (value: string) =>
     fireEvent.change(screen.getByRole("textbox"), { target: { value } })
   const click = (name: string) => fireEvent.click(screen.getByText(name))
+  screen.getByText(">55–75%")
   edit("10")
   expect(watts()[3]).toBe("10 W")
   click(messages.test)
@@ -55,4 +55,16 @@ test("shows seven zones, preserves edits separately and clears stale values", ()
   screen.getByText("247 W")
   click(messages.known)
   expect(watts()[3]).toBe("10 W")
+})
+test("isolates copied watt ranges for RTL and keeps the sprint description unnumbered", async () => {
+  const { container } = render(<Client lang="ar" messages={messages} />)
+  fireEvent.click(screen.getByRole("button", { name: messages.copy }))
+  await screen.findByText(messages.copied)
+  const copied = await navigator.clipboard.readText()
+  expect(copied).toContain(
+    "\u2066" + container.querySelectorAll("dd")[1]!.textContent + "\u2069"
+  )
+  expect(copied.split("\n").at(-1)).toBe(
+    "Z7 · " + messages.sprint + " · " + messages.maximal
+  )
 })
