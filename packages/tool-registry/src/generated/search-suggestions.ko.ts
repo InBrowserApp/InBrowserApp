@@ -6188,6 +6188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "폭포 차트 만들기",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "와트 암페어 변환 계산기",
     slug: "watts-to-amps-calculator",

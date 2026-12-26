@@ -113806,6 +113806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "waterfall-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "waterfall-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "watts-to-amps-calculator",
     language: "ar",
   },

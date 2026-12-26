@@ -6188,6 +6188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "Tạo biểu đồ thác nước",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "Công cụ đổi watt sang ampe",
     slug: "watts-to-amps-calculator",

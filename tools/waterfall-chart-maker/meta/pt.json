@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico de cascata",
+  "description": "Crie um gráfico de cascata com o saldo inicial e as variações. Inclua subtotais, confira o saldo a cada etapa e baixe o gráfico em PNG ou SVG."
+}

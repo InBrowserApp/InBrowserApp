@@ -160860,6 +160860,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "waterfall-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "chart-bar",
+    tags: [
+      "waterfall chart maker",
+      "bridge chart",
+      "running total",
+      "subtotals",
+      "variance analysis",
+      "cash flow",
+      "financial chart",
+      "Excel",
+      "PNG",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط انحداري (مخطط الشلال)",
+        description:
+          "الصق الرصيد الافتتاحي والزيادات والنقصانات لإنشاء مخطط انحداري. أضف مجاميع فرعية، وراجع الرصيد بعد كل تغيير، ونزّل المخطط بصيغة PNG أو SVG لتقريرك.",
+      },
+      de: {
+        name: "Wasserfalldiagramm erstellen",
+        description:
+          "Erstelle ein Wasserfalldiagramm aus Anfangswert und Änderungen. Ergänze Zwischensummen, prüfe den Saldo und exportiere das Diagramm als PNG oder SVG.",
+      },
+      en: {
+        name: "Waterfall Chart Maker",
+        description:
+          "Paste an opening value and signed changes to build a waterfall chart. Add subtotals, check the running balance and download a PNG or SVG for your report.",
+      },
+      es: {
+        name: "Generador de gráficos en cascada",
+        description:
+          "Crea un gráfico en cascada con el saldo inicial y las variaciones. Añade subtotales, revisa el saldo de cada paso y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de graphiques en cascade",
+        description:
+          "Créez un graphique en cascade à partir d’un solde initial et de variations. Ajoutez des sous-totaux, vérifiez le solde et exportez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים מפל מים",
+        description:
+          "הדביקו יתרת פתיחה ושינויים חיוביים ושליליים ליצירת תרשים מפל מים. הוסיפו סכומי ביניים, בדקו את היתרה המצטברת והורידו קובץ PNG או SVG לדוח.",
+      },
+      hi: {
+        name: "वॉटरफ़ॉल चार्ट मेकर",
+        description:
+          "शुरुआती राशि और उसमें होने वाले बदलाव पेस्ट करके वॉटरफ़ॉल चार्ट बनाएँ। उप-योग जोड़ें, हर चरण की शेष राशि जाँचें और रिपोर्ट के लिए PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Waterfall",
+        description:
+          "Tempel saldo awal dan perubahan positif atau negatif untuk membuat diagram waterfall. Tambahkan subtotal, periksa saldo tiap baris, lalu unduh PNG atau SVG untuk laporan.",
+      },
+      it: {
+        name: "Generatore di grafici a cascata",
+        description:
+          "Crea un grafico a cascata dal saldo iniziale e dalle variazioni. Aggiungi subtotali, verifica il saldo progressivo e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "ウォーターフォールチャート作成ツール",
+        description:
+          "期首残高と各項目の増減額を貼り付けてウォーターフォール図を作成。小計を挿入して残高の推移を確認し、報告書用にPNGまたはSVGで保存できます。",
+      },
+      ko: {
+        name: "폭포 차트 만들기",
+        description:
+          "기초 잔액과 항목별 증감액을 붙여 넣어 폭포 차트를 만드세요. 부분합을 추가하고 잔액 변화를 확인한 뒤 보고서용 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Air Terjun",
+        description:
+          "Tampal baki awal dan nilai perubahan untuk menghasilkan carta air terjun. Tambah jumlah kecil, semak baki setiap baris dan muat turun PNG atau SVG untuk laporan.",
+      },
+      nl: {
+        name: "Watervalgrafiek maken",
+        description:
+          "Maak een watervalgrafiek van een beginsaldo en de wijzigingen. Voeg subtotalen toe, controleer het saldo na elke stap en download de grafiek als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et fossefalldiagram",
+        description:
+          "Lag et fossefalldiagram fra en startsaldo og endringer. Legg til delsummer, sjekk saldoen etter hvert trinn og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów kaskadowych",
+        description:
+          "Wklej saldo początkowe i kolejne zmiany, aby utworzyć wykres kaskadowy. Dodaj sumy częściowe, sprawdź saldo po każdej zmianie i pobierz plik PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de cascata",
+        description:
+          "Crie um gráfico de cascata com o saldo inicial e as variações. Inclua subtotais, confira o saldo a cada etapa e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Создание каскадной диаграммы",
+        description:
+          "Вставьте начальный остаток и изменения со знаком. Постройте каскадную диаграмму с промежуточными итогами, проверьте остаток и скачайте PNG или SVG для отчёта.",
+      },
+      sv: {
+        name: "Skapa ett vattenfallsdiagram",
+        description:
+          "Skapa ett vattenfallsdiagram med ingående saldo och förändringar. Lägg till delsummor, följ saldot steg för steg och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิน้ำตก",
+        description:
+          "วางยอดยกมาและรายการเพิ่มลดเพื่อสร้างแผนภูมิ Waterfall เพิ่มผลรวมย่อย ตรวจสอบยอดคงเหลือทีละรายการ แล้วดาวน์โหลด PNG หรือ SVG สำหรับรายงาน",
+      },
+      tr: {
+        name: "Şelale Grafiği Oluşturucu",
+        description:
+          "Açılış bakiyesini ve değişimleri yapıştırıp şelale grafiği oluşturun. Ara toplam ekleyin, her adımda bakiyeyi kontrol edin ve PNG veya SVG indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ thác nước",
+        description:
+          "Dán số dư đầu kỳ và các khoản tăng giảm để tạo biểu đồ thác nước. Thêm tổng phụ, kiểm tra số dư sau từng khoản và tải ảnh PNG hoặc SVG để đưa vào báo cáo.",
+      },
+      "zh-CN": {
+        name: "瀑布图生成器",
+        description:
+          "粘贴期初余额和各项增减金额，自动生成瀑布图。可插入小计、逐项核对余额，并下载 PNG 或 SVG 图片用于报告。",
+      },
+      "zh-TW": {
+        name: "瀑布圖產生器",
+        description:
+          "貼上期初餘額和各筆增減金額，即可製作瀑布圖。插入小計、逐筆核對餘額，並下載 PNG 或 SVG 圖檔用於報告。",
+      },
+    },
+  },
+  {
     slug: "watts-to-amps-calculator",
     category: "science",
     icon: "zap",

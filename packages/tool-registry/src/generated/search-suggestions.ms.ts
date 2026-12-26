@@ -6188,6 +6188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "Pembuat Carta Air Terjun",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "Kalkulator Watt kepada Ampere",
     slug: "watts-to-amps-calculator",
