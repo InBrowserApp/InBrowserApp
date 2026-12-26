@@ -1,0 +1,19 @@
+{
+  "load": "Obciążenie prądu przemiennego",
+  "known": "Znana wartość",
+  "active": "Moc czynna",
+  "apparent": "Moc pozorna",
+  "factor": "Współczynnik mocy",
+  "target": "Docelowy współczynnik mocy (opcjonalnie)",
+  "hint": "Podaj współczynnik większy od 0 i nie większy niż 1. Dla 95% wpisz 0,95.",
+  "powerError": "Podaj moc większą od zera.",
+  "order": "Moc pozorna nie może być mniejsza od mocy czynnej.",
+  "factorError": "Podaj liczbę większą od 0 i nie większą niż 1.",
+  "reactive": "Moc bierna",
+  "correction": "Wymagana kompensacja",
+  "after": "Moc pozorna po korekcji",
+  "met": "Cel został już osiągnięty. Kompensacja nie jest potrzebna.",
+  "note": "Oszacowanie mocy biernej i kompensacji zakłada sinusoidalne zasilanie oraz obciążenie indukcyjne bez znaczących harmonicznych.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}

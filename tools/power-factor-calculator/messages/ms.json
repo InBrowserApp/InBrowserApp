@@ -1,0 +1,19 @@
+{
+  "load": "Beban arus ulang-alik",
+  "known": "Nilai yang diketahui",
+  "active": "Kuasa sebenar",
+  "apparent": "Kuasa ketara",
+  "factor": "Faktor kuasa",
+  "target": "Sasaran faktor kuasa (pilihan)",
+  "hint": "Masukkan faktor kuasa lebih daripada 0 hingga 1. Untuk 95%, masukkan 0.95.",
+  "powerError": "Masukkan kuasa lebih besar daripada sifar.",
+  "order": "Kuasa ketara tidak boleh kurang daripada kuasa sebenar.",
+  "factorError": "Masukkan nombor lebih daripada 0 dan tidak melebihi 1.",
+  "reactive": "Kuasa reaktif",
+  "correction": "Pampasan yang diperlukan",
+  "after": "Kuasa ketara selepas pampasan",
+  "met": "Sasaran sudah dicapai. Pampasan tidak diperlukan.",
+  "note": "Anggaran kuasa reaktif dan pampasan mengandaikan bekalan sinusoid dan beban tertinggal tanpa harmonik yang ketara.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh"
+}

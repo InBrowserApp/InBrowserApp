@@ -4598,6 +4598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Kalkulator Faktor Kuasa",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Penukar PPT / DPS kepada PDF",
     slug: "ppt-to-pdf-converter",

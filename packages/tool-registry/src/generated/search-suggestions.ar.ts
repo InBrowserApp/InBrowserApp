@@ -4598,6 +4598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "حاسبة معامل القدرة",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "محول PPT / DPS إلى PDF",
     slug: "ppt-to-pdf-converter",

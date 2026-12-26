@@ -1,0 +1,19 @@
+{
+  "load": "Charge en courant alternatif",
+  "known": "Valeur connue",
+  "active": "Puissance active",
+  "apparent": "Puissance apparente",
+  "factor": "Facteur de puissance",
+  "target": "Facteur de puissance cible (facultatif)",
+  "hint": "Saisissez un facteur supérieur à 0 et inférieur ou égal à 1. Pour 95 %, indiquez 0,95.",
+  "powerError": "Saisissez une puissance supérieure à zéro.",
+  "order": "La puissance apparente doit être au moins égale à la puissance active.",
+  "factorError": "Saisissez une valeur supérieure à 0 et inférieure ou égale à 1.",
+  "reactive": "Puissance réactive",
+  "correction": "Compensation nécessaire",
+  "after": "Puissance apparente après correction",
+  "met": "Objectif déjà atteint. Aucune compensation nécessaire.",
+  "note": "L’estimation de la puissance réactive et de la compensation suppose une charge inductive en régime sinusoïdal, sans harmoniques importantes.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple"
+}

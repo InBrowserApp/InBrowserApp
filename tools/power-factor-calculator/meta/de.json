@@ -1,0 +1,4 @@
+{
+  "name": "Leistungsfaktor berechnen",
+  "description": "Berechne den Leistungsfaktor aus kW und kVA oder gib ihn direkt ein. Ermittle die Blindleistung, die nötige Kompensation in kvar und die neue Scheinleistung."
+}

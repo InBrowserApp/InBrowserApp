@@ -4598,6 +4598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Kalkulator Faktor Daya",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Konverter PPT / DPS ke PDF",
     slug: "ppt-to-pdf-converter",

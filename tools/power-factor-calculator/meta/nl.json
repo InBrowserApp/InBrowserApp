@@ -1,0 +1,4 @@
+{
+  "name": "Arbeidsfactor berekenen",
+  "description": "Bereken de arbeidsfactor uit kW en kVA of vul een bekende arbeidsfactor in. Schat reactief vermogen, compensatie in kvar en de nieuwe kVA bij de gewenste factor."
+}

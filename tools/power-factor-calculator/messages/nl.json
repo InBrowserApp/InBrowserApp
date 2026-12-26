@@ -1,0 +1,19 @@
+{
+  "load": "Wisselstroombelasting",
+  "known": "Bekende waarde",
+  "active": "Actief vermogen",
+  "apparent": "Schijnbaar vermogen",
+  "factor": "Arbeidsfactor",
+  "target": "Gewenste arbeidsfactor (optioneel)",
+  "hint": "Vul arbeidsfactoren groter dan 0 en maximaal 1 in. Gebruik 0,95 voor 95%.",
+  "powerError": "Vul een vermogen groter dan nul in.",
+  "order": "Schijnbaar vermogen kan niet kleiner zijn dan actief vermogen.",
+  "factorError": "Vul een getal groter dan 0 en maximaal 1 in.",
+  "reactive": "Reactief vermogen",
+  "correction": "Benodigde compensatie",
+  "after": "Schijnbaar vermogen na compensatie",
+  "met": "Doel al bereikt. Er is geen compensatie nodig.",
+  "note": "De schattingen voor reactief vermogen en compensatie gaan uit van een sinusvormige voeding en een inductieve belasting zonder aanzienlijke harmonischen.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}

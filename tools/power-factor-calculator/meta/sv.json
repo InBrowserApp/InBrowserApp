@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna effektfaktor",
+  "description": "Beräkna effektfaktor från kW och kVA eller ange en känd effektfaktor. Uppskatta reaktiv effekt, kompensering i kvar och ny skenbar effekt vid målvärdet."
+}

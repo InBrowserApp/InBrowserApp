@@ -926,6 +926,7 @@
     "@tool/port-number-lookup": "workspace:*",
     "@tool/portfolio-rebalancing-calculator": "workspace:*",
     "@tool/posterize-image": "workspace:*",
+    "@tool/power-factor-calculator": "workspace:*",
     "@tool/ppt-to-pdf-converter": "workspace:*",
     "@tool/ppt-to-pptx-converter": "workspace:*",
     "@tool/ppt-viewer": "workspace:*",

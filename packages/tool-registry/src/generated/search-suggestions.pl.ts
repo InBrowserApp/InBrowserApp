@@ -4598,6 +4598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Kalkulator współczynnika mocy",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Konwerter PPT / DPS na PDF",
     slug: "ppt-to-pdf-converter",

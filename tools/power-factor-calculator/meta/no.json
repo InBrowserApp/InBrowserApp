@@ -1,0 +1,4 @@
+{
+  "name": "Beregn effektfaktor",
+  "description": "Beregn effektfaktor fra kW og kVA, eller oppgi en kjent effektfaktor. Anslå reaktiv effekt, kompensering i kvar og ny kVA ved målet."
+}

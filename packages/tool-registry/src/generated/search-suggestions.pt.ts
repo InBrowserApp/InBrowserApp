@@ -4598,6 +4598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Calculadora de fator de potência",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Conversor de PPT / DPS para PDF",
     slug: "ppt-to-pdf-converter",

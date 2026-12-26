@@ -4598,6 +4598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณตัวประกอบกำลังไฟฟ้า",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง PPT และ DPS เป็น PDF",
     slug: "ppt-to-pdf-converter",

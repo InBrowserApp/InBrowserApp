@@ -1,0 +1,19 @@
+{
+  "load": "Phụ tải xoay chiều",
+  "known": "Giá trị đã biết",
+  "active": "Công suất tác dụng",
+  "apparent": "Công suất biểu kiến",
+  "factor": "Hệ số công suất",
+  "target": "Hệ số công suất mục tiêu (không bắt buộc)",
+  "hint": "Nhập hệ số lớn hơn 0 và không quá 1. Với 95%, nhập 0,95.",
+  "powerError": "Nhập công suất lớn hơn 0.",
+  "order": "Công suất biểu kiến không được nhỏ hơn công suất tác dụng.",
+  "factorError": "Nhập số lớn hơn 0 và không quá 1.",
+  "reactive": "Công suất phản kháng",
+  "correction": "Công suất bù cần thiết",
+  "after": "Công suất biểu kiến sau bù",
+  "met": "Đã đạt mục tiêu, không cần bù.",
+  "note": "Ước tính công suất phản kháng và mức bù giả định nguồn hình sin, phụ tải trễ và sóng hài không đáng kể.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ"
+}

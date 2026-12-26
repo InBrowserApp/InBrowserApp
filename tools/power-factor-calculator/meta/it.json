@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del fattore di potenza",
+  "description": "Calcola il fattore di potenza da kW e kVA oppure inserisci un fattore noto. Stima la potenza reattiva, la compensazione in kvar e i nuovi kVA al valore desiderato."
+}

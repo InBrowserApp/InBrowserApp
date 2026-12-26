@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator współczynnika mocy",
+  "description": "Oblicz współczynnik mocy na podstawie kW i kVA lub wpisz znaną wartość. Oszacuj moc bierną, kompensację w kvar i moc pozorną po korekcji."
+}

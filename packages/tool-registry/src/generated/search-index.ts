@@ -119449,6 +119449,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "power-factor-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "power factor calculator",
+      "power factor correction",
+      "kW to kVA",
+      "kVAR calculator",
+      "active power",
+      "apparent power",
+      "reactive power",
+      "power triangle",
+      "cos phi",
+      "lagging PF",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معامل القدرة",
+        description:
+          "احسب معامل القدرة من الكيلوواط والكيلوفولت أمبير أو أدخل المعامل المعروف. قدّر القدرة غير الفعالة والتعويض بالكيلوفار والقدرة الظاهرية بعد التصحيح.",
+      },
+      de: {
+        name: "Leistungsfaktor berechnen",
+        description:
+          "Berechne den Leistungsfaktor aus kW und kVA oder gib ihn direkt ein. Ermittle die Blindleistung, die nötige Kompensation in kvar und die neue Scheinleistung.",
+      },
+      en: {
+        name: "Power Factor Calculator",
+        description:
+          "Calculate power factor from kW and kVA, or enter a known power factor. Estimate reactive power, correction in kvar and the new kVA at your target.",
+      },
+      es: {
+        name: "Calculadora de factor de potencia",
+        description:
+          "Calcula el factor de potencia a partir de kW y kVA o introduce un factor conocido. Estima la potencia reactiva, la compensación en kvar y los nuevos kVA para el objetivo.",
+      },
+      fr: {
+        name: "Calculateur de facteur de puissance",
+        description:
+          "Calculez le facteur de puissance à partir des kW et kVA ou saisissez sa valeur. Estimez la puissance réactive, la compensation en kvar et les kVA après correction.",
+      },
+      he: {
+        name: "מחשבון מקדם הספק",
+        description:
+          "חשבו מקדם הספק מקילו־ואט וקילו־וולט־אמפר או הזינו מקדם ידוע. העריכו הספק תגובתי, פיצוי בקילו־ואר והספק מדומה לאחר תיקון.",
+      },
+      hi: {
+        name: "शक्ति गुणांक कैलकुलेटर",
+        description:
+          "kW और kVA से शक्ति गुणांक निकालें या ज्ञात गुणांक डालें। प्रतिक्रियाशील शक्ति, kvar में प्रतिपूर्ति और सुधार के बाद kVA का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Faktor Daya",
+        description:
+          "Hitung faktor daya dari kW dan kVA atau masukkan nilai yang diketahui. Perkirakan daya reaktif, kompensasi, dan kVA setelah perbaikan.",
+      },
+      it: {
+        name: "Calcolatore del fattore di potenza",
+        description:
+          "Calcola il fattore di potenza da kW e kVA oppure inserisci un fattore noto. Stima la potenza reattiva, la compensazione in kvar e i nuovi kVA al valore desiderato.",
+      },
+      ja: {
+        name: "力率計算機",
+        description:
+          "kWとkVAまたは既知の力率から、無効電力、目標力率に必要な補償容量、改善後の皮相電力を計算します。",
+      },
+      ko: {
+        name: "역률 계산기",
+        description:
+          "kW와 kVA 또는 알려진 역률로 무효전력, 목표 역률에 필요한 보상 용량과 개선 후 피상전력을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Faktor Kuasa",
+        description:
+          "Kira faktor kuasa daripada kW dan kVA atau masukkan nilai yang diketahui. Anggarkan kuasa reaktif, pampasan dan kVA selepas pembetulan.",
+      },
+      nl: {
+        name: "Arbeidsfactor berekenen",
+        description:
+          "Bereken de arbeidsfactor uit kW en kVA of vul een bekende arbeidsfactor in. Schat reactief vermogen, compensatie in kvar en de nieuwe kVA bij de gewenste factor.",
+      },
+      no: {
+        name: "Beregn effektfaktor",
+        description:
+          "Beregn effektfaktor fra kW og kVA, eller oppgi en kjent effektfaktor. Anslå reaktiv effekt, kompensering i kvar og ny kVA ved målet.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika mocy",
+        description:
+          "Oblicz współczynnik mocy na podstawie kW i kVA lub wpisz znaną wartość. Oszacuj moc bierną, kompensację w kvar i moc pozorną po korekcji.",
+      },
+      pt: {
+        name: "Calculadora de fator de potência",
+        description:
+          "Calcule o fator de potência a partir de kW e kVA ou informe um fator conhecido. Estime a potência reativa, a compensação em kvar e a nova potência aparente na meta desejada.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента мощности",
+        description:
+          "Рассчитайте коэффициент мощности по кВт и кВА или введите известное значение. Оцените реактивную мощность, компенсацию в квар и новую полную мощность.",
+      },
+      sv: {
+        name: "Beräkna effektfaktor",
+        description:
+          "Beräkna effektfaktor från kW och kVA eller ange en känd effektfaktor. Uppskatta reaktiv effekt, kompensering i kvar och ny skenbar effekt vid målvärdet.",
+      },
+      th: {
+        name: "เครื่องคำนวณตัวประกอบกำลังไฟฟ้า",
+        description:
+          "คำนวณตัวประกอบกำลังจาก kW และ kVA หรือค่าที่ทราบ พร้อมประมาณกำลังรีแอกทีฟ ขนาดชดเชย และ kVA หลังปรับปรุง",
+      },
+      tr: {
+        name: "Güç Faktörü Hesaplama",
+        description:
+          "kW ve kVA değerlerinden güç faktörünü hesaplayın veya bilinen değeri girin. Reaktif gücü, kvar cinsinden kompanzasyonu ve hedefteki yeni kVA değerini tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính hệ số công suất",
+        description:
+          "Tính hệ số công suất từ kW và kVA hoặc nhập hệ số đã biết. Ước tính công suất phản kháng, mức bù và kVA sau hiệu chỉnh.",
+      },
+      "zh-CN": {
+        name: "功率因数计算器",
+        description:
+          "根据有功功率（kW）和视在功率（kVA）计算功率因数，也可直接输入已知功率因数。估算无功功率、达到目标所需的补偿容量和补偿后的视在功率。",
+      },
+      "zh-TW": {
+        name: "功率因數計算機",
+        description:
+          "由 kW、kVA 或已知功率因數，估算無效功率、達到目標所需的補償容量及改善後的視在功率。",
+      },
+    },
+  },
+  {
     slug: "ppt-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

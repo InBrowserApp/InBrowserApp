@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de fator de potência",
+  "description": "Calcule o fator de potência a partir de kW e kVA ou informe um fator conhecido. Estime a potência reativa, a compensação em kvar e a nova potência aparente na meta desejada."
+}
