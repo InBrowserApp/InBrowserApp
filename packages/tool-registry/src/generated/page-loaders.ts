@@ -1485,6 +1485,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "wgs84-gcj02-converter": () => import("@tool/wgs84-gcj02-converter/page"),
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whatsapp-link-generator": () => import("@tool/whatsapp-link-generator/page"),
+  "wheel-offset-calculator": () => import("@tool/wheel-offset-calculator/page"),
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),
   "white-balance": () => import("@tool/white-balance/page"),

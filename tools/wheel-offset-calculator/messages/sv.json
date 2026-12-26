@@ -1,0 +1,23 @@
+{
+  "current": "Nuvarande fälg",
+  "replacement": "Ny fälg",
+  "width": "Fälgbredd (tum)",
+  "offset": "Inpressningsdjup (ET, mm)",
+  "swap": "Byt plats på fälgarna",
+  "outer": "Yttre position",
+  "inner": "Inre frigång",
+  "out": "Längre ut",
+  "in": "Längre in",
+  "more": "Mer frigång",
+  "less": "Mindre frigång",
+  "same": "Ingen förändring",
+  "suspension": "Fjädring",
+  "fender": "Skärm",
+  "mount": "Anläggningsyta",
+  "empty": "Ange båda fälgarnas bredd och ET för att jämföra.",
+  "invalidWidth": "Ange en positiv bredd i tum.",
+  "invalidOffset": "Ange ET i mm. Negativa värden och noll är tillåtna.",
+  "note": "Baserat på nominell fälgbredd. Kontrollera frigång för däck, bromsar och kaross separat.",
+  "clear": "Rensa",
+  "example": "Prova exempel"
+}

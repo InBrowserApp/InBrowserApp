@@ -1,0 +1,23 @@
+{
+  "current": "Mevcut jant",
+  "replacement": "Yeni jant",
+  "width": "Jant genişliği (inç)",
+  "offset": "Ofset (ET, mm)",
+  "swap": "Jantları değiştir",
+  "outer": "Dış konum",
+  "inner": "İç boşluk",
+  "out": "Daha dışarıda",
+  "in": "Daha içeride",
+  "more": "Daha fazla boşluk",
+  "less": "Daha az boşluk",
+  "same": "Değişiklik yok",
+  "suspension": "Süspansiyon",
+  "fender": "Çamurluk",
+  "mount": "Montaj yüzeyi",
+  "empty": "Karşılaştırmak için iki jantın genişliğini ve ofsetini girin.",
+  "invalidWidth": "İnç cinsinden pozitif bir genişlik girin.",
+  "invalidOffset": "Ofseti mm cinsinden girin. Negatif değerler ve sıfır geçerlidir.",
+  "note": "Nominal jant genişlikleri esas alınır. Lastik, fren ve kaporta boşluğunu ayrıca kontrol edin.",
+  "clear": "Temizle",
+  "example": "Örneği dene"
+}

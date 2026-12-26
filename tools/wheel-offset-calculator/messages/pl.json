@@ -1,0 +1,23 @@
+{
+  "current": "Obecna felga",
+  "replacement": "Nowa felga",
+  "width": "Szerokość felgi (cale)",
+  "offset": "Odsadzenie (ET, mm)",
+  "swap": "Zamień felgi",
+  "outer": "Położenie zewnętrzne",
+  "inner": "Luz wewnętrzny",
+  "out": "Dalej na zewnątrz",
+  "in": "Dalej do wewnątrz",
+  "more": "Większy luz",
+  "less": "Mniejszy luz",
+  "same": "Bez zmian",
+  "suspension": "Zawieszenie",
+  "fender": "Błotnik",
+  "mount": "Płaszczyzna mocowania",
+  "empty": "Wpisz szerokość i ET obu felg, aby je porównać.",
+  "invalidWidth": "Wpisz dodatnią szerokość w calach.",
+  "invalidOffset": "Wpisz ET w mm. Zero i wartości ujemne są dozwolone.",
+  "note": "Obliczenia opierają się na nominalnej szerokości felg. Osobno sprawdź odstęp od opony, hamulców i nadwozia.",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład"
+}

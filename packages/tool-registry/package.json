@@ -1194,6 +1194,7 @@
     "@tool/wgs84-gcj02-converter": "workspace:*",
     "@tool/whatsapp-chat-viewer": "workspace:*",
     "@tool/whatsapp-link-generator": "workspace:*",
+    "@tool/wheel-offset-calculator": "workspace:*",
     "@tool/whirlpool-hash-text-or-file": "workspace:*",
     "@tool/white-balance": "workspace:*",
     "@tool/white-noise-generator": "workspace:*",

@@ -1,0 +1,23 @@
+{
+  "current": "Velg saat ini",
+  "replacement": "Velg baru",
+  "width": "Lebar velg (inci)",
+  "offset": "Offset (ET, mm)",
+  "swap": "Tukar velg",
+  "outer": "Posisi luar",
+  "inner": "Jarak sisi dalam",
+  "out": "Lebih ke luar",
+  "in": "Lebih ke dalam",
+  "more": "Jarak bertambah",
+  "less": "Jarak berkurang",
+  "same": "Tidak berubah",
+  "suspension": "Suspensi",
+  "fender": "Fender",
+  "mount": "Bidang pemasangan",
+  "empty": "Masukkan lebar dan offset kedua velg untuk membandingkan.",
+  "invalidWidth": "Masukkan lebar positif dalam inci.",
+  "invalidOffset": "Masukkan offset dalam mm. Nilai negatif dan nol diperbolehkan.",
+  "note": "Berdasarkan lebar nominal velg. Periksa jarak ban, rem, dan bodi secara terpisah.",
+  "clear": "Hapus",
+  "example": "Coba contoh"
+}

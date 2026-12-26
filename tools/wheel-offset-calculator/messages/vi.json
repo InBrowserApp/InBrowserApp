@@ -1,0 +1,23 @@
+{
+  "current": "Mâm hiện tại",
+  "replacement": "Mâm mới",
+  "width": "Chiều rộng mâm (inch)",
+  "offset": "Độ lệch (ET, mm)",
+  "swap": "Đổi vị trí hai mâm",
+  "outer": "Vị trí mép ngoài",
+  "inner": "Khoảng hở phía trong",
+  "out": "Ra ngoài hơn",
+  "in": "Vào trong hơn",
+  "more": "Khoảng hở tăng",
+  "less": "Khoảng hở giảm",
+  "same": "Không thay đổi",
+  "suspension": "Hệ thống treo",
+  "fender": "Vè xe",
+  "mount": "Mặt lắp",
+  "empty": "Nhập chiều rộng và độ lệch của cả hai mâm để so sánh.",
+  "invalidWidth": "Nhập chiều rộng dương tính bằng inch.",
+  "invalidOffset": "Nhập độ lệch tính bằng mm. Có thể nhập số âm hoặc 0.",
+  "note": "Dựa trên chiều rộng danh nghĩa của mâm. Hãy kiểm tra riêng khoảng hở với lốp, phanh và thân xe.",
+  "clear": "Xóa",
+  "example": "Thử ví dụ"
+}

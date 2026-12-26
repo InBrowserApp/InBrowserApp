@@ -1,0 +1,23 @@
+{
+  "current": "Rim semasa",
+  "replacement": "Rim baharu",
+  "width": "Lebar rim (inci)",
+  "offset": "Offset (ET, mm)",
+  "swap": "Tukar kedudukan rim",
+  "outer": "Kedudukan luar",
+  "inner": "Kelegaan dalam",
+  "out": "Lebih ke luar",
+  "in": "Lebih ke dalam",
+  "more": "Kelegaan bertambah",
+  "less": "Kelegaan berkurang",
+  "same": "Tiada perubahan",
+  "suspension": "Suspensi",
+  "fender": "Fender",
+  "mount": "Permukaan pemasangan",
+  "empty": "Masukkan lebar dan offset kedua-dua rim untuk membandingkan.",
+  "invalidWidth": "Masukkan lebar positif dalam inci.",
+  "invalidOffset": "Masukkan offset dalam mm. Nilai negatif dan sifar diterima.",
+  "note": "Berdasarkan lebar nominal rim. Periksa kelegaan tayar, brek dan badan secara berasingan.",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh"
+}
