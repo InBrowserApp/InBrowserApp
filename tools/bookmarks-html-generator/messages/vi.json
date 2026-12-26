@@ -1,0 +1,21 @@
+{
+  "input": "URL hoặc dữ liệu bảng tính",
+  "open": "Mở tệp",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "hint": "Nhập mỗi địa chỉ web trên một dòng hoặc dán bảng có cột URL. Title và Folder không bắt buộc.",
+  "preview": "Xem trước dấu trang",
+  "empty": "Dấu trang và thư mục sẽ xuất hiện ở đây.",
+  "accepted": "Dấu trang",
+  "skipped": "Đã bỏ qua",
+  "invalid": "Kiểm tra các bản ghi này xem có thiếu địa chỉ, địa chỉ không hợp lệ, thừa cột hoặc đường dẫn thư mục sâu quá 20 cấp không.",
+  "format": "Dùng danh sách địa chỉ HTTP hoặc HTTPS đầy đủ, hoặc kiểm tra tiêu đề bảng và dấu ngoặc kép. Hãy có cột URL.",
+  "large": "Tối đa 1 MiB và 10.000 bản ghi.",
+  "reading": "Đang đọc tệp…",
+  "failed": "Không thể đọc tệp. Chọn tệp TXT, CSV hoặc TSV mã hóa UTF-8.",
+  "download": "Tải bookmarks.html",
+  "more": "Đang hiển thị 50 dấu trang đầu tiên. Tệp chứa tất cả mục hợp lệ.",
+  "privacy": "Liên kết ở lại trên thiết bị của bạn. Công cụ không truy cập các liên kết đó.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

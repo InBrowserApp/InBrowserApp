@@ -1,0 +1,21 @@
+{
+  "input": "URL atau data spreadsheet",
+  "open": "Buka file",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "hint": "Masukkan satu alamat web per baris atau tempel tabel dengan kolom URL. Title dan Folder bersifat opsional.",
+  "preview": "Pratinjau bookmark",
+  "empty": "Bookmark dan folder Anda akan muncul di sini.",
+  "accepted": "Bookmark",
+  "skipped": "Dilewati",
+  "invalid": "Periksa apakah rekaman ini memiliki alamat yang hilang atau tidak valid, kolom tambahan, atau jalur folder lebih dari 20 tingkat.",
+  "format": "Gunakan daftar alamat HTTP atau HTTPS lengkap, atau periksa header tabel dan tanda kutip. Sertakan kolom URL.",
+  "large": "Gunakan maksimal 1 MiB dan 10.000 rekaman.",
+  "reading": "Membaca file…",
+  "failed": "Tidak dapat membaca file. Pilih file TXT, CSV, atau TSV berkode UTF-8.",
+  "download": "Unduh bookmarks.html",
+  "more": "Menampilkan 50 bookmark pertama. File berisi semua entri yang valid.",
+  "privacy": "Tautan tetap berada di perangkat Anda. Generator tidak mengunjunginya.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

@@ -708,6 +708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "web",
+    name: "Bladwijzers HTML-generator",
+    slug: "bookmarks-html-generator",
+  },
+  {
     category: "geo",
     name: "Boorprofielgenerator",
     slug: "borehole-log-generator",

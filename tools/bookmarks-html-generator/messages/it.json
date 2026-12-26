@@ -1,0 +1,21 @@
+{
+  "input": "URL o dati del foglio di calcolo",
+  "open": "Apri file",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "hint": "Inserisci un indirizzo web per riga o incolla una tabella con una colonna URL. Title e Folder sono facoltative.",
+  "preview": "Anteprima segnalibri",
+  "empty": "Qui appariranno i tuoi segnalibri e le tue cartelle.",
+  "accepted": "Segnalibri",
+  "skipped": "Ignorati",
+  "invalid": "Controlla questi numeri di record: indirizzo web mancante o non valido, colonne aggiuntive o percorso di cartelle oltre 20 livelli.",
+  "format": "Usa un elenco di indirizzi HTTP o HTTPS completi oppure controlla intestazione e virgolette della tabella. Includi una colonna URL.",
+  "large": "Usa al massimo 1 MiB e 10.000 record.",
+  "reading": "Lettura del file…",
+  "failed": "Impossibile leggere il file. Scegli un file TXT, CSV o TSV in UTF-8.",
+  "download": "Scarica bookmarks.html",
+  "more": "Sono mostrati i primi 50 segnalibri. Il file include tutte le voci valide.",
+  "privacy": "I link restano sul tuo dispositivo. Il generatore non li visita.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

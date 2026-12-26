@@ -1,0 +1,21 @@
+{
+  "input": "URL-er eller regnearkdata",
+  "open": "Åpne fil",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "hint": "Skriv inn én nettadresse per linje eller lim inn en tabell med en URL-kolonne. Title og Folder er valgfrie.",
+  "preview": "Forhåndsvisning av bokmerker",
+  "empty": "Bokmerker og mapper vises her.",
+  "accepted": "Bokmerker",
+  "skipped": "Hoppet over",
+  "invalid": "Kontroller disse radnumrene for manglende eller ugyldig nettadresse, ekstra kolonner eller en mappesti med mer enn 20 nivåer.",
+  "format": "Bruk fullstendige HTTP- eller HTTPS-adresser, eller kontroller tabelloverskriften og anførselstegnene. Ta med en URL-kolonne.",
+  "large": "Bruk opptil 1 MiB og 10 000 poster.",
+  "reading": "Leser fil…",
+  "failed": "Kunne ikke lese filen. Velg en TXT-, CSV- eller TSV-fil i UTF-8.",
+  "download": "Last ned bookmarks.html",
+  "more": "Viser de første 50 bokmerkene. Filen inneholder alle gyldige oppføringer.",
+  "privacy": "Lenkene blir på enheten din. Generatoren besøker dem ikke.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

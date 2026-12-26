@@ -1,0 +1,21 @@
+{
+  "input": "URLs oder Tabellendaten",
+  "open": "Datei öffnen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "hint": "Eine Webadresse pro Zeile eingeben oder eine Tabelle mit einer URL-Spalte einfügen. Title und Folder sind optional.",
+  "preview": "Lesezeichenvorschau",
+  "empty": "Hier erscheinen Ihre Lesezeichen und Ordner.",
+  "accepted": "Lesezeichen",
+  "skipped": "Übersprungen",
+  "invalid": "Prüfen Sie diese Datensatznummern auf fehlende oder ungültige Webadressen, zusätzliche Spalten oder Ordnerpfade mit mehr als 20 Ebenen.",
+  "format": "Verwenden Sie eine Liste vollständiger HTTP- oder HTTPS-Adressen oder prüfen Sie Tabellenkopf und Anführungszeichen. Eine URL-Spalte ist erforderlich.",
+  "large": "Maximal 1 MiB und 10.000 Datensätze verwenden.",
+  "reading": "Datei wird gelesen…",
+  "failed": "Die Datei konnte nicht gelesen werden. Wählen Sie eine UTF-8-Datei im Format TXT, CSV oder TSV.",
+  "download": "bookmarks.html herunterladen",
+  "more": "Die ersten 50 Lesezeichen werden angezeigt. Die Datei enthält alle gültigen Einträge.",
+  "privacy": "Links bleiben auf Ihrem Gerät. Der Generator ruft sie nicht auf.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

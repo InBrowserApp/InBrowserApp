@@ -1,0 +1,21 @@
+{
+  "input": "URL o datos de hoja de cálculo",
+  "open": "Abrir archivo",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "hint": "Introduce una dirección web por línea o pega una tabla con una columna URL. Title y Folder son opcionales.",
+  "preview": "Vista previa de marcadores",
+  "empty": "Aquí aparecerán tus marcadores y carpetas.",
+  "accepted": "Marcadores",
+  "skipped": "Omitidos",
+  "invalid": "Revisa estos números de registro: puede faltar una dirección web, ser inválida, haber columnas adicionales o una ruta de carpetas de más de 20 niveles.",
+  "format": "Usa una lista de direcciones HTTP o HTTPS completas, o revisa el encabezado y las comillas de la tabla. Incluye una columna URL.",
+  "large": "Usa como máximo 1 MiB y 10.000 registros.",
+  "reading": "Leyendo archivo…",
+  "failed": "No se pudo leer el archivo. Elige un archivo TXT, CSV o TSV en UTF-8.",
+  "download": "Descargar bookmarks.html",
+  "more": "Se muestran los primeros 50 marcadores. El archivo incluye todas las entradas válidas.",
+  "privacy": "Los enlaces permanecen en tu dispositivo. El generador no los visita.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

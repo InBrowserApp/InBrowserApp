@@ -1,0 +1,21 @@
+{
+  "input": "Adresy URL lub dane tabeli",
+  "open": "Otwórz plik",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "hint": "Wpisz po jednym adresie w wierszu lub wklej tabelę z kolumną URL. Kolumny Title i Folder są opcjonalne.",
+  "preview": "Podgląd zakładek",
+  "empty": "Tutaj pojawią się zakładki i foldery.",
+  "accepted": "Zakładki",
+  "skipped": "Pominięto",
+  "invalid": "Sprawdź podane numery rekordów: adres może być brakujący lub nieprawidłowy, kolumn może być za dużo albo ścieżka folderów może przekraczać 20 poziomów.",
+  "format": "Podaj pełne adresy HTTP lub HTTPS albo sprawdź nagłówek tabeli i cudzysłowy. Dodaj kolumnę URL.",
+  "large": "Maksymalnie 1 MiB i 10 000 rekordów.",
+  "reading": "Odczytywanie pliku…",
+  "failed": "Nie udało się odczytać pliku. Wybierz plik TXT, CSV lub TSV w kodowaniu UTF-8.",
+  "download": "Pobierz bookmarks.html",
+  "more": "Wyświetlono pierwsze 50 zakładek. Plik zawiera wszystkie poprawne wpisy.",
+  "privacy": "Linki pozostają na Twoim urządzeniu. Generator ich nie odwiedza.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

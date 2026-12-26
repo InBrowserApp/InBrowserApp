@@ -1,0 +1,21 @@
+{
+  "input": "URLs ou dados de planilha",
+  "open": "Abrir arquivo",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "hint": "Digite um endereço da web por linha ou cole uma tabela com uma coluna URL. Title e Folder são opcionais.",
+  "preview": "Prévia dos favoritos",
+  "empty": "Seus favoritos e pastas aparecerão aqui.",
+  "accepted": "Favoritos",
+  "skipped": "Ignorados",
+  "invalid": "Verifique estes números de registro: endereço da web ausente ou inválido, colunas extras ou caminho de pasta com mais de 20 níveis.",
+  "format": "Use uma lista de endereços HTTP ou HTTPS completos ou verifique o cabeçalho e as aspas da tabela. Inclua uma coluna URL.",
+  "large": "Use no máximo 1 MiB e 10.000 registros.",
+  "reading": "Lendo arquivo…",
+  "failed": "Não foi possível ler o arquivo. Escolha um arquivo TXT, CSV ou TSV em UTF-8.",
+  "download": "Baixar bookmarks.html",
+  "more": "Exibindo os primeiros 50 favoritos. O arquivo inclui todas as entradas válidas.",
+  "privacy": "Os links permanecem no seu dispositivo. O gerador não os acessa.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

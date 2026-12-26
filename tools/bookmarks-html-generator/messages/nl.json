@@ -1,0 +1,21 @@
+{
+  "input": "URL’s of spreadsheetgegevens",
+  "open": "Bestand openen",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "hint": "Voer één webadres per regel in of plak een tabel met een URL-kolom. Title en Folder zijn optioneel.",
+  "preview": "Voorbeeld van bladwijzers",
+  "empty": "Hier verschijnen je bladwijzers en mappen.",
+  "accepted": "Bladwijzers",
+  "skipped": "Overgeslagen",
+  "invalid": "Controleer deze recordnummers op een ontbrekend of ongeldig webadres, extra kolommen of een mappad met meer dan 20 niveaus.",
+  "format": "Gebruik een lijst met volledige HTTP- of HTTPS-adressen of controleer de tabelkop en aanhalingstekens. Voeg een URL-kolom toe.",
+  "large": "Gebruik maximaal 1 MiB en 10.000 records.",
+  "reading": "Bestand lezen…",
+  "failed": "Het bestand kon niet worden gelezen. Kies een UTF-8-bestand in TXT-, CSV- of TSV-formaat.",
+  "download": "bookmarks.html downloaden",
+  "more": "De eerste 50 bladwijzers worden getoond. Het bestand bevat alle geldige vermeldingen.",
+  "privacy": "Links blijven op je apparaat. De generator bezoekt ze niet.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}

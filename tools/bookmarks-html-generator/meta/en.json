@@ -1,0 +1,4 @@
+{
+  "name": "Bookmarks HTML Generator",
+  "description": "Convert a URL list, CSV or TSV into an HTML file for importing bookmarks into Chrome, Edge or Firefox. Preview titles and nested folders before downloading."
+}

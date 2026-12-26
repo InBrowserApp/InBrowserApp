@@ -1,0 +1,4 @@
+{
+  "name": "ブックマーク HTML ジェネレーター",
+  "description": "URL リスト、CSV、TSV を Chrome、Edge、Firefox にブックマークをインポートするための HTML ファイルに変換します。ダウンロード前にタイトルと階層フォルダーを確認できます。"
+}

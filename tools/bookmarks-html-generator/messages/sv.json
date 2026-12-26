@@ -1,0 +1,21 @@
+{
+  "input": "URL:er eller kalkylbladsdata",
+  "open": "Öppna fil",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "hint": "Ange en webbadress per rad eller klistra in en tabell med en URL-kolumn. Title och Folder är valfria.",
+  "preview": "Förhandsvisning av bokmärken",
+  "empty": "Dina bokmärken och mappar visas här.",
+  "accepted": "Bokmärken",
+  "skipped": "Överhoppade",
+  "invalid": "Kontrollera dessa postnummer för saknade eller ogiltiga webbadresser, extra kolumner eller en mappsökväg som är djupare än 20 nivåer.",
+  "format": "Använd en lista med fullständiga HTTP- eller HTTPS-adresser eller kontrollera tabellhuvudet och citattecknen. Ta med en URL-kolumn.",
+  "large": "Använd högst 1 MiB och 10 000 poster.",
+  "reading": "Läser filen…",
+  "failed": "Filen kunde inte läsas. Välj en UTF-8-kodad TXT-, CSV- eller TSV-fil.",
+  "download": "Ladda ner bookmarks.html",
+  "more": "De första 50 bokmärkena visas. Filen innehåller alla giltiga poster.",
+  "privacy": "Länkarna stannar på din enhet. Generatorn besöker dem inte.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference"
+}
