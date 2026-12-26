@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "ऋण-मूल्य अनुपात (LTV) कैलकुलेटर",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "लोकल फ़ॉन्ट कैटलॉग",
     slug: "local-font-book",

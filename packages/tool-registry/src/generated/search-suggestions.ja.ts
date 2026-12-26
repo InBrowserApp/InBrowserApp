@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "LTV（融資率）計算機",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "ローカルフォントカタログ",
     slug: "local-font-book",

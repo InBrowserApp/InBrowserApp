@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur du ratio prêt-valeur (LTV)",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "Catalogue des polices locales",
     slug: "local-font-book",

@@ -93930,6 +93930,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "loan-to-value-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "loan to value",
+      "mortgage LTV calculator",
+      "combined LTV",
+      "CLTV",
+      "home equity",
+      "second mortgage",
+      "HELOC",
+      "property value",
+      "mortgage balance",
+      "negative equity",
+      "refinancing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة القرض إلى القيمة LTV",
+        description:
+          "احسب نسبة الرهن إلى القيمة والنسبة المجمعة CLTV وحقوق الملكية، واعرف أصل الدين الواجب سداده لبلوغ هدفك.",
+      },
+      de: {
+        name: "Beleihungsauslauf berechnen (LTV)",
+        description:
+          "Berechne den Beleihungsauslauf (LTV), den kombinierten Beleihungsauslauf (CLTV) und das Immobilien-Eigenkapital. Sieh, wie viel Tilgung für einen Zielwert einschließlich einer zweiten Hypothek nötig ist.",
+      },
+      en: {
+        name: "Loan-to-Value (LTV) Calculator",
+        description:
+          "Calculate mortgage LTV, combined loan-to-value (CLTV) and home equity. See how much principal to repay to reach a target ratio, including any second mortgage.",
+      },
+      es: {
+        name: "Calculadora de relación préstamo-valor (LTV)",
+        description:
+          "Calcula el LTV hipotecario, el LTV combinado (CLTV) y el patrimonio en la vivienda. Consulta cuánto capital amortizar para alcanzar una relación objetivo, incluida una segunda hipoteca.",
+      },
+      fr: {
+        name: "Calculateur du ratio prêt-valeur (LTV)",
+        description:
+          "Calculez le ratio prêt-valeur hypothécaire, le ratio combiné (CLTV) et la valeur nette du logement. Découvrez le capital à rembourser pour atteindre un objectif, avec une éventuelle seconde hypothèque.",
+      },
+      he: {
+        name: "מחשבון יחס הלוואה לשווי LTV",
+        description:
+          "חשבו LTV, יחס משולב CLTV והון עצמי בבית, ובדקו כמה קרן לפרוע כדי להגיע ליעד.",
+      },
+      hi: {
+        name: "ऋण-मूल्य अनुपात (LTV) कैलकुलेटर",
+        description:
+          "बंधक LTV, संयुक्त CLTV और गृह इक्विटी निकालें तथा लक्ष्य तक चुकाने वाला मूलधन देखें।",
+      },
+      id: {
+        name: "Kalkulator Loan-to-Value (LTV)",
+        description:
+          "Hitung LTV KPR, LTV gabungan (CLTV), dan ekuitas rumah. Lihat pokok yang perlu dilunasi untuk mencapai target.",
+      },
+      it: {
+        name: "Calcolatore del rapporto prestito-valore (LTV)",
+        description:
+          "Calcola il rapporto prestito-valore del mutuo, il rapporto combinato (CLTV) e il patrimonio nell’immobile. Scopri quanto capitale rimborsare per raggiungere un obiettivo, incluso un eventuale secondo mutuo.",
+      },
+      ja: {
+        name: "LTV（融資率）計算機",
+        description:
+          "住宅ローンの融資率（LTV）、合算融資率（CLTV）と住宅の純資産を計算。第2順位のローンを含め、目標比率に必要な元金返済額を確認できます。",
+      },
+      ko: {
+        name: "주택담보대출비율(LTV) 계산기",
+        description:
+          "주택담보대출비율(LTV), 합산 담보인정비율(CLTV)과 주택 순자산을 계산하고 목표 비율에 도달하기 위해 갚을 원금을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Pinjaman kepada Nilai (LTV)",
+        description:
+          "Kira LTV gadai janji, CLTV gabungan dan ekuiti rumah. Lihat pokok yang perlu dibayar balik untuk mencapai sasaran.",
+      },
+      nl: {
+        name: "Loan-to-value berekenen (LTV)",
+        description:
+          "Bereken hypotheek-LTV, gecombineerde loan-to-value (CLTV) en overwaarde. Bekijk hoeveel hoofdsom je moet aflossen voor een doelpercentage, inclusief een tweede hypotheek.",
+      },
+      no: {
+        name: "Belåningsgrad-kalkulator (LTV)",
+        description:
+          "Beregn boliglånets belåningsgrad (LTV), samlet belåningsgrad (CLTV) og egenkapital i boligen. Se hvor mye hovedstol som må betales ned for et mål, inkludert et andre pantelån.",
+      },
+      pl: {
+        name: "Kalkulator LTV kredytu hipotecznego",
+        description:
+          "Oblicz LTV kredytu, łączny wskaźnik LTV (CLTV) i kapitał własny w nieruchomości. Sprawdź wymaganą spłatę kapitału dla celu, uwzględniając drugi kredyt hipoteczny.",
+      },
+      pt: {
+        name: "Calculadora de relação empréstimo-valor (LTV)",
+        description:
+          "Calcule o LTV do financiamento imobiliário, o LTV combinado (CLTV) e o patrimônio no imóvel. Veja quanto amortizar para atingir a meta, incluindo um segundo financiamento.",
+      },
+      ru: {
+        name: "Калькулятор LTV ипотеки",
+        description:
+          "Рассчитайте LTV ипотеки, совокупный LTV (CLTV) и долю собственных средств в жилье. Узнайте, сколько основного долга погасить для целевого отношения с учётом второй ипотеки.",
+      },
+      sv: {
+        name: "Belåningsgradskalkylator (LTV)",
+        description:
+          "Beräkna bolånets belåningsgrad (LTV), sammanlagd belåningsgrad (CLTV) och eget kapital i bostaden. Se hur mycket skuld som behöver amorteras till ett mål, inklusive ett andra lån.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนสินเชื่อต่อมูลค่าหลักประกัน (LTV)",
+        description:
+          "คำนวณ LTV สินเชื่อบ้าน อัตราส่วนรวมหนี้ต่อมูลค่าหลักประกัน (CLTV) และส่วนทุนในบ้าน พร้อมดูเงินต้นที่ต้องชำระเพื่อให้ถึงอัตราเป้าหมาย",
+      },
+      tr: {
+        name: "Kredi-Değer Oranı (LTV) Hesaplayıcı",
+        description:
+          "Konut kredisi LTV, birleşik kredi-değer oranı (CLTV) ve konuttaki öz sermayeyi hesaplayın. İkinci ipotek dahil hedef orana ulaşmak için ne kadar anapara ödeneceğini görün.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ khoản vay trên giá trị tài sản (LTV)",
+        description:
+          "Tính tỷ lệ khoản vay thế chấp trên giá trị tài sản (LTV), tỷ lệ gộp (CLTV) và vốn chủ sở hữu nhà. Xem số tiền gốc cần trả để đạt tỷ lệ mục tiêu.",
+      },
+      "zh-CN": {
+        name: "贷款价值比（LTV）计算器",
+        description:
+          "输入房产价值和房贷余额，计算贷款价值比（LTV）、综合贷款价值比（CLTV）与房屋净值，查看达到目标比例需偿还多少本金。",
+      },
+      "zh-TW": {
+        name: "貸款成數（LTV）計算機",
+        description:
+          "計算房貸成數（LTV）、合併貸款成數（CLTV）與房屋淨值，查看包含第二順位房貸時達到目標比例需償還的本金。",
+      },
+    },
+  },
+  {
     slug: "local-font-book",
     category: "web",
     icon: "globe",

@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "Kredi-Değer Oranı (LTV) Hesaplayıcı",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "Yerel Yazı Tipi Kataloğu",
     slug: "local-font-book",

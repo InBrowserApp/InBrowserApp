@@ -3613,6 +3613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ lệ khoản vay trên giá trị tài sản (LTV)",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "Sổ tay phông chữ cục bộ",
     slug: "local-font-book",

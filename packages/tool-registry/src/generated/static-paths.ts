@@ -66426,6 +66426,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loan-to-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loan-to-value-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "local-font-book",
     language: "ar",
   },
