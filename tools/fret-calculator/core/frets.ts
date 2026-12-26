@@ -54,8 +54,8 @@ export function calculate(input: Input, lang: string) {
           String(i + 1),
           fixed(position, 3),
           fixed(gap, 3),
-          fixed(position.div(25.4), 4),
-          fixed(gap.div(25.4), 4),
+          fixed(position.div(factors.scaleIn), 4),
+          fixed(gap.div(factors.scaleIn), 4),
         ]
         return { fraction: fraction.toNumber(), raw, cells: raw.map(local) }
       })

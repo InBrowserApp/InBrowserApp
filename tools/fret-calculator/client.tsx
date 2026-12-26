@@ -6,6 +6,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Download, RotateCcw } from "@workspace/ui/icons"
+import { Fingerboard } from "./components/fingerboard"
 import { calculate, example, type Field } from "./core/frets"
 import type english from "./messages/en.json"
 
@@ -18,44 +19,6 @@ const fields = [
   ["scale", "scaleMm", "scaleIn"],
   ["half", "halfMm", "halfIn"],
 ] as const
-
-function Board({ rows }: { rows: { fraction: number }[] }) {
-  const last = rows[rows.length - 1]!.fraction
-  const x = (i: number) => 10 + (420 * (rows[i]?.fraction ?? 0)) / last
-  return (
-    <svg aria-hidden="true" viewBox="0 0 440 92" className="w-full">
-      <rect x="4" y="2" width="432" height="88" rx="5" fill="#513528" />
-      <rect x="4" y="2" width="6" height="88" rx="2" fill="#efe1bd" />
-      {rows.map((row, i) => {
-        const fret = (i + 1) % 12
-        const center = (x(i) + x(i - 1)) / 2
-        const radius = Math.min(5, (x(i) - x(i - 1)) / 4)
-        return (
-          <g key={i}>
-            <path
-              d={`M${x(i)} 2V90`}
-              stroke="#e5d4ba"
-              strokeWidth={rows.length > 32 ? 1 : 2}
-            />
-            {fret === 0 ? (
-              <>
-                <circle cx={center} cy="30" r={radius} fill="#fff6df" />
-                <circle cx={center} cy="62" r={radius} fill="#fff6df" />
-              </>
-            ) : (
-              [3, 5, 7, 9].includes(fret) && (
-                <circle cx={center} cy="46" r={radius} fill="#fff6df" />
-              )
-            )}
-          </g>
-        )
-      })}
-      {[9, 24, 39, 53, 68, 83].map((y) => (
-        <path key={y} d={`M4 ${y}H436`} stroke="#ebd8c4" strokeOpacity=".5" />
-      ))}
-    </svg>
-  )
-}
 
 export default function FretCalculator({
   lang,
@@ -202,7 +165,7 @@ export default function FretCalculator({
                 {m.fret} {rows.at(-1)!.cells[0]}
               </bdi>
             </div>
-            <Board rows={rows} />
+            <Fingerboard rows={rows} />
             <figcaption className="text-sm text-muted-foreground">
               {m.guide}
             </figcaption>
