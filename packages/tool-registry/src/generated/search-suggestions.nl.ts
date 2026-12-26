@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Afstand tussen spijlen berekenen",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Staafdiagram maken",
     slug: "bar-chart-maker",

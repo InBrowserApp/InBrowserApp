@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Korkuluk dikmesi aralığı hesaplama",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Çubuk Grafik Oluşturucu",
     slug: "bar-chart-maker",

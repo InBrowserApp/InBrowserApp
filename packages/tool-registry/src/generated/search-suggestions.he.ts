@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון מרווחים בין שלבי מעקה",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "מחולל תרשימי עמודות אופקיים",
     slug: "bar-chart-maker",

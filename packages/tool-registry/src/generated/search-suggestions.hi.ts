@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "बार चार्ट मेकर",
     slug: "bar-chart-maker",

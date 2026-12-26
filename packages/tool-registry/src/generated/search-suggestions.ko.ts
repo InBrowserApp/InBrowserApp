@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "난간동자 간격 계산기",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "가로 막대 그래프 만들기",
     slug: "bar-chart-maker",

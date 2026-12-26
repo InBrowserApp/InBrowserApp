@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Abstand der Geländerstäbe berechnen",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Balkendiagramm erstellen",
     slug: "bar-chart-maker",

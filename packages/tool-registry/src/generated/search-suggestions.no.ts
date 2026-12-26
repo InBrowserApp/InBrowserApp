@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Beregn avstand mellom rekkverksspiler",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag stolpediagram",
     slug: "bar-chart-maker",

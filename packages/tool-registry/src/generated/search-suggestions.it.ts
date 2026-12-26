@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Calcolo della distanza tra le barre della ringhiera",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generatore di grafici a barre",
     slug: "bar-chart-maker",
