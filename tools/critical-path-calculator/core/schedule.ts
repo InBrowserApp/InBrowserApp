@@ -39,7 +39,7 @@ type Problem = {
   line?: number
   name?: string
 }
-type Schedule = {
+export type Schedule = {
   kind: "valid"
   tasks: Task[]
   finish: number
@@ -50,7 +50,7 @@ type Schedule = {
 function validName(name: string) {
   return (
     /^[\p{L}\p{N}]/u.test(name) &&
-    !/[,，、،;；\p{Cc}\p{Bidi_Control}]/u.test(name)
+    !/[,，、､،;；\p{Cc}\p{Bidi_Control}]/u.test(name)
   )
 }
 
@@ -65,12 +65,12 @@ export function schedule(source: string, lang: string): Schedule | Problem {
       .split(/[;；\t]/)
       .map((v) => v.trim())
     const predecessors = deps
-      ? [...new Set(deps.split(/[,，、،]/).map((v) => v.trim()))]
+      ? [...new Set(deps.split(/[,，、､،]/).map((v) => v.trim()))]
       : []
-    if (!time || extra.length || ![name, ...predecessors].every(validName))
+    const names = [name, ...predecessors]
+    if (!time || extra.length || !names.every(validName))
       return { kind: "format", line }
-    if ([name, ...predecessors].some((v) => Array.from(v).length > 60))
-      return { kind: "limit" }
+    if (names.some((v) => Array.from(v).length > 60)) return { kind: "limit" }
     if (byName.has(name)) return { kind: "duplicate", line, name }
     const length = duration(time, lang)
     if (length === undefined) return { kind: "durationError", line }

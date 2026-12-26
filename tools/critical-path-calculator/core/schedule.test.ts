@@ -38,6 +38,7 @@ test("accepts unsorted rows and repeated references, with exact ties in decimal 
   expect(s.pathAt(1n)).toEqual(["C", "End"])
   expect(s.finish).toBe(300)
   expect(plan("أ;١٫٢٥\nب;٠;أ", "ar").finish).toBe(1250)
+  expect(plan("甲;1\n乙;2\n丙;1;甲､乙", "ja").finish).toBe(3000)
   expect(plan("甲；1\n乙；.5\n丙；1；甲，乙", "zh-CN").finish).toBe(2000)
 })
 test("uses a common finish and ignores nonbinding edges between critical tasks", () => {
@@ -67,6 +68,9 @@ test("reports malformed or ambiguous rows without silently dropping a dependency
     "X;1;A,",
     "=1;1",
     "A,B;1",
+    "甲、乙;2",
+    "甲､乙;2",
+    "甲，乙;2",
     "A;2;A,,B",
     "A\u0000;1",
     "\t2",
