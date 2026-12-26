@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Jalur Kritis",
+  "description": "Masukkan tugas, durasi, dan pendahulu untuk mencari jalur kritis dan durasi proyek. Lihat waktu mulai paling awal dan paling lambat, kelonggaran total dan bebas, lalu ekspor CSV."
+}

@@ -1284,6 +1284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Калькулятор критического пути CPM",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "Генератор cron-выражений",
     slug: "cron-expression-generator",
   },

@@ -1284,6 +1284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calculadora de caminho crítico",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "Gerador de Expressões Cron",
     slug: "cron-expression-generator",
   },

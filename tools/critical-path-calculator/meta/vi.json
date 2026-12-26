@@ -1,0 +1,4 @@
+{
+  "name": "Tính đường găng dự án",
+  "description": "Nhập công việc, thời lượng và công việc trước để tìm đường găng và thời gian hoàn thành dự án. Xem thời điểm bắt đầu sớm, muộn, dự trữ toàn phần và dự trữ tự do rồi xuất CSV."
+}

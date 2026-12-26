@@ -1,0 +1,4 @@
+{
+  "name": "Kritik yol hesaplayıcı (CPM)",
+  "description": "Görevleri, süreleri ve öncülleri girerek proje süresini ve kritik yolları bulun. Erken ve geç başlangıçları, toplam ve serbest bolluğu inceleyip CSV indirin."
+}

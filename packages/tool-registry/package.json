@@ -263,6 +263,7 @@
     "@tool/create-fillable-pdf": "workspace:*",
     "@tool/credit-card-minimum-payment-calculator": "workspace:*",
     "@tool/credit-card-validator": "workspace:*",
+    "@tool/critical-path-calculator": "workspace:*",
     "@tool/cron-expression-generator": "workspace:*",
     "@tool/cron-expression-parser": "workspace:*",
     "@tool/crop-pdf": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator ścieżki krytycznej CPM",
+  "description": "Podaj zadania, czasy trwania i poprzedniki. Oblicz czas trwania projektu i ścieżki krytyczne. Sprawdź terminy oraz całkowity i swobodny zapas czasu. Pobierz CSV."
+}

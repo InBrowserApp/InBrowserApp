@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de caminho crítico",
+  "description": "Calcule a duração do projeto e os caminhos críticos com base nas tarefas, durações e predecessoras. Confira os inícios mais cedo e mais tarde, as folgas e exporte a tabela em CSV."
+}

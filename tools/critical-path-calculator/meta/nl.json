@@ -1,0 +1,4 @@
+{
+  "name": "Het kritieke pad berekenen",
+  "description": "Bereken de projectduur en de kritieke paden op basis van taken, looptijden en voorgangers. Bekijk de vroegste en laatste start, de totale en vrije speling en download het CSV-bestand."
+}

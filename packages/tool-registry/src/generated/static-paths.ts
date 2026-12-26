@@ -23554,6 +23554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "critical-path-calculator",
+    language: "ar",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "de",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "en",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "es",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "fr",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "he",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "hi",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "id",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "it",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "ja",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "ko",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "ms",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "nl",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "no",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "pl",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "pt",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "ru",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "sv",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "th",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "tr",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "vi",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "critical-path-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cron-expression-generator",
     language: "ar",
   },

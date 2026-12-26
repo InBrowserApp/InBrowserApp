@@ -337,6 +337,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "credit-card-minimum-payment-calculator": () =>
     import("@tool/credit-card-minimum-payment-calculator/page"),
   "credit-card-validator": () => import("@tool/credit-card-validator/page"),
+  "critical-path-calculator": () =>
+    import("@tool/critical-path-calculator/page"),
   "cron-expression-generator": () =>
     import("@tool/cron-expression-generator/page"),
   "cron-expression-parser": () => import("@tool/cron-expression-parser/page"),

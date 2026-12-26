@@ -1,0 +1,4 @@
+{
+  "name": "Kritischen Pfad berechnen",
+  "description": "Berechne Projektdauer und kritische Pfade aus Vorgängen, Dauern und Vorgängern. Prüfe früheste und späteste Termine sowie Gesamtpuffer und freien Puffer. Exportiere den Plan als CSV."
+}
