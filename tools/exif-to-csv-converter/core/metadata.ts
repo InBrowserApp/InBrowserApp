@@ -49,6 +49,15 @@ function numeric(value: unknown) {
   return typeof value === "number" && Number.isFinite(value) ? value : undefined
 }
 
+function validDms(value: unknown) {
+  // exifr normalizes out-of-range minutes and seconds into plausible locations.
+  return (
+    Array.isArray(value) &&
+    value.length === 3 &&
+    value.every((part, i) => part >= 0 && (i === 0 || part < 60))
+  )
+}
+
 function sensitivity(tags: Record<string, unknown>) {
   const iso = numeric(tags.ISO)
   // The legacy 16-bit tag uses 65535 for a value in a longer EXIF 2.3 field.
@@ -95,16 +104,19 @@ export async function readPhoto(file: File): Promise<Photo> {
   const hasGps =
     (tags.GPSLatitudeRef === "N" || tags.GPSLatitudeRef === "S") &&
     (tags.GPSLongitudeRef === "E" || tags.GPSLongitudeRef === "W") &&
+    validDms(tags.GPSLatitude) &&
+    validDms(tags.GPSLongitude) &&
     latitude !== undefined &&
     Math.abs(latitude) <= 90 &&
     longitude !== undefined &&
     Math.abs(longitude) <= 180
 
+  // EXIF permits spaces in place of unknown date and time digits.
+  const date = text(tags.DateTimeOriginal).replace(/   :  :$/, "")
   const fields = {
-    captured: text(tags.DateTimeOriginal).replace(
-      /^(\d{4}):(\d{2}):/,
-      "$1-$2-"
-    ),
+    captured: /^[0:\s]*$/.test(date)
+      ? ""
+      : date.replace(/^(\d{4}):(\d{2}):/, "$1-$2-"),
     make: text(tags.Make),
     model: text(tags.Model),
     lens: text(tags.LensModel),

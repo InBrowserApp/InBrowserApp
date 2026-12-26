@@ -62,6 +62,8 @@ test("keeps selection order and camera time even across missing tags, duplicate 
 test("retains zero and signed coordinates only with both valid hemispheres and finite values", async () => {
   const file = new File([], "map.jpg")
   const gps = {
+    GPSLatitude: [0, 0, 0],
+    GPSLongitude: [77, 0, 0],
     latitude: 0,
     longitude: -77,
     GPSLatitudeRef: "N",
@@ -69,7 +71,14 @@ test("retains zero and signed coordinates only with both valid hemispheres and f
   }
   for (const valid of [
     gps,
-    { latitude: -20, longitude: 70, GPSLatitudeRef: "S", GPSLongitudeRef: "E" },
+    {
+      GPSLatitude: [20, 7.5, 0],
+      GPSLongitude: [70, 0, 0],
+      latitude: -20.125,
+      longitude: 70,
+      GPSLatitudeRef: "S",
+      GPSLongitudeRef: "E",
+    },
   ]) {
     read.mockResolvedValueOnce(valid)
     expect(await readPhoto(file)).toMatchObject({
@@ -81,6 +90,8 @@ test("retains zero and signed coordinates only with both valid hemispheres and f
   for (const changes of [
     { GPSLatitudeRef: "" },
     { GPSLongitudeRef: "" },
+    { GPSLatitude: [33, 75, 0] },
+    { GPSLongitude: [67, 15, 90] },
     { latitude: NaN },
     { latitude: 91 },
     { longitude: 181 },
@@ -142,4 +153,20 @@ test("uses the camera's designated sensitivity field and never exports an overfl
     read.mockResolvedValueOnce(tags)
     expect((await readPhoto(file)).ISO).toBe(expected)
   }
+})
+
+test("leaves unknown camera dates blank without losing partial dates", async () => {
+  const file = new File([], "undated.jpg")
+  for (const DateTimeOriginal of [
+    "    :  :     :  :  ",
+    "0000:00:00 00:00:00",
+  ]) {
+    read.mockResolvedValueOnce({ DateTimeOriginal })
+    expect(await readPhoto(file)).toMatchObject({
+      captured: "",
+      status: "empty",
+    })
+  }
+  read.mockResolvedValueOnce({ DateTimeOriginal: "2023:12:31   :  :  " })
+  expect((await readPhoto(file)).captured).toBe("2023-12-31")
 })
