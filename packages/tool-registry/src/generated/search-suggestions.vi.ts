@@ -4173,6 +4173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "Tách số từ văn bản",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "Công cụ tạo trục số",
     slug: "number-line-generator",

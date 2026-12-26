@@ -1,0 +1,21 @@
+{
+  "format": "Formato dos números",
+  "digits": "Sequências de dígitos",
+  "point": "Ponto decimal",
+  "comma": "Vírgula decimal",
+  "input": "Texto de origem",
+  "placeholder": "Cole códigos de pedidos, medições ou anotações",
+  "example": "Testar exemplo",
+  "sample": "Pedido A007, prateleira B12\nVariação: -3.50 kg\nPedido A007",
+  "clear": "Limpar",
+  "unique": "Remover duplicados",
+  "output": "Números extraídos",
+  "empty": "Um número por linha",
+  "none": "Nenhum número encontrado.",
+  "limit": "Use até 100.000 caracteres por vez.",
+  "counts": "Encontrados {total} · Listados {count}",
+  "copy": "Copiar números",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "download": "Baixar TXT"
+}

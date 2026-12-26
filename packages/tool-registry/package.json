@@ -841,6 +841,7 @@
     "@tool/npm-semver-range-checker": "workspace:*",
     "@tool/npv-calculator": "workspace:*",
     "@tool/number-base-converter": "workspace:*",
+    "@tool/number-extractor": "workspace:*",
     "@tool/number-line-generator": "workspace:*",
     "@tool/number-list-generator": "workspace:*",
     "@tool/numbers-to-xlsx-converter": "workspace:*",

@@ -76730,6 +76730,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "number-extractor",
+    language: "ar",
+  },
+  {
+    slug: "number-extractor",
+    language: "de",
+  },
+  {
+    slug: "number-extractor",
+    language: "en",
+  },
+  {
+    slug: "number-extractor",
+    language: "es",
+  },
+  {
+    slug: "number-extractor",
+    language: "fr",
+  },
+  {
+    slug: "number-extractor",
+    language: "he",
+  },
+  {
+    slug: "number-extractor",
+    language: "hi",
+  },
+  {
+    slug: "number-extractor",
+    language: "id",
+  },
+  {
+    slug: "number-extractor",
+    language: "it",
+  },
+  {
+    slug: "number-extractor",
+    language: "ja",
+  },
+  {
+    slug: "number-extractor",
+    language: "ko",
+  },
+  {
+    slug: "number-extractor",
+    language: "ms",
+  },
+  {
+    slug: "number-extractor",
+    language: "nl",
+  },
+  {
+    slug: "number-extractor",
+    language: "no",
+  },
+  {
+    slug: "number-extractor",
+    language: "pl",
+  },
+  {
+    slug: "number-extractor",
+    language: "pt",
+  },
+  {
+    slug: "number-extractor",
+    language: "ru",
+  },
+  {
+    slug: "number-extractor",
+    language: "sv",
+  },
+  {
+    slug: "number-extractor",
+    language: "th",
+  },
+  {
+    slug: "number-extractor",
+    language: "tr",
+  },
+  {
+    slug: "number-extractor",
+    language: "vi",
+  },
+  {
+    slug: "number-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "number-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "number-line-generator",
     language: "ar",
   },

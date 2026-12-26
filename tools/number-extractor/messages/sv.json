@@ -1,0 +1,21 @@
+{
+  "format": "Talformat",
+  "digits": "Sifferföljder",
+  "point": "Decimalpunkt",
+  "comma": "Decimalkomma",
+  "input": "Källtext",
+  "placeholder": "Klistra in orderkoder, mätvärden eller anteckningar",
+  "example": "Prova exempel",
+  "sample": "Order A007, hylla B12\nFörändring: -3.50 kg\nOrder A007",
+  "clear": "Rensa",
+  "unique": "Ta bort dubbletter",
+  "output": "Tal i texten",
+  "empty": "Ett tal per rad",
+  "none": "Inga tal hittades.",
+  "limit": "Använd högst 100 000 tecken åt gången.",
+  "counts": "Hittade: {total} · Visade: {count}",
+  "copy": "Kopiera tal",
+  "copied": "Kopierat",
+  "copyFailed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT"
+}

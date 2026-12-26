@@ -4173,6 +4173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "Ekstrak Angka dari Teks",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "Generator Garis Bilangan",
     slug: "number-line-generator",

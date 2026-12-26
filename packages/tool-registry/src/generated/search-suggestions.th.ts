@@ -4173,6 +4173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "แยกตัวเลขออกจากข้อความ",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "เครื่องมือสร้างเส้นจำนวน",
     slug: "number-line-generator",

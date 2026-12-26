@@ -1,0 +1,4 @@
+{
+  "name": "Zahlen aus Text extrahieren",
+  "description": "Extrahiere Ziffernfolgen oder Dezimalzahlen mit Vorzeichen in eine Spalte. Behalte führende Nullen, entferne Duplikate und kopiere die Liste oder lade sie herunter."
+}

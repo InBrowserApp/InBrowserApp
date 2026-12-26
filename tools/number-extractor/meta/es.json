@@ -1,0 +1,4 @@
+{
+  "name": "Extraer números de un texto",
+  "description": "Extrae grupos de dígitos o números decimales con signo en una columna. Conserva los ceros iniciales, elimina duplicados y copia o descarga la lista."
+}

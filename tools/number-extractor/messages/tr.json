@@ -1,0 +1,21 @@
+{
+  "format": "Sayı biçimi",
+  "digits": "Rakam grupları",
+  "point": "Ondalık nokta",
+  "comma": "Ondalık virgül",
+  "input": "Kaynak metin",
+  "placeholder": "Sipariş kodlarını, ölçümleri veya notları yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Sipariş A007, raf B12\nDeğişim: -3.50 kg\nSipariş A007",
+  "clear": "Temizle",
+  "unique": "Yinelenenleri kaldır",
+  "output": "Ayıklanan sayılar",
+  "empty": "Her satıra bir sayı",
+  "none": "Sayı bulunamadı.",
+  "limit": "Bir seferde en fazla 100.000 karakter kullanın.",
+  "counts": "Bulunan {total} · Listelenen {count}",
+  "copy": "Sayıları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "download": "TXT indir"
+}

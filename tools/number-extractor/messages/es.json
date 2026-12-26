@@ -1,0 +1,21 @@
+{
+  "format": "Formato numérico",
+  "digits": "Grupos de dígitos",
+  "point": "Punto decimal",
+  "comma": "Coma decimal",
+  "input": "Texto de origen",
+  "placeholder": "Pega códigos de pedido, medidas o notas",
+  "example": "Probar ejemplo",
+  "sample": "Pedido A007, estante B12\nVariación: -3.50 kg\nPedido A007",
+  "clear": "Borrar",
+  "unique": "Eliminar duplicados",
+  "output": "Números extraídos",
+  "empty": "Un número por línea",
+  "none": "No se encontraron números.",
+  "limit": "Usa hasta 100.000 caracteres cada vez.",
+  "counts": "Encontrados {total} · Listados {count}",
+  "copy": "Copiar números",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "download": "Descargar TXT"
+}

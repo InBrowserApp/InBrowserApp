@@ -1,0 +1,21 @@
+{
+  "format": "Format angka",
+  "digits": "Deretan angka",
+  "point": "Titik desimal",
+  "comma": "Koma desimal",
+  "input": "Teks sumber",
+  "placeholder": "Tempel kode pesanan, hasil pengukuran, atau catatan",
+  "example": "Coba contoh",
+  "sample": "Pesanan A007, rak B12\nPerubahan: -3.50 kg\nPesanan A007",
+  "clear": "Hapus",
+  "unique": "Hapus duplikat",
+  "output": "Angka yang diekstrak",
+  "empty": "Satu angka per baris",
+  "none": "Tidak ada angka yang ditemukan.",
+  "limit": "Gunakan hingga 100.000 karakter setiap kali.",
+  "counts": "Ditemukan {total} · Ditampilkan {count}",
+  "copy": "Salin angka",
+  "copied": "Tersalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

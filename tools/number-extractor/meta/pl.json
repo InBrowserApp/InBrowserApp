@@ -1,0 +1,4 @@
+{
+  "name": "Wyodrębnianie liczb z tekstu",
+  "description": "Wyodrębnij ciągi cyfr lub liczby dziesiętne ze znakiem do jednej kolumny. Zachowaj zera wiodące, usuń duplikaty i skopiuj lub pobierz listę."
+}

@@ -1,0 +1,21 @@
+{
+  "format": "Zahlenformat",
+  "digits": "Ziffernfolgen",
+  "point": "Dezimalpunkt",
+  "comma": "Dezimalkomma",
+  "input": "Ausgangstext",
+  "placeholder": "Bestellcodes, Messwerte oder Notizen einfügen",
+  "example": "Beispiel ausprobieren",
+  "sample": "Bestellung A007, Regal B12\nÄnderung: -3.50 kg\nBestellung A007",
+  "clear": "Löschen",
+  "unique": "Duplikate entfernen",
+  "output": "Extrahierte Zahlen",
+  "empty": "Eine Zahl pro Zeile",
+  "none": "Keine Zahlen gefunden.",
+  "limit": "Verwende höchstens 100.000 Zeichen auf einmal.",
+  "counts": "Gefunden: {total} · Aufgelistet: {count}",
+  "copy": "Zahlen kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

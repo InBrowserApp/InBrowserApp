@@ -1,0 +1,21 @@
+{
+  "format": "Number format",
+  "digits": "Digit groups",
+  "point": "Decimal point",
+  "comma": "Decimal comma",
+  "input": "Source text",
+  "placeholder": "Paste order codes, measurements or notes",
+  "example": "Try example",
+  "sample": "Order A007, shelf B12\nChange: -3.50 kg\nOrder A007",
+  "clear": "Clear",
+  "unique": "Remove duplicates",
+  "output": "Extracted numbers",
+  "empty": "One number per line",
+  "none": "No numbers found.",
+  "limit": "Use up to 100,000 characters at a time.",
+  "counts": "Found {total} · Listed {count}",
+  "copy": "Copy numbers",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

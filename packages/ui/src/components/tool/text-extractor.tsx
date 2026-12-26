@@ -38,12 +38,14 @@ export function TextExtractor({
   extract,
   filename,
   inputLimit,
+  defaultUnique = true,
   matchKey = (value) => value,
 }: Readonly<{
   lang: string
   messages: Messages
   extract: (input: string) => string[]
   filename: string
+  defaultUnique?: boolean
   inputLimit?: { length: number; message: string }
   matchKey?: (value: string) => string
 }>) {
@@ -51,7 +53,7 @@ export function TextExtractor({
   const area = useRef<HTMLTextAreaElement>(null)
   const list = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState("")
-  const [unique, setUnique] = useState(true)
+  const [unique, setUnique] = useState(defaultUnique)
   const readInput = useCallback((node: HTMLTextAreaElement | null) => {
     area.current = node
     // Include text pasted before hydration.

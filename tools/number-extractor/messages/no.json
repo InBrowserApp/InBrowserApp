@@ -1,0 +1,21 @@
+{
+  "format": "Tallformat",
+  "digits": "Siffergrupper",
+  "point": "Desimalpunktum",
+  "comma": "Desimalkomma",
+  "input": "Kildetekst",
+  "placeholder": "Lim inn ordrekoder, målinger eller notater",
+  "example": "Prøv eksempel",
+  "sample": "Ordre A007, hylle B12\nEndring: -3.50 kg\nOrdre A007",
+  "clear": "Tøm",
+  "unique": "Fjern duplikater",
+  "output": "Tall i teksten",
+  "empty": "Ett tall per linje",
+  "none": "Fant ingen tall.",
+  "limit": "Bruk opptil 100 000 tegn om gangen.",
+  "counts": "Funnet: {total} · Vist: {count}",
+  "copy": "Kopier tall",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

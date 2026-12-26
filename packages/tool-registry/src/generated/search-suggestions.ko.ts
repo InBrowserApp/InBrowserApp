@@ -4173,6 +4173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "텍스트에서 숫자 추출",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "수직선 생성기",
     slug: "number-line-generator",

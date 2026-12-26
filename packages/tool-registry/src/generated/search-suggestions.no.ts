@@ -4173,6 +4173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "Hent ut tall fra tekst",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "Tallinjegenerator",
     slug: "number-line-generator",

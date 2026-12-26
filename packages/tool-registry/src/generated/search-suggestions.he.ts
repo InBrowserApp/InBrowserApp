@@ -4173,6 +4173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "חילוץ מספרים מטקסט",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "מחולל ציר מספרים",
     slug: "number-line-generator",

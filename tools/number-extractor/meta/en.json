@@ -1,0 +1,4 @@
+{
+  "name": "Extract Numbers from Text",
+  "description": "Pull numbers from mixed text into a column. Keep leading zeros, choose digit groups or signed decimals, remove duplicates and copy or download the list."
+}

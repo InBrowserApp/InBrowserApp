@@ -1059,6 +1059,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/npm-semver-range-checker/page"),
   "npv-calculator": () => import("@tool/npv-calculator/page"),
   "number-base-converter": () => import("@tool/number-base-converter/page"),
+  "number-extractor": () => import("@tool/number-extractor/page"),
   "number-line-generator": () => import("@tool/number-line-generator/page"),
   "number-list-generator": () => import("@tool/number-list-generator/page"),
   "numbers-to-xlsx-converter": () =>
