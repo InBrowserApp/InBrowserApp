@@ -1,11 +1,4 @@
-import {
-  type ClipboardEvent,
-  useCallback,
-  useId,
-  useMemo,
-  useRef,
-  useState,
-} from "react"
+import { useCallback, useId, useMemo, useRef, useState } from "react"
 
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -45,35 +38,31 @@ export function TextExtractor({
   extract,
   filename,
   inputLimit,
-  onPaste,
   matchKey = (value) => value,
 }: Readonly<{
   lang: string
   messages: Messages
   extract: (input: string) => string[]
   filename: string
-  inputLimit?: { length: number; message: string }
-  onPaste?: (
-    event: ClipboardEvent<HTMLTextAreaElement>,
-    setInput: (value: string) => void
-  ) => void
+  inputLimit?: { length: number; message: string; guardPaste?: boolean }
   matchKey?: (value: string) => string
 }>) {
   const id = useId()
   const area = useRef<HTMLTextAreaElement>(null)
   const list = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState("")
+  const [pasteBlocked, setPasteBlocked] = useState(false)
   const [unique, setUnique] = useState(true)
   const readInput = useCallback((node: HTMLTextAreaElement | null) => {
     area.current = node
     // Include text pasted before hydration.
     if (node) setInput(node.value)
   }, [])
-  const limitMessage =
-    inputLimit && input.length > inputLimit.length ? inputLimit.message : ""
+  const overLimit = inputLimit && input.length > inputLimit.length
+  const limitMessage = (pasteBlocked || overLimit) && inputLimit?.message
   const matches = useMemo(
-    () => (limitMessage ? [] : extract(input)),
-    [extract, input, limitMessage]
+    () => (overLimit ? [] : extract(input)),
+    [extract, input, overLimit]
   )
   const seen = new Set<string>()
   const items = unique
@@ -89,7 +78,7 @@ export function TextExtractor({
     ? m.counts
         .replace("{total}", matches.length.toLocaleString(lang))
         .replace("{count}", items.length.toLocaleString(lang))
-    : !limitMessage && input.trim()
+    : !overLimit && input.trim()
       ? m.none
       : ""
   const Action = input ? Eraser : BookOpen
@@ -107,6 +96,7 @@ export function TextExtractor({
             size="sm"
             className={action}
             onClick={() => {
+              setPasteBlocked(false)
               setInput(input ? "" : m.sample)
               area.current?.focus()
             }}
@@ -127,7 +117,7 @@ export function TextExtractor({
         <Textarea
           ref={readInput}
           id={id}
-          aria-invalid={limitMessage ? true : undefined}
+          aria-invalid={overLimit ? true : undefined}
           aria-describedby={limitMessage ? id + "-limit" : undefined}
           dir={input ? "auto" : undefined}
           autoComplete="off"
@@ -137,9 +127,38 @@ export function TextExtractor({
           className={editor}
           placeholder={m.placeholder}
           value={input}
-          onChange={(event) => setInput(event.currentTarget.value)}
+          onBlur={() => setPasteBlocked(false)}
+          onChange={(event) => {
+            setPasteBlocked(false)
+            setInput(event.currentTarget.value)
+          }}
           onPaste={(event) => {
-            onPaste?.(event, setInput)
+            if (inputLimit?.guardPaste) {
+              const field = event.currentTarget
+              const pasted = event.clipboardData.getData("text/plain")
+              const selected = field.selectionEnd - field.selectionStart
+              if (
+                field.value.length - selected + pasted.length >
+                inputLimit.length
+              ) {
+                event.preventDefault()
+                setPasteBlocked(true)
+                return
+              }
+              setPasteBlocked(false)
+              if (selected > 100_000 && pasted) {
+                // Chromium can stall for over a minute deleting a large selection
+                // line by line. Replace it in one edit and notify the controlled field.
+                event.preventDefault()
+                field.setRangeText(
+                  pasted,
+                  field.selectionStart,
+                  field.selectionEnd,
+                  "end"
+                )
+                setInput(field.value)
+              }
+            }
             list.current?.scrollTo(0, 0)
           }}
         />
