@@ -63,7 +63,7 @@ test("identifies the older person, copies only the gap and clears both dates", (
   screen.getByText(m.empty)
 })
 test("rechecks the local date over midnight and on focus", () => {
-  const { enter, first, second } = setup()
+  const { enter, first } = setup()
   enter("2000-02-29", "2025-02-28")
   screen.getByText(m.future)
   expect(
@@ -77,7 +77,17 @@ test("rechecks the local date over midnight and on focus", () => {
   screen.getByText("1 day")
   enter("2025-04-12", "2025-03-01")
   expect(first.getAttribute("aria-invalid")).toBe("true")
-  second.setAttribute("type", "text")
-  fireEvent.change(second, { target: { value: "10000-01-01" } })
+  expect(screen.queryByText(m.empty)).toBeNull()
+})
+
+test("distinguishes an incomplete native date from a blank field on blur", () => {
+  const { first, second } = setup()
+  fireEvent.blur(first)
+  screen.getByText(m.example)
+  Object.defineProperty(second, "validity", { value: { badInput: true } })
+  fireEvent.blur(second)
   screen.getByText(m.invalid)
+  fireEvent.click(screen.getByRole("button", { name: m.clear }))
+  expect(screen.queryByText(m.invalid)).toBeNull()
+  screen.getByText(m.example)
 })

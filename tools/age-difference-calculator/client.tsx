@@ -25,8 +25,10 @@ export default function AgeDifferenceCalculator({
 }) {
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
+  const second = useRef<HTMLInputElement>(null)
   const [today, setToday] = useState("")
-  const [dates, setDates] = useState(blank)
+  const [dates, setDates] =
+    useState<Record<keyof typeof blank, string | null>>(blank)
   useEffect(() => {
     function update() {
       setToday(toLocalISODate(new Date()))
@@ -40,9 +42,9 @@ export default function AgeDifferenceCalculator({
     }
   }, [])
   const now = parseISODateInput(today)
-  const a = parseISODateInput(dates.first)
-  const b = parseISODateInput(dates.second)
-  const empty = !dates.first && !dates.second
+  const a = parseISODateInput(dates.first ?? "")
+  const b = parseISODateInput(dates.second ?? "")
+  const empty = dates.first === "" && dates.second === ""
   const valid = a && b && now && a <= now && b <= now
   const older =
     a && b ? (a < b ? m.firstOlder : a > b ? m.secondOlder : m.same) : ""
@@ -55,18 +57,21 @@ export default function AgeDifferenceCalculator({
         m.total + " · " + total,
       ].join("\n")
     : ""
-  function field(key: keyof typeof blank, date: Date | null) {
-    const error =
-      dates[key] && !date
-        ? m.invalid
-        : date && now && date > now
-          ? m.future
-          : ""
+  function errorFor(raw: string | null, date: Date | null) {
+    if (raw !== "" && !date) return m.invalid
+    return date && now && date > now ? m.future : ""
+  }
+  const errors = {
+    first: errorFor(dates.first, a),
+    second: errorFor(dates.second, b),
+  }
+  function field(key: keyof typeof blank) {
+    const error = errors[key]
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={id + key}>{m[key]}</Label>
         <Input
-          ref={key === "first" ? first : undefined}
+          ref={key === "first" ? first : second}
           id={id + key}
           className="h-11 min-w-0 scheme-light dark:scheme-dark"
           type="date"
@@ -75,7 +80,15 @@ export default function AgeDifferenceCalculator({
           min={MIN_ISO_DATE}
           max={today}
           disabled={!now}
-          value={dates[key]}
+          value={dates[key] ?? ""}
+          onBlur={({ currentTarget }) =>
+            setDates({
+              ...dates,
+              [key]: currentTarget.validity.badInput
+                ? null
+                : currentTarget.value,
+            })
+          }
           aria-invalid={!!error}
           aria-describedby={error ? id + key + "error" : undefined}
           onChange={(e) => setDates({ ...dates, [key]: e.target.value })}
@@ -95,13 +108,18 @@ export default function AgeDifferenceCalculator({
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
-        {field("first", a)}
-        {field("second", b)}
+        {field("first")}
+        {field("second")}
         <Button
           className="h-auto min-h-11 w-fit max-w-full whitespace-normal"
           variant="outline"
           disabled={!now}
           onClick={() => {
+            if (!empty) {
+              // Native date controls can retain partial segments while value is empty.
+              first.current!.value = ""
+              second.current!.value = ""
+            }
             setDates(empty ? example : blank)
             first.current?.focus()
           }}
@@ -116,7 +134,6 @@ export default function AgeDifferenceCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!copy}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -127,9 +144,11 @@ export default function AgeDifferenceCalculator({
           <span className="text-2xl font-semibold tabular-nums">
             {gap || "—"}
           </span>
-          <span className="text-sm text-muted-foreground">
-            {valid ? older : m.empty}
-          </span>
+          {!errors.first && !errors.second && (
+            <span className="text-sm text-muted-foreground">
+              {valid ? older : m.empty}
+            </span>
+          )}
         </output>
         {valid && (
           <>
