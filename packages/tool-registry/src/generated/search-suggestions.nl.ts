@@ -5924,7 +5924,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "ET-waarde berekenen",
+    name: "Velgbreedte en ET-waarde vergelijken",
     slug: "wheel-offset-calculator",
   },
   {

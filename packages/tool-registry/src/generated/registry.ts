@@ -158322,7 +158322,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Bandingkan lebar dan offset (ET) dua rim untuk melihat sejauh mana rim baharu terkeluar dan perubahan kelegaan dalam.",
       },
       nl: {
-        name: "ET-waarde berekenen",
+        name: "Velgbreedte en ET-waarde vergelijken",
         description:
           "Vergelijk de velgbreedte en ET-waarde van twee wielen en zie hoeveel verder het nieuwe wiel uitsteekt en hoe de ruimte aan de binnenzijde verandert.",
       },
@@ -321958,7 +321958,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Bandingkan lebar dan offset (ET) dua rim untuk melihat sejauh mana rim baharu terkeluar dan perubahan kelegaan dalam.",
       },
       nl: {
-        name: "ET-waarde berekenen",
+        name: "Velgbreedte en ET-waarde vergelijken",
         description:
           "Vergelijk de velgbreedte en ET-waarde van twee wielen en zie hoeveel verder het nieuwe wiel uitsteekt en hoe de ruimte aan de binnenzijde verandert.",
       },
