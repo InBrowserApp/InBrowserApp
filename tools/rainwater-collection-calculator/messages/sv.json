@@ -21,5 +21,6 @@
   "clear": "Rensa",
   "copy": "Kopiera beräkningen",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "number": "Ange ett tal utan tusentalsavgränsare, till exempel 1000."
 }

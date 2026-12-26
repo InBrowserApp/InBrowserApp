@@ -21,5 +21,6 @@
   "clear": "Hapus",
   "copy": "Salin perkiraan",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "number": "Masukkan angka tanpa pemisah ribuan, misalnya 1000."
 }

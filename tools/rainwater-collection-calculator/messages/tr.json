@@ -21,5 +21,6 @@
   "clear": "Temizle",
   "copy": "Tahmini kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "number": "Binlik ayırıcı kullanmadan bir sayı girin, örneğin 1000."
 }

@@ -21,5 +21,6 @@
   "clear": "Leeren",
   "copy": "Schätzung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "number": "Gib eine Zahl ohne Tausendertrennzeichen ein, zum Beispiel 1000."
 }

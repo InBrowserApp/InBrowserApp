@@ -21,5 +21,6 @@
   "clear": "Borrar",
   "copy": "Copiar estimación",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "number": "Introduce un número sin separador de miles, por ejemplo 1000."
 }

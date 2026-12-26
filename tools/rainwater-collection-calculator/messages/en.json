@@ -21,5 +21,6 @@
   "clear": "Clear",
   "copy": "Copy estimate",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "number": "Enter a number without thousands separators, such as 1000."
 }

@@ -21,5 +21,6 @@
   "clear": "Tøm",
   "copy": "Kopier anslaget",
   "copied": "Kopiert",
-  "failed": "Kunne ikke kopiere"
+  "failed": "Kunne ikke kopiere",
+  "number": "Skriv inn et tall uten tusenskilletegn, for eksempel 1000."
 }

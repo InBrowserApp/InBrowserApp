@@ -21,5 +21,6 @@
   "clear": "Cancella",
   "copy": "Copia stima",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "number": "Inserisci un numero senza separatori delle migliaia, ad esempio 1000."
 }

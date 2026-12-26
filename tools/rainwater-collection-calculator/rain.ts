@@ -20,8 +20,9 @@ export type Field = keyof typeof example
 const D = Decimal.clone({ precision: 64 })
 
 export function calculate(input: typeof example, u: Units, lang: string) {
-  const errors: Partial<Record<Field, "positive" | "nonnegative" | "percent">> =
-    {}
+  const errors: Partial<
+    Record<Field, "positive" | "nonnegative" | "percent" | "number">
+  > = {}
   function read(key: Field) {
     const parsed = parseDecimalText(
       input[key].replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
@@ -29,21 +30,21 @@ export function calculate(input: typeof example, u: Units, lang: string) {
       { allowGrouping: false }
     )
     if (parsed.kind === "empty") return undefined
-    const rule =
-      key === "area"
-        ? "positive"
-        : key === "efficiency"
-          ? "percent"
-          : "nonnegative"
-    if (parsed.kind === "valid" && !/e/i.test(parsed.value)) {
-      const n = new D(parsed.value)
-      if (
-        (rule === "nonnegative" ? n.gte(0) : n.gt(0)) &&
-        (rule !== "percent" || n.lte(100))
-      )
-        return n.abs()
+    if (parsed.kind !== "valid" || /e/i.test(parsed.value)) {
+      errors[key] = "number"
+      return undefined
     }
-    errors[key] = rule
+    const n = new D(parsed.value)
+    if (key === "efficiency") {
+      if (n.gt(0) && n.lte(100)) return n
+      errors[key] = "percent"
+    } else if (key === "area") {
+      if (n.gt(0)) return n
+      errors[key] = "positive"
+    } else {
+      if (n.gte(0)) return n.abs()
+      errors[key] = "nonnegative"
+    }
     return undefined
   }
   const area = read("area"),

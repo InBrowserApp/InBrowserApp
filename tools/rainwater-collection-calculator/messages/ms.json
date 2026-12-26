@@ -21,5 +21,6 @@
   "clear": "Kosongkan",
   "copy": "Salin anggaran",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "number": "Masukkan nombor tanpa pemisah ribu, contohnya 1000."
 }

@@ -21,5 +21,6 @@
   "clear": "Wyczyść",
   "copy": "Kopiuj wynik",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "number": "Wpisz liczbę bez separatora tysięcy, np. 1000."
 }

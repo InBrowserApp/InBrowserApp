@@ -21,5 +21,6 @@
   "clear": "Wissen",
   "copy": "Schatting kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "number": "Voer een getal zonder scheidingsteken voor duizendtallen in, bijvoorbeeld 1000."
 }

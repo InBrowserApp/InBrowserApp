@@ -92,3 +92,13 @@ test("copies a complete estimate, drops stale storage numbers and resets", async
   click(m.example)
   expect(screen.getByText("600 L")).toBeDefined()
 })
+
+test("distinguishes grouped numbers from invalid ranges and labels the percent input", () => {
+  expect(run({ area: "1,000" }).errors.area).toBe("number")
+  expect(run({ space: "1.000" }, {}, "de").errors.space).toBe("number")
+  render(<Calculator lang="en" messages={m} />)
+  const efficiency = screen.getByLabelText(m.efficiency + " (%)")
+  fireEvent.change(efficiency, { target: { value: "101" } })
+  expect(screen.getByRole("alert").textContent).toBe(m.percent)
+  expect(screen.queryByText(m.copy)).toBeNull()
+})

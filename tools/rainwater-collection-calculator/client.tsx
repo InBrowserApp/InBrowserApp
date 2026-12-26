@@ -62,6 +62,7 @@ export default function RainwaterCollectionCalculator({
       <div className="grid min-w-0 gap-1.5">
         <Label htmlFor={fieldId} className="block leading-snug">
           {m[key]}
+          {key === "efficiency" && " (%)"}
           {key === "space" && (
             <span className="text-muted-foreground"> ({m.optional})</span>
           )}
@@ -78,9 +79,7 @@ export default function RainwaterCollectionCalculator({
             aria-invalid={!!error}
             aria-describedby={error || hint ? fieldId + "help" : undefined}
           />
-          {key === "efficiency" ? (
-            <span className="w-28 shrink-0 px-3">%</span>
-          ) : (
+          {key !== "efficiency" && (
             <select
               dir="ltr"
               className="h-11 w-28 shrink-0 rounded-lg border border-input bg-background px-2 text-base focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm dark:scheme-dark"
