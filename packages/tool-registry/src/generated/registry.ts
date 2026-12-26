@@ -107008,6 +107008,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["random-password-generator"],
   },
   {
+    slug: "pay-raise-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "pay raise",
+      "salary increase",
+      "raise percentage",
+      "wage increase",
+      "pay rise",
+      "hourly rate",
+      "gross pay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زيادة الراتب",
+        description:
+          "احسب راتبك أو أجرك بالساعة بعد الزيادة، أو اعرف نسبة الزيادة في عرض جديد. قارن الأجر الشهري والسنوي قبل الضريبة.",
+      },
+      de: {
+        name: "Gehaltserhöhung berechnen",
+        description:
+          "Berechne dein neues Gehalt oder die Gehaltserhöhung in Prozent. Vergleiche den Bruttoverdienst pro Stunde, Monat und Jahr.",
+      },
+      en: {
+        name: "Pay Raise Calculator",
+        description:
+          "Calculate your new salary or hourly rate after a raise, or find the percentage increase from an offer. Compare monthly and annual pay before tax.",
+      },
+      es: {
+        name: "Calculadora de aumento salarial",
+        description:
+          "Calcula tu nuevo sueldo o tarifa por hora tras una subida, o el porcentaje de aumento de una oferta. Compara ingresos mensuales y anuales antes de impuestos.",
+      },
+      fr: {
+        name: "Calculateur d’augmentation de salaire",
+        description:
+          "Calculez votre nouveau salaire ou taux horaire après une augmentation, ou le pourcentage de hausse à partir du salaire proposé. Comparez les revenus mensuels et annuels avant impôts.",
+      },
+      he: {
+        name: "מחשבון העלאת שכר",
+        description:
+          "חשבו שכר חדש או תעריף שעתי לאחר העלאה, או את אחוז השינוי בהצעת שכר. השוו שכר חודשי ושנתי לפני מס.",
+      },
+      hi: {
+        name: "वेतन वृद्धि कैलकुलेटर",
+        description:
+          "वृद्धि के बाद अपना नया वेतन या प्रति घंटा दर निकालें, या नए प्रस्ताव से वृद्धि का प्रतिशत जानें। कर से पहले मासिक और वार्षिक वेतन की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kenaikan Gaji",
+        description:
+          "Hitung gaji atau upah per jam setelah kenaikan, atau cari persentase kenaikan dari tawaran baru. Bandingkan penghasilan bulanan dan tahunan sebelum pajak.",
+      },
+      it: {
+        name: "Calcolatore aumento di stipendio",
+        description:
+          "Calcola il nuovo stipendio o compenso orario dopo un aumento, oppure la percentuale di aumento di un’offerta. Confronta i compensi mensili e annuali prima delle imposte.",
+      },
+      ja: {
+        name: "昇給計算ツール",
+        description:
+          "昇給後の給与や時給、または提示額から昇給率を計算します。税引き前の月収と年収を比較できます。",
+      },
+      ko: {
+        name: "급여 인상 계산기",
+        description:
+          "인상 후 급여나 시급을 계산하거나 제안 금액의 인상률을 구합니다. 세전 월급과 연봉을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kenaikan Gaji",
+        description:
+          "Kira gaji atau kadar sejam selepas kenaikan, atau cari peratus kenaikan daripada tawaran baharu. Bandingkan gaji bulanan dan tahunan sebelum cukai.",
+      },
+      nl: {
+        name: "Salarisverhoging berekenen",
+        description:
+          "Bereken je nieuwe salaris of uurloon na een verhoging, of het percentage van een aanbod. Vergelijk maand- en jaarloon vóór belasting.",
+      },
+      no: {
+        name: "Beregn lønnsøkning",
+        description:
+          "Beregn ny lønn eller timelønn etter en lønnsøkning, eller prosentvis økning i et tilbud. Sammenlign måneds- og årslønn før skatt.",
+      },
+      pl: {
+        name: "Kalkulator podwyżki wynagrodzenia",
+        description:
+          "Oblicz nowe wynagrodzenie lub stawkę godzinową po podwyżce albo procent wzrostu na podstawie oferty. Porównaj zarobki miesięczne i roczne brutto.",
+      },
+      pt: {
+        name: "Calculadora de aumento salarial",
+        description:
+          "Calcule seu novo salário ou valor por hora após um aumento, ou a porcentagem de aumento de uma oferta. Compare valores mensais e anuais antes dos impostos.",
+      },
+      ru: {
+        name: "Калькулятор повышения зарплаты",
+        description:
+          "Рассчитайте новую зарплату или почасовую ставку после повышения либо процент роста по предложению. Сравните месячный и годовой доход до налогов.",
+      },
+      sv: {
+        name: "Kalkylator för löneökning",
+        description:
+          "Beräkna din nya lön eller timlön efter en löneökning, eller den procentuella ökningen i ett erbjudande. Jämför månads- och årslön före skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเดือนขึ้น",
+        description:
+          "คำนวณเงินเดือนหรือค่าจ้างรายชั่วโมงหลังปรับขึ้น หรือหาเปอร์เซ็นต์ที่เพิ่มจากข้อเสนอใหม่ เปรียบเทียบรายได้รายเดือนและรายปีก่อนหักภาษี",
+      },
+      tr: {
+        name: "Maaş Zammı Hesaplama",
+        description:
+          "Zam sonrası maaşınızı veya saat ücretinizi hesaplayın ya da tekliften zam oranını bulun. Vergi öncesi aylık ve yıllık ücretleri karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tăng lương",
+        description:
+          "Tính lương hoặc mức lương theo giờ sau khi tăng, hoặc tính phần trăm tăng từ đề nghị mới. So sánh lương tháng và lương năm trước thuế.",
+      },
+      "zh-CN": {
+        name: "加薪计算器",
+        description:
+          "计算加薪后的工资或时薪，或根据新工资计算涨幅。比较税前月收入和年收入。",
+      },
+      "zh-TW": {
+        name: "加薪計算機",
+        description:
+          "計算加薪後的薪資或時薪，或依新薪資計算加薪百分比。比較稅前月薪與年薪。",
+      },
+    },
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "percentage-change-calculator",
+      "overtime-pay-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "payback-period-calculator",
     category: "finance",
     icon: "calendar-clock",
@@ -271749,6 +271886,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["secure-credentials"],
     relatedTools: ["random-password-generator"],
+  },
+  "pay-raise-calculator": {
+    slug: "pay-raise-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "pay raise",
+      "salary increase",
+      "raise percentage",
+      "wage increase",
+      "pay rise",
+      "hourly rate",
+      "gross pay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زيادة الراتب",
+        description:
+          "احسب راتبك أو أجرك بالساعة بعد الزيادة، أو اعرف نسبة الزيادة في عرض جديد. قارن الأجر الشهري والسنوي قبل الضريبة.",
+      },
+      de: {
+        name: "Gehaltserhöhung berechnen",
+        description:
+          "Berechne dein neues Gehalt oder die Gehaltserhöhung in Prozent. Vergleiche den Bruttoverdienst pro Stunde, Monat und Jahr.",
+      },
+      en: {
+        name: "Pay Raise Calculator",
+        description:
+          "Calculate your new salary or hourly rate after a raise, or find the percentage increase from an offer. Compare monthly and annual pay before tax.",
+      },
+      es: {
+        name: "Calculadora de aumento salarial",
+        description:
+          "Calcula tu nuevo sueldo o tarifa por hora tras una subida, o el porcentaje de aumento de una oferta. Compara ingresos mensuales y anuales antes de impuestos.",
+      },
+      fr: {
+        name: "Calculateur d’augmentation de salaire",
+        description:
+          "Calculez votre nouveau salaire ou taux horaire après une augmentation, ou le pourcentage de hausse à partir du salaire proposé. Comparez les revenus mensuels et annuels avant impôts.",
+      },
+      he: {
+        name: "מחשבון העלאת שכר",
+        description:
+          "חשבו שכר חדש או תעריף שעתי לאחר העלאה, או את אחוז השינוי בהצעת שכר. השוו שכר חודשי ושנתי לפני מס.",
+      },
+      hi: {
+        name: "वेतन वृद्धि कैलकुलेटर",
+        description:
+          "वृद्धि के बाद अपना नया वेतन या प्रति घंटा दर निकालें, या नए प्रस्ताव से वृद्धि का प्रतिशत जानें। कर से पहले मासिक और वार्षिक वेतन की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kenaikan Gaji",
+        description:
+          "Hitung gaji atau upah per jam setelah kenaikan, atau cari persentase kenaikan dari tawaran baru. Bandingkan penghasilan bulanan dan tahunan sebelum pajak.",
+      },
+      it: {
+        name: "Calcolatore aumento di stipendio",
+        description:
+          "Calcola il nuovo stipendio o compenso orario dopo un aumento, oppure la percentuale di aumento di un’offerta. Confronta i compensi mensili e annuali prima delle imposte.",
+      },
+      ja: {
+        name: "昇給計算ツール",
+        description:
+          "昇給後の給与や時給、または提示額から昇給率を計算します。税引き前の月収と年収を比較できます。",
+      },
+      ko: {
+        name: "급여 인상 계산기",
+        description:
+          "인상 후 급여나 시급을 계산하거나 제안 금액의 인상률을 구합니다. 세전 월급과 연봉을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kenaikan Gaji",
+        description:
+          "Kira gaji atau kadar sejam selepas kenaikan, atau cari peratus kenaikan daripada tawaran baharu. Bandingkan gaji bulanan dan tahunan sebelum cukai.",
+      },
+      nl: {
+        name: "Salarisverhoging berekenen",
+        description:
+          "Bereken je nieuwe salaris of uurloon na een verhoging, of het percentage van een aanbod. Vergelijk maand- en jaarloon vóór belasting.",
+      },
+      no: {
+        name: "Beregn lønnsøkning",
+        description:
+          "Beregn ny lønn eller timelønn etter en lønnsøkning, eller prosentvis økning i et tilbud. Sammenlign måneds- og årslønn før skatt.",
+      },
+      pl: {
+        name: "Kalkulator podwyżki wynagrodzenia",
+        description:
+          "Oblicz nowe wynagrodzenie lub stawkę godzinową po podwyżce albo procent wzrostu na podstawie oferty. Porównaj zarobki miesięczne i roczne brutto.",
+      },
+      pt: {
+        name: "Calculadora de aumento salarial",
+        description:
+          "Calcule seu novo salário ou valor por hora após um aumento, ou a porcentagem de aumento de uma oferta. Compare valores mensais e anuais antes dos impostos.",
+      },
+      ru: {
+        name: "Калькулятор повышения зарплаты",
+        description:
+          "Рассчитайте новую зарплату или почасовую ставку после повышения либо процент роста по предложению. Сравните месячный и годовой доход до налогов.",
+      },
+      sv: {
+        name: "Kalkylator för löneökning",
+        description:
+          "Beräkna din nya lön eller timlön efter en löneökning, eller den procentuella ökningen i ett erbjudande. Jämför månads- och årslön före skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเดือนขึ้น",
+        description:
+          "คำนวณเงินเดือนหรือค่าจ้างรายชั่วโมงหลังปรับขึ้น หรือหาเปอร์เซ็นต์ที่เพิ่มจากข้อเสนอใหม่ เปรียบเทียบรายได้รายเดือนและรายปีก่อนหักภาษี",
+      },
+      tr: {
+        name: "Maaş Zammı Hesaplama",
+        description:
+          "Zam sonrası maaşınızı veya saat ücretinizi hesaplayın ya da tekliften zam oranını bulun. Vergi öncesi aylık ve yıllık ücretleri karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tăng lương",
+        description:
+          "Tính lương hoặc mức lương theo giờ sau khi tăng, hoặc tính phần trăm tăng từ đề nghị mới. So sánh lương tháng và lương năm trước thuế.",
+      },
+      "zh-CN": {
+        name: "加薪计算器",
+        description:
+          "计算加薪后的工资或时薪，或根据新工资计算涨幅。比较税前月收入和年收入。",
+      },
+      "zh-TW": {
+        name: "加薪計算機",
+        description:
+          "計算加薪後的薪資或時薪，或依新薪資計算加薪百分比。比較稅前月薪與年薪。",
+      },
+    },
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "percentage-change-calculator",
+      "overtime-pay-calculator",
+      "monthly-budget-calculator",
+    ],
   },
   "payback-period-calculator": {
     slug: "payback-period-calculator",

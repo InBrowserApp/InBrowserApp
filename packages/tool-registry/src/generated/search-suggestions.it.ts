@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore aumento di stipendio",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore del tempo di recupero dell’investimento",
     slug: "payback-period-calculator",
   },

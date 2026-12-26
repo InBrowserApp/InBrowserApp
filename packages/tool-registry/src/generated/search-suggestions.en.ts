@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Pay Raise Calculator",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Payback Period Calculator",
     slug: "payback-period-calculator",
   },

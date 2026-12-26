@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator podwyżki wynagrodzenia",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator okresu zwrotu inwestycji",
     slug: "payback-period-calculator",
   },

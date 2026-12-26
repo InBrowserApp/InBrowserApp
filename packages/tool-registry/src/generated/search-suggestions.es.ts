@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de aumento salarial",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora del plazo de recuperación (payback)",
     slug: "payback-period-calculator",
   },

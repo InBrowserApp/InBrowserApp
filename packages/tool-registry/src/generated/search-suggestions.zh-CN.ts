@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "加薪计算器",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "投资回收期计算器",
     slug: "payback-period-calculator",
   },

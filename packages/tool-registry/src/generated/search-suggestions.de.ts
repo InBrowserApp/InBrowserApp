@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Gehaltserhöhung berechnen",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Amortisationsrechner",
     slug: "payback-period-calculator",
   },

@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "वेतन वृद्धि कैलकुलेटर",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "पेबैक अवधि कैलकुलेटर",
     slug: "payback-period-calculator",
   },

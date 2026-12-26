@@ -4009,6 +4009,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính tăng lương",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính thời gian hoàn vốn",
     slug: "payback-period-calculator",
   },
