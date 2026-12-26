@@ -48,7 +48,7 @@ export default function PtoAccrualCalculator({
     timeZone: "UTC",
     calendar: "gregory",
   })
-  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
+  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 6 })
   const hours = new Intl.NumberFormat(lang, {
     maximumFractionDigits: 4,
     style: "unit",
@@ -164,20 +164,17 @@ export default function PtoAccrualCalculator({
               </span>
             </div>
             <dl className="divide-y">
-              {row(
-                m.days,
-                new Intl.NumberFormat(lang, {
-                  maximumFractionDigits: 6,
-                }).format(result.days)
-              )}
+              {(result.remaining < 0 ||
+                result.remaining !== result.available) &&
+                row(
+                  result.remaining < 0 ? m.short : m.remaining,
+                  number.format(Math.abs(result.remaining))
+                )}
+              {result.enough && row(m.enough, date.format(result.enough))}
+              {row(m.days, number.format(result.days))}
               {row(m.count, number.format(result.count))}
               {row(m.earned, number.format(result.earned))}
               {result.last && row(m.last, date.format(result.last))}
-              {row(
-                result.remaining < 0 ? m.short : m.remaining,
-                number.format(Math.abs(result.remaining))
-              )}
-              {result.enough && row(m.enough, date.format(result.enough))}
             </dl>
           </>
         ) : (

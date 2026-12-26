@@ -45,6 +45,10 @@ it.each([
     ).toMatchObject({ count, last: new Date(last as string) })
   }
 )
+it("accepts the minus sign shown in balance validation messages", () => {
+  expect(estimate({ balance: "−12.5" })?.available).toBe(7.5)
+  expect(estimate({ balance: "−12,5" }, "de")?.available).toBe(7.5)
+})
 it("keeps small credits and negative starting balances exact", () => {
   const terms = {
     next: "2024-01-31",

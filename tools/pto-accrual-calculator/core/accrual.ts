@@ -7,6 +7,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 export const periods = ["weekly", "fortnight", "monthly"] as const
 type Period = (typeof periods)[number]
+const intervalDays = { weekly: 7, fortnight: 14 }
 const amounts = ["balance", "rate", "day", "leave"] as const
 type Amount = (typeof amounts)[number]
 export type Plan = Record<Amount | "next" | "target", string> & {
@@ -16,7 +17,9 @@ export type Plan = Record<Amount | "next" | "target", string> & {
 // Integer ten-thousandths keep fractional credits exact across pay periods.
 const scale = 10000
 function hours(raw: string, field: Amount, lang: string) {
-  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+  const parsed = parseDecimalText(raw.replace("−", "-"), lang, {
+    allowGrouping: false,
+  })
   if (parsed.kind !== "valid" || !/^[-+]?\d+(?:\.\d{0,4})?$/.test(parsed.value))
     return null
   const n = Number(parsed.value)
@@ -40,7 +43,7 @@ function monthsBetween(a: Date, b: Date) {
 // Anchor every monthly posting to the original date, even after February.
 function credit(first: Date, period: Period, index: number) {
   if (period !== "monthly")
-    return shiftCalendarDays(first, index * (period === "weekly" ? 7 : 14))
+    return shiftCalendarDays(first, index * intervalDays[period])
   if (index >= (10000 - first.getUTCFullYear()) * 12 - first.getUTCMonth())
     return null
   const date = new Date(first)
@@ -82,7 +85,7 @@ export function projection(plan: Plan, lang: string) {
     } else {
       count =
         Math.floor(
-          calendarDayDifference(first, target) / (period === "weekly" ? 7 : 14)
+          calendarDayDifference(first, target) / intervalDays[period]
         ) + 1
     }
   }
