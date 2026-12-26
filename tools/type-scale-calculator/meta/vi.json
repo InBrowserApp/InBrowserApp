@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính thang cỡ chữ",
+  "description": "Tạo thang cỡ chữ từ cỡ chữ cơ sở và tỷ lệ giữa các bậc. Xem trước văn bản ở từng cỡ, so sánh giá trị px và rem rồi sao chép các biến CSS."
+}

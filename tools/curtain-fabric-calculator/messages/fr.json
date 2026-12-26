@@ -1,0 +1,22 @@
+{
+  "measurements": "Mesures",
+  "unit": "Unité de longueur",
+  "track": "Largeur de la tringle ou du rail",
+  "drop": "Hauteur finie",
+  "width": "Largeur utile du tissu",
+  "fullness": "Coefficient d’ampleur",
+  "allowance": "Réserve pour tête et ourlet",
+  "repeat": "Raccord vertical",
+  "hint": "Déduisez les ourlets latéraux et les coutures de la largeur. Pour un tissu uni, laissez le raccord vide.",
+  "positive": "Saisissez une longueur supérieure à zéro.",
+  "negative": "Saisissez zéro ou une longueur positive.",
+  "minimum": "Le coefficient d’ampleur doit être au moins égal à 1.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "total": "Métrage total",
+  "flat": "Largeur à plat",
+  "pieces": "Nombre de lés entiers",
+  "cut": "Longueur de coupe par lé",
+  "missing": "Indiquez la largeur de tringle, la hauteur finie, la largeur utile et le coefficient d’ampleur.",
+  "note": "Le calcul couvre une tringle, donc les deux rideaux pour une paire. Prévoyez un supplément pour le retrait et le placement du premier motif."
+}

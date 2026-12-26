@@ -1,0 +1,22 @@
+{
+  "input": "URL ou données de tableau",
+  "open": "Ouvrir un fichier",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "hint": "Saisissez une adresse Web par ligne ou collez un tableau comportant une colonne URL. Title et Folder sont facultatives.",
+  "preview": "Aperçu des favoris",
+  "empty": "Vos favoris et dossiers apparaîtront ici.",
+  "accepted": "Favoris",
+  "skipped": "Ignorés",
+  "invalid": "Vérifiez les enregistrements indiqués : adresse Web manquante ou invalide, colonnes supplémentaires ou chemin de dossier dépassant 20 niveaux.",
+  "format": "Utilisez une liste d’adresses HTTP ou HTTPS complètes, ou vérifiez l’en-tête et les guillemets du tableau. Une colonne URL est nécessaire.",
+  "large": "Utilisez au maximum 1 Mio et 10 000 lignes.",
+  "reading": "Lecture du fichier…",
+  "failed": "Impossible de lire le fichier. Choisissez un fichier TXT, CSV ou TSV en UTF-8.",
+  "download": "Télécharger bookmarks.html",
+  "more": "Les 50 premiers favoris sont affichés. Le fichier contient toutes les entrées valides.",
+  "privacy": "Les liens restent sur votre appareil. Le générateur ne les visite pas.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "Retour à l’éditeur"
+}

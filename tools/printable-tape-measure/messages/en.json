@@ -1,0 +1,17 @@
+{
+  "settings": "Paper tape settings",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "marks": "Smallest division",
+  "length": "Assembled length",
+  "strips": "Strips",
+  "pages": "Pages",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "preview": "Page preview",
+  "previous": "Previous page",
+  "next": "Next page",
+  "scale": "Print at actual size (100%). Measure the check line on every sheet before cutting. The screen preview is scaled to fit.",
+  "join": "Cut around each strip, keeping the hatched tab. Cover the tab with the next strip, aligning its left edge with the dashed line."
+}

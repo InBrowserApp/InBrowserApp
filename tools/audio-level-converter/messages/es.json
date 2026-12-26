@@ -1,0 +1,13 @@
+{
+  "edit": "Edita cualquier valor para convertir los demás.",
+  "rms": "Tensión RMS",
+  "peak": "Tensión de pico",
+  "pp": "Tensión pico a pico",
+  "note": "Los valores de pico suponen una onda senoidal centrada en cero.",
+  "voltageError": "Introduce una tensión mayor que cero.",
+  "levelError": "Introduce un nivel válido en decibelios.",
+  "clear": "Borrar",
+  "copy": "Copiar valores",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

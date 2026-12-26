@@ -1,0 +1,4 @@
+{
+  "name": "Dela upp Excel efter kolumnvärde",
+  "description": "Dela upp ett Excel-blad i separata XLSX-filer efter region, kund eller annat kolumnvärde. Kontrollera antalet rader och hämta grupperna som en ZIP-fil."
+}

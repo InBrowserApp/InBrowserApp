@@ -1,0 +1,13 @@
+{
+  "edit": "Diğerlerini dönüştürmek için herhangi bir değeri düzenleyin.",
+  "rms": "RMS gerilim",
+  "peak": "Tepe gerilimi",
+  "pp": "Tepeden tepeye gerilim",
+  "note": "Tepe değerleri sıfır merkezli bir sinüs dalgası varsayar.",
+  "voltageError": "Sıfırdan büyük bir gerilim girin.",
+  "levelError": "Geçerli bir desibel değeri girin.",
+  "clear": "Temizle",
+  "copy": "Değerleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณปริมาณน้ำที่เปลี่ยนในตู้ปลา",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดูไฟล์อาร์ไคฟ์",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "เครื่องคำนวณขนาดไฟล์เสียงและเวลาบันทึก",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "ตัวแปลง dBu, dBV และโวลต์",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณเปอร์เซ็นต์เบเกอร์",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณโอนยอดหนี้บัตรเครดิต",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "แบบฟอร์มคอร์ดและผังคอกีตาร์เปล่า",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "เครื่องมือสำรวจ Bluetooth LE",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "เครื่องมือสร้าง HTML บุ๊กมาร์ก",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณผ้าม่าน",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณอัตราการสูญเสียลูกค้า",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณมูลค่าตลอดอายุลูกค้า (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "เครื่องมือแยกโดเมน",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณปรากฏการณ์ด็อพเพลอร์",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "เครื่องคำนวณ FIRE",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณการทดสอบแม่นตรงของฟิชเชอร์",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "แปลง JSON เป็นอาร์เรย์ PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "แปลง JSON เป็น Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณ APR สินเชื่อ",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณเปรียบเทียบสินเชื่อ",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "โปรแกรมดูข้อมูลเสียงและวิดีโอ",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณต้นทุนการประชุม",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "ตัวแปลงฐานเลข",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "แยกตัวเลขออกจากข้อความ",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณปริมาตรท่อ",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "สร้างตาราง Pivot",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ปฏิทินรายเดือนสำหรับพิมพ์",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "แบบไม้โปรแทรกเตอร์สำหรับพิมพ์",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "แบบสายวัดกระดาษสำหรับพิมพ์",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณการปัดเศษ",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "เครื่องคำนวณเพซสำหรับเครื่องกรรเชียงบก",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "เครื่องมือสร้างใบลงชื่อ",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "เซ็นไฟล์ PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "แยก Excel ตามค่าในคอลัมน์",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "แบ่งหน้า PDF ครึ่งหนึ่ง",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณความยาวซี่ลวด",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "เครื่องคำนวณสเกลขนาดตัวอักษร",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "ทดสอบความเร็วในการพิมพ์",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "เครื่องแปลงค่าความกระด้างของน้ำ",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณเวลาต้มน้ำ",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

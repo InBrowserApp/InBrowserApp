@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’arrondi",
+  "description": "Arrondissez un nombre ou une colonne à un nombre de décimales ou au multiple le plus proche. Choisissez la règle en cas d’égalité, arrondissez vers le haut ou le bas et copiez les résultats dans un tableur."
+}

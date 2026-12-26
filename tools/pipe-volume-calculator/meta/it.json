@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore volume tubo",
+  "description": "Calcola quanta acqua contiene un tubo dal diametro e dalla lunghezza. Combina tubi di dimensioni diverse e visualizza la capacità totale in litri, metri cubi e galloni."
+}

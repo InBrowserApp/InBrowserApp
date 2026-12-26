@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "एक्वेरियम का पानी बदलने का कैलकुलेटर",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "आर्काइव व्यूअर",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "ऑडियो फ़ाइल आकार और रिकॉर्डिंग समय कैलकुलेटर",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu, dBV और वोल्ट कन्वर्टर",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "बेकर प्रतिशत कैलकुलेटर",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "बैलेंस ट्रांसफर कैलकुलेटर",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE एक्सप्लोरर",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "बॉन्ड यील्ड कैलकुलेटर",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "बुकमार्क HTML जनरेटर",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "परदे के कपड़े का कैलकुलेटर",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "ग्राहक छोड़ने की दर कैलकुलेटर",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "ग्राहक जीवनकाल मूल्य कैलकुलेटर (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "डोमेन एक्सट्रैक्टर",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "डॉप्लर प्रभाव कैलकुलेटर",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE कैलकुलेटर",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "फिशर सटीक परीक्षण कैलकुलेटर",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON से PHP ऐरे कनवर्टर",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON से Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ऋण APR कैलकुलेटर",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "ऋण तुलना कैलकुलेटर",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "मीडिया जानकारी व्यूअर",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "मीटिंग की लागत का कैलकुलेटर",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "संख्या आधार परिवर्तक",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "टेक्स्ट से संख्याएँ निकालें",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "पाइप आयतन कैलकुलेटर",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "पिवट टेबल जनरेटर",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "प्रिंट करने योग्य मासिक कैलेंडर",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "प्रिंट करने वाला इंची टेप",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "राउंडिंग कैलकुलेटर",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "रोइंग पेस कैलकुलेटर",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "उपस्थिति पत्रक बनाएँ",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDF पर हस्ताक्षर करें",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "कॉलम मान से Excel विभाजित करें",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF पेज आधे में बाँटें",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "स्पोक लंबाई कैलकुलेटर",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "फ़ॉन्ट साइज़ स्केल कैलकुलेटर",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "टाइपिंग स्पीड टेस्ट",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "जल कठोरता कन्वर्टर",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "पानी गर्म होने का समय कैलकुलेटर",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

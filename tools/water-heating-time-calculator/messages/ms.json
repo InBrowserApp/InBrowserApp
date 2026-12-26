@@ -1,0 +1,21 @@
+{
+  "volume": "Isi padu air",
+  "temperature": "Suhu air",
+  "start": "Suhu mula",
+  "target": "Suhu sasaran",
+  "power": "Kuasa input pemanas",
+  "efficiency": "Kecekapan (%)",
+  "hint": "Masukkan peratus tenaga elektrik yang memanaskan air. Gunakan 100% untuk anggaran ideal.",
+  "time": "Anggaran masa pemanasan",
+  "electricity": "Elektrik digunakan",
+  "heat": "Haba diserap air",
+  "positive": "Masukkan nilai lebih daripada sifar.",
+  "temperatureError": "Masukkan 0–100 °C atau 32–212 °F.",
+  "order": "Masukkan sasaran melebihi suhu mula.",
+  "percent": "Masukkan kecekapan melebihi 0% hingga 100%.",
+  "empty": "Isi kelima-lima nilai untuk menganggar masa.",
+  "reset": "Set semula contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

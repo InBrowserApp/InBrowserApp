@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "鱼缸换水量计算器",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "压缩包查看器",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "音频文件大小和录音时长计算器",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu、dBV 与电压转换器",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "烘焙百分比计算器",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "信用卡余额转移计算器",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "空白吉他和弦图和指板图",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "低功耗蓝牙浏览器",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "债券收益率计算器",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "书签 HTML 生成器",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "窗帘用布计算器",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "客户流失率计算器",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "客户终身价值计算器（SaaS）",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "域名提取工具",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "多普勒效应计算器",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE 计算器",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Fisher 精确检验计算器",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 转 PHP 数组转换器",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON 转 Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "贷款 APR 计算器",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "贷款比较计算器",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "音视频信息查看器",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "会议成本计算器",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "进制转换器",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "从文本中提取数字",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "管道容积计算器",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "数据透视表生成器",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "可打印月历",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "可打印量角器模板",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "可打印软尺模板",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "数字舍入计算器",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "划船机配速计算器",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "签到表生成器",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "签署 PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "按列值拆分 Excel",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "将 PDF 页面一分为二",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "辐条长度计算器",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "字号比例计算器",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "打字速度测试",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "水硬度换算器",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "水加热时间计算器",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

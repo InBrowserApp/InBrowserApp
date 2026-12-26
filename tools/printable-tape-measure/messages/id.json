@@ -1,0 +1,17 @@
+{
+  "settings": "Pengaturan pita ukur kertas",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "marks": "Skala terkecil",
+  "length": "Panjang setelah disambung",
+  "strips": "Potongan",
+  "pages": "Halaman",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "preview": "Pratinjau halaman",
+  "previous": "Halaman sebelumnya",
+  "next": "Halaman berikutnya",
+  "scale": "Cetak dengan ukuran asli (100%). Ukur garis pemeriksa pada setiap lembar sebelum menggunting. Pratinjau disesuaikan dengan layar.",
+  "join": "Gunting tiap pita mengikuti garis luar dan sisakan bagian sambungan yang diarsir. Tutupi bagian itu dengan pita berikutnya, tepatkan tepi kirinya pada garis putus-putus."
+}

@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор подмен воды в аквариуме",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Просмотр архивов",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Калькулятор размера аудиофайла и времени записи",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "Конвертер dBu, dBV и вольт",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор пекарских процентов",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор перевода задолженности по карте",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Пустые схемы аккордов и грифа гитары",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Обозреватель Bluetooth LE",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Калькулятор доходности облигаций",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Генератор HTML закладок",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Калькулятор ткани для штор",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор оттока клиентов",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор пожизненной ценности клиента (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Извлечение доменов",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Калькулятор эффекта Доплера",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Калькулятор FIRE",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Калькулятор точного критерия Фишера",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Конвертер JSON в массив PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON в Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор APR кредита",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор сравнения кредитов",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Просмотр информации о медиафайлах",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор стоимости совещания",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Конвертер Систем Счисления",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Извлечь числа из текста",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор объёма трубы",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Генератор сводных таблиц",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Месячный календарь для печати",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Транспортир для печати",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Сантиметровая лента для печати",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Калькулятор округления",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Калькулятор темпа на гребном тренажёре",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Создать лист регистрации",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Подписать PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Разделить Excel по значению столбца",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "Разделить страницы PDF пополам",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Калькулятор длины спиц",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Калькулятор типографической шкалы",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Тест скорости печати",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Конвертер жёсткости воды",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Калькулятор времени нагрева воды",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

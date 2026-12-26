@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון החלפת מים באקווריום",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "מציג ארכיונים",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "מחשבון גודל קובץ שמע וזמן הקלטה",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "ממיר dBu, dBV ווולט",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון אחוזי אופה",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון העברת יתרה בכרטיס אשראי",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "סייר Bluetooth LE",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "מחשבון תשואת אג״ח",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "מחולל HTML לסימניות",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "מחשבון בד לווילונות",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שיעור נטישת לקוחות",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון ערך חיי לקוח למנויים",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "חילוץ דומיינים",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "מחשבון אפקט דופלר",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "מחשבון FIRE",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "מחשבון המבחן המדויק של פישר",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "ממיר JSON למערך PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON ל־Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון APR להלוואה",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון השוואת הלוואות",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "מציג פרטי מדיה",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "מחשבון עלות פגישות",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "ממיר בסיסי מספרים",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "חילוץ מספרים מטקסט",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון נפח צינור",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "מחולל טבלת ציר",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "לוח שנה חודשי להדפסה",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "מד זווית להדפסה",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "סרט מדידה להדפסה",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "מחשבון עיגול",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "מחשבון קצב חתירה",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "יצירת גיליון נוכחות",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "חתימה על PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "פיצול Excel לפי ערך בעמודה",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "פיצול דפי PDF לחצאים",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "מחשבון אורך שפיצים",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "מחשבון סולם גדלי גופן",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "מבחן מהירות הקלדה",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "ממיר קשיות מים",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "מחשבון זמן חימום מים",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

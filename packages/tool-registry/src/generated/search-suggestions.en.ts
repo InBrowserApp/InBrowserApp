@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Aquarium Water Change Calculator",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Archive Viewer",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Audio File Size and Recording Time Calculator",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu, dBV and Volts Converter",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Baker’s Percentage Calculator",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Balance Transfer Calculator",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Blank Guitar Chord & Fretboard Diagrams",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE Explorer",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Bond Yield Calculator",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Bookmarks HTML Generator",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Curtain Fabric Calculator",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Customer Churn Rate Calculator",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Customer Lifetime Value Calculator (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Domain Extractor",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Doppler Effect Calculator",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE Calculator",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Fisher’s Exact Test Calculator",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON to PHP Array Converter",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON to Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Loan APR Calculator",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Loan Comparison Calculator",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Media Info Viewer",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Meeting Cost Calculator",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Number Base Converter",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Extract Numbers from Text",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Pipe Volume Calculator",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Pivot Table Generator",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Printable Monthly Calendar",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Printable Protractor",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Printable Tape Measure",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Rounding Calculator",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Rowing Pace Calculator",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Sign-In Sheet Generator",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Sign PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Split Excel by Column Value",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "Split PDF Pages in Half",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Spoke Length Calculator",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Type Scale Calculator",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Typing Speed Test",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Water Hardness Converter",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Water Heating Time Calculator",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

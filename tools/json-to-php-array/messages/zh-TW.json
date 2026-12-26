@@ -1,0 +1,20 @@
+{
+  "input": "JSON 輸入",
+  "inputHint": "貼上 JSON 物件或陣列",
+  "openFile": "開啟 JSON",
+  "example": "載入範例",
+  "clear": "清除",
+  "output": "PHP 陣列",
+  "empty": "貼上 JSON 或載入範例以預覽陣列。",
+  "copy": "複製陣列",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 .php",
+  "hint": "直接複製陣列。下載的檔案會加入 <?php 和 return 陳述式。",
+  "invalidJson": "檢查 JSON 語法和 Unicode 跳脫字元，並移除重複的鍵。",
+  "root": "最外層的值必須是 JSON 物件或陣列。",
+  "number": "數字超出 64 位元 PHP 的範圍。請將大型識別碼放在引號中，以保留所有數字。",
+  "large": "UTF-8 JSON 上限為 256 KiB、32 層和 20,000 個值。",
+  "reading": "正在讀取檔案…",
+  "fileError": "無法讀取檔案。請選擇 UTF-8 JSON 檔案。"
+}

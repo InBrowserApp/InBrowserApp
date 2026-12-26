@@ -1,0 +1,4 @@
+{
+  "name": "JSON to PHP Array Converter",
+  "description": "Convert JSON objects and lists to nested PHP arrays in your browser. Copy the array expression or download a PHP file that returns the data."
+}

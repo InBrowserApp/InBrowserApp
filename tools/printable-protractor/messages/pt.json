@@ -1,0 +1,19 @@
+{
+  "settings": "Configurações do transferidor",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "shape": "Formato",
+  "half": "Semicírculo (180°)",
+  "full": "Círculo completo (360°)",
+  "diameter": "Diâmetro",
+  "step": "Menor divisão",
+  "fill": "Colocar o máximo de cópias em uma página",
+  "count": "Cópias na página",
+  "download": "Baixar PDF",
+  "preparing": "Preparando o PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "preview": "Prévia da página",
+  "check": "Imprima em tamanho real (100%). Confira se o quadrado de controle tem 20 mm de largura e de altura. Recorte o contorno e remova as áreas delimitadas pelas linhas tracejadas.",
+  "halfGuide": "Use a escala cujo zero coincide com o primeiro lado do ângulo. A escala externa começa à esquerda e a interna começa à direita.",
+  "fullGuide": "O zero fica à direita. Leia no sentido anti-horário. No alto estão os 90°, à esquerda os 180° e embaixo os 270°."
+}

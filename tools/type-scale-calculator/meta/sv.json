@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för typografisk skala",
+  "description": "Skapa en typografisk skala utifrån en grundstorlek och en skalfaktor. Förhandsgranska texten i varje storlek, jämför px och rem och kopiera CSS-variablerna."
+}

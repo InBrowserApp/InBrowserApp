@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Akvaryum Su Değişimi Hesaplama",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Arşiv Görüntüleyici",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Ses Dosyası Boyutu ve Kayıt Süresi Hesaplama",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu, dBV ve Volt Dönüştürücü",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Fırıncı Yüzdesi Hesaplayıcı",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Bakiye Transferi Hesaplama",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Boş gitar akor ve klavye şemaları",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE Gezgini",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Tahvil Getirisi Hesaplama",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Yer İşaretleri HTML Oluşturucu",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Perdelik Kumaş Hesaplayıcı",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Müşteri Kaybı Oranı Hesaplayıcı",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Müşteri Yaşam Boyu Değeri Hesaplayıcı (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Alan Adı Çıkarıcı",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Doppler Etkisi Hesaplayıcı",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE Hesaplama",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Fisher Kesin Testi Hesaplayıcı",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON’dan PHP Dizisine Dönüştürücü",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON’dan Pydantic’e",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredi APR Hesaplayıcı",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Kredi Karşılaştırma Hesaplayıcı",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Medya Bilgisi Görüntüleyici",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Toplantı Maliyeti Hesaplama",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Sayı Tabanı Dönüştürücü",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Metinden Sayıları Ayıklama",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Boru Hacmi Hesaplayıcı",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Pivot Tablo Oluşturucu",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Yazdırılabilir Aylık Takvim",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Yazdırılabilir açıölçer (iletki)",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Yazdırılabilir mezura",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Yuvarlama Hesaplayıcı",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Kürek Temposu Hesaplama",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "İmza Listesi Oluşturucu",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDF İmzala",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel’i sütun değerine göre böl",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF Sayfalarını İkiye Bölme",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Jant teli boyu hesaplayıcı",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Tipografi Ölçeği Hesaplama",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Yazma Hızı Testi",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Su Sertliği Dönüştürücü",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Su Isıtma Süresi Hesaplayıcı",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

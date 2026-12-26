@@ -38,12 +38,16 @@ export function TextExtractor({
   extract,
   filename,
   inputLimit,
+  previewLimit,
+  defaultUnique = true,
   matchKey = (value) => value,
 }: Readonly<{
   lang: string
   messages: Messages
   extract: (input: string) => string[]
   filename: string
+  defaultUnique?: boolean
+  previewLimit?: { length: number; message: string }
   inputLimit?: { length: number; message: string; guardPaste?: boolean }
   matchKey?: (value: string) => string
 }>) {
@@ -52,7 +56,7 @@ export function TextExtractor({
   const list = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState("")
   const [pasteBlocked, setPasteBlocked] = useState(false)
-  const [unique, setUnique] = useState(true)
+  const [unique, setUnique] = useState(defaultUnique)
   const readInput = useCallback((node: HTMLTextAreaElement | null) => {
     area.current = node
     // Include text pasted before hydration.
@@ -74,6 +78,7 @@ export function TextExtractor({
       })
     : matches
   const output = items.join("\n")
+  const limited = previewLimit && items.length > previewLimit.length
   const status = matches.length
     ? m.counts
         .replace("{total}", matches.length.toLocaleString(lang))
@@ -180,6 +185,11 @@ export function TextExtractor({
           </Label>
           <span role="status" className="text-sm text-muted-foreground">
             {status}
+            {limited && (
+              <span className="block" id={id + "-preview"}>
+                {previewLimit.message}
+              </span>
+            )}
           </span>
         </div>
         <Textarea
@@ -190,7 +200,10 @@ export function TextExtractor({
           spellCheck={false}
           className={editor + " text-sm"}
           placeholder={m.empty}
-          value={output}
+          aria-describedby={limited ? id + "-preview" : undefined}
+          value={
+            limited ? items.slice(0, previewLimit.length).join("\n") : output
+          }
         />
         <div className="flex flex-wrap items-center gap-2">
           <ToolCopyButton

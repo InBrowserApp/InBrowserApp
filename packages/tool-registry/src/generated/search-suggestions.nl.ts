@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Waterverversing aquarium berekenen",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Archiefviewer",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Audiobestandsgrootte en opnametijd berekenen",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu, dBV en volt omrekenen",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Bakkerspercentage berekenen",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Saldo-overdrachtcalculator",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Lege akkoord- en halsdiagrammen voor gitaar",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE-verkenner",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Obligatierendement berekenen",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Bladwijzers HTML-generator",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Gordijnstofcalculator",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Klantverloop berekenen",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Customer lifetime value berekenen (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Domeinen extraheren",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Dopplereffect berekenen",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE-calculator",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Rekenmachine voor Fishers exacte toets",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON naar PHP-array converter",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON naar Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Leningrente met kosten berekenen",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Leningen vergelijken",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Media-informatieviewer",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Vergaderkosten berekenen",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Getallenbase Converter",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Getallen uit tekst halen",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Leidinginhoud berekenen",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Draaitabel maken",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Maandkalender om af te drukken",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Gradenboog om te printen",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Meetlint om te printen",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Afrondcalculator",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Roeitempo berekenen",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Presentielijst maken",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDF ondertekenen",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel splitsen op kolomwaarde",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF-pagina’s halveren",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Spaaklengte berekenen",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Typografische schaal berekenen",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Typsnelheidstest",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Waterhardheid omrekenen",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Opwarmtijd van water berekenen",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

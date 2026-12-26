@@ -1,0 +1,19 @@
+{
+  "settings": "Impostazioni del goniometro",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "shape": "Forma",
+  "half": "Semicerchio (180°)",
+  "full": "Cerchio intero (360°)",
+  "diameter": "Diametro",
+  "step": "Divisione minima",
+  "fill": "Inserisci il maggior numero di copie su una pagina",
+  "count": "Copie sulla pagina",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione del PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "preview": "Anteprima di pagina",
+  "check": "Stampa in dimensioni effettive (100%). Verifica che il quadrato di controllo misuri 20 mm in larghezza e in altezza. Ritaglia il contorno ed elimina le aree racchiuse dalle linee tratteggiate.",
+  "halfGuide": "Usa la scala con lo zero sul primo lato dell’angolo. La scala esterna parte da sinistra e quella interna da destra.",
+  "fullGuide": "Lo zero è a destra. Leggi in senso antiorario. In alto trovi 90°, a sinistra 180° e in basso 270°."
+}

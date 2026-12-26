@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển đổi JSON sang mảng PHP",
+  "description": "Chuyển đối tượng và danh sách JSON thành mảng PHP lồng nhau ngay trong trình duyệt. Sao chép biểu thức mảng hoặc tải tệp PHP trả về dữ liệu."
+}

@@ -1,0 +1,19 @@
+{
+  "monthly": "Monthly revenue per customer",
+  "churn": "Monthly customer churn (%)",
+  "margin": "Gross margin (%)",
+  "cac": "Customer acquisition cost (optional)",
+  "hint": "Use the same currency for revenue and acquisition cost.",
+  "ltv": "Lifetime gross profit (LTV)",
+  "months": "Expected paid months",
+  "revenue": "Lifetime revenue",
+  "ratio": "LTV/CAC ratio",
+  "positive": "Enter an amount greater than zero.",
+  "churnError": "Enter a rate above 0% and up to 100%. Zero churn gives no finite lifetime.",
+  "marginError": "Enter a percentage from 0 to 100.",
+  "reset": "Reset example",
+  "missing": "Enter monthly revenue, churn and gross margin to estimate lifetime value.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

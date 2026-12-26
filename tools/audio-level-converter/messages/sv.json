@@ -1,0 +1,13 @@
+{
+  "edit": "Ändra ett värde för att omvandla de andra.",
+  "rms": "RMS-spänning",
+  "peak": "Toppspänning",
+  "pp": "Topp-till-topp-spänning",
+  "note": "Toppvärdena förutsätter en sinusvåg centrerad kring noll.",
+  "voltageError": "Ange en spänning större än noll.",
+  "levelError": "Ange en giltig nivå i decibel.",
+  "clear": "Rensa",
+  "copy": "Kopiera värden",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

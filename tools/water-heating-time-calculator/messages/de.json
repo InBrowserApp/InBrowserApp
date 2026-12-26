@@ -1,0 +1,21 @@
+{
+  "volume": "Wasservolumen",
+  "temperature": "Wassertemperatur",
+  "start": "Starttemperatur",
+  "target": "Zieltemperatur",
+  "power": "Elektrische Aufnahmeleistung",
+  "efficiency": "Wirkungsgrad (%)",
+  "hint": "Gib den Anteil der elektrischen Energie ein, der das Wasser erwärmt. Für eine ideale Schätzung 100 % verwenden.",
+  "time": "Geschätzte Aufheizzeit",
+  "electricity": "Stromverbrauch",
+  "heat": "Vom Wasser aufgenommene Wärme",
+  "positive": "Gib einen Wert größer als null ein.",
+  "temperatureError": "Gib 0–100 °C oder 32–212 °F ein.",
+  "order": "Gib eine Zieltemperatur über der Starttemperatur ein.",
+  "percent": "Gib einen Wirkungsgrad über 0 % bis 100 % ein.",
+  "empty": "Fülle alle fünf Werte für die Schätzung aus.",
+  "reset": "Beispiel zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

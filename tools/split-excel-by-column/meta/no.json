@@ -1,0 +1,4 @@
+{
+  "name": "Del Excel etter kolonneverdi",
+  "description": "Del ett Excel-ark i separate XLSX-filer etter region, kunde eller en annen kolonneverdi. Kontroller antall rader og last ned gruppene som en ZIP-fil."
+}

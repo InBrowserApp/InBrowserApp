@@ -1,0 +1,22 @@
+{
+  "input": "网址或表格数据",
+  "open": "打开文件",
+  "example": "试用示例",
+  "clear": "清除",
+  "hint": "每行输入一个网址，或粘贴包含 URL 列的表格。Title 和 Folder 可选。",
+  "preview": "书签预览",
+  "empty": "书签和文件夹将显示在这里。",
+  "accepted": "书签",
+  "skipped": "已跳过",
+  "invalid": "请检查这些记录是否缺少网址、网址无效、列数过多或文件夹路径超过 20 层。",
+  "format": "请使用完整的 HTTP 或 HTTPS 网址列表，或检查表头和引号。请包含 URL 列。",
+  "large": "最多支持 1 MiB 和 10,000 条记录。",
+  "reading": "正在读取文件…",
+  "failed": "无法读取文件。请选择 UTF-8 编码的 TXT、CSV 或 TSV 文件。",
+  "download": "下载 bookmarks.html",
+  "more": "显示前 50 个书签。文件包含所有有效条目。",
+  "privacy": "链接保留在您的设备上，生成器不会访问它们。",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "返回编辑器"
+}

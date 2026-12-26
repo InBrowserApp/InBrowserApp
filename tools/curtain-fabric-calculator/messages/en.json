@@ -1,0 +1,22 @@
+{
+  "measurements": "Measurements",
+  "unit": "Length unit",
+  "track": "Track or rod width",
+  "drop": "Finished length",
+  "width": "Usable fabric width",
+  "fullness": "Fullness",
+  "allowance": "Top and hem allowance",
+  "repeat": "Vertical pattern repeat",
+  "hint": "Use the width left after side hems and seams. Leave the repeat blank for plain fabric.",
+  "positive": "Enter a length greater than zero.",
+  "negative": "Enter zero or a positive length.",
+  "minimum": "Enter a fullness factor of at least 1.",
+  "clear": "Clear",
+  "example": "Load example",
+  "total": "Total fabric length",
+  "flat": "Flat width needed",
+  "pieces": "Full widths to cut",
+  "cut": "Cut length per width",
+  "missing": "Enter the track width, finished length, fabric width and fullness.",
+  "note": "For one track, including both curtains if hung as a pair. Allow extra for shrinkage and positioning the first motif."
+}

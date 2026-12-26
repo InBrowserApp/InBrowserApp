@@ -1,0 +1,17 @@
+{
+  "settings": "Ajustes de la cinta de papel",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "marks": "División mínima",
+  "length": "Longitud total al unir las tiras",
+  "strips": "Tiras",
+  "pages": "Páginas",
+  "download": "Descargar PDF",
+  "preparing": "Preparando el PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "preview": "Vista previa",
+  "previous": "Página anterior",
+  "next": "Página siguiente",
+  "scale": "Imprime a tamaño real (100 %). Mide la línea de control de cada hoja antes de recortar. La vista previa se ajusta a la pantalla.",
+  "join": "Recorta cada tira con su pestaña rayada. Cubre la pestaña con la tira siguiente y alinea el borde izquierdo de esa tira con la línea discontinua."
+}

@@ -1,0 +1,19 @@
+{
+  "monthly": "Maandelijkse omzet per klant",
+  "churn": "Maandelijkse klantchurn (%)",
+  "margin": "Brutomarge (%)",
+  "cac": "Klantacquisitiekosten (optioneel)",
+  "hint": "Gebruik dezelfde valuta voor omzet en acquisitiekosten.",
+  "ltv": "Brutowinst over klantduur (LTV)",
+  "months": "Verwachte betaalde maanden",
+  "revenue": "Omzet over klantduur",
+  "ratio": "LTV/CAC-verhouding",
+  "positive": "Vul een bedrag groter dan nul in.",
+  "churnError": "Vul een percentage boven 0% en maximaal 100% in. Bij nul churn is de levensduur niet eindig.",
+  "marginError": "Vul een percentage van 0 tot 100 in.",
+  "reset": "Voorbeeld herstellen",
+  "missing": "Vul maandomzet, churn en brutomarge in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

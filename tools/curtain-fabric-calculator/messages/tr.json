@@ -1,0 +1,22 @@
+{
+  "measurements": "Ölçüler",
+  "unit": "Uzunluk birimi",
+  "track": "Korniş veya çubuk genişliği",
+  "drop": "Bitmiş uzunluk",
+  "width": "Kullanılabilir kumaş eni",
+  "fullness": "Pile katsayısı",
+  "allowance": "Üst ve etek payı",
+  "repeat": "Dikey desen tekrarı",
+  "hint": "Yan kıvırmalar ve birleştirme dikişlerinden sonra kalan eni kullanın. Düz kumaşta tekrar alanını boş bırakın.",
+  "positive": "Sıfırdan büyük bir uzunluk girin.",
+  "negative": "Sıfır veya pozitif bir uzunluk girin.",
+  "minimum": "En az 1 pile katsayısı girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "total": "Toplam kumaş uzunluğu",
+  "flat": "Pile öncesi gereken en",
+  "pieces": "Kesilecek tam en sayısı",
+  "cut": "Her en için kesim uzunluğu",
+  "missing": "Korniş genişliğini, bitmiş uzunluğu, kumaş enini ve pile katsayısını girin.",
+  "note": "Tek korniş için, çift perdeyse ikisi de dahil. Çekme ve ilk motifi yerleştirme için pay bırakın."
+}

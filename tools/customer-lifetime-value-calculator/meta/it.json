@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del valore del cliente nel tempo (SaaS)",
+  "description": "Stima valore del cliente, mesi pagati e ricavi complessivi da churn mensile e margine lordo. Aggiungi il costo di acquisizione per vedere il rapporto LTV/CAC."
+}

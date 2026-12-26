@@ -1,0 +1,19 @@
+{
+  "settings": "Winkelmesser einstellen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "shape": "Form",
+  "half": "Halbkreis (180°)",
+  "full": "Vollkreis (360°)",
+  "diameter": "Durchmesser",
+  "step": "Kleinste Teilung",
+  "fill": "So viele Exemplare wie möglich auf eine Seite setzen",
+  "count": "Exemplare auf der Seite",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird erstellt…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "preview": "Seitenvorschau",
+  "check": "Drucke in Originalgröße (100 %). Prüfe, ob das Kontrollquadrat 20 mm breit und 20 mm hoch ist. Schneide den Umriss aus und entferne die gestrichelt umrandeten Flächen.",
+  "halfGuide": "Lies die Skala ab, deren Nullpunkt auf dem ersten Schenkel liegt. Die äußere Skala beginnt links, die innere rechts.",
+  "fullGuide": "Der Nullpunkt liegt rechts. Lies gegen den Uhrzeigersinn ab. Oben sind 90°, links 180° und unten 270°."
+}

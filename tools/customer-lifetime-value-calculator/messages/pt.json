@@ -1,0 +1,19 @@
+{
+  "monthly": "Receita mensal por cliente",
+  "churn": "Churn mensal de clientes (%)",
+  "margin": "Margem bruta (%)",
+  "cac": "Custo de aquisição de clientes (opcional)",
+  "hint": "Use a mesma moeda para receita e aquisição.",
+  "ltv": "Lucro bruto no tempo de vida (LTV)",
+  "months": "Meses pagos esperados",
+  "revenue": "Receita no tempo de vida",
+  "ratio": "Relação LTV/CAC",
+  "positive": "Informe um valor maior que zero.",
+  "churnError": "Informe uma taxa acima de 0% e até 100%. Churn zero não produz uma duração finita.",
+  "marginError": "Informe uma porcentagem de 0 a 100.",
+  "reset": "Restaurar exemplo",
+  "missing": "Informe receita mensal, churn e margem bruta.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

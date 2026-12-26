@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste exato de Fisher",
+  "description": "Introduza uma tabela de contingência 2×2 para calcular o teste exato de Fisher. Compare os valores p bilateral e unilaterais e obtenha a razão de chances amostral para dois grupos."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Tách số từ văn bản",
+  "description": "Tách các nhóm chữ số hoặc số thập phân có dấu thành một cột. Giữ nguyên số 0 ở đầu, xóa các mục trùng lặp rồi sao chép hoặc tải danh sách xuống."
+}

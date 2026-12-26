@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "어항 환수량 계산기",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "아카이브 뷰어",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "오디오 파일 크기 및 녹음 시간 계산기",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu, dBV 및 전압 변환기",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "베이커스 퍼센트 계산기",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "신용카드 잔액 이전 계산기",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "빈 기타 코드표와 지판 그림",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "블루투스 LE 탐색기",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "채권 수익률 계산기",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "북마크 HTML 생성기",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "커튼 원단 계산기",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "고객 이탈률 계산기",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "고객 생애 가치 계산기 (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "도메인 추출기",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "도플러 효과 계산기",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE 계산기",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "피셔의 정확 검정 계산기",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 PHP 배열로 변환",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON을 Pydantic으로 변환",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "대출 APR 계산기",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "대출 비교 계산기",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "미디어 정보 뷰어",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "회의 비용 계산기",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "진법 변환기",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "텍스트에서 숫자 추출",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "배관 용량 계산기",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "피벗 테이블 생성기",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "인쇄용 월간 달력",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "인쇄용 각도기 도안",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "인쇄용 종이 줄자 만들기",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "반올림 계산기",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "로잉머신 페이스 계산기",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "서명부 생성기",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDF에 서명",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "열 값으로 Excel 분할",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF 페이지 반으로 나누기",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "스포크 길이 계산기",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "타입 스케일 계산기",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "타자 속도 테스트",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "물 경도 변환기",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "물 가열 시간 계산기",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

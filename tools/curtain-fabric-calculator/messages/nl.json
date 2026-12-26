@@ -1,0 +1,22 @@
+{
+  "measurements": "Afmetingen",
+  "unit": "Lengte-eenheid",
+  "track": "Breedte van rail of roede",
+  "drop": "Afgewerkte lengte",
+  "width": "Bruikbare stofbreedte",
+  "fullness": "Plooifactor",
+  "allowance": "Toeslag voor bovenkant en zoom",
+  "repeat": "Verticaal patroonrapport",
+  "hint": "Gebruik de breedte na zijzomen en naden. Laat het rapport leeg voor effen stof.",
+  "positive": "Vul een lengte groter dan nul in.",
+  "negative": "Vul nul of een positieve lengte in.",
+  "minimum": "Vul een plooifactor van minimaal 1 in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "total": "Totale stoflengte",
+  "flat": "Benodigde vlakke breedte",
+  "pieces": "Hele banen om te knippen",
+  "cut": "Kniplengte per baan",
+  "missing": "Vul railbreedte, afgewerkte lengte, stofbreedte en plooifactor in.",
+  "note": "Voor één rail, inclusief beide gordijnen bij een paar. Reken extra voor krimp en plaatsing van het eerste motief."
+}

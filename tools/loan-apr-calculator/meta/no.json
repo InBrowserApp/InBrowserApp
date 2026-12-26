@@ -1,0 +1,4 @@
+{
+  "name": "Beregn lånerente med gebyrer",
+  "description": "Anslå lånets nominelle årsrente inkludert gebyrer ved start. Sammenlign oppgitt rente med effektiv årsrente, månedsbetaling, netto utbetaling og totalkostnad."
+}

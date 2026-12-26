@@ -1,0 +1,22 @@
+{
+  "measurements": "Mått",
+  "unit": "Längdenhet",
+  "track": "Skenans eller stångens bredd",
+  "drop": "Färdig längd",
+  "width": "Användbar tygbredd",
+  "fullness": "Rynkfaktor",
+  "allowance": "Tillägg för överkant och fåll",
+  "repeat": "Vertikal mönsterrapport",
+  "hint": "Använd bredden som återstår efter sidofållar och skarvsömmar. Lämna rapporten tom för enfärgat tyg.",
+  "positive": "Ange en längd större än noll.",
+  "negative": "Ange noll eller en positiv längd.",
+  "minimum": "Ange en rynkfaktor på minst 1.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "total": "Total tyglängd",
+  "flat": "Plan bredd som behövs",
+  "pieces": "Hela tygbredder att klippa",
+  "cut": "Klipplängd per bredd",
+  "missing": "Ange skenans bredd, färdig längd, tygbredd och rynkfaktor.",
+  "note": "För en skena, inklusive båda gardinerna i ett par. Lägg till för krympning och placering av första motivet."
+}

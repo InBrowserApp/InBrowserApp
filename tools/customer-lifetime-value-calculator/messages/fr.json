@@ -1,0 +1,19 @@
+{
+  "monthly": "Revenu mensuel par client",
+  "churn": "Churn client mensuel (%)",
+  "margin": "Marge brute (%)",
+  "cac": "Coût d’acquisition client (facultatif)",
+  "hint": "Utilisez la même devise pour le revenu et le coût d’acquisition.",
+  "ltv": "Marge brute sur la durée de vie (LTV)",
+  "months": "Mois payés attendus",
+  "revenue": "Revenu sur la durée de vie",
+  "ratio": "Ratio LTV/CAC",
+  "positive": "Saisissez un montant supérieur à zéro.",
+  "churnError": "Saisissez un taux supérieur à 0 % et inférieur ou égal à 100 %. Un churn nul ne donne pas de durée finie.",
+  "marginError": "Saisissez un pourcentage de 0 à 100.",
+  "reset": "Rétablir l’exemple",
+  "missing": "Saisissez le revenu mensuel, le churn et la marge brute.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

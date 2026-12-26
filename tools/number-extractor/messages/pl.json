@@ -1,0 +1,22 @@
+{
+  "format": "Format liczb",
+  "digits": "Ciągi cyfr",
+  "point": "Kropka dziesiętna",
+  "comma": "Przecinek dziesiętny",
+  "input": "Tekst źródłowy",
+  "placeholder": "Wklej kody zamówień, wyniki pomiarów lub notatki",
+  "example": "Wypróbuj przykład",
+  "sample": "Zamówienie A007, regał B12\nZmiana: -3.50 kg\nZamówienie A007",
+  "clear": "Wyczyść",
+  "unique": "Usuń duplikaty",
+  "output": "Wyodrębnione liczby",
+  "empty": "Jedna liczba w wierszu",
+  "none": "Nie znaleziono liczb.",
+  "limit": "Użyj maksymalnie 100 000 znaków naraz.",
+  "counts": "Znaleziono: {total} · Wyświetlono: {count}",
+  "copy": "Kopiuj liczby",
+  "copied": "Skopiowano",
+  "copyFailed": "Kopiowanie nie powiodło się",
+  "download": "Pobierz TXT",
+  "preview": "Widać tylko pierwsze 2000 wyników. Po skopiowaniu lub pobraniu otrzymasz pełną listę."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON til PHP-array-konverterer",
+  "description": "Konverter JSON-objekter og -lister til nøstede PHP-arrayer i nettleseren. Kopier arrayuttrykket eller last ned en PHP-fil som returnerer dataene."
+}

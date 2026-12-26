@@ -1,0 +1,20 @@
+{
+  "input": "JSON-indata",
+  "inputHint": "Klistra in ett JSON-objekt eller en array",
+  "openFile": "Öppna fil",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "output": "PHP-array",
+  "empty": "Klistra in JSON eller ladda exemplet för att förhandsgranska arrayen.",
+  "copy": "Kopiera array",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner .php",
+  "hint": "Kopiera arrayen direkt. Den nedladdade filen lägger till <?php och en return-sats.",
+  "invalidJson": "Kontrollera JSON-syntaxen och Unicode-escape-sekvenserna. Ta bort dubbla nycklar.",
+  "root": "Använd ett JSON-objekt eller en array som yttersta värde.",
+  "number": "Ett tal ligger utanför intervallet för 64-bitars PHP. Sätt stora identifierare inom citattecken för att behålla alla siffror.",
+  "large": "Använd högst 256 KiB UTF-8 JSON, 32 nivåer och 20 000 värden.",
+  "reading": "Läser fil…",
+  "fileError": "Filen kunde inte läsas. Välj en UTF-8 JSON-fil."
+}

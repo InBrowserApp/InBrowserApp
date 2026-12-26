@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "水槽の水換え量計算機",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "アーカイブビューアー",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "音声ファイルサイズ・録音時間計算機",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu・dBV・電圧変換ツール",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "ベーカーズパーセント計算機",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "クレジットカード残高移行計算機",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "ギター用の白紙コード表・指板図",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE エクスプローラー",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "債券利回り計算ツール",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "ブックマーク HTML ジェネレーター",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "カーテン生地用尺計算機",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "顧客解約率計算ツール",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "顧客生涯価値計算ツール（SaaS）",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "ドメイン抽出ツール",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "ドップラー効果計算機",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE計算機",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "フィッシャーの正確確率検定計算機",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONからPHP配列への変換",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSONからPydanticモデルを生成",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ローンAPR計算機",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "ローン比較計算機",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "音声・動画情報ビューアー",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "会議コスト計算ツール",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "基数変換ツール",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "テキストから数字を抽出",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "配管容量計算機",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "ピボットテーブル作成",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "印刷用月間カレンダー",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "印刷用分度器テンプレート",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "印刷して使えるメジャー作成ツール",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "数値の丸め計算機",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "ローイングペース計算機",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "受付名簿ジェネレーター",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDFに署名",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "列の値でExcelを分割",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDFページを半分に分割",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "スポーク長計算機",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "タイプスケール計算ツール",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "タイピング速度テスト",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "水の硬度変換",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "水の加熱時間計算ツール",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

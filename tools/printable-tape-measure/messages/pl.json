@@ -1,0 +1,17 @@
+{
+  "settings": "Ustawienia miarki",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "marks": "Najmniejsza działka",
+  "length": "Długość po połączeniu",
+  "strips": "Liczba pasków",
+  "pages": "Liczba stron",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "preview": "Podgląd strony",
+  "previous": "Poprzednia strona",
+  "next": "Następna strona",
+  "scale": "Drukuj w rozmiarze rzeczywistym (100%). Przed wycięciem zmierz odcinek kontrolny na każdym arkuszu. Podgląd jest dopasowany do ekranu.",
+  "join": "Wytnij paski po obrysie, zostawiając zakreskowane zakładki. Przykryj każdą zakładkę kolejnym paskiem, wyrównując jego lewą krawędź do linii przerywanej."
+}

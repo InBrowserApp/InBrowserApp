@@ -1,0 +1,4 @@
+{
+  "name": "Schriftgrößen-Rechner für Typografie",
+  "description": "Erstelle eine typografische Skala aus Basisgröße und Skalierungsfaktor. Sieh dir deinen Text in jeder Größe an, vergleiche px mit rem und kopiere die CSS-Variablen."
+}

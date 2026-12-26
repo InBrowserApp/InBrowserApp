@@ -1,0 +1,27 @@
+{
+  "name": "@tool/split-excel-by-column",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro"
+  },
+  "dependencies": {
+    "@tool/excel-workbook-splitter": "workspace:*",
+    "@workspace/spreadsheet-conversion": "workspace:*",
+    "xlsx": "catalog:",
+    "fflate": "catalog:",
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@testing-library/react": "catalog:",
+    "vitest": "catalog:"
+  }
+}

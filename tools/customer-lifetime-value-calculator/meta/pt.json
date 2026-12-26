@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de valor do tempo de vida do cliente (SaaS)",
+  "description": "Estime o LTV, os meses pagos e a receita por cliente a partir do churn mensal e da margem bruta. Adicione o custo de aquisição para ver a relação LTV/CAC."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "dBu, dBV ve Volt Dönüştürücü",
+  "description": "Ses hat seviyelerini dBu, dBV ve RMS volt arasında dönüştürün. Sinüs dalgası için tepe ve tepeden tepeye gerilimleri +4 dBu ve −10 dBV örnekleriyle kontrol edin."
+}

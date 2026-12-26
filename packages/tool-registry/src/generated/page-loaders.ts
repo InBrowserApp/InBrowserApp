@@ -74,6 +74,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "apng-to-gif-converter": () => import("@tool/apng-to-gif-converter/page"),
   "app-icon-generator": () => import("@tool/app-icon-generator/page"),
   "apy-calculator": () => import("@tool/apy-calculator/page"),
+  "aquarium-water-change-calculator": () =>
+    import("@tool/aquarium-water-change-calculator/page"),
   "archive-viewer": () => import("@tool/archive-viewer/page"),
   "area-calculator": () => import("@tool/area-calculator/page"),
   "argon2-hash-password": () => import("@tool/argon2-hash-password/page"),
@@ -99,6 +101,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-file-player": () => import("@tool/audio-file-player/page"),
   "audio-file-size-calculator": () =>
     import("@tool/audio-file-size-calculator/page"),
+  "audio-level-converter": () => import("@tool/audio-level-converter/page"),
   "audio-loudness-normalizer": () =>
     import("@tool/audio-loudness-normalizer/page"),
   "audio-noise-reduction": () => import("@tool/audio-noise-reduction/page"),
@@ -124,6 +127,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
+  "balance-transfer-calculator": () =>
+    import("@tool/balance-transfer-calculator/page"),
   "baluster-spacing-calculator": () =>
     import("@tool/baluster-spacing-calculator/page"),
   "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),
@@ -177,6 +182,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/blake2s-hash-text-or-file/page"),
   "blake3-hash-text-or-file": () =>
     import("@tool/blake3-hash-text-or-file/page"),
+  "blank-guitar-diagrams": () => import("@tool/blank-guitar-diagrams/page"),
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "blur-image": () => import("@tool/blur-image/page"),
   "bmi-calculator": () => import("@tool/bmi-calculator/page"),
@@ -187,6 +193,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/body-surface-area-calculator/page"),
   "bolt-circle-calculator": () => import("@tool/bolt-circle-calculator/page"),
   "bond-yield-calculator": () => import("@tool/bond-yield-calculator/page"),
+  "bookmarks-html-generator": () =>
+    import("@tool/bookmarks-html-generator/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "bowling-score-calculator": () =>
     import("@tool/bowling-score-calculator/page"),
@@ -392,8 +400,12 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cups-to-grams-converter": () => import("@tool/cups-to-grams-converter/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),
+  "curtain-fabric-calculator": () =>
+    import("@tool/curtain-fabric-calculator/page"),
   "customer-churn-rate-calculator": () =>
     import("@tool/customer-churn-rate-calculator/page"),
+  "customer-lifetime-value-calculator": () =>
+    import("@tool/customer-lifetime-value-calculator/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
   "cycling-power-zone-calculator": () =>
     import("@tool/cycling-power-zone-calculator/page"),
@@ -463,6 +475,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/docx-to-markdown-converter/page"),
   "docx-to-txt-converter": () => import("@tool/docx-to-txt-converter/page"),
   "domain-extractor": () => import("@tool/domain-extractor/page"),
+  "doppler-effect-calculator": () =>
+    import("@tool/doppler-effect-calculator/page"),
   "download-time-calculator": () =>
     import("@tool/download-time-calculator/page"),
   "drum-machine": () => import("@tool/drum-machine/page"),
@@ -569,6 +583,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
   "fire-calculator": () => import("@tool/fire-calculator/page"),
+  "fishers-exact-test-calculator": () =>
+    import("@tool/fishers-exact-test-calculator/page"),
   "fit-to-csv-converter": () => import("@tool/fit-to-csv-converter/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "fits-viewer": () => import("@tool/fits-viewer/page"),
@@ -822,6 +838,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-kotlin": () => import("@tool/json-to-kotlin/page"),
   "json-to-markdown-table-converter": () =>
     import("@tool/json-to-markdown-table-converter/page"),
+  "json-to-php-array": () => import("@tool/json-to-php-array/page"),
   "json-to-pydantic": () => import("@tool/json-to-pydantic/page"),
   "json-to-rust": () => import("@tool/json-to-rust/page"),
   "json-to-sql-insert-converter": () =>
@@ -891,6 +908,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "lithophane-maker": () => import("@tool/lithophane-maker/page"),
   "loan-amortization-calculator": () =>
     import("@tool/loan-amortization-calculator/page"),
+  "loan-apr-calculator": () => import("@tool/loan-apr-calculator/page"),
   "loan-comparison-calculator": () =>
     import("@tool/loan-comparison-calculator/page"),
   "loan-interest-rate-calculator": () =>
@@ -952,6 +970,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mdf-to-iso-converter": () => import("@tool/mdf-to-iso-converter/page"),
   "mdf-viewer": () => import("@tool/mdf-viewer/page"),
   "media-info-viewer": () => import("@tool/media-info-viewer/page"),
+  "meeting-cost-calculator": () => import("@tool/meeting-cost-calculator/page"),
   "meeting-time-planner": () => import("@tool/meeting-time-planner/page"),
   "meme-generator": () => import("@tool/meme-generator/page"),
   "merge-csv-files": () => import("@tool/merge-csv-files/page"),
@@ -1053,6 +1072,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/npm-semver-range-checker/page"),
   "npv-calculator": () => import("@tool/npv-calculator/page"),
   "number-base-converter": () => import("@tool/number-base-converter/page"),
+  "number-extractor": () => import("@tool/number-extractor/page"),
   "number-line-generator": () => import("@tool/number-line-generator/page"),
   "number-list-generator": () => import("@tool/number-list-generator/page"),
   "numbers-to-xlsx-converter": () =>
@@ -1176,6 +1196,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pie-chart-maker": () => import("@tool/pie-chart-maker/page"),
   "pipe-flow-rate-calculator": () =>
     import("@tool/pipe-flow-rate-calculator/page"),
+  "pipe-volume-calculator": () => import("@tool/pipe-volume-calculator/page"),
   "pivot-table-generator": () => import("@tool/pivot-table-generator/page"),
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "pizza-dough-calculator": () => import("@tool/pizza-dough-calculator/page"),
@@ -1227,6 +1248,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-flashcard-maker/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
+  "printable-protractor": () => import("@tool/printable-protractor/page"),
+  "printable-tape-measure": () => import("@tool/printable-tape-measure/page"),
   "printable-weekly-schedule": () =>
     import("@tool/printable-weekly-schedule/page"),
   "printable-yearly-calendar": () =>
@@ -1340,6 +1363,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rot-cipher": () => import("@tool/rot-cipher/page"),
   "rotating-shift-schedule-generator": () =>
     import("@tool/rotating-shift-schedule-generator/page"),
+  "rounding-calculator": () => import("@tool/rounding-calculator/page"),
   "rowing-pace-calculator": () => import("@tool/rowing-pace-calculator/page"),
   "rrule-tester": () => import("@tool/rrule-tester/page"),
   "rtf-to-docx-converter": () => import("@tool/rtf-to-docx-converter/page"),
@@ -1409,6 +1433,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "shopify-product-csv-validator": () =>
     import("@tool/shopify-product-csv-validator/page"),
   "shot-list-editor": () => import("@tool/shot-list-editor/page"),
+  "sign-in-sheet-generator": () => import("@tool/sign-in-sheet-generator/page"),
   "sign-pdf": () => import("@tool/sign-pdf/page"),
   "significant-figures-calculator": () =>
     import("@tool/significant-figures-calculator/page"),
@@ -1443,7 +1468,9 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "speed-of-sound-calculator": () =>
     import("@tool/speed-of-sound-calculator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
+  "split-excel-by-column": () => import("@tool/split-excel-by-column/page"),
   "split-pdf-pages-in-half": () => import("@tool/split-pdf-pages-in-half/page"),
+  "spoke-length-calculator": () => import("@tool/spoke-length-calculator/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
   "sprinkler-run-time-calculator": () =>
     import("@tool/sprinkler-run-time-calculator/page"),
@@ -1568,6 +1595,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/two-sample-t-test-calculator/page"),
   "txt-to-docx-converter": () => import("@tool/txt-to-docx-converter/page"),
   "txt-to-epub-converter": () => import("@tool/txt-to-epub-converter/page"),
+  "type-scale-calculator": () => import("@tool/type-scale-calculator/page"),
   "typing-speed-test": () => import("@tool/typing-speed-test/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),
@@ -1655,6 +1683,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/water-boiling-point-calculator/page"),
   "water-hardness-converter": () =>
     import("@tool/water-hardness-converter/page"),
+  "water-heating-time-calculator": () =>
+    import("@tool/water-heating-time-calculator/page"),
   "waterfall-chart-maker": () => import("@tool/waterfall-chart-maker/page"),
   "watts-to-amps-calculator": () =>
     import("@tool/watts-to-amps-calculator/page"),

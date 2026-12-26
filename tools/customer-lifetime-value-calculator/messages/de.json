@@ -1,0 +1,19 @@
+{
+  "monthly": "Monatlicher Umsatz pro Kunde",
+  "churn": "Monatliche Kundenabwanderung (%)",
+  "margin": "Bruttomarge (%)",
+  "cac": "Kundenakquisekosten (optional)",
+  "hint": "Verwende dieselbe Währung für Umsatz und Akquisekosten.",
+  "ltv": "Bruttogewinn über die Kundenbeziehung (LTV)",
+  "months": "Erwartete bezahlte Monate",
+  "revenue": "Umsatz über die Kundenbeziehung",
+  "ratio": "LTV/CAC-Verhältnis",
+  "positive": "Gib einen Betrag größer als null ein.",
+  "churnError": "Gib eine Rate über 0 % bis 100 % ein. Bei null Abwanderung ist die Lebensdauer nicht endlich.",
+  "marginError": "Gib einen Prozentsatz von 0 bis 100 ein.",
+  "reset": "Beispiel zurücksetzen",
+  "missing": "Gib monatlichen Umsatz, Abwanderung und Bruttomarge ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

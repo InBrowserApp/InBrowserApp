@@ -1,0 +1,13 @@
+{
+  "edit": "Modifica un valore per convertire gli altri.",
+  "rms": "Tensione RMS",
+  "peak": "Tensione di picco",
+  "pp": "Tensione picco-picco",
+  "note": "I valori di picco presumono una sinusoide centrata sullo zero.",
+  "voltageError": "Inserisci una tensione maggiore di zero.",
+  "levelError": "Inserisci un livello valido in decibel.",
+  "clear": "Cancella",
+  "copy": "Copia valori",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

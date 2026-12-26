@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Tính lượng nước cần thay cho bể cá",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Trình xem tệp nén",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Công cụ tính dung lượng tệp âm thanh và thời gian ghi âm",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "Công cụ chuyển đổi dBu, dBV và vôn",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính tỷ lệ phần trăm làm bánh",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Máy tính chuyển dư nợ thẻ tín dụng",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Công cụ khám phá Bluetooth LE",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Máy tính lợi suất trái phiếu",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Trình tạo HTML dấu trang",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Công cụ tính vải may rèm",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Công cụ tính giá trị vòng đời khách hàng (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Công cụ trích xuất tên miền",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Máy tính hiệu ứng Doppler",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Công cụ tính FIRE",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Máy tính kiểm định chính xác Fisher",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Chuyển đổi JSON sang mảng PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "Chuyển JSON thành Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính APR khoản vay",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính so sánh khoản vay",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Trình xem thông tin đa phương tiện",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Tính chi phí cuộc họp",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Chuyển Đổi Cơ Số",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Tách số từ văn bản",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Công cụ tính thể tích ống",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Tạo PivotTable",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Lịch tháng có thể in",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Mẫu thước đo góc để in",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Mẫu thước dây để in",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Máy tính làm tròn số",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Máy tính pace chèo thuyền",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Công cụ tạo bảng điểm danh",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Ký PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Tách Excel theo giá trị cột",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "Chia đôi trang PDF",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Máy tính chiều dài nan hoa",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Công cụ tính thang cỡ chữ",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Kiểm tra tốc độ gõ",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Chuyển đổi độ cứng của nước",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính thời gian đun nước",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

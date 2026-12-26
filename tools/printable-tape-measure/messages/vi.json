@@ -1,0 +1,17 @@
+{
+  "settings": "Thiết lập thước dây giấy",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "marks": "Độ chia nhỏ nhất",
+  "length": "Chiều dài sau khi ghép",
+  "strips": "Số dải",
+  "pages": "Số trang",
+  "download": "Tải PDF",
+  "preparing": "Đang tạo PDF…",
+  "failed": "Không thể tạo PDF. Hãy thử lại.",
+  "preview": "Xem trước trang",
+  "previous": "Trang trước",
+  "next": "Trang sau",
+  "scale": "In theo kích thước thực (100%). Đo đoạn kiểm tra trên từng tờ trước khi cắt. Bản xem trước được thu phóng cho vừa màn hình.",
+  "join": "Cắt theo viền ngoài từng dải, giữ lại phần nối có gạch chéo. Đặt dải tiếp theo phủ lên phần nối, căn mép trái của dải này trùng với đường nét đứt."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "URL 또는 스프레드시트 데이터",
+  "open": "파일 열기",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "hint": "한 줄에 웹 주소 하나를 입력하거나 URL 열이 있는 표를 붙여넣으세요. Title과 Folder는 선택 사항입니다.",
+  "preview": "북마크 미리보기",
+  "empty": "북마크와 폴더가 여기에 표시됩니다.",
+  "accepted": "북마크",
+  "skipped": "건너뜀",
+  "invalid": "이 레코드에 주소 누락 또는 오류, 추가 열이나 20단계를 초과하는 폴더 경로가 있는지 확인하세요.",
+  "format": "완전한 HTTP 또는 HTTPS 주소 목록을 사용하거나 표 머리글과 따옴표를 확인하세요. URL 열을 포함하세요.",
+  "large": "최대 1 MiB 및 10,000개 레코드를 사용할 수 있습니다.",
+  "reading": "파일을 읽는 중…",
+  "failed": "파일을 읽을 수 없습니다. UTF-8 TXT, CSV 또는 TSV 파일을 선택하세요.",
+  "download": "bookmarks.html 다운로드",
+  "more": "처음 50개 북마크를 표시합니다. 파일에는 유효한 모든 항목이 포함됩니다.",
+  "privacy": "링크는 기기에 남으며 생성기가 링크에 접속하지 않습니다.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "편집기로 돌아가기"
+}

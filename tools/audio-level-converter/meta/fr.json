@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur dBu, dBV et volts",
+  "description": "Convertissez les niveaux ligne entre dBu, dBV et volts efficaces. Consultez les tensions de crête et crête à crête d’une sinusoïde, avec des exemples à +4 dBu et −10 dBV."
+}

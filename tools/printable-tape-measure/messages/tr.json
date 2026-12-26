@@ -1,0 +1,17 @@
+{
+  "settings": "Mezura ayarları",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "marks": "En küçük bölme",
+  "length": "Birleşik uzunluk",
+  "strips": "Şerit sayısı",
+  "pages": "Sayfa sayısı",
+  "download": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "preview": "Sayfa önizlemesi",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "scale": "Gerçek boyutta (%100) yazdırın. Kesmeden önce her kâğıttaki kontrol çizgisini ölçün. Önizleme ekrana sığacak şekilde ölçeklenir.",
+  "join": "Şeritleri dış çizgilerinden kesin, taralı ek payını bırakın. Sonraki şeridin sol kenarını kesikli çizgiyle hizalayarak ek payının üzerini kapatın."
+}

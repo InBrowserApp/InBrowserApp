@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة تغيير مياه حوض السمك",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "عارض الأرشيفات",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "حاسبة حجم الملف الصوتي ومدة التسجيل",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "محول dBu وdBV والفولت",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة نسبة الخبّاز",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة تحويل رصيد بطاقة الائتمان",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "مخططات فارغة لكوردات الغيتار ولوحة الأصابع",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "مستكشف بلوتوث منخفض الطاقة",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "حاسبة عائد السندات",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "منشئ ملف HTML للإشارات المرجعية",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "حاسبة قماش الستائر",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة معدل فقدان العملاء",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة القيمة الدائمة للعميل للاشتراكات",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "استخراج النطاقات",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "حاسبة تأثير دوبلر",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "حاسبة FIRE للاستقلال المالي",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "حاسبة اختبار فيشر الدقيق",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "محول JSON إلى مصفوفة PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "تحويل JSON إلى Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة معدل النسبة السنوي للقرض (APR)",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة مقارنة القروض",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "عارض معلومات الوسائط",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "حاسبة تكلفة الاجتماعات",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "محول الأنظمة العددية",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "استخراج الأرقام من النص",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة حجم الأنابيب",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "مولّد الجداول المحورية",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "تقويم شهري للطباعة",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "منقلة قابلة للطباعة",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "شريط قياس قابل للطباعة",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "حاسبة التقريب",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "حاسبة وتيرة التجديف",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "منشئ ورقة الحضور",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "توقيع PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "تقسيم Excel حسب قيمة العمود",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "تقسيم صفحات PDF إلى نصفين",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "حاسبة طول أسلاك العجلة",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "حاسبة تدرّج أحجام الخط",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "اختبار سرعة الكتابة",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "محول عسر الماء",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "حاسبة وقت تسخين الماء",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

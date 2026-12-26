@@ -1,0 +1,20 @@
+{
+  "input": "JSON girdisi",
+  "inputHint": "Bir JSON nesnesi veya dizisi yapıştırın",
+  "openFile": "JSON aç",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "output": "PHP dizisi",
+  "empty": "Dizi önizlemesi için JSON yapıştırın veya örneği yükleyin.",
+  "copy": "Diziyi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": ".php indir",
+  "hint": "Diziyi doğrudan kopyalayın. İndirilen dosyaya <?php ve bir return ifadesi eklenir.",
+  "invalidJson": "JSON sözdizimini ve Unicode kaçış dizilerini kontrol edin. Yinelenen anahtarları kaldırın.",
+  "root": "En dış değer olarak bir JSON nesnesi veya dizisi kullanın.",
+  "number": "Bir sayı 64 bit PHP aralığının dışında. Tüm basamakları korumak için büyük kimlikleri tırnak içine alın.",
+  "large": "En fazla 256 KiB UTF-8 JSON, 32 seviye ve 20.000 değer kullanın.",
+  "reading": "Dosya okunuyor…",
+  "fileError": "Dosya okunamadı. UTF-8 JSON dosyası seçin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Extrair números de um texto",
+  "description": "Extraia sequências de dígitos ou números decimais com sinal em uma coluna. Mantenha os zeros à esquerda, remova duplicados e copie ou baixe a lista."
+}

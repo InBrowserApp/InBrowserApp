@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’échelle typographique",
+  "description": "Créez une échelle typographique à partir d’une taille de base et d’un ratio. Prévisualisez votre texte à chaque taille, comparez les px et les rem et copiez les variables CSS."
+}

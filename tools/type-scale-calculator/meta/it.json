@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di scala tipografica",
+  "description": "Crea una scala tipografica a partire dalla dimensione di base del testo e da un rapporto. Visualizza il testo a ogni dimensione, confronta px e rem e copia le variabili CSS."
+}

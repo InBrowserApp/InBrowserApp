@@ -1,0 +1,17 @@
+{
+  "settings": "Papieren meetlint instellen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "marks": "Kleinste schaaldeel",
+  "length": "Lengte na het plakken",
+  "strips": "Stroken",
+  "pages": "Pagina’s",
+  "download": "PDF downloaden",
+  "preparing": "PDF voorbereiden…",
+  "failed": "Kan de PDF niet maken. Probeer het opnieuw.",
+  "preview": "Paginavoorbeeld",
+  "previous": "Vorige pagina",
+  "next": "Volgende pagina",
+  "scale": "Print op ware grootte (100%). Meet vóór het knippen de controlelijn op elk vel na. Het voorbeeld is aangepast aan het scherm.",
+  "join": "Knip elke strook uit met het gearceerde lipje eraan. Bedek het lipje met de volgende strook en leg de linkerrand van die strook op de stippellijn."
+}

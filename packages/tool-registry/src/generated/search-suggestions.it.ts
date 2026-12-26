@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore per i cambi d’acqua in acquario",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Visualizzatore di archivi",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Calcolo dimensione file audio e tempo di registrazione",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "Convertitore dBu, dBV e volt",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Calcolatore percentuale del panettiere",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Calcolatore del trasferimento del saldo",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Diagrammi vuoti di accordi e tastiera per chitarra",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Esplora Bluetooth LE",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Calcolo del rendimento delle obbligazioni",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Generatore HTML di segnalibri",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Calcolatore tessuto per tende",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore del tasso di abbandono clienti",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Calcolatore del valore del cliente nel tempo (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Estrattore di domini",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Calcolatore dell’effetto Doppler",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Calcolatore FIRE",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Calcolatore del test esatto di Fisher",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Convertitore da JSON ad array PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON in Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolo del tasso annuo con spese (APR)",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Comparatore di prestiti",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Visualizzatore di informazioni audio e video",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Calcolatore del costo delle riunioni",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Convertitore di Base Numerica",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Estrarre numeri da un testo",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore volume tubo",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Generatore tabella pivot",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Calendario mensile da stampare",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Goniometro da stampare",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Metro da sarta da stampare",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Calcolatore di arrotondamento",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Calcolatore del passo al remoergometro",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Crea foglio presenze",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Firma PDF",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Dividere Excel per valore di colonna",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "Dividi pagine PDF a metà",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Calcolatore lunghezza raggi",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Calcolatore di scala tipografica",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Test di velocità di battitura",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Convertitore della durezza dell’acqua",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Calcolatore tempo di riscaldamento dell’acqua",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

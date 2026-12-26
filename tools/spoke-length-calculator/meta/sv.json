@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna ekerlängd",
+  "description": "Beräkna vänster och höger ekerlängd i millimeter utifrån fälgens ERD, navflänsarnas mått, antal ekrar och ekringsmönster."
+}

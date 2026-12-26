@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo del tasso annuo con spese (APR)",
+  "description": "Stima un tasso annuo nominale del prestito che include i costi iniziali. Confronta il tasso dichiarato con tasso annuo effettivo, rata mensile, somma netta e costo totale."
+}

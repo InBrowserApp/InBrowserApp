@@ -1,0 +1,17 @@
+{
+  "settings": "Papiermaßband einstellen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "marks": "Kleinste Teilung",
+  "length": "Gesamtlänge nach dem Kleben",
+  "strips": "Streifen",
+  "pages": "Seiten",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird erstellt…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "preview": "Seitenvorschau",
+  "previous": "Vorherige Seite",
+  "next": "Nächste Seite",
+  "scale": "Drucke in Originalgröße (100 %). Miss vor dem Ausschneiden die Kontrolllinie auf jedem Blatt nach. Die Vorschau ist an den Bildschirm angepasst.",
+  "join": "Schneide jeden Streifen samt schraffierter Lasche aus. Lege den nächsten Streifen auf die Lasche, sodass seine linke Kante auf der gestrichelten Linie liegt."
+}

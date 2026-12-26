@@ -1,0 +1,104 @@
+.signin-paper {
+  container-type: inline-size;
+  background: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.signin-page {
+  height: 141.42cqw;
+  padding: 5.5cqw;
+  overflow-wrap: anywhere;
+}
+.signin-paper[data-paper="letter"] .signin-page {
+  height: 129.4cqw;
+}
+.signin-title {
+  font-size: 3.25cqw;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.3;
+}
+.signin-title[data-long="true"] {
+  font-size: 2.5cqw;
+}
+.signin-info {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 1.9cqw;
+  margin: 2.2cqw 0;
+}
+.signin-info span {
+  display: flex;
+  align-items: end;
+  gap: 1.2cqw;
+}
+.signin-info span::after {
+  content: "";
+  width: 24cqw;
+  border-bottom: 0.14cqw solid;
+}
+.signin-page table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 1.85cqw;
+  line-height: 1.3;
+}
+.signin-page :is(th, td) {
+  border: 0.14cqw solid #555;
+  text-align: center;
+}
+.signin-page thead th {
+  padding: 1cqw 0.55cqw;
+  font-weight: bold;
+}
+.signin-page thead th:first-child {
+  width: 6cqw;
+}
+.signin-page tbody th {
+  height: 5.25cqw;
+  font-weight: normal;
+}
+.signin-paper[data-paper="letter"] tbody th {
+  height: 4.65cqw;
+}
+.signin-print {
+  display: none;
+}
+@media print {
+  @page signin-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page signin-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .signin-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .signin-print) > :not(.signin-print) {
+    display: none !important;
+  }
+  .signin-print {
+    display: block;
+    page: signin-a4;
+  }
+  .signin-print[data-paper="letter"] {
+    page: signin-letter;
+  }
+  .signin-print .signin-page {
+    height: 296mm;
+    break-inside: avoid;
+  }
+  .signin-print .signin-page + .signin-page {
+    break-before: page;
+  }
+  .signin-print[data-paper="letter"] .signin-page {
+    height: 278mm;
+  }
+}

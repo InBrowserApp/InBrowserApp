@@ -1,0 +1,4 @@
+{
+  "name": "JSON 转 PHP 数组转换器",
+  "description": "在浏览器中将 JSON 对象和列表转换为嵌套 PHP 数组。复制数组表达式或下载返回数据的 PHP 文件。"
+}

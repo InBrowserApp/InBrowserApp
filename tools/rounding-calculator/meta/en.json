@@ -1,0 +1,4 @@
+{
+  "name": "Rounding Calculator",
+  "description": "Round one number or a column to decimal places or the nearest multiple. Choose how to handle ties, round up or down, and copy the results back into a spreadsheet."
+}

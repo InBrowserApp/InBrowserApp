@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Wasserwechsel im Aquarium berechnen",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Archivbetrachter",
     slug: "archive-viewer",
@@ -361,6 +366,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Audiodateigröße und Aufnahmezeit berechnen",
     slug: "audio-file-size-calculator",
+  },
+  {
+    category: "audio",
+    name: "dBu, dBV und Volt umrechnen",
+    slug: "audio-level-converter",
   },
   {
     category: "audio",
@@ -466,6 +476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Bäckerprozent-Rechner",
     slug: "bakers-percentage-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kreditkarten-Umschuldungsrechner",
+    slug: "balance-transfer-calculator",
   },
   {
     category: "math",
@@ -668,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Leere Akkord- und Griffbrettdiagramme für Gitarre",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth-LE-Explorer",
     slug: "bluetooth-le-explorer",
@@ -711,6 +731,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Anleiherechner für die Rendite bis zur Fälligkeit",
     slug: "bond-yield-calculator",
+  },
+  {
+    category: "web",
+    name: "Lesezeichen-HTML-Generator",
+    slug: "bookmarks-html-generator",
   },
   {
     category: "geo",
@@ -1498,9 +1523,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Stoffbedarf für Vorhänge",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Churn-Rate berechnen",
     slug: "customer-churn-rate-calculator",
+  },
+  {
+    category: "finance",
+    name: "Customer-Lifetime-Value-Rechner (SaaS)",
+    slug: "customer-lifetime-value-calculator",
   },
   {
     category: "3d-cad",
@@ -1761,6 +1796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Domain-Extraktor",
     slug: "domain-extractor",
+  },
+  {
+    category: "science",
+    name: "Doppler-Effekt berechnen",
+    slug: "doppler-effect-calculator",
   },
   {
     category: "network",
@@ -2196,6 +2236,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "FIRE-Rechner",
     slug: "fire-calculator",
+  },
+  {
+    category: "math",
+    name: "Rechner für den exakten Fisher-Test",
+    slug: "fishers-exact-test-calculator",
   },
   {
     category: "spreadsheet",
@@ -3289,6 +3334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON-zu-PHP-Array-Konverter",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON zu Pydantic",
     slug: "json-to-pydantic",
   },
@@ -3549,6 +3599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kreditzins mit Gebühren (APR)",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Kreditvergleichsrechner",
     slug: "loan-comparison-calculator",
   },
@@ -3756,6 +3811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Medieninfo-Betrachter",
     slug: "media-info-viewer",
+  },
+  {
+    category: "finance",
+    name: "Meetingkosten berechnen",
+    slug: "meeting-cost-calculator",
   },
   {
     category: "time",
@@ -4156,6 +4216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Zahlenbasis-Konverter",
     slug: "number-base-converter",
+  },
+  {
+    category: "text",
+    name: "Zahlen aus Text extrahieren",
+    slug: "number-extractor",
   },
   {
     category: "math",
@@ -4683,6 +4748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Rohrvolumen berechnen",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Pivot-Tabellen-Generator",
     slug: "pivot-table-generator",
@@ -4876,6 +4946,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Monatskalender zum Ausdrucken",
     slug: "printable-monthly-calendar",
+  },
+  {
+    category: "pdf",
+    name: "Winkelmesser zum Ausdrucken",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
+    name: "Maßband zum Ausdrucken",
+    slug: "printable-tape-measure",
   },
   {
     category: "time",
@@ -5303,6 +5383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Rundungsrechner",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Pace-Rechner fürs Rudern",
     slug: "rowing-pace-calculator",
@@ -5548,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Anwesenheitsliste erstellen",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDF unterschreiben",
     slug: "sign-pdf",
@@ -5668,9 +5758,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel nach Spaltenwert aufteilen",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF-Seiten halbieren",
     slug: "split-pdf-pages-in-half",
+  },
+  {
+    category: "science",
+    name: "Speichenlänge berechnen",
+    slug: "spoke-length-calculator",
   },
   {
     category: "spreadsheet",
@@ -6178,6 +6278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Schriftgrößen-Rechner für Typografie",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Tipptest",
     slug: "typing-speed-test",
@@ -6546,6 +6651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Wasserhärte umrechnen",
     slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
+    name: "Wassererwärmungszeit berechnen",
+    slug: "water-heating-time-calculator",
   },
   {
     category: "diagram",

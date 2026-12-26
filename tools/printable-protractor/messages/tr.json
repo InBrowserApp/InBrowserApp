@@ -1,0 +1,19 @@
+{
+  "settings": "Açıölçer ayarları",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "shape": "Şekil",
+  "half": "180° yarım daire",
+  "full": "360° tam daire",
+  "diameter": "Çap",
+  "step": "En küçük bölme",
+  "fill": "Bir sayfaya olabildiğince çok kopya sığdır",
+  "count": "Sayfadaki kopya sayısı",
+  "download": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "preview": "Sayfa önizlemesi",
+  "check": "Gerçek boyutta (%100) yazdırın. Karenin eninin ve boyunun 20 mm olduğunu kontrol edin. Dış kenardan kesin ve kesikli çizgilerin içinde kalan kâğıdı çıkarın.",
+  "halfGuide": "İlk ışının üzerinde sıfırla başlayan ölçeği kullanın. Dış ölçek soldan, iç ölçek sağdan başlar.",
+  "fullGuide": "Sıfır sağdadır. Saat yönünün tersine doğru okuyun. Üstte 90°, solda 180°, altta 270° bulunur."
+}

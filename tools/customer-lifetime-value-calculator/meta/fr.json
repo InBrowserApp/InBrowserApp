@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de valeur vie client (SaaS)",
+  "description": "Estimez la valeur vie, les mois payés et le chiffre d’affaires par client à partir du churn mensuel et de la marge brute. Ajoutez le coût d’acquisition pour obtenir le ratio LTV/CAC."
+}

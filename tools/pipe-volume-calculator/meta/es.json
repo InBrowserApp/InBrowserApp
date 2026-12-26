@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de volumen de tubería",
+  "description": "Calcula cuánta agua cabe en una tubería a partir de su diámetro y longitud. Combina distintos tamaños y consulta la capacidad total en litros, metros cúbicos y galones."
+}

@@ -1,0 +1,19 @@
+{
+  "settings": "Réglages du rapporteur",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "shape": "Forme",
+  "half": "Demi-cercle (180°)",
+  "full": "Cercle entier (360°)",
+  "diameter": "Diamètre",
+  "step": "Plus petite graduation",
+  "fill": "Placer le maximum d’exemplaires sur une page",
+  "count": "Exemplaires sur la page",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "preview": "Aperçu de la page",
+  "check": "Imprimez à taille réelle (100 %). Vérifiez que le carré de contrôle mesure 20 mm de large et de haut. Découpez le contour et évidez les zones délimitées par des pointillés.",
+  "halfGuide": "Lisez la graduation dont le zéro se trouve sur le premier côté de l’angle. La graduation extérieure commence à gauche, la graduation intérieure à droite.",
+  "fullGuide": "Le zéro est à droite. Lisez dans le sens inverse des aiguilles d’une montre. Le haut correspond à 90°, la gauche à 180° et le bas à 270°."
+}

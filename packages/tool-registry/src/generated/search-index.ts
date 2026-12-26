@@ -6777,6 +6777,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "aquarium-water-change-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "aquarium water change calculator",
+      "fish tank",
+      "partial water changes",
+      "nitrate dilution",
+      "replacement water",
+      "freshwater aquarium",
+      "reef tank",
+      "gallons",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تغيير مياه حوض السمك",
+        description:
+          "احسب كمية المياه التي ستغيّرها باللتر أو الغالون. اعرف كم يتبقى من مياه الحوض الأصلية بعد تكرار التغيير وكيف قد يتغيّر تركيز النترات.",
+      },
+      de: {
+        name: "Wasserwechsel im Aquarium berechnen",
+        description:
+          "Berechne die Wechselmenge in Litern oder Gallonen. Sieh, wie viel vom ursprünglichen Wasser nach mehreren Wechseln bleibt und wie sich der Nitratwert verändert.",
+      },
+      en: {
+        name: "Aquarium Water Change Calculator",
+        description:
+          "Find how many liters or gallons to replace in a fish tank, how much original water remains after repeated changes and how nitrate levels may change.",
+      },
+      es: {
+        name: "Calculadora de cambios de agua del acuario",
+        description:
+          "Calcula cuántos litros o galones cambiar, cuánta agua original queda tras varios cambios y cómo puede variar la concentración de nitratos del acuario.",
+      },
+      fr: {
+        name: "Calculateur de changement d’eau d’aquarium",
+        description:
+          "Calculez le volume à changer en litres ou en gallons, la part d’eau initiale restante après plusieurs changements et l’évolution estimée du taux de nitrates.",
+      },
+      he: {
+        name: "מחשבון החלפת מים באקווריום",
+        description:
+          "חשבו כמה ליטרים או גלונים להחליף באקווריום. בדקו כמה מהמים המקוריים יישארו אחרי כמה החלפות ואיך ריכוז הניטראט עשוי להשתנות.",
+      },
+      hi: {
+        name: "एक्वेरियम का पानी बदलने का कैलकुलेटर",
+        description:
+          "जानें कि फ़िश टैंक में कितने लीटर या गैलन पानी बदलना है, कई बार बदलने पर कितना पुराना पानी बचेगा और नाइट्रेट का स्तर कैसे बदल सकता है।",
+      },
+      id: {
+        name: "Kalkulator Penggantian Air Akuarium",
+        description:
+          "Hitung berapa liter atau galon air akuarium yang perlu diganti, sisa air awal setelah beberapa kali penggantian, dan perkiraan perubahan kadar nitrat.",
+      },
+      it: {
+        name: "Calcolatore per i cambi d’acqua in acquario",
+        description:
+          "Calcola quanti litri o galloni cambiare, quanta acqua iniziale rimane dopo più cambi e come può variare la concentrazione di nitrati in acquario.",
+      },
+      ja: {
+        name: "水槽の水換え量計算機",
+        description:
+          "水槽の水換えに必要な水量をリットルまたはガロンで計算。水換えを繰り返した後に残る元の水量と硝酸塩濃度の変化も見積もれます。",
+      },
+      ko: {
+        name: "어항 환수량 계산기",
+        description:
+          "어항에서 한 번에 갈아 줄 물의 양을 리터나 갤런으로 계산하세요. 여러 차례 환수한 뒤 남는 기존 물의 양과 질산염 농도 변화도 예상할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penukaran Air Akuarium",
+        description:
+          "Kira jumlah air akuarium yang perlu ditukar dalam liter atau gelen, baki air asal selepas beberapa kali penukaran dan anggaran perubahan paras nitrat.",
+      },
+      nl: {
+        name: "Waterverversing aquarium berekenen",
+        description:
+          "Bereken hoeveel liter of gallon je per keer ververst, hoeveel van het oorspronkelijke water overblijft en hoe het nitraatgehalte kan veranderen.",
+      },
+      no: {
+        name: "Kalkulator for vannbytte i akvarium",
+        description:
+          "Beregn hvor mange liter eller gallon du skal skifte, hvor mye av det opprinnelige vannet som er igjen etter flere bytter og hvordan nitratnivået kan endre seg.",
+      },
+      pl: {
+        name: "Kalkulator podmian wody w akwarium",
+        description:
+          "Oblicz, ile litrów lub galonów wody podmienić w akwarium. Sprawdź, ile pierwotnej wody pozostanie po kolejnych podmianach i jak zmieni się stężenie azotanów.",
+      },
+      pt: {
+        name: "Calculadora de troca parcial de água do aquário",
+        description:
+          "Calcule quantos litros ou galões trocar, quanto da água original sobra após várias trocas e como a concentração de nitrato pode variar no aquário.",
+      },
+      ru: {
+        name: "Калькулятор подмен воды в аквариуме",
+        description:
+          "Рассчитайте объём подмены в литрах или галлонах. Узнайте, сколько исходной воды останется после нескольких подмен и как может измениться концентрация нитратов.",
+      },
+      sv: {
+        name: "Vattenbyteskalkylator för akvarium",
+        description:
+          "Beräkna hur många liter eller gallon du ska byta, hur mycket av det ursprungliga vattnet som är kvar efter flera byten och hur nitrathalten kan ändras.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณน้ำที่เปลี่ยนในตู้ปลา",
+        description:
+          "คำนวณว่าต้องเปลี่ยนน้ำในตู้ปลากี่ลิตรหรือกี่แกลลอน ดูปริมาณน้ำเดิมที่เหลือหลังเปลี่ยนหลายครั้งและประมาณการเปลี่ยนแปลงของระดับไนเตรต",
+      },
+      tr: {
+        name: "Akvaryum Su Değişimi Hesaplama",
+        description:
+          "Akvaryumda kaç litre veya galon su değiştirmeniz gerektiğini hesaplayın. Birkaç değişimden sonra ne kadar eski su kalacağını ve nitrat düzeyinin nasıl değişebileceğini görün.",
+      },
+      vi: {
+        name: "Tính lượng nước cần thay cho bể cá",
+        description:
+          "Tính số lít hoặc gallon nước cần thay, lượng nước ban đầu còn lại sau nhiều lần thay và mức thay đổi dự kiến của nồng độ nitrat trong bể cá.",
+      },
+      "zh-CN": {
+        name: "鱼缸换水量计算器",
+        description:
+          "计算鱼缸每次要换多少升或加仑的水，查看多次换水后还剩多少原缸水，并估算硝酸盐浓度的变化。",
+      },
+      "zh-TW": {
+        name: "魚缸換水量計算機",
+        description:
+          "計算魚缸每次要換幾公升或幾加侖的水，查看多次換水後還剩多少原缸水，並估算硝酸鹽濃度的變化。",
+      },
+    },
+  },
+  {
     slug: "archive-viewer",
     category: "developer",
     icon: "archive",
@@ -9387,6 +9519,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "音訊檔案大小與錄音時間計算器",
         description:
           "依取樣率、位元深度及聲道數或平均位元率，估算 WAV、MP3 檔案大小與可用空間能錄製的時間。",
+      },
+    },
+  },
+  {
+    slug: "audio-level-converter",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "audio-lines",
+    tags: [
+      "dBu to volts",
+      "dBV to volts",
+      "Vrms",
+      "Vpp",
+      "peak to peak voltage",
+      "line level",
+      "audio interface",
+      "RMS voltage",
+      "sine wave",
+    ],
+    locales: {
+      ar: {
+        name: "محول dBu وdBV والفولت",
+        description:
+          "حوّل مستويات الصوت بين dBu وdBV والفولت الفعال RMS، وافحص جهد الذروة والذروة إلى الذروة لموجة جيبية.",
+      },
+      de: {
+        name: "dBu, dBV und Volt umrechnen",
+        description:
+          "Wandle Audio-Line-Pegel zwischen dBu, dBV und Effektivspannung um. Prüfe Spitzen- und Spitze-Spitze-Spannung einer Sinuswelle mit Beispielen für +4 dBu und −10 dBV.",
+      },
+      en: {
+        name: "dBu, dBV and Volts Converter",
+        description:
+          "Convert audio line levels between dBu, dBV and RMS volts. Check peak and peak-to-peak voltages for a sine wave, with +4 dBu and −10 dBV examples.",
+      },
+      es: {
+        name: "Conversor de dBu, dBV y voltios",
+        description:
+          "Convierte niveles de línea entre dBu, dBV y voltios RMS. Consulta tensiones de pico y pico a pico para una onda senoidal, con ejemplos de +4 dBu y −10 dBV.",
+      },
+      fr: {
+        name: "Convertisseur dBu, dBV et volts",
+        description:
+          "Convertissez les niveaux ligne entre dBu, dBV et volts efficaces. Consultez les tensions de crête et crête à crête d’une sinusoïde, avec des exemples à +4 dBu et −10 dBV.",
+      },
+      he: {
+        name: "ממיר dBu, dBV ווולט",
+        description:
+          "המירו רמות קו בין dBu, ‏dBV ווולט RMS ובדקו מתח שיא ושיא לשיא לגל סינוס.",
+      },
+      hi: {
+        name: "dBu, dBV और वोल्ट कन्वर्टर",
+        description:
+          "ऑडियो लाइन स्तर dBu, dBV और RMS वोल्ट में बदलें। साइन तरंग के लिए पीक और पीक-टू-पीक वोल्टेज देखें।",
+      },
+      id: {
+        name: "Konverter dBu, dBV dan Volt",
+        description:
+          "Konversi level audio antara dBu, dBV dan volt RMS. Periksa tegangan puncak dan puncak-ke-puncak untuk gelombang sinus.",
+      },
+      it: {
+        name: "Convertitore dBu, dBV e volt",
+        description:
+          "Converti i livelli linea tra dBu, dBV e volt RMS. Verifica tensione di picco e picco-picco di una sinusoide, con esempi +4 dBu e −10 dBV.",
+      },
+      ja: {
+        name: "dBu・dBV・電圧変換ツール",
+        description:
+          "オーディオのラインレベルをdBu、dBV、実効電圧の間で変換します。正弦波のピーク電圧とピーク・ツー・ピーク電圧を確認でき、+4 dBuと−10 dBVの例も示します。",
+      },
+      ko: {
+        name: "dBu, dBV 및 전압 변환기",
+        description:
+          "오디오 라인 레벨을 dBu, dBV 및 RMS 전압 사이에서 변환합니다. 사인파의 피크 및 피크 투 피크 전압과 +4 dBu, −10 dBV 예시를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar dBu, dBV dan Volt",
+        description:
+          "Tukar aras audio antara dBu, dBV dan volt RMS. Semak voltan puncak dan puncak-ke-puncak untuk gelombang sinus.",
+      },
+      nl: {
+        name: "dBu, dBV en volt omrekenen",
+        description:
+          "Reken lijnniveaus om tussen dBu, dBV en RMS-spanning. Bekijk piek- en piek-piekspanning voor een sinus, met voorbeelden van +4 dBu en −10 dBV.",
+      },
+      no: {
+        name: "Konverter dBu, dBV og volt",
+        description:
+          "Konverter linjenivåer mellom dBu, dBV og RMS-volt. Se topp- og topp-til-topp-spenning for en sinusbølge, med eksempler på +4 dBu og −10 dBV.",
+      },
+      pl: {
+        name: "Konwerter dBu, dBV i woltów",
+        description:
+          "Przeliczaj poziomy liniowe audio między dBu, dBV i napięciem RMS. Sprawdź napięcie szczytowe i międzyszczytowe sinusoidy na przykładach +4 dBu i −10 dBV.",
+      },
+      pt: {
+        name: "Conversor de dBu, dBV e volts",
+        description:
+          "Converta níveis de linha entre dBu, dBV e volts RMS. Confira tensões de pico e pico a pico para uma senoide, com exemplos de +4 dBu e −10 dBV.",
+      },
+      ru: {
+        name: "Конвертер dBu, dBV и вольт",
+        description:
+          "Переводите уровни аудиосигнала между dBu, dBV и действующим напряжением. Проверьте пиковое и размах напряжения синусоиды на примерах +4 dBu и −10 dBV.",
+      },
+      sv: {
+        name: "Omvandlare för dBu, dBV och volt",
+        description:
+          "Omvandla linjenivåer mellan dBu, dBV och RMS-volt. Se topp- och topp-till-topp-spänning för en sinusvåg, med exempel på +4 dBu och −10 dBV.",
+      },
+      th: {
+        name: "ตัวแปลง dBu, dBV และโวลต์",
+        description:
+          "แปลงระดับสัญญาณเสียงระหว่าง dBu, dBV และโวลต์ RMS พร้อมตรวจแรงดันยอดและยอดถึงยอดสำหรับคลื่นไซน์",
+      },
+      tr: {
+        name: "dBu, dBV ve Volt Dönüştürücü",
+        description:
+          "Ses hat seviyelerini dBu, dBV ve RMS volt arasında dönüştürün. Sinüs dalgası için tepe ve tepeden tepeye gerilimleri +4 dBu ve −10 dBV örnekleriyle kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi dBu, dBV và vôn",
+        description:
+          "Chuyển mức tín hiệu âm thanh giữa dBu, dBV và vôn RMS. Kiểm tra điện áp đỉnh và đỉnh-đỉnh cho sóng sin.",
+      },
+      "zh-CN": {
+        name: "dBu、dBV 与电压转换器",
+        description:
+          "在 dBu、dBV 和均方根电压之间转换音频线路电平。查看正弦波的峰值和峰峰值电压，包含 +4 dBu 和 −10 dBV 示例。",
+      },
+      "zh-TW": {
+        name: "dBu、dBV 與電壓轉換器",
+        description:
+          "在 dBu、dBV 和均方根電壓之間轉換音訊線路電平。查看正弦波的峰值和峰對峰電壓，包含 +4 dBu 和 −10 dBV 範例。",
       },
     },
   },
@@ -12146,6 +12412,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "烘焙百分比計算機",
         description:
           "根據原料重量計算麵糰含水率和烘焙百分比，並將麵包或披薩麵糰配方按公克縮放至目標重量。",
+      },
+    },
+  },
+  {
+    slug: "balance-transfer-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "balance transfer calculator",
+      "credit card balance transfer",
+      "0% APR",
+      "introductory rate",
+      "transfer fee",
+      "interest savings",
+      "credit card payoff",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل رصيد بطاقة الائتمان",
+        description:
+          "قارن وفورات تحويل رصيد بطاقة الائتمان بعد الرسوم والفوائد، واعرف الرصيد المتبقي بعد انتهاء العرض والدفعة الشهرية اللازمة لسداده.",
+      },
+      de: {
+        name: "Kreditkarten-Umschuldungsrechner",
+        description:
+          "Vergleiche die Ersparnis bei der Übertragung eines Kreditkartensaldos nach Gebühren und Zinsen. Sieh, was nach Ablauf des Aktionszinses offen bleibt und wie viel du monatlich zur Tilgung zahlen musst.",
+      },
+      en: {
+        name: "Balance Transfer Calculator",
+        description:
+          "Compare credit card balance transfer savings after fees and interest. See what you’ll owe when the promotional rate ends and how much to pay each month to clear it.",
+      },
+      es: {
+        name: "Calculadora de transferencia de saldo",
+        description:
+          "Compara el ahorro al transferir el saldo de una tarjeta de crédito, teniendo en cuenta comisiones e intereses. Consulta cuánto deberás al terminar el tipo promocional y cuánto pagar al mes para saldar la deuda.",
+      },
+      fr: {
+        name: "Calculateur de transfert de solde",
+        description:
+          "Comparez les économies réalisées en transférant le solde d’une carte de crédit, après frais et intérêts. Découvrez le solde restant à la fin du taux promotionnel et le paiement mensuel nécessaire pour le rembourser.",
+      },
+      he: {
+        name: "מחשבון העברת יתרה בכרטיס אשראי",
+        description:
+          "השוו את החיסכון בהעברת יתרת כרטיס אשראי לאחר עמלות וריבית. בדקו מה תישארו חייבים בתום המבצע וכמה לשלם בכל חודש כדי לסלק את החוב.",
+      },
+      hi: {
+        name: "बैलेंस ट्रांसफर कैलकुलेटर",
+        description:
+          "शुल्क और ब्याज के बाद क्रेडिट कार्ड बैलेंस ट्रांसफर से बचत की तुलना करें। ऑफ़र खत्म होने पर बकाया और उसे चुकाने के लिए मासिक भुगतान जानें।",
+      },
+      id: {
+        name: "Kalkulator Transfer Saldo Kartu Kredit",
+        description:
+          "Bandingkan penghematan transfer saldo setelah biaya dan bunga, serta lihat sisa utang saat promosi berakhir dan pembayaran bulanan untuk melunasinya.",
+      },
+      it: {
+        name: "Calcolatore del trasferimento del saldo",
+        description:
+          "Confronta il risparmio del trasferimento del saldo di una carta di credito, al netto di commissioni e interessi. Scopri quanto resterà da pagare alla fine del tasso promozionale e quanto versare ogni mese per estinguere il debito.",
+      },
+      ja: {
+        name: "クレジットカード残高移行計算機",
+        description:
+          "カード残高の移行による手数料と利息を差し引いた節約額を比較し、優遇期間終了時の残高と完済に必要な月々の返済額を確認します。",
+      },
+      ko: {
+        name: "신용카드 잔액 이전 계산기",
+        description:
+          "수수료와 이자를 고려해 카드 잔액 이전 시 절약액을 비교하고, 우대 기간 종료 시 잔액과 상환에 필요한 월 납입액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pindahan Baki Kad Kredit",
+        description:
+          "Bandingkan penjimatan pindahan baki selepas fi dan faedah, lihat baki apabila tempoh promosi tamat dan bayaran bulanan untuk melunaskannya.",
+      },
+      nl: {
+        name: "Saldo-overdrachtcalculator",
+        description:
+          "Vergelijk de besparing bij het overzetten van een creditcardsaldo na kosten en rente. Bekijk wat na afloop van het actietarief openstaat en hoeveel je maandelijks moet betalen om de schuld af te lossen.",
+      },
+      no: {
+        name: "Kalkulator for saldooverføring",
+        description:
+          "Sammenlign besparelsen ved å overføre kredittkortgjeld etter gebyrer og renter. Se hvor mye som gjenstår når kampanjerenten utløper, og hvor mye du må betale hver måned for å bli gjeldfri.",
+      },
+      pl: {
+        name: "Kalkulator przeniesienia zadłużenia karty kredytowej",
+        description:
+          "Porównaj oszczędności z przeniesienia zadłużenia karty kredytowej po uwzględnieniu opłaty i odsetek. Sprawdź saldo po promocji oraz ratę potrzebną do spłaty.",
+      },
+      pt: {
+        name: "Calculadora de transferência de saldo",
+        description:
+          "Compare a poupança ao transferir o saldo de um cartão de crédito, após comissões e juros. Veja quanto ficará por pagar no fim da taxa promocional e quanto pagar por mês para liquidar a dívida.",
+      },
+      ru: {
+        name: "Калькулятор перевода задолженности по карте",
+        description:
+          "Сравните экономию при переводе задолженности по кредитной карте с учётом комиссии и процентов. Узнайте остаток после льготного периода и платёж для его погашения.",
+      },
+      sv: {
+        name: "Kalkylator för saldoöverföring",
+        description:
+          "Jämför besparingen när du överför en kreditkortsskuld efter avgifter och ränta. Se vad som återstår när kampanjräntan löper ut och hur mycket du behöver betala varje månad för att betala av skulden.",
+      },
+      th: {
+        name: "เครื่องคำนวณโอนยอดหนี้บัตรเครดิต",
+        description:
+          "เปรียบเทียบเงินที่ประหยัดได้จากการโอนยอดหนี้หลังหักค่าธรรมเนียมและดอกเบี้ย พร้อมดูยอดคงเหลือเมื่อหมดโปรโมชั่นและยอดผ่อนต่อเดือนที่ต้องชำระ",
+      },
+      tr: {
+        name: "Bakiye Transferi Hesaplama",
+        description:
+          "Kredi kartı borcunuzu transfer ettiğinizde ücret ve faizlerden sonra sağlayacağınız tasarrufu karşılaştırın. Kampanya sonunda kalan borcu ve kapatmak için gereken aylık ödemeyi görün.",
+      },
+      vi: {
+        name: "Máy tính chuyển dư nợ thẻ tín dụng",
+        description:
+          "So sánh khoản tiết kiệm khi chuyển dư nợ sau phí và lãi, xem số dư khi hết ưu đãi và số tiền cần trả mỗi tháng để hết nợ.",
+      },
+      "zh-CN": {
+        name: "信用卡余额转移计算器",
+        description:
+          "比较信用卡余额转移扣除手续费和利息后的节省金额，查看优惠期结束时的欠款及还清所需月还款额。",
+      },
+      "zh-TW": {
+        name: "信用卡餘額轉移計算機",
+        description:
+          "比較信用卡餘額轉移扣除手續費及利息後的節省金額，查看優惠期結束時的欠款及還清所需月付款額。",
       },
     },
   },
@@ -17373,6 +17770,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "blank-guitar-diagrams",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "guitar",
+    tags: [
+      "blank guitar chord chart",
+      "printable fretboard",
+      "chord boxes",
+      "guitar neck diagram",
+      "left handed guitar",
+      "fingering chart",
+    ],
+    locales: {
+      ar: {
+        name: "مخططات فارغة لكوردات الغيتار ولوحة الأصابع",
+        description:
+          "اطبع مخططات فارغة للكوردات أو لوحة أصابع الغيتار على ورق A4 أو US Letter. اختر من 4 إلى 8 أوتار ونطاق الفريتات واتجاه العزف لليمين أو اليسار، ثم نزّل ملف PDF.",
+      },
+      de: {
+        name: "Leere Akkord- und Griffbrettdiagramme für Gitarre",
+        description:
+          "Drucke leere Griffbilder oder Griffbrettdiagramme für Gitarre auf A4 oder US Letter. Wähle 4–8 Saiten, Bundbereich und Spielhand. Lade das PDF herunter.",
+      },
+      en: {
+        name: "Blank Guitar Chord & Fretboard Diagrams",
+        description:
+          "Print blank guitar chord boxes or fretboard diagrams on A4 or US Letter. Choose 4–8 strings, fret range and left- or right-handed layout, then download the PDF.",
+      },
+      es: {
+        name: "Diagramas de acordes y diapasón de guitarra en blanco",
+        description:
+          "Imprime diagramas de acordes o del diapasón en A4 o Carta. Elige de 4 a 8 cuerdas, el rango de trastes y el diseño para diestros o zurdos y descarga el PDF.",
+      },
+      fr: {
+        name: "Grilles d’accords et manches de guitare vierges",
+        description:
+          "Imprimez des grilles d’accords ou des schémas de manche vierges sur A4 ou US Letter. Choisissez 4 à 8 cordes, les cases et le sens de lecture pour droitier ou gaucher, puis téléchargez le PDF.",
+      },
+      he: {
+        name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
+        description:
+          "הדפיסו תרשימי אקורדים או צוואר גיטרה על נייר A4 או US Letter. בחרו 4–8 מיתרים, טווח שריגים ופריסה לימניים או לשמאליים והורידו קובץ PDF.",
+      },
+      hi: {
+        name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
+        description:
+          "गिटार के खाली कॉर्ड या फ़्रेटबोर्ड डायग्राम A4 या US Letter पर प्रिंट करें। 4–8 तार, फ़्रेट की रेंज और दाएँ या बाएँ हाथ का लेआउट चुनकर PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Diagram Kunci Gitar dan Fretboard Kosong",
+        description:
+          "Cetak diagram kunci gitar atau fretboard kosong di kertas A4 atau US Letter. Pilih 4–8 senar, rentang fret, dan tata letak untuk pemain kidal atau nonkidal, lalu unduh PDF.",
+      },
+      it: {
+        name: "Diagrammi vuoti di accordi e tastiera per chitarra",
+        description:
+          "Stampa griglie vuote per accordi o schemi della tastiera su A4 o US Letter. Scegli da 4 a 8 corde, i tasti e il formato per destrimani o mancini, poi scarica il PDF.",
+      },
+      ja: {
+        name: "ギター用の白紙コード表・指板図",
+        description:
+          "書き込み用のギターコード表や指板図を作成。弦の本数（4～8弦）、フレットの範囲、右利き用・左利き用を選び、A4またはレターサイズのPDFをダウンロードして印刷できます。",
+      },
+      ko: {
+        name: "빈 기타 코드표와 지판 그림",
+        description:
+          "직접 그려 넣을 기타 코드표나 지판 그림을 만들어 보세요. 줄 수(4~8줄), 프렛 범위, 왼손잡이용 또는 오른손잡이용 배치를 선택하고 A4나 미국 레터 크기의 PDF로 내려받아 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Kord dan Papan Fret Gitar Kosong",
+        description:
+          "Cetak rajah kosong untuk kord atau papan fret gitar pada kertas A4 atau US Letter. Pilih 4–8 tali, julat fret dan susun atur tangan kiri atau kanan, kemudian muat turun PDF.",
+      },
+      nl: {
+        name: "Lege akkoord- en halsdiagrammen voor gitaar",
+        description:
+          "Print lege akkoorddiagrammen of schema’s van de gitaarhals op A4 of US Letter. Kies 4 tot 8 snaren, het fretbereik en de indeling voor links- of rechtshandigen en download de PDF.",
+      },
+      no: {
+        name: "Tomme grepdiagrammer og gripebrett for gitar",
+        description:
+          "Skriv ut tomme grepdiagrammer eller gripebrett på A4 eller US Letter. Velg 4–8 strenger, båndområde og visning for høyre- eller venstrehendte, og last ned PDF-filen.",
+      },
+      pl: {
+        name: "Puste diagramy akordów i gryfu gitary",
+        description:
+          "Wydrukuj puste diagramy akordów lub gryfu gitary na A4 albo US Letter. Wybierz 4–8 strun, zakres progów i układ dla prawo- lub leworęcznych. Pobierz PDF.",
+      },
+      pt: {
+        name: "Diagramas em branco de acordes e braço do violão",
+        description:
+          "Imprima diagramas em branco para violão ou guitarra em A4 ou Carta. Escolha de 4 a 8 cordas, o intervalo de casas e a orientação para destros ou canhotos e baixe o PDF.",
+      },
+      ru: {
+        name: "Пустые схемы аккордов и грифа гитары",
+        description:
+          "Распечатайте пустые схемы аккордов или грифа на A4 или US Letter. Выберите от 4 до 8 струн, диапазон ладов и вариант для правши или левши. Скачайте PDF.",
+      },
+      sv: {
+        name: "Tomma ackorddiagram och greppbrädor för gitarr",
+        description:
+          "Skriv ut tomma ackorddiagram eller greppbrädor på A4 eller US Letter. Välj 4–8 strängar, vilka band som visas och layout för höger- eller vänsterhänta. Ladda ner som PDF.",
+      },
+      th: {
+        name: "แบบฟอร์มคอร์ดและผังคอกีตาร์เปล่า",
+        description:
+          "พิมพ์ตารางคอร์ดหรือผังคอกีตาร์เปล่าลงบนกระดาษ A4 หรือ US Letter เลือกจำนวนสาย 4–8 สาย ช่วงเฟรต และแบบสำหรับคนถนัดซ้ายหรือขวา แล้วดาวน์โหลด PDF",
+      },
+      tr: {
+        name: "Boş gitar akor ve klavye şemaları",
+        description:
+          "Boş gitar akor veya klavye şemalarını A4 ya da US Letter kâğıda yazdırın. Tel sayısını (4–8), perde aralığını ve sağ veya sol el düzenini seçip PDF'yi indirin.",
+      },
+      vi: {
+        name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
+        description:
+          "In sơ đồ hợp âm hoặc cần đàn guitar để tự điền trên giấy A4 hoặc US Letter. Chọn 4–8 dây, khoảng ngăn đàn và bố cục cho người thuận tay trái hoặc tay phải, rồi tải PDF.",
+      },
+      "zh-CN": {
+        name: "空白吉他和弦图和指板图",
+        description:
+          "制作可打印的空白吉他和弦图或指板图。选择 4–8 根弦、品位范围和左手或右手布局，下载适合 A4 或美式 Letter 纸的 PDF。",
+      },
+      "zh-TW": {
+        name: "空白吉他和弦圖與指板圖",
+        description:
+          "自訂 4–8 弦吉他的空白和弦圖或指板圖，選擇格數範圍及左手或右手版面，下載適合 A4 或美規 Letter 紙張列印的 PDF。",
+      },
+    },
+  },
+  {
     slug: "bluetooth-le-explorer",
     category: "developer",
     icon: "bluetooth",
@@ -18558,6 +19086,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "債券殖利率計算機",
         description:
           "輸入買入價格、面額、票面利率與剩餘年限，試算債券到期殖利率（YTM）、當期殖利率與每期利息，比較固定利率債券與零息債券。",
+      },
+    },
+  },
+  {
+    slug: "bookmarks-html-generator",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "bookmark",
+    tags: [
+      "bookmarks HTML generator",
+      "CSV to bookmarks",
+      "URL list to bookmarks",
+      "import favorites",
+      "Netscape bookmarks",
+      "Chrome",
+      "Firefox",
+      "Edge",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ملف HTML للإشارات المرجعية",
+        description:
+          "حوّل قائمة URL أو ملف CSV أو TSV إلى ملف HTML لاستيراد الإشارات المرجعية إلى Chrome أو Edge أو Firefox. عاين العناوين والمجلدات المتداخلة قبل التنزيل.",
+      },
+      de: {
+        name: "Lesezeichen-HTML-Generator",
+        description:
+          "Eine URL-Liste, CSV- oder TSV-Datei in eine HTML-Datei zum Importieren von Lesezeichen in Chrome, Edge oder Firefox umwandeln. Titel und verschachtelte Ordner vor dem Download prüfen.",
+      },
+      en: {
+        name: "Bookmarks HTML Generator",
+        description:
+          "Convert a URL list, CSV or TSV into an HTML file for importing bookmarks into Chrome, Edge or Firefox. Preview titles and nested folders before downloading.",
+      },
+      es: {
+        name: "Generador HTML de marcadores",
+        description:
+          "Convierte una lista de URL, un CSV o un TSV en un archivo HTML para importar marcadores en Chrome, Edge o Firefox. Revisa títulos y carpetas anidadas antes de descargar.",
+      },
+      fr: {
+        name: "Générateur HTML de favoris",
+        description:
+          "Convertissez une liste d’URL, un fichier CSV ou TSV en fichier HTML pour importer des favoris dans Chrome, Edge ou Firefox. Vérifiez les titres et les dossiers imbriqués avant le téléchargement.",
+      },
+      he: {
+        name: "מחולל HTML לסימניות",
+        description:
+          "המרת רשימת כתובות URL או קובץ CSV או TSV לקובץ HTML לייבוא סימניות ל-Chrome, ל-Edge או ל-Firefox. אפשר לבדוק כותרות ותיקיות מקוננות לפני ההורדה.",
+      },
+      hi: {
+        name: "बुकमार्क HTML जनरेटर",
+        description:
+          "URL सूची, CSV या TSV को Chrome, Edge या Firefox में बुकमार्क आयात करने के लिए HTML फ़ाइल में बदलें। डाउनलोड से पहले शीर्षक और नेस्ट किए हुए फ़ोल्डर देखें।",
+      },
+      id: {
+        name: "Generator HTML Bookmark",
+        description:
+          "Ubah daftar URL, CSV, atau TSV menjadi file HTML untuk mengimpor bookmark ke Chrome, Edge, atau Firefox. Pratinjau judul dan folder bertingkat sebelum mengunduh.",
+      },
+      it: {
+        name: "Generatore HTML di segnalibri",
+        description:
+          "Converti un elenco di URL, un CSV o un TSV in un file HTML per importare segnalibri in Chrome, Edge o Firefox. Controlla titoli e cartelle annidate prima del download.",
+      },
+      ja: {
+        name: "ブックマーク HTML ジェネレーター",
+        description:
+          "URL リスト、CSV、TSV を Chrome、Edge、Firefox にブックマークをインポートするための HTML ファイルに変換します。ダウンロード前にタイトルと階層フォルダーを確認できます。",
+      },
+      ko: {
+        name: "북마크 HTML 생성기",
+        description:
+          "URL 목록, CSV 또는 TSV를 Chrome, Edge 또는 Firefox로 북마크를 가져올 수 있는 HTML 파일로 변환합니다. 다운로드 전에 제목과 중첩 폴더를 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penjana HTML Penanda Halaman",
+        description:
+          "Tukar senarai URL, CSV atau TSV kepada fail HTML untuk mengimport penanda halaman ke Chrome, Edge atau Firefox. Pratonton tajuk dan folder bersarang sebelum memuat turun.",
+      },
+      nl: {
+        name: "Bladwijzers HTML-generator",
+        description:
+          "Zet een URL-lijst, CSV of TSV om naar een HTML-bestand om bladwijzers in Chrome, Edge of Firefox te importeren. Bekijk titels en geneste mappen vóór het downloaden.",
+      },
+      no: {
+        name: "HTML-generator for bokmerker",
+        description:
+          "Gjør en URL-liste, CSV- eller TSV-fil om til en HTML-fil for import av bokmerker i Chrome, Edge eller Firefox. Se gjennom titler og undermapper før nedlasting.",
+      },
+      pl: {
+        name: "Generator zakładek HTML",
+        description:
+          "Zamień listę URL, plik CSV lub TSV na plik HTML do importu zakładek w Chrome, Edge lub Firefox. Przed pobraniem sprawdź tytuły i zagnieżdżone foldery.",
+      },
+      pt: {
+        name: "Gerador de HTML de favoritos",
+        description:
+          "Converta uma lista de URLs, CSV ou TSV em um arquivo HTML para importar favoritos no Chrome, Edge ou Firefox. Confira títulos e pastas aninhadas antes de baixar.",
+      },
+      ru: {
+        name: "Генератор HTML закладок",
+        description:
+          "Преобразуйте список URL, CSV или TSV в HTML-файл для импорта закладок в Chrome, Edge или Firefox. Перед скачиванием проверьте названия и вложенные папки.",
+      },
+      sv: {
+        name: "HTML-generator för bokmärken",
+        description:
+          "Konvertera en URL-lista, CSV eller TSV till en HTML-fil för att importera bokmärken i Chrome, Edge eller Firefox. Granska titlar och undermappar före nedladdning.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง HTML บุ๊กมาร์ก",
+        description:
+          "แปลงรายการ URL, CSV หรือ TSV เป็นไฟล์ HTML เพื่อนำเข้าบุ๊กมาร์กใน Chrome, Edge หรือ Firefox ดูตัวอย่างชื่อและโฟลเดอร์ซ้อนก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "Yer İşaretleri HTML Oluşturucu",
+        description:
+          "URL listesini, CSV veya TSV dosyasını Chrome, Edge ya da Firefox’a yer işareti aktarmak için HTML dosyasına dönüştürün. İndirmeden önce başlıkları ve iç içe klasörleri inceleyin.",
+      },
+      vi: {
+        name: "Trình tạo HTML dấu trang",
+        description:
+          "Chuyển danh sách URL, CSV hoặc TSV thành tệp HTML để nhập dấu trang vào Chrome, Edge hoặc Firefox. Xem trước tiêu đề và thư mục lồng nhau trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "书签 HTML 生成器",
+        description:
+          "将网址列表、CSV 或 TSV 转换为 HTML 文件，以便导入 Chrome、Edge 或 Firefox。下载前可预览标题和嵌套文件夹。",
+      },
+      "zh-TW": {
+        name: "書籤 HTML 產生器",
+        description:
+          "將網址清單、CSV 或 TSV 轉換為 HTML 檔案，匯入 Chrome、Edge 或 Firefox。下載前可預覽標題與巢狀資料夾。",
       },
     },
   },
@@ -39023,6 +39685,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "curtain-fabric-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "curtain fabric calculator",
+      "curtain yardage",
+      "drapery",
+      "curtain fullness",
+      "fabric width",
+      "pattern repeat",
+      "curtain panels",
+      "sewing",
+      "curtain drop",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قماش الستائر",
+        description:
+          "قدّر كمية قماش الستائر بالأمتار والياردات حسب عرض المسار ومعامل الكشكشة والطول النهائي، مع مراعاة تطابق النقش.",
+      },
+      de: {
+        name: "Stoffbedarf für Vorhänge",
+        description:
+          "Berechne den Stoffbedarf in Metern und Yards aus Schienenbreite, Faltenfaktor und fertiger Länge. Erhalte die Anzahl der Bahnen und die Zuschnittlänge mit Musterrapport.",
+      },
+      en: {
+        name: "Curtain Fabric Calculator",
+        description:
+          "Estimate curtain fabric in meters and yards. Enter track width, fullness and finished length to find the number of fabric widths and cut length with pattern matching.",
+      },
+      es: {
+        name: "Calculadora de tela para cortinas",
+        description:
+          "Calcula la tela para cortinas en metros y yardas. Introduce ancho del riel, frunce y largo terminado para obtener anchos de tela y largo de corte con ajuste del estampado.",
+      },
+      fr: {
+        name: "Calcul du métrage de tissu pour rideaux",
+        description:
+          "Estimez le tissu nécessaire en mètres et en yards selon la largeur de tringle, l’ampleur et la hauteur finie. Calculez le nombre de lés et leur longueur avec raccord.",
+      },
+      he: {
+        name: "מחשבון בד לווילונות",
+        description:
+          "הערכת כמות בד לווילונות במטרים וביארדים לפי רוחב המסילה, מקדם הכיווץ והאורך הסופי, כולל התאמת דוגמה.",
+      },
+      hi: {
+        name: "परदे के कपड़े का कैलकुलेटर",
+        description:
+          "ट्रैक की चौड़ाई, चुन्नट और तैयार लंबाई से मीटर और यार्ड में परदे के कपड़े का अनुमान लगाएं, जिसमें पैटर्न मिलान भी शामिल है।",
+      },
+      id: {
+        name: "Kalkulator Kain Gorden",
+        description:
+          "Perkirakan kebutuhan kain gorden dari lebar rel, faktor kerut, dan panjang jadi, termasuk penyesuaian motif.",
+      },
+      it: {
+        name: "Calcolatore tessuto per tende",
+        description:
+          "Stima il tessuto per tende in metri e iarde. Inserisci larghezza del binario, arricciatura e lunghezza finita per trovare numero di teli e lunghezza di taglio con abbinamento del motivo.",
+      },
+      ja: {
+        name: "カーテン生地用尺計算機",
+        description:
+          "レール幅、仕上がり丈、ひだ倍率から必要な生地幅数と用尺を計算。柄合わせにも対応します。",
+      },
+      ko: {
+        name: "커튼 원단 계산기",
+        description:
+          "레일 너비, 주름 배수와 완성 길이로 필요한 원단 폭 수와 재단 길이를 계산하고 무늬 반복을 반영하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kain Langsir",
+        description:
+          "Anggarkan kain langsir daripada lebar rel, faktor kedut dan panjang siap, termasuk padanan corak.",
+      },
+      nl: {
+        name: "Gordijnstofcalculator",
+        description:
+          "Schat gordijnstof in meters en yards. Vul railbreedte, plooifactor en afgewerkte lengte in voor het aantal banen en de kniplengte met patroonafstemming.",
+      },
+      no: {
+        name: "Kalkulator for gardinstoff",
+        description:
+          "Beregn gardinstoff i meter og yard. Oppgi skinnebredde, rynkefaktor og ferdig lengde for å finne antall stoffbredder og klippelengde med mønstertilpasning.",
+      },
+      pl: {
+        name: "Kalkulator tkaniny na zasłony",
+        description:
+          "Oszacuj ilość tkaniny na zasłony w metrach i jardach na podstawie szerokości karnisza, marszczenia i długości gotowej zasłony, z uwzględnieniem wzoru.",
+      },
+      pt: {
+        name: "Calculadora de tecido para cortinas",
+        description:
+          "Estime o tecido para cortinas em metros e jardas. Informe largura do trilho, franzimento e comprimento final para calcular as larguras e o corte com alinhamento da estampa.",
+      },
+      ru: {
+        name: "Калькулятор ткани для штор",
+        description:
+          "Рассчитайте расход ткани для штор в метрах и ярдах по ширине карниза, коэффициенту сборки и готовой длине с учётом раппорта.",
+      },
+      sv: {
+        name: "Kalkylator för gardintyg",
+        description:
+          "Uppskatta gardintyg i meter och yard. Ange skenans bredd, rynkfaktor och färdig längd för att beräkna tygbredder och klipplängd med mönsterpassning.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าม่าน",
+        description:
+          "ประมาณปริมาณผ้าม่านจากความกว้างราง อัตราทบ และความยาวสำเร็จ พร้อมเผื่อการต่อรอบลาย",
+      },
+      tr: {
+        name: "Perdelik Kumaş Hesaplayıcı",
+        description:
+          "Korniş genişliği, pile ve bitmiş uzunluktan metre ve yarda cinsinden perde kumaşını desen eşleştirmesiyle hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vải may rèm",
+        description:
+          "Ước tính lượng vải may rèm từ chiều rộng thanh treo, độ nhún và chiều dài hoàn thiện, có tính khớp họa tiết.",
+      },
+      "zh-CN": {
+        name: "窗帘用布计算器",
+        description:
+          "根据轨道宽度、褶皱倍数、窗帘成品高度和可用布幅，计算所需布幅数、每幅裁剪长度和总用布量。支持直对花，结果同时显示米数和码数。",
+      },
+      "zh-TW": {
+        name: "窗簾布料用量計算機",
+        description:
+          "依軌道寬度、皺褶倍率及完成長度，估算所需布幅數與裁剪長度，並考慮花紋對位。",
+      },
+    },
+  },
+  {
     slug: "customer-churn-rate-calculator",
     category: "finance",
     icon: "users-round",
@@ -39150,6 +39945,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "客戶流失率計算器",
         description:
           "根據流失人數或期末人數計算客戶流失率與留存率。即使客戶總數成長，也能查看原有客戶的留存情況。",
+      },
+    },
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "customer lifetime value",
+      "CLV",
+      "LTV to CAC ratio",
+      "SaaS",
+      "subscription revenue",
+      "gross profit",
+      "monthly churn",
+      "ARPA",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القيمة الدائمة للعميل للاشتراكات",
+        description:
+          "قدّر القيمة الدائمة للعميل والأشهر المدفوعة والإيرادات من معدل تسرب العملاء الشهري وهامش الربح الإجمالي، وأضف تكلفة الاكتساب لمقارنة LTV/CAC.",
+      },
+      de: {
+        name: "Customer-Lifetime-Value-Rechner (SaaS)",
+        description:
+          "Schätze Kundenwert, bezahlte Monate und Lebenszeitumsatz aus monatlicher Abwanderung und Bruttomarge. Ergänze Akquisekosten für das LTV/CAC-Verhältnis.",
+      },
+      en: {
+        name: "Customer Lifetime Value Calculator (SaaS)",
+        description:
+          "Estimate customer lifetime value (LTV), paid months and lifetime revenue from monthly churn and gross margin. Add acquisition cost to see your LTV/CAC ratio.",
+      },
+      es: {
+        name: "Calculadora de valor de vida del cliente (SaaS)",
+        description:
+          "Estima el valor de vida, los meses pagados y los ingresos por cliente a partir de la cancelación mensual y el margen bruto. Añade el coste de adquisición para ver LTV/CAC.",
+      },
+      fr: {
+        name: "Calculateur de valeur vie client (SaaS)",
+        description:
+          "Estimez la valeur vie, les mois payés et le chiffre d’affaires par client à partir du churn mensuel et de la marge brute. Ajoutez le coût d’acquisition pour obtenir le ratio LTV/CAC.",
+      },
+      he: {
+        name: "מחשבון ערך חיי לקוח למנויים",
+        description:
+          "העריכו ערך חיי לקוח, חודשי תשלום והכנסה לפי נטישה חודשית ושיעור רווח גולמי. הוסיפו עלות רכישה להשוואת LTV/CAC.",
+      },
+      hi: {
+        name: "ग्राहक जीवनकाल मूल्य कैलकुलेटर (SaaS)",
+        description:
+          "मासिक ग्राहक छोड़ने की दर और सकल मार्जिन से ग्राहक जीवनकाल मूल्य, भुगतान वाले महीने और आय का अनुमान लगाएँ। CAC जोड़कर LTV/CAC देखें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Umur Pelanggan (SaaS)",
+        description:
+          "Perkirakan nilai umur pelanggan, bulan berbayar, dan pendapatan dari churn bulanan dan margin kotor. Tambahkan biaya akuisisi untuk rasio LTV/CAC.",
+      },
+      it: {
+        name: "Calcolatore del valore del cliente nel tempo (SaaS)",
+        description:
+          "Stima valore del cliente, mesi pagati e ricavi complessivi da churn mensile e margine lordo. Aggiungi il costo di acquisizione per vedere il rapporto LTV/CAC.",
+      },
+      ja: {
+        name: "顧客生涯価値計算ツール（SaaS）",
+        description:
+          "月次解約率と粗利益率から顧客生涯価値（LTV）、有料継続月数、生涯売上を推定します。顧客獲得コストを加えるとLTV/CAC比も確認できます。",
+      },
+      ko: {
+        name: "고객 생애 가치 계산기 (SaaS)",
+        description:
+          "월 고객 이탈률과 매출총이익률로 고객 생애 가치(LTV), 유료 개월 수와 생애 매출을 추정합니다. 고객 획득 비용을 추가해 LTV/CAC 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Sepanjang Hayat Pelanggan (SaaS)",
+        description:
+          "Anggarkan nilai pelanggan, bulan berbayar dan hasil sepanjang hayat daripada kadar pelanggan keluar bulanan dan margin kasar. Tambah kos pemerolehan untuk nisbah LTV/CAC.",
+      },
+      nl: {
+        name: "Customer lifetime value berekenen (SaaS)",
+        description:
+          "Schat klantwaarde, betaalde maanden en omzet over de klantrelatie uit maandelijkse churn en brutomarge. Voeg acquisitiekosten toe voor de LTV/CAC-verhouding.",
+      },
+      no: {
+        name: "Kundens livstidsverdi-kalkulator (SaaS)",
+        description:
+          "Beregn anslått kundeverdi, betalte måneder og inntekt over kundeforholdet fra månedlig kundefrafall og bruttomargin. Legg til anskaffelseskostnad for LTV/CAC.",
+      },
+      pl: {
+        name: "Kalkulator wartości życiowej klienta (SaaS)",
+        description:
+          "Oszacuj wartość życiową klienta (LTV), liczbę płatnych miesięcy i przychód na podstawie miesięcznego churnu i marży brutto. Dodaj koszt pozyskania, aby zobaczyć wskaźnik LTV/CAC.",
+      },
+      pt: {
+        name: "Calculadora de valor do tempo de vida do cliente (SaaS)",
+        description:
+          "Estime o LTV, os meses pagos e a receita por cliente a partir do churn mensal e da margem bruta. Adicione o custo de aquisição para ver a relação LTV/CAC.",
+      },
+      ru: {
+        name: "Калькулятор пожизненной ценности клиента (SaaS)",
+        description:
+          "Оцените пожизненную ценность клиента (LTV), месяцы оплаты и выручку по месячному оттоку и валовой марже. Добавьте стоимость привлечения, чтобы узнать отношение LTV/CAC.",
+      },
+      sv: {
+        name: "Kundlivstidsvärde-kalkylator (SaaS)",
+        description:
+          "Uppskatta kundens livstidsvärde, betalda månader och livstidsintäkt från månatligt kundbortfall och bruttomarginal. Lägg till anskaffningskostnad för LTV/CAC.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่าตลอดอายุลูกค้า (SaaS)",
+        description:
+          "ประมาณมูลค่าตลอดอายุลูกค้า จำนวนเดือนที่ชำระ และรายได้จากอัตราลูกค้ายกเลิกรายเดือนและอัตรากำไรขั้นต้น เพิ่มต้นทุนหาลูกค้าเพื่อดู LTV/CAC",
+      },
+      tr: {
+        name: "Müşteri Yaşam Boyu Değeri Hesaplayıcı (SaaS)",
+        description:
+          "Aylık müşteri kaybı ve brüt kâr marjından müşteri yaşam boyu değerini (LTV), ücretli ayları ve yaşam boyu geliri tahmin edin. LTV/CAC oranını görmek için müşteri edinme maliyetini ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính giá trị vòng đời khách hàng (SaaS)",
+        description:
+          "Ước tính giá trị vòng đời, số tháng trả phí và doanh thu từ tỷ lệ rời bỏ hằng tháng và biên lợi nhuận gộp. Thêm chi phí thu hút để xem LTV/CAC.",
+      },
+      "zh-CN": {
+        name: "客户终身价值计算器（SaaS）",
+        description:
+          "根据月客户流失率和毛利率估算客户终身价值（LTV）、付费月数及终身收入。添加获客成本可查看 LTV/CAC 比率。",
+      },
+      "zh-TW": {
+        name: "客戶終身價值計算機（SaaS）",
+        description:
+          "根據每月客戶流失率和毛利率估算客戶終身價值（LTV）、付費月數及終身收入。加入獲客成本可查看 LTV/CAC 比率。",
       },
     },
   },
@@ -45935,6 +46862,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "網域擷取工具",
         description:
           "從 URL 清單擷取網域，支援 co.uk 等後綴。可保留子網域、移除重複項，並複製或下載清單，無須開啟連結。",
+      },
+    },
+  },
+  {
+    slug: "doppler-effect-calculator",
+    category: "science",
+    secondaryCategories: ["audio"],
+    icon: "audio-lines",
+    tags: [
+      "Doppler effect",
+      "Doppler shift",
+      "sound waves",
+      "observed frequency",
+      "apparent frequency",
+      "moving source",
+      "moving observer",
+      "acoustics",
+      "siren",
+      "frequency shift",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تأثير دوبلر",
+        description:
+          "احسب التردد الذي يسمعه المستمع وانزياح دوبلر بالهرتز والنسبة المئوية، مع ضبط سرعة المصدر والمستمع واتجاههما.",
+      },
+      de: {
+        name: "Doppler-Effekt berechnen",
+        description:
+          "Berechne die gehörte Frequenz und die Doppler-Verschiebung in Hz und Prozent. Stelle Geschwindigkeit und Richtung von Schallquelle und hörender Person unabhängig ein.",
+      },
+      en: {
+        name: "Doppler Effect Calculator",
+        description:
+          "Calculate the frequency a listener hears and the Doppler shift in Hz and percent. Set the speed and direction of the sound source and listener independently.",
+      },
+      es: {
+        name: "Calculadora del efecto Doppler",
+        description:
+          "Calcula la frecuencia que oye un oyente y el desplazamiento Doppler en Hz y porcentaje. Ajusta por separado la velocidad y dirección de la fuente sonora y del oyente.",
+      },
+      fr: {
+        name: "Calculateur de l’effet Doppler",
+        description:
+          "Calculez la fréquence entendue et le décalage Doppler en Hz et en pourcentage. Réglez séparément la vitesse et la direction de la source sonore et de l’observateur.",
+      },
+      he: {
+        name: "מחשבון אפקט דופלר",
+        description:
+          "חשבו את התדר שהמאזין שומע ואת הסטת דופלר בהרץ ובאחוזים, לפי מהירות וכיוון המקור והמאזין.",
+      },
+      hi: {
+        name: "डॉप्लर प्रभाव कैलकुलेटर",
+        description:
+          "ध्वनि स्रोत और श्रोता की चाल व दिशा से सुनी गई आवृत्ति और डॉप्लर विस्थापन Hz तथा प्रतिशत में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Efek Doppler",
+        description:
+          "Hitung frekuensi yang didengar dan pergeseran Doppler dalam Hz dan persen dari kecepatan serta arah sumber dan pendengar.",
+      },
+      it: {
+        name: "Calcolatore dell’effetto Doppler",
+        description:
+          "Calcola la frequenza udita e lo spostamento Doppler in Hz e percentuale. Imposta separatamente velocità e direzione della sorgente sonora e dell’ascoltatore.",
+      },
+      ja: {
+        name: "ドップラー効果計算機",
+        description:
+          "聞こえる周波数とドップラーシフトを Hz とパーセントで計算します。音源と観測者の速度と方向を個別に設定できます。",
+      },
+      ko: {
+        name: "도플러 효과 계산기",
+        description:
+          "청자가 듣는 주파수와 도플러 주파수 변화를 Hz와 백분율로 계산합니다. 음원과 청자의 속도와 방향을 각각 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kesan Doppler",
+        description:
+          "Kira frekuensi didengar dan anjakan Doppler dalam Hz dan peratus daripada kelajuan serta arah sumber dan pendengar.",
+      },
+      nl: {
+        name: "Dopplereffect berekenen",
+        description:
+          "Bereken de gehoorde frequentie en dopplerverschuiving in Hz en procent. Stel snelheid en richting van geluidsbron en luisteraar afzonderlijk in.",
+      },
+      no: {
+        name: "Dopplereffekt-kalkulator",
+        description:
+          "Beregn frekvensen en lytter hører og dopplerforskyvningen i Hz og prosent. Angi hastighet og retning for lydkilde og lytter uavhengig av hverandre.",
+      },
+      pl: {
+        name: "Kalkulator efektu Dopplera",
+        description:
+          "Oblicz częstotliwość słyszaną przez słuchacza oraz przesunięcie Dopplera w Hz i procentach. Ustaw niezależnie prędkość i kierunek źródła dźwięku oraz słuchacza.",
+      },
+      pt: {
+        name: "Calculadora do efeito Doppler",
+        description:
+          "Calcule a frequência ouvida e o deslocamento Doppler em Hz e porcentagem. Defina separadamente a velocidade e a direção da fonte sonora e do ouvinte.",
+      },
+      ru: {
+        name: "Калькулятор эффекта Доплера",
+        description:
+          "Рассчитайте частоту, слышимую слушателем, и доплеровское смещение в Гц и процентах. Задайте скорость и направление источника звука и слушателя независимо.",
+      },
+      sv: {
+        name: "Dopplereffekt-kalkylator",
+        description:
+          "Beräkna frekvensen en lyssnare hör och dopplerförskjutningen i Hz och procent. Ange ljudkällans och lyssnarens hastighet och riktning separat.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรากฏการณ์ด็อพเพลอร์",
+        description:
+          "คำนวณความถี่ที่ผู้ฟังได้ยินและการเลื่อนด็อพเพลอร์เป็นเฮิรตซ์และเปอร์เซ็นต์ กำหนดความเร็วและทิศทางของแหล่งเสียงและผู้ฟังแยกกันได้",
+      },
+      tr: {
+        name: "Doppler Etkisi Hesaplayıcı",
+        description:
+          "Dinleyicinin duyduğu frekansı ve Doppler kaymasını Hz ve yüzde olarak hesaplayın. Ses kaynağının ve dinleyicinin hızını ve yönünü ayrı ayrı belirleyin.",
+      },
+      vi: {
+        name: "Máy tính hiệu ứng Doppler",
+        description:
+          "Tính tần số người nghe nhận được và độ dịch Doppler theo Hz và phần trăm. Đặt tốc độ và hướng của nguồn âm và người nghe riêng biệt.",
+      },
+      "zh-CN": {
+        name: "多普勒效应计算器",
+        description:
+          "计算听者听到的频率及多普勒频移，结果以赫兹和百分比表示。可分别设置声源和听者的速度与方向。",
+      },
+      "zh-TW": {
+        name: "都卜勒效應計算機",
+        description:
+          "計算聽者聽到的頻率及都卜勒頻移，以赫茲和百分比呈現。可分別設定聲源與聽者的速度及方向。",
       },
     },
   },
@@ -57272,6 +58334,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "FIRE 計算機",
         description:
           "根據支出、投資和每月投入金額，計算 FIRE 目標金額並估算達成財務自由所需的時間。",
+      },
+    },
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "Fisher exact test",
+      "2x2 contingency table",
+      "odds ratio",
+      "p-value",
+      "hypergeometric distribution",
+      "small samples",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار فيشر الدقيق",
+        description:
+          "أدخل جدول توافق 2×2 لحساب اختبار فيشر الدقيق ومقارنة قيم p الثنائية والأحادية الجانب ونسبة الأرجحية للعينة.",
+      },
+      de: {
+        name: "Rechner für den exakten Fisher-Test",
+        description:
+          "Gib eine 2×2-Kontingenztafel ein, um den exakten Fisher-Test zu berechnen. Vergleiche die zweiseitigen und einseitigen p-Werte und erhalte das Stichproben-Odds-Ratio für zwei Gruppen.",
+      },
+      en: {
+        name: "Fisher’s Exact Test Calculator",
+        description:
+          "Enter a 2×2 contingency table to calculate Fisher’s exact test. Compare the two-sided and one-sided p-values and get the sample odds ratio for two groups.",
+      },
+      es: {
+        name: "Calculadora de la prueba exacta de Fisher",
+        description:
+          "Introduce una tabla de contingencia 2×2 para calcular la prueba exacta de Fisher. Compara los valores p bilaterales y unilaterales y obtén la razón de momios muestral para dos grupos.",
+      },
+      fr: {
+        name: "Calculateur du test exact de Fisher",
+        description:
+          "Saisissez un tableau de contingence 2×2 pour calculer le test exact de Fisher. Comparez les valeurs p bilatérale et unilatérales et obtenez le rapport des cotes observé pour deux groupes.",
+      },
+      he: {
+        name: "מחשבון המבחן המדויק של פישר",
+        description:
+          "הזינו טבלת שכיחויות 2×2 לחישוב המבחן המדויק של פישר, להשוואת ערכי p דו־צדדיים וחד־צדדיים ולקבלת יחס הסיכויים במדגם.",
+      },
+      hi: {
+        name: "फिशर सटीक परीक्षण कैलकुलेटर",
+        description:
+          "फिशर सटीक परीक्षण के लिए 2×2 आकस्मिकता तालिका दर्ज करें। द्विपक्षीय और एकपक्षीय p-मूल्यों की तुलना करें और नमूने का ऑड्स अनुपात पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Eksak Fisher",
+        description:
+          "Masukkan tabel kontingensi 2×2 untuk menghitung uji eksak Fisher. Bandingkan nilai p dua sisi dan satu sisi serta rasio odds sampel untuk dua kelompok.",
+      },
+      it: {
+        name: "Calcolatore del test esatto di Fisher",
+        description:
+          "Inserisci una tabella di contingenza 2×2 per calcolare il test esatto di Fisher. Confronta i valori p bilaterale e unilaterali e ottieni l’odds ratio campionario per due gruppi.",
+      },
+      ja: {
+        name: "フィッシャーの正確確率検定計算機",
+        description:
+          "2×2 分割表を入力してフィッシャーの正確確率検定を計算します。両側・片側 p 値と、2 群の標本オッズ比を確認できます。",
+      },
+      ko: {
+        name: "피셔의 정확 검정 계산기",
+        description:
+          "2×2 분할표를 입력해 피셔의 정확 검정을 계산합니다. 양측 및 단측 p값과 두 집단의 표본 오즈비를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Tepat Fisher",
+        description:
+          "Masukkan jadual kontingensi 2×2 untuk mengira ujian tepat Fisher. Bandingkan nilai p dua hala dan satu hala serta nisbah odds sampel bagi dua kumpulan.",
+      },
+      nl: {
+        name: "Rekenmachine voor Fishers exacte toets",
+        description:
+          "Voer een 2×2-kruistabel in om Fishers exacte toets te berekenen. Vergelijk de tweezijdige en eenzijdige p-waarden en krijg de steekproef-oddsratio voor twee groepen.",
+      },
+      no: {
+        name: "Kalkulator for Fishers eksakte test",
+        description:
+          "Skriv inn en 2×2-krysstabell for å beregne Fishers eksakte test. Sammenlign tosidig og ensidige p-verdier og få utvalgets oddsratio for to grupper.",
+      },
+      pl: {
+        name: "Kalkulator dokładnego testu Fishera",
+        description:
+          "Wprowadź tabelę kontyngencji 2×2, aby obliczyć dokładny test Fishera, porównać dwustronne i jednostronne wartości p oraz uzyskać iloraz szans z próby.",
+      },
+      pt: {
+        name: "Calculadora do teste exato de Fisher",
+        description:
+          "Introduza uma tabela de contingência 2×2 para calcular o teste exato de Fisher. Compare os valores p bilateral e unilaterais e obtenha a razão de chances amostral para dois grupos.",
+      },
+      ru: {
+        name: "Калькулятор точного критерия Фишера",
+        description:
+          "Введите таблицу сопряжённости 2×2, чтобы рассчитать точный критерий Фишера, сравнить двустороннее и односторонние p-значения и получить выборочное отношение шансов.",
+      },
+      sv: {
+        name: "Kalkylator för Fishers exakta test",
+        description:
+          "Ange en 2×2-kontingenstabell för att beräkna Fishers exakta test. Jämför tvåsidigt och ensidiga p-värden och få stickprovets oddskvot för två grupper.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบแม่นตรงของฟิชเชอร์",
+        description:
+          "ป้อนตารางแจกแจงร่วม 2×2 เพื่อคำนวณการทดสอบแม่นตรงของฟิชเชอร์ เปรียบเทียบค่า p แบบสองทางและทางเดียว พร้อมอัตราส่วนออดส์ของตัวอย่างสองกลุ่ม",
+      },
+      tr: {
+        name: "Fisher Kesin Testi Hesaplayıcı",
+        description:
+          "Fisher kesin testini hesaplamak için 2×2 çapraz tablo girin. Çift ve tek yönlü p değerlerini karşılaştırın ve iki grup için örneklem odds oranını bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định chính xác Fisher",
+        description:
+          "Nhập bảng chéo 2×2 để tính kiểm định chính xác Fisher. So sánh giá trị p hai phía và một phía, cùng tỷ số odds mẫu của hai nhóm.",
+      },
+      "zh-CN": {
+        name: "Fisher 精确检验计算器",
+        description:
+          "输入 2×2 列联表，计算 Fisher 精确检验。比较双侧和单侧 p 值，并计算两组的样本优势比。",
+      },
+      "zh-TW": {
+        name: "Fisher 精確檢定計算器",
+        description:
+          "輸入 2×2 列聯表，計算 Fisher 精確檢定。比較雙尾與單尾 p 值，並計算兩組的樣本勝算比。",
       },
     },
   },
@@ -85447,6 +86639,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-php-array",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to PHP",
+      "associative array",
+      "PHP array",
+      "json_decode",
+      "PHP configuration",
+      "fixture",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى مصفوفة PHP",
+        description:
+          "حوّل كائنات وقوائم JSON إلى مصفوفات PHP متداخلة في متصفحك. انسخ تعبير المصفوفة أو نزّل ملف PHP يعيد البيانات.",
+      },
+      de: {
+        name: "JSON-zu-PHP-Array-Konverter",
+        description:
+          "Konvertiere JSON-Objekte und -Listen im Browser in verschachtelte PHP-Arrays. Kopiere den Array-Ausdruck oder lade eine PHP-Datei herunter, die die Daten zurückgibt.",
+      },
+      en: {
+        name: "JSON to PHP Array Converter",
+        description:
+          "Convert JSON objects and lists to nested PHP arrays in your browser. Copy the array expression or download a PHP file that returns the data.",
+      },
+      es: {
+        name: "Conversor de JSON a arrays PHP",
+        description:
+          "Convierte objetos y listas JSON en arrays PHP anidados en el navegador. Copia la expresión del array o descarga un archivo PHP que devuelve los datos.",
+      },
+      fr: {
+        name: "Convertisseur JSON vers tableau PHP",
+        description:
+          "Convertissez des objets et listes JSON en tableaux PHP imbriqués dans votre navigateur. Copiez l’expression du tableau ou téléchargez un fichier PHP qui renvoie les données.",
+      },
+      he: {
+        name: "ממיר JSON למערך PHP",
+        description:
+          "המירו אובייקטים ורשימות JSON למערכי PHP מקוננים בדפדפן. העתיקו את ביטוי המערך או הורידו קובץ PHP שמחזיר את הנתונים.",
+      },
+      hi: {
+        name: "JSON से PHP ऐरे कनवर्टर",
+        description:
+          "ब्राउज़र में JSON ऑब्जेक्ट और सूचियों को नेस्टेड PHP ऐरे में बदलें। ऐरे एक्सप्रेशन कॉपी करें या डेटा लौटाने वाली PHP फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke Array PHP",
+        description:
+          "Konversi objek dan daftar JSON menjadi array PHP bertingkat di browser. Salin ekspresi array atau unduh file PHP yang mengembalikan data.",
+      },
+      it: {
+        name: "Convertitore da JSON ad array PHP",
+        description:
+          "Converti oggetti e liste JSON in array PHP annidati nel browser. Copia l’espressione dell’array o scarica un file PHP che restituisce i dati.",
+      },
+      ja: {
+        name: "JSONからPHP配列への変換",
+        description:
+          "ブラウザでJSONオブジェクトやリストを入れ子のPHP配列に変換します。配列式をコピーするか、データを返すPHPファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 PHP 배열로 변환",
+        description:
+          "브라우저에서 JSON 객체와 목록을 중첩 PHP 배열로 변환합니다. 배열 표현식을 복사하거나 데이터를 반환하는 PHP 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Tatasusunan PHP",
+        description:
+          "Tukar objek dan senarai JSON kepada tatasusunan PHP bersarang dalam pelayar. Salin ungkapan tatasusunan atau muat turun fail PHP yang memulangkan data.",
+      },
+      nl: {
+        name: "JSON naar PHP-array converter",
+        description:
+          "Converteer JSON-objecten en -lijsten naar geneste PHP-arrays in je browser. Kopieer de array-expressie of download een PHP-bestand dat de gegevens teruggeeft.",
+      },
+      no: {
+        name: "JSON til PHP-array-konverterer",
+        description:
+          "Konverter JSON-objekter og -lister til nøstede PHP-arrayer i nettleseren. Kopier arrayuttrykket eller last ned en PHP-fil som returnerer dataene.",
+      },
+      pl: {
+        name: "Konwerter JSON na tablicę PHP",
+        description:
+          "Konwertuj obiekty i listy JSON na zagnieżdżone tablice PHP w przeglądarce. Skopiuj wyrażenie tablicy lub pobierz plik PHP zwracający dane.",
+      },
+      pt: {
+        name: "Conversor de JSON para array PHP",
+        description:
+          "Converta objetos e listas JSON em arrays PHP aninhados no navegador. Copie a expressão do array ou baixe um arquivo PHP que retorna os dados.",
+      },
+      ru: {
+        name: "Конвертер JSON в массив PHP",
+        description:
+          "Преобразуйте объекты и списки JSON во вложенные массивы PHP в браузере. Скопируйте выражение массива или скачайте файл PHP, возвращающий данные.",
+      },
+      sv: {
+        name: "JSON till PHP-array-konverterare",
+        description:
+          "Konvertera JSON-objekt och listor till nästlade PHP-arrayer i webbläsaren. Kopiera arrayuttrycket eller ladda ner en PHP-fil som returnerar data.",
+      },
+      th: {
+        name: "แปลง JSON เป็นอาร์เรย์ PHP",
+        description:
+          "แปลงออบเจ็กต์และรายการ JSON เป็นอาร์เรย์ PHP แบบซ้อนในเบราว์เซอร์ คัดลอกนิพจน์อาร์เรย์หรือดาวน์โหลดไฟล์ PHP ที่คืนค่าข้อมูล",
+      },
+      tr: {
+        name: "JSON’dan PHP Dizisine Dönüştürücü",
+        description:
+          "JSON nesnelerini ve listelerini tarayıcınızda iç içe PHP dizilerine dönüştürün. Dizi ifadesini kopyalayın veya verileri döndüren bir PHP dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi JSON sang mảng PHP",
+        description:
+          "Chuyển đối tượng và danh sách JSON thành mảng PHP lồng nhau ngay trong trình duyệt. Sao chép biểu thức mảng hoặc tải tệp PHP trả về dữ liệu.",
+      },
+      "zh-CN": {
+        name: "JSON 转 PHP 数组转换器",
+        description:
+          "在浏览器中将 JSON 对象和列表转换为嵌套 PHP 数组。复制数组表达式或下载返回数据的 PHP 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 PHP 陣列轉換器",
+        description:
+          "在瀏覽器中將 JSON 物件和清單轉換為巢狀 PHP 陣列。複製陣列運算式或下載回傳資料的 PHP 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-pydantic",
     category: "json",
     icon: "braces",
@@ -92213,6 +93535,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "loan-apr-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "loan APR calculator",
+      "annual percentage rate",
+      "loan fees",
+      "origination fee",
+      "cost of borrowing",
+      "effective annual rate",
+      "fixed rate loan",
+      "personal loan",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل النسبة السنوي للقرض (APR)",
+        description:
+          "قدّر المعدل السنوي مع الرسوم المقدمة والمعدل السنوي الفعلي وتكلفة القرض.",
+      },
+      de: {
+        name: "Kreditzins mit Gebühren (APR)",
+        description:
+          "Berechne den annualisierten Kreditzins (APR) mit einmaligen Gebühren. Vergleiche Sollzins, effektiven Jahreszins, Monatsrate, Auszahlungsbetrag und Kreditkosten.",
+      },
+      en: {
+        name: "Loan APR Calculator",
+        description:
+          "Estimate loan APR including upfront fees. Compare the stated interest rate with the effective annual rate, monthly payment, net proceeds and total borrowing cost.",
+      },
+      es: {
+        name: "Calculadora de APR con comisiones",
+        description:
+          "Estima una tasa anual nominal de préstamo que incluye comisiones iniciales. Compara el tipo indicado con la tasa anual efectiva, la cuota mensual, el importe neto y el coste total.",
+      },
+      fr: {
+        name: "Calcul de l’APR d’un prêt",
+        description:
+          "Estimez le taux annuel d’un prêt avec frais initiaux (APR). Comparez le taux du contrat, le taux annuel effectif, les mensualités et le coût total du crédit.",
+      },
+      he: {
+        name: "מחשבון APR להלוואה",
+        description:
+          "הערכת שיעור APR כולל עמלות מראש והשוואתו לריבית השנתית האפקטיבית, לתשלום ולעלות ההלוואה.",
+      },
+      hi: {
+        name: "ऋण APR कैलकुलेटर",
+        description:
+          "अग्रिम शुल्क सहित ऋण APR का अनुमान लगाएं और प्रभावी वार्षिक दर, मासिक भुगतान तथा कुल लागत से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator APR Pinjaman",
+        description:
+          "Perkirakan APR dengan biaya awal dan bandingkan dengan suku bunga efektif tahunan, cicilan bulanan, dana diterima, serta total biaya.",
+      },
+      it: {
+        name: "Calcolo del tasso annuo con spese (APR)",
+        description:
+          "Stima un tasso annuo nominale del prestito che include i costi iniziali. Confronta il tasso dichiarato con tasso annuo effettivo, rata mensile, somma netta e costo totale.",
+      },
+      ja: {
+        name: "ローンAPR計算機",
+        description:
+          "初期手数料を含む推定APRと複利実効年率、毎月返済額、受取額、総費用を計算します。",
+      },
+      ko: {
+        name: "대출 APR 계산기",
+        description:
+          "선취 수수료를 포함한 추정 APR과 복리 유효 연이율, 월 상환액, 실수령액 및 총비용을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator APR Pinjaman",
+        description:
+          "Anggarkan APR termasuk fi pendahuluan serta bandingkan kadar tahunan efektif, bayaran bulanan, hasil bersih dan jumlah kos pinjaman.",
+      },
+      nl: {
+        name: "Leningrente met kosten berekenen",
+        description:
+          "Schat een nominale jaarrente voor een lening inclusief kosten vooraf. Vergelijk de opgegeven rente met effectieve jaarrente, maandbetaling, netto ontvangst en totale kosten.",
+      },
+      no: {
+        name: "Beregn lånerente med gebyrer",
+        description:
+          "Anslå lånets nominelle årsrente inkludert gebyrer ved start. Sammenlign oppgitt rente med effektiv årsrente, månedsbetaling, netto utbetaling og totalkostnad.",
+      },
+      pl: {
+        name: "Kalkulator APR kredytu",
+        description:
+          "Oszacuj APR z opłatami początkowymi, efektywną stopę roczną i koszt kredytu.",
+      },
+      pt: {
+        name: "Calculadora de APR com tarifas",
+        description:
+          "Estime uma taxa anual nominal de empréstimo que inclui tarifas iniciais. Compare a taxa declarada com a taxa anual efetiva, parcela mensal, valor líquido e custo total.",
+      },
+      ru: {
+        name: "Калькулятор APR кредита",
+        description:
+          "Оцените APR с учётом первоначальных комиссий, эффективную годовую ставку и стоимость кредита.",
+      },
+      sv: {
+        name: "Beräkna låneränta med avgifter",
+        description:
+          "Uppskatta lånets nominella årsränta inklusive startavgifter. Jämför den angivna räntan med effektiv årsränta, månadsbetalning, nettobelopp och total kostnad.",
+      },
+      th: {
+        name: "เครื่องคำนวณ APR สินเชื่อ",
+        description:
+          "ประมาณ APR รวมค่าธรรมเนียมล่วงหน้า เปรียบเทียบอัตราต่อปีแบบทบต้น ค่างวด ยอดรับสุทธิ และต้นทุนรวม",
+      },
+      tr: {
+        name: "Kredi APR Hesaplayıcı",
+        description:
+          "Peşin masraflar dahil kredi APR değerini tahmin edin; efektif yıllık oranı, aylık ödemeyi ve toplam maliyeti karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính APR khoản vay",
+        description:
+          "Ước tính APR gồm phí trả trước và so sánh với lãi suất hiệu dụng năm, tiền trả hằng tháng, tiền thực nhận và tổng chi phí.",
+      },
+      "zh-CN": {
+        name: "贷款 APR 计算器",
+        description:
+          "将前期费用计入借款成本，估算贷款年化利率（APR）。查看实际到账金额、每月还款额、利息与费用合计，以及按月复利计算的实际年利率。",
+      },
+      "zh-TW": {
+        name: "貸款 APR 計算機",
+        description:
+          "估算含前期費用的 APR、按月複利的有效年利率、每月還款額、實收金額和總借款成本。",
+      },
+    },
+  },
+  {
     slug: "loan-comparison-calculator",
     category: "finance",
     icon: "scale",
@@ -97605,6 +99059,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "影音資訊檢視器",
         description:
           "檢視 MP4、MOV、MKV、WebM、AVI、MP3、FLAC 和 WAV 的編解碼器、位元率、長度、解析度與影格率。查看音軌的語言標記、聲道數、取樣率及字幕軌資訊。可在本機複製報告或匯出 JSON。",
+      },
+    },
+  },
+  {
+    slug: "meeting-cost-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "users-round",
+    tags: [
+      "meeting cost calculator",
+      "recurring meetings",
+      "person hours",
+      "staff time",
+      "hourly cost",
+      "meeting budget",
+      "labor cost",
+      "time savings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الاجتماعات",
+        description:
+          "قدّر تكلفة الاجتماع وساعات عمل الفريق من عدد المشاركين وتكلفة الساعة ومدة الاجتماع. قارن المدة الحالية بمدة أقصر أو احسب الوقت الذي تستغرقه الاجتماعات المتكررة.",
+      },
+      de: {
+        name: "Meetingkosten berechnen",
+        description:
+          "Berechne Kosten und Personenstunden aus Teilnehmerzahl, Stundensatz und Dauer. Vergleiche kürzere Meetings und schätze den Aufwand für eine Terminserie.",
+      },
+      en: {
+        name: "Meeting Cost Calculator",
+        description:
+          "Estimate meeting costs and staff hours from attendance, hourly cost and duration. Compare a shorter meeting or see how much time a recurring series uses.",
+      },
+      es: {
+        name: "Calculadora de coste de reuniones",
+        description:
+          "Estima el coste y las horas de trabajo según los asistentes, el coste por hora y la duración. Compara reuniones más cortas o calcula el total de una serie.",
+      },
+      fr: {
+        name: "Calculateur du coût des réunions",
+        description:
+          "Estimez le coût et les heures de travail selon le nombre de participants, le coût horaire et la durée. Comparez un format plus court ou une série de réunions.",
+      },
+      he: {
+        name: "מחשבון עלות פגישות",
+        description:
+          "חשבו את עלות הפגישה ואת שעות העבודה של הצוות לפי מספר המשתתפים, העלות לשעה ומשך הפגישה. בדקו כמה זמן אפשר לפנות בקיצור פגישה או סדרת פגישות.",
+      },
+      hi: {
+        name: "मीटिंग की लागत का कैलकुलेटर",
+        description:
+          "प्रतिभागियों की संख्या, प्रति घंटे की लागत और मीटिंग की अवधि से कुल लागत और काम के घंटे निकालें। छोटी मीटिंग से बचने वाले समय या नियमित मीटिंगों में लगने वाले कुल समय का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Biaya Rapat",
+        description:
+          "Hitung biaya rapat dan jam kerja seluruh peserta dari jumlah peserta, biaya per jam, dan durasi. Bandingkan rapat yang lebih singkat atau lihat total waktu untuk rapat rutin.",
+      },
+      it: {
+        name: "Calcolatore del costo delle riunioni",
+        description:
+          "Stima il costo e le ore di lavoro in base a partecipanti, costo orario e durata. Confronta una riunione più breve o calcola il totale per una serie di incontri.",
+      },
+      ja: {
+        name: "会議コスト計算ツール",
+        description:
+          "参加人数、1人あたりの時間単価、会議時間から会議コストと工数を試算。定例会の合計工数や、会議を短縮したときに確保できる時間を確認できます。",
+      },
+      ko: {
+        name: "회의 비용 계산기",
+        description:
+          "참석 인원과 개인별 시간당 비용의 평균, 회의 시간으로 회의 비용과 총 투입 시간을 계산하세요. 정기 회의에 쓰는 시간과 회의를 줄이면 확보할 수 있는 시간을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Mesyuarat",
+        description:
+          "Anggarkan kos dan jumlah jam kerja berdasarkan bilangan peserta, kos sejam dan tempoh mesyuarat. Bandingkan tempoh yang lebih singkat atau semak masa untuk mesyuarat berkala.",
+      },
+      nl: {
+        name: "Vergaderkosten berekenen",
+        description:
+          "Bereken kosten en werkuren op basis van het aantal deelnemers, de uurkosten en de duur. Vergelijk een kortere vergadering of bekijk het totaal voor een reeks.",
+      },
+      no: {
+        name: "Beregn møtekostnader",
+        description:
+          "Beregn kostnader og arbeidstimer ut fra antall deltakere, timekostnad og møtelengde. Sammenlign med et kortere møte eller se tidsbruken for en hel møteserie.",
+      },
+      pl: {
+        name: "Kalkulator kosztów spotkań",
+        description:
+          "Oblicz koszt spotkania i liczbę roboczogodzin na podstawie liczby osób, stawki godzinowej i czasu trwania. Sprawdź, ile czasu zyskasz, skracając cykliczne spotkania.",
+      },
+      pt: {
+        name: "Calculadora de custo de reuniões",
+        description:
+          "Estime o custo e as horas de trabalho com base no número de participantes, a taxa horária e a duração. Compare reuniões mais curtas ou uma série inteira.",
+      },
+      ru: {
+        name: "Калькулятор стоимости совещания",
+        description:
+          "Рассчитайте стоимость совещания и затраты времени в человеко-часах по числу участников, ставке и длительности. Узнайте, сколько времени освободится, если сократить встречи.",
+      },
+      sv: {
+        name: "Beräkna möteskostnader",
+        description:
+          "Beräkna kostnad och arbetstid utifrån antal deltagare, timkostnad och möteslängd. Jämför med ett kortare möte eller se tidsåtgången för en hel mötesserie.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนการประชุม",
+        description:
+          "ประมาณต้นทุนและชั่วโมงทำงานรวมจากจำนวนผู้เข้าร่วม ต้นทุนต่อชั่วโมง และเวลาประชุม เปรียบเทียบผลเมื่อย่นเวลาประชุมหรือดูเวลารวมที่ใช้ในการประชุมประจำ",
+      },
+      tr: {
+        name: "Toplantı Maliyeti Hesaplama",
+        description:
+          "Katılımcı sayısı, saatlik maliyet ve süreyle toplantı maliyetini ve kişi-saat toplamını hesaplayın. Düzenli toplantıları kısaltınca kazanacağınız zamanı görün.",
+      },
+      vi: {
+        name: "Tính chi phí cuộc họp",
+        description:
+          "Ước tính chi phí và số giờ công từ số người tham dự, chi phí mỗi giờ và thời lượng họp. So sánh khi rút ngắn cuộc họp hoặc xem tổng thời gian dành cho các cuộc họp định kỳ.",
+      },
+      "zh-CN": {
+        name: "会议成本计算器",
+        description:
+          "根据参会人数、人均小时成本和会议时长估算开会成本与总工时。查看例会累计占用多少时间，比较缩短会议前后的差异。",
+      },
+      "zh-TW": {
+        name: "會議成本計算機",
+        description:
+          "依出席人數、每人每小時平均成本和會議長度估算開會成本與總工時。查看例會累計占用多少時間，並比較縮短會議前後的差異。",
       },
     },
   },
@@ -108076,6 +109663,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "進制轉換器",
         description:
           "在二進制、八進制、十進制、十六進制、32/36/62/64 進制和自定義進制 (2-64) 之間轉換數字。",
+      },
+    },
+  },
+  {
+    slug: "number-extractor",
+    category: "text",
+    icon: "hash",
+    tags: [
+      "number extractor",
+      "extract numbers from text",
+      "digits only",
+      "extract numbers from strings",
+      "decimal numbers",
+      "numeric IDs",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الأرقام من النص",
+        description:
+          "استخرج الأرقام في عمود واحد مع الاحتفاظ بالأصفار البادئة. اختر مجموعات الأرقام أو الأعداد العشرية بإشاراتها، وأزل التكرارات ثم انسخ القائمة أو نزّلها.",
+      },
+      de: {
+        name: "Zahlen aus Text extrahieren",
+        description:
+          "Extrahiere Ziffernfolgen oder Dezimalzahlen mit Vorzeichen in eine Spalte. Behalte führende Nullen, entferne Duplikate und kopiere die Liste oder lade sie herunter.",
+      },
+      en: {
+        name: "Extract Numbers from Text",
+        description:
+          "Pull numbers from mixed text into a column. Keep leading zeros, choose digit groups or signed decimals, remove duplicates and copy or download the list.",
+      },
+      es: {
+        name: "Extraer números de un texto",
+        description:
+          "Extrae grupos de dígitos o números decimales con signo en una columna. Conserva los ceros iniciales, elimina duplicados y copia o descarga la lista.",
+      },
+      fr: {
+        name: "Extraire les nombres d’un texte",
+        description:
+          "Regroupez les suites de chiffres ou les nombres décimaux signés dans une colonne. Gardez les zéros initiaux, supprimez les doublons et copiez ou téléchargez la liste.",
+      },
+      he: {
+        name: "חילוץ מספרים מטקסט",
+        description:
+          "חלצו רצפי ספרות או מספרים עשרוניים עם סימן לעמודה אחת. שמרו על האפסים בתחילת המספר, הסירו כפילויות והעתיקו או הורידו את הרשימה.",
+      },
+      hi: {
+        name: "टेक्स्ट से संख्याएँ निकालें",
+        description:
+          "टेक्स्ट से अंकों के समूह या चिह्न सहित दशमलव संख्याएँ एक कॉलम में निकालें। शुरुआती शून्य बनाए रखें, डुप्लिकेट हटाएँ और सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Angka dari Teks",
+        description:
+          "Ambil deretan angka atau bilangan desimal beserta tandanya ke dalam satu kolom. Pertahankan nol di depan, hapus duplikat, lalu salin atau unduh daftar.",
+      },
+      it: {
+        name: "Estrarre numeri da un testo",
+        description:
+          "Estrai sequenze di cifre o numeri decimali con segno in una colonna. Mantieni gli zeri iniziali, rimuovi i duplicati e copia o scarica l’elenco.",
+      },
+      ja: {
+        name: "テキストから数字を抽出",
+        description:
+          "文章や品番から連続する数字や符号付きの小数を抽出し、1行に1つずつ表示します。先頭のゼロを残したまま重複を除き、一覧をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트에서 숫자 추출",
+        description:
+          "텍스트에서 연속된 숫자나 부호가 있는 소수를 추출해 한 열로 정리하세요. 앞자리 0을 유지하고 중복을 제거한 뒤 목록을 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Nombor daripada Teks",
+        description:
+          "Asingkan deretan digit atau nombor perpuluhan bertanda ke dalam satu lajur. Kekalkan sifar di hadapan, buang pendua dan salin atau muat turun senarai.",
+      },
+      nl: {
+        name: "Getallen uit tekst halen",
+        description:
+          "Haal cijferreeksen of decimale getallen met teken uit tekst en zet ze in één kolom. Behoud voorloopnullen, verwijder duplicaten en kopieer of download de lijst.",
+      },
+      no: {
+        name: "Hent ut tall fra tekst",
+        description:
+          "Trekk ut siffergrupper eller desimaltall med fortegn i én kolonne. Behold innledende nuller, fjern duplikater og kopier eller last ned listen.",
+      },
+      pl: {
+        name: "Wyodrębnianie liczb z tekstu",
+        description:
+          "Wyodrębnij ciągi cyfr lub liczby dziesiętne ze znakiem do jednej kolumny. Zachowaj zera wiodące, usuń duplikaty i skopiuj lub pobierz listę.",
+      },
+      pt: {
+        name: "Extrair números de um texto",
+        description:
+          "Extraia sequências de dígitos ou números decimais com sinal em uma coluna. Mantenha os zeros à esquerda, remova duplicados e copie ou baixe a lista.",
+      },
+      ru: {
+        name: "Извлечь числа из текста",
+        description:
+          "Соберите группы цифр или десятичные числа со знаком в один столбец. Сохраните начальные нули, удалите дубликаты и скопируйте или скачайте список.",
+      },
+      sv: {
+        name: "Extrahera tal ur text",
+        description:
+          "Plocka ut sifferföljder eller decimaltal med tecken i en kolumn. Behåll inledande nollor, ta bort dubbletter och kopiera eller ladda ner listan.",
+      },
+      th: {
+        name: "แยกตัวเลขออกจากข้อความ",
+        description:
+          "ดึงกลุ่มตัวเลขหรือเลขทศนิยมพร้อมเครื่องหมายมาเรียงในคอลัมน์เดียว เก็บเลขศูนย์นำหน้า ลบรายการซ้ำ แล้วคัดลอกหรือดาวน์โหลดรายการ",
+      },
+      tr: {
+        name: "Metinden Sayıları Ayıklama",
+        description:
+          "Metindeki rakam gruplarını veya işaretli ondalık sayıları tek sütuna çıkarın. Baştaki sıfırları koruyun, tekrarları kaldırın ve listeyi kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Tách số từ văn bản",
+        description:
+          "Tách các nhóm chữ số hoặc số thập phân có dấu thành một cột. Giữ nguyên số 0 ở đầu, xóa các mục trùng lặp rồi sao chép hoặc tải danh sách xuống.",
+      },
+      "zh-CN": {
+        name: "从文本中提取数字",
+        description:
+          "从文字、订单号或商品编码中批量提取连续数字或带正负号的小数，按原顺序排成一列。保留开头的零，可去重、复制或下载为 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "從文字中擷取數字",
+        description:
+          "從文字、訂單編號或商品代碼中擷取連續數字或帶正負號的小數，依原順序排成一欄。保留前置零，可移除重複項目、複製或下載 TXT 檔。",
       },
     },
   },
@@ -121756,6 +123473,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pipe-volume-calculator",
+    category: "science",
+    secondaryCategories: ["3d-cad"],
+    icon: "cylinder",
+    tags: [
+      "pipe volume calculator",
+      "pipe capacity",
+      "water in pipe",
+      "gallons per foot",
+      "liters per meter",
+      "inside diameter",
+      "pipe bore",
+      "plumbing",
+      "irrigation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الأنابيب",
+        description:
+          "احسب كمية الماء التي يستوعبها الأنبوب من قطره وطوله. اجمع أحجام أنابيب مختلفة واعرض السعة الكلية باللتر والمتر المكعب والغالون.",
+      },
+      de: {
+        name: "Rohrvolumen berechnen",
+        description:
+          "Berechne anhand von Durchmesser und Länge, wie viel Wasser ein Rohr fasst. Kombiniere verschiedene Rohrgrößen und sieh die Gesamtkapazität in Litern, Kubikmetern und Gallonen.",
+      },
+      en: {
+        name: "Pipe Volume Calculator",
+        description:
+          "Find how much water a pipe holds from its diameter and length. Combine different pipe sizes and see total capacity in liters, cubic meters and gallons.",
+      },
+      es: {
+        name: "Calculadora de volumen de tubería",
+        description:
+          "Calcula cuánta agua cabe en una tubería a partir de su diámetro y longitud. Combina distintos tamaños y consulta la capacidad total en litros, metros cúbicos y galones.",
+      },
+      fr: {
+        name: "Calculateur de volume de tuyau",
+        description:
+          "Calculez la quantité d’eau contenue dans un tuyau à partir de son diamètre et de sa longueur. Combinez plusieurs dimensions et obtenez la capacité totale en litres, mètres cubes et gallons.",
+      },
+      he: {
+        name: "מחשבון נפח צינור",
+        description:
+          "חשבו כמה מים מכיל צינור לפי הקוטר והאורך. שלבו צינורות בגדלים שונים וקבלו קיבולת כוללת בליטרים, במטרים מעוקבים ובגלונים.",
+      },
+      hi: {
+        name: "पाइप आयतन कैलकुलेटर",
+        description:
+          "पाइप के व्यास और लंबाई से उसमें समाने वाले पानी की मात्रा निकालें। अलग-अलग आकार के पाइप जोड़कर कुल क्षमता लीटर, घन मीटर और गैलन में देखें।",
+      },
+      id: {
+        name: "Kalkulator Volume Pipa",
+        description:
+          "Hitung banyaknya air dalam pipa dari diameter dan panjangnya. Gabungkan pipa dengan ukuran berbeda dan lihat kapasitas total dalam liter, meter kubik, dan galon.",
+      },
+      it: {
+        name: "Calcolatore volume tubo",
+        description:
+          "Calcola quanta acqua contiene un tubo dal diametro e dalla lunghezza. Combina tubi di dimensioni diverse e visualizza la capacità totale in litri, metri cubi e galloni.",
+      },
+      ja: {
+        name: "配管容量計算機",
+        description:
+          "配管の直径と長さから水の容量を求めます。異なるサイズの配管を合計し、リットル、立方メートル、ガロンで確認できます。",
+      },
+      ko: {
+        name: "배관 용량 계산기",
+        description:
+          "배관의 지름과 길이로 담을 수 있는 물의 양을 구합니다. 크기가 다른 배관을 합산하고 총용량을 리터, 세제곱미터, 갤런으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Isi Padu Paip",
+        description:
+          "Kira jumlah air dalam paip daripada diameter dan panjangnya. Gabungkan paip berlainan saiz dan lihat kapasiti keseluruhan dalam liter, meter padu dan gelen.",
+      },
+      nl: {
+        name: "Leidinginhoud berekenen",
+        description:
+          "Bereken hoeveel water een leiding bevat op basis van diameter en lengte. Combineer verschillende leidingmaten en bekijk de totale inhoud in liters, kubieke meters en gallons.",
+      },
+      no: {
+        name: "Beregn rørvolum",
+        description:
+          "Beregn hvor mye vann et rør rommer ut fra diameter og lengde. Kombiner ulike rørstørrelser og se samlet volum i liter, kubikkmeter og gallon.",
+      },
+      pl: {
+        name: "Kalkulator objętości rury",
+        description:
+          "Oblicz, ile wody mieści rura o podanej średnicy i długości. Połącz rury o różnych wymiarach i sprawdź łączną pojemność w litrach, metrach sześciennych i galonach.",
+      },
+      pt: {
+        name: "Calculadora de volume de tubo",
+        description:
+          "Calcule quanta água cabe em um tubo a partir do diâmetro e do comprimento. Combine tubos de tamanhos diferentes e veja a capacidade total em litros, metros cúbicos e galões.",
+      },
+      ru: {
+        name: "Калькулятор объёма трубы",
+        description:
+          "Рассчитайте, сколько воды вмещает труба по диаметру и длине. Добавьте трубы разных размеров и узнайте общую вместимость в литрах, кубометрах и галлонах.",
+      },
+      sv: {
+        name: "Beräkna rörvolym",
+        description:
+          "Beräkna hur mycket vatten ett rör rymmer utifrån diameter och längd. Kombinera olika rörstorlekar och se total volym i liter, kubikmeter och gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตรท่อ",
+        description:
+          "หาปริมาณน้ำในท่อจากเส้นผ่านศูนย์กลางและความยาว รวมท่อหลายขนาดและดูความจุรวมเป็นลิตร ลูกบาศก์เมตร และแกลลอน",
+      },
+      tr: {
+        name: "Boru Hacmi Hesaplayıcı",
+        description:
+          "Boru çapı ve uzunluğundan ne kadar su aldığını hesaplayın. Farklı boyutlardaki boruları birleştirip toplam kapasiteyi litre, metreküp ve galon cinsinden görün.",
+      },
+      vi: {
+        name: "Công cụ tính thể tích ống",
+        description:
+          "Tính lượng nước chứa trong ống từ đường kính và chiều dài. Cộng các ống có kích thước khác nhau và xem tổng dung tích theo lít, mét khối và gallon.",
+      },
+      "zh-CN": {
+        name: "管道容积计算器",
+        description:
+          "根据管径和长度计算管道的容水量。合并不同尺寸的管道，以升、立方米和加仑查看总容量。",
+      },
+      "zh-TW": {
+        name: "管道容積計算機",
+        description:
+          "根據管徑和長度計算管道的容水量。合併不同尺寸的管道，以公升、立方公尺和加侖查看總容量。",
+      },
+    },
+  },
+  {
     slug: "pivot-table-generator",
     category: "spreadsheet",
     icon: "table-2",
@@ -126862,6 +128713,269 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "可列印月曆",
         description:
           "製作留有手寫空間的空白月曆。選擇月份、年份和每週起始日，然後在 A4 或 US Letter 上列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
+    slug: "printable-protractor",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "drafting-compass",
+    tags: [
+      "printable protractor",
+      "180 degree protractor",
+      "360 degree protractor",
+      "angle measurement",
+      "geometry template",
+      "drawing angles",
+    ],
+    locales: {
+      ar: {
+        name: "منقلة قابلة للطباعة",
+        description:
+          "أنشئ ملف PDF لمنقلة بزاوية 180° أو 360° على ورق A4 أو US Letter. اختر القطر والفاصل بين علامات الدرجات، ثم اطبع المنقلة وقصّها لقياس الزوايا أو رسمها.",
+      },
+      de: {
+        name: "Winkelmesser zum Ausdrucken",
+        description:
+          "Erstelle einen Winkelmesser mit 180° oder 360° als PDF für A4 oder US Letter. Wähle Durchmesser und Teilung, drucke die Vorlage aus und schneide sie zum Messen und Zeichnen von Winkeln aus.",
+      },
+      en: {
+        name: "Printable Protractor",
+        description:
+          "Make a 180° or 360° protractor PDF for A4 or US Letter. Choose the diameter and degree markings, then print and cut out the template to measure or draw angles.",
+      },
+      es: {
+        name: "Transportador de ángulos para imprimir",
+        description:
+          "Crea un transportador de 180° o 360° en PDF para A4 o Carta. Elige el diámetro y la graduación, imprime la plantilla y recórtala para medir o trazar ángulos.",
+      },
+      fr: {
+        name: "Rapporteur à imprimer",
+        description:
+          "Créez un rapporteur de 180° ou 360° en PDF au format A4 ou US Letter. Choisissez le diamètre et les graduations, puis imprimez et découpez le modèle pour mesurer ou tracer des angles.",
+      },
+      he: {
+        name: "מד זווית להדפסה",
+        description:
+          "הכינו קובץ PDF של מד זווית של 180° או 360° לנייר A4 או US Letter. בחרו קוטר ומרווח בין השנתות, הדפיסו וגזרו את התבנית כדי למדוד ולשרטט זוויות.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
+        description:
+          "A4 या US Letter कागज़ के लिए 180° या 360° के चाँदे का PDF बनाएँ। व्यास और निशानों के बीच का अंतर चुनें। कोण नापने या बनाने के लिए प्रिंट करके चाँदा काट लें।",
+      },
+      id: {
+        name: "Templat Busur Derajat Siap Cetak",
+        description:
+          "Buat PDF busur derajat 180° atau 360° untuk kertas A4 atau US Letter. Pilih diameter dan interval skala, lalu cetak dan gunting untuk mengukur atau menggambar sudut.",
+      },
+      it: {
+        name: "Goniometro da stampare",
+        description:
+          "Crea un goniometro da 180° o 360° in PDF per fogli A4 o US Letter. Scegli il diametro e la graduazione, poi stampa e ritaglia il modello per misurare o disegnare angoli.",
+      },
+      ja: {
+        name: "印刷用分度器テンプレート",
+        description:
+          "A4や米国レター用紙に印刷できる180°の半円分度器と360°の全円分度器のPDFを作成。直径と目盛りの間隔を選び、印刷して切り取れば、角度を測ったり角をかいたりできます。",
+      },
+      ko: {
+        name: "인쇄용 각도기 도안",
+        description:
+          "A4 또는 미국 레터 용지에 맞는 180° 반원 각도기나 360° 원형 각도기 PDF를 만드세요. 지름과 눈금 간격을 선택하고 인쇄해 오려 내면 각을 재거나 그릴 수 있습니다.",
+      },
+      ms: {
+        name: "Templat Jangka Sudut Boleh Cetak",
+        description:
+          "Sediakan PDF jangka sudut 180° atau 360° untuk kertas A4 atau US Letter. Pilih diameter dan sela senggatan, kemudian cetak dan gunting untuk mengukur atau melukis sudut.",
+      },
+      nl: {
+        name: "Gradenboog om te printen",
+        description:
+          "Maak een gradenboog van 180° of 360° als PDF voor A4 of US Letter. Kies de diameter en schaalverdeling, print de sjabloon en knip hem uit om hoeken te meten of te tekenen.",
+      },
+      no: {
+        name: "Gradskive til utskrift",
+        description:
+          "Lag en gradskive på 180° eller 360° som PDF for A4 eller US Letter. Velg diameter og gradinndeling, skriv ut og klipp ut malen for å måle eller tegne vinkler.",
+      },
+      pl: {
+        name: "Kątomierz do wydruku",
+        description:
+          "Przygotuj kątomierz 180° lub 360° w PDF na papier A4 lub US Letter. Wybierz średnicę i podziałkę, wydrukuj szablon i wytnij go, by mierzyć i rysować kąty.",
+      },
+      pt: {
+        name: "Transferidor para imprimir",
+        description:
+          "Crie um transferidor de 180° ou 360° em PDF para A4 ou Carta. Escolha o diâmetro e a graduação, imprima o modelo e recorte para medir ou traçar ângulos.",
+      },
+      ru: {
+        name: "Транспортир для печати",
+        description:
+          "Создайте PDF с транспортиром на 180° или 360° для бумаги A4 или US Letter. Выберите диаметр и шаг шкалы, распечатайте и вырежьте шаблон для измерения и построения углов.",
+      },
+      sv: {
+        name: "Gradskiva att skriva ut",
+        description:
+          "Skapa en gradskiva på 180° eller 360° som PDF för A4 eller US Letter. Välj diameter och gradering, skriv ut och klipp ut mallen för att mäta eller rita vinklar.",
+      },
+      th: {
+        name: "แบบไม้โปรแทรกเตอร์สำหรับพิมพ์",
+        description:
+          "สร้าง PDF ไม้โปรแทรกเตอร์ 180° หรือ 360° สำหรับกระดาษ A4 หรือ US Letter เลือกเส้นผ่านศูนย์กลางและช่วงขีดแบ่งองศา แล้วพิมพ์และตัดออกมาใช้วัดมุมหรือสร้างมุม",
+      },
+      tr: {
+        name: "Yazdırılabilir açıölçer (iletki)",
+        description:
+          "A4 veya US Letter için 180° ya da 360° açıölçer PDF'si hazırlayın. Çapı ve derece aralığını seçin, şablonu yazdırıp kesin ve açı ölçmek veya çizmek için kullanın.",
+      },
+      vi: {
+        name: "Mẫu thước đo góc để in",
+        description:
+          "Tạo PDF thước đo góc 180° hoặc 360° cho giấy A4 hoặc US Letter. Chọn đường kính và khoảng chia độ, sau đó in và cắt mẫu để đo hoặc vẽ góc.",
+      },
+      "zh-CN": {
+        name: "可打印量角器模板",
+        description:
+          "制作适合 A4 或美式 Letter 纸张的 180° 半圆或 360° 整圆量角器 PDF。自选直径和刻度间隔，打印剪下后即可量角或画角。",
+      },
+      "zh-TW": {
+        name: "可列印的量角器範本",
+        description:
+          "製作適用於 A4 或美規 Letter 紙張的 180° 半圓或 360° 全圓量角器 PDF。自訂直徑與刻度間隔，列印剪下後即可量角或畫角。",
+      },
+    },
+  },
+  {
+    slug: "printable-tape-measure",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "ruler",
+    tags: [
+      "printable tape measure",
+      "printable measuring tape",
+      "paper ruler",
+      "sewing tape measure",
+      "metric ruler",
+      "inch ruler",
+      "actual size PDF",
+    ],
+    locales: {
+      ar: {
+        name: "شريط قياس قابل للطباعة",
+        description:
+          "أنشئ ملف PDF لشريط قياس للخياطة والأشغال اليدوية على ورق A4 أو US Letter. اختر تدريج المليمتر أو كسور البوصة، واطبع بالحجم الفعلي ثم صِل الشرائط المرقّمة.",
+      },
+      de: {
+        name: "Maßband zum Ausdrucken",
+        description:
+          "Erstelle ein Maßband als PDF für A4 oder US Letter mit Millimeter- oder Zollteilung. Drucke es in Originalgröße und verbinde die Streifen zum Nähen oder Basteln.",
+      },
+      en: {
+        name: "Printable Tape Measure",
+        description:
+          "Make a measuring tape PDF for A4 or US Letter. Choose millimeter or fractional inch marks, print at actual size and join the numbered strips for sewing or crafts.",
+      },
+      es: {
+        name: "Cinta métrica para imprimir",
+        description:
+          "Crea una cinta métrica en PDF para A4 o Carta con divisiones en milímetros o fracciones de pulgada. Imprime a tamaño real y une las tiras para costura o manualidades.",
+      },
+      fr: {
+        name: "Mètre ruban à imprimer",
+        description:
+          "Créez un mètre ruban PDF sur A4 ou US Letter, gradué en millimètres ou en fractions de pouce. Imprimez à taille réelle et assemblez les bandes pour la couture ou le bricolage.",
+      },
+      he: {
+        name: "סרט מדידה להדפסה",
+        description:
+          "הכינו קובץ PDF של סרט מדידה לתפירה וליצירה על נייר A4 או US Letter. בחרו שנתות במילימטרים או בשברי אינץ׳, הדפיסו בגודל בפועל וחברו את הרצועות הממוספרות.",
+      },
+      hi: {
+        name: "प्रिंट करने वाला इंची टेप",
+        description:
+          "सिलाई और क्राफ़्ट के लिए A4 या US Letter पर मापने वाले टेप का PDF बनाएँ। मिलीमीटर या इंच के अंशों के निशान चुनें, असली आकार में प्रिंट करें और पट्टियाँ जोड़ें।",
+      },
+      id: {
+        name: "Templat Pita Ukur Siap Cetak",
+        description:
+          "Buat PDF pita ukur untuk kertas A4 atau US Letter. Pilih skala milimeter atau pecahan inci, cetak sesuai ukuran asli, lalu sambung potongan bernomor untuk menjahit atau membuat kerajinan.",
+      },
+      it: {
+        name: "Metro da sarta da stampare",
+        description:
+          "Crea un metro da sarta in PDF per fogli A4 o US Letter, con tacche in millimetri o frazioni di pollice. Stampa in dimensioni effettive e unisci le strisce numerate.",
+      },
+      ja: {
+        name: "印刷して使えるメジャー作成ツール",
+        description:
+          "A4または米国レターサイズで印刷できる紙メジャーのPDFを作成。ミリ単位またはインチの分数目盛りを選び、原寸で印刷して番号順につなぐと、裁縫や工作に使えます。",
+      },
+      ko: {
+        name: "인쇄용 종이 줄자 만들기",
+        description:
+          "A4 또는 미국 레터 용지에 인쇄할 줄자 PDF를 만드세요. 밀리미터 또는 인치 분수 눈금을 선택하고 실제 크기로 인쇄한 뒤 번호순으로 이어 붙여 재봉이나 공예에 활용하세요.",
+      },
+      ms: {
+        name: "Templat Pita Pengukur Boleh Cetak",
+        description:
+          "Sediakan PDF pita pengukur untuk kertas A4 atau US Letter. Pilih senggatan milimeter atau pecahan inci, cetak pada saiz sebenar dan sambungkan jalur bernombor untuk jahitan atau kraf.",
+      },
+      nl: {
+        name: "Meetlint om te printen",
+        description:
+          "Maak een meetlint als PDF voor A4 of US Letter met een schaal in millimeters of fracties van een inch. Print op ware grootte en verbind de stroken voor naaiwerk of knutselwerk.",
+      },
+      no: {
+        name: "Målebånd til utskrift",
+        description:
+          "Lag et målebånd som PDF for A4 eller US Letter med inndeling i millimeter eller brøkdeler av en tomme. Skriv ut i faktisk størrelse og skjøt remsene til søm og hobbyarbeid.",
+      },
+      pl: {
+        name: "Miarka krawiecka do wydruku",
+        description:
+          "Pobierz miarkę w PDF na papier A4 lub US Letter. Wybierz podziałkę w milimetrach lub ułamkach cala, wydrukuj w skali 100% i połącz paski do szycia lub prac ręcznych.",
+      },
+      pt: {
+        name: "Fita métrica para imprimir",
+        description:
+          "Crie um PDF de fita métrica em A4 ou Carta com divisões em milímetros ou frações de polegada. Imprima em tamanho real e una as tiras para costura ou artesanato.",
+      },
+      ru: {
+        name: "Сантиметровая лента для печати",
+        description:
+          "Скачайте PDF с измерительной лентой для шитья и рукоделия на A4 или US Letter. Выберите деления в миллиметрах или долях дюйма, распечатайте в масштабе 100% и склейте полоски.",
+      },
+      sv: {
+        name: "Måttband att skriva ut",
+        description:
+          "Skapa ett måttband som PDF för A4 eller US Letter med gradering i millimeter eller bråkdelar av en tum. Skriv ut i verklig storlek och foga ihop remsorna för sömnad eller pyssel.",
+      },
+      th: {
+        name: "แบบสายวัดกระดาษสำหรับพิมพ์",
+        description:
+          "สร้างไฟล์ PDF สายวัดสำหรับกระดาษ A4 หรือ US Letter เลือกขีดแบ่งเป็นมิลลิเมตรหรือเศษส่วนของนิ้ว พิมพ์ขนาดจริงแล้วต่อแถบตามหมายเลขเพื่อใช้ในงานตัดเย็บหรืองานฝีมือ",
+      },
+      tr: {
+        name: "Yazdırılabilir mezura",
+        description:
+          "Dikiş ve el işleri için A4 veya US Letter boyutunda mezura PDF'si hazırlayın. Milimetre veya inç kesirlerini seçin, gerçek boyutta yazdırıp şeritleri birleştirin.",
+      },
+      vi: {
+        name: "Mẫu thước dây để in",
+        description:
+          "Tạo tệp PDF thước dây cho giấy A4 hoặc US Letter. Chọn vạch chia theo milimét hoặc phân số inch, in đúng kích thước rồi ghép các dải theo số thứ tự để may vá và làm đồ thủ công.",
+      },
+      "zh-CN": {
+        name: "可打印软尺模板",
+        description:
+          "生成 A4 或美式 Letter 纸张的软尺 PDF。选择毫米或英寸分数刻度，按实际大小打印，再按编号拼接纸条，方便量体、裁剪和做手工。",
+      },
+      "zh-TW": {
+        name: "可列印的布尺範本",
+        description:
+          "製作適用於 A4 或美規 Letter 紙張的紙製布尺 PDF。選擇毫米或英吋分數刻度，依實際大小列印並按編號拼接，方便量身、裁縫及手作。",
       },
     },
   },
@@ -137943,6 +140057,143 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rounding-calculator",
+    category: "math",
+    icon: "hash",
+    tags: [
+      "round numbers",
+      "decimal places",
+      "nearest multiple",
+      "rounding calculator",
+      "round to nearest integer",
+      "round up",
+      "round down",
+      "ceiling",
+      "floor",
+      "half even",
+      "banker's rounding",
+      "truncate decimals",
+      "batch rounding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التقريب",
+        description:
+          "قرّب عددًا أو عمودًا إلى منازل عشرية أو أقرب مضاعف، واختر طريقة التعامل مع التعادل وانسخ النتائج.",
+      },
+      de: {
+        name: "Rundungsrechner",
+        description:
+          "Runde eine Zahl oder Spalte auf Dezimalstellen oder das nächste Vielfache. Wähle die Behandlung von Halbwerten sowie Auf- oder Abrunden und kopiere die Ergebnisse in eine Tabelle.",
+      },
+      en: {
+        name: "Rounding Calculator",
+        description:
+          "Round one number or a column to decimal places or the nearest multiple. Choose how to handle ties, round up or down, and copy the results back into a spreadsheet.",
+      },
+      es: {
+        name: "Calculadora de redondeo",
+        description:
+          "Redondea un número o una columna a decimales o al múltiplo más cercano. Elige cómo resolver los empates, redondea hacia arriba o abajo y copia los resultados a una hoja de cálculo.",
+      },
+      fr: {
+        name: "Calculateur d’arrondi",
+        description:
+          "Arrondissez un nombre ou une colonne à un nombre de décimales ou au multiple le plus proche. Choisissez la règle en cas d’égalité, arrondissez vers le haut ou le bas et copiez les résultats dans un tableur.",
+      },
+      he: {
+        name: "מחשבון עיגול",
+        description:
+          "עגלו מספר או עמודה למקומות עשרוניים או לכפולה קרובה. בחרו טיפול בשוויון והעתיקו תוצאות.",
+      },
+      hi: {
+        name: "राउंडिंग कैलकुलेटर",
+        description:
+          "एक संख्या या कॉलम को दशमलव स्थानों या निकटतम गुणज तक गोल करें, बराबरी का नियम चुनें और परिणाम कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pembulatan",
+        description:
+          "Bulatkan angka atau kolom ke tempat desimal atau kelipatan terdekat. Pilih aturan nilai tengah dan salin hasil.",
+      },
+      it: {
+        name: "Calcolatore di arrotondamento",
+        description:
+          "Arrotonda un numero o una colonna a cifre decimali o al multiplo più vicino. Scegli la regola per i casi di parità, arrotonda per eccesso o difetto e copia i risultati nel foglio di calcolo.",
+      },
+      ja: {
+        name: "数値の丸め計算機",
+        description:
+          "数値や数値の列を指定した小数桁または最も近い倍数に丸めます。中間値の処理や切り上げ・切り下げを選び、結果を表計算にコピーできます。",
+      },
+      ko: {
+        name: "반올림 계산기",
+        description:
+          "숫자 하나나 여러 줄을 지정한 소수 자릿수 또는 가장 가까운 배수로 반올림합니다. 중간값 처리와 올림·내림을 선택하고 결과를 스프레드시트에 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembundaran",
+        description:
+          "Bundarkan nombor atau lajur kepada tempat perpuluhan atau gandaan terdekat. Pilih peraturan nilai tengah dan salin hasil.",
+      },
+      nl: {
+        name: "Afrondcalculator",
+        description:
+          "Rond één getal of een kolom af op decimalen of het dichtstbijzijnde veelvoud. Kies hoe grensgevallen worden behandeld, rond naar boven of beneden en kopieer de resultaten naar een spreadsheet.",
+      },
+      no: {
+        name: "Avrundingskalkulator",
+        description:
+          "Avrund ett tall eller en kolonne til desimaler eller nærmeste multiplum. Velg behandling av midtverdier, rund opp eller ned og kopier resultatene til et regneark.",
+      },
+      pl: {
+        name: "Kalkulator zaokrąglania",
+        description:
+          "Zaokrąglij liczbę lub kolumnę do miejsc po przecinku albo najbliższej wielokrotności. Wybierz sposób rozstrzygania połówek, zaokrąglaj w górę lub w dół i kopiuj wyniki do arkusza.",
+      },
+      pt: {
+        name: "Calculadora de arredondamento",
+        description:
+          "Arredonde um número ou uma coluna por casas decimais ou para o múltiplo mais próximo. Escolha como resolver empates, arredonde para cima ou para baixo e copie os resultados para uma planilha.",
+      },
+      ru: {
+        name: "Калькулятор округления",
+        description:
+          "Округляйте одно число или столбец до десятичных знаков либо ближайшего кратного. Выберите правило для половин, округление вверх или вниз и скопируйте результаты в таблицу.",
+      },
+      sv: {
+        name: "Avrundningskalkylator",
+        description:
+          "Avrunda ett tal eller en kolumn till decimaler eller närmaste multipel. Välj hur mittvärden hanteras, avrunda uppåt eller nedåt och kopiera resultaten till ett kalkylblad.",
+      },
+      th: {
+        name: "เครื่องคำนวณการปัดเศษ",
+        description:
+          "ปัดตัวเลขหนึ่งค่าหรือทั้งคอลัมน์ตามตำแหน่งทศนิยมหรือพหุคูณที่ใกล้ที่สุด เลือกวิธีจัดการค่ากึ่งกลาง ปัดขึ้นหรือลง และคัดลอกผลกลับไปยังสเปรดชีต",
+      },
+      tr: {
+        name: "Yuvarlama Hesaplayıcı",
+        description:
+          "Bir sayıyı veya sütunu ondalık basamaklara ya da en yakın kata yuvarlayın. Eşit uzaklıktaki değerlerin nasıl yuvarlanacağını seçin, yukarı veya aşağı yuvarlayın ve sonuçları elektronik tabloya kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính làm tròn số",
+        description:
+          "Làm tròn một số hoặc một cột theo số chữ số thập phân hoặc bội số gần nhất. Chọn cách xử lý giá trị giữa, làm tròn lên hoặc xuống và sao chép kết quả vào bảng tính.",
+      },
+      "zh-CN": {
+        name: "数字舍入计算器",
+        description:
+          "将单个数字或一列数字舍入到指定小数位或最接近的倍数。选择中间值的处理方式、向上或向下取整，并将结果复制回电子表格。",
+      },
+      "zh-TW": {
+        name: "數字進位計算機",
+        description:
+          "將單一數字或一欄數字取至指定小數位或最接近的倍數。選擇中間值的處理方式、無條件進位或捨去，並將結果複製回試算表。",
+      },
+    },
+  },
+  {
     slug: "rowing-pace-calculator",
     category: "time",
     secondaryCategories: ["games"],
@@ -144319,6 +146570,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sign-in-sheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "file-pen-line",
+    tags: [
+      "sign-in sheet",
+      "sign in sheet template",
+      "attendance sheet",
+      "meeting sign-in",
+      "visitor log",
+      "sign out sheet",
+      "event registration",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ورقة الحضور",
+        description:
+          "أنشئ ورقة حضور قابلة للطباعة لاجتماع أو فصل أو فعالية. عدّل عناوين الأعمدة وحدد عدد الصفوف واطبعها أو احفظها بصيغة PDF على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Anwesenheitsliste erstellen",
+        description:
+          "Erstellen Sie eine druckbare Anwesenheitsliste für ein Meeting, einen Kurs oder eine Veranstaltung. Passen Sie Spalten und Zeilenzahl an und drucken oder speichern Sie ein PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Sign-In Sheet Generator",
+        description:
+          "Make a printable sign-in sheet for a meeting, class or event. Edit column headings, set the number of rows and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Crear hoja de asistencia",
+        description:
+          "Crea una hoja de asistencia imprimible para una reunión, clase o evento. Edita las columnas y el número de filas e imprime o guarda un PDF en formato A4 o US Letter.",
+      },
+      fr: {
+        name: "Créer une feuille de présence",
+        description:
+          "Créez une feuille de présence imprimable pour une réunion, un cours ou un événement. Modifiez les colonnes et le nombre de lignes, puis imprimez ou enregistrez un PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "יצירת גיליון נוכחות",
+        description:
+          "יצירת גיליון נוכחות להדפסה לפגישה, לשיעור או לאירוע. אפשר לערוך את כותרות העמודות, לקבוע את מספר השורות ולהדפיס או לשמור כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "उपस्थिति पत्रक बनाएँ",
+        description:
+          "बैठक, कक्षा या कार्यक्रम के लिए प्रिंट करने योग्य उपस्थिति पत्रक बनाएँ। कॉलम के शीर्षक बदलें, पंक्तियों की संख्या तय करें और A4 या US Letter पर प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Daftar Hadir",
+        description:
+          "Buat daftar hadir siap cetak untuk rapat, kelas, atau acara. Ubah judul kolom, atur jumlah baris, lalu cetak atau simpan sebagai PDF pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Crea foglio presenze",
+        description:
+          "Crea un foglio presenze stampabile per una riunione, una lezione o un evento. Modifica le colonne e il numero di righe, poi stampa o salva un PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "受付名簿ジェネレーター",
+        description:
+          "会議、授業、イベント用の印刷できる受付名簿を作成します。列見出しと行数を設定し、A4 または US Letter で印刷、PDF 保存できます。",
+      },
+      ko: {
+        name: "서명부 생성기",
+        description:
+          "회의, 수업 또는 행사에 사용할 인쇄용 서명부를 만드세요. 열 제목과 행 수를 설정하고 A4 또는 US Letter로 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Senarai Kehadiran",
+        description:
+          "Buat senarai kehadiran untuk mesyuarat, kelas atau acara yang boleh dicetak. Edit tajuk lajur, tetapkan bilangan baris dan cetak atau simpan PDF pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Presentielijst maken",
+        description:
+          "Maak een afdrukbare presentielijst voor een vergadering, les of evenement. Pas de kolommen en het aantal rijen aan en druk af of sla een pdf op in A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Lag oppmøteliste",
+        description:
+          "Lag en utskriftsklar oppmøteliste for et møte, en klasse eller et arrangement. Endre kolonneoverskrifter og antall rader, og skriv ut eller lagre en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator listy obecności",
+        description:
+          "Utwórz listę obecności do wydruku na spotkanie, zajęcia lub wydarzenie. Zmień nagłówki kolumn, ustaw liczbę wierszy i wydrukuj listę albo zapisz PDF na papierze A4 lub US Letter.",
+      },
+      pt: {
+        name: "Criar folha de presenças",
+        description:
+          "Crie uma folha de presenças imprimível para uma reunião, aula ou evento. Edite as colunas e o número de linhas e imprima ou guarde um PDF em A4 ou US Letter.",
+      },
+      ru: {
+        name: "Создать лист регистрации",
+        description:
+          "Создайте лист регистрации для встречи, занятия или мероприятия. Измените заголовки столбцов, задайте число строк и распечатайте лист или сохраните PDF на бумаге A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa närvarolista",
+        description:
+          "Skapa en utskrivbar närvarolista för ett möte, en lektion eller ett evenemang. Ändra kolumnrubriker och antal rader och skriv ut eller spara en PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบลงชื่อ",
+        description:
+          "สร้างใบลงชื่อสำหรับการประชุม ชั้นเรียน หรือกิจกรรมที่พร้อมพิมพ์ แก้ไขหัวคอลัมน์ กำหนดจำนวนแถว และพิมพ์หรือบันทึก PDF บนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "İmza Listesi Oluşturucu",
+        description:
+          "Toplantı, ders veya etkinlik için yazdırılabilir bir imza listesi oluşturun. Sütun başlıklarını düzenleyin, satır sayısını belirleyin ve A4 veya US Letter üzerinde yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo bảng điểm danh",
+        description:
+          "Tạo bảng điểm danh có thể in cho cuộc họp, lớp học hoặc sự kiện. Sửa tiêu đề cột, đặt số dòng và in hoặc lưu PDF trên khổ A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "签到表生成器",
+        description:
+          "为会议、课程或活动制作可打印的签到表。编辑列标题、设置行数，并以 A4 或美式 Letter 纸张打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "簽到表產生器",
+        description:
+          "製作適用於會議、課程或活動的可列印簽到表。編輯欄位標題、設定列數，並以 A4 或美式 Letter 列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "sign-pdf",
     category: "pdf",
     icon: "signature",
@@ -147454,6 +149838,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "split-excel-by-column",
+    category: "spreadsheet",
+    icon: "split",
+    tags: [
+      "split Excel by column value",
+      "split worksheet into files",
+      "group rows",
+      "Excel splitter",
+      "XLSX",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم Excel حسب قيمة العمود",
+        description:
+          "قسّم ورقة Excel إلى ملفات XLSX منفصلة حسب المنطقة أو العميل أو أي قيمة في عمود. راجع أعداد الصفوف ونزّل الملفات المجمعة في ملف ZIP.",
+      },
+      de: {
+        name: "Excel nach Spaltenwert aufteilen",
+        description:
+          "Ein Excel-Arbeitsblatt nach Region, Kunde oder einem anderen Spaltenwert in einzelne XLSX-Dateien aufteilen. Zeilenzahlen prüfen und die Dateien als ZIP herunterladen.",
+      },
+      en: {
+        name: "Split Excel by Column Value",
+        description:
+          "Split one Excel sheet into separate XLSX files by region, customer or any column value. Preview row counts and download the grouped files as a ZIP.",
+      },
+      es: {
+        name: "Dividir Excel por valor de columna",
+        description:
+          "Divide una hoja de Excel en archivos XLSX por región, cliente u otro valor de columna. Revisa el número de filas y descarga los archivos agrupados en un ZIP.",
+      },
+      fr: {
+        name: "Diviser Excel par valeur de colonne",
+        description:
+          "Divisez une feuille Excel en fichiers XLSX par région, client ou autre valeur de colonne. Vérifiez le nombre de lignes et téléchargez les fichiers groupés dans un ZIP.",
+      },
+      he: {
+        name: "פיצול Excel לפי ערך בעמודה",
+        description:
+          "פיצול גיליון Excel לקובצי XLSX נפרדים לפי אזור, לקוח או כל ערך בעמודה. אפשר לבדוק את מספר השורות ולהוריד את הקבצים המקובצים כקובץ ZIP.",
+      },
+      hi: {
+        name: "कॉलम मान से Excel विभाजित करें",
+        description:
+          "क्षेत्र, ग्राहक या किसी भी कॉलम मान के आधार पर एक Excel शीट को अलग XLSX फ़ाइलों में बाँटें। पंक्तियों की संख्या देखें और समूहों को ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pisahkan Excel berdasarkan nilai kolom",
+        description:
+          "Pisahkan satu lembar Excel menjadi beberapa file XLSX berdasarkan wilayah, pelanggan, atau nilai kolom lainnya. Pratinjau jumlah baris dan unduh file kelompok sebagai ZIP.",
+      },
+      it: {
+        name: "Dividere Excel per valore di colonna",
+        description:
+          "Dividi un foglio Excel in file XLSX separati per regione, cliente o altro valore di colonna. Controlla il numero di righe e scarica i file raggruppati in uno ZIP.",
+      },
+      ja: {
+        name: "列の値でExcelを分割",
+        description:
+          "地域や顧客などの列の値に基づいて、Excelワークシートを複数のXLSXファイルに分割します。行数を確認し、ZIPでダウンロードできます。",
+      },
+      ko: {
+        name: "열 값으로 Excel 분할",
+        description:
+          "지역, 고객 등 열 값을 기준으로 Excel 워크시트를 여러 XLSX 파일로 나눕니다. 행 수를 미리 보고 그룹별 파일을 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pisahkan Excel mengikut nilai lajur",
+        description:
+          "Pisahkan satu helaian Excel kepada fail XLSX mengikut wilayah, pelanggan atau sebarang nilai lajur. Pratonton bilangan baris dan muat turun fail kumpulan sebagai ZIP.",
+      },
+      nl: {
+        name: "Excel splitsen op kolomwaarde",
+        description:
+          "Splits één Excel-werkblad in XLSX-bestanden op regio, klant of een andere kolomwaarde. Bekijk het aantal rijen en download de groepen als ZIP.",
+      },
+      no: {
+        name: "Del Excel etter kolonneverdi",
+        description:
+          "Del ett Excel-ark i separate XLSX-filer etter region, kunde eller en annen kolonneverdi. Kontroller antall rader og last ned gruppene som en ZIP-fil.",
+      },
+      pl: {
+        name: "Podziel Excel według wartości w kolumnie",
+        description:
+          "Podziel arkusz Excel na osobne pliki XLSX według regionu, klienta lub innej wartości w kolumnie. Sprawdź liczbę wierszy i pobierz pliki w archiwum ZIP.",
+      },
+      pt: {
+        name: "Dividir Excel por valor da coluna",
+        description:
+          "Divida uma planilha Excel em arquivos XLSX por região, cliente ou outro valor de coluna. Confira a quantidade de linhas e baixe os arquivos agrupados em um ZIP.",
+      },
+      ru: {
+        name: "Разделить Excel по значению столбца",
+        description:
+          "Разделите лист Excel на отдельные файлы XLSX по региону, клиенту или другому значению столбца. Проверьте число строк и скачайте файлы в ZIP.",
+      },
+      sv: {
+        name: "Dela upp Excel efter kolumnvärde",
+        description:
+          "Dela upp ett Excel-blad i separata XLSX-filer efter region, kund eller annat kolumnvärde. Kontrollera antalet rader och hämta grupperna som en ZIP-fil.",
+      },
+      th: {
+        name: "แยก Excel ตามค่าในคอลัมน์",
+        description:
+          "แยกแผ่นงาน Excel เป็นไฟล์ XLSX ตามภูมิภาค ลูกค้า หรือค่าในคอลัมน์ ดูจำนวนแถวและดาวน์โหลดไฟล์แต่ละกลุ่มเป็น ZIP",
+      },
+      tr: {
+        name: "Excel’i sütun değerine göre böl",
+        description:
+          "Bir Excel çalışma sayfasını bölgeye, müşteriye veya başka bir sütun değerine göre ayrı XLSX dosyalarına bölün. Satır sayılarını kontrol edip gruplandırılmış dosyaları ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Tách Excel theo giá trị cột",
+        description:
+          "Tách một trang tính Excel thành các tệp XLSX theo khu vực, khách hàng hoặc giá trị cột bất kỳ. Xem trước số hàng và tải các tệp nhóm dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "按列值拆分 Excel",
+        description:
+          "按地区、客户或任意列值将一个 Excel 工作表拆分为多个 XLSX 文件。预览行数并以 ZIP 下载分组文件。",
+      },
+      "zh-TW": {
+        name: "依欄位值拆分 Excel",
+        description:
+          "依地區、客戶或任意欄位值將一個 Excel 工作表拆分為多個 XLSX 檔案。預覽列數並以 ZIP 下載分組檔案。",
+      },
+    },
+  },
+  {
     slug: "split-pdf-pages-in-half",
     category: "pdf",
     icon: "columns-2",
@@ -147581,6 +150095,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "將 PDF 頁面一分為二",
         description:
           "將掃描的書籍跨頁拆成單頁。縱向或橫向分割 PDF 頁面，調整切割位置和閱讀順序，並保留完整封面。",
+      },
+    },
+  },
+  {
+    slug: "spoke-length-calculator",
+    category: "science",
+    icon: "bike",
+    tags: [
+      "spoke length calculator",
+      "wheel building",
+      "bicycle spokes",
+      "rim ERD",
+      "hub flange",
+      "J-bend",
+      "spoke lacing",
+      "3 cross",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول أسلاك العجلة",
+        description:
+          "احسب طول أسلاك الدراجة يمينًا ويسارًا بالمليمتر من قطر الطوق الفعال وأبعاد حافتي المحور وعدد الأسلاك ونمط تشبيكها.",
+      },
+      de: {
+        name: "Speichenlänge berechnen",
+        description:
+          "Berechne die linken und rechten Fahrradspeichenlängen in Millimetern aus Felgen-ERD, Nabenflanschmaßen, Speichenzahl und Einspeichmuster.",
+      },
+      en: {
+        name: "Spoke Length Calculator",
+        description:
+          "Calculate left and right bicycle spoke lengths in millimeters from rim ERD, hub flange dimensions, spoke count and lacing pattern.",
+      },
+      es: {
+        name: "Calculadora de longitud de radios",
+        description:
+          "Calcula en milímetros la longitud de los radios izquierdo y derecho a partir del ERD de la llanta, las medidas de las bridas, el número de radios y el radiado.",
+      },
+      fr: {
+        name: "Calculateur de longueur de rayons",
+        description:
+          "Calculez en millimètres les longueurs de rayons gauche et droite à partir de l’ERD de la jante, des dimensions des flasques, du nombre de rayons et du rayonnage.",
+      },
+      he: {
+        name: "מחשבון אורך שפיצים",
+        description:
+          "חישוב אורך השפיצים השמאליים והימניים במילימטרים לפי ERD של החישוק, מידות אוגני הנאבה, מספר השפיצים ותבנית השזירה.",
+      },
+      hi: {
+        name: "स्पोक लंबाई कैलकुलेटर",
+        description:
+          "रिम ERD, हब फ्लैंज के माप, स्पोक की संख्या और लेसिंग पैटर्न से साइकिल के बाएँ और दाएँ स्पोक की लंबाई मिलीमीटर में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Jari-jari",
+        description:
+          "Hitung panjang jari-jari sepeda kiri dan kanan dalam milimeter dari ERD pelek, ukuran flens hub, jumlah jari-jari, dan pola anyaman.",
+      },
+      it: {
+        name: "Calcolatore lunghezza raggi",
+        description:
+          "Calcola in millimetri la lunghezza dei raggi sinistri e destri da ERD del cerchio, misure delle flange, numero di raggi e schema di incrocio.",
+      },
+      ja: {
+        name: "スポーク長計算機",
+        description:
+          "リムの ERD、ハブフランジの寸法、スポーク本数と組み方から左右のスポーク長をミリメートルで計算します。",
+      },
+      ko: {
+        name: "스포크 길이 계산기",
+        description:
+          "림 ERD, 허브 플랜지 치수, 스포크 수와 엮는 방식으로 자전거 좌우 스포크 길이를 밀리미터로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Jejari",
+        description:
+          "Kira panjang jejari basikal kiri dan kanan dalam milimeter daripada ERD rim, ukuran bebibir hab, bilangan jejari dan corak susunan.",
+      },
+      nl: {
+        name: "Spaaklengte berekenen",
+        description:
+          "Bereken de linker en rechter spaaklengte in millimeters op basis van de ERD van de velg, naafflensmaten, het aantal spaken en het spaakpatroon.",
+      },
+      no: {
+        name: "Beregn eikelengde",
+        description:
+          "Beregn venstre og høyre eikelengde i millimeter fra felgens ERD, navflensenes mål, antall eiker og flettemønster.",
+      },
+      pl: {
+        name: "Kalkulator długości szprych",
+        description:
+          "Oblicz długość lewej i prawej szprychy rowerowej w milimetrach na podstawie ERD obręczy, wymiarów kołnierzy piasty, liczby szprych i sposobu zaplotu.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de raios",
+        description:
+          "Calcule em milímetros os comprimentos dos raios esquerdo e direito a partir do ERD do aro, das medidas das flanges, do número de raios e do padrão de raiamento.",
+      },
+      ru: {
+        name: "Калькулятор длины спиц",
+        description:
+          "Рассчитайте длину левых и правых спиц велосипеда в миллиметрах по ERD обода, размерам фланцев втулки, числу спиц и схеме спицовки.",
+      },
+      sv: {
+        name: "Beräkna ekerlängd",
+        description:
+          "Beräkna vänster och höger ekerlängd i millimeter utifrån fälgens ERD, navflänsarnas mått, antal ekrar och ekringsmönster.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวซี่ลวด",
+        description:
+          "คำนวณความยาวซี่ลวดจักรยานด้านซ้ายและขวาเป็นมิลลิเมตรจาก ERD ขอบล้อ ขนาดหน้าแปลนดุม จำนวนซี่ลวด และรูปแบบการสาน",
+      },
+      tr: {
+        name: "Jant teli boyu hesaplayıcı",
+        description:
+          "Jant ERD değeri, göbek flanşı ölçüleri, tel sayısı ve örme düzeninden bisikletin sol ve sağ tel boylarını milimetre cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính chiều dài nan hoa",
+        description:
+          "Tính chiều dài nan hoa bên trái và phải bằng milimét từ ERD vành, kích thước mặt bích moay-ơ, số nan và kiểu đan.",
+      },
+      "zh-CN": {
+        name: "辐条长度计算器",
+        description:
+          "根据轮圈 ERD、花鼓法兰尺寸、辐条数量和编法，计算自行车左右辐条长度（毫米）。",
+      },
+      "zh-TW": {
+        name: "輻條長度計算器",
+        description:
+          "根據輪圈 ERD、花鼓法蘭尺寸、輻條數量與編法，計算自行車左右輻條長度（毫米）。",
       },
     },
   },
@@ -160722,6 +163368,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "type-scale-calculator",
+    category: "web",
+    icon: "a-large-small",
+    tags: [
+      "type scale calculator",
+      "typography scale generator",
+      "modular scale",
+      "font size",
+      "CSS variables",
+      "rem",
+      "px",
+      "heading sizes",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تدرّج أحجام الخط",
+        description:
+          "أنشئ تدرّجًا لأحجام الخط من حجم أساسي ونسبة ثابتة. عاين نصك بكل حجم، وقارن القيم بوحدتي px وrem، وانسخ متغيّرات CSS لتصميمك.",
+      },
+      de: {
+        name: "Schriftgrößen-Rechner für Typografie",
+        description:
+          "Erstelle eine typografische Skala aus Basisgröße und Skalierungsfaktor. Sieh dir deinen Text in jeder Größe an, vergleiche px mit rem und kopiere die CSS-Variablen.",
+      },
+      en: {
+        name: "Type Scale Calculator",
+        description:
+          "Build a typography scale from a base font size and ratio. Preview your text at each size, compare px and rem, and copy CSS variables for your design.",
+      },
+      es: {
+        name: "Calculadora de escala tipográfica",
+        description:
+          "Crea una escala tipográfica a partir de un tamaño de fuente base y un factor de escala. Previsualiza el texto, compara px y rem y copia las variables CSS.",
+      },
+      fr: {
+        name: "Calculateur d’échelle typographique",
+        description:
+          "Créez une échelle typographique à partir d’une taille de base et d’un ratio. Prévisualisez votre texte à chaque taille, comparez les px et les rem et copiez les variables CSS.",
+      },
+      he: {
+        name: "מחשבון סולם גדלי גופן",
+        description:
+          "צרו סולם גדלים לפי גודל גופן בסיסי ויחס קבוע. צפו בטקסט בכל גודל, השוו בין ערכים ביחידות px ו־rem והעתיקו משתני CSS לעיצוב שלכם.",
+      },
+      hi: {
+        name: "फ़ॉन्ट साइज़ स्केल कैलकुलेटर",
+        description:
+          "बेस फ़ॉन्ट साइज़ और अनुपात से टाइपोग्राफ़ी स्केल बनाएँ। हर साइज़ में अपना टेक्स्ट देखें, px और rem की तुलना करें और CSS वेरिएबल कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Skala Tipografi",
+        description:
+          "Buat skala tipografi dari ukuran font dasar dan rasio. Pratinjau teks di setiap ukuran, bandingkan nilai px dan rem, lalu salin variabel CSS untuk desain Anda.",
+      },
+      it: {
+        name: "Calcolatore di scala tipografica",
+        description:
+          "Crea una scala tipografica a partire dalla dimensione di base del testo e da un rapporto. Visualizza il testo a ogni dimensione, confronta px e rem e copia le variabili CSS.",
+      },
+      ja: {
+        name: "タイプスケール計算ツール",
+        description:
+          "基準のフォントサイズと倍率から、Web デザイン用のタイプスケールを作成。各サイズでテキストをプレビューし、px と rem の値を比較して CSS 変数をコピーできます。",
+      },
+      ko: {
+        name: "타입 스케일 계산기",
+        description:
+          "기준 글자 크기와 배율로 웹 타이포그래피 스케일을 만드세요. 단계별로 문구를 미리 보고 px과 rem 값을 비교한 뒤 CSS 변수를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Skala Tipografi",
+        description:
+          "Bina skala tipografi berdasarkan saiz fon asas dan nisbah. Pratonton teks pada setiap saiz, bandingkan nilai px dan rem, kemudian salin pemboleh ubah CSS.",
+      },
+      nl: {
+        name: "Typografische schaal berekenen",
+        description:
+          "Maak een typografische schaal met een basislettergrootte en een schaalfactor. Bekijk je tekst in elk formaat, vergelijk px en rem en kopieer de CSS-variabelen.",
+      },
+      no: {
+        name: "Kalkulator for typografisk skala",
+        description:
+          "Lag en typografisk skala ut fra en grunnstørrelse og en skaleringsfaktor. Se teksten i hver størrelse, sammenlign px og rem og kopier CSS-variablene.",
+      },
+      pl: {
+        name: "Kalkulator skali typograficznej",
+        description:
+          "Utwórz skalę typograficzną na podstawie bazowego rozmiaru pisma i mnożnika. Zobacz tekst w każdym rozmiarze, porównaj px i rem i skopiuj zmienne CSS.",
+      },
+      pt: {
+        name: "Calculadora de escala tipográfica",
+        description:
+          "Crie uma escala tipográfica a partir do tamanho base da fonte e de uma razão. Veja seu texto em cada tamanho, compare px e rem e copie as variáveis CSS.",
+      },
+      ru: {
+        name: "Калькулятор типографической шкалы",
+        description:
+          "Постройте шкалу размеров шрифта по базовому размеру и коэффициенту. Оцените текст в каждом размере, сравните значения в px и rem и скопируйте CSS-переменные.",
+      },
+      sv: {
+        name: "Kalkylator för typografisk skala",
+        description:
+          "Skapa en typografisk skala utifrån en grundstorlek och en skalfaktor. Förhandsgranska texten i varje storlek, jämför px och rem och kopiera CSS-variablerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณสเกลขนาดตัวอักษร",
+        description:
+          "กำหนดขนาดตัวอักษรเริ่มต้นและอัตราส่วนเพื่อสร้างชุดขนาดตัวอักษรสำหรับเว็บไซต์ ดูตัวอย่างข้อความทุกขนาด เปรียบเทียบค่า px กับ rem และคัดลอกตัวแปร CSS",
+      },
+      tr: {
+        name: "Tipografi Ölçeği Hesaplama",
+        description:
+          "Temel yazı boyutu ve ölçek oranıyla tipografik bir ölçek oluşturun. Metni her boyutta önizleyin, px ve rem değerlerini karşılaştırın ve CSS değişkenlerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính thang cỡ chữ",
+        description:
+          "Tạo thang cỡ chữ từ cỡ chữ cơ sở và tỷ lệ giữa các bậc. Xem trước văn bản ở từng cỡ, so sánh giá trị px và rem rồi sao chép các biến CSS.",
+      },
+      "zh-CN": {
+        name: "字号比例计算器",
+        description:
+          "根据基准字号和缩放比例生成网页排版的字号阶梯。逐级预览同一段文字的显示效果，对照 px 和 rem 数值，一键复制 CSS 变量。",
+      },
+      "zh-TW": {
+        name: "字級比例計算機",
+        description:
+          "依基準字級與縮放比例建立網頁排版的字級階層。預覽同一段文字在各字級的效果，比較 px 和 rem 數值，並複製 CSS 變數。",
+      },
+    },
+  },
+  {
     slug: "typing-speed-test",
     category: "text",
     secondaryCategories: ["device"],
@@ -170382,6 +173160,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "水硬度換算器",
         description:
           "換算水硬度的 CaCO₃ 當量 mg/L、ppm、°dH、°fH、°Clark、每美制加侖格令及 mmol/L，將水質報告與洗碗機或軟水器設定表比對。",
+      },
+    },
+  },
+  {
+    slug: "water-heating-time-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water heating time",
+      "kettle boiling time",
+      "electric water heater",
+      "tank heating",
+      "kWh",
+      "heater wattage",
+      "water temperature rise",
+      "thermal energy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت تسخين الماء",
+        description:
+          "قدّر وقت تسخين الماء بسخان كهربائي والطاقة المستهلكة بالكيلوواط ساعة باستخدام الحجم والحرارة والقدرة والكفاءة.",
+      },
+      de: {
+        name: "Wassererwärmungszeit berechnen",
+        description:
+          "Schätze Aufheizzeit und Stromverbrauch eines elektrischen Heizgeräts. Gib Liter oder US-Gallonen, Temperaturen, Leistung und Wirkungsgrad ein.",
+      },
+      en: {
+        name: "Water Heating Time Calculator",
+        description:
+          "Estimate how long an electric heater takes to heat water and how many kWh it uses. Enter liters or US gallons, temperatures, heater power and efficiency.",
+      },
+      es: {
+        name: "Calculadora de tiempo para calentar agua",
+        description:
+          "Estima cuánto tarda un calentador eléctrico en calentar agua y cuántos kWh consume. Introduce litros o galones estadounidenses, temperaturas, potencia y eficiencia.",
+      },
+      fr: {
+        name: "Calculateur de temps de chauffe de l’eau",
+        description:
+          "Estimez le temps nécessaire à un appareil électrique pour chauffer l’eau et sa consommation en kWh. Saisissez litres ou gallons américains, températures, puissance et rendement.",
+      },
+      he: {
+        name: "מחשבון זמן חימום מים",
+        description:
+          "העריכו זמן חימום וצריכת חשמל של מחמם חשמלי לפי נפח, טמפרטורות, הספק ונצילות.",
+      },
+      hi: {
+        name: "पानी गर्म होने का समय कैलकुलेटर",
+        description:
+          "पानी की मात्रा, तापमान, हीटर की इनपुट पावर और दक्षता से समय और बिजली की kWh खपत का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pemanasan Air",
+        description:
+          "Perkirakan waktu pemanas listrik memanaskan air dan pemakaian kWh dari volume, suhu, daya masukan, dan efisiensi.",
+      },
+      it: {
+        name: "Calcolatore tempo di riscaldamento dell’acqua",
+        description:
+          "Stima il tempo e i kWh necessari a un riscaldatore elettrico. Inserisci litri o galloni USA, temperature, potenza ed efficienza.",
+      },
+      ja: {
+        name: "水の加熱時間計算ツール",
+        description:
+          "電気ヒーターで水を温める時間と消費電力量を推定します。リットルまたは米ガロンの水量、温度、ヒーターの入力電力、効率を入力します。",
+      },
+      ko: {
+        name: "물 가열 시간 계산기",
+        description:
+          "전기 히터로 물을 가열하는 데 걸리는 시간과 소비 전력량을 추정합니다. 리터 또는 미국 갤런, 온도, 히터 입력 전력과 효율을 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pemanasan Air",
+        description:
+          "Anggarkan masa pemanas elektrik memanaskan air dan penggunaan kWh daripada isi padu, suhu, kuasa input dan kecekapan.",
+      },
+      nl: {
+        name: "Opwarmtijd van water berekenen",
+        description:
+          "Schat hoe lang een elektrische verwarmer water opwarmt en hoeveel kWh dat kost. Vul liters of Amerikaanse gallons, temperaturen, vermogen en rendement in.",
+      },
+      no: {
+        name: "Kalkulator for oppvarmingstid av vann",
+        description:
+          "Beregn anslått oppvarmingstid og strømforbruk for en elektrisk varmer. Oppgi liter eller amerikanske gallon, temperaturer, effekt og virkningsgrad.",
+      },
+      pl: {
+        name: "Kalkulator czasu podgrzewania wody",
+        description:
+          "Oszacuj czas podgrzewania wody grzałką elektryczną i zużycie energii w kWh. Wpisz litry lub galony amerykańskie, temperatury, moc i sprawność.",
+      },
+      pt: {
+        name: "Calculadora de tempo para aquecer água",
+        description:
+          "Estime quanto tempo um aquecedor elétrico leva para aquecer água e quantos kWh consome. Informe litros ou galões americanos, temperaturas, potência e eficiência.",
+      },
+      ru: {
+        name: "Калькулятор времени нагрева воды",
+        description:
+          "Оцените время нагрева воды электрическим нагревателем и расход электроэнергии в кВт·ч. Введите литры или американские галлоны, температуры, мощность и КПД.",
+      },
+      sv: {
+        name: "Kalkylator för uppvärmningstid av vatten",
+        description:
+          "Uppskatta hur lång tid en elektrisk värmare tar och hur många kWh som används. Ange liter eller amerikanska gallon, temperaturer, effekt och verkningsgrad.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาต้มน้ำ",
+        description:
+          "ประมาณเวลาที่เครื่องทำความร้อนไฟฟ้าใช้ต้มน้ำและพลังงาน kWh จากปริมาตร อุณหภูมิ กำลังไฟฟ้า และประสิทธิภาพ",
+      },
+      tr: {
+        name: "Su Isıtma Süresi Hesaplayıcı",
+        description:
+          "Elektrikli ısıtıcının suyu ısıtma süresini ve tükettiği kWh miktarını tahmin edin. Litre veya ABD galonu, sıcaklıklar, ısıtıcı gücü ve verim girin.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian đun nước",
+        description:
+          "Ước tính thời gian và điện năng kWh để thiết bị điện đun nước theo thể tích, nhiệt độ, công suất đầu vào và hiệu suất.",
+      },
+      "zh-CN": {
+        name: "水加热时间计算器",
+        description:
+          "估算电加热器加热水所需的时间和耗电量。输入升或美制加仑、水温、加热器功率和效率。",
+      },
+      "zh-TW": {
+        name: "水加熱時間計算機",
+        description:
+          "估算電加熱器加熱水所需的時間和耗電量。輸入公升或美制加侖、水溫、加熱器功率和效率。",
       },
     },
   },

@@ -1,0 +1,19 @@
+{
+  "settings": "Tetapan jangka sudut",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "shape": "Bentuk",
+  "half": "Separuh bulatan 180°",
+  "full": "Bulatan penuh 360°",
+  "diameter": "Diameter",
+  "step": "Senggatan terkecil",
+  "fill": "Muatkan sebanyak mungkin pada satu halaman",
+  "count": "Bilangan setiap halaman",
+  "download": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dihasilkan. Cuba lagi.",
+  "preview": "Pratonton halaman",
+  "check": "Cetak pada saiz sebenar (100%). Pastikan lebar dan tinggi segi empat sama semakan masing-masing 20 mm. Gunting mengikut tepi luar dan buang bahagian yang dikelilingi garisan putus-putus.",
+  "halfGuide": "Gunakan skala yang bermula dengan sifar pada lengan pertama sudut. Skala luar bermula di kiri dan skala dalam di kanan.",
+  "fullGuide": "Baca dari sifar di sebelah kanan mengikut arah lawan jam. Bahagian atas menunjukkan 90°, kiri 180° dan bawah 270°."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator skali typograficznej",
+  "description": "Utwórz skalę typograficzną na podstawie bazowego rozmiaru pisma i mnożnika. Zobacz tekst w każdym rozmiarze, porównaj px i rem i skopiuj zmienne CSS."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "JSON 输入",
+  "inputHint": "粘贴 JSON 对象或数组",
+  "openFile": "打开 JSON",
+  "example": "加载示例",
+  "clear": "清空",
+  "output": "PHP 数组",
+  "empty": "粘贴 JSON 或加载示例以预览数组。",
+  "copy": "复制数组",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "下载 .php",
+  "hint": "直接复制数组。下载的文件会添加 <?php 和 return 语句。",
+  "invalidJson": "检查 JSON 语法和 Unicode 转义，并删除重复键。",
+  "root": "最外层的值必须是 JSON 对象或数组。",
+  "number": "数字超出了 64 位 PHP 的范围。请将大型标识符放在引号中以保留所有数字。",
+  "large": "UTF-8 JSON 最大为 256 KiB、32 层和 20,000 个值。",
+  "reading": "正在读取文件…",
+  "fileError": "无法读取文件。请选择 UTF-8 JSON 文件。"
+}

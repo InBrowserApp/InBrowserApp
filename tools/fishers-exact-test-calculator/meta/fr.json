@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du test exact de Fisher",
+  "description": "Saisissez un tableau de contingence 2×2 pour calculer le test exact de Fisher. Comparez les valeurs p bilatérale et unilatérales et obtenez le rapport des cotes observé pour deux groupes."
+}

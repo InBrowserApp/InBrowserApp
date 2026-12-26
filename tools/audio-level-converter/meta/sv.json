@@ -1,0 +1,4 @@
+{
+  "name": "Omvandlare för dBu, dBV och volt",
+  "description": "Omvandla linjenivåer mellan dBu, dBV och RMS-volt. Se topp- och topp-till-topp-spänning för en sinusvåg, med exempel på +4 dBu och −10 dBV."
+}

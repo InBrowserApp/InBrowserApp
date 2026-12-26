@@ -1,0 +1,13 @@
+{
+  "edit": "Wijzig een waarde om de andere om te rekenen.",
+  "rms": "RMS-spanning",
+  "peak": "Piekspanning",
+  "pp": "Piek-piekspanning",
+  "note": "Piekwaarden gaan uit van een sinus rond nul.",
+  "voltageError": "Vul een spanning groter dan nul in.",
+  "levelError": "Voer een geldig niveau in decibel in.",
+  "clear": "Wissen",
+  "copy": "Waarden kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

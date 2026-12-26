@@ -1,0 +1,19 @@
+{
+  "monthly": "Ricavo mensile per cliente",
+  "churn": "Churn mensile clienti (%)",
+  "margin": "Margine lordo (%)",
+  "cac": "Costo di acquisizione cliente (facoltativo)",
+  "hint": "Usa la stessa valuta per ricavi e acquisizione.",
+  "ltv": "Utile lordo nel tempo (LTV)",
+  "months": "Mesi pagati previsti",
+  "revenue": "Ricavi nel tempo",
+  "ratio": "Rapporto LTV/CAC",
+  "positive": "Inserisci un importo maggiore di zero.",
+  "churnError": "Inserisci un tasso superiore a 0% e fino al 100%. Con churn zero la durata non è finita.",
+  "marginError": "Inserisci una percentuale da 0 a 100.",
+  "reset": "Ripristina esempio",
+  "missing": "Inserisci ricavo mensile, churn e margine lordo.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
