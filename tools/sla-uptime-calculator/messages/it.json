@@ -1,0 +1,20 @@
+{
+  "target": "Obiettivo di disponibilità (%)",
+  "days": "Periodo (giorni)",
+  "minutes": "Tempo di inattività effettivo (minuti, facoltativo)",
+  "targetError": "Inserisci un valore da 0 a 100 con al massimo 6 decimali.",
+  "daysError": "Inserisci un numero intero da 1 a 366.",
+  "minutesError": "Inserisci un numero non negativo con al massimo 3 decimali.",
+  "tooLong": "Il tempo di inattività non può superare l’intero periodo.",
+  "allowed": "Tempo di inattività consentito",
+  "measured": "Disponibilità effettiva",
+  "remaining": "Tempo di inattività residuo",
+  "excess": "Superamento del limite",
+  "used": "Tempo di inattività registrato",
+  "other": "Tempo di inattività consentito per periodo",
+  "empty": "Inserisci un obiettivo di disponibilità e un periodo.",
+  "reset": "Reimposta",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

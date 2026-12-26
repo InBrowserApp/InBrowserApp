@@ -1,0 +1,4 @@
+{
+  "name": "SLA Uptime Calculator",
+  "description": "Calculate allowed downtime for any uptime target. Compare daily, weekly, monthly and yearly limits, then check how much downtime you have left."
+}

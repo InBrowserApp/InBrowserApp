@@ -1,0 +1,20 @@
+{
+  "target": "Kullanılabilirlik hedefi (%)",
+  "days": "Dönem (gün)",
+  "minutes": "Gerçekleşen kesinti süresi (dakika, isteğe bağlı)",
+  "targetError": "0 ile 100 arasında en fazla 6 ondalık basamaklı bir değer girin.",
+  "daysError": "1 ile 366 arasında bir tam sayı girin.",
+  "minutesError": "En fazla 3 ondalık basamaklı, negatif olmayan bir sayı girin.",
+  "tooLong": "Kesinti süresi dönemin tamamını aşamaz.",
+  "allowed": "İzin verilen kesinti süresi",
+  "measured": "Gerçekleşen kullanılabilirlik",
+  "remaining": "Kalan kesinti süresi",
+  "excess": "Sınır aşımı",
+  "used": "Kaydedilen kesinti süresi",
+  "other": "Döneme göre izin verilen kesinti",
+  "empty": "Sınırı görmek için kullanılabilirlik hedefi ve dönem girin.",
+  "reset": "Sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

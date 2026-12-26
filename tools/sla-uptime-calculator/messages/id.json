@@ -1,0 +1,20 @@
+{
+  "target": "Target waktu aktif (%)",
+  "days": "Periode (hari)",
+  "minutes": "Waktu henti aktual (menit, opsional)",
+  "targetError": "Masukkan nilai 0 hingga 100 dengan maksimal 6 angka desimal.",
+  "daysError": "Masukkan bilangan bulat dari 1 hingga 366.",
+  "minutesError": "Masukkan angka tidak negatif dengan maksimal 3 angka desimal.",
+  "tooLong": "Waktu henti tidak boleh melebihi seluruh periode.",
+  "allowed": "Waktu henti yang diizinkan",
+  "measured": "Waktu aktif aktual",
+  "remaining": "Sisa waktu henti",
+  "excess": "Melebihi batas sebesar",
+  "used": "Waktu henti tercatat",
+  "other": "Waktu henti yang diizinkan per periode",
+  "empty": "Masukkan target waktu aktif dan periode untuk melihat batas.",
+  "reset": "Atur ulang",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}

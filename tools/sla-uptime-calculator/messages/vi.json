@@ -1,0 +1,20 @@
+{
+  "target": "Mục tiêu thời gian hoạt động (%)",
+  "days": "Khoảng thời gian (ngày)",
+  "minutes": "Thời gian ngừng thực tế (phút, không bắt buộc)",
+  "targetError": "Nhập số từ 0 đến 100, tối đa 6 chữ số thập phân.",
+  "daysError": "Nhập số nguyên từ 1 đến 366.",
+  "minutesError": "Nhập số không âm, tối đa 3 chữ số thập phân.",
+  "tooLong": "Thời gian ngừng không được vượt quá toàn bộ khoảng thời gian.",
+  "allowed": "Thời gian ngừng cho phép",
+  "measured": "Tỷ lệ hoạt động thực tế",
+  "remaining": "Thời gian ngừng còn lại",
+  "excess": "Vượt giới hạn",
+  "used": "Thời gian ngừng đã ghi nhận",
+  "other": "Thời gian ngừng cho phép theo kỳ",
+  "empty": "Nhập mục tiêu và số ngày để xem giới hạn.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -1,0 +1,20 @@
+{
+  "target": "Cel dostępności (%)",
+  "days": "Okres (dni)",
+  "minutes": "Rzeczywisty czas niedostępności (minuty, opcjonalnie)",
+  "targetError": "Podaj liczbę od 0 do 100 z maksymalnie 6 miejscami po przecinku.",
+  "daysError": "Podaj liczbę całkowitą od 1 do 366.",
+  "minutesError": "Podaj liczbę nieujemną z maksymalnie 3 miejscami po przecinku.",
+  "tooLong": "Czas niedostępności nie może przekraczać całego okresu.",
+  "allowed": "Dopuszczalny czas niedostępności",
+  "measured": "Rzeczywista dostępność",
+  "remaining": "Pozostały czas niedostępności",
+  "excess": "Przekroczenie limitu",
+  "used": "Zarejestrowany czas niedostępności",
+  "other": "Dopuszczalny czas niedostępności według okresu",
+  "empty": "Podaj cel dostępności i okres, aby zobaczyć limit.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

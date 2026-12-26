@@ -1,0 +1,20 @@
+{
+  "target": "Objetivo de disponibilidad (%)",
+  "days": "Período (días)",
+  "minutes": "Tiempo de inactividad real (minutos, opcional)",
+  "targetError": "Introduce un valor de 0 a 100 con hasta 6 decimales.",
+  "daysError": "Introduce un número entero de 1 a 366.",
+  "minutesError": "Introduce un número no negativo con hasta 3 decimales.",
+  "tooLong": "El tiempo de inactividad no puede superar el período completo.",
+  "allowed": "Tiempo de inactividad permitido",
+  "measured": "Disponibilidad real",
+  "remaining": "Tiempo de inactividad restante",
+  "excess": "Exceso sobre el límite",
+  "used": "Tiempo de inactividad registrado",
+  "other": "Tiempo de inactividad permitido por período",
+  "empty": "Introduce un objetivo de disponibilidad y un período.",
+  "reset": "Restablecer",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

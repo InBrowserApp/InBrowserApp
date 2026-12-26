@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Waktu Aktif SLA",
+  "description": "Hitung waktu henti yang diizinkan menurut target uptime, bandingkan batas harian hingga tahunan, dan periksa sisa waktu henti."
+}

@@ -97522,6 +97522,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sla-uptime-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "de",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "en",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "es",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "he",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "id",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "it",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "no",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "th",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sla-uptime-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sleep-calculator",
     language: "ar",
   },

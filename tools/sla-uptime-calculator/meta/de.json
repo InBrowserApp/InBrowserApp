@@ -1,0 +1,4 @@
+{
+  "name": "SLA-Verfügbarkeitsrechner",
+  "description": "Berechne die zulässige Ausfallzeit für dein Verfügbarkeitsziel. Vergleiche tägliche, wöchentliche, monatliche und jährliche Grenzen und prüfe die verbleibende Ausfallzeit."
+}

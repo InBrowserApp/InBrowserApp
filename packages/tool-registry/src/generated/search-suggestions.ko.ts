@@ -5303,6 +5303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "developer",
+    name: "SLA 가동률 계산기",
+    slug: "sla-uptime-calculator",
+  },
+  {
     category: "time",
     name: "수면 시간 계산기",
     slug: "sleep-calculator",

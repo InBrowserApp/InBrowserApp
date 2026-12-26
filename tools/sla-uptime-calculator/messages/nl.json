@@ -1,0 +1,20 @@
+{
+  "target": "Beschikbaarheidsdoel (%)",
+  "days": "Periode (dagen)",
+  "minutes": "Werkelijke uitvaltijd (minuten, optioneel)",
+  "targetError": "Vul een waarde van 0 tot 100 in met maximaal 6 decimalen.",
+  "daysError": "Vul een geheel getal van 1 tot 366 in.",
+  "minutesError": "Vul een niet-negatief getal in met maximaal 3 decimalen.",
+  "tooLong": "De uitvaltijd mag niet langer zijn dan de hele periode.",
+  "allowed": "Toegestane uitvaltijd",
+  "measured": "Werkelijke beschikbaarheid",
+  "remaining": "Resterende uitvaltijd",
+  "excess": "Overschrijding met",
+  "used": "Geregistreerde uitvaltijd",
+  "other": "Toegestane uitvaltijd per periode",
+  "empty": "Vul een beschikbaarheidsdoel en een periode in.",
+  "reset": "Opnieuw instellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

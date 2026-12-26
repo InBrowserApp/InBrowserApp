@@ -1,0 +1,20 @@
+{
+  "target": "Sasaran masa aktif (%)",
+  "days": "Tempoh (hari)",
+  "minutes": "Masa henti sebenar (minit, pilihan)",
+  "targetError": "Masukkan nilai 0 hingga 100 dengan sehingga 6 tempat perpuluhan.",
+  "daysError": "Masukkan nombor bulat dari 1 hingga 366.",
+  "minutesError": "Masukkan nombor bukan negatif dengan sehingga 3 tempat perpuluhan.",
+  "tooLong": "Masa henti tidak boleh melebihi keseluruhan tempoh.",
+  "allowed": "Masa henti yang dibenarkan",
+  "measured": "Masa aktif sebenar",
+  "remaining": "Baki masa henti",
+  "excess": "Melebihi had sebanyak",
+  "used": "Masa henti direkodkan",
+  "other": "Masa henti dibenarkan mengikut tempoh",
+  "empty": "Masukkan sasaran masa aktif dan tempoh untuk melihat had.",
+  "reset": "Tetapkan semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

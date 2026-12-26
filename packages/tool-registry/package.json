@@ -1067,6 +1067,7 @@
     "@tool/siphash-2-4-hash-text-or-file": "workspace:*",
     "@tool/sitemap-compare": "workspace:*",
     "@tool/sitemap-xml-generator": "workspace:*",
+    "@tool/sla-uptime-calculator": "workspace:*",
     "@tool/sleep-calculator": "workspace:*",
     "@tool/slope-calculator": "workspace:*",
     "@tool/slug-generator": "workspace:*",

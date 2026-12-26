@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de disponibilidad SLA",
+  "description": "Calcula el tiempo de inactividad permitido según tu objetivo de disponibilidad. Compara límites diarios, semanales, mensuales y anuales y consulta el tiempo restante."
+}

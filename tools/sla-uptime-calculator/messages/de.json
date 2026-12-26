@@ -1,0 +1,20 @@
+{
+  "target": "Verfügbarkeitsziel (%)",
+  "days": "Zeitraum (Tage)",
+  "minutes": "Tatsächliche Ausfallzeit (Minuten, optional)",
+  "targetError": "Gib einen Wert von 0 bis 100 mit höchstens 6 Dezimalstellen ein.",
+  "daysError": "Gib eine ganze Zahl von 1 bis 366 ein.",
+  "minutesError": "Gib eine nicht negative Zahl mit höchstens 3 Dezimalstellen ein.",
+  "tooLong": "Die Ausfallzeit darf den gesamten Zeitraum nicht überschreiten.",
+  "allowed": "Zulässige Ausfallzeit",
+  "measured": "Tatsächliche Verfügbarkeit",
+  "remaining": "Verbleibende Ausfallzeit",
+  "excess": "Überschreitung um",
+  "used": "Erfasste Ausfallzeit",
+  "other": "Zulässige Ausfallzeit nach Zeitraum",
+  "empty": "Gib ein Verfügbarkeitsziel und einen Zeitraum ein.",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
