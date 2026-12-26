@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cake-pan-converter",
   },
   {
+    category: "math",
+    name: "칼로리 소모량 계산기",
+    slug: "calories-burned-calculator",
+  },
+  {
     category: "image",
     name: "카메라",
     slug: "camera",

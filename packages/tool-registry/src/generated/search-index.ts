@@ -19869,6 +19869,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "calories-burned-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "activity",
+    tags: [
+      "calories burned calculator",
+      "exercise calories",
+      "MET calculator",
+      "active calories",
+      "walking",
+      "running",
+      "cycling",
+      "workout",
+      "kcal",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السعرات الحرارية المحروقة",
+        description:
+          "قدّر السعرات المحروقة أثناء المشي أو الجري أو ركوب الدراجة أو أي تمرين آخر. أدخل الوزن والمدة لمقارنة السعرات النشطة بإجمالي الطاقة المستهلكة.",
+      },
+      de: {
+        name: "Kalorienverbrauch-Rechner",
+        description:
+          "Schätze den Kalorienverbrauch beim Gehen, Laufen, Radfahren oder Training. Vergleiche aktive Kalorien und gesamten Energieverbrauch anhand von Gewicht und Dauer.",
+      },
+      en: {
+        name: "Calories Burned Calculator",
+        description:
+          "Estimate calories burned walking, running, cycling or doing another workout. Enter weight and duration to compare active calories with total energy use.",
+      },
+      es: {
+        name: "Calculadora de calorías quemadas",
+        description:
+          "Calcula las calorías quemadas al caminar, correr, montar en bicicleta o entrenar. Introduce tu peso y la duración para comparar calorías activas y gasto total.",
+      },
+      fr: {
+        name: "Calculateur de calories brûlées",
+        description:
+          "Estimez les calories brûlées en marchant, en courant, à vélo ou pendant un entraînement. Comparez les calories actives et la dépense totale selon votre poids et la durée.",
+      },
+      he: {
+        name: "מחשבון קלוריות שנשרפו",
+        description:
+          "הערכת קלוריות שנשרפו בהליכה, בריצה, ברכיבה על אופניים או באימון אחר. הזינו משקל ומשך כדי להשוות קלוריות פעילות לסך צריכת האנרגיה.",
+      },
+      hi: {
+        name: "कैलोरी बर्न कैलकुलेटर",
+        description:
+          "चलने, दौड़ने, साइकिल चलाने या अन्य कसरत में खर्च कैलोरी का अनुमान लगाएँ। सक्रिय कैलोरी और कुल ऊर्जा खर्च की तुलना के लिए वजन और अवधि दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Kalori Terbakar",
+        description:
+          "Perkirakan kalori yang terbakar saat berjalan, berlari, bersepeda, atau olahraga lain. Masukkan berat badan dan durasi untuk membandingkan kalori aktif dengan total energi.",
+      },
+      it: {
+        name: "Calcolatore calorie bruciate",
+        description:
+          "Stima le calorie bruciate camminando, correndo, pedalando o allenandoti. Inserisci peso e durata per confrontare calorie attive e consumo totale.",
+      },
+      ja: {
+        name: "消費カロリー計算",
+        description:
+          "ウォーキング、ランニング、サイクリングなどの消費カロリーを推定。体重と時間を入力し、活動時の消費量と総消費量を比較します。",
+      },
+      ko: {
+        name: "칼로리 소모량 계산기",
+        description:
+          "걷기, 달리기, 자전거 등 운동으로 소모한 칼로리를 추정합니다. 체중과 시간을 입력해 활동 칼로리와 총 소모량을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kalori Dibakar",
+        description:
+          "Anggarkan kalori yang dibakar ketika berjalan, berlari, berbasikal atau bersenam. Masukkan berat dan tempoh untuk membandingkan kalori aktif dengan jumlah tenaga.",
+      },
+      nl: {
+        name: "Calorieverbruik berekenen",
+        description:
+          "Schat hoeveel calorieën je verbrandt met wandelen, hardlopen, fietsen of een andere training. Vergelijk actieve calorieën met het totale verbruik op basis van gewicht en duur.",
+      },
+      no: {
+        name: "Beregn kaloriforbruk",
+        description:
+          "Beregn omtrent hvor mange kalorier du forbrenner på tur, løping, sykling eller annen trening. Oppgi vekt og varighet for å sammenligne aktive kalorier og totalt energiforbruk.",
+      },
+      pl: {
+        name: "Kalkulator spalonych kalorii",
+        description:
+          "Oszacuj kalorie spalone podczas spaceru, biegu, jazdy na rowerze lub innego treningu. Podaj masę ciała i czas, aby porównać kalorie aktywne z całkowitym wydatkiem energetycznym.",
+      },
+      pt: {
+        name: "Calculadora de calorias queimadas",
+        description:
+          "Estime as calorias queimadas ao caminhar, correr, pedalar ou treinar. Informe peso e duração para comparar calorias ativas e gasto total de energia.",
+      },
+      ru: {
+        name: "Калькулятор сожжённых калорий",
+        description:
+          "Оцените расход калорий при ходьбе, беге, езде на велосипеде и других тренировках. Укажите вес и продолжительность, чтобы сравнить активные калории с общим расходом энергии.",
+      },
+      sv: {
+        name: "Beräkna kaloriförbrukning",
+        description:
+          "Uppskatta kaloriförbrukningen vid promenad, löpning, cykling eller annan träning. Ange vikt och tid för att jämföra aktiva kalorier med total energiförbrukning.",
+      },
+      th: {
+        name: "เครื่องคำนวณแคลอรีที่เผาผลาญ",
+        description:
+          "ประมาณแคลอรีที่เผาผลาญจากการเดิน วิ่ง ปั่นจักรยาน และการออกกำลังกายอื่น ๆ ใส่น้ำหนักและเวลาเพื่อเปรียบเทียบแคลอรีจากกิจกรรมกับพลังงานทั้งหมด",
+      },
+      tr: {
+        name: "Yakılan Kalori Hesaplama",
+        description:
+          "Yürüyüş, koşu, bisiklet veya başka bir antrenmanda yakılan kaloriyi tahmin edin. Aktif kalorileri toplam enerji tüketimiyle karşılaştırmak için kilo ve süreyi girin.",
+      },
+      vi: {
+        name: "Công cụ tính calo tiêu hao",
+        description:
+          "Ước tính lượng calo tiêu hao khi đi bộ, chạy, đạp xe hoặc tập luyện khác. Nhập cân nặng và thời gian để so sánh calo hoạt động với tổng năng lượng tiêu hao.",
+      },
+      "zh-CN": {
+        name: "运动热量消耗计算器",
+        description:
+          "估算步行、跑步、骑行等运动消耗的卡路里。输入体重和时长，比较活动消耗与总能量消耗。",
+      },
+      "zh-TW": {
+        name: "卡路里消耗計算機",
+        description:
+          "估算步行、跑步、騎車等運動消耗的卡路里。輸入體重和時間，比較活動消耗與總能量消耗。",
+      },
+    },
+  },
+  {
     slug: "camera",
     category: "image",
     secondaryCategories: ["video"],

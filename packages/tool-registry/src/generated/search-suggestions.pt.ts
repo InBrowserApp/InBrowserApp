@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cake-pan-converter",
   },
   {
+    category: "math",
+    name: "Calculadora de calorias queimadas",
+    slug: "calories-burned-calculator",
+  },
+  {
     category: "image",
     name: "Câmera",
     slug: "camera",
