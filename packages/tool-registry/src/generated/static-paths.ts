@@ -100466,6 +100466,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "run-walk-pace-calculator",
+    language: "ar",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "de",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "en",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "es",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "fr",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "he",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "hi",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "id",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "it",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "ja",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "ko",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "ms",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "nl",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "no",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "pl",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "pt",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "ru",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "sv",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "th",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "tr",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "vi",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "run-walk-pace-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "running-pace-calculator",
     language: "ar",
   },

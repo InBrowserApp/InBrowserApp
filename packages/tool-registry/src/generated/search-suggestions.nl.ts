@@ -5464,6 +5464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tempo berekenen voor hardlopen en wandelen",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Hardlooptempo berekenen",
     slug: "running-pace-calculator",
   },

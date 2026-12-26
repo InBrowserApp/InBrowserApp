@@ -5464,6 +5464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calculadora de ritmo de corrida e caminhada",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Calculadora de pace para corrida",
     slug: "running-pace-calculator",
   },

@@ -5464,6 +5464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "حاسبة وتيرة الجري والمشي",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "حاسبة وتيرة الجري",
     slug: "running-pace-calculator",
   },

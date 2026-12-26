@@ -5464,6 +5464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "เครื่องคำนวณเพซวิ่งสลับเดิน",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "เครื่องคำนวณเพซวิ่ง",
     slug: "running-pace-calculator",
   },

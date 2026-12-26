@@ -5464,6 +5464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "מחשבון קצב ריצה והליכה",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "מחשבון קצב ריצה",
     slug: "running-pace-calculator",
   },

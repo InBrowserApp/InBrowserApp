@@ -5464,6 +5464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Công cụ tính pace chạy xen kẽ đi bộ",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Tính pace chạy bộ",
     slug: "running-pace-calculator",
   },
