@@ -4434,6 +4434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Pengira Halaman PDF Berwarna",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "Pengekstrak Komen PDF",
     slug: "pdf-comment-extractor",
   },

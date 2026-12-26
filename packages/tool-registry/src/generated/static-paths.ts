@@ -81514,6 +81514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-color-page-counter",
+    language: "ar",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "de",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "en",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "es",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "fr",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "he",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "hi",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "id",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "it",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "ja",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "ko",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "ms",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "nl",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "no",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "pl",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "pt",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "ru",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "sv",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "th",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "tr",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "vi",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-color-page-counter",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-comment-extractor",
     language: "ar",
   },

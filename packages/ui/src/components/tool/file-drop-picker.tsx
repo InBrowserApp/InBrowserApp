@@ -1,4 +1,4 @@
-import { useRef, useState } from "react"
+import { useRef, useState, type Ref } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   ToolPanelCard,
@@ -21,6 +21,7 @@ type FileSelection =
 export function FileDropPicker({
   name,
   compactName,
+  buttonRef,
   accept,
   formats,
   icon: Icon = File,
@@ -31,6 +32,7 @@ export function FileDropPicker({
 }: {
   name: string
   compactName?: boolean
+  buttonRef?: Ref<HTMLButtonElement>
   accept: string
   formats: string
   icon?: typeof File
@@ -101,6 +103,7 @@ export function FileDropPicker({
               </>
             )}
             <Button
+              ref={buttonRef}
               type="button"
               variant={name ? "outline" : "ghost"}
               aria-label={name ? undefined : labels.chooseFile}

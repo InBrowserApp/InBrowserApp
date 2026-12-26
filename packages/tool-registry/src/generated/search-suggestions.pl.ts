@@ -4434,6 +4434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Licznik kolorowych stron PDF",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "Wyodrębnianie komentarzy PDF",
     slug: "pdf-comment-extractor",
   },

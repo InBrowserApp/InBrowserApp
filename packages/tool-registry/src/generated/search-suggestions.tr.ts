@@ -4434,6 +4434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Renkli Sayfa Sayacı",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "PDF Yorum Çıkarıcı",
     slug: "pdf-comment-extractor",
   },

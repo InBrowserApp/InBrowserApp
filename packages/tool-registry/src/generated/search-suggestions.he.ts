@@ -4434,6 +4434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "מונה דפי PDF צבעוניים",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "חילוץ הערות מ־PDF",
     slug: "pdf-comment-extractor",
   },
