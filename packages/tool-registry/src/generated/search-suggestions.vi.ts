@@ -1764,6 +1764,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ trích xuất siêu liên kết Excel",
+    slug: "excel-hyperlink-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Trình chuyển đổi Excel sang OFX",
     slug: "excel-to-ofx-converter",
   },

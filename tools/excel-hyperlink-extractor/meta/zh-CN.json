@@ -1,0 +1,4 @@
+{
+  "name": "Excel 超链接提取器",
+  "description": "从 Excel 工作簿提取超链接、单元格地址和链接文本。搜索 XLSX 或 XLSM 工作表，复制目标地址并将匹配链接导出为 CSV。"
+}

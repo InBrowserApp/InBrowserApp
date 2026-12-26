@@ -1,0 +1,4 @@
+{
+  "name": "Ekstraktor Hyperlink Excel",
+  "description": "Ekstrak hyperlink dari buku kerja Excel beserta alamat sel dan teks tautan. Cari XLSX atau XLSM, salin tujuan, dan ekspor CSV."
+}

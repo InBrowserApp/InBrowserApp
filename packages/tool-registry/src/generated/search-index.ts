@@ -45812,6 +45812,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "excel-hyperlink-extractor",
+    category: "spreadsheet",
+    icon: "link-2",
+    tags: [
+      "extract hyperlinks from Excel",
+      "extract URLs",
+      "Excel links",
+      "cell links",
+      "XLSX",
+      "XLSM",
+      "HYPERLINK",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج ارتباطات Excel التشعبية",
+        description:
+          "استخرج ارتباطات Excel مع عناوين الخلايا ونص الروابط، وابحث في XLSX أو XLSM وانسخ الوجهات أو صدّر CSV.",
+      },
+      de: {
+        name: "Excel-Hyperlinks extrahieren",
+        description:
+          "Extrahiere Hyperlinks aus Excel-Arbeitsmappen mit Zelladressen und Linktext. Suche und exportiere Treffer als CSV.",
+      },
+      en: {
+        name: "Excel Hyperlink Extractor",
+        description:
+          "Extract hyperlinks from Excel workbooks with cell addresses and link text. Search XLSX or XLSM sheets, copy destinations and export matching links to CSV.",
+      },
+      es: {
+        name: "Extraer hipervínculos de Excel",
+        description:
+          "Extrae hipervínculos de libros de Excel con direcciones de celda y texto. Busca en XLSX o XLSM, copia destinos y exporta coincidencias en CSV.",
+      },
+      fr: {
+        name: "Extraire les liens Excel",
+        description:
+          "Extrayez les liens hypertextes de classeurs Excel avec adresses de cellule et texte. Recherchez dans XLSX ou XLSM, copiez les destinations et exportez en CSV.",
+      },
+      he: {
+        name: "חילוץ היפר־קישורים מ־Excel",
+        description:
+          "חלצו היפר־קישורים מחוברות Excel עם כתובות תאים וטקסט קישור. חפשו ב־XLSX או XLSM, העתיקו יעדים וייצאו CSV.",
+      },
+      hi: {
+        name: "Excel हाइपरलिंक एक्सट्रैक्टर",
+        description:
+          "Excel वर्कबुक से सेल पते और लिंक टेक्स्ट सहित हाइपरलिंक निकालें। XLSX या XLSM खोजें और गंतव्य कॉपी या CSV निर्यात करें।",
+      },
+      id: {
+        name: "Ekstraktor Hyperlink Excel",
+        description:
+          "Ekstrak hyperlink dari buku kerja Excel beserta alamat sel dan teks tautan. Cari XLSX atau XLSM, salin tujuan, dan ekspor CSV.",
+      },
+      it: {
+        name: "Estrarre collegamenti Excel",
+        description:
+          "Estrai collegamenti da cartelle Excel con indirizzi di cella e testo. Cerca in XLSX o XLSM, copia destinazioni ed esporta corrispondenze in CSV.",
+      },
+      ja: {
+        name: "Excelハイパーリンク抽出",
+        description:
+          "Excelブックからハイパーリンクをセル番地とリンクテキスト付きで抽出。XLSXやXLSMを検索し、リンク先のコピーやCSV出力ができます。",
+      },
+      ko: {
+        name: "Excel 하이퍼링크 추출기",
+        description:
+          "Excel 통합 문서에서 하이퍼링크를 셀 주소와 링크 텍스트와 함께 추출합니다. XLSX 또는 XLSM 시트를 검색하고 대상을 복사하거나 일치 항목을 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Pengekstrak Hiperpautan Excel",
+        description:
+          "Ekstrak hiperpautan daripada buku kerja Excel bersama alamat sel dan teks pautan. Cari XLSX atau XLSM, salin destinasi dan eksport CSV.",
+      },
+      nl: {
+        name: "Excel-hyperlinks ophalen",
+        description:
+          "Haal hyperlinks met celadressen en linktekst uit Excel-werkmappen. Zoek en exporteer treffers als CSV.",
+      },
+      no: {
+        name: "Hent hyperlenker fra Excel",
+        description:
+          "Hent hyperlenker fra Excel-arbeidsbøker med celleadresser og lenketekst. Søk og eksporter treff til CSV.",
+      },
+      pl: {
+        name: "Wyodrębnianie hiperłączy Excel",
+        description:
+          "Wyodrębnij hiperłącza ze skoroszytów Excel z adresami komórek i tekstem linków. Szukaj i eksportuj wyniki do CSV.",
+      },
+      pt: {
+        name: "Extrair hiperlinks do Excel",
+        description:
+          "Extraia hiperlinks de pastas de trabalho Excel com endereços de células e texto. Pesquise em XLSX ou XLSM, copie destinos e exporte em CSV.",
+      },
+      ru: {
+        name: "Извлечение гиперссылок Excel",
+        description:
+          "Извлекайте гиперссылки из книг Excel с адресами ячеек и текстом ссылок. Ищите и экспортируйте совпадения в CSV.",
+      },
+      sv: {
+        name: "Extrahera hyperlänkar från Excel",
+        description:
+          "Extrahera hyperlänkar ur Excel-arbetsböcker med celladresser och länktext. Sök och exportera träffar till CSV.",
+      },
+      th: {
+        name: "เครื่องมือดึงไฮเปอร์ลิงก์ Excel",
+        description:
+          "ดึงไฮเปอร์ลิงก์จากเวิร์กบุ๊ก Excel พร้อมที่อยู่เซลล์และข้อความลิงก์ ค้นหาชีต XLSX หรือ XLSM คัดลอกปลายทางและส่งออกลิงก์ที่ตรงกันเป็น CSV",
+      },
+      tr: {
+        name: "Excel Köprü Çıkarıcı",
+        description:
+          "Excel çalışma kitaplarından köprüleri hücre adresleri ve metinle çıkarın. XLSX veya XLSM içinde arayın, hedefleri kopyalayın ve CSV dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ trích xuất siêu liên kết Excel",
+        description:
+          "Trích xuất siêu liên kết từ sổ làm việc Excel cùng địa chỉ ô và văn bản liên kết. Tìm trong trang tính XLSX hoặc XLSM, sao chép đích và xuất liên kết phù hợp thành CSV.",
+      },
+      "zh-CN": {
+        name: "Excel 超链接提取器",
+        description:
+          "从 Excel 工作簿提取超链接、单元格地址和链接文本。搜索 XLSX 或 XLSM 工作表，复制目标地址并将匹配链接导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "Excel 超連結擷取器",
+        description:
+          "從 Excel 活頁簿擷取超連結、儲存格位址和連結文字。搜尋 XLSX 或 XLSM 工作表，複製目的網址並將相符連結匯出為 CSV。",
+      },
+    },
+  },
+  {
     slug: "excel-to-ofx-converter",
     category: "spreadsheet",
     secondaryCategories: ["finance"],

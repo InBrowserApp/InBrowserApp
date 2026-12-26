@@ -1,0 +1,4 @@
+{
+  "name": "Extraer hipervínculos de Excel",
+  "description": "Extrae hipervínculos de libros de Excel con direcciones de celda y texto. Busca en XLSX o XLSM, copia destinos y exporta coincidencias en CSV."
+}

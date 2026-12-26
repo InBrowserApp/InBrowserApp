@@ -1764,6 +1764,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excelハイパーリンク抽出",
+    slug: "excel-hyperlink-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "ExcelからOFXへの変換ツール",
     slug: "excel-to-ofx-converter",
   },

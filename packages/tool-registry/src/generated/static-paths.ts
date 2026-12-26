@@ -32386,6 +32386,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-hyperlink-extractor",
+    language: "ar",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "de",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "en",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "es",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "fr",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "he",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "hi",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "id",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "it",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "ja",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "ko",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "ms",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "nl",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "no",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "pl",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "pt",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "ru",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "sv",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "th",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "tr",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "vi",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-hyperlink-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-to-ofx-converter",
     language: "ar",
   },

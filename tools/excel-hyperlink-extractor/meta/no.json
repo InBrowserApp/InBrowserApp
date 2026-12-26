@@ -1,0 +1,4 @@
+{
+  "name": "Hent hyperlenker fra Excel",
+  "description": "Hent hyperlenker fra Excel-arbeidsbøker med celleadresser og lenketekst. Søk og eksporter treff til CSV."
+}

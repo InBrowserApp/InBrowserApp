@@ -1,0 +1,4 @@
+{
+  "name": "Pengekstrak Hiperpautan Excel",
+  "description": "Ekstrak hiperpautan daripada buku kerja Excel bersama alamat sel dan teks pautan. Cari XLSX atau XLSM, salin destinasi dan eksport CSV."
+}

@@ -1764,6 +1764,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel हाइपरलिंक एक्सट्रैक्टर",
+    slug: "excel-hyperlink-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel से OFX कन्वर्टर",
     slug: "excel-to-ofx-converter",
   },

@@ -1764,6 +1764,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือดึงไฮเปอร์ลิงก์ Excel",
+    slug: "excel-hyperlink-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "โปรแกรมแปลง Excel เป็น OFX",
     slug: "excel-to-ofx-converter",
   },
