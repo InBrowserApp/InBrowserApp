@@ -18,5 +18,6 @@
   "short": "No phrases of this length. Try fewer words per phrase.",
   "none": "No matching phrases. Try a different filter.",
   "limit": "Use up to 50,000 characters. Split longer documents into sections.",
-  "preview": "Showing the first 50 matches. The CSV includes all matches."
+  "preview": "Showing the first 50 matches. The CSV includes all matches.",
+  "unsupported": "Update your browser to use word segmentation."
 }

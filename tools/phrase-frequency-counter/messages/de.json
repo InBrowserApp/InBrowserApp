@@ -18,5 +18,6 @@
   "short": "Keine Wortgruppen dieser Länge. Wähle weniger Wörter pro Gruppe.",
   "none": "Keine Treffer. Ändere den Filter.",
   "limit": "Maximal 50.000 Zeichen. Teile längere Texte in Abschnitte auf.",
-  "preview": "Die ersten 50 Treffer werden angezeigt. Die CSV enthält alle Treffer."
+  "preview": "Die ersten 50 Treffer werden angezeigt. Die CSV enthält alle Treffer.",
+  "unsupported": "Aktualisiere deinen Browser, damit er Wortgrenzen erkennen kann."
 }

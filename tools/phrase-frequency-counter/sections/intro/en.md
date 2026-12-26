@@ -2,6 +2,8 @@
 
 Paste a draft or survey responses. Start with two words per phrase to find recurring pairs such as **fast delivery**. Select one for a word frequency list, or three to five for longer expressions. Use the filter to find phrases containing a particular word or part of a word. Download the matching rows as a UTF-8 CSV.
 
+The input limit is 50,000 UTF-16 code units. Some characters, including many emoji, count as two units.
+
 ## How are counts and percentages calculated?
 
 A sequence of consecutive words is called an **n-gram**. A pair is a bigram and a group of three is a trigram. The counting window moves one word at a time, so occurrences can overlap.

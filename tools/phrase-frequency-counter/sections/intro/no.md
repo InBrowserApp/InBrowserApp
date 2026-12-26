@@ -1,6 +1,6 @@
 ## Slik finner du gjentatte fraser
 
-Lim inn et utkast eller svar på en undersøkelse. Begynn med to ord per frase for å finne gjentatte par som **rask levering**. Velg ett ord for en ordfrekvensliste eller tre til fem for lengre uttrykk. Bruk filteret til å finne fraser som inneholder et ord eller deler av et ord. Last ned radene som passer, som UTF-8-CSV.
+Lim inn et utkast eller svar på en undersøkelse. Begynn med to ord per frase for å finne gjentatte par som **rask levering**. Velg ett ord for en ordfrekvensliste eller tre til fem for lengre uttrykk. Bruk filteret til å finne fraser som inneholder et ord eller deler av et ord. Last ned radene som passer, som UTF-8-CSV. Grensen er 50 000 UTF-16-kodeenheter; noen tegn, som emojier, teller som to.
 
 ## Hvordan beregnes antall og prosenter?
 

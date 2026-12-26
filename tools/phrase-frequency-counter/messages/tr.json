@@ -18,5 +18,6 @@
   "short": "Bu uzunlukta ifade yok. Daha az kelime deneyin.",
   "none": "Eşleşen ifade yok. Başka bir filtre deneyin.",
   "limit": "En fazla 50.000 karakter kullanın. Uzun belgeleri bölümlere ayırın.",
-  "preview": "İlk 50 eşleşme gösteriliyor. CSV tüm eşleşmeleri içerir."
+  "preview": "İlk 50 eşleşme gösteriliyor. CSV tüm eşleşmeleri içerir.",
+  "unsupported": "Kelime bölümlemeyi kullanmak için tarayıcınızı güncelleyin."
 }

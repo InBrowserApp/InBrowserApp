@@ -18,5 +18,6 @@
   "short": "Aucune expression de cette longueur. Réduisez le nombre de mots par groupe.",
   "none": "Aucune expression trouvée. Modifiez le filtre.",
   "limit": "Limite de 50 000 caractères. Divisez les textes plus longs en plusieurs parties.",
-  "preview": "Seuls les 50 premiers résultats sont affichés. Le CSV contient tous les résultats filtrés."
+  "preview": "Seuls les 50 premiers résultats sont affichés. Le CSV contient tous les résultats filtrés.",
+  "unsupported": "Mettez à jour votre navigateur pour détecter les limites des mots."
 }

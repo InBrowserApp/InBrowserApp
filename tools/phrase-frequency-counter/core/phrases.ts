@@ -11,6 +11,7 @@ export function analyze(
   matchCase: boolean
 ) {
   if (text.length > 50000) return null
+  if (!text) return { rows: [], total: 0 }
   const source = normalize(text, lang, matchCase)
   const counts = new Map<string, number>()
   const starts: number[] = []

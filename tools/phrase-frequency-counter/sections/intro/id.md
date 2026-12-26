@@ -13,3 +13,5 @@ Contohnya, **merah biru merah biru** memiliki tiga pasangan. **merah biru** munc
 Browser mengenali kata berdasarkan bahasa halaman dan menghitung angka juga. Baris baru atau tanda baca terpisah mengakhiri rangkaian, sehingga jawaban pada baris berbeda tidak membentuk satu frasa. Browser dapat mempertahankan tanda baca di dalam kata, seperti apostrof.
 
 Huruf besar dan kecil digabung kecuali pilihan pembeda huruf diaktifkan. Akhiran berbeda tetap dihitung terpisah. Untuk waktu baca dan jumlah kata keseluruhan, gunakan [Statistik Teks](/id/tools/text-statistics/). Untuk memvisualisasikan kata, coba [Pembuat Word Cloud](/id/tools/word-cloud-generator/).
+
+Batasnya 50.000 unit kode UTF-16; beberapa karakter seperti emoji dihitung sebagai dua unit.

@@ -13,3 +13,5 @@ Contohnya, **merah biru merah biru** mempunyai tiga pasangan. **merah biru** mun
 Pelayar mengenal pasti perkataan mengikut bahasa halaman dan turut mengira nombor. Baris baharu atau tanda baca berasingan menamatkan urutan, jadi jawapan pada baris berbeza tidak membentuk satu frasa. Pelayar boleh mengekalkan tanda baca dalam perkataan seperti apostrof.
 
 Huruf besar dan kecil digabungkan melainkan pilihan bezakan huruf diaktifkan. Akhiran berbeza tetap dikira berasingan. Untuk masa membaca dan jumlah perkataan, gunakan [Statistik Teks](/ms/tools/text-statistics/). Untuk menggambarkan perkataan individu, cuba [Penjana Awan Kata](/ms/tools/word-cloud-generator/).
+
+Hadnya ialah 50,000 unit kod UTF-16; sesetengah aksara seperti emoji dikira sebagai dua unit.

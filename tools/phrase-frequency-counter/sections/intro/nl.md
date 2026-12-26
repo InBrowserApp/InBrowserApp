@@ -1,6 +1,6 @@
 ## Zo vind je herhaalde frases
 
-Plak een concept of enquêteantwoorden. Begin met twee woorden per frase om terugkerende paren zoals **snelle levering** te vinden. Kies één woord voor een woordfrequentielijst of drie tot vijf voor langere uitdrukkingen. Gebruik het filter om frases met een woord of woorddeel te vinden. Download de overeenkomende rijen als UTF-8-CSV.
+Plak een concept of enquêteantwoorden. Begin met twee woorden per frase om terugkerende paren zoals **snelle levering** te vinden. Kies één woord voor een woordfrequentielijst of drie tot vijf voor langere uitdrukkingen. Gebruik het filter om frases met een woord of woorddeel te vinden. Download de overeenkomende rijen als UTF-8-CSV. De limiet is 50.000 UTF-16-code-eenheden; sommige tekens, zoals emoji, tellen als twee.
 
 ## Hoe worden aantallen en percentages berekend?
 

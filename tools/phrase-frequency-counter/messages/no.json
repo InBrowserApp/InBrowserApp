@@ -18,5 +18,6 @@
   "short": "Ingen fraser med denne lengden. Prøv færre ord per frase.",
   "none": "Ingen treffende fraser. Prøv et annet filter.",
   "limit": "Bruk høyst 50 000 tegn. Del lengre dokumenter i deler.",
-  "preview": "Viser de første 50 treffene. CSV-filen inneholder alle treff."
+  "preview": "Viser de første 50 treffene. CSV-filen inneholder alle treff.",
+  "unsupported": "Oppdater nettleseren for å bruke ordsegmentering."
 }

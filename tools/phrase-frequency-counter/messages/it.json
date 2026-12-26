@@ -18,5 +18,6 @@
   "short": "Nessuna frase di questa lunghezza. Prova con meno parole per frase.",
   "none": "Nessuna frase corrispondente. Prova un altro filtro.",
   "limit": "Usa fino a 50.000 caratteri. Dividi i documenti più lunghi in sezioni.",
-  "preview": "Sono mostrate le prime 50 corrispondenze. Il CSV le include tutte."
+  "preview": "Sono mostrate le prime 50 corrispondenze. Il CSV le include tutte.",
+  "unsupported": "Aggiorna il browser per usare la segmentazione delle parole."
 }

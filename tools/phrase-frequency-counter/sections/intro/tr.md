@@ -13,3 +13,5 @@ Ardışık kelime dizisine **n-gram** denir. Bir çift bigram, üçlü bir grup 
 Tarayıcı kelimeleri sayfa diline göre belirler. Sayılar da sayılır. Satır sonu veya ayrı bir noktalama işareti diziyi bitirir; bu nedenle farklı satırlardaki iki anket yanıtı birlikte ifade oluşturmaz. Tarayıcı, kesme işareti gibi iç noktalama işaretlerini kelimenin içinde tutabilir.
 
 Büyük ve küçük harf biçimleri, harf eşleştirmeyi açmadığınız sürece gruplanır. Farklı ekler ayrı kalır. Okuma süresi ve toplam kelime sayıları için [Metin İstatistikleri](/tr/tools/text-statistics/) aracını kullanın. Tek tek kelimeleri görselleştirmek için [Kelime Bulutu Oluşturucuyu](/tr/tools/word-cloud-generator/) deneyin.
+
+Sınır 50.000 UTF-16 kod birimidir; emoji gibi bazı karakterler iki birim sayılır.

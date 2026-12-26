@@ -18,5 +18,6 @@
   "short": "Không có cụm từ độ dài này. Hãy thử ít từ hơn.",
   "none": "Không có cụm từ phù hợp. Hãy thử bộ lọc khác.",
   "limit": "Dùng tối đa 50.000 ký tự. Hãy chia tài liệu dài hơn thành các phần.",
-  "preview": "Hiển thị 50 kết quả đầu; CSV gồm tất cả kết quả phù hợp."
+  "preview": "Hiển thị 50 kết quả đầu; CSV gồm tất cả kết quả phù hợp.",
+  "unsupported": "Hãy cập nhật trình duyệt để sử dụng tính năng phân đoạn từ."
 }

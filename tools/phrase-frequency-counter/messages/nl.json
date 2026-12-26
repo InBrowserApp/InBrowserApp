@@ -18,5 +18,6 @@
   "short": "Geen frases van deze lengte. Probeer minder woorden per frase.",
   "none": "Geen overeenkomende frases. Probeer een ander filter.",
   "limit": "Gebruik maximaal 50.000 tekens. Verdeel langere documenten in delen.",
-  "preview": "De eerste 50 resultaten worden getoond. De CSV bevat alle resultaten."
+  "preview": "De eerste 50 resultaten worden getoond. De CSV bevat alle resultaten.",
+  "unsupported": "Werk je browser bij om woordsegmentatie te gebruiken."
 }

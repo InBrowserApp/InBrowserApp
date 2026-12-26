@@ -18,5 +18,6 @@
   "short": "No hay frases de esta longitud. Prueba con menos palabras por frase.",
   "none": "No hay frases coincidentes. Prueba otro filtro.",
   "limit": "Usa hasta 50.000 caracteres. Divide los documentos más largos en secciones.",
-  "preview": "Se muestran las primeras 50 coincidencias. El CSV incluye todas."
+  "preview": "Se muestran las primeras 50 coincidencias. El CSV incluye todas.",
+  "unsupported": "Actualiza tu navegador para usar la segmentación de palabras."
 }

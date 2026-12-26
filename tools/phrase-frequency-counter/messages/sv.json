@@ -18,5 +18,6 @@
   "short": "Inga fraser med denna längd. Prova färre ord per fras.",
   "none": "Inga matchande fraser. Prova ett annat filter.",
   "limit": "Använd högst 50 000 tecken. Dela upp längre dokument i avsnitt.",
-  "preview": "Visar de första 50 träffarna. CSV-filen innehåller alla träffar."
+  "preview": "Visar de första 50 träffarna. CSV-filen innehåller alla träffar.",
+  "unsupported": "Uppdatera webbläsaren för att använda ordsegmentering."
 }

@@ -1,6 +1,6 @@
 ## Så hittar du upprepade fraser
 
-Klistra in ett utkast eller enkätsvar. Börja med två ord per fras för att hitta återkommande par som **snabb leverans**. Välj ett ord för en ordfrekvenslista eller tre till fem för längre uttryck. Använd filtret för att hitta fraser som innehåller ett ord eller en del av ett ord. Ladda ner matchande rader som UTF-8-CSV.
+Klistra in ett utkast eller enkätsvar. Börja med två ord per fras för att hitta återkommande par som **snabb leverans**. Välj ett ord för en ordfrekvenslista eller tre till fem för längre uttryck. Använd filtret för att hitta fraser som innehåller ett ord eller en del av ett ord. Ladda ner matchande rader som UTF-8-CSV. Gränsen är 50 000 UTF-16-kodenheter; vissa tecken, till exempel emoji, räknas som två.
 
 ## Hur beräknas antal och procent?
 

@@ -1,6 +1,6 @@
 ## Come trovare frasi ripetute
 
-Incolla una bozza o le risposte di un sondaggio. Inizia con due parole per frase per trovare coppie ricorrenti come **consegna rapida**. Seleziona una parola per un elenco delle frequenze o da tre a cinque per espressioni più lunghe. Usa il filtro per trovare frasi contenenti una parola o parte di essa. Scarica le righe corrispondenti come CSV UTF-8.
+Incolla una bozza o le risposte di un sondaggio. Inizia con due parole per frase per trovare coppie ricorrenti come **consegna rapida**. Seleziona una parola per un elenco delle frequenze o da tre a cinque per espressioni più lunghe. Usa il filtro per trovare frasi contenenti una parola o parte di essa. Scarica le righe corrispondenti come CSV UTF-8. Il limite è di 50.000 unità di codice UTF-16; alcuni caratteri, come le emoji, contano come due.
 
 ## Come sono calcolati conteggi e percentuali?
 

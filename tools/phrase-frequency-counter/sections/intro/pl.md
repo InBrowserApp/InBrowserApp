@@ -13,3 +13,5 @@ Na przykład **czerwony niebieski czerwony niebieski** zawiera trzy pary. **czer
 Przeglądarka rozpoznaje słowa na podstawie języka strony. Liczby też się liczą. Koniec wiersza lub osobny znak interpunkcyjny kończy ciąg, więc odpowiedzi ankiety w różnych wierszach nie tworzą wspólnej frazy. Przeglądarka może zachować wewnętrzny znak interpunkcyjny, taki jak apostrof, w słowie.
 
 Wielkie i małe litery są grupowane, chyba że włączysz rozróżnianie wielkości liter. Różne końcówki pozostają osobne. Czas czytania i łączną liczbę słów znajdziesz w [statystykach tekstu](/pl/tools/text-statistics/). Aby zwizualizować pojedyncze słowa, wypróbuj [generator chmury słów](/pl/tools/word-cloud-generator/).
+
+Limit wynosi 50 000 jednostek kodowych UTF-16; niektóre znaki, na przykład emoji, liczą się jako dwie.

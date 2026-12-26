@@ -18,5 +18,6 @@
   "short": "Tiada frasa sepanjang ini. Cuba kurangkan bilangan perkataan.",
   "none": "Tiada frasa sepadan. Cuba penapis lain.",
   "limit": "Gunakan sehingga 50,000 aksara. Bahagikan dokumen yang lebih panjang.",
-  "preview": "Memaparkan 50 padanan pertama. CSV mengandungi semua padanan."
+  "preview": "Memaparkan 50 padanan pertama. CSV mengandungi semua padanan.",
+  "unsupported": "Kemas kini pelayar untuk menggunakan pembahagian perkataan."
 }

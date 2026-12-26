@@ -18,5 +18,6 @@
   "short": "Tidak ada frasa dengan panjang ini. Coba kurangi jumlah kata.",
   "none": "Tidak ada frasa yang cocok. Coba filter lain.",
   "limit": "Gunakan maksimal 50.000 karakter. Bagi dokumen yang lebih panjang.",
-  "preview": "Menampilkan 50 kecocokan pertama. CSV berisi semua kecocokan."
+  "preview": "Menampilkan 50 kecocokan pertama. CSV berisi semua kecocokan.",
+  "unsupported": "Perbarui browser untuk menggunakan segmentasi kata."
 }

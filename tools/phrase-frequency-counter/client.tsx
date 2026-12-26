@@ -27,14 +27,18 @@ export default function PhraseFrequencyCounter({
   const [query, setQuery] = useState("")
   const [size, setSize] = useState(2)
   const [matchCase, setMatchCase] = useState(false)
+  const supported = !ready || typeof Intl.Segmenter === "function"
   const data = useMemo(
-    () => analyze(text, size, lang, matchCase),
-    [text, size, lang, matchCase]
+    () => (supported ? analyze(text, size, lang, matchCase) : null),
+    [supported, text, size, lang, matchCase]
   )
+  if (!supported) return <p role="alert">{m.unsupported}</p>
+  const headers = [m.phrase, m.count, m.share]
+  const allRows = data?.rows ?? []
   const filter = normalize(query.trim(), lang, matchCase)
   const rows = filter
-    ? data?.rows.filter((row) => row.phrase.includes(filter))
-    : data?.rows
+    ? allRows.filter((row) => row.phrase.includes(filter))
+    : allRows
   const count = new Intl.NumberFormat(lang).format
   return (
     <fieldset
@@ -44,7 +48,13 @@ export default function PhraseFrequencyCounter({
       <div className={panel}>
         <div className={bar}>
           <label htmlFor={id} className="font-semibold">
-            {m.input}
+            {m.input}{" "}
+            <bdi
+              aria-hidden="true"
+              className="text-xs font-normal text-muted-foreground tabular-nums"
+            >
+              {count(text.length)} / {count(50000)}
+            </bdi>
           </label>
           <Button
             variant="ghost"
@@ -53,8 +63,10 @@ export default function PhraseFrequencyCounter({
             onClick={() => {
               setText(text ? "" : m.sample)
               setQuery("")
-              setSize(2)
-              setMatchCase(false)
+              if (!text) {
+                setSize(2)
+                setMatchCase(false)
+              }
               first.current?.focus()
             }}
           >
@@ -112,15 +124,12 @@ export default function PhraseFrequencyCounter({
       <section className={panel}>
         <div className={bar}>
           <h2 className="font-semibold">{m.results}</h2>
-          {data && rows && rows.length > 0 && (
+          {data && rows.length > 0 && (
             <Button
               size="sm"
               className={button}
               onClick={() =>
-                downloadBlob(
-                  csv([m.phrase, m.count, m.share], rows, data.total),
-                  "phrases.csv"
-                )
+                downloadBlob(csv(headers, rows, data.total), "phrases.csv")
               }
             >
               <Download />
@@ -128,7 +137,7 @@ export default function PhraseFrequencyCounter({
             </Button>
           )}
         </div>
-        {data && data.total > 0 && rows ? (
+        {data && data.total > 0 ? (
           <>
             <Input
               aria-label={m.filter}
@@ -155,7 +164,7 @@ export default function PhraseFrequencyCounter({
                 <table className="w-full text-sm">
                   <thead className="sticky top-0 bg-muted text-start">
                     <tr>
-                      {[m.phrase, m.count, m.share].map((label) => (
+                      {headers.map((label) => (
                         <th
                           key={label}
                           scope="col"

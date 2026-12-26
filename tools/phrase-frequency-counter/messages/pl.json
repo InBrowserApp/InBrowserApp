@@ -18,5 +18,6 @@
   "short": "Brak fraz tej długości. Spróbuj mniejszej liczby słów.",
   "none": "Brak pasujących fraz. Wypróbuj inny filtr.",
   "limit": "Użyj maksymalnie 50 000 znaków. Dłuższe dokumenty podziel na części.",
-  "preview": "Wyświetlono pierwsze 50 wyników. CSV zawiera wszystkie wyniki."
+  "preview": "Wyświetlono pierwsze 50 wyników. CSV zawiera wszystkie wyniki.",
+  "unsupported": "Zaktualizuj przeglądarkę, aby korzystać z segmentacji słów."
 }

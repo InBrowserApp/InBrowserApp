@@ -69,3 +69,12 @@ test("filters, downloads, changes windows and recovers from short and oversized 
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.empty)).toBeTruthy()
 })
+test("explains missing browser support without trying to segment text", () => {
+  vi.stubGlobal("Intl", { NumberFormat: Intl.NumberFormat })
+  try {
+    render(<Client messages={m} lang="en" />)
+    expect(screen.getByRole("alert").textContent).toBe(m.unsupported)
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})

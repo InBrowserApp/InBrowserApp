@@ -2,6 +2,8 @@
 
 Füge einen Entwurf oder Antworten aus einer Umfrage ein. Mit zwei Wörtern pro Gruppe findest du wiederkehrende Paare wie **schnelle Lieferung**. Wähle eins für die Häufigkeit einzelner Wörter oder drei bis fünf für längere Ausdrücke. Mit dem Filter findest du Wortgruppen, die ein bestimmtes Wort oder einen Wortteil enthalten. Alle Treffer lassen sich als UTF-8-CSV-Datei herunterladen.
 
+Der Text darf höchstens 50.000 UTF-16-Codeeinheiten enthalten. Manche Zeichen, etwa viele Emojis, zählen doppelt.
+
 ## Wie werden Anzahl und Anteil berechnet?
 
 Eine Folge aufeinanderfolgender Wörter heißt **N-Gramm**. Zwei Wörter bilden ein Bigramm, drei ein Trigramm. Das Zählfenster rückt jeweils um ein Wort weiter. Dadurch können sich die Gruppen überschneiden.

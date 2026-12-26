@@ -2,6 +2,8 @@
 
 Collez un brouillon ou des réponses à un sondage. Commencez par des groupes de deux mots pour repérer les paires récurrentes comme **livraison rapide**. Choisissez un mot pour obtenir la fréquence de chaque mot, ou trois à cinq pour les expressions plus longues. Le filtre recherche un mot ou une partie de mot. Téléchargez les résultats au format CSV encodé en UTF-8.
 
+La limite est de 50 000 unités de code UTF-16. Certains caractères, dont de nombreux émojis, comptent pour deux unités.
+
 ## Comment calculer la fréquence et le pourcentage ?
 
 Une suite de mots consécutifs est un **n-gramme**. Deux mots forment un bigramme, trois un trigramme. Le comptage avance d’un mot à la fois, ce qui permet aux groupes de se chevaucher.

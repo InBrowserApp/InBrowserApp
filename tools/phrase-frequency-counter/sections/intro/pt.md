@@ -1,6 +1,6 @@
 ## Como encontrar frases repetidas
 
-Cole um rascunho ou respostas de pesquisa. Comece com duas palavras por frase para encontrar pares recorrentes como **entrega rápida**. Selecione uma para listar a frequência de palavras ou de três a cinco para expressões maiores. Use o filtro para localizar frases que contenham uma palavra ou parte dela. Baixe as linhas correspondentes como CSV UTF-8.
+Cole um rascunho ou respostas de pesquisa. Comece com duas palavras por frase para encontrar pares recorrentes como **entrega rápida**. Selecione uma para listar a frequência de palavras ou de três a cinco para expressões maiores. Use o filtro para localizar frases que contenham uma palavra ou parte dela. Baixe as linhas correspondentes como CSV UTF-8. O limite é de 50.000 unidades de código UTF-16; alguns caracteres, como emojis, contam como duas.
 
 ## Como contagens e porcentagens são calculadas?
 
