@@ -24,9 +24,10 @@
   "paths": "Laluan setempat",
   "changed": "Diubah",
   "empty": "Laluan yang ditukar akan muncul di sini.",
-  "excerpt": "Hanya bahagian awal dipaparkan. Salin atau muat turun hasil penuh. Edit input besar dalam fail asal.",
   "copy": "Salin",
   "copied": "Disalin",
   "copyFailed": "Gagal menyalin",
-  "download": "Muat turun M3U8"
+  "download": "Muat turun M3U8",
+  "inputExcerpt": "Hanya bahagian awal dipaparkan. Edit input besar dalam fail asal.",
+  "excerpt": "Hanya bahagian awal dipaparkan. Salin atau muat turun hasil penuh."
 }

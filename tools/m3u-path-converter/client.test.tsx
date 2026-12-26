@@ -56,6 +56,18 @@ test("supports UNC shares and drive roots without mixing them with a Unix root",
   ).toBe("E:\\Audio\\a.wav\r\n/b.wav\r\n")
   expect(convert("a/b.mp3", defaults)?.changed).toBe(0)
 })
+test("keeps root mappings local and distinguishes Windows drives from URL schemes", () => {
+  expect(
+    convert("/mnt/audio//nas/share/a.mp3", {
+      from: "/mnt/audio",
+      to: "\\",
+      slash: "\\",
+    })?.text
+  ).toBe("\\nas\\share\\a.mp3\r\n")
+  expect(
+    convert("D:Audio\\a.mp3\nC:\\\\Media\\a.mp3\nx://stream", defaults)?.text
+  ).toBe("D:Audio/a.mp3\nC:/Media/a.mp3\nx://stream\n")
+})
 test("blocks HLS, malformed inputs and unmatched paths", () => {
   expect(convert(" ", defaults)).toBeNull()
   expect(
@@ -106,6 +118,11 @@ test("previews both mappings, changes Windows line endings and downloads the com
   click(m.clear)
   expect(out.value).toBe("")
   change(m.input, "A\\data.wav\n".repeat(5000))
+  change(m.from, "B")
+  screen.getByText(m.noMatch)
+  screen.getByText(m.inputExcerpt)
+  expect(screen.queryByText(m.excerpt)).toBeNull()
+  change(m.from, "")
   screen.getByText(m.excerpt)
   expect(out.value.length).toBe(12000)
   click(m.download)
@@ -129,6 +146,19 @@ test("failed file loads cannot download stale paths and the previous options sur
   ).toBe(true)
   click(m.back)
   screen.getByDisplayValue("/mnt/audio")
+  for (const [bad, message] of [
+    ["D\0:\0", m.failed],
+    ["a\n".repeat(20001), m.large],
+    ["#EXT-X-ENDLIST", m.hls],
+    ["", m.format],
+  ] as const) {
+    pick(new File([bad], "bad.m3u"))
+    await screen.findByText(message)
+    click(m.back)
+    expect(
+      (screen.getByLabelText(m.preview) as HTMLTextAreaElement).value
+    ).toContain("/mnt/audio/Field/Rain.flac")
+  }
   pick(new File(["D:\\Audio\\ok.mp3"], "demo.m3u8"))
   await waitFor(() =>
     expect(

@@ -24,9 +24,10 @@
   "paths": "Percorsi locali",
   "changed": "Modificati",
   "empty": "I percorsi convertiti appariranno qui.",
-  "excerpt": "È mostrato solo l’inizio. Copia o scarica il risultato completo. Modifica gli input grandi nel file originale.",
   "copy": "Copia",
   "copied": "Copiato",
   "copyFailed": "Copia non riuscita",
-  "download": "Scarica M3U8"
+  "download": "Scarica M3U8",
+  "inputExcerpt": "È mostrato solo l’inizio. Modifica gli input grandi nel file originale.",
+  "excerpt": "È mostrato solo l’inizio. Copia o scarica il risultato completo."
 }

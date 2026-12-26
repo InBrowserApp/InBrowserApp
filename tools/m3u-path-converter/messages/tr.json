@@ -24,9 +24,10 @@
   "paths": "Yerel yollar",
   "changed": "Değişen",
   "empty": "Dönüştürülen yollar burada görünecek.",
-  "excerpt": "Yalnızca başlangıç gösteriliyor. Sonucun tamamını kopyalayın veya indirin. Büyük girdileri orijinal dosyada düzenleyin.",
   "copy": "Kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalanamadı",
-  "download": "M3U8 indir"
+  "download": "M3U8 indir",
+  "inputExcerpt": "Yalnızca başlangıç gösteriliyor. Büyük girdileri orijinal dosyada düzenleyin.",
+  "excerpt": "Yalnızca başlangıç gösteriliyor. Sonucun tamamını kopyalayın veya indirin."
 }

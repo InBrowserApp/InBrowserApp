@@ -24,9 +24,10 @@
   "paths": "Chemins locaux",
   "changed": "Modifiés",
   "empty": "Les chemins convertis apparaîtront ici.",
-  "excerpt": "Seul le début est affiché. Copiez ou téléchargez le résultat complet. Modifiez les entrées volumineuses dans le fichier d’origine.",
   "copy": "Copier",
   "copied": "Copié",
   "copyFailed": "Échec de la copie",
-  "download": "Télécharger en M3U8"
+  "download": "Télécharger en M3U8",
+  "inputExcerpt": "Seul le début est affiché. Modifiez les entrées volumineuses dans le fichier d’origine.",
+  "excerpt": "Seul le début est affiché. Copiez ou téléchargez le résultat complet."
 }

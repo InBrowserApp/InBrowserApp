@@ -24,9 +24,10 @@
   "paths": "Lokale Pfade",
   "changed": "Geändert",
   "empty": "Hier erscheinen die umgewandelten Pfade.",
-  "excerpt": "Nur der Anfang wird angezeigt. Kopieren oder laden Sie das vollständige Ergebnis herunter. Bearbeiten Sie große Eingaben in der Originaldatei.",
   "copy": "Kopieren",
   "copied": "Kopiert",
   "copyFailed": "Kopieren fehlgeschlagen",
-  "download": "M3U8 herunterladen"
+  "download": "M3U8 herunterladen",
+  "inputExcerpt": "Nur der Anfang wird angezeigt. Bearbeiten Sie große Eingaben in der Originaldatei.",
+  "excerpt": "Nur der Anfang wird angezeigt. Kopieren oder laden Sie das vollständige Ergebnis herunter."
 }

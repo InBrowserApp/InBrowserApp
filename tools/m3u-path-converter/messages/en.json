@@ -24,9 +24,10 @@
   "paths": "Local paths",
   "changed": "Changed",
   "empty": "Converted paths will appear here.",
-  "excerpt": "Only the beginning is shown. Copy or download the full result. Edit large inputs in the original file.",
   "copy": "Copy",
   "copied": "Copied",
   "copyFailed": "Copy failed",
-  "download": "Download M3U8"
+  "download": "Download M3U8",
+  "inputExcerpt": "Only the beginning is shown. Edit large inputs in the original file.",
+  "excerpt": "Only the beginning is shown. Copy or download the full result."
 }

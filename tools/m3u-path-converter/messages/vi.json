@@ -24,9 +24,10 @@
   "paths": "Đường dẫn cục bộ",
   "changed": "Đã đổi",
   "empty": "Đường dẫn đã chuyển đổi sẽ hiện ở đây.",
-  "excerpt": "Chỉ hiển thị phần đầu. Hãy sao chép hoặc tải toàn bộ kết quả. Chỉnh sửa dữ liệu lớn trong tệp gốc.",
   "copy": "Sao chép",
   "copied": "Đã sao chép",
   "copyFailed": "Sao chép thất bại",
-  "download": "Tải M3U8"
+  "download": "Tải M3U8",
+  "inputExcerpt": "Chỉ hiển thị phần đầu. Chỉnh sửa dữ liệu lớn trong tệp gốc.",
+  "excerpt": "Chỉ hiển thị phần đầu. Hãy sao chép hoặc tải toàn bộ kết quả."
 }

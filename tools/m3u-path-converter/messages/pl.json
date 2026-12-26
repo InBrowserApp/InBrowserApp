@@ -24,9 +24,10 @@
   "paths": "Ścieżki lokalne",
   "changed": "Zmieniono",
   "empty": "Tutaj pojawią się przekonwertowane ścieżki.",
-  "excerpt": "Widoczny jest tylko początek. Skopiuj lub pobierz cały wynik. Duże dane edytuj w oryginalnym pliku.",
   "copy": "Kopiuj",
   "copied": "Skopiowano",
   "copyFailed": "Nie udało się skopiować",
-  "download": "Pobierz M3U8"
+  "download": "Pobierz M3U8",
+  "inputExcerpt": "Widoczny jest tylko początek. Duże dane edytuj w oryginalnym pliku.",
+  "excerpt": "Widoczny jest tylko początek. Skopiuj lub pobierz cały wynik."
 }

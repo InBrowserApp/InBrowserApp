@@ -9,7 +9,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Sparkles, Eraser, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { convert, limit, type Options } from "./core/playlist"
+import { convert, limit, parsePlaylist, type Options } from "./core/playlist"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -18,7 +18,7 @@ const panel =
 const actions =
   "flex flex-wrap items-center justify-between gap-2 [&_button]:min-h-10 [&_button]:h-auto [&_button]:max-w-full [&_button]:whitespace-normal"
 const defaults: Options = { from: "", to: "", slash: "/" }
-const placeholder = "D:\\Audio\\Field\\Rain.flac\nD:\\Audio\\Field\\Wind.wav"
+const example = { ...defaults, from: "D:\\Audio", to: "/mnt/audio" }
 const sample = [
   "#EXTM3U",
   "#EXTINF:90,Rain",
@@ -43,13 +43,14 @@ export default function M3uPathConverter({
   const id = useId()
   const [options, setOptions] = useState(defaults)
   const [source, setSource] = useState("")
-  const [status, setStatus] = useState<"reading" | "failed" | "large">()
+  const [status, setStatus] = useState<
+    "reading" | ReturnType<typeof parsePlaylist>["error"]
+  >()
   const task = useTextFileImport(decode)
   const output = useMemo(
     () => (status ? null : convert(source, options)),
     [source, options, status]
   )
-  const problem = status ?? output?.error
   const text = output?.text ?? ""
   const clear = !!(source || status)
   const previewLimit = 12000
@@ -66,7 +67,15 @@ export default function M3uPathConverter({
       return
     }
     setStatus("reading")
-    void task.read(file, edit, () => setStatus("failed"))
+    void task.read(
+      file,
+      (next) => {
+        const { error } = parsePlaylist(next)
+        if (error) setStatus(error)
+        else edit(next)
+      },
+      () => setStatus("failed")
+    )
   }
   function download() {
     downloadBlob(
@@ -92,11 +101,7 @@ export default function M3uPathConverter({
               size="sm"
               variant="ghost"
               onClick={() => {
-                setOptions(
-                  clear
-                    ? defaults
-                    : { ...defaults, from: "D:\\Audio", to: "/mnt/audio" }
-                )
+                setOptions(clear ? defaults : example)
                 edit(clear ? "" : sample)
                 document.getElementById(id)?.focus()
               }}
@@ -106,13 +111,36 @@ export default function M3uPathConverter({
             </Button>
           </div>
         </div>
+        {status && (
+          <p
+            className={
+              status === "reading" ? "text-sm" : "text-sm text-destructive"
+            }
+            role="status"
+          >
+            {m[status]}
+          </p>
+        )}
+        {source && status && status !== "reading" && (
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-auto min-h-10 justify-self-start whitespace-normal"
+            onClick={() => {
+              setStatus(undefined)
+              document.getElementById(id)?.focus()
+            }}
+          >
+            {m.back}
+          </Button>
+        )}
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
         </p>
         <Textarea
           id={id}
           className="field-sizing-fixed h-52 font-mono"
-          placeholder={placeholder}
+          placeholder={sample}
           spellCheck={false}
           autoCorrect="off"
           autoCapitalize="none"
@@ -122,6 +150,9 @@ export default function M3uPathConverter({
           onChange={(e) => edit(e.target.value)}
           aria-describedby={id + "hint"}
         />
+        {excerpt && (
+          <p className="text-sm text-muted-foreground">{m.inputExcerpt}</p>
+        )}
         <div className="grid gap-3 sm:grid-cols-2">
           {(["from", "to"] as const).map((k) => (
             <div
@@ -138,7 +169,7 @@ export default function M3uPathConverter({
                 spellCheck={false}
                 autoCapitalize="none"
                 value={options[k]}
-                placeholder={k === "from" ? "D:\\Audio" : "/mnt/audio"}
+                placeholder={example[k]}
                 className="h-11 min-w-0 font-mono md:text-sm"
                 aria-describedby={id + "folderHint"}
                 onChange={(e) =>
@@ -173,28 +204,10 @@ export default function M3uPathConverter({
             </option>
           </select>
         </div>
-        {problem && (
-          <p
-            className={
-              problem === "reading" ? "text-sm" : "text-sm text-destructive"
-            }
-            role="status"
-          >
-            {m[problem]}
+        {output?.error && (
+          <p role="status" className="text-sm text-destructive">
+            {m[output.error]}
           </p>
-        )}
-        {source && status && status !== "reading" && (
-          <Button
-            variant="outline"
-            size="sm"
-            className="h-auto min-h-10 justify-self-start whitespace-normal"
-            onClick={() => {
-              setStatus(undefined)
-              document.getElementById(id)?.focus()
-            }}
-          >
-            {m.back}
-          </Button>
         )}
         <p className="text-sm text-muted-foreground">{m.privacy}</p>
       </section>
@@ -243,7 +256,7 @@ export default function M3uPathConverter({
           value={text.slice(0, previewLimit)}
           dir="ltr"
         />
-        {(excerpt || text.length > previewLimit) && (
+        {text.length > previewLimit && (
           <p className="text-sm text-muted-foreground">{m.excerpt}</p>
         )}
       </section>

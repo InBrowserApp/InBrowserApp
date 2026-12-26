@@ -24,9 +24,10 @@
   "paths": "Rutas locales",
   "changed": "Cambiadas",
   "empty": "Las rutas convertidas aparecerán aquí.",
-  "excerpt": "Solo se muestra el principio. Copia o descarga el resultado completo. Edita las entradas grandes en el archivo original.",
   "copy": "Copiar",
   "copied": "Copiado",
   "copyFailed": "Error al copiar",
-  "download": "Descargar M3U8"
+  "download": "Descargar M3U8",
+  "inputExcerpt": "Solo se muestra el principio. Edita las entradas grandes en el archivo original.",
+  "excerpt": "Solo se muestra el principio. Copia o descarga el resultado completo."
 }

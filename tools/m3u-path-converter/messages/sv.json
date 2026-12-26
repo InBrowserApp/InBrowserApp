@@ -24,9 +24,10 @@
   "paths": "Lokala sökvägar",
   "changed": "Ändrade",
   "empty": "Konverterade sökvägar visas här.",
-  "excerpt": "Bara början visas. Kopiera eller ladda ner hela resultatet. Redigera stora indata i originalfilen.",
   "copy": "Kopiera",
   "copied": "Kopierat",
   "copyFailed": "Kopiering misslyckades",
-  "download": "Ladda ner M3U8"
+  "download": "Ladda ner M3U8",
+  "inputExcerpt": "Bara början visas. Redigera stora indata i originalfilen.",
+  "excerpt": "Bara början visas. Kopiera eller ladda ner hela resultatet."
 }

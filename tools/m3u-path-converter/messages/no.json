@@ -24,9 +24,10 @@
   "paths": "Lokale stier",
   "changed": "Endret",
   "empty": "Konverterte stier vises her.",
-  "excerpt": "Bare begynnelsen vises. Kopier eller last ned hele resultatet. Rediger store inndata i originalfilen.",
   "copy": "Kopier",
   "copied": "Kopiert",
   "copyFailed": "Kopiering mislyktes",
-  "download": "Last ned M3U8"
+  "download": "Last ned M3U8",
+  "inputExcerpt": "Bare begynnelsen vises. Rediger store inndata i originalfilen.",
+  "excerpt": "Bare begynnelsen vises. Kopier eller last ned hele resultatet."
 }

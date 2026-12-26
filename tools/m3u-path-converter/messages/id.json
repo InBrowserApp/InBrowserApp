@@ -24,9 +24,10 @@
   "paths": "Jalur lokal",
   "changed": "Diubah",
   "empty": "Jalur hasil konversi akan muncul di sini.",
-  "excerpt": "Hanya bagian awal yang ditampilkan. Salin atau unduh seluruh hasil. Edit input besar di file asli.",
   "copy": "Salin",
   "copied": "Disalin",
   "copyFailed": "Gagal menyalin",
-  "download": "Unduh M3U8"
+  "download": "Unduh M3U8",
+  "inputExcerpt": "Hanya bagian awal yang ditampilkan. Edit input besar di file asli.",
+  "excerpt": "Hanya bagian awal yang ditampilkan. Salin atau unduh seluruh hasil."
 }
