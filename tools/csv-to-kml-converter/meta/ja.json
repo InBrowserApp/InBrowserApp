@@ -1,0 +1,4 @@
+{
+  "name": "CSVからKMLへの変換",
+  "description": "CSVや表計算から貼り付けた座標をGoogle Earth KMLに変換。名前、説明、高度付きの目印を作成し、必要に応じてパスで結びます。"
+}

@@ -281,6 +281,7 @@
     "@tool/csv-to-gpx-converter": "workspace:*",
     "@tool/csv-to-html-table-converter": "workspace:*",
     "@tool/csv-to-json-converter": "workspace:*",
+    "@tool/csv-to-kml-converter": "workspace:*",
     "@tool/csv-to-ofx-converter": "workspace:*",
     "@tool/csv-to-parquet-converter": "workspace:*",
     "@tool/csv-to-sql-insert-converter": "workspace:*",

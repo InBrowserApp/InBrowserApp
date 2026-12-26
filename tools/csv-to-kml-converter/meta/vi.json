@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển CSV sang KML",
+  "description": "Chuyển CSV hoặc tọa độ dán từ bảng tính thành KML cho Google Earth. Tạo dấu địa điểm có tên, mô tả, độ cao và tùy chọn nối bằng đường đi."
+}

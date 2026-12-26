@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
-import { parse, convert, type Kind } from "./core/convert"
+import { parse } from "@workspace/record-csv/coordinates"
+import { convert, type Kind } from "./core/convert"
 import Converter from "./client"
 import m from "./messages/en.json"
 afterEach(cleanup)

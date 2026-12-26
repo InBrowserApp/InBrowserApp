@@ -1,0 +1,4 @@
+{
+  "name": "CSV in KML umwandeln",
+  "description": "Wandle CSV- oder Tabellenkoordinaten in Google-Earth-KML um. Erstelle Ortsmarkierungen mit Namen, Beschreibungen und Höhe und verbinde sie optional mit einem Pfad."
+}

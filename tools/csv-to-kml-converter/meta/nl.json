@@ -1,0 +1,4 @@
+{
+  "name": "CSV naar KML converter",
+  "description": "Converteer CSV- of spreadsheetcoördinaten naar Google Earth KML. Maak plaatsmarkeringen met namen, beschrijvingen en hoogte en verbind ze eventueel met een pad."
+}
