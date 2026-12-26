@@ -1,0 +1,14 @@
+{
+  "input": "Tijdsduur",
+  "hint": "Eén tijdsduur per regel. Combineer H:MM, H:MM:SS en decimale uren. Lege regels blijven staan.",
+  "decimal": "Decimale uren",
+  "time": "Uren, minuten en seconden",
+  "places": "Decimalen",
+  "invalid": "Controleer regel {line}. Gebruik H:MM, H:MM:SS of decimale uren. Minuten en seconden moeten kleiner zijn dan 60.",
+  "limit": "Gebruik maximaal 500 regels en 20.000 tekens.",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -161058,6 +161058,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "time-to-decimal-converter",
+    category: "time",
+    secondaryCategories: ["spreadsheet"],
+    icon: "clock3",
+    tags: [
+      "time to decimal",
+      "decimal hours to time",
+      "timesheet conversion",
+      "hours and minutes",
+      "payroll hours",
+      "HH:MM:SS",
+      "billing",
+    ],
+    locales: {
+      ar: {
+        name: "محول الوقت إلى ساعات عشرية",
+        description:
+          "حوّل الساعات والدقائق إلى ساعات عشرية أو العكس إلى H:MM:SS. الصق عمود ساعات العمل وانسخ النتائج مع الحفاظ على الصفوف الفارغة.",
+      },
+      de: {
+        name: "Zeit in Dezimalstunden umrechnen",
+        description:
+          "Wandle Stunden und Minuten in Dezimalstunden oder Dezimalstunden in H:MM:SS um. Füge eine Zeiterfassungsspalte ein und kopiere Ergebnisse mit erhaltenen Leerzeilen.",
+      },
+      en: {
+        name: "Time to Decimal Hours Converter",
+        description:
+          "Convert hours and minutes to decimal hours or turn decimal hours into H:MM:SS. Paste a timesheet column and copy the results with blank rows preserved.",
+      },
+      es: {
+        name: "Convertidor de tiempo a horas decimales",
+        description:
+          "Convierte horas y minutos a horas decimales o viceversa a H:MM:SS. Pega una columna de horas trabajadas y copia los resultados conservando filas vacías.",
+      },
+      fr: {
+        name: "Convertisseur de temps en heures décimales",
+        description:
+          "Convertissez heures et minutes en heures décimales ou inversement en H:MM:SS. Collez une colonne de temps et copiez les résultats en conservant les lignes vides.",
+      },
+      he: {
+        name: "ממיר זמן לשעות עשרוניות",
+        description:
+          "המירו שעות ודקות לשעות עשרוניות או שעות עשרוניות ל־H:MM:SS. הדביקו עמודת שעות והעתיקו תוצאות תוך שמירת שורות ריקות.",
+      },
+      hi: {
+        name: "समय से दशमलव घंटे कन्वर्टर",
+        description:
+          "घंटे और मिनट दशमलव घंटों में या दशमलव घंटे H:MM:SS में बदलें। टाइमशीट कॉलम चिपकाएँ और खाली पंक्तियाँ बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Waktu ke Jam Desimal",
+        description:
+          "Ubah jam dan menit ke jam desimal atau jam desimal ke H:MM:SS. Tempel kolom lembar waktu dan salin hasil dengan baris kosong tetap di tempat.",
+      },
+      it: {
+        name: "Convertitore tempo in ore decimali",
+        description:
+          "Converti ore e minuti in ore decimali o ore decimali in H:MM:SS. Incolla una colonna di ore lavorate e copia i risultati mantenendo le righe vuote.",
+      },
+      ja: {
+        name: "時間を小数時間に変換",
+        description:
+          "時・分を小数時間に変換したり、小数時間をH:MM:SSに変換したりします。タイムシートの列を貼り付け、空行を保ったまま結果をコピーできます。",
+      },
+      ko: {
+        name: "시간을 소수 시간으로 변환",
+        description:
+          "시간과 분을 소수 시간으로, 소수 시간을 H:MM:SS로 변환합니다. 근무시간표 열을 붙여 넣고 빈 행을 유지한 채 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Masa kepada Jam Perpuluhan",
+        description:
+          "Tukar jam dan minit kepada jam perpuluhan atau jam perpuluhan kepada H:MM:SS. Tampal lajur lembaran masa dan salin hasil dengan baris kosong dikekalkan.",
+      },
+      nl: {
+        name: "Tijd naar decimale uren omrekenen",
+        description:
+          "Reken uren en minuten om naar decimale uren of decimale uren naar H:MM:SS. Plak een urenstaatkolom en kopieer resultaten met behoud van lege rijen.",
+      },
+      no: {
+        name: "Konverter tid til desimaltimer",
+        description:
+          "Konverter timer og minutter til desimaltimer eller desimaltimer til H:MM:SS. Lim inn en timelistekolonne og kopier resultatene med tomme rader bevart.",
+      },
+      pl: {
+        name: "Konwerter czasu na godziny dziesiętne",
+        description:
+          "Przelicz godziny i minuty na godziny dziesiętne lub godziny dziesiętne na H:MM:SS. Wklej kolumnę ewidencji czasu i skopiuj wyniki z zachowaniem pustych wierszy.",
+      },
+      pt: {
+        name: "Conversor de tempo em horas decimais",
+        description:
+          "Converta horas e minutos em horas decimais ou horas decimais em H:MM:SS. Cole uma coluna de apontamento e copie os resultados preservando linhas vazias.",
+      },
+      ru: {
+        name: "Перевод времени в десятичные часы",
+        description:
+          "Переводите часы и минуты в десятичные часы и обратно в H:MM:SS. Вставьте столбец табеля и скопируйте результаты с сохранением пустых строк.",
+      },
+      sv: {
+        name: "Omvandla tid till decimaltimmar",
+        description:
+          "Omvandla timmar och minuter till decimaltimmar eller decimaltimmar till H:MM:SS. Klistra in en tidrapportkolumn och kopiera resultat med tomma rader bevarade.",
+      },
+      th: {
+        name: "เครื่องแปลงเวลาเป็นชั่วโมงทศนิยม",
+        description:
+          "แปลงชั่วโมงและนาทีเป็นชั่วโมงทศนิยม หรือแปลงชั่วโมงทศนิยมเป็น H:MM:SS วางคอลัมน์เวลาทำงานและคัดลอกผลโดยคงแถวว่าง",
+      },
+      tr: {
+        name: "Süreyi Ondalık Saate Dönüştürücü",
+        description:
+          "Saat ve dakikaları ondalık saate veya ondalık saatleri H:MM:SS biçimine dönüştürün. Puantaj sütununu yapıştırın ve boş satırları koruyarak sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ đổi thời gian sang giờ thập phân",
+        description:
+          "Đổi giờ và phút sang giờ thập phân hoặc ngược lại sang H:MM:SS. Dán cột bảng chấm công và sao chép kết quả, giữ các dòng trống.",
+      },
+      "zh-CN": {
+        name: "时间转十进制小时转换器",
+        description:
+          "将小时和分钟转换为十进制小时，或将十进制小时转换为 H:MM:SS。粘贴工时表的一列，复制结果时保留空行。",
+      },
+      "zh-TW": {
+        name: "時間轉十進位小時轉換器",
+        description:
+          "將小時和分鐘轉換為十進位小時，或將十進位小時轉換為 H:MM:SS。貼上工時表的一欄，複製結果時保留空白列。",
+      },
+    },
+  },
+  {
     slug: "time-zone-converter",
     category: "time",
     icon: "globe",

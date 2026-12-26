@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "시간을 소수 시간으로 변환",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "시간대 변환기",
     slug: "time-zone-converter",
   },

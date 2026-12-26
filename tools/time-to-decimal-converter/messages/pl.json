@@ -1,0 +1,14 @@
+{
+  "input": "Czasy trwania",
+  "hint": "Jeden czas w wierszu. Można mieszać H:MM, H:MM:SS i godziny dziesiętne. Puste wiersze zachowują pozycję.",
+  "decimal": "Godziny dziesiętne",
+  "time": "Godziny, minuty i sekundy",
+  "places": "Miejsca po przecinku",
+  "invalid": "Sprawdź wiersz {line}. Użyj H:MM, H:MM:SS lub godzin dziesiętnych. Minuty i sekundy muszą być mniejsze niż 60.",
+  "limit": "Użyj maksymalnie 500 wierszy i 20 000 znaków.",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

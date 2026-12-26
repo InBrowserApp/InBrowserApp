@@ -1,0 +1,4 @@
+{
+  "name": "Time to Decimal Hours Converter",
+  "description": "Convert hours and minutes to decimal hours or turn decimal hours into H:MM:SS. Paste a timesheet column and copy the results with blank rows preserved."
+}

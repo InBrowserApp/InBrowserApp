@@ -1,0 +1,14 @@
+{
+  "input": "Süreler",
+  "hint": "Her satıra bir süre girin. H:MM, H:MM:SS ve ondalık saatleri karıştırabilirsiniz. Boş satırlar yerini korur.",
+  "decimal": "Ondalık saat",
+  "time": "Saat, dakika ve saniye",
+  "places": "Ondalık basamak",
+  "invalid": "{line}. satırı kontrol edin. H:MM, H:MM:SS veya ondalık saat kullanın. Dakika ve saniye 60’tan küçük olmalıdır.",
+  "limit": "En fazla 500 satır ve 20.000 karakter kullanın.",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

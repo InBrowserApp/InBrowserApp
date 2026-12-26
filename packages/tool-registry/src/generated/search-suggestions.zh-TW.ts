@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "時間轉十進位小時轉換器",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "時區轉換器",
     slug: "time-zone-converter",
   },

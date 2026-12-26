@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Konwerter czasu na godziny dziesiętne",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Konwerter stref czasowych",
     slug: "time-zone-converter",
   },

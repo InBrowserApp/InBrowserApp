@@ -1,0 +1,14 @@
+{
+  "input": "Khoảng thời gian",
+  "hint": "Mỗi dòng một khoảng. Có thể kết hợp H:MM, H:MM:SS và giờ thập phân. Dòng trống giữ nguyên vị trí.",
+  "decimal": "Giờ thập phân",
+  "time": "Giờ, phút và giây",
+  "places": "Số chữ số thập phân",
+  "invalid": "Kiểm tra dòng {line}. Dùng H:MM, H:MM:SS hoặc giờ thập phân. Phút và giây phải dưới 60.",
+  "limit": "Tối đa 500 dòng và 20.000 ký tự.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

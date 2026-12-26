@@ -113806,6 +113806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "time-to-decimal-converter",
+    language: "ar",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "de",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "en",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "es",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "fr",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "he",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "hi",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "id",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "it",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "ja",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "ko",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "ms",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "nl",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "no",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "pl",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "pt",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "ru",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "sv",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "th",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "tr",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "vi",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "time-to-decimal-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "time-zone-converter",
     language: "ar",
   },

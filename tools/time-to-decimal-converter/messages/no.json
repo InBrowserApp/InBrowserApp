@@ -1,0 +1,14 @@
+{
+  "input": "Varigheter",
+  "hint": "Én varighet per linje. Bland H:MM, H:MM:SS og desimaltimer. Tomme linjer beholder plassen.",
+  "decimal": "Desimaltimer",
+  "time": "Timer, minutter og sekunder",
+  "places": "Desimaler",
+  "invalid": "Kontroller linje {line}. Bruk H:MM, H:MM:SS eller desimaltimer. Minutter og sekunder må være under 60.",
+  "limit": "Bruk opptil 500 linjer og 20 000 tegn.",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

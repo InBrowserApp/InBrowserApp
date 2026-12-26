@@ -1,0 +1,14 @@
+{
+  "input": "Zeitdauern",
+  "hint": "Eine Dauer pro Zeile. H:MM, H:MM:SS und Dezimalstunden sind kombinierbar. Leerzeilen bleiben erhalten.",
+  "decimal": "Dezimalstunden",
+  "time": "Stunden, Minuten und Sekunden",
+  "places": "Dezimalstellen",
+  "invalid": "Prüfe Zeile {line}. Verwende H:MM, H:MM:SS oder Dezimalstunden. Minuten und Sekunden müssen unter 60 liegen.",
+  "limit": "Verwende höchstens 500 Zeilen und 20.000 Zeichen.",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

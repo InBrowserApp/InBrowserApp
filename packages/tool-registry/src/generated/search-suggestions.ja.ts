@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "時間を小数時間に変換",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "タイムゾーン変換",
     slug: "time-zone-converter",
   },

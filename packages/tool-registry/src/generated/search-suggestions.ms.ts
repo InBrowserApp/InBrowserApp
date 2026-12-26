@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Penukar Masa kepada Jam Perpuluhan",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Penukar Zon Masa",
     slug: "time-zone-converter",
   },

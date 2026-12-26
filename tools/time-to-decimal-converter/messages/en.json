@@ -1,0 +1,14 @@
+{
+  "input": "Durations",
+  "hint": "One duration per line. Mix H:MM, H:MM:SS and decimal hours. Blank lines keep their place.",
+  "decimal": "Decimal hours",
+  "time": "Hours, minutes and seconds",
+  "places": "Decimal places",
+  "invalid": "Check line {line}. Use H:MM, H:MM:SS or decimal hours. Minutes and seconds must be below 60.",
+  "limit": "Use up to 500 lines and 20,000 characters.",
+  "example": "Use example",
+  "clear": "Clear",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

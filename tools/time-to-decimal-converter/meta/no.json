@@ -1,0 +1,4 @@
+{
+  "name": "Konverter tid til desimaltimer",
+  "description": "Konverter timer og minutter til desimaltimer eller desimaltimer til H:MM:SS. Lim inn en timelistekolonne og kopier resultatene med tomme rader bevart."
+}

@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Công cụ đổi thời gian sang giờ thập phân",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Bộ chuyển đổi múi giờ",
     slug: "time-zone-converter",
   },

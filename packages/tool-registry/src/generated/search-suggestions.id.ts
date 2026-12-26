@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Konverter Waktu ke Jam Desimal",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Konverter Zona Waktu",
     slug: "time-zone-converter",
   },

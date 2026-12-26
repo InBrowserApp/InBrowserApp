@@ -1244,6 +1244,7 @@
     "@tool/time-adder": "workspace:*",
     "@tool/time-diff-calculator": "workspace:*",
     "@tool/time-lapse-calculator": "workspace:*",
+    "@tool/time-to-decimal-converter": "workspace:*",
     "@tool/time-zone-converter": "workspace:*",
     "@tool/timecode-calculator": "workspace:*",
     "@tool/timer": "workspace:*",

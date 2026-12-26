@@ -1,0 +1,14 @@
+{
+  "input": "Durate",
+  "hint": "Una durata per riga. Combina H:MM, H:MM:SS e ore decimali. Le righe vuote mantengono la posizione.",
+  "decimal": "Ore decimali",
+  "time": "Ore, minuti e secondi",
+  "places": "Cifre decimali",
+  "invalid": "Controlla la riga {line}. Usa H:MM, H:MM:SS o ore decimali. Minuti e secondi devono essere inferiori a 60.",
+  "limit": "Usa al massimo 500 righe e 20.000 caratteri.",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

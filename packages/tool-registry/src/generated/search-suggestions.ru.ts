@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Перевод времени в десятичные часы",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Конвертер часовых поясов",
     slug: "time-zone-converter",
   },

@@ -6189,6 +6189,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Convertisseur de temps en heures décimales",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Convertisseur de fuseau horaire",
     slug: "time-zone-converter",
   },

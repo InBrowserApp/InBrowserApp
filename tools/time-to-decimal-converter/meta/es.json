@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de tiempo a horas decimales",
+  "description": "Convierte horas y minutos a horas decimales o viceversa a H:MM:SS. Pega una columna de horas trabajadas y copia los resultados conservando filas vacías."
+}
