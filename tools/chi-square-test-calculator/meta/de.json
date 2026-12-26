@@ -1,0 +1,4 @@
+{
+  "name": "Chi-Quadrat-Test-Rechner",
+  "description": "Fügen Sie eine Kontingenztabelle ein und führen Sie Pearsons Chi-Quadrat-Unabhängigkeitstest durch. Erhalten Sie p-Wert, Freiheitsgrade, erwartete Häufigkeiten und Cramérs V."
+}

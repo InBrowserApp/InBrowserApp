@@ -1,0 +1,23 @@
+{
+  "input": "Observerte antall",
+  "hint": "Lim inn antall uten etiketter eller summer. Skill kolonner med tabulatorer eller mellomrom, og start hver rad på en ny linje.",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "results": "Test for uavhengighet",
+  "empty": "Skriv inn minst to rader og to kolonner for å sammenligne observerte og forventede antall.",
+  "statistic": "Pearsons χ²",
+  "df": "Frihetsgrader",
+  "probability": "p-verdi",
+  "effect": "Cramérs V",
+  "total": "Utvalgsstørrelse",
+  "expected": "Forventede antall",
+  "method": "Pearsons test uten Yates’ kontinuitetskorreksjon.",
+  "sparse": "Noen forventede antall er under 5. P-verdien kan være upålitelig. For en 2 × 2-tabell kan du vurdere Fishers eksakte test.",
+  "shape": "Bruk minst to rader og to kolonner med like mange antall i hver rad.",
+  "invalid": "Rad {row}: Bruk heltall fra 0 til 1000000000 uten skilletegn. Skriv inn 0 for et observert antall på null.",
+  "zero": "Hver rad og kolonne må ha en positiv sum. Fjern tomme kategorier.",
+  "limit": "Bruk en tabell med høyst 50 rader og 50 kolonner og maksimalt 64 KiB tekst.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

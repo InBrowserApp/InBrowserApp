@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du test du khi carré",
+  "description": "Collez un tableau de contingence pour effectuer le test d’indépendance du khi carré de Pearson. Obtenez la valeur p, les degrés de liberté, les effectifs attendus et le V de Cramér."
+}

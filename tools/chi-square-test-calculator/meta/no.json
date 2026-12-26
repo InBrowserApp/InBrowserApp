@@ -1,0 +1,4 @@
+{
+  "name": "Kjikvadrattest-kalkulator",
+  "description": "Lim inn en krysstabell for å utføre Pearsons kjikvadrattest for uavhengighet. Få p-verdi, frihetsgrader, forventede antall og Cramérs V."
+}

@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "math",
+    name: "Chi-Quadrat-Test-Rechner",
+    slug: "chi-square-test-calculator",
+  },
+  {
     category: "text",
     name: "Übungsblätter für chinesische Schriftzeichen",
     slug: "chinese-handwriting-worksheet-generator",

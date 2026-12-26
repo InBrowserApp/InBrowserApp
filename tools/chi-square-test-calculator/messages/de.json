@@ -1,0 +1,23 @@
+{
+  "input": "Beobachtete Häufigkeiten",
+  "hint": "Fügen Sie Häufigkeiten ohne Beschriftungen oder Summen ein. Trennen Sie Spalten durch Tabulatoren oder Leerzeichen und Zeilen durch Zeilenumbrüche.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "results": "Unabhängigkeitstest",
+  "empty": "Geben Sie mindestens zwei Zeilen und zwei Spalten ein, um beobachtete und erwartete Häufigkeiten zu vergleichen.",
+  "statistic": "Pearsons χ²",
+  "df": "Freiheitsgrade",
+  "probability": "p-Wert",
+  "effect": "Cramérs V",
+  "total": "Stichprobengröße",
+  "expected": "Erwartete Häufigkeiten",
+  "method": "Pearson-Test ohne Yates-Stetigkeitskorrektur.",
+  "sparse": "Einige erwartete Häufigkeiten liegen unter 5. Der p-Wert ist möglicherweise unzuverlässig. Ziehen Sie bei einer 2 × 2-Tabelle den exakten Fisher-Test in Betracht.",
+  "shape": "Verwenden Sie mindestens zwei Zeilen und zwei Spalten mit gleich vielen Häufigkeiten in jeder Zeile.",
+  "invalid": "Zeile {row}: Geben Sie ganze Zahlen von 0 bis 1000000000 ohne Trennzeichen ein. Geben Sie bei einer beobachteten Häufigkeit von null 0 ein.",
+  "zero": "Jede Zeile und Spalte muss eine positive Summe haben. Entfernen Sie leere Kategorien.",
+  "limit": "Verwenden Sie eine Tabelle mit höchstens 50 Zeilen und 50 Spalten sowie maximal 64 KiB Text.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

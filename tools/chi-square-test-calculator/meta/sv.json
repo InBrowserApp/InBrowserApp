@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för chi-två-test",
+  "description": "Klistra in en korstabell för att utföra Pearsons chi-två-test för oberoende. Få p-värde, frihetsgrader, förväntade antal och Cramérs V."
+}

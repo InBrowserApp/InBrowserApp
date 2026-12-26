@@ -1,0 +1,23 @@
+{
+  "input": "Gözlenen frekanslar",
+  "hint": "Etiket veya toplam olmadan frekansları yapıştırın. Sütunları sekme veya boşlukla ayırın ve her satırı yeni satırda başlatın.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "results": "Bağımsızlık testi",
+  "empty": "Gözlenen ve beklenen frekansları karşılaştırmak için en az iki satır ve iki sütun girin.",
+  "statistic": "Pearson χ²",
+  "df": "Serbestlik derecesi",
+  "probability": "p değeri",
+  "effect": "Cramér V",
+  "total": "Örneklem büyüklüğü",
+  "expected": "Beklenen frekanslar",
+  "method": "Yates süreklilik düzeltmesi olmadan Pearson testi.",
+  "sparse": "Bazı beklenen frekanslar 5’ten küçük. p değeri güvenilir olmayabilir. 2 × 2 tablo için Fisher kesin testini değerlendirin.",
+  "shape": "Her satırda aynı sayıda değer olacak şekilde en az iki satır ve iki sütun kullanın.",
+  "invalid": "Satır {row}: Ayırıcı kullanmadan 0 ile 1.000.000.000 arasında tam sayılar girin. Sıfır gözlenen frekans için 0 girin.",
+  "zero": "Her satır ve sütunun toplamı pozitif olmalı. Boş kategorileri kaldırın.",
+  "limit": "En fazla 50 satır ve 50 sütunlu tablo ve 64 KiB metin kullanın.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

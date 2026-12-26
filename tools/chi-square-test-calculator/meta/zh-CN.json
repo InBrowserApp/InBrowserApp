@@ -1,0 +1,4 @@
+{
+  "name": "卡方检验计算器",
+  "description": "粘贴列联表，进行 Pearson 卡方独立性检验，获取 p 值、自由度、期望频数和 Cramér’s V。"
+}

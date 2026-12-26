@@ -1,0 +1,23 @@
+{
+  "input": "Waargenomen aantallen",
+  "hint": "Plak aantallen zonder labels of totalen. Scheid kolommen met tabs of spaties en begin elke rij op een nieuwe regel.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "results": "Onafhankelijkheidstoets",
+  "empty": "Voer minstens twee rijen en twee kolommen in om waargenomen en verwachte aantallen te vergelijken.",
+  "statistic": "Pearsons χ²",
+  "df": "Vrijheidsgraden",
+  "probability": "p-waarde",
+  "effect": "Cramérs V",
+  "total": "Steekproefgrootte",
+  "expected": "Verwachte aantallen",
+  "method": "Pearsons toets zonder continuïteitscorrectie van Yates.",
+  "sparse": "Sommige verwachte aantallen zijn kleiner dan 5. De p-waarde kan onbetrouwbaar zijn. Overweeg bij een 2 × 2-tabel de exacte toets van Fisher.",
+  "shape": "Gebruik minstens twee rijen en twee kolommen, met evenveel aantallen in elke rij.",
+  "invalid": "Rij {row}: gebruik gehele getallen van 0 tot 1000000000 zonder scheidingstekens. Voer 0 in voor een waargenomen aantal van nul.",
+  "zero": "Elke rij en kolom moet een positief totaal hebben. Verwijder lege categorieën.",
+  "limit": "Gebruik een tabel van maximaal 50 rijen en 50 kolommen en maximaal 64 KiB tekst.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

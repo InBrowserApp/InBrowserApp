@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test chi quadrato",
+  "description": "Incolla una tabella di contingenza per eseguire il test di indipendenza chi quadrato di Pearson. Ottieni valore p, gradi di libertà, frequenze attese e V di Cramér."
+}
