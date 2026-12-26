@@ -72038,6 +72038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "normal-map-generator",
+    language: "ar",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "de",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "en",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "es",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "fr",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "he",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "hi",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "id",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "it",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "ja",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "ko",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "ms",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "nl",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "no",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "pl",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "pt",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "ru",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "sv",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "th",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "tr",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "vi",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "normal-map-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "note-frequency-calculator",
     language: "ar",
   },

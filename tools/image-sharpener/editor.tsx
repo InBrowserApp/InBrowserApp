@@ -1,4 +1,5 @@
 import {
+  type ReactNode,
   useCallback,
   useRef,
   useState,
@@ -15,6 +16,8 @@ import type english from "./messages/en.json"
 type Messages = Omit<typeof english, "sharpened"> & { processed: string }
 type Filter = {
   sample?: URL
+  controls?: ReactNode
+  reset?: () => void
   initial: number
   neutral?: number
   min?: number
@@ -57,6 +60,7 @@ export default function ImageEditor({
     try {
       const photo = await openImage(file, filter.sample)
       if (id !== sequence.current) return
+      filter.reset?.()
       setImage({ ...photo, id, name: file?.name ?? m.sampleName })
       setStatus(null)
     } catch {
@@ -89,6 +93,7 @@ export default function ImageEditor({
         <Editor
           key={image.id}
           image={image}
+          loading={status === "loading"}
           filter={filter}
           lang={lang}
           m={m}
@@ -100,12 +105,14 @@ export default function ImageEditor({
 
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
 function Editor({
+  loading,
   image,
   filter,
   lang,
   m,
 }: {
   filter: Filter
+  loading: boolean
   image: Photo
   lang: string
   m: Messages
@@ -170,10 +177,6 @@ function Editor({
       setState("saveError")
     }
   }
-  function change(value: number) {
-    setView("processed")
-    setAmount(value)
-  }
   const size = actual
     ? "block max-w-none"
     : "mx-auto block h-auto max-h-[42svh] min-h-px min-w-px max-w-full object-contain md:max-h-[32rem]"
@@ -235,7 +238,8 @@ function Editor({
       </div>
       <fieldset
         className="grid min-w-0 gap-3 rounded-xl border bg-card p-4"
-        disabled={state === "saving"}
+        disabled={loading || state === "saving"}
+        onChange={() => setView("processed")}
       >
         <label className="grid min-w-0 text-sm font-medium">
           <span className="flex flex-wrap justify-between gap-2">
@@ -253,14 +257,19 @@ function Editor({
             step={filter.step}
             className="h-10 w-full min-w-0 cursor-pointer accent-primary"
             value={amount}
-            onChange={(e) => change(e.target.valueAsNumber)}
+            onChange={(e) => setAmount(e.target.valueAsNumber)}
           />
         </label>
+        {filter.controls}
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <Button
           variant="outline"
           className={button}
-          onClick={() => change(filter.initial)}
+          onClick={() => {
+            filter.reset?.()
+            setAmount(filter.initial)
+            setView("processed")
+          }}
         >
           <RotateCcw />
           {m.reset}

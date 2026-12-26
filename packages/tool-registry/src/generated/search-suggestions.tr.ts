@@ -3918,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "image",
+    name: "Normal Haritası Oluşturucu",
+    slug: "normal-map-generator",
+  },
+  {
     category: "music",
     name: "Nota Frekansı Hesaplayıcı",
     slug: "note-frequency-calculator",

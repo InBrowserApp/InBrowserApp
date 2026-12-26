@@ -790,6 +790,7 @@
     "@tool/nft-metadata-viewer": "workspace:*",
     "@tool/nifti-viewer": "workspace:*",
     "@tool/nmea-to-gpx-converter": "workspace:*",
+    "@tool/normal-map-generator": "workspace:*",
     "@tool/note-frequency-calculator": "workspace:*",
     "@tool/notebook-export": "workspace:*",
     "@tool/notebook-viewer": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Normalmap-Generator",
+  "description": "Erstelle aus einer Höhenkarte eine Normalmap für OpenGL oder DirectX. Passe die Stärke an, kehre Höhen um oder verbinde Kanten für Kacheln. PNG in Originalgröße lokal speichern."
+}

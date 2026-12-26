@@ -104688,6 +104688,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-time-shifter"],
   },
   {
+    slug: "normal-map-generator",
+    category: "image",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "normal map generator",
+      "height map",
+      "bump map",
+      "tangent space",
+      "OpenGL",
+      "DirectX",
+      "Sobel",
+      "3D texture",
+      "PBR",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد خرائط الناظم",
+        description:
+          "حوّل خريطة ارتفاع إلى خريطة ناظم (Normal Map) بصيغة OpenGL أو DirectX. اضبط الشدة واعكس الارتفاع أو صِل الحواف للتكرار، ثم نزّل ملف PNG بالحجم الأصلي من المتصفح.",
+      },
+      de: {
+        name: "Normalmap-Generator",
+        description:
+          "Erstelle aus einer Höhenkarte eine Normalmap für OpenGL oder DirectX. Passe die Stärke an, kehre Höhen um oder verbinde Kanten für Kacheln. PNG in Originalgröße lokal speichern.",
+      },
+      en: {
+        name: "Normal Map Generator",
+        description:
+          "Convert a height map to an OpenGL or DirectX normal map. Adjust strength, invert height or wrap edges for tiled textures. Download a full-size PNG locally.",
+      },
+      es: {
+        name: "Generador de mapas de normales",
+        description:
+          "Convierte un mapa de alturas en un mapa de normales OpenGL o DirectX. Ajusta la intensidad, invierte las alturas o une los bordes para repetir la textura. Descarga el PNG a tamaño original.",
+      },
+      fr: {
+        name: "Générateur de cartes de normales",
+        description:
+          "Créez une normal map OpenGL ou DirectX à partir d’une carte de hauteur. Réglez l’intensité, inversez le relief ou raccordez les bords pour le pavage. Exportez le PNG à sa taille d’origine.",
+      },
+      he: {
+        name: "מחולל מפות נורמלים",
+        description:
+          "המירו מפת גבהים למפת נורמלים בפורמט OpenGL או DirectX. כוונו את העוצמה, הפכו גבהים או חברו קצוות לטקסטורה חוזרת. הורידו PNG בגודל המקורי ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "नॉर्मल मैप जनरेटर",
+        description:
+          "हाइट मैप से OpenGL या DirectX नॉर्मल मैप बनाएँ। तीव्रता बदलें, ऊँचाई उलटें या टाइलिंग के लिए किनारे जोड़ें। ब्राउज़र से मूल आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Normal Map",
+        description:
+          "Ubah height map menjadi normal map OpenGL atau DirectX. Atur kekuatan, balik ketinggian, atau sambungkan tepi untuk tekstur berulang. Unduh PNG ukuran asli langsung dari browser.",
+      },
+      it: {
+        name: "Generatore di mappe delle normali",
+        description:
+          "Crea una normal map OpenGL o DirectX da una mappa di altezza. Regola l’intensità, inverti il rilievo o collega i bordi per ripetere la texture. Scarica il PNG nelle dimensioni originali.",
+      },
+      ja: {
+        name: "ノーマルマップ生成ツール",
+        description:
+          "ハイトマップから OpenGL または DirectX 形式のノーマルマップを生成。強さの調整、高さの反転、タイリング用の端の処理ができます。ブラウザー内で処理し、元の解像度の PNG で保存できます。",
+      },
+      ko: {
+        name: "노멀 맵 생성기",
+        description:
+          "높이 맵을 OpenGL 또는 DirectX 노멀 맵으로 변환하세요. 강도를 조절하고 높이를 반전하거나 타일링을 위해 가장자리를 연결할 수 있습니다. 브라우저에서 원본 크기의 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Penjana Peta Normal",
+        description:
+          "Tukar peta ketinggian kepada peta normal OpenGL atau DirectX. Laraskan kekuatan, songsangkan ketinggian atau sambungkan tepi untuk tekstur berulang. Muat turun PNG pada saiz asal.",
+      },
+      nl: {
+        name: "Normal map maken",
+        description:
+          "Zet een hoogtekaart om in een normal map voor OpenGL of DirectX. Pas de sterkte aan, keer de hoogte om of verbind de randen voor herhaling. Download de PNG op origineel formaat.",
+      },
+      no: {
+        name: "Lag et normalkart",
+        description:
+          "Gjør et høydekart om til et normalkart for OpenGL eller DirectX. Juster styrken, snu høydene eller koble sammen kantene for gjentatte teksturer. Last ned PNG i original størrelse.",
+      },
+      pl: {
+        name: "Generator map normalnych",
+        description:
+          "Zamień mapę wysokości na mapę normalnych OpenGL lub DirectX. Dostosuj siłę efektu, odwróć wysokość lub połącz krawędzie przy kafelkowaniu. Pobierz PNG w oryginalnym rozmiarze.",
+      },
+      pt: {
+        name: "Gerador de mapas de normais",
+        description:
+          "Converta um mapa de altura em um mapa de normais OpenGL ou DirectX. Ajuste a intensidade, inverta o relevo ou conecte as bordas para repetir a textura. Baixe o PNG no tamanho original.",
+      },
+      ru: {
+        name: "Генератор карт нормалей",
+        description:
+          "Создайте карту нормалей OpenGL или DirectX из карты высот. Настройте силу рельефа, инвертируйте высоты или замкните края для повтора текстуры. Скачайте PNG в исходном размере.",
+      },
+      sv: {
+        name: "Skapa en normalkarta",
+        description:
+          "Gör om en höjdkarta till en normalkarta för OpenGL eller DirectX. Justera styrkan, invertera höjden eller koppla ihop kanterna för upprepade texturer. Ladda ner PNG i originalstorlek.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง Normal Map",
+        description:
+          "แปลง Height Map เป็น Normal Map แบบ OpenGL หรือ DirectX ปรับความเข้ม กลับค่าสูงต่ำ หรือเชื่อมขอบเพื่อปูพื้นผิวซ้ำ แล้วดาวน์โหลด PNG ขนาดต้นฉบับจากเบราว์เซอร์",
+      },
+      tr: {
+        name: "Normal Haritası Oluşturucu",
+        description:
+          "Yükseklik haritasından OpenGL veya DirectX normal haritası oluşturun. Şiddeti ayarlayın, yüksekliği ters çevirin veya döşeme için kenarları birleştirin. PNG’yi özgün boyutta indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo bản đồ pháp tuyến",
+        description:
+          "Chuyển bản đồ độ cao thành bản đồ pháp tuyến OpenGL hoặc DirectX. Điều chỉnh cường độ, đảo độ cao hoặc nối các mép cho họa tiết lặp. Tải PNG với kích thước gốc ngay trên trình duyệt.",
+      },
+      "zh-CN": {
+        name: "法线贴图生成器",
+        description:
+          "将高度图转换为 OpenGL 或 DirectX 法线贴图。可调节强度、反转高度，或为平铺纹理启用边缘循环采样。在浏览器本地处理，下载与原图尺寸相同的 PNG。",
+      },
+      "zh-TW": {
+        name: "法線貼圖產生器",
+        description:
+          "將高度圖轉成 OpenGL 或 DirectX 法線貼圖。可調整強度、反轉高度，或為重複鋪排的紋理啟用邊緣循環取樣。直接在瀏覽器處理，下載與原圖尺寸相同的 PNG。",
+      },
+    },
+    relatedTools: [
+      "dds-ktx2-viewer",
+      "image-brightness-contrast",
+      "invert-image-colors",
+      "image-resizer",
+    ],
+  },
+  {
     slug: "note-frequency-calculator",
     category: "music",
     secondaryCategories: ["audio"],
@@ -276759,6 +276899,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["gpx-track-editing", "geospatial-conversion"],
     relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-time-shifter"],
+  },
+  "normal-map-generator": {
+    slug: "normal-map-generator",
+    category: "image",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "normal map generator",
+      "height map",
+      "bump map",
+      "tangent space",
+      "OpenGL",
+      "DirectX",
+      "Sobel",
+      "3D texture",
+      "PBR",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد خرائط الناظم",
+        description:
+          "حوّل خريطة ارتفاع إلى خريطة ناظم (Normal Map) بصيغة OpenGL أو DirectX. اضبط الشدة واعكس الارتفاع أو صِل الحواف للتكرار، ثم نزّل ملف PNG بالحجم الأصلي من المتصفح.",
+      },
+      de: {
+        name: "Normalmap-Generator",
+        description:
+          "Erstelle aus einer Höhenkarte eine Normalmap für OpenGL oder DirectX. Passe die Stärke an, kehre Höhen um oder verbinde Kanten für Kacheln. PNG in Originalgröße lokal speichern.",
+      },
+      en: {
+        name: "Normal Map Generator",
+        description:
+          "Convert a height map to an OpenGL or DirectX normal map. Adjust strength, invert height or wrap edges for tiled textures. Download a full-size PNG locally.",
+      },
+      es: {
+        name: "Generador de mapas de normales",
+        description:
+          "Convierte un mapa de alturas en un mapa de normales OpenGL o DirectX. Ajusta la intensidad, invierte las alturas o une los bordes para repetir la textura. Descarga el PNG a tamaño original.",
+      },
+      fr: {
+        name: "Générateur de cartes de normales",
+        description:
+          "Créez une normal map OpenGL ou DirectX à partir d’une carte de hauteur. Réglez l’intensité, inversez le relief ou raccordez les bords pour le pavage. Exportez le PNG à sa taille d’origine.",
+      },
+      he: {
+        name: "מחולל מפות נורמלים",
+        description:
+          "המירו מפת גבהים למפת נורמלים בפורמט OpenGL או DirectX. כוונו את העוצמה, הפכו גבהים או חברו קצוות לטקסטורה חוזרת. הורידו PNG בגודל המקורי ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "नॉर्मल मैप जनरेटर",
+        description:
+          "हाइट मैप से OpenGL या DirectX नॉर्मल मैप बनाएँ। तीव्रता बदलें, ऊँचाई उलटें या टाइलिंग के लिए किनारे जोड़ें। ब्राउज़र से मूल आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Normal Map",
+        description:
+          "Ubah height map menjadi normal map OpenGL atau DirectX. Atur kekuatan, balik ketinggian, atau sambungkan tepi untuk tekstur berulang. Unduh PNG ukuran asli langsung dari browser.",
+      },
+      it: {
+        name: "Generatore di mappe delle normali",
+        description:
+          "Crea una normal map OpenGL o DirectX da una mappa di altezza. Regola l’intensità, inverti il rilievo o collega i bordi per ripetere la texture. Scarica il PNG nelle dimensioni originali.",
+      },
+      ja: {
+        name: "ノーマルマップ生成ツール",
+        description:
+          "ハイトマップから OpenGL または DirectX 形式のノーマルマップを生成。強さの調整、高さの反転、タイリング用の端の処理ができます。ブラウザー内で処理し、元の解像度の PNG で保存できます。",
+      },
+      ko: {
+        name: "노멀 맵 생성기",
+        description:
+          "높이 맵을 OpenGL 또는 DirectX 노멀 맵으로 변환하세요. 강도를 조절하고 높이를 반전하거나 타일링을 위해 가장자리를 연결할 수 있습니다. 브라우저에서 원본 크기의 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Penjana Peta Normal",
+        description:
+          "Tukar peta ketinggian kepada peta normal OpenGL atau DirectX. Laraskan kekuatan, songsangkan ketinggian atau sambungkan tepi untuk tekstur berulang. Muat turun PNG pada saiz asal.",
+      },
+      nl: {
+        name: "Normal map maken",
+        description:
+          "Zet een hoogtekaart om in een normal map voor OpenGL of DirectX. Pas de sterkte aan, keer de hoogte om of verbind de randen voor herhaling. Download de PNG op origineel formaat.",
+      },
+      no: {
+        name: "Lag et normalkart",
+        description:
+          "Gjør et høydekart om til et normalkart for OpenGL eller DirectX. Juster styrken, snu høydene eller koble sammen kantene for gjentatte teksturer. Last ned PNG i original størrelse.",
+      },
+      pl: {
+        name: "Generator map normalnych",
+        description:
+          "Zamień mapę wysokości na mapę normalnych OpenGL lub DirectX. Dostosuj siłę efektu, odwróć wysokość lub połącz krawędzie przy kafelkowaniu. Pobierz PNG w oryginalnym rozmiarze.",
+      },
+      pt: {
+        name: "Gerador de mapas de normais",
+        description:
+          "Converta um mapa de altura em um mapa de normais OpenGL ou DirectX. Ajuste a intensidade, inverta o relevo ou conecte as bordas para repetir a textura. Baixe o PNG no tamanho original.",
+      },
+      ru: {
+        name: "Генератор карт нормалей",
+        description:
+          "Создайте карту нормалей OpenGL или DirectX из карты высот. Настройте силу рельефа, инвертируйте высоты или замкните края для повтора текстуры. Скачайте PNG в исходном размере.",
+      },
+      sv: {
+        name: "Skapa en normalkarta",
+        description:
+          "Gör om en höjdkarta till en normalkarta för OpenGL eller DirectX. Justera styrkan, invertera höjden eller koppla ihop kanterna för upprepade texturer. Ladda ner PNG i originalstorlek.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง Normal Map",
+        description:
+          "แปลง Height Map เป็น Normal Map แบบ OpenGL หรือ DirectX ปรับความเข้ม กลับค่าสูงต่ำ หรือเชื่อมขอบเพื่อปูพื้นผิวซ้ำ แล้วดาวน์โหลด PNG ขนาดต้นฉบับจากเบราว์เซอร์",
+      },
+      tr: {
+        name: "Normal Haritası Oluşturucu",
+        description:
+          "Yükseklik haritasından OpenGL veya DirectX normal haritası oluşturun. Şiddeti ayarlayın, yüksekliği ters çevirin veya döşeme için kenarları birleştirin. PNG’yi özgün boyutta indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo bản đồ pháp tuyến",
+        description:
+          "Chuyển bản đồ độ cao thành bản đồ pháp tuyến OpenGL hoặc DirectX. Điều chỉnh cường độ, đảo độ cao hoặc nối các mép cho họa tiết lặp. Tải PNG với kích thước gốc ngay trên trình duyệt.",
+      },
+      "zh-CN": {
+        name: "法线贴图生成器",
+        description:
+          "将高度图转换为 OpenGL 或 DirectX 法线贴图。可调节强度、反转高度，或为平铺纹理启用边缘循环采样。在浏览器本地处理，下载与原图尺寸相同的 PNG。",
+      },
+      "zh-TW": {
+        name: "法線貼圖產生器",
+        description:
+          "將高度圖轉成 OpenGL 或 DirectX 法線貼圖。可調整強度、反轉高度，或為重複鋪排的紋理啟用邊緣循環取樣。直接在瀏覽器處理，下載與原圖尺寸相同的 PNG。",
+      },
+    },
+    relatedTools: [
+      "dds-ktx2-viewer",
+      "image-brightness-contrast",
+      "invert-image-colors",
+      "image-resizer",
+    ],
   },
   "note-frequency-calculator": {
     slug: "note-frequency-calculator",
