@@ -2738,6 +2738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "¿Cuánto me queda al vender mi casa?",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de caballos de fuerza",
     slug: "horsepower-calculator",

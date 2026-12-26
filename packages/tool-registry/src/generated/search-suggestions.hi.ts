@@ -2738,6 +2738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "घर बेचने पर कितनी रकम मिलेगी?",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "अश्वशक्ति कैलकुलेटर",
     slug: "horsepower-calculator",

@@ -699,6 +699,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "hmac-generator": () => import("@tool/hmac-generator/page"),
   "home-affordability-calculator": () =>
     import("@tool/home-affordability-calculator/page"),
+  "home-sale-proceeds-calculator": () =>
+    import("@tool/home-sale-proceeds-calculator/page"),
   "horsepower-calculator": () => import("@tool/horsepower-calculator/page"),
   "hourly-to-salary-calculator": () =>
     import("@tool/hourly-to-salary-calculator/page"),

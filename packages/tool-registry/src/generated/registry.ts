@@ -73590,6 +73590,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "home-sale-proceeds-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "home sale proceeds calculator",
+      "seller net sheet",
+      "selling a house",
+      "mortgage payoff",
+      "closing costs",
+      "real estate commission",
+      "seller concessions",
+      "net proceeds",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي حصيلة بيع المنزل",
+        description:
+          "قدّر ما يتبقى لك بعد سداد القرض العقاري وعمولة الوسيط وتكاليف البيع. احسب أدنى سعر بيع يغطي التكاليف أو يحقق المبلغ الصافي الذي تريده.",
+      },
+      de: {
+        name: "Nettoerlös beim Hausverkauf berechnen",
+        description:
+          "Was bleibt nach Kreditablösung, Maklerprovision und Verkaufskosten? Berechne den Mindestpreis, der alle Abzüge deckt oder deinen Wunscherlös erreicht.",
+      },
+      en: {
+        name: "Home Sale Proceeds Calculator",
+        description:
+          "Estimate cash left after mortgage payoff, agent commission and selling costs. Find the minimum sale price to cover your costs or reach a cash target.",
+      },
+      es: {
+        name: "¿Cuánto me queda al vender mi casa?",
+        description:
+          "Calcula cuánto te queda tras liquidar la hipoteca y pagar la comisión y los gastos. Averigua el precio mínimo para cubrirlos o recibir el importe que necesitas.",
+      },
+      fr: {
+        name: "Calcul du produit net de la vente immobilière",
+        description:
+          "Estimez le montant net après remboursement du prêt, commission et frais de vente. Trouvez le prix minimal pour couvrir les frais ou atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון תמורה נטו ממכירת דירה",
+        description:
+          "בדקו כמה יישאר לכם אחרי סילוק המשכנתא, דמי התיווך והוצאות המכירה. חשבו את מחיר המכירה המזערי לכיסוי ההוצאות או לקבלת הסכום הרצוי.",
+      },
+      hi: {
+        name: "घर बेचने पर कितनी रकम मिलेगी?",
+        description:
+          "होम लोन चुकाने, एजेंट का कमीशन और बिक्री के खर्च काटने के बाद बची रकम का अनुमान लगाएँ। सभी भुगतान करने या मनचाही रकम बचाने के लिए न्यूनतम बिक्री मूल्य जानें।",
+      },
+      id: {
+        name: "Kalkulator Hasil Jual Rumah",
+        description:
+          "Hitung sisa uang setelah pelunasan KPR, komisi agen, dan biaya penjualan rumah. Cari harga jual minimum untuk menutup semua potongan atau mencapai target dana bersih.",
+      },
+      it: {
+        name: "Calcolo del ricavo netto dalla vendita di casa",
+        description:
+          "Stima quanto ti resta dopo aver estinto il mutuo e pagato provvigioni e spese. Trova il prezzo minimo per coprire i costi o ottenere il netto desiderato.",
+      },
+      ja: {
+        name: "家の売却手取り額計算機",
+        description:
+          "家の売却代金から住宅ローンの完済額、仲介手数料、諸費用を引いた手取り額を試算。費用をまかなう最低売却価格や、希望額を手元に残すための価格もわかります。",
+      },
+      ko: {
+        name: "집 매도 실수령액 계산기",
+        description:
+          "집을 팔고 대출 상환액, 중개보수, 매도 비용을 뺀 뒤 남는 현금을 계산하세요. 모든 공제액을 충당하거나 원하는 금액을 남길 수 있는 최소 매매가도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Jual Rumah",
+        description:
+          "Anggarkan baki tunai selepas melangsaikan pinjaman rumah, komisen ejen dan kos jualan. Cari harga jualan minimum untuk menampung semua potongan atau mencapai sasaran tunai.",
+      },
+      nl: {
+        name: "Netto-opbrengst van je huis berekenen",
+        description:
+          "Bereken wat je na aflossing van de hypotheek, makelaarskosten en andere verkoopkosten overhoudt. Bekijk de minimale verkoopprijs voor je gewenste opbrengst.",
+      },
+      no: {
+        name: "Hva får jeg igjen etter boligsalg?",
+        description:
+          "Beregn hva du sitter igjen med etter innfrielse av boliglån, meglerprovisjon og salgskostnader. Finn minstepris for å dekke kostnadene eller nå målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator kwoty netto ze sprzedaży mieszkania",
+        description:
+          "Sprawdź, ile zostanie po spłacie kredytu, prowizji i kosztach sprzedaży. Oblicz minimalną cenę, która pokryje koszty lub zapewni Ci potrzebną kwotę.",
+      },
+      pt: {
+        name: "Valor líquido da venda do imóvel",
+        description:
+          "Calcule quanto sobra após quitar o financiamento e pagar a corretagem e as despesas. Veja o preço mínimo para cobrir os custos ou atingir sua meta.",
+      },
+      ru: {
+        name: "Калькулятор суммы на руки при продаже жилья",
+        description:
+          "Узнайте, сколько останется после погашения ипотеки, комиссии и расходов на продажу. Рассчитайте минимальную цену, чтобы покрыть расходы или получить нужную сумму.",
+      },
+      sv: {
+        name: "Vad får jag kvar när jag säljer bostaden?",
+        description:
+          "Räkna ut hur mycket du får kvar när du löst bolånet och betalat mäklararvode och andra kostnader. Se lägsta pris för att täcka utgifterna eller nå ditt mål.",
+      },
+      th: {
+        name: "คำนวณเงินสุทธิจากการขายบ้าน",
+        description:
+          "ประมาณเงินที่เหลือหลังปิดยอดสินเชื่อบ้าน หักค่านายหน้าและค่าใช้จ่ายในการขาย หาราคาขายขั้นต่ำที่ครอบคลุมยอดหักทั้งหมดหรือทำให้ได้เงินตามเป้าหมาย",
+      },
+      tr: {
+        name: "Ev Satışında Net Tutar Hesaplama",
+        description:
+          "Konut kredisi, emlakçı komisyonu ve satış masrafları düşüldükten sonra elinize geçecek tutarı hesaplayın. Hedefiniz için gereken en düşük satış fiyatını bulun.",
+      },
+      vi: {
+        name: "Tính tiền thực nhận khi bán nhà",
+        description:
+          "Ước tính tiền còn lại sau khi tất toán khoản vay, trả phí môi giới và các chi phí bán nhà. Tìm giá bán tối thiểu để đủ trả các khoản này hoặc đạt số tiền mong muốn.",
+      },
+      "zh-CN": {
+        name: "卖房到手价计算器",
+        description:
+          "估算卖房后还清房贷、支付中介佣金和其他费用后能拿到多少钱。反推足以抵扣全部款项或达到目标到手金额的最低售价。",
+      },
+      "zh-TW": {
+        name: "賣房實拿金額試算",
+        description:
+          "試算賣房後清償房貸、支付仲介費和其他費用，實際能拿到多少錢。也可回推足以支付全部款項或達到目標實拿金額的最低售價。",
+      },
+    },
+    relatedTools: [
+      "home-affordability-calculator",
+      "mortgage-calculator",
+      "loan-payoff-calculator",
+      "sales-commission-calculator",
+    ],
+  },
+  {
     slug: "horsepower-calculator",
     category: "science",
     icon: "gauge",
@@ -258119,6 +258257,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "debt-to-income-ratio-calculator",
       "monthly-budget-calculator",
       "savings-goal-calculator",
+    ],
+  },
+  "home-sale-proceeds-calculator": {
+    slug: "home-sale-proceeds-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "home sale proceeds calculator",
+      "seller net sheet",
+      "selling a house",
+      "mortgage payoff",
+      "closing costs",
+      "real estate commission",
+      "seller concessions",
+      "net proceeds",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي حصيلة بيع المنزل",
+        description:
+          "قدّر ما يتبقى لك بعد سداد القرض العقاري وعمولة الوسيط وتكاليف البيع. احسب أدنى سعر بيع يغطي التكاليف أو يحقق المبلغ الصافي الذي تريده.",
+      },
+      de: {
+        name: "Nettoerlös beim Hausverkauf berechnen",
+        description:
+          "Was bleibt nach Kreditablösung, Maklerprovision und Verkaufskosten? Berechne den Mindestpreis, der alle Abzüge deckt oder deinen Wunscherlös erreicht.",
+      },
+      en: {
+        name: "Home Sale Proceeds Calculator",
+        description:
+          "Estimate cash left after mortgage payoff, agent commission and selling costs. Find the minimum sale price to cover your costs or reach a cash target.",
+      },
+      es: {
+        name: "¿Cuánto me queda al vender mi casa?",
+        description:
+          "Calcula cuánto te queda tras liquidar la hipoteca y pagar la comisión y los gastos. Averigua el precio mínimo para cubrirlos o recibir el importe que necesitas.",
+      },
+      fr: {
+        name: "Calcul du produit net de la vente immobilière",
+        description:
+          "Estimez le montant net après remboursement du prêt, commission et frais de vente. Trouvez le prix minimal pour couvrir les frais ou atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון תמורה נטו ממכירת דירה",
+        description:
+          "בדקו כמה יישאר לכם אחרי סילוק המשכנתא, דמי התיווך והוצאות המכירה. חשבו את מחיר המכירה המזערי לכיסוי ההוצאות או לקבלת הסכום הרצוי.",
+      },
+      hi: {
+        name: "घर बेचने पर कितनी रकम मिलेगी?",
+        description:
+          "होम लोन चुकाने, एजेंट का कमीशन और बिक्री के खर्च काटने के बाद बची रकम का अनुमान लगाएँ। सभी भुगतान करने या मनचाही रकम बचाने के लिए न्यूनतम बिक्री मूल्य जानें।",
+      },
+      id: {
+        name: "Kalkulator Hasil Jual Rumah",
+        description:
+          "Hitung sisa uang setelah pelunasan KPR, komisi agen, dan biaya penjualan rumah. Cari harga jual minimum untuk menutup semua potongan atau mencapai target dana bersih.",
+      },
+      it: {
+        name: "Calcolo del ricavo netto dalla vendita di casa",
+        description:
+          "Stima quanto ti resta dopo aver estinto il mutuo e pagato provvigioni e spese. Trova il prezzo minimo per coprire i costi o ottenere il netto desiderato.",
+      },
+      ja: {
+        name: "家の売却手取り額計算機",
+        description:
+          "家の売却代金から住宅ローンの完済額、仲介手数料、諸費用を引いた手取り額を試算。費用をまかなう最低売却価格や、希望額を手元に残すための価格もわかります。",
+      },
+      ko: {
+        name: "집 매도 실수령액 계산기",
+        description:
+          "집을 팔고 대출 상환액, 중개보수, 매도 비용을 뺀 뒤 남는 현금을 계산하세요. 모든 공제액을 충당하거나 원하는 금액을 남길 수 있는 최소 매매가도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Jual Rumah",
+        description:
+          "Anggarkan baki tunai selepas melangsaikan pinjaman rumah, komisen ejen dan kos jualan. Cari harga jualan minimum untuk menampung semua potongan atau mencapai sasaran tunai.",
+      },
+      nl: {
+        name: "Netto-opbrengst van je huis berekenen",
+        description:
+          "Bereken wat je na aflossing van de hypotheek, makelaarskosten en andere verkoopkosten overhoudt. Bekijk de minimale verkoopprijs voor je gewenste opbrengst.",
+      },
+      no: {
+        name: "Hva får jeg igjen etter boligsalg?",
+        description:
+          "Beregn hva du sitter igjen med etter innfrielse av boliglån, meglerprovisjon og salgskostnader. Finn minstepris for å dekke kostnadene eller nå målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator kwoty netto ze sprzedaży mieszkania",
+        description:
+          "Sprawdź, ile zostanie po spłacie kredytu, prowizji i kosztach sprzedaży. Oblicz minimalną cenę, która pokryje koszty lub zapewni Ci potrzebną kwotę.",
+      },
+      pt: {
+        name: "Valor líquido da venda do imóvel",
+        description:
+          "Calcule quanto sobra após quitar o financiamento e pagar a corretagem e as despesas. Veja o preço mínimo para cobrir os custos ou atingir sua meta.",
+      },
+      ru: {
+        name: "Калькулятор суммы на руки при продаже жилья",
+        description:
+          "Узнайте, сколько останется после погашения ипотеки, комиссии и расходов на продажу. Рассчитайте минимальную цену, чтобы покрыть расходы или получить нужную сумму.",
+      },
+      sv: {
+        name: "Vad får jag kvar när jag säljer bostaden?",
+        description:
+          "Räkna ut hur mycket du får kvar när du löst bolånet och betalat mäklararvode och andra kostnader. Se lägsta pris för att täcka utgifterna eller nå ditt mål.",
+      },
+      th: {
+        name: "คำนวณเงินสุทธิจากการขายบ้าน",
+        description:
+          "ประมาณเงินที่เหลือหลังปิดยอดสินเชื่อบ้าน หักค่านายหน้าและค่าใช้จ่ายในการขาย หาราคาขายขั้นต่ำที่ครอบคลุมยอดหักทั้งหมดหรือทำให้ได้เงินตามเป้าหมาย",
+      },
+      tr: {
+        name: "Ev Satışında Net Tutar Hesaplama",
+        description:
+          "Konut kredisi, emlakçı komisyonu ve satış masrafları düşüldükten sonra elinize geçecek tutarı hesaplayın. Hedefiniz için gereken en düşük satış fiyatını bulun.",
+      },
+      vi: {
+        name: "Tính tiền thực nhận khi bán nhà",
+        description:
+          "Ước tính tiền còn lại sau khi tất toán khoản vay, trả phí môi giới và các chi phí bán nhà. Tìm giá bán tối thiểu để đủ trả các khoản này hoặc đạt số tiền mong muốn.",
+      },
+      "zh-CN": {
+        name: "卖房到手价计算器",
+        description:
+          "估算卖房后还清房贷、支付中介佣金和其他费用后能拿到多少钱。反推足以抵扣全部款项或达到目标到手金额的最低售价。",
+      },
+      "zh-TW": {
+        name: "賣房實拿金額試算",
+        description:
+          "試算賣房後清償房貸、支付仲介費和其他費用，實際能拿到多少錢。也可回推足以支付全部款項或達到目標實拿金額的最低售價。",
+      },
+    },
+    relatedTools: [
+      "home-affordability-calculator",
+      "mortgage-calculator",
+      "loan-payoff-calculator",
+      "sales-commission-calculator",
     ],
   },
   "horsepower-calculator": {

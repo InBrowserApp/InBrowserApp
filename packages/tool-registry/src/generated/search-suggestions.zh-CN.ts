@@ -2738,6 +2738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "卖房到手价计算器",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "马力计算器",
     slug: "horsepower-calculator",

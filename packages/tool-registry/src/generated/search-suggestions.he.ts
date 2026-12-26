@@ -2738,6 +2738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון תמורה נטו ממכירת דירה",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון כוח סוס",
     slug: "horsepower-calculator",

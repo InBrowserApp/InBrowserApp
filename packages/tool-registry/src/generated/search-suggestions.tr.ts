@@ -2738,6 +2738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Ev Satışında Net Tutar Hesaplama",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Beygir Gücü Hesaplayıcı",
     slug: "horsepower-calculator",

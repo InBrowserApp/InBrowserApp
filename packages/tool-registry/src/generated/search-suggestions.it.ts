@@ -2738,6 +2738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolo del ricavo netto dalla vendita di casa",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Calcolo della potenza del motore",
     slug: "horsepower-calculator",
