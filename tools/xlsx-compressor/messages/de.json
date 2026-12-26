@@ -17,5 +17,5 @@
   "noSavings": "Diese Einstellung hat die Dateigröße nicht reduziert.",
   "invalid": "Wähle eine unverschlüsselte Excel-Arbeitsmappe im .xlsx-Format.",
   "signed": "Diese Arbeitsmappe hat eine digitale Signatur. Speichere vor der Komprimierung eine unsignierte Kopie.",
-  "failed": "Die Arbeitsmappe konnte nicht komprimiert werden. Öffne und speichere sie erneut in Excel."
+  "failed": "Die Arbeitsmappe konnte nicht komprimiert werden. Speichere eine neue Kopie in Excel oder teile eine große Arbeitsmappe in kleinere Dateien auf."
 }

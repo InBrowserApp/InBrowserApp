@@ -17,5 +17,5 @@
   "noSavings": "Deze instelling heeft het bestand niet kleiner gemaakt.",
   "invalid": "Kies een onversleutelde Excel-werkmap in .xlsx-formaat.",
   "signed": "Deze werkmap heeft een digitale handtekening. Sla vóór compressie een niet-ondertekende kopie op.",
-  "failed": "De werkmap kon niet worden gecomprimeerd. Open en bewaar deze opnieuw in Excel."
+  "failed": "De werkmap kon niet worden gecomprimeerd. Sla een nieuwe kopie op in Excel of splits een grote werkmap op in kleinere bestanden."
 }

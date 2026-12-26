@@ -17,5 +17,5 @@
   "noSavings": "This setting did not reduce the file size.",
   "invalid": "Choose an unencrypted Excel workbook in .xlsx format.",
   "signed": "This workbook has a digital signature. Save an unsigned copy before compressing.",
-  "failed": "Could not compress this workbook. Try opening and saving it again in Excel."
+  "failed": "Could not compress this workbook. Try saving a new copy in Excel or splitting a large workbook into smaller files."
 }

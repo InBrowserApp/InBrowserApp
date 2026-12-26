@@ -17,5 +17,5 @@
   "noSavings": "Thiết lập này không làm giảm kích thước tệp.",
   "invalid": "Chọn sổ làm việc Excel định dạng .xlsx không mã hóa.",
   "signed": "Sổ làm việc có chữ ký số. Hãy lưu bản không ký trước khi nén.",
-  "failed": "Không thể nén sổ làm việc. Hãy thử mở và lưu lại trong Excel."
+  "failed": "Không thể nén sổ làm việc này. Hãy thử lưu bản sao mới trong Excel hoặc chia sổ làm việc lớn thành các tệp nhỏ hơn."
 }

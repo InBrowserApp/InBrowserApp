@@ -17,5 +17,5 @@
   "noSavings": "Questa impostazione non ha ridotto le dimensioni del file.",
   "invalid": "Scegli una cartella di lavoro Excel non cifrata in formato .xlsx.",
   "signed": "La cartella di lavoro ha una firma digitale. Salva una copia senza firma prima di comprimere.",
-  "failed": "Impossibile comprimere la cartella di lavoro. Prova ad aprirla e salvarla di nuovo in Excel."
+  "failed": "Impossibile comprimere la cartella di lavoro. Prova a salvarne una nuova copia in Excel o a dividere una cartella di grandi dimensioni in file più piccoli."
 }

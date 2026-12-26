@@ -17,5 +17,5 @@
   "noSavings": "Este ajuste no redujo el tamaño del archivo.",
   "invalid": "Elige un libro de Excel sin cifrar en formato .xlsx.",
   "signed": "Este libro tiene una firma digital. Guarda una copia sin firma antes de comprimir.",
-  "failed": "No se pudo comprimir el libro. Prueba a abrirlo y guardarlo de nuevo en Excel."
+  "failed": "No se pudo comprimir el libro. Prueba a guardar una copia nueva en Excel o a dividir un libro grande en archivos más pequeños."
 }

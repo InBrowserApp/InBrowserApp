@@ -17,5 +17,5 @@
   "noSavings": "Tetapan ini tidak mengurangkan saiz fail.",
   "invalid": "Pilih buku kerja Excel .xlsx yang tidak disulitkan.",
   "signed": "Buku kerja ini mempunyai tandatangan digital. Simpan salinan tanpa tandatangan sebelum memampatkan.",
-  "failed": "Buku kerja tidak dapat dimampatkan. Cuba buka dan simpan semula dalam Excel."
+  "failed": "Buku kerja ini tidak dapat dimampatkan. Cuba simpan salinan baharu dalam Excel atau bahagikan buku kerja yang besar kepada fail yang lebih kecil."
 }

@@ -17,5 +17,5 @@
   "noSavings": "Esta configuração não reduziu o tamanho do arquivo.",
   "invalid": "Escolha uma pasta de trabalho Excel sem criptografia no formato .xlsx.",
   "signed": "Esta pasta de trabalho tem assinatura digital. Salve uma cópia sem assinatura antes de comprimir.",
-  "failed": "Não foi possível comprimir a pasta de trabalho. Tente abri-la e salvá-la novamente no Excel."
+  "failed": "Não foi possível comprimir a pasta de trabalho. Tente salvar uma nova cópia no Excel ou dividir uma pasta grande em arquivos menores."
 }

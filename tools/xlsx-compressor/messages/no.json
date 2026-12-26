@@ -17,5 +17,5 @@
   "noSavings": "Denne innstillingen reduserte ikke filstørrelsen.",
   "invalid": "Velg en ukryptert Excel-arbeidsbok i .xlsx-format.",
   "signed": "Arbeidsboken har en digital signatur. Lagre en usignert kopi før komprimering.",
-  "failed": "Kunne ikke komprimere arbeidsboken. Prøv å åpne og lagre den på nytt i Excel."
+  "failed": "Kunne ikke komprimere arbeidsboken. Prøv å lagre en ny kopi i Excel eller dele en stor arbeidsbok i mindre filer."
 }

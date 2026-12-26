@@ -17,5 +17,5 @@
   "noSavings": "Pengaturan ini tidak mengurangi ukuran file.",
   "invalid": "Pilih buku kerja Excel .xlsx tanpa enkripsi.",
   "signed": "Buku kerja ini memiliki tanda tangan digital. Simpan salinan tanpa tanda tangan sebelum mengompresi.",
-  "failed": "Buku kerja tidak dapat dikompresi. Coba buka dan simpan kembali di Excel."
+  "failed": "Buku kerja ini tidak dapat dikompresi. Coba simpan salinan baru di Excel atau bagi buku kerja besar menjadi file yang lebih kecil."
 }

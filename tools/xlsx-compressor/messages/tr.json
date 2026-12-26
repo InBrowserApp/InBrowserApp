@@ -17,5 +17,5 @@
   "noSavings": "Bu ayar dosya boyutunu küçültmedi.",
   "invalid": "Şifrelenmemiş .xlsx biçiminde bir Excel çalışma kitabı seçin.",
   "signed": "Bu çalışma kitabında dijital imza var. Sıkıştırmadan önce imzasız bir kopya kaydedin.",
-  "failed": "Çalışma kitabı sıkıştırılamadı. Excel’de açıp yeniden kaydetmeyi deneyin."
+  "failed": "Çalışma kitabı sıkıştırılamadı. Excel’de yeni bir kopya kaydetmeyi veya büyük çalışma kitabını daha küçük dosyalara bölmeyi deneyin."
 }

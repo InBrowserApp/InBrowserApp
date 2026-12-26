@@ -17,5 +17,5 @@
   "noSavings": "Ce réglage n’a pas réduit la taille du fichier.",
   "invalid": "Choisissez un classeur Excel non chiffré au format .xlsx.",
   "signed": "Ce classeur possède une signature numérique. Enregistrez une copie non signée avant de compresser.",
-  "failed": "Impossible de compresser ce classeur. Essayez de l’ouvrir et de l’enregistrer à nouveau dans Excel."
+  "failed": "Impossible de compresser ce classeur. Essayez d’en enregistrer une nouvelle copie dans Excel ou de diviser un classeur volumineux en fichiers plus petits."
 }

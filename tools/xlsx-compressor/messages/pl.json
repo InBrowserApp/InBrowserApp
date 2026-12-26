@@ -17,5 +17,5 @@
   "noSavings": "To ustawienie nie zmniejszyło rozmiaru pliku.",
   "invalid": "Wybierz niezaszyfrowany skoroszyt Excel w formacie .xlsx.",
   "signed": "Ten skoroszyt ma podpis cyfrowy. Przed kompresją zapisz niepodpisaną kopię.",
-  "failed": "Nie udało się skompresować skoroszytu. Spróbuj ponownie otworzyć i zapisać go w Excelu."
+  "failed": "Nie udało się skompresować skoroszytu. Spróbuj zapisać nową kopię w Excelu lub podzielić duży skoroszyt na mniejsze pliki."
 }
