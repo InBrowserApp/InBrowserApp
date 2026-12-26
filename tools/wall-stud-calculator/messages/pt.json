@@ -20,5 +20,6 @@
   "positive": "Informe um número maior que zero.",
   "negative": "Informe zero ou um número positivo.",
   "integer": "Informe um número inteiro igual ou maior que zero.",
-  "missing": "Informe o espaçamento e o comprimento de cada parede para ver a estimativa."
+  "missing": "Informe o espaçamento e o comprimento de cada parede para ver a estimativa.",
+  "separate": "As medidas em metros e pés ficam separadas."
 }

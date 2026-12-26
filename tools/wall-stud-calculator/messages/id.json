@@ -20,5 +20,6 @@
   "positive": "Masukkan angka lebih besar dari nol.",
   "negative": "Masukkan nol atau angka positif.",
   "integer": "Masukkan bilangan bulat nol atau lebih.",
-  "missing": "Masukkan jarak dan panjang setiap dinding untuk melihat perkiraan."
+  "missing": "Masukkan jarak dan panjang setiap dinding untuk melihat perkiraan.",
+  "separate": "Ukuran dalam meter dan kaki disimpan terpisah."
 }

@@ -56,15 +56,21 @@ export function estimate(plan: Plan, unit: Unit, lang: string) {
   const waste = read("waste", plan.waste)
   const price = read("price", plan.price)
   const lengths = plan.walls.map((w) => read("wall" + w.id, w.length))
-  if (!spacing || !extra || !waste || !price || lengths.some((n) => !n))
+  if (
+    !spacing ||
+    !extra ||
+    !waste ||
+    !price ||
+    !lengths.every((n) => n !== undefined)
+  )
     return { errors }
+  const endAdjustment = extra.mul(2).plus(1)
   const counts = lengths.map((n) =>
-    n!
+    n
       .mul(unit === "m" ? 1000 : 12)
       .div(spacing)
       .ceil()
-      .plus(1)
-      .plus(extra.mul(2))
+      .plus(endAdjustment)
   )
   const subtotal = counts.reduce((sum, n) => sum.plus(n), new D(0))
   const spares = subtotal.mul(waste).div(100).ceil()

@@ -20,5 +20,6 @@
   "positive": "Vul een getal groter dan nul in.",
   "negative": "Vul nul of een positief getal in.",
   "integer": "Vul een geheel getal van nul of hoger in.",
-  "missing": "Vul de afstand en alle wandlengtes in om de schatting te zien."
+  "missing": "Vul de afstand en alle wandlengtes in om de schatting te zien.",
+  "separate": "De maten in meters en voeten blijven gescheiden."
 }

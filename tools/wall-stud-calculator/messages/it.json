@@ -20,5 +20,6 @@
   "positive": "Inserisci un numero maggiore di zero.",
   "negative": "Inserisci zero o un numero positivo.",
   "integer": "Inserisci un numero intero pari o superiore a zero.",
-  "missing": "Inserisci l’interasse e la lunghezza di ogni parete per vedere la stima."
+  "missing": "Inserisci l’interasse e la lunghezza di ogni parete per vedere la stima.",
+  "separate": "Le misure in metri e in piedi restano separate."
 }

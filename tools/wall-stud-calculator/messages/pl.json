@@ -20,5 +20,6 @@
   "positive": "Wpisz liczbę większą od zera.",
   "negative": "Wpisz zero lub liczbę dodatnią.",
   "integer": "Wpisz liczbę całkowitą nie mniejszą od zera.",
-  "missing": "Wpisz rozstaw i długość każdej ściany, aby zobaczyć wynik."
+  "missing": "Wpisz rozstaw i długość każdej ściany, aby zobaczyć wynik.",
+  "separate": "Wymiary w metrach i stopach są przechowywane osobno."
 }

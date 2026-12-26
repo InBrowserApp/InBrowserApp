@@ -20,5 +20,6 @@
   "positive": "Sıfırdan büyük bir sayı girin.",
   "negative": "Sıfır veya pozitif bir sayı girin.",
   "integer": "Sıfır veya daha büyük bir tam sayı girin.",
-  "missing": "Tahmini görmek için aralığı ve her duvarın uzunluğunu girin."
+  "missing": "Tahmini görmek için aralığı ve her duvarın uzunluğunu girin.",
+  "separate": "Metre ve fit ölçüleri ayrı tutulur."
 }

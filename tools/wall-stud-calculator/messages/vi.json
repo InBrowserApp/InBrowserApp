@@ -20,5 +20,6 @@
   "positive": "Nhập số lớn hơn 0.",
   "negative": "Nhập số bằng 0 hoặc lớn hơn.",
   "integer": "Nhập số nguyên không âm.",
-  "missing": "Nhập khoảng cách và chiều dài mọi tường để xem ước tính."
+  "missing": "Nhập khoảng cách và chiều dài mọi tường để xem ước tính.",
+  "separate": "Số đo bằng mét và feet được lưu riêng."
 }

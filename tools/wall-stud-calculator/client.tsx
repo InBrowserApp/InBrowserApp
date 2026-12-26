@@ -1,3 +1,4 @@
+import type { ReactNode } from "react"
 import { useEffect, useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -35,11 +36,9 @@ export default function WallStudCalculator({
   const plan = plans[unit],
     { walls } = plan
   const empty =
-    !plan.spacing &&
-    !plan.extra &&
-    !plan.waste &&
-    !plan.price &&
-    walls.every((w) => !w.length)
+    [plan.spacing, plan.extra, plan.waste, plan.price].every(
+      (v) => !v.trim()
+    ) && walls.every((w) => !w.length.trim())
   const { errors, result } = estimate(plan, unit, lang)
   const num = new Intl.NumberFormat(lang, { maximumFractionDigits: 20 }).format
   function update(patch: Partial<Plan>) {
@@ -53,7 +52,8 @@ export default function WallStudCalculator({
     label: string,
     value: string,
     change: (s: string) => void,
-    suffix?: string
+    suffix?: string,
+    actionButton?: ReactNode
   ) {
     const error = errors[key]
     return (
@@ -61,20 +61,27 @@ export default function WallStudCalculator({
         <label className="text-sm font-medium" htmlFor={id + key}>
           {label} {suffix && <bdi dir="ltr">({suffix})</bdi>}
         </label>
-        <Input
-          id={id + key}
-          dir="ltr"
-          inputMode={key === "extra" ? "numeric" : "decimal"}
-          autoComplete="off"
-          className="h-11 tabular-nums md:text-base"
-          value={value}
-          onChange={(e) => change(e.target.value)}
-          onFocus={(e) => e.currentTarget.select()}
-          aria-invalid={!!error}
-          aria-describedby={
-            error ? id + key + "err" : key === "extra" ? id + "hint" : undefined
-          }
-        />
+        <div className="flex min-w-0 items-center gap-1">
+          <Input
+            id={id + key}
+            dir="ltr"
+            inputMode={key === "extra" ? "numeric" : "decimal"}
+            autoComplete="off"
+            className="h-11 tabular-nums md:text-base"
+            value={value}
+            onChange={(e) => change(e.target.value)}
+            onFocus={(e) => e.currentTarget.select()}
+            aria-invalid={!!error}
+            aria-describedby={
+              error
+                ? id + key + "err"
+                : key === "extra"
+                  ? id + "hint"
+                  : undefined
+            }
+          />
+          {actionButton}
+        </div>
         {error && (
           <p
             id={id + key + "err"}
@@ -97,6 +104,7 @@ export default function WallStudCalculator({
               dir="ltr"
               className="h-10 rounded-lg border border-input bg-background px-2"
               aria-label={m.unit}
+              aria-describedby={id + "units"}
               value={unit}
               onChange={(e) => setUnit(e.target.value as Unit)}
             >
@@ -117,6 +125,9 @@ export default function WallStudCalculator({
             </Button>
           </div>
         </div>
+        <p className="text-sm text-muted-foreground" id={id + "units"}>
+          {m.separate}
+        </p>
         {field(
           "spacing",
           m.spacing,
@@ -125,7 +136,7 @@ export default function WallStudCalculator({
           unit === "m" ? "mm" : "in"
         )}
         {walls.map((wall, i) => (
-          <div key={wall.id} className="flex items-end gap-1">
+          <div key={wall.id}>
             {field(
               "wall" + wall.id,
               m.length + " " + num(i + 1),
@@ -134,22 +145,22 @@ export default function WallStudCalculator({
                 update({
                   walls: walls.map((w) => (w === wall ? { ...w, length } : w)),
                 }),
-              unit
-            )}
-            {walls.length > 1 && (
-              <Button
-                variant="ghost"
-                size="icon"
-                className="size-11"
-                aria-label={m.remove + " " + num(i + 1)}
-                onClick={() => {
-                  const next = walls.filter((w) => w !== wall)
-                  update({ walls: next })
-                  focus("wall" + next[Math.min(i, next.length - 1)]!.id)
-                }}
-              >
-                <Trash2 />
-              </Button>
+              unit,
+              walls.length > 1 && (
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="size-11"
+                  aria-label={m.remove + " " + num(i + 1)}
+                  onClick={() => {
+                    const next = walls.filter((w) => w !== wall)
+                    update({ walls: next })
+                    focus("wall" + next[Math.min(i, next.length - 1)]!.id)
+                  }}
+                >
+                  <Trash2 />
+                </Button>
+              )
             )}
           </div>
         ))}
@@ -165,14 +176,14 @@ export default function WallStudCalculator({
           <Plus />
           {m.add}
         </Button>
-        {field("extra", m.extra, plan.extra, (extra) => update({ extra }))}
-        <p className="text-sm text-muted-foreground" id={id + "hint"}>
-          {m.hint}
-        </p>
-        <div className="grid gap-3 sm:grid-cols-2 sm:items-end">
+        <div className="grid gap-3 sm:grid-cols-3 sm:[&_label]:self-end sm:[&>div]:row-span-3 sm:[&>div]:grid-rows-subgrid">
+          {field("extra", m.extra, plan.extra, (extra) => update({ extra }))}
           {field("waste", m.waste, plan.waste, (waste) => update({ waste }))}
           {field("price", m.price, plan.price, (price) => update({ price }))}
         </div>
+        <p className="text-sm text-muted-foreground" id={id + "hint"}>
+          {m.hint}
+        </p>
       </fieldset>
       <section className={panel} aria-live="polite">
         <h2 className="font-semibold">{m.buy}</h2>

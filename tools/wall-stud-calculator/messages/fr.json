@@ -20,5 +20,6 @@
   "positive": "Saisissez un nombre supérieur à zéro.",
   "negative": "Saisissez zéro ou un nombre positif.",
   "integer": "Saisissez un nombre entier supérieur ou égal à zéro.",
-  "missing": "Renseignez l’entraxe et la longueur de chaque mur pour obtenir une estimation."
+  "missing": "Renseignez l’entraxe et la longueur de chaque mur pour obtenir une estimation.",
+  "separate": "Les mesures en mètres et en pieds restent distinctes."
 }

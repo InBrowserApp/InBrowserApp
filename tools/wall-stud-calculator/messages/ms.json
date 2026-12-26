@@ -20,5 +20,6 @@
   "positive": "Masukkan nombor lebih besar daripada sifar.",
   "negative": "Masukkan sifar atau nombor positif.",
   "integer": "Masukkan nombor bulat sifar atau lebih.",
-  "missing": "Masukkan jarak dan panjang setiap dinding untuk melihat anggaran."
+  "missing": "Masukkan jarak dan panjang setiap dinding untuk melihat anggaran.",
+  "separate": "Ukuran meter dan kaki disimpan berasingan."
 }

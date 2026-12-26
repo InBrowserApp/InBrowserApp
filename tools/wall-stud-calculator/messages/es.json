@@ -20,5 +20,6 @@
   "positive": "Introduce un número mayor que cero.",
   "negative": "Introduce cero o un número positivo.",
   "integer": "Introduce un número entero igual o mayor que cero.",
-  "missing": "Introduce la separación y la longitud de cada pared para ver la estimación."
+  "missing": "Introduce la separación y la longitud de cada pared para ver la estimación.",
+  "separate": "Las medidas en metros y en pies se guardan por separado."
 }

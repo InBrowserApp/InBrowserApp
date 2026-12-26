@@ -20,5 +20,6 @@
   "positive": "Oppgi et tall større enn null.",
   "negative": "Oppgi null eller et positivt tall.",
   "integer": "Oppgi et heltall på null eller mer.",
-  "missing": "Oppgi senteravstand og alle vegglengder for å se anslaget."
+  "missing": "Oppgi senteravstand og alle vegglengder for å se anslaget.",
+  "separate": "Mål i meter og fot holdes atskilt."
 }

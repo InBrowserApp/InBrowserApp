@@ -20,5 +20,6 @@
   "positive": "Enter a number greater than zero.",
   "negative": "Enter zero or a positive number.",
   "integer": "Enter a whole number of zero or more.",
-  "missing": "Enter the spacing and every wall length to see the estimate."
+  "missing": "Enter the spacing and every wall length to see the estimate.",
+  "separate": "Meters and feet keep separate measurements."
 }

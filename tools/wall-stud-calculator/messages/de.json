@@ -20,5 +20,6 @@
   "positive": "Gib eine Zahl größer als null ein.",
   "negative": "Gib null oder eine positive Zahl ein.",
   "integer": "Gib eine ganze Zahl ab null ein.",
-  "missing": "Gib den Achsabstand und alle Wandlängen ein, um die Schätzung zu sehen."
+  "missing": "Gib den Achsabstand und alle Wandlängen ein, um die Schätzung zu sehen.",
+  "separate": "Die Angaben in Metern und Fuß bleiben getrennt."
 }

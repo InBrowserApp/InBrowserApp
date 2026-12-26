@@ -63,9 +63,11 @@ test("edits the takeoff and retains separate plans across units", async () => {
   expect(screen.getByText("32")).toBeTruthy()
   click(m.clear)
   expect(screen.getByText(m.missing)).toBeTruthy()
+  set(0, "  ")
   click(m.example)
   expect(screen.getByText("24")).toBeTruthy()
   await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
+  expect(document.activeElement).toBe(field(0))
 })
 test("starts with metric inputs in French", () => {
   const { container } = render(<Client lang="fr" messages={m} />)

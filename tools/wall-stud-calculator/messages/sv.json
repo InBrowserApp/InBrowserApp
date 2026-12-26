@@ -20,5 +20,6 @@
   "positive": "Ange ett tal större än noll.",
   "negative": "Ange noll eller ett positivt tal.",
   "integer": "Ange ett heltal som är noll eller större.",
-  "missing": "Ange centrumavstånd och alla vägglängder för att se uppskattningen."
+  "missing": "Ange centrumavstånd och alla vägglängder för att se uppskattningen.",
+  "separate": "Mått i meter och fot hålls isär."
 }
