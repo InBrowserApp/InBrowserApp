@@ -23,18 +23,23 @@ export default function SoilCalculator({
   const bed = input.shape === "bed"
   const blank =
     ![
-      input.length,
-      input.width,
+      bed ? input.length : input.top,
+      bed ? input.width : input.bottom,
       input.depth,
-      input.top,
-      input.bottom,
       input.bag,
-    ].some(Boolean) && input.count === "1"
+    ].some((v) => v.trim()) &&
+    (!input.count.trim() || input.count === "1")
   const order = result?.order
   const copy = [
     m.total,
     ...(result?.rows.map(({ value, unit }) => value + " " + unit) ?? []),
-    ...(order ? [m.bags + ": " + order.bags, m.left + ": " + order.left] : []),
+    ...(order
+      ? [
+          m.bag + ": " + input.bag.trim() + " " + input.units.bag,
+          m.bags + ": " + order.bags,
+          m.left + ": " + order.left,
+        ]
+      : []),
   ].join("\n")
   function field(key: Field) {
     const error = errors[key]

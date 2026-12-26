@@ -44,9 +44,12 @@ test("rounds up once after combining beds, including exact imperial boundaries",
     "1",
   ])
   expect(result.order).toEqual({ bags: "18", left: "0 ft³" })
-  expect(calc({ ...imperial, depth: "3.000000001" }).result?.order?.bags).toBe(
-    "19"
-  )
+  const over = calc({ ...imperial, depth: "3.000000001" }).result!
+  expect(over.order).toEqual({ bags: "19", left: "< 1.5 ft³" })
+  expect(over.rows[1]?.value).toBe("> 27")
+  const tiny = calc({ length: "0.001", width: "1", depth: "1" }).result!
+  expect(tiny.rows[0]?.value).toBe("0.000001")
+  expect(tiny.order?.left).toBe("< 40 L")
 })
 
 test("uses the frustum formula or a cylinder for straight sides", () => {
@@ -108,11 +111,15 @@ test("switches shapes and units, copies current results, clears and restores the
   click(m.copy)
   await waitFor(() =>
     expect(writeText).toHaveBeenCalledWith(
-      expect.stringContaining("Bags to buy: 1")
+      expect.stringContaining("Volume per bag: 40 ft³\nBags to buy: 1")
     )
   )
   click(m.clear)
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("240")).toBeTruthy()
+  for (const key of [m.length, m.width, m.depth, m.bag, m.count]) {
+    fireEvent.change(screen.getByLabelText(key), { target: { value: "" } })
+  }
+  expect(screen.getByText(m.example)).toBeTruthy()
 })

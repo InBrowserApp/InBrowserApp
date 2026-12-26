@@ -80,17 +80,30 @@ export function calculate(input: Input, lang: string) {
   const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 4 })
   const display = (n: Decimal) =>
     (n.lt(0.01) ? small : format).format(n.toFixed() as `${number}`)
-  const rows = Object.entries(liters).map(([unit, factor]) => ({
-    unit,
-    value: display(total.div(factor)),
-  }))
+  let lowerBound: Decimal | undefined
   let order
   if (bag) {
     const unit = input.units.bag
     const size = bag.times(liters[unit])
     const bags = total.div(size).ceil()
     const left = bags.times(size).minus(total).div(liters[unit])
-    order = { bags: display(bags), left: display(left) + " " + unit }
+    // Rounding can otherwise show a full bag left over after rounding up.
+    const almostFull = display(left) === display(bag)
+    if (almostFull && bags.gt(1)) lowerBound = bags.minus(1).times(bag)
+    const remaining = almostFull ? "< " + exact(bag) : display(left)
+    order = { bags: display(bags), left: remaining + " " + unit }
   }
+  function exact(n: Decimal) {
+    return new Intl.NumberFormat(lang, { maximumFractionDigits: 12 }).format(
+      n.toFixed() as `${number}`
+    )
+  }
+  const rows = Object.entries(liters).map(([unit, factor]) => ({
+    unit,
+    value:
+      lowerBound && unit === input.units.bag
+        ? "> " + exact(lowerBound)
+        : display(total.div(factor)),
+  }))
   return { errors, result: { rows, order } }
 }
