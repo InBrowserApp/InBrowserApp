@@ -1,0 +1,19 @@
+{
+  "total": "Classes held",
+  "attended": "Classes attended",
+  "target": "Required attendance (%)",
+  "remaining": "Classes left (optional)",
+  "totalError": "Enter a whole number from 1 to 1000000.",
+  "attendedError": "Enter a whole number from 0 to the number of classes held.",
+  "targetError": "Enter a percentage above 0 and up to 100 with at most two decimal places.",
+  "remainingError": "Enter a whole number from 0 to 1000000.",
+  "empty": "Enter classes held, classes attended and the required percentage.",
+  "current": "Current attendance",
+  "needed": "Consecutive classes needed to reach the target",
+  "allowed": "Classes you can miss in a row and stay on target",
+  "impossible": "After an absence, you can no longer reach 100%.",
+  "minimum": "Classes you must attend out of those left",
+  "shortfall": "Even perfect attendance from now on would fall short.",
+  "best": "Highest possible final attendance",
+  "reset": "Reset"
+}

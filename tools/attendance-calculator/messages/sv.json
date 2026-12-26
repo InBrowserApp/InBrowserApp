@@ -1,0 +1,19 @@
+{
+  "total": "Hållna lektioner",
+  "attended": "Lektioner du har närvarat vid",
+  "target": "Krav på närvaro (%)",
+  "remaining": "Återstående lektioner (valfritt)",
+  "totalError": "Ange ett heltal från 1 till 1000000.",
+  "attendedError": "Ange ett heltal från 0 till antalet hållna lektioner.",
+  "targetError": "Ange en procentsats över 0 och högst 100 med högst två decimaler.",
+  "remainingError": "Ange ett heltal från 0 till 1000000.",
+  "empty": "Ange hur många lektioner som hållits, hur många du har närvarat vid och kravet i procent.",
+  "current": "Nuvarande närvaro",
+  "needed": "Antal lektioner i rad du måste gå på för att nå målet",
+  "allowed": "Lektioner i följd du kan missa utan att hamna under målet",
+  "impossible": "Efter en frånvaro kan du inte längre nå 100 %.",
+  "minimum": "Återstående lektioner du måste närvara vid",
+  "shortfall": "Även full närvaro resten av tiden räcker inte.",
+  "best": "Högsta möjliga slutliga närvaro",
+  "reset": "Återställ"
+}

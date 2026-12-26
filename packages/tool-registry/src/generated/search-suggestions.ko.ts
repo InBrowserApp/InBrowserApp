@@ -288,6 +288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "math",
+    name: "출석률 계산기",
+    slug: "attendance-calculator",
+  },
+  {
     category: "audio",
     name: "오디오 변환기",
     slug: "audio-converter",

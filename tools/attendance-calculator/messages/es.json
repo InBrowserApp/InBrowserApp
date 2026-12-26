@@ -1,0 +1,19 @@
+{
+  "total": "Clases impartidas",
+  "attended": "Clases a las que asististe",
+  "target": "Asistencia requerida (%)",
+  "remaining": "Clases restantes (opcional)",
+  "totalError": "Introduce un número entero entre 1 y 1000000.",
+  "attendedError": "Introduce un número entero entre 0 y el número de clases impartidas.",
+  "targetError": "Introduce un porcentaje mayor que 0 y hasta 100 con un máximo de dos decimales.",
+  "remainingError": "Introduce un número entero entre 0 y 1000000.",
+  "empty": "Introduce las clases impartidas, las asistidas y el porcentaje requerido.",
+  "current": "Asistencia actual",
+  "needed": "Clases consecutivas necesarias para alcanzar el objetivo",
+  "allowed": "Clases seguidas a las que puedes faltar sin bajar del mínimo",
+  "impossible": "Tras una ausencia, ya no puedes alcanzar el 100 %.",
+  "minimum": "Clases restantes a las que debes asistir",
+  "shortfall": "Aunque asistas a todas las clases restantes, no alcanzarás el objetivo.",
+  "best": "Asistencia final máxima posible",
+  "reset": "Restablecer"
+}

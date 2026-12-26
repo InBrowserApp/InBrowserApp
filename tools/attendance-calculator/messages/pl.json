@@ -1,0 +1,19 @@
+{
+  "total": "Odbyte zajęcia",
+  "attended": "Liczba obecności",
+  "target": "Wymagana frekwencja (%)",
+  "remaining": "Pozostałe zajęcia (opcjonalnie)",
+  "totalError": "Podaj liczbę całkowitą od 1 do 1000000.",
+  "attendedError": "Podaj liczbę całkowitą od 0 do liczby odbytych zajęć.",
+  "targetError": "Podaj procent większy od 0 i nie większy niż 100, z maksymalnie dwoma miejscami po przecinku.",
+  "remainingError": "Podaj liczbę całkowitą od 0 do 1000000.",
+  "empty": "Podaj liczbę odbytych zajęć, obecności i wymagany procent.",
+  "current": "Obecna frekwencja",
+  "needed": "W ilu zajęciach z rzędu trzeba uczestniczyć, by osiągnąć próg?",
+  "allowed": "Zajęcia, które można opuścić z rzędu bez spadku poniżej progu",
+  "impossible": "Po nieobecności nie można już osiągnąć 100%.",
+  "minimum": "Zajęcia, w których trzeba uczestniczyć spośród pozostałych",
+  "shortfall": "Nawet pełna obecność od teraz nie wystarczy do osiągnięcia progu.",
+  "best": "Najwyższa możliwa frekwencja końcowa",
+  "reset": "Resetuj"
+}

@@ -288,6 +288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "math",
+    name: "Calculadora de frequência escolar",
+    slug: "attendance-calculator",
+  },
+  {
     category: "audio",
     name: "Conversor de áudio",
     slug: "audio-converter",

@@ -5246,6 +5246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "attendance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "de",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "en",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "es",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "he",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "id",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "it",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "no",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "th",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "attendance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-converter",
     language: "ar",
   },

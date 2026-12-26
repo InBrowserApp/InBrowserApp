@@ -1,0 +1,19 @@
+{
+  "total": "Cours dispensés",
+  "attended": "Cours suivis",
+  "target": "Présence requise (%)",
+  "remaining": "Cours restants (facultatif)",
+  "totalError": "Saisissez un entier de 1 à 1000000.",
+  "attendedError": "Saisissez un entier de 0 au nombre de cours dispensés.",
+  "targetError": "Saisissez un pourcentage supérieur à 0 et inférieur ou égal à 100, avec au plus deux décimales.",
+  "remainingError": "Saisissez un entier de 0 à 1000000.",
+  "empty": "Saisissez les cours dispensés, les cours suivis et le pourcentage requis.",
+  "current": "Présence actuelle",
+  "needed": "Cours consécutifs à suivre pour atteindre l’objectif",
+  "allowed": "Cours consécutifs que vous pouvez manquer sans passer sous l’objectif",
+  "impossible": "Après une absence, vous ne pouvez plus atteindre 100 %.",
+  "minimum": "Nombre minimum de cours à suivre parmi les cours restants",
+  "shortfall": "Même en suivant tous les cours restants, vous n’atteindrez pas l’objectif.",
+  "best": "Présence finale maximale",
+  "reset": "Réinitialiser"
+}

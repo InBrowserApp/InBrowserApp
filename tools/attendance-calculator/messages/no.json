@@ -1,0 +1,19 @@
+{
+  "total": "Gjennomførte timer",
+  "attended": "Timer med oppmøte",
+  "target": "Krav til oppmøte (%)",
+  "remaining": "Gjenstående timer (valgfritt)",
+  "totalError": "Oppgi et heltall fra 1 til 1000000.",
+  "attendedError": "Oppgi et heltall fra 0 til antall gjennomførte timer.",
+  "targetError": "Oppgi en prosent over 0 og opptil 100 med høyst to desimaler.",
+  "remainingError": "Oppgi et heltall fra 0 til 1000000.",
+  "empty": "Oppgi gjennomførte timer, timer med oppmøte og kravet i prosent.",
+  "current": "Nåværende oppmøte",
+  "needed": "Timer på rad du må møte til for å nå målet",
+  "allowed": "Timer på rad du kan gå glipp av uten å falle under målet",
+  "impossible": "Etter fravær kan du ikke lenger nå 100 %.",
+  "minimum": "Gjenstående timer du må møte til",
+  "shortfall": "Selv fullt oppmøte resten av tiden er ikke nok.",
+  "best": "Høyest mulig oppmøte til slutt",
+  "reset": "Tilbakestill"
+}

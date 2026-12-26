@@ -1,0 +1,19 @@
+{
+  "total": "Yapılan ders sayısı",
+  "attended": "Katılınan ders sayısı",
+  "target": "Gerekli devam oranı (%)",
+  "remaining": "Kalan ders sayısı (isteğe bağlı)",
+  "totalError": "1 ile 1000000 arasında bir tam sayı girin.",
+  "attendedError": "0 ile yapılan ders sayısı arasında bir tam sayı girin.",
+  "targetError": "0’dan büyük, 100’e kadar ve en fazla iki ondalık basamaklı bir yüzde girin.",
+  "remainingError": "0 ile 1000000 arasında bir tam sayı girin.",
+  "empty": "Yapılan ve katılınan ders sayılarını ve gerekli yüzdeyi girin.",
+  "current": "Mevcut devam oranı",
+  "needed": "Hedefe ulaşmak için arka arkaya katılmanız gereken dersler",
+  "allowed": "Hedefin altına düşmeden arka arkaya kaçırabileceğiniz dersler",
+  "impossible": "Devamsızlıktan sonra %100’e ulaşamazsınız.",
+  "minimum": "Kalan derslerden katılmanız gereken sayı",
+  "shortfall": "Bundan sonra tüm derslere katılsanız bile hedefe ulaşamazsınız.",
+  "best": "Ulaşılabilecek en yüksek son devam oranı",
+  "reset": "Sıfırla"
+}

@@ -1,0 +1,19 @@
+{
+  "total": "Abgehaltene Stunden",
+  "attended": "Besuchte Stunden",
+  "target": "Erforderliche Anwesenheit (%)",
+  "remaining": "Verbleibende Stunden (optional)",
+  "totalError": "Gib eine ganze Zahl von 1 bis 1000000 ein.",
+  "attendedError": "Gib eine ganze Zahl von 0 bis zur Anzahl der abgehaltenen Stunden ein.",
+  "targetError": "Gib einen Prozentsatz über 0 bis 100 mit höchstens zwei Nachkommastellen ein.",
+  "remainingError": "Gib eine ganze Zahl von 0 bis 1000000 ein.",
+  "empty": "Gib abgehaltene und besuchte Stunden sowie den erforderlichen Prozentsatz ein.",
+  "current": "Aktuelle Anwesenheit",
+  "needed": "So viele Stunden musst du in Folge anwesend sein",
+  "allowed": "So viele Stunden darfst du in Folge fehlen",
+  "impossible": "Nach einer Fehlstunde sind 100 % nicht mehr erreichbar.",
+  "minimum": "Von den verbleibenden Stunden zu besuchen",
+  "shortfall": "Selbst vollständige Anwesenheit reicht nicht mehr aus.",
+  "best": "Höchstmögliche Anwesenheit am Ende",
+  "reset": "Zurücksetzen"
+}
