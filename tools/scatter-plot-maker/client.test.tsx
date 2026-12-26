@@ -55,10 +55,23 @@ test("plots constant axes, close measurements and unlabelled decimal commas", ()
     ],
   })
 })
+test("keeps semicolons in group names and reports source rows across blank lines", () => {
+  expect(analyze("\n1,2,A;Q\n3,4,B;Q\n\n", "en", false, false)).toMatchObject({
+    groups: ["A;Q", "B;Q"],
+  })
+  expect(analyze("sep=;\nX;Y\n1;2\n3;bad", "en", true, false)).toEqual({
+    kind: "invalid",
+    row: 4,
+  })
+  expect(analyze("\nX,Y\n1,2\n\n3,", "en", true, false)).toEqual({
+    kind: "invalid",
+    row: 5,
+  })
+})
 test("reports invalid headers, malformed tables, size limits and invalid coordinates", () => {
   const kind = (text: string) => analyze(text, "en", true, false).kind
   expect(kind("")).toBe("empty")
-  for (const s of ['a,b\n"oops', "A,B,C,D\n1,2,3,4"])
+  for (const s of ["sep=;\n\n", 'a,b\n"oops', "A,B,C,D\n1,2,3,4"])
     expect(kind(s)).toBe("format")
   expect(analyze("1.5;2\n3;4\n5;6", "de", true, false).kind).toBe("header")
   for (const s of ["1,2\n3,4", "x,,z"]) expect(kind(s)).toBe("header")

@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -29,7 +29,10 @@ export default function ScatterPlotMaker({
   const area = useRef<HTMLTextAreaElement>(null)
   const svg = useRef<SVGSVGElement>(null)
   const titleInvalid = Array.from(title).length > 45
-  const chart = analyze(text, lang, names, zero)
+  const chart = useMemo(
+    () => analyze(text, lang, names, zero),
+    [text, lang, names, zero]
+  )
   const dataInvalid = chart.kind !== "valid" && chart.kind !== "empty"
   const empty = chart.kind === "empty"
   const busy = status === "saving"

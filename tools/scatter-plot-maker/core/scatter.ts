@@ -47,24 +47,6 @@ export function analyze(
 ) {
   if (text.length > 50000) return { kind: "limit" } as const
   if (!text.trim()) return { kind: "empty" } as const
-  let rows: string[][]
-  try {
-    // A decimal comma can look like a column boundary in every row.
-    // Prefer consistent spreadsheet separators when no quotes or directive disambiguate them.
-    const records = text.trimEnd().split(/\r\n?|\n/)
-    const separator = /"|^\uFEFF?sep=/i.test(text)
-      ? undefined
-      : ["\t", ";"].find((delimiter) => {
-          const width = records[0]!.split(delimiter).length
-          return (
-            width > 1 &&
-            records.every((row) => row.split(delimiter).length === width)
-          )
-        })
-    rows = parseCsv(text, "", "utf-8", separator).rows
-  } catch {
-    return { kind: "format" } as const
-  }
   function number(cell: string) {
     const parsed = parseDecimalText(cell.replaceAll("−", "-"), lang, {
       allowGrouping: false,
@@ -77,7 +59,26 @@ export function analyze(
     }
     return undefined
   }
-  const first = rows[0]!.map(label)
+  const rows: { cells: string[]; line: number }[] = []
+  try {
+    // A headerless decimal pair like 1,5;2,5 can score as three CSV columns.
+    const firstLine = /^[\r\n]*([^\r\n]+)/.exec(text)![1]!
+    const separator = ["\t", ";"].find((delimiter) => {
+      const pair = firstLine.split(delimiter, 2)
+      return (
+        pair.length === 2 && pair.every((cell) => number(cell) !== undefined)
+      )
+    })
+    const csv = parseCsv(text, "", "utf-8", separator)
+    const start = csv.format.directive ? 2 : 1
+    for (const [i, cells] of csv.rows.entries()) {
+      if (!csv.blankRows?.has(i)) rows.push({ cells, line: start + i })
+    }
+  } catch {
+    return { kind: "format" } as const
+  }
+  if (!rows.length) return { kind: "format" } as const
+  const first = rows[0]!.cells.map(label)
   const width = first.length
   if (width !== 2 && width !== 3) return { kind: "format" } as const
   // A numeric pair in another decimal convention is still data, not a header.
@@ -100,8 +101,8 @@ export function analyze(
   if (rows.length < 2 || rows.length > 500) return { kind: "limit" } as const
   const groups: string[] = []
   const points: { x: number; y: number; group: number }[] = []
-  for (const [i, row] of rows.entries()) {
-    const invalid = { kind: "invalid", row: i + (names ? 2 : 1) } as const
+  for (const { cells: row, line } of rows) {
+    const invalid = { kind: "invalid", row: line } as const
     if (row.length !== width) return invalid
     const x = number(row[0]!),
       y = number(row[1]!)
