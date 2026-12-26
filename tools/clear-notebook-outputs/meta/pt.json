@@ -1,0 +1,4 @@
+{
+  "name": "Limpar saídas de notebook Jupyter",
+  "description": "Remova gráficos, logs, contagens de execução e estado de widgets salvos de um notebook Jupyter. Baixe uma cópia .ipynb limpa com código e Markdown intactos."
+}

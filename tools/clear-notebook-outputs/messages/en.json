@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose notebook",
+  "changeFile": "Change notebook",
+  "dropHint": "or drop an .ipynb file here",
+  "privacy": "Your notebook stays on this device. No code is run.",
+  "hint": "Clears all code cell outputs, execution counts and saved widget state.",
+  "busy": "Clearing outputs…",
+  "cancel": "Cancel",
+  "limit": "This notebook is too large or too complex. Choose a notebook up to 64 MiB with fewer than 100,000 cells.",
+  "failed": "Could not read this notebook. Choose a valid UTF-8 .ipynb file in notebook format 4.",
+  "empty": "This notebook already has no outputs, execution counts or saved widget state.",
+  "outputs": "Output items removed",
+  "counts": "Cells with execution counts reset",
+  "widgets": "Saved widget state removed",
+  "before": "Original size",
+  "after": "New size",
+  "warning": "Review code, Markdown, attachments and remaining metadata before sharing. They may contain private data.",
+  "download": "Download cleaned notebook"
+}

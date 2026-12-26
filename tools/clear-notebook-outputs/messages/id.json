@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih notebook",
+  "changeFile": "Ganti notebook",
+  "dropHint": "atau letakkan file .ipynb di sini",
+  "privacy": "Notebook tetap di perangkat ini. Tidak ada kode yang dijalankan.",
+  "hint": "Menghapus semua output sel kode, hitungan eksekusi, dan status widget tersimpan.",
+  "busy": "Menghapus output…",
+  "cancel": "Batal",
+  "limit": "Notebook terlalu besar atau rumit. Pilih notebook hingga 64 MiB dengan kurang dari 100.000 sel.",
+  "failed": "Notebook tidak dapat dibaca. Pilih file .ipynb UTF-8 valid dalam format notebook 4.",
+  "empty": "Notebook ini sudah tidak memiliki output, hitungan eksekusi, atau status widget tersimpan.",
+  "outputs": "Output dihapus",
+  "counts": "Hitungan eksekusi direset",
+  "widgets": "Status widget tersimpan dihapus",
+  "before": "Ukuran asli",
+  "after": "Ukuran baru",
+  "warning": "Periksa kode, Markdown, lampiran, dan metadata yang tersisa sebelum berbagi. Isinya mungkin data pribadi.",
+  "download": "Unduh notebook bersih"
+}

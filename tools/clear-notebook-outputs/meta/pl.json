@@ -1,0 +1,4 @@
+{
+  "name": "Usuń wyniki z notatnika Jupyter",
+  "description": "Usuń zapisane wykresy, dzienniki, liczniki wykonań i stan widżetów z notatnika Jupyter. Pobierz czystą kopię .ipynb z zachowanym kodem i Markdown."
+}

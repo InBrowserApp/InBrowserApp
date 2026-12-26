@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Wybierz notatnik",
+  "changeFile": "Zmień notatnik",
+  "dropHint": "lub upuść tutaj plik .ipynb",
+  "privacy": "Notatnik pozostaje na tym urządzeniu. Żaden kod nie jest uruchamiany.",
+  "hint": "Usuwa wszystkie wyniki komórek kodu, liczniki wykonań i zapisany stan widżetów.",
+  "busy": "Usuwanie wyników…",
+  "cancel": "Anuluj",
+  "limit": "Notatnik jest zbyt duży lub ma zbyt złożoną strukturę. Wybierz notatnik o rozmiarze do 64 MiB i mniej niż 100 000 komórek.",
+  "failed": "Nie udało się odczytać notatnika. Wybierz prawidłowy plik .ipynb w UTF-8 i formacie notatnika 4.",
+  "empty": "Ten notatnik nie zawiera już wyników, liczników wykonań ani zapisanego stanu widżetów.",
+  "outputs": "Usunięte wyniki",
+  "counts": "Wyzerowane liczniki wykonań",
+  "widgets": "Usunięty zapisany stan widżetów",
+  "before": "Rozmiar oryginału",
+  "after": "Nowy rozmiar",
+  "warning": "Przed udostępnieniem sprawdź kod, Markdown, załączniki i pozostałe metadane. Mogą zawierać prywatne dane.",
+  "download": "Pobierz oczyszczony notatnik"
+}

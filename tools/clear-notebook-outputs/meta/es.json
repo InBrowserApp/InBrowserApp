@@ -1,0 +1,4 @@
+{
+  "name": "Borrar salidas de Jupyter Notebook",
+  "description": "Elimina gráficos, registros, contadores de ejecución y estado de widgets guardados de un cuaderno Jupyter. Descarga una copia .ipynb limpia con código y Markdown intactos."
+}

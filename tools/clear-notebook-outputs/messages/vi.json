@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn notebook",
+  "changeFile": "Đổi notebook",
+  "dropHint": "hoặc thả tệp .ipynb vào đây",
+  "privacy": "Notebook được giữ trên thiết bị. Không có mã nào được chạy.",
+  "hint": "Xóa mọi đầu ra ô mã, số thứ tự thực thi và trạng thái widget đã lưu.",
+  "busy": "Đang xóa đầu ra…",
+  "cancel": "Hủy",
+  "limit": "Notebook quá lớn hoặc quá phức tạp. Chọn notebook tối đa 64 MiB và dưới 100.000 ô.",
+  "failed": "Không thể đọc notebook. Chọn tệp .ipynb UTF-8 hợp lệ ở định dạng notebook 4.",
+  "empty": "Notebook này đã không có đầu ra, số thứ tự thực thi hoặc trạng thái widget đã lưu.",
+  "outputs": "Đầu ra đã xóa",
+  "counts": "Số ô đã xóa số thứ tự thực thi",
+  "widgets": "Trạng thái widget đã lưu bị xóa",
+  "before": "Kích thước gốc",
+  "after": "Kích thước mới",
+  "warning": "Kiểm tra mã, Markdown, tệp đính kèm và siêu dữ liệu còn lại trước khi chia sẻ; chúng có thể chứa dữ liệu riêng tư.",
+  "download": "Tải notebook đã làm sạch"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Not defteri seç",
+  "changeFile": "Not defterini değiştir",
+  "dropHint": "veya bir .ipynb dosyasını buraya bırakın",
+  "privacy": "Not defteriniz bu cihazda kalır. Kod çalıştırılmaz.",
+  "hint": "Tüm kod hücresi çıktılarını, yürütme sayılarını ve kayıtlı widget durumunu temizler.",
+  "busy": "Çıktılar temizleniyor…",
+  "cancel": "İptal",
+  "limit": "Not defteri çok büyük veya karmaşık. En fazla 64 MiB ve 100.000’den az hücre içeren not defteri seçin.",
+  "failed": "Not defteri okunamadı. Not defteri biçimi 4 olan geçerli UTF-8 .ipynb dosyası seçin.",
+  "empty": "Bu not defterinde zaten çıktı, yürütme sayısı veya kayıtlı widget durumu yok.",
+  "outputs": "Kaldırılan çıktılar",
+  "counts": "Sıfırlanan yürütme sayıları",
+  "widgets": "Kaldırılan kayıtlı widget durumu",
+  "before": "Orijinal boyut",
+  "after": "Yeni boyut",
+  "warning": "Paylaşmadan önce kodu, Markdown’ı, ekleri ve kalan meta verileri inceleyin. Özel veri içerebilirler.",
+  "download": "Temizlenmiş not defterini indir"
+}

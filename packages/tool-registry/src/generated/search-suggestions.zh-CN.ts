@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "classroom-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "清除 Jupyter Notebook 输出",
+    slug: "clear-notebook-outputs",
+  },
+  {
     category: "games",
     name: "点击速度测试（CPS）",
     slug: "click-speed-test",

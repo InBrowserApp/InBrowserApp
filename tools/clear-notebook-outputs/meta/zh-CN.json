@@ -1,0 +1,4 @@
+{
+  "name": "清除 Jupyter Notebook 输出",
+  "description": "从 Jupyter Notebook 中移除保存的图表、日志、执行计数和小部件状态，下载保留代码与 Markdown 的干净 .ipynb 副本。"
+}

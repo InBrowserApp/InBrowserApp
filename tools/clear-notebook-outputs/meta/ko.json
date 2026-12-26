@@ -1,0 +1,4 @@
+{
+  "name": "Jupyter 노트북 출력 지우기",
+  "description": "Jupyter 노트북에서 저장된 그래프, 로그, 실행 번호와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요."
+}

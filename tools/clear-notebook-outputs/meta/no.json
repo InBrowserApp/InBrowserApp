@@ -1,0 +1,4 @@
+{
+  "name": "Fjern utdata fra Jupyter-notatbok",
+  "description": "Fjern lagrede diagrammer, logger, kjøretellere og widgettilstand fra en Jupyter-notatbok. Last ned en ren .ipynb-kopi med kode og Markdown intakt."
+}

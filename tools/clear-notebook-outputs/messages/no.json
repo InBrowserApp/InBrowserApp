@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Velg notatbok",
+  "changeFile": "Bytt notatbok",
+  "dropHint": "eller slipp en .ipynb-fil her",
+  "privacy": "Notatboken blir på denne enheten. Ingen kode kjøres.",
+  "hint": "Fjerner alle utdata fra kodeceller, kjøretellere og lagret widgettilstand.",
+  "busy": "Fjerner utdata…",
+  "cancel": "Avbryt",
+  "limit": "Notatboken er for stor eller kompleks. Velg en notatbok på opptil 64 MiB med færre enn 100 000 celler.",
+  "failed": "Kunne ikke lese notatboken. Velg en gyldig UTF-8-.ipynb-fil i notatbokformat 4.",
+  "empty": "Notatboken har allerede ingen utdata, kjøretellere eller lagret widgettilstand.",
+  "outputs": "Utdata fjernet",
+  "counts": "Kjøretellere nullstilt",
+  "widgets": "Lagret widgettilstand fjernet",
+  "before": "Opprinnelig størrelse",
+  "after": "Ny størrelse",
+  "warning": "Kontroller kode, Markdown, vedlegg og gjenværende metadata før deling. De kan inneholde private data.",
+  "download": "Last ned renset notatbok"
+}
