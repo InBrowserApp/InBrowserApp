@@ -1,0 +1,15 @@
+{
+  "unit": "Einheit für Bohrung und Hub",
+  "bore": "Bohrung",
+  "stroke": "Hub",
+  "cylinders": "Zylinderzahl",
+  "total": "Motorhubraum",
+  "single": "Pro Zylinder",
+  "reset": "Beispiel zurücksetzen",
+  "dimensionError": "Gib eine Länge größer als null ein.",
+  "countError": "Gib eine positive ganze Zahl ein.",
+  "empty": "Gib Bohrung, Hub und Zylinderzahl ein, um den Hubraum zu sehen.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,15 @@
+{
+  "unit": "Çap ve strok birimi",
+  "bore": "Silindir çapı",
+  "stroke": "Strok",
+  "cylinders": "Silindir sayısı",
+  "total": "Motor hacmi",
+  "single": "Silindir başına",
+  "reset": "Örneği sıfırla",
+  "dimensionError": "Sıfırdan büyük bir uzunluk girin.",
+  "countError": "Pozitif bir tam sayı girin.",
+  "empty": "Hacmi görmek için çapı, stroku ve silindir sayısını girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

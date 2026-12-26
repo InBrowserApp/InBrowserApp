@@ -1,0 +1,15 @@
+{
+  "unit": "Unités d’alésage et de course",
+  "bore": "Alésage",
+  "stroke": "Course",
+  "cylinders": "Nombre de cylindres",
+  "total": "Cylindrée du moteur",
+  "single": "Par cylindre",
+  "reset": "Rétablir l’exemple",
+  "dimensionError": "Saisissez une longueur supérieure à zéro.",
+  "countError": "Saisissez un entier positif.",
+  "empty": "Saisissez l’alésage, la course et le nombre de cylindres pour voir la cylindrée.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

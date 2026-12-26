@@ -1,0 +1,15 @@
+{
+  "unit": "Jednostka średnicy i skoku",
+  "bore": "Średnica cylindra",
+  "stroke": "Skok tłoka",
+  "cylinders": "Liczba cylindrów",
+  "total": "Pojemność skokowa silnika",
+  "single": "Na cylinder",
+  "reset": "Przywróć przykład",
+  "dimensionError": "Wpisz długość większą od zera.",
+  "countError": "Wpisz dodatnią liczbę całkowitą.",
+  "empty": "Wpisz średnicę, skok i liczbę cylindrów, aby zobaczyć pojemność.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

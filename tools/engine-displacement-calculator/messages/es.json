@@ -1,0 +1,15 @@
+{
+  "unit": "Unidades de diámetro y carrera",
+  "bore": "Diámetro",
+  "stroke": "Carrera",
+  "cylinders": "Número de cilindros",
+  "total": "Cilindrada del motor",
+  "single": "Por cilindro",
+  "reset": "Restablecer ejemplo",
+  "dimensionError": "Introduce una longitud mayor que cero.",
+  "countError": "Introduce un número entero positivo.",
+  "empty": "Introduce el diámetro, la carrera y el número de cilindros para ver la cilindrada.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

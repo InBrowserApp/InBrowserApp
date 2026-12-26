@@ -33030,6 +33030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "engine-displacement-calculator",
+    language: "ar",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "de",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "en",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "es",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "fr",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "he",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "hi",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "id",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "it",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "ja",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "ko",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "ms",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "nl",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "no",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "pl",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "pt",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "ru",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "sv",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "th",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "tr",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "vi",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "engine-displacement-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "env-converter",
     language: "ar",
   },

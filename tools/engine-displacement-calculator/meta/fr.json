@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de cylindrée moteur",
+  "description": "Calculez la cylindrée en cm³, litres et pouces cubes à partir de l’alésage, de la course et du nombre de cylindres. Saisissez des millimètres ou des pouces et vérifiez le volume par cylindre."
+}

@@ -1,0 +1,15 @@
+{
+  "unit": "Enhet for boring og slaglengde",
+  "bore": "Boring",
+  "stroke": "Slaglengde",
+  "cylinders": "Antall sylindere",
+  "total": "Motorens slagvolum",
+  "single": "Per sylinder",
+  "reset": "Tilbakestill eksempel",
+  "dimensionError": "Oppgi en lengde større enn null.",
+  "countError": "Oppgi et positivt heltall.",
+  "empty": "Oppgi boring, slaglengde og antall sylindere for å se slagvolumet.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

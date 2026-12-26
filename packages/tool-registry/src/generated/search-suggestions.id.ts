@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Kalkulator Kapasitas Mesin",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: "Konverter .env",
     slug: "env-converter",

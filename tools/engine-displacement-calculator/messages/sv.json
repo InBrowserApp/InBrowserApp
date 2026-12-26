@@ -1,0 +1,15 @@
+{
+  "unit": "Enhet för borrning och slaglängd",
+  "bore": "Borrning",
+  "stroke": "Slaglängd",
+  "cylinders": "Antal cylindrar",
+  "total": "Motorns slagvolym",
+  "single": "Per cylinder",
+  "reset": "Återställ exempel",
+  "dimensionError": "Ange en längd större än noll.",
+  "countError": "Ange ett positivt heltal.",
+  "empty": "Ange borrning, slaglängd och antal cylindrar för att se slagvolymen.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

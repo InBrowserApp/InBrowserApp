@@ -464,6 +464,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/emergency-fund-calculator/page"),
   "eml-to-mbox-converter": () => import("@tool/eml-to-mbox-converter/page"),
   "emoji-picker": () => import("@tool/emoji-picker/page"),
+  "engine-displacement-calculator": () =>
+    import("@tool/engine-displacement-calculator/page"),
   "env-converter": () => import("@tool/env-converter/page"),
   "envelope-printer": () => import("@tool/envelope-printer/page"),
   "epsg-coordinate-transformer": () =>

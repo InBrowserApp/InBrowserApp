@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Engine Displacement Calculator",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: ".env Converter",
     slug: "env-converter",

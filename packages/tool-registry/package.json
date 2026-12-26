@@ -366,6 +366,7 @@
     "@tool/emergency-fund-calculator": "workspace:*",
     "@tool/eml-to-mbox-converter": "workspace:*",
     "@tool/emoji-picker": "workspace:*",
+    "@tool/engine-displacement-calculator": "workspace:*",
     "@tool/env-converter": "workspace:*",
     "@tool/envelope-printer": "workspace:*",
     "@tool/epsg-coordinate-transformer": "workspace:*",

@@ -1,0 +1,15 @@
+{
+  "unit": "Eenheid voor boring en slag",
+  "bore": "Boring",
+  "stroke": "Slag",
+  "cylinders": "Aantal cilinders",
+  "total": "Cilinderinhoud",
+  "single": "Per cilinder",
+  "reset": "Voorbeeld herstellen",
+  "dimensionError": "Vul een lengte groter dan nul in.",
+  "countError": "Vul een positief geheel getal in.",
+  "empty": "Vul boring, slag en aantal cilinders in om de cilinderinhoud te zien.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -1,0 +1,15 @@
+{
+  "unit": "Đơn vị đường kính và hành trình",
+  "bore": "Đường kính xi-lanh",
+  "stroke": "Hành trình pít-tông",
+  "cylinders": "Số xi-lanh",
+  "total": "Dung tích động cơ",
+  "single": "Mỗi xi-lanh",
+  "reset": "Đặt lại ví dụ",
+  "dimensionError": "Nhập chiều dài lớn hơn 0.",
+  "countError": "Nhập số nguyên dương.",
+  "empty": "Nhập đường kính, hành trình và số xi-lanh để xem dung tích.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,15 @@
+{
+  "unit": "Unità di alesaggio e corsa",
+  "bore": "Alesaggio",
+  "stroke": "Corsa",
+  "cylinders": "Numero di cilindri",
+  "total": "Cilindrata del motore",
+  "single": "Per cilindro",
+  "reset": "Ripristina esempio",
+  "dimensionError": "Inserisci una lunghezza maggiore di zero.",
+  "countError": "Inserisci un numero intero positivo.",
+  "empty": "Inserisci alesaggio, corsa e numero di cilindri per vedere la cilindrata.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

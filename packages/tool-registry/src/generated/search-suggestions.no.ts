@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Kalkulator for motorens slagvolum",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: ".env-konverterer",
     slug: "env-converter",

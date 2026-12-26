@@ -1,0 +1,15 @@
+{
+  "unit": "Bore and stroke units",
+  "bore": "Bore",
+  "stroke": "Stroke",
+  "cylinders": "Number of cylinders",
+  "total": "Engine displacement",
+  "single": "Per cylinder",
+  "reset": "Reset example",
+  "dimensionError": "Enter a length greater than zero.",
+  "countError": "Enter a positive whole number.",
+  "empty": "Enter the bore, stroke and cylinder count to see the displacement.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
