@@ -4,6 +4,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import {
   chart,
+  convertInput,
   dimensions,
   lookup,
   precision,
@@ -29,14 +30,23 @@ export default function AwgWireSizeConverter({
   const id = useId()
   const [from, setFrom] = useState<Unit>("awg")
   const [gauge, setGauge] = useState("12")
-  const [value, setValue] = useState("")
+  const [draft, setDraft] = useState<{ unit: Dimension; raw: string }>()
   const format = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: precision,
   }).format
-  const match =
+  const selected = chart.find((row) => row.awg === gauge)!
+  const value =
     from === "awg"
-      ? chart.find((row) => row.awg === gauge)!
-      : lookup(from, value, lang)
+      ? ""
+      : draft
+        ? convertInput(draft.unit, draft.raw, from, lang)
+        : format(selected[from])
+  const match =
+    from === "awg" || !draft
+      ? selected
+      : value
+        ? lookup(draft.unit, draft.raw, lang, from)
+        : "empty"
   const result = typeof match === "string" ? null : match
   const heading = from === "awg" ? m.size : m.nearest
   const copy = result
@@ -61,7 +71,6 @@ export default function AwgWireSizeConverter({
             onChange={(e) => {
               const next = e.target.value as Unit
               if (next === "awg") setGauge(result?.awg ?? gauge)
-              else setValue(result ? format(result[next]) : "")
               setFrom(next)
             }}
           >
@@ -80,7 +89,10 @@ export default function AwgWireSizeConverter({
               dir="ltr"
               className={select}
               value={gauge}
-              onChange={(e) => setGauge(e.target.value)}
+              onChange={(e) => {
+                setGauge(e.target.value)
+                setDraft(undefined)
+              }}
             >
               {chart.map((row) => (
                 <option key={row.awg}>{row.awg}</option>
@@ -94,7 +106,7 @@ export default function AwgWireSizeConverter({
               inputMode="decimal"
               maxLength={32}
               value={value}
-              onChange={(e) => setValue(e.target.value)}
+              onChange={(e) => setDraft({ unit: from, raw: e.target.value })}
               aria-invalid={error}
               aria-describedby={error ? id + "-feedback" : undefined}
             />

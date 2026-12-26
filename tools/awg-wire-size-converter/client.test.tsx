@@ -25,6 +25,7 @@ test("matches published AWG dimensions and round-trips the whole chart", () => {
     }
 })
 test("uses the smallest absolute difference in the input unit", () => {
+  expect(lookup("area", "  ", "en")).toBe("empty")
   // One wire can have different nearest neighbors by diameter and by area.
   const diameter = 1.942
   const area = (Math.PI * diameter ** 2) / 4
@@ -82,4 +83,49 @@ test("copies the measurement separately from nominal dimensions and resets feedb
   )
   fireEvent.change(field, { target: { value: "2.51" } })
   screen.getByText(m.copy)
+})
+
+test("keeps actual measurements separate from nominal gauge dimensions", () => {
+  render(<Client lang="en" messages={m} />)
+  const switchTo = (value: string) =>
+    fireEvent.change(screen.getByLabelText(m.from), { target: { value } })
+  const field = () => screen.getByRole("textbox") as HTMLInputElement
+  const enter = (value: string) =>
+    fireEvent.change(field(), { target: { value } })
+  switchTo("mm")
+  enter("2.500")
+  switchTo("inch")
+  expect(Number(field().value)).toBeCloseTo(2.5 / 25.4, 9)
+  switchTo("mm")
+  expect(field().value).toBe("2.500")
+  enter("13")
+  switchTo("inch")
+  screen.getByText(m.range)
+  switchTo("mm")
+  expect(field().value).toBe("13")
+  enter("bad")
+  switchTo("inch")
+  screen.getByText(m.empty)
+  switchTo("mm")
+  expect(field().value).toBe("bad")
+  switchTo("area")
+  enter("2.5")
+  switchTo("awg")
+  switchTo("area")
+  expect(field().value).toBe("2.5")
+  switchTo("mm")
+  expect(Number(field().value)).toBeCloseTo(Math.sqrt(10 / Math.PI), 8)
+  enter("1e300")
+  switchTo("area")
+  screen.getByText(m.empty)
+})
+
+test("switching units preserves the chart boundaries even for rounded input", () => {
+  for (const row of [chart[0]!, chart[43]!])
+    for (const source of dimensions)
+      for (const target of dimensions) {
+        expect(
+          lookup(source, row[source].toPrecision(precision), "en", target)
+        ).toBe(row)
+      }
 })
