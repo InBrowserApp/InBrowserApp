@@ -45,7 +45,7 @@ test("exports every match as guarded text and resets pagination when filtering",
     sheet: "@rates",
     address: "B" + (i + 1),
     target: "=SUM(A1:A2)",
-    label: i === 0 ? "Guide;=1+1" : " +1",
+    label: i === 0 ? "Guide;=1+1; +2;@name" : " +1",
   }))
   TestWorker.latest.respond([
     ...rows,
@@ -69,7 +69,7 @@ test("exports every match as guarded text and resets pagination when filtering",
     reader.onload = () => resolve(String(reader.result))
     reader.readAsText(blob)
   })
-  expect(csv).toContain('"Guide;=1+1"')
+  expect(csv).toContain(`"Guide;'=1+1;' +2;'@name"`)
   expect(csv.trimEnd().split("\n")).toHaveLength(52)
   expect(csv).toContain(`"'@rates","B51","'=SUM(A1:A2)","' +1"`)
   fireEvent.change(search, { target: { value: "b44" } })

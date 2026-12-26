@@ -97,9 +97,20 @@ function List({
     )
   }, [sheet, search, rows])
   function download() {
+    // A spreadsheet using a different delimiter can split inside quoted CSV fields.
+    const guard = (value: string) =>
+      value.replace(
+        /([;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+        "$1'"
+      )
     const { csv } = csvPreview([
       [m.sheet, m.cell, m.target, m.label],
-      ...matches.map((r) => [r.sheet, r.address, r.target, r.label]),
+      ...matches.map((r) => [
+        guard(r.sheet),
+        r.address,
+        guard(r.target),
+        guard(r.label),
+      ]),
     ])
     const filename = fitDownloadName(
       (name.replace(/\.xls[xm]$/i, "") || "excel") + "-links.csv"
