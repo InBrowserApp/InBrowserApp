@@ -1,0 +1,23 @@
+{
+  "target": "Preciso de uma quantidade específica",
+  "seed": "Tenho fermento para usar",
+  "recipe": "Para a receita (g)",
+  "reserve": "Para guardar (g)",
+  "available": "Fermento para usar (g)",
+  "ratio": "Proporção de alimentação por peso",
+  "starter": "Fermento",
+  "flour": "Farinha",
+  "water": "Água",
+  "total": "Total após misturar",
+  "weigh": "Pese",
+  "hint": "Use gramas. Deixe a quantidade para guardar em branco se precisar apenas da porção da receita.",
+  "positive": "Informe um número maior que zero com até duas casas decimais.",
+  "nonnegative": "Informe zero ou mais com até duas casas decimais.",
+  "tooLong": "Use no máximo 12 dígitos antes do separador decimal.",
+  "empty": "Informe os pesos e as três partes da proporção.",
+  "rounded": "Pesos aproximados são marcados com ≈. O arredondamento pode fazer a soma diferir um pouco do total.",
+  "copy": "Copiar pesos",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "reset": "Redefinir"
+}

@@ -1,0 +1,23 @@
+{
+  "target": "Jag behöver en viss mängd",
+  "seed": "Jag vet hur mycket surdegsgrund jag har",
+  "recipe": "Till receptet (g)",
+  "reserve": "Att spara (g)",
+  "available": "Surdegsgrund att använda (g)",
+  "ratio": "Matningsförhållande efter vikt",
+  "starter": "Surdegsgrund",
+  "flour": "Mjöl",
+  "water": "Vatten",
+  "total": "Totalt efter blandning",
+  "weigh": "Väg upp",
+  "hint": "Använd gram. Lämna mängden att spara tom om du bara behöver mängden till receptet.",
+  "positive": "Ange ett tal större än noll med högst två decimaler.",
+  "nonnegative": "Ange noll eller mer med högst två decimaler.",
+  "tooLong": "Använd högst 12 siffror före decimaltecknet.",
+  "empty": "Ange vikterna och alla tre delarna i förhållandet.",
+  "rounded": "Ungefärliga vikter markeras med ≈. Avrundning kan göra att summan skiljer sig något från totalen.",
+  "copy": "Kopiera vikter",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "reset": "Återställ"
+}

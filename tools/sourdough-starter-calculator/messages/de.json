@@ -1,0 +1,23 @@
+{
+  "target": "Benötigte Menge",
+  "seed": "Vorhandenes Anstellgut",
+  "recipe": "Für das Rezept (g)",
+  "reserve": "Zum Aufbewahren (g)",
+  "available": "Anstellgut zum Füttern (g)",
+  "ratio": "Fütterungsverhältnis nach Gewicht",
+  "starter": "Anstellgut",
+  "flour": "Mehl",
+  "water": "Wasser",
+  "total": "Gesamt nach dem Mischen",
+  "weigh": "Abwiegen",
+  "hint": "Gewichte in Gramm eingeben. Das Feld zum Aufbewahren leer lassen, wenn nur die Rezeptmenge benötigt wird.",
+  "positive": "Eine Zahl größer als null mit höchstens zwei Nachkommastellen eingeben.",
+  "nonnegative": "Null oder mehr mit höchstens zwei Nachkommastellen eingeben.",
+  "tooLong": "Höchstens 12 Ziffern vor dem Dezimaltrennzeichen verwenden.",
+  "empty": "Gewichte und alle drei Verhältniswerte eingeben.",
+  "rounded": "Ungefähre Gewichte sind mit ≈ markiert. Durch Rundung kann die Summe geringfügig vom Gesamtgewicht abweichen.",
+  "copy": "Gewichte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "reset": "Zurücksetzen"
+}

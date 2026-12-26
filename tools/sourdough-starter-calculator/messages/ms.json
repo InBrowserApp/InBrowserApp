@@ -1,0 +1,23 @@
+{
+  "target": "Saya perlukan jumlah tertentu",
+  "seed": "Saya ada starter untuk digunakan",
+  "recipe": "Untuk resipi (g)",
+  "reserve": "Untuk disimpan (g)",
+  "available": "Starter untuk digunakan (g)",
+  "ratio": "Nisbah pemberian makan mengikut berat",
+  "starter": "Starter",
+  "flour": "Tepung",
+  "water": "Air",
+  "total": "Jumlah selepas dicampur",
+  "weigh": "Timbang",
+  "hint": "Gunakan gram. Biarkan jumlah simpanan kosong jika hanya memerlukan bahagian resipi.",
+  "positive": "Masukkan nombor lebih daripada sifar dengan maksimum dua tempat perpuluhan.",
+  "nonnegative": "Masukkan sifar atau lebih dengan maksimum dua tempat perpuluhan.",
+  "tooLong": "Gunakan maksimum 12 digit sebelum tanda perpuluhan.",
+  "empty": "Masukkan berat dan ketiga-tiga bahagian nisbah.",
+  "rounded": "Berat anggaran ditandai ≈. Pembundaran boleh menyebabkan jumlahnya sedikit berbeza.",
+  "copy": "Salin berat",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Set semula"
+}

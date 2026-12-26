@@ -94210,6 +94210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sourdough-starter-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "de",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "en",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "es",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "he",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "id",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "it",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "no",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "th",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sourdough-starter-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "specific-heat-calculator",
     language: "ar",
   },

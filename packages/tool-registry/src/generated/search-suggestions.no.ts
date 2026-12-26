@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator for mating av surdeigsstarter",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator for spesifikk varmekapasitet",
     slug: "specific-heat-calculator",

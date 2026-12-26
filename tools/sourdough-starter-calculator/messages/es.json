@@ -1,0 +1,23 @@
+{
+  "target": "Necesito una cantidad concreta",
+  "seed": "Tengo masa madre para usar",
+  "recipe": "Para la receta (g)",
+  "reserve": "Para guardar (g)",
+  "available": "Masa madre para usar (g)",
+  "ratio": "Proporción de alimentación en peso",
+  "starter": "Masa madre",
+  "flour": "Harina",
+  "water": "Agua",
+  "total": "Total tras mezclar",
+  "weigh": "Pesar",
+  "hint": "Usa gramos. Deja vacío lo que vas a guardar si solo necesitas la cantidad de la receta.",
+  "positive": "Introduce un número mayor que cero con hasta dos decimales.",
+  "nonnegative": "Introduce cero o más con hasta dos decimales.",
+  "tooLong": "Usa como máximo 12 dígitos antes del separador decimal.",
+  "empty": "Introduce los pesos y las tres partes de la proporción.",
+  "rounded": "Los pesos aproximados se marcan con ≈. El redondeo puede hacer que la suma difiera ligeramente del total.",
+  "copy": "Copiar pesos",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "reset": "Restablecer"
+}

@@ -1,0 +1,23 @@
+{
+  "target": "Jeg trenger en bestemt mengde",
+  "seed": "Jeg har starter å bruke",
+  "recipe": "Til oppskriften (g)",
+  "reserve": "Til å beholde (g)",
+  "available": "Starter som brukes (g)",
+  "ratio": "Mateforhold etter vekt",
+  "starter": "Starter",
+  "flour": "Mel",
+  "water": "Vann",
+  "total": "Totalt etter blanding",
+  "weigh": "Vei opp",
+  "hint": "Bruk gram. La mengden du vil beholde stå tom hvis du bare trenger mengden til oppskriften.",
+  "positive": "Oppgi et tall større enn null med opptil to desimaler.",
+  "nonnegative": "Oppgi null eller mer med opptil to desimaler.",
+  "tooLong": "Bruk høyst 12 sifre før desimalskilletegnet.",
+  "empty": "Oppgi vektene og alle tre delene i forholdet.",
+  "rounded": "Omtrentlige vekter er merket med ≈. Avrunding kan gjøre at summen avviker litt fra totalen.",
+  "copy": "Kopier vekter",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "reset": "Tilbakestill"
+}

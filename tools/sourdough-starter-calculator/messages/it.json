@@ -1,0 +1,23 @@
+{
+  "target": "Mi serve una quantità precisa",
+  "seed": "Ho lievito madre da usare",
+  "recipe": "Per la ricetta (g)",
+  "reserve": "Da conservare (g)",
+  "available": "Lievito madre da usare (g)",
+  "ratio": "Rapporto di rinfresco in peso",
+  "starter": "Lievito madre",
+  "flour": "Farina",
+  "water": "Acqua",
+  "total": "Totale dopo la miscela",
+  "weigh": "Pesa",
+  "hint": "Usa i grammi. Lascia vuota la quantità da conservare se serve solo quella per la ricetta.",
+  "positive": "Inserisci un numero maggiore di zero con al massimo due decimali.",
+  "nonnegative": "Inserisci zero o un numero maggiore con al massimo due decimali.",
+  "tooLong": "Usa al massimo 12 cifre prima del separatore decimale.",
+  "empty": "Inserisci i pesi e tutte e tre le parti del rapporto.",
+  "rounded": "I pesi approssimativi sono indicati con ≈. Gli arrotondamenti possono far differire leggermente la somma dal totale.",
+  "copy": "Copia pesi",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "reset": "Reimposta"
+}

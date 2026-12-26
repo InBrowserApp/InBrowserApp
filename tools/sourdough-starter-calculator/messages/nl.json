@@ -1,0 +1,23 @@
+{
+  "target": "Ik heb een bepaalde hoeveelheid nodig",
+  "seed": "Ik weet hoeveel starter ik heb",
+  "recipe": "Voor het recept (g)",
+  "reserve": "Om te bewaren (g)",
+  "available": "Starter om te gebruiken (g)",
+  "ratio": "Voedingsverhouding op gewicht",
+  "starter": "Starter",
+  "flour": "Bloem",
+  "water": "Water",
+  "total": "Totaal na mengen",
+  "weigh": "Afwegen",
+  "hint": "Gebruik gram. Laat de hoeveelheid om te bewaren leeg als je alleen de receptportie nodig hebt.",
+  "positive": "Vul een getal groter dan nul in met maximaal twee decimalen.",
+  "nonnegative": "Vul nul of meer in met maximaal twee decimalen.",
+  "tooLong": "Gebruik maximaal 12 cijfers vóór het decimaalteken.",
+  "empty": "Vul de gewichten en alle drie de delen van de verhouding in.",
+  "rounded": "Geschatte gewichten zijn gemarkeerd met ≈. Door afronding kan de som iets afwijken van het totaal.",
+  "copy": "Gewichten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "reset": "Resetten"
+}

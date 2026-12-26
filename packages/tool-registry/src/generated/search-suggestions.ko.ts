@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "사워도우 스타터 먹이주기 계산기",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "비열 계산기",
     slug: "specific-heat-calculator",

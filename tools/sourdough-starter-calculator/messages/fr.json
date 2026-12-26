@@ -1,0 +1,23 @@
+{
+  "target": "Il me faut une quantité précise",
+  "seed": "J’ai du levain à utiliser",
+  "recipe": "Pour la recette (g)",
+  "reserve": "À conserver (g)",
+  "available": "Levain à utiliser (g)",
+  "ratio": "Ratio de rafraîchi en poids",
+  "starter": "Levain",
+  "flour": "Farine",
+  "water": "Eau",
+  "total": "Total après mélange",
+  "weigh": "Peser",
+  "hint": "Utilisez des grammes. Laissez la quantité à conserver vide si seule la portion pour la recette est nécessaire.",
+  "positive": "Saisissez un nombre supérieur à zéro avec deux décimales au maximum.",
+  "nonnegative": "Saisissez zéro ou plus avec deux décimales au maximum.",
+  "tooLong": "Utilisez au maximum 12 chiffres avant le séparateur décimal.",
+  "empty": "Saisissez les poids et les trois parts du ratio.",
+  "rounded": "Les poids approximatifs sont marqués ≈. L’arrondi peut légèrement modifier la somme par rapport au total.",
+  "copy": "Copier les poids",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "reset": "Réinitialiser"
+}
