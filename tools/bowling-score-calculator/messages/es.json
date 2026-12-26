@@ -1,0 +1,22 @@
+{
+  "score": "Puntuación confirmada",
+  "maximum": "Puntuación máxima posible",
+  "final": "Puntuación final",
+  "current": "Turno {frame} · Lanzamiento {ball}",
+  "pins": "Pinos derribados",
+  "strike": "Pleno",
+  "spare": "Semipleno",
+  "miss": "Fallo",
+  "pending": "Esperando lanzamientos de bonificación",
+  "complete": "Partida terminada",
+  "undo": "Deshacer lanzamiento",
+  "reset": "Nueva partida",
+  "restore": "Deshacer reinicio",
+  "copy": "Copiar hoja de puntuación",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "frame": "Turno",
+  "rolls": "Lanzamientos",
+  "total": "Total acumulado",
+  "noStorage": "Esta pestaña no puede guardar la partida. Copia la hoja de puntuación antes de recargar."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Poängräknare för bowling",
+  "description": "Räkna poängen i en bowlingserie med tio käglor, slag för slag. Se bonusar för strike och spärr, löpande poäng och högsta möjliga slutpoäng."
+}

@@ -1,0 +1,22 @@
+{
+  "score": "Pontuação confirmada",
+  "maximum": "Maior pontuação possível",
+  "final": "Pontuação final",
+  "current": "Quadro {frame} · Jogada {ball}",
+  "pins": "Pinos derrubados",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Erro",
+  "pending": "Aguardando jogadas de bônus",
+  "complete": "Partida concluída",
+  "undo": "Desfazer jogada",
+  "reset": "Nova partida",
+  "restore": "Desfazer reinício",
+  "copy": "Copiar placar",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "frame": "Quadro",
+  "rolls": "Jogadas",
+  "total": "Total acumulado",
+  "noStorage": "Esta aba não consegue salvar a partida. Copie o placar antes de recarregar."
+}

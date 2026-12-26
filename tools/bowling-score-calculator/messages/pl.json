@@ -1,0 +1,22 @@
+{
+  "score": "Potwierdzony wynik",
+  "maximum": "Najwyższy możliwy wynik",
+  "final": "Wynik końcowy",
+  "current": "Runda {frame} · Kula {ball}",
+  "pins": "Zbite kręgle",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Pudło",
+  "pending": "Oczekiwanie na rzuty premiowe",
+  "complete": "Koniec gry",
+  "undo": "Cofnij rzut",
+  "reset": "Nowa gra",
+  "restore": "Cofnij reset",
+  "copy": "Kopiuj kartę wyników",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "frame": "Runda",
+  "rolls": "Rzuty",
+  "total": "Suma punktów",
+  "noStorage": "Nie można zapisać gry w tej karcie. Skopiuj kartę wyników przed odświeżeniem."
+}

@@ -1,0 +1,22 @@
+{
+  "score": "Punteggio confermato",
+  "maximum": "Massimo punteggio possibile",
+  "final": "Punteggio finale",
+  "current": "Frame {frame} · Tiro {ball}",
+  "pins": "Birilli abbattuti",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Mancato",
+  "pending": "In attesa dei tiri bonus",
+  "complete": "Partita completata",
+  "undo": "Annulla tiro",
+  "reset": "Nuova partita",
+  "restore": "Annulla ripristino",
+  "copy": "Copia scheda punteggi",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "frame": "Frame",
+  "rolls": "Tiri",
+  "total": "Totale progressivo",
+  "noStorage": "Questa scheda non può salvare la partita. Copia la scheda punteggi prima di ricaricare."
+}

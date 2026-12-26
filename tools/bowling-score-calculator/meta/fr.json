@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de score de bowling",
+  "description": "Calculez le score au bowling à dix quilles lancer par lancer. Consultez les bonus de strike et de spare, les totaux cumulés et le score final maximal."
+}

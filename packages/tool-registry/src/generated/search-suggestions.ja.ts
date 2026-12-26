@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "borehole-log-generator",
   },
   {
+    category: "games",
+    name: "ボウリングスコア計算機",
+    slug: "bowling-score-calculator",
+  },
+  {
     category: "math",
     name: "箱ひげ図作成ツール",
     slug: "box-plot-maker",

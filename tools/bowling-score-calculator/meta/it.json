@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore punteggio bowling",
+  "description": "Calcola il punteggio di una partita a bowling a dieci birilli, tiro dopo tiro. Visualizza bonus, totali progressivi e massimo punteggio finale possibile."
+}

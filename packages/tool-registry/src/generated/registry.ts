@@ -18309,6 +18309,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dem-elevation-profile", "csv-editor"],
   },
   {
+    slug: "bowling-score-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "bowling score calculator",
+      "ten-pin bowling",
+      "10 pin scorecard",
+      "strike",
+      "spare",
+      "maximum possible score",
+      "bowling scorer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقاط البولينج",
+        description:
+          "احسب نقاط لعبة البولينج ذات القوارير العشرة رميةً برمية. تابع مكافآت السترايك والسبير والمجموع التراكمي وأعلى نتيجة نهائية ممكنة.",
+      },
+      de: {
+        name: "Bowling-Punkterechner",
+        description:
+          "Berechne den Punktestand beim Bowling Wurf für Wurf. Sieh Strike- und Spare-Boni, Zwischenstände und das höchstmögliche Endergebnis.",
+      },
+      en: {
+        name: "Bowling Score Calculator",
+        description:
+          "Score a ten-pin bowling game one roll at a time. See strike and spare bonuses, running frame totals and your highest possible final score.",
+      },
+      es: {
+        name: "Calculadora de puntuación de bolos",
+        description:
+          "Calcula la puntuación de una partida de bolos de diez pinos lanzamiento a lanzamiento. Consulta las bonificaciones, los totales acumulados y la máxima puntuación final posible.",
+      },
+      fr: {
+        name: "Calculateur de score de bowling",
+        description:
+          "Calculez le score au bowling à dix quilles lancer par lancer. Consultez les bonus de strike et de spare, les totaux cumulés et le score final maximal.",
+      },
+      he: {
+        name: "מחשבון ניקוד באולינג",
+        description:
+          "חשבו את הניקוד בבאולינג עם עשרה פינים, זריקה אחר זריקה. צפו בבונוסים על סטרייק וספייר, בניקוד המצטבר ובתוצאה המרבית האפשרית.",
+      },
+      hi: {
+        name: "बॉलिंग स्कोर कैलकुलेटर",
+        description:
+          "टेन-पिन बॉलिंग का स्कोर हर थ्रो के बाद गिनें। स्ट्राइक और स्पेयर के बोनस, हर फ्रेम का कुल स्कोर और अधिकतम संभव अंतिम स्कोर देखें।",
+      },
+      id: {
+        name: "Kalkulator Skor Boling",
+        description:
+          "Catat skor boling 10 pin per lemparan. Lihat bonus strike dan spare, total tiap frame, serta skor akhir tertinggi yang mungkin.",
+      },
+      it: {
+        name: "Calcolatore punteggio bowling",
+        description:
+          "Calcola il punteggio di una partita a bowling a dieci birilli, tiro dopo tiro. Visualizza bonus, totali progressivi e massimo punteggio finale possibile.",
+      },
+      ja: {
+        name: "ボウリングスコア計算機",
+        description:
+          "10ピンボウリングのスコアを1投ずつ記録。ストライクやスペアの加点、フレームごとの累計、最終スコアの最高値を確認できます。",
+      },
+      ko: {
+        name: "볼링 점수 계산기",
+        description:
+          "10핀 볼링 경기를 한 투구씩 기록하세요. 스트라이크와 스페어 보너스, 프레임별 누적 점수와 가능한 최고 점수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Skor Boling",
+        description:
+          "Catat skor boling 10 pin bagi setiap balingan. Lihat bonus strike dan spare, jumlah terkumpul setiap frame dan skor akhir tertinggi yang mungkin.",
+      },
+      nl: {
+        name: "Bowling score calculator",
+        description:
+          "Bereken de score van een bowlingpartij met tien pins, worp voor worp. Bekijk strike- en sparebonussen, tussenstanden en de hoogst mogelijke eindscore.",
+      },
+      no: {
+        name: "Poengkalkulator for bowling",
+        description:
+          "Beregn poeng i en bowlingserie med ti kjegler, kast for kast. Se bonuser for strike og spare, løpende poengsummer og høyest mulig sluttresultat.",
+      },
+      pl: {
+        name: "Kalkulator punktów w bowlingu",
+        description:
+          "Obliczaj wynik gry w bowling rzut po rzucie. Sprawdzaj bonusy za strike i spare, wyniki kolejnych rund oraz najwyższy możliwy wynik końcowy.",
+      },
+      pt: {
+        name: "Calculadora de pontuação de boliche",
+        description:
+          "Calcule a pontuação de uma partida de boliche de dez pinos a cada jogada. Veja bônus de strike e spare, totais acumulados e a maior pontuação final possível.",
+      },
+      ru: {
+        name: "Калькулятор очков в боулинге",
+        description:
+          "Подсчитывайте очки в боулинге с десятью кеглями после каждого броска. Узнавайте бонусы за страйк и спэр, текущий счёт и максимально возможный результат.",
+      },
+      sv: {
+        name: "Poängräknare för bowling",
+        description:
+          "Räkna poängen i en bowlingserie med tio käglor, slag för slag. Se bonusar för strike och spärr, löpande poäng och högsta möjliga slutpoäng.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนนโบว์ลิง",
+        description:
+          "บันทึกคะแนนโบว์ลิง 10 พินทีละลูก ดูคะแนนโบนัสสไตรก์และสแปร์ คะแนนสะสมแต่ละเฟรม และคะแนนสูงสุดที่ยังทำได้",
+      },
+      tr: {
+        name: "Bowling Skor Hesaplayıcı",
+        description:
+          "On lobutlu bowling oyununda her atıştan sonra skorunuzu hesaplayın. Strike ve spare bonuslarını, toplam puanı ve ulaşılabilecek en yüksek skoru görün.",
+      },
+      vi: {
+        name: "Máy tính điểm bowling",
+        description:
+          "Ghi điểm bowling 10 pin theo từng lượt ném. Xem điểm thưởng strike, spare, tổng điểm từng khung và điểm tối đa có thể đạt.",
+      },
+      "zh-CN": {
+        name: "保龄球计分器",
+        description:
+          "逐球记录十瓶保龄球比赛，查看全中和补中奖励、每格累计得分及可能达到的最高总分。",
+      },
+      "zh-TW": {
+        name: "保齡球計分器",
+        description:
+          "逐球記錄十瓶保齡球比賽，查看全倒和補倒的加分、每格累計分數及可能達到的最高總分。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "random-team-generator",
+      "tally-counter",
+    ],
+  },
+  {
     slug: "box-plot-maker",
     category: "math",
     secondaryCategories: ["science", "diagram"],
@@ -189690,6 +189827,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["dem-elevation-profile", "csv-editor"],
+  },
+  "bowling-score-calculator": {
+    slug: "bowling-score-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "bowling score calculator",
+      "ten-pin bowling",
+      "10 pin scorecard",
+      "strike",
+      "spare",
+      "maximum possible score",
+      "bowling scorer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقاط البولينج",
+        description:
+          "احسب نقاط لعبة البولينج ذات القوارير العشرة رميةً برمية. تابع مكافآت السترايك والسبير والمجموع التراكمي وأعلى نتيجة نهائية ممكنة.",
+      },
+      de: {
+        name: "Bowling-Punkterechner",
+        description:
+          "Berechne den Punktestand beim Bowling Wurf für Wurf. Sieh Strike- und Spare-Boni, Zwischenstände und das höchstmögliche Endergebnis.",
+      },
+      en: {
+        name: "Bowling Score Calculator",
+        description:
+          "Score a ten-pin bowling game one roll at a time. See strike and spare bonuses, running frame totals and your highest possible final score.",
+      },
+      es: {
+        name: "Calculadora de puntuación de bolos",
+        description:
+          "Calcula la puntuación de una partida de bolos de diez pinos lanzamiento a lanzamiento. Consulta las bonificaciones, los totales acumulados y la máxima puntuación final posible.",
+      },
+      fr: {
+        name: "Calculateur de score de bowling",
+        description:
+          "Calculez le score au bowling à dix quilles lancer par lancer. Consultez les bonus de strike et de spare, les totaux cumulés et le score final maximal.",
+      },
+      he: {
+        name: "מחשבון ניקוד באולינג",
+        description:
+          "חשבו את הניקוד בבאולינג עם עשרה פינים, זריקה אחר זריקה. צפו בבונוסים על סטרייק וספייר, בניקוד המצטבר ובתוצאה המרבית האפשרית.",
+      },
+      hi: {
+        name: "बॉलिंग स्कोर कैलकुलेटर",
+        description:
+          "टेन-पिन बॉलिंग का स्कोर हर थ्रो के बाद गिनें। स्ट्राइक और स्पेयर के बोनस, हर फ्रेम का कुल स्कोर और अधिकतम संभव अंतिम स्कोर देखें।",
+      },
+      id: {
+        name: "Kalkulator Skor Boling",
+        description:
+          "Catat skor boling 10 pin per lemparan. Lihat bonus strike dan spare, total tiap frame, serta skor akhir tertinggi yang mungkin.",
+      },
+      it: {
+        name: "Calcolatore punteggio bowling",
+        description:
+          "Calcola il punteggio di una partita a bowling a dieci birilli, tiro dopo tiro. Visualizza bonus, totali progressivi e massimo punteggio finale possibile.",
+      },
+      ja: {
+        name: "ボウリングスコア計算機",
+        description:
+          "10ピンボウリングのスコアを1投ずつ記録。ストライクやスペアの加点、フレームごとの累計、最終スコアの最高値を確認できます。",
+      },
+      ko: {
+        name: "볼링 점수 계산기",
+        description:
+          "10핀 볼링 경기를 한 투구씩 기록하세요. 스트라이크와 스페어 보너스, 프레임별 누적 점수와 가능한 최고 점수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Skor Boling",
+        description:
+          "Catat skor boling 10 pin bagi setiap balingan. Lihat bonus strike dan spare, jumlah terkumpul setiap frame dan skor akhir tertinggi yang mungkin.",
+      },
+      nl: {
+        name: "Bowling score calculator",
+        description:
+          "Bereken de score van een bowlingpartij met tien pins, worp voor worp. Bekijk strike- en sparebonussen, tussenstanden en de hoogst mogelijke eindscore.",
+      },
+      no: {
+        name: "Poengkalkulator for bowling",
+        description:
+          "Beregn poeng i en bowlingserie med ti kjegler, kast for kast. Se bonuser for strike og spare, løpende poengsummer og høyest mulig sluttresultat.",
+      },
+      pl: {
+        name: "Kalkulator punktów w bowlingu",
+        description:
+          "Obliczaj wynik gry w bowling rzut po rzucie. Sprawdzaj bonusy za strike i spare, wyniki kolejnych rund oraz najwyższy możliwy wynik końcowy.",
+      },
+      pt: {
+        name: "Calculadora de pontuação de boliche",
+        description:
+          "Calcule a pontuação de uma partida de boliche de dez pinos a cada jogada. Veja bônus de strike e spare, totais acumulados e a maior pontuação final possível.",
+      },
+      ru: {
+        name: "Калькулятор очков в боулинге",
+        description:
+          "Подсчитывайте очки в боулинге с десятью кеглями после каждого броска. Узнавайте бонусы за страйк и спэр, текущий счёт и максимально возможный результат.",
+      },
+      sv: {
+        name: "Poängräknare för bowling",
+        description:
+          "Räkna poängen i en bowlingserie med tio käglor, slag för slag. Se bonusar för strike och spärr, löpande poäng och högsta möjliga slutpoäng.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนนโบว์ลิง",
+        description:
+          "บันทึกคะแนนโบว์ลิง 10 พินทีละลูก ดูคะแนนโบนัสสไตรก์และสแปร์ คะแนนสะสมแต่ละเฟรม และคะแนนสูงสุดที่ยังทำได้",
+      },
+      tr: {
+        name: "Bowling Skor Hesaplayıcı",
+        description:
+          "On lobutlu bowling oyununda her atıştan sonra skorunuzu hesaplayın. Strike ve spare bonuslarını, toplam puanı ve ulaşılabilecek en yüksek skoru görün.",
+      },
+      vi: {
+        name: "Máy tính điểm bowling",
+        description:
+          "Ghi điểm bowling 10 pin theo từng lượt ném. Xem điểm thưởng strike, spare, tổng điểm từng khung và điểm tối đa có thể đạt.",
+      },
+      "zh-CN": {
+        name: "保龄球计分器",
+        description:
+          "逐球记录十瓶保龄球比赛，查看全中和补中奖励、每格累计得分及可能达到的最高总分。",
+      },
+      "zh-TW": {
+        name: "保齡球計分器",
+        description:
+          "逐球記錄十瓶保齡球比賽，查看全倒和補倒的加分、每格累計分數及可能達到的最高總分。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "random-team-generator",
+      "tally-counter",
+    ],
   },
   "box-plot-maker": {
     slug: "box-plot-maker",

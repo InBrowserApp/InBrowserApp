@@ -1,0 +1,22 @@
+{
+  "score": "Bestätigte Punkte",
+  "maximum": "Höchstmögliches Ergebnis",
+  "final": "Endergebnis",
+  "current": "Frame {frame} · Wurf {ball}",
+  "pins": "Umgeworfene Pins",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Fehlwurf",
+  "pending": "Wartet auf Bonuswürfe",
+  "complete": "Spiel beendet",
+  "undo": "Wurf rückgängig",
+  "reset": "Neues Spiel",
+  "restore": "Zurücksetzen rückgängig",
+  "copy": "Spielbogen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "frame": "Frame",
+  "rolls": "Würfe",
+  "total": "Zwischenstand",
+  "noStorage": "Dieser Tab kann das Spiel nicht speichern. Kopiere den Spielbogen vor dem Neuladen."
+}

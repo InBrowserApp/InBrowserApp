@@ -12514,6 +12514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bowling-score-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "de",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "en",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "es",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "he",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "id",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "it",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "no",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "th",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bowling-score-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "box-plot-maker",
     language: "ar",
   },

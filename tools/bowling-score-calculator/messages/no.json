@@ -1,0 +1,22 @@
+{
+  "score": "Bekreftet poengsum",
+  "maximum": "Høyest mulig poengsum",
+  "final": "Sluttresultat",
+  "current": "Rute {frame} · Kast {ball}",
+  "pins": "Kjegler slått ned",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Bom",
+  "pending": "Venter på bonuskast",
+  "complete": "Serien er ferdig",
+  "undo": "Angre kast",
+  "reset": "Ny serie",
+  "restore": "Angre nullstilling",
+  "copy": "Kopier poengtavle",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "frame": "Rute",
+  "rolls": "Kast",
+  "total": "Løpende sum",
+  "noStorage": "Denne fanen kan ikke lagre serien. Kopier poengtavlen før du laster inn på nytt."
+}

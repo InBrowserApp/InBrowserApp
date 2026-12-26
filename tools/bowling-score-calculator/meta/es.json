@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de puntuación de bolos",
+  "description": "Calcula la puntuación de una partida de bolos de diez pinos lanzamiento a lanzamiento. Consulta las bonificaciones, los totales acumulados y la máxima puntuación final posible."
+}

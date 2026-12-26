@@ -1,0 +1,22 @@
+{
+  "score": "Skor pasti",
+  "maximum": "Skor tertinggi yang mungkin",
+  "final": "Skor akhir",
+  "current": "Frame {frame} · Lemparan {ball}",
+  "pins": "Pin yang dijatuhkan",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Meleset",
+  "pending": "Menunggu lemparan bonus",
+  "complete": "Permainan selesai",
+  "undo": "Urungkan lemparan",
+  "reset": "Permainan baru",
+  "restore": "Urungkan reset",
+  "copy": "Salin kartu skor",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "frame": "Frame",
+  "rolls": "Lemparan",
+  "total": "Total berjalan",
+  "noStorage": "Tab ini tidak dapat menyimpan permainan. Salin kartu skor sebelum memuat ulang."
+}
