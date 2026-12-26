@@ -7,12 +7,13 @@ export function calculate(input: Record<Field, string>, lang: string) {
   const errors = new Set<Field>()
   function read(field: Field, max = 1_000_000) {
     const raw = input[field]
+      .replace(/\p{Bidi_Control}/gu, "")
       .trim()
       .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
     if (!raw) return null
     const isRate = field === "target"
     const parsed = parseDecimalText(
-      isRate ? raw.replace(/[%٪]$/, "") : raw,
+      isRate ? raw.replace(/^[%٪]|[%٪]$/, "") : raw,
       lang,
       { allowGrouping: false }
     )

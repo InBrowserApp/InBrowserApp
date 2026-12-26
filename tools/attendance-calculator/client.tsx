@@ -19,13 +19,14 @@ export default function AttendanceCalculator({
   const [values, setValues] = useState(example)
   const { result, errors } = calculate(values, lang)
   const { next, end } = result ?? {}
+  const shortfall = end && end.minimum > end.remaining
   const number = new Intl.NumberFormat(lang).format
   function percent(ratio: number) {
     // A rounded value just below the cutoff should not appear to meet it.
     const close =
       result &&
       ratio < result.rate / 10000 &&
-      Math.round(ratio * 10000) === result.rate
+      ratio >= (result.rate - 0.5) / 10000
     return ratio.toLocaleString(lang, {
       style: "percent",
       maximumFractionDigits: close ? 9 : 2,
@@ -91,7 +92,7 @@ export default function AttendanceCalculator({
         {!result && !errors.size && (
           <p className="text-sm text-muted-foreground">{m.empty}</p>
         )}
-        {result && (!end || end.minimum <= end.remaining) && (
+        {result && !shortfall && (
           <div className="grid gap-1 border-t pt-4">
             {next ? (
               <>
@@ -107,7 +108,7 @@ export default function AttendanceCalculator({
         )}
         {end && (
           <div className="grid gap-1 border-t pt-4">
-            {end.minimum > end.remaining ? (
+            {shortfall ? (
               <p>{m.shortfall}</p>
             ) : (
               end.remaining > 0 && (

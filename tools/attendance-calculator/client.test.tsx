@@ -23,6 +23,13 @@ test("distinguishes consecutive attendance from the end-of-course requirement", 
   expect(check({ attended: "25", target: "100" })?.next?.count).toBe(0)
 })
 test("accepts localized percentages and preserves exact thresholds", () => {
+  for (const lang of ["tr", "ar", "de"]) {
+    const target = (0.72).toLocaleString(lang, { style: "percent" })
+    expect(check({ target }, lang)?.next).toEqual({
+      label: "allowed",
+      count: 0,
+    })
+  }
   expect(check({ target: "７２％" })?.next?.count).toBe(0)
   expect(check({ target: "72,01" }, "de")?.next?.count).toBe(1)
   expect(
@@ -72,5 +79,19 @@ test("does not display a rounded passing percentage just below the cutoff", () =
   change(m.total, "100000")
   change(m.attended, "74999")
   screen.getByText("74.999%")
+  screen.getByText(m.needed)
+})
+test("keeps exact half-step percentages below the threshold for both projections", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.total, "799")
+  change(m.attended, "480")
+  change(m.target, "60.13")
+  change(m.remaining, "1")
+  screen.getByText(m.shortfall)
+  screen.getByText("60.125%")
+  change(m.remaining, "")
+  change(m.total, "800")
+  change(m.attended, "481")
+  screen.getByText("60.125%")
   screen.getByText(m.needed)
 })
