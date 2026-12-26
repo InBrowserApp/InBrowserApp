@@ -19875,6 +19875,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "caffeine-half-life-calculator",
+    category: "math",
+    icon: "coffee",
+    tags: [
+      "caffeine half life",
+      "caffeine calculator",
+      "coffee",
+      "tea",
+      "energy drinks",
+      "caffeine intake",
+      "sleep",
+      "bedtime",
+      "caffeine remaining",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عمر النصف للكافيين",
+        description:
+          "قدّر كمية الكافيين المتبقية عند النوم. أضف المشروبات واضبط كمياتها وأوقاتها لمعرفة مساهمة كل مشروب.",
+      },
+      de: {
+        name: "Koffein-Halbwertszeit-Rechner",
+        description:
+          "Schätze, wie viel Koffein zur Schlafenszeit übrig ist. Füge Kaffee, Tee oder Energydrinks hinzu und passe Mengen und Zeiten an.",
+      },
+      en: {
+        name: "Caffeine Half-Life Calculator",
+        description:
+          "Estimate how much caffeine remains at bedtime. Add coffee, tea or energy drinks, adjust the amounts and times, and see how much each drink contributes.",
+      },
+      es: {
+        name: "Calculadora de vida media de la cafeína",
+        description:
+          "Estima cuánta cafeína queda a la hora de dormir. Añade café, té o bebidas energéticas y ajusta cantidades y horarios.",
+      },
+      fr: {
+        name: "Calculateur de demi-vie de la caféine",
+        description:
+          "Estimez la caféine restante au coucher. Ajoutez café, thé ou boissons énergisantes et ajustez les quantités et les heures.",
+      },
+      he: {
+        name: "מחשבון זמן מחצית חיים של קפאין",
+        description:
+          "העריכו כמה קפאין נשאר בזמן השינה. הוסיפו משקאות, התאימו כמויות ושעות ובדקו את התרומה של כל משקה.",
+      },
+      hi: {
+        name: "कैफीन अर्ध-आयु कैलकुलेटर",
+        description:
+          "सोने के समय बची कैफीन का अनुमान लगाएँ। पेय, मात्रा और समय जोड़कर हर पेय का योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Paruh Kafein",
+        description:
+          "Perkirakan sisa kafein saat tidur. Tambahkan minuman, sesuaikan jumlah dan waktunya, lalu lihat kontribusi setiap minuman.",
+      },
+      it: {
+        name: "Calcolatore dell’emivita della caffeina",
+        description:
+          "Stima quanta caffeina rimane all’ora di andare a letto. Aggiungi caffè, tè o bevande energetiche e modifica quantità e orari.",
+      },
+      ja: {
+        name: "カフェイン半減期計算ツール",
+        description:
+          "就寝時に残るカフェイン量を推定します。コーヒーやお茶、エナジードリンクを追加し、量と時間を調整して飲み物ごとの寄与を確認できます。",
+      },
+      ko: {
+        name: "카페인 반감기 계산기",
+        description:
+          "취침 시 남아 있는 카페인 양을 추정합니다. 커피, 차 또는 에너지 음료의 양과 시간을 조정해 음료별 잔량을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Separuh Hayat Kafein",
+        description:
+          "Anggarkan baki kafein pada waktu tidur. Tambahkan minuman, laraskan jumlah dan masa, lalu lihat sumbangan setiap minuman.",
+      },
+      nl: {
+        name: "Cafeïne-halfwaardetijdcalculator",
+        description:
+          "Schat hoeveel cafeïne bij bedtijd overblijft. Voeg koffie, thee of energiedrank toe en pas hoeveelheden en tijden aan.",
+      },
+      no: {
+        name: "Koffeins halveringstid-kalkulator",
+        description:
+          "Beregn omtrent hvor mye koffein som er igjen ved leggetid. Legg til kaffe, te eller energidrikk og juster mengder og tidspunkter.",
+      },
+      pl: {
+        name: "Kalkulator okresu półtrwania kofeiny",
+        description:
+          "Oszacuj ilość kofeiny pozostałą przed snem. Dodaj kawę, herbatę lub napoje energetyczne, dostosuj ilości i godziny oraz sprawdź udział każdego napoju.",
+      },
+      pt: {
+        name: "Calculadora de meia-vida da cafeína",
+        description:
+          "Estime quanta cafeína resta na hora de dormir. Adicione café, chá ou energéticos e ajuste as quantidades e os horários.",
+      },
+      ru: {
+        name: "Калькулятор периода полувыведения кофеина",
+        description:
+          "Оцените, сколько кофеина останется ко времени сна. Добавьте кофе, чай или энергетики, измените количество и время и посмотрите вклад каждого напитка.",
+      },
+      sv: {
+        name: "Kalkylator för koffeinets halveringstid",
+        description:
+          "Uppskatta hur mycket koffein som finns kvar vid läggdags. Lägg till kaffe, te eller energidryck och justera mängder och tider.",
+      },
+      th: {
+        name: "เครื่องคำนวณครึ่งชีวิตของคาเฟอีน",
+        description:
+          "ประมาณคาเฟอีนที่เหลือเมื่อถึงเวลานอน เพิ่มเครื่องดื่ม ปรับปริมาณและเวลา แล้วดูส่วนที่เหลือจากแต่ละแก้ว",
+      },
+      tr: {
+        name: "Kafein Yarı Ömrü Hesaplayıcı",
+        description:
+          "Yatma saatinde kalan kafein miktarını tahmin edin. Kahve, çay veya enerji içeceği ekleyip miktarları ve saatleri ayarlayın; her içeceğin katkısını görün.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian bán thải caffeine",
+        description:
+          "Ước tính lượng caffeine còn lại khi đi ngủ. Thêm đồ uống, chỉnh lượng và thời gian để xem đóng góp của từng loại.",
+      },
+      "zh-CN": {
+        name: "咖啡因半衰期计算器",
+        description:
+          "估算睡前体内剩余的咖啡因。添加咖啡、茶或能量饮料，调整摄入量和时间，查看每杯的贡献。",
+      },
+      "zh-TW": {
+        name: "咖啡因半衰期計算機",
+        description:
+          "估算睡前體內剩餘的咖啡因。加入咖啡、茶或能量飲料，調整攝取量與時間，查看每杯的貢獻。",
+      },
+    },
+  },
+  {
     slug: "cagr-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",

@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "מחשבון זמן מחצית חיים של קפאין",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שיעור צמיחה שנתי מורכב",
     slug: "cagr-calculator",

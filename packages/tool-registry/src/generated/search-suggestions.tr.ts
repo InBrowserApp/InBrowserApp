@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Kafein Yarı Ömrü Hesaplayıcı",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Bileşik Yıllık Büyüme Oranı Hesaplayıcı",
     slug: "cagr-calculator",

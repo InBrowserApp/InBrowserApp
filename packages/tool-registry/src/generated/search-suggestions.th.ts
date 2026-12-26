@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณครึ่งชีวิตของคาเฟอีน",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณ CAGR",
     slug: "cagr-calculator",

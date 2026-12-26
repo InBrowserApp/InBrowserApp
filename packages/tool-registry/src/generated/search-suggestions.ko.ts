@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "카페인 반감기 계산기",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "CAGR 계산기",
     slug: "cagr-calculator",

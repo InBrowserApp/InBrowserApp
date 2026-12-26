@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Kalkulator Separuh Hayat Kafein",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator CAGR",
     slug: "cagr-calculator",

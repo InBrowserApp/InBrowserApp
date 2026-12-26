@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "咖啡因半衰期計算機",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "年複合成長率計算機",
     slug: "cagr-calculator",

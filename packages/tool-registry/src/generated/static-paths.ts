@@ -13986,6 +13986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "caffeine-half-life-calculator",
+    language: "ar",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "de",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "en",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "es",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "fr",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "he",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "hi",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "id",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "it",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ja",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ko",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ms",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "nl",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "no",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "pl",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "pt",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ru",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "sv",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "th",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "tr",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "vi",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cagr-calculator",
     language: "ar",
   },
