@@ -125530,6 +125530,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pto-accrual-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "PTO accrual calculator",
+      "PTO balance",
+      "paid time off",
+      "annual leave",
+      "vacation hours",
+      "vacation days",
+      "pay period",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تراكم الإجازة المدفوعة",
+        description:
+          "قدّر رصيد إجازتك المدفوعة في تاريخ مستقبلي، وعدد ساعات الإجازة وأيام العمل المكافئة، وما إذا كان الرصيد يكفي لإجازة تخطط لها.",
+      },
+      de: {
+        name: "Urlaubsstunden-Rechner",
+        description:
+          "Berechne dein voraussichtliches Guthaben an bezahltem Urlaub zu einem künftigen Datum. Sieh, wie viele Stunden und Arbeitstage verfügbar sind und ob sie für eine geplante Reise reichen.",
+      },
+      en: {
+        name: "PTO Accrual Calculator",
+        description:
+          "Estimate your paid time off balance on a future date. See vacation hours earned, equivalent workdays and whether you have enough PTO for a planned trip.",
+      },
+      es: {
+        name: "Calculadora de acumulación de vacaciones",
+        description:
+          "Calcula tu saldo estimado de vacaciones pagadas en una fecha futura. Consulta las horas acumuladas, su equivalente en días laborables y si cubren un viaje previsto.",
+      },
+      fr: {
+        name: "Calculateur de cumul des congés payés",
+        description:
+          "Estimez votre solde de congés payés à une date future. Consultez les heures acquises, leur équivalent en jours travaillés et vérifiez si elles couvrent votre voyage.",
+      },
+      he: {
+        name: "מחשבון צבירת חופשה בתשלום",
+        description:
+          "הערכת יתרת החופשה בתשלום בתאריך עתידי, שעות החופשה שנצברו, ימי העבודה השקולים והאם היתרה מספיקה לחופשה מתוכננת.",
+      },
+      hi: {
+        name: "सवेतन अवकाश संचय कैलकुलेटर",
+        description:
+          "किसी भविष्य की तारीख पर सवेतन अवकाश की शेष राशि, अर्जित घंटे और उनके बराबर कार्यदिवस का अनुमान लगाएं और देखें कि नियोजित अवकाश के लिए घंटे पर्याप्त हैं या नहीं।",
+      },
+      id: {
+        name: "Kalkulator Akumulasi Cuti Berbayar",
+        description:
+          "Perkirakan saldo cuti berbayar pada tanggal mendatang, jam yang terkumpul, jumlah hari kerja setara, dan kecukupannya untuk rencana cuti.",
+      },
+      it: {
+        name: "Calcolatore maturazione ferie",
+        description:
+          "Stima il saldo delle ferie retribuite a una data futura. Visualizza le ore maturate, i giorni lavorativi equivalenti e verifica se bastano per un viaggio.",
+      },
+      ja: {
+        name: "有給休暇の累積計算機",
+        description:
+          "将来の有給休暇残高を推定します。累積時間、勤務日換算、予定した休暇に足りるかを確認できます。",
+      },
+      ko: {
+        name: "유급 휴가 적립 계산기",
+        description:
+          "미래 날짜의 유급 휴가 잔액을 예상하고, 적립 시간과 근무일 환산 및 계획한 휴가에 충분한지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengumpulan Cuti Berbayar",
+        description:
+          "Anggarkan baki cuti berbayar pada tarikh akan datang, jam terkumpul, hari bekerja yang setara dan kecukupan untuk cuti yang dirancang.",
+      },
+      nl: {
+        name: "Vakantie-uren opbouwen berekenen",
+        description:
+          "Schat je saldo aan betaalde vakantie-uren op een toekomstige datum. Bekijk de opgebouwde uren, het aantal werkdagen en of je genoeg hebt voor een geplande reis.",
+      },
+      no: {
+        name: "Beregn opptjening av ferie",
+        description:
+          "Beregn forventet saldo for betalt ferie på en fremtidig dato. Se opptjente timer, tilsvarende arbeidsdager og om du har nok til en planlagt reise.",
+      },
+      pl: {
+        name: "Kalkulator naliczania płatnego urlopu",
+        description:
+          "Oszacuj saldo płatnego urlopu w przyszłym dniu, naliczone godziny, ich odpowiednik w dniach pracy oraz to, czy wystarczą na planowany urlop.",
+      },
+      pt: {
+        name: "Calculadora de acumulação de férias",
+        description:
+          "Estime o saldo de férias remuneradas numa data futura. Veja as horas acumuladas, o equivalente em dias de trabalho e se chegam para uma viagem planeada.",
+      },
+      ru: {
+        name: "Калькулятор накопления оплачиваемого отпуска",
+        description:
+          "Оцените остаток оплачиваемого отпуска на будущую дату, накопленные часы, их эквивалент в рабочих днях и достаточно ли их для запланированного отпуска.",
+      },
+      sv: {
+        name: "Beräkna intjänad semester",
+        description:
+          "Uppskatta ditt saldo av betald semester vid ett framtida datum. Se intjänade timmar, motsvarande arbetsdagar och om de räcker till en planerad resa.",
+      },
+      th: {
+        name: "เครื่องคำนวณการสะสมวันลาได้รับค่าจ้าง",
+        description:
+          "ประมาณยอดเวลาลาได้รับค่าจ้างในอนาคต ดูชั่วโมงที่สะสม จำนวนวันทำงานที่เทียบเท่า และเวลาที่เพียงพอสำหรับแผนลา",
+      },
+      tr: {
+        name: "Ücretli İzin Birikim Hesaplayıcı",
+        description:
+          "Gelecekteki bir tarihte ücretli izin bakiyenizi, biriken saatleri ve iş günü karşılığını tahmin edin; planladığınız izne yetip yetmediğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính tích lũy phép có lương",
+        description:
+          "Ước tính số giờ phép có lương còn lại vào một ngày trong tương lai, số ngày làm việc tương đương và khả năng đáp ứng kế hoạch nghỉ.",
+      },
+      "zh-CN": {
+        name: "带薪休假余额计算器",
+        description:
+          "估算未来某一天的带薪休假余额，查看累计小时数、折合工作日以及是否足够用于计划中的休假。",
+      },
+      "zh-TW": {
+        name: "有薪休假餘額計算器",
+        description:
+          "估算未來某一天的帶薪休假餘額，查看累積時數、換算工作日，以及是否足夠用於計畫中的休假。",
+      },
+    },
+  },
+  {
     slug: "px-rem-em-converter",
     category: "web",
     icon: "ruler",

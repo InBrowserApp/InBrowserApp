@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Калькулятор накопления оплачиваемого отпуска",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Конвертер PX, REM и EM",
     slug: "px-rem-em-converter",

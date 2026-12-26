@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Beräkna intjänad semester",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Omvandlare för px, rem och em",
     slug: "px-rem-em-converter",

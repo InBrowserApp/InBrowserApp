@@ -1216,6 +1216,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "psd-viewer": () => import("@tool/psd-viewer/page"),
   "pst-to-mbox-converter": () => import("@tool/pst-to-mbox-converter/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
+  "pto-accrual-calculator": () => import("@tool/pto-accrual-calculator/page"),
   "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),
   "qif-to-csv-converter": () => import("@tool/qif-to-csv-converter/page"),
   "qr-code-generator": () => import("@tool/qr-code-generator/page"),

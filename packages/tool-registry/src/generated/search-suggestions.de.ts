@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Urlaubsstunden-Rechner",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Umrechner für PX, REM und EM",
     slug: "px-rem-em-converter",

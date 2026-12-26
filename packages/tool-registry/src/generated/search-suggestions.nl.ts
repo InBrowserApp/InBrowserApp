@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Vakantie-uren opbouwen berekenen",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Converter voor PX, REM en EM",
     slug: "px-rem-em-converter",

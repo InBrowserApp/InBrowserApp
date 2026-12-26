@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "เครื่องคำนวณการสะสมวันลาได้รับค่าจ้าง",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "ตัวแปลงหน่วย PX, REM และ EM",
     slug: "px-rem-em-converter",

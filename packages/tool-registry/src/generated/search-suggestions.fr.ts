@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Calculateur de cumul des congés payés",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Convertisseur px, rem et em",
     slug: "px-rem-em-converter",

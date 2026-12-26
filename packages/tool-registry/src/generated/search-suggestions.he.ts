@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "מחשבון צבירת חופשה בתשלום",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "ממיר יחידות ⁦PX⁩, ⁦REM⁩ ו־⁦EM⁩",
     slug: "px-rem-em-converter",

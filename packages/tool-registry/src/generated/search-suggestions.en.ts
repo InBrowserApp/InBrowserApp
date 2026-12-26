@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "PTO Accrual Calculator",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "PX, REM and EM Converter",
     slug: "px-rem-em-converter",

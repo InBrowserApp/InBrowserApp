@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "सवेतन अवकाश संचय कैलकुलेटर",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "px, rem और em कन्वर्टर",
     slug: "px-rem-em-converter",

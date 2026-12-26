@@ -4828,6 +4828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "حاسبة تراكم الإجازة المدفوعة",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "محوّل وحدات PX وREM وEM",
     slug: "px-rem-em-converter",
