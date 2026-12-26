@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "1~12자를 사용하세요. a, i, l, o는 제외됩니다.",
   "invalidPoint": "위도는 −90~90, 경도는 −180~180으로 입력하고 쉼표 또는 세미콜론으로 구분하세요.",
-  "invalidCode": "Geohash 문자 집합의 숫자 또는 문자 1~12자를 입력하세요.",
+  "invalidCode": "유효하지 않은 Geohash입니다.",
   "center": "셀 중심",
   "southwest": "남서쪽 모서리",
   "northeast": "북동쪽 모서리",

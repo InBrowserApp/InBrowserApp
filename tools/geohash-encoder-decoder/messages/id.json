@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Gunakan 1–12 karakter. Huruf a, i, l, dan o tidak digunakan.",
   "invalidPoint": "Masukkan lintang dari −90 hingga 90 dan bujur dari −180 hingga 180, dipisahkan koma atau titik koma.",
-  "invalidCode": "Masukkan 1–12 angka atau huruf dari alfabet Geohash.",
+  "invalidCode": "Geohash tidak valid.",
   "center": "Pusat sel",
   "southwest": "Sudut barat daya",
   "northeast": "Sudut timur laut",

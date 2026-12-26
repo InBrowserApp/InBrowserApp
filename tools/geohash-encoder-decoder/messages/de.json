@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "1–12 Zeichen verwenden. Die Buchstaben a, i, l und o sind ausgeschlossen.",
   "invalidPoint": "Breitengrad von −90 bis 90 und Längengrad von −180 bis 180 eingeben, durch Komma oder Semikolon getrennt.",
-  "invalidCode": "1–12 Ziffern oder Buchstaben aus dem Geohash-Alphabet eingeben.",
+  "invalidCode": "Ungültiger Geohash.",
   "center": "Zellmittelpunkt",
   "southwest": "Südwestecke",
   "northeast": "Nordostecke",

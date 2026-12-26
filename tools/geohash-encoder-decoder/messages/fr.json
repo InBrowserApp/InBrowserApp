@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Utilisez 1 à 12 caractères. Les lettres a, i, l et o sont exclues.",
   "invalidPoint": "Saisissez une latitude de −90 à 90 et une longitude de −180 à 180, séparées par une virgule ou un point-virgule.",
-  "invalidCode": "Saisissez 1 à 12 chiffres ou lettres de l’alphabet Geohash.",
+  "invalidCode": "Geohash invalide.",
   "center": "Centre de la cellule",
   "southwest": "Coin sud-ouest",
   "northeast": "Coin nord-est",

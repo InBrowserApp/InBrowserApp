@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Gebruik 1–12 tekens. De letters a, i, l en o zijn uitgesloten.",
   "invalidPoint": "Voer een breedtegraad van −90 tot 90 en een lengtegraad van −180 tot 180 in, gescheiden door een komma of puntkomma.",
-  "invalidCode": "Voer 1–12 cijfers of letters uit het Geohash-alfabet in.",
+  "invalidCode": "Ongeldige Geohash.",
   "center": "Middelpunt van de cel",
   "southwest": "Zuidwesthoek",
   "northeast": "Noordoosthoek",

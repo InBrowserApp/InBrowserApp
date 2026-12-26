@@ -64,17 +64,16 @@ export default function GeohashConverter({
             aria-invalid={!!error}
             aria-describedby={id + "help"}
           />
-          <p
-            className={
-              error
-                ? "text-sm text-destructive"
-                : "text-sm text-muted-foreground"
-            }
-            aria-live="polite"
+          <div
+            className="grid gap-1 text-sm"
             id={id + "help"}
+            aria-live="polite"
           >
-            {error ?? (encode ? m.hint : m.alphabet)}
-          </p>
+            {error && <p className="text-destructive">{error}</p>}
+            <p className="text-muted-foreground">
+              {encode ? m.hint : m.alphabet}
+            </p>
+          </div>
         </div>
         {encode && (
           <div className="grid gap-1.5">
@@ -96,10 +95,7 @@ export default function GeohashConverter({
         <Button
           className={action + " justify-self-start"}
           variant="outline"
-          onClick={() => {
-            update(value ? "" : example[mode])
-            if (!value && encode) setLength(5)
-          }}
+          onClick={() => update(value ? "" : example[mode])}
         >
           {value ? m.clear : m.example}
         </Button>

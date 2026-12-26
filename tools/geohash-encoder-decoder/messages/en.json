@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Use 1–12 characters. The letters a, i, l and o are excluded.",
   "invalidPoint": "Enter latitude from −90 to 90 and longitude from −180 to 180, separated by a comma or semicolon.",
-  "invalidCode": "Enter 1–12 digits or letters from the Geohash alphabet.",
+  "invalidCode": "Invalid Geohash.",
   "center": "Cell center",
   "southwest": "Southwest corner",
   "northeast": "Northeast corner",

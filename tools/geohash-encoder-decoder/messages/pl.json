@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Od 1 do 12 znaków. Litery a, i, l oraz o są wykluczone.",
   "invalidPoint": "Wpisz szerokość od −90 do 90 i długość od −180 do 180, oddzielone przecinkiem lub średnikiem.",
-  "invalidCode": "Wpisz od 1 do 12 cyfr lub liter z alfabetu geohash.",
+  "invalidCode": "Nieprawidłowy geohash.",
   "center": "Środek komórki",
   "southwest": "Południowo-zachodni narożnik",
   "northeast": "Północno-wschodni narożnik",

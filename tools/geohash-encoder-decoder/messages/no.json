@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Bruk 1–12 tegn. Bokstavene a, i, l og o er utelatt.",
   "invalidPoint": "Skriv inn breddegrad fra −90 til 90 og lengdegrad fra −180 til 180, atskilt med komma eller semikolon.",
-  "invalidCode": "Skriv inn 1–12 sifre eller bokstaver fra Geohash-alfabetet.",
+  "invalidCode": "Ugyldig Geohash.",
   "center": "Cellens sentrum",
   "southwest": "Sørvestre hjørne",
   "northeast": "Nordøstre hjørne",

@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "1–12 karakter kullanın. a, i, l ve o harfleri kullanılmaz.",
   "invalidPoint": "−90 ile 90 arasında enlem ve −180 ile 180 arasında boylam girin; bunları virgül veya noktalı virgülle ayırın.",
-  "invalidCode": "Geohash alfabesinden 1–12 rakam veya harf girin.",
+  "invalidCode": "Geçersiz Geohash.",
   "center": "Hücre merkezi",
   "southwest": "Güneybatı köşesi",
   "northeast": "Kuzeydoğu köşesi",

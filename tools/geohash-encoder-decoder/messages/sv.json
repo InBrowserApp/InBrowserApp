@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "Använd 1–12 tecken. Bokstäverna a, i, l och o ingår inte.",
   "invalidPoint": "Ange latitud från −90 till 90 och longitud från −180 till 180, åtskilda med komma eller semikolon.",
-  "invalidCode": "Ange 1–12 siffror eller bokstäver ur Geohash-alfabetet.",
+  "invalidCode": "Ogiltig Geohash.",
   "center": "Cellens mittpunkt",
   "southwest": "Sydvästra hörnet",
   "northeast": "Nordöstra hörnet",

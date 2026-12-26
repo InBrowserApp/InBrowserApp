@@ -7,7 +7,7 @@
   "code": "Geohash",
   "alphabet": "使用 1–12 個字元，不包含字母 a、i、l 和 o。",
   "invalidPoint": "請輸入緯度（−90 至 90）和經度（−180 至 180），以逗號或分號分隔。",
-  "invalidCode": "請輸入 Geohash 字元表中的 1–12 個數字或字母。",
+  "invalidCode": "Geohash 無效。",
   "center": "網格中心",
   "southwest": "西南角",
   "northeast": "東北角",
