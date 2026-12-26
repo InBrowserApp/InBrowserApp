@@ -248,9 +248,11 @@ Workflows live in `.github/workflows/`:
   `html-check` (internal links in built HTML), Lighthouse, and version previews.
   Runs on PRs and through `workflow_call` from the main-branch release workflow.
 - `pr-title.yml` — enforces Conventional Commits on PR titles.
-- `release-please.yml` — on push to `main`, maintains release PRs with the
-  existing `RELEASE_PLEASE_TOKEN`, creates draft releases, calls CI, uploads
-  release assets/provenance, publishes, and explicitly calls production deploy.
+- `release-please.yml` — on push to `main`, maintains release PRs using a short-lived
+  GitHub App token. The `release-please` environment supplies the
+  `RELEASE_APP_CLIENT_ID` variable for OIDC. The workflow creates draft releases,
+  calls CI, uploads release assets and provenance, publishes, and calls production
+  deploy.
 - `deploy.yml` — deploys a published stable release with `wrangler deploy`.
   Supports both `workflow_call` and manual `workflow_dispatch(release_tag)` for
   deployment retries and rollback, without rebuilding the application.
