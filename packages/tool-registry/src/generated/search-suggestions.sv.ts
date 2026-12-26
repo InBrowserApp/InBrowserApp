@@ -4384,6 +4384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Räkna färgsidor i PDF",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "Extrahera PDF-kommentarer",
     slug: "pdf-comment-extractor",
   },

@@ -4384,6 +4384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 컬러 페이지 카운터",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "PDF 주석 추출기",
     slug: "pdf-comment-extractor",
   },

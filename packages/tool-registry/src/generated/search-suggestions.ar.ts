@@ -4384,6 +4384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "عداد صفحات PDF الملونة",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "استخراج تعليقات PDF",
     slug: "pdf-comment-extractor",
   },

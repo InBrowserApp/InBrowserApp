@@ -883,6 +883,7 @@
     "@tool/pdf-bleed-checker": "workspace:*",
     "@tool/pdf-booklet-pages-per-sheet": "workspace:*",
     "@tool/pdf-bookmark-editor": "workspace:*",
+    "@tool/pdf-color-page-counter": "workspace:*",
     "@tool/pdf-comment-extractor": "workspace:*",
     "@tool/pdf-compatible-ai-viewer": "workspace:*",
     "@tool/pdf-compressor": "workspace:*",

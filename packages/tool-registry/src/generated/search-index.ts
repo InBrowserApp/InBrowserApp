@@ -113939,6 +113939,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-color-page-counter",
+    category: "pdf",
+    icon: "palette",
+    tags: [
+      "PDF color pages",
+      "colour page counter",
+      "black and white",
+      "monochrome",
+      "page ranges",
+      "color printing",
+      "grayscale",
+    ],
+    locales: {
+      ar: {
+        name: "عداد صفحات PDF الملونة",
+        description:
+          "احسب الصفحات الملونة والأبيض والأسود في PDF، وراجع الصور المصغرة وصحح النتائج وانسخ نطاقات الطباعة.",
+      },
+      de: {
+        name: "PDF-Farbseiten zählen",
+        description:
+          "Zähle Farb- und Schwarzweißseiten in einem PDF. Prüfe Vorschaubilder, korrigiere Ergebnisse und kopiere getrennte Druckbereiche direkt im Browser.",
+      },
+      en: {
+        name: "PDF Color Page Counter",
+        description:
+          "Count color and black-and-white pages in a PDF. Review thumbnails, correct the results and copy separate page ranges for printing, all in your browser.",
+      },
+      es: {
+        name: "Contador de páginas a color de PDF",
+        description:
+          "Cuenta páginas en color y en blanco y negro de un PDF. Revisa miniaturas, corrige resultados y copia intervalos separados para imprimir desde el navegador.",
+      },
+      fr: {
+        name: "Compteur de pages couleur PDF",
+        description:
+          "Comptez les pages couleur et noir et blanc d’un PDF. Vérifiez les miniatures, corrigez les résultats et copiez les plages d’impression séparées dans le navigateur.",
+      },
+      he: {
+        name: "מונה דפי PDF צבעוניים",
+        description:
+          "ספרו דפים צבעוניים ושחור־לבן ב־PDF, בדקו תמונות ממוזערות, תקנו תוצאות והעתיקו טווחי הדפסה.",
+      },
+      hi: {
+        name: "PDF रंगीन पृष्ठ काउंटर",
+        description:
+          "PDF में रंगीन और श्वेत-श्याम पृष्ठ गिनें। थंबनेल जाँचें, परिणाम सुधारें और प्रिंट के लिए अलग पृष्ठ रेंज कॉपी करें।",
+      },
+      id: {
+        name: "Penghitung Halaman Berwarna PDF",
+        description:
+          "Hitung halaman berwarna dan hitam putih dalam PDF. Tinjau gambar mini, perbaiki hasil, dan salin rentang cetak terpisah.",
+      },
+      it: {
+        name: "Contatore pagine PDF a colori",
+        description:
+          "Conta le pagine a colori e in bianco e nero di un PDF. Controlla le miniature, correggi i risultati e copia intervalli separati per la stampa nel browser.",
+      },
+      ja: {
+        name: "PDF カラーページカウンター",
+        description:
+          "PDFのカラーと白黒のページ数を数えます。ブラウザーでサムネイルを確認し、結果を修正して、印刷用のページ範囲をそれぞれコピーできます。",
+      },
+      ko: {
+        name: "PDF 컬러 페이지 카운터",
+        description:
+          "PDF의 컬러 및 흑백 페이지 수를 셉니다. 브라우저에서 축소판을 확인하고 결과를 수정한 뒤 인쇄용 페이지 범위를 각각 복사하세요.",
+      },
+      ms: {
+        name: "Pengira Halaman PDF Berwarna",
+        description:
+          "Kira halaman berwarna dan hitam putih dalam PDF. Semak imej kecil, betulkan hasil dan salin julat cetakan berasingan.",
+      },
+      nl: {
+        name: "PDF-kleurenpagina’s tellen",
+        description:
+          "Tel kleurenpagina’s en zwart-witpagina’s in een PDF. Bekijk miniaturen, corrigeer resultaten en kopieer afzonderlijke afdrukbereiken in je browser.",
+      },
+      no: {
+        name: "Tell fargesider i PDF",
+        description:
+          "Tell farge- og svart-hvitt-sider i en PDF. Kontroller miniatyrer, korriger resultatene og kopier separate sideområder for utskrift i nettleseren.",
+      },
+      pl: {
+        name: "Licznik kolorowych stron PDF",
+        description:
+          "Policz kolorowe i czarno-białe strony PDF. Sprawdź miniatury, popraw wyniki i skopiuj osobne zakresy stron do druku w przeglądarce.",
+      },
+      pt: {
+        name: "Contador de páginas coloridas em PDF",
+        description:
+          "Conte páginas coloridas e em preto e branco de um PDF. Confira miniaturas, corrija resultados e copie intervalos separados para impressão no navegador.",
+      },
+      ru: {
+        name: "Подсчёт цветных страниц PDF",
+        description:
+          "Подсчитайте цветные и чёрно-белые страницы PDF. Проверьте миниатюры, исправьте результаты и скопируйте отдельные диапазоны для печати прямо в браузере.",
+      },
+      sv: {
+        name: "Räkna färgsidor i PDF",
+        description:
+          "Räkna färg- och svartvita sidor i en PDF. Granska miniatyrer, korrigera resultaten och kopiera separata sidintervall för utskrift i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องนับหน้าสี PDF",
+        description:
+          "นับหน้าสีและขาวดำใน PDF ตรวจภาพตัวอย่าง แก้ผล และคัดลอกช่วงหน้าสำหรับพิมพ์แยก",
+      },
+      tr: {
+        name: "PDF Renkli Sayfa Sayacı",
+        description:
+          "PDF içindeki renkli ve siyah beyaz sayfaları sayın. Küçük resimleri inceleyin, sonuçları düzeltin ve yazdırmak için ayrı sayfa aralıklarını tarayıcıda kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ đếm trang màu PDF",
+        description:
+          "Đếm trang màu và đen trắng trong PDF. Xem hình thu nhỏ, sửa kết quả và sao chép các phạm vi trang riêng để in.",
+      },
+      "zh-CN": {
+        name: "PDF 彩色页计数器",
+        description:
+          "统计 PDF 中的彩色页和黑白页。在浏览器中检查缩略图、修正结果，并复制用于打印的各组页码范围。",
+      },
+      "zh-TW": {
+        name: "PDF 彩色頁計數器",
+        description:
+          "統計 PDF 中的彩色頁和黑白頁。在瀏覽器中檢查縮圖、修正結果，並複製列印用的各組頁碼範圍。",
+      },
+    },
+  },
+  {
     slug: "pdf-comment-extractor",
     category: "pdf",
     icon: "messages-square",

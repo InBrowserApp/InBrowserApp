@@ -4384,6 +4384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Contador de páginas a color de PDF",
+    slug: "pdf-color-page-counter",
+  },
+  {
+    category: "pdf",
     name: "Extraer comentarios de PDF",
     slug: "pdf-comment-extractor",
   },
