@@ -1124,6 +1124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore del pagamento minimo della carta di credito",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "Validatore Carta di Credito",
     slug: "credit-card-validator",
   },

@@ -1124,6 +1124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณยอดชำระขั้นต่ำบัตรเครดิต",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "ตรวจสอบบัตรเครดิต",
     slug: "credit-card-validator",
   },
