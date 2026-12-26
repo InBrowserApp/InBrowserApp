@@ -131,13 +131,21 @@ export default function StockPositionSizeCalculator({
             />
           )}
         </div>
-        <div role="status" className="grid min-w-0 gap-4 tabular-nums">
-          <bdi
-            dir="ltr"
-            className="text-3xl font-semibold tracking-tight sm:text-4xl"
-          >
-            {result?.shares ?? "—"}
-          </bdi>
+        <div className="@container grid min-w-0 gap-4 tabular-nums">
+          <div role="status">
+            <span className="sr-only">{m.shares} </span>
+            <bdi
+              dir="ltr"
+              className={
+                result && result.shares.length > 12
+                  ? "text-[clamp(1rem,8cqi,1.875rem)] font-semibold tracking-tight"
+                  : "text-3xl font-semibold tracking-tight sm:text-4xl"
+              }
+            >
+              {result?.shares ?? "—"}
+            </bdi>
+            {note && <p className="mt-2 text-sm font-medium">{m[note]}</p>}
+          </div>
           {result ? (
             <>
               <dl className="divide-y">
@@ -158,7 +166,6 @@ export default function StockPositionSizeCalculator({
                   </div>
                 ))}
               </dl>
-              {note && <p className="text-sm font-medium">{m[note]}</p>}
               <p className="text-sm text-muted-foreground">{m.warning}</p>
             </>
           ) : (

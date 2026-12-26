@@ -28,10 +28,8 @@ export function calculate(inputs: Inputs, lang: string) {
       return
     }
     const value = new Amount(parsed.value)
-    if (key === "risk" && (value.isZero() || value.gt(100)))
-      errors.set(key, "range")
-    else if (value.isZero()) errors.set(key, "invalid")
-    else return value
+    if (value.gt(0) && (key !== "risk" || value.lte(100))) return value
+    errors.set(key, key === "risk" ? "range" : "invalid")
     return undefined
   }
   const capital = read("capital"),
