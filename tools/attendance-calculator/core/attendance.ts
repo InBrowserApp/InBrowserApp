@@ -14,7 +14,7 @@ export function calculate(input: Record<Field, string>, lang: string) {
     const isRate = field === "target"
     const parsed = parseDecimalText(
       isRate ? raw.replace(/^[%٪]|[%٪]$/, "") : raw,
-      lang,
+      lang === "th" ? "th-u-nu-thai" : lang,
       { allowGrouping: false }
     )
     if (

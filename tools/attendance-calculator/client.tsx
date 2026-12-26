@@ -22,11 +22,13 @@ export default function AttendanceCalculator({
   const shortfall = end && end.minimum > end.remaining
   const number = new Intl.NumberFormat(lang).format
   function percent(ratio: number) {
-    // A rounded value just below the cutoff should not appear to meet it.
+    // Rounding must not imply a met target, perfect attendance or zero attendance.
     const close =
-      result &&
-      ratio < result.rate / 10000 &&
-      ratio >= (result.rate - 0.5) / 10000
+      (ratio > 0 && ratio < 0.00005) ||
+      (ratio >= 0.99995 && ratio < 1) ||
+      (result &&
+        ratio < result.rate / 10000 &&
+        ratio >= (result.rate - 0.5) / 10000)
     return ratio.toLocaleString(lang, {
       style: "percent",
       maximumFractionDigits: close ? 9 : 2,

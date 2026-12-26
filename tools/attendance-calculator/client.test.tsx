@@ -30,6 +30,9 @@ test("accepts localized percentages and preserves exact thresholds", () => {
       count: 0,
     })
   }
+  expect(
+    check({ total: "๒๕", attended: "๑๘", target: "๗๒.๕%" }, "th")?.next?.count
+  ).toBe(1)
   expect(check({ target: "７２％" })?.next?.count).toBe(0)
   expect(check({ target: "72,01" }, "de")?.next?.count).toBe(1)
   expect(
@@ -94,4 +97,16 @@ test("keeps exact half-step percentages below the threshold for both projections
   change(m.attended, "481")
   screen.getByText("60.125%")
   screen.getByText(m.needed)
+})
+
+test("does not round a nonzero attendance or absence count away", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.total, "20000")
+  change(m.attended, "19999")
+  screen.getByText("99.995%")
+  change(m.remaining, "5000")
+  screen.getByText("99.996%")
+  change(m.total, "1000000")
+  change(m.attended, "1")
+  screen.getByText("0.0001%")
 })
