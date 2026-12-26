@@ -1,0 +1,19 @@
+{
+  "input": "عناوين URL أو أسماء المضيفين",
+  "placeholder": "الصق عنوان URL أو اسم مضيف واحدًا في كل سطر",
+  "example": "جرّب المثال",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "مسح",
+  "unique": "إزالة التكرارات",
+  "keep": "الاحتفاظ بالنطاقات الفرعية (بما فيها www)",
+  "output": "النطاقات",
+  "hosts": "أسماء المضيفين",
+  "empty": "تظهر الأسماء المستخرجة هنا",
+  "none": "لم يُعثر على نطاقات. أدخل عنوان ويب واحدًا في كل سطر بلاحقة معروفة مثل .com.",
+  "counts": "الموجود: {total} · المدرج: {count}",
+  "copy": "نسخ القائمة",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "download": "تنزيل TXT",
+  "limit": "قسّم قائمتك إلى دفعات لا تتجاوز 1,000,000 حرف."
+}

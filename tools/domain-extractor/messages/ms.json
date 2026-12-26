@@ -1,0 +1,19 @@
+{
+  "input": "URL atau nama hos",
+  "placeholder": "Tampal satu URL atau nama hos setiap baris",
+  "example": "Cuba contoh",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Kosongkan",
+  "unique": "Buang pendua",
+  "keep": "Kekalkan subdomain (termasuk www)",
+  "output": "Domain",
+  "hosts": "Nama hos",
+  "empty": "Nama yang diekstrak akan dipaparkan di sini",
+  "none": "Tiada domain ditemui. Masukkan satu alamat web setiap baris dengan akhiran yang dikenali seperti .com.",
+  "counts": "Ditemui {total} · Disenaraikan {count}",
+  "copy": "Salin senarai",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun TXT",
+  "limit": "Bahagikan senarai kepada kelompok sehingga 1,000,000 aksara setiap satu."
+}

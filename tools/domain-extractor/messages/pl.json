@@ -1,0 +1,19 @@
+{
+  "input": "Adresy URL lub nazwy hostów",
+  "placeholder": "Wklej po jednym adresie URL lub nazwie hosta w każdym wierszu",
+  "example": "Wypróbuj przykład",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Wyczyść",
+  "unique": "Usuń duplikaty",
+  "keep": "Zachowaj subdomeny (w tym www)",
+  "output": "Domeny",
+  "hosts": "Nazwy hostów",
+  "empty": "Tutaj pojawią się wyodrębnione nazwy",
+  "none": "Nie znaleziono domen. Wpisz po jednym adresie internetowym w wierszu, z rozpoznawanym sufiksem, takim jak .com.",
+  "counts": "Znaleziono: {total} · Na liście: {count}",
+  "copy": "Kopiuj listę",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz TXT",
+  "limit": "Podziel listę na części liczące maksymalnie 1 000 000 znaków."
+}

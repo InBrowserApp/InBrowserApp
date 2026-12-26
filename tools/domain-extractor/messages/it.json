@@ -1,0 +1,19 @@
+{
+  "input": "URL o nomi host",
+  "placeholder": "Incolla un URL o un nome host per riga",
+  "example": "Prova esempio",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Cancella",
+  "unique": "Rimuovi duplicati",
+  "keep": "Mantieni i sottodomini (incluso www)",
+  "output": "Domini",
+  "hosts": "Nomi host",
+  "empty": "I nomi estratti appariranno qui",
+  "none": "Nessun dominio trovato. Inserisci un indirizzo web per riga con un suffisso riconosciuto, come .com.",
+  "counts": "Trovati: {total} · Elencati: {count}",
+  "copy": "Copia elenco",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "download": "Scarica TXT",
+  "limit": "Dividi l’elenco in blocchi di massimo 1.000.000 di caratteri."
+}

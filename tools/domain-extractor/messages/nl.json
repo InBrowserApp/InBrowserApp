@@ -1,0 +1,19 @@
+{
+  "input": "URL’s of hostnamen",
+  "placeholder": "Plak één URL of hostnaam per regel",
+  "example": "Voorbeeld proberen",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Wissen",
+  "unique": "Duplicaten verwijderen",
+  "keep": "Subdomeinen behouden (inclusief www)",
+  "output": "Domeinen",
+  "hosts": "Hostnamen",
+  "empty": "Geëxtraheerde namen verschijnen hier",
+  "none": "Geen domeinen gevonden. Voer één webadres per regel in met een herkende extensie zoals .com.",
+  "counts": "Gevonden: {total} · Weergegeven: {count}",
+  "copy": "Lijst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT downloaden",
+  "limit": "Verdeel de lijst in delen van maximaal 1.000.000 tekens."
+}

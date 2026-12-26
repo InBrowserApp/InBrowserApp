@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-txt-converter",
   },
   {
+    category: "web",
+    name: "Domain-Extraktor",
+    slug: "domain-extractor",
+  },
+  {
     category: "science",
     name: "Doppler-Effekt berechnen",
     slug: "doppler-effect-calculator",

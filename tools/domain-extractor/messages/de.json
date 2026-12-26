@@ -1,0 +1,19 @@
+{
+  "input": "URLs oder Hostnamen",
+  "placeholder": "Eine URL oder einen Hostnamen pro Zeile einfügen",
+  "example": "Beispiel ausprobieren",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Löschen",
+  "unique": "Duplikate entfernen",
+  "keep": "Subdomains behalten (einschließlich www)",
+  "output": "Domains",
+  "hosts": "Hostnamen",
+  "empty": "Extrahierte Namen erscheinen hier",
+  "none": "Keine Domains gefunden. Pro Zeile eine Webadresse mit einer bekannten Endung wie .com eingeben.",
+  "counts": "Gefunden: {total} · Aufgelistet: {count}",
+  "copy": "Liste kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen",
+  "limit": "Liste in Abschnitte mit höchstens 1.000.000 Zeichen aufteilen."
+}

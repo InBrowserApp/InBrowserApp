@@ -1,0 +1,19 @@
+{
+  "input": "URL’ler veya ana bilgisayar adları",
+  "placeholder": "Her satıra bir URL veya ana bilgisayar adı yapıştırın",
+  "example": "Örneği dene",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Temizle",
+  "unique": "Tekrarları kaldır",
+  "keep": "Alt alan adlarını koru (www dahil)",
+  "output": "Alan adları",
+  "hosts": "Ana bilgisayar adları",
+  "empty": "Çıkarılan adlar burada görünür",
+  "none": "Alan adı bulunamadı. Her satıra .com gibi tanınan bir son eke sahip bir web adresi girin.",
+  "counts": "Bulunan: {total} · Listelenen: {count}",
+  "copy": "Listeyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "TXT indir",
+  "limit": "Listenizi en fazla 1.000.000 karakterlik parçalara bölün."
+}

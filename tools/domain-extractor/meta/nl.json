@@ -1,0 +1,4 @@
+{
+  "name": "Domeinen extraheren",
+  "description": "Haal domeinen uit een lijst met URL’s, ook van sites onder co.uk. Behoud subdomeinen, verwijder dubbele resultaten en kopieer of download de lijst zonder links te openen."
+}

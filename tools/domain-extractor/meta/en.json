@@ -1,0 +1,4 @@
+{
+  "name": "Domain Extractor",
+  "description": "Extract domains from a list of URLs, including sites under co.uk. Keep subdomains if needed, remove duplicates and copy or download the list without opening any links."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ trích xuất tên miền",
+  "description": "Trích xuất tên miền từ danh sách URL, kể cả các trang dùng đuôi co.uk. Giữ tên miền phụ, loại bỏ trùng lặp rồi sao chép hoặc tải danh sách mà không cần mở liên kết."
+}

@@ -1,0 +1,19 @@
+{
+  "input": "URL या होस्टनेम",
+  "placeholder": "हर पंक्ति में एक URL या होस्टनेम पेस्ट करें",
+  "example": "उदाहरण आज़माएँ",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "साफ़ करें",
+  "unique": "डुप्लिकेट हटाएँ",
+  "keep": "सबडोमेन रखें (www सहित)",
+  "output": "डोमेन",
+  "hosts": "होस्टनेम",
+  "empty": "निकाले गए नाम यहाँ दिखेंगे",
+  "none": "कोई डोमेन नहीं मिला। हर पंक्ति में .com जैसे पहचाने गए प्रत्यय वाला एक वेब पता डालें।",
+  "counts": "मिले {total} · सूची में {count}",
+  "copy": "सूची कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "copyFailed": "कॉपी नहीं हो सका",
+  "download": "TXT डाउनलोड करें",
+  "limit": "सूची को अधिकतम 1,000,000 अक्षरों के बैच में बाँटें।"
+}

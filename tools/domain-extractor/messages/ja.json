@@ -1,0 +1,19 @@
+{
+  "input": "URL またはホスト名",
+  "placeholder": "URL またはホスト名を1行に1件貼り付け",
+  "example": "サンプルを試す",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "クリア",
+  "unique": "重複を削除",
+  "keep": "サブドメインを保持（www を含む）",
+  "output": "ドメイン",
+  "hosts": "ホスト名",
+  "empty": "抽出された名前がここに表示されます",
+  "none": "ドメインが見つかりません。.com などの認識可能な接尾辞を含むアドレスを1行に1件入力してください。",
+  "counts": "検出 {total} 件 · 表示 {count} 件",
+  "copy": "一覧をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーに失敗しました",
+  "download": "TXT をダウンロード",
+  "limit": "1回につき1,000,000文字以内に分割してください。"
+}
