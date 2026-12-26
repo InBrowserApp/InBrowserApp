@@ -18,4 +18,4 @@ Sơ đồ chừa ít nhất một nửa khoảng cách đã chọn ở mỗi mé
 
 Chia diện tích luống cho diện tích mỗi cây sẽ tính cả những hàng chưa đủ. Công cụ này làm tròn xuống riêng theo từng hướng, giả định các hàng thẳng, thẳng hàng và mỗi dấu có một cây. Trồng so le, trồng xen và chừa lối đi rộng hơn cần bố trí khác.
 
-Dùng [Công cụ tính đất](/tools/soil-calculator/) để ước tính số bao đất cần mua. Với khu đất không đều, hãy đo từng phần hình chữ nhật rồi cộng số cây lại.
+Dùng [Công cụ tính đất](../soil-calculator/) để ước tính số bao đất cần mua. Với khu đất không đều, hãy đo từng phần hình chữ nhật rồi cộng số cây lại.

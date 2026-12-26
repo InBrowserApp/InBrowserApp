@@ -18,4 +18,4 @@ Le plan laisse au moins un demi-espacement à chaque bord. Tout espace suppléme
 
 Diviser la surface de la planche par celle nécessaire à un plant compte aussi les rangs incomplets. Ce calculateur arrondit séparément à l’entier inférieur dans chaque direction. Il suppose des rangs droits et alignés et un plant à chaque repère. Les rangs en quinconce, les cultures associées et les allées plus larges demandent une autre disposition.
 
-Utilisez le [calculateur de terre](/tools/soil-calculator/) pour estimer le nombre de sacs à acheter. Pour une parcelle irrégulière, mesurez des sections rectangulaires séparées et additionnez leurs nombres de plants.
+Utilisez le [calculateur de terre](../soil-calculator/) pour estimer le nombre de sacs à acheter. Pour une parcelle irrégulière, mesurez des sections rectangulaires séparées et additionnez leurs nombres de plants.

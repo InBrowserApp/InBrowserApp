@@ -18,4 +18,4 @@ Der Plan lässt an jedem Rand mindestens den halben angegebenen Abstand frei. Zu
 
 Wer die Beetfläche durch die Fläche pro Pflanze teilt, zählt auch angebrochene Reihen. Dieser Rechner rundet in jeder Richtung getrennt ab. Er geht von geraden, ausgerichteten Reihen und einer Pflanze pro Markierung aus. Versetzte Reihen, Mischkultur und breitere Zugangswege benötigen einen anderen Plan.
 
-Mit dem [Erde-Rechner](/tools/soil-calculator/) kannst du die benötigte Anzahl an Säcken schätzen. Miss ein unregelmäßiges Grundstück in einzelnen rechteckigen Abschnitten und addiere deren Pflanzenzahlen.
+Mit dem [Erde-Rechner](../soil-calculator/) kannst du die benötigte Anzahl an Säcken schätzen. Miss ein unregelmäßiges Grundstück in einzelnen rechteckigen Abschnitten und addiere deren Pflanzenzahlen.

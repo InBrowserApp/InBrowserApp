@@ -18,4 +18,4 @@ Planen lämnar minst halva det angivna avståndet vid varje kant. Eventuellt ext
 
 Om man delar bäddens yta med ytan per planta räknas även delar av rader. Den här kalkylatorn avrundar nedåt separat i varje riktning. Den förutsätter raka, jämnt placerade rader och en planta vid varje markering. Förskjutna rader, samodling och bredare gångar kräver en annan plan.
 
-Använd [jordkalkylatorn](/tools/soil-calculator/) för att uppskatta hur många säckar du behöver köpa. Mät en oregelbunden yta som separata rektanglar och lägg ihop deras plantantal.
+Använd [jordkalkylatorn](../soil-calculator/) för att uppskatta hur många säckar du behöver köpa. Mät en oregelbunden yta som separata rektanglar och lägg ihop deras plantantal.

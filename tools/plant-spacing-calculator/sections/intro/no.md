@@ -18,4 +18,4 @@ Planen lar minst halve den angitte avstanden være fri ved hver kant. Eventuell 
 
 Deler du bedets areal på arealet per plante, teller du også med deler av rader. Denne kalkulatoren runder ned separat i hver retning. Den forutsetter rette, justerte rader og én plante ved hvert merke. Forskutte rader, samplanting og bredere adkomststier krever en annen plan.
 
-Bruk [jordkalkulatoren](/tools/soil-calculator/) for å anslå hvor mange sekker du trenger. Mål et uregelmessig område som separate rektangler og legg sammen antall planter.
+Bruk [jordkalkulatoren](../soil-calculator/) for å anslå hvor mange sekker du trenger. Mål et uregelmessig område som separate rektangler og legg sammen antall planter.

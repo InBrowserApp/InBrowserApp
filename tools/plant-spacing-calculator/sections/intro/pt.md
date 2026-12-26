@@ -18,4 +18,4 @@ O plano deixa pelo menos metade do espaçamento indicado em cada borda. O espaç
 
 Dividir a área do canteiro pela área por planta inclui linhas incompletas. Esta calculadora arredonda para baixo separadamente em cada direção. Ela considera linhas retas e alinhadas e uma planta em cada marca. Linhas alternadas, consórcios de plantas e caminhos mais largos exigem outra disposição.
 
-Use a [calculadora de terra](/tools/soil-calculator/) para estimar quantos sacos comprar. Em uma área irregular, meça seções retangulares separadas e some suas quantidades de plantas.
+Use a [calculadora de terra](../soil-calculator/) para estimar quantos sacos comprar. Em uma área irregular, meça seções retangulares separadas e some suas quantidades de plantas.

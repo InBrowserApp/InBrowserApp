@@ -18,4 +18,4 @@ Lo schema lascia almeno metà della distanza indicata su ogni bordo. Lo spazio a
 
 Dividere la superficie dell’aiuola per quella necessaria a ogni pianta include anche file parziali. Questo calcolatore arrotonda per difetto separatamente in ogni direzione. Presuppone file dritte e allineate e una pianta per ogni segno. File sfalsate, consociazioni e passaggi più ampi richiedono una disposizione diversa.
 
-Usa il [calcolatore di terriccio](/tools/soil-calculator/) per stimare quanti sacchi acquistare. Per un terreno irregolare, misura sezioni rettangolari separate e somma il numero di piante.
+Usa il [calcolatore di terriccio](../soil-calculator/) per stimare quanti sacchi acquistare. Per un terreno irregolare, misura sezioni rettangolari separate e somma il numero di piante.

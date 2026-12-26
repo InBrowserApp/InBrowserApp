@@ -18,4 +18,4 @@ Plan pozostawia przy każdej krawędzi co najmniej połowę podanego odstępu. P
 
 Dzielenie powierzchni grządki przez powierzchnię na roślinę uwzględnia częściowe rzędy. Ten kalkulator zaokrągla wynik w dół osobno w każdym kierunku. Zakłada proste, wyrównane rzędy i jedną roślinę w każdym oznaczonym miejscu. Rzędy przesunięte względem siebie, uprawa współrzędna i szersze ścieżki wymagają innego planu.
 
-Użyj [kalkulatora ziemi](/tools/soil-calculator/), aby oszacować liczbę worków do kupienia. W przypadku nieregularnej działki zmierz osobne prostokątne części i zsumuj liczbę roślin.
+Użyj [kalkulatora ziemi](../soil-calculator/), aby oszacować liczbę worków do kupienia. W przypadku nieregularnej działki zmierz osobne prostokątne części i zsumuj liczbę roślin.

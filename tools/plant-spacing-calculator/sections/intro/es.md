@@ -18,4 +18,4 @@ El plano deja al menos medio intervalo en cada borde. El espacio sobrante se rep
 
 Dividir la superficie del bancal entre la superficie por planta cuenta filas incompletas. Esta calculadora redondea hacia abajo por separado en cada dirección. Supone filas rectas y alineadas y una planta en cada marca. Las filas escalonadas, los cultivos asociados y los caminos de acceso más anchos requieren otra distribución.
 
-Usa la [calculadora de tierra](/tools/soil-calculator/) para estimar cuántos sacos comprar. En una parcela irregular, mide secciones rectangulares por separado y suma sus cantidades de plantas.
+Usa la [calculadora de tierra](../soil-calculator/) para estimar cuántos sacos comprar. En una parcela irregular, mide secciones rectangulares por separado y suma sus cantidades de plantas.

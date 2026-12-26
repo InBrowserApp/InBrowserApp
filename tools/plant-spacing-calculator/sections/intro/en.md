@@ -18,4 +18,4 @@ The layout leaves at least half the specified spacing at each edge. Any extra sp
 
 Dividing the bed area by the area per plant counts partial rows. This calculator rounds down separately in each direction. It assumes straight, aligned rows and one plant at each mark. Staggered rows, companion planting and wider access paths need a different layout.
 
-Use the [Soil Calculator](/tools/soil-calculator/) to estimate how many bags to buy. For an irregular plot, measure separate rectangular sections and add their plant counts.
+Use the [Soil Calculator](../soil-calculator/) to estimate how many bags to buy. For an irregular plot, measure separate rectangular sections and add their plant counts.

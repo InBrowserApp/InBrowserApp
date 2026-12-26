@@ -18,4 +18,4 @@ Het plan laat aan elke rand minstens een halve afstand vrij. Eventuele extra rui
 
 Wie de oppervlakte van het bed deelt door de oppervlakte per plant, telt ook gedeeltelijke rijen mee. Deze calculator rondt in elke richting afzonderlijk naar beneden af. Hij gaat uit van rechte, uitgelijnde rijen en één plant per markering. Verspringende rijen, combinatieteelt en bredere toegangspaden vragen om een andere indeling.
 
-Gebruik de [grondcalculator](/tools/soil-calculator/) om te schatten hoeveel zakken je nodig hebt. Meet een onregelmatig perceel in afzonderlijke rechthoekige delen en tel de aantallen planten op.
+Gebruik de [grondcalculator](../soil-calculator/) om te schatten hoeveel zakken je nodig hebt. Meet een onregelmatig perceel in afzonderlijke rechthoekige delen en tel de aantallen planten op.

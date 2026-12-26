@@ -18,4 +18,4 @@ Tata letak menyisakan setidaknya setengah jarak yang ditentukan di setiap tepi. 
 
 Membagi luas bedengan dengan luas per tanaman juga menghitung baris yang tidak penuh. Kalkulator ini membulatkan ke bawah secara terpisah di setiap arah. Perhitungannya mengasumsikan baris lurus dan sejajar serta satu tanaman pada setiap tanda. Baris berselang-seling, tanam pendamping, dan jalan yang lebih lebar memerlukan tata letak lain.
 
-Gunakan [Kalkulator Tanah](/tools/soil-calculator/) untuk memperkirakan jumlah kantong yang perlu dibeli. Untuk lahan tidak beraturan, ukur bagian persegi panjang secara terpisah dan jumlahkan tanamannya.
+Gunakan [Kalkulator Tanah](../soil-calculator/) untuk memperkirakan jumlah kantong yang perlu dibeli. Untuk lahan tidak beraturan, ukur bagian persegi panjang secara terpisah dan jumlahkan tanamannya.

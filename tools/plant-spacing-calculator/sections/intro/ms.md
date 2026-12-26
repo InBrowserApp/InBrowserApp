@@ -18,4 +18,4 @@ Susun atur meninggalkan sekurang-kurangnya separuh jarak yang ditetapkan pada se
 
 Membahagikan luas batas dengan luas setiap tanaman turut mengira baris separa. Kalkulator ini membundarkan ke bawah secara berasingan dalam setiap arah. Ia mengandaikan baris lurus dan sejajar serta satu tanaman pada setiap tanda. Baris berselang-seli, tanaman pendamping dan laluan lebih lebar memerlukan susun atur lain.
 
-Gunakan [Kalkulator Tanah](/tools/soil-calculator/) untuk menganggarkan bilangan beg yang perlu dibeli. Untuk kawasan tidak sekata, ukur bahagian segi empat tepat secara berasingan dan jumlahkan bilangan tanaman.
+Gunakan [Kalkulator Tanah](../soil-calculator/) untuk menganggarkan bilangan beg yang perlu dibeli. Untuk kawasan tidak sekata, ukur bahagian segi empat tepat secara berasingan dan jumlahkan bilangan tanaman.

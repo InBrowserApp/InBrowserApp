@@ -18,4 +18,4 @@ Plan, her kenarda belirtilen mesafenin en az yarısını bırakır. Kalan fazlal
 
 Yatak alanını bitki başına alana bölmek kısmi sıraları da hesaba katar. Bu hesaplayıcı her yönde ayrı ayrı aşağı yuvarlar. Düz ve hizalı sıralar ile her işarette bir bitki olduğunu varsayar. Şaşırtmalı sıralar, birlikte yetiştirme ve daha geniş geçiş yolları farklı bir düzen gerektirir.
 
-Kaç torba alacağınızı tahmin etmek için [Toprak Hesaplayıcıyı](/tools/soil-calculator/) kullanın. Düzensiz bir alanı ayrı dikdörtgen bölümler halinde ölçüp bitki sayılarını toplayın.
+Kaç torba alacağınızı tahmin etmek için [Toprak Hesaplayıcıyı](../soil-calculator/) kullanın. Düzensiz bir alanı ayrı dikdörtgen bölümler halinde ölçüp bitki sayılarını toplayın.
