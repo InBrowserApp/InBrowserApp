@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณอัตราเข้าเรียน",
+    slug: "attendance-calculator",
+  },
+  {
     category: "audio",
     name: "ตัวแปลงไฟล์เสียง",
     slug: "audio-converter",

@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "math",
+    name: "Kalkulator frekwencji",
+    slug: "attendance-calculator",
+  },
+  {
     category: "audio",
     name: "Konwerter audio",
     slug: "audio-converter",

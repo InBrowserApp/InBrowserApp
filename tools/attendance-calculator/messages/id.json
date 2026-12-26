@@ -1,0 +1,19 @@
+{
+  "total": "Kelas yang telah berlangsung",
+  "attended": "Kelas yang dihadiri",
+  "target": "Kehadiran yang disyaratkan (%)",
+  "remaining": "Kelas tersisa (opsional)",
+  "totalError": "Masukkan bilangan bulat dari 1 sampai 1.000.000.",
+  "attendedError": "Masukkan bilangan bulat dari 0 sampai jumlah kelas yang telah berlangsung.",
+  "targetError": "Masukkan persentase di atas 0 hingga 100 dengan maksimal dua angka desimal.",
+  "remainingError": "Masukkan bilangan bulat dari 0 sampai 1.000.000.",
+  "empty": "Masukkan jumlah kelas yang telah berlangsung, kelas yang dihadiri, dan persentase yang disyaratkan.",
+  "current": "Kehadiran saat ini",
+  "needed": "Kelas berturut-turut yang perlu dihadiri untuk mencapai target",
+  "allowed": "Kelas berturut-turut yang boleh dilewatkan sambil mempertahankan target",
+  "impossible": "Setelah tidak hadir, Anda tidak dapat lagi mencapai 100%.",
+  "minimum": "Kelas tersisa yang wajib dihadiri",
+  "shortfall": "Meski hadir di semua kelas berikutnya, target tetap tidak tercapai.",
+  "best": "Kehadiran akhir tertinggi yang mungkin",
+  "reset": "Atur ulang"
+}

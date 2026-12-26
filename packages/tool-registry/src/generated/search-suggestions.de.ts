@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "math",
+    name: "Anwesenheitsrechner",
+    slug: "attendance-calculator",
+  },
+  {
     category: "audio",
     name: "Audiokonverter",
     slug: "audio-converter",

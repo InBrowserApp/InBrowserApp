@@ -1,0 +1,19 @@
+{
+  "total": "Số buổi đã tổ chức",
+  "attended": "Số buổi đã tham dự",
+  "target": "Tỷ lệ chuyên cần yêu cầu (%)",
+  "remaining": "Số buổi còn lại (không bắt buộc)",
+  "totalError": "Nhập số nguyên từ 1 đến 1.000.000.",
+  "attendedError": "Nhập số nguyên từ 0 đến số buổi đã tổ chức.",
+  "targetError": "Nhập tỷ lệ lớn hơn 0 đến 100, tối đa hai chữ số thập phân.",
+  "remainingError": "Nhập số nguyên từ 0 đến 1.000.000.",
+  "empty": "Nhập số buổi đã tổ chức, số buổi đã tham dự và tỷ lệ yêu cầu.",
+  "current": "Tỷ lệ chuyên cần hiện tại",
+  "needed": "Số buổi cần đi liên tiếp để đạt mục tiêu",
+  "allowed": "Số buổi có thể nghỉ liên tiếp mà vẫn đạt mục tiêu",
+  "impossible": "Sau khi nghỉ một buổi, bạn không thể đạt 100%.",
+  "minimum": "Số buổi bắt buộc phải tham dự trong số còn lại",
+  "shortfall": "Ngay cả khi tham dự tất cả các buổi còn lại, bạn vẫn không đạt mục tiêu.",
+  "best": "Tỷ lệ chuyên cần cuối kỳ cao nhất có thể",
+  "reset": "Đặt lại"
+}

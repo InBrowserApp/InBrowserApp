@@ -7480,6 +7480,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "attendance-calculator",
+    category: "math",
+    icon: "calendar-days",
+    tags: [
+      "attendance percentage",
+      "class attendance",
+      "attendance calculator",
+      "75% attendance",
+      "absences",
+      "classes needed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الحضور",
+        description:
+          "احسب نسبة حضورك وعدد الحصص التي يجب حضورها أو يمكن التغيب عنها، وتحقق من إمكانية بلوغ النسبة المطلوبة.",
+      },
+      de: {
+        name: "Anwesenheitsrechner",
+        description:
+          "Berechne deine Anwesenheitsquote und erfahre, wie viele Unterrichtsstunden du besuchen musst oder versäumen kannst. Prüfe mit den verbleibenden Stunden, ob du dein Ziel erreichst.",
+      },
+      en: {
+        name: "Attendance Calculator",
+        description:
+          "Calculate your attendance percentage and see how many classes you need to attend or can miss. Enter remaining classes to check whether you can reach your target.",
+      },
+      es: {
+        name: "Calculadora de asistencia a clases",
+        description:
+          "Calcula tu porcentaje de asistencia y averigua a cuántas clases debes asistir o puedes faltar. Comprueba si puedes alcanzar el mínimo exigido antes de terminar el curso.",
+      },
+      fr: {
+        name: "Calculateur de présence",
+        description:
+          "Calculez votre taux de présence et le nombre de cours à suivre ou que vous pouvez manquer. Indiquez les cours restants pour vérifier si votre objectif est atteignable.",
+      },
+      he: {
+        name: "מחשבון נוכחות",
+        description:
+          "חשבו את אחוז הנוכחות, כמה שיעורים צריך להשתתף בהם או אפשר להחסיר, ובדקו אם ניתן להגיע ליעד.",
+      },
+      hi: {
+        name: "उपस्थिति कैलकुलेटर",
+        description:
+          "अपना उपस्थिति प्रतिशत और आवश्यक या छोड़ी जा सकने वाली कक्षाओं की संख्या जानें। लक्ष्य प्राप्ति जाँचने के लिए शेष कक्षाएँ दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Kehadiran",
+        description:
+          "Hitung persentase kehadiran dan lihat berapa kelas yang perlu dihadiri atau boleh dilewatkan. Masukkan kelas tersisa untuk memeriksa target.",
+      },
+      it: {
+        name: "Calcolatore delle presenze",
+        description:
+          "Calcola la percentuale di presenza e quante lezioni devi frequentare o puoi saltare. Inserisci le lezioni rimanenti per verificare se puoi raggiungere l’obiettivo.",
+      },
+      ja: {
+        name: "出席率計算機",
+        description:
+          "出席率を計算し、あと何回出席が必要か、何回欠席できるかを確認できます。残りの授業数を入力すると目標に届くかも分かります。",
+      },
+      ko: {
+        name: "출석률 계산기",
+        description:
+          "출석률을 계산하고 앞으로 몇 번 출석해야 하는지 또는 결석할 수 있는지 확인하세요. 남은 수업 횟수를 입력하면 목표 달성 가능성도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kehadiran",
+        description:
+          "Kira peratus kehadiran dan lihat berapa kelas yang perlu dihadiri atau boleh ditinggalkan. Masukkan kelas berbaki untuk menyemak sasaran.",
+      },
+      nl: {
+        name: "Aanwezigheidscalculator",
+        description:
+          "Bereken je aanwezigheidspercentage en hoeveel lessen je moet volgen of mag missen. Vul de resterende lessen in om te zien of je je doel kunt halen.",
+      },
+      no: {
+        name: "Oppmøtekalkulator",
+        description:
+          "Beregn oppmøteprosenten og hvor mange timer du må møte til eller kan gå glipp av. Oppgi resterende timer for å se om du kan nå målet.",
+      },
+      pl: {
+        name: "Kalkulator frekwencji",
+        description:
+          "Oblicz frekwencję i sprawdź, ile zajęć trzeba jeszcze odbyć lub można opuścić oraz czy osiągniesz wymagany próg.",
+      },
+      pt: {
+        name: "Calculadora de frequência escolar",
+        description:
+          "Calcule sua frequência escolar e descubra quantas faltas ainda pode ter. Veja a quantas aulas precisa comparecer para atingir a frequência mínima.",
+      },
+      ru: {
+        name: "Калькулятор посещаемости",
+        description:
+          "Рассчитайте процент посещаемости, узнайте, сколько занятий нужно посетить или можно пропустить, и проверьте достижимость цели.",
+      },
+      sv: {
+        name: "Närvarokalkylator",
+        description:
+          "Beräkna din närvaroprocent och hur många lektioner du behöver gå på eller kan missa. Ange återstående lektioner för att se om du kan nå målet.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราเข้าเรียน",
+        description:
+          "คำนวณเปอร์เซ็นต์เข้าเรียนและดูว่าต้องเข้าเรียนหรือขาดได้อีกกี่คาบ ป้อนคาบที่เหลือเพื่อตรวจสอบว่าจะถึงเป้าหมายหรือไม่",
+      },
+      tr: {
+        name: "Ders Devam Oranı Hesaplama",
+        description:
+          "Devam oranınızı hesaplayın. Kaç derse katılmanız gerektiğini, kaç ders kaçırabileceğinizi ve dönem sonunda hedefe ulaşıp ulaşamayacağınızı öğrenin.",
+      },
+      vi: {
+        name: "Công cụ tính chuyên cần",
+        description:
+          "Tính tỷ lệ chuyên cần và xem bạn cần đi học hoặc có thể nghỉ bao nhiêu buổi. Nhập số buổi còn lại để kiểm tra khả năng đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "出勤率计算器",
+        description:
+          "计算出勤率，查看还需出勤或可以缺勤多少次。输入剩余课次，检查能否达到目标。",
+      },
+      "zh-TW": {
+        name: "出席率計算機",
+        description:
+          "計算出席率，查看還需出席或可以缺席多少次。輸入剩餘課次，確認能否達標。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "final-grade-calculator",
+      "percentage-calculator",
+      "gpa-calculator",
+    ],
+  },
+  {
     slug: "audio-converter",
     category: "audio",
     icon: "arrow-left-right",
@@ -170425,6 +170561,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-converter",
       "subtitle-drift-fixer",
       "subtitle-checker",
+    ],
+  },
+  "attendance-calculator": {
+    slug: "attendance-calculator",
+    category: "math",
+    icon: "calendar-days",
+    tags: [
+      "attendance percentage",
+      "class attendance",
+      "attendance calculator",
+      "75% attendance",
+      "absences",
+      "classes needed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الحضور",
+        description:
+          "احسب نسبة حضورك وعدد الحصص التي يجب حضورها أو يمكن التغيب عنها، وتحقق من إمكانية بلوغ النسبة المطلوبة.",
+      },
+      de: {
+        name: "Anwesenheitsrechner",
+        description:
+          "Berechne deine Anwesenheitsquote und erfahre, wie viele Unterrichtsstunden du besuchen musst oder versäumen kannst. Prüfe mit den verbleibenden Stunden, ob du dein Ziel erreichst.",
+      },
+      en: {
+        name: "Attendance Calculator",
+        description:
+          "Calculate your attendance percentage and see how many classes you need to attend or can miss. Enter remaining classes to check whether you can reach your target.",
+      },
+      es: {
+        name: "Calculadora de asistencia a clases",
+        description:
+          "Calcula tu porcentaje de asistencia y averigua a cuántas clases debes asistir o puedes faltar. Comprueba si puedes alcanzar el mínimo exigido antes de terminar el curso.",
+      },
+      fr: {
+        name: "Calculateur de présence",
+        description:
+          "Calculez votre taux de présence et le nombre de cours à suivre ou que vous pouvez manquer. Indiquez les cours restants pour vérifier si votre objectif est atteignable.",
+      },
+      he: {
+        name: "מחשבון נוכחות",
+        description:
+          "חשבו את אחוז הנוכחות, כמה שיעורים צריך להשתתף בהם או אפשר להחסיר, ובדקו אם ניתן להגיע ליעד.",
+      },
+      hi: {
+        name: "उपस्थिति कैलकुलेटर",
+        description:
+          "अपना उपस्थिति प्रतिशत और आवश्यक या छोड़ी जा सकने वाली कक्षाओं की संख्या जानें। लक्ष्य प्राप्ति जाँचने के लिए शेष कक्षाएँ दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Kehadiran",
+        description:
+          "Hitung persentase kehadiran dan lihat berapa kelas yang perlu dihadiri atau boleh dilewatkan. Masukkan kelas tersisa untuk memeriksa target.",
+      },
+      it: {
+        name: "Calcolatore delle presenze",
+        description:
+          "Calcola la percentuale di presenza e quante lezioni devi frequentare o puoi saltare. Inserisci le lezioni rimanenti per verificare se puoi raggiungere l’obiettivo.",
+      },
+      ja: {
+        name: "出席率計算機",
+        description:
+          "出席率を計算し、あと何回出席が必要か、何回欠席できるかを確認できます。残りの授業数を入力すると目標に届くかも分かります。",
+      },
+      ko: {
+        name: "출석률 계산기",
+        description:
+          "출석률을 계산하고 앞으로 몇 번 출석해야 하는지 또는 결석할 수 있는지 확인하세요. 남은 수업 횟수를 입력하면 목표 달성 가능성도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kehadiran",
+        description:
+          "Kira peratus kehadiran dan lihat berapa kelas yang perlu dihadiri atau boleh ditinggalkan. Masukkan kelas berbaki untuk menyemak sasaran.",
+      },
+      nl: {
+        name: "Aanwezigheidscalculator",
+        description:
+          "Bereken je aanwezigheidspercentage en hoeveel lessen je moet volgen of mag missen. Vul de resterende lessen in om te zien of je je doel kunt halen.",
+      },
+      no: {
+        name: "Oppmøtekalkulator",
+        description:
+          "Beregn oppmøteprosenten og hvor mange timer du må møte til eller kan gå glipp av. Oppgi resterende timer for å se om du kan nå målet.",
+      },
+      pl: {
+        name: "Kalkulator frekwencji",
+        description:
+          "Oblicz frekwencję i sprawdź, ile zajęć trzeba jeszcze odbyć lub można opuścić oraz czy osiągniesz wymagany próg.",
+      },
+      pt: {
+        name: "Calculadora de frequência escolar",
+        description:
+          "Calcule sua frequência escolar e descubra quantas faltas ainda pode ter. Veja a quantas aulas precisa comparecer para atingir a frequência mínima.",
+      },
+      ru: {
+        name: "Калькулятор посещаемости",
+        description:
+          "Рассчитайте процент посещаемости, узнайте, сколько занятий нужно посетить или можно пропустить, и проверьте достижимость цели.",
+      },
+      sv: {
+        name: "Närvarokalkylator",
+        description:
+          "Beräkna din närvaroprocent och hur många lektioner du behöver gå på eller kan missa. Ange återstående lektioner för att se om du kan nå målet.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราเข้าเรียน",
+        description:
+          "คำนวณเปอร์เซ็นต์เข้าเรียนและดูว่าต้องเข้าเรียนหรือขาดได้อีกกี่คาบ ป้อนคาบที่เหลือเพื่อตรวจสอบว่าจะถึงเป้าหมายหรือไม่",
+      },
+      tr: {
+        name: "Ders Devam Oranı Hesaplama",
+        description:
+          "Devam oranınızı hesaplayın. Kaç derse katılmanız gerektiğini, kaç ders kaçırabileceğinizi ve dönem sonunda hedefe ulaşıp ulaşamayacağınızı öğrenin.",
+      },
+      vi: {
+        name: "Công cụ tính chuyên cần",
+        description:
+          "Tính tỷ lệ chuyên cần và xem bạn cần đi học hoặc có thể nghỉ bao nhiêu buổi. Nhập số buổi còn lại để kiểm tra khả năng đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "出勤率计算器",
+        description:
+          "计算出勤率，查看还需出勤或可以缺勤多少次。输入剩余课次，检查能否达到目标。",
+      },
+      "zh-TW": {
+        name: "出席率計算機",
+        description:
+          "計算出席率，查看還需出席或可以缺席多少次。輸入剩餘課次，確認能否達標。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "final-grade-calculator",
+      "percentage-calculator",
+      "gpa-calculator",
     ],
   },
   "audio-converter": {

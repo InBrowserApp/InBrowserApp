@@ -1,0 +1,19 @@
+{
+  "total": "Kelas yang telah berlangsung",
+  "attended": "Kelas yang dihadiri",
+  "target": "Kehadiran yang diperlukan (%)",
+  "remaining": "Kelas berbaki (pilihan)",
+  "totalError": "Masukkan nombor bulat dari 1 hingga 1,000,000.",
+  "attendedError": "Masukkan nombor bulat dari 0 hingga jumlah kelas yang telah berlangsung.",
+  "targetError": "Masukkan peratus melebihi 0 hingga 100 dengan maksimum dua tempat perpuluhan.",
+  "remainingError": "Masukkan nombor bulat dari 0 hingga 1,000,000.",
+  "empty": "Masukkan jumlah kelas yang telah berlangsung, kelas yang dihadiri dan peratus yang diperlukan.",
+  "current": "Kehadiran semasa",
+  "needed": "Kelas berturut-turut yang perlu dihadiri untuk mencapai sasaran",
+  "allowed": "Kelas berturut-turut yang boleh ditinggalkan tanpa menjejaskan sasaran",
+  "impossible": "Selepas tidak hadir, anda tidak lagi boleh mencapai 100%.",
+  "minimum": "Kelas berbaki yang mesti dihadiri",
+  "shortfall": "Walaupun hadir semua kelas seterusnya, sasaran tidak akan tercapai.",
+  "best": "Kehadiran akhir tertinggi yang mungkin",
+  "reset": "Set semula"
+}

@@ -63,6 +63,7 @@
     "@tool/asciidoc-viewer": "workspace:*",
     "@tool/aspect-ratio-calculator": "workspace:*",
     "@tool/ass-subtitle-preview": "workspace:*",
+    "@tool/attendance-calculator": "workspace:*",
     "@tool/audio-converter": "workspace:*",
     "@tool/audio-equalizer": "workspace:*",
     "@tool/audio-fade-in-out": "workspace:*",

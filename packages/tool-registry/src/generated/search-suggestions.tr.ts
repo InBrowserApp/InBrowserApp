@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "math",
+    name: "Ders Devam Oranı Hesaplama",
+    slug: "attendance-calculator",
+  },
+  {
     category: "audio",
     name: "Ses Dönüştürücü",
     slug: "audio-converter",
