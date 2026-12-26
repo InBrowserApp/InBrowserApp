@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Kansen met dobbelstenen berekenen",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Online dobbelstenen gooien",
     slug: "dice-roller",

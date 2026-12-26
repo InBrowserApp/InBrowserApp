@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณความน่าจะเป็นของลูกเต๋า",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "ทอยลูกเต๋าออนไลน์",
     slug: "dice-roller",

@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính xác suất xúc xắc",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Gieo xúc xắc trực tuyến",
     slug: "dice-roller",

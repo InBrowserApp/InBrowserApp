@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de probabilidade de dados",
+  "description": "Calcule a probabilidade de obter exatamente, pelo menos ou no máximo uma soma desejada. Compare as somas com contagens exatas de resultados e um gráfico de distribuição."
+}

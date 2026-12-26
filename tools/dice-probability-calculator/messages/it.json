@@ -1,0 +1,18 @@
+{
+  "count": "Numero di dadi",
+  "sides": "Facce per dado",
+  "target": "Somma obiettivo",
+  "range": "Somme possibili",
+  "invalid": "Inserisci un numero intero da 0 a 9999.",
+  "exact": "Esattamente",
+  "atLeast": "Almeno",
+  "atMost": "Al massimo",
+  "distribution": "Distribuzione delle somme",
+  "sum": "Somma",
+  "ways": "Risultati",
+  "probability": "Probabilità",
+  "reset": "Reimposta",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

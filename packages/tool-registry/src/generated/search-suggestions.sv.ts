@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna sannolikhet för tärningskast",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Kasta tärning online",
     slug: "dice-roller",

@@ -1,0 +1,18 @@
+{
+  "count": "Number of dice",
+  "sides": "Sides per die",
+  "target": "Target sum",
+  "range": "Possible sums",
+  "invalid": "Enter a whole number from 0 to 9999.",
+  "exact": "Exactly",
+  "atLeast": "At least",
+  "atMost": "At most",
+  "distribution": "Sum distribution",
+  "sum": "Sum",
+  "ways": "Outcomes",
+  "probability": "Probability",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

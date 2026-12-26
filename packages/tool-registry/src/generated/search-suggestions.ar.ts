@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة احتمالات رمي النرد",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "رمي النرد أونلاين",
     slug: "dice-roller",

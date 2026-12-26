@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di probabilità dei dadi",
+  "description": "Calcola la probabilità di ottenere esattamente, almeno o al massimo una somma obiettivo. Confronta le somme con conteggi esatti dei risultati e un grafico della distribuzione."
+}

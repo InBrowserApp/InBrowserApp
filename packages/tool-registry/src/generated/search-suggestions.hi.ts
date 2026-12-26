@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "पासा प्रायिकता कैलकुलेटर",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "ऑनलाइन पासा फेंकें",
     slug: "dice-roller",

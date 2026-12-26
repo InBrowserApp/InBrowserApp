@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "주사위 확률 계산기",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "온라인 주사위 굴리기",
     slug: "dice-roller",

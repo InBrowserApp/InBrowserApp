@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator szans w rzucie kośćmi",
+  "description": "Oblicz prawdopodobieństwo uzyskania sumy dokładnie równej, co najmniej lub co najwyżej zadanej wartości. Porównaj sumy na podstawie dokładnej liczby wyników i wykresu rozkładu."
+}

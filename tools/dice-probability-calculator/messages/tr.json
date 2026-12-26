@@ -1,0 +1,18 @@
+{
+  "count": "Zar sayısı",
+  "sides": "Zar başına yüz sayısı",
+  "target": "Hedef toplam",
+  "range": "Olası toplamlar",
+  "invalid": "0 ile 9999 arasında bir tam sayı girin.",
+  "exact": "Tam olarak",
+  "atLeast": "En az",
+  "atMost": "En çok",
+  "distribution": "Toplam dağılımı",
+  "sum": "Toplam",
+  "ways": "Sonuçlar",
+  "probability": "Olasılık",
+  "reset": "Sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

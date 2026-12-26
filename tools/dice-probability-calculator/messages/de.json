@@ -1,0 +1,18 @@
+{
+  "count": "Anzahl der Würfel",
+  "sides": "Seiten pro Würfel",
+  "target": "Zielsumme",
+  "range": "Mögliche Summen",
+  "invalid": "Gib eine ganze Zahl von 0 bis 9999 ein.",
+  "exact": "Genau",
+  "atLeast": "Mindestens",
+  "atMost": "Höchstens",
+  "distribution": "Summenverteilung",
+  "sum": "Summe",
+  "ways": "Ergebnisse",
+  "probability": "Wahrscheinlichkeit",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

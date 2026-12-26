@@ -1,0 +1,18 @@
+{
+  "count": "Número de dados",
+  "sides": "Caras por dado",
+  "target": "Suma objetivo",
+  "range": "Sumas posibles",
+  "invalid": "Introduce un número entero entre 0 y 9999.",
+  "exact": "Exactamente",
+  "atLeast": "Al menos",
+  "atMost": "Como máximo",
+  "distribution": "Distribución de sumas",
+  "sum": "Suma",
+  "ways": "Resultados",
+  "probability": "Probabilidad",
+  "reset": "Restablecer",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

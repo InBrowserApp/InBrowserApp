@@ -1,0 +1,18 @@
+{
+  "count": "Số xúc xắc",
+  "sides": "Số mặt mỗi viên",
+  "target": "Tổng mục tiêu",
+  "range": "Các tổng có thể",
+  "invalid": "Nhập số nguyên từ 0 đến 9999.",
+  "exact": "Đúng",
+  "atLeast": "Ít nhất",
+  "atMost": "Nhiều nhất",
+  "distribution": "Phân phối tổng điểm",
+  "sum": "Tổng",
+  "ways": "Số kết quả",
+  "probability": "Xác suất",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

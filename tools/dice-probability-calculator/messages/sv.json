@@ -1,0 +1,18 @@
+{
+  "count": "Antal tärningar",
+  "sides": "Sidor per tärning",
+  "target": "Målsumma",
+  "range": "Möjliga summor",
+  "invalid": "Ange ett heltal från 0 till 9999.",
+  "exact": "Exakt",
+  "atLeast": "Minst",
+  "atMost": "Högst",
+  "distribution": "Summornas fördelning",
+  "sum": "Summa",
+  "ways": "Utfall",
+  "probability": "Sannolikhet",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

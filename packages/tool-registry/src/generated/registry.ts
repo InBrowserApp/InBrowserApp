@@ -43190,6 +43190,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unit-converter", "scientific-calculator"],
   },
   {
+    slug: "dice-probability-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dices",
+    tags: [
+      "dice probability",
+      "dice odds",
+      "dice sum",
+      "2d6",
+      "3d6",
+      "d20",
+      "tabletop",
+      "RPG",
+      "probability distribution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة احتمالات رمي النرد",
+        description:
+          "احسب احتمال أن يساوي مجموع النرد قيمة محددة تمامًا أو أن يكون على الأقل أو على الأكثر تلك القيمة. قارن المجاميع باستخدام أعداد النتائج الدقيقة ومخطط التوزيع.",
+      },
+      de: {
+        name: "Wahrscheinlichkeit beim Würfeln",
+        description:
+          "Berechne die Wahrscheinlichkeit, eine Zielsumme genau, mindestens oder höchstens zu würfeln. Vergleiche Würfelsummen anhand exakter Ergebniszahlen und eines Verteilungsdiagramms.",
+      },
+      en: {
+        name: "Dice Probability Calculator",
+        description:
+          "Find the probability of rolling exactly, at least or at most a target sum. Compare dice totals with exact outcome counts and a distribution chart.",
+      },
+      es: {
+        name: "Calculadora de probabilidad de dados",
+        description:
+          "Calcula la probabilidad de obtener exactamente, al menos o como máximo una suma objetivo. Compara las sumas con recuentos exactos de resultados y una gráfica de distribución.",
+      },
+      fr: {
+        name: "Calculateur de probabilité des dés",
+        description:
+          "Calculez la probabilité d’obtenir exactement, au moins ou au plus une somme cible. Comparez les sommes grâce aux nombres exacts de résultats et à un graphique de distribution.",
+      },
+      he: {
+        name: "מחשבון הסתברות להטלת קוביות",
+        description:
+          "חשבו את ההסתברות שסכום הקוביות יהיה בדיוק, לפחות או לכל היותר ערך מסוים. השוו בין הסכומים לפי מספר התוצאות המדויק ותרשים ההתפלגות.",
+      },
+      hi: {
+        name: "पासा प्रायिकता कैलकुलेटर",
+        description:
+          "किसी तय योग के ठीक बराबर, कम से कम या अधिक से अधिक आने की प्रायिकता निकालें। सटीक परिणामों की संख्या और वितरण चार्ट से योगों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Probabilitas Dadu",
+        description:
+          "Hitung probabilitas jumlah mata dadu tepat, setidaknya, atau paling banyak sebesar target. Bandingkan jumlah dengan hitungan hasil yang tepat dan grafik distribusi.",
+      },
+      it: {
+        name: "Calcolatore di probabilità dei dadi",
+        description:
+          "Calcola la probabilità di ottenere esattamente, almeno o al massimo una somma obiettivo. Confronta le somme con conteggi esatti dei risultati e un grafico della distribuzione.",
+      },
+      ja: {
+        name: "サイコロの確率計算機",
+        description:
+          "目の合計が目標値と等しい、以上、以下となる確率を計算し、正確な結果数と分布グラフで比較します。",
+      },
+      ko: {
+        name: "주사위 확률 계산기",
+        description:
+          "눈의 합이 목표값과 정확히 같거나 그 이상 또는 이하일 확률을 구하고, 정확한 결과 수와 분포 차트로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kebarangkalian Dadu",
+        description:
+          "Cari kebarangkalian jumlah mata dadu tepat, sekurang-kurangnya atau paling banyak sebesar sasaran. Bandingkan jumlah dengan bilangan hasil tepat dan carta taburan.",
+      },
+      nl: {
+        name: "Kansen met dobbelstenen berekenen",
+        description:
+          "Bereken de kans om precies, minstens of hoogstens een doelsom te gooien. Vergelijk dobbelsteensommen met exacte aantallen uitkomsten en een verdelingsgrafiek.",
+      },
+      no: {
+        name: "Beregn sannsynlighet for terningkast",
+        description:
+          "Beregn sannsynligheten for å kaste nøyaktig, minst eller høyst en målsum. Sammenlign terningsummer med eksakte antall utfall og et fordelingsdiagram.",
+      },
+      pl: {
+        name: "Kalkulator szans w rzucie kośćmi",
+        description:
+          "Oblicz prawdopodobieństwo uzyskania sumy dokładnie równej, co najmniej lub co najwyżej zadanej wartości. Porównaj sumy na podstawie dokładnej liczby wyników i wykresu rozkładu.",
+      },
+      pt: {
+        name: "Calculadora de probabilidade de dados",
+        description:
+          "Calcule a probabilidade de obter exatamente, pelo menos ou no máximo uma soma desejada. Compare as somas com contagens exatas de resultados e um gráfico de distribuição.",
+      },
+      ru: {
+        name: "Калькулятор вероятности броска костей",
+        description:
+          "Найдите вероятность получить в сумме ровно, не менее или не более заданного числа. Сравните суммы по точному числу исходов и диаграмме распределения.",
+      },
+      sv: {
+        name: "Beräkna sannolikhet för tärningskast",
+        description:
+          "Beräkna sannolikheten att slå exakt, minst eller högst en målsumma. Jämför tärningssummor med exakta antal utfall och ett fördelningsdiagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณความน่าจะเป็นของลูกเต๋า",
+        description:
+          "หาความน่าจะเป็นที่ผลรวมแต้มเท่ากับ อย่างน้อย หรือไม่เกินค่าเป้าหมาย เปรียบเทียบผลรวมด้วยจำนวนผลลัพธ์ที่แน่นอนและกราฟการแจกแจง",
+      },
+      tr: {
+        name: "Zar Olasılığı Hesaplayıcı",
+        description:
+          "Zarların toplamının hedef değere tam eşit, en az veya en çok olma olasılığını bulun. Kesin sonuç sayıları ve dağılım grafiğiyle toplamları karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính xác suất xúc xắc",
+        description:
+          "Tính xác suất tổng điểm xúc xắc bằng đúng, ít nhất hoặc nhiều nhất bằng mục tiêu. So sánh các tổng bằng số kết quả chính xác và biểu đồ phân phối.",
+      },
+      "zh-CN": {
+        name: "骰子概率计算器",
+        description:
+          "计算点数之和恰好、至少或至多达到目标值的概率，通过精确结果数和分布图比较各点数之和。",
+      },
+      "zh-TW": {
+        name: "骰子機率計算機",
+        description:
+          "計算點數總和恰好、至少或至多達到目標值的機率，透過精確結果數和分布圖比較各點數總和。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "dice-roller",
+      "probability-distribution-calculator",
+      "permutation-combination-calculator",
+    ],
+  },
+  {
     slug: "dice-roller",
     category: "random",
     secondaryCategories: ["games"],
@@ -222302,6 +222442,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["unit-converter", "scientific-calculator"],
+  },
+  "dice-probability-calculator": {
+    slug: "dice-probability-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dices",
+    tags: [
+      "dice probability",
+      "dice odds",
+      "dice sum",
+      "2d6",
+      "3d6",
+      "d20",
+      "tabletop",
+      "RPG",
+      "probability distribution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة احتمالات رمي النرد",
+        description:
+          "احسب احتمال أن يساوي مجموع النرد قيمة محددة تمامًا أو أن يكون على الأقل أو على الأكثر تلك القيمة. قارن المجاميع باستخدام أعداد النتائج الدقيقة ومخطط التوزيع.",
+      },
+      de: {
+        name: "Wahrscheinlichkeit beim Würfeln",
+        description:
+          "Berechne die Wahrscheinlichkeit, eine Zielsumme genau, mindestens oder höchstens zu würfeln. Vergleiche Würfelsummen anhand exakter Ergebniszahlen und eines Verteilungsdiagramms.",
+      },
+      en: {
+        name: "Dice Probability Calculator",
+        description:
+          "Find the probability of rolling exactly, at least or at most a target sum. Compare dice totals with exact outcome counts and a distribution chart.",
+      },
+      es: {
+        name: "Calculadora de probabilidad de dados",
+        description:
+          "Calcula la probabilidad de obtener exactamente, al menos o como máximo una suma objetivo. Compara las sumas con recuentos exactos de resultados y una gráfica de distribución.",
+      },
+      fr: {
+        name: "Calculateur de probabilité des dés",
+        description:
+          "Calculez la probabilité d’obtenir exactement, au moins ou au plus une somme cible. Comparez les sommes grâce aux nombres exacts de résultats et à un graphique de distribution.",
+      },
+      he: {
+        name: "מחשבון הסתברות להטלת קוביות",
+        description:
+          "חשבו את ההסתברות שסכום הקוביות יהיה בדיוק, לפחות או לכל היותר ערך מסוים. השוו בין הסכומים לפי מספר התוצאות המדויק ותרשים ההתפלגות.",
+      },
+      hi: {
+        name: "पासा प्रायिकता कैलकुलेटर",
+        description:
+          "किसी तय योग के ठीक बराबर, कम से कम या अधिक से अधिक आने की प्रायिकता निकालें। सटीक परिणामों की संख्या और वितरण चार्ट से योगों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Probabilitas Dadu",
+        description:
+          "Hitung probabilitas jumlah mata dadu tepat, setidaknya, atau paling banyak sebesar target. Bandingkan jumlah dengan hitungan hasil yang tepat dan grafik distribusi.",
+      },
+      it: {
+        name: "Calcolatore di probabilità dei dadi",
+        description:
+          "Calcola la probabilità di ottenere esattamente, almeno o al massimo una somma obiettivo. Confronta le somme con conteggi esatti dei risultati e un grafico della distribuzione.",
+      },
+      ja: {
+        name: "サイコロの確率計算機",
+        description:
+          "目の合計が目標値と等しい、以上、以下となる確率を計算し、正確な結果数と分布グラフで比較します。",
+      },
+      ko: {
+        name: "주사위 확률 계산기",
+        description:
+          "눈의 합이 목표값과 정확히 같거나 그 이상 또는 이하일 확률을 구하고, 정확한 결과 수와 분포 차트로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kebarangkalian Dadu",
+        description:
+          "Cari kebarangkalian jumlah mata dadu tepat, sekurang-kurangnya atau paling banyak sebesar sasaran. Bandingkan jumlah dengan bilangan hasil tepat dan carta taburan.",
+      },
+      nl: {
+        name: "Kansen met dobbelstenen berekenen",
+        description:
+          "Bereken de kans om precies, minstens of hoogstens een doelsom te gooien. Vergelijk dobbelsteensommen met exacte aantallen uitkomsten en een verdelingsgrafiek.",
+      },
+      no: {
+        name: "Beregn sannsynlighet for terningkast",
+        description:
+          "Beregn sannsynligheten for å kaste nøyaktig, minst eller høyst en målsum. Sammenlign terningsummer med eksakte antall utfall og et fordelingsdiagram.",
+      },
+      pl: {
+        name: "Kalkulator szans w rzucie kośćmi",
+        description:
+          "Oblicz prawdopodobieństwo uzyskania sumy dokładnie równej, co najmniej lub co najwyżej zadanej wartości. Porównaj sumy na podstawie dokładnej liczby wyników i wykresu rozkładu.",
+      },
+      pt: {
+        name: "Calculadora de probabilidade de dados",
+        description:
+          "Calcule a probabilidade de obter exatamente, pelo menos ou no máximo uma soma desejada. Compare as somas com contagens exatas de resultados e um gráfico de distribuição.",
+      },
+      ru: {
+        name: "Калькулятор вероятности броска костей",
+        description:
+          "Найдите вероятность получить в сумме ровно, не менее или не более заданного числа. Сравните суммы по точному числу исходов и диаграмме распределения.",
+      },
+      sv: {
+        name: "Beräkna sannolikhet för tärningskast",
+        description:
+          "Beräkna sannolikheten att slå exakt, minst eller högst en målsumma. Jämför tärningssummor med exakta antal utfall och ett fördelningsdiagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณความน่าจะเป็นของลูกเต๋า",
+        description:
+          "หาความน่าจะเป็นที่ผลรวมแต้มเท่ากับ อย่างน้อย หรือไม่เกินค่าเป้าหมาย เปรียบเทียบผลรวมด้วยจำนวนผลลัพธ์ที่แน่นอนและกราฟการแจกแจง",
+      },
+      tr: {
+        name: "Zar Olasılığı Hesaplayıcı",
+        description:
+          "Zarların toplamının hedef değere tam eşit, en az veya en çok olma olasılığını bulun. Kesin sonuç sayıları ve dağılım grafiğiyle toplamları karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính xác suất xúc xắc",
+        description:
+          "Tính xác suất tổng điểm xúc xắc bằng đúng, ít nhất hoặc nhiều nhất bằng mục tiêu. So sánh các tổng bằng số kết quả chính xác và biểu đồ phân phối.",
+      },
+      "zh-CN": {
+        name: "骰子概率计算器",
+        description:
+          "计算点数之和恰好、至少或至多达到目标值的概率，通过精确结果数和分布图比较各点数之和。",
+      },
+      "zh-TW": {
+        name: "骰子機率計算機",
+        description:
+          "計算點數總和恰好、至少或至多達到目標值的機率，透過精確結果數和分布圖比較各點數總和。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "dice-roller",
+      "probability-distribution-calculator",
+      "permutation-combination-calculator",
+    ],
   },
   "dice-roller": {
     slug: "dice-roller",

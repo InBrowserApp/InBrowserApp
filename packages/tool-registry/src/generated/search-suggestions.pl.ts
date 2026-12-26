@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator szans w rzucie kośćmi",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Rzut kostką online",
     slug: "dice-roller",

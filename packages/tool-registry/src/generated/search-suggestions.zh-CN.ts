@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "骰子概率计算器",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "在线掷骰子",
     slug: "dice-roller",

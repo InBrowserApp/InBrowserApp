@@ -420,6 +420,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/destination-point-calculator/page"),
   "device-information": () => import("@tool/device-information/page"),
   "dew-point-calculator": () => import("@tool/dew-point-calculator/page"),
+  "dice-probability-calculator": () =>
+    import("@tool/dice-probability-calculator/page"),
   "dice-roller": () => import("@tool/dice-roller/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "dimensional-weight-calculator": () =>
