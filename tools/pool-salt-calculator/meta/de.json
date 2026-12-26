@@ -1,0 +1,4 @@
+{
+  "name": "Pool-Salzrechner",
+  "description": "Berechne die benötigte Salzmenge in Kilogramm und Pfund. Gib Wasservolumen sowie gemessenen und gewünschten Salzgehalt in ppm oder g/L ein."
+}

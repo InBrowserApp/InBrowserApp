@@ -1,0 +1,21 @@
+{
+  "inputs": "Poolwasser",
+  "volume": "Wasservolumen",
+  "unit": "Volumeneinheit",
+  "us": "US-Gallonen",
+  "imperial": "Imperiale Gallonen",
+  "salinity": "Salzkonzentration",
+  "current": "Gemessen",
+  "target": "Zielwert",
+  "hint": "Verwende den Zielwert aus der Anleitung deiner Salzelektrolyseanlage.",
+  "result": "Salz zugeben",
+  "gap": "Erforderliche Erhöhung",
+  "equal": "Der Messwert entspricht dem Zielwert. Kein Salz nötig.",
+  "high": "Der Messwert liegt über dem Zielwert. Gib kein Salz zu. Prüfe den Messwert und die Anleitung.",
+  "note": "Gib Salz schrittweise zu. Lass es sich auflösen und zirkulieren und miss erneut, bevor du mehr zugibst.",
+  "empty": "Gib das Volumen und beide Salzwerte ein.",
+  "invalid": "Gib null oder eine positive Zahl ein.",
+  "positive": "Gib ein Volumen größer als null ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren"
+}

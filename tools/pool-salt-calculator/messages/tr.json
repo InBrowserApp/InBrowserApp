@@ -1,0 +1,21 @@
+{
+  "inputs": "Havuz suyu",
+  "volume": "Su hacmi",
+  "unit": "Hacim birimi",
+  "us": "ABD galonu",
+  "imperial": "İngiliz galonu",
+  "salinity": "Tuz konsantrasyonu",
+  "current": "Ölçülen",
+  "target": "Hedef",
+  "hint": "Tuz klor jeneratörünüzün kılavuzundaki hedefi kullanın.",
+  "result": "Eklenecek tuz",
+  "gap": "Gerekli artış",
+  "equal": "Ölçüm hedefe eşit. Tuz eklemeye gerek yok.",
+  "high": "Ölçüm hedefin üzerinde. Tuz eklemeyin. Ölçümü kontrol edin ve kılavuza başvurun.",
+  "note": "Tuzu aşamalı ekleyin. Çözünüp dolaşmasını bekleyin, daha fazla eklemeden önce tekrar ölçün.",
+  "empty": "Hacmi ve iki tuz seviyesini girin.",
+  "invalid": "Sıfır veya pozitif bir sayı girin.",
+  "positive": "Sıfırdan büyük bir hacim girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle"
+}

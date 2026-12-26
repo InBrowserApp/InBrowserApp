@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Saltkalkulator for basseng",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Beregn bassengvolum",
     slug: "pool-volume-calculator",
   },

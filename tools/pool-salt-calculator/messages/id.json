@@ -1,0 +1,21 @@
+{
+  "inputs": "Air kolam",
+  "volume": "Volume air",
+  "unit": "Satuan volume",
+  "us": "Gal AS",
+  "imperial": "Gal Inggris",
+  "salinity": "Konsentrasi garam",
+  "current": "Terukur",
+  "target": "Target",
+  "hint": "Gunakan target pada panduan klorinator garam Anda.",
+  "result": "Garam yang ditambahkan",
+  "gap": "Kenaikan yang diperlukan",
+  "equal": "Hasil pengukuran sesuai target. Tidak perlu menambah garam.",
+  "high": "Hasil pengukuran di atas target. Jangan tambah garam; ukur ulang dan periksa panduan.",
+  "note": "Tambahkan garam bertahap. Biarkan larut dan bersirkulasi, lalu ukur ulang sebelum menambah lagi.",
+  "empty": "Masukkan volume dan kedua kadar garam.",
+  "invalid": "Masukkan nol atau angka positif.",
+  "positive": "Masukkan volume lebih besar dari nol.",
+  "example": "Muat contoh",
+  "clear": "Hapus"
+}

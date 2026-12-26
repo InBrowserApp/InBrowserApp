@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator soli do basenu",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator objętości basenu",
     slug: "pool-volume-calculator",
   },

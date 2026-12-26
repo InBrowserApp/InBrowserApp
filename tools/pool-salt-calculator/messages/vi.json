@@ -1,0 +1,21 @@
+{
+  "inputs": "Nước hồ bơi",
+  "volume": "Thể tích nước",
+  "unit": "Đơn vị thể tích",
+  "us": "Gallon Mỹ",
+  "imperial": "Gallon Anh",
+  "salinity": "Nồng độ muối",
+  "current": "Đo được",
+  "target": "Mục tiêu",
+  "hint": "Dùng mức mục tiêu trong hướng dẫn của máy điện phân muối.",
+  "result": "Muối cần thêm",
+  "gap": "Mức tăng cần thiết",
+  "equal": "Chỉ số bằng mục tiêu. Không cần thêm muối.",
+  "high": "Chỉ số vượt mục tiêu. Không thêm muối; đo lại và xem hướng dẫn.",
+  "note": "Thêm muối từng đợt. Đợi tan và tuần hoàn, rồi đo lại trước khi thêm.",
+  "empty": "Nhập thể tích nước và hai mức muối.",
+  "invalid": "Nhập số không hoặc số dương.",
+  "positive": "Nhập thể tích lớn hơn không.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa"
+}

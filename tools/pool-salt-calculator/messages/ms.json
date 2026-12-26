@@ -1,0 +1,21 @@
+{
+  "inputs": "Air kolam",
+  "volume": "Isi padu air",
+  "unit": "Unit isi padu",
+  "us": "Gal AS",
+  "imperial": "Gal imperial",
+  "salinity": "Kepekatan garam",
+  "current": "Diukur",
+  "target": "Sasaran",
+  "hint": "Gunakan sasaran dalam manual pengklorin garam anda.",
+  "result": "Garam untuk ditambah",
+  "gap": "Peningkatan diperlukan",
+  "equal": "Bacaan sama dengan sasaran. Garam tidak perlu ditambah.",
+  "high": "Bacaan melebihi sasaran. Jangan tambah garam; uji semula dan rujuk manual.",
+  "note": "Tambah garam secara berperingkat. Biarkan larut dan beredar, kemudian uji semula sebelum menambah lagi.",
+  "empty": "Masukkan isi padu dan kedua-dua kadar garam.",
+  "invalid": "Masukkan sifar atau nombor positif.",
+  "positive": "Masukkan isi padu lebih besar daripada sifar.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan"
+}

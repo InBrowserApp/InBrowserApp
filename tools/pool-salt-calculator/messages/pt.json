@@ -1,0 +1,21 @@
+{
+  "inputs": "Água da piscina",
+  "volume": "Volume de água",
+  "unit": "Unidade de volume",
+  "us": "Gal EUA",
+  "imperial": "Gal imperial",
+  "salinity": "Concentração de sal",
+  "current": "Medida",
+  "target": "Meta",
+  "hint": "Use a meta indicada no manual do seu clorador salino.",
+  "result": "Sal a adicionar",
+  "gap": "Aumento necessário",
+  "equal": "A medição corresponde à meta. Não é necessário adicionar sal.",
+  "high": "A medição está acima da meta. Não adicione sal. Confira a medição e consulte o manual.",
+  "note": "Adicione o sal em etapas. Deixe-o dissolver e circular e meça novamente antes de adicionar mais.",
+  "empty": "Informe o volume e os dois níveis de sal.",
+  "invalid": "Informe zero ou um número positivo.",
+  "positive": "Informe um volume maior que zero.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar"
+}

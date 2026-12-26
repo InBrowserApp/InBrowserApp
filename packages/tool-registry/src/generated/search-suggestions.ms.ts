@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Garam Kolam Renang",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Isi Padu Kolam Renang",
     slug: "pool-volume-calculator",
   },

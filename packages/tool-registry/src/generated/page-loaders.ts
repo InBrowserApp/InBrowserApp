@@ -1146,6 +1146,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "polygon-area-perimeter-calculator": () =>
     import("@tool/polygon-area-perimeter-calculator/page"),
   "pomodoro-timer": () => import("@tool/pomodoro-timer/page"),
+  "pool-salt-calculator": () => import("@tool/pool-salt-calculator/page"),
   "pool-volume-calculator": () => import("@tool/pool-volume-calculator/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),
   "portfolio-rebalancing-calculator": () =>

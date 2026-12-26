@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Zwembadzout berekenen",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Zwembadvolume calculator",
     slug: "pool-volume-calculator",
   },

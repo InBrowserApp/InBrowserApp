@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "수영장 소금 투입량 계산기",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "수영장 물 부피 계산기",
     slug: "pool-volume-calculator",
   },

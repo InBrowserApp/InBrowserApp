@@ -122481,6 +122481,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pool-salt-calculator",
+    category: "math",
+    icon: "waves-ladder",
+    tags: [
+      "pool salt calculator",
+      "saltwater pool",
+      "salt chlorinator",
+      "salinity",
+      "ppm",
+      "pool maintenance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ملح المسبح",
+        description:
+          "احسب كمية الملح التي تحتاج إضافتها إلى المسبح بالكيلوغرام والرطل، بإدخال حجم الماء والملوحة المقاسة والمستهدفة بوحدة ppm أو غ/لتر.",
+      },
+      de: {
+        name: "Pool-Salzrechner",
+        description:
+          "Berechne die benötigte Salzmenge in Kilogramm und Pfund. Gib Wasservolumen sowie gemessenen und gewünschten Salzgehalt in ppm oder g/L ein.",
+      },
+      en: {
+        name: "Pool Salt Calculator",
+        description:
+          "Find how much salt to add to your pool in kilograms and pounds. Enter water volume and the measured and target salt levels in ppm or g/L.",
+      },
+      es: {
+        name: "Calculadora de sal para piscina",
+        description:
+          "Calcula cuánta sal añadir en kilogramos y libras. Introduce el volumen de agua y los niveles de sal medido y deseado en ppm o g/L.",
+      },
+      fr: {
+        name: "Calculateur de sel pour piscine",
+        description:
+          "Calculez la quantité de sel à ajouter en kilogrammes et en livres. Saisissez le volume d’eau et les taux de sel mesuré et souhaité en ppm ou g/L.",
+      },
+      he: {
+        name: "מחשבון מלח לבריכה",
+        description:
+          "חשבו כמה מלח להוסיף לבריכה בקילוגרמים ובליברות. הזינו נפח מים וריכוז מלח נמדד ורצוי ב־ppm או בגרם לליטר.",
+      },
+      hi: {
+        name: "पूल नमक कैलकुलेटर",
+        description:
+          "पूल में मिलाने के लिए नमक की मात्रा किलोग्राम और पाउंड में जानें। पानी का आयतन और मापा व लक्ष्य लवण स्तर ppm या g/L में दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Garam Kolam Renang",
+        description:
+          "Hitung jumlah garam dalam kilogram dan pon dari volume air serta kadar garam terukur dan target dalam ppm atau g/L.",
+      },
+      it: {
+        name: "Calcolatore del sale per piscina",
+        description:
+          "Calcola quanto sale aggiungere in chilogrammi e libbre. Inserisci il volume d’acqua e i livelli di sale misurato e desiderato in ppm o g/L.",
+      },
+      ja: {
+        name: "プールの塩投入量計算機",
+        description:
+          "プールの水量と実測・目標塩分濃度（ppmまたはg/L）から、必要な塩の量をkgとポンドで計算します。",
+      },
+      ko: {
+        name: "수영장 소금 투입량 계산기",
+        description:
+          "수영장 물의 양과 측정·목표 염도(ppm 또는 g/L)로 추가할 소금의 양을 kg과 파운드로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Garam Kolam Renang",
+        description:
+          "Kira jumlah garam dalam kilogram dan paun daripada isi padu air serta kadar garam yang diukur dan disasarkan dalam ppm atau g/L.",
+      },
+      nl: {
+        name: "Zwembadzout berekenen",
+        description:
+          "Bereken hoeveel zout je moet toevoegen in kilogram en pond. Voer het watervolume en het gemeten en gewenste zoutgehalte in ppm of g/L in.",
+      },
+      no: {
+        name: "Saltkalkulator for basseng",
+        description:
+          "Finn ut hvor mye salt du skal tilsette i bassenget, i kilogram og pund. Oppgi vannvolum og målt og ønsket saltnivå i ppm eller g/L.",
+      },
+      pl: {
+        name: "Kalkulator soli do basenu",
+        description:
+          "Oblicz ilość soli do dodania do basenu w kilogramach i funtach. Podaj objętość wody oraz zmierzone i docelowe zasolenie w ppm lub g/l.",
+      },
+      pt: {
+        name: "Calculadora de sal para piscina",
+        description:
+          "Calcule quanto sal adicionar em quilogramas e libras. Informe o volume de água e os níveis de sal medido e desejado em ppm ou g/L.",
+      },
+      ru: {
+        name: "Калькулятор соли для бассейна",
+        description:
+          "Узнайте, сколько соли добавить в бассейн, в килограммах и фунтах. Укажите объём воды, измеренную и целевую солёность в ppm или г/л.",
+      },
+      sv: {
+        name: "Saltkalkylator för pool",
+        description:
+          "Beräkna hur mycket salt du ska tillsätta i kilogram och pund. Ange vattenvolym samt uppmätt och önskad salthalt i ppm eller g/L.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณเกลือสระว่ายน้ำ",
+        description:
+          "คำนวณปริมาณเกลือที่ต้องเติมเป็นกิโลกรัมและปอนด์จากปริมาตรน้ำและระดับเกลือที่วัดได้กับเป้าหมาย หน่วย ppm หรือ g/L",
+      },
+      tr: {
+        name: "Havuz Tuzu Hesaplayıcı",
+        description:
+          "Havuza eklenecek tuzu kilogram ve libre cinsinden bulun. Su hacmini ve ölçülen ve hedef tuz seviyelerini ppm veya g/L olarak girin.",
+      },
+      vi: {
+        name: "Công cụ tính lượng muối hồ bơi",
+        description:
+          "Tính lượng muối cần thêm theo kg và pound từ thể tích nước và nồng độ muối đo được, mục tiêu theo ppm hoặc g/L.",
+      },
+      "zh-CN": {
+        name: "泳池加盐量计算器",
+        description:
+          "输入泳池水量及实测和目标盐度（ppm 或 g/L），计算需要添加的盐量，结果以千克和磅显示。",
+      },
+      "zh-TW": {
+        name: "泳池加鹽量計算機",
+        description:
+          "輸入泳池水量及實測與目標鹽度（ppm 或 g/L），計算需添加的鹽量，結果以公斤和磅顯示。",
+      },
+    },
+    relatedTools: [
+      "pool-volume-calculator",
+      "unit-converter",
+      "solution-concentration-calculator",
+    ],
+  },
+  {
     slug: "pool-volume-calculator",
     category: "math",
     icon: "droplets",
@@ -297443,6 +297578,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "stopwatch",
       "work-hours-calculator",
       "duration-calculator",
+    ],
+  },
+  "pool-salt-calculator": {
+    slug: "pool-salt-calculator",
+    category: "math",
+    icon: "waves-ladder",
+    tags: [
+      "pool salt calculator",
+      "saltwater pool",
+      "salt chlorinator",
+      "salinity",
+      "ppm",
+      "pool maintenance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ملح المسبح",
+        description:
+          "احسب كمية الملح التي تحتاج إضافتها إلى المسبح بالكيلوغرام والرطل، بإدخال حجم الماء والملوحة المقاسة والمستهدفة بوحدة ppm أو غ/لتر.",
+      },
+      de: {
+        name: "Pool-Salzrechner",
+        description:
+          "Berechne die benötigte Salzmenge in Kilogramm und Pfund. Gib Wasservolumen sowie gemessenen und gewünschten Salzgehalt in ppm oder g/L ein.",
+      },
+      en: {
+        name: "Pool Salt Calculator",
+        description:
+          "Find how much salt to add to your pool in kilograms and pounds. Enter water volume and the measured and target salt levels in ppm or g/L.",
+      },
+      es: {
+        name: "Calculadora de sal para piscina",
+        description:
+          "Calcula cuánta sal añadir en kilogramos y libras. Introduce el volumen de agua y los niveles de sal medido y deseado en ppm o g/L.",
+      },
+      fr: {
+        name: "Calculateur de sel pour piscine",
+        description:
+          "Calculez la quantité de sel à ajouter en kilogrammes et en livres. Saisissez le volume d’eau et les taux de sel mesuré et souhaité en ppm ou g/L.",
+      },
+      he: {
+        name: "מחשבון מלח לבריכה",
+        description:
+          "חשבו כמה מלח להוסיף לבריכה בקילוגרמים ובליברות. הזינו נפח מים וריכוז מלח נמדד ורצוי ב־ppm או בגרם לליטר.",
+      },
+      hi: {
+        name: "पूल नमक कैलकुलेटर",
+        description:
+          "पूल में मिलाने के लिए नमक की मात्रा किलोग्राम और पाउंड में जानें। पानी का आयतन और मापा व लक्ष्य लवण स्तर ppm या g/L में दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Garam Kolam Renang",
+        description:
+          "Hitung jumlah garam dalam kilogram dan pon dari volume air serta kadar garam terukur dan target dalam ppm atau g/L.",
+      },
+      it: {
+        name: "Calcolatore del sale per piscina",
+        description:
+          "Calcola quanto sale aggiungere in chilogrammi e libbre. Inserisci il volume d’acqua e i livelli di sale misurato e desiderato in ppm o g/L.",
+      },
+      ja: {
+        name: "プールの塩投入量計算機",
+        description:
+          "プールの水量と実測・目標塩分濃度（ppmまたはg/L）から、必要な塩の量をkgとポンドで計算します。",
+      },
+      ko: {
+        name: "수영장 소금 투입량 계산기",
+        description:
+          "수영장 물의 양과 측정·목표 염도(ppm 또는 g/L)로 추가할 소금의 양을 kg과 파운드로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Garam Kolam Renang",
+        description:
+          "Kira jumlah garam dalam kilogram dan paun daripada isi padu air serta kadar garam yang diukur dan disasarkan dalam ppm atau g/L.",
+      },
+      nl: {
+        name: "Zwembadzout berekenen",
+        description:
+          "Bereken hoeveel zout je moet toevoegen in kilogram en pond. Voer het watervolume en het gemeten en gewenste zoutgehalte in ppm of g/L in.",
+      },
+      no: {
+        name: "Saltkalkulator for basseng",
+        description:
+          "Finn ut hvor mye salt du skal tilsette i bassenget, i kilogram og pund. Oppgi vannvolum og målt og ønsket saltnivå i ppm eller g/L.",
+      },
+      pl: {
+        name: "Kalkulator soli do basenu",
+        description:
+          "Oblicz ilość soli do dodania do basenu w kilogramach i funtach. Podaj objętość wody oraz zmierzone i docelowe zasolenie w ppm lub g/l.",
+      },
+      pt: {
+        name: "Calculadora de sal para piscina",
+        description:
+          "Calcule quanto sal adicionar em quilogramas e libras. Informe o volume de água e os níveis de sal medido e desejado em ppm ou g/L.",
+      },
+      ru: {
+        name: "Калькулятор соли для бассейна",
+        description:
+          "Узнайте, сколько соли добавить в бассейн, в килограммах и фунтах. Укажите объём воды, измеренную и целевую солёность в ppm или г/л.",
+      },
+      sv: {
+        name: "Saltkalkylator för pool",
+        description:
+          "Beräkna hur mycket salt du ska tillsätta i kilogram och pund. Ange vattenvolym samt uppmätt och önskad salthalt i ppm eller g/L.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณเกลือสระว่ายน้ำ",
+        description:
+          "คำนวณปริมาณเกลือที่ต้องเติมเป็นกิโลกรัมและปอนด์จากปริมาตรน้ำและระดับเกลือที่วัดได้กับเป้าหมาย หน่วย ppm หรือ g/L",
+      },
+      tr: {
+        name: "Havuz Tuzu Hesaplayıcı",
+        description:
+          "Havuza eklenecek tuzu kilogram ve libre cinsinden bulun. Su hacmini ve ölçülen ve hedef tuz seviyelerini ppm veya g/L olarak girin.",
+      },
+      vi: {
+        name: "Công cụ tính lượng muối hồ bơi",
+        description:
+          "Tính lượng muối cần thêm theo kg và pound từ thể tích nước và nồng độ muối đo được, mục tiêu theo ppm hoặc g/L.",
+      },
+      "zh-CN": {
+        name: "泳池加盐量计算器",
+        description:
+          "输入泳池水量及实测和目标盐度（ppm 或 g/L），计算需要添加的盐量，结果以千克和磅显示。",
+      },
+      "zh-TW": {
+        name: "泳池加鹽量計算機",
+        description:
+          "輸入泳池水量及實測與目標鹽度（ppm 或 g/L），計算需添加的鹽量，結果以公斤和磅顯示。",
+      },
+    },
+    relatedTools: [
+      "pool-volume-calculator",
+      "unit-converter",
+      "solution-concentration-calculator",
     ],
   },
   "pool-volume-calculator": {

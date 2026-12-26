@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Pool Salt Calculator",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Pool Volume Calculator",
     slug: "pool-volume-calculator",
   },

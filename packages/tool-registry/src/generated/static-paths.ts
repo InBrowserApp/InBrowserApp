@@ -84182,6 +84182,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pool-salt-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "de",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "en",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "es",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "he",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "id",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "it",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "no",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "th",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pool-salt-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pool-volume-calculator",
     language: "ar",
   },

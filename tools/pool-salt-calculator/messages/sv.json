@@ -1,0 +1,21 @@
+{
+  "inputs": "Poolvatten",
+  "volume": "Vattenvolym",
+  "unit": "Volymenhet",
+  "us": "US gal",
+  "imperial": "Imperial gal",
+  "salinity": "Saltkoncentration",
+  "current": "Uppmätt",
+  "target": "Målvärde",
+  "hint": "Använd målvärdet i saltklorinatorns manual.",
+  "result": "Salt att tillsätta",
+  "gap": "Ökning som behövs",
+  "equal": "Mätvärdet motsvarar målvärdet. Inget salt behövs.",
+  "high": "Mätvärdet ligger över målvärdet. Tillsätt inget salt. Kontrollera mätvärdet och läs manualen.",
+  "note": "Tillsätt saltet i omgångar. Låt det lösas upp och cirkulera och mät igen innan du tillsätter mer.",
+  "empty": "Ange volymen och båda salthalterna.",
+  "invalid": "Ange noll eller ett positivt tal.",
+  "positive": "Ange en volym större än noll.",
+  "example": "Ladda exempel",
+  "clear": "Rensa"
+}

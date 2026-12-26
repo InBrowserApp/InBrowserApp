@@ -1,0 +1,21 @@
+{
+  "inputs": "Woda w basenie",
+  "volume": "Objętość wody",
+  "unit": "Jednostka objętości",
+  "us": "Galon amerykański",
+  "imperial": "Galon imperialny",
+  "salinity": "Stężenie soli",
+  "current": "Zmierzone",
+  "target": "Docelowe",
+  "hint": "Użyj poziomu docelowego z instrukcji chloratora solnego.",
+  "result": "Sól do dodania",
+  "gap": "Potrzebny wzrost",
+  "equal": "Pomiar odpowiada wartości docelowej. Nie trzeba dodawać soli.",
+  "high": "Pomiar przekracza wartość docelową. Nie dodawaj soli. Sprawdź pomiar i instrukcję.",
+  "note": "Dodawaj sól etapami. Pozwól jej się rozpuścić i wymieszać, a przed kolejną porcją ponownie wykonaj pomiar.",
+  "empty": "Podaj objętość i oba poziomy soli.",
+  "invalid": "Podaj zero lub liczbę dodatnią.",
+  "positive": "Podaj objętość większą od zera.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść"
+}

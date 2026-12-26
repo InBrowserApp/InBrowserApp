@@ -1,0 +1,21 @@
+{
+  "inputs": "Pool water",
+  "volume": "Water volume",
+  "unit": "Volume unit",
+  "us": "US gal",
+  "imperial": "Imp gal",
+  "salinity": "Salt concentration",
+  "current": "Measured",
+  "target": "Target",
+  "hint": "Use the target in your salt chlorinator manual.",
+  "result": "Salt to add",
+  "gap": "Increase needed",
+  "equal": "The reading matches the target. No salt needed.",
+  "high": "The reading is above target. Do not add salt. Check the reading and consult the manual.",
+  "note": "Add salt in stages. Let it dissolve and circulate, then test again before adding more.",
+  "empty": "Enter the volume and both salt levels.",
+  "invalid": "Enter zero or a positive number.",
+  "positive": "Enter a volume greater than zero.",
+  "example": "Load example",
+  "clear": "Clear"
+}

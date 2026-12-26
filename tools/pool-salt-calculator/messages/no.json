@@ -1,0 +1,21 @@
+{
+  "inputs": "Bassengvann",
+  "volume": "Vannvolum",
+  "unit": "Volumenhet",
+  "us": "Amerikanske gallon",
+  "imperial": "Britiske gallon",
+  "salinity": "Saltkonsentrasjon",
+  "current": "Målt",
+  "target": "Ønsket",
+  "hint": "Bruk ønsket nivå fra håndboken til saltklorinatoren.",
+  "result": "Salt som skal tilsettes",
+  "gap": "Nødvendig økning",
+  "equal": "Målingen er lik ønsket nivå. Du trenger ikke tilsette salt.",
+  "high": "Målingen er over ønsket nivå. Ikke tilsett salt. Kontroller målingen og se i håndboken.",
+  "note": "Tilsett salt litt om gangen. La det løse seg opp og sirkulere, og mål på nytt før du tilsetter mer.",
+  "empty": "Oppgi volumet og begge saltnivåene.",
+  "invalid": "Oppgi null eller et positivt tall.",
+  "positive": "Oppgi et volum større enn null.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm"
+}

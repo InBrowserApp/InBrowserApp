@@ -4579,6 +4579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "泳池加鹽量計算機",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "泳池容積計算機",
     slug: "pool-volume-calculator",
   },
