@@ -5273,6 +5273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องสร้างใบงานการบอกเวลา",
+    slug: "telling-time-worksheet-generator",
+  },
+  {
     category: "random",
     name: "ตัวสร้างที่อยู่อีเมลทดสอบ",
     slug: "test-email-address-generator",

@@ -5273,6 +5273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "math",
+    name: "Werkblad klokkijken maken",
+    slug: "telling-time-worksheet-generator",
+  },
+  {
     category: "random",
     name: "Generator voor test-e-mailadressen",
     slug: "test-email-address-generator",

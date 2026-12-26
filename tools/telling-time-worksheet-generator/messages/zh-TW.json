@@ -1,0 +1,22 @@
+{
+  "mode": "練習方式",
+  "read": "看時鐘寫時間",
+  "draw": "畫指針",
+  "step": "時間間隔",
+  "hour": "整點",
+  "half": "半小時",
+  "quarter": "一刻鐘",
+  "five": "5 分鐘",
+  "minute": "1 分鐘",
+  "paper": "紙張大小",
+  "letter": "US Letter",
+  "include": "在第二頁列印答案",
+  "shuffle": "換一組題目",
+  "changed": "已產生新題目。",
+  "print": "列印或儲存 PDF",
+  "sheet": "練習題",
+  "key": "答案",
+  "name": "姓名",
+  "date": "日期",
+  "clock": "鐘面顯示 {time}"
+}

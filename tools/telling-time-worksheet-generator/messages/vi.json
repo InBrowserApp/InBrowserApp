@@ -1,0 +1,22 @@
+{
+  "mode": "Dạng bài",
+  "read": "Đọc giờ",
+  "draw": "Vẽ kim đồng hồ",
+  "step": "Khoảng thời gian",
+  "hour": "Giờ đúng",
+  "half": "30 phút",
+  "quarter": "15 phút",
+  "five": "5 phút",
+  "minute": "1 phút",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "include": "In đáp án ở trang thứ hai",
+  "shuffle": "Tạo đề mới",
+  "changed": "Đã tạo đề mới.",
+  "print": "In hoặc lưu PDF",
+  "sheet": "Phiếu bài tập",
+  "key": "Đáp án",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "clock": "Đồng hồ chỉ {time}"
+}

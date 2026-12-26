@@ -1,0 +1,22 @@
+{
+  "mode": "Etkinlik",
+  "read": "Saatleri oku",
+  "draw": "Akrep ve yelkovanı çiz",
+  "step": "Zaman aralığı",
+  "hour": "Tam saatler",
+  "half": "Yarım saatler",
+  "quarter": "Çeyrek saatler",
+  "five": "5 dakika",
+  "minute": "1 dakika",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "include": "Cevap anahtarını ikinci sayfaya yazdır",
+  "shuffle": "Yeni sorular",
+  "changed": "Yeni sorular oluşturuldu.",
+  "print": "Yazdır veya PDF kaydet",
+  "sheet": "Çalışma kâğıdı",
+  "key": "Cevap anahtarı",
+  "name": "Ad",
+  "date": "Tarih",
+  "clock": "Gösterilen saat {time}"
+}

@@ -1,0 +1,22 @@
+{
+  "mode": "Övning",
+  "read": "Läs av klockorna",
+  "draw": "Rita visarna",
+  "step": "Tidsintervall",
+  "hour": "Hela timmar",
+  "half": "Halvtimmar",
+  "quarter": "Kvartar",
+  "five": "5 minuter",
+  "minute": "1 minut",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "include": "Skriv ut facit på en andra sida",
+  "shuffle": "Nya uppgifter",
+  "changed": "Nya uppgifter skapade.",
+  "print": "Skriv ut eller spara som PDF",
+  "sheet": "Arbetsblad",
+  "key": "Facit",
+  "name": "Namn",
+  "date": "Datum",
+  "clock": "Klockan visar {time}"
+}

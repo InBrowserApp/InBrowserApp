@@ -1,0 +1,22 @@
+{
+  "mode": "Activité",
+  "read": "Lis l’heure",
+  "draw": "Dessine les aiguilles",
+  "step": "Intervalles",
+  "hour": "Heures piles",
+  "half": "Demi-heures",
+  "quarter": "Quarts d’heure",
+  "five": "5 minutes",
+  "minute": "1 minute",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "include": "Imprimer le corrigé sur une deuxième page",
+  "shuffle": "Nouvelles questions",
+  "changed": "Nouvelles questions générées.",
+  "print": "Imprimer ou enregistrer en PDF",
+  "sheet": "Fiche d’exercices",
+  "key": "Corrigé",
+  "name": "Nom",
+  "date": "Date",
+  "clock": "Horloge indiquant {time}"
+}

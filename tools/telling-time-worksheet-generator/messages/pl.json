@@ -1,0 +1,22 @@
+{
+  "mode": "Rodzaj ćwiczenia",
+  "read": "Odczytaj godziny",
+  "draw": "Dorysuj wskazówki",
+  "step": "Odstępy czasu",
+  "hour": "Pełne godziny",
+  "half": "Pół godziny",
+  "quarter": "Kwadrans",
+  "five": "5 minut",
+  "minute": "1 minuta",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "include": "Drukuj odpowiedzi na drugiej stronie",
+  "shuffle": "Nowe zadania",
+  "changed": "Utworzono nowe zadania.",
+  "print": "Drukuj lub zapisz jako PDF",
+  "sheet": "Karta pracy",
+  "key": "Odpowiedzi",
+  "name": "Imię",
+  "date": "Data",
+  "clock": "Zegar wskazujący godzinę {time}"
+}

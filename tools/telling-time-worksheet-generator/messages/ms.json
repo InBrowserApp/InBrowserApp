@@ -1,0 +1,22 @@
+{
+  "mode": "Jenis latihan",
+  "read": "Baca jam",
+  "draw": "Lukis jarum jam",
+  "step": "Sela masa",
+  "hour": "Jam tepat",
+  "half": "Setengah jam",
+  "quarter": "Suku jam",
+  "five": "5 minit",
+  "minute": "1 minit",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "include": "Cetak skema jawapan pada halaman kedua",
+  "shuffle": "Soalan baharu",
+  "changed": "Soalan baharu telah dijana.",
+  "print": "Cetak atau simpan PDF",
+  "sheet": "Lembaran kerja",
+  "key": "Skema jawapan",
+  "name": "Nama",
+  "date": "Tarikh",
+  "clock": "Jam menunjukkan pukul {time}"
+}

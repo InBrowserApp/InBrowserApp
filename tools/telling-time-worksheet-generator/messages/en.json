@@ -1,0 +1,22 @@
+{
+  "mode": "Practice",
+  "read": "Read the clocks",
+  "draw": "Draw the hands",
+  "step": "Time intervals",
+  "hour": "Whole hours",
+  "half": "Half hours",
+  "quarter": "Quarter hours",
+  "five": "5 minutes",
+  "minute": "1 minute",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "include": "Print answer key on a second page",
+  "shuffle": "New questions",
+  "changed": "New questions generated.",
+  "print": "Print or save PDF",
+  "sheet": "Worksheet",
+  "key": "Answer key",
+  "name": "Name",
+  "date": "Date",
+  "clock": "Clock showing {time}"
+}

@@ -1,0 +1,22 @@
+{
+  "mode": "Atividade",
+  "read": "Leia as horas",
+  "draw": "Desenhe os ponteiros",
+  "step": "Intervalos de tempo",
+  "hour": "Horas exatas",
+  "half": "Meias horas",
+  "quarter": "Quartos de hora",
+  "five": "5 minutos",
+  "minute": "1 minuto",
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "include": "Imprimir gabarito em uma segunda página",
+  "shuffle": "Novas questões",
+  "changed": "Novas questões geradas.",
+  "print": "Imprimir ou salvar PDF",
+  "sheet": "Folha de exercícios",
+  "key": "Gabarito",
+  "name": "Nome",
+  "date": "Data",
+  "clock": "Relógio marcando {time}"
+}

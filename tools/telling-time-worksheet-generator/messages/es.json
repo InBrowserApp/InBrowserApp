@@ -1,0 +1,22 @@
+{
+  "mode": "Actividad",
+  "read": "Lee la hora",
+  "draw": "Dibuja las agujas",
+  "step": "Intervalos de tiempo",
+  "hour": "Horas en punto",
+  "half": "Medias horas",
+  "quarter": "Cuartos de hora",
+  "five": "5 minutos",
+  "minute": "1 minuto",
+  "paper": "Tamaño del papel",
+  "letter": "Carta estadounidense",
+  "include": "Imprimir soluciones en una segunda página",
+  "shuffle": "Nuevos ejercicios",
+  "changed": "Se han generado nuevos ejercicios.",
+  "print": "Imprimir o guardar PDF",
+  "sheet": "Ficha de ejercicios",
+  "key": "Soluciones",
+  "name": "Nombre",
+  "date": "Fecha",
+  "clock": "Reloj con la hora {time}"
+}

@@ -1,0 +1,22 @@
+{
+  "mode": "Oefening",
+  "read": "Lees de klok af",
+  "draw": "Teken de wijzers",
+  "step": "Tijdsintervallen",
+  "hour": "Hele uren",
+  "half": "Halve uren",
+  "quarter": "Kwartieren",
+  "five": "5 minuten",
+  "minute": "1 minuut",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "include": "Antwoordblad op een tweede pagina afdrukken",
+  "shuffle": "Nieuwe opgaven",
+  "changed": "Nieuwe opgaven gemaakt.",
+  "print": "Afdrukken of opslaan als PDF",
+  "sheet": "Werkblad",
+  "key": "Antwoordblad",
+  "name": "Naam",
+  "date": "Datum",
+  "clock": "Klok die {time} aangeeft"
+}

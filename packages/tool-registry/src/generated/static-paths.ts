@@ -96970,6 +96970,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "telling-time-worksheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "de",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "en",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "es",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "he",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "id",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "it",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "no",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "th",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "telling-time-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "test-email-address-generator",
     language: "ar",
   },

@@ -136903,6 +136903,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "telling-time-worksheet-generator",
+    category: "math",
+    secondaryCategories: ["time", "pdf"],
+    icon: "clock3",
+    tags: [
+      "telling time worksheets",
+      "analog clock worksheets",
+      "draw clock hands",
+      "read the clock",
+      "time practice",
+      "printable clocks",
+      "answer key",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوراق عمل قراءة الساعة",
+        description:
+          "أنشئ أوراق عمل لتدريب الأطفال على قراءة الساعة أو رسم العقارب. اختر فواصل زمنية من ساعة كاملة إلى دقيقة واحدة، واطبع التمارين مع مفتاح الإجابة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Arbeitsblätter zur Uhrzeit erstellen",
+        description:
+          "Erstelle Arbeitsblätter zum Ablesen der Uhrzeit oder Einzeichnen der Zeiger. Übe ganze Stunden bis hin zu einzelnen Minuten. Mit Lösungen zum Drucken oder als PDF.",
+      },
+      en: {
+        name: "Telling Time Worksheet Generator",
+        description:
+          "Make printable worksheets for reading analog clocks or drawing hands. Choose whole hours through one-minute intervals and print a matching answer key or save a PDF.",
+      },
+      es: {
+        name: "Generador de fichas para aprender las horas",
+        description:
+          "Crea fichas para leer la hora o dibujar las agujas del reloj. Elige desde horas en punto hasta intervalos de un minuto. Imprime o guarda el PDF con soluciones.",
+      },
+      fr: {
+        name: "Générateur de fiches pour lire l’heure",
+        description:
+          "Créez des fiches pour lire l’heure ou dessiner les aiguilles, de l’heure pile à la minute près. Imprimez les exercices avec le corrigé ou enregistrez le PDF.",
+      },
+      he: {
+        name: "מחולל דפי עבודה לקריאת שעון",
+        description:
+          "צרו דפי עבודה לתרגול קריאת שעון מחוגים או ציור מחוגים. בחרו מרווחי זמן משעה שלמה ועד דקה, הדפיסו עם דף תשובות או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "घड़ी पढ़ने की वर्कशीट बनाएँ",
+        description:
+          "घड़ी देखकर समय लिखने या समय के अनुसार सुइयाँ बनाने की वर्कशीट तैयार करें। पूरे घंटे से लेकर एक मिनट तक के अंतराल चुनें और उत्तरमाला सहित प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Generator Lembar Kerja Membaca Jam",
+        description:
+          "Buat lembar kerja untuk berlatih membaca jam analog atau menggambar jarum jam. Pilih dari jam tepat hingga interval satu menit, lalu cetak dengan kunci jawaban atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di schede per imparare a leggere l’orologio",
+        description:
+          "Crea schede per leggere l’ora o disegnare le lancette. Scegli dalle ore esatte agli intervalli di un minuto. Stampa gli esercizi con le soluzioni o salva il PDF.",
+      },
+      ja: {
+        name: "時計の読み方プリント作成",
+        description:
+          "時計を見て時刻を書く問題や、時刻に合わせて針を描く問題を作成。ちょうどの時刻から1分刻みまで選べます。解答付きで印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "시계 보기 학습지 만들기",
+        description:
+          "시계를 보고 시각을 쓰거나 시곗바늘을 그리는 학습지를 만드세요. 정각부터 1분 단위까지 연습할 수 있고 정답지를 함께 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Kerja Membaca Jam",
+        description:
+          "Sediakan lembaran kerja untuk membaca jam analog atau melukis jarum jam. Pilih waktu tepat hingga sela satu minit, kemudian cetak bersama skema jawapan atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Werkblad klokkijken maken",
+        description:
+          "Maak werkbladen om de klok af te lezen of de wijzers te tekenen. Oefen van hele uren tot op de minuut. Druk af met antwoordblad of sla op als pdf.",
+      },
+      no: {
+        name: "Lag arbeidsark om klokka",
+        description:
+          "Lag arbeidsark for å lese av analoge klokker eller tegne viserne. Øv på hele timer og helt ned til ett minutt. Skriv ut med fasit eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator kart pracy do nauki zegara",
+        description:
+          "Przygotuj karty pracy do odczytywania godzin na zegarze i rysowania wskazówek. Wybierz dokładność od godziny do minuty. Wydrukuj zadania z odpowiedziami lub zapisz PDF.",
+      },
+      pt: {
+        name: "Gerador de atividades sobre as horas",
+        description:
+          "Crie atividades para ler as horas no relógio analógico ou desenhar os ponteiros. Escolha de horas exatas a intervalos de um minuto. Imprima com gabarito ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор заданий на определение времени по часам",
+        description:
+          "Подготовьте рабочий лист для печати. Дети определяют время по часам или рисуют стрелки. Выберите шаг от часа до минуты и распечатайте задания с ответами или сохраните PDF.",
+      },
+      sv: {
+        name: "Skapa arbetsblad om klockan",
+        description:
+          "Gör arbetsblad för att läsa av analoga klockor eller rita visarna. Öva på hela timmar ner till enskilda minuter. Skriv ut med facit eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องสร้างใบงานการบอกเวลา",
+        description:
+          "สร้างใบงานฝึกอ่านนาฬิกาแบบเข็มหรือวาดเข็มตามเวลาที่กำหนด เลือกได้ตั้งแต่เวลาเต็มชั่วโมงจนถึงช่วงละ 1 นาที พิมพ์พร้อมเฉลยหรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Saat Okuma Çalışma Kâğıdı Oluşturucu",
+        description:
+          "Analog saatleri okuma veya akrep ve yelkovan çizme etkinlikleri hazırlayın. Tam saatlerden birer dakikalık aralıklara kadar seçim yapın. Cevap anahtarıyla yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo phiếu bài tập xem đồng hồ",
+        description:
+          "Tạo phiếu bài tập đọc giờ trên đồng hồ kim hoặc vẽ kim theo giờ cho sẵn. Luyện từ giờ đúng đến từng phút, in kèm đáp án hoặc lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "认识钟表练习题生成器",
+        description:
+          "生成可打印的认钟表练习题，让孩子看钟写时间或按时间画指针。从整时到每分钟，分级练习，可附答案打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "認識時鐘練習題產生器",
+        description:
+          "製作可列印的看時鐘練習單，讓孩子看鐘面寫時間或依時間畫指針。從整點到每分鐘都能練習，可附上答案列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "test-email-address-generator",
     category: "random",
     icon: "mails",
