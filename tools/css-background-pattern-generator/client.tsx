@@ -10,6 +10,16 @@ export type Messages = typeof english
 const panel = "grid min-w-0 gap-4 rounded-xl border bg-card p-4"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
+const swatches = patterns.map((pattern) => ({
+  pattern,
+  swatch: background({
+    ...initial,
+    pattern,
+    spacing: pattern === "checker" ? 10 : 16,
+    width: pattern === "dots" || pattern === "staggered" ? 4 : 2,
+  }),
+}))
+
 export default function CssBackgroundPatternGenerator({
   messages: m,
 }: {
@@ -101,31 +111,21 @@ export default function CssBackgroundPatternGenerator({
     >
       <section className="top-0 z-10 grid min-w-0 gap-2 rounded-xl border bg-card p-3 lg:col-start-2 lg:row-start-1 lg:p-4 [@media(max-width:63.99rem)_and_(min-height:42rem)]:sticky">
         <h2 className="font-medium">{m.preview}</h2>
-        {bg ? (
+        <div
+          className="overflow-hidden rounded-lg border"
+          style={{
+            background: s.transparent
+              ? "linear-gradient(90deg, #fafafa 50%, #262626 50%)"
+              : undefined,
+          }}
+        >
           <div
-            className="overflow-hidden rounded-lg border"
-            style={{
-              background: s.transparent
-                ? "linear-gradient(90deg, #fafafa 50%, #262626 50%)"
-                : undefined,
-            }}
-          >
-            <div
-              role="img"
-              aria-label={m[s.pattern]}
-              className="h-28 lg:h-72"
-              style={{ background: bg }}
-            />
-          </div>
-        ) : (
-          <p
-            id={id + "error"}
-            role="alert"
-            className="grid h-28 place-content-center text-sm text-destructive lg:h-72"
-          >
-            {m.hex}
-          </p>
-        )}
+            role={bg ? "img" : undefined}
+            aria-label={bg ? m[s.pattern] : undefined}
+            className="h-28 lg:h-72"
+            style={{ background: bg }}
+          />
+        </div>
         {s.transparent && (
           <p className="text-xs text-muted-foreground">{m.overlay}</p>
         )}
@@ -148,7 +148,7 @@ export default function CssBackgroundPatternGenerator({
           </Button>
         </div>
         <div className="grid grid-cols-2 gap-2 min-[380px]:grid-cols-3">
-          {patterns.map((pattern) => (
+          {swatches.map(({ pattern, swatch }) => (
             <Button
               key={pattern}
               variant="outline"
@@ -158,15 +158,7 @@ export default function CssBackgroundPatternGenerator({
             >
               <span
                 className="block h-10 w-full rounded"
-                style={{
-                  background: background({
-                    ...initial,
-                    pattern,
-                    spacing: pattern === "checker" ? 10 : 16,
-                    width:
-                      pattern === "dots" || pattern === "staggered" ? 4 : 2,
-                  }),
-                }}
+                style={{ background: swatch }}
               />
               {m[pattern]}
             </Button>
@@ -187,6 +179,15 @@ export default function CssBackgroundPatternGenerator({
           </Button>
           {color("paper")}
         </div>
+        {!bg && (
+          <p
+            id={id + "error"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
+            {m.hex}
+          </p>
+        )}
         <label className="flex min-h-9 items-center gap-2 text-sm font-medium">
           <input
             type="checkbox"
