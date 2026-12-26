@@ -66,25 +66,33 @@ test("changes units using the match and removes stale results on invalid input",
   screen.getByText("13 AWG")
 })
 
-test("copies the measurement separately from nominal dimensions and resets feedback", async () => {
-  const writeText = vi.fn()
-  vi.stubGlobal("navigator", { clipboard: { writeText } })
-  render(<Client lang="en" messages={m} />)
-  fireEvent.change(screen.getByLabelText(m.from), { target: { value: "area" } })
-  const field = screen.getByLabelText("mm²")
-  fireEvent.change(field, { target: { value: "2.5" } })
-  fireEvent.click(screen.getByText(m.copy))
-  await screen.findByText(m.copied)
-  expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("2.5 mm²\nClosest wire size: 13 AWG")
-  )
-  expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("Cross-sectional area (mm²): 2.624")
-  )
-  fireEvent.change(field, { target: { value: "2.51" } })
-  screen.getByText(m.copy)
-})
-
+test.each(["en", "ar", "he"])(
+  "copies the measurement and resets feedback (%s)",
+  async (lang) => {
+    const writeText = vi.fn()
+    vi.stubGlobal("navigator", { clipboard: { writeText } })
+    render(<Client lang={lang} messages={m} />)
+    fireEvent.change(screen.getByLabelText(m.from), {
+      target: { value: "area" },
+    })
+    const field = screen.getByLabelText("mm²")
+    fireEvent.change(field, { target: { value: "2.5" } })
+    fireEvent.click(screen.getByText(m.copy))
+    await screen.findByText(m.copied)
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining(
+        lang === "en"
+          ? "2.5 mm²\nClosest wire size: 13 AWG"
+          : "\u20662.5 mm²\u2069\nClosest wire size: \u206613 AWG\u2069"
+      )
+    )
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("Cross-sectional area (mm²): 2.624")
+    )
+    fireEvent.change(field, { target: { value: "2.51" } })
+    screen.getByText(m.copy)
+  }
+)
 test("keeps actual measurements separate from nominal gauge dimensions", () => {
   render(<Client lang="en" messages={m} />)
   const switchTo = (value: string) =>

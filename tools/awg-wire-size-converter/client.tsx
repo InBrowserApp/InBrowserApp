@@ -49,12 +49,14 @@ export default function AwgWireSizeConverter({
         : "empty"
   const result = typeof match === "string" ? null : match
   const heading = from === "awg" ? m.size : m.nearest
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = result
     ? [
         ...(from === "awg"
           ? []
-          : [`${m.from}: ${value.trim()} ${units[from]}`]),
-        `${heading}: ${result.awg} AWG`,
+          : [`${m.from}: ${isolate(`${value.trim()} ${units[from]}`)}`]),
+        `${heading}: ${isolate(`${result.awg} AWG`)}`,
         ...dimensions.map((k) => `${m[k]}: ${format(result[k])}`),
       ].join("\n")
     : ""
