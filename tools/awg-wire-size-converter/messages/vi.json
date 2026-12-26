@@ -1,0 +1,17 @@
+{
+  "from": "Chuyển đổi từ",
+  "awg": "Cỡ dây (AWG)",
+  "mm": "Đường kính (mm)",
+  "inch": "Đường kính (inch)",
+  "area": "Tiết diện (mm²)",
+  "hint": "Dùng kích thước lõi dẫn trần, không tính lớp cách điện.",
+  "size": "Cỡ dây danh định",
+  "nearest": "Cỡ dây gần nhất",
+  "empty": "Nhập số đo để tìm cỡ dây gần nhất.",
+  "invalid": "Nhập số thập phân dương không có dấu phân cách hàng nghìn.",
+  "range": "Ngoài phạm vi bảng",
+  "chart": "Bảng cỡ dây AWG",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

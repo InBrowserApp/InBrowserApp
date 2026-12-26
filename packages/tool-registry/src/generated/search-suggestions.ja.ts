@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "AWG電線サイズ変換",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "AZW3 PDF変換",
     slug: "azw3-to-pdf-converter",

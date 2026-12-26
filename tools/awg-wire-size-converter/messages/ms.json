@@ -1,0 +1,17 @@
+{
+  "from": "Tukar daripada",
+  "awg": "Tolok wayar (AWG)",
+  "mm": "Diameter (mm)",
+  "inch": "Diameter (inci)",
+  "area": "Luas keratan rentas (mm²)",
+  "hint": "Gunakan ukuran konduktor tanpa penebat.",
+  "size": "Saiz wayar nominal",
+  "nearest": "Saiz wayar terdekat",
+  "empty": "Masukkan ukuran untuk mencari tolok terdekat.",
+  "invalid": "Masukkan nombor perpuluhan positif tanpa pemisah ribu.",
+  "range": "Di luar julat carta",
+  "chart": "Carta saiz wayar AWG",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "Penukar Saiz Wayar AWG",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "Penukar AZW3 kepada PDF",
     slug: "azw3-to-pdf-converter",

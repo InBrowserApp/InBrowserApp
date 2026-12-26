@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "ממיר מידות חוטים AWG",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "ממיר AZW3 ל־PDF",
     slug: "azw3-to-pdf-converter",

@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "محول مقاسات الأسلاك AWG",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "محوّل AZW3 إلى PDF",
     slug: "azw3-to-pdf-converter",

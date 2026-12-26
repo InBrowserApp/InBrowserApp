@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "AWG-Drahtgrößen umrechnen",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "AZW3-zu-PDF-Konverter",
     slug: "azw3-to-pdf-converter",

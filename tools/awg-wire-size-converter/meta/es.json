@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de calibres de cable AWG",
+  "description": "Convierte AWG a diámetro en mm o pulgadas y sección en mm². Busca el calibre más cercano a una medida o compara tamaños en la tabla de 4/0 a 40 AWG."
+}

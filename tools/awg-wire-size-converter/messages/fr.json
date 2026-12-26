@@ -1,0 +1,17 @@
+{
+  "from": "Convertir depuis",
+  "awg": "Calibre du fil (AWG)",
+  "mm": "Diamètre (mm)",
+  "inch": "Diamètre (po)",
+  "area": "Section (mm²)",
+  "hint": "Utilisez les dimensions du conducteur nu, sans isolant.",
+  "size": "Calibre nominal du fil",
+  "nearest": "Calibre le plus proche",
+  "empty": "Saisissez une mesure pour trouver le calibre le plus proche.",
+  "invalid": "Saisissez un nombre décimal positif sans séparateur de milliers.",
+  "range": "Hors de la plage du tableau",
+  "chart": "Tableau des calibres AWG",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

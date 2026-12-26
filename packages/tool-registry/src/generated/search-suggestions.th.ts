@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "เครื่องมือแปลงขนาดสายไฟ AWG",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมแปลง AZW3 เป็น PDF",
     slug: "azw3-to-pdf-converter",

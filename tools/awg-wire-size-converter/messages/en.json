@@ -1,0 +1,17 @@
+{
+  "from": "Convert from",
+  "awg": "Wire gauge (AWG)",
+  "mm": "Diameter (mm)",
+  "inch": "Diameter (in)",
+  "area": "Cross-sectional area (mm²)",
+  "hint": "Use bare conductor dimensions, excluding insulation.",
+  "size": "Nominal wire size",
+  "nearest": "Closest wire size",
+  "empty": "Enter a measurement to find the nearest gauge.",
+  "invalid": "Enter a positive decimal number without thousands separators.",
+  "range": "Outside the chart range",
+  "chart": "AWG wire size chart",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,17 @@
+{
+  "from": "Regn om fra",
+  "awg": "Ledningsstørrelse (AWG)",
+  "mm": "Diameter (mm)",
+  "inch": "Diameter (tommer)",
+  "area": "Tverrsnittsareal (mm²)",
+  "hint": "Bruk målene til den avisolerte lederen, uten isolasjon.",
+  "size": "Nominell ledningsstørrelse",
+  "nearest": "Nærmeste ledningsstørrelse",
+  "empty": "Skriv inn et mål for å finne nærmeste ledningsstørrelse.",
+  "invalid": "Skriv inn et positivt desimaltall uten tusenskilletegn.",
+  "range": "Utenfor tabellens område",
+  "chart": "Tabell over AWG-størrelser",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,17 @@
+{
+  "from": "Omvandla från",
+  "awg": "Trådstorlek (AWG)",
+  "mm": "Diameter (mm)",
+  "inch": "Diameter (tum)",
+  "area": "Tvärsnittsarea (mm²)",
+  "hint": "Använd måtten på den oisolerade ledaren.",
+  "size": "Nominell trådstorlek",
+  "nearest": "Närmaste trådstorlek",
+  "empty": "Ange ett mått för att hitta närmaste trådstorlek.",
+  "invalid": "Ange ett positivt decimaltal utan tusentalsavgränsare.",
+  "range": "Utanför tabellens intervall",
+  "chart": "Tabell över AWG-storlekar",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}
