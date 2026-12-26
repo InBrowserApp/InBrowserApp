@@ -28,11 +28,13 @@ export default function RoundingCalculator({
   const source = useRef<HTMLTextAreaElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const example = "1.005\n-2.675\n7.5\n12.349".replaceAll(".", point(lang))
+  const separator = point(lang)
+  const defaultStep = "0" + separator + "05"
+  const example = "1.005\n-2.675\n7.5\n12.349".replaceAll(".", separator)
   const [input, setInput] = useState(example)
   const [places, setPlaces] = useState(2)
   const [multiple, setMultiple] = useState(false)
-  const [step, setStep] = useState("0" + point(lang) + "05")
+  const [step, setStep] = useState(defaultStep)
   const [rule, setRule] = useState<(typeof rules)[number]>("halfUp")
   const empty = !input.trim()
   const { output, error, line } = roundColumn(
@@ -135,7 +137,7 @@ export default function RoundingCalculator({
                   setMultiple(false)
                   setPlaces(2)
                   setRule("halfUp")
-                  setStep("0" + point(lang) + "05")
+                  setStep(defaultStep)
                 }
                 source.current?.focus()
               }}
@@ -152,6 +154,7 @@ export default function RoundingCalculator({
             ref={source}
             id={id}
             className={area}
+            wrap="off"
             dir="ltr"
             spellCheck={false}
             value={input}
@@ -192,6 +195,7 @@ export default function RoundingCalculator({
           <Textarea
             id={id + "out"}
             className={area}
+            wrap="off"
             dir="ltr"
             readOnly
             value={output ?? ""}

@@ -6,9 +6,15 @@ type Decimal = { value: bigint; places: number }
 
 function decimal(text: string, lang: string): Decimal | null {
   if (text.length > 100 || /e/i.test(text)) return null
-  const parsed = parseDecimalText(text.replaceAll("−", "-"), lang, {
-    allowGrouping: false,
-  })
+  const parsed = parseDecimalText(
+    text
+      .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
+      .replaceAll("−", "-"),
+    lang,
+    {
+      allowGrouping: false,
+    }
+  )
   if (parsed.kind !== "valid") return null
   return {
     value: BigInt(parsed.value.replace(".", "")),
@@ -60,7 +66,8 @@ export function roundColumn(
 ) {
   if (input.length > 200000) return { error: "limit" } as const
   const lines = input.split(/\r\n?|\n/)
-  if (lines.length > 10000) return { error: "limit" } as const
+  const count = lines.at(-1) === "" ? lines.length - 1 : lines.length
+  if (count > 10000) return { error: "limit" } as const
   const step =
     typeof target === "number"
       ? { value: 1n, places: target }
@@ -71,6 +78,9 @@ export function roundColumn(
   const separator = point(lang)
   const results: string[] = []
   for (const [index, line] of lines.entries()) {
+    // A tab can mark an empty neighboring cell in a pasted spreadsheet.
+    if (line.includes("\t"))
+      return { error: "invalid", line: index + 1 } as const
     const text = line.trim()
     if (!text) {
       results.push("")

@@ -47,13 +47,21 @@ test("keeps spreadsheet rows, local decimal marks and native input digits", () =
 test("rejects invalid steps, mixed columns, oversized lists and exponents", () => {
   for (const step of ["0", "-1", "", "0." + "1".repeat(21)])
     expect(roundColumn("1", step, "ceil", "en").error).toBe("badStep")
-  for (const bad of ["1e3", "1,005", "1\t2", "3".repeat(101)])
+  for (const bad of ["1e3", "1,005", "1\t2", "1\t", "\t2", "3".repeat(101)])
     expect(roundColumn("1\n\n" + bad, 1, "ceil", "en")).toEqual({
       error: "invalid",
       line: 3,
     })
-  for (const bad of ["1".repeat(200001), "\n".repeat(10000)])
+  for (const bad of ["1".repeat(200001), "1\n".repeat(10001)])
     expect(roundColumn(bad, 1, "ceil", "en").error).toBe("limit")
+})
+test("accepts 10,000 terminated rows and fullwidth decimal input", () => {
+  const rows = "1\r\n".repeat(10000)
+  expect(roundColumn(rows, 0, "halfUp", "en").output).toBe("1\n".repeat(10000))
+  expect(
+    roundColumn("－１．２５\n＋１．２５", "０．１", "halfUp", "ja").output
+  ).toBe("-1.3\n1.3")
+  expect(roundColumn("１．２５", 1, "halfUp", "de").error).toBe("invalid")
 })
 test("updates the column and copies only complete results", async () => {
   const writeText = vi.fn()
