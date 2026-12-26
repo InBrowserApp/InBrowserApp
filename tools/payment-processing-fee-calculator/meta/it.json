@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore delle commissioni sui pagamenti",
+  "description": "Calcola le commissioni e l’importo netto di un pagamento con carta o online. Inserisci una percentuale e una commissione fissa oppure parti dall’importo netto desiderato per trovare il minimo da addebitare."
+}

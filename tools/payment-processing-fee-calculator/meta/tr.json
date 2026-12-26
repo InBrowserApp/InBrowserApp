@@ -1,0 +1,4 @@
+{
+  "name": "Ödeme İşlem Ücreti Hesaplama",
+  "description": "Kartla veya çevrimiçi ödemede işlem ücretini ve net tutarı hesaplayın. Yüzde ve sabit ücret girin veya hedef net tutar için en düşük tahsilat tutarını bulun."
+}

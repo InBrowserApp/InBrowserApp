@@ -76638,6 +76638,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "payment-processing-fee-calculator",
+    language: "ar",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "de",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "en",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "es",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "fr",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "he",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "hi",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "id",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "it",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "ja",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "ko",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "ms",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "nl",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "no",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "pl",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "pt",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "ru",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "sv",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "th",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "tr",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "vi",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "payment-processing-fee-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pbkdf2-key-derivation",
     language: "ar",
   },

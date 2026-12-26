@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tarifas de processamento de pagamentos",
+  "description": "Calcule as tarifas e o valor líquido de um pagamento por cartão ou online. Informe uma porcentagem e uma tarifa fixa ou parta do valor líquido desejado para descobrir a cobrança mínima."
+}

@@ -4168,6 +4168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "finance",
+    name: "결제 수수료 계산기",
+    slug: "payment-processing-fee-calculator",
+  },
+  {
     category: "crypto",
     name: "PBKDF2 키 파생",
     slug: "pbkdf2-key-derivation",

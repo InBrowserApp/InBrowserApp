@@ -840,6 +840,7 @@
     "@tool/password-strength-checker": "workspace:*",
     "@tool/pay-raise-calculator": "workspace:*",
     "@tool/payback-period-calculator": "workspace:*",
+    "@tool/payment-processing-fee-calculator": "workspace:*",
     "@tool/pbkdf2-key-derivation": "workspace:*",
     "@tool/pcap-viewer": "workspace:*",
     "@tool/pcb-bom-cpl-checker": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för betalningsavgifter",
+  "description": "Beräkna avgifter och nettobelopp för en kortbetalning eller onlinebetalning. Ange en procentsats och en fast avgift, eller utgå från önskat nettobelopp för att hitta det lägsta beloppet att ta betalt."
+}

@@ -4168,6 +4168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "finance",
+    name: "Công cụ tính phí xử lý thanh toán",
+    slug: "payment-processing-fee-calculator",
+  },
+  {
     category: "crypto",
     name: "Suy xuất khóa PBKDF2",
     slug: "pbkdf2-key-derivation",

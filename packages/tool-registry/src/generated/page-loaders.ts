@@ -1043,6 +1043,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pay-raise-calculator": () => import("@tool/pay-raise-calculator/page"),
   "payback-period-calculator": () =>
     import("@tool/payback-period-calculator/page"),
+  "payment-processing-fee-calculator": () =>
+    import("@tool/payment-processing-fee-calculator/page"),
   "pbkdf2-key-derivation": () => import("@tool/pbkdf2-key-derivation/page"),
   "pcap-viewer": () => import("@tool/pcap-viewer/page"),
   "pcb-bom-cpl-checker": () => import("@tool/pcb-bom-cpl-checker/page"),

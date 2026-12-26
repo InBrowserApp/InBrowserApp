@@ -1,0 +1,4 @@
+{
+  "name": "Payment Processing Fee Calculator",
+  "description": "Calculate fees and net proceeds on a card or online payment. Enter a percentage and fixed fee, or work backward from a target payout to find the minimum charge."
+}
