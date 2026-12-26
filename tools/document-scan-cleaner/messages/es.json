@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen estática",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "loading": "Leyendo imagen…",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles y 8192 píxeles por lado. Los archivos pueden tener hasta 64 MiB.",
+  "original": "Original",
+  "actual": "Tamaño real",
+  "fit": "Ajustar a la vista",
+  "reset": "Restablecer",
+  "download": "Descargar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
+  "sampleName": "Recibo de ejemplo",
+  "amount": "Sensibilidad del texto",
+  "processing": "Limpiando la página…",
+  "processed": "Limpio",
+  "hint": "Aumenta la sensibilidad si el texto es tenue. Redúcela si aparecen manchas en el papel."
+}

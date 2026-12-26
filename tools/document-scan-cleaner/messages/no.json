@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et stillbilde her",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "loading": "Leser bilde…",
+  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 12 megapiksler og 8192 piksler per side. Filer kan være opptil 64 MiB.",
+  "original": "Original",
+  "actual": "Faktisk størrelse",
+  "fit": "Tilpass visning",
+  "reset": "Nullstill",
+  "download": "Last ned PNG",
+  "saving": "Klargjør PNG…",
+  "saveError": "Kunne ikke opprette bildet. Prøv en mindre fil.",
+  "sampleName": "Eksempelkvittering",
+  "amount": "Tekstfølsomhet",
+  "processing": "Renser siden…",
+  "processed": "Renset",
+  "hint": "Øk følsomheten for svak tekst. Senk den hvis det vises prikker på papiret."
+}

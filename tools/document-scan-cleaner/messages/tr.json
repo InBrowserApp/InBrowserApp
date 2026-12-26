@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Görüntü seç",
+  "changeFile": "Görüntüyü değiştir",
+  "dropHint": "veya hareketsiz bir görüntüyü buraya bırakın",
+  "privacy": "Görüntünüz bu tarayıcıda kalır.",
+  "example": "Bir örnek dene",
+  "loading": "Görüntü okunuyor…",
+  "failed": "En fazla 12 megapiksel ve kenar başına 8192 piksel olan hareketsiz PNG, JPEG veya WebP seçin. Dosyalar en fazla 64 MiB olabilir.",
+  "original": "Orijinal",
+  "actual": "Gerçek boyut",
+  "fit": "Görünüme sığdır",
+  "reset": "Sıfırla",
+  "download": "PNG indir",
+  "saving": "PNG hazırlanıyor…",
+  "saveError": "Görüntü oluşturulamadı. Daha küçük bir dosya deneyin.",
+  "sampleName": "Örnek fiş",
+  "amount": "Metin hassasiyeti",
+  "processing": "Sayfa temizleniyor…",
+  "processed": "Temizlenmiş",
+  "hint": "Soluk metin için hassasiyeti artırın. Kağıtta benekler görünürse azaltın."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli un’immagine",
+  "changeFile": "Cambia immagine",
+  "dropHint": "oppure trascina qui un’immagine statica",
+  "privacy": "L’immagine resta in questo browser.",
+  "example": "Prova un esempio",
+  "loading": "Lettura immagine…",
+  "failed": "Scegli un PNG, JPEG o WebP statico fino a 12 megapixel e 8192 pixel per lato. I file possono avere fino a 64 MiB.",
+  "original": "Originale",
+  "actual": "Dimensioni reali",
+  "fit": "Adatta alla vista",
+  "reset": "Ripristina",
+  "download": "Scarica PNG",
+  "saving": "Preparazione PNG…",
+  "saveError": "Impossibile creare l’immagine. Prova un file più piccolo.",
+  "sampleName": "Ricevuta di esempio",
+  "amount": "Sensibilità del testo",
+  "processing": "Pulizia della pagina…",
+  "processed": "Pulito",
+  "hint": "Aumenta la sensibilità per il testo sbiadito. Riducila se compaiono puntini sulla carta."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau letakkan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "loading": "Membaca imej…",
+  "failed": "Pilih PNG, JPEG atau WebP pegun sehingga 12 megapiksel, dengan setiap sisi tidak melebihi 8192 piksel. Fail boleh sehingga 64 MiB.",
+  "original": "Asal",
+  "actual": "Saiz sebenar",
+  "fit": "Muat dalam paparan",
+  "reset": "Tetapkan semula",
+  "download": "Muat turun PNG",
+  "saving": "Menyediakan PNG…",
+  "saveError": "Imej tidak dapat dihasilkan. Cuba fail yang lebih kecil.",
+  "sampleName": "Contoh resit",
+  "amount": "Kepekaan teks",
+  "processing": "Membersihkan halaman…",
+  "processed": "Telah dibersihkan",
+  "hint": "Tingkatkan kepekaan untuk teks pudar. Kurangkan jika tompok muncul pada kertas."
+}

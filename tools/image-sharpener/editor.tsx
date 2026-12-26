@@ -14,6 +14,7 @@ import { openImage } from "./core/image"
 import type english from "./messages/en.json"
 type Messages = Omit<typeof english, "sharpened"> & { processed: string }
 type Filter = {
+  sample?: URL
   initial: number
   neutral?: number
   min?: number
@@ -55,7 +56,7 @@ export default function ImageEditor({
     setImage(null)
     setStatus("loading")
     try {
-      const photo = await openImage(file)
+      const photo = await openImage(file, filter.sample)
       if (id !== sequence.current) return
       setImage({ ...photo, id, name: file?.name ?? m.sampleName })
       setStatus(null)

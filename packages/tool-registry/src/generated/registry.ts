@@ -41831,6 +41831,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "document-scan-cleaner",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "scan-text",
+    tags: [
+      "document scan cleaner",
+      "remove shadows from document",
+      "clean up scanned image",
+      "whiten paper background",
+      "adaptive threshold",
+      "black and white scan",
+      "receipt",
+      "OCR",
+    ],
+    locales: {
+      ar: {
+        name: "تنظيف المستندات الممسوحة ضوئيًا",
+        description:
+          "قلّل الظلال والخلفيات الرمادية في صور الإيصالات والملاحظات والصفحات المطبوعة. اضبط حساسية النص واحفظ صورة PNG بالأبيض والأسود في متصفحك.",
+      },
+      de: {
+        name: "Dokumentenscan bereinigen",
+        description:
+          "Reduziere Schatten und graue Hintergründe auf Fotos von Belegen, Notizen und gedruckten Seiten. Passe die Textempfindlichkeit an und speichere ein Schwarz-Weiß-PNG im Browser.",
+      },
+      en: {
+        name: "Document Scan Cleaner",
+        description:
+          "Reduce shadows and gray backgrounds in photos of receipts, notes and printed pages. Adjust text sensitivity and save a black and white PNG in your browser.",
+      },
+      es: {
+        name: "Limpiar documentos escaneados",
+        description:
+          "Reduce las sombras y los fondos grises en fotos de recibos, notas y páginas impresas. Ajusta la sensibilidad del texto y guarda un PNG en blanco y negro en tu navegador.",
+      },
+      fr: {
+        name: "Nettoyer un document numérisé",
+        description:
+          "Réduisez les ombres et les fonds gris sur les photos de reçus, de notes et de pages imprimées. Réglez la sensibilité du texte et enregistrez un PNG noir et blanc dans votre navigateur.",
+      },
+      he: {
+        name: "ניקוי מסמכים סרוקים",
+        description:
+          "הפחיתו צללים ורקע אפור בתמונות של קבלות, רשימות ודפים מודפסים. כוונו את רגישות הטקסט ושמרו PNG בשחור ולבן בדפדפן.",
+      },
+      hi: {
+        name: "स्कैन किए गए दस्तावेज़ साफ़ करें",
+        description:
+          "रसीदों, नोट्स और प्रिंट किए हुए पन्नों की फ़ोटो में छाया और धूसर पृष्ठभूमि कम करें। टेक्स्ट की संवेदनशीलता समायोजित करें और ब्राउज़र में काले और सफ़ेद रंग की PNG सेव करें।",
+      },
+      id: {
+        name: "Pembersih Pindaian Dokumen",
+        description:
+          "Kurangi bayangan dan latar abu-abu pada foto kuitansi, catatan, dan halaman cetak. Sesuaikan sensitivitas teks dan simpan PNG hitam putih di browser.",
+      },
+      it: {
+        name: "Pulizia documenti scansionati",
+        description:
+          "Riduci ombre e sfondi grigi nelle foto di ricevute, appunti e pagine stampate. Regola la sensibilità del testo e salva un PNG in bianco e nero nel browser.",
+      },
+      ja: {
+        name: "文書スキャン補正",
+        description:
+          "領収書、メモ、印刷ページの写真から影や灰色の背景を軽減します。文字の感度を調整し、ブラウザで白黒PNGを保存できます。",
+      },
+      ko: {
+        name: "문서 스캔 정리",
+        description:
+          "영수증, 메모, 인쇄물 사진의 그림자와 회색 배경을 줄입니다. 텍스트 민감도를 조절하고 브라우저에서 흑백 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Pembersih Imbasan Dokumen",
+        description:
+          "Kurangkan bayang dan latar kelabu dalam foto resit, nota dan halaman bercetak. Laraskan kepekaan teks dan simpan PNG hitam putih dalam pelayar.",
+      },
+      nl: {
+        name: "Documentscans opschonen",
+        description:
+          "Verminder schaduwen en grijze achtergronden in foto’s van bonnetjes, notities en afgedrukte pagina’s. Pas de tekstgevoeligheid aan en sla een zwart-wit-PNG op in je browser.",
+      },
+      no: {
+        name: "Rens dokumentskann",
+        description:
+          "Reduser skygger og grå bakgrunner i bilder av kvitteringer, notater og utskrevne sider. Juster tekstfølsomheten og lagre en svart-hvitt PNG i nettleseren.",
+      },
+      pl: {
+        name: "Czyszczenie skanów dokumentów",
+        description:
+          "Ogranicz cienie i szare tło na zdjęciach paragonów, notatek i wydrukowanych stron. Dostosuj czułość tekstu i zapisz czarno-biały plik PNG w przeglądarce.",
+      },
+      pt: {
+        name: "Limpar digitalização de documentos",
+        description:
+          "Reduza sombras e fundos cinzentos em fotos de recibos, anotações e páginas impressas. Ajuste a sensibilidade do texto e salve um PNG em preto e branco no navegador.",
+      },
+      ru: {
+        name: "Очистка сканов документов",
+        description:
+          "Уменьшайте тени и серый фон на фотографиях чеков, заметок и печатных страниц. Настройте чувствительность к тексту и сохраните чёрно-белый PNG в браузере.",
+      },
+      sv: {
+        name: "Rensa dokumentskanning",
+        description:
+          "Minska skuggor och grå bakgrunder i foton av kvitton, anteckningar och utskrivna sidor. Justera textkänsligheten och spara en svartvit PNG i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือล้างภาพสแกนเอกสาร",
+        description:
+          "ลดเงาและพื้นหลังสีเทาในภาพถ่ายใบเสร็จ โน้ต และหน้ากระดาษพิมพ์ ปรับความไวของข้อความและบันทึก PNG ขาวดำในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Belge Taraması Temizleyici",
+        description:
+          "Fiş, not ve basılı sayfa fotoğraflarındaki gölgeleri ve gri arka planları azaltın. Metin hassasiyetini ayarlayıp tarayıcınızda siyah beyaz PNG kaydedin.",
+      },
+      vi: {
+        name: "Làm sạch bản quét tài liệu",
+        description:
+          "Giảm bóng và nền xám trong ảnh biên lai, ghi chú và trang in. Điều chỉnh độ nhạy chữ và lưu PNG đen trắng trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文档扫描清理",
+        description:
+          "减少收据、笔记和打印页面照片中的阴影和灰色背景。调整文字灵敏度，在浏览器中保存黑白 PNG。",
+      },
+      "zh-TW": {
+        name: "文件掃描清理",
+        description:
+          "減少收據、筆記和列印頁面照片中的陰影與灰色背景。調整文字靈敏度，在瀏覽器中儲存黑白 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-perspective-corrector",
+      "image-to-text-converter",
+      "image-to-pdf-converter",
+      "image-brightness-contrast",
+    ],
+  },
+  {
     slug: "docx-compressor",
     category: "document",
     icon: "minimize-2",
@@ -207538,6 +207678,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "docker-compose-validator",
       "docker-run-to-compose-converter",
+    ],
+  },
+  "document-scan-cleaner": {
+    slug: "document-scan-cleaner",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "scan-text",
+    tags: [
+      "document scan cleaner",
+      "remove shadows from document",
+      "clean up scanned image",
+      "whiten paper background",
+      "adaptive threshold",
+      "black and white scan",
+      "receipt",
+      "OCR",
+    ],
+    locales: {
+      ar: {
+        name: "تنظيف المستندات الممسوحة ضوئيًا",
+        description:
+          "قلّل الظلال والخلفيات الرمادية في صور الإيصالات والملاحظات والصفحات المطبوعة. اضبط حساسية النص واحفظ صورة PNG بالأبيض والأسود في متصفحك.",
+      },
+      de: {
+        name: "Dokumentenscan bereinigen",
+        description:
+          "Reduziere Schatten und graue Hintergründe auf Fotos von Belegen, Notizen und gedruckten Seiten. Passe die Textempfindlichkeit an und speichere ein Schwarz-Weiß-PNG im Browser.",
+      },
+      en: {
+        name: "Document Scan Cleaner",
+        description:
+          "Reduce shadows and gray backgrounds in photos of receipts, notes and printed pages. Adjust text sensitivity and save a black and white PNG in your browser.",
+      },
+      es: {
+        name: "Limpiar documentos escaneados",
+        description:
+          "Reduce las sombras y los fondos grises en fotos de recibos, notas y páginas impresas. Ajusta la sensibilidad del texto y guarda un PNG en blanco y negro en tu navegador.",
+      },
+      fr: {
+        name: "Nettoyer un document numérisé",
+        description:
+          "Réduisez les ombres et les fonds gris sur les photos de reçus, de notes et de pages imprimées. Réglez la sensibilité du texte et enregistrez un PNG noir et blanc dans votre navigateur.",
+      },
+      he: {
+        name: "ניקוי מסמכים סרוקים",
+        description:
+          "הפחיתו צללים ורקע אפור בתמונות של קבלות, רשימות ודפים מודפסים. כוונו את רגישות הטקסט ושמרו PNG בשחור ולבן בדפדפן.",
+      },
+      hi: {
+        name: "स्कैन किए गए दस्तावेज़ साफ़ करें",
+        description:
+          "रसीदों, नोट्स और प्रिंट किए हुए पन्नों की फ़ोटो में छाया और धूसर पृष्ठभूमि कम करें। टेक्स्ट की संवेदनशीलता समायोजित करें और ब्राउज़र में काले और सफ़ेद रंग की PNG सेव करें।",
+      },
+      id: {
+        name: "Pembersih Pindaian Dokumen",
+        description:
+          "Kurangi bayangan dan latar abu-abu pada foto kuitansi, catatan, dan halaman cetak. Sesuaikan sensitivitas teks dan simpan PNG hitam putih di browser.",
+      },
+      it: {
+        name: "Pulizia documenti scansionati",
+        description:
+          "Riduci ombre e sfondi grigi nelle foto di ricevute, appunti e pagine stampate. Regola la sensibilità del testo e salva un PNG in bianco e nero nel browser.",
+      },
+      ja: {
+        name: "文書スキャン補正",
+        description:
+          "領収書、メモ、印刷ページの写真から影や灰色の背景を軽減します。文字の感度を調整し、ブラウザで白黒PNGを保存できます。",
+      },
+      ko: {
+        name: "문서 스캔 정리",
+        description:
+          "영수증, 메모, 인쇄물 사진의 그림자와 회색 배경을 줄입니다. 텍스트 민감도를 조절하고 브라우저에서 흑백 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Pembersih Imbasan Dokumen",
+        description:
+          "Kurangkan bayang dan latar kelabu dalam foto resit, nota dan halaman bercetak. Laraskan kepekaan teks dan simpan PNG hitam putih dalam pelayar.",
+      },
+      nl: {
+        name: "Documentscans opschonen",
+        description:
+          "Verminder schaduwen en grijze achtergronden in foto’s van bonnetjes, notities en afgedrukte pagina’s. Pas de tekstgevoeligheid aan en sla een zwart-wit-PNG op in je browser.",
+      },
+      no: {
+        name: "Rens dokumentskann",
+        description:
+          "Reduser skygger og grå bakgrunner i bilder av kvitteringer, notater og utskrevne sider. Juster tekstfølsomheten og lagre en svart-hvitt PNG i nettleseren.",
+      },
+      pl: {
+        name: "Czyszczenie skanów dokumentów",
+        description:
+          "Ogranicz cienie i szare tło na zdjęciach paragonów, notatek i wydrukowanych stron. Dostosuj czułość tekstu i zapisz czarno-biały plik PNG w przeglądarce.",
+      },
+      pt: {
+        name: "Limpar digitalização de documentos",
+        description:
+          "Reduza sombras e fundos cinzentos em fotos de recibos, anotações e páginas impressas. Ajuste a sensibilidade do texto e salve um PNG em preto e branco no navegador.",
+      },
+      ru: {
+        name: "Очистка сканов документов",
+        description:
+          "Уменьшайте тени и серый фон на фотографиях чеков, заметок и печатных страниц. Настройте чувствительность к тексту и сохраните чёрно-белый PNG в браузере.",
+      },
+      sv: {
+        name: "Rensa dokumentskanning",
+        description:
+          "Minska skuggor och grå bakgrunder i foton av kvitton, anteckningar och utskrivna sidor. Justera textkänsligheten och spara en svartvit PNG i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือล้างภาพสแกนเอกสาร",
+        description:
+          "ลดเงาและพื้นหลังสีเทาในภาพถ่ายใบเสร็จ โน้ต และหน้ากระดาษพิมพ์ ปรับความไวของข้อความและบันทึก PNG ขาวดำในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Belge Taraması Temizleyici",
+        description:
+          "Fiş, not ve basılı sayfa fotoğraflarındaki gölgeleri ve gri arka planları azaltın. Metin hassasiyetini ayarlayıp tarayıcınızda siyah beyaz PNG kaydedin.",
+      },
+      vi: {
+        name: "Làm sạch bản quét tài liệu",
+        description:
+          "Giảm bóng và nền xám trong ảnh biên lai, ghi chú và trang in. Điều chỉnh độ nhạy chữ và lưu PNG đen trắng trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文档扫描清理",
+        description:
+          "减少收据、笔记和打印页面照片中的阴影和灰色背景。调整文字灵敏度，在浏览器中保存黑白 PNG。",
+      },
+      "zh-TW": {
+        name: "文件掃描清理",
+        description:
+          "減少收據、筆記和列印頁面照片中的陰影與灰色背景。調整文字靈敏度，在瀏覽器中儲存黑白 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-perspective-corrector",
+      "image-to-text-converter",
+      "image-to-pdf-converter",
+      "image-brightness-contrast",
     ],
   },
   "docx-compressor": {

@@ -28706,6 +28706,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "document-scan-cleaner",
+    language: "ar",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "de",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "en",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "es",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "fr",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "he",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "hi",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "id",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "it",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "ja",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "ko",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "ms",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "nl",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "no",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "pl",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "pt",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "ru",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "sv",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "th",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "tr",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "vi",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "zh-CN",
+  },
+  {
+    slug: "document-scan-cleaner",
+    language: "zh-TW",
+  },
+  {
     slug: "docx-compressor",
     language: "ar",
   },

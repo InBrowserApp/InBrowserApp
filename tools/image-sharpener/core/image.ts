@@ -1,11 +1,12 @@
 import { loadStillPhotoSource } from "@workspace/raster-image/browser-canvas"
 
-export async function openImage(file?: File) {
+// Default example: NASA, Apollo 11. https://images-assets.nasa.gov/image/as11-40-5903/as11-40-5903~medium.jpg
+export async function openImage(
+  file?: File,
+  sample = new URL("../assets/sample.jpg", import.meta.url)
+) {
   if (!file) {
-    // NASA, Apollo 11. https://images-assets.nasa.gov/image/as11-40-5903/as11-40-5903~medium.jpg
-    const response = await fetch(
-      new URL("../assets/sample.jpg", import.meta.url)
-    )
+    const response = await fetch(sample)
     file = new File([await response.blob()], "sample.jpg", {
       type: "image/jpeg",
     })
