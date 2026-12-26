@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "露台地板用量計算機",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "批次 ΔE00 色差計算器",
     slug: "delta-e-2000-calculator",

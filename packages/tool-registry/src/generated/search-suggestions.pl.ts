@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator desek tarasowych",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Kalkulator różnicy barw Delta E 2000 dla wielu próbek",
     slug: "delta-e-2000-calculator",

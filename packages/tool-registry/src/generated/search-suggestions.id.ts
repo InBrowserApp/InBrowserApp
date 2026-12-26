@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Kebutuhan Papan Dek",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
     slug: "delta-e-2000-calculator",

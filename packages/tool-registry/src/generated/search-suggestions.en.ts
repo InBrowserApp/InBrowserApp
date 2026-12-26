@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Deck Board Calculator",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Batch Delta E 2000 Calculator",
     slug: "delta-e-2000-calculator",

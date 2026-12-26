@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Calcul du nombre de lames de terrasse",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Calculateur Delta E 2000 par lots",
     slug: "delta-e-2000-calculator",

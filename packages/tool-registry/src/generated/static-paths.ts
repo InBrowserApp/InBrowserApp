@@ -28706,6 +28706,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "deck-board-calculator",
+    language: "ar",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "de",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "en",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "es",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "fr",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "he",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "hi",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "id",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "it",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "ja",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "ko",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "ms",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "nl",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "no",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "pl",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "pt",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "ru",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "sv",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "th",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "tr",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "vi",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "deck-board-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "delta-e-2000-calculator",
     language: "ar",
   },

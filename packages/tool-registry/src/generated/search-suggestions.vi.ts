@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính số tấm ván sàn ngoài trời",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Tính độ lệch màu Delta E 2000 hàng loạt",
     slug: "delta-e-2000-calculator",

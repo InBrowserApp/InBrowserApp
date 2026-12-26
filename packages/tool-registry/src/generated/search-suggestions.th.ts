@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณจำนวนแผ่นพื้นระเบียง",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "คำนวณความต่างสี Delta E 2000 หลายตัวอย่าง",
     slug: "delta-e-2000-calculator",

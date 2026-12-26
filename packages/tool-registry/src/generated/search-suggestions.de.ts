@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Terrassendielen berechnen",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Delta E 2000 für mehrere Farbproben berechnen",
     slug: "delta-e-2000-calculator",

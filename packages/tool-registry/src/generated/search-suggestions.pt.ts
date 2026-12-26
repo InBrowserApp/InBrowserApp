@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de tábuas para deck",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Calculadora Delta E 2000 em lote",
     slug: "delta-e-2000-calculator",

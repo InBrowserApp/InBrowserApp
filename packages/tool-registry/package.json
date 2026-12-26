@@ -319,6 +319,7 @@
     "@tool/debt-payoff-calculator": "workspace:*",
     "@tool/debt-to-income-ratio-calculator": "workspace:*",
     "@tool/decibel-calculator": "workspace:*",
+    "@tool/deck-board-calculator": "workspace:*",
     "@tool/delta-e-2000-calculator": "workspace:*",
     "@tool/dem-elevation-profile": "workspace:*",
     "@tool/density-calculator": "workspace:*",

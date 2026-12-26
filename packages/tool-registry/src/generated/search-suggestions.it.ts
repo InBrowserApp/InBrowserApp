@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Calcolo dei listoni per terrazze",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Calcolatore Delta E 2000 per più campioni",
     slug: "delta-e-2000-calculator",
