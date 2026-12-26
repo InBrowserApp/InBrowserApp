@@ -1,0 +1,22 @@
+{
+  "title": "Titre du graphique (facultatif)",
+  "data": "Données X et Y",
+  "hint": "Collez deux colonnes pour X et Y. Ajoutez une troisième colonne pour regrouper les points. Séparez les colonnes par des tabulations, des virgules ou des points-virgules.",
+  "sampleTitle": "Distance et durée du trajet",
+  "sample": "Distance (km),Durée (min),Itinéraire\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "La première ligne contient les noms des colonnes",
+  "clear": "Tout effacer",
+  "example": "Charger un exemple",
+  "zero": "Inclure zéro sur les deux axes",
+  "chart": "Nuage de points",
+  "count": "Points tracés : {count}",
+  "png": "Télécharger le PNG",
+  "svg": "Télécharger le SVG",
+  "empty": "Saisissez au moins deux lignes de coordonnées pour tracer un nuage de points.",
+  "header": "Indiquez deux ou trois noms de colonnes. Si la première ligne contient des nombres, désactivez l’option des noms de colonnes.",
+  "invalid": "Vérifiez la ligne {row}. Saisissez deux nombres et, si vous utilisez des groupes, un nom de groupe. Utilisez au plus 9 chiffres avant la virgule et 4 après, sans séparateur de milliers.",
+  "groups": "Utilisez au maximum quatre groupes.",
+  "limit": "Utilisez de 2 à 500 lignes de données. Limitez chaque libellé à 24 caractères, le titre à 45 et les données à 50 000.",
+  "format": "Vérifiez les séparateurs et les guillemets du tableau.",
+  "failed": "Impossible de télécharger le graphique. Essayez l’autre format."
+}

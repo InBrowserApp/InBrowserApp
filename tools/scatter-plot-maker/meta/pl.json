@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów punktowych",
+  "description": "Wklej wartości X i Y z arkusza lub pliku CSV. Nazwij osie, porównaj grupy według koloru i kształtu punktów i pobierz wykres punktowy jako PNG lub SVG."
+}

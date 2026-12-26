@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di grafici a dispersione",
+  "description": "Incolla i valori X e Y da un foglio di calcolo o da un CSV. Assegna un nome agli assi, confronta i gruppi per colore e forma e scarica il grafico a dispersione in PNG o SVG."
+}

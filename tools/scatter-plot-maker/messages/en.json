@@ -1,0 +1,22 @@
+{
+  "title": "Chart title (optional)",
+  "data": "X and Y data",
+  "hint": "Paste two columns for X and Y. Add a third column to group points. Separate columns with tabs, commas or semicolons.",
+  "sampleTitle": "Distance and travel time",
+  "sample": "Distance (km),Time (min),Route\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "First row contains column names",
+  "clear": "Clear",
+  "example": "Load example",
+  "zero": "Include zero on both axes",
+  "chart": "Scatter plot",
+  "count": "Points plotted: {count}",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "empty": "Enter at least two rows of coordinates to draw a scatter plot.",
+  "header": "Use two or three column names. If the first row contains numbers, turn off the column names option.",
+  "invalid": "Check row {row}. Enter two numbers and a group name if using groups. Use up to 9 integer digits and 4 decimal places, without thousands separators.",
+  "groups": "Use up to four groups.",
+  "limit": "Use 2–500 data rows, up to 24 characters per label, 45 for the title and 50,000 for the data.",
+  "format": "Check the separators and quotation marks.",
+  "failed": "Could not download the chart. Try the other format."
+}

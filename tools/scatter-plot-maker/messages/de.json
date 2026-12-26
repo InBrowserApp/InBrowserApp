@@ -1,0 +1,22 @@
+{
+  "title": "Diagrammtitel (optional)",
+  "data": "X- und Y-Werte",
+  "hint": "Füge zwei Spalten für X und Y ein. Gruppiere Punkte über eine dritte Spalte. Trenne die Spalten mit Tabulatoren, Kommas oder Semikolons.",
+  "sampleTitle": "Entfernung und Fahrzeit",
+  "sample": "Entfernung (km),Fahrzeit (min),Strecke\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Erste Zeile enthält Spaltennamen",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "zero": "Null auf beiden Achsen einschließen",
+  "chart": "Streudiagramm",
+  "count": "Gezeichnete Punkte: {count}",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "empty": "Gib mindestens zwei Zeilen mit Koordinaten ein, um ein Streudiagramm zu zeichnen.",
+  "header": "Gib zwei oder drei Spaltennamen ein. Enthält die erste Zeile Zahlen, deaktiviere die Option für Spaltennamen.",
+  "invalid": "Prüfe Zeile {row}. Gib zwei Zahlen und bei Gruppierung einen Gruppennamen ein. Verwende höchstens 9 Vorkomma- und 4 Nachkommastellen ohne Tausendertrennzeichen.",
+  "groups": "Verwende höchstens vier Gruppen.",
+  "limit": "Verwende 2–500 Datenzeilen mit insgesamt höchstens 50.000 Zeichen. Pro Beschriftung sind 24 Zeichen erlaubt, für den Titel 45.",
+  "format": "Prüfe die Trennzeichen und Anführungszeichen in deiner Tabelle.",
+  "failed": "Das Diagramm konnte nicht heruntergeladen werden. Versuche das andere Format."
+}

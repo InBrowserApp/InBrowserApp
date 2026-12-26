@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów punktowych",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator naukowy",
     slug: "scientific-calculator",

@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Créer un nuage de points",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Calculatrice scientifique",
     slug: "scientific-calculator",

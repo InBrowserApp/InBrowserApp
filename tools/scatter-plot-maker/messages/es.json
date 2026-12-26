@@ -1,0 +1,22 @@
+{
+  "title": "Título del gráfico (opcional)",
+  "data": "Datos de X e Y",
+  "hint": "Pega dos columnas para X e Y. Añade una tercera para agrupar los puntos. Separa las columnas con tabulaciones, comas o punto y coma.",
+  "sampleTitle": "Distancia y tiempo de viaje",
+  "sample": "Distancia (km),Tiempo (min),Ruta\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "La primera fila contiene los nombres de las columnas",
+  "clear": "Borrar todo",
+  "example": "Cargar ejemplo",
+  "zero": "Incluir el cero en ambos ejes",
+  "chart": "Gráfico de dispersión",
+  "count": "Puntos trazados: {count}",
+  "png": "Descargar PNG",
+  "svg": "Descargar SVG",
+  "empty": "Introduce al menos dos filas de coordenadas para dibujar el gráfico de dispersión.",
+  "header": "Usa dos o tres nombres de columna. Si la primera fila contiene números, desactiva la opción de nombres de columna.",
+  "invalid": "Revisa la fila {row}. Introduce dos números y, si usas grupos, un nombre de grupo. Usa hasta 9 cifras enteras y 4 decimales, sin separadores de miles.",
+  "groups": "Usa un máximo de cuatro grupos.",
+  "limit": "Usa de 2 a 500 filas de datos. El límite es de 24 caracteres por etiqueta, 45 para el título y 50.000 para los datos.",
+  "format": "Revisa los separadores y las comillas de la tabla.",
+  "failed": "No se pudo descargar el gráfico. Prueba con el otro formato."
+}

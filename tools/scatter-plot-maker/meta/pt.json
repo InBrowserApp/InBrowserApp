@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico de dispersão",
+  "description": "Cole valores de X e Y de uma planilha ou de um CSV. Nomeie os eixos, compare grupos por cor e forma e baixe o gráfico de dispersão em PNG ou SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Skapa punktdiagram",
+  "description": "Klistra in X- och Y-värden från ett kalkylblad eller en CSV-fil. Namnge axlarna, jämför grupper med olika färger och former och ladda ner punktdiagrammet som PNG eller SVG."
+}

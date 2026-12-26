@@ -1,0 +1,4 @@
+{
+  "name": "Dağılım Grafiği Oluşturucu",
+  "description": "Elektronik tablodan veya CSV dosyasından X ve Y değerlerini yapıştırın. Eksenlere ad verin, grupları renk ve şekle göre karşılaştırın ve grafiği PNG veya SVG olarak indirin."
+}

@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Spreidingsdiagram maken",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Wetenschappelijke rekenmachine",
     slug: "scientific-calculator",

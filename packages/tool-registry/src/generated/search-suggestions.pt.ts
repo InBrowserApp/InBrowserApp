@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Gerador de gráfico de dispersão",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Calculadora científica",
     slug: "scientific-calculator",

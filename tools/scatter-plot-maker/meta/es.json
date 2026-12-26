@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos de dispersión",
+  "description": "Pega valores X e Y de una hoja de cálculo o un CSV. Nombra los ejes, compara grupos por color y forma y descarga el gráfico de dispersión en PNG o SVG."
+}

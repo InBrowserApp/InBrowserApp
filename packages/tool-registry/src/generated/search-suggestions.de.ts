@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Streudiagramm erstellen",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Wissenschaftlicher Taschenrechner",
     slug: "scientific-calculator",

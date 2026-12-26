@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "יצירת תרשים פיזור",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "מחשבון מדעי",
     slug: "scientific-calculator",

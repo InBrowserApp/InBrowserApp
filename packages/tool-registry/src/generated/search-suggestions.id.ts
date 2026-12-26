@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Pembuat Diagram Pencar",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator Ilmiah",
     slug: "scientific-calculator",
