@@ -61,7 +61,6 @@ export function LorenzCurve({
     left + span * (Number(p.count) / Number(result.count)),
     bottom - span * (Number(p.total) / Number(result.total)),
   ])
-  const coordinates = points.map((p) => p.join(",")).join(" ")
   return (
     <div style={{ minWidth: zoomed ? `max(${width}px, 150%)` : undefined }}>
       <svg
@@ -113,10 +112,10 @@ export function LorenzCurve({
         })}
         <Caption text={m.xAxis} max={548} x={350} y={618} />
         <Caption text={m.yAxis} max={490} x={26} y={310} vertical />
-        <polygon points={coordinates} fill="#d6e8ff" fillOpacity={0.7} />
         <polyline
-          points={coordinates}
-          fill="none"
+          points={points.join(" ")}
+          fill="#d6e8ff"
+          fillOpacity={0.7}
           stroke={blue}
           strokeWidth={4}
           strokeLinejoin="round"

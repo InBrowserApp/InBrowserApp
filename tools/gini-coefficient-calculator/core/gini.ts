@@ -6,6 +6,8 @@ export const examples = {
   grouped: "0;1\n10;2\n20;1\n60;1",
 }
 
+const valueScale = 1_000_000n
+
 function decimal(raw: string, lang: string) {
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
   if (
@@ -38,11 +40,11 @@ export function analyze(text: string, mode: Mode, lang: string) {
       if (
         cells.length !== 1 ||
         frequency === undefined ||
-        frequency % 1_000_000n ||
-        frequency > 1_000_000_000_000_000n
+        frequency % valueScale ||
+        frequency > 1_000_000_000n * valueScale
       )
         return { kind: "pair", line } as const
-      weight = frequency / 1_000_000n
+      weight = frequency / valueScale
     }
     for (const cell of cells) {
       if (++entries > 10_000) return limit

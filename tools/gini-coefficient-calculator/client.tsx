@@ -25,6 +25,10 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 
 function curveCsv(result: Result, m: Messages) {
+  // Multiply before converting and keep 15 significant digits for spreadsheets.
+  function percent(part: bigint, total: bigint) {
+    return Number((Number(part * 100n) / Number(total)).toPrecision(15))
+  }
   const table = writeCsv(
     [
       m.value,
@@ -39,8 +43,8 @@ function curveCsv(result: Result, m: Messages) {
       String(p.frequency),
       String(p.count),
       units(p.total),
-      100 * (Number(p.count) / Number(result.count)),
-      100 * (Number(p.total) / Number(result.total)),
+      percent(p.count, result.count),
+      percent(p.total, result.total),
     ])
   )
   return new Blob(["\uFEFF", table], { type: "text/csv;charset=utf-8" })

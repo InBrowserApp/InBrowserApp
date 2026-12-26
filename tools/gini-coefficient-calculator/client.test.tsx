@@ -89,3 +89,16 @@ test("exports the underlying curve, zooms and recovers after a failed PNG", asyn
     ["60", "1", "5", "100", "100", "100"],
   ])
 })
+
+test("exports integer percentages cleanly without rounding tiny positive shares to zero", async () => {
+  render(<Calculator messages={m} lang="en" />)
+  async function firstPoint(value: string) {
+    edit(value)
+    click(m.csv)
+    const [blob] = vi.mocked(downloadBlob).mock.calls.at(-1)!
+    return readCsvRows(await blob.text())[2]!.slice(-2)
+  }
+  expect(await firstPoint("29;71")).toEqual(["50", "29"])
+  const [, small] = await firstPoint("0.000001;999999999999")
+  expect(Number(small)).toBeGreaterThan(0)
+})
