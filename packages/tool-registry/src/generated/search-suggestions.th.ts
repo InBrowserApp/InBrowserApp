@@ -108,6 +108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-prefix-suffix",
   },
   {
+    category: "image",
+    name: "เพิ่มขอบมืดให้ภาพถ่าย",
+    slug: "add-vignette-to-photo",
+  },
+  {
     category: "crypto",
     name: "แฮช Adler-32 ข้อความหรือไฟล์",
     slug: "adler32-hash-text-or-file",

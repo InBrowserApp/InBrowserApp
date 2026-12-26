@@ -28,6 +28,7 @@
     "@tool/add-grid-to-image": "workspace:*",
     "@tool/add-line-numbers": "workspace:*",
     "@tool/add-prefix-suffix": "workspace:*",
+    "@tool/add-vignette-to-photo": "workspace:*",
     "@tool/adler32-hash-text-or-file": "workspace:*",
     "@tool/aes-decryptor": "workspace:*",
     "@tool/aes-encryptor": "workspace:*",

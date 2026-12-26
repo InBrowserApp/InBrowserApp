@@ -108,6 +108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-prefix-suffix",
   },
   {
+    category: "image",
+    name: "Fotoğrafa Vinyet Ekle",
+    slug: "add-vignette-to-photo",
+  },
+  {
     category: "crypto",
     name: "Adler-32 Hash Metin veya Dosya",
     slug: "adler32-hash-text-or-file",
