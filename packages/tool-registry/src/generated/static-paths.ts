@@ -1474,6 +1474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "abv-calculator",
+    language: "ar",
+  },
+  {
+    slug: "abv-calculator",
+    language: "de",
+  },
+  {
+    slug: "abv-calculator",
+    language: "en",
+  },
+  {
+    slug: "abv-calculator",
+    language: "es",
+  },
+  {
+    slug: "abv-calculator",
+    language: "fr",
+  },
+  {
+    slug: "abv-calculator",
+    language: "he",
+  },
+  {
+    slug: "abv-calculator",
+    language: "hi",
+  },
+  {
+    slug: "abv-calculator",
+    language: "id",
+  },
+  {
+    slug: "abv-calculator",
+    language: "it",
+  },
+  {
+    slug: "abv-calculator",
+    language: "ja",
+  },
+  {
+    slug: "abv-calculator",
+    language: "ko",
+  },
+  {
+    slug: "abv-calculator",
+    language: "ms",
+  },
+  {
+    slug: "abv-calculator",
+    language: "nl",
+  },
+  {
+    slug: "abv-calculator",
+    language: "no",
+  },
+  {
+    slug: "abv-calculator",
+    language: "pl",
+  },
+  {
+    slug: "abv-calculator",
+    language: "pt",
+  },
+  {
+    slug: "abv-calculator",
+    language: "ru",
+  },
+  {
+    slug: "abv-calculator",
+    language: "sv",
+  },
+  {
+    slug: "abv-calculator",
+    language: "th",
+  },
+  {
+    slug: "abv-calculator",
+    language: "tr",
+  },
+  {
+    slug: "abv-calculator",
+    language: "vi",
+  },
+  {
+    slug: "abv-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "abv-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "acceleration-calculator",
     language: "ar",
   },

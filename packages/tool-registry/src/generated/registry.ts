@@ -2146,6 +2146,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
   },
   {
+    slug: "abv-calculator",
+    category: "science",
+    icon: "flask-conical",
+    tags: [
+      "ABV calculator",
+      "alcohol by volume",
+      "beer alcohol calculator",
+      "hydrometer",
+      "specific gravity",
+      "original gravity",
+      "final gravity",
+      "apparent attenuation",
+      "cider",
+      "OG FG",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الكحول الحجمية",
+        description:
+          "قدّر نسبة الكحول الحجمية (ABV) والتوهين الظاهري من الكثافة الابتدائية والنهائية. أدخل قراءات مقياس الكثافة للبيرة أو السيدر مثل 1.050 أو 1050.",
+      },
+      de: {
+        name: "Alkoholgehalt berechnen (ABV)",
+        description:
+          "Berechnen Sie den Alkoholgehalt in Volumenprozent und den scheinbaren Vergärungsgrad aus Anfangs- und Enddichte von Bier oder Cider. Eingabe als 1,050 oder 1050.",
+      },
+      en: {
+        name: "ABV Calculator",
+        description:
+          "Estimate alcohol by volume (ABV) and apparent attenuation from original and final gravity. Enter hydrometer readings for beer or cider as 1.050 or 1050.",
+      },
+      es: {
+        name: "Calculadora de ABV",
+        description:
+          "Estima el alcohol por volumen (ABV) y la atenuación aparente a partir de la densidad inicial y final. Introduce lecturas del densímetro de cerveza o sidra como 1,050 o 1050.",
+      },
+      fr: {
+        name: "Calculateur de taux d’alcool (ABV)",
+        description:
+          "Estimez le taux d’alcool en volume et l’atténuation apparente d’une bière ou d’un cidre à partir des densités initiale et finale. Saisissez 1,050 ou 1050.",
+      },
+      he: {
+        name: "מחשבון אחוז אלכוהול בנפח",
+        description:
+          "העריכו אחוז אלכוהול בנפח (ABV) והנחתה לכאורה לפי צפיפות התחלתית וסופית. הזינו קריאות הידרומטר לבירה או לסיידר כ־1.050 או 1050.",
+      },
+      hi: {
+        name: "ABV कैलकुलेटर",
+        description:
+          "शुरुआती और अंतिम विशिष्ट गुरुत्व से आयतन के अनुसार अल्कोहल (ABV) और प्रत्यक्ष एटेन्यूएशन का अनुमान लगाएँ। बियर या साइडर की हाइड्रोमीटर रीडिंग 1.050 या 1050 के रूप में डालें।",
+      },
+      id: {
+        name: "Kalkulator ABV",
+        description:
+          "Perkirakan alkohol berdasarkan volume (ABV) dan atenuasi semu dari berat jenis awal dan akhir. Masukkan pembacaan hidrometer bir atau cider sebagai 1,050 atau 1050.",
+      },
+      it: {
+        name: "Calcolatore ABV",
+        description:
+          "Stima l’alcol in volume (ABV) e l’attenuazione apparente dalla densità iniziale e finale. Inserisci le letture del densimetro per birra o sidro come 1,050 o 1050.",
+      },
+      ja: {
+        name: "ABV計算機",
+        description:
+          "初期比重と最終比重からアルコール度数（ABV）と見かけの発酵度を推定。ビールやシードルの比重計の値を1.050または1050で入力できます。",
+      },
+      ko: {
+        name: "ABV 계산기",
+        description:
+          "초기 비중과 최종 비중으로 알코올 도수(ABV)와 겉보기 발효도를 추정합니다. 맥주나 사이다의 비중계 측정값을 1.050 또는 1050으로 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator ABV",
+        description:
+          "Anggarkan alkohol mengikut isi padu (ABV) dan atenuasi ketara daripada graviti tentu asal dan akhir. Masukkan bacaan hidrometer bir atau sider sebagai 1.050 atau 1050.",
+      },
+      nl: {
+        name: "Alcoholpercentage berekenen",
+        description:
+          "Schat het alcoholvolumepercentage en de schijnbare vergistingsgraad uit begin- en einddichtheid. Vul hydrometerwaarden voor bier of cider in als 1,050 of 1050.",
+      },
+      no: {
+        name: "Beregn alkoholprosent",
+        description:
+          "Beregn anslått alkoholinnhold i volumprosent og tilsynelatende utgjæring fra start- og sluttdensitet. Oppgi hydrometeravlesninger for øl eller sider som 1,050 eller 1050.",
+      },
+      pl: {
+        name: "Kalkulator ABV",
+        description:
+          "Oszacuj objętościową zawartość alkoholu (ABV) i pozorny stopień odfermentowania z gęstości początkowej i końcowej. Wpisz odczyty areometru dla piwa lub cydru jako 1.050 lub 1050.",
+      },
+      pt: {
+        name: "Calculadora de teor alcoólico",
+        description:
+          "Estime o teor alcoólico em volume e a atenuação aparente a partir das densidades inicial e final. Informe leituras de densímetro para cerveja ou cidra como 1,050 ou 1050.",
+      },
+      ru: {
+        name: "Калькулятор ABV",
+        description:
+          "Оцените объёмную долю алкоголя (ABV) и видимую степень сбраживания по начальной и конечной плотности. Введите показания ареометра для пива или сидра как 1.050 или 1050.",
+      },
+      sv: {
+        name: "Beräkna alkoholhalt",
+        description:
+          "Uppskatta alkoholhalt i volymprocent och skenbar utjäsningsgrad från ursprunglig densitet och slutdensitet. Ange hydrometervärden för öl eller cider som 1,050 eller 1050.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ABV",
+        description:
+          "ประมาณแอลกอฮอล์โดยปริมาตร (ABV) และการหมักปรากฏจากความถ่วงจำเพาะเริ่มต้นและสุดท้าย ป้อนค่าจากไฮโดรมิเตอร์สำหรับเบียร์หรือไซเดอร์เป็น 1.050 หรือ 1050",
+      },
+      tr: {
+        name: "ABV Hesaplayıcı",
+        description:
+          "Başlangıç ve son yoğunluktan hacimce alkolü (ABV) ve görünür fermantasyon derecesini tahmin edin. Bira veya elma şarabı hidrometre okumalarını 1.050 veya 1050 olarak girin.",
+      },
+      vi: {
+        name: "Công cụ tính ABV",
+        description:
+          "Ước tính nồng độ cồn theo thể tích (ABV) và độ lên men biểu kiến từ tỷ trọng ban đầu và cuối. Nhập chỉ số tỷ trọng kế của bia hoặc cider dạng 1.050 hoặc 1050.",
+      },
+      "zh-CN": {
+        name: "酒精度计算器（ABV）",
+        description:
+          "输入初始比重和最终比重，估算啤酒、苹果酒的酒精体积分数（ABV）和表观发酵度。比重计读数可写成 1.050 或 1050。",
+      },
+      "zh-TW": {
+        name: "ABV 計算機",
+        description:
+          "根據初始與最終比重估計酒精體積濃度（ABV）及表觀發酵度。啤酒或蘋果酒的比重計讀值可輸入為 1.050 或 1050。",
+      },
+    },
+    relatedTools: [
+      "percentage-calculator",
+      "unit-converter",
+      "water-hardness-converter",
+    ],
+  },
+  {
     slug: "acceleration-calculator",
     category: "science",
     icon: "gauge",
@@ -171166,6 +171305,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["abc-notation", "music-score-pdf"],
     relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
+  },
+  "abv-calculator": {
+    slug: "abv-calculator",
+    category: "science",
+    icon: "flask-conical",
+    tags: [
+      "ABV calculator",
+      "alcohol by volume",
+      "beer alcohol calculator",
+      "hydrometer",
+      "specific gravity",
+      "original gravity",
+      "final gravity",
+      "apparent attenuation",
+      "cider",
+      "OG FG",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الكحول الحجمية",
+        description:
+          "قدّر نسبة الكحول الحجمية (ABV) والتوهين الظاهري من الكثافة الابتدائية والنهائية. أدخل قراءات مقياس الكثافة للبيرة أو السيدر مثل 1.050 أو 1050.",
+      },
+      de: {
+        name: "Alkoholgehalt berechnen (ABV)",
+        description:
+          "Berechnen Sie den Alkoholgehalt in Volumenprozent und den scheinbaren Vergärungsgrad aus Anfangs- und Enddichte von Bier oder Cider. Eingabe als 1,050 oder 1050.",
+      },
+      en: {
+        name: "ABV Calculator",
+        description:
+          "Estimate alcohol by volume (ABV) and apparent attenuation from original and final gravity. Enter hydrometer readings for beer or cider as 1.050 or 1050.",
+      },
+      es: {
+        name: "Calculadora de ABV",
+        description:
+          "Estima el alcohol por volumen (ABV) y la atenuación aparente a partir de la densidad inicial y final. Introduce lecturas del densímetro de cerveza o sidra como 1,050 o 1050.",
+      },
+      fr: {
+        name: "Calculateur de taux d’alcool (ABV)",
+        description:
+          "Estimez le taux d’alcool en volume et l’atténuation apparente d’une bière ou d’un cidre à partir des densités initiale et finale. Saisissez 1,050 ou 1050.",
+      },
+      he: {
+        name: "מחשבון אחוז אלכוהול בנפח",
+        description:
+          "העריכו אחוז אלכוהול בנפח (ABV) והנחתה לכאורה לפי צפיפות התחלתית וסופית. הזינו קריאות הידרומטר לבירה או לסיידר כ־1.050 או 1050.",
+      },
+      hi: {
+        name: "ABV कैलकुलेटर",
+        description:
+          "शुरुआती और अंतिम विशिष्ट गुरुत्व से आयतन के अनुसार अल्कोहल (ABV) और प्रत्यक्ष एटेन्यूएशन का अनुमान लगाएँ। बियर या साइडर की हाइड्रोमीटर रीडिंग 1.050 या 1050 के रूप में डालें।",
+      },
+      id: {
+        name: "Kalkulator ABV",
+        description:
+          "Perkirakan alkohol berdasarkan volume (ABV) dan atenuasi semu dari berat jenis awal dan akhir. Masukkan pembacaan hidrometer bir atau cider sebagai 1,050 atau 1050.",
+      },
+      it: {
+        name: "Calcolatore ABV",
+        description:
+          "Stima l’alcol in volume (ABV) e l’attenuazione apparente dalla densità iniziale e finale. Inserisci le letture del densimetro per birra o sidro come 1,050 o 1050.",
+      },
+      ja: {
+        name: "ABV計算機",
+        description:
+          "初期比重と最終比重からアルコール度数（ABV）と見かけの発酵度を推定。ビールやシードルの比重計の値を1.050または1050で入力できます。",
+      },
+      ko: {
+        name: "ABV 계산기",
+        description:
+          "초기 비중과 최종 비중으로 알코올 도수(ABV)와 겉보기 발효도를 추정합니다. 맥주나 사이다의 비중계 측정값을 1.050 또는 1050으로 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator ABV",
+        description:
+          "Anggarkan alkohol mengikut isi padu (ABV) dan atenuasi ketara daripada graviti tentu asal dan akhir. Masukkan bacaan hidrometer bir atau sider sebagai 1.050 atau 1050.",
+      },
+      nl: {
+        name: "Alcoholpercentage berekenen",
+        description:
+          "Schat het alcoholvolumepercentage en de schijnbare vergistingsgraad uit begin- en einddichtheid. Vul hydrometerwaarden voor bier of cider in als 1,050 of 1050.",
+      },
+      no: {
+        name: "Beregn alkoholprosent",
+        description:
+          "Beregn anslått alkoholinnhold i volumprosent og tilsynelatende utgjæring fra start- og sluttdensitet. Oppgi hydrometeravlesninger for øl eller sider som 1,050 eller 1050.",
+      },
+      pl: {
+        name: "Kalkulator ABV",
+        description:
+          "Oszacuj objętościową zawartość alkoholu (ABV) i pozorny stopień odfermentowania z gęstości początkowej i końcowej. Wpisz odczyty areometru dla piwa lub cydru jako 1.050 lub 1050.",
+      },
+      pt: {
+        name: "Calculadora de teor alcoólico",
+        description:
+          "Estime o teor alcoólico em volume e a atenuação aparente a partir das densidades inicial e final. Informe leituras de densímetro para cerveja ou cidra como 1,050 ou 1050.",
+      },
+      ru: {
+        name: "Калькулятор ABV",
+        description:
+          "Оцените объёмную долю алкоголя (ABV) и видимую степень сбраживания по начальной и конечной плотности. Введите показания ареометра для пива или сидра как 1.050 или 1050.",
+      },
+      sv: {
+        name: "Beräkna alkoholhalt",
+        description:
+          "Uppskatta alkoholhalt i volymprocent och skenbar utjäsningsgrad från ursprunglig densitet och slutdensitet. Ange hydrometervärden för öl eller cider som 1,050 eller 1050.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ABV",
+        description:
+          "ประมาณแอลกอฮอล์โดยปริมาตร (ABV) และการหมักปรากฏจากความถ่วงจำเพาะเริ่มต้นและสุดท้าย ป้อนค่าจากไฮโดรมิเตอร์สำหรับเบียร์หรือไซเดอร์เป็น 1.050 หรือ 1050",
+      },
+      tr: {
+        name: "ABV Hesaplayıcı",
+        description:
+          "Başlangıç ve son yoğunluktan hacimce alkolü (ABV) ve görünür fermantasyon derecesini tahmin edin. Bira veya elma şarabı hidrometre okumalarını 1.050 veya 1050 olarak girin.",
+      },
+      vi: {
+        name: "Công cụ tính ABV",
+        description:
+          "Ước tính nồng độ cồn theo thể tích (ABV) và độ lên men biểu kiến từ tỷ trọng ban đầu và cuối. Nhập chỉ số tỷ trọng kế của bia hoặc cider dạng 1.050 hoặc 1050.",
+      },
+      "zh-CN": {
+        name: "酒精度计算器（ABV）",
+        description:
+          "输入初始比重和最终比重，估算啤酒、苹果酒的酒精体积分数（ABV）和表观发酵度。比重计读数可写成 1.050 或 1050。",
+      },
+      "zh-TW": {
+        name: "ABV 計算機",
+        description:
+          "根據初始與最終比重估計酒精體積濃度（ABV）及表觀發酵度。啤酒或蘋果酒的比重計讀值可輸入為 1.050 或 1050。",
+      },
+    },
+    relatedTools: [
+      "percentage-calculator",
+      "unit-converter",
+      "water-hardness-converter",
+    ],
   },
   "acceleration-calculator": {
     slug: "acceleration-calculator",

@@ -1,0 +1,17 @@
+{
+  "readings": "Hydrometeravläsningar",
+  "og": "Ursprunglig densitet (OG)",
+  "fg": "Slutdensitet (FG)",
+  "hint": "Ange relativ densitet som 1,050 eller 1050. Använd högst fyra decimaler.",
+  "originalError": "Ange en ursprunglig densitet över 1,000 och högst 1,300.",
+  "finalError": "Ange en slutdensitet från 0,900 till 1,300.",
+  "order": "Slutdensiteten kan inte vara högre än den ursprungliga densiteten.",
+  "swap": "Byt plats på värdena",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "abv": "Uppskattad alkoholhalt i volymprocent",
+  "attenuation": "Skenbar utjäsningsgrad",
+  "empty": "Ange båda värdena för att uppskatta alkoholhalten.",
+  "note": "Uppskattningen är mindre tillförlitlig vid hög alkoholhalt.",
+  "above": "Skenbar utjäsningsgrad kan överstiga 100 % när slutdensiteten är under 1,000."
+}

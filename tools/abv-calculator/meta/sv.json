@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna alkoholhalt",
+  "description": "Uppskatta alkoholhalt i volymprocent och skenbar utjäsningsgrad från ursprunglig densitet och slutdensitet. Ange hydrometervärden för öl eller cider som 1,050 eller 1050."
+}

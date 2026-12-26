@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון אחוז אלכוהול בנפח",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון תאוצה",
     slug: "acceleration-calculator",
   },

@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Alkoholgehalt berechnen (ABV)",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "Beschleunigung berechnen",
     slug: "acceleration-calculator",
   },

@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de teor alcoólico",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de aceleração",
     slug: "acceleration-calculator",
   },

@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة نسبة الكحول الحجمية",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة التسارع",
     slug: "acceleration-calculator",
   },

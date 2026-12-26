@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculateur de taux d’alcool (ABV)",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "Calculatrice d’accélération",
     slug: "acceleration-calculator",
   },

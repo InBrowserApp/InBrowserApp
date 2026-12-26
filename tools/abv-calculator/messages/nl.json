@@ -1,0 +1,17 @@
+{
+  "readings": "Hydrometerwaarden",
+  "og": "Begindichtheid (OG)",
+  "fg": "Einddichtheid (FG)",
+  "hint": "Vul de relatieve dichtheid in als 1,050 of 1050. Gebruik maximaal vier decimalen.",
+  "originalError": "Vul een begindichtheid boven 1,000 en maximaal 1,300 in.",
+  "finalError": "Vul een einddichtheid van 0,900 tot en met 1,300 in.",
+  "order": "De einddichtheid kan niet hoger zijn dan de begindichtheid.",
+  "swap": "Wissel waarden",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "abv": "Geschat alcoholvolumepercentage",
+  "attenuation": "Schijnbare vergistingsgraad",
+  "empty": "Vul beide waarden in om het alcoholpercentage te schatten.",
+  "note": "De schatting is minder betrouwbaar bij een hoog alcoholpercentage.",
+  "above": "De schijnbare vergistingsgraad kan hoger zijn dan 100% bij een einddichtheid onder 1,000."
+}

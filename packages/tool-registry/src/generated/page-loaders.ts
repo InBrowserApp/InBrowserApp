@@ -26,6 +26,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/abc-notation-to-midi-converter/page"),
   "abc-notation-to-pdf-converter": () =>
     import("@tool/abc-notation-to-pdf-converter/page"),
+  "abv-calculator": () => import("@tool/abv-calculator/page"),
   "acceleration-calculator": () => import("@tool/acceleration-calculator/page"),
   "acid-base-titration-curve": () =>
     import("@tool/acid-base-titration-curve/page"),

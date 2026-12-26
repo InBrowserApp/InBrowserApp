@@ -1,0 +1,17 @@
+{
+  "readings": "Spindelwerte",
+  "og": "Anfangsdichte (OG)",
+  "fg": "Enddichte (FG)",
+  "hint": "Relative Dichte als 1,050 oder 1050 eingeben. Bis zu vier Nachkommastellen sind möglich.",
+  "originalError": "Die Anfangsdichte muss über 1,000 und höchstens bei 1,300 liegen.",
+  "finalError": "Geben Sie eine Enddichte zwischen 0,900 und 1,300 ein.",
+  "order": "Die Enddichte darf die Anfangsdichte nicht überschreiten.",
+  "swap": "Werte tauschen",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "abv": "Geschätzter Alkoholgehalt (Vol.-%)",
+  "attenuation": "Scheinbarer Vergärungsgrad",
+  "empty": "Geben Sie beide Messwerte ein, um den Alkoholgehalt zu schätzen.",
+  "note": "Bei hohem Alkoholgehalt ist die Schätzung weniger zuverlässig.",
+  "above": "Liegt die Enddichte unter 1,000, kann der scheinbare Vergärungsgrad über 100 % liegen."
+}

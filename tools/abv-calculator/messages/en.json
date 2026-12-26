@@ -1,0 +1,17 @@
+{
+  "readings": "Hydrometer readings",
+  "og": "Original gravity (OG)",
+  "fg": "Final gravity (FG)",
+  "hint": "Enter specific gravity as 1.050 or 1050. Use up to four decimal places.",
+  "originalError": "Enter an original gravity above 1.000 and up to 1.300.",
+  "finalError": "Enter a final gravity from 0.900 to 1.300.",
+  "order": "Final gravity cannot exceed original gravity.",
+  "swap": "Swap readings",
+  "clear": "Clear",
+  "example": "Load example",
+  "abv": "Estimated alcohol by volume",
+  "attenuation": "Apparent attenuation",
+  "empty": "Enter both readings to estimate ABV.",
+  "note": "The estimate is less reliable for high-alcohol drinks.",
+  "above": "Apparent attenuation can exceed 100% when final gravity is below 1.000."
+}

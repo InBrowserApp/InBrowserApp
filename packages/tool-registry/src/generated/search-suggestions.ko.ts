@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "ABV 계산기",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "가속도 계산기",
     slug: "acceleration-calculator",
   },

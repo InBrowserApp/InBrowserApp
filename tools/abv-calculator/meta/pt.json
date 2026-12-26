@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de teor alcoólico",
+  "description": "Estime o teor alcoólico em volume e a atenuação aparente a partir das densidades inicial e final. Informe leituras de densímetro para cerveja ou cidra como 1,050 ou 1050."
+}

@@ -1,0 +1,17 @@
+{
+  "readings": "Odczyty areometru",
+  "og": "Gęstość początkowa (OG)",
+  "fg": "Gęstość końcowa (FG)",
+  "hint": "Wpisz gęstość względną jako 1,050 lub 1050, z maksymalnie czterema miejscami po przecinku.",
+  "originalError": "Wpisz gęstość początkową większą niż 1,000 i nie większą niż 1,300.",
+  "finalError": "Wpisz gęstość końcową od 0,900 do 1,300.",
+  "order": "Gęstość końcowa nie może przekraczać początkowej.",
+  "swap": "Zamień odczyty",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "abv": "Szacowana zawartość alkoholu objętościowo",
+  "attenuation": "Pozorny stopień odfermentowania",
+  "empty": "Wpisz oba odczyty, aby oszacować ABV.",
+  "note": "Oszacowanie jest mniej wiarygodne dla napojów o wysokiej zawartości alkoholu.",
+  "above": "Pozorny stopień odfermentowania może przekroczyć 100%, gdy gęstość końcowa spadnie poniżej 1,000."
+}
