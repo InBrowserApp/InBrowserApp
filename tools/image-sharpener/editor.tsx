@@ -53,7 +53,6 @@ export default function ImageEditor({
 
   async function open(file?: File) {
     const id = ++sequence.current
-    setImage(null)
     setStatus("loading")
     try {
       const photo = await openImage(file, filter.sample)
@@ -72,7 +71,7 @@ export default function ImageEditor({
         labels={m}
         icon={ImageIcon}
         accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp"
-        formats="PNG · JPEG · WebP · ≤ 64 MiB"
+        formats="PNG · JPEG · WebP · ≤ 64 MiB · ≤ 12 MP · ≤ 8192×8192 px"
         onFile={open}
         example={{ label: m.example, onClick: () => open() }}
       />
