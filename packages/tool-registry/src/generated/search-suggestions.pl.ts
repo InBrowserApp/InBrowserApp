@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator testu t dla prób zależnych",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator paletowy",
     slug: "pallet-calculator",
   },

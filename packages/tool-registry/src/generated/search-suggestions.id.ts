@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Uji t Berpasangan",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Palet",
     slug: "pallet-calculator",
   },

@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор парного t-критерия",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор загрузки палет",
     slug: "pallet-calculator",
   },

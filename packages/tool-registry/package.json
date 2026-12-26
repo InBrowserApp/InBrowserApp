@@ -867,6 +867,7 @@
     "@tool/oven-temperature-converter": "workspace:*",
     "@tool/overtime-pay-calculator": "workspace:*",
     "@tool/paint-calculator": "workspace:*",
+    "@tool/paired-t-test-calculator": "workspace:*",
     "@tool/pallet-calculator": "workspace:*",
     "@tool/paper-weight-calculator": "workspace:*",
     "@tool/pareto-chart-maker": "workspace:*",

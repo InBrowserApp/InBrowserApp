@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מבחן t למדגמים מזווגים",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון העמסת משטחים",
     slug: "pallet-calculator",
   },

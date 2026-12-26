@@ -1,0 +1,4 @@
+{
+  "name": "Paired t-Test Calculator",
+  "description": "Paste two columns of before and after measurements to run a paired t-test. Get the mean change, 95% confidence interval, t statistic and two-sided p-value."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for paret t-test",
+  "description": "Lim inn to kolonner med målinger før og etter for å utføre en paret t-test. Få gjennomsnittlig endring, 95 % konfidensintervall, t-verdi og tosidig p-verdi."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för parat t-test",
+  "description": "Klistra in två kolumner med mätvärden före och efter för att utföra ett parat t-test. Få medelförändringen, 95 % konfidensintervall, t-värde och tvåsidigt p-värde."
+}

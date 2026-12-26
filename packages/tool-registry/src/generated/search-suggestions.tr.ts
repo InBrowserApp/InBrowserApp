@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Eşleştirilmiş t Testi Hesaplayıcı",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Palet Hesaplayıcı",
     slug: "pallet-calculator",
   },

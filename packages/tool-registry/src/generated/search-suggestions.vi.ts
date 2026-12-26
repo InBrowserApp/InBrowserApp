@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính kiểm định t cặp",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính xếp pallet",
     slug: "pallet-calculator",
   },

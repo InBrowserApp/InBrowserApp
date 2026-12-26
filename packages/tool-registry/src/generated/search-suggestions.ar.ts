@@ -4304,6 +4304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة اختبار t للعينات المترابطة",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة تحميل الطبالي",
     slug: "pallet-calculator",
   },

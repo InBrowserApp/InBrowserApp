@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für gepaarte t-Tests",
+  "description": "Füge zwei Spalten mit Vorher- und Nachher-Messwerten ein, um einen gepaarten t-Test durchzuführen. Erhalte die mittlere Veränderung, das 95-%-Konfidenzintervall, die t-Statistik und den zweiseitigen p-Wert."
+}
