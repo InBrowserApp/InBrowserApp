@@ -18,5 +18,6 @@
   "empty": "Nhập cả hai khối lượng để tính lượng sợi còn lại trên cuộn.",
   "invalid": "Nhập số 0 hoặc một số dương.",
   "positive": "Nhập một số lớn hơn 0.",
-  "lighter": "Cuộn rỗng không thể nặng hơn cuộn có sợi."
+  "lighter": "Cuộn rỗng không thể nặng hơn cuộn có sợi.",
+  "densityError": "Nhập khối lượng riêng lớn hơn 0, ví dụ {value}. Không dùng dấu phân cách hàng nghìn."
 }

@@ -18,5 +18,6 @@
   "empty": "Oppgi begge vektene for å finne ut hvor mye filament som er igjen på spolen.",
   "invalid": "Skriv inn null eller et positivt tall.",
   "positive": "Skriv inn et tall større enn null.",
-  "lighter": "Den tomme spolen kan ikke veie mer enn spolen med filament."
+  "lighter": "Den tomme spolen kan ikke veie mer enn spolen med filament.",
+  "densityError": "Oppgi en tetthet større enn null, for eksempel {value}. Ikke bruk tusenskilletegn."
 }

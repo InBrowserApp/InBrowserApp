@@ -18,5 +18,6 @@
   "empty": "Vul beide gewichten in om te berekenen hoeveel filament er nog op de spoel zit.",
   "invalid": "Voer nul of een positief getal in.",
   "positive": "Voer een getal groter dan nul in.",
-  "lighter": "De lege spoel mag niet zwaarder zijn dan de spoel met filament."
+  "lighter": "De lege spoel mag niet zwaarder zijn dan de spoel met filament.",
+  "densityError": "Voer een positieve dichtheid in, bijvoorbeeld {value}. Gebruik geen scheidingstekens voor duizendtallen."
 }

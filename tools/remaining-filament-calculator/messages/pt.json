@@ -18,5 +18,6 @@
   "empty": "Informe os dois pesos para calcular quanto filamento resta no carretel.",
   "invalid": "Digite zero ou um número positivo.",
   "positive": "Digite um número maior que zero.",
-  "lighter": "O carretel vazio não pode pesar mais que o carretel com filamento."
+  "lighter": "O carretel vazio não pode pesar mais que o carretel com filamento.",
+  "densityError": "Informe uma densidade positiva, como {value}. Não use separadores de milhar."
 }

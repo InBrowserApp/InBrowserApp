@@ -18,5 +18,6 @@
   "empty": "Makarada kalan filamenti hesaplamak için iki ağırlığı da girin.",
   "invalid": "Sıfır veya pozitif bir sayı girin.",
   "positive": "Sıfırdan büyük bir sayı girin.",
-  "lighter": "Boş makara, filamentli makaradan daha ağır olamaz."
+  "lighter": "Boş makara, filamentli makaradan daha ağır olamaz.",
+  "densityError": "Sıfırdan büyük bir yoğunluk girin, örneğin {value}. Binlik ayırıcı kullanmayın."
 }

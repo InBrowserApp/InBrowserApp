@@ -18,5 +18,6 @@
   "empty": "Masukkan kedua berat untuk menghitung sisa filamen pada gulungan.",
   "invalid": "Masukkan nol atau angka positif.",
   "positive": "Masukkan angka yang lebih besar dari nol.",
-  "lighter": "Gulungan kosong tidak boleh lebih berat daripada gulungan berisi filamen."
+  "lighter": "Gulungan kosong tidak boleh lebih berat daripada gulungan berisi filamen.",
+  "densityError": "Masukkan massa jenis positif, misalnya {value}. Jangan gunakan pemisah ribuan."
 }

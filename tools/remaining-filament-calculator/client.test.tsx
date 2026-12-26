@@ -90,6 +90,10 @@ test("loads a spool, checks a print in both units and clears the estimate", () =
   expect(screen.getByText(m.short)).toBeTruthy()
   change(m.material, "custom")
   expect(screen.queryByText(m.short)).toBeNull()
+  change(m.density, "1,240")
+  expect(screen.getByRole("alert").textContent).toBe(
+    m.densityError.replace("{value}", "1.24")
+  )
   change(m.density, "1.2")
   expect(screen.getByText(m.short)).toBeTruthy()
   change(m.tare, "502")

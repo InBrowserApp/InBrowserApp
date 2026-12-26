@@ -18,5 +18,6 @@
   "empty": "Ange båda vikterna för att se hur mycket filament som finns kvar på spolen.",
   "invalid": "Ange noll eller ett positivt tal.",
   "positive": "Ange ett tal större än noll.",
-  "lighter": "Den tomma spolen kan inte väga mer än spolen med filament."
+  "lighter": "Den tomma spolen kan inte väga mer än spolen med filament.",
+  "densityError": "Ange en densitet större än noll, till exempel {value}. Använd inte tusentalsavgränsare."
 }

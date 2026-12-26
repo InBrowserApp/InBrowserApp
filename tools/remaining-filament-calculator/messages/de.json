@@ -18,5 +18,6 @@
   "empty": "Gib beide Gewichte ein, um den Rest auf der Spule zu berechnen.",
   "invalid": "Gib null oder eine positive Zahl ein.",
   "positive": "Gib eine Zahl größer als null ein.",
-  "lighter": "Die leere Spule darf nicht schwerer sein als die Spule mit Filament."
+  "lighter": "Die leere Spule darf nicht schwerer sein als die Spule mit Filament.",
+  "densityError": "Gib eine positive Dichte ein, z. B. {value}. Verwende keine Tausendertrennzeichen."
 }

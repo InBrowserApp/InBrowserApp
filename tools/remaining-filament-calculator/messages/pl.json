@@ -18,5 +18,6 @@
   "empty": "Podaj obie masy, aby obliczyć, ile filamentu zostało na szpuli.",
   "invalid": "Wpisz zero lub liczbę dodatnią.",
   "positive": "Wpisz liczbę większą od zera.",
-  "lighter": "Pusta szpula nie może ważyć więcej niż szpula z filamentem."
+  "lighter": "Pusta szpula nie może ważyć więcej niż szpula z filamentem.",
+  "densityError": "Podaj dodatnią gęstość, np. {value}. Nie używaj separatorów tysięcy."
 }

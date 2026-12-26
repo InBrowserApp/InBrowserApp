@@ -18,5 +18,6 @@
   "empty": "Inserisci entrambi i pesi per calcolare quanto filamento resta sulla bobina.",
   "invalid": "Inserisci zero o un numero positivo.",
   "positive": "Inserisci un numero maggiore di zero.",
-  "lighter": "La bobina vuota non può pesare più della bobina con il filamento."
+  "lighter": "La bobina vuota non può pesare più della bobina con il filamento.",
+  "densityError": "Inserisci una densità positiva, ad esempio {value}, senza separatori delle migliaia."
 }

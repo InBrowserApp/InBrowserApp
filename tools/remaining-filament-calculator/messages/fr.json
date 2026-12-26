@@ -18,5 +18,6 @@
   "empty": "Saisissez les deux poids pour calculer la quantité de filament restante.",
   "invalid": "Saisissez zéro ou un nombre positif.",
   "positive": "Saisissez un nombre strictement supérieur à zéro.",
-  "lighter": "La bobine vide ne peut pas peser plus que la bobine avec filament."
+  "lighter": "La bobine vide ne peut pas peser plus que la bobine avec filament.",
+  "densityError": "Saisissez une densité strictement positive, par exemple {value}, sans séparateur de milliers."
 }

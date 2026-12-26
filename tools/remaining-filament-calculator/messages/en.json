@@ -18,5 +18,6 @@
   "empty": "Enter both weights to find the amount left on the spool.",
   "invalid": "Enter zero or a positive number.",
   "positive": "Enter a number greater than zero.",
-  "lighter": "The empty spool cannot weigh more than the loaded spool."
+  "lighter": "The empty spool cannot weigh more than the loaded spool.",
+  "densityError": "Enter a positive density such as {value}. Omit thousands separators."
 }

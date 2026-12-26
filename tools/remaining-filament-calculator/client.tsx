@@ -104,7 +104,9 @@ export default function RemainingFilamentCalculator({
             id={id + key + "error"}
             role="alert"
           >
-            {m[error]}
+            {key === "density"
+              ? m.densityError.replace("{value}", local(densities.PLA))
+              : m[error]}
           </p>
         )}
       </div>
