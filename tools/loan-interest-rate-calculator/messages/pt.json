@@ -1,0 +1,22 @@
+{
+  "quote": "Dados do empréstimo",
+  "amount": "Valor emprestado",
+  "payment": "Prestação mensal",
+  "months": "Número de meses",
+  "hint": "Use a mesma moeda para os dois valores. Exclua seguros e taxas.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "nominal": "Taxa anual nominal",
+  "effective": "Taxa anual efetiva",
+  "monthly": "Taxa de juros mensal",
+  "interest": "Juros totais",
+  "total": "Total pago",
+  "notice": "Pressupõe prestações iguais no final de cada mês. A taxa anual divulgada pelo credor pode incluir encargos.",
+  "empty": "Introduza os três valores para calcular a taxa.",
+  "moneyError": "Introduza um valor positivo até 1.000.000.000.000 com no máximo duas casas decimais. Não use separadores de milhares.",
+  "termError": "Introduza um número inteiro de 1 a 600.",
+  "shortfall": "A soma das prestações é inferior ao valor emprestado. Verifique o prazo, a prestação mensal ou uma eventual prestação final maior.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

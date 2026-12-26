@@ -1,0 +1,22 @@
+{
+  "quote": "Butiran pinjaman",
+  "amount": "Jumlah pinjaman",
+  "payment": "Bayaran bulanan",
+  "months": "Bilangan bulan",
+  "hint": "Gunakan mata wang yang sama untuk kedua-dua jumlah. Jangan sertakan insurans dan fi.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "nominal": "Kadar nominal tahunan",
+  "effective": "Kadar efektif tahunan",
+  "monthly": "Kadar faedah bulanan",
+  "interest": "Jumlah faedah",
+  "total": "Jumlah bayaran balik",
+  "notice": "Mengandaikan bayaran sama pada akhir setiap bulan. APR pemberi pinjaman mungkin termasuk fi.",
+  "empty": "Masukkan ketiga-tiga nilai untuk mencari kadar.",
+  "moneyError": "Masukkan jumlah positif sehingga 1 trilion dengan paling banyak dua tempat perpuluhan. Jangan masukkan pemisah ribuan.",
+  "termError": "Masukkan nombor bulat dari 1 hingga 600.",
+  "shortfall": "Jumlah bayaran kurang daripada jumlah pinjaman. Semak tempoh, bayaran bulanan atau bayaran akhir yang lebih besar.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

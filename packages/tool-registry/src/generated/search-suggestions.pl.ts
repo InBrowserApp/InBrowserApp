@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator oprocentowania kredytu",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator wcześniejszej spłaty kredytu",
     slug: "loan-payoff-calculator",
   },

@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון ריבית הלוואה",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון סילוק הלוואה",
     slug: "loan-payoff-calculator",
   },

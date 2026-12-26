@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ローン金利逆算ツール",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "ローン完済期間計算機",
     slug: "loan-payoff-calculator",
   },

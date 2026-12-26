@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de interés de préstamo",
+  "description": "Calcula el tipo de interés a partir del importe, la cuota mensual y el plazo. Compara las tasas anuales nominal y efectiva y consulta los intereses totales."
+}

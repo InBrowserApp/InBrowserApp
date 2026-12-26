@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Loan Interest Rate Calculator",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Loan Payoff Calculator",
     slug: "loan-payoff-calculator",
   },

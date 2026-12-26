@@ -1,0 +1,22 @@
+{
+  "quote": "Leninggegevens",
+  "amount": "Leenbedrag",
+  "payment": "Maandelijkse betaling",
+  "months": "Aantal maanden",
+  "hint": "Gebruik dezelfde valuta voor beide bedragen. Laat verzekeringen en kosten buiten beschouwing.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "nominal": "Nominale jaarrente",
+  "effective": "Effectieve jaarrente",
+  "monthly": "Maandelijkse rente",
+  "interest": "Totale rente",
+  "total": "Totaal terugbetaald",
+  "notice": "Gaat uit van gelijke betalingen aan het einde van elke maand. Het jaarlijks kostenpercentage van de kredietverstrekker kan kosten bevatten.",
+  "empty": "Vul alle drie de waarden in om de rente te berekenen.",
+  "moneyError": "Vul een positief bedrag tot 1.000.000.000.000 in met maximaal twee decimalen. Gebruik geen scheidingstekens voor duizendtallen.",
+  "termError": "Vul een geheel getal van 1 tot 600 in.",
+  "shortfall": "De betalingen zijn samen lager dan het leenbedrag. Controleer de looptijd, maandbetaling of een eventuele hogere slotbetaling.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

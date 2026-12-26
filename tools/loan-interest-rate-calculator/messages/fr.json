@@ -1,0 +1,22 @@
+{
+  "quote": "Détails du prêt",
+  "amount": "Montant emprunté",
+  "payment": "Mensualité",
+  "months": "Nombre de mois",
+  "hint": "Utilisez la même devise pour les deux montants. Excluez les assurances et les frais.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "nominal": "Taux annuel nominal",
+  "effective": "Taux annuel effectif",
+  "monthly": "Taux d’intérêt mensuel",
+  "interest": "Total des intérêts",
+  "total": "Total remboursé",
+  "notice": "Suppose des mensualités égales versées en fin de mois. Le TAEG du prêteur peut inclure des frais.",
+  "empty": "Saisissez les trois valeurs pour calculer le taux.",
+  "moneyError": "Saisissez un montant positif inférieur ou égal à 1 000 000 000 000 avec au plus deux décimales. N’utilisez pas de séparateurs de milliers.",
+  "termError": "Saisissez un entier de 1 à 600.",
+  "shortfall": "Le total des paiements est inférieur au montant emprunté. Vérifiez la durée, la mensualité ou un éventuel dernier paiement plus élevé.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Rente op lening berekenen",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Lening vervroegd aflossen calculator",
     slug: "loan-payoff-calculator",
   },

@@ -1,0 +1,22 @@
+{
+  "quote": "Loan details",
+  "amount": "Amount borrowed",
+  "payment": "Monthly payment",
+  "months": "Number of months",
+  "hint": "Use the same currency for both amounts. Exclude insurance and fees.",
+  "clear": "Clear",
+  "example": "Load example",
+  "nominal": "Nominal annual rate",
+  "effective": "Effective annual rate",
+  "monthly": "Monthly interest rate",
+  "interest": "Total interest",
+  "total": "Total repaid",
+  "notice": "Assumes equal payments at the end of each month. The lender’s APR may include fees.",
+  "empty": "Enter all three values to find the rate.",
+  "moneyError": "Enter a positive amount up to 1 trillion with at most two decimal places. Omit grouping separators.",
+  "termError": "Enter a whole number from 1 to 600.",
+  "shortfall": "Payments add up to less than the amount borrowed. Check the term, monthly payment or any larger final payment.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

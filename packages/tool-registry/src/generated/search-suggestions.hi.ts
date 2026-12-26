@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "लोन ब्याज दर कैलकुलेटर",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "लोन जल्दी चुकाने का कैलकुलेटर",
     slug: "loan-payoff-calculator",
   },

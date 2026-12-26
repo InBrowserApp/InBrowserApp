@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kreditzinsrechner",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Rechner für Sondertilgungen",
     slug: "loan-payoff-calculator",
   },

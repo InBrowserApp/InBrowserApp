@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณอัตราดอกเบี้ยเงินกู้",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณเวลาปิดหนี้เงินกู้",
     slug: "loan-payoff-calculator",
   },

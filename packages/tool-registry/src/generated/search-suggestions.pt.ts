@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de taxa de juros de empréstimo",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de quitação de empréstimo",
     slug: "loan-payoff-calculator",
   },

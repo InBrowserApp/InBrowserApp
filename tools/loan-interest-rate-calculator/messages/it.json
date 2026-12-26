@@ -1,0 +1,22 @@
+{
+  "quote": "Dati del prestito",
+  "amount": "Importo del prestito",
+  "payment": "Rata mensile",
+  "months": "Numero di mesi",
+  "hint": "Usa la stessa valuta per entrambi gli importi. Escludi assicurazioni e commissioni.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "nominal": "Tasso annuo nominale",
+  "effective": "Tasso annuo effettivo",
+  "monthly": "Tasso di interesse mensile",
+  "interest": "Interessi totali",
+  "total": "Totale rimborsato",
+  "notice": "Presuppone rate uguali alla fine di ogni mese. Il TAEG del finanziatore può includere spese.",
+  "empty": "Inserisci tutti e tre i valori per calcolare il tasso.",
+  "moneyError": "Inserisci un importo positivo fino a 1.000.000.000.000 con al massimo due decimali. Non usare separatori delle migliaia.",
+  "termError": "Inserisci un numero intero da 1 a 600.",
+  "shortfall": "La somma delle rate è inferiore all’importo preso in prestito. Controlla durata, rata mensile o eventuale rata finale più alta.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

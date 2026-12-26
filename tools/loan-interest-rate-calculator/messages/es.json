@@ -1,0 +1,22 @@
+{
+  "quote": "Datos del préstamo",
+  "amount": "Importe del préstamo",
+  "payment": "Cuota mensual",
+  "months": "Número de meses",
+  "hint": "Usa la misma moneda para ambos importes. Excluye seguros y comisiones.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "nominal": "Tipo anual nominal",
+  "effective": "Tipo anual efectivo",
+  "monthly": "Tipo de interés mensual",
+  "interest": "Intereses totales",
+  "total": "Total reembolsado",
+  "notice": "Supone cuotas iguales al final de cada mes. La TAE del prestamista puede incluir comisiones.",
+  "empty": "Introduce los tres valores para calcular el tipo.",
+  "moneyError": "Introduce un importe positivo de hasta 1.000.000.000.000 con un máximo de dos decimales. No uses separadores de miles.",
+  "termError": "Introduce un número entero entre 1 y 600.",
+  "shortfall": "La suma de las cuotas es inferior al importe prestado. Revisa el plazo, la cuota mensual o si hay una última cuota mayor.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

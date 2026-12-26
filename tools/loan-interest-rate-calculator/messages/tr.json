@@ -1,0 +1,22 @@
+{
+  "quote": "Kredi bilgileri",
+  "amount": "Kredi tutarı",
+  "payment": "Aylık taksit",
+  "months": "Ay sayısı",
+  "hint": "Her iki tutarda aynı para birimini kullanın. Sigorta ve masrafları dahil etmeyin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "nominal": "Nominal yıllık faiz oranı",
+  "effective": "Efektif yıllık faiz oranı",
+  "monthly": "Aylık faiz oranı",
+  "interest": "Toplam faiz",
+  "total": "Toplam geri ödeme",
+  "notice": "Her ayın sonunda eşit taksit ödendiği varsayılır. Kredi verenin açıkladığı yıllık maliyet oranı masrafları içerebilir.",
+  "empty": "Oranı hesaplamak için üç değeri de girin.",
+  "moneyError": "En fazla iki ondalık basamakla 1.000.000.000.000 veya daha küçük pozitif bir tutar girin. Basamak grubu ayırıcılarını kullanmayın.",
+  "termError": "1 ile 600 arasında bir tam sayı girin.",
+  "shortfall": "Taksitlerin toplamı kredi tutarından az. Vadeyi, aylık taksiti veya daha büyük bir son ödemeyi kontrol edin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

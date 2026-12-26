@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de interés de préstamo",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de liquidación de préstamos",
     slug: "loan-payoff-calculator",
   },

@@ -62562,6 +62562,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loan-interest-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loan-interest-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "loan-payoff-calculator",
     language: "ar",
   },

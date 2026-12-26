@@ -3404,6 +3404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredi Faiz Oranı Hesaplama",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kredi Borcu Kapatma Hesaplayıcı",
     slug: "loan-payoff-calculator",
   },

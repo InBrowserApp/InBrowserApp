@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de taxa de juros de empréstimo",
+  "description": "Calcule a taxa de juros a partir do valor emprestado, da prestação mensal e do prazo. Compare as taxas anuais nominal e efetiva e veja os juros totais."
+}
