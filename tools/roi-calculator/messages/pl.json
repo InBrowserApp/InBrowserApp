@@ -11,7 +11,7 @@
   "roi": "Zwrot z inwestycji (ROI)",
   "profit": "Zysk lub strata netto",
   "totalCost": "Koszt całkowity",
-  "totalValue": "Łączne wpływy",
+  "totalValue": "Wartość końcowa + otrzymany dochód",
   "breakEven": "Minimalna wartość końcowa potrzebna do wyjścia na zero",
   "example": "Wypróbuj przykład",
   "clear": "Wyczyść",

@@ -11,7 +11,7 @@
   "roi": "투자수익률(ROI)",
   "profit": "순손익",
   "totalCost": "총비용",
-  "totalValue": "총수입",
+  "totalValue": "최종 가치 + 받은 수입",
   "breakEven": "손익분기에 필요한 최소 최종 가치",
   "example": "예시 사용",
   "clear": "지우기",

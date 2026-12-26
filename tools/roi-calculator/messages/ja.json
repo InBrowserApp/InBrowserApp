@@ -11,7 +11,7 @@
   "roi": "投資利益率（ROI）",
   "profit": "純損益",
   "totalCost": "総費用",
-  "totalValue": "総受取額",
+  "totalValue": "最終価値＋受取収入",
   "breakEven": "損益分岐に必要な最低最終価値",
   "example": "入力例を試す",
   "clear": "クリア",

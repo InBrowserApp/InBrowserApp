@@ -11,7 +11,7 @@
   "roi": "Retorno sobre o investimento (ROI)",
   "profit": "Lucro ou prejuízo líquido",
   "totalCost": "Custo total",
-  "totalValue": "Receita total",
+  "totalValue": "Valor final + rendimentos recebidos",
   "breakEven": "Valor final mínimo para recuperar os custos",
   "example": "Testar exemplo",
   "clear": "Limpar",

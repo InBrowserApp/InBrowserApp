@@ -11,7 +11,7 @@
   "roi": "Rentabilidad de la inversión (ROI)",
   "profit": "Beneficio o pérdida neta",
   "totalCost": "Coste total",
-  "totalValue": "Ingresos totales",
+  "totalValue": "Valor final + ingresos recibidos",
   "breakEven": "Valor final mínimo para recuperar los costes",
   "example": "Probar ejemplo",
   "clear": "Borrar",
