@@ -85,3 +85,9 @@ it("recognizes alternate access codes and national carrier selection", () => {
     "+5511961234567"
   )
 })
+
+it("does not allow a domestic carrier code after an international prefix", () => {
+  expect(checkPhone("011 55 0 21 11 96123 4567", "US").error).toBe("long")
+  expect(checkPhone("00 55 0 21 11 96123 4567", "GB").error).toBe("long")
+  expect(checkPhone("55 0 21 11 96123 4567", "BR").error).toBe("long")
+})

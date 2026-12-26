@@ -58,11 +58,14 @@ export function checkPhone(value: string, region?: CountryCode) {
   const international = phone.number.slice(1)
   if (digits !== international) {
     if (!region || base.startsWith("+")) return { error: "long" } as const
+    const carrierNumber =
+      phone.carrierCode && phone.carrierCode + phone.nationalNumber
     const domestic =
       digits === phone.nationalNumber ||
       (national && digits === parseDigits(national)) ||
-      (phone.carrierCode &&
-        digits.endsWith(phone.carrierCode + phone.nationalNumber))
+      (carrierNumber &&
+        region === phone.country &&
+        [carrierNumber, "0" + carrierNumber].includes(digits))
     if (!domestic && !matchesIDD(digits, international, region))
       return { error: "long" } as const
   }
