@@ -8,20 +8,18 @@ import { Results } from "./results"
 export function Builder({
   m,
   lang,
-  names,
   records,
-  paused,
 }: {
   m: Messages
   lang: string
-  names: string[]
-  records: string[][]
-  paused: boolean
+  records: string[][] | undefined
 }) {
   const [keep, setKeep] = useState<number[]>([0])
   const [attribute, setAttribute] = useState(m.attribute)
   const [value, setValue] = useState(m.value)
   const [skip, setSkip] = useState(false)
+  if (!records) return null
+  const names = records[0]!
   const { table, error } = unpivot(records, keep, attribute, value, skip)
   return (
     <>
@@ -81,13 +79,13 @@ export function Builder({
           />
           {m.skip}
         </label>
-        {!paused && error && (
+        {error && (
           <p role="alert" className="text-sm text-destructive">
             {m[error]}
           </p>
         )}
       </section>
-      {table && !paused && (
+      {table && (
         <Results
           m={m}
           table={table}

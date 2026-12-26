@@ -1,3 +1,6 @@
+import { renderToString } from "react-dom/server"
+import { exportsFor, headers, unpivot } from "./core/unpivot"
+import { read } from "@tool/csv-duplicate-remover/read"
 import {
   cleanup,
   render,
@@ -22,9 +25,6 @@ function setup() {
 const click = (label: string) => fireEvent.click(screen.getByText(label))
 const paste = (value: string) =>
   fireEvent.change(screen.getByLabelText(m.input), { target: { value } })
-import { renderToString } from "react-dom/server"
-import { exportsFor, headers, unpivot } from "./core/unpivot"
-import { read } from "@tool/csv-duplicate-remover/read"
 const records = [
   ["ID", "Store", "Jan", "Feb"],
   ["01", "A", "0", ""],
@@ -55,6 +55,7 @@ test("checks header shape, output names and empty selections", () => {
     [[" "], ["1"]],
   ])
     expect(headers(data)).toBeNull()
+  expect(unpivot(records, [0], "=foo", "'=foo", false).error).toBe("collision")
   expect(unpivot(records, [0], "ID", "V", false).error).toBe("collision")
   expect(unpivot(records, [0], "K", "  ", false).error).toBe("collision")
   expect(unpivot(records, [0, 1, 2, 3], "K", "V", false).error).toBe("allKept")
@@ -128,6 +129,29 @@ test("updates preview, selection and downloads without stale output", async () =
   fireEvent.click(screen.getByRole("checkbox", { name: "name" }))
   fireEvent.click(screen.getByRole("checkbox", { name: "id" }))
   expect(screen.getAllByRole("row")).toHaveLength(4)
+})
+test("keeps settings through incomplete rows until headers change or input clears", () => {
+  setup()
+  const source = "ID,Store,Jan,Feb\n1,A,0,\n2,B,3,4"
+  paste(source)
+  fireEvent.click(screen.getByRole("checkbox", { name: "Store" }))
+  click(m.skip)
+  const rename = () =>
+    fireEvent.change(screen.getByLabelText(m.attributeName), {
+      target: { value: "Month" },
+    })
+  rename()
+  paste(source + "\n3,C")
+  expect(screen.queryByText(m.download)).toBeNull()
+  paste(source + "\n3,C,5,6")
+  screen.getByRole("columnheader", { name: "Month" })
+  expect(screen.getAllByRole("row")).toHaveLength(6)
+  paste(source.replace("Store", "City"))
+  screen.getByRole("columnheader", { name: m.attribute })
+  rename()
+  click(m.clear)
+  paste(source.replace("Store", "City"))
+  screen.getByRole("columnheader", { name: m.attribute })
 })
 test("caps the preview and preserves a range pasted before hydration", () => {
   const client = <Tool lang="en" messages={m} />

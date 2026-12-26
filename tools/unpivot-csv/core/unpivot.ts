@@ -21,7 +21,8 @@ export function unpivot(
   const measures = names.map((_, i) => i).filter((i) => !keep.includes(i))
   if (!measures.length) return { error: "allKept" as const }
   const header = [...ids.map((i) => names[i]!), attribute.trim(), value.trim()]
-  if (!unique(header)) return { error: "collision" as const }
+  if (!unique(header) || !unique(header.map(protect)))
+    return { error: "collision" as const }
 
   const table = [header]
   let characters = header.join("").length
@@ -42,19 +43,22 @@ export function unpivot(
   return { table }
 }
 
+function protect(cell: string) {
+  if (/^[+-]\d+(?:[.,]\d+)?$/.test(cell)) return cell
+  return cell.replace(
+    // oxlint-disable-next-line no-control-regex -- Guard formulas after invisible characters and embedded line breaks.
+    /(^|[\t\r\n])(?=[\p{Z}\p{Cf}\x00-\x08\x0B\x0C\x0E-\x1F]*[=+@\-＝＋＠－])/gu,
+    "$1'"
+  )
+}
+
 export function exportsFor(table: string[][]) {
   let warning = false
   const safe = table.map((row) =>
     row.map((cell) => {
-      if (/^[+-]\d+(?:[.,]\d+)?$/.test(cell)) return cell
-      return cell.replace(
-        // oxlint-disable-next-line no-control-regex -- Guard formulas after invisible characters and embedded line breaks.
-        /(^|[\t\r\n])(?=[\p{Z}\p{Cf}\x00-\x08\x0B\x0C\x0E-\x1F]*[=+@\-＝＋＠－])/gu,
-        (_, prefix: string) => {
-          warning = true
-          return prefix + "'"
-        }
-      )
+      const result = protect(cell)
+      if (result !== cell) warning = true
+      return result
     })
   )
   const serialize = (delimiter: string) =>

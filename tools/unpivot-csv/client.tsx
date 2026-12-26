@@ -78,15 +78,19 @@ export default function UnpivotCsv({
     ? parsed.error === "uneven"
       ? m.uneven.replace("{n}", parsed.row.toLocaleString(lang))
       : m[parsed.error]
-    : data && !names
+    : !names && (data || filename)
       ? m.headers
       : ""
   const clear = !!filename || !!source || !!fileError || reading
   const detected = Object.entries(separators).find(
     ([, v]) => v === parsed?.format?.delimiter
   )?.[0] as keyof typeof separators | undefined
-  const paused = reading || !!fileError
-  const ready = data && names && !paused
+  // A partially typed row temporarily invalidates the table. Keep the last
+  // valid header key so the user's column choices survive the edit.
+  const [lastKey, setLastKey] = useState("")
+  const key = names ? JSON.stringify(names) : lastKey
+  if (key !== lastKey) setLastKey(key)
+  const ready = names && !reading && !fileError
   return (
     <div
       className={
@@ -119,7 +123,9 @@ export default function UnpivotCsv({
             </Button>
           </div>
         </div>
-        {!names && <p className="text-sm text-muted-foreground">{m.empty}</p>}
+        {!names && !error && (
+          <p className="text-sm text-muted-foreground">{m.empty}</p>
+        )}
         {filename ? (
           <output id={id} className="rounded-lg bg-muted p-3 text-sm">
             <bdi>{filename}</bdi>
@@ -137,11 +143,6 @@ export default function UnpivotCsv({
             aria-invalid={!!error}
             aria-describedby={error ? id + "error" : undefined}
           />
-        )}
-        {filename && !parsed && (
-          <p role="alert" className="text-sm text-destructive">
-            {m.headers}
-          </p>
         )}
         {fileError && (
           <div className={actions}>
@@ -186,12 +187,10 @@ export default function UnpivotCsv({
           </select>
         </label>
       </div>
-      {data && names && (
+      {source && (
         <Builder
-          paused={paused}
-          key={JSON.stringify(names)}
-          names={names}
-          records={data}
+          key={key}
+          records={ready ? data : undefined}
           m={m}
           lang={lang}
         />
