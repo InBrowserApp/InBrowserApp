@@ -14,7 +14,7 @@
   "invalid": "Kiểm tra cú pháp JSON và xóa khóa trùng hoặc rỗng.",
   "root": "Dùng đối tượng hoặc mảng JSON.",
   "badName": "Dùng tên không phải từ khóa dành riêng, bắt đầu bằng A–Z và tối đa 64 chữ cái ASCII, chữ số hoặc dấu gạch dưới.",
-  "limit": "Dùng mẫu nhỏ hơn. Giới hạn gồm 1 MiB, 32 cấp, 2.000 trường và 200 lớp.",
+  "limit": "Dùng mẫu nhỏ hơn. Giới hạn gồm 1 MiB, 32 cấp, 2.000 trường và 200 lớp. Kiểm tra cả các số quá dài hoặc số mũ quá lớn hay quá nhỏ.",
   "read": "Không thể đọc tệp. Hãy thử tệp JSON khác.",
   "unknown": "Kiểm tra các trường đánh dấu JsonNode. Mẫu không xác định được kiểu cụ thể an toàn."
 }

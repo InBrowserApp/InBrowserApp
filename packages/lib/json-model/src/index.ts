@@ -22,8 +22,10 @@ function parse<N>(
 ) {
   const root: Shape<N>[] = []
   const stack: (Map<string, Shape<N>> | Shape<N>[])[] = [root]
+  let nodes = 0
   let key = ""
   function add(value: Shape<N>) {
+    if (++nodes > 100_000) throw new RangeError()
     const parent = stack.at(-1)!
     if (Array.isArray(parent)) parent.push(value)
     else parent.set(key, value)
@@ -113,5 +115,23 @@ export function readSample<N>(
     return { error: "root" }
   } catch (error) {
     return { error: error instanceof RangeError ? "limit" : "invalid" }
+  }
+}
+
+// Count fields across the entire model, but merge repeated keys within each record set.
+export function createFieldGrouper() {
+  let fields = 0
+  return function group<T>(records: Map<string, T>[]) {
+    const grouped = new Map<string, T[]>()
+    for (const record of records)
+      for (const [key, value] of record) {
+        const items = grouped.get(key)
+        if (items) items.push(value)
+        else {
+          if (++fields > 2000) throw new RangeError()
+          grouped.set(key, [value])
+        }
+      }
+    return grouped
   }
 }

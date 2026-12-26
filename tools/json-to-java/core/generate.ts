@@ -1,6 +1,7 @@
 import {
   readSample as read,
   pascal,
+  createFieldGrouper,
   quote,
   unique,
   type Shape,
@@ -11,7 +12,16 @@ export { maxBytes } from "@workspace/json-model"
 type Numeric = "Long" | "BigInteger" | "BigDecimal"
 type Value = Shape<Numeric>
 function numberType(token: string): Numeric {
-  if (/[.eE]/.test(token)) return "BigDecimal"
+  // Jackson's default number length limit and BigDecimal's signed 32-bit scale.
+  if (token.length > 1000) throw new RangeError()
+  if (/[.eE]/.test(token)) {
+    const [mantissa, exponent = "0"] = token.split(/[eE]/)
+    const fraction = mantissa!.split(".")[1] ?? ""
+    const power = Number(exponent)
+    if (power > 2147483647 || fraction.length - power > 2147483647)
+      throw new RangeError()
+    return "BigDecimal"
+  }
   if (token.length > 20) return "BigInteger"
   const n = BigInt(token)
   return BigInt.asIntN(64, n) === n ? "Long" : "BigInteger"
@@ -55,7 +65,7 @@ export function generate(
     return type
   }
   const definitions: string[] = []
-  let fields = 0
+  const group = createFieldGrouper()
   function infer(values: Value[], hint: string, topItem = false): string {
     const known = values.filter((v) => v !== null)
     if (known.length && known.every(Array.isArray))
@@ -85,16 +95,7 @@ export function generate(
     return use("JsonNode")
   }
   function members(records: Map<string, Value>[], indent: string) {
-    const grouped = new Map<string, Value[]>()
-    for (const record of records)
-      for (const [key, value] of record) {
-        const items = grouped.get(key)
-        if (items) items.push(value)
-        else {
-          if (++fields > 2000) throw new RangeError()
-          grouped.set(key, [value])
-        }
-      }
+    const grouped = group(records)
     const names = new Map<string, number>()
     const lines = []
     for (const [key, items] of grouped) {

@@ -14,7 +14,7 @@
   "invalid": "Controlla la sintassi JSON e rimuovi le chiavi duplicate o vuote.",
   "root": "Usa un oggetto o array JSON.",
   "badName": "Usa un nome non riservato che inizi con A–Z, fino a 64 lettere ASCII, cifre o trattini bassi.",
-  "limit": "Usa un esempio più piccolo. I limiti includono 1 MiB, 32 livelli, 2.000 campi e 200 classi.",
+  "limit": "Usa un esempio più piccolo. I limiti includono 1 MiB, 32 livelli, 2.000 campi e 200 classi. Controlla anche i numeri molto lunghi o gli esponenti estremi.",
   "read": "Impossibile leggere il file. Prova un altro file JSON.",
   "unknown": "Controlla i campi indicati come JsonNode. L’esempio non stabilisce un tipo specifico sicuro."
 }

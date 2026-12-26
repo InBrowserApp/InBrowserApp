@@ -14,7 +14,7 @@
   "invalid": "Periksa sintaks JSON dan hapus kunci duplikat atau kosong.",
   "root": "Gunakan objek atau array JSON.",
   "badName": "Gunakan nama bukan kata cadangan yang dimulai dengan A–Z. Masukkan hingga 64 huruf ASCII, digit, atau garis bawah.",
-  "limit": "Gunakan contoh lebih kecil. Batas mencakup 1 MiB, 32 tingkat, 2.000 bidang, dan 200 kelas.",
+  "limit": "Gunakan contoh lebih kecil. Batas mencakup 1 MiB, 32 tingkat, 2.000 bidang, dan 200 kelas. Periksa juga angka yang sangat panjang atau eksponen yang ekstrem.",
   "read": "File tidak dapat dibaca. Coba file JSON lain.",
   "unknown": "Tinjau bidang bertanda JsonNode. Contoh tidak menetapkan tipe khusus yang aman."
 }

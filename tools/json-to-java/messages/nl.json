@@ -14,7 +14,7 @@
   "invalid": "Controleer de JSON-syntaxis en verwijder dubbele of lege sleutels.",
   "root": "Gebruik een JSON-object of array.",
   "badName": "Gebruik een niet-gereserveerde naam die begint met A–Z. Voer maximaal 64 ASCII-letters, cijfers of underscores in.",
-  "limit": "Gebruik een kleiner voorbeeld. De limieten zijn 1 MiB, 32 niveaus, 2.000 velden en 200 klassen.",
+  "limit": "Gebruik een kleiner voorbeeld. De limieten zijn 1 MiB, 32 niveaus, 2.000 velden en 200 klassen. Controleer ook op zeer lange getallen of extreme exponenten.",
   "read": "Bestand kon niet worden gelezen. Probeer een ander JSON-bestand.",
   "unknown": "Controleer velden met JsonNode. Het voorbeeld bepaalt geen veilig specifiek type."
 }

@@ -14,7 +14,7 @@
   "invalid": "Vérifiez la syntaxe JSON et supprimez les clés vides ou en double.",
   "root": "Utilisez un objet ou tableau JSON.",
   "badName": "Utilisez un nom non réservé commençant par A–Z, avec au maximum 64 lettres ASCII, chiffres ou tirets bas.",
-  "limit": "Utilisez un échantillon plus petit. Limites : 1 Mio, 32 niveaux, 2 000 champs et 200 classes.",
+  "limit": "Utilisez un échantillon plus petit. Limites : 1 Mio, 32 niveaux, 2 000 champs et 200 classes. Vérifiez aussi les nombres très longs et les exposants extrêmes.",
   "read": "Impossible de lire le fichier. Essayez un autre fichier JSON.",
   "unknown": "Vérifiez les champs marqués JsonNode. L’exemple ne détermine pas un type spécifique sûr."
 }

@@ -107,3 +107,17 @@ it("updates the Java file name and hides stale code on invalid input", () => {
   screen.getByText(m.invalid)
   expect(screen.queryByRole("link")).toBeNull()
 })
+
+it("bounds dense samples and numbers that Jackson cannot read", () => {
+  for (const json of [
+    "[" + "{},".repeat(100000) + "0]",
+    "[" + "9".repeat(1001) + "]",
+    "[false,1e2147483648]",
+    '{"v":1.2e-2147483647}',
+  ])
+    expect(generate(readSample(json), "Data")).toEqual({ error: "limit" })
+  expect(output("[1e2,1.123e-4]").code).toContain("ArrayList<BigDecimal>")
+  expect(output("[" + "9".repeat(1000) + "]").code).toContain(
+    "ArrayList<BigInteger>"
+  )
+})

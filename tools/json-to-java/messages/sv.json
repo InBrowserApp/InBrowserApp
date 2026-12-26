@@ -14,7 +14,7 @@
   "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla eller tomma nycklar.",
   "root": "Använd ett JSON-objekt eller en array.",
   "badName": "Använd ett icke reserverat namn som börjar med A–Z. Ange högst 64 ASCII-bokstäver, siffror eller understreck.",
-  "limit": "Använd ett mindre exempel. Gränserna omfattar 1 MiB, 32 nivåer, 2 000 fält och 200 klasser.",
+  "limit": "Använd ett mindre exempel. Gränserna omfattar 1 MiB, 32 nivåer, 2 000 fält och 200 klasser. Kontrollera också mycket långa tal och extrema exponenter.",
   "read": "Kunde inte läsa filen. Prova en annan JSON-fil.",
   "unknown": "Granska fält märkta JsonNode. Exemplet fastställer ingen säker specifik typ."
 }

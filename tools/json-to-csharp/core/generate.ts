@@ -1,6 +1,7 @@
 import {
   readSample as read,
   pascal,
+  createFieldGrouper,
   unique,
   quote,
   type Shape as Value,
@@ -52,8 +53,8 @@ export function generate(sample: Sample, name: string): Result {
     return { error: "badName" }
   const models = new Map([...reserved, name].map((k) => [k, 2]))
   const definitions: string[] = []
-  let fields = 0,
-    unknown = false
+  const group = createFieldGrouper()
+  let unknown = false
   function infer(
     values: Shape[],
     hint: string,
@@ -67,16 +68,7 @@ export function generate(sample: Sample, name: string): Result {
     } else if (known.length && known.every((v) => v instanceof Map)) {
       const model = root ? name : unique(hint, models)
       if (models.size - reserved.size > 200) throw new RangeError()
-      const grouped = new Map<string, Shape[]>()
-      for (const record of known)
-        for (const [key, v] of record) {
-          const items = grouped.get(key)
-          if (items) items.push(v)
-          else {
-            if (++fields > 2000) throw new RangeError()
-            grouped.set(key, [v])
-          }
-        }
+      const grouped = group(known)
       const used = new Map([model, ...inherited].map((k) => [k, 2]))
       const lines = []
       for (const [key, items] of grouped) {

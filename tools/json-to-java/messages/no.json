@@ -14,7 +14,7 @@
   "invalid": "Kontroller JSON-syntaksen og fjern dupliserte eller tomme nøkler.",
   "root": "Bruk et JSON-objekt eller en array.",
   "badName": "Bruk et ikke-reservert navn som begynner med A–Z. Skriv inn opptil 64 ASCII-bokstaver, sifre eller understreker.",
-  "limit": "Bruk et mindre eksempel. Grensene omfatter 1 MiB, 32 nivåer, 2 000 felt og 200 klasser.",
+  "limit": "Bruk et mindre eksempel. Grensene omfatter 1 MiB, 32 nivåer, 2 000 felt og 200 klasser. Sjekk også svært lange tall og ekstreme eksponenter.",
   "read": "Kunne ikke lese filen. Prøv en annen JSON-fil.",
   "unknown": "Kontroller felt merket JsonNode. Eksempelet fastslår ikke en sikker spesifikk type."
 }
