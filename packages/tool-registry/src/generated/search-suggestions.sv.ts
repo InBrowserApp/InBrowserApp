@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drum-machine",
   },
   {
+    category: "math",
+    name: "Gipsskivor – beräkna antal",
+    slug: "drywall-calculator",
+  },
+  {
     category: "developer",
     name: "Hitta dubblettfiler",
     slug: "duplicate-file-finder",

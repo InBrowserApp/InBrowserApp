@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drum-machine",
   },
   {
+    category: "math",
+    name: "Калькулятор гипсокартона",
+    slug: "drywall-calculator",
+  },
+  {
     category: "developer",
     name: "Поиск дубликатов файлов",
     slug: "duplicate-file-finder",

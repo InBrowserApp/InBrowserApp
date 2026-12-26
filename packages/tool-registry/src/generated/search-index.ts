@@ -40635,6 +40635,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "drywall-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "drywall calculator",
+      "plasterboard",
+      "gypsum board",
+      "sheetrock",
+      "drywall sheets",
+      "drywall cost",
+      "wall area",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ألواح الجبس بورد",
+        description:
+          "قدّر عدد ألواح الجبس بورد للجدران والأسقف، مع خصم الفتحات وضبط حجم اللوح والهدر وحساب تكلفة الألواح الكاملة.",
+      },
+      de: {
+        name: "Gipskartonplatten-Rechner",
+        description:
+          "Berechne die Anzahl der Gipskartonplatten für Wände und Decken. Ziehe Öffnungen ab und berücksichtige Plattengröße, Verschnitt und Kosten.",
+      },
+      en: {
+        name: "Drywall Calculator",
+        description:
+          "Estimate how many drywall sheets you need for walls and ceilings. Subtract openings, adjust sheet size and waste, and calculate the cost of whole sheets.",
+      },
+      es: {
+        name: "Calculadora de placas de yeso",
+        description:
+          "Calcula cuántas placas de yeso laminado necesitas para paredes y techos, descontando huecos y teniendo en cuenta el tamaño, el desperdicio y el precio.",
+      },
+      fr: {
+        name: "Calculateur de plaques de plâtre",
+        description:
+          "Estimez le nombre de plaques de plâtre pour vos murs et plafonds, en tenant compte des ouvertures, des dimensions, des chutes et du prix.",
+      },
+      he: {
+        name: "מחשבון לוחות גבס",
+        description:
+          "חשבו כמה לוחות גבס דרושים לקירות ולתקרה, בניכוי פתחים ובהתאמת גודל הלוח והפחת, כולל עלות לוחות שלמים.",
+      },
+      hi: {
+        name: "जिप्सम बोर्ड कैलकुलेटर",
+        description:
+          "दीवारों और छत के लिए जिप्सम बोर्ड की संख्या का अनुमान लगाएं। खुले हिस्से घटाएं और शीट का आकार, अपव्यय और पूरी शीट की लागत जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Papan Gipsum",
+        description:
+          "Perkirakan jumlah papan gipsum untuk dinding dan plafon. Kurangi luas bukaan, sesuaikan ukuran papan dan cadangan untuk sisa potongan, lalu hitung biaya papan utuh.",
+      },
+      it: {
+        name: "Calcolatore cartongesso",
+        description:
+          "Stima quante lastre di cartongesso servono per pareti e soffitti, considerando aperture, dimensioni delle lastre, scarto e costo.",
+      },
+      ja: {
+        name: "石膏ボード計算機",
+        description:
+          "壁や天井に必要な石膏ボードの枚数を見積もります。開口部を差し引き、板のサイズとロス率を調整して、購入枚数と費用を計算できます。",
+      },
+      ko: {
+        name: "석고보드 계산기",
+        description:
+          "벽과 천장에 필요한 석고보드 수량을 계산하세요. 개구부를 빼고 보드 크기와 손실률을 조정해 필요한 장수와 비용을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Papan Gipsum",
+        description:
+          "Anggarkan bilangan papan gipsum untuk dinding dan siling. Tolak keluasan bukaan, laraskan saiz papan dan lebihan, lalu kira kos papan penuh.",
+      },
+      nl: {
+        name: "Gipsplatencalculator",
+        description:
+          "Bereken hoeveel gipsplaten je nodig hebt voor wanden en plafonds, met aftrek van openingen en inclusief plaatformaat, snijverlies en kosten.",
+      },
+      no: {
+        name: "Beregn antall gipsplater",
+        description:
+          "Beregn hvor mange gipsplater du trenger til vegger og tak. Trekk fra åpninger og angi platestørrelse, svinn og pris.",
+      },
+      pl: {
+        name: "Kalkulator płyt gipsowo-kartonowych",
+        description:
+          "Oblicz liczbę płyt gipsowo-kartonowych na ściany i sufit, odejmij otwory i uwzględnij zapas oraz koszt całych płyt.",
+      },
+      pt: {
+        name: "Calculadora de placas de drywall",
+        description:
+          "Calcule quantas placas de gesso acartonado são necessárias para paredes e tetos, descontando aberturas e considerando dimensões, perdas e preço.",
+      },
+      ru: {
+        name: "Калькулятор гипсокартона",
+        description:
+          "Рассчитайте количество листов гипсокартона для стен и потолка с вычетом проёмов, запасом на отходы и стоимостью целых листов.",
+      },
+      sv: {
+        name: "Gipsskivor – beräkna antal",
+        description:
+          "Beräkna hur många gipsskivor som behövs till väggar och tak. Dra av öppningar och ange skivstorlek, spill och pris.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นยิปซัม",
+        description:
+          "ประมาณจำนวนแผ่นยิปซัมสำหรับผนังและฝ้าเพดาน หักพื้นที่ช่องเปิด ปรับขนาดแผ่นและเผื่อเศษ พร้อมคำนวณค่าแผ่นเต็ม",
+      },
+      tr: {
+        name: "Alçıpan Hesaplama",
+        description:
+          "Duvar ve tavanlar için gereken alçıpan levha sayısını hesaplayın; boşlukları çıkarın, levha boyutunu ve fireyi ayarlayın, tam levhaların maliyetini görün.",
+      },
+      vi: {
+        name: "Công cụ tính tấm thạch cao",
+        description:
+          "Ước tính số tấm thạch cao cho tường và trần. Trừ diện tích cửa, điều chỉnh kích thước tấm và hao hụt để tính chi phí mua nguyên tấm.",
+      },
+      "zh-CN": {
+        name: "石膏板用量计算器",
+        description:
+          "估算墙面和天花板所需的石膏板数量。扣除门窗面积，调整板材尺寸和损耗，计算整张板材的费用。",
+      },
+      "zh-TW": {
+        name: "石膏板用量計算機",
+        description:
+          "估算牆面與天花板所需的石膏板數量。扣除門窗面積，調整板材尺寸與損耗，計算整張板材的費用。",
+      },
+    },
+  },
+  {
     slug: "duplicate-file-finder",
     category: "developer",
     icon: "layers",

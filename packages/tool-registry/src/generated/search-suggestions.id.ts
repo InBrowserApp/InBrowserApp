@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drum-machine",
   },
   {
+    category: "math",
+    name: "Kalkulator Papan Gipsum",
+    slug: "drywall-calculator",
+  },
+  {
     category: "developer",
     name: "Pencari Berkas Duplikat",
     slug: "duplicate-file-finder",

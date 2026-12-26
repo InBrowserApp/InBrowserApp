@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drum-machine",
   },
   {
+    category: "math",
+    name: "Calculadora de placas de drywall",
+    slug: "drywall-calculator",
+  },
+  {
     category: "developer",
     name: "Localizador de ficheiros duplicados",
     slug: "duplicate-file-finder",
