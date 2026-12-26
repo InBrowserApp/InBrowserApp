@@ -17,15 +17,17 @@ function quote(value: string) {
   return '"' + escaped + '"'
 }
 
+const numberOutOfRange = new RangeError()
+
 function numberLiteral(raw: string) {
   if (/[.eE]/.test(raw)) {
     const n = Number(raw)
     if (!Number.isFinite(n) || (n === 0 && /[1-9]/.test(raw.split(/[eE]/)[0]!)))
-      throw new Error("number")
+      throw numberOutOfRange
   } else {
-    if (raw.length > 20) throw new Error("number")
+    if (raw.length > 20) throw numberOutOfRange
     const integer = BigInt(raw)
-    if (BigInt.asIntN(64, integer) !== integer) throw new Error("number")
+    if (BigInt.asIntN(64, integer) !== integer) throw numberOutOfRange
     // PHP parses the positive magnitude before applying the unary minus.
     if (raw === "-9223372036854775808") return "(-9223372036854775807 - 1)"
   }
@@ -41,7 +43,6 @@ export function convert(text: string): Result | undefined {
   if (!text.trim()) return
   let count = 0
   function render(node: Node, depth: number): string {
-    if (++count > 20000) throw new RangeError()
     if (node.type === "string") return quote(node.value)
     if (node.type === "number")
       return numberLiteral(text.slice(node.offset, node.offset + node.length))
@@ -49,6 +50,8 @@ export function convert(text: string): Result | undefined {
       return String(node.value)
     if (depth >= 32) throw new RangeError()
     if (!node.children!.length) return "[]"
+    count += node.children!.length
+    if (count > 20000) throw new RangeError()
     const indent = "    ".repeat(depth)
     const keys = new Set<string>()
     const rows = node.children!.map((child) => {
@@ -72,8 +75,7 @@ export function convert(text: string): Result | undefined {
       return { error: "root" }
     return { code: render(root, 0) }
   } catch (error) {
-    if (error instanceof Error && error.message === "number")
-      return { error: "number" }
+    if (error === numberOutOfRange) return { error: "number" }
     if (error instanceof RangeError) return { error: "large" }
     return { error: "invalidJson" }
   }

@@ -46,11 +46,12 @@ it("detects duplicate keys, broken strings, unsupported roots and malformed inpu
   expect(convert('"text"')).toEqual({ error: "root" })
 })
 it("bounds bytes, depth and generated entries", () => {
+  expect(convert(JSON.stringify(Array(20000).fill(0)))).toHaveProperty("code")
   for (const big of [
     "a".repeat(limit + 1),
     "字".repeat(limit / 2),
     "[".repeat(33) + "]".repeat(33),
-    JSON.stringify(Array(20000).fill(0)),
+    JSON.stringify(Array(20001).fill(0)),
   ])
     expect(convert(big)).toEqual({ error: "large" })
 })

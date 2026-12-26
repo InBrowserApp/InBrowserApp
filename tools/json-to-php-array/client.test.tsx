@@ -24,6 +24,7 @@ test("loads an expression and downloads a returnable PHP file", async () => {
   expect(output.value).toBe("")
   fill(m.input, "{")
   screen.getByText(m.invalidJson)
+  expect(output.placeholder).toBe("")
   expect(
     screen.getByRole("button", { name: m.download }).hasAttribute("disabled")
   ).toBe(true)

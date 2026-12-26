@@ -60,7 +60,7 @@ export default function JsonToPhpArray({
   const issue =
     status ?? (result && "error" in result ? result.error : undefined)
   const error = issue && issue !== "reading" ? m[issue] : ""
-  const clear = source || status
+  const clear = result || status
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <div className={panel}>
@@ -116,7 +116,6 @@ export default function JsonToPhpArray({
           <ToolCopyButton
             key={code}
             value={code}
-            className="h-auto min-h-10 max-w-full whitespace-normal"
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -127,7 +126,9 @@ export default function JsonToPhpArray({
           readOnly
           dir="ltr"
           value={code}
-          placeholder={status === "reading" ? m.reading : m.empty}
+          placeholder={
+            status === "reading" ? m.reading : error ? undefined : m.empty
+          }
           spellCheck={false}
           className="field-sizing-fixed h-64 font-mono sm:h-72"
         />
