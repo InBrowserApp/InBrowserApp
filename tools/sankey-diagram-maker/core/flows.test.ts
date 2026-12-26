@@ -1,6 +1,6 @@
 import { expect, test } from "vitest"
 import { analyze } from "./flows"
-import { layout } from "./layout"
+import { layout, labelWidth, labelHeight } from "./layout"
 import m from "../messages/en.json"
 
 function diagram(text: string, lang = "en") {
@@ -94,4 +94,18 @@ test("uses a single scale for nodes and flow paths, including long connections",
   expect(routed.bands[0]!.d.match(/C/g)).toHaveLength(6)
   expect(routed.bands[0]!.d).not.toContain("NaN")
   expect(layout(diagram("A[1]B")).boxes[0]?.height).toBe(300)
+})
+
+test("keeps bypasses outside neighboring labels including both edges of the label", () => {
+  const data = diagram("A[1]B\nB[1]C\nA[1]D\nX0[25]D\nA[5]Y1\nA[5]Y2\nX3[100]C")
+  const { boxes, bands } = layout(data)
+  const label = boxes[1]!
+  const band = bands.find((b) => data.nodes[b.target]!.name === "Y1")!
+  const upper = band.d.split(" L")[0]!.split(" C")[1]!.split(" ").map(Number)
+  const [left, top] = upper.slice(-2)
+  expect(left).toBeLessThan(label.x - labelWidth / 2)
+  const bottom = Number(band.d.split(" L").at(-2)!.split(" ")[1])
+  expect(bottom).toBeGreaterThan(top!)
+  expect(bottom).toBeLessThan(label.y - labelHeight / 2)
+  expect(band.d).toContain(` L${label.x} ${top} L${2 * label.x - left!} ${top}`)
 })

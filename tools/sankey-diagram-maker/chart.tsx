@@ -1,5 +1,5 @@
 import { useId, useLayoutEffect, useRef, type Ref } from "react"
-import { layout } from "./core/layout"
+import { layout, labelWidth, labelHeight } from "./core/layout"
 import type { Diagram } from "./core/flows"
 
 function Fit({
@@ -106,6 +106,17 @@ export function Sankey({
                 <path d={band.d} fill={`url(#${gradient})`} fillOpacity={0.52}>
                   <title>{describe(band)}</title>
                 </path>
+                {band.guide && (
+                  <path
+                    d={band.guide}
+                    fill="none"
+                    stroke={`url(#${gradient})`}
+                    strokeWidth={1.5}
+                    vectorEffect="non-scaling-stroke"
+                  >
+                    <title>{describe(band)}</title>
+                  </path>
+                )}
               </g>
             )
           })}
@@ -126,10 +137,10 @@ export function Sankey({
                 />
                 {!edge && (
                   <rect
-                    x={x - 79}
-                    y={y - 29}
-                    width="158"
-                    height="58"
+                    x={x - labelWidth / 2}
+                    y={y - labelHeight / 2}
+                    width={labelWidth}
+                    height={labelHeight}
                     rx="7"
                     fill="white"
                     stroke={color(i)}

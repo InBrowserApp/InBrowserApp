@@ -1,5 +1,8 @@
 import type { Diagram } from "./flows"
 
+export const labelWidth = 158
+export const labelHeight = 58
+
 type Slot = {
   stage: number
   value: number
@@ -41,7 +44,7 @@ export function layout({ nodes, flows, last }: Diagram) {
       stops[i - 1]!.right.set(stops[i]!, flow.value)
       stops[i]!.left.set(stops[i - 1]!, flow.value)
     }
-    return stops
+    return { flow, stops }
   })
   // Order each column by the average position of its neighbors to reduce crossings.
   function order(column: Slot[], side: "left" | "right") {
@@ -55,7 +58,7 @@ export function layout({ nodes, flows, last }: Diagram) {
   const scale =
     300 /
     Math.max(...columns.map((col) => col.reduce((sum, s) => sum + s.value, 0)))
-  const occupied = (s: Slot) => Math.max(s.visible ? 58 : 0, s.height)
+  const occupied = (s: Slot) => Math.max(s.visible ? labelHeight : 0, s.height)
   const heights = columns.map((column) => {
     for (const s of column) s.height = s.value * scale
     return column.reduce((sum, s) => sum + occupied(s) + 18, 0)
@@ -77,31 +80,21 @@ export function layout({ nodes, flows, last }: Diagram) {
     for (const [n, value] of neighbors) if (n.rank < other.rank) offset += value
     return s.y - s.height / 2 + offset * scale
   }
-  const bands = paths.map((stops, i) => {
-    const start = stops[0]!,
-      end = stops.at(-1)!
-    const ys = stops.map((s) => s.y)
-    ys[0] = center(start, stops[1]!, "right")
-    ys[ys.length - 1] = center(end, stops.at(-2)!, "left")
-    // Trace both edges with identical curves. The vertical thickness stays
-    // proportional to the amount even on steep bends.
-    const half = (flows[i]!.value * scale) / 2
-    const edge = (indices: number[], delta: number) => {
-      const first = indices[0]!
-      let path = `${x(stops[first]!)} ${ys[first]! + delta}`
-      for (const [step, current] of indices.entries()) {
-        if (!step) continue
-        const previous = indices[step - 1]!
-        const dest = x(stops[current]!)
-        const middle = (x(stops[previous]!) + dest) / 2
-        const y = ys[current]! + delta
-        path += ` C${middle} ${ys[previous]! + delta} ${middle} ${y} ${dest} ${y}`
-      }
-      return path
-    }
-    const indices = stops.map((_, index) => index)
-    const d = `M${edge(indices, -half)} L${edge(indices.reverse(), half)} Z`
-    return { ...flows[i]!, d }
+  const bands = paths.map(({ flow, stops }) => {
+    const points = stops.map((s) => ({
+      x: x(s),
+      y: s.y,
+      // Keep the whole band horizontal beside other nodes' labels.
+      pad:
+        s.stage > 0 && s.stage < last && columns[s.stage]!.length > 1
+          ? labelWidth / 2 + 5
+          : 0,
+    }))
+    points[0]!.y = center(stops[0]!, stops[1]!, "right")
+    points.at(-1)!.y = center(stops.at(-1)!, stops.at(-2)!, "left")
+    const half = (flow.value * scale) / 2
+    const d = `M${edge(points, -half)} L${edge([...points].reverse(), half)} Z`
+    return { ...flow, d, guide: half < 0.5 ? `M${edge(points, 0)}` : null }
   })
   return {
     width: 320 + spacing * last,
@@ -109,4 +102,24 @@ export function layout({ nodes, flows, last }: Diagram) {
     bands,
     boxes: visible.map((s) => ({ x: x(s), y: s.y, height: s.height })),
   }
+}
+
+// Both boundaries follow the same curve, preserving vertical thickness.
+function edge(points: { x: number; y: number; pad: number }[], delta: number) {
+  const first = points[0]!
+  let path = `${first.x} ${first.y + delta}`
+  for (let i = 1; i < points.length; i++) {
+    const a = points[i - 1]!
+    const b = points[i]!
+    const direction = Math.sign(b.x - a.x)
+    const from = a.x + direction * a.pad
+    const to = b.x - direction * b.pad
+    const mid = (from + to) / 2
+    const y1 = a.y + delta
+    const y2 = b.y + delta
+    if (a.pad) path += ` L${from} ${y1}`
+    path += ` C${mid} ${y1} ${mid} ${y2} ${to} ${y2}`
+    if (b.pad) path += ` L${b.x} ${y2}`
+  }
+  return path
 }

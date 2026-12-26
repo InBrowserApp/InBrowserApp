@@ -86,6 +86,11 @@ test("renders flows and balances, escapes XML and recovers after an export failu
     m.cycle.replace("{line}", "2")
   )
   expect(screen.queryByRole("img")).toBeNull()
+  change(m.data, "A[1000000]B\nA[1]C")
+  expect(
+    screen.getByRole("img").querySelector('path[fill="none"] title')
+      ?.textContent
+  ).toBe("A · C · 1")
   change(m.title, "X".repeat(46))
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
   expect(screen.getByLabelText(m.title).getAttribute("aria-describedby")).toBe(
