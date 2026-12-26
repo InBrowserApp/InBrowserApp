@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "圆锥展开图生成器",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "置信区间计算器",
     slug: "confidence-interval-calculator",

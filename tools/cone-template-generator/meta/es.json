@@ -1,0 +1,4 @@
+{
+  "name": "Generador de plantillas de cono",
+  "description": "Crea una plantilla a tamaño real de un cono o cono truncado a partir de dos diámetros y la altura vertical. Añade una pestaña de pegado y descarga un PDF imprimible o un SVG editable."
+}
