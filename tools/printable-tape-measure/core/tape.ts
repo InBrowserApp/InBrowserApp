@@ -10,13 +10,24 @@ export type Settings = {
   marks: keyof typeof marks
   strips: number
 }
-export const initial: Settings = { paper: "a4", marks: "mm", strips: 6 }
-export const pageCount = (n: number) => Math.ceil(n / 6)
+const stripsPerPage = 6
+export const initial: Settings = {
+  paper: "a4",
+  marks: "mm",
+  strips: stripsPerPage,
+}
+export const pageCount = (n: number) => Math.ceil(n / stripsPerPage)
 export function measure(key: Settings["marks"], strips: number) {
   const marking = marks[key]
   const metric = marking.unit === "cm"
   const perStrip = metric ? 25 : 10
-  return { ...marking, metric, perStrip, length: perStrip * strips }
+  return {
+    ...marking,
+    metric,
+    perStrip,
+    span: perStrip * (metric ? 10 : 25.4),
+    length: perStrip * strips,
+  }
 }
 
 type Label = {
@@ -39,11 +50,10 @@ function tickHeight(step: number, divisions: number) {
 export function sheet(settings: Settings, page: number) {
   const { paper, strips } = settings
   const [width, height] = paperSizes[paper]
-  const { divisions, unit, metric, length, perStrip, name } = measure(
+  const { divisions, unit, metric, length, perStrip, span, name } = measure(
     settings.marks,
     strips
   )
-  const span = metric ? 250 : 254
   const tab = 5
   const left = (width - span - tab) / 2
   const end = left + span
@@ -68,8 +78,12 @@ export function sheet(settings: Settings, page: number) {
   label(left + 192, 19, `${length} ${unit}   /   ${name}`)
   label(end + tab, 19, `${page + 1} / ${pageCount(strips)}`, 3.4, "end")
 
-  const first = page * 6
-  for (let index = first; index < Math.min(strips, first + 6); index++) {
+  const first = page * stripsPerPage
+  for (
+    let index = first;
+    index < Math.min(strips, first + stripsPerPage);
+    index++
+  ) {
     const y = 31 + (index - first) * 28.5
     const final = index === strips - 1
     const cut = final ? span : span + tab

@@ -31,17 +31,16 @@ export default function PrintableTapeMeasure({
   const { length, unit, perStrip } = measure(settings.marks, settings.strips)
   const pages = pageCount(settings.strips)
   const busy = status === "busy"
-  const choices = {
-    paper: { a4: "A4", letter: m.letter },
-    marks: Object.fromEntries(
-      Object.entries(marks).map(([key, v]) => [key, v.name])
-    ),
-    strips: Object.fromEntries(
-      Array.from({ length: 24 }, (_, i) => [
-        i + 1,
-        (i + 1) * perStrip + " " + unit,
-      ])
-    ),
+  const choices: Record<keyof Settings, [string | number, string][]> = {
+    paper: [
+      ["a4", "A4"],
+      ["letter", m.letter],
+    ],
+    marks: Object.entries(marks).map(([key, v]) => [key, v.name]),
+    strips: Array.from({ length: 24 }, (_, i) => [
+      i + 1,
+      (i + 1) * perStrip + " " + unit,
+    ]),
   }
   function change(key: keyof Settings, value: string) {
     set(
@@ -87,7 +86,7 @@ export default function PrintableTapeMeasure({
               className="min-h-11 w-full min-w-0 rounded-lg border border-input bg-background px-3 text-base focus-visible:outline-2 focus-visible:outline-ring sm:text-sm dark:scheme-dark"
               onChange={(event) => change(key, event.currentTarget.value)}
             >
-              {Object.entries(choices[key]).map(([value, label]) => (
+              {choices[key].map(([value, label]) => (
                 <option
                   key={value}
                   value={value}
