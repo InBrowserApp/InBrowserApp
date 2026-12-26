@@ -1,0 +1,23 @@
+{
+  "gross": "Spool with filament",
+  "tare": "Empty spool",
+  "job": "Filament needed for this print (optional)",
+  "unit": "Print requirement unit",
+  "material": "Material",
+  "custom": "Custom",
+  "density": "Density",
+  "diameter": "Filament diameter",
+  "clear": "Clear",
+  "example": "Load example",
+  "remaining": "Remaining filament",
+  "length": "Estimated length",
+  "extra": "Surplus after printing",
+  "short": "Shortfall",
+  "exact": "Exact fit with no margin",
+  "hint": "Include supports and purging in the print estimate. Leave a margin for measurement error.",
+  "empty": "Enter both weights to find the amount left on the spool.",
+  "invalid": "Enter zero or a positive number.",
+  "positive": "Enter a number greater than zero.",
+  "lighter": "The empty spool cannot weigh more than the loaded spool.",
+  "densityError": "Enter a positive density such as {value}. Omit thousands separators."
+}

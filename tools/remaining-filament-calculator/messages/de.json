@@ -1,0 +1,23 @@
+{
+  "gross": "Spule mit Filament",
+  "tare": "Leere Spule",
+  "job": "Filamentbedarf für diesen Druck (optional)",
+  "unit": "Einheit des Filamentbedarfs",
+  "material": "Material",
+  "custom": "Eigene Dichte",
+  "density": "Dichte",
+  "diameter": "Filamentdurchmesser",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "remaining": "Restfilament",
+  "length": "Geschätzte Länge",
+  "extra": "Rest nach dem Druck",
+  "short": "Fehlmenge",
+  "exact": "Reicht genau, ohne Reserve",
+  "hint": "Rechne Stützstrukturen und das Spülen der Düse mit ein. Plane eine Reserve für Messfehler ein.",
+  "empty": "Gib beide Gewichte ein, um den Rest auf der Spule zu berechnen.",
+  "invalid": "Gib null oder eine positive Zahl ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "lighter": "Die leere Spule darf nicht schwerer sein als die Spule mit Filament.",
+  "densityError": "Gib eine positive Dichte ein, z. B. {value}. Verwende keine Tausendertrennzeichen."
+}

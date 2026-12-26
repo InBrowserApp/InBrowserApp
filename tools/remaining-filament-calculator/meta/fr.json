@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de filament restant",
+  "description": "Pesez votre bobine d’impression 3D pour estimer le filament restant en grammes et en mètres. Comparez avec les besoins du trancheur pour voir si vous en avez assez."
+}

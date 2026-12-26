@@ -1,0 +1,4 @@
+{
+  "name": "Beregn gjenværende filament",
+  "description": "Vei spolen til 3D-skriveren og anslå hvor mange gram og meter filament som er igjen. Sammenlign med anslaget fra sliceren for å se hvor mye du har til overs eller mangler."
+}

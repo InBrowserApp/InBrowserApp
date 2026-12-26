@@ -1,0 +1,23 @@
+{
+  "gross": "Khối lượng cuộn có sợi",
+  "tare": "Khối lượng cuộn rỗng",
+  "job": "Lượng sợi cần cho lần in này (không bắt buộc)",
+  "unit": "Đơn vị của lượng sợi cần dùng",
+  "material": "Vật liệu",
+  "custom": "Tùy chỉnh",
+  "density": "Khối lượng riêng",
+  "diameter": "Đường kính sợi in",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "remaining": "Sợi in còn lại",
+  "length": "Chiều dài ước tính",
+  "extra": "Lượng dư sau khi in",
+  "short": "Lượng thiếu",
+  "exact": "Vừa đủ, không có phần dự phòng",
+  "hint": "Tính cả lượng sợi làm giá đỡ và xả đầu phun. Chừa một phần dự phòng cho sai số đo.",
+  "empty": "Nhập cả hai khối lượng để tính lượng sợi còn lại trên cuộn.",
+  "invalid": "Nhập số 0 hoặc một số dương.",
+  "positive": "Nhập một số lớn hơn 0.",
+  "lighter": "Cuộn rỗng không thể nặng hơn cuộn có sợi.",
+  "densityError": "Nhập khối lượng riêng lớn hơn 0, ví dụ {value}. Không dùng dấu phân cách hàng nghìn."
+}

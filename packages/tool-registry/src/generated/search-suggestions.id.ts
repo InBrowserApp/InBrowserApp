@@ -4823,6 +4823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Sisa Filamen",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "Hapus Pemisah Baris",
     slug: "remove-line-breaks",

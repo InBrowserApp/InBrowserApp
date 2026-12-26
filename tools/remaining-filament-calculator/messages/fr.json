@@ -1,0 +1,23 @@
+{
+  "gross": "Bobine avec filament",
+  "tare": "Bobine vide",
+  "job": "Filament requis pour cette impression (facultatif)",
+  "unit": "Unité de la quantité requise",
+  "material": "Matériau",
+  "custom": "Personnalisé",
+  "density": "Densité",
+  "diameter": "Diamètre du filament",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "remaining": "Filament restant",
+  "length": "Longueur estimée",
+  "extra": "Reste après impression",
+  "short": "Quantité manquante",
+  "exact": "Quantité exacte, sans marge",
+  "hint": "Incluez les supports et la purge dans l’estimation. Prévoyez une marge pour les erreurs de mesure.",
+  "empty": "Saisissez les deux poids pour calculer la quantité de filament restante.",
+  "invalid": "Saisissez zéro ou un nombre positif.",
+  "positive": "Saisissez un nombre strictement supérieur à zéro.",
+  "lighter": "La bobine vide ne peut pas peser plus que la bobine avec filament.",
+  "densityError": "Saisissez une densité strictement positive, par exemple {value}, sans séparateur de milliers."
+}

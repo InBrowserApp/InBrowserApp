@@ -1206,6 +1206,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "refinance-calculator": () => import("@tool/refinance-calculator/page"),
   "refresh-rate-test": () => import("@tool/refresh-rate-test/page"),
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
+  "remaining-filament-calculator": () =>
+    import("@tool/remaining-filament-calculator/page"),
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),
   "remove-pdf-annotations": () => import("@tool/remove-pdf-annotations/page"),
   "remove-pdf-owner-password": () =>

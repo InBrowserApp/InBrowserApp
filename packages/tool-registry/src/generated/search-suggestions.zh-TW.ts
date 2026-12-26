@@ -4823,6 +4823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "3D 列印線材餘量計算機",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "移除換行符號",
     slug: "remove-line-breaks",

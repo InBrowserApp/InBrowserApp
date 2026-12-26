@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de filamento restante",
+  "description": "Pesa la bobina de impresión 3D y estima cuánto filamento queda en gramos y metros. Compara el resultado con el cálculo del laminador para saber cuánto sobra o falta."
+}

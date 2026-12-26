@@ -1,0 +1,23 @@
+{
+  "gross": "Spoel met filament",
+  "tare": "Lege spoel",
+  "job": "Filament nodig voor deze print (optioneel)",
+  "unit": "Eenheid voor benodigd filament",
+  "material": "Materiaal",
+  "custom": "Aangepast",
+  "density": "Dichtheid",
+  "diameter": "Filamentdiameter",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "remaining": "Resterend filament",
+  "length": "Geschatte lengte",
+  "extra": "Over na het printen",
+  "short": "Tekort",
+  "exact": "Precies genoeg, zonder marge",
+  "hint": "Tel het filament voor steunen en het doorspoelen van de nozzle mee. Houd een marge aan voor meetfouten.",
+  "empty": "Vul beide gewichten in om te berekenen hoeveel filament er nog op de spoel zit.",
+  "invalid": "Voer nul of een positief getal in.",
+  "positive": "Voer een getal groter dan nul in.",
+  "lighter": "De lege spoel mag niet zwaarder zijn dan de spoel met filament.",
+  "densityError": "Voer een positieve dichtheid in, bijvoorbeeld {value}. Gebruik geen scheidingstekens voor duizendtallen."
+}

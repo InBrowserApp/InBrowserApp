@@ -1,0 +1,23 @@
+{
+  "gross": "Filamentli makara ağırlığı",
+  "tare": "Boş makara ağırlığı",
+  "job": "Bu baskı için gereken filament (isteğe bağlı)",
+  "unit": "Gereken filamentin birimi",
+  "material": "Malzeme",
+  "custom": "Özel",
+  "density": "Yoğunluk",
+  "diameter": "Filament çapı",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "remaining": "Kalan filament",
+  "length": "Tahmini uzunluk",
+  "extra": "Baskı sonrası kalan",
+  "short": "Eksik miktar",
+  "exact": "Tam yetiyor, yedek payı yok",
+  "hint": "Destekler ve nozül temizliği için kullanılan filamenti hesaba katın. Ölçüm hataları için pay bırakın.",
+  "empty": "Makarada kalan filamenti hesaplamak için iki ağırlığı da girin.",
+  "invalid": "Sıfır veya pozitif bir sayı girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "lighter": "Boş makara, filamentli makaradan daha ağır olamaz.",
+  "densityError": "Sıfırdan büyük bir yoğunluk girin, örneğin {value}. Binlik ayırıcı kullanmayın."
+}

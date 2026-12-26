@@ -1,0 +1,23 @@
+{
+  "gross": "Spole med filament",
+  "tare": "Tom spole",
+  "job": "Filamentbehov for utskriften (valgfritt)",
+  "unit": "Enhet for filamentbehov",
+  "material": "Materiale",
+  "custom": "Egendefinert",
+  "density": "Tetthet",
+  "diameter": "Filamentdiameter",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "remaining": "Gjenværende filament",
+  "length": "Anslått lengde",
+  "extra": "Rest etter utskrift",
+  "short": "Mangler",
+  "exact": "Akkurat nok, uten margin",
+  "hint": "Ta med filament til støtter og rensing av dysen i anslaget. Legg inn en margin for målefeil.",
+  "empty": "Oppgi begge vektene for å finne ut hvor mye filament som er igjen på spolen.",
+  "invalid": "Skriv inn null eller et positivt tall.",
+  "positive": "Skriv inn et tall større enn null.",
+  "lighter": "Den tomme spolen kan ikke veie mer enn spolen med filament.",
+  "densityError": "Oppgi en tetthet større enn null, for eksempel {value}. Ikke bruk tusenskilletegn."
+}

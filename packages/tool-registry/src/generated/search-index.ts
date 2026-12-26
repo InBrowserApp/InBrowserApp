@@ -125294,6 +125294,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "remaining-filament-calculator",
+    category: "3d-cad",
+    icon: "scale",
+    tags: [
+      "3D printing",
+      "remaining filament",
+      "spool weight",
+      "empty spool tare",
+      "filament length",
+      "grams to meters",
+      "PLA",
+      "PETG",
+      "FDM",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة خيط الطباعة المتبقي",
+        description:
+          "زِن بكرة خيط الطباعة ثلاثية الأبعاد لتقدير الكمية المتبقية بالغرام والمتر. قارنها بتقدير برنامج التقطيع لمعرفة مقدار الفائض أو النقص.",
+      },
+      de: {
+        name: "Restfilament berechnen",
+        description:
+          "Wiege deine 3D-Druck-Spule und berechne, wie viel Filament in Gramm und Metern übrig ist. Vergleiche den Vorrat mit dem Bedarf laut Slicer.",
+      },
+      en: {
+        name: "Remaining Filament Calculator",
+        description:
+          "Weigh a partial 3D printer spool to estimate remaining filament in grams and meters. Compare it with your slicer’s estimate to see how much is left or missing.",
+      },
+      es: {
+        name: "Calculadora de filamento restante",
+        description:
+          "Pesa la bobina de impresión 3D y estima cuánto filamento queda en gramos y metros. Compara el resultado con el cálculo del laminador para saber cuánto sobra o falta.",
+      },
+      fr: {
+        name: "Calculateur de filament restant",
+        description:
+          "Pesez votre bobine d’impression 3D pour estimer le filament restant en grammes et en mètres. Comparez avec les besoins du trancheur pour voir si vous en avez assez.",
+      },
+      he: {
+        name: "מחשבון פילמנט שנותר בסליל",
+        description:
+          "שקלו את הסליל כדי להעריך כמה פילמנט נותר להדפסת תלת־ממד בגרמים ובמטרים. השוו להערכת הסלייסר כדי לבדוק כמה יישאר או כמה חסר.",
+      },
+      hi: {
+        name: "बचे हुए फ़िलामेंट का कैलकुलेटर",
+        description:
+          "3D प्रिंटर का स्पूल तौलकर पता लगाएँ कि कितने ग्राम और कितने मीटर फ़िलामेंट बचा है। स्लाइसर के अनुमान से तुलना करके देखें कि कितना बचेगा या कितना कम पड़ेगा।",
+      },
+      id: {
+        name: "Kalkulator Sisa Filamen",
+        description:
+          "Timbang gulungan filamen printer 3D untuk memperkirakan sisanya dalam gram dan meter. Bandingkan dengan estimasi slicer untuk mengetahui kelebihan atau kekurangannya.",
+      },
+      it: {
+        name: "Calcolatore del filamento residuo",
+        description:
+          "Pesa la bobina per stimare quanti grammi e metri di filamento restano per la stampa 3D. Confronta il risultato con la stima dello slicer per sapere quanto avanza o manca.",
+      },
+      ja: {
+        name: "フィラメント残量計算ツール",
+        description:
+          "3D プリンターのスプールを量り、フィラメントの残量をグラムとメートルで見積もります。スライサーの予測使用量と比べて、印刷後に余る量や不足分を確認できます。",
+      },
+      ko: {
+        name: "필라멘트 잔량 계산기",
+        description:
+          "3D 프린터용 스풀의 무게를 재서 남은 필라멘트의 무게와 길이를 g과 m 단위로 추정하세요. 슬라이서의 예상 사용량과 비교해 남거나 부족한 양을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Baki Filamen",
+        description:
+          "Timbang gelendong pencetak 3D untuk menganggarkan baki filamen dalam gram dan meter. Bandingkan dengan anggaran perisian penghiris untuk mengetahui lebihan atau kekurangan.",
+      },
+      nl: {
+        name: "Resterend filament berekenen",
+        description:
+          "Weeg de spoel van je 3D-printer en bereken hoeveel gram en meter filament je nog hebt. Vergelijk dit met de schatting van je slicer om te zien wat je overhoudt of tekortkomt.",
+      },
+      no: {
+        name: "Beregn gjenværende filament",
+        description:
+          "Vei spolen til 3D-skriveren og anslå hvor mange gram og meter filament som er igjen. Sammenlign med anslaget fra sliceren for å se hvor mye du har til overs eller mangler.",
+      },
+      pl: {
+        name: "Kalkulator pozostałego filamentu",
+        description:
+          "Zważ szpulę do druku 3D i oszacuj, ile gramów i metrów filamentu zostało. Porównaj wynik z szacunkiem slicera, aby sprawdzić, ile zostanie lub zabraknie.",
+      },
+      pt: {
+        name: "Calculadora de filamento restante",
+        description:
+          "Pese o carretel de impressão 3D para estimar quanto filamento resta em gramas e metros. Compare com a previsão do fatiador para saber quanto vai sobrar ou faltar.",
+      },
+      ru: {
+        name: "Калькулятор остатка филамента",
+        description:
+          "Взвесьте катушку для 3D-печати, чтобы оценить остаток филамента в граммах и метрах. Сравните с расчётом слайсера и узнайте, сколько останется или не хватит.",
+      },
+      sv: {
+        name: "Beräkna återstående filament",
+        description:
+          "Väg spolen till din 3D-skrivare och uppskatta hur många gram och meter filament som finns kvar. Jämför med slicerns beräkning för att se hur mycket som blir över eller saknas.",
+      },
+      th: {
+        name: "เครื่องคำนวณเส้นพิมพ์ 3 มิติคงเหลือ",
+        description:
+          "ชั่งน้ำหนักม้วนเส้นพิมพ์ 3 มิติเพื่อประเมินปริมาณที่เหลือเป็นกรัมและเมตร เปรียบเทียบกับค่าที่โปรแกรมสไลซ์คำนวณเพื่อดูว่าจะเหลือหรือขาดเท่าไร",
+      },
+      tr: {
+        name: "Kalan Filament Hesaplayıcı",
+        description:
+          "3D yazıcı makarasını tartarak kalan filamenti gram ve metre cinsinden hesaplayın. Dilimleyicinin tahminiyle karşılaştırıp ne kadar artacağını veya eksik kalacağını görün.",
+      },
+      vi: {
+        name: "Công cụ tính lượng sợi in 3D còn lại",
+        description:
+          "Cân cuộn sợi in 3D để ước tính số gam và số mét sợi còn lại. So sánh với mức tiêu thụ dự kiến của phần mềm cắt lớp để biết sẽ dư hay thiếu bao nhiêu.",
+      },
+      "zh-CN": {
+        name: "3D 打印耗材余量计算器",
+        description:
+          "称量用过的料盘，估算剩余耗材的重量（克）和长度（米）。对照切片软件预估的打印用量，查看打印后还剩多少或还缺多少耗材。",
+      },
+      "zh-TW": {
+        name: "3D 列印線材餘量計算機",
+        description:
+          "秤量使用中的線軸，估算剩餘線材的重量（公克）與長度（公尺）。對照切片軟體預估的用量，查看列印後還會剩下多少或還差多少線材。",
+      },
+    },
+  },
+  {
     slug: "remove-line-breaks",
     category: "text",
     icon: "text-wrap",

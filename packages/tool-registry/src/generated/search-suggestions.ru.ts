@@ -4823,6 +4823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "Калькулятор остатка филамента",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "Удаление разрывов строк",
     slug: "remove-line-breaks",

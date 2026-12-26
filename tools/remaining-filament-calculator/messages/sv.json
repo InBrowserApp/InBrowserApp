@@ -1,0 +1,23 @@
+{
+  "gross": "Spole med filament",
+  "tare": "Tom spole",
+  "job": "Filament som behövs för utskriften (valfritt)",
+  "unit": "Enhet för filamentbehov",
+  "material": "Material",
+  "custom": "Eget material",
+  "density": "Densitet",
+  "diameter": "Filamentdiameter",
+  "clear": "Rensa",
+  "example": "Läs in exempel",
+  "remaining": "Återstående filament",
+  "length": "Uppskattad längd",
+  "extra": "Kvar efter utskrift",
+  "short": "Saknas",
+  "exact": "Precis tillräckligt, utan marginal",
+  "hint": "Räkna med filament för stöd och rensning av munstycket. Lämna marginal för mätfel.",
+  "empty": "Ange båda vikterna för att se hur mycket filament som finns kvar på spolen.",
+  "invalid": "Ange noll eller ett positivt tal.",
+  "positive": "Ange ett tal större än noll.",
+  "lighter": "Den tomma spolen kan inte väga mer än spolen med filament.",
+  "densityError": "Ange en densitet större än noll, till exempel {value}. Använd inte tusentalsavgränsare."
+}

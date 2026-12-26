@@ -1,0 +1,23 @@
+{
+  "gross": "Bobina con filamento",
+  "tare": "Bobina vuota",
+  "job": "Filamento necessario per la stampa (facoltativo)",
+  "unit": "Unità del consumo previsto",
+  "material": "Materiale",
+  "custom": "Personalizzato",
+  "density": "Densità",
+  "diameter": "Diametro del filamento",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "remaining": "Filamento residuo",
+  "length": "Lunghezza stimata",
+  "extra": "Residuo dopo la stampa",
+  "short": "Quantità mancante",
+  "exact": "Quantità esatta, senza margine",
+  "hint": "Includi nella stima i supporti e lo spurgo. Lascia un margine per eventuali errori di misurazione.",
+  "empty": "Inserisci entrambi i pesi per calcolare quanto filamento resta sulla bobina.",
+  "invalid": "Inserisci zero o un numero positivo.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "lighter": "La bobina vuota non può pesare più della bobina con il filamento.",
+  "densityError": "Inserisci una densità positiva, ad esempio {value}, senza separatori delle migliaia."
+}

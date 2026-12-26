@@ -1,0 +1,23 @@
+{
+  "gross": "Gulungan dengan filamen",
+  "tare": "Gulungan kosong",
+  "job": "Kebutuhan filamen untuk cetakan ini (opsional)",
+  "unit": "Satuan kebutuhan filamen",
+  "material": "Bahan",
+  "custom": "Kustom",
+  "density": "Massa jenis",
+  "diameter": "Diameter filamen",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "remaining": "Sisa filamen",
+  "length": "Perkiraan panjang",
+  "extra": "Sisa setelah dicetak",
+  "short": "Kekurangan",
+  "exact": "Pas tanpa cadangan",
+  "hint": "Sertakan filamen untuk penyangga dan pembersihan nosel dalam estimasi. Siapkan cadangan untuk mengantisipasi kesalahan pengukuran.",
+  "empty": "Masukkan kedua berat untuk menghitung sisa filamen pada gulungan.",
+  "invalid": "Masukkan nol atau angka positif.",
+  "positive": "Masukkan angka yang lebih besar dari nol.",
+  "lighter": "Gulungan kosong tidak boleh lebih berat daripada gulungan berisi filamen.",
+  "densityError": "Masukkan massa jenis positif, misalnya {value}. Jangan gunakan pemisah ribuan."
+}

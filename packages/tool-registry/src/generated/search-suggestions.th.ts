@@ -4823,6 +4823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องคำนวณเส้นพิมพ์ 3 มิติคงเหลือ",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "ลบการขึ้นบรรทัดใหม่",
     slug: "remove-line-breaks",

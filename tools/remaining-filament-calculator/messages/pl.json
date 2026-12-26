@@ -1,0 +1,23 @@
+{
+  "gross": "Szpula z filamentem",
+  "tare": "Pusta szpula",
+  "job": "Filament potrzebny do wydruku (opcjonalnie)",
+  "unit": "Jednostka zapotrzebowania na filament",
+  "material": "Materiał",
+  "custom": "Własny",
+  "density": "Gęstość",
+  "diameter": "Średnica filamentu",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "remaining": "Pozostały filament",
+  "length": "Szacowana długość",
+  "extra": "Zapas po wydruku",
+  "short": "Brakująca ilość",
+  "exact": "Wystarczy dokładnie, bez zapasu",
+  "hint": "Uwzględnij podpory i czyszczenie dyszy. Zostaw zapas na ewentualny błąd pomiaru.",
+  "empty": "Podaj obie masy, aby obliczyć, ile filamentu zostało na szpuli.",
+  "invalid": "Wpisz zero lub liczbę dodatnią.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "lighter": "Pusta szpula nie może ważyć więcej niż szpula z filamentem.",
+  "densityError": "Podaj dodatnią gęstość, np. {value}. Nie używaj separatorów tysięcy."
+}
