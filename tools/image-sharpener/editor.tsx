@@ -60,6 +60,7 @@ export default function ImageEditor({
     try {
       const photo = await openImage(file, filter.sample)
       if (id !== sequence.current) return
+      filter.reset?.()
       setImage({ ...photo, id, name: file?.name ?? m.sampleName })
       setStatus(null)
     } catch {

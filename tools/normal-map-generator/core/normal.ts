@@ -8,6 +8,7 @@ export function normalRows(
 ) {
   const { width, height, data } = source
   const scale = (invert ? -strength : strength) / (8 * 1000 * 255 * 255)
+  const yScale = directX ? -scale : scale
   function read(row: Float64Array, y: number) {
     let i = y * width * 4
     for (let x = 1; x <= width; x++, i += 4) {
@@ -45,10 +46,10 @@ export function normalRows(
             2 * (below[x]! - above[x]!) +
             below[r]! -
             above[r]!) *
-          scale
+          yScale
         const factor = 127.5 / Math.sqrt(1 + nx * nx + ny * ny)
         out[dest++] = 127.5 + nx * factor
-        out[dest++] = 127.5 + (directX ? -ny : ny) * factor
+        out[dest++] = 127.5 + ny * factor
         out[dest++] = 127.5 + factor
         out[dest++] = 255
       }

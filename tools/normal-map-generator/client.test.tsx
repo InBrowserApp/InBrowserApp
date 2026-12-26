@@ -93,9 +93,11 @@ test("switches conventions, previews flat normals and resets all controls", asyn
       ),
       (c) => c.charCodeAt(0)
     ).buffer
-  fireEvent.change(container.querySelector("input[type=file]")!, {
-    target: { files: [file] },
-  })
+  const open = () =>
+    fireEvent.change(container.querySelector("input[type=file]")!, {
+      target: { files: [file] },
+    })
+  open()
   const slider = await screen.findByRole("slider", { name: m.amount })
   const preview = () => [...put.mock.lastCall![0].data].slice(0, 4)
   await waitFor(() => expect(preview()[1]).toBeLessThan(128))
@@ -120,4 +122,14 @@ test("switches conventions, previews flat normals and resets all controls", asyn
   await waitFor(() => expect(preview()).toEqual(initial))
   expect(convention).toHaveProperty("value", "gl")
   expect(screen.getByLabelText(m.invert)).toHaveProperty("checked", false)
+  fireEvent.change(slider, { target: { value: "20" } })
+  fireEvent.change(convention, { target: { value: "dx" } })
+  fireEvent.click(screen.getByLabelText(m.wrap))
+  open()
+  await waitFor(() =>
+    expect(screen.getByRole("combobox")).toHaveProperty("value", "gl")
+  )
+  expect(screen.getByRole("slider")).toHaveProperty("value", "8")
+  expect(screen.getByLabelText(m.wrap)).toHaveProperty("checked", false)
+  await waitFor(() => expect(preview()).toEqual(initial))
 })
