@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna fogbruk till kakel och klinker",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Tolka GS1-streckkoder",
     slug: "gs1-barcode-parser",

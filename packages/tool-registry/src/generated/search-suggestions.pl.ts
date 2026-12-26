@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator zużycia fugi do płytek",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Parser kodów kreskowych GS1",
     slug: "gs1-barcode-parser",

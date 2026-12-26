@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Voegmiddel voor tegels berekenen",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "GS1-barcodes ontleden",
     slug: "gs1-barcode-parser",

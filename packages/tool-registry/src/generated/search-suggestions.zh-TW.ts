@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "磁磚填縫劑用量計算機",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "GS1 條碼解析器",
     slug: "gs1-barcode-parser",

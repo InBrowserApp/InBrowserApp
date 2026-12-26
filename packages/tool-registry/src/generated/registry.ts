@@ -65503,6 +65503,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "grout-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "grout calculator",
+      "tile grout",
+      "grout coverage",
+      "how much grout",
+      "grout consumption",
+      "tile joints",
+      "grout bags",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ترويبة البلاط",
+        description:
+          "احسب كمية الترويبة اللازمة لفواصل بلاط الأرضيات أو الجدران. أدخل مقاسات البلاط والفواصل لمعرفة الوزن ومساحة تغطية الكيس وعدد الأكياس مع احتساب الهدر.",
+      },
+      de: {
+        name: "Fugenmörtel für Fliesen berechnen",
+        description:
+          "Berechne den Bedarf an Fugenmörtel für Wand und Boden. Fliesenmaß, Fugenbreite und Fugentiefe liefern Verbrauch, Reichweite pro Sack und Sackzahl inklusive Reserve.",
+      },
+      en: {
+        name: "Tile Grout Calculator",
+        description:
+          "Estimate how much grout you need for a tiled wall or floor. Enter tile size and joint dimensions to see weight, coverage per bag and bags to buy with waste.",
+      },
+      es: {
+        name: "Calculadora de lechada para baldosas",
+        description:
+          "Calcula cuánto mortero de juntas necesitas para suelos o paredes. Introduce las medidas de las baldosas y juntas para estimar el peso, el rendimiento por saco y los sacos con merma.",
+      },
+      fr: {
+        name: "Calculateur de joint de carrelage",
+        description:
+          "Estimez la quantité de mortier de jointoiement pour un mur ou un sol. Indiquez les dimensions des carreaux et des joints pour connaître le rendement par sac et le nombre de sacs avec pertes.",
+      },
+      he: {
+        name: "מחשבון רובה לאריחים",
+        description:
+          "חשבו כמה רובה דרושה לריצוף או לחיפוי קיר. הזינו את מידות האריחים והפוגות כדי לקבל את המשקל, שטח הכיסוי לשק ומספר השקים לרכישה כולל פחת.",
+      },
+      hi: {
+        name: "टाइल ग्राउट कैलकुलेटर",
+        description:
+          "फ़र्श या दीवार की टाइलों के लिए ग्राउट की मात्रा निकालें। टाइल और जोड़ के माप से वज़न, हर बैग का कवरेज और बर्बादी जोड़कर ज़रूरी बैगों की संख्या जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Pengisi Nat",
+        description:
+          "Hitung kebutuhan pengisi nat keramik lantai atau dinding. Masukkan ukuran ubin dan nat untuk melihat berat, daya sebar per sak, dan jumlah sak termasuk cadangan.",
+      },
+      it: {
+        name: "Calcolo del consumo di stucco per fughe",
+        description:
+          "Stima quanto stucco serve per le fughe di pavimenti e rivestimenti. Inserisci le misure delle piastrelle e delle fughe per calcolare peso, resa per sacco e sacchi con lo sfrido.",
+      },
+      ja: {
+        name: "タイル目地材の必要量計算",
+        description:
+          "床や壁のタイルに必要な目地材の量を計算します。タイルの寸法と目地の幅・深さから、使用量、1 袋あたりの施工面積、ロスを見込んだ購入袋数を確認できます。",
+      },
+      ko: {
+        name: "타일 줄눈재 소요량 계산기",
+        description:
+          "벽이나 바닥 타일에 필요한 줄눈재 양을 계산하세요. 타일 크기와 줄눈 너비, 깊이를 입력하면 소요 중량, 포대당 시공 면적, 손실분을 포함한 구매 수량을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Grout Jubin",
+        description:
+          "Anggarkan jumlah grout untuk jubin lantai atau dinding. Masukkan ukuran jubin dan celah untuk mengetahui berat, liputan setiap beg dan bilangan beg termasuk lebihan untuk pembaziran.",
+      },
+      nl: {
+        name: "Voegmiddel voor tegels berekenen",
+        description:
+          "Bereken hoeveel voegmiddel je nodig hebt voor wand- of vloertegels. Vul de tegelmaat en voegafmetingen in voor het gewicht, het bereik per zak en het aantal zakken inclusief verlies.",
+      },
+      no: {
+        name: "Kalkulator for fugemasse til fliser",
+        description:
+          "Beregn hvor mye fugemasse du trenger til vegg- eller gulvfliser. Oppgi flis- og fugemål for å se vekt, areal per sekk og antall sekker med svinn.",
+      },
+      pl: {
+        name: "Kalkulator zużycia fugi do płytek",
+        description:
+          "Oblicz ilość fugi na ścianę lub podłogę. Podaj wymiary płytek i spoin, aby poznać masę zaprawy, wydajność worka i liczbę worków z zapasem na straty.",
+      },
+      pt: {
+        name: "Calculadora de rejunte para pisos e paredes",
+        description:
+          "Calcule quanto rejunte comprar. Informe as dimensões das placas e das juntas para estimar o peso, o rendimento por saco e a quantidade de sacos com margem para perdas.",
+      },
+      ru: {
+        name: "Калькулятор расхода затирки для плитки",
+        description:
+          "Рассчитайте количество затирки для пола или стен по размерам плитки, ширине и глубине шва. Узнайте общий вес, площадь на мешок и число мешков с учётом потерь.",
+      },
+      sv: {
+        name: "Beräkna fogbruk till kakel och klinker",
+        description:
+          "Beräkna hur mycket fogbruk som går åt till golv eller väggar. Ange plattornas mått, fogbredd och fogdjup för att se vikt, yta per säck och antal säckar med spill.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณยาแนวกระเบื้อง",
+        description:
+          "คำนวณปริมาณยาแนวสำหรับกระเบื้องพื้นหรือผนัง ระบุขนาดกระเบื้อง ความกว้างและความลึกของร่อง เพื่อดูน้ำหนัก พื้นที่ต่อถุง และจำนวนถุงที่ต้องซื้อรวมเผื่อสูญเสีย",
+      },
+      tr: {
+        name: "Derz Dolgusu Hesaplama",
+        description:
+          "Duvar veya zemin karoları için gereken derz dolgusu miktarını hesaplayın. Karo ve derz ölçülerinden ağırlığı, torba başına alanı ve fire dahil torba sayısını öğrenin.",
+      },
+      vi: {
+        name: "Công cụ tính lượng keo chà ron",
+        description:
+          "Tính lượng keo chà ron (keo chít mạch) cho gạch ốp tường hoặc lát nền. Nhập kích thước gạch và đường ron để xem khối lượng, diện tích mỗi bao và số bao cần mua kể cả hao hụt.",
+      },
+      "zh-CN": {
+        name: "瓷砖填缝剂用量计算器",
+        description:
+          "根据墙砖或地砖的铺贴面积、瓷砖尺寸、砖缝宽度和深度估算填缝剂用量，查看每平方米用量、每袋可施工面积及预留损耗后需要购买的袋数。",
+      },
+      "zh-TW": {
+        name: "磁磚填縫劑用量計算機",
+        description:
+          "輸入壁磚或地磚的鋪貼面積、磁磚尺寸、磚縫寬度與深度，估算填縫劑用量。查看每平方公尺用量、每包可施工面積，以及計入損耗後應購買的包數。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "tile-layout-planner",
+      "flooring-calculator",
+      "area-calculator",
+      "floor-plan-measurement",
+    ],
+  },
+  {
     slug: "gs1-barcode-parser",
     category: "developer",
     icon: "barcode",
@@ -239089,6 +239228,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "tip-calculator",
       "monthly-budget-calculator",
       "fuel-cost-calculator",
+    ],
+  },
+  "grout-calculator": {
+    slug: "grout-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "grout calculator",
+      "tile grout",
+      "grout coverage",
+      "how much grout",
+      "grout consumption",
+      "tile joints",
+      "grout bags",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ترويبة البلاط",
+        description:
+          "احسب كمية الترويبة اللازمة لفواصل بلاط الأرضيات أو الجدران. أدخل مقاسات البلاط والفواصل لمعرفة الوزن ومساحة تغطية الكيس وعدد الأكياس مع احتساب الهدر.",
+      },
+      de: {
+        name: "Fugenmörtel für Fliesen berechnen",
+        description:
+          "Berechne den Bedarf an Fugenmörtel für Wand und Boden. Fliesenmaß, Fugenbreite und Fugentiefe liefern Verbrauch, Reichweite pro Sack und Sackzahl inklusive Reserve.",
+      },
+      en: {
+        name: "Tile Grout Calculator",
+        description:
+          "Estimate how much grout you need for a tiled wall or floor. Enter tile size and joint dimensions to see weight, coverage per bag and bags to buy with waste.",
+      },
+      es: {
+        name: "Calculadora de lechada para baldosas",
+        description:
+          "Calcula cuánto mortero de juntas necesitas para suelos o paredes. Introduce las medidas de las baldosas y juntas para estimar el peso, el rendimiento por saco y los sacos con merma.",
+      },
+      fr: {
+        name: "Calculateur de joint de carrelage",
+        description:
+          "Estimez la quantité de mortier de jointoiement pour un mur ou un sol. Indiquez les dimensions des carreaux et des joints pour connaître le rendement par sac et le nombre de sacs avec pertes.",
+      },
+      he: {
+        name: "מחשבון רובה לאריחים",
+        description:
+          "חשבו כמה רובה דרושה לריצוף או לחיפוי קיר. הזינו את מידות האריחים והפוגות כדי לקבל את המשקל, שטח הכיסוי לשק ומספר השקים לרכישה כולל פחת.",
+      },
+      hi: {
+        name: "टाइल ग्राउट कैलकुलेटर",
+        description:
+          "फ़र्श या दीवार की टाइलों के लिए ग्राउट की मात्रा निकालें। टाइल और जोड़ के माप से वज़न, हर बैग का कवरेज और बर्बादी जोड़कर ज़रूरी बैगों की संख्या जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Pengisi Nat",
+        description:
+          "Hitung kebutuhan pengisi nat keramik lantai atau dinding. Masukkan ukuran ubin dan nat untuk melihat berat, daya sebar per sak, dan jumlah sak termasuk cadangan.",
+      },
+      it: {
+        name: "Calcolo del consumo di stucco per fughe",
+        description:
+          "Stima quanto stucco serve per le fughe di pavimenti e rivestimenti. Inserisci le misure delle piastrelle e delle fughe per calcolare peso, resa per sacco e sacchi con lo sfrido.",
+      },
+      ja: {
+        name: "タイル目地材の必要量計算",
+        description:
+          "床や壁のタイルに必要な目地材の量を計算します。タイルの寸法と目地の幅・深さから、使用量、1 袋あたりの施工面積、ロスを見込んだ購入袋数を確認できます。",
+      },
+      ko: {
+        name: "타일 줄눈재 소요량 계산기",
+        description:
+          "벽이나 바닥 타일에 필요한 줄눈재 양을 계산하세요. 타일 크기와 줄눈 너비, 깊이를 입력하면 소요 중량, 포대당 시공 면적, 손실분을 포함한 구매 수량을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Grout Jubin",
+        description:
+          "Anggarkan jumlah grout untuk jubin lantai atau dinding. Masukkan ukuran jubin dan celah untuk mengetahui berat, liputan setiap beg dan bilangan beg termasuk lebihan untuk pembaziran.",
+      },
+      nl: {
+        name: "Voegmiddel voor tegels berekenen",
+        description:
+          "Bereken hoeveel voegmiddel je nodig hebt voor wand- of vloertegels. Vul de tegelmaat en voegafmetingen in voor het gewicht, het bereik per zak en het aantal zakken inclusief verlies.",
+      },
+      no: {
+        name: "Kalkulator for fugemasse til fliser",
+        description:
+          "Beregn hvor mye fugemasse du trenger til vegg- eller gulvfliser. Oppgi flis- og fugemål for å se vekt, areal per sekk og antall sekker med svinn.",
+      },
+      pl: {
+        name: "Kalkulator zużycia fugi do płytek",
+        description:
+          "Oblicz ilość fugi na ścianę lub podłogę. Podaj wymiary płytek i spoin, aby poznać masę zaprawy, wydajność worka i liczbę worków z zapasem na straty.",
+      },
+      pt: {
+        name: "Calculadora de rejunte para pisos e paredes",
+        description:
+          "Calcule quanto rejunte comprar. Informe as dimensões das placas e das juntas para estimar o peso, o rendimento por saco e a quantidade de sacos com margem para perdas.",
+      },
+      ru: {
+        name: "Калькулятор расхода затирки для плитки",
+        description:
+          "Рассчитайте количество затирки для пола или стен по размерам плитки, ширине и глубине шва. Узнайте общий вес, площадь на мешок и число мешков с учётом потерь.",
+      },
+      sv: {
+        name: "Beräkna fogbruk till kakel och klinker",
+        description:
+          "Beräkna hur mycket fogbruk som går åt till golv eller väggar. Ange plattornas mått, fogbredd och fogdjup för att se vikt, yta per säck och antal säckar med spill.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณยาแนวกระเบื้อง",
+        description:
+          "คำนวณปริมาณยาแนวสำหรับกระเบื้องพื้นหรือผนัง ระบุขนาดกระเบื้อง ความกว้างและความลึกของร่อง เพื่อดูน้ำหนัก พื้นที่ต่อถุง และจำนวนถุงที่ต้องซื้อรวมเผื่อสูญเสีย",
+      },
+      tr: {
+        name: "Derz Dolgusu Hesaplama",
+        description:
+          "Duvar veya zemin karoları için gereken derz dolgusu miktarını hesaplayın. Karo ve derz ölçülerinden ağırlığı, torba başına alanı ve fire dahil torba sayısını öğrenin.",
+      },
+      vi: {
+        name: "Công cụ tính lượng keo chà ron",
+        description:
+          "Tính lượng keo chà ron (keo chít mạch) cho gạch ốp tường hoặc lát nền. Nhập kích thước gạch và đường ron để xem khối lượng, diện tích mỗi bao và số bao cần mua kể cả hao hụt.",
+      },
+      "zh-CN": {
+        name: "瓷砖填缝剂用量计算器",
+        description:
+          "根据墙砖或地砖的铺贴面积、瓷砖尺寸、砖缝宽度和深度估算填缝剂用量，查看每平方米用量、每袋可施工面积及预留损耗后需要购买的袋数。",
+      },
+      "zh-TW": {
+        name: "磁磚填縫劑用量計算機",
+        description:
+          "輸入壁磚或地磚的鋪貼面積、磁磚尺寸、磚縫寬度與深度，估算填縫劑用量。查看每平方公尺用量、每包可施工面積，以及計入損耗後應購買的包數。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "tile-layout-planner",
+      "flooring-calculator",
+      "area-calculator",
+      "floor-plan-measurement",
     ],
   },
   "gs1-barcode-parser": {

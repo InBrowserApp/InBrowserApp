@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator for fugemasse til fliser",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Tolk GS1-strekkoder",
     slug: "gs1-barcode-parser",

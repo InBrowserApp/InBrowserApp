@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de lechada para baldosas",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Analizador de códigos de barras GS1",
     slug: "gs1-barcode-parser",
