@@ -3,13 +3,12 @@ import { BlobReader, TextWriter, ZipReader } from "@zip.js/zip.js"
 import { expect, it } from "vitest"
 import { createBook, inspect, maxBytes, validLanguage } from "./book"
 
-const examples = import.meta.glob<{ sample: string }>("./messages/*.json", {
-  eager: true,
-  import: "default",
-})
+type Example = { default: { sample: string } }
+const examples = import.meta.glob<Example>("./messages/*.json")
 it.each(Object.entries(examples))(
   "recognizes the two example chapters in %s",
-  (_, { sample }) => {
+  async (_, load) => {
+    const { sample } = (await load()).default
     const sections = inspect(sample, true)
     expect(sections).toMatchObject([
       { heading: sample.split("\n")[0] },
