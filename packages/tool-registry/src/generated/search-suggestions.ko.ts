@@ -4503,6 +4503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "px-rem-em-converter",
   },
   {
+    category: "spreadsheet",
+    name: "QIF를 CSV로 변환",
+    slug: "qif-to-csv-converter",
+  },
+  {
     category: "image",
     name: "QR 코드 생성기",
     slug: "qr-code-generator",

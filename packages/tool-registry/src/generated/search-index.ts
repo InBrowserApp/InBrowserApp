@@ -116922,6 +116922,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "qif-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "QIF",
+      "Quicken Interchange Format",
+      "QIF to CSV",
+      "bank transactions",
+      "statement",
+      "split transactions",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول QIF إلى CSV",
+        description:
+          "حوّل ملفات Quicken QIF إلى CSV لبرنامج Excel أو Google Sheets. عاين المعاملات واحتفظ بتفاصيل التقسيم ونزّل الملف محليًا دون رفع البيانات البنكية.",
+      },
+      de: {
+        name: "QIF in CSV umwandeln",
+        description:
+          "Konvertiere Quicken-Dateien für Excel oder Google Tabellen. Prüfe Buchungen und Splitdetails in der Vorschau und lade die CSV ohne Upload deiner Bankdaten herunter.",
+      },
+      en: {
+        name: "QIF to CSV Converter",
+        description:
+          "Convert Quicken QIF files to CSV for Excel or Google Sheets. Preview transactions, preserve split details and download locally without uploading bank data.",
+      },
+      es: {
+        name: "Conversor de QIF a CSV",
+        description:
+          "Convierte archivos QIF de Quicken a CSV para Excel o Google Sheets. Previsualiza las transacciones, conserva los desgloses y descarga el archivo localmente sin subir datos bancarios.",
+      },
+      fr: {
+        name: "Convertisseur QIF en CSV",
+        description:
+          "Convertissez un fichier Quicken QIF en CSV pour Excel ou Google Sheets. Vérifiez les opérations et leurs ventilations sans envoyer vos données bancaires.",
+      },
+      he: {
+        name: "ממיר QIF ל־CSV",
+        description:
+          "המירו קובצי Quicken QIF ל־CSV עבור Excel או Google Sheets. הציגו עסקאות, שמרו פרטי פיצול והורידו את הקובץ מקומית בלי להעלות נתוני בנק.",
+      },
+      hi: {
+        name: "QIF से CSV कन्वर्टर",
+        description:
+          "Quicken QIF फ़ाइलों को Excel या Google Sheets के लिए CSV में बदलें। लेन-देन देखें, विभाजन विवरण रखें और बैंक डेटा अपलोड किए बिना स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter QIF ke CSV",
+        description:
+          "Konversi file Quicken QIF ke CSV untuk Excel atau Google Sheets. Pratinjau transaksi, pertahankan rincian pembagian, dan unduh secara lokal tanpa mengunggah data bank.",
+      },
+      it: {
+        name: "Convertitore da QIF a CSV",
+        description:
+          "Converti file QIF di Quicken in CSV per Excel o Google Fogli. Visualizza le transazioni, conserva le suddivisioni e scarica il file localmente senza caricare dati bancari.",
+      },
+      ja: {
+        name: "QIFをCSVに変換",
+        description:
+          "QuickenのQIFファイルをExcelやGoogleスプレッドシート用のCSVに変換。取引をプレビューし、分割明細を保持して、銀行データをアップロードせずにダウンロードできます。",
+      },
+      ko: {
+        name: "QIF를 CSV로 변환",
+        description:
+          "Quicken QIF 파일을 Excel 또는 Google 스프레드시트용 CSV로 변환하세요. 거래를 미리 보고 분할 내역을 보존하며 은행 데이터를 업로드하지 않고 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar QIF kepada CSV",
+        description:
+          "Tukar fail Quicken QIF kepada CSV untuk Excel atau Google Sheets. Pratonton transaksi, kekalkan butiran pecahan dan muat turun secara setempat tanpa memuat naik data bank.",
+      },
+      nl: {
+        name: "QIF naar CSV",
+        description:
+          "Converteer Quicken QIF-bestanden naar CSV voor Excel of Google Spreadsheets. Bekijk transacties, behoud splitsingen en download lokaal zonder bankgegevens te uploaden.",
+      },
+      no: {
+        name: "QIF til CSV",
+        description:
+          "Konverter Quicken QIF-filer til CSV for Excel eller Google Regneark. Forhåndsvis transaksjoner, behold fordelingsdetaljer og last ned lokalt uten å laste opp bankopplysninger.",
+      },
+      pl: {
+        name: "Konwerter QIF na CSV",
+        description:
+          "Konwertuj pliki Quicken QIF do CSV dla programu Excel lub Arkuszy Google. Podejrzyj transakcje, zachowaj szczegóły podziału i pobierz plik lokalnie bez wysyłania danych bankowych.",
+      },
+      pt: {
+        name: "Conversor de QIF para CSV",
+        description:
+          "Converta arquivos QIF do Quicken em CSV para Excel ou Google Planilhas. Confira transações, preserve divisões e baixe localmente sem enviar dados bancários.",
+      },
+      ru: {
+        name: "Конвертер QIF в CSV",
+        description:
+          "Преобразуйте файлы Quicken QIF в CSV для Excel или Google Таблиц. Просматривайте операции, сохраняйте детали разбивки и скачивайте файл без отправки банковских данных.",
+      },
+      sv: {
+        name: "QIF till CSV",
+        description:
+          "Konvertera Quicken QIF-filer till CSV för Excel eller Google Kalkylark. Förhandsgranska transaktioner, behåll uppdelningar och ladda ner lokalt utan att ladda upp bankuppgifter.",
+      },
+      th: {
+        name: "แปลง QIF เป็น CSV",
+        description:
+          "แปลงไฟล์ Quicken QIF เป็น CSV สำหรับ Excel หรือ Google Sheets ดูตัวอย่างรายการ เก็บรายละเอียดการแบ่งรายการ และดาวน์โหลดในเครื่องโดยไม่อัปโหลดข้อมูลธนาคาร",
+      },
+      tr: {
+        name: "QIF - CSV Dönüştürücü",
+        description:
+          "Quicken QIF dosyalarını Excel veya Google E-Tablolar için CSV biçimine dönüştürün. İşlemleri önizleyin, bölünmüş işlem ayrıntılarını koruyun ve banka verilerini yüklemeden yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển QIF sang CSV",
+        description:
+          "Chuyển tệp Quicken QIF sang CSV cho Excel hoặc Google Sheets. Xem trước giao dịch, giữ chi tiết chia khoản và tải xuống ngay trên máy mà không tải dữ liệu ngân hàng lên.",
+      },
+      "zh-CN": {
+        name: "QIF 转 CSV 转换器",
+        description:
+          "在浏览器中将 Quicken QIF 文件转换为 Excel 或 Google 表格可读取的 CSV。预览交易记录，保留拆分明细，无需上传银行流水。",
+      },
+      "zh-TW": {
+        name: "QIF 轉 CSV 轉換器",
+        description:
+          "將 Quicken QIF 檔案轉成適用於 Excel 或 Google 試算表的 CSV。預覽交易並保留拆分明細，在本機下載，無須上傳銀行資料。",
+      },
+    },
+  },
+  {
     slug: "qr-code-generator",
     category: "image",
     icon: "image",

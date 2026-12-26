@@ -1,0 +1,4 @@
+{
+  "name": "QIF in CSV umwandeln",
+  "description": "Konvertiere Quicken-Dateien für Excel oder Google Tabellen. Prüfe Buchungen und Splitdetails in der Vorschau und lade die CSV ohne Upload deiner Bankdaten herunter."
+}

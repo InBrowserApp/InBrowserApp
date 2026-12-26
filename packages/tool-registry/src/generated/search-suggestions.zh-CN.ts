@@ -4503,6 +4503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "px-rem-em-converter",
   },
   {
+    category: "spreadsheet",
+    name: "QIF 转 CSV 转换器",
+    slug: "qif-to-csv-converter",
+  },
+  {
     category: "image",
     name: "二维码生成器",
     slug: "qr-code-generator",

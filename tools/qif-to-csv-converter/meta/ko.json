@@ -1,0 +1,4 @@
+{
+  "name": "QIF를 CSV로 변환",
+  "description": "Quicken QIF 파일을 Excel 또는 Google 스프레드시트용 CSV로 변환하세요. 거래를 미리 보고 분할 내역을 보존하며 은행 데이터를 업로드하지 않고 다운로드합니다."
+}

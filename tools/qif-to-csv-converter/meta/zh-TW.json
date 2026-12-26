@@ -1,0 +1,4 @@
+{
+  "name": "QIF 轉 CSV 轉換器",
+  "description": "將 Quicken QIF 檔案轉成適用於 Excel 或 Google 試算表的 CSV。預覽交易並保留拆分明細，在本機下載，無須上傳銀行資料。"
+}

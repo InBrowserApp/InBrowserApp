@@ -907,6 +907,7 @@
     "@tool/pst-to-mbox-converter": "workspace:*",
     "@tool/pst-viewer": "workspace:*",
     "@tool/px-rem-em-converter": "workspace:*",
+    "@tool/qif-to-csv-converter": "workspace:*",
     "@tool/qr-code-generator": "workspace:*",
     "@tool/qr-code-reader": "workspace:*",
     "@tool/quadratic-equation-solver": "workspace:*",
