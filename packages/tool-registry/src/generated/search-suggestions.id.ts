@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Templat Busur Derajat Siap Cetak",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Templat Pita Ukur Siap Cetak",
     slug: "printable-tape-measure",
   },

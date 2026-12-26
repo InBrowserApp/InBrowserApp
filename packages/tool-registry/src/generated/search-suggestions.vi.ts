@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Mẫu thước đo góc để in",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Mẫu thước dây để in",
     slug: "printable-tape-measure",
   },

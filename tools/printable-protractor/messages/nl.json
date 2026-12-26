@@ -1,0 +1,19 @@
+{
+  "settings": "Gradenboog instellen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "shape": "Vorm",
+  "half": "Halve cirkel (180°)",
+  "full": "Hele cirkel (360°)",
+  "diameter": "Diameter",
+  "step": "Kleinste schaaldeel",
+  "fill": "Zo veel mogelijk exemplaren op één pagina plaatsen",
+  "count": "Exemplaren op de pagina",
+  "download": "PDF downloaden",
+  "preparing": "PDF voorbereiden…",
+  "failed": "Kan de PDF niet maken. Probeer het opnieuw.",
+  "preview": "Paginavoorbeeld",
+  "check": "Print op ware grootte (100%). Controleer of het controlevierkant 20 mm breed en 20 mm hoog is. Knip langs de buitenrand en verwijder de vlakken binnen de stippellijnen.",
+  "halfGuide": "Gebruik de schaal waarvan het nulpunt op het eerste been van de hoek ligt. De buitenste schaal begint links en de binnenste rechts.",
+  "fullGuide": "Het nulpunt ligt rechts. Lees tegen de klok in. Boven staat 90°, links 180° en onder 270°."
+}

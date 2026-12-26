@@ -1,0 +1,19 @@
+{
+  "settings": "Ustawienia kątomierza",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "shape": "Kształt",
+  "half": "Półkole 180°",
+  "full": "Koło 360°",
+  "diameter": "Średnica",
+  "step": "Najmniejsza działka",
+  "fill": "Zmieść jak najwięcej kopii na jednej stronie",
+  "count": "Kopie na stronie",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "preview": "Podgląd strony",
+  "check": "Drukuj w rozmiarze rzeczywistym (100%). Sprawdź, czy kwadrat ma 20 mm szerokości i 20 mm wysokości. Wytnij kątomierz po obrysie i usuń wnętrza okienek zaznaczonych linią przerywaną.",
+  "halfGuide": "Wybierz skalę z zerem na pierwszym ramieniu kąta. Skala zewnętrzna zaczyna się po lewej, a wewnętrzna po prawej.",
+  "fullGuide": "Zero jest po prawej. Odczytuj wartości przeciwnie do ruchu wskazówek zegara. U góry jest 90°, po lewej 180°, a na dole 270°."
+}

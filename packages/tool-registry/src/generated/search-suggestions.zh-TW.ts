@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "可列印的量角器範本",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "可列印的布尺範本",
     slug: "printable-tape-measure",
   },

@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Gradenboog om te printen",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Meetlint om te printen",
     slug: "printable-tape-measure",
   },

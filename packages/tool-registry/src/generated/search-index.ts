@@ -127793,6 +127793,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-protractor",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "drafting-compass",
+    tags: [
+      "printable protractor",
+      "180 degree protractor",
+      "360 degree protractor",
+      "angle measurement",
+      "geometry template",
+      "drawing angles",
+    ],
+    locales: {
+      ar: {
+        name: "منقلة قابلة للطباعة",
+        description:
+          "أنشئ ملف PDF لمنقلة بزاوية 180° أو 360° على ورق A4 أو US Letter. اختر القطر والفاصل بين علامات الدرجات، ثم اطبع المنقلة وقصّها لقياس الزوايا أو رسمها.",
+      },
+      de: {
+        name: "Winkelmesser zum Ausdrucken",
+        description:
+          "Erstelle einen Winkelmesser mit 180° oder 360° als PDF für A4 oder US Letter. Wähle Durchmesser und Teilung, drucke die Vorlage aus und schneide sie zum Messen und Zeichnen von Winkeln aus.",
+      },
+      en: {
+        name: "Printable Protractor",
+        description:
+          "Make a 180° or 360° protractor PDF for A4 or US Letter. Choose the diameter and degree markings, then print and cut out the template to measure or draw angles.",
+      },
+      es: {
+        name: "Transportador de ángulos para imprimir",
+        description:
+          "Crea un transportador de 180° o 360° en PDF para A4 o Carta. Elige el diámetro y la graduación, imprime la plantilla y recórtala para medir o trazar ángulos.",
+      },
+      fr: {
+        name: "Rapporteur à imprimer",
+        description:
+          "Créez un rapporteur de 180° ou 360° en PDF au format A4 ou US Letter. Choisissez le diamètre et les graduations, puis imprimez et découpez le modèle pour mesurer ou tracer des angles.",
+      },
+      he: {
+        name: "מד זווית להדפסה",
+        description:
+          "הכינו קובץ PDF של מד זווית של 180° או 360° לנייר A4 או US Letter. בחרו קוטר ומרווח בין השנתות, הדפיסו וגזרו את התבנית כדי למדוד ולשרטט זוויות.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
+        description:
+          "A4 या US Letter कागज़ के लिए 180° या 360° के चाँदे का PDF बनाएँ। व्यास और निशानों के बीच का अंतर चुनें। कोण नापने या बनाने के लिए प्रिंट करके चाँदा काट लें।",
+      },
+      id: {
+        name: "Templat Busur Derajat Siap Cetak",
+        description:
+          "Buat PDF busur derajat 180° atau 360° untuk kertas A4 atau US Letter. Pilih diameter dan interval skala, lalu cetak dan gunting untuk mengukur atau menggambar sudut.",
+      },
+      it: {
+        name: "Goniometro da stampare",
+        description:
+          "Crea un goniometro da 180° o 360° in PDF per fogli A4 o US Letter. Scegli il diametro e la graduazione, poi stampa e ritaglia il modello per misurare o disegnare angoli.",
+      },
+      ja: {
+        name: "印刷用分度器テンプレート",
+        description:
+          "A4や米国レター用紙に印刷できる180°の半円分度器と360°の全円分度器のPDFを作成。直径と目盛りの間隔を選び、印刷して切り取れば、角度を測ったり角をかいたりできます。",
+      },
+      ko: {
+        name: "인쇄용 각도기 도안",
+        description:
+          "A4 또는 미국 레터 용지에 맞는 180° 반원 각도기나 360° 원형 각도기 PDF를 만드세요. 지름과 눈금 간격을 선택하고 인쇄해 오려 내면 각을 재거나 그릴 수 있습니다.",
+      },
+      ms: {
+        name: "Templat Jangka Sudut Boleh Cetak",
+        description:
+          "Sediakan PDF jangka sudut 180° atau 360° untuk kertas A4 atau US Letter. Pilih diameter dan sela senggatan, kemudian cetak dan gunting untuk mengukur atau melukis sudut.",
+      },
+      nl: {
+        name: "Gradenboog om te printen",
+        description:
+          "Maak een gradenboog van 180° of 360° als PDF voor A4 of US Letter. Kies de diameter en schaalverdeling, print de sjabloon en knip hem uit om hoeken te meten of te tekenen.",
+      },
+      no: {
+        name: "Gradskive til utskrift",
+        description:
+          "Lag en gradskive på 180° eller 360° som PDF for A4 eller US Letter. Velg diameter og gradinndeling, skriv ut og klipp ut malen for å måle eller tegne vinkler.",
+      },
+      pl: {
+        name: "Kątomierz do wydruku",
+        description:
+          "Przygotuj kątomierz 180° lub 360° w PDF na papier A4 lub US Letter. Wybierz średnicę i podziałkę, wydrukuj szablon i wytnij go, by mierzyć i rysować kąty.",
+      },
+      pt: {
+        name: "Transferidor para imprimir",
+        description:
+          "Crie um transferidor de 180° ou 360° em PDF para A4 ou Carta. Escolha o diâmetro e a graduação, imprima o modelo e recorte para medir ou traçar ângulos.",
+      },
+      ru: {
+        name: "Транспортир для печати",
+        description:
+          "Создайте PDF с транспортиром на 180° или 360° для бумаги A4 или US Letter. Выберите диаметр и шаг шкалы, распечатайте и вырежьте шаблон для измерения и построения углов.",
+      },
+      sv: {
+        name: "Gradskiva att skriva ut",
+        description:
+          "Skapa en gradskiva på 180° eller 360° som PDF för A4 eller US Letter. Välj diameter och gradering, skriv ut och klipp ut mallen för att mäta eller rita vinklar.",
+      },
+      th: {
+        name: "แบบไม้โปรแทรกเตอร์สำหรับพิมพ์",
+        description:
+          "สร้าง PDF ไม้โปรแทรกเตอร์ 180° หรือ 360° สำหรับกระดาษ A4 หรือ US Letter เลือกเส้นผ่านศูนย์กลางและช่วงขีดแบ่งองศา แล้วพิมพ์และตัดออกมาใช้วัดมุมหรือสร้างมุม",
+      },
+      tr: {
+        name: "Yazdırılabilir açıölçer (iletki)",
+        description:
+          "A4 veya US Letter için 180° ya da 360° açıölçer PDF'si hazırlayın. Çapı ve derece aralığını seçin, şablonu yazdırıp kesin ve açı ölçmek veya çizmek için kullanın.",
+      },
+      vi: {
+        name: "Mẫu thước đo góc để in",
+        description:
+          "Tạo PDF thước đo góc 180° hoặc 360° cho giấy A4 hoặc US Letter. Chọn đường kính và khoảng chia độ, sau đó in và cắt mẫu để đo hoặc vẽ góc.",
+      },
+      "zh-CN": {
+        name: "可打印量角器模板",
+        description:
+          "制作适合 A4 或美式 Letter 纸张的 180° 半圆或 360° 整圆量角器 PDF。自选直径和刻度间隔，打印剪下后即可量角或画角。",
+      },
+      "zh-TW": {
+        name: "可列印的量角器範本",
+        description:
+          "製作適用於 A4 或美規 Letter 紙張的 180° 半圓或 360° 全圓量角器 PDF。自訂直徑與刻度間隔，列印剪下後即可量角或畫角。",
+      },
+    },
+  },
+  {
     slug: "printable-tape-measure",
     category: "pdf",
     secondaryCategories: ["math"],

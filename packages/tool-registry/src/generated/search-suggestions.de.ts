@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Winkelmesser zum Ausdrucken",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Maßband zum Ausdrucken",
     slug: "printable-tape-measure",
   },

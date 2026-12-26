@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Transferidor para imprimir",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Fita métrica para imprimir",
     slug: "printable-tape-measure",
   },

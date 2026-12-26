@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Yazdırılabilir açıölçer (iletki)",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Yazdırılabilir mezura",
     slug: "printable-tape-measure",
   },

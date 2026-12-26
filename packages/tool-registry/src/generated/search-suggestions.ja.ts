@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "印刷用分度器テンプレート",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "印刷して使えるメジャー作成ツール",
     slug: "printable-tape-measure",
   },

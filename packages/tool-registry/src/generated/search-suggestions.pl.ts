@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Kątomierz do wydruku",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Miarka krawiecka do wydruku",
     slug: "printable-tape-measure",
   },

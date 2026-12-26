@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "인쇄용 각도기 도안",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "인쇄용 종이 줄자 만들기",
     slug: "printable-tape-measure",
   },

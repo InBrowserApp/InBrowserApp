@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Goniometro da stampare",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Metro da sarta da stampare",
     slug: "printable-tape-measure",
   },

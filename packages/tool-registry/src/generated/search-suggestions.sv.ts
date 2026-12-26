@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Gradskiva att skriva ut",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Måttband att skriva ut",
     slug: "printable-tape-measure",
   },

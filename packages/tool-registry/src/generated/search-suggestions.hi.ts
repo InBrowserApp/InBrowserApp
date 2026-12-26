@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "प्रिंट करने वाला इंची टेप",
     slug: "printable-tape-measure",
   },

@@ -90346,6 +90346,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-protractor",
+    language: "ar",
+  },
+  {
+    slug: "printable-protractor",
+    language: "de",
+  },
+  {
+    slug: "printable-protractor",
+    language: "en",
+  },
+  {
+    slug: "printable-protractor",
+    language: "es",
+  },
+  {
+    slug: "printable-protractor",
+    language: "fr",
+  },
+  {
+    slug: "printable-protractor",
+    language: "he",
+  },
+  {
+    slug: "printable-protractor",
+    language: "hi",
+  },
+  {
+    slug: "printable-protractor",
+    language: "id",
+  },
+  {
+    slug: "printable-protractor",
+    language: "it",
+  },
+  {
+    slug: "printable-protractor",
+    language: "ja",
+  },
+  {
+    slug: "printable-protractor",
+    language: "ko",
+  },
+  {
+    slug: "printable-protractor",
+    language: "ms",
+  },
+  {
+    slug: "printable-protractor",
+    language: "nl",
+  },
+  {
+    slug: "printable-protractor",
+    language: "no",
+  },
+  {
+    slug: "printable-protractor",
+    language: "pl",
+  },
+  {
+    slug: "printable-protractor",
+    language: "pt",
+  },
+  {
+    slug: "printable-protractor",
+    language: "ru",
+  },
+  {
+    slug: "printable-protractor",
+    language: "sv",
+  },
+  {
+    slug: "printable-protractor",
+    language: "th",
+  },
+  {
+    slug: "printable-protractor",
+    language: "tr",
+  },
+  {
+    slug: "printable-protractor",
+    language: "vi",
+  },
+  {
+    slug: "printable-protractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-protractor",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-tape-measure",
     language: "ar",
   },

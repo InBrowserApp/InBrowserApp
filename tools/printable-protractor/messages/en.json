@@ -1,0 +1,19 @@
+{
+  "settings": "Protractor settings",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "shape": "Shape",
+  "half": "180° semicircle",
+  "full": "360° circle",
+  "diameter": "Diameter",
+  "step": "Smallest division",
+  "fill": "Fit as many copies as possible on one page",
+  "count": "Copies on the page",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "preview": "Page preview",
+  "check": "Print at actual size (100%). Check that the square measures 20 mm on both sides. Cut along the outer edge and remove the dashed window areas.",
+  "halfGuide": "Use the scale that starts at zero on your first ray. The outer scale starts on the left and the inner scale starts on the right.",
+  "fullGuide": "Zero is on the right. Read counterclockwise through 90° at the top, 180° on the left and 270° at the bottom."
+}

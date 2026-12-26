@@ -4914,6 +4914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Rapporteur à imprimer",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Mètre ruban à imprimer",
     slug: "printable-tape-measure",
   },
