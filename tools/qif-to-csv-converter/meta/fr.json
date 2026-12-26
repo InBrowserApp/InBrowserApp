@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur QIF en CSV",
+  "description": "Convertissez un fichier Quicken QIF en CSV pour Excel ou Google Sheets. Vérifiez les opérations et leurs ventilations sans envoyer vos données bancaires."
+}

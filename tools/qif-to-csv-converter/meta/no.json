@@ -1,0 +1,4 @@
+{
+  "name": "QIF til CSV",
+  "description": "Konverter Quicken QIF-filer til CSV for Excel eller Google Regneark. Forhåndsvis transaksjoner, behold fordelingsdetaljer og last ned lokalt uten å laste opp bankopplysninger."
+}

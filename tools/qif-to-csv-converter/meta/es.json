@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de QIF a CSV",
+  "description": "Convierte archivos QIF de Quicken a CSV para Excel o Google Sheets. Previsualiza las transacciones, conserva los desgloses y descarga el archivo localmente sin subir datos bancarios."
+}

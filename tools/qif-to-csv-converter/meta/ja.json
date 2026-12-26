@@ -1,0 +1,4 @@
+{
+  "name": "QIFをCSVに変換",
+  "description": "QuickenのQIFファイルをExcelやGoogleスプレッドシート用のCSVに変換。取引をプレビューし、分割明細を保持して、銀行データをアップロードせずにダウンロードできます。"
+}

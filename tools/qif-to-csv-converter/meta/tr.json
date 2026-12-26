@@ -1,0 +1,4 @@
+{
+  "name": "QIF - CSV Dönüştürücü",
+  "description": "Quicken QIF dosyalarını Excel veya Google E-Tablolar için CSV biçimine dönüştürün. İşlemleri önizleyin, bölünmüş işlem ayrıntılarını koruyun ve banka verilerini yüklemeden yerel olarak indirin."
+}
