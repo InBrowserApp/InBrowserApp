@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli un file Excel",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascinalo qui",
+  "imageQuality": "Qualità immagine",
+  "high": "Alta qualità",
+  "balanced": "Bilanciata",
+  "small": "File più piccolo",
+  "compress": "Comprimi XLSX",
+  "working": "Compressione immagini…",
+  "progress": "Controllo immagine {done} di {total}",
+  "download": "Scarica XLSX compresso",
+  "originalSize": "Dimensione originale",
+  "compressedSize": "Dimensione compressa",
+  "sizeSaved": "Spazio risparmiato",
+  "noPictures": "La cartella di lavoro non contiene immagini JPEG o PNG.",
+  "noSavings": "Questa impostazione non ha ridotto le dimensioni del file.",
+  "invalid": "Scegli una cartella di lavoro Excel non cifrata in formato .xlsx.",
+  "signed": "La cartella di lavoro ha una firma digitale. Salva una copia senza firma prima di comprimere.",
+  "failed": "Impossibile comprimere la cartella di lavoro. Prova ad aprirla e salvarla di nuovo in Excel."
+}

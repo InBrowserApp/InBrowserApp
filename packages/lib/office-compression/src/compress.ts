@@ -14,6 +14,7 @@ const namespace = "http://schemas.openxmlformats.org/package/2006/content-types"
 const mime = {
   pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  xlsx: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
 }
 
 function pictureType(path: string): PictureMime | undefined {
@@ -96,9 +97,9 @@ export async function compressOffice(
     } catch {
       return { kind: "invalid" }
     }
+    const media = { docx: "word/media/", xlsx: "xl/media/", pptx: "" }[format]
     const pictures = entries.flatMap((entry) => {
-      if (format === "docx" && !entry.filename.startsWith("word/media/"))
-        return []
+      if (!entry.filename.startsWith(media)) return []
       const type = pictureType(entry.filename)
       return !entry.directory && type ? [{ entry, type }] : []
     })

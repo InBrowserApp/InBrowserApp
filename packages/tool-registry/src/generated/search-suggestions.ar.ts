@@ -5969,6 +5969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ضغط Excel ‏(XLSX)",
+    slug: "xlsx-compressor",
+  },
+  {
+    category: "spreadsheet",
     name: "محول XLSX إلى ODS",
     slug: "xlsx-to-ods-converter",
   },

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Excel dosyası seçin",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya buraya bırakın",
+  "imageQuality": "Görüntü kalitesi",
+  "high": "Yüksek kalite",
+  "balanced": "Dengeli",
+  "small": "Daha küçük dosya",
+  "compress": "XLSX sıkıştır",
+  "working": "Resimler sıkıştırılıyor…",
+  "progress": "Resim {done} / {total} kontrol ediliyor",
+  "download": "Sıkıştırılmış XLSX indir",
+  "originalSize": "Özgün boyut",
+  "compressedSize": "Sıkıştırılmış boyut",
+  "sizeSaved": "Tasarruf edilen boyut",
+  "noPictures": "Bu çalışma kitabında JPEG veya PNG resim bulunamadı.",
+  "noSavings": "Bu ayar dosya boyutunu küçültmedi.",
+  "invalid": "Şifrelenmemiş .xlsx biçiminde bir Excel çalışma kitabı seçin.",
+  "signed": "Bu çalışma kitabında dijital imza var. Sıkıştırmadan önce imzasız bir kopya kaydedin.",
+  "failed": "Çalışma kitabı sıkıştırılamadı. Excel’de açıp yeniden kaydetmeyi deneyin."
+}

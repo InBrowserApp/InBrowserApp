@@ -5969,6 +5969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "บีบอัด Excel (XLSX)",
+    slug: "xlsx-compressor",
+  },
+  {
+    category: "spreadsheet",
     name: "โปรแกรมแปลง XLSX เป็น ODS",
     slug: "xlsx-to-ods-converter",
   },

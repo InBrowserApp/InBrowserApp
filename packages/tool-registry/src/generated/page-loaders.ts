@@ -1488,6 +1488,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "xliff-po-translation-checker": () =>
     import("@tool/xliff-po-translation-checker/page"),
   "xls-to-xlsx-converter": () => import("@tool/xls-to-xlsx-converter/page"),
+  "xlsx-compressor": () => import("@tool/xlsx-compressor/page"),
   "xlsx-to-ods-converter": () => import("@tool/xlsx-to-ods-converter/page"),
   "xlsx-viewer": () => import("@tool/xlsx-viewer/page"),
   "xml-schema-validator": () => import("@tool/xml-schema-validator/page"),

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Excel 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 놓으세요",
+  "imageQuality": "이미지 품질",
+  "high": "고품질",
+  "balanced": "균형",
+  "small": "작은 파일",
+  "compress": "XLSX 압축",
+  "working": "그림 압축 중…",
+  "progress": "그림 {done}/{total} 확인 중",
+  "download": "압축된 XLSX 다운로드",
+  "originalSize": "원본 크기",
+  "compressedSize": "압축 크기",
+  "sizeSaved": "절약된 크기",
+  "noPictures": "이 통합 문서에서 JPEG 또는 PNG 이미지를 찾지 못했습니다.",
+  "noSavings": "이 설정으로는 파일 크기가 줄어들지 않았습니다.",
+  "invalid": "암호화되지 않은 .xlsx 형식의 Excel 통합 문서를 선택하세요.",
+  "signed": "이 통합 문서에 디지털 서명이 있습니다. 압축하기 전에 서명 없는 사본을 저장하세요.",
+  "failed": "통합 문서를 압축할 수 없습니다. Excel에서 다시 열고 저장해 보세요."
+}

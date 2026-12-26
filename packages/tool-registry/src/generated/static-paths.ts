@@ -109758,6 +109758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xlsx-compressor",
+    language: "ar",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "de",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "en",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "es",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "fr",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "he",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "hi",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "id",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "it",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "ja",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "ko",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "ms",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "nl",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "no",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "pl",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "pt",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "ru",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "sv",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "th",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "tr",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "vi",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "xlsx-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "xlsx-to-ods-converter",
     language: "ar",
   },

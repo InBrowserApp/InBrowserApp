@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih file Excel",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau letakkan di sini",
+  "imageQuality": "Kualitas gambar",
+  "high": "Kualitas tinggi",
+  "balanced": "Seimbang",
+  "small": "File lebih kecil",
+  "compress": "Kompres XLSX",
+  "working": "Mengompresi gambar…",
+  "progress": "Memeriksa gambar {done} dari {total}",
+  "download": "Unduh XLSX terkompresi",
+  "originalSize": "Ukuran asli",
+  "compressedSize": "Ukuran terkompresi",
+  "sizeSaved": "Ukuran yang dihemat",
+  "noPictures": "Tidak ada gambar JPEG atau PNG dalam buku kerja ini.",
+  "noSavings": "Pengaturan ini tidak mengurangi ukuran file.",
+  "invalid": "Pilih buku kerja Excel .xlsx tanpa enkripsi.",
+  "signed": "Buku kerja ini memiliki tanda tangan digital. Simpan salinan tanpa tanda tangan sebelum mengompresi.",
+  "failed": "Buku kerja tidak dapat dikompresi. Coba buka dan simpan kembali di Excel."
+}

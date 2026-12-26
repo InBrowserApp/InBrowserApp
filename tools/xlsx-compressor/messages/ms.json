@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih fail Excel",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau letakkan di sini",
+  "imageQuality": "Kualiti imej",
+  "high": "Kualiti tinggi",
+  "balanced": "Seimbang",
+  "small": "Fail lebih kecil",
+  "compress": "Mampatkan XLSX",
+  "working": "Memampatkan gambar…",
+  "progress": "Menyemak gambar {done} daripada {total}",
+  "download": "Muat turun XLSX termampat",
+  "originalSize": "Saiz asal",
+  "compressedSize": "Saiz termampat",
+  "sizeSaved": "Saiz dijimatkan",
+  "noPictures": "Tiada imej JPEG atau PNG ditemui dalam buku kerja ini.",
+  "noSavings": "Tetapan ini tidak mengurangkan saiz fail.",
+  "invalid": "Pilih buku kerja Excel .xlsx yang tidak disulitkan.",
+  "signed": "Buku kerja ini mempunyai tandatangan digital. Simpan salinan tanpa tandatangan sebelum memampatkan.",
+  "failed": "Buku kerja tidak dapat dimampatkan. Cuba buka dan simpan semula dalam Excel."
+}

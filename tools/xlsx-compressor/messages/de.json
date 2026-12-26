@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Excel-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder hier ablegen",
+  "imageQuality": "Bildqualität",
+  "high": "Hohe Qualität",
+  "balanced": "Ausgewogen",
+  "small": "Kleinere Datei",
+  "compress": "XLSX komprimieren",
+  "working": "Bilder werden komprimiert…",
+  "progress": "Bild {done} von {total} wird geprüft",
+  "download": "Komprimiertes XLSX herunterladen",
+  "originalSize": "Originalgröße",
+  "compressedSize": "Komprimierte Größe",
+  "sizeSaved": "Eingesparte Größe",
+  "noPictures": "Diese Arbeitsmappe enthält keine JPEG- oder PNG-Bilder.",
+  "noSavings": "Diese Einstellung hat die Dateigröße nicht reduziert.",
+  "invalid": "Wähle eine unverschlüsselte Excel-Arbeitsmappe im .xlsx-Format.",
+  "signed": "Diese Arbeitsmappe hat eine digitale Signatur. Speichere vor der Komprimierung eine unsignierte Kopie.",
+  "failed": "Die Arbeitsmappe konnte nicht komprimiert werden. Öffne und speichere sie erneut in Excel."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg en Excel-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp den her",
+  "imageQuality": "Bildekvalitet",
+  "high": "Høy kvalitet",
+  "balanced": "Balansert",
+  "small": "Mindre fil",
+  "compress": "Komprimer XLSX",
+  "working": "Komprimerer bilder…",
+  "progress": "Kontrollerer bilde {done} av {total}",
+  "download": "Last ned komprimert XLSX",
+  "originalSize": "Opprinnelig størrelse",
+  "compressedSize": "Komprimert størrelse",
+  "sizeSaved": "Spart størrelse",
+  "noPictures": "Arbeidsboken inneholder ingen JPEG- eller PNG-bilder.",
+  "noSavings": "Denne innstillingen reduserte ikke filstørrelsen.",
+  "invalid": "Velg en ukryptert Excel-arbeidsbok i .xlsx-format.",
+  "signed": "Arbeidsboken har en digital signatur. Lagre en usignert kopi før komprimering.",
+  "failed": "Kunne ikke komprimere arbeidsboken. Prøv å åpne og lagre den på nytt i Excel."
+}

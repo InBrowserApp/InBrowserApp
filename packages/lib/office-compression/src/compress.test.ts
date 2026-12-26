@@ -211,3 +211,37 @@ it("compresses Word media while preserving other parts and rejecting renamed pre
     kind: "invalid",
   })
 })
+
+it("only replaces Excel media and preserves worksheet formulas and charts", async () => {
+  const manifest = declaration
+    .replace("ppt/presentation.xml", "xl/workbook.xml")
+    .replace("presentationml.presentation", "spreadsheetml.sheet")
+  const archive = await deck(
+    {
+      "xl/workbook.xml": "<workbook/>",
+      "xl/worksheets/sheet1.xml": "<worksheet><f>SUM(A1:A8)</f></worksheet>",
+      "xl/charts/chart1.xml": "<chart/>",
+      "xl/media/photo.JPG": "original picture".repeat(2000),
+      "xl/embeddings/other.png": "unchanged",
+      "docProps/thumbnail.jpeg": "preview",
+    },
+    manifest
+  )
+  const file = new File([archive], "Catalog.XLSX")
+  vi.mocked(optimizeImage).mockResolvedValueOnce(new Blob(["smaller"]))
+  const result = await compressOffice("xlsx", file, "balanced", vi.fn())
+  expect(result.kind).toBe("ready")
+  if (result.kind !== "ready") return
+  expect(result.output.type).toBe(
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  )
+  expect(await unpack(result.output)).toEqual({
+    ...(await unpack(file)),
+    "xl/media/photo.JPG": "smaller",
+  })
+  expect(optimizeImage).toHaveBeenCalledTimes(1)
+  const renamed = new File([await deck()], "Fake.xlsx")
+  expect(await compressOffice("xlsx", renamed, "high", vi.fn())).toEqual({
+    kind: "invalid",
+  })
+})
