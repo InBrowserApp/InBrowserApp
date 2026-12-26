@@ -3453,6 +3453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kicad-viewer",
   },
   {
+    category: "ebook",
+    name: "Wycinki Kindle do Markdown",
+    slug: "kindle-clippings-to-markdown",
+  },
+  {
     category: "science",
     name: "Kalkulator energii kinetycznej",
     slug: "kinetic-energy-calculator",

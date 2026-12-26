@@ -1,0 +1,4 @@
+{
+  "name": "Kindle 스크랩을 Markdown으로 변환",
+  "description": "My Clippings.txt를 Obsidian 등에서 사용할 Markdown으로 변환합니다. Kindle 강조 표시, 메모, 책갈피를 책별로 묶어 한 권이나 전체 파일을 내보내세요."
+}

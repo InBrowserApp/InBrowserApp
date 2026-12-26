@@ -3453,6 +3453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kicad-viewer",
   },
   {
+    category: "ebook",
+    name: "แปลงคลิป Kindle เป็น Markdown",
+    slug: "kindle-clippings-to-markdown",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณพลังงานจลน์",
     slug: "kinetic-energy-calculator",

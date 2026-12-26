@@ -3453,6 +3453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kicad-viewer",
   },
   {
+    category: "ebook",
+    name: "Chuyển đoạn trích Kindle sang Markdown",
+    slug: "kindle-clippings-to-markdown",
+  },
+  {
     category: "science",
     name: "Công cụ tính động năng",
     slug: "kinetic-energy-calculator",
