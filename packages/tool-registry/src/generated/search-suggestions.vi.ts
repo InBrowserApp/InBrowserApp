@@ -4743,6 +4743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "Xóa ghi chú người thuyết trình khỏi PowerPoint",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "Máy tính khả năng trả tiền thuê nhà",
     slug: "rent-affordability-calculator",

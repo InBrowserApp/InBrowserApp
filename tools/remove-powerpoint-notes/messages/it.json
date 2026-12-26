@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Scegli presentazione",
+  "changeFile": "Cambia presentazione",
+  "dropHint": "oppure trascina qui un file .pptx",
+  "privacy": "La presentazione rimane su questo dispositivo.",
+  "hint": "Rimuove tutte le pagine note, anche quelle vuote. Il file originale resta invariato.",
+  "busy": "Rimozione delle note del relatore…",
+  "cancel": "Annulla",
+  "limit": "Scegli un PPTX fino a 256 MiB con meno diapositive o file incorporati.",
+  "failed": "Impossibile elaborare il file. Scegli un .pptx valido, non firmato, senza password né macro.",
+  "empty": "Questa presentazione non contiene pagine note da rimuovere.",
+  "removed": "Pagine note rimosse",
+  "before": "Dimensione originale",
+  "after": "Nuova dimensione",
+  "warning": "Prima di condividere, controlla commenti, diapositive nascoste, metadati e file incorporati. Anche i contenuti multimediali usati solo nelle note possono rimanere nel file.",
+  "download": "Scarica PPTX senza note"
+}

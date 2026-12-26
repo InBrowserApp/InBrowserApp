@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Präsentation auswählen",
+  "changeFile": "Präsentation ändern",
+  "dropHint": "oder eine .pptx-Datei hier ablegen",
+  "privacy": "Deine Präsentation bleibt auf diesem Gerät.",
+  "hint": "Entfernt alle Notizenseiten, auch leere. Die Originaldatei bleibt unverändert.",
+  "busy": "Sprechernotizen werden entfernt…",
+  "cancel": "Abbrechen",
+  "limit": "Wähle eine PPTX bis 256 MiB mit weniger Folien oder eingebetteten Dateien.",
+  "failed": "Datei konnte nicht verarbeitet werden. Wähle eine gültige, unsignierte .pptx ohne Passwortschutz oder Makros.",
+  "empty": "Diese Präsentation enthält keine Notizenseiten zum Entfernen.",
+  "removed": "Entfernte Notizenseiten",
+  "before": "Originalgröße",
+  "after": "Neue Größe",
+  "warning": "Prüfe vor dem Teilen Kommentare, ausgeblendete Folien, Metadaten und eingebettete Dateien. Auch Medien, die nur in Notizen verwendet wurden, können enthalten bleiben.",
+  "download": "PPTX ohne Notizen herunterladen"
+}

@@ -4743,6 +4743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "Sprechernotizen aus PowerPoint entfernen",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "Mietbudget-Rechner",
     slug: "rent-affordability-calculator",

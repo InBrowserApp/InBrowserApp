@@ -123167,6 +123167,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "remove-powerpoint-notes",
+    category: "document",
+    icon: "eraser",
+    tags: [
+      "powerpoint",
+      "pptx",
+      "remove speaker notes",
+      "delete all notes",
+      "presentation",
+      "presenter notes",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة ملاحظات المحاضر من PowerPoint",
+        description:
+          "احذف ملاحظات المحاضر من كل الشرائح، بما فيها المخفية. نزّل نسخة PPTX قابلة للتعديل دون رفع العرض.",
+      },
+      de: {
+        name: "Sprechernotizen aus PowerPoint entfernen",
+        description:
+          "Entferne Sprechernotizen von allen Folien, auch ausgeblendeten. Lade eine bearbeitbare PPTX-Kopie herunter, ohne die Präsentation hochzuladen.",
+      },
+      en: {
+        name: "Remove PowerPoint Notes",
+        description:
+          "Delete speaker notes from all slides, including hidden slides. Download an editable PPTX copy without uploading your presentation.",
+      },
+      es: {
+        name: "Eliminar notas del orador de PowerPoint",
+        description:
+          "Elimina las notas del orador de todas las diapositivas, incluidas las ocultas. Descarga una copia PPTX editable sin subir la presentación.",
+      },
+      fr: {
+        name: "Supprimer les notes du présentateur PowerPoint",
+        description:
+          "Supprimez les notes du présentateur de toutes les diapositives, même masquées. Téléchargez une copie PPTX modifiable sans envoyer votre présentation.",
+      },
+      he: {
+        name: "הסרת הערות דובר מ־PowerPoint",
+        description:
+          "הסירו הערות דובר מכל השקופיות, כולל נסתרות. הורידו עותק PPTX לעריכה ללא העלאת המצגת.",
+      },
+      hi: {
+        name: "PowerPoint से वक्ता नोट्स हटाएँ",
+        description:
+          "छिपी स्लाइड सहित सभी स्लाइड से वक्ता नोट्स हटाएँ। प्रस्तुति अपलोड किए बिना संपादन योग्य PPTX कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus Catatan Pembicara dari PowerPoint",
+        description:
+          "Hapus catatan pembicara dari semua slide, termasuk slide tersembunyi. Unduh salinan PPTX yang dapat diedit tanpa mengunggah presentasi.",
+      },
+      it: {
+        name: "Rimuovi le note del relatore da PowerPoint",
+        description:
+          "Elimina le note del relatore da tutte le diapositive, incluse quelle nascoste. Scarica una copia PPTX modificabile senza caricare la presentazione.",
+      },
+      ja: {
+        name: "PowerPoint の発表者のノートを削除",
+        description:
+          "非表示スライドを含むすべてのスライドから発表者のノートを削除します。プレゼンテーションをアップロードせずに編集可能な PPTX のコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "PowerPoint 발표자 노트 제거",
+        description:
+          "숨겨진 슬라이드를 포함한 모든 슬라이드에서 발표자 노트를 삭제합니다. 프레젠테이션을 업로드하지 않고 편집 가능한 PPTX 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Buang Nota Penyampai daripada PowerPoint",
+        description:
+          "Buang nota penyampai daripada semua slaid, termasuk slaid tersembunyi. Muat turun salinan PPTX boleh diedit tanpa memuat naik pembentangan.",
+      },
+      nl: {
+        name: "Sprekersnotities uit PowerPoint verwijderen",
+        description:
+          "Verwijder sprekersnotities van alle dia’s, ook verborgen dia’s. Download een bewerkbare PPTX-kopie zonder je presentatie te uploaden.",
+      },
+      no: {
+        name: "Fjern foredragsnotater fra PowerPoint",
+        description:
+          "Fjern foredragsnotater fra alle lysbilder, også skjulte. Last ned en redigerbar PPTX-kopi uten å laste opp presentasjonen.",
+      },
+      pl: {
+        name: "Usuń notatki prelegenta z PowerPointa",
+        description:
+          "Usuń notatki prelegenta ze wszystkich slajdów, także ukrytych. Pobierz edytowalną kopię PPTX bez przesyłania prezentacji na serwer.",
+      },
+      pt: {
+        name: "Remover anotações do orador do PowerPoint",
+        description:
+          "Remova as anotações do orador de todos os slides, inclusive os ocultos. Baixe uma cópia PPTX editável sem enviar sua apresentação.",
+      },
+      ru: {
+        name: "Удалить заметки докладчика из PowerPoint",
+        description:
+          "Удалите заметки докладчика со всех слайдов, включая скрытые. Скачайте редактируемую копию PPTX без загрузки презентации на сервер.",
+      },
+      sv: {
+        name: "Ta bort stödanteckningar från PowerPoint",
+        description:
+          "Ta bort stödanteckningar från alla bilder, även dolda bilder. Ladda ner en redigerbar PPTX-kopia utan att ladda upp presentationen.",
+      },
+      th: {
+        name: "ลบบันทึกย่อผู้บรรยายจาก PowerPoint",
+        description:
+          "ลบบันทึกย่อผู้บรรยายจากทุกสไลด์ รวมสไลด์ที่ซ่อน ดาวน์โหลดสำเนา PPTX ที่แก้ไขได้โดยไม่ต้องอัปโหลดงานนำเสนอ",
+      },
+      tr: {
+        name: "PowerPoint Konuşmacı Notlarını Kaldır",
+        description:
+          "Gizli slaytlar dahil tüm slaytlardaki konuşmacı notlarını silin. Sunumunuzu yüklemeden düzenlenebilir bir PPTX kopyası indirin.",
+      },
+      vi: {
+        name: "Xóa ghi chú người thuyết trình khỏi PowerPoint",
+        description:
+          "Xóa ghi chú người thuyết trình khỏi mọi trang chiếu, kể cả trang ẩn. Tải bản PPTX có thể chỉnh sửa mà không tải bài trình chiếu lên.",
+      },
+      "zh-CN": {
+        name: "删除 PowerPoint 演讲者备注",
+        description:
+          "删除所有幻灯片（包括隐藏幻灯片）的演讲者备注。无需上传演示文稿即可下载可编辑的 PPTX 副本。",
+      },
+      "zh-TW": {
+        name: "移除 PowerPoint 演講者備忘稿",
+        description:
+          "刪除所有投影片（包括隱藏投影片）的演講者備忘稿。無須上傳簡報即可下載可編輯的 PPTX 副本。",
+      },
+    },
+  },
+  {
     slug: "rent-affordability-calculator",
     category: "finance",
     icon: "house",
