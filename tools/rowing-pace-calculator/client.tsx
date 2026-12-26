@@ -82,6 +82,8 @@ export default function RowingPaceCalculator({
   function time(source: "time" | "split") {
     const fields =
       entry.source === source ? entry.fields : (result?.[source] ?? blank)
+    const editable =
+      entry.source !== source && fields.seconds.startsWith("<") ? blank : fields
     return (
       <fieldset className="min-w-0">
         <legend className="mb-2 font-medium">{m[source]}</legend>
@@ -92,7 +94,7 @@ export default function RowingPaceCalculator({
                 source + part,
                 m[part],
                 fields[part],
-                (v) => setEntry({ source, fields: { ...fields, [part]: v } }),
+                (v) => setEntry({ source, fields: { ...editable, [part]: v } }),
                 part === "minutes",
                 entry.source === source &&
                   ((part === "minutes" ? minutesError : secondsError) ??

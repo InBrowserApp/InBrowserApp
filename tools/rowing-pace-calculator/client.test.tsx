@@ -116,3 +116,24 @@ test("keeps the last edited metric, copies goals, clears and restores the exampl
   click(m.example)
   expect(get(m.split).value).toBe("50.0")
 })
+
+test("rounds a power-derived 0.75 second effort up to eight tenths", () => {
+  expect(
+    calculate("9", { source: "power", watts: "4838.4" }, "en").result?.time
+      .seconds
+  ).toBe("0.8")
+  expect(
+    calculate("9", { source: "power", watts: "4838.5" }, "en").result?.time
+      .seconds
+  ).toBe("0.7")
+})
+test("editing minutes after a sub-tenth split drops the display marker", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const time = within(screen.getByRole("group", { name: m.time }))
+  const pace = within(screen.getByRole("group", { name: m.split }))
+  fireEvent.change(time.getByLabelText(m.minutes), { target: { value: "0" } })
+  fireEvent.change(time.getByLabelText(m.seconds), { target: { value: "0.1" } })
+  expect(pace.getByDisplayValue("< 0.1")).toBeDefined()
+  fireEvent.change(pace.getByLabelText(m.minutes), { target: { value: "2" } })
+  expect(time.getByDisplayValue("8")).toBeDefined()
+})

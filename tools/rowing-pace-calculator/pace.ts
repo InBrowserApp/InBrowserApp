@@ -43,15 +43,20 @@ export function calculate(distance: string, entry: Entry, lang: string) {
   const invalid = !(value > 0 && value <= Number.MAX_SAFE_INTEGER / 100000)
   if (invalid || distanceError || !metres) return { distanceError, invalid }
 
-  const splitTicks =
-    entry.source === "time"
-      ? (value * 500) / metres
-      : entry.source === "power"
-        ? 5000 * Math.cbrt(2.8 / value)
-        : value
-  const time = entry.source === "time" ? value : (splitTicks * metres) / 500
-  const power =
-    entry.source === "power" ? value : 2.8 * (5000 / splitTicks) ** 3
+  let splitTicks: number
+  let timeTicks: number
+  let power: number
+  if (entry.source === "power") {
+    // Derive both clocks directly from speed to avoid compounding rounding errors.
+    power = value
+    const speed = Math.cbrt(power / 2.8)
+    splitTicks = 5000 / speed
+    timeTicks = (metres * 10) / speed
+  } else {
+    splitTicks = entry.source === "time" ? (value * 500) / metres : value
+    timeTicks = entry.source === "time" ? value : (value * metres) / 500
+    power = 2.8 * (5000 / splitTicks) ** 3
+  }
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
     minimumFractionDigits: 1,
@@ -70,7 +75,7 @@ export function calculate(distance: string, entry: Entry, lang: string) {
     invalid,
     result: {
       metres,
-      time: clock(time),
+      time: clock(timeTicks),
       split: clock(splitTicks),
       power: power < 0.05 ? small : format(power),
     },
