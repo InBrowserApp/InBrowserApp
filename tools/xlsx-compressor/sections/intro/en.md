@@ -10,4 +10,6 @@ For a product catalog, **Balanced** can shrink a 4000 × 3000 photo to 1920 × 1
 
 Only embedded JPEG and still PNG images are candidates. Formulas, cell formatting, charts and worksheet data stay unchanged. A workbook full of rows or already optimized pictures may see no savings. A download appears only if the file gets smaller. Use the [Office media extractor](../office-media-extractor/) to inspect embedded files.
 
+Pictures over 40 megapixels or 64 MiB, pictures with EXIF rotation and images that would save no space stay unchanged.
+
 For a signed workbook, use an unsigned copy. Convert older `.xls` files in Excel first. Renaming the extension does not convert the file.

@@ -10,4 +10,6 @@ Bir ürün kataloğunda **Dengeli**, 4000 × 3000 boyutlu bir fotoğrafı 1920 �
 
 Yalnızca gömülü JPEG ve hareketsiz PNG resimleri sıkıştırmaya uygundur. Formüller, hücre biçimlendirmesi, grafikler ve çalışma sayfası verileri değişmez. Çok sayıda satır veya zaten optimize edilmiş resimler içeren bir çalışma kitabı küçülmeyebilir. İndirme yalnızca dosya küçülürse görünür. Gömülü dosyaları incelemek için [Office medya çıkarıcıyı](../office-media-extractor/) kullanın.
 
+40 megapiksel veya 64 MiB üzerindeki, EXIF dönüşü olan ve alan kazandırmayacak resimler değişmeden kalır.
+
 İmzalı bir çalışma kitabı için imzasız bir kopya kullanın. Eski `.xls` dosyalarını önce Excel’de dönüştürün. Uzantıyı değiştirmek dosyayı dönüştürmez.

@@ -10,4 +10,6 @@ W katalogu produktów ustawienie **Zrównoważona** może zmniejszyć zdjęcie 4
 
 Do kompresji kwalifikują się tylko osadzone obrazy JPEG i nieruchome PNG. Formuły, formatowanie komórek, wykresy i dane arkuszy pozostają bez zmian. Skoroszyt pełen wierszy lub już zoptymalizowanych obrazów może się nie zmniejszyć. Pobieranie pojawia się tylko wtedy, gdy plik jest mniejszy. Aby sprawdzić osadzone pliki, użyj [narzędzia do wyodrębniania multimediów Office](../office-media-extractor/).
 
+Obrazy ponad 40 megapikseli lub 64 MiB, z obrotem EXIF oraz te bez oszczędności miejsca pozostają bez zmian.
+
 W przypadku podpisanego skoroszytu użyj niepodpisanej kopii. Starsze pliki `.xls` najpierw przekonwertuj w Excelu. Sama zmiana rozszerzenia nie konwertuje pliku.

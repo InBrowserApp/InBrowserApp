@@ -10,4 +10,6 @@ För en produktkatalog kan **Balanserad** minska ett foto från 4000 × 3000 til
 
 Bara inbäddade JPEG-bilder och stillbilder i PNG kan komprimeras. Formler, cellformatering, diagram och kalkylbladens data förblir oförändrade. En arbetsbok full av rader eller redan optimerade bilder kanske inte blir mindre. Nedladdningen visas bara om filen blir mindre. Använd [Office-medieextraheraren](../office-media-extractor/) för att granska inbäddade filer.
 
+Bilder över 40 megapixlar eller 64 MiB, bilder med EXIF-rotation och bilder som inte sparar plats förblir oförändrade.
+
 Använd en osignerad kopia av en signerad arbetsbok. Konvertera äldre `.xls`-filer i Excel först. Att ändra filändelsen konverterar inte filen.

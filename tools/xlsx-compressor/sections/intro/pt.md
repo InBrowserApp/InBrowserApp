@@ -10,4 +10,6 @@ Para um catálogo de produtos, **Equilibrada** pode reduzir uma foto de 4000 × 
 
 Apenas imagens JPEG e PNG estáticas incorporadas podem ser comprimidas. Fórmulas, formatação das células, gráficos e dados das planilhas permanecem intactos. Uma pasta de trabalho com muitas linhas ou imagens já otimizadas pode não diminuir. O download aparece somente se o arquivo ficar menor. Use o [extrator de mídia do Office](../office-media-extractor/) para examinar os arquivos incorporados.
 
+Imagens com mais de 40 megapixels ou 64 MiB, com rotação EXIF e imagens que não economizariam espaço permanecem inalteradas.
+
 Para uma pasta de trabalho assinada, use uma cópia sem assinatura. Converta arquivos `.xls` antigos no Excel primeiro. Renomear a extensão não converte o arquivo.

@@ -10,4 +10,6 @@ Bagi katalog produk, **Seimbang** boleh mengecilkan foto 4000 × 3000 kepada 192
 
 Hanya imej JPEG dan PNG pegun yang dibenamkan dipertimbangkan untuk pemampatan. Formula, pemformatan sel, carta dan data lembaran kerja kekal tidak berubah. Buku kerja yang mengandungi banyak baris atau imej yang telah dioptimumkan mungkin tidak mengecil. Muat turun hanya muncul jika fail menjadi lebih kecil. Gunakan [pengekstrak media Office](../office-media-extractor/) untuk menyemak fail terbenam.
 
+Gambar melebihi 40 megapiksel atau 64 MiB, gambar dengan putaran EXIF dan imej yang tidak menjimatkan ruang kekal tidak berubah.
+
 Untuk buku kerja yang ditandatangani, gunakan salinan tanpa tandatangan. Tukarkan fail `.xls` lama dalam Excel dahulu; menukar sambungan sahaja tidak menukarkan fail.

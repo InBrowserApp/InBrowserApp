@@ -88,10 +88,13 @@ export async function compressOffice(
     return { kind: "invalid" }
   const reader = new ZipReader(new BlobReader(source), { useWebWorkers: false })
   try {
-    let entries: Entry[]
+    const entries: Entry[] = []
     try {
-      entries = await reader.getEntries()
-      if (entries.some((entry) => entry.encrypted)) return { kind: "invalid" }
+      for await (const entry of reader.getEntriesGenerator()) {
+        if (entry.encrypted) return { kind: "invalid" }
+        if (entries.length >= 50_000) return { kind: "failed" }
+        entries.push(entry)
+      }
       const kind = await packageKind(entries, format)
       if (kind !== "valid") return { kind }
     } catch {
@@ -104,9 +107,17 @@ export async function compressOffice(
       return !entry.directory && type ? [{ entry, type }] : []
     })
     if (!pictures.length) return { kind: "noPictures" }
+    // Non-image parts are copied compressed, even for very large worksheets.
+    const maxPictureBytes = 64 * 1024 ** 2
+    let total = 0
+    for (const { entry } of pictures) {
+      if (entry.uncompressedSize <= maxPictureBytes)
+        total += entry.uncompressedSize
+    }
+    if (total > 512 * 1024 ** 2) return { kind: "failed" }
     const replacements = new Map<string, Blob>()
     for (const [index, { entry, type }] of pictures.entries()) {
-      if (entry.uncompressedSize <= 64 * 1024 ** 2) {
+      if (entry.uncompressedSize <= maxPictureBytes) {
         const original = await entry.getData(new BlobWriter(type), {
           checkSignature: true,
         })

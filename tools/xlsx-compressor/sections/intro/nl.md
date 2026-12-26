@@ -10,4 +10,6 @@ Voor een productcatalogus kan **Evenwichtig** een foto van 4000 × 3000 verklein
 
 Alleen ingesloten JPEG- en stilstaande PNG-afbeeldingen komen in aanmerking. Formules, celopmaak, grafieken en werkbladgegevens blijven ongewijzigd. Een werkmap vol rijen of met al geoptimaliseerde afbeeldingen wordt mogelijk niet kleiner. De download verschijnt alleen als het bestand kleiner wordt. Gebruik de [Office-media-extractor](../office-media-extractor/) om ingesloten bestanden te bekijken.
 
+Afbeeldingen boven 40 megapixels of 64 MiB, met EXIF-rotatie of zonder ruimtewinst blijven ongewijzigd.
+
 Gebruik bij een ondertekende werkmap een niet-ondertekende kopie. Converteer oudere `.xls`-bestanden eerst in Excel. Alleen de extensie wijzigen converteert het bestand niet.

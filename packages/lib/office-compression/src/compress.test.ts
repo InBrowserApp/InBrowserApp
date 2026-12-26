@@ -245,3 +245,44 @@ it("only replaces Excel media and preserves worksheet formulas and charts", asyn
     kind: "invalid",
   })
 })
+
+it("limits cumulative image expansion before decoding and excludes pass-through files", async () => {
+  const source = await deck({
+    "ppt/media/one.jpg": "photo",
+    "ppt/notes.xml": "notes",
+  })
+  const reader = new ZipReader(new BlobReader(source), { useWebWorkers: false })
+  const entries = await reader.getEntries()
+  const picture = entries.find((e) => e.filename.endsWith(".jpg"))!
+  const notes = entries.find((e) => e.filename.endsWith("notes.xml"))!
+  const enumerate = vi.spyOn(ZipReader.prototype, "getEntriesGenerator")
+  try {
+    enumerate.mockImplementationOnce(async function* () {
+      yield* entries
+      for (let i = 0; i < 9; i++)
+        yield {
+          ...picture,
+          filename: `ppt/media/${i}.jpg`,
+          uncompressedSize: 64 * 1024 ** 2,
+        }
+      return true
+    })
+    expect(await compressOffice("pptx", source, "small", vi.fn())).toEqual({
+      kind: "failed",
+    })
+    expect(optimizeImage).not.toHaveBeenCalled()
+    enumerate.mockImplementationOnce(async function* () {
+      for (const e of entries)
+        yield e === notes ? { ...e, uncompressedSize: 1024 ** 3 } : e
+      return true
+    })
+    vi.mocked(optimizeImage).mockResolvedValueOnce(null)
+    expect(await compressOffice("pptx", source, "small", vi.fn())).toEqual({
+      kind: "noSavings",
+    })
+    expect(optimizeImage).toHaveBeenCalledTimes(1)
+  } finally {
+    enumerate.mockRestore()
+    await reader.close()
+  }
+})

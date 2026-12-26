@@ -10,4 +10,6 @@ Per un catalogo prodotti, **Bilanciata** può ridurre una foto da 4000 × 3000 a
 
 Sono comprimibili solo le immagini JPEG e PNG statiche incorporate. Formule, formattazione delle celle, grafici e dati dei fogli restano invariati. Una cartella con molte righe o immagini già ottimizzate potrebbe non ridursi. Il download appare solo se il file diventa più piccolo. Usa l’[estrattore di contenuti multimediali Office](../office-media-extractor/) per esaminare i file incorporati.
 
+Immagini oltre 40 megapixel o 64 MiB, con rotazione EXIF o che non farebbero risparmiare spazio rimangono invariate.
+
 Per una cartella firmata, usa una copia senza firma. Converti prima i vecchi file `.xls` in Excel: rinominare l’estensione non converte il file.

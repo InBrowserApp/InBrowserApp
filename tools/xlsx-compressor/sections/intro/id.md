@@ -10,4 +10,6 @@ Untuk katalog produk, **Seimbang** dapat mengecilkan foto 4000 × 3000 menjadi 1
 
 Hanya gambar JPEG dan PNG diam yang disematkan yang dipertimbangkan untuk kompresi. Rumus, format sel, bagan, dan data lembar kerja tetap utuh. Buku kerja yang berisi banyak baris atau gambar yang sudah dioptimalkan mungkin tidak mengecil. Unduhan hanya muncul jika file menjadi lebih kecil. Gunakan [pengekstrak media Office](../office-media-extractor/) untuk memeriksa file yang disematkan.
 
+Gambar di atas 40 megapiksel atau 64 MiB, gambar dengan rotasi EXIF, dan gambar yang tidak menghemat ruang tetap tidak berubah.
+
 Untuk buku kerja bertanda tangan, gunakan salinan tanpa tanda tangan. Konversikan file `.xls` lama di Excel terlebih dahulu; mengganti ekstensi saja tidak mengonversi file.

@@ -6,6 +6,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { FileText, Minimize2 } from "@workspace/ui/icons"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { fileSizeFormatter } from "@workspace/ui/lib/format-file-size"
 
 import {
@@ -38,6 +39,7 @@ type Messages = Record<
   string
 >
 type State = Update | { kind: "working" }
+const fallback = { docx: "document", pptx: "presentation", xlsx: "workbook" }
 const presets: Preset[] = ["high", "balanced", "small"]
 
 function stopWorker(worker: RefObject<Worker | null>) {
@@ -65,6 +67,7 @@ export function OfficeCompressor({
   messages: Messages
   lang: string
 }) {
+  const suffix = "-compressed." + format
   const qualityName = useId()
   const worker = useRef<Worker | null>(null)
   const [file, setFile] = useState<File | null>(null)
@@ -188,7 +191,12 @@ export function OfficeCompressor({
           <div className="[&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
             <DocumentDownload
               file={ready.output}
-              filename={`${ready.file.name.slice(0, -5) || (format === "pptx" ? "presentation" : "document")}-compressed.${format}`}
+              filename={
+                fitDownloadName(
+                  ready.file.name.slice(0, -5) || fallback[format],
+                  suffix.length
+                ) + suffix
+              }
               label={m.download}
               focusOnReady
             />

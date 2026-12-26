@@ -10,4 +10,6 @@ Para un catálogo de productos, **Equilibrada** puede reducir una foto de 4000 �
 
 Solo se pueden comprimir imágenes JPEG y PNG estáticas insertadas. Las fórmulas, el formato de las celdas, los gráficos y los datos de las hojas permanecen intactos. Un libro con muchas filas o imágenes ya optimizadas puede no reducirse. La descarga solo aparece si el archivo es más pequeño. Usa el [extractor de contenido multimedia de Office](../office-media-extractor/) para examinar los archivos insertados.
 
+Las imágenes de más de 40 megapíxeles o 64 MiB, las que tienen rotación EXIF y las que no ahorrarían espacio permanecen sin cambios.
+
 Si el libro está firmado, usa una copia sin firma. Convierte primero los archivos `.xls` antiguos en Excel. Cambiar la extensión no convierte el archivo.

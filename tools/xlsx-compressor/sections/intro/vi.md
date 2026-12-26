@@ -10,4 +10,6 @@ Ví dụ, với danh mục sản phẩm, chế độ **Cân bằng** có thể t
 
 Chỉ ảnh JPEG và PNG tĩnh được nhúng mới được xem xét để nén. Công thức, định dạng ô, biểu đồ và dữ liệu trang tính được giữ nguyên. Sổ làm việc chứa nhiều hàng dữ liệu hoặc ảnh đã tối ưu có thể không giảm dung lượng. Chỉ khi tệp nhỏ hơn mới có tùy chọn tải xuống. Dùng [công cụ trích xuất media Office](../office-media-extractor/) để kiểm tra tệp nhúng.
 
+Ảnh trên 40 megapixel hoặc 64 MiB, ảnh có xoay EXIF và ảnh không giúp tiết kiệm dung lượng được giữ nguyên.
+
 Với sổ làm việc đã ký, hãy dùng bản không có chữ ký. Chuyển đổi tệp `.xls` cũ trong Excel trước; đổi phần mở rộng không chuyển đổi được tệp.
