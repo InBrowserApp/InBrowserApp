@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือสร้างแผนภาพ Sankey",
+    slug: "sankey-diagram-maker",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณเป้าหมายเงินออม",
     slug: "savings-goal-calculator",

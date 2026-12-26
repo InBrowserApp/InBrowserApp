@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "diagram",
+    name: "सैंकी डायग्राम मेकर",
+    slug: "sankey-diagram-maker",
+  },
+  {
     category: "finance",
     name: "बचत लक्ष्य कैलकुलेटर",
     slug: "savings-goal-calculator",

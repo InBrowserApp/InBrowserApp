@@ -1,0 +1,4 @@
+{
+  "name": "Skapa ett Sankey-diagram",
+  "description": "Skapa ett Sankey-diagram med flöden från ett kalkylblad. Jämför inflöde och utflöde för varje nod och ladda ner diagrammet som PNG eller SVG."
+}

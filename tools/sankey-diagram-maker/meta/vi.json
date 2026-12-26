@@ -1,0 +1,4 @@
+{
+  "name": "Tạo sơ đồ Sankey",
+  "description": "Dán dữ liệu từ bảng tính để tạo biểu đồ Sankey. So sánh lượng vào và lượng ra tại từng nút rồi tải sơ đồ dưới dạng PNG hoặc SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Rajah Sankey",
+  "description": "Tampal data aliran daripada hamparan untuk menghasilkan rajah Sankey. Bandingkan aliran masuk dan keluar bagi setiap nod, kemudian muat turun rajah sebagai PNG atau SVG."
+}

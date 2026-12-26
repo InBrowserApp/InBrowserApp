@@ -1,0 +1,4 @@
+{
+  "name": "Sankey Diagram Maker",
+  "description": "Paste flows from a spreadsheet to make a Sankey diagram. Compare inflows and outflows at each node, then download the diagram as a PNG or SVG."
+}

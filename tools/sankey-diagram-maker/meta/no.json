@@ -1,0 +1,4 @@
+{
+  "name": "Lag et Sankey-diagram",
+  "description": "Lim inn strømmer fra et regneark og lag et Sankey-diagram. Sammenlign det som går inn og ut av hver node, og last ned diagrammet som PNG eller SVG."
+}

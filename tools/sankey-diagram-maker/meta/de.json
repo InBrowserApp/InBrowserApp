@@ -1,0 +1,4 @@
+{
+  "name": "Sankey-Diagramm erstellen",
+  "description": "Erstelle ein Sankey-Diagramm aus Tabellendaten. Vergleiche Zu- und Abflüsse an jedem Knoten und lade die Grafik als PNG oder SVG herunter."
+}

@@ -133134,6 +133134,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sankey-diagram-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "network",
+    tags: [
+      "Sankey diagram maker",
+      "Sankey chart",
+      "flow diagram",
+      "energy flow",
+      "budget visualization",
+      "money flow",
+      "Excel",
+      "PNG",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط سانكي",
+        description:
+          "الصق بيانات التدفقات من جدول بيانات لإنشاء مخطط سانكي. قارن التدفقات الواردة والصادرة عند كل عقدة، ثم نزّل المخطط بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Sankey-Diagramm erstellen",
+        description:
+          "Erstelle ein Sankey-Diagramm aus Tabellendaten. Vergleiche Zu- und Abflüsse an jedem Knoten und lade die Grafik als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Sankey Diagram Maker",
+        description:
+          "Paste flows from a spreadsheet to make a Sankey diagram. Compare inflows and outflows at each node, then download the diagram as a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de diagramas de Sankey",
+        description:
+          "Crea un diagrama de Sankey con datos de una hoja de cálculo. Compara las entradas y salidas de cada nodo y descarga el diagrama en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de diagrammes de Sankey",
+        description:
+          "Créez un diagramme de Sankey à partir d’un tableur. Comparez les flux entrants et sortants de chaque nœud et téléchargez le diagramme en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים סאנקי",
+        description:
+          "הדביקו נתוני זרימה מגיליון אלקטרוני כדי ליצור תרשים סאנקי. השוו בין הזרימה הנכנסת ליוצאת בכל צומת והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "सैंकी डायग्राम मेकर",
+        description:
+          "स्प्रेडशीट से फ़्लो का डेटा पेस्ट करके सैंकी डायग्राम बनाएँ। हर नोड पर आने और जाने वाली मात्रा की तुलना करें और डायग्राम PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Sankey",
+        description:
+          "Tempel data aliran dari lembar kerja untuk membuat diagram Sankey. Bandingkan aliran masuk dan keluar di setiap simpul, lalu unduh diagram dalam format PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di diagrammi di Sankey",
+        description:
+          "Crea un diagramma di Sankey dai dati di un foglio di calcolo. Confronta i flussi in entrata e in uscita per ogni nodo e scarica il diagramma in PNG o SVG.",
+      },
+      ja: {
+        name: "サンキーダイアグラム作成ツール",
+        description:
+          "表計算ソフトからデータを貼り付けてサンキー図を作成。各ノードの流入量と流出量を比較し、PNGやSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "생키 다이어그램 만들기",
+        description:
+          "스프레드시트에서 흐름 데이터를 붙여 넣어 생키 다이어그램을 만드세요. 노드별 유입량과 유출량을 비교하고 PNG 또는 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Rajah Sankey",
+        description:
+          "Tampal data aliran daripada hamparan untuk menghasilkan rajah Sankey. Bandingkan aliran masuk dan keluar bagi setiap nod, kemudian muat turun rajah sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Sankey-diagram maken",
+        description:
+          "Maak een Sankey-diagram met gegevens uit een spreadsheet. Vergelijk de instroom en uitstroom per knooppunt en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et Sankey-diagram",
+        description:
+          "Lim inn strømmer fra et regneark og lag et Sankey-diagram. Sammenlign det som går inn og ut av hver node, og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator diagramów Sankeya",
+        description:
+          "Wklej przepływy z arkusza i utwórz diagram Sankeya. Porównaj dopływy i odpływy w każdym węźle, a następnie pobierz diagram w formacie PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de diagrama de Sankey",
+        description:
+          "Crie um diagrama de Sankey com dados de uma planilha. Compare os fluxos de entrada e saída de cada nó e baixe o diagrama em PNG ou SVG.",
+      },
+      ru: {
+        name: "Создание диаграммы Санки",
+        description:
+          "Вставьте данные о потоках из таблицы и постройте диаграмму Санки. Сравните приток и отток в каждом узле и скачайте диаграмму в формате PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa ett Sankey-diagram",
+        description:
+          "Skapa ett Sankey-diagram med flöden från ett kalkylblad. Jämför inflöde och utflöde för varje nod och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพ Sankey",
+        description:
+          "วางข้อมูลจากสเปรดชีตเพื่อสร้างแผนภาพ Sankey เปรียบเทียบปริมาณไหลเข้าและไหลออกของแต่ละโหนด แล้วดาวน์โหลดเป็นไฟล์ PNG หรือ SVG",
+      },
+      tr: {
+        name: "Sankey Diyagramı Oluşturucu",
+        description:
+          "Tablodaki akışları yapıştırıp Sankey diyagramı oluşturun. Her düğümdeki giriş ve çıkışları karşılaştırın. Diyagramı PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ Sankey",
+        description:
+          "Dán dữ liệu từ bảng tính để tạo biểu đồ Sankey. So sánh lượng vào và lượng ra tại từng nút rồi tải sơ đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "桑基图生成器",
+        description:
+          "粘贴 Excel 或电子表格中的流向数据，生成桑基图。逐个核对节点的流入量、流出量和差额，下载 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "桑基圖產生器",
+        description:
+          "貼上試算表中的流向資料，製作桑基圖。比較各節點的流入量、流出量與差額，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "savings-goal-calculator",
     category: "finance",
     icon: "piggy-bank",

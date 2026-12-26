@@ -1,0 +1,4 @@
+{
+  "name": "Sankey-diagram maken",
+  "description": "Maak een Sankey-diagram met gegevens uit een spreadsheet. Vergelijk de instroom en uitstroom per knooppunt en download het diagram als PNG of SVG."
+}
