@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון העמסת משטחים",
+    slug: "pallet-calculator",
+  },
+  {
     category: "diagram",
     name: "יצירת תרשים פארטו",
     slug: "pareto-chart-maker",

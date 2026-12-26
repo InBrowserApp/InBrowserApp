@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
+    slug: "pallet-calculator",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภูมิพาเรโต",
     slug: "pareto-chart-maker",

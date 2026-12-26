@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة تحميل الطبالي",
+    slug: "pallet-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء مخطط باريتو",
     slug: "pareto-chart-maker",

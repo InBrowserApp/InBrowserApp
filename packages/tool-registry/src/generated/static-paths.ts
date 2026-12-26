@@ -75994,6 +75994,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pallet-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "de",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "en",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "es",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "he",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "id",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "it",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "no",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "th",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pallet-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pareto-chart-maker",
     language: "ar",
   },

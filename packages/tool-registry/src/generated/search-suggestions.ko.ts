@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "팔레트 적재 계산기",
+    slug: "pallet-calculator",
+  },
+  {
     category: "diagram",
     name: "파레토 차트 만들기",
     slug: "pareto-chart-maker",

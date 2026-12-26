@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "棧板裝箱計算機",
+    slug: "pallet-calculator",
+  },
+  {
     category: "diagram",
     name: "線上柏拉圖產生器",
     slug: "pareto-chart-maker",

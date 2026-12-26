@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính xếp pallet",
+    slug: "pallet-calculator",
+  },
+  {
     category: "diagram",
     name: "Công cụ vẽ biểu đồ Pareto",
     slug: "pareto-chart-maker",
